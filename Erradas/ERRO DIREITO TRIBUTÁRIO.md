@@ -65,6 +65,42 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 11/11
+
+> [!calendar]- 📅 11/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 11/11 08:12 · Direito Tributário · Treino de sublimites do Simples pela /aula L1 (estilo FCC, item ilustrativo, sem lastro de prova) — PIB acima de 1%: sublimite de R$ 3,6 mi (reincidente de 10/11)
+> > O Estado X tem participação de 0,8% no PIB e optou pelo sublimite; o Estado Y tem participação de 3% (exemplo ilustrativo, sem lastro). Pela Resolução CGSN nº 140/2018, os sublimites de receita bruta no mercado interno, para o recolhimento do ICMS e do ISS pelo Simples Nacional, são:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 1,8 milhão para X e R$ 1,8 milhão para Y.</mark>
+> > (B) R$ 3,6 milhões para X e R$ 1,8 milhão para Y.
+> > (C) <mark style="background:#affad1">R$ 1,8 milhão para X e R$ 3,6 milhões para Y.</mark>
+> > (D) R$ 4,8 milhões para ambos, que é o limite geral do Simples Nacional.
+> > (E) R$ 1,8 milhão para X e, para Y, o sublimite que ele fixar livremente por decreto.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O sublimite menor (==R$ 1,8 mi==) é uma ==opção== só de quem tem PIB ==até 1%==. Estado com PIB ==acima de 1%== (e quem não adotou sublimite) fica no ==R$ 3,6 mi==. Você estendeu o R$ 1,8 mi ao Estado grande: é reincidência de 10/11, quando a troca foi dizer que o R$ 1,8 mi é obrigatório.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | PIB do Estado | Sublimite | Natureza |
+> > > | --- | --- | --- |
+> > > | até 1% | R$ 1,8 mi | **opcional** |
+> > > | acima de 1% (ou não adotou) | R$ 3,6 mi | regra |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Aplicar o sublimite menor a todo Estado, ou torná-lo obrigatório para os pequenos.
+> >
+> > > [!tip] 💡 Macete
+> > > Estado pequeno pode escolher o degrau baixo (1,8); Estado grande fica no degrau alto (3,6).
+> >
+> > > [!quote]- 📜 Texto literal — Res. CGSN 140/2018, art. 9º (como transcrito na nota)
+> > > R$ 1.800.000,00: DF e Estados com participação no PIB de até 1% que optarem por ele (art. 9º, caput). R$ 3.600.000,00: DF e Estados que não adotaram sublimite, e aqueles com PIB <mark style="background:#fff88f">superior a 1%</mark> (art. 9º, § 1º).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]] — **está na nota** (tabela da Res. CGSN 140/2018); grifei em vermelho "superior a 1%".
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:3582-3583` (Res. CGSN 140/2018, arts. 9º a 12, p. 13–16, conforme a nota).
+
 ### 10/11
 
 > [!calendar]- 📅 10/11/2026 (1 dúvida · clique para expandir)

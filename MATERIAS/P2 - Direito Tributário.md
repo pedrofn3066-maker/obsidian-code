@@ -578,6 +578,42 @@ A assembleia geral <mark style="background:#fff88f">fixa</mark> a contribuição
 > - [[P1 - Direito Constitucional#Dos Princípios Gerais (Sistema Tributário Nacional, arts. 145 a 149-B da CF/1988)]]: as funções da lei complementar no art. 146; a SV 62 trata de uma LC que só é complementar na forma.
 > - [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]]: onde ficam as demais SV tributárias do cofre; a SV 62 (de 2024) não estava na lista do resumo.
 
+### COSIP (art. 82-A)
+- [ ] status [dom:: 0] [peso:: 3]
+
+A **Contribuição para o Custeio do Serviço de Iluminação Pública e Sistemas de Monitoramento (COSIP)** foi positivada no CTN por meio da **LC nº 227/2026**, no **art. 82-A** (Aula 01 - LC 227/26, pp. 27–28).
+
+**Competência e finalidade (art. 82-A, caput e § 1º):**
+- **Competência:** Municípios e Distrito Federal, instituída por lei local própria, com observância estrita da legalidade e das anterioridades anual e nonagesimal (CF art. 150, I e III).
+- **Iluminação pública (§ 1º, I):** aquisição, instalação, expansão, manutenção, operação e gestão de equipamentos, tecnologias e ativos para iluminância em vias, logradouros e praças públicas, além da energia consumida. ⚠️ Não pode custear iluminação de repartições ou prédios públicos de uso especial.
+- **Sistemas de monitoramento (§ 1º, II):** aquisição, instalação, operação e gestão de sistemas de videomonitoramento, inteligência artificial, captura/processamento de dados e imagens, centros integrados de operação e controle voltados à segurança, preservação e **prevenção a desastres** em vias e logradouros públicos.
+- **Cobrança na fatura de energia (§ 2º):** é facultada a cobrança diretamente na fatura de consumo de energia elétrica, mediante convênio com a concessionária distribuidora.
+
+**Jurisprudência vinculante do STF:**
+- **Súmula Vinculante 41:** "A iluminação pública não pode ser remunerada mediante taxa." (Serviço uti universi, indivisível e insuscetível de taxa).
+- **STF, Tema 44 (RE 573.675):** É constitucional a cobrança da COSIP calculada de forma fixa ou progressiva em função do consumo de energia elétrica. Trata-se de tributo de arrecadação vinculada (sui generis).
+
+> [!quote]- Texto literal: Art. 82-A do CTN (LC nº 227/2026) e Súmula Vinculante 41 (Aula 01 - LC 227/26, pp. 27-28)
+> Art. 82-A. Os Municípios e o Distrito Federal poderão instituir contribuição, na forma das respectivas leis, para o custeio, a expansão e a melhoria do serviço de iluminação pública e de sistemas de monitoramento para segurança e preservação de logradouros públicos, observado o disposto nos incisos I e III do caput do art. 150 da Constituição Federal. (Incluído pela Lei Complementar nº 227, de 2026)
+> § 1º Para os fins do disposto no caput deste artigo, considera-se:
+> I - custeio, expansão e melhoria do serviço de iluminação pública: a aquisição, a implementação, a instalação, a expansão, a manutenção, a operação, a gestão e o desenvolvimento dos projetos, dos equipamentos, das tecnologias, dos serviços e dos ativos destinados à prestação de serviços relativos à rede de iluminação pública, temporária ou permanente, com o objetivo de prover iluminância em vias, logradouros públicos e equipamentos públicos comunitários e urbanos, em qualquer área do território municipal ou distrital; e
+> II - custeio, expansão e melhoria de sistemas de monitoramento para segurança e preservação de logradouros públicos: a aquisição, a implementação, a instalação, a expansão, a manutenção, a operação, a gestão e o desenvolvimento dos projetos, dos sistemas, das tecnologias, dos meios de transmissão da informação, da infraestrutura e dos equipamentos destinados ao monitoramento para administração, controle, segurança, preservação e prevenção a desastres em vias, logradouros públicos e equipamentos públicos comunitários e urbanos, em qualquer área do território municipal ou distrital, incluídos os ativos necessários ao funcionamento de centros integrados de operação e controle e à integração de sistemas de gestão de monitoramento pela administração pública.
+> § 2º É facultada a cobrança da contribuição a que se refere o caput deste artigo na fatura de consumo de energia elétrica.
+>
+> Súmula Vinculante 41 do STF: "A iluminação pública não pode ser remunerada mediante taxa."
+
+> [!tip]- Lupa: COSIP no CTN (art. 82-A) — o que pode e o que não pode ser custeado
+> **A ideia em uma frase:** a COSIP financia a luz e a vigilância dos espaços públicos da cidade inteira, rateada pela conta de luz, mas não paga a energia das repartições públicas nem pode ser cobrada como taxa.
+> **O passo a passo:** (1) É taxa? Não, taxa de iluminação é inconstitucional (SV 41). É contribuição municipal do art. 149-A da CF e art. 82-A do CTN. (2) O que ela custeia? Rede pública de luz (vias e praças) + videomonitoramento com IA e centros de controle + prevenção a desastres em logradouros públicos. (3) O que ela NÃO custeia? Contas de luz de prédios e repartições públicas (bens de uso especial). (4) Como pode ser cobrada? Diretamente na fatura de luz, por valor fixo ou proporcional/progressivo ao consumo (STF Tema 44).
+> **O erro clássico:** achar que a COSIP só cobre iluminação (esquecendo o monitoramento/segurança e prevenção de desastres da EC 132/LC 227) ou admitir taxa de iluminação pública.
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Contribuições e Administração Pública (arts. 149-A, 149-B e 149-C)]] — a previsão constitucional matriz da COSIP pós-EC 132.
+> - [[P1 - Direito Constitucional#Dos Princípios Gerais (Sistema Tributário Nacional, arts. 145 a 149-B da CF/1988)]] — limitações e anterioridade aplicáveis à COSIP.
+> - [[ERRO DIREITO TRIBUTÁRIO#21/09]] — questão IBAM sobre COSIP e RE 573.675 (objeto ampliado).
+
+---
+
 ## Limitações ao Poder de Tributar; 
 - [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-18
 
@@ -3580,7 +3616,7 @@ Mudança na relação de códigos *(art. 8º, §4º, p. 13)*:
 | Sublimite (ICMS e ISS) | Quem se submete |
 | --- | --- |
 | <mark>R$ 1.800.000,00</mark> no mercado interno e, adicionalmente, igual sublimite para exportação | DF e Estados com participação no PIB de <mark>até 1%</mark> que <mark>optarem</mark> por ele (art. 9º, caput) |
-| <mark>R$ 3.600.000,00</mark> no mercado interno e, adicionalmente, igual sublimite para exportação | DF e Estados que <mark>não adotaram</mark> sublimite, e aqueles com PIB <mark>superior a 1%</mark> (art. 9º, §1º) |
+| <mark>R$ 3.600.000,00</mark> no mercado interno e, adicionalmente, igual sublimite para exportação | DF e Estados que <mark>não adotaram</mark> sublimite, e aqueles com PIB <mark style="background:rgba(255,0,0,0.25)"><mark>superior a 1%</mark></mark> (art. 9º, §1º) |
 
 - A participação no PIB é apurada pelo último resultado anual divulgado pelo IBGE <mark>até o último dia útil de setembro</mark>; a opção e a obrigatoriedade produzem efeitos a partir do <mark>ano-calendário subsequente</mark>, salvo outro termo do CGSN. *(art. 9º, §§2º e 3º, p. 13)*
 - O sublimite estadual vale também para o <mark>ISS</mark> dos estabelecimentos localizados no Estado. *(art. 10, p. 13)*
@@ -5896,7 +5932,9 @@ Base de cálculo: **montante, real, arbitrado ou presumido**, da renda ou dos pr
 | --- | --- |
 | Competência | Município |
 | Fato gerador | (I) transmissão onerosa da propriedade ou do domínio útil de bens imóveis por natureza ou acessão física; (II) transmissão onerosa de **direitos reais** sobre imóveis, **exceto os de garantia**; cessão onerosa de direitos relativos aos incisos I e II |
-| Base de cálculo | valor venal do bem ou direito; critérios técnicos (pelo menos 1): preços do mercado imobiliário, dados de cartórios/bancos, características do imóvel, outros parâmetros técnicos |
+| Momento do FG | registro da transmissão no Cartório de Registro de Imóveis (RGI) — promessa de compra e venda não é fato gerador (STF, Tema 1.124) |
+| Base de cálculo | valor venal em condições normais de mercado à vista (CTN art. 38, § 1º, LC 227/26); critérios técnicos objetivos (§ 2º, I a IV); dever de divulgação pelo Fisco e garantia de procedimento contraditório específico (§ 3º); compartilhamento obrigatório pelos cartórios (§ 4º) |
+| Imunidades | integralização de capital social de PJ (limitada ao capital subscrito — STF Tema 796) e incorporação/fusão/cisão/extinção de PJ, salvo atividade imobiliária preponderante (CTN arts. 36 e 37) |
 | Contribuinte | qualquer das partes, conforme a lei municipal decidir |
 
 > [!tip]- Lupa: por que "exceto os de garantia"?
@@ -5924,6 +5962,21 @@ back: Transmissão **onerosa** da propriedade ou do domínio útil de bens imóv
 **Fonte:** MATERIAS/P2 - Direito Tributário.md, heading "7. ITBI (arts. 35 a 42)" · bizu Guruja RETRI.4632 (05/10/2026)
 
 
+**Momento do fato gerador (STF, Tema 1.124 / ARE 1.294.969):**
+O fato gerador do ITBI <mark style="background:#fff88f">ocorre exclusivamente com o registro da transferência da propriedade imobiliária no Cartório de Registro de Imóveis (RGI)</mark>, nos termos do art. 1.245 do Código Civil (Aula 01 - LC 227/26, pp. 6–7, 14–16).
+⚠️ **Pegadinha clássica:** a promessa de compra e venda, o compromisso particular de cessão ou o contrato de gaveta (mesmo quitados ou registrados em cartório de títulos e documentos) **não configuram fato gerador do ITBI**. O STF fixou que a cobrança do tributo antes da transferência definitiva no RGI é inconstitucional.
+
+**Imunidades societárias e atividade preponderante (CF art. 156, § 2º, I c/c CTN arts. 36 e 37):**
+- **Limite da imunidade na integralização (STF, Tema 796):** a imunidade na integralização de capital <mark style="background:#fff88f">alcança exclusivamente o valor do imóvel correspondente às quotas/capital social subscrito</mark>; a parcela do valor do bem que exceder o capital social e for destinada à conta de **reserva de capital (ágio na subscrição)** não é imune e paga ITBI (Aula 01 - LC 227/26, pp. 7–10, 20).
+- **Período de aferição da atividade preponderante (art. 37 do CTN):** a imunidade é afastada se mais de 50% da receita operacional decorrer de venda, locação ou arrendamento mercantil de imóveis. Prazo de apuração: (1) PJ já ativa há mais de 2 anos → apura nos **2 anos anteriores e 2 anos posteriores** à aquisição; (2) PJ iniciando atividade ou ativa há menos de 2 anos → apura nos **3 anos subsequentes**. Exceção da exceção (art. 37, § 4º): não se cassa a imunidade se a transmissão for feita em conjunto com a **totalidade do patrimônio** da PJ alienante.
+
+**Base de cálculo no CTN (art. 38 alterado pela LC nº 227/2026):**
+O art. 38 do CTN foi reformado pela LC 227/2026 para positivar a jurisprudência e criar balizas técnicas uniformes (Aula 01 - LC 227/26, pp. 21–25):
+- **§ 1º:** valor venal é o <mark style="background:#fff88f">valor pelo qual o bem ou direito seria negociado à vista, em condições normais de mercado</mark>.
+- **§ 2º:** o valor de mercado será estimado por critérios técnicos objetivos, considerando pelo menos um: (I) preços praticados no mercado imobiliário; (II) informações prestadas por cartórios e agentes financeiros; (III) localização, tipologia, destinação, padrão e área; (IV) outros parâmetros usuais de avaliação.
+- **§ 3º:** os Municípios e o DF <mark style="background:#fff88f">deverão divulgar os critérios utilizados</mark>, facultado ao contribuinte contestar o valor estimado mediante **avaliação contraditória em procedimento administrativo específico**.
+- **§ 4º:** serviços notariais e registrais deverão compartilhar informações com o Fisco, sob pena de multa.
+
 ⚠️ **Base de cálculo do ITBI × IPTU (STJ, Tema 1.113):** a expressão "valor venal" do art. 38 do CTN é o <mark style="background:#fff88f">valor do imóvel transmitido <span class="g-cond">em condições normais de mercado</span></mark>, e a base do ITBI <span class="g-cond">não está vinculada à base do IPTU</span>, que nem sequer pode ser usada como **piso** de tributação. O valor da transação declarado pelo contribuinte goza da **presunção** de que é condizente com o valor de mercado, e o Município **não pode arbitrar previamente** a base com um valor de referência fixado unilateralmente; o Fisco só afasta o valor declarado por <span class="g-cond">processo administrativo próprio</span>.
 
 > [!quote]- Teses do Tema 1.113 do STJ (REsp 1.937.821, 1.894.741 e 1.895.909)
@@ -5940,6 +5993,36 @@ back: Transmissão **onerosa** da propriedade ou do domínio útil de bens imóv
 > **Trecho usado:** "Fato gerador | (I) transmissão onerosa da propriedade ou do domínio útil de bens imóveis por natureza ou acessão física; (II) transmissão onerosa de direitos reais sobre imóveis, exceto os de garantia"
 > **Como cobrou:** exceção — "o ITBI incide sobre:"; a certa é "(A) transmissão inter vivos da propriedade imobiliária objeto de venda". A "(B)" copia a não incidência da integralização de capital ("cuja atividade preponderante não seja a venda ou locação de propriedade imobiliária"), a "(D)" põe a incorporação e a "(E)" a "transmissão causa mortis a título oneroso".
 > **Lastro:** PDF p. 11 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q104]]
+
+> [!quote]- Texto literal: Art. 38 do CTN com redação da LC nº 227/2026 (Aula 01 - LC 227/26, p. 22)
+> Art. 38. A base de cálculo do imposto é o valor venal dos bens ou direitos transmitidos.
+> § 1º Considera-se valor venal, para fins do caput deste artigo, o valor pelo qual o bem ou direito seria negociado à vista, em condições normais de mercado. (Incluído pela Lei Complementar nº 227, de 2026)
+> § 2º O valor pelo qual o bem ou direito seria negociado à vista, em condições normais de mercado, a que se refere o § 1º deste artigo, será estimado por meio de critérios técnicos, considerando pelo menos um dos seguintes: (Incluído pela Lei Complementar nº 227, de 2026)
+> I - análise de preços praticados no mercado imobiliário;
+> II - informações prestadas pelos serviços notariais e registrais e por agentes financeiros;
+> III - localização, tipologia, destinação, padrão e área de terreno e construção, entre outras características do bem imóvel; e
+> IV - outros parâmetros técnicos usualmente observados na avaliação de imóveis.
+> § 3º As administrações tributárias dos Municípios e do Distrito Federal deverão divulgar os critérios utilizados para estimar o valor venal a que se refere o caput deste artigo, o qual poderá ser contestado pelo contribuinte mediante a apresentação de avaliação contraditória em procedimento específico, nos termos da legislação específica municipal ou distrital.
+> § 4º Os serviços registrais e notariais deverão compartilhar as informações das operações realizadas com bens imóveis com as administrações tributárias dos Municípios e do Distrito Federal, sob pena de multa prevista em lei específica municipal ou distrital.
+
+> [!quote]- Teses dos Temas 1.124 e 796 do STF (Momento do FG e Integralização) (Aula 01 - LC 227/26, pp. 6-7)
+> Tema 1.124 STF: "O fato gerador do imposto sobre transmissão inter vivos de bens imóveis (ITBI) somente ocorre com a efetiva transferência da propriedade imobiliária, que se dá mediante o registro."
+> Tema 796 STF: "A imunidade em relação ITBI, prevista no inciso I do § 2º do art. 156 da Constituição Federal, não alcança o valor dos bens que exceder o limite do capital social a ser integralizado."
+
+> [!tip]- Lupa: Momento do fato gerador do ITBI — promessa de compra e venda × registro no RGI
+> **A ideia em uma frase:** assinar contrato de gaveta ou promessa de compra e venda não transfere imóvel perante a lei; o ITBI só pode ser cobrado quando a escritura for registrada no Cartório de Registro de Imóveis.
+> **O passo a passo:** (1) Houve celebração de promessa de compra e venda ou cessão de direitos preliminares, mesmo com quitação integral do preço? Não há fato gerador de ITBI. (2) Houve lavratura de escritura pública no tabelionato de notas? Ainda não há fato gerador. (3) A escritura foi levada a registro na matrícula do imóvel no Cartório de Registro de Imóveis (RGI)? **Neste momento nasce o fato gerador do ITBI** (CC art. 1.245 c/c STF Tema 1.124).
+> **O erro clássico:** cobrar ITBI antecipadamente na promessa de compra e venda ou na lavratura da escritura no cartório de notas; qualquer lei municipal que antecipe o fato gerador para antes do RGI é inconstitucional.
+
+> [!tip]- Lupa: Imunidade na integralização de capital social — o limite do Tema 796 do STF
+> **A ideia em uma frase:** o sócio só tem imunidade de ITBI no valor exato que vira cota da empresa; o que ele transferir a mais para formar reserva de capital paga ITBI normalmente.
+> **O passo a passo:** (1) O sócio subscreveu capital social de R$ 100 mil na PJ. (2) Ele transfere um imóvel avaliado em R$ 400 mil para integralizar esse capital: R$ 100 mil integralizam as quotas e R$ 300 mil são destinados à conta de **reserva de capital**. (3) Aplicação da imunidade: os R$ 100 mil que integralizaram o capital são **imunes de ITBI** (CF art. 156, § 2º, I). Os R$ 300 mil que excederam o capital subscrito **não são imunes e pagam ITBI** (STF Tema 796).
+> **O erro clássico:** estender a imunidade para a totalidade do imóvel transferido, esquecendo que o excedente alocado em reserva de capital sofre incidência de ITBI.
+
+> [!tip]- Lupa: Base de cálculo do ITBI pós-LC 227/26 — critérios técnicos, STJ 1.113 e contraditório
+> **A ideia em uma frase:** o Fisco municipal não pode impor valor mínimo de gabinete nem se vincular ao IPTU; o valor venal é o de mercado à vista, podendo ser estimado por critérios técnicos divulgados, sempre com direito a avaliação contraditória pelo contribuinte.
+> **O passo a passo:** (1) O contribuinte declara o valor da operação: goza de presunção de conformidade com o mercado. (2) O Fisco pode usar o valor venal do IPTU como piso mínimo do ITBI? Não, forma de apuração distinta (STJ Tema 1.113). (3) O Fisco pode estimar o valor com base em critérios técnicos objetivos (preços de mercado, dados de cartórios/bancos, características do imóvel)? Sim, conforme art. 38, § 2º da LC 227/26. (4) O Fisco é obrigado a divulgar esses critérios e admitir procedimento específico de contestação (avaliação contraditória do art. 38, § 3º).
+> **O erro clássico:** arbitramento unilateral automático do ITBI por "pauta de valores" ou "tabela de referência", sem processo administrativo contraditório individualizado.
 
 > [!tip]- Lupa de prova: ITBI: o que incide e o que a alternativa copia da não incidência
 > **O padrão:** pergunta "sobre o que incide" e esconde entre as erradas hipóteses de não incidência, uma delas com a condição da atividade preponderante. (padrão de 1 prova, não confirmado)

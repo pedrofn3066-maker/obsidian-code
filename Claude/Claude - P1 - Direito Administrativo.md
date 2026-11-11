@@ -8,6 +8,38 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 11/11
+
+> [!question]- 11/11/2026 · Direito Administrativo · Modo de disputa: técnica e preço veda o aberto (revisão R2, reincidente)
+> **Pergunta:** qual modo de disputa é vedado em cada critério de julgamento?
+>
+> **Explicação do Tutor:**
+> Duas vedações espelhadas: ==menor preço ou maior desconto veda o fechado isolado== (§ 1º) e ==técnica e preço veda o aberto== (§ 2º). Lógica: o lance aberto só mexe no preço. Onde o preço é tudo, a lei exige lance; onde há nota técnica, ela tira o aberto. Macete: "preço puro pede pregão de lances; técnica pede envelope".
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Critério | O que se disputa | Vedado |
+> > | --- | --- | --- |
+> > | Menor preço / maior desconto | só preço | fechado isolado |
+> > | Técnica e preço | nota técnica + preço | aberto |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Administrativo#Julgamento, habilitação e encerramento (arts. 55 a 71)]] · [[ERRO DIREITO ADMINISTRATIVO#11/11]]
+
+> [!question]- 11/11/2026 · Direito Administrativo · Modo de disputa em caso prático: técnica e preço veda o aberto (revisão R3, 6ª vez)
+> **Pergunta:** num serviço técnico com proposta técnica ponderada com o preço, qual modo é vedado?
+>
+> **Explicação do Tutor:**
+> O ==aberto==. Você marcou a vedação do menor preço (==fechado isolado==). Antes de marcar, pergunte: "o lance de preço resolve tudo?" Se há nota técnica, não resolve, e a guerra de lances (aberto) sai.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Pergunta-teste | Resposta | Vedado |
+> > | --- | --- | --- |
+> > | Só preço decide? | sim | fechado isolado |
+> > | Há nota técnica? | sim | aberto |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Administrativo#Julgamento, habilitação e encerramento (arts. 55 a 71)]] · [[ERRO DIREITO ADMINISTRATIVO#11/11]]
+
 ### 10/11
 
 > [!question]- 10/11/2026 · Direito Administrativo · Dispensa emergencial: 1 ano, sem prorrogação nem recontratação (R8 da /revisao)

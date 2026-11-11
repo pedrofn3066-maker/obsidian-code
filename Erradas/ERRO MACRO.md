@@ -16,12 +16,421 @@ tags:
 - **Modelo keynesiano — 2 erros (#3845209, #640420):** multiplicador 1/(1 − PMgC) e leitura da função consumo (c1 é a inclinação; c1 < 1 gera poupança). O heading `Modelo Keynesiano.` da nota está quase vazio (só o link do resumo do TEC).
 - **Padrão de comportamento (provável):** em 7 das 10 questões o erro é de sinal, de parcela repetida ou de classificação de rubrica, e a conta fechou com um valor que existia entre as alternativas (849 → 857, −5 → 22, +1 → −1). Faltou conferir o resultado por uma segunda via antes de marcar.
 - **Nota do cofre:** o fluxo circular, a identidade da demanda, a poupança externa e a renda disponível já estão em [[P1 - Macro Economia]]; **faltam** vazamentos e injeções, poupança bruta direta, a cadeia juros → câmbio → balança, o multiplicador derivado da demanda agregada e a função consumo. Conferi por busca de texto na nota.
+- **IS-LM e OA-DA: troca o rótulo e mantém o efeito — caderno C02 MACRO e /aula de 11/11/2026:** 8 dos 13 erros do dia foram o mesmo movimento: a alternativa errada tinha o efeito certo preso ao rótulo errado. Gasto público na LM (é a IS); OA horizontal no longo prazo (é do curto prazo com rigidez); inflação esperada levando a OA para a direita (é a DA); rigidez de preços em Lucas (é keynesiana); "agentes não usam toda a informação" em expectativas racionais (a informação imperfeita é da OA de Lucas). Antes do efeito, confira **qual curva, qual prazo, qual escola**. Hiato × sinal da política firmou no fim do dia (2 certas com certeza).
 
 ---
 
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 11/11
+
+> [!calendar]- 📅 11/11/2026 (13 dúvidas · clique para expandir)
+> > [!question]- 11/11 · Macroeconomia · Treino de IS-LM (estilo FCC, item ilustrativo, sem lastro de prova) — gasto público desloca a IS, não a LM
+> > No modelo IS-LM, um aumento dos gastos do governo
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">desloca a LM para a direita e eleva juros e renda.</mark>
+> > (B) <mark style="background:#affad1">desloca a IS para a direita e eleva a renda e os juros de equilíbrio.</mark>
+> > (C) desloca a IS para a direita, eleva a renda e reduz os juros.
+> > (D) desloca a LM para a esquerda e eleva os juros.
+> > (E) determina, no cruzamento das curvas, o nível de preços e salários.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Gasto público é ==política fiscal==, e a fiscal mora na ==curva IS== (mercado de bens). Mais G desloca a ==IS para a direita==: a renda sobe, a demanda por moeda sobe e, com oferta fixa, os ==juros sobem== (daí o crowding out). A LM só se mexe com ==oferta de moeda== (política monetária).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Política | Curva que desloca | Renda | Juros |
+> > > | --- | --- | --- | --- |
+> > > | G ↑ (fiscal) | IS → direita | + | + |
+> > > | T ↑ (fiscal) | IS → esquerda | − | − |
+> > > | M ↑ (monetária) | LM → direita | + | − |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC/FGV trocam a curva ("LM para a direita") mantendo o efeito certo (juros e renda sobem). Antes de olhar o efeito, pergunte: fiscal ou monetária? Fiscal = IS. Era chute (?).
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Resumo no cofre (Estratégia, cap. 15, p. 32–34): "Mais gastos: a IS vai para a direita na amplitude do aumento total da demanda"; tabela: "Gastos do governo (G) ↑ | + | +".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Macro Economia#Eficácia das políticas monetária e fiscal pela inclinação das curvas]] (`MATERIAS/P1 - Macro Economia.md:718`) · grifei em vermelho "a IS vai para a direita"
+> > > **Fonte:** cofre `MATERIAS/P1 - Macro Economia.md:718` e `:725` (p. 32–34)
+>
+> > [!question]- 11/11 · Macroeconomia · Treino de IS-LM (estilo FCC, item ilustrativo, sem lastro de prova) — LM iguala oferta e demanda de moeda
+> > Na síntese neoclássica, a curva LM
+> >
+> > (A) reúne os pontos em que o investimento iguala a poupança.
+> > (B) é vertical na armadilha da liquidez.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">iguala a demanda de moeda para especulação à demanda para transação.</mark>
+> > (D) <mark style="background:#affad1">desloca-se para a esquerda quando a oferta monetária diminui.</mark>
+> > (E) fica mais inclinada quando a demanda por moeda é menos sensível à renda.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A LM é o equilíbrio do ==mercado monetário==: ==oferta de moeda== (fixa, do BC) = ==demanda total por moeda== (transação + precaução + especulação). Não é um motivo de demanda contra outro. Menos oferta de moeda desloca a ==LM para a esquerda== (aperto monetário), com juros maiores a qualquer renda.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Alternativa | Por que erra |
+> > > | --- | --- |
+> > > | A | I = S é a IS |
+> > > | B | na armadilha a LM é horizontal |
+> > > | C | equilíbrio é oferta × demanda, não especulação × transação |
+> > > | E | mais inclinada com **maior** sensibilidade à renda |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A alternativa C usa duas peças verdadeiras da demanda por moeda (especulação e transação) e as coloca uma contra a outra. O outro lado da balança é a oferta de moeda.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Resumo no cofre (Estratégia, cap. 15, p. 20, 24–25): "A curva LM mostra as combinações de renda e juros que equilibram o mercado monetário"; "a restritiva ('aperto') desloca para a esquerda".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Macro Economia#Curva LM: demanda por moeda, inclinação e deslocamentos]] (`MATERIAS/P1 - Macro Economia.md:688`) · grifei em vermelho "equilibram o mercado monetário"
+> > > **Fonte:** cofre `MATERIAS/P1 - Macro Economia.md:688` e `:697` (p. 20, 24–25)
+>
+> > [!question]- 11/11 · Macroeconomia · Treino de IS-LM e BP (estilo FCC, item ilustrativo, sem lastro de prova) — poupança externa = déficit em TC; armadilha perde o canal dos juros
+> > Sobre o modelo macroeconômico tradicional e as políticas monetária e fiscal, é correto afirmar que
+> >
+> > (A) mais gasto do governo eleva a renda e reduz os juros de equilíbrio.
+> > (B) maior incerteza na economia reduz os juros e a renda de equilíbrio.
+> > (C) mais oferta de moeda reduz os juros e a renda de equilíbrio.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">na armadilha da liquidez, a política monetária perde o efeito pelo canal do câmbio.</mark>
+> > (E) <mark style="background:#affad1">a poupança externa equivale ao déficit em transações correntes.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A ==poupança externa== é o ==saldo em transações correntes com sinal trocado==: déficit em TC = o resto do mundo poupou para nós (−TC = S_ext). A D erra o canal: na ==armadilha da liquidez== a moeda nova é retida e ==os juros não caem==; o canal perdido é o dos ==juros== (modelo de economia fechada, sem câmbio).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Alternativa | Por que erra |
+> > > | --- | --- |
+> > > | A | G ↑ eleva os juros |
+> > > | B | incerteza ↑ eleva a demanda por moeda e os juros |
+> > > | C | M ↑ eleva a renda |
+> > > | D | o canal perdido é o dos juros |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC/CEBRASPE põem uma alternativa de BP no meio de IS-LM e trocam o canal (câmbio por juros) na armadilha. Foi chute (?).
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Resumo no cofre (BP, p. 45): "−TC = S_ext: o saldo em transações correntes com sinal invertido é a poupança externa"; casos extremos: na armadilha, a política monetária é "Ineficaz" e o dinheiro novo não move os juros.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Macro Economia#- Balanço de Pagamentos;]] (`MATERIAS/P1 - Macro Economia.md:501`) e [[P1 - Macro Economia#Os 4 casos extremos]] (`:607`) · grifei em vermelho "−TC = S_ext"
+> > > **Fonte:** cofre `MATERIAS/P1 - Macro Economia.md:501`, `:607`, `:697`
+>
+> > [!question]- 11/11 · Macroeconomia · Treino de IS-LM (estilo FCC, item ilustrativo, sem lastro de prova) — IS vertical: política fiscal com eficácia máxima
+> > Numa economia fechada que quer elevar o emprego com política fiscal expansiva, é correto afirmar que
+> >
+> > (A) a política fiscal é eficaz se a demanda por moeda for perfeitamente inelástica aos juros.
+> > (B) a política fiscal é tanto mais eficaz quanto mais perto a economia está do produto potencial.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">mais gasto do governo só é eficaz se acompanhado de alta de impostos na mesma magnitude.</mark>
+> > (D) <mark style="background:#affad1">o corte de impostos indiretos é eficaz se o investimento for perfeitamente inelástico aos juros.</mark>
+> > (E) as elasticidades da demanda por moeda e do investimento não afetam a eficácia da política fiscal.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Investimento ==insensível aos juros== (b = 0) deixa a ==IS vertical==: a alta de juros da expansão fiscal não derruba investimento nenhum, ==crowding out zero==, e a fiscal (gasto ou ==corte de imposto==) tem ==eficácia máxima==. A C erra: imposto maior ==reduz== a renda, então ele anula parte do gasto, não é condição de eficácia.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Caso | Curva | Fiscal | Monetária |
+> > > | --- | --- | --- | --- |
+> > > | investimento inelástico (b = 0) | IS vertical | máxima | ineficaz na renda |
+> > > | demanda por moeda inelástica (h = 0) | LM vertical | ineficaz | máxima |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A A troca a curva: demanda por moeda inelástica é a LM vertical (clássico), onde a fiscal é ineficaz. A B inverte: perto do potencial a fiscal vira preço, não emprego. Foi chute (?).
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Resumo no cofre (tabela dos 4 casos): "Investimento Inelástico (IS vertical) | investimento insensível a i (b=0) | Ineficaz na renda | Máxima eficácia"; "Tributação (T) ↑ | − | −".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Macro Economia#Os 4 casos extremos]] (`MATERIAS/P1 - Macro Economia.md:608`) · grifei em vermelho "Máxima eficácia" na linha da IS vertical
+> > > **Fonte:** cofre `MATERIAS/P1 - Macro Economia.md:606`, `:608`, `:726`
+>
+> > [!question]- 11/11 · Macroeconomia · Treino de OA-DA (estilo FCC, item ilustrativo, sem lastro de prova) — despesa abaixo do pleno emprego pede expansão da DA
+> > Uma despesa agregada inferior à renda de pleno emprego é coerente com uma política econômica de
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">elevação das taxas de juros.</mark>
+> > (B) elevação de impostos.
+> > (C) redução dos gastos públicos.
+> > (D) <mark style="background:#affad1">estímulo ao consumo.</mark>
+> > (E) redução das exportações.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Despesa ==abaixo== do pleno emprego = a economia produz ==menos do que pode== (falta demanda, hiato recessivo). A política coerente ==expande a DA==: ==estímulo ao consumo== (gasto autônomo maior). ==Juro maior== desloca a DA para a ==esquerda==: aprofunda o problema. As cinco alternativas, menos a D, são contracionistas.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Problema | Política coerente |
+> > > | --- | --- | --- |
+> > > | despesa < pleno emprego | falta demanda | expandir a DA (consumo, gasto, juro menor) |
+> > > | despesa > pleno emprego | excesso de demanda | contrair a DA (juro maior, imposto, importar mais) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Leia primeiro o sinal do hiato: abaixo do pleno emprego, só a alternativa expansionista serve. A FCC espalha quatro medidas contracionistas e uma expansionista (e, na questão irmã, o inverso).
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Resumo no cofre (Estratégia, cap. 16, p. 8–12), tabela da DA: "aumento nos gastos autônomos" e "redução na taxa de juros" deslocam a DA para a direita; "aumento na taxa de juros" desloca para a esquerda.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Macro Economia#- Oferta e Demanda Agregada.]] (`MATERIAS/P1 - Macro Economia.md:805`–`806`) · grifei em vermelho "aumento na taxa de juros" (coluna da esquerda)
+> > > **Fonte:** cofre `MATERIAS/P1 - Macro Economia.md:801`–`806` (p. 8–12)
+>
+> > [!question]- 11/11 · Macroeconomia · Treino de OA-DA (estilo FCC, item ilustrativo, sem lastro de prova) — excesso de demanda pede contração; seguro-desemprego é expansionista
+> > Se a despesa agregada supera a oferta agregada de pleno emprego, uma medida de ajuste é
+> >
+> > (A) estimular o consumo.
+> > (B) <mark style="background:#affad1">facilitar as importações.</mark>
+> > (C) reduzir os juros para o consumidor final.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">ampliar o seguro-desemprego.</mark>
+> > (E) ampliar as isenções do imposto de renda.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Despesa ==acima== do pleno emprego = ==excesso de demanda== (hiato inflacionário): a saída ==contrai== a demanda interna. ==Facilitar importações== faz parte da despesa vazar para fora do país e alivia a pressão. Ampliar o ==seguro-desemprego== é transferência que ==sustenta a renda==: equivale a ==política fiscal expansionista== e piora o excesso.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Medida | Sentido | Serve com despesa > pleno emprego? |
+> > > | --- | --- | --- |
+> > > | estimular consumo | expansionista | não |
+> > > | juros menores ao consumidor | expansionista | não |
+> > > | seguro-desemprego maior | expansionista | não |
+> > > | isenções de IR | expansionista | não |
+> > > | facilitar importações | contracionista (vazamento) | sim |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Espelho da Q12 (CD3): lá, faltava demanda e só a expansionista servia; aqui sobra demanda, e quatro alternativas são expansionistas. O seguro-desemprego parece "neutro", mas é gasto que injeta renda. Foi chute (?).
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Resumo no cofre (Estratégia, Política Fiscal, p. 6–7): "seguro-desemprego (transferência que atenua a queda da renda do demitido e interrompe o ciclo recessivo; equivale a política fiscal expansionista, mas instantânea)". ⚠️ O cofre não traz importação como medida de ajuste: gabarito por eliminação (é a única contracionista).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Macro Economia#- Oferta e Demanda Agregada.]] (`MATERIAS/P1 - Macro Economia.md:801`–`806`) e [[P1 - Macro Economia#- Política Fiscal e Monetária;]] (`:865`) · grifei em vermelho "seguro-desemprego"
+> > > **Fonte:** cofre `MATERIAS/P1 - Macro Economia.md:805`, `:865`
+>
+> > [!question]- 11/11 · Macroeconomia · Treino de OA-DA (estilo FCC, item ilustrativo, sem lastro de prova) — OA de Lucas: preço flexível com informação imperfeita
+> > A explicação de Lucas para o formato da curva de oferta agregada de curto prazo pressupõe que
+> >
+> > (A) as empresas não ajustam logo os preços, porque preços e salários são rígidos.
+> > (B) com preços flexíveis e informação perfeita, a OA é vertical no curto prazo.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">o poder de mercado das firmas, somado a preços rígidos, gera relação positiva entre preço e produto.</mark>
+> > (D) <mark style="background:#affad1">os preços são flexíveis, mas o ofertante acompanha bem o preço do que produz e mal o dos demais bens.</mark>
+> > (E) o salário real efetivo sempre iguala o de equilíbrio, e a OA é horizontal no longo prazo.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Lucas é da escola das ==expectativas racionais==: ==preços flexíveis==, sem rigidez. A OA de curto prazo sobe porque o produtor ==confunde== alta geral de preços com alta do ==seu== preço: ele acompanha bem o que vende e mal o resto (==informação imperfeita==). Rigidez de preços (A, C) é explicação ==keynesiana/novo-keynesiana==, não de Lucas.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Explicação da OA positiva | Hipótese | Escola |
+> > > | --- | --- | --- |
+> > > | preços rígidos / poder de mercado | rigidez | keynesiana |
+> > > | confusão de preços (Lucas) | preço flexível + informação imperfeita | novo-clássica |
+> > > | informação perfeita e preço flexível | OA vertical | clássica (longo prazo) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC/FGV põem a rigidez (bandeira keynesiana) na boca de Lucas. Lucas = flexível + informação imperfeita. Foi chute (?).
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Resumo no cofre (Estratégia, cap. 16, p. 19–20): "Versão de Robert Lucas: os agentes otimizam, usam todas as informações e não sofrem de ilusão monetária"; OA de curto prazo com inclinação positiva "se o preço supera o esperado, a produção excede o nível natural" (p. 14). ⚠️ O modelo de informação imperfeita de Lucas não está na nota: lastro parcial, sem grifo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Macro Economia#- Curva de Phillips.]] (`MATERIAS/P1 - Macro Economia.md:1102`) e [[P1 - Macro Economia#- Oferta e Demanda Agregada.]] (`:810`) · não grifei: o ponto não está na nota
+> > > **Fonte:** cofre `MATERIAS/P1 - Macro Economia.md:810`, `:1102` (p. 14, 19–20)
+>
+> > [!question]- 11/11 · Macroeconomia · Treino de OA-DA (estilo FCC, item ilustrativo, sem lastro de prova) — aumento de salários desloca a OA para a esquerda
+> > Desloca a curva de oferta agregada para a esquerda:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">a redução dos salários.</mark>
+> > (B) o clima favorável à produção.
+> > (C) a redução da tributação sobre vendas.
+> > (D) <mark style="background:#affad1">o aumento dos salários.</mark>
+> > (E) a redução da inflação esperada.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A OA é a curva dos ==custos de produzir==. ==Salário maior== encarece a produção: a mesma quantidade só sai a preço maior, a OA vai para a ==esquerda== (choque adverso). ==Salário menor== barateia e leva a OA para a ==direita==. As outras alternativas são todas de deslocamento para a direita.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | OA para a esquerda | OA para a direita |
+> > > | --- | --- |
+> > > | salário ↑ | salário ↓ |
+> > > | matéria-prima ↑ | matéria-prima ↓ |
+> > > | tributo sobre vendas ↑ | tributo sobre vendas ↓ |
+> > > | inflação esperada ↑ | inflação esperada ↓ |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Na Q13 (CD3) a banca usou "aumento de salários" como se estimulasse a OA; aqui você inverteu o sentido. Custo maior = OA à esquerda. Acerto frágil da Q13 confirmado como ponto fraco.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Resumo no cofre (Estratégia, cap. 16, p. 15–16), tabela da OA: "Desloca a OA para a esquerda | aumento nos salários"; "Desloca a OA para a direita | redução nos salários".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Macro Economia#- Oferta e Demanda Agregada.]] (`MATERIAS/P1 - Macro Economia.md:814`) · grifei em vermelho "aumento nos salários"
+> > > **Fonte:** cofre `MATERIAS/P1 - Macro Economia.md:812`–`819` (p. 15–16)
+>
+> > [!question]- 11/11 · Macroeconomia · Treino de OA-DA (estilo FCC, item ilustrativo, sem lastro de prova) — inflação esperada: DA à direita, OA à esquerda
+> > No modelo OA-DA, um aumento da inflação esperada desloca
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">a DA e a OA para a direita.</mark>
+> > (B) <mark style="background:#affad1">a DA para a direita e a OA para a esquerda.</mark>
+> > (C) a DA para a esquerda e a OA para a direita.
+> > (D) só a DA, para a direita.
+> > (E) só a OA, para a esquerda.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A ==inflação esperada== mexe nas ==duas== curvas, em sentidos opostos. Na ==DA==, quem espera preço maior antecipa a compra: DA para a ==direita==. Na ==OA==, a empresa que espera preço maior ==adia a venda== para depois do aumento e oferece menos hoje: OA para a ==esquerda==.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Inflação esperada ↑ | Quem reage | Curva |
+> > > | --- | --- | --- |
+> > > | compradores | antecipam a compra | DA → direita |
+> > > | empresas | adiam a venda | OA → esquerda |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca aposta em quem decorou uma tabela só: "inflação esperada ↑ = direita" vale para a DA, não para a OA. Foi chute (?).
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Resumo no cofre (Estratégia, cap. 16, p. 12 e 16): tabela da DA, "aumento da inflação esperada" desloca para a direita; tabela da OA, "aumento na inflação esperada" desloca para a esquerda; "as empresas preferem vender depois do aumento esperado e reduzem a oferta no presente".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Macro Economia#- Oferta e Demanda Agregada.]] (`MATERIAS/P1 - Macro Economia.md:844`, `:856`, `:858`) · grifei em vermelho "aumento na inflação esperada" na tabela da OA
+> > > **Fonte:** cofre `MATERIAS/P1 - Macro Economia.md:844`, `:856` (p. 12, 16)
+>
+> > [!question]- 11/11 · Macroeconomia · Treino de OA-DA (estilo FCC, item ilustrativo, sem lastro de prova) — OA vertical no longo prazo: DA maior só eleva preços
+> > Sobre a curva de oferta agregada e o efeito de um aumento da demanda agregada, está correto:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">no longo prazo, a OA é horizontal, e o aumento da DA eleva só a renda.</mark>
+> > (B) com rigidez total de preços, a OA é vertical.
+> > (C) com OA positivamente inclinada, o aumento da DA eleva só os preços.
+> > (D) <mark style="background:#affad1">no longo prazo, a OA é vertical, e o aumento da DA eleva só os preços.</mark>
+> > (E) o crescimento econômico desloca a OA de longo prazo para a esquerda.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > No ==longo prazo== todos os preços são flexíveis e a economia já está no ==pleno emprego==: a OA é ==vertical== e mais demanda ==só vira preço==. A ==horizontal== é o outro extremo, o ==curto prazo com rigidez total==, em que mais demanda só vira ==renda==. A alternativa A juntou a curva do curto prazo ao rótulo de longo prazo.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Prazo | OA | DA ↑ eleva |
+> > > | --- | --- | --- |
+> > > | longo prazo | vertical | só preços |
+> > > | curto, rigidez total | horizontal | só renda |
+> > > | curto, alguns preços rígidos | inclinada | preços e renda |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC troca o rótulo do prazo mantendo o efeito coerente com a curva errada ("horizontal ... só a renda" é verdade, mas do curto prazo). Amarre: longo = pleno emprego = vertical.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Resumo no cofre (Estratégia, cap. 16, p. 13–14): "No longo prazo é vertical: preços flexíveis, pleno emprego, produto igual ao potencial, e um aumento da DA só eleva os preços"; "a OA é horizontal com rigidez total de preços".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Macro Economia#- Oferta e Demanda Agregada.]] (`MATERIAS/P1 - Macro Economia.md:847`) · grifei em vermelho "longo prazo é vertical"
+> > > **Fonte:** cofre `MATERIAS/P1 - Macro Economia.md:847` (p. 13–14)
+>
+> > [!question]- 11/11 · Macroeconomia · Treino de OA-DA (estilo FCC, item ilustrativo, sem lastro de prova) — OA de Lucas: preços flexíveis, não rígidos (reincidente)
+> > Na explicação de Lucas para a curva de oferta agregada positivamente inclinada no curto prazo,
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">preços e salários são rígidos, e as empresas não reajustam os preços de imediato.</mark>
+> > (B) as empresas têm poder de mercado para fixar os preços.
+> > (C) <mark style="background:#affad1">os preços são flexíveis, mas o fornecedor acompanha mal os preços dos bens que não produz.</mark>
+> > (D) a informação é perfeita, e a OA é horizontal.
+> > (E) só a política econômica anunciada afeta o produto.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Para Lucas os ==preços são flexíveis==: a empresa não segura preço nenhum. A OA sobe no curto prazo porque o fornecedor ==lê mal== o que está acontecendo: vê bem o preço do que ==produz== e mal o dos ==outros bens==, e confunde alta geral com alta do seu produto (==assimetria de informação==). ==Rigidez== é a explicação keynesiana.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Palavra na alternativa | É Lucas? |
+> > > | --- | --- |
+> > > | rígidos, não reajustam de imediato | não (keynesiana) |
+> > > | poder de mercado | não |
+> > > | informação perfeita | não (dá OA vertical) |
+> > > | flexíveis + acompanha mal os outros preços | sim |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente: no CD5 (mesmo dia) você marcou rigidez/poder de mercado, agora rigidez de novo. Regra de bolso: viu "rígido", risque como Lucas.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Resumo no cofre (Estratégia, cap. 16, p. 58): "Para Lucas (novo-clássico), a OA positivamente inclinada não vem de rigidez: os preços são flexíveis (...) A inclinação vem da assimetria de informação: o fornecedor acompanha de perto o preço do que produz e de longe o dos bens que consome".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Macro Economia#- Oferta e Demanda Agregada.]] (`MATERIAS/P1 - Macro Economia.md:860`) · grifei em vermelho "preços são flexíveis" · reincidência (CD5)
+> > > **Fonte:** cofre `MATERIAS/P1 - Macro Economia.md:860` (p. 58)
+>
+> > [!question]- 11/11 · Macroeconomia · Treino de expectativas racionais (estilo FCC, item ilustrativo, sem lastro de prova) — política antecipada não altera o produto real
+> > Para Lucas, com expectativas racionais, uma política monetária expansionista plenamente antecipada pelos agentes
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">eleva o produto real no curto prazo.</mark>
+> > (B) eleva o produto real no longo prazo.
+> > (C) eleva o desemprego.
+> > (D) torna a OA horizontal.
+> > (E) <mark style="background:#affad1">não altera o produto real no curto prazo.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Com ==expectativas racionais== os agentes usam toda a informação. Se a expansão é ==antecipada==, eles já ajustam preços e salários antes: ninguém é surpreendido, e o ==produto real não muda==, nem no curto prazo. Só a ==surpresa== (alteração ==não antecipada==) mexe no produto. É a mesma ideia da OA de Lucas: o produtor só produz mais quando se engana sobre os preços.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Política | Expectativas adaptativas | Expectativas racionais (Lucas) |
+> > > | --- | --- | --- |
+> > > | antecipada | pode mover o produto no curto prazo | não move o produto |
+> > > | não antecipada | move | move (só no curto prazo) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Curto prazo" puxa para "a moeda mexe no produto" (raciocínio keynesiano ou adaptativo). Em Lucas, o filtro é antecipada × surpresa, não curto × longo. Foi chute (?).
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Resumo no cofre (Estratégia, cap. 16, p. 19–20): "Versão de Robert Lucas: os agentes otimizam, usam todas as informações e não sofrem de ilusão monetária (...) só alterações não antecipadas alteram o produto real no curto prazo".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Macro Economia#- Curva de Phillips.]] (`MATERIAS/P1 - Macro Economia.md:1152`) · grifei em vermelho "só alterações não antecipadas alteram o produto real no curto prazo"
+> > > **Fonte:** cofre `MATERIAS/P1 - Macro Economia.md:1152` (p. 20)
+>
+> > [!question]- 11/11 · Macroeconomia · Treino de expectativas racionais (estilo FCC, item ilustrativo, sem lastro de prova) — agentes usam toda a informação; só o não antecipado move o produto (reincidente)
+> > Segundo a versão de Lucas, com expectativas racionais, está correto afirmar:
+> >
+> > (A) a política monetária antecipada eleva o produto real no curto prazo, e a não antecipada eleva só os preços.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">os agentes não usam toda a informação disponível ao formar suas expectativas.</mark>
+> > (C) o compromisso crível do governo com o controle da inflação torna mais caro combatê-la.
+> > (D) <mark style="background:#affad1">só as alterações não antecipadas de política alteram o produto real no curto prazo.</mark>
+> > (E) os agentes sofrem de ilusão monetária no curto prazo.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Nas ==expectativas racionais== os agentes ==usam todas as informações== e ==não sofrem ilusão monetária==: por isso a política ==antecipada== não engana ninguém e ==só a não antecipada== mexe no produto real no curto prazo. A B contaminou com a ==OA de Lucas==: lá o problema é ==informação assimétrica sobre preços== (o produtor vê mal os outros preços), não agentes que deixam de usar a informação que têm.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Ideia de Lucas | O que diz |
+> > > | --- | --- |
+> > > | expectativas racionais | usam toda a informação disponível; política antecipada não move o produto |
+> > > | OA de Lucas | a informação sobre os outros preços é imperfeita; a surpresa nos preços move o produto |
+> > > | ligação | só o que não foi antecipado (a surpresa) tira o produto do lugar |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Contaminação entre duas ideias do mesmo autor: "informação imperfeita" (OA) virou "não usam toda a informação" (falso para expectativas racionais). Reincidente: no lote 7 errou o mesmo conceito (antecipada move o produto).
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Resumo no cofre (Estratégia, cap. 16, p. 19–20): "Versão de Robert Lucas: os agentes otimizam, usam todas as informações e não sofrem de ilusão monetária. Se acreditam que o governo está comprometido com o controle da inflação, o custo de combatê-la é muito menor, e só alterações não antecipadas alteram o produto real no curto prazo".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Macro Economia#- Curva de Phillips.]] (`MATERIAS/P1 - Macro Economia.md:1152`) · grifei em vermelho "usam todas as informações" · reincidência (lote 7)
+> > > **Fonte:** cofre `MATERIAS/P1 - Macro Economia.md:1152` (p. 19–20)
 
 ### 08/11
 

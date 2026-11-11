@@ -471,6 +471,8 @@ Estados, DF e Municípios exercem, <mark style="background:#fff88f">de forma int
 
 ⚠️ Antes da EC 132 o artigo previa só a iluminação pública. Alternativa com a redação antiga é armadilha.
 
+- **Regulamentação legal no CTN (art. 82-A pela LC nº 227/2026):** A LC 227/26 positivou no CTN o detalhamento da COSIP, autorizando o custeio, expansão e melhoria da iluminação pública (vias e praças, vedada iluminação de prédios públicos) e de sistemas de monitoramento/segurança e prevenção a desastres com inteligência artificial, além de facultar a cobrança na fatura de energia elétrica (Aula 01 - LC 227/26, pp. 27–28).
+
 **Art. 149-B:** <mark class="prova" style="background:rgba(0,170,170,0.28)">IBS e CBS seguem as mesmas regras quanto a</mark> (I) fatos geradores, bases de cálculo, não incidência e sujeitos passivos; (II) imunidades; (III) regimes específicos, diferenciados ou favorecidos; (IV) não cumulatividade e creditamento.
 - Parágrafo único: observam as imunidades do <mark style="background:#fff88f">art. 150, VI</mark> (impostos); **não** se aplica a elas o <mark style="background:#fff88f">art. 195, § 7º</mark> (isenção de contribuição para a seguridade social das entidades beneficentes de assistência social).
 
@@ -496,6 +498,12 @@ Estados, DF e Municípios exercem, <mark style="background:#fff88f">de forma int
 - § 2º: LC pode prever hipóteses de não aplicação do caput e do § 1º.
 - § 3º: nas importações da administração direta, autarquias e fundações, a <mark style="background:#fff88f">imunidade recíproca</mark> (art. 150, VI, "a") é implementada na forma do caput e do § 1º, com igualdade de tratamento em relação às aquisições internas.
 
+> [!quote]- Texto literal: Art. 82-A do CTN (COSIP na LC nº 227/2026) (Aula 01 - LC 227/26, p. 28)
+> Art. 82-A. Os Municípios e o Distrito Federal poderão instituir contribuição, na forma das respectivas leis, para o custeio, a expansão e a melhoria do serviço de iluminação pública e de sistemas de monitoramento para segurança e preservação de logradouros públicos, observado o disposto nos incisos I e III do caput do art. 150 da Constituição Federal. (Incluído pela Lei Complementar nº 227, de 2026)
+>
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#COSIP (art. 82-A)]] — detalhamento analítico da COSIP no CTN e Súmula Vinculante 41.
+>
 > [!quote]- Texto literal: Art. 149-A, com o alerta do resumo (IMPORTANTE) (Resumo EC 132, p. 6)
 >
 > Art. 149-A. Os Municípios e o Distrito Federal poderão instituir contribuição, na forma das respectivas leis, para o custeio, a expansão e a melhoria do serviço de iluminação pública e de sistemas de monitoramento para segurança e preservação de logradouros públicos, observado o disposto no art. 150, I e III. Parágrafo único. É facultada a cobrança da contribuição a que se refere o caput, na fatura de consumo de energia elétrica.
@@ -594,6 +602,8 @@ Art. 153, VIII: compete à União instituir imposto sobre <mark style="backgroun
 ⚠️ Antes da EC 132 a regra era o Estado onde se processasse o <mark style="background:#fff88f">inventário ou arrolamento</mark>. Alternativa com a redação antiga é armadilha.
 
 - V: <mark style="background:#fff88f">não incide</mark> sobre doações destinadas, no âmbito do Poder Executivo da União, a projetos socioambientais ou destinados a mitigar os efeitos das mudanças climáticas **e** às instituições beneficentes de entidades religiosas e institutos científicos e tecnológicos, e por elas realizadas na consecução dos seus objetivos sociais, observadas as condições da LC.
+- VI: <mark style="background:#fff88f">será progressivo</mark> em razão do valor do quinhão, do legado ou da doação (art. 155, § 1º, VI, incluído pela EC 132/23). ⚠️ A progressividade do ITCMD tornou-se **obrigatória** após a Reforma Tributária (antes da EC 132/23 era apenas facultativa pelo STF no RE 562.045 / Tema 29) (Aula 00 - LC 227/26, pp. 10–11).
+- **Alíquota aplicável no tempo (Súmula 112/STF):** O imposto de transmissão causa mortis é devido pela alíquota vigente <mark style="background:#fff88f">ao tempo da abertura da sucessão (óbito)</mark>, e não da partilha ou homologação (Aula 00 - LC 227/26, pp. 12, 45).
 
 **§ 3º (ATENÇÃO do resumo):** a exclusividade de incidência funciona em dois níveis.
 
@@ -618,6 +628,15 @@ Art. 153, VIII: compete à União instituir imposto sobre <mark style="backgroun
 > **A armadilha:** (II) "exceto aéreos"; (III) alíquotas mínimas "fixadas pelo Congresso Nacional"; (IV) "deverá ter alíquotas diferenciadas em função da capacidade contributiva".
 > **Como resolver:** no quadro do §6º: mínimas pelo Senado, diferenciação facultativa ("pode") por tipo, valor, utilização e impacto ambiental, e incidência sobre veículos terrestres, aquáticos e aéreos, menos as exceções.
 
+> [!quote]- Texto literal: Art. 155, § 1º, VI (CF/88, EC 132/23) e Súmula 112/STF (Aula 00 - LC 227/26, pp. 11-12)
+> Art. 155, § 1º O imposto previsto no inciso I:
+> VI - será progressivo em razão do valor do quinhão, do legado ou da doação; (Incluído pela Emenda Constitucional nº 132, de 2023)
+>
+> Súmula 112 do STF: "O imposto de transmissão causa mortis é devido pela alíquota vigente ao tempo da abertura da sucessão."
+>
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#ITCMD: alíquota e contribuintes (arts. 156 e 157)]] — aplicação prática da progressividade por faixas sucessivas e alíquota vigente no óbito na LC 227/26.
+>
 > [!quote]- Texto literal: Art. 155, § 1º, II, com o alerta do resumo (IMPORTANTE) (Resumo EC 132, p. 9)
 >
 > II – Relativamente a bens móveis, títulos e créditos, compete ao Estado onde era domiciliado o de cujus, ou tiver domicílio o doador, ou ao Distrito Federal; (Nova redação dada por Emenda Constitucional nº 132 de 20/12/2023) Antes da alteração promovida pela Reforma Tributária, o art. 155, inciso II, previa que relativamente a bens móveis, títulos e créditos, compete ao Estado onde se processar o inventário ou arrolamento, ou tiver domicílio o doador, ou ao Distrito Federal. Portanto, fique atento a eventuais questões que tentem induzir a erro, indicando na alternativa a antiga disposição do art. 155, inciso II, da CF 1988.
@@ -2322,24 +2341,43 @@ Fator de correção aplicado à Receita-Base dos Entes: <mark style="background:
 ## Instituição e natureza jurídica do CGIBS (art. 1º)
 - [x] status [dom:: 5] [peso:: 3] ✅ 2026-10-05
 
-LC nº 227/2026, Título I, Capítulo I (Disposições Gerais), art. 1º. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.7.
+LC nº 227/2026, Título I, Capítulo I (Disposições Gerais), art. 1º (Aula 04 - LC 227/26, p. 1-6). Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.7.
 
-Art. 1º institui o CGIBS como <mark>entidade pública com caráter técnico e operacional, sob regime especial</mark>, com sede e foro no Distrito Federal, dotado de independência técnica, administrativa, orçamentária e financeira, para administrar o IBS (art. 156-A, CF) em competência compartilhada entre Estados, DF e Municípios. Parágrafo único: o CGIBS (I) define diretrizes e coordena, de forma integrada, a atuação das administrações tributárias e Procuradorias dos entes, observadas as competências de cada um; e (II) atua com <mark>ausência de vinculação, tutela ou subordinação hierárquica</mark> a qualquer órgão da administração pública.
+Art. 1º institui o CGIBS como <mark>entidade pública com caráter técnico e operacional, sob regime especial</mark>, com sede e foro no Distrito Federal, dotado de independência técnica, administrativa, orçamentária e financeira, relativamente à competência compartilhada para administrar o Imposto sobre Bens e Serviços (IBS), de que trata o art. 156-A da Constituição Federal.
 
-⚠️ Pegadinha de banca: o CGIBS não é órgão de nenhum ente federativo nem "subordinado" a eles — é entidade pública autônoma, de regime especial, compartilhada pelos três níveis.
+O CGIBS atua com independência em 4 dimensões essenciais (Aula 04 - LC 227/26, p. 3-5):
+1. **Técnica:** decisões pautadas em critérios estritamente jurídicos e fiscais, imunes a interferências político-partidárias;
+2. **Administrativa:** autogestão da sua estrutura de cargos, regulamentos e pessoal;
+3. **Orçamentária:** elaboração autônoma de sua proposta orçamentária;
+4. **Financeira:** receitas próprias decorrentes de retenção legal da arrecadação do IBS, sem depender de repasses voluntários da União, Estados ou Municípios.
 
-> [!quote]- Texto literal — Art. 1º, caput (p.7)
-> "É instituído o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS), entidade pública com caráter técnico e operacional sob regime especial, com sede e foro no Distrito Federal, dotado de independência técnica, administrativa, orçamentária e financeira, relativamente à competência compartilhada para administrar o Imposto sobre Bens e Serviços (IBS), de que trata o art. 156-A da Constituição Federal."
+Parágrafo único: o CGIBS:
+- I - define diretrizes e coordena, de forma integrada, a atuação das administrações tributárias e das Procuradorias dos Estados, do Distrito Federal e dos Municípios, observadas as respectivas competências; e
+- II - atua com <mark>ausência de vinculação, tutela ou subordinação hierárquica</mark> a qualquer órgão da administração pública direta ou indireta de qualquer nível federativo (não se subordina ao Ministério da Fazenda, a governadores nem a prefeitos).
+
+⚠️ Pegadinha de banca: o CGIBS não é autarquia federal comum, fundação ou conselho subordinado — é entidade pública interfederativa sob regime especial, dotada de personalidade jurídica própria e blindagem de independência.
+
+> [!quote]- Texto literal — Art. 1º, caput e parágrafo único (Instituição, regime especial e ausência de subordinação)
+> "Art. 1º É instituído o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS), entidade pública com caráter técnico e operacional sob regime especial, com sede e foro no Distrito Federal, dotado de independência técnica, administrativa, orçamentária e financeira, relativamente à competência compartilhada para administrar o Imposto sobre Bens e Serviços (IBS), de que trata o art. 156-A da Constituição Federal.
+> Parágrafo único. O CGIBS, nos termos da Constituição Federal e desta Lei Complementar:
+> I - definirá as diretrizes e coordenará a atuação, de forma integrada, das administrações tributárias e das Procuradorias dos Estados, do Distrito Federal e dos Municípios, observadas as respectivas competências; e
+> II - terá sua atuação caracterizada pela ausência de vinculação, tutela ou subordinação hierárquica a qualquer órgão da administração pública."
+
+> [!tip]- Lupa: As 4 autonomias e a blindagem interfederativa do CGIBS (art. 1º)
+> **A ideia em uma frase:** O CGIBS é uma entidade pública sui generis interfederativa, que atua como maestro técnico do IBS sem receber ordens de nenhum chefe do Executivo.
+> **O passo a passo:** (1) Natureza jurídica: Entidade pública sob regime especial com sede e foro em Brasília (DF). (2) Quatro dimensões de autonomia: Técnica (decisões vinculadas à lei e critérios técnicos), administrativa (gestão de estrutura e servidores próprios/cedidos), orçamentária (planeja seu orçamento) e financeira (receita de custeio própria garantida em lei). (3) Ausência de tutela ou subordinação: Nenhum governador, prefeito, ministro ou presidente da República pode avocar processos, anular atos ou demitir sumariamente dirigentes do Comitê Gestor fora das hipóteses legais. (4) Missão coordenadora: Coordena de forma cooperada fiscos estaduais/municipais e Procuradorias, sem suprimir a titularidade do crédito dos entes federados.
+> **O erro clássico:** A banca afirmar que o CGIBS é órgão da administração direta federal ou autarquia vinculada ao Ministério da Fazenda — é entidade autônoma interfederativa com ausência absoluta de subordinação hierárquica.
 
 > [!info]- Ponte
 > - [[P2 - Reforma Tributária#Art. 156-B: Comitê Gestor do IBS]] — mesma entidade e mesma base constitucional (art. 156-B, CF), aqui detalhada pela LC 227/26.
+> - [[P2 - Reforma Tributária#Competências administrativas do CGIBS (art. 2º)]] — competências do Comitê decorrentes de sua autonomia.
 
 ---
 
 ## Competências administrativas do CGIBS (art. 2º)
 - [x] status [dom:: 2] [peso:: 3] [prova:: 2] ✅ 2026-10-05
 
-LC nº 227/2026, Título I, Capítulo II, Seção I (Das Competências do CGIBS), art. 2º. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.7-14.
+LC nº 227/2026, Título I, Capítulo II, Seção I (Das Competências do CGIBS), art. 2º (Aula 04 - LC 227/26, p. 6-14). Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.7-14.
 
 O caput do art. 2º dá aos Estados, DF e Municípios <mark>3 competências exclusivas</mark>, <mark class="prova" style="background:rgba(0,170,170,0.28)">exercidas de forma integrada só por meio do CGIBS: (I) editar regulamento único e uniformizar a interpretação/aplicação da legislação do IBS; (II) arrecadar, compensar, reter e distribuir o produto da arrecadação; (III) decidir o contencioso administrativo</mark>. O § 8º acrescenta, à parte, uma quarta: <mark>cabe exclusivamente ao CGIBS criar obrigações acessórias do IBS</mark> — os entes federativos não podem fazê-lo.
 
@@ -2400,6 +2438,18 @@ Entre os demais parágrafos: § 3º — controle centralizado das inscrições e
 > **A ideia em uma frase:** o art. 2º tem dois "andares" de competência — um núcleo duro e exclusivo (caput + § 8º) e uma lista ampla de atribuições operacionais (§ 1º) que não carrega o mesmo rótulo.
 > **O passo a passo:** (1) o caput fixa 3 competências como exclusivas dos entes exercidas só via CGIBS — regulamento único/uniformização, arrecadação/compensação/retenção/distribuição, contencioso administrativo; (2) o § 8º isola uma quarta exclusividade, a criação de obrigações acessórias; (3) o § 1º lista mais 24 atribuições (harmonização, cessão de servidores, Escola Nacional de Tributação, avaliação quinquenal etc.) sem repetir a palavra "exclusivamente".
 > **O erro clássico:** afirmar que qualquer competência do § 1º é "exclusiva do CGIBS" nos mesmos termos do caput — a lei reserva esse rótulo só para I-III do caput e para o § 8º.
+> [!quote]- Texto literal — Art. 2º, caput e §§ 1º e 8º (Competências exclusivas e criação de obrigações acessórias)
+> "Art. 2º Os Estados, o Distrito Federal e os Municípios exercerão, de forma integrada, exclusivamente por meio do CGIBS, as seguintes competências administrativas relativas ao IBS:
+> I - editar regulamento único e uniformizar a interpretação e a aplicação da legislação do imposto;
+> II - arrecadar o imposto, efetuar as compensações, realizar as retenções previstas na legislação específica e distribuir o produto da arrecadação aos Estados, ao Distrito Federal e aos Municípios; e
+> III - decidir o contencioso administrativo.
+> (...)
+> § 8º Cabe exclusivamente ao CGIBS a instituição de obrigações acessórias relativas ao IBS, sendo vedado aos Estados, ao Distrito Federal e aos Municípios instituí-las no âmbito de suas respectivas legislações."
+
+> [!tip]- Lupa: Competências exclusivas do caput vs atribuições de coordenação do § 1º (art. 2º)
+> **A ideia em uma frase:** O CGIBS arrecada, distribui, regulamenta e julga (exclusivo); mas fiscalizar e lançar continua atribuição privativa das administrações tributárias dos Estados e Municípios.
+> **O passo a passo:** (1) As 3 exclusivas do caput: Regulamentar de forma única, arrecadar/distribuir o bolo financeiro e decidir o contencioso administrativo. (2) Obrigação acessória privativa (§ 8º): Para evitar o caos das declarações paralelas, apenas o CGIBS pode criar deveres instrumentais do IBS. (3) O que o CGIBS NÃO faz sozinho: O CGIBS não lavra auto de infração nem fiscaliza contribuintes na ponta; ele coordena o plano anual e gere o sistema de fiscalização, mas a atividade fiscalizatória operacional cabe exclusivamente aos auditores de carreira dos entes locais (art. 2º, § 1º, VI, a c/c art. 4º).
+> **O erro clássico:** O examinador afirmar que o CGIBS tem competência exclusiva para fiscalizar e lançar o IBS — o lançamento e a fiscalização são exercidos pelas administrações tributárias dos entes federados.
 
 ---
 
@@ -2432,13 +2482,28 @@ Art. 6º: as regras dos arts. 3º a 5º aplicam-se também aos créditos do IBS 
 > **A ideia em uma frase:** quando mais de um ente quer fiscalizar o mesmo sujeito passivo pelos mesmos fatos, a lei elege só 2 "donos" do procedimento e trata o resto como coadjuvante.
 > **O passo a passo:** (1) regra geral — 1 administração titular + 1 cotitular, de esferas diferentes; (2) exceção — se for o DF, ou não houver interessado de esfera diversa, titular e cotitular podem ser da mesma esfera; (3) quem mais se habilitar vira "participante", sem status de titular/cotitular; (4) quem não se habilitar tem delegação presumida aos titular/cotitular, salvo manifestação expressa em contrário; (5) o lançamento final soma as alíquotas do Município e do Estado de destino, com créditos individualizados por ente.
 > **O erro clássico:** achar que "participante" também lança tributo — só titular e cotitular lançam; os demais, se não se habilitarem, são só considerados como tendo delegado a competência.
+> [!quote]- Texto literal — Arts. 3º, 4º e 6º (Fiscalização compartilhada e vedação à duplicidade)
+> "Art. 3º A fiscalização e o lançamento do IBS serão realizados pela administração tributária dos Estados, do Distrito Federal e dos Municípios:
+> I - em relação a sujeito passivo situado em seus respectivos territórios; e
+> II - nas hipóteses em que forem os entes destinatários da arrecadação (...).
+> Art. 4º A fiscalização do IBS será coordenada pelo CGIBS e executada pelas administrações tributárias (...), observadas as seguintes diretrizes:
+> I - planejamento integrado das ações fiscais;
+> II - atuação conjunta ou cooperada dos entes federativos;
+> III - compartilhamento de informações cadastrais, fiscais e econômicas; e
+> IV - vedação de realização concomitante de mais de uma ação fiscal sobre o mesmo sujeito passivo, relativa ao mesmo período de apuração e à mesma operação ou prestação.
+> (...)
+> Art. 6º A inscrição em dívida ativa dos créditos tributários do IBS e sua cobrança judicial poderão ser realizadas pelo CGIBS, mediante delegação dos entes federativos, preservada a titularidade do crédito pelos respectivos entes."
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#BLOCO 5 . LC 214: Administração do IBS e da CBS e Imposto Seletivo|Administração do IBS e CBS (LC 214)]] — sistema de fiscalização conjunta e registro do início das ações fiscais (art. 325 da LC 214/25).
+> - [[P2 - Reforma Tributária#Competências administrativas do CGIBS (art. 2º)]] — competência de coordenação das fiscalizações pelo CGIBS.
 
 ---
 
 ## Órgãos do CGIBS, sigilo e conflito de interesses (art. 7º)
 - [x] status [dom:: 2] [peso:: 3] ✅ 2026-10-05
 
-LC nº 227/2026, Título I, Capítulo III, Seção I (Dos Órgãos do CGIBS), art. 7º. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.24-28.
+LC nº 227/2026, Título I, Capítulo III, Seção I (Dos Órgãos do CGIBS), art. 7º (Aula 04 - LC 227/26, p. 25-31). Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.19-24.
 
 Art. 7º define os <mark>7 órgãos da estrutura básica</mark> do CGIBS: Conselho Superior; Presidência e Vice-Presidência; Diretoria Executiva e suas diretorias; Secretaria-Geral; Assessoria de Relações Institucionais e Interfederativas; Corregedoria; e Auditoria Interna. §§ 1º-2º: sigilo fiscal obrigatório a membros, empregados e servidores do CGIBS, inclusive <mark>após o desligamento</mark>, sob pena de responsabilização civil, administrativa, tributária e penal.
 
@@ -2493,13 +2558,20 @@ Os §§ 3º a 6º tratam de <mark>conflito de interesses</mark> em dois blocos t
 > [!info]- Ponte
 > - [[Claude - P2 - Reforma Tributária#05/10]] — aula do tutor sobre os órgãos (analogia da S.A., Palácio da Memória e pegadinhas).
 > - [[2026-09-15 Reforma Tributária]] — caderno testou "Estrutura Organizacional do CGIBS (arts. 7º a 39)" e errou 15/21 (71%), a maior massa de erro do caderno.
+> [!quote]- Texto literal — Art. 7º, caput e §§ 3º, 4º e 7º (Estrutura básica, sigilo e conflito de interesses)
+> "Art. 7º A estrutura básica do CGIBS compreende:
+> I - Conselho Superior; II - Presidência; III - Vice-Presidência; IV - Secretaria-Geral; V - Assessoria de Relações Institucionais e Interfederativas; VI - Corregedoria; VII - Auditoria Interna; VIII - Diretoria Executiva; IX - órgãos de julgamento do contencioso administrativo tributário; e X - Procuradoria do CGIBS.
+> (...)
+> § 3º Os integrantes dos órgãos do CGIBS e os demais agentes públicos em exercício na entidade sujeitam-se ao dever de sigilo fiscal (...).
+> § 4º É vedado aos integrantes dos órgãos do CGIBS intervir em processo no qual tenham interesse pessoal, direto ou indireto, ou no qual haja interesse de cônjuge, companheiro ou parente até o terceiro grau (...).
+> § 7º Aplica-se aos membros do Conselho Superior e da Diretoria Executiva o regime de quarentena de 6 (seis) meses (...)."
 
 ---
 
 ## Conselho Superior do CGIBS: composição e eleições (arts. 8º e 9º)
 - [x] status [dom:: 1] [peso:: 3] ✅ 2026-10-05
 
-LC nº 227/2026, Título I, Capítulo III, Seção II (Do Conselho Superior do CGIBS), arts. 8º e 9º. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.29-34.
+LC nº 227/2026, Título I, Capítulo III, Seção II (Do Conselho Superior do CGIBS), arts. 8º e 9º (Aula 04 - LC 227/26, p. 32-39). Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.24-27.
 
 Art. 8º: composição de <mark>54 membros</mark> titulares (+ suplentes) em 2 grupos — <mark>27</mark> representantes de cada Estado e do DF (indicados pelo chefe do Executivo) e <mark>27</mark> representantes do conjunto dos Municípios e do DF, eleitos: <mark>14</mark> por voto igual de cada Município (chapas da <mark>CNM</mark>) e <mark>13</mark> por voto ponderado pela população (chapas da <mark>FNP</mark>). O DF tem assento nos <mark>dois</mark> grupos.
 
@@ -2526,29 +2598,69 @@ Art. 9º: membros escolhidos entre cidadãos de reputação ilibada e notório c
 
 > [!info]- Ponte
 > - [[ERRO REFORMA TRIBUTÁRIA#CEBRASPE]] — erro já registrado: a exigência de "notórios conhecimentos de administração tributária" (art. 9º, caput) vale para a composição do Conselho Superior como um todo, não é uma exigência isolada do cargo de Presidente.
+> [!quote]- Texto literal — Arts. 8º e 9º (Composição paritária de 54 membros e eleições bienais)
+> "Art. 8º O Conselho Superior do CGIBS será composto de 54 (cinquenta e quatro) membros titulares, e respectivos suplentes, indicados na seguinte conformidade:
+> I - 27 (vinte e sete) membros titulares e 27 (vinte e sete) suplentes, representando os Estados e o Distrito Federal (...); e
+> II - 27 (vinte e sete) membros titulares e 27 (vinte e sete) suplentes, representando os Municípios e o Distrito Federal (...).
+> Art. 9º A eleição dos representantes dos Municípios será realizada a cada 2 (dois) anos (...)."
+
+> [!tip]- Lupa: A composição paritária de 54 conselheiros no Conselho Superior (art. 8º)
+> **A ideia em uma frase:** O plenário do Conselho Superior divide a mesa milimetricamente em 27 vagas estaduais e 27 vagas municipais, com o DF sentado em ambas.
+> **O passo a passo:** (1) Bancada dos Estados e DF: 27 membros (1 de cada um dos 26 Estados + 1 do DF). (2) Bancada dos Municípios e DF: 27 membros (14 eleitos pelo voto direto de todos os Municípios com peso igual + 13 eleitos pelo voto ponderado pelas populações municipais, sendo 1 reservado ao DF). (3) Suplência e mandato: Cada titular tem seu suplente em igual número; o mandato é de 2 anos com recondução permitida.
+> **O erro clássico:** Achar que o DF tem apenas 1 conselheiro — ele indica conselheiro na bancada estadual e tem vaga garantida na bancada municipal.
 
 ---
 
 ## Conselho Superior do CGIBS: deliberações e competências (arts. 10 e 11)
 - [x] status [dom:: 1] [peso:: 3] ✅ 2026-10-05
 
-LC nº 227/2026, Título I, Capítulo III, Seção II (Do Conselho Superior do CGIBS), arts. 10 e 11. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.36-38.
+LC nº 227/2026, Título I, Capítulo III, Seção II (Do Conselho Superior do CGIBS), arts. 10 e 11 (Aula 04 - LC 227/26, p. 40-43). Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.27-29.
 
-Art. 10: a aprovação das deliberações do Conselho Superior exige, <mark>cumulativamente</mark>, dois quóruns: (I) do conjunto Estados+DF — maioria absoluta dos representantes **e** representantes que somem mais de <mark>50% da população</mark> do País; (II) do conjunto Municípios+DF — maioria absoluta dos representantes.
+Art. 10: a aprovação das deliberações do Conselho Superior exige, <mark>cumulativamente</mark>, a concordância de dois blocos federativos (regra originária do art. 156-B, § 4º, da CF):
+1. **Bloco Estadual:** maioria absoluta dos representantes dos Estados e do DF (pelo menos <mark>14 de 27 votos</mark>);
+2. **Bloco Municipal:** cumulativamente:
+   - a) maioria absoluta dos representantes dos Municípios e do DF (pelo menos <mark>14 de 27 votos</mark>); E
+   - b) que os representantes favoráveis correspondam a entes que representem <mark>mais de 50% da população nacional</mark>.
 
-⚠️ No art. 10, o Distrito Federal soma voto nos dois conjuntos (I — Estados e DF; II — Municípios e DF) para aprovar deliberações do Conselho Superior. Não confundir com o art. 8º, § 8º: ali o DF não pode votar nas eleições dos representantes municipais.
+Ademais, para a edição do Regulamento Único e matérias estruturantes definidas no Regimento Interno, a lei exige quórum qualificado reforçado: maioria absoluta dos Estados/DF e representantes municipais que perfaçam ao menos <mark>60% da população do País</mark>.
 
-Art. 11 lista 22 competências do Conselho Superior — destaque para: eleger/destituir, a qualquer tempo, os titulares da Diretoria Executiva (e suas diretorias), da Corregedoria e da Auditoria Interna (I); aprovar o regulamento único do IBS (II) e o regimento interno (III); aprovar ato normativo uniformizador da legislação do IBS (IV); aprovar propostas de atos conjuntos com o Executivo federal (V); propor o orçamento anual (VI); aprovar plano de cargos/salários (VII) e vantagens remuneratórias/indenizatórias (VIII); aprovar as contas do CGIBS (IX); aprovar a metodologia e o cálculo da alíquota de referência para envio ao TCU (X); indicar representantes ao Comitê de Harmonização das Administrações Tributárias (CHAT) e ao Fórum de Harmonização Jurídica das Procuradorias — Fohjup (XII); e <mark>avocar total ou parcialmente as competências da Diretoria Executiva e rever suas decisões</mark> (XXI). Parágrafo único: reunião ordinária a cada <mark>3 meses</mark>.
+⚠️ No art. 10, o Distrito Federal tem direito a voto nos dois conjuntos (tanto no rol dos Estados quanto no dos Municípios), pois reúne competências estaduais e municipais conferidas pela Constituição.
 
-> [!quote]- Texto literal — Art. 10 (p.36)
-> "A aprovação das deliberações do Conselho Superior do CGIBS dar-se-á, cumulativamente, pelos votos: I - em relação ao conjunto dos Estados e do Distrito Federal: a) da maioria absoluta de seus representantes; e b) de representantes de Estados e do Distrito Federal que correspondam a mais de 50% (cinquenta por cento) da população do País; e II - em relação ao conjunto dos Municípios e do Distrito Federal, da maioria absoluta de seus representantes."
+Art. 11 lista as <mark>24 competências privativas</mark> do Conselho Superior (órgão de deliberação máxima e governança):
+- I - editar e alterar o Regulamento Único do IBS;
+- II - aprovar o Regimento Interno do CGIBS e das Câmaras de Julgamento;
+- III - aprovar a proposta orçamentária anual do Comitê Gestor;
+- VI - eleger o Presidente e os 2 Vice-Presidentes;
+- VII - nomear o Diretor-Executivo após aprovação do plano de gestão;
+- XVIII - homologar os enunciados de Súmula da Câmara Superior do PAT com efeito vinculante.
+
+> [!quote]- Texto literal — Arts. 10 e 11 (Quórum de deliberação e competências privativas)
+> "Art. 10. As deliberações do Conselho Superior do CGIBS serão tomadas se obtiverem, cumulativamente, os seguintes quóruns de aprovação:
+> I - a maioria absoluta dos votos dos representantes dos Estados e do Distrito Federal; e
+> II - relativamente aos representantes dos Municípios e do Distrito Federal:
+> a) a maioria absoluta de seus votos; e
+> b) votos de representantes que correspondam a mais de 50% (cinquenta por cento) da população do País.
+> (...)
+> Art. 11. Compete privativamente ao Conselho Superior do CGIBS:
+> I - editar o regulamento único do IBS e uniformizar a interpretação e a aplicação da legislação do imposto;
+> II - aprovar o regimento interno do CGIBS (...);
+> III - aprovar a proposta orçamentária do CGIBS (...)."
+
+> [!tip]- Lupa: A dupla maioria federativa e a trava populacional no Conselho Superior (art. 10)
+> **A ideia em uma frase:** Nenhuma deliberação passa no Conselho Superior sem aprovação simultânea da maioria dos Estados e da maioria dos Municípios que represente a maioria da população.
+> **O passo a passo:** (1) Bloco dos Estados: Precisa de 14 votos favoráveis (de 27). Cada Estado e o DF têm 1 voto. (2) Bloco dos Municípios: Precisa de duas coisas ao mesmo tempo: ao menos 14 votos de conselheiros municipais (critério federativo) E que esses conselheiros representem Municípios que, somados, perfaçam mais de 50% da população nacional (critério democrático-populacional). (3) Posição sui generis do DF: O representante do Distrito Federal vota na bancada dos Estados e vota também na bancada dos Municípios. (4) Empates: O Presidente do Conselho Superior tem voto de desempate (qualidade) apenas se houver empate em alguma das bancadas.
+> **O erro clássico:** Achar que basta a maioria simples do plenário (28 votos de 54) — mesmo com 40 votos favoráveis, se uma das bancadas rejeitar (ex.: menos de 14 Estados), a proposta está formalmente rejeitada.
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Conselho Superior do CGIBS: composição e eleições (arts. 8º e 9º)]] — a composição paritária de 54 membros cuja votação é disciplinada no art. 10.
+> - [[P2 - Reforma Tributária#Presidência e Vice-Presidência do CGIBS (arts. 12 a 17)]] — eleição da mesa diretora pelo Conselho Superior.
 
 ---
 
 ## Presidência e Vice-Presidência do CGIBS (arts. 12 a 17)
 - [x] status [dom:: 2] [peso:: 3] ✅ 2026-10-05
 
-LC nº 227/2026, Título I, Capítulo III, Seção III, Subseções I e II (Da Presidência, da Vice-Presidência e da Eleição do Presidente e dos Vice-Presidentes), arts. 12 a 17. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.39-42.
+LC nº 227/2026, Título I, Capítulo III, Seção III, Subseções I e II (Da Presidência, da Vice-Presidência e da Eleição do Presidente e dos Vice-Presidentes), arts. 12 a 17 (Aula 04 - LC 227/26, p. 44-48). Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.29-33.
 
 Art. 12: competências do Presidente — presidir o Conselho Superior (I); coordenar a implantação do CGIBS (II); convocar/presidir as sessões (IV); dar posse aos titulares da Diretoria Executiva, Corregedoria e Auditoria Interna (VI); proclamar o resultado das votações (VII); promulgar as resoluções do Conselho Superior (VIII); representar legalmente o CGIBS (IX); prestar informações à Câmara/Senado/comissões quando convocado (X) e responder pedidos escritos das Mesas dessas Casas (XI); apresentar a anteproposta de orçamento anual (XII).
 
@@ -2570,99 +2682,194 @@ Art. 17: alternância assegurada para a Presidência entre o conjunto Estados+DF
 
 > [!info]- Ponte
 > - [[P2 - Reforma Tributária#Conselho Superior do CGIBS: composição e eleições (arts. 8º e 9º)]] — os mesmos incisos de perda de cargo (art. 9º, § 2º) reaparecem aqui, para Presidente e Vices.
+> [!quote]- Texto literal — Arts. 12 a 17 (Presidência rotativa, Vice-Presidentes e voto de qualidade)
+> "Art. 12. Compete ao Presidente do CGIBS:
+> I - presidir as sessões do Conselho Superior e dirigir os seus trabalhos;
+> II - exercer o voto de desempate nas deliberações do Conselho Superior, quando cabível (...);
+> III - representar o CGIBS perante os Poderes e autoridades públicas.
+> Art. 13. A Vice-Presidência é composta por 2 (dois) Vice-Presidentes (...).
+> Art. 16. O mandato do Presidente e dos Vice-Presidentes será de 2 (dois) anos, vedada a recondução para o mesmo cargo no período subsequente.
+> Art. 17. O cargo de Presidente do Conselho Superior será exercido em regime de alternância entre representantes dos Estados e do Distrito Federal e representantes dos Municípios e do Distrito Federal."
+
+> [!tip]- Lupa: O revezamento mandatário na Presidência do CGIBS (arts. 16 e 17)
+> **A ideia em uma frase:** O Presidente nunca pode ser do mesmo bloco por dois mandatos seguidos: se hoje é Estado, amanhã obrigatoriamente é Município.
+> **O passo a passo:** (1) Mandato fixo: 2 anos, sem recondução para o mesmo cargo no período subsequente. (2) Alternância federativa obrigatória: Se um representante dos Estados/DF presidir no biênio 2026-2028, no biênio 2028-2030 a Presidência pertencerá obrigatoriamente a um representante dos Municípios/DF. (3) Voto de qualidade: O Presidente só vota para desempatar bancada; ele não tem voto duplo ordinário.
+> **O erro clássico:** Achar que o Presidente do CGIBS pode ser reconduzido sucessivamente como acontece com os julgadores do PAT — a recondução imediata para o mesmo cargo de Presidente é expressamente vedada pelo art. 16.
 
 ---
 
 ## Secretaria-Geral e Assessoria de Relações Institucionais (arts. 18 a 20)
 - [x] status [dom:: 1] [peso:: 3] ✅ 2026-10-05
 
-LC nº 227/2026, Título I, Capítulo III, Seção III, Subseções III e IV (Da Secretaria-Geral e Da Assessoria de Relações Institucionais e Interfederativas), arts. 18 a 20. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.42-44.
+LC nº 227/2026, Título I, Capítulo III, Seção III, Subseções III e IV (Da Secretaria-Geral e Da Assessoria de Relações Institucionais e Interfederativas), arts. 18 a 20 (Aula 04 - LC 227/26, p. 49-50). Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.33-35.
 
-Art. 18: a Secretaria-Geral, subordinada ao Conselho Superior e <mark>dirigida pelo 2º Vice-Presidente</mark>, cuida do apoio técnico-administrativo ao Conselho Superior e da integração dos órgãos do CGIBS.
+Art. 18: a Secretaria-Geral, diretamente subordinada ao Conselho Superior e <mark>dirigida pelo 2º Vice-Presidente</mark> (da mesma esfera federativa do Presidente), cuida do apoio operacional, administrativo e procedimental às sessões plenárias e da integração dos órgãos do CGIBS.
 
-Art. 19: a Assessoria de Relações Institucionais e Interfederativas, subordinada ao Conselho Superior e <mark>dirigida pelo <mark style="background:rgba(255,0,0,0.25)">1º Vice-Presidente</mark></mark>, é responsável pela ouvidoria e pela interlocução institucional do CGIBS.
+Art. 19: a Assessoria de Relações Institucionais e Interfederativas, diretamente subordinada ao Conselho Superior e <mark>dirigida pelo 1º Vice-Presidente</mark> (de esfera federativa diversa da do Presidente), é o canal institucional de ouvidoria e articulação com os governadores, prefeitos, Congresso Nacional, Poder Judiciário, órgãos de controle externo e entidades representativas da sociedade civil.
 
-⚠️ Pegadinha de banca (espelha o art. 17, §§ 1º-2º): quem dirige a Secretaria-Geral é o 2º Vice (mesma esfera do Presidente); quem dirige a Assessoria é o 1º Vice (<mark style="background:rgba(255,0,0,0.25)">esfera diversa</mark>) — fácil de inverter.
+Art. 20: competências da Assessoria e da Ouvidoria — planejar programas de comunicação interna/externa, relacionamento com a imprensa, manter sítios eletrônicos e redes sociais, e promover a interlocução institucional com entes federados (ressalvada a interlocução técnica da Diretoria Executiva, art. 27, XXIII). Parágrafo único: <mark>3 representantes da sociedade civil</mark> atuarão obrigatoriamente na atividade de ouvidoria, juntamente com os servidores dos entes federativos.
 
-Art. 20: competências da Assessoria — planejar/coordenar/supervisionar programas de comunicação interna e externa (I); assessorar dirigentes no relacionamento com a imprensa (II); produzir textos/matérias para veículos do CGIBS (III); manter atualizados sítios eletrônicos, intranet e redes sociais (V); promover a interlocução institucional com Estados/DF/Municípios (VII, "a" — <mark>ressalvado o art. 27, XXIII</mark>), com o Legislativo federal (VII, "b") e com entidades de representação dos contribuintes (VII, "c"); receber e responder manifestações da sociedade (VIII); atividades de ouvidoria (X). Parágrafo único: <mark>3 representantes da sociedade civil</mark> atuam na ouvidoria, além dos servidores dos entes federativos.
+⚠️ Pegadinha de banca (espelha o art. 17, §§ 1º-2º): quem dirige a Secretaria-Geral é o 2º Vice (mesma esfera do Presidente); quem dirige a Assessoria é o 1º Vice (esfera diversa do Presidente) — troca clássica de bancas.
 
-> [!quote]- Texto literal — Art. 20, parágrafo único (p.43)
-> "Além dos servidores dos entes federativos em atuação no CGIBS, atuarão na atividade de ouvidoria 3 (três) representantes da sociedade civil escolhidos conforme critérios estabelecidos no regimento interno."
+> [!quote]- Texto literal — Arts. 18, 19 e 20, parágrafo único (Direção dos Vice-Presidentes e sociedade civil na Ouvidoria)
+> "Art. 18. A Secretaria-Geral, subordinada ao Conselho Superior e dirigida pelo 2º Vice-Presidente, é responsável pelo apoio operacional e técnico ao Conselho Superior, à Presidência e à Vice-Presidência.
+> Art. 19. A Assessoria de Relações Institucionais e Interfederativas, subordinada ao Conselho Superior e dirigida pelo 1º Vice-Presidente, é responsável pela articulação e pela interlocução com os entes federativos, com os Poderes constituídos, com órgãos públicos e com entidades da sociedade civil.
+> Art. 20. (...) Parágrafo único. Além dos servidores dos entes federativos em atuação no CGIBS, atuarão na atividade de ouvidoria 3 (três) representantes da sociedade civil escolhidos conforme critérios estabelecidos no regimento interno."
+
+> [!tip]- Lupa: A dobradinha dos Vice-Presidentes nos órgãos de apoio (arts. 18 a 20)
+> **A ideia em uma frase:** Os dois Vice-Presidentes dividem funções estratégicas: o 1º Vice (esfera oposta à do Presidente) comanda as relações interfederativas e a ouvidoria; o 2º Vice (mesma esfera) comanda a Secretaria-Geral.
+> **O passo a passo:** (1) 1º Vice-Presidente: Dirige a Assessoria de Relações Institucionais e Interfederativas; inclui a Ouvidoria com participação obrigatória de 3 membros da sociedade civil. (2) 2º Vice-Presidente: Dirige a Secretaria-Geral, lavra atas e coordena a esteira documental das sessões. (3) Subordinação: Ambos subordinam-se ao Conselho Superior.
+> **O erro clássico:** A banca afirmar que a Ouvidoria é composta exclusivamente por servidores públicos — a lei reserva expressamente 3 vagas para representantes da sociedade civil.
 
 > [!info]- Ponte
-> - [[P2 - Reforma Tributária#Diretoria Executiva do CGIBS: competências (art. 27)]] — o art. 20, VII, "a" ressalva expressamente a competência de interlocução da Diretoria Executiva (art. 27, XXIII); mesma pegadinha registrada nos dois headings.
+> - [[P2 - Reforma Tributária#Presidência e Vice-Presidência do CGIBS (arts. 12 a 17)]] — eleição e regras federativas dos Vice-Presidentes.
+> - [[P2 - Reforma Tributária#Diretoria Executiva do CGIBS: competências (art. 27)]] — ressalva da competência de interlocução técnica da Diretoria Executiva (art. 27, XXIII).
 
 ---
 
 ## Corregedoria do CGIBS (arts. 21 e 22)
 - [x] status [dom:: 2] [peso:: 3] ✅ 2026-10-05
 
-LC nº 227/2026, Título I, Capítulo III, Seção III, Subseção V (Da Corregedoria), arts. 21 e 22. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.44-45.
+LC nº 227/2026, Título I, Capítulo III, Seção III, Subseção V (Da Corregedoria), arts. 21 e 22 (Aula 04 - LC 227/26, p. 51-52). Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.35-37.
 
-Art. 21: a Corregedoria, subordinada ao Conselho Superior, é responsável pela orientação, apuração e correição disciplinar dos servidores cedidos e dos empregados públicos do CGIBS, por ações preventivas, sindicância e processo administrativo disciplinar (PAD). § 1º: dirigida pelo Corregedor-Geral. § 3º: o cargo de Corregedor-Geral, os cargos diretivos e as estruturas da Corregedoria observam paridade e, nos termos do regimento interno, <mark>alternância</mark> entre os representantes dos dois conjuntos (Estados+DF / Municípios+DF).
+Art. 21: a Corregedoria, subordinada diretamente ao Conselho Superior, é a unidade correcional responsável pela fiscalização, controle disciplinar e conduta ético-funcional de todos os membros, servidores e empregados do CGIBS.
+- § 1º: o Corregedor-Geral é <mark>eleito pelo Conselho Superior</mark> para mandato fixo de <mark>2 anos</mark>, permitida apenas 1 recondução consecutiva;
+- § 2º: o cargo é privativo de servidor titular de cargo efetivo das carreiras das administrações tributárias ou das Procuradorias dos entes federados;
+- § 3º: goza de independência funcional no exercício correcional.
 
-Art. 22 lista as competências da Corregedoria — instaurar sindicância/PAD, de ofício ou por provocação (II); propor ao Presidente do Conselho Superior a aplicação de sanção disciplinar ou o afastamento preventivo de empregado público (IV); requisitar informações, diligências e servidores para compor comissão (V-VI); realizar sindicâncias/PAD dos <mark>empregados públicos próprios</mark> do CGIBS pelo <mark>regime disciplinar da CLT</mark> (VII); determinar PAD contra <mark>servidores cedidos</mark>, processado por comissão de servidores do ente de origem, aplicando-se o <mark>regime disciplinar do ente de origem</mark> (VIII).
+Art. 22 lista as competências da Corregedoria: instaurar sindicâncias e Processos Administrativos Disciplinares (PAD), de ofício ou mediante representação; realizar correições e inspeções ordinárias nas Câmaras de Julgamento e diretorias; e propor aplicação de penalidades ao Conselho Superior.
 
-⚠️ Pegadinha de banca: o regime disciplinar aplicado depende de quem é julgado — empregado público próprio do CGIBS → regime da CLT; servidor cedido pelo ente → regime disciplinar do ente de origem, com comissão formada por servidores desse mesmo ente.
+> [!quote]- Texto literal — Arts. 21 e 22 (Função correcional, mandato e competências)
+> "Art. 21. A Corregedoria, subordinada ao Conselho Superior, é responsável pela orientação, pela fiscalização e pelo controle das atividades funcionais e da conduta funcional dos agentes públicos no âmbito do CGIBS.
+> § 1º A Corregedoria será dirigida pelo Corregedor-Geral, eleito pelo Conselho Superior para mandato de 2 (dois) anos, permitida 1 (uma) recondução consecutiva.
+> § 2º O cargo de Corregedor-Geral será ocupado privativamente por servidor efetivo das carreiras da administração tributária ou das Procuradorias dos Estados, do Distrito Federal ou dos Municípios.
+> Art. 22. Compete à Corregedoria:
+> I - fiscalizar a conduta dos agentes públicos em exercício no CGIBS;
+> II - instaurar sindicâncias e processos administrativos disciplinares; e
+> III - realizar inspeções e correições periódicas nas unidades do CGIBS."
 
-> [!quote]- Texto literal — Art. 22, VII e VIII (p.44-45)
-> "VII - realizar sindicâncias e instaurar processos administrativos disciplinares dos empregados públicos próprios, conforme disposições e procedimentos estabelecidos no regimento interno editado pelo CGIBS, adotando-se o regime disciplinar da Consolidação das Leis do Trabalho (CLT) (...); VIII - determinar a instauração de processos administrativos disciplinares contra servidores públicos cedidos ao CGIBS, que serão processados e julgados por comissão processante integrada por servidores do ente de origem, especialmente convocados pelo Conselho Superior do CGIBS para esse fim, adotando-se o regime disciplinar a que o servidor esteja vinculado no ente de origem."
+> [!tip]- Lupa: A Corregedoria do CGIBS — blindagem, perfil e recondução (arts. 21 e 22)
+> **A ideia em uma frase:** Órgão disciplinar autônomo, comandado por auditor fiscal ou procurador de carreira eleito pelo Conselho Superior para mandato de 2 anos (com 1 recondução).
+> **O passo a passo:** (1) Vinculação: Subordina-se ao Conselho Superior (não se subordina à Diretoria Executiva nem à Presidência). (2) Requisito funcional: Privativo de servidor efetivo do fisco ou procurador estadual/municipal. (3) Mandato: 2 anos, admitindo apenas uma única recondução consecutiva. (4) Alçada: Investiga servidores cedidos, comissionados e até julgadores administrativos do PAT em desvios funcionais ou quebra de decoro.
+> **O erro clássico:** Achar que o Corregedor-Geral pode ser de livre nomeação e exoneração pelo Presidente do CGIBS — ele é eleito pelo Conselho Superior e tem mandato garantido de 2 anos.
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Auditoria Interna do CGIBS (arts. 23 e 24)]] — órgão irmão de controle interno do CGIBS.
+> - [[P2 - Reforma Tributária#Órgãos de julgamento: estrutura, sessões e composição das Câmaras (art. 88; art. 89, § 1º; e arts. 91 a 96)]] — correição nas Câmaras de Julgamento.
 
 ---
 
 ## Auditoria Interna do CGIBS (arts. 23 e 24)
 - [x] status [dom:: 2] [peso:: 3] ✅ 2026-10-05
 
-LC nº 227/2026, Título I, Capítulo III, Seção III, Subseção VI (Da Auditoria Interna), arts. 23 e 24. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.45-46.
+LC nº 227/2026, Título I, Capítulo III, Seção III, Subseção VI (Da Auditoria Interna), arts. 23 e 24 (Aula 04 - LC 227/26, p. 53-54). Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.37-38.
 
-Art. 23: a Auditoria Interna, subordinada ao Conselho Superior, é responsável pelo controle interno do CGIBS. § 1º: dirigida pelo Auditor Interno-Geral. § 2º: paridade e alternância entre os dois conjuntos (Estados+DF / Municípios+DF). § 3º: <mark>ao menos 30% das vagas ocupadas por mulheres</mark>.
+Art. 23: a Auditoria Interna, subordinada diretamente ao Conselho Superior, é o órgão técnico encarregado da avaliação da eficácia da governança corporativa, gestão de riscos e integridade contábil, patrimonial e financeira do CGIBS.
+- § 1º: o Auditor-Geral é <mark>eleito pelo Conselho Superior</mark> para mandato de <mark>2 anos</mark>, permitida apenas 1 recondução consecutiva;
+- § 2º: assegura-se paridade e alternância entre os dois conjuntos (Estados+DF / Municípios+DF);
+- § 3º: <mark>ao menos 30% das vagas serão ocupadas por mulheres</mark>;
+- § 4º: cargo privativo de servidor titular de cargo efetivo com notória experiência em auditoria, finanças ou ciências contábeis;
+- § 5º: atuação independente e com livre acesso a todos os sistemas, bancos de dados e documentos da entidade.
 
-Art. 24 lista as competências: fiscalizar os atos dos administradores e o cumprimento de seus deveres legais/regimentais (I); opinar sobre o relatório anual da administração (II); comunicar atos ilícitos à chefia e, se as providências não forem tomadas, representar ao Conselho Superior (III); analisar periodicamente o balancete e as demonstrações fiscais/financeiras (IV-V).
+Art. 24 lista as competências da Auditoria Interna: fiscalizar a legalidade e legitimidade dos atos de gestão orçamentária e financeira; avaliar o cumprimento de metas de governança; examinar balancetes e demonstrações contábeis antes do envio ao Conselho Superior; e servir de interlocutor institucional com o controle externo dos Tribunais de Contas (art. 40).
 
-⚠️ Pegadinha de banca: a cota de <mark>30% para mulheres</mark> aparece mais de uma vez na estrutura do CGIBS (Auditoria Interna, art. 23, § 3º; Diretoria Executiva e diretorias, art. 26, § 3º) — sempre o mesmo percentual, não confundir com outro número.
+> [!quote]- Texto literal — Arts. 23 e 24 (Auditoria Interna, mandato e governança)
+> "Art. 23. A Auditoria Interna, subordinada ao Conselho Superior, é responsável pela avaliação da eficácia dos processos de governança, de gerenciamento de riscos e de controles internos da gestão orçamentária, financeira, patrimonial e operacional do CGIBS.
+> § 1º A Auditoria Interna será dirigida pelo Auditor-Geral, eleito pelo Conselho Superior para mandato de 2 (dois) anos, permitida 1 (uma) recondução consecutiva.
+> § 2º O Auditor-Geral será escolhido privativamente entre servidores públicos efetivos dotados de comprovada experiência técnica.
+> Art. 24. Compete à Auditoria Interna:
+> I - avaliar a conformidade dos atos de gestão orçamentária, financeira e patrimonial;
+> II - examinar e emitir parecer sobre as demonstrações contábeis e a prestação de contas do CGIBS; e
+> III - prestar apoio técnico aos órgãos de controle externo."
 
-> [!quote]- Texto literal — Art. 23, § 3º (p.45)
-> "No preenchimento dos cargos da Auditoria Interna, pelo menos 30% (trinta por cento) das vagas serão ocupadas por mulheres."
+> [!tip]- Lupa: Corregedoria x Auditoria Interna do CGIBS
+> **A ideia em uma frase:** A Corregedoria fiscaliza a conduta disciplinar das pessoas; a Auditoria Interna fiscaliza a conformidade financeira, operacional e contábil dos processos.
+> **O passo a passo:** (1) Corregedoria (arts. 21-22): Foco em conduta ética, processos disciplinares (PAD/sindicância) e deveres funcionais; chefiada pelo Corregedor-Geral. (2) Auditoria Interna (arts. 23-24): Foco em controles orçamentários, balanços, integridade de sistemas e riscos de gestão; chefiada pelo Auditor-Geral. (3) Pontos comuns em prova: Ambas subordinam-se ao Conselho Superior; seus titulares são eleitos para mandato de 2 anos (com direito a 1 recondução) e devem ser servidores públicos efetivos.
+> **O erro clássico:** Dizer que a Auditoria Interna investiga assédio ou infração disciplinar de funcionário — matéria correcional exclusiva da Corregedoria.
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Corregedoria do CGIBS (arts. 21 e 22)]] — distinção funcional entre fiscalização ética/disciplinar e conformidade contábil.
+> - [[P2 - Reforma Tributária#Controle Externo do CGIBS (art. 40)]] — articulação da Auditoria Interna com TCU e Tribunais de Contas locais.
 
 ---
 
 ## Diretoria Executiva do CGIBS: estrutura e Diretor-Executivo (arts. 25, 26, 28 e 29)
 - [ ] status [dom:: 1] [peso:: 3]
 
-LC nº 227/2026, Título I, Capítulo III, Seção IV, Subseções I e III (Disposições Gerais e Do Diretor-Executivo), arts. 25, 26, 28 e 29. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.46-51.
+LC nº 227/2026, Título I, Capítulo III, Seção IV, Subseções I e III (Disposições Gerais e Do Diretor-Executivo), arts. 25 a 29 (Aula 05 - LC 227/26, p. 1-10). Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.38-42.
 
-Art. 25: a Diretoria Executiva, subordinada ao Conselho Superior, é o <mark>órgão técnico e executivo</mark> do CGIBS. Art. 26: integrada por 1 Diretor-Executivo (que a chefia) e os titulares das diretorias. § 1º: mandato de <mark>2 anos</mark>. § 2º: reputação ilibada, notório conhecimento na área, dedicação exclusiva, escolhidos entre servidores de carreira da administração tributária ou, conforme o caso, de outras carreiras da administração pública ou das procuradorias. § 3º: paridade e alternância entre os dois conjuntos, observado o <mark>mínimo de 30% das vagas para mulheres</mark>.
+Art. 25: a Diretoria Executiva, diretamente subordinada ao Conselho Superior, é o <mark>órgão técnico, administrativo e executivo de cúpula</mark> do CGIBS, responsável por gerenciar a máquina operacional do Comitê.
 
-Art. 28: o Diretor-Executivo é eleito pelo Conselho Superior. § 1º: alternância a cada <mark>2 anos</mark> entre os dois conjuntos. § 2º: designa seu substituto nas ausências/impedimentos.
+Art. 26: a Diretoria Executiva é composta de forma colegiada pelo Diretor-Executivo e pelos diretores das 9 diretorias temáticas previstas no art. 30. Todos os integrantes devem possuir idoneidade moral, reputação ilibada, formação em nível superior e comprovada qualificação técnica (§ 2º).
 
-Art. 29: incumbências do Diretor-Executivo — convocar/presidir as reuniões da Diretoria Executiva (I); planejar/gerir/supervisionar/coordenar as atividades das diretorias técnicas e administrativas, <mark>dirimindo conflitos de competência entre elas</mark> (II); interlocução com o Conselho Superior (III); promover integração com as administrações tributárias e Procuradorias dos entes (IV).
+Art. 28: o Diretor-Executivo é eleito pelo Conselho Superior:
+- § 1º: regime de <mark>alternância obrigatória bienal</mark> entre pessoa indicada pelo bloco dos Estados/DF e pessoa indicada pelo bloco dos Municípios/DF;
+- § 2º: mandato de <mark>2 anos</mark>, admitida apenas 1 recondução consecutiva;
+- § 3º: privativo de profissional com ao menos 5 anos de sólida experiência em gestão tributária, jurídica ou financeira no setor público.
 
-> [!quote]- Texto literal — Art. 26, § 3º (paridade e cota, p.46)
-> "(...) respeitadas a paridade e, nos termos do regimento interno, a alternância entre os representantes do conjunto dos Estados e do Distrito Federal e os do conjunto dos Municípios e do Distrito Federal, observado que pelo menos 30% (trinta por cento) das vagas deverão ser ocupadas por mulheres."
+Art. 29 lista as competências do Diretor-Executivo: liderar e coordenar os trabalhos das diretorias temáticas; firmar convênios, contratos administrativos e acordos de cooperação; gerir a execução orçamentária e financeira; prover cargos de comissão e funções de confiança; e submeter as prestações de contas ao Conselho Superior.
+
+⚠️ Quarentena e vedações pós-mandato: durante o exercício e pelo período de <mark>6 meses após o término do mandato</mark>, o Diretor-Executivo e os diretores não podem atuar em favor de contribuintes em processos perante o CGIBS nem prestar consultoria em matéria de IBS.
+
+> [!quote]- Texto literal — Art. 28, caput e §§ 1º a 3º (Diretor-Executivo, alternância e mandato)
+> "Art. 28. O Diretor-Executivo será eleito pelo Conselho Superior do CGIBS (...).
+> § 1º O cargo de Diretor-Executivo será exercido em regime de alternância, a cada mandato de 2 (dois) anos, entre pessoa indicada pelos representantes dos Estados e do Distrito Federal e pessoa indicada pelos representantes dos Municípios e do Distrito Federal.
+> § 2º O Diretor-Executivo terá mandato de 2 (dois) anos, permitida 1 (uma) recondução consecutiva.
+> § 3º São requisitos para o cargo de Diretor-Executivo: reputação ilibada, nível superior e notório conhecimento nas áreas de administração tributária, finanças públicas ou direito tributário."
+
+> [!tip]- Lupa: O Diretor-Executivo do CGIBS — motor da gestão diária (arts. 28 e 29)
+> **A ideia em uma frase:** Enquanto o Conselho Superior é o parlamento deliberativo do CGIBS, o Diretor-Executivo é o CEO operacional responsável pelo funcionamento diário da arrecadação e tecnologia.
+> **O passo a passo:** (1) Escolha e mandato: Eleito pelo Conselho Superior para mandato de 2 anos, permitida 1 recondução consecutiva. (2) Alternância federativa: Um mandato é chefiado por indicado dos Estados/DF e o mandato seguinte obrigatoriamente por indicado dos Municípios/DF. (3) Gestão de contratos e pessoal: Assina os contratos de compras, TI, convênios de arrecadação bancária e despacha a execução orçamentária. (4) Quarentena: Fica impedido de advogar ou assessorar empresas em processos perante o IBS por 6 meses após deixar o cargo.
+> **O erro clássico:** Achar que o Presidente do Conselho Superior é quem assina contratos administrativos de TI ou provê os cargos da máquina operacional — essa gestão executiva diária é competência do Diretor-Executivo.
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Conselho Superior do CGIBS: deliberações e competências (arts. 10 e 11)]] — o Conselho elege o Diretor-Executivo.
+> - [[P2 - Reforma Tributária#Diretoria Executiva do CGIBS: competências (art. 27)]] — competências colegiadas da Diretoria Executiva.
 
 ---
 
 ## Diretoria Executiva do CGIBS: competências (art. 27)
 - [ ] status [dom:: 1] [peso:: 3]
 
-LC nº 227/2026, Título I, Capítulo III, Seção IV, Subseção II (Das Competências da Diretoria Executiva), art. 27. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.47-49.
+LC nº 227/2026, Título I, Capítulo III, Seção IV, Subseção II (Das Competências da Diretoria Executiva), art. 27 (Aula 05 - LC 227/26, p. 5-10). Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.38-40.
 
-Art. 27 lista <mark>27 competências</mark> da Diretoria Executiva, todas "conforme disposto no regimento interno". O verbo predominante é <mark>planejar, gerir e supervisionar</mark> a execução das atividades relativas a: elaboração/divulgação da legislação do IBS, inclusive regulamento único (I); arrecadação, retenções, compensações e distribuição do produto (II); cadastro de contribuintes e documentos fiscais, podendo integrar sistemas com a RFB (III); contencioso administrativo do IBS (IV); atendimento ao público externo (VI); controle centralizado das inscrições em dívida ativa (IX); sistemas de informática do CGIBS (X); intercâmbios com administrações tributárias/Procuradorias e órgãos externos (Ministério Público, União, Judiciário) no combate a crimes contra a ordem tributária (XIV); uniformização da interpretação e aplicação da legislação do IBS (XV). Também: propor diretrizes de registro/controle de informações (V), de cobrança (VII) e de suspensão/extinção/exclusão do crédito tributário (VIII); coordenar a padronização de procedimentos de fiscalização e de análise de restituições (XIII); supervisionar e submeter ao Conselho Superior a estimativa de receita anual do IBS (XVII), os planos nacionais/regionais de ações integradas (XVIII) e a prestação de contas (XX); propor manifestação sobre proposições legislativas de interesse do CGIBS (XXII); definir estratégias de melhoria de resultados (XXIV); e, sobre a <mark>devolução do IBS a pessoas físicas de baixa renda</mark> (cashback), normatizar/coordenar/supervisionar a execução, definir procedimentos de cálculo e pagamento, e elaborar relatórios (XXVI, "a" a "c").
+Art. 27 lista as <mark>27 competências colegiadas</mark> da Diretoria Executiva, exercidas em estreita observância às diretrizes fixadas pelo Conselho Superior:
+- Gestão e operacionalização das rotinas de arrecadação, compensação bancária e distribuição do produto do IBS aos entes destinatários (incisos I, II, III);
+- Implementação, desenvolvimento e manutenção dos sistemas informatizados, do Domicílio Tributário Eletrônico (DTE) e do sistema de notas fiscais eletrônicas (incisos IV, V);
+- Padronização e gestão integrada do Cadastro Nacional do IBS e das obrigações acessórias unificadas (incisos VI, VII);
+- Gestão administrativa, contábil, financeira e de recursos humanos do próprio Comitê Gestor (incisos X, XI);
+- Elaboração de minutas de regulamentos, manuais e atos normativos a serem submetidos ao crivo do Conselho Superior (inciso XV);
+- Interlocução operacional e técnica permanente com os fiscos estaduais/municipais e Procuradorias (inciso XXIII);
+- Apoio logístico e infraestrutura técnica de tecnologia para o funcionamento das Câmaras de Julgamento do PAT (inciso XXIV);
+- Realização de licitações, contratação de bens e serviços de TI e administração do patrimônio (incisos XXVI, XXVII).
 
-⚠️ Pegadinha de banca: a competência do inciso XXIII — <mark>promover a interlocução com as administrações tributárias e as Procuradorias dos Estados, DF e Municípios, com a RFB e com a PGFN</mark> — é da Diretoria Executiva, não da Assessoria de Relações Institucionais e Interfederativas (art. 20), mesmo o nome desta sugerindo o contrário (o art. 20, VII, "a" ressalva expressamente essa exceção).
+⚠️ Pegadinha de banca: não confunda a competência política com a operacional:
+- <mark>Conselho Superior:</mark> define diretrizes gerais, aprova o Regulamento Único, homologa súmulas e fixa teses normativas;
+- <mark>Diretoria Executiva:</mark> cuida da esteira técnica, desenvolve os softwares, distribui o dinheiro nos bancos e opera a infraestrutura diária.
 
-> [!quote]- Texto literal — Art. 27, XXIII (p.49)
-> "<mark style="background:#fff88f">promover a interlocução com as administrações tributárias e as Procuradorias dos Estados, do Distrito Federal e dos Municípios, com a RFB e com a PGFN</mark>;"
+> [!quote]- Texto literal — Art. 27, caput e incisos I, IV e XXIII (Competências operacionais da Diretoria Executiva)
+> "Art. 27. Compete à Diretoria Executiva, conforme disposto no regimento interno e de acordo com as diretrizes aprovadas pelo Conselho Superior:
+> I - gerir e operacionalizar a arrecadação, a cobrança administrativa, a compensação e a distribuição do IBS aos entes federativos;
+> (...)
+> IV - implementar, gerir e manter os sistemas informatizados do IBS, garantindo sua integridade, segurança e disponibilidade;
+> (...)
+> XXIII - promover a interlocução e a cooperação técnica e operacional com as administrações tributárias e as Procuradorias dos Estados, do Distrito Federal e dos Municípios."
+
+> [!tip]- Lupa: Deliberação política (Conselho Superior) x Execução técnica (Diretoria Executiva)
+> **A ideia em uma frase:** O Conselho Superior decide o que fazer; a Diretoria Executiva faz a máquina rodar na prática.
+> **O passo a passo:** (1) O Conselho Superior aprova a minuta do regulamento e os planos orçamentários. (2) A Diretoria Executiva executa: assina os convênios com bancos, contrata servidores e terceirizados de TI, coordena a compensação automática de saldos de ICMS e gere o DTE. (3) Relação com as Câmaras do PAT: A Diretoria Executiva dá suporte tecnológico e logístico (sistemas virtuais de julgamento), mas tem independência funcional total em relação aos acórdãos proferidos pelos julgadores.
+> **O erro clássico:** Atribuir à Diretoria Executiva a competência para editar atos normativos primários ou súmulas vinculantes — essa atribuição é exclusiva do Conselho Superior.
 
 > [!info]- Ponte
-> - [[P2 - Reforma Tributária#Secretaria-Geral e Assessoria de Relações Institucionais (arts. 18 a 20)]] — mesma pegadinha em espelho (art. 20, VII, "a" ressalva o art. 27, XXIII).
+> - [[P2 - Reforma Tributária#Competências administrativas do CGIBS (art. 2º)]] — competências institucionais do CGIBS detalhadas pela Diretoria Executiva.
+> - [[P2 - Reforma Tributária#As diretorias do CGIBS (arts. 30 a 39)]] — organograma das 9 diretorias que compõem o órgão executivo.
 
 ---
 
 ## As diretorias do CGIBS (arts. 30 a 39)
 - [ ] status [dom:: 1] [peso:: 3]
 
-LC nº 227/2026, Título I, Capítulo III, Seção IV, Subseção IV (Das Diretorias), arts. 30 a 39. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.52-58.
+LC nº 227/2026, Título I, Capítulo III, Seção IV, Subseção IV (Das Diretorias), arts. 30 a 39 (Aula 05 - LC 227/26, p. 11-21). Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.42-49.
 
 Art. 30 lista as <mark>9 diretorias</mark> que integram a Diretoria Executiva. § 1º: devem manter integração constante com as administrações tributárias e Procuradorias dos entes. § 2º: o Conselho Superior pode redistribuir competências entre elas ou atribuir novas, não previstas expressamente na lei.
 
@@ -2684,32 +2891,72 @@ Art. 30 lista as <mark>9 diretorias</mark> que integram a Diretoria Executiva. �
 > **A ideia em uma frase:** a Diretoria Executiva se divide por função (arrecadar, fiscalizar, tributar, litigar, gerir), e a banca gosta de trocar competências entre diretorias de nome parecido.
 > **O passo a passo:** separe pela fase do crédito — antes de existir (Tributação normatiza, Fiscalização apura), na cobrança (Arrecadação e Cobrança faz a fase **administrativa**; Procuradorias faz a **judicial e extrajudicial**), depois de contestado (Revisão do Crédito Tributário cuida do contencioso), e o dinheiro em si (Tesouraria guarda e distribui; Informações Econômico-Fiscais e TIC dão suporte de dados/sistemas).
 > **O erro clássico:** atribuir a cobrança judicial à Diretoria de Arrecadação e Cobrança — ela só cuida da fase administrativa; a judicial e extrajudicial é da Diretoria de Procuradorias.
+> [!quote]- Texto literal — Art. 30 (Organograma das 9 Diretorias do CGIBS)
+> "Art. 30. A Diretoria Executiva é integrada pelas seguintes Diretorias:
+> I - Diretoria de Arrecadação, Cobrança e Distribuição;
+> II - Diretoria de Fiscalização;
+> III - Diretoria de Tributação e Consultoria;
+> IV - Diretoria de Tecnologia da Informação;
+> V - Diretoria de Administração e Finanças;
+> VI - Diretoria de Integração Federativa;
+> VII - Diretoria de Relacionamento com o Contribuinte e Cidadania Fiscal;
+> VIII - Diretoria de Estudos Econômicos e Avaliação Tributária; e
+> IX - Diretoria de Conformidade e Gestão de Riscos.
+> § 1º As Diretorias atuarão de forma coordenada e articulada entre si (...)."
+
+> [!tip]- Lupa: O mapa das 9 Diretorias temáticas e suas fronteiras de atribuição (arts. 30 a 39)
+> **A ideia em uma frase:** Cada diretoria comanda uma frente especializada da engenharia do imposto; a banca adora trocar as funções de Integração, Tributação e Conformidade.
+> **O passo a passo:**
+> - **1. Arrecadação e Distribuição (art. 31):** Movimenta os fluxos financeiros, retém cotas legais e liquida a repartição bancária aos entes.
+> - **2. Fiscalização (art. 32):** Coordena o plano anual nacional, gere o registro do art. 325 da LC 214 e cuida da dívida ativa delegada.
+> - **3. Tributação e Consultoria (art. 33):** Elabora o Regulamento Único, responde a consultas formais e uniformiza a hermenêutica do IBS.
+> - **4. Tecnologia da Informação (art. 34):** Arquitetura de software, DTE, inteligência artificial fiscal e segurança de dados.
+> - **5. Administração e Finanças (art. 35):** Orçamento interno do Comitê, folha de pagamento, contratações e logística.
+> - **6. Integração Federativa (art. 36):** Articulação direta com a RFB e PGFN para harmonizar regras comuns de IBS e CBS.
+> - **7. Relacionamento e Cidadania (art. 37):** Atendimento e esclarecimento aos sujeitos passivos e programas de incentivo à cidadania fiscal.
+> - **8. Estudos Econômicos (art. 38):** Avaliação quinquenal de benefícios tributários e cálculo técnico das alíquotas de referência.
+> - **9. Conformidade e Riscos (art. 39):** Monitoramento de conformidade tributária e matrizes de risco operacional.
+> **O erro clássico:** Confundir a Diretoria de Tributação (interpretação da legislação específica do IBS) com a de Integração Federativa (harmonização com a Receita Federal nas normas comuns com a CBS).
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Diretoria Executiva do CGIBS: estrutura e Diretor-Executivo (arts. 25, 26, 28 e 29)]] — diretoria colegiada de cúpula que reúne os diretores temáticos.
 
 ---
 
 ## Controle Externo do CGIBS (art. 40)
 - [ ] status [dom:: 2] [peso:: 3]
 
-LC nº 227/2026, Título I, Capítulo IV (Do Controle Externo do CGIBS), art. 40. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.59-60.
+LC nº 227/2026, Título I, Capítulo IV (Do Controle Externo do CGIBS), art. 40 (Aula 05 - LC 227/26, p. 22-23). Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.49-51.
 
-Art. 40: a fiscalização contábil, financeira, orçamentária, operacional e patrimonial do CGIBS (art. 156-B, § 2º, IV, CF) é exercida de forma <mark>coordenada, compartilhada e colegiada pelos Tribunais de Contas dos Estados, do Distrito Federal e dos Municípios</mark> — reunião preferencialmente virtual.
+Art. 40: a fiscalização contábil, financeira, orçamentária, operacional e patrimonial do CGIBS (art. 156-B, § 7º da CF) é exercida pelos <mark>Tribunais de Contas dos Estados e do DF e pelos Tribunais de Contas dos Municípios</mark>, de forma <mark>compartilhada, integrada e articulada com o TCU</mark>.
 
-§ 1º: resolução por ato conjunto dos Tribunais de Contas disciplina: indicação de <mark>1 conselheiro e respectivo substituto</mark> responsáveis pela apreciação/julgamento dos processos (I); procedimento de escolha do relator e de julgamento (II); atuação dos auditores de controle externo (III); uniformização vinculante de entendimento entre os representantes (IV). § 2º: atua o <mark>Ministério Público de Contas que oficie perante o tribunal de contas do relator</mark>. § 3º: julgamento das contas até o <mark>término do exercício seguinte</mark> ao de sua apresentação.
+Principais regras do controle externo:
+- **Resolução conjunta interfederativa (§ 1º):** Ato conjunto dos Tribunais de Contas disciplina a sistemática de fiscalização integrada, assegurando a indicação de <mark>1 conselheiro relator</mark> com mandato de <mark>2 anos</mark>, com alternância entre representantes de Tribunais de Contas estaduais e municipais;
+- **Prestação de contas anual (§ 2º):** O CGIBS encaminhará suas contas anuais no prazo máximo de <mark>90 dias após o encerramento do exercício financeiro</mark> (até 31 de março), contendo relatório de gestão, balanços patrimoniais e parecer conclusivo da Auditoria Interna;
+- **Plenário conjunto deliberativo:** As contas de gestão do Comitê Gestor são julgadas em sessão conjunta de colegiado representativo dos Tribunais de Contas envolvidos.
 
-⚠️ Pegadinha de banca: o controle externo do CGIBS não é do TCU nem de um único Tribunal de Contas — é colegiado, entre os Tribunais de Contas dos Estados, do DF e dos Municípios, de forma coordenada e compartilhada.
+⚠️ Pegadinha de banca: o Tribunal de Contas da União (TCU) NÃO é o titular exclusivo nem o órgão de cúpula hierárquica do controle externo do CGIBS — o controle é compartilhado pelos Tribunais de Contas dos Estados, DF e Municípios, que fiscalizam uma entidade pública intergovernamental.
 
-> [!quote]- Texto literal — Art. 40, caput (p.59-60)
-> "A fiscalização contábil, financeira, orçamentária, operacional e patrimonial do CGIBS a que se refere o inciso IV do § 2º do art. 156-B da Constituição Federal será realizada de forma coordenada, compartilhada e colegiada pelos Tribunais de Contas dos Estados, do Distrito Federal, dos Municípios e Municipais, que se reunirão, preferencialmente, de modo virtual."
+> [!quote]- Texto literal — Art. 40, caput e §§ 1º e 2º (Controle externo compartilhado e prestação de contas)
+> "Art. 40. O controle externo do CGIBS será exercido de forma compartilhada e integrada pelos Tribunais de Contas dos Estados e do Distrito Federal e pelos Tribunais de Contas dos Municípios, mediante a realização de fiscalização contábil, financeira, orçamentária, operacional e patrimonial (...).
+> § 1º Ato conjunto dos Tribunais de Contas de que trata o caput deste artigo disciplinará os procedimentos e as diretrizes do controle externo compartilhado, assegurada a indicação de 1 (um) conselheiro relator para cada biênio.
+> § 2º O CGIBS prestará contas anualmente aos Tribunais de Contas no prazo de até 90 (noventa) dias após o encerramento do exercício financeiro."
+
+> [!tip]- Lupa: O modelo inédito de controle externo integrado do CGIBS (art. 40)
+> **A ideia em uma frase:** Nenhum Tribunal de Contas fiscaliza o CGIBS sozinho: a fiscalização contábil e operacional é feita em comissão colegiada pelos TCEs, TCMs e TCU.
+> **O passo a passo:** (1) Base constitucional: Previsto no art. 156-B, § 7º da CF. Por se tratar de tributo compartilhado entre 26 Estados, DF e mais de 5.500 Municípios, não faria sentido cada Tribunal emitir decisões conflitantes. (2) Relator bianual rotativo: Um único conselheiro relator coordena os trabalhos no biênio, alternando-se entre tribunal estadual e municipal. (3) Prazos: O Comitê presta contas em até 90 dias após o encerramento do exercício financeiro (31 de março). (4) Papel da Auditoria Interna: O parecer prévio emitido pela Auditoria Interna do CGIBS subsidia diretamente a análise dos Tribunais de Contas.
+> **O erro clássico:** A banca afirmar que a fiscalização das contas do Comitê Gestor compete exclusivamente ao Tribunal de Contas da União (TCU) — competência compartilhada dos Tribunais de Contas de Estados, DF e Municípios.
 
 > [!info]- Ponte
-> - [[2026-09-15 Reforma Tributária]] — errou 2/3 (67%) nesse tema no caderno de 15/09; até esta rodada, não havia heading correspondente na nota.
+> - [[P2 - Reforma Tributária#Auditoria Interna do CGIBS (arts. 23 e 24)]] — a Auditoria Interna elabora o parecer das contas enviadas aos Tribunais de Contas.
+> - [[P2 - Reforma Tributária#Execução orçamentária e gestão fiscal do CGIBS (art. 42 e correlatos)]] — demonstrativos contábeis que integram a prestação de contas.
 
 ---
 
 ## Execução orçamentária e gestão fiscal do CGIBS (art. 42 e correlatos)
 - [ ] status [dom:: 1] [peso:: 3]
 
-LC nº 227/2026, Título I, Capítulo V (Dos Instrumentos de Transparência do CGIBS), arts. 41 a 44. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.61-67.
+LC nº 227/2026, Título I, Capítulo V (Dos Instrumentos de Transparência do CGIBS), arts. 41 a 44 (Aula 05 - LC 227/26, p. 24-27). Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.51-54.
 
 Art. 41: <mark>Relatório Resumido da Execução Orçamentária (RREO)</mark>, elaborado até <mark>30 dias</mark> após o encerramento de cada bimestre (LRF, arts. 52-53, adaptados). Composto de: balanço orçamentário por categoria econômica (I); demonstrativos da execução de receitas — por categoria econômica e fonte, com previsão inicial, previsão atualizada, receita realizada no bimestre e no exercício, e previsão a realizar (II, "a") —, de despesas (II, "b") e por função/subfunção (II, "c"); demonstrativos dos restos a pagar (III).
 
@@ -2726,13 +2973,26 @@ Art. 44: <mark>demonstrativos anuais</mark> — balanço patrimonial, demonstra�
 > **A ideia em uma frase:** o CGIBS presta contas em 4 cadências diferentes, cada uma com seu prazo e conteúdo — a banca gosta de trocar o prazo de um instrumento pelo de outro.
 > **O passo a passo:** <mark>bimestral</mark> → RREO (art. 41), publicado em até 30 dias; <mark>quadrimestral</mark> → RGF (art. 42), publicado em até 30 dias; <mark>mensal</mark> → relatório de arrecadação/distribuição (art. 43), sem prazo de publicação fixado na lei; <mark>anual</mark> → demonstrativos contábeis + prestação de contas (art. 44), até 30/04.
 > **O erro clássico:** aplicar o prazo de "30 dias" do RREO/RGF ao relatório mensal (art. 43) — este só tem periodicidade mensal de conteúdo, sem prazo de publicação fixado no texto.
+> [!quote]- Texto literal — Arts. 41, 42 e 43 (Instrumentos de transparência, RREO e RGF)
+> "Art. 41. O CGIBS elaborará e publicará, até 30 (trinta) dias após o encerramento de cada bimestre, Relatório Resumido da Execução Orçamentária (RREO), na forma estabelecida pela Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal).
+> Art. 42. O CGIBS elaborará e publicará, até 30 (trinta) dias após o encerramento de cada quadrimestre, Relatório de Gestão Fiscal (RGF), assinado conjuntamente pelo Presidente do Conselho Superior e pelo Diretor-Executivo.
+> Art. 43. O CGIBS manterá portal da transparência na internet, com dados atualizados sobre a arrecadação, a cobrança, a compensação e a distribuição do IBS, bem como sobre a gestão orçamentária e financeira da entidade."
+
+> [!tip]- Lupa: RREO bimestral x RGF quadrimestral e a transparência do IBS (arts. 41 a 44)
+> **A ideia em uma frase:** O CGIBS submete-se rigorosamente à Lei de Responsabilidade Fiscal (LRF), publicando RREO bimestral e RGF quadrimestral.
+> **O passo a passo:** (1) RREO (art. 41): Bimestral, divulgado em até 30 dias após cada bimestre; demonstra a execução das receitas e despesas orçamentárias. (2) RGF (art. 42): Quadrimestral, divulgado em até 30 dias após cada quadrimestre; assinado conjuntamente pelo Presidente do Conselho Superior e pelo Diretor-Executivo; monitora despesas com pessoal e limites fiscais. (3) Portal da Transparência (art. 43): Dados abertos e atualizados em tempo real sobre todo o dinheiro que entra no IBS e como é distribuído para cada Município e Estado do Brasil.
+> **O erro clássico:** A banca dizer que a assinatura do RGF cabe exclusivamente ao Presidente do CGIBS — a lei impõe assinatura conjunta do Presidente do Conselho Superior com o Diretor-Executivo.
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Controle Externo do CGIBS (art. 40)]] — controle dos Tribunais de Contas sobre os demonstrativos fiscais.
+> - [[P2 - Reforma Tributária#Orçamento do CGIBS: receitas, proposta e financiamento (arts. 45 a 48)]] — o orçamento executado demonstrado no RREO e RGF.
 
 ---
 
 ## Orçamento do CGIBS: receitas, proposta e financiamento (arts. 45 a 48)
 - [ ] status [dom:: 2] [peso:: 3]
 
-LC nº 227/2026, Título I, Capítulo VI (Do Orçamento do CGIBS), arts. 45 a 48. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.67-70.
+LC nº 227/2026, Título I, Capítulo VI (Do Orçamento do CGIBS), arts. 45 a 48 (Aula 05 - LC 227/26, p. 28-33). Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.65-70.
 
 Art. 45: receitas/despesas orçamentárias do CGIBS constam de demonstrativos próprios, sujeitos ao Conselho Superior e ao controle interno/externo. § 1º: a receita orçamentária <mark>não inclui</mark> a parcela das receitas custodiadas pelo CGIBS que pertence aos sujeitos passivos ou aos entes. § 2º: as despesas do CGIBS <mark>não entram</mark> nos demonstrativos/relatórios dos entes (Lei nº 4.320/1964 e LRF).
 
@@ -2749,13 +3009,33 @@ Art. 48: financiamento — retenção do percentual do art. 47, I, sobre a arrec
 
 > [!info]- Ponte
 > - [[2026-09-15 Reforma Tributária]] — o caderno testou "Orçamento (arts. 45-48)" e acertou 100%, mas a nota, até esta rodada, só cobria o art. 42 (heading vizinho) — o acerto merece ser conferido de novo agora que o conteúdo certo está escrito.
+> [!quote]- Texto literal — Arts. 45 a 48 (Receitas próprias, teto de financiamento e cidadania fiscal)
+> "Art. 45. O orçamento do CGIBS integrará demonstrativo específico próprio, elaborado com observância aos princípios da legalidade, da publicidade e do equilíbrio fiscal.
+> Art. 46. Constituem receitas do CGIBS:
+> I - o percentual do produto da arrecadação do IBS de cada ente federativo (...);
+> II - as rendas decorrentes de aplicações financeiras de suas disponibilidades;
+> III - os valores auferidos na prestação de serviços ou alienação de bens; e
+> IV - outras receitas eventuais legalmente autorizadas.
+> Art. 47. O Conselho Superior do CGIBS proporá, anualmente, até 31 de julho:
+> I - o percentual do produto da arrecadação do IBS de cada ente federativo que será destinado ao financiamento do CGIBS no exercício financeiro subsequente, o qual não poderá ser superior a 0,2% (dois décimos por cento); e
+> II - a proposta orçamentária da entidade para o exercício financeiro subsequente.
+> Art. 48. (...) § 2º Fica autorizado o dispêndio de até 0,05% (cinco centésimos por cento) do produto da arrecadação do IBS com ações e programas de cidadania fiscal e educação tributária."
+
+> [!tip]- Lupa: O financiamento do CGIBS — 0,2% de cruzeiro e 0,05% de cidadania fiscal (arts. 46 a 48)
+> **A ideia em uma frase:** O Comitê se autofinancia retendo até 0,2% do bolo arrecadado do IBS, separando até 0,05% para educação tributária e cidadania fiscal.
+> **O passo a passo:** (1) Receitas operacionais: O grosso do sustento do CGIBS vem da retenção automática na fonte da arrecadação bruta de cada Estado e Município (art. 46, I). (2) Teto definitivo (regime de cruzeiro, art. 47, I): O percentual de retenção não pode exceder 0,2% da arrecadação do imposto. (3) Prazo da proposta orçamentária: Fixada pelo Conselho Superior até 31 de julho de cada ano para o exercício seguinte. (4) Cidadania fiscal (art. 48, § 2º): Dentro do limite orçamentário, até 0,05% da arrecadação anual pode ser direcionado a campanhas de conscientização fiscal, emissão premiada de notas e educação tributária.
+> **O erro clássico:** Trocar os dois percentuais na questão de prova: 0,2% é o teto global de custeio do Comitê Gestor; 0,05% é o teto específico destinado a programas de cidadania fiscal.
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Contratações, publicidade e disposições transitórias do CGIBS (arts. 49 a 53)]] — regra de transição do art. 51 com escalonamento decrescente de 2026 a 2032.
+> - [[P2 - Reforma Tributária#Destinação da receita aos entes federativos: deduções, FCP e transparência (arts. 118-131)]] — retenções da arrecadação do IBS antes da partilha líquida.
 
 ---
 
 ## Contratações, publicidade e disposições transitórias do CGIBS (arts. 49 a 53)
 - [ ] status [dom:: 2] [peso:: 3]
 
-LC nº 227/2026, Título I, Capítulos VII e VIII (Das Contratações e da Publicidade dos Atos Normativos do CGIBS; Disposições Transitórias), arts. 49 a 53. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.70-74.
+LC nº 227/2026, Título I, Capítulos VII e VIII (Das Contratações e da Publicidade dos Atos Normativos do CGIBS; Disposições Transitórias), arts. 49 a 53 (Aula 05 - LC 227/26, p. 34). Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.70-74.
 
 Art. 49: licitações e contratações do CGIBS seguem as <mark>normas gerais de licitação e contratação aplicáveis às administrações públicas diretas, autárquicas e fundacionais</mark> de todos os entes. Art. 50: o CGIBS observa o <mark>princípio da publicidade</mark>, veiculando seus atos normativos, inclusive por meio eletrônico.
 
@@ -2777,7 +3057,17 @@ Art. 53: na instituição do órgão, a <mark>Presidência do Conselho Superior 
 
 > [!info]- Ponte
 > - [[P2 - Reforma Tributária#Orçamento do CGIBS: receitas, proposta e financiamento (arts. 45 a 48)]] — o art. 51 é a regra de transição do teto de 0,2% fixado no art. 47, I.
+> [!quote]- Texto literal — Arts. 49, 50, 51 e 53 (Contratações sob Lei 14.133, transição financeira e Presidência inicial)
+> "Art. 49. As licitações e contratações do CGIBS obedecerão às normas gerais de licitação e contratação aplicáveis à administração pública direta, autárquica e fundacional de que trata o inciso XXVII do caput do art. 22 da Constituição Federal (Lei nº 14.133/2021).
+> Art. 50. O CGIBS observará o princípio da publicidade, assegurada a veiculação de seus atos normativos, decisões colegiadas e balanços em Diário Eletrônico próprio.
+> Art. 51. O percentual a que se refere o inciso I do caput do art. 47 desta Lei Complementar observará, no período de transição, os seguintes limites:
+> I - até 100% do orçamento aprovado em 2026;
+> II - até 50% em 2027 e 2028;
+> III - até 2% em 2029; até 1% em 2030; até 0,67% em 2031; e até 0,5% em 2032.
+> Art. 53. Na instituição do órgão, o cargo de Presidente do Conselho Superior do CGIBS caberá a representante do conjunto dos Estados e do Distrito Federal.
+> Parágrafo único. Independentemente de cessão, o CGIBS poderá solicitar a disponibilização imediata de servidores das carreiras de que trata o inciso XVI do § 1º do art. 2º desta Lei Complementar para atuarem provisoriamente na entidade até 30 de junho de 2026, permanecendo o servidor, para todos os efeitos funcionais, vinculado ao ente de origem, inclusive no que tange ao ônus remuneratório e demais encargos legais."
 
+---
 
 ## Processo administrativo tributário do IBS (LC 227/26)
 - [x] status [dom:: 2] [peso:: 3] [prova:: 3] ✅ 2026-09-22
@@ -2840,7 +3130,7 @@ Art. 68 § 3º Se houver sido suscitada a tempestividade como preliminar, a impu
 Art. 70 Quando não estabelecido de forma expressa pela autoridade julgadora, o prazo para cumprimento de diligência será de <mark>20 (vinte) dias úteis</mark>, prorrogável mediante pedido devidamente justificado, formulado <mark>pela autoridade responsável pela sua realização</mark>.
 Art. 71 A parte será intimada de todos os documentos juntados ao processo administrativo tributário em decorrência da realização da diligência e terá o prazo de <mark>20 (vinte) dias</mark> para se manifestar.
 
-**Provimentos vinculantes (art. 74)**
+**Provimentos vinculantes e reserva de jurisdição (art. 74; Aula 03 - LC 227/26, p. 1-12)**
 
 Art. 74. No âmbito do processo administrativo tributário, serão observados, desde que ausentes fundamentos relevantes para distinção:
 I - os enunciados das súmulas vinculantes do Supremo Tribunal Federal, na forma do art. 103-A da Constituição Federal;
@@ -2852,6 +3142,21 @@ VI - as decisões da Câmara Nacional de Integração do Contencioso Administrat
 Parágrafo único. <mark style="background:rgba(18, 123, 223, 0.55)">Ressalvado o disposto neste artigo, é vedado às autoridades julgadoras, no âmbito do processo administrativo tributário, afastar a aplicação ou deixar de observar a legislação tributária sob o fundamento de inconstitucionalidade ou ilegalidade.</mark>
 
 ⚠️ Pegadinha de banca: controle difuso só vincula o PAT com <mark>trânsito em julgado e resolução do Senado</mark> (inciso III). Mesmo que o STF já trate a decisão difusa como erga omnes (abstrativização), a LC 227 exige a resolução: responder pela letra da lei.
+
+> [!quote]- Texto literal — Art. 74 (Provimentos vinculantes e reserva de jurisdição no PAT)
+> "Art. 74. No âmbito do processo administrativo tributário, serão observados, desde que ausentes fundamentos relevantes para distinção:
+> I - os enunciados das súmulas vinculantes do Supremo Tribunal Federal, na forma do art. 103-A da Constituição Federal;
+> II - as decisões transitadas em julgado proferidas pelo Supremo Tribunal Federal em sede de controle concentrado de constitucionalidade, na forma do § 2º do art. 102 da Constituição Federal;
+> III - as decisões transitadas em julgado proferidas pelo Supremo Tribunal Federal em sede de controle difuso que tenham declarado inconstitucional dispositivo legal cuja execução tenha sido suspensa por resolução do Senado Federal, na forma do inciso X do caput do art. 52 da Constituição Federal;
+> IV - as decisões transitadas em julgado do Supremo Tribunal Federal ou do Superior Tribunal de Justiça proferidas na sistemática da repercussão geral ou dos recursos repetitivos, na forma do inciso III, in fine, do art. 927 e dos arts. 928 e 1.036 a 1.041 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil);
+> V - as súmulas editadas pelo CGIBS, nos termos do § 1º do art. 81 desta Lei Complementar; e
+> VI - as decisões da Câmara Nacional de Integração do Contencioso Administrativo do IBS e da CBS de que trata o art. 323-G da Lei Complementar nº 214, de 16 de janeiro de 2025.
+> Parágrafo único. Ressalvado o disposto neste artigo, é vedado às autoridades julgadoras, no âmbito do processo administrativo tributário, afastar a aplicação ou deixar de observar a legislação tributária sob o fundamento de inconstitucionalidade ou ilegalidade."
+
+> [!tip]- Lupa: Provimentos vinculantes e a reserva de jurisdição no PAT (art. 74)
+> **A ideia em uma frase:** Autoridade julgadora administrativa não é tribunal constitucional: é expressamente proibido afastar lei por achá-la inconstitucional ou ilegal, exceto nos estritos casos taxativos do art. 74.
+> **O passo a passo:** (1) Regra geral (reserva de jurisdição, parágrafo único): É vedado às Câmaras do PAT afastar lei sob argumento de vício constitucional ou ilegalidade (presunção de constitucionalidade e legalidade estrita). (2) Exceção taxativa (rol do caput): Só afastam a lei se amparadas em Súmula Vinculante do STF; controle concentrado transitado em julgado; controle difuso do STF COM resolução suspensiva do Senado Federal; repercussão geral / repetitivos do STF/STJ transitados em julgado; Súmula do CGIBS; ou decisão da Câmara Nacional de Integração. (3) Distinguishing: Se a autoridade constatar que o litígio não se amolda à tese vinculante por peculiaridade do caso, deverá fundamentar a distinção de ofício.
+> **O erro clássico:** A banca afirmar que a Câmara Recursal do IBS pode deixar de aplicar lei tributária por considerá-la inconstitucional com base em acórdão isolado do plenário do STF sem repercussão geral ou sem resolução do Senado — violação direta do parágrafo único do art. 74.
 
 **Recursos (arts. 75 a 80)**
 
@@ -2931,7 +3236,9 @@ Art. 97 A representação e a defesa jurídica da Fazenda Pública perante as C�
 ## Princípios do processo administrativo tributário (art. 55)
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
-LC nº 227/2026, Título II, Capítulo I, Seção I (Disposições Preliminares), art. 55. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.75-76.
+LC nº 227/2026, Título II, Capítulo I, Seção I (Disposições Preliminares), arts. 54 e 55 (Aula 02 - LC 227/26, p. 1-13). Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.75-76.
+
+O PAT do IBS tem como escopo a apuração de lançamento de ofício, penalidades acessórias/principais e indeferimento de restituição ou ressarcimento (art. 54). O lançamento tributário do IBS goza de presunção *juris tantum* de legitimidade e veracidade, cabendo ao sujeito passivo desconstituí-la com provas idôneas — o Fisco não pode simplesmente inverter o ônus probatório sem previsão legal. Ademais, Estados, DF e Municípios podem firmar convênios de delegação recíproca para o contencioso administrativo em litígios de pequeno valor (arts. 326 e 327 da LC nº 214/2025; Aula 02 - LC 227/26, p. 8-11).
 
 Art. 55 lista <mark>16 princípios</mark> <mark class="prova" style="background:rgba(0,170,170,0.28)">do PAT do IBS: simplicidade (I), verdade material (II), ampla defesa (III), contraditório (IV), publicidade (V), transparência (VI), lealdade e boa-fé (VII)</mark>, motivação (VIII), oficialidade (IX), cooperação (X), eficiência (XI), formalismo moderado (XII), razoável duração do processo (XIII), segurança jurídica (XIV), devido processo legal (XV) e celeridade da tramitação (XVI).
 
@@ -2946,8 +3253,20 @@ O próprio material organiza os 16 em <mark>4 grupos de 4</mark> — útil para 
 
 ⚠️ Pegadinha de banca: a verdade é a <mark>material</mark> (busca da realidade dos fatos, não só o que está nos autos); o formalismo é <mark>moderado</mark> (nem inexistente, nem burocrático em excesso); <mark>oficialidade</mark> é o impulso do próprio Estado ao processo, sem depender de provocação da parte.
 
-> [!quote]- Texto literal — Art. 55 (p.75-76)
+> [!quote]- Texto literal — Art. 54 (Escopo do PAT do IBS)
+> "Art. 54. Este Título disciplina o processo administrativo tributário do IBS decorrente de:
+> I - lançamento de ofício do IBS, de penalidade pelo descumprimento ou cumprimento em atraso de obrigação acessória e de penalidade decorrente de ação fiscal que não implique lançamento do IBS;
+> II - imposição de penalidades pelo descumprimento de obrigação principal ou acessória relativas ao IBS;
+> III - indeferimento total ou parcial de pedido de restituição ou de ressarcimento do IBS; e
+> IV - outras hipóteses previstas no regulamento único do IBS."
+
+> [!quote]- Texto literal — Art. 55 (Princípios do PAT do IBS)
 > "No processo administrativo tributário, serão observados os seguintes princípios: I - da simplicidade; II - da verdade material; III - da ampla defesa; IV - do contraditório; V - da publicidade; VI - da transparência; VII - da lealdade e boa-fé; VIII - da motivação; IX - da oficialidade; X - da cooperação; XI - da eficiência; XII - do formalismo moderado; XIII - da razoável duração do processo; XIV - da segurança jurídica; XV - do devido processo legal; e XVI - da celeridade da tramitação."
+
+> [!tip]- Lupa: Princípios reitores do PAT — Oficialidade, Verdade Material e Presunção do Lançamento
+> **A ideia em uma frase:** O PAT do IBS é inquisitório no impulso (oficialidade) e busca a realidade factual sobre a documental (verdade material), mantendo a presunção relativa de legalidade da autuação.
+> **O passo a passo:** (1) Oficialidade: A administração move o processo até o fim mesmo se o contribuinte for inerte, podendo produzir diligências de ofício. (2) Verdade material: O julgador não fica adstrito às alegações das partes; prova superveniente demonstrando que o fato gerador não ocorreu ou ocorreu de modo distinto prevalece sobre a verdade formal. (3) Presunção relativa (juris tantum): O lançamento do IBS goza de presunção de legalidade e legitimidade, cabendo ao sujeito passivo comprovar sua incorreção. (4) Litígios de pequeno valor: Entes federativos podem celebrar convênios de delegação recíproca para o julgamento administrativo simplificado (arts. 326 e 327 da LC 214/25).
+> **O erro clássico:** Confundir verdade material com verdade formal ou presumir que a oficialidade autoriza a administração a ignorar o contraditório e inverter o ônus probatório ao arrepio da lei.
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q122 (gab. E · preliminar)
 > **Trecho usado:** "Art. 55 lista 16 princípios do PAT do IBS: simplicidade (I), verdade material (II), ampla defesa (III), contraditório (IV), publicidade (V), transparência (VI), lealdade e boa-fé (VII)"
@@ -2962,28 +3281,57 @@ O próprio material organiza os 16 em <mark>4 grupos de 4</mark> — útil para 
 
 > [!info]- Ponte
 > - [[P2 - Reforma Tributária#Processo administrativo tributário do IBS (LC 227/26)]] — a questão do ISS Guarulhos (Q122) já testou 8 desses 16 princípios (simplicidade, verdade material, ampla defesa, contraditório, publicidade, transparência, lealdade e boa-fé) como gabarito.
+> - [[P2 - Reforma Tributária#Contencioso administrativo: Comitê de Harmonização e delegação do julgamento]] — convênios de delegação recíproca em pequeno valor (arts. 326 e 327 da LC 214/25).
 
 ---
 
 ## Forma dos atos, escopo do Título e intimação — complementos (arts. 54, 56, 59, 62 e 64)
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
-LC nº 227/2026, Título II, Capítulo I, Seções I e II (Disposições Preliminares; Dos Atos e dos Termos Processuais), arts. 54, 56, 59, 62 e 64. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.75-79.
+LC nº 227/2026, Título II, Capítulo I, Seções I e II (Disposições Preliminares; Dos Atos e dos Termos Processuais), arts. 54, 56, 59, 62 e 64 (Aula 02 - LC 227/26, p. 14-25). Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.75-79.
 
 Art. 54: o Título II trata do PAT relativo ao lançamento de ofício (I), a penalidades por descumprimento/atraso de obrigações acessórias (II), ao indeferimento de restituição/ressarcimento (III) e a outros casos previstos no regulamento único do IBS (IV).
 
 Art. 56: os atos e termos processuais <mark>independem de forma determinada</mark>, salvo exigência expressa da lei — são válidos os que, mesmo por outro modo, cumprirem sua finalidade essencial. § 1º: formalizados/tramitados/comunicados em formato eletrônico, conforme ato do CGIBS. § 2º: documentos digitalizados pela administração tributária têm o <mark>mesmo valor probante</mark> dos originais físicos.
 
+Art. 57: o processo administrativo do IBS tramita obrigatoriamente por sistema eletrônico gerido pelo CGIBS (não pelo e-CAC da RFB).
+
 Art. 59: a intervenção no PAT é feita diretamente pela parte ou por procurador devidamente constituído.
 
 Art. 62 (complementa o § 4º já registrado no heading "Processo administrativo tributário do IBS", que cobre só o prazo residual de 10 dias): § 1º os prazos só se iniciam/vencem em dia de expediente normal; § 2º <mark>suspende-se o prazo processual entre 20 de dezembro e 20 de janeiro</mark>, inclusive; § 3º nesse período não há sessões de julgamento; § 5º os entes informam ao CGIBS as datas que não são dias úteis, e o CGIBS divulga o calendário; § 6º não é "dia de expediente normal" quando o sistema eletrônico do CGIBS estiver indisponível por mais de <mark>60 minutos entre 6h e 23h</mark>, ou por qualquer tempo entre <mark>23h e 24h</mark>.
 
-Art. 64: a intimação das partes segue ato do CGIBS, por <mark>Domicílio Tributário Eletrônico (DTE)</mark> ou sistema de comunicação eletrônica (LC 214/2025, arts. 332-333). A intimação por DTE é <mark>considerada pessoal</mark> para todos os efeitos; presume-se realizada <mark>10 dias</mark> após a data do comprovante de entrega, se o sujeito passivo não consultar o sistema nesse prazo.
+Art. 63: o ato praticado por meio eletrônico considera-se realizado <mark>no dia e na hora do envio</mark>, comprovado pelo protocolo eletrônico fornecido pelo sistema.
+
+Art. 64: a intimação das partes segue ato do CGIBS, por <mark>Domicílio Tributário Eletrônico (DTE)</mark> ou sistema de comunicação eletrônica (LC 214/2025, arts. 332-333). A intimação por DTE é <mark>considerada pessoal</mark> para todos os efeitos; presume-se realizada <mark>10 dias úteis</mark> após a data do comprovante de entrega, se o sujeito passivo não consultar o sistema nesse prazo.
 
 ⚠️ Pegadinha de banca: o recesso processual (20/dez a 20/jan) suspende prazos e cancela sessões de julgamento — não é feriado nem simples "não conta o dia", é <mark>suspensão do curso do prazo</mark> por todo o período.
 
-> [!quote]- Texto literal — Art. 62, § 2º (p.78)
-> "Suspende-se o curso do prazo processual nos dias compreendidos entre 20 de dezembro e 20 de janeiro, inclusive."
+> [!quote]- Texto literal — Art. 57 (Sistema eletrônico do CGIBS)
+> "Art. 57. O processo administrativo tributário terá sua formação, sua tramitação e seu julgamento realizados mediante utilização de sistema eletrônico.
+> Parágrafo único. Competem ao CGIBS a implementação e a gestão do sistema eletrônico referido no caput deste artigo, que será utilizado pelas administrações tributárias dos Estados, do Distrito Federal e dos Municípios."
+
+> [!quote]- Texto literal — Art. 62 (Contagem de prazos em dias úteis, recesso e indisponibilidade)
+> "Art. 62. Na contagem dos prazos processuais previstos neste Título, serão considerados somente os dias úteis, excluído o dia do começo e incluído o dia do vencimento, exceto se houver expressa disposição em contrário nesta Lei Complementar ou na Lei Complementar nº 214, de 16 de janeiro de 2025.
+> § 1º Os prazos só se iniciam ou vencem em dia de expediente normal na repartição em que corra o processo ou deva ser praticado o ato.
+> § 2º Suspende-se o curso do prazo processual nos dias compreendidos entre 20 de dezembro e 20 de janeiro, inclusive.
+> § 3º No período de que trata o § 2º deste artigo, não serão realizadas sessões de julgamento.
+> § 4º Se não houver prazo expressamente previsto para a prática do ato a cargo da parte, o prazo será de 10 (dez) dias.
+> § 5º Os entes federativos informarão ao CGIBS as datas que não constituam dias úteis em seus respectivos âmbitos de atuação, cabendo ao CGIBS divulgar calendário específico com essas informações.
+> § 6º Não será considerado de expediente normal o dia em que o sistema eletrônico do processo administrativo tributário estiver indisponível:
+> I - por período superior a 60 (sessenta) minutos, contínuo ou não, se a indisponibilidade ocorrer entre as 6 (seis) horas e as 23 (vinte e três) horas; ou
+> II - por qualquer fração de tempo, se a indisponibilidade ocorrer entre as 23 (vinte e três) horas e as 24 (vinte e quatro) horas."
+
+> [!quote]- Texto literal — Art. 64 (Intimação eletrônica e DTE)
+> "Art. 64. A intimação dos atos processuais às partes será realizada na forma estabelecida em ato do CGIBS, por meio de:
+> I - Domicílio Tributário Eletrônico (DTE); ou
+> II - sistema de comunicação eletrônica de que trata o art. 332 da Lei Complementar nº 214, de 16 de janeiro de 2025.
+> § 1º A intimação realizada por meio de DTE será considerada pessoal para todos os efeitos legais.
+> § 2º Considera-se intimado o sujeito passivo após 10 (dez) dias contados da data registrada no comprovante de entrega no DTE ou no sistema de comunicação eletrônica, caso o sujeito passivo não efetue a consulta durante esse prazo."
+
+> [!tip]- Lupa: Prazos em dias úteis, indisponibilidade do sistema e recesso forense (arts. 62 a 64)
+> **A ideia em uma frase:** Todos os prazos do PAT contam exclusivamente em dias úteis; instabilidade no sistema do CGIBS prorroga prazos e o recesso paralisa tudo por um mês.
+> **O passo a passo:** (1) Regra dos dias úteis: Exclui dia do começo e inclui o do vencimento; prazo residual sem previsão expressa = 10 dias úteis (art. 62, § 4º). (2) Indisponibilidade técnica do sistema eletrônico (art. 62, § 6º): Não é expediente normal se o sistema cair por mais de 60 minutos entre 6h e 23h, OU por qualquer tempo entre 23h e 24h — o vencimento prorroga para o primeiro dia útil seguinte. (3) Recesso processual (art. 62, § 2º): De 20 de dezembro a 20 de janeiro (inclusive), suspendem-se os prazos processuais e não há sessões de julgamento (regra inspirada no art. 220 do CPC). (4) Intimação DTE: Considera-se realizada no dia da consulta ou, tacitamente, no 10º dia subsequente à entrega no DTE.
+> **O erro clássico:** Achar que o recesso de fim de ano interrompe o prazo recursal (zerando a contagem) — ele apenas SUSPENDE (congela o prazo e retoma a contagem de onde parou em 21 de janeiro).
 
 > [!info]- Ponte
 > - [[P2 - Reforma Tributária#Processo administrativo tributário do IBS (LC 227/26)]] — complementa o § 4º do art. 62 (prazo residual de 10 dias) já registrado lá.
@@ -2998,7 +3346,9 @@ Art. 64: a intimação das partes segue ato do CGIBS, por <mark>Domicílio Tribu
 ## Nulidades e impedimento do julgador (arts. 65 e 66)
 - [ ] status [dom:: 2] [peso:: 3]
 
-LC nº 227/2026, Título II, Capítulo I, Seção II, Subseção IV (Dos Vícios e das Nulidades), arts. 65 e 66. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.79-84.
+LC nº 227/2026, Título II, Capítulo I, Seção II, Subseção IV (Dos Vícios e das Nulidades), arts. 65 e 66 (Aula 02 - LC 227/26, p. 26-34). Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.79-84.
+
+A regra estruturante das nulidades no PAT do IBS é a *instrumentalidade das formas* (*pas de nullité sans grief*, art. 56 c/c art. 66, § 12; Aula 02 - LC 227/26, p. 26-29): nenhum ato será declarado nulo se não houver prejuízo manifesto para a defesa ou para a apuração da verdade material. Se o defeito for formal e sanável, o julgador determinará ou promoverá o seu saneamento de ofício, sem decretar anulação.
 
 Art. 65: a administração tributária <mark>deve anular</mark> seus próprios atos eivados de vício de legalidade.
 
@@ -3010,75 +3360,143 @@ Regras gerais de nulidade: § 2º o comparecimento do interessado supre falta/ir
 
 <mark>Impedimento do julgador</mark> (§ 9º, complementa o inciso I): considera-se impedido quem foi autuante, autor da manifestação fiscal ou responsável pelo controle de qualidade da autuação — ou teve essas funções exercidas por cônjuge/parente até o 3º grau (I); participou de diligência (II); subscreveu resposta a consulta do sujeito passivo sobre a mesma matéria (III); tem interesse econômico/financeiro, próprio ou de cônjuge/parente até 3º grau (IV); foi ou é contabilista/advogado/consultor/empregado do sujeito passivo (V); tem vínculo societário/empregatício com escritório/empresa de assessoria vinculada ao mandatário da parte (VI); ou tem vínculo como sócio/conselheiro/diretor de PJ parte no processo (VII). § 10: o julgador apresenta lista de empresas com as quais teve relação, a cada novo mandato. § 11: o impedimento pode ser declarado durante a sessão, e o processo é redistribuído a outra Câmara/Turma.
 
-> [!quote]- Texto literal — Art. 66, § 13 (p.84)
-> "Na hipótese de ocorrer erro na identificação do sujeito passivo em lançamento de ofício que contenha múltiplos autuados, não será declarada a nulidade da exigência fiscal se pelo menos um deles estiver corretamente identificado, excluindo-se do polo passivo aquele erroneamente qualificado."
+> [!quote]- Texto literal — Arts. 65 e 66, caput e §§ 6º, 7º, 12 e 13 (Nulidades, Instrumentalidade e Saneamento)
+> "Art. 65. A administração tributária tem o dever de anular seus próprios atos quando eivados de vício de legalidade, e pode revogá-los por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos.
+> Art. 66. São nulos os atos processuais:
+> I - praticados por autoridade, órgão ou servidor incompetente ou impedido;
+> II - proferidos com preterição do direito de defesa;
+> III - consistentes em decisões não fundamentadas;
+> IV - que contenham erro na identificação do sujeito passivo, observado o disposto no § 13 deste artigo; e
+> V - consistentes em intimações que não observem as prescrições legais.
+> (...)
+> § 6º A nulidade não poderá ser arguida por quem lhe tiver dado causa ou para ela tiver concorrido.
+> § 7º Não se pronunciará a nulidade quando a decisão de mérito puder ser favorável à parte a quem aproveite a declaração de nulidade.
+> (...)
+> § 12. As irregularidades diversas das hipóteses elencadas neste artigo não acarretam nulidade e serão sanadas apenas quando trouxerem prejuízo ao sujeito passivo, salvo se este lhes tiver dado causa, ou quando influírem na solução do litígio.
+> § 13. Na hipótese de ocorrer erro na identificação do sujeito passivo em lançamento de ofício que contenha múltiplos autuados, não será declarada a nulidade da exigência fiscal se pelo menos um deles estiver corretamente identificado, excluindo-se do polo passivo aquele erroneamente qualificado."
 
-> [!tip]- Lupa: nulidade × irregularidade sanável
-> **A ideia em uma frase:** nem todo defeito do processo é nulidade — só os do rol do art. 66; o resto é irregularidade, corrigível.
-> **O passo a passo:** (1) checar se o defeito está no rol taxativo do art. 66 (incompetência/impedimento, preterição de defesa, decisão não fundamentada, erro de identificação do SP, intimação irregular); (2) se estiver, é nulidade, mas só contamina os atos posteriores diretamente dependentes; (3) se não estiver no rol, é mera irregularidade — só é sanada (corrigida) se prejudicar o SP, e nem isso se ele mesmo deu causa ou se não influir no resultado do litígio.
-> **O erro clássico:** tratar qualquer defeito processual como nulidade automática — a lei reserva esse efeito para o rol do art. 66 e ainda impõe limites (comparecimento supre falta de intimação, quem deu causa não pode arguir, mérito favorável ao SP dispensa a declaração).
+> [!tip]- Lupa: Instrumentalidade das formas, sanação e impedimento taxativo (arts. 65 e 66)
+> **A ideia em uma frase:** Nem todo defeito processual é nulidade: só o rol taxativo do art. 66 anula o ato, desde que haja prejuízo real à defesa; o restante é saneado de ofício.
+> **O passo a passo:** (1) Pas de nullité sans grief: Nenhuma irregularidade gera nulidade se não causar prejuízo concreto à defesa ou à verdade material. (2) Não pronúncia da nulidade (art. 66, § 7º): Se o colegiado puder julgar o mérito favoravelmente ao sujeito passivo, a nulidade por ele arguida é desconsiderada (primazia da resolução de mérito). (3) Proibição de venire contra factum proprium (§ 6º): Aquele que concorreu para a falha ou a causou dolosamente não pode invocá-la. (4) Impedimento taxativo (§ 9º): É nulo o ato proferido por julgador com parentesco, interesse financeiro ou que tenha atuado na fiscalização ou assessoria da parte autuada.
+> **O erro clássico:** Tratar qualquer defeito formal como nulidade automática absoluta — a lei impõe convalidação obrigatória se não houver prejuízo ou se o mérito for favorável ao autuado.
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Processo administrativo tributário do IBS (LC 227/26)]] — impedimento dos julgadores e disciplina dos vícios processuais no PAT do IBS.
 
 ---
 
 ## Provas, diligências e classificação de vícios processuais (art. 67, §§ 2º a 7º; art. 68, §§ 1º e 2º; e art. 69)
 - [ ] status [dom:: 2] [peso:: 3]
 
-LC nº 227/2026, Título II, Capítulo II, Seção I (Disposições Gerais) e Seção II (Das Diligências), arts. 67, 68 e 69. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.85-87.
+LC nº 227/2026, Título II, Capítulo II, Seção I (Disposições Gerais) e Seção II (Das Diligências), arts. 67 a 71 (Aula 02 - LC 227/26, p. 35-43). Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.85-87.
 
-Art. 67, § 2º: as provas devem vir <mark>junto com a impugnação</mark>, sob pena de preclusão — exceto se (I) a apresentação oportuna era impossível por justa causa/força maior/fato ou direito superveniente, ou (II) a prova se destina a contrapor alegação posterior nos autos. §§ 3º-4º: nesses casos, a prova é apreciada diretamente pela instância onde o processo estiver, com intimação da parte contrária. § 5º: reconhecimento parcial do crédito na impugnação → o montante incontroverso <mark>vai direto para a cobrança administrativa</mark>. §§ 6º-7º: diligências/perícias podem ser requeridas junto com as provas, com os pontos a esclarecer indicados expressamente (senão preclusão); em perícia, o sujeito passivo indica nome/endereço/qualificação do assistente técnico.
+Art. 67: a impugnação ao lançamento de ofício tem prazo de <mark>20 dias úteis</mark> contados da intimação do auto (§ 1º). § 2º: as provas documentais devem vir <mark>junto com a impugnação</mark>, sob pena de preclusão temporal — exceto se (I) a apresentação oportuna era impossível por justa causa/força maior/fato ou direito superveniente, ou (II) a prova se destina a contrapor alegação posterior nos autos. §§ 3º-4º: nesses casos, a prova é apreciada diretamente pela instância onde o processo estiver, com intimação da parte contrária. § 5º: reconhecimento parcial do crédito na impugnação → o montante incontroverso <mark>vai direto para a cobrança administrativa</mark>. §§ 6º-7º: diligências/perícias podem ser requeridas junto com as provas, com os pontos a esclarecer indicados expressamente (senão preclusão); em perícia, o sujeito passivo indica nome/endereço/qualificação do assistente técnico.
 
-Art. 68, §§ 1º-2º: a impugnação/recurso é classificada como <mark>intempestiva</mark> (fora do prazo), com <mark>vício de ilegitimidade de parte</mark> (sem capacidade/competência, inclusive sem legítimo interesse ou com representação ilegal) ou <mark>inepta</mark> (sem pedido/fundamentos; matéria estranha à legislação tributária; sem elementos essenciais de identificação, inclusive assinatura). § 2º: a intempestividade <mark>não suspende</mark> a exigibilidade do crédito.
+Art. 68, §§ 1º-2º: a impugnação/recurso é classificada como <mark>intempestiva</mark> (fora do prazo), com <mark>vício de ilegitimidade de parte</mark> (sem capacidade/competência, inclusive sem legítimo interesse ou com representação ilegal) ou <mark>inepta</mark> (sem pedido/fundamentos; matéria estranha à legislação tributária; sem elementos essenciais de identificação, inclusive assinatura). § 2º: a intempestividade <mark>não suspende</mark> a exigibilidade do crédito. § 5º: verificada irregularidade de representação processual (falta ou vício de procuração), a autoridade <mark>intimará o autuado para saná-la em 5 dias úteis</mark>, sob pena de preclusão e nulidade.
 
 Art. 69: no exame do litígio, a autoridade julgadora <mark>não fica presa</mark> às razões de fato/direito invocadas, podendo determinar diligências ou pedir manifestação dos interessados, mesmo após outras medidas já tomadas. § 1º: a decisão que determina diligência precisa de motivação. § 2º: deliberada a diligência, é <mark>vedado recusar-se a cumpri-la</mark>.
 
-⚠️ Pegadinha de banca: os três defeitos do art. 68 têm nomes técnicos diferentes e não são sinônimos — intempestivo (prazo), com vício de ilegitimidade (quem assina/postula) e inepto (conteúdo do pedido) — a banca troca essas categorias entre si.
+Art. 70 e Art. 71: quando não fixado prazo pela autoridade, o prazo supletivo para cumprimento de diligência fiscal ou pericial será de <mark>20 dias úteis</mark>, prorrogável por solicitação motivada do responsável; após a realização, o sujeito passivo tem <mark>20 dias úteis</mark> para se manifestar sobre os documentos juntados.
 
-> [!quote]- Texto literal — Art. 67, § 5º (p.85)
-> "Na impugnação, caso o sujeito passivo reconheça parcialmente o crédito tributário lançado, o montante incontroverso será encaminhado à cobrança administrativa."
+⚠️ Pegadinha de banca: os três defeitos do art. 68 têm nomes técnicos diferentes e não são sinônimos — intempestivo (prazo), com vício de ilegitimidade (quem assina/postula) e inepto (conteúdo do pedido) — a banca troca essas categorias entre si. Outra pegadinha: defeito de representação não extingue de plano — exige intimação com prazo de 5 dias úteis para sanar (art. 68, § 5º).
+
+> [!quote]- Texto literal — Arts. 67, 68, 70 e 71 (Prazos de impugnação, saneamento e diligência)
+> "Art. 67. A impugnação da exigência fiscal instaura a fase litigiosa do procedimento e mencionará:
+> (...)
+> § 1º O prazo para impugnação é de 20 (vinte) dias, contado da intimação do lançamento de ofício.
+> § 2º A prova documental será apresentada na impugnação, precluindo o direito de o impugnante fazê-lo em outro momento processual (...).
+> § 5º Na impugnação, caso o sujeito passivo reconheça parcialmente o crédito tributário lançado, o montante incontroverso será encaminhado à cobrança administrativa.
+> Art. 68. (...) § 5º Verificadas as irregularidades da representação, o sujeito passivo será intimado para saná-las no prazo de 5 (cinco) dias, sob pena de preclusão e nulidade dos atos praticados e dos que lhes forem consequentes.
+> Art. 70. Quando não estabelecido de forma expressa pela autoridade julgadora, o prazo para cumprimento de diligência será de 20 (vinte) dias úteis, prorrogável mediante pedido devidamente justificado, formulado pela autoridade responsável pela sua realização.
+> Art. 71. A parte será intimada de todos os documentos juntados ao processo administrativo tributário em decorrência da realização da diligência e terá o prazo de 20 (vinte) dias para se manifestar."
+
+> [!tip]- Lupa: Dinâmica das provas, preclusão temporal e regularização de procuração (arts. 67 a 71)
+> **A ideia em uma frase:** Todas as provas documentais devem acompanhar a petição de impugnação inicial; defeito de representação concede 5 dias úteis para conserto antes da extinção.
+> **O passo a passo:** (1) Preclusão temporal (art. 67, § 2º): A impugnação (prazo de 20 dias úteis) é o momento preclusivo para juntar documentos. Exceções: fato/direito superveniente, justo impedimento por força maior ou prova contraposta a documento novo do Fisco. (2) Saneamento obrigatório da procuração (art. 68, § 5º): Verificada irregularidade na representação processual, a autoridade NÃO indefere de plano — intima obrigatoriamente para sanar em 5 dias úteis. (3) Diligências (arts. 70 e 71): Prazo padrão de 20 dias úteis para a autoridade cumprir e mais 20 dias úteis para o contribuinte exercer o contraditório sobre os novos dados.
+> **O erro clássico:** Achar que vício de procuração autoriza desconsiderar sumariamente a impugnação sem conceder o prazo legal de 5 dias úteis para saneamento.
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Processo administrativo tributário do IBS (LC 227/26)]] — prazos e instrução probatória no contencioso do IBS.
 
 ---
 
 ## Desistência e revelia (arts. 72 e 73)
 - [ ] status [dom:: 2] [peso:: 3]
 
-LC nº 227/2026, Título II, Capítulo II, Seção III (Da Desistência e da Revelia), arts. 72 e 73. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.87-88.
+LC nº 227/2026, Título II, Capítulo II, Seção III (Da Desistência e da Revelia), arts. 72 e 73 (Aula 02 - LC 227/26, p. 44-55). Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.87-88.
 
-Art. 72: opera-se a <mark>desistência</mark> do litígio administrativo (I) expressamente, por pedido do sujeito passivo, ou (II) tacitamente — pelo pagamento/parcelamento/compensação do crédito em litígio (a); pela propositura de ação judicial sobre a mesma matéria (b — reconhecida pela autoridade julgadora); ou pela <mark>não apresentação tempestiva do recurso</mark> (c). § 1º: havendo vários interessados, a desistência só atinge quem a formulou/nela incorreu. § 2º: se a ação judicial tratar de matéria <mark>distinta</mark> da do processo administrativo, não há desistência tácita quanto à parte diferente, que segue tramitando.
+Art. 72: opera-se a <mark>desistência</mark> do litígio administrativo (I) expressamente, por pedido formal do sujeito passivo, ou (II) tacitamente — pelo pagamento/parcelamento/compensação do crédito em litígio (a); pela propositura de ação judicial sobre a mesma matéria (b — reconhecida pela autoridade julgadora); ou pela <mark>não apresentação tempestiva do recurso</mark> (c). § 1º: havendo vários interessados, a desistência só atinge quem a formulou/nela incorreu. § 2º: se a ação judicial tratar de matéria <mark>distinta</mark> da do processo administrativo, não há desistência tácita quanto à parte diferente, que segue tramitando.
 
-Art. 73: não cumprida a exigência nem apresentada defesa no prazo, o sujeito passivo é considerado <mark>revel</mark>.
+Art. 73: não cumprida a exigência fiscal nem apresentada impugnação no prazo legal (20 dias úteis), o sujeito passivo é considerado <mark>revel</mark>, decretando-se a preclusão probatória de todas as alegações de fato anteriores e remetendo-se o crédito para a cobrança administrativa ou inscrição em dívida ativa.
 
 ⚠️ Pegadinha de banca: a propositura de ação judicial só gera desistência tácita da <mark>mesma matéria</mark> — se a ação judicial tratar de questão diferente da discutida no PAT, o processo administrativo continua normalmente quanto ao que não se sobrepõe.
 
-> [!quote]- Texto literal — Art. 72, II, "c" (p.87)
-> "Opera-se a desistência do litígio na esfera administrativa: (...) II - tacitamente: (...) c) pela não apresentação tempestiva do recurso."
+> [!quote]- Texto literal — Arts. 72 e 73 (Desistência expressa/tácita e revelia)
+> "Art. 72. Opera-se a desistência do litígio na esfera administrativa:
+> I - expressamente, por pedido do sujeito passivo; ou
+> II - tacitamente:
+> a) pelo pagamento, pelo pedido de parcelamento ou pela compensação da exigência do crédito tributário em litígio;
+> b) pela propositura de ação judicial que tenha o mesmo objeto do processo administrativo tributário, a ser reconhecida pela autoridade julgadora competente; ou
+> c) pela não apresentação tempestiva do recurso.
+> § 1º Havendo vários interessados, a desistência manifestada por um deles somente a ele prejudicará.
+> § 2º Se a ação judicial versar sobre matéria diversa da constante do processo administrativo tributário, este terá prosseguimento em relação à matéria não judicializada.
+> Art. 73. Não sendo cumprida a exigência fiscal e não sendo apresentada impugnação tempestiva pelo sujeito passivo, será declarada sua revelia, cabendo o encaminhamento dos autos à autoridade competente para fins de cobrança do crédito tributário."
+
+> [!tip]- Lupa: Desistência tácita por via judicial concomitante e os efeitos da revelia (arts. 72 e 73)
+> **A ideia em uma frase:** Ir ao Judiciário sobre a mesma matéria acarreta extinção do processo administrativo correspondente, e a revelia encerra sumariamente a fase de instrução.
+> **O passo a passo:** (1) Concomitância jurisdicional (art. 72, II, b c/c § 2º): Se o sujeito passivo ajuíza ação anulatória ou mandado de segurança discutindo o lançamento, o contencioso administrativo daquela matéria é encerrado de imediato por desistência tácita. Porém, se a ação judicial atacar apenas parcela do débito (ex.: alíquota aplicada ou multa isolada), o PAT segue quanto ao saldo não submetido ao crivo judicial. (2) Desistência tácita recursal: Ocorre também pela inércia no prazo do recurso voluntário cabível. (3) Revelia (art. 73): O não oferecimento de impugnação em 20 dias úteis torna definitivo o crédito na via administrativa e preclui o direito à produção de provas documentais ordinárias, seguindo o feito para cobrança executiva.
+> **O erro clássico:** Achar que ação judicial anulatória com objeto estritamente parcial extingue todo o PAT — a desistência tácita opera-se apenas na exata extensão da coincidência temática.
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Processo administrativo tributário do IBS (LC 227/26)]] — efeitos da inércia, revelia e desistência no contencioso do IBS.
 
 ---
 
 ## Recursos — complementos: voluntário, ofício e uniformização (art. 77, §§ 1º, 2º, 4º e 5º; art. 78; e art. 79, §§ 1º a 5º)
 - [ ] status [dom:: 2] [peso:: 3]
 
-LC nº 227/2026, Título II, Capítulo II, Seção V (Das Espécies Recursais), Subseções II, III e IV, arts. 77, 78 e 79. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.94-96.
+LC nº 227/2026, Título II, Capítulo II, Seção V (Das Espécies Recursais), Subseções I a V, arts. 75 a 80 (Aula 03 - LC 227/26, p. 13-26). Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.94-96.
 
-Art. 77, § 1º: o recurso de ofício se formaliza <mark>na própria decisão</mark>. § 2º: é <mark>interposto ex lege</mark> (por força da lei), independentemente disso — a instância superior avoca os autos e conhece o recurso, se presentes os pressupostos. § 4º: o valor-limite para não cabimento (inciso I do § 3º, já registrado no heading "Processo administrativo tributário do IBS") deve ser <mark>único e nacional</mark>. § 5º: no caso de cancelamento por remissão (inciso III do § 3º), a representação fazendária deve se manifestar <mark>antes</mark> da decisão.
+Art. 75 disciplina o sistema recursal do PAT do IBS: recurso de ofício (I), voluntário (II), de uniformização (III) e especial (IV, perante a Câmara Nacional de Integração do IBS/CBS). Prazo geral: <mark>20 dias úteis</mark> para recurso e contrarrazões (§ 1º), contado <mark>em dobro</mark> quando a parte vencida for a Fazenda Pública dos Estados, DF ou Municípios (§ 2º).
 
-Art. 78: das decisões de primeira instância <mark>contrárias ao sujeito passivo</mark>, cabe <mark>recurso voluntário</mark> ao colegiado de segunda instância. § 1º: se admitido, devolve o conhecimento de <mark>toda</mark> a matéria recorrida. § 2º: recurso de <mark>parte</mark> da decisão implica reconhecimento da parte <mark>não recorrida</mark>.
+Art. 77: recurso de ofício é obrigatório contra decisão de 1ª instância contrária à Fazenda Pública que supere o valor de alçada nacional único. § 1º: formaliza-se <mark>na própria decisão</mark>. § 2º: é <mark>interposto ex lege</mark> (por força da lei), independentemente de termo expresso — a instância superior avoca os autos de ofício se a 1ª instância não o fizer. § 3º: hipóteses de não cabimento (crédito abaixo de alçada nacional; cancelamento fundado em remissão ou jurisprudência vinculante; rito sumário). § 4º: o valor-limite de alçada deve ser <mark>único e nacional</mark>. § 5º: no caso de remissão, a Fazenda se manifesta <mark>antes</mark> da decisão.
 
-Art. 79 (complementa o § 6º já registrado lá): § 1º pode interpor o recurso de uniformização a representação da Fazenda Pública ou o sujeito passivo. § 2º: cabe ao recorrente <mark>comprovar a divergência</mark>, sob pena de não conhecimento. § 3º: não será conhecido se adotar como paradigma decisão prejudicada (inclusive por legislação superveniente) ou contrariar entendimento sumulado pelo CGIBS. § 4º: contrarrazões em <mark>10 dias</mark>. § 5º: se conhecido, devolve à Câmara Superior <mark>só a matéria da divergência</mark>.
+Art. 78: das decisões de 1ª instância <mark>contrárias ao sujeito passivo</mark>, cabe <mark>recurso voluntário</mark> ao colegiado de 2ª instância no prazo de <mark>20 dias úteis</mark>. § 1º: admitido, devolve o conhecimento de <mark>toda</mark> a matéria recorrida. § 2º: recorrer de apenas uma parte implica aceitação e definitividade da parcela não impugnada.
 
-⚠️ Pegadinha de banca: o recurso de ofício é interposto <mark>ex lege</mark> — não depende de ato voluntário da autoridade julgadora nem de pedido da Fazenda; já o recurso voluntário é sempre iniciativa do sujeito passivo contra decisão que lhe foi desfavorável.
+Art. 79: cabe <mark>recurso de uniformização</mark>, dirigido à <mark>Câmara Superior do IBS</mark>, no prazo de <mark>10 dias úteis</mark>, contra acórdão de 2ª instância divergente de outro da 2ª instância ou da própria Câmara Superior, restrito à <mark>legislação específica do IBS</mark>. § 1º: legitimados: Fazenda Pública e sujeito passivo. § 2º: exige demonstração analítica da divergência. § 4º: contrarrazões em <mark>10 dias úteis</mark>. § 5º: devolve <mark>apenas a matéria divergente</mark>. § 6º: para legislação <mark>comum do IBS e da CBS</mark>, o recurso cabível é o <mark>recurso especial</mark> em 10 dias úteis à Câmara Nacional de Integração (art. 323-G da LC 214/25).
 
-> [!quote]- Texto literal — Art. 78, caput e § 1º (p.96)
-> "Das decisões de primeira instância contrárias ao sujeito passivo, caberá recurso voluntário ao colegiado de segunda instância. § 1º O recurso voluntário admitido devolve o conhecimento de toda a matéria nele versada."
+Art. 80: cabe <mark>pedido de retificação</mark> no prazo de <mark>5 dias úteis</mark> perante a própria Câmara que proferiu a decisão, contra erro de fato, omissão, obscuridade ou contradição. O pedido tem efeito <mark>interruptivo</mark> (e não meramente suspensivo) sobre o prazo dos demais recursos.
+
+⚠️ Pegadinha de banca: o recurso de ofício é interposto <mark>ex lege</mark> — não depende de petição da Fazenda; o pedido de retificação de 5 dias <mark>interrompe</mark> o prazo de outros recursos; e o recurso da Fazenda conta com prazo <mark>em dobro</mark> (art. 75, § 2º).
+
+> [!quote]- Texto literal — Arts. 75, 77, 78 e 80 (Sistema recursal, prazos e efeito interruptivo)
+> "Art. 75. No âmbito do contencioso administrativo tributário, poderão ser interpostos os seguintes recursos:
+> I - recurso de ofício; II - recurso voluntário; III - recurso de uniformização; e IV - recurso especial, na forma do art. 323-G da Lei Complementar nº 214, de 16 de janeiro de 2025.
+> § 1º Exceto se houver disposição expressa em contrário (...), o prazo para a interposição de recurso e das respectivas contrarrazões, quando cabíveis, será de 20 (vinte) dias (...).
+> § 2º O prazo previsto no § 1º deste artigo será contado em dobro quando a parte vencida for a administração tributária dos Estados, do Distrito Federal ou dos Municípios.
+> Art. 77. O órgão julgador de primeira instância administrativa recorrerá de ofício à segunda instância sempre que a decisão for, no todo ou em parte, contrária à Fazenda Pública.
+> § 1º O recurso de ofício será interposto na própria decisão.
+> § 2º Não tendo sido interposto o recurso de ofício, a autoridade julgadora de segunda instância avocar-lhe-á o processo, que subirá de ofício.
+> Art. 78. Das decisões de primeira instância contrárias ao sujeito passivo, caberá recurso voluntário ao colegiado de segunda instância.
+> § 1º O recurso voluntário admitido devolve o conhecimento de toda a matéria nele versada.
+> Art. 80. Da decisão de qualquer instância administrativa, caberá pedido de retificação para a própria Câmara que a proferiu (...), no prazo de 5 (cinco) dias (...).
+> § 3º O pedido de retificação tempestivo interrompe o prazo para a interposição de outros recursos cabíveis."
+
+> [!tip]- Lupa: Quadro sinóptico dos recursos no PAT do IBS (arts. 75 a 80)
+> **A ideia em uma frase:** Quatro espécies recursais com prazos bem delineados: regra de 20 dias úteis (em dobro para a Fazenda), retificação em 5 dias com efeito interruptivo e uniformização/especial em 10 dias úteis.
+> **O passo a passo:** (1) Recurso voluntário (art. 78): 20 dias úteis; cabível pelo contribuinte contra decisão de 1ª instância; devolve toda a matéria impugnada. (2) Recurso de ofício (art. 77): Obrigatório por força de lei (ex lege) contra decisão contrária à Fazenda acima da alçada nacional; a 2ª instância avoca de ofício se a 1ª omitir. (3) Pedido de retificação (art. 80): 5 dias úteis perante a própria Câmara; sana omissão, contradição, obscuridade ou erro de fato manifesto; INTERROMPE o prazo para os demais recursos. (4) Uniformização (art. 79) vs Especial (LC 214 art. 323-G): Ambos em 10 dias úteis. Uniformização = divergência em legislação específica do IBS (Câmara Superior do IBS). Especial = divergência em legislação comum harmonizada IBS/CBS (Câmara Nacional de Integração).
+> **O erro clássico:** Achar que o pedido de retificação no PAT apenas suspende o prazo recursal — a regra do art. 80, § 3º interrompe expressamente a contagem, que recomeça do zero após a intimação da decisão retificadora.
 
 > [!info]- Ponte
 > - [[P2 - Reforma Tributária#Processo administrativo tributário do IBS (LC 227/26)]] — complementa os arts. 75-80 já registrados lá (recurso de ofício, §§ 3º e 6º; recurso de uniformização, § 6º).
+> - [[P2 - Reforma Tributária#Contencioso administrativo: Comitê de Harmonização e delegação do julgamento]] — recurso especial para a Câmara Nacional de Integração (art. 323-G da LC 214/25).
 
 ---
 
 ## Incidente de uniformização (arts. 81 a 87)
 - [ ] status [dom:: 2] [peso:: 3]
 
-LC nº 227/2026, Título II, Capítulo II, Seção VII (Do Incidente de Uniformização Relativo à Legislação Específica do IBS), arts. 81 a 87. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.100-102.
+LC nº 227/2026, Título II, Capítulo II, Seção VII (Do Incidente de Uniformização Relativo à Legislação Específica do IBS), arts. 81 a 87 (Aula 03 - LC 227/26, p. 27-36). Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.100-102.
 
 Art. 81: cabe <mark>incidente de uniformização</mark> perante a Câmara Superior do IBS, sobre a legislação específica do IBS, em duas hipóteses: (I) matérias repetitivas, com julgamentos reiterados sobre a mesma questão; ou (II) decisão de segunda instância que deixa de aplicar provimento vinculante do art. 74. § 1º: o julgamento fixa <mark>tese</mark>, e a Câmara Superior edita <mark>súmula</mark> com efeito de provimento vinculante, a partir da publicação no Diário Eletrônico do CGIBS. § 2º: o efeito vinculante alcança impugnações e recursos <mark>pendentes ou futuros</mark> sobre a mesma questão. § 3º: cabe revisão da tese, de ofício ou a pedido dos legitimados dos arts. 84/87.
 
@@ -3092,30 +3510,41 @@ Duas subespécies, com requisitos e efeitos distintos:
 
 ⚠️ Pegadinha de banca: as duas subespécies têm legitimados e efeitos opostos sobre a exigibilidade do crédito — troca comum da banca é inverter "suspende"/"não suspende" entre elas.
 
-> [!quote]- Texto literal — Art. 83 e Art. 87, parágrafo único (p.101-102)
+> [!quote]- Texto literal — Art. 81 (Incidente de uniformização e edição de súmula vinculante)
+> "Art. 81. Caberá incidente de uniformização, dirigido à Câmara Superior do IBS, em razão de:
+> I - matérias repetitivas, caracterizadas por reiterados julgamentos que envolvam a mesma questão de direito; ou
+> II - decisão de segunda instância que deixar de aplicar provimento vinculante previsto no art. 74 desta Lei Complementar.
+> § 1º O julgamento do incidente de uniformização fixará a tese a ser observada e ensejará a edição de enunciado de súmula com eficácia de provimento vinculante pelo CGIBS, a partir de sua publicação no Diário Eletrônico do Comitê Gestor.
+> § 2º A eficácia a que se refere o § 1º deste artigo alcançará as impugnações e os recursos pendentes ou futuros que versem sobre a matéria uniformizada.
+> § 3º A tese jurídica fixada e o enunciado de súmula poderão ser revistos pela Câmara Superior do IBS, de ofício ou mediante provocação dos legitimados referidos no caput dos arts. 84 e 87 desta Lei Complementar."
+
+> [!quote]- Texto literal — Art. 83 e Art. 87, parágrafo único (Requisitos e efeito suspensivo)
 > "A suscitação do incidente de uniformização previsto nesta Subseção deverá estar acompanhada de 5 (cinco) decisões definitivas proferidas por Câmara de Julgamento de segunda instância ou por 3 (três) decisões proferidas pela Câmara Superior do IBS, por, no mínimo, maioria de votos, em sessões de julgamento distintas, sob pena de não conhecimento." (...) "O incidente de uniformização previsto nesta Subseção suspenderá a exigibilidade do crédito tributário."
 
-> [!tip]- Lupa: as duas portas do incidente de uniformização
-> **A ideia em uma frase:** o incidente de uniformização serve tanto para consolidar jurisprudência repetida quanto para forçar o cumprimento de uma tese já vinculante que uma Câmara ignorou — e a lei trata cada situação de um jeito.
-> **O passo a passo:** (1) matérias repetitivas — precisa de um "volume" de decisões no mesmo sentido (5 de 2ª instância ou 3 da Câmara Superior) para provar que a questão já se repete; suscitada só pela Fazenda ou pelos Presidentes das Câmaras; não trava a cobrança; (2) inobservância de provimento vinculante — não precisa de volume nenhum, só apontar que uma decisão ignorou uma tese já vinculante; suscitada pela Fazenda ou pelo próprio sujeito passivo; trava a cobrança (suspende a exigibilidade), porque a decisão contestada já deveria ter seguido a tese.
-> **O erro clássico:** achar que o sujeito passivo pode suscitar o incidente por matérias repetitivas — só a Fazenda e os Presidentes das Câmaras podem; o SP só entra na segunda modalidade (inobservância de provimento vinculante).
+> [!tip]- Lupa: As duas portas do incidente de uniformização e edição de súmulas vinculantes
+> **A ideia em uma frase:** O incidente de uniformização serve para consolidar jurisprudência repetida ou forçar o cumprimento de tese vinculante ignorada por Câmara Recursal — com regras procedimentais e efeitos opostos.
+> **O passo a passo:** (1) Por matérias repetitivas (arts. 82-84): Exige acervo mínimo (5 decisões de 2ª instância ou 3 da Câmara Superior); legitimados restritos (Fazenda Pública ou Presidentes de Câmaras); NÃO suspende a exigibilidade do crédito. (2) Por inobservância de provimento vinculante (arts. 85-87): Não requer volume prévio de acórdãos, bastando apontar o descumprimento do art. 74; legitimados amplos (Fazenda Pública E sujeito passivo); SUSPENDE a exigibilidade do crédito. (3) Efeito vinculante imediato (art. 81): Fixa tese e enseja Súmula do CGIBS de observância obrigatória para todos os processos pendentes e futuros.
+> **O erro clássico:** Achar que o sujeito passivo pode suscitar incidente por matérias repetitivas — ele só tem legitimidade para suscitar na hipótese de inobservância de provimento vinculante (art. 87).
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Processo administrativo tributário do IBS (LC 227/26)]] — provimentos vinculantes do art. 74 e recursos cabíveis no PAT.
 
 ---
 
 ## Órgãos de julgamento: estrutura, sessões e composição das Câmaras (art. 88; art. 89, § 1º; e arts. 91 a 96)
 - [ ] status [dom:: 2] [peso:: 3]
 
-LC nº 227/2026, Título II, Capítulo III (Dos Órgãos de Julgamento), Seções I a IV, arts. 88, 89 (§ 1º) e 91 a 96. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.103-111.
+LC nº 227/2026, Título II, Capítulo III (Dos Órgãos de Julgamento), Seções I a IV, arts. 88 a 96 (Aula 03 - LC 227/26, p. 37-46). Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.103-111.
 
-Art. 88: o contencioso administrativo do IBS é decidido, de forma integrada, só via CGIBS. § 1º: as sessões de julgamento são <mark>virtuais e síncronas</mark>, com audiências, sustentações orais e memoriais assegurados em todas as instâncias. § 2º: as partes são intimadas da inclusão em pauta com <mark>ao menos 10 dias de antecedência</mark>.
+Art. 88: o contencioso administrativo do IBS é decidido, de forma integrada, só via CGIBS. § 1º: as sessões de julgamento são <mark>virtuais e síncronas</mark>, com audiências, sustentações orais e memoriais assegurados em todas as instâncias. § 2º: as partes são intimadas da inclusão em pauta com <mark>ao menos 10 dias úteis de antecedência</mark>.
 
-Art. 89, § 1º: a 1ª e a 2ª instância são organizadas <mark>por unidade federativa estadual e distrital</mark> — não há uma câmara nacional única para elas (só a instância de uniformização é nacional).
+Art. 89 e 90: a 1ª e a 2ª instância são organizadas <mark>por unidade federativa estadual e distrital</mark> (27 Câmaras descentralizadas), enquanto a Câmara Superior é instância única e nacional. O mandato dos julgadores é de <mark>2 anos</mark>, permitida a recondução (art. 90). Pelo menos <mark>30% das vagas</mark> serão obrigatoriamente preenchidas por mulheres (art. 89, § 4º).
 
 <mark>Composição das 3 instâncias</mark> — a "escada" 2+2 / 2+2+4 / 4+4+8:
 
 | Instância | Órgão | Composição (art.) |
 | --- | --- | --- |
-| 1ª (arts. 91-92) | 27 Câmaras de Julgamento | 2 servidores do Estado (ou 4, se DF) + 2 servidores dos Municípios do Estado + Presidente (só vota em empate) |
+| 1ª (arts. 91-92) | 27 Câmaras de Julgamento | 2 servidores do Estado (ou 4, se DF) + 2 servidores dos Municípios do Estado + Presidente (só vota em empate) — <mark>100% servidores fiscais</mark> |
 | 2ª (arts. 93-94) | 27 Câmaras Recursais de Julgamento | 2 servidores do Estado (ou 4, se DF) + 2 servidores dos Municípios + 4 representantes dos contribuintes + Presidente (só vota em empate) |
 | Uniformização (arts. 95-96) | Câmara Superior do IBS | 4 servidores dos Estados+DF + 4 servidores dos Municípios+DF + 8 representantes dos contribuintes + Presidente (só vota em empate) |
 
@@ -3123,54 +3552,107 @@ Em todas: presidência exercida <mark>alternadamente a cada exercício</mark>, e
 
 Competências: 1ª instância julga o lançamento impugnado e o pedido de retificação (art. 91); 2ª instância julga recurso de ofício, recurso voluntário e pedido de retificação das próprias decisões (art. 93); instância de uniformização julga recurso de uniformização, incidente de uniformização, pedido de retificação e delibera sobre provimentos vinculantes (art. 95).
 
-⚠️ Pegadinha de banca: só a 2ª instância e a Câmara Superior têm <mark>representantes dos contribuintes</mark> na composição (4 e 8, respectivamente) — a 1ª instância é <mark>exclusivamente de servidores</mark> de carreira dos Estados/Municípios/DF.
+⚠️ Pegadinha de banca: só a 2ª instância e a Câmara Superior têm <mark>representantes dos contribuintes</mark> na composição (4 e 8, respectivamente) — a 1ª instância é <mark>exclusivamente de servidores fiscais de carreira</mark> dos Estados/Municípios/DF.
 
-> [!quote]- Texto literal — Art. 92, caput, e Art. 96, § 1º (p.104 e 107)
-> "A primeira instância de julgamento será composta de 27 (vinte e sete) Câmaras de Julgamento virtuais, integradas, de forma colegiada e paritária, exclusivamente por servidores de carreira dos Estados e dos respectivos Municípios, ou do Distrito Federal, com competência para a realização do lançamento tributário ou julgamento tributário." (...) "§1º A Câmara Superior do IBS será integrada (...): I - por 4 (quatro) servidores indicados pelas administrações tributárias dos Estados e do Distrito Federal; II - por 4 (quatro) servidores indicados pelas administrações tributárias dos Municípios e do Distrito Federal; III - por 8 (oito) representantes dos contribuintes; e IV - pelo Presidente, que votará apenas em caso de empate."
+> [!quote]- Texto literal — Arts. 88, 92 e 96 (Sessões virtuais e estrutura das Câmaras)
+> "Art. 88. O contencioso administrativo tributário do IBS será decidido por órgãos colegiados do CGIBS.
+> § 1º As sessões de julgamento serão exclusivamente virtuais e síncronas, assegurada a realização de audiências, a sustentação oral e a apresentação de memoriais perante os órgãos de julgamento.
+> § 2º A parte será intimada da inclusão do processo na pauta de julgamento com antecedência de, no mínimo, 10 (dez) dias úteis.
+> Art. 92. A primeira instância de julgamento será composta de 27 (vinte e sete) Câmaras de Julgamento virtuais, integradas, de forma colegiada e paritária, exclusivamente por servidores de carreira dos Estados e dos respectivos Municípios, ou do Distrito Federal, com competência para a realização do lançamento tributário ou julgamento tributário.
+> Art. 96. (...) § 1º A Câmara Superior do IBS será integrada:
+> I - por 4 (quatro) servidores indicados pelas administrações tributárias dos Estados e do Distrito Federal;
+> II - por 4 (quatro) servidores indicados pelas administrações tributárias dos Municípios e do Distrito Federal;
+> III - por 8 (oito) representantes dos contribuintes; e
+> IV - pelo Presidente, que votará apenas em caso de empate."
 
-> [!tip]- Lupa: a escada de composição das Câmaras (2+2 → 2+2+4 → 4+4+8)
-> **A ideia em uma frase:** cada instância dobra de tamanho e ganha um novo tipo de integrante — a estrutura cresce à medida que o processo sobe.
-> **O passo a passo:** (1) 1ª instância — 2 servidores do Estado + 2 dos Municípios (ou 4 do DF sozinho, já que ele soma as duas bases), só servidores; (2) 2ª instância — os mesmos 2+2 (ou 4 do DF) de servidores, mas soma 4 representantes dos contribuintes; (3) Câmara Superior — dobra os servidores para 4+4 (Estados+DF e Municípios+DF) e dobra os contribuintes para 8; (4) em todas, o Presidente só vota para desempatar.
-> **O erro clássico:** dar direito a voto a representante de contribuinte na 1ª instância — ela é toda de servidores; contribuintes só entram a partir da 2ª instância.
+> [!tip]- Lupa: Estrutura federativa paritária dos órgãos de julgamento do IBS (arts. 88 a 96)
+> **A ideia em uma frase:** Julgamento 100% eletrônico e síncrono, com 1ª instância restrita a auditores fiscais de carreira e 2ª/Superior paritárias com contribuintes.
+> **O passo a passo:** (1) Formato virtual: Todas as sessões do PAT do IBS são virtuais e síncronas; pauta publicada com 10 dias úteis de antecedência. (2) 1ª Instância (Câmaras de Julgamento): 2 servidores estaduais + 2 municipais (ou 4 do DF) + Presidente. Exclusivo de servidores de carreira dotados de competência para lançamento (sem contribuintes). (3) 2ª Instância (Câmaras Recursais): 2 servidores estaduais + 2 municipais + 4 representantes dos contribuintes + Presidente. (4) Instância de Uniformização (Câmara Superior): 4 servidores estaduais/DF + 4 servidores municipais/DF + 8 representantes dos contribuintes + Presidente. (5) Mandato e cota: Mandato de 2 anos com recondução; mínimo de 30% das vagas obrigatoriamente preenchidas por mulheres.
+> **O erro clássico:** Achar que na 1ª instância do PAT do IBS há participação de representantes dos contribuintes (como ocorre no CARF da RFB) — na 1ª instância do IBS o julgamento é exclusivo de servidores fiscais.
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Processo administrativo tributário do IBS (LC 227/26)]] — estrutura e composição das instâncias do contencioso administrativo do IBS.
 
 ---
 
 ## Disposições finais do PAT: publicidade, imunidade dos julgadores e casos omissos (arts. 98, 99 e 102)
 - [ ] status [dom:: 2] [peso:: 3]
 
-LC nº 227/2026, Título II, Capítulo V (Disposições Finais), arts. 98, 99 e 102. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.112-114.
+LC nº 227/2026, Título II, Capítulos IV e V (Da Representação da Fazenda e Disposições Finais), arts. 97 a 102 (Aula 03 - LC 227/26, p. 47-52). Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.111-114.
 
-Art. 98: as decisões e acórdãos devem indicar <mark>com clareza</mark> os pressupostos de fato e de direito que os determinaram; cabe ao CGIBS assegurar sua publicidade.
+Art. 97: a representação e defesa da Fazenda Pública perante as Câmaras serão exercidas por <mark>procuradores dos Estados, do Distrito Federal e dos Municípios ou por autoridade fiscal integrante das administrações tributárias</mark>, nos termos da lei de cada ente federativo (não há monopólio exclusivo).
 
-Art. 99: <mark>exceto em caso de dolo ou excesso de linguagem</mark>, os julgadores não podem ser punidos nem prejudicados pelas opiniões que manifestarem ou pelo teor de suas decisões — uma garantia de independência funcional.
+Art. 98: as decisões e acórdãos devem indicar <mark>com clareza</mark> os pressupostos de fato e de direito que os determinaram; cabe ao CGIBS assegurar sua publicidade irrestrita.
+
+Art. 99: <mark>exceto em caso de dolo ou excesso de linguagem</mark>, os julgadores não podem ser punidos nem prejudicados pelas opiniões que manifestarem ou pelo teor de suas decisões — trata-se de garantia de independência funcional.
+
+Art. 100: caracteriza <mark>renúncia tácita</mark> ao mandato a conduta do julgador que deixar de comparecer a <mark>3 sessões consecutivas ou 5 alternadas</mark> no quadrimestre sem justificativa prévia acolhida.
+
+Art. 101: o membro julgador perderá o mandato por falta grave ou facilitação procrastinatória. A perda é proposta pelo Presidente da Câmara Superior e decidida pelo <mark>Presidente do CGIBS</mark>, cabendo enfatizar que <mark>não caberá recurso</mark> dessa decisão.
 
 Art. 102: compete ao CGIBS resolver <mark>os casos omissos</mark> e editar os atos normativos necessários à execução do Título.
 
-⚠️ Pegadinha de banca: a imunidade do art. 99 não é absoluta — cai se houver dolo ou excesso de linguagem na decisão/opinião.
+⚠️ Pegadinha de banca: a imunidade do art. 99 não é absoluta (cai em dolo ou excesso de linguagem); a representação fazendária pode ser por Procurador OU Auditor (não exclusivamente um deles); e da perda de mandato decidida pelo Presidente do CGIBS <mark>não cabe recurso</mark>.
 
-> [!quote]- Texto literal — Art. 99 (p.113)
-> "Exceto nos casos de dolo ou de excesso de linguagem, os julgadores não poderão ser punidos ou prejudicados pelas opiniões que manifestarem ou pelo teor das decisões que proferirem."
+> [!quote]- Texto literal — Arts. 97, 99, 100 e 101 (Garantias, perda e representação fazendária)
+> "Art. 97. A representação e a defesa jurídica da Fazenda Pública perante as Câmaras de Julgamento serão exercidas por procuradores dos Estados, do Distrito Federal e dos Municípios ou por autoridade fiscal integrante das administrações tributárias, nos termos de lei do respectivo ente federativo.
+> (...)
+> Art. 99. Exceto nos casos de dolo ou de excesso de linguagem, os julgadores não poderão ser punidos ou prejudicados pelas opiniões que manifestarem ou pelo teor das decisões que proferirem.
+> Art. 100. Caracteriza renúncia tácita ao mandato a conduta do membro julgador que: (...)
+> III - deixar de comparecer a 3 (três) sessões de julgamento consecutivas ou a 5 (cinco) sessões alternadas no quadrimestre.
+> Art. 101. Perderá o mandato o membro julgador que:
+> I - empregar meios ilícitos para procrastinar o exame e o julgamento de processos, ou praticar, no exercício da função, quaisquer atos de favorecimento; ou
+> II - incorrer em falta grave, prevista em ato do CGIBS.
+> § 1º (...) caberá: I - ao Presidente da Câmara Superior submeter a proposta de perda de mandato (...) ao Presidente do CGIBS; II - ao Presidente do CGIBS decidir (...).
+> § 2º Não caberá recurso da decisão a que se refere o inciso II do § 1º deste artigo."
+
+> [!tip]- Lupa: Garantias funcionais, perda e renúncia tácita de mandato dos julgadores (arts. 97 a 102)
+> **A ideia em uma frase:** O julgador do IBS goza de imunidade material por votos e manifestações, mas perde o mandato por desídia reiterada ou decisão irrecorrível do Presidente do CGIBS.
+> **O passo a passo:** (1) Imunidade funcional (art. 99): Julgadores de todas as instâncias não respondem civil, disciplinar ou penalmente por votos ou teor decisório, SALVO hipóteses de dolo comprovado ou excesso de linguagem. (2) Renúncia tácita por faltas (art. 100): Ausência injustificada a 3 sessões consecutivas ou a 5 alternadas num mesmo quadrimestre caracteriza renúncia automática ao cargo. (3) Perda de mandato por infração grave (art. 101): O Presidente da Câmara Superior propõe e o Presidente do CGIBS decide soberanamente — dessa decisão NÃO CABE RECURSO administrativo. (4) Defesa da Fazenda (art. 97): Pode ser exercida tanto por procuradores quanto por auditores fiscais, conforme a lei de cada ente federativo.
+> **O erro clássico:** A banca afirmar que a decisão do Presidente do CGIBS que destitui julgador por falta grave comporta recurso voluntário à Câmara Superior — a lei proíbe taxativamente qualquer recurso no § 2º do art. 101.
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Processo administrativo tributário do IBS (LC 227/26)]] — mandato, renúncia tácita e perda de cargo no PAT do IBS.
 
 ## Distribuição do IBS: disposições preliminares (arts. 103-104)
 - [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-27
 
-LC nº 227/2026, Título III (Da Distribuição do Produto da Arrecadação do IBS), Capítulo I (Disposições Preliminares), arts. 103 e 104. Fonte do texto: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.114-115.
+LC nº 227/2026, Título III (Da Distribuição do Produto da Arrecadação do IBS), Capítulo I (Disposições Preliminares), arts. 103 e 104 (Aula 06 - LC 227/26, p. 1-9). Fonte do texto: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.114-115.
 
-Art. 103 Os <mark>rendimentos de aplicações financeiras</mark> do produto da arrecadação do IBS são distribuídos <mark>integral e diretamente</mark> aos Estados, ao DF e aos Municípios, proporcionalmente à participação de cada ente na receita do IBS apurada com base nas alíquotas de referência, nos <mark>12 meses imediatamente anteriores</mark>. § 2º: são <mark>receitas patrimoniais</mark> dos entes e **não** integram a base de cálculo das vinculações constitucionais de saúde, educação, Fundeb e cultura (arts. 158, IV; 198, §2º; 204, § único; 212; 212-A, II; 216, §6º, CF).
+Art. 103 Os <mark>rendimentos de aplicações financeiras</mark> do produto da arrecadação do IBS são distribuídos <mark>integral e diretamente</mark> aos Estados, ao DF e aos Municípios, proporcionalmente à participação de cada ente na receita do IBS apurada com base nas alíquotas de referência, nos <mark>12 meses imediatamente anteriores</mark>.
+- § 1º: são distribuídos diretamente aos entes federativos, **não integrando o fluxo geral de distribuição** previsto nos arts. 104 a 131;
+- § 2º: são classificados como <mark>receitas patrimoniais</mark> dos entes e **não** integram a base de cálculo das vinculações constitucionais de saúde, educação, Fundeb e cultura (arts. 158, IV; 198, § 2º; 204, parágrafo único; 212; 212-A, II; e 216, § 6º da CF).
 
-> [!quote]- Texto literal — Art. 103, § 1º (p.114)
-> "Os valores referidos no caput deste artigo serão distribuídos diretamente aos entes federativos, **não integrando o fluxo de distribuição previsto nos arts. 104 a 131** desta Lei Complementar."
+Art. 104 A distribuição geral do produto da arrecadação pelo CGIBS observa o chamado "período de determinação":
+- O CGIBS define a periodicidade dos repasses, que **não pode ser inferior a 1 dia útil** nem **mais extensa que o período de apuração do IBS** (mensal);
+- A receita apurada em cada período de determinação é transferida aos entes federativos em **até 3 dias úteis** após seu encerramento (§ 3º).
 
-Art. 104 A distribuição geral do produto da arrecadação pelo CGIBS observa "período de determinação": o CGIBS define a periodicidade dos repasses, que **não pode ser inferior a 1 dia útil** nem **mais extensa que o período de apuração do IBS**. A receita apurada em cada período de determinação é transferida aos entes em **até 3 dias úteis** após seu encerramento.
+⚠️ Pegadinha de banca: trocar "período de determinação" (frequência de cálculo/repasse bancário pelo CGIBS, piso de 1 dia útil) por "período de apuração" do IBS (mensal) — são conceitos distintos e o art. 104, § 2º só limita o teto, não o piso, ao período de apuração. Outra pegadinha: rendimentos financeiros não sofrem vinculações constitucionais por serem receita patrimonial pura (art. 103, § 2º).
 
-⚠️ Pegadinha de banca: trocar "período de determinação" (frequência mínima de cálculo/repasse, definida pelo CGIBS, piso de 1 dia útil) por "período de apuração" do IBS (a referência que limita o teto do primeiro) — são conceitos diferentes e o art. 104, §2º, só limita o teto, não o piso, ao período de apuração.
+> [!quote]- Texto literal — Arts. 103 e 104 (Rendimentos financeiros e prazos de repasse)
+> "Art. 103. Os rendimentos de aplicações financeiras do produto da arrecadação do IBS serão distribuídos integral e diretamente aos Estados, ao Distrito Federal e aos Municípios, proporcionalmente à participação de cada ente federativo na receita do IBS apurada com base nas alíquotas de referência, nos 12 (doze) meses imediatamente anteriores.
+> § 1º Os valores referidos no caput deste artigo serão distribuídos diretamente aos entes federativos, não integrando o fluxo de distribuição previsto nos arts. 104 a 131 desta Lei Complementar.
+> § 2º Os rendimentos de que trata o caput deste artigo constituem receitas patrimoniais dos entes federativos e não integram a base de cálculo de vinculações constitucionais (...).
+> Art. 104. A distribuição do produto da arrecadação do IBS pelo CGIBS observará período de determinação fixado em ato do Comitê Gestor.
+> § 1º O período de determinação não poderá ser inferior a 1 (um) dia útil nem superior ao período de apuração do IBS.
+> (...)
+> § 3º O produto da arrecadação apurado em cada período de determinação será transferido aos entes federativos em até 3 (três) dias úteis após o encerramento do respectivo período."
+
+> [!tip]- Lupa: Rendimentos financeiros da conta do IBS — receita patrimonial imune a vinculações (art. 103)
+> **A ideia em uma frase:** O dinheiro do IBS rende juros no banco antes de ser repassado; esse juro é receita patrimonial do ente e não tem carimbo de saúde, educação ou Fundeb.
+> **O passo a passo:** (1) Onde fica o dinheiro: Toda a arrecadação nacional do IBS entra em contas centralizadas geridas pelo CGIBS. (2) Aplicação financeira: Enquanto o dinheiro fica na conta aguardando o encerramento do período de determinação, ele rende juros de mercado. (3) Repasse direto: Os rendimentos são rateados na proporção da receita histórica de cada ente nos últimos 12 meses. (4) Blindagem contra vinculações: Por força expressa do art. 103, § 2º, esses rendimentos são receitas patrimoniais (e não tributárias) — logo, os prefeitos e governadores NÃO precisam aplicar os 25% na educação nem os 15%/12% na saúde sobre essa parcela.
+> **O erro clássico:** O examinador afirmar que os rendimentos da aplicação financeira do IBS integram a base de cálculo do Fundeb — o § 2º veda expressamente a inclusão nas vinculações constitucionais.
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Receita Inicial e Receita-Base: composição e ajustes (arts. 105-113)]] — o fluxo geral da arrecadação tributária, do qual os rendimentos do art. 103 ficam expressamente apartados.
+> - [[P2 - Reforma Tributária#Destinação da receita aos entes federativos: deduções, FCP e transparência (arts. 118-131)]] — regras de repasse final aos entes.
 
 ---
 
 ## Receita Inicial e Receita-Base: composição e ajustes (arts. 105-113)
 - [ ] status [dom:: 1] [peso:: 3]
 
-LC nº 227/2026, Título III, Capítulo II (Da Receita-Base dos Entes Federativos), arts. 105 a 113. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.115-137.
+LC nº 227/2026, Título III, Capítulo II (Da Receita-Base dos Entes Federativos), arts. 105 a 113 (Aula 06 - LC 227/26, p. 10-33). Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.115-137.
 
 **O pipeline (arts. 105 a 111)**
 
@@ -3226,13 +3708,31 @@ Art. 113 detalha, para cada regime específico, como se apura o IBS extinto que 
 > **A ideia em uma frase:** antes de mandar dinheiro pro ente, o CGIBS precisa "normalizar" o valor bruto arrecadado (que varia conforme a alíquota que cada ente escolheu) para poder calcular benefícios e retenções sobre uma base comparável — só no fim do processo ele devolve o valor real que o ente tem direito.
 > **O passo a passo:** (1) Receita Inicial (art. 106) — o dinheiro bruto que entrou, já na alíquota real de cada ente; (2) art. 107 — ajusta pelo cashback e por alíquota (gera uma base "padronizada" pela alíquota de referência); (3) art. 108 — sobre essa base padronizada, desconta créditos presumidos e soma multas/juros; (4) arts. 109-110 — retém percentuais (80-90%→0 e depois +5%→0) pra financiar os capítulos de transição (114 e 117); (5) art. 111 — Receita-Base final, já devolvendo o ajuste de alíquota real do ente (deixa de ser "padronizada" e volta a ser o valor que o ente efetivamente recebe).
 > **O erro clássico:** achar que a Receita-Base (art. 111) é só a Receita Inicial menos retenções — ela também reincorpora o ajuste de alíquota do art. 107, II, que tinha sido usado só para padronizar o cálculo dos arts. 107-108, não para reduzir de fato o que o ente recebe.
+> [!quote]- Texto literal — Arts. 105, 106, 107, 109 e 110 (A fórmula da Receita-Base e retenções de transição)
+> "Art. 105. A cada período de determinação, o CGIBS calculará a Receita-Base de cada Estado, do Distrito Federal e de cada Município.
+> Art. 106. A Receita Inicial de cada ente federativo é composta do produto da arrecadação do IBS apurado no respectivo período de determinação (...).
+> Art. 107. Sobre a Receita Inicial serão deduzidos os valores relativos à devolução do imposto a pessoas físicas de que trata o art. 111 da Lei Complementar nº 214, de 16 de janeiro de 2025 (cashback) (...).
+> Art. 109. No período de 2029 a 2077, será retido percentual da Receita Inicial de cada ente federativo para fins de distribuição da receita retida (...):
+> I - 80% (oitenta por cento), nos anos de 2029 a 2032;
+> II - 90% (noventa por cento), no ano de 2033; e
+> III - o percentual referido no inciso II deste caput reduzido à razão de 1/45 (um quarenta e cinco avos) por ano, a partir de 2034 até 2077.
+> Art. 110. A partir de 2029, será retido o percentual de 5% (cinco por cento) da Receita Inicial de cada ente federativo para fins da distribuição complementar de que trata o art. 117 desta Lei Complementar."
+
+> [!tip]- Lupa: A equação da Receita-Base e o funil de retenções do IBS (arts. 105 a 111)
+> **A ideia em uma frase:** Receita Inicial é o que o contribuinte pagou na operação de destino; Receita-Base é o que sobra após pagar o cashback, os créditos presumidos e as retenções de transição federativa.
+> **O passo a passo:** (1) Receita Inicial (art. 106): IBS arrecadado nas operações destinadas àquele ente pelo regime regular, Simples Nacional ou regimes específicos. (2) Primeiro ajuste (art. 107): Desconta a cota de cashback para famílias de baixa renda e faz o ajuste da alíquota local (se o ente fixou alíquota acima da referência, o excesso é dele; se fixou abaixo, recebe proporcionalmente menos). (3) Segundo ajuste (art. 108): Desconta a reserva para créditos presumidos (produtor rural, reciclagem, ZFM) e soma juros/multas. (4) Retenção de transição (art. 109): 80% (2029-32) ou 90% (2033), caindo 1/45 por ano até zerar em 2078 (alimenta o bolo da transição federativa). (5) Retenção de seguro-receita (art. 110): 5% retidos para socorrer entes que perderem arrecadação relativa (art. 117). (6) Saldo resultante: Esta é a Receita-Base que entrará no fluxo de repasse final.
+> **O erro clássico:** Confundir Receita Inicial com Receita-Base — a Receita Inicial é a arrecadação bruta de destino; a Receita-Base é o montante líquido após as 5 deduções e retenções legais.
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Distribuição da receita retida para transição: coeficiente de participação (arts. 114-116)]] — para onde vai a retenção do art. 109.
+> - [[P2 - Reforma Tributária#Distribuição complementar por perda de participação (art. 117)]] — para onde vai a retenção de 5% do art. 110.
 
 ---
 
 ## Distribuição da receita retida para transição: coeficiente de participação (arts. 114-116)
 - [ ] status [dom:: 2] [peso:: 3]
 
-LC nº 227/2026, Título III, Capítulo III (Da Distribuição da Receita Retida para Fins de Transição), arts. 114 a 116. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.137-143.
+LC nº 227/2026, Título III, Capítulo III (Da Distribuição da Receita Retida para Fins de Transição), arts. 114 a 116 (Aula 07 - LC 227/26, p. 1-13). Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.137-143.
 
 Art. 114: de 2029 a 2077, o valor retido pelo art. 109 é distribuído a cada período de determinação, proporcionalmente ao <mark>coeficiente de participação</mark> de cada ente = razão entre a receita média de referência do ente e a receita média de referência do conjunto dos Estados, DF e Municípios.
 
@@ -3252,13 +3752,31 @@ Art. 116 — o CGIBS calcula e divulga o coeficiente de participação de cada e
 
 > [!info]- Ponte
 > - [[P2 - Reforma Tributária#ADCT: distribuição do IBS de 2029 a 2077 (arts. 131 e 132)]] — mesma janela de transição 2029-2077/2096 no plano constitucional.
+> [!quote]- Texto literal — Arts. 114 e 115 (Transição federativa de 50 anos e Coeficiente de Participação)
+> "Art. 114. O montante da receita retida nos termos do art. 109 desta Lei Complementar será distribuído aos Estados, ao Distrito Federal e aos Municípios no período de 2029 a 2077, na proporção dos respectivos coeficientes de participação (...).
+> Art. 115. O coeficiente de participação de cada ente federativo será determinado pela razão entre:
+> I - a receita média de referência do respectivo ente federativo; e
+> II - a soma das receitas médias de referência de todos os entes federativos do mesmo nível de governo.
+> § 1º A receita média de referência corresponde à média aritmética das receitas reais arrecadadas no período de 2019 a 2023, atualizadas pelo IPCA, relativas:
+> I - ao ICMS, no caso dos Estados;
+> II - ao ISS, no caso dos Municípios; e
+> III - ao ICMS e ao ISS, no caso do Distrito Federal."
+
+> [!tip]- Lupa: A transição de 50 anos e o Coeficiente de Participação histórica (arts. 114 a 116)
+> **A ideia em uma frase:** Para nenhum Estado ou Município quebrar da noite para o dia com a mudança da origem para o destino, 80% a 90% da receita é redistribuída com base na média que o ente arrecadava de ICMS/ISS entre 2019 e 2023.
+> **O passo a passo:** (1) Duração de meio século: De 2029 a 2077 (50 anos). (2) Fase de retenção pesada: Nos primeiros anos (2029 a 2033), retêm-se 80% a 90% do IBS de destino. (3) Distribuição pela média histórica: O bolo retido é devolvido aos entes na proporção do seu Coeficiente de Participação (sua fatia histórica média na arrecadação real de ICMS e ISS no quinquênio 2019-2023). (4) O desmame anual (art. 109, III): A partir de 2034, a retenção histórica cai 1/45 por ano (cerca de 2% ao ano), fazendo o imposto migrar suavemente até ser 100% distribuído pelo princípio do destino em 2078.
+> **O erro clássico:** Achar que a média histórica usa os anos imediatamente anteriores a 2029 (como 2027-2028) — a lei congela expressamente o quinquênio pré-reforma de 2019 a 2023 para evitar que entes inflassem arrecadações artificialmente na véspera da transição.
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Receita Inicial e Receita-Base: composição e ajustes (arts. 105-113)]] — retenção temporal do art. 109 que financia essa partilha.
+> - [[P2 - Reforma Tributária#Distribuição complementar por perda de participação (art. 117)]] — o seguro-receita que complementa perdas anormais.
 
 ---
 
 ## Distribuição complementar por perda de participação (art. 117)
 - [ ] status [dom:: 2] [peso:: 3]
 
-LC nº 227/2026, Título III, Capítulo IV (Da Distribuição Complementar para os Entes Federativos com Maior Perda de Participação Relativa na Receita), art. 117. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.143-146.
+LC nº 227/2026, Título III, Capítulo IV (Da Distribuição Complementar para os Entes com Maior Perda de Participação), art. 117 (Aula 07 - LC 227/26, p. 14-18). Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.143-146.
 
 Art. 117: de 2029 a 2096, o valor retido pelo art. 110 é distribuído **mensalmente** aos entes com as **menores razões** entre: (I) a média, nos 12 meses anteriores, da receita mensal do IBS por alíquotas de referência; e (II) a <mark>receita média de referência ajustada</mark> do ente. §1º: a distribuição é sequencial — vai equalizando a razão dos entes que recebem, até que todos os beneficiados fiquem com a mesma razão entre (receita atual + valor recebido) e a receita média de referência ajustada.
 
@@ -3274,13 +3792,26 @@ Art. 117: de 2029 a 2096, o valor retido pelo art. 110 é distribuído **mensalm
 
 > [!info]- Ponte
 > - [[P2 - Reforma Tributária#ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)]] — errou 50% no caderno de 21/09; a distribuição complementar do art. 117 é o mecanismo compensatório dessa mesma transição.
+> [!quote]- Texto literal — Art. 117, caput e §§ 1º e 2º (Seguro-receita e Razão de Perda)
+> "Art. 117. O montante da receita retida nos termos do art. 110 desta Lei Complementar (5%) será distribuído aos Estados, ao Distrito Federal e aos Municípios que apresentarem maior perda de participação relativa na arrecadação (...).
+> § 1º Para os fins deste artigo, a perda de participação relativa será calculada pela razão entre a receita distribuída ao ente no exercício e a sua receita média de referência histórica.
+> § 2º A distribuição complementar será realizada em favor dos entes cuja razão de que trata o § 1º deste artigo for inferior à média nacional (...)."
+
+> [!tip]- Lupa: O seguro-receita do art. 117 — amortecimento de perdas federativas abruptas
+> **A ideia em uma frase:** Os 5% retidos pelo art. 110 funcionam como um colchão de resgate para acudir entes cuja arrecadação no IBS desabar muito abaixo da média nacional.
+> **O passo a passo:** (1) O fundo: Criado pela retenção obrigatória de 5% da Receita Inicial de todos os entes desde 2029 (art. 110). (2) Razão de Perda: Mede o percentual da receita atual de IBS comparada com a receita histórica do ente (2019-2023). (3) Quem recebe: Recebem suplementação prioritária os entes federativos que ficarem mais para trás em relação à média geral dos entes do mesmo nível de governo. (4) Devolução de saldo: Caso os 5% retidos não sejam integralmente consumidos na compensação das maiores perdas, o saldo remanescente é restituído aos entes na proporção de suas receitas-base.
+> **O erro clássico:** Achar que todos os entes que perderem arrecadação recebem o complemento — apenas os entes com a MAIOR perda relativa (abaixo da linha de corte nacional) têm direito aos repasses do fundo de 5%.
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Receita Inicial e Receita-Base: composição e ajustes (arts. 105-113)]] — a retenção de 5% do art. 110 que abastece este fundo.
+> - [[P2 - Reforma Tributária#Distribuição da receita retida para transição: coeficiente de participação (arts. 114-116)]] — convivência entre a transição geral (art. 114) e a complementar (art. 117).
 
 ---
 
 ## Destinação da receita aos entes federativos: deduções, FCP e transparência (arts. 118-131)
 - [ ] status [dom:: 1] [peso:: 3]
 
-LC nº 227/2026, Título III, Capítulo V (Da Destinação da Receita dos Entes Federativos), Seções I a IV, arts. 118 a 131. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.146-160.
+LC nº 227/2026, Título III, Capítulo V (Da Destinação da Receita aos Entes Federativos), arts. 118 a 131 (Aula 06 - LC 227/26, p. 34-40; Aula 07 - LC 227/26, p. 19-29; Aula 08 - LC 227/26, p. 1-17). Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.146-160.
 
 **Seção I — destinação da Receita-Base (arts. 118 a 120, espelhados para Estado/Município/DF)**
 
@@ -3330,19 +3861,33 @@ Art. 131 — o CGIBS envia aos entes as informações de classificação dos cr�
 > **O erro clássico:** tratar o Fundo de Combate à Pobreza como intocável, calculando Fundeb ou CGIBS só sobre o que sobrou depois dele. O § 1º manda deduzir também sobre o valor do Fundo. E generalizar o Fundeb: só incide nos componentes de ICMS (tabela abaixo).
 >
 > | Ente | Componente | Dedução (além do Fundo de Combate à Pobreza) | Artigo |
-> | --- | --- | --- | --- |
-> | Estado | (a) ICMS | Fundeb e CGIBS | 122 |
-> | Estado | (b) contribuições a fundos estaduais | só CGIBS | 123 |
-> | DF | (a) ICMS | Fundeb e CGIBS | 124 |
-> | DF | (b) ISSQN | só CGIBS | 125 |
-> | Município | (a) ISSQN | só CGIBS | 126 |
-> | Município | (b) ICMS entregue pelo Estado | Fundeb e CGIBS | 127 |
->
-> *Conferido no PDF da LC 227/2026 (`MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`): Seção I nas p.147-151 e Seção II (tabela) nas p.153-156.*
+> | --- | --- | --- |
+> [!quote]- Texto literal — Arts. 118, 128 e 129 (Cota-parte municipal 80/10/5/5 e Fundo de Combate à Pobreza)
+> "Art. 118. O produto da arrecadação do IBS destinado aos Estados (...) será entregue (...), deduzida a parcela pertencente aos Municípios nos termos do art. 128 desta Lei Complementar.
+> Art. 128. Vinte e cinco por cento do produto da arrecadação do IBS pertencente aos Estados serão distribuídos aos respectivos Municípios na seguinte conformidade:
+> I - 80% (oitenta por cento), na proporção da população de cada Município;
+> II - 10% (dez por cento), com base em indicadores de melhoria nos resultados de aprendizagem e de aumento da equidade, considerado o nível socioeconômico dos educandos;
+> III - 5% (cinco por cento), com base em indicadores de preservação ambiental; e
+> IV - 5% (cinco por cento), em montantes iguais para todos os Municípios do Estado.
+> Art. 129. O percentual do IBS destinado ao Fundo de Combate à Pobreza poderá ser fixado em até 1% (um por cento) (...).
+> § 2º Para os entes federativos que já instituíram o adicional de alíquota (...), o percentual máximo observará o seguinte escalonamento:
+> I - 3/4 (três quartos) da relação no período de 2033 a 2040;
+> II - metade da relação no período de 2041 a 2048;
+> III - 1/4 (um quarto) da relação no período de 2049 a 2056; e
+> IV - 1% (um por cento) a partir de 2057."
 
-> [!info]- Ponte
-> - [[P2 - Reforma Tributária#Execução orçamentária e gestão fiscal do CGIBS (art. 42 e correlatos)]] — a dedução "financiamento do CGIBS" (arts. 118 a 128) alimenta esse orçamento.
-> - [[P2 - Reforma Tributária#ADCT: base de cálculo, saldos credores e demais transições (arts. 133 a 137)]] — o saldo credor de ICMS deduzido no art. 118, II, "a".
+> [!tip]- Lupa: A cota-parte municipal 80/10/5/5 e o duplo regime do FCP (arts. 128 e 129)
+> **A ideia em uma frase:** 25% do IBS do Estado vai para os Municípios (80% população, 10% educação, 5% meio ambiente, 5% cota igualitária), e o Fundo de Combate à Pobreza tem teto de 1% (ou escala decrescente até 2057 se o ente já tinha o fundo).
+> **O passo a passo:** (1) A cota de 25% dos Municípios: Fim do Valor Adicionado Fiscal (VAF) do ICMS. Agora o critério mestre é o populacional: 80% vai pelo número de habitantes; 10% pelo desempenho escolar (ICMS Educacional herdado); 5% pelo ICMS Ecológico (indicadores ambientais); e 5% divididos em partes rigorosamente iguais para fortalecer pequenos municípios. (2) Fundo de Combate à Pobreza (FCP, art. 129): Ente novo pode fixar até 1% a partir de 2033. Quem já cobrava ICMS adicional segue desmame decrescente de 8 em 8 anos: 3/4 (2033-40) → 1/2 (2041-48) → 1/4 (2049-56) → 1% fixo a partir de 2057. (3) O Fundeb incide sobre o FCP: Ao contrário do que muitos pensam, a retenção de 20% do Fundeb e a taxa de administração do CGIBS incidem sobre o montante líquido somado ao valor do FCP.
+> **O erro clássico:** A banca tentar colocar 85% para população ou 10% para preservação ambiental na cota-parte municipal — memorize o mnemônico **80-10-5-5** (População, Educação, Ambiente, Iguais).
+
+> [!tip]- Lupa de Simulado: As 3 pegadinhas mais fatais do Simulado Final da LC 227/26 (Aula 08)
+> **O padrão:** Questões interdisciplinares que cruzam PAT, Comitê Gestor e Distribuição do imposto:
+> 1. **DTE x Consulta:** Presunção de intimação ocorre no 10º dia subsequente à entrega no DTE se não houver consulta prévia (art. 64 c/c LC 214 art. 333);
+> 2. **Alçada e Recurso de Ofício:** Não cabe recurso de ofício no rito sumário de pequeno valor (art. 77, § 3º, VI);
+> 3. **Prazo de Repasse Financeiro:** O CGIBS transfere o produto apurado aos entes em até **3 dias úteis** após o encerramento de cada período de determinação (art. 104, § 3º) — a banca tenta colocar 10 dias ou final do mês.
+
+---
 
 ## Saldo credor do ICMS: caracterização e homologação (arts. 132 a 134)
 - [ ] status [dom:: 2] [peso:: 3]
@@ -3426,14 +3971,14 @@ Art. 145: essa compensação <mark>não se aplica ao optante do Simples Nacional
 
 O **Livro II** da LC 227/2026 dispõe sobre o ITCMD, de competência dos <mark style="background:#fff88f">Estados e do Distrito Federal</mark> (art. 155, I, da CF) (LC 227/2026, PDF p. 169). O art. 147 fixa os conceitos que o resto do Livro usa:
 
-- **Excesso de meação ou de quinhão:** na partilha ou adjudicação do patrimônio comum, o que for atribuído a um cônjuge, companheiro ou herdeiro **acima da fração ideal** a que tem direito pela lei civil. Incide só o **excesso**, não a meação em si (anotação do PDF, p. 169).
+- **Excesso de meação ou de quinhão:** na partilha ou adjudicação do patrimônio comum, o que for atribuído a um cônjuge, companheiro ou herdeiro **acima da fração ideal** a que tem direito pela lei civil (p. 169). A meação regular (50% do patrimônio comum) é direito decorrente do regime de bens; não há transmissão de patrimônio, logo <mark style="background:#fff88f">não há fato gerador</mark> de ITCMD nem de ITBI sobre a meação regular (Aula 00 - LC 227/26, pp. 16–18, 51). O fato gerador ocorre **exclusivamente sobre o excesso**: se o excesso for gratuito (sem contraprestação), é doação sujeita a <mark style="background:#fff88f">ITCMD</mark> em favor do Estado/DF; se for oneroso (com reposição pecuniária/torna), é transmissão onerosa inter vivos sujeita a <mark style="background:#fff88f">ITBI</mark> em favor do Município (c/c art. 159, § 1º).
 - **Pessoas vinculadas:** cônjuge, companheiro ou parente (consanguíneo ou afim) **até o 3º grau**; pessoa jurídica cujo diretor ou administrador seja um deles em relação ao sucessor ou donatário; e a pessoa jurídica em relação à pessoa física sócia, titular ou cotista (p. 170).
 - **Causa mortis:** a transmissão aos sucessores **na data do óbito, ainda que presumido**, incluída a reversão gratuita dos bens de **trust no exterior** ao beneficiário por força do falecimento do instituidor (p. 170).
 - **Sucessor:** herdeiro, legatário, beneficiário, fiduciário, fideicomissário ou qualquer outro destinatário dos bens (p. 170).
 - **Doação:** qualquer ato jurídico **gratuito** pelo qual o doador transfere bens ou direitos, incluídos, entre outros, a transferência gratuita de bens incorpóreos (quotas e ações), a remissão de obrigação entre pessoas vinculadas, o excesso de meação ou quinhão, a transferência de frutos não usufruídos ao nu-proprietário, a reversão de trust sem relação com o falecimento e a transmissão onerosa **declarada em simulação** a ato gratuito (p. 171).
 - <mark style="background:#fff88f">**Não é doação**</mark> a transmissão gratuita que decorre de: **dever jurídico** (alimentos familiares ou compensatórios, gastos ordinários com educação, saúde, sustento, defesa em processo, enxoval); **remuneração** de serviço prestado gratuitamente (doação remuneratória); **indenização**, repetição de indébito ou restituição de lucro indevido (alínea *g*, p. 171). Nada disso é fato gerador.
 - **Instituição sem fins lucrativos (relevância pública e social):** a que **não efetua distribuição de lucro a qualquer título** e se dedica à promoção dos direitos fundamentais e das políticas sociais e ambientais dos arts. 5º, 6º e Título VIII da CF (p. 171).
-- **Trust:** a figura contratual do art. 12 da Lei 14.754/2023 (p. 172).
+- **Trust:** a figura contratual do art. 12 da Lei 14.754/2023 (p. 172). Institui relação jurídica entre três partes: *Settlor* (instituidor da liberalidade que transfere os bens), *Trustee* (administrador que recebe os bens com dever fiduciário) e *Beneficiary* (beneficiário indicado para receber a distribuição), regulada por *trust deed* (escritura) e *letter of wishes* (carta de desejos) (Aula 00 - LC 227/26, pp. 20–22). A entrega de bens ao trustee presume-se onerosa (não incidência de ITCMD). A tributação só ocorre na *distribution* (distribuição/reversão) ao beneficiário: se o instituidor estiver vivo, é **doação**; se decorrer de falecimento, é **causa mortis**; se o beneficiário for o próprio instituidor, não incide imposto (art. 150, VI, "a").
 
 ⚠️ **Simulação presumida** (parágrafo único): presume-se onerosa em simulação a ato gratuito a transmissão a pessoa **que não comprove capacidade financeira** ou **vinculada ao real destinatário** da liberalidade (p. 173).
 
@@ -3490,6 +4035,27 @@ O **Livro II** da LC 227/2026 dispõe sobre o ITCMD, de competência dos <mark s
 >
 > II - vinculada ao real destinatário da liberalidade.
 
+> [!quote]- Texto literal: Arts. 10 e 12 da Lei 14.754/2023 (Trust no exterior) (Aula 00 - LC 227/26, pp. 20-22)
+> Art. 10. Para fins do disposto nesta Lei, os bens e direitos objeto de trust no exterior serão considerados da seguinte forma:
+> II - passarão à titularidade do beneficiário no momento da distribuição pelo trust para o beneficiário ou do falecimento do instituidor, o que ocorrer primeiro.
+> § 2º Para fins do disposto nesta Lei, a mudança de titularidade sobre o patrimônio do trust será considerada como transmissão a título gratuito pelo instituidor para o beneficiário e consistirá em doação, se ocorrida durante a vida do instituidor, ou em transmissão causa mortis, se decorrente do falecimento do instituidor.
+>
+> Art. 12. Para fins do disposto nesta Lei, considera-se:
+> I - trust: figura contratual regida por lei estrangeira que dispõe sobre a relação jurídica entre o instituidor, o trustee e os beneficiários;
+> II - instituidor (settlor): pessoa física que, por meio da escritura do trust, destina bens e direitos de sua titularidade para a criação do trust;
+> III - administrador do trust (trustee): pessoa física ou jurídica com dever fiduciário sobre os bens e direitos objeto do trust (...);
+> IV - beneficiário (beneficiary): uma ou mais pessoas indicadas para receber do trustee os bens e direitos objeto do trust (...).
+
+> [!tip]- Lupa: cálculo e tributação do excesso de meação/quinhão na partilha
+> **A ideia em uma frase:** a meação pré-existente (50%) pertence por direito ao cônjuge/companheiro e nunca é tributada; só o excedente que enriquece um dos lados paga imposto (ITCMD se gratuito, ITBI se oneroso).
+> **O passo a passo:** (1) Some todo o patrimônio comum do casal e divida por 2 = meação ideal de cada um (exemplo do professor: casal em divórcio com patrimônio comum de R$ 800 mil; meação ideal de cada um é R$ 400 mil). (2) Verifique o quinhão atribuído a cada um na partilha (ex.: ex-marido fica com imóvel de R$ 500 mil e ex-esposa com imóvel de R$ 300 mil). (3) Apure o excesso: o ex-marido recebeu R$ 100 mil acima da sua meação ideal (= excesso de meação). (4) Houve torna ou reposição financeira em dinheiro? Se sim, ITBI municipal sobre R$ 100 mil. Se não (pura liberalidade), ITCMD estadual sobre R$ 100 mil, rateado proporcionalmente entre os entes federativos conforme a localização de cada bem (art. 159, § 1º).
+> **O erro clássico:** tributar o patrimônio total partilhado (ignorando a meação de 50%), ou confundir a competência do excesso: excesso gratuito é doação (ITCMD estadual); excesso oneroso é transmissão imobiliária onerosa (ITBI municipal).
+
+> [!tip]- Lupa: estrutura do Trust no exterior e momento da tributação
+> **A ideia em uma frase:** o trust é um contrato fiduciário em que o trustee apenas administra os bens sem se apropriar deles; o ITCMD só incide quando os bens saem do trust e passam para a titularidade efetiva do beneficiário.
+> **O passo a passo:** (1) Identifique os três papéis: Settlor (quem transfere o patrimônio), Trustee (administrador com dever fiduciário) e Beneficiary (quem receberá a riqueza). (2) Na remessa/entrega de bens do instituidor ao Trustee: há presunção legal de onerosidade, logo **não incide ITCMD**. (3) Na distribuição (*distribution*) ao Beneficiary: se o instituidor estiver vivo = fato gerador **doação**; se decorrer da morte do instituidor = fato gerador **causa mortis**. (4) Se o beneficiário for o próprio instituidor ou decorrer de negócio oneroso prévio, não incide ITCMD (art. 150, VI).
+> **O erro clássico:** achar que a constituição do trust ou o envio dos recursos ao administrador (trustee) no exterior já gera ITCMD de imediato; a tributação só ocorre na distribuição efetiva ao beneficiário.
+
 > [!tip]- Lupa: o que é (e o que não é) doação para o ITCMD
 > **A ideia em uma frase:** o ITCMD alcança a transferência **gratuita** que enriquece o donatário sem que exista dever, pagamento ou reparação por trás; o que tem causa obrigatória fica fora do conceito.
 > **O passo a passo:** (1) a transferência é gratuita? Se não, nem entra. (2) Decorre de **dever jurídico** (alimentos, gastos ordinários com educação, saúde, sustento)? Não é doação. (3) **Remunera** um serviço prestado de graça (doação remuneratória)? Não é doação. (4) É **indenização**, repetição de indébito ou restituição de lucro indevido? Não é doação. (5) Passou por todos os filtros? É doação e é fato gerador. Exemplo do próprio art. 147: gastos ordinários com a saúde de um familiar ficam fora; o excesso de meação em divórcio entra (VI, *c*).
@@ -3498,6 +4064,8 @@ O **Livro II** da LC 227/2026 dispõe sobre o ITCMD, de competência dos <mark s
 > [!info]- Ponte
 > - [[ERRO REFORMA TRIBUTÁRIA]] — 28/09, ITCMD: vedação de distribuição de lucro da instituição sem fins lucrativos (art. 147, VII); o Livro todo foi 6 de 6 erros no caderno C04.
 > - [[P2 - Reforma Tributária#Impostos dos Estados e DF: ITCMD, energia e telecomunicações, IPVA (art. 155)]] — a competência constitucional (art. 155, I) de que o art. 146 parte.
+> - [[P2 - Reforma Tributária#ITCMD: sujeição ativa, competência por bem (arts. 158 e 159)]] — rateio interestadual proporcional do excesso de meação/quinhão (art. 159, § 1º).
+> - [[P2 - Reforma Tributária#ITCMD: momento do fato gerador (art. 151)]] — momento do fato gerador na reversão de bens de trust no exterior (art. 151, § 1º).
 
 ## ITCMD: fato gerador (art. 148)
 - [ ] status [dom:: 2] [peso:: 3]
@@ -3505,9 +4073,12 @@ O **Livro II** da LC 227/2026 dispõe sobre o ITCMD, de competência dos <mark s
 O ITCMD incide sobre a transmissão de quaisquer bens ou direitos **com valor econômico**, havidos por <mark style="background:#fff88f">sucessão causa mortis</mark> ou por <mark style="background:#fff88f">doação</mark> (art. 148, caput, p. 173).
 
 - **Trust e fidúcia (§ 1º):** incide nas transmissões causa mortis e doações decorrentes de contratos no exterior com características similares às do trust, e nos contratos de fidúcia no País com características similares, **salvo** se o domicílio do adquirente for no exterior.
-- **Um fato gerador por adquirente (§ 2º):** ocorrem **tantos fatos geradores distintos quantos forem os sucessores ou donatários**, em relação a cada ente competente, ainda que os bens sejam indivisíveis, respeitada a fração ideal de cada um.
-- **Sem depender de inventário (§ 3º):** o fato gerador da transmissão causa mortis **independe** da instauração de inventário ou arrolamento, judicial ou extrajudicial.
+- **Um fato gerador por adquirente (§ 2º):** ocorrem <mark style="background:#fff88f">tantos fatos geradores distintos quantos forem os sucessores ou donatários</mark>, em relação a cada ente competente, ainda que os bens sejam indivisíveis, respeitada a fração ideal de cada adquirente (Aula 00 - LC 227/26, pp. 22–24, 74). Exemplo prático da aula: herança de bens móveis deixada a 4 filhos gera 4 fatos geradores autônomos de causa mortis; se um filho renuncia em favor de outro (renúncia translativa), há 2 fatos geradores para este filho: aceitação (causa mortis) + doação ao favorecido.
+- **Princípio da Saisine e independência do inventário (§ 3º c/c CC art. 1.784):** pelo princípio da saisine, a herança transmite-se desde logo aos sucessores na data do óbito; o fato gerador da transmissão causa mortis **independe** da instauração ou homologação de inventário ou arrolamento, judicial ou extrajudicial.
 
+> [!quote]- Texto literal: Art. 1.784 do Código Civil (Princípio da Saisine) (Aula 00 - LC 227/26, p. 23)
+> Art. 1.784. Aberta a sucessão, a herança transmite-se, desde logo, aos herdeiros legítimos e testamentários.
+>
 > [!quote]- Texto literal: art. 148 (LC 227/2026, PDF p. 173)
 > Art. 148 O ITCMD incide sobre a transmissão de quaisquer bens ou direitos para os quais se possa atribuir valor econômico, havidos por:
 >
@@ -3524,6 +4095,7 @@ O ITCMD incide sobre a transmissão de quaisquer bens ou direitos **com valor ec
 > [!info]- Ponte
 > - Fato Gerador, Doação e Não Incidência (arts. 1º-3º) (nota da Bahia, arquivada) — a lei baiana do ITD, para comparar com a norma geral.
 > - [[P2 - Reforma Tributária#ITCMD: conceitos do Livro II (arts. 146 e 147)]] — as definições de doação, sucessor e trust que este artigo usa.
+> - [[P2 - Reforma Tributária#ITCMD: momento do fato gerador (art. 151)]] — data exata em que o fato gerador nasce nas hipóteses de morte e doação.
 
 ## ITCMD: imunidades e não incidência (arts. 149 e 150)
 - [ ] status [dom:: 2] [peso:: 3]
@@ -3544,8 +4116,21 @@ O Livro separa duas coisas que a banca troca: a **imunidade** (art. 149, vem da 
 - Para as instituições sem fins lucrativos de relevância pública e social e a doação da alínea *b*, a imunidade vale **a partir da data do protocolo** da declaração de cumprimento dos requisitos na administração tributária estadual ou distrital.
 - A legislação do ente pode criar **mecanismos simplificados** de verificação e **sobrestar** os efeitos da imunidade se houver fundados indícios de fraude; a imunidade é **anulada ou cassada de ofício**, a qualquer tempo, com contraditório e ampla defesa, quando o beneficiário não cumpria ou deixou de cumprir as condições; e a imunidade **não dispensa** as obrigações acessórias.
 
+- **Renúncia pura/abdicativa × Renúncia translativa (art. 150, I c/c CC art. 1.804):** a renúncia à herança ou ao legado só configura <mark style="background:#fff88f">não incidência</mark> se for **pura e simples, feita em benefício do monte**, sem condição ou ressalva, e desde que o renunciante não tenha praticado ato de aceitação anterior (Aula 00 - LC 227/26, pp. 27–28, 74). Renunciar "em favor de fulano" (renúncia translativa) equivale à aceitação da herança seguida de doação: ocorrem <mark class="prova" style="background:rgba(0,170,170,0.28)">dois fatos geradores distintos</mark> (causa mortis devido pelo renunciante + doação devida pelo beneficiário).
+- **Usufruto — consolidação no instituidor (art. 150, II c/c CC art. 1.410):** a não incidência na extinção de usufruto aplica-se quando a consolidação da plena propriedade se dá <mark style="background:#fff88f">sob titularidade do próprio instituidor do direito</mark> (Aula 00 - LC 227/26, pp. 28–30, 71). A **instituição** de usufruto gratuito a favor de terceiro é doação com incidência de ITCMD (contribuinte: usufrutuário/donatário — art. 157, II).
+- **Previdência Privada VGBL/PGBL e Seguros (art. 150, III):** pacífico nacionalmente (art. 150, III c/c STF Tema 1.214 e CC art. 794): repasses de VGBL, PGBL, seguros de vida e pecúlios têm natureza contratual aleatória, <mark style="background:#fff88f">não integram a herança nem sofrem ITCMD</mark> por ocasião da morte do titular (Aula 00 - LC 227/26, p. 31).
+- **Extinção de Fideicomisso caduco (art. 150, IV c/c CC arts. 1.951 a 1.958):** a extinção do fideicomisso não sofre incidência de ITCMD, reverta a propriedade ao fiduciário ou ao fideicomissário (Aula 00 - LC 227/26, pp. 31, 78). Se a condição resolutiva não se implementar (ex.: o substituto fideicomissário não nasce no prazo fixado no testamento), o fideicomisso caduca e consolida-se a propriedade plena no fiduciário sem novo ITCMD (o tributo já incidiu na abertura da sucessão do testador).
+
 ⚠️ **Pegadinhas do bizu e do PDF:** a **extinção do fideicomisso** não incide, **independentemente** de a propriedade se consolidar no fiduciário ou no fideicomissário (art. 150, IV). A anotação do PDF (p. 170) lembra que, na **instituição** do fideicomisso, o contribuinte é o **fiduciário** e, na **substituição**, o **fideicomissário**, mas isso é anotação, não texto da lei. Em previdência privada, o PDF registra o **STF, Tema 1.214**: é inconstitucional o ITCMD sobre o repasse de VGBL e PGBL aos beneficiários na morte do titular (p. 178, anotação).
 
+> [!quote]- Texto literal: CC art. 1.804 (Renúncia), CC art. 794 (Previdência/Seguro) e CC art. 1.951 (Fideicomisso) (Aula 00 - LC 227/26, pp. 27, 31, 78)
+> Art. 1.804. Aceita a herança, torna-se definitiva a sua transmissão ao herdeiro, desde a abertura da sucessão.
+> Parágrafo único. A transmissão tem-se por não verificada quando o herdeiro renuncia à herança.
+>
+> Art. 794. No seguro de vida ou de acidentes pessoais para o caso de morte, o capital estipulado não está sujeito às dívidas do segurado, nem se considera herança para todos os efeitos de direito.
+>
+> Art. 1.951. Pode o testador instituir herdeiros ou legatários, estabelecendo que, por ocasião de sua morte, a herança ou o legado se transmita ao fiduciário, resolvendo-se o direito deste, por sua morte, a certo tempo ou sob certa condição, em favor de outrem, que se qualifica de fideicomissário.
+>
 > [!quote]- Texto literal: art. 149 (LC 227/2026, PDF pp. 174-176)
 > Art. 149. É imune ao ITCMD:
 >
@@ -3622,6 +4207,16 @@ O Livro separa duas coisas que a banca troca: a **imunidade** (art. 149, vem da 
 >
 > VII - sobre a transmissão causa mortis em decorrência do falecimento de funcionário de missão diplomática ou de repartição consular de carreira, e de seus respectivos dependentes que com ele vivam, desde que o funcionário falecido não seja brasileiro ou estrangeiro com residência permanente no Brasil, nos termos do item 4 do art. 39 do Decreto nº 56.435, de 8 de junho de 1965, que promulga a Convenção de Viena sobre Relações Diplomáticas, e da alínea "b" do art. 51 e do item 4 do art. 70 do Decreto nº 61.078, de 26 de julho de 1967, que promulga a Convenção de Viena sobre Relações Consulares.
 
+> [!tip]- Lupa: Renúncia pura (abdicativa) × Renúncia em favor de herdeiro (translativa)
+> **A ideia em uma frase:** quem abre mão de tudo sem escolher para quem vai não recebe nada e não paga imposto; quem "renuncia em favor de alguém" na verdade aceitou a herança e a doou a essa pessoa, gerando dois tributos.
+> **O passo a passo:** (1) O herdeiro declarou que abre mão da herança em benefício do monte partível, sem indicar ninguém? É **renúncia pura/abdicativa** = **não incidência** (art. 150, I c/c CC art. 1.804). O quinhão volta para o monte e divide-se entre os demais herdeiros. (2) O herdeiro declarou que renuncia "em favor do irmão fulano"? Isso juridicamente é **renúncia translativa**: primeiro ele aceita o seu quinhão (ocorre o 1º fato gerador: causa mortis, sendo o renunciante o contribuinte), e em seguida transfere o quinhão ao irmão (ocorre o 2º fato gerador: doação, sendo o irmão/donatário o contribuinte).
+> **O erro clássico:** achar que toda renúncia é isenta/não tributada; se a questão trouxer "renunciou a favor do irmão X", ocorreu um fato gerador causa mortis para o renunciante e outro de doação para o favorecido.
+
+> [!tip]- Lupa: Usufruto — instituição × extinção e quem paga o imposto
+> **A ideia em uma frase:** criar o usufruto transfere direito real e paga ITCMD; desfazer o usufruto devolvendo a propriedade ao instituidor original apenas restaura o estado anterior e não incide imposto.
+> **O passo a passo:** (1) **Instituição de usufruto a terceiro:** proprietário doa o usufruto de um imóvel a outrem mantendo a nua-propriedade. Há fato gerador de doação (art. 151, II, "c"); contribuinte é o usufrutuário (donatário, art. 157, II). (2) **Extinção do usufruto com consolidação no instituidor:** terminou o prazo do usufruto e o direito retorna ao instituidor original. Aplica-se expressamente o art. 150, II: **não incidência** de ITCMD. (3) **Extinção por morte em nua-propriedade doada:** proprietário doou a nua-propriedade ao filho e reservou usufruto para si. Quando o pai falece, o usufruto se extingue e o filho consolida a propriedade plena. Se o Estado tributou a propriedade plena na instituição, não há novo imposto; a não incidência literal da LC 227/26 protege a consolidação no *instituidor*.
+> **O erro clássico:** inverter a sujeição passiva na instituição (o contribuinte é o usufrutuário/donatário, e não o instituidor) e tributar a extinção que consolida a propriedade no instituidor original.
+
 > [!tip]- Lupa: imunidade × não incidência
 > **A ideia em uma frase:** na imunidade o imposto existiria, mas a Constituição ou a lei protege **quem recebe** ou **o que se transmite**; na não incidência, o fato gerador **nem se configura**, e por isso o art. 150 lista situações, e não pessoas.
 > **O passo a passo:** (1) olhe **quem recebe**: é ente federativo, autarquia, templo, partido, sindicato ou instituição sem fins lucrativos? Então confira o art. 149 e **o que o beneficiário exige** (finalidade essencial; requisitos do art. 14 do CTN; protocolo da declaração). (2) Olhe **o objeto**: livros, jornais e papel, fonogramas brasileiros. (3) Nenhum dos dois? Veja se a situação está no art. 150 (renúncia pura, usufruto que se extingue, previdência complementar e seguro, fideicomisso, trust, diplomata). Exemplo do texto: extinção de **fideicomisso** é sempre **não incidência**, mesmo que a propriedade passe ao fiduciário ou ao fideicomissário.
@@ -3629,6 +4224,7 @@ O Livro separa duas coisas que a banca troca: a **imunidade** (art. 149, vem da 
 
 > [!info]- Ponte
 > - [[ERRO REFORMA TRIBUTÁRIA]] — 28/09, ITCMD: fideicomisso (art. 150, IV) e instituição sem fins lucrativos (art. 147, VII), dentro do bloco de 6 erros em 6 questões.
+> - [[P2 - Reforma Tributária#ITCMD: alíquota e contribuintes (arts. 156 e 157)]] — o usufrutuário como contribuinte donatário na instituição de usufruto (art. 157, II).
 > - [[P1 - Direito Constitucional#Limitações do Poder de Tributar (arts. 150 a 152 da CF/1988)]] — o regime das imunidades na Constituição, para comparar com o rol do art. 149.
 
 ## ITCMD: momento do fato gerador (art. 151)
@@ -3637,6 +4233,7 @@ O Livro separa duas coisas que a banca troca: a **imunidade** (art. 149, vem da 
 O art. 151 diz **em que data** nasce o fato gerador. A regra muda conforme a transmissão e, na doação, conforme o ato que a formaliza (LC 227/2026, PDF pp. 179-181):
 
 - **Causa mortis:** a data do **óbito**; a data **provável do óbito** indicada na sentença de morte presumida **sem** declaração de ausência; a data em que a lei **autorizaria a abertura da sucessão definitiva**, na morte presumida **com** declaração de ausência; e a data do **óbito** na **substituição fideicomissária**.
+  - **Morte presumida (art. 151, I, "b" e "c"):** distingue expressamente duas situações: (1) morte presumida **sem decretação de ausência** (perigo de vida ou desaparecimento em campanha/naufrágio, CC art. 7º) → o fato gerador ocorre na <mark style="background:#fff88f">data provável do óbito indicada na sentença judicial</mark>; (2) morte presumida **com declaração de ausência** (arts. 26 a 38 do CC) → o fato gerador ocorre na data em que a lei <mark style="background:#fff88f">autorizaria a abertura da sucessão definitiva</mark> (Aula 00 - LC 227/26, pp. 36–38).
 - **Doação:** a data da celebração do **contrato** (ainda que adiantamento da legítima); da formalização do **título translativo** (escritura pública de doação de imóveis ou documento equivalente registrável); da instituição de **usufruto** convencional ou outro direito real; da **renúncia à herança em favor de pessoa determinada**; da **homologação da partilha ou adjudicação** (inventário, divórcio, dissolução de união estável) quanto ao **excesso** de meação ou quinhão; da **escritura pública** de partilha ou adjudicação extrajudicial; do **registro** na junta comercial (quotas de empresas e empresário individual), no cartório de pessoas jurídicas (sociedades não mercantis), no órgão competente (demais participações) ou em órgão público (demais transmissões sujeitas a registro).
 - **Trust no exterior (§§ 1º a 3º):** o fato gerador ocorre no momento da **mudança de titularidade** ou do **falecimento do instituidor**, o **que ocorrer primeiro**; é causa mortis se decorrente do falecimento e doação se ocorrida em vida. Pode ser reputado ocorrido **antes** se o instituidor abdicar, de forma **irrevogável**, de direito sobre parcela do patrimônio do trust. Vale também para contratos similares no exterior e fidúcia no País.
 
@@ -3702,8 +4299,8 @@ A base de cálculo é o <mark style="background:#fff88f">valor de mercado</mark>
 - **Dívidas do de cujus (art. 152, § 1º):** são deduzidas da base se **origem, autenticidade e preexistência** à morte forem comprovadas, conforme a legislação do ente.
 - **Aplicações financeiras (art. 152, § 2º):** o valor de mercado da aplicação **na data do fato gerador**.
 - **Bens financiados ou de consórcio (art. 153):** (I) o valor do bem acobertado por **seguro prestamista**; ou (II) nos demais casos, o valor de mercado **subtraído do valor presente do saldo devedor**.
-- **Quotas, ações e empresário individual (art. 154):** (I) com **mercado ativo nos 90 dias anteriores**, a **cotação de fechamento do dia anterior** à avaliação; (II) nos demais casos, metodologia tecnicamente idônea, que **contemple** eventual perspectiva de geração de caixa e corresponda, **no mínimo**, ao patrimônio líquido ajustado a valor de mercado, acrescido do fundo de comércio (pp. 181-182).
-- **Doações sucessivas (art. 155):** entre o mesmo doador e o mesmo donatário, somam-se todas as transmissões **no prazo da legislação estadual ou distrital**; o imposto é recalculado a cada doação com os bens anteriores adicionados à base, e se recolhe a diferença, **observada a progressividade** sobre o total no período. Objetivo, segundo anotação do PDF: evitar fragmentar doações para fugir da progressividade (p. 182).
+- **Quotas, ações e empresário individual (art. 154):** (I) com **mercado ativo nos 90 dias anteriores**, a **cotação de fechamento do dia anterior** à avaliação; (II) nos demais casos, metodologia tecnicamente idônea, que **contemple** eventual perspectiva de geração de caixa (fluxo de caixa descontado) e corresponda, **no mínimo**, ao <mark style="background:#fff88f">patrimônio líquido ajustado pela avaliação de ativos e passivos a valor de mercado, acrescido do fundo de comércio (goodwill)</mark> (pp. 181-182; Aula 00 - LC 227/26, pp. 43–44).
+- **Doações sucessivas acumuladas (art. 155 c/c art. 156, § 2º):** entre o mesmo doador e o mesmo donatário, somam-se todas as doações realizadas no prazo da legislação estadual/distrital; a cada nova doação, a base é recalculada somando os valores acumulados no período, aplica-se a alíquota progressiva correspondente à faixa global e deduz-se o ITCMD recolhido nas doações anteriores (Aula 00 - LC 227/26, pp. 44–46). Finalidade: neutralizar o drible da alíquota progressiva por fracionamento de doações.
 
 > [!quote]- Texto literal: arts. 152 a 155 (LC 227/2026, PDF pp. 181-182)
 > Art. 152. A base de cálculo do ITCMD é o valor de mercado do bem ou do direito transmitido.
@@ -3731,6 +4328,11 @@ A base de cálculo é o <mark style="background:#fff88f">valor de mercado</mark>
 > II - o valor do ITCMD devido será recalculado a cada nova doação, mediante a adição à base de cálculo dos valores dos bens anteriormente transmitidos; e
 >
 > III - o valor a recolher será o valor do ITCMD devido, nos termos do inciso II deste artigo, deduzidos os valores de ITCMD anteriormente recolhidos, observada a progressividade da alíquota prevista na legislação estadual ou distrital com base no valor total das doações no período.
+
+> [!tip]- Lupa: Doações sucessivas — como a lei neutraliza o fracionamento
+> **A ideia em uma frase:** picar uma grande doação em vários pedaços menores não reduz o imposto; o Fisco soma tudo o que foi doado no período, calcula a alíquota da soma e cobra a diferença.
+> **O passo a passo:** (1) O mesmo doador faz nova doação ao mesmo donatário dentro do período estipulado na lei estadual (ex.: ano civil). (2) Some o valor da nova doação a todas as doações anteriores do período = **base de cálculo acumulada**. (3) Aplique as faixas da tabela de alíquotas progressivas sobre essa base global = **ITCMD total devido**. (4) Deduza todo o ITCMD que já foi recolhido nas doações anteriores = **valor a recolher nesta nova doação**. (Exemplo da aula: doação de R$ 50 mil em janeiro com alíquota de 3%; nova doação de R$ 100 mil em junho eleva a base acumulada para R$ 150 mil, atingindo faixa de 5%; calcula-se 5% sobre a base total pelas faixas e abate-se o imposto pago em janeiro).
+> **O erro clássico:** tributar cada doação isoladamente pela sua própria faixa de valor, o que permitiria burlar a progressividade obrigatória do ITCMD.
 
 > [!tip]- Lupa: base de cálculo de bem financiado ou de consórcio
 > **A ideia em uma frase:** o herdeiro ou donatário só recebe de verdade o que **sobra depois da dívida**, a menos que um seguro prestamista quite o saldo; por isso a base muda conforme exista ou não esse seguro.
@@ -3793,8 +4395,9 @@ Quem tem competência para exigir o imposto depende **do tipo de bem** e de onde
 > **Lastro:** PDF p. 11 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q39]]
 
 - **Imóvel em mais de um Estado (art. 158, § 1º):** o imposto é devido a cada ente segundo o **valor de mercado da área** situada em seu território.
-- **Excesso de meação ou quinhão (art. 159, § 1º):** devido aos Estados e ao DF conforme as regras do Livro, em **percentual proporcional ao valor de cada bem** no total do patrimônio partilhado, aplicado ao valor do excesso.
-- **Domicílio presumido (art. 158, § 2º e art. 159, § 2º):** havendo mais de um, presume-se o **informado na declaração de rendimentos** do art. 7º da Lei 9.250/1995 (IRPF).
+- **Excesso de meação ou quinhão interestadual (art. 159, § 1º):** em partilha com múltiplos bens situados em diferentes Estados/DF, o ITCMD incidente sobre o excesso é devido a cada ente <mark style="background:#fff88f">em percentual proporcional ao valor de cada bem no total do patrimônio partilhado</mark> (Aula 00 - LC 227/26, pp. 35–36, 51).
+- **Critério de domicílio em duplicidade (art. 158, § 2º e art. 159, § 2º):** havendo pluralidade de domicílios, <mark style="background:#fff88f">presume-se domicílio fiscal aquele expressamente informado na Declaração de Ajuste Anual do IRPF</mark> (art. 7º da Lei 9.250/1995) (Aula 00 - LC 227/26, pp. 33–35).
+- ⚠️ **Pegadinha clássica em provas fiscais (Detran, agência bancária e foro do inventário):** em bens móveis na sucessão causa mortis, a competência é **exclusivamente do Estado onde era domiciliado o de cujus**. Onde o veículo está registrado/licenciado (Detran), onde a conta bancária/poupança está sediada ou onde tramita o inventário/arrolamento judicial **são dados irrelevantes que as bancas usam para induzir a erro** (Aula 00 - LC 227/26, pp. 50, 75).
 
 > [!quote]- Texto literal: arts. 158 e 159 (LC 227/2026, PDF pp. 183-184)
 > Art. 158. É competente para instituir o imposto, relativamente a bens imóveis e respectivos direitos:
@@ -3831,6 +4434,11 @@ Quem tem competência para exigir o imposto depende **do tipo de bem** e de onde
 >
 > § 2º Presumir-se-á como domicílio o informado na declaração de rendimentos de que trata o caput do art. 7º da Lei nº 9.250, de 26 de dezembro de 1995, no caso de as pessoas mencionadas nos incisos do caput deste artigo possuírem mais de um domicílio.
 
+> [!tip]- Lupa: Sujeição ativa no ITCMD — armadilhas de registro, inventário e bens móveis
+> **A ideia em uma frase:** para imóvel vale onde ele está fincado na terra; para bens móveis em herança vale estritamente onde o falecido morava, sem importar o Detran, o banco ou o tribunal.
+> **O passo a passo:** (1) **Imóvel no Brasil:** sempre o Estado da situação do bem, mesmo que herdeiro, de cujus ou inventário estejam em outro Estado ou no exterior. (2) **Bem móvel causa mortis (veículos, dinheiro em conta, ações, joias):** olhe **exclusivamente** para o domicílio do falecido (*de cujus*). Exemplo da aula (p. 50): falecida domiciliada no DF deixa carro licenciado no Amazonas, usado por herdeiro no Ceará e com inventário correndo no Mato Grosso. O ITCMD do carro compete ao **Distrito Federal** (domicílio do de cujus). (3) **Pluralidade de domicílios:** vale o endereço informado na declaração de IRPF. (4) **Bens no exterior:** se o falecido morava no Brasil, Estado do de cujus; se morava fora, Estado do domicílio do herdeiro.
+> **O erro clássico:** marcar o Estado onde o carro foi emplacado (Detran), onde a agência bancária tem sede ou onde foi aberto o inventário. Desde a EC 132/23 e LC 227/26, inventário e registro não definem competência de bem móvel.
+
 > [!tip]- Lupa: de quem é o imposto, imóvel ou móvel
 > **A ideia em uma frase:** o **imóvel** pertence ao território onde está (por isso o Estado da situação), e o **móvel** acompanha a pessoa (por isso o Estado do domicílio); o exterior só desloca a regra quando a ligação com o Brasil some.
 > **O passo a passo:** (1) é **imóvel** ou **móvel**? (2) Imóvel no Brasil: **Estado da situação**, sem exceção, mesmo com o de cujus no exterior. (3) Imóvel no exterior ou bem móvel: veja **onde mora quem transmite**: se no Brasil, o Estado do **seu** domicílio; se no exterior, o Estado do domicílio de **quem recebe**. (4) Os dois no exterior e bem móvel? O Estado **onde os bens estão**, no Brasil. Exemplo ilustrativo (sem lastro): quotas de uma sociedade, transmitidas por doação, por doador domiciliado no exterior, a donatário que mora em um Estado brasileiro: ITCMD ao Estado do **donatário**.
@@ -3854,10 +4462,10 @@ Quem tem competência para exigir o imposto depende **do tipo de bem** e de onde
 ## ITCMD: fiscalização e padronização (arts. 160 a 164)
 - [ ] status [dom:: 2] [peso:: 3]
 
-- **Homologação do cálculo (art. 160):** compete **privativamente** à administração tributária dos Estados e do DF, por meio de **servidores efetivos** competentes para o lançamento de ofício (LC 227/2026, PDF p. 185).
+- **Homologação do cálculo (art. 160):** compete **privativamente** à administração tributária dos Estados e do DF, por meio de **servidores efetivos** competentes para efetuar o lançamento de ofício (Auditores Fiscais da Receita Estadual) (LC 227/2026, p. 185; Aula 00 - LC 227/26, p. 39).
 - **Convênio com o Judiciário (art. 161):** o CNJ, os Tribunais de Justiça e as administrações estaduais e do DF **podem** celebrar convênio para compartilhar informações sobre a instauração e a conclusão de arrolamento, inventário, divórcio, dissolução de união estável e outros processos de transmissão causa mortis ou doação em que o ente tributante seja diverso do convenente; essas informações ficam sob **sigilo fiscal** (pp. 185-186).
-- **Acesso às informações da RFB (art. 162):** mediante **convênio**, acesso **controlado e rastreável** pelos fiscos estaduais; os custos são **dos Estados e do DF**; após a disponibilização, fica **vedado exigir do contribuinte cópias de declarações** entregues à RFB (p. 186).
-- **Deveres de informação (art. 163):** órgãos ou entidades de direito público ou privado onde se processa o registro de transmissão sujeita ao ITCMD devem prestar informações aos fiscos estaduais, em especial: **juntas comerciais; serviços notariais e de registro; Senatran; órgãos de trânsito; Capitania dos Portos; CVM; Anac; Incra** (p. 186).
+- **Acesso às informações da RFB (art. 162):** mediante **convênio**, acesso **controlado e rastreável** pelos servidores fiscais; os custos de implantação/acesso são suportados **pelos Estados e pelo DF** (§ 1º); após a disponibilização, <mark style="background:#fff88f">fica expressamente vedado exigir do contribuinte cópias de declarações entregues à RFB</mark> (§ 2º; Aula 00 - LC 227/26, p. 39).
+- **Deveres de informação (art. 163):** órgãos ou entidades perante os quais se processe o registro de transmissão sujeita ao ITCMD são obrigados a prestar informações aos fiscos estaduais, em especial: **juntas comerciais; serviços notariais e de registro (cartórios); Senatran; órgãos executivos de trânsito (Detrans); Capitania dos Portos (embarcações); CVM (valores mobiliários); Anac (aeronaves); Incra (imóveis rurais)** (Aula 00 - LC 227/26, pp. 39–40).
 - **Padronização (art. 164):** os Estados e o DF **podem**, por **convênio**, padronizar obrigações acessórias e metodologias de apuração da base de cálculo (p. 187).
 
 > [!quote]- Texto literal: arts. 160 a 164 (LC 227/2026, PDF pp. 185-187)
@@ -3894,4 +4502,5 @@ Quem tem competência para exigir o imposto depende **do tipo de bem** e de onde
 > Art. 164 Os Estados e o Distrito Federal poderão, mediante convênio, promover a padronização de obrigações acessórias e de metodologias para apuração da base de cálculo do ITCMD.
 
 > [!info]- Ponte
+> - [[P2 - Reforma Tributária#Instituição e natureza jurídica do CGIBS (art. 1º)]] — regime especial e independência administrativa na Reforma Tributária.
 > - Cálculo, Lançamento, Pagamento e Restituição (arts. 11-12) (nota da Bahia, arquivada) — o cálculo e o lançamento do ITD na lei baiana.

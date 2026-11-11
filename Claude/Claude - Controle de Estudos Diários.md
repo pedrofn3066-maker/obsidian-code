@@ -16,6 +16,54 @@ tags:
 
 ### Outubro 2026
 
+> [!calendar]- 📅 11/11/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]
+>   * **Assunto:** Modo de disputa: técnica e preço veda o aberto; menor preço veda o fechado isolado, com a lógica "preço puro pede lances, técnica pede envelope" (R2 da /revisao, reincidente pela 5ª vez).
+>   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (análise enxuta, com quadro).
+>   * **Assunto:** Modo de disputa em caso prático: marcou a vedação do menor preço (fechado isolado) em técnica e preço (R3, 6ª vez, de chute).
+>   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
+>   * **Assunto:** Sublimites do Simples: R$ 1,8 mi é opção de Estado com PIB até 1%; acima, R$ 3,6 mi (aula L1, reincidente de 10/11).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** ADI 6.152: redução de alíquota do ICMS exige impacto orçamentário, convênio e essencialidade (aula L1).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** Alíquotas do ICMS: piso da CF × teto dos essenciais (LC 87, art. 32-A) × ADI 6.152; e ADI 3.495, convênio posterior (aula L2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** Lei 13.036: exclusão do diferido vale para ME e EPP; só as taxas da Junta são da microempresa (aula L4).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Macro Economia|P1 - Macro Economia]]
+>   * **Assunto:** IS-LM: gasto público desloca a IS (não a LM), renda e juros sobem (lote CD1 da /caderno, 1 erro).
+>   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta, com quadro).
+>   * **Assunto:** IS-LM: a LM iguala oferta e demanda de moeda e vai à esquerda com menos moeda (lote CD1 da /caderno, 1 erro).
+>   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta, com quadro).
+>   * **Assunto:** IS-LM e BP: poupança externa = déficit em TC; na armadilha o canal perdido é o dos juros (lote CD2 da /caderno, 1 erro).
+>   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta, com quadro).
+>   * **Assunto:** IS-LM: investimento inelástico (IS vertical) dá à fiscal eficácia máxima (lote CD2 da /caderno, 1 erro).
+>   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta, com quadro).
+>   * **Assunto:** OA-DA: despesa abaixo do pleno emprego pede expansão da DA (estímulo ao consumo), não juro maior (lote CD3 da /caderno, 1 erro).
+>   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta, com quadro).
+>   * **Assunto:** OA-DA: despesa acima do pleno emprego pede contração (facilitar importações); seguro-desemprego é expansionista (lote CD4 da /caderno, 1 erro).
+>   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta, com quadro).
+>   * **Assunto:** OA de Lucas: preços flexíveis e informação imperfeita, não rigidez (lote CD5 da /caderno, 1 erro).
+>   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta, com quadro).
+>   * **Assunto:** OA-DA: aumento de salários desloca a OA para a esquerda (lote CD5 da /caderno, 1 erro).
+>   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta, com quadro).
+>   * **Assunto:** OA-DA: inflação esperada maior desloca a DA para a direita e a OA para a esquerda (lote 5 da /aula, 1 erro).
+>   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta, com quadro).
+>   * **Assunto:** OA-DA: OA vertical no longo prazo, DA maior só eleva preços (lote 5 da /aula, 1 erro).
+>   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta, com quadro).
+>   * **Assunto:** OA de Lucas: preços flexíveis, não rígidos (lote 6 da /aula, 1 erro, reincidente).
+>   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta, com quadro).
+>   * **Assunto:** Expectativas racionais: política antecipada não altera o produto real no curto prazo (lote 7 da /aula, 1 erro).
+>   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta, com quadro).
+>   * **Assunto:** Expectativas racionais × OA de Lucas: agentes usam toda a informação; só o não antecipado move o produto (lote 8 da /aula, 1 erro, reincidente).
+>   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta, com quadro).
+
+> * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
+>   * **Assunto:** DMPL: reserva de lucros não altera o total do PL, só muda de conta (aula de DMPL, item 1, 5ª vez).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+
 > [!calendar]- 📅 10/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Contabilidade Geral|P1 - Contabilidade Geral]]
 >   * **Assunto:** DMPL: reserva de lucros não altera o total do PL, reserva de capital altera (R1 da /revisao S1, 4ª vez).

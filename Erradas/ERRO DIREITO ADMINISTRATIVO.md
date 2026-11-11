@@ -37,6 +37,76 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 11/11
+
+> [!calendar]- 📅 11/11/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 11/11 07:52 · Direito Administrativo · Treino de modo de disputa pela /revisao R2 (estilo FCC, item ilustrativo, sem lastro de prova) — técnica e preço: vedado o modo aberto (reincidente, 5ª vez)
+> > Na Lei nº 14.133/2021, sobre os modos de disputa aberto e fechado, é correto afirmar:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">No critério de julgamento por técnica e preço, é vedado o modo de disputa fechado.</mark>
+> > (B) No critério de menor preço, é admitida a utilização isolada do modo de disputa fechado.
+> > (C) <mark style="background:#affad1">No critério de julgamento por técnica e preço, é vedado o modo de disputa aberto.</mark>
+> > (D) A lei proíbe a utilização combinada dos modos aberto e fechado.
+> > (E) No critério de maior desconto, é vedado o modo de disputa aberto.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > São duas vedações espelhadas, e você inverteu a de ==técnica e preço==. Em ==menor preço ou maior desconto== a disputa é só de preço, e a lei veda o ==fechado isolado==. Em técnica e preço a proposta tem nota técnica, e a lei veda o ==aberto==. Lógica para não inverter (lupa, sem lastro): ==lance aberto só mexe no preço==; quando o preço é tudo, a lei exige que haja lance; quando há nota técnica, um lance de preço às cegas não faz sentido, e a lei tira o aberto.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Critério | O que se disputa | Vedado |
+> > > | --- | --- | --- |
+> > > | Menor preço / maior desconto | só preço | **fechado isolado** (§ 1º) |
+> > > | Técnica e preço | nota técnica + preço | **aberto** (§ 2º) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Espelhar as vedações: trocar "aberto" por "fechado" em técnica e preço, ou tirar o "isolado" do menor preço.
+> >
+> > > [!tip] 💡 Macete
+> > > "Preço puro pede pregão de lances; técnica pede envelope." O aberto é o pregão; o fechado é o envelope.
+> >
+> > > [!quote]- 📜 Texto literal — art. 56, §§ 1º e 2º, Lei 14.133/2021 (transcrito na nota)
+> > > **§ 1º** A utilização isolada do modo de disputa fechado será vedada quando adotados os critérios de julgamento de menor preço ou de maior desconto.
+> > > **§ 2º** A utilização do modo de disputa <mark style="background:#fff88f">aberto será vedada quando adotado o critério de julgamento de técnica e preço</mark>.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Julgamento, habilitação e encerramento (arts. 55 a 71)]] — **está na nota**; o trecho já estava grifado em vermelho (l.3199 e l.3320), não dupliquei.
+> > > **Fonte:** `MATERIAS/P1 - Direito Administrativo.md:3199` e `:3320`.
+>
+> > [!question]- 11/11 08:05 · Direito Administrativo · Treino de modo de disputa pela /revisao R3, caso prático (estilo FCC, item ilustrativo, sem lastro de prova) — técnica e preço: vedado o aberto (reincidente, 6ª vez, de chute)
+> > Um município fará licitação de serviço técnico em que a proposta técnica será pontuada e ponderada com o preço (exemplo ilustrativo, sem lastro). Quanto ao modo de disputa, segundo a Lei nº 14.133/2021:
+> >
+> > (A) deve adotar o modo aberto, isoladamente, porque há disputa de preço.
+> > (B) é vedado o modo de disputa fechado.
+> > (C) devem ser adotados obrigatoriamente os dois modos, de forma combinada.
+> > (D) <mark style="background:#affad1">é vedado o modo de disputa aberto.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">é vedada apenas a utilização isolada do modo fechado.</mark>
+> >
+> > **Marquei:** 🟥 E (chute) · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Você aplicou a regra do ==menor preço== (veda o ==fechado isolado==) a um caso de ==técnica e preço==, que veda o ==aberto==. O padrão das duas vezes de hoje: a palavra "vedado" puxa "fechado" na sua cabeça. Pergunta-teste antes de marcar: "o lance de preço resolve tudo aqui?" Não, há nota técnica: então o aberto (guerra de lances) é que sai.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Pergunta-teste | Resposta | Vedado |
+> > > | --- | --- | --- |
+> > > | Só preço decide? | sim (menor preço, maior desconto) | fechado **isolado** |
+> > > | Há nota técnica? | sim (técnica e preço) | **aberto** |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Oferecer a vedação do outro critério ("fechado isolado") como se fosse a de técnica e preço.
+> >
+> > > [!tip] 💡 Macete
+> > > Técnica pede envelope: em técnica e preço, nada de pregão de lances.
+> >
+> > > [!quote]- 📜 Texto literal — art. 56, § 2º, Lei 14.133/2021 (transcrito na nota)
+> > > **§ 2º** A utilização do modo de disputa <mark style="background:#fff88f">aberto será vedada quando adotado o critério de julgamento de técnica e preço</mark>.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Julgamento, habilitação e encerramento (arts. 55 a 71)]] — **está na nota**; já grifado em vermelho (l.3199 e l.3320).
+> > > **Fonte:** `MATERIAS/P1 - Direito Administrativo.md:3199` e `:3320`.
+
 ### 10/11
 
 > [!calendar]- 📅 10/11/2026 (1 dúvida · clique para expandir)

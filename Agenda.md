@@ -1,6 +1,6 @@
 ---
 tipo: agenda
-atualizado: 2026-11-09
+atualizado: 2026-11-11
 ---
 
 # Agenda
@@ -249,13 +249,13 @@ dv.table(["Matéria", "Última", "Próxima sessão"], linhas);
 
 ## Macroeconomia
 
-**Treinado:** [[P1 - Macro Economia#Conceitos e Identidades Macroeconômicos]], [[P1 - Macro Economia#Medidas do produto (PIB, PNB, PIL e PNLcf)]], [[P1 - Macro Economia#PRODUTO NOMINAL x PRODUTO REAL (DEFLATOR DO PIB)]] e [[P1 - Macro Economia#- Balanço de Pagamentos;]] (29/10) · **Caderno:** [[ERRO MACRO]] (bloco `29/10`) · **Aula:** [[Claude - P1 - Macro Economia]]
+**Treinado:** [[P1 - Macro Economia#Conceitos e Identidades Macroeconômicos]], [[P1 - Macro Economia#Medidas do produto (PIB, PNB, PIL e PNLcf)]], [[P1 - Macro Economia#PRODUTO NOMINAL x PRODUTO REAL (DEFLATOR DO PIB)]] e [[P1 - Macro Economia#- Balanço de Pagamentos;]] (29/10); IS-LM ([[P1 - Macro Economia#Os 4 casos extremos]], [[P1 - Macro Economia#Eficácia das políticas monetária e fiscal pela inclinação das curvas]], [[P1 - Macro Economia#Curva LM: demanda por moeda, inclinação e deslocamentos]]), [[P1 - Macro Economia#- Oferta e Demanda Agregada.]] e [[P1 - Macro Economia#- Curva de Phillips.]] (11/11, /caderno C02 MACRO e /aula) · **Caderno:** [[ERRO MACRO]] (blocos `29/10` e `11/11`) · **Aula:** [[Claude - P1 - Macro Economia]]
 
 > [!todo] Próxima sessão
-> Abrir revisando os 2 acertos frágeis de hoje: **$PNL_{cf} \equiv \text{Renda Nacional}$** e **Hiato do produto positivo** ($\text{Efetivo} > \text{Potencial} \implies$ pressão inflacionária de alta). Em seguida, entrar direto no **Modelo Keynesiano** (`[[P1 - Macro Economia#Modelo Keynesiano.]]`), atacando os dois erros pendentes do caderno: **multiplicador keynesiano** dos gastos autônomos ($1 / (1 - \text{PMgC})$) e a leitura gráfica da **função consumo** ($C = c_0 + c_1 Y_d$, onde $c_1$ é a inclinação e $c_1 < 1$ gera poupança). Ainda sem treino na /aula: Sistema Monetário, Regimes Cambiais, Curva de Phillips e Dívida Pública/NFSP.
+> Abrir pelas **expectativas racionais** ([[P1 - Macro Economia#- Curva de Phillips.]]), errada no L7 e no L8: os agentes **usam toda a informação**, e só a política **não antecipada** move o produto real no curto prazo. Ângulo novo: comparação com a OA de Lucas (a informação imperfeita é sobre os outros preços, não nas expectativas). Antes de cada efeito, conferir **qual curva, qual prazo, qual escola** (padrão do dia). Depois, abrir o que não foi treinado em OA-DA: **inclinação da DA** (direta com a da IS, inversa com a da LM) e a **dedução da DA pelo IS-LM**. A fila devolve o resto de OA-DA entre 13/11 e 15/11. Ainda sem treino na /aula: Modelo Keynesiano (multiplicador e função consumo), Sistema Monetário e Regimes Cambiais.
 
-> [!info]- Desempenho (29/10, /aula)
-> **13 de 15** (87%) em 5 lotes, estilo FCC: Balanço de Pagamentos 2/3, Contas Nacionais identidades 2/3, Consolidação 3/3, Medidas do produto 3/3, Deflator do PIB 3/3. Padrão do erro: **distrator intuitivo da FCC** no fluxo circular (achar que exportação "escasseia" produtos, superado no lote seguinte com exportação = injeção). Funcionou: cálculo do deflator implícito (125%, certeza `!`), ajuste fiscal $PIB_{pm} \to PIB_{cf}$ com expurgo de impostos diretos, e a relação de sinais opostos da poupança externa com o saldo em transações correntes atingiu o status de **🎯 dominado**.
+> [!info]- Desempenho (11/11, /caderno C02 MACRO e /aula OA-DA)
+> **/caderno C02 MACRO:** 8 de 16 itens em 5 lotes (CD1 2/4, CD2 1/3, CD3 2/3, CD4 2/3, CD5 1/3); cobertura 13 de 19 (a Q1, regiões de desequilíbrio, ganhou lastro na /absorver-pdf de 11/11 e pode ser feita; seguem sem lastro Q4, Q14, Q16, Q17, Q19). **/aula OA-DA:** 7 de 12 em 4 lotes (L5 1/3, L6 2/3, L7 2/3, L8 2/3). Padrão do erro: **rótulo trocado com o efeito certo** (8 dos 13 erros: gasto na LM, OA horizontal no longo prazo, inflação esperada na OA para a direita, rigidez em Lucas, informação imperfeita nas expectativas racionais). Funcionou: armadilha da liquidez, hiato × sinal da política (acertou nos dois sentidos, com certeza), OA de Lucas (2 certas com certeza no L7). Calibração da aula: certeza 4/4, chute 0/2.
 
 ## Legislação Tributária Estadual do RS (Lei 6.537/73: infrações e penalidades)
 
@@ -332,7 +332,10 @@ dv.table(["Matéria", "Última", "Próxima sessão"], linhas);
 **Treinado:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 13.036/08: benefícios do Simples Nacional no ICMS]], [[P2 - Legislação Tributária Estadual (RS)#Simples Nacional na ótica estadual (LC 123/2006)]] (ADI 6.030), [[P2 - Legislação Tributária Estadual (RS)#Lei Complementar nº 160/17]], [[P2 - Legislação Tributária Estadual (RS)#- Lei Complementar nº 24/75]] (quóruns) e [[P2 - Legislação Tributária Estadual (RS)#Benefícios fiscais estaduais, LC 24/75, CONFAZ e guerra fiscal]] (Tema 817 e art. 31-A da LC 87) · **Caderno:** [[ERRO P2 - Legislação Tributária Estadual (RS)#07/11]] (ADI 6.030 e transição do IBS) · **Aula:** [[Claude - P2 - Legislação Tributária Estadual (RS)]]
 
 > [!todo] Próxima sessão
-> Abrir pelo que ainda **não teve item**: os **sublimites** de ICMS (R$ 1,8 mi e R$ 3,6 mi) e as 3 jurisprudências do heading de benefícios fiscais (**ADI 5.363**, benefício para produto do próprio território; **ADI 6.152**, redução de alíquota com convênio e impacto; **ADI 3.495**, veículo de PcD com convênio posterior). Depois, pela fila: a **transição do IBS** (benefício da LC 160 cai na proporção das alíquotas, 10/20/30/40%, sem o § 2º-A; errado em 07/11) e os §§ 1º, 4º a 8º e o art. 4º da LC 160 (acerto chutado no L6, confirmado depois só nos §§ 5º, 7º e 8º). Na Lei 13.036, falta o art. 6º (microprodutores rurais).
+> Abrir pela **Lei 13.036 em caso prático, trocando os públicos**: isenção do ICMS para qualquer porte até R$ 360 mil nos 12 meses, facultativa; diferido para ME **e** EPP, salvo primários para outra UF; taxas e Junta **só** ME (erro de 11/11, L4; mapa no heading). Depois, confirmar em outro ângulo o que acertou uma vez em 11/11: **piso da CF** (interna ≥ interestadual, salvo deliberação), **teto dos essenciais** (LC 87, art. 32-A), **ADI 3.495** (convênio posterior), **ADI 6.152** (impacto, convênio e essencialidade) e os **sublimites** (certeza no L2, chute no L4). Ainda sem item: §§ 1º, 4º a 6º e art. 4º da LC 160.
+
+> [!info]- Desempenho (11/11, /aula S2)
+> **8 de 13** em 4 lotes (1/3, 1/3, 4/4, 2/3). Padrão dos erros: endurecer ou simplificar a regra (um sublimite só, lei estadual bastando, teto lido como piso, convênio "antes") e trocar o público do benefício (diferido × taxas). Calibração da sessão: certeza 3/3, chute 1/1; nenhuma ilusão de saber. Caderno: [[ERRO P2 - Legislação Tributária Estadual (RS)#11/11]] e [[ERRO DIREITO TRIBUTÁRIO#11/11]].
 
 > [!info]- Desempenho (07/11, /aula S3)
 > **11 de 13** nos lotes da parte estadual (Lei 13.036 4/4, ADI 6.030 1/2, LC 160 em 3 lotes: 3/3, 3/3, 2/3, do iniciante ao avançado). Os 2 erros: **tese dividida** (ADI 6.030 vale para ST **e** DIFAL) e **duas regras somadas** (o art. 31-A da LC 87 afasta o § 2º-A da LC 160). Calibração da sessão S3 inteira: certeza 8/8, sem marca 6/8, chute 3/6; nenhuma ilusão de saber. Funcionou: subir de nível a cada lote limpo, até o avançado com casos combinados (Tema 817 + art. 1º + art. 5º, todos certos).

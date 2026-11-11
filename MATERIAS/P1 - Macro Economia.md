@@ -498,7 +498,7 @@ Os atrasados (pagamentos que o país deveria ter feito e não fez) e os emprést
 
 **Relações fundamentais (p. 41–46; incidência ALTA).**
 
-1. <mark>−TC = S_ext</mark>: o saldo em transações correntes com sinal invertido é a poupança externa (poupança do resto do mundo, não do Brasil, e ≠ ativos de reserva). Déficit em TC só é possível se o resto do mundo poupou.
+1. <mark><mark style="background:rgba(255,0,0,0.25)">−TC = S_ext</mark></mark>: o saldo em transações correntes com sinal invertido é a poupança externa (poupança do resto do mundo, não do Brasil, e ≠ ativos de reserva). Déficit em TC só é possível se o resto do mundo poupou.
 2. <mark>TC + CC + EO = CF</mark>.
 3. Separando ativos de reserva da conta financeira (CF*): <mark>TC + CC + EO − CF* = ativos de reserva</mark>. O lado esquerdo é o que se chama "saldo do BP": se positivo, há aquisição líquida de reservas. Na metodologia atual o saldo do BP é zero, mas bancas e economistas ainda usam esse nome.
 
@@ -605,7 +605,7 @@ Assim como Oferta e Demanda equilibram Preço × Quantidade de um bem, o IS-LM e
 | --- | --- | --- | --- |
 | **Clássico** (LM vertical) | demanda por moeda insensível a $i$ ($h=0$) | Máxima eficácia | Ineficaz (*crowding out* de 100%) |
 | **Armadilha da Liquidez / Keynesiano** (LM horizontal) | demanda por moeda infinitamente sensível a $i$ ($h\to\infty$) | Ineficaz | Máxima eficácia (zero *crowding out*) |
-| **Investimento Inelástico** (IS vertical) | investimento insensível a $i$ ($b=0$) | Ineficaz na renda | Máxima eficácia |
+| **Investimento Inelástico** (IS vertical) | investimento insensível a $i$ ($b=0$) | Ineficaz na renda | <mark style="background:rgba(255,0,0,0.25)">Máxima eficácia</mark> |
 | **Investimento Infinitamente Elástico** (IS horizontal) | investimento infinitamente sensível a $i$ ($b\to\infty$) | Máxima eficácia | Ineficaz |
 
 **Regra das inclinações relativas:**
@@ -685,7 +685,7 @@ Por isso a curva IS é <mark>decrescente</mark>: com juros altos (ponto A) o inv
 | Precaução | renda | direta |
 | Especulação | juros | inversa |
 
-A oferta monetária é <mark>exógena e fixa</mark>, definida pela autoridade monetária: totalmente inelástica aos juros, curva vertical (p. 19, 21). Os juros são o preço da moeda, e a taxa de equilíbrio r* iguala demanda e oferta (p. 22). Se a renda sobe, a demanda por moeda (transação e precaução) se desloca para a direita e os juros sobem: é essa relação positiva que dá à <mark>LM inclinação positiva</mark> (p. 20, 22–23). A curva LM mostra as combinações de renda e juros que equilibram o mercado monetário (p. 20).
+A oferta monetária é <mark>exógena e fixa</mark>, definida pela autoridade monetária: totalmente inelástica aos juros, curva vertical (p. 19, 21). Os juros são o preço da moeda, e a taxa de equilíbrio r* iguala demanda e oferta (p. 22). Se a renda sobe, a demanda por moeda (transação e precaução) se desloca para a direita e os juros sobem: é essa relação positiva que dá à <mark>LM inclinação positiva</mark> (p. 20, 22–23). A curva LM mostra as combinações de renda e juros que <mark style="background:rgba(255,0,0,0.25)">equilibram o mercado monetário</mark> (p. 20).
 
 **Inclinação (p. 23–24).** Quanto mais inclinada, maior a sensibilidade à renda e **menor** a sensibilidade da demanda por moeda aos juros.
 
@@ -710,12 +710,36 @@ O ponto E, onde as duas curvas se cruzam, dá a renda e os juros que equilibram 
 >
 > **O erro clássico.** Parar no juro e entregar r como se fosse a renda, ou esquecer que a oferta de moeda (M/P) entra como valor fixo na LM e não na IS.
 
+**Fora do equilíbrio: as quatro regiões (p. 89–92, item FGV/TCE-PA comentado).** Fora da IS, o mercado de bens está em desequilíbrio: <mark>à direita da IS há excesso de oferta de bens</mark> (o juro alto derruba o investimento) e, à esquerda, excesso de demanda (o juro baixo eleva o investimento). Pela lógica keynesiana, o ajuste no mercado de bens vem pela <mark>produção (renda)</mark>: com excesso de oferta as empresas produzem menos, com excesso de demanda, mais (p. 90). Fora da LM: <mark>à direita da LM há excesso de demanda por moeda</mark> (o juro baixo desestimula aplicar em títulos) e, à esquerda, excesso de oferta; o ajuste vem pela <mark>taxa de juros</mark>: excesso de demanda eleva o juro, excesso de oferta o reduz (p. 90–91).
+
+Quadro das regiões (figura da p. 91 e conclusões da p. 92):
+
+| Região (numeração do PDF) | Posição | Mercado de bens | Mercado monetário |
+| --- | --- | --- | --- |
+| I | acima das duas curvas (direita da IS, esquerda da LM) | excesso de oferta (EOB) | excesso de oferta (EOM) |
+| II | à esquerda das duas | excesso de demanda (EDB) | excesso de oferta (EOM) |
+| III | abaixo das duas (esquerda da IS, direita da LM) | excesso de demanda (EDB) | excesso de demanda (EDM) |
+| IV | à direita das duas | excesso de oferta (EOB) | excesso de demanda (EDM) |
+
+Na região I, o duplo excesso de oferta pressiona para baixo tanto a renda quanto os juros (p. 92). ⚠️ A numeração I–IV é a da figura do PDF; outra banca pode numerar diferente: leia pela posição.
+
+> [!tip]- Lupa: ler a região pelo lado de cada curva
+> **A ideia em uma frase.** Cada curva divide o plano em dois lados, o lado diz o tipo de excesso, e a região é só a soma das duas leituras.
+>
+> **Passo a passo.** (1) IS: o ponto está à direita? Excesso de oferta de bens; à esquerda, de demanda. (2) LM: o ponto está à direita? Excesso de demanda por moeda; à esquerda, de oferta. (3) Junte as duas. Exemplo do PDF: a região I fica à direita da IS e à esquerda da LM, então EOB e EOM (p. 92).
+>
+> **O erro clássico.** Aplicar à LM a regra da IS ("direita = excesso de oferta"): na LM a direita é excesso de **demanda** por moeda. O segundo erro é trocar o canal de ajuste: bens se ajustam pela produção, moeda pelos juros (distrator do item FGV/CGE-SC do caderno C02 MACRO).
+
+> [!info]- Ponte
+> - [[P1 - Macro Economia#Curva IS: derivação, inclinação e deslocamentos]] e [[P1 - Macro Economia#Curva LM: demanda por moeda, inclinação e deslocamentos]]: o que cada curva equilibra, base da leitura dos lados.
+> - [[ERRO MACRO#11/11]]: em 11/11 (CD1) errou o que a LM iguala (oferta e demanda de moeda).
+
 ### Eficácia das políticas monetária e fiscal pela inclinação das curvas
 - [ ] status [dom:: 0] [peso:: 2]
 
 **Política monetária (p. 29–32).** Expansiva: a LM vai para a direita, a renda sobe e os juros caem; a restritiva faz o inverso (p. 30). A queda dos juros aumenta o investimento e, com ele, a demanda agregada (p. 29). <mark>A eficácia da política monetária depende da inclinação da IS</mark>: com IS menos inclinada (investimento sensível aos juros) o mesmo deslocamento da LM eleva muito mais a renda; com IS mais inclinada, pouco (p. 30–31). Numa economia fechada a política contracionista desloca só a LM para a esquerda: a IS não se desloca e não há efeito sobre o câmbio (item FGV/Câmara, p. 31–32).
 
-**Política fiscal (p. 32–35).** Mais gastos: a IS vai para a direita na amplitude do aumento total da demanda, ΔG × 1/(1 − c) (p. 32–33). Mas a renda maior eleva a demanda por moeda e, com oferta fixa, os juros; juros maiores reduzem o investimento e atenuam o aumento da renda: é o <mark>crowding out</mark> (p. 33). Mais tributação: o consumo cai, a IS vai para a esquerda e a renda cai em ΔT × (−c)/(1 − c); o desaquecimento pressiona os juros para baixo e o investimento recupera parte da renda (p. 33–34). <mark>A eficácia da política fiscal depende da inclinação da LM</mark>: LM menos inclinada, menos crowding out, mais renda (p. 34–35). O crowding out é maior quanto menos inclinada a IS, porque os juros maiores derrubam muito o investimento (p. 37).
+**Política fiscal (p. 32–35).** Mais gastos: <mark style="background:rgba(255,0,0,0.25)">a IS vai para a direita</mark> na amplitude do aumento total da demanda, ΔG × 1/(1 − c) (p. 32–33). Mas a renda maior eleva a demanda por moeda e, com oferta fixa, os juros; juros maiores reduzem o investimento e atenuam o aumento da renda: é o <mark>crowding out</mark> (p. 33). Mais tributação: o consumo cai, a IS vai para a esquerda e a renda cai em ΔT × (−c)/(1 − c); o desaquecimento pressiona os juros para baixo e o investimento recupera parte da renda (p. 33–34). <mark>A eficácia da política fiscal depende da inclinação da LM</mark>: LM menos inclinada, menos crowding out, mais renda (p. 34–35). O crowding out é maior quanto menos inclinada a IS, porque os juros maiores derrubam muito o investimento (p. 37).
 
 Relações entre as variáveis (p. 34):
 
@@ -784,10 +808,23 @@ Relações entre as variáveis (p. 34):
 >
 > **O erro clássico.** Responder o nominal quando a questão pede o juro real (a do BNDES pede o real: nominal menos inflação), ou esquecer que α e β pesam inflação e produto.
 
+**Índices de preços ao consumidor (p. 51, 53, 93, comentários de questões).** O <mark>IPCA</mark> é calculado mensalmente pelo <mark>IBGE</mark> e é a medida oficial da inflação no Brasil, usada pelo CMN e pelo Banco Central no sistema de metas (p. 51, 53). O INPC também é apurado pelo IBGE, com recorte de renda menor (p. 93).
+
+| Índice | Quem apura | Famílias cobertas | Uso |
+| --- | --- | --- | --- |
+| IPCA | IBGE, mensal | rendimento de 1 a 40 salários mínimos, em determinadas regiões metropolitanas | índice oficial do sistema de metas (CMN e BC) |
+| INPC | IBGE | rendimento de 1 a 5 salários mínimos, pessoa de referência assalariada | o PDF não diz |
+
+⚠️ <mark>Índices de cesta de bens tendem a superestimar a inflação</mark>, e não a subestimar, porque ignoram a possibilidade de o consumidor substituir os bens (item CEBRASPE/IRBR, Errado, p. 53).
+
+> [!warning]- Lacunas: Laspeyres, Paasche e IGPs
+> O cap. 16 traz o título "16.14 Índices de Inflação", mas a seção está vazia no PDF (p. 25): não há texto sobre Laspeyres, Paasche, IGP-M, IGP-DI, INCC ou IPA. As faixas do IPCA e do INPC vêm de comentários de questões, não de norma: confira na metodologia do IBGE antes de cravar número.
+
 > [!info]- Ponte
 > - [[P1 - Macro Economia#- Política Fiscal e Monetária;]]: a política monetária e seus instrumentos, base do que o BC faz ao ajustar a Selic.
 > - [[P1 - Macro Economia#- Oferta e Demanda Agregada.]] e [[P1 - Macro Economia#- Curva de Phillips.]]: os modelos que explicam a inflação (PDF 16, p. 6–24).
 > - [[P1 - Macro Economia#- Dívida Pública, NFSP e Tipos de Déficit Público no Brasil]]: o imposto inflacionário e a senhoriagem aparecem de novo no cálculo das NFSP.
+> - [[Questoes/Pontos/2026-11-11 C02 MACRO (Ninja - FCC) - Guruja]]: as questões de índices (Q14, Q17, Q19) que motivaram o bloco de índices; Laspeyres, Paasche e IGPs seguem sem lastro.
 
 ## - Oferta e Demanda Agregada.
 - [ ] status [dom:: 2] [peso:: 2]
@@ -803,22 +840,31 @@ O modelo OA-DA tem duas curvas, demanda agregada (DA) e oferta agregada (OA), e 
 | política fiscal restritiva | política fiscal expansiva |
 | política monetária restritiva | política monetária expansiva |
 | redução nos gastos autônomos | aumento nos gastos autônomos |
-| aumento na taxa de juros | redução na taxa de juros |
+| <mark style="background:rgba(255,0,0,0.25)">aumento na taxa de juros</mark> | redução na taxa de juros |
 | redução da inflação esperada | aumento da inflação esperada |
 | expectativa de queda no emprego | expectativa de aumento no emprego |
 
-**Oferta agregada (p. 12–16).** A inclinação da OA depende do prazo. No <mark>longo prazo é vertical</mark>: preços flexíveis, pleno emprego, produto igual ao potencial, e um aumento da DA só eleva os preços (p. 13). No <mark>curto prazo</mark>, em que nem todos os preços se reajustam, a OA é horizontal com rigidez total de preços (as empresas suprem qualquer quantidade, e um aumento da DA eleva a renda) (p. 13–14), ou tem inclinação positiva quando alguns preços são rígidos: se o preço supera o esperado, a produção excede o nível natural, e aumentos da DA elevam preços e produção (p. 14). O crescimento econômico desloca a OA de longo prazo para a direita (p. 15). Os <mark>choques de oferta</mark> no curto prazo, adversos (para a esquerda) ou positivos (para a direita), vêm sobretudo de mudanças nos custos de produção (p. 15).
+**Oferta agregada (p. 12–16).** A inclinação da OA depende do prazo. No <mark><mark style="background:rgba(255,0,0,0.25)">longo prazo é vertical</mark></mark>: preços flexíveis, pleno emprego, produto igual ao potencial, e um aumento da DA só eleva os preços (p. 13). No <mark>curto prazo</mark>, em que nem todos os preços se reajustam, a OA é horizontal com rigidez total de preços (as empresas suprem qualquer quantidade, e um aumento da DA eleva a renda) (p. 13–14), ou tem inclinação positiva quando alguns preços são rígidos: se o preço supera o esperado, a produção excede o nível natural, e aumentos da DA elevam preços e produção (p. 14). O crescimento econômico desloca a OA de longo prazo para a direita (p. 15). Os <mark>choques de oferta</mark> no curto prazo, adversos (para a esquerda) ou positivos (para a direita), vêm sobretudo de mudanças nos custos de produção (p. 15).
 
 | Desloca a OA para a esquerda | Desloca a OA para a direita |
 | --- | --- |
-| aumento nos salários | redução nos salários |
+| <mark style="background:rgba(255,0,0,0.25)">aumento nos salários</mark> | redução nos salários |
 | aumento nos preços de matérias-primas | redução nos preços de matérias-primas |
 | aumento da tributação sobre vendas ou produção | redução da tributação sobre vendas ou produção |
 | clima desfavorável à produção | clima favorável à produção |
 | crises financeiras (menos crédito) | redução na inflação esperada |
-| aumento na inflação esperada | |
+| <mark style="background:rgba(255,0,0,0.25)">aumento na inflação esperada</mark> | |
 
 Com inflação esperada maior, as empresas preferem vender depois do aumento esperado e reduzem a oferta no presente (p. 16).
+
+**OA de Lucas (p. 58, item FGV/TCE-ES comentado).** Para Lucas (novo-clássico), a OA positivamente inclinada não vem de rigidez: os <mark><mark style="background:rgba(255,0,0,0.25)">preços são flexíveis</mark></mark>, e as empresas vendem em mercados competitivos, sem controle sobre o próprio preço, que sobe e desce com os deslocamentos da demanda agregada. A inclinação vem da <mark>assimetria de informação</mark>: o fornecedor acompanha de perto o preço do que produz e de longe o dos bens que consome, e a resposta dele depende de acreditar ou não que a alta do seu próprio preço vale também para as demais empresas (p. 58). ⚠️ As alternativas erradas do item atribuem a Lucas a rigidez de preços e salários, o poder de mercado das empresas ou a informação perfeita com OA vertical no curto prazo (p. 58).
+
+> [!tip]- Lupa: Lucas ou rigidez?
+> **A ideia em uma frase.** A OA de curto prazo sobe por um de dois motivos, e a banca cobra quem defende qual: preço que não se ajusta (rigidez) ou preço que se ajusta, mas é mal lido (informação).
+>
+> **Passo a passo.** (1) A alternativa fala em preço rígido, "não ajustam imediatamente" ou poder de mercado? Não é Lucas. (2) Fala em preço flexível com informação perfeita? Isso dá OA vertical, também não é a explicação de curto prazo. (3) Lucas = preço flexível + assimetria de informação. Exemplo ilustrativo (sem lastro): o produtor de leite vê o leite subir 10% e produz mais, achando que só o leite encareceu; quando percebe que tudo subiu 10%, volta ao nível de antes.
+>
+> **O erro clássico.** Escolher a rigidez porque ela também explica OA inclinada. Ela explica, mas é a versão keynesiana, não a de Lucas (erro de 11/11).
 
 > [!tip]- Lupa: DA e OA, o que muda de lado com a inflação esperada
 > **A ideia em uma frase.** A inflação esperada aparece nas duas tabelas, mas com sentidos diferentes: aumenta a DA e reduz a OA.
@@ -830,6 +876,7 @@ Com inflação esperada maior, as empresas preferem vender depois do aumento esp
 > [!info]- Ponte
 > - [[P1 - Macro Economia#- Modelo IS-LM;]]: a DA se deduz do IS-LM; as curvas e suas inclinações estão nos headings "Curva IS" e "Curva LM".
 > - [[P1 - Macro Economia#- Curva de Phillips.]]: a Phillips é o espelho da OA (PDF 16, p. 20–22).
+> - [[P1 - Macro Economia#- Curva de Phillips.]], "Expectativas racionais": Lucas é o mesmo autor; lá, só o não antecipado move o produto. [[ERRO MACRO#11/11]]: em 11/11 (CD5) atribuiu a rigidez de preços a Lucas.
 
 
 # - Bloco C: 
@@ -862,7 +909,7 @@ A política expansionista só deveria ser adotada em momento de <mark>demanda re
 
 **Objetivos da política fiscal (p. 6).** Além da estabilização (controle da demanda agregada no curto prazo, atenuando ciclos): fornecimento de <mark>bens públicos</mark> (segurança, saúde, lazer), <mark>redistribuição de renda</mark> (transferências como Bolsa Família e Previdência) e <mark>promoção do desenvolvimento</mark> (créditos produtivos subsidiados e educação, estimulando a oferta agregada). Os últimos relacionam-se também com o longo prazo.
 
-**Estabilizadores automáticos (p. 6–7).** Mecanismos acionados de forma imediata, sem decisão política, para evitar o intervalo entre detectar a flutuação e agir (hiato temporal e custos de reação). Principais: <mark>seguro-desemprego</mark> (transferência que atenua a queda da renda do demitido e interrompe o ciclo recessivo; equivale a política fiscal expansionista, mas instantânea) e <mark>impostos proporcionais e progressivos</mark> (na recessão a renda e as transações caem e o imposto arrecadado cai; na expansão, mais gente cai nas alíquotas altas, e o consumo é reprimido). Os progressivos são estabilizadores mais agressivos.
+**Estabilizadores automáticos (p. 6–7).** Mecanismos acionados de forma imediata, sem decisão política, para evitar o intervalo entre detectar a flutuação e agir (hiato temporal e custos de reação). Principais: <mark><mark style="background:rgba(255,0,0,0.25)">seguro-desemprego</mark></mark> (transferência que atenua a queda da renda do demitido e interrompe o ciclo recessivo; equivale a política fiscal expansionista, mas instantânea) e <mark>impostos proporcionais e progressivos</mark> (na recessão a renda e as transações caem e o imposto arrecadado cai; na expansão, mais gente cai nas alíquotas altas, e o consumo é reprimido). Os progressivos são estabilizadores mais agressivos.
 
 **Política monetária (p. 7–9).** Regulação da quantidade de moeda em circulação. No Brasil é formulada pelo <mark>Conselho Monetário Nacional (CMN)</mark> e executada pelo <mark>Banco Central</mark>, com competência exclusiva de emitir moeda; pode agir de forma direta (colocando moeda) ou indireta. Objetivos por escola: <mark>keynesiana</mark> (influencia atividade e renda no curto prazo; expansionista aumenta a demanda agregada, restritiva reduz o consumo e a pressão inflacionária) e <mark>monetarista</mark> (garantir meios de pagamento suficientes para as transações; a missão do Banco Central, "estabilidade do poder de compra da moeda", segue essa ótica). ⚠️ Sem indicação da escola, considere que a política monetária serve para estabilizar preços e regular o nível de emprego; erra a questão que atribui aos monetaristas o papel de determinar o emprego, ou limita a keynesiana ao nível de preços.
 
@@ -911,8 +958,11 @@ Crédito, quase débito, câmbio e reservas afetam o balanço do banco central (
 
 **Fiscal × monetária (p. 22–23).** Políticas fiscais restritivas podem ser contrabalançadas por monetárias expansionistas, e vice-versa (Brasil, 2017–2019: ajustes fiscais com cortes de despesas equilibrados por cortes na taxa básica de juros). A política fiscal é mais <mark>direcionada</mark> (pode redistribuir renda ao mesmo tempo que expande a demanda); a monetária tem efeitos mais rápidos, porém mais <mark>difusos</mark> (a estabilidade do poder de compra beneficia a todos e a moeda em circulação não pode ser direcionada a um grupo).
 
+**Equivalência ricardiana (cap. 16 "Inflação", p. 58–59, comentários de questões).** Se o governo corta tributos hoje e amplia o déficit, a renda disponível sobe, mas os <mark>agentes racionais</mark> sabem que o governo terá de elevar os impostos no futuro para pagar a dívida e <mark>poupam todo o aumento</mark>: consumo e nível de atividade ficam iguais (item FGV/TCE-ES, gabarito "não afeta o consumo corrente e a taxa de juros real", p. 58). A mesma lógica vale para um aumento de gastos financiado por déficit: os indivíduos poupam mais no presente, a queda do consumo privado compensa o gasto público e a <mark>demanda agregada não aumenta</mark> (item FGV/Câmara dos Deputados, gabarito c, p. 59).
+
 > [!info]- Ponte
 > [[#- Modelo IS-LM;]] — política fiscal e monetária deslocam as curvas IS e LM (e o crowding out). [[#- Sistema Monetário;]] e [[#- Inflação;]] — headings ainda vazios onde a base monetária, o multiplicador e a relação entre juros e inflação se desenvolvem.
+> [[#- Curva de Phillips.]] e [[#Efeito Crowding Out (deslocamento)]] — a equivalência ricardiana usa os agentes racionais das expectativas de Lucas e chega a outro motivo para a fiscal não mover a demanda (poupança privada, não juros).
 
 ## - IS/LM BP;
 - [ ] status [dom:: 2] [peso:: 2]
@@ -1099,7 +1149,7 @@ A desvalorização eleva a inflação por dois canais: encarece insumos e capita
 > [!warning]- Equação com choque de oferta fora do PDF
 > O PDF mostra apenas a lista de variáveis (incluindo ε, "choque de oferta (adverso)") e o efeito do sinal de ε; a equação completa com ε não aparece na página (p. 18). Não completei a fórmula.
 
-**Expectativas racionais (p. 19–20).** Versão de Robert Lucas: os agentes <mark>otimizam, usam todas as informações e não sofrem de ilusão monetária</mark>. Se acreditam que o governo está comprometido com o controle da inflação, o custo de combatê-la é muito menor, e só alterações não antecipadas alteram o produto real no curto prazo (p. 20).
+**Expectativas racionais (p. 19–20).** Versão de Robert Lucas: os agentes <mark>otimizam, <mark style="background:rgba(255,0,0,0.25)">usam todas as informações</mark> e não sofrem de ilusão monetária</mark>. Se acreditam que o governo está comprometido com o controle da inflação, o custo de combatê-la é muito menor, e <mark style="background:rgba(255,0,0,0.25)">só alterações não antecipadas alteram o produto real no curto prazo</mark> (p. 20).
 
 | | Phillips ao longo da curva | Phillips deslocada |
 | --- | --- | --- |

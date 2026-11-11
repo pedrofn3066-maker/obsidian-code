@@ -33,6 +33,146 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 11/11
+
+> [!calendar]- 📅 11/11/2026 (4 dúvidas · clique para expandir)
+> > [!question]- 11/11 08:12 · Legislação Tributária Estadual (RS) · Treino de benefícios fiscais pela /aula L1 (estilo FCC, item ilustrativo, sem lastro de prova) — ADI 6.152: redução de alíquota exige impacto, convênio e essencialidade
+> > Segundo o STF, a redução de alíquota do ICMS por um Estado exige:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">apenas lei estadual específica que a preveja.</mark>
+> > (B) convênio entre os Estados e o DF, dispensadas a estimativa de impacto e a demonstração de essencialidade.
+> > (C) resolução do Senado Federal que fixe a nova alíquota.
+> > (D) apenas a comprovação do impacto financeiro e orçamentário da medida.
+> > (E) <mark style="background:#affad1">comprovação do impacto financeiro e orçamentário, convênio entre os Estados e o DF e demonstração da essencialidade dos bens e serviços.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Para ==reduzir alíquota== de ICMS a lei estadual sozinha não basta: o STF exige ==três coisas juntas== — prova do ==impacto financeiro e orçamentário==, ==convênio== entre os Estados e o DF e demonstração da ==essencialidade== dos bens e serviços. Redução de alíquota é benefício fiscal, e benefício de ICMS passa pelo convênio.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Exigência | Por quê |
+> > > | --- | --- |
+> > > | impacto financeiro e orçamentário | é renúncia de receita |
+> > > | convênio entre Estados e DF | é benefício de ICMS (guerra fiscal) |
+> > > | essencialidade | justifica a alíquota menor |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Dar uma só das exigências (só lei, só convênio, só impacto) como suficiente.
+> >
+> > > [!tip] 💡 Macete
+> > > Redução de alíquota = I.C.E.: Impacto, Convênio, Essencialidade.
+> >
+> > > [!quote]- 📜 Texto literal — STF, ADI 6.152/MA, 30/9/2022, Info 1070 (Resumo Jurisp. Trib., p. 32, transcrito na nota)
+> > > A redução de alíquota do ICMS exige comprovação do impacto financeiro e orçamentário, convênio entre os estados e o DF e demonstração da essencialidade dos bens e serviços.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#Benefícios fiscais estaduais, LC 24/75, CONFAZ e guerra fiscal]] — **está na nota**; grifei em vermelho "impacto financeiro e orçamentário", "convênio" e "essencialidade".
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5640`.
+>
+> > [!question]- 11/11 08:23 · Legislação Tributária Estadual (RS) · Treino de alíquotas do ICMS pela /aula L2, combinado (estilo FCC, item ilustrativo, sem lastro de prova) — piso da CF (interna ≥ interestadual) × teto dos essenciais (LC 87, art. 32-A)
+> > O Estado X quer reduzir a alíquota interna do ICMS sobre a energia elétrica para atrair indústrias (exemplo ilustrativo, sem lastro). Considerando a Constituição, a LC nº 87/96 e a jurisprudência do STF, está correto:
+> >
+> > (A) Segundo o STF, basta demonstrar a essencialidade da energia elétrica para reduzir a alíquota, sem necessidade de convênio.
+> > (B) <mark style="background:#affad1">Salvo deliberação em contrário dos Estados e do DF, a alíquota interna não pode ficar abaixo da prevista para as operações interestaduais.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">Por ser bem essencial, a energia elétrica deve ter alíquota inferior à das operações em geral.</mark>
+> > (D) A lei estadual pode, sozinha, fixar a alíquota interna abaixo da interestadual, porque a matéria é de competência exclusiva do Estado.
+> > (E) A LC nº 87/96 permite fixar para a energia elétrica alíquota superior à das operações em geral, desde que a lei estadual justifique.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Três regras diferentes: (1) ==piso== da CF: a alíquota interna ==não pode ser inferior à interestadual==, salvo deliberação dos Estados e do DF (convênio); (2) ==teto== dos essenciais (LC 87, art. 32-A): energia, combustíveis, gás, comunicações e transporte coletivo ==não podem pagar mais== que as operações em geral, e ==reduzir é faculdade==, não dever; (3) ADI 6.152: reduzir exige impacto, convênio e essencialidade. Você transformou o teto ("não pode ser maior") em obrigação de ser menor.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Regra | Diz | Tipo |
+> > > | --- | --- | --- |
+> > > | CF, art. 155, § 2º, VI | interna ≥ interestadual, salvo deliberação dos Estados | piso |
+> > > | LC 87, art. 32-A, § 1º | essencial ≤ geral; reduzir é facultado | teto |
+> > > | ADI 6.152 | reduzir exige impacto + convênio + essencialidade | requisitos |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Ler "vedado fixar acima" como "obrigatório fixar abaixo".
+> >
+> > > [!tip] 💡 Macete
+> > > Essencial tem teto, não piso: não pode pagar mais; pode (se quiser) pagar menos.
+> >
+> > > [!quote]- 📜 Texto literal — CF, art. 155, § 2º, VI, e LC 87/96, art. 32-A, § 1º (transcritos na nota)
+> > > **CF, VI** - salvo deliberação em contrário dos Estados e do Distrito Federal, nos termos do disposto no inciso XII, "g", as alíquotas internas [...] não poderão ser inferiores às previstas para as operações interestaduais;
+> > > **LC 87, art. 32-A, § 1º** I - é vedada a fixação de alíquotas sobre as operações referidas no caput em patamar superior ao das operações em geral, considerada a essencialidade dos bens e serviços; II - é facultada ao ente federativo competente a aplicação de alíquotas reduzidas em relação aos bens referidos no caput.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]] e [[P2 - Legislação Tributária Estadual (RS)#Alíquotas internas por mercadoria e serviço]] — **estão na nota**; grifei em vermelho "não poderão ser inferiores às previstas para as operações interestaduais" (l.288) e "em patamar superior ao das operações em geral" (l.5499).
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:288`, `:5499` e `:5640`.
+>
+> > [!question]- 11/11 08:23 · Legislação Tributária Estadual (RS) · Treino de benefícios fiscais pela /aula L2 (estilo FCC, item ilustrativo, sem lastro de prova) — ADI 3.495: isenção de ICMS em veículo para PcD vale com convênio, mesmo posterior à lei
+> > Segundo o STF, a isenção de ICMS na aquisição de veículos por pessoas com deficiência, concedida por lei estadual:
+> >
+> > (A) é inconstitucional, por falta de previsão em lei complementar específica.
+> > (B) é constitucional independentemente de convênio, por se tratar de política de inclusão.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">só é válida se o convênio do CONFAZ for anterior à lei estadual.</mark>
+> > (D) é inconstitucional sempre que o convênio vier depois da lei, mesmo que a lei seja alterada.
+> > (E) <mark style="background:#affad1">é constitucional se houver expressa autorização em convênio do CONFAZ, ainda que posterior à lei estadual originária, devidamente alterada por nova lei.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O convênio é indispensável, mas ==não precisa vir antes==: o STF aceitou o convênio do CONFAZ ==posterior== à lei estadual originária, desde que a lei tenha sido ==alterada por nova lei== para se ajustar a ele. Você exigiu a ordem "convênio primeiro".
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Pergunta | Resposta |
+> > > | --- | --- |
+> > > | precisa de convênio? | sim, autorização expressa |
+> > > | o convênio pode vir depois da lei? | sim |
+> > > | condição | lei originária alterada por nova lei |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Exigir convênio prévio, ou dispensar o convênio por ser política social.
+> >
+> > > [!tip] 💡 Macete
+> > > Convênio pode chegar atrasado, se a lei se ajustar a ele.
+> >
+> > > [!quote]- 📜 Texto literal — STF, ADI 3.495/ES, 16/08/2024, Info 1146 (Resumo Jurisp. Trib., p. 31, transcrito na nota)
+> > > É constitucional a isenção de ICMS na aquisição de veículos por pessoas com deficiência, desde que haja expressa autorização em convênio do CONFAZ, ainda que posterior à lei estadual originária, devidamente alterada por nova lei.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#Benefícios fiscais estaduais, LC 24/75, CONFAZ e guerra fiscal]] — **está na nota**; grifei em vermelho "ainda que posterior à lei estadual originária".
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5642`.
+>
+> > [!question]- 11/11 08:34 · Legislação Tributária Estadual (RS) · Treino da Lei 13.036/08 pela /aula L4, caso (estilo FCC, item ilustrativo, sem lastro de prova) — a exclusão do diferido vale para ME e EPP; só as taxas são exclusivas da microempresa
+> > Uma empresa de pequeno porte estabelecida no RS, optante do Simples Nacional, teve receita bruta de R$ 300 mil nos 12 meses anteriores ao período de apuração; recebe mercadorias com ICMS diferido e vai registrar uma alteração contratual na Junta Comercial (exemplo ilustrativo, sem lastro). Pela Lei nº 13.036/08, está correto:
+> >
+> > (A) Ela fica isenta dos emolumentos do registro na Junta Comercial.
+> > (B) <mark style="background:#affad1">Ela pode ficar isenta do ICMS, benefício de adoção facultativa e que não pode ser cumulado com outro benefício.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">Ela responde pelo ICMS diferido nas entradas de mercadorias, por ser empresa de pequeno porte.</mark>
+> > (D) A isenção do ICMS se aplica automaticamente e pode ser cumulada com outros benefícios fiscais.
+> > (E) O limite de receita para a isenção é apurado pelo ano-calendário anterior.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Com R$ 300 mil nos 12 meses anteriores ao período de apuração, ela cabe na ==isenção do ICMS== (até R$ 360 mil), que é ==facultativa e não cumulável==. Você levou para o ==diferido== a restrição que é das ==taxas==: a exclusão da responsabilidade pelo ICMS diferido vale para ==microempresa e empresa de pequeno porte==; só a isenção de taxas e emolumentos do art. 4º é exclusiva da microempresa.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Benefício | Quem recebe |
+> > > | --- | --- |
+> > > | isenção do ICMS (art. 2º) | Simples, qualquer porte, até R$ 360 mil em 12 meses |
+> > > | exclusão do diferido (art. 3º) | **ME e EPP** (salvo primários que saem para outra UF) |
+> > > | taxas e emolumentos (art. 4º) | **só microempresa** |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar o público de cada benefício: estender a regra "só microempresa" do art. 4º ao art. 3º, ou ao contrário.
+> >
+> > > [!tip] 💡 Macete
+> > > Só a Junta é exclusiva da micro; o diferido é dos dois.
+> >
+> > > [!quote]- 📜 Texto literal — art. 3º, Lei 13.036/08 (p. 1, transcrito na nota)
+> > > **Art. 3º** - Fica excluída a responsabilidade pelo pagamento do ICMS diferido relativamente às entradas de mercadorias em estabelecimento de <mark style="background:#fff88f">microempresa e de empresa de pequeno porte</mark> enquadradas no Simples Nacional.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 13.036/08: benefícios do Simples Nacional no ICMS]] — **está na nota**; grifei em vermelho "microempresa e de empresa de pequeno porte" (resumo e texto literal).
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:4620` e `:4634`.
+
 ### 10/11
 
 > [!calendar]- 📅 10/11/2026 (4 dúvidas · clique para expandir)

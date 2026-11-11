@@ -8,6 +8,26 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 11/11
+
+> [!question]- 11/11/2026 · Contabilidade Avançada · DMPL: reserva de lucros não muda o total do PL (5ª vez)
+> **Pergunta:** erro da `/aula` de DMPL (item 1): marquei que constituir reserva estatutária aumenta o total do PL.
+>
+> **Explicação do Tutor:**
+> Reserva de lucros é ==transferência interna==: sai dos ==lucros acumulados== e entra na reserva, sem contrapartida fora do PL. O total só muda quando o evento ==entra ou sai da entidade== (lucro, capital em dinheiro, dividendos, tesouraria, ORA). Na DMPL a pergunta é sempre essa: a contrapartida está ==fora do PL==? E, na lei, a DMPL é ==facultativa== (o art. 186, § 2º permite incluir a DLPA nela); quem a torna obrigatória é a ==CVM 59/1986== e o ==CPC 26, item 10==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Operação | Total do PL |
+> > | --- | --- |
+> > | reserva de lucros (legal, estatutária, incentivos) | não muda |
+> > | capitalização de reservas ao capital | não muda |
+> > | reserva de capital por ágio ou doação | aumenta |
+> > | dividendos obrigatórios ou propostos | reduz |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Contabilidade Avançada e de Custos#O que altera o PL Total vs Mutações Permutativas]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:4945`) · grifado em vermelho
+> > **Seus erros:** [[ERRO CONTABILIDADE AVANÇADA#11/11]]
+
 ### 10/11
 
 > [!question]- 10/11/2026 · Contabilidade Avançada · Estoques: o custo se compara com o VRL, não com o preço de venda (P3 da /slot S3)

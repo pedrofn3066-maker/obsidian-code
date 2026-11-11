@@ -8,6 +8,177 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 11/11
+
+> [!question]- 11/11/2026 · Macroeconomia · Gasto público desloca a IS, não a LM (CD1 da /caderno, chute)
+> **Explicação do Tutor:**
+> Gasto do governo é ==política fiscal== e mexe na ==IS==: IS para a direita, ==renda e juros sobem==. A ==LM== só se desloca com a ==oferta de moeda==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Medida | Curva | Juros |
+> > | --- | --- | --- |
+> > | G ↑ | IS → direita | sobem |
+> > | M ↑ | LM → direita | caem |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Macro Economia#Eficácia das políticas monetária e fiscal pela inclinação das curvas]]
+
+> [!question]- 11/11/2026 · Macroeconomia · LM iguala oferta e demanda de moeda (CD1 da /caderno)
+> **Explicação do Tutor:**
+> A LM é o equilíbrio do ==mercado monetário==: ==oferta de moeda = demanda por moeda== (somados os motivos). Não opõe ==especulação== a ==transação==. Menos moeda: ==LM para a esquerda==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Curva | Equilíbrio de |
+> > | --- | --- |
+> > | IS | bens: I = S |
+> > | LM | moeda: oferta = demanda |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Macro Economia#Curva LM: demanda por moeda, inclinação e deslocamentos]]
+
+> [!question]- 11/11/2026 · Macroeconomia · Poupança externa = déficit em TC; armadilha perde o canal dos juros (CD2 da /caderno, chute)
+> **Explicação do Tutor:**
+> ==Poupança externa== = ==déficit em transações correntes== (−TC = S_ext). Na ==armadilha da liquidez== a moeda nova não derruba os ==juros==: é esse o canal perdido, não o câmbio.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Afirmação | Certo? |
+> > | --- | --- |
+> > | S_ext = −TC | certo |
+> > | armadilha perde o canal do câmbio | errado: dos juros |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Macro Economia#- Balanço de Pagamentos;]]
+
+> [!question]- 11/11/2026 · Macroeconomia · IS vertical: fiscal com eficácia máxima (CD2 da /caderno, chute)
+> **Explicação do Tutor:**
+> Investimento ==inelástico aos juros== = ==IS vertical==: sem crowding out, a fiscal (inclusive ==corte de imposto==) rende o máximo. Demanda por moeda inelástica é outra coisa: ==LM vertical==, fiscal ineficaz.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Inelástico aos juros | Curva | Fiscal |
+> > | --- | --- | --- |
+> > | investimento | IS vertical | máxima |
+> > | demanda por moeda | LM vertical | ineficaz |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Macro Economia#Os 4 casos extremos]]
+
+> [!question]- 11/11/2026 · Macroeconomia · Despesa abaixo do pleno emprego pede expansão da DA (CD3 da /caderno)
+> **Explicação do Tutor:**
+> Despesa ==abaixo do pleno emprego== = ==falta demanda==. A saída ==expande a DA==: ==estímulo ao consumo==. ==Juro maior== empurra a DA para a ==esquerda== e piora a recessão.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Hiato | Política |
+> > | --- | --- |
+> > | despesa < pleno emprego | expansionista |
+> > | despesa > pleno emprego | contracionista |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Macro Economia#- Oferta e Demanda Agregada.]]
+
+> [!question]- 11/11/2026 · Macroeconomia · Excesso de demanda pede contração; seguro-desemprego é expansionista (CD4 da /caderno, chute)
+> **Explicação do Tutor:**
+> Despesa ==acima do pleno emprego== = ==sobra demanda==: só serve medida ==contracionista==, como ==facilitar importações== (a despesa vaza para fora). ==Seguro-desemprego== maior ==injeta renda==: é fiscal ==expansionista==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Hiato | Política | Exemplo |
+> > | --- | --- | --- |
+> > | despesa < pleno emprego | expansionista | estímulo ao consumo |
+> > | despesa > pleno emprego | contracionista | facilitar importações |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Macro Economia#- Oferta e Demanda Agregada.]]
+
+> [!question]- 11/11/2026 · Macroeconomia · OA de Lucas: preço flexível, informação imperfeita (CD5 da /caderno, chute)
+> **Explicação do Tutor:**
+> Lucas: ==preços flexíveis== e ==informação imperfeita==: o produtor vê bem o ==seu== preço e mal os demais, e confunde alta geral com alta relativa. ==Rigidez== é do lado ==keynesiano==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Hipótese | Escola |
+> > | --- | --- |
+> > | preço rígido | keynesiana |
+> > | preço flexível + informação imperfeita | Lucas (novo-clássica) |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Macro Economia#- Curva de Phillips.]]
+
+> [!question]- 11/11/2026 · Macroeconomia · Salário maior desloca a OA para a esquerda (CD5 da /caderno)
+> **Explicação do Tutor:**
+> A OA é a curva do ==custo de produzir==: ==salário maior== = custo maior = ==OA à esquerda==; salário menor, OA à direita.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Salário | OA |
+> > | --- | --- |
+> > | ↑ | esquerda |
+> > | ↓ | direita |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Macro Economia#- Oferta e Demanda Agregada.]]
+
+> [!question]- 11/11/2026 · Macroeconomia · Inflação esperada: DA à direita, OA à esquerda (lote 5 da /aula, chute)
+> **Explicação do Tutor:**
+> ==Inflação esperada ↑== move as ==duas curvas== em sentidos opostos: comprador antecipa (==DA → direita==), empresa adia a venda (==OA → esquerda==).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Curva | Inflação esperada ↑ |
+> > | --- | --- |
+> > | DA | direita |
+> > | OA | esquerda |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Macro Economia#- Oferta e Demanda Agregada.]]
+
+> [!question]- 11/11/2026 · Macroeconomia · OA vertical no longo prazo (lote 5 da /aula)
+> **Explicação do Tutor:**
+> ==Longo prazo== = pleno emprego = OA ==vertical==: DA maior ==só eleva preços==. A ==horizontal== é do ==curto prazo com rigidez total== (DA maior só eleva renda).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Prazo | OA | DA ↑ |
+> > | --- | --- | --- |
+> > | longo | vertical | preço |
+> > | curto rígido | horizontal | renda |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Macro Economia#- Oferta e Demanda Agregada.]]
+
+> [!question]- 11/11/2026 · Macroeconomia · OA de Lucas: preços flexíveis, não rígidos (lote 6 da /aula, reincidente)
+> **Explicação do Tutor:**
+> Lucas = ==preços flexíveis== + ==assimetria de informação== (vê bem o próprio preço, mal os outros). Viu ==rígido== ou ==poder de mercado==, não é Lucas.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Explicação | Autor |
+> > | --- | --- |
+> > | rigidez de preços | keynesiana |
+> > | flexível + informação imperfeita | Lucas |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Macro Economia#- Oferta e Demanda Agregada.]]
+
+> [!question]- 11/11/2026 · Macroeconomia · Expectativas racionais: política antecipada não altera o produto (lote 7 da /aula, chute)
+> **Explicação do Tutor:**
+> Em Lucas, o filtro é ==antecipada × surpresa==: política ==antecipada== não mexe no ==produto real==, nem no curto prazo; só a ==não antecipada== mexe.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Política | Produto real (Lucas) |
+> > | --- | --- |
+> > | antecipada | não muda |
+> > | surpresa | muda no curto prazo |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Macro Economia#- Curva de Phillips.]]
+
+> [!question]- 11/11/2026 · Macroeconomia · Expectativas racionais × OA de Lucas: quem usa toda a informação (lote 8 da /aula, reincidente)
+> **Explicação do Tutor:**
+> Expectativas racionais: agentes ==usam toda a informação== e ==não têm ilusão monetária==; só o ==não antecipado== move o produto. A ==informação imperfeita== é da ==OA de Lucas== (sobre os outros preços), não das expectativas.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ideia | Informação |
+> > | --- | --- |
+> > | expectativas racionais | usam toda a disponível |
+> > | OA de Lucas | imperfeita sobre os outros preços |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Macro Economia#- Curva de Phillips.]]
+
 ### 08/11
 
 > [!question]- 08/11/2026 · Macroeconomia · NFSP abaixo da linha: dívida que sobe é déficit (P8 da /slot, reincidente)

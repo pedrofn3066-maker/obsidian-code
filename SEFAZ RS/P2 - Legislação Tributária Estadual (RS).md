@@ -285,7 +285,7 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 >
 > b) fixar alíquotas máximas nas mesmas operações para resolver conflito específico que envolva interesse de Estados, mediante resolução de iniciativa da maioria absoluta e aprovada por dois terços de seus membros;
 >
-> VI - salvo deliberação em contrário dos Estados e do Distrito Federal, nos termos do disposto no inciso XII, "g", as alíquotas internas, nas operações relativas à circulação de mercadorias e nas prestações de serviços, não poderão ser inferiores às previstas para as operações interestaduais;
+> VI - salvo deliberação em contrário dos Estados e do Distrito Federal, nos termos do disposto no inciso XII, "g", as alíquotas internas, nas operações relativas à circulação de mercadorias e nas prestações de serviços, <mark style="background:rgba(255,0,0,0.25)">não poderão ser inferiores às previstas para as operações interestaduais</mark>;
 >
 > VII - nas operações e prestações que destinem bens e serviços a consumidor final, contribuinte ou não do imposto, localizado em outro Estado, adotar-se-á a alíquota interestadual e caberá ao Estado de localização do destinatário o imposto correspondente à diferença entre a alíquota interna do Estado destinatário e a alíquota interestadual; (Redação dada pela Emenda Constitucional nº 87, de 2015) (Produção de efeito)
 >
@@ -4608,6 +4608,9 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 ## - Lei 13.036/08: benefícios do Simples Nacional no ICMS
 - [ ] status [dom:: 0] [peso:: 3]
 
+> [!example]- 🗺️ Mapa mental: Lei 13.036/08: quem recebe cada benefício
+> ![[Mapa - Lei 13.036-08, Simples no ICMS (11-11).excalidraw]]
+
 > [!info] Fonte e data do texto
 > **Lei 13.036, de 19/9/2008**, texto consolidado "atualizado até a Lei 15.576, de 29/12/2020" (PDF gerado em 04/01/2021, `inbox/RS Lei 13.036-2008 Simples Nacional (consolidada jan-2021).pdf`; as páginas citadas como "p. N" são as desse PDF). O art. 2º tem a redação do art. 37 da Lei 15.576/20 (efeitos desde 1º/1/2021), que suprimiu os incisos I e II. Nos textos literais, as anotações de alteração do PDF aparecem abreviadas (por exemplo, "Redação Lei 15.576/20"), como no resto da nota. Os arts. 7º e 8º (vigência e revogação) ficaram de fora.
 
@@ -4617,7 +4620,7 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 - <mark>Regime</mark> (art. 1º, p. 1): o tratamento diferenciado a microempresas e empresas de pequeno porte, para apurar e recolher o ICMS por regime único de arrecadação, segue esta Lei e a Lei Complementar Federal 123/2006.
 - <mark>Isenção do ICMS</mark> (art. 2º, p. 1): ficam isentas as empresas estabelecidas no RS e enquadradas no Simples Nacional cuja <mark>receita bruta acumulada nos 12 meses anteriores ao do período de apuração</mark> seja igual ou inferior a <mark>R$ 360.000,00</mark>.
 - ⚠️ <mark>Benefícios do art. 2º</mark> (parágrafo único): **não** se aplicam às hipóteses do art. 13, § 1º, XIII, da LC 123/2006, salvo disposição expressa em regulamento, e são de **adoção facultativa**, **sem cumulação** com qualquer outro benefício.
-- <mark>Diferido</mark> (art. 3º): fica excluída a responsabilidade pelo pagamento do ICMS diferido nas **entradas de mercadorias** em estabelecimento de microempresa e de empresa de pequeno porte do Simples. A exclusão **não vale** para as entradas de **produtos primários** que venham a sair para outra unidade da Federação.
+- <mark>Diferido</mark> (art. 3º): fica excluída a responsabilidade pelo pagamento do ICMS diferido nas **entradas de mercadorias** em estabelecimento de <mark style="background:rgba(255,0,0,0.25)">microempresa e de empresa de pequeno porte</mark> do Simples. A exclusão **não vale** para as entradas de **produtos primários** que venham a sair para outra unidade da Federação.
 - ⚠️ <mark>Taxas e emolumentos</mark> (art. 4º): só as **microempresas** (art. 3º, I, da LC 123/2006) ficam isentas da Taxa de Serviços Diversos, da Taxa de Cooperação sobre Bovinos e Ovinos, da Taxa de Cooperação e Defesa da Orizicultura (CDO) e dos emolumentos do registro na Junta Comercial. Os emolumentos dos atos **posteriores** ao registro não ficam isentos e não podem passar de <mark>2 UPF-RS</mark>.
 - <mark>Apoio e microprodutores</mark> (arts. 5º e 6º): o Poder Público promove apoio técnico (gerencial, tecnológico, mercadológico e financeiro), fomento à inovação e cooperação; fica mantido o tratamento dos **microprodutores rurais** da Lei 10.045/93.
 > [!quote]- Texto literal: Arts. 1º a 6º (Lei 13.036/08, p. 1)
@@ -4631,7 +4634,7 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 >
 > II - são de adoção facultativa pelo contribuinte, não podendo ser cumulados, na hipótese de sua adoção, com qualquer outro beneficio.
 >
-> Art. 3º - Fica excluída a responsabilidade pelo pagamento do ICMS diferido relativamente às entradas de mercadorias em estabelecimento de microempresa e de empresa de pequeno porte enquadradas no Simples Nacional.
+> Art. 3º - Fica excluída a responsabilidade pelo pagamento do ICMS diferido relativamente às entradas de mercadorias em estabelecimento de <mark style="background:rgba(255,0,0,0.25)">microempresa e de empresa de pequeno porte</mark> enquadradas no Simples Nacional.
 >
 > Parágrafo único - A exclusão de responsabilidade prevista neste artigo não se aplica em relação às entradas de produtos primários que venham a sair para outra unidade da Federação.
 >
@@ -5496,7 +5499,7 @@ A regra geral do art. 12 I é a **saída** da mercadoria; para a ST (p/ frente o
 **Art. 32-A — bens e serviços essenciais**
 
 > Art. 32-A. As operações relativas aos combustíveis, ao gás natural, à energia elétrica, às comunicações e ao transporte coletivo, para fins de incidência do imposto de que trata esta Lei Complementar, são consideradas operações de bens e serviços essenciais e indispensáveis, que não podem ser tratados como supérfluos.
-> § 1º [...] I - é vedada a fixação de alíquotas sobre as operações referidas no caput em patamar superior ao das operações em geral, considerada a essencialidade dos bens e serviços; II - é facultada ao ente federativo competente a aplicação de alíquotas reduzidas em relação aos bens referidos no caput, como forma de beneficiar os consumidores em geral.
+> § 1º [...] I - é vedada a fixação de alíquotas sobre as operações referidas no caput <mark style="background:rgba(255,0,0,0.25)">em patamar superior ao das operações em geral</mark>, considerada a essencialidade dos bens e serviços; II - é facultada ao ente federativo competente a aplicação de alíquotas reduzidas em relação aos bens referidos no caput, como forma de beneficiar os consumidores em geral.
 (LC 87/96, art. 32-A, p. 18-19)
 
 5 itens considerados essenciais: **combustíveis, gás natural, energia elétrica, comunicações e transporte coletivo** (no ICMS, o interestadual/intermunicipal). (p. 19)
@@ -5637,9 +5640,9 @@ A regra geral do art. 12 I é a **saída** da mercadoria; para a ST (p/ frente o
 
 **Jurisprudência (Resumo VINTEUM D. Tributário)**
 - É inconstitucional norma estadual que concede benefício de ICMS em operações com **produtos originados do próprio território**, por violar o art. 152 da CF (proíbe discriminação por procedência ou destino) (STF, Plenário, ADI 5.363/MG, 12/9/2023, Info 1107). — *Resumo Jurisp. Trib., p. 32*
-- A **redução de alíquota** do ICMS exige comprovação do impacto financeiro e orçamentário, <mark>convênio</mark> entre os estados e o DF e demonstração da essencialidade dos bens e serviços (STF, Plenário, ADI 6.152/MA, 30/9/2022, Info 1070). — *Resumo Jurisp. Trib., p. 32*
+- A **redução de alíquota** do ICMS exige comprovação do <mark style="background:rgba(255,0,0,0.25)">impacto financeiro e orçamentário</mark>, <mark style="background:rgba(255,0,0,0.25)"><mark>convênio</mark></mark> entre os estados e o DF e demonstração da <mark style="background:rgba(255,0,0,0.25)">essencialidade</mark> dos bens e serviços (STF, Plenário, ADI 6.152/MA, 30/9/2022, Info 1070). — *Resumo Jurisp. Trib., p. 32*
 - É constitucional lei estadual ou distrital que, com amparo em **convênio do CONFAZ**, conceda **remissão** de créditos de ICMS oriundos de benefícios fiscais anteriormente julgados inconstitucionais (STF, Plenário, RE 851.421/DF, 17/12/2021, Info 1042). — *Resumo Jurisp. Trib., p. 32*
-- É constitucional a **isenção de ICMS na aquisição de veículos por pessoas com deficiência**, desde que haja expressa autorização em convênio do CONFAZ, ainda que posterior à lei estadual originária, devidamente alterada por nova lei (STF, Plenário, ADI 3.495/ES, 16/08/2024, Info 1146). — *Resumo Jurisp. Trib., p. 31*
+- É constitucional a **isenção de ICMS na aquisição de veículos por pessoas com deficiência**, desde que haja expressa autorização em convênio do CONFAZ, <mark style="background:rgba(255,0,0,0.25)">ainda que posterior à lei estadual originária</mark>, devidamente alterada por nova lei (STF, Plenário, ADI 3.495/ES, 16/08/2024, Info 1146). — *Resumo Jurisp. Trib., p. 31*
 
 **Art. 31-A — redução gradual de alíquotas rumo ao IBS/CBS**
 

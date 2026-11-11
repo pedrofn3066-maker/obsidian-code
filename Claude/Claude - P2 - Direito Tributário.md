@@ -8,6 +8,23 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 11/11
+
+> [!question]- 11/11/2026 · Direito Tributário · Sublimites do Simples: R$ 1,8 mi é opção do Estado pequeno (aula L1, reincidente)
+> **Pergunta:** qual sublimite vale para Estado com PIB acima de 1%?
+>
+> **Explicação do Tutor:**
+> O de ==R$ 3,6 mi==. O de ==R$ 1,8 mi== é <span class="g-cond">opção</span> só de Estado com PIB <span class="g-num">até 1%</span>; quem tem mais de 1% ou não adotou sublimite fica no R$ 3,6 mi (Res. CGSN 140/2018, art. 9º).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | PIB | Sublimite | Natureza |
+> > | --- | --- | --- |
+> > | até 1% | R$ 1,8 mi | opcional |
+> > | acima de 1% | R$ 3,6 mi | regra |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]] · [[ERRO DIREITO TRIBUTÁRIO#11/11]]
+
 ### 10/11
 
 > [!question]- 10/11/2026 · Direito Tributário · Sublimites do Simples: R$ 1,8 mi é opção de UF com PIB até 1% (P1 da /slot S2, chute)

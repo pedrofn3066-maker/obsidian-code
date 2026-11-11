@@ -8,6 +8,71 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 11/11
+
+> [!question]- 11/11/2026 · LTE · ADI 6.152: redução de alíquota do ICMS exige impacto, convênio e essencialidade (aula L1)
+> **Pergunta:** lei estadual basta para reduzir alíquota de ICMS?
+>
+> **Explicação do Tutor:**
+> Não. O STF exige ==três coisas juntas==: prova do <span class="g-cond">impacto financeiro e orçamentário</span>, <span class="g-comp">convênio</span> entre os Estados e o DF e demonstração da ==essencialidade== (ADI 6.152). Macete: I.C.E.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Exigência | Por quê |
+> > | --- | --- |
+> > | impacto | renúncia de receita |
+> > | convênio | benefício de ICMS |
+> > | essencialidade | justifica a alíquota menor |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#Benefícios fiscais estaduais, LC 24/75, CONFAZ e guerra fiscal]] · [[ERRO P2 - Legislação Tributária Estadual (RS)#11/11]]
+
+> [!question]- 11/11/2026 · LTE · Alíquotas do ICMS: piso da CF × teto dos essenciais × ADI 6.152 (aula L2, combinado)
+> **Pergunta:** energia elétrica, por ser essencial, tem de ter alíquota menor?
+>
+> **Explicação do Tutor:**
+> Não. Essencial tem ==teto==, não piso: não pode pagar <span class="g-cond">mais</span> que as operações em geral, e reduzir é <span class="g-comp">faculdade</span> (LC 87, art. 32-A, § 1º). O ==piso== é outro: a alíquota interna não pode ficar <span class="g-cond">abaixo da interestadual</span>, salvo deliberação dos Estados (CF, art. 155, § 2º, VI). E reduzir exige impacto, convênio e essencialidade (ADI 6.152).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Regra | Diz | Tipo |
+> > | --- | --- | --- |
+> > | CF, VI | interna ≥ interestadual, salvo deliberação | piso |
+> > | LC 87, 32-A | essencial ≤ geral; reduzir é facultado | teto |
+> > | ADI 6.152 | impacto + convênio + essencialidade | requisitos |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]] · [[P2 - Legislação Tributária Estadual (RS)#Alíquotas internas por mercadoria e serviço]] · [[ERRO P2 - Legislação Tributária Estadual (RS)#11/11]]
+
+> [!question]- 11/11/2026 · LTE · ADI 3.495: convênio do CONFAZ pode vir depois da lei (aula L2)
+> **Pergunta:** a isenção de ICMS em veículo para PcD exige convênio anterior à lei estadual?
+>
+> **Explicação do Tutor:**
+> Exige ==convênio==, mas ele pode ser <span class="g-cond">posterior à lei originária</span>, desde que a lei seja ==alterada por nova lei== (ADI 3.495).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Pergunta | Resposta |
+> > | --- | --- |
+> > | precisa de convênio? | sim |
+> > | pode vir depois? | sim, com a lei ajustada |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#Benefícios fiscais estaduais, LC 24/75, CONFAZ e guerra fiscal]] · [[ERRO P2 - Legislação Tributária Estadual (RS)#11/11]]
+
+> [!question]- 11/11/2026 · LTE · Lei 13.036: quem recebe cada benefício (aula L4)
+> **Pergunta:** a empresa de pequeno porte do Simples responde pelo ICMS diferido nas entradas?
+>
+> **Explicação do Tutor:**
+> Não. A exclusão do diferido (art. 3º) vale para ==microempresa e empresa de pequeno porte==; o que é <span class="g-comp">só da microempresa</span> é a isenção de taxas e emolumentos da Junta (art. 4º). A isenção do ICMS (art. 2º) é de qualquer porte, até <span class="g-num">R$ 360 mil</span> nos 12 meses anteriores ao período de apuração, <span class="g-cond">facultativa e não cumulável</span>.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Benefício | Quem recebe |
+> > | --- | --- |
+> > | isenção do ICMS | Simples, qualquer porte |
+> > | exclusão do diferido | ME e EPP |
+> > | taxas e Junta | só microempresa |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 13.036/08: benefícios do Simples Nacional no ICMS]] · [[ERRO P2 - Legislação Tributária Estadual (RS)#11/11]]
+
 ### 10/11
 
 > [!question]- 10/11/2026 · LTE-RS · LC 192: gasolina e diesel vão ao Estado do consumo; "não contribuinte → origem" só para não derivados (CD4 da /caderno)

@@ -20,6 +20,42 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 11/11
+
+> [!calendar]- 📅 11/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 11/11 12:23 · Contabilidade Avançada · Treino de DMPL pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — constituir reserva de lucros não altera o total do PL
+> > Sobre o efeito da destinação do lucro do exercício para reservas de lucros, é correto afirmar que a constituição de reserva legal e de reserva estatutária
+> >
+> > (A) <mark style="background:#affad1">não altera o total do patrimônio líquido, porque o valor apenas muda de conta dentro do próprio PL.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">aumenta o total do patrimônio líquido, porque a conta de reserva passa a compor o PL em acréscimo aos lucros acumulados.</mark>
+> > (C) reduz o total do patrimônio líquido, porque os valores saem da conta de lucros ou prejuízos acumulados.
+> > (D) não altera o total apenas no caso da reserva legal; nas demais reservas de lucros, aumenta.
+> > (E) altera o total apenas no exercício da constituição, retornando ao valor original no exercício seguinte.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Constituir reserva de lucros é ==trocar valor de gaveta== dentro do PL: sai da conta de ==lucros ou prejuízos acumulados== e entra na reserva. O total do PL ==não muda==. Quem mexe no total é o que vem de ==fora== do PL: o ==lucro== (da DRE), o ==capital integralizado== em dinheiro ou bens, os ==dividendos== (viram dívida no passivo), a ==tesouraria== e os ==ORA==.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Evento | Total do PL |
+> > > | --- | --- |
+> > > | lucro líquido do exercício | aumenta |
+> > > | reserva legal, estatutária, de incentivos fiscais | não muda (permutativa) |
+> > > | capitalização de reservas ao capital | não muda (permutativa) |
+> > > | reserva de capital por ágio ou doação (entra caixa) | aumenta |
+> > > | dividendos obrigatórios ou propostos | reduz |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Conta nova no PL" não é sinônimo de "PL maior": a reserva de lucros nasce de dentro, sem contrapartida fora do PL. A FCC embaralha "reserva de lucros" com "reserva de capital" na mesma lista de operações — só a de capital, formada por ágio ou doação, traz valor de fora.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > CPC 26 (R1), item 106(d): a DMPL concilia "o saldo no início e no final do período, demonstrando-se separadamente (no mínimo) as mutações decorrentes: (i) do resultado líquido; (ii) de cada item dos outros resultados abrangentes; e (iii) de transações com os proprietários realizadas na condição de proprietário". Item 109: a variação do PL, "com exceção das alterações resultantes de transações com os proprietários na qualidade de proprietários... representa o montante total de receitas e despesas".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#O que altera o PL Total vs Mutações Permutativas]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:4945`) · grifei em vermelho "NÃO" (4804)
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:4945` e `:4919-5005` (CPC 26 (R1), itens 106 e 109 — PDF, p. 71–72)
+
 ### 10/11
 
 > [!calendar]- 📅 10/11/2026 (1 dúvida · clique para expandir)
