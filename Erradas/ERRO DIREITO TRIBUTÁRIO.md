@@ -59,6 +59,7 @@ tags:
 - **Termo inicial da decadência sem pagamento antecipado (01/11, `/revisao`, chute):** marquei a contagem do fato gerador (regra do art. 150, § 4º, que só vale com pagamento antecipado sem dolo, fraude ou simulação) onde a conta é do 1º dia do exercício seguinte (art. 173, I). Terceira vez neste conceito (14/10, 26/10 e hoje). Antes de contar, pergunte: houve pagamento antecipado? Não houve: 1º dia do exercício seguinte. **Quarta vez ainda em 01/11 (`/revisao`, R4, certeza):** acertei a regra (1º dia do exercício seguinte) e errei a conta: marquei 31/12/2025 para fato gerador de 2019. A data final é 31/12 do ano do fato gerador + 5 (2019: 31/12/2024). Escreva as duas datas antes de comparar com o lançamento.
 - **Notificação de medida preparatória × interrupção (01/11, `/revisao`, R5):** marquei como falso que a notificação de medida preparatória antecipa a contagem da decadência (é verdadeiro) e deixei passar que o despacho que ordena a citação interrompe a decadência (falso, só a prescrição se interrompe). Mesma troca de 26/10. A notificação antecipa o termo inicial; não interrompe nada.
 
+- **Responsabilidade de terceiros (art. 134) — /caderno C09 DTRIB, 11/11/2026:** 2 erros no mesmo dia e no mesmo ponto, sempre descartando o **caput** ("impossibilidade de exigência do cumprimento da obrigação principal pelo contribuinte") como se fosse introdução — primeiro troquei a condição por "sentença de insolvência" (17:32), depois rejeitei a afirmação que copiava o caput e aceitei só os incisos (19:07). No 3º contato (fundação solvente, caso sem rol) acertei com certeza. Regra: no art. 134 o caput é requisito — se o Fisco ainda pode cobrar o contribuinte, o terceiro não entra.
 ---
 
 ## 💭 Dúvidas respondidas
@@ -67,7 +68,41 @@ tags:
 
 ### 11/11
 
-> [!calendar]- 📅 11/11/2026 (1 dúvida · clique para expandir)
+> [!calendar]- 📅 11/11/2026 (5 dúvidas · clique para expandir)
+> > [!question]- 11/11 19:36 · Direito Tributário · Treino de decadência pela /aula A2 (estilo FCC, item ilustrativo, sem lastro de prova) — anulação por vício formal: o novo prazo conta da decisão definitiva, não do exercício seguinte
+> > Empresa deixou de recolher o ICMS de operação realizada em 14/08/2012. O Fisco lançou o tributo de ofício em 20/03/2017. Em recurso administrativo, o lançamento foi anulado por vício formal, em decisão definitiva de 10/09/2019. Nos termos do Código Tributário Nacional, o Fisco
+> >
+> > (A) não pode lançar o tributo novamente, pois o prazo decadencial se encerrou em 31/12/2017.
+> > (B) <mark style="background:#affad1">pode lançar o tributo novamente, contando novo prazo de cinco anos a partir de 10/09/2019.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">pode lançar o tributo novamente, mas contando o novo prazo do primeiro dia do exercício seguinte à anulação, 01/01/2020.</mark>
+> > (D) não pode lançar o tributo novamente, porque a decisão administrativa definitiva que anulou o lançamento faz coisa julgada e impede nova revisão.
+> > (E) só poderia lançar o tributo novamente se a anulação tivesse sido por vício material, hipótese em que o prazo de cinco anos se reabriria.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Anulado o lançamento por ==vício formal==, o prazo não recomeça no primeiro dia do exercício seguinte: recomeça ==na data em que a decisão que anulou se torna definitiva==, e são cinco anos a partir dela. Você acertou a conclusão (pode lançar de novo) e trocou o marco, aplicando o termo do inciso I onde a lei manda usar o do inciso II — e marcou com certeza.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Termo inicial | Quando se aplica | Onde |
+> > > | --- | --- | --- |
+> > > | 1º dia do exercício seguinte | lançamento ainda não efetuado | art. 173, I |
+> > > | data da decisão definitiva que anulou | anulação por **vício formal** | art. 173, II |
+> > > | notificação de medida preparatória | constituição já iniciada | art. 173, parágrafo único |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar os dois termos iniciais do art. 173 — pôr o "primeiro dia do exercício seguinte" no lugar da data da decisão anulatória — ou estender a reabertura ao vício material.
+> >
+> > > [!tip] 💡 Macete
+> > > Vício formal: a conta nasce no dia em que a decisão que anulou se tornou definitiva, não no ano novo seguinte.
+> >
+> > > [!quote]- 📜 Texto literal — CTN, art. 173, II (como transcrito na nota)
+> > > II - da data em que se tornar definitiva a decisão que houver anulado, por vício formal, o lançamento anteriormente efetuado.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]] — **está na nota** (tabela e texto literal do art. 173); grifei em vermelho "data em que se tornar definitiva a decisão".
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:1985` e `2015` · PDF (CTN, p. 73), art. 173, II.
+>
 > > [!question]- 11/11 08:12 · Direito Tributário · Treino de sublimites do Simples pela /aula L1 (estilo FCC, item ilustrativo, sem lastro de prova) — PIB acima de 1%: sublimite de R$ 3,6 mi (reincidente de 10/11)
 > > O Estado X tem participação de 0,8% no PIB e optou pelo sublimite; o Estado Y tem participação de 3% (exemplo ilustrativo, sem lastro). Pela Resolução CGSN nº 140/2018, os sublimites de receita bruta no mercado interno, para o recolhimento do ICMS e do ISS pelo Simples Nacional, são:
 > >
@@ -100,6 +135,113 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]] — **está na nota** (tabela da Res. CGSN 140/2018); grifei em vermelho "superior a 1%".
 > > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:3582-3583` (Res. CGSN 140/2018, arts. 9º a 12, p. 13–16, conforme a nota).
+>
+> > [!question]- 11/11 17:32 · Direito Tributário · Treino de responsabilidade de terceiros pela /caderno CD7 (estilo FCC, item ilustrativo, sem lastro de prova) — art. 134: a lei diz solidária, a doutrina lê subsidiária
+> > Uma fundação deixou de recolher o IPTU de três imóveis que administra. A cobrança contra a fundação frustrou-se. O Fisco volta-se agora contra Mário, que administrava esses imóveis e interveio nos atos que geraram a omissão. Mário alega que sua obrigação é pessoal e que só responde se a fundação for declarada insolvente.
+> >
+> > (A) Mário responde pessoalmente, como sucessor da fundação, até o limite do quinhão que recebeu.
+> > (B) <mark style="background:#affad1">Mário responde solidariamente, nos atos em que interveio ou pelas omissões de que foi responsável, por ser impossível exigir o cumprimento da obrigação principal da fundação.</mark>
+> > (C) Mário responde solidariamente mesmo que a fundação possa pagar, pois a solidariedade não comporta benefício de ordem.
+> > (D) Mário não responde, porque a responsabilidade por dívida de terceiro depende de convenção entre as partes.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">Mário responde subsidiariamente, mas apenas após sentença que declare a insolvência da fundação.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O art. 134 chama o terceiro para responder **junto** com o contribuinte quando ==não se consegue exigir dele== a obrigação principal, e o administrador de bens de terceiros está no rol (inciso III). A lei escreve ==solidariamente==; a doutrina lê como ==subsidiária== porque ele só entra na falta do contribuinte — mas não existe exigência de ==sentença de insolvência==, e a responsabilidade não é pessoal (pessoal é o art. 131, que trata do sucessor, do meeiro e do espólio).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Artigo | Responsabilidade | Exemplo |
+> > > | --- | --- | --- |
+> > > | art. 131 | **pessoal** | sucessor a qualquer título e cônjuge meeiro, espólio, adquirente |
+> > > | art. 134 | **solidária** (na prática subsidiária) | pais, tutores, administradores de bens de terceiros, inventariante, síndico |
+> > > | art. 135 | **pessoal do agente** | atos com excesso de poderes ou infração de lei, contrato ou estatuto |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar "solidariamente" por "subsidiariamente" na literalidade, ou acrescentar ao art. 134 uma exigência que ele não traz ("após sentença de insolvência", "desde que seja herdeiro").
+> >
+> > > [!tip] 💡 Macete
+> > > Art. 134 = "não deu para cobrar do contribuinte, chama o terceiro". O nome da lei é solidária, a doutrina chama subsidiária, e ninguém espera sentença.
+> >
+> > > [!quote]- 📜 Texto literal — CTN, art. 134, caput e III (como transcrito na nota)
+> > > Art. 134. Nos casos de impossibilidade de exigência do cumprimento da obrigação principal pelo contribuinte, respondem solidariamente com este nos atos em que intervierem ou pelas omissões de que forem responsáveis: (...) III - os administradores de bens de terceiros, pelos tributos devidos por estes.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Responsabilidade Tributária]] — **está na nota** (art. 134 e o aviso de que não alcança multa punitiva); grifei em vermelho "impossibilidade de exigência do cumprimento da obrigação principal".
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:1360-1368` (art. 134), 1409 (aviso sobre multa punitiva).
+>
+> > [!question]- 11/11 17:33 · Direito Tributário · Treino de sujeito passivo e convenção particular pela /caderno CD7 (estilo FCC, item ilustrativo, sem lastro de prova) — locatário não é contribuinte; contrato não muda o sujeito passivo
+> > Um contrato de locação atribui ao locatário a obrigação de pagar o IPTU do imóvel. O Fisco cobra o imposto do proprietário, que invoca a cláusula; o locatário afirma ser o verdadeiro responsável, por manter contato direto com o imóvel.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">O locatário é contribuinte, pois mantém relação pessoal e direta com a situação que constitui o fato gerador.</mark>
+> > (B) A cláusula é oponível ao Fisco, que deve cobrar o imposto do locatário.
+> > (C) <mark style="background:#affad1">O proprietário é contribuinte, e a convenção particular não pode ser oposta à Fazenda Pública para modificar a definição legal do sujeito passivo.</mark>
+> > (D) O responsável é quem tem relação pessoal e direta com o fato gerador, desde que a lei assim disponha.
+> > (E) O proprietário responde apenas se lei ordinária expressamente o designar responsável.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Contribuinte do IPTU é o ==proprietário== (art. 34 do CTN), e o locatário não tem relação pessoal e direta com o fato gerador da propriedade. Cláusula de locação que passa o IPTU ao locatário ==não é oponível ao Fisco== (art. 123): vale entre as partes, mas o Fisco cobra de quem a lei designa. ==Responsável== é quem a lei põe no lugar do contribuinte, sem revestir essa condição (art. 121, II).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Figura | Definição | No caso do IPTU |
+> > > | --- | --- | --- |
+> > > | contribuinte | relação pessoal e direta com o fato gerador (art. 121, I) | proprietário, titular do domínio útil ou possuidor (art. 34) |
+> > > | responsável | sem ser contribuinte, por disposição expressa de lei (art. 121, II) | não é o locatário por contrato |
+> > > | convenção particular | não oponível à Fazenda (art. 123) | cláusula vale só entre locador e locatário |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Chamar de contribuinte quem "tem contato" com o bem ou quem paga de fato, e dar efeito ao contrato contra o Fisco.
+> >
+> > > [!tip] 💡 Macete
+> > > Pergunte: **quem a lei designa?** O contrato reparte a conta entre as partes, não muda o sujeito passivo.
+> >
+> > > [!quote]- 📜 Texto literal — CTN, arts. 121 e 123 (como transcrito na nota)
+> > > Art. 121, parágrafo único, II — responsável, quando, sem revestir a condição de contribuinte, sua obrigação decorra de disposição expressa de lei.
+> > > Art. 123 — Salvo disposições de lei em contrário, as convenções particulares, relativas à responsabilidade pelo pagamento de tributos, não podem ser opostas à Fazenda Pública, para modificar a definição legal do sujeito passivo das obrigações tributárias correspondentes.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Sujeito Passivo]] — **está na nota** (convenções particulares e art. 121); grifei em vermelho "o contribuinte continua sendo o proprietário (locador)".
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:1256-1258` (art. 123 e art. 34), 1272-1277 (art. 121).
+>
+> > [!question]- 11/11 19:07 · Direito Tributário · Treino de responsabilidade de terceiros, 2º ângulo, pela /caderno CD8 (estilo FCC, item ilustrativo, sem lastro de prova) — reincidente: a condição do art. 134 é a impossibilidade de exigir, não a insolvência
+> > Sobre a responsabilidade dos terceiros do art. 134 do CTN, julgue as afirmações:
+> >
+> > **I.** A responsabilidade só surge quando não for possível exigir o cumprimento da obrigação principal do contribuinte.
+> > **II.** O administrador de bens de terceiros responde, mas apenas se houver decisão judicial que declare a insolvência do contribuinte.
+> > **III.** O síndico e o comissário respondem pelos tributos da massa falida, e o inventariante pelos tributos do espólio.
+> >
+> > (A) I e II.
+> > (B) II e III.
+> > (C) <mark style="background:#affad1">I e III.</mark>
+> > (D) I, II e III.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">III, apenas.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > **Reincidência de 17:32.** Você rejeitou de novo a ==condição do caput==: o art. 134 não exige ==insolvência== nem ==sentença==, só que não se consiga exigir a obrigação principal do contribuinte (I certa). A II é a mesma invenção de antes. A III é literal (incisos IV e V), e é justamente a única que você aceitou — sinal de que trata o caput como introdução e não como requisito.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Afirmação | Certa? | Por quê |
+> > > | --- | --- | --- |
+> > > | I — só surge se impossível exigir do contribuinte | **certa** | é o caput, palavra por palavra |
+> > > | II — exige decisão judicial de insolvência | errada | o CTN não pede sentença nem declaração de insolvência |
+> > > | III — síndico/comissário e inventariante respondem | **certa** | incisos IV e V do art. 134 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Tratar o caput do art. 134 como enfeite: a condição ("impossibilidade de exigência… pelo contribuinte") é parte da regra, e a banca a transforma em alternativa certa ou acrescenta a ela um requisito inventado (sentença, insolvência, herança).
+> >
+> > > [!tip] 💡 Macete
+> > > O art. 134 tem duas travas: (1) ==não dá para cobrar o contribuinte==; (2) o terceiro ==interveio ou foi omisso==. Se o Fisco ainda pode cobrar o contribuinte, o terceiro não entra.
+> >
+> > > [!quote]- 📜 Texto literal — CTN, art. 134, caput, IV e V (como transcrito na nota)
+> > > Art. 134. Nos casos de impossibilidade de exigência do cumprimento da obrigação principal pelo contribuinte, respondem solidariamente com este nos atos em que intervierem ou pelas omissões de que forem responsáveis: (...) IV - o inventariante, pelos tributos devidos pelo espólio; V - o síndico e o comissário, pelos tributos devidos pela massa falida ou pelo concordatário.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Responsabilidade Tributária]] — **está na nota**; o trecho da condição já está grifado em vermelho desde a entrada de 17:32 (nota:1360), não dupliquei.
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:1360-1368` (art. 134, caput e incisos).
 
 ### 10/11
 

@@ -25,6 +25,14 @@ tags:
 > * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
 >   * **Assunto:** Sublimites do Simples: R$ 1,8 mi é opção de Estado com PIB até 1%; acima, R$ 3,6 mi (aula L1, reincidente de 10/11).
 >   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+>   * **Assunto:** Responsabilidade de terceiros (art. 134): solidária na lei, subsidiária na doutrina, sem exigir sentença de insolvência (lote CD7 da /caderno).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+>   * **Assunto:** Cláusula de locação não muda o sujeito passivo do IPTU; responsável é quem a lei designa (lote CD7 da /caderno).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+>   * **Assunto:** Art. 134, reincidente: o caput (impossibilidade de exigir do contribuinte) é requisito, não introdução (lote CD8 da /caderno).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+>   * **Assunto:** Decadência: anulado o lançamento por vício formal, o novo prazo conta da decisão definitiva, não do 1º dia do exercício seguinte (lote A2 da /aula, certeza e errou).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
 >   * **Assunto:** ADI 6.152: redução de alíquota do ICMS exige impacto orçamentário, convênio e essencialidade (aula L1).
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).

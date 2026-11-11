@@ -1253,8 +1253,8 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/593)
 ## Sujeito Passivo 
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 3]
 
-**Convenções particulares não vinculam a Fazenda Pública** — contrato de locação que atribui ao locatário a responsabilidade pelo IPTU não produz efeito perante o Fisco; o contribuinte continua sendo o proprietário (locador).
-> Art. 123, CTN. Salvo disposições de lei em contrário, as convenções particulares, relativas à responsabilidade pelo pagamento de tributos, não podem ser opostas à Fazenda Pública, para modificar a definição legal do sujeito passivo das obrigações tributárias correspondentes.
+**Convenções particulares não vinculam a Fazenda Pública** — contrato de locação que atribui ao locatário a responsabilidade pelo IPTU não produz efeito perante o Fisco; <mark style="background:rgba(255,0,0,0.25)">o contribuinte continua sendo o proprietário (locador)</mark>.
+> Art. 123, CTN. Salvo disposições de lei em contrário, as convenções particulares, relativas à responsabilidade pelo pagamento de tributos, <mark style="background:rgba(255,0,0,0.25)">não podem ser opostas à Fazenda Pública</mark>, para modificar a definição legal do sujeito passivo das obrigações tributárias correspondentes.
 > Art. 34, CTN. Contribuinte do imposto [IPTU] é o proprietário do imóvel, o titular do seu domínio útil, ou o seu possuidor a qualquer título.
 
 **Jurisprudência (Resumo VINTEUM D. Tributário)**
@@ -1357,7 +1357,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/593)
 
 > Art. 128. Sem prejuízo do disposto neste capítulo, a **lei** pode atribuir <span class="g-cond">de modo expresso</span> a responsabilidade pelo crédito tributário a terceira pessoa, **vinculada ao fato gerador da respectiva obrigação**, **excluindo** a responsabilidade do contribuinte ou atribuindo-a a este em **caráter supletivo** do cumprimento total ou parcial da referida obrigação.
 
-Art. 134. **Nos casos de impossibilidade de exigência do cumprimento da obrigação principal pelo contribuinte, respondem solidariamente com este nos atos em que intervierem ou pelas omissões de que forem responsáveis:**
+Art. 134. **Nos casos de <mark style="background:rgba(255,0,0,0.25)">impossibilidade de exigência do cumprimento da obrigação principal</mark> pelo contribuinte, respondem solidariamente com este nos atos em que intervierem ou pelas omissões de que forem responsáveis:**
 I - os pais, pelos tributos devidos por seus filhos menores;
 II - **os tutores e curadores, pelos tributos devidos por seus tutelados ou curatelados;**
 III - os administradores de bens de terceiros, pelos tributos devidos por estes;
@@ -1982,7 +1982,7 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 | --- | --- | --- |
 | Objeto | direito da Fazenda de **constituir** o crédito, por inércia | direito da Fazenda de **cobrar judicialmente** crédito já constituído |
 | Prazo | **5 anos** | **5 anos** |
-| Termo inicial | <mark style="background:rgba(255,0,0,0.25)">1º dia do exercício seguinte</mark> àquele em que o lançamento poderia ter sido feito; ou data em que se tornar definitiva a decisão que anulou o lançamento anterior por **vício formal**; <mark style="background:rgba(255,0,0,0.25)">antecipação da contagem</mark>: data da **notificação de medida preparatória** indispensável ao lançamento | **constituição definitiva** |
+| Termo inicial | <mark style="background:rgba(255,0,0,0.25)">1º dia do exercício seguinte</mark> àquele em que o lançamento poderia ter sido feito; ou <mark style="background:rgba(255,0,0,0.25)">data em que se tornar definitiva a decisão</mark> que anulou o lançamento anterior por **vício formal**; <mark style="background:rgba(255,0,0,0.25)">antecipação da contagem</mark>: data da **notificação de medida preparatória** indispensável ao lançamento | **constituição definitiva** |
 | Interrupção | <mark style="background:rgba(255,0,0,0.25)">—</mark> | despacho do juiz que ordena a citação; protesto judicial ou extrajudicial; ato judicial que constitua o devedor em mora; reconhecimento do débito pelo devedor, ainda que em ato extrajudicial |
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q40 (gab. D · preliminar) e IBAM 2026 · Guarulhos · Q66 (gab. C · preliminar) e IBAM 2026 · Bragança Paulista · Q25 e Q35 (gab. C e C · oficial) e FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q43 (gab. A · preliminar)
@@ -2012,7 +2012,7 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 > [!quote]- Texto literal: Art. 173 e Art. 174 (CTN Guruja, p. 73)
 > Art. 173 O direito de a Fazenda Pública constituir o crédito tributário extingue-se após 5 (cinco) anos, contados:
 > I - do <mark style="background:rgba(255,0,0,0.25)">primeiro dia do exercício seguinte</mark> àquele em que o lançamento poderia ter sido efetuado;
-> II - da data em que se tornar definitiva a decisão que houver anulado, por vício formal, o lançamento anteriormente efetuado.
+> II - <mark style="background:rgba(255,0,0,0.25)">da data em que se tornar definitiva a decisão</mark> que houver anulado, por vício formal, o lançamento anteriormente efetuado.
 >
 > Parágrafo único. O direito a que se refere este artigo extingue-se definitivamente com o decurso do prazo nele previsto, contado da data em que tenha sido iniciada a constituição do crédito tributário pela notificação, ao sujeito passivo, de qualquer medida preparatória indispensável ao lançamento.
 >

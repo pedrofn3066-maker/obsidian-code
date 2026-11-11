@@ -25,6 +25,71 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]] · [[ERRO DIREITO TRIBUTÁRIO#11/11]]
 
+> [!question]- 11/11/2026 · Direito Tributário · Responsabilidade de terceiros: art. 134 (treino de erro, lote CD7)
+> **Pergunta:** quando o Fisco pode cobrar do administrador de bens de terceiros o tributo que a fundação não pagou?
+>
+> **Explicação do Tutor:**
+> Quando ==não se consegue exigir== a obrigação principal do contribuinte. Aí o terceiro do rol do art. 134 responde <span class="g-comp">solidariamente</span> com ele, nos atos em que interveio ou nas omissões de que é responsável. A lei escreve solidária, a doutrina lê como ==subsidiária==, mas não há exigência de ==sentença de insolvência== — e não é responsabilidade pessoal: pessoal é o art. 131.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Artigo | Responsabilidade | Quem |
+> > | --- | --- | --- |
+> > | art. 131 | pessoal | sucessor e cônjuge meeiro, espólio, adquirente |
+> > | art. 134 | solidária (na prática subsidiária) | pais, tutores, administradores de bens de terceiros, inventariante, síndico |
+> > | art. 135 | pessoal do agente | excesso de poderes ou infração de lei, contrato ou estatuto |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Responsabilidade Tributária]] · [[ERRO DIREITO TRIBUTÁRIO#11/11]]
+
+> [!question]- 11/11/2026 · Direito Tributário · Cláusula de locação e o sujeito passivo do IPTU (treino de erro, lote CD7)
+> **Pergunta:** a cláusula que põe o IPTU no locatário muda o sujeito passivo perante o Fisco?
+>
+> **Explicação do Tutor:**
+> Não. Contribuinte do IPTU é o ==proprietário== (art. 34 do CTN), e o locatário não tem relação pessoal e direta com o fato gerador. A cláusula vale <span class="g-cond">só entre as partes</span>: convenção particular não pode ser oposta à Fazenda para mudar a definição legal do sujeito passivo (art. 123). ==Responsável== é quem a lei põe no lugar do contribuinte, sem revestir essa condição (art. 121, II).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Figura | Regra |
+> > | --- | --- |
+> > | contribuinte | relação pessoal e direta com o fato gerador (art. 121, I) |
+> > | responsável | sem ser contribuinte, por disposição expressa de lei (art. 121, II) |
+> > | convenção particular | não oponível à Fazenda (art. 123) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Sujeito Passivo]] · [[ERRO DIREITO TRIBUTÁRIO#11/11]]
+
+> [!question]- 11/11/2026 · Direito Tributário · Art. 134: o caput é requisito, não introdução (reincidente, lote CD8)
+> **Pergunta:** o art. 134 exige que o contribuinte esteja insolvente para o terceiro responder?
+>
+> **Explicação do Tutor:**
+> Não. O caput pede uma coisa só: que ==não se consiga exigir== a obrigação principal do contribuinte. A doutrina chama de ==subsidiária==, mas a lei escreve solidária e não exige <span class="g-cond">sentença</span> nem declaração de insolvência. O rol (pais, tutores, administradores de bens de terceiros, inventariante, síndico, tabeliães, sócios na liquidação) só entra depois que essa primeira trava fecha.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Parte do art. 134 | O que é |
+> > | --- | --- |
+> > | caput | condição: impossibilidade de exigir do contribuinte |
+> > | "nos atos em que intervierem ou pelas omissões" | atuação do terceiro |
+> > | incisos I a VII | rol fechado de terceiros |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Responsabilidade Tributária]] · [[ERRO DIREITO TRIBUTÁRIO#11/11]]
+
+> [!question]- 11/11/2026 · Direito Tributário · Anulação por vício formal: o novo prazo conta da decisão definitiva (treino de erro, lote A2, certeza)
+> **Pergunta:** anulado o lançamento por vício formal, de onde conta o novo prazo de cinco anos para lançar de novo?
+>
+> **Explicação do Tutor:**
+> Da ==data em que a decisão que anulou se tornou definitiva== — não do primeiro dia do exercício seguinte. O art. 173 tem três termos iniciais: o inciso I conta do exercício seguinte (quando o lançamento ainda não foi feito), o inciso II conta da decisão que anulou por <span class="g-cond">vício formal</span>, e o parágrafo único antecipa para a notificação de medida preparatória. Anulação por vício material não reabre prazo nenhum.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Termo inicial | Quando se aplica | Onde |
+> > | --- | --- | --- |
+> > | 1º dia do exercício seguinte | lançamento ainda não efetuado | art. 173, I |
+> > | data da decisão definitiva que anulou | anulação por vício formal | art. 173, II |
+> > | notificação de medida preparatória | constituição já iniciada | art. 173, parágrafo único |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]] · [[ERRO DIREITO TRIBUTÁRIO#11/11]]
+
+
 ### 10/11
 
 > [!question]- 10/11/2026 · Direito Tributário · Sublimites do Simples: R$ 1,8 mi é opção de UF com PIB até 1% (P1 da /slot S2, chute)

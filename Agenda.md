@@ -370,3 +370,23 @@ dv.table(["Matéria", "Última", "Próxima sessão"], linhas);
 > [!info]- Desempenho (09/11, /revisao)
 > **3 de 5** (60%). Os 2 erros foram ilusão de saber, ambos o teto **com agravantes** num caso **sem** (100% no lugar de 60%; 30% no lugar de 20%). Funcionou: o combinado declaração e confissão (Súmula 436, Súmula 653 e Lei 6.537) e o caso com dois autos na F4.
 
+## Direito Tributário (CTN: obrigação, responsabilidade e legislação tributária)
+
+**Treinado:** [[P2 - Direito Tributário#Fato Gerador (arts. 114 a 118 do CTN)]] (art. 113), [[P2 - Direito Tributário#Responsabilidade Tributária]] (arts. 131, 134, 135 e 138), [[P2 - Direito Tributário#Sujeito Ativo]] (art. 120), [[P2 - Direito Tributário#Sujeito Passivo]] (arts. 121 e 123), [[P2 - Direito Tributário#Lançamento]] (Súmula 360), [[P2 - Direito Tributário#VIGÊNCIA DA LEGISLAÇÃO TRIBUTÁRIA(arts. 101 a 106 do CTN);]], [[P2 - Direito Tributário#Interpretação e Integração da Legislação Tributária (arts. 107 a 112 do CTN);]], [[P2 - Direito Tributário#Competência na CF/88: quem institui o quê (arts. 24, 145 a 156-A)]] e [[P2 - Direito Tributário#Competência × capacidade tributária ativa (arts. 6º a 8º)]] · **Caderno:** [[ERRO DIREITO TRIBUTÁRIO]] (bloco `11/11`, 3 entradas) · **Pontos:** [[Questoes/Pontos/2026-11-11 C09 DTRIB (Ninja - FCC) - Guruja|C09 DTRIB, 17 pontos]] · **Aula:** [[Claude - P2 - Direito Tributário#11/11]]
+
+> [!todo] Próxima sessão
+> **Art. 134, o caput:** foi o único ponto que falhou, 2 erros no mesmo dia, até acertar no caso da fundação solvente. Confirmar em outro ângulo, partindo da condição: se o Fisco ainda pode cobrar o contribuinte, o terceiro não entra — "sentença de insolvência" e "desde que seja herdeiro" são acrescentos da banca. O resto do caderno está firme (art. 113, arts. 121/123, 131 × 135, art. 138 e Súmula 360). **O que falta no cofre:** o **art. 101** (vigência e LINDB) e a **Lei 9.430/96** (IRRF e retenção na fonte) — Q4 e Q18 ficaram `sem lastro no cofre` e vão pelo `/triar-inbox`; no art. 146, III, "b" a nota só escreve "prescrição e decadência" (falta o "lançamento") e o **Tema 61 do STJ** (parcelamento) não está na nota.
+
+> [!info]- Desempenho (11/11, /caderno C09 DTRIB)
+> **16 de 19 itens** (84%) em 5 lotes: CD6 4/4, CD7 3/5, CD8 2/3, CD9 3/3, CD10 4/4. Cobertura do caderno: **16 de 18** questões. Os 3 erros foram o **art. 134** (2, no mesmo dia: primeiro a condição trocada por "sentença de insolvência", depois o caput descartado diante do rol) e o **art. 121/123** (locatário tomado por contribuinte do IPTU). Nenhuma ilusão de saber e nenhum chute. Funcionou: isolar o caput do rol no art. 134 e separar art. 111 (literal) × art. 112 (favorável ao acusado) × art. 106 (retroatividade).
+
+
+## Direito Tributário (Decadência e prescrição: arts. 173 e 174)
+
+**Treinado:** [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]] (11/11, /aula, lotes A1 e A2) · **Caderno:** [[ERRO DIREITO TRIBUTÁRIO]] (bloco `11/11`) · **Aula:** [[Claude - P2 - Direito Tributário#11/11]]
+
+> [!todo] Próxima sessão
+> Abrir pelo 🎯certeza do **vício formal**, em redação nova e um nível abaixo (intermediário): o novo prazo conta da **decisão definitiva**, não do 1º dia do exercício seguinte. Emendar a **medida preparatória** (art. 173, parágrafo único: antecipa a contagem, não interrompe) em outro ângulo, para tirar o chute. Depois, **SV 8** (quem pode dispor de prescrição e decadência) e o vizinho `1.3 Inscrição em Dívida Ativa e Suspensão da Prescrição`, que segue com zero itens no log. Firme: interrupção só da prescrição, termo inicial sem pagamento antecipado e termo final em 31/12.
+
+> [!info]- Desempenho (11/11, /aula)
+> **5 de 6** (83%) em 2 lotes: A1 3/3, A2 2/3. O único erro foi o termo inicial do art. 173, II (vício formal) trocado pelo do inciso I, marcado com certeza — ilusão de saber. 1 acerto frágil (medida preparatória, de chute). Dominou o termo inicial sem pagamento antecipado (5 erros no histórico) e o termo final em 31/12 do quinto ano.
