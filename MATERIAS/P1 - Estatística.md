@@ -391,6 +391,75 @@ $$CV = \frac{\sigma}{\mu} \times 100\% \quad (\text{pop.}) \qquad \text{ou} \qqu
 > - A soma dos desvios em relação à média ser nula ($\sum (x_i - \bar{x}) = 0$) e a minimização da soma dos desvios quadráticos na média são demonstradas em [[MATERIAS/P1 - Estatística#Médias]].
 
 
+## Assimetria e Curtose
+
+> [!tip]- Momentos de uma Distribuição de Frequências ($m_t$ e $M_t$)
+> Os momentos sintetizam de forma unificada as principais medidas descritivas de uma distribuição (média, variância, assimetria e curtose):
+> - **Momento sobre a origem ($a = 0$) de ordem $t$:**
+>   $$m_t = \frac{\sum_{i=1}^n x_i^t}{n} \implies m_1 = \frac{\sum_{i=1}^n x_i}{n} = \bar{x} \quad (\text{a própria média})$$
+> - **Momento centrado (ou central, em torno da média $a = \bar{x}$) de ordem $t$:**
+>   $$M_t = \frac{\sum_{i=1}^n (x_i - \bar{x})^t}{n}$$
+>   - **1ª ordem ($M_1$):** sempre **$0$** ($\sum(x_i - \bar{x}) = 0$).
+>   - **2ª ordem ($M_2$):** igual à **variância populacional** ($\sigma^2$).
+>   - **3ª ordem ($M_3$):** mede a **Assimetria** (expoente ímpar preserva o sinal dos desvios).
+>   - **4ª ordem ($M_4$):** mede a **Curtose**.
+> **Lastro:** Estratégia Concursos LDI Estatística, Aula 6 (Assimetria e Curtose), p. 3–6 e 116–117.
+
+### Assimetria
+
+Mede o grau de afastamento de uma distribuição unimodal em relação ao seu eixo de simetria. A **mediana ($M_d$)** situa-se sempre entre a moda (pico da curva) e a média (puxada para a cauda mais longa):
+
+| Classificação | Cauda mais longa | Relação entre medidas | Sinal dos coeficientes ($A_{Mo}, A_{Md}, A_q, \alpha_3$) |
+| --- | --- | --- | --- |
+| **Simétrica** | Nenhuma (caudas iguais) | $\bar{x} = M_d = M_o$ | $= 0$ |
+| **Assimétrica Positiva** (à direita) | Cauda longa à **direita** | $\bar{x} > M_d > M_o$ | $> 0$ |
+| **Assimétrica Negativa** (à esquerda) | Cauda longa à **esquerda** | $\bar{x} < M_d < M_o$ | $< 0$ |
+
+> [!tip]- Coeficientes de Assimetria (Momento, Pearson e Bowley)
+> - **Coeficiente Momento de Assimetria ($\alpha_3$, 3º momento abstrato):**
+>   $$\alpha_3 = \frac{M_3}{s^3}$$
+> - **1º Coeficiente de Pearson ($A_{Mo}$):** usa média e moda:
+>   $$A_{Mo} = \frac{\bar{x} - M_o}{s}$$
+> - **2º Coeficiente de Pearson ($A_{Md}$):** substitui a moda pela relação empírica $M_o = 3 M_d - 2 \bar{x}$:
+>   $$A_{Md} = \frac{3(\bar{x} - M_d)}{s}$$
+> - **Intensidade da Assimetria de Pearson:**
+>   - $|A| < 0,15 \implies$ assimetria **fraca**;
+>   - $0,15 \le |A| \le 1 \implies$ assimetria **moderada**;
+>   - $|A| > 1 \implies$ assimetria **forte**.
+> - **Coeficiente Quartílico de Assimetria (Critério de Bowley, $A_q$):** robusto a *outliers* por usar apenas quartis:
+>   $$A_q = \frac{(Q_3 - M_d) - (M_d - Q_1)}{Q_3 - Q_1} = \frac{Q_3 + Q_1 - 2 M_d}{Q_3 - Q_1}$$
+> **Lastro:** Estratégia Concursos LDI Estatística, Aula 6 (Assimetria e Curtose), p. 15–23.
+
+### Curtose
+
+Mede o grau de achatamento ou afilamento de uma distribuição em relação à **curva normal padrão** (concentração dos valores em torno do centro).
+
+| Tipo de Curva | Forma em relação à Normal | Coeficiente Percentílico ($C_P$) | Coeficiente Momento ($\alpha_4$) |
+| --- | --- | --- | --- |
+| **Leptocúrtica** | Mais **alta e afilada** (forte concentração no centro) | $C_P < 0,263$ | $\alpha_4 > 3$ |
+| **Mesocúrtica** | Curva **Normal padrão** | $C_P = 0,263$ | $\alpha_4 = 3$ |
+| **Platicúrtica** | Mais **baixa e achatada** (fraca concentração no centro) | $C_P > 0,263$ | $\alpha_4 < 3$ |
+
+> [!quote]- Fórmulas dos Coeficientes de Curtose
+> - **Coeficiente Percentílico de Curtose ($C_P$):** quociente entre a amplitude semi-interquartílica ($D_q = \frac{Q_3 - Q_1}{2}$) e a distância entre o 90º e o 10º percentis ($P_{90} - P_{10}$ ou $D_9 - D_1$):
+>   $$C_P = \frac{D_q}{P_{90} - P_{10}} = \frac{Q_3 - Q_1}{2 \cdot (P_{90} - P_{10})}$$
+> - **Coeficiente Momento de Curtose ($\alpha_4$, 4º momento abstrato):**
+>   $$\alpha_4 = \frac{M_4}{s^4}$$
+> **Lastro:** Estratégia Concursos LDI Estatística, Aula 6 (Assimetria e Curtose), p. 107–116.
+
+> [!tip]- Lupa didática: a pegadinha dos sinais inversos na Curtose ($C_P \times \alpha_4$)
+> - **O erro clássico:** achar que quanto maior $C_P$, mais afilada (*leptocúrtica*) é a curva — **é o oposto!**
+> - **Por que são inversos:**
+>   - No **Momento ($\alpha_4$)**, desvios grandes elevados à 4ª potência e concentrações nas caudas aumentam $\alpha_4$: **$\alpha_4 > 3 \implies$ Leptocúrtica**.
+>   - No **Percentílico ($C_P$)**, quando a curva é afilada, $Q_1$ e $Q_3$ ficam muito próximos do centro, diminuindo o numerador ($Q_3 - Q_1$): **$C_P < 0,263 \implies$ Leptocúrtica** (e $C_P > 0,263 \implies$ Platicúrtica).
+> - **Mnemônica:** no Percentílico (**P**), quem é grande ($> 0,263$) é **P**laticúrtica!
+> **Lastro:** Estratégia Concursos LDI Estatística, Aula 6 (Assimetria e Curtose), p. 111–116.
+
+> [!info]- Ponte do cofre: Moda de Pearson e Desvio Quartílico
+> - A dedução do 2º Coeficiente de Pearson ($A_{Md}$) usa diretamente a fórmula empírica da **Moda de Pearson** ($M_o = 3 M_d - 2\bar{x}$) vista em [[MATERIAS/P1 - Estatística#Moda]].
+> - O numerador do Coeficiente Percentílico de Curtose ($C_P$) é a **Amplitude Semi-interquartílica / Desvio Quartílico** ($D_Q$) detalhada em [[MATERIAS/P1 - Estatística#Medidas de Dispersão]].
+
+
 # - Análise Bidimensional
     
 ### Análise Bidimensional: Introdução, Tabelas de Dupla Entrada, Diagrama de Dispersão
