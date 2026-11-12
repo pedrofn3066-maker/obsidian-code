@@ -8,6 +8,213 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 12/11
+
+> [!question]- 12/11/2026 · Contabilidade Avançada · MEP: prejuízo da coligada além do investimento não vira provisão
+> **Pergunta:** item P2 da /slot S2 (intermediário): marquei provisão de R$ 40.000 no passivo para o prejuízo da coligada que passou do valor do investimento.
+>
+> **Explicação do Tutor:**
+> Na ==coligada==, a perda de equivalência ==para no zero==: o sócio não responde pelo que passa da participação. Provisionar ==passivo a descoberto== é regra da ==controlada== (item 39A), cujo balanço individual precisa espelhar o consolidado. Em coligada, passivo só nasce se houver ==obrigação legal ou construtiva== (aval, garantia) ou pagamento em nome da investida.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Coligada | Controlada |
+> > | --- | --- | --- |
+> > | perda além do investimento | não reconhece | reconhece integral |
+> > | passivo no balanço individual | só com aval/garantia | provisão (passivo a descoberto) |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5659`–`:5667`) · grifado em vermelho
+> > **Seus erros:** [[ERRO CONTABILIDADE AVANÇADA#12/11]]
+
+> [!question]- 12/11/2026 · Contabilidade Avançada · MEP: perdeu a influência significativa, o MEP acaba na data e o ORA é reciclado
+> **Pergunta:** item P2 da /slot S2: respondi que o MEP continua até a venda da participação remanescente.
+>
+> **Explicação do Tutor:**
+> O MEP ==para na data em que o investimento deixa de ser coligada==, não na venda. A fatia remanescente é remensurada a ==valor justo== e, se virar ativo financeiro (CPC 48), a diferença entre esse valor e o valor contábil vai para a ==DRE==. O ==ORA acumulado== daquele investimento é reciclado para o resultado, na mesma base que valeria se a investida tivesse alienado os ativos.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | O que a participação vira | Norma | Efeito |
+> > | --- | --- | --- |
+> > | mantida para venda | CPC 31 | mensuração de ativo mantido para venda |
+> > | controlada | CPC 15 e CPC 36 | combinação de negócios e consolidação |
+> > | ativo financeiro | CPC 48 | valor justo, diferença na DRE, ORA reciclado |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5630`–`:5642`) · grifado em vermelho
+> > **Seus erros:** [[ERRO CONTABILIDADE AVANÇADA#12/11]]
+
+> [!question]- 12/11/2026 · Contabilidade Avançada · Método de custo: dividendo recebido em até seis meses abate o investimento
+> **Pergunta:** item P2 da /slot S2: tratei o dividendo de participação ao custo como receita de dividendos na DRE.
+>
+> **Explicação do Tutor:**
+> No método de custo, dividendo recebido ==até seis meses== depois da aquisição (ou já deliberado na compra) é ==devolução de parte do preço==: baixa o custo do investimento e ==não passa pela DRE==. Depois desse prazo, aí sim é ==receita de dividendos==. As duas hipóteses são ==alternativas (ou)==, não cumulativas.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Quando o dividendo é recebido | Registro |
+> > | --- | --- |
+> > | até 6 meses da aquisição | reduz o custo do investimento |
+> > | distribuição já deliberada na compra | reduz o custo do investimento |
+> > | depois de 6 meses | receita de dividendos na DRE |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5498`–`:5500`) · grifado em vermelho
+> > **Seus erros:** [[ERRO CONTABILIDADE AVANÇADA#12/11]]
+
+
+### 12/11
+
+> [!question]- 12/11/2026 · Contabilidade Avançada · CPC 02: capital social pela taxa histórica e lucros acumulados pela média
+> **Pergunta:** rodada P5 do /slot S2 (intermediário): marquei capital social pela taxa histórica e lucros acumulados pela taxa de fechamento.
+>
+> **Explicação do Tutor:**
+> Na conversão das demonstrações da controlada no exterior, o ==capital social== vai pela taxa ==histórica== (dia da integralização) e os ==lucros acumulados== pela ==média== do período. O ==AAC== nasce dessas duas diferenças: ==fechamento × histórica== no capital e ==fechamento × média== nos lucros.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Item convertido | Taxa |
+> > | --- | --- |
+> > | ativo e passivo (DC) | de fechamento |
+> > | capital social | histórica (dia da integralização) |
+> > | lucros acumulados | média do período |
+> > | resultado do período | da transação, ou média |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Contabilidade Avançada e de Custos#- Ajustes de Conversão de Câmbio (CPC 02);]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5022`–`:5030`) · ponto de baixa evidência: a nota diz média, mas não há PDF do CPC 02 no cofre
+> > **Seus erros:** [[ERRO CONTABILIDADE AVANÇADA#12/11]]
+
+
+### 12/11
+
+> [!question]- 12/11/2026 · Contabilidade Avançada · CPC 00: consistência é o meio; comparabilidade é o objetivo
+> **Pergunta:** rodada P6 do /slot S2 (intermediário): tratei a consistência como característica de melhoria autônoma, ao lado da comparabilidade.
+>
+> **Explicação do Tutor:**
+> ==Comparabilidade é o objetivo==; ==consistência é o meio==. Usar os mesmos métodos para os mesmos itens serve para o usuário comparar períodos e entidades — não é característica autônoma e não exige ==uniformidade==: padronizar o que é diferente não aumenta a comparabilidade.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Conceito | Papel |
+> > | --- | --- |
+> > | comparabilidade | objetivo (identificar similaridades e diferenças) |
+> > | consistência | meio (mesmos métodos para os mesmos itens) |
+> > | uniformidade | não é o objetivo; igualar o que é diferente atrapalha |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Contabilidade Avançada e de Custos#2. Características de Melhoria]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:309`–`:311`) · grifado em vermelho
+> > **Seus erros:** [[ERRO CONTABILIDADE AVANÇADA#12/11]]
+
+
+### 12/11
+
+> [!question]- 12/11/2026 · Contabilidade Avançada · CPC 00: compensação vedada, salvo permissão expressa
+> **Pergunta:** lote P7 do /slot S2: respondi que a compensação é permitida sempre que tornar a informação mais comparável.
+>
+> **Explicação do Tutor:**
+> A regra do CPC 00 (R2) ==veda compensar== ativo com passivo e receita com despesa, porque a compensação oculta a posição financeira e a solvência. Só cai quando o pronunciamento específico ==exige ou permite expressamente== (ex.: ICMS a recuperar com ICMS a recolher). ==Comparabilidade não é permissão==: é característica da informação, não autorização de apresentação líquida.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Afirmação | Está certo? |
+> > | --- | --- |
+> > | compensa se as partes são recíprocas | não |
+> > | compensa quando fica mais comparável | não |
+> > | compensa quando o CPC exige ou permite | sim |
+> > | compensação vedada sem exceção | não |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Contabilidade Avançada e de Custos#Capítulo 7: Apresentação e Divulgação]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:456`–`:458`) · grifado em vermelho
+> > **Seus erros:** [[ERRO CONTABILIDADE AVANÇADA#12/11]]
+
+
+### 12/11
+
+> [!question]- 12/11/2026 · Contabilidade Avançada · CPC 00: intenção de liquidar muda a base das demonstrações
+> **Pergunta:** lote P8 do /slot S2: mantive a base de continuidade com nota explicativa.
+>
+> **Explicação do Tutor:**
+> Continuidade é ==premissa subjacente==, não objetivo do relatório. Com intenção ou necessidade de liquidar, a premissa deixa de valer e as demonstrações vão para ==base diferente== (preços de saída, valores de liquidação), com a base ==descrita expressamente==. Divulgar em nota não conserta a base errada.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Base das demonstrações |
+> > | --- | --- |
+> > | continuidade (regra) | premissa de que vai operar no futuro previsível |
+> > | intenção ou necessidade de liquidar | base diferente, descrita expressamente |
+> > | nota explicativa | não substitui a troca de base |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Contabilidade Avançada e de Custos#Capítulo 3: Demonstrações Contábeis e a Entidade que Reporta]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:347`–`:349`) · grifado em vermelho
+> > **Seus erros:** [[ERRO CONTABILIDADE AVANÇADA#12/11]]
+
+
+### 12/11
+
+> [!question]- 12/11/2026 · Contabilidade Avançada · CPC 00: contrato executório é unidade de conta e só entra se oneroso
+> **Pergunta:** lote P9 do /slot S2: respondi que o contrato executório é receita antecipada no passivo, pelo prazo do contrato.
+>
+> **Explicação do Tutor:**
+> Executório é o contrato que ==ninguém cumpriu ainda== (ou ambos cumpriram em igual extensão). O direito e a obrigação estão amarrados: formam ==uma única unidade de conta==, e o direito ainda não é ==recurso econômico presente== — por isso não se reconhece ativo de um lado e passivo do outro. Só entra no balanço quando fica ==oneroso==, pela provisão do CPC 25.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Momento | Efeito contábil |
+> > | --- | --- |
+> > | assinado, nada entregue nem pago | nada no balanço |
+> > | uma das partes cumpriu | nasce ativo ou passivo pela parte cumprida |
+> > | contrato vira oneroso | provisão (CPC 25) |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Contabilidade Avançada e de Custos#1. Definições Modernizadas do CPC 00 (R2)]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:395`–`:397`) · grifado em vermelho
+> > **Seus erros:** [[ERRO CONTABILIDADE AVANÇADA#12/11]]
+
+
+### 12/11
+
+> [!question]- 12/11/2026 · Contabilidade Avançada · Conceito: por que os princípios foram de 7 para 6
+> **Pergunta:** no lote P10 eu marquei B por eliminação. Queria a lógica, não só o número.
+>
+> **Explicação do Tutor:**
+> A chave é a ==inflação==. Em 1993, com inflação alta, corrigir os valores pela perda do poder de compra era um procedimento ==com nome próprio== — daí ==sete== princípios, um deles a Atualização Monetária. Em 2010 (Res. 1.282), a inflação saiu de cena e o procedimento ==perdeu o status de pilar==: passou a ser uma das ==formas de variação do Registro pelo Valor Original== (a 6ª da lista). Sobraram ==seis==. Em 2017 a 750/93 foi revogada para convergir com o CPC 00 (R2), mas as bancas seguem cobrando a doutrina dela.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Marco | O que aconteceu |
+> > | --- | --- |
+> > | Res. 750/93 | 7 princípios, incluindo Atualização Monetária |
+> > | Res. 1.282/10 | revoga a Atualização Monetária autônoma; 6 princípios; sai o "fundamentais" |
+> > | Res. 1.530/2017 | revoga a 750/93; absorve tudo no CPC 00 (R2) |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Contabilidade Avançada e de Custos#1. Evolução Normativa: Resolução 750/93, Resolução 1.282/10 e o CPC 00 (R2)]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:569`–`:580`) · **Seus erros:** [[ERRO CONTABILIDADE AVANÇADA#12/11]]
+
+> [!question]- 12/11/2026 · Contabilidade Avançada · Conceito: objeto da Contabilidade × campo de aplicação
+> **Pergunta:** no lote P10 fiquei entre B e E no princípio da Entidade.
+>
+> **Explicação do Tutor:**
+> ==Objeto é o que a Contabilidade estuda: o patrimônio==. ==Campo de aplicação é onde ela é aplicada: a entidade== (azienda) — pessoa física ou jurídica, pública ou privada, com ou sem fins lucrativos. A letra E invertia os dois. E a agregação de patrimônios (consolidação) não cria entidade nova: vira ==unidade de natureza econômico-contábil==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Termo | Significado |
+> > | --- | --- |
+> > | objeto | o patrimônio (o que se examina) |
+> > | campo de aplicação | a entidade (onde se examina) |
+> > | agregação de patrimônios | não cria entidade; cria unidade econômico-contábil |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Contabilidade Avançada e de Custos#2. Análise Detalhada dos Seis Princípios de Contabilidade]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:588`) · **Seus erros:** [[ERRO CONTABILIDADE AVANÇADA#12/11]]
+
+> [!question]- 12/11/2026 · Contabilidade Avançada · Conceito: o que é uma característica "autônoma"
+> **Pergunta:** pedi para entender o conceito de característica autônoma, que apareceu na consistência, na prudência e na atualização monetária.
+>
+> **Explicação do Tutor:**
+> ==Autônoma quer dizer: tem lugar próprio na lista== — existe por si, com nome e espaço próprios; não é ==meio, atributo ou componente== de outro conceito. O teste: "se eu apagar esse nome, sobra buraco na lista?" Sobrou → autônoma. Não sobrou (porque é qualidade dentro de outra) → não é autônoma. ==Perder a autonomia não é morrer==: é passar a viver dentro de outro conceito.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Conceito | Antes | Depois | Morreu? |
+> > | --- | --- | --- | --- |
+> > | Atualização Monetária | princípio autônomo (1993) | forma de variação do Valor Original (2010) | não |
+> > | Prudência | princípio autônomo (1993) | componente da neutralidade no CPC 00 | não |
+> > | Consistência | parecia característica própria | meio para a comparabilidade | não |
+> > | Oportunidade | princípio autônomo (1993) | integridade + tempestividade | não |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Contabilidade Avançada e de Custos#Princípios Contábeis]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:561`–`:613`) e [[P2 - Contabilidade Avançada e de Custos#2. Características de Melhoria]] (`:307`–`:316`) · **Seus erros:** [[ERRO CONTABILIDADE AVANÇADA#12/11]]
+
+
 ### 11/11
 
 > [!question]- 11/11/2026 · Contabilidade Avançada · DMPL: reserva de lucros não muda o total do PL (5ª vez)
@@ -421,3 +628,42 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > **Onde está:** [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:752`) · grifado em vermelho
 > > **Seus erros:** [[ERRO CONTABILIDADE AVANÇADA#03/11]]
+
+### 12/11
+
+> [!question]- 12/11/2026 · Contabilidade Avançada · Impairment: marca com vida útil indefinida não se amortiza
+> **Pergunta:** item Q12 do /caderno C10 CTBGA (iniciante): marquei que a marca é amortizada pela vida útil remanescente, junto com a perda de R$ 500.000.
+>
+> **Explicação do Tutor:**
+> O intangível com ==vida útil indefinida== não tem prazo para consumir o benefício: ==não se amortiza==. O valor contábil vai ==inteiro== para o teste anual de recuperabilidade e só cai se o ==valor recuperável== (o maior entre valor em uso e valor justo líquido de venda) ficar abaixo dele. Amortizar a marca reduziria o valor contábil e criaria uma despesa que a norma não autoriza.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Vida útil | Amortiza? | Teste de impairment |
+> > | --- | --- | --- |
+> > | definida | sim, desde que disponível para uso | só com indício |
+> > | indefinida | não | anual, mesmo sem indício |
+> > | goodwill | não | anual; perda não reverte |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Contabilidade Avançada e de Custos#- Intangível (CPC 04);]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2881`–`:2892`) · grifado em vermelho
+> > **Seus erros:** [[ERRO CONTABILIDADE AVANÇADA#12/11]]
+
+### 12/11
+
+> [!question]- 12/11/2026 · Contabilidade Avançada · Intangível: controle é requisito, não detalhe opcional
+> **Pergunta:** item 1 do lote CD4 da /caderno C10 CTBGA (avançado, combinado): marquei a definição de intangível com "pode ou não estar sob controle da entidade".
+>
+> **Explicação do Tutor:**
+> A definição do intangível tem ==quatro traços cumulativos==: não monetário, identificável, sem substância física e ==controlado==. "Controlado" não é acessório — é o que distingue o ativo de uma expectativa: poder obter os benefícios e ==restringir o acesso de terceiros==. Sem controle, não há ativo a reconhecer (é o caso das listas de clientes e do goodwill gerado internamente).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Traço | O que exige | Exemplo que cai |
+> > | --- | --- | --- |
+> > | não monetário | não é direito a receber valor fixo | ações e debêntures |
+> > | identificável | separável ou direito legal | goodwill interno |
+> > | sem substância física | não é bem corpóreo | máquina |
+> > | controlado | benefícios e exclusão de terceiros | carteira de clientes sem proteção |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Contabilidade Avançada e de Custos#- Intangível (CPC 04);]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2810`–`:2827`) · grifado em vermelho
+> > **Seus erros:** [[ERRO CONTABILIDADE AVANÇADA#12/11]]

@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 12/11
+
+> [!question]- 12/11/2026 · Direito Financeiro · Despesa com pessoal: apurada por competência, não por caixa (R2 da /revisao)
+> **Explicação do Tutor:**
+> A apuração da ==despesa total com pessoal== da LRF soma o ==mês em referência e os 11 anteriores== adotando expressamente o ==regime de competência== (art. 18, § 2º). A pegadinha é induzir ao "regime de caixa" pelo momento do pagamento do salário.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Parâmetro | Regra da LRF | Armadilha da Banca |
+> > | --- | --- | --- |
+> > | Regime de pessoal | **competência** (art. 18, § 2º) | "regime de caixa" |
+> > | Período de apuração | mês de referência + 11 anteriores | "ano civil corrente" |
+> > | Deduções da RCL | constitucionais/legais a municípios e RPPS | "sem deduções" |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]]
+
 ### 08/11
 
 > [!question]- 08/11/2026 · Direito Financeiro · Empenho não gera, por si só, obrigação financeira (R4 da /revisao, combinado com CASP)

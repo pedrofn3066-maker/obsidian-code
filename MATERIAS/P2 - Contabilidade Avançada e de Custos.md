@@ -307,7 +307,7 @@ As características qualitativas dividem-se em dois grupos hierárquicos:
 ##### 2. Características de Melhoria
 
 - **Comparabilidade (itens 2.24 a 2.29):** permite aos usuários identificar similaridades e diferenças entre itens; **exige no mínimo dois itens** (entre entidades diferentes ou entre períodos da mesma entidade).
-  - <mark>Comparabilidade é o objetivo; consistência é o meio para atingi-lo.</mark> Consistência é o uso dos mesmos métodos para os mesmos itens, seja de período a período na entidade ou entre entidades no mesmo período `(item 2.26)`.
+  - <mark>Comparabilidade é o objetivo; <mark style="background:rgba(255,0,0,0.25)">consistência é o meio para atingi-lo</mark>.</mark> Consistência é o uso dos mesmos métodos para os mesmos itens, seja de período a período na entidade ou entre entidades no mesmo período `(item 2.26)`.
   - Comparabilidade **não é uniformidade:** coisas similares devem parecer similares e coisas diferentes devem parecer diferentes `(item 2.27)`.
 - **Capacidade de Verificação / Verificabilidade (itens 2.30 a 2.32):** observadores bem informados e independentes chegam a um **consenso** (não necessariamente acordo total) de que a representação é fidedigna.
   - Pode ser *direta* (contagem física de caixa/estoque) ou *indireta* (conferir dados de entrada de fórmulas/modelos e recalcular a saída, como no PEPS) `(p. 33)`.
@@ -346,7 +346,7 @@ As características qualitativas dividem-se em dois grupos hierárquicos:
 - **Perspectiva de Observação (item 3.8):** as transações são vistas do **ponto de vista da entidade que reporta como um todo**, e não da ótica de qualquer grupo isolado de credores ou investidores.
 - **Premissa Subjacente: Continuidade Operacional (*Going Concern*, item 3.9):**
   - Presume-se que a entidade está em atividade e continuará operando no futuro previsível (mínimo de 12 meses); não tem intenção nem necessidade de entrar em liquidação ou de paralisar as atividades `(p. 43)`.
-  - Se houver essa intenção ou necessidade, as demonstrações contábeis devem ser preparadas em **base diferente** (preços de saída, valores de liquidação forçada), e a base adotada deve ser descrita expressamente.
+  - Se houver essa intenção ou necessidade, as demonstrações contábeis devem ser preparadas em <mark style="background:rgba(255,0,0,0.25)">**base diferente**</mark> (preços de saída, valores de liquidação forçada), e a base adotada deve ser descrita expressamente.
 - **Entidade que Reporta (itens 3.10 a 3.18):**
   - É a entidade que elabora demonstrações contábeis. **Não é necessariamente uma entidade legal (pessoa jurídica única)**: pode ser uma única entidade jurídica, parte de uma entidade jurídica (uma filial ou divisão), ou compreender duas ou mais entidades jurídicas (grupo econômico) `(CPC 00 R2, p. 45–46)`.
   - **Demonstrações Consolidadas:** abrangem controladora e controladas tratadas como uma única entidade contábil. Não fornecem detalhes isolados de cada controlada `(item 3.15)`.
@@ -394,7 +394,7 @@ Os elementos dividem-se em patrimoniais (Balanço Patrimonial) e de desempenho (
 
 5. **Contrato Executório (itens 4.56 a 4.58):**
    - Contrato (ou parte de contrato) igualmente não cumprido: nenhuma das partes cumpriu qualquer obrigação, ou ambas cumpriram em igual extensão.
-   - Gera um direito e uma obrigação combinados que atuam como uma única unidade de conta. Só se reconhece no balanço se o contrato se tornar oneroso (CPC 25).
+   - Gera um direito e uma obrigação combinados que atuam <mark style="background:rgba(255,0,0,0.25)">como uma única unidade de conta</mark>. Só se reconhece no balanço se o contrato se tornar oneroso (CPC 25).
 
 > [!tip]- Lupa: Ativo e Passivo no CPC 00 (R2)
 > **A ideia em uma frase:** no R2, o ativo é o *direito que tem o potencial* de gerar benefícios econômicos (não exige certeza), e o passivo é o *dever presente sem capacidade prática de evitar*.
@@ -454,7 +454,7 @@ Os elementos patrimoniais são quantificados em unidades monetárias. O CPC 00 (
 - **Comunicação Efetiva (itens 7.1 a 7.6):** a informação deve ser estruturada balanceando detalhes e síntese.
   - *Agregação:* combinação de itens com características compartilhadas. Torna a informação resumida e inteligível, mas não deve obscurecer detalhes materiais nem agregar itens heterogêneos.
 - ⚠️ **Proibição da Compensação (*Non-offsetting*, item 7.7):**
-  - **Regra geral:** ativo e passivo, ou receita e despesa, **NÃO devem ser compensados**, a menos que exigido ou expressamente permitido por pronunciamento técnico específico `(CPC 00 R2, p. 72 c/c CPC 26)`.
+  - **Regra geral:** ativo e passivo, ou receita e despesa, **NÃO devem ser compensados**, <mark style="background:rgba(255,0,0,0.25)">a menos que exigido ou expressamente permitido</mark> por pronunciamento técnico específico `(CPC 00 R2, p. 72 c/c CPC 26)`.
   - Compensar agrupa itens não correlatos e oculta a real posição financeira e solvência da entidade. *Exemplo de permissão expressa:* compensação de saldo de ICMS a Recuperar e ICMS a Recolher para apresentação líquida no balanço.
 - **DRE vs. DRA / Outros Resultados Abrangentes (itens 7.14 a 7.19):**
   - **DRE:** fonte primária da informação de desempenho financeiro. Regra geral: todas as receitas e despesas do período são registradas na DRE.
@@ -2176,7 +2176,7 @@ Reversão do saldo       D PECLD (saldo não utilizado) / C Outras Receitas Oper
   remanescente
 ```
 
-⚠️ Na **baixa** de um título considerado incobrável, quem sai é a **PECLD** (a provisão já reconhecida), não uma despesa nova — a despesa já tinha sido reconhecida no momento da **constituição**.
+⚠️ Na **baixa** de um título considerado incobrável, quem sai é a **PECLD** (a provisão já reconhecida), <mark style="background:rgba(255,0,0,0.25)">não uma despesa nova</mark> — a despesa já tinha sido reconhecida no momento da **constituição**.
 
 **Conceito, natureza e nomenclatura** *(TEC · PCLD, p. 8–10, 23)*
 
@@ -2817,7 +2817,7 @@ Para ser reconhecido no Balanço Patrimonial como ativo intangível, o elemento 
    - Decorre de **direitos contratuais ou outros direitos legais**, independentemente de esses direitos serem transferíveis ou separáveis da entidade.
    - *Nota de distinção:* a identificabilidade é o traço distintivo fundamental que separa o ativo intangível do goodwill.
 2. **Controle (CPC 04, item 13):**
-   - Poder de obter os benefícios econômicos futuros gerados pelo recurso e de restringir o acesso de terceiros a esses benefícios.
+   - <mark style="background:rgba(255,0,0,0.25)">Poder de obter os benefícios econômicos futuros</mark> gerados pelo recurso e de restringir o acesso de terceiros a esses benefícios.
    - A capacidade de impor direitos em tribunal comprova o controle, mas a **imposição legal não é condição imprescindível** (o controle pode ser demonstrado por outros meios).
    - ⚠️ *Listas de clientes e fidelidade de mercado:* em regra, a entidade **não tem controle** sobre carteiras de clientes e participação de mercado, salvo se houver direitos legais ou comprovação prática de transações separáveis (caso contrário, são despesas imediatas).
 3. **Benefícios Econômicos Futuros (CPC 04, item 17):**
@@ -2881,7 +2881,7 @@ A entidade avalia se a vida útil do ativo intangível é definida ou indefinida
 | Característica | Vida Útil Definida | Vida Útil Indefinida |
 | :--- | :--- | :--- |
 | **Conceito** | Há um limite previsível de duração temporal ou volume de produção | Não existe limite previsível para a geração de fluxos de caixa líquidos positivos |
-| **Amortização** | **SIM**, sistemática ao longo da vida útil estimada | **NÃO é amortizado** |
+| **Amortização** | **SIM**, sistemática ao longo da vida útil estimada | <mark style="background:rgba(255,0,0,0.25)">**NÃO é amortizado**</mark> |
 | **Início da Amortização** | Quando o ativo está **disponível para uso** (no local e condições necessárias) | Não se aplica |
 | **Cessação da Amortização** | Na baixa ou quando classificado como mantido para venda | Não se aplica |
 | **Ociosidade** | **NÃO suspende** a amortização | Não se aplica |
@@ -5496,7 +5496,7 @@ R$ 6.500.000 - R$ 4.600.000 = **R$ 1.900.000**
 - **Lei 6.404/76 (art. 183, III e IV c/c art. 248):** o custo de aquisição é o critério residual para participações societárias permanentes fora do alcance do MEP. Deduz-se provisão para perdas prováveis se a perda for comprovada como permanente `(CPC 18, p. 6–7)`.
 - **Bonificações em ações/quotas sem custo adicional:** <mark style="background:#fff88f">não alteram o valor contábil do investimento</mark> (art. 183, III); alteram unicamente a quantidade de ações detidas e diminuem o custo médio unitário `(CPC 18, p. 6)`.
 - ⚠️ **Tratamento dos dividendos no método de custo (art. 416 do RIR/Decreto 9.580/2018):**
-  - *Recebidos até 6 meses após a aquisição (ou se a distribuição já estava deliberada/acordada na compra):* são registrados como **redução do custo do investimento** (`D Dividendos a Receber / C Investimento`), pois o preço pago já embutia esse resultado `(CPC 18, p. 8–9)`.
+  - *Recebidos até 6 meses após a aquisição (ou se a distribuição já estava deliberada/acordada na compra):* são registrados como **<mark style="background:rgba(255,0,0,0.25)">redução do custo do investimento</mark>** (`D Dividendos a Receber / C Investimento`), pois o preço pago já embutia esse resultado `(CPC 18, p. 8–9)`.
   - *Recebidos após 6 meses (regra geral):* são reconhecidos como **receita de dividendos na DRE** (`D Dividendos a Receber / C Receita de Dividendos - Resultado`) na data da distribuição formal `(CPC 18, p. 9–10)`.
 - **Normas Internacionais / CPC 48:** investimentos permanentes em instrumentos patrimoniais devem ser mensurados a **Valor Justo** (CPC 48); o método de custo é estritamente excepcional, admitido apenas quando não houver mensuração confiável a valor justo `(CPC 18, p. 35–37)`.
 
@@ -5628,7 +5628,7 @@ O investimento é reconhecido inicialmente pelo custo e ajustado periodicamente 
 > [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos## - Ajustes de Conversão de Câmbio (CPC 02);|Ajustes de Conversão de Câmbio (CPC 02)]] — AAC compõe ORA e altera investimento sem transitar pela DRE; errou em 09/10 e 27/10.
 
 **Descontinuidade do MEP (Itens 20 e 22 do CPC 18 R3)**:
-A entidade deve descontinuar o uso do MEP a partir da data em que o investimento deixar de ser coligada ou joint venture `(CPC 18, p. 58–59)`:
+A entidade deve descontinuar o uso do MEP <mark style="background:rgba(255,0,0,0.25)">a partir da data em que o investimento deixar de ser coligada</mark> ou joint venture `(CPC 18, p. 58–59)`:
 - **Classificação como mantido para venda (CPC 31):** o investimento deixa de ser avaliado pelo MEP na data em que atender aos critérios do CPC 31 `(CPC 18, p. 58–59)`.
 - **Evolução para Controlada:** aplicam-se os procedimentos de combinação de negócios (CPC 15) e demonstrações consolidadas (CPC 36).
 - **Redução para Ativo Financeiro (CPC 48):** a participação remanescente é mensurada ao <mark style="background:#fff88f">valor justo</mark> na data da descontinuidade; a diferença entre o valor justo e o valor contábil anterior é reconhecida diretamente na DRE do período `(CPC 18, p. 59)`.
@@ -5658,7 +5658,7 @@ A entidade deve descontinuar o uso do MEP a partir da data em que o investimento
 
 **Prejuízos Apurados pela Investida que Superam o Investimento (Itens 38, 39 e 39A CPC 18 R3)**:
 - **Coligadas (itens 38 e 39):**
-  - Quando a parcela da investidora nos prejuízos igualar ou superar o valor contábil da sua participação, o investidor <mark style="background:#fff88f">descontinua o reconhecimento de perdas adicionais</mark> (o saldo do investimento zera no balanço) `(CPC 18, p. 85, 87)`.
+  - Quando a parcela da investidora nos prejuízos igualar ou superar o valor contábil da sua participação, o investidor <mark style="background:#fff88f"><mark style="background:rgba(255,0,0,0.25)">descontinua o reconhecimento de perdas adicionais</mark></mark> (o saldo do investimento zera no balanço) `(CPC 18, p. 85, 87)`.
   - Componentes de longo prazo que configurem extensão do investimento líquido (ex.: empréstimos subordinados sem intenção de liquidação, ações preferenciais): o prejuízo excedente é alocado a esses componentes na **ordem inversa de preferência na liquidação (*seniority*)** `(CPC 18, p. 85–86, 89)`.
   - Perdas além de zero (e passivo): **somente** são reconhecidas na extensão em que o investidor tiver incorrido em obrigações legais ou construtivas (avales, garantias, compromissos formais) ou efetuado desembolsos em nome da investida `(CPC 18, p. 86, 89)`.
   - Retomada do MEP: se a coligada voltar a apurar lucros, a investidora só retoma o reconhecimento de receitas de equivalência após a sua fatia nos lucros superar integralmente o saldo de perdas não reconhecidas `(CPC 18, p. 86)`.

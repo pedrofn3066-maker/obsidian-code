@@ -28,6 +28,43 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 12/11
+
+> [!calendar]- 📅 12/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 12/11 · Direito Financeiro · Treino de LRF pela /revisao R2 (estilo FCC, item ilustrativo, sem lastro de prova) — despesa total com pessoal: apurada pelo regime de competência, não de caixa
+> > O Diretor de Planejamento e Orçamento de um Estado da Federação foi consultado sobre a metodologia legal de apuração dos limites de gastos fixados pela Lei Complementar nº 101/2000 (Lei de Responsabilidade Fiscal – LRF). À luz da disciplina da Receita Corrente Líquida (RCL) e da despesa total com pessoal, é correto afirmar:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">A apuração da despesa total com pessoal dos entes federados adota estritamente o regime de caixa, computando-se os valores liquidados e pagos no mês de referência e nos 11 anteriores.</mark>
+> > (B) As parcelas das receitas tributárias estaduais repassadas aos Municípios por expressa determinação constitucional integram a base da Receita Corrente Líquida do respectivo Estado.
+> > (C) A apuração da Receita Corrente Líquida do Estado toma por base o somatório das receitas arrecadadas no exercício civil corrente, expurgadas as transferências voluntárias da União.
+> > (D) <mark style="background:#affad1">A despesa total com pessoal é calculada pelo regime de competência, somando-se a realizada no mês em referência com as dos 11 meses imediatamente anteriores.</mark>
+> > (E) As contribuições dos servidores para o custeio do regime próprio de previdência social são computadas como receita corrente disponível, sem dedução na apuração da RCL.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A despesa total com pessoal é apurada somando a realizada no ==mês em referência com as dos 11 meses anteriores==, e adota expressamente o ==regime de competência== (art. 18, § 2º, LRF). Dizer que adota o "regime de caixa" (A) é a pegadinha clássica da banca para induzir o candidato a pensar no momento do desembolso da folha.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Parâmetro | Como a LRF define | Onde a banca troca |
+> > > | --- | --- | --- |
+> > > | Período de apuração | mês de referência + 11 anteriores (móvel, 12 meses) | "exercício financeiro" ou "ano civil" |
+> > > | Regime contábil | **competência** (art. 18, § 2º) | "regime de caixa" |
+> > > | Deduções da RCL | transferências constitucionais/legais + RPPS + compensação previdenciária | "sem deduções" ou "inclui transferências aos Municípios" |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar "regime de competência" por "regime de caixa" na despesa com pessoal. Na RCL as receitas são arrecadadas (caixa), mas a despesa de pessoal obedece à competência.
+> >
+> > > [!tip] 💡 Macete
+> > > Pessoal é compromisso com quem trabalhou: se trabalhou no mês, a despesa é do mês (competência).
+> >
+> > > [!quote]- 📜 Texto literal — art. 18, § 2º, LC 101/2000
+> > > § 2º A despesa total com pessoal será apurada somando-se a realizada no mês em referência com as dos onze imediatamente anteriores, adotando-se o regime de competência.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]] (`MATERIAS/P1 - Direito Financeiro.md:1484`) · grifei em vermelho "competência"
+> > > **Fonte:** `MATERIAS/P1 - Direito Financeiro.md` (LC 101 Guruja, art. 18, § 2º).
+
 ### 08/11
 
 > [!calendar]- 📅 08/11/2026 (1 dúvida · clique para expandir)

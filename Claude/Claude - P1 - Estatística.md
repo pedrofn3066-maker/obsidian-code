@@ -8,6 +8,112 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 12/11
+
+> [!question]- 12/11/2026 · P1 - Estatística · Erro tipo I é rejeitar H0 verdadeira (análise enxuta do lote P16)
+> **Explicação do Tutor:**
+> Erro tipo I é o ==falso positivo==: rejeitar H0 quando ela é ==verdadeira==. O nome não vem da conclusão isolada, vem do cruzamento entre a **decisão** e o **estado real**: rejeitar + H0 verdadeira = tipo I (α); não rejeitar + H0 falsa = tipo II (β). "Não rejeitar H0 falsa" é o tipo II, não o I.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | H0 verdadeira | H0 falsa |
+> > | --- | --- | --- |
+> > | **Rejeitar H0** | Erro Tipo I (α) | decisão correta (potência) |
+> > | **Não rejeitar H0** | decisão correta | Erro Tipo II (β) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Estatística#Testes de Hipóteses]] — `MATERIAS/P1 - Estatística.md:620`
+
+> [!question]- 12/11/2026 · P1 - Estatística · Potência é 1 − β, não o p-valor (análise enxuta do lote P16)
+> **Explicação do Tutor:**
+> Potência é a chance de o teste ==acertar quando deve acusar==: rejeitar H0 quando ela é de fato ==falsa==, igual a ==1 − β==. Com potência 0,80, β = 0,20 — e β é o erro de **não rejeitar** H0 falsa. O ==p-valor== sai dos dados da amostra; ==α== é fixado antes de olhar a amostra. Quatro números que a banca troca de propósito.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Grandeza | O que mede |
+> > | --- | --- |
+> > | α | P(rejeitar H0 verdadeira) — fixado antes |
+> > | β | P(não rejeitar H0 falsa) |
+> > | potência | P(rejeitar H0 falsa) = 1 − β |
+> > | p-valor | P(resultado tão extremo quanto o observado, sob H0) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Estatística#Testes de Hipóteses]] — `MATERIAS/P1 - Estatística.md:629`
+
+### 12/11
+
+> [!question]- 12/11/2026 · P1 - Estatística · Erro tipo II, 2ª vez no dia (análise enxuta do lote P17)
+> **Explicação do Tutor:**
+> O erro se nomeia pelo par ==decisão + estado real==, nunca pelo que "deveria ter sido feito". Não rejeitar H0 + H0 falsa = ==erro tipo II (β)==. A letra que parecia certa ("a hipótese era falsa e ele deveria rejeitar") descreve a situação, mas o nome continua tipo II. Segunda ocorrência no mesmo dia: o nó é o mesmo do P16.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Decisão × realidade | Nome |
+> > | --- | --- |
+> > | Rejeitar H0, H0 verdadeira | Erro tipo I (α) |
+> > | Não rejeitar H0, H0 falsa | Erro tipo II (β) |
+> > | Rejeitar H0, H0 falsa | acerto (potência) |
+> > | Não rejeitar H0, H0 verdadeira | acerto (1 − α) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Estatística#Testes de Hipóteses]] — `MATERIAS/P1 - Estatística.md:621`
+
+### 12/11
+
+> [!question]- 12/11/2026 · P1 - Estatística · Poisson: média e variância iguais a λ (análise enxuta do lote P19)
+> **Explicação do Tutor:**
+> Na ==Poisson== os dois primeiros momentos coincidem: ==E(X) = V(X) = λ==. Não existe "média 5 e variância 0,2": isso seria a ==exponencial==, onde média = 1/λ e variância = 1/λ². E √5 é o desvio padrão (raiz da variância), não a variância.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Distribuição | E(X) | V(X) |
+> > | --- | --- | --- |
+> > | Poisson(λ) | λ | λ |
+> > | Exponencial(λ) | 1/λ | 1/λ² |
+> > | Binomial(n,p) | n·p | n·p·q |
+> >
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Estatística#Distribuições Discretas]] — `MATERIAS/P1 - Estatística.md:477` e `:510`
+
+### 12/11
+
+> [!question]- 12/11/2026 · P1 - Estatística · Sem reposição é hipergeométrica, não binomial (análise enxuta do lote P21)
+> **Explicação do Tutor:**
+> A pergunta que decide é a ==reposição==: sem repor, a chance muda a cada retirada e a distribuição é a ==hipergeométrica== (N população, S sucessos, n amostra). A letra que você marcou confundiu o ==tamanho da população== (N = 50) com o número de ensaios (n = 5).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Retirada | Distribuição |
+> > | --- | --- |
+> > | Com reposição / população infinita | binomial (n, p) |
+> > | Sem reposição, população finita | hipergeométrica (N, S, n) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Estatística#Distribuições Discretas]] — `MATERIAS/P1 - Estatística.md:476` e `:510`
+
+> [!question]- 12/11/2026 · P1 - Estatística · Binomial aproximada por Poisson (análise enxuta do lote P21)
+> **Explicação do Tutor:**
+> n ==muito grande== e p ==muito pequeno==, com λ = n·p: a binomial vira **Poisson** (aqui λ = 400 × 0,01 = 4). "Bastam os pedidos até o 4º erro" seria ==geométrica==, mas o enunciado pede o total de erros nos 400 pedidos, não a espera até o primeiro.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Pergunta do enunciado | Distribuição |
+> > | --- | --- |
+> > | Exatamente k eventos, n grande e p pequeno | Poisson (λ = n·p) |
+> > | Quantos ensaios até o 1º sucesso | geométrica |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Estatística#Distribuições Discretas]] — `MATERIAS/P1 - Estatística.md:494`
+
+### 12/11
+
+> [!question]- 12/11/2026 · P1 - Estatística · Valores equiprováveis é uniforme discreta (análise enxuta do lote P22)
+> **Explicação do Tutor:**
+> Um único sorteio em que cada valor de a a b tem a mesma chance é ==uniforme discreta== (P = 1/(b−a+1)). Chamou de binomial porque "8" apareceu no enunciado, mas binomial exige ==n tentativas independentes== com sucesso/fracasso — aqui há **um** sorteio, e o 8 é o intervalo, não o n.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Enunciado | Distribuição |
+> > | --- | --- |
+> > | Um sorteio, valores equiprováveis | uniforme discreta |
+> > | n tentativas independentes | binomial |
+> >
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Estatística#Distribuições Discretas]] — `MATERIAS/P1 - Estatística.md:478`
+
 ### 05/11
 
 > [!question]- 05/11/2026 · P1 - Estatística · Probabilidade por combinação sem reposição (análise enxuta do lote P10)

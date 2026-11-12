@@ -14,7 +14,48 @@ tags:
 
 ## 📈 Resumo das Discussões por Dia
 
-### Outubro 2026
+### Novembro 2026
+
+> [!calendar]- 📅 12/11/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P1 - Estatística|P1 - Estatística]]
+>   * **Assunto:** Testes de Hipóteses: erro tipo I é rejeitar H0 **verdadeira** (o "não rejeitar H0 falsa" é o tipo II) e potência = 1 − β, não p-valor (lote P16 da /slot S4, 1 de 3).
+>   * **Assunto:** Lote P17: não rejeitar H0 falsa é tipo II (2ª vez no dia); aumentar n sobe a potência sem mexer em α (chute certo); p-valor é a cauda sob H0 (2 de 3).
+>   * **Assunto:** Lote P18: as quatro esquinas da tabela (tipo I, tipo II e as duas decisões corretas), 3 de 3 com certeza.
+>   * **Assunto:** Item 2 do /slot S4 — Distribuições Discretas: binomial (np, npq), Poisson (média = variância = λ, trocado por 1/λ) e geométrica (ensaios até o 1º sucesso), tudo em chute (2 de 3).
+>   * **Assunto:** Lote P20: variância da Poisson = λ (σ = √λ), Poisson × exponencial (nº de eventos × tempo entre eles) e binomial do chute (np e npq), 3 de 3.
+>   * **Assunto:** Lote P21 (intermediário): sem reposição é hipergeométrica (confundiu N com n), binomial com n grande e p pequeno vira Poisson (λ = np) e E da hipergeométrica = n·S/N, 1 de 3.
+>   * **Assunto:** /aula da lupa "qual distribuição usar" + lote P22: uniforme discreta (sorteio equiprovável, não binomial), Poisson por taxa e binomial com reposição, 2 de 3.
+>   * **Ação:** Salvo em Claude - P1 - Estatística (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Financeiro|P1 - Direito Financeiro]]
+>   * **Assunto:** Despesa total com pessoal da LRF: apurada somando mês em referência e 11 anteriores pelo regime de competência, não de caixa (R2 da /revisao).
+>   * **Ação:** Salvo em Claude - P1 - Direito Financeiro (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
+>   * **Assunto:** MEP: prejuízo da coligada além do investimento para no zero, sem passivo a descoberto (essa é a regra da controlada); perda de influência significativa encerra o MEP na data e recicla o ORA na DRE; método de custo, dividendo em até 6 meses abate o investimento (lote P2 da /slot S2, 0 de 3).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** CPC 00: contrato executório — direito e obrigação como unidade de conta, sem ativo/passivo separados; só reconhece se oneroso (CPC 25); e receita é aumento de PL exceto aporte de detentor (lote P9).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** CPC 00: continuidade é premissa, não objetivo; com intenção de liquidar, a base das demonstrações muda e precisa ser descrita; e capital físico: ganho de reposição é ajuste de manutenção no PL, não lucro (lote P8).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** CPC 00: compensação vedada, salvo quando exigida ou expressamente permitida; comparabilidade não autoriza apresentação líquida (lote P7).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** CPC 00: consistência é o meio e comparabilidade é o objetivo (2ª vez, 21/10 e hoje); uniformidade não é o objetivo (rodada P6).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** CPC 02: conversão da controlada no exterior — capital social pela taxa histórica e lucros acumulados pela média (AAC = fechamento × histórica no capital; fechamento × média nos lucros); ponto de baixa evidência, sem PDF no cofre (rodada P5).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+
+>   * **Assunto:** Impairment: marca com vida útil indefinida não se amortiza — o valor contábil vai inteiro para o teste de recuperabilidade e a perda é de R$ 500.000 (Q12 do /caderno C10 CTBGA).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** Documentos no trânsito (Lei 6.537/73, art. 11, II, "b"): o 5% incide só sobre as mercadorias descritas nos documentos não exibidos, com mínimo de 5 UPF-RS, e a exibição posterior não afasta a multa (P11 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** Teto da multa formal (Lei 6.537/73, art. 11, § 3º)
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+
+>   * **Assunto:** Intangível: controle é requisito da definição — "pode ou não estar sob controle" derruba a alternativa; e a baixa de incobrável coberta pela PECLD não gera despesa nova (item combinado do /caderno C10 CTBGA).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Auditoria|P1 - Auditoria]]
+>   * **Assunto:** Objetivo da auditoria (aumentar o grau de confiança) × objetivos gerais do auditor (segurança razoável + relatório, NBC TA 200 item 11): a banca embaralha os dois nos dois sentidos; lote P24 da /slot S5, 2 de 3.
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
 
 > [!calendar]- 📅 11/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]

@@ -1,6 +1,6 @@
 ---
 tipo: agenda
-atualizado: 2026-11-11
+atualizado: 2026-11-12
 ---
 
 # Agenda
@@ -152,18 +152,17 @@ dv.table(["Matéria", "Última", "Próxima sessão"], linhas);
 
 ## Estatística
 
-**Headings:** [[P1 - Estatística#Medidas de Dispersão]] e [[P1 - Estatística#Probabilidade]] (Intersecção, Total, União) · **Caderno:** [[ERRO ESTATÍSTICA]] (bloco `13/10`, 3 entradas) · **Aula:** [[Claude - P1 - Estatística#13/10]]
+**Headings:** [[P1 - Estatística#Medidas de Dispersão]], [[P1 - Estatística#Probabilidade]], [[P1 - Estatística#Testes de Hipóteses]] e [[P1 - Estatística#Distribuições Discretas]] · **Caderno:** [[ERRO ESTATÍSTICA]] (blocos `12/11`, 7 entradas, e `13/10`, 3) · **Aula:** [[Claude - P1 - Estatística#12/11]]
 
 > [!todo] Próxima sessão
-> Abrir pela **fila de 14/10** (10 conceitos de Medidas de Dispersão e Probabilidade) para confirmar com outro ângulo, em especial **independentes × excludentes** e o **CV quando se soma uma constante**. Depois, **Juros Simples e Compostos** (5 provas IBAM, sem treino). Ainda sem treino: desvio médio e amplitude, probabilidade condicional, complementar, Bayes (a nota só tem o link do TEC), análise combinatória e áreas, e toda a Matemática Financeira (Descontos, SAC, Price, taxas, equivalência).
+> Abrir pelo **reconhecimento da distribuição pelo enunciado**, em pares (repõe × não repõe; total × espera × taxa; sorteio único × n tentativas), no iniciante até um lote limpo — é o único padrão que piorou em 12/11 (3 erros). Depois, **estatística de teste Z × t** e **teste para proporção**. Ainda sem treino: Bernoulli, variância da hipergeométrica, estatística de teste, e a parte antiga (desvio médio e amplitude, probabilidade condicional, complementar, Bayes, análise combinatória e áreas, e toda a Matemática Financeira).
 
-> [!info]- Desempenho na `/aula` de 13/10 (lotes 21 a 25, 12 de 15)
-> Lotes: 2/3, 3/3, 2/3, 2/3, 3/3.
-> - **Regra das medidas absolutas aplicada ao CV (1, reincidência do caderno de 25/09):** soma de constante não altera variância nem desvio padrão, mas altera o CV. Voltou certo depois.
-> - **Independentes × excludentes (2):** trocou a conta de um caso pela do outro nas duas direções (1 − P(A) − P(B) em independentes; o produto em excludentes). Resolvido no lote 25 com o quadro de revisão.
-> - **Marcação (1):** no item 2 do lote 21 a conta estava certa e a letra marcada foi outra.
-> - **Funcionou:** transformação linear `Y = aX + b`, variância populacional, probabilidade sem reposição com dois caminhos, probabilidade total, interseção encadeada e união de três eventos.
-> - **Quadro útil:** independentes multiplicam (∩ = P(A)·P(B)); excludentes somam (∩ = 0); P(nenhum) = 1 − P(A∪B).
+> [!info]- Desempenho na `/aula` de 12/11 (lotes P16 a P22, 14 de 21)
+> Lotes: 1/3, 2/3, 3/3, 2/3, 3/3, 1/3, 2/3.
+> - **Escolher a distribuição pelo enunciado (3 erros, todos de 12/11):** confundiu N (população) com n (ensaios), chamou de geométrica uma contagem total e de binomial um sorteio único equiprovável. Não fechou — volta primeiro.
+> - **Os quatro números do teste (3 erros: P16 ×2 e P17):** tipo I × tipo II trocado e potência confundida com p-valor. Resolvido no P18 (3/3, tudo com certeza).
+> - **Calibração da sessão:** certeza 7/7, sem marca 4/7, chute 3/7 — zero ilusão de saber.
+> - **Funcionou:** as quatro esquinas do tipo I/II, p-valor, E/V da binomial, Poisson (E = V = λ), Poisson × exponencial, desvio padrão da Poisson, E da hipergeométrica e binomial com reposição.
 
 ## Tecnologia da Informação (Segurança da informação)
 
@@ -259,13 +258,15 @@ dv.table(["Matéria", "Última", "Próxima sessão"], linhas);
 
 ## Legislação Tributária Estadual do RS (Lei 6.537/73: infrações e penalidades)
 
-**Treinado:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] (29/10, arts. 1º a 10 e art. 11, incisos I e II e §§ 2º e 3º: classificação das infrações, multas, reduções, UPF-RS e documentos fiscais; 11/11, arts. 7º a 11, 13 a 15 e 138: grau da multa, § 2º do art. 9º, janela de 25%, divulgação de devedores, equidade e remisso) · **Caderno:** [[ERRO P2 - Legislação Tributária Estadual (RS)#11/11]] (1 entrada nova) · **Aula:** [[Claude - P2 - Legislação Tributária Estadual (RS)]]
+**Treinado:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] (29/10, arts. 1º a 10 e art. 11, incisos I e II e §§ 2º e 3º: classificação das infrações, multas, reduções, UPF-RS e documentos fiscais; 11/11, arts. 7º a 11, 13 a 15 e 138: grau da multa, § 2º do art. 9º, janela de 25%, divulgação de devedores, equidade e remisso; 12/11 (/slot S3, lotes P11 a P15), art. 11 II "b" e "d", §§ 2º e 3º, art. 10 § 5º, art. 13, arts. 1º a 6º e incisos V "a", "b" e "g": base do 5% no trânsito, teto de 75×, denúncia espontânea, coautoria, sanções e UPF-RS) · **Caderno:** [[ERRO P2 - Legislação Tributária Estadual (RS)#12/11]] (2 entradas novas) e [[ERRO P2 - Legislação Tributária Estadual (RS)#11/11]] · **Aula:** [[Claude - P2 - Legislação Tributária Estadual (RS)]]
 
 > [!todo] Próxima sessão
-> Abrir pelo **art. 11**, a tabela das infrações formais: o par "não emitir documento de saída não tributada ou isenta = **10% e mínimo de 30 UPF-RS**" (4 erros no mesmo ponto), a **UPF-RS do mês anterior ao da lavratura do Auto** e o **teto de 75× o mínimo**; e os documentos no trânsito (5% só dos não exibidos). Antes disso, revisar o que saiu de **chute** hoje: o 25% da infração formal (art. 10, § 5º) e o art. 13 (divulgação). **Ainda sem treino:** arts. 1º a 6º (denúncia espontânea, coautoria, sanções, UPF-RS) e a parte 2c do art. 11 (incisos V e VI).
+> Abrir pelo **art. 11, incisos III e IV** (escrituração e livros; guias informativas, EFD e Simples), o que ficou sem item no S3 de 12/11. Antes disso, a fila devolve **a base do 5% no trânsito** (II "b", errado em 12/11 e já certo no 2º ângulo) e o **teto de 75× o mínimo** (§ 3º, chute errado em 12/11) — os dois em ângulo novo, porque acerto após chute não confirma. Depois, confirmar os **acertos frágeis** de 12/11: o inciso V "b" (120% do imposto devido, mín. 100 UPF-RS) e o V "g" (qualquer pessoa, inclusive instituição financeira, 50 UPF-RS). **Ainda sem treino:** incisos I, III, IV e VI do art. 11, os arts. 14 e 15 (efeitos do remisso e cancelamento de inscrição) e o art. 12 (revogado).
 
-> [!info]- Desempenho (11/11, /aula)
-> **7 de 8** (88%) em 3 lotes: 3/3, 2/3 e 3/3. O único erro foi **troca de requisito por efeito**: li "crédito vencido" onde a lei exige "**inscrito em Dívida Ativa**" (art. 13) — o mesmo padrão do § 2º do art. 9º, de 29/10 e 05/11. Deram certo: grau da multa (40/60/100, inclusive privilegiada mesmo se qualificada), § 2º do art. 9º (IPVA, guia e confissão), 25% da formal, equidade do art. 138 e remisso. Calibração na sessão: certeza 1 de 1, sem marca 2 de 2, **chute 5 de 5** — reconhecimento ao ler, não domínio. Grifos vermelhos na nota (7977 e 7981).
+> [!info]- Desempenho (12/11, /slot S3)
+> **15 de 17 itens** (88%) em 5 lotes: P11 2/3, P12 3/4, P13 4/4, P14 3/3 e P15 3/3 (combinado, avançado). Os 2 erros foram de **grandeza, não de regra**: a **base** do 5% no trânsito (apliquei sobre o total da carga em vez dos documentos não exibidos) e o **multiplicador** do teto (100× no lugar de 75×, em chute). O primeiro fechou no mesmo dia, em ângulo novo.
+> Funcionou: o par 10%/30 UPF-RS de 4 erros (30/10 a 01/11) veio certo; a UPF-RS do mês anterior à lavratura; o 25% da formal combinado com a data da UPF no P15; e os arts. 1º a 6º de primeira, em território novo (4/4).
+> Calibração: **nenhuma ilusão de saber** (todos os `!` acertaram) e **3 acertos frágeis** (chute certo: coautoria; 120%/100 UPF; 50 UPF). Grifos vermelhos na nota (7766 e 7973, o teto de 75×).
 
 ## Legislação Tributária Estadual do RS (Lei 6.537/73: início do procedimento, lançamento, intimações e nulidades)
 

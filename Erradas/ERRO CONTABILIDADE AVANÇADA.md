@@ -11,6 +11,9 @@ tags:
 ---
 
 ## 🎯 Mapeamento de Pontos Cegos
+> [!example]- 🗺️ Mapa mental: Mapa de erros — repetidos e perigosos pelo peso
+> ![[Mapa de erros - repetidos e pesos (12-11).excalidraw]]
+
 - **CPC 23 (03/11):** com certeza, aplico a regra geral (política = retrospectiva, estimativa = prospectiva) nas exceções: dúvida entre as duas, erro imaterial não intencional e retroação impraticável. Primeiro pergunte: "é exceção?"
 - 
 
@@ -19,6 +22,275 @@ tags:
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 12/11
+
+> [!calendar]- 📅 12/11/2026 (10 dúvidas · clique para expandir)
+> > [!question]- 12/11 08:33 · Contabilidade Avançada · Treino de MEP (estilo FCC, item ilustrativo, sem lastro de prova) — prejuízo da coligada além do investimento para no zero e não vira provisão
+> > A investidora detém 40% de uma coligada, cujo investimento tem saldo de R$ 80.000. A cota-parte dela nos prejuízos do período é de R$ 120.000, e ela não prestou aval nem assumiu obrigação formal com a investida.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">reconhece perda de equivalência de R$ 80.000, zerando o investimento, e provisão de R$ 40.000 no passivo.</mark>
+> > (B) reconhece perda de R$ 120.000, deixando o investimento com saldo credor de R$ 40.000.
+> > (C) <mark style="background:#affad1">reconhece perda de R$ 80.000, sem passivo, e só retoma receitas de equivalência quando a cota-parte nos lucros superar as perdas não reconhecidas.</mark>
+> > (D) reconhece perda de R$ 40.000, mantendo R$ 40.000 no investimento.
+> > (E) não reconhece perda, porque prejuízo de coligada não transita pelo resultado da investidora.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Na ==coligada==, a perda de equivalência ==para quando o investimento zera==: o investidor não responde pelo que passa da participação e ==não nasce provisão no passivo==. Passivo só existe se a investidora tiver ==obrigação legal ou construtiva== (aval, garantia, compromisso formal) ou tiver pago em nome da investida. A retomada da equivalência só acontece quando a ==cota-parte nos lucros superar as perdas não reconhecidas== (CPC 18 R3, itens <span class="g-num">38</span> e <span class="g-num">39</span>).
+> > >
+> > > A alternativa A aplica a regra da ==controlada== (item <span class="g-num">39A</span>), em que a perda é reconhecida integralmente e gera passivo a descoberto.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Coligada (itens 38 e 39) | Controlada (item 39A) |
+> > > | --- | --- | --- |
+> > > | perda até zerar o investimento | reconhece | reconhece |
+> > > | perda além do investimento | não reconhece (fica em memória) | reconhece, com provisão no passivo |
+> > > | razão | responsabilidade limitada do sócio | espelhar o consolidado no balanço individual |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Generalizar "o MEP limita a perda ao valor contábil do investimento" para qualquer participação. O limite é regra de ==coligada e de empreendimento controlado em conjunto==; na controlada a perda é ilimitada e vira ==passivo a descoberto==. Você marcou justamente a regra da controlada.
+> >
+> > > [!quote]- 📜 Texto literal — CPC 18 (R3), itens 38 e 39
+> > > 38. Quando a participação do investidor nos prejuízos da coligada ou do empreendimento controlado em conjunto se igualar ou exceder o saldo contábil de sua participação na investida, o investidor deve descontinuar o reconhecimento de sua participação em perdas adicionais. (...)
+> > > 39. Após reduzir, até zero, o saldo contábil da participação do investidor, perdas adicionais devem ser consideradas, e um passivo deve ser reconhecido, somente na extensão em que o investidor tiver incorrido em obrigações legais ou construtivas (não formalizadas) ou tiver feito pagamentos em nome da investida. (...)
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5660`–`:5664`) · grifei em vermelho "descontinua o reconhecimento de perdas adicionais" (`:5661`)
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5659–5664` (CPC 18 R3, itens 38, 39 e 39A, p. 85–91)
+>
+> > [!question]- 12/11 08:34 · Contabilidade Avançada · Treino de MEP (estilo FCC, item ilustrativo, sem lastro de prova) — perdeu a influência significativa: o MEP acaba na data e o ORA vai para o resultado
+> > A investidora perde a influência significativa sobre a coligada e a participação remanescente passa a ser um ativo financeiro, mensurado pelo CPC 48. Nessa data, a investidora deve:
+> >
+> > (A) manter o valor contábil da participação e apenas divulgar o fato em nota explicativa.
+> > (B) <mark style="background:#affad1">mensurar a participação ao valor justo, reconhecer a diferença no resultado e reclassificar para o resultado o ORA acumulado relativo a esse investimento.</mark>
+> > (C) mensurar a participação ao valor justo e reconhecer a diferença em outros resultados abrangentes.
+> > (D) manter o ORA acumulado no PL, porque a investida não alienou os ativos que o originaram.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">continuar aplicando o MEP até a venda efetiva da participação remanescente.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O MEP ==acaba na data em que o investimento deixa de ser coligada==, não na data da venda (item <span class="g-num">22</span>). Nessa data, a fatia que sobra é mensurada pelo ==valor justo==, e a diferença entre esse valor e o valor contábil anterior vai para o ==resultado do período==. O ORA acumulado daquele investimento é ==reciclado para a DRE==, na mesma base que seria exigida se a investida tivesse alienado diretamente os ativos.
+> > >
+> > > C erra o destino da diferença (manda para ORA); D esquece a reciclagem obrigatória; E troca a data.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | O que o investimento vira | Norma aplicada |
+> > > | --- | --- |
+> > > | mantido para venda | CPC 31 |
+> > > | controlada | CPC 15 e CPC 36 |
+> > > | ativo financeiro | CPC 48: valor justo na data, diferença na DRE |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar a ==data==: o MEP não continua "até a venda", ele para quando a influência significativa termina. E não se pode deixar o ORA parado no PL: ele é reciclado para o resultado.
+> >
+> > > [!quote]- 📜 Texto literal — CPC 18 (R3), item 22
+> > > 22. A entidade deve descontinuar o uso do método da equivalência patrimonial a partir da data em que seu investimento deixar de ser coligada ou empreendimento controlado em conjunto, como segue: (a) se o investimento se tornar uma controlada, a entidade deve contabilizar seu investimento de acordo com o Pronunciamento Técnico CPC 15 e com o Pronunciamento Técnico CPC 36; (b) se a participação remanescente na antiga coligada ou empreendimento controlado em conjunto for um ativo financeiro, a entidade deve mensurar a participação remanescente ao valor justo (...) e reconhecer no resultado a diferença entre esse valor justo e o valor contábil anterior; (c) quando a entidade descontinuar o uso do método da equivalência patrimonial, a entidade deve contabilizar todos os montantes previamente reconhecidos em outros resultados abrangentes em relação àquele investimento na mesma base que seria exigida se a investida tivesse alienado diretamente os ativos ou passivos relacionados.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5631`–`:5635`) · grifei em vermelho "a partir da data em que o investimento deixar de ser coligada" (`:5631`)
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5630–5642` (CPC 18 R3, itens 20 e 22, p. 58–59)
+>
+> > [!question]- 12/11 08:35 · Contabilidade Avançada · Treino de MEP (estilo FCC, item ilustrativo, sem lastro de prova) — dividendo de participação avaliada pelo custo: até seis meses da compra, abate o investimento
+> > Pelo método de custo, a companhia recebeu dividendos de uma participação societária adquirida cinco meses antes, sem distribuição deliberada na data da compra. Esse recebimento deve ser registrado como:
+> >
+> > (A) receita de dividendos na DRE, qualquer que seja a data da aquisição.
+> > (B) <mark style="background:#affad1">redução do custo do investimento, porque a aquisição ocorreu há menos de seis meses.</mark>
+> > (C) redução do custo do investimento apenas se a distribuição já estivesse deliberada na compra.
+> > (D) outros resultados abrangentes, sem transitar pelo resultado do período.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">receita de dividendos na DRE, com contrapartida direta em caixa e sem efeito no investimento.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > No método de custo, o dividendo recebido ==até seis meses depois da aquisição== (ou já deliberado na compra) é devolução de parte do preço pago: reduz o custo do investimento e ==não passa pelo resultado==. Passado esse prazo, aí sim vira ==receita de dividendos na DRE==. São duas hipóteses independentes (prazo OU deliberação na compra), não uma só — por isso a C ("apenas se deliberada") erra (art. 416 do RIR/Decreto 9.580/2018).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Chamar todo dividendo de receita. O corte é o ==prazo de seis meses== da aquisição, que vem em OU com a hipótese de distribuição já deliberada na compra.
+> >
+> > > [!quote]- 📜 Texto literal — art. 416 do Decreto nº 9.580/2018 (RIR)
+> > > Art. 416. Os lucros ou os dividendos recebidos pela pessoa jurídica, em decorrência de participação societária avaliada pelo custo de aquisição, adquirida até seis meses antes da data da sua percepção, serão registrados pelo contribuinte como diminuição do valor do custo e não influenciarão as contas de resultado.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5498`–`:5500`) · grifei em vermelho "redução do custo do investimento" (`:5499`)
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5495–5512` (art. 183, III da Lei 6.404/76 e art. 416 do RIR, p. 6–10)
+>
+> > [!question]- 12/11 09:01 · Contabilidade Avançada · Treino de conversão de câmbio (estilo FCC, item ilustrativo, sem lastro de prova) — capital social pela taxa histórica e lucros acumulados pela média
+> > Na conversão das demonstrações de uma controlada no exterior, o capital social e os lucros acumulados são convertidos, respectivamente, pela taxa:
+> >
+> > (A) de fechamento e de fechamento.
+> > (B) <mark style="background:#affad1">histórica e média do período.</mark>
+> > (C) média do período e de fechamento.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">histórica e de fechamento.</mark>
+> > (E) de fechamento e histórica.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O ==capital social== entra pela taxa ==histórica== (a do dia da integralização) e os ==lucros acumulados== pela ==média do período==. O AAC nasce exatamente dessas diferenças: ==fechamento × histórica== no capital e ==fechamento × média== nos lucros acumulados (CPC 02, itens 39 a 47).
+> >
+> > > [!warning] ⚠️ Ponto de baixa evidência
+> > > A nota do cofre (`:5030`) traz "média" para os lucros acumulados, mas **não há PDF do CPC 02 no cofre** para confirmar o item. Sua marcação (fechamento) é a intuição usual de que item de PL vai pela taxa de fechamento. Confira no texto oficial antes de tratar como regra fechada; enquanto isso, este ponto volta com o rótulo de dúvida.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Ajustes de Conversão de Câmbio (CPC 02);]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5022`–`:5030`) · não grifei em vermelho: o dado está em dúvida entre a nota e a prática
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5022–5030` (CPC 02, itens 39 a 47 — sem PDF no cofre)
+>
+> > [!question]- 12/11 10:00 · Contabilidade Avançada · Treino de Estrutura Conceitual (estilo FCC, item ilustrativo, sem lastro de prova) — consistência é o meio, comparabilidade é o objetivo
+> > A consistência — uso dos mesmos métodos contábeis para os mesmos itens, de período a período e entre entidades — é:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">uma característica qualitativa de melhoria autônoma, ao lado da comparabilidade.</mark>
+> > (B) o objetivo da informação contábil, sendo a comparabilidade apenas o meio de alcançá-lo.
+> > (C) <mark style="background:#affad1">o meio para alcançar a comparabilidade, que é o objetivo.</mark>
+> > (D) um requisito de uniformidade absoluta entre entidades.
+> > (E) uma característica qualitativa fundamental, junto com a relevância.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > ==Comparabilidade é o objetivo==; ==consistência é o meio==. Usar os mesmos métodos para os mesmos itens serve para que o usuário consiga comparar; não é uma característica de melhoria independente nem exige uniformidade — tratar coisas diferentes como iguais, para parecer padronizado, ==não aumenta a comparabilidade== (CPC 00 R2, itens <span class="g-num">2.24</span> a <span class="g-num">2.29</span>).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC troca os papéis: chama a consistência de característica autônoma (como na A) ou de objetivo. E cuidado com a ==armadilha da uniformidade==: padronizar tudo não é comparar. Segunda vez que este conceito aparece no seu caderno (21/10 e agora).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#2. Características de Melhoria]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:309`–`:311`) · grifei em vermelho "consistência é o meio para atingi-lo" (`:310`)
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:309–311` e lupa `:328`–`:336` (CPC 00 R2, itens 2.24 a 2.29)
+>
+> > [!question]- 12/11 10:17 · Contabilidade Avançada · Treino de Estrutura Conceitual, compensação (estilo FCC, item ilustrativo, sem lastro de prova) — compensação vedada, salvo permissão expressa
+> > Sobre compensação e apresentação no CPC 00 (R2), é correto afirmar:
+> >
+> > (A) ativo e passivo devem ser compensados sempre que houver reciprocidade entre as partes.
+> > (B) <mark style="background:#affad1">ativo e passivo, ou receita e despesa, não devem ser compensados, salvo quando exigido ou expressamente permitido por pronunciamento específico.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">a compensação é permitida sempre que tornar a informação mais comparável entre períodos.</mark>
+> > (D) todas as receitas e despesas devem transitar por outros resultados abrangentes, para evitar compensação na DRE.
+> > (E) a compensação é vedada de forma absoluta, sem qualquer exceção.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A regra é ==vedar a compensação== de ativo com passivo e de receita com despesa, porque compensar agrupa itens não correlatos e oculta a posição financeira e a solvência. A vedação ==não é absoluta==: cai quando o pronunciamento específico ==exige ou permite expressamente== a apresentação líquida (ex.: saldo de ICMS a recuperar com ICMS a recolher). ==Comparabilidade não autoriza compensar== — ela é característica da informação, não permissão de apresentação líquida (CPC 00 R2, item <span class="g-num">7.7</span>).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A letra C é o distrator elegante: pega uma característica qualitativa (comparabilidade) e a transforma em autorização. A letra E erra pelo outro lado, pelo "absoluta". O corte é ==exigido ou expressamente permitido==.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Capítulo 7: Apresentação e Divulgação]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:456`–`:458`) · grifei em vermelho "a menos que exigido ou expressamente permitido" (`:457`)
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:456–458` (CPC 00 R2, item 7.7, c/c CPC 26)
+>
+> > [!question]- 12/11 10:30 · Contabilidade Avançada · Treino de Estrutura Conceitual, continuidade (estilo FCC, item ilustrativo, sem lastro de prova) — intenção de liquidar muda a base das demonstrações
+> > A administração tem intenção de entrar em liquidação. As demonstrações contábeis devem ser preparadas:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">na mesma base de continuidade, com divulgação em nota explicativa.</mark>
+> > (B) <mark style="background:#affad1">em base diferente, como preços de saída ou valores de liquidação, com descrição expressa da base adotada.</mark>
+> > (C) pelo regime de caixa, por ser a liquidação um evento de caixa.
+> > (D) a valor justo, conforme o CPC 46, em qualquer hipótese.
+> > (E) somente depois da assembleia que aprovar a dissolução da sociedade.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A continuidade operacional é ==premissa==, não objetivo: presume que a entidade vai operar no futuro previsível. Se há intenção ou necessidade de liquidar, a premissa cai e as demonstrações vão para ==base diferente== (preços de saída, valores de liquidação), e a base adotada tem de ser ==descrita expressamente== (CPC 00 R2, item <span class="g-num">3.9</span>).
+> > >
+> > > A letra A erra por manter a premissa que já não vale, mesmo com nota explicativa; a C confunde base de mensuração com regime de caixa.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Continuidade é ==premissa subjacente==, e o objetivo central do relatório é outro (informação útil a investidores e credores). Confundir os dois leva a aceitar a letra A: "continua tudo igual, só divulga".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Capítulo 3: Demonstrações Contábeis e a Entidade que Reporta]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:347`–`:349`) · grifei em vermelho "em **base diferente**" (`:349`)
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:347–349` (CPC 00 R2, item 3.9)
+>
+> > [!question]- 12/11 10:30 · Contabilidade Avançada · Treino de Estrutura Conceitual, contrato executório (estilo FCC, item ilustrativo, sem lastro de prova) — contrato executório é unidade de conta e só entra se oneroso
+> > Sobre o contrato executório, o CPC 00 (R2) estabelece que ele:
+> >
+> > (A) é reconhecido no balanço pelo valor justo desde a data da assinatura.
+> > (B) <mark style="background:#affad1">gera um direito e uma obrigação que atuam como uma única unidade de conta e só é reconhecido no balanço se o contrato se tornar oneroso.</mark>
+> > (C) é reconhecido como ativo e passivo separados, pelos valores contratados.
+> > (D) não pode produzir qualquer efeito contábil, em nenhuma hipótese.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">é reconhecido como receita antecipada no passivo, pelo prazo do contrato.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Contrato executório é o que ==ninguém cumpriu ainda== (ou ambos cumpriram em igual extensão): direito e obrigação estão tão ligados que formam ==uma única unidade de conta==. Por isso não se reconhece ativo de um lado e passivo do outro — o direito ainda não é ==recurso econômico presente== na entidade. Só entra no balanço quando o contrato se torna ==oneroso==, e aí pela provisão do CPC 25 (CPC 00 R2, itens <span class="g-num">4.56</span> a <span class="g-num">4.58</span>).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Momento | Efeito contábil |
+> > > | --- | --- |
+> > > | contrato assinado, nada entregue nem pago | nada no balanço |
+> > > | uma das partes cumpriu | nasce ativo ou passivo pela parte cumprida |
+> > > | contrato vira oneroso | provisão (CPC 25) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reconhecer **ativo e passivo separados** pelos valores contratados (letra C) é o erro clássico: transforma expectativa em direito presente. E a letra E inventa uma "receita antecipada" que não existe para contrato executório.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#1. Definições Modernizadas do CPC 00 (R2)]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:395`–`:397`) · grifei em vermelho "como uma única unidade de conta" (`:397`)
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:395–397` (CPC 00 R2, itens 4.56 a 4.58)
+>
+> > [!question]- 12/11 11:18 · Contabilidade Avançada · Treino de impairment de intangível (estilo FCC, item ilustrativo, sem lastro de prova) — vida útil indefinida não se amortiza, só faz o teste
+> > Uma marca adquirida por R$ 7.500.000,00 tem vida útil indefinida. No teste, o valor justo líquido das despesas de venda é R$ 6.500.000,00 e o valor em uso é R$ 7.000.000,00. Sobre o tratamento contábil, está correta:
+> >
+> > (A) <mark style="background:#affad1">A marca não é amortizada e reconhece-se perda de R$ 500.000,00.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">A marca é amortizada pela vida útil remanescente e reconhece-se perda de R$ 500.000,00.</mark>
+> > (C) A marca não é amortizada e reconhece-se perda de R$ 1.000.000,00.
+> > (D) A marca é reavaliada para R$ 7.000.000,00 e não se reconhece perda.
+> > (E) A marca é mantida por R$ 7.500.000,00, pois o valor em uso supera o valor justo.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > <mark style="background:#fff88f">Intangível com vida útil indefinida não é amortizado: o valor contábil vai inteiro para o teste de recuperabilidade</mark>, comparado com o valor recuperável — o ==maior== entre o valor em uso e o valor justo líquido das despesas de venda. Aqui: valor contábil 7.500.000; recuperável = maior entre 6.500.000 e 7.000.000 = 7.000.000; perda = <span class="g-num">500.000</span>.
+> >
+> > > [!example]- 🧩 Quadro — por que a B atrai
+> > > | Alt. | O que fez | Erro |
+> > > | --- | --- | --- |
+> > > | **A — perda de 500.000, sem amortizar** | 7.500.000 − 7.000.000 | correto: vida indefinida não amortiza |
+> > > | **B — perda de 500.000, amortizando** | acerta o número, mas cria quota de amortização | vida útil indefinida não se amortiza (foi o seu erro) |
+> > > | **C — perda de 1.000.000** | usa o valor justo (6.500.000) como recuperável | recuperável é o maior, não o menor |
+> > > | **D — reavalia para 7.000.000** | trata o teste como reavaliação | o teste reduz ou mantém; não sobe o ativo |
+> > > | **E — mantém 7.500.000** | ignora a comparação | contábil 7.500.000 > recuperável 7.000.000 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Duas alternativas com o **mesmo número** (500.000) e regimes diferentes: a FCC deixa você acertar a conta e errar a regra. "Vida útil indefinida" é o gatilho para ==não amortizar== e testar todo ano; o número certo não salva a alternativa.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Intangível (CPC 04);]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2881`–`:2892`) · grifei em vermelho "NÃO é amortizado" (`:2884`)
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2881–2892` (CPC 04, vida útil definida × indefinida) e `:2269` (valor recuperável = maior)
+>
+> > [!question]- 12/11 12:00 · Contabilidade Avançada · Treino de definição de intangível × baixa de PECLD (estilo FCC, item ilustrativo, sem lastro de prova) — controle é requisito do intangível
+> > Sobre ativos intangíveis e a baixa de créditos incobráveis, está correta:
+> >
+> > (A) <mark style="background:#affad1">A baixa de um cliente incobrável coberto pela PECLD debita a PECLD e credita Clientes, sem despesa nova e sem alterar o ativo líquido.</mark>
+> > (B) A baixa de um cliente incobrável coberto pela PECLD reconhece despesa com perdas no resultado do período.
+> > (C) O intangível é ativo monetário, identificável e sem substância física, controlado pela entidade.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">O intangível é ativo não monetário, identificável e sem substância física, que pode ou não estar sob controle da entidade.</mark>
+> > (E) O intangível é ativo não monetário e com substância física, sempre separável do negócio.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Duas regras no mesmo item. (1) A ==baixa de incobrável== usa a provisão já constituída: `D PECLD / C Clientes`; não há despesa nova e o ativo líquido não muda — a despesa foi reconhecida na constituição. (2) O intangível é ativo não monetário, identificável, sem substância física **e controlado**: controle é ==requisito== (CPC 04, item 13), não opcional. A D troca isso por "pode ou não estar sob controle" e cai.
+> >
+> > > [!example]- 🧩 Quadro — um adjetivo por alternativa
+> > > | Alt. | O que afirmou | Erro |
+> > > | --- | --- | --- |
+> > > | **A — PECLD** | D PECLD / C Clientes | correto |
+> > > | **B — despesa nova** | perda no resultado na baixa | a despesa já foi reconhecida na constituição |
+> > > | **C — monetário** | troca a natureza do intangível | intangível é não monetário |
+> > > | **D — controle facultativo** | "pode ou não estar sob controle" | controle é requisito (foi o seu erro) |
+> > > | **E — com substância física** | troca a natureza | intangível não tem substância física |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC junta duas regras e troca **um adjetivo** em cada: "monetário" × "não monetário", "controlado" × "pode ou não estar sob controle". Basta o adjetivo para derrubar a alternativa — a definição tem quatro traços, e todos são cumulativos.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Intangível (CPC 04);]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2810`–`:2827`) · grifei em vermelho "Poder de obter os benefícios econômicos futuros" (`:2820`)
+> > > [[P2 - Contabilidade Avançada e de Custos#- Perda Estimada com Crédito de Liquidação Duvidosa (PECLD);]] (`:2174`–`:2179`) · grifei em vermelho "não uma despesa nova" (`:2179`)
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2810–2827` (CPC 04, definição e controle) e `:2179` (baixa com PECLD)
 
 ### 11/11
 

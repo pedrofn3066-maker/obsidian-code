@@ -11,14 +11,203 @@ tags:
 ---
 
 ## 🎯 Mapeamento de Pontos Cegos
+
+> [!example]- 🗺️ Mapa mental: Estatística — meus erros mais comuns
+> ![[Mapa de erros - Estatística (padrões).excalidraw]]
+
 - **Matéria inteiramente nova** — primeiro caderno de Estatística (C02, 25/09/2026): 6 erros em 5 assuntos diferentes, todos dentro de Medidas de Dispersão (desvio em relação à média, desvio médio, variância/desvio padrão, coeficiente de variação, propriedades). Faz tempo que não revisa Estatística — o bloco inteiro precisa de reforço, não só um ponto isolado.
 - **Propriedades das Medidas de Dispersão — 2 erros no caderno C02 (25/09/2026):** não aplicou corretamente que somar/subtrair constante não altera variância nem desvio padrão (grupos deslocados) e errou o sistema para achar `a` e `b` de uma transformação linear `Y = aX + b`. Padrão: sabe a regra de cor, mas trava ao aplicá-la num problema com números.
 
+- **Erro tipo I × erro tipo II — 2 erros em 12/11** (lotes P16 e P17, /slot S4): nas duas vezes chamou de tipo I a situação "não rejeitar H0 falsa", que é o **tipo II**. O nó não é decorar a definição, é cruzar **decisão × estado real**; a banca escreve o caso como narrativa para não dar a pista do verbo.
+- **Escolher a distribuição pelo enunciado — 3 erros em 12/11** (lotes P21 e P22, /slot S4): chamou de binomial um sorteio **sem reposição** (confundiu o tamanho da população N com o número de ensaios n), de geométrica uma **contagem total** de eventos e de binomial um **único sorteio equiprovável** (que é uniforme discreta). Ordem de decisão: "tem n fixo?" → "repõe?" → "é total de eventos, espera até o 1º, taxa por intervalo, ou um só sorteio equiprovável?".
 ---
 
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 12/11
+
+> [!calendar]- 📅 12/11/2026 (7 dúvidas · clique para expandir)
+> > [!question]- 12/11 12:40 · Estatística · Treino de Testes de Hipóteses (estilo FCC, item ilustrativo, sem lastro de prova) — erro tipo I é rejeitar H0 verdadeira
+> > Em um teste sobre o efeito de uma campanha de cobrança na inadimplência, cometer o **erro do tipo I** significa:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">não rejeitar a hipótese nula quando ela é falsa, mantendo uma campanha que não funcionou.</mark>
+> > (B) <mark style="background:#affad1">rejeitar a hipótese nula quando ela é verdadeira, concluindo que a campanha reduziu a inadimplência quando ela não produziu efeito algum.</mark>
+> > (C) rejeitar a hipótese alternativa quando ela é verdadeira, mantendo a campanha sem efeito.
+> > (D) fixar o nível de significância depois de observar os dados da amostra.
+> > (E) calcular o p-valor com o sinal da estatística de teste invertido.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O erro tipo I é o **falso positivo**: rejeitar H0 (afirmar que o efeito existe) quando ela é ==verdadeira==. A tabela dos dois erros cruza a **decisão** com o **estado real do mundo**, não com o que se gostaria que fosse: rejeitar H0 verdadeira é tipo I (α); não rejeitar H0 falsa é tipo II (β). A (A) descreve exatamente o tipo II — é o erro do outro lado da tabela.
+> >
+> > > [!example]- 🧩 Quadro de confronto
+> > > | | H0 verdadeira | H0 falsa |
+> > > | --- | --- | --- |
+> > > | **Rejeitar H0** | <mark style="background:#fff88f">Erro Tipo I (α)</mark> | decisão correta = potência (1 − β) |
+> > > | **Não rejeitar H0** | decisão correta | Erro Tipo II (β) |
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Estatística#Testes de Hipóteses]] — tabela dos dois erros na linha 620; α e β na 628-629.
+> > > **Fonte:** `MATERIAS/P1 - Estatística.md:620`; PDF-fonte não localizado, baseado só na nota.
+>
+> > [!question]- 12/11 12:45 · Estatística · Treino de Testes de Hipóteses (estilo FCC, item ilustrativo, sem lastro de prova) — potência do teste é 1 − β
+> > Um teste de hipóteses tem potência igual a 0,80. Isso significa que:
+> >
+> > (A) <mark style="background:#affad1">há 80% de probabilidade de rejeitar a hipótese nula quando ela é de fato falsa.</mark>
+> > (B) há 80% de probabilidade de rejeitar a hipótese nula quando ela é verdadeira.
+> > (C) há 80% de probabilidade de não rejeitar a hipótese nula quando ela é verdadeira.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">o p-valor do teste é 0,20.</mark>
+> > (E) o nível de significância adotado é de 20%.
+> >
+> > **Marquei:** 🟥 D (chute) · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A potência é a chance de o teste **acertar quando deve acusar**: rejeitar H0 quando ela é de fato ==falsa==, e vale ==1 − β==. Com potência 0,80, β = 0,20 — mas β é o erro do **outro** lado (não rejeitar H0 falsa). O p-valor da (D) não é uma probabilidade de erro prefixada: ele se calcula com os dados de uma amostra concreta, e a (E) troca potência por nível de significância (α), que é fixado antes de olhar a amostra.
+> >
+> > > [!example]- 🧩 Quadro de confronto
+> > > | Grandeza | O que mede | Valor no item |
+> > > | --- | --- | --- |
+> > > | α | P(rejeitar H0 verdadeira) — fixado antes | não é 0,20 |
+> > > | β | P(não rejeitar H0 falsa) | 0,20 |
+> > > | potência | P(rejeitar H0 falsa) = 1 − β | <mark style="background:#fff88f">0,80</mark> |
+> > > | p-valor | P(resultado tão extremo quanto o observado, sob H0) | calculado com a amostra, não prefixado |
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Estatística#Testes de Hipóteses]] — β e potência na linha 629.
+> > > **Fonte:** `MATERIAS/P1 - Estatística.md:629`; PDF-fonte não localizado, baseado só na nota.
+>
+> > [!question]- 12/11 13:05 · Estatística · Treino de Testes de Hipóteses (estilo FCC, item ilustrativo, sem lastro de prova) — não rejeitar H0 falsa é erro tipo II (2ª vez no dia)
+> > Um auditor testa se o tempo médio de resposta de um sistema é igual a 2 segundos. Os dados **não permitem rejeitar** H0, e ele conclui que o sistema está dentro do padrão — mas, na verdade, o tempo médio é **maior** que 2 segundos. Nessa situação, ele cometeu:
+> >
+> > (A) erro do tipo I, porque deixou de rejeitar uma hipótese que era verdadeira.
+> > (B) <mark style="background:#affad1">erro do tipo II, porque não rejeitou uma hipótese nula que era falsa.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">erro do tipo I, porque a hipótese nula era falsa e ele deveria tê-la rejeitado.</mark>
+> > (D) erro do tipo II, porque rejeitou a hipótese nula sendo ela verdadeira.
+> > (E) nenhum erro, porque "não rejeitar H0" e "aceitar H0" são a mesma coisa.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O erro **não é nomeado pelo que "deveria ter sido feito"**, e sim pelo par (decisão tomada + estado real). Decisão: ==não rejeitar== H0. Estado real: H0 é ==falsa==. Esse cruzamento é o **erro tipo II (β)**. A letra C parece certa porque "a hipótese era falsa e ele deveria rejeitar" é verdade em conteúdo, mas o nome do erro continua sendo tipo II — renomear não muda o canto da tabela.
+> >
+> > > [!example]- 🧩 Quadro de confronto
+> > > | O que aconteceu no caso | Nome | Probabilidade |
+> > > | --- | --- | --- |
+> > > | Rejeitar H0 e H0 verdadeira | Erro tipo I | α |
+> > > | <mark style="background:#fff88f">Não rejeitar H0 e H0 falsa</mark> | Erro tipo II | β |
+> > > | Rejeitar H0 e H0 falsa | acerto | potência (1 − β) |
+> > > | Não rejeitar H0 e H0 verdadeira | acerto | 1 − α |
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Estatística#Testes de Hipóteses]] — tabela dos dois erros (linha 621) e a lupa "um teste de hipóteses inteiro" (linha 658).
+> > > **Fonte:** `MATERIAS/P1 - Estatística.md:621`; PDF-fonte não localizado, baseado só na nota.
+>
+> > [!question]- 12/11 13:20 · Estatística · Treino de Distribuições Discretas (estilo FCC, item ilustrativo, sem lastro de prova) — Poisson: média e variância iguais a λ
+> > O número de chamadas por minuto recebidas em uma central segue distribuição de **Poisson** com λ = 5. A média e a variância desse número de chamadas são, respectivamente:
+> >
+> > (A) 5 e √5.
+> > (B) <mark style="background:#affad1">5 e 5.</mark>
+> > (C) 5 e 25.
+> > (D) √5 e 5.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">5 e 1/5.</mark>
+> >
+> > **Marquei:** 🟥 E (chute) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Na Poisson, ==média = variância = λ==. Com λ = 5, os dois valem 5. A (E) 5 e 1/5 mistura Poisson com a **exponencial**, onde a média é 1/λ e a variância é 1/λ²; a (C) 25 troca λ pela variância e a (A)/(D) usam a raiz no lugar do λ — √5 é o **desvio padrão** na Poisson, não a variância.
+> >
+> > > [!example]- 🧩 Quadro de confronto
+> > > | Distribuição | E(X) | V(X) |
+> > > | --- | --- | --- |
+> > > | Poisson(λ) | <mark style="background:#fff88f">λ</mark> | <mark style="background:#fff88f">λ</mark> |
+> > > | Exponencial(λ) | 1/λ | 1/λ² |
+> > > | Binomial(n,p) | n·p | n·p·q |
+> > > | Geométrica(p) | 1/p | q/p² |
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Estatística#Distribuições Discretas]] — tabela das distribuições (linha 477) e a lupa "o erro clássico" (linha 510).
+> > > **Fonte:** `MATERIAS/P1 - Estatística.md:477` e `:510`; PDF-fonte não localizado, baseado só na nota.
+>
+> > [!question]- 12/11 13:30 · Estatística · Treino de Distribuições Discretas (estilo FCC, item ilustrativo, sem lastro de prova) — sem reposição de população finita é hipergeométrica
+> > Um lote tem 50 peças, das quais 10 são defeituosas. Retiram-se **5 peças sem reposição** e conta-se o número de defeituosas na amostra. A distribuição dessa contagem é:
+> >
+> > (A) binomial, porque cada peça é sucesso ou fracasso.
+> > (B) <mark style="background:#affad1">hipergeométrica, porque a retirada é sem reposição e a população é finita.</mark>
+> > (C) de Poisson, porque defeito é um evento raro.
+> > (D) geométrica, porque interessa o número de retiradas até o primeiro defeito.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">binomial com n = 50 e p = 0,2, porque o lote tem 50 peças.</mark>
+> >
+> > **Marquei:** 🟥 E (chute) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A pergunta que decide é a ==reposição==: com reposição (ou população infinita) → **binomial**; **sem reposição** de população finita → ==hipergeométrica==. Aqui o lote é finito (50) e a retirada não repõe, então a probabilidade de defeito muda a cada peça retirada. A (E) é a armadilha do tamanho: n = 50 é o **tamanho da população (N)**, não o número de ensaios (n = 5).
+> >
+> > > [!example]- 🧩 Quadro de confronto
+> > > | Retirada | Distribuição | Parâmetros |
+> > > | --- | --- | --- |
+> > > | Com reposição / população infinita | binomial | n (ensaios), p |
+> > > | <mark style="background:#fff88f">Sem reposição, população finita</mark> | hipergeométrica | N, S (sucessos), n |
+> > > | Taxa por intervalo, sem n | Poisson | λ |
+> > > | Até o 1º sucesso | geométrica | p |
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Estatística#Distribuições Discretas]] — tabela das distribuições (linha 476) e a lupa "o erro clássico" (linha 510).
+> > > **Fonte:** `MATERIAS/P1 - Estatística.md:476` e `:510`; PDF-fonte não localizado, baseado só na nota.
+>
+> > [!question]- 12/11 13:32 · Estatística · Treino de Distribuições Discretas (estilo FCC, item ilustrativo, sem lastro de prova) — n grande e p pequeno: binomial aproximada por Poisson
+> > Uma empresa registra 400 pedidos, e cada pedido tem 1% de chance de erro, de forma independente. Para calcular a probabilidade de **exatamente 4** pedidos com erro, o caminho mais adequado é:
+> >
+> > (A) <mark style="background:#affad1">Poisson com λ = 4, que aproxima bem uma binomial de n grande e p pequeno.</mark>
+> > (B) hipergeométrica, porque os 400 pedidos formam uma população finita.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">geométrica, porque bastam os pedidos até o 4º erro.</mark>
+> > (D) binomial com p = 4, já que a média de erros é 4.
+> > (E) uniforme discreta, porque todos os números de 0 a 4 são igualmente prováveis.
+> >
+> > **Marquei:** 🟥 C (chute) · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Quando n é ==muito grande== e p é ==muito pequeno== com ==n·p = λ== constante, a binomial se aproxima da **Poisson**: aqui λ = 400 × 0,01 = 4. A (C) troca "até o 1º sucesso" (geométrica) por "exatamente 4 erros no total" (contagem num intervalo/população fixa) — e a (D) usa a média como se fosse probabilidade.
+> >
+> > > [!example]- 🧩 Quadro de confronto
+> > > | O que o enunciado pede | Distribuição |
+> > > | --- | --- |
+> > > | Exatamente k eventos, n grande e p pequeno | <mark style="background:#fff88f">Poisson com λ = n·p</mark> |
+> > > | Quantos ensaios até o 1º sucesso | geométrica |
+> > > | Contagem com n fixo e p constante, sem reposição | hipergeométrica |
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Estatística#Distribuições Discretas]] — "Poisson como limite da Binomial" na linha 494.
+> > > **Fonte:** `MATERIAS/P1 - Estatística.md:494`; PDF-fonte não localizado, baseado só na nota.
+>
+> > [!question]- 12/11 13:42 · Estatística · Treino de Distribuições Discretas (estilo FCC, item ilustrativo, sem lastro de prova) — valores equiprováveis é uniforme discreta
+> > Uma urna tem bolas numeradas de 1 a 8, e sorteia-se uma única bola. Sendo X o número sorteado, a distribuição de X é:
+> >
+> > (A) <mark style="background:#affad1">uniforme discreta.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">binomial com n = 8.</mark>
+> > (C) de Poisson com λ = 8.
+> > (D) geométrica.
+> > (E) hipergeométrica.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Quando **todos os valores de a a b são ==igualmente prováveis==**, a distribuição é a ==uniforme discreta== — um único sorteio, cada resultado com probabilidade 1/(b−a+1) = 1/8. A (B) é a armadilha: binomial exige **n tentativas independentes com sucesso/fracasso**, e aqui há **um** sorteio, não 8.
+> >
+> > > [!example]- 🧩 Quadro de confronto
+> > > | Enunciado | Distribuição |
+> > > | --- | --- |
+> > > | Um sorteio, valores de a a b igualmente prováveis | <mark style="background:#fff88f">uniforme discreta</mark> |
+> > > | n tentativas independentes, sucesso/fracasso | binomial |
+> > > | Contagem por intervalo, sem n | Poisson |
+> > > | Tentativas até o 1º sucesso | geométrica |
+> > > | Amostra sem reposição de população finita | hipergeométrica |
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Estatística#Distribuições Discretas]] — tabela das distribuições, linha da uniforme discreta (478).
+> > > **Fonte:** `MATERIAS/P1 - Estatística.md:478`; PDF-fonte não localizado, baseado só na nota.
 
 ### 05/11
 

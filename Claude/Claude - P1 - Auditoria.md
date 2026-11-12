@@ -175,3 +175,18 @@ tags:
 >
 > > [!info] 🔗 Na matéria
 > > [[P1 - Auditoria#2. AJUSTE SINIEF Nº 02/2009 — EFD]]
+
+### 12/11
+
+> [!question]- 12/11/2026 · P1 - Auditoria · Objetivo da auditoria × objetivos gerais do auditor (análise enxuta do lote P24)
+> **Explicação do Tutor:**
+> O ==objetivo da auditoria== é **aumentar o grau de confiança** dos usuários nas demonstrações. Os ==objetivos gerais do auditor== (NBC TA 200, item 11) são dois: obter ==segurança razoável== de que as demonstrações, como um todo, estão livres de distorção relevante, **por fraude ou erro**, e ==apresentar relatório== com base nas evidências. A banca embaralha os dois nos dois sentidos.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Conceito | O que é |
+> > | --- | --- |
+> > | Objetivo da auditoria | aumentar o grau de confiança dos usuários |
+> > | Objetivos gerais do auditor | segurança razoável (fraude ou erro) + relatório sobre as demonstrações |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#Normas Profissionais do Auditor Independente;]] — `MATERIAS/P1 - Auditoria.md:61` · grifado em vermelho

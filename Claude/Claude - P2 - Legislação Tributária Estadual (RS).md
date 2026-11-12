@@ -8,6 +8,43 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 12/11
+
+> [!question]- 12/11/2026 · Legislação Tributária Estadual (RS) · Documentos no trânsito: 5% só dos não exibidos (aula P11)
+> **Pergunta:** qual é o valor-base da multa quando o contribuinte exibe só parte dos documentos no trânsito?
+>
+> **Explicação do Tutor:**
+> A base do 5% é ==só o que faltou exibir==: a lei manda calcular sobre as mercadorias <span class="g-cond">descritas nos documentos que não foram, desde logo, exibidos</span>, não sobre a carga inteira. A exibição posterior dos restantes ==não apaga a infração==, porque a multa pune a falta no momento da conferência. Mínimo de 5 UPF-RS.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ponto | Regra |
+> > | --- | --- |
+> > | base do 5% | mercadorias dos documentos não exibidos |
+> > | total da carga | não é a base |
+> > | exibição posterior | não afasta a multa |
+> > | mínimo | 5 UPF-RS |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7783`) · grifado em vermelho
+> > **Seus erros:** [[ERRO P2 - Legislação Tributária Estadual (RS)#12/11]]
+
+> [!question]- 12/11/2026 · Legislação Tributária Estadual (RS) · Teto da multa formal: 75 vezes o mínimo, quando previsto (aula P12)
+> **Pergunta:** qual é o valor máximo da multa por infração formal?
+>
+> **Explicação do Tutor:**
+> O teto de cada multa do art. 11 é ==75 vezes o respectivo valor mínimo==, e ele só existe <span class="g-cond">quando a multa tem mínimo previsto</span>. Não é valor fixo nem multiplicador de outro número: 50 e 100 não estão na lei.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ponto | Regra |
+> > | --- | --- |
+> > | teto da multa formal | 75 vezes o mínimo |
+> > | condição | só quando previsto mínimo |
+> > | 50× / 100× | não existem na lei |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7973`) · grifado em vermelho
+> > **Seus erros:** [[ERRO P2 - Legislação Tributária Estadual (RS)#12/11]]
+
 ### 11/11
 
 > [!question]- 11/11/2026 · Legislação Tributária Estadual (RS) · Divulgação de devedores exige crédito inscrito em Dívida Ativa (aula 7)

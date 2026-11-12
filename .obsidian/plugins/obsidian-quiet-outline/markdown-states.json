@@ -3,7 +3,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 0
+    "scroll": 2.363344051446945
   },
   "Painel/Fila de revisão por tópico.md": {
     "expandedKeys": [
@@ -30,7 +30,7 @@
   },
   "Painel/Hoje.md": {
     "expandedKeys": [],
-    "scroll": 0.7933884297520661,
+    "scroll": 0,
     "cursor": {
       "from": {
         "line": 3,
@@ -108,7 +108,8 @@
   "Detalhes/Análise/Análise.md": {
     "expandedKeys": [
       "item-1-0"
-    ]
+    ],
+    "scroll": 0
   },
   "MATERIAS/MATERIAS.md": {
     "scroll": 10.155940594059405
@@ -180,16 +181,10 @@
       "item-1-2",
       "item-1-101",
       "item-1-142",
-      "item-1-189",
-      "item-1-235",
-      "item-1-292",
-      "item-1-313",
-      "item-2-198",
-      "item-2-316",
-      "item-2-321",
-      "item-2-327"
+      "item-2-3",
+      "item-3-4"
     ],
-    "scroll": 8407.639122596154
+    "scroll": 92.66666666666667
   },
   "SEFAZ RS/Meta Guruja.md": {
     "expandedKeys": [

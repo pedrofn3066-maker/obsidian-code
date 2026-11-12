@@ -140,75 +140,229 @@ Vale notar duas outras importantes relações:
 > **Como cobrou:** cálculo — oito tempos; a certa é "(A) [12,0; 13,5]" (moda 12, mediana 12,5, média 13,5); a (E) [12,0; 13,0] deixa a média de fora
 > **Lastro:** PDF p. 6 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q21]]
 
-> [!tip]- Bizu do Guruja: média aritmética e suas propriedades
-> Acostume-se com a notação de somatório. Propriedades:
-> 1. Somar ou subtrair `a` de todos os valores soma ou subtrai `a` da média.
-> 2. Multiplicar ou dividir todos os valores por `a` multiplica ou divide a média por `a`.
-> 3. A soma algébrica dos desvios em relação à média é nula.
-> 4. A soma dos quadrados dos desvios em relação a `a` é **mínima** quando `a` é a média aritmética. (Ponte: é a regra que o início do Bloco A já aplica, com a soma dos desvios absolutos mínima na mediana.)
-> **Lastro:** bizu Guruja, atividade ESTAT.3749.107576 (Bloco A: Estatística Descritiva) · `inbox/guruja-meta-20261020-1648.md`
+### Médias
 
-> [!tip]- Bizu do Guruja: ponderada e dados agrupados
-> - **Ponderada:** soma do produto de cada valor pelo seu peso, dividida pela soma dos pesos.
-> - **Dados agrupados (variável contínua em classes):** usa-se o **ponto médio** da classe (média dos extremos; da classe 1 a 3, o ponto médio é 2). O cálculo fica parecido com o da ponderada, dividindo pela soma das frequências.
-> **Lastro:** bizu Guruja, atividade ESTAT.3749.107576 (Bloco A: Estatística Descritiva) · `inbox/guruja-meta-20261020-1648.md`
+> [!tip]- Média Aritmética Simples: definição e propriedades operatórias
+> - **Definição:** Quociente entre a soma de todas as observações e o número total de observações:
+>   $$\bar{x} = \frac{1}{n} \sum_{i=1}^n x_i = \frac{x_1 + x_2 + \dots + x_n}{n}$$
+> - **Propriedades fundamentais:**
+>   1. **Unicidade e existência:** toda distribuição finita possui uma única média aritmética.
+>   2. **Intervalo:** situa-se sempre entre o valor mínimo e o máximo da distribuição:
+>      $$\min(x_i) \le \bar{x} \le \max(x_i)$$
+>      *(A igualdade só ocorre se todos os $x_i$ forem idênticos — distribuição degenerada).*
+>   3. **Transformação linear (Escala e Translação):** se cada elemento $x_i$ sofrer transformação $y_i = a \cdot x_i + b$ (com $a, b \in \mathbb{R}$), a nova média será:
+>      $$\bar{y} = a \cdot \bar{x} + b$$
+>      - Somar/subtrair constante $c$: a média fica somada/subtraída de $c$.
+>      - Multiplicar/dividir por constante $c$: a média fica multiplicada/dividida por $c$.
+>   4. **Soma dos desvios em relação à média é NULA:**
+>      $$\sum_{i=1}^n (x_i - \bar{x}) = 0$$
+>      *Demonstração:* $\sum_{i=1}^n (x_i - \bar{x}) = \sum x_i - \sum \bar{x} = n\bar{x} - n\bar{x} = 0$. A média funciona como o centro de gravidade (ponto de equilíbrio) da distribuição.
+>   5. **Soma dos quadrados dos desvios é MÍNIMA na média:**
+>      $$\min_{a \in \mathbb{R}} \sum_{i=1}^n (x_i - a)^2 \iff a = \bar{x}$$
+>      *Qualquer outro valor $a \ne \bar{x}$ resultará em uma soma de quadrados estritamente maior.*
+>   6. **Sensibilidade a valores extremos (Outliers):** a média é fortemente afetada por valores discrepantes (não robusta), ao contrário da mediana e da moda.
+> **Lastro:** Estratégia Concursos LDI Estatística, Aula 2 (Médias), p. 19–38.
 
-> [!tip]- Bizu do Guruja: desigualdade das médias
-> A média aritmética ≥ a geométrica ≥ a harmônica. Bizu: elas seguem a **ordem alfabética** (A, G, H). O bizu diz que isso foi cobrado em provas recentes de alto nível: a banca dá o valor de uma das médias e pede para avaliar outra, e muitas vezes nem precisa calcular.
-> **Lastro:** bizu Guruja, atividade ESTAT.3749.107576 (Bloco A: Estatística Descritiva) · `inbox/guruja-meta-20261020-1648.md`
+> [!quote]- Texto literal da fonte: propriedades do somatório e desvios
+> - **Propriedades do operador somatório ($\sum$):**
+>   1. Somatório de constante: $\sum_{i=1}^n c = n \cdot c$
+>   2. Fator comum multiplicativo: $\sum_{i=1}^n c \cdot x_i = c \sum_{i=1}^n x_i$
+>   3. Aditividade: $\sum_{i=1}^n (x_i \pm y_i) = \sum_{i=1}^n x_i \pm \sum_{i=1}^n y_i$
+>   4. **Não distributividade:** $\sum (x_i y_i) \ne (\sum x_i)(\sum y_i)$ e $\sum x_i^2 \ne (\sum x_i)^2$.
+> - **Teorema do mínimo quadrático:**
+>   Seja $f(a) = \sum_{i=1}^n (x_i - a)^2$. Derivando em relação a $a$:
+>   $f'(a) = -2 \sum_{i=1}^n (x_i - a) = 0 \implies \sum x_i - n a = 0 \implies a = \frac{\sum x_i}{n} = \bar{x}$.
+>   Como $f''(a) = 2n > 0$, trata-se de um ponto de mínimo global estrito.
+> **Lastro:** Estratégia Concursos LDI Estatística, Aula 2 (Médias), p. 12–16 e 34–36.
 
-> [!warning]- Pendente: fórmulas em imagem (bizu ESTAT.3749.107576)
-> Não vieram na captura as fórmulas da média aritmética, ponderada, para dados agrupados, geométrica e harmônica, e as de **Czuber** e **King** (a moda de Pearson e a bruta vieram em texto). Gerar o PDF do bizu #20 (favorito 📄) e transcrever.
+> [!tip]- Lupa didática: soma quadrática vs. soma absoluta
+> - **Ideia central:** A média aritmética minimiza a soma dos desvios quadráticos ($\sum (x_i - a)^2$), enquanto a **mediana** minimiza a soma dos desvios absolutos ($\sum |x_i - a|$).
+> - **Pegadinha clássica de prova:**
+>   - "A soma dos desvios absolutos é mínima na média": **ERRADO** (é mínima na mediana).
+>   - "A soma dos desvios em relação à média é mínima": **ERRADO** (não é mínima, é **zero**; o que é mínima é a soma dos *quadrados* dos desvios!).
+> - **Passo a passo com somatórios:**
+>   Ao aplicar $\sum (x_i + k)$, não esqueça que a constante é somada $n$ vezes: $\sum_{i=1}^n (x_i + k) = (\sum x_i) + n \cdot k$.
+> **Lastro:** Estratégia Concursos LDI Estatística, Aula 2 (Médias), p. 30–37.
+
+> [!info]- Ponte do cofre: Mediana e Separatrizes
+> - A minimização dos desvios quadráticos pela média aritmética fundamenta o conceito de Variância e Desvio-Padrão em [[MATERIAS/P1 - Estatística#Medidas de Variabilidade ou Dispersão]].
+> - A minimização dos desvios absolutos pela mediana é detalhada em [[MATERIAS/P1 - Estatística#Mediana e Separatrizes]].
+
+> [!tip]- Média Ponderada e Agrupamento por Frequência
+> - **Média Ponderada:** cada elemento $x_i$ possui um peso $w_i$:
+>   $$\bar{x}_p = \frac{\sum_{i=1}^k x_i \cdot w_i}{\sum_{i=1}^k w_i} = \frac{x_1 w_1 + x_2 w_2 + \dots + x_k w_k}{w_1 + w_2 + \dots + w_k}$$
+> - **Tabela de Frequências (Variável Discreta):** substitui-se o peso pela frequência absoluta $f_i$ (com $\sum f_i = n$):
+>   $$\bar{x} = \frac{\sum_{i=1}^k x_i \cdot f_i}{n} = \sum_{i=1}^k x_i \cdot f_{r_i}$$
+>   *(onde $f_{r_i} = \frac{f_i}{n}$ é a frequência relativa da classe/valor $i$).*
+> - **Média Combinada (Média Global de Subgrupos):**
+>   Se um grupo é composto por $k$ subamostras independentes, com tamanhos $n_1, n_2, \dots, n_k$ e médias respectivas $\bar{x}_1, \bar{x}_2, \dots, \bar{x}_k$, a média global é a média ponderada pelas quantidades:
+>   $$\bar{x}_{\text{global}} = \frac{n_1 \bar{x}_1 + n_2 \bar{x}_2 + \dots + n_k \bar{x}_k}{n_1 + n_2 + \dots + n_k}$$
+>   *(A média simples das médias só coincide com a global se todos os subgrupos tiverem o mesmo tamanho: $n_1 = n_2 = \dots = n_k$).*
+> **Lastro:** Estratégia Concursos LDI Estatística, Aula 2 (Médias), p. 212–225 e 260–269.
+
+> [!tip]- Média para Dados Agrupados em Classes (Distribuição Contínua)
+> - **Método do Ponto Médio ($PM_i$):** quando os dados estão tabelados em intervalos de classes $[l_i, L_i)$, adota-se o ponto médio como valor representativo de todos os indivíduos daquela classe:
+>   $$PM_i = \frac{l_i + L_i}{2}$$
+> - **Cálculo da Média Agrupada:**
+>   $$\bar{x} \approx \frac{\sum_{i=1}^k PM_i \cdot f_i}{\sum_{i=1}^k f_i} = \frac{\sum_{i=1}^k PM_i \cdot f_i}{n}$$
+> - **Viés de Agrupamento:** o cálculo assume que os valores se distribuem de maneira simétrica ou uniforme ao redor do ponto médio de cada intervalo. Por ser uma simplificação, a média calculada por classes é uma aproximação e pode divergir ligeiramente da média real dos dados brutos.
+> **Lastro:** Estratégia Concursos LDI Estatística, Aula 2 (Médias), p. 270–276.
+
+> [!tip]- Média Geométrica ($G$)
+> - **Definição:** Raiz enésima do produto de $n$ termos estritamente positivos ($x_i > 0$):
+>   $$G = \sqrt[n]{\prod_{i=1}^n x_i} = \left(x_1 \cdot x_2 \cdot \dots \cdot x_n\right)^{\frac{1}{n}}$$
+> - **Para dados agrupados com frequências:**
+>   $$G = \left(\prod_{i=1}^k x_i^{f_i}\right)^{\frac{1}{n}} = \sqrt[n]{x_1^{f_1} \cdot x_2^{f_2} \cdot \dots \cdot x_k^{f_k}}$$
+> - **Linearização por Logaritmos:**
+>   O logaritmo da média geométrica é a média aritmética dos logaritmos:
+>   $$\ln(G) = \frac{1}{n} \sum_{i=1}^n \ln(x_i) \implies G = \exp\left(\frac{1}{n}\sum_{i=1}^n \ln(x_i)\right)$$
+> - **Quando usar em prova:**
+>   - Séries de taxas percentuais acumuladas (inflação, taxas de rentabilidade composta, crescimento populacional relativo).
+>   - Fatores multiplicativos e razões de índices.
+> **Lastro:** Estratégia Concursos LDI Estatística, Aula 2 (Médias), p. 335–342.
+
+> [!tip]- Média Harmônica ($H$)
+> - **Definição:** Inverso da média aritmética dos inversos das observações não nulas ($x_i > 0$):
+>   $$H = \frac{n}{\sum_{i=1}^n \frac{1}{x_i}} = \frac{n}{\frac{1}{x_1} + \frac{1}{x_2} + \dots + \frac{1}{x_n}}$$
+> - **Para dados agrupados com frequências:**
+>   $$H = \frac{\sum_{i=1}^k f_i}{\sum_{i=1}^k \frac{f_i}{x_i}} = \frac{n}{\sum_{i=1}^k \frac{f_i}{x_i}}$$
+> - **Fórmula rápida para 2 termos ($a$ e $b$):**
+>   $$H = \frac{2 a b}{a + b}$$
+> - **Aplicação clássica de concurso — Velocidade Média:**
+>   - **Distâncias iguais:** se um veículo percorre distâncias iguais a velocidades $v_1$ e $v_2$, a velocidade média no percurso total é a **Média Harmônica**:
+>     $$V_m = \frac{2 v_1 v_2}{v_1 + v_2}$$
+>   - **Tempos iguais:** se o veículo viaja durante o mesmo intervalo de tempo com velocidades $v_1$ e $v_2$, a velocidade média é a **Média Aritmética Simples**:
+>     $$V_m = \frac{v_1 + v_2}{2}$$
+> **Lastro:** Estratégia Concursos LDI Estatística, Aula 2 (Médias), p. 348–357.
+
+> [!tip]- Desigualdade Fundamental e Relação entre as Médias
+> - **Desigualdade das Médias:** para quaisquer valores reais estritamente positivos ($x_i > 0$):
+>   $$\bar{x} \ge G \ge H$$
+>   $$\text{Média Aritmética} \ge \text{Média Geométrica} \ge \text{Média Harmônica}$$
+>   - A igualdade ($\bar{x} = G = H$) ocorre **se e somente se** todos os elementos forem rigorosamente iguais ($x_1 = x_2 = \dots = x_n$).
+>   - Se houver ao menos dois valores distintos na série, a desigualdade é estrita: $\bar{x} > G > H$.
+>   - *Mnemônica:* ordem alfabética decrescente: **A** $\ge$ **G** $\ge$ **H**.
+> - **Relação Fundamental para 2 Termos ($a, b > 0$):**
+>   $$G^2 = \bar{x} \cdot H \iff G = \sqrt{\bar{x} \cdot H}$$
+>   *A média geométrica entre dois números é a média geométrica entre a média aritmética e a média harmônica desses mesmos números.*
+> **Lastro:** Estratégia Concursos LDI Estatística, Aula 2 (Médias), p. 370–381.
 
 ### Moda
 
-> [!tip]- Bizu do Guruja: definição e cuidados
-> - **Moda** é o valor de maior frequência. Cuidado: a moda é o valor mais observado, **não** a quantidade de vezes que ele aparece.
-> - Dica do bizu: ponha os números em ordem crescente antes de contar.
-> - Diferente da média, a moda pode **não existir** ou existir **mais de uma** (multimodal): não vale existência nem unicidade.
-> - Dados não agrupados: o valor que mais aparece. Ex. (do bizu): {2, 4, 4, 6, 6, 6, 8, 10} → moda 6.
-> - Dados agrupados em intervalos discretos: a moda é o intervalo de maior frequência (no exemplo do bizu, 30–40, com 12); a moda é o ponto médio desse intervalo.
-> **Lastro:** bizu Guruja, atividade ESTAT.3749.107576 (Bloco A: Estatística Descritiva) · `inbox/guruja-meta-20261020-1648.md`
+> [!tip]- Moda: definição, classificação e dados sem intervalo de classe
+> - **Definição:** É o valor (ou valores) que ocorre com **maior frequência** no conjunto de observações.
+>   - **Atenção clássica:** A moda é o **valor observado**, e *não* a quantidade de vezes que ele se repete.
+>   - **Variáveis qualitativas:** É a única medida de tendência central aplicável a **variáveis qualitativas nominais** (ex.: cor mais escolhida, profissão mais comum), pois não exige ordenação nem cálculo numérico.
+> - **Classificação quanto ao número de modas (não vale existência nem unicidade):**
+>   - **Amodal:** todos os elementos têm a mesma frequência (ex.: $\{1, 2, 3, 5, 6\}$).
+>   - **Unimodal:** apenas um valor se destaca com maior frequência.
+>   - **Bimodal / Multimodal (Plurimodal):** dois ou mais valores empatam com a maior frequência.
+> - **Dados agrupados sem intervalos de classe (discretos):** basta identificar o valor $x_i$ associado à maior frequência absoluta ($f_i$) na tabela ou à barra mais alta no gráfico de barras.
+> **Lastro:** Estratégia Concursos LDI Estatística, Aula 4 (Moda), p. 4–9 e 103–107 · bizu Guruja `inbox/guruja-meta-20261020-1648.md`
 
-> [!tip]- Bizu do Guruja: moda em classes (bruta, Pearson, Czuber, King)
-> - **Moda bruta:** `Mo = (Li + Ls) / 2` (Li e Ls = limites inferior e superior da classe modal).
-> - **Pearson:** `Mo = 3·Md − 2·Me` (Md = mediana; Me = média). O bizu diz que é "pouco explorada nas provas".
-> - **Czuber:** o método **mais utilizado**. Usa `li` (limite inferior da classe modal), `Δ1` (frequência da modal menos a da anterior), `Δ2` (frequência da modal menos a da posterior) e `h` (amplitude da classe). Fórmula pendente (imagem).
-> - **King:** "historicamente menos cobrado". Usa `li`, a frequência posterior, a anterior e `h`. Fórmula pendente (imagem).
-> **Lastro:** bizu Guruja, atividade ESTAT.3749.107576 (Bloco A: Estatística Descritiva) · `inbox/guruja-meta-20261020-1648.md`
+> [!tip]- Moda para Dados Agrupados em Classes (Bruta, Pearson, Czuber e King)
+> Quando os dados estão agrupados em intervalos de classe $[l_i, L_i)$ de **mesma amplitude**, a **classe modal** é a de maior frequência absoluta ($f_{Mo}$). Métodos de cálculo:
+>
+> 1. **Moda Bruta:** ponto médio da classe modal (método mais simples):
+>    $$M_o = \frac{l_{\text{inf}} + l_{\text{sup}}}{2}$$
+> 2. **Moda de Pearson (Relação Empírica):** válida para distribuições **moderadamente assimétricas** quando conhecidas a média ($\bar{x}$) e a mediana ($M_d$):
+>    $$M_o = 3 \cdot M_d - 2 \cdot \bar{x}$$
+> 3. **Moda de Czuber (Mais cobrada em provas):** estima a moda pela intersecção no histograma usando a frequência da classe modal ($f_{Mo}$) e das classes adjacentes ($f_{\text{ant}}$ e $f_{\text{post}}$):
+>    $$M_o = l_{\text{inf}} + \left(\frac{\Delta_1}{\Delta_1 + \Delta_2}\right) \cdot h$$
+>    em que:
+>    - $l_{\text{inf}}$: limite inferior da classe modal;
+>    - $h = l_{\text{sup}} - l_{\text{inf}}$: amplitude da classe modal;
+>    - $\Delta_1 = f_{Mo} - f_{\text{ant}}$ (excesso em relação à classe anterior);
+>    - $\Delta_2 = f_{Mo} - f_{\text{post}}$ (excesso em relação à classe posterior).
+>    - *Forma expandida equivalente:*
+>      $$M_o = l_{\text{inf}} + \left[\frac{f_{Mo} - f_{\text{ant}}}{(f_{Mo} - f_{\text{ant}}) + (f_{Mo} - f_{\text{post}})}\right] \cdot h = l_{\text{inf}} + \left[\frac{f_{Mo} - f_{\text{ant}}}{2 f_{Mo} - f_{\text{ant}} - f_{\text{post}}}\right] \cdot h$$
+>    - **Casos de borda:** se a classe modal for a **1ª classe**, adota-se $f_{\text{ant}} = 0$; se for a **última classe**, adota-se $f_{\text{post}} = 0$.
+> 4. **Moda de King:** método gráfico que utiliza **apenas** as frequências das classes adjacentes (ignora $f_{Mo}$):
+>    $$M_o = l_{\text{inf}} + \left(\frac{f_{\text{post}}}{f_{\text{ant}} + f_{\text{post}}}\right) \cdot h$$
+> **Lastro:** Estratégia Concursos LDI Estatística, Aula 4 (Moda), p. 182–208 e 259–260.
 
-> [!tip]- Bizu do Guruja: propriedades da moda
-> - **Robustez:** não é influenciada por valores extremos. Ex. (do bizu): {1, 2, 3, 3, 3, 987.631} e {1, 2, 3, 3, 3, 4} têm a mesma moda, 3.
-> - **Soma:** somar ou subtrair uma constante `C` de cada elemento soma ou subtrai `C` da moda.
-> - **Multiplicação:** multiplicar ou dividir cada elemento por `C` multiplica ou divide a moda por `C`.
-> **Lastro:** bizu Guruja, atividade ESTAT.3749.107576 (Bloco A: Estatística Descritiva) · `inbox/guruja-meta-20261020-1648.md`
+> [!quote]- Texto literal da fonte: hipóteses de Czuber, King e amplitudes não constantes
+> - **Hipótese de Czuber:** a moda divide o intervalo da classe modal em distâncias proporcionais às diferenças entre a frequência da classe modal e as frequências das classes adjacentes ($\Delta_1$ e $\Delta_2$).
+> - **Hipótese de King:** a moda divide o intervalo da classe modal em distâncias inversamente proporcionais às frequências das classes adjacentes (por isso $f_{\text{post}}$ vai ao numerador).
+> - **Distribuições com amplitudes não constantes ($h_i$ diferentes):** para utilizar Czuber e King, é necessário substituir as frequências absolutas ($f_i$) pelas respectivas **densidades de frequência** ($d_i = \frac{f_i}{h_i}$):
+>   $$M_{o(\text{Czuber})} = l_{\text{inf}} + \left[\frac{d_{Mo} - d_{\text{ant}}}{(d_{Mo} - d_{\text{ant}}) + (d_{Mo} - d_{\text{post}})}\right] \cdot h_{Mo}$$
+>   $$M_{o(\text{King})} = l_{\text{inf}} + \left(\frac{d_{\text{post}}}{d_{\text{ant}} + d_{\text{post}}}\right) \cdot h_{Mo}$$
+> **Lastro:** Estratégia Concursos LDI Estatística, Aula 4 (Moda), p. 196, 208–211 e 259–260.
+
+> [!tip]- Lupa didática: Czuber × King e a armadilha das classes desiguais
+> - **Como não confundir Czuber com King na hora da prova:**
+>   - **Czuber** olha os *degraus* ($\Delta_1$ e $\Delta_2$): quanto maior o degrau da esquerda ($\Delta_1$), mais a moda se afasta da esquerda; usa $f_{Mo}$.
+>   - **King** ignora $f_{Mo}$ e joga $f_{\text{post}}$ em cima: se a classe posterior for mais pesada ($f_{\text{post}}$ grande), ela "puxa" a moda para a direita ($+ \frac{f_{\text{post}}}{f_{\text{ant}} + f_{\text{post}}} h$).
+> - **Armadilha mortal (amplitudes diferentes):** Se a tabela tiver uma classe com largura $20$ e frequência $80$ ($d = 4$) e outra classe com largura $5$ e frequência $75$ ($d = 15$), a classe modal **não** é a de frequência $80$, mas sim a de maior **densidade** ($d = 15$). Só após achar a classe modal pela densidade aplica-se Czuber ou King com as densidades $d_i$.
+> **Lastro:** Estratégia Concursos LDI Estatística, Aula 4 (Moda), p. 208–211.
+
+> [!tip]- Propriedades da Moda (Robustez e Transformações Lineares)
+> - **Robustez a valores extremos (*outliers*):** a moda **não** é influenciada por valores discrepantes. Ex.: $\{1, 2, 3, 3, 3, 4\}$ e $\{1, 2, 3, 3, 3, 987.631\}$ possuem exatamente a mesma moda ($M_o = 3$).
+> - **Transformação linear ($y_i = a \cdot x_i + b$):**
+>   - **Soma/subtração de constante ($b$):** soma ou subtrai $b$ da moda.
+>   - **Multiplicação/divisão por constante ($a$):** multiplica ou divide a moda por $a$.
+>   - Em resumo: $M_{o(y)} = a \cdot M_{o(x)} + b$.
+> **Lastro:** Estratégia Concursos LDI Estatística, Aula 4 (Moda), p. 256–257 · bizu Guruja `inbox/guruja-meta-20261020-1648.md`
+
+> [!info]- Ponte do cofre: Histograma, Densidade e Assimetria
+> - A regra de **densidade de frequência** ($d_i = f_i / h_i$) para classes de largura desigual é a mesma que rege a altura dos retângulos no **Histograma** em [[MATERIAS/P1 - Estatística#Apresentação de Dados]].
+> - A relação empírica de Pearson ($M_o = 3 M_d - 2 \bar{x}$) é a base para classificar a **Assimetria** de uma distribuição (positiva: $\bar{x} > M_d > M_o$; negativa: $\bar{x} < M_d < M_o$) em [[MATERIAS/P1 - Estatística#Assimetria e Curtose]].
+
 
 ## Medidas de Dispersão
 - [x] status [dom:: 1] [peso:: 0] [prova:: 1] ✅ 2026-09-26
 
-*Fonte: Estratégia Concursos, "Resumo das Medidas de Dispersão" (ISS-BH) — complementa o Bloco A acima, que já tinha desvio em relação à média e desvio médio, mas não tinha variância, desvio padrão nem coeficiente de variação.*
+*Fonte: Estratégia Concursos, "Resumo das Medidas de Dispersão" (ISS-BH) + LDI Estatística, Aula 5 (Medidas de Variabilidade ou Dispersão).*
 
 As medidas de dispersão indicam **o quanto os dados se afastam** de uma medida de tendência central (geralmente a média). Dividem-se em duas famílias, e a diferença entre elas é justamente o que a banca testa com "somar/multiplicar uma constante":
 
 | Dispersão | Medidas | Soma/subtrai constante | Multiplica/divide por k |
 | --- | --- | --- | --- |
-| **Absoluta** | amplitude, desvio médio, variância, desvio padrão | <mark style="background:#fff88f">não altera</mark> | altera (variância por k², desvio padrão por \|k\|) |
+| **Absoluta** | amplitude total, amplitude interquartílica, desvio médio, variância, desvio padrão | <mark style="background:#fff88f">não altera</mark> | altera (variância por k²; demais por \|k\|) |
 | **Relativa** | coeficiente de variação, variância relativa | altera | <mark style="background:#fff88f">não altera</mark> |
 
-**Amplitude total: A = X_máx − X_mín.** Só usa os dois extremos — não olha o meio da distribuição, por isso é a mais sensível a outlier e a menos informativa das medidas de dispersão.
+**Amplitude total:** $A_T = X_{\text{máx}} - X_{\text{mín}}$. Só usa os dois extremos — não olha o meio da distribuição, por isso é a mais sensível a *outlier*, tende a crescer com o tamanho da amostra e é a menos informativa das medidas de dispersão.
+
+> [!tip]- Amplitude Interquartílica ($A_{IQ}$) e Desvio Quartílico ($D_Q$)
+> - **Amplitude Interquartílica (ou Distância / Intervalo Interquartílico):** mede a dispersão dos **50% centrais** da distribuição, eliminando a influência dos extremos (*outliers*):
+>   $$A_{IQ} = Q_3 - Q_1$$
+> - **Desvio Quartílico (ou Amplitude Semi-interquartílica):** metade da distância interquartílica:
+>   $$D_Q = \frac{Q_3 - Q_1}{2}$$
+> - **Propriedades lineares:** idênticas às demais medidas absolutas — somar/subtrair constante **não altera** $A_{IQ}$ nem $D_Q$; multiplicar/dividir por $k$ multiplica ambos por $|k|$.
+> - **Pegadinha clássica:** não confundir *Amplitude Interquartílica* ($Q_3 - Q_1$) com *Amplitude Semi-interquartílica / Desvio Quartílico* ($\frac{Q_3 - Q_1}{2}$).
+> **Lastro:** Estratégia Concursos LDI Estatística, Aula 5 (Medidas de Dispersão), p. 37–41.
+
+> [!tip]- Desvio Absoluto Médio ($D_m$)
+> - Como a soma simples dos desvios em relação à média é sempre nula ($\sum (x_i - \bar{x}) = 0$), o desvio médio toma o **módulo** dos desvios para impedir que sinais opostos se anulem:
+>   - **Dados não agrupados:**
+>     $$D_m = \frac{\sum_{i=1}^n |x_i - \bar{x}|}{n}$$
+>   - **Dados agrupados (com frequência $f_i$ e $\sum f_i = n$):**
+>     $$D_m = \frac{\sum_{i=1}^k |x_i - \bar{x}| \cdot f_i}{n}$$
+> - Mais informativo que as amplitudes (usa todos os dados), mas o uso do módulo dificulta a manipulação algébrica, razão pela qual a variância (que eleva ao quadrado) é preferida na inferência.
+> **Lastro:** Estratégia Concursos LDI Estatística, Aula 5 (Medidas de Dispersão), p. 63–68 e 89–90.
 
 **Variância — populacional × amostral.** A variância mede a dispersão ao quadrado em torno da média; a pegadinha de prova é sempre o **denominador**:
 
 | | Fórmula | Denominador |
 | --- | --- | --- |
-| Variância **populacional** (σ²) | σ² = Σ(xᵢ − x̄)² / N | <mark style="background:#fff88f">N</mark> (todo o conjunto) |
-| Variância **amostral** (s²) | s² = Σ(xᵢ − x̄)² / (n − 1) | <mark style="background:#fff88f">n − 1</mark> (correção de Bessel) |
+| Variância **populacional** ($\sigma^2$) | $\sigma^2 = \frac{\sum_{i=1}^N (x_i - \mu)^2}{N}$ | <mark style="background:#fff88f">N</mark> (todo o conjunto) |
+| Variância **amostral** ($s^2$) | $s^2 = \frac{\sum_{i=1}^n (x_i - \bar{x})^2}{n - 1}$ | <mark style="background:#fff88f">n − 1</mark> (correção de Bessel) |
 
-Fórmula alternativa (evita calcular cada desvio um a um): Var = [Σ(xᵢ²)/n] − x̄² (média dos quadrados menos quadrado da média). Como n−1 < N, a **variância amostral é sempre ≥ a variância populacional** para o mesmo conjunto de números.
+> [!tip]- Fórmulas operacionais, dados agrupados e relação $s^2 \times \sigma^2$
+> - **Fórmula alternativa (média dos quadrados menos quadrado da média):** evita calcular desvio por desvio quando a média é decimal:
+>   $$\sigma^2 = \frac{\sum_{i=1}^N x_i^2}{N} - \mu^2 \qquad \text{e} \qquad s^2 = \frac{n}{n - 1}\left(\frac{\sum_{i=1}^n x_i^2}{n} - \bar{x}^2\right) = \frac{\sum_{i=1}^n x_i^2 - \frac{(\sum_{i=1}^n x_i)^2}{n}}{n - 1}$$
+> - **Relação exata para o mesmo conjunto de $n$ números:** como $n - 1 < n$, a variância amostral é **sempre $\ge$** a populacional:
+>   $$s^2 = \frac{n}{n - 1} \cdot \sigma^2 \qquad \text{e} \qquad s = \sqrt{\frac{n}{n - 1}} \cdot \sigma$$
+> - **Por que $n - 1$ (graus de liberdade):** como $\sum (x_i - \bar{x}) = 0$, apenas $n - 1$ desvios são independentes (o último fica automaticamente determinado). Para amostras grandes ($n > 30$), a diferença entre $N$ e $n - 1$ torna-se desprezível.
+> - **Dados agrupados (discretos com $x_i$ ou em classes com ponto médio $PM_i$):** basta multiplicar cada desvio quadrático pela sua frequência $f_i$:
+>   $$\sigma^2 = \frac{\sum_{i=1}^k (x_i - \mu)^2 \cdot f_i}{N} \qquad \text{e} \qquad s^2 = \frac{\sum_{i=1}^k (x_i - \bar{x})^2 \cdot f_i}{n - 1}$$
+> **Lastro:** Estratégia Concursos LDI Estatística, Aula 5 (Medidas de Dispersão), p. 110–114 e 206–207.
 
-**Desvio padrão** é a raiz quadrada da variância — devolve a dispersão à **mesma unidade dos dados** (a variância fica em unidade²): σ = √σ² (populacional), s = √s² (amostral). Sempre ≥ 0; quanto mais perto de 0, mais os dados se concentram na média.
+**Desvio padrão** é a raiz quadrada da variância — devolve a dispersão à **mesma unidade dos dados** (a variância fica em unidade²): $\sigma = \sqrt{\sigma^2}$ (populacional), $s = \sqrt{s^2}$ (amostral). Sempre $\ge 0$; quanto mais perto de $0$, mais os dados se concentram na média (é $0$ se e somente se todos os elementos forem iguais).
 
-<mark class="prova" style="background:rgba(0,170,170,0.28)">**Coeficiente de Variação (CV) = (desvio padrão / média) × 100%.**</mark> É a medida de dispersão **relativa** — usada quando o enunciado pede para comparar a dispersão de **dois conjuntos com médias ou unidades diferentes**, porque variância e desvio padrão sozinhos não são comparáveis nesse caso (ex.: comparar a variabilidade de salários em reais com a de idades em anos). Leitura informal, mas cobrada como interpretação: CV < 15% = dispersão baixa · 15% a 30% = média · > 30% = alta (dados heterogêneos). Variância relativa = variância / x̄² = CV² (menos cobrada que o CV puro).
+<mark class="prova" style="background:rgba(0,170,170,0.28)">**Coeficiente de Variação (CV) = (desvio padrão / média) × 100%.**</mark>
+$$CV = \frac{\sigma}{\mu} \times 100\% \quad (\text{pop.}) \qquad \text{ou} \qquad CV = \frac{s}{\bar{x}} \times 100\% \quad (\text{amostra})$$
+É a medida de dispersão **relativa** — usada quando o enunciado pede para comparar a dispersão de **dois conjuntos com médias ou unidades diferentes**, porque variância e desvio padrão sozinhos não são comparáveis nesse caso (ex.: comparar a variabilidade de salários em reais com a de idades em anos). Leitura informal, mas cobrada como interpretação: $CV < 15\%$ = dispersão baixa · $15\%$ a $30\%$ = média · $> 30\%$ = alta (dados heterogêneos; homogêneos quando $< 30\%$). **Variância relativa:** $V_R = \frac{\sigma^2}{\mu^2} = CV^2$ (menos cobrada que o CV puro).
 
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q15 (gab. C · preliminar)
 > **Trecho usado:** "Coeficiente de Variação (CV) = (desvio padrão / média) × 100%"
@@ -228,9 +382,14 @@ Fórmula alternativa (evita calcular cada desvio um a um): Var = [Σ(xᵢ²)/n] 
 > **O erro clássico:** usar N no lugar de n−1 (ou o contrário) porque o enunciado não deixou claro se é população ou amostra. A IBAM costuma marcar isso de forma explícita ("foram coletados dados de uma amostra de..." × "todos os servidores do órgão") — leia essa palavra antes de bater a fórmula, e desconfie de tabelas/situações práticas que só fazem sentido lidas com atenção ao enunciado inteiro, não só aos números.
 
 **Propriedades das medidas de dispersão** (o que a banca testa com "somando/multiplicando uma constante" em todos os valores do conjunto):
-- Somar ou subtrair uma constante k de todos os valores: variância e desvio padrão **não mudam** — a dispersão continua a mesma, só desloca a régua toda (a variância olha a distância entre os pontos, que não muda quando todo mundo anda junto).
-- Multiplicar ou dividir todos os valores por uma constante k: a variância fica multiplicada por **k²**; o desvio padrão, por **|k|** (não k²) — porque o desvio padrão é a raiz da variância.
-- Essas duas regras valem só para as medidas **absolutas**. O coeficiente de variação (relativa) faz o oposto: soma/subtração de constante **altera** o CV (muda a média sem mudar o desvio padrão), e multiplicação/divisão por constante **não altera** (desvio padrão e média mudam na mesma proporção — o k cancela na divisão).
+- Somar ou subtrair uma constante $k$ de todos os valores: amplitude, amplitude interquartílica, desvio médio, variância e desvio padrão **não mudam** — a dispersão continua a mesma, só desloca a régua toda.
+- Multiplicar ou dividir todos os valores por uma constante $k$: a variância fica multiplicada por **$k^2$**; amplitude, $A_{IQ}$, desvio médio e desvio padrão ficam multiplicados por **$|k|$** (não $k^2$).
+- Essas duas regras valem só para as medidas **absolutas**. O coeficiente de variação (relativa) faz o oposto: soma/subtração de constante **altera** o CV (muda a média sem mudar o desvio padrão), e multiplicação/divisão por constante **não altera** (desvio padrão e média mudam na mesma proporção — o $k$ cancela na divisão).
+
+> [!info]- Ponte do cofre: Medidas Separatrizes, Boxplot e Variância
+> - A **Amplitude Interquartílica ($A_{IQ} = Q_3 - Q_1$)** define a altura da caixa do **Boxplot** e a regra de detecção de *outliers* ($Q_1 - 1,5\cdot A_{IQ}$ e $Q_3 + 1,5\cdot A_{IQ}$) em [[MATERIAS/P1 - Estatística#Mediana e Separatrizes]].
+> - A soma dos desvios em relação à média ser nula ($\sum (x_i - \bar{x}) = 0$) e a minimização da soma dos desvios quadráticos na média são demonstradas em [[MATERIAS/P1 - Estatística#Médias]].
+
 
 # - Análise Bidimensional
     
@@ -475,7 +634,7 @@ Variável aleatória **discreta** assume valores **enumeráveis** (contagem: 0, 
 | **Geométrica** | nº de ensaios **até o 1º sucesso** | q^(k-1)·p | 1/p | q/p² |
 | **Hipergeométrica** | seleção **sem reposição** de população **finita** (N itens, S "sucessos") | [C(S,k)·C(N-S,n-k)] / C(N,n) | n·S/N | — |
 | **Poisson** | nº de eventos **num intervalo fixo** (tempo/espaço), taxa média λ conhecida, sem n definido | e^(-λ)·λᵏ/k! | λ | λ |
-| **Uniforme discreta** | todos os valores de a a b **igualmente prováveis** | 1/(b-a+1) | (a+b)/2 | [(b-a+1)²-1]/12 |
+| **Uniforme discreta** | todos os valores de a a b <mark style="background:rgba(255,0,0,0.25)">**igualmente prováveis**</mark> | 1/(b-a+1) | (a+b)/2 | [(b-a+1)²-1]/12 |
 
 > [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q20 (gab. E · preliminar) e FCC 2026 · SEFAZ-CE (Gerais) · Q18 (gab. C · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q65 (gab. D · preliminar)
 > **Trecho usado:** "Poisson | nº de eventos num intervalo fixo (tempo/espaço), taxa média λ conhecida, sem n definido"
@@ -491,7 +650,7 @@ Variável aleatória **discreta** assume valores **enumeráveis** (contagem: 0, 
 
 (q = 1-p em todas as linhas que usam q.)
 
-**Poisson como limite da Binomial:** quando n é muito grande e p é muito pequeno (evento raro), mantendo n·p = λ constante, a Binomial se aproxima da Poisson — é por isso que Poisson não tem "número de tentativas" explícito, só a taxa média λ.
+**Poisson como limite da Binomial:** <mark style="background:rgba(255,0,0,0.25)">quando n é muito grande e p é muito pequeno</mark> (evento raro), mantendo n·p = λ constante, a Binomial se aproxima da Poisson — é por isso que Poisson não tem "número de tentativas" explícito, só a taxa média λ.
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q29 (gab. C · preliminar)
 > **Trecho usado:** "Poisson como limite da Binomial: quando n é muito grande e p é muito pequeno"
@@ -507,7 +666,17 @@ Variável aleatória **discreta** assume valores **enumeráveis** (contagem: 0, 
 > 3. As tentativas são **independentes** (com reposição, ou população tão grande que reposição não importa)? → **Binomial**. São **sem reposição** de um grupo pequeno e finito? → **Hipergeométrica**.
 > 4. A pergunta é "quantas tentativas até o primeiro sucesso"? → **Geométrica**.
 >
-> **O erro clássico:** aplicar Binomial num sorteio **sem reposição** de uma amostra pequena (é Hipergeométrica) — quando N é muito maior que n, a diferença entre repor ou não é desprezível e a banca pode aceitar a aproximação binomial, mas se N e n forem próximos, o erro é grosseiro. Outro erro: esquecer que **Poisson tem sempre E(X) = V(X) = λ** — se a questão der médias e variâncias diferentes chamando de Poisson, ou o enunciado está mal formulado ou a resposta é "não é Poisson".
+> **O erro clássico:** aplicar Binomial num sorteio <mark style="background:rgba(255,0,0,0.25)">**sem reposição** de uma amostra pequena</mark> (é Hipergeométrica) — quando N é muito maior que n, a diferença entre repor ou não é desprezível e a banca pode aceitar a aproximação binomial, mas se N e n forem próximos, o erro é grosseiro. Outro erro: esquecer que <mark style="background:rgba(255,0,0,0.25)">**Poisson tem sempre E(X) = V(X) = λ**</mark> — se a questão der médias e variâncias diferentes chamando de Poisson, ou o enunciado está mal formulado ou a resposta é "não é Poisson".
+
+> [!warning]- 🎯 Meus erros neste heading (12/11/2026) — reconhecer a distribuição
+> **O que eu troquei (P19, P21, P22):** usei o **N do lote** como número de ensaios (n é quantas eu tiro), li **contagem total** como **espera até o 1º sucesso**, chamei de binomial um **sorteio único equiprovável** e dei à Poisson a variância da exponencial (1/λ).
+> **As três perguntas, nesta ordem:** tem número fixo de tentativas? (não → **Poisson**, taxa por intervalo) → as tentativas repõem? (sim → **binomial**; não → **hipergeométrica**) → a pergunta é "quantas até o 1º sucesso"? (**geométrica**). Um sorteio com todos os valores de a a b igualmente prováveis é **uniforme discreta** — não passa pelas perguntas.
+> **Os números que eu troquei:** na hipergeométrica E(X) = **n·S/N**; na Poisson **E = V = λ**, então desvio padrão = **√λ**; na exponencial (vizinho `# Distribuições Contínuas`) média **1/λ** e variância **1/λ²**.
+> **Ainda sem item:** Bernoulli e a variância da hipergeométrica.
+>
+> > [!example]- 📊 Gráfico: binomial(n = 20; p = 0,20) e Poisson(λ = n·p = 4)
+> > ![[Grafico - binomial x Poisson.png]]
+
 
 ---
 
@@ -617,8 +786,8 @@ Variável aleatória **contínua** assume qualquer valor dentro de um intervalo 
 
 | | H0 verdadeira | H0 falsa |
 | --- | --- | --- |
-| **Rejeitar H0** | Erro Tipo I (α) | decisão correta |
-| **Não rejeitar H0** | decisão correta | Erro Tipo II (β) |
+| **Rejeitar H0** | <mark style="background:rgba(255,0,0,0.25)">Erro Tipo I (α)</mark> | decisão correta |
+| **Não rejeitar H0** | decisão correta | <mark style="background:rgba(255,0,0,0.25)">Erro Tipo II (β)</mark> |
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q61 (gab. A · preliminar)
 > **Trecho usado:** "Rejeitar H0 Erro Tipo I (α) decisão correta"
@@ -626,7 +795,7 @@ Variável aleatória **contínua** assume qualquer valor dentro de um intervalo 
 > **Lastro:** PDF p. 18 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q61]]
 
 **α (nível de significância)** = P(erro tipo I) = probabilidade de rejeitar H0 sendo ela verdadeira. Fixado **antes** de olhar a amostra (valores usuais: 5% e 1%).
-**β** = P(erro tipo II) = <mark class="prova" style="background:rgba(0,170,170,0.28)">probabilidade de não rejeitar H0 sendo ela falsa</mark>. **Potência do teste = 1-β** = probabilidade de rejeitar H0 corretamente quando ela é de fato falsa.
+**β** = P(erro tipo II) = <mark class="prova" style="background:rgba(0,170,170,0.28)">probabilidade de não rejeitar H0 sendo ela falsa</mark>. <mark style="background:rgba(255,0,0,0.25)">**Potência do teste = 1-β**</mark> = probabilidade de rejeitar H0 corretamente quando ela é de fato falsa.
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q16 (gab. C · preliminar)
 > **Trecho usado:** "probabilidade de não rejeitar H0 sendo ela falsa. Potência do teste = 1-β = probabilidade de rejeitar H0 corretamente quando ela é de fato falsa."
@@ -668,3 +837,24 @@ Variável aleatória **contínua** assume qualquer valor dentro de um intervalo 
 > **O erro clássico:** montar teste bilateral quando o enunciado pede unilateral, ou o contrário — quem decide é a palavra em H1 ("diferente de" → bilateral; "maior/menor que" → unilateral). Segundo erro comum: no teste bilateral, usar z_(α) em vez de **z_(α/2)** no valor crítico (o α se divide entre as duas caudas). Terceiro erro: trocar Z por t (ou o contrário) — decida **antes** de calcular, olhando se σ é conhecido e se n≥30.
 >
 > **Ponte com IC:** o intervalo de confiança (1-α) em torno do parâmetro corresponde à região de **não rejeição** de um teste **bilateral** com o mesmo α — se o valor de H0 cai **fora** do IC, o teste bilateral equivalente rejeitaria H0. É um atalho útil quando a questão já deu o IC pronto e só pergunta se "rejeitaria H0" para um valor específico.
+
+> [!warning]- 🎯 Meus erros neste heading (12/11/2026) — os quatro números do teste
+> **O que eu troquei (P16–P17):** chamei de **tipo I** o caso "não rejeitar H0 falsa" — que é **tipo II** — e troquei **potência** por **p-valor**. O mesmo nó voltou duas vezes no dia e só fechou no P18 (3/3, tudo com certeza).
+> **A régua:** o erro se nomeia pelo par **decisão + estado real do mundo**, nunca pelo que "deveria ter sido feito". A banca escreve o caso como narrativa justamente para tirar a pista do verbo.
+>
+> > [!example]- 📊 Quadro: decisão × estado real
+> > | Decisão | H0 verdadeira | H0 falsa |
+> > | --- | --- | --- |
+> > | **Rejeitar H0** | erro tipo I (α) | acerto — potência (1 − β) |
+> > | **Não rejeitar H0** | acerto (1 − α) | **erro tipo II** (β) |
+>
+> **Os quatro números:** α = P(rejeitar H0 verdadeira), fixado **antes** de olhar a amostra; β = P(não rejeitar H0 falsa); **potência = 1 − β**; **p-valor** = P(estatística igual ou mais extrema que a observada, sob H0), calculado com a amostra. Aumentar n reduz α e β ao mesmo tempo; α e β não somam 1.
+>
+> **Ainda sem item neste heading:** estatística de teste **Z × t** e **teste para proporção**.
+>
+> > [!example]- 📊 Gráfico: as regiões críticas (bilateral × unilateral)
+> > ![[Grafico - regioes criticas.png]]
+>
+> > [!example]- 📊 Gráfico: α, β e potência na mesma figura
+> > ![[Grafico - alfa beta potencia.png]]
+

@@ -33,6 +33,74 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 12/11
+
+> [!calendar]- 📅 12/11/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 12/11 11:41 · Legislação Tributária Estadual (RS) · Treino de infrações formais pela /aula P11 (/slot S3), estilo FCC, item ilustrativo, sem lastro de prova — base do 5% no trânsito: só os documentos não exibidos
+> > No trânsito de mercadorias, o contribuinte exibiu apenas parte dos documentos exigidos para a conferência da carga; os restantes foram apresentados ao Fisco dois dias depois. A multa aplicável é
+> >
+> > (A) <mark style="background:#affad1">de 5% do valor das mercadorias descritas nos documentos não exibidos de imediato, não inferior a 5 UPF-RS, ainda que os restantes sejam apresentados depois.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">de 5% do valor total das mercadorias transportadas, não inferior a 5 UPF-RS.</mark>
+> > (C) de 10% do valor das mercadorias, não inferior a 30 UPF-RS.
+> > (D) de 150 UPF-RS, de 0,5 UPF-RS por documento não exibido.
+> > (E) nenhuma, porque a documentação foi apresentada antes de qualquer lavratura.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O 5% incide sobre ==só o que não foi exibido==: a multa é calculada sobre o valor das mercadorias ==descritas nos documentos que não foram, desde logo, exibidos==, não sobre a carga inteira, e não pode ser inferior a ==5 UPF-RS==. Apresentar os documentos restantes dois dias depois ==não apaga a infração==, porque a lei pune a falta no momento da conferência. Você trocou a base: aplicou 5% ao valor total transportado.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Ponto | Regra |
+> > > | --- | --- |
+> > > | Base do 5% | mercadorias dos documentos não exibidos, não o total da carga |
+> > > | Exibição posterior | não afasta a multa |
+> > > | Mínimo | 5 UPF-RS |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Calcular sobre o **total** da carga; ou concluir que apresentar depois zera a multa.
+> >
+> > > [!tip] 💡 Macete
+> > > Cinco por cento do que ==faltou==, não do que ==carregou==.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 6.537/73, art. 11, II, "b" (p. 5)
+> > > b) não exibir, o contribuinte, ao agente fazendário, no trânsito de mercadorias, todos os documentos necessários à conferência da carga, mesmo que posteriormente venham a ser apresentados os restantes: multa equivalente a 5% do valor das mercadorias descritas nos documentos que não foram, desde logo, exibidos, não inferior a 5 UPF-RS;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] — **está na nota**; o trecho já estava grifado em vermelho na nota (l.7734) e no texto literal (l.7783), então não dupliquei o grifo.
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7734` e `:7783`; `PDF (RS Lei 6.537-1973 PAT, portal Receita, p. 5)`.
+>
+> > [!question]- 12/11 11:51 · Legislação Tributária Estadual (RS) · Treino de multas formais pela /aula P12 (/slot S3), estilo FCC, item ilustrativo, sem lastro de prova — teto da multa formal: 75 vezes o mínimo
+> > Sobre o valor máximo das multas das infrações formais do art. 11, a lei estabelece que
+> >
+> > (A) <mark style="background:#affad1">não será superior a 75 vezes o respectivo valor mínimo, quando previsto.</mark>
+> > (B) não será superior a 50 vezes o respectivo valor mínimo, quando previsto.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">não será superior a 100 vezes o respectivo valor mínimo, quando previsto.</mark>
+> > (D) não há limite legal, podendo a autoridade arbitrar o valor conforme a gravidade.
+> > (E) será sempre igual a 75 vezes o valor mínimo, ainda que a multa não tenha mínimo previsto.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O teto é ==75 vezes o respectivo mínimo==, e só ==quando previsto==: multa sem mínimo previsto não tem esse teto para calcular. Você marcou 100 vezes — o número trocado foi o ==multiplicador==, não a estrutura da regra (que você leu certo: é teto pelo mínimo).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Ponto | Regra |
+> > > | --- | --- |
+> > > | Teto da multa formal | 75 vezes o respectivo valor mínimo |
+> > > | Condição | só quando houver mínimo previsto |
+> > > | 50× e 100× | não existem na lei |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar o multiplicador (50 ou 100 no lugar de 75) e tratar o teto como valor fixo.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 6.537/73, art. 11, § 3º (p. 11)
+> > > § 3º - O valor máximo de cada uma das multas de que trata este artigo não será superior a 75 (setenta e cinco) vezes o do respectivo valor mínimo, quando previsto.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] — **está na nota**; grifei em vermelho "**75 vezes**" no resumo (l.7766) e "75 (setenta e cinco) vezes" no texto literal (l.7973).
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7766` e `:7973`; `PDF (RS Lei 6.537-1973 PAT, portal Receita, p. 11)`.
+
 ### 11/11
 
 > [!calendar]- 📅 11/11/2026 (5 dúvidas · clique para expandir)

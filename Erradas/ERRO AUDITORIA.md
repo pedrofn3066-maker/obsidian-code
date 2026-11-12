@@ -27,6 +27,37 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 12/11
+
+> [!calendar]- 📅 12/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 12/11 14:20 · Auditoria · Treino de Normas Profissionais do Auditor Independente (estilo FCC, item ilustrativo, sem lastro de prova) — aumentar o grau de confiança é o objetivo da auditoria, não objetivo geral do auditor
+> > A NBC TA 200 dispõe que o objetivo da auditoria de demonstrações contábeis é:
+> >
+> > (A) <mark style="background:#affad1">aumentar o grau de confiança dos usuários nas demonstrações contábeis.</mark>
+> > (B) sustentar as responsabilidades gerais do auditor independente na condução da auditoria.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">possibilitar ao auditor o cumprimento das normas de auditoria aplicáveis.</mark>
+> > (D) permitir ao auditor o cumprimento das normas éticas da profissão.
+> > (E) indicar os direitos e deveres do auditor e da entidade auditada.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O ==objetivo da auditoria== é aumentar o grau de confiança dos usuários nas demonstrações contábeis. Os ==objetivos gerais do auditor== são outra coisa: (i) obter segurança razoável de que as demonstrações, como um todo, estão livres de distorção relevante, por fraude ou erro; (ii) emitir e apresentar relatório com base nas evidências. A letra C descreve o que a norma faz (dá ao auditor o caminho de cumprimento), não o objetivo do trabalho.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Pergunta da norma | Resposta |
+> > > | --- | --- |
+> > > | Qual é o **objetivo da auditoria**? | aumentar o grau de confiança dos usuários |
+> > > | Quais são os **objetivos gerais do auditor**? | segurança razoável sobre distorção relevante (por fraude ou erro) + relatório |
+> > > | O que **não** é objetivo geral | "aumentar a confiança"; "identificar todas as fraudes"; cumprir normas |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Os dois conceitos são vizinhos e a banca os embaralha nos dois sentidos: no pré-teste você pôs "aumentar a confiança" como objetivo geral do auditor; agora negou que ela fosse o objetivo da auditoria. Fixe o par: confiança = objetivo **da auditoria**; segurança razoável + relatório = objetivos gerais **do auditor**.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#Normas Profissionais do Auditor Independente;]] (`MATERIAS/P1 - Auditoria.md:61`) · grifado em vermelho
+> > > **Fonte:** cofre `MATERIAS/P1 - Auditoria.md:60-61` (NBC TA 200, item 11) · caderno `Questoes/Cadernos/Auditoria/2026-11-06 C06 AUD (Ninja - FCC) - Guruja.md` Q1 (FCC TCE-GO 2022)
+
 ### 06/11
 
 > [!calendar]- 📅 06/11/2026 (1 dúvida · clique para expandir)

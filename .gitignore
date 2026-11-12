@@ -5,6 +5,7 @@
 .trash/
 .vault-meta/
 inbox/*.pdf
+inbox/**/*.pdf
 __pycache__/
 PY/.tec-cookie
 

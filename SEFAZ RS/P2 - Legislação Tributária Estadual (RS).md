@@ -7763,7 +7763,7 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 | V, "v" | terceiro que omitir ou informar de forma incorreta, com base de cálculo do ITCD apurada abaixo da real | 30 UPF-RS |
 | VI, "a" a "u" | máquina registradora, equipamento emissor de cupom, equipamento de controle fiscal, sistema eletrônico de dados, comprovante de cartão | de 5 UPF-RS ("l", item 3) a 1.000 UPF-RS por equipamento ("q" e "r"); "t": 120 UPF-RS por período; "u": 300 UPF-RS por equipamento, por mês |
 
-- <mark>UPF-RS da multa</mark> (art. 11, § 2º): usa-se a <mark style="background:rgba(255,0,0,0.25)">UPF-RS vigente no mês imediatamente anterior ao da lavratura do Auto de Lançamento</mark>. <mark>Teto</mark> (§ 3º): o valor máximo de cada multa do artigo não pode passar de **75 vezes** o respectivo mínimo, quando previsto. Para os efeitos do artigo, exceto quanto ao inciso VI, "n", equiparam-se à máquina registradora os demais equipamentos emissores de cupom (§ 1º).
+- <mark>UPF-RS da multa</mark> (art. 11, § 2º): usa-se a <mark style="background:rgba(255,0,0,0.25)">UPF-RS vigente no mês imediatamente anterior ao da lavratura do Auto de Lançamento</mark>. <mark>Teto</mark> (§ 3º): o valor máximo de cada multa do artigo não pode passar de <mark style="background:rgba(255,0,0,0.25)">**75 vezes**</mark> o respectivo mínimo, quando previsto. Para os efeitos do artigo, exceto quanto ao inciso VI, "n", equiparam-se à máquina registradora os demais equipamentos emissores de cupom (§ 1º).
 
 > [!quote]- Texto literal: Art. 11 (Lei 6.537/73, pp. 5–11)
 > Art. 11 - Pela prática das infrações tributárias formais a seguir enumeradas, são cominadas as seguintes multas: (Redação Lei 8.694/88)
@@ -7970,7 +7970,7 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 >
 > § 2º - Para fins de aplicação das multas previstas neste artigo será utilizada a UPF-RS vigente <mark style="background:rgba(255,0,0,0.25)">no mês imediatamente anterior ao da lavratura do auto de lançamento</mark>. (Redação Lei 13.379/10)
 >
-> § 3º - O valor máximo de cada uma das multas de que trata este artigo não será superior a 75 (setenta e cinco) vezes o do respectivo valor mínimo, quando previsto. (Acrescentado Lei 11.263/98)
+> § 3º - O valor máximo de cada uma das multas de que trata este artigo não será superior a <mark style="background:rgba(255,0,0,0.25)">75 (setenta e cinco) vezes</mark> o do respectivo valor mínimo, quando previsto. (Acrescentado Lei 11.263/98)
 
 **Medidas acauteladoras (arts. 13 a 15, p. 12)**
 
