@@ -33,6 +33,320 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 13/11
+
+> [!calendar]- 📅 13/11/2026 (10 dúvidas · clique para expandir)
+> > [!question]- 13/11 05:55 · Legislação Tributária Estadual (RS) · Treino de multas formais da Lei 6.537/73 pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — Simples Nacional: não entregar a declaração não anual é 60 UPF-RS; erro a menor é 2,5%, mín. 15
+> > Sobre as multas por descumprimento de obrigação acessória previstas na Lei nº 6.537/73, é **correto** afirmar:
+> >
+> > (A) Deixar de entregar a Escrituração Fiscal Digital sujeita o infrator a multa de 1% do valor das operações, não inferior a 120 UPF-RS por período.
+> > (B) Omitir o registro de documento fiscal relativo a saída isenta sujeita o infrator a multa de 5% do valor das mercadorias, não inferior a 5 UPF-RS.
+> > (C) <mark style="background:#affad1">Na declaração não anual do Simples Nacional, omitir informação ou informá-la com erro, resultando imposto informado a menor, sujeita o infrator a multa de 2,5% da diferença, não inferior a 15 UPF-RS.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">Deixar de entregar a declaração não anual do Simples Nacional sujeita o infrator a multa de 120 UPF-RS por período.</mark>
+> > (E) Deixar de entregar a Escrituração Fiscal Digital sujeita o infrator a multa de 60 UPF-RS por período.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Na declaração não anual do Simples Nacional, a multa por erro que reduz o imposto é proporcional: ==2,5% da diferença, não inferior a 15 UPF-RS==. Já **não entregar** essa declaração custa ==60 UPF-RS por período==, a metade da EFD (120 UPF-RS por período). A (D) aplicou ao Simples o valor da EFD. A (A) é a multa da EFD por **omitir ou informar errado**, não por deixar de entregar; a (B) é a multa da **entrada** não registrada (a saída isenta é 10 UPF-RS fixos); a (E) troca o 120 da EFD pelo 60 do Simples.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > h) em relação à Escrituração Fiscal Digital - EFD: 1 - não entregar arquivos [...]: multa de <span class="g-num">120 UPF-RS por período de apuração</span> [...]; 2 - omitir informações ou prestar informações incorretas: multa de 1% do valor das respectivas operações ou prestações, não inferior a 120 UPF-RS;
+> > > i) em relação à declaração, não anual, referente ao ICMS, devida por contribuinte optante pelo Simples Nacional: 1 - não entregar arquivos [...]: multa de <span class="g-num">60 UPF-RS por período de apuração</span> [...]; 2 - omitir informações ou prestar informações incorretas, <span class="g-cond">quando resultar em imposto informado inferior ao efetivamente devido</span>: multa de <span class="g-num">2,5% sobre a diferença informada a menor, não inferior a 15 UPF-RS</span>;
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Obrigação | Não entregar | Omitir ou errar |
+> > > | --- | --- | --- |
+> > > | EFD (art. 11, IV, "h") | 120 UPF-RS por período | 1% das operações, mín. 120 UPF-RS |
+> > > | Declaração não anual do Simples (art. 11, IV, "i") | **60 UPF-RS por período** | imposto a menor: 2,5% da diferença, mín. 15 UPF-RS; outra informação: 15 UPF-RS |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar entre si os valores da EFD e da declaração do Simples: o Simples paga a metade da EFD por não entregar (60 × 120).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] — quadro na linha 7756; literal nas 7859-7869.
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7756` e `:7859`–`:7869` (Lei 6.537/73, art. 11, IV, "h" e "i", redação da Lei 15.576/20).
+>
+> > [!question]- 13/11 06:08 · Legislação Tributária Estadual (RS) · Treino de multas formais da Lei 6.537/73 pela /revisao S1-b (estilo FCC, item ilustrativo, sem lastro de prova) — guia informativa não anual: 120 UPF-RS por guia; Simples, 30; 1% do valor adicionado é da guia anual
+> > Pela Lei nº 6.537/73, deixar de entregar, no prazo, guia informativa não anual referente ao ICMS sujeita o infrator a multa de
+> >
+> > (A) 120 UPF-RS por guia, inclusive para o optante do Simples Nacional.
+> > (B) <mark style="background:#affad1">120 UPF-RS por guia; se o contribuinte for optante do Simples Nacional, 30 UPF-RS por guia.</mark>
+> > (C) 60 UPF-RS por guia; se o contribuinte for optante do Simples Nacional, 30 UPF-RS por guia.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">1% do valor adicionado, não inferior a 50 UPF-RS.</mark>
+> > (E) 120 UPF-RS por guia; se o contribuinte for optante do Simples Nacional, 15 UPF-RS por guia.
+> >
+> > **Marquei:** 🟥 D (chute) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A multa por não entregar guia informativa depende da **periodicidade** da guia e de quem a deve. Na guia ==não anual==, é um valor fixo por guia: ==120 UPF-RS==, ou ==30 UPF-RS== se o devedor for optante do Simples Nacional. O ==1% do valor adicionado, mín. 50 UPF-RS== (D) é da guia **anual**, que consolida o ano. A (C) trouxe o 60 da declaração não anual do Simples (alínea "i"), e a (E) trouxe o 15 da mesma alínea.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > c) não entregar, no local, na forma ou no prazo previstos pela legislação tributária: 1 - guia informativa, <span class="g-cond">não anual</span>, referente ao ICMS, <span class="g-cond">exceto devida por contribuinte optante pelo Simples Nacional</span>: multa de <span class="g-num">120 UPF-RS por guia</span>; 2 - guia informativa <span class="g-cond">anual</span> referente ao ICMS: multa equivalente a <span class="g-num">1% (um por cento) do valor adicionado</span> no período de referência, não inferior a <span class="g-num">50 UPF-RS por guia</span>; 3 - guia informativa, não anual, referente ao ICMS, devida por contribuinte optante pelo Simples Nacional: multa de <span class="g-num">30 UPF-RS por guia</span>;
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Documento não entregue | Multa |
+> > > | --- | --- |
+> > > | Guia informativa não anual (geral) | 120 UPF-RS por guia |
+> > > | Guia informativa não anual (Simples) | **30 UPF-RS por guia** |
+> > > | Guia informativa anual | 1% do valor adicionado, mín. 50 UPF-RS |
+> > > | EFD | 120 UPF-RS por período |
+> > > | Declaração não anual do Simples (alínea "i") | 60 UPF-RS por período |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar a periodicidade: o percentual sobre o valor adicionado é da guia anual. E o Simples tem três números próximos (30 na guia, 60 e 15 na declaração).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] — quadro na linha 7750; literal nas 7837-7843.
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7750` e `:7837`–`:7843` (Lei 6.537/73, art. 11, IV, "c", itens 1 a 3, redação da Lei 14.805/15).
+>
+> > [!question]- 13/11 12:55 · Legislação Tributária Estadual (RS) · Treino de responsáveis do ITCD pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — diretor com excesso de poderes: responsável pessoal, limitado ao período do cargo
+> > Segundo a Lei 8.821/89, os diretores, gerentes ou representantes de pessoas jurídicas respondem pelos créditos de ITCD resultantes de atos praticados com excesso de poderes ou infração de lei, contrato social ou estatuto. Essa responsabilidade é
+> >
+> > (A) <mark style="background:#affad1">pessoal, limitada ao período de exercício do cargo.</mark>
+> > (B) solidária com o contribuinte, sem limite temporal.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">subsidiária, só quando impossível exigir o imposto do contribuinte, e, quanto às penalidades, só a de caráter moratório.</mark>
+> > (D) pessoal, limitada ao montante do quinhão, do legado ou da meação.
+> > (E) de contribuinte, em substituição ao donatário.
+> >
+> > **Marquei:** 🟥 C (certeza) · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O diretor que age com ==excesso de poderes ou infração de lei, contrato ou estatuto== responde ==pessoalmente==, mas só pelo que se refere ao ==período em que exerceu o cargo==. A (C) é a regra de **outro grupo**: pais, tutores, inventariante e tabeliães (art. 11), que só entram quando é impossível cobrar do contribuinte e só respondem pela multa moratória. A (D) é o limite do **sucessor e do meeiro** (art. 9º, I), e a (B) apaga o limite temporal.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Art. 9º [...] II - pelos créditos correspondentes a obrigações tributárias resultantes de atos praticados <span class="g-cond">com excesso de poderes ou infração da lei, contrato social ou estatuto</span>: [...] c) os diretores, gerentes ou representantes de pessoas jurídicas, <span class="g-cond">limitada esta responsabilidade ao período de exercício do cargo</span>.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Quem | Como responde | Limite |
+> > > | --- | --- | --- |
+> > > | Diretor, gerente, representante (art. 9º, II, c) | pessoal | período do cargo |
+> > > | Sucessor e cônjuge meeiro (art. 9º, I, a) | pessoal | quinhão, legado ou meação |
+> > > | Pais, tutores, inventariante, tabeliães (art. 11) | solidária, só se impossível cobrar do contribuinte | penalidade só moratória |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trazer o "impossível exigir do contribuinte" e a "multa só moratória" do art. 11 para o diretor do art. 9º, II.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- ITCD: contribuinte e responsável]] — resumo na linha 6737; literal na 6811.
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6737` e `:6811` (Lei 8.821/89, art. 9º, II, "c", e art. 11).
+>
+> > [!question]- 13/11 12:56 · Legislação Tributária Estadual (RS) · Treino de avaliação contraditória do ITCD pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — revisão primeiro ao Auditor-Fiscal; Delegado só se majorado, 20 dias cada
+> > Pelo Regulamento do ITCD (Decreto 33.156/89), o sujeito passivo que discorda da avaliação dos bens transmitidos
+> >
+> > (A) requer a revisão ao Auditor-Fiscal responsável em 30 dias da ciência; se o valor for majorado, pode requerer nova revisão ao Delegado da Receita Estadual.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">requer a revisão diretamente ao Delegado da Receita Estadual, em 20 dias da ciência, e a decisão dele é conclusiva.</mark>
+> > (C) requer a revisão ao Auditor-Fiscal responsável em 20 dias da ciência; se o valor for confirmado, pode requerer nova revisão ao Delegado da Receita Estadual.
+> > (D) requer a revisão ao Auditor-Fiscal responsável em 20 dias da ciência, e as despesas da avaliação contraditória correm por conta da Fazenda Estadual.
+> > (E) <mark style="background:#affad1">requer a revisão ao Auditor-Fiscal responsável em 20 dias da ciência; se o valor for majorado, pode requerer, em 20 dias da ciência, nova revisão ao Delegado da Receita Estadual.</mark>
+> >
+> > **Marquei:** 🟥 B (chute) · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A avaliação contraditória tem ==dois degraus==. O primeiro é sempre o ==Auditor-Fiscal responsável pela avaliação==, em ==20 dias da ciência==; ele refaz ou confirma em 20 dias. O ==Delegado== é o segundo degrau, e só se abre ==se o valor for majorado==, em novo prazo de 20 dias; a decisão dele é conclusiva. A (B) pulou o primeiro degrau; a (C) abre o segundo na confirmação; a (A) troca o prazo; a (D) inverte as despesas, que são do sujeito passivo.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Art. 17 - Discordando da avaliação, o sujeito passivo poderá, no prazo de <span class="g-prazo">vinte dias, contados da respectiva ciência</span>, requerer a revisão da avaliação <span class="g-comp">ao Auditor-Fiscal da Receita Estadual responsável</span> [...]
+> > > § 2º - <span class="g-cond">Na hipótese de o valor da avaliação ser majorado</span>, o sujeito passivo, em grau de recurso, poderá, no prazo de <span class="g-prazo">vinte dias, contados da respectiva ciência</span>, requerer nova revisão, por meio de requerimento dirigido <span class="g-comp">ao Delegado da Receita Estadual</span> [...]
+> > > Art. 18 - Correrão à conta do sujeito passivo, e serão por este satisfeitas, todas as despesas decorrentes da avaliação contraditória.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Degrau | Quem decide | Prazo para pedir | Prazo para decidir | Quando |
+> > > | --- | --- | --- | --- | --- |
+> > > | 1º | Auditor-Fiscal responsável | 20 dias da ciência | 20 dias do recebimento | sempre que discordar |
+> > > | 2º | Delegado da Receita Estadual | 20 dias da ciência | 20 dias, conclusivo | só se majorado |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Mandar o pedido direto ao Delegado ou abrir o 2º degrau quando o valor é só confirmado.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- ITCD: base de cálculo, avaliação e alíquotas]] — resumo nas linhas 7094-7098; literal nas 7102-7116; lupa na 7132.
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7094` e `:7102`–`:7126` (Decreto 33.156/89, arts. 17 e 18; Lei 8.821/89, arts. 14 e 15, na linha 6910).
+>
+> > [!question]- 13/11 13:32 · Legislação Tributária Estadual (RS) · Treino de base de cálculo do ITCD pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — alienação no curso do inventário: base de 50% se há meação, integral se não há
+> > João, casado, faleceu e deixou cônjuge meeira. Na sucessão legítima, os herdeiros venderam um imóvel do espólio no curso do inventário. Pelo Regulamento do ITCD, a base de cálculo do imposto sobre esse imóvel é
+> >
+> > (A) integral, porque a venda ocorreu antes da partilha.
+> > (B) 50% do valor apenas se não houver meação; havendo meação, é integral.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">nenhuma, porque o imóvel saiu do espólio antes da partilha.</mark>
+> > (D) 50% do valor, desde que a venda ocorra em até 30 dias da avaliação.
+> > (E) <mark style="background:#affad1">50% do valor do imóvel, porque há meação.</mark>
+> >
+> > **Marquei:** 🟥 C (chute) · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Vender o bem durante o inventário ==não apaga o imposto==: o que foi alienado continua tendo base de cálculo. O Regulamento só muda o **tamanho** dessa base: ==50% do valor se houver meação== (a metade do cônjuge não é herança) e ==integral se não houver==. A (B) inverte os dois casos; a (C) some com a base; a (D) inventa uma condição de prazo.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > § 8º - Se ocorrer alienação de imóvel [...] <span class="g-cond">no curso do inventário</span>, a base de cálculo do imposto nas transmissões por sucessão legítima é <span class="g-num">50% do valor</span> dos bens [...] alienados, <span class="g-cond">se houver meação</span>, e <span class="g-num">integral</span>, <span class="g-cond">não havendo meação</span>.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Venda no curso do inventário (sucessão legítima) | Base de cálculo |
+> > > | --- | --- |
+> > > | Há cônjuge meeiro | 50% do valor do bem alienado |
+> > > | Não há meação | valor integral |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Dizer que a venda antes da partilha tira o bem da base, ou inverter a regra (50% sem meação).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- ITCD: base de cálculo, avaliação e alíquotas]] — resumo na linha 7030; literal na 7050.
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7030` e `:7050` (Decreto 33.156/89, art. 14, § 8º).
+>
+> > [!question]- 13/11 13:32 · Legislação Tributária Estadual (RS) · Treino de reavaliação do ITCD pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — reavaliação se não pago em 5 anos da ciência, com base de 50.000 UPF-RS ou mais
+> > Sobre a avaliação do imóvel e a reavaliação no Regulamento do ITCD, é **correto** afirmar:
+> >
+> > (A) <mark style="background:#affad1">Os bens são reavaliados sempre que o imposto não for pago em 5 anos da ciência da avaliação, desde que a base de cálculo seja igual ou superior a 50.000 UPF-RS.</mark>
+> > (B) Entra na avaliação do imóvel a construção feita nele pelo adquirente, mesmo que comprovada por alvará, notas fiscais do material e CND da obra.
+> > (C) Os bens são reavaliados sempre que o imposto não for pago em 5 anos da ciência da avaliação, qualquer que seja o valor da base de cálculo.
+> > (D) A obra de melhoria no entorno do bem não justifica a reavaliação de ofício; só justifica a obra feita no próprio bem.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">Os bens são reavaliados sempre que o imposto não for pago em 2 anos da ciência da avaliação, desde que a base de cálculo seja igual ou superior a 50.000 UPF-RS.</mark>
+> >
+> > **Marquei:** 🟥 E (chute) · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A reavaliação automática pega o imposto ==parado há muito tempo e de valor alto==: não pago em ==5 anos da ciência da avaliação== **e** base ==igual ou superior a 50.000 UPF-RS==. Os dois requisitos andam juntos (a C tira o de valor). A (E) trocou o prazo por 2 anos, raciocinando que um prazo menor favorece o Fisco; o número é do texto, não da lógica. A (B) inverte o art. 15 (a construção do adquirente, comprovada, **fica fora**), e a (D) contraria o § 3º, "c", que inclui a obra no entorno.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > § 4º - Independentemente do disposto no § 2º, os bens [...] serão reavaliados sempre que o pagamento do imposto não se tenha efetivado no prazo de <span class="g-prazo">5 (cinco) anos, contado da data de ciência da avaliação</span>, e <span class="g-cond">desde que a base de cálculo do imposto seja igual ou superior a 50.000 UPF-RS</span>.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Reavaliação | Quando |
+> > > | --- | --- |
+> > > | De ofício por circunstância posterior (§ 3º) | omissão na DIT, erro formal, obra no bem **ou no entorno**, mudança de mercado ou da empresa |
+> > > | Automática (§ 4º) | não pago em **5 anos** da ciência **e** base ≥ **50.000 UPF-RS** |
+> > > | Construção do adquirente (art. 15) | fica fora da avaliação, se comprovada |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar o prazo de 5 anos ou tirar o piso de 50.000 UPF-RS.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- ITCD: base de cálculo, avaliação e alíquotas]] — resumo na linha 7033; literal na 7092.
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7033` e `:7092` (Decreto 33.156/89, art. 16, §§ 3º e 4º; art. 15).
+>
+> > [!question]- 13/11 13:59 · Legislação Tributária Estadual (RS) · Treino de avaliação do imóvel no ITCD pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — construção do adquirente fica fora da avaliação, se comprovada
+> > Rui recebeu um terreno e nele construiu uma casa. Na avaliação do imóvel para o ITCD, pelo Regulamento:
+> >
+> > (A) o valor da construção entra integralmente na avaliação.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">entra na avaliação 50% do valor da construção.</mark>
+> > (C) o valor da construção fica fora da avaliação, mesmo sem nenhuma comprovação.
+> > (D) o valor da construção só fica fora se a obra tiver sido concluída antes da entrega da DIT.
+> > (E) <mark style="background:#affad1">o valor da construção fica fora da avaliação, desde que Rui a comprove com alvará de licença, notas fiscais do material e CND da obra.</mark>
+> >
+> > **Marquei:** 🟥 B (chute) · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A casa que o adquirente ergueu ==não foi transmitida== a ele: foi feita por ele. Por isso o ==valor da construção fica fora== da avaliação do imóvel, **todo**, e não pela metade, desde que ele a ==comprove== com ==alvará de licença, notas fiscais do material e CND da obra==. O 50% da (B) veio de outra regra, a da venda no curso do inventário com meação (art. 14, § 8º): contaminação dentro do mesmo heading. A (C) tira a exigência de prova.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Art. 15 - <span class="g-cond">Não se inclui na avaliação do imóvel o valor da construção nele executada, pelo adquirente</span> e <span class="g-cond">comprovada por este</span> mediante exibição, ao funcionário responsável pela avaliação, dos seguintes documentos: I - alvará de licença para construção; II - notas fiscais do material adquirido para a construção; [...]
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Efeito na base |
+> > > | --- | --- |
+> > > | Construção feita pelo adquirente, comprovada (art. 15) | fica fora, por inteiro |
+> > > | Venda no curso do inventário, com meação (art. 14, § 8º) | base de 50% |
+> > > | Venda no curso do inventário, sem meação | base integral |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Levar o 50% da meação para a construção, ou dispensar a comprovação.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- ITCD: base de cálculo, avaliação e alíquotas]] — resumo na linha 7032; literal nas 7064-7070.
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7032` e `:7064` (Decreto 33.156/89, art. 15).
+>
+> > [!question]- 13/11 13:58 · Legislação Tributária Estadual (RS) · Treino de fato gerador do ICMS (LC 87/96) pela /aula das ilusões de saber (estilo FCC, item ilustrativo, sem lastro de prova) — transporte intermunicipal: fato gerador no início da prestação
+> > Uma transportadora foi contratada em Caxias do Sul para levar uma carga até Pelotas. Pela LC 87/1996, o fato gerador do ICMS sobre esse transporte intermunicipal ocorre no momento
+> >
+> > (A) da entrega da carga ao destinatário em Pelotas.
+> > (B) <mark style="background:#affad1">do início da prestação do serviço de transporte.</mark>
+> > (C) da assinatura do contrato de transporte, em Caxias do Sul.
+> > (D) do pagamento do frete pelo tomador.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">do ato final do transporte, regra que vale para todo transporte interestadual e intermunicipal.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Transporte ==interestadual e intermunicipal== gera o ICMS ==quando a prestação começa== (art. 12, V). O ==ato final== do transporte só é o momento do fato gerador no transporte ==iniciado no exterior== (art. 12, VI): é a exceção, não a regra. Reincidência: você errou este ponto com certeza em 03/11 e de novo em 04/11 e 05/11.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Transporte | Fato gerador |
+> > > | --- | --- |
+> > > | interestadual ou intermunicipal | início da prestação (V) |
+> > > | iniciado no exterior | ato final do transporte (VI) |
+> > > | interestadual a tomador não contribuinte de outra UF, sem vínculo com operação subsequente | início da prestação (XIV) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Estender o "ato final" (que é só do transporte vindo do exterior) a todo transporte.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > LC 87/96, art. 12: "Considera-se ocorrido o fato gerador do imposto no momento: [...] V - do início da prestação de serviços de transporte interestadual e intermunicipal, de qualquer natureza; VI - do ato final do transporte iniciado no exterior;"
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei Complementar nº 87/96]] — literal na linha 4762 (já grifado em vermelho, sem novo grifo) · reincidente (03/11, 04/11, 05/11)
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:4762` (LC 87/96, art. 12, V e VI).
+>
+> > [!question]- 13/11 14:17 · Legislação Tributária Estadual (RS) · Treino de processo contencioso da Lei 6.537/73 pela /aula das ilusões de saber (estilo FCC, item ilustrativo, sem lastro de prova) — impugnação em 30 dias; recurso voluntário em 15, com efeito suspensivo
+> > Uma empresa foi notificada de um Auto de Lançamento do ICMS gaúcho. Ela impugnou o Auto e perdeu na primeira instância. Pela Lei 6.537/1973,
+> >
+> > (A) a impugnação cabe em 15 dias da notificação, e o recurso voluntário, em 30 dias da intimação da decisão.
+> > (B) <mark style="background:#affad1">a impugnação cabe em 30 dias da notificação, e o recurso voluntário, em 15 dias da intimação da decisão, com efeito suspensivo.</mark>
+> > (C) os dois prazos são de 30 dias, e o recurso voluntário não tem efeito suspensivo.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">a impugnação cabe em 20 dias, e o recurso voluntário, em 15 dias, com efeito suspensivo.</mark>
+> > (E) a impugnação cabe em 30 dias, e o recurso voluntário, em 15 dias, admitindo-se nele a prova testemunhal.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Duas portas, dois prazos: para ==impugnar== o Auto, ==30 dias== da notificação; para o ==recurso voluntário== ao TARF contra a decisão de 1ª instância, ==15 dias== da intimação, com ==efeito suspensivo== e só ==prova documental==. O recurso você acertou; o prazo da impugnação, não (20 não existe aqui). Reincidência: você errou este ponto com certeza em 05/11.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Ato | Prazo | Conta de |
+> > > | --- | --- | --- |
+> > > | impugnação (art. 28) | 30 dias | notificação ou intimação |
+> > > | decisão de 1ª instância (art. 37) | 15 dias | — |
+> > > | recurso voluntário (art. 45) | 15 dias | intimação da decisão |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar o 30 da impugnação por outro número, mantendo o 15 do recurso correto.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Lei 6.537/73, art. 28: "A impugnação e a contestação, formalizadas por escrito e instruídas com os documentos em que se fundamentarem, serão apresentadas no prazo de 30 (trinta) dias, contado da notificação ou intimação, à repartição mencionada no artigo 24." · Resumo do art. 45 na nota: recurso voluntário em 15 dias da intimação, com efeito suspensivo, só prova documental.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: processo contencioso, recursos e definitividade]] — resumo nas linhas 8267 e 8409; literal na 8311 (30 dias já grifado em vermelho, sem novo grifo) · reincidente (05/11)
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8267`, `:8311` e `:8409` (Lei 6.537/73, arts. 28 e 45).
+>
+> > [!question]- 13/11 14:23 · Legislação Tributária Estadual (RS) · Treino de prazos de pagamento do ITCD pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — venda de bem no inventário, com autorização judicial, não altera o prazo
+> > No inventário judicial de Marta, os herdeiros obtiveram autorização judicial e venderam um imóvel antes da partilha. Pelo Regulamento do ITCD, o prazo para pagar o imposto da sucessão
+> >
+> > (A) <mark style="background:#affad1">não se altera pela venda do bem, autorizada judicialmente, no curso do inventário.</mark>
+> > (B) passa a contar da data da venda, em 30 dias.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">é antecipado: o imposto sobre o imóvel vendido deve ser pago antes da escritura de venda.</mark>
+> > (D) é prorrogado até a expedição dos formais, sem prazo final.
+> > (E) deixa de correr para o imóvel vendido, porque o bem saiu do espólio.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A venda de um bem durante o inventário, ==com autorização judicial==, ==não mexe no prazo== do ITCD da herança: o imposto continua a vencer pela regra do inventário (no judicial, 30 dias do trânsito em julgado da sentença do cálculo e antes dos formais). A (C) trouxe a lógica da escritura pública ("antes da lavratura") para a escritura de **venda**, que é outro negócio (a venda onerosa não é fato gerador do ITCD). A (B) e a (D) mudam o prazo; a (E) apaga o imposto.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > § 1º - A alienação de bens [...] <span class="g-cond">no curso de processo de inventário, mediante autorização judicial</span>, <span class="g-cond">não altera o prazo para pagamento do imposto</span> devido pela transmissão decorrente de sucessão legítima ou testamentária [...]
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Venda no curso do inventário | Efeito |
+> > > | --- | --- |
+> > > | No prazo (Reg. art. 30, § 1º) | nenhum: vale o prazo do inventário |
+> > > | Na base (Reg. art. 14, § 8º) | 50% com meação; integral sem meação |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Antecipar ou recontar o prazo por causa da venda.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- ITCD: pagamento, obrigações acessórias e de terceiros]] — resumo na linha 7234; literal na 7305; lupa na 7334.
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7234` e `:7305` (Decreto 33.156/89, art. 30, § 1º).
+
 ### 12/11
 
 > [!calendar]- 📅 12/11/2026 (7 dúvidas · clique para expandir)

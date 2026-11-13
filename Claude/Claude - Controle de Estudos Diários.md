@@ -16,6 +16,34 @@ tags:
 
 ### Novembro 2026
 
+> [!calendar]- 📅 13/11/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** Multas formais da Lei 6.537/73: não entregar a declaração não anual do Simples é 60 UPF-RS por período (metade da EFD, 120); erro a menor é 2,5%, mín. 15 (R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** Guia informativa não anual: 120 UPF-RS por guia (Simples, 30); o 1% do valor adicionado, mín. 50, é da guia anual (R2 da /revisao S1-b, chute).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** ITCD (lote 1 da /aula): diretor com excesso de poderes responde pessoalmente, limitado ao período do cargo (ilusão de saber: trouxe o art. 11) e avaliação contraditória em dois degraus de 20 dias, Delegado só se majorado (chute); 1 de 3.
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** ITCD (lote 3 da /aula, intermediário): venda no curso do inventário tem base de 50% com meação e integral sem; reavaliação automática se não pago em 5 anos da ciência e base ≥ 50.000 UPF-RS (dois chutes errados); 1 de 3.
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** ITCD (lote 4 da /aula): construção feita pelo adquirente fica fora da avaliação, por inteiro, se comprovada (marcou o 50% da meação, chute); 3 de 4.
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** ITCD (lote 6 da /aula, intermediário): venda de bem no inventário, com autorização judicial, não altera o prazo de pagamento (marcou antecipação antes da escritura); 2 de 3.
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** Fato gerador do ICMS no transporte intermunicipal: início da prestação; o ato final é só do transporte iniciado no exterior (lote 4 da /aula das ilusões de saber; reincidente de 03/11).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** Processo contencioso da Lei 6.537/73: impugnação em 30 dias da notificação; recurso voluntário em 15 da intimação, com efeito suspensivo (lote 6 da /aula das ilusões de saber; reincidente de 05/11).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Estatística|P1 - Estatística]]
+>   * **Assunto:** Gráficos da distribuição de frequências: ogiva (acumulada) usa os limites das classes; polígono liga os pontos médios (R1 da /revisao S1, chute).
+>   * **Ação:** Salvo em Claude - P1 - Estatística (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Constitucional|P1 - Direito Constitucional]]
+>   * **Assunto:** Município fora do rol da concorrente, mas suplementa a lei federal e a estadual no que couber (lote 2 da /aula das ilusões de saber; reincidente de 01/11).
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
+>   * **Assunto:** Omissão de receita (LC 214, art. 335): informado por terceiros superior ao declarado; ativo oculto também é omissão (lote 5 da /aula das ilusões de saber; reincidente de 01/11).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
+
 > [!calendar]- 📅 12/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Estatística|P1 - Estatística]]
 >   * **Assunto:** Testes de Hipóteses: erro tipo I é rejeitar H0 **verdadeira** (o "não rejeitar H0 falsa" é o tipo II) e potência = 1 − β, não p-valor (lote P16 da /slot S4, 1 de 3).

@@ -46,6 +46,42 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 13/11
+
+> [!calendar]- 📅 13/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 13/11 14:08 · Reforma Tributária · Treino de omissão de receita (LC 214/2025, art. 335) pela /aula das ilusões de saber (estilo FCC, item ilustrativo, sem lastro de prova) — informação de terceiros superior ao declarado; ativo oculto é omissão
+> > Pela LC 214/2025, caracterizam omissão de receita e ocorrência de operações sujeitas à CBS e ao IBS as hipóteses abaixo, **exceto**:
+> >
+> > (A) saldo credor na conta caixa, apresentado na escrituração ou apurado em procedimento fiscal.
+> > (B) <mark style="background:#affad1">valores recebidos pelo contribuinte, informados por administradoras de cartão ou instituições financeiras, inferiores ao valor das operações declaradas.</mark>
+> > (C) manutenção, no passivo, de obrigações já pagas ou cuja exigibilidade não seja comprovada.
+> > (D) receita líquida inferior ao custo das mercadorias vendidas ou dos serviços prestados no período.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">ativo oculto, cujo registro não consta da contabilidade no período do procedimento fiscal.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A presunção nasce quando ==terceiros informam mais== do que o contribuinte declarou: o dinheiro que entrou ==supera== as operações declaradas. Se o informado é ==inferior==, não há receita escondida. O ==ativo oculto== (bem que existe e não está na contabilidade) é omissão, sim (inciso V): foi comprado com dinheiro que não passou pelos livros. Reincidência: você errou este ponto em 13/10 e com certeza em 01/11.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Hipótese | Por que é omissão |
+> > > | --- | --- |
+> > > | informado por terceiros **superior** ao declarado (XII) | entrou mais do que se declarou |
+> > > | ativo oculto (V) | bem pago com recurso fora dos livros |
+> > > | saldo credor de caixa (II) | saiu mais do que entrou: houve entrada escondida |
+> > > | obrigação já paga mantida no passivo (III) | passivo fictício esconde o pagamento |
+> > > | receita líquida inferior ao custo (XIII) | vendeu abaixo do custo, sinal de venda sem nota |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar "superiores" por "inferiores" no inciso XII.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > LC 214/2025, art. 335: "V - ativo oculto, cujo registro não consta na contabilidade no período do procedimento fiscal; [...] XII - valores recebidos pelo contribuinte, informados por instituições financeiras, administradoras de cartão, [...] superiores ao valor das operações declaradas;"
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Fiscalização: omissão de receita e presunções (art. 335)]] — linhas 1723 e 1730 · reincidente (13/10, 01/11) · grifei em vermelho "ativo oculto" (1723); "superiores" (1730) já estava
+> > > **Fonte:** `MATERIAS/P2 - Reforma Tributária.md:1723` e `:1730` (LC 214/2025, art. 335, V e XII).
+
 ### 11/11
 
 > [!calendar]- 📅 11/11/2026 (1 dúvida · clique para expandir)

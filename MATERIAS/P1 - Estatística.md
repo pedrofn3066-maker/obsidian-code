@@ -145,7 +145,7 @@ Vale notar duas outras importantes relações:
 > - **Gráficos complementares:**
 >   - **Hastes ou Bastões:** para dados **discretos** não agrupados em classes.
 >   - **Polígono de Frequências:** gráfico em linha que liga os **pontos médios ($PM_i$)** das bases superiores dos retângulos do histograma, fechando nas pontas com duas classes fictícias de frequência $0$ (possui a **mesma área** do histograma).
->   - **Ogiva (Polígono de Frequências Acumuladas):** representa frequências acumuladas ($f_{\text{ac}}$ ou $F_{\text{ac}}$); **diferente do polígono comum**, usa os **limites extremos** das classes no eixo horizontal (e não os pontos médios).
+>   - **Ogiva (Polígono de Frequências Acumuladas):** representa frequências acumuladas ($f_{\text{ac}}$ ou $F_{\text{ac}}$); **diferente do polígono comum**, usa os <mark style="background:rgba(255,0,0,0.25)">**limites extremos** das classes</mark> no eixo horizontal (e não os pontos médios).
 > **Lastro:** Estratégia Concursos LDI Estatística, Aula 1 (Apresentação de Dados), p. 187–188 e 246–249.
 
 ## Medidas de Posição

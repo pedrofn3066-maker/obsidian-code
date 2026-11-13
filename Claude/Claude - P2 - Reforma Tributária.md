@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 13/11
+
+> [!question]- 13/11/2026 · P2 - Reforma Tributária · Omissão de receita: informado por terceiros superior ao declarado; ativo oculto também é omissão (lote 5 da /aula das ilusões de saber)
+> **Explicação do Tutor:**
+> A presunção do inciso XII exige que terceiros informem ==mais== que o declarado (==superiores==); ==inferiores== não escondem receita. O ==ativo oculto== está no rol (inciso V): bem fora dos livros foi pago com dinheiro fora dos livros.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Hipótese | É omissão? |
+> > | --- | --- |
+> > | terceiros informam valor superior ao declarado | sim (XII) |
+> > | terceiros informam valor inferior | não |
+> > | ativo oculto | sim (V) |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Fiscalização: omissão de receita e presunções (art. 335)]]
+
 ### 11/11
 
 > [!question]- 11/11/2026 · Reforma Tributária · Ressarcimento: Selic mensal mais 1% no mês do pagamento (P4 da /slot S5, chute, reincidente)

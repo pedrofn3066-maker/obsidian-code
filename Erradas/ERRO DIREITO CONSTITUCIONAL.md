@@ -29,6 +29,40 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 13/11
+
+> [!calendar]- 📅 13/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 13/11 13:02 · Direito Constitucional · Treino de competências do Município pela /aula das ilusões de saber (estilo FCC, item ilustrativo, sem lastro de prova) — Município fora do art. 24, mas suplementa a lei federal e a estadual
+> > A Câmara de um Município aprovou uma lei que detalha, para atender a peculiaridades locais, uma lei estadual de proteção do meio ambiente, matéria de competência legislativa concorrente da União, dos Estados e do DF. Essa lei municipal é
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">inconstitucional, porque os Municípios não constam do rol da competência legislativa concorrente e não podem legislar sobre essas matérias.</mark>
+> > (B) <mark style="background:#affad1">constitucional, porque o Município pode suplementar a legislação federal e a estadual no que couber.</mark>
+> > (C) constitucional, porque, sem lei federal de normas gerais, o Município exerce a competência legislativa plena.
+> > (D) inconstitucional, porque só os Estados podem suplementar as normas gerais da União.
+> > (E) constitucional, porque o Município edita as normas gerais do tema, ao lado da União.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Não estar no rol da competência concorrente ==não proíbe== o Município de legislar sobre o tema: a CF dá a ele, à parte, a competência de ==suplementar a legislação federal e a estadual no que couber==, junto com a de legislar sobre ==interesse local==. A competência ==plena== na falta de normas gerais é só dos ==Estados==, e as normas gerais são da ==União==. Reincidência: você já tinha errado este ponto com certeza em 01/11.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Ente | O que faz na matéria concorrente |
+> > > | --- | --- |
+> > > | União | normas gerais |
+> > > | Estados e DF | suplementam; sem norma geral, legislação plena |
+> > > | Município | fora do rol, mas suplementa a lei federal e a estadual no que couber (com interesse local) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "O Município não consta do art. 24, logo não pode legislar" é a armadilha: a ausência no rol não apaga a competência suplementar do art. 30.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > CF, art. 30: "Compete aos Municípios: I - legislar sobre assuntos de interesse local; II - suplementar a legislação federal e a estadual no que couber;" · art. 24, § 2º: "A competência da União para legislar sobre normas gerais não exclui a competência suplementar dos Estados." · § 3º: sem lei federal de normas gerais, os Estados exercem a competência legislativa plena.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Municípios - Organização e Competências (arts. 29 a 31 da CF/1988)]] (`MATERIAS/P1 - Direito Constitucional.md:2384` e `:2392`; rol do art. 24 em `:2095` e `:2119`) · reincidente (01/11, com certeza) · trecho já grifado em vermelho, sem novo grifo
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:2384`, `:2392`, `:2095`
+
 ### 10/11
 
 > [!calendar]- 📅 10/11/2026 (1 dúvida · clique para expandir)

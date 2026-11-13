@@ -1,6 +1,6 @@
 ---
 tipo: agenda
-atualizado: 2026-11-12
+atualizado: 2026-11-13
 ---
 
 # Agenda
@@ -391,3 +391,13 @@ dv.table(["Matéria", "Última", "Próxima sessão"], linhas);
 
 > [!info]- Desempenho (11/11, /aula)
 > **5 de 6** (83%) em 2 lotes: A1 3/3, A2 2/3. O único erro foi o termo inicial do art. 173, II (vício formal) trocado pelo do inciso I, marcado com certeza — ilusão de saber. 1 acerto frágil (medida preparatória, de chute). Dominou o termo inicial sem pagamento antecipado (5 erros no histórico) e o termo final em 31/12 do quinto ano.
+
+## Ilusões de saber (revisão transversal)
+
+**Treinado:** [[P2 - Contabilidade Avançada e de Custos#Livros contábeis]], [[P1 - Direito Constitucional#Municípios - Organização e Competências (arts. 29 a 31 da CF/1988)]], [[P1 - Direito Constitucional#- Intervenção Federal e Estadual (arts. 34 a 36 da CF/1988);]], [[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]], [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]], [[P1 - Macro Economia#- Balanço de Pagamentos;]], [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]], [[P2 - Legislação Tributária Estadual (RS)#- Lei Complementar nº 87/96]], [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: início do procedimento, lançamento, intimações e nulidades]], [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: processo contencioso, recursos e definitividade]] e [[P2 - Reforma Tributária#Fiscalização: omissão de receita e presunções (art. 335)]] (13/11, lotes 2 a 6) · **Cadernos:** [[ERRO DIREITO CONSTITUCIONAL]], [[ERRO P2 - Legislação Tributária Estadual (RS)]] e [[ERRO REFORMA TRIBUTÁRIA]] (blocos `13/11`) · **Lista:** `python3 PY/aula-fila.py --calibracao`
+
+> [!todo] Próxima sessão
+> **Antes de tudo, os três que voltam em 14/11:** prazo da **impugnação** (**30 dias** da notificação) × **recurso voluntário** (**15 dias** da intimação, efeito suspensivo, só prova documental), em drill de par gêmeo; **BP** (aumento de reservas vai a **débito**) e **intervenção estadual** (TJ provê representação: decreto só suspende o ato, sem Assembleia), os dois acertados no chute, em ângulo novo. Em **17/11**, confirmar em outro ângulo: Município suplementa no que couber, transporte no **início** da prestação, IPVA lançado (novo no registro, usado em 1º/1) e omissão de receita (terceiros **superiores**; ativo oculto entra). **Ainda sem revisita nesta rodada:** multa isolada (60% e 20% do valor da operação), ITCD diretor com excesso de poderes (volta 14/11), Súmula 653, contas próprias do empréstimo contratado e não liberado.
+
+> [!info]- Desempenho (13/11, /aula das ilusões de saber)
+> **11 de 15** (73%) em 5 lotes: L2 2/3, L3 3/3, L4 2/3, L5 2/3, L6 2/3. Certeza 8 de 8; nenhuma ilusão de saber nova. Os 4 erros, todos reincidências sem marca: exceção no lugar da regra (ato final do transporte), leitura de rol (Município fora do art. 24; ativo oculto) e número trocado (impugnação 20 em vez de 30). Funcionou: voltar o erro no lote seguinte, um nível abaixo; os três primeiros saíram certos. Dominados: Diário × Razão, usufruto com acrescer, prescrição do reincidente e antes do trânsito, crédito do não optante.

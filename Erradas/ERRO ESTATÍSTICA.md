@@ -26,6 +26,37 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 13/11
+
+> [!calendar]- 📅 13/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 13/11 05:55 · Estatística · Treino de Distribuição de frequências pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — ogiva usa os limites das classes; o polígono, os pontos médios
+> > Sobre a representação de uma distribuição de frequências, é **correto** afirmar:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">A ogiva liga os pontos médios das classes, plotados contra as frequências acumuladas.</mark>
+> > (B) <mark style="background:#affad1">O polígono de frequências liga os pontos médios das bases superiores dos retângulos do histograma e tem a mesma área do histograma.</mark>
+> > (C) O gráfico de hastes é indicado para dados contínuos agrupados em classes.
+> > (D) A ogiva representa as frequências simples de cada classe.
+> > (E) O rol é o conjunto dos dados brutos na ordem original da coleta.
+> >
+> > **Marquei:** 🟥 A (chute) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Quem usa **pontos médios** é o ==polígono de frequências==, que liga o topo dos retângulos do histograma (com duas classes fictícias de frequência 0 nas pontas) e por isso tem a ==mesma área== do histograma. A ==ogiva== mostra a frequência **acumulada**, que só está completa no fim da classe, então é plotada nos ==limites das classes==, não nos pontos médios (A). Hastes servem para dado **discreto** não agrupado (C); a ogiva é acumulada, não simples (D); o rol é o conjunto **ordenado**, e dados brutos ficam na ordem da coleta (E).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Gráfico | Frequência | Eixo horizontal |
+> > > | --- | --- | --- |
+> > > | Polígono de frequências | simples | **pontos médios** das classes (mesma área do histograma) |
+> > > | Ogiva | **acumulada** | **limites** das classes |
+> > > | Hastes ou bastões | simples | valores discretos, sem classes |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Passar para a ogiva o "ponto médio" do polígono. Acumulado se marca onde a classe termina.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Estatística#Distribuição de frequências]] — gráficos complementares nas linhas 145-148; rol na 84 ([[P1 - Estatística#Conceitos iniciais, variáveis e séries]]).
+> > > **Fonte:** `MATERIAS/P1 - Estatística.md:145`–`:148` e `:84`; lastro da nota: Estratégia Concursos LDI Estatística, Aula 1, p. 187–188 e 242–249 (PDF não lido nesta sessão).
+
 ### 12/11
 
 > [!calendar]- 📅 12/11/2026 (7 dúvidas · clique para expandir)

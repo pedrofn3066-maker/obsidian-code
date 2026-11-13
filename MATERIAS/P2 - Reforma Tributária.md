@@ -1720,7 +1720,7 @@ I - operação com bens materiais ou imateriais, inclusive direitos, ou com serv
 II - <mark class="prova" style="background:rgba(0,170,170,0.28)">saldo credor na conta caixa, apresentado na escrituração ou apurado em procedimento fiscal</mark>;
 III - <mark class="prova" style="background:rgba(0,170,170,0.28)">manutenção, no passivo, de obrigações já pagas ou cuja exigibilidade não seja comprovada</mark>;
 IV - falta de escrituração de pagamentos efetuados pela pessoa jurídica;
-V - ativo oculto, cujo registro não consta na contabilidade no período do procedimento fiscal;
+V - <mark style="background:rgba(255,0,0,0.25)">ativo oculto</mark>, cujo registro não consta na contabilidade no período do procedimento fiscal;
 VI - falta de registro contábil de documento relativo a operações com bens ou serviços;
 VII - valores creditados em conta de depósito ou investimento <mark style="background:#fff88f">sem comprovação da origem, mediante documentação idônea</mark>, pelo titular regularmente intimado;
 VIII - <mark class="prova" style="background:rgba(0,170,170,0.28)">suprimento de caixa por administrador, sócio, titular ou acionista controlador (inclusive por terceiros) sem comprovação satisfatória de efetividade da entrega e origem dos recursos</mark>;

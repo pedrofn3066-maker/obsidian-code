@@ -8,6 +8,141 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 13/11
+
+> [!question]- 13/11/2026 · P2 - Legislação Tributária Estadual (RS) · Impugnação em 30 dias da notificação; recurso voluntário em 15 da intimação (lote 6 da /aula das ilusões de saber)
+> **Explicação do Tutor:**
+> ==Impugnar== o Auto: ==30 dias== da notificação. ==Recurso voluntário== ao TARF: ==15 dias== da intimação da decisão, com ==efeito suspensivo== e só prova documental. O 15 você tem; o 30 da porta de entrada é que escapa.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ato | Prazo |
+> > | --- | --- |
+> > | impugnação | 30 dias da notificação |
+> > | recurso voluntário | 15 dias da intimação |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: processo contencioso, recursos e definitividade]]
+
+> [!question]- 13/11/2026 · P2 - Legislação Tributária Estadual (RS) · Transporte: fato gerador no início da prestação; ato final só se iniciado no exterior (lote 4 da /aula das ilusões de saber)
+> **Explicação do Tutor:**
+> Transporte ==interestadual ou intermunicipal==: o ICMS nasce no ==início da prestação==. O ==ato final== só manda no transporte ==iniciado no exterior==, a exceção que você estendeu para a regra.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Transporte | Fato gerador |
+> > | --- | --- |
+> > | interestadual ou intermunicipal | início da prestação |
+> > | iniciado no exterior | ato final |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei Complementar nº 87/96]]
+
+> [!question]- 13/11/2026 · P2 - Legislação Tributária Estadual (RS) · Simples Nacional: não entregar é 60 UPF-RS, metade da EFD (análise enxuta do R1 da /revisao S1)
+> **Explicação do Tutor:**
+> Duas declarações eletrônicas, duas tabelas parecidas. Na ==EFD==, não entregar custa ==120 UPF-RS por período==; na declaração não anual do ==Simples Nacional==, custa a metade, ==60 UPF-RS por período==. O erro que reduz o imposto no Simples é proporcional: ==2,5% da diferença, mín. 15 UPF-RS==. A troca foi levar o 120 da EFD para o Simples.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Obrigação | Não entregar | Omitir ou errar |
+> > | --- | --- | --- |
+> > | EFD | 120 UPF-RS por período | 1%, mín. 120 UPF-RS |
+> > | Simples (não anual) | 60 UPF-RS por período | imposto a menor: 2,5%, mín. 15 UPF-RS |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7756`
+
+> [!question]- 13/11/2026 · P2 - Legislação Tributária Estadual (RS) · Guia não anual: 120 por guia, Simples 30; o 1% é da guia anual (análise enxuta do R2 da /revisao S1-b)
+> **Explicação do Tutor:**
+> Quem decide a multa é a ==periodicidade== da guia. Na guia ==não anual==, o valor é fixo por guia: ==120 UPF-RS==, ou ==30 UPF-RS== para o optante do Simples. Na guia ==anual==, a multa é proporcional: ==1% do valor adicionado, mín. 50 UPF-RS==. O Simples tem três números vizinhos (30 na guia, 60 e 15 na declaração): é ali que a banca troca.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Documento | Multa por não entregar |
+> > | --- | --- |
+> > | Guia não anual (geral) | 120 UPF-RS por guia |
+> > | Guia não anual (Simples) | 30 UPF-RS por guia |
+> > | Guia anual | 1% do VA, mín. 50 UPF-RS |
+> > | Declaração não anual do Simples | 60 UPF-RS por período |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7750`
+
+> [!question]- 13/11/2026 · P2 - Legislação Tributária Estadual (RS) · ITCD: diretor responde pessoalmente, limitado ao período do cargo (análise enxuta do lote 1 da /aula)
+> **Explicação do Tutor:**
+> O ITCD tem três grupos de responsáveis, cada um com seu limite. O ==diretor, gerente ou representante== que age com excesso de poderes responde ==pessoalmente==, até o ==período do cargo==. O sucessor e o meeiro respondem até o ==quinhão, legado ou meação==. Pais, tutores, inventariante e tabeliães só entram se for ==impossível cobrar do contribuinte==, e só pela ==multa moratória==. Você tinha certeza e trouxe a regra deste último grupo para o diretor.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Quem | Como responde | Limite |
+> > | --- | --- | --- |
+> > | Diretor (art. 9º, II, c) | pessoal | período do cargo |
+> > | Sucessor e meeiro (art. 9º, I, a) | pessoal | quinhão, legado ou meação |
+> > | Pais, tutores, inventariante, tabeliães (art. 11) | solidária, se impossível cobrar do contribuinte | só multa moratória |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- ITCD: contribuinte e responsável]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6737`
+
+> [!question]- 13/11/2026 · P2 - Legislação Tributária Estadual (RS) · ITCD: avaliação contraditória em dois degraus de 20 dias (análise enxuta do lote 1 da /aula)
+> **Explicação do Tutor:**
+> Quem discorda da avaliação pede a revisão primeiro ao ==Auditor-Fiscal responsável==, em ==20 dias da ciência==. Ele refaz ou confirma em 20 dias. Só ==se o valor for majorado== abre-se o 2º degrau, o ==Delegado da Receita Estadual==, de novo em 20 dias, com decisão conclusiva. As despesas são ==do sujeito passivo==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Degrau | Quem | Prazo | Quando |
+> > | --- | --- | --- | --- |
+> > | 1º | Auditor-Fiscal responsável | 20 dias da ciência | sempre |
+> > | 2º | Delegado | 20 dias da ciência | só se majorado |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- ITCD: base de cálculo, avaliação e alíquotas]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7094`
+
+> [!question]- 13/11/2026 · P2 - Legislação Tributária Estadual (RS) · ITCD: venda no inventário tem base de 50% com meação (análise enxuta do lote 3 da /aula)
+> **Explicação do Tutor:**
+> Vender um bem do espólio durante o inventário ==não tira o bem da base==. O Regulamento só ajusta o tamanho: ==50% se houver meação==, porque a metade do cônjuge não é herança, e ==integral se não houver==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Venda no inventário | Base |
+> > | --- | --- |
+> > | com meação | 50% |
+> > | sem meação | integral |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- ITCD: base de cálculo, avaliação e alíquotas]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7030`
+
+> [!question]- 13/11/2026 · P2 - Legislação Tributária Estadual (RS) · ITCD: reavaliação automática em 5 anos, base de 50.000 UPF-RS ou mais (análise enxuta do lote 3 da /aula)
+> **Explicação do Tutor:**
+> Há reavaliação automática quando o imposto ==não é pago em 5 anos da ciência da avaliação== **e** a base é ==igual ou superior a 50.000 UPF-RS==. São dois requisitos juntos. Você escolheu 2 anos por lógica ("prazo menor, Fisco cobra mais"): número de prazo não se deduz, se lembra.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Requisito | Valor |
+> > | --- | --- |
+> > | Tempo sem pagar | 5 anos da ciência |
+> > | Base | ≥ 50.000 UPF-RS |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- ITCD: base de cálculo, avaliação e alíquotas]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7033`
+
+> [!question]- 13/11/2026 · P2 - Legislação Tributária Estadual (RS) · ITCD: construção do adquirente fica fora da avaliação, se comprovada (análise enxuta do lote 4 da /aula)
+> **Explicação do Tutor:**
+> A casa que o adquirente construiu ==não foi transmitida==: foi feita por ele. Por isso o valor dela ==fica fora da avaliação, por inteiro==, desde que ele ==comprove== com alvará, notas fiscais do material e CND da obra. O 50% que você marcou é da ==venda no inventário com meação==, outra regra do mesmo heading.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Base |
+> > | --- | --- |
+> > | Construção do adquirente, comprovada | fora, por inteiro |
+> > | Venda no inventário com meação | 50% |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- ITCD: base de cálculo, avaliação e alíquotas]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7032`
+
+> [!question]- 13/11/2026 · P2 - Legislação Tributária Estadual (RS) · ITCD: venda no inventário não altera o prazo de pagamento (análise enxuta do lote 6 da /aula)
+> **Explicação do Tutor:**
+> Vender um bem do espólio durante o inventário, ==com autorização judicial==, ==não muda o prazo== do ITCD da herança: vale o prazo do inventário. A venda só mexe na ==base== (50% se há meação). O "antes da escritura" que você marcou é a regra da escritura pública de doação ou partilha, não da escritura de venda.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Venda no inventário | Efeito |
+> > | --- | --- |
+> > | Prazo | não muda |
+> > | Base | 50% com meação; integral sem |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- ITCD: pagamento, obrigações acessórias e de terceiros]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7234`
+
 ### 12/11
 
 > [!question]- 12/11/2026 · Legislação Tributária Estadual (RS) · Documentos no trânsito: 5% só dos não exibidos (aula P11)

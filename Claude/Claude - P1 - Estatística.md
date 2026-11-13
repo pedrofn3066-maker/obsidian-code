@@ -8,6 +8,21 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 13/11
+
+> [!question]- 13/11/2026 · P1 - Estatística · Ogiva nos limites, polígono nos pontos médios (análise enxuta do R1 da /revisao S1)
+> **Explicação do Tutor:**
+> O ==polígono de frequências== liga os ==pontos médios== do topo dos retângulos do histograma e fecha nas pontas com classes fictícias de frequência 0, por isso tem a mesma área do histograma. A ==ogiva== é de frequência ==acumulada==: o acumulado de uma classe só fica completo quando ela termina, então a ogiva usa os ==limites das classes==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Gráfico | Frequência | Eixo horizontal |
+> > | --- | --- | --- |
+> > | Polígono | simples | pontos médios |
+> > | Ogiva | acumulada | limites das classes |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Estatística#Distribuição de frequências]] — `MATERIAS/P1 - Estatística.md:148`
+
 ### 12/11
 
 > [!question]- 12/11/2026 · P1 - Estatística · Erro tipo I é rejeitar H0 verdadeira (análise enxuta do lote P16)

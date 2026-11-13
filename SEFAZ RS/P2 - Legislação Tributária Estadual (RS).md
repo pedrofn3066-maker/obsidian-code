@@ -7027,10 +7027,10 @@ Os valores são atualizados pela variação da UPF-RS (nota do Anexo e art. 7º,
 - O que **o regulamento acrescenta** à avaliação:
   - <mark>Prazo</mark> (§ 4º): a Receita Estadual avalia em **30 dias** do recebimento da petição do art. 34 ou da DIT do art. 35; havendo diligência para complementar dados, o prazo conta da complementação.
   - <mark>Cotações</mark>: títulos da dívida pública, ações e títulos negociáveis em bolsa valem pela **cotação oficial de abertura do dia da avaliação** (§ 5º); sem pregão ou sem negociação no dia, vale a abertura do dia anterior, **regredindo até 180 dias** (§ 11); a ação, quota ou título não negociado em bolsa, ou não negociado nos 180 dias anteriores à avaliação, segue as instruções da Receita Estadual (§ 12), assim como as empresas de capital fechado (§ 13). **Ouro e moeda estrangeira** valem pela cotação oficial do dia da avaliação (§ 6º).
-  - <mark>Alienação no curso do inventário</mark> (§ 8º): na sucessão legítima, a base de cálculo dos bens alienados é **50%** do valor se houver meação, e **integral** se não houver.
+  - <mark>Alienação no curso do inventário</mark> (§ 8º): na sucessão legítima, a base de cálculo dos bens alienados é <mark style="background:rgba(255,0,0,0.25)">**50%** do valor se houver meação</mark>, e **integral** se não houver.
   - <mark>Precatório</mark> (§ 14, Dec. 56.504/22): no pagamento de crédito preferencial em precatório (CF, art. 100, § 2º), integra a base a parcela efetivamente paga.
-  - <mark>Construção do adquirente</mark> (art. 15, p. 8): não entra na avaliação do imóvel o valor da construção feita pelo adquirente, comprovada por alvará de licença, notas fiscais do material e CND da obra.
-- <mark>Correção e reavaliação</mark> (Reg. art. 16, p. 9): a correção pela UPF-RS (caput e § 1º) é a do art. 13 da Lei. O § 3º define as "circunstâncias posteriormente conhecidas" que justificam a **reavaliação de ofício**: (a) omissão ou prestação indevida de informação na DIT; (b) erro formal na definição do valor venal; (c) comprovada obra de melhoria no bem ou no seu entorno que altere o valor venal; (d) comprovada modificação do valor de mercado ou da situação econômico-financeira da empresa que altere o valor da quota ou ação. Independentemente disso, há reavaliação **sempre que o imposto não for pago em 5 anos da ciência da avaliação** e a base for **igual ou superior a 50.000 UPF-RS** (§ 4º).
+  - <mark>Construção do adquirente</mark> (art. 15, p. 8): <mark style="background:rgba(255,0,0,0.25)">não entra na avaliação do imóvel o valor da construção feita pelo adquirente</mark>, comprovada por alvará de licença, notas fiscais do material e CND da obra.
+- <mark>Correção e reavaliação</mark> (Reg. art. 16, p. 9): a correção pela UPF-RS (caput e § 1º) é a do art. 13 da Lei. O § 3º define as "circunstâncias posteriormente conhecidas" que justificam a **reavaliação de ofício**: (a) omissão ou prestação indevida de informação na DIT; (b) erro formal na definição do valor venal; (c) comprovada obra de melhoria no bem ou no seu entorno que altere o valor venal; (d) comprovada modificação do valor de mercado ou da situação econômico-financeira da empresa que altere o valor da quota ou ação. Independentemente disso, há reavaliação **sempre que o imposto não for pago em <mark style="background:rgba(255,0,0,0.25)">5 anos da ciência da avaliação</mark>** e a base for **igual ou superior a 50.000 UPF-RS** (§ 4º).
 
 > [!quote]- Texto literal: Arts. 14 a 16 (Decreto 33.156/89, pp. 7–9)
 > Art. 14 - A base de cálculo do imposto é o valor venal dos bens, títulos, créditos, ações, quotas e valores, de qualquer natureza, bem como dos direitos a eles relativos, transmitidos, apurado mediante avaliação procedida pela Receita Estadual ou avaliação judicial, expresso em moeda corrente nacional e o seu equivalente em quantidade de UPF-RS, observando-se as normas técnicas de avaliação. (Redação Dec. 52.824/15)
@@ -7047,7 +7047,7 @@ Os valores são atualizados pela variação da UPF-RS (nota do Anexo e art. 7º,
 >
 > § 7º - Se o contribuinte discordar da avaliação, proceder-se-á à avaliação contraditória nos termos da Seção II deste Capítulo.
 >
-> § 8º - Se ocorrer alienação de imóvel, móvel, títulos, créditos, ações, quotas e valores, de qualquer natureza, bem como os direitos a eles relativos no curso do inventário, a base de cálculo do imposto nas transmissões por sucessão legítima é 50% do valor dos bens, títulos, créditos, ações, quotas e valores, de qualquer natureza, bem como os direitos a eles relativos alienados, se houver meação, e integral, não havendo meação. (Redação Dec. 52.824/15)
+> § 8º - Se ocorrer alienação de imóvel, móvel, títulos, créditos, ações, quotas e valores, de qualquer natureza, bem como os direitos a eles relativos no curso do inventário, a base de cálculo do imposto nas transmissões por sucessão legítima <mark style="background:rgba(255,0,0,0.25)">é 50% do valor</mark> dos bens, títulos, créditos, ações, quotas e valores, de qualquer natureza, bem como os direitos a eles relativos alienados, se houver meação, e integral, não havendo meação. (Redação Dec. 52.824/15)
 >
 > § 9º - Além do contribuinte, são também obrigados a fornecer à Receita Estadual os elementos necessários para a apuração da base de cálculo do imposto as empresas, na hipótese de transmissão de quotas e ações a título gratuito, o cônjuge sobrevivente, o responsável e o solidário. (Redação Dec. 52.824/15)
 >
@@ -7061,7 +7061,7 @@ Os valores são atualizados pela variação da UPF-RS (nota do Anexo e art. 7º,
 >
 > § 14º - Na hipótese de pagamento de crédito preferencial em precatório, de que trata o § 2º do art. 100 da Constituição Federal, integrará a base de cálculo o valor da parcela efetivamente paga. (Acrescentado Dec. 56.504/22)
 >
-> Art. 15 - Não se inclui na avaliação do imóvel o valor da construção nele executada, pelo adquirente e comprovada por este mediante exibição, ao funcionário responsável pela avaliação, dos seguintes documentos:
+> Art. 15 - <mark style="background:rgba(255,0,0,0.25)">Não se inclui na avaliação do imóvel o valor da construção nele executada, pelo adquirente</mark> e comprovada por este mediante exibição, ao funcionário responsável pela avaliação, dos seguintes documentos:
 >
 > I - alvará de licença para construção;
 >
@@ -7089,17 +7089,17 @@ Os valores são atualizados pela variação da UPF-RS (nota do Anexo e art. 7º,
 >
 > d) a comprovada modificação do valor de mercado ou da situação econômico-financeira da empresa, que resulte na alteração do valor de sua quota ou ação. (Acrescentado Dec. 55.533/20)
 >
-> § 4º - Independentemente do disposto no § 2º, os bens, títulos, créditos, ações, quotas e valores, bem como os direitos a ele relativos, serão reavaliados sempre que o pagamento do imposto não se tenha efetivado no prazo de 5 (cinco) anos, contado da data de ciência da avaliação, e desde que a base de cálculo do imposto seja igual ou superior a 50.000 UPF-RS. (Acrescentado Dec. 55.533/20)
+> § 4º - Independentemente do disposto no § 2º, os bens, títulos, créditos, ações, quotas e valores, bem como os direitos a ele relativos, serão reavaliados sempre que o pagamento do imposto não se tenha efetivado no prazo de <mark style="background:rgba(255,0,0,0.25)">5 (cinco) anos</mark>, contado da data de ciência da avaliação, e desde que a base de cálculo do imposto seja igual ou superior a 50.000 UPF-RS. (Acrescentado Dec. 55.533/20)
 
 - <mark>Avaliação contraditória</mark> (Reg. arts. 17 a 20, p. 9-10), em **cascata de prazos de 20 dias**:
-  1. Em 20 dias da ciência, o sujeito passivo requer a **revisão** ao Auditor-Fiscal da Receita Estadual responsável pela DIT (I) ou pela informação fiscal, no processo judicial (II), com as razões da discordância e, de preferência, laudo de técnico habilitado.
+  1. Em 20 dias da ciência, o sujeito passivo requer a **revisão** <mark style="background:rgba(255,0,0,0.25)">ao Auditor-Fiscal da Receita Estadual responsável</mark> pela DIT (I) ou pela informação fiscal, no processo judicial (II), com as razões da discordância e, de preferência, laudo de técnico habilitado.
   2. Em 20 dias do recebimento do pedido, o Auditor-Fiscal, se procedentes as razões, processa **nova avaliação** (retificando a anterior) ou dá ciência da **confirmação** (§ 1º).
   3. Se o valor for **majorado**, o sujeito passivo pode, em 20 dias da ciência, requerer nova revisão ao **Delegado da Receita Estadual** (§ 2º).
   4. O Delegado decide, conclusivamente, em 20 dias do recebimento (§ 5º).
 - Sem laudo, o Auditor-Fiscal ou o Delegado podem **exigir laudo** assinado por técnico habilitado (§ 3º; a Lei fala em indicar assistente). O requerimento vai por via eletrônica (sistema ITC) ou é protocolado na unidade onde foi entregue a DIT ou processada a avaliação (§ 4º). Considera-se **cientificado** o sujeito passivo na data (§ 6º): em que recebe o documento com a avaliação (a); do recebimento, na unidade, da primeira ou única guia, ou da Certidão de Quitação do ITCD se não houver imposto a pagar (b); do primeiro acesso à DIT com a avaliação, no site da Secretaria da Fazenda (c). As **despesas** correm por conta do sujeito passivo (art. 18); sucessão e procedimento judicial seguem o CPC (art. 19); na impugnação do lançamento, a autoridade instrutora determina a avaliação contraditória, na forma e no rito da Lei do Procedimento Tributário Administrativo (art. 20).
 
 > [!quote]- Texto literal: Arts. 17 a 20 (Decreto 33.156/89, pp. 9–10)
-> Art. 17 - Discordando da avaliação, o sujeito passivo poderá, no prazo de vinte dias, contados da respectiva ciência, requerer a revisão da avaliação ao Auditor-Fiscal da Receita Estadual responsável pela: (Redação Dec. 56.761/22)
+> Art. 17 - Discordando da avaliação, o sujeito passivo poderá, no prazo de vinte dias, contados da respectiva ciência, requerer a revisão da avaliação <mark style="background:rgba(255,0,0,0.25)">ao Auditor-Fiscal da Receita Estadual responsável</mark> pela: (Redação Dec. 56.761/22)
 >
 > I - Declaração de ITCD (DIT), anexando a esta requerimento contendo as razões em que se fundamenta a discordância acompanhado, preferencialmente, de laudo assinado por técnico habilitado; (Redação Dec. 52.824/15)
 >
@@ -7231,7 +7231,7 @@ Os valores são atualizados pela variação da UPF-RS (nota do Anexo e art. 7º,
 
 - <mark>Forma</mark> (Reg. art. 25, p. 12): o imposto é pago em **guia única ou em diversas guias, de forma fracionada**, nos prazos do art. 30, observadas as instruções da Receita Estadual e o **prazo de validade da avaliação**: por Guia de Arrecadação (GA), em estabelecimento bancário credenciado (I), ou por auto-atendimento, com débito em conta (II).
 - <mark>Dia útil bancário</mark> (art. 31, p. 14): os prazos para pagamento só se iniciam ou vencem em dia de expediente normal das agências bancárias autorizadas. Os §§ 1º a 10 trazem períodos sem expediente bancário e prorrogações pontuais de 2004 a 2024, e ficaram fora da nota.
-- <mark>Alienação no inventário</mark> (art. 30, § 1º, p. 14): a alienação de bens no curso do inventário, com autorização judicial, **não altera o prazo** para pagar o imposto da sucessão. O art. 30 aplica-se também à transmissão de direitos (§ 2º).
+- <mark>Alienação no inventário</mark> (art. 30, § 1º, p. 14): a alienação de bens no curso do inventário, com autorização judicial, <mark style="background:rgba(255,0,0,0.25)">**não altera o prazo**</mark> para pagar o imposto da sucessão. O art. 30 aplica-se também à transmissão de direitos (§ 2º).
 - <mark>Repetição do indébito</mark> (arts. 32 e 33, p. 15): o valor indevidamente pago pode ser restituído quando não se formalizar o ato ou negócio que deu causa ao pagamento (I); quando a nulidade do ato ou negócio for declarada por decisão judicial passada em julgado (II); em decorrência de decisão administrativa final ou de decisão judicial transitada em julgado (III). Vale também para os acréscimos incidentes sobre o imposto (parágrafo único). A restituição é feita **a quem provar ter pago** (art. 33).
 
 **Prazos de pagamento (Reg. art. 30, p. 12-14)**
@@ -7302,7 +7302,7 @@ Os valores são atualizados pela variação da UPF-RS (nota do Anexo e art. 7º,
 >
 > VIII - nas transmissões "causa mortis" ou doações de bens, títulos, créditos, ações, quotas e valores, de qualquer natureza, não referidas nos incisos anteriores, no prazo de 30 dias, contado da ocorrência do fato gerador e antes do registro do ato no ofício ou órgão competente, quando exigido, na hipótese dessa data ocorrer antes do referido prazo. (Redação Dec. 52.824/15)
 >
-> § 1º - A alienação de bens, títulos, créditos, ações, quotas e valores, de qualquer natureza, no curso de processo de inventário, mediante autorização judicial, não altera o prazo para pagamento do imposto devido pela transmissão decorrente de sucessão legítima ou testamentária. (Redação Dec. 52.824/15)
+> § 1º - A alienação de bens, títulos, créditos, ações, quotas e valores, de qualquer natureza, no curso de processo de inventário, mediante autorização judicial, <mark style="background:rgba(255,0,0,0.25)">não altera o prazo para pagamento do imposto</mark> devido pela transmissão decorrente de sucessão legítima ou testamentária. (Redação Dec. 52.824/15)
 >
 > § 2º - O disposto neste artigo aplica-se, também, à transmissão de direitos.
 >
@@ -7747,7 +7747,7 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 | III, "g" | escriturar crédito de ICM recebido por transferência, sem pagamento do transferente e com conluio | <mark style="background:rgba(255,0,0,0.25)">120% do crédito, mín. 250 UPF-RS</mark> |
 | IV, "a" | omissão ou incorreção em guia informativa do ICMS | 5% da diferença a menor, mín. 30 UPF-RS; guia anual: 1% do valor adicionado a menor, mín. 30 UPF-RS; qualquer outra: 30 UPF-RS |
 | IV, "b" | omissão ou incorreção em guia de arrecadação (GA) | 20 UPF-RS |
-| IV, "c" | não entregar, no local, na forma ou no prazo, guia informativa e outros documentos | guia não anual: 120 UPF-RS por guia (Simples Nacional: 30 UPF-RS); guia anual: 1% do valor adicionado, mín. 50 UPF-RS; outros documentos: 5 UPF-RS por documento, mín. 30 UPF-RS |
+| IV, "c" | não entregar, no local, na forma ou no prazo, guia informativa e outros documentos | guia não anual: 120 UPF-RS por guia (<mark style="background:rgba(255,0,0,0.25)">Simples Nacional: 30 UPF-RS</mark>); <mark style="background:rgba(255,0,0,0.25)">guia anual</mark>: 1% do valor adicionado, mín. 50 UPF-RS; outros documentos: 5 UPF-RS por documento, mín. 30 UPF-RS |
 | IV, "d" | não cumprir intimação de Fiscal de Tributos Estaduais | 300 UPF-RS |
 | IV, "e" | informações em meio eletrônico | padrão diferente do exigido: 0,5% das operações, mín. 60 UPF-RS por período; não entrega, omissão ou incorreção: 1%, mín. 120 UPF-RS por período |
 | IV, "f" | não prestar outras informações ou embaraçar a ação fiscal | 120 UPF-RS |
@@ -7838,9 +7838,9 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 >
 > 1 - guia informativa, não anual, referente ao ICMS, exceto devida por contribuinte optante pelo Simples Nacional: multa de 120 UPF-RS por guia; (Redação Lei 14.805/15)
 >
-> 2 - guia informativa anual referente ao ICMS: multa equivalente a 1% (um por cento) do valor adicionado no período de referência, não inferior a 50 UPF-RS por guia; (Redação Lei 14.805/15)
+> 2 - guia informativa <mark style="background:rgba(255,0,0,0.25)">anual</mark> referente ao ICMS: multa equivalente a 1% (um por cento) do valor adicionado no período de referência, não inferior a 50 UPF-RS por guia; (Redação Lei 14.805/15)
 >
-> 3 - guia informativa, não anual, referente ao ICMS, devida por contribuinte optante pelo Simples Nacional: multa de 30 UPF-RS por guia; (Redação Lei 14.805/15)
+> 3 - guia informativa, não anual, referente ao ICMS, devida por contribuinte optante pelo Simples Nacional: multa de <mark style="background:rgba(255,0,0,0.25)">30 UPF-RS por guia</mark>; (Redação Lei 14.805/15)
 >
 > 4 - outros documentos, exceto em meio eletrônico, com informações devidas à Receita Estadual: multa de 5 UPF-RS por documento não entregue, não inferior a 30 UPF-RS; (Redação Lei 15.576/20)
 >
@@ -7864,7 +7864,7 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 >
 > i) em relação à declaração, não anual, referente ao ICMS, devida por contribuinte optante pelo Simples Nacional: (Acrescentado Lei 15.576/20)
 >
-> 1 - não entregar arquivos com informações devidas na forma ou no prazo previstos pela legislação tributária: multa de 60 UPF-RS por período de apuração a que se referir o arquivo; (Acrescentado Lei 15.576/20)
+> 1 - não entregar arquivos com informações devidas na forma ou no prazo previstos pela legislação tributária: multa de <mark style="background:rgba(255,0,0,0.25)">60 UPF-RS por período de apuração</mark> a que se referir o arquivo; (Acrescentado Lei 15.576/20)
 >
 > 2 - omitir informações ou prestar informações incorretas, quando resultar em imposto informado inferior ao efetivamente devido: multa de <mark style="background:rgba(255,0,0,0.25)">2,5% sobre a diferença informada a menor, não inferior a 15 UPF-RS</mark>; (Acrescentado Lei 15.576/20)
 >

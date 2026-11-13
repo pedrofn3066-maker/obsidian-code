@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 13/11
+
+> [!question]- 13/11/2026 · Direito Constitucional · Município fora do art. 24, mas suplementa a lei federal e a estadual no que couber (lote 2 da /aula das ilusões de saber)
+> **Explicação do Tutor:**
+> Estar ==fora do rol== da concorrente não é proibição: o Município ==suplementa a legislação federal e a estadual no que couber== (art. 30, II), puxado pelo ==interesse local==. ==Normas gerais== são da União; ==competência plena== na falta delas é só do Estado.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ente | Papel na concorrente |
+> > | --- | --- |
+> > | União | normas gerais |
+> > | Estado/DF | suplementa; plena se faltar norma geral |
+> > | Município | suplementa no que couber (art. 30, II) |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Constitucional#Municípios - Organização e Competências (arts. 29 a 31 da CF/1988)]]
+
 ### 10/11
 
 > [!question]- 10/11/2026 · Direito Constitucional · CN com sanção = lei; exclusiva = decreto legislativo; Casas e delegação = resolução (R1 da /revisao S1)
