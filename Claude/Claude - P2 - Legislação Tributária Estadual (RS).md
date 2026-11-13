@@ -143,6 +143,47 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Legislação Tributária Estadual (RS)#- ITCD: pagamento, obrigações acessórias e de terceiros]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7234`
 
+> [!question]- 13/11/2026 · P2 - Legislação Tributária Estadual (RS) · ITCD: venda no inventário não suspende nem antecipa o prazo (análise enxuta do lote 7 da /aula, ilusão de saber)
+> **Explicação do Tutor:**
+> Segunda vez no dia, agora com certeza. A venda do bem no inventário, com autorização judicial, ==não altera o prazo==: nem antecipa (lote 6), nem ==suspende== (lote 7), nem recomeça. Qualquer verbo que mexa no prazo está errado.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Tentação | Regra |
+> > | --- | --- |
+> > | antecipar, suspender, recontar | não altera |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- ITCD: pagamento, obrigações acessórias e de terceiros]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7234`
+
+> [!question]- 13/11/2026 · P2 - Legislação Tributária Estadual (RS) · ITCD: quem preenche a DIT (análise enxuta do lote 7 da /aula)
+> **Explicação do Tutor:**
+> A DIT é preenchida por ==quem formaliza== a transmissão: ==tabelião== na escritura, ==advogado== no arrolamento e na partilha, ambos no eletrônico. O ==registrador só opcionalmente==. Sem cartório nem processo, o ==contribuinte, em papel==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Quem formaliza | DIT por | Meio |
+> > | --- | --- | --- |
+> > | Escritura | notário | eletrônico |
+> > | Registro sem guia | registrador (opcional) | eletrônico |
+> > | Arrolamento/partilha | advogado | eletrônico |
+> > | Sem cartório nem processo | contribuinte | papel |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- ITCD: pagamento, obrigações acessórias e de terceiros]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7339`
+
+> [!question]- 13/11/2026 · P2 - Legislação Tributária Estadual (RS) · ITCD: DIT do processo é do advogado; sem cartório nem processo, do contribuinte em papel (análise enxuta do lote 8 da /aula)
+> **Explicação do Tutor:**
+> A pergunta que resolve é ==quem formalizou a transmissão?== No processo (arrolamento, partilha), o ==advogado==, no eletrônico; o juiz decide, não declara. Sem cartório nem processo (doação de cotas, extinção de usufruto), não há profissional: o ==contribuinte, em papel==. A Junta Comercial é ==barreira== (não arquiva sem prova do pagamento), não declarante.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | DIT por | Meio |
+> > | --- | --- | --- |
+> > | Processo de partilha | advogado | eletrônico |
+> > | Sem cartório nem processo | contribuinte | papel |
+> > | Junta Comercial | (não preenche: barra o ato sem quitação) | — |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- ITCD: pagamento, obrigações acessórias e de terceiros]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7339`
+
 ### 12/11
 
 > [!question]- 12/11/2026 · Legislação Tributária Estadual (RS) · Documentos no trânsito: 5% só dos não exibidos (aula P11)

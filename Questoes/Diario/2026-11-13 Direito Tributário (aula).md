@@ -8,9 +8,10 @@ assuntos:
   - "Responsabilidade Tributária"
   - "Lançamento"
   - "Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)"
+  - "8. ICMS - energia, telecomunicações e combustíveis; serviços (arts. 68 a 70, 74 a 76)"
 slot:
-total: 6
-acertos: 6
+total: 12
+acertos: 12
 tempo_min:
 erro_tipo:
 banca: FCC

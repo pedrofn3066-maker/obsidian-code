@@ -35,7 +35,7 @@ tags:
 
 ### 13/11
 
-> [!calendar]- 📅 13/11/2026 (10 dúvidas · clique para expandir)
+> [!calendar]- 📅 13/11/2026 (14 dúvidas · clique para expandir)
 > > [!question]- 13/11 05:55 · Legislação Tributária Estadual (RS) · Treino de multas formais da Lei 6.537/73 pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — Simples Nacional: não entregar a declaração não anual é 60 UPF-RS; erro a menor é 2,5%, mín. 15
 > > Sobre as multas por descumprimento de obrigação acessória previstas na Lei nº 6.537/73, é **correto** afirmar:
 > >
@@ -346,6 +346,133 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Tributária Estadual (RS)#- ITCD: pagamento, obrigações acessórias e de terceiros]] — resumo na linha 7234; literal na 7305; lupa na 7334.
 > > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7234` e `:7305` (Decreto 33.156/89, art. 30, § 1º).
+>
+> > [!question]- 13/11 14:33 · Legislação Tributária Estadual (RS) · Treino de prazos de pagamento do ITCD pela /aula, 2ª vez no dia (estilo FCC, item ilustrativo, sem lastro de prova) — venda no inventário não altera o prazo (ilusão de saber)
+> > No curso de um inventário, um bem do espólio foi vendido com autorização judicial. Pelo Regulamento do ITCD, o prazo para pagar o imposto da sucessão
+> >
+> > (A) passa a contar da data da venda, em 30 dias.
+> > (B) é antecipado para antes da escritura de venda.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">fica suspenso até a partilha dos bens restantes.</mark>
+> > (D) deixa de existir para o bem vendido, que fica dispensado do imposto.
+> > (E) <mark style="background:#affad1">não se altera: continua valendo o prazo previsto para o inventário.</mark>
+> >
+> > **Marquei:** 🟥 C (certeza) · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A venda do bem, com autorização judicial, ==não altera o prazo==: não antecipa, não recomeça e ==não suspende==. Vale o prazo do inventário. É a 2ª vez no dia: no lote 6 a troca foi antecipar (antes da escritura); agora foi suspender. Os dois erros dizem que a venda "mexe" no prazo, e a regra é que ela não mexe.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > § 1º - A alienação de bens [...] <span class="g-cond">no curso de processo de inventário, mediante autorização judicial</span>, <span class="g-cond">não altera o prazo para pagamento do imposto</span> devido pela transmissão decorrente de sucessão legítima ou testamentária [...]
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Tentação | Regra |
+> > > | --- | --- |
+> > > | antecipar (lote 6) | não altera |
+> > > | suspender (lote 7) | não altera |
+> > > | recontar da venda | não altera |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Qualquer verbo que mexa no prazo (antecipa, suspende, prorroga, recomeça) está errado.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- ITCD: pagamento, obrigações acessórias e de terceiros]] — resumo na linha 7234; literal na 7305.
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7234` e `:7305` (Decreto 33.156/89, art. 30, § 1º).
+>
+> > [!question]- 13/11 14:33 · Legislação Tributária Estadual (RS) · Treino de DIT do ITCD pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — DIT eletrônica pelos notários; registrais só opcionalmente; papel pelo contribuinte
+> > Pelo Regulamento do ITCD, a Declaração de ITCD (DIT) é prestada
+> >
+> > (A) em formulário papel, pelo advogado, no arrolamento.
+> > (B) em formulário eletrônico, pelo contribuinte, na extinção de usufruto que não depende de tabelionato nem de processo judicial.
+> > (C) <mark style="background:#affad1">em formulário eletrônico, pelos ofícios notariais, nas transmissões feitas por instrumento público.</mark>
+> > (D) sempre pelo contribuinte, em formulário papel, em qualquer transmissão.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">pelos ofícios registrais, de forma obrigatória, em todo ato levado a registro.</mark>
+> >
+> > **Marquei:** 🟥 E (chute) · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Quem preenche a DIT depende de **quem formaliza** a transmissão. Na escritura, o ==tabelião (ofício notarial)==, em ==formulário eletrônico==. No arrolamento e na partilha judicial, o ==advogado==, também eletrônico. O ==registrador== só ==opcionalmente==, quando o ato chega a registro sem guia nem desoneração. Sem cartório nem processo (extinção de usufruto, doação de cotas), o ==contribuinte, em papel==. A (E) trocou "opcionalmente" por "obrigatória"; a (A) e a (B) trocam o meio (papel × eletrônico).
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Art. 35 - As informações necessárias para fins de avaliação de bens e apuração do imposto serão prestadas através da Declaração de ITCD (DIT) [...] b) <span class="g-cond">opcionalmente</span> pelos ofícios registrais quando o ato levado a registro estiver no campo de incidência do imposto e não possuir documento de arrecadação ou de reconhecimento da desoneração [...]
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Quem formaliza | Quem preenche a DIT | Meio |
+> > > | --- | --- | --- |
+> > > | Escritura pública | ofício notarial | eletrônico |
+> > > | Ato levado a registro sem guia | ofício registral, **opcionalmente** | eletrônico |
+> > > | Arrolamento, partilha, adjudicação, sobrepartilha | advogado | eletrônico |
+> > > | Sem cartório nem processo (usufruto, cotas, fideicomisso) | contribuinte | papel |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Tornar obrigatória a DIT do registrador ou trocar papel por eletrônico.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- ITCD: pagamento, obrigações acessórias e de terceiros]] — resumo na linha 7339; literal nas 7383-7389.
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7339` e `:7389` (Decreto 33.156/89, art. 35).
+>
+> > [!question]- 13/11 14:55 · Legislação Tributária Estadual (RS) · Treino de DIT do ITCD pela /aula, 2ª vez no dia (estilo FCC, item ilustrativo, sem lastro de prova) — doação de cotas sem cartório nem processo: DIT em papel, pelo contribuinte
+> > Numa doação de cotas de sociedade feita sem escritura pública e sem processo judicial, a Declaração de ITCD (DIT) é preenchida, pelo Regulamento,
+> >
+> > (A) pelo tabelião, em formulário eletrônico.
+> > (B) pelo advogado, em formulário eletrônico.
+> > (C) <mark style="background:#affad1">pelo contribuinte, em formulário papel.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">pela Junta Comercial, obrigatoriamente.</mark>
+> > (E) pelo contribuinte, obrigatoriamente em formulário eletrônico.
+> >
+> > **Marquei:** 🟥 D (chute) · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Sem tabelião e sem processo, ==não há profissional para preencher==: quem preenche é o ==próprio contribuinte, em formulário papel==. O Regulamento dá a doação de cotas como exemplo, ao lado da extinção de usufruto e da substituição de fideicomisso. A Junta Comercial (D) aparece no Regulamento como **barreira** (não arquiva o ato sem prova do pagamento, art. 38), não como quem preenche a DIT.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > II - <span class="g-cond">em formulário papel, pelo contribuinte</span>, nas transmissões que <span class="g-cond">independam da intervenção de tabelionato, de ofício distrital ou ofício de sede municipal e de processo judicial</span>, tais como: extinção de usufruto, doação de cotas ou substituição de fideicomisso [...]
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Quem formaliza | Quem preenche a DIT | Meio |
+> > > | --- | --- | --- |
+> > > | Escritura pública | ofício notarial | eletrônico |
+> > > | Ato levado a registro sem guia | ofício registral, opcionalmente | eletrônico |
+> > > | Arrolamento, partilha, adjudicação, sobrepartilha | **advogado** | eletrônico |
+> > > | Sem cartório nem processo (usufruto, cotas, fideicomisso) | **contribuinte** | **papel** |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Pôr a Junta Comercial ou o tabelião para preencher a DIT de transmissão que não passou por eles.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- ITCD: pagamento, obrigações acessórias e de terceiros]] — resumo na linha 7339; literal nas 7383-7395.
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7339` e `:7391`–`:7395` (Decreto 33.156/89, art. 35, I, "c" e "d", e II).
+>
+> > [!question]- 13/11 14:55 · Legislação Tributária Estadual (RS) · Treino de DIT do ITCD pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — no arrolamento e na partilha, a DIT eletrônica é do advogado, não do juiz
+> > No arrolamento e nos demais processos que têm por objetivo a partilha, a adjudicação ou a sobrepartilha, a DIT é preenchida, pelo Regulamento do ITCD,
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">pelo juiz do processo.</mark>
+> > (B) pelo ofício registral, obrigatoriamente.
+> > (C) pelo contribuinte, em formulário papel.
+> > (D) <mark style="background:#affad1">pelo advogado, em formulário eletrônico.</mark>
+> > (E) pelo escrivão do cartório judicial, em formulário papel.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > No processo, quem formaliza o pedido é o ==advogado==, e é ele quem preenche a ==DIT eletrônica==, tanto no ==arrolamento== quanto nos ==demais processos de partilha, adjudicação ou sobrepartilha==. O juiz decide; ele não declara. Quem ==avalia e calcula== é a Receita Estadual. A (E) troca o advogado pelo escrivão e o meio pelo papel.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > c) <span class="g-comp">pelos advogados</span>, a partir de 1º de março do 2009, relativamente às transmissões decorrentes dos processos de inventário pela forma de arrolamento [...]; d) <span class="g-comp">pelos advogados</span>, a partir de 1º de março do 2009, nos demais processos com objetivo de partilha, adjudicação ou sobrepartilha de bens ou direitos sujeitos à incidência do imposto;
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Quem formaliza | Quem preenche a DIT | Meio |
+> > > | --- | --- | --- |
+> > > | Escritura pública | ofício notarial | eletrônico |
+> > > | Ato levado a registro sem guia | ofício registral, opcionalmente | eletrônico |
+> > > | Arrolamento, partilha, adjudicação, sobrepartilha | **advogado** | eletrônico |
+> > > | Sem cartório nem processo (usufruto, cotas, fideicomisso) | **contribuinte** | **papel** |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Pôr o juiz ou o escrivão para preencher a DIT do processo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- ITCD: pagamento, obrigações acessórias e de terceiros]] — resumo na linha 7339; literal nas 7383-7395.
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7339` e `:7391`–`:7395` (Decreto 33.156/89, art. 35, I, "c" e "d", e II).
 
 ### 12/11
 

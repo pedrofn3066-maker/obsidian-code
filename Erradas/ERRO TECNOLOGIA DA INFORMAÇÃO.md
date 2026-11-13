@@ -20,6 +20,133 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 13/11
+
+> [!calendar]- 📅 13/11/2026 (4 dúvidas · clique para expandir)
+> > [!question]- 13/11 17:50 · Tecnologia da Informação · Revisão de PMBOK 7 pela /slot S5 P8 (estilo FCC, item ilustrativo, sem lastro de prova) — princípio vem no imperativo (conduta); Planejamento, Medição e Entrega são domínios (reincidente de 10/11)
+> > No Guia PMBOK 7ª edição, contém **apenas princípios** de gerenciamento de projetos:
+> >
+> > (A) Partes interessadas; Equipe; Incerteza.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Planejamento; Medição; Entrega.</mark>
+> > (C) <mark style="background:#affad1">Navegue pela complexidade; Otimize as respostas aos riscos; Demonstre comportamentos de liderança.</mark>
+> > (D) Abordagem de desenvolvimento e ciclo de vida; Trabalho do projeto; Medição.
+> > (E) Equidade; Responsabilidade; Respeito; Honestidade.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > ==Princípio== é ==conduta==: frase no ==imperativo== ("navegue", "otimize", "demonstre"). ==Domínio== é ==área de foco==: substantivo ("Planejamento", "Medição", "Entrega"). A, B e D só têm domínios (os oito da PEPA que ENTREGOU uma MEDIDA INCERTA); E são os ==quatro valores== (ERRHO), que não são princípios.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Peça | Forma | Exemplos |
+> > > | --- | --- | --- |
+> > > | valor (4) | substantivo ético | equidade, responsabilidade, respeito, honestidade |
+> > > | princípio (12) | imperativo, conduta | navegue pela complexidade; otimize as respostas aos riscos |
+> > > | domínio (8) | área de foco | planejamento, medição, entrega, incerteza |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Partes interessadas, equipe e valor aparecem nos dois lados (princípios 2, 3 e 4; domínios Partes interessadas e Equipe): o que decide é a forma da frase, não o tema.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Estratégia, PMBOK 7, aula 12: "9. Navegue pela complexidade;" (lista dos 12 princípios) · "A PEPA trabalhou, mas ENTREGOU uma MEDIDA INCERTA" (Partes interessadas, Equipe, Planejamento, Abordagem de desenvolvimento e ciclo de vida, Trabalho do projeto, Entrega, Medição, Incerteza).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#Valores e os 12 princípios]] (`MATERIAS/P2 - Tecnologia da Informação.md:1155`)
+> > > **Fonte:** cofre `MATERIAS/P2 - Tecnologia da Informação.md:1134-1155, 1161` · `.vault-meta/pdf-md/12. PMBOK 7.md:378`
+>
+> > [!question]- 13/11 15:04 · Tecnologia da Informação · Treino de ITIL 4 pela /slot S5 P3 (estilo FCC, item ilustrativo, sem lastro de prova) — mudança padrão é a pré-autorizada de baixo risco; "agendada" descreve a normal
+> > Na prática de controle de mudanças da ITIL 4, a mudança pré-autorizada, de baixo risco e documentada é a mudança
+> >
+> > (A) <mark style="background:#affad1">padrão.</mark>
+> > (B) normal.
+> > (C) emergencial.
+> > (D) organizacional.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">agendada.</mark>
+> >
+> > **Marquei:** 🟥 E (dúvida com a A) · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > São ==três tipos== de mudança. A ==padrão== é a ==pré-autorizada==, de ==baixo risco== e documentada: não precisa de autorização adicional. A ==normal== é a que segue o fluxo completo: ==agendada==, avaliada e autorizada. A ==emergencial== fica fora do cronograma e tem a autorização ==acelerada==. "Agendada" não é tipo; é a marca da ==normal==, e por isso não serve para a pré-autorizada.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Tipo | Como chega | Autorização |
+> > > | --- | --- | --- |
+> > > | padrão | pré-autorizada, baixo risco, documentada | dispensa autorização adicional |
+> > > | normal | agendada | avaliada e autorizada no fluxo completo |
+> > > | emergencial | fora do cronograma | acelerada |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC (TRT-18 2022) pôs "Agendada – Não agendada – Pré-autorizada" ao lado de "Normal – Emergencial – Padrão": os adjetivos descrevem os tipos, mas não são os nomes deles.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Estratégia, ITIL 4, p. 144-145 (FCC TRT-18): "III. [...] É uma mudança que estava pré-autorizada, sendo de baixo risco, documentada e não necessitava de autorização adicional." · "III. Atualizar o sistema operacional [...] - Tipo Padrão (Pré-autorizada)"; "I. [...] - Tipo Normal (Agendada)".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#As 34 práticas de gerenciamento]] (`MATERIAS/P2 - Tecnologia da Informação.md:1396`)
+> > > **Fonte:** cofre `MATERIAS/P2 - Tecnologia da Informação.md:1396` · `.vault-meta/pdf-md/13. ITIL 4.md:5529-5546` (Estratégia, "TI para SEFAZ-RS", aula 13, p. 144-145)
+>
+> > [!question]- 13/11 14:35 · Tecnologia da Informação · Treino de ITIL 4 pela /slot S5 P1 (estilo FCC, item ilustrativo, sem lastro de prova) — utilidade é o que o serviço faz (propósito); garantia, como funciona (uso)
+> > Sobre utilidade e garantia na ITIL 4, está correto afirmar:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Utilidade é a adequação ao uso; garantia, a adequação ao propósito.</mark>
+> > (B) <mark style="background:#affad1">Utilidade resume "o que o serviço faz" e indica se ele é adequado ao propósito.</mark>
+> > (C) Garantia resume "o que o serviço faz" e consiste em remover restrições do consumidor.
+> > (D) Disponibilidade, capacidade e segurança são aspectos da utilidade do serviço.
+> > (E) Garantia é a funcionalidade oferecida para atender a uma necessidade em particular.
+> >
+> > **Marquei:** 🟥 A (chute) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > ==Utilidade== é a ==funcionalidade==: ==o que o serviço faz==, e por ela se vê se ele é ==adequado ao propósito== (serve para quê). ==Garantia== é ==como o serviço funciona== (disponibilidade, capacidade, segurança, continuidade), e por ela se vê se ele é ==adequado ao uso==. A alternativa A inverte os dois pares.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Utilidade | Garantia |
+> > > | --- | --- | --- |
+> > > | em uma frase | o que o serviço faz | como o serviço funciona |
+> > > | adequado ao | propósito | uso |
+> > > | conteúdo | suporte ao desempenho ou remoção de restrições | requisitos acordados: disponibilidade, capacidade, segurança, continuidade |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar "adequado ao propósito" e "adequado ao uso" entre utilidade e garantia; é o erro clássico que a lupa da nota já aponta.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Estratégia, ITIL 4, p. 6: "Utilidade consiste na funcionalidade oferecida por um produto ou serviço para atender a uma necessidade em particular. A utilidade pode ser resumida como 'o que o serviço faz' e pode ser usada para determinar se ele é 'adequado ao propósito'. [...] Já Garantia consiste na confirmação de que um produto ou serviço atenderá aos requisitos acordados. A garantia pode ser resumida como 'o modo como o serviço funciona' e pode ser usada para determinar se ele é 'adequado ao uso'."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#Conceitos-chave de gerenciamento de serviços]] (`MATERIAS/P2 - Tecnologia da Informação.md:1254-1258`)
+> > > **Fonte:** cofre `MATERIAS/P2 - Tecnologia da Informação.md:1254-1258` · `.vault-meta/pdf-md/13. ITIL 4.md:283-295` (Estratégia, "TI para SEFAZ-RS", aula 13, p. 6)
+>
+> > [!question]- 13/11 14:35 · Tecnologia da Informação · Treino de ITIL 4 pela /slot S5 P1 (estilo FCC, item ilustrativo, sem lastro de prova) — o SVS contém a CVS e as práticas, não o inverso; entradas oportunidade e demanda, saída valor
+> > Sobre o Sistema de Valor de Serviço (SVS) da ITIL 4, está correto:
+> >
+> > (A) <mark style="background:#affad1">As entradas do SVS são a oportunidade e a demanda, e sua saída é o valor.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">A cadeia de valor de serviço contém o SVS e as práticas de gerenciamento.</mark>
+> > (C) Toda demanda que entra no SVS é necessariamente atendida pela organização.
+> > (D) As entradas do SVS são produtos e serviços, e sua saída é a demanda.
+> > (E) Os princípios orientadores valem só nas circunstâncias que a governança define.
+> >
+> > **Marquei:** 🟥 B (chute) · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O ==SVS é a caixa grande==: recebe ==oportunidade e demanda== e entrega ==valor==. Dentro dele ficam os princípios orientadores, a governança, a ==cadeia de valor de serviço (CVS)==, as ==práticas== e a melhoria contínua. A alternativa B põe a caixa pequena (CVS) por fora da grande; é a mesma inversão que o CESPE usou na SEFAZ-CE 2021.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Peça | Onde fica | O que é |
+> > > | --- | --- | --- |
+> > > | SVS | o sistema todo | entradas oportunidade e demanda → saída valor |
+> > > | CVS | dentro do SVS | 6 atividades: engajar, planejar, projeto e transição, obter/construir, entregar e suportar, melhorar |
+> > > | práticas | dentro do SVS | 34 conjuntos de recursos organizacionais |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Inverter a relação de continência (a CVS "composta por práticas e pelo SVS"): CESPE, SEFAZ-CE 2021, item errado.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Nota (resumo do PDF): "Entradas: oportunidade [...] e demanda [...]. Nem toda oportunidade é explorada e nem toda demanda é atendida. Componentes: princípios orientadores, governança, cadeia de valor de serviço, práticas e melhoria contínua. Saída: valor." · PDF, comentário de questão: "A Cadeia de Valor de Serviço é um componente do Sistema de Valor de Serviço (SVS) da ITIL 4 [...]".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#Sistema de Valor de Serviço (SVS)]] (`MATERIAS/P2 - Tecnologia da Informação.md:1297-1300, 1335`)
+> > > **Fonte:** cofre `MATERIAS/P2 - Tecnologia da Informação.md:1297-1300, 1335` · `.vault-meta/pdf-md/13. ITIL 4.md:4223` (Estratégia, "TI para SEFAZ-RS", aula 13, p. 13-15, 22)
+
 ### 10/11
 
 > [!calendar]- 📅 10/11/2026 (8 dúvidas · clique para expandir)

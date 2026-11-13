@@ -1152,7 +1152,7 @@ Os **quatro valores** do gerenciamento de projetos são <mark>equidade, responsa
 - **Fontes de complexidade** (princípio 9): comportamento humano, comportamento do sistema, incerteza e ambiguidade, inovação tecnológica. *(p. 172-173)*
 
 > [!tip]- Lupa: princípio × domínio
-> **A ideia:** princípio diz **como se comportar** (é uma frase de conduta, no imperativo); domínio diz **onde se concentra o trabalho** (é uma área de foco, um substantivo).
+> **A ideia:** princípio diz <mark style="background:rgba(255,0,0,0.25)">**como se comportar** (é uma frase de conduta, no imperativo)</mark>; domínio diz **onde se concentra o trabalho** (é uma área de foco, um substantivo).
 > **Passo a passo:** se o item vier no imperativo ("navegue", "otimize", "aceite", "faça a adaptação"), é princípio. Se vier como área ("Partes Interessadas", "Planejamento", "Incerteza"), é domínio. Partes interessadas, equipe e valor aparecem nos dois lados: confira a forma da frase.
 > **Erro clássico:** tratar os domínios como as antigas áreas de conhecimento. O FCC CGM-SP 2025 cobrou que os domínios **substituem** as dez áreas e são oito, entre eles a incerteza; o FCC TRT-7 2024, que se relacionam de forma diferente em cada projeto, mas estão presentes em todos. *(p. 186, 196)*
 
@@ -1233,6 +1233,9 @@ Domínio de desempenho é um <mark>grupo de atividades relacionadas, críticas p
 ### ITIL 4
 - [ ] status [dom:: 2] [peso:: 3]
 
+> [!example]- 🗺️ Mapa mental: ITIL 4: estrutura e função de cada peça
+> ![[Mapa - ITIL 4.excalidraw]]
+
 *Fonte: Estratégia, "TI para SEFAZ-RS", aula 13 (ITIL 4), atualizada em 22/10/2026, com base em AXELOS, ITIL Foundation, ITIL 4 Edition (2019).*
 
 #### Conceitos-chave de gerenciamento de serviços
@@ -1254,7 +1257,7 @@ A ITIL é um guia de **melhores práticas** para gerenciamento de serviços de T
 | | Utilidade | Garantia |
 | --- | --- | --- |
 | Em uma frase | <mark>o que o serviço faz</mark> | <mark>como o serviço funciona</mark> |
-| Adequação | ao **propósito** (finalidade) | ao **uso** |
+| Adequação | <mark style="background:rgba(255,0,0,0.25)">ao **propósito**</mark> (finalidade) | <mark style="background:rgba(255,0,0,0.25)">ao **uso**</mark> |
 | Conteúdo | dar suporte ao desempenho do consumidor ou remover restrições dele | atender aos requisitos acordados: disponibilidade, capacidade, segurança e continuidade |
 
 *(p. 5-7)*
@@ -1332,7 +1335,7 @@ O SVS (relevância altíssima) é o modelo que representa como todos os componen
 | Entregar e suportar | entregar os serviços nos níveis acordados |
 | Melhorar | melhoria contínua, por meio de medições |
 
-⚠️ O SVS contém a CVS e as práticas, e não o inverso: o CESPE (SEFAZ-CE 2021, Auditor Fiscal de TI) disse que a CVS é composta por práticas e pelo SVS, e o item estava errado. A FCC (COPERGAS 2023) comparou ITIL e COBIT; o gabarito destacou as 6 atividades da cadeia de valor, e o distrator dava à ITIL "5 princípios orientadores". *(p. 22, 145)*
+⚠️ <mark style="background:rgba(255,0,0,0.25)">O SVS contém a CVS e as práticas</mark>, e não o inverso: o CESPE (SEFAZ-CE 2021, Auditor Fiscal de TI) disse que a CVS é composta por práticas e pelo SVS, e o item estava errado. A FCC (COPERGAS 2023) comparou ITIL e COBIT; o gabarito destacou as 6 atividades da cadeia de valor, e o distrator dava à ITIL "5 princípios orientadores". *(p. 22, 145)*
 
 > [!tip]- Lupa: SVS, CVS e práticas
 > **A ideia:** são caixas uma dentro da outra. O SVS é a caixa grande (o sistema inteiro); dentro dele estão a CVS (as 6 atividades), as práticas (os 34 conjuntos de recursos), os princípios, a governança e a melhoria contínua.
@@ -1393,7 +1396,7 @@ São 34 práticas em três grupos (relevância altíssima): **14 de gerenciament
 | **Contínua** (*continuous*) | componentes integrados, testados e implantados sempre que necessário |
 | **Pull** | componentes num repositório; o usuário baixa quando quiser |
 
-⚠️ Como a FCC cobra a ITIL: definição literal da prática e do tipo. COPERGAS 2023 pediu a implantação **Big Bang** (todos os destinos ao mesmo tempo); TRT-18 2022 classificou mudanças como **normal** (agendada, avaliada e autorizada), **emergencial** (fora do cronograma, autorização acelerada) e **padrão** (pré-autorizada, baixo risco, documentada). *(p. 143-145)*
+⚠️ Como a FCC cobra a ITIL: definição literal da prática e do tipo. COPERGAS 2023 pediu a implantação **Big Bang** (todos os destinos ao mesmo tempo); TRT-18 2022 classificou mudanças como **normal** (agendada, avaliada e autorizada), **emergencial** (fora do cronograma, autorização acelerada) e <mark style="background:rgba(255,0,0,0.25)">**padrão** (pré-autorizada, baixo risco, documentada)</mark>. *(p. 143-145)*
 
 > [!tip]- Lupa: incidente × problema × requisição
 > **A ideia:** o incidente apaga o incêndio; o problema descobre por que ele começou; a requisição é um pedido normal, sem incêndio nenhum.

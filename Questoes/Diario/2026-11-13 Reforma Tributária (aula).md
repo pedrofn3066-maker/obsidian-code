@@ -6,9 +6,11 @@ bloco: "Direito Tributário"
 assuntos:
   - "Secretaria-Geral e Assessoria de Relações Institucionais (arts. 18 a 20)"
   - "Fiscalização: omissão de receita e presunções (art. 335)"
+  - "Art. 156-A: princípios e características do IBS"
+  - "Art. 156-A, § 5º: reservas de lei complementar"
 slot:
-total: 3
-acertos: 2
+total: 9
+acertos: 8
 tempo_min:
 erro_tipo:
 banca: FCC

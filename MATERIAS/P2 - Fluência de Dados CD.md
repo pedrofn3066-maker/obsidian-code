@@ -647,7 +647,7 @@ Mnemônicos do bizu: <mark style="background:#fff88f">KNN = VIZINHOS · SVM = HI
 
 | Algoritmo | Características |
 | --- | --- |
-| **K-Means** | Particiona os dados em **K** grupos e busca reduzir a dispersão intracluster; é **sensível a outliers** e exige definir **K previamente**. |
+| **K-Means** | <mark style="background:rgba(255,0,0,0.25)">Particiona os dados em **K** grupos</mark> e busca reduzir a dispersão intracluster; é **sensível a outliers** e exige definir **K previamente**. |
 | **DBSCAN** | Agrupa por **densidade**, identifica **ruídos/outliers** e pode encontrar grupos de **formatos arbitrários**. |
 | **SOM** | **Mapa auto-organizável**: rede neural não supervisionada, útil para organização e visualização, preservando relações topológicas (Bizu Guruja, Fluência de Dados, 07/10/2026, p. 5). |
 

@@ -22,6 +22,41 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 13/11
+
+> [!calendar]- 📅 13/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 13/11 17:58 · Fluência de Dados CD · Revisão de Machine Learning pela /slot S5 P11 (estilo FCC, item ilustrativo, sem lastro de prova) — agrupar sem rótulos é K-Means; KNN classifica (supervisionado) — ilusão de saber
+> > A Receita quer agrupar empresas por similaridade nos dados declarados, sem rótulos prévios. A técnica adequada e a justificativa estão em:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">KNN, porque classifica cada empresa pelos vizinhos mais próximos.</mark>
+> > (B) SVM, porque traça o hiperplano que separa as empresas.
+> > (C) <mark style="background:#affad1">K-Means, que particiona em K grupos definidos previamente e é sensível a outliers.</mark>
+> > (D) Floresta aleatória, porque o ensemble de árvores dispensa rótulos.
+> > (E) Naive Bayes, porque estima a probabilidade de cada grupo.
+> >
+> > **Marquei:** 🟥 A (certeza) · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > "Sem rótulos" e "agrupar" apontam para ==não supervisionado==, isto é, ==clusterização==, e o algoritmo da lista é o ==K-Means==: particiona em ==K grupos==, exige ==K prévio== e é ==sensível a outliers==. O ==KNN== também fala em "vizinhos", mas ==classifica== uma observação nova a partir de exemplos ==rotulados==: é ==supervisionado==. Os dois "K" enganam: no K-Means, K é o número de grupos; no KNN, é o número de vizinhos.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | K-Means | KNN |
+> > > | --- | --- | --- |
+> > > | aprendizado | não supervisionado | supervisionado |
+> > > | tarefa | agrupar (clusterização) | classificar |
+> > > | o K é | número de grupos | número de vizinhos |
+> > > | rótulos | dispensa | precisa |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC (SEFAZ-MT 2026, Q66) pôs k-NN, SVM, Random Forest e regressão logística ao lado do k-means: só o k-means é não supervisionado. A FCC SEFAZ-SP 2025 (Q79) deu como certa "K-means clustering, pois agrupa empresas por similaridade sem necessidade de rótulos prévios".
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Bizu Guruja, Fluência de Dados, 07/10/2026: "**K-Means** | Particiona os dados em **K** grupos e busca reduzir a dispersão intracluster; é **sensível a outliers** e exige definir **K previamente**." · "**KNN** (K-Nearest Neighbors) | Classifica a nova observação pelos **exemplos mais próximos**, segundo uma medida de distância."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados CD#Clusterização: K-Means, DBSCAN e SOM]] (`MATERIAS/P2 - Fluência de Dados CD.md:650`) · [[P2 - Fluência de Dados CD#Algoritmos de classificação: KNN, SVM, Naive Bayes e redes neurais]] (`:599`)
+> > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados CD.md:566, 599, 650`
+
 ### 10/11
 
 > [!calendar]- 📅 10/11/2026 (4 dúvidas · clique para expandir)

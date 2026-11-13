@@ -30,6 +30,10 @@ tags:
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
 >   * **Assunto:** ITCD (lote 6 da /aula, intermediário): venda de bem no inventário, com autorização judicial, não altera o prazo de pagamento (marcou antecipação antes da escritura); 2 de 3.
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** ITCD (lote 7 da /aula): venda no inventário não altera o prazo (2ª vez, agora com certeza: suspender) e quem preenche a DIT (registrador só opcionalmente, chute); 1 de 3.
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** ITCD (lote 8 da /aula): venda no inventário não altera o prazo (acertou no formato I, II, III); DIT do processo é do advogado e, sem cartório nem processo, do contribuinte em papel (2 erros); 1 de 3.
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
 >   * **Assunto:** Fato gerador do ICMS no transporte intermunicipal: início da prestação; o ato final é só do transporte iniciado no exterior (lote 4 da /aula das ilusões de saber; reincidente de 03/11).
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
 >   * **Assunto:** Processo contencioso da Lei 6.537/73: impugnação em 30 dias da notificação; recurso voluntário em 15 da intimação, com efeito suspensivo (lote 6 da /aula das ilusões de saber; reincidente de 05/11).
@@ -43,6 +47,21 @@ tags:
 > * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
 >   * **Assunto:** Omissão de receita (LC 214, art. 335): informado por terceiros superior ao declarado; ativo oculto também é omissão (lote 5 da /aula das ilusões de saber; reincidente de 01/11).
 >   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Tecnologia da Informação|P2 - Tecnologia da Informação]]
+>   * **Assunto:** ITIL 4 (P1 da /slot S5): utilidade é adequação ao propósito, garantia ao uso (pares invertidos, chute); o SVS contém a CVS e as práticas (chute); 1 de 3.
+>   * **Ação:** Salvo em Claude - P2 - Tecnologia da Informação (análise enxuta, com quadro).
+>   * **Assunto:** ITIL 4 (P3 da /slot S5, intermediário): mudança padrão é a pré-autorizada de baixo risco; "agendada" é a marca da normal; 2 de 3.
+>   * **Ação:** Salvo em Claude - P2 - Tecnologia da Informação (análise enxuta, com quadro).
+>   * **Assunto:** PMBOK 7 (P8 da /slot S5): princípio vem no imperativo (navegue, otimize), Planejamento, Medição e Entrega são domínios (reincidente de 10/11); 4 de 5.
+>   * **Ação:** Salvo em Claude - P2 - Tecnologia da Informação (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Fluência de Dados BD|P2 - Fluência de Dados BD]]
+>   * **Assunto:** SQL (P4 da /slot S5): esvaziar a tabela mantendo a estrutura, com melhor desempenho, é TRUNCATE (marcou DELETE com WHERE); 2 de 3.
+>   * **Ação:** Salvo em Claude - P2 - Fluência de Dados BD (análise enxuta, com quadro).
+>   * **Assunto:** SQL (P7 da /slot S5, intermediário): o WHERE do DELETE filtra linhas, não colunas; DELETE sem WHERE esvazia e a tabela fica (reincidente do P4); 2 de 3.
+>   * **Ação:** Salvo em Claude - P2 - Fluência de Dados BD (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Fluência de Dados CD|P2 - Fluência de Dados CD]]
+>   * **Assunto:** Machine Learning (P11 da /slot S5, avançado): agrupar sem rótulos é K-Means (não supervisionado); KNN classifica (supervisionado); ilusão de saber; 4 de 5.
+>   * **Ação:** Salvo em Claude - P2 - Fluência de Dados CD (análise enxuta, com quadro).
 
 > [!calendar]- 📅 12/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Estatística|P1 - Estatística]]

@@ -13,8 +13,8 @@ assuntos:
   - "- ITCD: pagamento, obrigações acessórias e de terceiros"
   - "- Lei 6.537/73: processo contencioso, recursos e definitividade"
 slot:
-total: 31
-acertos: 20
+total: 37
+acertos: 22
 tempo_min:
 erro_tipo:
 banca: FCC
@@ -29,7 +29,7 @@ obs: "Gerado de Questoes/Aula/2026-11-13.md pela /aula. Itens inéditos curtos, 
 - - ITCD: base de cálculo, avaliação e alíquotas — 7/11
 - - ITCD: contribuinte e responsável — 1/2
 - - Lei Complementar nº 87/96 — 1/2
-- - ITCD: pagamento, obrigações acessórias e de terceiros — 5/6
+- - ITCD: pagamento, obrigações acessórias e de terceiros — 7/12
 - - Lei 6.537/73: processo contencioso, recursos e definitividade — 0/1
 
 Log completo: [[2026-11-13]] (`Questoes/Aula/`).

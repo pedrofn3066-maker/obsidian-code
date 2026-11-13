@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 13/11
+
+> [!question]- 13/11/2026 · P2 - Fluência de Dados CD · K-Means × KNN, ilusão de saber (P11 da /slot S5)
+> **Explicação do Tutor:**
+> Os dois têm "K" e falam de proximidade, mas fazem coisas opostas. ==K-Means== ==agrupa== sem rótulos (==não supervisionado==; K = número de grupos, definido antes). ==KNN== ==classifica== um caso novo pelos vizinhos rotulados (==supervisionado==; K = número de vizinhos). "Sem rótulos" + "agrupar" = K-Means.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | K-Means | KNN |
+> > | --- | --- | --- |
+> > | tipo | não supervisionado | supervisionado |
+> > | faz | agrupa | classifica |
+> > | K | nº de grupos | nº de vizinhos |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Fluência de Dados CD#Clusterização: K-Means, DBSCAN e SOM]]
+
 ### 10/11
 
 > [!question]- 10/11/2026 · P2 - Fluência de Dados CD · IA fraca é limite de escopo e cognição, não de infraestrutura proprietária

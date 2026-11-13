@@ -1058,9 +1058,9 @@ CPF_DONO CHAR(11) REFERENCES PESSOA(CPF) ON DELETE CASCADE ON UPDATE CASCADE
 | Comando | Efeito | A tabela continua? |
 | --- | --- | --- |
 | `DROP TABLE nome;` | remove **completamente** a tabela do banco | **não** |
-| `TRUNCATE TABLE nome;` | elimina **todas** as linhas; desempenho melhor que o DELETE; internamente é como um DROP seguido de recriar a tabela | **sim** |
+| `TRUNCATE TABLE nome;` | elimina **todas** as linhas; <mark style="background:rgba(255,0,0,0.25)">desempenho melhor que o DELETE</mark>; internamente é como um DROP seguido de recriar a tabela | **sim** |
 | `DELETE FROM nome;` | remove **todas** as linhas | **sim** (vazia) |
-| `DELETE FROM nome WHERE condição;` | remove só as linhas em que a condição é verdadeira (nenhuma, uma ou várias) | **sim** |
+| `DELETE FROM nome WHERE condição;` | <mark style="background:rgba(255,0,0,0.25)">remove só as linhas em que a condição é verdadeira</mark> (nenhuma, uma ou várias) | **sim** |
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q9 (gab. D · preliminar)
 > **Trecho usado:** "DROP TABLE nome; remove completamente a tabela do banco"

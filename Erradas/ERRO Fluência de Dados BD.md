@@ -24,6 +24,73 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 13/11
+
+> [!calendar]- 📅 13/11/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 13/11 15:54 · Fluência de Dados BD · Treino de SQL pela /slot S5 P7 (estilo FCC, item ilustrativo, sem lastro de prova) — o WHERE do DELETE filtra linhas, não colunas; DELETE sem WHERE esvazia e a tabela fica
+> > Sobre os comandos DROP TABLE, TRUNCATE TABLE e DELETE, está correto afirmar:
+> >
+> > (A) O TRUNCATE TABLE remove a tabela do banco, junto com a estrutura dela.
+> > (B) <mark style="background:#affad1">O DELETE sem WHERE remove todas as linhas, e a tabela continua no banco, vazia.</mark>
+> > (C) O DROP TABLE apaga as linhas, mas mantém a estrutura da tabela.
+> > (D) O DELETE tem desempenho melhor que o TRUNCATE para eliminar todas as linhas.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">O DELETE com WHERE remove sempre todas as linhas, e o WHERE só filtra as colunas.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O ==WHERE== escolhe ==linhas==, nunca colunas: o DELETE com WHERE apaga ==só as linhas em que a condição é verdadeira== (nenhuma, uma ou várias). Sem WHERE, o DELETE apaga ==todas== e a ==tabela fica, vazia==. A A e a C trocam o que faz o TRUNCATE e o DROP; a D inverte o desempenho (o TRUNCATE é o mais rápido).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Comando | Linhas | Tabela continua? |
+> > > | --- | --- | --- |
+> > > | DROP TABLE | todas | não |
+> > > | TRUNCATE TABLE | todas, mais rápido | sim |
+> > > | DELETE sem WHERE | todas | sim (vazia) |
+> > > | DELETE com WHERE | só as da condição | sim |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Dar ao WHERE o papel de escolher colunas (isso é a lista do SELECT) ou dizer que o DELETE com WHERE apaga tudo. Reincidência do mesmo dia: no P4 o WHERE também atrapalhou.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Nota (resumo do TEC · SQL, p. 9-11; PDF não encontrado no texto extraído): "DELETE FROM nome; | remove todas as linhas | sim (vazia)"; "DELETE FROM nome WHERE condição; | remove só as linhas em que a condição é verdadeira (nenhuma, uma ou várias) | sim".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados BD#Remover, limpar, inserir e atualizar]] (`MATERIAS/P2 - Fluência de Dados BD.md:1058-1063`)
+> > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados BD.md:1058-1063` (TEC · SQL, p. 9-11; baseado só na nota)
+>
+> > [!question]- 13/11 15:39 · Fluência de Dados BD · Treino de SQL pela /slot S5 P4 (estilo FCC, item ilustrativo, sem lastro de prova) — esvaziar a tabela inteira mantendo a estrutura, com melhor desempenho, é TRUNCATE
+> > Um analista precisa eliminar todas as linhas de uma tabela, mantendo a estrutura dela no banco e com o melhor desempenho. O comando adequado é
+> >
+> > (A) DROP TABLE nome;
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">DELETE FROM nome WHERE condição;</mark>
+> > (C) <mark style="background:#affad1">TRUNCATE TABLE nome;</mark>
+> > (D) UPDATE nome SET coluna = NULL;
+> > (E) ALTER TABLE nome DROP COLUMN coluna;
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Três pistas no enunciado: ==todas as linhas==, ==mantendo a estrutura== e ==melhor desempenho==. O ==TRUNCATE== faz as três: apaga tudo, a tabela continua e é ==mais rápido que o DELETE==. O ==DELETE com WHERE== tira só as linhas em que a condição é verdadeira, não necessariamente todas; o DELETE sem WHERE esvaziaria, mas perde no desempenho. O ==DROP== leva a própria tabela embora.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Comando | Linhas | Tabela continua? | Nota |
+> > > | --- | --- | --- | --- |
+> > > | DROP TABLE | todas | não | remove a tabela |
+> > > | TRUNCATE TABLE | todas | sim | melhor desempenho que o DELETE |
+> > > | DELETE sem WHERE | todas | sim (vazia) | mais lento que o TRUNCATE |
+> > > | DELETE com WHERE | só as da condição | sim | |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Pôr o WHERE no DELETE quando o enunciado pede "todas as linhas", ou dizer que o TRUNCATE "remove a tabela".
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Nota (resumo do TEC · SQL, p. 9-11; PDF não encontrado no texto extraído): "TRUNCATE TABLE nome; | elimina todas as linhas; desempenho melhor que o DELETE; internamente é como um DROP seguido de recriar a tabela | sim"; "DELETE FROM nome WHERE condição; | remove só as linhas em que a condição é verdadeira (nenhuma, uma ou várias) | sim".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados BD#Remover, limpar, inserir e atualizar]] (`MATERIAS/P2 - Fluência de Dados BD.md:1058-1063`)
+> > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados BD.md:1058-1063` (TEC · SQL, p. 9-11; baseado só na nota)
+
 ### 06/11
 
 > [!calendar]- 📅 06/11/2026 (3 dúvidas · clique para expandir)

@@ -8,6 +8,38 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 13/11
+
+> [!question]- 13/11/2026 · Fluência de Dados BD · SQL: o WHERE escolhe linhas, não colunas (P7 da /slot S5, reincidente do P4)
+> **Explicação do Tutor:**
+> ==SELECT escolhe colunas; WHERE escolhe linhas.== No DELETE não há lista de colunas: ele sempre apaga ==linhas inteiras==, e o WHERE só diz ==quais==. Sem WHERE, ==todas==, e a ==tabela fica vazia==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Peça | Escolhe |
+> > | --- | --- |
+> > | lista do SELECT | colunas |
+> > | WHERE | linhas |
+> > | DELETE sem WHERE | todas as linhas, tabela fica |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Fluência de Dados BD#Remover, limpar, inserir e atualizar]]
+
+
+> [!question]- 13/11/2026 · Fluência de Dados BD · SQL: TRUNCATE × DELETE × DROP (P4 da /slot S5)
+> **Explicação do Tutor:**
+> Leia as pistas: ==todas as linhas== + ==estrutura fica== + ==mais rápido== = ==TRUNCATE==. O ==DELETE com WHERE== é o bisturi (só as linhas da condição); o ==DROP== é a demolição (some a tabela).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Comando | Apaga | Tabela fica? |
+> > | --- | --- | --- |
+> > | DROP | a tabela | não |
+> > | TRUNCATE | todas as linhas, rápido | sim |
+> > | DELETE WHERE | só as da condição | sim |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Fluência de Dados BD#Remover, limpar, inserir e atualizar]]
+
+
 ### 01/11
 
 > [!question]- 01/11/2026 · P2 - Fluência de Dados BD · Pivotamento é linhas em colunas; derretimento é o inverso

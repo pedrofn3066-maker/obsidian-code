@@ -8,6 +8,67 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 13/11
+
+> [!question]- 13/11/2026 · Tecnologia da Informação · PMBOK 7: princípio × domínio, reincidente (P8 da /slot S5)
+> **Explicação do Tutor:**
+> Olhe a ==forma da frase==, não o tema. ==Princípio== é ==conduta== no ==imperativo== (navegue, otimize, demonstre, aceite). ==Domínio== é ==área de foco==, um substantivo (Planejamento, Medição, Entrega, Incerteza). Os ==valores== (ERRHO) são uma terceira peça.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Peça | Forma | Exemplo |
+> > | --- | --- | --- |
+> > | princípio (12) | imperativo | navegue pela complexidade |
+> > | domínio (8) | substantivo | medição |
+> > | valor (4) | substantivo ético | honestidade |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Tecnologia da Informação#Valores e os 12 princípios]]
+
+
+> [!question]- 13/11/2026 · Tecnologia da Informação · ITIL 4: mudança padrão × normal × emergencial (P3 da /slot S5)
+> **Explicação do Tutor:**
+> Pense em ==quanto de autorização== a mudança precisa. ==Padrão==: nenhuma a mais, já é ==pré-autorizada== e de ==baixo risco==. ==Normal==: o ==fluxo completo==, ==agendada==, avaliada e autorizada. ==Emergencial==: fora do cronograma, autorização ==acelerada==. "Agendada" é adjetivo da normal, não nome de tipo.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Tipo | Marca | Autorização |
+> > | --- | --- | --- |
+> > | padrão | pré-autorizada, baixo risco | dispensa |
+> > | normal | agendada | fluxo completo |
+> > | emergencial | fora do cronograma | acelerada |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Tecnologia da Informação#As 34 práticas de gerenciamento]]
+
+
+> [!question]- 13/11/2026 · Tecnologia da Informação · ITIL 4: utilidade × garantia, pares invertidos (P1 da /slot S5, chute)
+> **Explicação do Tutor:**
+> ==Utilidade== responde "==serve para quê?==": é o que o serviço ==faz==, a ==adequação ao propósito==. ==Garantia== responde "==funciona bem?==": disponibilidade, capacidade, segurança e continuidade, a ==adequação ao uso==. Gancho: propósito é ==para quê==, uso é ==no dia a dia==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Utilidade | Garantia |
+> > | --- | --- | --- |
+> > | frase | o que o serviço faz | como o serviço funciona |
+> > | adequado ao | propósito | uso |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Tecnologia da Informação#Conceitos-chave de gerenciamento de serviços]]
+
+
+> [!question]- 13/11/2026 · Tecnologia da Informação · ITIL 4: o SVS contém a CVS, não o inverso (P1 da /slot S5, chute)
+> **Explicação do Tutor:**
+> Caixas uma dentro da outra: o ==SVS== é o ==sistema inteiro== (entra ==oportunidade e demanda==, sai ==valor==); a ==CVS== (6 atividades) e as ==práticas== (34) são ==peças dentro dele==. Pergunte sempre "é o todo ou uma peça?".
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Peça | Onde | Conteúdo |
+> > | --- | --- | --- |
+> > | SVS | o todo | oportunidade e demanda → valor |
+> > | CVS | dentro do SVS | 6 atividades |
+> > | práticas | dentro do SVS | 34 práticas |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Tecnologia da Informação#Sistema de Valor de Serviço (SVS)]]
+
+
 ### 10/11
 
 > [!question]- 10/11/2026 · Tecnologia da Informação · PMBOK 7: princípio × domínio (CD13 da /caderno)
