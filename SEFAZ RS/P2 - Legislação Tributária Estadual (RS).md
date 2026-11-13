@@ -7740,11 +7740,11 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 | II, "i" | emitir documento que não corresponda a efetiva operação (exceto casos permitidos) | 20% do valor consignado, mín. 10 UPF-RS |
 | II, "j" e "k" | MDF-e ou DAMDFE: não emitir ou emitir em desacordo ("j"); não encerrar o MDF-e ("k") | "j": 10% do valor, mín. 30 UPF-RS; "k": 5% do valor, mín. 5 UPF-RS por evento |
 | III, "a" | escriturar crédito de ICM indevido ou não estornar | 30% do crédito indevido, mín. 5 UPF-RS |
-| III, "b" e "c" | omitir o registro de documento de entrada ("b") ou de saída não tributada ou isenta ("c") | "b": 5% do valor das mercadorias, mín. 5 UPF-RS; "c": 10 UPF-RS |
+| III, "b" e "c" | omitir o registro de documento de entrada ("b") ou de saída não tributada ou isenta ("c") | "b": <mark style="background:rgba(255,0,0,0.25)">5% do valor das mercadorias, mín. 5 UPF-RS</mark>; "c": <mark style="background:rgba(255,0,0,0.25)">10 UPF-RS</mark> |
 | III, "d" | atrasar a escrituração | Registro de Entradas ou de Saídas: 1% do valor das operações, mín. 5 UPF-RS; Registro de Inventário: 15 UPF-RS por inventário; outro livro: 5 UPF-RS |
 | III, "e" | escriturar livro fiscal de forma diversa da estabelecida | 5 UPF-RS |
-| III, "f" | extraviar, perder, inutilizar ou não exibir livro fiscal | 50 UPF-RS por inventário não apresentado; nos demais livros, 50 UPF-RS por mês ou fração |
-| III, "g" | escriturar crédito de ICM recebido por transferência, sem pagamento do transferente e com conluio | 120% do crédito, mín. 250 UPF-RS |
+| III, "f" | extraviar, perder, inutilizar ou não exibir livro fiscal | <mark style="background:rgba(255,0,0,0.25)">50 UPF-RS por inventário</mark> não apresentado; nos demais livros, <mark style="background:rgba(255,0,0,0.25)">50 UPF-RS por mês ou fração</mark> |
+| III, "g" | escriturar crédito de ICM recebido por transferência, sem pagamento do transferente e com conluio | <mark style="background:rgba(255,0,0,0.25)">120% do crédito, mín. 250 UPF-RS</mark> |
 | IV, "a" | omissão ou incorreção em guia informativa do ICMS | 5% da diferença a menor, mín. 30 UPF-RS; guia anual: 1% do valor adicionado a menor, mín. 30 UPF-RS; qualquer outra: 30 UPF-RS |
 | IV, "b" | omissão ou incorreção em guia de arrecadação (GA) | 20 UPF-RS |
 | IV, "c" | não entregar, no local, na forma ou no prazo, guia informativa e outros documentos | guia não anual: 120 UPF-RS por guia (Simples Nacional: 30 UPF-RS); guia anual: 1% do valor adicionado, mín. 50 UPF-RS; outros documentos: 5 UPF-RS por documento, mín. 30 UPF-RS |
@@ -7752,8 +7752,8 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 | IV, "e" | informações em meio eletrônico | padrão diferente do exigido: 0,5% das operações, mín. 60 UPF-RS por período; não entrega, omissão ou incorreção: 1%, mín. 120 UPF-RS por período |
 | IV, "f" | não prestar outras informações ou embaraçar a ação fiscal | 120 UPF-RS |
 | IV, "g" | omitir ou informar de forma incorreta, com base de cálculo do ITCD apurada abaixo da real | 100 UPF-RS |
-| IV, "h" | Escrituração Fiscal Digital (EFD) | não entregar: 120 UPF-RS por período; omitir ou informar de forma incorreta: 1% das operações, mín. 120 UPF-RS |
-| IV, "i" | declaração não anual do Simples Nacional | não entregar: 60 UPF-RS por período; omitir ou errar com imposto informado a menor: 2,5% da diferença, mín. 15 UPF-RS; outra informação: 15 UPF-RS |
+| IV, "h" | Escrituração Fiscal Digital (EFD) | <mark style="background:rgba(255,0,0,0.25)">não entregar: 120 UPF-RS por período</mark>; omitir ou informar de forma incorreta: 1% das operações, mín. 120 UPF-RS |
+| IV, "i" | declaração não anual do Simples Nacional | <mark style="background:rgba(255,0,0,0.25)">não entregar: 60 UPF-RS por período</mark>; omitir ou errar com imposto informado a menor: <mark style="background:rgba(255,0,0,0.25)">2,5% da diferença, mín. 15 UPF-RS</mark>; outra informação: 15 UPF-RS |
 | V, "a" | imprimir documentos fiscais sem autorização | mín. 350 UPF-RS, de 1 UPF-RS por documento |
 | V, "b" | adulterar, falsificar ou viciar livro, documento fiscal ou de arrecadação | 120% do imposto devido, mín. 100 UPF-RS (100 UPF-RS se não houver imposto) |
 | V, "c" a "f" | transportador ou depositário: entregar a outro destinatário sem declarar ("c"); não declarar entrega a ambulantes ("d"); não exibir documentos no trânsito ("e"); transportar ou depositar mercadorias de terceiros sem documentação ("f") | "c" e "d": 10% do valor, mín. 10 UPF-RS; "e": 5%, mín. 5 UPF-RS; "f": 10%, mín. 5 UPF-RS |
@@ -7804,9 +7804,9 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 >
 > a) escriturar em seus livros fiscais, crédito de ICM a que não tenha direito ou não estorná-lo, quando a isso estiver obrigado, salvo se da irregularidade decorrer infração tributária material: multa equivalente a 30% do crédito indevido, não inferior a 5 UPF-RS; (Redação Lei 8.694/88)
 >
-> b) omitir a registro documento fiscal de entrada ou de aquisição de mercadorias, cuja circulação posterior tenha sido tributada ou, se isenta ou não tributada, tenha sido realizada com documento fiscal: multa equivalente a 5% do valor das mercadorias, não inferior a 5 UPF-RS; (Redação Lei 8.694/88)
+> b) omitir a registro documento fiscal de entrada ou de aquisição de mercadorias, cuja circulação posterior tenha sido tributada ou, se isenta ou não tributada, tenha sido realizada com documento fiscal: multa equivalente a <mark style="background:rgba(255,0,0,0.25)">5% do valor das mercadorias, não inferior a 5 UPF-RS</mark>; (Redação Lei 8.694/88)
 >
-> c) omitir a registro documento fiscal relativo à saída ou ao fornecimento não tributados ou isentos de mercadorias, ou, se tributado, quando o imposto tenha sido pago: multa de 10 UPF-RS; (Redação Lei 8.694/88)
+> c) omitir a registro documento fiscal relativo à saída ou ao fornecimento não tributados ou isentos de mercadorias, ou, se tributado, quando o imposto tenha sido pago: multa de <mark style="background:rgba(255,0,0,0.25)">10 UPF-RS</mark>; (Redação Lei 8.694/88)
 >
 > d) atrasar a escrituração: (Redação Lei 8.694/88)
 >
@@ -7818,9 +7818,9 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 >
 > e) escriturar livro fiscal de forma diversa da estabelecida pela legislação tributária, salvo se da irregularidade decorrer infração tributária material: multa de 5 UPF-RS; (Redação Lei 8.694/88)
 >
-> f) extraviar, perder, inutilizar, manter fora do estabelecimento, em local não autorizado, ou não exibir livro fiscal a Fiscal de Tributos Estaduais, quando exigido: multa de 50 UPF-RS por inventário não apresentado, quanto ao livro Registro de Inventário, e de 50 UPF-RS por mês ou fração de escrituração não apresentada, quanto a cada um dos demais livros fiscais; (Redação Lei 8.694/88)
+> f) extraviar, perder, inutilizar, manter fora do estabelecimento, em local não autorizado, ou não exibir livro fiscal a Fiscal de Tributos Estaduais, quando exigido: multa de <mark style="background:rgba(255,0,0,0.25)">50 UPF-RS por inventário não apresentado</mark>, quanto ao livro Registro de Inventário, e de <mark style="background:rgba(255,0,0,0.25)">50 UPF-RS por mês ou fração de escrituração não apresentada</mark>, quanto a cada um dos demais livros fiscais; (Redação Lei 8.694/88)
 >
-> g) escriturar, em seus livros fiscais, crédito de ICM recebido de terceiro por transferência, se o transferente não tiver pago ou abatido de saldo credor de ICM o valor transferido e desde que apurada a existência de conluio entre as partes, salvo se da irregularidade decorrer infração tributária material: multa equivalente a 120% do crédito que tenha sido escriturado, não inferior a 250 UPF-RS; (Redação Lei 8.694/88)
+> g) escriturar, em seus livros fiscais, crédito de ICM recebido de terceiro por transferência, se o transferente não tiver pago ou abatido de saldo credor de ICM o valor transferido e desde que apurada a existência de conluio entre as partes, salvo se da irregularidade decorrer infração tributária material: multa equivalente a <mark style="background:rgba(255,0,0,0.25)">120% do crédito que tenha sido escriturado, não inferior a 250 UPF-RS</mark>; (Redação Lei 8.694/88)
 >
 > IV - infrações relativas a informações devidas por contribuintes: (Redação Lei 10.810/96)
 >
@@ -7830,7 +7830,7 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 >
 > 2 - quando da omissão ou incorreção, em guia informativa anual, resultar, no período de referência, valor adicionado inferior ao efetivo: multa de 1% (um por cento) sobre o valor adicionado informado a menor, não inferior a 30 UPF-RS; (Acrescentado Lei 10.810/96)
 >
-> 3 - qualquer outra omissão ou incorreção: multa de 30 UPF-RS, exceto quando, em relação a mesma guia informativa, ocorrer uma das infrações referidas nos números 1 e 2 desta alínea; (Acrescentado Lei 10.810/96)
+> 3 - qualquer outra omissão ou incorreção: multa de 30 UPF-RS, <mark style="background:rgba(255,0,0,0.25)">exceto quando, em relação a mesma guia informativa, ocorrer uma das infrações referidas nos números 1 e 2 desta alínea</mark>; (Acrescentado Lei 10.810/96)
 >
 > b) omitir informação ou prestar informação incorreta em guia de arrecadação (GA): multa de 20 UPF-RS; (Redação Lei 10.810/96)
 >
@@ -7858,7 +7858,7 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 >
 > h) em relação à Escrituração Fiscal Digital - EFD: (Acrescentado Lei 15.576/20)
 >
-> 1 - não entregar arquivos com informações devidas na forma ou no prazo previstos pela legislação tributária: multa de 120 UPF-RS por período de apuração a que se referir o arquivo; (Acrescentado Lei 15.576/20)
+> 1 - não entregar arquivos com informações devidas na forma ou no prazo previstos pela legislação tributária: multa de <mark style="background:rgba(255,0,0,0.25)">120 UPF-RS por período de apuração</mark> a que se referir o arquivo; (Acrescentado Lei 15.576/20)
 >
 > 2 - omitir informações ou prestar informações incorretas: multa de 1% do valor das respectivas operações ou prestações, não inferior a 120 UPF-RS; (Acrescentado Lei 15.576/20)
 >
@@ -7866,7 +7866,7 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 >
 > 1 - não entregar arquivos com informações devidas na forma ou no prazo previstos pela legislação tributária: multa de 60 UPF-RS por período de apuração a que se referir o arquivo; (Acrescentado Lei 15.576/20)
 >
-> 2 - omitir informações ou prestar informações incorretas, quando resultar em imposto informado inferior ao efetivamente devido: multa de 2,5% sobre a diferença informada a menor, não inferior a 15 UPF-RS; (Acrescentado Lei 15.576/20)
+> 2 - omitir informações ou prestar informações incorretas, quando resultar em imposto informado inferior ao efetivamente devido: multa de <mark style="background:rgba(255,0,0,0.25)">2,5% sobre a diferença informada a menor, não inferior a 15 UPF-RS</mark>; (Acrescentado Lei 15.576/20)
 >
 > 3 - omitir ou entregar com incorreção qualquer outra informação: multa de 15 UPF-RS; (Acrescentado Lei 15.576/20)
 >

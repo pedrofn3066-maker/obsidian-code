@@ -8,8 +8,8 @@ assuntos:
   - "- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)"
   - "- Lei 13.036/08: benefícios do Simples Nacional no ICMS"
 slot:
-total: 22
-acertos: 20
+total: 38
+acertos: 31
 tempo_min:
 erro_tipo:
 banca: FCC
@@ -20,6 +20,6 @@ obs: "Gerado de Questoes/Aula/2026-11-12.md pela /aula. Itens inéditos curtos, 
 
 ## Erros a revisar
 
-- - Lei 6.537/73: infrações e penalidades — 18/20
+- - Lei 6.537/73: infrações e penalidades — 29/36
 
 Log completo: [[2026-11-12]] (`Questoes/Aula/`).

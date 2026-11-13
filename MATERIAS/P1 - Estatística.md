@@ -78,6 +78,12 @@ Vale notar duas outras importantes relações:
 
 ## Conceitos iniciais, variáveis e séries
 
+> [!tip]- Ramos da Estatística, Método Estatístico e Rol (Aula 1)
+> - **Os 3 ramos:** **Descritiva (ou dedutiva)** (coleta, organiza e resume dados); **Probabilística** (modela incerteza); **Inferencial (ou indutiva)** (generaliza conclusões da amostra para a população com margem de erro).
+> - **Método Experimental × Método Estatístico:** o experimental mantém todas as causas constantes variando apenas uma; o estatístico admite variação simultânea de múltiplos fatores e isola efeitos via dados.
+> - **Dados brutos × Rol:** dados brutos são os valores na ordem original de coleta; **rol** é o conjunto após **ordenação** crescente ou decrescente (obrigatório antes de calcular mediana e separatrizes).
+> **Lastro:** Estratégia Concursos LDI Estatística, Aula 1 (Apresentação de Dados), p. 242–244.
+
 > [!tip]- Bizu do Guruja: população, amostra, amostragem e censo
 > - **População:** é tudo. **Amostra:** parte da população. **Amostragem:** análise da amostra para saber o comportamento da população. **Censo:** considera todos os elementos da população.
 > - ⚠️ Amostra não é amostragem. (Ponte: a distinção estatística × parâmetro, no início do Bloco A, é o mesmo par população × amostra.)
@@ -127,6 +133,20 @@ Vale notar duas outras importantes relações:
 > **Trecho usado:** "Bizu do Guruja: gráfico de barras × histograma (já cobrado)"
 > **Como cobrou:** cálculo — histograma de densidades 0,01/0,03/0,04/0,015/0,005 em classes de 10 kg; a certa é "(D) 22,5 kg"
 > **Lastro:** PDF p. 7 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q22]]
+
+> [!tip]- Elementos da Distribuição de Frequências e Gráficos Complementares (Aula 1)
+> | Elemento | Fórmula / Regra |
+> |---|---|
+> | **Nº de classes ($k$)** | **Regra de Sturges:** $k = 1 + 3{,}3 \log_{10} n$ $\quad$ ou $\quad$ **Raiz quadrada:** $k = \sqrt{n}$ |
+> | **Amplitude da classe ($h$)** | $h = l_{\text{sup}} - l_{\text{inf}}$ |
+> | **Amplitude total ($AT$)** | $AT = l_{\max} - l_{\min} = h \cdot k$ (quando amplitudes constantes) |
+> | **Ponto Médio ($PM_i$)** | $PM_i = \frac{l_{\text{inf}} + l_{\text{sup}}}{2} = l_{\text{inf}} + \frac{h}{2} = l_{\text{sup}} - \frac{h}{2}$ |
+>
+> - **Gráficos complementares:**
+>   - **Hastes ou Bastões:** para dados **discretos** não agrupados em classes.
+>   - **Polígono de Frequências:** gráfico em linha que liga os **pontos médios ($PM_i$)** das bases superiores dos retângulos do histograma, fechando nas pontas com duas classes fictícias de frequência $0$ (possui a **mesma área** do histograma).
+>   - **Ogiva (Polígono de Frequências Acumuladas):** representa frequências acumuladas ($f_{\text{ac}}$ ou $F_{\text{ac}}$); **diferente do polígono comum**, usa os **limites extremos** das classes no eixo horizontal (e não os pontos médios).
+> **Lastro:** Estratégia Concursos LDI Estatística, Aula 1 (Apresentação de Dados), p. 187–188 e 246–249.
 
 ## Medidas de Posição
 
@@ -308,6 +328,45 @@ Vale notar duas outras importantes relações:
 > - A regra de **densidade de frequência** ($d_i = f_i / h_i$) para classes de largura desigual é a mesma que rege a altura dos retângulos no **Histograma** em [[MATERIAS/P1 - Estatística#Apresentação de Dados]].
 > - A relação empírica de Pearson ($M_o = 3 M_d - 2 \bar{x}$) é a base para classificar a **Assimetria** de uma distribuição (positiva: $\bar{x} > M_d > M_o$; negativa: $\bar{x} < M_d < M_o$) em [[MATERIAS/P1 - Estatística#Assimetria e Curtose]].
 
+### Mediana e Separatrizes
+
+> [!tip]- Mediana ($M_d$): cálculo nos 3 tipos de dados e propriedades
+> É simultaneamente medida de posição, tendência central e separatriz (divide o **rol** ordenado em 50% / 50%).
+> - **Dados não agrupados (sempre ordenar em rol primeiro!):**
+>   - $n$ **ímpar:** $M_d = x_{\frac{n+1}{2}}$ (elemento central único).
+>   - $n$ **par:** $M_d = \frac{x_{n/2} + x_{n/2 + 1}}{2}$ (média aritmética dos dois centrais).
+> - **Dados agrupados sem intervalos de classe:** calcula-se a posição $\frac{n+1}{2}$ (ímpar) ou média das posições $\frac{n}{2}$ e $\frac{n}{2}+1$ (par) na coluna de **frequência acumulada ($f_{\text{ac}}$)**.
+> - **Dados agrupados em classes (interpolação linear):**
+>   1. Localiza-se a **classe mediana** (1ª classe com $f_{\text{ac}} \ge \frac{\sum f_i}{2}$).
+>   2. Aplica-se:
+>      $$M_d = l_{\text{inf}} + \left(\frac{\frac{\sum f_i}{2} - f_{\text{ac,ant}}}{f_{Md}}\right) \cdot h$$
+>      onde $l_{\text{inf}}$ é o limite inferior da classe mediana, $f_{\text{ac,ant}}$ a frequência acumulada da classe anterior, $f_{Md}$ a frequência simples da classe mediana e $h$ a amplitude da classe.
+> - **Propriedades:**
+>   1. **Robustez:** não é afetada por *outliers* (valores extremos).
+>   2. **Transformação linear ($y_i = a x_i + b$):** $M_{d(y)} = a \cdot M_{d(x)} + b$.
+>   3. **Mínimo dos desvios absolutos:** $\min_{a \in \mathbb{R}} \sum |x_i - a| \iff a = M_d$.
+> **Lastro:** Estratégia Concursos LDI Estatística, Aula 3 (Medidas Separatrizes), p. 3–65 e 345–347.
+
+> [!tip]- Quartis ($Q_k$), Decis ($D_k$) e Percentis ($P_k$)
+> Separam a série ordenada em $4$, $10$ ou $100$ partes iguais:
+> - **Equivalências clássicas:** $M_d = Q_2 = D_5 = P_{50}$; $\quad Q_1 = P_{25}$; $\quad Q_3 = P_{75}$.
+> - **Fórmula geral (dados agrupados em classes):** trocando o divisor $M \in \{4, 10, 100\}$ conforme o quantil ($Q_k: M=4$, $D_k: M=10$, $P_k: M=100$):
+>   $$\text{Posição} = \frac{k \cdot \sum f_i}{M} \implies \text{Separatriz}_k = l_{\text{inf}} + \left(\frac{\frac{k \cdot \sum f_i}{M} - f_{\text{ac,ant}}}{f_k}\right) \cdot h$$
+> **Lastro:** Estratégia Concursos LDI Estatística, Aula 3 (Medidas Separatrizes), p. 347–351.
+
+> [!tip]- Box Plot (Diagrama de Caixa) e Detecção de Outliers
+> Resume **5 medidas descritivas**: $\min$, $Q_1$, $M_d$ ($Q_2$), $Q_3$ e $\max$. A caixa concentra os **50% centrais** dos dados; cada bigode (*whisker*) representa ~25%.
+> - **Distância Interquartílica ($DIQ$ / Amplitude Interquartílica):**
+>   $$DIQ = Q_3 - Q_1$$
+> - **Desvio Quartílico ($D_q$ / Amplitude Semi-interquartílica):**
+>   $$D_q = \frac{Q_3 - Q_1}{2} = \frac{DIQ}{2}$$
+> - **Cercas para *Outliers* (valores discrepantes):** pontos abaixo de $LI$ ou acima de $LS$ são plotados isoladamente como asteriscos/pontos, e os bigodes vão até o último ponto dentro das cercas:
+>   $$LI = Q_1 - 1{,}5 \cdot DIQ, \qquad LS = Q_3 + 1{,}5 \cdot DIQ$$
+> **Lastro:** Estratégia Concursos LDI Estatística, Aula 3 (Medidas Separatrizes), p. 330–333.
+
+> [!warning]- Lupa: 2 armadilhas de prova em Separatrizes e Box Plot
+> 1. **Esquecer de ordenar o rol:** calcular mediana ou quartis diretamente na ordem em que os números vêm no enunciado invalida o resultado.
+> 2. **$DIQ \times D_q$:** a cerca de *outliers* usa $1{,}5 \times \mathbf{DIQ}$ ($Q_3 - Q_1$), e **não** $D_q$ ($rac{Q_3 - Q_1}{2}$)!
 
 ## Medidas de Dispersão
 - [x] status [dom:: 1] [peso:: 0] [prova:: 1] ✅ 2026-09-26
@@ -484,6 +543,19 @@ O **coeficiente de correlação de Pearson (r)** mede a força e o sentido da re
 
 **Propriedades:** somar/subtrair uma constante de X ou Y **não muda** r (desloca a nuvem de pontos, não a forma dela). Multiplicar X ou Y por uma constante positiva **não muda** r; por uma constante **negativa**, r **inverte o sinal** (a força continua a mesma, só o sentido troca).
 
+- **Fórmula computacional de Pearson (prática para prova):**
+
+$$r = \frac{n\sum X_i Y_i - \left(\sum X_i\right)\left(\sum Y_i\right)}{\sqrt{\left[n\sum X_i^2 - \left(\sum X_i\right)^2\right]\left[n\sum Y_i^2 - \left(\sum Y_i\right)^2\right]}}$$
+
+- **Correlação Parcial ($r_{XY,Z}$):** mede a relação linear direta entre $X$ e $Y$ **controlando (removendo) o efeito** de uma terceira variável confundidora $Z$:
+
+$$r_{XY,Z} = \frac{r_{XY} - r_{XZ} \cdot r_{YZ}}{\sqrt{(1 - r_{XZ}^2)(1 - r_{YZ}^2)}}$$
+
+- **Autocorrelação (correlação serial):** mede a correlação de uma mesma variável $X$ consigo mesma ao longo do tempo ou do espaço. Em regressão, autocorrelação nos resíduos viola o pressuposto de independência dos erros (comum em séries temporais).
+
+> [!warning]- Lupa: correlação alta não prova causalidade (efeito de $Z$)
+> Se $r_{XY}$ muda bastante quando calculamos $r_{XY,Z}$, a relação inicial entre $X$ e $Y$ estava distorcida pela variável $Z$ (relação espúria ou confundida).
+
 ### Coeficiente de Correlação Ordinal de Spearman
 - [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/61/assuntos/1969?indice=1&materia=982)
@@ -520,6 +592,54 @@ A regressão linear simples estima **como Y varia em função de X**, <mark clas
 > **Gabarito:** (D), preliminar, FCC 2026 · SEFAZ-CE (Gerais) · Q19.
 > **Nota:** define R² como "quanto da variação de Y o modelo explica"; não autoriza concluir que o auditor pode aceitar o valor "sem realizar testes adicionais".
 > **Pendência:** conferir se o gabarito definitivo mantém a D · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q19]]
+
+- **Variância dos erros e dos estimadores (MQO):**
+
+$$s^2 = \hat{\sigma}^2 = QMR = \frac{SQR}{n - 2} = \frac{\sum (Y_i - \hat{Y}_i)^2}{n - 2}$$
+
+$$\text{Var}(\hat{\beta}) = \frac{\sigma^2}{\sum (X_i - \bar{X})^2}, \qquad \text{Var}(\hat{\alpha}) = \sigma^2 \left(\frac{1}{n} + \frac{\bar{X}^2}{\sum (X_i - \bar{X})^2}\right)$$
+
+  - O **erro padrão da estimativa** (muito cobrado em interpretação de saída de regressão) é $s_e = \sqrt{QMR} = \sqrt{\frac{SQR}{n-2}}$.
+- **Reta passando pela origem ($\alpha = 0 \implies Y_i = \beta X_i + \varepsilon_i$):**
+
+$$b = \frac{\sum X_i Y_i}{\sum X_i^2}$$
+
+  - **Pegadinha:** no modelo sem intercepto, **não há garantia** de que $\sum e_i = 0$ (diferente do modelo com intercepto $\hat{\alpha}$, em que $\sum e_i = 0$ sempre vale).
+- **Estimativa por Máxima Verossimilhança (EMV):** assumindo $\varepsilon_i \stackrel{\text{iid}}{\sim} N(0, \sigma^2)$, os estimadores $\hat{a}$ e $\hat{b}$ da EMV **coincidem** com os do MQO, mas o estimador da variância dos erros difere no denominador:
+
+$$\hat{\sigma}^2_{\text{EMV}} = \frac{\sum (Y_i - \hat{Y}_i)^2}{n} = \frac{SQR}{n} \quad (\text{viesado, ao contrário do } \frac{SQR}{n-2} \text{ do MQO})$$
+
+#### Tabela ANOVA da Regressão e R² Ajustado
+
+Partição da variabilidade total: $SQT = SQM + SQR$.
+
+| Fonte de Variação | GL | Soma dos Quadrados | Quadrado Médio | Estatística $F$ |
+|---|---|---|---|---|
+| Modelo (Regressão) | $1$ | $SQM = \sum (\hat{Y}_i - \bar{Y})^2$ | $QMM = \frac{SQM}{1}$ | $F^* = \frac{QMM}{QMR} \sim F_{1,\, n-2}$ |
+| Resíduos (Erro) | $n - 2$ | $SQR = \sum (Y_i - \hat{Y}_i)^2$ | $QMR = \frac{SQR}{n - 2}$ | — |
+| Total | $n - 1$ | $SQT = \sum (Y_i - \bar{Y})^2$ | $QMT = \frac{SQT}{n - 1}$ | — |
+
+- **Teste $F$ da regressão:** testa $H_0: \beta = 0$ contra $H_1: \beta \ne 0$. Se $F^* > F_{\text{crítico}}(1,\, n-2)$, rejeita-se $H_0$ (há relação linear significativa). Na regressão simples, $F^* = t^2$ do teste para $\beta$.
+- **Coeficiente de Determinação Ajustado ($R^2_{\text{aj}}$):** ajusta $R^2$ pelos graus de liberdade:
+
+$$R^2_{\text{aj}} = 1 - \frac{SQR/(n - 2)}{SQT/(n - 1)} = 1 - \frac{QMR}{QMT} = 1 - \frac{n - 1}{n - 2}(1 - R^2)$$
+
+> [!warning]- Lupa: por que usar $R^2_{\text{aj}}$ em regressão múltipla?
+> O $R^2$ comum **nunca diminui** quando se adicionam novas variáveis explicativas ao modelo (mesmo variáveis irrelevantes). O $R^2_{\text{aj}}$ penaliza a inclusão de regressores que não reduzem suficientemente o $QMR$, sendo a métrica correta para comparar modelos com quantidades diferentes de variáveis.
+
+#### Análise de Resíduos e Diagnóstico dos Pressupostos
+
+Os resíduos $e_i = y_i - \hat{y}_i$ servem para diagnosticar as 4 suposições do modelo linear clássico:
+
+| Pressuposto | O que é esperado no gráfico | Sinal de violação e correção |
+|---|---|---|
+| **Linearidade** | Resíduos $e_i \times X_i$ (ou $\hat{y}_i$) dispersos aleatoriamente em torno de $0$ | Padrão **curvilíneo / parabólico** $\implies$ falta termo quadrático ($X^2$) ou transformação |
+| **Independência** | Resíduos $\times$ tempo/ordem sem tendência | Padrão oscilatório ou persistência de sinais $\implies$ **autocorrelação** (comum em séries temporais) |
+| **Normalidade** | Pontos alinhados na diagonal do gráfico **Q-Q** (ou P-P) normal | Desvios sistemáticos da diagonal (caudas pesadas/assimetria); ~95% dos resíduos padronizados $d_i = e_i/\sqrt{\hat{\sigma}^2}$ devem estar em $(-2, +2)$ |
+| **Homocedasticidade** | Faixa horizontal (retangular) de dispersão constante | Formato **triangular / funil** $\implies$ **heterocedasticidade**; corrigir via **Mínimos Quadrados Ponderados** ou transformações ($\ln(y)$, $1/y$) |
+
+> [!tip] Ponte com o cofre
+> A estatística $F = QMM/QMR$ da tabela ANOVA usa diretamente [[#Distribuição F (Snedecor)]] em [[#Distribuições Contínuas]].
 
 ### Análise Bidimensional: Outros Temas
 - [ ] status [dom:: 2] [peso:: 2]
@@ -578,13 +698,66 @@ O índice de **preços** de Fischer fica:
 - [ ] status [dom:: 2] [peso:: 20.1]
 ## Eventos e Espaço Amostral
 (https://www.tecconcursos.com.br/aulas/materias/61/assuntos/883?indice=1&materia=882)
-    
+
+- **Experimento / Fenômeno Aleatório:** aquele que possui duas características simultâneas:
+  1. Pode ser **repetido indefinidamente** sob condições inalteradas;
+  2. Apresenta resultado **incerto**, porém com **padrão conhecido** no longo prazo.
+- **Espaço Amostral ($U$ ou $\Omega$):** conjunto de **todos os resultados possíveis** do experimento aleatório.
+- **Evento ($A \subseteq U$):** qualquer subconjunto do espaço amostral.
+  - **Evento impossível:** $\emptyset$.
+  - **Evento certo:** o próprio espaço amostral $U$.
+  - **Eventos mutuamente excludentes (disjuntos):** $A \cap B = \emptyset$ (não podem ocorrer juntos).
+  - **Eventos exaustivos:** $A \cup B = U$ (a união cobre todo o espaço amostral).
+
+### Axiomas de Kolmogorov e Propriedades
+
+1. **Não negatividade:** $P(A) \ge 0$ para qualquer evento $A$.
+2. **Normalização (certeza):** $P(U) = 1$.
+3. **Aditividade (eventos disjuntos):** se $A \cap B = \emptyset$, então $P(A \cup B) = P(A) + P(B)$.
+
+Dessas três regras decorrem as propriedades operacionais:
+- $0 \le P(A) \le 1$
+- $P(\emptyset) = 0$
+- $P(A - B) = P(A) - P(A \cap B)$
+- Se $A \subseteq B$, então $P(A) \le P(B)$ (monotonicidade)
+
+> [!warning]- Lupa: $P(A) = 0$ não implica $A = \emptyset$!
+> **Ida verdadeira:** $A = \emptyset \implies P(A) = 0$.
+> **Volta FALSA:** $P(A) = 0 \not\implies A = \emptyset$. Em [[#Distribuições Contínuas]], por exemplo, a probabilidade de a variável assumir um valor pontual exato é $0$, embora o ponto pertença ao espaço amostral.
+
+> [!tip] Ponte com o cofre
+> Os conceitos de espaço amostral, eventos e axiomas sustentam [[#Distribuições Discretas]] e [[#Distribuições Contínuas]].
 ## Problemas Introdutórios de Probabilidade: Eventos Equiprováveis e Abordagem Frequentista
 (https://www.tecconcursos.com.br/aulas/materias/61/assuntos/885?indice=1&materia=882)
-    
+
+- **Definição Clássica (Laplace — eventos equiprováveis):** quando todos os resultados elementares de $U$ têm a mesma chance de ocorrer:
+
+$$P(A) = \frac{n(A)}{n(U)} = \frac{\text{nº de casos favoráveis}}{\text{nº de casos possíveis}}$$
+
+- **Definição Frequentista (ou Empírica):** baseada na repetição observada do experimento. Se um evento ocorre $n$ vezes em $N$ repetições, sua **frequência relativa** é:
+
+$$f = \frac{n}{N}$$
+
+  - Pela aproximação empírica (ligada à **Lei dos Grandes Números**), quanto maior o número de repetições $N$, mais a frequência relativa se aproxima da probabilidade teórica:
+
+$$P(A) = \lim_{N \to \infty} \frac{n}{N}$$
 ## Probabilidade Condicional
 (https://www.tecconcursos.com.br/aulas/materias/61/assuntos/886?indice=1&materia=882)
-    
+
+Calcula a probabilidade de um evento $E$ ocorrer **sabendo que** o evento $H$ já ocorreu (o que **reduz o espaço amostral** para $H$):
+
+$$P(E \mid H) = \frac{P(E \cap H)}{P(H)}, \quad \text{com } P(H) > 0$$
+
+- **Complementar na condicional:** mantida a mesma condição $H$, vale o complementar:
+
+$$P(E^c \mid H) = 1 - P(E \mid H)$$
+
+> [!warning]- Lupa: não inverta $P(E \mid H)$ com $P(H \mid E)$!
+> O evento que aparece **depois da barra** ($\mid H$) é o que **já aconteceu** e vai para o **denominador** ($P(H)$).
+> Sempre que precisar inverter a ordem da condição ("sabendo o efeito, qual a probabilidade da causa?"), use o [[#Teorema de Bayes]].
+
+> [!tip] Ponte com o cofre
+> Daqui saem diretamente o Teorema da Multiplicação em [[#Probabilidade da Intersecção]] e a partição do universo em [[#Teorema da Probabilidade Total]].
 ## Probabilidade da Intersecção
 (https://www.tecconcursos.com.br/aulas/materias/61/assuntos/887?indice=1&materia=882)
 
@@ -634,10 +807,51 @@ Ver [[#Probabilidade da Intersecção]] (cálculo de P(A∩B)) e [[#Eventos Inde
     
 ## Eventos Independentes e Eventos Mutuamente Excludentes
 (https://www.tecconcursos.com.br/aulas/materias/61/assuntos/888?indice=1&materia=882)
-    
+
+- **Eventos Independentes:** a ocorrência de um **não altera** a probabilidade do outro:
+
+$$P(B \mid A) = P(B) \iff P(A \cap B) = P(A) \cdot P(B)$$
+
+  - **Ida e volta:** se são independentes, $P(A \cap B) = P(A)\cdot P(B)$; reciprocamente, se $P(A \cap B) = P(A)\cdot P(B)$, então são independentes.
+  - **Extensão aos complementares:** se $A$ e $B$ são independentes, então $(A^c, B)$, $(A, B^c)$ e $(A^c, B^c)$ **também são independentes**.
+- **Independência de 3 eventos ($A, B, C$):** exige **todas** as quatro condições simultaneamente (independência **dois a dois** + independência da **tripla**):
+
+$$P(A \cap B) = P(A)P(B), \quad P(A \cap C) = P(A)P(C), \quad P(B \cap C) = P(B)P(C) \quad \text{e} \quad P(A \cap B \cap C) = P(A)P(B)P(C)$$
+
+  - **Atenção:** saber apenas que $P(A \cap B \cap C) = P(A)P(B)P(C)$ **não** garante que $A, B, C$ sejam independentes (nem que sejam independentes dois a dois).
+
+| Critério | Eventos Independentes | Eventos Mutuamente Excludentes |
+|---|---|---|
+| **Definição** | $P(A \cap B) = P(A) \cdot P(B)$ | $A \cap B = \emptyset \implies P(A \cap B) = 0$ |
+| **Condicional** | $P(B \mid A) = P(B)$ | $P(B \mid A) = 0$ (se $P(A) > 0$) |
+| **União** | $P(A \cup B) = P(A) + P(B) - P(A)P(B)$ | $P(A \cup B) = P(A) + P(B)$ |
+| **Compatibilidade** | Se $P(A)>0$ e $P(B)>0$, **NUNCA** são mutuamente excludentes | Se $P(A)>0$ e $P(B)>0$, **NUNCA** são independentes |
+
+> [!warning]- Lupa: a pegadinha clássica de banca!
+> Se $P(A) > 0$ e $P(B) > 0$, eventos **mutuamente excludentes são fortemente dependentes**: se $A$ ocorre, a chance de $B$ cai a zero ($P(B \mid A) = 0 \ne P(B)$). Só poderiam ser ambos se pelo menos um deles tivesse probabilidade $0$.
+
+> [!tip] Ponte com o cofre
+> A independência entre ensaios repetidos é a hipótese central de Bernoulli e Binomial em [[#Distribuições Discretas]].
 ## Probabilidade do Evento Complementar
 (https://www.tecconcursos.com.br/aulas/materias/61/assuntos/890?indice=1&materia=882)
-    
+
+O evento complementar $A^c$ (ou $\bar{A}$) reúne todos os elementos de $U$ que **não** pertencem a $A$:
+
+$$P(A^c) = 1 - P(A)$$
+
+Também se aplica a combinações de eventos:
+- $P((A \cup B)^c) = 1 - P(A \cup B)$
+- $P((A \cap B)^c) = 1 - P(A \cap B)$
+
+- **Leis de De Morgan (tradução direta de enunciados):**
+
+$$P(A^c \cap B^c) = P((A \cup B)^c) = 1 - P(A \cup B) \quad \text{("nem } A \text{ nem } B\text{")}$$
+
+$$P(A^c \cup B^c) = P((A \cap B)^c) = 1 - P(A \cap B) \quad \text{("não ocorrem ambos")}$$
+
+> [!tip]- Lupa: atalho para "pelo menos um" e "nem A nem B"
+> - **"Pelo menos um"** equivale à união ($A \cup B$) ou ao complementar de "nenhum": $P(\text{pelo menos um}) = 1 - P(\text{nenhum})$.
+> - **"Nem A nem B"** equivale a $A^c \cap B^c = (A \cup B)^c = 1 - P(A \cup B)$.
 ## Teorema da Probabilidade Total
 (https://www.tecconcursos.com.br/aulas/materias/61/assuntos/892?indice=1&materia=882)
 
@@ -671,7 +885,18 @@ Exemplo (fábrica): as máquinas X, Y e Z produzem 50%, 30% e 20% das peças, co
     
 ## Teorema de Bayes
 (https://www.tecconcursos.com.br/aulas/materias/61/assuntos/891?indice=1&materia=882)
-    
+
+Usado quando a questão fornece as probabilidades condicionais na ordem $P(B \mid A_i)$ e pede a probabilidade **invertida** $P(A_i \mid B)$ — ou seja, **inverte eventos *a priori* e *a posteriori***:
+
+$$P(A_i \mid B) = \frac{P(B \mid A_i) \cdot P(A_i)}{\sum_{j=1}^{n} P(B \mid A_j) \cdot P(A_j)} = \frac{P(A_i \cap B)}{P(B)}$$
+
+- **Roteiro prático em 3 passos:**
+  1. Identifique a partição inicial (causas / grupos *a priori* $A_1, A_2, \dots, A_n$) e o evento observado *a posteriori* ($B$).
+  2. Calcule o **denominador** $P(B)$ pelo [[#Teorema da Probabilidade Total]].
+  3. Coloque no **numerador** apenas a parcela do grupo desejado: $P(B \mid A_i) \cdot P(A_i)$.
+
+> [!note]- Exemplo rápido de leitura do enunciado
+> Conhece a taxa de inadimplência por faixa de risco ($P(I \mid A), P(I \mid B), P(I \mid C)$) e as proporções de cada faixa ($P(A), P(B), P(C)$), e pergunta: *"dado que o cliente ficou inadimplente, qual a probabilidade de ser do grupo $A$?"* ($P(A \mid I)$) $\implies$ **Bayes**.
 ## Cálculo de Probabilidades Usando Análise Combinatória
 (https://www.tecconcursos.com.br/aulas/materias/61/assuntos/893?indice=1&materia=882)
 
@@ -693,6 +918,27 @@ Exemplo: urna com 2 bolas vermelhas e 3 pretas; sorteiam-se 2 de uma vez. P(as d
 - [ ] status [dom:: 2] [peso:: 9.3] [prova:: 3]
 
 *Fonte: Estratégia Concursos, "Resumo das Distribuições Discretas" (ISS-BH) — seção nova; o cofre não tinha nada sobre distribuições de probabilidade além do que está em Probabilidade (acima).*
+
+## Variáveis Aleatórias Discretas: Esperança, Variância e Covariância
+
+- **Função de Distribuição Acumulada (FDA):** $F(x) = P(X \le x)$ (monótona não decrescente, de $0$ a $1$; mediana é o valor com $F(\text{Med}) \ge 0{,}5$ e $P(X \ge \text{Med}) \ge 0{,}5$).
+- **Esperança Matemática ($\mu = E(X) = \sum x \cdot P(X = x)$) e Variância ($\sigma^2 = \text{Var}(X) = E(X^2) - [E(X)]^2$):**
+  - $E(k) = k$, $E(aX + b) = aE(X) + b$, $E(X \pm Y) = E(X) \pm E(Y)$ (sempre!).
+  - Se $X, Y$ são **independentes**: $E(X \cdot Y) = E(X) \cdot E(Y)$.
+  - $\text{Var}(k) = 0$, $\text{Var}(aX + b) = a^2\text{Var}(X)$ (translação $+b$ **não** muda variância).
+- **Covariância, Correlação e Variância da Soma/Diferença:**
+
+$$\text{Cov}(X, Y) = E(XY) - E(X)E(Y), \qquad \rho(X, Y) = \frac{\text{Cov}(X, Y)}{\sigma_X \cdot \sigma_Y}$$
+
+$$\text{Var}(X + Y) = \text{Var}(X) + \text{Var}(Y) + 2\,\text{Cov}(X, Y), \qquad \text{Var}(X - Y) = \text{Var}(X) + \text{Var}(Y) - 2\,\text{Cov}(X, Y)$$
+
+  - Se $X, Y$ são **independentes**, então $\text{Cov}(X, Y) = 0$, $\rho = 0$ e $\text{Var}(X \pm Y) = \text{Var}(X) + \text{Var}(Y)$ (**soma** mesmo na diferença!).
+- **Distribuição Multinomial (generalização da Binomial para $k$ categorias):** em $N$ ensaios independentes com probabilidades $p_1 + \dots + p_k = 1$ e contagens $n_1 + \dots + n_k = N$:
+
+$$P(X_1 = n_1, \dots, X_k = n_k) = \frac{N!}{n_1!\,n_2!\dots n_k!}\,p_1^{n_1} p_2^{n_2}\dots p_k^{n_k}$$
+
+> [!warning]- Lupa: independência $\implies \text{Cov}=0$, mas a recíproca é FALSA!
+> Se $X$ e $Y$ são independentes, $\text{Cov}(X, Y) = 0$. Porém, $\text{Cov}(X, Y) = 0$ indica apenas **ausência de relação linear** — $X$ e $Y$ ainda podem ser dependentes de forma não linear (ex.: $Y = X^2$ com $X$ simétrica em torno de $0$).
 
 Variável aleatória **discreta** assume valores **enumeráveis** (contagem: 0, 1, 2, 3…). O que a banca testa, além das fórmulas, é **reconhecer no enunciado qual distribuição se aplica** — a palavra-chave que aparece no texto é a pista.
 
@@ -747,6 +993,29 @@ Variável aleatória **discreta** assume valores **enumeráveis** (contagem: 0, 
 > > ![[Grafico - binomial x Poisson.png]]
 
 
+> [!tip]- Distribuição de Bernoulli ($X \sim \text{Ber}(p)$)
+> - **Estrutura:** um **único ensaio** com apenas 2 resultados possíveis: **sucesso ($X = 1$)** com probabilidade $p$, ou **fracasso ($X = 0$)** com probabilidade complementar $q = 1 - p$.
+> - **Parâmetro único:** $p$ (a distribuição fica totalmente determinada apenas sabendo $p$).
+> - **Esperança e Variância:**
+>   $$E(X) = 1 \cdot p + 0 \cdot q = p$$
+>   $$E(X^2) = 1^2 \cdot p + 0^2 \cdot q = p \implies V(X) = E(X^2) - [E(X)]^2 = p - p^2 = p(1 - p) = p \cdot q$$
+> - *Nota:* a média ($p$) corresponde exatamente à frequência relativa de sucessos (valor $1$).
+> **Lastro:** Estratégia Concursos LDI Estatística, Aula 10 (Distribuições Discretas), p. 3–7.
+
+> [!tip]- Distribuição Binomial ($X \sim B(n, p)$): soma, simetria e atalhos
+> - **Relação com Bernoulli:** a Binomial é a **soma de $n$ variáveis de Bernoulli independentes** com mesmo parâmetro $p$:
+>   $$E(X_{\text{Bin}}) = n \cdot E(X_{\text{Ber}}) = n \cdot p \qquad \text{e} \qquad V(X_{\text{Bin}}) = n \cdot V(X_{\text{Ber}}) = n \cdot p \cdot q$$
+> - **Propriedade aditiva (soma de Binomiais):** se $X \sim B(n_1, p)$ e $Y \sim B(n_2, p)$ são **independentes** e possuem o **mesmo $p$**, então:
+>   $$S = X + Y \sim B(n_1 + n_2,\ p)$$
+> - **Simetria e Assimetria da Binomial:**
+>   - $p = 0,5$ ($p = q$): distribuição **simétrica**;
+>   - $p < 0,5$: **assimétrica positiva** (à direita — cauda mais longa nos valores altos, mais raros);
+>   - $p > 0,5$: **assimétrica negativa** (à esquerda — cauda mais longa nos valores baixos);
+>   - **Caso especial:** sempre que $n \cdot p$ for um **número inteiro**, esse valor coincide com a média, a mediana e a moda ($M_o = M_d = \bar{x} = n \cdot p$).
+> - **Atalho do complementar ("pelo menos um"):**
+>   $$P(X \ge 1) = 1 - P(X = 0) = 1 - q^n$$
+> **Lastro:** Estratégia Concursos LDI Estatística, Aula 10 (Distribuições Discretas), p. 14–25.
+
 ---
 
 # Distribuições Contínuas
@@ -781,10 +1050,119 @@ Variável aleatória **contínua** assume qualquer valor dentro de um intervalo 
 >
 > **O erro clássico:** usar variância (σ²) no lugar de desvio padrão (σ) direto na fórmula de Z — Z = (X-μ)/σ, nunca /σ². Outro erro: esquecer que a tabela normal padrão geralmente só dá a área de 0 até Z (metade da curva) — para P(X>valor) ou P(a<X<b) é preciso somar/subtrair 0,5 (metade da curva) conforme o caso, olhando o desenho antes de decidir a conta.
 
+
+> [!tip]- Exponencial: falta de memória, confiabilidade e propriedades
+> - **Propriedade da falta de memória (sem memória):** o tempo futuro de espera não depende do tempo que já decorreu sem falha:
+>   $$P(X > t + s \mid X > s) = P(X > t) = e^{-\lambda t}$$
+> - **Confiabilidade / Sobrevivência:** $R(x) = P(X \ge x) = 1 - F(x) = e^{-\lambda x}$. Para $n$ componentes **independentes e redundantes** (em paralelo — só falha se todos falharem), $F_{\text{sistema}}(x) = \prod_{i=1}^n F_i(x)$.
+> - **Identidade útil:** na Exponencial, $\sigma = \mu = \frac{1}{\lambda}$, logo o Coeficiente de Variação é sempre **$CV = 1$ ($100\%$)** para qualquer $\lambda > 0$.
+> - **Transformação de escala e mínimo:**
+>   - Se $X \sim \text{Exp}(\lambda)$ e $Y = k \cdot X$ ($k > 0$), então $Y \sim \text{Exp}(\lambda / k)$.
+>   - O **mínimo** de $n$ exponenciais independentes ($Z = \min\{X_1, \dots, X_n\}$) segue $\text{Exp}(\lambda_1 + \dots + \lambda_n)$.
+>   - **Pegadinha clássica:** a *soma* de exponenciais independentes **não** segue distribuição Exponencial (segue Erlang / Gama). Além disso, ajuste sempre $x$ e $\lambda$ para a **mesma unidade de tempo** antes de calcular $e^{-\lambda x}$.
+> **Lastro:** Estratégia Concursos LDI Estatística, Aula 12 (Distribuições Contínuas), p. 24–31 e 144.
+
+> [!tip]- Normal: combinações lineares e Aproximação da Binomial
+> - **Soma e diferença de Normais independentes:** se $X_1 \sim N(\mu_1, \sigma_1^2)$ e $X_2 \sim N(\mu_2, \sigma_2^2)$ são independentes:
+>   - $X_1 + X_2 \sim N(\mu_1 + \mu_2,\ \sigma_1^2 + \sigma_2^2)$
+>   - $X_1 - X_2 \sim N(\mu_1 - \mu_2,\ \sigma_1^2 + \sigma_2^2)$ *(atenção: **soma** as variâncias mesmo na subtração!)*
+>   - Transformação linear: $Y = a X + b \implies Y \sim N(a\mu + b,\ a^2 \sigma^2)$.
+> - **Aproximação da Binomial pela Normal (via TCL):** para $X \sim B(n, p)$ com $n$ grande ($np \ge 5$ e $nq \ge 5$), aproxima-se por:
+>   $$Y \sim N\big(\mu = np,\ \sigma^2 = np(1-p)\big)$$
+> **Lastro:** Estratégia Concursos LDI Estatística, Aula 12 (Distribuições Contínuas), p. 98–106.
+
+> [!tip]- Distribuições derivadas da Normal: Qui-Quadrado ($\chi^2$), t de Student ($t$) e F de Snedecor ($F$)
+> | Distribuição | Construção | Forma e Suporte | Média e Variância | Relações-chave de prova |
+> | --- | --- | --- | --- | --- |
+> | **Qui-Quadrado ($\chi^2_k$)** | $\sum_{i=1}^k Z_i^2$ ($Z_i \sim N(0,1)$ indep.) | Assimétrica à direita; $(0, +\infty)$ | $E(X) = k$ · $V(X) = 2k$ | Soma de $\chi^2$ indep. soma graus de liberdade; $\chi^2_2 \equiv \text{Exp}(\lambda = 1/2)$; tende à Normal para $k$ grande |
+> | **t de Student ($t_k$)** | $T = \frac{Z}{\sqrt{\chi^2_k / k}}$ ($Z$ e $\chi^2_k$ indep.) | Simétrica em $0$; $(-\infty, +\infty)$; **caudas mais pesadas** que $N(0,1)$ | $E(T) = 0$ ($k>1$) · $V(T) = \frac{k}{k-2} > 1$ ($k>2$) | Converge para $N(0,1)$ quando $k \to \infty$; **$k = 1 \implies$ Cauchy** (razão $Z_1/Z_2$, sem média/variância) |
+> | **F de Snedecor ($F_{k_1, k_2}$)** | $F = \frac{\chi^2_{k_1} / k_1}{\chi^2_{k_2} / k_2}$ (indep.) | Assimétrica à direita; $(0, +\infty)$ | $E(F) = \frac{k_2}{k_2 - 2} > 1$ ($k_2 > 2$, **só depende de $k_2$**) | **$T_k^2 \sim F_{1, k}$** (quadrado de uma $t_k$ é uma $F$ com $k_1=1, k_2=k$) |
+>
+> - **Lupa (Cebraspe/FGV):** Se $X, Y \sim N(0, 1)$ independentes, então $\frac{X}{Y} \sim t_1 \equiv \text{Cauchy}$ (não confundir com Normal!). E se a questão pedir a média de $F_{k_1, k_2}$, ignore $k_1$ — ela depende exclusivamente do grau de liberdade do **denominador** ($k_2$).
+> **Lastro:** Estratégia Concursos LDI Estatística, Aula 12 (Distribuições Contínuas), p. 121–125, 134–141 e 145–147.
+
+> [!info]- Ponte do cofre: TCL, Binomial e Inferência
+> - A aproximação da Binomial pela Normal e o uso da tabela $t_{n-1}$ em amostras pequenas ($n < 30$, $\sigma$ desconhecido) conectam-se diretamente a [[MATERIAS/P1 - Estatística#Amostragem e Intervalos de Confiança]].
+> - A distribuição $F$ e a $\chi^2$ fundamentam os testes de variância e ANOVA em [[MATERIAS/P1 - Estatística#Testes de Hipóteses]].
+
+## Variáveis Aleatórias Contínuas e Desigualdade de Chebyshev
+
+- **FDP e FDA contínuas:** $f(x) \ge 0$, $\int_{-\infty}^{+\infty} f(x)\,dx = 1$, $F(x) = P(X \le x) = \int_{-\infty}^{x} f(t)\,dt$ e $P(a < X < b) = P(a \le X \le b) = F(b) - F(a)$ (pois $P(X = x_0) = 0$).
+- **Esperança e Variância:** $E(X) = \int_{-\infty}^{+\infty} x\,f(x)\,dx$ e $\text{Var}(X) = E(X^2) - [E(X)]^2 = \int_{-\infty}^{+\infty} x^2 f(x)\,dx - [E(X)]^2$.
+- **Desigualdade de Chebyshev (vale para QUALQUER distribuição com média $\mu$ e variância $\sigma^2$ finitas):**
+
+$$P(|X - \mu| \ge \delta) \le \frac{\sigma^2}{\delta^2} \qquad \text{ou, tomando } \delta = k\sigma:\quad P(|X - \mu| \ge k\sigma) \le \frac{1}{k^2}$$
+
+- **Desigualdade Unilateral de Cantelli (apenas uma cauda):**
+
+$$P(X - \mu \ge \delta) \le \frac{\sigma^2}{\sigma^2 + \delta^2}$$
+
+## Distribuições Conjuntas, Condicionais, FGM e Transformações
+
+- **Momentos e Função Geradora de Momentos (F.G.M.):**
+  - $k$-ésimo momento: $\mu'_k = E(X^k)$; $k$-ésimo momento central: $\mu_k = E[(X - \mu)^k]$ ($\mu_1 = 0$, $\mu_2 = \sigma^2$).
+  - **F.G.M.:** $M_X(t) = E(e^{tX})$, com $M_X^{(k)}(0) = E(X^k)$ (unicidade: se $M_X(t) = M_Y(t)\ \forall t$, então $X \stackrel{d}{=} Y$).
+  - **Propriedades:** $M_{aX+b}(t) = e^{bt} M_X(at)$; se $X, Y$ **independentes**, $M_{X+Y}(t) = M_X(t)\cdot M_Y(t)$.
+
+| Distribuição | F.G.M. $M_X(t)$ |
+|---|---|
+| **Binomial** $B(n, p)$ | $(p e^t + q)^n$ |
+| **Geométrica** $\text{Geo}(p)$ | $\frac{p e^t}{1 - q e^t}$ |
+| **Poisson** $\text{Po}(\lambda)$ | $e^{\lambda(e^t - 1)}$ |
+| **Exponencial** $\text{Exp}(\lambda)$ | $\frac{\lambda}{\lambda - t}$ ($t < \lambda$) |
+| **Normal** $N(\mu, \sigma^2)$ | $\exp\left(\mu t + \frac{\sigma^2 t^2}{2}\right)$ |
+| **Qui-Quadrado** $\chi^2_k$ | $(1 - 2t)^{-k/2}$ ($t < 1/2$) |
+
+- **Distribuições Conjuntas, Marginais e Condicionais:**
+  - **Independência:** $P(X=x, Y=y) = P(X=x)P(Y=y)$ (discreta) ou $f(x, y) = f_X(x)f_Y(y)$ (contínua).
+  - **Condicional:** $P(Y=y \mid X=x) = \frac{P(X=x, Y=y)}{P(X=x)}$ e $f(y \mid x) = \frac{f(x, y)}{f_X(x)}$.
+  - **Lei da Esperança Total:** $E(X) = E_Y\big[E(X \mid Y)\big]$.
+  - **Lei da Variância Total:** $\text{Var}(X) = E_Y\big[\text{Var}(X \mid Y)\big] + \text{Var}_Y\big[E(X \mid Y)\big]$.
+- **Transformação de Variáveis ($Y = h(X)$):**
+  - **Discreta:** $P(Y = y) = P(X = h^{-1}(y))$ (somando se $h$ não for injetora).
+  - **Contínua pela FDA:** $F_Y(y) = F_X(h^{-1}(y))$ se $h$ é crescente; $F_Y(y) = 1 - F_X(h^{-1}(y))$ se $h$ é decrescente.
+  - **Contínua pela FDP (Método Jacobiano 1D):** para $h$ monótona e diferenciável, $f_Y(y) = f_X\big(h^{-1}(y)\big) \cdot \left|\frac{dh^{-1}(y)}{dy}\right|$.
+  - **Caso clássico não monótono ($Y = X^2$, $y > 0$):** soma os dois ramos ($+\sqrt{y}$ e $-\sqrt{y}$):
+
+$$f_Y(y) = \frac{f_X(\sqrt{y}) + f_X(-\sqrt{y})}{2\sqrt{y}}, \quad y > 0$$
+
 ---
 
 # Amostragem e Intervalos de Confiança
 - [ ] status [dom:: 2] [peso:: 7.6] [prova:: 3]
+
+## Técnicas de Amostragem e Erros Amostrais
+
+- **Erro Amostral vs. Erro Não Amostral vs. Viés:**
+  - **Erro amostral ($e = \hat{\theta} - \theta$):** inerente ao fato de usar apenas uma amostra em vez do censo; é aleatório, mensurável pelo plano amostral, **diminui com o aumento de $n$** e é **nulo no censo**.
+  - **Erro não amostral (sistemático / alheio à amostragem):** decorre de falhas no processo (especificação incorreta da população, erro de cobertura / *selection bias*, não-resposta, *volunteer bias*, *attrition bias*). **Não** é reduzido aumentando $n$ e **existe mesmo no censo**.
+  - **Viés do estimador ($b(\hat{\theta}) = E(\hat{\theta}) - \theta$):** tendência sistemática da fórmula do estimador; pode e deve ser evitado (ver `## Estimação Pontual`).
+
+### Amostragem Probabilística (cada elemento tem probabilidade conhecida e $> 0$ de ser sorteado)
+
+| Técnica | Como funciona | Característica da população | Fórmula / Regra-chave |
+|---|---|---|---|
+| **Aleatória Simples (AAS)** | Sorteio equiprovável (com ou sem reposição) | **Homogênea** | $p = \frac{n}{N}$; peso amostral $w = \frac{1}{p} = \frac{N}{n}$ |
+| **Sistemática** | Ordena os $N$ elementos, sorteia 1º ponto entre $1$ e $R$ e extrai de $R$ em $R$ | **Homogênea** e finita (evitar periodicidade oculta!) | Razão de extração $R = \lfloor N/n \rfloor$ |
+| **Estratificada** | Divide em **estratos** e sorteia elementos **de cada** estrato | **Heterogênea** | Estratos **homogêneos por dentro** e **heterogêneos entre si**; alocação uniforme, proporcional ($n_i = \frac{n}{N}N_i$) ou ótima |
+| **Por Conglomerados (Clusters)** | Divide em **grupos** e sorteia **alguns grupos** para analisar **todos** os elementos deles (ou em múltiplos estágios) | **Heterogênea** (unidade amostral = o grupo!) | Conglomerados **heterogêneos por dentro** e **homogêneos entre si** (cada grupo é uma miniatura da população) |
+| **Múltipla / Multiestágio** | Combina técnicas em etapas sucessivas (ex.: sorteia municípios $\to$ bairros $\to$ domicílios) | Grande escala / dispersão geográfica | Reduz custo mantendo validade probabilística |
+
+> [!warning]- Lupa: Estratificada vs. Conglomerados (não inverta!)
+> - **Estratificada:** grupos **homogêneos** internamente e **diferentes** entre si $\to$ sorteia **alguns de TODOS** os estratos (unidade amostral = indivíduo).
+> - **Conglomerados:** grupos **heterogêneos** internamente e **similares** entre si $\to$ sorteia **ALGUNS grupos** e analisa **todos** os seus elementos (unidade amostral = o conglomerado).
+
+### Amostragem Não Probabilística (escolha sem probabilidade conhecida de seleção)
+
+- **Conveniência (acessibilidade):** seleciona quem está mais próximo/acessível; sem rigor estatístico.
+- **Julgamento (intencional):** pesquisador escolhe segundo **critério próprio**.
+- **Cotas:** respeita as **proporções** dos subgrupos da população (como na estratificada proporcional), **mas** a seleção final dentro de cada cota é **não probabilística**.
+- **Tipicidade:** seleciona casos julgados "típicos" ou representativos de cada subgrupo.
+- **Voluntários:** próprios indivíduos se oferecem para responder (gera **viés de autosseleção**).
+- **Bola de Neve (*snowball*):** participantes iniciais indicam conhecidos; útil para **populações raras ou de difícil acesso**.
+
+> [!warning]- Lupa: pegadinha clássica de FGV e CESPE — Cotas é NÃO probabilística!
+> Embora a amostragem por **cotas** use proporções conhecidas da população, falta o sorteio aleatório dentro dos subgrupos. Portanto: AAS, Sistemática, Estratificada e Conglomerados = **probabilísticas**; Cotas = **NÃO probabilística**.
 
 *Fonte: Estratégia Concursos, "Resumo sobre Distribuição Amostral" (ISS-BH), mais fórmulas-padrão de intervalo de confiança.*
 
@@ -825,6 +1203,70 @@ Variável aleatória **contínua** assume qualquer valor dentro de um intervalo 
 > **A ideia em uma frase:** aumentar n **encolhe** o intervalo (mais preciso); aumentar o nível de confiança (95%→99%) **alarga** o intervalo (menos preciso) — são efeitos opostos, e a banca gosta de misturar os dois numa mesma questão.
 >
 > **O erro clássico:** achar que 95% de confiança significa "95% de chance de o parâmetro estar dentro **deste** intervalo calculado". Tecnicamente errado: o parâmetro populacional é **fixo** (não é aleatório); o que varia é o intervalo, que muda a cada amostra nova. A leitura correta (frequentista): se o processo de amostragem fosse repetido muitas vezes, **95% dos intervalos construídos** conteriam o verdadeiro parâmetro. É sutil, mas é exatamente esse tipo de frase que a banca usa para testar (V/F) se o candidato decorou a fórmula sem entender o conceito.
+
+## Distribuições Amostrais: Fator de Correção e Variância
+
+- **Fator de correção para população finita (amostragem sem reposição):** quando a população tem tamanho $N$ finito (regra prática: $n/N > 5\%$), multiplica-se a variância da média (ou proporção) amostral por $\frac{N - n}{N - 1}$:
+
+$$\text{Var}(\bar{X}) = \frac{\sigma^2}{n} \cdot \frac{N - n}{N - 1}, \qquad EP(\bar{X}) = \frac{\sigma}{\sqrt{n}} \cdot \sqrt{\frac{N - n}{N - 1}}$$
+
+  - Como $\frac{N - n}{N - 1} < 1$, a correção **reduz** a variância e o erro padrão (aumenta a precisão).
+- **Distribuição amostral da variância ($S^2$):** para amostra de uma população normal, o estimador não viesado é:
+
+$$s^2 = \frac{\sum_{i=1}^n (X_i - \bar{X})^2}{n - 1}, \qquad \frac{(n - 1)S^2}{\sigma^2} \sim \chi^2_{n - 1}$$
+
+## Estimação Pontual: Propriedades e Métodos
+
+| Propriedade | Definição / Critério | Observação de prova |
+|---|---|---|
+| **Suficiência** | O estimador utiliza **toda** a informação da amostra sobre $\theta$ | Condição necessária para eficiência máxima |
+| **Não viés (Não tendencioso)** | $E(\hat{\theta}) = \theta$ (viés $b(\hat{\theta}) = E(\hat{\theta}) - \theta = 0$) | $s^2$ com $n-1$ é não viesado; com $n$ é viesado |
+| **Eficiência** | Entre os não viesados, possui a **menor variância** possível | Limite inferior de Cramér-Rao: $\text{Var}(\hat{\theta}) \ge \frac{1}{I(\theta)}$ |
+| **Consistência** | $\lim_{n \to \infty} P(\|\hat{\theta}_n - \theta\| > \varepsilon) = 0$ (converge em probabilidade) | $\bar{X}$, $\hat{p}$ e $s^2$ são todos consistentes |
+
+- **Erro Quadrático Médio (EQM):** mede a qualidade global combinando variância e viés:
+
+$$EQM(\hat{\theta}) = E\big[(\hat{\theta} - \theta)^2\big] = \text{Var}(\hat{\theta}) + \big[b(\hat{\theta})\big]^2$$
+
+  - Para estimador não viesado ($b = 0$), $EQM(\hat{\theta}) = \text{Var}(\hat{\theta})$.
+
+- **Métodos de Estimação (comparativo direto):**
+  - **Método dos Momentos:** iguala momentos amostrais aos populacionais. Gera $\bar{X}$ para $\mu$ e $\frac{\sum(X_i - \bar{X})^2}{n}$ para $\sigma^2$ (**viesado**).
+  - **Método da Máxima Verossimilhança (EMV):** maximiza $L(\theta)$ / $\ln L(\theta)$. Gera $\hat{p}$ para proporção; na Normal, gera $\bar{X}$ para $\mu$ e $\frac{\sum(X_i - \bar{X})^2}{n}$ para $\sigma^2$ (**viesado**, mas consistente e assintoticamente eficiente).
+  - **Método dos Mínimos Quadrados (MQO):** minimiza a soma dos quadrados dos desvios; gera $\bar{X}$ para $\mu$ e $\hat{p}$ para $p$.
+
+> [!warning]- Lupa: eficiência e EMV da variância
+> - **Eficiência:** só compare eficiência entre estimadores **com mesmo viés** (em regra, ambos não viesados). Se um estimador tiver viés menor/maior, compara-se pelo **EQM**.
+> - **EMV da variância:** divide por $n$ (não por $n-1$), logo é **viesado**, porém **consistente** (o viés desaparece quando $n \to \infty$).
+
+## Dimensionamento da Amostra e ICs Complementares
+
+- **Tamanho mínimo da amostra ($n$) dado o erro máximo tolerado ($e$):**
+  - **Para a média ($\sigma$ conhecido):**
+
+$$n = \left(\frac{z_{\alpha/2} \cdot \sigma}{e}\right)^2$$
+
+  - **Para a proporção ($p$):**
+
+$$n = \frac{z_{\alpha/2}^2 \cdot p(1 - p)}{e^2}$$
+
+    - Sem estimativa prévia de $p$, adota-se o **pior caso (variância máxima)**: $p = 0{,}5 \implies p(1-p) = 0{,}25$ (sempre arredonde $n$ **para cima**).
+
+- **IC para diferença de médias (duas populações independentes, variâncias conhecidas):**
+
+$$IC(\mu_1 - \mu_2) = (\bar{X}_1 - \bar{X}_2) \pm z_{\alpha/2} \sqrt{\frac{\sigma_1^2}{n_1} + \frac{\sigma_2^2}{n_2}}$$
+
+- **IC para a variância populacional ($\sigma^2$) via Qui-Quadrado ($\chi^2_{n-1}$):**
+
+$$IC(\sigma^2) = \left[\frac{(n - 1)s^2}{\chi^2_{\text{sup}}} \; ; \; \frac{(n - 1)s^2}{\chi^2_{\text{inf}}}\right]$$
+
+> [!warning]- Lupa: atenção à assimetria da Qui-Quadrado no IC de $\sigma^2$
+> A distribuição $\chi^2$ é **assimétrica à direita** e vai no **denominador**:
+> - O valor crítico **maior** ($\chi^2_{\text{sup}}$, cauda direita $\alpha/2$) produz o limite **inferior** do IC.
+> - O valor crítico **menor** ($\chi^2_{\text{inf}}$, cauda esquerda $\alpha/2$) produz o limite **superior** do IC.
+
+> [!tip] Ponte com o cofre
+> O pivô $\frac{(n-1)S^2}{\sigma^2} \sim \chi^2_{n-1}$ usa [[#Distribuições Contínuas]] e fundamenta o teste qui-quadrado de variância em [[#Testes de Hipóteses]].
 
 ---
 
@@ -926,4 +1368,68 @@ Variável aleatória **contínua** assume qualquer valor dentro de um intervalo 
 >
 > > [!example]- 📊 Gráfico: α, β e potência na mesma figura
 > > ![[Grafico - alfa beta potencia.png]]
+
+> [!tip]- Testes paramétricos complementares: 2 médias, pareado, proporção e variância ($\chi^2$ e $F$)
+> - **Teste para 2 Médias Independentes:**
+>   - Variâncias conhecidas: $Z = \frac{(\bar{x}_1 - \bar{x}_2) - (\mu_1 - \mu_2)}{\sqrt{\frac{\sigma_1^2}{n_1} + \frac{\sigma_2^2}{n_2}}}$
+>   - **Teste $t$ para Amostras Pareadas** (*antes e depois* nos mesmos indivíduos): trabalha-se com a diferença $d_i = x_{1i} - x_{2i}$:
+>     $$t = \frac{\bar{d} - \Delta_0}{s_d / \sqrt{n}} \sim t_{n-1}$$
+> - **Teste para Proporção (1 população):**
+>   $$Z = \frac{\hat{p} - p_0}{\sqrt{\frac{p_0(1 - p_0)}{n}}}$$
+>   - **Pegadinha clássica ($IC \times \text{Teste}$):** no **Teste de Hipóteses**, o denominador usa **$p_0$** (valor da hipótese nula $H_0$, assumida verdadeira), enquanto no **Intervalo de Confiança** usa-se $\hat{p}$ (da amostra)!
+> - **Teste para 1 Variância (Distribuição $\chi^2$):**
+>   $$\chi^2_{n-1} = \frac{(n - 1) \cdot s^2}{\sigma_0^2}$$
+> - **Comparação de 2 Variâncias / Homogeneidade (Distribuição $F$):** sob $H_0: \sigma_A^2 = \sigma_B^2$, usa-se a razão das variâncias amostrais:
+>   $$F_{n_A-1,\ n_B-1} = \frac{s_A^2}{s_B^2}$$
+> **Lastro:** Estratégia Concursos LDI Estatística, Aula 16 (Testes de Hipóteses), p. 51–95, 111–125 e 197.
+
+> [!tip]- Testes Qui-Quadrado ($\chi^2$): Aderência, Independência e Homogeneidade
+> Aplicável a variáveis qualitativas nominais ou categóricas. A estatística de teste mede o afastamento entre as frequências observadas ($O_i$) e esperadas ($E_i$) sob $H_0$:
+> $$\chi^2_{\text{obs}} = \sum \frac{(O_i - E_i)^2}{E_i}$$
+> - **Regra de decisão (sempre unilateral à direita):** rejeita $H_0$ se $\chi^2_{\text{obs}} > \chi^2_{\text{crítico}}$ (quanto maior a discrepância entre observado e esperado, maior o $\chi^2_{\text{obs}}$).
+> - **Os 3 tipos de Teste Qui-Quadrado:**
+>   1. **Aderência:** testa se uma amostra segue um modelo probabilístico / proporções teóricas especificadas em $H_0$ (generalização multinomial). Graus de liberdade: $k = C - 1$ (ou $C - 1 - m$, se $m$ parâmetros forem estimados da amostra).
+>   2. **Independência (Tabela de Contingência $L \times C$):** testa se duas variáveis categóricas são independentes ($H_0$: não há associação). Frequência esperada da célula $(i, j)$:
+>      $$E_{ij} = \frac{\text{Total da Linha } i \times \text{Total da Coluna } j}{\text{Total Geral}}$$
+>      Graus de liberdade: $k = (L - 1)(C - 1)$.
+>   3. **Homogeneidade:** testa se diferentes subpopulações (grupos) possuem a mesma distribuição de probabilidade para uma variável categórica ($H_0$: distribuições idênticas). Mesma fórmula de $E_{ij}$ e $k = (L - 1)(C - 1)$.
+> **Lastro:** Estratégia Concursos LDI Estatística, Aula 16 (Testes de Hipóteses), p. 146–152 e 197.
+
+> [!tip]- Testes Não Paramétricos: Kappa, Wilcoxon e Mann-Whitney
+> Usados quando **não** se pode assumir normalidade ou os dados estão em escala nominal/ordinal:
+> - **Coeficiente Kappa de Cohen ($\kappa$):** avalia a **concordância entre dois avaliadores/diagnósticos** descontando o acaso ($H_0: \kappa = 0$):
+>   $$\kappa = \frac{p_o - p_e}{1 - p_e}$$
+>   onde $p_o$ é a proporção observada de concordâncias e $p_e$ é a proporção esperada ao acaso.
+> - **Teste de Wilcoxon (postos sinalizados):** alternativa não paramétrica ao **teste $t$ pareado** (2 amostras **dependentes/pareadas**, ex.: antes e depois). Descarta empates ($d=0$), ordena $|d_i|$ em postos e compara as somas dos postos positivos e negativos ($T = \min(|S_+|, |S_-|)$; rejeita $H_0$ se $T < T_{\text{crítico}}$).
+> - **Teste de Mann-Whitney (soma de postos / $U$):** alternativa não paramétrica ao **teste $t$ para amostras independentes** (2 grupos não pareados, escala pelo menos ordinal). Ordena todos os valores juntos em postos e calcula $U_1, U_2$ a partir das somas dos postos $R_1, R_2$.
+> - **Lupa de prova:** **W**ilcoxon = **pareado**; **M**ann-Whitney = **independente**!
+> **Lastro:** Estratégia Concursos LDI Estatística, Aula 16 (Testes de Hipóteses), p. 177–192.
+
+## Análise de Variância (ANOVA — 1 Fator)
+
+Compara simultaneamente as médias de **$k \ge 3$ grupos (tratamentos)** sem inflar o erro tipo I de múltiplos testes $t$:
+- **Hipóteses:**
+  - $H_0: \mu_1 = \mu_2 = \dots = \mu_k$ (todas as médias populacionais são iguais — o fator não tem efeito).
+  - $H_1:$ existe pelo menos um par $(i, j)$ com $\mu_i \ne \mu_j$ (**pelo menos uma média difere**).
+- **Pressupostos sobre os erros / observações:** **Independência**, **Normalidade** ($\varepsilon \sim N(0, \sigma^2)$) e **Homocedasticidade** (variâncias iguais nos $k$ grupos).
+  - **Alternativa não paramétrica:** quando os pressupostos falham (sem exigir normalidade nem homocedasticidade, apenas independência e escala pelo menos ordinal), usa-se o **Teste de Kruskal-Wallis** (extensão de Mann-Whitney para $k \ge 3$ grupos).
+
+### Tabela ANOVA (One-Way) — $k$ grupos e $N = \sum_{i=1}^k n_i$ observações
+
+Partição da variabilidade total: $SQ_{\text{Total}} = SQ_{\text{Trat}} + SQ_{\text{Erro}}$.
+
+| Fonte de Variação | Graus de Liberdade | Soma dos Quadrados | Quadrado Médio | Estatística $F$ |
+|---|---|---|---|---|
+| **Entre grupos (Tratamento / Modelo)** | $k - 1$ | $SQ_{\text{Trat}} = \sum_{i=1}^k n_i(\bar{x}_i - \bar{\bar{x}})^2$ | $QM_{\text{Trat}} = \frac{SQ_{\text{Trat}}}{k - 1}$ | $F = \frac{QM_{\text{Trat}}}{QM_{\text{Erro}}} \sim F_{k-1,\, N-k}$ |
+| **Dentro dos grupos (Erro / Resíduo)** | $N - k$ | $SQ_{\text{Erro}} = \sum_{i=1}^k \sum_{j=1}^{n_i} (x_{ij} - \bar{x}_i)^2$ | $QM_{\text{Erro}} = \frac{SQ_{\text{Erro}}}{N - k}$ | — |
+| **Total** | $N - 1$ | $SQ_{\text{Total}} = \sum_{i=1}^k \sum_{j=1}^{n_i} (x_{ij} - \bar{\bar{x}})^2$ | — | — |
+
+- Em grupos **balanceados** ($n$ repetições em cada um dos $k$ grupos), $N = k \cdot n$, logo $GL_{\text{Erro}} = k(n - 1)$ e $GL_{\text{Total}} = kn - 1$.
+
+> [!warning]- Lupa: 2 pegadinhas clássicas da ANOVA
+> 1. **Sempre unilateral à direita:** rejeita-se $H_0$ quando $F_{\text{obs}} > F_{\text{crítico}}(k-1,\, N-k)$, pois diferenças entre médias inflam apenas o numerador ($QM_{\text{Trat}}$).
+> 2. **Rejeitar $H_0$ não diz QUAIS médias diferem:** a ANOVA indica apenas que *pelo menos um grupo* tem média distinta; identificar os pares diferentes exige teste *post-hoc* (ex.: Tukey).
+
+> [!tip] Ponte com o cofre — ANOVA e Teste $t$ na Regressão
+> Na [[#Regressão Linear Simples]], além da ANOVA global ($F^* = QMM/QMR$), avalia-se a significância individual de cada coeficiente $\hat{\beta}_i$ via **teste $t$**: $t = \frac{\hat{\beta}_i - \beta_0}{s_{\hat{\beta}_i}}$ (sob $H_0: \beta_i = 0$, $t = \frac{\hat{\beta}_i}{s_{\hat{\beta}_i}}$), com $F^* = t^2$ na regressão simples.
 

@@ -50,6 +50,10 @@ tags:
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
 >   * **Assunto:** Teto da multa formal (Lei 6.537/73, art. 11, § 3º)
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** Livros fiscais (art. 11, III, "f" e "g": extravio 50 UPF-RS × conluio 120%, mín. 250 UPF-RS) e guia informativa do ICMS (art. 11, IV, "a", 3: multa genérica de 30 UPF-RS não acumula na mesma guia) (lote P27 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** Livros (entrada 5% mín. 5 × saída 10 UPF-RS × conluio 120% mín. 250), Simples declaração não anual (2,5% mín. 15 UPF-RS) e EFD não entregue (120 UPF-RS × 60 do Simples) (lote P29 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
 
 >   * **Assunto:** Intangível: controle é requisito da definição — "pode ou não estar sob controle" derruba a alternativa; e a baixa de incobrável coberta pela PECLD não gera despesa nova (item combinado do /caderno C10 CTBGA).
 >   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).

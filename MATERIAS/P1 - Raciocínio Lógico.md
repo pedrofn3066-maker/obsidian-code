@@ -289,6 +289,22 @@ Dois recursos que aparecem junto:
 - **"Pelo menos um":** conte o total e **tire o caso "nenhum"**. Comitê de 4 entre 7 homens e 4 mulheres com pelo menos 1 mulher: C(11,4) − C(7,4) = 330 − 35 = **295**.
 
 Probabilidade com contagem: P = casos favoráveis / casos possíveis, e os dois se contam por combinação. Ver [[P1 - Estatística#Cálculo de Probabilidades Usando Análise Combinatória]].
+
+> [!tip]- Tópicos complementares: Casa dos Pombos, Permutação Circular, Combinação Completa e Jogos
+> - **Princípio da Casa dos Pombos (Gavetas de Dirichlet):** para **garantir** pelo menos $k$ elementos em uma mesma categoria dentre $m$ categorias possíveis, simule o **pior cenário ("caso azarado")** — preencha cada categoria com $k - 1$ elementos e some $1$:
+>   $$n_{\min} = m(k - 1) + 1$$
+>   *Ex.:* 4 cargos, garantir 4 funcionários no mesmo cargo $\implies 4 \times 3 + 1 = 13$.
+> - **Contagem de Jogos ($n$ times):**
+>   - **Turno único (todos contra todos, 1 vez):** $C_{n,2} = \frac{n(n - 1)}{2}$.
+>   - **Turno e returno (ida e volta):** $A_{n,2} = n(n - 1)$.
+>   - **Mata-mata (eliminatória simples):** $n - 1$ jogos (cada jogo elimina exatamente 1 time, até sobrar o campeão).
+> - **Permutação Circular ($PC_n$):** sem posição fixa (mesa redonda / roda), fixa-se 1 elemento como referência e permutam-se os $n - 1$ restantes:
+>   $$PC_n = (n - 1)!$$
+> - **Combinação Completa (com Repetição) e Soluções Inteiras:** escolher $p$ objetos indistinguíveis dentre $n$ tipos (ou distribuir $p$ itens idênticos entre $n$ pessoas, equivalente ao nº de soluções inteiras não negativas de $x_1 + x_2 + \dots + x_n = p$):
+>   $$CR_{n, p} = C_{n + p - 1,\ p} = \frac{(n + p - 1)!}{(n - 1)!\ p!}$$
+>   - **Com mínimo obrigatório ($x_i \ge m$):** entregue $m$ unidades a cada um dos $n$ recipientes **primeiro** e aplique $CR$ apenas no saldo restante $p' = p - n \cdot m$. (Caso clássico $x_i \ge 1$: $C_{p - 1,\ n - 1}$).
+> **Lastro:** Estratégia Concursos LDI Estatística, Aula 7 (Análise Combinatória), p. 16–22, 58–60 e 93–101.
+
 ### - Porcentagem;
 - [ ] status [dom:: 3] [peso:: 2]
 ### - Regra de 3;

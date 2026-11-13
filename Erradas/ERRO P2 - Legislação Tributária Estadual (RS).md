@@ -35,7 +35,7 @@ tags:
 
 ### 12/11
 
-> [!calendar]- 📅 12/11/2026 (2 dúvidas · clique para expandir)
+> [!calendar]- 📅 12/11/2026 (7 dúvidas · clique para expandir)
 > > [!question]- 12/11 11:41 · Legislação Tributária Estadual (RS) · Treino de infrações formais pela /aula P11 (/slot S3), estilo FCC, item ilustrativo, sem lastro de prova — base do 5% no trânsito: só os documentos não exibidos
 > > No trânsito de mercadorias, o contribuinte exibiu apenas parte dos documentos exigidos para a conferência da carga; os restantes foram apresentados ao Fisco dois dias depois. A multa aplicável é
 > >
@@ -100,6 +100,184 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] — **está na nota**; grifei em vermelho "**75 vezes**" no resumo (l.7766) e "75 (setenta e cinco) vezes" no texto literal (l.7973).
 > > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7766` e `:7973`; `PDF (RS Lei 6.537-1973 PAT, portal Receita, p. 11)`.
+>
+> > [!question]- 12/11 17:38 · Legislação Tributária Estadual (RS) · Treino de infrações nos livros fiscais pela /aula P27 (estilo FCC, item ilustrativo, sem lastro de prova) — extravio ou não exibição de livro fiscal: 50 UPF-RS por inventário ou por mês ou fração nos demais livros
+> > De acordo com a Lei estadual nº 6.537/1973, quanto às infrações tributárias formais relativas aos livros fiscais, é **correto** afirmar:
+> >
+> > (A) A escrituração de crédito de imposto a que o contribuinte não tenha direito sujeita-se à multa de 30% do crédito indevido, mesmo quando da irregularidade decorrer infração tributária material.
+> > (B) <mark style="background:#affad1">O extravio ou a não exibição de livro fiscal à fiscalização, quando exigido, acarreta multa de 50 UPF-RS por inventário não apresentado, no Registro de Inventário, e de 50 UPF-RS por mês ou fração de escrituração não apresentada, nos demais livros.</mark>
+> > (C) O atraso na escrituração do livro Registro de Entradas ou Registro de Saídas sujeita o infrator à multa fixa de 15 UPF-RS por período de apuração, sem cálculo percentual sobre as operações.
+> > (D) A omissão de registro de documento fiscal de saída ou fornecimento isento ou não tributado acarreta multa equivalente a 5% do valor das mercadorias, não inferior a 5 UPF-RS.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">A escrituração de crédito recebido de terceiro por transferência sem pagamento pelo transferente, apurado conluio entre as partes, gera multa de 100% do crédito escriturado, não inferior a 100 UPF-RS.</mark>
+> >
+> > **Marquei:** 🟥 E (chute `?`) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Extraviar, perder, inutilizar, manter fora do local autorizado ou não exibir livro fiscal gera multa fixa de <mark style="background:#fff88f"><span class="g-num">50 UPF-RS</span> por inventário não apresentado</mark> (Registro de Inventário) e de <span class="g-num">50 UPF-RS</span> por mês ou fração (demais livros).
+> > >
+> > > **(A)** erra a ressalva: crédito indevido/não estornado (30%, mín. 5 UPF-RS) tem a cláusula <span class="g-cond">salvo se da irregularidade decorrer infração tributária material</span>. **(C)** mistura o atraso de Entradas/Saídas (<span class="g-num">1%</span> das operações, mín. 5 UPF-RS) com o do Inventário (<span class="g-num">15 UPF-RS</span> por inventário). **(D)** aplica à saída isenta/não tributada (multa fixa de <span class="g-num">10 UPF-RS</span>) a regra da omissão de entrada (<span class="g-num">5%</span>, mín. 5 UPF-RS). **(E)** troca os números do crédito transferido com conluio: na lei é <span class="g-num">120%</span> do crédito escriturado, não inferior a <span class="g-num">250 UPF-RS</span> (e não 100% / 100 UPF-RS).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Conduta nos livros (art. 11, III) | Multa |
+> > > | --- | --- |
+> > > | Extravio / não exibição (`f`) | **50 UPF-RS** por inventário ou por mês/fração |
+> > > | Crédito transferido c/ conluio (`g`) | **120%** do crédito, mín. **250 UPF-RS** |
+> > > | Crédito indevido (`a`) | **30%**, mín. **5 UPF-RS** (salvo infração material) |
+> > > | Atraso Entradas/Saídas (`d, 1`) | **1%**, mín. **5 UPF-RS** (Inventário: 15 UPF-RS) |
+> > > | Omitir saída isenta/paga (`c`) | **10 UPF-RS** (entrada é 5%, mín. 5) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar **120% / mín. 250 UPF-RS** (conluio no crédito transferido) por 100% / 100 UPF-RS, que é a multa de infração material qualificada.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 6.537/73, art. 11, III, "f" e "g" (pp. 6–7)
+> > > f) extraviar, perder, inutilizar, manter fora do estabelecimento, em local não autorizado, ou não exibir livro fiscal a Fiscal de Tributos Estaduais, quando exigido: multa de 50 UPF-RS por inventário não apresentado, quanto ao livro Registro de Inventário, e de 50 UPF-RS por mês ou fração de escrituração não apresentada, quanto a cada um dos demais livros fiscais;
+> > > g) escriturar, em seus livros fiscais, crédito de ICM recebido de terceiro por transferência, se o transferente não tiver pago ou abatido de saldo credor de ICM o valor transferido e desde que apurada a existência de conluio entre as partes, salvo se da irregularidade decorrer infração tributária material: multa equivalente a 120% do crédito que tenha sido escriturado, não inferior a 250 UPF-RS;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] — **está na nota**; grifei em vermelho os valores em III, "f" e III, "g" no resumo (l.7746–7747) e no texto literal (l.7821 e 7823).
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7746-7747`, `:7821`, `:7823`; `PDF (RS Lei 6.537-1973 PAT, portal Receita, pp. 6–7)`.
+>
+> > [!question]- 12/11 17:38 · Legislação Tributária Estadual (RS) · Treino de informações devidas pela /aula P27 (estilo FCC, item ilustrativo, sem lastro de prova) — guia informativa do ICMS: multa genérica de 30 UPF-RS não acumula com infração específica na mesma guia
+> > Sobre as infrações relativas a informações devidas por contribuintes e as medidas acauteladoras previstas na Lei estadual nº 6.537/1973, assinale a alternativa **incorreta**.
+> >
+> > (A) Na declaração não anual referente ao ICMS devida por contribuinte optante pelo Simples Nacional, a não entrega dos arquivos com informações devidas no prazo previsto sujeita o infrator à multa de 60 UPF-RS por período de apuração.
+> > (B) <mark style="background:#affad1">Na omissão ou incorreção em guia informativa do ICMS que resulte em saldo devedor inferior ao efetivamente devido, a multa de 5% sobre a diferença informada a menor (não inferior a 30 UPF-RS) acumula-se sempre com a multa de 30 UPF-RS prevista para qualquer outra omissão ou incorreção na mesma guia.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">A não entrega, no prazo previsto, de guia informativa não anual referente ao ICMS devida por contribuinte optante pelo Simples Nacional sujeita-se à multa de 30 UPF-RS por guia.</mark>
+> > (D) Paga a dívida, ou deferido o seu pagamento parcelado, cessarão os efeitos da declaração de remisso, publicando-se o fato no Diário Oficial do Estado.
+> > (E) O cancelamento da inscrição fiscal do contribuinte será determinado, a juízo do Secretário da Fazenda, nos casos previstos em lei.
+> >
+> > **Marquei:** 🟥 C (chute `?`) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A multa genérica de <span class="g-num">30 UPF-RS</span> por "qualquer outra omissão ou incorreção" em guia informativa do ICMS <mark style="background:#fff88f">não acumula</mark> quando, na mesma guia, ocorrer saldo devedor menor (5%, mín. 30 UPF-RS) ou valor adicionado menor (1%, mín. 30 UPF-RS): a lei traz <span class="g-cond">exceto quando, em relação a mesma guia informativa, ocorrer uma das infrações referidas nos números 1 e 2</span>.
+> > >
+> > > **(C)** está correta na lei: a não entrega de **guia informativa não anual** do Simples Nacional é <span class="g-num">30 UPF-RS</span> por guia (`IV, "c", 3`), distinta da não entrega de **arquivos da declaração não anual** do Simples em **(A)** (<span class="g-num">60 UPF-RS</span> por período, `IV, "i", 1`). **(D)** reproduz o art. 14 e **(E)** reproduz o art. 15.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Regra (art. 11, IV e arts. 14–15) | Valor / efeito |
+> > > | --- | --- |
+> > > | Guia inf. ICMS: erro c/ saldo menor (`a, 1`) | **5%** da diferença, mín. **30 UPF-RS** |
+> > > | Guia inf. ICMS: qualquer outro erro (`a, 3`) | **30 UPF-RS**, **exceto** se ocorrer `1` ou `2` na mesma guia |
+> > > | Simples: guia inf. não anual não entregue (`c, 3`) | **30 UPF-RS** por guia |
+> > > | Simples: arquivo decl. não anual não entregue (`i, 1`) | **60 UPF-RS** por período de apuração |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Achar que **30 UPF-RS** (guia informativa não anual do Simples, `IV, "c", 3`) contradiz **60 UPF-RS** (arquivo de declaração não anual do Simples, `IV, "i", 1`) e deixar passar o `"acumula-se sempre"` contra o `"exceto"` do `IV, "a", 3`.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 6.537/73, art. 11, IV, "a", 3 e "c", 3 (p. 7)
+> > > a) 3 - qualquer outra omissão ou incorreção: multa de 30 UPF-RS, exceto quando, em relação a mesma guia informativa, ocorrer uma das infrações referidas nos números 1 e 2 desta alínea;
+> > > c) 3 - guia informativa, não anual, referente ao ICMS, devida por contribuinte optante pelo Simples Nacional: multa de 30 UPF-RS por guia;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] — **está na nota**; grifei em vermelho a cláusula de não cumulação no texto literal (l.7833).
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7833`, `:7843`; `PDF (RS Lei 6.537-1973 PAT, portal Receita, pp. 7–8 e 12)`.
+>
+> > [!question]- 12/11 17:48 · Legislação Tributária Estadual (RS) · Treino de infrações nos livros fiscais pela /aula P29 (estilo FCC, item ilustrativo, sem lastro de prova) — omitir saída isenta ou paga é 10 UPF-RS; entrada é 5%, mín. 5 UPF-RS; crédito com conluio é 120%, mín. 250 UPF-RS
+> > Sobre as infrações formais relativas aos livros fiscais previstas na Lei estadual nº 6.537/1973, assinale a alternativa **correta**.
+> >
+> > (A) <mark style="background:#affad1">A escrituração de crédito recebido por transferência sem pagamento nem abatimento de saldo credor pelo transferente, apurado conluio entre as partes e não decorrendo infração material, gera multa de 120% do crédito escriturado, não inferior a 250 UPF-RS.</mark>
+> > (B) O atraso na escrituração do livro Registro de Inventário acarreta multa de 1% do valor das mercadorias inventariadas, não inferior a 5 UPF-RS.
+> > (C) A escrituração de crédito de imposto a que o contribuinte não tenha direito ou a falta de estorno obrigatório gera multa de 30% do crédito indevido, não inferior a 30 UPF-RS, salvo se decorrer infração material.
+> > (D) A omissão de registro de documento fiscal de entrada de mercadorias cuja circulação posterior seja tributada sujeita o infrator à multa fixa de 10 UPF-RS.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">A omissão de registro de documento fiscal de saída isenta ou não tributada sujeita-se à multa de 5% do valor das mercadorias, não inferior a 5 UPF-RS.</mark>
+> >
+> > **Marquei:** 🟥 E (chute `?`) · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A multa por escriturar crédito transferido sem pagamento/abatimento pelo transferente, com conluio e sem infração material, é de <mark style="background:#fff88f"><span class="g-num">120%</span> do crédito escriturado, não inferior a <span class="g-num">250 UPF-RS</span></mark>.
+> > >
+> > > **(E)** inverte entrada e saída: <span class="g-num">5%</span> (mín. 5 UPF-RS) vale para omissão de **entrada** (`III, "b"`), enquanto omissão de **saída** não tributada/isenta ou com imposto pago é multa fixa de <span class="g-num">10 UPF-RS</span> (`III, "c"`). **(B)** põe no Inventário (`15 UPF-RS`) a multa de Entradas/Saídas (`1%`, mín. 5 UPF-RS). **(C)** troca o mínimo do crédito indevido (`5 UPF-RS`, não 30). **(D)** aplica à entrada a multa fixa da saída (`10 UPF-RS`).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Conduta nos livros (art. 11, III) | Multa |
+> > > | --- | --- |
+> > > | Omitir entrada (`b`) | **5%** do valor, mín. **5 UPF-RS** |
+> > > | Omitir saída isenta/paga (`c`) | **10 UPF-RS** (fixa) |
+> > > | Crédito transferido c/ conluio (`g`) | **120%**, mín. **250 UPF-RS** (salvo infração material) |
+> > > | Crédito indevido (`a`) | **30%**, mín. **5 UPF-RS** (salvo infração material) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Inverter o par **entrada (`5%`, mín. 5 UPF-RS)** × **saída isenta/paga (`10 UPF-RS`)** no inciso III.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 6.537/73, art. 11, III, "b", "c" e "g" (pp. 6–7)
+> > > b) omitir a registro documento fiscal de entrada ou de aquisição de mercadorias, cuja circulação posterior tenha sido tributada ou, se isenta ou não tributada, tenha sido realizada com documento fiscal: multa equivalente a 5% do valor das mercadorias, não inferior a 5 UPF-RS;
+> > > c) omitir a registro documento fiscal relativo à saída ou ao fornecimento não tributados ou isentos de mercadorias, ou, se tributado, quando o imposto tenha sido pago: multa de 10 UPF-RS;
+> > > g) escriturar, em seus livros fiscais, crédito de ICM recebido de terceiro por transferência, se o transferente não tiver pago ou abatido de saldo credor de ICM o valor transferido e desde que apurada a existência de conluio entre as partes, salvo se da irregularidade decorrer infração tributária material: multa equivalente a 120% do crédito que tenha sido escriturado, não inferior a 250 UPF-RS;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] — **está na nota**; grifei em vermelho os valores de III, "b" e "c" no resumo (l.7743) e no texto literal (l.7807, 7809); III, "g" já estava grifado (l.7747, 7823).
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7743`, `:7807`, `:7809`, `:7823`; `PDF (RS Lei 6.537-1973 PAT, portal Receita, pp. 6–7)`.
+>
+> > [!question]- 12/11 17:48 · Legislação Tributária Estadual (RS) · Treino de informações devidas pela /aula P29 (estilo FCC, item ilustrativo, sem lastro de prova) — Simples Nacional declaração não anual: erro com imposto menor é 2,5% da diferença, mín. 15 UPF-RS
+> > A respeito das infrações relativas a informações devidas por contribuintes na Lei estadual nº 6.537/1973, assinale a alternativa **incorreta**.
+> >
+> > (A) A omissão ou prestação de informação incorreta em guia de arrecadação (GA) sujeita o contribuinte à multa de 20 UPF-RS.
+> > (B) A omissão ou prestação de informação incorreta pelo contribuinte que resulte em apuração de base de cálculo do ITCD inferior à real sujeita-se à multa de 100 UPF-RS.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">O fornecimento de informações em meio eletrônico em padrão diferente do exigido pela legislação, quando não houver previsão de infração específica, acarreta multa de 0,5% do valor das respectivas operações ou prestações, não inferior a 60 UPF-RS por período.</mark>
+> > (D) <mark style="background:#affad1">Em relação à declaração não anual de ICMS devida por optante pelo Simples Nacional, a omissão ou informação incorreta que resulte em imposto informado a menor gera multa de 5% sobre a diferença, não inferior a 30 UPF-RS.</mark>
+> > (E) A omissão ou entrega com incorreção de qualquer outra informação na declaração não anual de ICMS devida por optante pelo Simples Nacional, sem redução do imposto informado, sujeita-se à multa de 15 UPF-RS.
+> >
+> > **Marquei:** 🟥 C (chute `?`) · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Na declaração não anual referente ao ICMS do Simples Nacional, omitir ou errar informação com imposto menor sujeita-se à multa de <mark style="background:#fff88f"><span class="g-num">2,5%</span> sobre a diferença informada a menor, não inferior a <span class="g-num">15 UPF-RS</span></mark> (`IV, "i", 2`), e não `5% / mín. 30 UPF-RS` (que é a multa da guia informativa do ICMS do regime geral em `IV, "a", 1`).
+> > >
+> > > **(C)** está correta na lei (`IV, "e", 1`: `0,5%`, mín. `60 UPF-RS` por período, regra residual para meio eletrônico em padrão diferente). **(A)** (`20 UPF-RS` na GA), **(B)** (`100 UPF-RS` no ITCD do contribuinte) e **(E)** (`15 UPF-RS` para outra informação na declaração do Simples) também reproduzem a lei.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Infração (art. 11, IV) | Multa |
+> > > | --- | --- |
+> > > | Simples decl. não anual — imposto menor (`i, 2`) | **2,5%** da diferença, mín. **15 UPF-RS** |
+> > > | Simples decl. não anual — outra informação (`i, 3`) | **15 UPF-RS** |
+> > > | Guia informativa ICMS — saldo menor (`a, 1`) | **5%** da diferença, mín. **30 UPF-RS** |
+> > > | Meio eletrônico geral — padrão diferente (`e, 1`) | **0,5%**, mín. **60 UPF-RS**/período (residual) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Levar o `5% / mín. 30 UPF-RS` da guia informativa geral (`IV, "a", 1`) para dentro da declaração não anual do Simples (`IV, "i", 2`: `2,5% / mín. 15 UPF-RS`).
+> >
+> > > [!quote]- 📜 Texto literal — Lei 6.537/73, art. 11, IV, "e", 1 e "i", 2 (pp. 7–8)
+> > > e) 1 - quando ocorrer fornecimento de informações em padrão diferente do exigido pela legislação tributária: multa de 0,5% do valor das respectivas operações ou prestações, não inferior a 60 UPF-RS por período de apuração a que se referirem as informações;
+> > > i) 2 - omitir informações ou prestar informações incorretas, quando resultar em imposto informado inferior ao efetivamente devido: multa de 2,5% sobre a diferença informada a menor, não inferior a 15 UPF-RS;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] — **está na nota**; grifei em vermelho `2,5% / mín. 15 UPF-RS` no resumo (l.7756) e no texto literal (l.7869).
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7756`, `:7851`, `:7869`; `PDF (RS Lei 6.537-1973 PAT, portal Receita, pp. 7–8)`.
+>
+> > [!question]- 12/11 17:48 · Legislação Tributária Estadual (RS) · Treino de EFD e deveres de informação pela /aula P29 (estilo FCC, item ilustrativo, sem lastro de prova) — EFD: não entregar arquivos é 120 UPF-RS por período de apuração
+> > Na fiscalização de uma empresa do regime geral, esta deixou de entregar a EFD de um período de apuração, recusou-se a cumprir intimação lavrada por Fiscal de Tributos Estaduais e ainda concorreu para embaraçar a ação fiscal; paralelamente, um terceiro não contribuinte deixou de prestar informação exigida pelo Fisco. As multas formais aplicáveis ao contribuinte (pela EFD, pela intimação e pelo embaraço) e ao terceiro são, respectivamente:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">60 UPF-RS; 300 UPF-RS; 120 UPF-RS; e 50 UPF-RS.</mark>
+> > (B) <mark style="background:#affad1">120 UPF-RS; 300 UPF-RS; 120 UPF-RS; e 50 UPF-RS.</mark>
+> > (C) 120 UPF-RS; 120 UPF-RS; 300 UPF-RS; e 50 UPF-RS.
+> > (D) 120 UPF-RS; 300 UPF-RS; 50 UPF-RS; e 50 UPF-RS.
+> > (E) 120 UPF-RS; 300 UPF-RS; 120 UPF-RS; e 120 UPF-RS.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A não entrega dos arquivos da **EFD** no prazo previsto sujeita o contribuinte à multa de <mark style="background:#fff88f"><span class="g-num">120 UPF-RS</span> por período de apuração</mark> (`IV, "h", 1`), e não `60 UPF-RS` (que é a não entrega dos arquivos da declaração não anual do **Simples Nacional**, `IV, "i", 1`).
+> > >
+> > > Você acertou os outros três degraus da escada: intimação descumprida = `300 UPF-RS` (`IV, "d"`), embaraço pelo contribuinte = `120 UPF-RS` (`IV, "f"`) e terceiro que não informa = `50 UPF-RS` (`V, "g"`). Trocou só o primeiro número (`120` da EFD por `60` do Simples).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Arquivo / conduta | Multa |
+> > > | --- | --- |
+> > > | **EFD** não entregue (`IV, h, 1`) | **120 UPF-RS** por período |
+> > > | **Simples** declaração não anual não entregue (`IV, i, 1`) | **60 UPF-RS** por período |
+> > > | **Intimação** descumprida (`IV, d`) | **300 UPF-RS** |
+> > > | **Embaraço** do contribuinte (`IV, f`) | **120 UPF-RS** |
+> > > | **Terceiro** não informa / embaraça (`V, g`) | **50 UPF-RS** |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar **120 UPF-RS** (não entrega da **EFD**) por **60 UPF-RS** (não entrega de declaração não anual do **Simples**).
+> >
+> > > [!quote]- 📜 Texto literal — Lei 6.537/73, art. 11, IV, "h", 1 e "i", 1 (p. 8)
+> > > h) 1 - não entregar arquivos com informações devidas na forma ou no prazo previstos pela legislação tributária: multa de 120 UPF-RS por período de apuração a que se referir o arquivo;
+> > > i) 1 - não entregar arquivos com informações devidas na forma ou no prazo previstos pela legislação tributária: multa de 60 UPF-RS por período de apuração a que se referir o arquivo;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] — **está na nota**; grifei em vermelho `120 UPF-RS` (EFD) e `60 UPF-RS` (Simples) no resumo (l.7755–7756) e `120 UPF-RS por período de apuração` no texto literal (l.7861).
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7755-7756`, `:7861`, `:7867`; `PDF (RS Lei 6.537-1973 PAT, portal Receita, pp. 7–9)`.
 
 ### 11/11
 
