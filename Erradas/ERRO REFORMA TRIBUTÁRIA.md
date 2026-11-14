@@ -46,6 +46,37 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 14/11
+
+> [!calendar]- 📅 14/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 14/11 08:40 · Reforma Tributária · Treino de Local da operação pela /revisao (estilo FCC, item ilustrativo, sem lastro de prova) — transporte de carga: local da entrega ao destinatário
+> > Pela LC 214/2025 (art. 11), o local da operação, no **serviço de transporte de carga**, para o IBS e a CBS, é
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">o local de início do transporte.</mark>
+> > (B) o estabelecimento do transportador.
+> > (C) o domicílio principal do tomador.
+> > (D) o mesmo local do transporte de passageiros.
+> > (E) <mark style="background:#affad1">o local da entrega ou disponibilização ao destinatário constante do documento fiscal.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > No IBS/CBS o ==local== do transporte de ==carga== é o do ==destino==: a entrega ou disponibilização ao destinatário do documento fiscal (art. 11, VII). O ==início== é o local do transporte de ==passageiros== (VI) e o ==momento== do fato gerador no transporte iniciado no País (art. 10, § 1º, I). A marcou o início, que é a regra do ICMS (LC 87, art. 11, II, "a") e a dos passageiros.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Pergunta | LC 87 (ICMS) | LC 214 (IBS/CBS) |
+> > > | --- | --- | --- |
+> > > | Momento, iniciado no País | início | início |
+> > > | Local, passageiros | onde começa | início |
+> > > | Local, carga | onde começa | **entrega ao destinatário** |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Levar o "início" do momento (e do ICMS) para o local da carga no IBS/CBS. Primeiro pergunte: momento ou local? ICMS ou IBS/CBS?
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Local da operação (art. 11)]] · ponte: [[P2 - Legislação Tributária Estadual (RS)#- Lei Complementar nº 87/96]]
+> > > **Fonte:** `MATERIAS/P2 - Reforma Tributária.md:1178-1179` e `:1129`; `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:4747`.
+
 ### 13/11
 
 > [!calendar]- 📅 13/11/2026 (1 dúvida · clique para expandir)

@@ -1176,7 +1176,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 | IV. Planejamento, organização e administração de feiras, congressos, espetáculos e congêneres | local do evento |
 | V. Serviço físico sobre bem móvel material; serviços portuários | local da prestação |
 | VI. Transporte de passageiros | local de **início** do transporte |
-| VII. Transporte de carga | local da entrega ou disponibilização ao destinatário constante do documento fiscal |
+| VII. Transporte de carga | <mark style="background:rgba(255,0,0,0.25)">local da entrega ou disponibilização ao destinatário</mark> constante do documento fiscal |
 | VIII. Exploração de via (tarifas, pedágios) | território de cada Município e Estado (ou DF), <mark>proporcionalmente à extensão</mark> da via explorada |
 | IX. Telefonia fixa e demais comunicações por cabos, fios, fibras | local de instalação do terminal |
 | X. Bem ou serviço não abrangido pelos demais | onerosa: domicílio principal do **adquirente** residente no País ou, se o adquirente não for residente, do **destinatário** residente; não onerosa: domicílio principal do **destinatário** residente |

@@ -24,7 +24,8 @@ Reaproveita em vez de repetir. Antes do primeiro item, leia em `.agents/skills/a
 Monte uma tabela curta: ação, tópico `→` heading, motivo, faixa `⏱` e ✓. Regras:
 - Item já ✓ sai da lista.
 - **Ler** (heading sem texto) fica fora: diga em uma linha que é leitura de material (`/absorver-pdf`), não item de chat.
-- **Meta Guruja** fica fora da lista: se o caderno dela já está em `Questoes/Cadernos/` (`python3 PY/caderno-mapa.py`), diga em uma linha que ele se faz com a `/caderno`; se não, é caderno do TEC, que entra pelo `/tec-erros` e pelo `/importar-tec`.
+- **Completar o slot** (desde 14/11/2026, quando o Pedro saiu do Guruja) entra na lista, depois de *Fazer questões* e *Revisar*: são os headings da matéria com conceito vencido na fila da `/aula` e os headings com texto que nunca foram treinados, que o plano põe no tempo que sobra. Sem essa parte o slot de LTE ficava com 12 a 36 min de 85.
+- **Meta Guruja** não existe mais no plano (`ativa: não` em `SEFAZ RS/Meta Guruja.md`). Os cadernos dela que já estão em `Questoes/Cadernos/` continuam valendo pela `/caderno`.
 - Item "se sobrar tempo" vai para o fim.
 
 **Concluído** quando a lista tem todo item pendente de *Fazer questões* e *Revisar* do slot, com o heading que o plano casou.
@@ -39,6 +40,11 @@ Para cada item, na ordem do plano, monte o **território** (Passo 0 da `/aula`) 
 - Alvo pelo Passo 2 da `/aula`, espalhado pelos sub-headings do território: cada lote vai a um sub-heading diferente, de `dom` mais baixo e sem item no log primeiro.
 - Lotes de 3 no padrão do Passo 4 da `/aula`, subindo os **níveis** de lá (iniciante → intermediário → avançado, um nível por lote certo). Rode `python3 PY/pontos-heading.py "<nota>" "<heading do item>"` antes do 2º lote: o intermediário e o avançado saem dos cadernos absorvidos, quando o território tem. Orçamento: a faixa `⏱` do item, uns 2 min por item; 25 min dão uns 4 lotes.
 - Sem explicação longa (Passo 3 da `/aula`): só o pré-teste, se o território nunca teve item, e a correção. Ponto que ele não entende: 3 linhas na correção e o heading anotado para `/aula`.
+
+**Completar o slot** (linhas depois de *Revisar*). Cada linha é um heading e tem a própria faixa `⏱`:
+- **"N conceito(s) da /aula vencido(s)":** rode `python3 PY/aula-fila.py "<nota>" "<heading>"` e faça rodadas de 5 só com esses conceitos, no ângulo sugerido, ilusões de saber primeiro (Passo 2 da `/revisao`). Uns 2 min por conceito; o que não couber na faixa fica para o próximo slot da matéria.
+- **"tem texto e nunca foi treinado":** é o primeiro treino do heading. Pré-teste de 1 pergunta (Passo 0 da `/aula`), 3 linhas do que o trecho diz e um lote iniciante de 3; acertou, mais um intermediário. É o que faz a cobertura da nota avançar e conta para os **headings novos** da meta da semana (`Painel/Fechamento da semana.md`).
+- A linha ganha ✓ quando o heading tem item no log de hoje.
 
 **Revisar** (erro recente, agenda vencida ou esquecimento). A linha **como** do plano diz o remédio:
 - **Esquecimento e agenda vencida:** primeiro, **recuperação ativa**. Peça ao Pedro, em uma pergunta, que escreva em 3 a 5 linhas o que lembra do heading, sem abrir a nota. Compare com a nota e diga o que faltou. O que faltou vira a rodada.

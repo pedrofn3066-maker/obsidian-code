@@ -25,13 +25,43 @@ tags:
 - **Número igual em janela diferente na Lei 6.537/73 (29/10, `/aula`):** duas vezes no mesmo heading. Troquei o 40% da privilegiada pelo 25% (que é da multa na Dívida Ativa e da desistência da impugnação) e o 25% da infração formal depois do 30º dia pelo 50% (a janela de até 30 dias). A lei repete os mesmos percentuais em lugares diferentes: antes de marcar, diga a **janela** (que infração, quando se paga) e só então o percentual. Repetiu na terceira rodada: parcelar em 36 vezes (20%) em vez da desistência da impugnação (25%, pagamento integral em 15 dias, sem outra redução).
 - **Mínimo em UPF-RS trocado entre alíneas do art. 11 (29/10, `/aula`):** duas vezes. O mínimo de 30 UPF-RS é só de não emitir documento de saída não tributada ou isenta (e do MDF-e); nas demais de 5% ou 10% do inciso II o mínimo é 5 UPF-RS. Antes de marcar, fixe o percentual e só então o mínimo daquela infração. Terceira vez em 31/10 (`/revisao`): marquei 5% com mínimo de 5, o par da omissão do registro de entrada. **Quarta vez em 01/11 (`/revisao`, sem marca):** em item de comparação das alíneas, marquei 5% com mínimo de 5 UPF-RS para não emitir a saída. Fixe o par antes de olhar as alternativas: emitir a saída = 10% e 30; todo o resto do inciso II = 5 UPF-RS de mínimo (o 10% de transportar mercadorias próprias também tem mínimo de 5).
 - **Mostruário exige valor comercial (01/11, `/revisao`, certeza):** marquei que a amostra sem valor comercial é mostruário; o art. 2º, XXI, do RICMS fala em amostra **com** valor comercial, remetida a empregado ou representante. Releia a definição inteira, não só as notas sobre peças idênticas.
-- **Fato gerador do transporte no ICMS (03/11 a 05/11):** 4 erros seguidos no mesmo conceito, sempre marcando um momento do **destino** (entrega, entrada no destinatário). O "ato final" é só do transporte iniciado no exterior; no resto vale o **início da prestação**. Antes de marcar, pergunte: começou no exterior?
+- **Fato gerador do transporte no ICMS (03/11 a 05/11):** 4 erros seguidos no mesmo conceito, sempre marcando um momento do **destino** (entrega, entrada no destinatário). O "ato final" é só do transporte iniciado no exterior; no resto vale o **início da prestação**. Antes de marcar, pergunte: começou no exterior? Voltou em 13/11 (`/aula`) e em 14/11 (`/revisao`, marcando o ato final "qualquer que seja a origem").
 
 ---
 
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 14/11
+
+> [!calendar]- 📅 14/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 14/11 08:04 · Legislação Tributária Estadual (RS) · Treino de LC 87/96 pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — transporte: fato gerador no início da prestação
+> > Pela LC 87/96, no serviço de transporte intermunicipal de cargas, o fato gerador do ICMS ocorre no momento
+> >
+> > (A) <mark style="background:#affad1">do início da prestação.</mark>
+> > (B) da entrega da carga ao destinatário.
+> > (C) da emissão do conhecimento de transporte, ainda que a prestação comece depois.
+> > (D) do pagamento do frete.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">do ato final da prestação, qualquer que seja a origem do transporte.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > No transporte interestadual e intermunicipal, o fato gerador ocorre no ==início da prestação==, de qualquer natureza (art. 12, V). O ==ato final== só vale para o transporte ==iniciado no exterior== (art. 12, VI). A alternativa E pegou a regra da exceção e a estendeu a qualquer origem.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Transporte | Momento do fato gerador |
+> > > | --- | --- |
+> > > | interestadual ou intermunicipal | **início** da prestação (art. 12, V) |
+> > > | iniciado no exterior | **ato final** do transporte (art. 12, VI) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar "começou no exterior" por "qualquer origem". Reincidência: o mesmo erro de 03/11 a 05/11 e de 13/11.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei Complementar nº 87/96]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:4762` (LC 87/96, art. 12, V e VI, texto literal na nota).
 
 ### 13/11
 

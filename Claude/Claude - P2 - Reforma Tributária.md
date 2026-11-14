@@ -8,6 +8,21 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 14/11
+
+> [!question]- 14/11/2026 · P2 - Reforma Tributária · Transporte de carga: local é a entrega (análise enxuta do R4 da /revisao)
+> **Explicação do Tutor:**
+> Na LC 214, o ==local== do transporte de ==carga== é a ==entrega ao destinatário== (art. 11, VII), porque o IBS/CBS segue o destino; o de ==passageiros== é o ==início== (VI). O ==momento== continua no início para transporte iniciado no País (art. 10, § 1º, I). No ICMS, o local é sempre onde a prestação começa (LC 87, art. 11, II, "a").
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Momento | Local carga | Local passageiros |
+> > | --- | --- | --- | --- |
+> > | LC 87 (ICMS) | início | onde começa | onde começa |
+> > | LC 214 (IBS/CBS) | início | entrega ao destinatário | início |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Local da operação (art. 11)]] — `MATERIAS/P2 - Reforma Tributária.md:1179`
+
 ### 13/11
 
 > [!question]- 13/11/2026 · P2 - Reforma Tributária · Omissão de receita: informado por terceiros superior ao declarado; ativo oculto também é omissão (lote 5 da /aula das ilusões de saber)

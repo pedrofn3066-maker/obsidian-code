@@ -8,6 +8,21 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 14/11
+
+> [!question]- 14/11/2026 · P1 - Estatística · Ogiva nos limites, de novo (análise enxuta do R2 da /revisao S1)
+> **Explicação do Tutor:**
+> A ==ogiva== é ==acumulada== e usa os ==limites das classes==; o ==ponto médio== é do polígono de frequências, que é simples. Separe os dois eixos: que frequência (simples ou acumulada) e onde se plota (ponto médio ou limite).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Gráfico | Frequência | Eixo horizontal |
+> > | --- | --- | --- |
+> > | Polígono | simples | pontos médios |
+> > | Ogiva | acumulada | limites das classes |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Estatística#Distribuição de frequências]] — `MATERIAS/P1 - Estatística.md:148`
+
 ### 13/11
 
 > [!question]- 13/11/2026 · P1 - Estatística · Ogiva nos limites, polígono nos pontos médios (análise enxuta do R1 da /revisao S1)

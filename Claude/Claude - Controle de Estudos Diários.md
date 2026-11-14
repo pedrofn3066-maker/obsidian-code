@@ -16,6 +16,17 @@ tags:
 
 ### Novembro 2026
 
+> [!calendar]- 📅 14/11/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** Transporte no ICMS: fato gerador no início da prestação; ato final só do transporte iniciado no exterior (R2 da /revisao S1, reincidência).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Estatística|P1 - Estatística]]
+>   * **Assunto:** Ogiva é acumulada e usa os limites das classes; ponto médio é do polígono (R2 da /revisao S1, reincidência).
+>   * **Ação:** Salvo em Claude - P1 - Estatística (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
+>   * **Assunto:** Local do transporte no IBS/CBS: carga na entrega ao destinatário, passageiros no início; momento no início (R4 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
+
 > [!calendar]- 📅 13/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
 >   * **Assunto:** Multas formais da Lei 6.537/73: não entregar a declaração não anual do Simples é 60 UPF-RS por período (metade da EFD, 120); erro a menor é 2,5%, mín. 15 (R1 da /revisao S1).

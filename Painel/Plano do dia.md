@@ -39,7 +39,32 @@ Cada execução lê o estado atual das notas, do Diario e da grade, com duas exc
 
 **Foto do dia e ✓ automático (desde 30/10/2026).** A 1ª geração do dia grava os tópicos de cada slot em `.vault-meta/plano/AAAA-MM-DD.json` (fora do git). As gerações seguintes do mesmo dia mostram **os mesmos tópicos**, com os motivos da manhã; `--refazer` descarta a foto e escolhe de novo. Um item fica marcado sozinho (✓, com a fonte) quando entra no Diario, com a data de hoje, um caderno do **TEC** ou uma **/aula** naquele heading (*Fazer questões* e *Revisar*), ou quando o heading recebe texto hoje (*Ler*). Questões de outro heading não marcam nada: aparecem no fim, em "Fora do plano hoje". A caixinha manual continua valendo. A /aula casa pelo **heading exato** que treinou (o item conta para o tópico cujo heading é ele ou o contém); o TEC continua casando pelo nome do assunto.
 
-## Meta do Guruja (desde 24/10/2026)
+## Completar o slot (desde 14/11/2026)
+
+O checklist VINTEUM é grosso: na LTE do RS, "ICMS" é um tópico só, com 2.300 linhas. Por isso o roteiro por tópico deixava o slot com 12 a 36 min de 85, e o resto era ocupado pela meta do Guruja. Sem o Guruja, o tempo que sobra é preenchido por heading da(s) nota(s) do slot, com o que o log da `/aula` já sabe:
+
+| Linha | O que é | Tempo |
+| --- | --- | --- |
+| **N conceito(s) da /aula vencido(s)** | Conceitos daquele heading que a fila (`PY/aula-fila.py`, a mesma escada) manda voltar hoje; ilusão de saber primeiro, depois o heading com mais vencidos | 2 min por conceito, entre 6 e 20 |
+| **tem texto e nunca foi treinado** | Heading com texto próprio que nunca teve item na `/aula`: primeiro treino | 15 min |
+
+Vaga garantida para heading sem treino: 2 no S2 (leitura nova), 1 nos outros slots. Sem isso a fila de vencidos tomaria o slot inteiro e a cobertura da nota não avançaria. No máximo 8 linhas por slot; o que não cabe aparece como "+N heading(s) ficam para o próximo slot desta matéria". A linha ganha ✓ quando o heading tem item no log de hoje. No chat é a `/slot Sx`. Código em `completar` e `folhas_com_texto` do `PY/plano-dia.py`; os tempos são `MIN_CONCEITO` e `MIN_NUNCA`.
+
+Esta seção não entra na foto do dia: é lida da fila na hora, então muda conforme você treina.
+
+## Meta da semana (desde 14/11/2026)
+
+O [[Fechamento da semana]] grava a meta do cofre, que substitui a do Guruja: por bloco, as **questões** (minutos que a grade dá ao bloco × o seu ritmo das últimas 4 semanas, cadernos do TEC e itens da `/aula`) e os **headings de primeiro treino** (2 por slot de 90 min). O feito × meta aparece ao vivo no [[00 INÍCIO]], com o bloco mais atrasado no topo. A tabela do fechamento mostra também a cobertura da `/aula` por bloco (headings com texto já treinados).
+
+## Painéis que o botão do plano mantém em dia (desde 14/11/2026)
+
+Gerar o plano de hoje (botão, `--nota` ou HTML; não o `--texto`) também regera a [[Agenda de releitura]] e a [[Fila de revisão por tópico]] quando elas são de outro dia. A Agenda de releitura tinha ficado parada de 31/10 a 14/11 porque nada a rodava.
+
+## Meta do Guruja (desligada em 14/11/2026)
+
+> [!warning] Desligada
+> O Pedro saiu do Guruja em 14/11/2026. `ativa: não` no frontmatter de [[Meta Guruja]] faz o plano ignorar a nota; o código continua no script e volta com `ativa: sim`. O texto abaixo descreve como funcionava.
+
 
 O plano junta a meta semanal do Guruja ao roteiro do cofre, para fechar as duas na mesma semana. O estado fica em [[Meta Guruja]] (`SEFAZ RS/`): qual captura vale, a janela (`inicio`/`fim`), os números já feitos (`feitas`, as bolinhas verdes) e a agenda.
 

@@ -8,6 +8,21 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 14/11
+
+> [!question]- 14/11/2026 · P2 - Legislação Tributária Estadual (RS) · Transporte: fato gerador no início da prestação (análise enxuta do R2 da /revisao S1)
+> **Explicação do Tutor:**
+> No ICMS do transporte interestadual e intermunicipal, o fato gerador é o ==início da prestação== (LC 87/96, art. 12, V). O ==ato final== é só do transporte ==iniciado no exterior== (VI). Pergunta antes de marcar: começou no exterior? Se não, é o início.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Transporte | Momento |
+> > | --- | --- |
+> > | interestadual ou intermunicipal | início da prestação |
+> > | iniciado no exterior | ato final |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei Complementar nº 87/96]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:4762`
+
 ### 13/11
 
 > [!question]- 13/11/2026 · P2 - Legislação Tributária Estadual (RS) · Impugnação em 30 dias da notificação; recurso voluntário em 15 da intimação (lote 6 da /aula das ilusões de saber)

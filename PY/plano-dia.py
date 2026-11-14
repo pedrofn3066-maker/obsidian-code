@@ -1387,6 +1387,138 @@ def secao_flash(itens_plano, unidades, hoje):
     return saida
 
 
+# Completar o slot (desde 14/11/2026): o checklist VINTEUM é grosso (o "ICMS" do RS é um tópico só, com
+# 2.300 linhas), então o roteiro por tópico deixava slot com 12 a 36 min de 85. O tempo que sobra é
+# preenchido com o que o log da /aula já sabe, por heading da(s) nota(s) do slot: primeiro os conceitos
+# vencidos (PY/aula-fila.py, a mesma escada), depois os headings com texto que nunca foram treinados.
+MIN_CONCEITO = 2      # minutos por conceito vencido (um lote de 5 leva uns 10 min)
+MIN_NUNCA = 15        # minutos de um heading nunca treinado: ler o trecho e um lote iniciante
+MAX_COMPLETAR = 8     # linhas mostradas por slot
+_fila_aula = None
+
+
+def fila_aula(hoje):
+    """Conceitos do log da /aula avaliados para `hoje` (uma vez por execução); [] se o script falhar."""
+    global _fila_aula
+    if _fila_aula is None:
+        try:
+            import importlib.util
+            spec = importlib.util.spec_from_file_location("aula_fila_pd", Path(__file__).with_name("aula-fila.py"))
+            af = importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(af)
+            _fila_aula = [af.avaliar(c, hoje) for c in af.agrupar(af.rv.indexar_aula())]
+        except Exception as e:  # o plano não pode cair por causa da fila
+            print(f"aviso: fila da /aula indisponível ({e})", file=sys.stderr)
+            _fila_aula = []
+    return _fila_aula
+
+
+def folhas_com_texto(n, cands):
+    """Headings de `cands` com texto próprio (até o próximo heading de qualquer nível; pai de seção não
+    conta): [(i, nivel, txt, linhas)]."""
+    out = []
+    for i, nv, txt in cands:
+        fim = next((j for j, _, _ in n.headings if j > i), len(n.linhas))
+        proprio = sum(1 for j in range(i + 1, fim) if j not in n.fence and substantiva(n.linhas[j]))
+        if proprio >= MIN_CONTEUDO * 2:
+            out.append((i, nv, txt, proprio))
+    return out
+
+
+def cobertura_aula(stem, hoje):
+    """(headings com texto já treinados na /aula, total de headings com texto) de uma nota inteira.
+    Usado pelo Fechamento da semana para a meta de headings novos."""
+    n = carregar(stem)
+    cands = [h for seg in {None} | {s for s, _, _ in n.segmentos} for h in n.candidatos(seg)]
+    treinados = {chave_heading(c["head_txt"]) for c in fila_aula(hoje) if nfc(c["nota_txt"]) == n.stem}
+    folhas = folhas_com_texto(n, cands)
+    return sum(1 for _, _, txt, _ in folhas if chave_heading(txt) in treinados), len(folhas)
+
+
+def completar(pares, secoes, sobra, hoje, cota_nunca=1):
+    """Linhas que enchem o tempo livre do slot. Cada uma: dict(nota, heading, tipo, n, exemplos, min,
+    ilusao, feito). Devolve (linhas que cabem, quantas ficaram de fora, minutos usados)."""
+    if sobra < MIN_CONCEITO * 3:
+        return [], 0, 0
+    notas = {}
+    for stem, seg in pares:
+        if existe_nota(stem):
+            n = carregar(stem)
+            notas.setdefault(n.stem, (n, []))[1].extend(n.candidatos(seg))
+    no_plano = {(u.heading[0].stem, chave_heading(u.heading[3]))
+                for _, its in secoes for u, _, _ in its if u.heading}
+    venc, treinados, hoje_feitos = {}, set(), set()
+    for c in fila_aula(hoje):
+        stem = nfc(c["nota_txt"])
+        if stem not in notas:
+            continue
+        k = (stem, chave_heading(c["head_txt"]))
+        treinados.add(k)
+        if any(r["arq"][:10] == hoje.isoformat() for r in c["hist"]):
+            hoje_feitos.add(k)
+        devido = c["venc"] <= hoje and (c["dominado"] or c["errou_antes"])
+        # treinado hoje e por isso não mais vencido: continua na linha, para o ✓ aparecer
+        if devido or (k in venc):
+            venc.setdefault(k, []).append(c)
+    linhas = []
+    for (stem, kh), cs in venc.items():
+        n, cands = notas[stem]
+        h = next(((i, nv, txt) for i, nv, txt in cands if chave_heading(txt) == kh), None)
+        if not h:
+            continue  # heading renomeado ou de outro segmento da nota
+        ilusao = sum(1 for c in cs if any(r.get("conf") == "!" and r["res"] != "certa" for r in c["hist"])
+                     and not c["dominado"])
+        cs.sort(key=lambda c: (c["dominado"], c["streak"], c["venc"]))
+        linhas.append({"nota": n, "heading": h, "tipo": "fila", "n": len(cs), "ilusao": ilusao,
+                       "exemplos": [c["texto"] for c in cs[:2]], "min": min(max(len(cs) * MIN_CONCEITO, 6), 20),
+                       "feito": kh in {b for a, b in hoje_feitos if a == stem},
+                       "ordem": (0, -ilusao, -len(cs))})
+    for stem, (n, cands) in notas.items():
+        for i, nv, txt, proprio in folhas_com_texto(n, cands):
+            kh = chave_heading(txt)
+            if (stem, kh) in treinados or (stem, kh) in no_plano:
+                continue
+            linhas.append({"nota": n, "heading": (i, nv, txt), "tipo": "nunca", "n": proprio, "ilusao": 0,
+                           "exemplos": [], "min": MIN_NUNCA, "feito": False, "ordem": (1, 0, i)})
+    linhas.sort(key=lambda l: l["ordem"])
+    # a fila de vencidos é longa e engoliria o slot todo: `cota_nunca` headings sem treino têm vaga
+    # garantida (2 no slot de leitura nova, 1 nos outros), senão a cobertura da nota nunca avança
+    novos = [l for l in linhas if l["tipo"] == "nunca"][:cota_nunca]
+    while novos and sum(l["min"] for l in novos) > sobra:
+        novos.pop()
+    reserva = sum(l["min"] for l in novos)
+    escolhidas, t = [], 0
+    for l in linhas:
+        if l["tipo"] == "nunca" or len(escolhidas) + len(novos) >= MAX_COMPLETAR or t + l["min"] > sobra - reserva:
+            continue
+        t += l["min"]
+        escolhidas.append(l)
+    escolhidas += novos
+    t += reserva
+    for l in linhas:  # sobrou tempo e não há mais vencido que caiba: mais headings sem treino
+        if l["tipo"] == "nunca" and l not in escolhidas and len(escolhidas) < MAX_COMPLETAR and t + l["min"] <= sobra:
+            t += l["min"]
+            escolhidas.append(l)
+    t = 0
+    for l in escolhidas:
+        l["ini"], l["fim"], t = t, t + l["min"], t + l["min"]
+    return escolhidas, len(linhas) - len(escolhidas), t
+
+
+def completar_txt(l):
+    """(título, motivo) de uma linha de completar, igual nas três saídas."""
+    titulo = limpar_titulo(l["heading"][2])
+    if l["tipo"] == "fila":
+        motivo = f"{l['n']} conceito(s) da /aula vencido(s)"
+        if l["ilusao"]:
+            motivo += f", {l['ilusao']} com ilusão de saber"
+        if l["exemplos"]:
+            motivo += ": " + "; ".join(e if len(e) <= 110 else e[:107] + "…" for e in l["exemplos"])
+    else:
+        motivo = f"tem texto ({l['n']} linhas) e nunca foi treinado na /aula: leia o trecho e faça um lote iniciante"
+    return titulo, motivo
+
+
 def alocar(minutos, secoes):
     """Encaixa os itens no tempo do slot, na ordem das seções. Cada extra ganha ini/fim (min)
     e `cabe`; o que não cabe vira 'se sobrar tempo'. Devolve (usado, orçamento)."""
@@ -1673,6 +1805,8 @@ def ler_estado_guruja():
     if not m:
         return None
     fm = dict(re.findall(r"^(\w+):[ \t]*(.*)$", m.group(1), re.M))
+    if chave(fm.get("ativa", "sim")) in ("nao", "false", "no", "0"):
+        return None  # `ativa: não` no frontmatter desliga a meta sem apagar a nota (desde 14/11/2026)
     try:
         inicio, fim = date.fromisoformat(fm["inicio"].strip()), date.fromisoformat(fm["fim"].strip())
     except (KeyError, ValueError):
@@ -1853,7 +1987,7 @@ def plano(hoje, refazer=False):
         s = {"slot": slot, "min": minutos, "rotulo": rotulo, "funcao": FUNCAO_SLOT.get(slot, ""),
              "rodizio": None, "edital": None, "ganho": None, "notas": [], "secoes": [], "especial": None, "erros": [], "aviso": None,
              "usado": 0, "orcamento": 0, "tarefas": [], "cor": slot.lower(), "guruja": [], "troca": None,
-             "agenda": []}
+             "agenda": [], "completar": [], "completar_resto": 0, "base": 0}
         if guruja:
             s["guruja"] = guruja["slots"].get(slot, [])
             s["troca"] = guruja["trocas"].get(slot)
@@ -1963,6 +2097,12 @@ def plano(hoje, refazer=False):
                 if flash:
                     s["secoes"].append(("flash", flash))
                 s["usado"], s["orcamento"] = alocar(minutos - meta_min, s["secoes"])
+                s["base"] = s["usado"]
+                s["completar"], s["completar_resto"], extra_min = completar(
+                    pares, s["secoes"], s["orcamento"] - s["usado"], hoje, cota_nunca=2 if slot == "S2" else 1)
+                for l in s["completar"]:
+                    l["ini"], l["fim"] = l["ini"] + s["base"], l["fim"] + s["base"]
+                s["usado"] += extra_min
         slots.append(s)
 
     if hoje == date.today() and nova_foto and nova_foto != foto:
@@ -1995,7 +2135,7 @@ def meta_item(u):
         if u.dom is not None:
             partes.append("sem dado TEC (dom 0)" if u.dom == 0 else f"dom TEC {u.dom}")
         return " · ".join(partes)
-    partes = [f"peso {u.peso:g}%" if u.fonte == "checklist" else "sem peso VINTEUM (nota sem checklist)"]
+    partes = [f"peso {round(u.peso, 1):g}%" if u.fonte == "checklist" else "sem peso VINTEUM (nota sem checklist)"]
     if u.dom == 0:
         partes.append("sem dado TEC (dom 0)")
     elif u.dom is not None:
@@ -2091,6 +2231,16 @@ def render_texto(p):
                 if extra.get("agenda"):
                     out.append(f"       {rotulo_agenda(extra['agenda'], 240)}")
                 out.append(f"       como: {extra['como']}")
+        if s["completar"]:
+            out.append(f"  Completar o slot (fila da /aula e headings sem treino) — no chat: /slot {s['slot']}")
+            for k, l in enumerate(s["completar"], 1):
+                titulo, motivo = completar_txt(l)
+                prefixo = f"[{l['nota'].stem}] " if varias_notas(s) else ""
+                out.append(f"    {k}. {prefixo}{titulo}{'  ✓ feito (aula)' if l['feito'] else ''}")
+                out.append(f"       {motivo}")
+                out.append(f"       ⏱ {l['ini']}–{l['fim']} min")
+            if s["completar_resto"]:
+                out.append(f"    (+{s['completar_resto']} heading(s) com conceito vencido ou sem treino ficam para o próximo slot desta matéria)")
         if s["secoes"]:
             out += ["", f"  {REGISTRO}"]
     out += ["", ("Tópicos congelados desde a 1ª geração de hoje (--refazer escolhe de novo)." if p["congelado"]
@@ -2227,6 +2377,17 @@ def render_nota(p, antigo):
                 if extra.get("agenda"):
                     out.append(f"    - {rotulo_agenda(extra['agenda'])}")
                 out.append(f"    - como: {extra['como']}")
+        if s["completar"]:
+            out += ["", f"### Completar o slot · `/slot {sl}`"]
+            for l in s["completar"]:
+                titulo, motivo = completar_txt(l)
+                prefixo = f"[{l['nota'].stem}] " if varias_notas(s) else ""
+                link = _wikilink(l["nota"].stem, l["heading"][2], titulo)
+                out.append(tarefa(f"{sl}:completar:{l['nota'].stem}:{titulo}",
+                                  f"{prefixo}**{link}** · ⏱ {l['ini']}–{l['fim']} min", "aula" if l["feito"] else None))
+                out.append(f"    - {motivo}")
+            if s["completar_resto"]:
+                out.append(f"- (+{s['completar_resto']} heading(s) com conceito vencido ou sem treino ficam para o próximo slot desta matéria)")
         if s["secoes"]:
             out += ["", tarefa(f"{sl}:registro", REGISTRO)]
         out.append("")
@@ -2494,6 +2655,22 @@ def render_html(p):
                        f'{escape(rotulo_agenda(extra["agenda"]))}</span>' if extra.get("agenda") else "")
                     + f'<span class="como">{escape(extra["como"])}</span></div></li>')
             h.append("</ul>")
+        if s["completar"]:
+            h.append(f'<h3 class="revisar">Completar o slot · /slot {escape(s["slot"])}</h3><ul class="itens">')
+            for l in s["completar"]:
+                titulo, motivo = completar_txt(l)
+                nota = f'<span class="nota">{escape(l["nota"].stem)}</span>' if varias_notas(s) else ""
+                h.append(
+                    f'<li class="item revisar{" auto" if l["feito"] else ""}" '
+                    f'data-k="{escape(s["slot"] + ":completar:" + l["nota"].stem + ":" + titulo)}">'
+                    f'<label class="chk"><input type="checkbox"><span class="tempo">{l["ini"]}–{l["fim"]} min'
+                    f'{"<br>✓ aula" if l["feito"] else ""}</span></label>'
+                    f'<div class="corpo">{nota}<a class="topico" href="{uri(l["nota"], l["heading"][2])}">'
+                    f'{escape(titulo)}</a><span class="razao">{escape(motivo)}</span></div></li>')
+            h.append("</ul>")
+            if s["completar_resto"]:
+                h.append(f'<div class="vazio">+{s["completar_resto"]} heading(s) com conceito vencido ou sem treino '
+                         "ficam para o próximo slot desta matéria</div>")
         if s["secoes"]:
             h.append(f'<div class="registro">{escape(REGISTRO)}</div>')
         h.append("</div>")
@@ -2564,6 +2741,22 @@ def diagnostico_santos():
     print(f"\n{problemas} linha(s) sem correspondência." if problemas else "\nTudo casou.")
 
 
+def atualizar_paineis(hoje):
+    """O botão do Plano do dia também regera os painéis diários que ficaram de outro dia (desde 14/11/2026):
+    a Agenda de releitura passou 14 dias parada porque nada a rodava. Falha aqui só avisa."""
+    marca = hoje.strftime("%d/%m/%Y")
+    for script, nota in (("agenda-releitura.py", VAULT / "Painel" / "Agenda de releitura.md"),
+                         ("revisao-fila.py", VAULT / "Painel" / "Fila de revisão por tópico.md")):
+        try:
+            if nota.exists() and marca in "\n".join(nota.read_text(encoding="utf-8").split("\n")[:12]):
+                continue
+            r = subprocess.run([sys.executable, str(Path(__file__).with_name(script))], cwd=VAULT,
+                               capture_output=True, text=True, timeout=180)
+            print(f"{nota.stem}: " + ("atualizada" if r.returncode == 0 else f"falhou ({r.stderr.strip()[-200:]})"))
+        except Exception as e:
+            print(f"{nota.stem}: não atualizada ({e})", file=sys.stderr)
+
+
 def main():
     ap = argparse.ArgumentParser(description="Plano do dia por subtópico.")
     ap.add_argument("--data", help="AAAA-MM-DD (padrão: hoje)")
@@ -2585,6 +2778,8 @@ def main():
         diagnostico(a.diag, hoje)
         return
     p = plano(hoje, refazer=a.refazer)
+    if not a.texto and hoje == date.today():
+        atualizar_paineis(hoje)
     if a.texto:
         print(render_texto(p))
         return

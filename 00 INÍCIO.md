@@ -2,7 +2,7 @@
 tipo: painel
 cssclasses:
   - inicio
-atualizado: 2026-11-06
+atualizado: 2026-11-14
 ---
 
 # 00 INÍCIO
@@ -53,6 +53,53 @@ const q14 = dias(14).map((k) => `<div class="nx-dia ${porDia[k]?.t ? "cheio" : "
 el(`<div class="nx-seq"><div class="nx-rot">Últimos 14 dias</div><div class="nx-dias">${q14}</div></div>`);
 ```
 
+## Meta da semana
+
+```dataviewjs
+// Meta da semana do cofre (14/11/2026, no lugar da meta do Guruja): lê o bloco json de Painel/Fechamento da semana
+// (meta_semana, gravada por PY/fechamento-semana.py) e soma o Questoes/Diario da semana corrente por `bloco`.
+const iso = (d) => d.toFormat ? d.toFormat("yyyy-MM-dd") : String(d).slice(0, 10);
+const hojeD = dv.date("today");
+const seg = hojeD.minus({ days: hojeD.weekday - 1 });
+const dom = seg.plus({ days: 6 });
+let ms = null, inicio = "";
+try {
+  const txt = await dv.io.load("Painel/Fechamento da semana.md");
+  const dados = JSON.parse((txt.match(/```json\n([\s\S]*?)\n```/) || [])[1]);
+  ms = dados.meta_semana; inicio = dados.semana_inicio;
+} catch (e) {}
+if (!ms) {
+  dv.paragraph("Sem meta gravada. Rode o [[Fechamento da semana]] (botão 📊 no topo).");
+} else {
+  const feito = {};
+  let total = 0;
+  for (const p of dv.pages('"Questoes/Diario"').where((p) => p.tipo === "caderno" && p.data)) {
+    const k = iso(p.data);
+    if (k < iso(seg) || k > iso(dom)) continue;
+    const q = Number(p.total) || 0;
+    feito[p.bloco] = (feito[p.bloco] || 0) + q; total += q;
+  }
+  const pct = ms.total ? Math.round((100 * total) / ms.total) : 0;
+  const diaSem = hojeD.weekday; // 1 = segunda
+  const esperado = Math.round((ms.total * Math.min(diaSem, 6)) / 6);
+  const aviso = inicio === iso(seg) ? "" : inicio > iso(seg)
+    ? ` · meta calculada para a semana de ${inicio.slice(8)}/${inicio.slice(5, 7)}, usada aqui como referência`
+    : " · fechamento de semana anterior: rode o 📊 Fechamento da semana";
+  const el = (html) => { const d = dv.el("div", ""); d.innerHTML = html; return d; };
+  el(`<div class="nx-cards">
+<div class="nx-card"><div class="nx-num ${total < esperado ? "alerta" : ""}">${total} / ${ms.total}</div><div class="nx-rot">Questões na semana · ${pct}%</div></div>
+<div class="nx-card"><div class="nx-num">${esperado}</div><div class="nx-rot">Esperado até hoje</div></div>
+<div class="nx-card"><div class="nx-num">${ms.novos}</div><div class="nx-rot">Headings novos na meta</div></div>
+<div class="nx-card"><div class="nx-num">${Math.max(0, Math.ceil((ms.total - total) / Math.max(1, 7 - diaSem)))}</div><div class="nx-rot">Por dia para fechar</div></div>
+</div>`);
+  const linhas = Object.entries(ms.blocos).filter(([, m]) => m.questoes > 0)
+    .map(([b, m]) => [b, feito[b] || 0, m.questoes, (feito[b] || 0) - m.questoes, m.novos || "—", `${m.treinados} de ${m.headings}`])
+    .sort((a, b) => a[3] - b[3]);
+  dv.paragraph(`Semana de ${seg.toFormat("dd/MM")} a ${dom.toFormat("dd/MM")}${aviso}. Mais atrasado primeiro; critério em [[Fechamento da semana#Meta da semana]].`);
+  dv.table(["Bloco", "Feitas", "Meta", "Saldo", "Headings novos", "Cobertura da /aula"], linhas);
+}
+```
+
 ## Hoje
 
 ```dataviewjs
@@ -91,7 +138,7 @@ Uma ferramenta por momento (desde 03/11/2026):
 | --- | --- | --- |
 | 1 | Revisar o que errei ontem (S1 em texto) e o que ficou devendo | `/revisao` |
 | 2 | Cada slot da tabela acima, na ordem e no tempo do plano | `/slot` · [[Plano do dia]] |
-| 3 | Atividade do Guruja da semana no TEC; erro entra na hora | [[Meta Guruja]] · `/tec-erros` (no Mac) |
+| 3 | Caderno do TEC no assunto que o plano indicou (chip **TEC**); erro entra na hora | [[Plano do dia]] · `/tec-erros` (no Mac) |
 | 4 | Fechar o dia: cadernos do TEC no Diario | `/importar-tec` (no Mac) |
 | Domingo | Simulado, correção e balanço da semana | [[Fechamento da semana]] |
 

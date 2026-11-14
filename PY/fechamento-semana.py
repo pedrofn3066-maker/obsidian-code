@@ -282,6 +282,50 @@ def tabela_slots(seg, rodizios, por_bloco, notas):
     return "\n".join(linhas)
 
 
+SEMANAS_RITMO = 4      # semanas de Diario que dão o ritmo (questões por minuto de grade)
+NOVOS_POR_SLOT = 2     # headings de primeiro treino por slot de 90 min (o plano reserva essa vaga em "Completar o slot")
+
+
+def meta_semana(seg, rodizios, hoje):
+    """Meta da semana do cofre (desde 14/11/2026, no lugar da meta do Guruja): por bloco, os minutos que a
+    grade dá, as questões que cabem neles no ritmo das últimas semanas e os headings de primeiro treino."""
+    semana = (seg - pd.inicio_ciclo(seg)).days // 7 + 1
+    grade = pd.ler_grade()
+    minutos, stems_bloco = {b: 0 for b in PONTOS}, {b: set() for b in PONTOS}
+    for dia in pd.DIAS:
+        for slot, mins, rot in grade.get(dia, []):
+            if pd.especial(rot):
+                continue
+            pares, _ = pd.resolver(rot, semana)
+            escolha = rodizios.get(pd.chave(rot))
+            if escolha:
+                pares = [tuple(x) for x in escolha["escolha"]]
+            bs = [NOTA_BLOCO[s] for s, _ in pares or [] if s in NOTA_BLOCO]
+            for b in set(bs):  # slot de duas matérias divide o tempo entre os blocos
+                minutos[b] += (mins or 0) * bs.count(b) / len(bs)
+            for s, _ in pares or []:
+                if s in NOTA_BLOCO:
+                    stems_bloco[NOTA_BLOCO[s]].add(s)
+    ini = hoje - timedelta(days=7 * SEMANAS_RITMO - 1)
+    feitas = sum(c.total for c in pd.ler_cadernos() if c.total and ini <= c.data <= hoje)
+    total_min = sum(minutos.values())
+    ritmo = feitas / (SEMANAS_RITMO * total_min) if total_min else 0
+    blocos = {}
+    for b in PONTOS:
+        trein = tot = 0
+        for stem, bl in NOTA_BLOCO.items():
+            if bl == b and pd.existe_nota(stem):
+                a, n = pd.cobertura_aula(stem, hoje)
+                trein, tot = trein + a, tot + n
+        sem = tot - trein
+        blocos[b] = {"min": round(minutos[b]), "questoes": int(round(minutos[b] * ritmo / 5.0) * 5),
+                     "treinados": trein, "headings": tot,
+                     "novos": min(sem, round(minutos[b] / 90 * NOVOS_POR_SLOT))}
+    return {"ritmo": round(ritmo, 3), "base_questoes": feitas, "semanas": SEMANAS_RITMO,
+            "total": sum(v["questoes"] for v in blocos.values()),
+            "novos": sum(v["novos"] for v in blocos.values()), "blocos": blocos}
+
+
 def montar(hoje, seg):
     cads, blocos, por_bloco, notas, reforco, avisos, media = calcular(hoje)
     antigo = ler_antigo()
@@ -290,6 +334,7 @@ def montar(hoje, seg):
     dados = {"versao": 1, "semana_inicio": seg.isoformat(), "gerado_em": hoje.isoformat(),
              "janela_dias": JANELA, "meta": META, "top": top, "blocos": blocos, "notas": notas,
              "rodizios": rodizios, "historico_rodizios": historico}
+    ms = dados["meta_semana"] = meta_semana(seg, rodizios, hoje)
 
     L = ["---", "tipo: fechamento", f"semana_inicio: {seg.isoformat()}", f"gerado_em: {hoje.isoformat()}", "---",
          "# Fechamento da semana", "", BOTOES, "",
@@ -310,6 +355,19 @@ def montar(hoje, seg):
     for b in blocos:
         L.append(f"| {b['posicao']} | {b['bloco']} | {b['pontos']} | {b['questoes']} | {b['cadernos']} | "
                  f"{selo(b['acerto_bruto'])} | {pct(b['acerto'])} | {num(b['ganho'])} | {b['amostra']} |")
+    L += ["", "## Meta da semana", "",
+          f"A meta do cofre para a semana de {seg.strftime('%d/%m')} (substitui a meta do Guruja desde 14/11/2026): "
+          f"**{ms['total']} questões** e **{ms['novos']} headings de primeiro treino**. Questões = minutos que a "
+          f"grade dá ao bloco × o seu ritmo das últimas {ms['semanas']} semanas ({ms['base_questoes']} questões, "
+          f"{num(ms['ritmo'])} por minuto de slot); contam cadernos do TEC e itens da /aula. Headings novos = "
+          f"{NOVOS_POR_SLOT} por slot de 90 min, tirados dos que têm texto e nunca foram treinados (o [[Plano do dia]] "
+          "os traz em *Completar o slot*). O feito × meta aparece ao vivo no [[00 INÍCIO]].", "",
+          "| Bloco | Minutos na grade | Meta de questões | Headings novos | Cobertura da /aula (treinados de com texto) |",
+          "| --- | --- | --- | --- | --- |"]
+    for b in blocos:
+        m = ms["blocos"][b["bloco"]]
+        cob = f"{m['treinados']} de {m['headings']}" + (f" ({m['treinados'] / m['headings']:.0%})" if m["headings"] else "")
+        L.append(f"| {b['bloco']} | {m['min'] or 'sem slot'} | {m['questoes'] or '—'} | {m['novos'] or '—'} | {cob} |")
     L += ["", f"**Prioridade da semana:** {', '.join(f'{i}. {b}' for i, b in enumerate(top, 1))}.", "",
           "## Slots da semana", "",
           "`#` é a posição do bloco no ranking. Rodízios de S5 mostram a matéria escolhida.", "",

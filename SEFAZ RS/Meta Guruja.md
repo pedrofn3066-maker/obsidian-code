@@ -1,14 +1,18 @@
 ---
 tipo: meta-guruja
+ativa: não
 meta: Meta 4
 captura: inbox/guruja-meta-20261110-1009.md
 inicio: 2026-11-10
 fim: 2026-11-16
 feitas: 1, 12, 18
-atualizado: 2026-11-10
+atualizado: 2026-11-14
 ---
 
 # Meta Guruja
+
+> [!warning] Desligada em 14/11/2026
+> O Pedro saiu do Guruja e estuda só pelo cofre. `ativa: não` no frontmatter faz o [[Plano do dia]] ignorar esta nota; nada foi apagado. A meta da semana agora é a do [[Fechamento da semana]]. Para religar, troque para `ativa: sim`.
 
 Estado da meta semanal do Guruja que o [[Plano do dia]] (`PY/plano-dia.py`) lê. O plano põe cada atividade pendente no topo do slot em que ela cai (bloco **Meta Guruja**, com o caderno do TEC, o link e o tempo), e o que o cofre pede vem depois, no tempo que sobra.
 

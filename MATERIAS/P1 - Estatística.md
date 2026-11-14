@@ -147,6 +147,9 @@ Vale notar duas outras importantes relações:
 >   - **Polígono de Frequências:** gráfico em linha que liga os **pontos médios ($PM_i$)** das bases superiores dos retângulos do histograma, fechando nas pontas com duas classes fictícias de frequência $0$ (possui a **mesma área** do histograma).
 >   - **Ogiva (Polígono de Frequências Acumuladas):** representa frequências acumuladas ($f_{\text{ac}}$ ou $F_{\text{ac}}$); **diferente do polígono comum**, usa os <mark style="background:rgba(255,0,0,0.25)">**limites extremos** das classes</mark> no eixo horizontal (e não os pontos médios).
 > **Lastro:** Estratégia Concursos LDI Estatística, Aula 1 (Apresentação de Dados), p. 187–188 e 246–249.
+>
+> > [!example]- 📊 Gráfico: ogiva × polígono de frequências (exemplo ilustrativo, sem lastro)
+> > ![[Grafico - ogiva x poligono.excalidraw]]
 
 ## Medidas de Posição
 

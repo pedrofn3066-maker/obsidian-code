@@ -26,6 +26,36 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 14/11
+
+> [!calendar]- 📅 14/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 14/11 08:04 · Estatística · Treino de Distribuição de frequências pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — ogiva usa os limites das classes, não os pontos médios
+> > Sobre a **ogiva** de uma distribuição de frequências em classes, é **correto** afirmar que ela
+> >
+> > (A) representa frequências simples e liga os pontos médios das classes.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">representa frequências acumuladas e liga os pontos médios das classes, como o polígono de frequências.</mark>
+> > (C) é o mesmo que o histograma, com retângulos justapostos.
+> > (D) <mark style="background:#affad1">representa frequências acumuladas e usa os limites das classes no eixo horizontal, não os pontos médios.</mark>
+> > (E) representa frequências relativas simples e usa os limites das classes.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A ==ogiva== é de frequência ==acumulada==, e o acumulado de uma classe só fica completo quando ela termina; por isso a ogiva é plotada nos ==limites das classes==. O ==ponto médio== é do **polígono de frequências** (simples). A B acertou a metade "acumulada" e trouxe do polígono o ponto médio.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Gráfico | Frequência | Eixo horizontal |
+> > > | --- | --- | --- |
+> > > | Polígono de frequências | simples | pontos médios |
+> > > | Ogiva | acumulada | limites das classes |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Uma metade certa (acumulada) e outra emprestada do polígono (ponto médio). Reincidência de 13/11.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Estatística#Distribuição de frequências]]
+> > > **Fonte:** `MATERIAS/P1 - Estatística.md:148`.
+
 ### 13/11
 
 > [!calendar]- 📅 13/11/2026 (1 dúvida · clique para expandir)
