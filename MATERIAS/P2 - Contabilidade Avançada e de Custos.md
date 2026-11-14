@@ -7952,7 +7952,7 @@ O PDF avisa que essa distinção é cobrada algumas vezes em concursos.
 
 ⚠️ Em alguns casos, custos essencialmente diretos podem ser classificados como indiretos, dependendo de alguns critérios, como, por exemplo, o baixo custo de alguns itens (seria muito difícil e custoso controlar diretamente tais custos). Ex.: Material de Embalagem de baixíssimo valor, apesar de ser na essência um custo direto; pode ser tratado como Custo Indireto.
 
-Para ser classificado como **Custo Direto,** um elemento de custo **não precisa, necessariamente, estar incorporado fisicamente ao produto**, basta que haja uma medição objetiva do seu consumo ou utilização. Ex.: mão de obra direta e energia.
+Para ser classificado como **Custo Direto,** um elemento de custo **não precisa, necessariamente, estar incorporado fisicamente ao produto**, basta que haja uma <mark style="background:rgba(255,0,0,0.25)">medição objetiva do seu consumo ou utilização</mark>. Ex.: mão de obra direta e energia.
 
 ⚠️ A classificação em fixo/variável e direto/indireto é própria de **custos**, não de despesas — mas bancas por vezes aplicam a mesma lógica a uma despesa. Ex.: o aluguel do espaço onde produtos já finalizados de várias linhas são expostos para venda é despesa fixa (não varia com o volume) e indireta (rateada entre os produtos expostos, não atribuída a um produto específico).
 

@@ -1126,11 +1126,20 @@ def metodo(acao, u, slot, hoje):
 
 def associar(unidades, pares, cadernos, hoje):
     alvo = set(pares)
+    alvo_stems = {s for s, _ in pares}
     for c in cadernos:
-        if c.data > hoje or not alvo & set(c.pares):
+        if c.data > hoje:
+            continue
+        exato = bool(alvo & set(c.pares))
+        # A /aula grava o heading exato: basta a mesma nota, mesmo que o slot leia só um segmento dela
+        # (ex.: slot de Custos = segmento da nota de Contabilidade Avançada; a nota (aula) vem sem segmento).
+        so_nota = c.origem == "aula" and bool(alvo_stems & {s for s, _ in c.pares})
+        if not (exato or so_nota):
             continue
         for texto, erro, pct in c.itens:
             melhor = unidade_do_heading(unidades, c.pares, texto) if c.origem == "aula" else None
+            if melhor is None and not exato:
+                continue  # heading da /aula fora do segmento do slot: não casa por semelhança de nome
             if melhor is None:
                 ms = 0.0
                 for u in unidades:

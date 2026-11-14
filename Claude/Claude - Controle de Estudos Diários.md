@@ -26,6 +26,9 @@ tags:
 > * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
 >   * **Assunto:** Local do transporte no IBS/CBS: carga na entrega ao destinatário, passageiros no início; momento no início (R4 da /revisao).
 >   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
+>   * **Assunto:** direto = medição objetiva por produto; variar com o volume é critério de variável (lote P4 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
 
 > [!calendar]- 📅 13/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]

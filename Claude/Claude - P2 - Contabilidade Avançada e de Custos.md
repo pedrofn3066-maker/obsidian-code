@@ -8,6 +8,21 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 14/11
+
+> [!question]- 14/11/2026 · P2 - Contabilidade Avançada e de Custos · direto = medição objetiva por produto; variar com o volume é critério de variável (análise enxuta do lote P4 da /slot S2)
+> **Explicação do Tutor:**
+> Os eixos são independentes. ==Direto== = há ==medição objetiva== do consumo por produto (não precisa estar fisicamente nele). ==Variável== = forte correlação com o volume, não proporção absoluta. Alternativa que define um eixo com o critério do outro está errada.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Eixo | Pergunta | Critério |
+> > | --- | --- | --- |
+> > | Direto × indireto | dá para medir por produto? | medição objetiva do consumo |
+> > | Fixo × variável | muda com o volume? | forte correlação, não proporção exata |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#3. Classificação dos Custos]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:7955` e :7967
+
 ### 12/11
 
 > [!question]- 12/11/2026 · Contabilidade Avançada · MEP: prejuízo da coligada além do investimento não vira provisão

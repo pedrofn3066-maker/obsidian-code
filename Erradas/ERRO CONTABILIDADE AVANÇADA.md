@@ -23,6 +23,36 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 14/11
+
+> [!calendar]- 📅 14/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 14/11 09:52 · Contabilidade de Custos · Treino de classificação dos custos pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — direto = medição objetiva por produto; variar com o volume é critério de variável
+> > Para que um elemento seja classificado como custo **direto**, é necessário que ele
+> >
+> > (A) esteja incorporado fisicamente ao produto, como a matéria-prima.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">varie de forma absolutamente proporcional ao volume produzido.</mark>
+> > (C) seja de valor relevante no custo total do produto.
+> > (D) seja contratado especificamente para uma única linha de produção.
+> > (E) <mark style="background:#affad1">tenha medição objetiva do seu consumo ou utilização por produto.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Direto × indireto responde a **quanto de cada produto**: é direto o custo cujo consumo se ==mede objetivamente por produto==, mesmo sem estar fisicamente nele (MOD, energia medida). **(B)** troca de eixo: variar com o volume é critério de **fixo × variável**, e nem lá precisa ser <span class="g-cond">absolutamente proporcional</span> (basta forte correlação).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Eixo | Pergunta | Critério |
+> > > | --- | --- | --- |
+> > > | Direto × indireto | dá para medir por produto? | medição objetiva do consumo |
+> > > | Fixo × variável | muda com o volume? | forte correlação, não proporção exata |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Contaminação entre eixos: a alternativa com o critério de variável (e ainda com 'absolutamente') para definir direto.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#3. Classificação dos Custos]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:7955` e :7967
+
 ### 12/11
 
 > [!calendar]- 📅 12/11/2026 (10 dúvidas · clique para expandir)
