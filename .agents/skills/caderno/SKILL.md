@@ -14,7 +14,9 @@ Vizinhos: a `/absorver-caderno` incorpora o caderno e extrai os pontos; a `/aula
 - **Cobertura:** o caderno acaba quando **toda** questão foi coberta por um item corrigido e registrado, ou descartada com motivo. É ela, não o placar, que diz se terminou.
 - **Questão leve:** a mesma cobrança da questão do TEC, com menos leitura. Não é cópia: é a questão destrinchada até sobrar o que testa o ponto.
 
-Reaproveita, sem repetir aqui: **níveis, estilo FCC, regra do endereço, layout e resposta com confiança** são o Passo 4 de `.agents/skills/aula/SKILL.md`; **correção** é o Passo 5 de lá; **registro** é o `.agents/skills/aula/registro.md`, com `Lote` = `CD1`, `CD2`… (numerados pelo dia) e a coluna `Questão`. Leia os três antes do primeiro lote.
+Reaproveita, sem repetir aqui: **níveis, estilo FCC, regra do endereço, layout e resposta com confiança** são o Passo 4 de `.agents/skills/aula/SKILL.md`; **correção** é o Passo 5 de lá; **registro** é o `.agents/skills/aula/registro.md`, (um comando por lote, `PY/aula-registrar.py`), com `Lote` = `CD1`, `CD2`… (numerados pelo dia), `origem` = `/caderno` e o campo `questao`.
+
+**Economia de leitura.** Antes do primeiro lote, e só uma vez na sessão: `grep -n '^## Passo' .agents/skills/aula/SKILL.md` e leia com `offset`/`limit` só os Passos 4 e 5, mais o `registro.md`. O mapa do Passo 1 vale para a sessão inteira: marque você mesmo as questões cobertas e só rode o `caderno-mapa.py` de novo ao fechar.
 
 ## Passo 0 — escolher o caderno
 
@@ -60,7 +62,7 @@ Feche o lote com a linha de resposta com confiança do Passo 4 da `/aula`, com `
 
 Na ordem fixa do Passo 5 da `/aula`: primeiro o registro, sem texto; depois uma mensagem só de texto com a correção item por item, a tabela parcial, o placar e, por último, a **📍 Leitura**. Nunca `AskUserQuestion` na vez da correção.
 
-**Registro:** `registro.md`. Cada linha leva na coluna `Questão` a chave que o `caderno-mapa.py` mostra (`<idCaderno>:Q<n>`; no combinado, `108013354:Q3, 108013354:Q7`). O heading é o mais específico do cofre onde o ponto está escrito.
+**Registro:** `registro.md`. Cada item leva no campo `questao` a chave que o `caderno-mapa.py` mostra (`<idCaderno>:Q<n>`; no combinado, `108013354:Q3, 108013354:Q7`). O heading é o mais específico do cofre onde o ponto está escrito.
 
 **📍 Leitura** (o insight do lote, sempre, em até 4 linhas):
 - **Padrão:** o que os erros têm em comum (termo trocado, contaminação de outra regra, número, leitura apressada), as ilusões de saber (`!` errado) e os chutes certos (`?` certo).
@@ -78,7 +80,7 @@ O que volta (erro ou chute) ocupa **1 lugar** do próximo lote; o resto são que
 - **Cobertura:** `x de N questões`.
 - **Próximo passo** em texto, com a recomendação primeiro: o próximo lote (já descrito), trocar de assunto, ou fechar.
 
-**Concluído** quando o log tem uma linha por item com a chave na coluna `Questão`, cada errado tem a entrada no caderno de erros e o grifo, e a Leitura saiu com o tamanho e o nível do próximo lote.
+**Concluído** quando o script de registro rodou sem `ERRO`, cada item levou a chave em `questao`, e a Leitura saiu com o tamanho e o nível do próximo lote.
 
 ## Passo 4 — fechar
 

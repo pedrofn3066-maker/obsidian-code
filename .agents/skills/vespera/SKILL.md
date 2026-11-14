@@ -41,11 +41,11 @@ O lastro é **enxuto**: para cada item leia só a linha da nota e o dispositivo 
 
 ## Passo 3 — corrigir e registrar
 
-**Correção primeiro, ferramentas depois** (Passo 5 da `/aula`): a primeira saída depois da resposta é o texto da correção, antes de qualquer Read, Bash, Edit ou pergunta clicável. Curta: acertou, uma linha; errou, **conceito** em uma frase, `X → Y` e a pegadinha. Sem relatório parcial longo: só o placar da rodada (`3 de 5`) e quais matérias falharam.
+**Ordem fixa do Passo 5 da `/aula`:** primeiro o registro (um comando, sem escrever nada antes); depois uma mensagem de texto puro com a correção, sem ferramenta nem pergunta clicável. Curta: acertou, uma linha; errou, **conceito** em uma frase, `X → Y` e a pegadinha. Sem relatório parcial longo: só o placar da rodada (`3 de 5`) e quais matérias falharam.
 
-Só depois, **sem pedir**, o registro do `registro.md`: log (`Lote` = `V1`…, com `Conf`), errados no caderno e `python3 PY/aula-diario.py`. Não rode `revisao-vespera.py` (sem a pasta de véspera ele não tem o que atualizar). Se ele disser "não lembro desse conceito", dê 3 linhas no máximo, marque o item como `errada` e indique `/aula` para depois: véspera não é lugar de aula longa.
+O registro é o do `registro.md` (um comando, `PY/aula-registrar.py`), **sem pedir**, com `Lote` = `V1`… e `origem` = `/vespera`. Não rode `revisao-vespera.py` (sem a pasta de véspera ele não tem o que atualizar). Se ele disser "não lembro desse conceito", dê 3 linhas no máximo, marque o item como `errada` e indique `/aula` para depois: véspera não é lugar de aula longa.
 
-**Concluído** quando o log tem uma linha por item da rodada e cada errado tem entrada no caderno.
+**Concluído** quando o script de registro rodou sem `ERRO` e a correção saiu em texto puro.
 
 ## Passo 4 — repetir ou fechar
 

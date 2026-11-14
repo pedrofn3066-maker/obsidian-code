@@ -10,7 +10,9 @@ Paths relativos à raiz do cofre (`nexus/`). A `/aula` ensina o ponto que o Pedr
 
 **Palavras-guia: S1 primeiro, alicerce depois.** O que ele errou e mexeu **ontem** vem antes de tudo (é o S1, aqui no chat, sem abrir o HTML). Depois, entre dois pontos críticos da fila, vai primeiro o **alicerce**: o que sustenta os headings seguintes da matéria. Compreensão antes de decoreba: ponto que ele não entende não ganha item de memória, ganha 3 linhas e vai para a `/aula`.
 
-Reaproveita em vez de repetir: **estilo FCC, regra do endereço, ângulo, confiança (`!` certeza, `?` chute) e correção** são os Passos 4 e 5 de `.agents/skills/aula/SKILL.md` (leia esses dois antes da primeira rodada). **Registro** é o `.agents/skills/aula/registro.md`, com `Lote` = `R1`, `R2`… (o simulado também usa `R`).
+Reaproveita em vez de repetir: **estilo FCC, regra do endereço, ângulo, confiança (`!` certeza, `?` chute) e correção** são os Passos 4 e 5 de `.agents/skills/aula/SKILL.md`. **Registro** é o `.agents/skills/aula/registro.md` (um comando por rodada, `PY/aula-registrar.py`), com `Lote` = `R1`, `R2`… (o simulado também usa `R`) e `origem` = `/revisao S1` ou `/revisao`.
+
+**Economia de leitura.** Antes da primeira rodada, e só uma vez na sessão: `grep -n '^## Passo' .agents/skills/aula/SKILL.md` e leia com `offset`/`limit` só os Passos 4 e 5, mais o `registro.md`. Rode `revisao-fila.py` uma vez; entre rodadas, reaproveite o painel já lido (o que errou na rodada volta pelo que você já sabe dela).
 
 **Molde de resposta (Tab):** diferente da linha única da `/aula`, toda rodada da `/revisao` termina com `Responda um por linha (! certeza, ? chute):` seguido, nas **últimas linhas da mensagem**, **só dos identificadores das questões da rodada na ordem em que saíram, um por linha, sem letras e sem `X`** (para o `Tab` do chat preencher o molde direto):
 
@@ -63,15 +65,13 @@ Ponto **nunca visto** (sem log na `/aula` e sem caderno) não entra: diga quais 
 
 ## Passo 3 — corrigir e registrar (vale para o S1 e para cada rodada)
 
-Correção primeiro, ferramentas depois (Passo 5 da `/aula`): a primeira saída depois da resposta é o texto da correção. Curta: acertou, uma linha; errou, **conceito** em uma frase, `X → Y` e a pegadinha. Destaque **certeza e errou** e **chute e acertou**. Só o placar (`3 de 5`) e as matérias que falharam; no simulado, placar por matéria e tempo médio por item.
+Ordem fixa do Passo 5 da `/aula`: primeiro o registro (`registro.md`, um comando, sem escrever nada antes); depois **uma mensagem de texto puro**, sem ferramenta nem `AskUserQuestion`, com a correção. Curta: acertou, uma linha; errou, **conceito** em uma frase, `X → Y` e a pegadinha. Destaque **certeza e errou** e **chute e acertou**. Só o placar (`3 de 5`) e as matérias que falharam; no simulado, placar por matéria e tempo médio por item. Itens da `/revisao` contam como questões feitas.
 
-Depois, sem pedir, o registro do `registro.md` (log, errados no caderno, grifo vermelho, `python3 PY/aula-diario.py`). Itens da `/revisao` contam como questões feitas.
-
-**Concluído** quando o log tem uma linha por item e cada errado tem entrada no caderno.
+**Concluído** quando o script de registro rodou sem `ERRO` e a correção saiu em texto puro.
 
 ## Passo 4 — repetir ou fechar
 
-Sobrou tempo: ofereça **outra rodada** da fila (recomendada), com a fila refeita (o que errou volta em outro ângulo), ou **fechar**. Ao fechar, ficha curta: placar total e por matéria, até 10 conceitos que ainda falharam (`[[Nota#Heading]]` + a regra em uma frase), o que ficou dominado, e **uma ação para amanhã** (ex.: `/aula` nos pontos nunca vistos ou nos que ele não compreendeu).
+Sobrou tempo: ofereça **outra rodada** da fila (recomendada; o que errou volta em outro ângulo), ou **fechar**. Ao fechar, ficha curta: placar total e por matéria, até 10 conceitos que ainda falharam (`[[Nota#Heading]]` + a regra em uma frase), o que ficou dominado, e **uma ação para amanhã** (ex.: `/aula` nos pontos nunca vistos ou nos que ele não compreendeu).
 
 ## Regras
 

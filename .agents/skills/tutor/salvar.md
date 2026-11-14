@@ -65,7 +65,7 @@ Callout externo recolhido, blocos irmãos de 2º nível separados por uma linha 
 ```
 
 - **📜 Texto literal** entra quando a banca cobra literalidade. Norma pode ir literal; site e doutrina, não: resuma e cite a URL.
-- **Grifos:** classes `g-prazo`, `g-cond`, `g-comp`, `g-num` e `<mark style="background:#fff88f">` no núcleo, conforme a tabela de cores de `.claude/skills/tirar-duvida/SKILL.md`. Expressão mínima, nunca atravessando linha. Se metade da resposta ficou colorida, corte.
+- **Grifos:** classes `g-prazo`, `g-cond`, `g-comp`, `g-num` e `<mark style="background:#fff88f">` no núcleo, conforme a tabela de cores de `.agents/skills/tirar-duvida/layout.md`. Expressão mínima, nunca atravessando linha. Se metade da resposta ficou colorida, corte.
 - Linha sem pontes verificadas (Passo 4) não entra em **🔗 Na matéria**. Use "não está no cofre" ou omita a linha.
 - Wikilink no formato curto (`[[P1 - Direito Financeiro#Heading]]`), sem prefixo de pasta.
 - Callout recolhível é `[!tipo]-` (traço colado no `]`). Escrever por concatenação de string é onde nasce o `[!tipo]-]`.

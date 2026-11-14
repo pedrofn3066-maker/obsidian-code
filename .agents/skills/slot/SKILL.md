@@ -10,7 +10,9 @@ Paths relativos à raiz do cofre (`nexus/`). O `PY/plano-dia.py` já escolheu, p
 
 Vizinhos: a `/aula` treina o trecho que o Pedro escolhe; a `/revisao` puxa das filas o que ficou devendo, misturando matérias; a `/slot` segue o roteiro do slot, na ordem e no tempo do plano.
 
-Reaproveita em vez de repetir. Antes do primeiro item, leia em `.agents/skills/aula/SKILL.md` os Passos 0 (território), 2, 4 e 5; em `.agents/skills/revisao/SKILL.md`, o Passo 2. **Registro** é o `.agents/skills/aula/registro.md`, com `Lote` = `P1`, `P2`… numerados pelo dia todo (o `S` já é nome de slot).
+Reaproveita em vez de repetir. Antes do primeiro item, e só uma vez na sessão: `grep -n '^## Passo' .agents/skills/aula/SKILL.md .agents/skills/revisao/SKILL.md` e leia com `offset`/`limit` só os Passos 0 (território), 2, 4 e 5 da `/aula` e o Passo 2 da `/revisao`. **Registro** é o `.agents/skills/aula/registro.md` (um comando por lote, `PY/aula-registrar.py`), com `Lote` = `P1`, `P2`… numerados pelo dia todo (o `S` já é nome de slot) e `origem` = `/slot <slot>`.
+
+**Economia de leitura.** A saída do `plano-dia.py --texto` do Passo 0 vale para o slot inteiro: só rode de novo para conferir o ✓ ao fechar cada item. Fila e `risco-heading.py`: uma vez por item.
 
 ## Passo 0 — escolher o slot
 
@@ -24,8 +26,8 @@ Reaproveita em vez de repetir. Antes do primeiro item, leia em `.agents/skills/a
 Monte uma tabela curta: ação, tópico `→` heading, motivo, faixa `⏱` e ✓. Regras:
 - Item já ✓ sai da lista.
 - **Ler** (heading sem texto) fica fora: diga em uma linha que é leitura de material (`/absorver-pdf`), não item de chat.
-- **Completar o slot** (desde 14/11/2026, quando o Pedro saiu do Guruja) entra na lista, depois de *Fazer questões* e *Revisar*: são os headings da matéria com conceito vencido na fila da `/aula` e os headings com texto que nunca foram treinados, que o plano põe no tempo que sobra. Sem essa parte o slot de LTE ficava com 12 a 36 min de 85.
-- **Meta Guruja** não existe mais no plano (`ativa: não` em `SEFAZ RS/Meta Guruja.md`). Os cadernos dela que já estão em `Questoes/Cadernos/` continuam valendo pela `/caderno`.
+- **Completar o slot** entra na lista, depois de *Fazer questões* e *Revisar*: são os headings da matéria com conceito vencido na fila da `/aula` e os headings com texto que nunca foram treinados, que o plano põe no tempo que sobra.
+- **Meta Guruja** não existe mais no plano; os cadernos dela em `Questoes/Cadernos/` são da `/caderno`.
 - Item "se sobrar tempo" vai para o fim.
 
 **Concluído** quando a lista tem todo item pendente de *Fazer questões* e *Revisar* do slot, com o heading que o plano casou.
@@ -34,7 +36,7 @@ Monte uma tabela curta: ação, tópico `→` heading, motivo, faixa `⏱` e ✓
 
 Para cada item, na ordem do plano, monte o **território** (Passo 0 da `/aula`) a partir do heading do item. É ele que evita gastar o item inteiro no primeiro sub-heading.
 
-**Onde parou (desde 03/11/2026).** O plano copia, no item ou no topo do slot, o "Próxima sessão" da `Agenda.md` que cita aquele heading. Quando houver, o item **começa por ali**: os pontos que a Agenda manda abrir primeiro entram no 1º lote, e os "ainda sem treino" dela entram no alvo antes dos sem sinal. Linha marcada "confira" (mais de 14 dias): use só o que a fila ainda confirma.
+**Onde parou.** O plano copia, no item ou no topo do slot, o "Próxima sessão" da `Agenda.md` que cita aquele heading. Quando houver, o item **começa por ali**: os pontos que a Agenda manda abrir primeiro entram no 1º lote, e os "ainda sem treino" dela entram no alvo antes dos sem sinal. Linha marcada "confira" (mais de 14 dias): use só o que a fila ainda confirma.
 
 **Fazer questões** (lido e nunca testado, ou reescrito depois do último teste). É o teste do que foi escrito, sem aula antes:
 - Alvo pelo Passo 2 da `/aula`, espalhado pelos sub-headings do território: cada lote vai a um sub-heading diferente, de `dom` mais baixo e sem item no log primeiro.
@@ -43,7 +45,7 @@ Para cada item, na ordem do plano, monte o **território** (Passo 0 da `/aula`) 
 
 **Completar o slot** (linhas depois de *Revisar*). Cada linha é um heading e tem a própria faixa `⏱`:
 - **"N conceito(s) da /aula vencido(s)":** rode `python3 PY/aula-fila.py "<nota>" "<heading>"` e faça rodadas de 5 só com esses conceitos, no ângulo sugerido, ilusões de saber primeiro (Passo 2 da `/revisao`). Uns 2 min por conceito; o que não couber na faixa fica para o próximo slot da matéria.
-- **"tem texto e nunca foi treinado":** é o primeiro treino do heading. Pré-teste de 1 pergunta (Passo 0 da `/aula`), 3 linhas do que o trecho diz e um lote iniciante de 3; acertou, mais um intermediário. É o que faz a cobertura da nota avançar e conta para os **headings novos** da meta da semana (`Painel/Fechamento da semana.md`).
+- **"tem texto e nunca foi treinado":** é o primeiro treino do heading. Pré-teste de 1 pergunta (Passo 3 da `/aula`), 3 linhas do que o trecho diz e um lote iniciante de 3; acertou, mais um intermediário. É o que faz a cobertura da nota avançar e conta para os **headings novos** da meta da semana (`Painel/Fechamento da semana.md`).
 - A linha ganha ✓ quando o heading tem item no log de hoje.
 
 **Revisar** (erro recente, agenda vencida ou esquecimento). A linha **como** do plano diz o remédio:
@@ -56,11 +58,11 @@ Para cada item, na ordem do plano, monte o **território** (Passo 0 da `/aula`) 
 ## Passo 3 — corrigir, registrar, conferir o ✓
 
 - **Correção:** Passo 5 da `/aula`, com a ordem fixa (registro primeiro, sem texto; depois uma mensagem de texto puro com a correção, a tabela, o placar e a pergunta do próximo passo em texto). Nunca `AskUserQuestion` na vez da correção.
-- **Registro:** `registro.md`, cada linha no heading mais específico do território.
+- **Registro:** `registro.md` (um comando), cada linha no heading mais específico do território.
 - **✓:** ao fechar o item, rode de novo `python3 PY/plano-dia.py --texto` e confira o ✓ dele. Se não veio (conceitos gravados num vizinho fora do heading do item), diga e lembre que a caixinha manual do HTML resolve.
 - **Próximo passo** em texto, com a recomendação primeiro: outro lote neste item (se sobrou orçamento ou houve erro), o próximo item do slot, ou fechar o slot.
 
-**Concluído** quando o log tem uma linha por item feito e o ✓ do item foi conferido.
+**Concluído** quando o script de registro rodou sem `ERRO` e o ✓ do item foi conferido.
 
 ## Passo 4 — fechar o slot
 

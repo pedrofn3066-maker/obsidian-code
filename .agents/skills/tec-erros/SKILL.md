@@ -2,7 +2,7 @@
 name: tec-erros
 description: Lê o JSON de questões erradas do TEC (extraído pelo bookmarklet ou por PY/tec-erradas.py) e registra cada erro em Erradas/ERRO <matéria>.md, no mesmo formato rico que o /tirar-duvida usa em "💭 Dúvidas respondidas"
 ---
-Transforma o JSON de questões erradas (enunciado, alternativas, gabarito, comentário) em entradas na seção `## 💭 Dúvidas respondidas` de `Erradas/ERRO <matéria>.md` — **mesmo layout, formatação e regras do `/tirar-duvida`** (veja `.claude/skills/tirar-duvida/SKILL.md`, seção "Layout"). Não é um formato novo: é o mesmo, alimentado por um JSON em vez de dúvida colada.
+Transforma o JSON de questões erradas (enunciado, alternativas, gabarito, comentário) em entradas na seção `## 💭 Dúvidas respondidas` de `Erradas/ERRO <matéria>.md` — **mesmo layout, formatação e regras do `/tirar-duvida`** (veja `.agents/skills/tirar-duvida/layout.md`). Não é um formato novo: é o mesmo, alimentado por um JSON em vez de dúvida colada.
 
 ## Passo 0 — achar o JSON
 
@@ -26,7 +26,7 @@ Cada questão processada fica identificável pelo `idQuestao` dentro do `#` da l
 
 ## Passo 3 — escrever cada entrada nova, no layout do `/tirar-duvida`
 
-Siga **exatamente** a seção "Layout" de `.claude/skills/tirar-duvida/SKILL.md`: título `dd/mm hh:mm · matéria · banca (prova) — tema`, alternativas com `<mark>` verde no gabarito e vermelho na marcada, linha `**Marquei:** 🟥 X · **Gabarito:** 🟩 Y`, `[!success]` com núcleo em amarelo e grifos semânticos (`g-prazo`/`g-cond`/`g-comp`/`g-num`), e os blocos opcionais (`🧩 Quadro`, `⚠️ Pegadinha`, `💡 Macete`, `📜 Texto literal`, `🔗 Na matéria`) **só quando têm conteúdo de verdade** — não force todos em toda questão.
+Siga **exatamente** `.agents/skills/tirar-duvida/layout.md` (leia só esse arquivo, não o `SKILL.md` de lá): título `dd/mm hh:mm · matéria · banca (prova) — tema`, alternativas com `<mark>` verde no gabarito e vermelho na marcada, linha `**Marquei:** 🟥 X · **Gabarito:** 🟩 Y`, `[!success]` com núcleo em amarelo e grifos semânticos (`g-prazo`/`g-cond`/`g-comp`/`g-num`), e os blocos opcionais (`🧩 Quadro`, `⚠️ Pegadinha`, `💡 Macete`, `📜 Texto literal`, `🔗 Na matéria`) **só quando têm conteúdo de verdade** — não force todos em toda questão.
 
 Adaptações específicas pra essa origem (JSON, não dúvida colada):
 
