@@ -23,6 +23,54 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Legislação Tributária Estadual (RS)#- Lei Complementar nº 87/96]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:4762`
 
+> [!question]- 14/11/2026 · P2 - Legislação Tributária Estadual (RS) · quórum de presença e de votação (análise enxuta do lote P8 da /slot S3)
+> **Explicação do Tutor:**
+> Na prova, leia o art. 11 em duas camadas: presença (2/3 dos membros) e votação (==maioria simples==).
+> O Presidente do CBPT não vota como os demais: só ==desempata==.
+> Se a alternativa juntar 2/3 com maioria absoluta, está errada.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ponto | Regra | O que a banca troca |
+> > | --- | --- | --- |
+> > | Presença | dois terços dos membros | metade, três quintos, qualquer número |
+> > | Deliberação | maioria simples | maioria absoluta |
+> > | Presidente | só voto de desempate | voto comum, como os demais |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 15.576/20: Conselho de Boas Práticas Tributárias e acordos setoriais (arts. 7º a 19)]] — nota:5866 · PDF (RS Lei 15.576-2020 Boas Praticas e Nos Conformes (texto original), p. 6)
+
+> [!question]- 14/11/2026 · P2 - Legislação Tributária Estadual (RS) · base de comparação do incremento (análise enxuta do lote P8 da /slot S3)
+> **Explicação do Tutor:**
+> Guarde a imagem: dois blocos de 12 meses, o atual e o de trás (13º ao 24º).
+> Correção pelo ==IPCA== e compensação do ==PIB==; apuração trimestral pela Receita.
+> A faixa do Anexo Único só define quanto se distribui no trimestre.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ponto | Regra |
+> > | --- | --- |
+> > | Periodicidade | trimestral, pela Receita Estadual |
+> > | Janela comparada | últimos 12 meses × 12 meses anteriores a eles (13º ao 24º) |
+> > | Atualização | IPCA, compensadas as variações do PIB |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 14.020/12: Cidadania Fiscal, Receita Certa e Devolve-ICMS]] — nota:6169 · PDF (RS Lei 14.020-2012 Cidadania Fiscal (consolidada fev-2021), p. 3)
+
+> [!question]- 14/11/2026 · P2 - Legislação Tributária Estadual (RS) · contrapartidas e nada além (análise enxuta do lote P9 da /slot S3)
+> **Explicação do Tutor:**
+> Gravou? A nota de conformidade é moeda de troca (==contrapartida==), não de castigo.
+> Se a alternativa disser que a categoria B ou D piora a multa ou direciona fiscalização, está errada.
+> As contrapartidas ainda podem ser graduadas pelo tempo na categoria e suspensas pela Receita.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | A classificação serve para | A classificação NÃO serve para |
+> > | --- | --- |
+> > | conceder contrapartidas (art. 31) | agravar multa ou escolher quem fiscalizar |
+> > | contrapartidas graduáveis pelo tempo na categoria (art. 29) | definir regime de tributação |
+> > | contrapartidas reduzidas ou suspensas (art. 30) | dispensar obrigações acessórias |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 15.576/20: Programa Nos Conformes RS (arts. 20 a 32)]] — nota:6038 · PDF (RS Lei 15.576-2020 Boas Praticas e Nos Conformes (texto original), p. 10)
+
 ### 13/11
 
 > [!question]- 13/11/2026 · P2 - Legislação Tributária Estadual (RS) · Impugnação em 30 dias da notificação; recurso voluntário em 15 da intimação (lote 6 da /aula das ilusões de saber)

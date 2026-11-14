@@ -20,6 +20,12 @@ tags:
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
 >   * **Assunto:** Transporte no ICMS: fato gerador no início da prestação; ato final só do transporte iniciado no exterior (R2 da /revisao S1, reincidência).
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** quórum de presença e de votação (lote P8 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** base de comparação do incremento (lote P8 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** contrapartidas e nada além (lote P9 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P1 - Estatística|P1 - Estatística]]
 >   * **Assunto:** Ogiva é acumulada e usa os limites das classes; ponto médio é do polígono (R2 da /revisao S1, reincidência).
 >   * **Ação:** Salvo em Claude - P1 - Estatística (análise enxuta, com quadro).

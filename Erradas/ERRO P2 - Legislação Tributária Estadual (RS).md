@@ -35,7 +35,7 @@ tags:
 
 ### 14/11
 
-> [!calendar]- 📅 14/11/2026 (1 dúvida · clique para expandir)
+> [!calendar]- 📅 14/11/2026 (4 dúvidas · clique para expandir)
 > > [!question]- 14/11 08:04 · Legislação Tributária Estadual (RS) · Treino de LC 87/96 pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — transporte: fato gerador no início da prestação
 > > Pela LC 87/96, no serviço de transporte intermunicipal de cargas, o fato gerador do ICMS ocorre no momento
 > >
@@ -62,6 +62,104 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Tributária Estadual (RS)#- Lei Complementar nº 87/96]]
 > > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:4762` (LC 87/96, art. 12, V e VI, texto literal na nota).
+>
+> > [!question]- 14/11 10:38 · Legislação Tributária Estadual (RS) · Treino de Conselho de Boas Práticas Tributárias: funcionamento e deliberação pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — quórum de presença e de votação
+> > O Conselho de Boas Práticas Tributárias do RS tem 22 conselheiros, presidido pelo Subsecretário da Receita Estadual. Quanto ao seu funcionamento e à deliberação, é correto afirmar que o Conselho
+> >
+> > (A) <mark style="background:#affad1">funciona com presença mínima de dois terços dos membros e decide por maioria simples, cabendo ao presidente apenas o voto de desempate.</mark>
+> > (B) funciona com presença mínima da metade dos membros e decide por maioria absoluta, votando o presidente como os demais conselheiros.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">funciona com presença mínima de dois terços dos membros e decide por maioria absoluta, cabendo ao presidente o voto de desempate.</mark>
+> > (D) funciona com qualquer número de membros, decidindo por maioria de dois terços dos presentes.
+> > (E) funciona com presença mínima de dois terços dos membros e decide por maioria simples, cabendo ao vice-presidente o voto de desempate.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A deliberação do CBPT é por ==maioria simples==, não por maioria absoluta: com presença mínima de dois terços dos membros, vence quem tiver mais votos entre os presentes, e o Presidente só vota para desempatar.
+> > > A letra C mantém o quórum de presença correto, mas troca a votação por maioria absoluta, que exigiria metade de todos os conselheiros mais um — patamar que a lei não pede.
+> > > A pegadinha é separar os dois quóruns: dois terços é o de ==presença==; maioria simples é o de ==votação==.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Ponto | Regra | O que a banca troca |
+> > > | --- | --- | --- |
+> > > | Presença | dois terços dos membros | metade, três quintos, qualquer número |
+> > > | Deliberação | maioria simples | maioria absoluta |
+> > > | Presidente | só voto de desempate | voto comum, como os demais |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > quórum de presença (dois terços) não é quórum de votação (maioria simples).
+> >
+> > > [!quote]- 📜 Texto literal — art. 11 e § 2º, Lei 15.576/20
+> > > Art. 11 - O Conselho de Boas Práticas Tributárias - CBPT funcionará com a presença mínima de dois terços dos seus membros e decidirá por maioria simples de votos.
+> > > § 2º - O Presidente terá apenas o voto de desempate.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 15.576/20: Conselho de Boas Práticas Tributárias e acordos setoriais (arts. 7º a 19)]]
+> > > **Fonte:** nota:5866 · PDF (RS Lei 15.576-2020 Boas Praticas e Nos Conformes (texto original), p. 6)
+>
+> > [!question]- 14/11 10:38 · Legislação Tributária Estadual (RS) · Treino de Receita Certa: apuração do incremento real pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — base de comparação do incremento
+> > A Ação Receita Certa distribui aos consumidores cadastrados parte do incremento real do ICMS do comércio varejista. Sobre a apuração desse incremento, assinale a afirmativa correta.
+> >
+> > (A) <mark style="background:#affad1">é apurado trimestralmente, comparando a arrecadação dos últimos 12 meses com a do período entre o 13º e o 24º meses anteriores, atualizadas pelo IPCA e compensadas as variações do PIB.</mark>
+> > (B) é apurado anualmente, comparando a arrecadação do exercício com a do exercício anterior, atualizadas pelo IPCA.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">é apurado trimestralmente, comparando a arrecadação do trimestre com a do trimestre imediatamente anterior, atualizadas pelo IPCA.</mark>
+> > (D) é apurado mensalmente, com base no ICMS recolhido no mês por todo o comércio varejista do Estado.
+> > (E) é apurado trimestralmente pela Assembleia Legislativa, com base na arrecadação dos últimos 24 meses.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O incremento real compara dois blocos de 12 meses: os ==últimos 12 meses== contra os 12 meses imediatamente anteriores a eles, isto é, do ==13º ao 24º mês== anterior ao atual. A letra C troca essa janela pela comparação do trimestre com o trimestre anterior, que a lei não usa.
+> > > A apuração é feita ==trimestralmente pela Receita Estadual==, com os valores atualizados pelo IPCA e compensadas as variações do PIB.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Ponto | Regra |
+> > > | --- | --- |
+> > > | Periodicidade | trimestral, pela Receita Estadual |
+> > > | Janela comparada | últimos 12 meses × 12 meses anteriores a eles (13º ao 24º) |
+> > > | Atualização | IPCA, compensadas as variações do PIB |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > não é "trimestre contra trimestre anterior": os dois lados têm 12 meses cada.
+> >
+> > > [!quote]- 📜 Texto literal — art. 9º, § 3º, Lei 14.020/12
+> > > § 3º - O montante de incremento real da arrecadação do ICMS proveniente do comércio varejista será apurado trimestralmente, pela Receita Estadual, por meio do cotejamento da arrecadação dos últimos 12 (doze) meses com a arrecadação do período entre o 13º (décimo terceiro) e o 24º (vigésimo quarto) meses anteriores ao atual, atualizadas pelo índice de preços IPCA e compensadas as variações do PIB. (Acrescentado Lei 15.576/20)
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 14.020/12: Cidadania Fiscal, Receita Certa e Devolve-ICMS]]
+> > > **Fonte:** nota:6169 · PDF (RS Lei 14.020-2012 Cidadania Fiscal (consolidada fev-2021), p. 3)
+>
+> > [!question]- 14/11 10:47 · Legislação Tributária Estadual (RS) · Treino de Nos Conformes: finalidade da classificação pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — contrapartidas e nada além
+> > Sobre os efeitos da classificação de conformidade do Programa Nos Conformes RS, assinale a afirmativa correta.
+> >
+> > (A) <mark style="background:#affad1">a conformidade tributária e a classificação aplicam-se exclusivamente para fins de concessão das contrapartidas previstas em regulamento.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">a classificação pode ser usada para agravar a multa aplicada em auto de infração e para selecionar contribuintes para fiscalização.</mark>
+> > (C) a classificação define o regime de tributação a que o contribuinte fica submetido no ICMS.
+> > (D) a classificação dispensa o contribuinte classificado na categoria A do cumprimento das obrigações acessórias.
+> > (E) as contrapartidas são fixas por categoria, sendo vedado graduá-las pelo tempo de permanência do contribuinte nela.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A classificação do Nos Conformes só vale para conceder ==contrapartidas==: o art. 31 tranca o uso da conformidade e da classificação a esse fim. Ela não agrava multa, não escolhe quem será fiscalizado, não define regime de tributação e não dispensa obrigação acessória.
+> > > A letra B é o erro clássico: transformar a nota de conformidade em ferramenta de punição. A letra E erra o outro lado, porque as contrapartidas podem ser ==graduadas pelo tempo de permanência== (art. 29).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | A classificação serve para | A classificação NÃO serve para |
+> > > | --- | --- |
+> > > | conceder contrapartidas (art. 31) | agravar multa ou escolher quem fiscalizar |
+> > > | contrapartidas graduáveis pelo tempo na categoria (art. 29) | definir regime de tributação |
+> > > | contrapartidas reduzidas ou suspensas (art. 30) | dispensar obrigações acessórias |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > conformidade = contrapartida, e nada além disso.
+> >
+> > > [!quote]- 📜 Texto literal — art. 31, Lei 15.576/20
+> > > Art. 31 - A conformidade tributária e a classificação decorrentes do disposto neste Título aplicam-se exclusivamente para fins de concessão das contrapartidas previstas em regulamento.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 15.576/20: Programa Nos Conformes RS (arts. 20 a 32)]]
+> > > **Fonte:** nota:6038 · PDF (RS Lei 15.576-2020 Boas Praticas e Nos Conformes (texto original), p. 10)
 
 ### 13/11
 
