@@ -67,11 +67,76 @@ prioridade: crítico
 | NBC TSP 17 (R1) | Demonstrações Contábeis Consolidadas | 17/03/2026 | vigente — nota ainda reflete o texto de 2018, sinalizado no corpo |
 | NBC TSP 18 (R1) | Investimento em Coligada/Empreendimento Controlado em Conjunto | 17/03/2026 | vigente, não conferida em profundidade |
 | NBC TSP 21 (R1) | Combinações no Setor Público | 17/03/2026 | vigente, não conferida em profundidade |
+| NBC TSP 22 (R1) | Divulgação sobre Partes Relacionadas | — | vigente — não conferida (DOU a confirmar) |
+| NBC TSP 23 (R1) | Políticas Contábeis, Mudança de Estimativa e Retificação de Erro | — | vigente — não conferida (DOU a confirmar) |
 | NBC TSP 24 (R1) | Efeitos das Mudanças nas Taxas de Câmbio e Conversão de Demonstrações Contábeis | 11/12/2025 (data da norma) | **aplica-se a exercícios iniciados a partir de 1º/1/2027** e revoga a NBC TSP 24 de 26/11/2019; conferida contra o PDF do CFC (itens 10, 17, 24 a 27, 32, 33 e 35) |
+| NBC TSP 25 (R1) | Evento Subsequente | — | vigente — não conferida (DOU a confirmar) |
 | NBC TSP 34 | Custos no Setor Público | 10/12/2021 | vigente, não revisada |
 | NBC TSP 37 | Ativo Imobilizado | 11/12/2025 | **só entra em vigor em 1º/1/2027** — até lá, NBC TSP 07 é a norma correta |
 
 # Bloco A:
+
+## - Conceitos, Objeto, Objetivos e Campo de Aplicação
+- [ ] status [dom:: 0] [peso:: 3]
+
+**Fonte:** NBC T 16.1 (revogada pela NBC TSP Estrutura Conceitual) + NBC TSP Estrutura Conceitual (R1), via curso SEFAZ-AL (Possati, 2026, PDF 2).
+
+#### Conceito
+
+⚠️ **Não há mais conceito oficial de CASP** — a NBC T 16.1 (que trazia a definição) foi revogada pela Estrutura Conceitual, que não a substituiu. O conceito antigo, útil só para situar a disciplina:
+
+> A CASP é o ramo da ciência contábil que aplica, no processo gerador de informações, os Princípios de Contabilidade e as normas contábeis direcionados ao controle patrimonial de entidades do setor público.
+
+<mark style="background:#fff88f">Princípios, sistema (partidas dobradas) e legislação de base são os **mesmos** da contabilidade geral; o que muda é a **aplicação**</mark> — no controle do patrimônio de entidades do setor público. ⚠️ Item que diz que a CASP tem "sistema, legislação e princípios próprios, diferentes dos da contabilidade empresarial" está **errado** (TJ-SE 2014).
+
+#### Campo de aplicação
+
+O campo de aplicação passou de **integral × parcial** (NBC T 16.1, revogada) para **obrigatório × facultativo** (Estrutura Conceitual, vigente).
+
+**Entidades do setor público (obrigatório):** governos nacionais, estaduais, distrital e municipais e seus poderes (tribunais de contas, defensorias e MP), órgãos, secretarias, departamentos, agências, autarquias, fundações (instituídas e mantidas pelo poder público), fundos, consórcios públicos e demais repartições das administrações direta e indireta — <mark style="background:#fff88f">inclusive as empresas estatais **dependentes**</mark>.
+
+**Estatais independentes:** <span class="g-cond">fora</span> do alcance, salvo aplicação <mark style="background:#fff88f">facultativa</mark> ou por determinação de órgão regulador/fiscalizador.
+
+**Casos especiais:**
+
+| Entidade | Regra |
+| --- | --- |
+| Conselhos profissionais | CFC: são autarquias → obrigatório · STN/MCASP: aplicam facultativamente |
+| Sistema S (serviços sociais autônomos) | não obrigados (ITG 2002 R1); Acórdão TCU 1.567/2020 determinou a aplicação das normas CASP |
+| Pessoas físicas/jurídicas prestadoras de serviço, ou que recebem por indenização/sentença | <span class="g-cond">fora</span> do campo — o recurso é mera remuneração |
+
+> [!quote]- Texto literal: entidades do setor público (EC, item 1.8A; PDF 2 p.18)
+> Estão compreendidos no conceito de entidades do setor público: os governos nacionais, estaduais, distrital e municipais e seus respectivos poderes (abrangidos os tribunais de contas, as defensorias e o Ministério Público), órgãos, secretarias, departamentos, agências, autarquias, fundações (instituídas e mantidas pelo poder público), fundos, consórcios públicos e outras repartições públicas congêneres das administrações direta e indireta (inclusive as empresas estatais dependentes).
+
+> [!quote]- Texto literal: art. 83, Lei 4.320/64 (PDF 2 p.27)
+> Art. 83. A contabilidade evidenciará perante a Fazenda Pública a situação de todos quantos, de qualquer modo, arrecadem receitas, efetuem despesas, administrem ou guardem bens a ela pertencentes ou confiados.
+
+#### Objeto
+
+**Objeto da CASP = <mark style="background:#fff88f">patrimônio público</mark>**, e não o orçamento público. ⚠️ Pegadinha clássica: trocar o objeto por "orçamento público" (ou planejamento, ou qualquer outra coisa). A CASP estuda o orçamento como *meio*, não como objeto.
+
+Patrimônio público (conceito da norma revogada, ainda útil): conjunto de **direitos e bens**, tangíveis ou intangíveis, onerados ou não, adquiridos, formados, produzidos, recebidos, mantidos ou utilizados pelas entidades do setor público, portador ou representativo de **fluxo de benefícios** presente ou futuro inerente à prestação de serviços públicos ou à exploração econômica — **e suas obrigações**.
+
+#### Objetivo
+
+Objetivo atual (EC): fornecer **informações úteis** aos usuários dos RCPGs para <mark style="background:#fff88f">prestação de contas e responsabilização (accountability)</mark> e **tomada de decisão**.
+
+O conceito antigo (NBC T 16.1) desdobrava o fornecimento de informação em 4 naturezas:
+
+| Natureza | O que é |
+| --- | --- |
+| Orçamentária | previsão da receita, fixação da despesa e execução do orçamento |
+| Financeira | fluxo de caixa — entradas e saídas de recursos |
+| Econômica | resultados do período e escolhas de alocação dos recursos |
+| Física | existência física dos elementos patrimoniais (sobretudo ativos) |
+
+> [!quote]- Texto literal: art. 89, Lei 4.320/64 (PDF 2 p.27)
+> Art. 89. A contabilidade evidenciará os fatos ligados à administração orçamentária, financeira, patrimonial e industrial.
+
+> [!info]- Ponte
+> - [[#- NBC TSP - Estrutura Conceitual]]: o mesmo "alcance" e os usuários primários dos RCPGs, com a lista de entidades do setor público e a exclusão das estatais independentes.
+> - [[#- Patrimônio público]]: a nota já trata dos arts. 85, 89, 100 e 104 da Lei 4.320 (o que a contabilidade evidencia sobre o patrimônio).
+> - [[#- Bens, inventário]]: a classificação dos bens públicos (uso comum, especial e dominical) que compõem o objeto da CASP.
 
 ## - NBC TSP - Estrutura Conceitual
 - [ ] status [dom:: 1] [peso:: 3]
@@ -175,6 +240,18 @@ Ente governamental ou outra organização, programa ou área identificável de a
 - **Unidade contábil** (5.26A-H, **conceito novo da R1**): o direito/obrigação (ou grupo) ao qual se aplicam os critérios de reconhecimento e mensuração — pode haver unidade de reconhecimento diferente da unidade de mensuração. ⚠️ **Não confundir com compensação** (netting): unidade contábil agrupa direitos/obrigações interdependentes num único ativo/passivo; compensação seria liquidar ativo e passivo já reconhecidos separadamente — a Estrutura Conceitual diz que compensação **geralmente não é apropriada**.
 - **Acordos vinculantes igualmente não executados** (5.26I-J, **conceito novo da R1**, equivalente a *executory contracts*): quando nenhuma parte cumpriu suas obrigações (ou ambas cumpriram igualmente em parte), o direito e a obrigação de trocar recursos são interdependentes e formam **um único ativo ou passivo** — ativo se os termos forem atualmente favoráveis à entidade, passivo se desfavoráveis. Quando uma parte cumpre primeiro, o combinado vira ativo puro (direito a receber) ou passivo puro (obrigação a transferir).
 
+⚠️ **Indicadores de controle** (5.12A–5.12C, R1): para avaliar se a entidade controla o recurso, observam-se (a) **propriedade legal**; (b) **acesso** ao recurso ou capacidade de negar/restringir o acesso; (c) **meios que assegurem** o uso do recurso para os objetivos da entidade; (d) **direito legítimo** ao potencial de serviços ou à capacidade de gerar benefícios econômicos. <mark style="background:#fff88f">A propriedade legal é um **indicador** de controle, não uma característica essencial do ativo</mark> — pode haver controle sem propriedade (ex.: item arrendado) e acesso sem ativo (ex.: o ar).
+
+⚠️ **Obrigação exige terceiro** (5.18, R1): a obrigação vinculada pode ser legal ou não legalmente vinculada, e deve <mark style="background:#fff88f">estar relacionada a um terceiro</mark> para gerar passivo — a entidade **não pode obrigar a si mesma**, ainda que tenha divulgado publicamente a intenção de se comportar de certo modo. Não é preciso conhecer a identidade do terceiro antes da extinção do passivo.
+
+> [!quote]- Texto literal: controle e obrigação vinculada (EC, itens 5.12A e 5.18; PDF 15 p.8, 19)
+> 5.12A A propriedade legal do recurso, tal como terreno ou equipamento, é um dos métodos para se verificar o potencial de serviços ou os benefícios econômicos de um ativo. No entanto, os direitos ao potencial de serviços ou à capacidade de gerar benefícios econômicos podem existir sem que se verifique a propriedade legal do recurso. [...] Portanto, a propriedade legal do recurso não é uma característica essencial de um ativo. No entanto, a propriedade legal é um indicador de controle.
+>
+> 5.18 As obrigações vinculadas podem ser obrigações legais (ou legalmente vinculadas) ou não legalmente vinculadas. [...] A obrigação deve estar relacionada a um terceiro para poder gerar um passivo. A entidade não pode obrigar a si mesma, mesmo quando tenha divulgado publicamente a intenção de se comportar de determinado modo.
+
+> [!info]- Ponte
+> - [[P2 - Contabilidade Avançada e de Custos#- Contabilidade Básica;]]: no CPC 00 o controle também é central para a definição de ativo, sem exigir propriedade legal.
+
 #### Reconhecimento e mensuração
 
 **Reconhecimento** exige as duas condições ao mesmo tempo: satisfazer a definição de elemento **e** poder ser mensurado observando as características qualitativas.
@@ -202,6 +279,12 @@ Ente governamental ou outra organização, programa ou área identificável de a
 | Preço presumido | Entrada | sim | sim |
 
 Leitura: no **ativo**, valor de entrada = custo da compra; valor de saída = benefício da venda e do uso. No **passivo**, valor de entrada = transação em que a obrigação foi contraída ou o que a entidade aceitaria para assumi-la; valor de saída = montante para cumprir ou para se liberar da obrigação.
+
+⚠️ **A troca de rótulos entre duas bases de passivo:** <mark style="background:#fff88f">**custo de liberação**</mark> é o montante que o credor aceita no cumprimento da demanda, ou que terceiros cobrariam para aceitar a transferência do passivo; <mark style="background:#fff88f">**preço presumido**</mark> é o montante que a entidade racionalmente aceitaria na troca pela assunção do passivo existente (transações com contraprestação em condições normais fornecem evidência dele — não é o caso das sem contraprestação). É o espelho, no passivo, do **preço líquido de venda** (ativo).
+
+> [!quote]- Texto literal: custo de liberação e preço presumido (EC; PDF 15 p.5)
+> Custo de liberação: é o montante que o credor aceita no cumprimento da sua demanda, ou que terceiros cobrariam para aceitar a transferência do passivo do devedor.
+> Preço presumido: representa o montante que a entidade racionalmente aceitaria na troca pela assunção do passivo existente. As transações com contraprestação realizadas em condições normais fornecem evidência do preço presumido – esse não é o caso das transações sem contraprestação.
 
 **Desreconhecimento** (item 6.10): processo de avaliar se ocorreram mudanças, desde a data do relatório anterior, que justifiquem a **remoção** de elemento previamente reconhecido nas demonstrações contábeis, e de remover o item se tais mudanças ocorrerem.
 
@@ -450,6 +533,60 @@ Vejamos quatro conceitos importantes que devemos diferenciá-los:
 
 É essa dualidade que justifica a segregação de classes no [[#- PCASP e escrituração contábil pública\|PCASP]] (patrimonial × orçamentária × controle) e o tratamento diferenciado dos [[#1.REGIMES ORÇAMENTÁRIO E PATRIMONIAL\|regimes]] já vistos acima.
 
+## - Escrituração contábil — Lei 4.320/64 (Título IX)
+- [ ] status [dom:: 0] [peso:: 3]
+
+**Fonte:** Lei 4.320/1964, Título IX (Da Contabilidade), via curso SEFAZ-AL (Possati, 2026, PDF 14). É aqui que a lei de caráter predominantemente orçamentário trata dos **aspectos patrimoniais** da contabilidade.
+
+**Art. 84:** a tomada de contas dos agentes responsáveis por bens/dinheiros públicos será realizada ou superintendida pelos serviços de contabilidade, <span class="g-cond">ressalvada a competência do Tribunal de Contas</span>.
+
+**Art. 86 — partidas dobradas:** a escrituração <mark style="background:#fff88f">**sintética**</mark> das operações financeiras e patrimoniais efetuar-se-á pelo método das partidas dobradas. ⚠️ Troca clássica: "sintética" por "analítica".
+
+**Art. 87:** controle contábil dos direitos e obrigações oriundos de ajustes/contratos em que a administração for parte. ⚠️ Não há critério de seletividade/materialidade — abrange **todos** os contratos.
+
+**Art. 88:** débitos e créditos escriturados com individuação do devedor/credor e especificação da natureza, importância e data de vencimento (quando fixada).
+
+**Art. 90:** a contabilidade evidencia o montante dos **créditos orçamentários vigentes**, a **despesa empenhada** e a **despesa realizada** à conta dos mesmos créditos, e as **dotações disponíveis**. ⚠️ "Despesa realizada" (liquidada) **não** é "valores pagos" — a lei diferencia empenhada de realizada.
+
+**Art. 91:** registro da receita e da despesa de acordo com a LOA e os créditos adicionais.
+
+**Art. 92 — dívida flutuante:** <mark style="background:#fff88f">restos a pagar (excluídos os serviços da dívida), serviços da dívida a pagar, depósitos e débitos de tesouraria</mark>. Parágrafo único: registro dos restos a pagar por exercício e por credor, distinguindo processadas de não processadas.
+
+**Art. 93:** todas as operações de que resultem débitos/créditos de natureza financeira **não compreendidas na execução orçamentária** também são objeto de registro, individuação e controle (base do Princípio da Universalidade dos Registros, com os arts. 85 e 100).
+
+**Art. 94:** registros <mark style="background:#fff88f">**analíticos**</mark> de **todos** os bens de caráter permanente, com caracterização e agente responsável pela guarda/administração. ⚠️ Troca clássica com o art. 95.
+
+**Art. 95:** registros **sintéticos** dos bens móveis e imóveis.
+
+**Art. 96:** levantamento geral dos bens tem por base o **inventário analítico** de cada unidade + a **escrituração sintética**. ⚠️ Mnemônica: inventário → analítico; escrituração → sintética.
+
+**Art. 97:** registro contábil das receitas patrimoniais, fiscalizando sua efetivação.
+
+**Art. 98 — dívida fundada:** compromissos de exigibilidade <mark style="background:#fff88f">superior a 12 meses</mark>, contraídos para atender a desequilíbrio orçamentário ou financeiro de obras e serviços públicos.
+
+**Art. 99 — serviços industriais:** os serviços públicos industriais, <mark style="background:#fff88f">**ainda que** não organizados como empresa pública ou autárquica</mark>, manterão contabilidade especial para determinação de custos, ingressos e resultados. ⚠️ Troca "ainda que" por "desde que".
+
+> [!quote]- Texto literal: art. 86 e art. 92, Lei 4.320/64 (PDF 14 p.5, 8)
+> Art. 86. A escrituração sintética das operações financeiras e patrimoniais efetuar-se-á pelo método das partidas dobradas.
+>
+> Art. 92. A dívida flutuante compreende:
+> I - os restos a pagar, excluídos os serviços da dívida;
+> II - os serviços da dívida a pagar;
+> III - os depósitos;
+> IV - os débitos de tesouraria.
+> Parágrafo único. O registro dos restos a pagar far-se-á por exercício e por credor distinguindo-se as despesas processadas das não processadas.
+
+> [!tip]- Lupa: sintética × analítica (a troca que a banca repete)
+> **A ideia em uma frase:** *escrituração* e *registro de imóveis* são **sintéticos**; *bens permanentes* e *inventário* são **analíticos** — a lei inverte os dois pares para montar o distrator.
+> **O passo a passo:** (1) art. 86 → escrituração **sintética** (partidas dobradas); (2) art. 94 → registros **analíticos** dos bens permanentes; (3) art. 95 → registros **sintéticos** de móveis/imóveis; (4) art. 96 → **inventário analítico** + **escrituração sintética**. Decore os pares, não os artigos soltos.
+> **O erro clássico:** marcar "escrituração analítica pelo método das partidas dobradas" (troca do art. 86) ou "inventário sintético" (troca do art. 96).
+
+> [!info]- Ponte
+> - [[#- PCASP e escrituração contábil pública]]: a escrituração de hoje segue o PCASP (8 classes, 3 naturezas), herdeiro desses artigos.
+> - [[#- Patrimônio público]]: arts. 85, 89, 100 e 104 completam o Título IX e já estão lá.
+> - [[#- Avaliação patrimonial]]: o art. 106 fecha o Título IX com os critérios de avaliação.
+> - [[#- NBC TSP 34]]: o art. 99 (custos dos serviços industriais) é a semente legal do que a NBC TSP 34 disciplina hoje.
+
 ## - Princípios de CASP
 - [x] status [dom:: 2] [peso:: 3] [prova:: 1] ✅ 2026-09-24
 
@@ -463,6 +600,30 @@ Vejamos quatro conceitos importantes que devemos diferenciá-los:
 Integridade e fidedignidade: as variações devem ser reconhecidas **na sua totalidade**, independentemente do cumprimento das formalidades legais para sua ocorrência, visando ao completo atendimento da **essência sobre a forma**.
 
 ⚠️ A Resolução CFC 1.111/2007 foi **revogada** pela NBC TSP Estrutura Conceitual.
+
+**Os 5 princípios que faltavam** (Resolução CFC 1.111/07, revogada, mas ainda cobráveis — FCC SEFAZ-PE 2014, TCE-SP 2012):
+
+| Princípio | Ideia central | Setor público (pegadinha) |
+| --- | --- | --- |
+| **Entidade** | patrimônio é o objeto; **autonomia patrimonial**; o patrimônio **não se confunde** com o dos sócios/proprietários | autonomia + responsabilização do patrimônio do ente |
+| **Continuidade** | a entidade continuará em operação; vinculada à Competência; **sem correlação com o contrato social** | vinculada à **destinação social** do patrimônio — enquanto perdurar sua **finalidade**, não "enquanto houver lucro" (FCC SEFAZ-PE 2014) |
+| **Registro pelo Valor Original** | componentes registrados pelo **valor original** em moeda nacional | valor original **não se confunde** com custo histórico; atualização monetária **não é reavaliação** |
+| **Competência** | efeitos reconhecidos no período a que se referem, **independentemente** de recebimento/pagamento; confrontação simultânea receita-despesa | aplica-se **integralmente** ao setor público |
+| **Prudência** | **menor** valor p/ ativo, **maior** p/ passivo | sem excessos nem manipulação do resultado |
+
+⚠️ **Soma de patrimônios não cria entidade:** a agregação de patrimônios autônomos forma uma **unidade econômico-contábil** (sem personalidade jurídica), não uma nova entidade.
+
+⚠️ **Essência sobre a forma (primazia):** os fatos são contabilizados pela substância econômica, não pela forma legal — ex. clássico: arrendamento mercantil ativado pelo arrendatário.
+
+> [!quote]- Texto literal: Entidade, Valor Original e Prudência (Res. CFC 750/93, via PDF 20 p.5, 11, 21)
+> Entidade: ... a soma ou agregação contábil de patrimônios autônomos não resulta em nova ENTIDADE, mas numa unidade de natureza econômico-contábil.
+> Registro pelo Valor Original: ... os componentes do patrimônio devem ser inicialmente registrados pelos valores originais das transações, expressos em moeda nacional.
+> Prudência: ... adoção do menor valor para os componentes do ATIVO e do maior para os do PASSIVO, sempre que se apresentem alternativas igualmente válidas para a quantificação das mutações patrimoniais que alterem o patrimônio líquido.
+
+> [!tip]- Lupa: a palavra-âncora de cada princípio
+> **A ideia em uma frase:** cada princípio tem uma âncora — entidade = **autonomia**; continuidade = **destinação social**; oportunidade = **integridade + tempestividade**; valor original = **custo original em moeda nacional**; competência = **período, não caixa**; prudência = **menor ativo / maior passivo**.
+> **O passo a passo:** leia a definição e case com a âncora. "destinação social do patrimônio" → continuidade (não "lucro"); "autonomia + patrimônio" → entidade; "não é reavaliação, só ajuste" → valor original (atualização monetária); "independente do recebimento/pagamento" → competência.
+> **O erro clássico:** continuidade "enquanto houver lucro" (é "enquanto perdurar a finalidade"), ou valor original "mensurado sempre pelo custo histórico após o reconhecimento inicial" (há outras bases).
 
 ## - Bens, inventário
 - [ ] status [dom:: 1] [peso:: 3]
@@ -487,8 +648,43 @@ Integridade e fidedignidade: as variações devem ser reconhecidas **na sua tota
 
 > [!info]- Ponte
 > - [[P2 - CASP#- Imobilizado]]: ativos de infraestrutura e bens de uso especial entram no Ativo Imobilizado (NBC TSP 07 / NBC TSP 37).
+
+⚠️ **Nem todo bem de uso comum integra o patrimônio:** só entram no ativo não circulante os bens de uso comum que <mark style="background:#fff88f">absorveram ou absorvem recursos públicos</mark> ou que foram **recebidos em doação** (praças, ruas, pontes). Bens naturais que não consumiram recursos (rios, mares, praias) <span class="g-cond">não</span> são controlados pela contabilidade. Uso especial e dominicais: sempre controlados.
+
+⚠️ Regime jurídico (Código Civil): uso comum e uso especial são **inalienáveis** enquanto conservarem essa qualificação; os **dominicais podem ser alienados** (observadas as exigências legais); **nenhum** bem público é suscetível de usucapião; o uso comum pode ser **gratuito ou retribuído**.
+
+> [!quote]- Texto literal: bens de uso comum que integram o ativo (MCASP, via PDF 2 p.25)
+> Todos os bens de uso especial e dominicais são controlados pela Contabilidade Pública. Já para os bens de uso comum, apenas aqueles que absorveram ou absorvem recursos públicos, ou aqueles eventualmente recebidos em doação, devem ser incluídos no ativo não circulante da entidade responsável pela sua administração ou controle, estejam, ou não, afetos a sua atividade operacional.
+
 ## - Avaliação patrimonial
 - [ ] status [dom:: 1] [peso:: 3]
+
+**Fonte:** Lei 4.320/1964, art. 106 (Título IX), via curso SEFAZ-AL (Possati, 2026, PDF 14).
+
+Critérios de avaliação dos elementos patrimoniais:
+
+| Item | Critério |
+| --- | --- |
+| Débitos, créditos e títulos de renda | **valor nominal**, com conversão (se moeda estrangeira) à taxa de câmbio vigente **na data do balanço** |
+| Bens móveis e imóveis | **valor de aquisição** ou **custo de produção/construção** |
+| Bens de almoxarifado | **preço médio ponderado** das compras |
+
+§1º Valores em espécie, débitos e créditos em moeda estrangeira figuram **ao lado** da correspondente importância em moeda nacional. §2º As variações resultantes da conversão vão **à conta patrimonial**. §3º **Poderão ser feitas reavaliações** dos bens móveis e imóveis.
+
+⚠️ Pegadinhas: (1) a data do câmbio é a **do balanço**, não da operação/transação; (2) §3º permite a reavaliação de móveis e imóveis — <mark style="background:#fff88f">diferente da legislação societária, que proíbe</mark>; (3) almoxarifado é preço médio ponderado (não PEPS/UEPS/custo específico).
+
+> [!quote]- Texto literal: art. 106, Lei 4.320/64 (PDF 14 p.20)
+> Art. 106. A avaliação dos elementos patrimoniais obedecerá as normas seguintes:
+> I - os débitos e créditos, bem como os títulos de renda, pelo seu valor nominal, feita a conversão, quando em moeda estrangeira, à taxa de câmbio vigente na data do balanço;
+> II - os bens móveis e imóveis, pelo valor de aquisição ou pelo custo de produção ou de construção;
+> III - os bens de almoxarifado, pelo preço médio ponderado das compras.
+> [...]
+> § 3º Poderão ser feitas reavaliações dos bens móveis e imóveis.
+
+> [!info]- Ponte
+> - [[#Reconhecimento e mensuração]]: os critérios da Lei 4.320 (valor nominal, aquisição, preço médio) convivem hoje com as bases da Estrutura Conceitual (custo histórico, valor de mercado etc.).
+> - [[#- Bens, inventário]]: os bens avaliados por aqui são os classificados naquele heading.
+
 ## - Aspectos de CASP
 
 ### 3. ASPECTOS DE CASP 
@@ -676,6 +872,9 @@ C 1.2.3.8.x (−) Dep. Acumuladas        100
 ## - Redução ao valor recuperável
 - [ ] status [dom:: 1] [peso:: 3]
 
+> [!example]- 🗺️ Mapa mental: Erros de 14/11 — redução ao valor recuperável
+> ![[Mapa de erros - Redução ao valor recuperável.excalidraw]]
+
 **Fonte:** NBC TSP 09 (ativo não gerador de caixa) e NBC TSP 10 (ativo gerador de caixa), via [NBC TSP Resumidas e Esquematizadas](https://www.estrategiaconcursos.com.br) (Possati, 2018).
 
 <mark style="background:#fff88f">A divisão em duas normas — inexistente no [[P2 - Contabilidade Avançada e de Custos#- Redução ao Valor Recuperável (CPC 01);\|CPC 01 privado]] — é o coração do tópico público: **a maioria dos ativos do setor público é não geradora de caixa**, porque não existe para retorno comercial.</mark>
@@ -697,9 +896,9 @@ Se Valor Contábil > Valor Recuperável → Perda por desvalorização
 D Perda por Desvalorização (VPD, resultado) / C Perda Estimada por Valor Não Recuperável (redutora do ativo)
 ```
 
-Reconhecida **imediatamente** no resultado. Se o ativo está registrado por valor **inferior** ao recuperável, **nenhuma providência**.
+Reconhecida **imediatamente** <mark style="background:rgba(255,0,0,0.25)">no resultado</mark>. Se o ativo está registrado por valor **inferior** ao recuperável, **nenhuma providência**.
 
-Depois da perda, a **depreciação futura** é recalculada sobre o valor contábil revisado (menos residual, se houver), ao longo da vida útil remanescente.
+Depois da perda, a **depreciação futura** é <mark style="background:rgba(255,0,0,0.25)">recalculada sobre o valor contábil revisado</mark> (menos residual, se houver), ao longo da vida útil remanescente.
 
 **Exemplo:** ativo intangível recebido sem contraprestação (direitos autorais), valor justo inicial de R$ 30.000 — reconhecido pelo valor justo na data de aquisição, conforme NBC TSP 01. Ao fim do período: valor realizável líquido de R$ 28.000, valor em uso de R$ 32.000. Valor recuperável = maior entre os dois = R$ 32.000. Como R$ 32.000 > valor contábil de R$ 30.000, nenhuma perda é registrada.
 
@@ -711,7 +910,7 @@ O valor contábil após a reversão não pode exceder o que teria sido apurado �
 
 ⚠️ **Não reverte só pela passagem do tempo.** O valor em uso pode crescer porque o valor presente de fluxos futuros aumenta conforme eles se aproximam — mas o potencial de serviços do ativo **não** aumentou, então isso **não** justifica reversão.
 
-Na unidade geradora de caixa, a reversão se **aloca proporcionalmente** ao valor contábil dos ativos da unidade.
+Na unidade geradora de caixa, a reversão se **aloca proporcionalmente** ao <mark style="background:rgba(255,0,0,0.25)">valor contábil dos ativos da unidade</mark>.
 
 **Reclassificação** entre gerador × não gerador de caixa: só com **clara evidência** de que é adequada. A reclassificação em si **não** obriga a refazer o teste de impairment.
 
@@ -1270,6 +1469,24 @@ Registra provisão quando for provável a saída de recursos. Obrigação **não
 
 Já foi cobrada em peso no concurso da SEFAZ/PI.
 
+#### Usuários e características qualitativas da informação de custos
+
+**Usuários:** <mark style="background:#fff88f">o principal é o **gestor**</mark> (responsável por gerenciar recursos públicos e gerar valor público) — em regra demanda relatórios **customizados**. Os demais (órgãos de controle, cidadãos, Legislativo, organizações sociais, academia, imprensa) demandam relatórios **gerais, agregados, consolidados e padronizados**.
+
+**Características qualitativas:** as **mesmas 6** da Estrutura Conceitual — relevância, representação fidedigna, compreensibilidade, tempestividade, comparabilidade e verificabilidade. **Restrições:** materialidade, custo-benefício e equilíbrio entre as características. ⚠️ Exemplo da norma: bem de **baixo valor** pode ser apropriado **imediatamente como custo** (em vez de depreciar por vários períodos), pela relevância + materialidade + custo-benefício.
+
+**Objetivos do sistema de custos:** mensurar/evidenciar os custos dos bens e serviços entregues à sociedade; apoiar a **avaliação de desempenho** (comparação entre entidades, públicas ou privadas); subsidiar decisões de **comprar ou alugar / produzir ou terceirizar**; apoiar **planejamento e orçamento**; direcionar políticas de **contingenciamento**; apoiar o monitoramento do planejamento estratégico.
+
+⚠️ **Perda não é custo:** perdas por **redução ao valor recuperável**, indenizações e catástrofes **não** são atribuídas aos objetos de custo. O custo do período é apurado pelo **regime de competência**, independentemente da execução orçamentária.
+
+> [!quote]- Texto literal: usuários e características (NBC TSP 34, via PDF 21 p.9)
+> O usuário da informação de custos é qualquer pessoa ou entidade que utiliza a informação de custos para [...] subsidiar os processos de planejamento, tomada de decisão, monitoramento, avaliação de desempenho, transparência, prestação de contas e responsabilização. Os principais usuários da informação de custos são os gestores [...] São características qualitativas da informação de custos: relevância, representação fidedigna, compreensibilidade, tempestividade, comparabilidade e verificabilidade. As restrições [...] são materialidade, custo-benefício e alcance do equilíbrio apropriado entre as características qualitativas.
+
+> [!tip]- Lupa: perda entra no resultado, não no custo do objeto
+> **A ideia em uma frase:** só é **custo** o consumo de recurso que contribui para gerar o bem/serviço; o que destrói valor de forma anormal (perda) vai ao resultado, nunca ao objeto de custo.
+> **O passo a passo:** (1) pergunte "esse consumo gera o bem/serviço?"; (2) sim → custo (atribui ao objeto); (3) não (impairment, indenização, catástrofe) → perda, fora do custo. E o custo segue a **competência**, não o desembolso.
+> **O erro clássico:** classificar perda por redução ao valor recuperável ou por catástrofe como custo do serviço entregue.
+
 #### Definições que a banca testa por troca de termo
 
 <mark style="background:#fff88f">Custo, gasto, desembolso, investimento e perda não são sinônimos — cada um tem escopo próprio.</mark>
@@ -1410,8 +1627,83 @@ Critério da hierarquia: não é a natureza do custo (fixo/variável), mas a cap
 
 **Alienação/desreconhecimento:** na alienação ou quando permanentemente retirada de uso sem benefício esperado. Ganho/perda = **receita líquida de venda − valor contábil**, no resultado (salvo *leaseback*, se outra NBC TSP dispuser).
 
-## - Transação subsequente
+## - Partes Relacionadas (NBC TSP 22)
+- [ ] status [dom:: 0] [peso:: 3]
+
+**Fonte:** NBC TSP 22 — Divulgação sobre Partes Relacionadas, via curso SEFAZ-AL (Possati, 2026, PDF 16).
+
+<mark style="background:#fff88f">**Partes relacionadas**</mark> são aquelas em que uma parte tem capacidade de (a) **controlar** a outra, ou (b) exercer **influência significativa** sobre a outra nas decisões financeiras e operacionais, ou ambas estão sujeitas a **controle comum**. Influência significativa = poder de participar das decisões de políticas financeiras e operacionais, **sem** controlá-las (exercida, em regra, pela representação no conselho/órgão administrativo).
+
+**Incluem** (rol): (a) entidades que controlam ou são controladas pela entidade que reporta; (b) **coligadas**; (c) indivíduos com participação que lhes dê influência significativa + **membros próximos da família**; (d) **pessoas-chave da administração** + membros próximos da família; (e) entidades em que participação substancial é mantida por pessoas de (c) ou (d).
+
+**Não são partes relacionadas:** financiadores **no exercício dos seus negócios**; **sindicatos**; entidade cujo relacionamento é **apenas de agente** (intermediário). ⚠️ A análise é pela **essência** do relacionamento, não pela forma legal.
+
+**Divulgações (3 grupos):**
+1. **Controle** — divulga **independentemente de haver transação** (nomes das controladas, da controladora imediata e da controladora em última instância).
+2. **Transações com partes relacionadas** — quando fora dos termos normais de mercado: natureza do relacionamento, tipos de transações e elementos para esclarecer sua importância.
+3. **Pessoal-chave da administração** — remuneração agregada + empréstimos não amplamente disponíveis (montante concedido, amortizado, saldo e termos).
+
+⚠️ **Departamentos são partes relacionadas** (controle comum), mas a divulgação de transações entre eles **é dispensada** quando consistentes com o relacionamento operacional normal e em termos normais.
+
+> [!quote]- Texto literal: o que não é parte relacionada (NBC TSP 22, via PDF 16 p.80)
+> Não são partes relacionadas: (i) entidades que proporcionam financiamento no exercício de seus negócios; e (ii) sindicatos, no curso normal de suas atividades com uma entidade, tendo em vista apenas essas negociações; e entidade cujo relacionamento é apenas de agente (intermediário).
+
+> [!tip]- Lupa: a palavra-chave da parte relacionada
+> **A ideia em uma frase:** é parte relacionada quem tem **controle, influência significativa, controle comum, coligada/controlada ou pessoal-chave** — qualquer descrição sem nenhuma dessas palavras é distrator.
+> **O passo a passo:** leia a opção e procure as palavras-chave (controle, influência significativa, grupo econômico, coligada, controlada, pessoal-chave). Ex. FCC SEFAZ-SP 2009: só "garantias, avais ou fianças a empresas coligadas" traz a palavra-chave (coligadas) — as demais (fornecedores, dividendos, adiantamentos, contratos de seguro) são invenção.
+> **O erro clássico:** marcar sindicato, financiador ou agente como parte relacionada (FGV PC-AM 2021).
+
+> [!info]- Ponte
+> - [[#- Outras NBC TSPs]]: irmã das demais normas pontuais do Bloco C. Mesmo tema, na norma privada, no CPC 05.
+
+## - Políticas contábeis, mudança de estimativa e retificação de erro (NBC TSP 23)
+- [ ] status [dom:: 0] [peso:: 3]
+
+**Fonte:** NBC TSP 23 — Políticas Contábeis, Mudança de Estimativa e Retificação de Erro, via curso SEFAZ-AL (Possati, 2026, PDF 16).
+
+**Objetivo:** melhorar a **relevância** e a **confiabilidade** das DCs e permitir a **comparabilidade** ao longo do tempo e com outras entidades.
+
+<mark style="background:#fff88f">A régua das três mudanças é a direção do ajuste: política e erro → **retrospectiva**; estimativa → **prospectiva**.</mark>
+
+| Mudança | Aplicação | Como |
+| --- | --- | --- |
+| **Política contábil** | **retrospectiva** | ajusta o saldo de abertura do PL e os comparativos, como se sempre tivesse sido aplicada |
+| **Estimativa contábil** | **prospectiva** | reconhece no período corrente (e futuros afetados); não mexe no passado |
+| **Retificação de erro** | **retrospectiva** (reapresentação) | corrige os comparativos como se o erro nunca tivesse existido; excluída do resultado do período da descoberta |
+
+**Mudança de política** só se (a) exigida por NBC TSP, **ou** (b) resultar em informação mais confiável e relevante (critérios **independentes**, não cumulativos). ⚠️ **Não** constituem mudança de política: adoção para transação que difere **em essência** das anteriores, ou que **não ocorria antes / era imaterial**. A aplicação inicial da **reavaliação** (NBC TSP 07/08) é tratada como reavaliação, **não** pela NBC TSP 23.
+
+**Estimativa × política:** mudança na **base de mensuração** é mudança de **política** (não de estimativa); na dúvida, trata-se como **estimativa**. ⚠️ Erro **material ou intencional (fraude)**, mesmo imaterial, vai por **retrospectiva**.
+
+> [!quote]- Texto literal: não constituem mudança de política (NBC TSP 23, item 21; via PDF 16 p.95)
+> Não constituem mudanças nas políticas contábeis: (a) a adoção de política contábil para transações, outros eventos ou condições que sejam diferentes, em essência, daqueles que ocorriam anteriormente; e (b) a adoção de nova política contábil para transações, outros eventos ou condições que não ocorriam anteriormente ou que eram imateriais.
+
+> [!tip]- Lupa: retrospectiva × prospectiva
+> **A ideia em uma frase:** se a mudança **reescreve o passado** (política nova aplicada desde sempre, ou erro que nunca devia ter existido) é **retrospectiva**; se só **olha para frente** (estimativa recalibrada) é **prospectiva**.
+> **O passo a passo:** (1) classifique o evento — é correção de erro? nova política? nova estimativa? (2) erro e política → ajusta saldo de abertura do PL + comparativos (retrospectiva); (3) estimativa (vida útil, perdas de crédito, obsolescência) → resultado corrente e futuros (prospectiva). Dúvida política × estimativa → **estimativa**.
+> **O erro clássico:** aplicar retrospectiva a mudança de estimativa (ou vice-versa), ou chamar de "mudança de política" a adoção de política para fato novo/imaterial (não é mudança).
+
+> [!info]- Ponte
+> - [[#- NBC TSP - Estrutura Conceitual]]: a nota já marca Comparabilidade ≠ Consistência (a consistência é o que esta norma disciplina para as políticas).
+> - [[#- Introdução às DCs]]: a condição geral de "Consistência" das DCs é a aplicação concreta desta norma.
+
+## - Evento subsequente (NBC TSP 25)
 - [ ] status [dom:: 1] [peso:: 3]
+
+**Fonte:** NBC TSP 25 — Evento Subsequente, via curso SEFAZ-AL (Possati, 2026, PDF 16).
+
+<mark style="background:#fff88f">**Evento subsequente**</mark> é o evento, favorável ou desfavorável, ocorrido **entre a data das demonstrações contábeis e a data de autorização da EMISSÃO** das demonstrações.
+
+| Tipo | O que é | Efeito |
+| --- | --- | --- |
+| **Dão origem a ajuste** | evidenciam condição que **já existia** na data das DCs | **ajustam** as demonstrações |
+| **Não dão origem a ajuste** | indicam condição que **surgiu após** a data das DCs | **não** ajustam; divulgam se material |
+
+⚠️ **Pegadinha de data:** o período termina na **autorização da EMISSÃO**, não na **aprovação** pela autoridade competente, nem na **disponibilização** aos usuários. Ex. da norma (inédita): período encerra 31/12/X1; minuta 28/02/X2; emissão autorizada 15/03/X2 → eventos subsequentes vão **até 15/03/X2**, não até a aprovação (30/04) nem a disponibilização (31/03).
+
+> [!quote]- Texto literal: evento subsequente (NBC TSP 25, via PDF 16 p.106-107)
+> Evento subsequente é aquele evento, seja favorável ou desfavorável, que ocorre entre a data das demonstrações contábeis e a data na qual é autorizada a emissão dessas demonstrações. [...] mesmo se estes eventos ocorrerem após (a) a divulgação do resultado do período, (b) a autorização das demonstrações contábeis da entidade controlada ou (c) a publicação de outra informação relacionada a essas demonstrações contábeis.
+
 ## - Outras NBC TSPs
 - [ ] status [dom:: 1] [peso:: 3]
 
@@ -1532,6 +1824,45 @@ Estados, Distrito Federal e Municípios contribuem para a formação do **FUNDEB
 | **h** | Receita da **dívida ativa tributária**, bem como juros e multas, relativa aos impostos acima |
 
 ⚠️ **Pegadinha:** não existe "Fundo de Participação Municipal e Distrital – FPMD"; e impostos municipais próprios (**ISS e IPTU**) e taxas **não** entram na cesta de retenção de 20% do FUNDEB (`ERRO CASP`, 25/09).
+#### Concessões e PPP (MCASP Parte III)
+
+**Concessão comum × PPP:** a PPP é concessão com **contraprestação pecuniária do parceiro público** + **repartição de riscos**. Modalidades: **patrocinada** (tarifa do usuário + contraprestação pública) e **administrativa** (só contraprestação — a Administração é a usuária direta; sem tarifa).
+
+**Modelos de compensação do concedente ao concessionário:**
+
+| Modelo | Corresponde a |
+| --- | --- |
+| **Financiamento de passivos** | pagamentos ao concessionário → **concessão administrativa** |
+| **Concessão de direitos** | receitas de usuários/outros ativos → **concessão comum** |
+| **Bifurcado** | parte contraprestação + parte tarifa → **concessão patrocinada** |
+
+**Provisão para riscos de PPP:** o concedente reconhece **provisão** quando provável saída de recursos + estimativa confiável; concretizado o risco, reconhece a obrigação e baixa a provisão; deixando de ser provável, **reverte**. **Garantia (art. 8º, Lei 11.079/04):** vinculação de receitas, fundos especiais, seguro-garantia, garantia de organismos internacionais/instituições não controladas, fundo garantidor/estatal — registrada em **contas de controle** (atos potenciais: `D 7.1.2.1 / C 8.1.2.1`).
+
+#### Operações de crédito (MCASP Parte III)
+
+**Conceito (LRF, art. 29, III):** mútuo, abertura de crédito, emissão/aceite de título, **aquisição financiada de bens**, recebimento antecipado da venda a termo, **arrendamento mercantil**, outras assemelhadas (inclusive derivativos). A **ARO** é operação de crédito por antecipação de receita.
+
+**Equiparam-se e são VEDADOS (art. 37):** (a) antecipação de receita de tributo cujo **fato gerador ainda não ocorreu**; (b) recebimento antecipado de **empresa controlada** (salvo lucros/dividendos); (c) assunção/confissão/aval com fornecedor mediante título de crédito (**não** se aplica a estatais dependentes); (d) assunção sem autorização orçamentária para pagamento a posteriori.
+
+**Não se equipara:** assunção entre pessoas jurídicas do **mesmo ente** (administração direta, fundos, autarquias, fundações, estatais dependentes) + parcelamento de débitos preexistentes com não-financeiras (sem elevar a DCL).
+
+⚠️ **Operação vedada:** a contabilização **não valida** a operação ilegal — registra-se o passivo mesmo sem previsão orçamentária. No empenho do pagamento, o atributo **P vira F** (apuração do superávit financeiro).
+
+#### RPPS (MCASP Parte III)
+
+**Contribuição patronal × do servidor:**
+- **Patronal** (ônus do ente): despesa **intraorçamentária** no ente × receita intraorçamentária no RPPS.
+- **Do servidor**: o ente é **mero repassador** (depositário) — não é receita do ente; registrada em conta de **consolidação** (5º nível = 1).
+
+**Reserva Orçamentária do RPPS:** superávit orçamentário do RPPS (receitas previstas > despesas fixadas) — **não** é reserva contábil nem executável orçamentariamente; fonte para exercícios futuros.
+
+**Déficits:** **atuarial** (insuficiência projetada a valor presente) × **financeiro** (insuficiência presente). O ente cobre o **financeiro**; o atuarial exige **plano de amortização** (alíquota suplementar ou aportes). **Segregação de massas** (medida extrema): **Plano Financeiro** (repartição simples, sem acumulação) × **Plano Previdenciário** (capitalização).
+
+⚠️ **Compensação previdenciária entre regimes** (RGPS × RPPS) **não** é intraorçamentária (entes de orçamentos distintos), salvo RGPS × RPPS da União.
+
+> [!quote]- Texto literal: operações vedadas (LRF, via PDF 19 p.26-28)
+> Equiparam-se a operações de crédito e estão vedados: a captação de recursos a título de antecipação de receita de tributo ou contribuição cujo fato gerador ainda não tenha ocorrido; o recebimento antecipado de valores de empresa em que o poder público detenha, direta ou indiretamente, a maioria do capital social com direito a voto, salvo lucros e dividendos; a assunção direta de compromisso, a confissão de dívida ou operação assemelhada, com fornecedor de bens, mercadorias ou serviços, mediante emissão, aceite ou aval de título de crédito; a assunção de obrigação, sem autorização orçamentária, com fornecedores para pagamento a posteriori de bens e serviços.
+
 ## - PCASP e escrituração contábil pública
 - [x] status [dom:: 1] [peso:: 3] [prova:: 1] ✅ 2026-10-12
 
@@ -1600,12 +1931,25 @@ Estados, Distrito Federal e Municípios contribuem para a formação do **FUNDEB
 > **Como cobrou:** conceito — a certa é "(D) Registrar o ato administrativo em contas de compensação para evidenciar a obrigação potencial decorrente do contrato assinado". A nota só liga as classes 7 e 8 (controle) aos contingentes; o registro de contrato assinado em compensação não é dito.
 > **Lastro:** PDF p. 7 · [[IBAM 2025 - Mauá - AFTM#Q38]]
 
+⚠️ **As duas perguntas-padrão de "quais classes":** a banca dá uma operação e pergunta quais classes são usadas **numa determinada natureza de informação**. (1) Arrecadação de receita tributária, na natureza **orçamentária**: usa **apenas a classe 6** (`D 6.2.1.1 Receita a Realizar / C 6.2.1.2 Receita Realizada`) — FCC Pref. SP 2012. (2) Venda de imobilizado **com ganho**, na natureza **patrimonial**: usa as classes **1 e 4** (baixa do ativo na 1 + VPA de ganho na 4) — ESAF.
+
+> [!tip]- Lupa: antes de escolher a classe, veja a natureza pedida
+> **A ideia em uma frase:** cada natureza tem suas classes (patrimonial = 1–4; orçamentária = 5–6; controle = 7–8), e a banca troca a natureza para mudar o gabarito da mesma operação.
+> **O passo a passo:** (1) leia "quanto à natureza de informação ___" no enunciado; (2) descarte as classes das outras naturezas; (3) veja se entra VPA/VPD (ganho/perda → classe 4/3) ou só orçamento (classe 6). Ex.: arrecadação, natureza orçamentária → só classe 6; venda com ganho, natureza patrimonial → 1 e 4.
+> **O erro clássico:** responder com as classes da natureza patrimonial quando a banca pediu a orçamentária (marcar "1, 3, 5 e 6" ou "5 e 6" na arrecadação, quando o gabarito é só "6").
+
 #### Lançamento da fixação da despesa (classes 5 e 6)
 
 A fixação da despesa ocorre com a aprovação da **LOA**, que é a autorização legislativa para realizar despesas até o limite fixado. O registro é feito em contas de natureza **orçamentária**:
 
 - **Débito:** conta da classe 5 (dotação inicial aprovada);
 - **Crédito:** conta da classe 6 (crédito disponível para execução).
+
+**Previsão da receita — o par da fixação da despesa:** na aprovação da LOA, a receita prevista é registrada por `D 5.2.1.1.x.xx.xx Previsão Inicial da Receita / C 6.2.1.1.x.xx.xx Receita a Realizar` (natureza orçamentária, classes 5 e 6). ⚠️ A banca já cobrou o próprio código: `5.2.1.1` = classe, grupo, subgrupo e título (CESPE DPU 2015). Decore este e o da fixação da despesa (`5.2.2.1.1` × `6.2.2.1.1`) — são os dois lançamentos mais cobrados; os demais não compensam decorar.
+
+> [!quote]- Texto literal: previsão da receita e fixação da despesa (Possati, PDF 8 p.44-45)
+> D 5.2.1.1.x.xx.xx Previsão Inicial da Receita · C 6.2.1.1.x.xx.xx Receita a Realizar
+> D 5.2.2.1.1.xx.xx Dotação Inicial · C 6.2.2.1.1.xx.xx Crédito Disponível
 
 #### Código da conta — 9 dígitos, 7 níveis
 
@@ -1762,6 +2106,12 @@ O MCASP dispõe de quatro regras de integridade (lançamentos contábeis; pagame
 > - [[#As 3 naturezas de informação e as 8 classes]] — onde os contingentes caem nas classes 7 e 8 (controle), e não nas patrimoniais.
 > - [[#- Balanço Financeiro]] — a Regra 2 usa o F × P que a tabela de lá explica.
 
+⚠️ **Ato potencial de contrato (exemplo da Regra 1 na natureza de controle):** a assinatura de um contrato (obrigação a executar) é registrada por `D 7.1.2.3.x.xx.xx Obrigações Contratuais / C 8.1.2.3.x.xx.xx Execução de Obrigações Contratuais` — fechando **dentro das classes 7 e 8**, sem tocar o patrimônio (é ato, não fato). Na liquidação, a conta de execução é baixada (`D 8.1.2.3 / C 8.1.2.3 Execução de Obrigações Contratuais – Executadas`).
+
+> [!quote]- Texto literal: atos potenciais de contrato (Possati, PDF 8 p.49-50)
+> D 7.1.2.3.x.xx.xx Obrigações Contratuais · C 8.1.2.3.x.xx.xx Execução de Obrigações Contratuais
+> D 8.1.2.3.x.xx.00 Execução de Obrigações Contratuais · C 8.1.2.3.x.xx.xx Execução de Obrigações Contratuais – Executadas
+
 #### PCASP e demonstrações: quais classes alimentam cada uma
 
 Segundo o MCASP 11ª ed., transcrito no bizu (Bizu Guruja CASP.4701.128372, §1.7):
@@ -1834,6 +2184,10 @@ Escrituração: [[P2 - Contabilidade Avançada e de Custos#- Escrituração, Bal
 - (a) **combinam** itens similares de ativos, passivos, PL, receitas, despesas e fluxos de caixa da controladora com os das controladas;
 - (b) **eliminam** o valor contábil do investimento da controladora em cada controlada e a parcela do PL de cada controlada correspondente (o ágio por expectativa de rentabilidade futura segue a **NBC TSP 21**); e
 - (c) **eliminam integralmente** ativos, passivos, PL, receitas, despesas e fluxos de caixa de transações **entre entidades da mesma entidade econômica** — superávits/déficits de transações internas (estoque, ativo fixo) são eliminados por completo. ⚠️ Perdas entre entidades do grupo **podem indicar** redução ao valor recuperável, que exige reconhecimento nas demonstrações consolidadas.
+
+⚠️ **Data-base:** as demonstrações da controladora e das controladas usadas na consolidação devem ter a **mesma data**. Se o fim do período diferir, a controladora usa informação adicional de mesma data **ou** as demonstrações mais recentes da controlada, ajustadas pelos efeitos de transações/eventos significativos entre as datas. Admite-se **defasagem** quando a mesma data for impraticável (a norma **não** fixa prazo máximo).
+
+⚠️ **Políticas uniformes:** se a controlada usa política diferente, fazem-se **ajustes** nas demonstrações dela — **não** se refaz a demonstração da controlada.
 
 > [!info]- Ponte
 > - [[P2 - CASP#- Redução ao valor recuperável]] — a mecânica do teste de impairment já está detalhada ali; aqui, a novidade é que uma perda **intragrupo** pode ser o gatilho.
@@ -1922,6 +2276,58 @@ Escrituração: [[P2 - Contabilidade Avançada e de Custos#- Escrituração, Bal
 | **Compensação** | ativos, passivos, receitas e despesas **não** se compensam, salvo exigência ou permissão de NBC TSP |
 
 **Estrutura:** DCs identificadas e distinguidas de outras informações; período **pelo menos anual** (com comparativo).
+
+⚠️ **As 4 demonstrações da Lei 4.320/64 (art. 101):** <mark style="background:#fff88f">Balanço Orçamentário, Balanço Financeiro, Balanço Patrimonial e Demonstração das Variações Patrimoniais</mark> (anexos 12 a 15). A DFC e a DMPL **não** estão na Lei 4.320 — vieram com o MCASP/NBC TSP. DVA e DRE são da contabilidade societária.
+
+> [!quote]- Texto literal: art. 101, Lei 4.320/64 (PDF 14 p.14)
+> Art. 101. Os resultados gerais do exercício serão demonstrados no Balanço Orçamentário, no Balanço Financeiro, no Balanço Patrimonial, na Demonstração das Variações Patrimoniais, segundo os Anexos números 12, 13, 14 e 15 [...]
+
+> [!info]- Ponte
+> - [[#- Balanço Financeiro]]: o BF é a única do bloco que não integra o conjunto completo da NBC TSP 11.
+> - [[#- DFC]]: a DFC não existia na Lei 4.320 — entrou pela NBC TSP 12.
+
+## - Informação orçamentária nas DCs (NBC TSP 13)
+- [ ] status [dom:: 0] [peso:: 3]
+
+**Fonte:** NBC TSP 13 — Apresentação de Informação Orçamentária nas Demonstrações Contábeis, via curso SEFAZ-AL (Possati, 2026, PDF 16).
+
+**Objetivo:** exigir a **comparação dos valores orçados com os realizados** nas DCs de quem publica orçamento aprovado (obrigatória ou voluntariamente), e a **divulgação das razões das diferenças materiais**.
+
+**Definições-chave (troca clássica):**
+
+| Termo | Definição |
+| --- | --- |
+| **Orçamento original** | o orçamento inicialmente aprovado para o período |
+| **Orçamento final** | o original **ajustado** por todas as reservas, transferências, alocações, créditos adicionais e outras mudanças autorizadas pelo Legislativo |
+| **Orçamento aprovado** | autorização para realizar despesa (lei ou instrumento) com a alocação das receitas estimadas |
+| **Orçamento plurianual** | aprovado para período maior que um ano (sem estimativas/projeções futuras) |
+| **Base comparável** | valores realizados no mesmo regime, mesma classificação, mesmas entidades e mesmo período do orçamento |
+
+⚠️ **Orçamento final = original + dotações residuais + créditos adicionais.** Pegadinha: "estimativas e projeções para períodos seguintes" **não** entram no orçamento final (FGV TCE-PI 2025).
+
+**Apresentação:**
+- **Colunas adicionais** nas DCs existentes — **somente** quando DCs e orçamento estão em **base comparável**.
+- **Demonstração adicional** (das informações orçamentárias) — quando **não** há base comparável.
+- A comparação deve apresentar, separadamente por nível de supervisão: **orçamentos original e final** + **realizado em base comparável** + explicação das diferenças materiais (em nota, ou com referência cruzada a relatório público).
+
+**Conciliação (quando não há base comparável)** — o realizado em base comparável é conciliado com o realizado das DCs, identificando diferenças de **regime**, **temporais** e de **entidade**:
+- Orçamento por **competência** → concilia **receitas totais + despesas totais + fluxos de caixa líquidos** (operacional, investimento e financiamento).
+- Orçamento por **outro regime** → concilia **apenas os fluxos de caixa líquidos**.
+
+⚠️ **Regime orçamentário no Brasil = misto** (caixa para receitas, competência para despesas — Lei 4.320, art. 35). ⚠️ As entidades **podem** adotar regimes distintos para orçamento e DCs (ex.: competência nas DCs e caixa no orçamento).
+
+> [!quote]- Texto literal: orçamento final e base comparável (NBC TSP 13, via PDF 16 p.126, 140)
+> Orçamento final é o orçamento original ajustado por todas as reservas, transferências, alocações, créditos adicionais e outras mudanças autorizadas pelo Poder Legislativo ou autoridade com prerrogativa semelhante, aplicáveis ao período a que se refere o orçamento.
+> Base comparável significa os valores realizados apresentados sob o mesmo regime, mesma base de classificação, para as mesmas entidades e para o mesmo período para o qual o orçamento foi aprovado.
+
+> [!tip]- Lupa: original × final × aprovado × plurianual
+> **A ideia em uma frase:** original é o que saiu da LOA; final é o original **depois de todos os créditos adicionais e remanejamentos**; aprovado é a autorização em si; plurianual é período maior que um ano. A banca troca essas quatro definições.
+> **O passo a passo:** (1) "ajustado por reservas/transferências/alocações/créditos adicionais" → **final**; (2) "inicialmente aprovado" → **original**; (3) "autorização para despesa com alocação de receitas" → **aprovado**; (4) "maior que um ano, sem projeções futuras" → **plurianual**.
+> **O erro clássico:** incluir "estimativas/projeções para períodos seguintes" no orçamento final (FGV TCE-PI 2025 e FGV Pref. Nova Iguaçu 2024).
+
+> [!info]- Ponte
+> - [[#- Balanço Orçamentário]]: o BO é a materialização, no Brasil, da comparação orçado × realizado que a NBC TSP 13 exige — as "notas explicativas mínimas" do BO (regime, período, entidades) espelham as divulgações desta norma.
+> - [[#- Regimes orçamentário e patrimonial]]: o regime orçamentário misto (Lei 4.320, art. 35) é o que a NBC TSP 13 chama de "regime orçamentário".
 
 ## - Balanço Orçamentário
 - [x] status [dom:: 1] [peso:: 3] ✅ 2026-09-19
@@ -2157,9 +2563,15 @@ Regime orçamentário e critério de classificação; período do orçamento; en
 ## - BP
 - [ ] status [dom:: 1] [peso:: 3]
 
+> [!example]- 🗺️ Mapa mental: Erros de 14/11 — BP, quadro principal (NBC TSP 11 e MCASP)
+> ![[Mapa de erros - BP quadro principal (NBC TSP 11).excalidraw]]
+
+> [!example]- 🗺️ Mapa mental: Erros de 14/11 — BP, lente da Lei 4.320 (MCASP)
+> ![[Mapa de erros - BP lente da Lei 4.320 (MCASP).excalidraw]]
+
 **Fonte:** NBC TSP 11 — Apresentação das Demonstrações Contábeis, via [NBC TSP Resumidas e Esquematizadas](https://www.estrategiaconcursos.com.br) (Possati, 2018). ⚠️ **Revisada (R1)**, DOU 17/03/2026 — conteúdo abaixo conferido contra o texto revisado (ver itens novos na lista de conteúdo mínimo).
 
-**Tempestividade:** a entidade deve estar **pronta para divulgar em até 6 meses** da data-base. Complexidade das operações **não justifica** atraso além do prazo — só legislação específica pode dilatar.
+**Tempestividade:** a entidade deve estar **pronta para divulgar em até 6 meses** da data-base. Complexidade das operações **não justifica** atraso além do prazo — <mark style="background:rgba(255,0,0,0.25)">só legislação específica pode dilatar</mark>.
 
 #### Três bases de apresentação de ativos e passivos
 
@@ -2167,7 +2579,7 @@ Regime orçamentário e critério de classificação; período do orçamento; en
 | --- | --- |
 | **Regra:** circulante × não circulante | padrão — grupos de contas separados |
 | **Exceção 1:** por liquidez | quando proporcionar informação mais fidedigna e relevante — **todos** os itens seguem essa base |
-| **Exceção 2:** base mista | alguns itens por circulante/não circulante, outros por liquidez — quando a entidade tem operações muito diversas |
+| **Exceção 2:** base mista | alguns itens por circulante/não circulante, outros por liquidez — <mark style="background:rgba(255,0,0,0.25)">quando a entidade tem operações muito diversas</mark> |
 
 Mesma lógica do [[P2 - Contabilidade Avançada e de Custos#- Balanço Patrimonial;\|BP privado]], mas a NBC TSP 11 formaliza a base mista como opção explícita de terceira via — o CPC não trata isso como regra própria.
 
@@ -2183,11 +2595,38 @@ Tudo o que não se enquadra é **não circulante**.
 
 #### Itens mínimos do Balanço Patrimonial (NBC TSP 11)
 
-Imobilizado · propriedade para investimento · intangível · ativos financeiros · investimentos por equivalência patrimonial · estoques · valores a receber de transação **sem** contraprestação (impostos, transferências) · contas a receber de transação **com** contraprestação · caixa e equivalentes · tributos e transferências a pagar · contas a pagar de transação com contraprestação · provisões · passivos financeiros · participação de não controladores (destacada no PL) · patrimônio líquido atribuível à controladora.
+Imobilizado · propriedade para investimento · intangível · ativos financeiros · investimentos por equivalência patrimonial · estoques · valores a receber de transação **sem** contraprestação (impostos, transferências) · contas a receber de transação **com** contraprestação · caixa e equivalentes · tributos e transferências a pagar · contas a pagar de transação com contraprestação · provisões · passivos financeiros · participação de não controladores (<mark style="background:rgba(255,0,0,0.25)">destacada no PL</mark>) · patrimônio líquido atribuível à controladora.
 
-⚠️ **Três itens novos da revisão R1 (2026)**, ligados a normas que não existiam em 2018: **ativos mantidos para negociação/venda** (grupos de alienação, conforme NBC TSP 36 — Ativo Não Circulante Mantido para Venda e Operação Descontinuada) · **passivos de benefícios sociais** · **passivos incluídos em grupos de alienação mantidos para venda** (mesma NBC TSP 36).
+⚠️ **Três itens novos da revisão R1 (2026)**, ligados a normas que não existiam em 2018: **ativos mantidos para negociação/venda** (grupos de alienação, conforme NBC TSP 36 — Ativo Não Circulante Mantido para Venda e Operação Descontinuada) · **<mark style="background:rgba(255,0,0,0.25)">passivos de benefícios sociais</mark>** · **passivos incluídos em grupos de alienação mantidos para venda** (mesma NBC TSP 36).
 
-⚠️ A norma **não determina ordem nem formato** de apresentação das contas — só o conteúdo mínimo.
+⚠️ A norma **<mark style="background:rgba(255,0,0,0.25)">não determina ordem nem formato</mark>** de apresentação das contas — só o conteúdo mínimo.
+
+#### A estrutura da Lei 4.320/64 — financeiro × permanente
+
+<mark style="background:#fff88f">A Lei 4.320/64 classifica o BP por outro critério — a dependência de autorização orçamentária/legislativa —, não por circulante × não circulante.</mark> O art. 105 manda demonstrar: Ativo Financeiro, Ativo Permanente, Passivo Financeiro, Passivo Permanente, Saldo Patrimonial e Contas de Compensação.
+
+| Grupo | Compreende |
+| --- | --- |
+| **Ativo Financeiro** | créditos e valores realizáveis **independentemente de autorização orçamentária** + valores numerários |
+| **Ativo Permanente** | bens, créditos e valores cuja mobilização/alienação **depende de autorização legislativa** |
+| **Passivo Financeiro** | dívidas (fundadas e outras) cujo pagamento **independe** de autorização orçamentária |
+| **Passivo Permanente** | dívidas fundadas e outras que **dependam** de autorização legislativa para amortização ou resgate |
+| **Contas de Compensação** | bens, valores, obrigações e situações não compreendidas acima e que possam vir a afetar o patrimônio (atos potenciais) |
+
+⚠️ Não confundir: a NBC TSP 11 usa **circulante × não circulante**; a Lei 4.320 usa **financeiro × permanente** (critério orçamentário). Os atos potenciais ficam nas **contas de compensação** (natureza de informação de controle do PCASP), não no ativo/passivo.
+
+> [!quote]- Texto literal: art. 105, Lei 4.320/64 (PDF 14 p.19)
+> Art. 105. O Balanço Patrimonial demonstrará:
+> I - o Ativo Financeiro; II - o Ativo Permanente; III - o Passivo Financeiro; IV - o Passivo Permanente; V - o Saldo Patrimonial; VI - as Contas de Compensação.
+> § 1º O Ativo Financeiro compreenderá os créditos e valores realizáveis independentemente de autorização orçamentária e os valores numerários.
+> § 2º O Ativo Permanente compreenderá os bens, créditos e valores, cuja mobilização ou alienação dependa de autorização legislativa.
+> § 3º O Passivo Financeiro compreenderá as dívidas fundadas e outras cujo pagamento independa de autorização orçamentária.
+> § 4º O Passivo Permanente compreenderá as dívidas fundadas e outras que dependam de autorização legislativa para amortização ou resgate.
+> § 5º Nas contas de compensação serão registrados os bens, valores, obrigações e situações não compreendidas nos parágrafos anteriores e que, imediata ou indiretamente, possam vir a afetar o patrimônio.
+
+> [!info]- Ponte
+> - [[#- Balanço Financeiro]]: o BF usa esse mesmo recorte Financeiro (F) × Permanente (P).
+> - [[#- PCASP e escrituração contábil pública]]: as contas de compensação são as classes 7/8 (natureza de controle) do PCASP.
 
 ## - DVP
 - [ ] status [dom:: 1] [peso:: 3]

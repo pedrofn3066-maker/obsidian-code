@@ -28,6 +28,97 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 14/11
+
+> [!calendar]- 📅 14/11/2026 (3 dúvidas · clique para expandir)
+> > [!question]- 14/11 16:52 · Direito Financeiro · Treino de LRF, dívida pública pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — dívida consolidada = prazo superior a 12 meses
+> > Para a LRF, a dívida pública consolidada (ou fundada) é o montante total das obrigações financeiras do ente com amortização em prazo
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">inferior a 12 meses.</mark>
+> > (B) <mark style="background:#affad1">superior a 12 meses.</mark>
+> > (C) superior a 24 meses.
+> > (D) qualquer, desde que representadas por títulos emitidos pelo ente.
+> > (E) qualquer, desde que decorrentes de operações de crédito externas.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Consolidada (ou fundada) é a dívida de ==longo prazo==: obrigações com amortização em prazo <span class="g-prazo">superior a 12 meses</span>. O curto prazo (menos de 12 meses) é a dívida flutuante da Lei 4.320. A única ponte para o curto prazo: as operações de crédito de prazo inferior a 12 meses ==cujas receitas constaram do orçamento== também entram na consolidada (art. 29, §3º). **(D)** é a definição de dívida ==mobiliária== (a representada por títulos).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Dívida | O que é |
+> > > | --- | --- |
+> > > | Consolidada/fundada | amortização em prazo superior a 12 meses (+ op. de crédito < 12 meses com receita no orçamento) |
+> > > | Mobiliária | representada por títulos |
+> > > | Flutuante (Lei 4.320) | curto prazo |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Inverter o sentido do prazo; o §3º (menos de 12 meses com receita orçamentária) é a exceção que confunde.
+> >
+> > > [!tip] 💡 Macete
+> > > Fundada = fundo = longo prazo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VIII (transferências, dívida, gestão, transparência)]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Financeiro.md:1570-1571` · LC 101/2000, art. 29 (LC 101 Guruja, p. 14)
+>
+> > [!question]- 14/11 16:52 · Direito Financeiro · Treino de LRF, RREO × RGF pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — RREO abrange todos os Poderes e o MP
+> > O Relatório Resumido da Execução Orçamentária (RREO)
+> >
+> > (A) <mark style="background:#affad1">é bimestral, publicado em até 30 dias após o encerramento do bimestre, e abrange todos os Poderes e o Ministério Público.</mark>
+> > (B) é quadrimestral, publicado em até 30 dias após o encerramento do quadrimestre.
+> > (C) é bimestral, publicado em até 60 dias após o encerramento do bimestre.
+> > (D) é semestral para todos os entes.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">é bimestral, publicado em até 30 dias, e abrange só o Poder Executivo.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O RREO acompanha a execução do orçamento, que é ==um só para o ente inteiro==. Por isso ele abrange ==todos os Poderes e o Ministério Público==, é <span class="g-prazo">bimestral</span> e sai em até <span class="g-prazo">30 dias</span>. **(E)** acerta a periodicidade e o prazo e corta a abrangência. Quem é emitido por cada titular é o RGF (quadrimestral).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (RREO × RGF, 26/09 e 11/10): agora a troca foi a abrangência, não o prazo.
+> >
+> > > [!quote]- 📜 Texto literal — art. 52, caput, LC 101/2000
+> > > O relatório a que se refere o § 3o do art. 165 da Constituição abrangerá todos os Poderes e o Ministério Público, será publicado até trinta dias após o encerramento de cada bimestre
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VIII (transferências, dívida, gestão, transparência)]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Financeiro.md:1675-1677` · LC 101/2000, art. 52
+>
+> > [!question]- 14/11 16:56 · Direito Financeiro · Treino de LRF, recondução da dívida pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — dívida: 3 quadrimestres e 25%; pessoal: 2 e 1/3
+> > Se a dívida consolidada ultrapassar o limite ao final de um quadrimestre, o ente deve reconduzi-la ao limite até o término dos
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">2 quadrimestres seguintes, reduzindo pelo menos 1/3 do excedente no primeiro.</mark>
+> > (B) 3 quadrimestres seguintes, reduzindo pelo menos 1/3 do excedente no primeiro.
+> > (C) 2 quadrimestres seguintes, reduzindo pelo menos 25% do excedente no primeiro.
+> > (D) <mark style="background:#affad1">3 quadrimestres seguintes, reduzindo pelo menos 25% do excedente no primeiro.</mark>
+> > (E) 4 quadrimestres seguintes, reduzindo pelo menos 50% do excedente no primeiro.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A LRF tem duas reconduções com números próprios. A da ==dívida consolidada== (art. 31) dá <span class="g-prazo">3 quadrimestres seguintes</span> e exige corte de pelo menos <span class="g-num">25%</span> do excedente no primeiro. A da ==despesa com pessoal== (art. 23) dá 2 quadrimestres e exige 1/3 no primeiro. **(A)** é a regra do pessoal aplicada à dívida.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Pessoal (art. 23) | Dívida (art. 31) |
+> > > | --- | --- | --- |
+> > > | Prazo | 2 quadrimestres | 3 quadrimestres |
+> > > | Mínimo no 1º | 1/3 | 25% |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Contaminação pela regra do pessoal (2 e 1/3), o erro clássico que a própria lupa da nota aponta.
+> >
+> > > [!tip] 💡 Macete
+> > > Dívida é maior e mais lenta: mais prazo (3), corte menor (25%).
+> >
+> > > [!quote]- 📜 Texto literal — art. 31, caput, LC 101/2000
+> > > Se a dívida consolidada de um ente da Federação ultrapassar o respectivo limite ao final de um quadrimestre, deverá ser a ele reconduzida até o término dos três subseqüentes, reduzindo o excedente em pelo menos 25% (vinte e cinco por cento) no primeiro.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VIII (transferências, dívida, gestão, transparência)]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Financeiro.md:1573` · LC 101/2000, art. 31 (LC 101 Guruja, p. 15)
+
 ### 12/11
 
 > [!calendar]- 📅 12/11/2026 (1 dúvida · clique para expandir)

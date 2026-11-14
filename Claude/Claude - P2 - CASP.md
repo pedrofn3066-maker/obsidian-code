@@ -8,6 +8,127 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 14/11
+
+> [!question]- 14/11/2026 · P2 - CASP · depreciação recalculada após a perda (análise enxuta do lote P15 da /slot S4)
+> **Explicação do Tutor:**
+> Perda por impairment: D ==VPD== / C perda estimada (redutora do ativo), reconhecida ==imediatamente no resultado==. Daí em diante, a depreciação é ==recalculada sobre o valor contábil revisado==, pela vida útil remanescente.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#Mecânica do teste — igual nas duas normas]] — `MATERIAS/P2 - CASP.md:697-702` · NBC TSP 09 e 10
+
+> [!question]- 14/11/2026 · P2 - CASP · perda vai ao resultado; reversão na UGC proporcional (análise enxuta do lote P15 da /slot S4)
+> **Explicação do Tutor:**
+> Impairment no setor público: perda = ==VPD no resultado==, imediata; reversão = ==VPA==. Na unidade geradora de caixa, a reversão se ==aloca proporcionalmente== ao valor contábil dos ativos da unidade.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Momento | Conta | Onde aparece |
+> > | --- | --- | --- |
+> > | Perda | VPD (D) / redutora do ativo (C) | resultado, imediato |
+> > | Reversão | VPA | resultado, imediato; na UGC, proporcional ao valor contábil |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#Mecânica do teste — igual nas duas normas]] — `MATERIAS/P2 - CASP.md:690, 697-700, 714` · NBC TSP 10
+
+> [!question]- 14/11/2026 · P2 - CASP · complexidade não justifica atraso; só lei dilata (análise enxuta do lote P16 da /slot S4)
+> **Explicação do Tutor:**
+> Tempestividade (NBC TSP 11): pronta para divulgar em ==até 6 meses== da data-base. ==Complexidade não justifica atraso==; ==só legislação específica== pode dilatar.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#- BP]] — `MATERIAS/P2 - CASP.md:2162` · NBC TSP 11
+
+> [!question]- 14/11/2026 · P2 - CASP · liquidez = todos os itens; parte e parte é base mista (análise enxuta do lote P16 da /slot S4)
+> **Explicação do Tutor:**
+> Três bases do BP: regra = ==circulante × não circulante==; liquidez = ==todos os itens==, se for mais fidedigna e relevante; ==mista== = parte e parte, para ==operações muito diversas==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Base | Quando | Abrangência |
+> > | --- | --- | --- |
+> > | Circulante × não circulante | regra | todos |
+> > | Liquidez | mais fidedigna e relevante | todos |
+> > | Mista | operações muito diversas | parte e parte |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#Três bases de apresentação de ativos e passivos]] — `MATERIAS/P2 - CASP.md:2166-2170` · NBC TSP 11
+
+> [!question]- 14/11/2026 · P2 - CASP · conteúdo mínimo sim, ordem e formato não (análise enxuta do lote P16 da /slot S4)
+> **Explicação do Tutor:**
+> BP na NBC TSP 11: ==conteúdo mínimo sim, ordem e formato não==. Recebíveis ==sem contraprestação== (impostos, transferências) ficam separados dos ==com contraprestação==; não controladores ficam ==destacados no PL==.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#Itens mínimos do Balanço Patrimonial (NBC TSP 11)]] — `MATERIAS/P2 - CASP.md:2186-2190` · NBC TSP 11
+
+> [!question]- 14/11/2026 · P2 - CASP · base mista e itens novos da R1; prazo não cede à complexidade (análise enxuta do lote P16 da /slot S4)
+> **Explicação do Tutor:**
+> Ente com operações ==muito diversas== → ==base mista==. Itens novos da R1: ==passivos de benefícios sociais== e ativos e passivos de ==grupos de alienação== (NBC TSP 36). O prazo de ==6 meses== não cede à complexidade.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#- BP]] — `MATERIAS/P2 - CASP.md:2162, 2170, 2188` · NBC TSP 11 (R1)
+
+> [!question]- 14/11/2026 · P2 - CASP · não controladores ficam no PL (análise enxuta do lote P17 da /slot S4)
+> **Explicação do Tutor:**
+> Não controladores = ==patrimônio de terceiros nas controladas==, não dívida. Fica ==destacado no PL==, separado do PL atribuível à controladora.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#Itens mínimos do Balanço Patrimonial (NBC TSP 11)]] — `MATERIAS/P2 - CASP.md:2186` · NBC TSP 11
+
+> [!question]- 14/11/2026 · P2 - CASP · os quatro quadros do BP (análise enxuta do lote 1 da /aula)
+> **Explicação do Tutor:**
+> BP no MCASP = ==4 quadros==: Principal (patrimonial), ==Financeiros e Permanentes== (Lei 4.320, art. 105), ==Contas de Compensação== (atos potenciais, classe 8) e ==Superávit/Déficit Financeiro== (por fonte, conta DDR). A DVP é outra demonstração.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Quadro | Lente | Base |
+> > | --- | --- | --- |
+> > | Principal | patrimonial | classes 1 e 2 |
+> > | Financeiros e Permanentes | orçamentária (art. 105, Lei 4.320) | classes 1, 2 e 6 |
+> > | Contas de Compensação | controle | classe 8 |
+> > | Superávit/Déficit Financeiro | orçamentária (art. 43, §2º) | conta DDR, por fonte |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#- BP]] — MCASP 11ª ed., Parte V, item 4.1 (`.vault-meta/pdf-md/MCASP 11a Edicao.md:5818-5820`, p. 571). Não está na nota: `P2 - CASP.md:2157` trata só do quadro principal.
+
+> [!question]- 14/11/2026 · P2 - CASP · crédito empenhado a liquidar é passivo financeiro (análise enxuta do lote 2 da /aula)
+> **Explicação do Tutor:**
+> Superávit financeiro = ==AF − PF==. O PF do quadro do art. 105 inclui ==crédito empenhado a liquidar== e ==RP não processados a liquidar== (classe 6), mesmo sem passivo patrimonial. Saldo patrimonial (todos os ativos − todos os passivos) é outra coisa.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Conta | Resultado |
+> > | --- | --- |
+> > | AF − PF | 500 − 320 = 180 (superávit financeiro) |
+> > | (AF + AP) − (PF + PP) | 1.300 − 920 = 380 (saldo patrimonial) |
+> > | AF − (PF − empenhado a liquidar) | 500 − 250 = 250 (erro) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#- BP]] — MCASP 11ª ed., Parte V, 4.2.2 e 4.2.4 (`.vault-meta/pdf-md/MCASP 11a Edicao.md:5867`, p. 574); Lei 4.320, art. 43, §2º. Não está em `P2 - CASP.md:2157`.
+
+> [!question]- 14/11/2026 · P2 - CASP · RP não processados a liquidar são passivo financeiro (análise enxuta do lote 4 da /aula)
+> **Explicação do Tutor:**
+> No quadro do art. 105, o passivo financeiro inclui as duas contas da classe 6 sem passivo patrimonial: ==crédito empenhado a liquidar== e ==RP não processados a liquidar==. Superávit financeiro = ==AF − PF== com elas dentro.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#- BP]] — MCASP 11ª ed., Parte V, 4.2.2 (`.vault-meta/pdf-md/MCASP 11a Edicao.md:5867`, p. 574); `P2 - CASP.md:997-1010`. Origem: A ← superávit financeiro; C ← compensação; D ← contingente.
+
+> [!question]- 14/11/2026 · P2 - CASP · descumprimento de cláusula torna o passivo circulante (análise enxuta do lote 4 da /aula)
+> **Explicação do Tutor:**
+> Passivo de longo prazo com ==cláusula descumprida== até a data do balanço = ==circulante==, salvo carência de ==12 meses== concedida pelo credor ==até essa data==. ==Cheque especial== é exemplo de passivo circulante.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#Três bases de apresentação de ativos e passivos]] — MCASP 11ª ed., Parte V, 4.2.1.2 (`.vault-meta/pdf-md/MCASP 11a Edicao.md:5836`, p. 573). Não está na nota (`P2 - CASP.md:2176-2180` só traz os critérios).
+
+> [!question]- 14/11/2026 · P2 - CASP · carência depois da data do balanço não salva o não circulante (análise enxuta do lote 5 da /aula)
+> **Explicação do Tutor:**
+> Carência salva o não circulante só com ==duas condições==: pelo menos ==12 meses== após a data do balanço e concedida ==até essa data==. Carência dada depois (mesmo antes da publicação) não muda: ==circulante==
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#Três bases de apresentação de ativos e passivos]] — MCASP 11ª ed., Parte V, 4.2.1.2 (`.vault-meta/pdf-md/MCASP 11a Edicao.md:5836`, p. 573). Não está na nota.
+
+> [!question]- 14/11/2026 · P2 - CASP · dívida fundada é passivo permanente (análise enxuta do lote 6 da /aula)
+> **Explicação do Tutor:**
+> Financeiro × permanente (Lei 4.320): o critério é ==autorização legislativa ou orçamentária==. ==Dívida fundada== depende dela para amortização ou resgate: ==passivo permanente==. Prazo de 12 meses é critério do circulante, outra lente.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#- BP]] — Lei 4.320/1964, art. 105, §4º, transcrito no MCASP 11ª ed. (`.vault-meta/pdf-md/MCASP 11a Edicao.md:5511`); MCASP Parte V, 4.1 (`:5818`, p. 571).
+
 ### 09/11
 
 > [!question]- 09/11/2026 · CASP · Despesa executada é a empenhada, nem a liquidada nem a paga (F2 da /revisao, 3ª vez)

@@ -3,13 +3,14 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 143.03225806451613
+    "scroll": 112.60611979166667
   },
   "Painel/Fila de revisão por tópico.md": {
     "expandedKeys": [
-      "item-1-0"
+      "item-1-0",
+      "item-2-5"
     ],
-    "scroll": 0
+    "scroll": 225.61921980574326
   },
   "MATERIAS/P1 - Direito Administrativo.md": {
     "expandedKeys": [
@@ -29,7 +30,7 @@
   },
   "Painel/Hoje.md": {
     "expandedKeys": [],
-    "scroll": 7.898305084745763,
+    "scroll": 5.28,
     "cursor": {
       "from": {
         "line": 3,
@@ -80,9 +81,12 @@
       "item-1-0",
       "item-1-2",
       "item-1-80",
-      "item-1-85"
+      "item-1-85",
+      "item-1-20",
+      "item-1-50",
+      "item-2-26"
     ],
-    "scroll": 5012.266666666666
+    "scroll": 5624.978187919463
   },
   "MATERIAS/P1 - Direito Empresarial.md": {
     "scroll": 891.652380952381,
@@ -111,7 +115,8 @@
     "scroll": 0
   },
   "MATERIAS/MATERIAS.md": {
-    "scroll": 10.155940594059405
+    "scroll": 10.155940594059405,
+    "expandedKeys": []
   },
   "scratch/P1_Direito_Administrativo_backup.md": {
     "expandedKeys": [
@@ -132,7 +137,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 0
+    "scroll": 39.223976903313755
   },
   "Erradas/ERRO DIREITO ADMINISTRATIVO.md": {
     "expandedKeys": [
@@ -153,9 +158,15 @@
       "item-2-4",
       "item-1-3",
       "item-2-8",
-      "item-3-10"
+      "item-3-10",
+      "item-2-14",
+      "item-2-19",
+      "item-1-18",
+      "item-2-28",
+      "item-1-27",
+      "item-2-36"
     ],
-    "scroll": 145.55110891241776
+    "scroll": 1020.7927327228097
   },
   "Excalidraw/Direito Tributário/Direito Tributário.md": {
     "expandedKeys": []
@@ -233,7 +244,7 @@
       "item-2-321",
       "item-2-327"
     ],
-    "scroll": 8406.973333333333
+    "scroll": 8407.547169811322
   },
   "SEFAZ RS/Meta Guruja.md": {
     "expandedKeys": [
@@ -303,5 +314,40 @@
       "item-2-2"
     ],
     "scroll": 127
+  },
+  "Painel/Fechamento da semana.md": {
+    "expandedKeys": [
+      "item-1-0",
+      "item-2-3"
+    ],
+    "scroll": 20.47600640190972
+  },
+  "Claude/Claude.md": {
+    "expandedKeys": []
+  },
+  "Claude/Claude - Controle de Estudos Diários.md": {
+    "expandedKeys": [],
+    "scroll": 0
+  },
+  "MATERIAS/P2 - CASP.md": {
+    "expandedKeys": [
+      "item-1-87",
+      "item-2-98",
+      "item-1-3",
+      "item-2-4"
+    ],
+    "scroll": 2154.119097222222
+  },
+  "Painel/Plano do dia.md": {
+    "expandedKeys": [
+      "item-1-0"
+    ],
+    "scroll": 13.331410725911459
+  },
+  "MATERIAS/P2 - Finanças Públicas.md": {
+    "expandedKeys": [
+      "item-1-0"
+    ],
+    "scroll": 158.82394323935057
   }
 }

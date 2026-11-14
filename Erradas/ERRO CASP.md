@@ -31,6 +31,328 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 14/11
+
+> [!calendar]- 📅 14/11/2026 (13 dúvidas · clique para expandir)
+> > [!question]- 14/11 13:18 · CASP · Treino de redução ao valor recuperável pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — depreciação recalculada após a perda
+> > Um ente público apurou que o valor contábil de um ativo é superior ao seu valor recuperável. Está **correto** afirmar:
+> >
+> > (A) debita-se uma VPA e credita-se diretamente o ativo.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">debita-se a perda por desvalorização (VPD) e credita-se a perda estimada, mas a depreciação futura continua calculada sobre o valor original.</mark>
+> > (C) a perda é diferida e reconhecida em parcelas ao longo da vida útil remanescente.
+> > (D) <mark style="background:#affad1">debita-se a perda por desvalorização (VPD), reconhecida imediatamente no resultado, e credita-se uma conta redutora do ativo; a depreciação futura é recalculada sobre o valor contábil revisado.</mark>
+> > (E) debita-se a perda estimada por valor não recuperável e credita-se a VPD.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Reconhecida a perda, o ativo passa a valer menos, e a depreciação acompanha esse novo valor: ela é ==recalculada sobre o valor contábil revisado== (menos o residual), ao longo da <span class="g-cond">vida útil remanescente</span>. **(B)** acerta o lançamento (D VPD / C perda estimada, redutora), mas erra ao manter a depreciação sobre o valor original, o que voltaria a superavaliar o ativo.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Lançamento certo com consequência errada: a FCC corta a alternativa na segunda metade.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#Mecânica do teste — igual nas duas normas]]
+> > > **Fonte:** `MATERIAS/P2 - CASP.md:697-702` · NBC TSP 09 e 10
+>
+> > [!question]- 14/11 13:18 · CASP · Treino de redução ao valor recuperável pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — perda vai ao resultado; reversão na UGC proporcional
+> > Um hospital público cobra pelos atendimentos e é avaliado como unidade geradora de caixa. No fim do exercício, o valor contábil é R$ 50.000, o valor justo líquido de despesas de venda é R$ 42.000 e o valor em uso é R$ 46.000. Com base nas NBC TSP 09 e 10, é **correto** afirmar:
+> >
+> > (A) A perda é de R$ 8.000, porque o teste usa o valor justo líquido de despesas de venda.
+> > (B) Não há perda, pois a comparação com o valor em uso só se aplica a ativos não geradores de caixa.
+> > (C) <mark style="background:#affad1">A perda é de R$ 4.000; se ela for revertida no futuro, a reversão será alocada proporcionalmente ao valor contábil dos ativos da unidade.</mark>
+> > (D) Se o hospital deixar de cobrar, ele pode ser reclassificado como não gerador quando a administração quiser, e a reclassificação obriga a refazer o teste.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">A perda é de R$ 4.000, reconhecida como redução do patrimônio líquido, sem afetar o resultado.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Valor recuperável = maior entre 42.000 e 46.000 = 46.000; perda = 50.000 − 46.000 = <span class="g-num">R$ 4.000</span>. Essa perda é uma ==VPD reconhecida imediatamente no resultado==, e não um ajuste no PL. **(E)** acerta o valor e erra o destino. **(C)**: na unidade geradora de caixa, a reversão se ==aloca proporcionalmente ao valor contábil dos ativos da unidade==.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Momento | Conta | Onde aparece |
+> > > | --- | --- | --- |
+> > > | Perda | VPD (D) / redutora do ativo (C) | resultado, imediato |
+> > > | Reversão | VPA | resultado, imediato; na UGC, proporcional ao valor contábil |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Valor certo com contrapartida errada: impairment não passa pelo PL.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#Mecânica do teste — igual nas duas normas]]
+> > > **Fonte:** `MATERIAS/P2 - CASP.md:690, 697-700, 714` · NBC TSP 10
+>
+> > [!question]- 14/11 16:30 · CASP · Treino de Balanço Patrimonial (NBC TSP 11) pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — complexidade não justifica atraso; só lei dilata
+> > Sobre a tempestividade das demonstrações contábeis do setor público (NBC TSP 11), é **correto** afirmar que a entidade deve estar pronta para divulgá-las em até
+> >
+> > (A) 12 meses da data-base, e a complexidade das operações não justifica atraso.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">6 meses da data-base, admitida a prorrogação por complexidade das operações, desde que explicada em nota.</mark>
+> > (C) <mark style="background:#affad1">6 meses da data-base; a complexidade das operações não justifica atraso, e só legislação específica pode dilatar o prazo.</mark>
+> > (D) 3 meses da data-base, prorrogáveis por legislação específica.
+> > (E) 6 meses da data-base, prazo que o dirigente da entidade pode dilatar por ato próprio.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O prazo é de <span class="g-prazo">6 meses</span> da data-base, e ele é rígido: a ==complexidade das operações não justifica atraso==. Quem pode dilatar é <span class="g-comp">só a legislação específica</span>, nunca a entidade. **(B)** inventa uma prorrogação por complexidade com nota explicativa.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Prazo certo com uma válvula de escape inventada (nota explicativa, ato do dirigente).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#- BP]]
+> > > **Fonte:** `MATERIAS/P2 - CASP.md:2162` · NBC TSP 11
+>
+> > [!question]- 14/11 16:30 · CASP · Treino de Balanço Patrimonial (NBC TSP 11) pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — liquidez = todos os itens; parte e parte é base mista
+> > Quanto às bases de apresentação de ativos e passivos no Balanço Patrimonial, assinale a **correta**.
+> >
+> > (A) <mark style="background:#affad1">A apresentação por liquidez é admitida quando proporcionar informação mais fidedigna e relevante, e nesse caso todos os itens seguem essa base.</mark>
+> > (B) A apresentação por liquidez é a regra, e a separação em circulante e não circulante é a exceção.
+> > (C) A base mista é vedada no setor público.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">Na apresentação por liquidez, parte dos itens pode seguir essa base e o restante a separação em circulante e não circulante.</mark>
+> > (E) A base mista cabe quando a entidade não consegue identificar o seu ciclo operacional.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > São três bases: a ==regra== é circulante × não circulante; a ==liquidez== vale quando a informação fica mais fidedigna e relevante, e aí ==todos== os itens a seguem; a ==mista== (parte por um critério, parte pelo outro) vale quando a entidade tem <span class="g-cond">operações muito diversas</span>. **(D)** descreve a base mista com o nome de liquidez.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Base | Quando | Abrangência |
+> > > | --- | --- | --- |
+> > > | Circulante × não circulante | regra | todos |
+> > > | Liquidez | mais fidedigna e relevante | todos |
+> > > | Mista | operações muito diversas | parte e parte |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Nome trocado com a descrição certa: confira o nome com o que o texto descreve (padrão já mapeado no ERRO CASP).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#Três bases de apresentação de ativos e passivos]]
+> > > **Fonte:** `MATERIAS/P2 - CASP.md:2166-2170` · NBC TSP 11
+>
+> > [!question]- 14/11 16:30 · CASP · Treino de Balanço Patrimonial (NBC TSP 11) pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — conteúdo mínimo sim, ordem e formato não
+> > Sobre o conteúdo mínimo do Balanço Patrimonial na NBC TSP 11, é **correto** afirmar:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">A norma fixa a ordem e o formato de apresentação das contas.</mark>
+> > (B) Os valores a receber de transações com e sem contraprestação são apresentados num mesmo item.
+> > (C) A participação de não controladores é apresentada no passivo não circulante.
+> > (D) <mark style="background:#affad1">A norma fixa um conteúdo mínimo que separa os valores a receber de transações sem contraprestação, como impostos e transferências, dos valores a receber de transações com contraprestação.</mark>
+> > (E) As provisões não integram o conteúdo mínimo.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A NBC TSP 11 diz ==o que== o BP tem de mostrar, mas ==não determina ordem nem formato==. No conteúdo mínimo, o que se recebe de transação ==sem contraprestação== (impostos, transferências) fica separado do que se recebe de transação ==com contraprestação==. **(A)** inverte a regra, e a participação de não controladores fica ==destacada no PL==, não no passivo **(C)**.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Conteúdo mínimo × formato: a FCC troca um pelo outro.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#Itens mínimos do Balanço Patrimonial (NBC TSP 11)]]
+> > > **Fonte:** `MATERIAS/P2 - CASP.md:2186-2190` · NBC TSP 11
+>
+> > [!question]- 14/11 16:30 · CASP · Treino de Balanço Patrimonial (NBC TSP 11) pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — base mista e itens novos da R1; prazo não cede à complexidade
+> > Um ente estadual revisou seu Balanço Patrimonial depois da revisão R1 da NBC TSP 11 (2026). Ele tem operações muito diversas: hospitais, portos e programas sociais. Assinale a **correta**.
+> >
+> > (A) Como as operações são diversas, o ente deve apresentar todos os itens por liquidez.
+> > (B) <mark style="background:#affad1">O ente pode adotar a base mista e, entre os itens mínimos, deve apresentar os passivos de benefícios sociais e os ativos mantidos para venda em grupos de alienação (NBC TSP 36).</mark>
+> > (C) Na base mista, todos os itens seguem a ordem de liquidez.
+> > (D) Os passivos incluídos em grupos de alienação mantidos para venda não estão no conteúdo mínimo, só os ativos desses grupos.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">A complexidade das operações autoriza o ente a divulgar o BP depois de 6 meses da data-base.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Operações ==muito diversas== são o gatilho da ==base mista==. A R1 (2026) pôs três itens novos no conteúdo mínimo: ==ativos mantidos para venda em grupos de alienação==, ==passivos de benefícios sociais== e ==passivos incluídos em grupos de alienação== (NBC TSP 36). **(E)** repete o erro do item 1: a complexidade ==não justifica atraso== além dos 6 meses. **(D)** corta os passivos dos grupos de alienação, que também entram.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência na mesma sessão: complexidade nunca dilata o prazo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#- BP]]
+> > > **Fonte:** `MATERIAS/P2 - CASP.md:2162, 2170, 2188` · NBC TSP 11 (R1)
+>
+> > [!question]- 14/11 16:44 · CASP · Treino de Balanço Patrimonial (NBC TSP 11) pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — não controladores ficam no PL
+> > No Balanço Patrimonial, a participação de não controladores é apresentada
+> >
+> > (A) no passivo circulante.
+> > (B) <mark style="background:#affad1">destacada no patrimônio líquido.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">no passivo não circulante.</mark>
+> > (D) só em nota explicativa.
+> > (E) no ativo não circulante.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A participação de não controladores é a parte do patrimônio das controladas que pertence a terceiros. Como é patrimônio e não dívida, ela fica ==destacada no PL==, ao lado do PL atribuível à controladora. **(C)** a trata como obrigação de longo prazo, mas não há nada a pagar a ninguém.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Mesmo distrator do P16 (item 4, alternativa C): não controladores no passivo não circulante. Reincidência na mesma sessão.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#Itens mínimos do Balanço Patrimonial (NBC TSP 11)]]
+> > > **Fonte:** `MATERIAS/P2 - CASP.md:2186` · NBC TSP 11
+>
+> > [!question]- 14/11 17:15 · CASP · Treino de Balanço Patrimonial (MCASP) pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — os quatro quadros do BP
+> > Segundo o MCASP, o Balanço Patrimonial é composto pelos seguintes quadros:
+> >
+> > (A) Quadro Principal e Quadro da Execução de Restos a Pagar Processados e Não Processados.
+> > (B) Quadro Principal, Quadro dos Ativos e Passivos Financeiros e Permanentes e Quadro do Resultado Orçamentário.
+> > (C) Quadro Principal e Anexo de Metas Fiscais.
+> > (D) <mark style="background:#affad1">Quadro Principal, Quadro dos Ativos e Passivos Financeiros e Permanentes, Quadro das Contas de Compensação e Quadro do Superávit/Déficit Financeiro.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">Quadro Principal, Quadro das Contas de Compensação e Quadro das Variações Patrimoniais.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O BP tem duas lentes: a ==patrimonial== (Quadro Principal, classes 1 e 2) e a ==orçamentária da Lei 4.320== (Quadro dos Ativos e Passivos ==Financeiros e Permanentes== e Quadro do ==Superávit/Déficit Financeiro==), mais o ==Quadro das Contas de Compensação== (atos potenciais, classe 8). São <span class="g-num">quatro</span> quadros. **(E)** troca o quadro do superávit financeiro pelas variações patrimoniais, que são outra demonstração (a DVP).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Quadro | Lente | Base |
+> > > | --- | --- | --- |
+> > > | Principal | patrimonial | classes 1 e 2 |
+> > > | Financeiros e Permanentes | orçamentária (art. 105, Lei 4.320) | classes 1, 2 e 6 |
+> > > | Contas de Compensação | controle | classe 8 |
+> > > | Superávit/Déficit Financeiro | orçamentária (art. 43, §2º) | conta DDR, por fonte |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar um quadro do BP por outra demonstração (DVP, quadros de RAP do BO).
+> >
+> > > [!quote]- 📜 Texto literal — MCASP 11ª ed., Parte V, 4.1
+> > > atualmente o Balanço Patrimonial é composto por: a. Quadro Principal; b. Quadro dos Ativos e Passivos Financeiros e Permanentes; c. Quadro das Contas de Compensação (controle); e d. Quadro do Superávit / Déficit Financeiro.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#- BP]]
+> > > **Fonte:** MCASP 11ª ed., Parte V, item 4.1 (`.vault-meta/pdf-md/MCASP 11a Edicao.md:5818-5820`, p. 571). Não está na nota: `P2 - CASP.md:2157` trata só do quadro principal.
+>
+> > [!question]- 14/11 17:21 · CASP · Treino de Balanço Patrimonial (MCASP) pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — crédito empenhado a liquidar é passivo financeiro
+> > Um município apresentou no BP de 31/12 (valores ilustrativos): ativo financeiro de R$ 500 mil; ativo permanente de R$ 800 mil; passivo financeiro de R$ 320 mil, aí incluídos R$ 70 mil de crédito empenhado a liquidar; passivo permanente de R$ 600 mil. O superávit financeiro apurado no BP é de
+> >
+> > (A) R$ 380 mil.
+> > (B) <mark style="background:#affad1">R$ 180 mil.</mark>
+> > (C) R$ 200 mil.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 250 mil.</mark>
+> > (E) R$ 500 mil.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Superávit financeiro = ==ativo financeiro − passivo financeiro== = 500 − 320 = <span class="g-num">R$ 180 mil</span>. O crédito empenhado a liquidar ==é passivo financeiro== no quadro do art. 105: o MCASP manda incluir as contas da classe 6 que representam passivo financeiro sem passivo patrimonial (crédito empenhado a liquidar e RP não processados a liquidar). **(D)** tirou os 70 mil do passivo, como se só valesse o que está no quadro principal. **(A)** é o saldo patrimonial, o erro de 02/10.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Conta | Resultado |
+> > > | --- | --- |
+> > > | AF − PF | 500 − 320 = 180 (superávit financeiro) |
+> > > | (AF + AP) − (PF + PP) | 1.300 − 920 = 380 (saldo patrimonial) |
+> > > | AF − (PF − empenhado a liquidar) | 500 − 250 = 250 (erro) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência do padrão de 02/10 (seleção do número): o empenhado a liquidar não sai do passivo financeiro.
+> >
+> > > [!tip] 💡 Macete
+> > > Empenhou, comprometeu o caixa: já é passivo financeiro, mesmo sem liquidar.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#- BP]]
+> > > **Fonte:** MCASP 11ª ed., Parte V, 4.2.2 e 4.2.4 (`.vault-meta/pdf-md/MCASP 11a Edicao.md:5867`, p. 574); Lei 4.320, art. 43, §2º. Não está em `P2 - CASP.md:2157`.
+>
+> > [!question]- 14/11 17:30 · CASP · Treino de Balanço Patrimonial (MCASP) pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — RP não processados a liquidar são passivo financeiro
+> > Em 31/12, um Estado apresenta (valores ilustrativos): ativo financeiro de R$ 900 mil; passivo financeiro de R$ 700 mil, aí incluídos R$ 100 mil de restos a pagar não processados a liquidar; um contrato de obra assinado e ainda não executado, de R$ 300 mil, em que o Estado é o contratante; uma ação judicial de saída possível, de R$ 50 mil. É **correto** afirmar:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">O superávit financeiro é de R$ 300 mil, porque os restos a pagar não processados a liquidar ficam fora do passivo financeiro.</mark>
+> > (B) <mark style="background:#affad1">O superávit financeiro é de R$ 200 mil; o contrato vai para o Quadro das Contas de Compensação como ato potencial passivo; a ação fica em contas de controle e em notas.</mark>
+> > (C) O superávit financeiro é de R$ 200 mil, e o contrato é reconhecido como passivo circulante no Quadro Principal.
+> > (D) O superávit financeiro é de R$ 200 mil, e a ação é reconhecida como provisão no Quadro Principal.
+> > (E) Há déficit financeiro de R$ 100 mil, porque o contrato a executar integra o passivo financeiro.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > AF − PF = 900 − 700 = <span class="g-num">R$ 200 mil</span>. Os ==RP não processados a liquidar== entram no passivo financeiro pelo mesmo motivo do crédito empenhado a liquidar: são contas da classe 6 que o MCASP manda incluir no quadro do art. 105. **(A)** tirou os 100 mil, o mesmo erro do lote 2 (lá com o empenhado a liquidar). O contrato a executar é ato potencial passivo (compensação) e a ação possível vai para controle e notas: esses dois pontos você acertou, recusando C e D.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência na mesma aula (lote 2 → lote 4): crédito empenhado a liquidar e RPNP a liquidar ficam DENTRO do passivo financeiro.
+> >
+> > > [!tip] 💡 Macete
+> > > Classe 6 no passivo financeiro: empenhado a liquidar e RPNP a liquidar. Empenhou, comprometeu o caixa.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#- BP]]
+> > > **Fonte:** MCASP 11ª ed., Parte V, 4.2.2 (`.vault-meta/pdf-md/MCASP 11a Edicao.md:5867`, p. 574); `P2 - CASP.md:997-1010`. Origem: A ← superávit financeiro; C ← compensação; D ← contingente.
+>
+> > [!question]- 14/11 17:30 · CASP · Treino de Balanço Patrimonial (MCASP) pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — descumprimento de cláusula torna o passivo circulante
+> > Sobre a classificação no Balanço Patrimonial segundo o MCASP, assinale a **incorreta**.
+> >
+> > (A) Impostos a receber e estoques são circulantes mesmo quando sua realização não é esperada em 12 meses, por integrarem o ciclo operacional normal.
+> > (B) Se, até a data do balanço, o credor concedeu carência que termina pelo menos 12 meses depois dessa data, o passivo é não circulante.
+> > (C) O caixa cujo uso para pagar passivos está vedado por pelo menos 12 meses após a data do balanço não é circulante.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">Os saldos bancários negativos de cheque especial são classificados no passivo circulante.</mark>
+> > (E) <mark style="background:#affad1">Se a entidade descumpriu cláusula de empréstimo de longo prazo até a data do balanço, tornando-o exigível, o passivo segue não circulante até o credor cobrar.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Descumprida a cláusula até a data do balanço, o empréstimo ficou ==vencido e pagável à ordem do credor==: o passivo passa a ==circulante== na hora, sem esperar a cobrança. Só volta a não circulante se o credor, <span class="g-cond">até a data das demonstrações</span>, concedeu carência que termina pelo menos <span class="g-prazo">12 meses</span> depois (a B, que é verdadeira). **(D)** é verdadeira: o MCASP cita o ==cheque especial== entre os exemplos de passivo circulante.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Na "incorreta", a alternativa D soava estranha, mas era exemplo literal do MCASP.
+> >
+> > > [!quote]- 📜 Texto literal — MCASP 11ª ed., Parte V, 4.2.1.2
+> > > Quando a entidade não cumprir compromisso, segundo acordo de empréstimo em longo prazo até a data das demonstrações contábeis, tendo como consequência a condição de o passivo se tornar vencido e pagável à ordem do credor, o passivo deve ser classificado como circulante. Entretanto, se o credor tiver concordado, até a data das demonstrações contábeis, em proporcionar um período de carência a terminar pelo menos doze meses após a data das demonstrações contábeis, o passivo deve ser classificado como não circulante.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#Três bases de apresentação de ativos e passivos]]
+> > > **Fonte:** MCASP 11ª ed., Parte V, 4.2.1.2 (`.vault-meta/pdf-md/MCASP 11a Edicao.md:5836`, p. 573). Não está na nota (`P2 - CASP.md:2176-2180` só traz os critérios).
+>
+> > [!question]- 14/11 17:36 · CASP · Treino de Balanço Patrimonial (MCASP) pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — carência depois da data do balanço não salva o não circulante
+> > Em 31/12/X1, uma autarquia descumpriu cláusula de um empréstimo de longo prazo, e a dívida ficou exigível. Em 20/01/X2, antes da publicação das demonstrações, o credor concedeu carência de 18 meses (exemplo ilustrativo). No BP de 31/12/X1, o passivo é
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">não circulante, porque a carência supera 12 meses.</mark>
+> > (B) <mark style="background:#affad1">circulante, porque a carência não foi concedida até a data das demonstrações.</mark>
+> > (C) não circulante, desde que o fato seja divulgado em nota explicativa.
+> > (D) circulante só na parcela que vence nos 12 meses seguintes.
+> > (E) passivo permanente, fora do quadro principal.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A carência só reclassifica o passivo para não circulante se o credor a concedeu ==até a data das demonstrações contábeis==. Concedida em 20/01/X2, ela chegou ==depois== de 31/12/X1: na data do balanço a dívida estava vencida e exigível, então é <span class="g-cond">circulante</span>. **(A)** olhou só o tamanho da carência (18 > 12) e esqueceu a <span class="g-prazo">data</span> da concessão.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Duas condições cumulativas: carência de pelo menos 12 meses E concedida até a data do balanço. A banca satisfaz uma e quebra a outra.
+> >
+> > > [!quote]- 📜 Texto literal — MCASP 11ª ed., Parte V, 4.2.1.2
+> > > Entretanto, se o credor tiver concordado, até a data das demonstrações contábeis, em proporcionar um período de carência a terminar pelo menos doze meses após a data das demonstrações contábeis, o passivo deve ser classificado como não circulante.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#Três bases de apresentação de ativos e passivos]]
+> > > **Fonte:** MCASP 11ª ed., Parte V, 4.2.1.2 (`.vault-meta/pdf-md/MCASP 11a Edicao.md:5836`, p. 573). Não está na nota.
+>
+> > [!question]- 14/11 17:43 · CASP · Treino de Balanço Patrimonial (MCASP) pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — dívida fundada é passivo permanente
+> > No Quadro dos Ativos e Passivos Financeiros e Permanentes, uma dívida fundada contratada por operação de crédito de longo prazo é classificada como passivo
+> >
+> > (A) financeiro, por ser obrigação de pagamento em dinheiro.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">financeiro, por ter sido contratada mediante operação de crédito.</mark>
+> > (C) <mark style="background:#affad1">permanente, por depender de autorização legislativa para amortização ou resgate.</mark>
+> > (D) permanente, por ter prazo de vencimento superior a 12 meses.
+> > (E) compensado, por ser ato potencial passivo.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O critério da Lei 4.320 não é dinheiro, prazo nem origem: é ==depender ou não de autorização legislativa ou orçamentária==. A dívida fundada depende de autorização legislativa para amortização ou resgate, então é ==passivo permanente==. **(B)** usou a origem (operação de crédito), que não decide nada; **(D)** chega ao resultado certo pelo motivo errado (prazo de 12 meses é critério do circulante, não do permanente).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Distratores com critério de outra lente: dinheiro, origem, prazo de 12 meses (lente patrimonial). Na Lei 4.320, só conta a autorização.
+> >
+> > > [!quote]- 📜 Texto literal — art. 105, §4º, Lei 4.320/1964
+> > > O Passivo Permanente compreenderá as dívidas fundadas e outras que dependam de autorização legislativa para amortização ou resgate.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#- BP]]
+> > > **Fonte:** Lei 4.320/1964, art. 105, §4º, transcrito no MCASP 11ª ed. (`.vault-meta/pdf-md/MCASP 11a Edicao.md:5511`); MCASP Parte V, 4.1 (`:5818`, p. 571).
+
 ### 09/11
 
 > [!calendar]- 📅 09/11/2026 (2 dúvidas · clique para expandir)

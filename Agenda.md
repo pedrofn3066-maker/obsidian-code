@@ -1,6 +1,6 @@
 ---
 tipo: agenda
-atualizado: 2026-11-13
+atualizado: 2026-11-14
 ---
 
 # Agenda
@@ -421,3 +421,13 @@ dv.table(["Matéria", "Última", "Próxima sessão"], linhas);
 
 > [!info]- Desempenho (13/11, /slot S3)
 > **6 de 6** (100%) em 2 lotes, ambos iniciantes: P9 3/3 (destino, não cumulatividade, alíquota do ente) e P10 3/3 (crédito condicionado, bens de capital, destino da operação). Certeza 3 de 3; nenhuma ilusão de saber e nenhum chute. O pré-teste (competência compartilhada) ficou sem resposta. Funcionou: evitar as armadilhas reais da IBAM e da FCC (origem × destino, uso e consumo no crédito, "pagamento da compra").
+
+## CASP (Balanço Patrimonial: NBC TSP 11 e MCASP)
+
+**Treinado:** [[P2 - CASP#- BP]], [[P2 - CASP#Três bases de apresentação de ativos e passivos]], [[P2 - CASP#Itens mínimos do Balanço Patrimonial (NBC TSP 11)]] e o vizinho [[P2 - CASP#Passivo contingente × Ativo contingente]] (14/11, /slot S4 e /aula) · **Caderno:** [[ERRO CASP]] (bloco `14/11`) · **Aula:** [[Claude - P2 - CASP]]
+
+> [!todo] Próxima sessão
+> Abrir pela classificação **financeiro × permanente** num caso numérico (dívida fundada = permanente, porque depende de autorização legislativa; crédito empenhado a liquidar e RP não processados a liquidar = passivo financeiro; saldo patrimonial ≠ superávit financeiro). Depois, confirmar em ângulo novo a **tempestividade** (6 meses; complexidade não justifica atraso, só lei dilata) e os **4 quadros** do BP no MCASP (vencem em 15 e 16/11). A nota não traz os 4 quadros, a classe 6 no passivo financeiro nem refinanciamento e carência (MCASP Parte V, cap. 4, pp. 571-575): candidato a `/absorver-pdf`.
+
+> [!info]- Desempenho (14/11, /aula)
+> **12 de 18** (67%): lotes 2/3, 2/3, 3/3, 1/3 (avançado), 2/3, 2/3. No /slot S4 do mesmo dia, o BP fez 1/5 (P16) e 4/5 (P17). Padrões: **lacuna da nota** (4 erros: 4 quadros, classe 6 no passivo financeiro 2×, cláusula descumprida); **seleção do número** (2×, o mesmo padrão de 02/10); **critério da outra lente** (prazo ou origem para financeiro × permanente; tamanho da carência sem a data). Sem ilusão de saber; certeza 2/2, chute 3/7. Funcionou: drill de lacuna e caso com a data como corte.

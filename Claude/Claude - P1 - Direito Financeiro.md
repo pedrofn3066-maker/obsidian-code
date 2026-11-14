@@ -8,6 +8,42 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 14/11
+
+> [!question]- 14/11/2026 · P1 - Direito Financeiro · dívida consolidada = prazo superior a 12 meses (análise enxuta do lote P18 da /slot S4)
+> **Explicação do Tutor:**
+> Dívida ==consolidada/fundada== = amortização em prazo ==superior a 12 meses==; entram também as operações de crédito de menos de 12 meses ==com receita no orçamento==. ==Mobiliária== = representada por títulos.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Dívida | O que é |
+> > | --- | --- |
+> > | Consolidada/fundada | amortização em prazo superior a 12 meses (+ op. de crédito < 12 meses com receita no orçamento) |
+> > | Mobiliária | representada por títulos |
+> > | Flutuante (Lei 4.320) | curto prazo |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VIII (transferências, dívida, gestão, transparência)]] — `MATERIAS/P1 - Direito Financeiro.md:1570-1571` · LC 101/2000, art. 29 (LC 101 Guruja, p. 14)
+
+> [!question]- 14/11/2026 · P1 - Direito Financeiro · RREO abrange todos os Poderes e o MP (análise enxuta do lote P18 da /slot S4)
+> **Explicação do Tutor:**
+> ==RREO==: bimestral, 30 dias, ==todos os Poderes e o MP== (o orçamento é um só). ==RGF==: quadrimestral, 30 dias, ==cada titular== de Poder ou órgão do art. 20.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VIII (transferências, dívida, gestão, transparência)]] — `MATERIAS/P1 - Direito Financeiro.md:1675-1677` · LC 101/2000, art. 52
+
+> [!question]- 14/11/2026 · P1 - Direito Financeiro · dívida: 3 quadrimestres e 25%; pessoal: 2 e 1/3 (análise enxuta do lote P19 da /slot S4)
+> **Explicação do Tutor:**
+> Recondução: ==dívida== = ==3 quadrimestres, 25%== no primeiro (art. 31); ==pessoal== = ==2 quadrimestres, 1/3== no primeiro (art. 23). Na dívida, a operação de crédito fica vedada ==desde logo==; a transferência voluntária só ==depois do prazo==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Pessoal (art. 23) | Dívida (art. 31) |
+> > | --- | --- | --- |
+> > | Prazo | 2 quadrimestres | 3 quadrimestres |
+> > | Mínimo no 1º | 1/3 | 25% |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VIII (transferências, dívida, gestão, transparência)]] — `MATERIAS/P1 - Direito Financeiro.md:1573` · LC 101/2000, art. 31 (LC 101 Guruja, p. 15)
+
 ### 12/11
 
 > [!question]- 12/11/2026 · Direito Financeiro · Despesa com pessoal: apurada por competência, não por caixa (R2 da /revisao)

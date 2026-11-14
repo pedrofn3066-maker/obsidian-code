@@ -35,6 +35,40 @@ tags:
 > * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
 >   * **Assunto:** direto = medição objetiva por produto; variar com o volume é critério de variável (lote P4 da /slot S2).
 >   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - CASP|P2 - CASP]]
+>   * **Assunto:** depreciação recalculada após a perda (lote P15 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta).
+>   * **Assunto:** perda vai ao resultado; reversão na UGC proporcional (lote P15 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta, com quadro).
+>   * **Assunto:** complexidade não justifica atraso; só lei dilata (lote P16 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta).
+>   * **Assunto:** liquidez = todos os itens; parte e parte é base mista (lote P16 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta, com quadro).
+>   * **Assunto:** conteúdo mínimo sim, ordem e formato não (lote P16 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta).
+>   * **Assunto:** base mista e itens novos da R1; prazo não cede à complexidade (lote P16 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta).
+>   * **Assunto:** não controladores ficam no PL (lote P17 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta).
+>   * **Assunto:** os quatro quadros do BP (lote 1 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta, com quadro).
+>   * **Assunto:** crédito empenhado a liquidar é passivo financeiro (lote 2 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta, com quadro).
+>   * **Assunto:** RP não processados a liquidar são passivo financeiro (lote 4 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta).
+>   * **Assunto:** descumprimento de cláusula torna o passivo circulante (lote 4 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta).
+>   * **Assunto:** carência depois da data do balanço não salva o não circulante (lote 5 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta).
+>   * **Assunto:** dívida fundada é passivo permanente (lote 6 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Direito Financeiro|P1 - Direito Financeiro]]
+>   * **Assunto:** dívida consolidada = prazo superior a 12 meses (lote P18 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Financeiro (análise enxuta, com quadro).
+>   * **Assunto:** RREO abrange todos os Poderes e o MP (lote P18 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Financeiro (análise enxuta).
+>   * **Assunto:** dívida: 3 quadrimestres e 25%; pessoal: 2 e 1/3 (lote P19 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Financeiro (análise enxuta, com quadro).
 
 > [!calendar]- 📅 13/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
