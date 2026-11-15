@@ -54,8 +54,41 @@ Não constava do edital baiano de 2019. Cobertura preventiva com recorte fiscal 
 
 ## - Lei de Introdução às Normas do Direito Brasileiro (LINDB);
 
+### Conceitos iniciais: Direito, fontes e o Código Civil
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Direito** = conjunto de normas que regula a vida em sociedade e as relações jurídicas (Aula 00, p. 3).
+- **Classificação do Direito:**
+    - **Público** — relações em que o Estado é parte; princípios: **interesse coletivo** e poder público sobreposto ao interesse individual. Ex.: Constitucional, Administrativo, Tributário, Processual, Penal.
+    - **Privado** — relações entre particulares; princípios: **autonomia da vontade** e liberdade de atuação. Ex.: Civil e Empresarial.
+    - **Direito Civil** é ramo do **Direito Privado**.
+- **Fontes do Direito Civil:** Constituição, jurisprudência, doutrina e — a principal — a **lei (Código Civil)**.
+
+**O Código Civil (Lei nº 10.406/2002)** — mais de 2.000 artigos, com três princípios basilares (p. 4–5):
+
+| Princípio | Ideia |
+| --- | --- |
+| **Socialidade** | valores coletivos prevalecem sobre o individual (função social do contrato, empresa, propriedade, família); o CC/1916 era individualista/egoísta |
+| **Eticidade** | valorização do ético/justo: boa-fé, equidade, justa causa, lealdade, equilíbrio |
+| **Operabilidade** | efetividade e concretude das normas (textos amplos/abertos que facilitam a aplicação) |
+
+- **Estrutura:** **Parte Geral** (pessoas, bens, fatos jurídicos; também prescrição, decadência e provas) × **Parte Especial** (obrigações, empresa, coisas, família, sucessões).
+- **Legislação esparsa:** CDC (Lei 8.078), Inquilinato (Lei 8.245), LGPD (Lei 13.709), Estatuto da Pessoa com Deficiência (Lei 13.146), Bem de Família (Lei 8.009).
+
+> [!tip]- Lupa: os 3 princípios do CC/2002
+> **A ideia em uma frase:** o CC/2002 trocou o individualismo do CC/1916 por uma lei que pensa no coletivo, na boa-fé e na praticidade.
+> **O passo a passo:** associe **socialidade** → coletivo/função social; **eticidade** → boa-fé/equidade/lealdade; **operabilidade** → efetividade/simplicidade (norma fácil de aplicar).
+> **O erro clássico:** a banca troca os rótulos — põe "boa-fé" na socialidade ou chama a operabilidade de "operacionalidade". Quem carrega a "boa-fé" é a **eticidade**, não a socialidade.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário]] — o Direito Tributário (foco do Pedro) é um dos ramos do **Direito Público** citados aqui.
+> - [[P1 - Direito Empresarial#Empresário e estabelecimento (Código Civil, arts. 966 a 980 e 1.142 a 1.149)]] — o "direito de empresa" é parte especial do CC, estudado em nota própria.
+
 ### 1. LINDB - LEI DE INTRODUÇÃO ÀS NORMAS DO DIREITO BRASILEIRO
 - [ ] status [dom:: 2] [peso:: 2]
+
+- **Origem e natureza da LINDB:** nasceu como **Decreto-Lei nº 4.657/1942** ("Lei de Introdução ao Código Civil"); foi **renomeada** para *Lei de Introdução às Normas do Direito Brasileiro* pela **Lei nº 12.376/2010**. É **lei ordinária** e **norma geral** ("sobredireito" ou "lei das leis") que regula as demais normas — **não faz parte do Código Civil** e transita por todos os ramos do Direito (aplica-se no que for compatível). Temas: vigência/aplicação da lei no tempo e no espaço, interpretação e integração, direito internacional e direito público (Aula 00, p. 6).
+- **Lei** = norma que passou pelo trâmite de elaboração (projeto → aprovação/quórum → sanção → promulgação → **publicação**, momento em que *nasce* a lei). Características, em regra: **generalidade, imperatividade, permanência/continuidade e competência** (p. 7).
 
 **1.1. CONCEITOS INICIAIS**
 
@@ -84,6 +117,8 @@ No silêncio da lei, é de 45 dias a Vacatio Legis, **mas nada impede que a lei
 > **A armadilha:** (B) "45 dias depois de oficialmente publicada" para os Estados estrangeiros; (C) "começará a correr da primeira publicação".
 > **Como resolver:** a nota diz 3 meses nos Estados estrangeiros, prazo que recomeça na correção durante a vacatio e lei nova se a correção vem depois (DCiv:73-75).
 - **Contagem**: inclui-se o dia do começo (dia da publicação) e também o último dia do prazo, entrando a lei em vigor no dia subsequente à sua consumação integral, ainda que este seja domingo ou feriado (art. 8°, §1°, LC n° 95/98, alterado pela LC n° 107/01).
+
+- ⚠️ **Sanção não é início de vigência.** A vigência NÃO se inicia com a sanção: depois dela vêm a promulgação e a **publicação**, e só a publicação define o momento de entrada em vigor. FCC cobrou que "a vigência se inicia com a sanção" → **errada** (p. 7; FCC PGE-AM 2022 Q3).
 
 ### 1.2. EFICÁCIA DA LEI
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 3]
@@ -138,6 +173,31 @@ Para ajudar a entender... vamos de exemplo!
 > **Trecho usado:** "Contudo, grave isso: Nosso ordenamento NÃO admite a repristinação tácita! No caso acima, a simples revogação da Lei B não restaura automaticamente a Lei A."
 > **Como cobrou:** literalidade — a certa diz: "Salvo disposição em contrário, a lei revogada não se restaura por ter a lei revogadora perdido a vigência."
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q11]]
+
+- ⚠️ **Desuso não revoga.** Não há revogação de lei por desuso ("a lei não pegou"), nem por descumprimento reiterado: a lei só "morre" por outra lei (ou fim de prazo, se temporária). FCC SEFAZ-AP 2022 inseriu "ou caia em desuso" como distrator (p. 11).
+- ⚠️ **Inconstitucionalidade ≠ revogação.** A declaração de inconstitucionalidade (STF) afasta a aplicação da lei, mas não é caso de revogação — tem regras e efeitos próprios (p. 11).
+
+> [!tip]- Lupa: "caiu em desuso" e "inconstitucional" como distratores de revogação
+> **A ideia em uma frase:** a lei só sai do ordenamento por outra lei (ou fim de prazo, se temporária) — desuso e inconstitucionalidade são caminhos diferentes.
+> **O passo a passo:** (1) leu "revogação"? pergunte: houve outra lei? (2) "caiu em desuso" → não revoga; (3) "STF declarou inconstitucional" → afasta a norma, mas é controle de constitucionalidade, não revogação.
+> **O erro clássico:** tratar desuso ou inconstitucionalidade como modalidade de revogação — a FCC põe exatamente isso nas alternativas erradas.
+
+- **Art. 2º, §2º** — coexistência de lei geral e lei especial:
+
+> [!quote]- Texto literal: Art. 2º, §2º, LINDB (Aula 00, p. 13)
+> A lei nova, que estabeleça disposições gerais ou especiais a par das já existentes, não revoga nem modifica a lei anterior.
+
+- ⚠️ **Pegadinha recorrente (FCC, 6×):** a banca inverte o "não revoga nem modifica" por "revoga e modifica" / "revoga, mas não modifica". Grave: lei nova **geral** não revoga a **especial** anterior, e lei nova **especial** não revoga a **geral** anterior — elas **convivem** (Q2, Q4, Q8, Q9, Q13, Q21).
+
+> [!tip]- Lupa: o §2º do art. 2º (lei geral × especial convivem)
+> **A ideia em uma frase:** generalidade/especialidade não é conflito — a lei nova geral ou especial anda *ao lado* da anterior, sem revogá-la nem modificá-la.
+> **O passo a passo:** leu "lei nova geral/especial a par das já existentes"? a resposta é sempre **não revoga nem modifica** (é a literalidade do §2º).
+> **O erro clássico:** ler rápido e marcar "revoga" — a FCC conta com isso nas alternativas.
+
+- **Ultratividade (exemplo legal):** lei revogada que continua produzindo efeitos sobre situações constituídas na sua vigência:
+
+> [!quote]- Texto literal: Art. 2.039, CC (Aula 00, p. 19)
+> O regime de bens nos casamentos celebrados na vigência do Código Civil anterior, Lei nº 3.071, de 1º de janeiro de 1916, é o por ele estabelecido.
 
 ### 1.3. ANTINOMIA E CONFLITO DE NORMAS**
 - [ ] status [dom:: 2] [peso:: 2]
@@ -203,6 +263,8 @@ e) histórica; 
 
 f) sociológica ou teleológica* (finalística) (é a que melhor se adapta ao estabelecido no art. 5°, LINDB): “_Na aplicação da lei, o juiz atenderá aos fins sociais a que ela se dirige e às exigências do bem comum_."
 
+- **Hermenêutica** = ciência da interpretação das normas (termo que aparece em prova) (p. 14).
+
 ### 1.5. INTEGRAÇÃO DA NORMA
 - [ ] status [dom:: 2] [peso:: 2]
 
@@ -261,6 +323,16 @@ _🔦 **Art. 6º, LINDB:** A lei em vigor terá efeito imediato e geral, respe
 - **Ato jurídico perfeito -** aquele já consumado segundo a lei vigente ao tempo em que se efetuou.
 - **Direito adquirido -** aquele que o seu titular, ou alguém por ele, possa exercer, como aqueles cujo começo do exercício tenha termo pré-fixo ou condição pré-estabelecida inalterável, a arbítrio de outrem. 
 - **Coisa julgada -** quando já não cabe recurso da decisão judicial.
+
+- ⚠️ **Art. 6º não contradiz a CF/88.** A regra da LINDB repete o **art. 5º, XXXVI, CF** — não foi revogada nem derrogada pela Constituição (FCC PGE-AM 2022 Q1).
+
+> [!quote]- Texto literal: CF/88, art. 5º, XXXVI (Aula 00, p. 38)
+> a lei não prejudicará o direito adquirido, o ato jurídico perfeito e a coisa julgada;
+
+- ⚠️ **Direito adquirido ≠ expectativa de direito.** Só há direito adquirido quando o titular **já completou os requisitos**; quem ainda não os preencheu tem **mera expectativa**, alcançável por lei nova. Exemplos da FCC: servidor que ainda não atingiu o tempo de aposentadoria (Q17); quem comprou terreno mas não iniciou a obra antes da lei ambiental restritiva (Q20).
+
+> [!quote]- Texto literal: Art. 6º, §2º, LINDB (Aula 00, p. 18)
+> Consideram-se adquiridos assim os direitos que o seu titular, ou alguém por ele, possa exercer, como aqueles cujo começo do exercício tenha termo pré-fixo, ou condição pré-estabelecida inalterável, a arbítrio de outrem.
 
 ### 1.7. EFICÁCIA DAS LEIS NO ESPAÇO**
 - [ ] status [dom:: 2] [peso:: 2]
@@ -329,15 +401,170 @@ _🔦 **Art. 6º, LINDB:** A lei em vigor terá efeito imediato e geral, respe
 
 ## - Pessoas naturais;
 - [ ] status [dom:: 2] [peso:: 2]
+### Personalidade e capacidade (arts. 1 a 5)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Personalidade** = aptidão para adquirir direitos e contrair obrigações; quem a tem é sujeito de direito. **Pessoa natural** (física) = ser humano; **pessoa jurídica** = abstração criada pelas normas (Aula 01, p. 4).
+- **Início da personalidade:** com o **nascimento com vida** (respirou → sujeito de direito, ainda que faleça 1 segundo depois). **Natimorto** (nunca respirou) não adquire personalidade, mas a doutrina (Enunciado 1 CJF) estende proteção a nome, imagem e sepultura. **Nascituro** (concebido, não nascido) tem direitos **a salvo desde a concepção**.
+
+> [!quote]- Texto literal: Art. 2º, CC (Aula 01, p. 5)
+> A personalidade civil da pessoa começa do nascimento com vida; mas a lei põe a salvo, desde a concepção, os direitos do nascituro.
+
+- **3 teorias do início da personalidade:** **natalista** (só com o nascimento com vida; nascituro tem mera expectativa); **concepcionista** (desde a concepção — STJ adota em dano moral a nascituro e alimentos gravídicos); **personalidade condicionada** (meio-termo: direitos sob condição suspensiva; nascendo com vida, efeitos retroagem ex tunc).
+
+> [!tip]- Lupa: personalidade — nascituro × natimorto
+> **A ideia em uma frase:** personalidade nasce com a primeira respiração; antes, o nascituro só tem direitos *resguardados*, não personalidade.
+> **O passo a passo:** nasceu com vida → personalidade (art. 2º); concebido e não nascido → nascituro (direitos a salvo desde a concepção); saiu sem respirar → natimorto (sem personalidade, mas proteção a nome/imagem/sepultura).
+> **O erro clássico:** a FCC pergunta *quando* a personalidade começa (nascimento com vida, nunca a concepção) e troca os nomes das teorias.
+
+- **Capacidade** = aptidão para exercer direitos. Duas faces: **capacidade de direito** (de gozo — toda pessoa tem, desde o nascimento com vida) e **capacidade de fato** (de exercício — nem todos têm). Quem tem as duas tem **capacidade plena**. Rol de incapazes é **taxativo**.
+- **Absolutamente incapaz (art. 3º): só o menor de 16 anos** (redação da Lei 13.146/2015). É **representado**; ato sem representação → **nulo**.
+- **Relativamente incapazes (art. 4º):** maiores de 16 e menores de 18; **ébrios habituais** e viciados em tóxico; os que, por causa **transitória ou permanente**, não puderem exprimir a vontade; **pródigos**. São **assistidos**; ato sem assistência → **anulável**.
+
+> [!quote]- Texto literal: Arts. 3º e 4º, CC (Aula 01, p. 7)
+> Art. 3º São absolutamente incapazes de exercer pessoalmente os atos da vida civil os menores de 16 (dezesseis) anos.
+> Art. 4º São incapazes, relativamente a certos atos ou à maneira de os exercer: I - os maiores de dezesseis e menores de dezoito anos; II - os ébrios habituais e os viciados em tóxico; III - aqueles que, por causa transitória ou permanente, não puderem exprimir sua vontade; IV - os pródigos.
+
+- ⚠️ **Pessoa com deficiência não é incapaz** (Lei 13.146/2015, art. 6º): a deficiência **não afeta** a plena capacidade civil. FCC TRT-9 2022: pessoa de 21 anos com "discernimento reduzido" → **plenamente capaz**.
+- ⚠️ **Ébrio habitual × eventual:** só o **habitual** é relativamente incapaz; o ébrio eventual não entra no rol (FCC DETRAN-AP 2022).
+- **Indígena:** capacidade regulada por legislação especial (Estatuto do Índio, Lei 6.001/73) — art. 4º, p.ú.
+
+> [!tip]- Lupa: incapacidade absoluta × relativa (e quem saiu do rol)
+> **A ideia em uma frase:** a Lei 13.146/2015 enxugou o rol — hoje só o menor de 16 é absolutamente incapaz; todo "não-idade" virou relativo.
+> **O passo a passo:** menor de 16 → absoluto (representado, ato nulo); 16–18, ébrio habitual, viciado em tóxico, não-exprimir-vontade, pródigo → relativo (assistido, ato anulável); deficiência sozinha → capaz.
+> **O erro clássico:** a FCC põe "enfermidade/deficiência mental", "ébrio eventual" e "idoso" como incapazes — todos errados. E troca representado × assistido.
+
+- **Maioridade:** cessa aos **18 anos completos** (art. 5º caput).
+- **Emancipação** = antecipação da capacidade plena; **irrevogável e definitiva** (emancipado divorciado/viúvo **não** volta a ser incapaz); rol do art. 5º, p.ú. é **taxativo**. Três tipos:
+    - **Voluntária** — concessão dos pais (ou de um na falta do outro), **instrumento público**, ≥ 16 anos, **sem** homologação judicial.
+    - **Judicial** — sentença do juiz, ouvido o tutor, se só um dos pais quiser; ≥ 16 anos.
+    - **Legal** — casamento; exercício de **emprego público efetivo** (não comissionado); **colação de grau em curso superior**; estabelecimento civil/comercial ou relação de emprego com **economia própria** (≥ 16 anos).
+
+> [!quote]- Texto literal: Art. 5º, parágrafo único, CC (Aula 01, p. 9-10)
+> Cessará, para os menores, a incapacidade: I - pela concessão dos pais, ou de um deles na falta do outro, mediante instrumento público, independentemente de homologação judicial, ou por sentença do juiz, ouvido o tutor, se o menor tiver dezesseis anos completos; II - pelo casamento; III - pelo exercício de emprego público efetivo; IV - pela colação de grau em curso de ensino superior; V - pelo estabelecimento civil ou comercial, ou pela existência de relação de emprego, desde que, em função deles, o menor com dezesseis anos completos tenha economia própria.
+
+- ⚠️ **Pegadinhas FCC de emancipação:** "detentor da guarda" (não — são os **pais**); "instrumento particular" (não — **público**); "12–15 anos" (não — **≥ 16**); morte dos pais **não** emancipa.
+
+### Morte, comoriência e registro (arts. 6 a 10)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Morte real** = morte cerebral/encefálica (há corpo/atestado); **morte presumida** = sem corpo.
+- **Morte presumida com declaração de ausência** (art. 6º): a pessoa some sem evento extraordinário → processo de ausência → sucessão definitiva.
+- **Morte presumida sem declaração de ausência** (art. 7º): (I) extremamente provável a morte de quem estava em **perigo de vida**; (II) desaparecido em **campanha/prisioneiro** não encontrado até **2 anos após o fim da guerra**. Exige **esgotamento das buscas** e a sentença **fixa a data provável** do falecimento.
+
+> [!quote]- Texto literal: Arts. 6º e 7º, CC (Aula 01, p. 11-12)
+> Art. 6º A existência da pessoa natural termina com a morte; presume-se esta, quanto aos ausentes, nos casos em que a lei autoriza a abertura de sucessão definitiva.
+> Art. 7º Pode ser declarada a morte presumida, sem decretação de ausência: I - se for extremamente provável a morte de quem estava em perigo de vida; II - se alguém, desaparecido em campanha ou feito prisioneiro, não for encontrado até dois anos após o término da guerra.
+
+- ⚠️ **Pegadinha FCC:** a morte presumida **pode** ser declarada sem decretação de ausência (TRT-14 2022) e não se limita ao "perigo de vida" (é uma das hipóteses, não a única).
+- **Comoriência (art. 8º):** dois ou mais morrem na mesma ocasião sem saber quem precedeu → **presumem-se simultaneamente mortos**. Relevância **só sucessória**, se os comorientes forem da mesma família (entre comorientes não há transmissão de herança).
+
+> [!quote]- Texto literal: Art. 8º, CC (Aula 01, p. 13)
+> Se dois ou mais indivíduos falecerem na mesma ocasião, não se podendo averiguar se algum dos comorientes precedeu aos outros, presumir-se-ão simultaneamente mortos.
+
+- **Registro (art. 9º) × averbação (art. 10):** o registro **cria** o ato no Registro Civil de Pessoas Naturais; a averbação **modifica** ato já registrado.
+    - **Registram-se:** nascimentos, casamentos, óbitos; emancipação (outorga dos pais ou sentença); interdição (absoluta ou relativa); sentença declaratória de ausência e morte presumida.
+    - **Averbam-se:** sentenças de nulidade/anulação do casamento, divórcio, separação e restabelecimento da sociedade conjugal; atos que declararem/reconhecerem a filiação.
+
+> [!quote]- Texto literal: Arts. 9º e 10, CC (Aula 01, p. 14)
+> Art. 9º Serão registrados em registro público: I - os nascimentos, casamentos e óbitos; II - a emancipação por outorga dos pais ou por sentença do juiz; III - a interdição por incapacidade absoluta ou relativa; IV - a sentença declaratória de ausência e de morte presumida.
+> Art. 10. Far-se-á averbação em registro público: I - das sentenças que decretarem a nulidade ou anulação do casamento, o divórcio, a separação judicial e o restabelecimento da sociedade conjugal; II - dos atos judiciais ou extrajudiciais que declararem ou reconhecerem a filiação.
+
+> [!info]- Ponte
+> - [[P1 - Direito Civil#Ausência (arts. 22 a 39)]] — a morte presumida *com* declaração de ausência desemboca na sucessão definitiva do ausente.
+
+### Direitos da personalidade (arts. 11 a 21)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- Direitos **inerentes à dignidade humana**, extrapatrimoniais; rol é **exemplificativo**. **Características:** absolutos (erga omnes), irrenunciáveis, intransmissíveis, indisponíveis, **não podem sofrer limitação voluntária** (doutrina admite exceção: Enunciado 4 CJF — desde que não permanente nem geral), imprescritíveis, inatos, vitalícios.
+
+> [!quote]- Texto literal: Art. 11, CC (Aula 01, p. 144)
+> Com exceção dos casos previstos em lei, os direitos da personalidade são intransmissíveis e irrenunciáveis, não podendo o seu exercício sofrer limitação voluntária.
+
+> [!tip]- Lupa: as características dos direitos da personalidade
+> **A ideia em uma frase:** nascem com a pessoa, não se vendem, não se renunciam e não prescrevem — mas o *exercício* admite cessão de uso (imagem, direito autoral).
+> **O passo a passo:** intransmissível + irrenunciável → indisponível; a indisponibilidade é **relativa** (cede-se o *uso*). Imprescritível é o *direito*, não os efeitos patrimoniais.
+> **O erro clássico:** a banca diz que são "disponíveis"/"renunciáveis", ou que a prescrição atinge o próprio direito (só atinge os **efeitos patrimoniais**).
+
+- **Tutela (art. 12):** exigir que cesse ameaça/lesão + perdas e danos; **post mortem**, legitimados = cônjuge sobrevivente, parente em linha reta ou colateral até **4º grau**.
+- **Corpo (arts. 13–15):** proibida a disposição que implique **diminuição permanente** da integridade física ou contrarie os bons costumes (salvo **exigência médica** ou transplante — lei especial); disposição **gratuita** do corpo para depois da morte (fim científico/altruístico), **revogável a qualquer tempo**; ninguém é obrigado a tratamento com **risco de vida**.
+- **Nome (arts. 16–19):** protege prenome, sobrenome e **pseudônimo** (se usado em atividade lícita); proibido empregar nome alheio que exponha ao **desprezo público** (mesmo sem intenção difamatória) e em **propaganda comercial sem autorização**.
+- **Imagem (art. 20):** proibida a divulgação/exposição sem autorização, se atingir honra, boa fama, respeitabilidade ou para fins comerciais (salvo administração da justiça/ordem pública). **Post mortem**, legitimados = **só cônjuge, ascendentes e descendentes** (sem colateral). **Súm. 403 STJ:** indenização por imagem não autorizada **independe de prova de prejuízo**.
+- **Vida privada (art. 21):** inviolável; o juiz adota providências a requerimento do interessado.
+- ⚠️ **Jurisprudência-chave:** **ADI 4815 (STF)** — biografias **não** exigem autorização prévia (interpretação conforme arts. 20–21); **RE 1.010.606 (STF)** — não existe "direito ao esquecimento"; **Súm. 227 STJ** — PJ pode sofrer dano moral; voz humana é protegida (J. Teses 138 STJ).
+
+> [!quote]- Texto literal: Arts. 16, 17, 18, 20 e 21, CC (Aula 01, p. 149-153)
+> Art. 16. Toda pessoa tem direito ao nome, nele compreendidos o prenome e o sobrenome.
+> Art. 17. O nome da pessoa não pode ser empregado por outrem em publicações ou representações que a exponham ao desprezo público, ainda quando não haja intenção difamatória.
+> Art. 18. Sem autorização, não se pode usar o nome alheio em propaganda comercial.
+> Art. 20. Salvo se autorizadas, ou se necessárias à administração da justiça ou à manutenção da ordem pública, a divulgação de escritos, a transmissão da palavra, ou a publicação, a exposição ou a utilização da imagem de uma pessoa poderão ser proibidas, a seu requerimento e sem prejuízo da indenização que couber, se lhe atingirem a honra, a boa fama ou a respeitabilidade, ou se se destinarem a fins comerciais.
+> Art. 21. A vida privada da pessoa natural é inviolável, e o juiz, a requerimento do interessado, adotará as providências necessárias para impedir ou fazer cessar ato contrário a esta norma.
+
+> [!info]- Ponte
+> - [[P1 - Direito Civil#Disposições Gerais - Pessoas Jurídicas (arts. 40 a 52)]] — art. 52 estende os direitos da personalidade às PJ "no que couber" (dano moral da PJ).
+
+### Ausência (arts. 22 a 39)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Ausência** = desaparecimento sem notícia nem representante/procurador. Três fases: **curadoria dos bens → sucessão provisória → sucessão definitiva** (que leva à morte presumida).
+
+> [!quote]- Texto literal: Art. 22, CC (Aula 01, p. 216)
+> Desaparecendo uma pessoa do seu domicílio sem dela haver notícia, se não houver deixado representante ou procurador a quem caiba administrar-lhe os bens, o juiz, a requerimento de qualquer interessado ou do Ministério Público, declarará a ausência, e nomear-lhe-á curador.
+
+- **Curadoria (arts. 22–25):** curador = **cônjuge** (não separado judicialmente, nem de fato há mais de 2 anos); na falta, **pais** e depois **descendentes** (art. 25).
+- **Sucessão provisória (arts. 26–36):** após **1 ano** da arrecadação (ou **3 anos** se deixou representante/procurador), os interessados podem requerer. Interessados (art. 27): cônjuge não separado; herdeiros (legítimos/testamentários); titulares de direito dependente da morte; credores de obrigações vencidas. A sentença só produz efeito **180 dias após publicada** (art. 28). Herdeiros dão **garantias** (penhor/hipoteca) para imitir-se na posse — exceto **cônjuge, ascendentes e descendentes** (art. 30, §2º). Imóvel só se aliena/hipoteca por ordem judicial para **evitar a ruína** (art. 31). Frutos: cônjuge/ascendente/descendente ficam com **todos**; demais herdeiros capitalizam **metade** e prestam contas anuais (art. 33). Ausente que volta perde os frutos se a ausência foi **voluntária e injustificada** (art. 33, p.ú.).
+
+> [!quote]- Texto literal: Arts. 26, 28 e 37, CC (Aula 01, p. 216-220)
+> Art. 26. Decorrido um ano da arrecadação dos bens do ausente, ou, se ele deixou representante ou procurador, em se passando três anos, poderão os interessados requerer que se declare a ausência e se abra provisoriamente a sucessão.
+> Art. 28. A sentença que determinar a abertura da sucessão provisória só produzirá efeito cento e oitenta dias depois de publicada pela imprensa; mas, logo que passe em julgado, proceder-se-á à abertura do testamento, se houver, e ao inventário e partilha dos bens, como se o ausente fosse falecido.
+> Art. 37. Dez anos depois de passada em julgado a sentença que concede a abertura da sucessão provisória, poderão os interessados requerer a sucessão definitiva e o levantamento das cauções prestadas.
+
+- **Sucessão definitiva (arts. 37–39):** **10 anos** após o trânsito em julgado da sentença que abriu a provisória (ou **5 anos** se o ausente tinha **80 anos** — art. 38). Ausente que regressar nos **10 anos** seguintes à definitiva: só os bens no estado em que se acharem, os sub-rogados ou o preço (art. 39). Não regressando e sem interessado: bens vão ao **Município/DF** (ou União, se em território federal) — art. 39, p.ú.
+
+> [!info]- Ponte
+> - [[P1 - Direito Civil#Morte, comoriência e registro (arts. 6 a 10)]] — a ausência é o caminho da morte presumida *com* declaração de ausência (art. 6º).
+
 ## - Pessoas Jurídicas;
 ### Disposições Gerais - Pessoas Jurídicas (arts. 40 a 52)
 - [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/6/assuntos/2013?indice=1&materia=3903)
     
+- **Pessoa jurídica** = ente criado pelas normas, com capacidade de direitos/deveres e **autonomia patrimonial** em relação aos membros. O CC adota a **teoria da realidade técnica**. Elementos: pluralidade de pessoas, bens, finalidades comuns, ato constitutivo, **registro** e objeto lícito.
+- **Classificação (art. 40):** de **direito público** — **interno** (União, Estados, DF, Territórios, Municípios, autarquias, associações públicas e demais entidades criadas por lei) ou **externo** (Estados estrangeiros e organismos internacionais) — e de **direito privado** (fundações, associações, sociedades, EIRELI etc.). ⚠️ **Empresas públicas e sociedades de economia mista são de direito privado**.
+
+> [!quote]- Texto literal: Art. 40, CC (Aula 02, p. 4)
+> As pessoas jurídicas são de direito público, interno ou externo, e de direito privado.
+
+- **Extinção (art. 51):** dissolução (ou cassação da autorização) → a PJ **subsiste para os fins de liquidação** até esta se concluir; averba-se a dissolução no registro; encerrada a liquidação, **cancela-se** a inscrição.
+
+> [!quote]- Texto literal: Art. 51, CC (Aula 02, p. 6)
+> Nos casos de dissolução da pessoa jurídica ou cassada a autorização para seu funcionamento, ela subsistirá para os fins de liquidação, até que esta se conclua.
+
+- **Direitos da personalidade da PJ (art. 52):** aplicam-se às PJ "no que couber" → a PJ pode sofrer **dano moral** (honra objetiva). **Súm. 227 STJ.**
+
+> [!quote]- Texto literal: Art. 52, CC + Súm. 227 STJ (Aula 02, p. 6)
+> Art. 52. Aplica-se às pessoas jurídicas, no que couber, a proteção dos direitos da personalidade.
+> Súmula 227 do STJ: A pessoa jurídica pode sofrer dano moral.
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo]] — autarquias e associações públicas entram no rol das PJ de direito público interno (art. 41).
+
 ### Das Associações (arts. 53 a 61)
 - [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/6/assuntos/2015?indice=1&materia=3903)
     
+- **Associação** = união de pessoas para **fins não econômicos** (art. 53); **não há direitos/obrigações recíprocos entre associados**. Pode exercer **atividade econômica**, desde que **sem finalidade lucrativa** (Enunciado 534 CJF) — o que arrecada reverte à própria associação.
+- **Estatuto (art. 54):** requisitos mínimos (denominação, fins e sede; admissão/demissão/exclusão; direitos e deveres; fontes de recursos; órgãos deliberativos; alteração do estatuto e dissolução; gestão e aprovação de contas). A falta de requisito gera **nulidade** (não anulabilidade).
+
+> [!quote]- Texto literal: Arts. 53 e 54 (caput), CC (Aula 02, p. 40-41)
+> Art. 53. Constituem-se as associações pela união de pessoas que se organizem para fins não econômicos. Parágrafo único. Não há, entre os associados, direitos e obrigações recíprocos.
+> Art. 54. Sob pena de nulidade, o estatuto das associações conterá: I - a denominação, os fins e a sede da associação; II - os requisitos para a admissão, demissão e exclusão dos associados; III - os direitos e deveres dos associados; IV - as fontes de recursos para sua manutenção; V - o modo de constituição e de funcionamento dos órgãos deliberativos; VI - as condições para a alteração das disposições estatutárias e para a dissolução; VII - a forma de gestão administrativa e de aprovação das respectivas contas.
+
+- **Associados (arts. 55–57):** direitos iguais, mas o estatuto pode criar categorias com vantagens (art. 55); a qualidade de associado é **intransmissível**, salvo disposição do estatuto (art. 56); exclusão só com **justa causa** + procedimento com **direito de defesa e recurso** (art. 57).
+- **Assembleia geral (arts. 59–60):** compete **privativamente** destituir os administradores e alterar o estatuto (quórum definido no estatuto); convocação na forma do estatuto, garantido a **1/5** dos associados o direito de promovê-la.
+- **Dissolução (art. 61):** o remanescente do patrimônio líquido vai à entidade de fins não econômicos designada no estatuto (ou, omisso, por deliberação dos associados, a instituição municipal/estadual/federal de fins idênticos ou semelhantes).
+- ⚠️ **CF/88, art. 5º, XX:** ninguém pode ser compelido a associar-se ou a permanecer associado.
+
 ### Das Fundações (arts. 62 a 69)
 - [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/6/assuntos/2017?indice=1&materia=3903)
@@ -354,14 +581,84 @@ Já nos termos do art. 69 do CC, as **hipóteses de extinção de uma fundaçã
 
 
     
+- **Fundação** = PJ criada por **instituidor** que destina **bens livres** a um fim, por **escritura pública ou testamento** (art. 62). Fins **taxativos** (art. 62, p.ú.): assistência social; cultura; educação; saúde; segurança alimentar e nutricional; meio ambiente; pesquisa científica; ética/cidadania/direitos humanos; atividades religiosas.
+
+> [!quote]- Texto literal: Art. 62 e parágrafo único, CC (Aula 02, p. 61-62)
+> Art. 62. Para criar uma fundação, o seu instituidor fará, por escritura pública ou testamento, dotação especial de bens livres, especificando o fim a que se destina, e declarando, se quiser, a maneira de administrá-la.
+> Parágrafo único. A fundação somente poderá constituir-se para fins de: I – assistência social; II – cultura, defesa e conservação do patrimônio histórico e artístico; III – educação; IV – saúde; V – segurança alimentar e nutricional; VI – defesa, preservação e conservação do meio ambiente e promoção do desenvolvimento sustentável; VII – pesquisa científica, desenvolvimento de tecnologias alternativas, modernização de sistemas de gestão, produção e divulgação de informações e conhecimentos técnicos e científicos; VIII – promoção da ética, da cidadania, da democracia e dos direitos humanos; IX – atividades religiosas.
+
+- **Bens insuficientes (art. 63):** incorporam-se a outra fundação de fim igual ou semelhante, salvo disposição diversa do instituidor.
+- **Transferência (art. 64):** constituída entre vivos, o instituidor é obrigado a transferir a propriedade (ou outro direito real); senão, registra-se em nome dela por **mandado judicial**.
+- **Estatuto (art. 65):** elaborado por quem recebeu o encargo, submetido à aprovação da autoridade competente (com recurso ao juiz); **sem prazo estipulado → 180 dias**, findos os quais a incumbência é do **MP**.
+- **Alteração do estatuto (art. 67):** deliberada por **2/3** dos competentes para gerir e representar; **não contrariar/desvirtuar o fim**; aprovação do **MP no prazo máximo de 45 dias** (findo o qual, ou se o MP denegar, o **juiz supre**, a requerimento do interessado).
+
+> [!quote]- Texto literal: Art. 67, CC (Aula 02, p. 64)
+> Para que se possa alterar o estatuto da fundação é mister que a reforma: I - seja deliberada por dois terços dos competentes para gerir e representar a fundação; II - não contrarie ou desvirtue o fim desta; III – seja aprovada pelo órgão do Ministério Público no prazo máximo de 45 (quarenta e cinco) dias, findo o qual ou no caso de o Ministério Público a denegar, poderá o juiz supri-la, a requerimento do interessado.
+
+> [!tip]- Lupa: alteração do estatuto da fundação (3 requisitos cumulativos)
+> **A ideia em uma frase:** mudar o estatuto de fundação é difícil de propósito — exige maioria qualificada, respeito ao fim e chancela do MP.
+> **O passo a passo:** (1) 2/3 dos gestores deliberam; (2) não desvirtuar o fim; (3) MP aprova em até 45 dias (senão o juiz supre). Os três são **cumulativos**.
+> **O erro clássico:** trocar "2/3" por maioria simples, ou dizer que basta a aprovação do MP sem a deliberação interna dos gestores.
+
 ### Desconsideração da Personalidade Jurídica
 - [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/6/assuntos/2019?indice=1&materia=3903)
     
 
+- **Autonomia patrimonial (art. 49-A):** a PJ **não se confunde** com sócios, associados, instituidores ou administradores; é instrumento **lícito** de alocação e segregação de riscos (incluído pela Lei 13.874/2019).
+
+> [!quote]- Texto literal: Arts. 49-A e 50 (caput), CC (Aula 02, p. 90-93)
+> Art. 49-A. A pessoa jurídica não se confunde com os seus sócios, associados, instituidores ou administradores.
+> Art. 50. Em caso de abuso da personalidade jurídica, caracterizado pelo desvio de finalidade ou pela confusão patrimonial, pode o juiz, a requerimento da parte, ou do Ministério Público quando lhe couber intervir no processo, desconsiderá-la para que os efeitos de certas e determinadas relações de obrigações sejam estendidos aos bens particulares de administradores ou de sócios da pessoa jurídica beneficiados direta ou indiretamente pelo abuso.
+
+- **Teoria maior (art. 50, regra geral):** exige **abuso** = **desvio de finalidade** (usar a PJ para lesar credores ou para atos ilícitos — §1º) **ou confusão patrimonial** (ausência de separação de fato: cumprimento repetitivo pela sociedade de obrigações do sócio/administrador ou vice-versa; transferência de ativos/passivos sem contraprestação, salvo valor insignificante; outros descumprimentos da autonomia — §2º).
+- ⚠️ **Regras da desconsideração (FCC, alta incidência):**
+    - **Não é de ofício** — só a requerimento da parte ou do MP (quando couber intervir); CPC arts. 133–134 (incidente, cabível em todas as fases).
+    - Só alcança sócios/administradores **beneficiados direta ou indiretamente** pelo abuso (e administradores mesmo **não sócios**).
+    - **Grupo econômico, por si só, não autoriza** (§4º).
+    - **Expansão ou alteração da finalidade NÃO é desvio** (§5º).
+    - **Mera insolvência/inexistência de bens não basta** (entendimento dos tribunais superiores).
+    - Desconsiderar **não extingue** a PJ: só torna a personalidade **ineficaz para certos atos** (suspensão temporária no caso concreto).
+- **Teoria menor** (leis especiais; basta o obstáculo ao ressarcimento, **sem** exigir desvio/confusão): **CDC, art. 28** (abuso de direito, excesso de poder, infração da lei, má administração; §5º: quando a personalidade for obstáculo ao ressarcimento do consumidor); **Lei 9.605/98, art. 4º** (ambiental); **Lei 12.529/2011, art. 34** (concorrência).
+- **Desconsideração inversa (art. 50, §3º + CPC 133, §2º):** alcança **bens da sociedade** por dívida do sócio (ex.: sócio transfere bens pessoais à empresa para fraudar credores ou a partilha). FCC cobra muito (DPE-CE 2022; DPE-GO 2021).
+
+> [!tip]- Lupa: teoria maior × teoria menor × inversa
+> **A ideia em uma frase:** maior = exige provar abuso (desvio/confusão); menor = basta o obstáculo ao ressarcimento (consumidor/ambiente); inversa = pega o patrimônio da *sociedade* por dívida do *sócio*.
+> **O passo a passo:** (1) leu "desvio de finalidade ou confusão patrimonial"? é a maior (art. 50); (2) leu "consumidor/meio ambiente/obstáculo ao ressarcimento"? é a menor; (3) dívida do sócio alcançando a empresa? é a inversa.
+> **O erro clássico:** exigir desvio/confusão na teoria menor (lá não precisa), ou aplicar de ofício / por mero grupo econômico / por mera insolvência na maior (tudo errado).
+
+> [!info]- Ponte
+> - [[P1 - Direito Empresarial#Empresário e estabelecimento (Código Civil, arts. 966 a 980 e 1.142 a 1.149)]] — a autonomia patrimonial é o pressuposto da separação sócio × sociedade, tema central do direito de empresa.
+
 ## - Domicílio;
 - [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/6/assuntos/2009?indice=1&materia=3903)
+- **Domicílio** = lugar jurídico da pessoa; residência + **ânimo definitivo** (≠ residência: moradia; ≠ morada: local transitório, como férias).
+- **Voluntário (art. 70):** onde estabelece residência com ânimo definitivo. **Pluralidade (art. 71):** várias residências alternadas → qualquer delas é domicílio.
+- **Profissional (art. 72):** local onde a profissão é exercida (quanto às relações da profissão); também admite pluralidade (p.ú.).
+- **Sem residência habitual (art. 73):** domicílio é o lugar onde **for encontrada** (nômades, circenses, moradores de rua).
+- **Mudança (art. 74):** transfere-se a residência com **intenção manifesta** de mudar.
+
+> [!quote]- Texto literal: Arts. 70 e 72, CC (Aula 02, p. 137-138)
+> Art. 70. O domicílio da pessoa natural é o lugar onde ela estabelece a sua residência com ânimo definitivo.
+> Art. 72. É também domicílio da pessoa natural, quanto às relações concernentes à profissão, o lugar onde esta é exercida.
+
+- **Necessário ou legal (art. 76):** incapaz (o do representante/assistente); servidor público (onde exerce **permanentemente** as funções); militar (onde serve; **Marinha/Aeronáutica → sede do comando**); marítimo (onde o navio está matriculado); preso (onde cumpre a sentença). O domicílio necessário **não exclui** o voluntário.
+
+> [!quote]- Texto literal: Art. 76, CC (Aula 02, p. 139-140)
+> Têm domicílio necessário o incapaz, o servidor público, o militar, o marítimo e o preso. Parágrafo único. O domicílio do incapaz é o do seu representante ou assistente; o do servidor público, o lugar em que exercer permanentemente suas funções; o do militar, onde servir, e, sendo da Marinha ou da Aeronáutica, a sede do comando a que se encontrar imediatamente subordinado; o do marítimo, onde o navio estiver matriculado; e o do preso, o lugar em que cumprir a sentença.
+
+> [!tip]- Lupa: o rol do domicílio necessário (art. 76)
+> **A ideia em uma frase:** para quem não escolhe onde mora, a lei define — por vínculo de dependência ou de função.
+> **O passo a passo:** incapaz → representante/assistente; servidor → funções permanentes; militar → onde serve (Marinha/Aero → sede do comando); marítimo → navio matriculado; preso → onde cumpre a sentença.
+> **O erro clássico:** trocar o domicílio do militar da Marinha/Aeronáutica (é a **sede do comando**, não onde serve) e esquecer que o do servidor é onde exerce **permanentemente** as funções.
+
+- **PJ (art. 75):** União → DF; Estados/Territórios → capitais; Município → onde funciona a administração municipal; demais PJ → onde funcionam diretorias/administrações, ou **domicílio especial** no estatuto. PJ com vários estabelecimentos: cada um é domicílio para os atos nele praticados (art. 75, §1º).
+- **Domicílio de eleição (art. 78):** nos contratos escritos, as partes podem fixar domicílio onde se exercitem/cumpram os direitos e obrigações.
+
+> [!info]- Ponte
+> - [[P1 - Direito Civil#1.7. EFICÁCIA DAS LEIS NO ESPAÇO**]] — o art. 7º da LINDB aplica a *lex domicilii* (lei do domicílio) à capacidade, nome e direitos de família.
+
 ## - Bens;
 - [ ] status [dom:: 2] [peso:: 2]
 
@@ -379,6 +676,15 @@ Art. 83 do CC - Consideram-se móveis para os efeitos legais:
 Art. 86 do CC - São <font color="#245bdb">consumíveis</font> os bens móveis cujo uso importa destruição imediata da própria substância, <mark style="background:#d2cbff">sendo também considerados tais os destinados à alienação.</mark>
 
 
+
+- **Principais × acessórios (art. 92) e gravitação jurídica:** principal existe sobre si; acessório supõe o principal. Regra: **o acessório segue o principal** (gravitação). Subdivisões do acessório no CC: **partes integrantes, pertenças, frutos, produtos e benfeitorias**.
+- ⚠️ **Partes integrantes × pertenças (arts. 93–94):** **parte integrante** compõe o principal (roda/pneu, lâmpada, lente) e o **acompanha** na negociação. **Pertença** serve ao uso/serviço/aformoseamento mas **não se integra** (trator da fazenda, som do carro, mobília) → **NÃO acompanha** o principal, salvo lei, vontade das partes ou circunstâncias do caso (art. 94).
+
+> [!quote]- Texto literal: Arts. 93 e 94, CC (Aula 04, p. 16)
+> Art. 93. São pertenças os bens que, não constituindo partes integrantes, se destinam, de modo duradouro, ao uso, ao serviço ou ao aformoseamento de outro.
+> Art. 94. Os negócios jurídicos que dizem respeito ao bem principal não abrangem as pertenças, salvo se o contrário resultar da lei, da manifestação de vontade, ou das circunstâncias do caso.
+
+- ⚠️ **Frutos × produtos (art. 95):** **fruto** = periódico e **não diminui** a substância (fruta, crias, juros/aluguel — naturais/industriais/civis); **produto** = extraído e **diminui** a substância (minério, petróleo). Ambos podem ser objeto de negócio **ainda não separados** do principal (art. 95). **Benfeitorias (96–97):** necessárias (conservar) / úteis (melhorar) / voluptuárias (deleite); **não é benfeitoria** o acréscimo sem intervenção do proprietário/possuidor (97 — é acessão).
 
 ### 2.1. CLASSIFICAÇÃO DOUTRINÁRIA
 - [ ] status [dom:: 2] [peso:: 2]
@@ -586,6 +892,123 @@ Os defeitos do negócio jurídico são **imperfeições oriundas da declaraçã
 **OUTROS Anuláveis, sem previsão específica = 2 anos**
 
 
+### Fatos jurídicos e negócio jurídico (arts. 104 a 114)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Fato jurídico** = acontecimento (natural ou humano) que cria, modifica ou extingue relações jurídicas. Classificação (lato sensu): **fato jurídico stricto sensu** (independe da vontade: nascimento, morte, decurso do tempo, terremoto), **ato-fato jurídico** (há conduta mas a vontade é irrelevante: caça, achado de tesouro), **ato jurídico lato sensu** (depende da vontade) → **lícito** (ato jurídico stricto sensu × negócio jurídico) e **ilícito**.
+- **Ato jurídico stricto sensu** (não negocial): os efeitos são **fixados pela lei**, não escolhidos (fixação de domicílio, reconhecimento de paternidade). **Negócio jurídico** (negocial): os efeitos são **escolhidos pelas partes** dentro da lei (contratos, casamento, testamento). Unilateral (1 vontade) / bilateral / plurilateral.
+- **Planos do negócio (escada ponteana — Pontes de Miranda):** **existência** (elementos essenciais: agente, objeto, forma, manifestação de vontade) → **validade** (art. 104) → **eficácia** (elementos acidentais: condição, termo, encargo).
+- **Requisitos de validade (art. 104):** **agente capaz**; **objeto lícito, possível, determinado ou determinável**; **forma prescrita ou não defesa em lei** (mais a manifestação de vontade livre).
+
+> [!quote]- Texto literal: Art. 104, CC (Aula 05, p. 10)
+> A validade do negócio jurídico requer: I - agente capaz; II - objeto lícito, possível, determinado ou determinável; III - forma prescrita ou não defesa em lei.
+
+- **Objeto (arts. 105–106):** a incapacidade **relativa** não pode ser invocada pela outra parte em benefício próprio (art. 105); a impossibilidade **inicial** do objeto **não invalida** se for **relativa** ou se cessar antes da condição (art. 106).
+- **Forma/manifestação (arts. 107–112):** liberdade de forma (107); **escritura pública** obrigatória p/ direitos reais sobre imóveis **> 30 salários mínimos** (108); cláusula de "não valer sem instrumento público" torna a forma **da substância do ato** (109); **reserva mental** não invalida, salvo se o destinatário a conhecia (110); **silêncio importa anuência** quando as circunstâncias/usos autorizarem (111); atende-se mais à **intenção** que ao sentido literal (112).
+
+> [!quote]- Texto literal: Arts. 107, 108, 110, 111 e 112, CC (Aula 05, p. 13-16)
+> Art. 107. A validade da declaração de vontade não dependerá de forma especial, senão quando a lei expressamente a exigir.
+> Art. 108. Não dispondo a lei em contrário, a escritura pública é essencial à validade dos negócios jurídicos que visem à constituição, transferência, modificação ou renúncia de direitos reais sobre imóveis de valor superior a trinta vezes o maior salário mínimo vigente no País.
+> Art. 110. A manifestação de vontade subsiste ainda que o seu autor haja feito a reserva mental de não querer o que manifestou, salvo se dela o destinatário tinha conhecimento.
+> Art. 111. O silêncio importa anuência, quando as circunstâncias ou os usos o autorizarem, e não for necessária a declaração de vontade expressa.
+> Art. 112. Nas declarações de vontade se atenderá mais à intenção nelas consubstanciada do que ao sentido literal da linguagem.
+
+- **Interpretação (arts. 113–114):** conforme a **boa-fé** e os **usos do lugar** (113; §1º: comportamento posterior, usos, boa-fé, favorecer quem não redigiu, racionalidade econômica); negócios **benéficos e renúncia interpretam-se estritamente** (114).
+
+### Representação (arts. 115 a 120)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Poderes de representação (art. 115):** conferem-se **por lei ou pelo interessado**. A manifestação do representante, **nos limites dos poderes**, produz efeitos **no representado** (116).
+- **Negócio consigo mesmo (art. 117):** é **anulável** o negócio que o representante celebrar **consigo mesmo** (ou por conta de outrem no seu interesse), salvo se a lei ou o representado permitir.
+- **Prova dos poderes (art. 118):** o representante prova sua qualidade e a extensão dos poderes; senão, responde pelos atos que os excederem.
+- **Conflito de interesses (art. 119):** é **anulável** o negócio concluído pelo representante **em conflito de interesses** com o representado, se o fato era ou devia ser conhecido de quem tratou.
+
+> [!quote]- Texto literal: Arts. 115, 117 e 119, CC (Aula 05, p. 66-70)
+> Art. 115. Os poderes de representação conferem-se por lei ou pelo interessado.
+> Art. 117. Salvo se o permitir a lei ou o representado, é anulável o negócio jurídico que o representante, no seu interesse ou por conta de outrem, celebrar consigo mesmo.
+> Art. 119. É anulável o negócio concluído pelo representante em conflito de interesses com o representado, se tal fato era ou devia ser do conhecimento de quem com aquele tratou.
+
+### Condição, termo e encargo (arts. 121 a 137)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Condição (art. 121):** cláusula que subordina o efeito do negócio a **evento futuro e incerto**. **Suspensiva** (só se adquire o direito quando implementada — 125) × **resolutiva** (vigora desde já, resolve-se se implementada — 127).
+- ⚠️ **Condições defesas (art. 122):** as contrárias à lei/ordem pública/bons costumes, e as **puramente potestativas** (sujeitam o negócio ao puro arbítrio de uma parte). **Invalidam o negócio** (123): ilícitas/impossíveis suspensivas/incompreensíveis-contraditórias. **Inexistentes** (124): as impossíveis **resolutivas**.
+- **Termo (arts. 131, 135):** evento **futuro e certo**. O termo **inicial suspende o exercício, mas não a aquisição** do direito (131).
+- **Encargo/modo (art. 136):** **não suspende** a aquisição nem o exercício do direito, salvo se imposto como condição suspensiva.
+
+> [!quote]- Texto literal: Arts. 121, 125, 127 e 136, CC (Aula 05, p. 76-83)
+> Art. 121. Considera-se condição a cláusula que, derivando exclusivamente da vontade das partes, subordina o efeito do negócio jurídico a evento futuro e incerto.
+> Art. 125. Subordinando-se a eficácia do negócio jurídico à condição suspensiva, enquanto esta se não verificar, não se terá adquirido o direito, a que ele visa.
+> Art. 127. Se for resolutiva a condição, enquanto esta se não realizar, vigorará o negócio jurídico, podendo exercer-se desde a conclusão deste o direito por ele estabelecido.
+> Art. 136. O encargo não suspende a aquisição nem o exercício do direito, salvo quando expressamente imposto no negócio jurídico, pelo disponente, como condição suspensiva.
+
+> [!tip]- Lupa: condição suspensiva × resolutiva (e o termo)
+> **A ideia em uma frase:** suspensiva = o direito "fica no aguardo"; resolutiva = o direito já nasce, mas pode "morrer"; termo = prazo certo.
+> **O passo a passo:** (1) efeito depende de evento futuro e **incerto**? é condição; (2) futuro e **certo**? é termo. Na condição: enquanto não implementada, suspensiva = **não adquire**; resolutiva = **já vigora**.
+> **O erro clássico:** a FCC troca os efeitos — diz que na suspensiva "já se adquire o direito" (errado) e que o termo inicial "suspende a aquisição" (errado: suspende só o exercício, art. 131).
+
+### Defeitos do negócio jurídico (arts. 138 a 165)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Defeitos = vícios** que tornam o negócio **anulável**. **Vícios de consentimento** (vontade viciada): **erro, dolo, coação, estado de perigo, lesão**. **Vícios sociais** (vontade desviada da boa-fé): **fraude contra credores** e **simulação** (esta é causa de **nulidade**, art. 167).
+- **Erro (arts. 138–144):** falsa noção da realidade; é **anulável** se **substancial** e perceptível por pessoa de diligência normal (138). **Falso motivo** só vicia se expresso como razão determinante (140); **erro de cálculo** só autoriza **retificação** (143); erro não prejudica se a outra parte se oferecer para executar conforme a vontade real (144).
+- **Dolo (arts. 145–150):** artifício/malícia para induzir a erro; anulável se for a **causa** do negócio (145). **Dolo acidental** (o negócio se faria de outro jeito) **não anula**, só perdas e danos (146). **Omissão dolosa** (silêncio intencional) vicia (147); dolo de **terceiro** anula se a parte beneficiada sabia (148); **dolo bilateral**: nenhuma parte pode alegá-lo (150).
+- **Coação (arts. 151–155):** **fundado temor de dano iminente e considerável** à pessoa/família/bens (151); aprecia-se conforme sexo, idade, condição (152); **ameaça do exercício normal de direito não é coação** (153); coação de terceiro anula se a parte beneficiada tinha/ devia ter conhecimento (154).
+- **Estado de perigo (art. 156):** alguém, premido da necessidade de **salvar-se ou a pessoa da família** de grave dano **conhecido pela outra parte**, assume obrigação **excessivamente onerosa**.
+- **Lesão (art. 157):** sob **premente necessidade ou inexperiência**, obriga-se a prestação **manifestamente desproporcional**. **Não se anula** se oferecido **suplemento suficiente** (art. 157, §2º).
+- **Fraude contra credores (arts. 158–165):** negócios do devedor **insolvente** (transmissão gratuita ou remissão — 158; onerosos se a insolvência era notória — 159), anuláveis pelos credores **quirografários** (ação pauliana/revocatória).
+- ⚠️ **Simulação (art. 167):** é **NULA** (não anulável); mas **subsiste o negócio dissimulado** se válido na substância e forma.
+
+> [!quote]- Texto literal: Arts. 145, 151, 156, 157, 158 e 167, CC (Aula 06)
+> Art. 145. São os negócios jurídicos anuláveis por dolo, quando este for a sua causa.
+> Art. 151. A coação, para viciar a declaração da vontade, há de ser tal que incuta ao paciente fundado temor de dano iminente e considerável à sua pessoa, à sua família, ou aos seus bens.
+> Art. 156. Configura-se o estado de perigo quando alguém, premido da necessidade de salvar-se, ou a pessoa de sua família, de grave dano conhecido pela outra parte, assume obrigação excessivamente onerosa.
+> Art. 157. Ocorre a lesão quando uma pessoa, sob premente necessidade, ou por inexperiência, se obriga a prestação manifestamente desproporcional ao valor da prestação oposta.
+> Art. 167. É nulo o negócio jurídico simulado, mas subsistirá o que se dissimulou, se válido for na substância e na forma.
+
+> [!tip]- Lupa: erro × dolo × coação
+> **A ideia em uma frase:** erro é a falsa noção **espontânea**; dolo e coação são **induzidos** — um pela malícia, outro pelo medo.
+> **O passo a passo:** (1) a pessoa se enganou sozinha? **erro**; (2) foi enganada por artifício de outrem? **dolo**; (3) foi forçada por ameaça? **coação**.
+> **O erro clássico:** a FCC descreve uma cena e pergunta o vício — troca dolo por erro ("foi induzido" é dolo, não erro) e põe "ameaça de exercer direito normal" como coação (não é, art. 153).
+
+> [!tip]- Lupa: estado de perigo × lesão
+> **A ideia em uma frase:** os dois são desproporção onerosa, mas o gatilho muda — perigo = salvar vida; lesão = necessidade/inexperiência.
+> **O passo a passo:** (1) a pessoa paga caro para **salvar-se ou salvar a família** de dano grave **conhecido do outro**? → estado de perigo (156); (2) paga caro por **necessidade ou inexperiência** (sem o risco iminente)? → lesão (157).
+> **O erro clássico:** trocar um pelo outro; e esquecer que na lesão o negócio **não se anula** se o favorecido oferecer **suplemento suficiente** (157, §2º).
+
+### Invalidade do negócio jurídico (arts. 166 a 184)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Nulidade (absoluta — art. 166):** viola **ordem pública**; é **nulo** o negócio: celebrado por **absolutamente incapaz**; objeto **ilícito/impossível/indeterminável**; **motivo determinante comum ilícito**; sem **forma prescrita**; preterida **solenidade essencial**; fraudar **lei imperativa**; quando a lei **taxativamente o declarar nulo** (ou proibir sem sanção).
+- ⚠️ **Nulidade:** pode ser alegada por **qualquer interessado ou MP**; o juiz pronuncia **de ofício** e **não pode supri-la** (168); **não convalesce pelo tempo** nem admite confirmação (169); mas admite **conversão substancial** (170: nulo que contiver requisitos de outro negócio válido, subsiste este); efeitos **ex tunc** (retroagem).
+
+> [!quote]- Texto literal: Arts. 166, 168, 169 e 170, CC (Aula 06, p. 181-182)
+> Art. 166. É nulo o negócio jurídico quando: I - celebrado por pessoa absolutamente incapaz; II - for ilícito, impossível ou indeterminável o seu objeto; III - o motivo determinante, comum a ambas as partes, for ilícito; IV - não revestir a forma prescrita em lei; V - for preterida alguma solenidade que a lei considere essencial para a sua validade; VI - tiver por objetivo fraudar lei imperativa; VII - a lei taxativamente o declarar nulo, ou proibir-lhe a prática, sem cominar sanção.
+> Art. 168. As nulidades dos artigos antecedentes podem ser alegadas por qualquer interessado, ou pelo Ministério Público, quando lhe couber intervir. Parágrafo único. As nulidades devem ser pronunciadas pelo juiz, quando conhecer do negócio jurídico ou dos seus efeitos e as encontrar provadas, não lhe sendo permitido supri-las, ainda que a requerimento das partes.
+> Art. 169. O negócio jurídico nulo não é suscetível de confirmação, nem convalesce pelo decurso do tempo.
+> Art. 170. Se, porém, o negócio jurídico nulo contiver os requisitos de outro, subsistirá este quando o fim a que visavam as partes permitir supor que o teriam querido, se houvessem previsto a nulidade.
+
+- **Anulabilidade (relativa — art. 171):** viola **interesse particular**; é **anulável**: por **incapacidade relativa** do agente; por **vício** (erro, dolo, coação, estado de perigo, lesão, fraude contra credores).
+- ⚠️ **Anulabilidade:** só os **interessados** alegam, **não se pronuncia de ofício**, e aproveita **só a quem alegou** (salvo solidariedade/indivisibilidade — 177); pode ser **confirmada** pelas partes (172), **convalesce** pelo decurso do prazo.
+- **Prazo decadencial (arts. 178–179):** **4 anos** (coação → do dia em que **cessar**; erro/dolo/fraude/estado de perigo/lesão → da **realização**; incapaz → da **cessação da incapacidade**); **2 anos** para os demais casos sem prazo (179).
+
+> [!quote]- Texto literal: Arts. 171, 177, 178 e 179, CC (Aula 06, p. 184-185)
+> Art. 171. Além dos casos expressamente declarados na lei, é anulável o negócio jurídico: I - por incapacidade relativa do agente; II - por vício resultante de erro, dolo, coação, estado de perigo, lesão ou fraude contra credores.
+> Art. 177. A anulabilidade não tem efeito antes de julgada por sentença, nem se pronuncia de ofício; só os interessados a podem alegar, e aproveita exclusivamente aos que a alegarem, salvo o caso de solidariedade ou indivisibilidade.
+> Art. 178. É de quatro anos o prazo de decadência para pleitear-se a anulação do negócio jurídico, contado: I - no caso de coação, do dia em que ela cessar; II - no de erro, dolo, fraude contra credores, estado de perigo ou lesão, do dia em que se realizou o negócio jurídico; III - no de atos de incapazes, do dia em que cessar a incapacidade.
+> Art. 179. Quando a lei dispuser que determinado ato é anulável, sem estabelecer prazo para pleitear-se a anulação, será este de dois anos, a contar da data da conclusão do ato.
+
+> [!tip]- Lupa: nulo × anulável (o confronto completo)
+> **A ideia em uma frase:** nulo protege a **ordem pública** (gravidade máxima); anulável protege o **interesse privado** (gravidade menor).
+> **O passo a passo:**
+> | Critério | Nulo | Anulável |
+> |---|---|---|
+> | Interesse | público | particular |
+> | Alegação | qualquer interessado/MP, **de ofício** | só o interessado, **não de ofício** |
+> | Efeito | ex tunc; **não convalesce** | ex nunc; **convalesce/confirma** |
+> | Prazo | imprescritível | **decadencial** 4 anos (ou 2) |
+> **O erro clássico:** a FCC inverte as colunas — põe "de ofício"/"imprescritível" no anulável e "convalesce"/"só interessado" no nulo. E simulação é **nula**, não anulável.
+
 ## - Prescrição e decadência;
 - [x] status [dom:: 2] [peso:: 2] [prova:: 2] ✅ 2026-10-30
 (https://www.tecconcursos.com.br/aulas/materias/6/assuntos/2059)
@@ -704,6 +1127,46 @@ Art. 210 do CC - Deve o juiz, <span class="g-cond"><mark style="background:rgba(
 
 Art. 211 do CC - Se a decadência for <span class="g-cond">convencional</span>, a parte a quem aproveita pode alegá-la em qualquer grau de jurisdição, mas o juiz não pode suprir a alegação.
 
+
+**Artigos isolados da prescrição (arts. 190, 192, 193, 195, 196, 200, 201, 203, 204):**
+
+- **Art. 190** — a **exceção prescreve no mesmo prazo** que a pretensão.
+- **Art. 192** — os prazos de prescrição **não podem ser alterados por acordo** (nem para mais, nem para menos).
+- **Art. 193** — a prescrição pode ser **alegada em qualquer grau de jurisdição**, pela parte a quem aproveita; e o juiz pode/deve conhecer **de ofício** (CPC 487, II).
+- **Art. 195** — relativamente incapazes e PJ têm **ação regressiva** contra o assistente/representante que deu causa à prescrição ou não a alegou.
+- **Art. 196** — prescrição iniciada contra uma pessoa **continua contra o seu sucessor**.
+- **Art. 200** — ação originada de fato a ser apurado no juízo criminal: **não corre a prescrição antes da sentença definitiva**.
+- **Art. 201** — suspensão em favor de um credor **solidário** só aproveita aos outros se a obrigação for **indivisível**.
+- **Art. 203** — a prescrição pode ser interrompida por **qualquer interessado**.
+- **Art. 204** — interrupção por um credor **não aproveita** aos outros (não solidários); contra o codevedor/herdeiro **não prejudica** os demais. **§1º:** na **solidariedade**, aproveita/prejudica a todos; **§3º:** interrupção contra o **principal devedor prejudica o fiador**.
+
+> [!quote]- Texto literal: Arts. 190, 192, 193, 195, 196, 200, 201, 203 e 204, CC (Aula 07)
+> Art. 190. A exceção prescreve no mesmo prazo em que a pretensão.
+> Art. 192. Os prazos de prescrição não podem ser alterados por acordo das partes.
+> Art. 193. A prescrição pode ser alegada em qualquer grau de jurisdição, pela parte a quem aproveita.
+> Art. 195. Os relativamente incapazes e as pessoas jurídicas têm ação contra os seus assistentes ou representantes legais, que derem causa à prescrição, ou não a alegarem oportunamente.
+> Art. 196. A prescrição iniciada contra uma pessoa continua a correr contra o seu sucessor.
+> Art. 200. Quando a ação se originar de fato que deva ser apurada no juízo criminal, não correrá a prescrição antes da respectiva sentença definitiva.
+> Art. 201. Suspensa a prescrição em favor de um dos credores solidários, só aproveitam aos outros se a obrigação for indivisível.
+> Art. 203. A prescrição pode ser interrompida por qualquer interessado.
+> Art. 204. A interrupção da prescrição por um credor não aproveita os outros; semelhantemente, a interrupção operada contra o co-devedor, ou seu herdeiro, não prejudica aos demais coobrigados.
+
+- ⚠️ **Art. 206-A (prescrição intercorrente — Lei 14.195/2021):** observa o **mesmo prazo** da pretensão, com as causas de impedimento/suspensão/interrupção (e o art. 921 do CPC).
+
+> [!quote]- Texto literal: Art. 206-A, CC (Aula 07, p. 28)
+> A prescrição intercorrente observará o mesmo prazo de prescrição da pretensão, observadas as causas de impedimento, de suspensão e de interrupção da prescrição previstas neste Código e observado o disposto no art. 921 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil).
+
+> [!quote]- Texto literal: CPC, art. 487, II (Aula 07, p. 5)
+> Haverá resolução de mérito quando o juiz: II - decidir, de ofício ou a requerimento, sobre a ocorrência de decadência ou prescrição;
+
+- ⚠️ **STJ — responsabilidade contratual × extracontratual:** **contratual** (inadimplemento de contrato) = **10 anos** (regra geral, art. 205); **extracontratual** ("reparação civil"/indenização por dano sem contrato) = **3 anos** (art. 206, §3º, V). O termo "reparação civil" é lido **restritivamente** (só extracontratual). (EREsp 1.280.825/RJ; EREsp 1.281.594/SP.)
+
+> [!tip]- Lupa: contratual (10 anos) × extracontratual (3 anos)
+> **A ideia em uma frase:** quebrou contrato → 10 anos; causou dano sem contrato → 3 anos.
+> **O passo a passo:** (1) há contrato entre as partes e uma descumpriu? → **10 anos** (art. 205); (2) é dano sem vínculo contratual (acidente, ato ilícito)? → **3 anos** ("reparação civil", art. 206, §3º, V).
+> **O erro clássico:** a FCC põe "reparação civil" num caso de contrato (para você marcar 3 anos, quando é 10) e vice-versa. "Reparação civil" = **extracontratual**, não é sinônimo de qualquer indenização.
+
+- ⚠️ **Tabela dos prazos (complemento da linha de 1 ano):** falta a pretensão dos **hospedeiros ou fornecedores de víveres** (restaurantes) pelo pagamento da hospedagem/alimentos — art. 206, §1º, I.
 
 # Bloco B:
 
@@ -927,6 +1390,24 @@ Art. 211 do CC - Se a decadência for <span class="g-cond">convencional</span>, 
 ### Das Obrigações Solidárias (arts. 264 a 285)
 - [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/6/assuntos/3299?indice=1&materia=3289)
+
+### Da Transmissão das Obrigações (arts. 286 a 303)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Cessão de crédito (arts. 286–298):** o credor (**cedente**) transfere o crédito ao **cessionário**; a obrigação continua, muda só o polo ativo. O cedente pode ceder, salvo oposição da **natureza da obrigação, da lei ou da convenção** (286); a cláusula proibitiva **não** se opõe ao cessionário **de boa-fé** se não constar do instrumento (286). A cessão **não tem eficácia perante o devedor** senão quando **notificado** (290). O devedor pode opor ao cessionário as **exceções** que tinha contra o cedente (294). Na cessão **onerosa**, o cedente responde pela **existência** do crédito, mas **não pela solvência** (295–296).
+- **Assunção de dívida (arts. 299–303):** terceiro assume a dívida **com o consentimento expresso do credor**, exonerando o devedor primitivo — salvo se o novo devedor **já era insolvente** e o credor ignorava (299). O **silêncio do credor** (se assinado prazo) importa **recusa** (299, p.ú.). O novo devedor **não pode opor** as exceções pessoais do devedor primitivo (302). Imóvel hipotecado: o adquirente pode assumir; se o credor notificado **não impugnar em 30 dias**, entende-se dado o assentimento (303).
+
+> [!quote]- Texto literal: Arts. 286, 290, 295, 299 e 302, CC (Aula 09)
+> Art. 286. O credor pode ceder o seu crédito, se a isso não se opuser a natureza da obrigação, a lei, ou a convenção com o devedor; a cláusula proibitiva da cessão não poderá ser oposta ao cessionário de boa-fé, se não constar do instrumento da obrigação.
+> Art. 290. A cessão do crédito não tem eficácia em relação ao devedor, senão quando a este notificada; mas por notificado se tem o devedor que, em escrito público ou particular, se declarou ciente da cessão feita.
+> Art. 295. Na cessão por título oneroso, o cedente, ainda que não se responsabilize, fica responsável ao cessionário pela existência do crédito ao tempo em que lhe cedeu; a mesma responsabilidade lhe cabe nas cessões por título gratuito, se tiver procedido de má-fé.
+> Art. 299. É facultado a terceiro assumir a obrigação do devedor, com o consentimento expresso do credor, ficando exonerado o devedor primitivo, salvo se aquele, ao tempo da assunção, era insolvente e o credor o ignorava.
+> Art. 302. O novo devedor não pode opor ao credor as exceções pessoais que competiam ao devedor primitivo.
+
+> [!tip]- Lupa: cessão de crédito × assunção de dívida
+> **A ideia em uma frase:** cessão troca o **credor** (polo ativo); assunção troca o **devedor** (polo passivo).
+> **O passo a passo:** (1) mudou quem **recebe**? → cessão (basta **notificar** o devedor); (2) mudou quem **paga**? → assunção (exige **consentimento expresso** do credor).
+> **O erro clássico:** a FCC inverte os requisitos — acha que cessão exige consentimento do devedor (não: só notificação) e que assunção dispensa anuência do credor (não: é essencial).
 
 ### Do Pagamento (arts. 304 a 333)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1201,6 +1682,35 @@ Art. 211 do CC - Se a decadência for <span class="g-cond">convencional</span>, 
 > - [[P1 - Direito Empresarial#Falência: disposições gerais]] (linha 558): o art. 77 da Lei 11.101 também vence antecipadamente as dívidas na falência.
 > - [[P1 - Direito Civil#- Obrigações;]] (3.7, **obrigações solidárias**, linha 823): o parágrafo único do art. 333 e o pagamento parcial do art. 275 mostram o limite da solidariedade.
 
+- ⚠️ **Pegadinhas FCC do pagamento (arts. 305–322):**
+    - **Terceiro não interessado (305):** quem paga em nome próprio tem direito a **reembolso**, mas **NÃO se sub-roga** nos direitos do credor; se pagar **antes do vencimento**, só reembolsa **no vencimento**.
+    - **Credor putativo (309):** o pagamento de **boa-fé** ao credor **aparente** é **válido**, ainda que depois se prove que não era credor.
+    - **Portador da quitação (311):** presume-se autorizado a receber, mas é presunção **relativa**.
+    - **Penhora do crédito (312):** se pagar após intimado da penhora, o pagamento **não vale contra terceiros**, com **regresso** contra o credor.
+    - **Prestação diversa (313):** o credor **não é obrigado** a receber prestação diversa, **ainda que mais valiosa**.
+    - **Valor nominal (315):** dívida em dinheiro paga-se pelo **valor nominal** no vencimento. **Aumento progressivo (316):** é **lícito** convencionar.
+    - **Quitação da última parcela (322):** o pagamento da **última** quota presume o das **anteriores** — presunção **relativa** (até prova em contrário).
+
+> [!quote]- Texto literal: Arts. 305, 309, 311, 313, 315, 316 e 322, CC (Questões Comentadas 8)
+> Art. 305. O terceiro não interessado, que paga a dívida em seu próprio nome, tem direito a reembolsar-se do que pagar; mas não se sub-roga nos direitos do credor. Parágrafo único. Se pagar antes de vencida a dívida, só terá direito ao reembolso no vencimento.
+> Art. 309. O pagamento feito de boa-fé ao credor putativo é válido, ainda provado depois que não era credor.
+> Art. 311. Considera-se autorizado a receber o pagamento o portador da quitação, salvo se as circunstâncias contrariarem a presunção daí resultante.
+> Art. 313. O credor não é obrigado a receber prestação diversa da que lhe é devida, ainda que mais valiosa.
+> Art. 315. As dívidas em dinheiro deverão ser pagas no vencimento, em moeda corrente e pelo valor nominal, salvo o disposto nos artigos subseqüentes.
+> Art. 316. É lícito convencionar o aumento progressivo de prestações sucessivas.
+> Art. 322. Quando o pagamento for em quotas periódicas, a quitação da última estabelece, até prova em contrário, a presunção de estarem solvidas as anteriores.
+
+### Do Pagamento em Consignação e Sub-rogação (arts. 334 a 351)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Pagamento em consignação (arts. 334–345):** considera-se **pagamento**, e extingue a obrigação, o **depósito judicial ou em estabelecimento bancário** da coisa devida (334). Hipóteses (335): recusa/embaraço do credor em receber; dúvida sobre quem deve receber; etc. Julgado procedente o depósito, o devedor **não pode levantá-lo** (339).
+- **Pagamento com sub-rogação (arts. 346–351):** terceiro paga a dívida e **sub-roga-se** nos direitos do credor. **Legal (de pleno direito — 346):** credor que paga dívida de devedor comum; adquirente de imóvel hipotecado; terceiro interessado que paga. **Convencional (347):** credor que recebe de terceiro e lhe transfere os direitos; terceiro que empresta para o devedor pagar. A sub-rogação **transfere** ao novo credor todos os direitos, ações, privilégios e garantias (349).
+
+> [!quote]- Texto literal: Arts. 334, 346 e 349, CC (Aula 10)
+> Art. 334. Considera-se pagamento, e extingue a obrigação, o depósito judicial ou em estabelecimento bancário da coisa devida, nos casos e forma legais.
+> Art. 346. A sub-rogação opera-se, de pleno direito, em favor: I - do credor que paga a dívida do devedor comum; II - do adquirente do imóvel hipotecado, que paga a credor hipotecário; III - do terceiro interessado, que paga a dívida pela qual era ou podia ser obrigado, no todo ou em parte.
+> Art. 349. A sub-rogação transfere ao novo credor todos os direitos, ações, privilégios e garantias do primitivo, em relação à dívida, contra o devedor principal e os fiadores.
+
 ### Da Imputação do Pagamento (arts. 352 a 355)
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -1232,22 +1742,217 @@ Art. 211 do CC - Se a decadência for <span class="g-cond">convencional</span>, 
 >
 > **O erro clássico:** dizer que o pagamento vai primeiro ao capital, ou que se distribui proporcionalmente; e esquecer a ressalva da quitação passada por conta do capital.
 
+### Do Pagamento Indireto (arts. 356 a 388)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Dação em pagamento (arts. 356–359):** o credor **consente em receber prestação diversa** da devida (356). ⚠️ Se o credor for **evicto** da coisa recebida, **restabelece-se a obrigação primitiva** (359).
+- **Novação (arts. 360–367):** extingue a obrigação antiga criando uma **nova**. Três tipos (360): (I) novo débito substitui o antigo; (II) **novo devedor** substitui o antigo (sem consentimento deste); (III) **novo credor** substitui o antigo. Exige **ânimo de novar** (361); **extingue os acessórios e garantias** da dívida, salvo estipulação (364). ⚠️ **Não se pode novar obrigações nulas** (367).
+- **Compensação (arts. 368–380):** duas pessoas são **simultaneamente credoras e devedoras** uma da outra → as obrigações extinguem-se até onde se compensarem (368). Requisitos (369): dívidas **líquidas, vencidas e de coisas fungíveis** (homogêneas).
+- **Confusão (arts. 381–384):** na **mesma pessoa** confundem-se as qualidades de credor e devedor → extingue-se a obrigação (381).
+- **Remissão (arts. 385–388):** o credor **perdoa** a dívida (aceita pelo devedor) → extingue a obrigação (385).
+
+> [!quote]- Texto literal: Arts. 356, 359, 360, 364, 368, 369, 381 e 385, CC (Aula 10)
+> Art. 356. O credor pode consentir em receber prestação diversa da que lhe é devida.
+> Art. 359. Se o credor for evicto da coisa recebida em pagamento, restabelecer-se-á a obrigação primitiva, ficando sem efeito a quitação dada.
+> Art. 360. Dá-se a novação: I - quando o devedor contrai com o credor nova dívida para extinguir e substituir a anterior; II - quando novo devedor sucede ao antigo, ficando este quite com o credor; III - quando, em virtude de obrigação nova, outro credor é substituído ao antigo, ficando o devedor quite com este.
+> Art. 364. A novação extingue os acessórios e garantias da dívida, sempre que não houver estipulação em contrário.
+> Art. 368. Se duas pessoas forem ao mesmo tempo credor e devedor uma da outra, as duas obrigações extinguem-se, até onde se compensarem.
+> Art. 369. A compensação efetua-se entre dívidas líquidas, vencidas e de coisas fungíveis.
+> Art. 381. Extingue-se a obrigação, desde que na mesma pessoa se confundam as qualidades de credor e devedor.
+> Art. 385. A remissão da dívida, aceita pelo devedor, extingue a obrigação, mas sem prejuízo de terceiro.
+
+> [!tip]- Lupa: as formas de extinção/pagamento indireto
+> **A ideia em uma frase:** todas extinguem a obrigação **sem** o pagamento direto — o que muda é o mecanismo.
+> **O passo a passo:** recebeu **coisa diferente**? dação; criou **obrigação nova** no lugar da antiga? novação; as partes se devem **mutuamente**? compensação; credor e devedor viraram a **mesma pessoa**? confusão; o credor **perdoou**? remissão.
+> **O erro clássico:** a FCC troca os nomes e os efeitos — ex.: diz que a dação "cria obrigação nova" (é a novação) ou que a compensação exige "coisas não fungíveis" (é o contrário, art. 369).
+
 ### Do Inadimplemento das Obrigações — Mora do Devedor (art. 394 e ss.)
 - [ ] status [dom:: 2] [peso:: 2]
 
 **Art. 399.** O devedor em mora responde pela impossibilidade da prestação, embora essa impossibilidade resulte de caso fortuito ou de força maior, se estes ocorrerem durante o atraso; salvo se provar isenção de culpa, ou que o dano sobreviria ainda quando a obrigação fosse oportunamente desempenhada.
+
+- **Perdas e danos (arts. 389–405):** não cumprida a obrigação, responde o devedor por **perdas e danos, mais juros, atualização monetária e honorários** (389); pelo inadimplemento respondem **todos os bens** do devedor (391). O devedor **não responde** por **caso fortuito ou força maior**, salvo se expressamente se responsabilizou (393). Nas obrigações **em dinheiro**, perdas e danos = juros de mora, custas e honorários, sem prejuízo da pena convencional (404); juros de mora contam-se **da citação inicial** (405).
+- **Juros (arts. 406–407):** **compensatórios** (remuneram o capital) × **moratórios** (indenizam o atraso). Sem convenção/taxa → **taxa legal** (SELIC) — art. 406.
+- **Cláusula penal (arts. 408–416):** multa/pena convencional; incide **de pleno direito** se o devedor **culposamente** deixa de cumprir ou incorre em mora (408). Para exigi-la **não é preciso alegar prejuízo** (416). ⚠️ **Limite:** o valor **não pode exceder o da obrigação principal** (412); o juiz **reduz** se a obrigação foi cumprida em parte ou se a pena for manifestamente excessiva (413). **Compensatória** (total inadimplemento → converte-se em alternativa a benefício do credor — 410) × **moratória** (mora → credor pode exigir a pena **junto com** a obrigação — 411).
+
+> [!quote]- Texto literal: Arts. 389, 393, 404, 408, 412 e 416, CC (Aula 10)
+> Art. 389. Não cumprida a obrigação, responde o devedor por perdas e danos, mais juros e atualização monetária segundo índices oficiais regularmente estabelecidos, e honorários de advogado.
+> Art. 393. O devedor não responde pelos prejuízos resultantes de caso fortuito ou força maior, se expressamente não se houver por eles responsabilizado.
+> Art. 404. As perdas e danos, nas obrigações de pagamento em dinheiro, serão pagas com atualização monetária segundo índices oficiais regularmente estabelecidos, abrangendo juros, custas e honorários de advogado, sem prejuízo da pena convencional.
+> Art. 408. Incorre de pleno direito o devedor na cláusula penal, desde que, culposamente, deixe de cumprir a obrigação ou se constitua em mora.
+> Art. 412. O valor da cominação imposta na cláusula penal não pode exceder o da obrigação principal.
+> Art. 416. Para exigir a pena convencional, não é necessário que o credor alegue prejuízo.
+
+- **Arras ou sinal (arts. 417–420):** valor/bem entregue na conclusão do contrato. **Confirmatórias** (reforçam o contrato): inexecução por **quem deu** → a outra parte **retém** as arras; por **quem recebeu** → devolve **em dobro** (o equivalente) (418). **Penitenciais** (direito de arrependimento): as arras têm função **só indenizatória**; quem deu **perde**, quem recebeu **devolve em dobro**; **sem** indenização suplementar (420). **Súm. 412 STF:** no compromisso de compra e venda com cláusula de arrependimento, a perda/restituição do sinal **exclui indenização maior** (salvo juros moratórios e encargos do processo).
+
+> [!quote]- Texto literal: Arts. 417, 418 e 420, CC (Aula 10)
+> Art. 417. Se, por ocasião da conclusão do contrato, uma parte der à outra, a título de arras, dinheiro ou outro bem móvel, deverão as arras, em caso de execução, ser restituídas ou computadas na prestação devida, se do mesmo gênero da principal.
+> Art. 418. Na hipótese de inexecução do contrato, se esta se der: I - por parte de quem deu as arras, poderá a outra parte ter o contrato por desfeito, retendo-as; II - por parte de quem recebeu as arras, poderá quem as deu haver o contrato por desfeito e exigir a sua devolução mais o equivalente, com atualização monetária, juros e honorários de advogado.
+> Art. 420. Se no contrato for estipulado o direito de arrependimento para qualquer das partes, as arras ou sinal terão função unicamente indenizatória. Neste caso, quem as deu perdê-las-á em benefício da outra parte; e quem as recebeu devolvê-las-á, mais o equivalente. Em ambos os casos não haverá direito a indenização suplementar.
+
+> [!tip]- Lupa: cláusula penal × arras
+> **A ideia em uma frase:** cláusula penal é **multa** pelo descumprimento; arras é **sinal/garantia** entregue na conclusão.
+> **O passo a passo:** (1) valor fixado como pena por não cumprir? cláusula penal (limite = valor da obrigação, 412); (2) quantia/bem entregue de início para garantir/confirmar? arras (quem deu perde, quem recebeu devolve em dobro, 418/420).
+> **O erro clássico:** a FCC troca os dois (pergunta cláusula penal e põe regra de arras) e esquece que, nas arras **penitenciais**, não há indenização suplementar (420) e, na **compensatória**, não se pode exigir a pena **e** o cumprimento junto (410 — só na moratória, 411).
 
 ## - Contratos em geral;
 ### Princípios Contratuais no Código Civil
 - [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/6/assuntos/3323?indice=1&materia=3320)
     
+- **Liberdade contratual × função social (art. 421):** a liberdade de contratar é exercida **nos limites da função social do contrato**.
+- **Paridade/simetria (art. 421-A, Lei 13.874/2019):** os contratos **civis e empresariais presumem-se paritários e simétricos**, até a presença de elementos concretos que afastem essa presunção.
+- **Boa-fé objetiva (art. 422):** os contratantes devem guardar, na **conclusão e na execução**, os princípios de **probidade e boa-fé** — é **cláusula geral**, imposta a **ambas** as partes.
+- ⚠️ **Contrato de adesão (art. 424):** são **nulas** as cláusulas que estipulem a **renúncia antecipada** do aderente a direito resultante da natureza do negócio.
+- **Contratos atípicos (art. 425):** é lícito às partes estipular contratos atípicos, observadas as normas gerais.
+- **Objeto ilícito (art. 426):** **não pode ser objeto de contrato a herança de pessoa viva**.
+
+> [!quote]- Texto literal: Arts. 421, 421-A, 422, 424, 425 e 426, CC (Questões Comentadas 12)
+> Art. 421. A liberdade contratual será exercida nos limites da função social do contrato.
+> Art. 421-A. Os contratos civis e empresariais presumem-se paritários e simétricos até a presença de elementos concretos que justifiquem o afastamento dessa presunção, ressalvados os regimes jurídicos previstos em leis especiais...
+> Art. 422. Os contratantes são obrigados a guardar, assim na conclusão do contrato, como em sua execução, os princípios de probidade e boa-fé.
+> Art. 424. Nos contratos de adesão, são nulas as cláusulas que estipulem a renúncia antecipada do aderente a direito resultante da natureza do negócio.
+> Art. 425. É lícito às partes estipular contratos atípicos, observadas as normas gerais fixadas neste Código.
+> Art. 426. Não pode ser objeto de contrato a herança de pessoa viva.
+
 ### Classificação dos Contratos
 - [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/6/assuntos/3322?indice=1&materia=3320)
 
+- **Quanto à formação/declarações:** **unilateral** (1 vontade), **bilateral/sinalagmático** (2 vontades) e **plurilateral** (mais de 2).
+- **Quanto às vantagens:** **oneroso** (vantagem + sacrifício recíprocos) × **gratuito** (benefício a uma parte). O oneroso divide-se em **comutativo** (prestações certas e equivalentes) × **aleatório** (prestação depende de evento futuro/incerto).
+- **Quanto ao aperfeiçoamento:** **consensual** (basta o acordo), **real** (exige a entrega da coisa) e **solene** (exige forma especial).
+- **Quanto à negociação:** **paritário** (discussão das cláusulas) × **de adesão** (cláusulas impostas por uma parte).
+
+### Formação e extinção dos contratos (arts. 427 a 480)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Proposta (arts. 427–428):** a proposta **obriga o proponente**, salvo o contrário resultar dos termos/natureza/circunstâncias (427). **Deixa de ser obrigatória** (428): se feita sem prazo a pessoa presente e não aceita logo; se feita sem prazo a pessoa ausente e não respondida em tempo bastante; se, antes da aceitação, chegar a **retratação**.
+- **Distrato (art. 472):** o distrato (rescisão por mútuo acordo) faz-se pela **mesma forma** exigida para o contrato.
+- ⚠️ **Resilição (art. 473):** extinção por **vontade de uma das partes** (denúncia), nos casos em que a lei permita. **Resolução (art. 475):** extinção por **inadimplemento** — a parte lesada pode pedir a resolução **ou** exigir o cumprimento, com **perdas e danos** em ambos os casos.
+- **Exceção de contrato não cumprido (art. 476):** nos bilaterais, **nenhum** contratante, antes de cumprir sua obrigação, pode exigir a do outro. **Diminuição patrimonial (art. 477):** se o outro tiver o patrimônio comprometido, pode-se recusar a prestar até obter garantia.
+- ⚠️ **Onerosidade excessiva (art. 478 — teoria da imprevisão):** nos contratos de **execução continuada/diferida**, se a prestação se tornar **excessivamente onerosa** por acontecimentos **extraordinários e imprevisíveis**, o devedor pode pedir a **resolução**.
+
+> [!quote]- Texto literal: Arts. 427, 472, 475, 476 e 478, CC (Questões Comentadas 12)
+> Art. 427. A proposta de contrato obriga o proponente, se o contrário não resultar dos termos dela, da natureza do negócio, ou das circunstâncias do caso.
+> Art. 472. O distrato faz-se pela mesma forma exigida para o contrato.
+> Art. 475. A parte lesada pelo inadimplemento pode pedir a resolução do contrato, se não preferir exigir-lhe o cumprimento, cabendo, em qualquer dos casos, indenização por perdas e danos.
+> Art. 476. Nos contratos bilaterais, nenhum dos contratantes, antes de cumprida a sua obrigação, pode exigir o implemento da do outro.
+> Art. 478. Nos contratos de execução continuada ou diferida, se a prestação de uma das partes se tornar excessivamente onerosa, com extrema vantagem para a outra, em virtude de acontecimentos extraordinários e imprevisíveis, poderá o devedor pedir a resolução do contrato.
+
+> [!tip]- Lupa: resilição × resolução × rescisão
+> **A ideia em uma frase:** resilição = acaba pela **vontade** (uma ou ambas as partes); resolução = acaba pelo **inadimplemento**; distrato = resilição **bilateral**.
+> **O passo a passo:** (1) houve descumprimento? → **resolução** (475); (2) uma parte só não quer mais continuar (com direito)? → **resilição** unilateral (473); (3) as duas combinam terminar? → **distrato** (472, mesma forma).
+> **O erro clássico:** a FCC troca resilição × resolução (chama o inadimplemento de "resilição") e esquece que na resolução pode-se exigir o cumprimento **ou** a resolução, sempre com perdas e danos (475).
+
 ## - Contratos em espécie;
 - [ ] status [dom:: 2] [peso:: 2]
+
+### Compra e venda (arts. 481 a 532)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito (481):** um contratante se obriga a transferir a **propriedade** de coisa, mediante **preço**. Objeto: coisa **atual ou futura** (483). Preço: pode ser deixado a **arbítrio de terceiro** (485), à **taxa de mercado** (486) ou a **índices** (487); ⚠️ **nulo** se deixado ao **arbítrio exclusivo de uma das partes** (489).
+- **Riscos (492):** até a **tradição**, os riscos da coisa correm por conta do **vendedor**; os do preço, do comprador. Despesas de escritura/registro: do **comprador** (490).
+- ⚠️ **Venda de ascendente a descendente (496):** é **anulável** salvo consentimento dos **demais descendentes e do cônjuge** (do alienante). Venda entre **cônjuges** é lícita quanto a bens **excluídos da comunhão** (499).
+
+> [!quote]- Texto literal: Arts. 481, 492 e 496, CC (Aula 17)
+> Art. 481. Pelo contrato de compra e venda, um dos contratantes se obriga a transferir o domínio de certa coisa, e o outro, a pagar-lhe certo preço em dinheiro.
+> Art. 492. Até o momento da tradição, os riscos da coisa correm por conta do vendedor, e os do preço por conta do comprador.
+> Art. 496. É anulável a venda de ascendente a descendente, salvo se os outros descendentes e o cônjuge do alienante expressamente houverem consentido.
+
+- **Cláusulas especiais:** **retrovenda** (505–508): o vendedor reserva o direito de **recobrar** o imóvel em até **3 anos** (direito de retrato, cessível/transmissível). **Venda a contento** (509) e **sujeita a prova** (510): sob **condição suspensiva**. **Preempção/preferência** (513–520): o comprador se obriga a **oferecer** ao vendedor se quiser vender; **não se cede nem passa aos herdeiros** (520). **Reserva de domínio** (521–528): na venda de **coisa móvel**, o vendedor reserva a propriedade até o **pagamento integral** (estipulada por **escrito** e registrada — 522). **Venda sobre documentos** (529–532): a tradição é substituída pela **entrega dos documentos** (conhecimento de transporte).
+
+> [!tip]- Lupa: as cláusulas especiais da compra e venda
+> **A ideia em uma frase:** cada cláusula muda um aspecto — quem pode desfazer, quem tem prioridade, quando a propriedade se transfere.
+> **O passo a passo:** vendedor quer o bem **de volta**? retrovenda; comprador só confirma **depois de provar**? a contento/prova; vendedor quer **prioridade** na recompra? preempção; vendedor **guarda a propriedade até pagar**? reserva de domínio (móvel, escrito+registro).
+> **O erro clássico:** a FCC troca retrovenda (imóvel, 3 anos, direito de retrato) por reserva de domínio (móvel, até pagar) e esquece que a preempção **não passa aos herdeiros** (520).
+
+### Doação (arts. 538 a 564)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito (538):** contrato em que alguém, por **liberalidade**, transfere bens/vantagens do patrimônio. Feita por **escritura pública ou instrumento particular** (541). Doação **ao nascituro** vale se aceita pelo representante (542); ao **absolutamente incapaz**, dispensa aceitação (543).
+- ⚠️ **Doação universal (548):** é **nula** a doação de **todos os bens** sem reserva de parte/renda para a subsistência. Também **nula** a parte que exceder o que o doador pode dispor (549).
+- **Revogação por ingratidão (555–564):** pode ser revogada por **ingratidão** ou **inexecução do encargo** (555). Hipóteses de ingratidão (557): ofensa física, injúria grave, calúnia, recusa de alimentos. Prazo: **1 ano** do conhecimento (559). ⚠️ **Não se revogam por ingratidão (564):** as **remuneratórias**, as com **encargo já cumprido**, e as que se fizerem em cumprimento de **obrigação natural**.
+
+> [!quote]- Texto literal: Arts. 538, 548, 555 e 564, CC (Aula 17)
+> Art. 538. Considera-se doação o contrato em que uma pessoa, por liberalidade, transfere do seu patrimônio bens ou vantagens para o de outra.
+> Art. 548. É nula a doação de todos os bens sem reserva de parte, ou renda suficiente para a subsistência do doador.
+> Art. 555. A doação pode ser revogada por ingratidão do donatário, ou por inexecução do encargo.
+> Art. 564. Não se revogam por ingratidão: I - as doações puramente remuneratórias; II - as oneradas com encargo já cumprido; III - as que se fizerem em cumprimento de obrigação natural.
+
+> [!tip]- Lupa: revogação da doação por ingratidão
+> **A ideia em uma frase:** a doação pode ser desfeita se o donatário **ingrato** atentar contra o doador.
+> **O passo a passo:** (1) houve ofensa/injúria/calúnia/recusa de alimentos? → revogável (557); (2) prazo **1 ano** (559); (3) é remuneratória/encargo cumprido/obrigação natural? → **não revoga** (564).
+> **O erro clássico:** a FCC inclui "doação remuneratória" no rol das revogáveis (não — 564, I) e troca o prazo de 1 ano.
+
+### Locação, comodato e mútuo (arts. 565 a 592)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Locação de coisas (565–578):** uma parte cede à outra, por **tempo determinado ou não**, o uso e gozo de coisa **não fungível**, mediante **retribuição** (aluguel).
+- **Comodato (579–585):** **empréstimo gratuito** de coisa **não fungível**; o comodatário deve conservar como se sua fosse; restituição no prazo convencionado.
+- **Mútuo (586–592):** **empréstimo de coisa fungível** (dinheiro, grãos) → **transfere o domínio** ao mutuário, que restitui o equivalente em gênero/qualidade/quantidade.
+
+> [!quote]- Texto literal: Arts. 565, 579 e 586, CC (Aula 17)
+> Art. 565. Na locação de coisas, uma das partes se obriga a ceder à outra, por tempo determinado ou não, o uso e gozo de coisa não fungível, mediante certa retribuição.
+> Art. 579. O comodato é o empréstimo gratuito de coisas não fungíveis. Perfaz-se com a tradição do objeto.
+> Art. 586. O mútuo é o empréstimo de coisas fungíveis. O mutuário é obrigado a restituir ao mutuante o que dele recebeu em coisa do mesmo gênero, qualidade e quantidade.
+
+- ⚠️ **Pegadinha:** comodato = **não fungível + gratuito** (≠ mútuo = **fungível**, transfere propriedade); locação = **retribuição** (≠ comodato, gratuito).
+
+### Prestação de serviço e empreitada (arts. 593 a 626)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Prestação de serviço (593–609):** o prestador se obriga a realizar **atividade** (trabalho), **sem** se obrigar por **resultado** — remuneração proporcional ao tempo.
+- **Empreitada (610–626):** o empreiteiro se obriga a realizar **obra** (resultado). Duas modalidades: **empreitada de mão de obra** (só o trabalho — 610) × **empreitada de lavor/mista** (fornece os **materiais** — 611: os riscos até a entrega são do **empreiteiro**).
+- ⚠️ **Solidez/segurança (618):** na empreitada de **edifícios/construções consideráveis**, o empreiteiro responde, por **5 anos**, pela **solidez e segurança** da obra.
+
+> [!quote]- Texto literal: Arts. 610, 611 e 618, CC (Aula 17)
+> Art. 610. O empreiteiro de uma obra pode contribuir para ela só com seu trabalho ou com ele e os materiais.
+> Art. 611. Quando o empreiteiro fornece os materiais, correm por sua conta os riscos até o momento da entrega da obra...
+> Art. 618. Nos contratos de empreitada de edifícios ou outras construções consideráveis, o empreiteiro de materiais e execução responderá, durante o prazo irredutível de cinco anos, pela solidez e segurança do trabalho...
+
+> [!tip]- Lupa: prestação de serviço × empreitada (e as 2 empreitadas)
+> **A ideia em uma frase:** serviço obriga pela **atividade**; empreitada obriga pelo **resultado** (obra).
+> **O passo a passo:** (1) paga-se pelo trabalho feito (tempo)? serviço; (2) paga-se pela obra entregue? empreitada. Na empreitada: só trabalho → riscos do dono; forneceu materiais → riscos do **empreiteiro** (611).
+> **O erro clássico:** a FCC troca serviço (atividade) por empreitada (resultado), e inverte os riscos das duas empreitadas; e o prazo de solidez é **5 anos** (618).
+
+### Depósito (arts. 627 a 652)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito (627):** o depositário recebe **objeto móvel** para **guardar** até ser reclamado. É **gratuito**, salvo convenção/atividade lucrativa/obrigação legal (628). **Voluntário** (escolha livre) × **necessário** (calamidade — 647; hospedagem — 649).
+
+> [!quote]- Texto literal: Arts. 627 e 628, CC (Aula 17)
+> Art. 627. Pelo contrato de depósito recebe o depositário um objeto móvel, para guardar, até que o depositante o reclame.
+> Art. 628. O contrato de depósito é gratuito, exceto se houver convenção em contrário, se resultante de atividade negocial ou se o depositário o praticar por profissão.
+
+### Mandato, comissão, agência e corretagem (arts. 653 a 729)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Mandato (653–692):** alguém recebe **poderes** para praticar atos/administrar interesses em nome de outrem (procuração). Pode ser **gratuito ou oneroso**; **mandato judicial** exige advogado.
+- **Comissão (693–709):** o comissário age **em nome próprio** (sem representação — ≠ mandato), adquirindo obrigações perante terceiros; **cláusula del credere** = o comissário responde pela solvência.
+- **Agência/distribuição (710–721):** o agente/distribuidor promove **negócios** por conta do proponente, em determinada zona.
+- **Corretagem (722–729):** o corretor **aproxima** as partes; a remuneração (comissão) é devida quando o negócio se conclui.
+
+### Transporte, seguro, fiança e demais contratos (arts. 730 a 853)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Transporte (730–756):** obrigação de conduzir **pessoas** ou **coisas**; o transportador responde **objetivamente** pelos danos (salvo excludentes legais).
+- **Seguro (757–802):** o segurador se obriga a garantir **interesse legítimo** contra riscos predeterminados, mediante **prêmio**. Espécies: **dano** (coisa) × **pessoa** (vida).
+- **Jogo/aposta (814–817):** as dívidas de jogo/aposta **não obrigam** a pagamento, mas o que se pagou **não se recobra** (obrigação natural).
+- ⚠️ **Fiança (818–839):** o fiador garante satisfazer ao credor **obrigação** do devedor. **Por escrito**, sem **interpretação extensiva** (819); é **acessória** e o fiador tem o **benefício de ordem** (827: primeiro executam-se os bens do devedor — salvo se renunciou / se obrigou como **principal pagador**/solidário — 828). Extingue-se (838) se o credor, **sem consentimento do fiador**, conceder moratória/novar.
+
+> [!quote]- Texto literal: Arts. 814, 818, 819 e 827, CC (Aula 17)
+> Art. 814. As dívidas de jogo ou de aposta não obrigam a pagamento; mas não se pode recobrar a quantia, que voluntariamente se pagou...
+> Art. 818. Pelo contrato de fiança, uma pessoa garante satisfazer ao credor uma obrigação assumida pelo devedor, caso este não a cumpra.
+> Art. 819. A fiança dar-se-á por escrito, e não admite interpretação extensiva.
+> Art. 827. O fiador demandado pelo pagamento da dívida tem direito a exigir, até a contestação da lide, que sejam primeiro executados os bens do devedor.
+
+- **Transação (840–850):** concessões **mútuas** para prevenir/terminar litígio. **Compromisso (851–853):** as partes submetem o litígio à decisão de árbitros.
+
+> [!tip]- Lupa: fiança — os três erros da banca
+> **A ideia em uma frase:** fiança é **acessória** e **escrita**, e o fiador só responde depois de esgotados os bens do devedor (benefício de ordem).
+> **O passo a passo:** (1) exige forma **escrita**, interpretação **restritiva** (819); (2) fiador pode exigir primeiro os bens do devedor (827); (3) se renunciou ao benefício / obrigou-se como principal pagador → **solidário** (828).
+> **O erro clássico:** a FCC diz que a fiança "admite interpretação extensiva" (não — 819) ou que o fiador responde **solidariamente** sempre (só se renunciou ao benefício de ordem).
 
 # Bloco C:
 
@@ -1255,18 +1960,146 @@ Art. 211 do CC - Se a decadência for <span class="g-cond">convencional</span>, 
 - [ ] status [dom:: 2] [peso:: 2]
 ## - Atos ilícitos;
 - [ ] status [dom:: 2] [peso:: 2]
+- **Atos lícitos (art. 185):** aos atos jurídicos lícitos que **não sejam negócios jurídicos**, aplicam-se, no que couber, as disposições do título do negócio jurídico.
+- **Ato ilícito (art. 186):** **ação ou omissão voluntária, negligência ou imprudência** que **viola direito e causa dano** (ainda que exclusivamente moral) → obriga a **indenizar**. ⚠️ É o pressuposto da **responsabilidade civil** (estudada em nota própria).
+- **Abuso de direito (art. 187):** também comete ato ilícito o titular de direito que, ao exercê-lo, **excede manifestamente** os limites do seu **fim econômico ou social, da boa-fé ou dos bons costumes**.
+- **Excludentes de ilicitude (art. 188):** **legítima defesa** e **exercício regular de direito** (I); **estado de necessidade** — deterioração/destruição da coisa alheia ou lesão a pessoa para remover **perigo iminente** (II). Mesmo no estado de necessidade, quem sofreu o dano **sem culpa** tem direito a **indenização** (art. 929), com **ação regressiva** contra o causador do perigo (art. 930).
+
+> [!quote]- Texto literal: Arts. 186, 187 e 188, CC (Aula 05, p. 146-149)
+> Art. 186. Aquele que, por ação ou omissão voluntária, negligência ou imprudência, violar direito e causar dano a outrem, ainda que exclusivamente moral, comete ato ilícito.
+> Art. 187. Também comete ato ilícito o titular de um direito que, ao exercê-lo, excede manifestamente os limites impostos pelo seu fim econômico ou social, pela boa-fé ou pelos bons costumes.
+> Art. 188. Não constituem atos ilícitos: I - os praticados em legítima defesa ou no exercício regular de um direito reconhecido; II - a deterioração ou destruição da coisa alheia, ou a lesão a pessoa, a fim de remover perigo iminente.
+
+> [!info]- Ponte
+> - [[P1 - Direito Civil#Responsabilidade Civil]] — o ato ilícito (art. 186) é o gatilho da responsabilidade civil; os arts. 927 ss. do CC completam o tema.
+
 ## - Responsabilidade Civil;
 - [ ] status [dom:: 2] [peso:: 2]
+### Responsabilidade civil — fundamentos (arts. 927 a 931)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Classificação:** **contratual** (descumprimento de dever assumido em contrato → perdas e danos, art. 389 ss.) × **extracontratual** (infração da lei/ato ilícito → dever de indenizar — é o foco do CC). **Subjetiva** (exige culpa/dolo) × **objetiva** (independe de culpa — teoria do risco). ⚠️ O CC adota, em **regra**, a **subjetiva**, com exceções **objetivas**.
+- **Obrigação de indenizar (art. 927):** quem, por **ato ilícito** (arts. 186–187), causar dano, fica obrigado a **reparar**.
+
+> [!quote]- Texto literal: Art. 927, caput e parágrafo único, CC (Aula 10)
+> Art. 927. Aquele que, por ato ilícito (arts. 186 e 187), causar dano a outrem, fica obrigado a repará-lo.
+> Parágrafo único. Haverá obrigação de reparar o dano, independentemente de culpa, nos casos especificados em lei, ou quando a atividade normalmente desenvolvida pelo autor do dano implicar, por sua natureza, risco para os direitos de outrem.
+
+- ⚠️ **Responsabilidade objetiva (927, p.ú.):** independe de culpa (I) nos **casos previstos em lei** (ex.: art. 931 — empresários e empresas pelos **produtos postos em circulação**; CDC; transporte) ou (II) quando a **atividade de risco** por natureza causar o dano.
+- **Incapaz (art. 928):** o incapaz responde pelos prejuízos que causar **se** os responsáveis por ele não tiverem obrigação de fazê-lo **ou** não tiverem meios — e a indenização é **equitativa** (não privando do necessário).
+- **Excludentes de responsabilidade (rompem o nexo causal):** **culpa exclusiva da vítima**; **fato de terceiro**; **caso fortuito/força maior**; **estado de necessidade** (art. 188, II — mas o autor indeniza a vítima inocente, com ação regressiva contra o causador do perigo, arts. 929–930).
+
+> [!tip]- Lupa: responsabilidade subjetiva × objetiva
+> **A ideia em uma frase:** subjetiva = precisa provar **culpa**; objetiva = basta **dano + nexo** (a culpa é irrelevante).
+> **O passo a passo:** (1) a lei exige culpa/dolo? subjetiva (regra do CC — 927 caput); (2) é atividade de risco ou caso previsto em lei? objetiva (927 p.ú.; 931; CDC; Estado).
+> **O erro clássico:** a FCC pede a prova da culpa num caso objetivo (errado — não se prova culpa) e diz que a regra do CC é objetiva (errado — a regra é subjetiva, 927 caput).
+
+### Responsabilidade por fato de terceiro, de animais e de coisas (arts. 932 a 938)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- ⚠️ **Responsáveis pela reparação (art. 932):** pais (filhos menores sob autoridade/companhia); tutor/curador (pupilos/curatelados); **empregador/comitente** (empregados/prepostos, no exercício do trabalho); donos de hotéis/escolas (hóspedes/educandos); os que participaram gratuitamente dos produtos do crime (até a quantia concorrente).
+
+> [!quote]- Texto literal: Art. 932, CC (Aula 10)
+> São também responsáveis pela reparação civil: I - os pais, pelos filhos menores que estiverem sob sua autoridade e em sua companhia; II - o tutor e o curador, pelos pupilos e curatelados, que se acharem nas mesmas condições; III - o empregador ou comitente, por seus empregados, serviçais e prepostos, no exercício do trabalho que lhes competir, ou em razão dele; IV - os donos de hotéis, hospedarias, casas ou estabelecimentos onde se albergue por dinheiro, mesmo para fins de educação, pelos seus hóspedes, moradores e educandos; V - os que gratuitamente houverem participado nos produtos do crime, até a concorrente quantia.
+
+- ⚠️ **Responsabilidade objetiva (art. 933):** as pessoas do art. 932 respondem **ainda que sem culpa** — é objetiva, não subjetiva. E há **ação regressiva** contra o causador direto (art. 934).
+- **Fato do animal (art. 936):** o dono/detentor do animal responde, **se não provar** culpa da vítima ou força maior (objetiva).
+- **Fato da coisa (arts. 937–938):** dono de **edifício/construção** responde pela **ruína** (937); quem **habita** o prédio responde pelas **coisas que dele caírem** ou forem lançadas (938).
+
+> [!quote]- Texto literal: Arts. 933, 934, 936, 937 e 938, CC (Aula 10)
+> Art. 933. As pessoas indicadas nos incisos I a V do artigo antecedente, ainda que não haja culpa de sua parte, responderão pelos atos praticados pelos terceiros ali referidos.
+> Art. 934. Aquele que ressarcir o dano causado por outrem pode reaver o que houver pago daquele por quem pagou, salvo se o causador do dano for descendente seu, absoluta ou relativamente incapaz.
+> Art. 936. O dono, ou detentor, do animal ressarcirá o dano por este causado, se não provar culpa da vítima ou força maior.
+> Art. 937. O dono de edifício ou construção responde pelos danos que resultarem de sua ruína, se esta provier de falta de reparos, cuja necessidade fosse manifesta.
+> Art. 938. Aquele que habitar prédio, ou parte dele, responde pelo dano proveniente das coisas que dele caírem ou forem lançadas em lugar indevido.
+
+> [!tip]- Lupa: fato de terceiro (932/933) × fato da coisa/animal (936–938)
+> **A ideia em uma frase:** 932/933 responsabiliza alguém pelo ato de **outra pessoa**; 936–938 responsabiliza o guardião pelo dano da **coisa/animal**.
+> **O passo a passo:** (1) dano causado por filho/empregado/hóspede? → responsável do 932 (objetivo, 933, com regresso 934); (2) dano por animal/coisa/ruína? → dono/habitante (936–938).
+> **O erro clássico:** a FCC trata a responsabilidade do 932/933 como subjetiva (é objetiva) e esquece a **ação regressiva** (934) — ou confunde "ruína do edifício" (937) com "coisas que caem do prédio" (938).
+
+### Indenização (arts. 942 a 953)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Medida (art. 944):** a indenização mede-se pela **extensão do dano**; o juiz pode **reduzir equitativamente** se houver desproporção entre a culpa e o dano (p.ú.). **Culpa concorrente (945):** se a vítima concorreu culposamente, a indenização é **proporcional** à culpa de cada um.
+- **Homicídio (948):** despesas de tratamento, funeral, luto da família e prestação de alimentos (pensão) a quem o morto os devia. **Lesão (949) / inabilitação (950):** despesas + lucros cessantes + pensão.
+- **Transmissão (943):** o direito de exigir reparação e a obrigação de prestá-la **transmitem-se com a herança**. **Solidariedade (942):** ofensa com mais de um autor → respondem **solidariamente**.
+- **Casos específicos:** esbulho/usurpação (952); **injúria, difamação ou calúnia** (953 — reparação do dano); dívida já paga demandada em dobro (940).
+
+> [!quote]- Texto literal: Arts. 942, 944 e 945, CC (Aula 10)
+> Art. 942. Os bens do responsável pela ofensa ou violação do direito de outrem ficam sujeitos à reparação do dano causado; e, se a ofensa tiver mais de um autor, todos responderão solidariamente pela reparação.
+> Art. 944. A indenização mede-se pela extensão do dano. Parágrafo único. Se houver excessiva desproporção entre a gravidade da culpa e o dano, poderá o juiz reduzir, equitativamente, a indenização.
+> Art. 945. Se a vítima tiver concorrido culposamente para o evento danoso, a sua indenização será fixada tendo-se em conta a gravidade de sua culpa em confronto com a do autor do dano.
+
+> [!info]- Ponte
+> - [[P1 - Direito Civil#Atos ilícitos]] — os arts. 186–188 definem o ato ilícito que dispara a responsabilidade; aqui completa-se com a indenização (927 ss.).
+> - [[P1 - Direito Civil#Do Inadimplemento das Obrigações — Mora do Devedor (art. 394 e ss.)]] — a responsabilidade **contratual** (perdas e danos) é tratada no inadimplemento das obrigações.
+
 ## - Direito das Coisas;
+### Da Posse (arts. 1.196 a 1.224)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Posse** = exercício de fato, pleno ou não, de algum dos poderes inerentes à propriedade (art. 1.196). É **situação de fato** (não é direito real — não consta do rol do 1.225), mas recebe proteção. **Teorias:** **subjetiva** (Savigny: exige *corpus* + *animus domini*) × **objetiva** (Ihering: basta o *corpus*); o CC adotou a **objetiva** (parcialmente).
+
+> [!quote]- Texto literal: Art. 1.196, CC (Aula 14, p. 5)
+> Considera-se possuidor todo aquele que tem de fato o exercício, pleno ou não, de algum dos poderes inerentes à propriedade.
+
+- ⚠️ **Possuidor × detentor (art. 1.198):** detentor (fâmulo da posse) conserva a coisa em nome de outro, em relação de **dependência** (caseiro, motorista). Pode exercer **autotutela** em favor do possuidor (Enunciado 493 CJF), mas **não** tem ação possessória em nome próprio. **Súm. 619 STJ:** ocupação indevida de **bem público** = **mera detenção**, precária, sem retenção nem indenização por benfeitorias.
+- **Posse direta × indireta (art. 1.197):** direta = quem tem a coisa (locatário, comodatário); indireta = quem a concedeu (locador). O direto pode defender a posse **contra o indireto**. **Atos de mera permissão/tolerância não induzem posse** (art. 1.208), nem os violentos/clandestinos enquanto durarem.
+
+> [!quote]- Texto literal: Arts. 1.197 e 1.198, CC (Aula 14, p. 5-8)
+> Art. 1.197. A posse direta, de pessoa que tem a coisa em seu poder, temporariamente, em virtude de direito pessoal, ou real, não anula a indireta, de quem aquela foi havida, podendo o possuidor direto defender a sua posse contra o indireto.
+> Art. 1.198. Considera-se detentor aquele que, achando-se em relação de dependência para com outro, conserva a posse em nome deste e em cumprimento de ordens ou instruções suas.
+
+> [!tip]- Lupa: possuidor × detentor (e bem público)
+> **A ideia em uma frase:** quem exerce o poder em **nome próprio** é possuidor; quem o exerce **em nome de outro, subordinado**, é mero detentor.
+> **O passo a passo:** (1) a pessoa age por conta própria? possuidor; (2) cumpre ordens de outro (caseiro, motorista)? detentor; (3) bem público ocupado? **detenção** (nunca posse, nunca usucapião).
+> **O erro clássico:** chamar o caseiro de possuidor, ou achar que ocupante de bem público tem retenção/indenização (Súm. 619 nega).
+
+- **Composse (art. 1.199):** duas ou mais pessoas na posse de coisa indivisa; cada uma exerce seus direitos sem excluir as demais.
+- ⚠️ **Justa × injusta (art. 1.200):** vícios objetivos = **violência, clandestinidade, precariedade**; basta um para tornar injusta. **Violência e clandestinidade convalidam** (cessado o vício); a **precariedade NÃO convalida**. Posse **nova** (≤ ano e dia) × **velha** (> ano e dia) — CPC 558.
+
+> [!quote]- Texto literal: Arts. 1.200 e 1.201, CC (Aula 14, p. 9-11)
+> Art. 1.200. É justa a posse que não for violenta, clandestina ou precária.
+> Art. 1.201. É de boa-fé a posse, se o possuidor ignora o vício, ou o obstáculo que impede a aquisição da coisa.
+
+- ⚠️ **Boa-fé × má-fé (arts. 1.201–1.203):** boa-fé = ignora o vício; má-fé = sabe. **Justo título presume boa-fé** (relativa). A posse **mantém o caráter com que foi adquirida** (1.203), salvo prova em contrário.
+
+> [!tip]- Lupa: justa/injusta (vícios) × boa/má-fé (estado de espírito)
+> **A ideia em uma frase:** justiça da posse é **objetiva** (como foi adquirida: violenta, clandestina, precária?); boa-fé é **subjetiva** (o possuidor ignora o vício?).
+> **O passo a passo:** (1) houve violência/clandestinidade/precariedade? → injusta; (2) o possuidor sabia do vício? → má-fé. Uma posse pode ser **injusta mas de boa-fé** (quem não sabe que é violenta).
+> **O erro clássico:** a FCC troca os dois critérios — pergunta "posse justa" e põe alternativa de boa-fé, e vice-versa. E cobra que a **precariedade não convalida**.
+
+- **Aquisição (arts. 1.204–1.206):** adquire-se quando possível o exercício em nome próprio (teoria objetiva); **originária** (sem vínculo com possuidor anterior: ocupação) × **derivada** (com transmissão); transmite-se aos herdeiros com os **mesmos caracteres** (1.206).
+- **Perda (arts. 1.223–1.224):** perde-se quando cessa o poder sobre o bem, ainda que contra a vontade (esbulho); para quem não presenciou, só perde se, sabendo, se abstém de retomar ou é violentamente repelido.
+- **Ações possessórias (art. 1.210):** **manutenção** (turbação = atentado parcial), **reintegração** (esbulho = perda), **interdito proibitório** (justo receio de violência iminente). **Autotutela/desforço imediato** (art. 1.210, §1º): pode usar a própria força, **logo** e sem excesso.
+
+> [!quote]- Texto literal: Art. 1.210, CC (Aula 14, p. 15-16)
+> Art. 1.210. O possuidor tem direito a ser mantido na posse em caso de turbação, restituído no de esbulho, e segurado de violência iminente, se tiver justo receio de ser molestado.
+> § 1º O possuidor turbado, ou esbulhado, poderá manter-se ou restituir-se por sua própria força, contanto que o faça logo; os atos de defesa, ou de desforço, não podem ir além do indispensável à manutenção, ou restituição da posse.
+
+- **Posse ad interdicta × ad usucapionem:** a 1ª é a posse defendível (sem intenção de dono); a 2ª é a que, prolongada no tempo, leva à usucapião.
+
 ### Dos Direitos Reais (arts. 1.225 a 1.510)
 
 #### Princípios Gerais dos Direitos Reais
 - [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/6/assuntos/3373?indice=1&materia=5929)
     
+- **Direito real × obrigacional:** o direito real é exercido **contra todos** (*erga omnes*), com sujeição direta e imediata da coisa ao titular; o obrigacional é relativo (contra o devedor). O rol do art. 1.225 é **taxativo** (*numerus clausus*).
+- **Princípios dos direitos reais:** **aderência** (o direito adere à coisa), **sequela** (o titular persegue a coisa onde estiver), **taxatividade** (rol fechado), **publicidade** (registro/tradição), **exclusividade** (não pode haver dois direitos reais iguais sobre a mesma coisa) e **preferência**.
+- **Classificação do rol (art. 1.225):** sobre coisa **própria** → propriedade; de **gozo/fruição** → superfície, servidões, usufruto, uso, habitação, laje; de **aquisição** → direito do promitente comprador; de **garantia** → penhor, hipoteca, anticrese; de **interesse social** → concessão de uso especial para moradia, concessão de direito real de uso, imissão provisória na posse.
+
 #### Disposições Gerais dos Direitos Reais (arts. 1.225 a 1.227)
 - [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/6/assuntos/3374?indice=1&materia=5929)
+
+- **Aquisição (arts. 1.226–1.227):** direitos reais sobre **móveis** → **tradição** (entrega); sobre **imóveis** → **registro** no Cartório de Registro de Imóveis (salvo exceções do CC, como usucapião e sucessão hereditária).
+
+> [!quote]- Texto literal: Art. 1.225, 1.226 e 1.227, CC (Aula 14, p. 20-21)
+> Art. 1.225. São direitos reais: I - a propriedade; II - a superfície; III - as servidões; IV - o usufruto; V - o uso; VI - a habitação; VII - o direito do promitente comprador do imóvel; VIII - o penhor; IX - a hipoteca; X - a anticrese; XI - a concessão de uso especial para fins de moradia; XII - a concessão de direito real de uso; XIII - a laje; XIV - os direitos oriundos da imissão provisória na posse...
+> Art. 1.226. Os direitos reais sobre coisas móveis, quando constituídos, ou transmitidos por atos entre vivos, só se adquirem com a tradição.
+> Art. 1.227. Os direitos reais sobre imóveis constituídos, ou transmitidos por atos entre vivos, só se adquirem com o registro no Cartório de Registro de Imóveis dos referidos títulos, salvo os casos expressos neste Código.
 
 #### Da Propriedade (arts. 1.228 a 1.368-F)
 - [ ] status [dom:: 2] [peso:: 2]
@@ -1274,15 +2107,119 @@ Art. 211 do CC - Se a decadência for <span class="g-cond">convencional</span>, 
 ##### Da Propriedade em Geral (arts. 1.228 a 1.237)
 (https://www.tecconcursos.com.br/aulas/materias/6/assuntos/3383?indice=1&materia=5929)
     
+- **Poderes da propriedade (art. 1.228):** usar, **gozar/fruir**, **dispor** e **reaver** (reivindicar de quem injustamente possua ou detenha). Propriedade **presume-se plena e exclusiva**, até prova em contrário (1.231).
+
+> [!quote]- Texto literal: Art. 1.228, caput, CC (Aula 15, p. 4)
+> O proprietário tem a faculdade de usar, gozar e dispor da coisa, e o direito de reavê-la do poder de quem quer que injustamente a possua ou detenha.
+
+- **Função social (art. 1.228, §§ 1º a 5º):** exercício conforme as finalidades **econômicas e sociais**, preservando flora, fauna, equilíbrio ecológico e patrimônio histórico (§1º). **Atos emulativos** (sem utilidade, só para prejudicar) são defesos (§2º). **Desapropriação** (necessidade/utilidade pública, interesse social) e **requisição** (perigo público iminente) — §3º. **Desapropriação judicial** (§§4º–5º): extensa área na posse de boa-fé, ininterrupta, +5 anos, de grande nº de pessoas com obras de interesse social/econômico.
+- **Limites (arts. 1.229–1.230):** a propriedade do solo abrange espaço aéreo e subsolo **em altura/profundidade úteis** (1.229); **não** abrange jazidas, minas, potenciais de energia hidráulica e monumentos arqueológicos (1.230).
+- **Descoberta (arts. 1.233–1.234):** quem acha coisa alheia perdida deve restituí-la; recompensa **≥ 5% do valor** + indenização por despesas de conservação/transporte (se o dono não preferir abandoná-la). ⚠️ A descoberta **não é meio de aquisição** da propriedade.
+
 ##### Da Aquisição da Propriedade Imóvel - Usucapião, Acessão e Registro (arts. 1.238 a 1.259)
 (https://www.tecconcursos.com.br/aulas/materias/6/assuntos/3385?indice=1&materia=5929)
     
+- **Aquisição da propriedade imóvel:** **originária** (usucapião, acessão natural) × **derivada** (registro do título; e sucessão hereditária). ⚠️ **Bens públicos não podem ser usucapidos** (CF/88, art. 183, §3º e 191, p.ú.).
+
+> [!tip]- Lupa: a tabela de prazos da usucapião (imóvel)
+> **A ideia em uma frase:** quanto mais "merecedor" o possuidor (título, boa-fé, moradia, função social), menor o prazo.
+> **O passo a passo (decorar):**
+> | Usucapião | Prazo | Requisitos |
+> |---|---|---|
+> | Extraordinária (1.238) | 15 → 10 | 10 se moradia habitual ou obras produtivas; sem título/boa-fé |
+> | Ordinária (1.242) | 10 → 5 | justo título + boa-fé; 5 se oneroso + moradia/investimento |
+> | Especial rural (1.239) | 5 | até 50 ha; produtiva; não ser dono de outro imóvel |
+> | Especial urbana (1.240) | 5 | até 250 m²; moradia; não ser dono de outro imóvel |
+> | Familiar (1.240-A) | 2 | até 250 m²; abandono do lar; não ser dono de outro imóvel |
+> **O erro clássico:** a FCC troca os prazos (15×10, 10×5) e esquece que a extraordinária **não** exige título/boa-fé, mas a ordinária **exige**.
+
+> [!quote]- Texto literal: Arts. 1.238, 1.242, 1.239 e 1.240, CC (Aula 15, p. 10-13)
+> Art. 1.238. Aquele que, por quinze anos, sem interrupção, nem oposição, possuir como seu um imóvel, adquire-lhe a propriedade, independentemente de título e boa-fé... Parágrafo único. O prazo estabelecido neste artigo reduzir-se-á a dez anos se o possuidor houver estabelecido no imóvel a sua moradia habitual, ou nele realizado obras ou serviços de caráter produtivo.
+> Art. 1.242. Adquire também a propriedade do imóvel aquele que, contínua e incontestadamente, com justo título e boa-fé, o possuir por dez anos. Parágrafo único. Será de cinco anos o prazo... se o imóvel houver sido adquirido, onerosamente...
+> Art. 1.239. Aquele que, não sendo proprietário de imóvel rural ou urbano, possua como sua, por cinco anos ininterruptos, sem oposição, área de terra em zona rural não superior a cinqüenta hectares, tornando-a produtiva por seu trabalho ou de sua família, tendo nela sua moradia, adquirir-lhe-á a propriedade.
+> Art. 1.240. Aquele que possuir, como sua, área urbana de até duzentos e cinqüenta metros quadrados, por cinco anos ininterruptamente e sem oposição, utilizando-a para sua moradia ou de sua família, adquirir-lhe-á o domínio, desde que não seja proprietário de outro imóvel urbano ou rural.
+
+- ⚠️ **Usucapião familiar (art. 1.240-A):** posse direta, exclusiva, **2 anos**, imóvel urbano ≤ 250 m² cuja propriedade divida com ex-cônjuge/companheiro que **abandonou o lar**. Só se reconhece **uma vez** ao mesmo possuidor. ⚠️ **STJ:** saída por **violência doméstica não é abandono** (não gera usucapião em favor do agressor).
+- **Registro (arts. 1.245–1.247):** transfere-se a propriedade entre vivos mediante o **registro** do título no CRI; enquanto não registrado, o alienante continua dono.
+- **Acessão (arts. 1.248–1.259):** formação de ilhas, aluvião, avulsão, abandono de álveo, plantações/construções. A construção em terreno alheio: se de **boa-fé** e valor exceder o do solo, o construtor adquire a propriedade indenizando o dono (1.255).
+
 ##### Da Aquisição da Propriedade Móvel (arts. 1.260 a 1.274) - Usucapião, Ocupação, Tradição, etc.
 (https://www.tecconcursos.com.br/aulas/materias/6/assuntos/3389?indice=1&materia=5929)
 ![[Pasted image 20260903140317.png|893]]
 
+- **Aquisição móvel:** **usucapião** (3 anos com justo título + boa-fé — 1.260; 5 anos sem título/boa-fé — 1.261); **ocupação** (coisa sem dono ou abandonada — 1.263); **achado de tesouro** (divide-se por igual entre dono do prédio e quem achar casualmente — 1.264); **tradição** (a propriedade só se transfere com a entrega — 1.267); **especificação** (transformação de matéria-prima alheia em espécie nova, se não puder voltar à forma anterior — 1.269); **confusão/comistão/adjunção** (mistura de líquidos/sólidos/aderência — 1.272).
+
+> [!quote]- Texto literal: Arts. 1.267 e 1.268, CC (Aula 15, p. 23-24)
+> Art. 1.267. A propriedade das coisas não se transfere pelos negócios jurídicos antes da tradição.
+> Art. 1.268. Feita por quem não seja proprietário, a tradição não aliena a propriedade, exceto se a coisa, oferecida ao público, em leilão ou estabelecimento comercial, for transferida em circunstâncias tais que, ao adquirente de boa-fé, como a qualquer pessoa, o alienante se afigurar dono.
+
+- ⚠️ **Tradição de veículo:** transfere-se pela **entrega (chaves)**; o registro no DETRAN é formal (efeitos perante terceiros), não se confunde com tradição.
+- ⚠️ **Especificação:** quem trabalha matéria-prima **em parte alheia** e obtém espécie nova é dono **se não puder restituir à forma anterior** (1.269).
+
 ##### Da Perda da Propriedade Móvel e Imóvel (arts. 1.275 a 1.276)
 (https://www.tecconcursos.com.br/aulas/materias/6/assuntos/3397?indice=1&materia=5929)
+
+- **Perda da propriedade (art. 1.275):** por **alienação**, **renúncia**, **abandono** (ato voluntário — ≠ perda, que é involuntária), **perecimento** da coisa e **desapropriação**.
+
+> [!quote]- Texto literal: Art. 1.275, CC (Aula 15, p. 26)
+> Além das causas consideradas neste Código, perde-se a propriedade: I - por alienação; II - pela renúncia; III - por abandono; IV - por perecimento da coisa; V - por desapropriação.
+
+##### Direitos de Vizinhança (arts. 1.277 a 1.313)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Uso anormal (art. 1.277):** o proprietário/possuidor pode fazer cessar interferências prejudiciais à **segurança, sossego e saúde** (uso anormal da propriedade).
+- **Árvores (arts. 1.282–1.284):** tronco na linha divisória presume-se **comum**; raízes/ramos que invadirem podem ser **cortados**; frutos caídos pertencem ao dono do solo onde caírem.
+- **Passagem forçada (art. 1.285):** imóvel **encravado** (sem acesso a via pública/nascente/porto) → direito de passagem, com indenização. ⚠️ ≠ servidão (que é convenção, não imposição legal).
+- **Águas (arts. 1.288–1.289):** o prédio inferior é obrigado a receber as águas que correm naturalmente do superior.
+- **Tapagem (art. 1.297):** direito de cercar/murar/valar.
+- **Construir (arts. 1.299–1.303):** janelas/terraços a **menos de 1,5 m** do terreno vizinho são defesos (1.301); zona rural, edificação a **menos de 3 m** (1.303); parede-meia: usar até o meio, sem armários sem consentimento (1.306).
+
+> [!quote]- Texto literal: Arts. 1.277 e 1.285, CC (Aula 15, p. 47-52)
+> Art. 1.277. O proprietário ou o possuidor de um prédio tem o direito de fazer cessar as interferências prejudiciais à segurança, ao sossego e à saúde dos que o habitam, provocadas pela utilização de propriedade vizinha.
+> Art. 1.285. O dono do prédio que não tiver acesso a via pública, nascente ou porto, pode, mediante pagamento de indenização cabal, constranger o vizinho a lhe dar passagem, cujo rumo será judicialmente fixado se necessário.
+
+##### Condomínio (arts. 1.314 a 1.358-U)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Condomínio geral (arts. 1.314–1.330):** cada condômino usa conforme a destinação, pode alienar/gravar a parte ideal (1.314) e concorre às despesas na proporção da parte (1.315); pode **eximir-se renunciando à parte ideal** (1.316); a todo tempo pode exigir a **divisão** da coisa comum (1.320).
+- **Condomínio edilício (arts. 1.331–1.358):** partes de **propriedade exclusiva** (unidades) + **comum** (1.331); instituído por ato entre vivos/testamento registrado (1.332); convenção subscrita pelos titulares (1.333); **síndico** pode não ser condômino, prazo ≤ 2 anos (1.347); alteração da convenção exige **2/3** dos votos (1.351); adquirente responde pelos **débitos do alienante** relativos ao condomínio (1.345).
+- **Condomínio de lotes (art. 1.358-A):** partes de terrenos designadas lotes de propriedade exclusiva + áreas comuns.
+- **Multipropriedade (arts. 1.358-C a 1.358-U):** cada proprietário é titular de **fração de tempo** (uso exclusivo alternado da totalidade do imóvel — 1.358-C); fração de tempo é **indivisível** (1.358-E); instituída por ato entre vivos/testamento registrado (1.358-F).
+
+> [!quote]- Texto literal: Arts. 1.314 e 1.358-C, CC (Aula 15, p. 62-70)
+> Art. 1.314. Cada condômino pode usar da coisa conforme sua destinação, sobre ela exercer todos os direitos compatíveis com a indivisão, reivindicá-la de terceiro, defender a sua posse e alienar a respectiva parte ideal, ou gravá-la.
+> Art. 1.358-C. Multipropriedade é o regime de condomínio em que cada um dos proprietários de um mesmo imóvel é titular de uma fração de tempo, à qual corresponde a faculdade de uso e gozo, com exclusividade, da totalidade do imóvel, a ser exercida pelos proprietários de forma alternada.
+
+##### Propriedade Resolúvel e Fiduciária (arts. 1.359 a 1.368)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Propriedade resolúvel (arts. 1.359–1.360):** resolve-se pelo implemento da **condição** ou advento do **termo**; resolvidos também os direitos reais concedidos na pendência (1.359).
+- **Propriedade fiduciária (arts. 1.361–1.368-B):** alienação fiduciária em garantia — o devedor transfere a **propriedade resolúvel** da coisa ao credor (fiduciário) até pagar; é direito real de garantia **sem transferência da posse** (o devedor fica como depositário). ⚠️ **É nula a cláusula comissória** (credor ficar com a coisa se não pagar) — art. 1.365; vencida e não paga, o credor **vende** (judicial/extrajudicial) e restitui o que sobrar (1.364, 1.366).
+
+> [!quote]- Texto literal: Arts. 1.359, 1.361 e 1.365, CC (Aula 15, p. 76-84)
+> Art. 1.359. Resolvida a propriedade pelo implemento da condição ou pelo advento do termo, entendem-se também resolvidos os direitos reais concedidos na sua pendência, e o proprietário, em cujo favor se opera a resolução, pode reivindicar a coisa do poder de quem a possua ou detenha.
+> Art. 1.361. Considera-se fiduciária a propriedade resolúvel de coisa móvel infungível que o devedor, com escopo de garantia, transfere ao credor.
+> Art. 1.365. É nula a cláusula que autoriza o proprietário fiduciário a ficar com a coisa alienada em garantia, se a dívida não for paga no vencimento.
+
+#### Direitos Reais de Gozo e Fruição (arts. 1.369 a 1.418)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Superfície (arts. 1.369–1.376):** construir/plantar em terreno alheio, por **tempo determinado**, por escritura pública registrada (1.369); o superficiário responde pelos encargos/tributos (1.371); direito de **preferência** em igualdade de condições (1.373); extinta a concessão, o proprietário volta à propriedade plena, **sem indenização** salvo estipulação (1.375).
+
+> [!quote]- Texto literal: Arts. 1.369 e 1.375, CC (Aula 14, p. 22-25)
+> Art. 1.369. O proprietário pode conceder a outrem o direito de construir ou de plantar em seu terreno, por tempo determinado, mediante escritura pública devidamente registrada no Cartório de Registro de Imóveis.
+> Art. 1.375. Extinta a concessão, o proprietário passará a ter a propriedade plena sobre o terreno, construção ou plantação, independentemente de indenização, se as partes não houverem estipulado o contrário.
+
+- **Servidões (arts. 1.378–1.389):** utilidade para o prédio **dominante**, gravando o **serviente**; constitui-se por declaração expressa ou testamento + **registro** (1.378); usucapião de servidão **aparente** em 10 anos (com título) ou 20 (sem título — 1.379, p.ú.). ⚠️ **Servidão ≠ passagem forçada** (a servidão é convenção; a passagem forçada é imposição legal ao imóvel encravado).
+- **Usufruto (arts. 1.390–1.411):** direito de usar e fruir de coisa alheia, sem mudar a substância; dono vira **nu-proprietário**. O usufruto **não se aliena**, mas o **exercício pode ser cedido** (1.393). Extingue-se por renúncia/morte do usufrutuário, termo, 30 anos (PJ), destruição, consolidação, culpa, não uso (1.410).
+- **Uso (arts. 1.412–1.413):** usar e perceber frutos **na medida das necessidades** suas e da família (≠ usufruto, que é pleno).
+- **Habitação (arts. 1.414–1.416):** habitar **gratuitamente** casa alheia; não pode alugar nem emprestar.
+- **Direito do promitente comprador (arts. 1.417–1.418):** promessa de compra e venda **sem cláusula de arrependimento**, registrada → direito real à aquisição; pode exigir escritura definitiva ou **adjudicação compulsória**.
+
+> [!tip]- Lupa: usufruto × uso × habitação
+> **A ideia em uma frase:** os três são gozo/fruição de coisa alheia, em grau decrescente de intensidade.
+> **O passo a passo:** usufruto = usar + **fruir plenamente** (perceber todos os frutos); uso = usar + frutos **só para necessidades**; habitação = só **morar** (não aluga, não empresta, não cede).
+> **O erro clássico:** a FCC diz que o usufrutuário "pode alienar o usufruto" (não pode — só cede o **exercício**, art. 1.393) ou que o uso abrange todos os frutos (só as necessidades).
 
 #### Direitos Reais Sobre a Coisa Alheia (arts. 1.419 a 1.510)
 - [ ] status [dom:: 2] [peso:: 2]
@@ -1290,23 +2227,224 @@ Art. 211 do CC - Se a decadência for <span class="g-cond">convencional</span>, 
 ##### Disposições Gerais do Penhor, Hipoteca e Anticrese (arts. 1.419 a 1.430)
 (https://www.tecconcursos.com.br/aulas/materias/6/assuntos/4614?indice=1&materia=5929)
     
+- **Vínculo real (art. 1.419):** nas dívidas garantidas por penhor, hipoteca ou anticrese, o bem fica sujeito por **vínculo real** ao cumprimento da obrigação. Só pode dar em garantia **quem pode alienar**; só bens **alienáveis** (1.420).
+- ⚠️ **Regras gerais das garantias:**
+    - **Propriedade superveniente** torna eficaz a garantia, desde o registro (1.420, §1º).
+    - **Indivisibilidade:** o pagamento de prestações não libera proporcionalmente a garantia (1.421).
+    - **Excussão/preferência (1.422):** credor hipotecário e pignoratício podem excutir e preferir no pagamento (observada a prioridade de registro na hipoteca); ressalvados créditos trabalhistas/tributários.
+    - **Anticrese:** retenção até o pagamento; extingue-se em **15 anos** (1.423).
+    - ⚠️ **Cláusula comissória é nula** (credor ficar com o bem se não pagar) — art. 1.428; mas, após o vencimento, o devedor pode **dar a coisa em pagamento**.
+    - **Remição:** herdeiros não remem parcialmente (só no todo) — 1.429; **saldo devedor:** se a excussão não bastar, o devedor responde pessoalmente (1.430).
+
+> [!quote]- Texto literal: Arts. 1.419, 1.422 e 1.428, CC (Aula 14, p. 44-46)
+> Art. 1.419. Nas dívidas garantidas por penhor, anticrese ou hipoteca, o bem dado em garantia fica sujeito, por vínculo real, ao cumprimento da obrigação.
+> Art. 1.422. O credor hipotecário e o pignoratício têm o direito de excutir a coisa hipotecada ou empenhada, e preferir, no pagamento, a outros credores, observada, quanto à hipoteca, a prioridade no registro.
+> Art. 1.428. É nula a cláusula que autoriza o credor pignoratício, anticrético ou hipotecário a ficar com o objeto da garantia, se a dívida não for paga no vencimento.
+
 ##### Do Penhor (arts. 1.431 a 1.472)
 (https://www.tecconcursos.com.br/aulas/materias/6/assuntos/3418?indice=1&materia=5929)
     
+- **Penhor (arts. 1.431–1.472):** recai sobre **bem móvel**; constitui-se pela **transferência efetiva da posse** (1.431) — exceção: penhor rural, industrial, mercantil e de veículos **ficam com o devedor** (1.431, p.ú.). Modalidades: comum, legal, rural, industrial/mercantil, de direitos/títulos de crédito e de veículos.
+
 ##### Da Hipoteca (arts. 1.473 a 1.505)
 (https://www.tecconcursos.com.br/aulas/materias/6/assuntos/3419?indice=1&materia=5929)
     
+- **Hipoteca (arts. 1.473–1.505):** recai sobre **bem imóvel** (e, excepcionalmente, navios e aeronaves — art. 1.473, VI e VII); **não há transferência da posse** (o devedor continua com o imóvel). Admite grau sucessivo de prioridade pelo **registro**.
+
 ##### Da Anticrese (arts. 1.506 a 1.510)
 (https://www.tecconcursos.com.br/aulas/materias/6/assuntos/3420?indice=1&materia=5929)
     
+- **Anticrese (arts. 1.506–1.510):** recai sobre **imóvel**; o credor recebe os **frutos** do bem para imputar na dívida (juros e capital). Direito de retenção extingue-se em **15 anos** (1.423).
+
+> [!tip]- Lupa: penhor × hipoteca × anticrese
+> **A ideia em uma frase:** as três garantem dívida com um bem — o que muda é o **tipo de bem** e o que o credor recebe.
+> **O passo a passo:** penhor = **móvel**, com **posse** transferida ao credor; hipoteca = **imóvel** (ou navio/aeronave), **sem** transferência da posse; anticrese = **imóvel**, credor fica com os **frutos**.
+> **O erro clássico:** a FCC troca o objeto (põe penhor sobre imóvel, hipoteca sobre móvel) ou diz que a hipoteca transfere a posse.
+
 ##### Da Laje (arts. 1.510-A a 1.510-E)
 (https://www.tecconcursos.com.br/aulas/materias/6/assuntos/6362?indice=1&materia=5929)
+- **Laje (arts. 1.510-A a 1.510-E):** o dono da construção-base cede a superfície superior/inferior para **unidade autônoma** (1.510-A); o titular responde pelos encargos/tributos da sua unidade (§2º); pode usar, gozar e dispor (§3º); **não** implica fração ideal do terreno (§4º); laje sucessiva exige autorização dos demais titulares (§6º).
+
+> [!quote]- Texto literal: Art. 1.510-A, CC (Aula 14, p. 38)
+> O proprietário de uma construção-base poderá ceder a superfície superior ou inferior de sua construção a fim de que o titular da laje mantenha unidade distinta daquela originalmente construída sobre o solo.
+
 # Bloco D:
 
 ## - Direito de Família;
 - [ ] status [dom:: 2] [peso:: 2]
+### Casamento (arts. 1.511 a 1.590)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito (art. 1.511):** comunhão plena de vida, com igualdade de direitos e deveres. É **civil** e **gratuita** a celebração (1.512); casamento **religioso** com efeitos civis (1.515–1.516).
+- **Capacidade (arts. 1.517, 1.520):** **idade núbil = 16 anos**, com autorização dos pais (1.517); **proibido** em qualquer caso quem não atingiu a idade núbil (1.520).
+- ⚠️ **Impedimentos (art. 1.521 — "não podem casar"):** geram **nulidade**. Rol: ascendentes×descendentes; afins em linha reta; adotante com quem foi cônjuge do adotado (e vice-versa); irmãos e colaterais até **3º grau**; adotado com filho do adotante; **pessoas casadas**; cônjuge sobrevivente com condenado por homicídio/tentativa contra o consorte.
+
+> [!quote]- Texto literal: Art. 1.521, CC (Aula 15, p. 7)
+> Não podem casar: I - os ascendentes com os descendentes, seja o parentesco natural ou civil; II - os afins em linha reta; III - o adotante com quem foi cônjuge do adotado e o adotado com quem o foi do adotante; IV - os irmãos, unilaterais ou bilaterais, e demais colaterais até o terceiro grau inclusive; V - o adotado com o filho do adotante; VI - as pessoas casadas; VII - o cônjuge sobrevivente com o condenado por homicídio ou tentativa de homicídio contra o seu consorte.
+
+- ⚠️ **Causas suspensivas (art. 1.523 — "não devem casar"):** não impedem, mas impõem **sanção** (regime de separação obrigatória — art. 1.641, I). Rol: viúvo(a) com filho do falecido, sem inventário/partilha; viúva/mulher com casamento nulo/anulado até **10 meses**; divorciado sem partilha homologada; tutor/curador e parentes com o tutelado/curatelado (até cessar e prestar contas).
+
+> [!quote]- Texto literal: Art. 1.523, CC (Aula 15, p. 8-9)
+> Não devem casar: I - o viúvo ou a viúva que tiver filho do cônjuge falecido, enquanto não fizer inventário dos bens do casal e der partilha aos herdeiros; II - a viúva, ou a mulher cujo casamento se desfez por ser nulo ou ter sido anulado, até dez meses depois do começo da viuvez, ou da dissolução da sociedade conjugal; III - o divorciado, enquanto não houver sido homologada ou decidida a partilha dos bens do casal; IV - o tutor ou o curador e os seus descendentes, ascendentes, irmãos, cunhados ou sobrinhos, com a pessoa tutelada ou curatelada, enquanto não cessar a tutela ou curatela, e não estiverem saldadas as respectivas contas.
+
+- **Invalidade:** **nulo** (1.548) — por **infringência de impedimento**, incompetência da autoridade, etc.; **anulável** (1.550) — **vício de vontade** (erro essencial, coação), **incapacidade de consentir**, **menor sem autorização**, incompetência do mandatário (procuração). ⚠️ **Casamento putativo (1.561):** mesmo nulo/anulável, se contraído **de boa-fé** por ambos, produz efeitos (até a sentença).
+- **Deveres (1.566):** fidelidade, vida em comum, mútua assistência, sustento/guarda/educação dos filhos.
+- **Dissolução (1.571):** a sociedade conjugal termina por morte, **divórcio**, separação judicial (e nulidade/anulação). Guarda **unilateral ou compartilhada** (1.583–1.584).
+
+> [!tip]- Lupa: impedimentos × causas suspensivas (e nulo × anulável)
+> **A ideia em uma frase:** impedimento = "não **podem** casar" → **nulidade**; causa suspensiva = "não **devem** casar" → sanção (separação de bens), casamento **válido**.
+> **O passo a passo:** (1) leu parentesco/afinidade/casamento vigente? → impedimento (nulo); (2) leu viúvo sem partilha / 10 meses / divorciado sem partilha / tutor? → causa suspensiva (separação obrigatória, casamento válido).
+> **O erro clássico:** a FCC troca "podem" por "devem" — diz que a causa suspensiva gera nulidade (não gera) e que o impedimento gera só separação de bens (gera nulidade).
+
+### Relações de parentesco, filiação, adoção e poder familiar (arts. 1.591 a 1.638)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Parentesco:** **linha reta** (ascendentes/descendentes, sem limite de grau) × **colateral** (até o **4º grau**); grau = nº de gerações (1.591–1.594). **Natural** (consanguíneo) × **civil** (adoção) (1.593). **Afinidade** = vínculo de cada cônjuge com os parentes do outro (1.595).
+- **Filiação (arts. 1.596–1.606):** filhos **iguais** perante a lei, havidos ou não do casamento, ou por adoção (1.596). **Presunção de paternidade (1.597):** presumem-se concebidos na constância do casamento os filhos nascidos ≥ 180 dias após o início da convivência, ou ≤ 300 dias após a dissolução.
+- **Reconhecimento dos filhos (arts. 1.607–1.617):** **irrevogável** (1.609–1.610); filho **maior** não pode ser reconhecido sem seu consentimento (1.614); são **ineficazes** condição e termo apostos ao reconhecimento (1.613).
+- **Adoção (arts. 1.618–1.619):** de crianças/adolescentes segue o **ECA** (Lei 8.069); de **maiores de 18** depende de assistência do MP e sentença (1.619).
+- **Poder familiar (arts. 1.630–1.638):** compete aos **pais**; enquanto **menores** os filhos estão sujeitos (1.630). A separação/divórcio **não altera** o poder familiar (1.632). **Extingue-se (1.635):** morte, emancipação, maioridade, adoção, decisão judicial. **Perde-se por ato judicial (1.638):** castigo imoderado, abandono, atos contrários à moral, etc.
+
+> [!quote]- Texto literal: Arts. 1.591, 1.597, 1.609 e 1.630, CC (Aula 15)
+> Art. 1.591. São parentes em linha reta as pessoas que estão umas para com as outras na relação de ascendentes e descendentes.
+> Art. 1.597. Presumem-se concebidos na constância do casamento os filhos: I - nascidos cento e oitenta dias, pelo menos, depois de estabelecida a convivência conjugal; II - nascidos nos trezentos dias subsequentes à dissolução da sociedade conjugal...
+> Art. 1.609. O reconhecimento dos filhos havidos fora do casamento é irrevogável e será feito: I - no registro do nascimento; II - por escritura pública ou escrito particular...; III - por testamento...; IV - por manifestação direta e expressa perante o juiz...
+> Art. 1.630. Os filhos estão sujeitos ao poder familiar, enquanto menores.
+
+### União estável (arts. 1.723 a 1.727)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito (art. 1.723):** entidade familiar configurada pela convivência **pública, contínua e duradoura**, com o objetivo de constituir família. Deveres de **lealdade, respeito, assistência, guarda/sustento/educação dos filhos** (1.724).
+- **Regime de bens (1.725):** na união estável, **salvo contrato escrito**, aplica-se o regime da **comunhão parcial**.
+- **Conversão em casamento (1.726):** mediante pedido ao juiz.
+
+> [!quote]- Texto literal: Arts. 1.723, 1.725 e 1.726, CC (Aula 15)
+> Art. 1.723. É reconhecida como entidade familiar a união estável entre o homem e a mulher, configurada na convivência pública, contínua e duradoura e estabelecida com o objetivo de constituição de família.
+> Art. 1.725. Na união estável, salvo contrato escrito entre os companheiros, aplica-se às relações patrimoniais, no que couber, o regime da comunhão parcial de bens.
+> Art. 1.726. A união estável poderá converter-se em casamento, mediante pedido dos companheiros ao juiz e assento no Registro Civil.
+
+### Regime de bens (arts. 1.639 a 1.688)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Pacto antenupcial (arts. 1.639, 1.653–1.657):** os nubentes escolhem o regime antes do casamento; **é nulo se não for por escritura pública** e **ineficaz se não for registrado** (1.653). Sem convenção (ou nula/ineficaz), vigora a **comunhão parcial** (1.640).
+- ⚠️ **Separação obrigatória (art. 1.641):** casamento com inobservância das **causas suspensivas**; pessoa **maior de 70 anos**; quem depende de **suprimento judicial**. **Súm. 377 STF:** no regime de separação **legal**, comunicam-se os adquiridos na constância, por **esforço comum**.
+- **Comunhão parcial (arts. 1.658–1.666):** comunicam-se os bens adquiridos **na constância** do casamento (1.658). **Excluem-se (1.659):** bens que cada um possuía ao casar; os recebidos por **doação ou sucessão**; os de uso pessoal; os proventos do trabalho (salário); pensões etc.
+- **Comunhão universal (arts. 1.667–1.671):** comunicam-se **todos** os bens (presentes e futuros), salvo as exceções legais (1.668: doação com cláusula de incomunicabilidade, etc.).
+- **Participação final nos aquestos (arts. 1.672–1.686):** cada cônjuge tem patrimônio **próprio** durante o casamento; na dissolução, os bens adquiridos onerosamente na constância (aquestos) são partilhados.
+- **Separação convencional (arts. 1.687–1.688):** cada cônjuge administra **exclusivamente** seus bens (1.687); ambos contribuem para as despesas do casal (1.688).
+
+> [!quote]- Texto literal: Arts. 1.640, 1.641, 1.653, 1.658 e 1.659, CC (Aula 15)
+> Art. 1.640. Não havendo convenção, ou sendo ela nula ou ineficaz, vigorará, quanto aos bens, o regime da comunhão parcial.
+> Art. 1.641. É obrigatório o regime da separação de bens no casamento: I - das pessoas que o contraírem com inobservância das causas suspensivas da celebração do casamento; II - da pessoa maior de 70 (setenta) anos; III - de todos os que dependerem, para casar, de suprimento judicial.
+> Art. 1.653. É nulo o pacto antenupcial se não for feito por escritura pública, e ineficaz se não lhe seguir o registro no Registro de Imóveis.
+> Art. 1.658. No regime de comunhão parcial, comunicam-se os bens que sobrevierem ao casal, na constância do casamento, com as exceções dos artigos seguintes.
+> Art. 1.659. Excluem-se da comunhão: I - os bens que cada cônjuge possuir ao casar, e os que lhe sobrevierem, na constância do casamento, por doação ou sucessão, e os sub-rogados em seu lugar; II - os bens adquiridos com valores exclusivamente pertencentes a um dos cônjuges...
+
+> [!tip]- Lupa: os 4 regimes de bens
+> **A ideia em uma frase:** o que muda é **o que entra na meação** na hora da partilha.
+> **O passo a passo:** parcial = só o adquirido **na constância** (regra supletiva); universal = **tudo** (passado + futuro); participação final = cada um administra o seu, partilha os **aquestos** no fim; separação = **nada** se comunica (convencional) / comunica por esforço comum (legal, Súm. 377).
+> **O erro clássico:** a FCC troca parcial × universal (ex.: herança recebida na constância → incomunicável na **parcial**, comunicável na **universal**) e esquece que a separação **obrigatória** admite comunicação por esforço comum (Súm. 377 STF).
+
+### Alimentos e bem de família (arts. 1.694 a 1.722)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Alimentos (arts. 1.694–1.710):** devidos quando quem pede **não tem bens** nem pode prover-se (binômio **necessidade × possibilidade** — 1.695). **Recíprocos** entre pais e filhos (1.696); na falta dos ascendentes, aos descendentes (1.697). ⚠️ **Irrevogável e irrenunciável:** pode o credor **não exercer**, mas é **vedado renunciar** (1.707). A obrigação **transmite-se aos herdeiros** do devedor (1.700).
+
+> [!quote]- Texto literal: Arts. 1.694, 1.695 e 1.707, CC (Aula 15)
+> Art. 1.694. Podem os parentes, os cônjuges ou companheiros pedir uns aos outros os alimentos de que necessitem para viver de modo compatível com a sua condição social.
+> Art. 1.695. São devidos os alimentos quando quem os pretende não tem bens suficientes, nem pode prover, pelo seu trabalho, à própria mantença...
+> Art. 1.707. Pode o credor não exercer, porém lhe é vedado renunciar o direito a alimentos...
+
+- **Bem de família (arts. 1.711–1.722):** os cônjuges/entidade familiar podem instituir bem de família (prédio residencial + valores mobiliários) por **escritura pública ou testamento** (1.711). ⚠️ **Isento de execução por dívidas posteriores** à instituição (1.715), enquanto viver um dos cônjuges ou até os filhos completarem a maioridade (1.716).
+
+> [!quote]- Texto literal: Arts. 1.711 e 1.715, CC (Aula 15)
+> Art. 1.711. Podem os cônjuges, ou a entidade familiar, mediante escritura pública ou testamento, destinar parte do patrimônio para instituir bem de família...
+> Art. 1.715. O bem de família é isento de execução por dívidas posteriores à sua instituição, salvo as que provierem de tributos relativos ao prédio, ou de despesas de condomínio.
+
+> [!tip]- Lupa: alimentos — os três "erros" da banca
+> **A ideia em uma frase:** alimentos protegem a subsistência — por isso são personalíssimos e **irrenunciáveis**.
+> **O passo a passo:** (1) precisa de subsistência? → necessidade; (2) quem deve tem como pagar? → possibilidade. A fixação é sempre pelos dois.
+> **O erro clássico:** a FCC diz que alimentos são "renunciáveis" (não — 1.707) ou "intransmissíveis aos herdeiros" (transmitem-se — 1.700) ou que prescindem do binômio (não).
+
+### Tutela e curatela (arts. 1.728 a 1.783)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Tutela (arts. 1.728–1.766):** os **filhos menores** são postos em tutela na falta do poder familiar (1.728). Tutor nomeado pelos **pais** (em conjunto) por testamento/documento (1.729); na falta, os **parentes consanguíneos** (1.731). Rol de quem **não pode** ser tutor (1.735) e de quem **pode escusar-se** (1.736).
+- **Curatela (arts. 1.767–1.783):** sujeitos a curatela os que, por **causa transitória ou permanente, não puderem exprimir a vontade**; os **ébrios habituais e viciados em tóxico**; os **pródigos** (1.767). O **cônjuge/companheiro** é curador **de direito** (1.775); o juiz pode nomear curador para a **pessoa com deficiência** (1.775-A). O **pródigo** só é privado de emprestar, transigir, dar quitação, alienar e hipotecar (1.782). Aplicam-se à curatela as regras da tutela (1.781).
+
+> [!quote]- Texto literal: Arts. 1.728, 1.767 e 1.775, CC (Aula 15)
+> Art. 1.728. Os filhos menores são postos em tutela: I - com o falecimento dos pais, ou sendo havidos por mortos; II - em caso de os pais decaírem do poder familiar.
+> Art. 1.767. Estão sujeitos a curatela: I - aqueles que, por causa transitória ou permanente, não puderem exprimir sua vontade; II - os ébrios habituais e os viciados em tóxico; III - os pródigos.
+> Art. 1.775. O cônjuge ou companheiro, não separado judicialmente ou de fato, é, de direito, curador do outro, quando interdito.
+
 ## - Sucessões.
 - [ ] status [dom:: 2] [peso:: 2]
+
+### Sucessão em geral (arts. 1.784 a 1.828)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Abertura e saisine (art. 1.784):** aberta a sucessão, a herança **transmite-se desde logo** aos herdeiros legítimos e testamentários (princípio da *saisine*). Abre-se no lugar do **último domicílio** do falecido (1.785); dá-se **por lei ou por disposição de última vontade** (1.786); rege-se pela **lei vigente ao tempo da abertura** (1.787).
+- **Herança (arts. 1.791–1.793):** defere-se como **todo unitário** (indivisível), ainda que vários herdeiros (1.791); o herdeiro **não responde por encargos superiores às forças da herança** (1.792); o direito à sucessão aberta é **imóvel** por determinação legal (art. 80, II).
+
+> [!quote]- Texto literal: Arts. 1.784, 1.786 e 1.791, CC (Aula 16)
+> Art. 1.784. Aberta a sucessão, a herança transmite-se, desde logo, aos herdeiros legítimos e testamentários.
+> Art. 1.786. A sucessão dá-se por lei ou por disposição de última vontade.
+> Art. 1.791. A herança defere-se como um todo unitário, ainda que vários sejam os herdeiros.
+
+- **Aceitação e renúncia (arts. 1.804–1.812):** aceitação expressa (escrito) ou **tácita** (1.805); renúncia por **instrumento público ou termo** (1.806). ⚠️ **Não se pode aceitar/renunciar em parte, sob condição ou a termo** (1.808); são **irrevogáveis** (1.812); os credores podem aceitar em nome do herdeiro que renunciou em prejuízo deles (1.813).
+- **Excluídos por indignidade (arts. 1.814–1.816):** excluídos quem cometeu **homicídio** (doloso/consumado ou tentado) contra o falecido, calúnia em juízo, ou impediu/violou a livre disposição de bens (1.814). ⚠️ **Efeitos pessoais** (1.816): os **descendentes** do excluído sucedem como se ele morto fosse.
+- **Herança jacente e vacante (arts. 1.819–1.823):** sem herdeiro conhecido → jacente (arrecadada); declarada a **vacância** → passa ao **Município/DF** (ou União, se em território federal).
+
+> [!quote]- Texto literal: Arts. 1.808, 1.812, 1.814 e 1.816, CC (Aula 16)
+> Art. 1.808. Não se pode aceitar ou renunciar a herança em parte, sob condição ou a termo.
+> Art. 1.812. São irrevogáveis os atos de aceitação ou de renúncia da herança.
+> Art. 1.814. São excluídos da sucessão os herdeiros ou legatários: I - que houverem sido autores, co-autores ou partícipes de homicídio doloso, ou tentativa deste, contra a pessoa de cuja sucessão se tratar, seu cônjuge, companheiro, ascendente ou descendente; ...
+> Art. 1.816. São pessoais os efeitos da exclusão; os descendentes do herdeiro excluído sucedem, como se ele morto fosse antes da abertura da sucessão.
+
+### Sucessão legítima (arts. 1.829 a 1.856)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Ordem de vocação (art. 1.829):** I — **descendentes** (em concorrência com o cônjuge, conforme o regime); II — **ascendentes** (em concorrência com o cônjuge); III — **cônjuge** sobrevivente; IV — **colaterais** até o 4º grau.
+
+> [!quote]- Texto literal: Art. 1.829, CC (Aula 16)
+> A sucessão legítima defere-se na ordem seguinte: I - aos descendentes, em concorrência com o cônjuge sobrevivente, salvo se casado este com o falecido no regime da comunhão universal, ou no da separação obrigatória de bens (art. 1.640, parágrafo único); ou se, no regime da comunhão parcial, o autor da herança não houver deixado bens particulares; II - aos ascendentes, em concorrência com o cônjuge; III - ao cônjuge sobrevivente; IV - aos colaterais.
+
+- ⚠️ **Herdeiros necessários (art. 1.845):** **descendentes, ascendentes e cônjuge**. **Legítima (1.846):** pertence a eles, de pleno direito, a **metade** dos bens — o testador só pode dispor da outra metade (1.789); não pode **gravar** a legítima (1.848). ⚠️ O **companheiro** NÃO é herdeiro necessário (não entra no rol do 1.845).
+- **Direito de representação (arts. 1.851–1.855):** dá-se na **linha reta descendente, nunca na ascendente** (1.852); na **transversal**, só em favor dos **filhos de irmãos** (1.853). Os representantes herdam o que herdaria o representado (1.854).
+- **Colaterais (arts. 1.839–1.843):** irmãos (bilaterais herdam **dobro** dos unilaterais — 1.841); na falta de irmãos, sobrinhos; depois tios.
+
+> [!quote]- Texto literal: Arts. 1.845, 1.846, 1.851 e 1.852, CC (Aula 16)
+> Art. 1.845. São herdeiros necessários os descendentes, os ascendentes e o cônjuge.
+> Art. 1.846. Pertence aos herdeiros necessários, de pleno direito, a metade dos bens da herança, constituindo a legítima.
+> Art. 1.851. Dá-se o direito de representação, quando a lei chama certos parentes do falecido a suceder em todos os direitos, em que ele sucederia, se vivo fosse.
+> Art. 1.852. O direito de representação dá-se na linha reta descendente, mas nunca na ascendente.
+
+> [!tip]- Lupa: ordem de vocação + legítima
+> **A ideia em uma frase:** herdam primeiro os descendentes (com o cônjuge), depois ascendentes (com o cônjuge), depois só o cônjuge, por fim os colaterais.
+> **O passo a passo:** (1) há descendente? herda (com o cônjuge, salvo comunhão universal/separ. obrigatória); (2) sem descendente, há ascendente? herda (com o cônjuge); (3) só o cônjuge; (4) colaterais até 4º grau.
+> **O erro clássico:** a FCC inclui o **companheiro** entre os herdeiros **necessários** (não é — 1.845) e troca a concorrência do cônjuge conforme o regime de bens.
+
+### Sucessão testamentária (arts. 1.857 a 1.990)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Testamento (arts. 1.857–1.861):** toda pessoa **capaz** pode dispor, por testamento, da totalidade ou parte dos bens (respeitada a **legítima**) (1.857). É ato **personalíssimo**, **revogável a qualquer tempo** (1.858). A incapacidade **superveniente** não invalida o testamento (1.861).
+- ⚠️ **Formas ordinárias (art. 1.862):** **público** (escrito pelo tabelião, na presença de 2 testemunhas), **cerrado** (escrito pelo testador, aprovado/lacrado pelo tabelião), **particular** (escrito pelo testador e lido a 3 testemunhas). **Proibido o testamento conjuntivo** (simultâneo, recíproco ou correspectivo — 1.863). ⚠️ **Cego:** só pode testar pela forma **pública**, lido duas vezes em voz alta (1.867).
+
+> [!quote]- Texto literal: Arts. 1.857, 1.858, 1.862 e 1.863, CC (Aula 16)
+> Art. 1.857. Toda pessoa capaz pode dispor, por testamento, da totalidade dos seus bens, ou de parte deles, para depois de sua morte.
+> Art. 1.858. O testamento é ato personalíssimo, podendo ser mudado a qualquer tempo.
+> Art. 1.862. São testamentos ordinários: I - o público; II - o cerrado; III - o particular.
+> Art. 1.863. É proibido o testamento conjuntivo, seja simultâneo, recíproco ou correspectivo.
+
+- **Codicilos (arts. 1.881–1.885):** disposições de **pequeno valor** (até 10% da herança) sobre funeral, esmolas, móveis/vestes — não admitem disposição de imóveis. **Legados (arts. 1.912 ss.):** deixa de **coisa certa** a pessoa determinada (legatário).
+- **Deserdação (arts. 1.961 ss.):** privação dos **herdeiros necessários** por testamento, nas hipóteses de indignidade. **Redução (1.966 ss.):** se as disposições excederem a parte disponível, reduzem-se.
+- **Revogação (1.969 ss.)** e **rompimento (1.973 ss.):** o testamento pode ser revogado (todo/parte) por outro testamento ou por destruição; rompe-se se sobrevier descendente/ascendente sucessível desconhecido.
+
+### Inventário e partilha (arts. 1.991 a 2.027)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Inventário (arts. 1.991–2.001):** levantamento/descrição dos bens e dívidas; pode ser **judicial ou extrajudicial** (escrivão/cartório, se todos capazes e concordes). **Colação (2.002–2.012):** os descendentes que concorrem à sucessão do ascendente devem **trazer à colação** as doações recebidas em vida (igualar as legítimas). **Sonegados (1.992–1.996):** quem oculta bens da herança perde o direito sobre eles.
+- **Pagamento das dívidas (1.997–2.001):** as dívidas do falecido são pagas antes da partilha. **Partilha (2.013–2.022):** divisão do monte entre os herdeiros; pode ser amigável (escritura pública) ou judicial; **anulação (2.027)** por vícios.
 
 ___ 
 
