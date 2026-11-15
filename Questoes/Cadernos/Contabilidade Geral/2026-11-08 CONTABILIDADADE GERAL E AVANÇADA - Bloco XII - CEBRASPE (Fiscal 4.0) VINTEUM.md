@@ -344,10 +344,10 @@ Acerca do ativo realizável a longo prazo e de sua mensuração, julgue o item s
 
 A aplicação do ajuste a valor presente está associada à relevância da informação contábil.
 
-- **A)** Certo
+- **A)** Certo ✅
 - **B)** Errado
 
-Gabarito: sem gabarito confiável
+Gabarito: **A**
 
 > [!quote]- Comentário do TEC
 > Gabarito: **CERTO**.
@@ -373,9 +373,9 @@ Julgue o item a seguir, que versam sobre o registro de transações pelo sistema
 O ajuste a valor presente de um ativo de longo prazo implica o reconhecimento contábil de despesas em períodos futuros, provocando, em contrapartida, alterações no valor contábil do ativo sujeito ao referido ajuste.
 
 - **A)** Certo
-- **B)** Errado
+- **B)** Errado ✅
 
-Gabarito: **E**
+Gabarito: **B**
 
 > [!quote]- Comentário do TEC
 > **Gabarito: ERRADO**
@@ -408,9 +408,9 @@ Acerca do ativo realizável a longo prazo e de sua mensuração, julgue o item s
 Considere que uma máquina tenha sido adquirida por uma entidade para pagamento dentro de 14 meses, que o valor a ser pago é de R$ 10 mil e que tenha sido aplicado o ajuste a valor presente pela taxa implícita da operação. Considere, ainda, que a despesa de juros dessa operação reconhecida nos três primeiros meses após a contratação tenha sido, respectivamente, de R$ 105,05, R$ 106,36 e R$ 107,69. Nessa situação, o valor presente da máquina adquirida é inferior a R$ 8,1 mil.
 
 - **A)** Certo
-- **B)** Errado
+- **B)** Errado ✅
 
-Gabarito: sem gabarito confiável
+Gabarito: **B**
 
 > [!quote]- Comentário do TEC
 > Gabarito: **ERRADO**.
@@ -500,9 +500,9 @@ A respeito da avaliação e mensuração de itens patrimoniais ativos e passivos
 A taxa utilizada para que o valor de um ativo ou passivo retorne ao seu valor presente deve isolar os impactos fiscais e ser aplicada líquida desses efeitos.
 
 - **A)** Certo
-- **B)** Errado
+- **B)** Errado ✅
 
-Gabarito: **E**
+Gabarito: **B**
 
 > [!quote]- Comentário do TEC
 > **Gabarito: ERRADO**
@@ -589,10 +589,10 @@ Com base nessas informações e no balancete hipotético precedente, julgue o it
 
 Os valores das contas a receber em 1.000 dias devem ser calculados e apresentados considerando-se seu valor presente.
 
-- **A)** Certo
+- **A)** Certo ✅
 - **B)** Errado
 
-Gabarito: **C**
+Gabarito: **A**
 
 > [!quote]- Comentário do TEC
 > **GABARITO: CERTO.**
@@ -787,10 +787,10 @@ A respeito do processamento eletrônico de dados e das estimativas contábeis, j
 
 Embora o processamento eletrônico de dados tenha modernizado a contabilidade, o julgamento humano quanto às estimativas contábeis ainda é necessário, para acomodar incertezas complexas que a tecnologia não consegue prever completamente.
 
-- **A)** Certo
+- **A)** Certo ✅
 - **B)** Errado
 
-Gabarito: **C**
+Gabarito: **A**
 
 > [!quote]- Comentário do TEC
 > **Gabarito: CERTO**
@@ -913,9 +913,9 @@ Julgue o item a seguir, relativos às demonstrações contábeis e às regras le
 O registro incorreto de uma receita do exercício corrente como passivo pode ser sanado por meio de divulgação, reconhecendo-se o erro nas notas explicativas às demonstrações contábeis do referido exercício.
 
 - **A)** Certo
-- **B)** Errado
+- **B)** Errado ✅
 
-Gabarito: **E**
+Gabarito: **B**
 
 > [!quote]- Comentário do TEC
 > **Gabarito: ERRADO**
@@ -951,9 +951,9 @@ No que diz respeito às novas práticas contábeis adotadas no Brasil, julgue o 
 Uma entidade não pode realizar a mudança nos métodos de avaliação de estoques durante o exercício a ela referente, em razão da impossibilidade de retroagir esse ajuste sem causar prejuízo aos usuários da informação.
 
 - **A)** Certo
-- **B)** Errado
+- **B)** Errado ✅
 
-Gabarito: **E**
+Gabarito: **B**
 
 > [!quote]- Comentário do TEC
 > **Gabarito: ERRADO.**

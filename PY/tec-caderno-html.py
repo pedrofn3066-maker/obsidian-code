@@ -23,6 +23,8 @@ import re
 import sys
 from pathlib import Path
 
+from tec_gabarito import gabarito
+
 NOTA = "MATERIAS/P2 - Reforma Tributária"
 VAULT = "nexus"
 
@@ -54,7 +56,6 @@ HEADINGS = [
     (57, 57, "Bens e serviços de uso ou consumo pessoal (art. 57)"),
 ]
 
-RE_GAB = re.compile(r"Gabarito:\s*(?:Letra\s*)?([A-E])\b", re.I)
 RE_ART = re.compile(
     r"arts?\.\s*(\d+)º?((?:\s*,\s*\d+º?|\s+e\s+\d+º?|\s+a\s+\d+º?)*)", re.I)
 
@@ -112,10 +113,7 @@ def montar(d, todas, ordem):
         marcada = next((a["letra"] for a in q["alternativas"] if a["marcada"]), None)
         if marcada and not todas:
             continue
-        gab = q.get("gabarito_comentario")
-        if not gab:
-            m = RE_GAB.search(q.get("comentario") or "")
-            gab = m.group(1).upper() if m else None
+        gab = gabarito(q)
         itens.append({
             "n": q["numero"],
             "id": q["idQuestao"],

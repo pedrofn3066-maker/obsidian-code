@@ -8,6 +8,63 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 15/11
+
+> [!question]- 15/11/2026 · P1 - Auditoria · Fornecedores: subavaliação, do documento ao razão (análise enxuta do lote 1 da /aula)
+> **Explicação do Tutor:**
+> Conta credora → teste principal de ==subavaliação==, e o caminho é ==documento → razão== (é o mesmo do rastreamento, que testa integridade). Super é o inverso: razão → documento. Na prova a FCC acerta o nome do teste e troca o caminho.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Teste principal | Contas | Caminho |
+> > | --- | --- | --- | --- |
+> > | SUPER | devedoras | Ativo, Despesa | razão → documento |
+> > | SUB | credoras | Passivo, Receita | documento → razão |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#Testes de superavaliação e subavaliação]] — MATERIAS/P1 - Auditoria.md:797-798; PDF TEC, Testes em Áreas Específicas, p. 4 (pdf-md:29)
+
+> [!question]- 15/11/2026 · P1 - Auditoria · vouching parte do registro e testa existência (análise enxuta do lote 1 da /aula)
+> **Explicação do Tutor:**
+> ==Vouching==: registro → documento, testa ==existência== (caminho do super). ==Rastreamento==: documento → registro, testa ==integridade== (caminho do sub). Você erra o nome mantendo o objetivo certo: amarre os dois juntos.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Parte de | Vai até | Testa |
+> > | --- | --- | --- | --- |
+> > | Vouching | registro | documento | existência |
+> > | Rastreamento | documento | registro | integridade |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#Rastreamento × vouching]] — MATERIAS/P1 - Auditoria.md:853-854
+
+> [!question]- 15/11/2026 · P1 - Auditoria · cut-off testa a competência, não a liquidação subsequente (análise enxuta do lote 3 da /aula)
+> **Explicação do Tutor:**
+> ==Cut-off== = teste da ==competência==: cada receita e despesa (e estoques e duplicatas a receber) no exercício a que pertence; a venda se realiza na ==entrega==. Não confundir com ==liquidação subsequente==, que pergunta se a dívida em aberto foi paga depois, no prazo.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Teste | Pergunta |
+> > | --- | --- |
+> > | Cut-off | o fato está no período a que pertence (competência)? |
+> > | Liquidação subsequente | o que estava em aberto foi pago depois, no prazo? |
+> > | Contagem física | o numerário existe? |
+> > | Pró-rata | o rendimento foi apropriado no próprio mês? |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#Testes de corte (cut-off)]] — MATERIAS/P1 - Auditoria.md:891; PDF TEC, Testes em Áreas Específicas, p. 13 (pdf-md:159)
+
+> [!question]- 15/11/2026 · P1 - Auditoria · saldo credor de caixa: entrada de venda omitida (análise enxuta do lote 4 da /aula)
+> **Explicação do Tutor:**
+> ==Saldo credor de caixa== = a escrita mostra mais saídas que entradas, então houve ==entrada omitida== (venda em dinheiro sem registro) com pagamentos ainda lançados; é presunção de ==omissão de receita==. Saída não lançada faz o oposto: Caixa superavaliado.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | O que não foi lançado | Efeito no Caixa contábil |
+> > | --- | --- |
+> > | entrada (venda recebida) | fica menor; pode ficar credor |
+> > | saída (pagamento) | fica maior (superavaliado) |
+> > | depreciação | nenhum (não mexe em dinheiro) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)]] — MATERIAS/P1 - Auditoria.md:903; caderno Questoes/Cadernos/Auditoria/2026-11-10 C07 AUD (Ninja - FCC) - Guruja.md:701 Q8 (FCC SEFAZ-AP 2022, gab. C)
+
 ### 06/11
 
 > [!question]- 06/11/2026 · Auditoria · Substantivo = teste de detalhes + analítico; conciliar com registros é teste de detalhes (R5 da `/revisao`, 4ª vez)

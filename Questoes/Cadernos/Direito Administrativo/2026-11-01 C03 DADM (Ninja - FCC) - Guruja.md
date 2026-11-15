@@ -1637,13 +1637,13 @@ A Administração Pública estadual contratou a prestação de serviços de log�
 
 No que concerne às providências a serem adotadas pela Administração Pública,
 
-- **A)** caberá a instauração de procedimento sancionatório para apuração das infrações ao cronograma contratualmente estabelecido para a prestação dos serviços, exigindo-se a instauração de novo procedimento de licitação para contratação dos serviços, com vistas ao atendimento do acréscimo de demanda. ✅
+- **A)** caberá a instauração de procedimento sancionatório para apuração das infrações ao cronograma contratualmente estabelecido para a prestação dos serviços, exigindo-se a instauração de novo procedimento de licitação para contratação dos serviços, com vistas ao atendimento do acréscimo de demanda.
 - **B)** impõe-se a instauração de procedimento sancionatório e rescisório, diante das infrações contratuais narradas, não havendo que se cogitar de aditamento contratual.
-- **C)** os atrasos no cronograma ensejam instauração de procedimento sancionatório, concedendo à contratada o exercício do contraditório e da ampla defesa, não havendo óbices legais apriorísticos ao aditamento do contrato, mediante justificativa de interesse público na continuidade e majoração do quantitativo contratado, observado o limite legal.
+- **C)** os atrasos no cronograma ensejam instauração de procedimento sancionatório, concedendo à contratada o exercício do contraditório e da ampla defesa, não havendo óbices legais apriorísticos ao aditamento do contrato, mediante justificativa de interesse público na continuidade e majoração do quantitativo contratado, observado o limite legal. ✅
 - **D)** a contratante poderá aditar o contrato, para majoração em até 25% do valor original atualizado, mediante concordância da contratada e sem prejuízo da apuração e sancionamento pelas infrações contratuais.
 - **E)** a apuração das infrações contratuais poderá ensejar a instauração de procedimento sancionatório em face da contratada, sendo que a imposição de sanção, independente da natureza, impede a celebração de aditamento para majoração quantitativa do contrato.
 
-Gabarito: **A**
+Gabarito: **C**
 
 > [!quote]- Comentário do TEC
 > Vamos analisar as alternativas, que versam sobre procedimento sancionatório e aditamento contratual na Lei nº 14.133/2021:

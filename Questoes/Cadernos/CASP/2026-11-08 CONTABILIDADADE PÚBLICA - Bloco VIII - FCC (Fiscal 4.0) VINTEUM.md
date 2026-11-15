@@ -468,12 +468,12 @@ Gabarito: sem gabarito confiável
 De acordo com a NBC TSP 34, é mais adequado o tratamento de custos pelo sistema de acumulação
 
 - **A)** por processo, quando a principal entidade objeto de custeio é a ordem de produção ou a ordern de serviço.
-- **B)** contínua, quando se trata de serviços prestados de forma continuada, como o serviço de gestão de bibliotecas públicas.
+- **B)** contínua, quando se trata de serviços prestados de forma continuada, como o serviço de gestão de bibliotecas públicas. ✅
 - **C)** continua, quando se pretende alocar todos os custos indiretos aos produtos, sendo essa alocação efetuada por meio de rateio.
 - **D)** por ordem de produção, quando se trata do fornecimento de bens à população, como a preparação de merenda em uma escola.
 - **E)** por ordem de produção, quando se tem a produção de produtos iguais, com a mesma especificação e sem alterações muito frequentes.
 
-Gabarito: sem gabarito confiável
+Gabarito: **B**
 
 > [!quote]- Comentário do TEC
 > **GABARITO: ****Letra B.**

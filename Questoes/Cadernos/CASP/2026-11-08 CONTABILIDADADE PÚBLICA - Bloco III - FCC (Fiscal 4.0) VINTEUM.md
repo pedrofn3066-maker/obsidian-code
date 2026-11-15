@@ -1654,12 +1654,12 @@ Gabarito: **C**
 Uma entidade pública adquiriu um notebook pelo valor total de R$ 5.000. A nota fiscal indica que R$ 4.000 corresponde ao preço da parte física do notebook e R$ 1.000 corresponde ao sistema operacional, considerado parte integrante do referido notebook. De acordo com a NBC TSP 07 e 08, a entidade deve realizar o reconhecimento inicial do valor do notebook, em R$, por
 
 - **A)** 1.000 como despesa e por 4.000 como ativo imobilizado.
-- **B)** 5.000 como ativo imobilizado.
+- **B)** 5.000 como ativo imobilizado. ✅
 - **C)** 5.000 como ativo intangível.
 - **D)** 5.000 como despesa.
 - **E)** 1.000 como ativo intangível e por 4.000 como ativo imobilizado.
 
-Gabarito: sem gabarito confiável
+Gabarito: **B**
 
 > [!quote]- Comentário do TEC
 > A questão versa sobre imobilizado e intangível, nesse contexto, vamos encontrar a alternativa **correta**.

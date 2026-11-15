@@ -8,6 +8,29 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 15/11
+
+> [!question]- 15/11/2026 · P2 - Reforma Tributária · IBS/CBS carga: local é a entrega ao destinatário (reincidente) (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> IBS/CBS: ==passageiros = início==, ==carga = entrega ao destinatário== do documento fiscal. ICMS: transporte sempre no início. Errou 2 vezes trocando um pelo outro.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Local da operação (art. 11)]] — `MATERIAS/P2 - Reforma Tributária.md:1178-1179` (LC 214/2025, art. 11, VI e VII)
+
+> [!question]- 15/11/2026 · P2 - Reforma Tributária · transporte: início no País, término na carga vinda do exterior (análise enxuta do lote R5 da /revisao simulado)
+> **Explicação do Tutor:**
+> Momento (art. 10, § 1º): transporte iniciado no País → ==início==; carga iniciada no exterior → ==término==. Não confunda com o local da operação (art. 11).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Momento de ocorrência do fato gerador (art. 10)]] — `MATERIAS/P2 - Reforma Tributária.md:1129` · LC 214/2025, art. 10, § 1º, I e II
+
+> [!question]- 15/11/2026 · P2 - Reforma Tributária · crédito de IBS/CBS: 5 anos do período seguinte à apropriação, intransferível (análise enxuta do lote R6 da /revisao simulado)
+> **Explicação do Tutor:**
+> Crédito de IBS/CBS: ==5 anos do 1º dia do período subsequente== à apropriação; vedada a transferência (exceto sucessão em fusão, cisão ou incorporação).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Não cumulatividade: utilização, prazo e transferência (arts. 53 a 56)]] — `MATERIAS/P2 - Reforma Tributária.md:1600` · LC 214/2025, arts. 54 e 55
+
 ### 14/11
 
 > [!question]- 14/11/2026 · P2 - Reforma Tributária · Transporte de carga: local é a entrega (análise enxuta do R4 da /revisao)

@@ -8,6 +8,35 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 15/11
+
+> [!question]- 15/11/2026 · P1 - Direito Constitucional · intervenção por provimento do TJ: decreto vinculado, sem controle político (análise enxuta do lote R4 da /revisao simulado)
+> **Explicação do Tutor:**
+> Art. 35, IV: ==provimento do TJ== → Governador obrigado a decretar (vinculado), sem apreciação da Assembleia. Incisos I a III: espontânea, discricionária, controle em 24 h.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Hipótese do art. 35 | Iniciativa | Decreto | Controle da Assembleia |
+> > | --- | --- | --- | --- |
+> > | I a III (dívida, contas, ensino/saúde) | espontânea | discricionário | sim, em 24 h |
+> > | IV (provimento do TJ) | representação do PGJ | vinculado | não tem |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Constitucional#- Intervenção Federal e Estadual (arts. 34 a 36 da CF/1988);]] — `MATERIAS/P1 - Direito Constitucional.md:2485-2486` · CF, arts. 35, IV, e 36, § 3º
+
+> [!question]- 15/11/2026 · P1 - Direito Constitucional · competência exclusiva do CN (art. 49) sai por decreto legislativo; resolução do CN é só a delegação ao Presidente (análise enxuta do lote P3 da /slot S4)
+> **Explicação do Tutor:**
+> No CN a ==regra é decreto legislativo== (art. 49: contas do Presidente, guerra e paz, sustar atos do Executivo). A ==resolução do CN== é exceção de um caso só: a delegação ao Presidente (art. 68, § 2º). Câmara e Senado, isolados, usam resolução.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ato | Espécie |
+> > | --- | --- |
+> > | competência exclusiva do CN (art. 49) | decreto legislativo |
+> > | delegação ao Presidente (art. 68, § 2º) | resolução do CN |
+> > | CD (art. 51) e SF (art. 52) | resolução |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Constitucional#Resumo do capítulo]] — `MATERIAS/P1 - Direito Constitucional.md:3118` e `:3126`
+
 ### 13/11
 
 > [!question]- 13/11/2026 · Direito Constitucional · Município fora do art. 24, mas suplementa a lei federal e a estadual no que couber (lote 2 da /aula das ilusões de saber)

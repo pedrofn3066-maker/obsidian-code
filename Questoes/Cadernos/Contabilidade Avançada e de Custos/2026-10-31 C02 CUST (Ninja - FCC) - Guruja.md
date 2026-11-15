@@ -399,12 +399,12 @@ A Cia. dos Amores, ao analisar o processo de produção e venda de seu único pr
  Sabendo que não havia estoques no início de janeiro de 2019, que a Cia. dos Amores produziu integralmente 6.000 unidades nesse mês e utiliza o método de custeio por absorção, o custo unitário da produção no mês de janeiro de 2019 foi, em reais,
 
 - **A)** 40,00.
-- **B)** 95,00.
+- **B)** 95,00. ✅
 - **C)** 55,00.
 - **D)** 105,00.
 - **E)** 120,00.
 
-Gabarito: sem gabarito confiável
+Gabarito: **B**
 
 > [!quote]- Comentário do TEC
 > Questão sobre Método de Custeio por Absorção.
@@ -741,13 +741,13 @@ A Cia. Peso Pesado é uma empresa industrial que produz um único produto.
 
  Sabendo-se que o estoque inicial de produtos em processo era R$ 18.000,00, que o estoque final de produtos em processo era R$ 22.000,00, que o estoque inicial de matéria-prima era R$ 8.000,00 e que o estoque final de matéria prima era R$ 3.000,00, o custo da produção acabada no mês de abril de 2016, utilizando o método de custeio por absorção, foi, em reais,
 
-- **A)** 169.000,00. ✅
+- **A)** 169.000,00.
 - **B)** 217.000,00.
 - **C)** 182.000,00.
 - **D)** 184.000,00.
-- **E)** 178.000,00.
+- **E)** 178.000,00. ✅
 
-Gabarito: **A**
+Gabarito: **E**
 
 > [!quote]- Comentário do TEC
 > Questão que versa sobre custo da produção acabada.
@@ -859,13 +859,13 @@ A empresa Reguladora S.A. produz um único produto com os seguintes custos e des
 
  As comissões sobre vendas e os fretes sobre vendas são variáveis. Sabendo que no mês de julho de 2016, não havia estoques iniciais e que a empresa produziu integralmente 20.000 unidades, das quais 17.000 foram vendidas, o valor do estoque final em 31/07/2016 apurado de acordo com Método de Custeio por Absorção foi, em reais,
 
-- **A)** 42.000,00.
+- **A)** 42.000,00. ✅
 - **B)** 24.000,00.
 - **C)** 34.500,00.
 - **D)** 45.900,00.
 - **E)** 56.400,00.
 
-Gabarito: sem gabarito confiável
+Gabarito: **A**
 
 > [!quote]- Comentário do TEC
 > Questão **sobre Método de Custeio por Absorção**.
@@ -1331,9 +1331,9 @@ Se a empresa adota o método de custeio por absorção, o custo unitário da pro
 - **B)** 132
 - **C)** 72
 - **D)** 156
-- **E)** 120
+- **E)** 120 ✅
 
-Gabarito: sem gabarito confiável
+Gabarito: **E**
 
 > [!quote]- Comentário do TEC
 > Gabarito: **Letra E**.
@@ -1402,10 +1402,10 @@ Os coprodutos
 - **A)** possuem pouquíssima relevância dentro do faturamento global da empresa.
 - **B)** não têm valor de venda ou condições de negociabilidade boas.
 - **C)** são assim chamados por serem oriundos de duas matérias primas similares.
-- **D)** têm os custos apurados com o uso de critérios de apropriação de custos conjuntos.
+- **D)** têm os custos apurados com o uso de critérios de apropriação de custos conjuntos. ✅
 - **E)** não são objetos de custeio pelas empresas.
 
-Gabarito: sem gabarito confiável
+Gabarito: **D**
 
 > [!quote]- Comentário do TEC
 > Gabarito letra D

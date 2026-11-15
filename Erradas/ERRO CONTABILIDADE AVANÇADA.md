@@ -23,6 +23,82 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 15/11
+
+> [!calendar]- 📅 15/11/2026 (3 dúvidas · clique para expandir)
+> > [!question]- 15/11 06:10 · Contabilidade de Custos · Treino de classificação dos custos pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — material incorporado sem medição por produto é indireto (reincidente)
+> > Uma indústria fabrica cadeiras e mesas. Considere: I. energia elétrica das máquinas, com medidor que registra o consumo de cada produto; II. cola aplicada nos dois produtos, sem controle de quanto vai em cada um; III. salário do supervisor geral da fábrica; IV. mão de obra dos marceneiros, apontada em horas por produto. São custos diretos apenas
+> >
+> > (A) <mark style="background:#affad1">I e IV.</mark>
+> > (B) II e IV.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">I, II e IV.</mark>
+> > (D) II e III.
+> > (E) IV.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Direto é o que se ==mede objetivamente por produto==, esteja ou não dentro dele. A energia com medidor (I) e as horas apontadas (IV) são diretas. A cola (II) está fisicamente no produto, mas sem medição por produto precisa de rateio: é <span class="g-cond">indireta</span>. **(C)** usou de novo o critério da incorporação física.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (14/11 e 15/11): 'está no produto' não basta; sem medição por produto, é indireto.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#3. Classificação dos Custos]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:7955`
+>
+> > [!question]- 15/11 10:04 · Contabilidade Avançada · Treino de MEP (CPC 18) pela /revisao simulado (estilo FCC, item ilustrativo, sem lastro de prova) — MEP: reconhecimento inicial pelo custo
+> > Sobre o método da equivalência patrimonial, é **correto** afirmar:
+> >
+> > (A) <mark style="background:#affad1">O investimento em coligada é reconhecido inicialmente pelo custo, e o valor contábil aumenta ou diminui com a participação do investidor nos resultados da investida.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">O investimento em coligada é reconhecido inicialmente pelo valor justo.</mark>
+> > (C) Os dividendos recebidos da coligada aumentam o valor contábil do investimento.
+> > (D) Quando o método é descontinuado, os valores reconhecidos em outros resultados abrangentes ficam no PL por prazo indeterminado.
+> > (E) O método se aplica a investimentos sobre os quais o investidor não tem influência significativa.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > No MEP o investimento ==entra pelo custo== e depois acompanha o PL da investida (sobe e desce com a participação no resultado). **(B)** troca a base inicial pelo valor justo, que é a regra de instrumento financeiro, não de coligada.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Valor justo é de instrumento financeiro (CPC 48); coligada entra pelo custo.
+> >
+> > > [!quote]- 📜 Texto literal — CPC 18 (R2), item 10
+> > > Pelo método da equivalência patrimonial, o investimento em coligada ou em empreendimento controlado em conjunto deve ser inicialmente reconhecido pelo custo e o seu valor contábil será aumentado ou diminuído pelo reconhecimento da participação do investidor nos lucros ou prejuízos do período (...)
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5617` · CPC 18 (R2), item 10
+>
+> > [!question]- 15/11 10:04 · Contabilidade Avançada · Treino de propriedade para investimento (CPC 28) pela /revisao simulado (estilo FCC, item ilustrativo, sem lastro de prova) — PPI a valor justo → uso próprio: valor justo vira custo atribuído
+> > Uma propriedade para investimento medida a valor justo passa a ser ocupada pela própria entidade. Na data da mudança de uso:
+> >
+> > (A) a diferença entre o valor justo e o custo original vai para o resultado.
+> > (B) <mark style="background:#affad1">o valor justo vira o custo atribuído do imobilizado, sem ganho nem perda.</mark>
+> > (C) o imóvel volta ao custo histórico original, e a diferença vai para o PL.
+> > (D) o imóvel é baixado, e a entidade reconhece uma nova aquisição a custo.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">a diferença entre o valor justo e o valor contábil vai para ORA, no PL.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Saindo da PPI a valor justo, o ==valor justo da data vira custo atribuído== do imobilizado (ou do estoque), sem ganho nem perda na transferência. **(E)** aplica ao caminho de volta a regra do caminho de ida (imóvel ocupado pelo dono → PPI, com aumento em ORA).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Transferência | Efeito |
+> > > | --- | --- |
+> > > | Estoque → PPI a VJ | diferença no resultado |
+> > > | Imobilizado (uso próprio) → PPI a VJ | aumento em ORA (CPC 27) |
+> > > | PPI a VJ → imobilizado ou estoque | VJ vira custo atribuído, sem ganho nem perda |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Contaminação do item 53: a regra de ida (ORA) aplicada à volta.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#5. Transferências e Mudança de Uso (CPC 28, itens 57 a 65)]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:4596-4601` · CPC 28, itens 60, 61 e 63
+
 ### 14/11
 
 > [!calendar]- 📅 14/11/2026 (1 dúvida · clique para expandir)

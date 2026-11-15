@@ -23,6 +23,64 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 15/11
+
+> [!calendar]- 📅 15/11/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 15/11 16:11 · Direito Civil · Treino de direitos de vizinhança pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — janela, terraço ou varanda a menos de 1,5 m do terreno vizinho é proibido (art. 1.301); 3 m é a regra da zona rural
+> > Num terreno urbano, o proprietário quer abrir uma janela a 1 metro da divisa com o vizinho. Pelo Código Civil:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">pode, se a janela servir apenas para ventilação.</mark>
+> > (B) <mark style="background:#affad1">não pode: janela, terraço ou varanda a menos de metro e meio do terreno vizinho é proibida.</mark>
+> > (C) só não poderia se a distância fosse menor que 3 metros, regra comum às zonas urbana e rural.
+> > (D) pode, desde que indenize o vizinho pela perda de privacidade.
+> > (E) só não poderia se o imóvel ficasse na zona rural.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > É defeso abrir janela, fazer terraço ou varanda a <span class="g-prazo">menos de metro e meio</span> do terreno vizinho (==art. 1.301==). **(A)** inventa uma exceção pela finalidade da janela; a distância vale para qualquer janela que dê vista.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Distância mínima |
+> > > | --- | --- |
+> > > | janela, terraço, varanda (urbana) | 1,5 m (art. 1.301) |
+> > > | edificação na zona rural | 3 m (art. 1.303) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Criar exceção pela finalidade da abertura ou trocar 1,5 m pelos 3 m da zona rural.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Civil#Direitos de Vizinhança (arts. 1.277 a 1.313)]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Civil.md:2175`
+>
+> > [!question]- 15/11 16:11 · Direito Civil · Treino de efeitos da posse: benfeitorias pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — má-fé: só as necessárias são ressarcidas, sem retenção e sem levantar as voluptuárias (art. 1.220); retenção é da boa-fé
+> > O possuidor de má-fé fez benfeitorias necessárias, úteis e voluptuárias. Ele:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">é indenizado das necessárias e das úteis, com direito de retenção.</mark>
+> > (B) é indenizado das necessárias e pode levantar as voluptuárias.
+> > (C) <mark style="background:#affad1">é ressarcido só das necessárias, sem direito de retenção e sem levantar as voluptuárias.</mark>
+> > (D) não é ressarcido de nenhuma, por causa da má-fé.
+> > (E) é indenizado de todas, mas sem direito de retenção.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Ao possuidor de má-fé são ressarcidas ==somente as benfeitorias necessárias==, <span class="g-cond">sem direito de retenção</span> e sem levantar as voluptuárias (art. 1.220). **(A)** descreve o possuidor de **boa-fé** (art. 1.219).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Benfeitoria | Boa-fé (1.219) | Má-fé (1.220) |
+> > > | --- | --- | --- |
+> > > | necessária | indeniza + retenção | ressarcida, sem retenção |
+> > > | útil | indeniza + retenção | nada |
+> > > | voluptuária | levanta | nada |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Dar ao possuidor de má-fé o regime da boa-fé (úteis e retenção).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Civil#2.2.1.4. QUANTO À DIVISIBILIDADE]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Civil.md:830-838`
+
 ### 09/11
 
 > [!calendar]- 📅 09/11/2026 (7 dúvidas · clique para expandir)

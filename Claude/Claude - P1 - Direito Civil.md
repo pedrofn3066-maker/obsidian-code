@@ -8,6 +8,35 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 15/11
+
+> [!question]- 15/11/2026 · P1 - Direito Civil · janela, terraço ou varanda a menos de 1,5 m do terreno vizinho é proibido (art. 1.301); 3 m é a regra da zona rural (análise enxuta do lote P4 da /slot S4)
+> **Explicação do Tutor:**
+> Vizinhança no construir: ==1,5 m== para janela, terraço ou varanda (art. 1.301) e ==3 m== para edificar na zona rural (art. 1.303). A regra não pergunta para que serve a janela.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Distância mínima |
+> > | --- | --- |
+> > | janela, terraço, varanda (urbana) | 1,5 m (art. 1.301) |
+> > | edificação na zona rural | 3 m (art. 1.303) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Civil#Direitos de Vizinhança (arts. 1.277 a 1.313)]] — `MATERIAS/P1 - Direito Civil.md:2175`
+
+> [!question]- 15/11/2026 · P1 - Direito Civil · má-fé: só as necessárias são ressarcidas, sem retenção e sem levantar as voluptuárias (art. 1.220); retenção é da boa-fé (análise enxuta do lote P4 da /slot S4)
+> **Explicação do Tutor:**
+> Boa-fé: ==necessárias e úteis com retenção==, voluptuárias levanta. Má-fé: ==só necessárias, sem retenção==, nada mais. A necessária sempre volta porque conservou a coisa do dono.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Benfeitoria | Boa-fé (1.219) | Má-fé (1.220) |
+> > | --- | --- | --- |
+> > | necessária | indeniza + retenção | ressarcida, sem retenção |
+> > | útil | indeniza + retenção | nada |
+> > | voluptuária | levanta | nada |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Civil#2.2.1.4. QUANTO À DIVISIBILIDADE]] — `MATERIAS/P1 - Direito Civil.md:830-838`
+
 ### 09/11
 
 > [!question]- 09/11/2026 · P1 - Direito Civil · Posse: representante, presunção dos móveis, composse e benfeitorias do possuidor de má-fé (CD17 da /caderno C03 DCIV)

@@ -192,13 +192,13 @@ Gabarito: **D**
 
 Quanto ao Balanço Patrimonial de uma entidade pública, o Manual de Contabilidade Aplicada ao Setor Público estabelece que o valor referente
 
-- **A)** à obtenção de uma operação de crédito, em abril de 2024, que deve ser amortizada em abril de 2029, é apresentado no Quadro dos Ativos e Passivos Financeiros e Permanentes de 31/12/2024 como Passivo Permanente.
+- **A)** à obtenção de uma operação de crédito, em abril de 2024, que deve ser amortizada em abril de 2029, é apresentado no Quadro dos Ativos e Passivos Financeiros e Permanentes de 31/12/2024 como Passivo Permanente. ✅
 - **B)** aos acréscimos ao patrimônio líquido da entidade que não transitaram pelo seu resultado patrimonial como variações patrimoniais aumentativas é apresentado no Quadro Principal como Reservas de Lucro.
 - **C)** à arrecadação de receitas, em abril de 2024, decorrentes de taxas pela prestação de serviços, é apresentado no Quadro das Contas de Compensação de 31/12/2024 como Atos Potenciais Ativos.
 - **D)** ao lançamento de receitas, em novembro de 2024, cuja arrecadação ocorreu em janeiro de 2025, é apresentado no Quadro dos Ativos e Passivos Financeiros e Permanentes de 31/12/2024 como Ativo Financeiro.
 - **E)** a um bem imóvel mantido para venda, segundo um plano de venda com prazo de execução inferior a doze meses, é apresentado no Quadro Principal de 31/12/2024 como Ativo Não Circulante.
 
-Gabarito: sem gabarito confiável
+Gabarito: **A**
 
 > [!quote]- Comentário do TEC
 > **GABARITO:**** LETRA A. **
@@ -378,13 +378,13 @@ De acordo com o Manual de Contabilidade Aplicada ao Setor Público,
 
 (III) o recebimento, em outubro de 2023, de um depósito em caução em dinheiro, integralmente devolvido em novembro de 2024, geram, respectivamente, uma obrigação exigível com atributo
 
-- **A)** permanente em novembro de 2024, uma receita orçamentária em março de 2024 e um passivo financeiro em outubro de 2023.
+- **A)** permanente em novembro de 2024, uma receita orçamentária em março de 2024 e um passivo financeiro em outubro de 2023. ✅
 - **B)** permanente em novembro de 2024, uma receita orçamentária em março de 2024 e uma receita corrente em outro de 2023.
 - **C)** financeiro em novembro de 2024, uma recita orçamentária em março de 2024 e uma receita corrente em outro de 2023.
 - **D)** financeiro em novembro de 2024, um ativo permanente em março de 2024 e um passivo financeiro em outro de 2023.
 - **E)** financeiro em janeiro de 2025, um ativo financeiro em janeiro de 2024 e um ativo financeiro em outubro de 2023.
 
-Gabarito: sem gabarito confiável
+Gabarito: **A**
 
 > [!quote]- Comentário do TEC
 > A questão exige o domínio do** Plano de Contas Aplicado ao Setor Público (PCASP) e da estrutura do Balanço Patrimonial** conforme a Lei nº 4.320/1964**. O ponto central é a classificação dos elementos patrimoniais em Financeiros** ou Permanentes**, utilizando a lógica do "Atributo F" (Financeiro) ou "Atributo P" (Permanente).

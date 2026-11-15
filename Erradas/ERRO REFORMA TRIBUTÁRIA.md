@@ -46,6 +46,75 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 15/11
+
+> [!calendar]- 📅 15/11/2026 (3 dúvidas · clique para expandir)
+> > [!question]- 15/11 06:10 · Reforma Tributária · Treino de local da operação no transporte de carga pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — IBS/CBS carga: local é a entrega ao destinatário (reincidente)
+> > Uma empresa sediada em Porto Alegre faz um frete de carga que sai de Santa Maria (RS) e é entregue ao destinatário em Joinville (SC), conforme o documento fiscal. Para o IBS e a CBS, o local da operação desse frete é
+> >
+> > (A) Porto Alegre, domicílio do prestador do serviço.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Santa Maria, onde se inicia o transporte.</mark>
+> > (C) <mark style="background:#affad1">Joinville, local da entrega ao destinatário constante do documento fiscal.</mark>
+> > (D) cada Município percorrido, proporcionalmente à extensão do trajeto.
+> > (E) o domicílio principal do tomador do serviço.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > No IBS/CBS, o transporte de ==carga== vai para o destino: o local é o da <span class="g-comp">entrega ou disponibilização ao destinatário</span> constante do documento fiscal. O início só vale para o transporte de ==passageiros==. **(B)** é a regra do ICMS (e a de passageiros) trazida para a carga.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (14/11 e 15/11): o 'início' do ICMS e dos passageiros contamina a carga.
+> >
+> > > [!tip] 💡 Macete
+> > > Passageiro embarca (início); carga chega (entrega).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Local da operação (art. 11)]]
+> > > **Fonte:** `MATERIAS/P2 - Reforma Tributária.md:1178-1179` (LC 214/2025, art. 11, VI e VII)
+>
+> > [!question]- 15/11 10:04 · Reforma Tributária · Treino de momento do fato gerador do transporte pela /revisao simulado (estilo FCC, item ilustrativo, sem lastro de prova) — transporte: início no País, término na carga vinda do exterior
+> > Para o IBS e a CBS, considera-se ocorrido o fornecimento do serviço de transporte:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">no término do transporte, quando o serviço é iniciado no País.</mark>
+> > (B) no início do transporte, quando é transporte de carga iniciado no exterior.
+> > (C) <mark style="background:#affad1">no início, se iniciado no País, e no término, se é carga vinda do exterior.</mark>
+> > (D) no pagamento do frete, qualquer que seja o local de início do transporte.
+> > (E) na emissão do documento fiscal, qualquer que seja o local do início.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Transporte que ==começa no País== tem o fornecimento no <span class="g-cond">início</span>; só a ==carga que vem do exterior== tem o fornecimento no <span class="g-cond">término</span>. **(A)** põe o término no transporte nacional, invertendo a regra.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Contaminação com o local (art. 11): no local, a carga vai para a entrega; no momento, o transporte nacional fica no início.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Momento de ocorrência do fato gerador (art. 10)]]
+> > > **Fonte:** `MATERIAS/P2 - Reforma Tributária.md:1129` · LC 214/2025, art. 10, § 1º, I e II
+>
+> > [!question]- 15/11 10:04 · Reforma Tributária · Treino de prazo do crédito pela /revisao simulado (estilo FCC, item ilustrativo, sem lastro de prova) — crédito de IBS/CBS: 5 anos do período seguinte à apropriação, intransferível
+> > Sobre o crédito de IBS e CBS apropriado, é **correto** afirmar:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">O direito de usá-lo se extingue em 5 anos, contados da data da operação que gerou o crédito.</mark>
+> > (B) <mark style="background:#affad1">O direito de usá-lo se extingue em 5 anos do período seguinte ao da apropriação, e é vedado transferi-lo.</mark>
+> > (C) O direito de usá-lo não se extingue, e o crédito pode ser transferido a outra empresa do mesmo grupo.
+> > (D) O direito de usá-lo se extingue em 10 anos do período seguinte ao da apropriação, vedada a transferência.
+> > (E) O direito de usá-lo se extingue em 5 anos da apropriação, e o crédito pode ser transferido livremente.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O prazo é de <span class="g-prazo">5 anos</span>, mas o marco é o ==1º dia do período subsequente ao da apropriação==, não a operação; e o crédito é ==intransferível==. **(A)** acerta o prazo e troca o marco inicial.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Prazo certo com marco inicial trocado.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Não cumulatividade: utilização, prazo e transferência (arts. 53 a 56)]]
+> > > **Fonte:** `MATERIAS/P2 - Reforma Tributária.md:1600` · LC 214/2025, arts. 54 e 55
+
 ### 14/11
 
 > [!calendar]- 📅 14/11/2026 (1 dúvida · clique para expandir)

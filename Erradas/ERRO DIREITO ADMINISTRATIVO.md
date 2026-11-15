@@ -37,6 +37,30 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 15/11
+
+> [!calendar]- 📅 15/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 15/11 10:04 · Direito Administrativo · Treino de prazos de propostas (Lei 14.133) pela /revisao simulado (estilo FCC, item ilustrativo, sem lastro de prova) — prazos mínimos de propostas em dias úteis
+> > Sobre os prazos mínimos para apresentar propostas, contados da divulgação do edital, é **correto** afirmar:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">O prazo é de 10 dias corridos para serviços comuns julgados por menor preço.</mark>
+> > (B) O prazo é de 25 dias úteis para serviços comuns e de 10 dias úteis para serviços especiais.
+> > (C) O prazo é de 25 dias úteis na contratação integrada.
+> > (D) O prazo é de 60 dias úteis para qualquer obra de engenharia.
+> > (E) <mark style="background:#affad1">O prazo é de 10 dias úteis para serviços comuns julgados por menor preço ou maior desconto, de 25 dias úteis para serviços especiais e de 60 dias úteis na contratação integrada.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Os prazos mínimos de propostas da Lei 14.133 são em ==dias úteis==: <span class="g-num">10</span> para serviços comuns (menor preço ou maior desconto), <span class="g-num">25</span> para especiais e <span class="g-num">60</span> na contratação integrada. **(A)** acerta o número, mas troca a contagem para dias corridos.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O número certo com a contagem errada (corridos × úteis).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Julgamento, habilitação e encerramento (arts. 55 a 71)]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Administrativo.md:3306` · Lei 14.133/2021, art. 55, II
+
 ### 11/11
 
 > [!calendar]- 📅 11/11/2026 (2 dúvidas · clique para expandir)

@@ -33,6 +33,61 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 15/11
+
+> [!calendar]- 📅 15/11/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 15/11 06:10 · Legislação Tributária Estadual (RS) · Treino de ICMS no transporte: momento e local pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — ICMS transporte: momento e local são ambos o início
+> > Uma transportadora de Caxias do Sul (RS) contrata um frete de carga para Florianópolis (SC). A coleta ocorre no dia 3 e a entrega no dia 5. Quanto ao ICMS sobre essa prestação, é correto afirmar que o fato gerador ocorre
+> >
+> > (A) no dia 5, na entrega ao destinatário, e o imposto é devido a SC, onde a prestação se completa.
+> > (B) <mark style="background:#affad1">no dia 3, no início da prestação, e o imposto é devido ao RS, onde a prestação teve início.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">no dia 3, no início da prestação, mas o imposto é devido a SC, Estado do destinatário da carga.</mark>
+> > (D) na data do pagamento do frete, qualquer que seja o local de início da prestação.
+> > (E) no dia 5, mas o imposto é devido ao RS, Estado do estabelecimento transportador.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > No ICMS, o transporte se resolve todo pelo ==início==: o fato gerador ocorre no <span class="g-prazo">início da prestação</span> e o local da prestação (que define o Estado credor) é <span class="g-comp">onde tenha início a prestação</span>. **(C)** acertou o momento e levou o local para o destino: isso é a regra do IBS/CBS para carga (entrega ao destinatário), não a do ICMS.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Transporte | Momento | Local |
+> > > | --- | --- | --- |
+> > > | ICMS (LC 87/96) | início | início |
+> > > | IBS/CBS passageiros | — | início |
+> > > | IBS/CBS carga | — | entrega ao destinatário |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Misturar ICMS e IBS/CBS: no ICMS o local do transporte de carga é o início, não o destino.
+> >
+> > > [!quote]- 📜 Texto literal — art. 11, II, a, LC 87/96
+> > > II - tratando-se de prestação de serviço de transporte: a) onde tenha início a prestação;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei Complementar nº 87/96]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:4746` (LC 87/96, art. 11, II, a) e `:4762` (art. 12, V)
+>
+> > [!question]- 15/11 10:04 · Legislação Tributária Estadual (RS) · Treino de multas formais da Lei 6.537/73 pela /revisao simulado (estilo FCC, item ilustrativo, sem lastro de prova) — guia informativa anual: 1% do valor adicionado, mínimo 50 UPF-RS
+> > A falta de entrega da guia informativa **anual** do ICMS é punida com multa de:
+> >
+> > (A) 2,5% do imposto do período, não inferior a 15 UPF-RS por guia.
+> > (B) 60 UPF-RS por guia, qualquer que seja o valor adicionado no período.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">1% do valor das saídas do período, não inferior a 5 UPF-RS por guia.</mark>
+> > (D) 1% do valor adicionado no período, sem valor mínimo por guia.
+> > (E) <mark style="background:#affad1">1% do valor adicionado no período, não inferior a 50 UPF-RS por guia.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A guia anual mede o ==valor adicionado==, e a multa é <span class="g-num">1%</span> dele, com piso de <span class="g-num">50 UPF-RS</span> por guia. **(C)** troca a base (saídas) e usa o piso de outra multa (5 UPF-RS, do atraso de livros).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Pisos de multas vizinhas (5, 15, 50, 60 UPF-RS) trocados entre si.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7844` · Lei 6.537/73, art. 11
+
 ### 14/11
 
 > [!calendar]- 📅 14/11/2026 (4 dúvidas · clique para expandir)

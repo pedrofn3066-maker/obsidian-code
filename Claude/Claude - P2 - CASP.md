@@ -8,6 +8,36 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 15/11
+
+> [!question]- 15/11/2026 · P2 - CASP · depois da perda, depreciação recalculada sobre o valor revisado (reincidente) (análise enxuta do lote R2 da /revisao S1)
+> **Explicação do Tutor:**
+> Impairment: perda ==imediatamente no resultado (VPD)== e, depois, ==depreciação recalculada sobre o valor contábil revisado== (menos o residual) pela vida útil remanescente. Nunca continue depreciando a base antiga.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#Mecânica do teste — igual nas duas normas]] — `MATERIAS/P2 - CASP.md:900-902` (NBC TSP 09 e 10)
+
+> [!question]- 15/11/2026 · P2 - CASP · reversão na UGC: proporcional ao valor contábil, não ao recuperável (reincidente) (análise enxuta do lote R3 da /revisao S1)
+> **Explicação do Tutor:**
+> Reversão de impairment: ==VPA imediata==, só com ==mudança nas estimativas== (nunca pela passagem do tempo), limitada ao valor que haveria sem a perda. Na UGC, rateio ==proporcional ao valor contábil== dos ativos.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#Reversão]] — `MATERIAS/P2 - CASP.md:907` e `:913` (NBC TSP 09)
+
+> [!question]- 15/11/2026 · P2 - CASP · depreciação pós-perda = valor contábil revisado ÷ vida restante, não a perda ÷ vida (3ª vez) (análise enxuta do lote R4 da /revisao S1)
+> **Explicação do Tutor:**
+> Impairment em 3 passos: (1) perda = contábil − recuperável, ==inteira no resultado (VPD)==; (2) ativo passa a valer o ==valor contábil revisado==; (3) nova depreciação = valor revisado (− residual) ÷ ==vida útil remanescente==. A perda nunca é depreciada.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#Mecânica do teste — igual nas duas normas]] — `MATERIAS/P2 - CASP.md:900-902` (NBC TSP 09 e 10)
+
+> [!question]- 15/11/2026 · P2 - CASP · saldo a pagar dos RP não processados (análise enxuta do lote R4 da /revisao simulado)
+> **Explicação do Tutor:**
+> Saldo a pagar de RP não processados = ==inscritos − pagos − cancelados==. A liquidação só muda a natureza (não processado liquidado), não baixa o saldo.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#Restos a pagar — os dois quadros]] — `MATERIAS/P2 - CASP.md:2477` · MCASP 11ª ed.
+
 ### 14/11
 
 > [!question]- 14/11/2026 · P2 - CASP · depreciação recalculada após a perda (análise enxuta do lote P15 da /slot S4)

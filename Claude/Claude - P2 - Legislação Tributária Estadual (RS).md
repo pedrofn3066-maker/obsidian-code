@@ -8,6 +8,29 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 15/11
+
+> [!question]- 15/11/2026 · P2 - Legislação Tributária Estadual (RS) · ICMS transporte: momento e local são ambos o início (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> No ICMS, transporte é ==início== para tudo: momento (art. 12, V) e local (art. 11, II, a). Só o IBS/CBS manda a carga para a ==entrega ao destinatário==. Antes de marcar, pergunte: ICMS ou IBS/CBS?
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Transporte | Momento | Local |
+> > | --- | --- | --- |
+> > | ICMS (LC 87/96) | início | início |
+> > | IBS/CBS passageiros | — | início |
+> > | IBS/CBS carga | — | entrega ao destinatário |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei Complementar nº 87/96]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:4746` (LC 87/96, art. 11, II, a) e `:4762` (art. 12, V)
+
+> [!question]- 15/11/2026 · P2 - Legislação Tributária Estadual (RS) · guia informativa anual: 1% do valor adicionado, mínimo 50 UPF-RS (análise enxuta do lote R6 da /revisao simulado)
+> **Explicação do Tutor:**
+> Guia informativa ==anual== do ICMS: 1% do ==valor adicionado==, mín. 50 UPF-RS por guia. Declaração não anual do Simples: 60 UPF por período ou 2,5% da diferença, mín. 15.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7844` · Lei 6.537/73, art. 11
+
 ### 14/11
 
 > [!question]- 14/11/2026 · P2 - Legislação Tributária Estadual (RS) · Transporte: fato gerador no início da prestação (análise enxuta do R2 da /revisao S1)

@@ -70,9 +70,9 @@ A respeito da mensuração de ativos e de passivos, da redução ao valor recupe
 Passivos contingentes devem ser reconhecidos no passivo sempre que houver risco possível, ainda que não haja obrigação presente confirmada.
 
 - **A)** Certo
-- **B)** Errado
+- **B)** Errado ✅
 
-Gabarito: **E**
+Gabarito: **B**
 
 > [!quote]- Comentário do TEC
 > **Gabarito: ERRADO**
@@ -102,9 +102,9 @@ Considerando os pronunciamentos técnicos do Comitê de Pronunciamentos Contábe
 Obrigação presente que resulta de eventos passados, mas que não é reconhecida pelo fato de não ser possível a mensuração de seu valor com suficiente confiabilidade, não deve ser tratada contabilmente como um passivo contingente.
 
 - **A)** Certo
-- **B)** Errado
+- **B)** Errado ✅
 
-Gabarito: sem gabarito confiável
+Gabarito: **B**
 
 > [!quote]- Comentário do TEC
 > Gabarito: **ERRADO**.
@@ -578,9 +578,9 @@ Em relação ao reconhecimento, à classificação e à mensuração de passivos
 Os financiamentos destinados à aquisição de direitos do ativo não circulante devem ser classificados no passivo não circulante, independentemente de as obrigações decorrentes desses financiamentos contemplarem parcelas a vencer no exercício seguinte.
 
 - **A)** Certo
-- **B)** Errado
+- **B)** Errado ✅
 
-Gabarito: **E**
+Gabarito: **B**
 
 > [!quote]- Comentário do TEC
 > **Gabarito: ERRADO**
@@ -609,9 +609,9 @@ Julgue o item seguinte, a respeito de procedimentos contábeis aplicáveis a ope
 Uma sociedade anônima que obtiver recursos oriundos de um empréstimo bancário no valor de R$ 100.000, comprometendo-se a pagá-lo integralmente no prazo de 24 meses pelo montante de R$ 150.000, deverá proceder ao reconhecimento contábil do referido empréstimo por meio de um registro a débito de uma conta do ativo circulante e a crédito de conta do passivo não circulante, no valor de R$ 150.000.
 
 - **A)** Certo
-- **B)** Errado
+- **B)** Errado ✅
 
-Gabarito: **E**
+Gabarito: **B**
 
 > [!quote]- Comentário do TEC
 > **Gabarito: Errado**
@@ -1027,9 +1027,9 @@ Relativamente à Lei n.º 6.404/1976 e suas alterações e à pertinente legisla
 A emissão de debêntures, para facilitar a sua comercialização, pode ser feita, a cada série, com valores nominais e condições diferenciadas.
 
 - **A)** Certo
-- **B)** Errado
+- **B)** Errado ✅
 
-Gabarito: **E**
+Gabarito: **B**
 
 > [!quote]- Comentário do TEC
 > **GABARITO: ERRADO.**
@@ -1056,10 +1056,10 @@ Acerca de temas de contabilidade geral, julgue o item que se segue.
 
 Os custos financeiros incidentes na captação de recursos por meio de debêntures não conversíveis devem ser reconhecidos no resultado em função da fluência do prazo, pelo método do custo amortizado, aplicando-se a taxa de juros efetivos.
 
-- **A)** Certo
+- **A)** Certo ✅
 - **B)** Errado
 
-Gabarito: **C**
+Gabarito: **A**
 
 > [!quote]- Comentário do TEC
 > **Gabarito: CERTO.**
@@ -1171,10 +1171,10 @@ Julgue o item a seguir, que versa sobre os pronunciamentos técnicos do Comitê 
 
 Quando a depreciação para fins fiscais é acelerada em relação à depreciação para fins contábeis, surge uma diferença temporária tributável que deve ser contabilizada como passivo fiscal diferido.
 
-- **A)** Certo
+- **A)** Certo ✅
 - **B)** Errado
 
-Gabarito: **C**
+Gabarito: **A**
 
 > [!quote]- Comentário do TEC
 > **Gabarito: CERTO**
@@ -1219,10 +1219,10 @@ A respeito da mensuração de ativos e de passivos, da redução ao valor recupe
 
 Impostos e contribuições podem ser reconhecidos, sob o enfoque patrimonial, pelo fato gerador, ainda que a arrecadação ocorra posteriormente.
 
-- **A)** Certo
+- **A)** Certo ✅
 - **B)** Errado
 
-Gabarito: **C**
+Gabarito: **A**
 
 > [!quote]- Comentário do TEC
 > **Gabarito: CERTO**

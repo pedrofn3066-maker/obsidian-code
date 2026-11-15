@@ -371,10 +371,10 @@ Uma empresa adquiriu um imóvel de 20 andares e está utilizando apenas 3 andare
 - **A)** Deve ser registrado inteiramente como Ativo Imobilizado.
 - **B)** Deve ser registrado inteiramente como Propriedade para investimentos (no grupo Investimentos).
 - **C)** Todos os andares devem ser mensurados pelo valor justo na data de cada balanço patrimonial.
-- **D)** O valor correspondente a três andares deve ser registrado como Ativo Imobilizado e os demais andares como Propriedade para investimentos (no grupo Investimentos).
+- **D)** O valor correspondente a três andares deve ser registrado como Ativo Imobilizado e os demais andares como Propriedade para investimentos (no grupo Investimentos). ✅
 - **E)** Os andares alugados devem ser tratados como arrendamento mercantil financeiro pela empresa.
 
-Gabarito: sem gabarito confiável
+Gabarito: **D**
 
 > [!quote]- Comentário do TEC
 > Questão sobre Propriedades para investimento (CPC 28)
@@ -484,9 +484,9 @@ Uma máquina foi adquirida à vista por R$ 12.500.000,00 e a empresa gastou, adi
 - **B)** 437.500,00.
 - **C)** 487.500,00.
 - **D)** 675.000,00.
-- **E)** 562.500,00.
+- **E)** 562.500,00. ✅
 
-Gabarito: sem gabarito confiável
+Gabarito: **E**
 
 > [!quote]- Comentário do TEC
 > Questão sobre depreciação.

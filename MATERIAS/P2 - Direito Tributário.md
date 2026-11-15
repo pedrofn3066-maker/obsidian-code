@@ -93,6 +93,51 @@ Resumo tec: (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/5886?ind
 
 
 
+### Os cinco elementos do art. 3º (detalhados)
+
+> *(Resumo Conceito de Tributo, p. 10–18)*
+
+**1. CTN recepcionado como lei complementar.** O CTN foi recepcionado pela CF/88 <mark>com status de lei complementar</mark> (é materialmente LC), e só pode ser alterado por outra LC. A diferença LC × LO é o <mark>processo legislativo</mark> (LC = maioria absoluta; LO = maioria simples), e a LC só é usada quando a CF reserva a matéria. *(Resumo Conceito de Tributo, p. 10–11)*
+
+> [!quote]- Texto literal: CF, art. 146, III, "a" (Resumo Conceito de Tributo, p. 11)
+> Art. 146. Cabe à lei complementar:
+> III – estabelecer normas gerais em matéria de legislação tributária, especialmente sobre:
+> a) definição de tributos e de suas espécies, bem como, em relação aos impostos discriminados nesta Constituição, a dos respectivos fatos geradores, bases de cálculo e contribuintes;
+
+**2. Prestação pecuniária.** Não há tributo <mark>*in natura*</mark> nem <mark>*in labore*</mark>; o pagamento é em dinheiro (ou valor nele exprimível). ⚠️ a banca tenta confundir "bens imóveis" (dação, permitida) com "bens móveis" (proibida). *(Resumo Conceito de Tributo, p. 11–12)*
+
+> [!quote]- Texto literal: CTN, art. 162 (Resumo Conceito de Tributo, p. 12)
+> Art. 162. O pagamento é efetuado:
+> I – em moeda corrente, cheque ou vale postal;
+> II – nos casos previstos em lei, em estampilha, em papel selado, ou por processo mecânico.
+
+**3. Dação em pagamento (art. 156, XI, LC 104/2001).** Só em <mark>bens imóveis</mark>, na forma e condições da lei. ⚠️ Bens móveis são proibidos (não constam do CTN): a <mark>ADI 1.917/DF</mark> declarou inconstitucional lei distrital que admitia dação de bens móveis (ofensa à licitação — art. 37, XXI). Já a <mark>ADI 2.405/RS</mark> (2019) decidiu que <mark>não há reserva de LC federal</mark> para novas hipóteses de suspensão/extinção: o Estado-membro pode criar regras próprias de quitação de seus créditos. A Lei 13.259/2016 (art. 4º) regulamentou a dação de imóveis no âmbito da União. *(Resumo Conceito de Tributo, p. 12–14)*
+
+> [!quote]- Texto literal: CTN, art. 156, XI (Resumo Conceito de Tributo, p. 12)
+> Art. 156. Extinguem o crédito tributário:
+> XI – a dação em pagamento em bens imóveis, na forma e condições estabelecidas em lei.
+
+**4. Instituída em lei.** O tributo é criado por <mark>lei ordinária, lei complementar ou medida provisória</mark> (atos com força de lei); nunca por ato infralegal. A MP pode instituir tributo, <mark>exceto</mark> o reservado a LC (CF, art. 62, §1º, III). Para Paulsen, a legalidade é requisito de <mark>validade</mark> e a compulsoriedade é requisito de <mark>existência</mark>: tributo criado por decreto continua sendo tributo (inválido), mas obrigação não compulsória não é tributo. *(Resumo Conceito de Tributo, p. 15–17)*
+
+> [!quote]- Texto literal: CF, art. 5º, II e art. 62, §1º, III (Resumo Conceito de Tributo, p. 15–16)
+> Art. 5º (...) II – ninguém será obrigado a fazer ou deixar de fazer alguma coisa senão em virtude de lei;
+>
+> Art. 62. Em caso de relevância e urgência, o Presidente da República poderá adotar medidas provisórias, com força de lei, devendo submetê-las de imediato ao Congresso Nacional.
+> §1º É vedada a edição de medidas provisórias sobre matéria:
+> III – reservada a lei complementar;
+
+**5. Não constitui sanção de ato ilícito.** O tributo arrecada; a <mark>multa</mark> pune — ainda que também seja receita derivada, compulsória e instituída em lei. Sobre rendimento de atividade ilícita <mark>incide IR</mark> (art. 43) — princípio do <mark>*pecunia non olet*</mark> (dinheiro não cheira): tributa-se a renda do tráfico, mas não a própria atividade ilícita como fato gerador (art. 118; STF HC 77.530/RS; STJ REsp 984.607/PR). *(Resumo Conceito de Tributo, p. 17–18)*
+
+> [!quote]- Texto literal: CTN, art. 118 (Resumo Conceito de Tributo, p. 17)
+> Art. 118. A definição legal do fato gerador é interpretada abstraindo-se:
+> I – da validade jurídica dos atos efetivamente praticados pelos contribuintes, responsáveis, ou terceiros, bem como da natureza do seu objeto ou dos seus efeitos;
+> II – dos efeitos dos fatos efetivamente ocorridos.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Classificação dos Tributos;]] e [[P2 - Direito Tributário#Natureza Jurídica dos Tributos;]]: os cinco elementos e o art. 4º (natureza pelo fato gerador) são a porta de entrada das classificações e espécies.
+> - [[P2 - Direito Tributário#Pagamento (arts. 158 a 164)]] e [[P2 - Direito Tributário#Outras modalidades (arts. 156, 170 a 172)]]: o art. 162 (formas de pagamento) e o art. 156, XI (dação) são detalhados na Extinção.
+> - [[P2 - Direito Tributário#Fato Gerador (arts. 114 a 118 do CTN)]]: o art. 118 (não sanção / *non olet*) é tratado ali.
+
 ## Classificação dos Tributos;   
 - [x] status [dom:: 3] [peso:: 3] ✅ 2026-09-14
 
@@ -149,11 +194,48 @@ O art. 145 diz que a União, os Estados, o DF e os Municípios <mark style="back
 > - [[ERRO DIREITO TRIBUTÁRIO#27/09]]: errou em 27/09 (IBAM, São Vicente) a questão dos §§ 3º e 4º; a alternativa "C" testava o § 2º com a SV 29.
 > - [[ERRO DIREITO TRIBUTÁRIO#07/10]]: o erro do art. 150 (lançamento por homologação) veio de ler "tributos" como "impostos"; este quadro mostra para quem cada regra vale.
 
+### Classificações doutrinárias (o que a banca troca)
+
+> *(Resumo Conceito de Tributo, p. 105–110)*
+
+| Critério | Espécies/classes | Núcleo |
+| --- | --- | --- |
+| **Hipótese de incidência** | **vinculado** (taxa, contribuição de melhoria — dependem de atuação estatal) × **não vinculado** (imposto — independe de atividade estatal específica) | ⚠️ empréstimo compulsório e contribuições especiais: **caso a caso** (não há norma que os classifique) |
+| **Destino da arrecadação** | **vinculada** (contribuições sociais, empréstimo compulsório — art. 148, p.u.; CIDE — art. 177, §4º) × **não vinculada** (impostos — ressalva art. 167, IV; taxas sem destino, exceto judiciárias — art. 98, §2º) | a destinação só é relevante para a **natureza** dos finalísticos |
+| **Finalidade** | **fiscal** (arrecadar) × **extrafiscal** (intervir na economia) × **parafiscal** (lei nomeia outra PJ como sujeito ativo/destinatária da arrecadação) | para Carvalho não há tributo puramente fiscal ou extrafiscal |
+| **Transferência do encargo** | **direto** (contribuinte de direito = de fato) × **indireto** (repercussão; contribuinte de direito ≠ de fato) | STJ REsp 118.488: critério é **legal**, não econômico |
+| **Variação de alíquotas** | proporcional, progressivo, regressivo, fixo | o proporcional tem efeito **regressivo** sobre a renda |
+
+**Vinculado × arrecadação vinculada × cobrança vinculada** são três coisas distintas (mesmo rótulo "vinculado"): o 1º fala do **fato gerador** (depende de atividade estatal relativa ao contribuinte), o 2º do **destino** do produto arrecadado, o 3º da **atividade de cobrança** (que é sempre vinculada — integra o conceito do art. 3º). ⚠️ a banca troca esses três sentidos. *(Resumo Conceito de Tributo, p. 24 e 105–107)*
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Taxas (arts. 77 a 80)]] e [[P2 - Direito Tributário#Contribuição de melhoria (arts. 81 e 82)]]: os tributos vinculados por excelência.
+> - [[P2 - Direito Tributário#Espécies de Tributos;]]: onde o imposto (art. 16) é detalhado como tributo não vinculado.
+> - [[P2 - Direito Tributário#Repartição Constitucional de Receitas Tributárias.]]: o art. 167, IV (não afetação) e a CIDE (art. 159, III).
+> - [[P2 - Direito Tributário#Sujeito Passivo]]: contribuinte de direito × de fato.
+
 ## Natureza Jurídica dos Tributos;   
 - [x] status [dom:: 3] [peso:: 3] ✅ 2026-09-14
 resumo tec: (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/3679?indice=1&materia=3680)
 ![[Pasted image 20260823173037.png]]
 Ocorre que a CF/88 previu a instituição de dois novos tributos, que passaram a integrar o sistema tributários brasileiro, quais sejam: <mark style="background:rgba(163, 67, 31, 0.2)">as contribuições especiais e os empréstimos compulsórios.</mark> **Para esses dois novos tributos, torna-se relevante a destinação legal do produto da sua arrecadação, pois tratam-se de tributos finalísticos.** Tributos finalísticos são aqueles onde a destinação do produto da arrecadação é relevante para identificar a natureza jurídica da espécie tributária, uma vez que a Constituição afetou a arrecadação da exação a determinados fins.
+
+### Correntes sobre as espécies e o critério da base de cálculo
+
+> *(Resumo Conceito de Tributo, p. 21–24)*
+
+- **Correntes:** **tripartida** (CTN, art. 5º: impostos, taxas e contribuições de melhoria), **dualista** e **pentapartida** (CF/88 + STF: as três + contribuições especiais + empréstimos compulsórios). O art. 4º do CTN foi <mark>parcialmente não recepcionado</mark>: a destinação do produto **é** relevante para qualificar os tributos **finalísticos** (contribuições especiais e empréstimo compulsório).
+- **Base de cálculo também diferencia espécie** (CF, art. 145, §2º): o cotejo <mark>base de cálculo × fato gerador</mark> é a forma de aferir a natureza jurídica — se a BC de uma "taxa" for típica de imposto, desmascara a espécie (ver SV 29 em [[P2 - Direito Tributário#Taxas (arts. 77 a 80)]]).
+
+> [!quote]- Texto literal: CF, art. 145, §2º (Resumo Conceito de Tributo, p. 23)
+> § 2º As taxas não poderão ter base de cálculo própria de impostos.
+
+- **Três "vinculados" distintos:** (1) tributo **vinculado** — o **fato gerador** depende de atividade estatal relativa ao contribuinte (taxas, contribuição de melhoria); (2) **arrecadação vinculada** — o **destino** do produto é afetado a um fim (finalísticos); (3) **cobrança vinculada** — a atividade de cobrança é sempre vinculada (integra o conceito do art. 3º). ⚠️ a banca mistura os três. *(Resumo Conceito de Tributo, p. 24)*
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Classificação dos Tributos;]]: onde essas classificações estão sistematizadas em tabela.
+> - [[P2 - Direito Tributário#Conceito de Tributo;]]: o art. 4º (natureza pelo fato gerador) já transcrito ali.
+> - [[P2 - Direito Tributário#Taxas (arts. 77 a 80)]]: a SV 29 (base de cálculo da taxa) é o desdobramento do §2º.
 
 
 
@@ -259,6 +341,32 @@ Segundo o STF, as contribuições residuais não poderão ter fato gerador ou b
 - É constitucional aplicar a arrecadação da **contribuição de iluminação pública** na expansão e no aprimoramento da rede (STF, Plenário, RE 666.404, 18/08/2020). — *Resumo Jurisp. Trib., p. 18*
 
 
+### Imposto, competências especiais e a não afetação
+
+> *(Resumo Conceito de Tributo, p. 27–33)*
+
+**Imposto (CTN, art. 16):** tributo cujo fato gerador é <mark>independente de qualquer atividade estatal específica</mark> relativa ao contribuinte — não é contraprestacional; custeia os serviços gerais (*uti universi*). ⚠️ "imposto" ≠ "tributo" (imposto é só uma espécie). *(Resumo Conceito de Tributo, p. 27–28)*
+
+> [!quote]- Texto literal: CTN, art. 16 (Resumo Conceito de Tributo, p. 28)
+> Art. 16. Imposto é o tributo cuja obrigação tem por fato gerador uma situação independente de qualquer atividade estatal específica, relativa ao contribuinte.
+
+**Competências especiais da União:** o <mark>IEG</mark> (art. 154, II) é exceção à competência privativa; o <mark>residual</mark> (art. 154, I); a LC do art. 146, III, "a" define FG/BC/contribuintes, <mark>mas não alíquotas</mark>; a CF **não cria** tributos (apenas reparte competência — ex.: o IGF, art. 153, VII, não foi instituído); o DF tem competência **cumulativa** (estadual + municipal); o IS (art. 153, VIII) e o IBS (art. 156-A) completam o quadro. *(Resumo Conceito de Tributo, p. 28–31)*
+
+**Capacidade contributiva (CF, art. 145, §1º):** sempre que possível, os impostos terão caráter pessoal e serão graduados segundo a capacidade econômica; o STF admite sua aplicação **também às taxas**. *(Resumo Conceito de Tributo, p. 31–32)*
+
+**Não afetação (CF, art. 167, IV):** é vedada a <mark>vinculação de receita de impostos</mark> a órgão, fundo ou despesa. ⚠️ exceções (o núcleo cobrado): (1) **repartição constitucional** de impostos (arts. 158 e 159); (2) destinação a **saúde** e **ensino**; (3) atividade da **administração tributária** (art. 37, XXII); (4) **garantias** às operações de crédito por antecipação de receita (art. 165, §8º). *(Resumo Conceito de Tributo, p. 33)*
+
+**Empréstimo compulsório:** a <mark>Súmula STF 418</mark> perdeu validade (era anterior à CF/88); a restituição é na <mark>mesma espécie</mark> (RE 175.385/CE); o art. 15, p.u., do CTN exige que a lei fixe <mark>prazo do empréstimo e condições de resgate</mark>; ⚠️ não confundir **fato gerador** com **situação autorizadora** (as hipóteses do art. 148 da CF) — a escolha do FG fica com o legislador. *(Resumo Conceito de Tributo, p. 71–76)*
+
+> [!quote]- Texto literal: CTN, art. 15, parágrafo único (Resumo Conceito de Tributo, p. 72)
+> Parágrafo único. A lei fixará obrigatoriamente o prazo do empréstimo e as condições de seu resgate, observando, no que for aplicável, o disposto nesta Lei.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Competência na CF/88: quem institui o quê (arts. 24, 145 a 156-A)]]: o detalhamento das competências privativa/residual/extraordinária e do IEG.
+> - [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]]: a capacidade contributiva (art. 145, §1º) como limitação.
+> - [[P2 - Direito Tributário#Repartição Constitucional de Receitas Tributárias.]]: o art. 167, IV e as exceções de repartição.
+> - [[P2 - Reforma Tributária#Imposto Seletivo (art. 153, VIII e § 6º)]]: o IS; [[P2 - Reforma Tributária#EC nº 132/2023 (IBS)]]: o IBS.
+
 
 *(CTN comentado, Guruja, p. 31–34)*
 
@@ -350,6 +458,33 @@ Segundo o STF, as contribuições residuais não poderão ter fato gerador ou b
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q35]]
 
 
+### Taxas: serviço, polícia e base de cálculo (jurisprudência)
+
+> *(Resumo Conceito de Tributo, p. 40–60)*
+
+**Taxa de serviço — o que pode e o que não pode ser taxa:**
+- ⚠️ **pode** (específico e divisível): **coleta domiciliar de lixo** (SV 19); **não pode** (indivisível/*uti universi*): **iluminação pública** (SV 41 → COSIP, art. 149-A), **segurança pública** (ADI 1.942 — só por imposto), **limpeza de logradouros** (varrição/capinação — RE 576.321). Taxa de **incêndio**: era inconstitucional (ADI 2.908), mas o **Tema 1.282** (2025) reconheceu como constitucional a taxa estadual pelos serviços de prevenção/combate a incêndio dos bombeiros militares. Taxa de **carnê** = ilegal (RE 789.218/Tema 721 — mera forma de cobrança). *(Resumo Conceito de Tributo, p. 40–43)*
+
+> [!quote]- Texto literal: Súmula Vinculante 19 (Resumo Conceito de Tributo, p. 40)
+> A taxa cobrada exclusivamente em razão dos serviços públicos de coleta, remoção e tratamento ou destinação de lixo ou resíduos provenientes de imóveis, não viola o artigo 145, II, da Constituição Federal.
+
+**Custas, taxa judiciária e emolumentos** — todas são <mark>taxas de serviço</mark> (serviço específico e divisível), mas com fatos geradores distintos: custas (distribuidores, escrivães, oficiais de justiça), taxa judiciária (magistrados e MP) e emolumentos (tabeliães e registradores, extrajudicial). ⚠️ **ADI 5.688/PB:** não há **bis in idem** entre taxa judiciária e custas (fatos geradores distintos). **ADI 6.145:** taxa de perícia/diligência é constitucional. **Tema 261:** inconstitucional taxa municipal pelo uso de espaços públicos por concessionárias de energia. **Súmulas STJ 412/407:** água/esgoto por concessionária é <mark>tarifa/preço público</mark> (não taxa). *(Resumo Conceito de Tributo, p. 43–45)*
+
+> [!quote]- Texto literal: Súmula STJ 407 (Resumo Conceito de Tributo, p. 44)
+> Súmula 407/STJ: É legítima a cobrança da tarifa de água fixada de acordo com as categorias de usuários e as faixas de consumo.
+
+**Taxa de polícia (art. 78):** exige <mark>órgão estruturado</mark> (potencialidade da fiscalização), mas <mark>não exige visita</mark> porta a porta (RE 588.322); o elemento "órgão" serve para inferir a divisibilidade (RE 222.252). Casos: alvará, TCFA, CVM (Súm. 665); **mineração** (ADI 7.400: taxa desproporcional é inconstitucional; ADI 4.786: é admissível usar o volume de minério como elemento); **postes de energia** — inconstitucional (ADPF 512, competência da União); **TVPHCI** (vistoria veicular) — inconstitucional (ADPF 1.028, matéria de trânsito/transporte). ⚠️ a banca troca "incêndio municipal (inconstitucional)" por "incêndio dos bombeiros militares (Tema 1.282, constitucional)". *(Resumo Conceito de Tributo, p. 45–50)*
+
+**Base de cálculo da taxa:** exige <mark>equivalência razoável</mark> com o custo da atividade estatal. Inconstitucional base em <mark>nº de empregados</mark> (RE 614.246) e em <mark>capital social</mark> (art. 77, p.u., CTN). A SV 29 admite um ou mais elementos da base de imposto, <mark>sem integral identidade</mark> (RE 232.393: metragem do imóvel na taxa de lixo ≠ IPTU). **Tema 829:** é válida a lei que fixa <mark>teto</mark> e delega ao ato infralegal o valor da taxa em proporção razoável com os custos (sem atualização por conselho acima da correção monetária). **Súm. 545:** taxa (compulsória) × preço público (facultativo). *(Resumo Conceito de Tributo, p. 51–60)*
+
+> [!quote]- Texto literal: Tema 829, tese (Resumo Conceito de Tributo, p. 52)
+> Não viola a legalidade tributária a lei que, prescrevendo o teto, possibilita o ato normativo infralegal fixar o valor de taxa em proporção razoável com os custos da atuação estatal, valor esse que não pode ser atualizado por ato do próprio conselho de fiscalização em percentual superior aos índices de correção monetária legalmente previstos.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#COSIP (art. 82-A)]]: a SV 41 (iluminação não é taxa) e a COSIP.
+> - [[P2 - Direito Tributário#Taxas (arts. 77 a 80)]]: a SV 29 e o art. 77 (definição) já estão aqui.
+> - [[P2 - Direito Tributário#Natureza Jurídica dos Tributos;]]: o cotejo base de cálculo × fato gerador.
+
 #### Contribuição de melhoria (arts. 81 e 82)
 
 | Aspecto | Regra |
@@ -379,43 +514,25 @@ Segundo o STF, as contribuições residuais não poderão ter fato gerador ou b
 > **Como cobrou:** cálculo — a certa diz: "por cada um dos proprietários dos imóveis que se valorizaram em R$ 7.000,00 é de R$ 7.000,00."
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q2]]
 
-#### COSIP (art. 82-A)
+### DL 195/67 e a valorização como fato gerador
 
-Instituída por **lei municipal ou distrital**, respeitados legalidade, irretroatividade, **anterioridade anual e nonagesimal** (CF 150, I e III, "a", "b", "c").
-Desde a **Lei Complementar nº 227/2026**, o art. 82-A deixou de cobrir só iluminação pública: o Município e o DF podem instituir a contribuição também para custear, expandir e melhorar <mark>sistemas de monitoramento para segurança e preservação de logradouros públicos</mark>. ⚠️ É <mark>facultada</mark> a cobrança na fatura de energia elétrica — não é obrigatório usar essa via.
+> *(Resumo Conceito de Tributo, p. 62–66)*
 
-> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q30 (gab. E · preliminar)
-> **Trecho usado:** "Desde a Lei Complementar nº 227/2026, o art. 82-A deixou de cobrir só iluminação pública: o Município e o DF podem instituir a contribuição também…"
-> **Como cobrou:** literalidade — a certa é "(E) manutenção de equipamentos destinados à prestação de serviços relativos à rede de iluminação pública… em qualquer área do território municipal"; as erradas incluem Município contíguo ou bem privado
-> **Lastro:** PDF p. 10 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q30]]
+- **Duas normas gerais:** o CTN (arts. 81 e 82) e o <mark>DL 195/67</mark> (recepcionado como LC). ⚠️ o DL 195/67 **não revogou** os arts. 81–82 do CTN (STJ: interpretação complementar).
+- **Fato gerador = a <mark>valorização imobiliária</mark>**, não a obra pública em si (DL 195/67, art. 1º). Se a obra não valorizar, não há tributo.
+- **Limites (CTN, art. 81):** total = despesa realizada; individual = acréscimo de valor de cada imóvel. A CF/88 é **omissa** quanto aos limites.
+- ⚠️ **RE 116.148/SP:** o mero <mark>recapeamento</mark> de via já asfaltada não justifica a cobrança; só nova pavimentação com valorização.
 
-```flashcard
-front: Além da iluminação pública, o que a COSIP (art. 82-A do CTN) passou a poder custear?
-back: **Sistemas de monitoramento para segurança e preservação de logradouros públicos**; e não só o custeio: também a **expansão** e a **melhoria** (LC 227/2026).
-```
-**Fonte:** MATERIAS/P2 - Direito Tributário.md, heading "COSIP (art. 82-A)" · bizu Guruja RETRI.4632 (05/10/2026)
+> [!quote]- Texto literal: DL 195/67, art. 1º (Resumo Conceito de Tributo, p. 63)
+> Art. 1º A Contribuição de Melhoria, prevista na Constituição Federal, tem como fato gerador o acréscimo do valor do imóvel localizado nas áreas beneficiadas direta ou indiretamente por obras públicas.
 
+**Rol de obras (DL 195/67, art. 2º):** I – abertura, alargamento, pavimentação, iluminação, arborização, esgotos pluviais e outros melhoramentos de praças e vias; II – parques, campos de desportos, pontes, túneis e viadutos; III – sistemas de trânsito rápido; IV – abastecimento de água, esgotos, redes elétricas/telefônicas, transportes e comunicações, gás, funiculares, ascensores; V – proteção contra secas, inundações, erosão, saneamento, diques, cais, portos, canais, irrigação; VI – estradas de ferro e de rodagem; VII – aeródromos e aeroportos; VIII – aterros e embelezamento em geral. *(Resumo Conceito de Tributo, p. 65)*
 
-> [!quote]- Texto literal: Art. 82-A, caput e §§1º-2º (L. 5.172/1966, redação da LC 227/2026, p. 1)
-> Art. 82-A Os Municípios e o Distrito Federal poderão instituir contribuição, na forma das respectivas leis, para o custeio, a expansão e a melhoria do serviço de iluminação pública e de sistemas de monitoramento para segurança e preservação de logradouros públicos, observado o disposto nos incisos I e III do caput do art. 150 da Constituição Federal.
->
-> § 1º Para os fins do disposto no caput deste artigo, considera-se:
-> I - custeio, expansão e melhoria do serviço de iluminação pública: a aquisição, a implementação, a instalação, a expansão, a manutenção, a operação, a gestão e o desenvolvimento dos projetos, dos equipamentos, das tecnologias, dos serviços e dos ativos destinados à prestação de serviços relativos à rede de iluminação pública, temporária ou permanente, com o objetivo de prover iluminância em vias, logradouros públicos e equipamentos públicos comunitários e urbanos, em qualquer área do território municipal ou distrital; e
-> II - custeio, expansão e melhoria de sistemas de monitoramento para segurança e preservação de logradouros públicos: a aquisição, a implementação, a instalação, a expansão, a manutenção, a operação, a gestão e o desenvolvimento dos projetos, dos sistemas, das tecnologias, dos meios de transmissão da informação, da infraestrutura e dos equipamentos destinados ao monitoramento para administração, controle, segurança, preservação e prevenção a desastres em vias, logradouros públicos e equipamentos públicos comunitários e urbanos, em qualquer área do território municipal ou distrital, incluídos os ativos necessários ao funcionamento de centros integrados de operação e controle e à integração de sistemas de gestão de monitoramento pela administração pública.
->
-> § 2º É facultada a cobrança da contribuição a que se refere o caput deste artigo na fatura de consumo de energia elétrica.
-
-> [!tip]- Lupa: COSIP, o objeto ficou maior depois de 2026
-> **A ideia:** a COSIP nasceu para bancar a iluminação pública (porque não dá para cobrar taxa disso — Súmula Vinculante 41); a LC 227/2026 estendeu o mesmo tributo *sui generis* para também financiar monitoramento de segurança nos logradouros.
->
-> **O passo a passo:** (1) Município ou DF institui por lei própria; (2) pode cobrar para iluminação pública **e/ou** para sistemas de monitoramento (câmeras, centrais de operação, infraestrutura de segurança em vias e logradouros); (3) a lei pode embutir a cobrança na fatura de energia elétrica, mas isso é opção, não obrigação. *Exemplo ilustrativo (sem lastro):* um Município que já cobra COSIP para postes de luz pode, sem criar tributo novo, ampliar a mesma contribuição para bancar câmeras de monitoramento na praça central.
->
-> **O erro clássico:** achar que "sistemas de monitoramento" é um tributo novo, ou que a cobrança na fatura de energia é obrigatória — o texto usa "poderá".
+**Cobrança:** executada a obra (total ou em parte suficiente), o lançamento se dá <mark>depois de publicado o demonstrativo de custos</mark> (DL 195/67, art. 9º). O CTN (art. 82, §§1º e 2º) exige publicação de memorial descritivo, orçamento, parcela e valor de cada imóvel, com prazo de impugnação. *(Resumo Conceito de Tributo, p. 65–66)*
 
 > [!info]- Ponte
-> - [[ERRO DIREITO TRIBUTÁRIO#21/09]] — errou em 21/09 (IBAM) questão sobre COSIP e RE 573.675: a alternativa vencedora já assumia esse objeto ampliado (segurança/monitoramento), espelhando a CF, art. 149-A, pós-EC 132/2023.
-> - [[P2 - Reforma Tributária#Base de cálculo: complementos (arts. 12 e 13)]] — a COSIP é um dos tributos que **não integram** a base de cálculo do IBS/CBS (art. 12, §2º).
-
+> - [[P2 - Direito Tributário#Contribuição de melhoria (arts. 81 e 82)]]: o art. 81 e a tabela de limites já estão aqui.
+> - [[P2 - Direito Tributário#Classificação dos Tributos;]]: tributo vinculado (depende de obra pública).
 
 #### Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)
 - [ ] status [dom:: 3] [peso:: 3] [prova:: 1]
@@ -578,6 +695,42 @@ A assembleia geral <mark style="background:#fff88f">fixa</mark> a contribuição
 > - [[P1 - Direito Constitucional#Dos Princípios Gerais (Sistema Tributário Nacional, arts. 145 a 149-B da CF/1988)]]: as funções da lei complementar no art. 146; a SV 62 trata de uma LC que só é complementar na forma.
 > - [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]]: onde ficam as demais SV tributárias do cofre; a SV 62 (de 2024) não estava na lista do resumo.
 
+
+### Contribuições especiais: seguridade, gerais, CIDE, corporativas e CPPS
+
+> *(Resumo Conceito de Tributo, p. 79–102)*
+
+**Imunidade de exportação (art. 149, §2º, I) — Tema 674:** as contribuições sociais e a CIDE não incidem sobre receitas de exportação, inclusive a <mark>exportação indireta</mark> via *trading company*. *(Resumo Conceito de Tributo, p. 79)*
+
+> [!quote]- Texto literal: Tema 674, tese (Resumo Conceito de Tributo, p. 79)
+> A norma imunizante contida no inciso I do § 2º do art. 149 da Constituição Federal alcança as receitas decorrentes de operações indiretas de exportação, caracterizadas por haver participação negocial de sociedade exportadora intermediária (trading company).
+
+**Seguridade (art. 195):** COFINS (receita/faturamento), CSLL (lucro), PIS/PASEP-Importação e COFINS-Importação. O art. 195, §9º autoriza <mark>alíquotas diferenciadas</mark> em razão da atividade econômica, uso intensivo de mão de obra, porte ou condição estrutural do mercado de trabalho (e bases de cálculo diferenciadas só para receita/faturamento e lucro). O PIS/PASEP (art. 239) pode coexistir (bis in idem permitido). *(Resumo Conceito de Tributo, p. 80–83)*
+
+**RPPS (EC 103/2019):** U/E/DF/M instituem contribuição para seus servidores; alíquotas podem ser progressivas e não podem ser <mark>inferiores à da União</mark> (art. 9º, §4º, EC 103), exceto se não houver déficit atuarial. ⚠️ **RE 573.540/MG:** "regime previdenciário" <mark>não abrange</mark> assistência médica/hospitalar/odontológica/farmacêutica — o Estado-membro só pode criar a contribuição previdenciária de seus servidores, não outra contribuição especial. A majoração da contribuição do RPPS pode ser por lei ordinária ou MP (ADI 6.534). *(Resumo Conceito de Tributo, p. 83–87)*
+
+**Contribuições sociais gerais:** <mark>salário-educação</mark> (art. 212, §5º) e **Sistema S** (art. 240 — SESC/SENAI etc.) — são <mark>parafiscais</mark> (recursos a entidades privadas de interesse público). *(Resumo Conceito de Tributo, p. 89–90)*
+
+**CIDE:** a <mark>CIDE-Combustíveis</mark> (art. 177, §4º) é a única com fato gerador e destino da arrecadação previstos na própria CF; AFRMM, SEBRAE (RE 635.682) e INCRA (RE 630.898) são CIDE. ⚠️ **Tema 495:** é constitucional a CIDE-INCRA devida por empresas urbanas e rurais mesmo após a EC 33/2001 — o rol do art. 149, §2º, III, "a" é <mark>exemplificativo</mark> (pode incidir sobre folha de salários). *(Resumo Conceito de Tributo, p. 90–93)*
+
+> [!quote]- Texto literal: Tema 495, tese (Resumo Conceito de Tributo, p. 92)
+> É constitucional a contribuição de intervenção no domínio econômico destinada ao INCRA devida pelas empresas urbanas e rurais, inclusive após o advento da EC nº 33/2001.
+
+**Corporativas (art. 149):** conselhos profissionais (CREA, CRC, CRM) têm anuidade com natureza <mark>tributária</mark>; a **OAB** é exceção — <mark>não é tributária</mark> (Tema 1.054/RE 1.182.189). ⚠️ **Tema 732:** é inconstitucional o conselho <mark>suspender o exercício profissional</mark> por inadimplência de anuidade (sanção política). A contribuição sindical tem natureza tributária (MS 28.465), mas a Lei 13.467/2017 (reforma trabalhista) acabou com a compulsoriedade. *(Resumo Conceito de Tributo, p. 97–100)*
+
+> [!quote]- Texto literal: Tema 732, tese (Resumo Conceito de Tributo, p. 98)
+> É inconstitucional a suspensão realizada por conselho de fiscalização profissional do exercício laboral de seus inscritos por inadimplência de anuidades, pois a medida consiste em sanção política em matéria tributária.
+
+**CPPS (art. 136 ADCT, EC 132/2023):** contribuição <mark>estadual</mark> sobre produtos primários e semielaborados, instituída pelos Estados que já tinham fundos (em 30/4/2023) financiados por contribuições vinculadas ao ICMS; <mark>extinta em 31/12/2043</mark>. ⚠️ relevante para o RS. *(Resumo Conceito de Tributo, p. 100–102)*
+
+> [!quote]- Texto literal: ADCT, art. 136, caput (Resumo Conceito de Tributo, p. 101)
+> Art. 136. Os Estados que possuíam, em 30 de abril de 2023, fundos destinados a investimentos em obras de infraestrutura e habitação e financiados por contribuições sobre produtos primários e semielaborados estabelecidas como condição à aplicação de diferimento, regime especial ou outro tratamento diferenciado, relativos ao imposto de que trata o art. 155, II, da Constituição Federal, poderão instituir contribuições semelhantes, não vinculadas ao referido imposto (...)
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Contribuições e Administração Pública (arts. 149-A, 149-B e 149-C)]]: a CBS e a nova disciplina das contribuições (EC 132).
+> - [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]]: a OAB (autarquia *sui generis*) e outros julgados.
+> - [[P2 - Direito Tributário#Repartição Constitucional de Receitas Tributárias.]]: a CIDE (art. 159, III).
+
 ### COSIP (art. 82-A)
 - [ ] status [dom:: 0] [peso:: 3]
 
@@ -611,6 +764,17 @@ A **Contribuição para o Custeio do Serviço de Iluminação Pública e Sistema
 > - [[P2 - Reforma Tributária#Contribuições e Administração Pública (arts. 149-A, 149-B e 149-C)]] — a previsão constitucional matriz da COSIP pós-EC 132.
 > - [[P1 - Direito Constitucional#Dos Princípios Gerais (Sistema Tributário Nacional, arts. 145 a 149-B da CF/1988)]] — limitações e anterioridade aplicáveis à COSIP.
 > - [[ERRO DIREITO TRIBUTÁRIO#21/09]] — questão IBAM sobre COSIP e RE 573.675 (objeto ampliado).
+
+**Matriz constitucional (CF, art. 149-A):** a COSIP nasceu na CF por meio da EC 39/2002 (iluminação pública) e foi ampliada pela EC 132/2023 (monitoramento para segurança e preservação de logradouros). Deve observar o art. 150, I e III (legalidade, irretroatividade, anterioridade anual e nonagesimal). ⚠️ a CF fala em "art. 150, I e III"; o CTN (art. 82-A) repete. *(Resumo Conceito de Tributo, p. 93–97)*
+
+> [!quote]- Texto literal: CF, art. 149-A (Resumo Conceito de Tributo, p. 95)
+> Art. 149-A. Os Municípios e o Distrito Federal poderão instituir contribuição, na forma das respectivas leis, para o custeio, a expansão e a melhoria do serviço de iluminação pública e de sistemas de monitoramento para segurança e preservação de logradouros públicos, observado o disposto no art. 150, I e III. (Redação dada pela Emenda Constitucional nº 132, de 2023)
+> Parágrafo único. É facultada a cobrança da contribuição a que se refere o caput, na fatura de consumo de energia elétrica. (Incluído pela Emenda Constitucional nº 39, de 2002)
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q30 (gab. E · preliminar)
+> **Como cobrou:** literalidade do art. 82-A — a certa é "(E) manutenção de equipamentos destinados à prestação de serviços relativos à rede de iluminação pública… em qualquer área do território municipal"; as erradas incluem Município contíguo ou bem privado.
+> **Lastro:** [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q30]]
+
 
 ---
 
@@ -658,9 +822,98 @@ Distinção de regime: <mark style="background:#fff88f">preço público/tarifa �
 
 *(CTN comentado, Guruja, p. 9–15)*
 
+### Isonomia, não confisco, irretroatividade e uniformidade (CF, arts. 150 e 151)
+
+> *(Resumo Princípios Tributários, p. 16–33, 52–66)*
+
+**Isonomia (art. 150, II):** vedado tratamento desigual entre contribuintes em situação equivalente. Jurisprudência: ADI 1.643 (ME/EPP), ADI 1.276 (incentivo 40+), ADI 3.260 (MP e custas), AC 1.109 (bancos × art. 195, §9º), RE 429.306 (leasing), RE 312.511 (importados), Tema 573 (depósito judicial). ⚠️ a banca troca isonomia × capacidade contributiva × competência. *(Resumo Princípios Tributários, p. 16, 23–27)*
+
+> [!quote]- Texto literal: CF, art. 150, II (Resumo Princípios Tributários, p. 16)
+> Art. 150. Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao Distrito Federal e aos Municípios:
+> II – instituir tratamento desigual entre contribuintes que se encontrem em situação equivalente, proibida qualquer distinção em razão de ocupação profissional ou função por eles exercida, independentemente da denominação jurídica dos rendimentos, títulos ou direitos;
+
+**Não confisco (art. 150, IV):** veda a utilização do tributo com efeito de confisco; o STF estende às <mark>multas</mark>. Tetos de multa: <mark>Tema 863</mark> (qualificada: 100%, ou 150% na reincidência); <mark>Tema 816</mark> (moratória: 20%); <mark>Tema 487</mark> (isolada: 60%, até 100% com agravantes; e 20%/30% por omissão). A <mark>LC 236/2026</mark> (art. 113-A do CTN) positivou: <mark>75%</mark> (regra), <mark>100%</mark> (dolo/fraude/sonegação/conluio), <mark>150%</mark> (reincidência). ⚠️ a banca troca moratória (20%) × punitiva (100%) × isolada (60%). *(Resumo Princípios Tributários, p. 29–33)*
+
+> [!quote]- Texto literal: Tema 863, tese (Resumo Princípios Tributários, p. 30)
+> Até que seja editada lei complementar federal sobre a matéria, a multa tributária qualificada em razão de sonegação, fraude ou conluio limita-se a 100% do débito tributário, podendo ser de até 150% caso se verifique a reincidência definida no art. 44, § 1º-A, da Lei nº 9.430/96, incluído pela Lei nº 14.689/23, observando-se, ainda, o disposto no § 1º-C do citado artigo.
+
+**Irretroatividade (art. 150, III, "a"):** veda cobrar tributo sobre fatos geradores anteriores à vigência da lei que os instituiu/majorou — <mark>sem exceção na CF</mark> (o CTN, arts. 105/106, traz as suas). IR/CSLL com fato gerador periódico (31/12): prevalece o <mark>aspecto material</mark> (RE 587.008). ⚠️ a **Súmula 584** (lei vigente na declaração aplica-se ao ano-base) foi <mark>cancelada</mark>. *(Resumo Princípios Tributários, p. 52–56)*
+
+> [!quote]- Texto literal: Súmula STF 584 — cancelada (Resumo Princípios Tributários, p. 55)
+> Súmula 584/STF: Ao imposto de renda calculado sobre os rendimentos do ano-base aplica-se a lei vigente no exercício financeiro em que deve ser apresentada a declaração. (cancelada)
+
+**Uniformidade (art. 151):** veda à União tributo <mark>não uniforme</mark> no território nacional (I — exceção: incentivos regionais, RE 344.331: o Judiciário não estende a isenção a não contemplados); tributar a renda das obrigações da dívida e a remuneração dos agentes públicos dos E/DF/M acima da sua (II); e conceder <mark>isenção heterônoma</mark> (III — exceções: ICMS-export art. 155, §2º, XII, "e"; ISS-export art. 156, §3º, II; tratados internacionais RE 229.096; LC de normas gerais ARE 1.456.874). ⚠️ o art. 151 vale só para a **União**; o art. 152 (procedência/destino) para E/DF/M. *(Resumo Princípios Tributários, p. 61–66)*
+
+> [!quote]- Texto literal: CF, art. 151, III (Resumo Princípios Tributários, p. 62)
+> Art. 151. É vedado à União:
+> III – instituir isenções de tributos da competência dos Estados, do Distrito Federal ou dos Municípios.
+
+**Capacidade contributiva × progressividade:** a progressividade só era admitida para impostos pessoais; os reais exigiam norma constitucional (Súm. 656 — ITBI; Súm. 668 — IPTU pré-EC 29). Com a EC 132 (art. 155, §1º, VI), o ITCMD passou a ser <mark>progressivo</mark> (RE 562.045). O IPVA pode ser diferenciado (EC 42). ⚠️ fiscal × extrafiscal (a extrafiscal é a do art. 182, §4º). *(Resumo Princípios Tributários, p. 17–23)*
+
+> [!quote]- Texto literal: Súmulas STF 656 e 668 (Resumo Princípios Tributários, p. 18)
+> Súmula 656/STF: É inconstitucional a lei que estabelece alíquotas progressivas para o imposto de transmissão inter vivos de bens imóveis — ITBI — com base no valor venal do imóvel.
+> Súmula 668/STF: É inconstitucional a lei municipal que tenha estabelecido, antes da Emenda Constitucional 29/2000, alíquotas progressivas para o IPTU, salvo se destinada a assegurar o cumprimento da função social da propriedade urbana.
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Limitações do Poder de Tributar (arts. 150 a 152 da CF/1988)]]: o texto literal integral dos arts. 150 a 152.
+> - [[P2 - Direito Tributário#Art. 150, §§ 1º a 7º (CF/88)]]: o §6º (lei específica) e o §7º (responsável por FG futuro).
+> - [[P2 - Direito Tributário#Pagamento (arts. 158 a 164)]]: o art. 161, §3º (multa de mora e liminar) dialoga com os tetos de multa.
+
+### Imunidades: recíproca, religiosa, assistencial, cultural e musical (jurisprudência)
+
+> *(Resumo Imunidades Tributárias, p. 3–62)*
+
+**Imunidade × isenção × não incidência × alíquota zero:** a imunidade é <mark>não incidência constitucionalmente qualificada</mark> (limitação ao poder de tributar, cláusula pétrea — ADI 939); a isenção é dispensa legal (CTN, art. 175, I); alíquota zero não é imunidade. ⚠️ o art. 195, §7º diz "isentas" mas é **imunidade**. *(Resumo Imunidades Tributárias, p. 3–8)*
+
+**Obrigações acessórias:** são <mark>autônomas</mark> e podem ser criadas por ato infralegal (ACO 1.098); imunidade/isenção **não dispensa** as acessórias. *(Resumo Imunidades Tributárias, p. 7–8)*
+
+**Recíproca (art. 150, VI, "a"):** é cláusula pétrea (ADI 939); <mark>não alcança taxas nem contribuições previdenciárias</mark> (ADI 2.024; RE 364.202); só o <mark>contribuinte de direito</mark> (ARE 663.552); a OAB e as Caixas de Assistência não são alcançadas (RE 259.976; RE 405.267). ⚠️ extensão a EP/SEM: distinguir **exploradora** (art. 173, §2º — não imune, Tema 508/RE 600.867) de **prestadora de serviço público** (art. 175 — imune, RE 407.099; AC 1.550). **Tema 385:** a imunidade não se estende a empresa privada <mark>arrendatária</mark> de imóvel público exploradora de atividade lucrativa (RE 594.015). Cartórios/notariais **não** são imunes (ADI 3.089). *(Resumo Imunidades Tributárias, p. 14–25)*
+
+> [!quote]- Texto literal: Súmula STF 583 (Resumo Imunidades Tributárias, p. 23)
+> Promitente-comprador de imóvel residencial transcrito em nome de autarquia é contribuinte do imposto predial territorial urbano.
+
+**Religiosa (art. 150, VI, "b"):** incondicionada; não alcança a contribuição sindical (RE 129.930); imóvel alugado a terceiros fica imune se a renda for aplicada nas finalidades (SV 52/Súm. 724); ⚠️ a <mark>maçonaria não é religião</mark> (RE 562.351); cemitérios são extensão do templo (RE 578.562); o <mark>ônus da prova é do Fisco</mark> (ARE 800.395). A **EC 116/2022** (art. 156, §1º-A) imunizou o IPTU do templo mesmo quando a entidade é apenas <mark>locatária</mark>. *(Resumo Imunidades Tributárias, p. 28–31)*
+
+> [!quote]- Texto literal: CF, art. 156, §1º-A (Resumo Imunidades Tributárias, p. 30)
+> § 1º-A O imposto previsto no inciso I do caput deste artigo não incide sobre templos de qualquer culto, ainda que as entidades abrangidas pela imunidade de que trata a alínea "b" do inciso VI do caput do art. 150 desta Constituição sejam apenas locatárias do bem imóvel.
+
+**Assistencial (art. 150, VI, "c"):** só <mark>entidades sindicais dos trabalhadores</mark>; imóvel alugado a terceiros imune se a renda vai às finalidades (SV 52); a <mark>LC</mark> regula a constituição/funcionamento (ADI-MC 1.802); ⚠️ **Tema 342:** a imunidade vale para o <mark>contribuinte de direito</mark> (não o de fato); **Tema 328** (IOF inclusive aplicações); **Tema 693** (imóvel vago/ocioso não perde a imunidade). A **EC 133/2024** (art. 4º) estendeu aos partidos a remissão de <mark>sanções tributárias, exceto as previdenciárias</mark>. *(Resumo Imunidades Tributárias, p. 34–44)*
+
+> [!quote]- Texto literal: Súmula Vinculante 52 (Resumo Imunidades Tributárias, p. 37)
+> Ainda quando alugado a terceiros, permanece imune ao IPTU o imóvel pertencente a qualquer das entidades referidas pelo art. 150, VI, "c", da Constituição Federal, desde que o valor dos aluguéis seja aplicado nas atividades para as quais tais entidades foram constituídas.
+
+**Cultural (art. 150, VI, "d") — objetiva, interpretação restritiva:** não alcança o IR das editoras (RE 206.774) nem o IOF (RE 504.615-AgR); só livros/jornais/periódicos e papel assimilável (RE 202.149); ⚠️ tintas/chapas (AI 735.816), composição gráfica/impressão (RE 723.018) e distribuição (RE 630.462) **não** são imunes; apostilas sim (RE 183.403); encartes comerciais não (RE 213.094). *(Resumo Imunidades Tributárias, p. 47–52)*
+
+**Musical (art. 150, VI, "e", EC 75/2013):** imune impostos (e, pós-EC 132, a CBS) sobre fonogramas/videofonogramas produzidos no Brasil, com obra de autor brasileiro ou interpretada por artista brasileiro, e seus suportes/arquivos digitais. ⚠️ <mark>exceção: replicação industrial de mídias ópticas de leitura a laser</mark> (CD/DVD) não é imune; e a imunidade não alcança suportes produzidos fora do Brasil (Tema 1083/ARE 1.244.302). *(Resumo Imunidades Tributárias, p. 53–55)*
+
+> [!quote]- Texto literal: CF, art. 150, VI, "e" (Resumo Imunidades Tributárias, p. 53)
+> e) fonogramas e videofonogramas musicais produzidos no Brasil contendo obras musicais ou literomusicais de autores brasileiros e/ou obras em geral interpretadas por artistas brasileiros bem como os suportes materiais ou arquivos digitais que os contenham, salvo na etapa de replicação industrial de mídias ópticas de leitura a laser.
+
+**Art. 195, §7º (entidades beneficentes):** a imunidade alcança também o <mark>PIS</mark> (Tema 432/RE 636.941); a certificação é pela **LC 187/2021** (CEBAS); ⚠️ <mark>não se aplica à CBS</mark> (art. 149-B, p.u., EC 132). *(Resumo Imunidades Tributárias, p. 59–62)*
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Imunidades (art. 150, VI, "b" e § 2º)]]: a extensão das imunidades à CBS (art. 149-B).
+> - [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]]: os temas de imunidade já compilados.
+> - [[ERRO DIREITO TRIBUTÁRIO#27/09]]: errou em 27/09 a imunidade religiosa (alcance do §4º às finalidades essenciais).
+
 #### Alíquotas × base de cálculo — II, IE, IPI e IOF (arts. 21, 26, 65 × CF 153, §1º)
 
 O CTN (1966) permitia ao Executivo alterar **alíquotas e bases de cálculo** do II, IE e IOF. A CF/88 restringiu: o Executivo altera **apenas as alíquotas**, nos limites da lei (art. 153, §1º). ⚠️ A CF **não excepcionou a base de cálculo** do princípio da legalidade (II, IE, IPI, IOF). Art. 97, II: a atualização monetária da base de cálculo **não** é majoração de tributo.
+
+### Legalidade: exceções e atualização monetária
+
+> *(Resumo Princípios Tributários, p. 10–13)*
+
+**As exceções à legalidade são <mark>seis tributos</mark>, e sempre só sobre a <mark>alíquota</mark> (nunca a base de cálculo):** II, IE, IPI e IOF (art. 153, §1º), **CIDE-combustíveis** (art. 177, §4º, I, "b" — o Executivo pode <mark>reduzir e restabelecer</mark>, não majorar) e **ICMS-combustíveis** (art. 155, §4º, IV — por <mark>convênio CONFAZ</mark>, nunca decreto estadual). ⚠️ a banca troca "reduzir e restabelecer" (CIDE) por "majorar", e "convênio" (ICMS-comb) por "decreto". *(Resumo Princípios Tributários, p. 10–12)*
+
+**Atualização monetária da base de cálculo:** por <mark>índice oficial</mark> não é majoração (art. 97, §2º, CTN) e pode ser feita por ato infralegal; acima do índice exige lei. **Súmula STJ 160** (IPTU); **Tema 211** (valor venal do IPTU). *(Resumo Princípios Tributários, p. 12–13)*
+
+> [!quote]- Texto literal: Súmula STJ 160 (Resumo Princípios Tributários, p. 12)
+> Súmula 160/STJ: É defeso, ao Município, atualizar o IPTU, mediante decreto, em percentual superior ao índice oficial de correção monetária.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Fontes da legislação tributária (arts. 96 a 100 do CTN)]]: o art. 97 e suas exceções (art. 97, §2º).
+> - [[P2 - Direito Tributário#Anterioridade — CTN × CF (art. 104 × CF 150, III)]]: onde a tabela de exceções à anterioridade dialoga com estas.
 
 #### Anterioridade — CTN × CF (art. 104 × CF 150, III)
 
@@ -689,6 +942,34 @@ O CTN previa anterioridade só para impostos sobre patrimônio e renda (art. 104
 > **O padrão:** o ITCMD é o imposto do cenário e a banca quer saber se ele escapa de alguma das duas anterioridades. (padrão de 1 prova, não confirmado)
 > **A armadilha:** (D) "o ITCMD figura no rol de exceções constitucionais à anterioridade nonagesimal e à anterioridade de exercício"; (E) só a anterioridade anual seria violada.
 > **Como resolver:** as duas colunas da tabela trazem as exceções; imposto fora delas (como o ITCMD) segue a anterioridade de exercício e a nonagesimal, cumulativamente.
+
+### Prazo de recolhimento, MP e empréstimo compulsório
+
+> *(Resumo Princípios Tributários, p. 12, 36, 41, 44–48, 51)*
+
+**Prazo de recolhimento:** alterar o prazo de recolhimento <mark>não se sujeita</mark> à legalidade (RE 195.218) nem à anterioridade (**SV 50** = Súmula 669) — mesmo a antecipação do prazo não prejudica o contribuinte. *(Resumo Princípios Tributários, p. 12, 36)*
+
+> [!quote]- Texto literal: Súmula Vinculante 50 (Resumo Princípios Tributários, p. 36)
+> Norma legal que altera o prazo de recolhimento de obrigação tributária não se sujeita ao princípio da anterioridade.
+
+**MP que institui/majora imposto (art. 62, §2º):** só produz efeitos no exercício seguinte se convertida em lei até o último dia do exercício de sua edição. ⚠️ vale só para <mark>impostos</mark> (não taxas/contribuições), com exceção de II, IE, IPI, IOF e IEG. *(Resumo Princípios Tributários, p. 45–47, 51)*
+
+> [!quote]- Texto literal: CF, art. 62, §2º (Resumo Princípios Tributários, p. 45)
+> § 2º Medida provisória que implique instituição ou majoração de impostos, exceto os previstos nos arts. 153, I, II, IV, V, e 154, II, só produzirá efeitos no exercício financeiro seguinte se houver sido convertida em lei até o último dia daquele em que foi editada.
+
+**Empréstimo compulsório (art. 148):** sempre **LC** e competência **da União**. Hipótese <mark>I</mark> (guerra/calamidade) = <mark>imediato</mark>; hipótese <mark>II</mark> (investimento público urgente e de relevante interesse nacional) = sujeito às <mark>duas anterioridades</mark> (anual + nonagesimal). *(Resumo Princípios Tributários, p. 41, 47–48)*
+
+> [!quote]- Texto literal: CF, art. 148 (Resumo Princípios Tributários, p. 41)
+> Art. 148. A União, mediante lei complementar, poderá instituir empréstimos compulsórios:
+> I – para atender a despesas extraordinárias, decorrentes de calamidade pública, de guerra externa ou sua iminência;
+> II – no caso de investimento público de caráter urgente e de relevante interesse nacional, observado o disposto no art. 150, III, "b".
+> Parágrafo único. A aplicação dos recursos provenientes de empréstimo compulsório será vinculada à despesa que fundamentou sua instituição.
+
+**IBS/CBS — alíquotas de referência (ADCT, art. 130, §1º):** as alíquotas de referência do IBS fixadas <mark>no ano anterior</mark> não se sujeitam à <mark>noventena</mark> — nova exceção à nonagesimal (EC 132/2023). *(Resumo Princípios Tributários, p. 44–45)*
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#ADCT: alíquotas de referência e Teto de Referência (art. 130)]]: o art. 130, §1º.
+> - [[P2 - Direito Tributário#Art. 150, §§ 1º a 7º (CF/88)]]: o §1º (exceções à noventena).
 
 #### Arts. 9º a 15 do CTN diante da CF/88
 
@@ -776,6 +1057,18 @@ O CTN previa anterioridade só para impostos sobre patrimônio e renda (art. 104
 > **A armadilha:** (B) a eficácia "fica suspensa até o primeiro dia do exercício financeiro seguinte ao do cumprimento da noventena"; (D) o ITCMD "figura no rol de exceções constitucionais"; (E) a lei "vulnera o princípio da anterioridade anual, embora atenda integralmente ao princípio da anterioridade nonagesimal".
 > **Como resolver:** as listas do § 1º não trazem o ITCMD, então valem as duas anterioridades ao mesmo tempo: a de exercício (1º de janeiro de 2026) e a de 90 dias (17/11/2025 mais 90 dias dá cerca de 15/02/2026, conta feita a partir das datas do enunciado, não está no gabarito); a cobrança sai na última data.
 
+### Transparência (art. 150, §5º) — Lei 12.741/2012
+
+> *(Resumo Princípios Tributários, p. 67)*
+
+O art. 150, §5º ("a lei determinará medidas para que os consumidores sejam esclarecidos acerca dos impostos que incidam sobre mercadorias e serviços") é concretizado pela <mark>Lei 12.741/2012</mark>: o documento fiscal deve informar o <mark>valor aproximado</mark> da totalidade dos tributos federais, estaduais e municipais que influem na formação do preço. ⚠️ a CF fala só em "impostos"; a lei foi além, alcançando "tributos". *(Resumo Princípios Tributários, p. 67)*
+
+> [!quote]- Texto literal: Lei 12.741/2012, art. 1º (Resumo Princípios Tributários, p. 67)
+> Art. 1º Emitidos por ocasião da venda ao consumidor de mercadorias e serviços, em todo território nacional, deverá constar, dos documentos fiscais ou equivalentes, a informação do valor aproximado correspondente à totalidade dos tributos federais, estaduais e municipais, cuja incidência influi na formação dos respectivos preços de venda.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Art. 150, §§ 1º a 7º (CF/88)]]: o §5º já está transcrito aqui.
+
 
 
 
@@ -787,6 +1080,36 @@ O CTN previa anterioridade só para impostos sobre patrimônio e renda (art. 104
 - O Congresso Nacional está em **mora** na edição da lei complementar do imposto sobre grandes fortunas (art. 153, VII) (STF, Plenário, ADO 55/DF, 06/11/2025, Info 1198). — *Resumo Jurisp. Trib., p. 40*
 
 *(CTN comentado, Guruja, p. 8–9)*
+
+### Características e classificação da competência
+
+> *(Resumo Competência Tributária, p. 3–26)*
+
+**Características (além de indelegável e imprescritível):** <mark>inalterável</mark> (só por emenda constitucional; a repartição integra o pacto federativo — cláusula pétrea, art. 60, §4º, I); <mark>irrenunciável</mark> (o ente não renuncia o que a CF lhe deu); <mark>facultativa</mark> no exercício (o ente decide se institui — ex.: IGF, art. 153, VII, nunca instituído). ⚠️ a sanção da LRF (art. 11) só existe para os <mark>impostos</mark> não instituídos (veda transferências voluntárias). *(Resumo Competência Tributária, p. 8, 13–15)*
+
+> [!quote]- Texto literal: LC 101/2000 (LRF), art. 11 (Resumo Competência Tributária, p. 14)
+> Art. 11. Constituem requisitos essenciais da responsabilidade na gestão fiscal a instituição, previsão e efetiva arrecadação de todos os tributos da competência constitucional do ente da Federação.
+
+**Parafiscalidade × capacidade ativa:** a lei pode nomear outra PJ como <mark>sujeito ativo</mark> (arrecadar/fiscalizar) e destinar-lhe os recursos; a arrecadação bancária **não** é capacidade ativa (art. 7º, §3º). Sobre o **Sistema S**: o STJ admitia (REsp 1.555.158/AL; AgInt REsp 1.824.474/RJ), mas o <mark>AgInt AREsp 2.394.679/SP (1ª Seção, 22/4/2024) negou</mark> a delegação (Lei 11.457/2007; nulidade do auto do SENAI). *(Resumo Competência Tributária, p. 9–12)*
+
+**Classificação:** <mark>privativa</mark> (impostos + empréstimo compulsório + contribuições especiais; regra da União — exceções: regime próprio dos servidores, art. 149, §1º; COSIP, art. 149-A); <mark>comum</mark> (taxas e contribuição de melhoria, art. 145); <mark>cumulativa</mark> (DF e Estados não divididos em Municípios — art. 147, p.u., e art. 18, II, CTN); <mark>residual</mark> (art. 154, I e art. 195, §4º — só União); <mark>extraordinária</mark> (IEG, art. 154, II). ⚠️ a banca troca as cinco. *(Resumo Competência Tributária, p. 15–18)*
+
+> [!quote]- Texto literal: CF, art. 147, parágrafo único, e CTN, art. 18, II (Resumo Competência Tributária, p. 19)
+> CF, art. 147, p.u.: Os Territórios Federais não divididos em Municípios constituirão uma única circunscrição fiscal, cabendo à União a instituição dos impostos ali previstos para os Estados e para os Municípios, ficando a respectiva arrecadação sob a gestão do Território.
+>
+> CTN, art. 18, II: Compete ao Distrito Federal e aos Estados não divididos em Municípios, instituir, cumulativamente, os impostos atribuídos aos Estados e aos Municípios.
+
+**Residual (art. 154, I e art. 195, §4º):** novos impostos/contribuições de seguridade, por <mark>LC</mark>, <mark>não cumulativos</mark>, com <mark>FG/BC diversos</mark> dos já discriminados (nas contribuições, diversos das demais contribuições — RE 242.615/BA). ⚠️ a residual é para o <mark>legislador ordinário</mark>, não para o constituinte derivado (ADI 939/DF). *(Resumo Competência Tributária, p. 19–21)*
+
+**Extraordinária (art. 154, II — IEG):** imposto de guerra, na <mark>iminência ou caso de guerra externa</mark>; pode ser instituído por <mark>lei ordinária ou MP</mark> (sem reserva de LC); <mark>pode ser cumulativo</mark>; pode ter FG "compreendido ou não" na competência da União; ⚠️ o FG <mark>não é a guerra</mark>, mas um fato econômico do contribuinte; suprimido em até <mark>5 anos da paz</mark> (art. 76, CTN); só guerra externa (não guerra civil). *(Resumo Competência Tributária, p. 21–22)*
+
+**Bitributação × bis in idem:** <mark>bis in idem</mark> = mesmo ente tributa o mesmo FG mais de uma vez (IRPJ + CSLL; PIS + COFINS) — <mark>não há vedação</mark>; <mark>bitributação</mark> = entes distintos tributam o mesmo FG (invasão de competência, vedada — exceção: IEG). ⚠️ RE 429.306: II + ISS têm fatos geradores distintos (não é bitributação). *(Resumo Competência Tributária, p. 23–26)*
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Competência × capacidade tributária ativa (arts. 6º a 8º)]]: indelegável/imprescritível e a capacidade ativa.
+> - [[P2 - Direito Tributário#Sujeito Ativo]]: sujeito ativo direto × indireto (parafiscalidade).
+> - [[P2 - Reforma Tributária#Art. 156-A: princípios e características do IBS]] e [[P2 - Reforma Tributária#Art. 156-B: Comitê Gestor do IBS]]: a competência compartilhada do IBS.
+> - [[ERRO DIREITO TRIBUTÁRIO#01/11]]: errou o art. 18, II (cumulativa) — gap que este bloco fecha.
 
 #### Competência × capacidade tributária ativa (arts. 6º a 8º)
 
@@ -957,6 +1280,26 @@ O CTN previa anterioridade só para impostos sobre patrimônio e renda (art. 104
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q36]]
 
 
+### Fontes: primárias × secundárias e os tratados
+
+> *(Resumo Legislação Tributária, p. 3–26)*
+
+**Art. 96:** "legislação tributária" = leis, tratados/convenções, decretos e normas complementares. **Fontes materiais** (fatos) × **formais** (art. 96); **primárias** (fundamento na CF, inovam — CF, EC, LC, LO, MP, lei delegada, decreto legislativo, resolução) × **secundárias** (infraconstitucional, não inovam — decretos, normas complementares). ⚠️ doutrina e jurisprudência <mark>não são fontes formais</mark>; primário em desacordo = inconstitucional; secundário = ilegal. *(Resumo Legislação Tributária, p. 3–5)*
+
+> [!quote]- Texto literal: CTN, art. 96 (Resumo Legislação Tributária, p. 4)
+> Art. 96. A expressão "legislação tributária" compreende as leis, os tratados e as convenções internacionais, os decretos e as normas complementares que versem, no todo ou em parte, sobre tributos e relações jurídicas a eles pertinentes.
+
+**LC × LO:** <mark>não há hierarquia</mark> entre elas — só reserva de temas (STF). **MP** institui tributo (art. 62, §2º); MP e lei delegada <mark>não</mark> tratam de matéria de LC. **Decreto regulamentar** (não inova) × **autônomo** (não pode tratar de tributário); ⚠️ os decretos **não são normas complementares** (art. 100). *(Resumo Legislação Tributária, p. 5–6, 14–22)*
+
+> [!quote]- Texto literal: CTN, art. 99 (Resumo Legislação Tributária, p. 21)
+> Art. 99. O conteúdo e o alcance dos decretos restringem-se aos das leis em função das quais sejam expedidos, determinados com observância das regras de interpretação estabelecidas nesta Lei.
+
+**Tratados (art. 98):** 5 etapas (negociação/assinatura → decreto legislativo → ratificação → decreto de promulgação → publicação); <mark>paridade normativa com LO</mark> (ADI 1.480-MC); não trata de matéria de LC; resolução por critérios cronológico + especialidade. ⚠️ prazo de pagamento **não integra o art. 97** (RE 195.218). *(Resumo Legislação Tributária, p. 17–21, 69–70)*
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Dos Princípios Gerais (Sistema Tributário Nacional, arts. 145 a 149-B da CF/1988)]]: as 3 funções da LC.
+> - [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]]: o art. 97 e a legalidade.
+
 ### VIGÊNCIA DA LEGISLAÇÃO TRIBUTÁRIA(arts. 101 a 106 do CTN);
 - [x] status [dom:: 3] [peso:: 3] [prova:: 2] ✅ 2026-09-18
 tec resumo:
@@ -1040,6 +1383,20 @@ tec resumo:
 > - [[2026-09-17 Direito Tributário]]: errou em 17/09 (Vigência 1/3), nos arts. 144 e 106.
 
 
+### Vigência, eficácia e art. 106
+
+> *(Resumo Legislação Tributária, p. 31–46)*
+
+**Art. 101:** a vigência da legislação tributária segue as regras gerais (LINDB): <mark>45 dias</mark> no País (3 meses no exterior) na omissão da lei, salvo disposição em contrário. ⚠️ não confundir 45 dias (LINDB) com 90 dias (noventena) nem com 3 meses (exterior). *(Resumo Legislação Tributária, p. 31–32)*
+
+**Vigência × eficácia:** (1) vigente e eficaz; (2) vigente mas ineficaz (anterioridade/noventena); (3) revogada mas ainda eficaz (ultratividade do art. 144). A <mark>vacatio</mark> é o intervalo publicação → vigência. *(Resumo Legislação Tributária, p. 32–36)*
+
+**Art. 106 (retroatividade):** a lei <mark>interpretativa</mark> (autêntica) retroage à data da lei interpretada, não inova, não afeta coisa julgada; "não definitivamente julgado" = só Judiciário (RE 95.900); ⚠️ multa punitiva **e moratória** retroagem; <mark>juros não são penalidade</mark> (REsp 294.740); Direito Tributário Penal ≠ Penal Tributário. *(Resumo Legislação Tributária, p. 43–46)*
+
+> [!info]- Ponte
+> - [[2026-09-17 Direito Tributário]]: errou em 17/09 nos arts. 144/106.
+> - [[P2 - Direito Tributário#Anterioridade — CTN × CF (art. 104 × CF 150, III)]]: o art. 104 e a anterioridade.
+
 ### Interpretação e Integração da Legislação Tributária (arts. 107 a 112 do CTN);
 - [x] status [dom:: 2] [peso:: 3] [prova:: 2] ✅ 2026-09-14
 Tec resumo : (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/591?indice=1&materia=589).
@@ -1110,7 +1467,51 @@ Tec resumo : (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/591?ind
 > - [[2026-09-17 Direito Tributário]] e [[2026-09-18 Direito Tributário]]: errou em Interpretação e Integração em 17/09 (3/6) e 18/09 (1/3).
 
 
+### Interpretação, integração e a solução de consulta (LC 236/2026)
+
+> *(Resumo Legislação Tributária, p. 51–60)*
+
+**Art. 107, §§1º a 3º (LC 236/2026):** a resolução de dúvidas sobre legislação tributária/aduaneira se dá por <mark>processo de solução de consulta</mark> ou <mark>pareceres jurídicos</mark>; ambos têm <mark>efeito vinculante restrito ao órgão emissor</mark> (§2º); a solução produz efeitos <mark>exclusivamente em relação ao consulente</mark> (§3º) — sem prejuízo da vinculação da interpretação no órgão. ⚠️ a banca troca "vincula toda a Administração" por "só o órgão emissor", e "efeito do consulente" por "interpretação vinculante". *(Resumo Legislação Tributária, p. 59–60)*
+
+> [!quote]- Texto literal: CTN, art. 107, §§1º a 3º (Resumo Legislação Tributária, p. 59–60)
+> § 1º A resolução de dúvidas acerca da legislação tributária e aduaneira e a fixação de sua interpretação e aplicação serão efetuadas por meio do processo administrativo de solução de consulta ou por pareceres jurídicos, conforme o caso, nos termos da legislação específica.
+> § 2º A solução de consulta e os pareceres jurídicos terão efeitos vinculantes restritos, em cada caso, ao âmbito do órgão que os houver emitido.
+> § 3º A solução da consulta produzirá efeitos exclusivamente em relação ao consulente, sem prejuízo da vinculação da interpretação nela fixada no âmbito do órgão emissor, nos termos do § 2º deste artigo.
+
+**Classificações da interpretação:** quanto à fonte (autêntica/judicial/administrativa/doutrinária), ao modo (gramatical, sistemática, histórica, teleológica — sem hierarquia) e aos efeitos (extensiva/restritiva/declaratória). **Art. 111:** interpreta-se literalmente a exclusão (isenção/anistia — art. 175); mas a literalidade <mark>não impede</mark> ponderação lógico-sistemática (REsp 192.531). **Art. 112:** em dúvida, aplica-se a interpretação mais favorável ao acusado (in dubio pro reo restrito a infrações/penalidades). **Arts. 109/110:** conceitos de direito privado não alteram competência (a contrario sensu, conceitos não usados pela CF podem ser alterados). *(Resumo Legislação Tributária, p. 51–59)*
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Isenção (arts. 175 a 179)]]: o art. 111 e a exclusão.
+> - [[P2 - Direito Tributário#Processo Administrativo Fiscal (arts. 208-A a 208-J do CTN)]]: o bloco LC 236/2026 do PAF.
+
 ## Obrigação Tributária.
+
+### Obrigação principal e acessória: multas, fato gerador e capacidade
+
+> *(Resumo Obrigação Tributária, p. 9–38)*
+
+**Art. 113-A (LC 236/2026) — limites de multa:** as penalidades por descumprimento de obrigações principais/acessórias observam razoabilidade e proporcionalidade, com tetos: <mark>75%</mark> (regra), <mark>100%</mark> (dolo: fraude, sonegação, conluio), <mark>150%</mark> (reincidência). ⚠️ não se aplicam às multas <mark>isoladas desvinculadas de crédito</mark> (ex.: multa fixa de R$ 500,00). *(Resumo Obrigação Tributária, p. 9–10)*
+
+> [!quote]- Texto literal: CTN, art. 113-A, caput (Resumo Obrigação Tributária, p. 9)
+> Art. 113-A. As penalidades cominadas pela legislação em razão do descumprimento de obrigações tributárias principais e acessórias deverão observar o princípio da razoabilidade e guardar relação de proporcionalidade com a infração praticada pelo sujeito passivo.
+
+**Fato gerador — sinônimos e classificação:** hipótese de incidência = FG *in abstrato*; fato gerador = *in concreto* (subsunção). Quanto ao momento: <mark>instantâneo</mark> (IPI na saída), <mark>continuado</mark> (IPTU, 1º/jan), <mark>complexivo/periódico</mark> (IR, 31/12). **Aspectos da HI:** material, espacial, temporal, pessoal e quantitativo. *(Resumo Obrigação Tributária, p. 11–13)*
+
+**Arts. 114–118:** FG da obrigação principal definido em <mark>lei ou MP</mark> (art. 114); obrigação acessória pode vir de decreto/norma complementar (art. 115, REsp 724.779); situação <mark>de fato</mark> × <mark>jurídica</mark> (art. 116); **art. 118** (*pecunia non olet*) — abstrai-se da validade jurídica (HC 77.530; REsp 984.607). **Presunções de ocorrência do FG:** humana, legal (relativa/absoluta) e ficção jurídica. *(Resumo Obrigação Tributária, p. 14–22)*
+
+**Capacidade tributária passiva (art. 126):** independe da <mark>capacidade civil</mark>, de medidas que privem/limitem o exercício de atividades e da <mark>regular constituição</mark> da PJ. ⚠️ preso, interditado, menor e PJ irregular têm capacidade passiva. *(Resumo Obrigação Tributária, p. 37–38)*
+
+> [!quote]- Texto literal: CTN, art. 126 (Resumo Obrigação Tributária, p. 37)
+> Art. 126. A capacidade tributária passiva independe:
+> I – da capacidade civil das pessoas naturais;
+> II – de achar-se a pessoa natural sujeita a medidas que importem privação ou limitação do exercício de atividades civis, comerciais ou profissionais, ou da administração direta de seus bens ou negócios;
+> III – de estar a pessoa jurídica regularmente constituída, bastando que configure uma unidade econômica ou profissional.
+
+**Art. 127-A (LC 236/2026) — DTE:** as intimações dos atos do processo podem ser feitas por <mark>Domicílio Tributário Eletrônico (DTE)</mark>, inclusive de procurador, nos termos da lei de cada ente. ⚠️ é <mark>facultativa</mark> (não obrigatória em todos os casos). *(Resumo Obrigação Tributária, p. 55)*
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Sujeito Passivo]]: contribuinte × responsável (art. 121) e a solidariedade (arts. 124/125).
+> - [[P2 - Direito Tributário#Processo Administrativo Fiscal (arts. 208-A a 208-J do CTN)]]: o bloco LC 236/2026 do PAF.
 
 ### Fato Gerador (arts. 114 a 118 do CTN)
 - [x] status [dom:: 2] [peso:: 3] [prova:: 6] ✅ 2026-09-14
@@ -1371,7 +1772,7 @@ VII - os sócios, no caso de liquidação de sociedade de pessoas.
 
 **Jurisprudência (Resumo VINTEUM D. Tributário)**
 - **Súmula STJ 430:** o inadimplemento da obrigação tributária pela sociedade <mark>não gera, por si só, responsabilidade solidária do sócio-gerente</mark>. **Súmula STJ 435:** presume-se **dissolvida irregularmente** a empresa que deixa de funcionar no domicílio fiscal, sem comunicar os órgãos competentes, o que legitima o redirecionamento da execução fiscal ao sócio-gerente. — *Resumo Jurisp. Trib., p. 19*
-- A responsabilidade pelos débitos que recaem sobre o **bem imóvel** arrematado é do arrematante <mark>havendo expressa menção no edital</mark> da hasta pública (STJ, 2ª T., AgInt no REsp 1.921.489/RJ, 28/2/2023, Info 767). — *Resumo Jurisp. Trib., p. 23*
+- A responsabilidade pelos débitos tributários que recaem sobre o **bem imóvel** arrematado **não** é do arrematante: pelo art. 130, parágrafo único, do CTN, os débitos **sub-rogam-se no preço** da arrematação, sendo <mark>inválida</mark> cláusula de edital que transfira essa responsabilidade ao arrematante (STJ, 1ª Seção, **Tema 1.134**, Rel. Min. Teodoro Silva Santos, julgado em 30/10/2024, com modulação: a tese vale para os leilões cujos editais tenham sido divulgados após o julgamento). ⚠️ *Corrige o entendimento anterior (Info 767), que admitia a transferência por menção no edital.* — *Resumo Jurisp. Trib., p. 23*
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q64 (gab. E · preliminar)
 > **Trecho usado:** "o inadimplemento da obrigação tributária pela sociedade não gera, por si só, responsabilidade solidária do sócio-gerente"
@@ -1498,6 +1899,33 @@ VII - os sócios, no caso de liquidação de sociedade de pessoas.
 > **Trecho usado:** "Art. 128. Sem prejuízo do disposto neste capítulo, a lei pode atribuir de modo expresso a responsabilidade pelo crédito tributário a terceira pessoa, vinculada ao"
 > **Como cobrou:** literalidade — a certa diz: "lei ordinária pode atribuir, de modo expresso, a terceira pessoa, desde que vinculada ao fato gerador da respectiva obrigação, a responsabilidade pelo crédito tributário, excluindo …"
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q10]]
+
+### Sucessão empresarial, denúncia espontânea e responsabilidade do sócio
+
+> *(Resumo Responsabilidade Tributária, p. 5–59)*
+
+**Art. 132 (sucessão empresarial):** a PJ resultante de <mark>fusão, transformação ou incorporação</mark> responde pelos tributos devidos até a data do ato. ⚠️ a <mark>cisão</mark> não está no CTN, mas equipara-se por jurisprudência (REsp 852.972; Lei 6.404/76, art. 229); o § único alcança a <mark>extinção</mark> com sócio remanescente/espólio. *(Resumo Responsabilidade Tributária, p. 27–30)*
+
+> [!quote]- Texto literal: CTN, art. 132 (Resumo Responsabilidade Tributária, p. 27)
+> Art. 132. A pessoa jurídica de direito privado que resultar de fusão, transformação ou incorporação de outra ou em outra é responsável pelos tributos devidos até à data do ato pelas pessoas jurídicas de direito privado fusionadas, transformadas ou incorporadas.
+
+**Súmula STJ 554:** na sucessão, a sucessora responde por tributos **e** multas moratórias **e** punitivas (FG até a sucessão). *(Resumo Responsabilidade Tributária, p. 30)*
+
+> [!quote]- Texto literal: Súmula STJ 554 (Resumo Responsabilidade Tributária, p. 30)
+> Na hipótese de sucessão empresarial, a responsabilidade da sucessora abrange não apenas os tributos devidos pela sucedida, mas também as multas moratórias ou punitivas referentes a fatos geradores ocorridos até a data da sucessão.
+
+**Responsabilidade do sócio (art. 135):** **Temas 962/981** (sócio que saiu antes da dissolução irregular não responde; quem administrava na data da dissolução responde); **Tema 444** (prazo de 5 anos para redirecionamento, da citação da PJ ou do ato inequívoco); **Tema 13/STF** (Lei 8.620/93 inconstitucional) e **Tema 103/STJ** (ônus da prova do sócio quando o nome consta da CDA). ⚠️ art. 134: a letra diz "solidária" mas é <mark>subsidiária</mark> (benefício de ordem). *(Resumo Responsabilidade Tributária, p. 38–44)*
+
+**Denúncia espontânea (art. 138, redação LC 236/2026):** exclui a responsabilidade <mark>inclusive quanto à multa de mora</mark> (incorporou o REsp 774.058); deve ser feita <mark>antes de qualquer procedimento fiscalizatório</mark> (não basta antes da notificação), acompanhada do pagamento do tributo e juros. ⚠️ **Tema 101:** <mark>parcelamento ≠ pagamento</mark> (não gera denúncia); a denúncia <mark>não alcança obrigações acessórias</mark>. Aplica-se, em regra, aos tributos por <mark>homologação</mark>. *(Resumo Responsabilidade Tributária, p. 55–57)*
+
+> [!quote]- Texto literal: CTN, art. 138 (redação LC 236/2026) (Resumo Responsabilidade Tributária, p. 55)
+> Art. 138. A responsabilidade é excluída, inclusive em relação à multa de mora, pela denúncia espontânea da infração, acompanhada, se for o caso, do pagamento do tributo devido e dos juros de mora, ou do depósito da importância arbitrada pela autoridade administrativa, quando o montante do tributo dependa de apuração.
+
+**Distinções que a banca cobra:** denúncia espontânea (afasta multa, com pagamento) × anistia (perdão da infração, art. 180) × remissão (perdão do crédito já constituído, art. 172); Direito Tributário Penal × Penal Tributário — <mark>SV 24</mark>: crime material só após o lançamento definitivo. *(Resumo Responsabilidade Tributária, p. 57–59)*
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Sujeito Passivo]]: a solidariedade (arts. 124/125) e o art. 129.
+> - [[P2 - Direito Tributário#Anistia (arts. 180 a 182)]] e [[P2 - Direito Tributário#Outras modalidades (arts. 156, 170 a 172)]]: anistia × remissão.
 
 
 # Bloco C:   
@@ -1646,6 +2074,41 @@ O **art. 144** (lei aplicável ao lançamento) está transcrito na seção de Vi
 > **Como cobrou:** conceito — a certa diz: "deverá proceder ao lançamento de ofício do valor integral do ICMS devido na operação, pois o pagamento antecipado não extinguiu definitivamente o crédito tributário, computando …"
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q33]]
 
+### Constituição do crédito e lançamento (LC 236/2026)
+
+> *(Resumo Crédito Tributário — Constituição, p. 3–38)*
+
+**Arts. 139/140:** o crédito decorre da obrigação principal e tem a <mark>mesma natureza</mark>; as modificações no crédito (extensão, garantias, exigibilidade) <mark>não afetam</mark> a obrigação que o originou. O lançamento confere <mark>liquidez</mark> (valor), <mark>certeza</mark> (existência) e <mark>exigibilidade</mark>. *(Resumo Crédito Tributário, p. 3–4)*
+
+> [!quote]- Texto literal: CTN, art. 139 (Resumo Crédito Tributário, p. 3)
+> Art. 139. O crédito tributário decorre da obrigação principal e tem a mesma natureza desta.
+
+**Art. 142, §§2º-3º (LC 236/2026):** no lançamento para <mark>prevenir a decadência</mark> de crédito com exigibilidade suspensa (art. 151, II, IV e V), <mark>não se comina multa</mark> de ofício nem de mora — só se a suspensão ocorreu <mark>antes do início do procedimento de ofício</mark>. ⚠️ a suspensão não impede o lançamento (só afasta as multas). *(Resumo Crédito Tributário, p. 7–8)*
+
+> [!quote]- Texto literal: CTN, art. 142, §2º (Resumo Crédito Tributário, p. 7)
+> § 2º No lançamento destinado a prevenir a decadência de crédito tributário cuja exigibilidade houver sido suspensa na forma dos incisos II, IV e V do caput do art. 151 desta Lei, não será cominada multa de ofício ou multa de mora a ele relativo.
+
+**Art. 143:** valor em moeda estrangeira converte-se ao câmbio do dia da <mark>ocorrência do fato gerador</mark> (salvo lei). **Art. 146 (redação LC 236/2026):** a mudança de <mark>critério jurídico</mark> (de ofício, decisão administrativa/judicial ou <mark>sentença arbitral</mark>) só vale para FG <mark>posterior</mark>, em relação ao mesmo sujeito passivo. ⚠️ <mark>erro de fato</mark> pode ser corrigido (art. 149, VIII); <mark>erro de direito</mark> não (Súm. 227 TFR). *(Resumo Crédito Tributário, p. 13, 25–28)*
+
+> [!quote]- Texto literal: CTN, art. 146 (redação LC 236/2026) (Resumo Crédito Tributário, p. 25)
+> Art. 146. A modificação introduzida, de ofício ou em consequência de decisão administrativa ou judicial ou sentença arbitral proferida no âmbito da arbitragem especial tributária e aduaneira, nos critérios jurídicos adotados pela autoridade administrativa no exercício do lançamento somente pode ser efetivada, em relação a um mesmo sujeito passivo, quanto a fato gerador ocorrido posteriormente à sua introdução.
+
+**Art. 149 (rol completo, 9 incisos):** o lançamento é revisto de ofício, entre outros, quando a lei determina (I), quando a declaração omite/inexata (II), quando deva ser apreciado fato não conhecido (VIII) e quando se comprove fraude/dolo/omissão (VII). ⚠️ <mark>Súmula 431/STJ:</mark> é ilegal o ICMS por <mark>pauta fiscal</mark>; o arbitramento (art. 148) <mark>não é modalidade</mark> de lançamento e não é punitivo. IRPF é <mark>homologação</mark>, não declaração. *(Resumo Crédito Tributário, p. 23–24, 34, 38)*
+
+> [!quote]- Texto literal: Súmula STJ 431 (Resumo Crédito Tributário, p. 38)
+> É ilegal a cobrança de ICMS com base no valor da mercadoria submetido ao regime de pauta fiscal.
+
+**Art. 150, §§5º-6º (LC 236/2026):** com <mark>dolo, fraude ou simulação</mark>, o prazo decadencial conta-se na forma do <mark>art. 173, I</mark> (§5º); com <mark>pagamento parcial</mark>, conta-se da <mark>ocorrência do fato gerador</mark> (§6º). **Art. 142, §§5º-10 (dosimetria de multa):** redução gradativa (50/40/30/20; conformidade 60/50/40/30), com teto do art. 113-A (75/100/150); ⚠️ o <mark>devedor contumaz</mark> fica excluído (§6º); o art. 211-A dá <mark>2 anos</mark> para E/DF/M se adaptarem. *(Resumo Crédito Tributário, p. 14–17, 36)*
+
+> [!quote]- Texto literal: CTN, art. 150, §§5º e 6º (Resumo Crédito Tributário, p. 36)
+> § 5º No caso de dolo, fraude ou simulação, o prazo previsto no § 4º deste artigo é contado na forma do inciso I do caput do art. 173 desta Lei.
+> § 6º No caso de pagamento parcial do tributo sujeito a lançamento por homologação, o prazo decadencial é contado da ocorrência do fato gerador.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Suspensão do Crédito tributário]]: o art. 151 (exigibilidade suspensa).
+> - [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]]: o art. 173, I.
+> - [[P2 - Direito Tributário#Processo Administrativo Fiscal (arts. 208-A a 208-J do CTN)]]: o art. 208-G (precedente vinculante) e o bloco LC 236.
+
 
 ### Suspensão do Crédito tributário 
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 4]
@@ -1675,6 +2138,30 @@ O **art. 144** (lei aplicável ao lançamento) está transcrito na seção de Vi
 > **O padrão:** duas provas do IBAM 2026 (Bragança Q35 e Guarulhos Q110) usam o parcelamento como exemplo de suspensão da exigibilidade. (padrão de 2 provas da mesma banca)
 > **A armadilha:** Guarulhos Q110 (E): "Depósito do montante integral, pagamento e parcelamento", com o parcelamento no lugar da causa de extinção; (A) e (C) embaralham a ordem suspensão, exclusão, extinção.
 > **Como resolver:** art. 151: moratória, depósito do montante integral, reclamações e recursos administrativos, liminar em mandado de segurança, liminar ou tutela antecipada em outras ações e parcelamento suspendem a exigibilidade; não extinguem o crédito.
+
+### Art. 151 atualizado (LC 236/2026), parcelamento e depósito
+
+> *(Resumo Suspensão do Crédito Tributário, p. 4–41)*
+
+**Rol do art. 151 (LC 236/2026 — de 6 para <mark>10 causas</mark>):** I moratória; II depósito do montante integral; III <mark>impugnações, recursos e manifestação de inconformidade</mark> (a LC trocou "reclamações"); IV liminar em MS; V <mark>tutela provisória</mark> (trocou "antecipada"); VI parcelamento; <mark>VII arbitragem especial tributária e aduaneira</mark>; <mark>VIII transação proposta aceita</mark>; <mark>IX acordo de mediação</mark>; <mark>X seguro garantia/carta de fiança aceitos em execução fiscal</mark>. ⚠️ a suspensão <mark>não dispensa obrigações acessórias</mark> (§1º); antes do lançamento, o que se suspende é a exigibilidade, <mark>não o dever de lançar</mark>. *(Resumo Suspensão, p. 4–5, 25–31)*
+
+> [!quote]- Texto literal: CTN, art. 151, VII e X (Resumo Suspensão, p. 26, 31)
+> VII – a instituição da arbitragem especial tributária e aduaneira, nos termos da legislação específica;
+> X – a aceitação, pelo credor, nos termos da regulamentação estabelecida pelos órgãos de cobrança judicial dos créditos tributários, de apólice de seguro garantia ou de carta de fiança bancária oferecidas em execução fiscal, inclusive quando convencionadas por meio de negócio jurídico processual, enquanto estiverem em conformidade com as normas que regem sua aceitação e enquanto não caracterizada hipótese de sinistro.
+
+**Parcelamento (art. 155-A):** concedido na forma e condição de <mark>lei específica</mark>; salvo disposição de lei, <mark>não exclui juros e multas</mark>; a moratória é subsidiária (§2º); recuperação judicial (§§3º-4º, prazo não inferior à lei federal). ⚠️ **Súm. 653** (parcelamento interrompe a prescrição); **Tema 375** (confissão de dívida); ⚠️ parcelamento <mark>≠ denúncia espontânea</mark> (Tema 101) e ≠ moratória parcelada. *(Resumo Suspensão, p. 13–16, 40–41)*
+
+> [!quote]- Texto literal: CTN, art. 155-A, caput (Resumo Suspensão, p. 14)
+> Art. 155-A. O parcelamento será concedido na forma e condição estabelecidas em lei específica.
+
+**Manifestação de inconformidade (art. 151, III):** instrumento da Lei 9.430/96, art. 74, §9º (não homologação de compensação). ⚠️ **SV 21** e **Súm. STJ 373:** é inconstitucional/ilegítimo exigir <mark>depósito prévio</mark> para recurso administrativo. *(Resumo Suspensão, p. 16–17)*
+
+**Depósito do montante integral:** direito subjetivo do contribuinte; na via <mark>judicial</mark> suspende a exigibilidade; na via <mark>administrativa</mark> só evita <mark>juros de mora</mark> (a impugnação já suspende). ⚠️ **Tema 378:** fiança bancária <mark>não se equipara</mark> ao depósito; a extinção do feito sem mérito → <mark>conversão em renda</mark> (REsp 901.052); depósito = recolhimento → lançamento tácito, sem decadência (EREsp 767.328). *(Resumo Suspensão, p. 19–23)*
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Extinção do Crédito tributário]]: as novas causas VII-X também extinguem (art. 156, III, XII, XIII).
+> - [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]]: a interrupção da prescrição (art. 174, §1º, V/VI).
+> - [[P2 - Direito Tributário#Processo Administrativo Fiscal (arts. 208-A a 208-J do CTN)]]: o art. 208-C (impugnação).
 
 #### Moratória (arts. 152 a 155)
 
@@ -1809,6 +2296,31 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 > **Trecho usado:** "Condição: consulta formulada dentro do prazo legal para pagamento do crédito. Não existe marco "antes do fato gerador" nem "antes do auto de infração"."
 > **Como cobrou:** literalidade — a certa diz: "incidirão juros de mora ou penalidade pecuniária, nem se aplicará qualquer medida de garantia prevista no CTN, ou em leis tributárias, desde que a consulta …"
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q1]]
+
+
+### Extinção: arbitragem, mediação, indébito e prescrição (LC 236/2026)
+
+> *(Resumo Extinção do Crédito Tributário, p. 3–61)*
+
+**Novas causas extintivas (art. 156, XII e XIII):** a <mark>sentença arbitral favorável transitada em julgado</mark> e o <mark>cumprimento do acordo de mediação</mark>. ⚠️ a mera instituição da arbitragem/mediação só <mark>suspende</mark> (art. 151, VII/IX); a extinção depende da sentença ou do cumprimento. A transação, a mediação e a arbitragem <mark>não caracterizam renúncia de receita</mark> (art. 171-C — LRF, art. 14). *(Resumo Extinção, p. 3, 77–81)*
+
+> [!quote]- Texto literal: CTN, art. 171-A e 171-C (Resumo Extinção, p. 77–81)
+> Art. 171-A. Lei especial autorizará a arbitragem especial tributária e aduaneira, com vistas a promover a solução de controvérsias e a resolução do contencioso tributário e aduaneiro administrativo e judicial.
+> Art. 171-C. A transação, a mediação e a arbitragem especial tributária e aduaneira não caracterizam renúncia de receita para fins do disposto no art. 14 da Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal).
+
+**Art. 161, §3º (LC 236/2026):** liminar/tutela <mark>interrompe a multa de mora</mark> da concessão até 30 dias após a publicação da decisão que considerar o tributo devido — não alcança juros nem é suspensão. **Art. 165-A (LC 236/2026):** os indébitos são atualizados pelos <mark>mesmos índices</mark> dos créditos do ente (Temas 1.062 e 1.217: E/M não excedem a União). **Art. 168, §§2º-3º (LC 236/2026):** prazo de 5 anos para <mark>habilitação do indébito</mark>, contado da <mark>certificação do trânsito em julgado</mark>. *(Resumo Extinção, p. 10, 22, 25–26)*
+
+> [!quote]- Texto literal: CTN, art. 165-A (Resumo Extinção, p. 22)
+> Art. 165-A. Os indébitos tributários serão atualizados pelos mesmos índices de atualização dos créditos tributários da União, dos Estados, do Distrito Federal e dos Municípios, conforme o caso.
+
+**Art. 174, §1º — de 4 para <mark>9 causas de interrupção</mark> (LC 236/2026):** além do despacho do juiz que ordena a citação, do protesto judicial e do ato judicial de constituição em mora, acrescem: mediação (V), arbitragem (VI), <mark>sentença de extinção por não localização/ausência de bens</mark> (VII — só se a prescrição intercorrente ainda não começou), <mark>informação do crédito na falência/liquidação</mark> (VIII), <mark>ato inicial da execução fiscal extrajudicial</mark> (IX). O §3º: a prescrição interrompida <mark>recomeça</mark> do ato interruptivo ou do último ato do processo. ⚠️ interrupção <mark>devolve o prazo</mark> (≠ suspensão, que só paralisa). *(Resumo Extinção, p. 41–49)*
+
+**Jurisprudência da prescrição:** **Súm. 622** (notificação do auto cessa a decadência); **Tema 903** (IPVA); **Tema 980** (IPTU — prescrição no dia seguinte ao vencimento); **Súm. 653** (parcelamento, mesmo indeferido, interrompe); **Tema 980** (parcelamento de ofício não); **Súm. 314** (intercorrente 1+5) e **Tema 390** (art. 40 LEF constitucional). *(Resumo Extinção, p. 37–53)*
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Suspensão do Crédito tributário]]: o art. 151 (VII-IX suspendem antes de extinguir).
+> - [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]]: o art. 174 e o art. 150, §§5º-6º.
+> - [[P2 - Direito Tributário#1. Introdução à Execução Fiscal]]: a LEF (art. 40) e a prescrição intercorrente.
 
 #### Pagamento (arts. 158 a 164)
 
@@ -2083,6 +2595,24 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 
 *(CTN comentado, Guruja, p. 75–78)*
 
+### Isenção e anistia: regional, individual e revogação
+
+> *(Resumo Exclusão do Crédito Tributário, p. 5–29)*
+
+**Isenção regional (art. 176, § único):** a isenção pode ser <mark>restrita a região</mark> do território do ente, por condições peculiares. **Isenção individual (art. 179):** efetivada por <mark>despacho</mark>; se não renovada, os efeitos <mark>cessam no 1º dia do período seguinte</mark> (§1º). *(Resumo Exclusão, p. 5–7)*
+
+> [!quote]- Texto literal: CTN, art. 179 (Resumo Exclusão, p. 6)
+> Art. 179. A isenção, quando não concedida em caráter geral, é efetivada, em cada caso, por despacho da autoridade administrativa, em requerimento com o qual o interessado faça prova do preenchimento das condições e do cumprimento dos requisitos previstos em lei ou contrato para sua concessão.
+
+**MARIPA:** à isenção e à anistia <mark>individuais</mark> aplicam-se as regras da moratória individual (art. 179, §2º, e art. 182, § único → art. 155) — a individual <mark>não gera direito adquirido</mark>. **Anistia × remissão:** a anistia perdoa a <mark>infração</mark> (penalidade ainda não lançada); já constituída → <mark>remissão</mark> (art. 172); o que decide é o <mark>objeto perdoado</mark>. *(Resumo Exclusão, p. 7–25)*
+
+**Revogação de isenção = majoração indireta:** sujeita à <mark>anterioridade geral + nonagesimal</mark> (RE 564.225), não só ao art. 104, III. ⚠️ isenção <mark>autônoma</mark> (do ente competente) × <mark>heterônoma</mark> (vedada, art. 151, III). *(Resumo Exclusão, p. 16–29)*
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Moratória (arts. 152 a 155)]]: o art. 155 (MARIPA).
+> - [[P2 - Direito Tributário#Outras modalidades (arts. 156, 170 a 172)]]: a remissão (art. 172).
+> - [[P2 - Direito Tributário#Anterioridade — CTN × CF (art. 104 × CF 150, III)]]: o art. 104, III (revogação de isenção).
+
 #### Isenção (arts. 175 a 179)
 
 | Aspecto | Regra |
@@ -2179,7 +2709,7 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 *(CTN comentado, Guruja, p. 79–82)*
 
 - **Art. 183:** a natureza das garantias **não altera** a natureza do crédito nem da obrigação: a obrigação nasce da lei e do fato gerador; a garantia vem depois (ou em paralelo) para assegurar o pagamento.
-- **Universalidade patrimonial (art. 184):** todo o patrimônio (bens e rendas) responde pela dívida, inclusive bens com ônus real ou com cláusula de impenhorabilidade ou inalienabilidade. **Exceção:** bens e rendas que a lei declare **absolutamente impenhoráveis** (ex.: bem de família, salários, conforme Lei 8.009/90 e CPC).
+- **Universalidade patrimonial (art. 184):** todo o patrimônio (bens e rendas) responde pela dívida, inclusive bens com ônus real ou com cláusula de impenhorabilidade ou inalienabilidade. **Exceção:** bens e rendas que a lei declare **absolutamente impenhoráveis** (salários, etc.). ⚠️ O **bem de família é penhorável** por tributos incidentes sobre o **próprio imóvel** (Lei 8.009/90, art. 3º, IV) — não é proteção absoluta contra dívida de IPTU/ITR do imóvel.
 
 **Ordem na falência (art. 186):**
 
@@ -2235,9 +2765,60 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#2.7. ADPF 357: O Concurso de Preferência Entre os Entes Políticos]]: a ADPF 357 desenvolvida na imersão de Processo Tributário.
 
+### Garantias e privilégios: fraude à execução e ordem na falência
+
+> *(Resumo Garantias e Privilégios, p. 4–27)*
+
+**Art. 183:** as garantias do CTN são <mark>exemplificativas</mark>; outras exigem previsão <mark>expressa</mark> em lei (nunca implícita). **Art. 184:** a garantia é a <mark>totalidade dos bens</mark>; o bem de família é <mark>penhorável</mark> para tributos do próprio imóvel (Lei 8.009/90, art. 3º, IV); só a impenhorabilidade <mark>legal e absoluta</mark> afasta. *(Resumo Garantias, p. 4–8)*
+
+**Art. 185 (presunção de fraude):** presume-se fraudulenta a alienação/oneração por sujeito passivo em débito, por crédito <mark>regularmente inscrito em dívida ativa</mark>. ⚠️ o marco é a <mark>inscrição em DA</mark> (não lançamento/citação/penhora); presunção <mark>absoluta</mark> (Tema 290), ressalvada a reserva de bens suficientes. *(Resumo Garantias, p. 8–10)*
+
+> [!quote]- Texto literal: CTN, art. 185 (Resumo Garantias, p. 8)
+> Art. 185. Presume-se fraudulenta a alienação ou oneração de bens ou rendas, ou seu começo, por sujeito passivo em débito para com a Fazenda Pública, por crédito tributário regularmente inscrito como dívida ativa.
+
+**Art. 185-A, §§1º-2º:** a indisponibilidade limita-se ao <mark>valor da dívida</mark>, com levantamento do excedente (§1º); relação discriminada ao juízo (§2º). ⚠️ a indisponibilidade (185-A) ≠ penhora online (Bacen Jud). *(Resumo Garantias, p. 12–13)*
+
+**Ordem na falência:** **art. 188** — são <mark>extraconcursais</mark> os créditos tributários de FG <mark>no curso</mark> da falência (preferem aos concursais); **art. 186, II** — o crédito trabalhista e por acidentes do trabalho prefere até <mark>150 salários mínimos por credor</mark> (Lei 11.101/05), limite que <mark>não se aplica a acidente de trabalho</mark>. **Importâncias passíveis de restituição** preferem ao tributo: adiantamento de câmbio (Súm. 307/STJ) e contribuições previdenciárias descontadas e não repassadas (Súm. 417/STF). *(Resumo Garantias, p. 15–17)*
+
+> [!quote]- Texto literal: CTN, art. 188 (Resumo Garantias, p. 15)
+> Art. 188. São extraconcursais os créditos tributários decorrentes de fatos geradores ocorridos no curso do processo de falência.
+
+**Inventário e liquidação (arts. 189/190):** pagam-se preferencialmente os créditos tributários vencidos/vincendos exigíveis no decurso do inventário/arrolamento (189) ou da liquidação judicial/voluntária (190). **Prova de quitação (arts. 191–193):** a extinção das obrigações do falido exige quitação de <mark>todos</mark> os tributos (191); partilha/adjudicação exige quitação dos tributos do <mark>espólio</mark> (192); contrato/licitação exige quitação só dos tributos <mark>da Fazenda interessada</mark> relativos à atividade (193). *(Resumo Garantias, p. 20–27)*
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#2.6. Penhora Online na Execução Fiscal]]: o art. 185-A (caput) e a penhora online.
+> - [[P2 - Direito Tributário#Suspensão do Crédito tributário]]: o art. 151, X (seguro garantia/fiança em execução).
+> - [[P2 - Direito Tributário#Certidão Negativa (arts. 205 a 208 do CTN)]]: a prova de quitação (certidão).
+
 
 
 ## Administração Tributária;  
+
+### Fiscalização e Dívida Ativa (LC 236/2026)
+
+> *(Resumo Administração Tributária, p. 3–55)*
+
+**Art. 194-A (LC 236/2026):** o trânsito em julgado de decisão do STF/STJ com <mark>efeito vinculante</mark> vincula também a administração tributária; a Fazenda tem <mark>90 dias úteis</mark> para dar publicidade à orientação (parecer). ⚠️ não é qualquer decisão — exige definitiva, transitada em julgado e vinculante. **Art. 194, §2º:** a AT deve priorizar a <mark>autorregularização</mark> antes do auto de infração; ⚠️ <mark>não há</mark> procedimento nacional único nem afastamento automático de multa; <mark>≠ denúncia espontânea</mark> (art. 138). §3º: programas de <mark>conformidade</mark>. *(Resumo Administração, p. 3–8)*
+
+> [!quote]- Texto literal: CTN, art. 194-A (Resumo Administração, p. 4)
+> Art. 194-A. O trânsito em julgado da decisão definitiva do Supremo Tribunal Federal e do Superior Tribunal de Justiça com efeito vinculante no âmbito judicial vinculará também a administração tributária.
+
+**Art. 195:** o Fisco pode examinar livros/arquivos/documentos, limitado ao <mark>objeto da investigação</mark> (Súm. 439); conservação <mark>até a prescrição</mark> (não 5 nem 10 anos). **Art. 199:** assistência mútua e permuta de informações; a permuta com Estados estrangeiros é <mark>exclusiva da União</mark>. **Art. 199-A (LC 236):** compartilhamento, <mark>via convênio</mark>, de fiscalização/lançamento/cobrança e estrutura do PAF (não altera competências). **Art. 200:** força pública quando houver embaraço/desacato ou for necessária. *(Resumo Administração, p. 9–23)*
+
+> [!quote]- Texto literal: CTN, art. 199-A (Resumo Administração, p. 23)
+> Art. 199-A. As Fazendas Públicas da União, dos Estados, do Distrito Federal e dos Municípios poderão estabelecer entre si, mediante convênio, o compartilhamento das atividades de fiscalização, lançamento e cobrança de tributos e de sua estrutura destinada ao processo administrativo fiscal, com vistas à otimização do exercício de sua capacidade tributária.
+
+**Dívida Ativa (art. 201, LC 236/2026):** o §2º garante o <mark>controle de legalidade</mark> (certeza, liquidez e exigibilidade) — direito do contribuinte e dever da Fazenda, a qualquer tempo; o §3º fixa prazo de encaminhamento à inscrição: <mark>90 dias úteis</mark> (regra), <mark>até 120</mark> (maior conformidade), <mark>60</mark> (baixo recolhimento espontâneo). *(Resumo Administração, p. 25–26)*
+
+> [!quote]- Texto literal: CTN, art. 201, §3º (Resumo Administração, p. 26)
+> § 3º O órgão responsável pela constituição do crédito deve encaminhar todas as informações necessárias para a inscrição em dívida ativa e a cobrança, administrativa ou judicial, dos créditos de natureza tributária ou não tributária, definitivamente constituídos ou reconhecidos pelo sujeito passivo, no prazo máximo de 90 (noventa) dias úteis a partir de sua exigibilidade, podendo ser ampliado a até 120 (cento e vinte) dias úteis para contribuintes de maior índice de conformidade, e devendo ser reduzido para 60 (sessenta) dias úteis para aqueles com histórico de baixo recolhimento espontâneo, salvo disposição de lei em sentido contrário.
+
+**Art. 211-B (LC 236/2026):** <mark>União, DF, Estados e Municípios</mark> têm <mark>2 anos</mark> para atualizar a legislação e adotar, no mínimo, os arts. 208-A a 208-J; sem implementação, aplicam-se esses artigos. ⚠️ ≠ art. 211-A (que só fala em E/DF/M, p/ o art. 142, §5º). *(Resumo Administração, p. 55)*
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]]: os Temas 225 e 990 (acesso a dados bancários).
+> - [[P2 - Direito Tributário#1.2. Inscrição em Dívida Ativa e CDA]]: o art. 202/203/204 na imersão de Processo Tributário.
+> - [[P2 - Direito Tributário#Processo Administrativo Fiscal (arts. 208-A a 208-J do CTN)]]: o art. 208-G (precedente vinculante) e o 211-B.
 
 ### Fiscalização Tributária (arts. 194 a 200 do CTN)
 - [x] status [dom:: 3.5] [peso:: 3] [prova:: 2] ✅ 2026-10-13
@@ -3019,6 +3600,30 @@ As administrações tributárias da União, dos Estados, do DF e dos Municípios
 > - [[ERRO DIREITO TRIBUTÁRIO#27/09]]: errou em 27/09 duas questões deste heading: FGV/TCE-PA (art. 167, IV) e CEBRASPE/TCE-PR (art. 158, § 2º, art. 160 e a DRU).
 > - [[P2 - Reforma Tributária#Repartição das receitas tributárias (arts. 158 a 162)]]: o § 2º do art. 158 (IBS: 80/10/5/5) e o art. 159, II, com texto literal.
 
+
+### Repartição: IRRF, ICMS (EC 108/2020), FPM e não repartidos
+
+> *(Resumo Repartição de Receitas Tributárias, p. 4–21)*
+
+**IRRF 100% (arts. 157, I / 158, I):** pertence ao ente (E/DF/M) e suas autarquias/fundações o IRRF sobre rendimentos que pagarem. ⚠️ **Tema 1130:** "rendimentos pagos" alcança também <mark>PJ contratada</mark> para bens/serviços; **Súm. 447/STJ + Tema 193:** E/DF são partes legítimas na restituição. *(Resumo Repartição, p. 8–9)*
+
+> [!quote]- Texto literal: Tema 1130, tese (Resumo Repartição, p. 8)
+> Pertence ao Município, aos Estados e ao Distrito Federal a titularidade das receitas arrecadadas a título de imposto de renda retido na fonte incidente sobre valores pagos por eles, suas autarquias e fundações a pessoas físicas ou jurídicas contratadas para a prestação de bens ou serviços, conforme disposto nos arts. 158, I, e 157, I, da Constituição Federal.
+
+**Repartição direta × indireta:** sempre do ente maior para o menor; a <mark>União não recebe</mark>; o <mark>DF não reparte</mark> (art. 32 — não se divide em Municípios). ⚠️ **impostos NÃO repartidos:** municipais (IPTU, ISS, ITBI), ITCMD (estadual) e federais (II, IE, IGF, IEG). **Residuais:** 20% aos Estados e DF (art. 157, II). **CIDE-combustíveis:** único não-imposto repartido (art. 159, III — 29% aos E/DF; desses, <mark>25% = 7,25%</mark> aos Municípios); não autoaplicável. *(Resumo Repartição, p. 4–10)*
+
+**ICMS — EC 108/2020:** a parcela dos Municípios passou de 75/25 para <mark>65% (valor adicionado) / 35% (lei estadual)</mark>, com <mark>mínimo de 10 pontos</mark> por indicadores de educação. ⚠️ a banca troca 65/35 por 75/25. **Tema 1172:** o diferimento/postergação de ICMS (FOMENTAR/PRODUZIR) <mark>não viola</mark> o art. 158, IV, se preservado o repasse no ingresso efetivo. **Tema 653:** é constitucional a União conceder incentivos de IR/IPI mesmo reduzindo o FPE/FPM. *(Resumo Repartição, p. 12–14)*
+
+**CTN, art. 91 (FPM):** <mark>10% às Capitais</mark>, <mark>90% aos demais Municípios</mark>. **Art. 162:** divulgação até o último dia do mês subsequente. *(Resumo Repartição, p. 14, 21)*
+
+> [!quote]- Texto literal: CTN, art. 91 (Resumo Repartição, p. 14)
+> Art. 91. Do Fundo de Participação dos Municípios a que se refere o art. 86, serão atribuídos:
+> I – 10% (dez por cento) aos Municípios das Capitais dos Estados;
+> II – 90% (noventa por cento) aos demais Municípios do País.
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Da Repartição das Receitas Tributárias (arts. 157 a 162 da CF/1988)]]: o texto literal dos arts. 157 a 162.
+> - [[P2 - Reforma Tributária#Repartição das receitas tributárias (arts. 158 a 162)]]: a repartição do IBS (80/10/5/5).
 
 
 # Bloco D:   
@@ -4437,12 +5042,28 @@ Quadro: art. 17 da LC × art. 15 da Res. CGSN 140
 > **Como cobrou:** exceção — a certa diz: "continuará tendo o dever de pagar ICMS, pelas regras próprias deste imposto, caso importe mercadoria do exterior ou realize operação com determinados produtos, em que …"
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q43]]
 
+### Simples: retenção previdenciária e apuração do limite (LC 214/2025)
+
+> *(Resumo LC 123/2006 — Simples Nacional, p. 9–10, 45, 67)*
+
+**Súmula 425/STJ:** a retenção de <mark>11%</mark> de contribuição previdenciária pelo tomador (cessão de mão de obra, Lei 8.212/91, art. 31) <mark>não se aplica</mark> às empresas optantes do Simples. *(Resumo Simples, p. 45, 67)*
+
+> [!quote]- Texto literal: Súmula STJ 425 (Resumo Simples, p. 45)
+> A retenção da contribuição para a seguridade social pelo tomador do serviço não se aplica às empresas optantes pelo Simples.
+
+**Art. 3º, §19 (LC 214/2025):** consideram-se <mark>todas as atividades, receitas e débitos</mark>, ainda que em cadastros distintos ou como contribuinte individual — o fracionamento em CNPJs distintos não afasta o enquadramento no Simples. *(Resumo Simples, p. 9–10)*
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Das Vedações da LC 123: quem fica fora do tratamento diferenciado (art. 3º, §§4º a 6º da LC nº 123/2006)]]: o art. 17, XII (cessão de mão de obra) e o fracionamento.
+> - [[P2 - Direito Tributário#Da Definição de Microempresa e de Empresa de Pequeno Porte (arts. 3º a 3º-B da LC nº 123/2006)]]: os limites de receita e o art. 3º, §19.
+
 ### Da Isenção do Imposto de Renda sobre Lucros Distribuídos (art. 14 da LC nº 123/2006)
 - [ ] status [dom:: 2] [peso:: 3]
 
 - **Regra geral** *(caput, p. 1)*: são <mark>isentos do imposto de renda</mark>, na fonte e na declaração de ajuste do beneficiário, os valores efetivamente pagos ou distribuídos ao titular ou sócio da ME/EPP optante pelo Simples Nacional. ⚠️ A isenção **não** alcança o que corresponder a <mark>pró-labore, aluguéis ou serviços prestados</mark>.
 - **Limite da isenção** *(§1º)*: fica limitada ao valor resultante da aplicação dos percentuais de presunção do <mark>art. 15 da Lei nº 9.249/1995</mark> sobre a receita bruta mensal (antecipação de fonte) ou a receita bruta total anual (declaração de ajuste), subtraído o valor já devido no Simples Nacional no período.
 - **Quando não se aplica** *(§2º)*: se a empresa mantém escrituração contábil e evidencia lucro superior a esse limite, o excedente **não** está isento.
+- ⚠️ **Lei nº 15.270/2025 (vigência 2026):** passou a prever **IRRF de 10%** sobre lucros/dividendos distribuídos por optante do Simples a **pessoa física residente acima de R$ 50.000,00/mês**. **Controvérsia não pacificada:** há decisões judiciais afastando a retenção, por entenderem que a isenção do art. 14 da LC 123/2006 (lei complementar) prevalece sobre lei ordinária. — *Resumo Simples, p. 43*
 
 > [!quote]- Texto literal: Art. 14, caput, §§1º e 2º (LC 123/2006, p. 1)
 > Art. 14. Consideram-se isentos do imposto de renda, na fonte e na declaração de ajuste do beneficiário, os valores efetivamente pagos ou distribuídos ao titular ou sócio da microempresa ou empresa de pequeno porte optante pelo Simples Nacional, salvo os que corresponderem a pró-labore, aluguéis ou serviços prestados.
@@ -5854,6 +6475,24 @@ Supondo que uma empresa sediada em Teresina preste serviços para uma empresa lo
 > `exemplo ilustrativo (sem lastro)`: a Ponte Ltda. apresenta um motorista à loja e cobra R$ 500 de comissão: ISS sobre R$ 500. A Cede Ltda. mantém o motorista na folha e o aluga por R$ 5.000: ISS sobre R$ 5.000.
 > **Fonte:** enunciado da Súmula 524/STJ na alternativa E da questão TEC #2635915 (VUNESP, ISS São Paulo 2023), resolvida em [[ERRO DIREITO TRIBUTÁRIO#💭 Dúvidas respondidas]]. Sem o PDF da súmula no cofre.
 
+### IPTU, ISS e ITBI: jurisprudência nova
+
+> *(Resumo Impostos Municipais, p. 3–47)*
+
+**IPTU:** <mark>base de cálculo</mark> é exceção à noventena (só anterioridade anual — art. 150, §1º); a EC 132 (art. 156, §1º, III) permite ao Executivo <mark>atualizar a base</mark> por critérios da lei municipal; progressividade <mark>extrafiscal</mark> (art. 182, §4º + Lei 10.257/01: 5 anos, dobro, máx. 15%) × <mark>fiscal</mark> (EC 29/00); FG = propriedade/domínio útil/posse (art. 32); contribuinte: locatário/comodatário <mark>não</mark> (animus domini) — **Tema 1158** (credor fiduciário não é sujeito passivo antes da consolidação); <mark>Súm. 397/STJ</mark>: notificação pelo carnê vale. *(Resumo Impostos Municipais, p. 3–18)*
+
+**ISS:** <mark>SV 31</mark> — inconstitucional ISS sobre <mark>locação de bens móveis</mark> (mas incide sobre serviço <mark>concomitante</mark>, ARE 656.709); software padronizado/encomenda e streaming → ISS (ADI 5.659/1.945); <mark>Tema 379</mark> — farmácia: sob encomenda = ISS, prateleira = ICMS; <mark>Tema 296</mark> — lista da LC 116 é <mark>taxativa</mark>, com interpretação extensiva; **Súm. 156** (composição gráfica) e **Súm. 167** (concreto) → ISS; **Tema 581** (planos de saúde → ISS). ⚠️ **DL 406/68, art. 9º**: sociedades profissionais por <mark>alíquota fixa</mark> (Tema 918; Tema 1.323/STJ). *(Resumo Impostos Municipais, p. 29–47)*
+
+> [!quote]- Texto literal: Súmula Vinculante 31 (Resumo Impostos Municipais, p. 29)
+> É inconstitucional a incidência do Imposto sobre Serviços de Qualquer Natureza – ISS sobre operações de locação de bens móveis.
+
+**ITBI:** <mark>Súm. 656</mark> — inconstitucional progressividade do ITBI com base no valor venal; usucapião e desapropriação <mark>não</mark> incidem (modo originário); arrematação em hasta pública <mark>incide</mark>; na alienação fiduciária, a compra e venda incide, a garantia não, e a consolidação é novo FG; o contribuinte pode ser <mark>qualquer das partes</mark> (art. 42). *(Resumo Impostos Municipais, p. 18–27)*
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#1. Introdução ao Imposto Predial e Territorial Urbano - IPTU]]: o art. 156, §1º (progressividade) e o §1º-A (templos).
+> - [[P2 - Direito Tributário#2. Imposto sobre Serviços - ISS]]: o bloco ISS × ICMS e o local da prestação.
+> - [[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)]]: a imunidade na integralização (Tema 796) e o Tema 1.124.
+
 
 
 ### 3. Imposto de Importação e Imposto de Exportação (arts. 19 a 28)
@@ -5969,6 +6608,7 @@ O fato gerador do ITBI <mark style="background:#fff88f">ocorre exclusivamente co
 **Imunidades societárias e atividade preponderante (CF art. 156, § 2º, I c/c CTN arts. 36 e 37):**
 - **Limite da imunidade na integralização (STF, Tema 796):** a imunidade na integralização de capital <mark style="background:#fff88f">alcança exclusivamente o valor do imóvel correspondente às quotas/capital social subscrito</mark>; a parcela do valor do bem que exceder o capital social e for destinada à conta de **reserva de capital (ágio na subscrição)** não é imune e paga ITBI (Aula 01 - LC 227/26, pp. 7–10, 20).
 - **Período de aferição da atividade preponderante (art. 37 do CTN):** a imunidade é afastada se mais de 50% da receita operacional decorrer de venda, locação ou arrendamento mercantil de imóveis. Prazo de apuração: (1) PJ já ativa há mais de 2 anos → apura nos **2 anos anteriores e 2 anos posteriores** à aquisição; (2) PJ iniciando atividade ou ativa há menos de 2 anos → apura nos **3 anos subsequentes**. Exceção da exceção (art. 37, § 4º): não se cassa a imunidade se a transmissão for feita em conjunto com a **totalidade do patrimônio** da PJ alienante.
+- ⚠️ **Tema 1.348 (STF, Plenário, julgado em out/2026, Info 1.235):** a imunidade do ITBI na **integralização** de bens/imóveis ao capital social é <mark>incondicionada</mark> — a ela **não** se aplica a restrição da "atividade preponderante" do art. 37 do CTN, ainda que a sociedade exerça atividade imobiliária. A ressalva da atividade preponderante incide **somente** sobre as transmissões por fusão, incorporação, cisão ou extinção (art. 156, § 2º, I, parte final). ⚠️ *Corrige a leitura anterior, que estendia o art. 37 à integralização.*
 
 **Base de cálculo no CTN (art. 38 alterado pela LC nº 227/2026):**
 O art. 38 do CTN foi reformado pela LC 227/2026 para positivar a jurisprudência e criar balizas técnicas uniformes (Aula 01 - LC 227/26, pp. 21–25):
@@ -6107,6 +6747,22 @@ Art. 76 (imposto extraordinário de guerra) ↔ CF 154, II: impostos extraordin�
 > II - é facultada ao ente federativo competente a aplicação de alíquotas reduzidas em relação aos bens referidos no caput deste artigo, como forma de beneficiar os consumidores em geral; e
 > III - (Revogado pela Lei Complementar nº 201, de 2023)
 
+
+### 10. ITCMD e IPVA (art. 155, I e III, CF)
+- [ ] status [dom:: 0] [peso:: 3]
+
+*(Resumo Impostos dos Estados e do DF, p. 56–83)*
+
+**ITCMD (art. 155, I):** a competência por local segue o art. 155, §1º, I e II — imóvel: <mark>situação do bem</mark>; móvel/título: <mark>domicílio do de cujus ou doador</mark> (a EC 132 trocou "inventário" por "domicílio do de cujus"). ⚠️ a <mark>alíquota máxima</mark> é fixada pelo <mark>Senado Federal</mark> (§1º, IV); a LC regula a hipótese de doador/de cujus no exterior (§1º, III). *(Resumo Impostos dos Estados, p. 56–74)*
+
+**IPVA (art. 155, III):** FG = <mark>propriedade de veículo automotor</mark>; BC = valor do veículo; contribuinte = proprietário; <mark>lançamento de ofício</mark>; ⚠️ **Tema 708:** o sujeito ativo é o Estado do <mark>domicílio do proprietário</mark> (não o do local do licenciamento); a <mark>base de cálculo fica fora da noventena</mark> (só anterioridade anual), mas a <mark>alíquota</mark> sujeita-se às duas. *(Resumo Impostos dos Estados, p. 79–82)*
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Impostos dos Estados e DF: ITCMD, energia e telecomunicações, IPVA (art. 155)]]: a redação do art. 155, §1º e §6º (IPVA) pós-EC 132.
+> - [[P2 - Reforma Tributária#ITCMD: conceitos do Livro II (arts. 146 e 147)]]: o ITCMD novo (LC 227/2026, Livro II).
+> - [[P2 - Direito Tributário#8. ICMS — energia, telecomunicações e combustíveis; serviços (arts. 68 a 70, 74 a 76)]]: o outro imposto estadual do art. 155.
+> - [[P2 - Direito Tributário#Anterioridade — CTN × CF (art. 104 × CF 150, III)]]: a tabela de exceções (base de cálculo do IPVA fora da noventena).
+
 ### 9. Impostos da União na CF (art. 153, §§ 1º a 5º)
 - [ ] status [dom:: 3] [peso:: 3]
 
@@ -6160,6 +6816,29 @@ Art. 76 (imposto extraordinário de guerra) ↔ CF 154, II: impostos extraordin�
 > - [[P2 - Direito Tributário#6. Imposto sobre a Renda (IR) e ITR (arts. 29 a 31 e 43 a 45)]]: fato gerador e base de cálculo de IR e ITR no CTN; o § 4º, III (Município que opta por fiscalizar e cobrar o ITR) e o art. 158, II (a totalidade do ITR para ele) são a regra constitucional.
 > - [[P1 - Direito Constitucional#Dos Impostos da União (arts. 153 e 154 da CF/1988)]]: texto literal do caput e do art. 154; Imposto Seletivo (§ 6º).
 > - [[P2 - Direito Tributário#Repartição Constitucional de Receitas Tributárias.]]: o ouro-ativo financeiro (30/70) e o ITR de Município optante, na repartição.
+
+### Impostos da União: II/IE, IPI, IOF, IR e ITR (jurisprudência)
+
+> *(Resumo Impostos da União, p. 4–39)*
+
+**II/IE:** II — FG é a <mark>entrada</mark>, mas o cálculo é pelo <mark>registro da DI</mark> (despacho p/ consumo; REsp 362.910); regimes de admissão/exportação temporária suspendem; a alteração de alíquota pode ser outorgada à <mark>CAMEX</mark> (RE 570.680); IE — FG no <mark>registro da exportação no SISCOMEX</mark> (Decreto 6.759/09, art. 213, p.u.); alíquota <mark>30%</mark>, podendo o Executivo variar até 150% (DL 1.578/77, art. 3º). ⚠️ II, IE, IPI, IOF e ITR são lançados por <mark>homologação</mark>. *(Resumo Impostos da União, p. 4–11)*
+
+**IPI:** <mark>SV 58</mark> — não há crédito de insumo isento/alíq. zero/não tributado; crédito de produto isento/alíq. zero só pós <mark>Lei 9.779/99</mark>; <mark>Súm. 495/STJ</mark> — ativo permanente não credita; RE 723.651 — IPI legítimo na importação de automóvel por PF p/ uso próprio; <mark>Tema 906</mark> — na revenda de importado há <mark>dois fatos geradores</mark> (desembaraço + saída); <mark>Súm. 671/STJ</mark> — não incide IPI se <mark>furto/roubo</mark> após a saída e antes da entrega. *(Resumo Impostos da União, p. 19–24)*
+
+> [!quote]- Texto literal: Súmula STJ 671 e Súmula Vinculante 58 (Resumo Impostos da União, p. 24)
+> Súmula 671/STJ: Não incide o IPI quando sobrevém furto ou roubo do produto industrializado após sua saída do estabelecimento industrial ou equiparado e antes de sua entrega ao adquirente.
+> Súmula Vinculante 58: Inexiste direito a crédito presumido de IPI relativamente à entrada de insumos isentos, sujeitos à alíquota zero ou não tributáveis, o que não contraria o princípio da não cumulatividade.
+
+**IOF:** ouro — "operação de origem" = 1ª aquisição por instituição autorizada ou desembaraço (RE 190.363); <mark>Súm. 664</mark> — inconstitucional IOF sobre poupança; <mark>SV 32</mark> — salvados de sinistro: incide <mark>IOF, não ICMS</mark>; <mark>Tema 104</mark> — IOF sobre mútuo PJ↔PF (não restrito a instituições financeiras). *(Resumo Impostos da União, p. 28–32)*
+
+**IR:** lançamento por <mark>homologação</mark> (a DIRPF não é "declaração"); disponibilidade <mark>econômica</mark> (caixa) × <mark>jurídica</mark> (competência) — a banca troca. ⚠️ súmulas: 627 (doença grave), 598 (laudo), 590 (previdência privada), 498 (danos morais não), 463 (horas extras sim), 447 (E/DF parte legítima), 386 (férias), 262 (cooperativas); ADI 5.422 (alimentos não); Tema 962 (Selic/repetição não). *(Resumo Impostos da União, p. 12–16)*
+
+**ITR:** imunidade de <mark>pequenas glebas</mark> (Lei 9.393/96, art. 2º: 100 ha Amazônia Ocidental/Pantanal; 50 ha Polígono das Secas/Amazônia Oriental; 30 ha demais); ⚠️ imóvel em zona urbana com <mark>destinação rural</mark> paga <mark>ITR</mark>, não IPTU (DL 57/66, art. 15); Município optante <mark>fiscaliza e cobra</mark> (100%) × não optante (50%, art. 158, II); alíquotas <mark>progressivas</mark> e sujeitas à anterioridade + noventena; imóvel <mark>invadido</mark> não paga (REsp 1.144.982). *(Resumo Impostos da União, p. 34–39)*
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#1. Introdução ao Imposto Predial e Territorial Urbano - IPTU]]: o contraponto ITR × IPTU.
+> - [[P2 - Direito Tributário#Repartição Constitucional de Receitas Tributárias.]]: o art. 158, II (ITR 50%/100%).
+> - [[P2 - Reforma Tributária#Imposto Seletivo (art. 153, VIII e § 6º)]]: o IS (que conviverá com os federais).
 
 
 
@@ -6346,6 +7025,24 @@ O art. 2º, § 3º, da LEF estabelece que a inscrição do crédito em Dívida A
 
 A execução fiscal é regida pela **Lei 6.830/1980 (LEF)** e, **subsidiariamente**, pelo **Código de Processo Civil (CPC).**
 
+### Execução fiscal: jurisprudência nova (SERASAJUD, falência, penhora)
+
+> *(Resumo Execução Fiscal (Lei 6.830/1980), p. 5–25)*
+
+**Tema 1.026/STJ:** é aplicável o art. 782, §3º, do CPC às execuções fiscais — o juiz defere a <mark>inclusão do executado em cadastros de inadimplentes (SERASAJUD)</mark>, preferencialmente, <mark>independentemente do esgotamento de outras medidas</mark>. **Súm. 559/STJ:** é desnecessária a instrução da petição inicial com o <mark>demonstrativo de cálculo</mark> (não é requisito do art. 6º da LEF). *(Resumo Execução Fiscal, p. 5–7)*
+
+> [!quote]- Texto literal: Súmula STJ 559 (Resumo Execução Fiscal, p. 7)
+> Em ações de execução fiscal, é desnecessária a instrução da petição inicial com o demonstrativo de cálculo do débito, por tratar-se de requisito não previsto no artigo 6º da Lei 6.830/1980.
+
+**Falência × execução fiscal:** **Tema 1.092/STJ** — é possível a Fazenda <mark>habilitar na falência</mark> crédito objeto de execução em curso (sem renúncia, e sem dupla satisfação); **REsp 2.196.073/SE** — a Fazenda tem interesse processual para <mark>requerer a falência</mark> do devedor quando a execução se mostrar frustrada. ⚠️ a informação do crédito na falência <mark>interrompe</mark> a prescrição (art. 174, §1º, VIII). *(Resumo Execução Fiscal, p. 15–18)*
+
+**Penhora de dinheiro:** **Súm. 417/STJ** — na execução civil, a penhora de dinheiro <mark>não tem caráter absoluto</mark>; **Tema 578/STJ** — o <mark>ônus é do executado</mark> de demonstrar a necessidade de afastar a ordem legal (não basta a menor onerosidade); **Súm. 406/STJ** — a Fazenda pode <mark>recusar a substituição</mark> do bem penhorado por precatório. ⚠️ a <mark>penhora online</mark> (Bacen Jud) <mark>não exige esgotamento</mark> prévio (Tema 425); diferente da <mark>indisponibilidade</mark> do art. 185-A, que <mark>exige exaurimento</mark> (Súm. 560). *(Resumo Execução Fiscal, p. 22–25)*
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#2.6. Penhora Online na Execução Fiscal]]: a penhora online (Tema 425) e a indisponibilidade (art. 185-A).
+> - [[P2 - Direito Tributário#1.2.3. Substituição da CDA]]: a Súm. 392 (substituição da CDA por erro material/formal).
+> - [[P2 - Direito Tributário#2.7. ADPF 357: O Concurso de Preferência Entre os Entes Políticos]]: o concurso de preferência.
+
 ### 2.1. Legitimidade Ativa
 - [ ] status [dom:: 3] [peso:: 3]
 
@@ -6413,6 +7110,12 @@ A **competência para julgar a execução fiscal** depende da Fazenda Pública a
     
 
 🚨 O art. 5º da LEF estabelece que a competência para processar e julgar a execução da Dívida Ativa **exclui a de qualquer outro Juízo**, **inclusive o da falência, concordata, liquidação, insolvência ou inventário.**
+
+🚨 **Revogação do art. 15, I, da Lei 5.010/66:** a redação original permitia que, nas comarcas do interior sem Vara da Justiça Federal, os juízes estaduais processassem e julgassem os executivos fiscais da União e de suas autarquias. Com a **revogação pela Lei 13.043/2014**, as execuções fiscais da União passaram a ser <mark style="background:rgba(255,0,0,0.25)">sempre processadas e julgadas pela Justiça Federal</mark>, mesmo que o executado resida em comarca do interior sem vara federal. *(Resumo Execução Fiscal, p. 26–27)*
+
+> [!quote]- Texto literal: art. 29, caput, da LEF (Resumo Execução Fiscal, p. 25)
+> Art. 29 - A cobrança judicial da Dívida Ativa da Fazenda Pública não é sujeita a concurso de credores ou habilitação em falência, concordata, liquidação, inventário ou arrolamento.
+
 
 #### Jurisprudência ⚖️
 - [ ] status [dom:: 3] [peso:: 3]
@@ -6493,6 +7196,12 @@ A **citação** do devedor deverá ocorrer nas seguintes **modalidades** (art. 8
     
 5. **Edital**: afixado na sede do Juízo e publicado **uma única vez** no órgão oficial, com prazo de **30 dias**
 
+⚠️ **Executado ausente do País:** a citação é por <mark style="background:rgba(255,0,0,0.25)">edital com prazo de 60 dias</mark> — diferente dos **30 dias** do edital comum. *(Resumo Execução Fiscal, p. 16–17 e 62)*
+
+> [!quote]- Texto literal: art. 8º da LEF — citação do ausente do País (Resumo Execução Fiscal, p. 62)
+> O executado ausente do País será citado por edital, com prazo de 60 dias.
+
+
 #### Jurisprudência ⚖️
 - [ ] status [dom:: 3] [peso:: 3]
 
@@ -6521,10 +7230,37 @@ O **devedor pode garantir a execução** das seguintes maneiras (art. 9º da LEF
 
 ⚠️ Somente o **depósito em dinheiro** suspende a exigibilidade do crédito tributário (art. 151, II, do CTN).
 
+🚨 **Detalhes do art. 9º da LEF** *(Resumo Execução Fiscal, p. 18)*:
+
+- **Bem imóvel (§ 1º):** o executado só poderá indicar, e o terceiro só poderá oferecer, bem imóvel à penhora com o <mark style="background:rgba(255,0,0,0.25)">consentimento expresso do respectivo cônjuge</mark>.
+- **Cessação de juros e correção (§ 4º):** <mark style="background:rgba(255,0,0,0.25)">somente o depósito em dinheiro</mark> faz cessar a responsabilidade pela atualização monetária e juros de mora — fiança bancária, seguro garantia e penhora **não** produzem esse efeito.
+- **Pagamento parcial (§ 6º):** o executado pode pagar a parcela da dívida que julgar <mark style="background:rgba(255,0,0,0.25)">incontroversa</mark> e garantir a execução do saldo devedor.
+- **Liquidação da fiança/seguro:** a fiança bancária e o seguro garantia só podem ser liquidados, no todo ou em parte, <mark style="background:rgba(255,0,0,0.25)">após o trânsito em julgado</mark> de decisão de mérito em desfavor do contribuinte, vedada a liquidação antecipada.
+
+> [!quote]- Texto literal: art. 9º, §§ 1º, 4º e 6º da LEF (Resumo Execução Fiscal, p. 18)
+> O executado só poderá indicar e o terceiro oferecer bem imóvel à penhora com o consentimento expresso do respectivo cônjuge.
+>
+> Somente o depósito em dinheiro faz cessar a responsabilidade pela atualização monetária e juros de mora.
+>
+> O executado poderá pagar parcela da dívida, que julgar incontroversa, e garantir a execução do saldo devedor.
+>
+> A fiança bancária e o seguro garantia só poderão ser liquidados, no todo ou parcialmente, após o trânsito em julgado de decisão de mérito em desfavor do contribuinte, vedada a sua liquidação antecipada.
+
+> [!tip]- Lupa: só o depósito em dinheiro cessa juros e correção
+> **A ideia em uma frase:** garantir a execução não congela a dívida — só o dinheiro efetivamente entregue ao Juízo faz o valor parar de crescer.
+>
+> **Passo a passo:** citado, o executado garante a execução (depósito, fiança/seguro ou nomeação de bens à penhora). Se optar pelo *depósito em dinheiro* (§ 4º), a atualização monetária e os juros de mora param; com fiança, seguro ou penhora, a dívida continua a ser corrigida e acrescida de juros até o desfecho. E a fiança/seguro só é liquidada depois do trânsito em julgado desfavorável.
+>
+> **Erro clássico:** a banca afirma que fiança bancária ou seguro garantia também cessam juros e correção. Não cessam: é exclusividade do depósito em dinheiro.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#3.2. Prazo e Requisitos]]: a garantia do juízo é o requisito de admissibilidade dos embargos (art. 16, § 1º, da LEF) — é para ter acesso aos embargos que o executado garante a execução.
+
+
 #### 2.5.4. Penhora de Bens
 - [ ] status [dom:: 3] [peso:: 3]
 
-Não ocorrendo o pagamento nem a garantia da execução, a penhora poderá recair em qualquer bem do executado, exceto os absolutamente impenhoráveis (como o bem de família - Lei 8.009/90).
+Não ocorrendo o pagamento nem a garantia da execução, a penhora poderá recair em qualquer bem do executado, exceto os absolutamente impenhoráveis. ⚠️ O **bem de família** é impenhorável como regra, mas **pode ser penhorado por tributos do próprio imóvel** (Lei 8.009/90, art. 3º, IV).
 
 📋 **Ordem de penhora** (art. 11 da LEF):
 
@@ -6547,6 +7283,26 @@ Não ocorrendo o pagamento nem a garantia da execução, a penhora poderá recai
 
 ⚠️ Excepcionalmente, a penhora poderá recair sobre estabelecimento comercial, industrial ou agrícola, bem como em plantações ou edifícios em construção.
 
+🚨 **Procedimento da penhora (arts. 12 a 15)** *(Resumo Execução Fiscal, p. 20–22)*:
+
+- **Intimação da penhora (art. 12):** mediante publicação, no órgão oficial, do ato de juntada do termo ou auto de penhora; se recair sobre imóvel, intima-se também o <mark style="background:rgba(255,0,0,0.25)">cônjuge</mark>. ⚠️ A intimação da penhora é um dos <mark style="background:rgba(255,0,0,0.25)">marcos do prazo de 30 dias</mark> para os embargos (art. 16, III).
+- **Avaliação (art. 13):** o termo ou auto de penhora conterá a avaliação dos bens, feita por quem o lavrar. Impugnada a avaliação (pelo executado ou pela Fazenda) **antes** de publicado o edital de leilão, o juiz, ouvida a outra parte, nomeia avaliador oficial; se não houver avaliador oficial, ou este não apresentar o laudo em <mark style="background:rgba(255,0,0,0.25)">15 dias</mark>, nomeia pessoa ou entidade habilitada.
+- **Registro (art. 14):** o Oficial de Justiça entrega contrafé e cópia do termo/auto de penhora ou arresto, com a ordem de registro: no ofício próprio (imóvel), na repartição competente (veículo) ou na Junta Comercial/Bolsa de Valores/sociedade comercial (ações, debêntures, cotas e demais títulos de crédito ou direitos societários).
+- **Substituição (art. 15):** em qualquer fase, o juiz defere ao executado a substituição da penhora por <mark style="background:rgba(255,0,0,0.25)">depósito em dinheiro, fiança bancária ou seguro garantia</mark>; e à Fazenda, a substituição dos bens penhorados por outros (independentemente da ordem do art. 11) e o **reforço da penhora insuficiente**.
+
+> [!quote]- Texto literal: arts. 12 a 15 da LEF (Resumo Execução Fiscal, p. 20–22)
+> Art. 12 - Na execução fiscal, far-se-á a intimação da penhora ao executado, mediante publicação, no órgão oficial, do ato de juntada do termo ou do auto de penhora.
+>
+> Art. 13 - O termo ou auto de penhora conterá, também, a avaliação dos bens penhorados, efetuada por quem o lavrar. § 1º - Impugnada a avaliação, pelo executado, ou pela Fazenda Pública, antes de publicado o edital de leilão, o Juiz, ouvida a outra parte, nomeará avaliador oficial para proceder a nova avaliação dos bens penhorados. § 2º - Se não houver, na Comarca, avaliador oficial ou este não puder apresentar o laudo de avaliação no prazo de 15 (quinze) dias, será nomeada pessoa ou entidade habilitada a critério do Juiz.
+>
+> Art. 14 - O Oficial de Justiça entregará contrafé e cópia do termo ou do auto de penhora ou arresto, com a ordem de registro: I - no Ofício próprio, se o bem for imóvel ou a ele equiparado; II - na repartição competente para emissão de certificado de registro, se for veículo; III - na Junta Comercial, na Bolsa de Valores, e na sociedade comercial, se forem ações, debênture, parte beneficiária, cota ou qualquer outro título, crédito ou direito societário nominativo.
+>
+> Art. 15 - Em qualquer fase do processo, será deferida pelo Juiz: I - ao executado, a substituição da penhora por depósito em dinheiro, fiança bancária ou seguro garantia; e II - à Fazenda Pública, a substituição dos bens penhorados por outros, independentemente da ordem enumerada no art. 11, bem como o reforço da penhora insuficiente.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#3. Embargos à Execução Fiscal]]: a intimação da penhora (art. 12) é um dos marcos do prazo de 30 dias para os embargos (art. 16, III, da LEF).
+
+
 #### 2.5.5. Suspensão da Execução Fiscal
 - [ ] status [dom:: 3] [peso:: 3]
 
@@ -6561,6 +7317,23 @@ Com o arquivamento, retoma-se a contagem do prazo prescricional, findo o qual o 
 
 > Em execução fiscal, não localizados bens penhoráveis, suspende-se o processo por um ano, findo o qual se inicia o prazo da prescrição quinquenal intercorrente. (Súmula 314 do STJ)
 
+🚨 **Tema 390 do STF (RE 636.562/SC):** é <mark style="background:rgba(255,0,0,0.25)">constitucional</mark> o art. 40 da LEF; o prazo de **1 ano** de suspensão tem <mark style="background:rgba(255,0,0,0.25)">natureza processual</mark> (não é matéria reservada à lei complementar — o art. 40 só fixa um *marco processual*, sem alterar o prazo de 5 anos do CTN). Encerrado esse ano, a prescrição intercorrente começa a fluir <mark style="background:rgba(255,0,0,0.25)">automaticamente</mark>, independentemente de despacho de arquivamento — havendo ou não petição da Fazenda e havendo ou não pronunciamento judicial (Tema 569 do STJ). *(Resumo Execução Fiscal, p. 22–24)*
+
+> [!quote]- Texto literal: Tese do Tema 390 — RE 636.562/SC (Resumo Execução Fiscal, p. 23–24)
+> É constitucional o art. 40 da Lei 6.830/1980 (Lei de Execução Fiscal – LEF), tendo natureza processual o prazo de um ano de suspensão da execução fiscal. Após o decurso desse prazo, inicia-se automaticamente a contagem do prazo prescricional tributário de cinco anos.
+
+> [!tip]- Lupa: quando começa a prescrição intercorrente
+> **A ideia em uma frase:** o art. 40 da LEF só marca o *termo inicial* da prescrição intercorrente — não muda o prazo de 5 anos do CTN.
+>
+> **Passo a passo:** executado não localizado ou sem bens penhoráveis → suspensão da execução por **1 ano** (sem correr prescrição). Terminado esse ano, a prescrição intercorrente de **5 anos** começa a contar **sozinha**, ainda que o juiz não tenha ordenado o arquivamento nem a Fazenda tenha pedido. Decorridos os 5 anos, o juiz (depois de ouvida a Fazenda) reconhece a prescrição de ofício.
+>
+> **Erro clássico:** a banca condiciona o início da contagem ao *despacho de arquivamento*. Errado: o fluxo é automático após o ano de suspensão (Súmula 314 do STJ e Tema 390 do STF).
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#1.3. Inscrição em Dívida Ativa e Suspensão da Prescrição]]: outra suspensão distinta — a inscrição em dívida ativa suspende a prescrição por 180 dias (CTN, art. 201, § 3º); o art. 40 da LEF suspende por 1 ano no curso da execução.
+> - **Súmula 314 do STJ** (já registrada acima): condensa a regra da prescrição quinquenal intercorrente após 1 ano de suspensão.
+
+
 #### 2.5.6. Adjudicação de Bens
 - [ ] status [dom:: 3] [peso:: 3]
 
@@ -6573,6 +7346,17 @@ A **Fazenda Pública pode adjudicar os bens penhorados** (art. 24 da LEF):
 
 ⚠️ Se o preço da avaliação ou o valor da melhor oferta for **superior** ao crédito da Fazenda Pública, a adjudicação só será deferida se a **diferença for depositada** pela exequente, à ordem do Juízo, em até 30 dias.
 
+🚨 **Leilão e alienação dos bens penhorados** *(Resumo Execução Fiscal, p. 42)*:
+
+- **Edital de leilão (art. 22, § 1º):** entre a publicação do edital e a realização do leilão, prazo de <mark style="background:rgba(255,0,0,0.25)">no mínimo 10 e no máximo 30 dias</mark>.
+- **Leilão em lotes (art. 23, § 1º):** a Fazenda Pública e o executado podem requerer que os bens sejam leiloados <mark style="background:rgba(255,0,0,0.25)">englobadamente ou em lotes</mark>.
+- ⚠️ **Comissão do leiloeiro (art. 23, § 2º):** paga pelo <mark style="background:rgba(255,0,0,0.25)">arrematante</mark>, e não pelo executado.
+
+> [!quote]- Texto literal: art. 24 da LEF — adjudicação (Resumo Execução Fiscal, p. 48)
+> Art. 24 - A Fazenda Pública poderá adjudicar os bens penhorados:
+> I - antes do leilão, pelo preço da avaliação, se a execução não for embargada ou se rejeitados os embargos;
+
+
 ### 2.6. Penhora Online na Execução Fiscal
 - [ ] status [dom:: 3] [peso:: 3]
 
@@ -6580,7 +7364,7 @@ A penhora online está prevista no art. 185-A do CTN, acrescentado pela LC 118/2
 
 > _Art. 185-A. Na hipótese de o devedor tributário, devidamente citado, não pagar nem apresentar bens à penhora no prazo legal e não forem encontrados bens penhoráveis, o juiz determinará a indisponibilidade de seus bens e direitos, comunicando a decisão, preferencialmente por meio eletrônico, aos órgãos e entidades que promovem registros de transferência de bens…_
 
-🚨 A penhora online só pode ser utilizada após o esgotamento de todas as diligências na tentativa de encontrar bens suficientes à garantia da execução.
+🚨 **Distinção (pegadinha clássica):** a **penhora de dinheiro** (BacenJud, art. 854 do CPC) <mark>não exige o esgotamento</mark> de diligências — STJ, **Tema 425**: a penhora on-line de dinheiro ou ativos financeiros independe do esgotamento das diligências para localizar outros bens passíveis de constrição. O esgotamento é requisito da **indisponibilidade** do art. 185-A do CTN (que só se decreta se "não forem encontrados bens penhoráveis"), conforme a **Súmula 560** do STJ. ⚠️ *Corrige a versão anterior, que exigia esgotamento também para a penhora on-line.*
 
 ### 2.7. ADPF 357: O Concurso de Preferência Entre os Entes Políticos
 - [ ] status [dom:: 3] [peso:: 3]
@@ -6594,10 +7378,40 @@ Em junho de 2021, o STF decidiu pela **não recepção** do art. 29 da LEF e do 
 
 > A definição de hierarquia na cobrança judicial dos créditos da dívida pública da União aos Estados e Distrito Federal e esses aos Municípios descumpre o princípio federativo e contraria o inc. III do art. 19 da Constituição da República de 1988. (STF, ADPF 357, julgada em 24/06/2021)
 
+🚨 **Tema 1.092 do STJ:** é possível a Fazenda Pública <mark style="background:rgba(255,0,0,0.25)">habilitar em processo de falência</mark> crédito objeto de execução fiscal em curso, mesmo antes da Lei 14.112/2020, desde que não haja pedido de constrição no juízo executivo. ⚠️ A habilitação <mark style="background:rgba(255,0,0,0.25)">não implica renúncia</mark> à execução fiscal — os procedimentos podem coexistir (com a execução suspensa até o desfecho da falência), sem dupla satisfação do mesmo crédito. *(Resumo Execução Fiscal, p. 26)*
+
+🚨 **REsp 2.196.073/SE (3ª Turma, publ. 13/02/2026):** a Fazenda Pública tem <mark style="background:rgba(255,0,0,0.25)">legitimidade e interesse processual para requerer a falência</mark> do devedor quando a execução fiscal previamente ajuizada se mostrar frustrada — não se trata de afirmar que o simples inadimplemento autoriza a quebra, mas de afastar a antiga proibição geral de o Fisco usar a via falimentar. *(Resumo Execução Fiscal, p. 26)*
+
+> [!quote]- Texto literal: Tema Repetitivo 1.092 do STJ (Resumo Execução Fiscal, p. 26)
+> É possível a Fazenda Pública habilitar em processo de falência crédito objeto de execução fiscal em curso, mesmo antes da vigência da Lei n. 14.112/2020, e desde que não haja pedido de constrição no juízo executivo.
+
+
 ## 3. Embargos à Execução Fiscal
 - [ ] status [dom:: 3] [peso:: 3]
 
 Os **embargos à execução fiscal** constituem a principal modalidade de **defesa do contribuinte** na execução fiscal.
+
+🚨 **Disposições específicas dos embargos** *(Resumo Execução Fiscal, p. 57–58 e 67–68)*:
+
+- **Reconvenção e compensação (art. 16, § 3º):** <mark style="background:rgba(255,0,0,0.25)">não se admite</mark> reconvenção nem compensação; as exceções, **salvo** as de suspeição, incompetência e impedimento, são arguidas como matéria preliminar e processadas e julgadas com os embargos.
+- **Impugnação da Fazenda (art. 17):** recebidos os embargos, o juiz intima a Fazenda para impugná-los em <mark style="background:rgba(255,0,0,0.25)">30 dias</mark>.
+- **Execução por carta (art. 20):** os embargos são <mark style="background:rgba(255,0,0,0.25)">oferecidos no juízo deprecado</mark>, que os remete ao **juízo deprecante** para instrução e julgamento; se versarem sobre vícios ou irregularidades de atos do próprio juízo deprecado, a este caberá unicamente o julgamento dessa matéria.
+
+> [!quote]- Texto literal: arts. 16, § 3º, e 20 da LEF (Resumo Execução Fiscal, p. 57–58 e 67–68)
+> Art. 16, § 3º - Não será admitida reconvenção, nem compensação, e as exceções, salvo as de suspeição, incompetência e impedimentos, serão arguidas como matéria preliminar e serão processadas e julgadas com os embargos.
+>
+> Art. 20 - Na execução por carta, os embargos do executado serão oferecidos no Juízo deprecado, que os remeterá ao Juízo deprecante, para instrução e julgamento, e, quando os embargos tiverem por objeto vícios ou irregularidades de atos do próprio Juízo deprecado, caber-lhe-á unicamente o julgamento dessa matéria.
+
+> [!tip]- Lupa: a pegadinha do art. 20 (execução por carta)
+> **A ideia em uma frase:** na execução por carta, oferecer e julgar os embargos ficam em juízos diferentes.
+>
+> **Passo a passo:** os embargos são **oferecidos** no juízo deprecado (onde a carta é cumprida), mas **remetidos** ao juízo deprecante (o da execução) para instrução e julgamento. Única exceção: vícios ou irregularidades de atos do próprio juízo deprecado são julgados por ele mesmo.
+>
+> **Erro clássico:** a banca inverte — afirma que os embargos são oferecidos *e* julgados no juízo deprecado, ou que o deprecante apenas instrui. Lembre: **oferece no deprecado, julga no deprecante** (salvo vício do próprio deprecado).
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#3.1. Características Gerais]]: lá está a regra geral de que os embargos são distribuídos por dependência ao juízo da execução; o art. 20 é a particularidade da execução por carta.
+
 
 ### 3.1. Características Gerais
 - [ ] status [dom:: 3] [peso:: 3]
@@ -6629,6 +7443,17 @@ O **prazo para oposição** dos embargos é de **<mark style="background:rgba(25
 - [ ] status [dom:: 3] [peso:: 3]
 
 > Circunstância de o bem penhorado ser insuficiente para garantir a satisfação integral do crédito, não retira do devedor a faculdade de embargar a execução. (STJ, Primeira Turma, REsp 79.097/SP, Rel. Min. Humberto Gomes de Barros, Julgamento em 18/03/1996)
+
+🚨 **Hipossuficiência patrimonial:** a Primeira Turma do STJ admite <mark style="background:rgba(255,0,0,0.25)">afastar a exigência de garantia</mark> quando ficar comprovado, inequivocamente, que o devedor não possui patrimônio para garantir o crédito (REsp 1.487.772/SE; reafirmado no AgInt no AREsp 2.336.078/RJ, j. 26/02/2024). ⚠️ O simples benefício da <mark style="background:rgba(255,0,0,0.25)">justiça gratuita não basta</mark> — é preciso comprovar a hipossuficiência patrimonial. *(Resumo Execução Fiscal, p. 33)*
+
+> [!quote]- Texto literal: entendimento do REsp 1.487.772/SE (Resumo Execução Fiscal, p. 33)
+> A Primeira Turma do STJ admite afastar a exigência de garantia quando ficar comprovado inequivocadamente que o devedor não possui patrimônio para garantir o crédito. O simples benefício da justiça gratuita não basta: é necessário comprovar a hipossuficiência patrimonial.
+
+🚨 **Súmula Vinculante 28:** é inconstitucional a exigência de <mark style="background:rgba(255,0,0,0.25)">depósito prévio</mark> como requisito de admissibilidade de **ação judicial** em que se pretenda discutir a exigibilidade de crédito tributário. ⚠️ Isso **não** afasta a exigência de garantia do juízo para os embargos à execução (art. 16, § 1º, da LEF) — são regras de contextos distintos. *(Resumo Execução Fiscal, p. 62–63)*
+
+> [!quote]- Texto literal: Súmula Vinculante 28 (Resumo Execução Fiscal, p. 63)
+> É inconstitucional a exigência de depósito prévio como requisito de admissibilidade de ação judicial na qual se pretenda discutir a exigibilidade de crédito tributário.
+
 
 ### 3.3. Efeitos dos Embargos
 - [ ] status [dom:: 3] [peso:: 3]
@@ -6759,7 +7584,7 @@ Quando proposta contra pessoa jurídica, a indisponibilidade recai **<mark style
 - Dos que tenham **poderes para fazer a empresa cumprir suas obrigações fiscais**
     
 
-⚠️ O STJ entende que, nos casos de fraude, a indisponibilidade não se limita ao ativo permanente, podendo atingir quaisquer bens da pessoa jurídica.
+⚠️ O STJ entende que, <mark style="background:rgba(255,0,0,0.25)">nos casos de fraude, a indisponibilidade não se limita ao ativo permanente</mark>, podendo atingir quaisquer bens da pessoa jurídica.
 
 ### 5.5. Procedimento
 - [ ] status [dom:: 3] [peso:: 3]
@@ -6771,6 +7596,23 @@ Quando proposta contra pessoa jurídica, a indisponibilidade recai **<mark style
 - O requerido será **citado** para contestar em **15 dias**
     
 - Não sendo contestado o pedido, presumem-se aceitos pelo requerido os fatos alegados
+
+🚨 **Requisitos e rito da cautelar fiscal** *(Resumo Execução Fiscal, p. 36–37, 41 e 64–65)*:
+
+- **Inicial (art. 6º):** juiz a quem é dirigida; qualificação e endereço (se conhecido) do requerido; provas que serão produzidas; requerimento para citação.
+- **Liminar (art. 7º):** o juiz <mark style="background:rgba(255,0,0,0.25)">concederá liminarmente</mark> a medida, dispensada a Fazenda de justificação prévia <mark style="background:rgba(255,0,0,0.25)">e de prestação de caução</mark>; do despacho que a conceder cabe <mark style="background:rgba(255,0,0,0.25)">agravo de instrumento</mark>.
+- **Decisão (art. 9º):** não contestado o pedido, presumem-se aceitos os fatos alegados pela Fazenda; o juiz decidirá em <mark style="background:rgba(255,0,0,0.25)">10 dias</mark>.
+- **Apelação (art. 17):** da sentença que decretar a medida cautelar fiscal cabe <mark style="background:rgba(255,0,0,0.25)">apelação, sem efeito suspensivo</mark>, salvo se o requerido oferecer garantia.
+
+> [!quote]- Texto literal: arts. 6º, 7º, 9º e 17 da Lei 8.397/92 (Resumo Execução Fiscal, p. 36–37, 41 e 64–65)
+> Art. 6º - São requisitos da inicial: I - o Juiz a quem é dirigida; II - a qualificação e o endereço, se conhecido, do requerido; III - as provas que serão produzidas; IV - o requerimento para citação.
+>
+> Art. 7º - O Juiz concederá liminarmente a medida cautelar fiscal, dispensada a Fazenda Pública de justificação prévia e de prestação de caução. Parágrafo único. Do despacho que conceder liminarmente a medida cautelar caberá agravo de instrumento.
+>
+> Art. 9º - Não sendo contestado o pedido, presumir-se-ão aceitos pelo requerido, como verdadeiros, os fatos alegados pela Fazenda Pública, caso em que o Juiz decidirá em dez dias.
+>
+> Art. 17 - Da sentença que decretar a medida cautelar fiscal caberá apelação, sem efeito suspensivo, salvo se o requerido oferecer garantia.
+
     
 
 ### 5.6. Eficácia da Medida Cautelar Fiscal
@@ -6781,6 +7623,12 @@ A medida cautelar fiscal **conserva sua eficácia**:
 - No prazo de 60 dias, quando em procedimento preparatório
     
 - Na pendência do processo de execução judicial da Dívida Ativa
+
+🚨 **Eficácia na suspensão do crédito:** <mark style="background:rgba(255,0,0,0.25)">salvo decisão em contrário</mark>, a medida cautelar fiscal conserva sua eficácia durante o período de <mark style="background:rgba(255,0,0,0.25)">suspensão do crédito tributário ou não tributário</mark> (art. 12, parágrafo único). *(Resumo Execução Fiscal, p. 64–65)*
+
+> [!quote]- Texto literal: art. 12, parágrafo único, da Lei 8.397/92 (Resumo Execução Fiscal, p. 64–65)
+> Salvo decisão em contrário, a medida cautelar fiscal conservará sua eficácia durante o período de suspensão do crédito tributário ou não tributário.
+
     
 
 ### 5.7. Cessação da Eficácia
@@ -6826,7 +7674,7 @@ As contribuições cobradas pela OAB não são consideradas tributos. Já as anu
 
 - De acordo com o entendimento do STF, os Estados podem instituir <mark style="background:rgba(240, 107, 5, 0.2)">taxa de controle, monitoramento e fiscalização de atividades de pesquisa, lavra, exploração e aproveitamento de recursos minerários (TFRM)</mark>, pois **a atividade de mineração é uma atividade que pode ser regulamentada e fiscalizada pelos Estados**.
 
-- _“As entidades religiosas podem se caracterizar como instituições de assistência social a fim de se beneficiarem da imunidade tributária prevista no art. 150, VI, ‘c’, da Constituição, que abrangerá não só os impostos sobre o seu patrimônio, renda e serviços,<mark style="background:rgba(240, 200, 0, 0.2)"> mas também os impostos sobre a importação de bens a serem utilizados na consecução de seus objetivos estatutários”</mark> -- Tema 328 de repercussão geral (RE 611.510), STF._
+- _“As entidades religiosas podem se caracterizar como instituições de assistência social a fim de se beneficiarem da imunidade tributária prevista no art. 150, VI, ‘c’, da Constituição, que abrangerá não só os impostos sobre o seu patrimônio, renda e serviços,<mark style="background:rgba(240, 200, 0, 0.2)"> mas também os impostos sobre a importação de bens a serem utilizados na consecução de seus objetivos estatutários”</mark> -- Tema 336 de repercussão geral (RE 630.790), STF._
 
 - O benefício da denúncia espontânea aplica-se quando se tratar de declaração parcial do débito, de acordo com o STJ:
 

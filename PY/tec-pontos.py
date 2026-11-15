@@ -18,6 +18,8 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
+from tec_gabarito import gabarito
+
 
 def achar_json():
     arqs = sorted((Path.home() / "Downloads").glob("tec-caderno-*.json"),
@@ -91,7 +93,7 @@ def main():
             if marc and marc is not certa:
                 print(f"  marcou {marc['letra']}: {corta(marc['texto'], a.max)}")
             if not certa:
-                print(f"  gabarito do comentário: {q.get('gabarito_comentario')}")
+                print(f"  gabarito do comentário: {gabarito(q)}")
             if q.get("comentario"):
                 print(f"  coment: {corta(q['comentario'], a.max * 2)}")
             if q.get("anotacao"):

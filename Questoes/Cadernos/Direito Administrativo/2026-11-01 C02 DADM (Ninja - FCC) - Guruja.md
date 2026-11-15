@@ -23,11 +23,11 @@ De acordo com a legislação de regência, poderá firmar
 
 - **A)** Termo de Parceria, quando se tratar de entidades qualificadas como Organizações Sociais, sem transferência de recursos e cessão de pessoal.
 - **B)** Termo de Cooperação, quando se tratar de Organização da Sociedade Civil, que tenha sido qualificada como entidade cultural.
-- **C)** Termo de Colaboração, quando envolver transferência de recursos e se tratar de projeto de iniciativa da Administração.
+- **C)** Termo de Colaboração, quando envolver transferência de recursos e se tratar de projeto de iniciativa da Administração. ✅
 - **D)** Termo de Fomento, em se tratando de projeto de iniciativa da Administração e que não envolva transferência de recursos.
 - **E)** Contrato de Gestão, quando se tratar de projeto de iniciativa de Organizações da Sociedade Civil de Interesse Público (OSCIP), com transferência de recursos.
 
-Gabarito: sem gabarito confiável
+Gabarito: **C**
 
 > [!quote]- Comentário do TEC
 > **Gabarito****: LETRA C.**
@@ -163,13 +163,13 @@ Gabarito: **A**
 
 A celebração de um acordo de cooperação entre um ente público e uma organização da sociedade civil permite concluir, de acordo com a Lei nº 13.019/2014, que
 
-- **A)** não há previsão de transferência de recursos financeiros em favor da entidade privada, o que afasta a necessidade de prévio chamamento público, exceto se a execução do objeto envolver compartilhamento de bens patrimoniais do ente público.
+- **A)** não há previsão de transferência de recursos financeiros em favor da entidade privada, o que afasta a necessidade de prévio chamamento público, exceto se a execução do objeto envolver compartilhamento de bens patrimoniais do ente público. ✅
 - **B)** o objeto da parceria reside na prestação de serviços públicos em sentido estrito, passíveis de delegação, caso haja finalidade lucrativa, por meio de contratos de gestão.
 - **C)** a parceria foi celebrada após a realização de chamamento público, por meio do qual foi selecionada a proposta que indicasse, para a consecução das finalidades de interesse público, o menor valor de transferência financeira pelo ente público.
 - **D)** era inexigível a realização de chamamento público, pois se tratava de uma única entidade privada com capacidade operacional para a execução das atividades, utilidades ou serviços públicos que compõem o objeto da parceria.
 - **E)** a parceria se presta à consecução de atividades de interesse público e não abrange transferência de recursos financeiros, materiais, humanos, tampouco compreende compartilhamento de estrutura e de bens móveis ou imóveis.
 
-Gabarito: sem gabarito confiável
+Gabarito: **A**
 
 > [!quote]- Comentário do TEC
 > **Gabarito****: LETRA A.**
@@ -217,10 +217,10 @@ O Procedimento de Manifestação de Interesse Social previsto na Lei nº 13.019/
 - **A)** à realização de etapa preparatória e de estudos sobre a viabilidade de uma parceria, quando se configurar hipótese de dispensa de chamamento público.
 - **B)** a propiciar a identificação de interessados na realização de uma parceria com organização da sociedade civil, que se manifestarão, no decorrer do procedimento, antecipando suas futuras propostas financeiras.
 - **C)** a avaliar e escolher propostas apresentadas por organizações da sociedade civil para execução específica de um instrumento de parceria disciplinado na norma, substituindo, portanto, eventual chamamento público.
-- **D)** a possibilitar a apresentação de propostas, pela iniciativa privada, para análise de pertinência e viabilidade da parceria, por parte do Poder Público, procedendo-se, se o caso, a um chamamento público para a formalização do correspondente instrumento.
+- **D)** a possibilitar a apresentação de propostas, pela iniciativa privada, para análise de pertinência e viabilidade da parceria, por parte do Poder Público, procedendo-se, se o caso, a um chamamento público para a formalização do correspondente instrumento. ✅
 - **E)** a ampliar a abrangência de alcance dos projetos de iniciativa do Poder Público, constituindo-se, pois, etapa obrigatória prévia ao chamamento público.
 
-Gabarito: sem gabarito confiável
+Gabarito: **D**
 
 > [!quote]- Comentário do TEC
 > **Gabarito****: LETRA D.**
@@ -277,11 +277,11 @@ O Procedimento de Manifestação de Interesse Social previsto na Lei nº 13.019/
 
 - **A)** ** a propiciar a identificação de interessados na realização de uma parceria com organização da sociedade civil, que se manifestarão, no decorrer do procedimento, antecipando suas futuras propostas financeiras.
 - **B)** ** a avaliar e escolher propostas apresentadas por organizações da sociedade civil para execução específica de um instrumento de parceria disciplinado na norma, substituindo, portanto, eventual chamamento público.
-- **C)** ** a possibilitar a apresentação de propostas, pela iniciativa privada, para análise de pertinência e viabilidade da parceria, por parte do Poder Público, procedendo-se, se o caso, a um chamamento público para a formalização do correspondente instrumento.
+- **C)** ** a possibilitar a apresentação de propostas, pela iniciativa privada, para análise de pertinência e viabilidade da parceria, por parte do Poder Público, procedendo-se, se o caso, a um chamamento público para a formalização do correspondente instrumento. ✅
 - **D)** ** a ampliar a abrangência de alcance dos projetos de iniciativa do Poder Público, constituindo-se, pois, etapa obrigatória prévia ao chamamento público.
 - **E)** ** à realização de etapa preparatória e de estudos sobre a viabilidade de uma parceria, quando se configurar hipótese de dispensa de chamamento público.
 
-Gabarito: sem gabarito confiável
+Gabarito: **C**
 
 > [!quote]- Comentário do TEC
 > **Gabarito****: LETRA C.**
@@ -722,13 +722,13 @@ Suponha que determinado cidadão tenha solicitado à Secretaria da Fazenda infor
 
 Considerando as disposições da LAI, tem-se que
 
-- **A)** a decisão não encontra amparo na LAI no que tange à negativa fundada no fato de se tratar de documento produzido por terceiros, eis que embasaram decisão administrativa, tampouco pela não apresentação das razões da solicitação, porém a identificação do requerente é obrigatória.
+- **A)** a decisão não encontra amparo na LAI no que tange à negativa fundada no fato de se tratar de documento produzido por terceiros, eis que embasaram decisão administrativa, tampouco pela não apresentação das razões da solicitação, porém a identificação do requerente é obrigatória. ✅
 - **B)** descabe a solicitação com base na LAI, eis que referido diploma legal não se aplica a solicitações relativas a projetos em execução, mas apenas a atos administrativos stricto sensu, constituindo instrumento de transparência ativa dos atos.
 - **C)** os motivos e as circunstâncias apresentadas no enunciado não embasam a negativa da Administração, salvo se os documentos possuírem caráter estratégico, circunstância essa que autoriza a não disponibilização, independentemente da classificação destes documentos como sigilosos.
 - **D)** a LAI ampara a negativa de fornecimento de documentos produzidos por terceiros, ainda que tenham servido de base para decisão ou ato administrativo, de forma que estes somente são franqueados para consulta pública mediante justificativa pertinente apresentada pelo requerente.
 - **E)** a situação narrada não indica nenhum fundamento válido para a recusa em fornecer os documentos, eis que vedada a exigência de identificação do requerente e de apresentação dos motivos da solicitação e, ademais, quaisquer documentos de posse da Administração devem ser publicizados.
 
-Gabarito: sem gabarito confiável
+Gabarito: **A**
 
 > [!quote]- Comentário do TEC
 > **Gabarito****: LETRA A.**
@@ -863,12 +863,12 @@ A Lei nº 12.52712011, conhecida como Lei de Acesso à Informação (LAI), estab
 De acordo com esta lei, um dos princípios ou diretrizes que norteiam a política de transparência pública é:
 
 - **A)** A Lei de Acesso à Informação se aplica exclusivamente aos órgãos do Poder Executivo não incluindo órgãos dos Poderes Legislativo e Judiciário, seja qual for sua instância de atuação.
-- **B)** Os órgãos e entidades públicas devem promover a divulgação de informações de interesse público, independentemente de solicitações, mediante transparência ativa.
+- **B)** Os órgãos e entidades públicas devem promover a divulgação de informações de interesse público, independentemente de solicitações, mediante transparência ativa. ✅
 - **C)** A imposição de restrições ao acesso à informação deve ser feita de forma ampla e irrestrita, visando preservar a segurança nacional.
 - **D)** O acesso à informação deve ser negado em todos os casos em que houver solicitação por meio eletrônico.
 - **E)** O prazo para resposta a um pedido de acesso à informação é Indefinido, dependendo da complexidade do pedido.
 
-Gabarito: sem gabarito confiável
+Gabarito: **B**
 
 > [!quote]- Comentário do TEC
 > **Gabarito:**** LETRA B.**
@@ -964,12 +964,12 @@ A Lei de Acesso à Informação (Lei nº 12.527/2011) regulamenta o direito cons
 Sobre as disposições dessa lei,
 
 - **A)** informações classificadas como ultrassecretas devem permanecer sob sigilo por até 50 anos, sem possibilidade de desclassificação durante esse prazo.
-- **B)** as informações pessoais relativas à intimidade, vida privada, honra e imagem terão seu acesso restrito, independentemente de classificação de sigilo e pelo prazo máximo de 100 anos a contar da sua data de produção.
+- **B)** as informações pessoais relativas à intimidade, vida privada, honra e imagem terão seu acesso restrito, independentemente de classificação de sigilo e pelo prazo máximo de 100 anos a contar da sua data de produção. ✅
 - **C)** a Lei de Acesso à Informação aplica-se apenas aos órgãos da Administração Pública Federal, devendo os demais entes federados produzir sua legislação própria, em razão do princípio da autonomia federativa.
 - **D)** o pedido de acesso à informação de interesse público deve ser justificado pelo solicitante, demonstrando a relevância do dado solicitado.
 - **E)** as informações ou os documentos que versem sobre condutas que impliquem violação dos direitos humanos praticada por agentes públicos ou a mando de autoridades públicas não poderão ser objeto de restrição de acesso, salvo se implicarem risco à segurança da sociedade ou do Estado.
 
-Gabarito: sem gabarito confiável
+Gabarito: **B**
 
 > [!quote]- Comentário do TEC
 > **Gabarito****: LETRA B.**
@@ -1314,13 +1314,13 @@ Gabarito: **B**
 
 No contexto da política de transparência e acesso à informação, na modalidade de transparência ativa,
 
-- **A)** a chegada de informações compreensíveis ao público geral é característica essencial.
+- **A)** a chegada de informações compreensíveis ao público geral é característica essencial. ✅
 - **B)** os dados solicitados deverão ser, de forma célere e ativa, disponibilizados ao cidadão solicitante.
 - **C)** a divulgação de dados pessoais ocorre de forma voluntária pelo cidadão ao órgão público destinatário.
 - **D)** o custo com a prestação de informação tende a aumentar, haja vista o aumento de remessa de informação.
 - **E)** a obtenção de dados solicitados pelo cidadão e célere e eficaz.
 
-Gabarito: sem gabarito confiável
+Gabarito: **A**
 
 > [!quote]- Comentário do TEC
 > **Gabarito:**** LETRA A.**

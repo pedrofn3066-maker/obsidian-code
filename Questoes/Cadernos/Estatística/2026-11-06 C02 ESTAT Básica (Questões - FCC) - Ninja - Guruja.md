@@ -78,11 +78,11 @@ O secretário de obras de uma prefeitura precisa distribuir 7 projetos de melhor
 
 - **A)** 420
 - **B)** 630
-- **C)** 210
+- **C)** 210 ✅
 - **D)** 105
 - **E)** 315
 
-Gabarito: sem gabarito confiável
+Gabarito: **C**
 
 > [!quote]- Comentário do TEC
 > Nesta questão usaremos a **combinação** de elementos para calcular de quantas maneiras os projetos podem ser distribuídos. O uso da combinação se justifica porque a ordem das distribuições não têm importância dentro de um mesmo departamento.
@@ -113,11 +113,11 @@ Um comitê de 4 membros deve ser formado a partir de 6 auditores e 5 especialist
 
 - **A)** 190
 - **B)** 240
-- **C)** 215
+- **C)** 215 ✅
 - **D)** 205
 - **E)** 225
 
-Gabarito: sem gabarito confiável
+Gabarito: **C**
 
 > [!quote]- Comentário do TEC
 > Como o comitê terá **pelo menos 2 especialistas**, devemos considerar estes três cenários:
@@ -302,13 +302,13 @@ Gabarito: **A**
 
 Sabe-se que 12% dos contribuintes de uma determinada base são selecionados em uma malha fiscal. Dentre os selecionados, 65% apresentam inconsistências graves, enquanto esse índice é de apenas 4% entre os contribuintes não selecionados. Ao escolher aleatoriamente um contribuinte que apresenta inconsistência grave, a probabilidade aproximada de ele ter sido selecionado na malha fiscal é de
 
-- **A)** 69%
+- **A)** 69% ✅
 - **B)** 95%
 - **C)** 12%
 - **D)** 33%
 - **E)** 57%
 
-Gabarito: sem gabarito confiável
+Gabarito: **A**
 
 > [!quote]- Comentário do TEC
 > Primeiro vamos calcular as probabilidades de inconsistências graves:
@@ -332,13 +332,13 @@ Gabarito: sem gabarito confiável
 
 Considere um dado piramidal com 4 faces numeradas de 1 a 4. A face 2 é duas vezes mais provável do que a 1. A face 3 é 3 vezes mais provável que a face 2 e a face 4 é 4 vezes mais provável que a face 3. A probabilidade condicional de sair a face 1 ou a face 3 sabendo-se que saiu a face 1 ou a face 4 é de
 
-- **A)** 1/25
+- **A)** 1/25 ✅
 - **B)** 1/6
 - **C)** 1/2
 - **D)** 1/4
 - **E)** 1/50
 
-Gabarito: sem gabarito confiável
+Gabarito: **A**
 
 > [!quote]- Comentário do TEC
 > Denotemos por P(1) a probabilidade de ocorrer a face 1.
@@ -379,13 +379,13 @@ Gabarito: sem gabarito confiável
 Uma peça é processada sequencialmente por três máquinas (M1, M2 e M3), cada uma com uma
  probabilidade específica de sucesso ao realizar o processamento. A probabilidade de sucesso da máquina M1 é de 0,95, da máquina M2 é de 0,90, e da máquina M3 é de 0,85. A peça é considerada aprovada apenas se for processada com sucesso pelas três máquinas. A probabilidade de
 
-- **A)** a peça ser processada com sucesso pela máquina M1 e falhar na máquina M2 é de 0,095.
+- **A)** a peça ser processada com sucesso pela máquina M1 e falhar na máquina M2 é de 0,095. ✅
 - **B)** falha total (a peça falhar em todas as máquinas) é igual a 0,001125.
 - **C)** a peça ser aprovada, considerando o sucesso nas três máquinas, é inferior a 70%.
 - **D)** a peça ser processada com sucesso pelas três máquinas é maior do que 75%.
 - **E)** falha em pelo menos uma das máquinas é de 0,3575.
 
-Gabarito: sem gabarito confiável
+Gabarito: **A**
 
 > [!quote]- Comentário do TEC
 > As probabilidades de sucesso são:
@@ -444,9 +444,9 @@ Em uma auditoria tributária, 20% das declarações apresentam erros. Se, dentre
 - **B)** 20%
 - **C)** 14%
 - **D)** 10%
-- **E)** 16%
+- **E)** 16% ✅
 
-Gabarito: sem gabarito confiável
+Gabarito: **E**
 
 > [!quote]- Comentário do TEC
 > A probabilidade de uma declaração ser sinalizada pelo sistema é a probabilidade de que seja sinalizada e tenha erros, ou de que seja sinalizada e não tenha erros.
@@ -553,9 +553,9 @@ Um dado tem 6 faces numeradas de 1 a 6. Para esse dado, sabe-se que, ao jogá-lo
 - **B)** 1/2
 - **C)** 1/9
 - **D)** 2/3
-- **E)** 1/3
+- **E)** 1/3 ✅
 
-Gabarito: sem gabarito confiável
+Gabarito: **E**
 
 > [!quote]- Comentário do TEC
 > **Gabarito: ****Letra E**
@@ -592,11 +592,11 @@ Em uma caixa branca há bolas azuis e vermelhas. As azuis correspondem a 2/5 do 
 
 - **A)** 5/8
 - **B)** 3/5
-- **C)** 27/40
+- **C)** 27/40 ✅
 - **D)** 3/8
 - **E)** 23/40
 
-Gabarito: sem gabarito confiável
+Gabarito: **C**
 
 > [!quote]- Comentário do TEC
 > Vamos primeiro obter as proporções de bolas **vermelhas **em cada caixa. Essas proporções serão as **probabilidades** correspondentes de se retirar uma bola vermelha desta caixa.

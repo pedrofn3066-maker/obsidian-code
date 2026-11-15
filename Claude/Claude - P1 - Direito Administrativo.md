@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 15/11
+
+> [!question]- 15/11/2026 · P1 - Direito Administrativo · prazos mínimos de propostas em dias úteis (análise enxuta do lote R4 da /revisao simulado)
+> **Explicação do Tutor:**
+> Propostas na 14.133: ==sempre dias úteis==. Serviços comuns 10, especiais 25, contratação integrada 60.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Administrativo#Julgamento, habilitação e encerramento (arts. 55 a 71)]] — `MATERIAS/P1 - Direito Administrativo.md:3306` · Lei 14.133/2021, art. 55, II
+
 ### 11/11
 
 > [!question]- 11/11/2026 · Direito Administrativo · Modo de disputa: técnica e preço veda o aberto (revisão R2, reincidente)

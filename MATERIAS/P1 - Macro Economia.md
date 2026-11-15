@@ -398,7 +398,7 @@ Resumo tec: (https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1654)
 | redução de ativos de reserva | <mark style="background:rgba(255,0,0,0.25)">aumento de ativos de reserva</mark> |
 | aumento de obrigações | redução de obrigações |
 
-Em regra, o lançamento ocorre numa conta operacional, com a contrapartida numa <mark>conta de caixa (conta de reservas)</mark>, que registra os meios de pagamento internacionais à disposição do país. Exportação de 100: C Exportação (operacional) 100 / D Ativos de reserva (caixa) 100.
+Em regra, o lançamento ocorre numa conta operacional, com a contrapartida numa <mark>conta de caixa (conta de reservas)</mark>, que registra os meios de pagamento internacionais à disposição do país. Exportação de 100: C Exportação (operacional) 100 / <mark style="background:rgba(255,0,0,0.25)">D Ativos de reserva (caixa) 100</mark>.
 
 **Residentes e não residentes (p. 8–9).** Residente é quem tem o <mark>centro de interesse econômico predominante</mark> no país: desenvolve atividade (por tempo indeterminado, ou determinado superior a 2 anos) ou transação econômica de escala significante. O critério não é morar ou ter sede, é produzir e consumir o PIB do país.
 

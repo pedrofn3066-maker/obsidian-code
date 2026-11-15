@@ -29,6 +29,64 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 15/11
+
+> [!calendar]- 📅 15/11/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 15/11 10:04 · Direito Constitucional · Treino de intervenção do Estado no Município pela /revisao simulado (estilo FCC, item ilustrativo, sem lastro de prova) — intervenção por provimento do TJ: decreto vinculado, sem controle político
+> > Sobre a intervenção do Estado no Município quando o Tribunal de Justiça dá provimento a uma representação, é **correto** afirmar:
+> >
+> > (A) Ela depende de requisição do Supremo Tribunal Federal.
+> > (B) <mark style="background:#affad1">Serve para assegurar a observância de princípios indicados na Constituição Estadual ou para prover a execução de lei, de ordem ou de decisão judicial. A representação é do Procurador-Geral de Justiça, e o decreto do Governador é ato vinculado.</mark>
+> > (C) É hipótese de intervenção espontânea, decretada pelo Governador de ofício.
+> > (D) A representação cabe ao Procurador-Geral da República.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">O decreto é discricionário e sempre passa pela apreciação da Assembleia Legislativa.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Quando o ==TJ dá provimento à representação== do PGJ, o Governador é obrigado a decretar: o ato é <span class="g-cond">vinculado</span> e não há controle político da Assembleia. **(E)** descreve as hipóteses espontâneas (incisos I a III do art. 35), essas sim discricionárias e submetidas à Assembleia em 24 horas.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Hipótese do art. 35 | Iniciativa | Decreto | Controle da Assembleia |
+> > > | --- | --- | --- | --- |
+> > > | I a III (dívida, contas, ensino/saúde) | espontânea | discricionário | sim, em 24 h |
+> > > | IV (provimento do TJ) | representação do PGJ | vinculado | não tem |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Misturar as regras da intervenção espontânea com as da provocada pelo TJ.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#- Intervenção Federal e Estadual (arts. 34 a 36 da CF/1988);]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Constitucional.md:2485-2486` · CF, arts. 35, IV, e 36, § 3º
+>
+> > [!question]- 15/11 16:07 · Direito Constitucional · Treino de espécies normativas do Congresso pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — competência exclusiva do CN (art. 49) sai por decreto legislativo; resolução do CN é só a delegação ao Presidente
+> > O julgamento anual das contas do Presidente da República, competência exclusiva do Congresso Nacional, é formalizado por:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">resolução do Congresso Nacional.</mark>
+> > (B) <mark style="background:#affad1">decreto legislativo, sem sanção presidencial.</mark>
+> > (C) lei ordinária, com sanção presidencial.
+> > (D) resolução da Câmara dos Deputados.
+> > (E) acórdão do Tribunal de Contas da União.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > As competências exclusivas do CN (art. 49), como ==julgar as contas do Presidente==, saem por <span class="g-cond">decreto legislativo</span>, sem sanção. **(A)** usa a resolução do CN, que é o caso único da delegação ao Presidente (art. 68, § 2º), cobrado no item anterior.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Ato | Espécie |
+> > > | --- | --- |
+> > > | competência exclusiva do CN (art. 49) | decreto legislativo |
+> > > | delegação ao Presidente (art. 68, § 2º) | resolução do CN |
+> > > | CD (art. 51) e SF (art. 52) | resolução |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Contaminação pelo item vizinho: a exceção (resolução do CN na delegação) foi aplicada à regra (decreto legislativo no art. 49).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Resumo do capítulo]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Constitucional.md:3118` e `:3126`
+
 ### 13/11
 
 > [!calendar]- 📅 13/11/2026 (1 dúvida · clique para expandir)

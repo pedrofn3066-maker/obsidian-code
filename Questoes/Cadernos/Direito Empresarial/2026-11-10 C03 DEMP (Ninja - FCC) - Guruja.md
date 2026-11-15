@@ -395,10 +395,10 @@ De acordo com o regime jurídico do direito falimentar em vigência:
 - **A)** As deliberações da assembleia-geral de credores previstas na Lei de Falências não poderão ser substituídas pela comprovação da adesão de credores que representem mais da metade do valor dos créditos sujeitos à recuperação judicial.
 - **B)** É permitida a extensão da falência ou de seus efeitos, no todo ou em parte, aos sócios de responsabilidade limitada, aos controladores e aos administradores da sociedade falida, para além da desconsideração da personalidade jurídica.
 - **C)** A conciliação e a mediação deverão ser incentivadas em qualquer grau de jurisdição, podendo a solução consensual versar, dentre outros assuntos, sobre a natureza jurídica e a classificação de créditos, bem como sobre critérios de votação em assembleia geral de credores.
-- **D)** A decretação da falência ou o deferimento do processamento da recuperação judicial implica a suspensão das execuções ajuizadas contra o devedor, inclusive daquelas dos credores particulares do sócio solidário, relativas a créditos ou obrigações sujeitos à recuperação judicial ou à falência.
+- **D)** A decretação da falência ou o deferimento do processamento da recuperação judicial implica a suspensão das execuções ajuizadas contra o devedor, inclusive daquelas dos credores particulares do sócio solidário, relativas a créditos ou obrigações sujeitos à recuperação judicial ou à falência. ✅
 - **E)** Estão sujeitos à recuperação judicial todos os créditos existentes na data do pedido, desde que já vencidos.
 
-Gabarito: sem gabarito confiável
+Gabarito: **D**
 
 > [!quote]- Comentário do TEC
 > Gabarito: **Letra D**.
@@ -796,10 +796,10 @@ De acordo com a atual redação da Lei nº 11.101/2005, o pedido de recuperaçã
 - **A)** abrange exclusivamente os créditos quirografários.
 - **B)** é obrigatório para as microempresas e facultativo para as empresas de pequeno porte.
 - **C)** acarreta a suspensão das execuções movidas contra o devedor, ainda que fundadas em créditos não abrangidos pelo plano.
-- **D)** dispensa a convocação de assembleia-geral de credores para deliberar sobre o plano.
+- **D)** dispensa a convocação de assembleia-geral de credores para deliberar sobre o plano. ✅
 - **E)** só será julgado procedente se houver a concordância expressa de mais da metade dos credores sujeitos ao plano.
 
-Gabarito: sem gabarito confiável
+Gabarito: **D**
 
 > [!quote]- Comentário do TEC
 > Gabarito: **LETRA D**.
@@ -922,11 +922,11 @@ Acerca da recuperação judicial, é correto afirmar:
 
 - **A)** Conforme entendimento sumulado do STJ, a recuperação judicial do devedor principal impede, durante o prazo de cento e oitenta dias contados do deferimento do seu processamento, o prosseguimento das execuções ajuizadas contra terceiros devedores solidários ou coobrigados em geral, por garantia cambial, real ou fidejussória.
 - **B)** Conforme entendimento sumulado do STJ, o Juízo da recuperação judicial é competente para decidir sobre a constrição de quaisquer bens do devedor, ainda que não abrangidos pelo plano de recuperação da empresa.
-- **C)** Depois de deferido o processamento da recuperação judicial, a desistência do pedido pelo devedor dependerá de aprovação da Assembleia Geral de Credores.
+- **C)** Depois de deferido o processamento da recuperação judicial, a desistência do pedido pelo devedor dependerá de aprovação da Assembleia Geral de Credores. ✅
 - **D)** Obtida maioria absoluta em todas as classes de credores, o plano de recuperação apresentado pelo devedor poderá ser modificado, independentemente do consentimento deste, desde que as modificações não impliquem diminuição dos direitos exclusivamente dos credores ausentes.
 - **E)** As objeções formuladas pelos credores ao plano de recuperação, independentemente da matéria que versarem, serão resolvidas pelo Juiz, por decisão fundamentada, sendo admitida a convocação da Assembleia Geral de Credores somente nos casos que envolverem alienação de ativos do devedor ou supressão de garantias reais.
 
-Gabarito: sem gabarito confiável
+Gabarito: **C**
 
 > [!quote]- Comentário do TEC
 > Gabarito: **Letra C**.
@@ -1023,11 +1023,11 @@ A convolação da recuperação judicial em falência
 
 - **A)** decorre do inadimplemento de obrigação não sujeita à recuperação judicial.
 - **B)** implica na invalidação de atos de administração, endividamento, oneração e de alienação praticados durante a recuperação judicial.
-- **C)** ocorre pelo descumprimento de qualquer obrigação assumida no plano de recuperação.
+- **C)** ocorre pelo descumprimento de qualquer obrigação assumida no plano de recuperação. ✅
 - **D)** decorre da apresentação do plano de recuperação.
 - **E)** decorre da aceitação do plano de recuperação.
 
-Gabarito: sem gabarito confiável
+Gabarito: **C**
 
 > [!quote]- Comentário do TEC
 > Gabarito: **LETRA C**

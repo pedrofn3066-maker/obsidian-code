@@ -3,14 +3,14 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 112.60611979166667
+    "scroll": 164.46197589032062
   },
   "Painel/Fila de revisão por tópico.md": {
     "expandedKeys": [
       "item-1-0",
       "item-2-5"
     ],
-    "scroll": 225.61921980574326
+    "scroll": 48.75047576121795
   },
   "MATERIAS/P1 - Direito Administrativo.md": {
     "expandedKeys": [
@@ -30,7 +30,7 @@
   },
   "Painel/Hoje.md": {
     "expandedKeys": [],
-    "scroll": 5.28,
+    "scroll": 0,
     "cursor": {
       "from": {
         "line": 3,
@@ -137,7 +137,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 39.223976903313755
+    "scroll": 0
   },
   "Erradas/ERRO DIREITO ADMINISTRATIVO.md": {
     "expandedKeys": [
@@ -279,9 +279,10 @@
   },
   "Painel/S1 - Revisão de ontem.md": {
     "expandedKeys": [
-      "item-1-0"
+      "item-1-0",
+      "item-1-6"
     ],
-    "scroll": 0
+    "scroll": 123.61740451388889
   },
   "file:/Users/pedrohenriquedavila/Downloads/Busca de Normas Nucleares Oficiais.md": {
     "scroll": 25.951125090733125
@@ -349,5 +350,77 @@
       "item-1-0"
     ],
     "scroll": 158.82394323935057
+  },
+  "Questoes/Cadernos/Direito Financeiro/2026-10-26 C01 AFO (Ninja - FCC) - Guruja.md": {
+    "expandedKeys": [
+      "item-2-1",
+      "item-1-0"
+    ],
+    "scroll": 136.00668402777777
+  },
+  "Questoes/Cadernos/Direito Financeiro/2026-11-08 DIREITO FINANCEIRO - Bloco VI - FCC (Fiscal 4.0) VINTEUM.md": {
+    "expandedKeys": [
+      "item-1-0",
+      "item-2-1"
+    ],
+    "scroll": 161.98155381944446
+  },
+  "Questoes/Cadernos/Direito Financeiro/2026-11-08 DIREITO FINANCEIRO - Bloco I - FCC (Fiscal 4.0) VINTEUM.md": {
+    "expandedKeys": [
+      "item-1-0"
+    ]
+  },
+  "Questoes/Cadernos/Direito Financeiro/2026-11-08 DIREITO FINANCEIRO - Bloco IV - FCC (Fiscal 4.0) VINTEUM.md": {
+    "expandedKeys": []
+  },
+  "Questoes/Cadernos/Direito Financeiro/2026-11-08 DIREITO FINANCEIRO - Bloco VII - FCC (Fiscal 4.0) VINTEUM.md": {
+    "expandedKeys": [
+      "item-1-0"
+    ]
+  },
+  "Questoes/Cadernos/Direito Financeiro/2026-11-08 DIREITO FINANCEIRO - Bloco III - FCC (Fiscal 4.0) VINTEUM.md": {
+    "expandedKeys": [
+      "item-2-1",
+      "item-1-0"
+    ],
+    "scroll": 116.71294955549568
+  },
+  "Questoes/Cadernos/Macro Economia/2026-11-11 C02 MACRO (Ninja - FCC) - Guruja.md": {
+    "expandedKeys": []
+  },
+  "Questoes/Cadernos/Macro Economia/2026-10-28 C01 MACRO (Ninja - FCC) - Guruja.md": {
+    "expandedKeys": []
+  },
+  "Questoes/Cadernos/Micro e Finanças Públicas/2026-11-04 C01 MICRO (Ninja - FCC) - Guruja.md": {
+    "expandedKeys": []
+  },
+  "Questoes/Cadernos/Micro e Finanças Públicas/2026-11-15 ECONOMIA - Completo - FCC (Fiscal 4.0) VINTEUM.md": {
+    "expandedKeys": [
+      "item-1-0",
+      "item-2-1",
+      "item-2-23",
+      "item-2-39",
+      "item-2-53",
+      "item-2-67",
+      "item-2-80"
+    ],
+    "scroll": 1438.4760199652778
+  },
+  "Questoes/Aula/2026-10-12.md": {
+    "expandedKeys": [],
+    "scroll": 0
+  },
+  "Questoes/Cadernos/Direito Constitucional/2026-11-01 C02 DCON (Ninja - FCC) - Guruja.md": {
+    "expandedKeys": []
+  },
+  "Questoes/Cadernos/Direito Constitucional/2026-11-06 C03 DCON (Ninja - FCC) - Guruja.md": {
+    "expandedKeys": []
+  },
+  "Questoes/Cadernos/Direito Constitucional/2026-11-06 C04 DCON (Ninja - FCC) - Guruja.md": {
+    "expandedKeys": [
+      "item-1-0",
+      "item-2-1"
+    ],
+    "scroll": 40.76456212515783
   }
 }

@@ -607,11 +607,11 @@ Gabarito: **A**
 
 - **A)** que a coisa sobre a qual se exerce seja divisível e passível de aquisição do domínio por meio de usucapião.
 - **B)** a detenção da coisa, por si ou em relação de dependência para com outro, em nome deste e em cumprimento de ordens ou instruções suas.
-- **C)** o exercício, pelo possuidor, de modo pleno ou não, de algum dos poderes inerentes à propriedade, direta ou indiretamente.
+- **C)** o exercício, pelo possuidor, de modo pleno ou não, de algum dos poderes inerentes à propriedade, direta ou indiretamente. ✅
 - **D)** que seu exercício seja necessariamente justo e de boa-fé, não violento, clandestino ou precário.
 - **E)** sua aquisição exclusivamente por quem a pretender, em nome próprio, por meio da apropriação física sobre a coisa.
 
-Gabarito: sem gabarito confiável
+Gabarito: **C**
 
 > [!quote]- Comentário do TEC
 > Gabarito: **Letra C**.
@@ -1255,13 +1255,13 @@ Gabarito: sem gabarito confiável
 
 Assinale a alternativa **correta **acerca do direito de propriedade.
 
-- **A)** A propriedade do solo abrange a do espaço aéreo e subsolo correspondentes, mas não as jazidas, minas e demais recursos minerais.
+- **A)** A propriedade do solo abrange a do espaço aéreo e subsolo correspondentes, mas não as jazidas, minas e demais recursos minerais. ✅
 - **B)** O proprietário pode ser privado da coisa, nos casos de expropriação, quando houver perigo público iminente, bem como no de requisição, por necessidade ou utilidade pública ou interesse social.
 - **C)** Quem quer que ache coisa alheia perdida há de restituí-la ao dono ou legítimo possuidor, mas, não o conhecendo, poderá tomá-la para si.
 - **D)** Aquele que possuir, como sua, área urbana de até 450 metros quadrados, por 5 anos ininterruptamente e sem oposição, utilizando-a para sua moradia ou de sua família, adquirir-lhe-á o domínio.
 - **E)** Transfere-se entre vivos a propriedade mediante o registro do título translativo no Registro de Imóveis, o qual será eficaz a partir da sua publicação.
 
-Gabarito: sem gabarito confiável
+Gabarito: **A**
 
 > [!quote]- Comentário do TEC
 > Gabarito: **Letra A**.
@@ -1341,10 +1341,10 @@ João, proprietário de um imóvel rural, denominado Fazenda São João, de dif�
 - **A)** não subsiste, porque a alienação do prédio dominante ou do prédio serviente sempre implica extinção da servidão.
 - **B)** subsiste para Antônio, que é dono do imóvel dominante por sucessão hereditária, mas não subsiste para Joaquim, tendo em vista o princípio da relatividade do contrato, não prejudicando nem beneficiando terceiro.
 - **C)** não subsiste, porque as servidões são intransmissíveis, salvo se outra coisa se dispuser em testamento ou contrato.
-- **D)** subsiste, em benefício de cada porção do prédio dominante, salvo se a servidão se aplicar apenas a certa parte de um dos imóveis resultantes da divisão.
+- **D)** subsiste, em benefício de cada porção do prédio dominante, salvo se a servidão se aplicar apenas a certa parte de um dos imóveis resultantes da divisão. ✅
 - **E)** não subsiste, salvo se houver ratificação por escritura pública, outorgada pelo dono do prédio serviente, aos sucessores do proprietário do prédio dominante.
 
-Gabarito: sem gabarito confiável
+Gabarito: **D**
 
 > [!quote]- Comentário do TEC
 > Gabarito: **Letra D**.

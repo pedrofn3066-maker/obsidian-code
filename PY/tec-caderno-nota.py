@@ -13,6 +13,7 @@ alternativas, gabarito, o que o Pedro marcou e o comentário do TEC recolhido.
 import argparse
 import importlib.util
 import re
+from tec_gabarito import gabarito
 import sys
 from collections import Counter, defaultdict
 from datetime import datetime
@@ -51,7 +52,7 @@ def citar(t):
 def questao(q):
     conc = q.get("concurso") or {}
     alts = q.get("alternativas") or []
-    certa = next((a["letra"] for a in alts if a.get("correta")), None) or q.get("gabarito_comentario")
+    certa = gabarito(q)
     if certa in (None, "None", ""):
         certa = None
     marc = next((a["letra"] for a in alts if a.get("marcada")), None)

@@ -444,10 +444,10 @@ Com base nestas informações, a Cia. Papa Legus, em dezembro de 2017,
 - **A)** não fez nenhum registro.
 - **B)** reconheceu uma perda por desvalorização no valor de R$ 100.000,00.
 - **C)** reconheceu um ganho no valor de R$ 400.000,00.
-- **D)** reconheceu um ganho no valor de R$ 300.000,00.
+- **D)** reconheceu um ganho no valor de R$ 300.000,00. ✅
 - **E)** reconheceu um ganho no valor de R$ 100.000,00.
 
-Gabarito: sem gabarito confiável
+Gabarito: **D**
 
 > [!quote]- Comentário do TEC
 > Questão que trata da **recuperabilidade de ativos **(CPC01)
@@ -509,10 +509,10 @@ Com base nestas informações, nas demonstrações contábeis de 2017 a Cia. Per
 - **A)** não fez nenhum ajuste e manteve o valor contábil de R$ 5.000.000,00.
 - **B)** reconheceu, no resultado, um ganho no valor de R$ 3.000.000,00, uma vez que o valor recuperável é R$ 8.000.000,00.
 - **C)** reconheceu, no resultado, uma perda por desvalorização no valor de R$ 500.000,00, uma vez que o valor recuperável é R$ 4.500.000,00.
-- **D)** reconheceu, no resultado, um ganho no valor de R$ 2.000.000,00, uma vez que o valor recuperável é R$ 8.000.000,00.
+- **D)** reconheceu, no resultado, um ganho no valor de R$ 2.000.000,00, uma vez que o valor recuperável é R$ 8.000.000,00. ✅
 - **E)** reconheceu, no resultado, uma perda por desvalorização no valor de R$ 2.500.000,00, uma vez que o valor recuperável é R$ 4.500.000,00.
 
-Gabarito: sem gabarito confiável
+Gabarito: **D**
 
 > [!quote]- Comentário do TEC
 > Questão que trata da **recuperabilidade de ativos **(CPC01)
@@ -743,12 +743,12 @@ Gabarito: **A**
 A Cia. Só Lucro adquiriu uma máquina, em 30/06/2016, por R$ 500.000,00 à vista, definiu a vida útil da máquina em 9 anos e estimou o valor residual no final do prazo da vida útil em R$ 140.000,00. A Cia. utiliza o método das cotas constantes para cálculo da depreciação e, em 31/12/2018, vendeu a máquina por R$ 300.000,00, à vista. Na venda da máquina apurou-se
 
 - **A)** prejuízo no valor de R$ 140.000,00.
-- **B)** prejuízo no valor de R$ 100.000,00.
+- **B)** prejuízo no valor de R$ 100.000,00. ✅
 - **C)** prejuízo no valor de R$ 200.000,00.
 - **D)** lucro no valor de R$ 40.000,00.
 - **E)** resultado igual a zero.
 
-Gabarito: sem gabarito confiável
+Gabarito: **B**
 
 > [!quote]- Comentário do TEC
 > Gabarito: **Letra B**.
@@ -819,13 +819,13 @@ A Cia. Inovar adquiriu em 01/01/2015 um caminhão por R$ 240.000,00, à vista. P
 
 Em 30/06/2017, a Cia. Inovar vendeu este caminhão por R$ 180.000,00 à vista. O resultado apurado na venda do caminhão foi, em reais,
 
-- **A)** 30.000,00 de prejuízo.
+- **A)** 30.000,00 de prejuízo. ✅
 - **B)** 50.000,00 de lucro.
 - **C)** 20.000,00 de lucro.
 - **D)** 10.000,00 de lucro.
 - **E)** 60.000,00 de prejuízo.
 
-Gabarito: sem gabarito confiável
+Gabarito: **A**
 
 > [!quote]- Comentário do TEC
 > **Gabarito Letra A.**
@@ -864,9 +864,9 @@ A Cia. Industrial adquiriu, em 31/12/2013, uma máquina por R$ 300.000,00 à vis
 - **B)** 36.000,00.
 - **C)** 30.667,00.
 - **D)** 35.500,00.
-- **E)** 32.000,00.
+- **E)** 32.000,00. ✅
 
-Gabarito: sem gabarito confiável
+Gabarito: **E**
 
 > [!quote]- Comentário do TEC
 > Questão sobre depreciação, vejamos:
@@ -1015,12 +1015,12 @@ Em 2012, o projeto estava na fase inicial de pesquisa. Em 2013, a Cia. iniciou a
 Com base nestas informações, o valor que a Cia. Só Softwares apresentou no Balanço Patrimonial de 31/12/2016 para este novo produto foi, em reais,
 
 - **A)** 50.000,00.
-- **B)** 130.000,00.
+- **B)** 130.000,00. ✅
 - **C)** 250.000,00.
 - **D)** 310.000,00.
 - **E)** 380.000,00.
 
-Gabarito: sem gabarito confiável
+Gabarito: **B**
 
 > [!quote]- Comentário do TEC
 > **Gabarito Letra B.**

@@ -19,13 +19,13 @@ Status: sem resposta 24. Bancas: CEBRASPE (CESPE) 17, FCC 4, FGV 3.
 
 Uma Secretaria da Fazenda está implementando governança de TIC baseada no COBIT 2019 para estruturar processos de gerenciamento de dados fiscais, segurança da informação e entrega de serviços digitais aos contribuintes. A alta administração definiu como prioridades estratégicas: garantir conformidade com a LGPD no tratamento de dados tributários, aumentar disponibilidade dos sistemas de arrecadação e reduzir custos operacionais de TIC. O diagnóstico inicial identificou maturidade baixa em processos de gestão de segurança da informação, ausência de indicadores de desempenho para serviços de TIC e falta de alinhamento entre demandas das áreas fiscalizadoras e capacidade de entrega da equipe de tecnologia. Considerando os componentes do sistema de governança do COBIT 2019, a abordagem de implementação que melhor atende esse cenário é
 
-- **A)** utilizar o Design Framework do COBIT 2019 para customizar sistema de governança considerando fatores de design (estratégia empresarial, perfil de risco, conformidade regulatória, papel da TIC), selecionar objetivos de governança e gestão prioritários alinhados às metas institucionais, definir componentes aplicáveis (processos, estruturas organizacionais, fluxos de informação, políticas e competências) e estabelecer métricas específicas para monitorar conformidade com a LGPD, disponibilidade de sistemas e otimização de custos.
+- **A)** utilizar o Design Framework do COBIT 2019 para customizar sistema de governança considerando fatores de design (estratégia empresarial, perfil de risco, conformidade regulatória, papel da TIC), selecionar objetivos de governança e gestão prioritários alinhados às metas institucionais, definir componentes aplicáveis (processos, estruturas organizacionais, fluxos de informação, políticas e competências) e estabelecer métricas específicas para monitorar conformidade com a LGPD, disponibilidade de sistemas e otimização de custos. ✅
 - **B)** implementar todos os 40 objetivos de governança e gestão do COBIT 2019 simultaneamente através de projeto corporativo único coordenado por consultoria externa, estabelecer comitê de governança multidisciplinar para aprovar todas as decisões de TIC e criar documentação completa de políticas e procedimentos antes de iniciar qualquer mudança operacional nos processos atuais.
 - **C)** focar nos processos de gestão da área de Entrega, Serviço e Suporte – Service Support and Delivery (SSD) do COBIT 2019 que tratam diretamente de operações de TIC, delegar responsabilidade de implementação à equipe técnica de infraestrutura com mínimo envolvimento da alta administração e adotar práticas do framework adaptados ao contexto do Specific Values (SV) da Secretaria.
 - **D)** adotar componentes de processos do COBIT 2019 – System Security Value (SSV) relacionados à segurança da informação para atender a LGPD, com menor investimento em componentes do sistema de governança como estruturas organizacionais e fluxos de informação, porque a conformidade regulatória é responsabilidade da área jurídica.
 - **E)** mapear processos atuais de TIC da Secretaria conforme modelo de referência do COBIT – Services Central Value Delivery (SCVD), contratar auditoria externa para avaliar aderência às práticas de governança não só as especificidades do setor público tributário e implementar recomendações de auditoria independentemente de alinhamento com objetivos estratégicos institucionais.
 
-Gabarito: sem gabarito confiável
+Gabarito: **A**
 
 > [!quote]- Comentário do TEC
 > **Gabarito**: **Letra A**
@@ -258,10 +258,10 @@ Acerca das boas práticas em gerenciamento de projetos, julgue o item a seguir.
 
 Consoante o PMBOK 7.ª edição, o escopo, o cronograma e as linhas de base de custo devem ser usados comparativamente para o gerenciamento, mensuração e controle da execução do projeto.
 
-- **A)** Certo
+- **A)** Certo ✅
 - **B)** Errado
 
-Gabarito: **CERTO**
+Gabarito: **A**
 
 > [!quote]- Comentário do TEC
 > **Gabarito: CERTO.**
@@ -292,10 +292,10 @@ Acerca de gestão de projetos e processos, julgue o item subsecutivo.
 
 Na gestão estratégica de projetos, privilegiam-se aqueles com maior potencial de geração de valor para o alcance dos objetivos organizacionais.
 
-- **A)** Certo
+- **A)** Certo ✅
 - **B)** Errado
 
-Gabarito: **CERTO**
+Gabarito: **A**
 
 > [!quote]- Comentário do TEC
 > **Gabarito: CERTO.**
@@ -326,10 +326,10 @@ A respeito dos componentes de entrega de valor do PMBOK 7.ª edição, julgue o 
 
 Os vários componentes que entregam valor funcionam como um sistema e devem estar alinhados às estratégias da organização.
 
-- **A)** Certo
+- **A)** Certo ✅
 - **B)** Errado
 
-Gabarito: **CERTO**
+Gabarito: **A**
 
 > [!quote]- Comentário do TEC
 > **Gabarito: CERTO.**
@@ -419,10 +419,10 @@ Julgue o item subsequente, relativo ao PMBOK 7.ª edição.
 
 O domínio de desempenho da incerteza trata das atividades e funções associadas a riscos e incertezas, e seu resultado esperado é a capacidade de antecipar ameaças e oportunidades.
 
-- **A)** Certo
+- **A)** Certo ✅
 - **B)** Errado
 
-Gabarito: **CERTO**
+Gabarito: **A**
 
 > [!quote]- Comentário do TEC
 > **Gabarito: Certo**.
@@ -457,10 +457,10 @@ Julgue o item subsequente, a respeito de gerenciamento de projetos e gerenciamen
 
 Desempenho da abordagem de desenvolvimento e do ciclo de vida é um dos domínios do PMBOK 7.ª edição, sendo o resultado esperado desse domínio o alcance de um ciclo de vida de projeto que facilite a abordagem de desenvolvimento necessária para produzir os produtos entregues pelo projeto.
 
-- **A)** Certo
+- **A)** Certo ✅
 - **B)** Errado
 
-Gabarito: sem gabarito confiável
+Gabarito: **A**
 
 > [!quote]- Comentário do TEC
 > **Gabarito:**** Certo.**
@@ -670,10 +670,10 @@ Julgue o próximo item, em relação ao PMBOK 7.ª edição.
 
 O plano de gerenciamento dos riscos é um componente do plano de gerenciamento do portfólio que descreve como as atividades de gerenciamento de riscos serão estruturadas e executadas.
 
-- **A)** Certo
+- **A)** Certo ✅
 - **B)** Errado
 
-Gabarito: **CERTO**
+Gabarito: **A**
 
 > [!quote]- Comentário do TEC
 > **Gabarito: CERTO.**

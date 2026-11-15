@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 15/11
+
+> [!question]- 15/11/2026 · P1 - Estatística · falso positivo é erro tipo I, de probabilidade α (análise enxuta do lote R5 da /revisao simulado)
+> **Explicação do Tutor:**
+> Tipo I = ==falso positivo== (rejeita H0 verdadeira, prob. α). Tipo II = falso negativo (não rejeita H0 falsa, prob. β).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Estatística#Testes de Hipóteses]] — `MATERIAS/P1 - Estatística.md:1311-1312`
+
 ### 14/11
 
 > [!question]- 14/11/2026 · P1 - Estatística · Ogiva nos limites, de novo (análise enxuta do R2 da /revisao S1)

@@ -4744,7 +4744,7 @@ As lupas, jurisprudência e pontes de cada dispositivo estão distribuídas pelo
 **Local da Operação**
 
 > Art. 11. O local da operação ou da prestação, para os efeitos da cobrança do imposto e definição do estabelecimento responsável, é: I - tratando-se de mercadoria ou bem: a) o do estabelecimento onde se encontre, no momento da ocorrência do fato gerador; b) onde se encontre, quando em situação irregular pela falta de documentação fiscal ou quando acompanhado de documentação inidônea, como dispuser a legislação tributária; c) o do estabelecimento que transfira a propriedade, ou o título que a represente, de mercadoria por ele adquirida no País e que por ele não tenha transitado; d) importado do exterior, o do estabelecimento onde ocorrer a entrada física; e) importado do exterior, o do domicílio do adquirente, quando não estabelecido; f) aquele onde seja realizada a licitação, no caso de arrematação de mercadoria ou bem importados do exterior e apreendidos ou abandonados; g) o do Estado onde estiver localizado o adquirente, inclusive consumidor final, nas operações interestaduais com energia elétrica e petróleo, lubrificantes e combustíveis dele derivados, quando não destinados à industrialização ou à comercialização; h) o do Estado de onde o ouro tenha sido extraído, quando não considerado como ativo financeiro ou instrumento cambial; i) o de desembarque do produto, na hipótese de captura de peixes, crustáceos e moluscos;
-> II - tratando-se de prestação de serviço de transporte: a) onde tenha início a prestação; b) onde se encontre o transportador, quando em situação irregular pela falta de documentação fiscal ou quando acompanhada de documentação inidônea, como dispuser a legislação tributária; c) REVOGADA;
+> II - tratando-se de prestação de serviço de transporte: <mark style="background:rgba(255,0,0,0.25)">a) onde tenha início a prestação</mark>; b) onde se encontre o transportador, quando em situação irregular pela falta de documentação fiscal ou quando acompanhada de documentação inidônea, como dispuser a legislação tributária; c) REVOGADA;
 > III - tratando-se de prestação onerosa de serviço de comunicação: a) o da prestação do serviço de radiodifusão sonora e de som e imagem, assim entendido o da geração, emissão, transmissão e retransmissão, repetição, ampliação e recepção; b) o do estabelecimento da concessionária ou da permissionária que forneça ficha, cartão, ou assemelhados com que o serviço é pago; c) o do estabelecimento destinatário do serviço, na hipótese e para os efeitos do inciso XIII do art. 12; c-1) o do estabelecimento ou domicílio do tomador do serviço, quando prestado por meio de satélite; d) onde seja cobrado o serviço, nos demais casos;
 > IV - tratando-se de serviços prestados ou iniciados no exterior, o do estabelecimento ou do domicílio do destinatário.
 > V - tratando-se de operações ou prestações interestaduais destinadas a consumidor final, em relação à diferença entre a alíquota interna do Estado de destino e a alíquota interestadual: a) o do estabelecimento do destinatário, quando o destinatário ou o tomador for contribuinte do imposto; b) o do estabelecimento do remetente ou onde tiver início a prestação, quando o destinatário ou tomador não for contribuinte do imposto.
@@ -4864,6 +4864,12 @@ As lupas, jurisprudência e pontes de cada dispositivo estão distribuídas pelo
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 resumo tec: (https://www.tecconcursos.com.br/aulas/materias/210/assuntos/2321)
 
+**Recepção pela CF/88 (ADCT, art. 34, § 8º):** a LC 24/75 <mark>foi recepcionada</mark> pela Constituição de 1988 — é a lei complementar exigida pelo art. 155, § 2º, XII, "g" para regular a forma de concessão e revogação de isenções e benefícios de ICMS. — *Resumo LC 24/75, p. 3*
+
+> [!quote]- Texto literal: ADCT, art. 34, § 8º (Resumo LC 24/75, p. 3)
+> Art. 34 - (...):
+> § 8º - Se, no prazo de sessenta dias contados da promulgação da Constituição, não for editada a lei complementar necessária à instituição do imposto de que trata o art. 155, I, "b", os Estados e o Distrito Federal, mediante convênio celebrado nos termos da Lei Complementar nº 24, de 7 de janeiro de 1975, fixarão normas para regular provisoriamente a matéria.
+
 ![[Captura de Tela 2026-09-01 às 11.24.48.png|748]]
 
 	Art. 1º - 
@@ -4877,7 +4883,13 @@ IV - <u>à quaisquer outros incentivos ou favores fiscais ou financeiro-fiscais,
 (LC 24/75, art. 1º, §único, p. 1)
 
 	Art. 2º - 
-[...] sob a presidência de representantes do Governo federal.
+Os convênios a que alude o art. 1º, serão celebrados em reuniões para as quais tenham sido convocados representantes de todos os Estados e do Distrito Federal, sob a presidência de representantes do Governo federal.
+(LC 24/75, art. 2º, caput, p. 5)
+
+⚠️ A convocação é de representantes de <mark>todos</mark> os Estados e do DF, e a presidência é de representante do <mark>Governo Federal</mark> — <mark>não</mark> é rotativa (FCC 2018 SEFAZ-GO: "presidência rotativa" é a alternativa errada). — *Resumo LC 24/75, p. 5*
+
+> [!quote]- Texto literal: LC 24/75, art. 2º, caput (Resumo LC 24/75, p. 5)
+> Art. 2º - Os convênios a que alude o art. 1º, serão celebrados em reuniões para as quais tenham sido convocados representantes de todos os Estados e do Distrito Federal, sob a presidência de representantes do Governo federal.
 	
 	Art. 10 - 
 Os **convênios** definirão as condições gerais em que se poderão conceder, unilateralmente, anistia, remissão, transação, moratória, parcelamento de débitos fiscais e ampliação do prazo de recolhimento do imposto de circulação de mercadorias.
@@ -4973,6 +4985,13 @@ Linha do tempo: reunião → **10 dias** (resolução no DOU, art. 2º §3º) �
 
 > O Regimento das reuniões de representantes das Unidades da Federação será aprovado em convênio.
 (LC 24/75, art. 11, p. 3)
+
+⚠️ O regimento interno do CONFAZ, hoje, foi aprovado pelo <mark>Convênio ICMS 133/1997</mark> — a LC 24/75 só diz que será aprovado em convênio, não é ela o regimento. — *Resumo LC 24/75, p. 9*
+
+**CONFAZ — finalidade (Convênio ICMS 133/97, art. 1º):** promover ações necessárias à elaboração de <mark>políticas</mark> e <mark>harmonização de procedimentos e normas</mark> inerentes ao exercício da competência tributária dos Estados e do DF, bem como colaborar com o <mark>CMN</mark> na fixação da política de Dívida Pública Interna e Externa dos Estados e do DF e na orientação às instituições financeiras públicas estaduais. — *Resumo LC 24/75, p. 4*
+
+> [!quote]- Texto literal: Convênio ICMS 133/97, art. 1º (Resumo LC 24/75, p. 4)
+> O CONFAZ tem por finalidade promover ações necessárias à elaboração de políticas e harmonização de procedimentos e normas inerentes ao exercício da competência tributária dos Estados e do Distrito Federal, bem como colaborar com o Conselho Monetário Nacional - CMN na fixação da política de Dívida Pública Interna e Externa dos Estados e do Distrito Federal e na orientação às instituições financeiras públicas estaduais.
 
 **Art. 12, §1º-3º — benefícios anteriores à Lei**
 
@@ -5181,6 +5200,44 @@ Linha do tempo: reunião → **10 dias** (resolução no DOU, art. 2º §3º) �
 - O ICMS incide sobre a tarifa de **assinatura básica mensal** da telefonia, independentemente da franquia de minutos (STF, Plenário, RE 912.888/SP, 13/10/2016, Info 843). — *Resumo Jurisp. Trib., p. 34*
 - **Software:** licenciamento ou cessão do direito de uso, padronizado ou por encomenda, é tributável pelo <mark>ISS, e não pelo ICMS</mark> (STF, Plenário, ADI 5.576/SP, 2/8/2021, Info 1024). — *Resumo Jurisp. Trib., p. 33*
 
+- **Súmula STF 573:** não constitui fato gerador do ICMS a saída física de <mark>máquinas, utensílios e implementos a título de comodato</mark> (empréstimo gratuito de coisa não fungível) — não há circulação jurídica. — *Resumo Imp. Estados e DF, p. 9*
+
+> [!quote]- Texto literal: Súmula STF 573 (Resumo Impostos dos Estados e do DF, p. 9)
+> Não constitui fato gerador do imposto de circulação de mercadorias a saída física de máquinas, utensílios e implementos a título de comodato.
+
+- **Veículo usado consignado:** a venda por agência de automóveis de veículo usado <mark>consignado</mark> pelo proprietário <mark>não incide ICMS</mark> — a mera consignação não transfere propriedade nem posse, logo não há circulação jurídica (STJ, REsp 1.321.681/DF, 1ª T., 26/2/2013). — *Resumo Imp. Estados e DF, p. 38*
+
+> [!quote]- Texto literal: STJ, REsp 1.321.681/DF (Resumo Impostos dos Estados e do DF, p. 38)
+> [...] a mera consignação do veículo cuja venda deverá ser promovida por agência de automóveis não representa circulação jurídica da mercadoria, porquanto não induz à transferência da propriedade ou da posse da coisa, inexistindo, dessa forma, troca de titularidade a ensejar o fato gerador do ICMS.
+
+- **Venda de bens do ativo fixo:** não incide ICMS — os bens do ativo fixo não se ajustam ao conceito de <mark>mercadoria</mark> e a venda não é feita com <mark>habitualidade</mark> (STF, RE 194.300/SP, 1ª T., 24/4/1997). ⚠️ Na <mark>importação</mark>, ao contrário, incide ICMS mesmo sobre bem destinado ao ativo fixo (incidência mais ampla). — *Resumo Imp. Estados e DF, p. 39*
+
+> [!quote]- Texto literal: STF, RE 194.300/SP (Resumo Impostos dos Estados e do DF, p. 39)
+> A venda de bens do ativo fixo da empresa não se enquadra na hipótese de incidência determinada pelo art. 155, I, b, da Carta Federal, tendo em vista que, em tal situação, inexiste circulação no sentido jurídico-tributário: os bens não se ajustam ao conceito de mercadorias e as operações não são efetuadas com habitualidade.
+
+- **Tema 705 (STF):** a <mark>inadimplência do usuário</mark> não afasta a incidência nem a exigibilidade do ICMS sobre serviços de telecomunicações. — *Resumo Imp. Estados e DF, p. 48*
+
+> [!quote]- Texto literal: Tema 705 (STF) (Resumo Impostos dos Estados e do DF, p. 48)
+> A inadimplência do usuário não afasta a incidência ou a exigibilidade do ICMS sobre serviços de telecomunicações.
+
+- **Tema 1012 (STF):** é constitucional a incidência do ICMS sobre a venda, feita por <mark>locadora de veículos</mark>, de automóvel com <mark>menos de 12 meses</mark> da aquisição da montadora. — *Resumo Imp. Estados e DF, p. 48*
+
+> [!quote]- Texto literal: Tema 1012 (STF) (Resumo Impostos dos Estados e do DF, p. 48)
+> É constitucional a incidência do ICMS sobre a operação de venda, realizada por locadora de veículos, de automóvel com menos de 12 (doze) meses de aquisição da montadora.
+
+- **Súmula STJ 432:** as empresas de <mark>construção civil</mark> não estão obrigadas a pagar ICMS sobre mercadorias adquiridas como <mark>insumos em operações interestaduais</mark>. ⚠️ Esvaziada pela <mark>EC 87/2015</mark> (DIFAL a consumidor final). — *Resumo Imp. Estados e DF, p. 41–42*
+
+> [!quote]- Texto literal: Súmula STJ 432 (Resumo Impostos dos Estados e do DF, p. 41–42)
+> As empresas de construção civil não estão obrigadas a pagar ICMS sobre mercadorias adquiridas como insumos em operações interestaduais.
+
+> [!tip]- Lupa: Súmula 432 × DIFAL (EC 87/2015)
+> A Súmula 432 nasceu quando a entrada interestadual de insumos não era alcançada; a EC 87/2015 mudou o cenário ao criar o DIFAL para consumidor final não contribuinte.
+> Passo a passo: (1) a construtora adquire insumos em operação interestadual; (2) a Súmula 432 afastava o ICMS nessa aquisição; (3) após a EC 87/2015, o DIFAL (art. 155, § 2º, VII–VIII, CF) passou a ser devido na entrada para consumidor final não contribuinte — logo, citar a Súmula 432 sem a ressalva da EC 87/2015 é a pegadinha.
+> O erro clássico: aplicar a Súmula 432 como regra atual, ignorando a EC 87/2015.
+
+> [!info]- Ponte
+> - `### Alíquotas interestaduais e DIFAL (EC 87/2015 e LC 190/2022)` (abaixo, nesta mesma nota): a EC 87/2015 e a LC 190/2022 que esvaziam a Súmula 432 estão lastreadas lá.
+
 **Art. 2º, I-III + §1º-2º — hipóteses de incidência**
 
 > Art. 2° O imposto incide sobre: I - operações relativas à circulação de mercadorias, inclusive o fornecimento de alimentação e bebidas em bares, restaurantes e estabelecimentos similares; II - prestações de serviços de transporte interestadual e intermunicipal, por qualquer via, de pessoas, bens, mercadorias ou valores; III - prestações onerosas de serviços de comunicação, por qualquer meio, inclusive a geração, a emissão, a recepção, a transmissão, a retransmissão, a repetição e a ampliação de comunicação de qualquer natureza.
@@ -5207,6 +5264,19 @@ Linha do tempo: reunião → **10 dias** (resolução no DOU, art. 2º §3º) �
 
 **Jurisprudência (Resumo VINTEUM D. Tributário)**
 - **Súmula STJ 649:** não incide ICMS sobre o serviço de **transporte interestadual de mercadorias destinadas ao exterior**. — *Resumo Jurisp. Trib., p. 30*
+
+- **Transformação, incorporação, fusão e cisão:** não são fato gerador de ICMS — são fenômenos de natureza civil, sem operação comercial (STJ, REsp 242.721/SC, 1ª T., 19/6/2001). — *Resumo Imp. Estados e DF, p. 39*
+
+> [!quote]- Texto literal: STJ, REsp 242.721/SC (Resumo Impostos dos Estados e do DF, p. 39)
+> [...] A transformação em qualquer de suas facetas das sociedades não é fato gerador de ICMS.
+
+- **Tema 689 (STF):** o ICMS sobre a operação interestadual de <mark>fornecimento de energia elétrica a consumidor final</mark>, para emprego em processo de industrialização, cabe <mark>em sua totalidade ao Estado de destino</mark>, não podendo o Estado de origem cobrá-lo. — *Resumo Imp. Estados e DF, p. 48*
+
+> [!quote]- Texto literal: Tema 689 (STF) (Resumo Impostos dos Estados e do DF, p. 48)
+> Segundo o artigo 155, § 2º, X, b, da CF/1988, cabe ao Estado de destino, em sua totalidade, o ICMS sobre a operação interestadual de fornecimento de energia elétrica a consumidor final, para emprego em processo de industrialização, não podendo o Estado de origem cobrar o referido imposto.
+
+> [!info]- Ponte
+> - `### Local da operação e da prestação` (abaixo, nesta mesma nota): art. 11, I, "g" já fixa o local no Estado do adquirente/consumidor final nas operações interestaduais com energia elétrica — base da tese do Tema 689.
 
 **Art. 3º, I, II, IV, V, IX — rol de não incidência**
 
@@ -5239,14 +5309,19 @@ Só incide ICMS se houver a **venda do bem** ao arrendatário; enquanto isso nã
 
 > [!tip]- Lupa: leasing internacional × leasing nacional
 > A regra não tributa quem só usa um bem sem comprá-lo — o dono continua sendo a instituição financeira.
-> Passo a passo (STF): (1) leasing internacional só tributa **operações internas** — se a arrendatária brasileira nunca exerce a opção de compra, pode devolver o bem ao arrendante estrangeiro, e não incide ICMS; (2) exceção: leasing de **aeronaves e peças/equipamentos p/ manutenção** — aí incide o ICMS na importação (CF art. 155 X "a"), porque a lei trata esse bem como de intuito comercial.
-> O erro clássico: achar que todo leasing internacional é livre de ICMS — a exceção das aeronaves inverte a regra geral. (p. 3)
+> Passo a passo (STF, **Tema 297** — RE 540.829; RE 226.899): (1) no arrendamento mercantil **internacional não incide ICMS** — inclusive na entrada de **aeronave importada sob leasing** — porque não há transferência de titularidade enquanto a opção de compra não é exercida; (2) exceção: se houver **antecipação da opção de compra**, configurada a transferência da titularidade do bem, aí incide o ICMS.
+> O erro clássico: achar que o leasing internacional de aeronaves é exceção e incide ICMS — o STF (Tema 297) fixou a **não incidência** para todo leasing internacional, salvo a antecipação da opção de compra. ⚠️ *Corrige a versão anterior, que tratava aeronaves como exceção.* (p. 3)
 
 ### Fato gerador — momento da ocorrência
 - [ ] status [dom:: 2] [peso:: 3]
 
 **Jurisprudência (Resumo VINTEUM D. Tributário)**
 - **Súmula STJ 166:** não constitui fato gerador o simples <mark>deslocamento de mercadoria entre estabelecimentos do mesmo contribuinte</mark>. **Súmula STF 661:** na entrada de mercadoria importada, é legítima a cobrança por ocasião do <mark>desembaraço aduaneiro</mark>. — *Resumo Jurisp. Trib., p. 28 e 30*
+
+- **Súmula Vinculante 48:** na entrada de mercadoria importada do exterior, é legítima a cobrança do ICMS por ocasião do <mark>desembaraço aduaneiro</mark> — versão vinculante da Súmula STF 661 (já registrada acima). — *Resumo Imp. Estados e DF, p. 12*
+
+> [!quote]- Texto literal: Súmula Vinculante 48 (Resumo Impostos dos Estados e do DF, p. 12)
+> Na entrada de mercadoria importada do exterior, é legítima a cobrança do ICMS por ocasião do desembaraço aduaneiro.
 
 **Art. 12, I-XVI — rol do momento do fato gerador**
 
@@ -5283,6 +5358,14 @@ Só incide ICMS se houver a **venda do bem** ao arrendatário; enquanto isso nã
 > Cada alínea resolve um cenário diferente — a banca gosta de misturar os casos.
 > Passo a passo: (1) mercadoria comum, no estabelecimento → alínea a; (2) mercadoria irregular (sem nota) → alínea b, local onde foi encontrada, não importa origem/destino; (3) venda sem a mercadoria passar pelo vendedor → alínea c; (4) importação por empresa → alínea d (entrada física); (5) importação por pessoa física → alínea e (domicílio); (6) arrematação de bem importado apreendido → alínea f (onde ocorreu a licitação, mesmo que a apreensão tenha sido em outro lugar).
 > O erro clássico: aplicar a regra de importação (d/e) pra toda entrada de mercadoria de fora — essas alíneas só valem pra importação do **exterior**, não pra operação interestadual comum.
+
+**Sujeito ativo na importação — Tema 520 (STF):** o sujeito ativo do ICMS na importação é o <mark>Estado onde está domiciliado ou estabelecido o destinatário legal</mark> da operação, <mark>não</mark> o Estado do desembaraço físico. — *Resumo Imp. Estados e DF, p. 45*
+
+> [!quote]- Texto literal: Tema 520 (STF) (Resumo Impostos dos Estados e do DF, p. 45)
+> O sujeito ativo da obrigação tributária de ICMS incidente sobre mercadoria importada é o Estado-membro no qual está domiciliado ou estabelecido o destinatário legal da operação que deu causa à circulação da mercadoria, com a transferência de domínio.
+
+> [!info]- Ponte
+> - Art. 11, I, "d" e "e" (acima): o local do FG na importação é o da entrada física (estabelecimento) ou do domicílio do adquirente (não estabelecido) — o Tema 520 fecha a distinção entre **local do FG** e **sujeito ativo** (destinatário legal) na importação.
 
 **Art. 11, II-V — transporte, comunicação, exterior, DIFAL**
 
@@ -5433,6 +5516,24 @@ A regra geral do art. 12 I é a **saída** da mercadoria; para a ST (p/ frente o
 **Jurisprudência (Resumo VINTEUM D. Tributário)**
 - **Súmula STJ 237:** nas operações com cartão de crédito, os encargos do financiamento não entram no cálculo do ICMS. **Súmula STJ 395:** o ICMS incide sobre o valor da **venda a prazo** constante da nota fiscal. **Súmula STJ 431:** é ilegal a cobrança com base no valor da mercadoria submetido ao regime de **pauta fiscal**. **Súmula STJ 457:** os **descontos incondicionais** nas operações mercantis não se incluem na base de cálculo. — *Resumo Jurisp. Trib., p. 29–30*
 
+- **Tema 176 (STF):** a <mark>demanda de potência elétrica</mark> não é passível, por si só, de tributação via ICMS — só integram a base de cálculo os valores de <mark>efetivo consumo</mark> de energia. Reforça a Súmula STJ 391 (já registrada). — *Resumo Imp. Estados e DF, p. 41*
+
+> [!quote]- Texto literal: Tema 176 (STF) (Resumo Impostos dos Estados e do DF, p. 41)
+> A demanda de potência elétrica não é passível, por si só, de tributação via ICMS, porquanto somente integram a base de cálculo desse imposto os valores referentes àquelas operações em que haja efetivo consumo de energia elétrica pelo consumidor.
+
+- **TUSD/TUST — Tema Repetitivo 986 (STJ):** a TUST e/ou a TUSD, quando lançada na fatura de energia elétrica como encargo a ser suportado diretamente pelo <mark>consumidor final</mark> (livre ou cativo), <mark>integra a base de cálculo do ICMS</mark> (art. 13, § 1º, II, "a", da LC 87/96). ⚠️ O <mark>Tema 956 (STF)</mark> declarou a controvérsia <mark>infraconstitucional</mark> (sem repercussão geral), e a <mark>ADI 7195</mark> suspendeu o art. 3º, X, da LC 87/96 (incluído pela LC 194/2022). — *Resumo Imp. Estados e DF, p. 51–52*
+
+> [!quote]- Texto literal: Tema Repetitivo 986 (STJ) (Resumo Impostos dos Estados e do DF, p. 51–52)
+> A Tarifa de Uso do Sistema de Transmissão (TUST) e/ou a Tarifa de Uso de Distribuição (TUSD), quando lançada na fatura de energia elétrica, como encargo a ser suportado diretamente pelo consumidor final (seja ele livre ou cativo), integra, para os fins do art. 13, § 1º, II, "a", da LC 87/1996, a base de cálculo do ICMS.
+
+> [!tip]- Lupa: TUSD/TUST — entra ou não na base?
+> A pergunta é se a tarifa pelo uso da rede (transmissão/distribuição) compõe o valor tributável do ICMS-energia. O Tema 986 responde: depende de quem suporta o encargo.
+> Passo a passo: (1) a TUST/TUSD foi lançada na fatura como encargo do consumidor final? (2) se sim (consumidor livre ou cativo), integra a BC do ICMS; (3) se o encargo é suportado pela distribuidora/geradora (não repassado ao consumidor final), não integra.
+> O erro clássico: achar que a TUST/TUSD nunca integra a BC (por causa do Tema 956/ADI 7195) — o Tema 956 só disse que a controvérsia é infraconstitucional, e a ADI 7195 suspendeu o art. 3º, X (não incidência), não a tese do 986.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#8. ICMS — energia, telecomunicações e combustíveis; serviços (arts. 68 a 70, 74 a 76)]]: o ICMS sobre energia elétrica (arts. 68 a 70 do CTN) está lastreado lá.
+
 **Art. 13, I-X — composição da base de cálculo**
 
 > Art. 13. A base de cálculo do imposto é: I - na saída de mercadoria [incisos I, III e IV do art. 12], o valor da operação; II - no fornecimento de alimentação/bebidas, o valor da operação, compreendendo mercadoria e serviço; III - na prestação de serviço de transporte interestadual/intermunicipal e de comunicação, o preço do serviço; IV - no fornecimento com prestação de serviço: a) o valor da operação; b) o preço corrente da mercadoria fornecida ou empregada; V - na importação, a soma: a) o valor da mercadoria/bem constante dos documentos de importação; b) imposto de importação; c) imposto sobre produtos industrializados; d) imposto sobre operações de câmbio; e) quaisquer outros impostos, taxas, contribuições e despesas aduaneiras; VI - no recebimento de serviço prestado no exterior, o valor da prestação, acrescido dos encargos relacionados à sua utilização; VII - na aquisição em licitação, o valor da operação acrescido dos impostos de importação e sobre produtos industrializados e das despesas cobradas ou debitadas ao adquirente; VIII - na entrada de combustíveis/energia de outro Estado, o valor da operação de que decorrer a entrada; IX - nas hipóteses dos incisos XIII e XV do art. 12 (DIFAL contribuinte): a) o valor da operação ou prestação no Estado de origem, para o cálculo do imposto devido a esse Estado; b) o valor da operação ou prestação no Estado de destino, para o cálculo do imposto devido a esse Estado; X - nas hipóteses dos incisos XIV e XVI do art. 12 (DIFAL não contribuinte), o valor da operação ou o preço do serviço, para o cálculo do imposto devido ao Estado de origem e ao de destino.
@@ -5515,6 +5616,14 @@ A regra geral do art. 12 I é a **saída** da mercadoria; para a ST (p/ frente o
 **Jurisprudência (Resumo VINTEUM D. Tributário)**
 - São constitucionais as leis estaduais e distritais editadas <mark>após a EC 87/2015 e antes da LC 190/2022</mark> que instituíram o **DIFAL** nas operações a consumidor final não contribuinte, mas essas leis produzem efeitos <mark>somente a partir da vigência da LC 190/2022</mark> e naquilo que for compatível (STF, Plenário, RE 1.426.271/CE, 21/10/2025, Info 1196). — *Resumo Jurisp. Trib., p. 30–31*
 
+- **ADI 7066 (STF):** a <mark>LC 190/2022 não estabeleceu nova relação tributária</mark> — só regulamentou o DIFAL já previsto na CF/EC 87/2015. Logo, sujeita-se apenas à <mark>anterioridade nonagesimal</mark> (vigência após 90 dias), <mark>não</mark> à anterioridade anual. — *Resumo Imp. Estados e DF, p. 21*
+
+> [!quote]- Texto literal: ADI 7066 (STF) (Resumo Impostos dos Estados e do DF, p. 21)
+> [...] a Lei Complementar nº 190/2022 não estabeleceu nova relação tributária e, consequentemente, deve ter vigência após 90 dias de sua promulgação, fixando a necessidade de observação apenas da anterioridade nonagesimal.
+
+> [!info]- Ponte
+> - RE 1.426.271/CE (já registrado acima, neste mesmo heading): complementa — as leis estaduais/distritais do DIFAL editadas entre a EC 87/2015 e a LC 190/2022 só produzem efeitos a partir da LC 190/2022.
+
 **Art. 13, §3º, §6º-7º — cálculo do DIFAL**
 
 > § 3º No caso da alínea "b" do inciso IX e do inciso X do caput deste artigo, o imposto a pagar ao Estado de destino será o valor correspondente à diferença entre a alíquota interna do Estado de destino e a interestadual.
@@ -5536,6 +5645,14 @@ A regra geral do art. 12 I é a **saída** da mercadoria; para a ST (p/ frente o
 
 **Jurisprudência (Resumo VINTEUM D. Tributário)**
 - **Súmula STJ 509:** é lícito ao comerciante de boa-fé aproveitar os créditos de ICMS de nota fiscal posteriormente declarada **inidônea**, quando demonstrada a veracidade da compra e venda. — *Resumo Jurisp. Trib., p. 30*
+
+- **Correção monetária de créditos escriturais:** depende de <mark>lei estadual autorizadora</mark> — sem ela, não há direito à correção monetária dos créditos escriturais do ICMS, inclusive dos créditos acumulados transpostos de um período a outro (STF, AI 388.888-AgR, 2ª T., 31/8/2010). — *Resumo Imp. Estados e DF, p. 37*
+
+> [!quote]- Texto literal: STF, AI 388.888-AgR (Resumo Impostos dos Estados e do DF, p. 37)
+> Conforme orientação firmada pelo STF, depende de lei autorizadora a correção monetária de créditos escriturais do ICMS. Orientação que também se aplica aos casos de créditos acumulados, transpostos de um período de apuração aos sucessivos.
+
+> [!info]- Ponte
+> - `### Crédito acumulado: formação, utilização e transferência` (abaixo, nesta mesma nota): a transposição de saldos credores acumulados que a tese alcança está lastreada lá (art. 25).
 
 **Art. 19-20 — não cumulatividade e direito ao crédito**
 
@@ -7841,7 +7958,7 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 >
 > 1 - guia informativa, não anual, referente ao ICMS, exceto devida por contribuinte optante pelo Simples Nacional: multa de 120 UPF-RS por guia; (Redação Lei 14.805/15)
 >
-> 2 - guia informativa <mark style="background:rgba(255,0,0,0.25)">anual</mark> referente ao ICMS: multa equivalente a 1% (um por cento) do valor adicionado no período de referência, não inferior a 50 UPF-RS por guia; (Redação Lei 14.805/15)
+> 2 - guia informativa <mark style="background:rgba(255,0,0,0.25)">anual</mark> referente ao ICMS: multa equivalente a 1% (um por cento) do valor adicionado no período de referência, <mark style="background:rgba(255,0,0,0.25)">não inferior a 50 UPF-RS por guia</mark>; (Redação Lei 14.805/15)
 >
 > 3 - guia informativa, não anual, referente ao ICMS, devida por contribuinte optante pelo Simples Nacional: multa de <mark style="background:rgba(255,0,0,0.25)">30 UPF-RS por guia</mark>; (Redação Lei 14.805/15)
 >

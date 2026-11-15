@@ -21,10 +21,10 @@ A respeito das demonstrações contábeis, julgue o item que se segue, conforme 
 
 A depreciação, a perda cambial não realizada e o resultado negativo de equivalência patrimonial são exemplos de eventos contábeis cujos valores se somam ao lucro líquido antes do IR e da CSLL para determinar o fluxo de caixa líquido advindo das atividades operacionais em demonstrações dos fluxos de caixa elaboradas pelo método indireto.
 
-- **A)** Certo
+- **A)** Certo ✅
 - **B)** Errado
 
-Gabarito: **C**
+Gabarito: **A**
 
 > [!quote]- Comentário do TEC
 > **Gabarito: CERTO**
@@ -110,9 +110,9 @@ Com base nas normas brasileiras de contabilidade emitidas pelo CPC, especialment
 Integram os equivalentes de caixa todas as aplicações financeiras classificadas como ativo circulante.
 
 - **A)** Certo
-- **B)** Errado
+- **B)** Errado ✅
 
-Gabarito: **E**
+Gabarito: **B**
 
 > [!quote]- Comentário do TEC
 > **Gabarito: ERRADO**
@@ -226,9 +226,9 @@ Julgue o item a seguir, à luz do Pronunciamento Técnico 26 (R1) – Apresenta�
 A demonstração dos fluxos de caixa, elaborada pelo regime de competência, apresenta informações que permitem ao usuário avaliar tanto a capacidade de a entidade gerar caixa e equivalentes de caixa quanto as necessidades da entidade para utilizar esses fluxos de caixa.
 
 - **A)** Certo
-- **B)** Errado
+- **B)** Errado ✅
 
-Gabarito: **E**
+Gabarito: **B**
 
 > [!quote]- Comentário do TEC
 > **Gabarito: ERRADO**
@@ -259,9 +259,9 @@ Em relação às demonstrações contábeis, julgue o item a seguir, segundo a n
 Em geral, o fluxo de caixa das atividades operacionais está relacionado a transações e a outros eventos desvinculados do resultado do exercício social.
 
 - **A)** Certo
-- **B)** Errado
+- **B)** Errado ✅
 
-Gabarito: **E**
+Gabarito: **B**
 
 > [!quote]- Comentário do TEC
 > **Gabarito: ERRADO**
@@ -293,9 +293,9 @@ No que se refere a itens patrimoniais ativos diversos, julgue o próximo item.
 Fazem parte dos equivalentes de caixa todas as aplicações financeiras de curto prazo de alta liquidez.
 
 - **A)** Certo
-- **B)** Errado
+- **B)** Errado ✅
 
-Gabarito: **E**
+Gabarito: **B**
 
 > [!quote]- Comentário do TEC
 > **Gabarito: ERRADO**
@@ -330,9 +330,9 @@ A respeito da avaliação e mensuração de itens patrimoniais ativos e passivos
 Classificam-se como equivalentes de caixa os ativos circulantes cujo valor esteja sujeito a baixo risco de oscilação e que sejam facilmente conversíveis em um montante conhecido de caixa.
 
 - **A)** Certo
-- **B)** Errado
+- **B)** Errado ✅
 
-Gabarito: **E**
+Gabarito: **B**
 
 > [!quote]- Comentário do TEC
 > **Gabarito: ERRADO**
@@ -407,10 +407,10 @@ Acerca de noções de contabilidade financeira, julgue o item subsequente.
 
 As contas de empréstimos e resgate de títulos de dívida incluem-se no demonstrativo dos fluxos de caixa.
 
-- **A)** Certo
+- **A)** Certo ✅
 - **B)** Errado
 
-Gabarito: **C**
+Gabarito: **A**
 
 > [!quote]- Comentário do TEC
 > **Gabarito: CERTO**
@@ -437,10 +437,10 @@ No que se refere à demonstração dos fluxos de caixa e à demonstração do va
 
 Na demonstração dos fluxos de caixa das entidades que não são instituições financeiras, os juros pagos durante o período coberto pela demonstração podem ser classificados como fluxos de caixa das atividades operacionais ou como fluxos de caixa das atividades de financiamento.
 
-- **A)** Certo
+- **A)** Certo ✅
 - **B)** Errado
 
-Gabarito: **C**
+Gabarito: **A**
 
 > [!quote]- Comentário do TEC
 > **Gabarito: CERTO**
@@ -465,10 +465,10 @@ Em relação à elaboração das demonstrações contábeis, julgue o item segui
 
 As modificações verificadas ao longo do exercício no saldo de caixa e seus equivalentes devem ser segregadas, pelo menos, em operacionais, de financiamentos e de investimentos.
 
-- **A)** Certo
+- **A)** Certo ✅
 - **B)** Errado
 
-Gabarito: sem gabarito confiável
+Gabarito: **A**
 
 > [!quote]- Comentário do TEC
 > Gabarito: **CERTO**.
@@ -569,9 +569,9 @@ Relativamente à demonstração de fluxos de caixa (DFC), julgue o item a seguir
 A elaboração e publicação da DFC é facultativa para as companhias abertas que, na data do balanço, tenham patrimônio líquido inferior a R$ 2 milhões.
 
 - **A)** Certo
-- **B)** Errado
+- **B)** Errado ✅
 
-Gabarito: **E**
+Gabarito: **B**
 
 > [!quote]- Comentário do TEC
 > **Gabarito: ERRADO.**
@@ -590,10 +590,10 @@ Julgue o próximo item, de acordo com os princípios de contabilidade, disciplin
 
 Os fluxos de caixa excluem os movimentos entre itens que constituem caixa ou equivalentes, pois esses componentes não são parte das atividades operacionais, de investimento e de financiamento da entidade.
 
-- **A)** Certo
+- **A)** Certo ✅
 - **B)** Errado
 
-Gabarito: **C**
+Gabarito: **A**
 
 > [!quote]- Comentário do TEC
 > **Gabarito: Certo**

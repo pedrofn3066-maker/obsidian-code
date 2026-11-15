@@ -781,13 +781,13 @@ Em 31/12/2023 a empresa identificou os seguintes valores justos para as três ap
 
 O valor total que impactou o resultado da empresa no ano de 2021, decorrente dessas aplicações foi, em reais:
 
-- **A)** 37.000
+- **A)** 37.000 ✅
 - **B)** 35.000
 - **C)** 33.000
 - **D)** 32.000
 - **E)** 30.000
 
-Gabarito: sem gabarito confiável
+Gabarito: **A**
 
 > [!quote]- Comentário do TEC
 > Gabarito: **Letra A**.
@@ -1620,9 +1620,9 @@ No Balanço Patrimonial de 31/12/2016, os valores que deveriam ter sido evidenci
 - **B)** 814.464,80, 406.425,60 e 204.020,00
 - **C)** 814.464,80, 406.425,60 e 202.000,00
 - **D)** 800.000,00, 400.000,00 e 204.020,00
-- **E)** 816.000,00, 402.000,00 e 204.020,00
+- **E)** 816.000,00, 402.000,00 e 204.020,00 ✅
 
-Gabarito: sem gabarito confiável
+Gabarito: **E**
 
 > [!quote]- Comentário do TEC
 > Texto associado

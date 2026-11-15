@@ -8,6 +8,25 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 15/11
+
+> [!question]- 15/11/2026 · P2 - Tecnologia da Informação · segurança depende de força do algoritmo, sigilo e comprimento da chave; algoritmo é público (análise enxuta do lote 1 da /aula)
+> **Explicação do Tutor:**
+> Kerckhoff: o ==algoritmo é público==, o segredo está só na ==chave==.
+> Três fatores de segurança: ==força do algoritmo==, ==sigilo da chave== e ==comprimento da chave==.
+> Alternativa que exige algoritmo secreto está errada, mesmo citando Kerckhoff.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Fator | Pode ser público? |
+> > | --- | --- |
+> > | força do algoritmo | sim (o algoritmo é público) |
+> > | sigilo da chave | não: a chave secreta/privada não pode vazar |
+> > | comprimento da chave | sim (tamanho é conhecido; chave curta é frágil) |
+> > | detalhes de implementação do algoritmo | sim, irrelevantes para a segurança |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] — MATERIAS/P2 - Tecnologia da Informação.md:376 e :457 · PDF (1. Segurança da Informação, p. 34-36)
+
 ### 13/11
 
 > [!question]- 13/11/2026 · Tecnologia da Informação · PMBOK 7: princípio × domínio, reincidente (P8 da /slot S5)

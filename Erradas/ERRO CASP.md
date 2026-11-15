@@ -11,6 +11,9 @@ tags:
 ---
 
 ## 🎯 Mapeamento de Pontos Cegos
+> [!example]- 🗺️ Mapa mental: Erros da /revisao S1 de 15/11 (CASP, LTE, Reforma, Custos)
+> ![[Mapa de erros - S1 (15-11).excalidraw]]
+
 > [!example]- 🗺️ Mapa mental: Caminho do erro: revisão de 09/11 (Tributário, Reforma, CASP, Contabilidade Geral)
 > ![[Mapa de raciocínio - Revisão (09-11).excalidraw]]
 
@@ -30,6 +33,102 @@ tags:
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 15/11
+
+> [!calendar]- 📅 15/11/2026 (4 dúvidas · clique para expandir)
+> > [!question]- 15/11 06:15 · CASP · Treino de redução ao valor recuperável pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — depois da perda, depreciação recalculada sobre o valor revisado (reincidente)
+> > Um ente público tem um imobilizado com valor contábil de R$ 100.000, valor recuperável apurado de R$ 80.000, vida útil remanescente de 4 anos e sem valor residual. Pela NBC TSP de redução ao valor recuperável, é correto afirmar:
+> >
+> > (A) a perda de R$ 20.000 vai direto ao patrimônio líquido, e a depreciação anual segue em R$ 25.000.
+> > (B) <mark style="background:#affad1">a perda de R$ 20.000 é reconhecida imediatamente no resultado, como VPD, e a depreciação anual passa a R$ 20.000.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">a perda de R$ 20.000 é reconhecida no resultado, mas a depreciação anual segue em R$ 25.000, calculada sobre o valor original.</mark>
+> > (D) a perda de R$ 20.000 é lançada em ajustes de exercícios anteriores, e a depreciação anual passa a R$ 20.000.
+> > (E) a perda só é reconhecida quando o ativo for alienado; até lá, a depreciação anual segue em R$ 25.000.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Depois da perda, o ativo passa a valer o novo valor contábil, e é ==sobre ele== que a depreciação segue: a depreciação futura é <span class="g-cond">recalculada sobre o valor contábil revisado</span>, ao longo da vida útil remanescente. Aqui, 80.000 ÷ 4 = <span class="g-num">R$ 20.000</span> por ano. **(C)** acertou a perda no resultado, mas manteve a base antiga (100.000 ÷ 4).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (14/11 e 15/11): manter a depreciação sobre o valor anterior à perda.
+> >
+> > > [!tip] 💡 Macete
+> > > Perdeu valor, refaz a conta: novo valor contábil ÷ vida útil restante.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#Mecânica do teste — igual nas duas normas]]
+> > > **Fonte:** `MATERIAS/P2 - CASP.md:900-902` (NBC TSP 09 e 10)
+>
+> > [!question]- 15/11 06:20 · CASP · Treino de reversão de impairment na unidade geradora de caixa pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — reversão na UGC: proporcional ao valor contábil, não ao recuperável (reincidente)
+> > Na reversão de perda por redução ao valor recuperável de uma unidade geradora de caixa, o valor revertido é
+> >
+> > (A) <mark style="background:#affad1">reconhecido como VPA e alocado aos ativos da unidade proporcionalmente ao valor contábil de cada um.</mark>
+> > (B) reconhecido no patrimônio líquido e alocado proporcionalmente ao valor contábil dos ativos.
+> > (C) reconhecido como VPA e alocado em partes iguais entre os ativos da unidade.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">reconhecido como VPA e alocado proporcionalmente ao valor recuperável de cada ativo.</mark>
+> > (E) admitido pela simples passagem do tempo e alocado proporcionalmente ao valor contábil dos ativos.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A reversão vai ==imediatamente para o resultado como VPA== e, na unidade geradora de caixa, é repartida entre os ativos <span class="g-cond">proporcionalmente ao valor contábil</span> de cada um. **(D)** trocou a base do rateio pelo valor recuperável, que é o número do teste, não o critério de alocação. **(E)** cai na regra de que a passagem do tempo não justifica reversão.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (14/11 e 15/11): trocar 'valor contábil' por 'valor recuperável' no rateio.
+> >
+> > > [!tip] 💡 Macete
+> > > Rateio da UGC sempre pelo que está no livro: valor contábil.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#Reversão]]
+> > > **Fonte:** `MATERIAS/P2 - CASP.md:907` e `:913` (NBC TSP 09)
+>
+> > [!question]- 15/11 06:27 · CASP · Treino de redução ao valor recuperável pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — depreciação pós-perda = valor contábil revisado ÷ vida restante, não a perda ÷ vida (3ª vez)
+> > Um ativo do setor público tem valor contábil de R$ 60.000, valor recuperável de R$ 45.000, vida útil remanescente de 3 anos e nenhum valor residual. Depois de reconhecida a perda por redução ao valor recuperável, a depreciação anual passa a ser de
+> >
+> > (A) R$ 20.000.
+> > (B) <mark style="background:#affad1">R$ 15.000.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 5.000.</mark>
+> > (D) R$ 25.000.
+> > (E) zero, até a próxima revisão do valor recuperável.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Depois da perda, o ativo fica registrado pelo ==valor contábil revisado== (60.000 − 15.000 = 45.000), e a depreciação futura é esse novo valor dividido pela vida útil restante: 45.000 ÷ 3 = <span class="g-num">R$ 15.000</span>. **(C)** dividiu a **perda** (15.000) pelos 3 anos, como se a perda fosse depreciada; ela já foi inteira para o resultado. **(A)** é a depreciação antiga, sobre 60.000.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (14/11, R2 e R4 de 15/11): a base da nova depreciação é o valor revisado, nem o antigo nem a perda.
+> >
+> > > [!tip] 💡 Macete
+> > > Perda vai toda ao resultado de uma vez; o que se deprecia é o que sobrou no ativo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#Mecânica do teste — igual nas duas normas]]
+> > > **Fonte:** `MATERIAS/P2 - CASP.md:900-902` (NBC TSP 09 e 10)
+>
+> > [!question]- 15/11 10:04 · CASP · Treino de restos a pagar pela /revisao simulado (estilo FCC, item ilustrativo, sem lastro de prova) — saldo a pagar dos RP não processados
+> > No quadro de execução dos restos a pagar não processados, o **Saldo a Pagar** é:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">os inscritos menos os liquidados no exercício.</mark>
+> > (B) os inscritos menos os pagos; os cancelamentos não alteram o saldo.
+> > (C) <mark style="background:#affad1">os valores inscritos nos exercícios anteriores, deduzidos dos pagos ou cancelados ao longo do exercício de referência.</mark>
+> > (D) só os valores inscritos em 31/12 do próprio exercício de referência.
+> > (E) os inscritos mais os cancelados, menos os pagos.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O saldo a pagar é o que ==ainda não saiu nem foi cancelado==: inscritos nos exercícios anteriores <span class="g-cond">menos pagos e menos cancelados</span>. **(A)** troca o redutor: liquidar não tira o RP do quadro (o liquidado continua a pagar); só o pagamento e o cancelamento reduzem o saldo.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Liquidação não é baixa: o RP liquidado continua no saldo até ser pago.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#Restos a pagar — os dois quadros]]
+> > > **Fonte:** `MATERIAS/P2 - CASP.md:2477` · MCASP 11ª ed.
 
 ### 14/11
 

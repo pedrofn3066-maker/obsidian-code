@@ -66,6 +66,30 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 15/11
+
+> [!calendar]- 📅 15/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 15/11 10:04 · Direito Tributário · Treino de medida cautelar fiscal pela /revisao simulado (estilo FCC, item ilustrativo, sem lastro de prova) — fraude: indisponibilidade além do ativo permanente (STJ)
+> > Numa medida cautelar fiscal contra pessoa jurídica, comprovada a **fraude**, o STJ entende que a indisponibilidade:
+> >
+> > (A) <mark style="background:#affad1">não se limita ao ativo permanente e pode atingir quaisquer bens da pessoa jurídica.</mark>
+> > (B) continua restrita ao ativo permanente, porque a lei não abre exceção para a fraude.
+> > (C) passa a atingir só os bens dos sócios, sem alcançar os bens da pessoa jurídica.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">depende de nova ação, porque a cautelar fiscal não admite a ampliação do objeto.</mark>
+> > (E) alcança só o ativo circulante, porque o permanente já está protegido pela lei.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A regra da lei é ==só o ativo permanente== da PJ, mas o STJ abre exceção: ==com fraude==, a indisponibilidade pode atingir quaisquer bens. **(D)** inventa uma exigência de nova ação que não existe na nota.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Item 26 cobrou a regra; o 47 cobrou a exceção.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#5.4. Efeitos da Medida Cautelar Fiscal]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:6753-6762` · Lei 8.397/92, art. 4º, e jurisprudência do STJ
+
 ### 11/11
 
 > [!calendar]- 📅 11/11/2026 (5 dúvidas · clique para expandir)

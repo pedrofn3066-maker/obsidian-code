@@ -1,6 +1,6 @@
 ---
 tipo: agenda
-atualizado: 2026-11-14
+atualizado: 2026-11-15
 ---
 
 # Agenda
@@ -431,3 +431,13 @@ dv.table(["Matéria", "Última", "Próxima sessão"], linhas);
 
 > [!info]- Desempenho (14/11, /aula)
 > **12 de 18** (67%): lotes 2/3, 2/3, 3/3, 1/3 (avançado), 2/3, 2/3. No /slot S4 do mesmo dia, o BP fez 1/5 (P16) e 4/5 (P17). Padrões: **lacuna da nota** (4 erros: 4 quadros, classe 6 no passivo financeiro 2×, cláusula descumprida); **seleção do número** (2×, o mesmo padrão de 02/10); **critério da outra lente** (prazo ou origem para financeiro × permanente; tamanho da carência sem a data). Sem ilusão de saber; certeza 2/2, chute 3/7. Funcionou: drill de lacuna e caso com a data como corte.
+
+## Auditoria (Testes em áreas específicas)
+
+**Treinado:** [[P1 - Auditoria#Testes de superavaliação e subavaliação]], [[P1 - Auditoria#Que teste vai com qual conta]], [[P1 - Auditoria#Rastreamento × vouching]], [[P1 - Auditoria#Testes de corte (cut-off)]] e [[P1 - Auditoria#Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)]] (15/11, /aula) · **Caderno:** [[ERRO AUDITORIA]] (bloco `15/11`) · **Aula:** [[Claude - P1 - Auditoria]] · **Mapa:** [[Mapa de erros - Testes em áreas específicas (15-11)]]
+
+> [!todo] Próxima sessão
+> Abrir pela `/revisao` dos 4 erros de hoje: **saldo credor de caixa** (entrada omitida derruba o Caixa; saída omitida o infla), num caso com lançamento, e confirmar em ângulo novo direção sub (documento → razão), vouching (existência) e cut-off (competência). Depois, `/aula` em [[P1 - Auditoria#Objetivos de auditoria por conta do balanço]] (erro de 05/11, despesa antecipada). Ainda sem item: ordem dos procedimentos, imobilizado, perda de valor, investimentos, contas de resultado e passivo.
+
+> [!info]- Desempenho (15/11, /aula)
+> **8 de 12** (67%): lotes 1/3, 3/3, 2/3, 2/3. Padrões: **rótulo trocado, assunto certo** (3 erros: caminho do sub, nome do vouching, corte × liquidação subsequente); **lado do Caixa sem fazer a conta** (1); uma **contaminação** do lote 1 no lote 3. Sem ilusão de saber; certeza 1/1, chute 0/1. Funcionou: repetir o conceito errado em outro ângulo no lote seguinte (3/3).

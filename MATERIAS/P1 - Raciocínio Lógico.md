@@ -177,20 +177,272 @@ Ex. (quantificador + disjunção exclusiva): "Todas as empresas têm filiais no 
 
 
 
+**Proposição — definição formal e o que NÃO é proposição** (Estratégia LDI — Estruturas Lógicas I, p. 4–26)
+
+- Proposição = oração **declarativa** **E** que admite **um, e apenas um**, dos dois valores lógicos (V ou F). Faltou qualquer um dos três requisitos → não é proposição.
+- **Não são proposições:** frase exclamativa, interrogativa, imperativa (ordem/pedido), optativa (desejo), sentença aberta (incógnita), paradoxo (ex.: "esta frase é falsa") e opinião subjetiva.
+- ⚠️ A banca joga frases subjetivas e com pronome ("Ainda é cedo", "Você estudou…") como se fossem proposição — a maioria das bancas, inclusive a FCC, relaxa essa exigência na prática.
+
+> [!quote]- Texto literal: proposição (Estratégia LDI — Estruturas Lógicas I, p. 4)
+> "Uma proposição deve ser uma oração; deve ser declarativa; e deve admitir um, e apenas um, dos dois possíveis valores lógicos."
+
+**Sentença × expressão** (p. 27–29)
+
+- **Sentença** tem sentido completo (possui verbo). **Expressão** não tem verbo. A proposição é um caso particular de sentença.
+- ⚠️ A banca usa "expressão" como sinônimo de "sentença" em muitas questões.
+
+**Quantificadores** (p. 13–22) — complementa o que já está acima
+
+- Símbolos: **∀** (todo/para todo), **∃** (existe/algum), **∄** (nenhum/não existe), **∃!** (existe um único).
+- "Ninguém" é variante de "nenhum". Pronome ("ele", "ela", "essa cidade") funciona como variável de sentença aberta, sem precisar ser expressão matemática.
+
+**Negação da proposição simples** (p. 43–55)
+
+- **~p tem valor oposto a p.** Formas: "não…", "não é verdade que…", "é falso que…". Negar uma declarativa negativa = remover o "não".
+- ⚠️ **NUNCA negar por antônimo:** "O Grêmio venceu" → negação é "O Grêmio **não** venceu" (perdeu ou empatou), **não** "O Grêmio perdeu". "Frio" não nega "quente".
+- ⚠️ Em período composto por subordinação, nega-se a **oração principal**, nunca a subordinada: "Pedro respondeu que estudou" → "Pedro **não** respondeu que estudou".
+- Várias negações em sequência: quantidade **par** = equivalente à original; **ímpar** = a negação (generaliza ~(~p) ≡ p).
+- Descompasso língua × lógica: "não vou comer nada" ≡ "vou comer" (dupla negação coloquial).
+
+> [!tip]- Lupa: negação por antônimo é a armadilha
+> **A ideia em uma frase:** negar é inverter o valor lógico, não buscar a palavra "contrária" no dicionário.
+> **Passo a passo:** identifique o verbo principal → anteponha o "não" (ou "não é verdade que") → confira que a negação cobre todos os desfechos que não são o original. Ex.: "venceu" se nega com "não venceu", que inclui "perdeu" **e** "empatou".
+> **O erro clássico:** a banca põe "perdeu" como negação de "venceu" — perdeu é só UM dos casos de "não venceu".
+
+**Conectivos — símbolos alternativos e conversão** (E1 p. 69–88; E2 p. 9–12)
+
+- "~" é **operador**, não conectivo. Símbolos alternativos: conjunção **∧ / & / ∩**; disjunção inclusiva **∨ / ∪**; disjunção exclusiva **⊻ / ⊕**; condicional **→ / ⊃**.
+- **"mas", "entretanto", "embora" = conjunção "e" (∧)** — não são adversativas na lógica.
+- **"nem" = "e não"** (∧ com negação): "não estudo nem trabalho" = "não estudo E não trabalho".
+- Disjunção exclusiva: "**ou… ou…**" e "…ou…, **mas não ambos**". O "ou" sozinho só vira exclusivo quando as proposições não podem ser simultaneamente V (último recurso).
+
+**Ordem de precedência** (E2 p. 3–6)
+
+1. **~** (negação abrangendo o **menor** enunciado possível);
+2. **∧** e **∨** (na ordem em que aparecerem);
+3. **⊻**;
+4. **→**;
+5. **↔**.
+
+- ⚠️ **Vírgula = parênteses:** sem vírgula vale a precedência ("Se p então q e r" → p→(q∧r)); com vírgula força outro agrupamento ("(Se p então q), e r" → (p→q)∧r).
+
+> [!tip]- Lupa: ordem de precedência
+> **A ideia em uma frase:** é a "hierarquia das operações" da lógica — decide qual conectivo se liga primeiro quando não há parênteses.
+> **Passo a passo:** ① resolva a negação do menor pedaço; ② ∧ e ∨ na ordem; ③ ⊻; ④ →; ⑤ ↔. Ex.: "não é verdade que p ou q" = ~(p∨q), porque a negação pega a composta inteira.
+> **O erro clássico:** tratar "Se p então q e r" como (p→q)∧r — sem vírgula, o "e" liga q e r dentro do consequente: p→(q∧r).
+
+**"não é verdade que" / "é falso que"** (E2 p. 11–12)
+
+- Em regra, negam a proposição **composta inteira** (~(…)), não só o primeiro termo.
+
+**Condicional — formas alternativas e nomenclatura** (E1 p. 94–109; E2 p. 14–17)
+
+- Formas alternativas de p→q: "Se p, q"; "Como p, q"; "p, logo q"; "p implica q"; "Quando p, q"; "Toda vez que p, q"; "p **somente se** q"; "q, se p"; "q, **pois** p"; "q **porque** p" (as duas últimas **invertem a ordem**: "q, pois p" = p→q).
+- Nomenclatura: p = antecedente/precedente/**condição suficiente**; q = consequente/subsequente/**condição necessária**.
+- ⚠️ **"somente se" = condicional** (p somente se q = p→q), **não** é bicondicional.
+- ⚠️ **"condição necessária e suficiente" = bicondicional** (↔).
+
+**Bicondicional — formas** (E1 p. 104–106)
+
+- p↔q também se escreve: "p **assim como** q"; "p se e só se q"; "se p então q e se q então p"; "p somente se q e q somente se p".
+
+**Resumo verbal dos 5 conectivos** (E1 p. 109)
+
+- Conjunção ∧: V **só** se ambas V.
+- Disjunção inclusiva ∨: F **só** se ambas F.
+- Disjunção exclusiva ⊻: F **só** se as duas têm o mesmo valor.
+- Condicional →: F **só** no caso V→F.
+- Bicondicional ↔: V **só** se as duas têm o mesmo valor.
+
+**Tabela-verdade — construção e nº de linhas** (E2 p. 33–41)
+
+- <mark>Nº de linhas = 2ⁿ</mark>, n = proposições simples **distintas**; a negação **não** altera o nº de linhas.
+- Construção em 4 passos: ① listar as linhas; ② montar o "esqueleto" (engenharia reversa da fórmula); ③ preencher V/F alternando; ④ calcular os valores por coluna.
+
+> [!tip]- Lupa: montar a tabela-verdade
+> **A ideia em uma frase:** a tabela lista todas as combinações de V/F das simples e calcula o valor da composta em cada uma.
+> **Passo a passo:** conte as simples **distintas** (n) → desenhe 2ⁿ linhas → alterne V/F nas colunas das simples (a 1ª alterna 1 a 1, a 2ª de 2 em 2, a 3ª de 4 em 4…) → calcule dos conectivos mais internos para os mais externos.
+> **O erro clássico:** contar proposição repetida como se fosse nova (faz 2³ virar 2⁴) ou esquecer que "~" não muda o nº de linhas.
+
+**Tautologia, contradição e contingência** (E2 p. 87–115)
+
+- **Tautologia** = sempre V; **contradição** = sempre F; **contingência** = tem V e F.
+- <mark>p ∨ ~p é tautologia; p ∧ ~p é contradição.</mark> Símbolos: **⊤** (tautologia/t) e **⊥** (contradição/c).
+- Classificação pela última coluna: só V = tautologia; só F = contradição; misto = contingência.
+- **Prova por absurdo:** para mostrar que é tautologia, tente torná-la F; se isso gerar contradição, é tautologia.
+- **Implicação:** <mark>p ⇒ q significa que p → q é uma **tautologia**</mark> (a banca usa ⇒ como →).
+
+**Álgebra das proposições** (Equivalências, p. 4–24)
+
+- **Associativa:** (p∧q)∧r ≡ p∧(q∧r); (p∨q)∨r ≡ p∨(q∨r). ⚠️ a associativa **não mistura** "e" com "ou" na mesma expressão.
+- **Distributiva:** p∧(q∨r) ≡ (p∧q)∨(p∧r); p∨(q∧r) ≡ (p∨q)∧(p∨r). Reconhecer "de trás pra frente" = colocar termo em evidência.
+- **Identidade** (t = tautologia, c = contradição): p∧t ≡ p; p∧c ≡ c; p∨t ≡ t; p∨c ≡ p.
+- **Absorção:** p∨(p∧q) ≡ p; p∧(p∨q) ≡ p.
+- **Idempotência:** p∧p ≡ p; p∨p ≡ p.
+- A **comutativa** já está acima (todos os conectivos, exceto →).
+
+**Bicondicional como critério de equivalência** (Equivalências, p. 25–33)
+
+- <mark>Se X e Y são **equivalentes**, X↔Y é **tautologia**. Se uma é a **negação** da outra, X↔Y é **contradição**.</mark>
+- Ex.: (P→Q) ↔ (~P∨Q) é tautologia; (P∧Q) ↔ (~P∨~Q) é contradição.
+
+> [!tip]- Lupa: De Morgan só gera "ou" inclusivo
+> **A ideia em uma frase:** negar "e" vira "ou" (inclusivo), nunca "ou…ou…".
+> **Passo a passo:** ~(p∧q) ≡ ~p ∨ ~q — o conectivo resultante é a disjunção **inclusiva**.
+> **O erro clássico:** a banca põe a alternativa com "ou…ou…" (⊻) para pegar quem confunde "ou" com "ou exclusivo". "nem" em "ou nem" é só ênfase (= "ou não"), não "e não".
+
+**Proposições categóricas e quadrado das oposições** (Diagramas Lógicos, p. 25–29)
+
+- Formas: **A** (Todo S é P) · **E** (Nenhum S é P) · **I** (Algum S é P) · **O** (Algum S não é P).
+- Quadrado das oposições: A e E = **contrárias** (não podem ser ambas V, mas podem ser ambas F); I e O = **subcontrárias** (não podem ser ambas F); A e O, E e I = **contraditórias** (uma V e outra F sempre); A→I e E→O = **subalternas**.
+- <mark>Todo A é B ≡ A → B ≡ ~B → ~A</mark> (via contrapositiva).
+
+**Negação de proposições quantificadas** (Diagramas Lógicos, p. 3–46)
+
+- **Nenhum** → nega por **Algum/Pelo menos um** (nunca "todo"); **Algum** → nega por **Nenhum**.
+- Termos adicionais ("com óculos", "à noite") **não mudam** a negação.
+- De Morgan em quantificadas: negação de "todo…ou…algum…" troca "ou" por "e".
+- Sentença aberta que vira proposição ao simplificar: 3x+4−x−3−2x=0 → 1=0 (a variável some → é proposição falsa).
+
+**Questões clássicas de conectivos — 4 etapas** (Lógica de Argumentação, p. 3–32)
+
+- Etapa 1: identificar as afirmações em "formato fácil"; Etapa 2: desconsiderar o contexto e passar para a linguagem proposicional; Etapa 3: obter os valores lógicos das simples sempre que possível; Etapa 4: verificar qual alternativa é verdadeira.
+- **Formatos fáceis:** proposição simples (V ou F); conjunção **V**; disjunção inclusiva **F**; condicional **F**.
+- As afirmações são V, salvo o enunciado dizer que alguma é F. Nem sempre dá para fechar todos os valores — siga para a etapa 4 mesmo assim.
+- ⚠️ Condicional com consequente V **não** decide o antecedente. ⚠️ "todos não são" **não** é a negação de "todos são" (é "alguém não é").
+
+> [!tip]- Lupa: questões clássicas de conectivos
+> **A ideia em uma frase:** com afirmações V, "ancore" numa proposição simples ou num formato fácil e propague os valores.
+> **Passo a passo:** ① ache a afirmação de formato fácil; ② use-a para fixar valores das simples; ③ regrida pelas condicionais (consequente F ⇒ antecedente F); ④ marque a alternativa que combina os valores.
+> **O erro clássico:** tentar "ler" a resposta sem fechar os valores, ou tratar conjunção/disjunção como se sempre dessem valor às simples (conjunção V dá as duas V; disjunção F dá as duas F — é só aí que decide).
+
+**Cartão de Wason** (E1 p. 136–189)
+
+- Para verificar "se é par, então tem vogal", vira-se o cartão que pode tornar a regra **falsa**: o **antecedente V** (o "par") e o **consequente F** (a "consoante"). Virar o "vogal" ou o "ímpar" é inútil.
+- FCC 2025 SEFAZ-PI e FCC 2018 SEFAZ-SC já cobraram esse padrão.
+
 **Bloco B**
 
 ### - Sequência de Números, Figuras, Letras;
 - [ ] status [dom:: 3] [peso:: 2]
+
+**Conceito e lei de formação** (Estratégia LDI — Raciocínio Sequencial, p. 3–4)
+
+- Sequência = lista de números/figuras cujos termos obedecem a uma **regra de sucessão**. Notação a₁, a₂, a₃… (índice = ordem do termo).
+- **Lei de formação** expressa o termo em função da posição (ex.: aₙ = 3n gera 3, 6, 9, 12…).
+
+**Fibonacci** (p. 6–8, 30–40)
+
+- 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144… com F₁=F₂=1 e <mark>Fₙ = Fₙ₋₁ + Fₙ₋₂</mark>.
+- Fórmula de Binet: Fₙ = [((1+√5)/2)ⁿ − ((1−√5)/2)ⁿ] / √5.
+- ⚠️ Pegadinhas: começar a sequência em 0 desloca o índice (o termo pedido vira o "n+1"); e trocar √5 por √3 na Binet.
+
+**Lei de formação recursiva / reconhecimento de padrões** (p. 5–6, 18–42)
+
+- Padrões comuns: termo = antecessor **+ 2×anteantecessor**; termo = **produto dos dois anteriores** (1,2,2,4,8,32,256); termo = **produto de todos os anteriores** (FCC SEFAZ-RS 2018); **2ⁿ−1** (0,1,3,7,15,31,63); raiz do anterior (vira PG de expoentes); lei por **paridade**.
+
+**Sequências intercaladas** (p. 12–13, 27–29)
+
+- Duas ou mais sequências independentes na mesma linha → separar por **posição par/ímpar**. Ex. PRF 2019: 25,75,50,150,100,300,200,600,400,1200,800… = duas PGs de razão 2; lei aₙ = 2·aₙ₋₂.
+- É o padrão FCC já registrado: SEFAZ-MT Q17 e Q20 (abaixo).
+
+**Diferenças sucessivas** (p. 44–46)
+
+- Quando não é PA nem PG: calcular as **diferenças** entre termos; se as diferenças crescem em PA, a **2ª diferença** é constante. Ex. FGV TJ-RO: 4,10,18,28 → dif 6,8,10 (+2).
+
+> [!tip]- Lupa: diferenças sucessivas
+> **A ideia em uma frase:** quando a sequência "acelera", olhe a diferença entre termos — e a diferença da diferença.
+> **Passo a passo:** ① subtraia cada termo do seguinte (1ª diferença); ② se a 1ª diferença não for constante, subtraia de novo (2ª diferença); ③ se a 2ª diferença for constante, a sequência é "quadrática" — prossiga somando.
+> **O erro clássico:** forçar PA quando a 1ª diferença já não é constante, sem descer para a 2ª diferença.
+
+**Sequências cíclicas/periódicas** (p. 24–25, 35–60)
+
+- Padrão que se repete a cada k termos → usar o **resto da divisão** da posição por k. Ex.: período 3 (3,5,1) → a posição n tem o valor da posição n mod 3.
+
+**Sequências de figuras** (p. 46–58)
+
+- Figuras cuja contagem (quadrados, triângulos, palitos) cresce em PA → aplicar termo geral e soma da PA.
 
 > [!tip]- Bizu do Guruja: sequências lógicas
 > Podem envolver letras, números e outros elementos. Segundo o bizu, **não existe regra específica**: as técnicas e os macetes vêm da resolução de questões. Muitas questões pedem conceitos de PA (ver o heading de PA e PG, abaixo). O bizu indica o vídeo do prof. Fellipe Loreira: https://www.youtube.com/watch?v=RM4Sv5jZ9B4
 > **Lastro:** bizu Guruja, atividade RLOG.3849.108815 (Bloco B) · `inbox/guruja-meta-20261020-1648.md`
 ### - Orientação no Plano/Espaço/Tempo;
 - [ ] status [dom:: 3] [peso:: 2]
+
+**Mesa (posições ao redor)** (Estratégia LDI — Problemas de Lógica, p. 35–38)
+
+- Em mesa (hexagonal etc.), fixar uma pessoa de referência e alocar as demais pelas restrições de **vizinho à esquerda/direita**, lugar **oposto** e lugar **vazio**. Testar cada posição possível até a única que satisfaz tudo.
+
 ### - Datas e Calendários;
 - [ ] status [dom:: 3] [peso:: 2]
+
+**Calendário/minicalendário** (Problemas de Lógica, p. 30–31)
+
+- Montar o minicalendário a partir dos dados (ex.: lê X páginas por dia, domingo Y) e preencher os dias por eliminação.
 ### - Problemas diversos de lógica;
 - [ ] status [dom:: 3] [peso:: 2] [prova:: 1]
+
+**Sudoku e similares** (Estratégia LDI — Problemas de Lógica, p. 3–9)
+
+- <mark>Regra: preencher com os números (1–9 no tradicional, 1–4 no 4×4) **sem repetir** em cada **linha**, **coluna** e **bloco** (3×3 ou 2×2).</mark>
+- Método: achar a linha/coluna/bloco **mais completa** (menos casas vazias) e completar por eliminação.
+- Ex. do PDF (FCC-style, sudoku 4×4): preenchido o tabuleiro, X + Y + Z = **8**.
+
+**Quadrado mágico** (p. 33–35)
+
+- Número mágico = soma de cada linha = coluna = diagonal. Com os números de 1 a n², o número mágico = **soma total ÷ nº de linhas**.
+
+**Quadriculados numéricos com soma fixa** (p. 26–30)
+
+- Tabela 3×3 par/ímpar, 4×4 somando 34, 4×4 com soma igual por coluna: preencher por eliminação a partir das casas já dadas.
+
+**Parentesco / árvore genealógica** (p. 9–10)
+
+- Montar a árvore a partir das relações dadas (irmão, primo, sobrinho, "irmãos por parte de pai") e testar cada alternativa.
+
+> [!info]- Ponte
+> [[P1 - Direito Civil#- Direito de Família;|Direito de Família]] — traz os graus de parentesco (linha reta/colateral, 1º/2º grau) que as questões de "árvore" às vezes pedem para nomear.
+
+**Palitos** (p. 10–11)
+
+- Dois tipos: **reorganizar** a figura (mover k palitos para formar outra) ou **contar em sequência** (nº de palitos cresce em PA).
+
+**Balança de pratos** (p. 12–13)
+
+- <mark>Balança equilibrada ⇔ peso do lado esquerdo = peso do lado direito</mark> → montar uma **equação**. Funciona com duas balanças também (sistema de equações).
+
+**Formação de conceitos e discriminação de elementos** (p. 15–20)
+
+- Formação de conceitos: completar a sentença com a palavra certa (**baixa incidência**, estilo antigo).
+- Discriminação: achar o item que **não** tem a característica comum do grupo (letras/pares de números).
+
+**Gavetas, caminho lógico, contagem e tabelas** (p. 25–45)
+
+- **Gavetas:** retirar 1 peça de cada e resolver por eliminação (o item que só existe numa gaveta).
+- **Caminho lógico/registros:** água passa se "A aberto OU (B e C abertos)" — traduzir o necessário × suficiente em conectivos.
+- **Contagem de figuras:** contar o nº de quadrados (etc.) dentro de uma figura.
+- **Tabela de dupla entrada** (camisetas × diretoria): montar a tabela e resolver por equações.
+
+**Autorreferência** (Problemas de Lógica II, p. 97–98)
+
+- "A resposta certa é B" — só uma alternativa é logicamente coerente; testar a consistência de cada uma.
+
+**Associação lógica — subtipos** (Problemas de Lógica II, p. 3–35) — complementa o bizu acima
+
+- Identificação: série de afirmações sobre um grupo de pessoas → associar tudo numa **tabela multi-atributo** (nome × esporte × cabelo × altura).
+- Subtipos: **fila/ordenação** (desenhar a ordem) e **corrida/ultrapassagens** (tabela de posições) e **código letra↔algarismo** (ex.: armários).
+
+**Verdades e mentiras — padrões além do bizu** (Problemas de Lógica II, p. 36–68) — complementa o bizu acima
+
+- **"Só uma é verdadeira":** testar cada suposição e achar a única que fecha o enunciado.
+- **Quem mente/fala nas duas:** cruzar o que cada um afirma nas duas frases.
+- **Personagem-tipo** (SEFAZ-RS 2018): auditor sempre diz a verdade, sonegador sempre mente → classificar por contradição.
+- Negar proposição **composta** (De Morgan) é passo recorrente nesses problemas.
+
+> [!tip]- Lupa: associação lógica pela tabela
+> **A ideia em uma frase:** a tabela cruza pessoa × atributo e elimina o que não pode ser, até sobrar uma combinação por linha/coluna.
+> **Passo a passo:** ① liste os grupos; ② monte a tabela (pessoas × atributos); ③ marque com ✓ o que o enunciado afirma e ✗ o que exclui; ④ complete por eliminação cruzada (um ✓ numa linha elimina a coluna nas demais).
+> **O erro clássico:** marcar combinação "possível" como certa antes de esgotar as eliminações — a resposta é a combinação **forçada**.
 
 > [!tip]- Bizu do Guruja: associações lógicas (correlação de elementos)
 > Não há forma específica de resolver, mas um passo a passo cobre a esmagadora maioria:
@@ -241,12 +493,104 @@ Ex. (quantificador + disjunção exclusiva): "Todas as empresas têm filiais no 
 > [!warning]- Pendente: fórmula da soma da PA
 > Gerar o PDF do bizu RLOG.3849.108815 (favorito 📄) e transcrever as duas fórmulas da soma. O bizu avisa que PG e os demais assuntos virão na próxima atividade do bloco B (#12 é a primeira parte).
 
+**Soma da PA** (Estratégia LDI — Raciocínio Sequencial, p. 10–11) — resolve a pendência da soma acima
+
+- <mark>Sₙ = (a₁ + aₙ) · n / 2</mark>. Ex.: 1 + 2 + … + 100 = (1+100)·100/2 = **5050**.
+
+**Progressão Geométrica (PG)** (p. 12–17)
+
+- **Razão q** (cada termo **multiplica** pelo anterior, ≠ somar). Termo geral: <mark>aₙ = a₁ · q^(n−1)</mark>.
+- Soma dos n primeiros termos (finita): <mark>Sₙ = a₁·(qⁿ − 1) / (q − 1)</mark>.
+- Soma infinita (só converge se <mark>|q| < 1</mark>): <mark>S∞ = a₁ / (1 − q)</mark>.
+- Ex.: (2, 4, 8, 16…) tem q = 2; S₁₁ = 4094.
+
 **Bloco C**
 
 ### - Problemas Aritméticos;
 - [ ] status [dom:: 3] [peso:: 2]
+
+**Propriedades das operações** (Estratégia LDI — Raciocínio Matemático, p. 6–17)
+
+- **Adição:** elemento neutro **0**; comutativa; associativa; fechamento.
+- **Subtração:** ⚠️ **não tem** neutro, comutativa nem associativa.
+- **Multiplicação:** elemento neutro **1**; inverso **1/x**; distributiva em relação à adição.
+
+**Relação fundamental da divisão** (p. 19)
+
+- <mark>D = Q · d + R</mark> (dividendo = quociente × divisor + resto). Divisão **exata** quando R = 0.
+
+**Decomposição em base 10** (p. 23–24)
+
+- <mark>abcd = a·10³ + b·10² + c·10¹ + d</mark> — base das questões de algarismos.
+
+**Ranking/posição** (Problemas de Lógica, p. 22–23)
+
+- Posição no topo + posição do fim − 1 = total (⚠️ subtrair a pessoa contada duas vezes; somar sem subtrair a intersecção é o erro clássico).
+
+### - Potenciação e Radiciação;
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Potenciação** (Raciocínio Matemático, p. 41–46)
+
+- a⁰ = 1 (a ≠ 0) · a¹ = a · 0ⁿ = 0 · 1ⁿ = 1 · a⁻ⁿ = 1/aⁿ.
+- P1: aᵐ · aⁿ = a^(m+n) · P2: aᵐ / aⁿ = a^(m−n) · P3: (aᵐ)ⁿ = a^(m·n).
+- P4: (a·b)ⁿ = aⁿ · bⁿ · P5: (a/b)ⁿ = aⁿ / bⁿ.
+
+**Radiciação** (p. 48–51)
+
+- P6: <mark>ⁿ√(aᵐ) = a^(m/n)</mark> — "quem está por dentro, por cima; por fora, por baixo".
+- P7: ⁿ√a · ⁿ√b = ⁿ√(a·b) · P8: ⁿ√a / ⁿ√b = ⁿ√(a/b).
+- P9: (ⁿ√a)ᵐ = ⁿ√(aᵐ) · P10: ᵐ√(ⁿ√a) = ᵐⁿ√a.
+
+> [!warning]- Pegadinhas de potenciação/radiciação
+> ⚠️ (a+b)² ≠ a² + b² (não "distribui" o expoente na soma). ⚠️ √2 + √3 **não** simplifica (não vira √5). Racionalização de denominadores é passo recorrente.
+
+### - MMC e MDC;
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Múltiplos, divisores e divisibilidade** (Raciocínio Matemático, p. 60–73)
+
+- "a é divisível por b" = "a é múltiplo de b". <mark>Regras de divisibilidade</mark>: por 2 (par), 3 (soma dos algarismos ÷ 3), 4 (2 últimos ÷ 4), 5 (termina 0/5), 6 (÷2 e ÷3), 8 (3 últimos ÷ 8), 9 (soma ÷ 9), 10 (termina 0), 11 (soma alternada ÷ 11), e as compostas 12, 15, 18.
+- **Primos:** fatorar até a raiz; **quantidade de divisores** = (e₁+1)(e₂+1)… (expoentes da fatoração + 1); divisores **inteiros** (com negativos) = 2× esse valor.
+- **Nº de múltiplos num intervalo:** (último − primeiro)/n + 1.
+
+**MMC × MDC** (p. 135–143)
+
+- <mark>MMC</mark>: decomposição simultânea, pega os **maiores** expoentes (de todos os fatores). <mark>MDC</mark>: só os primos **comuns**, com os **menores** expoentes.
+- Atalhos: se a é múltiplo de b, o MMC é a e o MDC é b; sem fator comum, MMC = produto e MDC = 1.
+- ⚠️ Regra prática: resultado **MAIOR** → MMC; **MENOR** → MDC.
+- Aplicações: **reencontro periódico** (ônibus/medicamentos) → MMC; **sobras iguais** → x − r é múltiplo comum.
+
+> [!tip]- Lupa: MMC ou MDC?
+> **A ideia em uma frase:** MMC junta os ciclos para achar o próximo encontro; MDC divide em grupos iguais o maior possível.
+> **Passo a passo:** "a cada X dias se repetem" (reencontro) → MMC; "dividir em grupos iguais / maior pacote comum" → MDC; "sobra r em duas divisões" → trabalhe com (x − r).
+> **O erro clássico:** trocar os dois — o problema de reencontro pede MMC (resultado grande), o de dividir pede MDC (resultado pequeno).
+
 ### - Teoria dos Conjuntos;
 - [ ] status [dom:: 3] [peso:: 2]
+
+**Diagramas de Venn das 4 proposições categóricas** (Estratégia LDI — Diagramas Lógicos, p. 46–48)
+
+| Proposição | Diagrama |
+| --- | --- |
+| **Todo** A é B | círculo de A **dentro** de B (A é **subconjunto** de B) |
+| **Nenhum** A é B | dois círculos **totalmente separados** (conjuntos **disjuntos**) |
+| **Algum** A é B | círculos com **intersecção** (pelo menos um elemento em comum) |
+| **Algum** A **não** é B | parte do círculo de A **fora** da intersecção com B |
+
+> [!quote]- Texto literal: "Todo engenheiro é responsável" (Diagramas Lógicos, p. 47)
+> "…representar os engenheiros como um círculo menor, que está dentro de outro círculo maior… 'todo engenheiro é responsável' NÃO é o mesmo que dizer que 'todo responsável é engenheiro'."
+
+**Validade de argumentos por diagramas** (p. 51–85)
+
+- <mark>A conclusão tem de ser **necessariamente verdadeira**</mark> dadas as premissas.
+- Se existir um **diagrama alternativo** que satisfaça as premissas mas **negue** a conclusão ⇒ argumento **inválido**.
+- ⚠️ Marcar alternativa que é apenas **possível** (mas não obrigatória) é o erro clássico.
+
+> [!tip]- Lupa: o diagrama só prova o obrigatório
+> **A ideia em uma frase:** o diagrama mostra o que as premissas **forçam**; tudo que admite mais de um desenho ainda não está provado.
+> **Passo a passo:** ① desenhe as premissas; ② teste se a conclusão é obrigatória em todo desenho; ③ procure um desenho alternativo que mantenha as premissas e quebre a conclusão — achou, o argumento cai.
+> **O erro clássico:** inverter "Todo A é B" em "Todo B é A" (o círculo grande não cabe no pequeno), e negar "todo" por "nenhum".
 ### Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)
 - [ ] status [dom:: 3] [peso:: 2] [prova:: 1]
 
@@ -307,10 +651,66 @@ Probabilidade com contagem: P = casos favoráveis / casos possíveis, e os dois 
 
 ### - Porcentagem;
 - [ ] status [dom:: 3] [peso:: 2]
+
+**Conceito e cálculo** (Estratégia LDI — Raciocínio Matemático, p. 277–293)
+
+- <mark>Porcentagem = razão de denominador 100: k% = k/100</mark>. Três formas: **percentual** (k%), **fracionária** (k/100) e **unitária** (k/100 em decimal).
+- <mark>"de" → multiplicação</mark>. Ex.: 20% de 60 = 0,20 × 60 = 12.
+- **% sobre %:** 10% de 60% não é 10% do total — é 0,10 × 60% = 6% do total.
+- ⚠️ **% sobre outra base:** lucro/prejuízo pode ser calculado sobre o **preço de venda** (não o custo) — ler a base que o enunciado fixa.
+
+> [!info]- Ponte
+> [[P2 - Matemática Financeira#- Juros Simples e Compostos;|Juros Simples e Compostos]] — a forma unitária (k/100) é a "taxa unitária" da MF; o desconto comercial/racional é o mesmo "% sobre uma base", só que em regime de juros (outro objeto, não duplicar aqui).
+
+**Transformação fração ↔ %** (p. 293, 317–322)
+
+- Multiplicar por 100: 4/5 = 80%; 7/8 = 87,5%; 15/12 = 125%. <mark>% > 100% existe</mark>.
+
+> [!tip]- Lupa: porcentagem sobre porcentagem
+> **A ideia em uma frase:** a porcentagem é sempre "de alguma base" — mudou a base, mudou o número.
+> **Passo a passo:** ① identifique a base de cada "%" (do total? do restante? do preço de venda?); ② converta para a forma unitária; ③ multiplique pela base correta, sem misturar bases diferentes.
+> **O erro clássico:** somar porcentagens de bases diferentes, ou calcular "10% dos 60% da manhã" como se fosse 10% do total.
+
 ### - Regra de 3;
 - [ ] status [dom:: 3] [peso:: 2]
+
+**Regra de três simples** (Raciocínio Matemático, p. 249–253)
+
+- <mark>Grandezas **diretamente** proporcionais → multiplica **cruzado**. **Inversamente** proporcionais → multiplica **em linha**.</mark>
+- O coração da questão é **identificar direta × inversa**: mais pessoas ⇒ menos dias (inversa); mais km ⇒ mais litros (direta).
+
+**Regra de três composta** (p. 265–276)
+
+- Montar a tabela, comparar **cada** grandeza com a de referência (que contém a incógnita), <mark>inverter as grandezas inversamente proporcionais</mark> e equacionar.
+- Padrão FCC: funcionários × tempo × fração da obra (ou porcentagem). Trabalho conjunto: somar produtividades (1/4 + 1/6 = 5/12).
+
+> [!tip]- Lupa: regra de três composta
+> **A ideia em uma frase:** compare cada grandeza com a da incógnita e inverta só as que "andam ao contrário".
+> **Passo a passo:** ① coloque a grandeza da incógnita à esquerda; ② para cada outra grandeza, pergunte: se ela sobe, a incógnita sobe (direta) ou desce (inversa)? ③ inverta as frações das inversas; ④ multiplique cruzado.
+> **O erro clássico:** inverter uma grandeza direta, ou esquecer de inverter uma inversa — o resultado sai "espelhado".
+
 ### - Proporcionalidade.
 - [ ] status [dom:: 3] [peso:: 2]
+
+**Razão e proporção** (Raciocínio Matemático, p. 185–186)
+
+- Razão = A/B. Proporção: igualdade de razões; <mark>produto dos meios = produto dos extremos</mark>.
+
+> [!info]- Ponte
+> [[P1 - Estatística#Distribuição de frequências|Distribuição de frequências]] — a frequência relativa (parte/todo) é a mesma mecânica da razão/proporção.
+
+**Escala, velocidade e vazão** (p. 186)
+
+- Escala = medida representada / medida real. <mark>Velocidade média = distância / tempo</mark> (km/h ↔ m/s divide/multiplica por **3,6**). Vazão = volume / tempo (vazões se somam).
+
+**Grandezas direta × inversamente proporcionais** (p. 251–253)
+
+- <mark>Direta: razão constante k = M/P</mark> (crescem juntas). <mark>Inversa: produto constante k = P·T</mark> (uma sobe, a outra desce).
+
+> [!tip]- Lupa: direta × inversa
+> **A ideia em uma frase:** direta = o quociente é fixo; inversa = o produto é fixo.
+> **Passo a passo:** dobre uma grandeza — se a outra dobra, direta; se cai pela metade, inversa.
+> **O erro clássico:** aplicar "multiplica cruzado" nas inversas (é o oposto) — daí a importância de classificar antes de equacionar.
 
 **Bloco D**
 

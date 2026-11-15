@@ -832,7 +832,7 @@ c) a natureza do acessório é a mesma do principal. 
         - - Já as benfeitorias voluptuárias não serão indenizadas, mas elas poderão ser levantadas (art. 1.219, CC).
         - -  O valor da indenização deve corresponder ao valor atual.
     - **possuidor de má-fé:**
-        - - São ressarcidas somente as benfeitorias necessárias.
+        - - São ressarcidas <mark style="background:rgba(255,0,0,0.25)">somente as benfeitorias necessárias</mark>.
         - - Não há indenização pelas benfeitorias úteis e voluptuárias.
         - - Não pode levantar nenhuma das benfeitorias realizadas e não tem direito de retenção sobre nenhuma delas (art. 1.220, CC).
         - - O proprietário poderá escolher entre o valor atual, e o valor da época em que foi realizada. 
@@ -2172,7 +2172,7 @@ Art. 211 do CC - Se a decadência for <span class="g-cond">convencional</span>, 
 - **Passagem forçada (art. 1.285):** imóvel **encravado** (sem acesso a via pública/nascente/porto) → direito de passagem, com indenização. ⚠️ ≠ servidão (que é convenção, não imposição legal).
 - **Águas (arts. 1.288–1.289):** o prédio inferior é obrigado a receber as águas que correm naturalmente do superior.
 - **Tapagem (art. 1.297):** direito de cercar/murar/valar.
-- **Construir (arts. 1.299–1.303):** janelas/terraços a **menos de 1,5 m** do terreno vizinho são defesos (1.301); zona rural, edificação a **menos de 3 m** (1.303); parede-meia: usar até o meio, sem armários sem consentimento (1.306).
+- **Construir (arts. 1.299–1.303):** janelas/terraços a **<mark style="background:rgba(255,0,0,0.25)">menos de 1,5 m</mark>** do terreno vizinho são defesos (1.301); zona rural, edificação a **menos de 3 m** (1.303); parede-meia: usar até o meio, sem armários sem consentimento (1.306).
 
 > [!quote]- Texto literal: Arts. 1.277 e 1.285, CC (Aula 15, p. 47-52)
 > Art. 1.277. O proprietário ou o possuidor de um prédio tem o direito de fazer cessar as interferências prejudiciais à segurança, ao sossego e à saúde dos que o habitam, provocadas pela utilização de propriedade vizinha.

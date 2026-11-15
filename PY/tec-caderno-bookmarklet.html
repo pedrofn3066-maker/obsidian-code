@@ -177,7 +177,8 @@ void (async () => {
       const anotacao = await buscarAnotacao(q.idQuestao);
       if (anotacao) item.anotacao = anotacao;
       item.tem_comentario = !!item.comentario;
-      const g = (item.comentario || '').match(/Gabarito:\s*(?:Letra\s*)?([A-E]|Certo|Errado)/i);
+      // sem /i: a letra tem de ser maiúscula e isolada ("Gabarito: alternativa B" não é A; "Gabarito: A questão" não conta)
+      const g = (item.comentario || '').match(/(?:[Gg]abarito|GABARITO)(?:\s+(?:da banca|DA BANCA|oficial|OFICIAL|definitivo|DEFINITIVO))?[\s*:.\u00a0]*(?:(?:[Ll]etra|LETRA|[Aa]lternativa|ALTERNATIVA)[\s*:.\u00a0]*)?\(?([A-E]|Certo|Errado|CERTO|ERRADO)\)?(?![A-Za-zÀ-ÿ])(?![ \u00a0]+[a-zà-ÿ])/);
       item.gabarito_comentario = g ? g[1].toUpperCase() : null;
 
       // acerto/erro de quem respondeu: gabarito estruturado > correcaoQuestao > gabarito do comentário

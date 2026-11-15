@@ -24,6 +24,51 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 15/11
+
+> [!calendar]- 📅 15/11/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 15/11 10:04 · Macroeconomia · Treino de oferta agregada pela /revisao simulado (estilo FCC, item ilustrativo, sem lastro de prova) — inflação esperada maior desloca a OA para a esquerda
+> > Os dois fatos que deslocam a curva de oferta agregada de curto prazo para a **esquerda** são:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">a redução dos salários e o aumento da inflação esperada.</mark>
+> > (B) <mark style="background:#affad1">o aumento dos salários e o aumento da inflação esperada.</mark>
+> > (C) o aumento dos salários e a redução da inflação esperada.
+> > (D) o clima favorável à produção e uma crise financeira.
+> > (E) a redução da tributação sobre vendas e a alta das matérias-primas.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Tudo que ==encarece produzir== desloca a OA para a esquerda: <span class="g-cond">aumento</span> dos salários e <span class="g-cond">aumento</span> da inflação esperada. **(A)** acerta a inflação esperada, mas a redução dos salários barateia a produção e desloca a OA para a direita.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Um fator certo e outro no sentido contrário, na mesma alternativa.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Macro Economia#- Oferta e Demanda Agregada.]]
+> > > **Fonte:** `MATERIAS/P1 - Macro Economia.md:849-856`
+>
+> > [!question]- 15/11 10:04 · Macroeconomia · Treino de balanço de pagamentos pela /revisao simulado (estilo FCC, item ilustrativo, sem lastro de prova) — exportação: crédito na operacional, débito em ativos de reserva
+> > Um país exporta 100, e o pagamento entra em moeda estrangeira. No balanço de pagamentos:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">debita-se a conta de exportação e credita-se a de ativos de reserva.</mark>
+> > (B) credita-se a conta de exportação e credita-se também a de ativos de reserva.
+> > (C) debita-se a conta de exportação e debita-se também a de ativos de reserva.
+> > (D) credita-se a conta de ativos de reserva e não se lança a operacional.
+> > (E) <mark style="background:#affad1">credita-se a conta de exportação e debita-se a de ativos de reserva.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Exportação é ==entrada de recurso==: vai a crédito na conta operacional, e a contrapartida é o ==aumento das reservas==, que no BP vai a débito. **(A)** inverte as duas pontas. Você marcou com certeza: é ilusão de saber.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Pensar em reserva como "entrada = crédito" (lógica de caixa da empresa), quando no BP aumento de reserva é débito.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Macro Economia#- Balanço de Pagamentos;]]
+> > > **Fonte:** `MATERIAS/P1 - Macro Economia.md:401`
+
 ### 11/11
 
 > [!calendar]- 📅 11/11/2026 (13 dúvidas · clique para expandir)

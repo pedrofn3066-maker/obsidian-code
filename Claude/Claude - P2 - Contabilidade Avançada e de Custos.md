@@ -8,6 +8,36 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 15/11
+
+> [!question]- 15/11/2026 · P2 - Contabilidade Avançada e de Custos · material incorporado sem medição por produto é indireto (reincidente) (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> Custo direto = ==medição objetiva do consumo por produto==. Incorporação física não é o critério: energia medida é direta; cola sem controle é indireta. Pergunta-chave: dá para dizer quanto foi para cada produto sem rateio?
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#3. Classificação dos Custos]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:7955`
+
+> [!question]- 15/11/2026 · P2 - Contabilidade Avançada e de Custos · MEP: reconhecimento inicial pelo custo (análise enxuta do lote R4 da /revisao simulado)
+> **Explicação do Tutor:**
+> MEP: reconhecimento inicial ==pelo custo==; depois, ajusta pela participação no resultado. Valor justo não é base inicial de coligada.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5617` · CPC 18 (R2), item 10
+
+> [!question]- 15/11/2026 · P2 - Contabilidade Avançada e de Custos · PPI a valor justo → uso próprio: valor justo vira custo atribuído (análise enxuta do lote R6 da /revisao simulado)
+> **Explicação do Tutor:**
+> Saindo da PPI a valor justo: ==VJ = custo atribuído==, sem resultado. Entrando: estoque → resultado; imóvel de uso próprio → ORA.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Transferência | Efeito |
+> > | --- | --- |
+> > | Estoque → PPI a VJ | diferença no resultado |
+> > | Imobilizado (uso próprio) → PPI a VJ | aumento em ORA (CPC 27) |
+> > | PPI a VJ → imobilizado ou estoque | VJ vira custo atribuído, sem ganho nem perda |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#5. Transferências e Mudança de Uso (CPC 28, itens 57 a 65)]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:4596-4601` · CPC 28, itens 60, 61 e 63
+
 ### 14/11
 
 > [!question]- 14/11/2026 · P2 - Contabilidade Avançada e de Custos · direto = medição objetiva por produto; variar com o volume é critério de variável (análise enxuta do lote P4 da /slot S2)

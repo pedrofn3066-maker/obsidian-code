@@ -781,6 +781,9 @@ Quadro: parágrafo de ênfase × parágrafo de outros assuntos (NBC TA 706)
 ## - Testes em Áreas Específicas das Demonstrações Contábeis;
 - [ ] status [dom:: 1] [peso:: 2]
 
+> [!example]- 🗺️ Mapa mental: Testes em áreas específicas: erros e regras (15/11)
+> ![[Mapa de erros - Testes em áreas específicas (15-11).excalidraw]]
+
 > Fonte: Bizu do Guruja, Auditoria Privada, Bloco D (captura 01/10). O Bizu traz também diagramas (ordem dos testes, layout da NFS-e) que não vieram em texto e não entraram aqui.
 
 ### Testes de superavaliação e subavaliação
@@ -795,7 +798,7 @@ Em regra, <mark style="background:rgba(240, 200, 0, 0.2)">todas as contas são t
 | | Teste principal | Contas | De onde o auditor parte |
 | --- | --- | --- | --- |
 | **SUPER**avaliação | contas **devedoras** | Ativo, Despesa | do **razão geral** para o documento da transação (do MAIOR para o menor) |
-| **SUB**avaliação | contas **credoras** | Passivo, Receita | do **documento** da transação para o razão geral (do MENOR para o maior) |
+| **SUB**avaliação | contas **credoras** | Passivo, Receita | do **documento** <mark style="background:rgba(255,0,0,0.25)">da transação para o razão geral (do MENOR para o maior)</mark> |
 
 **Testes secundários** (dependem de todo o contexto; são o inverso dos principais): Ativo subavaliado · Passivo superavaliado · Despesa subavaliada · Receita superavaliada.
 
@@ -851,7 +854,7 @@ O PDF segue Crepaldi: cada conta recebe o teste cabível, e as do **Ativo** entr
 ### Rastreamento × vouching
 
 - **Rastreamento:** direção do teste é dos **documentos** para os **registros contábeis**; verifica a <mark style="background:rgba(240, 200, 0, 0.2)">INTEGRIDADE</mark>.
-- **Vouching:** direção do teste é dos **registros contábeis** para os **documentos**; verifica a <mark style="background:rgba(240, 200, 0, 0.2)">EXISTÊNCIA</mark>.
+- **Vouching:** direção do teste é dos **<mark style="background:rgba(255,0,0,0.25)">registros contábeis</mark>** para os **documentos**; verifica a <mark style="background:rgba(240, 200, 0, 0.2)">EXISTÊNCIA</mark>.
 
 ### Ordem dos procedimentos (o Bizu avisa que é cobrada em prova)
 
@@ -888,7 +891,7 @@ O PDF segue Crepaldi: cada conta recebe o teste cabível, e as do **Ativo** entr
 
 ### Testes de corte (cut-off)
 
-O corte serve principalmente para verificar a observância do **princípio da competência**: receitas e despesas devem estar no período a que pertencem *(TEC, p. 12)*. Também se aplica a elementos patrimoniais, como **estoques de mercadorias** e **duplicatas a receber**. Para assegurar que não há valores de um exercício registrados no anterior ou no posterior, o teste pode incluir *(p. 13)*:
+O corte serve principalmente para verificar a observância do **princípio da competência**: <mark style="background:rgba(255,0,0,0.25)">receitas e despesas devem estar no período a que pertencem</mark> *(TEC, p. 12)*. Também se aplica a elementos patrimoniais, como **estoques de mercadorias** e **duplicatas a receber**. Para assegurar que não há valores de um exercício registrados no anterior ou no posterior, o teste pode incluir *(p. 13)*:
 
 1. determinar o momento em que os registros auxiliares e os documentos relacionados refletem o levantamento do inventário (mercadorias adquiridas no ano 2 não podem constar do inventário do ano 1);
 2. pedir informação a clientes, fornecedores e bancos sobre direitos e obrigações que devam constar das demonstrações do exercício;
@@ -900,7 +903,7 @@ O corte serve principalmente para verificar a observância do **princípio da co
 
 ### Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)
 
-- 💣 **Saldo credor de caixa:** em condições normais a conta Caixa não pode ter saldo credor. Caso clássico: receita de vendas não escriturada para não pagar imposto.
+- 💣 **Saldo credor de caixa:** em condições normais a conta Caixa não pode ter saldo credor. Caso clássico: <mark style="background:rgba(255,0,0,0.25)">receita de vendas não escriturada para não pagar imposto</mark>.
 - 💣 **Ativos ocultos ou fictícios:**
   - **oculto:** não registrado, mas existe. Pode ser consequência do saldo credor de caixa: sem saldo, a empresa não consegue escriturar a compra de novas mercadorias;
   - **fictício:** registrado, mas não existe. Ex.: máquina mantida no Imobilizado para aproveitar créditos, mas o bem não existe ou já foi alienado.

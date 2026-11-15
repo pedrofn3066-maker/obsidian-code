@@ -16,6 +16,72 @@ tags:
 
 ### Novembro 2026
 
+> [!calendar]- 📅 15/11/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** ICMS transporte: momento e local são ambos o início (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** guia informativa anual: 1% do valor adicionado, mínimo 50 UPF-RS (lote R6 da /revisao simulado).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
+>   * **Assunto:** IBS/CBS carga: local é a entrega ao destinatário (reincidente) (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta).
+>   * **Assunto:** transporte: início no País, término na carga vinda do exterior (lote R5 da /revisao simulado).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta).
+>   * **Assunto:** crédito de IBS/CBS: 5 anos do período seguinte à apropriação, intransferível (lote R6 da /revisao simulado).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
+>   * **Assunto:** material incorporado sem medição por produto é indireto (reincidente) (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+>   * **Assunto:** MEP: reconhecimento inicial pelo custo (lote R4 da /revisao simulado).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+>   * **Assunto:** PPI a valor justo → uso próprio: valor justo vira custo atribuído (lote R6 da /revisao simulado).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - CASP|P2 - CASP]]
+>   * **Assunto:** depois da perda, depreciação recalculada sobre o valor revisado (reincidente) (lote R2 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta).
+>   * **Assunto:** reversão na UGC: proporcional ao valor contábil, não ao recuperável (reincidente) (lote R3 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta).
+>   * **Assunto:** depreciação pós-perda = valor contábil revisado ÷ vida restante, não a perda ÷ vida (3ª vez) (lote R4 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta).
+>   * **Assunto:** saldo a pagar dos RP não processados (lote R4 da /revisao simulado).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]
+>   * **Assunto:** prazos mínimos de propostas em dias úteis (lote R4 da /revisao simulado).
+>   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Direito Constitucional|P1 - Direito Constitucional]]
+>   * **Assunto:** intervenção por provimento do TJ: decreto vinculado, sem controle político (lote R4 da /revisao simulado).
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta, com quadro).
+>   * **Assunto:** competência exclusiva do CN (art. 49) sai por decreto legislativo; resolução do CN é só a delegação ao Presidente (lote P3 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Estatística|P1 - Estatística]]
+>   * **Assunto:** falso positivo é erro tipo I, de probabilidade α (lote R5 da /revisao simulado).
+>   * **Ação:** Salvo em Claude - P1 - Estatística (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Macro Economia|P1 - Macro Economia]]
+>   * **Assunto:** inflação esperada maior desloca a OA para a esquerda (lote R5 da /revisao simulado).
+>   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta).
+>   * **Assunto:** exportação: crédito na operacional, débito em ativos de reserva (lote R5 da /revisao simulado).
+>   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
+>   * **Assunto:** fraude: indisponibilidade além do ativo permanente (STJ) (lote R6 da /revisao simulado).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Direito Civil|P1 - Direito Civil]]
+>   * **Assunto:** janela, terraço ou varanda a menos de 1,5 m do terreno vizinho é proibido (art. 1.301); 3 m é a regra da zona rural (lote P4 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Civil (análise enxuta, com quadro).
+>   * **Assunto:** má-fé: só as necessárias são ressarcidas, sem retenção e sem levantar as voluptuárias (art. 1.220); retenção é da boa-fé (lote P4 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Civil (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Auditoria|P1 - Auditoria]]
+>   * **Assunto:** Fornecedores: subavaliação, do documento ao razão (lote 1 da /aula).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
+>   * **Assunto:** vouching parte do registro e testa existência (lote 1 da /aula).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
+>   * **Assunto:** cut-off testa a competência, não a liquidação subsequente (lote 3 da /aula).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
+>   * **Assunto:** saldo credor de caixa: entrada de venda omitida (lote 4 da /aula).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Tecnologia da Informação|P2 - Tecnologia da Informação]]
+>   * **Assunto:** segurança depende de força do algoritmo, sigilo e comprimento da chave; algoritmo é público (lote 1 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Tecnologia da Informação (análise enxuta, com quadro).
+
 > [!calendar]- 📅 14/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
 >   * **Assunto:** Transporte no ICMS: fato gerador no início da prestação; ato final só do transporte iniciado no exterior (R2 da /revisao S1, reincidência).

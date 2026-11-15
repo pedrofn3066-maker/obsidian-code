@@ -1308,7 +1308,7 @@ $$IC(\sigma^2) = \left[\frac{(n - 1)s^2}{\chi^2_{\text{sup}}} \; ; \; \frac{(n -
 > **Como cobrou:** conceito — a certa é «(A) concluir que a política reduziu a inadimplência, quando na verdade ela não produziu efeito algum»; (C) e (E) descrevem o erro tipo II
 > **Lastro:** PDF p. 18 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q61]]
 
-**α (nível de significância)** = P(erro tipo I) = probabilidade de rejeitar H0 sendo ela verdadeira. Fixado **antes** de olhar a amostra (valores usuais: 5% e 1%).
+**α (nível de significância)** = P(erro tipo I) = <mark style="background:rgba(255,0,0,0.25)">probabilidade de rejeitar H0 sendo ela verdadeira</mark>. Fixado **antes** de olhar a amostra (valores usuais: 5% e 1%).
 **β** = P(erro tipo II) = <mark class="prova" style="background:rgba(0,170,170,0.28)">probabilidade de não rejeitar H0 sendo ela falsa</mark>. <mark style="background:rgba(255,0,0,0.25)">**Potência do teste = 1-β**</mark> = probabilidade de rejeitar H0 corretamente quando ela é de fato falsa.
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q16 (gab. C · preliminar)

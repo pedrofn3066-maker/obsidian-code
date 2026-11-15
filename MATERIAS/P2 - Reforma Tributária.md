@@ -189,6 +189,19 @@ O IBS é informado pelo <mark style="background:#fff88f">princípio da neutralid
 > **Como cobrou:** literalidade — a certa repete o art. 156-A, § 1º, X; as erradas trocam a compensação «em cada Estado» (D) e a «alíquota única» (E)
 > **Lastro:** PDF p. 9 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q31]]
 
+**Anterioridade do IBS (consolidado):** a instituição do imposto e a <mark style="background:#fff88f">majoração de suas alíquotas não têm exceção</mark> — sujeitam-se à anterioridade de exercício (art. 150, III, "b") e à nonagesimal (art. 150, III, "c"), valendo para Estados <mark style="background:#fff88f">e</mark> Municípios. Só as <mark style="background:#fff88f">alíquotas de referência</mark> escapam: são fixadas no ano anterior ao de sua vigência, <mark style="background:#fff88f">sem a noventena</mark> (ADCT, art. 130, § 1º). ⚠️ O Comitê Gestor <mark style="background:#fff88f">não pode flexibilizar</mark> nem dispensar essas garantias — sua competência é só administrativa/regulamentar, não legislativa. *(Resumo EC 132, pp. 3–4 e 86–88)*
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#ADCT: alíquotas de referência e Teto de Referência (art. 130)]] — o § 1º já registra "sem observar a anterioridade nonagesimal".
+> - [[P2 - Reforma Tributária#Alíquotas padrão (arts. 14 a 17)]] — a LC 214 já registra a nonagesimal e, para o IBS, também a anual.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-SP (AFRE TIC) · Q4002463384 (gab. A) e questão de características (gab. C)
+> **Q4002463384 — Trecho usado:** "I - incidirá sobre operações com bens materiais ou imateriais, inclusive direitos, ou com serviços"
+> **Como cobrou:** literalidade — a certa (A) repete o inciso I; a (B) inverte o inciso II (exige sujeito passivo habitual + finalidade econômica); a (D) troca a imunidade da radiodifusão livre e gratuita por "quaisquer meios, com recepção gratuita ou onerosa".
+> **Questão de características — Trecho usado:** neutralidade (caput do §1º) + legislação única e uniforme (IV) + alíquota própria por lei específica (V) + somatório no destino (VII)
+> **Como cobrou:** combinação de incisos — a certa (C) reúne as quatro características; a (A) erra ao dizer "alíquota única" fixada pelo Senado; a (D) troca "neutralidade" por "universalidade".
+> **Lastro:** PDF pp. 76–82 · questões TIC SEFAZ-SP 2026 (prova ainda não absorvida no cofre).
+
 ### Art. 156-A, § 5º: reservas de lei complementar
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
@@ -251,6 +264,16 @@ O IBS é informado pelo <mark style="background:#fff88f">princípio da neutralid
 > **Trecho usado:** "II - o regime de compensação, podendo estabelecer hipóteses em que o aproveitamento do crédito ficará condicionado à verificação do efetivo recolhimento do imposto incidente"
 > **Como cobrou:** literalidade — a certa diz: "ficará condicionado à verificação do efetivo recolhimento do imposto incidente sobre a operação de aquisição, desde que o adquirente possa efetuar o recolhimento do imposto …"
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q34]]
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-SP (AFRE TIC) · Q4002463385 (gab. E)
+> **Trecho usado:** "II - o regime de compensação, podendo estabelecer hipóteses em que o aproveitamento do crédito ficará condicionado à verificação do efetivo recolhimento do imposto incidente"
+> **Como cobrou:** literalidade — a certa (E) diz que a LC poderá condicionar o crédito "à verificação do efetivo recolhimento do imposto incidente sobre a operação de aquisição, desde que o adquirente possa efetuar o recolhimento do imposto incidente nas suas aquisições de bens ou serviços"; a (A) confunde com o split payment (liquidação financeira) e a (D) inventa anulação por PEPS.
+> **Lastro:** PDF p. 75 · questão 4002463385 (prova ainda não absorvida no cofre).
+
+> [!example]- Prova anterior: CESPE/CEBRASPE 2025 · SEFAZ-SE · Q4002313395 (gab. C)
+> **Trecho usado:** "V - a forma de desoneração da aquisição de bens de capital pelos contribuintes… redução em 100% (cem por cento) das alíquotas do imposto"
+> **Como cobrou:** literalidade — a certa (C) diz que "lei complementar disporá sobre a forma de desoneração da aquisição de bens de capital…, inclusive, por meio da redução em 100% das alíquotas do IBS"; a (A) troca "destino" por "origem", a (D) diz que a instituição depende de lei ordinária de cada ente.
+> **Lastro:** PDF pp. 92–93 · questão 4002313395 (prova ainda não absorvida no cofre).
 
 ### Art. 156-A, § 6º: regimes específicos de tributação
 - [ ] status [dom:: 2] [peso:: 3]
@@ -403,6 +426,20 @@ Estados, DF e Municípios exercem, <mark style="background:#fff88f">de forma int
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q40]]
 
 
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-SP (AFRE TIC e Gestão) · Q4002463387 (gab. B), Q4002467825 (gab. C) e questão do §2º, V (gab. E)
+> **Q4002463387 — Trecho usado:** "1. editar o regulamento único e uniformizar a interpretação e a aplicação da legislação do imposto; 3. decidir o contencioso administrativo"
+> **Como cobrou:** atribuições do Comitê Gestor — a certa (B) junta editar regulamento único + uniformizar + decidir contencioso; a (D) erra ao usar "cobrar, dividir e distribuir".
+> **Q4002467825 — Trecho usado:** "§ 4º, I: reterá montante equivalente ao saldo acumulado de créditos não compensados nem ressarcidos"
+> **Como cobrou:** a certa (C) reproduz o § 4º, I; a (A) acrescenta indevidamente "independência política" e cobrança administrativa pelo CG; a (B) estende o contencioso do CG à CBS; a (D) veda qualquer retenção.
+> **Questão do §2º, V — Trecho usado:** "fiscalização, lançamento, cobrança… pelas administrações tributárias e procuradorias dos entes, cabendo ao Comitê a coordenação"
+> **Como cobrou:** a certa (E) diz que a fiscalização/lançamento/cobrança são feitos pelas administrações tributárias e procuradorias dos entes; a (A) restringe a imunidade à radiodifusão; a (D) diz "exclusivamente por meio do Comitê Gestor".
+> **Lastro:** PDF pp. 79–85 · questões 4002463387 e 4002467825 (prova ainda não absorvida no cofre).
+
+> [!example]- Prova anterior: FCC 2024 · Jaboatão dos Guararapes (PE) · Q4002386479 (gab. C) e FCC 2024 · MP-AM · Q4002362797 (gab. E)
+> **Trecho usado:** "1. editar o regulamento único e uniformizar… 2. arrecadar, compensar e distribuir… 3. decidir o contencioso administrativo" (art. 156-B, I a III)
+> **Como cobrou:** competências do Comitê Gestor — a certa (C, Jaboatão) junta "distribuir o produto da arrecadação… e uniformizar a aplicação da legislação"; a (A/D) erram ao dar ao CG a edição de isenção e a definição de responsáveis tributários (matéria de lei). A certa (E, MP-AM) é "I, II e III" (as três competências).
+> **Lastro:** PDF pp. 117–119 · questões 4002386479 e 4002362797 (prova ainda não absorvida no cofre).
+
 ## EC nº 132/2023 (geral)
 
 ### Princípios gerais do Sistema Tributário e LC (arts. 145 e 146)
@@ -524,6 +561,11 @@ Estados, DF e Municípios exercem, <mark style="background:#fff88f">de forma int
 > **Trecho usado:** "Art. 149-B: IBS e CBS seguem as mesmas regras quanto a (I) fatos geradores, bases de cálculo, não incidência e sujeitos passivos; (II) imunidades; (III)"
 > **Como cobrou:** rol/lista fechada — a certa diz: "fatos geradores, bases de cálculo, hipóteses de não incidência, sujeitos passivos e não cumulatividade."
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q39]]
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-SP (AFRE TIC) · Q4002463386 (gab. C)
+> **Trecho usado:** "Art. 149-B: IBS e CBS seguem as mesmas regras quanto a (I) fatos geradores, bases de cálculo, não incidência e sujeitos passivos; (IV) não cumulatividade e creditamento"
+> **Como cobrou:** rol taxativo — a certa (C) reúne "fatos geradores, bases de cálculo, hipóteses de não incidência, sujeitos passivos e não cumulatividade"; as erradas acrescentam parcelamento/penalidades (A), prazos/transação (B), isenções/multas (D) e alíquotas/obrigações acessórias/julgamento (E), que não constam do art. 149-B.
+> **Lastro:** PDF pp. 77–79 · questão 4002463386 (prova ainda não absorvida no cofre).
 
 ### Imunidades (art. 150, VI, "b" e § 2º)
 - [ ] status [dom:: 2] [peso:: 3]
@@ -772,6 +814,49 @@ Sem prejuízo da progressividade no tempo (art. 182, § 4º, II), o IPTU pode:
 > V – Sobre bens e serviços, nos termos de lei complementar (CBS).
 
 
+
+**O que NÃO se aplica à CBS** (a CBS segue as regras do IBS, mas estas seis ficam de fora — é onde a banca troca):
+
+| Regra do IBS que NÃO se aplica à CBS | Por quê |
+| --- | --- |
+| Somatório das alíquotas do Estado e do Município de destino (§ 1º, VII) | a CBS é tributo da <mark style="background:#fff88f">União</mark>, sem repartição por ente |
+| IBS não integra a própria base nem a de outros tributos (§ 1º, IX) | a CBS tem <mark style="background:#fff88f">regra própria</mark> no § 17 (a lista de tributos é diferente) |
+| DF exerce as competências estadual e municipal (§ 2º) | a CBS é da <mark style="background:#fff88f">União</mark> |
+| Comitê Gestor do IBS (§ 4º) | a CBS <mark style="background:#fff88f">não tem Comitê Gestor</mark> — é administrada pela Receita Federal |
+| Distribuição do produto da arrecadação (§ 5º, I) | a CBS <mark style="background:#fff88f">não tem receita repartida</mark> |
+| Processo administrativo fiscal do IBS (§ 5º, VII) | a CBS é da União, com <mark style="background:#fff88f">PAF próprio</mark> |
+
+⚠️ **Cashback — instrumento diferente:** o cashback do IBS sai por <mark style="background:#fff88f">lei complementar</mark> (art. 156-A, § 5º, VIII); o da CBS, por <mark style="background:#fff88f">lei ordinária</mark> (art. 195, § 18). *(Resumo EC 132, pp. 44–46)*
+
+> [!quote]- Texto literal: Art. 195, §§ 15 a 19 (EC 132/2023) (Resumo EC 132, p. 4)
+>
+> § 15. A contribuição prevista no inciso V do caput poderá ter sua alíquota fixada em lei ordinária.
+>
+> § 16. Aplica-se à contribuição prevista no inciso V do caput o disposto no art. 156-A, § 1º, I a VI, VIII, X a XIII, § 3º, § 5º, II a VI e IX, e §§ 6º a 11 e 13.
+>
+> § 17. A contribuição prevista no inciso V do caput não integrará sua própria base de cálculo nem a dos tributos previstos nos arts. 153, VIII, 156-A e 195, I, "b", e IV, e da contribuição para o Programa de Integração Social de que trata o art. 239.
+>
+> § 18. Lei estabelecerá as hipóteses de devolução da contribuição prevista no inciso V do caput a pessoas físicas, inclusive em relação a limites e beneficiários, com o objetivo de reduzir as desigualdades de renda.
+>
+> § 19. A devolução de que trata o § 18 não será computada na receita corrente líquida da União para os fins do disposto nos arts. 100, § 15, 166, §§ 9º, 12 e 17, e 198, § 2º.
+
+> [!tip]- Lupa de prova: CBS × IBS — o que fica de fora
+> **A ideia em uma frase:** a CBS segue quase tudo do IBS, mas as regras que dependem de "repartição entre entes" não se aplicam — porque a CBS é da União.
+> **O passo a passo:** se a alternativa aplicar à CBS algo que envolva Estado/Município (somatório de destino, competência estadual+municipal do DF, distribuição do produto, Comitê Gestor, PAF do IBS), é distrator.
+> **O erro clássico:** a banca lista uma regra do art. 156-A e pergunta se vale para a CBS; o que envolve ente subnacional é só do IBS.
+
+> [!tip]- Lupa de prova: Cashback — LC (IBS) × lei ordinária (CBS)
+> **A ideia em uma frase:** a devolução a pessoas físicas existe nos dois tributos, mas o instrumento normativo é diferente.
+> **O passo a passo:** IBS → art. 156-A, § 5º, VIII (lei complementar); CBS → art. 195, § 18 (lei ordinária).
+> **O erro clássico:** a banca troca o instrumento — "cashback da CBS por lei complementar" (errado) ou "cashback do IBS por lei ordinária" (errado).
+
+> [!warning]- Pendência: divergência interna do resumo (pp. 4 × 44)
+> A p. 44 do PDF traz redações diferentes da teoria (p. 4) e da nota: (1) o § 16 inclui o inciso "VIII" do § 5º ("II a VI, VIII e IX"); (2) o § 17 acrescenta "155, II" e "156, III" ao rol de tributos. A p. 4 e a nota trazem, respectivamente, "II a VI e IX" e "153, VIII, 156-A e 195, I, 'b', e IV". Não corrigi a nota — conferir a redação da CF/EC 132 antes de decidir.
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Art. 156-A: princípios e características do IBS]] — o inciso VII (somatório), o § 2º (DF) e o § 4º (Comitê Gestor) de onde saem as diferenças.
+> - [[P2 - Reforma Tributária#Art. 156-A, § 5º: reservas de lei complementar]] — o inciso VIII (cashback do IBS) e o inciso VII (PAF do IBS).
+> - [[P2 - Reforma Tributária#EC art. 3º: CF arts. 37, §§ 17 e 18, 195, §§ 9º e 19, e 239]] — o § 19 e a redação 2027 do § 17 moram lá.
 
 ### Arts. 43 (§ 4º), 50 e 105, I, j (CF, EC 132)
 - [ ] status [dom:: 2] [peso:: 3]
@@ -1597,7 +1682,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 - **Art. 53 — ordem de utilização dos créditos:** (I) compensação com o **saldo a recolher vencido**, não extinto e não inscrito em dívida ativa, de períodos anteriores, com acréscimos legais; (II) com os débitos do **mesmo período**; (III) com os débitos de **períodos subsequentes** (em ordem cronológica). §1º: alternativamente ao inciso III, pode pedir **ressarcimento**. *(Resumo LC 214 Tít. I, p. 61–62)*
 - **§2º (IMPORTANTE):** os créditos são apropriados e compensados ou ressarcidos pelo **valor nominal**, <mark>vedadas correção ou atualização monetária</mark>, sem prejuízo dos juros de ressarcimento previstos na LC. *(Resumo LC 214 Tít. I, p. 62)*
-- **Art. 54:** o direito de usar o crédito **extingue-se em 5 anos**, contados do 1º dia do período **subsequente** ao da apropriação. **Art. 55:** <mark>vedada a transferência</mark> de créditos a outra pessoa ou entidade; na **fusão, cisão ou incorporação**, os créditos não usados passam à sucessora, **preservada a data original** de apropriação para o prazo do art. 54. **Art. 56:** aplica-se a todas as hipóteses de apropriação e utilização de créditos da LC. *(Resumo LC 214 Tít. I, p. 62)*
+- **Art. 54:** o direito de usar o crédito **extingue-se em 5 anos**, <mark style="background:rgba(255,0,0,0.25)">contados do 1º dia do período</mark> **subsequente** ao da apropriação. **Art. 55:** <mark>vedada a transferência</mark> de créditos a outra pessoa ou entidade; na **fusão, cisão ou incorporação**, os créditos não usados passam à sucessora, **preservada a data original** de apropriação para o prazo do art. 54. **Art. 56:** aplica-se a todas as hipóteses de apropriação e utilização de créditos da LC. *(Resumo LC 214 Tít. I, p. 62)*
 
 
 ## Bens e serviços de uso ou consumo pessoal (art. 57)

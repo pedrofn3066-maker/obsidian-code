@@ -26,6 +26,30 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 15/11
+
+> [!calendar]- 📅 15/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 15/11 10:04 · Estatística · Treino de testes de hipóteses pela /revisao simulado (estilo FCC, item ilustrativo, sem lastro de prova) — falso positivo é erro tipo I, de probabilidade α
+> > Um teste concluiu que uma política reduziu a inadimplência, quando, na verdade, ela não teve efeito nenhum. Houve:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">erro do tipo II, cuja probabilidade é β.</mark>
+> > (B) <mark style="background:#affad1">erro do tipo I, cuja probabilidade é o nível de significância α.</mark>
+> > (C) erro do tipo I, cuja probabilidade é a potência do teste, 1 − β.
+> > (D) erro do tipo II, cuja probabilidade é 1 − α.
+> > (E) nenhum erro, porque a hipótese nula foi rejeitada.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > H0 é "a política não tem efeito". Concluir que teve efeito é ==rejeitar H0 verdadeira==: erro tipo I, com probabilidade α. **(A)** é o caso oposto: não rejeitar H0 falsa (deixar de ver um efeito que existe).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente: é o mesmo nó das P16–P17 (tipo I × tipo II).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Estatística#Testes de Hipóteses]]
+> > > **Fonte:** `MATERIAS/P1 - Estatística.md:1311-1312`
+
 ### 14/11
 
 > [!calendar]- 📅 14/11/2026 (1 dúvida · clique para expandir)

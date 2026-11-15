@@ -81,10 +81,10 @@ Patrícia e Beatriz celebraram contrato de compra e venda de um automóvel usado
 - **A)** é nulo de pleno direito, pois é vedado atribuir a terceiro a fixação do preço em contrato de compra e venda.
 - **B)** é nulo de pleno direito, pois só se admite atribuir a terceiro a fixação do preço em contratos de compra e venda de coisas fungíveis.
 - **C)** era válido por ocasião da celebração, mas a recusa de Fernando o tornou inválido.
-- **D)** é válido, mas ficará sem efeito por conta da recusa de Fernando, salvo se Patrícia e Beatriz designarem outra pessoa para fixar o preço.
+- **D)** é válido, mas ficará sem efeito por conta da recusa de Fernando, salvo se Patrícia e Beatriz designarem outra pessoa para fixar o preço. ✅
 - **E)** é juridicamente inexistente, pois é vedado atribuir a terceiro a fixação do preço em contrato de compra e venda.
 
-Gabarito: sem gabarito confiável
+Gabarito: **D**
 
 > [!quote]- Comentário do TEC
 > Gabarito: **Letra D**.
@@ -349,9 +349,9 @@ No tocante ao pagamento,
 - **B)** o credor não é obrigado a receber prestação diversa da que lhe é devida, salvo se mais valiosa, pois nesse caso faltará interesse econômico à rejeição.
 - **C)** quando feito de boa-fé ao credor putativo é válido, salvo se provado depois que não era credor.
 - **D)** em qualquer hipótese considera-se autorizado a receber o pagamento o portador da quitação, pela presunção legal absoluta daí decorrente.
-- **E)** o terceiro não interessado, que paga a dívida em seu próprio nome, tem direito a reembolsar-se do que pagar, mas não se sub-roga nos direitos do credor; se pagar antes de vencida a dívida, só terá direito ao reembolso no vencimento.
+- **E)** o terceiro não interessado, que paga a dívida em seu próprio nome, tem direito a reembolsar-se do que pagar, mas não se sub-roga nos direitos do credor; se pagar antes de vencida a dívida, só terá direito ao reembolso no vencimento. ✅
 
-Gabarito: sem gabarito confiável
+Gabarito: **E**
 
 > [!quote]- Comentário do TEC
 > **Gabarito: **Letra E****.****
@@ -570,9 +570,9 @@ Na imputação do pagamento, havendo capital e juros
 - **B)** o pagamento imputar-se-á primeiro no capital e depois nos juros vencidos, salvo estipulação em contrário, ou se o credor passar a quitação por conta dos juros.
 - **C)** a escolha sobre se primeiro imputará nos juros ou no capital cabe exclusivamente ao credor.
 - **D)** a imputação será proporcionalmente distribuída entre o capital e os juros.
-- **E)** o pagamento imputar-se-á primeiro nos juros vencidos e depois no capital, salvo estipulação em contrário, ou se o credor passar a quitação por conta do capital.
+- **E)** o pagamento imputar-se-á primeiro nos juros vencidos e depois no capital, salvo estipulação em contrário, ou se o credor passar a quitação por conta do capital. ✅
 
-Gabarito: sem gabarito confiável
+Gabarito: **E**
 
 > [!quote]- Comentário do TEC
 > Gabarito: **Letra E**.

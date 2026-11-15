@@ -27,6 +27,135 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 15/11
+
+> [!calendar]- 📅 15/11/2026 (4 dúvidas · clique para expandir)
+> > [!question]- 15/11 17:30 · Auditoria · Treino de Testes em Áreas Específicas pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — Fornecedores: subavaliação, do documento ao razão
+> > Na auditoria do saldo de Fornecedores a pagar, o teste principal aplicável a essa conta é o de
+> >
+> > (A) superavaliação, partindo do saldo no razão geral até o documento da transação.
+> > (B) <mark style="background:#affad1">subavaliação, partindo do documento da transação até o saldo no razão geral.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">subavaliação, partindo do saldo no razão geral até o documento da transação.</mark>
+> > (D) superavaliação, partindo do documento da transação até o saldo no razão geral.
+> > (E) superavaliação apenas, pois as contas credoras já são testadas para subavaliação de forma indireta quando se testam as devedoras.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Conta credora (Passivo, Receita) tem teste principal de ==subavaliação==, e o sub parte do <span class="g-cond">documento</span> e sobe até o razão: o passivo escondido não está no razão, só aparece partindo do papel. Você acertou o tipo (sub) e errou o caminho: razão → documento é o caminho do super. (E) erra porque todas as contas são testadas nas duas direções, e o teste indireto das credoras, quando se testam devedoras, é na mesma direção (super).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Teste principal | Contas | Caminho |
+> > > | --- | --- | --- | --- |
+> > > | SUPER | devedoras | Ativo, Despesa | razão → documento |
+> > > | SUB | credoras | Passivo, Receita | documento → razão |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A alternativa acerta o nome do teste e troca só o caminho.
+> >
+> > > [!tip] 💡 Macete
+> > > SUB sobe: parte de baixo (documento) e sobe até o razão.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#Testes de superavaliação e subavaliação]]
+> > > **Fonte:** MATERIAS/P1 - Auditoria.md:797-798; PDF TEC, Testes em Áreas Específicas, p. 4 (pdf-md:29)
+>
+> > [!question]- 15/11 17:30 · Auditoria · Treino de Testes em Áreas Específicas pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — vouching parte do registro e testa existência
+> > O auditor seleciona lançamentos de vendas no razão e, para cada um, procura a nota fiscal e o comprovante de entrega. Esse procedimento
+> >
+> > (A) é rastreamento e verifica a integridade dos registros.
+> > (B) é vouching e verifica a integridade dos registros.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">é rastreamento e verifica a existência das transações registradas.</mark>
+> > (D) <mark style="background:#affad1">é vouching e verifica a existência das transações registradas.</mark>
+> > (E) é circularização, pois busca evidência produzida por terceiro independente.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Partiu do ==registro== (lançamento no razão) e foi ao ==documento==: isso é ==vouching==, e a pergunta que ele responde é "essa venda registrada existe de verdade?" (<span class="g-cond">existência</span>). Você acertou o objetivo e trocou o nome: rastreamento é o caminho inverso, do documento ao registro, e testa a integridade (tudo que aconteceu foi registrado?). Reincidência: em 06/10 você também trocou vouching por rastreamento.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Parte de | Vai até | Testa |
+> > > | --- | --- | --- | --- |
+> > > | Vouching | registro | documento | existência |
+> > > | Rastreamento | documento | registro | integridade |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (06/10): o par certo é nome + objetivo; a FCC troca só o nome.
+> >
+> > > [!tip] 💡 Macete
+> > > Vouching = voucher na mão no fim: chega ao comprovante.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#Rastreamento × vouching]]
+> > > **Fonte:** MATERIAS/P1 - Auditoria.md:853-854
+>
+> > [!question]- 15/11 17:45 · Auditoria · Treino de Testes em Áreas Específicas pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — cut-off testa a competência, não a liquidação subsequente
+> > O teste de corte (cut-off) tem como finalidade principal verificar
+> >
+> > (A) se o numerário registrado em caixa existe fisicamente na data do balanço.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">se as dívidas em aberto no balanço foram quitadas em tempo hábil após o encerramento.</mark>
+> > (C) <mark style="background:#affad1">a observância do regime de competência, para constatar que receitas e despesas foram registradas no período a que pertencem.</mark>
+> > (D) se os saldos bancários do balanço conferem com os extratos.
+> > (E) se os rendimentos das aplicações financeiras foram apropriados pró-rata no próprio mês.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O ==corte== pergunta: "este fato foi lançado no ==exercício a que pertence==?". É o teste da <span class="g-cond">competência</span>, nas receitas, nas despesas e também em estoques e duplicatas a receber. A (B) descreve a ==liquidação subsequente== (o que estava em aberto foi pago depois, no prazo?), que é o teste de Fornecedores e Impostos. As duas olham para depois do balanço, mas a liquidação pergunta se foi pago, e o corte pergunta em que período foi lançado.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Teste | Pergunta |
+> > > | --- | --- |
+> > > | Cut-off | o fato está no período a que pertence (competência)? |
+> > > | Liquidação subsequente | o que estava em aberto foi pago depois, no prazo? |
+> > > | Contagem física | o numerário existe? |
+> > > | Pró-rata | o rendimento foi apropriado no próprio mês? |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Contaminação pelo lote 1: o par Fornecedores × liquidação subsequente, que você tinha acabado de fixar, invadiu o corte.
+> >
+> > > [!tip] 💡 Macete
+> > > Corte = régua da data: cada fato do lado certo da linha do balanço.
+> >
+> > > [!quote]- 📜 Texto literal — TEC, Testes em Áreas Específicas, p. 13
+> > > O corte das transações é feito principalmente para a verificação da observância do princípio da Competência, de forma a se constatar se as receitas e despesas foram registradas no período ao qual pertencem.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#Testes de corte (cut-off)]]
+> > > **Fonte:** MATERIAS/P1 - Auditoria.md:891; PDF TEC, Testes em Áreas Específicas, p. 13 (pdf-md:159)
+>
+> > [!question]- 15/11 17:52 · Auditoria · Treino de Testes em Áreas Específicas pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — saldo credor de caixa: entrada de venda omitida
+> > Ao auditar uma empresa comercial, o fiscal constata saldo credor na conta Caixa. Um evento capaz de explicar essa situação é a
+> >
+> > (A) ausência de lançamento da depreciação das máquinas da empresa.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">compra à vista de um veículo, sem registro da entrada do bem nem da saída do dinheiro.</mark>
+> > (C) <mark style="background:#affad1">venda de mercadorias em dinheiro, sem o registro dos valores recebidos na conta Caixa.</mark>
+> > (D) omissão do lançamento das tarifas bancárias debitadas em conta corrente.
+> > (E) venda a prazo registrada normalmente em Clientes e em Receita de Vendas.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Caixa é conta do Ativo: o saldo normal é devedor ou zero. Ele fica ==credor== quando a escrita registra ==saídas maiores que as entradas==, e isso acontece quando a empresa <span class="g-cond">esconde entradas</span> (venda recebida em dinheiro e não escriturada) e continua lançando os pagamentos. Daí a presunção de omissão de receita. A (B) faz o contrário: a saída de dinheiro não foi lançada, então o Caixa contábil fica maior do que o real (superavaliado), nunca credor.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | O que não foi lançado | Efeito no Caixa contábil |
+> > > | --- | --- |
+> > > | entrada (venda recebida) | fica menor; pode ficar credor |
+> > > | saída (pagamento) | fica maior (superavaliado) |
+> > > | depreciação | nenhum (não mexe em dinheiro) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A alternativa com dinheiro nas duas pontas (compra sem registro) parece omissão, mas omite a saída e infla o Caixa.
+> >
+> > > [!tip] 💡 Macete
+> > > Caixa credor = entrou dinheiro que a escrita não viu.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)]]
+> > > **Fonte:** MATERIAS/P1 - Auditoria.md:903; caderno Questoes/Cadernos/Auditoria/2026-11-10 C07 AUD (Ninja - FCC) - Guruja.md:701 Q8 (FCC SEFAZ-AP 2022, gab. C)
+
 ### 12/11
 
 > [!calendar]- 📅 12/11/2026 (1 dúvida · clique para expandir)

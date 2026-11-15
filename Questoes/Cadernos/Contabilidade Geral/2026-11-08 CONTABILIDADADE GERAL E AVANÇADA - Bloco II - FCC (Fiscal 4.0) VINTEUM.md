@@ -595,9 +595,9 @@ Considerando que o ICMS é um imposto recuperável para a empresa comercial adqu
 - **B)** R$ 630,00 e de R$ 3.500,00
 - **C)** R$ 540,00 e de R$ 3.000,00
 - **D)** R$ 450,00 e de R$ 3.000,00
-- **E)** R$ 540,00 e de R$ 2.460,00
+- **E)** R$ 540,00 e de R$ 2.460,00 ✅
 
-Gabarito: sem gabarito confiável
+Gabarito: **E**
 
 > [!quote]- Comentário do TEC
 > A questão versa sobre estoques, neste contexto, vamos encontrar a alternativa **correta**.

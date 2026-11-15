@@ -20,6 +20,44 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 15/11
+
+> [!calendar]- 📅 15/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 15/11 18:15 · Tecnologia da Informação · Treino de Criptografia pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — segurança depende de força do algoritmo, sigilo e comprimento da chave; algoritmo é público
+> > Segundo os fundamentos da criptografia moderna, a segurança de um sistema criptográfico depende
+> >
+> > (A) do sigilo do algoritmo, já que um algoritmo público pode ser estudado e quebrado pelo atacante.
+> > (B) <mark style="background:#affad1">da força do algoritmo, do sigilo da chave e do comprimento da chave, podendo os detalhes do algoritmo ser públicos.</mark>
+> > (C) apenas do comprimento da chave, sendo irrelevante a força do algoritmo, desde que ele seja público.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">do sigilo tanto do algoritmo quanto da chave, conforme o princípio de Kerckhoff.</mark>
+> > (E) da troca obrigatória da chave a cada período fixo, independentemente do tamanho dela.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O segredo mora só na ==chave==; o algoritmo é ==público== e pode (deve) ser conhecido. A segurança depende de três fatores: a <span class="g-cond">força do algoritmo</span>, o <span class="g-cond">sigilo da chave</span> e o <span class="g-cond">comprimento da chave</span>. A D inverte Kerckhoff: o princípio diz justamente que o algoritmo NÃO precisa ser secreto (a FCC TRT-19 2011 cobrou com o distrator "tanto os algoritmos quanto as chaves devem ser secretos").
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Fator | Pode ser público? |
+> > > | --- | --- |
+> > > | força do algoritmo | sim (o algoritmo é público) |
+> > > | sigilo da chave | não: a chave secreta/privada não pode vazar |
+> > > | comprimento da chave | sim (tamanho é conhecido; chave curta é frágil) |
+> > > | detalhes de implementação do algoritmo | sim, irrelevantes para a segurança |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Pôr o nome de Kerckhoff numa alternativa que diz o contrário dele (algoritmo secreto).
+> >
+> > > [!tip] 💡 Macete
+> > > Kerckhoff: cadeado de modelo conhecido, só a chave é segredo.
+> >
+> > > [!quote]- 📜 Texto literal — Estratégia, Segurança da Informação, p. 35
+> > > Existem três fatores que influenciam a segurança de um sistema criptográfico: (1) a força computacional de seu algoritmo; (2) o sigilo da chave; (3) e o comprimento da chave. Por outro lado, os detalhes de implementação do algoritmo são irrelevantes, podendo (na verdade, devendo) ser públicos.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]]
+> > > **Fonte:** MATERIAS/P2 - Tecnologia da Informação.md:376 e :457 · PDF (1. Segurança da Informação, p. 34-36)
+
 ### 13/11
 
 > [!calendar]- 📅 13/11/2026 (4 dúvidas · clique para expandir)

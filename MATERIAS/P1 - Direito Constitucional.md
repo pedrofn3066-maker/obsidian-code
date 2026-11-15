@@ -3115,7 +3115,7 @@ Complementando o comentário do amigo: **Como será externalizada essa competê
 
 **📜 Competências Exclusivas (sem sanção presidencial)**
 
-- 🔹 **Congresso Nacional – Art. 49 → Decreto Legislativo**
+- 🔹 **Congresso Nacional – <mark style="background:rgba(255,0,0,0.25)">Art. 49 → Decreto Legislativo</mark>**
     - Ex.: autorizar guerra/paz, julgar contas do Presidente, sustar atos do Executivo.
 - 🔹 **Câmara dos Deputados – Art. 51 → Resolução**
     - Ex.: autorizar processo por crime de responsabilidade contra o Presidente.

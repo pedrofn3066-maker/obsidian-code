@@ -255,10 +255,10 @@ Acerca dos tipos de aprendizado, da inteligência artificial generativa e das re
 
 A inteligência artificial generativa inclui modelos como as redes generativas adversárias e os modelos baseados em transformadores, os quais são capazes de criar novos conteúdos, como imagens, textos ou áudios.
 
-- **A)** Certo
+- **A)** Certo ✅
 - **B)** Errado
 
-Gabarito: **CERTO**
+Gabarito: **A**
 
 > [!quote]- Comentário do TEC
 > **Gabarito: CERTO**
@@ -489,10 +489,10 @@ No que se refere à qualidade e visualização de dados, julgue o item a seguir.
 
 Para a identificação de outliers, deve-se calcular o intervalo interquartil (IQR) e identificar dados que estão a mais de 1,5 vezes o IQR abaixo do primeiro quartil ou acima do terceiro quartil.
 
-- **A)** Certo
+- **A)** Certo ✅
 - **B)** Errado
 
-Gabarito: **CERTO**
+Gabarito: **A**
 
 > [!quote]- Comentário do TEC
 > **Gabarito: CERTO**
@@ -580,13 +580,13 @@ Analise as possíveis justificativas para a classificação de assistentes virtu
 
 As justificativas corretas são:
 
-- **A)** **I**, **IV **e **V**, apenas.
+- **A)** **I**, **IV **e **V**, apenas. ✅
 - **B)** **I **e **V**, apenas.
 - **C)** **I **e **IV**, apenas.
 - **D)** **II**, **III **e **IV**, apenas.
 - **E)** **III**, **IV **e **V**, apenas.
 
-Gabarito: sem gabarito confiável
+Gabarito: **A**
 
 > [!quote]- Comentário do TEC
 > **Gabarito:**** Letra A**
@@ -839,9 +839,9 @@ Em relação à inteligência artificial e a suas técnicas, bem como aos sistem
 Os sistemas de recomendação utilizam vários algoritmos, entre os quais estão os embasados em conteúdo, cuja abordagem consiste em analisar as interações passadas dos usuários com os produtos.
 
 - **A)** Certo
-- **B)** Errado
+- **B)** Errado ✅
 
-Gabarito: **ERRADO**
+Gabarito: **B**
 
 > [!quote]- Comentário do TEC
 > **Gabarito: ERRADO**
@@ -938,11 +938,11 @@ As afirmativas são, segundo a ordem apresentada,
 
 - **A)** V – F – V.
 - **B)** V – F – F.
-- **C)** V – V – V.
+- **C)** V – V – V. ✅
 - **D)** F – V – V.
 - **E)** F – V – F.
 
-Gabarito: sem gabarito confiável
+Gabarito: **C**
 
 > [!quote]- Comentário do TEC
 > **Gabarito**:** Letra C**

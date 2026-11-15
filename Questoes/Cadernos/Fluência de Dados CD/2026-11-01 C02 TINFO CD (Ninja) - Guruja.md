@@ -140,9 +140,9 @@ Julgue o item seguinte, relativos à administração de banco de dados Oracle, �
 Em data mining, a técnica de regras de associação é usada para prever valores contínuos com base em atributos independentes, utilizando-se árvores de regressão.
 
 - **A)** Certo
-- **B)** Errado
+- **B)** Errado ✅
 
-Gabarito: **E**
+Gabarito: **B**
 
 > [!quote]- Comentário do TEC
 > **Gabarito: ERRADO**
@@ -159,10 +159,10 @@ Em relação a conceitos, fundamentos, características, técnicas e métodos de
 
 A análise de dados preditiva baseia-se em técnicas de estatística para determinar o que é mais provável de acontecer por meio da utilização da mineração de dados e pode prever se um cliente está propenso a se mudar para um concorrente.
 
-- **A)** Certo
+- **A)** Certo ✅
 - **B)** Errado
 
-Gabarito: **C**
+Gabarito: **A**
 
 > [!quote]- Comentário do TEC
 > **Gabarito: CERTO.**
@@ -556,10 +556,10 @@ Julgue o seguinte item, a respeito de big data.
 
 A análise de regressão em mineração de dados tem como objetivos a sumariação, a predição, o controle e a estimação.
 
-- **A)** Certo
+- **A)** Certo ✅
 - **B)** Errado
 
-Gabarito: **C**
+Gabarito: **A**
 
 > [!quote]- Comentário do TEC
 > **Gabarito: CERTO.**
@@ -769,13 +769,13 @@ Gabarito: sem gabarito confiável
 
 Os JSON Web Tokens (JWT)
 
-- **A)** contêm uma estrutura de três partes: cabeçalho, payload e assinatura.
+- **A)** contêm uma estrutura de três partes: cabeçalho, payload e assinatura. ✅
 - **B)** são sempre armazenados em cookies do navegador.
 - **C)** só podem ser utilizados em aplicações móveis.
 - **D)** requerem obrigatoriamente uma conexão segura (HTTPS) para seu funcionamento.
 - **E)** servem para implementação de long-polling em aplicações web.
 
-Gabarito: sem gabarito confiável
+Gabarito: **A**
 
 > [!quote]- Comentário do TEC
 > **Gabarito**: **Letra A**
@@ -867,11 +867,11 @@ Sobre as tecnologias XML, XSLT e JSON, assinale a opção **correta. **
 
 - **A)** O XML é mais eficiente que o JSON em termos de legibilidade e compactação de dados, sendo amplamente utilizado em aplicações web modernas devido à sua simplicidade.
 - **B)** O XSLT é uma linguagem utilizada para transformar documentos JSON em outro formato, como HTML ou XML.
-- **C)** O JSON é amplamente utilizado em APIs devido à sua estrutura simples e leve, que facilita o transporte de dados entre cliente e servidor.
+- **C)** O JSON é amplamente utilizado em APIs devido à sua estrutura simples e leve, que facilita o transporte de dados entre cliente e servidor. ✅
 - **D)** Tanto XML quanto JSON têm suporte nativo para transformação de dados utilizando XSLT, o que facilita sua manipulação em diferentes formatos.
 - **E)** O XML e o JSON são formatos estritamente equivalentes em termos de expressividade e uso no armazenamento e transporte de dados em diferentes plataformas.
 
-Gabarito: sem gabarito confiável
+Gabarito: **C**
 
 > [!quote]- Comentário do TEC
 > **Gabarito**:** Letra C**
@@ -953,12 +953,12 @@ Gabarito: sem gabarito confiável
 Um Analista está desenvolvendo um sistema de registro de processos trabalhistas e precisa enviar para o servidor as informações dos processos em um documento no formato JSON. A abordagem adequada para representar vários processos de forma organizada e acessível, tomando a manipulação e a iteração mais fáceis, é utilizar
 
 - **A)** uma structure JSON com uma única propriedade contendo todos os processos no formato string.
-- **B)** um array JSON com vários objetos, cada um deles contendo os dados de um processo em particular.
+- **B)** um array JSON com vários objetos, cada um deles contendo os dados de um processo em particular. ✅
 - **C)** um único objeto JSON com cada processo descrito como uma propriedade separada.
 - **D)** um objeto JSON com chaves numéricas para representar cada processo.
 - **E)** um array JSON com objetos contendo apenas os números dos processos.
 
-Gabarito: sem gabarito confiável
+Gabarito: **B**
 
 > [!quote]- Comentário do TEC
 > **Gabarito:**** Letra B**
@@ -1136,9 +1136,9 @@ Julgue o item seguinte, em relação às tecnologias e aos conceitos do desenvol
 A principal desvantagem da GraphQL, que é uma linguagem de consulta para APIs, é que ela não suporta consultas complexas que envolvam a combinação de dados de múltiplos recursos em uma única requisição
 
 - **A)** Certo
-- **B)** Errado
+- **B)** Errado ✅
 
-Gabarito: **E**
+Gabarito: **B**
 
 > [!quote]- Comentário do TEC
 > **Gabarito: ERRADO**

@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 15/11
+
+> [!question]- 15/11/2026 · P2 - Direito Tributário · fraude: indisponibilidade além do ativo permanente (STJ) (análise enxuta do lote R6 da /revisao simulado)
+> **Explicação do Tutor:**
+> Cautelar fiscal contra PJ: indisponibilidade ==só do ativo permanente== (estende a controlador e a quem tem poderes de gestão fiscal); com ==fraude==, o STJ libera para quaisquer bens.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#5.4. Efeitos da Medida Cautelar Fiscal]] — `MATERIAS/P2 - Direito Tributário.md:6753-6762` · Lei 8.397/92, art. 4º, e jurisprudência do STJ
+
 ### 11/11
 
 > [!question]- 11/11/2026 · Direito Tributário · Sublimites do Simples: R$ 1,8 mi é opção do Estado pequeno (aula L1, reincidente)

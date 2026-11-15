@@ -451,10 +451,10 @@ No modelo IS-LM,
 - **A)** a demanda por moeda infinitamente elástica em relação à taxa de juros provoca uma política fiscal inócua.
 - **B)** o máximo efeito-deslocamento ocorre quando a curva LM é horizontal.
 - **C)** uma expansão monetária gera impacto positivo na renda, quando a curva IS é vertical.
-- **D)** um caso limite é dado pela armadilha da liquidez, em que é máxima a eficácia da política fiscal.
+- **D)** um caso limite é dado pela armadilha da liquidez, em que é máxima a eficácia da política fiscal. ✅
 - **E)** uma sensibilidade-juros baixa do investimento denota uma potente eficácia da política monetária, relação que é alinhada ao defendido pelos velhos keynesianos.
 
-Gabarito: sem gabarito confiável
+Gabarito: **D**
 
 > [!quote]- Comentário do TEC
 > Questão que versa sobre modelo IS-LM.
@@ -530,12 +530,12 @@ Gabarito: sem gabarito confiável
 Na síntese neoclássica, a curva LM
 
 - **A)** revela os pontos onde o investimento se iguala à poupança.
-- **B)** se desloca para a esquerda quando ocorre uma redução da oferta monetária.
+- **B)** se desloca para a esquerda quando ocorre uma redução da oferta monetária. ✅
 - **C)** representa o equilíbrio entre a demanda de moeda para especulação e a demanda de moeda para transação.
 - **D)** é vertical quando ocorre a armadilha da liquidez.
 - **E)** tem maior inclinação com uma menor sensibilidade de demanda por moeda em relação à renda.
 
-Gabarito: sem gabarito confiável
+Gabarito: **B**
 
 > [!quote]- Comentário do TEC
 > Questão que versa sobre o modelo IS-LM.
@@ -610,9 +610,9 @@ Na política fiscal contracionista ocorre
 - **B)** aumento de gastos privados.
 - **C)** emissão de moeda.
 - **D)** aumento de gastos públicos.
-- **E)** aumento de impostos.
+- **E)** aumento de impostos. ✅
 
-Gabarito: sem gabarito confiável
+Gabarito: **E**
 
 > [!quote]- Comentário do TEC
 > Questão que versa sobre política fiscal.
@@ -680,12 +680,12 @@ Gabarito: sem gabarito confiável
 Um país de economia fechada que tenha por objetivo elevar o nível de emprego poderá utilizar instrumentos de política fiscal expansiva. Nesse contexto, é correto afirmar:
 
 - **A)** A política fiscal será eficaz se a demanda por moeda for perfeitamente inelástica à taxa de juros.
-- **B)** Uma redução dos impostos indiretos será eficaz se a demanda por investimentos for perfeitamente inelástica à taxa de juros.
+- **B)** Uma redução dos impostos indiretos será eficaz se a demanda por investimentos for perfeitamente inelástica à taxa de juros. ✅
 - **C)** A política fiscal poderá ser tão mais eficaz quanto mais próxima a economia estiver de seu nível de produto potencial.
 - **D)** Uma expansão de gastos do governo só será eficaz se acompanhada de elevação dos impostos em mesma magnitude.
 - **E)** As elasticidades da demanda por moeda e da demanda por investimentos não interferem no grau de eficácia da política fiscal.
 
-Gabarito: sem gabarito confiável
+Gabarito: **B**
 
 > [!quote]- Comentário do TEC
 > Questão que versa sobre política fiscal e o modelo IS-LM.
@@ -944,9 +944,9 @@ Acerca da inflação e sua medição, está** correto** o que se afirma em:
 - **B)** Quanto maior o nível de inflação, maior o crescimento do PIB real.
 - **C)** Quanto maior o nível de inflação, menor o crescimento do PIB nominal.
 - **D)** São geralmente empregados índices agregativos de preços e quantidades, tais como o de Fischer, cujo peso é o tempo, ou de Edgeworth, cujo peso é arbitrado.
-- **E)** São geralmente empregados índices agregativos de preços e quantidades, tais como o de Laspeyres, cujo peso é o preço, ou o de Paasche, cujo peso é a quantidade.
+- **E)** São geralmente empregados índices agregativos de preços e quantidades, tais como o de Laspeyres, cujo peso é o preço, ou o de Paasche, cujo peso é a quantidade. ✅
 
-Gabarito: sem gabarito confiável
+Gabarito: **E**
 
 > [!quote]- Comentário do TEC
 > Questão sobre inflação.
@@ -1018,12 +1018,12 @@ Gabarito: sem gabarito confiável
 Considerando que a economia brasileira mantém o regime de metas de inflação,
 
 - **A)** as medidas públicas que busquem afetar as expectativas dos agentes econômicos não são efetivas.
-- **B)** um exemplo de medida que pode impactar expectativas se deu com a redução da meta de inflação para 2020, ocorrida em 2017.
+- **B)** um exemplo de medida que pode impactar expectativas se deu com a redução da meta de inflação para 2020, ocorrida em 2017. ✅
 - **C)** é fundamental haver a definição legal da taxa neutra, a fim de orientar os agentes econômicos.
 - **D)** o compromisso do Banco Central com o combate à inflação tem impacto nulo na formação de expectativas.
 - **E)** a redução do horizonte de segurança para o planejamento dos agentes econômicos contribui para reforçar a crença nas expectativas geradas pelas autoridades.
 
-Gabarito: sem gabarito confiável
+Gabarito: **B**
 
 > [!quote]- Comentário do TEC
 > Questão que versa sobre política monetária.
@@ -1094,9 +1094,9 @@ Em relação aos principais índices de inflação brasileiros é correto afirma
 - **B)** O IPCA é calculado pela Fundação Getúlio Vargas, sendo apurado em todas as capitais brasileiras.
 - **C)** IGP-DI e IGP-M se distinguem apenas em função das instituições que os calculam, já que ambos são apurados considerando o mês civil.
 - **D)** O IPCA é o índice mais largamente utilizado na correção de contratos de locação de imóveis porque foi construído para apurar a inflação para famílias com renda até 2 salários mínimos.
-- **E)** O IGP-DI é composto por uma cesta de três índices: preços ao consumidor, preços por atacado e referente à construção civil.
+- **E)** O IGP-DI é composto por uma cesta de três índices: preços ao consumidor, preços por atacado e referente à construção civil. ✅
 
-Gabarito: sem gabarito confiável
+Gabarito: **E**
 
 > [!quote]- Comentário do TEC
 > Em relação aos principais índices de inflação brasileiros é correto afirmar:
@@ -1246,9 +1246,9 @@ Em caso de existência de despesa agregada em volume superior à oferta agregada
 - **B)** ampliar o salário-desemprego.
 - **C)** reduzir as taxas de juros para o consumidor final.
 - **D)** ampliar isenções para o imposto de renda.
-- **E)** facilitar as importações.
+- **E)** facilitar as importações. ✅
 
-Gabarito: sem gabarito confiável
+Gabarito: **E**
 
 > [!quote]- Comentário do TEC
 > Questão que versa sobre oferta e demanda agregadas.
@@ -1307,13 +1307,13 @@ Gabarito: sem gabarito confiável
 
 Uma situação em que a despesa agregada se apresenta em volume inferior à renda de pleno emprego é consistente com uma política econômica representada por
 
-- **A)** um estímulo ao consumo.
+- **A)** um estímulo ao consumo. ✅
 - **B)** redução das exportações.
 - **C)** elevação das taxas de juros.
 - **D)** elevação de impostos.
 - **E)** redução dos gastos públicos.
 
-Gabarito: sem gabarito confiável
+Gabarito: **A**
 
 > [!quote]- Comentário do TEC
 > Questão que versa sobre oferta e demanda agregadas.

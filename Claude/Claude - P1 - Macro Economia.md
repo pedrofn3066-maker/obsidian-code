@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 15/11
+
+> [!question]- 15/11/2026 · P1 - Macro Economia · inflação esperada maior desloca a OA para a esquerda (análise enxuta do lote R5 da /revisao simulado)
+> **Explicação do Tutor:**
+> OA para a esquerda = custo maior: ==salários, matérias-primas, tributo sobre vendas, inflação esperada em alta==, clima ruim, crise de crédito.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Macro Economia#- Oferta e Demanda Agregada.]] — `MATERIAS/P1 - Macro Economia.md:849-856`
+
+> [!question]- 15/11/2026 · P1 - Macro Economia · exportação: crédito na operacional, débito em ativos de reserva (análise enxuta do lote R5 da /revisao simulado)
+> **Explicação do Tutor:**
+> BP: exportação, receitas, ==redução de reservas== e aumento de obrigações → crédito; importação, despesas e ==aumento de reservas== → débito.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Macro Economia#- Balanço de Pagamentos;]] — `MATERIAS/P1 - Macro Economia.md:401`
+
 ### 11/11
 
 > [!question]- 11/11/2026 · Macroeconomia · Gasto público desloca a IS, não a LM (CD1 da /caderno, chute)

@@ -828,11 +828,11 @@ Nesse caso, em relação à empresa Comercial ABC Ltda., a Auditora
 
 - **A)** não deve lavrar nenhuma autuação fiscal, uma vez que o valor contábil apresentado na escrita contábil ECD (R$ 20.000,00) corresponde ao mesmo valor registrado nos livros fiscais de ICMS (de R$ 20.000,00 no Livro de Registro de Saídas).
 - **B)** deve lavrar uma autuação fiscal por presunção de operação tributável não registrada, pois de acordo com o inciso III do art. 49 da Lei no 10.297/1996, foi constatada efetivação de despesas pagas, em limite superior ao lucro bruto auferido pelo contribuinte.
-- **C)** deve lavrar uma autuação fiscal por presunção de operação tributável não registrada, pois de acordo com o inciso I do art. 49 da Lei no 10.297/1996, foi constatado suprimento de caixa sem comprovação da origem do numerário, o qual não foi escriturado.
+- **C)** deve lavrar uma autuação fiscal por presunção de operação tributável não registrada, pois de acordo com o inciso I do art. 49 da Lei no 10.297/1996, foi constatado suprimento de caixa sem comprovação da origem do numerário, o qual não foi escriturado. ✅
 - **D)** não deve lavrar nenhuma autuação fiscal contra a empresa Comercial ABC Ltda., mas sim contra a empresa XYZ Prestador de Serviços Ltda., haja vista que esta não procedeu com o estorno de crédito de ICMS de acordo com o art. 30 da Lei nº 10.297/1996.
 - **E)** deve lavrar uma autuação fiscal por presunção de operação tributável não registrada, pois, de acordo com o inciso VI do art. 49 da Lei nº 10.297/1996, foi constatada diferença apurada mediante controle quantitativo de mercadorias (confronto entre a quantidade de unidades estocadas e as quantidades de entradas e de saídas).
 
-Gabarito: sem gabarito confiável
+Gabarito: **C**
 
 > [!quote]- Comentário do TEC
 > **Gabarito: ****Letra C****.**
@@ -888,10 +888,10 @@ Nesse caso, em relação à empresa Comercial ABC Ltda., a Auditora
 - **A)** não deve lavrar nenhuma autuação fiscal, uma vez que se trata de uma mera irregularidade contábil (matéria estranha à competência estadual de fiscalização tributária), sem nenhuma repercussão na esfera tributária do ICMS.
 - **B)** deve lavrar uma autuação fiscal por presunção de operação tributável não registrada, pois, de acordo com o inciso IV do art. 49 da Lei nº 10.297/1996, foi constatado registro de saídas em montante inferior ao obtido pela aplicação de índices de rotação de estoques (em estabelecimentos do mesmo ramo).
 - **C)** não deve lavrar nenhuma autuação fiscal contra a empresa Comercial ABC Ltda., pois se trata de infração fiscal que afeta apenas o Imposto de Renda da Pessoa Jurídica e não afeta o ICMS.
-- **D)** deve lavrar uma autuação fiscal por presunção de operação tributável não registrada, pois, de acordo com o inciso I do art. 49 da Lei nº 10.297/1996, houve suprimento de caixa constatado pela existência de empréstimos de sócios, sem comprovação quanto à origem e quanto à efetiva entrega dos recursos.
+- **D)** deve lavrar uma autuação fiscal por presunção de operação tributável não registrada, pois, de acordo com o inciso I do art. 49 da Lei nº 10.297/1996, houve suprimento de caixa constatado pela existência de empréstimos de sócios, sem comprovação quanto à origem e quanto à efetiva entrega dos recursos. ✅
 - **E)** deve lavrar uma autuação fiscal por presunção de operação tributável não registrada, pois, de acordo com o inciso VI do art. 49 da Lei nº 10.297/1996, foi constatada a existência de um passivo oculto, uma vez que o empréstimo não está contabilizado.
 
-Gabarito: sem gabarito confiável
+Gabarito: **D**
 
 > [!quote]- Comentário do TEC
 > **Gabarito: ****Letra D****.**
@@ -951,12 +951,12 @@ Para finalizar a auditoria José acessou a Nota Fiscal Eletrônica desta compra 
 A empresa é contribuinte do IPI e do ICMS, e está sujeita ao regime de PIS-COFINS cumulativo (sem direito a crédito). Nesse caso, José, como Auditor Fiscal do ICMS, deve concluir que o recolhimento do ICMS nessa compra
 
 - **A)** está correto, uma vez que o valor contábil registrado na contabilidade na conta de estoque é de R$ 1.000,00 e a base de cálculo do ICMS é de R$ 1.000,00.
-- **B)** está correto, tendo em vista que o valor contábil do SPED-ICMS-IPI foi R$ 1.200,00 (Valor total da nota fiscal: R$ 1.200,00), sendo que para fins de registro contábil dos estoques: a conta contábil de IPI a recuperar pela indústria é R$ 200,00; a conta contábil de ICMS a recuperar é R$ 170,00 e a conta contábil de estoques no ativo é R$ 830,00.
+- **B)** está correto, tendo em vista que o valor contábil do SPED-ICMS-IPI foi R$ 1.200,00 (Valor total da nota fiscal: R$ 1.200,00), sendo que para fins de registro contábil dos estoques: a conta contábil de IPI a recuperar pela indústria é R$ 200,00; a conta contábil de ICMS a recuperar é R$ 170,00 e a conta contábil de estoques no ativo é R$ 830,00. ✅
 - **C)** foi a menor, já que a base de cálculo do ICMS deveria ser R$ 1.200,00, uma vez que o valor contábil registrado na contabilidade é R$ 830,00 e o valor total da Nota Fiscal é R$ 1.200,00.
 - **D)** está correto, tendo em vista que o valor contábil do SPED-ICMS-IPI foi R$ 1.200,00 (Valor total da nota fiscal: R$ 1.200,00), sendo que para fins de registro contábil dos estoques: a conta contábil de ICMS a recuperar é R$ 170,00 e a conta contábil estoques no ativo é R$ 1.030,00.
 - **E)** foi a maior sobre uma base de cálculo de R$ 1.000,00, uma vez que o valor contábil registrado na contabilidade é apenas R$ 830,00 e a base de cálculo do ICMS deveria ser de R$ 830,00.
 
-Gabarito: sem gabarito confiável
+Gabarito: **B**
 
 > [!quote]- Comentário do TEC
 > **Gabarito: ****Letra B****.**
@@ -1025,9 +1025,9 @@ Evidenciam superavaliação ou subavaliação do ativo disponível os exemplos c
 - **B)** **II **e ** III.**
 - **C)** **I **e ** III.**
 - **D)** **I, II** e **IV.**
-- **E)** ** II, III** e ** IV.**
+- **E)** ** II, III** e ** IV.** ✅
 
-Gabarito: sem gabarito confiável
+Gabarito: **E**
 
 > [!quote]- Comentário do TEC
 > Gabarito: **Letra E - II, III e IV**.

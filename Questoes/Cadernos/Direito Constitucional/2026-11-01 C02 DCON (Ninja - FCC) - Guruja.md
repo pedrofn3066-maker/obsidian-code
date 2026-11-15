@@ -328,9 +328,9 @@ Determinado Estado da federação pretende estabelecer em lei a obrigatoriedade 
 - **B)** constitucional, diante da competência comum dos entes da federação para proteger o meio ambiente, ficando suspensa a eficácia da lei estadual na hipótese de conflitar com lei federal superveniente sobre a definição da localização de usinas que operem com reator nuclear.
 - **C)** inconstitucional, por ofensa à competência das Câmaras Municipais para aprovar consultas populares sobre questões locais, a serem realizadas concomitantemente às eleições municipais.
 - **D)** inconstitucional, por ofensa à competência dos Municípios para legislar sobre interesse local.
-- **E)** inconstitucional, por ofensa à competência privativa da União para legislar sobre atividades nucleares de qualquer natureza.
+- **E)** inconstitucional, por ofensa à competência privativa da União para legislar sobre atividades nucleares de qualquer natureza. ✅
 
-Gabarito: sem gabarito confiável
+Gabarito: **E**
 
 > [!quote]- Comentário do TEC
 > **Gabarito: ****Letra ****E**
