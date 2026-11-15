@@ -1,75 +1,87 @@
 ---
 name: slot
-description: 'Cumpre um slot do Plano do dia no chat: as questões e as revisões que o plano indicou, item por item, até o ✓. Digite /slot.'
+description: 'Cumpre um slot do Plano do dia no chat em baterias de 15 a 25 questões misturando as matérias do slot, completadas com os cadernos absorvidos; o que travar vai para a /aula. Digite /slot.'
 disable-model-invocation: true
 ---
 
-# Slot (cumprir o Plano do dia no chat)
+# Slot (o Plano do dia em baterias)
 
-Paths relativos à raiz do cofre (`nexus/`). O `PY/plano-dia.py` já escolheu, para cada slot, o que **fazer em questões** e o que **revisar**. A `/slot` executa essa lista: não escolhe tópico, não ensina ponto novo e só termina um item quando ele ganha o ✓ do plano.
+Paths relativos à raiz do cofre (`nexus/`). O `PY/plano-dia.py` já escolheu, para cada slot, o que **fazer em questões**, **revisar**, **corrigir** e **completar**. A `/slot` cumpre essa lista em **baterias**: não escolhe tópico, não ensina ponto novo e só dá o item por feito quando ele ganha o ✓ do plano.
 
-Vizinhos: a `/aula` treina o trecho que o Pedro escolhe; a `/revisao` puxa das filas o que ficou devendo, misturando matérias; a `/slot` segue o roteiro do slot, na ordem e no tempo do plano.
+**Palavra-guia: bateria.** 15 a 25 questões de uma vez, matérias **intercaladas**, respondidas em bloco e corrigidas em bloco, como num pedaço de prova. Maior que um lote da `/aula`, menor que o simulado. Uma questão por conceito; volume aqui, profundidade na `/aula`.
 
-Reaproveita em vez de repetir. Antes do primeiro item, e só uma vez na sessão: `grep -n '^## Passo' .agents/skills/aula/SKILL.md .agents/skills/revisao/SKILL.md` e leia com `offset`/`limit` só os Passos 0 (território), 2, 4 e 5 da `/aula` e o Passo 2 da `/revisao`. **Registro** é o `.agents/skills/aula/registro.md` (um comando por lote, `PY/aula-registrar.py`), com `Lote` = `P1`, `P2`… numerados pelo dia todo (o `S` já é nome de slot) e `origem` = `/slot <slot>`.
+Vizinhos: a `/aula` ensina e aprofunda o ponto fraco (é para lá que vai o que a bateria mostrar que ele não entende); a `/revisao` puxa das filas o que ficou devendo, com recuperação ativa; a `/caderno` faz um caderno do TEC até a cobertura. A `/slot` segue o roteiro do slot.
 
-**Economia de leitura.** A saída do `plano-dia.py --texto` do Passo 0 vale para o slot inteiro: só rode de novo para conferir o ✓ ao fechar cada item. Fila e `risco-heading.py`: uma vez por item.
+Reaproveita em vez de repetir. Antes da primeira bateria, e só uma vez na sessão: `grep -n '^## Passo' .agents/skills/aula/SKILL.md .agents/skills/caderno/SKILL.md` e leia com `offset`/`limit` só os Passos 0 (território), 4 e 5 da `/aula` e o Passo 2 da `/caderno` (layout da questão leve e gabarito). **Registro** é o `.agents/skills/aula/registro.md`: **um comando por bateria**, `PY/aula-registrar.py`, com `Lote` = `P1`, `P2`… numerados pelo dia todo (o `S` já é nome de slot) e `origem` = `/slot <slot>`.
 
-## Passo 0 — escolher o slot
+**Economia de leitura.** A saída do `plano-dia.py --texto` do Passo 0 vale para a sessão inteira: só rode de novo para conferir o ✓ ao fechar a bateria. `aula-fila.py` e `pontos-heading.py`: uma vez por heading, na montagem.
+
+## Passo 0 — escolher o slot e o tamanho
 
 1. Rode `python3 PY/plano-dia.py --texto`. Ele lê a foto do dia (`.vault-meta/plano/AAAA-MM-DD.json`), então mostra os mesmos tópicos que o Pedro viu de manhã. Nunca use `--refazer`.
-2. Pergunte numa linha, com opção clicável, **qual slot**. A recomendação é o primeiro slot com item sem ✓ em *Fazer questões* ou *Revisar*.
+2. Pergunte numa linha, com opção clicável, **qual slot** e o **tamanho da bateria**. Recomendação: o primeiro slot com item sem ✓ em *Fazer questões*, *Revisar*, *Corrigir* ou *Completar o slot*, e o tamanho pela soma das faixas `⏱` pendentes, a ~3 min por questão (respondendo e lendo a correção), entre 15 e 25. Slot com mais tempo que isso: várias baterias seguidas.
 
-**Concluído** quando o slot está escolhido.
+**Concluído** quando o slot e o tamanho estão escolhidos.
 
 ## Passo 1 — a lista do slot
 
-Monte uma tabela curta: ação, tópico `→` heading, motivo, faixa `⏱` e ✓. Regras:
+Tabela curta: ação, tópico `→` heading, faixa `⏱`, quantas questões da bateria ele recebe e ✓. Regras:
 - Item já ✓ sai da lista.
-- **Ler** (heading sem texto) fica fora: diga em uma linha que é leitura de material (`/absorver-pdf`), não item de chat.
-- **Completar o slot** entra na lista, depois de *Fazer questões* e *Revisar*: são os headings da matéria com conceito vencido na fila da `/aula` e os headings com texto que nunca foram treinados, que o plano põe no tempo que sobra.
-- **Meta Guruja** não existe mais no plano; os cadernos dela em `Questoes/Cadernos/` são da `/caderno`.
-- Item "se sobrar tempo" vai para o fim.
+- **Ler** (heading sem texto) fica fora: diga em uma linha que é leitura de material (`/absorver-pdf`), não questão.
+- *Simulado* e *Fechar o ciclo* não são da `/slot`: diga e ofereça outro slot.
+- **Cotas:** as questões da bateria se dividem pelos itens na proporção da faixa `⏱`, no mínimo 2 por item. Não cabe tudo numa bateria: o que sobra vai para a próxima, na ordem do plano.
 
-**Concluído** quando a lista tem todo item pendente de *Fazer questões* e *Revisar* do slot, com o heading que o plano casou.
+**Concluído** quando todo item pendente do slot tem heading e cota (ou ficou para a bateria seguinte, dito na tabela).
 
-## Passo 2 — um item por vez
+## Passo 2 — montar a bateria
 
-Para cada item, na ordem do plano, monte o **território** (Passo 0 da `/aula`) a partir do heading do item. É ele que evita gastar o item inteiro no primeiro sub-heading.
+Para cada item, monte o **território** (Passo 0 da `/aula`) a partir do heading do item e preencha a cota nesta ordem de fontes:
 
-**Onde parou.** O plano copia, no item ou no topo do slot, o "Próxima sessão" da `Agenda.md` que cita aquele heading. Quando houver, o item **começa por ali**: os pontos que a Agenda manda abrir primeiro entram no 1º lote, e os "ainda sem treino" dela entram no alvo antes dos sem sinal. Linha marcada "confira" (mais de 14 dias): use só o que a fila ainda confirma.
+1. **O que o plano manda**, pelo tipo do item:
+   - **Fazer questões** (lido e nunca testado, ou reescrito depois): uma questão por sub-heading do território, de `dom` mais baixo e sem item no log primeiro, lida da nota. Heading nunca treinado começa no iniciante.
+   - **Revisar** e **Completar o slot** ("conceitos vencidos"): `python3 PY/aula-fila.py "<nota>" "<heading>"`; os conceitos que voltam hoje, ilusões de saber primeiro, com ângulo novo e a redação exata do conceito.
+   - **Corrigir** (erros dos cadernos dos últimos dias): cada erro do `Erradas/ERRO <MATÉRIA>.md` vira uma questão no **mesmo ponto com outro ângulo**, sem repetir o enunciado.
+   - **Completar o slot** ("tem texto e nunca foi treinado"): uma questão iniciante lida da nota; conta para os headings novos da meta da semana.
+   - **Onde parou:** o "Próxima sessão" da `Agenda.md` que o plano copia no item entra primeiro.
+2. **Cadernos absorvidos** (`Questoes/Cadernos/`), para **completar** a cota quando a fonte 1 não a enche, e para dar o intermediário e o avançado: `python3 PY/pontos-heading.py "<nota>" "<heading do item>"` lista os pontos cobrados do território com a questão de origem (`… .md:<linha> Q<n> (gab: …)`). Leia a questão nessa linha e faça uma **questão leve** (Passo 2 da `/caderno`). Ordem: ponto que ele **errou** no caderno, ponto com mais `vezes`, sem resposta, acertou; questão ainda não coberta no log antes da já coberta. Gabarito `sem gabarito confiável`: sai da nota e da lei, lidas agora, ou a questão não entra.
+3. **Ainda falta** para chegar a 15: pegue itens pendentes de **outro slot do dia** (diga quais) e, por último, pontos dos cadernos da mesma matéria fora do território. Nunca invente questão sem linha lida para fechar número.
 
-**Fazer questões** (lido e nunca testado, ou reescrito depois do último teste). É o teste do que foi escrito, sem aula antes:
-- Alvo pelo Passo 2 da `/aula`, espalhado pelos sub-headings do território: cada lote vai a um sub-heading diferente, de `dom` mais baixo e sem item no log primeiro.
-- Lotes de 3 no padrão do Passo 4 da `/aula`, subindo os **níveis** de lá (iniciante → intermediário → avançado, um nível por lote certo). Rode `python3 PY/pontos-heading.py "<nota>" "<heading do item>"` antes do 2º lote: o intermediário e o avançado saem dos cadernos absorvidos, quando o território tem. Orçamento: a faixa `⏱` do item, uns 2 min por item; 25 min dão uns 4 lotes.
-- Sem explicação longa (Passo 3 da `/aula`): só o pré-teste, se o território nunca teve item, e a correção. Ponto que ele não entende: 3 linhas na correção e o heading anotado para `/aula`.
+**Mistura e nível:**
+- Intercale as matérias: duas seguidas da mesma matéria só quando não há outra. Erros e ilusões de saber espalhados, não todos no começo.
+- Nível por conceito, pela tabela do Passo 4 da `/aula`: sem histórico, iniciante; certo da última vez, um acima; errado, um abaixo. Questão leve de caderno entra no nível dela. Até 1 em cada 5 pode ser **avançada combinada** (dois pontos de matérias ou headings diferentes do slot).
 
-**Completar o slot** (linhas depois de *Revisar*). Cada linha é um heading e tem a própria faixa `⏱`:
-- **"N conceito(s) da /aula vencido(s)":** rode `python3 PY/aula-fila.py "<nota>" "<heading>"` e faça rodadas de 5 só com esses conceitos, no ângulo sugerido, ilusões de saber primeiro (Passo 2 da `/revisao`). Uns 2 min por conceito; o que não couber na faixa fica para o próximo slot da matéria.
-- **"tem texto e nunca foi treinado":** é o primeiro treino do heading. Pré-teste de 1 pergunta (Passo 3 da `/aula`), 3 linhas do que o trecho diz e um lote iniciante de 3; acertou, mais um intermediário. É o que faz a cobertura da nota avançar e conta para os **headings novos** da meta da semana (`Painel/Fechamento da semana.md`).
-- A linha ganha ✓ quando o heading tem item no log de hoje.
+**Layout:** estilo FCC, A–E, regra do endereço e confiança do Passo 4 da `/aula`; cabeçalho numa linha `**7** · <matéria abreviada> · <tema>` e, na leve de caderno, `*(FCC · <prova>)*`. Em bateria acima de 15, mande em duas mensagens seguidas, sem esperar resposta entre elas. A última linha é o molde, só os números, um por linha (o `Tab` do chat preenche):
 
-**Revisar** (erro recente, agenda vencida ou esquecimento). A linha **como** do plano diz o remédio:
-- **Esquecimento e agenda vencida:** primeiro, **recuperação ativa**. Peça ao Pedro, em uma pergunta, que escreva em 3 a 5 linhas o que lembra do heading, sem abrir a nota. Compare com a nota e diga o que faltou. O que faltou vira a rodada.
-- **Erro recente:** comece pelos conceitos errados do caderno do dia, com ângulo novo (`python3 PY/aula-fila.py "<nota>" "<heading>"`). `erro_tipo: desconhecimento` ou acerto abaixo de 60%: 3 linhas do conceito antes do item. Campo vazio: pergunte numa linha se foi leitura, lacuna ou exceção, porque o remédio muda.
-- Rodada de 5 itens no padrão do Passo 2 da `/revisao` (começa no intermediário), um só heading-pai mas sub-headings diferentes; o avançado combinado cruza dois sub-headings do território. Orçamento: 12 min, uma rodada.
+```text
+Responda um por linha (! certeza, ? chute):
+1
+2
+3
+```
 
-**Concluído** (por item) quando o orçamento do item acabou ou o território foi coberto, cada lote foi corrigido e registrado, e os sub-headings sem item foram ditos em uma linha.
+Aceite também tudo numa linha (`1 A! 2 D 3 B?`). Nunca mostre gabarito no molde.
 
-## Passo 3 — corrigir, registrar, conferir o ✓
+**Concluído** quando a bateria tem entre 15 e 25 questões, cada uma com heading, nível, fonte (linha da nota ou `<idCaderno>:Q<n>`) e linha lida; as cotas do Passo 1 estão cumpridas ou a falta foi dita; e passa no teste do endereço.
 
-- **Correção:** Passo 5 da `/aula`, com a ordem fixa (registro primeiro, sem texto; depois uma mensagem de texto puro com a correção, a tabela, o placar e a pergunta do próximo passo em texto). Nunca `AskUserQuestion` na vez da correção.
-- **Registro:** `registro.md` (um comando), cada linha no heading mais específico do território.
-- **✓:** ao fechar o item, rode de novo `python3 PY/plano-dia.py --texto` e confira o ✓ dele. Se não veio (conceitos gravados num vizinho fora do heading do item), diga e lembre que a caixinha manual do HTML resolve.
-- **Próximo passo** em texto, com a recomendação primeiro: outro lote neste item (se sobrou orçamento ou houve erro), o próximo item do slot, ou fechar o slot.
+## Passo 3 — corrigir, registrar, triar
 
-**Concluído** quando o script de registro rodou sem `ERRO` e o ✓ do item foi conferido.
+- **Ordem fixa** do Passo 5 da `/aula`: primeiro o registro (sem texto); depois uma mensagem só de texto com a correção, a tabela, o placar e o próximo passo. Nunca `AskUserQuestion` na vez da correção.
+- **Correção enxuta:** certa sem chute, 1 linha; certa com `?`, errada ou `certa-motivo-errado`, 2 a 4 linhas com o conceito, por que a marcada erra e a fonte. Questão de caderno combinada: `A ← Q3, C ← Q7`.
+- **Registro:** `registro.md`, um comando para a bateria inteira, cada linha no heading mais específico do território. Questão leve de caderno leva o campo `questao` (`<idCaderno>:Q<n>`), que conta para a cobertura da `/caderno`.
+- **Placar por matéria** na tabela, mais ilusões de saber (`!` errado) e chutes certos (`?` certo).
+- **Triagem para a `/aula`:** vai para a lista *→ /aula* o heading com erro por **desconhecimento**, ilusão de saber, 2 erros ou mais na bateria, ou matéria abaixo de 60%. Não há aula longa aqui: o ponto ganha 3 linhas na correção e o heading anotado.
+- **✓:** rode de novo `python3 PY/plano-dia.py --texto` e confira o ✓ de cada item. Se não veio (conceito gravado num vizinho fora do heading do item), diga e lembre que a caixinha manual do HTML resolve.
+- **Próximo passo** em texto, recomendação primeiro: outra bateria (os itens que sobraram e os erros desta voltam com ângulo novo, no máximo 1 em cada 4 questões), `/aula` no primeiro heading da lista, ou fechar o slot.
+
+**Concluído** quando o script de registro rodou sem `ERRO`, cada `ATENÇÃO` foi conferida, o ✓ de cada item foi conferido e a lista *→ /aula* saiu (mesmo vazia).
 
 ## Passo 4 — fechar o slot
 
-Ficha curta: tabela por item (tópico, itens, placar, ✓), os sub-headings do território que ficaram sem item, as ilusões de saber (`!` errado), o que foi adiado com o motivo e **uma ação**: o próximo slot ou `/aula` num ponto não compreendido. Os 5 min de registro do plano (classificar o erro e mandar o resto pelo `/triar-inbox`) ficam com o Pedro.
+Ficha curta: tabela por item (tópico, questões, placar, ✓), placar por matéria, questões de cadernos usadas (quantas e de quais), sub-headings do território que ficaram sem questão, ilusões de saber, o que foi adiado com o motivo, a lista *→ /aula* e **uma ação**: o próximo slot ou a `/aula` no ponto mais fraco. Os 5 min de registro do plano (classificar o erro e mandar o resto pelo `/triar-inbox`) ficam com o Pedro.
 
 ## Regras
 
-- Só registra, como a `/aula`: nunca edita `MATERIAS/` além do grifo vermelho de erro, nem `Agenda.md`, nem a foto do plano.
-- Sem conteúdo novo e sem item sem lastro (linha lida da nota e do dispositivo). Nunca invente artigo, número, prazo ou exceção.
+- Só registra, como a `/aula`: nunca edita `MATERIAS/` além do grifo vermelho de erro, nem `Agenda.md`, nem a foto do plano, nem as notas de `Questoes/Cadernos/`.
+- Texto do TEC não sai da nota do caderno: a questão leve é reescrita, e o lastro é a nota da matéria e a lei, nunca o comentário do TEC. Gabarito do TEC que contradiz o cofre: diga e tire a questão; a lei oficial manda.
+- Sem conteúdo novo e sem questão sem lastro (linha lida da nota e do dispositivo). Nunca invente artigo, número, prazo ou exceção.
 - Só FCC, só RS. Português do Brasil, direto. Nunca commita nem apaga arquivo.

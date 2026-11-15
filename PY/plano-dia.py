@@ -1115,13 +1115,13 @@ def metodo(acao, u, slot, hoje):
     if acao == "ler":
         return " Sem texto no heading: traga a fonte com /absorver-pdf (chip Material); ele propõe antes de escrever."
     if acao == "questoes":
-        return f" Ou no chat: “/slot {slot}” (lotes curtos espalhados pelos sub-headings; entram no Diario)."
+        return f" Ou no chat: “/slot {slot}” (bateria de 15–25 questões com as matérias do slot; entram no Diario)."
     erro = u.erro_recente(hoje)
     c = u.caderno_do_erro(erro[0]) if erro else None
     if c and c.erro_tipo == "desconhecimento" and u.heading_txt():
         return (f" Erro de desconhecimento: “/aula {u.nota_exibida().stem} › {u.heading_txt()}” antes; "
                 f"depois “/slot {slot}”.")
-    return f" No chat: “/slot {slot}” (recuperação ativa e rodada de 5)."
+    return f" No chat: “/slot {slot}” (entra na bateria do slot, com ângulo novo)."
 
 
 def associar(unidades, pares, cadernos, hoje):

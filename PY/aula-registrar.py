@@ -24,7 +24,7 @@ Campos do JSON (ver --modelo):
   origem    texto livre que entra no título da entrada: "/aula", "/revisao S1", "/slot S3"…
   hora      opcional, "hh:mm" (padrão: agora)
   itens[]   heading, conceito, resultado ("certa" | "errada" | "certa-motivo-errado"), angulo, marcou, gab,
-            estilo (padrão "FCC"), conf ("!" | "?" | ""), nivel, questao (só /caderno)
+            estilo (padrão "FCC"), conf ("!" | "?" | ""), nivel, questao (questão leve de caderno: /caderno e /slot)
             item combinado: em vez de heading/conceito/resultado, "pontos": [{heading, conceito, resultado}, …]
   itens[].erro (obrigatório em errada e certa-motivo-errado):
             caderno ("ERRO DIREITO TRIBUTÁRIO"), materia (rótulo do título), tema, resumo,

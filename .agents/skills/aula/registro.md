@@ -28,7 +28,7 @@ Se sair `ERRO: …`, nada foi gravado: corrija o JSON e rode de novo. Lote repet
 | `estilo` | `FCC` (padrão) ou `drill`. |
 | `conf` | `!` certeza, `?` chute, vazio sem marca. |
 | `nivel` | `iniciante`, `intermediário` ou `avançado`. |
-| `questao` | só a `/caderno`: `<idCaderno>:Q<n>`, várias separadas por vírgula. |
+| `questao` | só em questão leve de caderno (`/caderno` e `/slot`): `<idCaderno>:Q<n>`, várias separadas por vírgula. |
 
 **Item combinado:** em vez de `heading`/`conceito`/`resultado`, use `"pontos": [{heading, conceito, resultado}, …]`, um por ponto, cada um no seu heading. `errada` só no ponto que o Pedro errou (a alternativa marcada veio dele, ou a certa veio dele e ele não a marcou); os outros ficam `certa`. Vira uma linha de log por ponto.
 
