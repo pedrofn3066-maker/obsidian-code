@@ -1,0 +1,23 @@
+---
+tipo: pontos-tec
+data: 2026-11-15
+idCaderno: 108835908
+caderno: "FLUÊNCIA DE DADOS - Completo - FCC (Fiscal 4.0) VINTEUM - LGPD"
+materia: Fluência de Dados SGE-C
+banca: FCC
+questoes: 15
+nota_caderno: "[[Questoes/Cadernos/Fluência de Dados SGE-C/2026-11-15 FLUÊNCIA DE DADOS - Completo - FCC (Fiscal 4.0) VINTEUM - LGPD]]"
+---
+# Pontos cobrados — FLUÊNCIA DE DADOS - Completo - FCC (Fiscal 4.0) VINTEUM - LGPD (15/11/2026)
+
+Extraídos do caderno 108835908 pela `/absorver-caderno` em 15/11/2026. É a parte de LGPD (15 questões FCC, todas sem resposta) do caderno de Fluência de Dados, separado por tema em 4 notas com o mesmo `idCaderno` e a numeração original (ver a nota de pontos de BD). A Lei 13.709/2018 está transcrita em `P1 - Direito Administrativo` (headings "LGPD — …"; `P2 - Fluência de Dados SGE-C` só traz a ponte), e é lá que os gabaritos deduzidos foram conferidos. Sem texto de questão do TEC.
+
+| # | Heading | Ponto cobrado | Detalhe que a banca troca | Vezes | Pedro | Ref. TEC | Lastro |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [[P1 - Direito Administrativo#- Tratamento de dados pessoais pelo Poder Público: Lei nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais - LGPD).]] | **Âmbito e conceitos:** aplica-se se o tratamento ocorre no Brasil, **oferta bens ou serviços** aqui ou coleta dados aqui (art. 3º); sensível = **origem racial ou étnica**, religião, saúde, biometria etc. (art. 5º, II); anonimizado **não é dado pessoal**, salvo se **reversível** com esforço razoável (art. 12). | CPF/RG ou endereço "sensível"; fins jornalísticos ou artísticos "aplicam"; anonimização "exige autorização da ANPD". | 3 | sem resposta | #2163505 #3556269 #3846726 | l. 1335, 1337, 1477 |
+| 2 | [[P1 - Direito Administrativo#LGPD — Requisitos do tratamento (arts. 7º a 16)]] | **Dado sensível (art. 11):** consentimento **específico e destacado**, salvo hipóteses legais; biometria é sensível e dispensa consentimento para **obrigação legal ou regulatória**; saúde → finalidade clara e consentimento específico para compartilhar com empresa privada (§ 4º veda vantagem econômica). | Sensível "nunca tratável"; "anonimização prévia obrigatória"; "autorização do MP"; anonimizar "libera compartilhar". | 3 | sem resposta | #3114471 #3363036 #3365821 | l. 1463–1476 |
+| 3 | [[P1 - Direito Administrativo#LGPD — Poder Público (arts. 23 a 32)]] | **Poder Público:** trata **sem consentimento** para obrigação legal e políticas públicas (arts. 7º, III, e 23); compartilhar com privado só nas exceções do art. 26, § 1º (ex.: **execução descentralizada**, exclusivamente para esse fim); empresa pública em concorrência = regime privado (art. 24). | "Nunca compartilha com privado"; "só por convênio"; ANPD "autoriza"; "consentimento sempre exigido". | 4 | sem resposta | #3863488 #3362834 #3822706 #3113397 | l. 1514–1546 (#3863488 em l. 1533); #3113397 por exclusão (A) |
+| 4 | [[P1 - Direito Administrativo#LGPD — Direitos do titular (arts. 17 a 22)]] | **Titular e término:** direito de **acesso** e de saber **com quem** os dados são compartilhados (art. 18, II e VII); fim do prazo legal de guarda → **anonimização irreversível** para estatística (art. 16; [[P1 - Direito Administrativo#LGPD — Requisitos do tratamento (arts. 7º a 16)]]). | Eliminação "imediata" em finalidade pública; manter identificável em backup; descartar antes do prazo legal. | 2 | sem resposta | #3823862 #3847049 | l. 1483–1498 |
+| 5 | [[P1 - Direito Administrativo#LGPD — Agentes de tratamento e responsabilidade (arts. 37 a 45)]] | **Transferência, responsabilidade e governança:** transferência internacional sem outro fundamento → **consentimento específico e em destaque** (art. 33, VIII; [[P1 - Direito Administrativo#LGPD — Transferência internacional (arts. 33 a 36)]]); dano → **controlador diretamente envolvido** responde **solidariamente** (art. 42, § 1º, II); programa de governança em privacidade = políticas e salvaguardas por **avaliação sistemática de impactos e riscos**, com plano de resposta a incidentes (art. 50, § 2º; [[P1 - Direito Administrativo#LGPD — Segurança e governança (arts. 46 a 51)]]). | "País com lei idêntica"; "auditoria anual"; "subsidiária" ou "exclusiva do operador"; operador segue "instruções lícitas **ou ilícitas**"; avaliação "pontual"; "foco em ISO 27001". | 3 | sem resposta | #3563066 #3863311 #3823515 | l. 1569–1590, 1605–1635 (#3863311 = prova da nota), 1640–1650 |
+
+**Padrão da FCC:** **literalidade da LGPD com uma palavra trocada** (solidária × subsidiária, lícitas × "lícitas ou ilícitas", sistemática × pontual) aplicada ao Poder Público; distrator típico diz que o órgão "nunca" ou "sempre" precisa de consentimento.
