@@ -70,7 +70,7 @@ Se aparecer no edital baiano, é bloco de vantagem quase total: material escasso
 
 ✔ **Responsabilidade:** É sempre **compartilhada** (nunca exclusiva do provedor ou exclusiva do órgão). 
 
-✔ **Rastreabilidade:** A guarda de registros (logs de tratamento) é dever legal.
+✔ **Rastreabilidade:** A guarda de registros (logs de tratamento) é <mark style="background:rgba(255,0,0,0.25)">dever legal</mark>.
 
 ---
 

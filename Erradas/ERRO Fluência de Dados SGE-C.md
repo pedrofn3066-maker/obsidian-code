@@ -20,6 +20,30 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 17/11
+
+> [!calendar]- 📅 17/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 17/11 07:59 · Fluência de Dados [SGE-C] · Treino de LGPD em contratações de TI pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — registro das operações: controlador e operador
+> > Na contratação de nuvem pelo órgão, a guarda dos registros (logs) das operações de tratamento é
+> >
+> > (A) faculdade do operador quando o contrato não a prevê.
+> > (B) dever exclusivo do encarregado.
+> > (C) <mark style="background:#affad1">dever do controlador e do operador, especialmente quando o tratamento se baseia no legítimo interesse.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">dever exclusivo do controlador.</mark>
+> > (E) exigida só para dados sensíveis.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Manter o registro das operações é ==dever legal dos dois agentes==: <span class="g-comp">controlador e operador</span>, com ênfase no tratamento baseado no ==legítimo interesse==. **(D)** tira o operador da obrigação; na nuvem, o provedor (operador) também guarda os logs.
+> >
+> > > [!quote]- 📜 Texto literal — art. 37, LGPD
+> > > O controlador e o operador devem manter registro das operações de tratamento de dados pessoais que realizarem, especialmente quando baseado no legítimo interesse.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados SGE-C#- Lei Geral de Proteção de Dados Pessoais — LGPD]]
+> > > **Fonte:** `MATERIAS/P2 - Fluência de Dados SGE-C.md:73` · `MATERIAS/P1 - Direito Administrativo.md:1597`
+
 ## 📎 Anotações antigas (por banca)
 
 *(Anotações de antes do formato atual, guardadas sem edição. As entradas novas vão em 💭 Dúvidas respondidas.)*

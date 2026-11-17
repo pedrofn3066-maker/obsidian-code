@@ -8,6 +8,93 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 17/11
+
+> [!question]- 17/11/2026 · P2 - Fluência de Dados CD · ferramenta de BI (QlikView) ≠ componente técnico (OLAP) (análise enxuta do lote P1 da /slot S5)
+> **Explicação do Tutor:**
+> Quando o comando pede ==ferramenta== de BI, a resposta é um produto (Power BI, Tableau, QlikView, Qlik Sense). OLAP, DW, Data Lake e ETL são ==componentes== da arquitetura, nunca a ferramenta.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Item | É |
+> > | --- | --- |
+> > | Power BI, Tableau, QlikView, Qlik Sense | ferramenta de BI |
+> > | OLAP | componente/técnica de análise |
+> > | Data Warehouse, Data Lake | repositório |
+> > | ETL | processo de integração |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Fluência de Dados CD#- Ferramentas de BI e Visualização de Dados]] — `MATERIAS/P2 - Fluência de Dados CD.md:1267` e ponte em `:1273`; `:1184` (DW e Data Lake são repositórios)
+
+> [!question]- 17/11/2026 · P2 - Fluência de Dados CD · steward gerencia metadados e glossário, dentro do negócio (análise enxuta do lote P1 da /slot S5)
+> **Explicação do Tutor:**
+> O ==data steward== mora na ==área de negócios== e responde pelos dados: metadados de negócio, Glossário de Negócios, regras e qualidade. Não é externo, não faz pipeline (engenheiro) nem modelo de ML (cientista).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Papel | Faz |
+> > | --- | --- |
+> > | Gestor de dados (steward) | metadados, glossário, regras, qualidade |
+> > | Engenheiro de dados | pipelines e integração |
+> > | Cientista de dados | modelos preditivos e ML |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Fluência de Dados CD#Gestor de Dados (Data Steward)]] — `MATERIAS/P2 - Fluência de Dados CD.md:203-221` e `:189`
+
+> [!question]- 17/11/2026 · P2 - Fluência de Dados CD · questionar criticamente fontes e dados = data literacy (análise enxuta do lote P1 da /slot S5)
+> **Explicação do Tutor:**
+> Enunciado com ==avaliar criticamente== fontes, método e neutralidade = ==alfabetização de dados==. Quality by design é qualidade desde o projeto; data profiling é examinar o conteúdo da base.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Fluência de Dados CD#Alfabetização de dados (data literacy)]] — `MATERIAS/P2 - Fluência de Dados CD.md:236-238`
+
+> [!question]- 17/11/2026 · P2 - Fluência de Dados CD · data stewards atuam dentro da área de negócios (análise enxuta do lote P1 da /slot S5)
+> **Explicação do Tutor:**
+> Data steward = ==gente do negócio== que responde pelos dados, não consultor externo. Governança: responsabilidade ==compartilhada TI + negócio==; ela supervisiona, não executa ETL; ética vale para todo o ciclo de vida.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Fluência de Dados CD#4 Governança de Dados: papéis, políticas, accountability, stewardship e alinhamento estratégico.]] — `MATERIAS/P2 - Fluência de Dados CD.md:186` e `:189`
+
+> [!question]- 17/11/2026 · P2 - Fluência de Dados CD · dashboard interativo = Power BI, não OLTP (análise enxuta do lote P1 da /slot S5)
+> **Explicação do Tutor:**
+> No fluxo de BI, ==OLTP== é a fonte (transações), ==DW/Data Lake== guardam e a ==ferramenta== (Power BI, Tableau, Qlik) faz o dashboard. "Tempo real" no enunciado não transforma OLTP em ferramenta de BI.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Pede | Resposta |
+> > | --- | --- |
+> > | ferramenta / dashboard | Power BI, Tableau, Qlik |
+> > | registrar transação | OLTP |
+> > | guardar dado analítico | DW, Data Lake |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Fluência de Dados CD#- Ferramentas de BI e Visualização de Dados]] — `MATERIAS/P2 - Fluência de Dados CD.md:1267`; `:985-998` (fontes OLTP → ETL → DW → ferramentas)
+
+> [!question]- 17/11/2026 · P2 - Fluência de Dados CD · XSLT estiliza o XML; XSD valida (análise enxuta do lote P2 da /slot S5)
+> **Explicação do Tutor:**
+> No XML, ==XSD valida== (estrutura e valores, ex.: pattern) e ==XSLT estiliza e transforma==. Não trocar as duas siglas.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Sigla | Faz |
+> > | --- | --- |
+> > | XSD (XML Schema) | valida estrutura e valores |
+> > | XSLT | estiliza e transforma o XML |
+> > | CSS | estiliza página web |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Fluência de Dados CD#XML]] — `MATERIAS/P2 - Fluência de Dados CD.md:437` e `:464-465`
+
+> [!question]- 17/11/2026 · P2 - Fluência de Dados CD · princípio Apriori: superconjunto de infrequente nunca é frequente (análise enxuta do lote P2 da /slot S5)
+> **Explicação do Tutor:**
+> Princípio Apriori: conjunto ==infrequente== → ==nenhum superconjunto== é frequente (poda). FP-Growth: ==sem candidatos==, FP-Tree, profundidade, ~2 leituras; Apriori: candidatos, largura, uma leitura por nível.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Critério | Apriori | FP-Growth |
+> > | --- | --- | --- |
+> > | Busca | largura | profundidade |
+> > | Candidatos | gera | não gera |
+> > | Leituras | uma por nível | normalmente duas |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Fluência de Dados CD#Regras de Associação: Apriori e FP-Growth]] — `MATERIAS/P2 - Fluência de Dados CD.md:704` e tabela `:706-713`
+
 ### 13/11
 
 > [!question]- 13/11/2026 · P2 - Fluência de Dados CD · K-Means × KNN, ilusão de saber (P11 da /slot S5)

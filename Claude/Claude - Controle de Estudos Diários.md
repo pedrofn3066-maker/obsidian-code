@@ -39,6 +39,27 @@ tags:
 > * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
 >   * **Assunto:** responsável segue as regras do contribuinte, no que couber (lote R5 da /revisao S1).
 >   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Fluência de Dados CD|P2 - Fluência de Dados CD]]
+>   * **Assunto:** ferramenta de BI (QlikView) ≠ componente técnico (OLAP) (lote P1 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Fluência de Dados CD (análise enxuta, com quadro).
+>   * **Assunto:** steward gerencia metadados e glossário, dentro do negócio (lote P1 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Fluência de Dados CD (análise enxuta, com quadro).
+>   * **Assunto:** questionar criticamente fontes e dados = data literacy (lote P1 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Fluência de Dados CD (análise enxuta).
+>   * **Assunto:** data stewards atuam dentro da área de negócios (lote P1 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Fluência de Dados CD (análise enxuta).
+>   * **Assunto:** dashboard interativo = Power BI, não OLTP (lote P1 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Fluência de Dados CD (análise enxuta, com quadro).
+>   * **Assunto:** XSLT estiliza o XML; XSD valida (lote P2 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Fluência de Dados CD (análise enxuta, com quadro).
+>   * **Assunto:** princípio Apriori: superconjunto de infrequente nunca é frequente (lote P2 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Fluência de Dados CD (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Fluência de Dados SGE-C|P2 - Fluência de Dados SGE-C]]
+>   * **Assunto:** registro das operações: controlador e operador (lote P1 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Fluência de Dados SGE-C (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]
+>   * **Assunto:** quem indica o encarregado é o controlador (lote P1 da /slot S5).
+>   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (análise enxuta).
 
 > [!calendar]- 📅 16/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Macro Economia|P1 - Macro Economia]]

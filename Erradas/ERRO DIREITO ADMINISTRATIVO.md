@@ -37,6 +37,30 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 17/11
+
+> [!calendar]- 📅 17/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 17/11 07:59 · Direito Administrativo · Treino de LGPD: encarregado pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — quem indica o encarregado é o controlador
+> > Sobre o encarregado, é **correto**:
+> >
+> > (A) é agente de tratamento, ao lado do controlador e do operador.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">sua indicação cabe ao operador.</mark>
+> > (C) <mark style="background:#affad1">sua identidade e seu contato são divulgados publicamente, de preferência no sítio eletrônico do controlador, e ele orienta funcionários e contratados sobre as práticas de proteção de dados.</mark>
+> > (D) a ANPD não pode dispensar sua indicação em nenhuma hipótese.
+> > (E) recebe reclamações dos titulares, mas não comunicações da ANPD.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O encarregado é o canal entre controlador, titulares e ANPD, e quem o ==indica é o controlador== (<span class="g-comp">o controlador deverá indicar</span>). Identidade e contato vão a público, ==preferencialmente no sítio== do controlador; ele recebe reclamações e comunicações da ANPD e orienta funcionários e contratados. **(B)** troca o sujeito. Ele não é agente de tratamento (A), e a ANPD pode prever hipóteses de dispensa (D).
+> >
+> > > [!quote]- 📜 Texto literal — art. 41, caput e § 1º, LGPD
+> > > O controlador deverá indicar encarregado pelo tratamento de dados pessoais. § 1º A identidade e as informações de contato do encarregado deverão ser divulgadas publicamente, de forma clara e objetiva, preferencialmente no sítio eletrônico do controlador.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#LGPD — Agentes de tratamento e responsabilidade (arts. 37 a 45)]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Administrativo.md:1602`
+
 ### 16/11
 
 > [!calendar]- 📅 16/11/2026 (1 dúvida · clique para expandir)

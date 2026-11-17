@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 17/11
+
+> [!question]- 17/11/2026 · P1 - Direito Administrativo · quem indica o encarregado é o controlador (análise enxuta do lote P1 da /slot S5)
+> **Explicação do Tutor:**
+> Encarregado: ==indicado pelo controlador==, contato público ==preferencialmente no sítio==, recebe titulares e ANPD, orienta funcionários. ==Não é agente== de tratamento; a ANPD pode dispensar a indicação conforme porte e volume.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Administrativo#LGPD — Agentes de tratamento e responsabilidade (arts. 37 a 45)]] — `MATERIAS/P1 - Direito Administrativo.md:1602`
+
 ### 16/11
 
 > [!question]- 16/11/2026 · P1 - Direito Administrativo · serviço comum 10, especial 25 dias úteis (menor preço) (análise enxuta do lote R1 da /revisao S1)

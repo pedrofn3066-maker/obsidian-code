@@ -11,6 +11,9 @@ tags:
 ---
 
 ## 🎯 Mapeamento de Pontos Cegos
+> [!example]- 🗺️ Mapa mental: Erros e chutes do S5 de 17/11 (Fluência de Dados e LGPD)
+> ![[Mapa de erros - S5 (17-11).excalidraw]]
+
 - **DAMA-DMBOK (governança e qualidade de dados): 6 erros em 29/09, todos de conteúdo.** Misturei itens da mesma família: categoria × dimensão (intrínseca/contextual/representacional/acessibilidade × acurácia/completude), MAR × MNAR, governança centralizada × compartilhada × colegiada, disponibilidade × performance, Integração × Dados Mestres, accuracy × consistency. Estudar por **quadro comparativo** e por pergunta-chave de cada item.
 - **Machine Learning e Data Mining (07/10/2026, caderno C05): 9 erros, todos de conteúdo (nenhum padrão de comportamento).** (1) **Métodos de treino/teste:** troquei holdout, bootstrap e K-Fold nos dois sentidos (#3603549 e #1921415); no cofre só há holdout e K-Fold, **bootstrap, leave-one-out, estratificado e resubstituição faltam**. (2) **Overfitting = baixo viés + alta variância** (#3879019): a nota só tem treino × dados novos, **viés × variância falta**. (3) **Algoritmos que não estão no cofre:** árvore de decisão e MLP × "todos conectados" (#3258717), regressão logística multinomial × ordinal (#3975962), Random Forest × Naive Bayes (#2346889). (4) **Outliers e MSE:** GMM não está no cofre (#3235138); "menor MSE = melhor" só vale para o mesmo problema (#3195655). (5) **MAR × MNAR** (#3401316): a causa estar em outra variável observada é MAR.
 - **IA fraca/estreita (10/11/2026, caderno C04 CD, CD15 e CD16): 2 erros seguidos no mesmo ponto.** Aceitei "infraestrutura proprietária" como justificativa e depois como definição de IA fraca. Padrão: tomo um critério vizinho (propriedade, fornecedor) pelo critério da classificação (capacidade, escopo). Teste: a frase explica por que a IA não generaliza?
@@ -21,6 +24,192 @@ tags:
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 17/11
+
+> [!calendar]- 📅 17/11/2026 (7 dúvidas · clique para expandir)
+> > [!question]- 17/11 07:59 · Fluência de Dados [CD] · Treino de ferramentas de BI pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — ferramenta de BI (QlikView) ≠ componente técnico (OLAP)
+> > Uma prefeitura quer analisar em tempo real dados de saúde, educação e transporte vindos de várias fontes. A **ferramenta** de BI adequada é
+> >
+> > (A) Data Warehouse.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">OLAP.</mark>
+> > (C) ETL.
+> > (D) Microsoft Access.
+> > (E) <mark style="background:#affad1">QlikView.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O comando pede ==ferramenta== (produto de mercado), não peça da arquitetura. QlikView é ferramenta de BI, como Power BI, Tableau e Qlik Sense. **(B) OLAP** é técnica/componente de análise multidimensional; DW é repositório e ETL é processo. Reincidência: é a mesma dúvida #3116008 já registrada neste caderno.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Item | É |
+> > > | --- | --- |
+> > > | Power BI, Tableau, QlikView, Qlik Sense | ferramenta de BI |
+> > > | OLAP | componente/técnica de análise |
+> > > | Data Warehouse, Data Lake | repositório |
+> > > | ETL | processo de integração |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC põe a peça técnica (OLAP) ao lado da ferramenta e o comando diz "ferramenta".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados CD#- Ferramentas de BI e Visualização de Dados]]
+> > > **Fonte:** `MATERIAS/P2 - Fluência de Dados CD.md:1267` e ponte em `:1273`; `:1184` (DW e Data Lake são repositórios)
+>
+> > [!question]- 17/11 07:59 · Fluência de Dados [CD] · Treino de Gestor de Dados (data steward) pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — steward gerencia metadados e glossário, dentro do negócio
+> > Entre as atividades típicas do Gestor de Dados está
+> >
+> > (A) <mark style="background:#affad1">criar e gerenciar metadados de negócio, respondendo muitas vezes pelo Glossário de Negócios.</mark>
+> > (B) projetar e manter os pipelines que levam os dados das fontes ao data warehouse.
+> > (C) desenvolver modelos preditivos de aprendizado de máquina.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">atuar como especialista externo, independente da área de negócios.</mark>
+> > (E) definir sozinho a estratégia de TI da organização.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O Gestor de Dados é quem ==responde e presta contas pelos dados== em nome da organização: cria e gerencia os ==metadados de negócio== (terminologia, valores válidos) e costuma responder pelo Glossário de Negócios; documenta regras, trata problemas de qualidade e executa a governança no dia a dia. **(D)** erra porque o steward atua <span class="g-comp">dentro da área de negócios</span>, não como externo independente.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Papel | Faz |
+> > > | --- | --- |
+> > > | Gestor de dados (steward) | metadados, glossário, regras, qualidade |
+> > > | Engenheiro de dados | pipelines e integração |
+> > > | Cientista de dados | modelos preditivos e ML |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Steward "externo e independente" — a mesma armadilha voltou na questão 23 desta bateria.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados CD#Gestor de Dados (Data Steward)]]
+> > > **Fonte:** `MATERIAS/P2 - Fluência de Dados CD.md:203-221` e `:189`
+>
+> > [!question]- 17/11 07:59 · Fluência de Dados [CD] · Treino de alfabetização de dados pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — questionar criticamente fontes e dados = data literacy
+> > Antes de decidir, um auditor questiona criticamente a fidedignidade das fontes, a metodologia e a neutralidade dos dados de um painel. Essa competência é
+> >
+> > (A) data profiling.
+> > (B) governança colegiada.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">quality by design.</mark>
+> > (D) gestão de dados mestres.
+> > (E) <mark style="background:#affad1">alfabetização de dados (data literacy).</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > ==Alfabetização de dados== é a capacidade de ler, analisar e ==raciocinar criticamente== com dados: questionar fontes, método e neutralidade antes da decisão. **(C) Quality by Design** é embutir qualidade desde o projeto dos dados, não a postura crítica de quem os lê. Reincidência do caso Cebraspe já anotado na nota ("criteriosa" → questionamento crítico).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Criteriosa", "criticamente", "fidedignidade" no enunciado apontam para data literacy.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados CD#Alfabetização de dados (data literacy)]]
+> > > **Fonte:** `MATERIAS/P2 - Fluência de Dados CD.md:236-238`
+>
+> > [!question]- 17/11 07:59 · Fluência de Dados [CD] · Treino de governança de dados no DMBOK pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — data stewards atuam dentro da área de negócios
+> > Sobre a governança de dados, é **correto**:
+> >
+> > (A) é um programa estritamente de TI.
+> > (B) a ética no manejo de dados vale só para modelos de aprendizado de máquina.
+> > (C) cabe à governança executar o processo de ETL.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">os data stewards são especialistas externos e independentes.</mark>
+> > (E) <mark style="background:#affad1">as responsabilidades são compartilhadas entre a TI e as áreas de negócio, e os data stewards atuam dentro da área de negócios.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Governança de dados ==não é programa só de TI==: as responsabilidades são ==compartilhadas entre tecnologia e negócio==, e os data stewards atuam e respondem <span class="g-comp">dentro da área de negócios</span>. **(D)** os põe fora da organização. Reincidência na mesma bateria: a questão 5 também caiu no steward "externo".
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Especialista externo independente" soa técnico e neutro, mas o steward é gente do negócio.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados CD#4 Governança de Dados: papéis, políticas, accountability, stewardship e alinhamento estratégico.]]
+> > > **Fonte:** `MATERIAS/P2 - Fluência de Dados CD.md:186` e `:189`
+>
+> > [!question]- 17/11 07:59 · Fluência de Dados [CD] · Treino de ferramentas de BI pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — dashboard interativo = Power BI, não OLTP
+> > Uma prefeitura precisa de uma plataforma para criar relatórios e dashboards interativos que acompanhem campanhas em tempo real. A ferramenta adequada é
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">OLTP.</mark>
+> > (B) Data Lake.
+> > (C) SQL Database.
+> > (D) <mark style="background:#affad1">Power BI.</mark>
+> > (E) Data Warehouse.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Relatório e dashboard interativo saem de ==ferramenta de BI== (Power BI, Tableau, Qlik Sense). **(A) OLTP** é o processamento transacional dos sistemas de origem (lançar a operação), o oposto do lado analítico; DW e Data Lake são repositórios. Segunda vez na bateria que a peça da arquitetura passou por ferramenta (ver questão 3).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Pede | Resposta |
+> > > | --- | --- |
+> > > | ferramenta / dashboard | Power BI, Tableau, Qlik |
+> > > | registrar transação | OLTP |
+> > > | guardar dado analítico | DW, Data Lake |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Tempo real" puxa para OLTP, mas o comando pede dashboard: ferramenta de BI.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados CD#- Ferramentas de BI e Visualização de Dados]]
+> > > **Fonte:** `MATERIAS/P2 - Fluência de Dados CD.md:1267`; `:985-998` (fontes OLTP → ETL → DW → ferramentas)
+>
+> > [!question]- 17/11 08:18 · Fluência de Dados [CD] · Treino de XML pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — XSLT estiliza o XML; XSD valida
+> > Para aplicar estilo e transformação a um documento XML, usa-se a linguagem
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">XSD.</mark>
+> > (B) <mark style="background:#affad1">XSLT.</mark>
+> > (C) JSON.
+> > (D) SQL.
+> > (E) DTD.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O XML só organiza a estrutura (marcação); para ==estilizar e transformar== o documento usa-se o ==XSLT==, como o CSS faz numa página. **(A) XSD** é o XML Schema: ==valida== estrutura e valores (como no *pattern*), não estiliza.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Sigla | Faz |
+> > > | --- | --- |
+> > > | XSD (XML Schema) | valida estrutura e valores |
+> > > | XSLT | estiliza e transforma o XML |
+> > > | CSS | estiliza página web |
+> >
+> > > [!tip] 💡 Macete
+> > > XSL**T** = **T**ransforma; XS**D** = **D**efine o que vale.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados CD#XML]]
+> > > **Fonte:** `MATERIAS/P2 - Fluência de Dados CD.md:437` e `:464-465`
+>
+> > [!question]- 17/11 08:18 · Fluência de Dados [CD] · Treino de Apriori × FP-Growth pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — princípio Apriori: superconjunto de infrequente nunca é frequente
+> > Comparando Apriori e FP-Growth, é **correto**:
+> >
+> > (A) os dois geram candidatos explicitamente a cada nível.
+> > (B) o FP-Growth faz uma leitura da base por nível, como o Apriori.
+> > (C) o Apriori busca em profundidade, e o FP-Growth em largura.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">pelo princípio Apriori, todo superconjunto de um conjunto infrequente pode ser frequente.</mark>
+> > (E) <mark style="background:#affad1">o FP-Growth não gera candidatos e usa uma FP-Tree, com normalmente duas leituras da base.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O ==FP-Growth não gera candidatos==: monta uma ==FP-Tree== e lê a base normalmente ==duas vezes==. **(D)** inverte o princípio Apriori: se um conjunto ==não é frequente, nenhum superconjunto dele será== (é isso que permite podar candidatos). A e B descrevem só o Apriori; C inverte largura e profundidade.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Critério | Apriori | FP-Growth |
+> > > | --- | --- | --- |
+> > > | Busca | largura | profundidade |
+> > > | Candidatos | gera | não gera |
+> > > | Leituras | uma por nível | normalmente duas |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "pode ser frequente" troca o "nenhum" do princípio. Reincidência: FP-Growth sem candidatos já caiu em 01/11.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados CD#Regras de Associação: Apriori e FP-Growth]]
+> > > **Fonte:** `MATERIAS/P2 - Fluência de Dados CD.md:704` e tabela `:706-713`
 
 ### 13/11
 

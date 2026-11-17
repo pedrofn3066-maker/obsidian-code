@@ -186,7 +186,7 @@ Veja os erros das outras opções:
 **A:** A governança não é um programa estritamente tecnológico ou de TI. As responsabilidades são compartilhadas entre a área de tecnologia e as áreas de negócio.  
 **B:** A ética na manipulação de dados é um pilar estrutural do gerenciamento de dados que se aplica a todo o seu ciclo de vida, e não apenas a modelos de aprendizado de máquina.  
 **C:** A governança exerce autoridade, supervisão e controle. A execução técnica e operacional (como realizar o processo de ETL) cabe a outras áreas de conhecimento, como a Integração de Dados.  
-**D:** Os _data stewards_ (mordomos de dados) atuam e são responsáveis diretamente _dentro_ da área de negócios da organização, não sendo necessariamente especialistas externos independentes.
+**D:** Os _data stewards_ (mordomos de dados) atuam e são responsáveis diretamente _dentro_ <mark style="background:rgba(255,0,0,0.25)">da área de negócios da organização</mark>, não sendo necessariamente especialistas externos independentes.
 
 #### Governança colegiada
 
@@ -215,7 +215,7 @@ Caso da questão: representantes da Coordenadoria de Fiscalização, da Subsecre
 
 Na maioria dos casos, as atividades se concentram em alguns, senão todos, destes aspectos:
 
-1. **Criar e gerenciar Metadados principais:** terminologia de negócios, valores de dados válidos e outros metadados críticos. Frequentemente respondem pelo **Glossário de Negócios**, que vira o sistema de registro dos termos de negócio relacionados aos dados.
+1. **<mark style="background:rgba(255,0,0,0.25)">Criar e gerenciar Metadados principais</mark>:** terminologia de negócios, valores de dados válidos e outros metadados críticos. Frequentemente respondem pelo **Glossário de Negócios**, que vira o sistema de registro dos termos de negócio relacionados aos dados.
 2. **Documentar regras e padrões:** regras de negócio, padrões de dados e regras de qualidade de dados. As expectativas de dados de alta qualidade costumam ser formuladas como regras baseadas nos processos de negócio que criam ou consomem os dados. Ajudam a garantir consenso sobre elas e uso consistente.
 3. **Gerenciar problemas de qualidade de dados:** identificação e resolução de questões relacionadas aos dados, ou facilitação do processo de resolução.
 4. **Executar atividades operacionais de governança:** garantir, no dia a dia e projeto a projeto, que as políticas e iniciativas de governança sejam seguidas, e influenciar decisões para que os dados sejam gerenciados de modo a apoiar os objetivos gerais da organização.
@@ -233,7 +233,7 @@ Na maioria dos casos, as atividades se concentram em alguns, senão todos, deste
 
 #### Alfabetização de dados (data literacy)
 
-<mark style="background:#fff88f">Alfabetização de dados</mark>: capacidade de ler, trabalhar, analisar, comunicar e raciocinar com dados de forma eficaz. É entender o que os dados significam, como são criados e como usá-los para fazer as perguntas certas, interpretá-los corretamente e tomar decisões informadas e baseadas em evidências. Traz uma abordagem de pensar criticamente sobre os dados e de explicar suas nuances com clareza.
+<mark style="background:#fff88f">Alfabetização de dados</mark>: capacidade de ler, trabalhar, analisar, comunicar e raciocinar com dados de forma eficaz. É entender o que os dados significam, como são criados e como usá-los para fazer as perguntas certas, interpretá-los corretamente e tomar decisões informadas e baseadas em evidências. Traz uma abordagem de <mark style="background:rgba(255,0,0,0.25)">pensar criticamente</mark> sobre os dados e de explicar suas nuances com clareza.
 
 ⚠️ **Questão** (origem anotada: Cebraspe, SEFAZ-RN, Inovando RS): o enunciado pedia a técnica que avalia de forma **criteriosa** a fidedignidade das fontes, a integridade metodológica e a neutralidade dos dados → alfabetização de dados. "Criteriosa" remete a **questionamentos críticos**: ler e questionar criticamente os dados permite identificar distorções ou interpretações equivocadas **antes** da tomada de decisão.
 
@@ -434,7 +434,7 @@ Mnemônico do bizu: <mark style="background:#fff88f">NEGÓCIO → DADOS → PREP
 - [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-12
 (https://www.w3schools.com/xml/schema_facets.asp).
 
-XML é uma linguagem de <mark style="background:rgba(240, 200, 0, 0.2)">marcação</mark>, ou seja, utilizarmos para organizar a estrutura de uma página. Quando falamos em estilos em uma página a primeira linguagem que vem à mente é CSS. Também temos uma conhecida como XSLT para estilar o XML.
+XML é uma linguagem de <mark style="background:rgba(240, 200, 0, 0.2)">marcação</mark>, ou seja, utilizarmos para organizar a estrutura de uma página. Quando falamos em estilos em uma página a primeira linguagem que vem à mente é CSS. Também temos uma conhecida como <mark style="background:rgba(255,0,0,0.25)">XSLT para estilar o XML</mark>.
 
 <font color="#1f497d">Pattern Value = "valor padrão"</font>  
 Define que só aceitará letras minúsculas do alfabeto entre a e z  
@@ -701,7 +701,7 @@ Mnemônicos do bizu: <mark style="background:#fff88f">K-MEANS → precisa de K �
 | **Suporte** (prevalência) | frequência com que o conjunto de itens aparece nas transações: <mark>percentual de transações que contêm X e Y</mark> | 70% das compras contêm arroz e refrigerante |
 | **Confiança** (força) | frequência de Y ser comprado <mark>dado que X foi comprado</mark> | 70% de probabilidade de quem compra fraldas comprar cerveja |
 
-**Apriori**: gera os conjuntos de 1 item, mantém os que atingem o **suporte mínimo** e os combina iterativamente em conjuntos maiores, eliminando os infrequentes. Baseia-se no **princípio Apriori**: <mark>se um conjunto de itens não é frequente, nenhum superconjunto dele será</mark> (todo subconjunto de um conjunto frequente é frequente). Faz múltiplas varreduras da base e tem custo alto em bases densas. *(Algoritmos de Mineração de Dados, p. 35-46, 65-67)*
+**Apriori**: gera os conjuntos de 1 item, mantém os que atingem o **suporte mínimo** e os combina iterativamente em conjuntos maiores, eliminando os infrequentes. Baseia-se no **princípio Apriori**: <mark>se um conjunto de itens não é frequente, <mark style="background:rgba(255,0,0,0.25)">nenhum superconjunto dele será</mark></mark> (todo subconjunto de um conjunto frequente é frequente). Faz múltiplas varreduras da base e tem custo alto em bases densas. *(Algoritmos de Mineração de Dados, p. 35-46, 65-67)*
 
 | Critério | Apriori | FP-Growth |
 | --- | --- | --- |
@@ -1264,7 +1264,7 @@ Depois da carga inicial (todo o histórico disponível), o mais comum é a **car
 ## - Ferramentas de BI e Visualização de Dados
 - [ ] status [dom:: 2] [peso:: 3]
 
-Ferramentas de mercado citadas como exemplo de BI: **Power BI**, **Tableau**, **Qlik Sense** e **Excel avançado**.
+Ferramentas de mercado citadas como exemplo de BI: **<mark style="background:rgba(255,0,0,0.25)">Power BI</mark>**, **Tableau**, **Qlik Sense** e **Excel avançado**.
 
 > [!warning]- Pendência de autoria
 > O material-fonte só cita esses nomes, sem comparar recursos, licenciamento ou arquitetura entre eles. Para um heading mais completo (o que cada ferramenta faz de diferente), falta capturar material específico sobre BI de mercado.
