@@ -16,6 +16,30 @@ tags:
 
 ### Novembro 2026
 
+> [!calendar]- 📅 17/11/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P2 - CASP|P2 - CASP]]
+>   * **Assunto:** saldo a pagar não desconta os liquidados (lote R2 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
+>   * **Assunto:** vedado o rótulo de item extraordinário (lote R3 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+>   * **Assunto:** DRE pode ser líquida do reembolso (lote R4 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** função exige divulgar a natureza, não reapresentar a DRE (lote R5 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+>   * **Assunto:** transação com sócio fica fora do resultado abrangente (lote R6 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** RA total não soma capital nem desconta dividendos (lote R6 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
+>   * **Assunto:** arrecadação vinculada não é tributo vinculado (lote R3 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+>   * **Assunto:** decreto não é norma complementar (lote R4 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
+>   * **Assunto:** responsável segue as regras do contribuinte, no que couber (lote R5 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta).
+
 > [!calendar]- 📅 16/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Macro Economia|P1 - Macro Economia]]
 >   * **Assunto:** aumento de reservas vai a débito; exportação, a crédito (lote R1 da /revisao S1).

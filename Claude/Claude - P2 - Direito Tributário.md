@@ -8,6 +8,36 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 17/11
+
+> [!question]- 17/11/2026 · P2 - Direito Tributário · arrecadação vinculada não é tributo vinculado (análise enxuta do lote R3 da /revisao S1)
+> **Explicação do Tutor:**
+> Três vinculados: ==fato gerador== (taxa e contribuição de melhoria), ==destino== (empréstimo compulsório e contribuições especiais) e ==cobrança== (todos). Empréstimo compulsório tem arrecadação vinculada sem ser tributo vinculado. Quando a alternativa usa o destino da receita para concluir sobre o fato gerador, está errada.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Sentido | Olha para | Exemplo |
+> > | --- | --- | --- |
+> > | tributo vinculado | fato gerador | taxa, contribuição de melhoria |
+> > | arrecadação vinculada | destino do produto | empréstimo compulsório, contribuições especiais |
+> > | cobrança vinculada | atividade de cobrar | todos os tributos |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Correntes sobre as espécies e o critério da base de cálculo]] — MATERIAS/P2 - Direito Tributário.md:233 (Resumo Conceito de Tributo, p. 24)
+
+> [!question]- 17/11/2026 · P2 - Direito Tributário · decreto não é norma complementar (análise enxuta do lote R4 da /revisao S1)
+> **Explicação do Tutor:**
+> Normas complementares (art. 100) são ==quatro==: atos normativos, decisões administrativas com eficácia normativa, ==práticas reiteradas== e convênios. O ==decreto não é norma complementar==: é complementado por elas, como a lei e o tratado. Seguir a norma complementar livra de penalidade, juros e atualização monetária, nunca do tributo.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Está no art. 96 (legislação tributária) | É norma complementar (art. 100)? |
+> > | --- | --- |
+> > | leis, tratados | não (são complementados) |
+> > | decretos | não (são complementados) |
+> > | atos normativos, decisões com eficácia normativa, práticas reiteradas, convênios | sim |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Fontes da legislação tributária (arts. 96 a 100 do CTN)]] — MATERIAS/P2 - Direito Tributário.md:1234–1240 (CTN, art. 100)
+
 ### 16/11
 
 > [!question]- 16/11/2026 · P2 - Direito Tributário · destinação importa nos finalísticos (análise enxuta do lote CD1 da /caderno)

@@ -230,7 +230,7 @@ Ocorre que a CF/88 previu a instituição de dois novos tributos, que passaram a
 > [!quote]- Texto literal: CF, art. 145, §2º (Resumo Conceito de Tributo, p. 23)
 > § 2º As taxas não poderão ter base de cálculo própria de impostos.
 
-- **Três "vinculados" distintos:** (1) tributo **vinculado** — o **fato gerador** depende de atividade estatal relativa ao contribuinte (taxas, contribuição de melhoria); (2) **arrecadação vinculada** — o **destino** do produto é afetado a um fim (finalísticos); (3) **cobrança vinculada** — <mark style="background:rgba(255,0,0,0.25)">a atividade de cobrança é sempre vinculada</mark> (integra o conceito do art. 3º). ⚠️ a banca mistura os três. *(Resumo Conceito de Tributo, p. 24)*
+- **Três "vinculados" distintos:** (1) tributo **vinculado** — o **fato gerador** depende de atividade estatal relativa ao contribuinte (taxas, contribuição de melhoria); (2) **arrecadação vinculada** — o **destino** do produto <mark style="background:rgba(255,0,0,0.25)">é afetado a um fim</mark> (finalísticos); (3) **cobrança vinculada** — <mark style="background:rgba(255,0,0,0.25)">a atividade de cobrança é sempre vinculada</mark> (integra o conceito do art. 3º). ⚠️ a banca mistura os três. *(Resumo Conceito de Tributo, p. 24)*
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Classificação dos Tributos;]]: onde essas classificações estão sistematizadas em tabela.
@@ -1234,7 +1234,7 @@ O art. 150, §5º ("a lei determinará medidas para que os consumidores sejam es
 > Art. 100 São normas complementares das <mark style="background:#fff88f">leis, dos tratados e das convenções internacionais e dos decretos</mark>:
 > I - os atos normativos expedidos pelas autoridades administrativas;
 > II - as decisões dos órgãos singulares ou coletivos de jurisdição administrativa, a que a lei atribua eficácia normativa;
-> III - as práticas, reiteradamente observadas pelas autoridades administrativas;
+> III - <mark style="background:rgba(255,0,0,0.25)">as práticas, reiteradamente observadas pelas autoridades administrativas</mark>;
 > IV - os convênios que entre si celebrem a União, os Estados, o Distrito Federal e os Municípios.
 >
 > Parágrafo único. A observância das normas referidas neste artigo <mark style="background:#fff88f">exclui a imposição de penalidades, a cobrança de juros de mora e a atualização do valor monetário da base de cálculo do tributo</mark>.

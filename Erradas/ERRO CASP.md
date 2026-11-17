@@ -37,6 +37,41 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 17/11
+
+> [!calendar]- 📅 17/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 17/11 04:29 · CASP · Treino de restos a pagar não processados pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — saldo a pagar não desconta os liquidados
+> > No quadro de restos a pagar não processados de um ente constam: inscritos em exercícios anteriores, R$ 500; inscritos em 31/12 do exercício anterior, R$ 300; liquidados, R$ 200; pagos, R$ 150; cancelados, R$ 50. O saldo a pagar é de:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 400.</mark>
+> > (B) <mark style="background:#affad1">R$ 600.</mark>
+> > (C) R$ 650.
+> > (D) R$ 450.
+> > (E) R$ 800.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O saldo a pagar dos ==não processados== é o que foi inscrito e ainda não saiu do caixa nem foi cancelado: (a + b) − <span class="g-cond">pagos</span> − <span class="g-cond">cancelados</span> = 800 − 150 − 50 = 600. Os **liquidados não se deduzem**: a parcela liquidada e não paga continua no saldo e só migra para restos a pagar processados no início do exercício seguinte. A (400) descontou também os 200 liquidados.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Linha | Entra no saldo a pagar? |
+> > > | --- | --- |
+> > > | inscritos (exerc. anteriores + 31/12) | soma |
+> > > | pagos | deduz |
+> > > | cancelados | deduz |
+> > > | liquidados | **não** deduz (vira processado no exercício seguinte) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (16/11 e 17/11): você desconta os liquidados; liquidar não é pagar.
+> >
+> > > [!tip] 💡 Macete
+> > > Saldo = inscrito − saiu do caixa − cancelado. Liquidar só muda de quadro no ano seguinte.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#Restos a pagar — os dois quadros]]
+> > > **Fonte:** MATERIAS/P2 - CASP.md:2467 e 2477 (MCASP, Anexo de restos a pagar do Balanço Orçamentário)
+
 ### 16/11
 
 > [!calendar]- 📅 16/11/2026 (1 dúvida · clique para expandir)

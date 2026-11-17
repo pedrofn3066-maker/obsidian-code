@@ -66,6 +66,74 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 17/11
+
+> [!calendar]- 📅 17/11/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 17/11 04:59 · Direito Tributário · Treino de classificação dos tributos pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — arrecadação vinculada não é tributo vinculado
+> > Sobre os sentidos da palavra "vinculado" no direito tributário, é correto afirmar:
+> >
+> > (A) todo tributo de arrecadação vinculada é também vinculado quanto ao fato gerador.
+> > (B) a cobrança é atividade vinculada apenas nas taxas e nas contribuições de melhoria.
+> > (C) o imposto é tributo vinculado, porque seu fato gerador independe de atividade estatal.
+> > (D) <mark style="background:#affad1">a taxa é vinculada quanto ao fato gerador; o empréstimo compulsório tem arrecadação vinculada; e a cobrança de qualquer tributo é atividade plenamente vinculada.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">o empréstimo compulsório é vinculado quanto ao fato gerador, porque sua receita fica afetada à despesa que o fundamentou.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > "Vinculado" tem três sentidos que não se misturam: (1) **tributo vinculado** olha o ==fato gerador== (depende de atividade estatal: taxa, contribuição de melhoria); (2) **arrecadação vinculada** olha o ==destino== do dinheiro (finalísticos: empréstimo compulsório, contribuições especiais); (3) **cobrança vinculada** vale para todo tributo (art. 3º). A E pega o destino da receita (sentido 2) e o usa para classificar o fato gerador (sentido 1): o empréstimo compulsório tem arrecadação vinculada, mas seu fato gerador não depende de atividade estatal.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Sentido | Olha para | Exemplo |
+> > > | --- | --- | --- |
+> > > | tributo vinculado | fato gerador | taxa, contribuição de melhoria |
+> > > | arrecadação vinculada | destino do produto | empréstimo compulsório, contribuições especiais |
+> > > | cobrança vinculada | atividade de cobrar | todos os tributos |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (16/11 duas vezes e hoje): a banca usa 'receita afetada' para justificar 'tributo vinculado'.
+> >
+> > > [!tip] 💡 Macete
+> > > Pergunte 'vinculado a quê?': fato, destino ou cobrança.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Correntes sobre as espécies e o critério da base de cálculo]]
+> > > **Fonte:** MATERIAS/P2 - Direito Tributário.md:233 (Resumo Conceito de Tributo, p. 24)
+>
+> > [!question]- 17/11 05:06 · Direito Tributário · Treino de fontes da legislação tributária pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — decreto não é norma complementar
+> > Sobre as normas complementares das leis, dos tratados e dos decretos, segundo o CTN, é correto afirmar:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">os decretos são normas complementares das leis tributárias.</mark>
+> > (B) <mark style="background:#affad1">as práticas reiteradamente observadas pelas autoridades administrativas são normas complementares, e observá-las exclui penalidades, juros de mora e atualização monetária da base de cálculo.</mark>
+> > (C) a observância das normas complementares exclui o próprio tributo.
+> > (D) a observância das normas complementares exclui só as penalidades, mantidos os juros de mora.
+> > (E) os convênios entre os entes federados equiparam-se aos tratados internacionais e não são normas complementares.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O ==decreto é o que é complementado==, não o complemento: o caput do art. 100 diz que as normas complementares são "das leis, dos tratados e das convenções internacionais e **dos decretos**". As normas complementares são quatro: atos normativos das autoridades administrativas, decisões administrativas com eficácia normativa, <span class="g-cond">práticas reiteradas</span> das autoridades e convênios entre os entes. Quem as segue fica livre de <span class="g-cond">penalidade, juros de mora e atualização monetária</span>, mas não do tributo.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Está no art. 96 (legislação tributária) | É norma complementar (art. 100)? |
+> > > | --- | --- |
+> > > | leis, tratados | não (são complementados) |
+> > > | decretos | não (são complementados) |
+> > > | atos normativos, decisões com eficácia normativa, práticas reiteradas, convênios | sim |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (16/11 e hoje): o decreto aparece no art. 100, mas como objeto do complemento.
+> >
+> > > [!tip] 💡 Macete
+> > > Art. 100: 'normas complementares DOS decretos' — o decreto está do outro lado do 'dos'.
+> >
+> > > [!quote]- 📜 Texto literal — CTN, art. 100, caput, III e p.u.
+> > > São normas complementares das leis, dos tratados e das convenções internacionais e dos decretos: (...) III - as práticas reiteradamente observadas pelas autoridades administrativas; (...) Parágrafo único. A observância das normas referidas neste artigo exclui a imposição de penalidades, a cobrança de juros de mora e a atualização do valor monetário da base de cálculo do tributo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Fontes da legislação tributária (arts. 96 a 100 do CTN)]]
+> > > **Fonte:** MATERIAS/P2 - Direito Tributário.md:1234–1240 (CTN, art. 100)
+
 ### 16/11
 
 > [!calendar]- 📅 16/11/2026 (13 dúvidas · clique para expandir)

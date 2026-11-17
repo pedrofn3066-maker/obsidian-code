@@ -4428,7 +4428,7 @@ O Apêndice C do CPC 25 elenca situações práticas que são cobradas de forma 
 > "36. O valor reconhecido como provisão deve ser a melhor estimativa do desembolso exigido para liquidar a obrigação presente na data do balanço.
 > 40. Quando a provisão que estiver sendo mensurada envolver uma grande população de itens, a obrigação é estimada ponderando-se todos os possíveis desfechos pelas suas probabilidades associadas. O nome para esse método estatístico de estimativa é 'valor esperado'.
 > 53. Quando se espera que algum ou todos os desembolsos necessários para liquidar uma provisão sejam reembolsados por outra parte, o reembolso deve ser reconhecido quando, e somente quando, for praticamente certo que o reembolso será recebido se a entidade liquidar a obrigação. O reembolso deve ser tratado como ativo separado. O valor reconhecido para o reembolso não deve ultrapassar o valor da provisão.
-> 54. Na demonstração do resultado, a despesa relativa à provisão pode ser apresentada líquida do valor reconhecido do reembolso."
+> 54. Na demonstração do resultado, a despesa relativa à provisão <mark style="background:rgba(255,0,0,0.25)">pode ser apresentada líquida do valor reconhecido do reembolso</mark>."
 
 > [!quote]- Texto literal: CPC 25, Apêndice C (Exemplos 1, 6, 11 e 12 — Garantias, Reestruturação e Manutenção)
 > "Exemplo 1: Garantias. O evento que gera a obrigação é a venda do produto com a garantia, o que dá origem a uma obrigação legal. Saída de recursos: provável para as garantias como um todo. Conclusão: a provisão é reconhecida pela melhor estimativa dos custos de conserto (...).
@@ -6094,11 +6094,11 @@ A entidade deve apresentar uma análise das despesas utilizando uma de duas clas
 
 > [!quote]- Texto literal: CPC 26 (R1), itens 82, 87, 99, 102, 103 e 104 (DRE e métodos de despesas) (CPC 26 LDI SEFAZ-RS, p. 51-58)
 > 82. A demonstração do resultado do período deve, no mínimo, incluir as seguintes rubricas, obedecidas também às determinações legais: (a) receitas; (...) (b) custos financeiros; (c) parcela dos resultados de empresas investidas reconhecida por meio do método da equivalência patrimonial; (d) tributos sobre o lucro; (ea) um único valor para o total de operações descontinuadas; (f) resultado líquido do período.
-> 87. A entidade não deve apresentar nenhuma rubrica de receita ou despesa como item extraordinário, quer na demonstração do resultado do período, quer na demonstração do resultado abrangente, quer nas notas explicativas.
+> 87. A entidade não deve apresentar nenhuma rubrica de receita ou despesa como item extraordinário, quer na demonstração do resultado do período, quer na demonstração do resultado abrangente, <mark style="background:rgba(255,0,0,0.25)">quer nas notas explicativas</mark>.
 > 99. A entidade deve apresentar uma análise das despesas utilizando uma classificação baseada na sua natureza, se permitida legalmente, ou na sua função dentro da entidade, devendo eleger o critério que proporcionar informação mais confiável e relevante.
 > 102. A primeira forma de análise é o método da natureza da despesa. As despesas são subagrupadas na demonstração do resultado de acordo com a sua natureza (por exemplo, depreciações, compras de materiais, custos de transporte, benefícios aos empregados e custos de publicidade), não sendo redistribuídas entre as várias funções dentro da entidade. (...)
 > 103. A segunda forma de análise é o método da função da despesa ou do custo das vendas, classificando-se as despesas de acordo com a sua função como parte do custo das vendas ou, por exemplo, das despesas de distribuição ou das atividades administrativas. No mínimo, a entidade deve divulgar o custo das vendas de acordo com esse método, separadamente de outras despesas. (...)
-> 104. A entidade que classificar as despesas por função deve divulgar informação adicional sobre a natureza das despesas, incluindo as despesas de depreciação e de amortização e as despesas com benefícios aos empregados.
+> 104. A entidade que classificar as despesas por função <mark style="background:rgba(255,0,0,0.25)">deve divulgar informação adicional sobre a natureza das despesas</mark>, incluindo as despesas de depreciação e de amortização e as despesas com benefícios aos empregados.
 
 > [!tip]- Lupa: Método da Natureza vs da Função e a Proibição de Itens Extraordinários
 > **A ideia em uma frase:** Enquanto a natureza mostra "o que foi comprado" (salário, energia, chapa de aço) sem rateio, a função mostra "onde foi gasto" (fábrica, vendas, diretoria), e quem escolhe a função tem o ônus de abrir a natureza das contas em nota explicativa.
@@ -6126,7 +6126,7 @@ A entidade deve apresentar uma análise das despesas utilizando uma de duas clas
 
 ### 6. Demonstração dos Resultados Abrangentes (DRA) e Componentes de ORA
 
-- **Conceito de Resultado Abrangente (item 7):** mutação que ocorre no patrimônio líquido durante o período decorrente de transações e outros eventos, **exceto** aquelas resultantes de transações com os sócios na sua qualidade de proprietários (aumentos de capital, dividendos, distribuição de JCP e recompra de ações em tesouraria).
+- **Conceito de Resultado Abrangente (item 7):** mutação que ocorre no patrimônio líquido durante o período decorrente de transações e outros eventos, **exceto** <mark style="background:rgba(255,0,0,0.25)">aquelas resultantes de transações com os sócios na sua qualidade de proprietários</mark> (aumentos de capital, dividendos, distribuição de JCP e recompra de ações em tesouraria).
 - **Relação fundamental:**
   $$\text{Resultado Abrangente Total} = \text{Lucro Líquido do Período (DRE)} + \text{Outros Resultados Abrangentes (ORA)}$$
 - **Apresentação no Brasil (Revisão CPC 01):** a DRA é elaborada partindo-se do Lucro Líquido apurado na DRE e somando-se os componentes de Outros Resultados Abrangentes (líquidos dos efeitos tributários ou brutos com dedução do imposto em linha separada). É apresentada em demonstrativo exclusivo e separado.
@@ -6993,7 +6993,7 @@ Demonstração contábil introduzida no Brasil pelo CPC 26 (convergência às no
 
 Portanto, toda a mutação do PL no exercício divide-se em apenas dois grandes blocos:
 1. **Transações de capital com os sócios:** integralização de capital, custos de emissão de ações, compra/venda de ações em tesouraria e distribuição de dividendos/JCP.
-2. **Resultado Abrangente Total:** compreende todos os componentes da DRE e dos Outros Resultados Abrangentes.
+2. **Resultado Abrangente Total:** <mark style="background:rgba(255,0,0,0.25)">compreende todos os componentes da DRE e dos Outros Resultados Abrangentes</mark>.
 
 $$\text{Resultado Abrangente Total} = \text{Lucro Líquido do Exercício (DRE)} \pm \text{Outros Resultados Abrangentes (ORA)}$$
 

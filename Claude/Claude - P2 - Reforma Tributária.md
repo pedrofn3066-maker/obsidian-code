@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 17/11
+
+> [!question]- 17/11/2026 · P2 - Reforma Tributária · responsável segue as regras do contribuinte, no que couber (análise enxuta do lote R5 da /revisao S1)
+> **Explicação do Tutor:**
+> LC 214, art. 37: ao ==responsável== aplicam-se, ==no que couber==, as regras do art. 29 (pagamento pelo contribuinte). Não há regime próprio, e a responsabilidade não impede split payment nem saldo a recolher.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)]] — MATERIAS/P2 - Reforma Tributária.md:1560 (LC 214/2025, art. 37)
+
 ### 16/11
 
 > [!question]- 16/11/2026 · P2 - Reforma Tributária · iniciado no País: fornecimento no início; carga do exterior: no término (análise enxuta do lote R1 da /revisao S1)

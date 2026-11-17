@@ -23,6 +23,160 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 17/11
+
+> [!calendar]- 📅 17/11/2026 (5 dúvidas · clique para expandir)
+> > [!question]- 17/11 04:59 · Contabilidade Avançada · Treino de CPC 26 — itens extraordinários pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — vedado o rótulo de item extraordinário
+> > Uma enchente sem precedentes destrói um armazém da companhia e gera perda relevante. Segundo o CPC 26, essa perda deve ser:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">apresentada na DRE em linha própria de "perda extraordinária", após o resultado operacional.</mark>
+> > (B) levada diretamente ao patrimônio líquido, sem passar pela DRE.
+> > (C) apresentada na demonstração do resultado abrangente como item extraordinário.
+> > (D) omitida da DRE e divulgada só nas notas explicativas como item extraordinário.
+> > (E) <mark style="background:#affad1">reconhecida no resultado sem o rótulo de extraordinária, vedado apresentá-la como item extraordinário na DRE, na DRA ou nas notas.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Pelo CPC 26, ==não existe item extraordinário==: nenhuma receita ou despesa pode receber esse rótulo, <span class="g-cond">nem na DRE, nem na DRA, nem nas notas explicativas</span>. O fato anormal (enchente, desapropriação) entra no resultado como receita ou despesa comum, e, se material, sua natureza é divulgada em destaque nas notas, sem chamá-la de extraordinária. A (linha "perda extraordinária") é justamente o que a norma veda; sua dúvida sobre o rótulo estava certa.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC oferece a linha 'extraordinária' com aparência técnica; o CPC 26 a proíbe em qualquer demonstração e nas notas.
+> >
+> > > [!tip] 💡 Macete
+> > > Evento raro: despesa comum + nota explicativa da natureza; nunca o rótulo.
+> >
+> > > [!quote]- 📜 Texto literal — CPC 26, item 87
+> > > A entidade não deve apresentar nenhuma rubrica de receita ou despesa como item extraordinário, quer na demonstração do resultado do período, quer na demonstração do resultado abrangente, quer nas notas explicativas.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Confronto Estrutural: Lei 6.404/76 × CPC 26]]
+> > > **Fonte:** MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6078 e 6097 (CPC 26, itens 87 e 97)
+>
+> > [!question]- 17/11 05:06 · Contabilidade Avançada · Treino de CPC 25 — reembolso de provisão pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — DRE pode ser líquida do reembolso
+> > A companhia reconhece provisão de R$ 1.000 para um processo e tem reembolso da seguradora praticamente certo de R$ 600. Segundo o CPC 25, é correto afirmar:
+> >
+> > (A) <mark style="background:#affad1">no balanço, provisão de R$ 1.000 no passivo e ativo separado de R$ 600; na DRE, a despesa pode ser apresentada líquida, por R$ 400.</mark>
+> > (B) no balanço, provisão líquida de R$ 400, compensando o reembolso.
+> > (C) o reembolso só é reconhecido quando recebido, e a DRE mostra R$ 1.000.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">no balanço, ativo de R$ 600; na DRE, a despesa deve ser obrigatoriamente bruta, por R$ 1.000, sem compensação.</mark>
+> > (E) o reembolso é reconhecido como receita na DRE e a provisão é baixada.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O CPC 25 trata o reembolso com ==duas regras diferentes==: no **balanço**, ativo separado e <span class="g-cond">vedada a compensação</span> com a provisão (1.000 no passivo, 600 no ativo); na **DRE**, a despesa <span class="g-cond">pode</span> ser apresentada líquida do reembolso (400). A D acertou o balanço, mas estendeu à DRE a proibição de compensar, que só vale para o balanço.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Onde | Compensa? |
+> > > | --- | --- |
+> > > | Balanço | não: provisão bruta + ativo separado |
+> > > | DRE | pode: despesa líquida do reembolso |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (16/11 e hoje): a banca estende ao resultado a vedação de compensar do balanço.
+> >
+> > > [!tip] 💡 Macete
+> > > Balanço separa, DRE pode juntar.
+> >
+> > > [!quote]- 📜 Texto literal — CPC 25, item 54
+> > > Na demonstração do resultado, a despesa relativa à provisão pode ser apresentada líquida do valor reconhecido do reembolso.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Reembolso por Terceiros ou Seguradora (itens 53 a 58)]]
+> > > **Fonte:** MATERIAS/P2 - Contabilidade Avançada e de Custos.md:4364, 4368 e 4431 (CPC 25, itens 53 e 54)
+>
+> > [!question]- 17/11 05:12 · Contabilidade Avançada · Treino de CPC 26 — função × natureza pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — função exige divulgar a natureza, não reapresentar a DRE
+> > Segundo o CPC 26, a entidade que classifica as despesas pelo método da função deve:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">reapresentar a DRE inteira também pelo método da natureza.</mark>
+> > (B) abandonar o método da função, pois o CPC 26 só admite o da natureza.
+> > (C) <mark style="background:#affad1">divulgar informação adicional sobre a natureza das despesas, inclusive depreciação, amortização e benefícios a empregados.</mark>
+> > (D) divulgar a natureza das despesas apenas se a entidade for de capital aberto.
+> > (E) não divulgar nada sobre a natureza, pois os métodos se excluem.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Quem usa o método da ==função== não refaz a DRE pela natureza: só <span class="g-cond">divulga informação adicional</span> sobre a natureza das despesas, com destaque para <span class="g-cond">depreciação, amortização e benefícios a empregados</span>. A A exagera a obrigação (DRE inteira duplicada), que a norma não pede.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Ilusão de saber: você marcou com certeza a versão exagerada ('reapresentar a DRE inteira'). Reincidente (16/11 e hoje).
+> >
+> > > [!tip] 💡 Macete
+> > > Função → nota com três naturezas: depreciação, amortização, pessoal.
+> >
+> > > [!quote]- 📜 Texto literal — CPC 26, item 104
+> > > A entidade que classificar as despesas por função deve divulgar informação adicional sobre a natureza das despesas, incluindo as despesas de depreciação e de amortização e as despesas com benefícios aos empregados.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Métodos de Apresentação das Despesas Operacionais (CPC 26, itens 99 a 105)]]
+> > > **Fonte:** MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6101 (CPC 26, item 104)
+>
+> > [!question]- 17/11 05:31 · Contabilidade Avançada · Treino de resultado abrangente pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — transação com sócio fica fora do resultado abrangente
+> > Segundo o CPC 26, não integra o resultado abrangente do período:
+> >
+> > (A) o lucro líquido do exercício.
+> > (B) o ganho em título de dívida mensurado a valor justo por outros resultados abrangentes.
+> > (C) <mark style="background:#affad1">o aumento de capital integralizado pelos sócios.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">a perda atuarial de plano de benefício definido.</mark>
+> > (E) o ajuste de conversão de investimento no exterior.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Resultado abrangente é toda mutação do PL ==exceto as transações com os sócios== na qualidade de proprietários (<span class="g-cond">aumento de capital, dividendos, JCP, ações em tesouraria</span>). A perda atuarial (D) é ORA: entra no resultado abrangente, só não é reciclada para a DRE. Você confundiu 'não volta para a DRE' com 'não está no resultado abrangente'.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Item | No resultado abrangente? | Reciclado para a DRE? |
+> > > | --- | --- | --- |
+> > > | perda atuarial | sim (ORA) | nunca |
+> > > | VJORA de dívida, conversão | sim (ORA) | sim |
+> > > | aumento de capital, dividendos, JCP | não | — |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (16/11 e hoje): 'não reciclável' não quer dizer 'fora do resultado abrangente'.
+> >
+> > > [!tip] 💡 Macete
+> > > Resultado abrangente = o que mexe no PL sem vir do bolso do sócio nem ir para ele.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado Abrangente (DRA); e]]
+> > > **Fonte:** MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6129 e 6992 (CPC 26, item 7)
+>
+> > [!question]- 17/11 05:31 · Contabilidade Avançada · Treino de resultado abrangente pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — RA total não soma capital nem desconta dividendos
+> > No exercício, a companhia apurou lucro líquido de R$ 500 e outros resultados abrangentes de R$ 80. Também recebeu aumento de capital de R$ 200 e distribuiu dividendos de R$ 100. O resultado abrangente total do período é de:
+> >
+> > (A) R$ 780.
+> > (B) <mark style="background:#affad1">R$ 580.</mark>
+> > (C) R$ 480.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 680.</mark>
+> > (E) R$ 500.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > ==Resultado abrangente total = lucro líquido + ORA== = 500 + 80 = 580. Aumento de capital e dividendos são <span class="g-cond">transações com sócios</span> e não entram. A D (680 = 500 + 80 + 200 − 100) calculou a **variação do PL**, não o resultado abrangente.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Conta | RA total | Variação do PL |
+> > > | --- | --- | --- |
+> > > | lucro líquido 500 | + | + |
+> > > | ORA 80 | + | + |
+> > > | aumento de capital 200 | — | + |
+> > > | dividendos 100 | — | − |
+> > > | **total** | **580** | 680 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (16/11 e hoje): a banca põe capital e dividendos no enunciado para você calcular a variação do PL.
+> >
+> > > [!tip] 💡 Macete
+> > > RA total = LL + ORA; sócio não entra.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado Abrangente (DRA); e]]
+> > > **Fonte:** MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6129–6131 e 6996 (CPC 26, item 7)
+
 ### 16/11
 
 > [!calendar]- 📅 16/11/2026 (10 dúvidas · clique para expandir)

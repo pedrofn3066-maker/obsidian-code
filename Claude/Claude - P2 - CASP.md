@@ -8,6 +8,23 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 17/11
+
+> [!question]- 17/11/2026 · P2 - CASP · saldo a pagar não desconta os liquidados (análise enxuta do lote R2 da /revisao S1)
+> **Explicação do Tutor:**
+> No quadro dos ==RP não processados==, o saldo a pagar é (a + b) − pagos − cancelados. A coluna dos ==liquidados== é informativa: o valor liquidado e não pago continua devido e só passa para processados no exercício seguinte. Se a conta der o número 'com liquidados descontado', é a alternativa armadilha.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Linha | Entra no saldo a pagar? |
+> > | --- | --- |
+> > | inscritos (exerc. anteriores + 31/12) | soma |
+> > | pagos | deduz |
+> > | cancelados | deduz |
+> > | liquidados | **não** deduz (vira processado no exercício seguinte) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#Restos a pagar — os dois quadros]] — MATERIAS/P2 - CASP.md:2467 e 2477 (MCASP, Anexo de restos a pagar do Balanço Orçamentário)
+
 ### 16/11
 
 > [!question]- 16/11/2026 · P2 - CASP · saldo = inscritos − pagos − cancelados; liquidado não sai (análise enxuta do lote R2 da /revisao S1)

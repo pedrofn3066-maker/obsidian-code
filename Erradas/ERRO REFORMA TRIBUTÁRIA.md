@@ -46,6 +46,33 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 17/11
+
+> [!calendar]- 📅 17/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 17/11 05:12 · Reforma Tributária · Treino de pagamento pelo responsável pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — responsável segue as regras do contribuinte, no que couber
+> > Na LC 214/2025, sobre o pagamento do IBS e da CBS por aquele a quem a lei atribui a condição de responsável, é correto afirmar:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">o responsável paga por regras próprias, sem relação com as do contribuinte.</mark>
+> > (B) a responsabilidade impede a aplicação do split payment e do saldo a recolher.
+> > (C) <mark style="background:#affad1">aplicam-se ao responsável, no que couber, as regras de pagamento pelo contribuinte.</mark>
+> > (D) o responsável só paga depois de esgotada a cobrança do contribuinte.
+> > (E) o responsável recolhe sempre pela alíquota de referência, sem compensação.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A LC 214 não cria um regime de pagamento próprio para o responsável: o ==art. 37 manda aplicar a ele o art. 29== (pagamento pelo contribuinte), <span class="g-cond">no que couber</span>. A A diz o oposto (regras próprias, sem relação). A B é o distrator real da FCC/IBAM: a responsabilidade não afasta as regras do contribuinte.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (16/11 e hoje): você imagina um regime separado para o responsável.
+> >
+> > > [!tip] 💡 Macete
+> > > Responsável = contribuinte emprestado: mesmas regras de pagamento, no que couber.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)]]
+> > > **Fonte:** MATERIAS/P2 - Reforma Tributária.md:1560 (LC 214/2025, art. 37)
+
 ### 16/11
 
 > [!calendar]- 📅 16/11/2026 (4 dúvidas · clique para expandir)

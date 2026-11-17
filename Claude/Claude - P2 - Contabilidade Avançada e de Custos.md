@@ -8,6 +8,65 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 17/11
+
+> [!question]- 17/11/2026 · P2 - Contabilidade Avançada e de Custos · vedado o rótulo de item extraordinário (análise enxuta do lote R3 da /revisao S1)
+> **Explicação do Tutor:**
+> O CPC 26 ==veda o rótulo 'item extraordinário'== em três lugares: DRE, DRA e notas. O evento raro vai para o resultado como receita ou despesa operacional comum; se for material, a nota explica a natureza, sem chamá-lo de extraordinário. Na dúvida entre 'linha extraordinária' e 'sem rótulo', é sem rótulo.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Confronto Estrutural: Lei 6.404/76 × CPC 26]] — MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6078 e 6097 (CPC 26, itens 87 e 97)
+
+> [!question]- 17/11/2026 · P2 - Contabilidade Avançada e de Custos · DRE pode ser líquida do reembolso (análise enxuta do lote R4 da /revisao S1)
+> **Explicação do Tutor:**
+> Reembolso de provisão: no ==balanço== é ativo separado, sem compensar com a provisão; na ==DRE== a despesa ==pode== sair líquida do reembolso (item 54). 'Obrigatoriamente bruta na DRE' é falso; 'provisão líquida no passivo' também.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Onde | Compensa? |
+> > | --- | --- |
+> > | Balanço | não: provisão bruta + ativo separado |
+> > | DRE | pode: despesa líquida do reembolso |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Reembolso por Terceiros ou Seguradora (itens 53 a 58)]] — MATERIAS/P2 - Contabilidade Avançada e de Custos.md:4364, 4368 e 4431 (CPC 25, itens 53 e 54)
+
+> [!question]- 17/11/2026 · P2 - Contabilidade Avançada e de Custos · função exige divulgar a natureza, não reapresentar a DRE (análise enxuta do lote R5 da /revisao S1)
+> **Explicação do Tutor:**
+> Despesa por ==função== → divulga em nota a ==natureza== (depreciação, amortização e benefícios a empregados). Não precisa reapresentar a DRE pelo outro método. Alternativa que manda 'reapresentar tudo' é exagero.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Métodos de Apresentação das Despesas Operacionais (CPC 26, itens 99 a 105)]] — MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6101 (CPC 26, item 104)
+
+> [!question]- 17/11/2026 · P2 - Contabilidade Avançada e de Custos · transação com sócio fica fora do resultado abrangente (análise enxuta do lote R6 da /revisao S1)
+> **Explicação do Tutor:**
+> Resultado abrangente = ==lucro líquido + ORA==. Ficam fora só as ==transações com sócios== (capital, dividendos, JCP, tesouraria). Perda atuarial está dentro (é ORA), apenas nunca volta para a DRE.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Item | No resultado abrangente? | Reciclado para a DRE? |
+> > | --- | --- | --- |
+> > | perda atuarial | sim (ORA) | nunca |
+> > | VJORA de dívida, conversão | sim (ORA) | sim |
+> > | aumento de capital, dividendos, JCP | não | — |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado Abrangente (DRA); e]] — MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6129 e 6992 (CPC 26, item 7)
+
+> [!question]- 17/11/2026 · P2 - Contabilidade Avançada e de Custos · RA total não soma capital nem desconta dividendos (análise enxuta do lote R6 da /revisao S1)
+> **Explicação do Tutor:**
+> ==RA total = LL + ORA==. Capital e dividendos ficam fora (transações com sócios). Se a conta somou capital e tirou dividendos, você achou a ==variação do PL==, não o resultado abrangente.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Conta | RA total | Variação do PL |
+> > | --- | --- | --- |
+> > | lucro líquido 500 | + | + |
+> > | ORA 80 | + | + |
+> > | aumento de capital 200 | — | + |
+> > | dividendos 100 | — | − |
+> > | **total** | **580** | 680 |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado Abrangente (DRA); e]] — MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6129–6131 e 6996 (CPC 26, item 7)
+
 ### 16/11
 
 > [!question]- 16/11/2026 · P2 - Contabilidade Avançada e de Custos · estoque → PPI: diferença no resultado; PPI → uso próprio: custo atribuído (análise enxuta do lote R3 da /revisao S1)
