@@ -11,6 +11,9 @@ tags:
 ---
 
 ## 🎯 Mapeamento de Pontos Cegos
+> [!example]- 🗺️ Mapa mental: LTE: erros e novidades do slot S2 (17/11)
+> ![[Mapa de erros - LTE, slot S2 (17-11).excalidraw]]
+
 > [!example]- 🗺️ Mapa mental: Reincidências da /revisao de 06/11
 > ![[Mapa de erros - Reincidências (06-11).excalidraw]]
 
@@ -35,7 +38,7 @@ tags:
 
 ### 17/11
 
-> [!calendar]- 📅 17/11/2026 (5 dúvidas · clique para expandir)
+> [!calendar]- 📅 17/11/2026 (6 dúvidas · clique para expandir)
 > > [!question]- 17/11 10:36 · Legislação Tributária Estadual (RS) · Treino de transição do ICMS para o IBS (LC 87, art. 31-A) pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — deliberações do CONFAZ na redução gradual: maioria simples
 > > Na disciplina da redução gradual do ICMS e dos benefícios, de 2029 a 2032, as deliberações do CONFAZ são aprovadas por:
 > >
@@ -167,6 +170,30 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Tributária Estadual (RS)#Lei Complementar nº 160/17]]
 > > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5118-5122` · LC 160/2017, art. 3º, §§ 4º a 8º (p. 6)
+>
+> > [!question]- 17/11 15:21 · Legislação Tributária Estadual (RS) · Treino de Lei 13.036/08 (isenção do ICMS do Simples no RS) pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — isenção do ICMS: facultativa e não cumulável; receita dos 12 meses anteriores ao período de apuração
+> > Sobre a isenção do ICMS da Lei 13.036/08, é **incorreto** afirmar:
+> >
+> > (A) Alcança empresas estabelecidas no RS e enquadradas no Simples Nacional.
+> > (B) Tem como limite a receita bruta acumulada de R$ 360 mil.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">A receita considerada é a dos 12 meses anteriores ao período de apuração.</mark>
+> > (D) A adoção é facultativa pelo contribuinte.
+> > (E) <mark style="background:#affad1">Pode ser cumulada com outro benefício, se o contribuinte optar por ela.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A isenção é uma escolha do contribuinte, mas quem a escolhe ==fica só com ela==: o benefício é <span class="g-cond">facultativo</span> e ==não pode ser cumulado== com qualquer outro. Por isso **(E)** é a incorreta. **(C)** é a letra da lei: receita bruta acumulada nos <span class="g-prazo">12 meses anteriores ao do período de apuração</span>. A ideia de "o mês e os 11 anteriores" não está no texto, e você descartou um item literal por desconfiança.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Desconfiar da cópia literal (C) e deixar passar a troca de "não cumulável" por "cumulável" (E).
+> >
+> > > [!quote]- 📜 Texto literal — art. 2º, caput e parágrafo único, II, Lei 13.036/08
+> > > Ficam isentas do ICMS as empresas estabelecidas neste Estado e enquadradas no [...] Simples Nacional [...] cuja receita bruta acumulada nos 12 (doze) meses anteriores ao do período de apuração seja igual ou inferior a R$ 360.000,00 [...]. Parágrafo único - Os benefícios previstos neste artigo: [...] II - são de adoção facultativa pelo contribuinte, não podendo ser cumulados, na hipótese de sua adoção, com qualquer outro benefício.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 13.036/08: benefícios do Simples Nacional no ICMS]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:4621`, `:4629` e `:4635` · Lei 13.036/08, art. 2º (p. 1)
 
 ### 16/11
 

@@ -31,6 +31,14 @@ tags:
 >   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
 >   * **Assunto:** RA total não soma capital nem desconta dividendos (lote R6 da /revisao S1).
 >   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** carteira de clientes sem direito legal não tem controle: não é ativo (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** insumos na DVA com tributos, recuperáveis ou não (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** taxa do AVP é antes dos impostos, não líquida (lote P4 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** escrituração resumida do Diário: totais de até 30 dias (lote P4 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
 > * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
 >   * **Assunto:** arrecadação vinculada não é tributo vinculado (lote R3 da /revisao S1).
 >   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
@@ -105,6 +113,8 @@ tags:
 >   * **Assunto:** taxas e Junta: só microempresa, não EPP (lote P1 da /slot S2).
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
 >   * **Assunto:** UF pode reduzir o benefício antes do termo, sem deixá-lo maior (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** isenção do ICMS: facultativa e não cumulável; receita dos 12 meses anteriores ao período de apuração (lote L1 da /aula).
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
 
 > [!calendar]- 📅 16/11/2026 (Clique para expandir)

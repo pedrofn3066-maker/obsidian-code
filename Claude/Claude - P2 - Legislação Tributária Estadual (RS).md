@@ -60,6 +60,13 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Legislação Tributária Estadual (RS)#Lei Complementar nº 160/17]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5118-5122` · LC 160/2017, art. 3º, §§ 4º a 8º (p. 6)
 
+> [!question]- 17/11/2026 · P2 - Legislação Tributária Estadual (RS) · isenção do ICMS: facultativa e não cumulável; receita dos 12 meses anteriores ao período de apuração (análise enxuta do lote L1 da /aula)
+> **Explicação do Tutor:**
+> Isenção do ICMS da Lei 13.036: ==optante de qualquer porte==, receita ≤ R$ 360 mil nos ==12 meses anteriores ao do período de apuração==, ==facultativa e não cumulável==. Facultativa quer dizer que pode recusar; não cumulável quer dizer que, se aceitar, abre mão dos outros benefícios.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 13.036/08: benefícios do Simples Nacional no ICMS]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:4621`, `:4629` e `:4635` · Lei 13.036/08, art. 2º (p. 1)
+
 ### 16/11
 
 > [!question]- 16/11/2026 · P2 - Legislação Tributária Estadual (RS) · veículo antigo: mais de 20 anos (análise enxuta do lote P1 da /slot S2)

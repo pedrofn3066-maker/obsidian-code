@@ -21,8 +21,8 @@ assuntos:
   - "Fato gerador - momento da ocorrência"
   - "Local da operação e da prestação"
 slot:
-total: 39
-acertos: 34
+total: 43
+acertos: 37
 tempo_min:
 erro_tipo:
 banca: FCC
@@ -35,6 +35,6 @@ obs: "Gerado de Questoes/Aula/2026-11-17.md pela /aula. Itens inéditos curtos, 
 
 - Lei Complementar nº 160/17 — 5/7
 - Benefícios fiscais estaduais, LC 24/75, CONFAZ e guerra fiscal — 3/5
-- - Lei 13.036/08: benefícios do Simples Nacional no ICMS — 2/3
+- - Lei 13.036/08: benefícios do Simples Nacional no ICMS — 5/7
 
 Log completo: [[2026-11-17]] (`Questoes/Aula/`).

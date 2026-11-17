@@ -4632,7 +4632,7 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 >
 > I - não se aplicam às hipóteses previstas no art. 13, § 1°, inciso XIII, da Lei Complementar Federal n° 123/2006, salvo disposição expressa em regulamento;
 >
-> II - são de adoção facultativa pelo contribuinte, não podendo ser cumulados, na hipótese de sua adoção, com qualquer outro beneficio.
+> II - são de adoção facultativa pelo contribuinte, <mark style="background:rgba(255,0,0,0.25)">não podendo ser cumulados</mark>, na hipótese de sua adoção, com qualquer outro beneficio.
 >
 > Art. 3º - Fica excluída a responsabilidade pelo pagamento do ICMS diferido relativamente às entradas de mercadorias em estabelecimento de <mark style="background:rgba(255,0,0,0.25)">microempresa e de empresa de pequeno porte</mark> enquadradas no Simples Nacional.
 >
