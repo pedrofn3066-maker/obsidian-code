@@ -1,6 +1,6 @@
 ---
 tipo: agenda
-atualizado: 2026-11-15
+atualizado: 2026-11-16
 ---
 
 # Agenda
@@ -441,3 +441,23 @@ dv.table(["Matéria", "Última", "Próxima sessão"], linhas);
 
 > [!info]- Desempenho (15/11, /aula)
 > **8 de 12** (67%): lotes 1/3, 3/3, 2/3, 2/3. Padrões: **rótulo trocado, assunto certo** (3 erros: caminho do sub, nome do vouching, corte × liquidação subsequente); **lado do Caixa sem fazer a conta** (1); uma **contaminação** do lote 1 no lote 3. Sem ilusão de saber; certeza 1/1, chute 0/1. Funcionou: repetir o conceito errado em outro ângulo no lote seguinte (3/3).
+
+## Legislação Tributária Estadual do RS (IPVA, Taxas e CE-RS)
+
+**Treinado:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.115/85 e Decreto 32.144/85: isenções (art. 4º)]], [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.115/85 e Decreto 32.144/85: contribuinte, responsável e inscrição]], [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.115/85 e Decreto 32.144/85: base de cálculo, alíquotas, imposto devido e descontos]], [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.115/85 e Decreto 32.144/85: pagamento, prazos de 2026 e parcelamento]], [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.109/85: isenções (art. 3º)]], [[P2 - Legislação Tributária Estadual (RS)#- Lei 14.634/2014]] e [[P2 - Legislação Tributária Estadual (RS)#- Constituição do Estado do RS: disposições gerais e impostos do Estado]] (16/11, /slot S2 e /aula); no mesmo slot, ICMS (incidência, isenção, contribuinte e responsável) 12/12 · **Caderno:** [[ERRO P2 - Legislação Tributária Estadual (RS)#16/11]] (6 entradas) · **Aula:** [[Claude - P2 - Legislação Tributária Estadual (RS)]]
+
+> [!todo] Próxima sessão
+> Lote **intermediário** nos 5 pontos refeitos em 16/11, abrindo pelas **isenções da Lei 8.109** (licenciamento de veículo e ME/microprodutor rural isentos; 2ª via da CNH só em roubo com BO; Simples só no item 10 do Título VI): acertou no chute. Depois, em ângulo novo: veículo antigo (mais de 20 anos; carroceria alterada conta do ano da alteração), alienação fiduciária (devedor contribuinte, banco supletivo), HC e HD sem taxa judiciária e sucessor e meeiro (pessoal, até a partilha, limitado ao quinhão; não confundir com o art. 11). Confirmar os chutes certos: repasse da CE-RS e a combinada das UPF-RS (IPVA < 4 UPF do imposto; taxa < 2 UPF por documento, salvo Títulos V e XII). Ainda sem item: IPVA (obrigações, fiscalização e repartição da receita; descontos do bom condutor e da Nota Fiscal Gaúcha; parcelamento) e, na Lei 14.634, base de cálculo, URC e preparo.
+
+> [!info]- Desempenho (16/11, /slot S2 e /aula)
+> **29 de 35** (83%), por questão: P1 9/15, P2 15/15, lote 4 5/5. Padrão dos 6 erros da P1: **heading nunca treinado** (alíquotas, contribuinte e isenções do IPVA; Lei 14.634; isenções da Lei 8.109) e a troca **art. 9º × art. 11** do ITCD (reincidente). Sem ilusão de saber; certeza 12/12, sem marca 15/16, chute 4/9. Funcionou: a explicação curta antes do lote 4 virou os 5 erros em acerto.
+
+## Direito Tributário (Bloco A: natureza jurídica e espécies)
+
+**Treinado:** [[P2 - Direito Tributário#Correntes sobre as espécies e o critério da base de cálculo]], [[P2 - Direito Tributário#Classificações doutrinárias (o que a banca troca)]] e [[P2 - Direito Tributário#Conceito de Tributo;]] (16/11, /aula), depois da bateria CD1 do `/caderno` nos 5 tópicos do Bloco A (Conceito, Classificação, Natureza Jurídica, Espécies e Limitações) · **Caderno:** [[ERRO DIREITO TRIBUTÁRIO]] (bloco `16/11`, 8 entradas) · **Aula:** [[Claude - P2 - Direito Tributário]]
+
+> [!todo] Próxima sessão
+> Retomar o `/caderno DTRIB Bloco A` (bateria CD2, 20 questões): faltam 18 de 26 questões de banco (6 do TEC sem gabarito confiável, nos cadernos C06 e C01 Revisão, e 12 de provas). Na CD2 voltam os 3 reincidentes da CD1: **preço público × taxa** (uso facultativo de bem público; taxa de carnê é inconstitucional), **art. 149** (contribuições não incidem na exportação e incidem também na importação) e **legalidade** (a CIDE-combustíveis só reduz e restabelece). A fila traz os **finalísticos** e a base de cálculo × fato gerador em 18/11, o empréstimo compulsório em 20/11 e os três sentidos de "vinculado" (dominado) em 23/11. Ainda sem item: a corrente **dualista**.
+
+> [!info]- Desempenho (16/11, /caderno CD1 e /aula)
+> **CD1: 14 de 20** (70%). Por tópico: Conceito 2/3, Classificação 3/3, Natureza Jurídica 0/2, Espécies 4/6 e Limitações 5/6. **Aula de Natureza Jurídica: 9 de 12** (lotes 2/3, 3/3, 2/3, 3/3). Padrões: **"vinculado" lido no sentido errado** (3 erros: fato gerador × destino × cobrança × situação autorizadora), que sumiu nos lotes 2 e 4; **letra do CTN contra a CF/88** (1, a ilusão de saber da Q7: o destino importa nos finalísticos). Certeza 2/2 na aula. Funcionou: a tabela dos três sentidos de "vinculado" e voltar ao ponto errado por três ângulos no lote seguinte.

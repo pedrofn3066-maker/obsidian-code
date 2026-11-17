@@ -23,6 +23,249 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 16/11
+
+> [!calendar]- 📅 16/11/2026 (10 dúvidas · clique para expandir)
+> > [!question]- 16/11 08:45 · Contabilidade Avançada · Treino de transferências de PPI pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — estoque → PPI: diferença no resultado; PPI → uso próprio: custo atribuído
+> > Sobre as transferências de e para propriedade para investimento (PPI) mensurada a valor justo (CPC 28), é **correto** afirmar:
+> >
+> > (A) Na transferência de imobilizado para PPI, o aumento do valor justo sobre o valor contábil vai direto para o resultado.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Na transferência de estoque para PPI, a diferença entre o valor justo e o valor contábil anterior vai para o patrimônio líquido.</mark>
+> > (C) <mark style="background:#affad1">Quando a PPI passa a ser ocupada pelo proprietário, o valor justo na data da mudança de uso torna-se o custo atribuído do imobilizado, sem ganho nem perda na transferência.</mark>
+> > (D) Quando a PPI passa a ser ocupada pelo proprietário, a diferença entre o valor justo e o custo original de aquisição vai para o resultado.
+> > (E) A transferência pode ser feita por decisão da administração, mesmo sem mudança comprovada de uso.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A regra é ==assimétrica==: sai do ==imobilizado== para PPI → aumento vai ao ==PL (AAP)==, como reavaliação; sai do ==estoque== para PPI → qualquer diferença vai ao ==resultado== (item 63); sai da PPI a valor justo para uso próprio → o valor justo vira ==custo atribuído==, sem ganho nem perda. **(B)** deu ao estoque o tratamento do imobilizado.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | De → Para | Diferença |
+> > > | --- | --- |
+> > > | Imobilizado → PPI (aumento) | PL (AAP) |
+> > > | Imobilizado → PPI (queda) | resultado |
+> > > | Estoque → PPI | resultado |
+> > > | PPI a VJ → Imobilizado/Estoque | VJ = custo atribuído, sem ganho/perda |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (ontem marcou E). Trocar o destino da diferença entre imobilizado (PL) e estoque (DRE).
+> >
+> > > [!quote]- 📜 Texto literal — CPC 28, item 63
+> > > Para a transferência de estoques para propriedade para investimento, que será escriturada pelo valor justo, qualquer diferença entre o valor justo da propriedade nessa data e o seu valor contábil anterior deve ser reconhecida no resultado.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#5. Transferências e Mudança de Uso (CPC 28, itens 57 a 65)]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md` (heading 5. Transferências e Mudança de Uso, tabela e itens 61 e 63)
+>
+> > [!question]- 16/11 14:44 · Contabilidade Avançada · Treino de DRA pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — integralização de capital não é resultado abrangente
+> > Ocorreu no exercício, mas não faz parte do resultado abrangente:
+> >
+> > (A) lucro líquido do exercício.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">ganho de valor justo de ativo financeiro mensurado a VJORA.</mark>
+> > (C) perda atuarial em plano de benefício definido.
+> > (D) ajuste de conversão de investida no exterior.
+> > (E) <mark style="background:#affad1">integralização de capital em dinheiro pelos sócios.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Resultado abrangente = ==lucro líquido ± ORA==; fica de fora tudo o que vem de ==transações com os sócios na qualidade de proprietários== (integralização de capital, ações em tesouraria, dividendos). O ganho em VJORA (B) é justamente um ORA, então faz parte. A integralização de capital muda o PL, mas não é resultado.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > PL mudou não quer dizer resultado abrangente: aporte e dividendo são transações com o dono.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado Abrangente (DRA); e]]
+> > > **Fonte:** P2 - Contabilidade Avançada e de Custos.md:6992 e 6995 (CPC 26, item 7)
+>
+> > [!question]- 16/11 14:44 · Contabilidade Avançada · Treino de DRE pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — devolução de venda de exercício anterior vai para outras despesas operacionais
+> > Devolução, em 2026, de mercadorias vendidas em 2025 é classificada na DRE de 2026 como:
+> >
+> > (A) dedução da receita bruta de 2026.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">ajuste de exercícios anteriores, direto em lucros acumulados.</mark>
+> > (C) <mark style="background:#affad1">outras despesas operacionais.</mark>
+> > (D) despesa financeira.
+> > (E) redução do custo das mercadorias vendidas.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Só a devolução ==do próprio exercício== deduz a receita bruta. A de venda de ==exercício anterior== passa pela DRE do ano como ==outras despesas operacionais==. Não é ajuste de exercícios anteriores (B): devolução é fato novo do ano, não correção de erro nem mudança de política.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Ajuste de exercícios anteriores é só para erro e mudança de política (CPC 23), não para devolução.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Deduções da Receita Bruta — Pegadinhas Clássicas de Prova]]
+> > > **Fonte:** P2 - Contabilidade Avançada e de Custos.md:6538-6539
+>
+> > [!question]- 16/11 14:44 · Contabilidade Avançada · Treino de DRA pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — cálculo do resultado abrangente somou o aumento de capital
+> > Dados de 2026: lucro líquido 300.000 (inclui ganho de 20.000 na venda de imobilizado); ganho em ativo financeiro VJORA 50.000; perda na conversão de investida no exterior 10.000; aumento de capital em dinheiro 80.000; dividendos propostos 60.000. Desconsidere os tributos sobre os ORA. O resultado abrangente total é:
+> >
+> > (A) 360.000
+> > (B) <mark style="background:#affad1">340.000</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">420.000</mark>
+> > (D) 280.000
+> > (E) 350.000
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Conta: ==300.000 + 50.000 − 10.000 = 340.000==. O aumento de capital (80.000) e os dividendos (60.000) são transações com sócios e ficam fora; o ganho na venda do imobilizado já está dentro do lucro líquido. A marcada (420.000) somou o capital: o mesmo erro da questão 3, agora no cálculo.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente na mesma bateria (Q3): capital de sócio tratado como resultado.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado Abrangente (DRA); e]]
+> > > **Fonte:** P2 - Contabilidade Avançada e de Custos.md:6998 e lupa 7058-7072
+>
+> > [!question]- 16/11 14:44 · Contabilidade Avançada · Treino de DRE pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — item extraordinário é proibido na DRE e nas notas
+> > Sobre os itens extraordinários, o CPC 26 determina que:
+> >
+> > (A) <mark style="background:#affad1">nenhuma receita ou despesa seja apresentada como item extraordinário, nem na DRE nem nas notas explicativas.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">sejam permitidos na DRE quando relevantes.</mark>
+> > (C) apareçam só nas notas explicativas.
+> > (D) venham abaixo do LAIR, líquidos de tributos.
+> > (E) sejam obrigatórios para eventos não recorrentes.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O CPC 26 ==proíbe== o rótulo de item extraordinário ==na DRE e nas notas explicativas==. O que a relevância autoriza são rubricas adicionais e subtotais (item 85), não o rótulo de extraordinário. A marcada (B) misturou as duas regras.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Relevância permite rubrica adicional (item 85), nunca item extraordinário (item 87).
+> >
+> > > [!quote]- 📜 Texto literal — CPC 26 (R1), item 87
+> > > A entidade não deve apresentar nenhuma rubrica de receita ou despesa como item extraordinário, nem na demonstração do resultado nem nas notas explicativas.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Confronto Estrutural: Lei 6.404/76 × CPC 26]]
+> > > **Fonte:** P2 - Contabilidade Avançada e de Custos.md:6576 e 6666-6667 (CPC 26, itens 85 e 87)
+>
+> > [!question]- 16/11 14:44 · Contabilidade Avançada · Treino de Provisões (CPC 25) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — reembolso: balanço não compensa, DRE pode compensar
+> > Sobre o reembolso de uma provisão pela seguradora, assinale a incorreta:
+> >
+> > (A) o reembolso só é reconhecido quando for praticamente certo que será recebido.
+> > (B) o reembolso é tratado como ativo separado.
+> > (C) <mark style="background:#affad1">no balanço, a provisão pode ser apresentada líquida do reembolso.</mark>
+> > (D) o ativo de reembolso não pode ultrapassar o valor da provisão.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">na DRE, a despesa com a provisão pode ser apresentada líquida do reembolso.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A assimetria é o ponto: ==no balanço não se compensa== (provisão no passivo, reembolso como ativo separado), mas ==na DRE a despesa pode vir líquida== do reembolso. A marcada (E) é verdadeira; a falsa é a C, que compensa no balanço.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Onde | Pode compensar? |
+> > > | --- | --- |
+> > > | Balanço | Não: ativo separado |
+> > > | DRE | Sim: despesa líquida do reembolso |
+> >
+> > > [!quote]- 📜 Texto literal — CPC 25, item 54
+> > > Na demonstração do resultado, a despesa relativa à provisão pode ser apresentada líquida do valor reconhecido do reembolso.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Reembolso por Terceiros ou Seguradora (itens 53 a 58)]]
+> > > **Fonte:** P2 - Contabilidade Avançada e de Custos.md:4363-4368 e 4430-4431 (CPC 25, itens 53 e 54)
+>
+> > [!question]- 16/11 14:44 · Contabilidade Avançada · Treino de DRE pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — quem classifica por função é obrigado a divulgar a natureza
+> > Sobre a classificação das despesas no CPC 26:
+> >
+> > (A) o CPC 26 proíbe a apresentação pelo método da natureza.
+> > (B) <mark style="background:#affad1">quem classifica por função deve divulgar nas notas explicativas a natureza das despesas, como depreciação, amortização e benefícios a empregados.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">quem classifica por função pode divulgar a natureza, mas não é obrigado.</mark>
+> > (D) quem classifica por natureza deve divulgar a função nas notas explicativas.
+> > (E) só a classificação por natureza atende à Lei 6.404.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Os dois métodos são admitidos, mas a obrigação é de mão única: quem usa ==função== ==deve== abrir a ==natureza== (depreciação, amortização, benefícios a empregados) nas notas. A marcada (C) troca "deve" por "pode", a armadilha clássica do item 104.
+> >
+> > > [!quote]- 📜 Texto literal — CPC 26 (R1), item 104
+> > > A entidade que classificar as despesas por função deve divulgar informação adicional sobre a natureza das despesas, incluindo as despesas de depreciação e de amortização e os gastos com benefícios a empregados.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Métodos de Apresentação das Despesas Operacionais (CPC 26, itens 99 a 105)]]
+> > > **Fonte:** P2 - Contabilidade Avançada e de Custos.md:6592 e 6669 (CPC 26, item 104)
+>
+> > [!question]- 16/11 14:44 · Contabilidade Avançada · Treino de Provisões (CPC 25) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — vistoria obrigatória por lei não gera provisão
+> > Na data do balanço, deve ser reconhecida provisão para:
+> >
+> > (A) <mark style="background:#affad1">garantia de produtos vendidos no exercício.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">vistoria trienal das aeronaves, exigida por lei.</mark>
+> > (C) treinamento obrigatório de empregados, exigido por norma nova e ainda não feito.
+> > (D) fechamento de fábrica decidido pela diretoria e não comunicado a ninguém antes do balanço.
+> > (E) perdas operacionais previstas para o ano seguinte.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Provisão exige obrigação presente que a empresa ==não consegue evitar com ações futuras==. Na vistoria da aeronave, ==mesmo exigida por lei==, a empresa pode vender o avião antes: não há obrigação presente; o custo vai para a ==depreciação por componentes==. A garantia nasce da venda já feita (evento passado), por isso gera provisão.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Exigida por lei" é a isca: lei sobre ação futura não cria obrigação presente.
+> >
+> > > [!quote]- 📜 Texto literal — CPC 25, Apêndice C, Exemplo 12
+> > > Não há obrigação presente. Nenhuma provisão é reconhecida. Mesmo o requisito legal (...) não torna os custos de vistoria um passivo, porque nenhuma obrigação existe para vistoriar a aeronave independentemente das ações futuras da entidade.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Casos Peculiares e Exemplos Oficiais do Apêndice do CPC 25]]
+> > > **Fonte:** P2 - Contabilidade Avançada e de Custos.md:4386-4393 e 4437 (CPC 25, Apêndice C, Exemplos 1 e 12)
+>
+> > [!question]- 16/11 14:44 · Contabilidade Avançada · Treino de DRA pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — atuarial nunca recicla; hedge de fluxo de caixa recicla
+> > Dos outros resultados abrangentes abaixo, o que nunca será reclassificado para a DRE é:
+> >
+> > (A) o ajuste de conversão de operação no exterior.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">a parcela efetiva do hedge de fluxo de caixa.</mark>
+> > (C) a variação de valor justo de instrumento de dívida mensurado a VJORA.
+> > (D) nenhum, porque todo ORA é reclassificado na baixa do ativo.
+> > (E) <mark style="background:#affad1">os ganhos e perdas atuariais de plano de benefício definido.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Reciclam para a DRE: ==conversão== (na baixa do investimento), ==hedge de fluxo de caixa== (quando o fluxo previsto afeta o resultado) e ==VJORA de dívida== (na baixa). ==Nunca reciclam==: ==ganhos e perdas atuariais== e ações designadas a VJORA. A marcada (B) é das que reciclam.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Recicla para a DRE | Nunca recicla |
+> > > | --- | --- |
+> > > | Conversão no exterior | Atuarial (benefício definido) |
+> > > | Hedge de fluxo de caixa | Ações designadas a VJORA |
+> > > | VJORA de instrumento de dívida | |
+> >
+> > > [!tip] 💡 Macete
+> > > Nunca recicla = atuarial e ação em VJORA (os dois "permanentes").
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Reclassificação (Reciclagem) para a DRE]]
+> > > **Fonte:** P2 - Contabilidade Avançada e de Custos.md:7040-7046 (CPC 26, item 82A)
+>
+> > [!question]- 16/11 14:44 · Contabilidade Avançada · Treino de DRE pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — JCP é distribuição de lucro, fora da DRE
+> > Na DRE societária, os juros sobre capital próprio (JCP):
+> >
+> > (A) <mark style="background:#affad1">são distribuição de lucros e não entram na DRE.</mark>
+> > (B) são despesa financeira.
+> > (C) são despesa operacional administrativa.
+> > (D) são dedução da receita bruta.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">são outras despesas operacionais.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Pela lógica societária, o JCP é ==remuneração do sócio==, equivalente a dividendo: ==distribuição de lucros==, que ==não entra na DRE==. Pela regra do CPC 00, despesa exclui distribuições aos detentores do patrimônio; por isso não é despesa operacional (E) nem financeira.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Juros" no nome puxa para despesa financeira; societariamente é dividendo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Aspectos Teóricos e Divulgações Complementares]]
+> > > **Fonte:** P2 - Contabilidade Avançada e de Custos.md:6641 e 6477
+
 ### 15/11
 
 > [!calendar]- 📅 15/11/2026 (3 dúvidas · clique para expandir)

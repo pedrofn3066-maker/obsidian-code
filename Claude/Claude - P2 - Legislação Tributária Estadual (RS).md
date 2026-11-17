@@ -8,6 +8,50 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 16/11
+
+> [!question]- 16/11/2026 · P2 - Legislação Tributária Estadual (RS) · veículo antigo: mais de 20 anos (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> IPVA-RS: veículo antigo isento só com ==mais de 20 anos==; carroceria alterada reinicia a contagem no ==ano da alteração==. Não confundir com outros estados que usam 10 ou 15 anos.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.115/85 e Decreto 32.144/85: isenções (art. 4º)]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9708 · Lei 8.115/85, art. 4º, IV e § 4º; Dec. 32.144/85, art. 4º, §§ 3º e 8º
+
+> [!question]- 16/11/2026 · P2 - Legislação Tributária Estadual (RS) · alienação fiduciária: devedor é contribuinte (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> IPVA-RS, alienação fiduciária: ==devedor fiduciante== é o contribuinte; ==credor fiduciário só supletivamente==. Alienante: solidário até o registro da comunicação. Leilão judicial e venda pelo poder público: adquirente não herda débitos.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.115/85 e Decreto 32.144/85: contribuinte, responsável e inscrição]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9832 e 9835 · Lei 8.115/85, arts. 5º, § 1º, e 7º, I
+
+> [!question]- 16/11/2026 · P2 - Legislação Tributária Estadual (RS) · HC e HD sem taxa (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Taxa judiciária RS: ==HC e HD não pagam==; alimentos isentos. Conselhos profissionais ==não== entram na isenção dos entes públicos. Desistência não devolve; analogia vedada; perito é despesa, não taxa.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 14.634/2014]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:10845 e o parágrafo final do art. 5º · Lei 14.634/2014, arts. 2º, 5º, 6º e 9º
+
+> [!question]- 16/11/2026 · P2 - Legislação Tributária Estadual (RS) · moto 2%, caminhão e ônibus 1% (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> IPVA-RS: ==3% carro e lazer==, ==2% moto e aeronave/embarcação de trabalho==, ==1% carga, ônibus e locadora==. Quanto mais o veículo serve à produção, menor a alíquota.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.115/85 e Decreto 32.144/85: base de cálculo, alíquotas, imposto devido e descontos]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9914 · Lei 8.115/85, art. 9º; Dec. 32.144/85, art. 11
+
+> [!question]- 16/11/2026 · P2 - Legislação Tributária Estadual (RS) · sucessor e meeiro: pessoal, até a partilha, limitado (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> ITCD-RS: ==sucessor e meeiro: pessoal, até a partilha, limitado ao próprio quinhão==; espólio: até a abertura da sucessão. "Só se impossível exigir" é dos pais, tutores, inventariante e tabeliães (art. 11), não do sucessor.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- ITCD: contribuinte e responsável]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6854 · Lei 8.821/89, art. 9º, I; contraste com o art. 11
+
+> [!question]- 16/11/2026 · P2 - Legislação Tributária Estadual (RS) · ME e microprodutor rural isentos; licenciamento isento (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Taxas RS: ==ME e microprodutor rural isentos== (com documento do órgão estadual); ==licenciamento de veículo isento==. Isenções com condição: 2ª via da CNH só em roubo com BO; terras devolutas só com estado de pobreza; Simples só no item 10 do Título VI.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.109/85: isenções (art. 3º)]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:10505 e o bloco Trânsito e veículos logo abaixo · Lei 8.109/85, art. 3º, XII, XIV, XIX, XXIX, XXXII e § 1º, b
+
 ### 15/11
 
 > [!question]- 15/11/2026 · P2 - Legislação Tributária Estadual (RS) · ICMS transporte: momento e local são ambos o início (análise enxuta do lote R1 da /revisao S1)

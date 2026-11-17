@@ -55,33 +55,33 @@ SORT file.name ASC
 
 ## 4. Painel Vivo (Atualizado Automaticamente)
 
-*Gerado por `PY/analise-painel.py` em **12/11/2026 06:04**.*
+*Gerado por `PY/analise-painel.py` em **15/11/2026 20:04**.*
 
 ### Termômetro Instantâneo do Cofre
 
-- **Acervo FCC Analisado:** `817` questões de prova · `1320` erros A–E mapeados (parada precoce: **53.2%**, letra-ímã de erro: **`A`** com `356` marcações).
-- **Calibração na `/aula` (`1820` itens):** *Brier Score* = **`0.1592`** ($\text{REL} = 0.0170$, $\text{RES} = 0.0312$) · Ilusão de saber (`!` + ❌): **`8.1%`** (`41/504`) · Acerto no chute (`?`): **`55.7%`** (`181/325`).
-- **Top 3 Blocos por Ganho Esperado Bayesiano (provas FCC de outros estados + `Diario`; ranking relativo, não previsão):** **1. Cont. Avançada e de Custos** (`6.67 pts`, $\hat{\theta}=68.3\%$) · **2. Legislação Tributária** (`4.02 pts`, $\hat{\theta}=75.0\%$) · **3. Direito Tributário** (`2.92 pts`, $\hat{\theta}=77.7\%$).
+- **Acervo FCC Analisado:** `817` questões de prova · `1525` erros A–E mapeados (parada precoce: **52.1%**, letra-ímã de erro: **`A`** com `410` marcações).
+- **Calibração na `/aula` (`2320` itens):** *Brier Score* = **`0.1556`** ($\text{REL} = 0.0199$, $\text{RES} = 0.0305$) · Ilusão de saber (`!` + ❌): **`7.0%`** (`46/655`) · Acerto no chute (`?`): **`57.2%`** (`242/423`).
+- **Top 3 Blocos por Ganho Esperado Bayesiano (provas FCC de outros estados + `Diario`; ranking relativo, não previsão):** **1. Cont. Avançada e de Custos** (`4.29 pts`, $\hat{\theta}=74.3\%$) · **2. Legislação Tributária** (`3.69 pts`, $\hat{\theta}=75.8\%$) · **3. Economia** (`2.42 pts`, $\hat{\theta}=60.8\%$).
 
 ### Top 8 Subtópicos por Pontos em Jogo (teto do que o tópico ainda pode render, não ganho por hora)
 
 | # | Matéria | Subtópico | Ação | $\hat{\pi}$ (Queda) | $\hat{\theta}$ (Domínio) | min | **Em jogo** |
 | :-: | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| 1 | `Penal` | Crimes Praticados por Funcionário Público contra a Administração em Geral | `questoes` | 25.7% | 36% | 25 | **1.50 pts** |
-| 2 | `Reforma Tributária` | Disposições Preliminares. IBS/CBS sobre Operações I | `ler` | 9.5% | 48% | 20 | **1.39 pts** |
+| 1 | `Penal` | Crimes Praticados por Funcionário Público contra a Administração em Geral | `questoes` | 25.7% | 37% | 25 | **1.49 pts** |
+| 2 | `Reforma Tributária` | Disposições Preliminares. IBS/CBS sobre Operações I | `ler` | 9.5% | 49% | 20 | **1.38 pts** |
 | 3 | `Penal` | Lei nº 8.137/1990 (Crimes contra a Ordem Tributária) | `questoes` | 18.6% | 26% | 25 | **1.31 pts** |
-| 4 | `Legislação Tributária Estadual (RS)` | ICMS (Lei 8.820/89 e RICMS, Decreto 37.699/97) | `revisar` | 27.2% | 79% | 12 | **0.67 pts** |
-| 5 | `Penal` | Crimes contra as Finanças Públicas | `questoes` | 17.4% | 56% | 25 | **0.60 pts** |
-| 6 | `Tecnologia da Informação` | ITIL | `questoes` | 10.6% | 58% | 25 | **0.58 pts** |
-| 7 | `Reforma Tributária` | EC nº 132/2023 (geral) | `questoes` | 9.5% | 71% | 25 | **0.55 pts** |
-| 8 | `Reforma Tributária` | PAT. Distribuição. Transição do ICMS | `revisar` | 7.3% | 66% | 12 | **0.54 pts** |
+| 4 | `Direito Tributário` | Jurisprudência em Matéria Tributária | `questoes` | 12.9% | 68% | 25 | **0.87 pts** |
+| 5 | `Direito Civil` | Prescrição e Decadência | `questoes` | 16.2% | 53% | 25 | **0.63 pts** |
+| 6 | `Penal` | Crimes contra as Finanças Públicas | `questoes` | 17.4% | 57% | 25 | **0.60 pts** |
+| 7 | `Reforma Tributária` | PAT. Distribuição. Transição do ICMS | `revisar` | 7.3% | 67% | 12 | **0.53 pts** |
+| 8 | `Reforma Tributária` | EC nº 132/2023 (geral) | `questoes` | 9.5% | 71% | 25 | **0.52 pts** |
 
 ### Top 5 Pontos Cegos por Vizinhança no Grafo (`[[Nota#Heading]]`)
 
 | # | Heading Vizinho (Pouco Testado) | Risco Herdado | Contaminado por (Ponte com Erro) |
 | :-: | :--- | :---: | :--- |
 | 1 | `[[P2 - Direito Tributário#Impostos Federais, Estaduais, Municipais]]` | **+4.35** | `[[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]]` |
-| 2 | `[[P2 - Direito Tributário#Dívida Ativa Tributária (arts. 201 a 204 do CTN)]]` | **+2.90** | `[[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]]` |
-| 3 | `[[P2 - Direito Tributário#Processo Administrativo Fiscal (arts. 208-A a 208-J do CTN)]]` | **+2.86** | `[[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: início do procedimento, lançamento, intimações e nulidades]]` |
-| 4 | `[[P1 - Auditoria#Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)]]` | **+2.77** | `[[P2 - Reforma Tributária#Fiscalização: omissão de receita e presunções (art. 335)]]` |
-| 5 | `[[P2 - Contabilidade Avançada e de Custos#- Demonstração de Mudança do Patrimônio Líquido (DMPL);\]]` | **+2.45** | `[[P1 - Contabilidade Geral#DMPL]]` |
+| 2 | `[[P2 - Direito Tributário#Dívida Ativa Tributária (arts. 201 a 204 do CTN)]]` | **+4.25** | `[[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]]` |
+| 3 | `[[P1 - Auditoria#Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)]]` | **+2.98** | `[[P2 - Reforma Tributária#Fiscalização: omissão de receita e presunções (art. 335)]]` |
+| 4 | `[[P2 - Contabilidade Avançada e de Custos#- Demonstração de Mudança do Patrimônio Líquido (DMPL);\]]` | **+2.45** | `[[P1 - Contabilidade Geral#DMPL]]` |
+| 5 | `[[P1 - Penal#Extinção da punibilidade, parcelamento e devedor contumaz]]` | **+2.45** | `[[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]]` |

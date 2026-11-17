@@ -11,6 +11,9 @@ tags:
 ---
 
 ## 🎯 Mapeamento de Pontos Cegos
+> [!example]- 🗺️ Mapa mental: Revisão S1 de 16/11: o que ainda falha e o que é frágil
+> ![[Mapa de erros - S1 (16-11).excalidraw]]
+
 > [!example]- 🗺️ Mapa mental: Erros da /revisao S1 de 15/11 (CASP, LTE, Reforma, Custos)
 > ![[Mapa de erros - S1 (15-11).excalidraw]]
 
@@ -33,6 +36,38 @@ tags:
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 16/11
+
+> [!calendar]- 📅 16/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 16/11 08:25 · CASP · Treino de Quadro de Restos a Pagar Não Processados pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — saldo = inscritos − pagos − cancelados; liquidado não sai
+> > No Quadro da Execução de Restos a Pagar Não Processados de um município constam: inscritos em exercícios anteriores, R$ 300; inscritos em 31/12 do exercício anterior, R$ 200; liquidados, R$ 150; pagos, R$ 120; cancelados, R$ 30. O saldo a pagar é de:
+> >
+> > (A) R$ 380.
+> > (B) R$ 230.
+> > (C) R$ 200.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 500.</mark>
+> > (E) <mark style="background:#affad1">R$ 350.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Saldo a pagar = ==tudo o que foi inscrito, menos o que saiu==: o que foi ==pago== e o que foi ==cancelado==. 300 + 200 − 120 − 30 = <span class="g-num">350</span>. **(D)** tratou o saldo como só o inscrito, sem baixar pagos e cancelados. A liquidação não baixa o saldo: o RP liquidado continua a pagar.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Coluna | Entra no saldo? |
+> > > | --- | --- |
+> > > | inscritos (a + b) | soma |
+> > > | liquidados (c) | não mexe |
+> > > | pagos (d) | subtrai |
+> > > | cancelados (e) | subtrai |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (ontem marcou A). Distratores: esquecer os cancelados (380), subtrair os liquidados (230 ou 200).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#Restos a pagar — os dois quadros]]
+> > > **Fonte:** `MATERIAS/P2 - CASP.md:2467` e `:2477`
 
 ### 15/11
 

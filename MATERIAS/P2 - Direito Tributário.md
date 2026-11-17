@@ -111,7 +111,7 @@ Resumo tec: (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/5886?ind
 > I – em moeda corrente, cheque ou vale postal;
 > II – nos casos previstos em lei, em estampilha, em papel selado, ou por processo mecânico.
 
-**3. Dação em pagamento (art. 156, XI, LC 104/2001).** Só em <mark>bens imóveis</mark>, na forma e condições da lei. ⚠️ Bens móveis são proibidos (não constam do CTN): a <mark>ADI 1.917/DF</mark> declarou inconstitucional lei distrital que admitia dação de bens móveis (ofensa à licitação — art. 37, XXI). Já a <mark>ADI 2.405/RS</mark> (2019) decidiu que <mark>não há reserva de LC federal</mark> para novas hipóteses de suspensão/extinção: o Estado-membro pode criar regras próprias de quitação de seus créditos. A Lei 13.259/2016 (art. 4º) regulamentou a dação de imóveis no âmbito da União. *(Resumo Conceito de Tributo, p. 12–14)*
+**3. Dação em pagamento (art. 156, XI, LC 104/2001).** Só em <mark>bens imóveis</mark>, na forma e condições da lei. ⚠️ <mark style="background:rgba(255,0,0,0.25)">Bens móveis são proibidos</mark> (não constam do CTN): a <mark>ADI 1.917/DF</mark> declarou inconstitucional lei distrital que admitia dação de bens móveis (ofensa à licitação — art. 37, XXI). Já a <mark>ADI 2.405/RS</mark> (2019) decidiu que <mark>não há reserva de LC federal</mark> para novas hipóteses de suspensão/extinção: o Estado-membro pode criar regras próprias de quitação de seus créditos. A Lei 13.259/2016 (art. 4º) regulamentou a dação de imóveis no âmbito da União. *(Resumo Conceito de Tributo, p. 12–14)*
 
 > [!quote]- Texto literal: CTN, art. 156, XI (Resumo Conceito de Tributo, p. 12)
 > Art. 156. Extinguem o crédito tributário:
@@ -200,8 +200,8 @@ O art. 145 diz que a União, os Estados, o DF e os Municípios <mark style="back
 
 | Critério | Espécies/classes | Núcleo |
 | --- | --- | --- |
-| **Hipótese de incidência** | **vinculado** (taxa, contribuição de melhoria — dependem de atuação estatal) × **não vinculado** (imposto — independe de atividade estatal específica) | ⚠️ empréstimo compulsório e contribuições especiais: **caso a caso** (não há norma que os classifique) |
-| **Destino da arrecadação** | **vinculada** (contribuições sociais, empréstimo compulsório — art. 148, p.u.; CIDE — art. 177, §4º) × **não vinculada** (impostos — ressalva art. 167, IV; taxas sem destino, exceto judiciárias — art. 98, §2º) | a destinação só é relevante para a **natureza** dos finalísticos |
+| **Hipótese de incidência** | **vinculado** (taxa, contribuição de melhoria — dependem de atuação estatal) × **não vinculado** (imposto — independe de atividade estatal específica) | ⚠️ empréstimo compulsório e contribuições especiais: **caso a caso** (<mark style="background:rgba(255,0,0,0.25)">não há norma que os classifique</mark>) |
+| **Destino da arrecadação** | **vinculada** (contribuições sociais, empréstimo compulsório — art. 148, p.u.; CIDE — art. 177, §4º) × **não vinculada** (impostos — ressalva art. 167, IV; taxas sem destino, exceto judiciárias — art. 98, §2º) | <mark style="background:rgba(255,0,0,0.25)">a destinação só é relevante</mark> para a **natureza** dos finalísticos |
 | **Finalidade** | **fiscal** (arrecadar) × **extrafiscal** (intervir na economia) × **parafiscal** (lei nomeia outra PJ como sujeito ativo/destinatária da arrecadação) | para Carvalho não há tributo puramente fiscal ou extrafiscal |
 | **Transferência do encargo** | **direto** (contribuinte de direito = de fato) × **indireto** (repercussão; contribuinte de direito ≠ de fato) | STJ REsp 118.488: critério é **legal**, não econômico |
 | **Variação de alíquotas** | proporcional, progressivo, regressivo, fixo | o proporcional tem efeito **regressivo** sobre a renda |
@@ -224,13 +224,13 @@ Ocorre que a CF/88 previu a instituição de dois novos tributos, que passaram a
 
 > *(Resumo Conceito de Tributo, p. 21–24)*
 
-- **Correntes:** **tripartida** (CTN, art. 5º: impostos, taxas e contribuições de melhoria), **dualista** e **pentapartida** (CF/88 + STF: as três + contribuições especiais + empréstimos compulsórios). O art. 4º do CTN foi <mark>parcialmente não recepcionado</mark>: a destinação do produto **é** relevante para qualificar os tributos **finalísticos** (contribuições especiais e empréstimo compulsório).
+- **Correntes:** **tripartida** (CTN, art. 5º: impostos, taxas e contribuições de melhoria), **dualista** e **pentapartida** (CF/88 + STF: as três + contribuições especiais + empréstimos compulsórios). O art. 4º do CTN foi <mark>parcialmente não recepcionado</mark>: a destinação do produto **é** relevante para qualificar os tributos **finalísticos** (<mark style="background:rgba(255,0,0,0.25)">contribuições especiais e empréstimo compulsório</mark>).
 - **Base de cálculo também diferencia espécie** (CF, art. 145, §2º): o cotejo <mark>base de cálculo × fato gerador</mark> é a forma de aferir a natureza jurídica — se a BC de uma "taxa" for típica de imposto, desmascara a espécie (ver SV 29 em [[P2 - Direito Tributário#Taxas (arts. 77 a 80)]]).
 
 > [!quote]- Texto literal: CF, art. 145, §2º (Resumo Conceito de Tributo, p. 23)
 > § 2º As taxas não poderão ter base de cálculo própria de impostos.
 
-- **Três "vinculados" distintos:** (1) tributo **vinculado** — o **fato gerador** depende de atividade estatal relativa ao contribuinte (taxas, contribuição de melhoria); (2) **arrecadação vinculada** — o **destino** do produto é afetado a um fim (finalísticos); (3) **cobrança vinculada** — a atividade de cobrança é sempre vinculada (integra o conceito do art. 3º). ⚠️ a banca mistura os três. *(Resumo Conceito de Tributo, p. 24)*
+- **Três "vinculados" distintos:** (1) tributo **vinculado** — o **fato gerador** depende de atividade estatal relativa ao contribuinte (taxas, contribuição de melhoria); (2) **arrecadação vinculada** — o **destino** do produto é afetado a um fim (finalísticos); (3) **cobrança vinculada** — <mark style="background:rgba(255,0,0,0.25)">a atividade de cobrança é sempre vinculada</mark> (integra o conceito do art. 3º). ⚠️ a banca mistura os três. *(Resumo Conceito de Tributo, p. 24)*
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Classificação dos Tributos;]]: onde essas classificações estão sistematizadas em tabela.
@@ -261,7 +261,7 @@ Art. 78. Parágrafo único. Considera-se regular o **exercício do poder de pol�
 > ⚠️ A súmula fala só em telefonia **fixa**. Para a assinatura mensal da telefonia **móvel**, o comentário do TEC cita doutrina (Nehemias Melo) de que não seria nem tarifa nem taxa: é opinião doutrinária, não súmula.
 > **Fonte (internet, 05/10/2026):** [STJ, arquivo do cidadão, Súmula 356](https://arquivocidadao.stj.jus.br/index.php/sumula-355-3) (enunciado, órgão, datas e precedentes).
 
-⚠️ Taxa pela emissão de guia/carnê de recolhimento é inconstitucional (STF): a emissão do carnê (ex.: IPTU) não é serviço público prestado ao contribuinte, mas atividade administrativa de arrecadação no interesse exclusivo do Fisco.
+⚠️ Taxa pela emissão de guia/carnê de recolhimento é inconstitucional (STF): a emissão do carnê (ex.: IPTU) <mark style="background:rgba(255,0,0,0.25)">não é serviço público prestado ao contribuinte</mark>, mas atividade administrativa de arrecadação no interesse exclusivo do Fisco.
 
 A taxa **municipal** pelos serviços de prevenção e combate a incêndio é inconstitucional; <mark class="prova" style="background:rgba(0,170,170,0.28)">já a taxa **estadual** equivalente — prestada pelos Corpos de Bombeiros Militares — foi declarada constitucional pelo STF (Tema 1.282/RE 1.417.155)</mark>, julgamento mais recente que distingue as duas esferas.
 
@@ -546,7 +546,7 @@ Segundo o STF, as contribuições residuais não poderão ter fato gerador ou b
 | Quem institui | <mark style="background:#fff88f">compete exclusivamente à União</mark> instituir contribuições sociais, de intervenção no domínio econômico e de interesse das categorias profissionais ou econômicas (caput) |
 | Exceção: regime próprio | a União, os Estados, o DF e os Municípios instituem, por lei, contribuições para o custeio do regime próprio de previdência social, cobradas dos servidores ativos, dos aposentados e dos pensionistas (§ 1º) |
 | Déficit atuarial | a contribuição ordinária de aposentados e pensionistas pode incidir sobre o que superar o salário mínimo (§ 1º-A); a extraordinária é facultada <mark style="background:#fff88f">só no âmbito da União</mark> (§ 1º-B), simultânea a outras medidas e por período determinado (§ 1º-C) |
-| Exportação × importação | <mark style="background:#fff88f">não incidem</mark> sobre receitas de exportação (§ 2º, I); <mark style="background:#fff88f">incidem também</mark> sobre a importação de produtos estrangeiros ou serviços (§ 2º, II) |
+| Exportação × importação | <mark style="background:#fff88f">não incidem</mark> <mark style="background:rgba(255,0,0,0.25)">sobre receitas de exportação</mark> (§ 2º, I); <mark style="background:#fff88f">incidem também</mark> sobre a importação de produtos estrangeiros ou serviços (§ 2º, II) |
 | Alíquotas | ad valorem (faturamento, receita bruta ou valor da operação; na importação, o valor aduaneiro) ou específica (unidade de medida) (§ 2º, III) |
 | Importação por pessoa natural | a pessoa natural destinatária das operações de importação pode ser equiparada a pessoa jurídica, na forma da lei (§ 3º) |
 | Incidência única | a lei define as hipóteses em que as contribuições incidem uma única vez (§ 4º) |
@@ -904,7 +904,7 @@ O CTN (1966) permitia ao Executivo alterar **alíquotas e bases de cálculo** do
 
 > *(Resumo Princípios Tributários, p. 10–13)*
 
-**As exceções à legalidade são <mark>seis tributos</mark>, e sempre só sobre a <mark>alíquota</mark> (nunca a base de cálculo):** II, IE, IPI e IOF (art. 153, §1º), **CIDE-combustíveis** (art. 177, §4º, I, "b" — o Executivo pode <mark>reduzir e restabelecer</mark>, não majorar) e **ICMS-combustíveis** (art. 155, §4º, IV — por <mark>convênio CONFAZ</mark>, nunca decreto estadual). ⚠️ a banca troca "reduzir e restabelecer" (CIDE) por "majorar", e "convênio" (ICMS-comb) por "decreto". *(Resumo Princípios Tributários, p. 10–12)*
+**As exceções à legalidade são <mark>seis tributos</mark>, e sempre só sobre a <mark>alíquota</mark> (nunca a base de cálculo):** II, IE, IPI e IOF (art. 153, §1º), **CIDE-combustíveis** (art. 177, §4º, I, "b" — o Executivo pode <mark>reduzir e restabelecer</mark>, <mark style="background:rgba(255,0,0,0.25)">não majorar</mark>) e **ICMS-combustíveis** (art. 155, §4º, IV — por <mark>convênio CONFAZ</mark>, nunca decreto estadual). ⚠️ a banca troca "reduzir e restabelecer" (CIDE) por "majorar", e "convênio" (ICMS-comb) por "decreto". *(Resumo Princípios Tributários, p. 10–12)*
 
 **Atualização monetária da base de cálculo:** por <mark>índice oficial</mark> não é majoração (art. 97, §2º, CTN) e pode ser feita por ato infralegal; acima do índice exige lei. **Súmula STJ 160** (IPTU); **Tema 211** (valor venal do IPTU). *(Resumo Princípios Tributários, p. 12–13)*
 
@@ -1210,7 +1210,7 @@ O art. 150, §5º ("a lei determinará medidas para que os consumidores sejam es
 *(CTN comentado, Guruja, p. 40–42)*
 
 - **Art. 97, II:** <mark class="prova" style="background:rgba(0,170,170,0.28)">a atualização monetária da base de cálculo **não** é majoração de tributo</mark>; ressalvados os arts. 21, 26, 39, 57 e 65 (o art. 52 foi inteiramente revogado; art. 39, revogado em 2026; art. 57, em 1968).
-- **Art. 98 — tratados:** integram a "legislação tributária" (art. 96); podem **revogar ou modificar** a legislação interna contrária, e as leis futuras devem respeitá-los.
+- **Art. 98 — tratados:** integram a "legislação tributária" (art. 96); podem **<mark style="background:rgba(255,0,0,0.25)">revogar ou modificar</mark>** a legislação interna contrária, e as leis futuras devem respeitá-los.
 - **Art. 99 — decreto:** em regra serve para regulamentar a lei e explicar sua aplicação prática.
 - **Art. 100 — normas complementares** (incisos I, II e V transcritos no PDF): <mark style="background:#fff88f">atos normativos das autoridades administrativas</mark>; decisões administrativas a que a lei atribua eficácia normativa; convênios entre os entes.
 - **Art. 102 — extraterritorialidade** da legislação de Estados, DF e Municípios: só por **convênio** entre entes ou por previsão em **normas gerais** da União.
@@ -1289,7 +1289,7 @@ O art. 150, §5º ("a lei determinará medidas para que os consumidores sejam es
 > [!quote]- Texto literal: CTN, art. 96 (Resumo Legislação Tributária, p. 4)
 > Art. 96. A expressão "legislação tributária" compreende as leis, os tratados e as convenções internacionais, os decretos e as normas complementares que versem, no todo ou em parte, sobre tributos e relações jurídicas a eles pertinentes.
 
-**LC × LO:** <mark>não há hierarquia</mark> entre elas — só reserva de temas (STF). **MP** institui tributo (art. 62, §2º); MP e lei delegada <mark>não</mark> tratam de matéria de LC. **Decreto regulamentar** (não inova) × **autônomo** (não pode tratar de tributário); ⚠️ os decretos **não são normas complementares** (art. 100). *(Resumo Legislação Tributária, p. 5–6, 14–22)*
+**LC × LO:** <mark>não há hierarquia</mark> entre elas — só reserva de temas (STF). **MP** institui tributo (art. 62, §2º); MP e lei delegada <mark>não</mark> tratam de matéria de LC. **Decreto regulamentar** (não inova) × **autônomo** (não pode tratar de tributário); ⚠️ os decretos **<mark style="background:rgba(255,0,0,0.25)">não são normas complementares</mark>** (art. 100). *(Resumo Legislação Tributária, p. 5–6, 14–22)*
 
 > [!quote]- Texto literal: CTN, art. 99 (Resumo Legislação Tributária, p. 21)
 > Art. 99. O conteúdo e o alcance dos decretos restringem-se aos das leis em função das quais sejam expedidos, determinados com observância das regras de interpretação estabelecidas nesta Lei.
@@ -1401,7 +1401,7 @@ tec resumo:
 - [x] status [dom:: 2] [peso:: 3] [prova:: 2] ✅ 2026-09-14
 Tec resumo : (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/591?indice=1&materia=589).
 
-> Art. 110. A lei tributária não pode alterar a definição, o conteúdo e o alcance de institutos, conceitos e formas de direito privado, utilizados, expressa ou implicitamente, pela Constituição Federal, pelas <mark style="background:rgba(18, 123, 223, 0.55)">Constituições dos Estados, ou pelas Leis Orgânicas do Distrito Federal ou dos Municípios</mark>, para definir ou limitar competências tributárias.
+> Art. 110. <mark style="background:rgba(255,0,0,0.25)">A lei tributária não pode alterar a definição</mark>, o conteúdo e o alcance de institutos, conceitos e formas de direito privado, utilizados, expressa ou implicitamente, pela Constituição Federal, pelas <mark style="background:rgba(18, 123, 223, 0.55)">Constituições dos Estados, ou pelas Leis Orgânicas do Distrito Federal ou dos Municípios</mark>, para definir ou limitar competências tributárias.
 
 <mark style="background:rgba(3, 135, 102, 0.2)">Só vale quando o instituto de direito privado é usado pela CF/Constituições estaduais/Leis Orgânicas para definir competência tributária — a lei tributária não pode redefinir esse conceito pra "empurrar" a própria competência.</mark>
 

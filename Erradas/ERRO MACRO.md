@@ -24,6 +24,38 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 16/11
+
+> [!calendar]- 📅 16/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 16/11 08:03 · Macroeconomia · Treino de Balanço de Pagamentos pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — aumento de reservas vai a débito; exportação, a crédito
+> > Sobre o registro das transações no Balanço de Pagamentos pelas partidas dobradas, é **correto** afirmar:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">As exportações de bens e serviços são lançadas a débito, com contrapartida a crédito nos ativos de reserva.</mark>
+> > (B) A redução de obrigações com o exterior é lançada a crédito.
+> > (C) As importações são lançadas a crédito, com sinal negativo.
+> > (D) <mark style="background:#affad1">O aumento de ativos de reserva é lançado a débito.</mark>
+> > (E) A redução de ativos de reserva é lançada a débito.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > No BP, ==o que traz divisa entra a crédito== (exportação, receita, aumento de obrigação, redução de reservas); a contrapartida, a <span class="g-cond">entrada de divisa no caixa</span>, é ==aumento de reservas, a débito==. **(A)** inverte os dois lados: exportação de 100 é C Exportação / D Ativos de reserva.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Crédito | Débito |
+> > > | --- | --- |
+> > > | exportações | importações |
+> > > | receitas | despesas |
+> > > | redução de reservas | aumento de reservas |
+> > > | aumento de obrigações | redução de obrigações |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (ontem marcou com certeza): pensar reserva como 'saída' e pôr a exportação a débito.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Macro Economia#- Balanço de Pagamentos;]]
+> > > **Fonte:** `MATERIAS/P1 - Macro Economia.md:396-401`
+
 ### 15/11
 
 > [!calendar]- 📅 15/11/2026 (2 dúvidas · clique para expandir)

@@ -8,6 +8,113 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 16/11
+
+> [!question]- 16/11/2026 · P2 - Contabilidade Avançada e de Custos · estoque → PPI: diferença no resultado; PPI → uso próprio: custo atribuído (análise enxuta do lote R3 da /revisao S1)
+> **Explicação do Tutor:**
+> Vem do ==imobilizado==: ganho no ==PL== (regime do CPC 27). Vem do ==estoque==: diferença na ==DRE==. Sai da PPI: valor justo vira ==custo atribuído==, sem resultado.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | De → Para | Diferença |
+> > | --- | --- |
+> > | Imobilizado → PPI (aumento) | PL (AAP) |
+> > | Imobilizado → PPI (queda) | resultado |
+> > | Estoque → PPI | resultado |
+> > | PPI a VJ → Imobilizado/Estoque | VJ = custo atribuído, sem ganho/perda |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#5. Transferências e Mudança de Uso (CPC 28, itens 57 a 65)]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md` (heading 5. Transferências e Mudança de Uso, tabela e itens 61 e 63)
+
+> [!question]- 16/11/2026 · P2 - Contabilidade Avançada e de Custos · integralização de capital não é resultado abrangente (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Resultado abrangente total = ==lucro líquido da DRE ± ORA==.
+> Transações com sócios na condição de sócios (==capital, tesouraria, dividendos/JCP==) nunca entram.
+> VJORA, conversão, atuarial, hedge efetivo e MEP sobre ORA são ORA, portanto entram.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado Abrangente (DRA); e]] — P2 - Contabilidade Avançada e de Custos.md:6992 e 6995 (CPC 26, item 7)
+
+> [!question]- 16/11/2026 · P2 - Contabilidade Avançada e de Custos · devolução de venda de exercício anterior vai para outras despesas operacionais (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Devolução ==no mesmo exercício== da venda: dedução da receita bruta.
+> Devolução de venda de ==exercício anterior==: ==outras despesas operacionais==, na DRE do ano.
+> Não vai para lucros acumulados: não é erro nem mudança de política.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Deduções da Receita Bruta — Pegadinhas Clássicas de Prova]] — P2 - Contabilidade Avançada e de Custos.md:6538-6539
+
+> [!question]- 16/11/2026 · P2 - Contabilidade Avançada e de Custos · cálculo do resultado abrangente somou o aumento de capital (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Roteiro: parta do ==lucro líquido==, some/subtraia só os ==ORA== e o efeito fiscal deles.
+> Ignore capital, tesouraria e dividendos (sócios) e não some de novo o que já está no lucro.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado Abrangente (DRA); e]] — P2 - Contabilidade Avançada e de Custos.md:6998 e lupa 7058-7072
+
+> [!question]- 16/11/2026 · P2 - Contabilidade Avançada e de Custos · item extraordinário é proibido na DRE e nas notas (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Item extraordinário: ==proibido== na DRE ==e== nas notas (CPC 26).
+> Relevância autoriza ==rubricas adicionais e subtotais==, não o rótulo de extraordinário.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Confronto Estrutural: Lei 6.404/76 × CPC 26]] — P2 - Contabilidade Avançada e de Custos.md:6576 e 6666-6667 (CPC 26, itens 85 e 87)
+
+> [!question]- 16/11/2026 · P2 - Contabilidade Avançada e de Custos · reembolso: balanço não compensa, DRE pode compensar (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Reembolso de provisão: ==ativo separado==, só se ==praticamente certo==, limitado ao valor da provisão.
+> ==Balanço: nunca líquido==. ==DRE: pode ser líquida==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Onde | Pode compensar? |
+> > | --- | --- |
+> > | Balanço | Não: ativo separado |
+> > | DRE | Sim: despesa líquida do reembolso |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Reembolso por Terceiros ou Seguradora (itens 53 a 58)]] — P2 - Contabilidade Avançada e de Custos.md:4363-4368 e 4430-4431 (CPC 25, itens 53 e 54)
+
+> [!question]- 16/11/2026 · P2 - Contabilidade Avançada e de Custos · quem classifica por função é obrigado a divulgar a natureza (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Função ou natureza: ==os dois valem==.
+> Escolheu ==função==: ==deve== divulgar a ==natureza== (depreciação, amortização, benefícios a empregados).
+> O contrário não existe: natureza não obriga abrir função.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Métodos de Apresentação das Despesas Operacionais (CPC 26, itens 99 a 105)]] — P2 - Contabilidade Avançada e de Custos.md:6592 e 6669 (CPC 26, item 104)
+
+> [!question]- 16/11/2026 · P2 - Contabilidade Avançada e de Custos · vistoria obrigatória por lei não gera provisão (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Pergunta-chave: a empresa ==pode evitar o gasto== agindo no futuro? Se pode, ==não há provisão==.
+> Vistoria legal de aeronave, treinamento por lei nova, reestruturação não comunicada e perda operacional futura: ==sem provisão==.
+> Garantia de produto vendido: ==provisão== (evento passado = a venda).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Casos Peculiares e Exemplos Oficiais do Apêndice do CPC 25]] — P2 - Contabilidade Avançada e de Custos.md:4386-4393 e 4437 (CPC 25, Apêndice C, Exemplos 1 e 12)
+
+> [!question]- 16/11/2026 · P2 - Contabilidade Avançada e de Custos · atuarial nunca recicla; hedge de fluxo de caixa recicla (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> ORA que ==recicla==: conversão, hedge de fluxo de caixa, VJORA de ==dívida==.
+> ORA que ==nunca recicla==: ==atuarial== e ==ações== designadas a VJORA (vão direto para lucros acumulados na baixa).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Recicla para a DRE | Nunca recicla |
+> > | --- | --- |
+> > | Conversão no exterior | Atuarial (benefício definido) |
+> > | Hedge de fluxo de caixa | Ações designadas a VJORA |
+> > | VJORA de instrumento de dívida | |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Reclassificação (Reciclagem) para a DRE]] — P2 - Contabilidade Avançada e de Custos.md:7040-7046 (CPC 26, item 82A)
+
+> [!question]- 16/11/2026 · P2 - Contabilidade Avançada e de Custos · JCP é distribuição de lucro, fora da DRE (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> JCP = ==distribuição de lucros== (como dividendo): ==fora da DRE==.
+> Despesa, pelo CPC 00, exclui distribuições aos donos.
+> Na DFC, JCP pago segue os dividendos pagos (financiamento, ou operacional como alternativa).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Aspectos Teóricos e Divulgações Complementares]] — P2 - Contabilidade Avançada e de Custos.md:6641 e 6477
+
 ### 15/11
 
 > [!question]- 15/11/2026 · P2 - Contabilidade Avançada e de Custos · material incorporado sem medição por produto é indireto (reincidente) (análise enxuta do lote R1 da /revisao S1)

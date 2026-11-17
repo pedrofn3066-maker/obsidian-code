@@ -8,6 +8,23 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 16/11
+
+> [!question]- 16/11/2026 · P1 - Macro Economia · aumento de reservas vai a débito; exportação, a crédito (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> Reserva é o ==caixa do país==: entrou divisa (exportação), o caixa aumenta a ==débito== e a operação vai a ==crédito==. Importou, sai divisa: importação a débito, reservas caem a crédito.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Crédito | Débito |
+> > | --- | --- |
+> > | exportações | importações |
+> > | receitas | despesas |
+> > | redução de reservas | aumento de reservas |
+> > | aumento de obrigações | redução de obrigações |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Macro Economia#- Balanço de Pagamentos;]] — `MATERIAS/P1 - Macro Economia.md:396-401`
+
 ### 15/11
 
 > [!question]- 15/11/2026 · P1 - Macro Economia · inflação esperada maior desloca a OA para a esquerda (análise enxuta do lote R5 da /revisao simulado)

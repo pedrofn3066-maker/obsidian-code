@@ -3,7 +3,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 164.46197589032062
+    "scroll": 9.22507815890842
   },
   "Painel/Fila de revisão por tópico.md": {
     "expandedKeys": [
@@ -112,7 +112,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 0
+    "scroll": 23.058905406760502
   },
   "MATERIAS/MATERIAS.md": {
     "scroll": 10.155940594059405,
@@ -422,5 +422,48 @@
       "item-2-1"
     ],
     "scroll": 40.76456212515783
+  },
+  "Questoes/Cadernos/Direito Civil/2026-10-25 C01 DCIV (Ninja - FCC) - Guruja.md": {
+    "expandedKeys": []
+  },
+  "Questoes/Cadernos/Direito Civil/2026-11-08 DIREITO CIVIL - Bloco I - FCC (Fiscal 4.0) VINTEUM.md": {
+    "expandedKeys": [
+      "item-1-0",
+      "item-2-1",
+      "item-2-13"
+    ],
+    "scroll": 199.00243055555555
+  },
+  "Detalhes/Análise/02 - Previsão Bayesiana de Temas, Pesos e Valor Esperado (EV).md": {
+    "expandedKeys": [
+      "item-1-0",
+      "item-2-1",
+      "item-2-4",
+      "item-2-7",
+      "item-2-10"
+    ],
+    "scroll": 0
+  },
+  "Detalhes/Análise/04 - Correlação no Grafo, Dependência Local e Fadiga por Slot.md": {
+    "expandedKeys": [
+      "item-1-0",
+      "item-2-1",
+      "item-2-4",
+      "item-2-6",
+      "item-2-9",
+      "item-3-12"
+    ],
+    "scroll": 1.133988511827257
+  },
+  "MATERIAS/P2 - Direito Tributário.md": {
+    "expandedKeys": [
+      "item-1-0",
+      "item-1-4",
+      "item-1-30",
+      "item-1-51",
+      "item-1-81",
+      "item-1-122"
+    ],
+    "scroll": 69.0309206940407
   }
 }

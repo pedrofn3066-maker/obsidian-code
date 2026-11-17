@@ -8,6 +8,144 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 16/11
+
+> [!question]- 16/11/2026 · P2 - Direito Tributário · destinação importa nos finalísticos (análise enxuta do lote CD1 da /caderno)
+> **Explicação do Tutor:**
+> Natureza pelo fato gerador (art. 4º) vale como regra, mas ==contribuições especiais e empréstimo compulsório== são **finalísticos**: neles a destinação importa. A pergunta "segundo o CTN" e "segundo a CF/STF" muda a resposta.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Correntes sobre as espécies e o critério da base de cálculo]] — `MATERIAS/P2 - Direito Tributário.md:221` e `:227` · CTN, art. 4º, II
+
+> [!question]- 16/11/2026 · P2 - Direito Tributário · carnê não é serviço; uso facultativo de bem é preço (análise enxuta do lote CD1 da /caderno)
+> **Explicação do Tutor:**
+> Taxa só remunera ==poder de polícia== ou serviço ==específico e divisível== prestado ao contribuinte. Carnê, iluminação pública e limpeza de rua ficam de fora; uso facultativo de bem público e água por concessionária são **preço público**.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Cobrança | Natureza |
+> > | --- | --- |
+> > | uso facultativo de espaço público | preço público |
+> > | água/esgoto por concessionária | tarifa (Súm. STJ 407/412) |
+> > | emissão de carnê | taxa inconstitucional |
+> > | iluminação pública | não é taxa (SV 41) → COSIP |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Espécies de Tributos;]] — `MATERIAS/P2 - Direito Tributário.md:254`, `:264`, `:335`
+
+> [!question]- 16/11/2026 · P2 - Direito Tributário · exportação não incide, importação incide (análise enxuta do lote CD1 da /caderno)
+> **Explicação do Tutor:**
+> Regra do comércio exterior: ==exporta-se tributo zero, importa-se tributo cheio==. Contribuições sociais e CIDE **não incidem** na exportação e **incidem também** na importação (CF 149, § 2º).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)]] — `MATERIAS/P2 - Direito Tributário.md:549` e `:574-576` · CF, art. 149, § 2º, I e II
+
+> [!question]- 16/11/2026 · P2 - Direito Tributário · cobrança vinculada integra o conceito do art. 3º (análise enxuta do lote CD1 da /caderno)
+> **Explicação do Tutor:**
+> Pergunte: vinculado ==o quê==? Fato gerador (só taxa e contribuição de melhoria), destino (só finalísticos) ou cobrança (==todos==, art. 3º). "Todo tributo" só fecha com a cobrança.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Correntes sobre as espécies e o critério da base de cálculo]] — `MATERIAS/P2 - Direito Tributário.md:233` e `:209` · CTN, art. 3º
+
+> [!question]- 16/11/2026 · P2 - Direito Tributário · CIDE-combustíveis só reduz e restabelece (análise enxuta do lote CD1 da /caderno)
+> **Explicação do Tutor:**
+> Exceção à legalidade = ==alíquota, nunca base==. II, IE, IPI e IOF: altera nos limites da lei. CIDE-comb: ==reduz e restabelece==. ICMS-comb: ==convênio CONFAZ==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Tributo | O que o Executivo faz | Instrumento |
+> > | --- | --- | --- |
+> > | II, IE, IPI, IOF | altera alíquota nos limites da lei | ato do Executivo |
+> > | CIDE-combustíveis | reduz e restabelece | ato do Executivo |
+> > | ICMS-combustíveis | define alíquota | convênio CONFAZ |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Legalidade: exceções e atualização monetária]] — `MATERIAS/P2 - Direito Tributário.md:901` e `:907` · CF, arts. 153, § 1º, e 177, § 4º, I, "b"
+
+> [!question]- 16/11/2026 · P2 - Direito Tributário · só bens imóveis (análise enxuta do lote CD1 da /caderno)
+> **Explicação do Tutor:**
+> Dação ==só de imóvel==, na forma da lei. Móvel: proibido (ADI 1.917, ofensa à licitação). Serviço (*in labore*): não é tributo.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Os cinco elementos do art. 3º (detalhados)]] — `MATERIAS/P2 - Direito Tributário.md:107`, `:114` e `:118` · CTN, art. 156, XI
+
+> [!question]- 16/11/2026 · P2 - Direito Tributário · arrecadação vinculada não é fato gerador vinculado (análise enxuta do lote 1 da /aula)
+> **Explicação do Tutor:**
+> Empréstimo compulsório: ==arrecadação vinculada== (o dinheiro vai para a despesa que o justificou), mas o ==fato gerador é escolha do legislador==. Calamidade, guerra e investimento urgente são **situações autorizadoras**, não fato gerador. Não chame de "tributo vinculado" só porque o destino é vinculado.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Empréstimo compulsório | Vinculado? |
+> > | --- | --- |
+> > | fato gerador | depende do que a LC escolher (caso a caso) |
+> > | arrecadação | sim, à despesa que fundamentou (art. 148, p.u.) |
+> > | cobrança | sim, como todo tributo |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Classificações doutrinárias (o que a banca troca)]] — `MATERIAS/P2 - Direito Tributário.md:203`, `:295` e `:359` · pdf-md `1. Conceito de Tributo.md:805` (p. 74)
+
+> [!question]- 16/11/2026 · P2 - Direito Tributário · destino importa só nos finalísticos, não na taxa (análise enxuta do lote 3 da /aula)
+> **Explicação do Tutor:**
+> Destino da receita define a espécie ==só nos finalísticos== (contribuições especiais e empréstimo compulsório). Na taxa, "vinculada" quer dizer ==fato gerador vinculado== a uma atuação do Estado; o destino da receita continua irrelevante. Sempre pergunte: vinculado em quê?
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Espécie | Vinculada no fato gerador? | Destino define a espécie? |
+> > | --- | --- | --- |
+> > | imposto | não | não |
+> > | taxa | sim | não |
+> > | contribuição de melhoria | sim | não |
+> > | contribuições especiais | caso a caso | sim |
+> > | empréstimo compulsório | caso a caso | sim |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Correntes sobre as espécies e o critério da base de cálculo]] — `MATERIAS/P2 - Direito Tributário.md:204` e `:227` · pdf-md `1. Conceito de Tributo.md:232` (p. 23)
+
+> [!question]- 16/11/2026 · P2 - Direito Tributário · decreto não é norma complementar (análise enxuta do lote P4 da /slot S5)
+> **Explicação do Tutor:**
+> Art. 100: ==decreto não é norma complementar==, ele é complementado. O rol: atos normativos, decisões com ==eficácia normativa dada por lei==, ==práticas reiteradas== e convênios. Observá-las exclui ==penalidade, juros de mora e correção da base==, mas não o tributo.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Fontes da legislação tributária (arts. 96 a 100 do CTN)]] — `MATERIAS/P2 - Direito Tributário.md:1234` e `:1292` · CTN Guruja, p. 41
+
+> [!question]- 16/11/2026 · P2 - Direito Tributário · omissão da lei: 45 dias, não 30 (análise enxuta do lote P4 da /slot S5)
+> **Explicação do Tutor:**
+> Lei tributária sem vigência expressa: ==45 dias no País== (3 meses no exterior), pela LINDB. ==30 dias== é só das decisões administrativas com eficácia normativa; atos normativos valem na publicação. Noventena (90 dias) é eficácia, não vigência.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | O quê | Entra em vigor (salvo disposição em contrário) |
+> > | --- | --- |
+> > | lei omissa (LINDB) | 45 dias no País; 3 meses no exterior |
+> > | ato normativo administrativo | na publicação |
+> > | decisão administrativa com eficácia normativa | 30 dias após a publicação |
+> > | convênio | na data nele prevista |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Vigência, eficácia e art. 106]] — `MATERIAS/P2 - Direito Tributário.md:1390` e `:1217` · Resumo Legislação Tributária, p. 31–32
+
+> [!question]- 16/11/2026 · P2 - Direito Tributário · com tributo vinculado o teto é 60%, não 20% (análise enxuta do lote P4 da /slot S5)
+> **Explicação do Tutor:**
+> Multa isolada: a pergunta é ==tem tributo vinculado?== Sim: ==60%== do tributo (100% com agravantes). Não, só valor da operação: ==20%== da operação (30%). A sucessora responde também pela multa punitiva (Súmula 554).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Base da multa isolada | Teto | Com agravantes |
+> > | --- | --- | --- |
+> > | tributo ou crédito vinculado | 60% do tributo | 100% |
+> > | sem tributo, com valor da operação | 20% da operação | 30% |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]] — `MATERIAS/P2 - Direito Tributário.md:7697` e `:7662`
+
+> [!question]- 16/11/2026 · P2 - Direito Tributário · nem lei complementar redefine doação para ampliar o ITCMD (análise enxuta do lote P4 da /slot S5)
+> **Explicação do Tutor:**
+> Art. 110: conceito de direito privado que a CF usa para dar competência (doação, propriedade, mercadoria) ==não pode ser redefinido pela lei tributária==, ==nem por lei complementar==. Compra e venda inadimplida não vira doação para o ITCMD.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Interpretação e Integração da Legislação Tributária (arts. 107 a 112 do CTN);]] — `MATERIAS/P2 - Direito Tributário.md:1404` e `:1406` · caderno C05 DTRIB, Q10 (FCC SEFAZ-SP 2026)
+
+> [!question]- 16/11/2026 · P2 - Direito Tributário · tratado modifica a lei interna sem emenda constitucional (análise enxuta do lote P4 da /slot S5)
+> **Explicação do Tutor:**
+> Art. 98: tratado ==revoga ou modifica== a legislação tributária interna e ==a lei posterior deve observá-lo==. Paridade com ==lei ordinária== (não trata de matéria de LC), sem emenda constitucional; entra pelo rito com decreto legislativo.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Fontes da legislação tributária (arts. 96 a 100 do CTN)]] — `MATERIAS/P2 - Direito Tributário.md:1213`, `:1232` e `:1297` · CTN Guruja, p. 40–41
+
 ### 15/11
 
 > [!question]- 15/11/2026 · P2 - Direito Tributário · fraude: indisponibilidade além do ativo permanente (STJ) (análise enxuta do lote R6 da /revisao simulado)

@@ -29,6 +29,33 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 16/11
+
+> [!calendar]- 📅 16/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 16/11 08:03 · Direito Constitucional · Treino de intervenção estadual por provimento do TJ pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — sem controle da Assembleia; decreto só suspende o ato
+> > O Tribunal de Justiça dá provimento a representação para assegurar a observância de princípios da Constituição Estadual num Município. Sobre a intervenção que se segue, é **correto** afirmar:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">O decreto do Governador deve ser submetido à Assembleia Legislativa em 24 horas.</mark>
+> > (B) O Governador pode decretá-la de ofício, sem provocação, porque está em jogo princípio sensível.
+> > (C) O decreto nomeia interventor com plenos poderes, sem se limitar a suspender o ato impugnado.
+> > (D) <mark style="background:#affad1">Fica dispensada a apreciação pela Assembleia Legislativa, e o decreto se limita a suspender a execução do ato impugnado, se isso bastar para restabelecer a normalidade.</mark>
+> > (E) Contra o acórdão do TJ que defere a intervenção cabe recurso extraordinário ao STF.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Quando a intervenção nasce de ==decisão judicial== (TJ provê representação), o Legislativo não controla: ==dispensada a apreciação da Assembleia==, e o decreto ==limita-se a suspender o ato impugnado==, se bastar. **(A)** aplica o controle político das hipóteses espontâneas. **(E)** contraria a Súmula 637/STF.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente: aplicar o controle em 24 h a toda intervenção.
+> >
+> > > [!quote]- 📜 Texto literal — art. 36, § 3º, CF
+> > > Nos casos do art. 34, VI e VII, ou do art. 35, IV, dispensada a apreciação pelo Congresso Nacional ou pela Assembléia Legislativa, o decreto limitar-se-á a suspender a execução do ato impugnado, se essa medida bastar ao restabelecimento da normalidade.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#- Intervenção Federal e Estadual (arts. 34 a 36 da CF/1988);]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Constitucional.md:2486`, `:2494`, `:2525`
+
 ### 15/11
 
 > [!calendar]- 📅 15/11/2026 (2 dúvidas · clique para expandir)

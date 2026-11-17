@@ -4361,7 +4361,7 @@ O valor reconhecido como provisão deve ser a **melhor estimativa** do desembols
 Quando se espera que parte ou a totalidade do desembolso necessário para liquidar uma provisão seja reembolsada por terceiro (ex.: indenização coberta por contrato de seguro):
 
 - **Ativo separado (Regra de Ouro do Balanço):**
-  - O reembolso <mark>deve ser tratado como um ATIVO SEPARADO</mark>. É terminantemente **vedado deduzir o reembolso diretamente da conta de Provisão no Passivo** (obediência ao princípio da não compensação do CPC 26).
+  - O reembolso <mark>deve ser tratado como um ATIVO SEPARADO</mark>. É terminantemente **<mark style="background:rgba(255,0,0,0.25)">vedado deduzir o reembolso diretamente da conta de Provisão no Passivo</mark>** (obediência ao princípio da não compensação do CPC 26).
   - O reembolso só pode ser registrado no ativo se o seu recebimento for **praticamente certo** (caso a entidade liquide a obrigação).
 - **Teto do reembolso:** o valor do ativo reconhecido para o reembolso **não pode ultrapassar o valor da provisão**.
 - **Apresentação na Demonstração do Resultado (DRE):**
@@ -4387,7 +4387,7 @@ O Apêndice C do CPC 25 elenca situações práticas que são cobradas de forma 
    - Evento que gera obrigação: a **venda do produto** com garantia contratual ou implícita.
    - Tratamento: reconhece-se **Provisão para Garantias** no momento da venda pelo método do **Valor Esperado**.
 2. **Grandes Manutenções Periódicas / Vistorias Obrigatórias (Exemplos 11 e 12):**
-   - Casos: revisão trienal obrigatória de aeronaves, reformas quinquenais de revestimento de fornos industriais ou docagem a seco de navios, **mesmo quando exigidas por lei**.
+   - Casos: revisão trienal obrigatória de aeronaves, reformas quinquenais de revestimento de fornos industriais ou docagem a seco de navios, **<mark style="background:rgba(255,0,0,0.25)">mesmo quando exigidas por lei</mark>**.
    - ⚠️ **NÃO se constitui provisão!**
    - *Fundamento:* não há obrigação presente resultante de evento passado, pois a entidade pode evitar o desembolso futuro por suas ações futuras (ex.: vendendo a aeronave ou desativando o forno).
    - *Tratamento contábil:* o custo estimado dessas revisões é segregado e **depreciado separadamente por componentes** ao longo do intervalo entre revisões (CPC 27). Quando a reforma é realizada, o custo novo é capitalizado no Imobilizado.
@@ -6536,7 +6536,7 @@ Cada linha de dedução possui regras estritas reiteradamente exploradas em prov
    $$\text{Receita Bruta} = \text{Faturamento Bruto} - \text{IPI faturado}$$
 2. **Devolução de Vendas do Exercício × de Exercícios Anteriores:**
    - Devoluções ocorridas **no próprio exercício social** da venda $\rightarrow$ <mark>Dedução da Receita Bruta</mark>.
-   - ⚠️ Devoluções de vendas relativas a **exercícios anteriores** $\rightarrow$ classificadas como **Outras Despesas Operacionais** (não deduzem a receita bruta do ano corrente).
+   - ⚠️ Devoluções de vendas relativas a **exercícios anteriores** $\rightarrow$ classificadas como **<mark style="background:rgba(255,0,0,0.25)">Outras Despesas Operacionais</mark>** (não deduzem a receita bruta do ano corrente).
 3. **Abatimentos sobre Vendas:**
    - Reduções de preço concedidas ao comprador após a entrega das mercadorias, decorrentes de defeitos, avarias de transporte ou divergências de especificação.
    - ⚠️ Como o abatimento é formalizado **após a emissão da nota fiscal**, ele **NÃO reduz a base de cálculo** dos impostos já faturados (ICMS, IPI, PIS e COFINS).
@@ -6573,7 +6573,7 @@ Cada linha de dedução possui regras estritas reiteradamente exploradas em prov
 | **Receitas e Despesas Financeiras** | Apresenta em linha líquida ("despesas financeiras deduzidas das receitas") | **Segregação obrigatória**: exige apresentação em linhas separadas para Receitas Financeiras e Custos Financeiros (item 82) |
 | **Resultado de Equivalência Patrimonial** | Subconta dentro de despesas/receitas operacionais | Exige linha específica destacada para a "parcela dos resultados de empresas investidas reconhecida por MEP" |
 | **Operações Descontinuadas (CPC 31)** | Não disciplinava no texto original | Exige **valor único líquido de tributos** apresentado após as operações continuadas |
-| **Itens Extraordinários** | No passado previa "receitas e despesas não operacionais" | **Proibição expressa**: a entidade NÃO DEVE apresentar rubricas extraordinárias na DRE nem nas notas explicativas (item 87) |
+| **Itens Extraordinários** | No passado previa "receitas e despesas não operacionais" | **Proibição expressa**: a entidade <mark style="background:rgba(255,0,0,0.25)">NÃO DEVE apresentar rubricas extraordinárias</mark> na DRE nem nas notas explicativas (item 87) |
 | **Classificação das Despesas Operacionais** | Fixada por função (vendas, administrativas, financeiras) | Permite escolha entre o **Método da Natureza** e o **Método da Função** (itens 99 a 105) |
 
 ---
@@ -6589,7 +6589,7 @@ O CPC 26 concede à entidade a faculdade de classificar suas despesas operaciona
 2. **Método da Função da Despesa ou "Custo das Vendas" (item 103):**
    - As despesas são classificadas de acordo com a sua função como parte do custo das vendas, das despesas de distribuição/vendas ou das despesas administrativas.
    - *Vantagem:* oferece informação mais relevante aos usuários e analistas sobre a margem bruta da operação.
-   - ⚠️ **Regra mandatória do item 104:** a entidade que escolher classificar as despesas pela função **É OBRIGADA a divulgar informação adicional sobre a natureza das despesas** (incluindo despesas de depreciação, amortização e gastos com benefícios a empregados) em Notas Explicativas.
+   - ⚠️ **Regra mandatória do item 104:** a entidade que escolher classificar as despesas pela função **<mark style="background:rgba(255,0,0,0.25)">É OBRIGADA a divulgar informação adicional sobre a natureza das despesas</mark>** (incluindo despesas de depreciação, amortização e gastos com benefícios a empregados) em Notas Explicativas.
 
 > [!tip]- Lupa: Método da Função × Método da Natureza da Despesa (CPC 26)
 > **A ideia em uma frase:** Se a DRE agrupa as despesas por sua função (CMV, Vendas, Administrativas), a empresa é obrigada a abrir a natureza dos gastos (salários, depreciações) em notas explicativas; se agrupar por natureza na própria DRE, essa nota não é exigida.
@@ -6638,7 +6638,7 @@ O CPC 26 concede à entidade a faculdade de classificar suas despesas operaciona
 ### Aspectos Teóricos e Divulgações Complementares
 
 - **DRE e DRA são sempre apresentadas separadamente** no Brasil — nunca combinadas em demonstração única.
-- **JCP (Juros sobre Capital Próprio):** tratados societariamente como **distribuição de lucros** (equivalente a dividendos) — **não entram na DRE**.
+- **JCP (Juros sobre Capital Próprio):** tratados societariamente como **distribuição de lucros** (equivalente a dividendos) — **<mark style="background:rgba(255,0,0,0.25)">não entram na DRE</mark>**.
 - **Lucro Líquido por Ação:** a DRE deve divulgar o montante do lucro ou prejuízo líquido por ação do capital social (art. 187, VII e CPC 26).
 
 > [!quote]- Texto literal: Arts. 187 e 189 da Lei 6.404/76 (LDI Contabilidade Aula 17, p. 6-7, 39-42)
@@ -6989,7 +6989,7 @@ Demonstração contábil que evidencia a evolução e a destinação da conta **
 Demonstração contábil introduzida no Brasil pelo CPC 26 (convergência às normas internacionais IAS 1) que apresenta a variação total do patrimônio líquido decorrente de receitas e despesas reconhecidas no período, distinguindo o resultado que transitou pela DRE do resultado reconhecido diretamente no PL (CPC 26 (R1), itens 7 e 10A).
 
 **Conceito Fundamental de Resultado Abrangente (CPC 26, item 7):**
-> **Resultado abrangente** é a mutação que ocorre no patrimônio líquido durante um período que resulta de transações e outros eventos que **não sejam derivados de transações com os sócios na sua qualidade de proprietários**.
+> **Resultado abrangente** é a mutação que ocorre no patrimônio líquido durante um período que resulta de transações e outros eventos que **<mark style="background:rgba(255,0,0,0.25)">não sejam derivados de transações com os sócios na sua qualidade de proprietários</mark>**.
 
 Portanto, toda a mutação do PL no exercício divide-se em apenas dois grandes blocos:
 1. **Transações de capital com os sócios:** integralização de capital, custos de emissão de ações, compra/venda de ações em tesouraria e distribuição de dividendos/JCP.
@@ -7042,7 +7042,7 @@ O CPC 26 classifica os ORA em dois grupos com base na possibilidade de futura tr
   - Ganhos e perdas de conversão de operações no exterior (na baixa ou alienação do investimento);
   - Hedge de fluxo de caixa (quando o fluxo previsto afetar o resultado).
 - **Itens que NUNCA serão reclassificados para a DRE:**
-  - Ganhos e perdas atuariais em planos de benefícios definidos (CPC 33);
+  - <mark style="background:rgba(255,0,0,0.25)">Ganhos e perdas atuariais em planos de benefícios definidos</mark> (CPC 33);
   - Investimentos em instrumentos patrimoniais (ações) designados ao VJORA (CPC 48) — seus dividendos vão para a DRE, mas a variação de valor justo acumulada no AAP é reclassificada na alienação diretamente para Lucros/Prejuízos Acumulados.
 
 > [!quote]- Texto literal: CPC 26 (R1), Itens 7, 10A, 10B e 82A

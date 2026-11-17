@@ -16,5 +16,6 @@
   "obsidian-quiet-outline",
   "obsidian-style-settings",
   "obsidian-tasks-plugin",
-  "templater-obsidian"
+  "templater-obsidian",
+  "obsidian-shellcommands"
 ]

@@ -16,6 +16,95 @@ tags:
 
 ### Novembro 2026
 
+> [!calendar]- 📅 16/11/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P1 - Macro Economia|P1 - Macro Economia]]
+>   * **Assunto:** aumento de reservas vai a débito; exportação, a crédito (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
+>   * **Assunto:** iniciado no País: fornecimento no início; carga do exterior: no término (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
+>   * **Assunto:** excedente vai ao contribuinte em até 3 dias úteis (lote P4 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta).
+>   * **Assunto:** é faculdade do regime regular, não obrigação (lote P4 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta).
+>   * **Assunto:** ao responsável aplicam-se as regras do contribuinte (lote P4 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Auditoria|P1 - Auditoria]]
+>   * **Assunto:** vouching vai do registro ao documento e testa existência (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta).
+>   * **Assunto:** saldo credor vem de venda recebida e não escriturada (lote R4 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]
+>   * **Assunto:** serviço comum 10, especial 25 dias úteis (menor preço) (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Constitucional|P1 - Direito Constitucional]]
+>   * **Assunto:** sem controle da Assembleia; decreto só suspende o ato (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta).
+> * **Matéria:** [[Claude - P2 - CASP|P2 - CASP]]
+>   * **Assunto:** saldo = inscritos − pagos − cancelados; liquidado não sai (lote R2 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
+>   * **Assunto:** destinação importa nos finalísticos (lote CD1 da /caderno).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta).
+>   * **Assunto:** carnê não é serviço; uso facultativo de bem é preço (lote CD1 da /caderno).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+>   * **Assunto:** exportação não incide, importação incide (lote CD1 da /caderno).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta).
+>   * **Assunto:** cobrança vinculada integra o conceito do art. 3º (lote CD1 da /caderno).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta).
+>   * **Assunto:** CIDE-combustíveis só reduz e restabelece (lote CD1 da /caderno).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+>   * **Assunto:** só bens imóveis (lote CD1 da /caderno).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta).
+>   * **Assunto:** arrecadação vinculada não é fato gerador vinculado (lote 1 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+>   * **Assunto:** destino importa só nos finalísticos, não na taxa (lote 3 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+>   * **Assunto:** decreto não é norma complementar (lote P4 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta).
+>   * **Assunto:** omissão da lei: 45 dias, não 30 (lote P4 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+>   * **Assunto:** com tributo vinculado o teto é 60%, não 20% (lote P4 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+>   * **Assunto:** nem lei complementar redefine doação para ampliar o ITCMD (lote P4 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta).
+>   * **Assunto:** tratado modifica a lei interna sem emenda constitucional (lote P4 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
+>   * **Assunto:** estoque → PPI: diferença no resultado; PPI → uso próprio: custo atribuído (lote R3 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** integralização de capital não é resultado abrangente (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+>   * **Assunto:** devolução de venda de exercício anterior vai para outras despesas operacionais (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+>   * **Assunto:** cálculo do resultado abrangente somou o aumento de capital (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+>   * **Assunto:** item extraordinário é proibido na DRE e nas notas (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+>   * **Assunto:** reembolso: balanço não compensa, DRE pode compensar (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** quem classifica por função é obrigado a divulgar a natureza (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+>   * **Assunto:** vistoria obrigatória por lei não gera provisão (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+>   * **Assunto:** atuarial nunca recicla; hedge de fluxo de caixa recicla (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** JCP é distribuição de lucro, fora da DRE (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** veículo antigo: mais de 20 anos (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** alienação fiduciária: devedor é contribuinte (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** HC e HD sem taxa (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** moto 2%, caminhão e ônibus 1% (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** sucessor e meeiro: pessoal, até a partilha, limitado (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** ME e microprodutor rural isentos; licenciamento isento (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+
 > [!calendar]- 📅 15/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
 >   * **Assunto:** ICMS transporte: momento e local são ambos o início (lote R1 da /revisao S1).

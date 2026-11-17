@@ -37,6 +37,43 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 16/11
+
+> [!calendar]- 📅 16/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 16/11 08:03 · Direito Administrativo · Treino de prazos mínimos de propostas pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — serviço comum 10, especial 25 dias úteis (menor preço)
+> > Pela Lei 14.133/2021, os prazos mínimos para apresentar propostas, contados da divulgação do edital, num pregão de serviço **comum** por menor preço e numa licitação de serviço **especial** também por menor preço, são, respectivamente, de:
+> >
+> > (A) <mark style="background:#affad1">10 e 25 dias úteis.</mark>
+> > (B) 8 e 15 dias úteis.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">10 e 35 dias úteis.</mark>
+> > (D) 15 e 25 dias úteis.
+> > (E) 25 e 60 dias úteis.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Serviços por menor preço ou maior desconto: ==comum <span class="g-prazo">10 dias úteis</span>==, ==especial <span class="g-prazo">25 dias úteis</span>==. O 35 da **(C)** é de semi-integrada, técnica e preço ou melhor técnica; 8 e 15 são de bens.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Objeto/critério | Prazo |
+> > > | --- | --- |
+> > > | bens, menor preço | 8 |
+> > > | serviço comum, menor preço | 10 |
+> > > | serviço especial, menor preço | 25 |
+> > > | semi-integrada / técnica e preço / melhor técnica | 35 |
+> > > | contratação integrada | 60 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente: trocar o 25 (especial) pelo 35 (técnica e preço / semi-integrada).
+> >
+> > > [!quote]- 📜 Texto literal — art. 55, II, a e b, Lei 14.133/2021
+> > > a) 10 (dez) dias úteis, quando adotados os critérios de julgamento de menor preço ou de maior desconto, no caso de serviços comuns e de obras e serviços comuns de engenharia;
+> > > b) 25 (vinte e cinco) dias úteis, quando adotados os critérios de julgamento de menor preço ou de maior desconto, no caso de serviços especiais e de obras e serviços especiais de engenharia;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Julgamento, habilitação e encerramento (arts. 55 a 71)]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Administrativo.md:3301-3311`
+
 ### 15/11
 
 > [!calendar]- 📅 15/11/2026 (1 dúvida · clique para expandir)

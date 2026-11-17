@@ -8,6 +8,43 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 16/11
+
+> [!question]- 16/11/2026 · P2 - Reforma Tributária · iniciado no País: fornecimento no início; carga do exterior: no término (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> Momento do IBS/CBS segue o ICMS: ==início==. Só a ==carga vinda do exterior== desloca para o ==término==. No local, o IBS separa: passageiro no início, ==carga na entrega== (destino).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | ICMS (RS) | IBS/CBS |
+> > | --- | --- | --- |
+> > | Momento | início da prestação | iniciado no País: início; carga do exterior: término |
+> > | Local passageiros | onde tem início | início |
+> > | Local carga | onde tem início | entrega ao destinatário |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Momento de ocorrência do fato gerador (art. 10)]] — `MATERIAS/P2 - Reforma Tributária.md:1214` e `:1263-1264` · `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:970`
+
+> [!question]- 16/11/2026 · P2 - Reforma Tributária · excedente vai ao contribuinte em até 3 dias úteis (análise enxuta do lote P4 da /slot S5)
+> **Explicação do Tutor:**
+> No recolhimento pelo adquirente (art. 36, § 3º), o valor ==só quita débitos ainda não extintos das respectivas operações==; o ==excedente vai ao contribuinte em até 3 dias úteis==. Nunca vira crédito do adquirente nem fica retido para o período seguinte.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)]] — `MATERIAS/P2 - Reforma Tributária.md:1559` · Resumo LC 214 Tít. I, p. 51–52 (art. 36, § 3º)
+
+> [!question]- 16/11/2026 · P2 - Reforma Tributária · é faculdade do regime regular, não obrigação (análise enxuta do lote P4 da /slot S5)
+> **Explicação do Tutor:**
+> Art. 36: o adquirente ==do regime regular== ==pode== pagar IBS/CBS quando o pagamento ao fornecedor ==não permite a segregação==. É faculdade, exercida ==exclusivamente pelo recolhimento== (sem comunicação nem declaração).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)]] — `MATERIAS/P2 - Reforma Tributária.md:1559` · Resumo LC 214 Tít. I, p. 51–52 (art. 36, caput e § 1º)
+
+> [!question]- 16/11/2026 · P2 - Reforma Tributária · ao responsável aplicam-se as regras do contribuinte (análise enxuta do lote P4 da /slot S5)
+> **Explicação do Tutor:**
+> Art. 37: quem a LC faz ==responsável== paga IBS/CBS pelas ==regras de pagamento do contribuinte==, ==no que couber==. Art. 36: o adquirente do regime regular pode pagar quando o instrumento ==não permite a segregação==.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)]] — `MATERIAS/P2 - Reforma Tributária.md:1560` · Resumo LC 214 Tít. I, p. 52 (art. 37)
+
 ### 15/11
 
 > [!question]- 15/11/2026 · P2 - Reforma Tributária · IBS/CBS carga: local é a entrega ao destinatário (reincidente) (análise enxuta do lote R1 da /revisao S1)

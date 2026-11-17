@@ -8,6 +8,28 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 16/11
+
+> [!question]- 16/11/2026 · P1 - Auditoria · vouching vai do registro ao documento e testa existência (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> ==Vouching==: registro → documento, ==existência==. ==Rastreamento==: documento → registro, ==integridade==. Direção e asserção andam juntas.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#Rastreamento × vouching]] — `MATERIAS/P1 - Auditoria.md:856-857`
+
+> [!question]- 16/11/2026 · P1 - Auditoria · saldo credor vem de venda recebida e não escriturada (análise enxuta do lote R4 da /revisao S1)
+> **Explicação do Tutor:**
+> Caixa ==credor== = faltou ==entrada== no livro: venda recebida sem escrituração. Daí a ==presunção legal de omissão de receitas==. Pagamento não registrado ==infla== o caixa (e gera passivo fictício).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Fato não registrado | Efeito no caixa contábil |
+> > | --- | --- |
+> > | entrada (venda recebida) | fica menor → pode ficar credor |
+> > | saída (pagamento) | fica maior → passivo fictício |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)]] — `MATERIAS/P1 - Auditoria.md:906` e `:929`
+
 ### 15/11
 
 > [!question]- 15/11/2026 · P1 - Auditoria · Fornecedores: subavaliação, do documento ao razão (análise enxuta do lote 1 da /aula)

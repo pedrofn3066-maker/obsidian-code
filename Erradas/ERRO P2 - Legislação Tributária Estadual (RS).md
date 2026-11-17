@@ -33,6 +33,126 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 16/11
+
+> [!calendar]- 📅 16/11/2026 (6 dúvidas · clique para expandir)
+> > [!question]- 16/11 12:19 · LTE-RS · Treino de isenções do IPVA pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — veículo antigo: mais de 20 anos
+> > Sobre as isenções do IPVA no RS, assinale a correta.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">São isentos os veículos fabricados há mais de 10 anos.</mark>
+> > (B) Na isenção do veículo antigo, conta-se o ano de fabricação mesmo que a carroceria tenha sido substancialmente alterada.
+> > (C) O táxi é isento qualquer que seja o titular, seja ele permissionário ou não.
+> > (D) <mark style="background:#affad1">São isentos os veículos fabricados há mais de 20 anos; com carroceria substancialmente alterada, os 20 anos contam do ano da alteração.</mark>
+> > (E) Os veículos das associações de bombeiros voluntários são isentos qualquer que seja o uso.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A isenção do veículo antigo no IPVA gaúcho exige ==mais de <span class="g-num">20 anos</span>== de fabricação, não 10. Se a carroceria foi substancialmente alterada (buggy, motor-casa, cabine dupla), os 20 anos contam ==do ano da alteração==. A marcada (A) trocou o número de anos.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC troca o número de anos (10, 15, 20) e a data de partida da contagem.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.115/85 e Decreto 32.144/85: isenções (art. 4º)]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9708 · Lei 8.115/85, art. 4º, IV e § 4º; Dec. 32.144/85, art. 4º, §§ 3º e 8º
+>
+> > [!question]- 16/11 12:19 · LTE-RS · Treino de contribuinte do IPVA pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — alienação fiduciária: devedor é contribuinte
+> > Quanto ao IPVA de um veículo em alienação fiduciária em garantia no RS, assinale a correta.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">O contribuinte é o credor fiduciário, e o devedor responde supletivamente.</mark>
+> > (B) <mark style="background:#affad1">O contribuinte é o devedor fiduciante ou possuidor direto, e o credor fiduciário responde supletivamente.</mark>
+> > (C) Credor e devedor são contribuintes solidários, em partes iguais.
+> > (D) O alienante responde solidariamente até a entrega física do veículo ao adquirente.
+> > (E) O arrematante em leilão judicial responde solidariamente pelos débitos dos proprietários anteriores.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Quem usa o carro paga: na alienação fiduciária, o contribuinte é o ==devedor fiduciante ou possuidor direto==; o banco (credor fiduciário ou possuidor indireto) responde só ==<span class="g-cond">supletivamente</span>==. A marcada (A) inverteu os papéis. D erra porque o alienante é solidário até o registro da comunicação no órgão de trânsito; E erra porque o leilão judicial afasta a responsabilidade do adquirente.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.115/85 e Decreto 32.144/85: contribuinte, responsável e inscrição]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9832 e 9835 · Lei 8.115/85, arts. 5º, § 1º, e 7º, I
+>
+> > [!question]- 16/11 12:19 · LTE-RS · Treino de taxa judiciária (Lei 14.634/2014) pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — HC e HD sem taxa
+> > Taxa judiciária (Lei 14.634/2014). Assinale a correta.
+> >
+> > (A) A desistência da ação, em qualquer fase, dá direito à restituição da taxa paga.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">As entidades fiscalizadoras do exercício profissional são isentas.</mark>
+> > (C) Admite-se a cobrança por analogia ou paridade quando o serviço não estiver previsto.
+> > (D) <mark style="background:#affad1">A taxa não é devida nos processos de habeas corpus e de habeas data.</mark>
+> > (E) A remuneração do perito e do avaliador integra a taxa.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A taxa judiciária gaúcha ==não é devida em habeas corpus e habeas data== (e há isenção nos processos de alimentos). A marcada (B) é o contrário da lei: a isenção dos entes públicos ==<span class="g-cond">não alcança</span> as entidades fiscalizadoras do exercício profissional==. A erra (desistência não dá restituição, salvo recolhimento a maior ou distribuição cancelada antes da citação); C erra (vedada a analogia); E erra (perito e avaliador são despesas, não taxa).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC põe os conselhos profissionais junto com os entes públicos isentos.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 14.634/2014]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:10845 e o parágrafo final do art. 5º · Lei 14.634/2014, arts. 2º, 5º, 6º e 9º
+>
+> > [!question]- 16/11 12:19 · LTE-RS · Treino de alíquotas do IPVA pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — moto 2%, caminhão e ônibus 1%
+> > Quanto às alíquotas do IPVA no RS, assinale a correta.
+> >
+> > (A) Aeronave e embarcação de lazer, esporte ou corrida: 2%.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Caminhão e ônibus: 2%.</mark>
+> > (C) Automóvel de empresa locadora, usado na locação a terceiros: 3%.
+> > (D) Automóvel e camioneta: 2%.
+> > (E) <mark style="background:#affad1">Motocicleta, motoneta, triciclo e quadriciclo: 2%.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A escada é por tipo de veículo: ==<span class="g-num">3%</span> automóvel, camioneta, motor-casa e aeronave ou embarcação de lazer==; ==<span class="g-num">2%</span> moto, motoneta, triciclo, quadriciclo e aeronave ou embarcação que não é de lazer==; ==<span class="g-num">1%</span> caminhão, caminhão-trator, ônibus, microônibus e locadora==. A marcada (B) subiu caminhão e ônibus para 2%: eles estão na faixa de 1%.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.115/85 e Decreto 32.144/85: base de cálculo, alíquotas, imposto devido e descontos]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9914 · Lei 8.115/85, art. 9º; Dec. 32.144/85, art. 11
+>
+> > [!question]- 16/11 12:19 · LTE-RS · Treino de responsáveis do ITCD pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — sucessor e meeiro: pessoal, até a partilha, limitado
+> > Pelo ITCD devido pelo de cujus, o sucessor a qualquer título e o cônjuge meeiro respondem:
+> >
+> > (A) solidariamente e sem limite de valor, até o trânsito em julgado da partilha.
+> > (B) pessoalmente e sem limite, até a abertura da sucessão.
+> > (C) <mark style="background:#affad1">pessoalmente, até a partilha ou adjudicação, limitados ao quinhão, ao legado ou à meação.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">subsidiariamente, só se for impossível exigir o imposto do espólio, limitados ao monte-mor.</mark>
+> > (E) pessoalmente, até a partilha, limitados ao valor total do monte-mor.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Sucessor e meeiro são ==responsáveis pessoais==, ==<span class="g-prazo">até a partilha ou adjudicação</span>== e ==limitados ao quinhão, legado ou meação== de cada um. A marcada (D) misturou com a responsabilidade dos pais, tutores e inventariante, que é a solidária "quando impossível exigir do contribuinte"; e o limite não é o monte-mor inteiro. O espólio responde até a abertura da sucessão (B usa esse marco errado para o sucessor).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente de troca entre art. 9º (pessoal) e art. 11 (solidário se impossível exigir).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- ITCD: contribuinte e responsável]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6854 · Lei 8.821/89, art. 9º, I; contraste com o art. 11
+>
+> > [!question]- 16/11 12:19 · LTE-RS · Treino de isenções da Lei 8.109/85 pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — ME e microprodutor rural isentos; licenciamento isento
+> > Na Lei 8.109/85, assinale a correta.
+> >
+> > (A) Os optantes do Simples Nacional são isentos de todas as taxas da Tabela.
+> > (B) A 2ª via da CNH é isenta em qualquer extravio, independentemente de registro policial.
+> > (C) <mark style="background:#affad1">Microempresas e microprodutores rurais são isentos, provando essa condição por documento do órgão estadual competente.</mark>
+> > (D) Os títulos de terras devolutas são isentos para qualquer adquirente.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">O licenciamento de veículo está sujeito à taxa, sem isenção.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A Lei 8.109/85 isenta ==microempresas e microprodutores rurais==, com prova por ==documento do órgão estadual competente==. A marcada (E) erra porque o ==licenciamento de veículo é isento== (inciso XIV). A erra (o Simples só tem isenção no item 10 do Título VI); B erra (a 2ª via só é isenta em ==<span class="g-cond">roubo com registro policial</span>==); D erra (terras devolutas só para quem declarar estado de pobreza).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.109/85: isenções (art. 3º)]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:10505 e o bloco Trânsito e veículos logo abaixo · Lei 8.109/85, art. 3º, XII, XIV, XIX, XXIX, XXXII e § 1º, b
+
 ### 15/11
 
 > [!calendar]- 📅 15/11/2026 (2 dúvidas · clique para expandir)

@@ -8,6 +8,23 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 16/11
+
+> [!question]- 16/11/2026 · P2 - CASP · saldo = inscritos − pagos − cancelados; liquidado não sai (análise enxuta do lote R2 da /revisao S1)
+> **Explicação do Tutor:**
+> Saldo de RP não processados = ==(a + b) − pagos − cancelados==. O ==liquidado não sai== do saldo: liquidar não é pagar.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Coluna | Entra no saldo? |
+> > | --- | --- |
+> > | inscritos (a + b) | soma |
+> > | liquidados (c) | não mexe |
+> > | pagos (d) | subtrai |
+> > | cancelados (e) | subtrai |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#Restos a pagar — os dois quadros]] — `MATERIAS/P2 - CASP.md:2467` e `:2477`
+
 ### 15/11
 
 > [!question]- 15/11/2026 · P2 - CASP · depois da perda, depreciação recalculada sobre o valor revisado (reincidente) (análise enxuta do lote R2 da /revisao S1)

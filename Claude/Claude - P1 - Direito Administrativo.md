@@ -8,6 +8,24 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 16/11
+
+> [!question]- 16/11/2026 · P1 - Direito Administrativo · serviço comum 10, especial 25 dias úteis (menor preço) (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> Menor preço em serviço: ==comum 10==, ==especial 25==. O ==35== é técnica (técnica e preço, melhor técnica) e semi-integrada; ==60== é integrada.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Objeto/critério | Prazo |
+> > | --- | --- |
+> > | bens, menor preço | 8 |
+> > | serviço comum, menor preço | 10 |
+> > | serviço especial, menor preço | 25 |
+> > | semi-integrada / técnica e preço / melhor técnica | 35 |
+> > | contratação integrada | 60 |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Administrativo#Julgamento, habilitação e encerramento (arts. 55 a 71)]] — `MATERIAS/P1 - Direito Administrativo.md:3301-3311`
+
 ### 15/11
 
 > [!question]- 15/11/2026 · P1 - Direito Administrativo · prazos mínimos de propostas em dias úteis (análise enxuta do lote R4 da /revisao simulado)

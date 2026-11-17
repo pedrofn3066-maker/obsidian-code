@@ -66,6 +66,339 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 16/11
+
+> [!calendar]- 📅 16/11/2026 (13 dúvidas · clique para expandir)
+> > [!question]- 16/11 08:43 · Direito Tributário · Treino de natureza jurídica dos tributos pela /caderno (estilo FCC, item ilustrativo, sem lastro de prova) — destinação importa nos finalísticos
+> > A destinação legal do produto da arrecadação é relevante para identificar a natureza jurídica:
+> >
+> > (A) <mark style="background:#affad1">das contribuições especiais e dos empréstimos compulsórios.</mark>
+> > (B) dos impostos e das taxas.
+> > (C) das taxas e das contribuições de melhoria.
+> > (D) dos impostos e dos empréstimos compulsórios.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">de nenhuma espécie, conforme o CTN.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O art. 4º do CTN diz que a destinação é irrelevante, mas foi ==parcialmente não recepcionado==: nos tributos **finalísticos** (contribuições especiais e empréstimo compulsório) a CF afetou a arrecadação a um fim, e a destinação passa a qualificar a espécie. **(E)** é a leitura literal do CTN, que a CF/88 superou para essas duas espécies.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Alternativa que repete o CTN literal ("nenhuma espécie") contra a leitura da CF/88.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Correntes sobre as espécies e o critério da base de cálculo]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:221` e `:227` · CTN, art. 4º, II
+>
+> > [!question]- 16/11 08:43 · Direito Tributário · Treino de taxa × preço público pela /caderno (estilo FCC, item ilustrativo, sem lastro de prova) — carnê não é serviço; uso facultativo de bem é preço
+> > É **correto** afirmar:
+> >
+> > (A) a tarifa de água cobrada por concessionária, por faixas de consumo, tem natureza de taxa.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">a emissão de carnê do IPTU pode ser remunerada por taxa de serviço.</mark>
+> > (C) taxa e preço público são ambos facultativos e dependem de autorização orçamentária.
+> > (D) a iluminação pública pode ser remunerada por taxa, desde que haja medição individual.
+> > (E) <mark style="background:#affad1">a remuneração pelo uso facultativo de espaço público por restaurante, mediante autorização, é preço público, sem natureza tributária.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O uso ==facultativo== de bem público, mediante autorização, é **preço público**: falta a compulsoriedade (Súm. STF 545). **(B)** erra porque emitir carnê ==não é serviço prestado ao contribuinte==, é atividade de arrecadação no interesse do Fisco: taxa de carnê é inconstitucional (RE 789.218). Reincidência do tema de 05/10.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Cobrança | Natureza |
+> > > | --- | --- |
+> > > | uso facultativo de espaço público | preço público |
+> > > | água/esgoto por concessionária | tarifa (Súm. STJ 407/412) |
+> > > | emissão de carnê | taxa inconstitucional |
+> > > | iluminação pública | não é taxa (SV 41) → COSIP |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (05/10): a FCC esconde o preço público entre taxas inconstitucionais conhecidas.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Espécies de Tributos;]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:254`, `:264`, `:335`
+>
+> > [!question]- 16/11 08:43 · Direito Tributário · Treino de contribuições do art. 149 pela /caderno (estilo FCC, item ilustrativo, sem lastro de prova) — exportação não incide, importação incide
+> > As contribuições sociais e de intervenção no domínio econômico de competência da União:
+> >
+> > (A) incidem sobre as receitas de exportação e não incidem na importação.
+> > (B) incidem sobre as receitas de exportação e também na importação.
+> > (C) <mark style="background:#affad1">não incidem sobre as receitas de exportação e incidem também na importação de produtos estrangeiros ou serviços.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">não incidem nem na exportação nem na importação.</mark>
+> > (E) podem ser instituídas pelos Estados, quando destinadas à seguridade.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A CF ==desonera a exportação== e ==alcança a importação==: as contribuições sociais e a CIDE não incidem sobre receitas de exportação e incidem também sobre a importação de produtos estrangeiros ou serviços. **(D)** acerta a exportação e erra a importação. Reincidência do tema de 22/09 (CIDE e art. 149, § 2º).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (22/09): a banca nega a incidência na importação.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:549` e `:574-576` · CF, art. 149, § 2º, I e II
+>
+> > [!question]- 16/11 08:43 · Direito Tributário · Treino de três sentidos de vinculado pela /caderno (estilo FCC, item ilustrativo, sem lastro de prova) — cobrança vinculada integra o conceito do art. 3º
+> > Diz-se que a **cobrança** de todo tributo é vinculada. Nesse sentido, "vinculado" refere-se:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">ao fato gerador, que depende de atividade estatal relativa ao contribuinte.</mark>
+> > (B) ao destino do produto arrecadado, afetado a um fim.
+> > (C) à repartição da receita entre os entes.
+> > (D) <mark style="background:#affad1">à atividade administrativa de cobrança, que integra o próprio conceito de tributo.</mark>
+> > (E) à possibilidade de o Executivo alterar alíquotas.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > "Vinculado" tem três sentidos: o ==fato gerador== vinculado (taxa, contribuição de melhoria), a ==arrecadação vinculada== (finalísticos) e a ==cobrança vinculada==, que vale para **todo** tributo porque o art. 3º exige atividade administrativa plenamente vinculada. **(A)** descreve o tributo vinculado, que não é todo tributo (o imposto não é).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A palavra "todo" elimina o sentido de fato gerador, porque o imposto não é vinculado.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Correntes sobre as espécies e o critério da base de cálculo]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:233` e `:209` · CTN, art. 3º
+>
+> > [!question]- 16/11 08:43 · Direito Tributário · Treino de exceções à legalidade pela /caderno (estilo FCC, item ilustrativo, sem lastro de prova) — CIDE-combustíveis só reduz e restabelece
+> > Quanto às exceções ao princípio da legalidade, é **correto**:
+> >
+> > (A) o Executivo pode alterar a base de cálculo do imposto de importação, nos limites da lei.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">a CIDE-combustíveis pode ter a alíquota majorada por ato do Executivo.</mark>
+> > (C) as alíquotas do ICMS-combustíveis podem ser fixadas por decreto estadual.
+> > (D) o imposto sobre grandes fortunas pode ter a alíquota alterada por decreto.
+> > (E) <mark style="background:#affad1">o Executivo pode alterar as alíquotas de II, IE, IPI e IOF, atendidos os limites da lei, mas não a base de cálculo.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > As exceções à legalidade mexem ==só na alíquota==. Na CIDE-combustíveis o Executivo pode <span class="g-cond">reduzir e restabelecer</span>, ==não majorar== acima do que a lei fixou; por isso **(B)** erra. ICMS-combustíveis é por ==convênio== (não decreto) e o II não tem a base alterada pelo Executivo. Reincidência do tema de 08/10.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Tributo | O que o Executivo faz | Instrumento |
+> > > | --- | --- | --- |
+> > > | II, IE, IPI, IOF | altera alíquota nos limites da lei | ato do Executivo |
+> > > | CIDE-combustíveis | reduz e restabelece | ato do Executivo |
+> > > | ICMS-combustíveis | define alíquota | convênio CONFAZ |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (08/10): a FCC troca "reduzir e restabelecer" por "majorar".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Legalidade: exceções e atualização monetária]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:901` e `:907` · CF, arts. 153, § 1º, e 177, § 4º, I, "b"
+>
+> > [!question]- 16/11 08:43 · Direito Tributário · Treino de dação em pagamento pela /caderno (estilo FCC, item ilustrativo, sem lastro de prova) — só bens imóveis
+> > Sobre a prestação pecuniária e a dação em pagamento:
+> >
+> > (A) admite-se a dação em bens móveis, na forma da lei.
+> > (B) o tributo pode ser pago em serviços, se a lei do ente autorizar.
+> > (C) <mark style="background:#affad1">a dação em pagamento extingue o crédito só quando feita em bens imóveis, na forma e condições da lei.</mark>
+> > (D) lei distrital pode admitir a dação de bens móveis, segundo o STF.
+> > (E) a dação em pagamento é vedada em qualquer hipótese.
+> >
+> > **Marquei:** 🟥 — · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Tributo é prestação ==pecuniária==: não há pagamento *in natura* nem *in labore*. A única ponte para bens é a ==dação em bens imóveis==, na forma da lei (CTN, art. 156, XI). Bens móveis são proibidos: o STF derrubou lei distrital que os admitia (ADI 1.917). Sem resposta.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca troca "imóveis" por "móveis".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Os cinco elementos do art. 3º (detalhados)]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:107`, `:114` e `:118` · CTN, art. 156, XI
+>
+> > [!question]- 16/11 11:58 · Direito Tributário · Treino de natureza jurídica do empréstimo compulsório pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — arrecadação vinculada não é fato gerador vinculado
+> > O empréstimo compulsório:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">é tributo vinculado, porque seu fato gerador é a calamidade pública ou a guerra.</mark>
+> > (B) é tributo não vinculado e de arrecadação livre.
+> > (C) <mark style="background:#affad1">tem arrecadação vinculada à despesa que o fundamentou, mas o fato gerador é escolhido pelo legislador, podendo ser ou não vinculado.</mark>
+> > (D) tem cobrança discricionária, conforme a urgência da despesa.
+> > (E) tem a natureza definida só pelo fato gerador, como as taxas.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > No empréstimo compulsório, o que é ==vinculado é o destino do dinheiro== (vai para a despesa que o justificou). O **fato gerador** é escolhido pelo legislador. Calamidade, guerra e investimento urgente são <span class="g-cond">situações que autorizam</span> a criação, não o fato gerador. **(A)** confunde situação autorizadora com fato gerador e, por isso, arrecadação vinculada com tributo vinculado.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Empréstimo compulsório | Vinculado? |
+> > > | --- | --- |
+> > > | fato gerador | depende do que a LC escolher (caso a caso) |
+> > > | arrecadação | sim, à despesa que fundamentou (art. 148, p.u.) |
+> > > | cobrança | sim, como todo tributo |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Calamidade e guerra parecem fato gerador, mas são só a situação que autoriza a União a criar o tributo.
+> >
+> > > [!quote]- 📜 Texto literal — Resumo Conceito de Tributo, p. 74
+> > > Não confunda fato gerador com situação autorizadora (hipóteses previstas no art. 148 da CF/88). [...] os empréstimos compulsórios são tributos de arrecadação vinculada. Contudo, isso não quer dizer que eles, necessariamente, sejam tributos vinculados (pois a escolha do fato gerador fica a cargo do legislador).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Classificações doutrinárias (o que a banca troca)]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:203`, `:295` e `:359` · pdf-md `1. Conceito de Tributo.md:805` (p. 74)
+>
+> > [!question]- 16/11 12:29 · Direito Tributário · Treino de tributos finalísticos pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — destino importa só nos finalísticos, não na taxa
+> > O CTN declara irrelevantes, para qualificar a natureza jurídica do tributo, a denominação dada pela lei e a destinação legal do produto da arrecadação. À luz da CF/88, é **correto** afirmar:
+> >
+> > (A) a regra do CTN continua valendo integralmente para todas as espécies tributárias.
+> > (B) a denominação dada pela lei passou a ser relevante para qualificar as contribuições especiais.
+> > (C) <mark style="background:#affad1">a regra foi parcialmente não recepcionada, pois a destinação é relevante para as contribuições especiais e os empréstimos compulsórios.</mark>
+> > (D) a destinação passou a ser relevante para qualificar todos os tributos.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">a destinação é relevante para as taxas, por serem tributos vinculados.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O destino do dinheiro só define a espécie nos ==finalísticos== (contribuições especiais e empréstimo compulsório): para eles o art. 4º, II, do CTN não foi recepcionado. **(E)** mistura os sentidos de "vinculado": a taxa é vinculada quanto ao ==fato gerador== (nasce de uma atuação do Estado), não quanto ao ==destino== da receita, que nela é irrelevante para a natureza.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Espécie | Vinculada no fato gerador? | Destino define a espécie? |
+> > > | --- | --- | --- |
+> > > | imposto | não | não |
+> > > | taxa | sim | não |
+> > > | contribuição de melhoria | sim | não |
+> > > | contribuições especiais | caso a caso | sim |
+> > > | empréstimo compulsório | caso a caso | sim |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Tributo vinculado" (fato gerador) usado como se fosse "arrecadação vinculada" (destino).
+> >
+> > > [!quote]- 📜 Texto literal — Resumo Conceito de Tributo, p. 23
+> > > O grande problema é que os empréstimos compulsórios e as contribuições especiais são tributos finalísticos, ou seja, a destinação do produto de sua arrecadação é um critério relevante para diferenciá-los dos demais tributos. Com isso, a única interpretação que pode ser tomada agora é a de que o art. 4º do CTN foi parcialmente não recepcionado pela CF/88, pois não é aplicável aos empréstimos compulsórios e às contribuições especiais.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Correntes sobre as espécies e o critério da base de cálculo]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:204` e `:227` · pdf-md `1. Conceito de Tributo.md:232` (p. 23)
+>
+> > [!question]- 16/11 17:54 · Direito Tributário · Treino de normas complementares pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — decreto não é norma complementar
+> > Sobre as normas complementares das leis, dos tratados e dos decretos, segundo o CTN e o STJ, é **correto** afirmar:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Os decretos regulamentares são normas complementares das leis.</mark>
+> > (B) <mark style="background:#affad1">As práticas reiteradamente observadas pelas autoridades administrativas são normas complementares, e observá-las exclui penalidades, juros de mora e atualização monetária da base de cálculo.</mark>
+> > (C) Observar as normas complementares exclui as penalidades, mas não os juros de mora.
+> > (D) As decisões de órgãos de jurisdição administrativa são normas complementares, ainda que a lei não lhes atribua eficácia normativa.
+> > (E) As decisões do CARF são práticas reiteradamente observadas pelas autoridades administrativas.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Norma complementar é o que ==complementa== leis, tratados **e decretos**: por isso o ==decreto não é norma complementar==, é uma das coisas complementadas. São normas complementares os atos normativos, as decisões administrativas <span class="g-cond">a que a lei atribua eficácia normativa</span>, as ==práticas reiteradamente observadas== e os convênios; observá-las exclui penalidades, juros de mora e atualização monetária. **(A)** põe o decreto dentro do rol.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O caput diz 'normas complementares ... dos decretos': o decreto é o complementado, não o complemento. Reincidente no ponto (3 erros de caderno, o último em 08/10).
+> >
+> > > [!quote]- 📜 Texto literal — art. 100, CTN
+> > > São normas complementares das leis, dos tratados e das convenções internacionais e dos decretos: (...) III - as práticas, reiteradamente observadas pelas autoridades administrativas; (...) Parágrafo único. A observância das normas referidas neste artigo exclui a imposição de penalidades, a cobrança de juros de mora e a atualização do valor monetário da base de cálculo do tributo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Fontes da legislação tributária (arts. 96 a 100 do CTN)]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:1234` e `:1292` · CTN Guruja, p. 41
+>
+> > [!question]- 16/11 17:54 · Direito Tributário · Treino de vigência da legislação tributária pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — omissão da lei: 45 dias, não 30
+> > Uma lei tributária é publicada sem cláusula de vigência. Pelas regras gerais que o CTN manda aplicar, ela entra em vigor no País
+> >
+> > (A) na data da publicação.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">30 dias depois da publicação.</mark>
+> > (C) 90 dias depois da publicação, por causa da noventena.
+> > (D) 3 meses depois da publicação.
+> > (E) <mark style="background:#affad1">45 dias depois da publicação.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Para a ==lei== tributária omissa, o CTN manda usar as regras gerais (LINDB): <span class="g-prazo">45 dias</span> no País e <span class="g-prazo">3 meses</span> no exterior. Os **30 dias** que você marcou são de outra coisa: a vigência das ==decisões administrativas com eficácia normativa== (normas complementares), salvo disposição em contrário.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | O quê | Entra em vigor (salvo disposição em contrário) |
+> > > | --- | --- |
+> > > | lei omissa (LINDB) | 45 dias no País; 3 meses no exterior |
+> > > | ato normativo administrativo | na publicação |
+> > > | decisão administrativa com eficácia normativa | 30 dias após a publicação |
+> > > | convênio | na data nele prevista |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Contaminação: o prazo das decisões normativas (30 dias) migrou para a lei.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Vigência, eficácia e art. 106]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:1390` e `:1217` · Resumo Legislação Tributária, p. 31–32
+>
+> > [!question]- 16/11 17:54 · Direito Tributário · Treino de multa isolada e sucessão pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — com tributo vinculado o teto é 60%, não 20%
+> > A empresa Alfa incorporou a Beta. Antes disso, a Beta tinha recebido uma multa isolada, fixada em percentual, por descumprir uma obrigação acessória vinculada a tributo devido, sem circunstâncias agravantes. Assinale a **correta**.
+> >
+> > (A) A Alfa não responde pela multa, porque a sucessão transfere só os tributos.
+> > (B) A Alfa responde só pela multa moratória, e não pela punitiva.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">A Alfa responde pela multa, limitada a 20% do tributo vinculado.</mark>
+> > (D) A Alfa responde pela multa, que pode chegar a 100% do tributo vinculado mesmo sem agravantes.
+> > (E) <mark style="background:#affad1">A Alfa responde pela multa, que não pode passar de 60% do tributo vinculado.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A sucessão você acertou: a sucessora responde pelas multas moratórias **e punitivas** anteriores (Súmula 554). O teto escorregou: primeiro pergunte ==há tributo vinculado?== Com tributo, o limite é <span class="g-num">60%</span> do tributo (100% com agravantes); ==sem tributo==, mas com valor da operação, é <span class="g-num">20%</span> da operação (30% com agravantes). **(C)** aplicou o teto da coluna sem tributo.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Base da multa isolada | Teto | Com agravantes |
+> > > | --- | --- | --- |
+> > > | tributo ou crédito vinculado | 60% do tributo | 100% |
+> > > | sem tributo, com valor da operação | 20% da operação | 30% |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente: o conceito estava dominado e voltou hoje na revisão espaçada; a troca é de coluna (com tributo × sem tributo).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:7697` e `:7662`
+>
+> > [!question]- 16/11 17:54 · Direito Tributário · Treino de art. 110 do CTN pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — nem lei complementar redefine doação para ampliar o ITCMD
+> > Uma lei ordinária estadual passa a tratar como doação, para fins de ITCMD, a compra e venda em que o comprador recebe o bem, fica inadimplente e o vendedor não cobra o preço até um certo prazo. Pelo CTN, o Estado
+> >
+> > (A) poderia criar essa regra, mas só para bens móveis.
+> > (B) só poderia criá-la para os casos de inadimplência total.
+> > (C) <mark style="background:#affad1">não poderia criar essa regra.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">poderia criá-la, desde que por lei complementar estadual.</mark>
+> > (E) só poderia criá-la para a inadimplência parcial, como doação parcial.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A CF dá ao Estado o ITCMD sobre ==doação==, conceito do direito privado. A ==lei tributária não pode alterar a definição== desse conceito para ampliar a própria competência, ==seja qual for a espécie normativa==: chamar compra e venda de doação é exatamente isso. **(D)** acha que a lei complementar estadual resolve; o limite do art. 110 não é de forma, é de conteúdo.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente: no caderno C05 (28/10) marcou a mesma letra, 'lei complementar estadual'.
+> >
+> > > [!quote]- 📜 Texto literal — art. 110, CTN
+> > > A lei tributária não pode alterar a definição, o conteúdo e o alcance de institutos, conceitos e formas de direito privado, utilizados, expressa ou implicitamente, pela Constituição Federal, pelas Constituições dos Estados, ou pelas Leis Orgânicas do Distrito Federal ou dos Municípios, para definir ou limitar competências tributárias.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Interpretação e Integração da Legislação Tributária (arts. 107 a 112 do CTN);]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:1404` e `:1406` · caderno C05 DTRIB, Q10 (FCC SEFAZ-SP 2026)
+>
+> > [!question]- 16/11 17:54 · Direito Tributário · Treino de tratados na legislação tributária pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — tratado modifica a lei interna sem emenda constitucional
+> > Sobre os tratados e as convenções internacionais em matéria tributária, é **correto** afirmar que eles
+> >
+> > (A) não integram a legislação tributária, por serem fontes externas.
+> > (B) têm hierarquia de lei complementar e podem tratar de matéria reservada a ela.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">só modificam a legislação interna se aprovados como emenda constitucional.</mark>
+> > (D) <mark style="background:#affad1">revogam ou modificam a legislação tributária interna e devem ser observados pela que lhes sobrevenha.</mark>
+> > (E) entram em vigor com a assinatura do Presidente da República, sem precisar de decreto legislativo.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Tratado tributário ==integra a legislação tributária== e ==revoga ou modifica== a legislação interna contrária; a lei posterior ==deve respeitá-lo==. Para isso basta o rito normal (assinatura, ==decreto legislativo==, ratificação, decreto de promulgação, publicação); ele tem paridade com a ==lei ordinária==. **(C)** exige emenda constitucional, que o CTN não pede.
+> >
+> > > [!quote]- 📜 Texto literal — art. 98, CTN
+> > > Os tratados e as convenções internacionais revogam ou modificam a legislação tributária interna, e serão observados pela que lhes sobrevenha.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Fontes da legislação tributária (arts. 96 a 100 do CTN)]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:1213`, `:1232` e `:1297` · CTN Guruja, p. 40–41
+
 ### 15/11
 
 > [!calendar]- 📅 15/11/2026 (1 dúvida · clique para expandir)

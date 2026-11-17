@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 16/11
+
+> [!question]- 16/11/2026 · P1 - Direito Constitucional · sem controle da Assembleia; decreto só suspende o ato (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> Intervenção ==provocada por decisão judicial== (TJ, art. 35, IV): ==sem Assembleia==, decreto ==só suspende o ato==. Contra o acórdão do TJ ==não cabe RE== (Súm. 637).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Constitucional#- Intervenção Federal e Estadual (arts. 34 a 36 da CF/1988);]] — `MATERIAS/P1 - Direito Constitucional.md:2486`, `:2494`, `:2525`
+
 ### 15/11
 
 > [!question]- 15/11/2026 · P1 - Direito Constitucional · intervenção por provimento do TJ: decreto vinculado, sem controle político (análise enxuta do lote R4 da /revisao simulado)

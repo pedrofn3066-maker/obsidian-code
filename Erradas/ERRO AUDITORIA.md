@@ -11,6 +11,9 @@ tags:
 ---
 
 ## 🎯 Mapeamento de Pontos Cegos
+> [!example]- 🗺️ Mapa mental: Auditoria: testes por direção e conta (revisão de 16/11)
+> ![[Mapa de erros - Testes por direção (16-11).excalidraw]]
+
 - **Capitalização indevida de despesa no estoque (CPC 16) — superavaliação × subavaliação:** 24/09, errei 3 questões seguidas (TEC #3883365, #3883372, #3883380) invertendo a direção do efeito. Regra fixa: despesa ativada indevidamente no Ativo → Ativo **sobe**, Despesa **some** da DRE → Lucro **sobe** — é sempre "super", nunca "sub".
 - **SPED / Decreto nº 6.022/2007 — detalhes conceituais (CEBRASPE, ANSA 2026):** 2º erro no mesmo assunto — 24/09 errei achando que o PVA não valida a ECD (TEC #4023866, gabarito Certo) e 27/09 errei achando que microempresários/pequenos empresários são "usuários" do SPED (TEC #4023882, gabarito Errado). O art. 2º do Decreto 6.022/2007 é uma lista fechada de usuários (Receita Federal, administrações tributárias de Estados/DF/Municípios, órgãos federais de regulação/fiscalização) — empresários e PJ são o **objeto** da escrituração unificada, não os "usuários" no sentido legal. **04/10:** mais dois erros no mesmo assunto, agora na ECD (#3293587, gabarito Errado: órgãos públicos, autarquias e fundações não apresentam ECD; #4023891, gabarito Certo: mapeamento para as contas referenciais só das contas analíticas, ainda sem fonte no cofre). Já são 4 erros em SPED/Decreto 6.022 (24/09, 27/09 e 04/10 ×2): vale revisar o heading de ECD e ECF antes do próximo caderno.
 - **Opinião modificada: abstenção × adversa (NBC TA 705/200) — 2 erros no caderno C05 AUD Ninja (29/09/2026):** marquei adversa nos dois casos em que o auditor **não obteve evidência** e a renúncia era impossível (#3976540 e #3395889). Regra: obteve evidência e as distorções são relevantes e generalizadas → adversa; não obteve evidência e o efeito possível é relevante e generalizado → abstenção.
@@ -26,6 +29,60 @@ tags:
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 16/11
+
+> [!calendar]- 📅 16/11/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 16/11 08:03 · Auditoria · Treino de rastreamento × vouching pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — vouching vai do registro ao documento e testa existência
+> > No procedimento de auditoria chamado *vouching*, o auditor:
+> >
+> > (A) parte dos documentos de suporte para os registros contábeis e testa a integridade.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">parte dos documentos de suporte para os registros contábeis e testa a existência.</mark>
+> > (C) confronta os saldos de duas datas para testar a competência.
+> > (D) parte dos registros contábeis para os documentos e testa a integridade.
+> > (E) <mark style="background:#affad1">parte dos registros contábeis para os documentos de suporte e testa a existência.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > *Vouching* ==parte do registro e busca o documento==: o lançamento existe de verdade? Testa ==existência== (superavaliação). O caminho inverso, do documento ao registro, é o ==rastreamento== (integridade). **(B)** juntou a direção do rastreamento com a asserção do vouching.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente: ontem errou a direção também. Cada alternativa errada troca um só eixo (direção ou asserção).
+> >
+> > > [!tip] 💡 Macete
+> > > Vouch = 'comprovar': tenho o registro, comprove com o papel.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#Rastreamento × vouching]]
+> > > **Fonte:** `MATERIAS/P1 - Auditoria.md:856-857`
+>
+> > [!question]- 16/11 11:53 · Auditoria · Treino de saldo credor de caixa pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — saldo credor vem de venda recebida e não escriturada
+> > Na fiscalização, a escrituração com **saldo credor de caixa** é, tipicamente, consequência de:
+> >
+> > (A) compra de mercadorias não registrada.
+> > (B) <mark style="background:#affad1">recebimento de venda não escriturado, para não pagar imposto.</mark>
+> > (C) aumento de capital integralizado em dinheiro.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">pagamento a fornecedor não contabilizado.</mark>
+> > (E) estoque superavaliado na contagem física.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O caixa fica ==credor== (negativo) quando ==faltam entradas registradas==: a empresa recebe da venda e ==não escritura a receita==, mas continua lançando os pagamentos. Por isso é ==presunção legal de omissão de receitas==. **(D)**, pagamento não contabilizado, faz o contrário: deixa o caixa contábil ==maior== que o real, não credor.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Fato não registrado | Efeito no caixa contábil |
+> > > | --- | --- |
+> > > | entrada (venda recebida) | fica menor → pode ficar credor |
+> > > | saída (pagamento) | fica maior → passivo fictício |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (ontem marcou C). Pensar que omitir saída também zera o caixa; omitir saída infla o caixa.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)]]
+> > > **Fonte:** `MATERIAS/P1 - Auditoria.md:906` e `:929`
 
 ### 15/11
 

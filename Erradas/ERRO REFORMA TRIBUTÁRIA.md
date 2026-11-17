@@ -46,6 +46,97 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 16/11
+
+> [!calendar]- 📅 16/11/2026 (4 dúvidas · clique para expandir)
+> > [!question]- 16/11 08:03 · Reforma Tributária · Treino de transporte: local e momento (ICMS × IBS/CBS) pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — iniciado no País: fornecimento no início; carga do exterior: no término
+> > Sobre o transporte no ICMS gaúcho e no IBS/CBS (LC 214/2025), é **correto** afirmar:
+> >
+> > (A) No ICMS, o local da prestação de transporte é, como regra geral, o do estabelecimento destinatário da carga.
+> > (B) No IBS/CBS, o local do transporte de carga é aquele em que o transporte tem início.
+> > (C) <mark style="background:#affad1">No IBS/CBS, no transporte de carga iniciado no exterior, considera-se ocorrido o fornecimento no término do transporte.</mark>
+> > (D) No IBS/CBS, o local do transporte de passageiros é o do destino final do trajeto.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">No IBS/CBS, no serviço de transporte iniciado no País, considera-se ocorrido o fornecimento no término do transporte.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Momento (art. 10, § 1º): transporte ==iniciado no País → início==; ==carga vinda do exterior → término==. **(E)** é a troca clássica que a FCC já usou (SEFAZ-CE 2026). Origem: A ← ICMS local (regra é o início; destinatário foi revogado); B, D ← IBS local (carga = entrega; passageiros = início); C, E ← IBS momento.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | ICMS (RS) | IBS/CBS |
+> > > | --- | --- | --- |
+> > > | Momento | início da prestação | iniciado no País: início; carga do exterior: término |
+> > > | Local passageiros | onde tem início | início |
+> > > | Local carga | onde tem início | entrega ao destinatário |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente: 3 erros ontem no mesmo eixo início × término × entrega.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Momento de ocorrência do fato gerador (art. 10)]]
+> > > **Fonte:** `MATERIAS/P2 - Reforma Tributária.md:1214` e `:1263-1264` · `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:970`
+>
+> > [!question]- 16/11 17:54 · Reforma Tributária · Treino de recolhimento pelo adquirente pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — excedente vai ao contribuinte em até 3 dias úteis
+> > O adquirente do regime regular paga o fornecedor por um instrumento que não permite a segregação e recolhe o IBS e a CBS da operação. O valor que ele recolheu
+> >
+> > (A) <mark style="background:#affad1">serve exclusivamente aos débitos ainda não extintos das respectivas operações, e o excedente é transferido ao contribuinte em até 3 dias úteis.</mark>
+> > (B) pode quitar quaisquer débitos do fornecedor, inclusive os de outras operações.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">serve às operações respectivas, e o excedente fica como crédito do adquirente.</mark>
+> > (D) serve às operações respectivas, e o excedente fica retido para o período de apuração seguinte.
+> > (E) é apropriado como crédito presumido do fornecedor, para compensar depois.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O dinheiro que o adquirente recolhe tem destino fechado: ==só paga os débitos ainda não extintos daquelas operações== e o que sobra ==é transferido ao contribuinte== em até <span class="g-prazo">3 dias úteis</span>. **(C)** devolve o excedente ao adquirente como crédito; a LC manda o excedente para o contribuinte, não o transforma em crédito de quem pagou.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (errou em 12/10 e duas vezes em 30/10): a banca muda o destino do excedente.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)]]
+> > > **Fonte:** `MATERIAS/P2 - Reforma Tributária.md:1559` · Resumo LC 214 Tít. I, p. 51–52 (art. 36, § 3º)
+>
+> > [!question]- 16/11 17:54 · Reforma Tributária · Treino de recolhimento pelo adquirente pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — é faculdade do regime regular, não obrigação
+> > Sobre o recolhimento do IBS e da CBS pelo adquirente, na LC 214, é **correto** afirmar que ele
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">é obrigatório para todo adquirente quando o pagamento não permite a segregação.</mark>
+> > (B) é faculdade de qualquer adquirente, inclusive do Simples Nacional, exercida por comunicação prévia ao CGIBS.
+> > (C) <mark style="background:#affad1">é faculdade do adquirente contribuinte do regime regular, exercida exclusivamente pelo recolhimento do IBS e da CBS da operação.</mark>
+> > (D) é faculdade do adquirente do regime regular, exercida por declaração do fornecedor no documento fiscal.
+> > (E) cabe ao responsável tributário, e não ao adquirente.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O art. 36 diz que o adquirente ==pode== pagar: é ==opção==, e só de quem é <span class="g-cond">contribuinte do regime regular</span>; e a opção se exerce ==exclusivamente pelo próprio recolhimento==. **(A)** troca a faculdade por obrigação e estende a todo adquirente; o instrumento sem segregação é a condição para poder optar, não um dever.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (dois erros em 30/10): 'pode' virou 'deve'.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)]]
+> > > **Fonte:** `MATERIAS/P2 - Reforma Tributária.md:1559` · Resumo LC 214 Tít. I, p. 51–52 (art. 36, caput e § 1º)
+>
+> > [!question]- 16/11 17:54 · Reforma Tributária · Treino de pagamento pelo responsável pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — ao responsável aplicam-se as regras do contribuinte
+> > Sobre o pagamento do IBS e da CBS por quem não é o fornecedor, na LC 214, assinale a **correta**.
+> >
+> > (A) O adquirente pode pagar sempre que quiser, ainda que o instrumento permita o split payment; ao responsável aplicam-se regras próprias, sem remissão às do contribuinte.
+> > (B) <mark style="background:#affad1">O adquirente do regime regular pode pagar os tributos da operação quando paga o fornecedor por instrumento que não permite a segregação; ao responsável aplicam-se, no que couber, as regras de pagamento do contribuinte.</mark>
+> > (C) O adquirente só pode pagar quando o instrumento permite a segregação; ao responsável aplicam-se as regras do contribuinte.
+> > (D) O adquirente optante do Simples Nacional pode pagar quando o instrumento não permite a segregação; o responsável não paga IBS nem CBS.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">O adquirente do regime regular pode pagar quando o instrumento não permite a segregação; o responsável não se sujeita às regras de pagamento do contribuinte.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A metade do adquirente você acertou. A do responsável: o art. 37 manda aplicar ao responsável, ==no que couber==, as ==mesmas regras de pagamento do contribuinte== (art. 29). Não há regime próprio. **(E)** nega essa remissão.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)]]
+> > > **Fonte:** `MATERIAS/P2 - Reforma Tributária.md:1560` · Resumo LC 214 Tít. I, p. 52 (art. 37)
+
 ### 15/11
 
 > [!calendar]- 📅 15/11/2026 (3 dúvidas · clique para expandir)
