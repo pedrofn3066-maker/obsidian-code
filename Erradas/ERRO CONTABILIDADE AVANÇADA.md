@@ -11,6 +11,9 @@ tags:
 ---
 
 ## 🎯 Mapeamento de Pontos Cegos
+> [!example]- 🗺️ Mapa mental: Revisão S1 de 17/11: erros recorrentes por padrão de raciocínio
+> ![[Mapa de erros - S1 (17-11).excalidraw]]
+
 > [!example]- 🗺️ Mapa mental: Mapa de erros — repetidos e perigosos pelo peso
 > ![[Mapa de erros - repetidos e pesos (12-11).excalidraw]]
 
