@@ -39,6 +39,22 @@ tags:
 >   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
 >   * **Assunto:** escrituração resumida do Diário: totais de até 30 dias (lote P4 da /slot S3).
 >   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+>   * **Assunto:** taxa de mercado prevalece sobre a subsidiada do contrato (lote P5 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** variação de empréstimo em dólar vai ao resultado, não ao AAC (lote P5 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** receita de venda em US$ pela taxa da transação, não pela média (lote P5 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** goodwill no exterior é ativo da entidade de lá, não da investidora (lote P5 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+>   * **Assunto:** câmbio caiu: receita pela taxa da transação e despesa de variação (lote P5 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+>   * **Assunto:** custos de transação reduzem o passivo, não são despesa imediata (lote P5 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+>   * **Assunto:** estoque fica na taxa do dia; só a dívida vai ao fechamento (lote 5 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** clientes em US$ vão ao fechamento; receita fica na taxa do dia (lote 5 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
 >   * **Assunto:** arrecadação vinculada não é tributo vinculado (lote R3 da /revisao S1).
 >   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).

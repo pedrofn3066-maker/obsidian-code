@@ -770,7 +770,7 @@ A norma contábil admite exclusivamente quatro formas legais de retificação:
 | Natureza                | principal, <mark style="background:rgba(255,0,0,0.25)">**sistemático**</mark>                             | principal, <mark style="background:rgba(255,0,0,0.25)">**cronológico**</mark>                                          |
 | Conteúdo                | título · data · histórico · débito/crédito · **saldo** | local e data · conta creditada · conta debitada · histórico · valor |
 
-Escrituração resumida do Diário: admitida desde que os totais **não excedam 30 dias**.
+Escrituração resumida do Diário: admitida desde que os totais **<mark style="background:rgba(255,0,0,0.25)">não excedam 30 dias</mark>**.
 
 Formalidades **extrínsecas** dos livros: encadernação, **numeração sequencial das folhas** e termos de abertura e encerramento assinados pelo titular/representante legal e pelo contabilista habilitado no CRC.
 
@@ -1482,7 +1482,7 @@ As vendas e compras a prazo trazem embutidos em seu valor nominal juros e encarg
 - **Momento do cálculo:** o AVP deve ser apurado, como regra geral, no <mark style="background:#fff88f">reconhecimento inicial</mark> da transação (CPC 12, item 21).
 - **Regime de capitalização:** quantificação obrigatória a **juros compostos**, utilizando o **método da taxa efetiva de juros**. É vedada a adoção de juros simples na quantificação de ativos e passivos sob o CPC 12.
 - 🚨 **A Taxa de Desconto deve ser Bruta de Tributos (item 26):** a taxa aplicada para desconto dos fluxos de caixa <mark style="background:#fff88f">DEVE SER expressa ANTES dos impostos (não líquida de efeitos fiscais)</mark>! A assertiva de que a taxa deve ser líquida de tributos é uma das pegadinhas mais recorrentes da FCC e do CEBRASPE.
-- 🚨 **Prevalência da Taxa de Mercado sobre Taxas Subsidiadas:** a taxa de desconto deve refletir as melhores avaliações do mercado quanto ao valor do dinheiro no tempo e aos riscos específicos da contraparte e do ativo/passivo. Se a empresa realizar uma venda a prazo com juros favorecidos ou subsidiados a clientes especiais ou partes relacionadas (ex.: taxa contratual de 0,5% a.m. quando a taxa de mercado para crédito equivalente é de 1,0% a.m.), <mark style="background:#fff88f">deve-se utilizar a taxa de mercado de 1,0% a.m.</mark> para ajustar a transação ao seu real valor justo (item 8 e 26).
+- 🚨 **Prevalência da Taxa de Mercado sobre Taxas Subsidiadas:** a taxa de desconto <mark style="background:rgba(255,0,0,0.25)">deve refletir as melhores avaliações do mercado</mark> quanto ao valor do dinheiro no tempo e aos riscos específicos da contraparte e do ativo/passivo. Se a empresa realizar uma venda a prazo com juros favorecidos ou subsidiados a clientes especiais ou partes relacionadas (ex.: taxa contratual de 0,5% a.m. quando a taxa de mercado para crédito equivalente é de 1,0% a.m.), <mark style="background:#fff88f">deve-se utilizar a taxa de mercado de 1,0% a.m.</mark> para ajustar a transação ao seu real valor justo (item 8 e 26).
 - **Estabilidade temporal da taxa de desconto:** a taxa estabelecida no reconhecimento inicial é mantida inalterada até a liquidação da operação. Oscilações posteriores nas taxas de juros de mercado **não geram ajuste retrospectivo**, a menos que ocorra novação ou renegociação contratual substantiva que caracterize uma nova transação.
 - ⚠️ **Itens Vedados de Ajuste a Valor Presente:**
   1. <mark style="background:#fff88f">**Tributos Diferidos (CPC 32, item 53):**</mark> é expressamente proibido descontar a valor presente ativos e passivos fiscais diferidos (IRPJ e CSLL diferidos).
@@ -1496,7 +1496,7 @@ As vendas e compras a prazo trazem embutidos em seu valor nominal juros e encarg
 > 8. Em termos de meta a ser alcançada, ao se aplicar o conceito de valor presente deve-se considerar a tempestividade da informação, a relação custo/benefício, a identificação dos fluxos de caixa, os riscos associados e a taxa de desconto a ser utilizada.
 > 10. Quando houver Pronunciamento Específico do CPC que discipline a forma pela qual um ativo ou passivo em particular deva ser mensurado com base no ajuste a valor presente de seus fluxos de caixa futuros, a entidade deve aplicar o Pronunciamento Específico.
 > 21. Os elementos integrantes do ativo e do passivo decorrentes de operações de longo prazo, ou de curto prazo quando houver efeito relevante, devem ser ajustados a valor presente com base em taxas de desconto que reflitam as melhores avaliações do mercado quanto ao valor do dinheiro no tempo e os riscos específicos do ativo e do passivo em suas datas de reconhecimento inicial.
-> 26. A taxa de desconto utilizada não deve ser líquida de efeitos fiscais, devendo ser uma taxa antes dos impostos que reflita as avaliações atuais de mercado quanto ao valor do dinheiro no tempo e aos riscos específicos do ativo ou do passivo.
+> 26. A taxa de desconto utilizada <mark style="background:rgba(255,0,0,0.25)">não deve ser líquida de efeitos fiscais</mark>, devendo ser uma taxa antes dos impostos que reflita as avaliações atuais de mercado quanto ao valor do dinheiro no tempo e aos riscos específicos do ativo ou do passivo.
 
 > [!tip]- Lupa: Taxa de Desconto Bruta vs Líquida e a Prevalência da Taxa de Mercado
 > **A ideia em uma frase:** O valor do dinheiro no tempo é um fenômeno de mercado independente do regime tributário individual da empresa, e condições subsidiadas a parceiros não autorizam a contabilidade a registrar receita artificialmente inflada.
@@ -2819,7 +2819,7 @@ Para ser reconhecido no Balanço Patrimonial como ativo intangível, o elemento 
 2. **Controle (CPC 04, item 13):**
    - <mark style="background:rgba(255,0,0,0.25)">Poder de obter os benefícios econômicos futuros</mark> gerados pelo recurso e de restringir o acesso de terceiros a esses benefícios.
    - A capacidade de impor direitos em tribunal comprova o controle, mas a **imposição legal não é condição imprescindível** (o controle pode ser demonstrado por outros meios).
-   - ⚠️ *Listas de clientes e fidelidade de mercado:* em regra, a entidade **não tem controle** sobre carteiras de clientes e participação de mercado, salvo se houver direitos legais ou comprovação prática de transações separáveis (caso contrário, são despesas imediatas).
+   - ⚠️ *Listas de clientes e fidelidade de mercado:* em regra, a entidade **<mark style="background:rgba(255,0,0,0.25)">não tem controle</mark>** sobre carteiras de clientes e participação de mercado, salvo se houver direitos legais ou comprovação prática de transações separáveis (caso contrário, são despesas imediatas).
 3. **Benefícios Econômicos Futuros (CPC 04, item 17):**
    - Podem decorrer de aumento de receitas de vendas **ou** de **redução de custos de produção** (ex.: patente que barateia o processo fabril).
 4. **Probabilidade e Mensuração Confiável (CPC 04, item 21):**
@@ -3098,17 +3098,17 @@ Operação estruturada em que o comprador de mercadorias convence uma instituiç
 ---
 
 ### Variações Cambiais em Moeda Estrangeira (CPC 02)
-As transações e dívidas contratadas em moeda estrangeira (dólar, euro) são avaliadas pela taxa cambial vigente na data do fechamento das demonstrações contábeis (Lei 6.404/76, art. 184, II c/c [[#- Ajustes de Conversão de Câmbio (CPC 02);|CPC 02]]):
+As transações e dívidas contratadas em moeda estrangeira (dólar, euro) são avaliadas <mark style="background:rgba(255,0,0,0.25)">pela taxa cambial vigente na data do fechamento</mark> das demonstrações contábeis (Lei 6.404/76, art. 184, II c/c [[#- Ajustes de Conversão de Câmbio (CPC 02);|CPC 02]]):
 - **Disponibilidades em moeda estrangeira:** valorizada a moeda estrangeira $\to$ receita financeira (`D Disponibilidades / C Receita com Variação Cambial`); desvalorizada $\to$ despesa financeira.
 - **Passivos em moeda estrangeira (empréstimos no exterior):**
-  - Alta da taxa cambial (desvalorização do Real): aumenta a dívida em Reais $\to$ <mark style="background:#fff88f">Despesa Financeira</mark> (`D Despesa com Variação Cambial Passiva / C Empréstimos a Pagar em Moeda Estrangeira`).
+  - Alta da taxa cambial (desvalorização do Real): <mark style="background:rgba(255,0,0,0.25)">aumenta a dívida em Reais</mark> $\to$ <mark style="background:#fff88f">Despesa Financeira</mark> (`D Despesa com Variação Cambial Passiva / C Empréstimos a Pagar em Moeda Estrangeira`).
   - Queda da taxa cambial (apreciação do Real): reduz a dívida em Reais $\to$ Receita Financeira.
 
 > [!quote]- Texto literal: CPC 08 (R1), itens 5 e 12 e Lei 6.404/76, art. 184, II (LDI CPC 14, p. 10, 19)
 > "Art. 184. No balanço, os elementos do passivo serão avaliados de acordo com os seguintes critérios: (...)
 > II – os recursos em moeda estrangeira com paridade estabelecida pelo órgão competente serão convertidos em moeda nacional à taxa de câmbio em vigor na data do balanço;"
 > "CPC 08, item 5: Custos de transação são somente aqueles incorridos e diretamente atribuíveis às atividades necessárias exclusivamente à consecução da transação. São, por natureza, custos incrementais (...)."
-> "CPC 08, item 12: Os custos de transação incorridos na captação de recursos por meio de instrumentos de dívida (...) devem ser contabilizados como redução do valor justo inicialmente reconhecido do instrumento de dívida emitido, para evidenciação do valor líquido recebido."
+> "CPC 08, item 12: Os custos de transação incorridos na captação de recursos por meio de instrumentos de dívida (...) devem ser contabilizados <mark style="background:rgba(255,0,0,0.25)">como redução do valor justo inicialmente reconhecido</mark> do instrumento de dívida emitido, para evidenciação do valor líquido recebido."
 
 > [!tip]- Lupa: Captação Líquida e Custos de Transação pela Taxa Efetiva
 > **A ideia em uma frase:** Os custos pagos ao banco para obter um empréstimo não são despesa imediata; eles diminuem o dinheiro que entrou no caixa e encarecem a taxa efetiva de juros ao longo do contrato.
@@ -5023,7 +5023,7 @@ Uma entidade mantém atividades em moeda estrangeira de duas formas: **transaç�
 
 | O que | Taxa |
 | --- | --- |
-| Resultados (receitas e despesas) | da **transação**, se houver, ou a **média** do período — inadequada se as taxas flutuarem demais |
+| Resultados (receitas e despesas) | da <mark style="background:rgba(255,0,0,0.25)">**transação**</mark>, se houver, ou a **média** do período — inadequada se as taxas flutuarem demais |
 | Conversão das DC (ativo, passivo e PL) | de **fechamento**, na data do balanço |
 | **Capital social** | **histórica** — a do dia da integralização |
 
@@ -5040,7 +5040,7 @@ Uma entidade mantém atividades em moeda estrangeira de duas formas: **transaç�
 ### Ágio de controlada no exterior — conversão cambial
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
-O ágio (goodwill) apurado na aquisição de controlada/coligada no exterior é <mark style="background:#fff88f">tratado como ativo da entidade no exterior</mark>, não da investidora — por isso é expresso na **moeda funcional** de lá, não em Reais.
+O ágio (goodwill) apurado na aquisição de controlada/coligada no exterior é <mark style="background:#fff88f">tratado como ativo da entidade no exterior</mark>, <mark style="background:rgba(255,0,0,0.25)">não da investidora</mark> — por isso é expresso na **moeda funcional** de lá, não em Reais.
 
 Na conversão para o Balanço Patrimonial consolidado, usa-se a **taxa de câmbio de fechamento** (é item patrimonial).
 
@@ -6756,7 +6756,7 @@ A DVA é estruturada em duas partes rigorosamente balanceadas: **1 a 7: Formaç�
 
 Diferentemente da DRE, onde receitas e custos são registrados líquidos dos tributos sobre o consumo:
 1. **Receitas (Item 1):** são informadas pelo **faturamento bruto**, incluindo os tributos faturados contra os clientes (ICMS, IPI, PIS e COFINS).
-2. **Insumos Adquiridos de Terceiros (Item 2):** são informados pelos **valores totais das compras com impostos incluídos**, independentemente de os tributos serem recuperáveis ou não (CPC 09, item 11).
+2. **Insumos Adquiridos de Terceiros (Item 2):** são informados pelos **valores totais das compras com impostos incluídos**, <mark style="background:rgba(255,0,0,0.25)">independentemente de os tributos serem recuperáveis ou não</mark> (CPC 09, item 11).
 3. **Se o enunciado der o CMV da DRE (líquido):** na DRE, o CMV foi apurado deduzindo-se os tributos recuperáveis das compras. Logo, para fins de DVA:
    $$\text{Insumo CMV (DVA)} = \text{CMV da DRE} + \text{Tributos Recuperáveis incidentes sobre as compras/insumos}$$
 4. **Fechamento em Impostos (Item 8.2):** na distribuição da riqueza, o Governo recebe o valor **líquido devido** ($\text{Débito na Venda} - \text{Crédito nas Compras}$). Como a receita bruta embutiu o débito e o insumo bruto embutiu o crédito, a equação fecha com precisão matemática!
@@ -6780,7 +6780,7 @@ Diferentemente da DRE, onde receitas e custos são registrados líquidos dos tri
 > II – demonstração do valor adicionado: o valor da riqueza gerada pela companhia, a sua distribuição entre os elementos que contribuíram para a geração dessa riqueza, tais como empregados, financiadores, acionistas, governo e outros, bem como a parcela da riqueza não distribuída.
 
 > [!quote]- Texto literal: CPC 09 (R1), Itens 11, 14, 16 e 19
-> 11. Nos valores dos custos dos produtos e mercadorias vendidos, materiais, serviços, energia etc. consumidos, devem ser considerados os tributos incluídos no momento das compras (por exemplo, ICMS, IPI, PIS e COFINS), recuperáveis ou não. Esse procedimento é diferente das práticas utilizadas na Demonstração do Resultado do Período.
+> 11. Nos valores dos custos dos produtos e mercadorias vendidos, materiais, serviços, energia etc. consumidos, devem ser considerados os tributos incluídos no momento das compras (por exemplo, ICMS, IPI, PIS e COFINS), <mark style="background:rgba(255,0,0,0.25)">recuperáveis ou não</mark>. Esse procedimento é diferente das práticas utilizadas na Demonstração do Resultado do Período.
 > 14. O valor adicionado recebido em transferência representa a riqueza que não tenha sido criada pela própria entidade, e sim por terceiros, e que a ela é transferida, como por exemplo receitas financeiras, de equivalência patrimonial, dividendos, aluguel, royalties, etc. Precisa ficar destacado, inclusive para evitar dupla-contagem em certas agregações.
 > 16. Impostos, taxas e contribuições – valores relativos ao imposto de renda, contribuição social sobre o lucro, contribuições ao INSS (incluídos aqui os valores do Seguro de Acidentes do Trabalho e ao Sistema "S") que sejam ônus do empregador, bem como os demais impostos e contribuições a que a empresa esteja sujeita. Para os impostos compensáveis, tais como ICMS, IPI, PIS e COFINS, devem ser considerados apenas os valores devidos ou já recolhidos.
 > 19. A construção de ativos dentro da própria empresa para seu próprio uso é procedimento comum. (...) Para elaboração da DVA, essa construção equivale a produção vendida para a própria empresa, e por isso seu valor contábil integral precisa ser considerado como receita. A mão-de-obra própria alocada é considerada como distribuição dessa riqueza criada, e eventuais juros ativados e tributos também recebem esse mesmo tratamento. Os gastos com serviços de terceiros e materiais são apropriados como insumos.

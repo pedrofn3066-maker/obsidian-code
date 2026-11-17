@@ -67,6 +67,144 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado Abrangente (DRA); e]] — MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6129–6131 e 6996 (CPC 26, item 7)
 
+> [!question]- 17/11/2026 · P2 - Contabilidade Avançada e de Custos · carteira de clientes sem direito legal não tem controle: não é ativo (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Carteira de clientes, fidelidade e participação de mercado: em regra a empresa ==não tem controle==, logo não é intangível, salvo direito legal ou transações de troca. E goodwill, marca e lista de clientes ==gerados internamente nunca são ativo==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Item gerado internamente | Tratamento |
+> > | --- | --- |
+> > | carteira/lista de clientes sem direito legal | despesa (falta controle) |
+> > | goodwill gerado internamente | não é ativo |
+> > | marcas e títulos internos | despesa |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#- Intangível (CPC 04);]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2822` e `:2853-2854`
+
+> [!question]- 17/11/2026 · P2 - Contabilidade Avançada e de Custos · insumos na DVA com tributos, recuperáveis ou não (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Na DVA, insumos de terceiros entram ==com os tributos da compra, recuperáveis ou não== (CPC 09, item 11), o oposto da DRE. CMV dado pela DRE: ==some os tributos recuperáveis== para chegar ao insumo da DVA.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Linha | DRE | DVA |
+> > | --- | --- | --- |
+> > | receita | líquida | bruta (com tributos) |
+> > | CMV/insumos | sem tributos recuperáveis | com tributos, recuperáveis ou não |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Tratamento dos Tributos na DVA: Bruto vs Líquido]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6759` e `:6783` (CPC 09, item 11)
+
+> [!question]- 17/11/2026 · P2 - Contabilidade Avançada e de Custos · taxa do AVP é antes dos impostos, não líquida (análise enxuta do lote P4 da /slot S3)
+> **Explicação do Tutor:**
+> Taxa do AVP: ==antes dos impostos== e ==de mercado==, fixada no reconhecimento inicial, a juros compostos. Nunca líquida de IR/CSLL, nunca a taxa subsidiada do contrato.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Afirmação | Certo? |
+> > | --- | --- |
+> > | taxa antes dos impostos | sim |
+> > | taxa líquida de IR/CSLL | não |
+> > | taxa contratual subsidiada | não (usa a de mercado) |
+> > | revista a cada balanço | não (fixa desde o início) |
+> > | juros simples | não (compostos, taxa efetiva) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#2. Diretrizes de Mensuração e a Taxa de Desconto (itens 7 a 26)]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1484` e `:1499` (CPC 12, item 26)
+
+> [!question]- 17/11/2026 · P2 - Contabilidade Avançada e de Custos · escrituração resumida do Diário: totais de até 30 dias (análise enxuta do lote P4 da /slot S3)
+> **Explicação do Tutor:**
+> Diário resumido: totais que ==não excedam 30 dias==. O resto do Diário segue a ordem cronológica, dia a dia (CC, art. 1.184).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Livros contábeis]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:773`
+
+> [!question]- 17/11/2026 · P2 - Contabilidade Avançada e de Custos · taxa de mercado prevalece sobre a subsidiada do contrato (análise enxuta do lote P5 da /slot S3)
+> **Explicação do Tutor:**
+> Taxa do AVP = ==taxa de mercado== (nunca a subsidiada do contrato) e ==antes dos impostos== (nunca líquida de IR/CSLL). Fixada no reconhecimento inicial.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Taxa | Usa no AVP? |
+> > | --- | --- |
+> > | contratual subsidiada | não |
+> > | de mercado antes dos impostos | sim |
+> > | de mercado líquida de IR/CSLL | não |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#2. Diretrizes de Mensuração e a Taxa de Desconto (itens 7 a 26)]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1485` e `:1499` (CPC 12, itens 8 e 26)
+
+> [!question]- 17/11/2026 · P2 - Contabilidade Avançada e de Custos · variação de empréstimo em dólar vai ao resultado, não ao AAC (análise enxuta do lote P5 da /slot S3)
+> **Explicação do Tutor:**
+> ==Transação== em moeda estrangeira (empréstimo, venda) → diferença cambial no ==resultado==. ==Investimento no exterior== convertido → diferença no ==PL (AAC)==. Dívida em US$ com alta do dólar = despesa financeira.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Origem da diferença | Vai para |
+> > | --- | --- |
+> > | transação (empréstimo, venda, compra em US$) | resultado (receita/despesa de variação cambial) |
+> > | conversão de investimento no exterior | PL, ajuste acumulado de conversão |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Variações Cambiais em Moeda Estrangeira (CPC 02)]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3104` e `:5018`, `:5032`
+
+> [!question]- 17/11/2026 · P2 - Contabilidade Avançada e de Custos · receita de venda em US$ pela taxa da transação, não pela média (análise enxuta do lote P5 da /slot S3)
+> **Explicação do Tutor:**
+> Venda/compra em moeda estrangeira: ==taxa do dia da transação== na receita; ==fechamento== no saldo a receber/pagar; diferença = variação cambial no resultado. A ==média== é para quando não há taxa da transação.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Momento | Taxa | Valor |
+> > | --- | --- | --- |
+> > | venda (receita) | da transação 5,00 | 500.000 |
+> > | balanço (cliente) | fechamento 5,40 | 540.000 |
+> > | diferença | — | receita de variação 40.000 |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#- Ajustes de Conversão de Câmbio (CPC 02);]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5026` e `:3101` · caderno 108124625:Q3 (FCC SEFAZ-SP 2026)
+
+> [!question]- 17/11/2026 · P2 - Contabilidade Avançada e de Custos · goodwill no exterior é ativo da entidade de lá, não da investidora (análise enxuta do lote P5 da /slot S3)
+> **Explicação do Tutor:**
+> Goodwill de controlada no exterior: ==ativo da entidade no exterior== → ==moeda funcional de lá== → ==taxa de fechamento== → variação em ==ORA/AAC==, nunca DRE.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Ágio de controlada no exterior — conversão cambial]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5043-5049` · FCC 2025 SEFAZ-SP Q53 (gab. C oficial)
+
+> [!question]- 17/11/2026 · P2 - Contabilidade Avançada e de Custos · câmbio caiu: receita pela taxa da transação e despesa de variação (análise enxuta do lote P5 da /slot S3)
+> **Explicação do Tutor:**
+> Cliente em US$: dólar sobe → receita de variação; dólar cai → despesa. Receita de vendas sempre pela ==taxa do dia da venda==.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#- Ajustes de Conversão de Câmbio (CPC 02);]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5026` e `:3101-3102` · caderno 108124625:Q8 (FCC DPE-RS 2017)
+
+> [!question]- 17/11/2026 · P2 - Contabilidade Avançada e de Custos · custos de transação reduzem o passivo, não são despesa imediata (análise enxuta do lote P5 da /slot S3)
+> **Explicação do Tutor:**
+> Custos de transação: ==redutora do passivo== no início; despesa ao longo do contrato pela ==taxa efetiva==. Passivo inicial = captação líquida.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Variações Cambiais em Moeda Estrangeira (CPC 02)]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3111` e `:3117-3125` (CPC 08, item 12)
+
+> [!question]- 17/11/2026 · P2 - Contabilidade Avançada e de Custos · estoque fica na taxa do dia; só a dívida vai ao fechamento (análise enxuta do lote 5 da /aula)
+> **Explicação do Tutor:**
+> Transação em US$: o que ==entrou== (estoque, receita) fica na ==taxa do dia==; o que ==se deve ou se tem a receber== em US$ vai ao ==fechamento==, e a diferença é variação cambial no resultado.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | O quê | Taxa | Diferença |
+> > | --- | --- | --- |
+> > | entrada: receita, estoque, ativo comprado | do dia da transação | — (fica assim) |
+> > | saldo a receber ou a pagar em US$ | fechamento | variação cambial no resultado |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Variações Cambiais em Moeda Estrangeira (CPC 02)]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3101` e `:3105` · `:5026` (a nota não traz a regra item monetário × não monetário do CPC 02)
+
+> [!question]- 17/11/2026 · P2 - Contabilidade Avançada e de Custos · clientes em US$ vão ao fechamento; receita fica na taxa do dia (análise enxuta do lote 5 da /aula)
+> **Explicação do Tutor:**
+> Conferência rápida: ==saldo em US$ no fechamento − saldo na taxa do dia = variação cambial==. Receita de vendas fica na taxa do dia; Clientes no balanço vai à taxa de fechamento.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | O quê | Taxa | Diferença |
+> > | --- | --- | --- |
+> > | entrada: receita, estoque, ativo comprado | do dia da transação | — (fica assim) |
+> > | saldo a receber ou a pagar em US$ | fechamento | variação cambial no resultado |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#- Ajustes de Conversão de Câmbio (CPC 02);]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3101`, `:3108-3109` e `:5026` · caderno 108124625:Q7 (FCC SEF-SC 2018)
+
 ### 16/11
 
 > [!question]- 16/11/2026 · P2 - Contabilidade Avançada e de Custos · estoque → PPI: diferença no resultado; PPI → uso próprio: custo atribuído (análise enxuta do lote R3 da /revisao S1)

@@ -11,6 +11,12 @@ tags:
 ---
 
 ## 🎯 Mapeamento de Pontos Cegos
+> [!example]- 🗺️ Mapa mental: Slot S3 de 17/11: DVA, intangível e livros (erros e chutes)
+> ![[Mapa de erros - S3 DVA, intangível e livros (17-11).excalidraw]]
+
+> [!example]- 🗺️ Mapa mental: Slot S3 de 17/11: câmbio, AVP e empréstimos (erros e chutes)
+> ![[Mapa de erros - S3 câmbio, AVP e empréstimos (17-11).excalidraw]]
+
 > [!example]- 🗺️ Mapa mental: Revisão S1 de 17/11: erros recorrentes por padrão de raciocínio
 > ![[Mapa de erros - S1 (17-11).excalidraw]]
 
@@ -28,7 +34,7 @@ tags:
 
 ### 17/11
 
-> [!calendar]- 📅 17/11/2026 (5 dúvidas · clique para expandir)
+> [!calendar]- 📅 17/11/2026 (17 dúvidas · clique para expandir)
 > > [!question]- 17/11 04:59 · Contabilidade Avançada · Treino de CPC 26 — itens extraordinários pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — vedado o rótulo de item extraordinário
 > > Uma enchente sem precedentes destrói um armazém da companhia e gera perda relevante. Segundo o CPC 26, essa perda deve ser:
 > >
@@ -179,6 +185,324 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado Abrangente (DRA); e]]
 > > > **Fonte:** MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6129–6131 e 6996 (CPC 26, item 7)
+>
+> > [!question]- 17/11 15:39 · Contabilidade Avançada · Treino de Intangível (CPC 04) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — carteira de clientes sem direito legal não tem controle: não é ativo
+> > Uma empresa tem uma carteira de clientes fiéis, formada ao longo dos anos, sem contrato nem outro direito legal que a proteja e sem transações de troca dessas relações. Segundo o CPC 04, essa carteira:
+> >
+> > (A) é intangível, pois gera benefícios econômicos futuros prováveis.
+> > (B) é intangível, desde que mensurada a valor justo.
+> > (C) <mark style="background:#affad1">não é reconhecida como intangível, porque falta controle sobre os benefícios.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">é reconhecida como goodwill gerado internamente.</mark>
+> > (E) é intangível, pois a imposição legal não é condição para haver controle.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Sem contrato, direito legal ou troca dessas relações, a empresa ==não controla== a fidelidade dos clientes: a carteira não é ativo e o gasto para formá-la é despesa. **(D)** erra porque goodwill gerado internamente também ==não é reconhecido== como ativo (proibição absoluta); a carteira não vira ativo por nenhum dos dois caminhos.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Item gerado internamente | Tratamento |
+> > > | --- | --- |
+> > > | carteira/lista de clientes sem direito legal | despesa (falta controle) |
+> > > | goodwill gerado internamente | não é ativo |
+> > > | marcas e títulos internos | despesa |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC oferece o goodwill como saída: ele também é proibido quando gerado internamente.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Intangível (CPC 04);]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2822` e `:2853-2854`
+>
+> > [!question]- 17/11 15:39 · Contabilidade Avançada · Treino de DVA (CPC 09) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — insumos na DVA com tributos, recuperáveis ou não
+> > Na DVA, os insumos adquiridos de terceiros (CMV, materiais, energia) são apresentados:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">líquidos dos tributos recuperáveis, como na DRE.</mark>
+> > (B) pelo valor de reposição na data do balanço.
+> > (C) só com os tributos não recuperáveis.
+> > (D) líquidos de todos os tributos sobre a compra.
+> > (E) <mark style="background:#affad1">com os tributos incluídos na compra, recuperáveis ou não.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A DVA é ==bruta dos dois lados==: receita pelo faturamento bruto e insumos pelo valor total da compra, com os tributos incluídos, <span class="g-cond">recuperáveis ou não</span>. **(A)** descreve a DRE, que é exatamente o contrário. Se a questão der o CMV da DRE, some de volta os tributos recuperáveis da compra. O Governo recebe, no item 8.2, só o valor líquido devido (débito − crédito).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Linha | DRE | DVA |
+> > > | --- | --- | --- |
+> > > | receita | líquida | bruta (com tributos) |
+> > > | CMV/insumos | sem tributos recuperáveis | com tributos, recuperáveis ou não |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC dá o CMV líquido da DRE e espera que você some o ICMS recuperável de volta.
+> >
+> > > [!quote]- 📜 Texto literal — CPC 09 (R1), item 11
+> > > Nos valores dos custos dos produtos e mercadorias vendidos, materiais, serviços, energia etc. consumidos, devem ser considerados os tributos incluídos no momento das compras (por exemplo, ICMS, IPI, PIS e COFINS), recuperáveis ou não. Esse procedimento é diferente das práticas utilizadas na Demonstração do Resultado do Período.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Tratamento dos Tributos na DVA: Bruto vs Líquido]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6759` e `:6783` (CPC 09, item 11)
+>
+> > [!question]- 17/11 16:01 · Contabilidade Avançada · Treino de AVP (CPC 12) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — taxa do AVP é antes dos impostos, não líquida
+> > A taxa de desconto usada no ajuste a valor presente deve:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">ser líquida dos efeitos fiscais.</mark>
+> > (B) ser a taxa contratual, ainda que subsidiada.
+> > (C) ser revista a cada balanço, conforme o mercado.
+> > (D) ser aplicada em regime de juros simples.
+> > (E) <mark style="background:#affad1">ser expressa antes dos impostos e refletir as avaliações do mercado.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A taxa do AVP é ==bruta de tributos==: uma taxa <span class="g-cond">antes dos impostos</span>, que reflete o mercado (valor do dinheiro no tempo e risco do ativo ou passivo). **(A)** é a pegadinha clássica da FCC: o CPC 12 diz expressamente que a taxa **não** deve ser líquida de efeitos fiscais. As outras também erram: taxa subsidiada cede à de mercado (B), a taxa fica fixa desde o reconhecimento inicial (C) e o cálculo é a juros compostos (D).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Afirmação | Certo? |
+> > > | --- | --- |
+> > > | taxa antes dos impostos | sim |
+> > > | taxa líquida de IR/CSLL | não |
+> > > | taxa contratual subsidiada | não (usa a de mercado) |
+> > > | revista a cada balanço | não (fixa desde o início) |
+> > > | juros simples | não (compostos, taxa efetiva) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Líquida de efeitos fiscais" soa técnico e é exatamente o que o item 26 proíbe.
+> >
+> > > [!quote]- 📜 Texto literal — CPC 12, item 26
+> > > A taxa de desconto utilizada não deve ser líquida de efeitos fiscais, devendo ser uma taxa antes dos impostos que reflita as avaliações atuais de mercado quanto ao valor do dinheiro no tempo e aos riscos específicos do ativo ou do passivo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#2. Diretrizes de Mensuração e a Taxa de Desconto (itens 7 a 26)]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1484` e `:1499` (CPC 12, item 26)
+>
+> > [!question]- 17/11 16:01 · Contabilidade Avançada · Treino de Livros contábeis pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — escrituração resumida do Diário: totais de até 30 dias
+> > A escrituração resumida do Diário é admitida desde que os totais **não excedam** o período de:
+> >
+> > (A) 15 dias.
+> > (B) <mark style="background:#affad1">30 dias.</mark>
+> > (C) 60 dias.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">um trimestre.</mark>
+> > (E) um exercício social.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O Diário é cronológico, dia a dia, mas admite ==escrituração resumida== por totais, desde que cada total cubra no máximo <span class="g-prazo">30 dias</span>. **(D)** troca o mês pelo trimestre.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Prazo trocado: a FCC oferece trimestre ou 60 dias no lugar do mês.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Livros contábeis]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:773`
+>
+> > [!question]- 17/11 16:43 · Contabilidade Avançada · Treino de AVP (CPC 12) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — taxa de mercado prevalece sobre a subsidiada do contrato
+> > Uma venda a prazo foi contratada com taxa subsidiada de 6% a.a. A taxa de mercado para o risco do cliente é de 12% a.a. antes do IR e da CSLL, o que dá cerca de 7,9% a.a. depois deles. O AVP deve usar:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">6% a.a., a taxa do contrato.</mark>
+> > (B) 7,9% a.a., a taxa líquida de tributos.
+> > (C) <mark style="background:#affad1">12% a.a.</mark>
+> > (D) a média entre a taxa contratual e a de mercado.
+> > (E) nenhuma taxa, porque operação subsidiada não se ajusta.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A taxa do AVP tem duas travas: é ==de mercado== (o risco do cliente e o valor do dinheiro no tempo), e não a taxa do contrato quando ela é favorecida, e é ==antes dos impostos==. Daí 12%. **(A)** fica com a taxa subsidiada, que o CPC 12 manda trocar pela de mercado; **(B)**, o seu erro da P4, desconta os tributos.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Taxa | Usa no AVP? |
+> > > | --- | --- |
+> > > | contratual subsidiada | não |
+> > > | de mercado antes dos impostos | sim |
+> > > | de mercado líquida de IR/CSLL | não |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência: P4 caiu na taxa líquida; P5 caiu na taxa do contrato. As duas travas juntas: mercado + antes dos impostos.
+> >
+> > > [!quote]- 📜 Texto literal — CPC 12, item 26
+> > > A taxa de desconto utilizada não deve ser líquida de efeitos fiscais, devendo ser uma taxa antes dos impostos que reflita as avaliações atuais de mercado quanto ao valor do dinheiro no tempo e aos riscos específicos do ativo ou do passivo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#2. Diretrizes de Mensuração e a Taxa de Desconto (itens 7 a 26)]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1485` e `:1499` (CPC 12, itens 8 e 26)
+>
+> > [!question]- 17/11 16:43 · Contabilidade Avançada · Treino de Variação cambial (CPC 02) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — variação de empréstimo em dólar vai ao resultado, não ao AAC
+> > A empresa tem empréstimo em dólar. Na data do balanço, o dólar subiu em relação à data da captação. Esse efeito é reconhecido como:
+> >
+> > (A) receita financeira.
+> > (B) <mark style="background:#affad1">despesa financeira, aumentando a dívida em reais.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">ajuste acumulado de conversão, no PL.</mark>
+> > (D) nada, até o pagamento da dívida.
+> > (E) redução da dívida em reais.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Empréstimo em dólar é ==transação== em moeda estrangeira: no balanço vai à taxa de fechamento e a diferença cai no ==resultado==. Dólar subiu, a dívida em reais <span class="g-cond">aumenta</span> → despesa financeira. **(C)** mistura com a ==operação no exterior==: o ajuste acumulado de conversão no PL é só da conversão de investimento (filial, controlada) no exterior.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Origem da diferença | Vai para |
+> > > | --- | --- |
+> > > | transação (empréstimo, venda, compra em US$) | resultado (receita/despesa de variação cambial) |
+> > > | conversão de investimento no exterior | PL, ajuste acumulado de conversão |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Contaminação transação × operação no exterior: o AAC não serve para dívida própria em dólar.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Variações Cambiais em Moeda Estrangeira (CPC 02)]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3104` e `:5018`, `:5032`
+>
+> > [!question]- 17/11 16:43 · Contabilidade Avançada · Treino de Variação cambial (CPC 02) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — receita de venda em US$ pela taxa da transação, não pela média
+> > Em 10/12, a empresa vendeu a prazo por US$ 100.000. O dólar valia R$ 5,00 em 10/12 e R$ 5,40 em 31/12, com média do mês de R$ 5,20. Em dezembro, a empresa reconheceu receita de vendas de:
+> >
+> > (A) R$ 520.000, apenas.
+> > (B) R$ 540.000, apenas.
+> > (C) R$ 500.000 e receita de variação cambial de R$ 20.000.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 520.000 e receita de variação cambial de R$ 20.000.</mark>
+> > (E) <mark style="background:#affad1">R$ 500.000 e receita de variação cambial de R$ 40.000.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Dois momentos: a ==receita de vendas== entra pela taxa ==da transação== (100.000 × 5,00 = 500.000); a média só se usa quando não há taxa da transação. No balanço, o cliente vai ao fechamento (100.000 × 5,40 = 540.000), e a diferença de <span class="g-num">40.000</span> é receita de variação cambial. **(D)** usou a média na venda e por isso achou só 20.000 de variação.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Momento | Taxa | Valor |
+> > > | --- | --- | --- |
+> > > | venda (receita) | da transação 5,00 | 500.000 |
+> > > | balanço (cliente) | fechamento 5,40 | 540.000 |
+> > > | diferença | — | receita de variação 40.000 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC dá a média do mês de propósito: com taxa da transação conhecida, a média é distrator.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Ajustes de Conversão de Câmbio (CPC 02);]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5026` e `:3101` · caderno 108124625:Q3 (FCC SEFAZ-SP 2026)
+>
+> > [!question]- 17/11 16:43 · Contabilidade Avançada · Treino de Ágio no exterior (CPC 02) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — goodwill no exterior é ativo da entidade de lá, não da investidora
+> > Na consolidação de uma controlada no exterior, é **correto** afirmar:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">o goodwill da aquisição é ativo da investidora, mantido em reais pela taxa histórica.</mark>
+> > (B) a variação cambial da conversão do goodwill vai à DRE, como resultado financeiro.
+> > (C) os ativos e passivos da investida são convertidos às taxas históricas das operações.
+> > (D) <mark style="background:#affad1">o goodwill é ativo da entidade no exterior, expresso na moeda funcional dela e convertido pela taxa de fechamento, com a variação em outros resultados abrangentes.</mark>
+> > (E) as receitas e despesas são convertidas pela taxa de fechamento.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O goodwill pago na aquisição de controlada no exterior é ==ativo da entidade no exterior==, <span class="g-comp">não da investidora</span>: fica na moeda funcional de lá e é convertido como item patrimonial, pela ==taxa de fechamento==; a variação vai a ORA (AAC), nunca à DRE. **(A)** é o contrário em dois pontos: dono (investidora) e taxa (histórica).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Questão real da FCC (SEFAZ-SP 2025/2026): o combo dono no exterior → moeda funcional de lá → fechamento → ORA.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Ágio de controlada no exterior — conversão cambial]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5043-5049` · FCC 2025 SEFAZ-SP Q53 (gab. C oficial)
+>
+> > [!question]- 17/11 16:43 · Contabilidade Avançada · Treino de Variação cambial (CPC 02) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — câmbio caiu: receita pela taxa da transação e despesa de variação
+> > Em 1/7, a empresa vendeu a prazo por US$ 100.000 a cliente no exterior. O dólar valia R$ 5,00 em 1/7 e R$ 4,70 em 31/7, com média do mês de R$ 4,85. No resultado de julho, a empresa reconheceu receita de vendas de:
+> >
+> > (A) R$ 485.000, apenas.
+> > (B) <mark style="background:#affad1">R$ 500.000 e despesa de variação cambial de R$ 30.000.</mark>
+> > (C) R$ 470.000, apenas.
+> > (D) R$ 500.000 e receita de variação cambial de R$ 30.000.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 485.000 e despesa de variação cambial de R$ 15.000.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Mesmo ponto da 6, com o câmbio caindo: receita pela ==taxa da transação== (100.000 × 5,00 = 500.000); no fechamento o cliente vale 470.000, e a perda de <span class="g-num">30.000</span> é ==despesa== de variação cambial (direito a receber em US$ que encolhe). **(E)** de novo pôs a média na receita. Reincidência na mesma bateria (6 e 13).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Ajustes de Conversão de Câmbio (CPC 02);]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5026` e `:3101-3102` · caderno 108124625:Q8 (FCC DPE-RS 2017)
+>
+> > [!question]- 17/11 16:43 · Contabilidade Avançada · Treino de Empréstimos (CPC 08) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — custos de transação reduzem o passivo, não são despesa imediata
+> > Os custos de transação pagos ao banco na captação de um empréstimo:
+> >
+> > (A) <mark style="background:#affad1">reduzem o valor inicial do passivo e são apropriados ao resultado pela taxa efetiva.</mark>
+> > (B) são ativados no intangível.
+> > (C) aumentam o valor inicial do passivo.
+> > (D) são despesa só na liquidação do empréstimo.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">são despesa imediata na data da contratação.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Custos de transação ==reduzem o valor inicial do passivo== (a captação líquida é o que de fato entrou) e viram despesa aos poucos, embutidos na ==taxa efetiva== de juros, que fica maior que a contratual. **(E)** é o erro clássico que a nota aponta: lançá-los como despesa no dia da contratação.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > FCC cobra em cálculo (SEFAZ-SP 2025, Q66): passivo = captação líquida + encargos apropriados pela taxa efetiva.
+> >
+> > > [!quote]- 📜 Texto literal — CPC 08, item 12
+> > > Os custos de transação incorridos na captação de recursos por meio de instrumentos de dívida (...) devem ser contabilizados como redução do valor justo inicialmente reconhecido do instrumento de dívida emitido, para evidenciação do valor líquido recebido.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Variações Cambiais em Moeda Estrangeira (CPC 02)]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3111` e `:3117-3125` (CPC 08, item 12)
+>
+> > [!question]- 17/11 17:10 · Contabilidade Avançada · Treino de Variação cambial (CPC 02) pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — estoque fica na taxa do dia; só a dívida vai ao fechamento
+> > Em 10/12, uma empresa comprou mercadorias a prazo de fornecedor estrangeiro por US$ 50.000. O dólar valia R$ 5,20 em 10/12 e R$ 5,00 em 31/12, e a média de dezembro foi R$ 5,10. Nas demonstrações de dezembro, a empresa reconheceu estoque de:
+> >
+> > (A) R$ 255.000, apenas.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 250.000, apenas.</mark>
+> > (C) R$ 260.000 e despesa de variação cambial de R$ 10.000.
+> > (D) <mark style="background:#affad1">R$ 260.000 e receita de variação cambial de R$ 10.000.</mark>
+> > (E) R$ 255.000 e receita de variação cambial de R$ 5.000.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Na transação há dois itens, cada um com sua taxa. A ==entrada== (o estoque comprado) fica pela ==taxa do dia da compra==: 50.000 × 5,20 = 260.000, e não muda depois. O ==saldo a pagar== em dólar vai à <span class="g-cond">taxa de fechamento</span>: 50.000 × 5,00 = 250.000. A dívida encolheu 10.000 → receita de variação cambial. **(B)** levou o estoque à taxa de fechamento, que é só do saldo a pagar.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | O quê | Taxa | Diferença |
+> > > | --- | --- | --- |
+> > > | entrada: receita, estoque, ativo comprado | do dia da transação | — (fica assim) |
+> > > | saldo a receber ou a pagar em US$ | fechamento | variação cambial no resultado |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Aplicar o fechamento ao item que entrou (estoque/receita) em vez do saldo em moeda estrangeira.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Variações Cambiais em Moeda Estrangeira (CPC 02)]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3101` e `:3105` · `:5026` (a nota não traz a regra item monetário × não monetário do CPC 02)
+>
+> > [!question]- 17/11 17:10 · Contabilidade Avançada · Treino de Variação cambial (CPC 02) pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — clientes em US$ vão ao fechamento; receita fica na taxa do dia
+> > Em 20/12, uma empresa vendeu a prazo por US$ 80.000. O dólar valia R$ 4,90 em 20/12 e R$ 5,10 em 31/12, e a média de dezembro foi R$ 5,00. No balanço de 31/12 e no resultado de dezembro, a empresa apresentou:
+> >
+> > (A) Clientes de R$ 400.000 e receita de vendas de R$ 400.000.
+> > (B) Clientes de R$ 408.000 e receita de vendas de R$ 408.000, apenas.
+> > (C) <mark style="background:#affad1">Clientes de R$ 408.000, receita de vendas de R$ 392.000 e receita de variação cambial de R$ 16.000.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">Clientes de R$ 392.000 e receita de variação cambial de R$ 16.000.</mark>
+> > (E) Clientes de R$ 400.000, receita de vendas de R$ 392.000 e receita de variação cambial de R$ 8.000.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A ==receita de vendas== fica na taxa do dia: 80.000 × 4,90 = 392.000. O ==saldo de Clientes== em dólar vai à <span class="g-cond">taxa de fechamento</span>: 80.000 × 5,10 = 408.000; a diferença de 16.000 é receita de variação cambial. **(D)** acertou a variação, mas deixou Clientes na taxa do dia: se o saldo ficasse em 392.000, não haveria variação para reconhecer. Terceiro erro de hoje neste ponto (P5 6 e 13).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | O quê | Taxa | Diferença |
+> > > | --- | --- | --- |
+> > > | entrada: receita, estoque, ativo comprado | do dia da transação | — (fica assim) |
+> > > | saldo a receber ou a pagar em US$ | fechamento | variação cambial no resultado |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Se há variação cambial, o saldo em US$ tem de estar no fechamento: a variação é exatamente a diferença entre os dois.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 6.404/1976, art. 184, II
+> > > II – os recursos em moeda estrangeira com paridade estabelecida pelo órgão competente serão convertidos em moeda nacional à taxa de câmbio em vigor na data do balanço;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Ajustes de Conversão de Câmbio (CPC 02);]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3101`, `:3108-3109` e `:5026` · caderno 108124625:Q7 (FCC SEF-SC 2018)
 
 ### 16/11
 
