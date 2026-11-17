@@ -35,9 +35,11 @@ assuntos:
   - "- Ajustes de Conversão de Câmbio (CPC 02);"
   - "Variações Cambiais em Moeda Estrangeira (CPC 02)"
   - "Ágio de controlada no exterior - conversão cambial"
+  - "- Empréstimos;"
+  - "Risco Sacado ou *Forfait* (Confirming / Operação Fornecedor-Banco)"
 slot:
-total: 62
-acertos: 46
+total: 64
+acertos: 47
 tempo_min:
 erro_tipo:
 banca: FCC
@@ -59,5 +61,6 @@ obs: "Gerado de Questoes/Aula/2026-11-17.md pela /aula. Itens inéditos curtos, 
 - - Ajustes de Conversão de Câmbio (CPC 02); — 9/11
 - Variações Cambiais em Moeda Estrangeira (CPC 02) — 3/6
 - Ágio de controlada no exterior - conversão cambial — 1/2
+- Risco Sacado ou *Forfait* (Confirming / Operação Fornecedor-Banco) — 0/1
 
 Log completo: [[2026-11-17]] (`Questoes/Aula/`).

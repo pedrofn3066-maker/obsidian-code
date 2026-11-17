@@ -55,6 +55,8 @@ tags:
 >   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
 >   * **Assunto:** clientes em US$ vão ao fechamento; receita fica na taxa do dia (lote 5 da /aula).
 >   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** vira financiamento bancário com despesa financeira, não receita (lote P6 da /slot S2–S5 (pendentes)).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
 >   * **Assunto:** arrecadação vinculada não é tributo vinculado (lote R3 da /revisao S1).
 >   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
@@ -132,6 +134,12 @@ tags:
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
 >   * **Assunto:** isenção do ICMS: facultativa e não cumulável; receita dos 12 meses anteriores ao período de apuração (lote L1 da /aula).
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** quem se credita é o substituído, atualizado (lote P6 da /slot S2–S5 (pendentes)).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** alíquota interna × BC-ST menos o imposto próprio (lote P6 da /slot S2–S5 (pendentes)).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** diferimento sem convênio; ST progressiva exige LC (lote P6 da /slot S2–S5 (pendentes)).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
 
 > [!calendar]- 📅 16/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Macro Economia|P1 - Macro Economia]]

@@ -3085,7 +3085,7 @@ C – Empréstimos e Financiamentos    (Passivo Circulante ou PNC)  Valor Nomina
 
 ### Risco Sacado ou *Forfait* (Confirming / Operação Fornecedor-Banco)
 Operação estruturada em que o comprador de mercadorias convence uma instituição financeira a antecipar o pagamento de faturas ao seu fornecedor (p. 6-8):
-- **Natureza jurídica e econômica:** a empresa compradora deixa de ter uma dívida comercial com seu fornecedor (passivo de funcionamento sem juros explícitos) e <mark style="background:#fff88f">passa a figurar como devedora de um empréstimo financeiro oneroso perante o banco</mark>, assumindo despesas financeiras.
+- **Natureza jurídica e econômica:** a empresa compradora deixa de ter uma dívida comercial com seu fornecedor (passivo de funcionamento sem juros explícitos) e <mark style="background:#fff88f">passa a figurar como devedora de um empréstimo financeiro oneroso perante o banco</mark>, <mark style="background:rgba(255,0,0,0.25)">assumindo despesas financeiras</mark>.
 - **Caso Americanas S.A.:** a ocultação dessa dívida sob a rubrica comum de "Fornecedores" em vez de "Financiamentos / Risco Sacado" mascarou o endividamento bancário real da companhia.
 - **Lançamento contábil no comprador:**
   ```

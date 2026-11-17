@@ -34,7 +34,7 @@ tags:
 
 ### 17/11
 
-> [!calendar]- 📅 17/11/2026 (17 dúvidas · clique para expandir)
+> [!calendar]- 📅 17/11/2026 (18 dúvidas · clique para expandir)
 > > [!question]- 17/11 04:59 · Contabilidade Avançada · Treino de CPC 26 — itens extraordinários pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — vedado o rótulo de item extraordinário
 > > Uma enchente sem precedentes destrói um armazém da companhia e gera perda relevante. Segundo o CPC 26, essa perda deve ser:
 > >
@@ -503,6 +503,33 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#- Ajustes de Conversão de Câmbio (CPC 02);]]
 > > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3101`, `:3108-3109` e `:5026` · caderno 108124625:Q7 (FCC SEF-SC 2018)
+>
+> > [!question]- 17/11 19:06 · Contabilidade Avançada · Treino de risco sacado pela /slot S2–S5 (pendentes) (estilo FCC, item ilustrativo, sem lastro de prova) — vira financiamento bancário com despesa financeira, não receita
+> > Na operação de risco sacado (*forfait*), a empresa compradora deve:
+> >
+> > (A) manter a dívida em Fornecedores, porque a obrigação continua sendo comercial.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">reconhecer receita financeira pelo desconto que o banco concedeu ao fornecedor.</mark>
+> > (C) baixar Fornecedores em contrapartida ao patrimônio líquido.
+> > (D) <mark style="background:#affad1">baixar Fornecedores e reconhecer um financiamento perante o banco, apropriando os juros da antecipação como despesa financeira.</mark>
+> > (E) registrar os juros da antecipação como custo da mercadoria.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > No risco sacado o banco paga o fornecedor antes e o comprador passa a dever ao banco: a dívida ==deixa de ser comercial e vira financiamento oneroso==. Baixa Fornecedores, reconhece Financiamentos (risco sacado) e apropria os juros como <span class="g-comp">despesa financeira</span>. **(B)** inverte o lado: o desconto é do fornecedor com o banco; para o comprador só há encargo, nunca receita.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Lado | Antes | Depois |
+> > > | --- | --- | --- |
+> > > | Comprador | Fornecedores (sem juros) | Financiamento bancário (com juros) |
+> > > | Juros | — | despesa financeira na DRE |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Ver o desconto do fornecedor como ganho do comprador.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Risco Sacado ou *Forfait* (Confirming / Operação Fornecedor-Banco)]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3088` · CPC 14 LDI SEFAZ-RS, p. 6-8
 
 ### 16/11
 

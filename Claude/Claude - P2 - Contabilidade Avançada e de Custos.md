@@ -205,6 +205,19 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Contabilidade Avançada e de Custos#- Ajustes de Conversão de Câmbio (CPC 02);]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3101`, `:3108-3109` e `:5026` · caderno 108124625:Q7 (FCC SEF-SC 2018)
 
+> [!question]- 17/11/2026 · P2 - Contabilidade Avançada e de Custos · vira financiamento bancário com despesa financeira, não receita (análise enxuta do lote P6 da /slot S2–S5 (pendentes))
+> **Explicação do Tutor:**
+> Risco sacado = o comprador ==troca a dívida com o fornecedor por dívida com o banco==. Lançamento: D Fornecedores, D (-) Encargos a transcorrer, C Financiamentos – risco sacado. Juros vão para ==despesa financeira== ao longo do prazo. Esconder isso em Fornecedores foi o caso Americanas.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Lado | Antes | Depois |
+> > | --- | --- | --- |
+> > | Comprador | Fornecedores (sem juros) | Financiamento bancário (com juros) |
+> > | Juros | — | despesa financeira na DRE |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Risco Sacado ou *Forfait* (Confirming / Operação Fornecedor-Banco)]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3088` · CPC 14 LDI SEFAZ-RS, p. 6-8
+
 ### 16/11
 
 > [!question]- 16/11/2026 · P2 - Contabilidade Avançada e de Custos · estoque → PPI: diferença no resultado; PPI → uso próprio: custo atribuído (análise enxuta do lote R3 da /revisao S1)

@@ -26,9 +26,14 @@ assuntos:
   - "Recuperação extrajudicial"
   - "Encerramento da falência"
   - "Realização do ativo e pagamento"
+  - "Sociedades (Código Civil, arts. 981 a 1.122)"
+  - "Recuperação e falência (Lei 11.101/2005)"
+  - "Arrecadação e efeitos sobre as obrigações"
+  - "Crimes falimentares"
+  - "Sociedade em nome coletivo (arts. 1.039 a 1.044)"
 slot:
-total: 46
-acertos: 29
+total: 52
+acertos: 35
 tempo_min:
 erro_tipo:
 banca: FCC

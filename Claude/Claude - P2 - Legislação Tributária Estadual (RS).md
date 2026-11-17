@@ -67,6 +67,46 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 13.036/08: benefícios do Simples Nacional no ICMS]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:4621`, `:4629` e `:4635` · Lei 13.036/08, art. 2º (p. 1)
 
+> [!question]- 17/11/2026 · P2 - Legislação Tributária Estadual (RS) · quem se credita é o substituído, atualizado (análise enxuta do lote P6 da /slot S2–S5 (pendentes))
+> **Explicação do Tutor:**
+> Restituição na ST é sempre do ==substituído== (art. 10 da LC 87). Prazos: ==90 dias== sem decisão → crédito atualizado na escrita; decisão contrária irrecorrível → ==15 dias== para estornar, com acréscimos.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Momento | Efeito |
+> > | --- | --- |
+> > | 90 dias sem decisão | substituído se credita, atualizado |
+> > | decisão contrária irrecorrível | estorno em 15 dias, com acréscimos |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#ST — base presumida, MVA, ressarcimento e restituição]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5487` · LC 87/96, art. 10, p. 5-6
+
+> [!question]- 17/11/2026 · P2 - Legislação Tributária Estadual (RS) · alíquota interna × BC-ST menos o imposto próprio (análise enxuta do lote P6 da /slot S2–S5 (pendentes))
+> **Explicação do Tutor:**
+> ICMS-ST = ==alíquota interna × BC-ST − ICMS próprio==. A BC-ST já tem a MVA. Não confundir com o DIFAL, que é a ==diferença de alíquotas== sobre o valor da operação.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Instituto | Conta |
+> > | --- | --- |
+> > | ICMS-ST | (alíq. interna × BC-ST) − ICMS próprio |
+> > | DIFAL | (alíq. interna − alíq. interestadual) × valor da operação |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#ST — base presumida, MVA, ressarcimento e restituição]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5473` · LC 87/96, art. 8º, § 5º, p. 4-5
+
+> [!question]- 17/11/2026 · P2 - Legislação Tributária Estadual (RS) · diferimento sem convênio; ST progressiva exige LC (análise enxuta do lote P6 da /slot S2–S5 (pendentes))
+> **Explicação do Tutor:**
+> Três degraus: ==diferimento== = lei estadual, sem convênio (não é isenção); ==ST ao atacadista== = lei ordinária estadual com decreto; ==ST progressiva== = precisa de lei complementar federal.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ponto | O que exige | Julgado |
+> > | --- | --- | --- |
+> > | Diferimento | lei estadual, sem convênio | ADI 2056 |
+> > | ST ao atacadista | lei ordinária estadual + decreto | ADI 5.702 |
+> > | ST progressiva | lei complementar federal | RE 598.677 |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#Substituição tributária — regras gerais e modalidades]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5034` e `:5434` · Resumo Jurisp. Trib., p. 32–33
+
 ### 16/11
 
 > [!question]- 16/11/2026 · P2 - Legislação Tributária Estadual (RS) · veículo antigo: mais de 20 anos (análise enxuta do lote P1 da /slot S2)

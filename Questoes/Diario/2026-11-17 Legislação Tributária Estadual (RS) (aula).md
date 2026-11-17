@@ -20,9 +20,13 @@ assuntos:
   - "Não incidência, isenções e imunidades"
   - "Fato gerador - momento da ocorrência"
   - "Local da operação e da prestação"
+  - "Contribuinte"
+  - "Substituição tributária - regras gerais e modalidades"
+  - "ST - base presumida, MVA, ressarcimento e restituição"
+  - "Diferimento e suspensão"
 slot:
-total: 43
-acertos: 37
+total: 54
+acertos: 45
 tempo_min:
 erro_tipo:
 banca: FCC
@@ -36,5 +40,7 @@ obs: "Gerado de Questoes/Aula/2026-11-17.md pela /aula. Itens inéditos curtos, 
 - Lei Complementar nº 160/17 — 5/7
 - Benefícios fiscais estaduais, LC 24/75, CONFAZ e guerra fiscal — 3/5
 - - Lei 13.036/08: benefícios do Simples Nacional no ICMS — 5/7
+- Substituição tributária - regras gerais e modalidades — 3/4
+- ST - base presumida, MVA, ressarcimento e restituição — 1/3
 
 Log completo: [[2026-11-17]] (`Questoes/Aula/`).

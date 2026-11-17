@@ -5031,7 +5031,7 @@ Linha do tempo: reunião → **10 dias** (resolução no DOU, art. 2º §3º) �
 
 **STF (ADI 2056) — diferimento não é isenção nem imunidade**
 
-> O diferimento, pelo qual se transfere o momento do recolhimento do tributo cujo fato gerador já ocorreu, não pode ser confundido com a isenção ou com a imunidade e, dessa forma, pode ser disciplinado por lei estadual sem a prévia celebração de convênio.
+> O diferimento, pelo qual se transfere o momento do recolhimento do tributo cujo fato gerador já ocorreu, não pode ser confundido com a isenção ou com a imunidade e, dessa forma, pode ser disciplinado por lei estadual <mark style="background:rgba(255,0,0,0.25)">sem a prévia celebração de convênio</mark>.
 (Resumo comentado da LC 24/75, p. 1, citando ADI 2056)
 
 **LC 214/2025 (institui IBS/CBS), art. 543:** revoga os arts. 1º a 12, 14 e 15 da LC 24/75 a partir de 1º de janeiro de 2033 — mesma data da extinção do ICMS e do ISS. (p. 4)
@@ -5470,7 +5470,7 @@ A regra geral do art. 12 I é a **saída** da mercadoria; para a ST (p/ frente o
 > Art. 8º A base de cálculo, para fins de substituição tributária, será: I - em relação às operações ou prestações antecedentes ou concomitantes, o valor da operação ou prestação praticado pelo contribuinte substituído; II - em relação às operações ou prestações subsequentes, obtida pelo somatório das parcelas seguintes: a) o valor da operação ou prestação própria realizada pelo substituto tributário ou pelo substituído intermediário; b) o montante dos valores de seguro, de frete e de outros encargos cobrados ou transferíveis aos adquirentes ou tomadores de serviço; c) a margem de valor agregado, inclusive lucro, relativa às operações ou prestações subsequentes.
 > § 1º [...] o imposto devido pelas operações ou prestações antecedentes será pago pelo responsável, quando: I – da entrada ou recebimento da mercadoria, do bem ou do serviço; II - da saída subsequente por ele promovida, ainda que isenta ou não tributada; III - ocorrer qualquer saída ou evento que impossibilite a ocorrência do fato determinante do pagamento do imposto.
 > § 4º A margem a que se refere a alínea c do inciso II será estabelecida com base em preços usualmente praticados no mercado considerado, obtidos por levantamento, ainda que por amostragem, ou através de informações e outros elementos fornecidos por entidades representativas dos respectivos setores, adotando-se a média ponderada dos preços coletados.
-> § 5º O imposto a ser pago por substituição tributária [...] corresponderá à diferença entre o valor resultante da aplicação da alíquota prevista para as operações ou prestações internas do Estado de destino sobre a respectiva base de cálculo e o valor do imposto devido pela operação ou prestação própria do substituto.
+> § 5º O imposto a ser pago por substituição tributária [...] corresponderá à diferença entre o valor resultante da aplicação da alíquota prevista para as operações ou prestações internas do Estado de destino sobre a respectiva base de cálculo <mark style="background:rgba(255,0,0,0.25)">e o valor do imposto devido pela operação ou prestação própria do substituto</mark>.
 > § 6º Em substituição ao disposto no inciso II do caput, a base de cálculo [...] poderá ser o preço a consumidor final usualmente praticado no mercado considerado [...], adotando-se para sua apuração as regras estabelecidas no § 4º.
 (LC 87/96, art. 8º, p. 4-5)
 
@@ -5484,7 +5484,7 @@ A regra geral do art. 12 I é a **saída** da mercadoria; para a ST (p/ frente o
 **Art. 10 — restituição do ICMS-ST**
 
 > Art. 10. É assegurado ao contribuinte substituído o direito à restituição do valor do imposto pago por força da substituição tributária, correspondente ao fato gerador presumido que não se realizar.
-> § 1º Formulado o pedido de restituição e não havendo deliberação no prazo de noventa dias, o contribuinte substituído poderá se creditar, em sua escrita fiscal, do valor objeto do pedido, devidamente atualizado.
+> § 1º Formulado o pedido de restituição e não havendo deliberação no prazo de noventa dias, <mark style="background:rgba(255,0,0,0.25)">o contribuinte substituído poderá se creditar</mark>, em sua escrita fiscal, do valor objeto do pedido, devidamente atualizado.
 > § 2º [...] sobrevindo decisão contrária irrecorrível, o contribuinte substituído, no prazo de quinze dias da respectiva notificação, procederá ao estorno dos créditos lançados, também devidamente atualizados, com o pagamento dos acréscimos legais cabíveis.
 (LC 87/96, art. 10, p. 5-6)
 

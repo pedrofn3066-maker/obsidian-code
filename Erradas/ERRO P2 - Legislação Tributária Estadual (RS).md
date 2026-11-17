@@ -38,7 +38,7 @@ tags:
 
 ### 17/11
 
-> [!calendar]- 📅 17/11/2026 (6 dúvidas · clique para expandir)
+> [!calendar]- 📅 17/11/2026 (9 dúvidas · clique para expandir)
 > > [!question]- 17/11 10:36 · Legislação Tributária Estadual (RS) · Treino de transição do ICMS para o IBS (LC 87, art. 31-A) pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — deliberações do CONFAZ na redução gradual: maioria simples
 > > Na disciplina da redução gradual do ICMS e dos benefícios, de 2029 a 2032, as deliberações do CONFAZ são aprovadas por:
 > >
@@ -194,6 +194,94 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 13.036/08: benefícios do Simples Nacional no ICMS]]
 > > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:4621`, `:4629` e `:4635` · Lei 13.036/08, art. 2º (p. 1)
+>
+> > [!question]- 17/11 19:06 · LTE nacional · Treino de restituição do ICMS-ST pela /slot S2–S5 (pendentes) (estilo FCC, item ilustrativo, sem lastro de prova) — quem se credita é o substituído, atualizado
+> > O contribuinte substituído pede a restituição do ICMS-ST correspondente a um fato gerador presumido que não se realizou, e não há deliberação em 90 dias. Nesse caso:
+> >
+> > (A) o pedido considera-se indeferido.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">o substituto, e não o substituído, poderá se creditar do valor.</mark>
+> > (C) <mark style="background:#affad1">o substituído pode se creditar na escrita fiscal do valor do pedido, atualizado; se depois vier decisão contrária irrecorrível, estorna os créditos em 15 dias da notificação.</mark>
+> > (D) o substituído pode se creditar, sem atualização, e nunca precisará estornar.
+> > (E) o crédito só é admitido após decisão judicial.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O direito à restituição é de ==quem suportou o imposto antecipado: o contribuinte substituído==. Sem decisão em <span class="g-prazo">90 dias</span>, ele se credita na escrita fiscal do valor do pedido, <span class="g-cond">devidamente atualizado</span>; se vier decisão contrária irrecorrível, estorna em <span class="g-prazo">15 dias</span> da notificação. **(B)** troca o sujeito: o substituto só recolheu; quem pagou o preço com o imposto embutido foi o substituído.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Momento | Efeito |
+> > > | --- | --- |
+> > > | 90 dias sem decisão | substituído se credita, atualizado |
+> > > | decisão contrária irrecorrível | estorno em 15 dias, com acréscimos |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar substituído por substituto.
+> >
+> > > [!quote]- 📜 Texto literal — art. 10, §§ 1º e 2º, LC 87/96
+> > > § 1º Formulado o pedido de restituição e não havendo deliberação no prazo de noventa dias, o contribuinte substituído poderá se creditar, em sua escrita fiscal, do valor objeto do pedido, devidamente atualizado. § 2º [...] sobrevindo decisão contrária irrecorrível, o contribuinte substituído, no prazo de quinze dias da respectiva notificação, procederá ao estorno dos créditos lançados, também devidamente atualizados, com o pagamento dos acréscimos legais cabíveis.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#ST — base presumida, MVA, ressarcimento e restituição]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5487` · LC 87/96, art. 10, p. 5-6
+>
+> > [!question]- 17/11 19:06 · LTE nacional · Treino de cálculo do ICMS-ST pela /slot S2–S5 (pendentes) (estilo FCC, item ilustrativo, sem lastro de prova) — alíquota interna × BC-ST menos o imposto próprio
+> > O imposto a ser pago por substituição tributária corresponde:
+> >
+> > (A) à alíquota interna do destino sobre a base da ST, sem dedução.
+> > (B) à alíquota interestadual sobre a margem de valor agregado.
+> > (C) <mark style="background:#affad1">à diferença entre a alíquota interna do destino aplicada sobre a base da ST e o imposto devido pela operação própria do substituto.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">à diferença entre as alíquotas interna e interestadual sobre o valor da operação própria.</mark>
+> > (E) à soma do imposto próprio com a alíquota interna aplicada sobre a margem.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O ICMS-ST antecipa o imposto da cadeia toda e desconta o que o substituto já deve na própria venda: ==alíquota interna × BC-ST (com MVA) − imposto da operação própria==. **(D)** é a lógica do <span class="g-comp">DIFAL</span> (diferença de alíquotas sobre o valor da operação), contaminando a ST: lá não há MVA nem base presumida.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Instituto | Conta |
+> > > | --- | --- |
+> > > | ICMS-ST | (alíq. interna × BC-ST) − ICMS próprio |
+> > > | DIFAL | (alíq. interna − alíq. interestadual) × valor da operação |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar a fórmula da ST pela do DIFAL.
+> >
+> > > [!quote]- 📜 Texto literal — art. 8º, § 5º, LC 87/96
+> > > O imposto a ser pago por substituição tributária [...] corresponderá à diferença entre o valor resultante da aplicação da alíquota prevista para as operações ou prestações internas do Estado de destino sobre a respectiva base de cálculo e o valor do imposto devido pela operação ou prestação própria do substituto.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#ST — base presumida, MVA, ressarcimento e restituição]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5473` · LC 87/96, art. 8º, § 5º, p. 4-5
+>
+> > [!question]- 17/11 19:06 · LTE nacional · Treino de diferimento × ST no STF pela /slot S2–S5 (pendentes) (estilo FCC, item ilustrativo, sem lastro de prova) — diferimento sem convênio; ST progressiva exige LC
+> > Sobre a jurisprudência do STF no ICMS, considere: I. O diferimento pode ser disciplinado por lei estadual sem a prévia celebração de convênio. II. A ST que atribui ao estabelecimento atacadista o recolhimento nas operações subsequentes pode ser instituída por lei ordinária estadual, regulamentada por decreto. III. A ST progressiva dispensa previsão em lei complementar federal. Está **correto** o que se afirma em:
+> >
+> > (A) I, apenas.
+> > (B) <mark style="background:#affad1">I e II, apenas.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">II e III, apenas.</mark>
+> > (D) I e III, apenas.
+> > (E) I, II e III.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > **I certo:** diferimento só adia o recolhimento de um fato gerador que já ocorreu; ==não é isenção== e por isso <span class="g-cond">dispensa convênio</span> (ADI 2056). **II certo:** atribuir a ST ao atacadista cabe em <span class="g-comp">lei ordinária estadual</span> (ADI 5.702). **III errado:** a ST progressiva ==exige lei complementar federal== (RE 598.677). Você inverteu I e III: marcou que o diferimento precisaria de convênio e que a ST progressiva dispensaria LC. Na questão 7 da mesma bateria você acertou o diferimento isolado: o erro veio da combinação.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Ponto | O que exige | Julgado |
+> > > | --- | --- | --- |
+> > > | Diferimento | lei estadual, sem convênio | ADI 2056 |
+> > > | ST ao atacadista | lei ordinária estadual + decreto | ADI 5.702 |
+> > > | ST progressiva | lei complementar federal | RE 598.677 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Os dois julgados de ST vêm juntos: um pede lei ordinária, o outro LC.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#Substituição tributária — regras gerais e modalidades]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5034` e `:5434` · Resumo Jurisp. Trib., p. 32–33
 
 ### 16/11
 
