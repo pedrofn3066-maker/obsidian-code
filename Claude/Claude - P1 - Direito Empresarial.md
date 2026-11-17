@@ -8,6 +8,148 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 17/11
+
+> [!question]- 17/11/2026 · P1 - Direito Empresarial · quantia ilíquida prossegue; execuções suspensas inclusive do sócio solidário (análise enxuta do lote P1 da /slot S4)
+> **Explicação do Tutor:**
+> Stay period: ==suspende== prescrição e execuções (==inclusive== as dos credores particulares do sócio solidário) e proíbe qualquer constrição. Segue andando: ==quantia ilíquida== no juízo de origem, trabalhista até apurar o valor, execução fiscal.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Empresarial#Disposições comuns: o que suspende e o que não se exige]] — `MATERIAS/P1 - Direito Empresarial.md:55` e `:70` (art. 6º, § 1º e II, Lei 11.101/2005)
+
+> [!question]- 17/11/2026 · P1 - Direito Empresarial · contrato silente proíbe trabalhar fora (análise enxuta do lote P1 da /slot S4)
+> **Explicação do Tutor:**
+> Sócio de serviço: contrato ==silente proíbe== atividade estranha; só ==convenção em contrário== libera. Pena dupla: perde os lucros e é excluído. Lucros dele: ==média do valor das quotas==.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Empresarial#Sociedade simples: contrato, sócios e partilha dos resultados]] — `MATERIAS/P1 - Direito Empresarial.md:1548` (art. 1.006 do CC)
+
+> [!question]- 17/11/2026 · P1 - Direito Empresarial · depois do deferimento, só com a AGC (análise enxuta do lote P1 da /slot S4)
+> **Explicação do Tutor:**
+> Desistência da RJ: ==antes do deferimento==, livre; ==depois do deferimento do processamento==, só com aprovação da ==assembleia-geral de credores==. Nem juiz sozinho nem administrador judicial.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Empresarial#Pedido e plano de recuperação judicial]] — `MATERIAS/P1 - Direito Empresarial.md:401` (art. 52, § 4º, Lei 11.101/2005)
+
+> [!question]- 17/11/2026 · P1 - Direito Empresarial · pagos antes de todo o art. 83 (análise enxuta do lote P1 da /slot S4)
+> **Explicação do Tutor:**
+> Fila da falência: ==restituições== → ==extraconcursais (art. 84)== → concursais do art. 83 (trabalhista até 150 s.m., garantia real, tributário…). Extraconcursal = dívida da massa, vem antes de todo o art. 83.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ordem | O quê | Base |
+> > | --- | --- | --- |
+> > | 1 | restituições | art. 149 |
+> > | 2 | extraconcursais (dívidas da massa, AJ) | art. 84 |
+> > | 3 | concursais: trabalhista até 150 s.m., garantia real, tributário… | art. 83 |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Empresarial#Ordem de pagamento na falência]] — `MATERIAS/P1 - Direito Empresarial.md:605`, `:606` e `:633` (arts. 84 e 149, Lei 11.101/2005)
+
+> [!question]- 17/11/2026 · P1 - Direito Empresarial · ressalvas: trabalhistas, fiscais e não reguladas com falido autor (análise enxuta do lote P1 da /slot S4)
+> **Explicação do Tutor:**
+> Juízo universal da falência: atrai tudo, ==salvo trabalhista, fiscal e ação não regulada na lei em que o falido é autor==. Garantia real não escapa: só tem prioridade na fila.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Empresarial#Falência: disposições gerais]] — `MATERIAS/P1 - Direito Empresarial.md:572` (art. 76, Lei 11.101/2005)
+
+> [!question]- 17/11/2026 · P1 - Direito Empresarial · quem defere é a Fazenda, sem plano especial nem juiz (análise enxuta do lote P1 da /slot S4)
+> **Explicação do Tutor:**
+> Parcelamento fiscal na RJ: ==a Fazenda defere==, pela ==legislação específica== e pelos parâmetros do CTN. Sem plano especial, sem juiz. ME/EPP: prazo ==20% maior==.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Empresarial#Procedimento: objeção, aprovação, concessão e parcelamento fiscal]] — `MATERIAS/P1 - Direito Empresarial.md:426`, `:484`, `:485` e `:498` (art. 68, Lei 11.101/2005)
+
+> [!question]- 17/11/2026 · P1 - Direito Empresarial · empresa pública e SEM ficam fora (análise enxuta do lote P2 da /slot S4)
+> **Explicação do Tutor:**
+> Lei 11.101 = ==empresário e sociedade empresária==. Fora: ==estatais (EP e SEM)== e o ==sistema financeiro e de seguros== (banco, cooperativa de crédito, consórcio, previdência complementar, plano de saúde, seguradora, capitalização).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Sujeito | Lei 11.101? |
+> > | --- | --- |
+> > | empresário individual, LTDA, S.A., comandita | sim |
+> > | empresa pública, sociedade de economia mista | não (art. 2º, I) |
+> > | instituição financeira, cooperativa de crédito, seguradora etc. | não (art. 2º, II) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Empresarial#Âmbito e competência]] — `MATERIAS/P1 - Direito Empresarial.md:31`, `:32` e `:41` (arts. 1º e 2º, Lei 11.101/2005)
+
+> [!question]- 17/11/2026 · P1 - Direito Empresarial · principal estabelecimento, não sede nem Junta (análise enxuta do lote P2 da /slot S4)
+> **Explicação do Tutor:**
+> Juízo da RJ, da recuperação extrajudicial e da falência: ==principal estabelecimento do devedor== (onde está o centro dos negócios), ou a ==filial== da empresa com sede fora do Brasil. Sede no contrato e Junta não decidem.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Empresarial#Âmbito e competência]] — `MATERIAS/P1 - Direito Empresarial.md:33` e `:44` (art. 3º, Lei 11.101/2005)
+
+> [!question]- 17/11/2026 · P1 - Direito Empresarial · 2 anos de atividade; 5 anos sem outra RJ (análise enxuta do lote P2 da /slot S4)
+> **Explicação do Tutor:**
+> Quem pede RJ: ==mais de 2 anos== de atividade regular + não ser falido (ou responsabilidades extintas) + ==5 anos== sem RJ (comum ou especial) + sem condenação por crime falimentar. Gancho: 2 para entrar, 5 para voltar.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Empresarial#Recuperação judicial: quem pede, o que se sujeita e meios]] — `MATERIAS/P1 - Direito Empresarial.md:259`, `:269` a `:271` (art. 48, Lei 11.101/2005)
+
+> [!question]- 17/11/2026 · P1 - Direito Empresarial · todos os existentes no pedido, vencidos ou não (análise enxuta do lote P2 da /slot S4)
+> **Explicação do Tutor:**
+> RJ: entra ==todo crédito existente na data do pedido, ainda que não vencido==; o critério é temporal, não de preferência. Depois do pedido: fora do plano; na falência, extraconcursal.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Empresarial#Recuperação judicial: quem pede, o que se sujeita e meios]] — `MATERIAS/P1 - Direito Empresarial.md:260` e `:280` (art. 49, Lei 11.101/2005)
+
+> [!question]- 17/11/2026 · P1 - Direito Empresarial · valores mobiliários sim; imobiliários não existe (análise enxuta do lote P2 da /slot S4)
+> **Explicação do Tutor:**
+> Meios de RJ (art. 50, rol aberto): prazos especiais, cisão/fusão/incorporação, ==alteração do controle==, trespasse, ==sociedade de credores==, ==usufruto da empresa==, administração compartilhada, emissão de valores ==mobiliários==, conversão de dívida em capital. Desconfie da palavra trocada.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Empresarial#Recuperação judicial: quem pede, o que se sujeita e meios]] — `MATERIAS/P1 - Direito Empresarial.md:261` e `:296` a `:306` (art. 50, Lei 11.101/2005)
+
+> [!question]- 17/11/2026 · P1 - Direito Empresarial · prescrição suspensa, não interrompida; inclusive sócio solidário (análise enxuta do lote P2 da /slot S4)
+> **Explicação do Tutor:**
+> Stay period: ==suspensão== da prescrição (não interrupção) e das execuções, ==inclusive== as dos credores particulares do sócio solidário. Reincidente: errou o mesmo artigo na P1 e na P2 de 17/11.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Empresarial#Disposições comuns: o que suspende e o que não se exige]] — `MATERIAS/P1 - Direito Empresarial.md:53`, `:67`, `:68` e `:107` (art. 6º, I e II; art. 82-A, Lei 11.101/2005)
+
+> [!question]- 17/11/2026 · P1 - Direito Empresarial · 15 dias antes do requerimento, se não alienada (análise enxuta do lote P2 da /slot S4)
+> **Explicação do Tutor:**
+> Restituição: proprietário do bem arrecadado + vendedor a crédito que entregou nos ==15 dias antes do requerimento==, ==se a coisa não foi alienada==. 90 dias é o termo legal, não a restituição.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Empresarial#Pedido de restituição]] — `MATERIAS/P1 - Direito Empresarial.md:675` e `:683` (art. 85, parágrafo único, Lei 11.101/2005)
+
+> [!question]- 17/11/2026 · P1 - Direito Empresarial · 129 é objetivo; 130 exige conluio e prejuízo (análise enxuta do lote P2 da /slot S4)
+> **Explicação do Tutor:**
+> Art. 129 = ==ineficácia objetiva== (lista; sem prova de fraude nem de conhecimento). Art. 130 = ==revocatória== (conluio + prejuízo), proposta por AJ, credor ou MP em ==3 anos==. Atos feitos na forma do plano não caem (art. 131).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Ineficácia (art. 129) | Revocatória (art. 130) |
+> > | --- | --- | --- |
+> > | Fraude | irrelevante | exige conluio fraudulento |
+> > | Prejuízo | irrelevante | exige efetivo prejuízo |
+> > | Quem | declarada de ofício ou por alegação | AJ, credor ou MP, em 3 anos |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Empresarial#Ineficácia e ação revocatória]] — `MATERIAS/P1 - Direito Empresarial.md:816` a `:819`, `:824` e `:834` (arts. 129 a 132, Lei 11.101/2005)
+
+> [!question]- 17/11/2026 · P1 - Direito Empresarial · da decretação até a extinção das obrigações (análise enxuta do lote P2 da /slot S4)
+> **Explicação do Tutor:**
+> Falido: ==inabilitado da decretação até a sentença que extingue as obrigações== (art. 102). Sem prazo fixo; o que encurta é extinguir as obrigações (art. 158).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Empresarial#Falido e autofalência]] — `MATERIAS/P1 - Direito Empresarial.md:764` e `:770` (art. 102, Lei 11.101/2005)
+
+> [!question]- 17/11/2026 · P1 - Direito Empresarial · tributário fora; trabalhista com sindicato; sem RJ pendente (análise enxuta do lote P2 da /slot S4)
+> **Explicação do Tutor:**
+> Recuperação extrajudicial: ==tributário fora==; trabalhista ==só com negociação coletiva==; ==não suspende== ações; vedada com ==RJ pendente== ou RJ/homologação há menos de 2 anos.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Empresarial#Recuperação extrajudicial]] — `MATERIAS/P1 - Direito Empresarial.md:917`, `:918` e `:927` (art. 161, §§ 1º a 4º, Lei 11.101/2005)
+
+> [!question]- 17/11/2026 · P1 - Direito Empresarial · suspensão automática, inclusive credor particular do sócio solidário (análise enxuta do lote 1 da /aula)
+> **Explicação do Tutor:**
+> Art. 6º: deferiu, ==suspende automaticamente== (sem adesão, sem pedido) prescrição, execuções e constrições, ==inclusive== as execuções dos credores particulares do sócio solidário. Adesão de credor é da recuperação extrajudicial.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Empresarial#Disposições comuns: o que suspende e o que não se exige]] — `MATERIAS/P1 - Direito Empresarial.md:53` e `:68` (art. 6º, II, Lei 11.101/2005)
+
 ### 10/11
 
 > [!question]- 10/11/2026 · Direito Empresarial · Nome empresarial: não se aliena; o adquirente usa como sucessor (slot S4, lote P5)

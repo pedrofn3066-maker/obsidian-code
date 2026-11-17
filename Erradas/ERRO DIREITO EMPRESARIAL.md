@@ -24,6 +24,392 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 17/11
+
+> [!calendar]- 📅 17/11/2026 (17 dúvidas · clique para expandir)
+> > [!question]- 17/11 09:39 · Direito Empresarial · Treino de stay period (art. 6º) pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — quantia ilíquida prossegue; execuções suspensas inclusive do sócio solidário
+> > Decretada a falência ou deferido o processamento da recuperação judicial:
+> >
+> > (A) fica proibida a penhora, mas não o sequestro, de bens do devedor por créditos sujeitos ao concurso.
+> > (B) os prazos prescricionais das obrigações sujeitas ao regime ficam interrompidos.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">suspendem-se as execuções contra o devedor, salvo as dos credores particulares do sócio solidário.</mark>
+> > (D) <mark style="background:#affad1">a ação que demanda quantia ilíquida prossegue no juízo em que estiver.</mark>
+> > (E) suspendem-se todas as ações contra os sócios da falida, exceto as de alimentos.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O stay period congela o que já tem valor certo, mas ==a ação que demanda quantia ilíquida segue no juízo onde está==: ainda não há crédito apurado para habilitar. **(C)** inverte a regra: a suspensão alcança <span class="g-cond">inclusive</span> as execuções dos credores particulares do sócio solidário (art. 6º, II). Os outros erros: prescrição é <span class="g-cond">suspensa</span>, não interrompida; e o inciso III proíbe penhora **e** sequestro.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Transformar o "inclusive" do inciso II em "salvo".
+> >
+> > > [!quote]- 📜 Texto literal — art. 6º, II e § 1º, Lei 11.101/2005
+> > > II - suspensão das execuções ajuizadas contra o devedor, inclusive daquelas dos credores particulares do sócio solidário, relativas a créditos ou obrigações sujeitos à recuperação judicial ou à falência;
+> > > § 1º Terá prosseguimento no juízo no qual estiver se processando a ação que demandar quantia ilíquida.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Empresarial#Disposições comuns: o que suspende e o que não se exige]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Empresarial.md:55` e `:70` (art. 6º, § 1º e II, Lei 11.101/2005)
+>
+> > [!question]- 17/11 09:39 · Direito Empresarial · Treino de sócio de serviço pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — contrato silente proíbe trabalhar fora
+> > Na sociedade simples, Ana contribui só com serviços, e o contrato não fala em exclusividade. Ana:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">pode empregar-se em atividade estranha, se houver compatibilidade de horário, sem perder os lucros.</mark>
+> > (B) pode empregar-se em atividade estranha, mas perde só os lucros do exercício.
+> > (C) só fica impedida de trabalhar fora se o contrato proibir expressamente.
+> > (D) pode empregar-se livremente, porque a vedação vale só na sociedade limitada.
+> > (E) <mark style="background:#affad1">não pode empregar-se em atividade estranha à sociedade, sob pena de perder os lucros e ser excluída.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A regra é a **proibição**; a liberdade é que precisa de cláusula: o sócio de serviços ==não pode, salvo convenção em contrário, empregar-se em atividade estranha==, sob pena de perder os lucros **e** ser excluído. **(A)** é exatamente o item I do seu erro de 27/10 (#537190): contrato silente + compatibilidade de horário. O silêncio proíbe.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência: mesmo ponto do erro de 27/10 (#537190, item I), agora em caso prático.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Empresarial#Sociedade simples: contrato, sócios e partilha dos resultados]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Empresarial.md:1548` (art. 1.006 do CC)
+>
+> > [!question]- 17/11 09:39 · Direito Empresarial · Treino de desistência da recuperação judicial pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — depois do deferimento, só com a AGC
+> > Sobre a recuperação judicial, é **correto** afirmar:
+> >
+> > (A) o devedor pode desistir do pedido a qualquer tempo, mesmo depois da concessão.
+> > (B) deferido o processamento, a desistência depende só de homologação do juiz, ouvido o Ministério Público.
+> > (C) antes da concessão, o devedor pode desistir independentemente dos credores, ainda que já deferido o processamento.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">deferido o processamento, a desistência depende da concordância do administrador judicial.</mark>
+> > (E) <mark style="background:#affad1">deferido o processamento, o devedor só pode desistir com aprovação da assembleia-geral de credores.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Depois que o juiz defere o processamento, o pedido deixa de ser só do devedor: ele ==só desiste com aprovação da assembleia-geral de credores==. O administrador judicial **(D)** fiscaliza, mas não autoriza a desistência; quem decide são os credores, na AGC (que tem a desistência entre suas atribuições, art. 35, I, d).
+> >
+> > > [!quote]- 📜 Texto literal — art. 52, § 4º, Lei 11.101/2005
+> > > O devedor não poderá desistir do pedido de recuperação judicial após o deferimento de seu processamento, salvo se obtiver aprovação da desistência na assembléia-geral de credores.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Empresarial#Pedido e plano de recuperação judicial]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Empresarial.md:401` (art. 52, § 4º, Lei 11.101/2005)
+>
+> > [!question]- 17/11 09:39 · Direito Empresarial · Treino de extraconcursais pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — pagos antes de todo o art. 83
+> > Na falência, os créditos extraconcursais, como a remuneração do administrador judicial:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">são pagos depois dos créditos trabalhistas, limitados a 150 salários-mínimos.</mark>
+> > (B) são pagos depois dos créditos tributários.
+> > (C) <mark style="background:#affad1">são pagos antes dos créditos concursais, inclusive os trabalhistas e os tributários.</mark>
+> > (D) concorrem em igualdade com os créditos com garantia real.
+> > (E) só são pagos depois de consolidado o quadro-geral e pagos os quirografários.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Extraconcursal é ==dívida da própria massa== (o que se gasta para a falência andar). Por isso ==é pago com precedência sobre todos os créditos do art. 83==, inclusive o trabalhista do inciso I. **(A)** põe o trabalhista concursal na frente: o limite de <span class="g-num">150 salários-mínimos</span> é da fila do art. 83, que só começa depois dos extraconcursais. Sequência do art. 149: restituições → extraconcursais → quadro-geral (art. 83).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Ordem | O quê | Base |
+> > > | --- | --- | --- |
+> > > | 1 | restituições | art. 149 |
+> > > | 2 | extraconcursais (dívidas da massa, AJ) | art. 84 |
+> > > | 3 | concursais: trabalhista até 150 s.m., garantia real, tributário… | art. 83 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Pôr o trabalhista (concursal) antes da dívida da massa.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Empresarial#Ordem de pagamento na falência]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Empresarial.md:605`, `:606` e `:633` (arts. 84 e 149, Lei 11.101/2005)
+>
+> > [!question]- 17/11 09:39 · Direito Empresarial · Treino de juízo universal da falência pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — ressalvas: trabalhistas, fiscais e não reguladas com falido autor
+> > O juízo da falência é indivisível e competente para todas as ações sobre bens, interesses e negócios do falido, ressalvadas:
+> >
+> > (A) apenas as causas fiscais.
+> > (B) as causas cíveis de valor superior a 40 salários-mínimos.
+> > (C) apenas as causas trabalhistas.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">as execuções movidas por credores com garantia real.</mark>
+> > (E) <mark style="background:#affad1">as causas trabalhistas, as fiscais e as não reguladas na lei em que o falido for autor ou litisconsorte ativo.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O juízo da falência é ==indivisível== (atrai tudo), com três ressalvas: <span class="g-comp">causas trabalhistas, fiscais</span> e as ==não reguladas na lei em que o falido seja autor ou litisconsorte ativo==. Credor com garantia real **(D)** não tem foro próprio: entra na fila do art. 83 (inciso II) dentro do juízo falimentar. E mesmo as ressalvadas prosseguem com o administrador judicial representando a massa.
+> >
+> > > [!quote]- 📜 Texto literal — art. 76, Lei 11.101/2005
+> > > O juízo da falência é indivisível e competente para conhecer todas as ações sobre bens, interesses e negócios do falido, ressalvadas as causas trabalhistas, fiscais e aquelas não reguladas nesta Lei em que o falido figurar como autor ou litisconsorte ativo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Empresarial#Falência: disposições gerais]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Empresarial.md:572` (art. 76, Lei 11.101/2005)
+>
+> > [!question]- 17/11 09:39 · Direito Empresarial · Treino de parcelamento fiscal na RJ pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — quem defere é a Fazenda, sem plano especial nem juiz
+> > Na recuperação judicial, o parcelamento dos créditos tributários:
+> >
+> > (A) <mark style="background:#affad1">pode ser deferido pelas Fazendas Públicas, nos termos da legislação específica, e ME e EPP têm prazos 20% maiores.</mark>
+> > (B) é vedado, porque o crédito tributário não se sujeita à recuperação.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">depende de plano especial e de decisão fundamentada do juiz.</mark>
+> > (D) pode ser deferido, e ME e EPP têm prazos 20% menores.
+> > (E) é concedido pelo juiz da recuperação, ouvida a assembleia de credores.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Quem dá o parcelamento é o **credor**, não o juiz: ==as Fazendas Públicas (e o INSS) podem deferir, nos termos da legislação específica==. O art. 68 não exige plano especial nem decisão judicial **(C)**; ME e EPP têm prazos <span class="g-num">20% superiores</span>. É o mesmo erro clássico da prova de MT 2026 que a nota registra.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Inventar condição (plano especial, decisão do juiz) ou inverter o 20% para "inferior".
+> >
+> > > [!quote]- 📜 Texto literal — art. 68, Lei 11.101/2005
+> > > As Fazendas Públicas e o Instituto Nacional do Seguro Social – INSS poderão deferir, nos termos da legislação específica, parcelamento de seus créditos, em sede de recuperação judicial, de acordo com os parâmetros estabelecidos na Lei nº 5.172, de 25 de outubro de 1966 - Código Tributário Nacional.
+> > > Parágrafo único. As microempresas e empresas de pequeno porte farão jus a prazos 20% (vinte por cento) superiores àqueles regularmente concedidos às demais empresas.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Empresarial#Procedimento: objeção, aprovação, concessão e parcelamento fiscal]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Empresarial.md:426`, `:484`, `:485` e `:498` (art. 68, Lei 11.101/2005)
+>
+> > [!question]- 17/11 10:00 · Direito Empresarial · Treino de âmbito da Lei 11.101 pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — empresa pública e SEM ficam fora
+> > **Não** se sujeita à Lei 11.101/2005:
+> >
+> > (A) a sociedade anônima fechada.
+> > (B) <mark style="background:#affad1">a sociedade de economia mista.</mark>
+> > (C) a sociedade limitada.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">o empresário individual.</mark>
+> > (E) a sociedade em comandita por ações.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A lei vale para o ==empresário e a sociedade empresária== (o "devedor"); o empresário individual **(D)** é justamente o primeiro destinatário dela. Ficam de fora, por escolha do art. 2º, as <span class="g-comp">empresas públicas e sociedades de economia mista</span> e as instituições do sistema financeiro e de seguros (instituição financeira, cooperativa de crédito, consórcio, previdência complementar, plano de saúde, seguradora, capitalização).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Sujeito | Lei 11.101? |
+> > > | --- | --- |
+> > > | empresário individual, LTDA, S.A., comandita | sim |
+> > > | empresa pública, sociedade de economia mista | não (art. 2º, I) |
+> > > | instituição financeira, cooperativa de crédito, seguradora etc. | não (art. 2º, II) |
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Empresarial#Âmbito e competência]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Empresarial.md:31`, `:32` e `:41` (arts. 1º e 2º, Lei 11.101/2005)
+>
+> > [!question]- 17/11 10:00 · Direito Empresarial · Treino de juízo competente pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — principal estabelecimento, não sede nem Junta
+> > O juízo competente para homologar a recuperação extrajudicial, deferir a recuperação judicial ou decretar a falência é o:
+> >
+> > (A) da sede estatutária do devedor.
+> > (B) do domicílio do credor que requerer a falência.
+> > (C) do local onde estiver a maior parte dos credores.
+> > (D) <mark style="background:#affad1">do local do principal estabelecimento do devedor ou da filial de empresa com sede fora do Brasil.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">do local da Junta Comercial em que o devedor estiver inscrito.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Seu raciocínio ia bem (o critério é do **devedor**, não do credor), mas o local é o ==principal estabelecimento do devedor==, onde ele concentra o negócio, e não o endereço formal: nem a sede do contrato **(A)** nem a Junta onde está inscrito **(E)**. Empresa estrangeira: o juízo da <span class="g-comp">filial no Brasil</span>.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Empresarial#Âmbito e competência]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Empresarial.md:33` e `:44` (art. 3º, Lei 11.101/2005)
+>
+> > [!question]- 17/11 10:00 · Direito Empresarial · Treino de requisitos da recuperação judicial pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — 2 anos de atividade; 5 anos sem outra RJ
+> > Para pedir recuperação judicial, o devedor deve, entre outros requisitos:
+> >
+> > I. não ser falido ou, se foi, ter as responsabilidades extintas por sentença transitada em julgado.
+> > II. não ter obtido recuperação judicial há menos de 10 anos.
+> > III. exercer regularmente suas atividades há mais de 5 anos.
+> > IV. não ter sido condenado, nem ter administrador ou sócio controlador condenado, por crime previsto na Lei 11.101.
+> >
+> > Está correto o que se afirma **apenas** em:
+> >
+> > (A) I, II e IV.
+> > (B) II e III.
+> > (C) <mark style="background:#affad1">I e IV.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">I, III e IV.</mark>
+> > (E) III e IV.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Você acertou o II (o prazo é menor: <span class="g-prazo">5 anos</span>), mas aceitou o III. A atividade regular exigida é de ==mais de 2 anos==, não de 5. Os dois números se cruzam: <span class="g-prazo">2 anos</span> de atividade e <span class="g-prazo">5 anos</span> sem outra RJ (inclusive a do plano especial).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar os dois prazos do art. 48 (2 anos de atividade × 5 anos sem RJ).
+> >
+> > > [!quote]- 📜 Texto literal — art. 48, caput, I e II, Lei 11.101/2005
+> > > Poderá requerer recuperação judicial o devedor que, no momento do pedido, exerça regularmente suas atividades há mais de 2 (dois) anos e que atenda aos seguintes requisitos, cumulativamente:
+> > > I – não ser falido e, se o foi, estejam declaradas extintas, por sentença transitada em julgado, as responsabilidades daí decorrentes;
+> > > II – não ter, há menos de 5 (cinco) anos, obtido concessão de recuperação judicial;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Empresarial#Recuperação judicial: quem pede, o que se sujeita e meios]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Empresarial.md:259`, `:269` a `:271` (art. 48, Lei 11.101/2005)
+>
+> > [!question]- 17/11 10:00 · Direito Empresarial · Treino de créditos sujeitos à RJ pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — todos os existentes no pedido, vencidos ou não
+> > Estão sujeitos à recuperação judicial:
+> >
+> > (A) só os créditos vencidos na data do pedido.
+> > (B) só os créditos constituídos depois do deferimento do processamento.
+> > (C) os créditos existentes na data do pedido, exceto os quirografários.
+> > (D) só os créditos vencidos na data do pedido; os vincendos ficam fora do plano.
+> > (E) <mark style="background:#affad1">todos os créditos existentes na data do pedido, ainda que não vencidos.</mark>
+> >
+> > **Marquei:** 🟩 E (acerto com motivo errado) · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Letra certa, motivo errado. O crédito não entra na RJ para "pegar preferência menor na fila": na RJ não há fila de pagamento (fila é coisa da falência, art. 83). O critério é só a ==data do pedido==: tudo o que existe nela, ==vencido ou não==, se sujeita e é renegociado no plano; o credor conserva os direitos contra coobrigados e fiadores. O que nasce **depois** do pedido fica fora e, se houver falência, vira extraconcursal (art. 67).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Empresarial#Recuperação judicial: quem pede, o que se sujeita e meios]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Empresarial.md:260` e `:280` (art. 49, Lei 11.101/2005)
+>
+> > [!question]- 17/11 10:00 · Direito Empresarial · Treino de meios de recuperação judicial pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — valores mobiliários sim; imobiliários não existe
+> > São meios de recuperação judicial, observada a legislação de cada caso, **exceto**:
+> >
+> > (A) <mark style="background:#affad1">emissão de valores imobiliários.</mark>
+> > (B) trespasse do estabelecimento, inclusive à sociedade constituída pelos próprios empregados.
+> > (C) alteração do controle societário.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">constituição de sociedade de credores.</mark>
+> > (E) usufruto da empresa.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O rol do art. 50 é **aberto** ("dentre outros") e traz ==constituição de sociedade de credores== (X), além de usufruto da empresa, trespasse e alteração do controle. A pegadinha está numa letra: a lei fala em emissão de valores ==mobiliários== (ações, debêntures); "valores imobiliários" não existe no rol.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar uma palavra (mobiliários → imobiliários) num rol que parece todo plausível.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Empresarial#Recuperação judicial: quem pede, o que se sujeita e meios]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Empresarial.md:261` e `:296` a `:306` (art. 50, Lei 11.101/2005)
+>
+> > [!question]- 17/11 10:00 · Direito Empresarial · Treino de stay period (art. 6º) pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — prescrição suspensa, não interrompida; inclusive sócio solidário
+> > Sobre o regime falimentar em vigor, assinale a **correta**.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">A decretação da falência interrompe a prescrição das obrigações do devedor sujeitas ao regime da lei.</mark>
+> > (B) A falência pode ser estendida aos sócios de responsabilidade limitada e aos administradores, além da desconsideração da personalidade jurídica.
+> > (C) <mark style="background:#affad1">O deferimento do processamento da RJ suspende as execuções contra o devedor, inclusive as dos credores particulares do sócio solidário, quanto a créditos sujeitos ao regime.</mark>
+> > (D) Só os créditos já vencidos na data do pedido se sujeitam à recuperação judicial.
+> > (E) A ação que demanda quantia ilíquida é remetida ao juízo da recuperação judicial.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O art. 6º ==suspende== (não interrompe) a prescrição: o prazo para e, depois, volta a correr de onde parou; interromper zeraria a contagem. Correta é a **(C)**, com o "inclusive" do sócio solidário que você trocou por "salvo" na P1. **(B)** é vedada (art. 82-A, só por desconsideração); **(E)** a ilíquida fica no juízo de origem.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência no mesmo dia (P1 item 1): o art. 6º, agora pelo verbo (interromper × suspender).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Empresarial#Disposições comuns: o que suspende e o que não se exige]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Empresarial.md:53`, `:67`, `:68` e `:107` (art. 6º, I e II; art. 82-A, Lei 11.101/2005)
+>
+> > [!question]- 17/11 10:00 · Direito Empresarial · Treino de pedido de restituição pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — 15 dias antes do requerimento, se não alienada
+> > Na falência, além do proprietário de bem arrecadado, pode pedir a restituição o vendedor de coisa vendida a crédito e entregue ao devedor:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">nos 90 dias anteriores ao requerimento de falência, ainda que já alienada.</mark>
+> > (B) <mark style="background:#affad1">nos 15 dias anteriores ao requerimento de falência, se ainda não alienada.</mark>
+> > (C) nos 15 dias anteriores à sentença de falência, ainda que já alienada.
+> > (D) a qualquer tempo, desde que dentro do termo legal.
+> > (E) nos 30 dias anteriores ao requerimento de falência, se ainda não alienada.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A ideia: quem vendeu fiado às vésperas da quebra pode ==pegar a coisa de volta==, desde que ela ainda esteja lá. Janela curta, <span class="g-prazo">15 dias</span> antes do ==requerimento== de falência, e condição: <span class="g-cond">se ainda não alienada</span>. Os 90 dias **(A)** são do termo legal (art. 99), outro instituto; e coisa já vendida não tem como voltar.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar o prazo pelo do termo legal (90 dias) e tirar a condição "se ainda não alienada".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Empresarial#Pedido de restituição]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Empresarial.md:675` e `:683` (art. 85, parágrafo único, Lei 11.101/2005)
+>
+> > [!question]- 17/11 10:00 · Direito Empresarial · Treino de ineficácia × ação revocatória pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — 129 é objetivo; 130 exige conluio e prejuízo
+> > Sobre os atos praticados antes da falência, assinale a **correta**.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">O pagamento de dívida não vencida dentro do termo legal só é ineficaz se provada a intenção de fraudar credores.</mark>
+> > (B) A ação revocatória dispensa a prova do prejuízo da massa e só pode ser proposta pelo administrador judicial.
+> > (C) A ação revocatória pode ser proposta em até 5 anos da decretação da falência.
+> > (D) <mark style="background:#affad1">Os atos do art. 129 são ineficazes perante a massa, conheça ou não o contratante a crise; o ato revogável exige conluio fraudulento e efetivo prejuízo da massa.</mark>
+> > (E) Os atos ineficazes do art. 129 são sempre declarados ineficazes, mesmo que previstos e realizados na forma do plano de recuperação judicial.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > São dois remédios diferentes. A **ineficácia** do art. 129 é ==objetiva==: basta o ato estar na lista (pagar dívida não vencida no termo legal, por exemplo), <span class="g-cond">tenha ou não o contratante conhecimento da crise, seja ou não intenção do devedor fraudar</span>. A **revocatória** do art. 130 é ==subjetiva==: exige <span class="g-cond">conluio fraudulento</span> e <span class="g-cond">efetivo prejuízo</span>. Você levou a exigência de fraude do 130 para o 129.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Ineficácia (art. 129) | Revocatória (art. 130) |
+> > > | --- | --- | --- |
+> > > | Fraude | irrelevante | exige conluio fraudulento |
+> > > | Prejuízo | irrelevante | exige efetivo prejuízo |
+> > > | Quem | declarada de ofício ou por alegação | AJ, credor ou MP, em 3 anos |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Pedir intenção de fraudar no art. 129, que a dispensa expressamente.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Empresarial#Ineficácia e ação revocatória]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Empresarial.md:816` a `:819`, `:824` e `:834` (arts. 129 a 132, Lei 11.101/2005)
+>
+> > [!question]- 17/11 10:00 · Direito Empresarial · Treino de inabilitação do falido pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — da decretação até a extinção das obrigações
+> > O falido fica inabilitado para exercer atividade empresarial:
+> >
+> > (A) até o encerramento da falência por sentença.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">por 5 anos contados da decretação da falência.</mark>
+> > (C) <mark style="background:#affad1">desde a decretação da falência até a sentença que extingue suas obrigações.</mark>
+> > (D) só se for condenado por crime falimentar.
+> > (E) desde o pedido de falência até a homologação das contas do administrador judicial.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A inabilitação não tem prazo fixo: começa na ==decretação da falência== e vai ==até a sentença que extingue as obrigações== do falido. Depois, ele pede ao juiz a anotação no registro. Os 5 anos **(B)** não existem aqui; o efeito da condenação por crime falimentar é outro, ressalvado no próprio artigo (art. 181, § 1º).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Empresarial#Falido e autofalência]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Empresarial.md:764` e `:770` (art. 102, Lei 11.101/2005)
+>
+> > [!question]- 17/11 10:00 · Direito Empresarial · Treino de recuperação extrajudicial pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — tributário fora; trabalhista com sindicato; sem RJ pendente
+> > Na recuperação extrajudicial:
+> >
+> > (A) os créditos tributários se sujeitam ao plano, desde que a Fazenda o assine.
+> > (B) o pedido de homologação suspende as ações e execuções contra o devedor.
+> > (C) os créditos trabalhistas nunca se sujeitam ao plano.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">o devedor pode pedir a homologação mesmo com recuperação judicial pendente.</mark>
+> > (E) <mark style="background:#affad1">os créditos tributários não se sujeitam, e os trabalhistas só se sujeitam mediante negociação coletiva com o sindicato.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A extrajudicial é um acordo com os credores que o juiz homologa, e não convive com outra recuperação: o devedor ==não pode pedir a homologação se houver recuperação judicial pendente== (ou se obteve RJ ou outra homologação há menos de <span class="g-prazo">2 anos</span>). Quanto aos créditos: <span class="g-cond">tributário fica fora</span>; trabalhista entra ==só com negociação coletiva== com o sindicato. O pedido não suspende ações.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Empresarial#Recuperação extrajudicial]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Empresarial.md:917`, `:918` e `:927` (art. 161, §§ 1º a 4º, Lei 11.101/2005)
+>
+> > [!question]- 17/11 10:14 · Direito Empresarial · Treino de stay period (art. 6º, II) pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — suspensão automática, inclusive credor particular do sócio solidário
+> > A Beta & Cia., sociedade em nome coletivo, tem o processamento da recuperação judicial deferido. Caio, credor **particular** de um dos sócios (que responde solidária e ilimitadamente), executa esse sócio por crédito sujeito à recuperação. A execução de Caio:
+> >
+> > (A) <mark style="background:#affad1">fica suspensa, como as demais execuções contra o devedor.</mark>
+> > (B) prossegue, porque o credor particular do sócio solidário fica fora da suspensão.
+> > (C) prossegue no juízo de origem, porque se trata de quantia ilíquida.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">fica suspensa só se Caio aderir ao plano de recuperação.</mark>
+> > (E) prossegue, mas fica proibida a penhora; o sequestro continua permitido.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A suspensão é ==automática==: decorre do deferimento do processamento, sem depender da vontade do credor. E o inciso II a estende, <span class="g-cond">inclusive</span>, às execuções dos ==credores particulares do sócio solidário== (o sócio de responsabilidade ilimitada vai junto). **(D)** inventa uma condição ("aderir ao plano") que a lei não põe: adesão de credor é coisa da recuperação **extrajudicial**.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Terceira vez no mesmo ponto hoje (P1 item 1, P2 item 6): agora inventando condição para a suspensão.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Empresarial#Disposições comuns: o que suspende e o que não se exige]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Empresarial.md:53` e `:68` (art. 6º, II, Lei 11.101/2005)
+
 ### 10/11
 
 > [!calendar]- 📅 10/11/2026 (2 dúvidas · clique para expandir)

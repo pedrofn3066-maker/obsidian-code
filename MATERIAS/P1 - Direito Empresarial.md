@@ -19,6 +19,9 @@ prioridade: complementar
 ## Recuperação e falência (Lei 11.101/2005)
 - [ ] status [dom:: 0] [peso:: 2]
 
+> [!example]- 🗺️ Mapa mental: Lei 11.101: erros e definições do S4 (17/11)
+> ![[Mapa - Recuperação e falência (S4 de 17-11).excalidraw]]
+
 A lei tem **três caminhos** para o devedor em crise: a <mark style="background:#fff88f">recuperação judicial</mark>, a <mark style="background:#fff88f">recuperação extrajudicial</mark> e a <mark style="background:#fff88f">falência</mark> do empresário e da sociedade empresária (art. 1º). Mapa dos capítulos: **arts. 5 a 46** (disposições comuns), **47 a 72** (recuperação judicial), **73 a 74** (convolação em falência), **75 a 160** (falência), **161 a 167** (recuperação extrajudicial) e **168 a 188** (crimes e procedimento penal). *(Lei 11.101/2005, arts. 1º a 4º; l.29)*
 
 O texto vigente traz a redação da **Lei 14.112/2020** em vários artigos (como o 6º, o 83 e o 84), e isso aparece marcado na fonte oficial. Ficam **fora** desta nota, por decisão de 27/10/2026: a insolvência transnacional (arts. 167-A a 167-Y) e as disposições finais (arts. 189 a 201).
@@ -38,10 +41,10 @@ O texto vigente traz a redação da **Lei 14.112/2020** em vários artigos (como
 > Art. 1º Esta Lei disciplina a recuperação judicial, a recuperação extrajudicial e a falência do empresário e da sociedade empresária, doravante referidos simplesmente como devedor.
 >
 > Art. 2º Esta Lei não se aplica a:
-> I – empresa pública e sociedade de economia mista;
+> I – <mark style="background:rgba(255,0,0,0.25)">empresa pública e sociedade de economia mista</mark>;
 > II – instituição financeira pública ou privada, cooperativa de crédito, consórcio, entidade de previdência complementar, sociedade operadora de plano de assistência à saúde, sociedade seguradora, sociedade de capitalização e outras entidades legalmente equiparadas às anteriores.
 >
-> Art. 3º É competente para homologar o plano de recuperação extrajudicial, deferir a recuperação judicial ou decretar a falência o juízo do local do principal estabelecimento do devedor ou da filial de empresa que tenha sede fora do Brasil.
+> Art. 3º É competente para homologar o plano de recuperação extrajudicial, deferir a recuperação judicial ou decretar a falência <mark style="background:rgba(255,0,0,0.25)">o juízo do local do principal estabelecimento do devedor</mark> ou da filial de empresa que tenha sede fora do Brasil.
 
 > [!info]- Ponte
 > [[P1 - Direito Administrativo#As quatro entidades — características comparadas]]: a linha "Falência" da tabela diz que empresa pública e sociedade de economia mista, em regra, não se sujeitam à Lei 11.101/2005 (art. 2º, I), mesmo explorando atividade econômica, e que autarquias e fundações públicas também não se sujeitam. É a mesma exclusão deste heading.
@@ -52,7 +55,7 @@ O texto vigente traz a redação da **Lei 14.112/2020** em vários artigos (como
 - **Não são exigíveis** do devedor, na recuperação judicial ou na falência (art. 5º): as <span class="g-cond">obrigações a título gratuito</span> e as despesas que os credores fizerem para participar do processo, salvo as custas de litígio com o devedor.
 - A <mark style="background:#fff88f">decretação da falência ou o deferimento do processamento da recuperação judicial</mark> implica (art. 6º): **I** suspensão do curso da <span class="g-cond">prescrição</span>; **II** suspensão das execuções contra o devedor, **inclusive as dos credores particulares do sócio solidário**; **III** proibição de retenção, arresto, penhora, sequestro, busca e apreensão e qualquer constrição sobre os bens do devedor. Tudo isso só para créditos ou obrigações **sujeitos** à recuperação ou à falência.
 - **Prazo na recuperação judicial** (art. 6º, § 4º): as suspensões e a proibição duram <span class="g-prazo">180 dias</span> do deferimento do processamento, prorrogáveis por igual período, **uma única vez**, em caráter excepcional, se o devedor não concorreu para a demora. Passado o prazo sem deliberação sobre o plano, os credores podem propor plano alternativo (§ 4º-A).
-- **O que prossegue**: a ação que demandar <span class="g-cond">quantia ilíquida</span> segue no juízo onde estiver (§ 1º); as ações **trabalhistas** correm na Justiça do Trabalho até a apuração do crédito, que entra no quadro de credores pelo valor da sentença (§ 2º); as **execuções fiscais** não são suspensas (§ 7º-B), mas o juízo da recuperação pode determinar a **substituição** dos atos de constrição sobre bens de capital essenciais; e os credores do art. 49, §§ 3º e 4º também ficam de fora das suspensões (§ 7º-A).
+- **O que prossegue**: a ação que demandar <span class="g-cond">quantia ilíquida</span> <mark style="background:rgba(255,0,0,0.25)">segue no juízo onde estiver</mark> (§ 1º); as ações **trabalhistas** correm na Justiça do Trabalho até a apuração do crédito, que entra no quadro de credores pelo valor da sentença (§ 2º); as **execuções fiscais** não são suspensas (§ 7º-B), mas o juízo da recuperação pode determinar a **substituição** dos atos de constrição sobre bens de capital essenciais; e os credores do art. 49, §§ 3º e 4º também ficam de fora das suspensões (§ 7º-A).
 - Outras regras: a distribuição do pedido previne a jurisdição (§ 8º); a recuperação ou a falência não impede a instauração de procedimento arbitral (§ 9º).
 - **Art. 6º-A:** até a aprovação do plano, é vedado ao devedor <span class="g-cond">distribuir lucros ou dividendos</span> a sócios e acionistas, sob pena do art. 168. **Art. 6º-B:** o limite percentual dos arts. 15 e 16 da Lei 9.065/95 não se aplica ao IR e à CSLL sobre o ganho de capital da alienação judicial de bens (arts. 60, 66 e 141), salvo operação com parte relacionada. **Art. 6º-C:** é vedada a atribuição de responsabilidade a terceiros por **mero inadimplemento** do devedor, ressalvadas as garantias reais e fidejussórias.
 
@@ -64,10 +67,10 @@ O texto vigente traz a redação da **Lei 14.112/2020** em vários artigos (como
 > II – as despesas que os credores fizerem para tomar parte na recuperação judicial ou na falência, salvo as custas judiciais decorrentes de litígio com o devedor.
 >
 > Art. 6º A decretação da falência ou o deferimento do processamento da recuperação judicial implica:
-> I - suspensão do curso da prescrição das obrigações do devedor sujeitas ao regime desta Lei;
-> II - suspensão das execuções ajuizadas contra o devedor, inclusive daquelas dos credores particulares do sócio solidário, relativas a créditos ou obrigações sujeitos à recuperação judicial ou à falência;
+> I - <mark style="background:rgba(255,0,0,0.25)">suspensão do curso da prescrição</mark> das obrigações do devedor sujeitas ao regime desta Lei;
+> II - suspensão das execuções ajuizadas contra o devedor, <mark style="background:rgba(255,0,0,0.25)">inclusive daquelas dos credores particulares do sócio solidário</mark>, relativas a créditos ou obrigações sujeitos à recuperação judicial ou à falência;
 > III - proibição de qualquer forma de retenção, arresto, penhora, sequestro, busca e apreensão e constrição judicial ou extrajudicial sobre os bens do devedor, oriunda de demandas judiciais ou extrajudiciais cujos créditos ou obrigações sujeitem-se à recuperação judicial ou à falência.
-> § 1º Terá prosseguimento no juízo no qual estiver se processando a ação que demandar quantia ilíquida.
+> § 1º Terá prosseguimento no juízo no qual estiver se processando <mark style="background:rgba(255,0,0,0.25)">a ação que demandar quantia ilíquida</mark>.
 > § 2º É permitido pleitear, perante o administrador judicial, habilitação, exclusão ou modificação de créditos derivados da relação de trabalho, mas as ações de natureza trabalhista, inclusive as impugnações a que se refere o art. 8º desta Lei, serão processadas perante a justiça especializada até a apuração do respectivo crédito, que será inscrito no quadro-geral de credores pelo valor determinado em sentença.
 > § 3º O juiz competente para as ações referidas nos §§ 1º e 2º deste artigo poderá determinar a reserva da importância que estimar devida na recuperação judicial ou na falência, e, uma vez reconhecido líquido o direito, será o crédito incluído na classe própria.
 > § 4º Na recuperação judicial, as suspensões e a proibição de que tratam os incisos I, II e III do caput deste artigo perdurarão pelo prazo de 180 (cento e oitenta) dias, contado do deferimento do processamento da recuperação, prorrogável por igual período, uma única vez, em caráter excepcional, desde que o devedor não haja concorrido com a superação do lapso temporal.
@@ -266,7 +269,7 @@ O texto vigente traz a redação da **Lei 14.112/2020** em vários artigos (como
 > [!quote]- Texto literal: arts. 47, 48, 49, 50 e 50-A (Lei 11.101/2005, texto vigente do Planalto)
 > Art. 47. A recuperação judicial tem por objetivo viabilizar a superação da situação de crise econômico-financeira do devedor, a fim de permitir a manutenção da fonte produtora, do emprego dos trabalhadores e dos interesses dos credores, promovendo, assim, a preservação da empresa, sua função social e o estímulo à atividade econômica.
 >
-> Art. 48. Poderá requerer recuperação judicial o devedor que, no momento do pedido, exerça regularmente suas atividades há mais de 2 (dois) anos e que atenda aos seguintes requisitos, cumulativamente:
+> Art. 48. Poderá requerer recuperação judicial o devedor que, no momento do pedido, exerça regularmente suas atividades <mark style="background:rgba(255,0,0,0.25)">há mais de 2 (dois) anos</mark> e que atenda aos seguintes requisitos, cumulativamente:
 > I – não ser falido e, se o foi, estejam declaradas extintas, por sentença transitada em julgado, as responsabilidades daí decorrentes;
 > II – não ter, há menos de 5 (cinco) anos, obtido concessão de recuperação judicial;
 > III - não ter, há menos de 5 (cinco) anos, obtido concessão de recuperação judicial com base no plano especial de que trata a Seção V deste Capítulo;
@@ -303,7 +306,7 @@ O texto vigente traz a redação da **Lei 14.112/2020** em vários artigos (como
 > XII – equalização de encargos financeiros relativos a débitos de qualquer natureza, tendo como termo inicial a data da distribuição do pedido de recuperação judicial, aplicando-se inclusive aos contratos de crédito rural, sem prejuízo do disposto em legislação específica;
 > XIII – usufruto da empresa;
 > XIV – administração compartilhada;
-> XV – emissão de valores mobiliários;
+> XV – <mark style="background:rgba(255,0,0,0.25)">emissão de valores mobiliários</mark>;
 > XVI – constituição de sociedade de propósito específico para adjudicar, em pagamento dos créditos, os ativos do devedor.
 > XVII - conversão de dívida em capital social;
 > XVIII - venda integral da devedora, desde que garantidas aos credores não submetidos ou não aderentes condições, no mínimo, equivalentes àquelas que teriam na falência, hipótese em que será, para todos os fins, considerada unidade produtiva isolada.
@@ -398,7 +401,7 @@ O texto vigente traz a redação da **Lei 14.112/2020** em vários artigos (como
 > III – a advertência acerca dos prazos para habilitação dos créditos, na forma do art. 7º, § 1º, desta Lei, e para que os credores apresentem objeção ao plano de recuperação judicial apresentado pelo devedor nos termos do art. 55 desta Lei.
 > § 2º Deferido o processamento da recuperação judicial, os credores poderão, a qualquer tempo, requerer a convocação de assembléia-geral para a constituição do Comitê de Credores ou substituição de seus membros, observado o disposto no § 2º do art. 36 desta Lei.
 > § 3º No caso do inciso III do caput deste artigo, caberá ao devedor comunicar a suspensão aos juízos competentes.
-> § 4º O devedor não poderá desistir do pedido de recuperação judicial após o deferimento de seu processamento, salvo se obtiver aprovação da desistência na assembléia-geral de credores.
+> § 4º O devedor não poderá desistir do pedido de recuperação judicial após o deferimento de seu processamento, <mark style="background:rgba(255,0,0,0.25)">salvo se obtiver aprovação da desistência na assembléia-geral de credores</mark>.
 >
 > Art. 53. O plano de recuperação será apresentado pelo devedor em juízo no prazo improrrogável de 60 (sessenta) dias da publicação da decisão que deferir o processamento da recuperação judicial, sob pena de convolação em falência, e deverá conter:
 > I – discriminação pormenorizada dos meios de recuperação a ser empregados, conforme o art. 50 desta Lei, e seu resumo;
@@ -481,7 +484,7 @@ O texto vigente traz a redação da **Lei 14.112/2020** em vários artigos (como
 > Art. 67. Os créditos decorrentes de obrigações contraídas pelo devedor durante a recuperação judicial, inclusive aqueles relativos a despesas com fornecedores de bens ou serviços e contratos de mútuo, serão considerados extraconcursais, em caso de decretação de falência, respeitada, no que couber, a ordem estabelecida no art. 83 desta Lei.
 > Parágrafo único. O plano de recuperação judicial poderá prever tratamento diferenciado aos créditos sujeitos à recuperação judicial pertencentes a fornecedores de bens ou serviços que continuarem a provê-los normalmente após o pedido de recuperação judicial, desde que tais bens ou serviços sejam necessários para a manutenção das atividades e que o tratamento diferenciado seja adequado e razoável no que concerne à relação comercial futura.
 >
-> Art. 68. As Fazendas Públicas e o Instituto Nacional do Seguro Social – INSS poderão deferir, nos termos da legislação específica, parcelamento de seus créditos, em sede de recuperação judicial, de acordo com os parâmetros estabelecidos na Lei nº 5.172, de 25 de outubro de 1966 - Código Tributário Nacional.
+> Art. 68. As Fazendas Públicas e o Instituto Nacional do Seguro Social – INSS <mark style="background:rgba(255,0,0,0.25)">poderão deferir, nos termos da legislação específica</mark>, parcelamento de seus créditos, em sede de recuperação judicial, de acordo com os parâmetros estabelecidos na Lei nº 5.172, de 25 de outubro de 1966 - Código Tributário Nacional.
 > Parágrafo único. As microempresas e empresas de pequeno porte farão jus a prazos 20% (vinte por cento) superiores àqueles regularmente concedidos às demais empresas.
 >
 > Art. 69-A. Durante a recuperação judicial, nos termos dos arts. 66 e 67 desta Lei, o juiz poderá, depois de ouvido o Comitê de Credores, autorizar a celebração de contratos de financiamento com o devedor, garantidos pela oneração ou pela alienação fiduciária de bens e direitos, seus ou de terceiros, pertencentes ao ativo não circulante, para financiar as suas atividades e as despesas de reestruturação ou de preservação do valor de ativos.
@@ -569,7 +572,7 @@ O texto vigente traz a redação da **Lei 14.112/2020** em vários artigos (como
 > § 1º O processo de falência atenderá aos princípios da celeridade e da economia processual, sem prejuízo do contraditório, da ampla defesa e dos demais princípios previstos na Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil).
 > § 2º A falência é mecanismo de preservação de benefícios econômicos e sociais decorrentes da atividade empresarial, por meio da liquidação imediata do devedor e da rápida realocação útil de ativos na economia.
 >
-> Art. 76. O juízo da falência é indivisível e competente para conhecer todas as ações sobre bens, interesses e negócios do falido, ressalvadas as causas trabalhistas, fiscais e aquelas não reguladas nesta Lei em que o falido figurar como autor ou litisconsorte ativo.
+> Art. 76. O juízo da falência é indivisível e competente para conhecer todas as ações sobre bens, interesses e negócios do falido, <mark style="background:rgba(255,0,0,0.25)">ressalvadas as causas trabalhistas, fiscais</mark> e aquelas não reguladas nesta Lei em que o falido figurar como autor ou litisconsorte ativo.
 > Parágrafo único. Todas as ações, inclusive as excetuadas no caput deste artigo, terão prosseguimento com o administrador judicial, que deverá ser intimado para representar a massa falida, sob pena de nulidade do processo.
 >
 > Art. 77. A decretação da falência determina o vencimento antecipado das dívidas do devedor e dos sócios ilimitada e solidariamente responsáveis, com o abatimento proporcional dos juros, e converte todos os créditos em moeda estrangeira para a moeda do País, pelo câmbio do dia da decisão judicial, para todos os efeitos desta Lei.
@@ -630,7 +633,7 @@ O texto vigente traz a redação da **Lei 14.112/2020** em vários artigos (como
 > § 5º Para os fins do disposto nesta Lei, os créditos cedidos a qualquer título manterão sua natureza e classificação.
 > § 6º Para os fins do disposto nesta Lei, os créditos que disponham de privilégio especial ou geral em outras normas integrarão a classe dos créditos quirografários.
 >
-> Art. 84. Serão considerados créditos extraconcursais e serão pagos com precedência sobre os mencionados no art. 83 desta Lei, na ordem a seguir, aqueles relativos:
+> Art. 84. Serão considerados créditos extraconcursais e <mark style="background:rgba(255,0,0,0.25)">serão pagos com precedência sobre os mencionados no art. 83</mark> desta Lei, na ordem a seguir, aqueles relativos:
 > I - (revogado);
 > I-A - às quantias referidas nos arts. 150 e 151 desta Lei;
 > I-B - ao valor efetivamente entregue ao devedor em recuperação judicial pelo financiador, em conformidade com o disposto na Seção IV-A do Capítulo III desta Lei;
@@ -680,7 +683,7 @@ O texto vigente traz a redação da **Lei 14.112/2020** em vários artigos (como
 
 > [!quote]- Texto literal: arts. 85 e 86 (Lei 11.101/2005, texto vigente do Planalto)
 > Art. 85. O proprietário de bem arrecadado no processo de falência ou que se encontre em poder do devedor na data da decretação da falência poderá pedir sua restituição.
-> Parágrafo único. Também pode ser pedida a restituição de coisa vendida a crédito e entregue ao devedor nos 15 (quinze) dias anteriores ao requerimento de sua falência, se ainda não alienada.
+> Parágrafo único. Também pode ser pedida a restituição de coisa vendida a crédito e entregue ao devedor <mark style="background:rgba(255,0,0,0.25)">nos 15 (quinze) dias anteriores ao requerimento de sua falência, se ainda não alienada</mark>.
 >
 > Art. 86. Proceder-se-á à restituição em dinheiro:
 > I – se a coisa não mais existir ao tempo do pedido de restituição, hipótese em que o requerente receberá o valor da avaliação do bem, ou, no caso de ter ocorrido sua venda, o respectivo preço, em ambos os casos no valor atualizado;
@@ -767,7 +770,7 @@ O texto vigente traz a redação da **Lei 14.112/2020** em vários artigos (como
 *(Lei 11.101/2005, arts. 102 e 105; l.3911 e 4008)*
 
 > [!quote]- Texto literal: arts. 102 e 105 (Lei 11.101/2005, texto vigente do Planalto)
-> Art. 102. O falido fica inabilitado para exercer qualquer atividade empresarial a partir da decretação da falência e até a sentença que extingue suas obrigações, respeitado o disposto no § 1º do art. 181 desta Lei.
+> Art. 102. O falido fica inabilitado para exercer qualquer atividade empresarial a partir da decretação da falência e <mark style="background:rgba(255,0,0,0.25)">até a sentença que extingue suas obrigações</mark>, respeitado o disposto no § 1º do art. 181 desta Lei.
 > Parágrafo único. Findo o período de inabilitação, o falido poderá requerer ao juiz da falência que proceda à respectiva anotação em seu registro.
 >
 > Art. 105. O devedor em crise econômico-financeira que julgue não atender aos requisitos para pleitear sua recuperação judicial deverá requerer ao juízo sua falência, expondo as razões da impossibilidade de prosseguimento da atividade empresarial, acompanhadas dos seguintes documentos:
@@ -821,7 +824,7 @@ O texto vigente traz a redação da **Lei 14.112/2020** em vários artigos (como
 *(Lei 11.101/2005, arts. 129 a 138; l.4225)*
 
 > [!quote]- Texto literal: arts. 129, 130, 131, 132 e 135 (Lei 11.101/2005, texto vigente do Planalto)
-> Art. 129. São ineficazes em relação à massa falida, tenha ou não o contratante conhecimento do estado de crise econômico-financeira do devedor, seja ou não intenção deste fraudar credores:
+> Art. 129. São ineficazes em relação à massa falida, <mark style="background:rgba(255,0,0,0.25)">tenha ou não o contratante conhecimento do estado de crise econômico-financeira do devedor, seja ou não intenção deste fraudar credores</mark>:
 > I – o pagamento de dívidas não vencidas realizado pelo devedor dentro do termo legal, por qualquer meio extintivo do direito de crédito, ainda que pelo desconto do próprio título;
 > II – o pagamento de dívidas vencidas e exigíveis realizado dentro do termo legal, por qualquer forma que não seja a prevista pelo contrato;
 > III – a constituição de direito real de garantia, inclusive a retenção, dentro do termo legal, tratando-se de dívida contraída anteriormente; se os bens dados em hipoteca forem objeto de outras posteriores, a massa falida receberá a parte que devia caber ao credor da hipoteca revogada;
@@ -924,7 +927,7 @@ O texto vigente traz a redação da **Lei 14.112/2020** em vários artigos (como
 
 > [!quote]- Texto literal: arts. 161, 162 e 163 (Lei 11.101/2005, texto vigente do Planalto)
 > Art. 161. O devedor que preencher os requisitos do art. 48 desta Lei poderá propor e negociar com credores plano de recuperação extrajudicial.
-> § 1º Estão sujeitos à recuperação extrajudicial todos os créditos existentes na data do pedido, exceto os créditos de natureza tributária e aqueles previstos no § 3º do art. 49 e no inciso II do caput do art. 86 desta Lei, e a sujeição dos créditos de natureza trabalhista e por acidentes de trabalho exige negociação coletiva com o sindicato da respectiva categoria profissional.
+> § 1º Estão sujeitos à recuperação extrajudicial todos os créditos existentes na data do pedido, <mark style="background:rgba(255,0,0,0.25)">exceto os créditos de natureza tributária</mark> e aqueles previstos no § 3º do art. 49 e no inciso II do caput do art. 86 desta Lei, e a sujeição dos créditos de natureza trabalhista e por acidentes de trabalho exige negociação coletiva com o sindicato da respectiva categoria profissional.
 > § 2º O plano não poderá contemplar o pagamento antecipado de dívidas nem tratamento desfavorável aos credores que a ele não estejam sujeitos.
 > § 3º O devedor não poderá requerer a homologação de plano extrajudicial, se estiver pendente pedido de recuperação judicial ou se houver obtido recuperação judicial ou homologação de outro plano de recuperação extrajudicial há menos de 2 (dois) anos.
 > § 4º O pedido de homologação do plano de recuperação extrajudicial não acarretará suspensão de direitos, ações ou execuções, nem a impossibilidade do pedido de decretação de falência pelos credores não sujeitos ao plano de recuperação extrajudicial.
@@ -1398,6 +1401,9 @@ Fonte do texto: `.vault-meta/pdf-md/Lei 10.406-2002 Código Civil (Planalto, vig
 ## Sociedades (Código Civil, arts. 981 a 1.122)
 - [ ] status [dom:: 0] [peso:: 2]
 
+> [!example]- 🗺️ Mapa mental: Sociedades: erros e definições do S4 (17/11)
+> ![[Mapa - Sociedades (S4 de 17-11).excalidraw]]
+
 O Título II do Livro de Direito de Empresa trata da **sociedade**. A ordem do Código: **disposições gerais** (arts. 981 a 985); a sociedade **não personificada**, que é a sociedade **em comum** (986 a 990) e a **em conta de participação** (991 a 996); e a sociedade **personificada**: **simples** (997 a 1.038), **em nome coletivo** (1.039 a 1.044), **em comandita simples** (1.045 a 1.051), **limitada** (1.052 a 1.087), **anônima** (1.088 e 1.089), **em comandita por ações** (1.090 a 1.092), **cooperativa** (1.093 a 1.096), **coligadas** (1.097 a 1.101), **liquidação** (1.102 a 1.112), **transformação, incorporação, fusão e cisão** (1.113 a 1.122) e **sociedade dependente de autorização** (1.123 a 1.141). *(Código Civil, Livro II, Título II; l.6966 do arquivo extraído)*
 
 Ficam **fora** desta nota, por decisão de 27/10/2026: a liquidação (arts. 1.102 a 1.112) e a sociedade dependente de autorização (1.123 a 1.141). A sociedade anônima tem só dois artigos no Código (1.088 e 1.089); o resto é a Lei 6.404/76 (Bloco D, ainda não escrito).
@@ -1545,7 +1551,7 @@ Ficam **fora** desta nota, por decisão de 27/10/2026: a liquidação (arts. 1.1
 - **Inscrição** (art. 998): em <span class="g-prazo">30 dias</span> da constituição, no **Registro Civil das Pessoas Jurídicas** da sede. Sucursal, filial ou agência em outra circunscrição também se inscreve ali (art. 1.000).
 - **Modificações** (art. 999): as que alterem matéria do art. 997 exigem o consentimento de **todos** os sócios; as demais, **maioria absoluta**, se o contrato não exigir unanimidade; toda modificação é averbada.
 - **Sócios** (arts. 1.001 a 1.005): obrigações começam com o contrato e terminam na liquidação; o sócio não pode ser substituído sem consentimento dos demais; a **cessão de quota** sem modificação do contrato e consentimento não vale perante os demais e a sociedade, e o cedente responde solidariamente com o cessionário por <span class="g-prazo">2 anos</span> da averbação; o sócio que não cumprir a contribuição em 30 dias da notificação responde pelo dano da mora, e a maioria pode preferir **excluí-lo** ou reduzir sua quota; quem transmite bem responde pela evicção.
-- **Sócio de serviços** (art. 1.006): salvo convenção em contrário, **não pode empregar-se em atividade estranha** à sociedade, sob pena de perder os lucros e ser excluído.
+- **Sócio de serviços** (art. 1.006): salvo convenção em contrário, **<mark style="background:rgba(255,0,0,0.25)">não pode empregar-se em atividade estranha</mark>** à sociedade, sob pena de perder os lucros e ser excluído.
 - **Lucros e perdas** (arts. 1.007 a 1.009): salvo estipulação em contrário, na **proporção das quotas**; o sócio de serviços participa dos lucros na proporção da **média do valor das quotas**. É nula a cláusula que exclui sócio dos lucros e perdas (**cláusula leonina**). Lucros ilícitos ou fictícios geram responsabilidade solidária dos administradores que os distribuíram e dos sócios que os receberam sabendo ou devendo saber.
 
 *(Código Civil, arts. 997 a 1.009; l.7090 e 7164)*

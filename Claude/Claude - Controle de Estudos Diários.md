@@ -60,6 +60,52 @@ tags:
 > * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]
 >   * **Assunto:** quem indica o encarregado é o controlador (lote P1 da /slot S5).
 >   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Direito Empresarial|P1 - Direito Empresarial]]
+>   * **Assunto:** quantia ilíquida prossegue; execuções suspensas inclusive do sócio solidário (lote P1 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Empresarial (análise enxuta).
+>   * **Assunto:** contrato silente proíbe trabalhar fora (lote P1 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Empresarial (análise enxuta).
+>   * **Assunto:** depois do deferimento, só com a AGC (lote P1 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Empresarial (análise enxuta).
+>   * **Assunto:** pagos antes de todo o art. 83 (lote P1 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Empresarial (análise enxuta, com quadro).
+>   * **Assunto:** ressalvas: trabalhistas, fiscais e não reguladas com falido autor (lote P1 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Empresarial (análise enxuta).
+>   * **Assunto:** quem defere é a Fazenda, sem plano especial nem juiz (lote P1 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Empresarial (análise enxuta).
+>   * **Assunto:** empresa pública e SEM ficam fora (lote P2 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Empresarial (análise enxuta, com quadro).
+>   * **Assunto:** principal estabelecimento, não sede nem Junta (lote P2 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Empresarial (análise enxuta).
+>   * **Assunto:** 2 anos de atividade; 5 anos sem outra RJ (lote P2 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Empresarial (análise enxuta).
+>   * **Assunto:** todos os existentes no pedido, vencidos ou não (lote P2 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Empresarial (análise enxuta).
+>   * **Assunto:** valores mobiliários sim; imobiliários não existe (lote P2 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Empresarial (análise enxuta).
+>   * **Assunto:** prescrição suspensa, não interrompida; inclusive sócio solidário (lote P2 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Empresarial (análise enxuta).
+>   * **Assunto:** 15 dias antes do requerimento, se não alienada (lote P2 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Empresarial (análise enxuta).
+>   * **Assunto:** 129 é objetivo; 130 exige conluio e prejuízo (lote P2 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Empresarial (análise enxuta, com quadro).
+>   * **Assunto:** da decretação até a extinção das obrigações (lote P2 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Empresarial (análise enxuta).
+>   * **Assunto:** tributário fora; trabalhista com sindicato; sem RJ pendente (lote P2 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Empresarial (análise enxuta).
+>   * **Assunto:** suspensão automática, inclusive credor particular do sócio solidário (lote 1 da /aula).
+>   * **Ação:** Salvo em Claude - P1 - Direito Empresarial (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** deliberações do CONFAZ na redução gradual: maioria simples (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** reduzir alíquota de ICMS exige impacto, convênio e essencialidade (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** LC 160 afasta as restrições do art. 14 da LRF (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** taxas e Junta: só microempresa, não EPP (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** UF pode reduzir o benefício antes do termo, sem deixá-lo maior (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
 
 > [!calendar]- 📅 16/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Macro Economia|P1 - Macro Economia]]
