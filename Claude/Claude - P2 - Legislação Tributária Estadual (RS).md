@@ -8,6 +8,58 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 17/11
+
+> [!question]- 17/11/2026 · P2 - Legislação Tributária Estadual (RS) · deliberações do CONFAZ na redução gradual: maioria simples (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Quatro quóruns do ICMS: LC 24 concede por ==unanimidade dos presentes== e revoga por 4/5; LC 160 convalida por ==2/3 das UFs + 1/3 por região==; a disciplina da redução 2029–2032 (LC 87, art. 31-A) sai por ==maioria simples==, porque só executa o que a lei já fixou.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Deliberação | Quórum |
+> > | --- | --- |
+> > | Conceder benefício (LC 24/75) | unanimidade dos presentes |
+> > | Revogar benefício (LC 24/75) | 4/5 dos presentes |
+> > | Convênio de remissão (LC 160) | 2/3 das UFs + 1/3 de cada região |
+> > | Disciplina da redução 2029–2032 (LC 87, art. 31-A) | maioria simples |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#Benefícios fiscais estaduais, LC 24/75, CONFAZ e guerra fiscal]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5769` e `:4843` · LC 87/96, art. 31-A (p. 18)
+
+> [!question]- 17/11/2026 · P2 - Legislação Tributária Estadual (RS) · reduzir alíquota de ICMS exige impacto, convênio e essencialidade (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Redução de alíquota de ICMS = benefício fiscal. Exige os três juntos: ==impacto orçamentário==, ==convênio== e ==essencialidade== (ADI 6.152). Faltando um, é inconstitucional.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#Benefícios fiscais estaduais, LC 24/75, CONFAZ e guerra fiscal]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5760` · STF, ADI 6.152/MA, Info 1070
+
+> [!question]- 17/11/2026 · P2 - Legislação Tributária Estadual (RS) · LC 160 afasta as restrições do art. 14 da LRF (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> LC 160 dispensa a LRF: ==afastadas as restrições do art. 14== (renúncia de receita) que travem a convalidação. Mas a remissão ==não dá restituição nem compensação== ao contribuinte (art. 5º).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#Lei Complementar nº 160/17]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5129` · LC 160/2017, art. 4º (p. 6)
+
+> [!question]- 17/11/2026 · P2 - Legislação Tributária Estadual (RS) · taxas e Junta: só microempresa, não EPP (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Lei 13.036, três públicos: ICMS isento para ==qualquer optante até R$ 360 mil==; diferido para ==ME e EPP== (menos primário para outra UF); taxas e Junta ==só ME==. EPP nunca tem as taxas.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Benefício | Quem recebe |
+> > | --- | --- |
+> > | Isenção do ICMS (art. 2º) | optante com receita ≤ R$ 360 mil nos 12 meses anteriores |
+> > | Sem responsabilidade pelo diferido (art. 3º) | ME e EPP, salvo primário para outra UF |
+> > | Taxas e Junta (art. 4º) | só ME |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 13.036/08: benefícios do Simples Nacional no ICMS]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:4624` e `:4641` · Lei 13.036/08, art. 4º (p. 1)
+
+> [!question]- 17/11/2026 · P2 - Legislação Tributária Estadual (RS) · UF pode reduzir o benefício antes do termo, sem deixá-lo maior (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Benefício convalidado: a UF ==pode reduzir ou revogar== antes do termo (§ 4º), mas ==nunca deixar maior== (§ 5º); pode ==estender no próprio território== (§ 7º) e ==aderir só ao da mesma região== (§ 8º).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#Lei Complementar nº 160/17]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5118-5122` · LC 160/2017, art. 3º, §§ 4º a 8º (p. 6)
+
 ### 16/11
 
 > [!question]- 16/11/2026 · P2 - Legislação Tributária Estadual (RS) · veículo antigo: mais de 20 anos (análise enxuta do lote P1 da /slot S2)

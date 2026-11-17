@@ -33,6 +33,141 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 17/11
+
+> [!calendar]- 📅 17/11/2026 (5 dúvidas · clique para expandir)
+> > [!question]- 17/11 10:36 · Legislação Tributária Estadual (RS) · Treino de transição do ICMS para o IBS (LC 87, art. 31-A) pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — deliberações do CONFAZ na redução gradual: maioria simples
+> > Na disciplina da redução gradual do ICMS e dos benefícios, de 2029 a 2032, as deliberações do CONFAZ são aprovadas por:
+> >
+> > (A) Unanimidade dos Estados representados.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Dois terços das UFs e um terço das UFs de cada região.</mark>
+> > (C) <mark style="background:#affad1">Maioria simples dos votos.</mark>
+> > (D) Quatro quintos dos representantes presentes.
+> > (E) Maioria absoluta das UFs, ratificada pelo Senado.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Na transição para o IBS, o CONFAZ só **disciplina** a redução que a própria LC 87 já fixou (10/20/30/40% de 2029 a 2032); por isso o quórum é o mais leve: ==maioria simples dos votos==. **(B)** é o quórum do convênio de remissão da **LC 160** (2/3 das UFs + 1/3 de cada região), que convalida benefício, outra decisão. O CGIBS (representação de Estados × Municípios) não entra aqui.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Deliberação | Quórum |
+> > > | --- | --- |
+> > > | Conceder benefício (LC 24/75) | unanimidade dos presentes |
+> > > | Revogar benefício (LC 24/75) | 4/5 dos presentes |
+> > > | Convênio de remissão (LC 160) | 2/3 das UFs + 1/3 de cada região |
+> > > | Disciplina da redução 2029–2032 (LC 87, art. 31-A) | maioria simples |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trazer o quórum da LC 160 (convalidação) para a transição do IBS.
+> >
+> > > [!quote]- 📜 Texto literal — art. 31-A, §§ 5º e 6º, LC 87/96
+> > > § 5º Compete ao Conselho Nacional de Política Fazendária (Confaz) estabelecer a disciplina a ser observada [...]. § 6º Para fins do disposto no § 5º, as deliberações serão aprovadas por maioria simples dos votos.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#Benefícios fiscais estaduais, LC 24/75, CONFAZ e guerra fiscal]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5769` e `:4843` · LC 87/96, art. 31-A (p. 18)
+>
+> > [!question]- 17/11 10:36 · Legislação Tributária Estadual (RS) · Treino de redução de alíquota do ICMS (ADI 6.152) pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — reduzir alíquota de ICMS exige impacto, convênio e essencialidade
+> > Uma lei estadual reduz a alíquota do ICMS de um produto sem estimar o impacto financeiro e sem convênio. Segundo o STF:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">É constitucional, porque reduzir alíquota não é benefício fiscal.</mark>
+> > (B) <mark style="background:#affad1">É inconstitucional: exige impacto financeiro e orçamentário comprovado, convênio entre os Estados e o DF e demonstração da essencialidade.</mark>
+> > (C) Bastaria o convênio do CONFAZ.
+> > (D) Bastaria a estimativa de impacto orçamentário.
+> > (E) É constitucional se o produto for essencial.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Para o STF, ==reduzir alíquota de ICMS é benefício fiscal== como outro qualquer: precisa de <span class="g-cond">impacto financeiro e orçamentário comprovado</span>, <span class="g-cond">convênio</span> entre Estados e DF e <span class="g-cond">essencialidade</span> do bem. **(A)** parte da ideia de que só isenção e crédito presumido são benefício; a redução de alíquota também é, e entra na guerra fiscal.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Separar "redução de alíquota" de "benefício fiscal". Para o STF, é a mesma coisa.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#Benefícios fiscais estaduais, LC 24/75, CONFAZ e guerra fiscal]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5760` · STF, ADI 6.152/MA, Info 1070
+>
+> > [!question]- 17/11 10:36 · Legislação Tributária Estadual (RS) · Treino de LC 160 e a renúncia de receita da LRF pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — LC 160 afasta as restrições do art. 14 da LRF
+> > Sobre a regra de renúncia de receita da LRF (art. 14) na convalidação da LC 160/2017, é **correto** afirmar:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">A UF precisa apresentar estimativa de impacto e medida de compensação para cada benefício reinstituído.</mark>
+> > (B) A regra se aplica integralmente aos benefícios convalidados.
+> > (C) A remissão autoriza restituir o tributo já pago pelo contribuinte.
+> > (D) A LRF fica afastada só para os benefícios industriais.
+> > (E) <mark style="background:#affad1">São afastadas as restrições dessa regra que possam comprometer a implementação da LC 160.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A LC 160 é uma "anistia" da guerra fiscal: se cada benefício reinstituído tivesse de cumprir a regra de renúncia de receita, a convalidação travaria. Por isso a lei ==afasta as restrições do art. 14 da LRF== <span class="g-cond">que possam comprometer a implementação</span> dela. **(A)** descreve justamente o que a LC 160 dispensa. **(C)** erra também: a remissão ==veda restituição e compensação== (art. 5º).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O enunciado lembra a regra geral da LRF, e a LC 160 é a exceção.
+> >
+> > > [!quote]- 📜 Texto literal — art. 4º, LC 160/2017
+> > > São afastadas as restrições decorrentes da aplicação do art. 14 da Lei Complementar nº 101, de 4 de maio de 2000, que possam comprometer a implementação das disposições desta Lei Complementar.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#Lei Complementar nº 160/17]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5129` · LC 160/2017, art. 4º (p. 6)
+>
+> > [!question]- 17/11 10:36 · Legislação Tributária Estadual (RS) · Treino de Lei 13.036/08 (Simples no ICMS do RS) pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — taxas e Junta: só microempresa, não EPP
+> > Uma EPP gaúcha optante do Simples teve receita bruta de R$ 300 mil nos 12 meses anteriores ao período de apuração. Julgue: I. Pode adotar a isenção do ICMS da Lei 13.036, de forma facultativa e sem cumulá-la com outro benefício. II. Não responde pelo ICMS diferido na entrada de produtos primários que depois saem para SC. III. É isenta dos emolumentos do registro na Junta Comercial. Está **correto** o que se afirma em:
+> >
+> > (A) <mark style="background:#affad1">I, apenas.</mark>
+> > (B) I e II, apenas.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">I e III, apenas.</mark>
+> > (D) II e III, apenas.
+> > (E) I, II e III.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A Lei 13.036 tem públicos diferentes. Isenção do ICMS: ==qualquer optante== com receita de até R$ 360 mil (I certo). Diferido: ME **e** EPP ficam livres, ==salvo produto primário que sai para outra UF== (II errado). Taxas e Junta: ==só microempresa== (III errado, porque é EPP). Você acertou o II e errou o III: estendeu à EPP a isenção que é só da ME. **Reincidência:** o mesmo erro de público é de 11/11.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Benefício | Quem recebe |
+> > > | --- | --- |
+> > > | Isenção do ICMS (art. 2º) | optante com receita ≤ R$ 360 mil nos 12 meses anteriores |
+> > > | Sem responsabilidade pelo diferido (art. 3º) | ME e EPP, salvo primário para outra UF |
+> > > | Taxas e Junta (art. 4º) | só ME |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar o público: dar à EPP a isenção de taxas, que é só da ME.
+> >
+> > > [!quote]- 📜 Texto literal — art. 4º, Lei 13.036/08
+> > > As microempresas, assim definidas pelo art. 3°, inciso I, da Lei Complementar Federal n° 123/2006, ficam isentas da Taxa de Serviços Diversos, da Taxa de Cooperação sobre Bovinos e Ovinos, da Taxa de Cooperação e Defesa da Orizicultura - CDO - e dos emolumentos remuneratórios do registro na Junta Comercial [...]
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 13.036/08: benefícios do Simples Nacional no ICMS]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:4624` e `:4641` · Lei 13.036/08, art. 4º (p. 1)
+>
+> > [!question]- 17/11 10:36 · Legislação Tributária Estadual (RS) · Treino de LC 160: o que a UF pode fazer com o benefício convalidado pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — UF pode reduzir o benefício antes do termo, sem deixá-lo maior
+> > Julgue: I. A UF pode reduzir o benefício antes do termo final, mas o contribuinte não pode acabar com benefício maior que o anterior. II. A UF pode estender o benefício a outros contribuintes estabelecidos no seu território, nas mesmas condições e prazos. III. A UF pode aderir a benefício concedido por UF de qualquer região do país. Está **correto** o que se afirma em:
+> >
+> > (A) I, apenas.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">II, apenas.</mark>
+> > (C) <mark style="background:#affad1">I e II, apenas.</mark>
+> > (D) II e III, apenas.
+> > (E) I, II e III.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O benefício convalidado não fica congelado: a UF concedente ==pode revogar, modificar ou reduzir== antes do termo final (§ 4º), com um limite: a mudança <span class="g-cond">não pode resultar em benefício maior</span> do que o contribuinte tinha (§ 5º). Por isso o I está certo. O II está certo (§ 7º) e o III errado: a adesão é só a benefício de UF ==da mesma região== (§ 8º). Você descartou o I, provavelmente lendo o limite do § 5º como proibição de reduzir.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O "mas não pode ficar maior" parece restrição a reduzir, mas só limita o teto.
+> >
+> > > [!quote]- 📜 Texto literal — art. 3º, §§ 4º e 5º, LC 160/2017
+> > > § 4º - A unidade federada concedente poderá revogar ou modificar o ato concessivo ou reduzir o seu alcance ou o montante das isenções, dos incentivos e dos benefícios fiscais ou financeiro-fiscais antes do termo final de fruição. § 5º - O disposto no § 4º deste artigo não poderá resultar em isenções, incentivos ou benefícios fiscais ou financeiro-fiscais em valor superior ao que o contribuinte podia usufruir antes da modificação do ato concessivo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#Lei Complementar nº 160/17]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5118-5122` · LC 160/2017, art. 3º, §§ 4º a 8º (p. 6)
+
 ### 16/11
 
 > [!calendar]- 📅 16/11/2026 (6 dúvidas · clique para expandir)

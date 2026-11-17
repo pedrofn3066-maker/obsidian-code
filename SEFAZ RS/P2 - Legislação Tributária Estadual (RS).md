@@ -4638,7 +4638,7 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 >
 > Parágrafo único - A exclusão de responsabilidade prevista neste artigo não se aplica em relação às entradas de produtos primários que venham a sair para outra unidade da Federação.
 >
-> Art. 4º - As microempresas, assim definidas pelo art. 3°, inciso I, da Lei Complementar Federal n° 123/2006, ficam isentas da Taxa de Serviços Diversos, da Taxa de Cooperação sobre Bovinos e Ovinos, da Taxa de Cooperação e Defesa da Orizicultura - CDO - e dos emolumentos remuneratórios do registro na Junta Comercial, excetuando-se os emolumentos relativos aos atos subseqüentes ao registro de microempresa, os quais não poderão exceder o valor, na data do pagamento, de 2 (duas) Unidades Padrão Fiscal do Estado do Rio Grande do Sul - UPF-RS.
+> Art. 4º - <mark style="background:rgba(255,0,0,0.25)">As microempresas, assim definidas</mark> pelo art. 3°, inciso I, da Lei Complementar Federal n° 123/2006, ficam isentas da Taxa de Serviços Diversos, da Taxa de Cooperação sobre Bovinos e Ovinos, da Taxa de Cooperação e Defesa da Orizicultura - CDO - e dos emolumentos remuneratórios do registro na Junta Comercial, excetuando-se os emolumentos relativos aos atos subseqüentes ao registro de microempresa, os quais não poderão exceder o valor, na data do pagamento, de 2 (duas) Unidades Padrão Fiscal do Estado do Rio Grande do Sul - UPF-RS.
 >
 > Art. 5º - O Poder Público promoverá atividades voltadas ao apoio técnico relativo às áreas gerencial, tecnológica, mercadológica e financeira, fomento à inovação e cooperação das microempresas e das empresas de pequeno porte.
 >
@@ -4840,7 +4840,7 @@ As lupas, jurisprudência e pontes de cada dispositivo estão distribuídas pelo
 > § 3º Para os fins da aplicação do disposto no § 2º, os percentuais e outros parâmetros utilizados para calcular os benefícios ou incentivos fiscais ou financeiros relativos ao imposto serão reduzidos na mesma proporção da redução das alíquotas, em decorrência do disposto no caput deste artigo.
 > § 4º O disposto no § 3º não se aplica caso os benefícios ou os incentivos fiscais ou financeiros relativos ao imposto já tenham sido reduzidos proporcionalmente por força da redução das alíquotas em decorrência do disposto nos termos do caput deste artigo.
 > § 5º Compete ao Conselho Nacional de Política Fazendária (Confaz) estabelecer a disciplina a ser observada na hipótese a que se refere o § 3º.
-> § 6º Para fins do disposto no § 5º, as deliberações serão aprovadas por maioria simples dos votos.
+> § 6º Para fins do disposto no § 5º, as deliberações serão aprovadas por <mark style="background:rgba(255,0,0,0.25)">maioria simples dos votos</mark>.
 > § 7º Os benefícios e incentivos fiscais ou financeiros referidos no art. 3º da Lei Complementar nº 160, de 7 de agosto de 2017, serão reduzidos na forma deste artigo, não se aplicando a redução prevista no § 2º-A do art. 3º da referida Lei Complementar.
 
 > Art. 32. A partir da data de publicação desta Lei Complementar: I - o imposto não incidirá sobre operações que destinem ao exterior mercadorias, inclusive produtos primários e produtos industrializados semielaborados, bem como sobre prestações de serviços para o exterior; II - darão direito de crédito, que não será objeto de estorno, as mercadorias entradas no estabelecimento para integração ou consumo em processo de produção de mercadorias industrializadas, inclusive semielaboradas, destinadas ao exterior; III - entra em vigor o disposto no Anexo integrante desta Lei Complementar.
@@ -5116,7 +5116,7 @@ Linha do tempo: reunião → **10 dias** (resolução no DOU, art. 2º §3º) �
 
 > § 3º - Os atos concessivos cujas exigências de publicação, de registro e de depósito, nos termos deste artigo, foram atendidas permanecerão vigentes e produzindo efeitos como normas regulamentadoras [...].
 > § 4º - A unidade federada concedente poderá revogar ou modificar o ato concessivo ou reduzir o seu alcance ou o montante das isenções, dos incentivos e dos benefícios fiscais ou financeiro-fiscais antes do termo final de fruição.
-> § 5º - O disposto no § 4º deste artigo não poderá resultar em isenções, incentivos ou benefícios fiscais ou financeiro-fiscais em valor superior ao que o contribuinte podia usufruir antes da modificação do ato concessivo.
+> § 5º - O disposto no § 4º deste artigo não poderá resultar em isenções, incentivos ou benefícios fiscais ou financeiro-fiscais <mark style="background:rgba(255,0,0,0.25)">em valor superior</mark> ao que o contribuinte podia usufruir antes da modificação do ato concessivo.
 > § 6º - As unidades federadas deverão prestar informações sobre as isenções, os incentivos e os benefícios fiscais ou financeiro-fiscais vinculados ao ICMS e mantê-las atualizadas no Portal Nacional da Transparência Tributária [...].
 > § 7º - As unidades federadas poderão estender a concessão das isenções, dos incentivos e dos benefícios fiscais ou financeiro-fiscais referidos no § 2º deste artigo a outros contribuintes estabelecidos em seu território, sob as mesmas condições e nos prazos-limites de fruição.
 > § 8º - As unidades federadas poderão aderir às isenções, aos incentivos e aos benefícios fiscais ou financeiro-fiscais concedidos ou prorrogados por outra unidade federada da mesma região [...], enquanto vigentes.
@@ -5126,7 +5126,7 @@ Linha do tempo: reunião → **10 dias** (resolução no DOU, art. 2º §3º) �
 
 **Art. 4º — afasta a LRF**
 
-> São afastadas as restrições decorrentes da aplicação do art. 14 da Lei Complementar nº 101, de 4 de maio de 2000, que possam comprometer a implementação das disposições desta Lei Complementar.
+> São afastadas as restrições decorrentes da aplicação do art. 14 da Lei Complementar nº 101, de 4 de maio de 2000, <mark style="background:rgba(255,0,0,0.25)">que possam comprometer a implementação</mark> das disposições desta Lei Complementar.
 (LC 160/2017, art. 4º, p. 6)
 
 **Art. 5º — remissão afasta sanções da LC 24/75, mas veda restituição**
