@@ -22,7 +22,7 @@ tags:
 
 ### 18/11
 
-> [!calendar]- 📅 18/11/2026 (8 dúvidas · clique para expandir)
+> [!calendar]- 📅 18/11/2026 (10 dúvidas · clique para expandir)
 > > [!question]- 18/11 10:10 · Micro · Treino de custo de oportunidade pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — é só a melhor alternativa não escolhida, não a soma das renunciadas
 > > Pedro pode estudar à noite, trabalhar como freelancer ou dormir mais. Escolhe estudar. O custo de oportunidade dessa escolha é
 > >
@@ -212,6 +212,54 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Finanças Públicas#Bens públicos, externalidades e monopólio natural]]
 > > > **Fonte:** `MATERIAS/P2 - Finanças Públicas.md:102` · PDF (Estratégia, Economia e Finanças Públicas RFB, cap. 10, p. 39–40)
+>
+> > [!question]- 18/11 17:15 · Finanças Públicas · Treino de limite × imposto de Pigou pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — limite não incentiva reduzir abaixo do padrão; com boa informação, prefere-se a taxa
+> > Ao escolher entre fixar um limite de emissão e cobrar uma taxa sobre cada unidade de poluente, assinale a **correta**.
+> >
+> > (A) <mark style="background:#affad1">Com bom nível de informação sobre os custos e os benefícios da redução, o regulador em regra prefere a taxa ao limite.</mark>
+> > (B) O limite dá certeza sobre o custo da redução, e a taxa, sobre o nível de emissão.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">O limite estimula a firma a reduzir mesmo abaixo do padrão fixado.</mark>
+> > (D) Com informação incompleta, a taxa é a que dá mais certeza sobre o nível de emissão.
+> > (E) O limite arrecada receita para o governo, e a taxa, não.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Com o limite, a firma ==polui à vontade até o padrão==: abaixo dele, <span class="g-cond">nenhum incentivo a reduzir</span>. Quem estimula reduzir sempre mais é a ==taxa==, que se paga por unidade emitida (cada tonelada a menos é imposto a menos). Por isso, **com boa informação** sobre custos e benefícios, o regulador em regra prefere a taxa; com informação incompleta, prefere o limite, que garante o nível de emissão.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Informação do regulador | Preferido | Por quê |
+> > > | --- | --- | --- |
+> > > | incompleta | limite | garante o nível de emissão |
+> > > | boa | taxa (Pigou) | custo certo, incentivo contínuo a reduzir, arrecada |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Dar ao limite o incentivo contínuo, que é da taxa.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Finanças Públicas#Bens públicos, externalidades e monopólio natural]]
+> > > **Fonte:** `MATERIAS/P2 - Finanças Públicas.md:108–109` · PDF (Estratégia, Economia e Finanças Públicas RFB, cap. 10, p. 41–42)
+>
+> > [!question]- 18/11 17:15 · Finanças Públicas · Treino de Pigou × Coase pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — em Coase o titular do direito não muda o resultado; Pigou aumenta a eficiência
+> > Uma prefeitura discute o que fazer com a fumaça de uma fábrica que atinge milhares de moradores. Assinale a **correta**.
+> >
+> > (A) Por Coase, basta definir que a fábrica é dona do direito de poluir, e a barganha privada resolve.
+> > (B) <mark style="background:#affad1">O imposto de Pigou internaliza o custo social e, embora seja tributo, aumenta a eficiência, porque corrige uma falha de mercado.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">Por Coase, o resultado eficiente depende de quem recebe o direito de propriedade.</mark>
+> > (D) O imposto de Pigou dá certeza sobre o nível final de emissão.
+> > (E) Qualquer medida da prefeitura contra a fumaça é exercício da função distributiva.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Em Coase, quem recebe o direito ==não muda o resultado eficiente== (só muda quem paga a quem): no exemplo das fazendas, <span class="g-cond">seja o direito de A ou de B</span>, a cerca sai quando vale a pena. **(C)** inverte isso. A certa é **(B)**: tributo em geral distorce, mas o de Pigou ==aumenta a eficiência==, porque faz o poluidor pagar o custo social que o preço ignorava. (A) esquece que milhares de vítimas encarecem a barganha; (D) é a certeza do limite; (E) é função alocativa.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Depende de quem tem o direito": em Coase, o direito muda a distribuição (quem paga), nunca a eficiência.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Finanças Públicas#Bens públicos, externalidades e monopólio natural]]
+> > > **Fonte:** `MATERIAS/P2 - Finanças Públicas.md:102` e `:109` · PDF (Estratégia, Economia e Finanças Públicas RFB, cap. 10, p. 39–43)
 
 ### 06/11
 

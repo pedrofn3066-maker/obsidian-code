@@ -19,9 +19,16 @@ assuntos:
   - "- Obrigação principal: apuração e pagamento"
   - "- Obrigação principal: diferimento"
   - "- Lei 8.115/85 e Decreto 32.144/85: base de cálculo, alíquotas, imposto devido e descontos"
+  - "- Lei 6.537/73: processo contencioso, recursos e definitividade"
+  - "- Obrigação principal: substituição tributária"
+  - "- Lei 15.576/20: Programa Nos Conformes RS (arts. 20 a 32)"
+  - "- Obrigação principal: suspensão, transferência de saldo credor, compensação e restituição"
+  - "- Obrigação acessória: inscrição, documentos fiscais e livros fiscais"
+  - "- ITCD: pagamento, obrigações acessórias e de terceiros"
+  - "- Obrigação acessória: guias informativas, equipamentos, regimes especiais e deveres de terceiros"
 slot:
-total: 60
-acertos: 46
+total: 83
+acertos: 68
 tempo_min:
 erro_tipo:
 banca: FCC
@@ -40,5 +47,6 @@ obs: "Gerado de Questoes/Aula/2026-11-18.md pela /aula. Itens inéditos curtos, 
 - Substituição tributária - regras gerais e modalidades — 0/1
 - - Obrigação principal: apuração e pagamento — 2/4
 - - Obrigação principal: diferimento — 9/14
+- - Obrigação principal: substituição tributária — 3/4
 
 Log completo: [[2026-11-18]] (`Questoes/Aula/`).

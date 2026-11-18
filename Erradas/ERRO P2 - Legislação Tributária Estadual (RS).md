@@ -11,6 +11,9 @@ tags:
 ---
 
 ## 🎯 Mapeamento de Pontos Cegos
+> [!example]- 🗺️ Mapa mental: Erros e chutes do S5 de 18/11 (foco em ST)
+> ![[Mapa de erros - ST e slot S5 (18-11).excalidraw]]
+
 > [!example]- 🗺️ Mapa mental: LTE: erros e novidades do slot S2 (17/11)
 > ![[Mapa de erros - LTE, slot S2 (17-11).excalidraw]]
 
@@ -38,7 +41,7 @@ tags:
 
 ### 18/11
 
-> [!calendar]- 📅 18/11/2026 (12 dúvidas · clique para expandir)
+> [!calendar]- 📅 18/11/2026 (13 dúvidas · clique para expandir)
 > > [!question]- 18/11 06:54 · Legislação Tributária Estadual (RS) · Treino de diferimento do ICMS pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — diferimento não é benefício que exige convênio
 > > Sobre o diferimento do ICMS, é correto afirmar que
 > >
@@ -387,6 +390,34 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Tributária Estadual (RS)#- Obrigação principal: diferimento]]
 > > > **Fonte:** nota:3126, nota:3180; Lei 8.820/89, art. 31, § 2º (pdf-md, a partir de 2044)
+>
+> > [!question]- 18/11 17:46 · Legislação Tributária Estadual (RS) · Treino de substituição tributária pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — substituído responde se preço final supera a base da ST
+> > Em regra, o substituído não responde pelo imposto das operações subsequentes. Uma das exceções é quando:
+> >
+> > (A) o preço praticado ao consumidor final é inferior à base usada no cálculo da ST
+> > (B) o substituto paga o imposto com atraso
+> > (C) a mercadoria é revendida dentro do próprio Estado
+> > (D) <mark style="background:#affad1">o preço praticado ao consumidor final é superior à base usada no cálculo da ST</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">o substituto tem a falência decretada</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Pago o ICMS-ST, o substituído fica ==fora da responsabilidade nas operações seguintes==, salvo nas exceções da lei. Entre elas: a infração na aquisição, a compra de contribuinte em Regime Especial de Fiscalização sem prova do pagamento da ST e o ==preço ao consumidor final <span class="g-cond">superior</span> à base presumida== (aí ele complementa). A falência do substituto (E) não está na lista. Preço **inferior** (A) leva à restituição, não à cobrança do substituído.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Preço final × base da ST | Consequência |
+> > > | --- | --- |
+> > > | superior | substituído responde pela diferença (complementação) |
+> > > | inferior | restituição, na forma que o Executivo definir |
+> > > | fato gerador presumido não ocorre | restituição ao substituído |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Superior gera cobrança do substituído; inferior gera restituição. A banca inverte os dois.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Obrigação principal: substituição tributária]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:3474` e `:3478` · Lei 8.820/89, arts. 33, § 1º, "h", e 37, § 5º
 
 ### 17/11
 

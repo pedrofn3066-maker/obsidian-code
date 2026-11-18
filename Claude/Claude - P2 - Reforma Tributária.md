@@ -8,6 +8,34 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 18/11
+
+> [!question]- 18/11/2026 · P2 - Reforma Tributária · 2026: IBS 0,1% estadual e CBS 0,9% (análise enxuta do lote P5 da /slot S5)
+> **Explicação do Tutor:**
+> 2026 é o ano de teste: ==IBS 0,1% (só estadual) + CBS 0,9%== = 1%, compensável com PIS/COFINS. Em 2027–2028 o IBS se divide (==0,05% + 0,05%==) e a CBS já é cobrada de verdade. Não misture os dois degraus.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ano | IBS | CBS |
+> > | --- | --- | --- |
+> > | 2026 | 0,1% estadual | 0,9% |
+> > | 2027 e 2028 | 0,05% estadual + 0,05% municipal | cobrada, reduzida em 0,1 p.p. |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)]] — `MATERIAS/P2 - Reforma Tributária.md:2168` e `:2170` · Resumo EC 132/2023 (VINTEUM), pp. 42–45
+
+> [!question]- 18/11/2026 · P2 - Reforma Tributária · 10% do IPI e do IS pelas exportações (análise enxuta do lote P6 da /slot S5)
+> **Explicação do Tutor:**
+> A repartição de 10% do ==IPI + Imposto Seletivo== aos Estados e DF segue as ==exportações de produtos industrializados== (compensa quem exporta, que não recebe o imposto). Nenhum ente leva mais de 20% desse montante. População é o critério do IBS aos Municípios (80%), não deste fundo.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Entrega da União | Percentual | Critério |
+> > | --- | --- | --- |
+> > | IPI + Imposto Seletivo aos Estados e DF | 10% | exportações de industrializados (teto de 20% por ente) |
+> > | CIDE-combustíveis aos Estados e DF | 29% | — |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Repartição das receitas tributárias (arts. 158 a 162)]] — `MATERIAS/P2 - Reforma Tributária.md:746` e `:747` · Resumo EC 132/2023 (VINTEUM), pp. 23–28
+
 ### 17/11
 
 > [!question]- 17/11/2026 · P2 - Reforma Tributária · responsável segue as regras do contribuinte, no que couber (análise enxuta do lote R5 da /revisao S1)

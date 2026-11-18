@@ -743,7 +743,7 @@ Sem prejuízo da progressividade no tempo (art. 182, § 4º, II), o IPTU pode:
 
 **Art. 159 (a União entrega):**
 - I: do produto de <mark style="background:#fff88f">IR, IPI e Imposto Seletivo</mark>, 50% assim: a) <mark style="background:#fff88f">21,5%</mark> ao FPE; b) <mark style="background:#fff88f">22,5%</mark> ao FPM; c) <mark style="background:#fff88f">3%</mark> a programas de financiamento do setor produtivo do Norte, Nordeste e Centro-Oeste (metade dos recursos da região ao semiárido do Nordeste); d) <mark style="background:#fff88f">1%</mark> ao FPM, entregue no primeiro decêndio de <mark style="background:#fff88f">dezembro</mark>; e) <mark style="background:#fff88f">1%</mark> ao FPM em <mark style="background:#fff88f">julho</mark>; f) <mark style="background:#fff88f">1%</mark> ao FPM em <mark style="background:#fff88f">setembro</mark>.
-- II (ATENÇÃO do resumo): do produto de IPI e Imposto Seletivo, <mark style="background:#fff88f">10% aos Estados e DF</mark>, proporcionalmente ao valor das exportações de produtos industrializados.
+- II (ATENÇÃO do resumo): do produto de IPI e Imposto Seletivo, <mark style="background:#fff88f">10% aos Estados e DF</mark>, <mark style="background:rgba(255,0,0,0.25)">proporcionalmente ao valor das exportações</mark> de produtos industrializados.
 - III: da CIDE-combustíveis (art. 177, § 4º), <mark style="background:#fff88f">29%</mark> aos Estados e DF.
 - § 1º: no cálculo do inciso I exclui-se a parcela do IR pertencente aos entes (arts. 157, I e 158, I). § 2º: nenhuma unidade recebe mais de <mark style="background:#fff88f">20%</mark> do montante do inciso II, e o excedente é redistribuído. § 3º: os Estados entregam <mark style="background:#fff88f">25%</mark> do inciso II aos Municípios. § 4º: <mark style="background:#fff88f">25%</mark> do montante do inciso III cabem aos Municípios.
 
@@ -2165,7 +2165,7 @@ São desvinculados de órgão, fundo ou despesa, <mark style="background:#fff88f
 
 | Quando | O que acontece |
 | --- | --- |
-| <mark style="background:#fff88f">2026</mark> | IBS à alíquota estadual de <mark style="background:#fff88f">0,1%</mark> e CBS de <mark style="background:#fff88f">0,9%</mark> (art. 125) |
+| <mark style="background:#fff88f">2026</mark> | IBS à alíquota estadual de <mark style="background:#fff88f"><mark style="background:rgba(255,0,0,0.25)">0,1%</mark></mark> e CBS de <mark style="background:#fff88f">0,9%</mark> (art. 125) |
 | <mark style="background:#fff88f">2027</mark> | Cobram-se <mark style="background:#fff88f">CBS</mark> e <mark style="background:#fff88f">Imposto Seletivo</mark>; extintos <mark style="background:#fff88f">PIS, COFINS e PIS/COFINS-Importação</mark> (desde que instituída a CBS); <mark style="background:#fff88f">IPI</mark> com alíquotas reduzidas a zero, exceto produtos com industrialização incentivada na ZFM, e sem incidir cumulativamente com o Imposto Seletivo (art. 126) |
 | <mark style="background:#fff88f">2027 e 2028</mark> | IBS: <mark style="background:#fff88f">0,05%</mark> estadual + <mark style="background:#fff88f">0,05%</mark> municipal; CBS reduzida em <mark style="background:#fff88f">0,1 ponto percentual</mark> (art. 127) |
 | <mark style="background:#fff88f">2029 a 2032</mark> | Alíquotas de <mark style="background:#fff88f">ICMS e ISS</mark> fixadas em <mark style="background:#fff88f">9/10</mark> (2029), <mark style="background:#fff88f">8/10</mark> (2030), <mark style="background:#fff88f">7/10</mark> (2031) e <mark style="background:#fff88f">6/10</mark> (2032) das fixadas nas respectivas legislações (art. 128) |

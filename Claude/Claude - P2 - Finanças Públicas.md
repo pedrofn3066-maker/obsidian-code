@@ -80,6 +80,26 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Finanças Públicas#Bens públicos, externalidades e monopólio natural]] — `MATERIAS/P2 - Finanças Públicas.md:102` · PDF (Estratégia, Economia e Finanças Públicas RFB, cap. 10, p. 39–40)
 
+> [!question]- 18/11/2026 · P2 - Finanças Públicas · limite não incentiva reduzir abaixo do padrão; com boa informação, prefere-se a taxa (análise enxuta do lote 4 da /aula)
+> **Explicação do Tutor:**
+> Limite = ==até o padrão, polui à vontade== (sem incentivo a reduzir abaixo dele). Taxa = cada unidade emitida custa, então ==sempre compensa reduzir mais==. Boa informação → taxa; informação incompleta → limite.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Informação do regulador | Preferido | Por quê |
+> > | --- | --- | --- |
+> > | incompleta | limite | garante o nível de emissão |
+> > | boa | taxa (Pigou) | custo certo, incentivo contínuo a reduzir, arrecada |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Finanças Públicas#Bens públicos, externalidades e monopólio natural]] — `MATERIAS/P2 - Finanças Públicas.md:108–109` · PDF (Estratégia, Economia e Finanças Públicas RFB, cap. 10, p. 41–42)
+
+> [!question]- 18/11/2026 · P2 - Finanças Públicas · em Coase o titular do direito não muda o resultado; Pigou aumenta a eficiência (análise enxuta do lote 4 da /aula)
+> **Explicação do Tutor:**
+> Coase: o titular do direito decide ==quem paga==, não ==se a solução sai==; o resultado eficiente é o mesmo. Pigou: o único imposto que ==aumenta a eficiência==, porque corrige a externalidade.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Finanças Públicas#Bens públicos, externalidades e monopólio natural]] — `MATERIAS/P2 - Finanças Públicas.md:102` e `:109` · PDF (Estratégia, Economia e Finanças Públicas RFB, cap. 10, p. 39–43)
+
 ### 04/11
 
 > [!question]- 04/11/2026 · P2 - Finanças Públicas · Efeito deslocamento: gastos sobem em degraus nas crises e se estabilizam mais alto

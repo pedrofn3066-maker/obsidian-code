@@ -56,6 +56,8 @@ tags:
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
 >   * **Assunto:** saída a contribuinte eventual: não ocorre o diferimento (lote 3 da /aula).
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** substituído responde se preço final supera a base da ST (lote P6 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]
 >   * **Assunto:** encarregado não é agente de tratamento (lote R3 da /revisao S1).
 >   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (análise enxuta).
@@ -82,6 +84,10 @@ tags:
 >   * **Ação:** Salvo em Claude - P2 - Finanças Públicas (análise enxuta).
 >   * **Assunto:** Coase exige direitos definidos E barganha barata; com muitas vítimas, falha (lote P2 da /slot S4).
 >   * **Ação:** Salvo em Claude - P2 - Finanças Públicas (análise enxuta, com quadro).
+>   * **Assunto:** limite não incentiva reduzir abaixo do padrão; com boa informação, prefere-se a taxa (lote 4 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Finanças Públicas (análise enxuta, com quadro).
+>   * **Assunto:** em Coase o titular do direito não muda o resultado; Pigou aumenta a eficiência (lote 4 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Finanças Públicas (análise enxuta).
 > * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
 >   * **Assunto:** novo critério jurídico só para fato gerador posterior (lote P3 da /slot S3).
 >   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta).
@@ -89,6 +95,11 @@ tags:
 >   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
 >   * **Assunto:** sem mérito, depósito converte-se em renda (lote P4 da /slot S3).
 >   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
+>   * **Assunto:** 2026: IBS 0,1% estadual e CBS 0,9% (lote P5 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
+>   * **Assunto:** 10% do IPI e do IS pelas exportações (lote P6 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
 
 > [!calendar]- 📅 17/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - CASP|P2 - CASP]]

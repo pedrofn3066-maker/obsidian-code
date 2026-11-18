@@ -135,6 +135,20 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Legislação Tributária Estadual (RS)#- Obrigação principal: diferimento]] — nota:3126, nota:3180; Lei 8.820/89, art. 31, § 2º (pdf-md, a partir de 2044)
 
+> [!question]- 18/11/2026 · P2 - Legislação Tributária Estadual (RS) · substituído responde se preço final supera a base da ST (análise enxuta do lote P6 da /slot S5)
+> **Explicação do Tutor:**
+> Na ST, o substituído só volta a responder nas exceções. A que mais cai é o ==preço ao consumidor final superior à base presumida==: ele paga a complementação. Preço ==inferior== é o caminho inverso, o da restituição. Falência ou atraso do substituto não estão na lista.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Preço final × base da ST | Consequência |
+> > | --- | --- |
+> > | superior | substituído responde pela diferença (complementação) |
+> > | inferior | restituição, na forma que o Executivo definir |
+> > | fato gerador presumido não ocorre | restituição ao substituído |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Obrigação principal: substituição tributária]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:3474` e `:3478` · Lei 8.820/89, arts. 33, § 1º, "h", e 37, § 5º
+
 ### 17/11
 
 > [!question]- 17/11/2026 · P2 - Legislação Tributária Estadual (RS) · deliberações do CONFAZ na redução gradual: maioria simples (análise enxuta do lote P1 da /slot S2)

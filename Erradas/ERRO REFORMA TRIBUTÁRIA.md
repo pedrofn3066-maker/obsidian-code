@@ -46,6 +46,63 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 18/11
+
+> [!calendar]- 📅 18/11/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 18/11 17:30 · Reforma Tributária · Treino de transição do IBS e da CBS (ADCT) pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — 2026: IBS 0,1% estadual e CBS 0,9%
+> > Em 2026, no período de teste da transição, IBS e CBS são cobrados às seguintes alíquotas:
+> >
+> > (A) IBS estadual de 0,9% e CBS de 0,1%
+> > (B) <mark style="background:#affad1">IBS estadual de 0,1% e CBS de 0,9%</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">IBS de 0,05% estadual mais 0,05% municipal, e CBS de 0,9%</mark>
+> > (D) IBS estadual de 0,1% e CBS de 1%, sem nenhuma compensação
+> > (E) só a CBS, de 0,9%, porque o IBS só começa a ser cobrado em 2029
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O ano de teste (2026) tem ==IBS só estadual, de <span class="g-num">0,1%</span>==, e CBS de <span class="g-num">0,9%</span>; somados, 1%. **(C)** puxou o IBS de ==2027 e 2028==, quando ele passa a ser <span class="g-num">0,05%</span> estadual + <span class="g-num">0,05%</span> municipal e a CBS cai 0,1 ponto percentual.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Ano | IBS | CBS |
+> > > | --- | --- | --- |
+> > > | 2026 | 0,1% estadual | 0,9% |
+> > > | 2027 e 2028 | 0,05% estadual + 0,05% municipal | cobrada, reduzida em 0,1 p.p. |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A divisão estadual/municipal do IBS só aparece em 2027; em 2026 o IBS é só estadual.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)]]
+> > > **Fonte:** `MATERIAS/P2 - Reforma Tributária.md:2168` e `:2170` · Resumo EC 132/2023 (VINTEUM), pp. 42–45
+>
+> > [!question]- 18/11 17:46 · Reforma Tributária · Treino de repartição das receitas (IPI e Imposto Seletivo) pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — 10% do IPI e do IS pelas exportações
+> > Na repartição das receitas depois da EC 132, a União entrega aos Estados e ao DF, proporcionalmente ao valor das exportações de produtos industrializados:
+> >
+> > (A) 29% do IPI
+> > (B) 25% do IPI e do Imposto Seletivo
+> > (C) 10% só do IPI, já que o Imposto Seletivo não se reparte
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">10% do IPI e do Imposto Seletivo, proporcionalmente à população</mark>
+> > (E) <mark style="background:#affad1">10% do IPI e do Imposto Seletivo</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A União entrega aos Estados e DF ==<span class="g-num">10%</span> do IPI e do Imposto Seletivo==, e o critério é o ==valor das exportações de produtos industrializados==: é um fundo de compensação de exportações, não de população. **(D)** acertou o percentual e trocou o critério. Os 29% (A) são da CIDE-combustíveis.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Entrega da União | Percentual | Critério |
+> > > | --- | --- | --- |
+> > > | IPI + Imposto Seletivo aos Estados e DF | 10% | exportações de industrializados (teto de 20% por ente) |
+> > > | CIDE-combustíveis aos Estados e DF | 29% | — |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O enunciado já trazia o critério certo; a alternativa D o trocou por população.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Repartição das receitas tributárias (arts. 158 a 162)]]
+> > > **Fonte:** `MATERIAS/P2 - Reforma Tributária.md:746` e `:747` · Resumo EC 132/2023 (VINTEUM), pp. 23–28
+
 ### 17/11
 
 > [!calendar]- 📅 17/11/2026 (1 dúvida · clique para expandir)

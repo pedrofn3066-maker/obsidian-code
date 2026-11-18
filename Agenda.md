@@ -514,3 +514,13 @@ dv.table(["Matéria", "Última", "Próxima sessão"], linhas);
 
 > [!info]- Desempenho (18/11, /aula)
 > **7 de 9** (78%) em 3 lotes (L1 3/3 iniciante, L2 2/3 intermediário, L3 2/3 iniciante), estilo FCC. Os 2 erros: **etapa posterior pouco lembrada** (microempresa julgada falsa numa "incorreta") e **meio-termo inventado** ("ocorre, mas sem transferência" para o contribuinte eventual). Funcionou: o 25 × 31, errado na P2 e no L2, saiu certo sem chute no L3; a microempresa errada no L2 voltou certa no L3. Calibração: certeza 0 itens, sem marca 4/5, chute 3/4; nenhuma ilusão de saber. Grifos vermelhos novos: microempresa (nota:3125, 3162) e contribuinte eventual (nota:3126, 3180).
+
+## Finanças Públicas
+
+**Treinado:** [[P2 - Finanças Públicas#Bens públicos, externalidades e monopólio natural]] (18/11, /slot S4 P1 e P2 e /aula, lotes 3 a 6; instrumentos contra a poluição e Coase), mais [[P2 - Finanças Públicas#Funções do Estado e falhas de mercado]] e [[P2 - Finanças Públicas#Despesa pública: classificação e estágios]] no /slot S4 · **Caderno:** [[ERRO MICRO E FINANÇAS PÚBLICAS#18/11]] · **Aula:** [[Claude - P2 - Finanças Públicas]]
+
+> [!todo] Próxima sessão
+> Abrir pelo **preço da licença** (decidido livremente no mercado; acerto por chute no lote 6, a fila devolve em 19/11) e por **limite × taxa** num caso **avançado**, com Pigou × Coase tirado do caderno (Q80, Q83 e Q86 ainda não cobertas). Âncoras: **teto + menor custo = licenças; custo certo = Pigou; sem governo = Coase**. Em 20/11 a fila devolve o resto (licenças, incentivo do limite, taxa com boa informação, Pigou eficiente, superoferta, Coase com muitas vítimas). Ainda sem item na /aula: **bens privados × públicos** e as teorias de **Musgrave, Lindahl e Tiebout** (Q68, Q71 e Q72 do caderno).
+
+> [!info]- Desempenho (18/11, /slot S4 e /aula)
+> **/aula:** 10 de 12 em 4 lotes (L3 3/3 iniciante, L4 1/3 intermediário, L5 3/3 iniciante, L6 3/3 intermediário). Os 2 erros: **trocar o que o instrumento produz** (incentivo contínuo dado ao limite; titular do direito tratado como se mudasse a eficiência em Coase), o mesmo padrão dos erros 9 e 12 da P2. Funcionou: as âncoras acima; o Coase do titular do direito ficou dominado (volta em 25/11). **/slot S4:** P1 16/19 e P2 9/12 (25 de 31). Calibração da aula: certeza 0 itens, sem marca 9/10, chute 1/2; nenhuma ilusão de saber.
