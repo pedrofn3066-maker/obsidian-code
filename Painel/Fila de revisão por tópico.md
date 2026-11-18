@@ -1,17 +1,17 @@
 ---
 tipo: painel
-gerado: 17/11/2026 17:53
+gerado: 18/11/2026 06:16
 ---
 
 # Fila de revisão por tópico
 
 <div class="botoes-painel"><a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=filarevisao01">🔁 Regerar a fila</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=planodia01">📅 Plano do dia</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=s1ontem01">🧠 S1 - Revisão de ontem</a></div>
 
-Gerado por `python3 PY/revisao-fila.py` em 17/11/2026 17:53. **Não edite à mão**: a skill `/revisao` roda o script no começo e lê este painel. Cada linha é um heading ou um conceito, não a matéria inteira.
+Gerado por `python3 PY/revisao-fila.py` em 18/11/2026 06:16. **Não edite à mão**: a skill `/revisao` roda o script no começo e lê este painel. Cada linha é um heading ou um conceito, não a matéria inteira.
 
 Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda vencida, esquecimento pelo `dom`, com o remédio do `erro_tipo`) e a **fila da /aula** (`PY/aula-fila.py`: o que volta hoje, ilusão de saber, dominados que vencem). Só RS; Santos e Bahia ficam de fora.
 
-**Hoje (17/11/2026):** 7 ilusão(ões) de saber · 1 tópico(s) para reler · 27 para refazer · 34 por esquecimento · 250 conceito(s) voltam hoje · 51 dominado(s) vencem.
+**Hoje (18/11/2026):** 7 ilusão(ões) de saber · 1 tópico(s) para reler · 27 para refazer · 37 por esquecimento · 295 conceito(s) voltam hoje · 66 dominado(s) vencem.
 
 ## 🎯 Ilusão de saber (errou com certeza) — vão primeiro
 
@@ -41,6 +41,7 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 | [[P2 - Fluência de Dados CD#4 Governança de Dados: papéis, políticas, accountability, stewardship e alinhamento estratégico.]] | errou em 17/11 (0%) · correção já escrita em 17/11 — refaça questões do tópico | 4.5% | 0 |
 | [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado Abrangente (DRA); e]] | errou em 17/11 (0%) · correção já escrita em 17/11 — refaça questões do tópico | 2.4% | 1 |
 | [[P2 - Contabilidade Avançada e de Custos#- Ajuste a Valor Presente (CPC 12); e]] | errou em 17/11 (33%) · correção já escrita em 17/11 — refaça questões do tópico | 3.4% | 4 |
+| [[P2 - Contabilidade Avançada e de Custos#- Empréstimos;]] | errou em 17/11 (0%) · correção já escrita em 17/11 — refaça questões do tópico | 2.2% | 0 |
 | [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado do Exercício;]] | errou em 17/11 (0%) · correção já escrita em 17/11 — refaça questões do tópico | 2.2% | 0 |
 | [[P2 - Fluência de Dados CD#- Ferramentas de BI e Visualização de Dados]] | errou em 17/11 (33%) · correção já escrita em 17/11 — refaça questões do tópico | 3.2% | 0 |
 | [[P2 - Fluência de Dados SGE-C#- Lei Geral de Proteção de Dados Pessoais — LGPD]] | errou em 17/11 (50%) · correção já escrita em 17/11 — refaça questões do tópico | 4.2% | 0 |
@@ -52,46 +53,45 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 | [[P1 - Direito Empresarial#Falido e autofalência]] | errou em 17/11 (0%) · correção já escrita em 17/11 — refaça questões do tópico | 1.4% | — |
 | [[P1 - Direito Empresarial#Ineficácia e ação revocatória]] | errou em 17/11 (0%) · correção já escrita em 17/11 — refaça questões do tópico | 1.4% | — |
 | [[P1 - Direito Empresarial#Recuperação extrajudicial]] | errou em 17/11 (0%) · correção já escrita em 17/11 — refaça questões do tópico | 1.4% | — |
-| [[P1 - Direito Empresarial#Sociedades (Código Civil, arts. 981 a 1.122)]] | errou em 27/10 (0%) · correção já escrita em 17/11 — refaça questões do tópico | 1.4% | — |
 | [[P2 - Contabilidade Avançada e de Custos#Software: Ativo Imobilizado vs Ativo Intangível (CPC 04, item 4)]] | errou em 17/11 (67%) · refaça uma bateria curta (~15 questões) | 3.9% | 4 |
-| [[P2 - Contabilidade Avançada e de Custos#- Empréstimos;]] | errou em 17/11 (50%) · correção já escrita em 17/11 — refaça questões do tópico | 2.2% | 0 |
 | [[P2 - Contabilidade Avançada e de Custos#- Ajustes de Conversão de Câmbio (CPC 02);]] | errou em 17/11 (50%) · correção já escrita em 17/11 — refaça questões do tópico | 2.2% | 0 |
 | [[P1 - Direito Empresarial#Âmbito e competência]] | errou em 17/11 (50%) · correção já escrita em 17/11 — refaça questões do tópico | 1.4% | — |
 | [[P1 - Direito Empresarial#Recuperação judicial: quem pede, o que se sujeita e meios]] | errou em 17/11 (50%) · correção já escrita em 17/11 — refaça questões do tópico | 1.4% | — |
 | [[P1 - Direito Empresarial#Procedimento: objeção, aprovação, concessão e parcelamento fiscal]] | errou em 17/11 (50%) · correção já escrita em 17/11 — refaça questões do tópico | 1.4% | — |
 | [[P2 - Reforma Tributária#BLOCO 3 . LC 214: Modalidades de Extinção, Pagamento Indevido, Ressarcimento, Não Cumulatividade e Regimes de Apuração (IBS/CBS sobre Operações III/IV)]] | errou em 17/11 (67%) · correção já escrita em 17/11 — refaça questões do tópico | 2.0% | 0 |
+| [[P1 - Direito Empresarial#Disposições comuns: o que suspende e o que não se exige]] | errou em 17/11 (57%) · correção já escrita em 17/11 — refaça questões do tópico | 1.4% | — |
 | _(+2 tópico(s); rode com `--max N`)_ | | | |
 
 ## 3. Esquecimento ou agenda vencida
 
 | Tópico | Por quê | Peso | dom |
 | --- | --- | --- | --- |
-| [[P1 - Direito Constitucional#Jurisprudência]] | último contato 09/11 (8 dias) · intervalo de 7d para dom 0 | 20.3% | 0 |
-| [[P2 - Finanças Públicas#Funções do Estado e falhas de mercado]] | último contato 05/11 (12 dias) · intervalo de 7d para dom — | 7.1% | — |
-| [[P2 - Finanças Públicas#Despesa pública: classificação e estágios]] | último contato 05/11 (12 dias) · intervalo de 7d para dom — | 7.1% | — |
-| [[P1 - Direito Financeiro#Estágios da despesa]] | último contato 10/11 (7 dias) · intervalo de 7d para dom 0 | 10.3% | 0 |
-| [[P1 - Direito Constitucional#- Poder Judiciário (arts. 92 a 126);]] | último contato 09/11 (8 dias) · intervalo de 7d para dom 0 | 6.5% | 0 |
-| [[P1 - Direito Administrativo#- Direito de acesso à informação: normas constitucionais, Lei nº 12.527/2011.]] | último contato 01/11 (16 dias) · intervalo de 7d para dom 0 | 3.6% | 0 |
-| [[P1 - Contabilidade Geral#Balanço patrimonial e DRE]] | último contato 27/10 (21 dias) · intervalo de 7d para dom 2 | 5.6% | 2 |
-| [[P2 - CASP#- DFC]] | último contato 01/11 (16 dias) · intervalo de 7d para dom 2 | 5.6% | 2 |
-| [[P1 - Administração Geral#- Processo de planejamento]] | último contato 01/11 (16 dias) · intervalo de 7d para dom — | 3.3% | — |
+| [[P1 - Direito Constitucional#Jurisprudência]] | último contato 09/11 (9 dias) · intervalo de 7d para dom 0 | 20.3% | 0 |
+| [[P2 - Finanças Públicas#Funções do Estado e falhas de mercado]] | último contato 05/11 (13 dias) · intervalo de 7d para dom — | 7.1% | — |
+| [[P2 - Finanças Públicas#Despesa pública: classificação e estágios]] | último contato 05/11 (13 dias) · intervalo de 7d para dom — | 7.1% | — |
+| [[P1 - Direito Financeiro#Estágios da despesa]] | último contato 10/11 (8 dias) · intervalo de 7d para dom 0 | 10.3% | 0 |
+| [[P1 - Direito Constitucional#- Poder Judiciário (arts. 92 a 126);]] | último contato 09/11 (9 dias) · intervalo de 7d para dom 0 | 6.5% | 0 |
+| [[P1 - Direito Administrativo#- Direito de acesso à informação: normas constitucionais, Lei nº 12.527/2011.]] | último contato 01/11 (17 dias) · intervalo de 7d para dom 0 | 3.6% | 0 |
+| [[P1 - Direito Constitucional#- Controle de Constitucionalidade;]] | último contato 09/11 (9 dias) · intervalo de 7d para dom 2 | 9.2% | 2 |
+| [[P1 - Contabilidade Geral#Balanço patrimonial e DRE]] | último contato 27/10 (22 dias) · intervalo de 7d para dom 2 | 5.6% | 2 |
+| [[P2 - CASP#- DFC]] | último contato 01/11 (17 dias) · intervalo de 7d para dom 2 | 5.6% | 2 |
+| [[P1 - Administração Geral#- Processo de planejamento]] | último contato 01/11 (17 dias) · intervalo de 7d para dom — | 3.3% | — |
+| [[P1 - Micro e Finanças Públicas#- Curva de Possibilidades de Produção;]] | último contato 04/11 (14 dias) · intervalo de 7d para dom — | 3.3% | — |
+| [[P1 - Micro e Finanças Públicas#- Demanda e Oferta;]] | último contato 04/11 (14 dias) · intervalo de 7d para dom — | 3.3% | — |
+| [[P1 - Micro e Finanças Públicas#Custos]] | último contato 04/11 (14 dias) · intervalo de 7d para dom — | 3.3% | — |
 | [[P1 - Auditoria#Auditoria Interna;]] | revisão agendada vencida desde 28/08 | 6.6% | 0 |
-| [[P1 - Direito Constitucional#União: Bens e Competências Exclusivas, Privativas, Comuns e Concorrentes (arts. 20 a 24 da CF/1988)]] | último contato 01/11 (16 dias) · intervalo de 7d para dom 0 | 3.2% | 0 |
-| [[P1 - Direito Constitucional#- Controle de Constitucionalidade;]] | último contato 09/11 (8 dias) · intervalo de 7d para dom 2 | 9.2% | 2 |
-| [[P1 - Micro e Finanças Públicas#- Curva de Possibilidades de Produção;]] | último contato 04/11 (13 dias) · intervalo de 7d para dom — | 3.3% | — |
-| [[P1 - Micro e Finanças Públicas#- Demanda e Oferta;]] | último contato 04/11 (13 dias) · intervalo de 7d para dom — | 3.3% | — |
-| [[P1 - Micro e Finanças Públicas#Custos]] | último contato 04/11 (13 dias) · intervalo de 7d para dom — | 3.3% | — |
-| [[P1 - Micro e Finanças Públicas#Elasticidade Preço da Demanda]] | último contato 05/11 (12 dias) · intervalo de 7d para dom — | 3.3% | — |
-| [[P1 - Administração e Governança Pública#1. REFORMAS ADMINISTRATIVAS]] | último contato 07/11 (10 dias) · intervalo de 7d para dom — | 3.8% | — |
-| [[P1 - Administração Geral#- Indicadores de desempenho]] | último contato 07/11 (10 dias) · intervalo de 7d para dom — | 3.3% | — |
+| [[P1 - Direito Constitucional#União: Bens e Competências Exclusivas, Privativas, Comuns e Concorrentes (arts. 20 a 24 da CF/1988)]] | último contato 01/11 (17 dias) · intervalo de 7d para dom 0 | 3.2% | 0 |
+| [[P1 - Micro e Finanças Públicas#Elasticidade Preço da Demanda]] | último contato 05/11 (13 dias) · intervalo de 7d para dom — | 3.3% | — |
+| [[P1 - Administração e Governança Pública#1. REFORMAS ADMINISTRATIVAS]] | último contato 07/11 (11 dias) · intervalo de 7d para dom — | 3.8% | — |
+| [[P1 - Administração Geral#- Indicadores de desempenho]] | último contato 07/11 (11 dias) · intervalo de 7d para dom — | 3.3% | — |
+| [[P2 - Direito Tributário#Suspensão do Crédito tributário]] | último contato 07/11 (11 dias) · intervalo de 7d para dom 0 | 3.1% | 0 |
+| [[P2 - Fluência de Dados BD#- Conceitos Iniciais de Banco de Dados]] | último contato 11/11 (7 dias) · intervalo de 7d para dom 0 | 4.8% | 0 |
+| [[P2 - Fluência de Dados CD#Conceitos Iniciais e Gerais de IA]] | último contato 11/11 (7 dias) · intervalo de 7d para dom 0 | 4.8% | 0 |
 | [[P1 - Penal#- Teoria do crime]] | revisão agendada vencida desde 24/08 | 11.5% | 3 |
-| [[P2 - Direito Tributário#Suspensão do Crédito tributário]] | último contato 07/11 (10 dias) · intervalo de 7d para dom 0 | 3.1% | 0 |
-| [[P1 - Contabilidade Geral#Balanço patrimonial e DRE]] | último contato 27/10 (21 dias) · intervalo de 7d para dom 0 | 2.2% | 0 |
-| [[P2 - Matemática Financeira#- Juros Simples e Compostos;]] | último contato 29/10 (19 dias) · intervalo de 15d para dom 3 | 7.6% | 3 |
+| [[P1 - Contabilidade Geral#Balanço patrimonial e DRE]] | último contato 27/10 (22 dias) · intervalo de 7d para dom 0 | 2.2% | 0 |
+| [[P2 - Matemática Financeira#- Juros Simples e Compostos;]] | último contato 29/10 (20 dias) · intervalo de 15d para dom 3 | 7.6% | 3 |
 | [[P1 - Administração Geral#- Administrador e Administração]] | revisão agendada vencida desde 30/09 | 3.3% | — |
-| [[P1 - Administração Geral#Resumo do capítulo Administrador]] | revisão agendada vencida desde 30/09 | 3.3% | — |
-| [[P1 - Macro Economia#- Balanço de Pagamentos;]] | revisão agendada vencida desde 24/08 | 4.1% | 1 |
-| _(+9 tópico(s); rode com `--max N`)_ | | | |
+| _(+12 tópico(s); rode com `--max N`)_ | | | |
 
 ## 4. Conceitos que voltam hoje (log da /aula)
 
@@ -121,6 +121,13 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 - carne e produtos do abate: salga, secagem ou desidratação tiram o estado natural — ❌ 21/10 (FCC, exceção) → ✅ 21/10 (FCC, caso prático) · ângulo sugerido: **definição**
 - RICMS: optante pelo Simples tem receita bruta anual até R$3.600.000 — ❌ 21/10 (drill, definição) → ✅ 21/10 (FCC, definição) · ângulo sugerido: **caso prático**
 - mostruário é amostra a empregado ou representante; demonstração é a terceiros — ❌ 21/10 (FCC, caso prático) → ✅ 21/10 (FCC, comparação) · ângulo sugerido: **definição**
+- _(+2 conceito(s) neste heading)_
+
+### [[P1 - Macro Economia#- Oferta e Demanda Agregada.]] (6)
+- aumento de salários desloca a OA para a esquerda — ❌ 11/11 (FCC, definição) → ✅ 11/11 (FCC, comparação) · ângulo sugerido: **caso prático**
+- OA vertical no longo prazo: aumento da DA só eleva preços — ❌ 11/11 (FCC, comparação) → ✅ 11/11 (FCC, sequência) · ângulo sugerido: **definição**
+- despesa abaixo do pleno emprego pede expansão da DA (estímulo ao consumo) — ❌ 11/11 (FCC, caso prático) → ✅ 11/11 (FCC, comparação) · ângulo sugerido: **definição**
+- despesa acima do pleno emprego pede contração da DA (facilitar importações) — ❌ 11/11 (FCC, caso prático) → ✅ 11/11 (FCC, caso prático) · ângulo sugerido: **definição**
 - _(+2 conceito(s) neste heading)_
 
 ### [[P1 - Direito Administrativo#Contratação direta (arts. 72 a 75)]] (5)
@@ -158,13 +165,6 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 - combustível não derivado de petróleo a não contribuinte de outro Estado: imposto da origem — ❌ 28/10 (FCC, caso prático) → ✅ 28/10 (FCC, comparação) → ✅ 14/11 (FCC, definição) · ângulo sugerido: **exceção**
 - _(+1 conceito(s) neste heading)_
 
-### [[P1 - Macro Economia#- Oferta e Demanda Agregada.]] (5)
-- aumento de salários desloca a OA para a esquerda — ❌ 11/11 (FCC, definição) → ✅ 11/11 (FCC, comparação) · ângulo sugerido: **caso prático**
-- OA vertical no longo prazo: aumento da DA só eleva preços — ❌ 11/11 (FCC, comparação) → ✅ 11/11 (FCC, sequência) · ângulo sugerido: **definição**
-- despesa abaixo do pleno emprego pede expansão da DA (estímulo ao consumo) — ❌ 11/11 (FCC, caso prático) → ✅ 11/11 (FCC, comparação) · ângulo sugerido: **definição**
-- despesa acima do pleno emprego pede contração da DA (facilitar importações) — ❌ 11/11 (FCC, caso prático) → ✅ 11/11 (FCC, caso prático) · ângulo sugerido: **definição**
-- _(+1 conceito(s) neste heading)_
-
 ### [[P2 - Reforma Tributária#Ressarcimento: prazos (art. 39, §§ 3º a 11)]] (4)
 - valores do simplificado pagam débitos em ordem cronológica do documento fiscal — ❌ 12/10 (drill) · ângulo sugerido: **definição**
 - prazos curtos (30 e 60 dias) valem para créditos de aquisição de bens e serviços — ❌ 12/10 (drill) → ✅ 30/10 (FCC, definição) · ângulo sugerido: **caso prático**
@@ -187,6 +187,11 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 - percentual do simplificado fixado pelo CGIBS e pela RFB, com vedação — ❌ 12/10 (drill) → ✅ 21/10 (FCC, definição) → ✅ 15/11 (FCC, definição) · ângulo sugerido: **caso prático**
 - valores do simplificado pagam débitos em ordem cronológica do documento fiscal — ❌ 21/10 (FCC, definição) → ✅ 01/11 (FCC, comparação) · ângulo sugerido: **caso prático**
 - procedimento simplificado do split obrigatório (item trocado) — ❌ 12/10 (drill) → ❌ 21/10 (FCC, definição) → ❌ 10/11 (FCC, caso prático) → ✅ 11/11 (FCC, caso prático) · ângulo sugerido: **exceção**
+
+### [[P2 - CASP#Restos a pagar — os dois quadros]] (3)
+- RP não processados inscritos em 31/12 do exercício anterior (item literal tratado como falso) — ❌ 12/10 (drill) · ângulo sugerido: **definição**
+- cancelados reduzem o saldo a pagar nos dois quadros de RP — ❌ 12/10 (drill) · ângulo sugerido: **definição**
+- saldo a pagar dos não processados: inscritos menos pagos e cancelados — ❌ 12/10 (legado) → ❌ 12/10 (drill) → ✅ 10/11 (FCC, caso prático) → ❌ 15/11 (FCC, definição) → ❌ 16/11 (FCC, caso prático) → ❌ 17/11 (FCC, caso prático) · ângulo sugerido: **exceção**
 
 ### [[P2 - Tecnologia da Informação#Certificação digital e assinatura eletrônica]] (3)
 - criptografia simétrica: mesma chave, rápida; distribuir a chave é o ponto fraco — ❌ 14/10 (IBAM, definição) · ângulo sugerido: **caso prático**
@@ -238,11 +243,7 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 - n grande e p pequeno: binomial aproximada por Poisson com lambda = np — ❌ 12/11 (FCC, exceção) → ✅ 13/11 (FCC, comparação) · ângulo sugerido: **definição**
 - valores igualmente prováveis de a a b: uniforme discreta, não binomial — ❌ 12/11 (FCC, definição) → ✅ 13/11 (FCC, caso prático) · ângulo sugerido: **exceção**
 
-### [[P1 - Direito Constitucional#Limitações do Poder de Tributar (arts. 150 a 152 da CF/1988)]] (2)
-- § 4º: imunidade das alíneas b e c só no que é ligado às finalidades essenciais (não a alínea a) — ❌ 12/10 (drill) · ângulo sugerido: **definição**
-- imunidade recíproca e tarifa: § 3º afasta; STF (Tema 1140) mantém se serviço essencial sem lucro nem concorrência — ❌ 12/10 (drill) → ✅ 14/10 (IBAM, caso prático) · ângulo sugerido: **definição**
-
-_(+111 heading(s); rode com `--max N`)_
+_(+148 heading(s); rode com `--max N`)_
 
 ## 5. Dominados que vencem hoje (manutenção, no máximo 1 item em cada 5)
 
@@ -259,7 +260,6 @@ _(+111 heading(s); rode com `--max N`)_
 - [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]] — mercadoria: energia elétrica é mercadoria; importado para pessoa física se equipara (rodada 1)
 - [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]] — débito só veda a opção se a exigibilidade não estiver suspensa; capital com entidade pública também veda (rodada 1)
 - [[P1 - Direito Financeiro#LOA - Lei Orçamentária Anual (CF/1988 e Lei nº 4.320/1964)]] — demonstrativo regionalizado do efeito de benefícios fiscais acompanha o PLOA, não o PPA nem a LDO (rodada 1)
-- [[P2 - Fluência de Dados BD#Transformação]] — pivotamento transforma linhas em colunas; derretimento é o inverso, colunas em linhas (rodada 1)
 - [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]] — mudança de estimativa por nova informação (vida útil): aplicação prospectiva (rodada 1)
 - [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]] — doação de móveis: devido ao RS quando o doador tem domicílio no RS (rodada 1)
 - [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]] — doação: instituição do usufruto e extinção do usufruto (consolidação da propriedade) são fatos geradores distintos (rodada 1)
@@ -271,6 +271,7 @@ _(+111 heading(s); rode com `--max N`)_
 - [[P1 - Estatística#Distribuições Contínuas]] — regra empírica da normal: 68% em μ±1σ, 95% em μ±2σ, 99,7% em μ±3σ (rodada 1)
 - [[P1 - Auditoria#2. RISCO DE AUDITORIA]] — risco de detecção: função da eficácia do procedimento do auditor; reduz-se, nunca se elimina (rodada 1)
 - [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]] — início de atividade: crédito fixo de 1,36% na revenda e 1,44% em industrializado, nos 2 primeiros meses (rodada 1)
+- [[P2 - Legislação Tributária Estadual (RS)#- ITCD: base de cálculo, avaliação e alíquotas]] — ITCD: a alíquota da faixa incide sobre o quinhão inteiro, sem cálculo por parcelas (rodada 1)
 
 ## 6. Reincidentes do caderno sem nenhum treino na /aula
 

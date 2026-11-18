@@ -66,6 +66,86 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 18/11
+
+> [!calendar]- 📅 18/11/2026 (3 dúvidas · clique para expandir)
+> > [!question]- 18/11 14:13 · Direito Tributário · Treino de lançamento (LC 236/2026) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — novo critério jurídico só para fato gerador posterior
+> > Uma sentença proferida na arbitragem especial tributária modificou os critérios jurídicos que a autoridade adotava no lançamento. Em relação ao mesmo sujeito passivo, essa modificação:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">aplica-se a todos os fatos geradores ainda não lançados.</mark>
+> > (B) autoriza a revisão dos lançamentos já notificados.
+> > (C) não produz efeito, porque sentença arbitral não altera critério jurídico.
+> > (D) <mark style="background:#affad1">só pode ser efetivada quanto a fato gerador ocorrido depois de sua introdução.</mark>
+> > (E) retroage, se for mais benéfica ao contribuinte.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O critério jurídico novo (de ofício, por decisão administrativa ou judicial e, desde a LC 236/2026, também por ==sentença arbitral==) só alcança, para o mesmo sujeito passivo, o <span class="g-cond">fato gerador ocorrido depois</span> da sua introdução. **(A)** erra o marco: o que conta é a data do fato gerador, não a do lançamento. Fato gerador anterior ainda não lançado continua com o critério antigo.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar "fato gerador posterior" por "fato ainda não lançado": o marco é a data do fato gerador.
+> >
+> > > [!quote]- 📜 Texto literal — CTN, art. 146 (redação LC 236/2026)
+> > > A modificação introduzida, de ofício ou em consequência de decisão administrativa ou judicial ou sentença arbitral proferida no âmbito da arbitragem especial tributária e aduaneira, nos critérios jurídicos adotados pela autoridade administrativa no exercício do lançamento somente pode ser efetivada, em relação a um mesmo sujeito passivo, quanto a fato gerador ocorrido posteriormente à sua introdução.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Constituição do crédito e lançamento (LC 236/2026)]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:2091` e `:2094` · Resumo Crédito Tributário, p. 25
+>
+> > [!question]- 18/11 14:13 · Direito Tributário · Treino de lançamento (LC 236/2026) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — pagamento parcial: decadência do fato gerador
+> > Num tributo sujeito a lançamento por homologação, houve pagamento parcial, sem dolo, fraude ou simulação. O prazo decadencial para lançar a diferença conta-se:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">do primeiro dia do exercício seguinte.</mark>
+> > (B) da notificação do lançamento.
+> > (C) da entrega da declaração.
+> > (D) da data do pagamento parcial.
+> > (E) <mark style="background:#affad1">da ocorrência do fato gerador.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Houve pagamento (ainda que parcial) e não houve fraude: o Fisco tem algo a homologar, então a decadência corre da ==ocorrência do fato gerador== (art. 150, §4º). A LC 236/2026 deixou isso expresso no §6º. **(A)**, o 1º dia do exercício seguinte (art. 173, I), é a regra para quando ==nada foi pago== ou houve <span class="g-cond">dolo, fraude ou simulação</span> (§5º).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Decadência conta de |
+> > > | --- | --- |
+> > > | pagamento parcial, sem fraude | fato gerador (§§4º e 6º) |
+> > > | dolo, fraude ou simulação | 1º dia do exercício seguinte (§5º → art. 173, I) |
+> > > | nada declarado nem pago | 1º dia do exercício seguinte (art. 173, I; Súm. 555) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Levar o art. 173, I para o pagamento parcial: ele só entra com fraude ou sem pagamento.
+> >
+> > > [!quote]- 📜 Texto literal — CTN, art. 150, §§5º e 6º (LC 236/2026)
+> > > § 5º No caso de dolo, fraude ou simulação, o prazo previsto no § 4º deste artigo é contado na forma do inciso I do caput do art. 173 desta Lei.
+> > > § 6º No caso de pagamento parcial do tributo sujeito a lançamento por homologação, o prazo decadencial é contado da ocorrência do fato gerador.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Constituição do crédito e lançamento (LC 236/2026)]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:2101` e `:2105` · Resumo Crédito Tributário, p. 36
+>
+> > [!question]- 18/11 14:38 · Direito Tributário · Treino de suspensão: depósito do montante integral pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — sem mérito, depósito converte-se em renda
+> > Sobre o depósito do montante integral, é **correto** afirmar:
+> >
+> > (A) a fiança bancária equipara-se a ele para suspender a exigibilidade.
+> > (B) <mark style="background:#affad1">na via administrativa, ele só evita os juros de mora, porque a impugnação já suspende a exigibilidade.</mark>
+> > (C) depende de autorização da autoridade fiscal.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">extinto o processo sem resolução de mérito, o valor é devolvido ao contribuinte.</mark>
+> > (E) é exigível como condição do recurso administrativo.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O depósito do montante integral é ==direito subjetivo== do contribuinte. Na via judicial ele suspende a exigibilidade; na administrativa, como a impugnação já suspende, ele ==só evita os juros de mora==. **(D)** erra o destino do dinheiro: extinto o processo <span class="g-cond">sem resolução de mérito</span>, o depósito ==converte-se em renda== da Fazenda (REsp 901.052), não volta ao contribuinte. Ele equivale a um recolhimento (lançamento tácito).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Achar que "sem mérito" devolve o depósito: o contribuinte não venceu, então o valor fica com o Fisco.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Art. 151 atualizado (LC 236/2026), parcelamento e depósito]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:2159` · Resumo Suspensão, p. 19–23
+
 ### 17/11
 
 > [!calendar]- 📅 17/11/2026 (2 dúvidas · clique para expandir)

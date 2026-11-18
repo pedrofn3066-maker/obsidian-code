@@ -81,6 +81,60 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Legislação Tributária Estadual (RS)#Substituição tributária — regras gerais e modalidades]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5434 e :5500 (Resumo Jurisp. Trib., p. 32–33)
 
+> [!question]- 18/11/2026 · P2 - Legislação Tributária Estadual (RS) · art. 25 sem transferência; art. 31 transfere ao destinatário ou tomador (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> Diferimento na Lei 8.820: o do art. 25 ==só adia, sem transferir a obrigação== (energia da Argentina, importações do regulamento); o do art. 31 ==transfere a responsabilidade ao destinatário ou tomador== (Apêndice II, Seção I, dentro do RS). Na prova, pergunte: alguém novo passa a dever? Só no 31.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Diferimento | Quem paga depois | Hipóteses |
+> > | --- | --- | --- |
+> > | sem transferência (art. 25) | o próprio contribuinte | energia da Argentina; importações e operações internas do regulamento |
+> > | com transferência (art. 31) | destinatário ou tomador | Apêndice II, Seção I, entre estabelecimentos no RS |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Obrigação principal: diferimento]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:3122-3124`, `:3132` e `:3152` · Lei 8.820/89, arts. 25 e 31
+
+> [!question]- 18/11/2026 · P2 - Legislação Tributária Estadual (RS) · Executivo não pode condicionar o prazo de pagamento a garantia (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> Prazo de pagamento do ICMS-RS: o Executivo ==não poderá condicioná-lo a garantia== real ou fidejussória (Lei 8.820, art. 24, § 2º, desde a Lei 11.458/00; antes era "poderá"). O RICMS, art. 42, fala de outra coisa: garantia para o imposto **vincendo**.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Obrigação principal: apuração e pagamento]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:2891` e `:2952` · Lei 8.820/89, art. 24, § 2º; RICMS, art. 42 (`:3011`)
+
+> [!question]- 18/11/2026 · P2 - Legislação Tributária Estadual (RS) · saldo credor transfere-se; atualização só até 1º/1/2010 (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> Saldo credor do ICMS-RS: ==transfere-se ao período seguinte==; atualização monetária só até ==1º/1/2010==, vedada depois. O imposto apurado, pelo RICMS, também deixou de ser atualizado a partir de 1º/1/2010.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Obrigação principal: apuração e pagamento]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:2889` e `:2934` · Lei 8.820/89, art. 21, § 3º
+
+> [!question]- 18/11/2026 · P2 - Legislação Tributária Estadual (RS) · diferimento parcial: valor a pagar não pode ficar abaixo de 4% (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> Diferimento parcial (Lei 8.820, art. 31, § 8º): o Executivo pode prevê-lo na comercialização ou industrialização, desde que o valor a pagar ==não fique abaixo de 4%== (antes 12%), e pode ==autorizá-lo também para mercadoria com ST==. "Em nenhuma hipótese" está errado.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Obrigação principal: diferimento]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:3128` e `:3232` · Lei 8.820/89, art. 31, § 8º
+
+> [!question]- 18/11/2026 · P2 - Legislação Tributária Estadual (RS) · no diferimento da Seção I a responsabilidade passa ao destinatário; entrada em microempresa é etapa posterior (análise enxuta do lote 2 da /aula)
+> **Explicação do Tutor:**
+> Diferimento da ==Seção I do Apêndice II== entre estabelecimentos do RS: a responsabilidade ==passa ao destinatário ou tomador==, e o remetente não paga depois. No art. 25 não há transferência. A ==entrada em microempresa== é etapa posterior: o diferimento acaba ali.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Diferimento | Quem paga depois | Exemplo |
+> > | --- | --- | --- |
+> > | sem transferência (art. 25) | o próprio contribuinte | energia importada da Argentina |
+> > | com transferência (art. 31) | destinatário ou tomador | Seção I do Apêndice II, entre estabelecimentos do RS |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Obrigação principal: diferimento]] — nota:3122-3125, nota:3152, nota:3162; Lei 8.820/89, art. 31 (pdf-md:2044)
+
+> [!question]- 18/11/2026 · P2 - Legislação Tributária Estadual (RS) · saída a contribuinte eventual: não ocorre o diferimento (análise enxuta do lote 3 da /aula)
+> **Explicação do Tutor:**
+> Diferimento da Seção I ==não ocorre== se o destinatário é ==não inscrito==, ==contribuinte eventual== ou da ==categoria geral com tratamento especial==, ou se falta documento idôneo. Não existe meio-termo "sem transferência": barrado, não há diferimento.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Obrigação principal: diferimento]] — nota:3126, nota:3180; Lei 8.820/89, art. 31, § 2º (pdf-md, a partir de 2044)
+
 ### 17/11
 
 > [!question]- 17/11/2026 · P2 - Legislação Tributária Estadual (RS) · deliberações do CONFAZ na redução gradual: maioria simples (análise enxuta do lote P1 da /slot S2)

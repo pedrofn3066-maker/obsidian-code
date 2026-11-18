@@ -1,6 +1,6 @@
 ---
 tipo: agenda
-atualizado: 2026-11-17
+atualizado: 2026-11-18
 ---
 
 # Agenda
@@ -407,23 +407,23 @@ dv.table(["Matéria", "Última", "Próxima sessão"], linhas);
 
 ## Direito Tributário (Impostos na CF e no CTN: ICMS)
 
-**Treinado:** [[P2 - Direito Tributário#8. ICMS — energia, telecomunicações e combustíveis; serviços (arts. 68 a 70, 74 a 76)]] (13/11, /slot S3, lotes P5 e P6) · **Caderno:** [[ERRO DIREITO TRIBUTÁRIO]] (sem entrada nova)
+**Treinado:** [[P2 - Direito Tributário#8. ICMS — energia, telecomunicações e combustíveis; serviços (arts. 68 a 70, 74 a 76)]] (13/11, /slot S3, lotes P5 e P6; 18/11, /slot S3, lotes P3 e P4) e [[P2 - Direito Tributário#10. ITCMD e IPVA (art. 155, I e III, CF)]] (18/11, lotes P3 e P4, primeira vez) · **Caderno:** [[ERRO DIREITO TRIBUTÁRIO]] (sem entrada nova)
 
 > [!todo] Próxima sessão
-> O `### 8. ICMS` está todo coberto (6 de 6). Só os **bens essenciais do art. 18-A** (combustíveis, gás natural, energia elétrica, comunicações e transporte coletivo) foram **chute** no P5: confirmar em outro ângulo, junto com "alíquota superior **vedada**, reduzida **facultada**". Depois, os **Impostos Municipais** do mesmo contêiner, lidos e nunca testados em caderno, e o `### 7. ITBI` (dom 2). A nota não tem heading de **IPVA** nem de **ITCMD** no contêiner, então o TEC 09.02 (Impostos Estaduais) vai além do cofre ali.
+> **18/11 (S3):** os impostos estaduais saíram 10 de 10. O art. 18-A (o chute de 13/11) voltou certo, com certeza. ITCMD e IPVA foram treinados pela primeira vez, todos no iniciante: subir para o **intermediário** (Tema 708 em caso de locadora, alíquota máxima do Senado × lei complementar no exterior, e a anterioridade da base de cálculo do IPVA combinada com outras exceções da noventena). Depois, os **Impostos Municipais** do mesmo contêiner, lidos e nunca testados em caderno, e o `### 7. ITBI` (dom 2). O contêiner ainda não tem ponto de caderno: os itens saem só da nota.
 
-> [!info]- Desempenho (13/11, /slot S3)
-> **6 de 6** (100%) em 2 lotes: P5 3/3 (iniciante), P6 3/3 (intermediário). Nenhuma ilusão de saber; 2 acertos frágeis no P5 (art. 18-A e imposto seletivo em energia), e o do imposto seletivo já saiu firme no P6. O pré-teste (arts. 68 a 70 não recepcionados) saiu certo, com certeza. A nota não traz o prazo do art. 76 do CTN (até **5 anos da celebração da paz**), e mesmo assim você acertou.
+> [!info]- Desempenho (18/11, /slot S3)
+> **10 de 10** (100%): P3 8/8 (ICMS 3/3, ITCMD e IPVA 5/5) e P4 2/2 (ITCMD no exterior, imposto de guerra). Certeza 4 de 4. Nenhuma ilusão de saber e nenhum chute. Antes, em 13/11: 6 de 6.
 
 ## Reforma Tributária (EC 132/2023: IBS, art. 156-A)
 
-**Treinado:** [[P2 - Reforma Tributária#Art. 156-A: princípios e características do IBS]] (13/11, /slot S3, lote P9) e [[P2 - Reforma Tributária#Art. 156-A, § 5º: reservas de lei complementar]] (13/11, lote P10) · **Caderno:** [[ERRO REFORMA TRIBUTÁRIA]] (sem entrada nova; erro antigo no bloco `26/10`)
+**Treinado:** [[P2 - Reforma Tributária#Art. 156-A: princípios e características do IBS]] (13/11, lote P9; 18/11, lote P4), [[P2 - Reforma Tributária#Art. 156-A, § 5º: reservas de lei complementar]] (13/11, lote P10), [[P2 - Reforma Tributária#Art. 156-A, § 6º: regimes específicos de tributação]], [[P2 - Reforma Tributária#Art. 156-A, §§ 7º a 13: isenção, imunidade, alíquotas de referência e cashback]] e [[P2 - Reforma Tributária#Art. 156-B: Comitê Gestor do IBS]] (18/11, /slot S3, lotes P3 e P4, primeira vez) · **Caderno:** [[ERRO REFORMA TRIBUTÁRIA]] (sem entrada nova; erro antigo no bloco `26/10`)
 
 > [!todo] Próxima sessão
-> Abrir pelo [[P2 - Reforma Tributária#Art. 156-B: Comitê Gestor do IBS]] (4 provas, nunca treinado), já no intermediário. Depois, os §§ ainda sem treino: [[P2 - Reforma Tributária#Art. 156-A, § 6º: regimes específicos de tributação]] e [[P2 - Reforma Tributária#Art. 156-A, §§ 7º a 13: isenção, imunidade, alíquotas de referência e cashback]]. O erro de 26/10 (crédito condicionado ao **recolhimento do imposto**, não ao pagamento da compra) saiu certo no caso prático, mas sem marca: voltar mais uma vez, em comparação. Nos princípios, subir para o intermediário: § 1º, IX (o IPI fica fora do rol) e § 3º (sujeito passivo residente no exterior), que já caíram em prova.
+> **18/11 (S3):** o IBS saiu 14 de 14, e os §§ 6º, 7º a 13 e o 156-B estrearam todos no iniciante. Subir para o **intermediário** no [[P2 - Reforma Tributária#Art. 156-B: Comitê Gestor do IBS]], começando pelo que ainda não teve item: §§ 5º a 8º (presidente com notório saber, compartilhamento com a RFB e a PGFN, soluções integradas, contencioso integrado de IBS e CBS) e o § 2º, III (financiamento por percentual da arrecadação). No § 6º, faltam os incisos II, IV, V e VI (financeiros e imóveis com incidência sobre a receita; hotelaria e SAF; tratados; transporte coletivo). No 156-A, faltam o § 3º (sujeito passivo no exterior) e o § 4º (retenção do saldo credor pelo Comitê). Confirmar os dois chutes certos: a anterioridade (instituição e majoração com as duas; só a alíquota de referência à parte) e o [[P2 - Reforma Tributária#Imposto Seletivo: tabaco em folhas tratadas (regime específico)]] (venda só a industrializadora, salvo exportação e entre estabelecimentos de beneficiamento por enfardamento). O erro de 26/10 (crédito condicionado ao **recolhimento do imposto**) continua pendente de comparação.
 
-> [!info]- Desempenho (13/11, /slot S3)
-> **6 de 6** (100%) em 2 lotes, ambos iniciantes: P9 3/3 (destino, não cumulatividade, alíquota do ente) e P10 3/3 (crédito condicionado, bens de capital, destino da operação). Certeza 3 de 3; nenhuma ilusão de saber e nenhum chute. O pré-teste (competência compartilhada) ficou sem resposta. Funcionou: evitar as armadilhas reais da IBAM e da FCC (origem × destino, uso e consumo no crédito, "pagamento da compra").
+> [!info]- Desempenho (18/11, /slot S3)
+> **14 de 14** (100%) no IBS: P3 7/7 (Comitê Gestor 3, regimes específicos 2, isenção e cashback 2) e P4 7/7 (princípios 5, Comitê Gestor 2). Certeza 6 de 6. Nenhuma ilusão de saber e 1 chute certo (anterioridade do IBS). Antes, em 13/11: 6 de 6 nos princípios e no § 5º.
 
 ## CASP (Balanço Patrimonial: NBC TSP 11 e MCASP)
 
@@ -494,3 +494,13 @@ dv.table(["Matéria", "Última", "Próxima sessão"], linhas);
 
 > [!info]- Desempenho (17/11, `/slot S3` e `/aula` de câmbio)
 > **Slot: 35 de 45** (78%): P3 13/15 (DVA, Imobilizado/software, Mercadorias, Intangível), P4 13/15 (AVP, Livros, erros da P3), P5 9/15 (CPC 02). **Aula de câmbio: 7 de 9** (L4 3/3, L5 1/3, L6 3/3). Nenhuma ilusão de saber; 5 chutes certos. Padrões: **regra de um lugar levada a outro** — DRE na DVA (insumos), IPI do comércio na CBS/IBS (era digitação), goodwill gerado internamente na carteira de clientes, e sobretudo **conversão contaminando transação** (média e AAC em venda/empréstimo em US$: 4 erros na P5, resolvido na aula) e **qual item vai ao fechamento** (estoque ao fechamento, Clientes na taxa do dia: 2 erros no L5, certo só no iniciante). Funcionou: a pergunta "transação ou conversão?" antes de calcular e a conferência "variação = saldo no fechamento − saldo na taxa do dia".
+
+## Direito Tributário (Crédito tributário: lançamento e suspensão, LC 236/2026)
+
+**Treinado:** [[P2 - Direito Tributário#Constituição do crédito e lançamento (LC 236/2026)]] (18/11, /slot S3, lotes P3 e P4, primeira vez), [[P2 - Direito Tributário#Lançamento]], [[P2 - Direito Tributário#Suspensão do Crédito tributário]] e [[P2 - Direito Tributário#Art. 151 atualizado (LC 236/2026), parcelamento e depósito]] (18/11, lotes P3 e P4) · **Caderno:** [[ERRO DIREITO TRIBUTÁRIO]] (bloco `18/11`, 3 entradas) · **Aula:** [[Claude - P2 - Direito Tributário]]
+
+> [!todo] Próxima sessão
+> **Abrir pelo erro do depósito integral** (P4): se o processo é extinto sem mérito, o depósito **converte-se em renda**, não é devolvido; na via administrativa, ele só evita juros. Voltar com outro ângulo, junto com a fiança (Tema 378: não se equipara) e o depósito prévio para recorrer (SV 21). Os dois erros de **marco temporal** da P3 (critério jurídico novo só para fato gerador posterior; pagamento parcial conta do fato gerador) voltaram certos na P4. A fila os traz de novo em 19/11, e o de critério jurídico ainda sem marca de certeza. Confirmar o chute certo do **§ 3º do art. 142** (as multas só ficam afastadas se a suspensão precede o procedimento de ofício). Ainda sem item: as **percentagens da dosimetria** (art. 142, §§ 5º a 10, e o teto do art. 113-A), que pedem a fonte, e o rol completo do art. 149. No `### Lançamento`, subir para o intermediário nos pontos de caderno já usados (C09:Q16, C01 Revisão:Q11, C06:Q10).
+
+> [!info]- Desempenho (18/11, /slot S3)
+> **Lançamento e vizinhos: 17 de 19**: P3 7/9 (erros: critério jurídico × data do lançamento; pagamento parcial × art. 173, I) e P4 10/10. **Suspensão: 1 de 2** (parcelamento certo na combinada; depósito sem mérito errado na P4). Padrão: **marco temporal trocado** (2 erros na P3, os dois corrigidos na P4) e **consequência do depósito** (1). Nenhuma ilusão de saber; 1 chute certo (§ 3º do art. 142). A Súmula 436, dominada, voltou certa na avançada combinada com a 360. Slot inteiro: P3 23/25 e P4 19/20, total de 42 de 45.

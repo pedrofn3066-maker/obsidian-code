@@ -5,9 +5,14 @@ materia: "Reforma Tributária"
 bloco: "Direito Tributário"
 assuntos:
   - "Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)"
+  - "Art. 156-B: Comitê Gestor do IBS"
+  - "Art. 156-A, § 6º: regimes específicos de tributação"
+  - "Art. 156-A, §§ 7º a 13: isenção, imunidade, alíquotas de referência e cashback"
+  - "Imposto Seletivo: tabaco em folhas tratadas (regime específico)"
+  - "Art. 156-A: princípios e características do IBS"
 slot:
-total: 1
-acertos: 1
+total: 16
+acertos: 16
 tempo_min:
 erro_tipo:
 banca: FCC

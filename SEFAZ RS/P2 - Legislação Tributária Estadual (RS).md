@@ -2931,7 +2931,7 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 >
 > b) outros créditos fiscais do imposto admitidos pela legislação tributária. (Redação Lei 10.908/96)
 >
-> § 3º - O saldo do imposto verificado a favor do contribuinte (saldo credor), apurado com base nos critérios estabelecidos neste artigo, transfere-se para o período ou períodos seguintes, devendo ser monetariamente atualizado até 1º de janeiro de 2010, utilizando-se as regras que estiverem sendo aplicadas para a atualização monetária dos créditos tributários no período correspondente, vedada a atualização monetária após essa data. (Redação Lei 13.379/10)
+> § 3º - O saldo do imposto verificado a favor do contribuinte (saldo credor), apurado com base nos critérios estabelecidos neste artigo, transfere-se para o período ou períodos seguintes, devendo ser monetariamente atualizado até 1º de janeiro de 2010, utilizando-se as regras que estiverem sendo aplicadas para a atualização monetária dos créditos tributários no período correspondente, <mark style="background:rgba(255,0,0,0.25)">vedada a atualização monetária após essa data</mark>. (Redação Lei 13.379/10)
 >
 > § 4º - Para efeito de aplicação do disposto nesta Seção, os débitos e créditos devem ser apurados em cada estabelecimento do sujeito passivo. (Redação Lei 10.908/96)
 >
@@ -2949,7 +2949,7 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 >
 > § 1º - O imposto poderá, ainda, ser pago em órgão da Secretaria da Fazenda, conforme disposto em regulamento. (Redação Lei 10.908/96)
 >
-> § 2º - O Poder Executivo não poderá condicionar a concessão de prazo de pagamento à prestação de garantia real ou fidejussória pelo sujeito passivo. (Redação Lei 11.458/00)
+> § 2º - O Poder Executivo <mark style="background:rgba(255,0,0,0.25)">não poderá condicionar</mark> a concessão de prazo de pagamento à prestação de garantia real ou fidejussória pelo sujeito passivo. (Redação Lei 11.458/00)
 >
 > § 3º - Fica o Poder Executivo autorizado a estabelecer incentivo financeiro para a antecipação do pagamento do imposto devido em cada período de apuração. (Redação Lei 10.908/96)
 >
@@ -3122,14 +3122,14 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 - <mark>Art. 25</mark> (p. 65-66): <mark>difere-se para a etapa posterior, sem a transferência da obrigação tributária correspondente</mark>, o pagamento do imposto devido por contribuinte do Estado: (I) na importação de energia elétrica procedente da Argentina; (III) nas demais importações e operações internas previstas em regulamento. As hipóteses de etapa posterior são definidas em regulamento (§ 1º); a responsabilidade pelo imposto diferido pode ser excluída nos casos do § 2º. O inciso II (veículos importados por complexo industrial) não consta mais do texto vigente.
 - <mark>Art. 31</mark> (p. 69-72): difere-se para a etapa posterior o imposto das operações e prestações da Seção I do Apêndice II entre estabelecimentos no Estado, <mark>hipótese em que a responsabilidade pelo pagamento fica transferida ao destinatário da mercadoria ou ao tomador do serviço</mark>.
 - ⚠️ A diferença que a banca explora: no art. 25 **não há** transferência da obrigação; no art. 31 a responsabilidade **passa** ao destinatário ou tomador.
-- <mark>Etapa posterior</mark> (art. 31, § 1º, "a"): a saída subsequente da mercadoria, no mesmo estado ou industrializada, pelo responsável, ainda que isenta ou não tributada, salvo novo diferimento; a entrada no destinatário, quando destinada ao ativo permanente ou ao uso ou consumo; a entrada em estabelecimento de microempresa; qualquer saída ou evento que impossibilite o fato determinante do pagamento; e, desde a Lei 15.576/20, a entrada no destinatário quando houver previsão de pagamento do imposto das operações subsequentes nessa entrada. Para o transporte do item XXXVI do Apêndice II, a regra depende de o tomador ser o destinatário ou o remetente (alínea "b").
-- <mark>Não ocorre o diferimento</mark> (§ 2º) nas saídas para destinatário não inscrito no CGC/TE; inscrito na categoria geral com tratamento especial, ou como contribuinte eventual; sujeitas à ST da Seção III (observado o § 8º, II); sem documento fiscal idôneo; e nos demais casos do § 2º. Nas prestações de serviço: tomador não inscrito, em categoria geral com tratamento especial ou eventual, ou prestação sem documento idôneo.
+- <mark>Etapa posterior</mark> (art. 31, § 1º, "a"): a saída subsequente da mercadoria, no mesmo estado ou industrializada, pelo responsável, ainda que isenta ou não tributada, salvo novo diferimento; a entrada no destinatário, quando destinada ao ativo permanente ou ao uso ou consumo; <mark style="background:rgba(255,0,0,0.25)">a entrada em estabelecimento de microempresa</mark>; qualquer saída ou evento que impossibilite o fato determinante do pagamento; e, desde a Lei 15.576/20, a entrada no destinatário quando houver previsão de pagamento do imposto das operações subsequentes nessa entrada. Para o transporte do item XXXVI do Apêndice II, a regra depende de o tomador ser o destinatário ou o remetente (alínea "b").
+- <mark>Não ocorre o diferimento</mark> (§ 2º) nas saídas para destinatário não inscrito no CGC/TE; inscrito na categoria geral com tratamento especial, <mark style="background:rgba(255,0,0,0.25)">ou como contribuinte eventual</mark>; sujeitas à ST da Seção III (observado o § 8º, II); sem documento fiscal idôneo; e nos demais casos do § 2º. Nas prestações de serviço: tomador não inscrito, em categoria geral com tratamento especial ou eventual, ou prestação sem documento idôneo.
 - O destinatário deve fornecer o documento fiscal, no prazo do regulamento: o produtor, nas saídas ao abrigo do diferimento; os demais contribuintes, nas saídas de mercadorias adquiridas ao abrigo do diferimento (§ 3º). O Poder Executivo pode suspender o diferimento quando prejudicial ao Estado, definir outras etapas posteriores, prorrogar prazos e dispensar a exigência do § 3º (§ 6º).
 - ⚠️ <mark>Diferimento parcial</mark> (§ 8º, Lei 15.576/20): o Executivo pode defini-lo nas operações com mercadorias para comercialização ou industrialização **desde que não resulte valor a pagar inferior a 4%** (era 12% na redação de 2009) e nas operações de Central de Negócios; e pode autorizar que ele se aplique a mercadorias sujeitas à ST. O § 9º trata de diferimento para aço destinado a fabricantes de sistemas construtivos e estruturas metálicas.
 - Art. 32 (p. 73): o imposto devido nessa seção é calculado pela alíquota correspondente sobre a base da operação ou prestação do contribuinte substituído.
 
 > [!quote]- Texto literal: Arts. 25, 31 (sem o § 7º) e 32 (Lei 8.820/89, pp. 65–66, 69–73)
-> Art. 25 - Difere-se para a etapa posterior, sem a transferência da obrigação tributária correspondente, o pagamento do imposto devido por contribuinte deste Estado: (Redação Lei 11.276/98)
+> Art. 25 - Difere-se para a etapa posterior, <mark style="background:rgba(255,0,0,0.25)">sem a transferência da obrigação tributária correspondente</mark>, o pagamento do imposto devido por contribuinte deste Estado: (Redação Lei 11.276/98)
 >
 > I - nas operações de entrada decorrentes de importação do exterior, promovida por titular de estabelecimento inscrito no CGC/TE, de energia elétrica procedente da Argentina; (Acrescentado Lei 11.276/98)
 >
@@ -3149,7 +3149,7 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 >
 > 2 - nas mesmas condições e em idêntica proporção, nos casos em que, seja admitido o creditamento do imposto ou concedido o benefício do não-estorno, total ou parcial, do crédito fiscal. (Acrescentado Lei 11.276/98)
 >
-> Art. 31 - Difere-se para a etapa posterior o pagamento do imposto devido nas operações ou prestações relacionadas na Seção I do Apêndice II realizadas entre estabelecimentos localizados neste Estado, hipótese em que a responsabilidade pelo referido pagamento fica transferida ao destinatário da mercadoria ou ao tomador do serviço. (Redação Lei 10.908/96)
+> Art. 31 - Difere-se para a etapa posterior o pagamento do imposto devido nas operações ou prestações relacionadas na Seção I do Apêndice II realizadas entre estabelecimentos localizados neste Estado, hipótese em que a responsabilidade pelo referido pagamento <mark style="background:rgba(255,0,0,0.25)">fica transferida ao destinatário da mercadoria ou ao tomador do serviço</mark>. (Redação Lei 10.908/96)
 >
 > § 1º - Considera-se etapa posterior: (Redação Lei 10.908/96)
 >
@@ -3159,7 +3159,7 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 >
 > 2 - a entrada de mercadoria no estabelecimento destinatário, quando destinada ao ativo permanente ou ao uso ou consumo; (Redação Lei 10.908/96)
 >
-> 3 - a entrada da mercadoria em estabelecimento de microempresa; (Redação Lei 10.908/96)
+> 3 - a entrada da mercadoria em <mark style="background:rgba(255,0,0,0.25)">estabelecimento de microempresa</mark>; (Redação Lei 10.908/96)
 >
 > 4 - qualquer saída ou evento que impossibilite a ocorrência do fato determinante do pagamento do imposto; (Redação Lei 10.908/96)
 >
@@ -3177,7 +3177,7 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 >
 > 1 - a estabelecimento destinatário não inscrito no CGC/TE; (Redação Lei 10.908/96)
 >
-> 2 - a estabelecimento destinatário inscrito no CGC/TE, na categoria geral e que tenha tratamento especial, ou como contribuinte eventual; (Redação Lei 10.908/96)
+> 2 - a estabelecimento destinatário inscrito no CGC/TE, na categoria geral e que tenha tratamento especial, <mark style="background:rgba(255,0,0,0.25)">ou como contribuinte eventual</mark>; (Redação Lei 10.908/96)
 >
 > 3 - submetidas ao regime de substituição tributária nos termos da Seção III, observado o disposto no inciso II do § 8º; (Redação Lei 15.576/20)
 >
@@ -3229,7 +3229,7 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 >
 > I - definir hipóteses de diferimento parcial: (Redação Lei 15.576/20)
 >
-> a) nas operações com mercadorias destinadas à comercialização ou à industrialização, desde que não resulte em valor a pagar, na operação, inferior a 4% (quatro por cento), sendo que, a seu critério, poderá condicionar a concessão do diferimento à manutenção ou ao incremento da arrecadação; (Redação Lei 15.576/20)
+> a) nas operações com mercadorias destinadas à comercialização ou à industrialização, desde que não resulte em valor a pagar, na operação, <mark style="background:rgba(255,0,0,0.25)">inferior a 4% (quatro por cento)</mark>, sendo que, a seu critério, poderá condicionar a concessão do diferimento à manutenção ou ao incremento da arrecadação; (Redação Lei 15.576/20)
 >
 > b) nas operações promovidas por contribuinte que exerça a atividade de Central de Negócios, em valor correspondente à diferença entre o imposto incidente na saída da mercadoria com destino a estabelecimento comercial associado e o imposto relativo à entrada dessa mesma mercadoria, nos termos e condições previstos em regulamento; (Redação Lei 15.576/20)
 >

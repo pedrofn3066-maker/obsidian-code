@@ -2091,7 +2091,7 @@ O **art. 144** (lei aplicável ao lançamento) está transcrito na seção de Vi
 **Art. 143:** valor em moeda estrangeira converte-se ao câmbio do dia da <mark>ocorrência do fato gerador</mark> (salvo lei). **Art. 146 (redação LC 236/2026):** a mudança de <mark>critério jurídico</mark> (de ofício, decisão administrativa/judicial ou <mark>sentença arbitral</mark>) só vale para FG <mark>posterior</mark>, em relação ao mesmo sujeito passivo. ⚠️ <mark>erro de fato</mark> pode ser corrigido (art. 149, VIII); <mark>erro de direito</mark> não (Súm. 227 TFR). *(Resumo Crédito Tributário, p. 13, 25–28)*
 
 > [!quote]- Texto literal: CTN, art. 146 (redação LC 236/2026) (Resumo Crédito Tributário, p. 25)
-> Art. 146. A modificação introduzida, de ofício ou em consequência de decisão administrativa ou judicial ou sentença arbitral proferida no âmbito da arbitragem especial tributária e aduaneira, nos critérios jurídicos adotados pela autoridade administrativa no exercício do lançamento somente pode ser efetivada, em relação a um mesmo sujeito passivo, quanto a fato gerador ocorrido posteriormente à sua introdução.
+> Art. 146. A modificação introduzida, de ofício ou em consequência de decisão administrativa ou judicial ou sentença arbitral proferida no âmbito da arbitragem especial tributária e aduaneira, nos critérios jurídicos adotados pela autoridade administrativa no exercício do lançamento somente pode ser efetivada, em relação a um mesmo sujeito passivo, quanto a <mark style="background:rgba(255,0,0,0.25)">fato gerador ocorrido posteriormente à sua introdução</mark>.
 
 **Art. 149 (rol completo, 9 incisos):** o lançamento é revisto de ofício, entre outros, quando a lei determina (I), quando a declaração omite/inexata (II), quando deva ser apreciado fato não conhecido (VIII) e quando se comprove fraude/dolo/omissão (VII). ⚠️ <mark>Súmula 431/STJ:</mark> é ilegal o ICMS por <mark>pauta fiscal</mark>; o arbitramento (art. 148) <mark>não é modalidade</mark> de lançamento e não é punitivo. IRPF é <mark>homologação</mark>, não declaração. *(Resumo Crédito Tributário, p. 23–24, 34, 38)*
 
@@ -2102,7 +2102,7 @@ O **art. 144** (lei aplicável ao lançamento) está transcrito na seção de Vi
 
 > [!quote]- Texto literal: CTN, art. 150, §§5º e 6º (Resumo Crédito Tributário, p. 36)
 > § 5º No caso de dolo, fraude ou simulação, o prazo previsto no § 4º deste artigo é contado na forma do inciso I do caput do art. 173 desta Lei.
-> § 6º No caso de pagamento parcial do tributo sujeito a lançamento por homologação, o prazo decadencial é contado da ocorrência do fato gerador.
+> § 6º No caso de pagamento parcial do tributo sujeito a lançamento por homologação, <mark style="background:rgba(255,0,0,0.25)">o prazo decadencial é contado da ocorrência do fato gerador</mark>.
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Suspensão do Crédito tributário]]: o art. 151 (exigibilidade suspensa).
@@ -2156,7 +2156,7 @@ O **art. 144** (lei aplicável ao lançamento) está transcrito na seção de Vi
 
 **Manifestação de inconformidade (art. 151, III):** instrumento da Lei 9.430/96, art. 74, §9º (não homologação de compensação). ⚠️ **SV 21** e **Súm. STJ 373:** é inconstitucional/ilegítimo exigir <mark>depósito prévio</mark> para recurso administrativo. *(Resumo Suspensão, p. 16–17)*
 
-**Depósito do montante integral:** direito subjetivo do contribuinte; na via <mark>judicial</mark> suspende a exigibilidade; na via <mark>administrativa</mark> só evita <mark>juros de mora</mark> (a impugnação já suspende). ⚠️ **Tema 378:** fiança bancária <mark>não se equipara</mark> ao depósito; a extinção do feito sem mérito → <mark>conversão em renda</mark> (REsp 901.052); depósito = recolhimento → lançamento tácito, sem decadência (EREsp 767.328). *(Resumo Suspensão, p. 19–23)*
+**Depósito do montante integral:** direito subjetivo do contribuinte; na via <mark>judicial</mark> suspende a exigibilidade; na via <mark>administrativa</mark> só evita <mark>juros de mora</mark> (a impugnação já suspende). ⚠️ **Tema 378:** fiança bancária <mark>não se equipara</mark> ao depósito; <mark style="background:rgba(255,0,0,0.25)">a extinção do feito sem mérito</mark> → <mark>conversão em renda</mark> (REsp 901.052); depósito = recolhimento → lançamento tácito, sem decadência (EREsp 767.328). *(Resumo Suspensão, p. 19–23)*
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Extinção do Crédito tributário]]: as novas causas VII-X também extinguem (art. 156, III, XII, XIII).

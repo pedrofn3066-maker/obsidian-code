@@ -44,6 +44,18 @@ tags:
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
 >   * **Assunto:** atacadista por lei ordinária; progressiva por LC; antecipação não é benefício (lote R8 da /revisao S1).
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** art. 25 sem transferência; art. 31 transfere ao destinatário ou tomador (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** Executivo não pode condicionar o prazo de pagamento a garantia (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** saldo credor transfere-se; atualização só até 1º/1/2010 (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** diferimento parcial: valor a pagar não pode ficar abaixo de 4% (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** no diferimento da Seção I a responsabilidade passa ao destinatário; entrada em microempresa é etapa posterior (lote 2 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** saída a contribuinte eventual: não ocorre o diferimento (lote 3 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
 > * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]
 >   * **Assunto:** encarregado não é agente de tratamento (lote R3 da /revisao S1).
 >   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (análise enxuta).
@@ -52,6 +64,31 @@ tags:
 >   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
 >   * **Assunto:** transação em moeda estrangeira vai ao resultado, não ao AAC (lote R8 da /revisao S1).
 >   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Micro e Finanças Públicas|P1 - Micro e Finanças Públicas]]
+>   * **Assunto:** é só a melhor alternativa não escolhida, não a soma das renunciadas (lote P1 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Micro e Finanças Públicas (análise enxuta).
+>   * **Assunto:** o sinal da ERD sozinho define normal × inferior; elasticidade-preço não entra (lote P2 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Micro e Finanças Públicas (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Finanças Públicas|P2 - Finanças Públicas]]
+>   * **Assunto:** juros são despesa corrente; só a amortização é de capital (lote P1 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Finanças Públicas (análise enxuta, com quadro).
+>   * **Assunto:** licença negociável dá certeza do teto de emissão; Pigou, do custo (lote P1 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Finanças Públicas (análise enxuta, com quadro).
+>   * **Assunto:** obras (investimentos) também são despesa de capital, junto com a amortização (lote P2 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Finanças Públicas (análise enxuta, com quadro).
+>   * **Assunto:** superoferta é produzir acima do ótimo social, não falta de comprador (lote P2 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Finanças Públicas (análise enxuta).
+>   * **Assunto:** teto de emissão ao menor custo total = licenças negociáveis (lote P2 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Finanças Públicas (análise enxuta).
+>   * **Assunto:** Coase exige direitos definidos E barganha barata; com muitas vítimas, falha (lote P2 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Finanças Públicas (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
+>   * **Assunto:** novo critério jurídico só para fato gerador posterior (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta).
+>   * **Assunto:** pagamento parcial: decadência do fato gerador (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+>   * **Assunto:** sem mérito, depósito converte-se em renda (lote P4 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta).
 
 > [!calendar]- 📅 17/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - CASP|P2 - CASP]]

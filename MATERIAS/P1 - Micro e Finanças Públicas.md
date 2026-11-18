@@ -32,7 +32,7 @@ Cobertura preventiva. Priorize o recorte que sustenta Finanças Públicas e a an
 
 **Problema econômico fundamental (p. 7).** O que, como, quando, para quem e quanto produzir. Sem escassez nenhuma dessas perguntas seria um problema.
 
-**Custo de oportunidade (p. 8–10).** O tradeoff (abrir mão de algo para obter outra coisa) decorre da escassez. <mark>Custo de oportunidade é o benefício que seria obtido pela segunda melhor opção, a melhor alternativa não escolhida.</mark> Escolhida a opção A, o que torna A mais atraente reduz o custo de oportunidade de escolhê-la; o que torna a alternativa B mais atraente o aumenta (p. 10).
+**Custo de oportunidade (p. 8–10).** O tradeoff (abrir mão de algo para obter outra coisa) decorre da escassez. <mark>Custo de oportunidade é o benefício que seria obtido pela segunda melhor opção, <mark style="background:rgba(255,0,0,0.25)">a melhor alternativa não escolhida</mark>.</mark> Escolhida a opção A, o que torna A mais atraente reduz o custo de oportunidade de escolhê-la; o que torna a alternativa B mais atraente o aumenta (p. 10).
 
 **Princípios econômicos (p. 8–16; incidência BAIXA).** O PDF avisa que a banca não os cobra pela literalidade, pela ordem nem pelo número. São nove: as pessoas enfrentam tradeoffs; custos de oportunidade; incentivos (recompensas e punições); há benefícios no comércio; os mercados rumam ao equilíbrio; quando os mercados falham, o governo pode ajudar; produção e padrão de vida (PIB per capita); os preços sobem quando o governo emite moeda demais; tradeoff entre inflação e desemprego no curto prazo. ⚠️ CEBRASPE (Errado, p. 14): o resultado eficiente de um sistema competitivo não ocorre "quando há falhas de mercado", porque as falhas são causa de ineficiência.
 

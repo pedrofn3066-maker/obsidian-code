@@ -8,6 +8,78 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 18/11
+
+> [!question]- 18/11/2026 · P2 - Finanças Públicas · juros são despesa corrente; só a amortização é de capital (análise enxuta do lote P1 da /slot S4)
+> **Explicação do Tutor:**
+> Na dívida pública, ==juros = despesa corrente== (reduzem o PL) e ==amortização = despesa de capital== (têm contrapartida na redução da obrigação). O critério é se a despesa reduz o patrimônio líquido.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Item da dívida | Categoria | Mexe no PL? |
+> > | --- | --- | --- |
+> > | Juros | corrente | sim, reduz |
+> > | Amortização do principal | capital | não (reduz a obrigação) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Finanças Públicas#Despesa pública: classificação e estágios]] — `MATERIAS/P2 - Finanças Públicas.md:161` · PDF (Estratégia, Economia e Finanças Públicas RFB, cap. 19, p. 4–5)
+
+> [!question]- 18/11/2026 · P2 - Finanças Públicas · licença negociável dá certeza do teto de emissão; Pigou, do custo (análise enxuta do lote P1 da /slot S4)
+> **Explicação do Tutor:**
+> Licenças negociáveis = ==quantidade certa== (teto de emissão), reduzida ao menor custo total. Imposto de Pigou = ==custo certo==, nível incerto. E toda medida do governo contra externalidade é ==função alocativa==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Instrumento | Certeza sobre | Incerteza sobre |
+> > | --- | --- | --- |
+> > | Limite de emissão | nível de emissão | custo das firmas |
+> > | Imposto de Pigou | custo da redução | nível atingido |
+> > | Licenças negociáveis | teto de emissão (ao menor custo total) | preço da licença |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Finanças Públicas#Bens públicos, externalidades e monopólio natural]] — `MATERIAS/P2 - Finanças Públicas.md:111` e `:113` · PDF (Estratégia, Economia e Finanças Públicas RFB, cap. 10, p. 40–44)
+
+> [!question]- 18/11/2026 · P2 - Finanças Públicas · obras (investimentos) também são despesa de capital, junto com a amortização (análise enxuta do lote P2 da /slot S4)
+> **Explicação do Tutor:**
+> Capital = ==investimentos (obras)== + ==amortização do principal==: os dois têm contrapartida patrimonial. Corrente = pessoal, custeio e ==juros==. Teste rápido: a despesa deixou um bem ou diminuiu uma dívida? Então é capital.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Gasto | Categoria | Por quê |
+> > | --- | --- | --- |
+> > | Pessoal | corrente | custeio, reduz o PL |
+> > | Juros | corrente | sem contrapartida |
+> > | Amortização | capital | reduz a obrigação |
+> > | Obras | capital | constitui um bem |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Finanças Públicas#Despesa pública: classificação e estágios]] — `MATERIAS/P2 - Finanças Públicas.md:161` · PDF (Estratégia, Economia e Finanças Públicas RFB, cap. 19, p. 4–5)
+
+> [!question]- 18/11/2026 · P2 - Finanças Públicas · superoferta é produzir acima do ótimo social, não falta de comprador (análise enxuta do lote P2 da /slot S4)
+> **Explicação do Tutor:**
+> Externalidade negativa: ==CS > CP==. A firma produz olhando só o CP, então produz ==além do ótimo social== (superoferta). Não tem nada a ver com comprador sumir: o preço é que não carrega o custo da poluição.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Finanças Públicas#Bens públicos, externalidades e monopólio natural]] — `MATERIAS/P2 - Finanças Públicas.md:96` · PDF (Estratégia, Economia e Finanças Públicas RFB, cap. 10, p. 33–36)
+
+> [!question]- 18/11/2026 · P2 - Finanças Públicas · teto de emissão ao menor custo total = licenças negociáveis (análise enxuta do lote P2 da /slot S4)
+> **Explicação do Tutor:**
+> ==Licenças negociáveis== = teto de emissão garantido ao ==menor custo total== (cria um mercado de licenças). Imposto de Pigou = custo certo, nível incerto. Coase = barganha privada, sem governo e sem teto.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Finanças Públicas#Bens públicos, externalidades e monopólio natural]] — `MATERIAS/P2 - Finanças Públicas.md:111` · PDF (Estratégia, Economia e Finanças Públicas RFB, cap. 10, p. 43–44)
+
+> [!question]- 18/11/2026 · P2 - Finanças Públicas · Coase exige direitos definidos E barganha barata; com muitas vítimas, falha (análise enxuta do lote P2 da /slot S4)
+> **Explicação do Tutor:**
+> Coase = ==direitos definidos + barganha barata== → eficiência, seja quem for o dono do direito. Muitos envolvidos = ==custo de transação alto== → a barganha falha → entra o governo.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Condição de Coase | Neste caso |
+> > | --- | --- |
+> > | Direitos definidos | sim |
+> > | Barganha barata | não (milhares de vítimas) |
+> > | Resultado | solução privada falha, governo intervém |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Finanças Públicas#Bens públicos, externalidades e monopólio natural]] — `MATERIAS/P2 - Finanças Públicas.md:102` · PDF (Estratégia, Economia e Finanças Públicas RFB, cap. 10, p. 39–40)
+
 ### 04/11
 
 > [!question]- 04/11/2026 · P2 - Finanças Públicas · Efeito deslocamento: gastos sobem em degraus nas crises e se estabilizam mais alto

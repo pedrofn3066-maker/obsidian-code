@@ -15,9 +15,13 @@ assuntos:
   - "- Obrigação principal: crédito fiscal"
   - "- ITCD: contribuinte e responsável"
   - "Substituição tributária - regras gerais e modalidades"
+  - "- Lei 8.115/85 e Decreto 32.144/85: isenções (art. 4º)"
+  - "- Obrigação principal: apuração e pagamento"
+  - "- Obrigação principal: diferimento"
+  - "- Lei 8.115/85 e Decreto 32.144/85: base de cálculo, alíquotas, imposto devido e descontos"
 slot:
-total: 33
-acertos: 26
+total: 60
+acertos: 46
 tempo_min:
 erro_tipo:
 banca: FCC
@@ -29,10 +33,12 @@ obs: "Gerado de Questoes/Aula/2026-11-18.md pela /aula. Itens inéditos curtos, 
 ## Erros a revisar
 
 - ST - base presumida, MVA, ressarcimento e restituição — 2/3
-- Diferimento e suspensão — 0/1
-- - Lei 6.537/73: infrações e penalidades — 6/7
-- - ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022) — 4/5
-- - Obrigação principal: crédito fiscal — 2/4
+- Diferimento e suspensão — 1/2
+- - Lei 6.537/73: infrações e penalidades — 7/8
+- - ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022) — 5/6
+- - Obrigação principal: crédito fiscal — 4/6
 - Substituição tributária - regras gerais e modalidades — 0/1
+- - Obrigação principal: apuração e pagamento — 2/4
+- - Obrigação principal: diferimento — 9/14
 
 Log completo: [[2026-11-18]] (`Questoes/Aula/`).

@@ -8,6 +8,36 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 18/11
+
+> [!question]- 18/11/2026 · P2 - Direito Tributário · novo critério jurídico só para fato gerador posterior (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Mudança de ==critério jurídico== no lançamento (de ofício, decisão administrativa/judicial ou ==sentença arbitral==) só vale para ==fato gerador posterior== à mudança, para o mesmo sujeito passivo. O marco é o fato gerador, não a data do lançamento: fato antigo ainda não lançado segue o critério velho. Erro de fato se corrige; erro de direito, não.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Constituição do crédito e lançamento (LC 236/2026)]] — `MATERIAS/P2 - Direito Tributário.md:2091` e `:2094` · Resumo Crédito Tributário, p. 25
+
+> [!question]- 18/11/2026 · P2 - Direito Tributário · pagamento parcial: decadência do fato gerador (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Na homologação, ==pagou alguma coisa== (mesmo parcial) e sem fraude: decadência do ==fato gerador== (§§4º e 6º do art. 150). Fraude, dolo ou simulação, ou nada pago: ==1º dia do exercício seguinte== (art. 173, I). A pergunta-chave é se houve pagamento a homologar.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Decadência conta de |
+> > | --- | --- |
+> > | pagamento parcial, sem fraude | fato gerador (§§4º e 6º) |
+> > | dolo, fraude ou simulação | 1º dia do exercício seguinte (§5º → art. 173, I) |
+> > | nada declarado nem pago | 1º dia do exercício seguinte (art. 173, I; Súm. 555) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Constituição do crédito e lançamento (LC 236/2026)]] — `MATERIAS/P2 - Direito Tributário.md:2101` e `:2105` · Resumo Crédito Tributário, p. 36
+
+> [!question]- 18/11/2026 · P2 - Direito Tributário · sem mérito, depósito converte-se em renda (análise enxuta do lote P4 da /slot S3)
+> **Explicação do Tutor:**
+> Depósito integral: ==direito subjetivo==; no processo judicial suspende a exigibilidade; no administrativo ==só evita juros== (a impugnação já suspende). Processo extinto ==sem mérito== → ==conversão em renda==, não devolução. ==Fiança não se equipara== ao depósito (Tema 378), e o depósito prévio para recorrer é inconstitucional (SV 21).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Art. 151 atualizado (LC 236/2026), parcelamento e depósito]] — `MATERIAS/P2 - Direito Tributário.md:2159` · Resumo Suspensão, p. 19–23
+
 ### 17/11
 
 > [!question]- 17/11/2026 · P2 - Direito Tributário · arrecadação vinculada não é tributo vinculado (análise enxuta do lote R3 da /revisao S1)

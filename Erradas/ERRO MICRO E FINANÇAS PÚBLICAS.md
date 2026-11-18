@@ -20,6 +20,199 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 18/11
+
+> [!calendar]- 📅 18/11/2026 (8 dúvidas · clique para expandir)
+> > [!question]- 18/11 10:10 · Micro · Treino de custo de oportunidade pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — é só a melhor alternativa não escolhida, não a soma das renunciadas
+> > Pedro pode estudar à noite, trabalhar como freelancer ou dormir mais. Escolhe estudar. O custo de oportunidade dessa escolha é
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">a soma dos benefícios do freelance e do sono.</mark>
+> > (B) <mark style="background:#affad1">o benefício da melhor alternativa que ele não escolheu.</mark>
+> > (C) o gasto em dinheiro que ele teve para estudar.
+> > (D) o benefício da pior alternativa que ele não escolheu.
+> > (E) zero, porque estudar não tem preço de mercado.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Custo de oportunidade é o que se perde com a ==segunda melhor opção==, uma só: a <span class="g-cond">melhor alternativa não escolhida</span>. **(A)** soma todas as renunciadas, mas a escolha só sacrifica uma delas de cada vez (ele não faria freelance e dormiria no mesmo horário).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Somar as alternativas renunciadas: conta só a melhor delas.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Micro e Finanças Públicas#- Conceitos básicos: Economia, escassez, escolha e custo de oportunidade;]]
+> > > **Fonte:** `MATERIAS/P1 - Micro e Finanças Públicas.md:35` · PDF (Estratégia, Economia e Finanças Públicas RFB, cap. 1, p. 8–10)
+>
+> > [!question]- 18/11 10:10 · Finanças Públicas · Treino de despesa pública pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — juros são despesa corrente; só a amortização é de capital
+> > Sobre o serviço da dívida pública, assinale a **correta**.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Juros e amortização são despesas de capital.</mark>
+> > (B) <mark style="background:#affad1">Juros são despesa corrente, e a amortização do principal é despesa de capital.</mark>
+> > (C) Juros são despesa de capital, e a amortização é despesa corrente.
+> > (D) Juros e amortização são despesas correntes.
+> > (E) A amortização reduz o patrimônio líquido, como toda despesa corrente.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Os juros pagam o uso do dinheiro e não têm contrapartida patrimonial, por isso reduzem o PL: são ==despesa corrente==. A amortização devolve o principal e reduz uma obrigação, por isso não mexe no PL: é ==despesa de capital==. **(A)** põe os juros junto com a amortização só porque os dois são "serviço da dívida".
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Item da dívida | Categoria | Mexe no PL? |
+> > > | --- | --- | --- |
+> > > | Juros | corrente | sim, reduz |
+> > > | Amortização do principal | capital | não (reduz a obrigação) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Tratar todo o serviço da dívida como uma categoria só.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Finanças Públicas#Despesa pública: classificação e estágios]]
+> > > **Fonte:** `MATERIAS/P2 - Finanças Públicas.md:161` · PDF (Estratégia, Economia e Finanças Públicas RFB, cap. 19, p. 4–5)
+>
+> > [!question]- 18/11 10:10 · Finanças Públicas · Treino de instrumentos contra externalidade pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — licença negociável dá certeza do teto de emissão; Pigou, do custo
+> > Sobre a correção de externalidades, assinale a **correta**.
+> >
+> > (A) O imposto de Pigou reduz a eficiência, como os demais tributos.
+> > (B) <mark style="background:#affad1">Qualquer medida do governo para reduzir externalidade negativa é exercício da função alocativa.</mark>
+> > (C) A tragédia dos comuns decorre de direitos de propriedade bem definidos demais.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">As licenças negociáveis dão certeza sobre o custo da redução, mas não sobre o teto de emissão.</mark>
+> > (E) O limite de emissão estimula a firma a poluir menos mesmo abaixo do limite.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Cada instrumento dá certeza sobre uma coisa só. As ==licenças negociáveis== fixam a quantidade: o governo <span class="g-cond">controla o teto de emissão</span>, e o mercado das licenças faz a redução sair ao menor custo total. Quem dá certeza sobre o **custo** é o ==imposto de Pigou==. **(D)** inverte os dois. A certa é a **(B)**: toda medida contra externalidade é função alocativa.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Instrumento | Certeza sobre | Incerteza sobre |
+> > > | --- | --- | --- |
+> > > | Limite de emissão | nível de emissão | custo das firmas |
+> > > | Imposto de Pigou | custo da redução | nível atingido |
+> > > | Licenças negociáveis | teto de emissão (ao menor custo total) | preço da licença |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar a certeza das licenças (quantidade) pela do imposto de Pigou (custo).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Finanças Públicas#Bens públicos, externalidades e monopólio natural]]
+> > > **Fonte:** `MATERIAS/P2 - Finanças Públicas.md:111` e `:113` · PDF (Estratégia, Economia e Finanças Públicas RFB, cap. 10, p. 40–44)
+>
+> > [!question]- 18/11 13:50 · Finanças Públicas · Treino de despesa pública pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — obras (investimentos) também são despesa de capital, junto com a amortização
+> > Num exercício, um estado pagou 400 de pessoal, 100 de juros da dívida, 300 de amortização do principal e 200 de obras. As despesas de **capital** somam
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">300.</mark>
+> > (B) <mark style="background:#affad1">500.</mark>
+> > (C) 600.
+> > (D) 700.
+> > (E) 1.000.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Despesa de capital é a que tem contrapartida no patrimônio (um bem construído ou uma dívida que diminui), por isso não reduz o PL. Entram as ==obras (investimentos)== e a ==amortização do principal==: 200 + 300 = 500. Pessoal e juros (400 + 100) são correntes. **(A)** pegou só a amortização e esqueceu que a obra vira bem do estado.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Gasto | Categoria | Por quê |
+> > > | --- | --- | --- |
+> > > | Pessoal | corrente | custeio, reduz o PL |
+> > > | Juros | corrente | sem contrapartida |
+> > > | Amortização | capital | reduz a obrigação |
+> > > | Obras | capital | constitui um bem |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Lembrar só da amortização e esquecer o investimento. Na P1 o erro foi pôr os juros no capital; agora foi tirar a obra.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Finanças Públicas#Despesa pública: classificação e estágios]]
+> > > **Fonte:** `MATERIAS/P2 - Finanças Públicas.md:161` · PDF (Estratégia, Economia e Finanças Públicas RFB, cap. 19, p. 4–5)
+>
+> > [!question]- 18/11 13:50 · Finanças Públicas · Treino de externalidade negativa pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — superoferta é produzir acima do ótimo social, não falta de comprador
+> > Uma metalúrgica em concorrência perfeita polui o ar e a água. Pode haver excesso de oferta do bem se
+> >
+> > (A) o custo marginal privado for maior que o custo social.
+> > (B) o custo marginal for menor que o benefício marginal de produzir.
+> > (C) <mark style="background:#affad1">não se levar em conta que, além do custo privado, a sociedade arca com custos mais amplos.</mark>
+> > (D) a curva de custo marginal se deslocar para baixo ao contabilizar a poluição.
+> > (E) a curva de benefício marginal subir ao contabilizar a poluição.
+> >
+> > **Marquei:** 🟩 C (acerto com motivo errado) · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Marcou certo, mas pelo motivo errado. O "excesso de oferta" aqui não é sobra de mercadoria por falta de comprador: é produzir **mais do que o ótimo social**. A firma decide pelo custo privado; como a poluição (custo social) fica fora, ==CS > CP==, o bem sai barato demais e é produzido em ==superoferta==. Contabilizar a poluição sobe a curva de custo, e não a desce **(D)**.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Finanças Públicas#Bens públicos, externalidades e monopólio natural]]
+> > > **Fonte:** `MATERIAS/P2 - Finanças Públicas.md:96` · PDF (Estratégia, Economia e Finanças Públicas RFB, cap. 10, p. 33–36)
+>
+> > [!question]- 18/11 13:50 · Micro · Treino de elasticidade-renda pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — o sinal da ERD sozinho define normal × inferior; elasticidade-preço não entra
+> > "A renda caiu e a fatia do orçamento gasta com o bem X aumentou; logo, X é inferior." A afirmação está
+> >
+> > (A) certa, porque bem inferior é o que pesa mais no orçamento quando a renda cai.
+> > (B) certa, porque a elasticidade-renda de X é negativa.
+> > (C) <mark style="background:#affad1">errada, porque a fatia sobe também num bem normal com elasticidade-renda menor que 1.</mark>
+> > (D) errada, porque, com renda menor, a fatia de bem inferior sempre cai.
+> > (E) errada, porque X tem de ser de luxo.
+> >
+> > **Marquei:** 🟩 C (acerto com motivo errado) · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Marcou certo, mas pelo motivo errado: a elasticidade-preço não entra. A fatia do orçamento sobe sempre que a quantidade cai **menos** que a renda, isto é, com ==ERD menor que 1==. Isso vale para o inferior e para o normal necessário (arroz: renda −10%, quantidade −5%, ERD = 0,5). Quem separa os dois é só o ==sinal da ERD==.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Micro e Finanças Públicas#Elasticidade Renda da Demanda]]
+> > > **Fonte:** `MATERIAS/P1 - Micro e Finanças Públicas.md:255` · PDF (Estratégia, Economia e Finanças Públicas RFB, cap. 2, p. 25)
+>
+> > [!question]- 18/11 13:50 · Finanças Públicas · Treino de instrumentos contra externalidade pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — teto de emissão ao menor custo total = licenças negociáveis
+> > O governo quer garantir que a emissão total da região não passe de um teto e que a redução saia ao menor custo total. O instrumento indicado é
+> >
+> > (A) o imposto de Pigou, que dá certeza sobre o nível de emissão.
+> > (B) o subsídio de Pigou.
+> > (C) o limite de emissão por firma, que dá certeza sobre o custo.
+> > (D) <mark style="background:#affad1">as licenças negociáveis.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">a barganha privada de Coase.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Teto garantido + menor custo total são as duas marcas das ==licenças negociáveis==: o governo fixa quantas permissões existem (o teto), e quem reduz barato vende as suas para quem reduz caro (o menor custo). **(E)** Coase é a solução **sem** governo, que depende de barganha barata e não fixa teto nenhum. **(B)** O subsídio de Pigou é para externalidade **positiva**.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente: errou na P1 de hoje. Teto = licenças; custo certo = Pigou; sem governo = Coase.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Finanças Públicas#Bens públicos, externalidades e monopólio natural]]
+> > > **Fonte:** `MATERIAS/P2 - Finanças Públicas.md:111` · PDF (Estratégia, Economia e Finanças Públicas RFB, cap. 10, p. 43–44)
+>
+> > [!question]- 18/11 13:50 · Finanças Públicas · Treino de teorema de Coase pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — Coase exige direitos definidos E barganha barata; com muitas vítimas, falha
+> > Uma fábrica polui o rio usado por milhares de moradores. Os direitos de propriedade estão definidos. Pela leitura de Coase,
+> >
+> > (A) a barganha privada resolve, porque os direitos estão definidos.
+> > (B) o resultado depende de quem recebeu o direito de propriedade.
+> > (C) <mark style="background:#affad1">com muitas vítimas, o custo de transação é alto, a barganha falha e se justifica a intervenção do governo.</mark>
+> > (D) a externalidade some, porque o custo social passa a ser igual ao privado.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">a solução de Coase dispensa direitos de propriedade definidos.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Coase precisa de **duas** condições: ==direitos de propriedade definidos== e ==barganha sem custo (ou barata)==. Aqui a primeira existe, mas com milhares de vítimas organizar a barganha é caro, a solução privada falha e o governo entra (Pigou, limite, licenças). **(E)** inverte a primeira condição: sem direito definido não há o que negociar. **(A)** esquece a segunda.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Condição de Coase | Neste caso |
+> > > | --- | --- |
+> > > | Direitos definidos | sim |
+> > > | Barganha barata | não (milhares de vítimas) |
+> > > | Resultado | solução privada falha, governo intervém |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Achar que basta uma das condições, ou que Coase dispensa os direitos de propriedade.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Finanças Públicas#Bens públicos, externalidades e monopólio natural]]
+> > > **Fonte:** `MATERIAS/P2 - Finanças Públicas.md:102` · PDF (Estratégia, Economia e Finanças Públicas RFB, cap. 10, p. 39–40)
+
 ### 06/11
 
 > [!calendar]- 📅 06/11/2026 (1 dúvida · clique para expandir)

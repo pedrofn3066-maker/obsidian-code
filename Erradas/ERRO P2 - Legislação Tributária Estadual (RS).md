@@ -38,7 +38,7 @@ tags:
 
 ### 18/11
 
-> [!calendar]- 📅 18/11/2026 (6 dúvidas · clique para expandir)
+> [!calendar]- 📅 18/11/2026 (12 dúvidas · clique para expandir)
 > > [!question]- 18/11 06:54 · Legislação Tributária Estadual (RS) · Treino de diferimento do ICMS pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — diferimento não é benefício que exige convênio
 > > Sobre o diferimento do ICMS, é correto afirmar que
 > >
@@ -221,6 +221,172 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Tributária Estadual (RS)#Substituição tributária — regras gerais e modalidades]]
 > > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5434 e :5500 (Resumo Jurisp. Trib., p. 32–33)
+>
+> > [!question]- 18/11 09:36 · Legislação Tributária Estadual (RS) · Treino de as duas formas de diferimento (Lei 8.820) pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — art. 25 sem transferência; art. 31 transfere ao destinatário ou tomador
+> > Sobre as duas formas de diferimento da Lei 8.820, é **correto** afirmar que
+> >
+> > (A) nas duas, a responsabilidade passa ao destinatário da mercadoria.
+> > (B) na energia elétrica importada da Argentina, a responsabilidade passa ao tomador do serviço.
+> > (C) <mark style="background:#affad1">na forma do art. 25 não há transferência da obrigação; na forma do art. 31, entre estabelecimentos no Estado, a responsabilidade passa ao destinatário ou ao tomador.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">na forma do art. 31 não há transferência da obrigação; na forma do art. 25, ela passa ao destinatário.</mark>
+> > (E) nas duas, o imposto é dispensado se a etapa posterior for isenta.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > São dois diferimentos com efeitos opostos. No **sem transferência** (importação de energia da Argentina, demais importações e operações internas do regulamento), o pagamento só é adiado e ==a obrigação continua com o próprio contribuinte==. No **com transferência** (mercadorias da Seção I do Apêndice II entre estabelecimentos no Estado), ==a responsabilidade passa ao destinatário ou ao tomador==. **(D)** inverteu os dois.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Diferimento | Quem paga depois | Hipóteses |
+> > > | --- | --- | --- |
+> > > | sem transferência (art. 25) | o próprio contribuinte | energia da Argentina; importações e operações internas do regulamento |
+> > > | com transferência (art. 31) | destinatário ou tomador | Apêndice II, Seção I, entre estabelecimentos no RS |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca inverte qual artigo transfere a responsabilidade.
+> >
+> > > [!tip] 💡 Macete
+> > > O 31 "passa adiante" (transfere); o 25 só adia.
+> >
+> > > [!quote]- 📜 Texto literal — arts. 25 e 31, Lei 8.820/89
+> > > Art. 25 - Difere-se para a etapa posterior, sem a transferência da obrigação tributária correspondente, o pagamento do imposto devido por contribuinte deste Estado (...)
+> > > Art. 31 - Difere-se para a etapa posterior o pagamento do imposto devido nas operações ou prestações relacionadas na Seção I do Apêndice II realizadas entre estabelecimentos localizados neste Estado, hipótese em que a responsabilidade pelo referido pagamento fica transferida ao destinatário da mercadoria ou ao tomador do serviço.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Obrigação principal: diferimento]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:3122-3124`, `:3132` e `:3152` · Lei 8.820/89, arts. 25 e 31
+>
+> > [!question]- 18/11 09:36 · Legislação Tributária Estadual (RS) · Treino de prazo de pagamento e garantia pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — Executivo não pode condicionar o prazo de pagamento a garantia
+> > Sobre o prazo de pagamento do ICMS, a Lei 8.820 estabelece que o Poder Executivo
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">pode condicionar o prazo à prestação de garantia.</mark>
+> > (B) deve exigir garantia de todo contribuinte com débito em atraso.
+> > (C) pode dispensar o pagamento em banco credenciado, se houver garantia.
+> > (D) <mark style="background:#affad1">não pode condicionar o prazo de pagamento à prestação de garantia.</mark>
+> > (E) só pode fixar prazo para quem tiver garantia real.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A Lei 8.820 ==proíbe== o Poder Executivo de condicionar a concessão do prazo de pagamento a garantia real ou fidejussória. A redação antiga dizia "poderá", e a Lei 11.458/00 trocou para =="não poderá"==. **(A)** é a redação revogada. Não confunda com o RICMS, que permite exigir garantia **para o imposto vincendo**, no interesse da fiscalização: isso é outra coisa.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Pode condicionar" é a redação antiga; a vigente é "não poderá".
+> >
+> > > [!quote]- 📜 Texto literal — art. 24, § 2º, Lei 8.820/89
+> > > O Poder Executivo não poderá condicionar a concessão de prazo de pagamento à prestação de garantia real ou fidejussória pelo sujeito passivo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Obrigação principal: apuração e pagamento]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:2891` e `:2952` · Lei 8.820/89, art. 24, § 2º; RICMS, art. 42 (`:3011`)
+>
+> > [!question]- 18/11 09:36 · Legislação Tributária Estadual (RS) · Treino de saldo credor do ICMS pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — saldo credor transfere-se; atualização só até 1º/1/2010
+> > Sobre o saldo credor do período de apuração, é **correto** afirmar que
+> >
+> > (A) é restituído em dinheiro no mês seguinte.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">se transfere ao período seguinte, sempre atualizado em UPF-RS.</mark>
+> > (C) <mark style="background:#affad1">se transfere ao período seguinte, e a atualização monetária só valeu até 1º/1/2010, ficando vedada depois.</mark>
+> > (D) se perde no fim do exercício.
+> > (E) só pode ser usado no mesmo período em que foi apurado.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O saldo credor ==passa para o período seguinte==, mas a atualização monetária valeu só até <span class="g-prazo">1º/1/2010</span>: depois disso ela é ==vedada==. **(B)** acerta a transferência e erra o "sempre atualizado".
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A transferência continua; a atualização acabou em 2010.
+> >
+> > > [!quote]- 📜 Texto literal — art. 21, § 3º, Lei 8.820/89
+> > > O saldo do imposto verificado a favor do contribuinte (saldo credor) (...) transfere-se para o período ou períodos seguintes, devendo ser monetariamente atualizado até 1º de janeiro de 2010 (...), vedada a atualização monetária após essa data.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Obrigação principal: apuração e pagamento]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:2889` e `:2934` · Lei 8.820/89, art. 21, § 3º
+>
+> > [!question]- 18/11 09:36 · Legislação Tributária Estadual (RS) · Treino de diferimento parcial pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — diferimento parcial: valor a pagar não pode ficar abaixo de 4%
+> > O Poder Executivo pode prever diferimento parcial nas operações com mercadorias para comercialização ou industrialização, desde que
+> >
+> > (A) o valor a pagar não fique abaixo de 12%.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">a mercadoria não esteja sujeita à substituição tributária, em nenhuma hipótese.</mark>
+> > (C) <mark style="background:#affad1">o valor a pagar não fique abaixo de 4%.</mark>
+> > (D) a operação seja interestadual.
+> > (E) o diferimento cubra a operação inteira.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O diferimento parcial tem um piso: a operação ==não pode resultar em valor a pagar inferior a 4%== (era 12% na redação de 2009). A lei ainda deixa o Executivo ==autorizar o diferimento parcial em mercadoria sujeita à ST==, por isso **(B)** erra no "em nenhuma hipótese".
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > 12% é a redação antiga; e a ST não é barreira absoluta.
+> >
+> > > [!quote]- 📜 Texto literal — art. 31, § 8º, "a", Lei 8.820/89
+> > > nas operações com mercadorias destinadas à comercialização ou à industrialização, desde que não resulte em valor a pagar, na operação, inferior a 4% (quatro por cento), sendo que, a seu critério, poderá condicionar a concessão do diferimento à manutenção ou ao incremento da arrecadação
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Obrigação principal: diferimento]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:3128` e `:3232` · Lei 8.820/89, art. 31, § 8º
+>
+> > [!question]- 18/11 14:16 · Legislação Tributária Estadual (RS) · Treino de diferimento (Lei 8.820, arts. 25 e 31) pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — no diferimento da Seção I a responsabilidade passa ao destinatário; entrada em microempresa é etapa posterior
+> > Sobre o diferimento do ICMS na Lei 8.820/89, assinale a **incorreta**.
+> >
+> > (A) No diferimento sem transferência de responsabilidade, quem paga o imposto na etapa posterior é o próprio contribuinte.
+> > (B) A energia elétrica importada da Argentina é uma das hipóteses de diferimento sem transferência de responsabilidade.
+> > (C) <mark style="background:#affad1">Nas operações da Seção I do Apêndice II entre estabelecimentos do RS, o remetente continua responsável pelo pagamento na etapa posterior.</mark>
+> > (D) Na prestação de transporte da Seção I do Apêndice II, a responsabilidade pelo pagamento passa ao tomador do serviço.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">No diferimento com transferência de responsabilidade, a entrada da mercadoria em microempresa é etapa posterior.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Na Seção I do Apêndice II, entre estabelecimentos do RS, o diferimento ==transfere a responsabilidade ao destinatário== (ou ao tomador, no transporte). O remetente sai da relação, e por isso a C é a incorreta. A E, que você marcou, é verdadeira: a <span class="g-cond">entrada em estabelecimento de microempresa</span> é uma das hipóteses de ==etapa posterior==, porque a microempresa não vai pagar o imposto da cadeia, então o diferimento acaba ali e o responsável paga.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Diferimento | Quem paga depois | Exemplo |
+> > > | --- | --- | --- |
+> > > | sem transferência (art. 25) | o próprio contribuinte | energia importada da Argentina |
+> > > | com transferência (art. 31) | destinatário ou tomador | Seção I do Apêndice II, entre estabelecimentos do RS |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Na pergunta pela incorreta, a FCC deixa como verdadeira uma etapa posterior pouco lembrada (a microempresa) para atrair quem não a conhece.
+> >
+> > > [!tip] 💡 Macete
+> > > Pergunte se alguém novo passa a dever. Na Seção I sim (o destinatário); o remetente nunca fica. Reincidência: 2º erro de 25 × 31 hoje (já na P2).
+> >
+> > > [!quote]- 📜 Texto literal — art. 31, caput e § 1º, a, 3, Lei 8.820/89
+> > > Difere-se para a etapa posterior o pagamento do imposto devido nas operações ou prestações relacionadas na Seção I do Apêndice II realizadas entre estabelecimentos localizados neste Estado, hipótese em que a responsabilidade pelo referido pagamento fica transferida ao destinatário da mercadoria ou ao tomador do serviço. § 1º - Considera-se etapa posterior: a) tratando-se de operações: (...) 3 - a entrada da mercadoria em estabelecimento de microempresa;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Obrigação principal: diferimento]]
+> > > **Fonte:** nota:3122-3125, nota:3152, nota:3162; Lei 8.820/89, art. 31 (pdf-md:2044)
+>
+> > [!question]- 18/11 14:42 · Legislação Tributária Estadual (RS) · Treino de diferimento (Lei 8.820, art. 31, § 2º) pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — saída a contribuinte eventual: não ocorre o diferimento
+> > Um produtor faz uma saída de mercadoria da Seção I do Apêndice II para um destinatário inscrito no CGC/TE como **contribuinte eventual**. Nesse caso, o diferimento
+> >
+> > (A) ocorre, e a responsabilidade passa ao contribuinte eventual.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">ocorre, mas sem transferência de responsabilidade.</mark>
+> > (C) ocorre só se a saída tiver documento fiscal idôneo.
+> > (D) <mark style="background:#affad1">não ocorre.</mark>
+> > (E) ocorre de forma parcial, com valor a pagar de pelo menos 4%.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O diferimento com transferência precisa de um destinatário capaz de carregar o imposto até a etapa posterior. Por isso a lei ==afasta o diferimento== na saída a destinatário <span class="g-cond">inscrito na categoria geral com tratamento especial, ou como contribuinte eventual</span>, assim como ao não inscrito. A B inventa um terceiro caminho: o diferimento sem transferência é outro regime (art. 25), que não serve de saída quando o art. 31 é afastado.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC oferece "ocorre, mas sem transferência" como meio-termo; quando o § 2º barra, não há diferimento nenhum.
+> >
+> > > [!tip] 💡 Macete
+> > > Não inscrito, eventual ou categoria geral com tratamento especial: o imposto não fica para depois.
+> >
+> > > [!quote]- 📜 Texto literal — art. 31, § 2º, a, 2, Lei 8.820/89
+> > > § 2º - Não ocorrerá o diferimento: a) nas saídas de mercadorias: (...) 2 - a estabelecimento destinatário inscrito no CGC/TE, na categoria geral e que tenha tratamento especial, ou como contribuinte eventual;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Obrigação principal: diferimento]]
+> > > **Fonte:** nota:3126, nota:3180; Lei 8.820/89, art. 31, § 2º (pdf-md, a partir de 2044)
 
 ### 17/11
 
