@@ -504,3 +504,13 @@ dv.table(["Matéria", "Última", "Próxima sessão"], linhas);
 
 > [!info]- Desempenho (18/11, /slot S3)
 > **Lançamento e vizinhos: 17 de 19**: P3 7/9 (erros: critério jurídico × data do lançamento; pagamento parcial × art. 173, I) e P4 10/10. **Suspensão: 1 de 2** (parcelamento certo na combinada; depósito sem mérito errado na P4). Padrão: **marco temporal trocado** (2 erros na P3, os dois corrigidos na P4) e **consequência do depósito** (1). Nenhuma ilusão de saber; 1 chute certo (§ 3º do art. 142). A Súmula 436, dominada, voltou certa na avançada combinada com a 360. Slot inteiro: P3 23/25 e P4 19/20, total de 42 de 45.
+
+## Legislação Tributária Estadual do RS (ICMS: diferimento, Lei 8.820/89, arts. 25 a 32)
+
+**Treinado:** [[P2 - Legislação Tributária Estadual (RS)#- Obrigação principal: diferimento]] (18/11, /slot S2 P2 e /aula, lotes 1 a 3; arts. 25 e 31, §§ 1º, 2º, 6º e 8º) e [[P2 - Legislação Tributária Estadual (RS)#Diferimento e suspensão]] (ADI 2056) · **Caderno:** [[ERRO P2 - Legislação Tributária Estadual (RS)#18/11]] (2 entradas da /aula, mais as da P2) · **Aula:** [[Claude - P2 - Legislação Tributária Estadual (RS)]]
+
+> [!todo] Próxima sessão
+> Abrir pelo **"não ocorre"** com outra redação: destinatário **contribuinte eventual** ou da **categoria geral com tratamento especial** barra o diferimento por inteiro, sem meio-termo "ocorre sem transferência" (certo por chute no lote 2, errado no lote 3; a fila devolve em 19/11). Confirmar em ângulo novo, em 20/11, o **25 × 31** (no art. 31 a responsabilidade passa ao destinatário ou tomador; 2 erros e 2 acertos hoje), o **piso de 4%** com ST e a **microempresa** como etapa posterior. Ainda sem item: § 3º (documento fiscal exigido do destinatário), **§§ 4º e 5º** (exclusão da responsabilidade e imposto devido na transmissão da propriedade, que o resumo da nota omite), etapas posteriores 4 e 5, a barreira da ST da Seção III, o cálculo do art. 32 e o RICMS (transporte, item VI das importações por portos e aeroportos do RS desde 1º/1/2026, parcela acima de 12% dos elevadores, art. 54).
+
+> [!info]- Desempenho (18/11, /aula)
+> **7 de 9** (78%) em 3 lotes (L1 3/3 iniciante, L2 2/3 intermediário, L3 2/3 iniciante), estilo FCC. Os 2 erros: **etapa posterior pouco lembrada** (microempresa julgada falsa numa "incorreta") e **meio-termo inventado** ("ocorre, mas sem transferência" para o contribuinte eventual). Funcionou: o 25 × 31, errado na P2 e no L2, saiu certo sem chute no L3; a microempresa errada no L2 voltou certa no L3. Calibração: certeza 0 itens, sem marca 4/5, chute 3/4; nenhuma ilusão de saber. Grifos vermelhos novos: microempresa (nota:3125, 3162) e contribuinte eventual (nota:3126, 3180).
