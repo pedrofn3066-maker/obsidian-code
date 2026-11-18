@@ -989,7 +989,7 @@ DECISÃO / AÇÃO
 
 | Componente | Função |
 | --- | --- |
-| **Data Warehouse** | repositório com os dados-fonte, já integrados e tratados |
+| **Data Warehouse** | <mark style="background:rgba(255,0,0,0.25)">repositório com os dados-fonte</mark>, já integrados e tratados |
 | **Análise de Negócios** | ferramentas para manipular e analisar os dados do DW (inclui Data Mining) |
 | **Business Performance Management (BPM)** | monitora e otimiza o desempenho, conectando metas estratégicas a indicadores (ex.: Balanced Scorecard) |
 | **Interface de Usuário** | dashboards, portais e painéis que apresentam a informação de forma visual e interativa |

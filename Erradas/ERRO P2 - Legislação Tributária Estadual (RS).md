@@ -36,6 +36,192 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 18/11
+
+> [!calendar]- 📅 18/11/2026 (6 dúvidas · clique para expandir)
+> > [!question]- 18/11 06:54 · Legislação Tributária Estadual (RS) · Treino de diferimento do ICMS pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — diferimento não é benefício que exige convênio
+> > Sobre o diferimento do ICMS, é correto afirmar que
+> >
+> > (A) é modalidade de isenção e, por isso, depende de convênio celebrado no CONFAZ.
+> > (B) ocorre quando a operação e a retenção do imposto acontecem ao mesmo tempo, como no transporte.
+> > (C) <mark style="background:#affad1">adia o pagamento do imposto de um fato gerador que já ocorreu; não é isenção nem imunidade e dispensa convênio prévio.</mark>
+> > (D) impede a ocorrência do fato gerador até a saída final ao consumidor.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">é benefício fiscal que só pode ser concedido por deliberação unânime dos Estados.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > ==Diferimento== só empurra para frente o **momento do pagamento** de um fato gerador que <span class="g-cond">já ocorreu</span>. Como não dispensa o imposto, não é isenção nem benefício fiscal, e por isso a lei estadual o disciplina <span class="g-cond">sem convênio prévio</span> (STF, ADI 2056). A E aplicou a ele a regra da LC 24/75, que vale para isenção e benefício.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (17/11 e 18/11): você trata o diferimento como benefício que passa pelo CONFAZ.
+> >
+> > > [!tip] 💡 Macete
+> > > Diferir = adiar a conta, não perdoar: sem perdão, sem convênio.
+> >
+> > > [!quote]- 📜 Texto literal — STF, ADI 2056 (Resumo comentado da LC 24/75, p. 1)
+> > > O diferimento, pelo qual se transfere o momento do recolhimento do tributo cujo fato gerador já ocorreu, não pode ser confundido com a isenção ou com a imunidade e, dessa forma, pode ser disciplinado por lei estadual sem a prévia celebração de convênio.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#Diferimento e suspensão]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5034 e :5508 (Resumo comentado da LC 24/75, p. 1)
+>
+> > [!question]- 18/11 09:08 · Legislação Tributária Estadual (RS) · Treino de vedações ao crédito do ICMS pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — crédito destacado a maior é vedado; veículo de transporte pessoal presume-se alheio
+> > Sobre as vedações ao crédito, é **correto** afirmar que
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">o imposto destacado a maior no documento pode ser creditado por inteiro, se o documento for idôneo.</mark>
+> > (B) o imposto devolvido por outro Estado como estímulo pode ser creditado.
+> > (C) <mark style="background:#affad1">presume-se que os veículos de transporte pessoal são alheios à atividade do estabelecimento.</mark>
+> > (D) as entradas para construir ou reformar o estabelecimento dão crédito como ativo permanente.
+> > (E) o insumo cuja saída posterior é isenta sempre dá crédito, inclusive no mercado interno.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O crédito vale só pelo imposto **corretamente** devido: o ==destacado a maior== não se credita, mesmo com documento idôneo (a idoneidade é condição do crédito, não salvo-conduto para o excesso). A certa é a presunção (relativa, "salvo prova em contrário") de que ==veículos de transporte pessoal== são alheios à atividade. **(A)** mistura a condição de idoneidade com a vedação do excesso.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Crédito? |
+> > > | --- | --- |
+> > > | destacado a maior | não (art. 16, I) |
+> > > | devolvido por outro Estado como estímulo | não (II) |
+> > > | entrada isenta/não tributada ou alheia | não (III) |
+> > > | saída posterior isenta (exceto exterior) | não (IV) |
+> > > | construção, reforma, ampliação | não (V) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Documento idôneo" não salva o imposto destacado a mais.
+> >
+> > > [!quote]- 📜 Texto literal — art. 16, § 1º, Lei 8.820/89
+> > > Salvo prova em contrário, para os fins do inciso III, presumem-se alheios à atividade do estabelecimento os veículos de transporte pessoal.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Obrigação principal: crédito fiscal]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:2332` e `:2441` · Lei 8.820/89, art. 16
+>
+> > [!question]- 18/11 09:08 · Legislação Tributária Estadual (RS) · Treino de multa da guia informativa anual (Lei 6.537) pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — guia anual não entregue: 1% do valor adicionado, mín. 50 UPF-RS por guia
+> > O contribuinte não entrega no prazo a guia informativa **anual** do ICMS. A multa é de
+> >
+> > (A) <mark style="background:#affad1">1% do valor adicionado no período de referência, não inferior a 50 UPF-RS por guia.</mark>
+> > (B) 1% do valor adicionado informado a menor, não inferior a 30 UPF-RS.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">120 UPF-RS por guia.</mark>
+> > (D) 30 UPF-RS por guia.
+> > (E) 5 UPF-RS por documento, não inferior a 30 UPF-RS.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Guia **anual** não entregue é multa **proporcional**: ==1% do valor adicionado== do período, com piso de <span class="g-num">50 UPF-RS</span> por guia. Os 120 UPF-RS fixos são da guia **não anual** (e 30 UPF-RS se for do Simples). **(C)** trocou a anual pela não anual. Reincidência: 3º erro neste conceito (13/11, 15/11 e hoje).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Guia informativa do ICMS | Não entregar | Omitir/errar |
+> > > | --- | --- | --- |
+> > > | não anual | 120 UPF-RS por guia (Simples: 30) | 5% da diferença, mín. 30 |
+> > > | anual | 1% do VA, mín. 50 por guia | 1% do VA a menor, mín. 30 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Anual = sempre % do valor adicionado; número fixo é da não anual. Reincidente (3º erro).
+> >
+> > > [!tip] 💡 Macete
+> > > Anual tem "A" de Adicionado: 1% do VA; não entregar sobe o piso para 50.
+> >
+> > > [!quote]- 📜 Texto literal — art. 11, IV, "c", 2, Lei 6.537/73
+> > > guia informativa anual referente ao ICMS: multa equivalente a 1% (um por cento) do valor adicionado no período de referência, não inferior a 50 UPF-RS por guia
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7870` e `:7961` · Lei 6.537/73, art. 11, IV, "c"
+>
+> > [!question]- 18/11 09:08 · Legislação Tributária Estadual (RS) · Treino de crédito do ativo permanente pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — 1/48 por mês, primeira fração no mês da entrada
+> > Um bem do ativo permanente entra no estabelecimento em março. O crédito é apropriado
+> >
+> > (A) por inteiro em março.
+> > (B) <mark style="background:#affad1">à razão de 1/48 por mês, com a primeira fração em março, mês da entrada.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">à razão de 1/48 por mês, a partir do mês seguinte ao da entrada.</mark>
+> > (D) à razão de 1/60 por mês, a partir de abril.
+> > (E) à razão de 1/48 por mês, só depois que o bem entra em operação.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O crédito do ativo permanente é parcelado em ==1/48 por mês==, e a **primeira fração** entra ==no mês da entrada== do bem no estabelecimento, não no seguinte. **(C)** acertou a fração e errou o marco inicial.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Marco inicial: mês da entrada (não o seguinte, nem a entrada em operação).
+> >
+> > > [!quote]- 📜 Texto literal — art. 15, § 8º, "a", Lei 8.820/89
+> > > a apropriação será feita à razão de 1/48 (um quarenta e oito avos) por mês, devendo a primeira fração ser apropriada no mês em que ocorrer a entrada no estabelecimento
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Obrigação principal: crédito fiscal]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:2330` e `:2400` · Lei 8.820/89, art. 15, § 8º
+>
+> > [!question]- 18/11 09:08 · Legislação Tributária Estadual (RS) · Treino de incentivos no ICMS monofásico (LC 192) pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — incentivos nos combustíveis de incidência única seguem a LC 24/75
+> > Os incentivos fiscais nas operações com os combustíveis de incidência única, inclusive nas não tributadas ou isentas, são concedidos
+> >
+> > (A) <mark style="background:#affad1">nos termos da LC 24/75.</mark>
+> > (B) por lei ordinária estadual, sem convênio.
+> > (C) em nenhum caso, porque a alíquota do monofásico é uniforme.
+> > (D) por resolução do Senado Federal.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">por maioria simples no CONFAZ, sem aplicar a LC 24/75.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A LC 192 não cria rito próprio para benefício: manda que os incentivos sobre os combustíveis do monofásico, ==inclusive nas operações isentas ou não tributadas==, sejam concedidos ==nos termos da LC 24/75== (convênio no CONFAZ, com o quórum dela). **(E)** inventa um quórum mais fácil e afasta a LC 24. O quórum diferente da LC 192 é o do convênio que fixa as alíquotas, não o dos incentivos.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Na LC 192 | Como se decide |
+> > > | --- | --- |
+> > > | alíquotas (ad rem, uniformes) | deliberação dos Estados e do DF |
+> > > | incentivos, inclusive isenções | nos termos da LC 24/75 |
+> > > | suspensão para insumo petroquímico | convênio nos termos da LC 24/75 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Não confundir o quórum do convênio das alíquotas com o rito dos incentivos (LC 24/75).
+> >
+> > > [!quote]- 📜 Texto literal — art. 6º, § 2º, LC 192/2022
+> > > Os incentivos fiscais sobre as operações com os combustíveis referidos no art. 2º desta Lei Complementar, inclusive aquelas não tributadas ou isentas do imposto, serão concedidos nos termos da Lei Complementar nº 24, de 7 de janeiro de 1975, obedecidos os demais ditames constitucionais e legais.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:443` e `:454` · LC 192/2022, art. 6º, § 2º
+>
+> > [!question]- 18/11 09:14 · Legislação Tributária Estadual (RS) · Treino de ST e antecipação no STF pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — atacadista por lei ordinária; progressiva por LC; antecipação não é benefício
+> > Sobre a jurisprudência do STF em matéria de ICMS, considere:
+> > I. A substituição tributária que atribui ao estabelecimento atacadista o recolhimento nas operações subsequentes pode ser instituída por lei ordinária estadual, regulamentada por decreto.
+> > II. A substituição tributária progressiva reclama previsão em lei complementar federal.
+> > III. O regime de antecipação de pagamento do ICMS é benefício fiscal próprio e exige regulamentação por lei complementar.
+> > Está correto o que se afirma em
+> >
+> > (A) I, apenas.
+> > (B) <mark style="background:#affad1">I e II, apenas.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">II e III, apenas.</mark>
+> > (D) I e III, apenas.
+> > (E) I, II e III.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > São três julgados que a FCC junta. A ST ao ==atacadista== pode vir em <span class="g-comp">lei ordinária estadual</span>, regulamentada por decreto (ADI 5.702/RS), e por isso a I é verdadeira. A ST ==progressiva== exige <span class="g-comp">lei complementar federal</span> (RE 598.677/RS), e a II também é verdadeira. A ==antecipação de pagamento== <span class="g-cond">não é benefício fiscal próprio</span> e não exige lei complementar (ADI 2.805/RS), então a III é falsa. A C trocou a I pela III.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Regime | Veículo exigido (STF) |
+> > > | --- | --- |
+> > > | ST ao atacadista (operações subsequentes) | lei ordinária estadual + decreto |
+> > > | ST progressiva | lei complementar federal |
+> > > | antecipação de pagamento | não é benefício; sem LC |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (17/11 e 18/11): você estende a exigência de LC da ST progressiva para a ST ao atacadista e para a antecipação.
+> >
+> > > [!tip] 💡 Macete
+> > > Só a progressiva sobe para LC federal; atacadista e antecipação ficam na lei estadual.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#Substituição tributária — regras gerais e modalidades]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5434 e :5500 (Resumo Jurisp. Trib., p. 32–33)
+
 ### 17/11
 
 > [!calendar]- 📅 17/11/2026 (9 dúvidas · clique para expandir)

@@ -37,6 +37,33 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 18/11
+
+> [!calendar]- 📅 18/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 18/11 06:54 · Direito Administrativo · Treino de encarregado na LGPD pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — encarregado não é agente de tratamento
+> > Uma secretaria estadual, controladora de dados pessoais, organiza o cumprimento da LGPD. Quanto ao encarregado,
+> >
+> > (A) <mark style="background:#affad1">o controlador deve indicá-lo, divulgar publicamente sua identidade e contato (preferencialmente no sítio eletrônico) e ele não é agente de tratamento.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">ele é agente de tratamento, ao lado do controlador e do operador.</mark>
+> > (C) é indicado pela ANPD, que divulga sua identidade no Diário Oficial.
+> > (D) ele responde solidariamente com o controlador pelos danos causados no tratamento.
+> > (E) sua indicação é facultativa para os órgãos públicos, e sua identidade fica restrita aos titulares.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O ==encarregado== é o **canal de comunicação** entre o controlador, os titulares e a ANPD. Quem decide e trata os dados são os ==agentes de tratamento==: <span class="g-comp">só o controlador e o operador</span> (art. 5º, IX). O controlador deve indicá-lo e divulgar sua identidade e contato, preferencialmente no sítio eletrônico (art. 41, § 1º). A B o pôs entre os agentes porque a seção dele fica no capítulo dos agentes, mas ele não é um deles.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (17/11 e 18/11): a seção do encarregado está no capítulo "Dos agentes de tratamento", e a FCC usa isso para incluí-lo entre eles.
+> >
+> > > [!tip] 💡 Macete
+> > > Agentes = quem mexe no dado (controlador e operador). Encarregado = quem atende o telefone.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#LGPD — Agentes de tratamento e responsabilidade (arts. 37 a 45)]]
+> > > **Fonte:** P1 - Direito Administrativo.md:1371 e :1602 (LGPD, p. 7 e 28)
+
 ### 17/11
 
 > [!calendar]- 📅 17/11/2026 (1 dúvida · clique para expandir)

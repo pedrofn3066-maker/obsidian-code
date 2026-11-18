@@ -3085,7 +3085,7 @@ C – Empréstimos e Financiamentos    (Passivo Circulante ou PNC)  Valor Nomina
 
 ### Risco Sacado ou *Forfait* (Confirming / Operação Fornecedor-Banco)
 Operação estruturada em que o comprador de mercadorias convence uma instituição financeira a antecipar o pagamento de faturas ao seu fornecedor (p. 6-8):
-- **Natureza jurídica e econômica:** a empresa compradora deixa de ter uma dívida comercial com seu fornecedor (passivo de funcionamento sem juros explícitos) e <mark style="background:#fff88f">passa a figurar como devedora de um empréstimo financeiro oneroso perante o banco</mark>, <mark style="background:rgba(255,0,0,0.25)">assumindo despesas financeiras</mark>.
+- **Natureza jurídica e econômica:** a empresa compradora deixa de ter uma dívida comercial com seu fornecedor (passivo de funcionamento sem juros explícitos) e <mark style="background:#fff88f"><mark style="background:rgba(255,0,0,0.25)">passa a figurar como devedora de um empréstimo financeiro oneroso perante o banco</mark></mark>, <mark style="background:rgba(255,0,0,0.25)">assumindo despesas financeiras</mark>.
 - **Caso Americanas S.A.:** a ocultação dessa dívida sob a rubrica comum de "Fornecedores" em vez de "Financiamentos / Risco Sacado" mascarou o endividamento bancário real da companhia.
 - **Lançamento contábil no comprador:**
   ```
@@ -3102,7 +3102,7 @@ As transações e dívidas contratadas em moeda estrangeira (dólar, euro) são 
 - **Disponibilidades em moeda estrangeira:** valorizada a moeda estrangeira $\to$ receita financeira (`D Disponibilidades / C Receita com Variação Cambial`); desvalorizada $\to$ despesa financeira.
 - **Passivos em moeda estrangeira (empréstimos no exterior):**
   - Alta da taxa cambial (desvalorização do Real): <mark style="background:rgba(255,0,0,0.25)">aumenta a dívida em Reais</mark> $\to$ <mark style="background:#fff88f">Despesa Financeira</mark> (`D Despesa com Variação Cambial Passiva / C Empréstimos a Pagar em Moeda Estrangeira`).
-  - Queda da taxa cambial (apreciação do Real): reduz a dívida em Reais $\to$ Receita Financeira.
+  - Queda da taxa cambial (apreciação do Real): <mark style="background:rgba(255,0,0,0.25)">reduz a dívida em Reais</mark> $\to$ Receita Financeira.
 
 > [!quote]- Texto literal: CPC 08 (R1), itens 5 e 12 e Lei 6.404/76, art. 184, II (LDI CPC 14, p. 10, 19)
 > "Art. 184. No balanço, os elementos do passivo serão avaliados de acordo com os seguintes critérios: (...)

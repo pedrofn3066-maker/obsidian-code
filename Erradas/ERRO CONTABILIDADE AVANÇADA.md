@@ -32,6 +32,63 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 18/11
+
+> [!calendar]- 📅 18/11/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 18/11 07:39 · Contabilidade Avançada · Treino de risco sacado pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — dívida vira financiamento bancário, não fica em Fornecedores
+> > Numa operação de risco sacado, o banco antecipa ao fornecedor o pagamento das faturas devidas pela compradora, que pagará ao banco com encargos. Na compradora, a operação leva a
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">manter o saldo em Fornecedores, porque a dívida continua sendo comercial.</mark>
+> > (B) reconhecer receita financeira pelo desconto obtido.
+> > (C) <mark style="background:#affad1">baixar Fornecedores e reconhecer financiamento bancário, apropriando os juros como despesa financeira.</mark>
+> > (D) baixar Fornecedores contra o caixa, sem reconhecer outro passivo.
+> > (E) reconhecer os encargos de uma só vez, como custo das mercadorias.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > No ==risco sacado== a compradora deixa de dever ao fornecedor e <span class="g-cond">passa a dever ao banco</span>, com juros. A essência é de ==empréstimo==: baixa Fornecedores, reconhece Financiamentos (risco sacado) com a redutora de encargos a transcorrer e apropria os juros como **despesa financeira** ao longo do prazo. Manter tudo em Fornecedores (a A) é justamente o que escondeu a dívida bancária no caso Americanas.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (17/11 e 18/11): a alternativa diz que a dívida "continua comercial", mas o credor passou a ser o banco.
+> >
+> > > [!tip] 💡 Macete
+> > > Mudou o credor para o banco? Virou empréstimo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Risco Sacado ou *Forfait* (Confirming / Operação Fornecedor-Banco)]]
+> > > **Fonte:** P2 - Contabilidade Avançada e de Custos.md:3088 e :3090 (p. 6-8)
+>
+> > [!question]- 18/11 09:14 · Contabilidade Avançada · Treino de variação cambial de passivo pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — transação em moeda estrangeira vai ao resultado, não ao AAC
+> > Uma empresa brasileira tem US$ 20.000 a pagar a um fornecedor no exterior, registrados à taxa de R$ 5,00. Na data do balanço, a taxa é R$ 4,80. A empresa
+> >
+> > (A) mantém a dívida em R$ 100.000 até o pagamento.
+> > (B) reconhece despesa financeira de R$ 4.000.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">lança a diferença de R$ 4.000 no PL, como ajuste acumulado de conversão.</mark>
+> > (D) reduz o estoque em R$ 4.000, mantendo a dívida.
+> > (E) <mark style="background:#affad1">ajusta a dívida para R$ 96.000 e reconhece receita financeira de R$ 4.000.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Dívida em moeda estrangeira é ==transação== da própria empresa: vai para a taxa do balanço e a diferença vai <span class="g-cond">ao resultado</span>. Com o câmbio em queda, a dívida cai para 20.000 × 4,80 = R$ 96.000, e os R$ 4.000 são ==receita financeira==. O ==ajuste acumulado de conversão== (a C) é só para a <span class="g-cond">conversão de investimento no exterior</span>, que vai direto ao PL.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Onde vai a variação |
+> > > | --- | --- |
+> > > | transação própria (dívida, cliente, caixa em US$) | resultado (receita ou despesa financeira) |
+> > > | conversão de investimento no exterior | PL, ajuste acumulado de conversão |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (17/11 e 18/11). Hoje a confusão foi com o AAC: transação vai ao resultado, só a conversão de investida vai ao PL.
+> >
+> > > [!tip] 💡 Macete
+> > > Dívida minha em dólar: resultado. Filha lá fora: PL (AAC).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Variações Cambiais em Moeda Estrangeira (CPC 02)]]
+> > > **Fonte:** P2 - Contabilidade Avançada e de Custos.md:3105 e :5032 (CPC 02; Lei 6.404/76, art. 184, II)
+
 ### 17/11
 
 > [!calendar]- 📅 17/11/2026 (18 dúvidas · clique para expandir)

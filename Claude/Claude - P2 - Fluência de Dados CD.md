@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 18/11
+
+> [!question]- 18/11/2026 · P2 - Fluência de Dados CD · Data Warehouse é repositório, não ferramenta de dashboard (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> ==Ferramenta de BI== (Power BI, Tableau, Qlik Sense, Excel avançado) monta o painel. ==DW e Data Lake== guardam o dado; ==ETL== o transporta; ==OLAP== o analisa em cubo. Na prova, a FCC põe um componente na lista de ferramentas.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Fluência de Dados CD#- Ferramentas de BI e Visualização de Dados]] — P2 - Fluência de Dados CD.md:992 e :1267
+
 ### 17/11
 
 > [!question]- 17/11/2026 · P2 - Fluência de Dados CD · ferramenta de BI (QlikView) ≠ componente técnico (OLAP) (análise enxuta do lote P1 da /slot S5)

@@ -16,6 +16,43 @@ tags:
 
 ### Novembro 2026
 
+> [!calendar]- 📅 18/11/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P2 - Fluência de Dados CD|P2 - Fluência de Dados CD]]
+>   * **Assunto:** Data Warehouse é repositório, não ferramenta de dashboard (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Fluência de Dados CD (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Direito Empresarial|P1 - Direito Empresarial]]
+>   * **Assunto:** extraconcursais vêm antes até da garantia real (lote R2 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P1 - Direito Empresarial (análise enxuta, com quadro).
+>   * **Assunto:** plano extrajudicial não pode antecipar pagamento (lote R4 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P1 - Direito Empresarial (análise enxuta, com quadro).
+>   * **Assunto:** 15 dias antes do requerimento, coisa ainda não alienada (lote R5 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P1 - Direito Empresarial (análise enxuta).
+>   * **Assunto:** pagamento de dívida não vencida no termo legal é ineficaz sem prova de fraude (lote R5 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P1 - Direito Empresarial (análise enxuta, com quadro).
+>   * **Assunto:** inabilitação vai até a extinção das obrigações, sem prazo fixo (lote R6 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P1 - Direito Empresarial (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** diferimento não é benefício que exige convênio (lote R3 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** crédito destacado a maior é vedado; veículo de transporte pessoal presume-se alheio (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** guia anual não entregue: 1% do valor adicionado, mín. 50 UPF-RS por guia (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** 1/48 por mês, primeira fração no mês da entrada (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** incentivos nos combustíveis de incidência única seguem a LC 24/75 (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** atacadista por lei ordinária; progressiva por LC; antecipação não é benefício (lote R8 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]
+>   * **Assunto:** encarregado não é agente de tratamento (lote R3 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
+>   * **Assunto:** dívida vira financiamento bancário, não fica em Fornecedores (lote R5 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+>   * **Assunto:** transação em moeda estrangeira vai ao resultado, não ao AAC (lote R8 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+
 > [!calendar]- 📅 17/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - CASP|P2 - CASP]]
 >   * **Assunto:** saldo a pagar não desconta os liquidados (lote R2 da /revisao S1).

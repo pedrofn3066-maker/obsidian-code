@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 18/11
+
+> [!question]- 18/11/2026 · P1 - Direito Administrativo · encarregado não é agente de tratamento (análise enxuta do lote R3 da /revisao S1)
+> **Explicação do Tutor:**
+> ==Agentes de tratamento== são só o controlador e o operador. O ==encarregado== é o canal com os titulares e a ANPD: indicado pelo controlador, com identidade e contato divulgados (de preferência no sítio). Ele ==não é agente==, embora esteja no capítulo dos agentes.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Administrativo#LGPD — Agentes de tratamento e responsabilidade (arts. 37 a 45)]] — P1 - Direito Administrativo.md:1371 e :1602 (LGPD, p. 7 e 28)
+
 ### 17/11
 
 > [!question]- 17/11/2026 · P1 - Direito Administrativo · quem indica o encarregado é o controlador (análise enxuta do lote P1 da /slot S5)

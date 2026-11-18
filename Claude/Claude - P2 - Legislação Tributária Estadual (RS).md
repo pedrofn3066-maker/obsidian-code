@@ -8,6 +8,79 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 18/11
+
+> [!question]- 18/11/2026 · P2 - Legislação Tributária Estadual (RS) · diferimento não é benefício que exige convênio (análise enxuta do lote R3 da /revisao S1)
+> **Explicação do Tutor:**
+> ==Diferimento== adia o recolhimento de um fato gerador que **já ocorreu**. Não é isenção, imunidade nem benefício: a lei estadual o cria ==sem convênio== (ADI 2056). Unanimidade no CONFAZ é para isenção e benefício (LC 24/75).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#Diferimento e suspensão]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5034 e :5508 (Resumo comentado da LC 24/75, p. 1)
+
+> [!question]- 18/11/2026 · P2 - Legislação Tributária Estadual (RS) · crédito destacado a maior é vedado; veículo de transporte pessoal presume-se alheio (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Crédito do ICMS = imposto **corretamente** cobrado antes. O ==destacado a maior== nunca entra, nem com documento idôneo. As 5 vedações do art. 16: a maior, devolvido como estímulo, entrada isenta ou alheia, saída posterior isenta (salvo exterior), construção/reforma. Veículo de transporte pessoal: ==presume-se alheio==, salvo prova em contrário.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Crédito? |
+> > | --- | --- |
+> > | destacado a maior | não (art. 16, I) |
+> > | devolvido por outro Estado como estímulo | não (II) |
+> > | entrada isenta/não tributada ou alheia | não (III) |
+> > | saída posterior isenta (exceto exterior) | não (IV) |
+> > | construção, reforma, ampliação | não (V) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Obrigação principal: crédito fiscal]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:2332` e `:2441` · Lei 8.820/89, art. 16
+
+> [!question]- 18/11/2026 · P2 - Legislação Tributária Estadual (RS) · guia anual não entregue: 1% do valor adicionado, mín. 50 UPF-RS por guia (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Guia informativa **anual** do ICMS: não entregar = ==1% do valor adicionado==, mínimo ==50 UPF-RS== por guia; errar ou omitir = 1% do VA a menor, mínimo 30. Os **120 UPF-RS** fixos são da guia **não anual** (Simples: 30). Na prova, procure a palavra "anual" antes de olhar o número.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Guia informativa do ICMS | Não entregar | Omitir/errar |
+> > | --- | --- | --- |
+> > | não anual | 120 UPF-RS por guia (Simples: 30) | 5% da diferença, mín. 30 |
+> > | anual | 1% do VA, mín. 50 por guia | 1% do VA a menor, mín. 30 |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7870` e `:7961` · Lei 6.537/73, art. 11, IV, "c"
+
+> [!question]- 18/11/2026 · P2 - Legislação Tributária Estadual (RS) · 1/48 por mês, primeira fração no mês da entrada (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Ativo permanente: crédito em ==1/48 por mês== (4 anos), e a ==primeira fração no mês da entrada==. A banca troca o marco (mês seguinte, entrada em operação) ou o divisor (1/60). Período diferente de um mês: a fração varia pro rata die.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Obrigação principal: crédito fiscal]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:2330` e `:2400` · Lei 8.820/89, art. 15, § 8º
+
+> [!question]- 18/11/2026 · P2 - Legislação Tributária Estadual (RS) · incentivos nos combustíveis de incidência única seguem a LC 24/75 (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Monofásico dos combustíveis: ==incentivo fiscal, inclusive isenção, segue a LC 24/75== (art. 6º, § 2º). Alíquota é por deliberação dos Estados; benefício é pelo rito da LC 24. Alternativa que dispensa convênio ou inventa quórum próprio para benefício está errada.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Na LC 192 | Como se decide |
+> > | --- | --- |
+> > | alíquotas (ad rem, uniformes) | deliberação dos Estados e do DF |
+> > | incentivos, inclusive isenções | nos termos da LC 24/75 |
+> > | suspensão para insumo petroquímico | convênio nos termos da LC 24/75 |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:443` e `:454` · LC 192/2022, art. 6º, § 2º
+
+> [!question]- 18/11/2026 · P2 - Legislação Tributária Estadual (RS) · atacadista por lei ordinária; progressiva por LC; antecipação não é benefício (análise enxuta do lote R8 da /revisao S1)
+> **Explicação do Tutor:**
+> STF: a ST ao ==atacadista== cabe em lei ordinária estadual com decreto (ADI 5.702). A ST ==progressiva== exige lei complementar federal (RE 598.677). A ==antecipação de pagamento== não é benefício fiscal e dispensa LC (ADI 2.805).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Regime | Veículo exigido (STF) |
+> > | --- | --- |
+> > | ST ao atacadista (operações subsequentes) | lei ordinária estadual + decreto |
+> > | ST progressiva | lei complementar federal |
+> > | antecipação de pagamento | não é benefício; sem LC |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#Substituição tributária — regras gerais e modalidades]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5434 e :5500 (Resumo Jurisp. Trib., p. 32–33)
+
 ### 17/11
 
 > [!question]- 17/11/2026 · P2 - Legislação Tributária Estadual (RS) · deliberações do CONFAZ na redução gradual: maioria simples (análise enxuta do lote P1 da /slot S2)

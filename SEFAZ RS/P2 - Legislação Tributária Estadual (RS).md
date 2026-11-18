@@ -451,7 +451,7 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 >
 > II - atribuição, a contribuinte do imposto ou a depositário a qualquer título, da responsabilidade pela retenção e pelo recolhimento do ICMS incidente nos termos desta Lei Complementar.
 >
-> § 2º Os incentivos fiscais sobre as operações com os combustíveis referidos no art. 2º desta Lei Complementar, inclusive aquelas não tributadas ou isentas do imposto, serão concedidos nos termos da Lei Complementar nº 24, de 7 de janeiro de 1975, obedecidos os demais ditames constitucionais e legais.
+> § 2º Os incentivos fiscais sobre as operações com os combustíveis referidos no art. 2º desta Lei Complementar, inclusive aquelas não tributadas ou isentas do imposto, <mark style="background:rgba(255,0,0,0.25)">serão concedidos nos termos da Lei Complementar nº 24</mark>, de 7 de janeiro de 1975, obedecidos os demais ditames constitucionais e legais.
 >
 > § 3º Serão instituídos mecanismos de compensação entre os entes federados referidos no caput deste artigo, tais como câmara de compensação ou outro instrumento mais adequado, com atribuições relativas aos recursos arrecadados em decorrência da incidência do ICMS nos termos desta Lei Complementar.
 
@@ -2329,7 +2329,7 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 - <mark>Condições</mark> (§ 1º): idoneidade da documentação, escrituração nos prazos do regulamento e prestação eletrônica, pelo remetente ou prestador, das informações da operação (Lei 12.209/04). <mark>O direito de usar o crédito extingue-se em 5 anos</mark> contados da emissão do documento (§ 2º). Nos casos de devolução e retorno, exige-se comprovação e documento fiscal (§ 3º).
 - <mark>Ativo permanente</mark> (§ 8º, p. 37-38): crédito apropriado à razão de <mark>1/48 por mês</mark> (ver lupa); o Poder Executivo pode reduzir o período para bens produzidos no Estado (§ 8º-A, Lei 13.953/12).
 - <mark>Simulação</mark> (art. 15-A, Lei 15.576/20, p. 45): para a compensação do art. 14, presume-se que não houve operação nem prestação quando o contribuinte tiver simulado a existência do estabelecimento ou da empresa e tiver a inscrição definitivamente cancelada pelo art. 41; a presunção é relativa.
-- <mark>Vedações</mark> (art. 16, p. 45): não se admite crédito destacado a maior no documento (I); do imposto devolvido por outro Estado, mesmo como prêmio ou estímulo (II); relativo a entrada de mercadoria ou serviço de operação isenta ou não tributada, ou alheio à atividade do estabelecimento (III); de insumo ou mercadoria cuja saída posterior não seja tributada ou seja isenta, exceto se destinada ao exterior (IV); de entradas para construção, reforma ou ampliação do estabelecimento (V). Presumem-se alheios à atividade os veículos de transporte pessoal (§ 1º). Operações tributadas posteriores a saídas de produtos agropecuários dão direito ao crédito das operações anteriores isentas ou não tributadas (§ 2º).
+- <mark>Vedações</mark> (art. 16, p. 45): não se admite crédito <mark style="background:rgba(255,0,0,0.25)">destacado a maior</mark> no documento (I); do imposto devolvido por outro Estado, mesmo como prêmio ou estímulo (II); relativo a entrada de mercadoria ou serviço de operação isenta ou não tributada, ou alheio à atividade do estabelecimento (III); de insumo ou mercadoria cuja saída posterior não seja tributada ou seja isenta, exceto se destinada ao exterior (IV); de entradas para construção, reforma ou ampliação do estabelecimento (V). Presumem-se alheios à atividade os veículos de transporte pessoal (§ 1º). Operações tributadas posteriores a saídas de produtos agropecuários dão direito ao crédito das operações anteriores isentas ou não tributadas (§ 2º).
 - <mark>DIFAL</mark> (art. 16-A, Lei 16.109/24, p. 46): nas hipóteses do art. 4º, XV e XVI, o crédito das operações e prestações anteriores é <mark>deduzido apenas do débito do imposto devido à UF de origem</mark>.
 - <mark>Estorno</mark> (art. 17, p. 46-48): quando a mercadoria ou o serviço for objeto de saída não tributada ou isenta **imprevisível na entrada** (I); integrar ou ser consumido em produto de saída isenta ou não tributada (II); for usado em fim alheio à atividade (III); perecer, deteriorar-se ou extraviar-se (IV). Não se estornam créditos de mercadorias e serviços que saiam para o exterior ou de operações com papel destinado à impressão de livros, jornais e periódicos (§ 2º); estorno ou não creditamento não impedem usar o crédito em operações posteriores tributadas da mesma mercadoria (§ 3º).
 - Art. 18 (p. 48): consideram-se recebidas sem valor de operação e por filial do remetente as mercadorias que cheguem com documento que não identifique o destinatário, as devolvidas ou recusadas, as trazidas por ambulante de outra UF e as entradas para demonstração que sejam vendidas aqui ou não retornem no prazo.
@@ -2397,7 +2397,7 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 >
 > § 8º - Para efeito do disposto na alínea "a" do inciso I deste artigo, relativamente aos créditos decorrentes de entrada no estabelecimento, a partir de 01/08/00, de mercadorias destinadas ao ativo permanente, deverá ser observado o seguinte: (Redação Lei 13.099/08)
 >
-> a) a apropriação será feita à razão de 1/48 (um quarenta e oito avos) por mês, devendo a primeira fração ser apropriada no mês em que ocorrer a entrada no estabelecimento; (Redação Lei 13.099/08)
+> a) a apropriação será feita à razão de 1/48 (um quarenta e oito avos) por mês, devendo a primeira fração ser apropriada <mark style="background:rgba(255,0,0,0.25)">no mês em que ocorrer a entrada no estabelecimento</mark>; (Redação Lei 13.099/08)
 >
 > b) em cada período de apuração do imposto, não será admitido o creditamento de que trata a alínea "a", em relação à proporção das operações de saídas ou prestações isentas ou não-tributadas sobre o total das operações de saídas ou prestações efetuadas no mesmo período; (Redação Lei 13.099/08)
 >
@@ -2438,7 +2438,7 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 >
 > V - relativo à entrada de mercadorias ou aos serviços recebidos que se destinem à construção, reforma ou ampliação do estabelecimento. (Acrescentado Lei 11.072/97)
 >
-> § 1º - Salvo prova em contrário, para os fins do inciso III, presumem-se alheios à atividade do estabelecimento os veículos de transporte pessoal. (Redação Lei 10.908/96)
+> § 1º - Salvo prova em contrário, para os fins do inciso III, presumem-se alheios à atividade do estabelecimento os <mark style="background:rgba(255,0,0,0.25)">veículos de transporte pessoal</mark>. (Redação Lei 10.908/96)
 >
 > § 2º - Operações tributadas, posteriores às saídas de que trata o inciso IV, dão ao estabelecimento que as praticar direito a creditar-se do imposto cobrado nas operações anteriores às isentas ou não tributadas sempre que a saída isenta ou não tributada seja relativa a produtos agropecuários. (Redação Lei 10.908/96)
 >
@@ -5031,7 +5031,7 @@ Linha do tempo: reunião → **10 dias** (resolução no DOU, art. 2º §3º) �
 
 **STF (ADI 2056) — diferimento não é isenção nem imunidade**
 
-> O diferimento, pelo qual se transfere o momento do recolhimento do tributo cujo fato gerador já ocorreu, não pode ser confundido com a isenção ou com a imunidade e, dessa forma, pode ser disciplinado por lei estadual <mark style="background:rgba(255,0,0,0.25)">sem a prévia celebração de convênio</mark>.
+> O diferimento, pelo qual se transfere o momento do recolhimento do tributo cujo fato gerador já ocorreu, <mark style="background:rgba(255,0,0,0.25)">não pode ser confundido com a isenção</mark> ou com a imunidade e, dessa forma, pode ser disciplinado por lei estadual <mark style="background:rgba(255,0,0,0.25)">sem a prévia celebração de convênio</mark>.
 (Resumo comentado da LC 24/75, p. 1, citando ADI 2056)
 
 **LC 214/2025 (institui IBS/CBS), art. 543:** revoga os arts. 1º a 12, 14 e 15 da LC 24/75 a partir de 1º de janeiro de 2033 — mesma data da extinção do ICMS e do ISS. (p. 4)
@@ -5431,7 +5431,7 @@ Só incide ICMS se houver a **venda do bem** ao arrendatário; enquanto isso nã
 - [ ] status [dom:: 2] [peso:: 3]
 
 **Jurisprudência (Resumo VINTEUM D. Tributário)**
-- A ST com atribuição ao **estabelecimento atacadista** do recolhimento nas operações subsequentes pode ser instituída por <mark>lei ordinária estadual</mark>, regulamentada por decreto (STF, Plenário, ADI 5.702/RS, 21/10/2022, Info 1073). A ST **progressiva** reclama previsão em <mark>lei complementar federal</mark> (STF, Plenário, RE 598.677/RS, 26/3/2021, Info 1011). ⚠️ Os dois julgados aparecem juntos no resumo: comparar o que cada um exige. — *Resumo Jurisp. Trib., p. 32–33*
+- A ST com atribuição ao **estabelecimento atacadista** do recolhimento nas operações subsequentes pode ser instituída por <mark><mark style="background:rgba(255,0,0,0.25)">lei ordinária estadual</mark></mark>, regulamentada por decreto (STF, Plenário, ADI 5.702/RS, 21/10/2022, Info 1073). A ST **progressiva** reclama previsão em <mark>lei complementar federal</mark> (STF, Plenário, RE 598.677/RS, 26/3/2021, Info 1011). ⚠️ Os dois julgados aparecem juntos no resumo: comparar o que cada um exige. — *Resumo Jurisp. Trib., p. 32–33*
 
 **Art. 6º — atribuição por lei estadual, só operações internas**
 
@@ -5497,7 +5497,7 @@ A regra geral do art. 12 I é a **saída** da mercadoria; para a ST (p/ frente o
 - [ ] status [dom:: 2] [peso:: 3]
 
 **Jurisprudência (Resumo VINTEUM D. Tributário)**
-- O regime de **antecipação de pagamento** do ICMS <mark>não é benefício fiscal próprio</mark> e não atrai a exigência de regulamentação por lei complementar (STF, Plenário, ADI 2.805/RS, 06/08/2024, Info 1144). — *Resumo Jurisp. Trib., p. 32*
+- O regime de **antecipação de pagamento** do ICMS <mark><mark style="background:rgba(255,0,0,0.25)">não é benefício fiscal próprio</mark></mark> e não atrai a exigência de regulamentação por lei complementar (STF, Plenário, ADI 2.805/RS, 06/08/2024, Info 1144). — *Resumo Jurisp. Trib., p. 32*
 
 ### Diferimento e suspensão
 - [ ] status [dom:: 2] [peso:: 3]
@@ -7867,7 +7867,7 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 | III, "g" | escriturar crédito de ICM recebido por transferência, sem pagamento do transferente e com conluio | <mark style="background:rgba(255,0,0,0.25)">120% do crédito, mín. 250 UPF-RS</mark> |
 | IV, "a" | omissão ou incorreção em guia informativa do ICMS | 5% da diferença a menor, mín. 30 UPF-RS; guia anual: 1% do valor adicionado a menor, mín. 30 UPF-RS; qualquer outra: 30 UPF-RS |
 | IV, "b" | omissão ou incorreção em guia de arrecadação (GA) | 20 UPF-RS |
-| IV, "c" | não entregar, no local, na forma ou no prazo, guia informativa e outros documentos | guia não anual: 120 UPF-RS por guia (<mark style="background:rgba(255,0,0,0.25)">Simples Nacional: 30 UPF-RS</mark>); <mark style="background:rgba(255,0,0,0.25)">guia anual</mark>: 1% do valor adicionado, mín. 50 UPF-RS; outros documentos: 5 UPF-RS por documento, mín. 30 UPF-RS |
+| IV, "c" | não entregar, no local, na forma ou no prazo, guia informativa e outros documentos | guia não anual: 120 UPF-RS por guia (<mark style="background:rgba(255,0,0,0.25)">Simples Nacional: 30 UPF-RS</mark>); <mark style="background:rgba(255,0,0,0.25)">guia anual</mark>: <mark style="background:rgba(255,0,0,0.25)">1% do valor adicionado, mín. 50 UPF-RS</mark>; outros documentos: 5 UPF-RS por documento, mín. 30 UPF-RS |
 | IV, "d" | não cumprir intimação de Fiscal de Tributos Estaduais | 300 UPF-RS |
 | IV, "e" | informações em meio eletrônico | padrão diferente do exigido: 0,5% das operações, mín. 60 UPF-RS por período; não entrega, omissão ou incorreção: 1%, mín. 120 UPF-RS por período |
 | IV, "f" | não prestar outras informações ou embaraçar a ação fiscal | 120 UPF-RS |

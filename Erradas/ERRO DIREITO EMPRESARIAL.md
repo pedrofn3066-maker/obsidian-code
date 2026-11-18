@@ -24,6 +24,156 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 18/11
+
+> [!calendar]- 📅 18/11/2026 (5 dúvidas · clique para expandir)
+> > [!question]- 18/11 06:42 · Direito Empresarial · Treino de ordem de pagamento na falência pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — extraconcursais vêm antes até da garantia real
+> > Na falência, os créditos extraconcursais são pagos
+> >
+> > (A) depois dos trabalhistas limitados a 150 salários-mínimos e antes dos tributários.
+> > (B) <mark style="background:#affad1">com precedência sobre todos os créditos concursais, inclusive os trabalhistas e os tributários.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">depois dos créditos com garantia real, até o valor do bem gravado.</mark>
+> > (D) junto com os quirografários, em rateio proporcional.
+> > (E) depois dos tributários e antes dos quirografários.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > ==Extraconcursal== é o crédito que fica **fora do concurso**: as dívidas da própria massa e as contraídas durante a recuperação. Por isso ele é pago <span class="g-cond">com precedência sobre todos</span> os créditos do art. 83, depois só das restituições. A garantia real (art. 83, II) é concursal e vem depois. A C pôs o extraconcursal atrás dela.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Ordem | O que |
+> > > | --- | --- |
+> > > | 1 | restituições |
+> > > | 2 | extraconcursais (art. 84) |
+> > > | 3 | concursais do art. 83: trabalhista até 150 s.m., garantia real, tributário, … |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (17/11 e 18/11): você põe o extraconcursal dentro da fila do art. 83, atrás de alguma classe concursal.
+> >
+> > > [!tip] 💡 Macete
+> > > Extra = fora da fila: passa na frente de toda a fila do art. 83.
+> >
+> > > [!quote]- 📜 Texto literal — art. 84, caput, Lei 11.101/2005
+> > > Serão considerados créditos extraconcursais e serão pagos com precedência sobre os mencionados no art. 83 desta Lei, na ordem a seguir, aqueles relativos: (...)
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Empresarial#Ordem de pagamento na falência]]
+> > > **Fonte:** P1 - Direito Empresarial.md:609 e :636 (Lei 11.101/2005, arts. 84 e 149)
+>
+> > [!question]- 18/11 07:27 · Direito Empresarial · Treino de recuperação extrajudicial pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — plano extrajudicial não pode antecipar pagamento
+> > Sobre a recuperação extrajudicial, é correto afirmar:
+> >
+> > (A) Os créditos tributários sujeitam-se ao plano, desde que a Fazenda adira.
+> > (B) Os créditos trabalhistas sujeitam-se livremente, por adesão individual do empregado.
+> > (C) O pedido de homologação suspende as ações e execuções contra o devedor.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">O plano pode prever o pagamento antecipado de dívidas aos credores que aderirem.</mark>
+> > (E) <mark style="background:#affad1">Os créditos tributários não se sujeitam, e os trabalhistas só se sujeitam mediante negociação coletiva com o sindicato.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A ==recuperação extrajudicial== é um acordo negociado com parte dos credores, que o juiz homologa. Ficam de fora os <span class="g-cond">créditos tributários</span>, e os <span class="g-cond">trabalhistas</span> só entram por **negociação coletiva** com o sindicato (art. 161, § 1º). O plano ==não pode prever pagamento antecipado== de dívidas nem tratar mal os credores que não se sujeitam (§ 2º), e por isso a D erra. O pedido também não suspende ações nem execuções (§ 4º), o que derruba a C.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Ponto | Recuperação extrajudicial |
+> > > | --- | --- |
+> > > | tributário | não se sujeita |
+> > > | trabalhista | só por negociação coletiva |
+> > > | pagamento antecipado | vedado |
+> > > | ações e execuções | não suspende |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (17/11 e 18/11). Hoje foi chute: a FCC oferece "pagamento antecipado" como vantagem a quem adere, e a lei o proíbe.
+> >
+> > > [!tip] 💡 Macete
+> > > Extrajudicial: sem Fisco, sem pressa (nada antecipado) e sem freio (não suspende nada).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Empresarial#Recuperação extrajudicial]]
+> > > **Fonte:** P1 - Direito Empresarial.md:920 e :921 (Lei 11.101/2005, art. 161)
+>
+> > [!question]- 18/11 07:39 · Direito Empresarial · Treino de pedido de restituição na falência pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — 15 dias antes do requerimento, coisa ainda não alienada
+> > Na falência, além do proprietário de bem arrecadado, pode pedir restituição o vendedor de coisa vendida a crédito e entregue ao devedor
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">nos 30 dias anteriores à decretação da falência, ainda que já alienada.</mark>
+> > (B) nos 15 dias seguintes ao requerimento da falência, se ainda não alienada.
+> > (C) a qualquer tempo dentro do termo legal, ainda que já alienada.
+> > (D) <mark style="background:#affad1">nos 15 dias anteriores ao requerimento da falência, se ainda não alienada.</mark>
+> > (E) nos 90 dias anteriores ao pedido de falência, desde que pago o preço.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Quem vendeu ==a crédito== às vésperas da quebra pode pegar a coisa de volta, mas só se a entrega foi nos <span class="g-prazo">15 dias anteriores</span> ao <span class="g-cond">requerimento</span> da falência (não à decretação) e se a coisa <span class="g-cond">ainda não foi alienada</span>. A A erra três vezes: o prazo (30), o marco (decretação) e a condição (já alienada). Coisa vendida a terceiro não volta: o vendedor vira credor.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (17/11 e 18/11). A FCC troca o marco: requerimento × decretação.
+> >
+> > > [!tip] 💡 Macete
+> > > 15 dias antes do pedido, coisa ainda em casa.
+> >
+> > > [!quote]- 📜 Texto literal — art. 85, parágrafo único, Lei 11.101/2005
+> > > Também pode ser pedida a restituição de coisa vendida a crédito e entregue ao devedor nos 15 (quinze) dias anteriores ao requerimento de sua falência, se ainda não alienada.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Empresarial#Pedido de restituição]]
+> > > **Fonte:** P1 - Direito Empresarial.md:678 e :686 (Lei 11.101/2005, art. 85, parágrafo único)
+>
+> > [!question]- 18/11 07:39 · Direito Empresarial · Treino de ineficácia e revocatória pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — pagamento de dívida não vencida no termo legal é ineficaz sem prova de fraude
+> > Dentro do termo legal da falência, o devedor pagou a um fornecedor uma dívida ainda não vencida. Em relação à massa, esse pagamento é
+> >
+> > (A) <mark style="background:#affad1">ineficaz, tenha ou não o fornecedor conhecimento da crise e seja ou não intenção do devedor fraudar credores.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">revogável, desde que provados o conluio fraudulento e o efetivo prejuízo da massa.</mark>
+> > (C) válido, se o fornecedor estava de boa-fé.
+> > (D) anulável apenas por ação do Ministério Público, no prazo de 3 anos.
+> > (E) ineficaz somente se provado o prejuízo da massa.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > São dois regimes. Os atos da ==lista fechada do art. 129== (pagar dívida não vencida no termo legal, por exemplo) são ==ineficazes objetivamente==, <span class="g-cond">sem prova de conhecimento da crise nem de intenção de fraudar</span>. Já a ==revocatória== do art. 130 alcança outros atos e exige <span class="g-cond">conluio fraudulento e efetivo prejuízo</span>. A B aplicou ao caso a exigência da revocatória.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Ineficácia (art. 129) | Revocatória (art. 130) |
+> > > | --- | --- | --- |
+> > > | atos | lista fechada | qualquer ato com intenção de prejudicar |
+> > > | prova de fraude | não | conluio + prejuízo |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (17/11 e 18/11): você exige prova de fraude para um ato que está na lista do art. 129.
+> >
+> > > [!tip] 💡 Macete
+> > > Está na lista? É ineficaz e pronto. Fora da lista: prove o conluio.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Empresarial#Ineficácia e ação revocatória]]
+> > > **Fonte:** P1 - Direito Empresarial.md:819 e :820 (Lei 11.101/2005, arts. 129 e 130)
+>
+> > [!question]- 18/11 08:19 · Direito Empresarial · Treino de inabilitação do falido pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — inabilitação vai até a extinção das obrigações, sem prazo fixo
+> > Decretada a falência de um empresário individual, ele quer abrir nova atividade empresarial. Pela Lei 11.101/2005, ele
+> >
+> > (A) pode exercê-la livremente, porque a inabilitação só alcança os administradores de sociedade.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">fica inabilitado por 5 anos contados do encerramento da falência.</mark>
+> > (C) <mark style="background:#affad1">fica inabilitado desde a decretação da falência até a sentença que extingue suas obrigações.</mark>
+> > (D) fica inabilitado só até a sentença de encerramento da falência.
+> > (E) fica inabilitado a partir do requerimento da falência, por prazo fixado pelo juiz.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A ==inabilitação== do falido não tem prazo em anos. Ela corre <span class="g-prazo">da decretação da falência</span> <span class="g-cond">até a sentença que extingue suas obrigações</span> (art. 102). Depois disso ele pede ao juiz a anotação no registro. A B inventou um prazo fixo de 5 anos. A D trocou a extinção das obrigações pelo encerramento da falência.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (17/11 e 18/11). A FCC dá um prazo em anos ou troca "extinção das obrigações" por "encerramento da falência".
+> >
+> > > [!tip] 💡 Macete
+> > > Inabilitado enquanto dever: da quebra até quitar (a extinção das obrigações).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Empresarial#Falido e autofalência]]
+> > > **Fonte:** P1 - Direito Empresarial.md:767 (Lei 11.101/2005, art. 102)
+
 ### 17/11
 
 > [!calendar]- 📅 17/11/2026 (17 dúvidas · clique para expandir)

@@ -25,6 +25,37 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 18/11
+
+> [!calendar]- 📅 18/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 18/11 06:33 · Fluência de Dados CD · Treino de ferramentas de BI pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — Data Warehouse é repositório, não ferramenta de dashboard
+> > Considere sobre Business Intelligence:
+> > I. Tableau e Qlik Sense são exemplos de ferramentas de BI para visualização de dados.
+> > II. Data Warehouse é uma ferramenta de montagem de dashboards, como o Power BI.
+> > III. Data Lake e Data Warehouse são repositórios de dados, não ferramentas de visualização.
+> > Está correto o que se afirma em
+> >
+> > (A) I, apenas.
+> > (B) <mark style="background:#affad1">I e III, apenas.</mark>
+> > (C) II e III, apenas.
+> > (D) I e II, apenas.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">I, II e III.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > ==Ferramenta de BI== (Power BI, Tableau, Qlik Sense) é o que o usuário abre para montar painéis; o ==Data Warehouse== é o <span class="g-cond">repositório</span> integrado de onde essas ferramentas leem. A II põe o DW no lugar da ferramenta, e por isso a E erra. A II contradiz a III, então as duas não podiam estar certas juntas.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (17/11, Q174 e Q175, e 18/11): você troca componente ou repositório (OLAP, DW, Data Lake, ETL) por ferramenta de BI.
+> >
+> > > [!tip] 💡 Macete
+> > > Se você abre e arrasta gráfico, é ferramenta; se guarda ou transporta dado, é componente.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados CD#- Ferramentas de BI e Visualização de Dados]]
+> > > **Fonte:** P2 - Fluência de Dados CD.md:992 e :1267
+
 ### 17/11
 
 > [!calendar]- 📅 17/11/2026 (7 dúvidas · clique para expandir)

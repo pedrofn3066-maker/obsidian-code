@@ -8,6 +8,28 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 18/11
+
+> [!question]- 18/11/2026 · P2 - Contabilidade Avançada e de Custos · dívida vira financiamento bancário, não fica em Fornecedores (análise enxuta do lote R5 da /revisao S1)
+> **Explicação do Tutor:**
+> ==Risco sacado==: o banco paga o fornecedor e a compradora fica devendo ao banco com juros. Baixa Fornecedores, reconhece ==Financiamentos== e apropria a ==despesa financeira== pelo prazo. Manter em Fornecedores esconde endividamento (caso Americanas).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Risco Sacado ou *Forfait* (Confirming / Operação Fornecedor-Banco)]] — P2 - Contabilidade Avançada e de Custos.md:3088 e :3090 (p. 6-8)
+
+> [!question]- 18/11/2026 · P2 - Contabilidade Avançada e de Custos · transação em moeda estrangeira vai ao resultado, não ao AAC (análise enxuta do lote R8 da /revisao S1)
+> **Explicação do Tutor:**
+> Passivo em moeda estrangeira vai para a ==taxa do balanço==. Câmbio em queda reduz a dívida e gera ==receita financeira==; em alta, gera despesa. O ==AAC== no PL é só para a conversão de investimento no exterior.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Onde vai a variação |
+> > | --- | --- |
+> > | transação própria (dívida, cliente, caixa em US$) | resultado (receita ou despesa financeira) |
+> > | conversão de investimento no exterior | PL, ajuste acumulado de conversão |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Variações Cambiais em Moeda Estrangeira (CPC 02)]] — P2 - Contabilidade Avançada e de Custos.md:3105 e :5032 (CPC 02; Lei 6.404/76, art. 184, II)
+
 ### 17/11
 
 > [!question]- 17/11/2026 · P2 - Contabilidade Avançada e de Custos · vedado o rótulo de item extraordinário (análise enxuta do lote R3 da /revisao S1)

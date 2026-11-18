@@ -8,6 +8,64 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 18/11
+
+> [!question]- 18/11/2026 · P1 - Direito Empresarial · extraconcursais vêm antes até da garantia real (análise enxuta do lote R2 da /revisao S1)
+> **Explicação do Tutor:**
+> Na falência paga-se primeiro a ==restituição==, depois o ==extraconcursal== e só então a fila do art. 83 (trabalhista até 150 s.m., garantia real, tributário…). O extraconcursal passa na frente de **todos** os concursais, inclusive da garantia real.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ordem | O que |
+> > | --- | --- |
+> > | 1 | restituições |
+> > | 2 | extraconcursais (art. 84) |
+> > | 3 | concursais do art. 83: trabalhista até 150 s.m., garantia real, tributário, … |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Empresarial#Ordem de pagamento na falência]] — P1 - Direito Empresarial.md:609 e :636 (Lei 11.101/2005, arts. 84 e 149)
+
+> [!question]- 18/11/2026 · P1 - Direito Empresarial · plano extrajudicial não pode antecipar pagamento (análise enxuta do lote R4 da /revisao S1)
+> **Explicação do Tutor:**
+> Na ==recuperação extrajudicial==, o crédito tributário fica fora e o trabalhista só entra por ==negociação coletiva==. O plano ==não antecipa pagamento== nem prejudica quem não se sujeita, e o pedido **não suspende** ações nem execuções.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ponto | Recuperação extrajudicial |
+> > | --- | --- |
+> > | tributário | não se sujeita |
+> > | trabalhista | só por negociação coletiva |
+> > | pagamento antecipado | vedado |
+> > | ações e execuções | não suspende |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Empresarial#Recuperação extrajudicial]] — P1 - Direito Empresarial.md:920 e :921 (Lei 11.101/2005, art. 161)
+
+> [!question]- 18/11/2026 · P1 - Direito Empresarial · 15 dias antes do requerimento, coisa ainda não alienada (análise enxuta do lote R5 da /revisao S1)
+> **Explicação do Tutor:**
+> Restituição da ==coisa vendida a crédito==: entrega nos <span class="g-prazo">15 dias anteriores ao requerimento</span> da falência, e a coisa ==ainda não alienada==. O marco é o pedido, não a decretação.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Empresarial#Pedido de restituição]] — P1 - Direito Empresarial.md:678 e :686 (Lei 11.101/2005, art. 85, parágrafo único)
+
+> [!question]- 18/11/2026 · P1 - Direito Empresarial · pagamento de dívida não vencida no termo legal é ineficaz sem prova de fraude (análise enxuta do lote R5 da /revisao S1)
+> **Explicação do Tutor:**
+> Ato da ==lista do art. 129== (como pagar dívida não vencida no termo legal) é ineficaz ==sem prova de fraude==. A ==revocatória== do art. 130 exige conluio fraudulento e efetivo prejuízo.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Ineficácia (art. 129) | Revocatória (art. 130) |
+> > | --- | --- | --- |
+> > | atos | lista fechada | qualquer ato com intenção de prejudicar |
+> > | prova de fraude | não | conluio + prejuízo |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Empresarial#Ineficácia e ação revocatória]] — P1 - Direito Empresarial.md:819 e :820 (Lei 11.101/2005, arts. 129 e 130)
+
+> [!question]- 18/11/2026 · P1 - Direito Empresarial · inabilitação vai até a extinção das obrigações, sem prazo fixo (análise enxuta do lote R6 da /revisao S1)
+> **Explicação do Tutor:**
+> O falido fica ==inabilitado== para atividade empresarial da ==decretação== até a ==sentença que extingue suas obrigações==, e não por prazo fixo nem só até o encerramento da falência.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Empresarial#Falido e autofalência]] — P1 - Direito Empresarial.md:767 (Lei 11.101/2005, art. 102)
+
 ### 17/11
 
 > [!question]- 17/11/2026 · P1 - Direito Empresarial · quantia ilíquida prossegue; execuções suspensas inclusive do sócio solidário (análise enxuta do lote P1 da /slot S4)
