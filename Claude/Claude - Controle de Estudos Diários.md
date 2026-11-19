@@ -16,6 +16,98 @@ tags:
 
 ### Novembro 2026
 
+> [!calendar]- 📅 19/11/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** ST ao atacadista por lei ordinária estadual; ST progressiva exige LC federal (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** não é benefício fiscal e dispensa lei complementar (lote R2 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** Executivo não pode condicionar prazo de pagamento a garantia (lote R2 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** alíquota é a da abertura da sucessão; a avaliação é marco da base (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** declaração não anual do Simples: não entregar é 60 UPF-RS; 2,5% é para imposto informado a menor (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** recurso voluntário fora do prazo é recebido sem efeito suspensivo (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** omitir registro de saída isenta é 10 UPF-RS fixos; 10% mín. 30 é não emitir o documento (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** UPF-RS da multa é a do mês imediatamente anterior ao da lavratura (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** produto de várias unidades (calçado) só é mostruário com uma unidade de cada parte (lote P4 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** Simples que não entrega a declaração não anual paga 60 UPF-RS por período; 30 é da guia (lote P4 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** sem impugnação, inscrição automática até o 61º dia da notificação (lote P4 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** o CTN só se aplica ao ICMS gaúcho supletiva ou subsidiariamente (lote P4 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** não registrar saída isenta é 10 UPF-RS; 5% mín. 5 é da entrada não registrada (lote P4 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** lançamento improcedente: depósito volta de ofício em até 60 dias, com SELIC (lote P4 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** Certificado de Regularidade do ICMS: isenção nos serviços mercantis, prova com o próprio certificado (lote P4 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
+>   * **Assunto:** baixa Fornecedores e reconhece financiamento bancário (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** DRA autônoma e fora da Lei 6.404 (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** resgate só nas três hipóteses (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+>   * **Assunto:** mesmos métodos = consistência, não comparabilidade (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+>   * **Assunto:** prêmio no passivo, não reserva de capital (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+>   * **Assunto:** waiver depois do balanço não salva o não circulante (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+>   * **Assunto:** deságio é redutora do passivo (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+>   * **Assunto:** líquido de retificadora não é compensação (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+>   * **Assunto:** custos reduzem o passivo, não são despesa imediata (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+>   * **Assunto:** matching não é objetivo autônomo (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+>   * **Assunto:** aplicação retrospectiva material pede o BP de 01/01/X1 (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+>   * **Assunto:** mercado + saída + sem custos de transação = valor justo (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** diferido é sempre não circulante (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+>   * **Assunto:** banco em liquidação extrajudicial vai para o ARLP (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+>   * **Assunto:** custos de transação reduzem o passivo, não somam (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+>   * **Assunto:** perda vai ao resultado, contra perdas acumuladas (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+>   * **Assunto:** vale o menor teto: perda reconhecida ou valor sem a perda (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** base é o valor líquido; taxa é a efetiva (lote 2 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** mesma série, mesmo valor nominal e mesmos direitos (lote 2 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Direito Empresarial|P1 - Direito Empresarial]]
+>   * **Assunto:** extraconcursais precedem todos os concursais (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P1 - Direito Empresarial (análise enxuta, com quadro).
+>   * **Assunto:** tributário fora; trabalhista só com negociação coletiva (lote R2 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P1 - Direito Empresarial (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Estatística|P1 - Estatística]]
+>   * **Assunto:** P(A) = 0 não quer dizer evento impossível (lote P4 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Estatística (análise enxuta).
+>   * **Assunto:** medida da amostra é estatística (lote P4 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Estatística (análise enxuta, com quadro).
+>   * **Assunto:** excludentes com probabilidade positiva são dependentes (lote P4 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Estatística (análise enxuta, com quadro).
+>   * **Assunto:** favoráveis e possíveis contados do mesmo jeito (lote P4 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Estatística (análise enxuta).
+>   * **Assunto:** na subtração as variâncias se somam (lote P4 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Estatística (análise enxuta).
+>   * **Assunto:** P(nenhum) de independentes é o produto dos complementares (reincidência) (lote P4 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Estatística (análise enxuta).
+>   * **Assunto:** "não ocorrem ambos" é o complementar da interseção (lote P4 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Estatística (análise enxuta, com quadro).
+
 > [!calendar]- 📅 18/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Fluência de Dados CD|P2 - Fluência de Dados CD]]
 >   * **Assunto:** Data Warehouse é repositório, não ferramenta de dashboard (lote R1 da /revisao S1).

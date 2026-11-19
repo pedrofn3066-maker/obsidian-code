@@ -50,7 +50,7 @@ Matéria de **acúmulo lento** — a que mais se beneficia de tempo longo e a qu
 # Bloco A: Estatística Descritiva
 
 ><font color="#00b050">A questão traz dois conceitos fundamentais referentes à amostras e populações:  </font>
-- **estatística** é qualquer medida descritiva dos dados coletados de uma _amostra_. Por exemplo, média amostral, variância amostral e mediana amostral são estatísticas;
+- **estatística** é <mark style="background:rgba(255,0,0,0.25)">qualquer medida descritiva dos dados coletados de uma</mark> _amostra_. Por exemplo, média amostral, variância amostral e mediana amostral são estatísticas;
 - **parâmetro** é uma medida de uma _população_: média populacional, variância populacional e mediana populacional são exemplos de parâmetros.
 
 **Correto:** Visualiza a relação (por exemplo, correlação linear) entre dois atributos.
@@ -816,7 +816,7 @@ Ver [[#Probabilidade da Intersecção]] (cálculo de P(A∩B)) e [[#Eventos Inde
 $$P(B \mid A) = P(B) \iff P(A \cap B) = P(A) \cdot P(B)$$
 
   - **Ida e volta:** se são independentes, $P(A \cap B) = P(A)\cdot P(B)$; reciprocamente, se $P(A \cap B) = P(A)\cdot P(B)$, então são independentes.
-  - **Extensão aos complementares:** se $A$ e $B$ são independentes, então $(A^c, B)$, $(A, B^c)$ e $(A^c, B^c)$ **também são independentes**.
+  - **Extensão aos complementares:** se $A$ e $B$ são independentes, então $(A^c, B)$, $(A, B^c)$ e $(A^c, B^c)$ **<mark style="background:rgba(255,0,0,0.25)">também são independentes</mark>**.
 - **Independência de 3 eventos ($A, B, C$):** exige **todas** as quatro condições simultaneamente (independência **dois a dois** + independência da **tripla**):
 
 $$P(A \cap B) = P(A)P(B), \quad P(A \cap C) = P(A)P(C), \quad P(B \cap C) = P(B)P(C) \quad \text{e} \quad P(A \cap B \cap C) = P(A)P(B)P(C)$$
@@ -828,7 +828,7 @@ $$P(A \cap B) = P(A)P(B), \quad P(A \cap C) = P(A)P(C), \quad P(B \cap C) = P(B)
 | **Definição** | $P(A \cap B) = P(A) \cdot P(B)$ | $A \cap B = \emptyset \implies P(A \cap B) = 0$ |
 | **Condicional** | $P(B \mid A) = P(B)$ | $P(B \mid A) = 0$ (se $P(A) > 0$) |
 | **União** | $P(A \cup B) = P(A) + P(B) - P(A)P(B)$ | $P(A \cup B) = P(A) + P(B)$ |
-| **Compatibilidade** | Se $P(A)>0$ e $P(B)>0$, **NUNCA** são mutuamente excludentes | Se $P(A)>0$ e $P(B)>0$, **NUNCA** são independentes |
+| **Compatibilidade** | Se $P(A)>0$ e $P(B)>0$, **NUNCA** são mutuamente excludentes | Se $P(A)>0$ e $P(B)>0$, **NUNCA** <mark style="background:rgba(255,0,0,0.25)">são independentes</mark> |
 
 > [!warning]- Lupa: a pegadinha clássica de banca!
 > Se $P(A) > 0$ e $P(B) > 0$, eventos **mutuamente excludentes são fortemente dependentes**: se $A$ ocorre, a chance de $B$ cai a zero ($P(B \mid A) = 0 \ne P(B)$). Só poderiam ser ambos se pelo menos um deles tivesse probabilidade $0$.

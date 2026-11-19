@@ -26,6 +26,175 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 19/11
+
+> [!calendar]- 📅 19/11/2026 (7 dúvidas · clique para expandir)
+> > [!question]- 19/11 16:11 · Estatística · Treino de axiomas de probabilidade pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — P(A) = 0 não quer dizer evento impossível
+> > Assinale a correta (axiomas de probabilidade).
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Se P(A) = 0, então A é o evento impossível.</mark>
+> > (B) P(A − B) = P(A) − P(B), para quaisquer eventos.
+> > (C) <mark style="background:#affad1">Se A ⊆ B, então P(A) ≤ P(B).</mark>
+> > (D) P(A ∪ B) = P(A) + P(B) vale para quaisquer eventos A e B.
+> > (E) P(A) pode passar de 1 quando A é o evento certo.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A ida vale e a volta não: ==evento impossível tem probabilidade 0, mas probabilidade 0 não prova que o evento é vazio== (numa variável contínua, um ponto exato tem probabilidade 0 e existe). A certa é a ==monotonicidade==: se A está contido em B, P(A) ≤ P(B). B erra porque P(A − B) = P(A) − P(A ∩ B).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Inverter uma implicação verdadeira: ∅ ⇒ P = 0 vira P = 0 ⇒ ∅.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Estatística#Axiomas de Kolmogorov e Propriedades]]
+> > > **Fonte:** P1 - Estatística:725 e :729 (lupa)
+>
+> > [!question]- 19/11 16:11 · Estatística · Treino de estatística × parâmetro pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — medida da amostra é estatística
+> > A média do valor de 200 notas fiscais sorteadas entre as emitidas no mês por um contribuinte é
+> >
+> > (A) <mark style="background:#affad1">uma estatística, porque descreve uma amostra.</mark>
+> > (B) um parâmetro, porque descreve todas as notas do mês.
+> > (C) um parâmetro, porque toda média é um parâmetro.
+> > (D) uma estatística só se o sorteio usar reposição.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">um parâmetro amostral.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O nome vem de onde o número sai: ==medida calculada na amostra é estatística; medida da população é parâmetro==. As 200 notas sorteadas são amostra, então a média delas é estatística (média amostral). "Parâmetro amostral" mistura os dois conceitos e não existe.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Estatística | Parâmetro |
+> > > | --- | --- | --- |
+> > > | De onde sai | amostra | população |
+> > > | Exemplos | média, variância, mediana amostrais | média, variância, mediana populacionais |
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Estatística#Bloco A: Estatística Descritiva]]
+> > > **Fonte:** P1 - Estatística:53-54
+>
+> > [!question]- 19/11 16:11 · Estatística · Treino de independentes × excludentes pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — excludentes com probabilidade positiva são dependentes
+> > A e B são mutuamente excludentes, com P(A) = 0,2 e P(B) = 0,5. Então
+> >
+> > (A) <mark style="background:#affad1">A e B são dependentes, pois P(B | A) = 0, diferente de P(B).</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">A e B são independentes, pois P(A ∩ B) = 0.</mark>
+> > (C) P(A ∩ B) = 0,10.
+> > (D) P(A ∪ B) = 0,60.
+> > (E) A e B podem ser independentes, desde que P(A) + P(B) < 1.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Independência não é "não ter nada em comum": é ==um não mudar a chance do outro==. Se A e B são excludentes e A ocorre, B fica impossível: P(B dado A) = 0, longe de P(B) = 0,5. Por isso ==excludentes com P > 0 são dependentes==. Para serem independentes, P(A ∩ B) teria de ser 0,2 × 0,5 = 0,10, e é 0. A alternativa marcada confunde "interseção vazia" com independência.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Independentes | Excludentes |
+> > > | --- | --- | --- |
+> > > | P(A∩B) | P(A)·P(B) | 0 |
+> > > | P(B dado A) | P(B) | 0 |
+> > > | P(A∪B) | P(A)+P(B)−P(A)P(B) | P(A)+P(B) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Não ocorrem juntos" soa como "não se influenciam", e é o contrário.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Estatística#Eventos Independentes e Eventos Mutuamente Excludentes]]
+> > > **Fonte:** P1 - Estatística:831 e lupa logo abaixo
+>
+> > [!question]- 19/11 16:11 · Estatística · Treino de probabilidade por combinação pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — favoráveis e possíveis contados do mesmo jeito
+> > Uma urna tem 4 bolas brancas e 2 pretas, e retiram-se 2 bolas de uma só vez. A probabilidade de as duas serem brancas é dada por
+> >
+> > (A) <mark style="background:#affad1">C(4,2) / C(6,2)</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">A(4,2) / C(6,2)</mark>
+> > (C) (4/6) × (4/6)
+> > (D) C(4,2) / A(6,2)
+> > (E) 4/6 + 3/5
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Numerador e denominador têm de ser ==contados do mesmo jeito==. Tirar "de uma vez" não tem ordem, então os dois vão por ==combinação==: C(4,2) / C(6,2) = 6/15 = 2/5. A marcada põe arranjo (com ordem, 12) em cima e combinação (sem ordem, 15) embaixo: dá 12/15, mais que o dobro do certo. Conferência em cascata: 4/6 × 3/5 = 2/5.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Misturar arranjo e combinação na mesma fração.
+> >
+> > > [!tip] 💡 Macete
+> > > Se usar arranjo, use arranjo nos dois: A(4,2)/A(6,2) = 12/30 = 2/5, mesmo resultado.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Estatística#Cálculo de Probabilidades Usando Análise Combinatória]]
+> > > **Fonte:** P1 - Estatística:906
+>
+> > [!question]- 19/11 16:11 · Estatística · Treino de diferença de normais pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — na subtração as variâncias se somam
+> > X₁ ~ N(10; 9) e X₂ ~ N(4; 16) são independentes, com a variância como segundo parâmetro. A diferença D = X₁ − X₂ segue
+> >
+> > (A) <mark style="background:#affad1">N(6; 25)</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">N(6; 7)</mark>
+> > (C) N(14; 25)
+> > (D) N(6; 1)
+> > (E) N(14; 7)
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A média segue o sinal (10 − 4 = 6), mas ==a variância nunca diminui ao somar incerteza==: Var(X₁ − X₂) = Var(X₁) + (−1)²·Var(X₂) = 9 + 16 = 25. A marcada subtraiu as variâncias (16 − 9 = 7). O (−1) da subtração sai ao quadrado, por isso ==soma as variâncias mesmo na subtração==.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Subtrair variâncias porque a operação é subtração.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Estatística#Distribuições Contínuas]]
+> > > **Fonte:** P1 - Estatística:1071 (callout Normal: combinações lineares)
+>
+> > [!question]- 19/11 16:11 · Estatística · Treino de união de independentes e complementar pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — P(nenhum) de independentes é o produto dos complementares (reincidência)
+> > A e B são independentes, com P(A) = 0,4 e P(B) = 0,5. A probabilidade de nenhum dos dois ocorrer e a de pelo menos um ocorrer são, respectivamente,
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">0,10 e 0,90</mark>
+> > (B) <mark style="background:#affad1">0,30 e 0,70</mark>
+> > (C) 0,20 e 0,80
+> > (D) 0,30 e 0,90
+> > (E) 0 e 1
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Fazer 1 − 0,4 − 0,5 só vale para ==excludentes==, porque esquece a interseção. Com independentes, ==nenhum = P(não A) × P(não B)== = 0,6 × 0,5 = 0,30; pelo menos um = 1 − 0,30 = 0,70. Conferência pela união: 0,4 + 0,5 − 0,2 = 0,7. A segunda parte (pelo menos um = 1 − nenhum) você aplicou certo; o erro foi a primeira conta.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência: o mesmo 1 − P(A) − P(B) de 13/10.
+> >
+> > > [!tip] 💡 Macete
+> > > Independentes e "nenhum": multiplique os complementares. Nunca subtraia os dois de 1.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Estatística#Probabilidade da União]]
+> > > **Fonte:** P1 - Estatística:797, :819 e :856
+>
+> > [!question]- 19/11 16:11 · Estatística · Treino de complementar e De Morgan pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — "não ocorrem ambos" é o complementar da interseção
+> > Com P(A) = 0,40, P(B) = 0,35 e P(A ∩ B) = 0,15, a probabilidade de A e B não ocorrerem ambos é
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">0,40</mark>
+> > (B) <mark style="background:#affad1">0,85</mark>
+> > (C) 0,60
+> > (D) 0,15
+> > (E) 0,25
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Duas frases parecidas, dois complementares diferentes: =="não ocorrem ambos" = 1 − P(A ∩ B)== = 0,85; =="nem A nem B" = 1 − P(A ∪ B)== = 1 − 0,60 = 0,40. Você respondeu "nem A nem B". "Não ambos" inclui A sozinho, B sozinho e nenhum; só exclui os dois juntos.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Frase | Evento | Conta |
+> > > | --- | --- | --- |
+> > > | nem A nem B | (A ∪ B)ᶜ | 1 − P(A∪B) |
+> > > | não ocorrem ambos | (A ∩ B)ᶜ | 1 − P(A∩B) |
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Estatística#Probabilidade do Evento Complementar]]
+> > > **Fonte:** P1 - Estatística:851-853
+
 ### 15/11
 
 > [!calendar]- 📅 15/11/2026 (1 dúvida · clique para expandir)

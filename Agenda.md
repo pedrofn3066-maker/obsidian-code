@@ -1,6 +1,6 @@
 ---
 tipo: agenda
-atualizado: 2026-11-18
+atualizado: 2026-11-19
 ---
 
 # Agenda
@@ -152,17 +152,17 @@ dv.table(["Matéria", "Última", "Próxima sessão"], linhas);
 
 ## Estatística
 
-**Headings:** [[P1 - Estatística#Medidas de Dispersão]], [[P1 - Estatística#Probabilidade]], [[P1 - Estatística#Testes de Hipóteses]] e [[P1 - Estatística#Distribuições Discretas]] · **Caderno:** [[ERRO ESTATÍSTICA]] (blocos `12/11`, 7 entradas, e `13/10`, 3) · **Aula:** [[Claude - P1 - Estatística#12/11]]
+**Headings:** [[P1 - Estatística#Probabilidade]], [[P1 - Estatística#Bloco A: Estatística Descritiva]], [[P1 - Estatística#Distribuições Contínuas]], [[P1 - Estatística#Medidas de Dispersão]], [[P1 - Estatística#Testes de Hipóteses]], [[P1 - Estatística#Distribuições Discretas]] e [[P2 - Matemática Financeira#- Juros Simples e Compostos;]] · **Caderno:** [[ERRO ESTATÍSTICA]] (blocos `19/11`, 7 entradas, `12/11`, 7, e `13/10`, 3) · **Aula:** [[Claude - P1 - Estatística#19/11]]
 
 > [!todo] Próxima sessão
-> Abrir pelo **reconhecimento da distribuição pelo enunciado**, em pares (repõe × não repõe; total × espera × taxa; sorteio único × n tentativas), no iniciante até um lote limpo — é o único padrão que piorou em 12/11 (3 erros). Depois, **estatística de teste Z × t** e **teste para proporção**. Ainda sem treino: Bernoulli, variância da hipergeométrica, estatística de teste, e a parte antiga (desvio médio e amplitude, probabilidade condicional, complementar, Bayes, análise combinatória e áreas, e toda a Matemática Financeira).
+> /aula em **Probabilidade da União e do Evento Complementar**, no iniciante e em pares de frases: "nenhum" de independentes = produto dos complementares (reincidência de 13/10 e 19/11) × "não ocorrem ambos" = 1 − P(A∩B) × "nem A nem B" = 1 − P(A∪B). Depois, **análise combinatória** (favoráveis e possíveis contados do mesmo jeito; errou de novo em 19/11), **independentes × excludentes** e **axiomas** (P(A) = 0 não implica vazio). Ainda pendente de 12/11: reconhecimento da distribuição pelo enunciado, Z × t e teste para proporção. Sem treino: Probabilidade Total e Intersecção nesta rodada, cálculo por áreas (sem texto), Bernoulli, variância da hipergeométrica e, em Matemática Financeira, tudo além de Juros Simples.
 
-> [!info]- Desempenho na `/aula` de 12/11 (lotes P16 a P22, 14 de 21)
-> Lotes: 1/3, 2/3, 3/3, 2/3, 3/3, 1/3, 2/3.
-> - **Escolher a distribuição pelo enunciado (3 erros, todos de 12/11):** confundiu N (população) com n (ensaios), chamou de geométrica uma contagem total e de binomial um sorteio único equiprovável. Não fechou — volta primeiro.
-> - **Os quatro números do teste (3 erros: P16 ×2 e P17):** tipo I × tipo II trocado e potência confundida com p-valor. Resolvido no P18 (3/3, tudo com certeza).
-> - **Calibração da sessão:** certeza 7/7, sem marca 4/7, chute 3/7 — zero ilusão de saber.
-> - **Funcionou:** as quatro esquinas do tipo I/II, p-valor, E/V da binomial, Poisson (E = V = λ), Poisson × exponencial, desvio padrão da Poisson, E da hipergeométrica e binomial com reposição.
+> [!info]- Desempenho no `/slot S4` de 19/11 (bateria P4, 11 de 18)
+> Matemática Financeira 4/4 (juros simples, comparação com composto e duas leves do caderno C01 MFIN). Estatística 7/14: Probabilidade 3/8, Descritiva 3/4, Contínuas 1/2.
+> - **Frases parecidas trocadas (5 erros):** excludente × independente, "nenhum" × "não ambos", arranjo × combinação, estatística × parâmetro, P(A) = 0 × evento impossível.
+> - **Diferença de normais (1 erro, chute):** subtraiu as variâncias; elas somam.
+> - **Calibração:** zero ilusão de saber, zero chute certo.
+> - **Funcionou:** condicional, Bayes, frequentista, P(X = a) = 0 na contínua, propriedades da média e da mediana, desvio absoluto médio e todo o cálculo de juros simples.
 
 ## Tecnologia da Informação (Segurança da informação)
 
@@ -524,3 +524,13 @@ dv.table(["Matéria", "Última", "Próxima sessão"], linhas);
 
 > [!info]- Desempenho (18/11, /slot S4 e /aula)
 > **/aula:** 10 de 12 em 4 lotes (L3 3/3 iniciante, L4 1/3 intermediário, L5 3/3 iniciante, L6 3/3 intermediário). Os 2 erros: **trocar o que o instrumento produz** (incentivo contínuo dado ao limite; titular do direito tratado como se mudasse a eficiência em Coase), o mesmo padrão dos erros 9 e 12 da P2. Funcionou: as âncoras acima; o Coase do titular do direito ficou dominado (volta em 25/11). **/slot S4:** P1 16/19 e P2 9/12 (25 de 31). Calibração da aula: certeza 0 itens, sem marca 9/10, chute 1/2; nenhuma ilusão de saber.
+
+## Contabilidade Avançada (Debêntures: mensuração e Lei 6.404)
+
+**Treinado:** [[P2 - Contabilidade Avançada e de Custos#2. Mensuração Inicial e o Fim das Reservas de Prêmio no PL (CPC 08)]] e [[P2 - Contabilidade Avançada e de Custos#1. Características e Debêntures Perpétuas]] (19/11, /slot S2 P1 e P2 e /aula, lotes 1 a 4). Caderno: [[ERRO CONTABILIDADE AVANÇADA]].
+
+> [!todo] Próxima sessão
+> **`/revisao` com ângulo novo:** abrir pela **garantia flutuante** (privilégio geral sem impedir negociar os bens; nova emissão atrás das anteriores; acerto por chute no lote 4) e por um **cálculo com custos de transação** (base = preço de venda − custos, × taxa efetiva; errado 3× no dia antes de firmar). Ainda não treinado (só na Lei 6.404, fora da nota): **subordinação** da debênture sem garantia aos quirografários, **arquivamento da ata** antes da emissão e **conversíveis**. Depois, `/aula` em [[P2 - Contabilidade Avançada e de Custos#4. Regras Específicas do Balanço Patrimonial (itens 54 a 80A)]] (tributo diferido e waiver) e em [[P2 - Contabilidade Avançada e de Custos#2.3. Roteiro de Cálculo e Reconhecimento da Perda]] (contrapartida da perda e teto da reversão).
+
+> [!info]- Desempenho (19/11, /slot S2 e /aula de Debêntures)
+> **Slot S2: 19 de 35** (54%): P1 8/20 (CPC 00 4/7, Debêntures 1/5, CPC 26 3/8), P2 11/15 (Roteiro 2/4, BP 3/4, CPC 23 4/4, retornos 2/3). **Aula: 10 de 12** (L1 3/3 iniciante, L2 1/3 intermediário, L3 3/3 iniciante, L4 3/3 intermediário). Padrão do dia: **sinal dos custos de transação** (despesa ou soma ao passivo, 4 erros até firmar no cálculo) e regras da Lei 6.404 que a nota não traz (séries, garantias). Funcionou: a regra "passivo inicial = o que entrou no caixa" e fazer a conta em três passos (tirar custos, taxa efetiva, abater a parcela). Calibração da aula: certeza 4/4, chute 1/2, nenhuma ilusão de saber.

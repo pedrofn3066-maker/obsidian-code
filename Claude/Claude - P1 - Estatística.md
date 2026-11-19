@@ -8,6 +8,88 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 19/11
+
+> [!question]- 19/11/2026 · P1 - Estatística · P(A) = 0 não quer dizer evento impossível (análise enxuta do lote P4 da /slot S4)
+> **Explicação do Tutor:**
+> ==P(∅) = 0==, mas ==P(A) = 0 não implica A = ∅== (ponto exato na contínua).
+> Monotonicidade: A ⊆ B ⇒ P(A) ≤ P(B).
+> Diferença: P(A − B) = P(A) − P(A ∩ B), nunca − P(B).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Estatística#Axiomas de Kolmogorov e Propriedades]] — P1 - Estatística:725 e :729 (lupa)
+
+> [!question]- 19/11/2026 · P1 - Estatística · medida da amostra é estatística (análise enxuta do lote P4 da /slot S4)
+> **Explicação do Tutor:**
+> Amostra → ==estatística==; população → ==parâmetro==.
+> Não existe "parâmetro amostral": a estatística é o que estima o parâmetro.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Estatística | Parâmetro |
+> > | --- | --- | --- |
+> > | De onde sai | amostra | população |
+> > | Exemplos | média, variância, mediana amostrais | média, variância, mediana populacionais |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Estatística#Bloco A: Estatística Descritiva]] — P1 - Estatística:53-54
+
+> [!question]- 19/11/2026 · P1 - Estatística · excludentes com probabilidade positiva são dependentes (análise enxuta do lote P4 da /slot S4)
+> **Explicação do Tutor:**
+> Excludente = ==não ocorrem juntos== (P(A∩B) = 0).
+> Independente = ==um não altera o outro== (P(A∩B) = P(A)P(B)).
+> Com P(A) e P(B) positivas, as duas coisas ==nunca valem juntas==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Independentes | Excludentes |
+> > | --- | --- | --- |
+> > | P(A∩B) | P(A)·P(B) | 0 |
+> > | P(B dado A) | P(B) | 0 |
+> > | P(A∪B) | P(A)+P(B)−P(A)P(B) | P(A)+P(B) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Estatística#Eventos Independentes e Eventos Mutuamente Excludentes]] — P1 - Estatística:831 e lupa logo abaixo
+
+> [!question]- 19/11/2026 · P1 - Estatística · favoráveis e possíveis contados do mesmo jeito (análise enxuta do lote P4 da /slot S4)
+> **Explicação do Tutor:**
+> P = favoráveis / possíveis, ==contados da mesma forma==.
+> Sem ordem: C em cima e C embaixo. Com ordem: A em cima e A embaixo.
+> Confira pela cascata: 4/6 × 3/5.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Estatística#Cálculo de Probabilidades Usando Análise Combinatória]] — P1 - Estatística:906
+
+> [!question]- 19/11/2026 · P1 - Estatística · na subtração as variâncias se somam (análise enxuta do lote P4 da /slot S4)
+> **Explicação do Tutor:**
+> X₁ − X₂ independentes: ==média μ₁ − μ₂==, ==variância σ₁² + σ₂²==.
+> Motivo: Var(aX) = a²Var(X), e (−1)² = 1.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Estatística#Distribuições Contínuas]] — P1 - Estatística:1071 (callout Normal: combinações lineares)
+
+> [!question]- 19/11/2026 · P1 - Estatística · P(nenhum) de independentes é o produto dos complementares (reincidência) (análise enxuta do lote P4 da /slot S4)
+> **Explicação do Tutor:**
+> ==Independentes: P(nenhum) = (1 − P(A))(1 − P(B))==.
+> 1 − P(A) − P(B) desconta a interseção duas vezes (só serve para excludentes).
+> Pelo menos um = 1 − nenhum.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Estatística#Probabilidade da União]] — P1 - Estatística:797, :819 e :856
+
+> [!question]- 19/11/2026 · P1 - Estatística · "não ocorrem ambos" é o complementar da interseção (análise enxuta do lote P4 da /slot S4)
+> **Explicação do Tutor:**
+> ==Nem A nem B== → 1 − P(A ∪ B).
+> ==Não ambos== → 1 − P(A ∩ B).
+> "Não ambos" só tira o caso dos dois juntos.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Frase | Evento | Conta |
+> > | --- | --- | --- |
+> > | nem A nem B | (A ∪ B)ᶜ | 1 − P(A∪B) |
+> > | não ocorrem ambos | (A ∩ B)ᶜ | 1 − P(A∩B) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Estatística#Probabilidade do Evento Complementar]] — P1 - Estatística:851-853
+
 ### 15/11
 
 > [!question]- 15/11/2026 · P1 - Estatística · falso positivo é erro tipo I, de probabilidade α (análise enxuta do lote R5 da /revisao simulado)
