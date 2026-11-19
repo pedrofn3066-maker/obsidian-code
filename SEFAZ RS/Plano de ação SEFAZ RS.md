@@ -87,6 +87,7 @@ A proposta da banca inclui discursiva de 3 questões, e no CE você não chegou 
 - [ ] A cada 2 semanas, 1 dissertativa de 15 linhas sobre um tema do bloco específico
 - [ ] Gerar os casos com `/treino`, rotulados `exemplo ilustrativo (sem lastro)`; a correção cita a norma, não a minha opinião
 - [ ] Quando a FCC publicar enunciados e espelhos da discursiva do CE 2026, passar a usá-los no lugar dos inventados
+- [ ] **Banco pronto (19/11/2026):** [[Discursivas]], com 26 discursivas de simulados FCC da 7 Fontes (ISS Manaus e SEFAZ-CE 2026), com espelho e questão modelo. Use antes dos casos inventados, começando pelas ⭐ de Direito Tributário. No simulado do CE, o limite é de **no máximo** 20 linhas (discursiva) e 45 linhas (estudo de caso)
 
 ## Grade semanal
 
