@@ -1,0 +1,197 @@
+{
+  "baralho": "P2 - Direito Tributário::Erros do slot S3 (20/11)",
+  "fonte": "MATERIAS/P2 - Direito Tributário.md (headings: Características e classificação da competência; IPTU, ISS e ITBI: jurisprudência nova; ITBI arts. 35 a 42) e Erradas/ERRO DIREITO TRIBUTÁRIO.md, 20/11",
+  "total": 19,
+  "cards": [
+    {
+      "id": 1,
+      "frente": "Competência tributária: características\nO ente é obrigado a exercer a competência tributária que a CF lhe deu?",
+      "verso": "Não. O exercício é facultativo: o ente decide se institui (ex.: o IGF, art. 153, VII, nunca foi instituído).\nMas a competência é inalterável, irrenunciável, indelegável e imprescritível.\n(nota:1088)",
+      "grupo": "Competência",
+      "tags": [
+        "direito_tributario",
+        "erros_slot_2011"
+      ]
+    },
+    {
+      "id": 2,
+      "frente": "Competência tributária: LRF, art. 11\nO ente deixa de instituir um tributo da sua competência. Em que caso a LRF veda transferências voluntárias a ele?",
+      "verso": "Só se o tributo não instituído for IMPOSTO.\nO caput do art. 11 põe 'todos os tributos' como requisito de gestão; a sanção alcança só os impostos.\n(LC 101/2000, art. 11; nota:1088)",
+      "grupo": "Competência",
+      "tags": [
+        "direito_tributario",
+        "erros_slot_2011"
+      ]
+    },
+    {
+      "id": 3,
+      "frente": "Competência tributária: pegadinha da LRF\nMunicípio não institui taxa de coleta de lixo. Fica impedido de receber transferências voluntárias?",
+      "verso": "Não. A vedação da LRF é só para imposto não instituído; taxa não instituída não gera a sanção.\n(LC 101/2000, art. 11; nota:1088)",
+      "grupo": "Competência",
+      "tags": [
+        "direito_tributario",
+        "erros_slot_2011"
+      ]
+    },
+    {
+      "id": 4,
+      "frente": "Imposto extraordinário de guerra (IEG)\nEm que hipótese a União pode instituir o IEG? Guerra civil serve?",
+      "verso": "Na iminência ou no caso de GUERRA EXTERNA.\nGuerra civil não autoriza o IEG.\n(CF, art. 154, II; nota:1104)",
+      "grupo": "Competência",
+      "tags": [
+        "direito_tributario",
+        "erros_slot_2011"
+      ]
+    },
+    {
+      "id": 5,
+      "frente": "Imposto extraordinário de guerra (IEG)\nQual o veículo do IEG e ele precisa ser não cumulativo?",
+      "verso": "Lei ordinária ou medida provisória (sem reserva de LC).\nPode ser cumulativo.\n(CF, art. 154, II; nota:1104)",
+      "grupo": "Competência",
+      "tags": [
+        "direito_tributario",
+        "erros_slot_2011"
+      ]
+    },
+    {
+      "id": 6,
+      "frente": "Imposto extraordinário de guerra (IEG)\nO fato gerador do IEG é a própria guerra? Até quando ele dura?",
+      "verso": "Não: o FG é um fato econômico do contribuinte, compreendido ou não na competência da União.\nÉ suprimido em até 5 anos da celebração da paz.\n(CF, art. 154, II; CTN, art. 76; nota:1104)",
+      "grupo": "Competência",
+      "tags": [
+        "direito_tributario",
+        "erros_slot_2011"
+      ]
+    },
+    {
+      "id": 7,
+      "frente": "Residual × extraordinária\nCompare o imposto residual e o IEG: veículo, cumulatividade e hipótese.",
+      "verso": "Residual: lei complementar, não cumulativo, FG/BC diversos dos discriminados, a qualquer tempo.\nIEG: lei ordinária ou MP, pode ser cumulativo, só guerra externa (iminência ou caso).\n(CF, art. 154, I e II; nota:1102-1104)",
+      "grupo": "Competência",
+      "tags": [
+        "direito_tributario",
+        "erros_slot_2011"
+      ]
+    },
+    {
+      "id": 8,
+      "frente": "Bitributação × bis in idem\nQual a diferença entre bis in idem e bitributação, e qual é vedada?",
+      "verso": "Bis in idem: o MESMO ente tributa o mesmo FG mais de uma vez → não é vedado.\nBitributação: entes DISTINTOS tributam o mesmo FG → vedada (invasão de competência), salvo o IEG.\n(nota:1106)",
+      "grupo": "Competência",
+      "tags": [
+        "direito_tributario",
+        "erros_slot_2011"
+      ]
+    },
+    {
+      "id": 9,
+      "frente": "Bitributação × bis in idem\nIRPJ e CSLL sobre o mesmo lucro: bitributação ou bis in idem?",
+      "verso": "Bis in idem (os dois são da União), e é permitido. O mesmo vale para PIS + COFINS.\n(nota:1106)",
+      "grupo": "Competência",
+      "tags": [
+        "direito_tributario",
+        "erros_slot_2011"
+      ]
+    },
+    {
+      "id": 10,
+      "frente": "Bitributação × bis in idem\nQual a única exceção à vedação da bitributação?",
+      "verso": "O imposto extraordinário de guerra (pode ter FG compreendido ou não na competência da União).\n(CF, art. 154, II; nota:1104-1106)",
+      "grupo": "Competência",
+      "tags": [
+        "direito_tributario",
+        "erros_slot_2011"
+      ]
+    },
+    {
+      "id": 11,
+      "frente": "Bitributação × bis in idem\nII e ISS sobre a mesma importação de serviço configuram bitributação?",
+      "verso": "Não. Os fatos geradores são distintos (RE 429.306).\n(nota:1106)",
+      "grupo": "Competência",
+      "tags": [
+        "direito_tributario",
+        "erros_slot_2011"
+      ]
+    },
+    {
+      "id": 12,
+      "frente": "ITBI: momento do fato gerador (Tema 1.124)\nQuando ocorre o fato gerador do ITBI?",
+      "verso": "Só com o registro da transferência da propriedade no Registro de Imóveis (CC, art. 1.245).\nCobrar antes disso é inconstitucional.\n(STF, Tema 1.124; nota:6605)",
+      "grupo": "ITBI",
+      "tags": [
+        "direito_tributario",
+        "erros_slot_2011"
+      ]
+    },
+    {
+      "id": 13,
+      "frente": "ITBI: momento do fato gerador (Tema 1.124)\nPromessa de compra e venda quitada e registrada em títulos e documentos gera ITBI?",
+      "verso": "Não. Promessa, cessão e contrato de gaveta, mesmo quitados ou registrados em títulos e documentos, não transferem a propriedade.\nO cartório certo é o Registro de Imóveis.\n(STF, Tema 1.124; nota:6606)",
+      "grupo": "ITBI",
+      "tags": [
+        "direito_tributario",
+        "erros_slot_2011"
+      ]
+    },
+    {
+      "id": 14,
+      "frente": "ITBI: integralização de capital (Tema 796)\nAté onde vai a imunidade do ITBI na integralização de capital com imóvel?",
+      "verso": "Só até o valor do capital subscrito (o que vira quota).\nO que excede e vai para reserva de capital (ágio na subscrição) paga ITBI.\n(STF, Tema 796; nota:6609)",
+      "grupo": "ITBI",
+      "tags": [
+        "direito_tributario",
+        "erros_slot_2011"
+      ]
+    },
+    {
+      "id": 15,
+      "frente": "ITBI: integralização de capital (Tema 796)\nSócio subscreve R$ 200 mil e integraliza com imóvel de R$ 500 mil; R$ 300 mil vão para reserva de capital. Sobre quanto incide o ITBI?",
+      "verso": "Sobre os R$ 300 mil que excedem o capital subscrito. Os R$ 200 mil são imunes.\n(STF, Tema 796; nota:6609)",
+      "grupo": "ITBI",
+      "tags": [
+        "direito_tributario",
+        "erros_slot_2011"
+      ]
+    },
+    {
+      "id": 16,
+      "frente": "ITBI: integralização × atividade preponderante (Tema 1.348)\nA ressalva da atividade imobiliária preponderante (art. 37 do CTN) afasta a imunidade na integralização de capital?",
+      "verso": "Não. Na integralização a imunidade é incondicionada; a ressalva vale só para fusão, incorporação, cisão ou extinção.\n(STF, Tema 1.348; nota:6611)",
+      "grupo": "ITBI",
+      "tags": [
+        "direito_tributario",
+        "erros_slot_2011"
+      ]
+    },
+    {
+      "id": 17,
+      "frente": "ISS: locação de bens móveis (SV 31)\nIncide ISS sobre a locação de bens móveis?",
+      "verso": "Não. A SV 31 declara inconstitucional o ISS sobre locação de bens móveis (locar é dar, não fazer).\n(SV 31; nota:6484-6487)",
+      "grupo": "ISS × ICMS",
+      "tags": [
+        "direito_tributario",
+        "erros_slot_2011"
+      ]
+    },
+    {
+      "id": 18,
+      "frente": "ISS: locação com serviço junto\nContrato de locação de máquina inclui manutenção. Sobre o que incide o ISS?",
+      "verso": "Só sobre o serviço concomitante (a manutenção), não sobre o valor total da locação.\n(ARE 656.709; nota:6484)",
+      "grupo": "ISS × ICMS",
+      "tags": [
+        "direito_tributario",
+        "erros_slot_2011"
+      ]
+    },
+    {
+      "id": 19,
+      "frente": "ISS × ICMS: farmácia de manipulação (Tema 379)\nFarmácia de manipulação: qual imposto no manipulado sob encomenda e qual no produto de prateleira?",
+      "verso": "Sob encomenda → ISS.\nPronto, de prateleira → ICMS.\n(A banca inverte a ordem nas alternativas.)\n(STF, Tema 379; nota:6484)",
+      "grupo": "ISS × ICMS",
+      "tags": [
+        "direito_tributario",
+        "erros_slot_2011"
+      ]
+    }
+  ]
+}

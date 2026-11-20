@@ -23,18 +23,24 @@ for (const f of lista) {
   try {
     const d = JSON.parse(await ad.read(f));
     if (Array.isArray(d.cards) && d.cards.length) {
-      const nome = (d.baralho || f.split("/").pop().replace(/\.json$/, "")).split("::").pop();
-      baralhos.push({ arquivo: f, nome, cards: d.cards });
+      // "baralho": "P2 - Direito Tributário::Erros do slot" -> matéria (título da nota) :: sub-baralho
+      const seg = (d.baralho || f.split("/").pop().replace(/\.json$/, "")).split("::");
+      const bx = { arquivo: f, materia: seg.length > 1 ? seg[0] : "Sem matéria", nome: seg.slice(1).join(" · ") || seg[0], cards: d.cards };
+      for (const c of bx.cards) c._b = bx;
+      baralhos.push(bx);
     }
   } catch (e) { /* json que não é baralho */ }
 }
-let estado = { cards: {}, novos: {}, ultimo: null };
+let estado = { cards: {}, novos: {}, partes: {}, ultimo: null };
 if (await ad.exists(ESTADO)) {
   try { estado = Object.assign(estado, JSON.parse(await ad.read(ESTADO))); }
   catch (e) { new Notice("estado-flashcards.json ilegível: começando do zero"); }
 }
 const salvar = () => ad.write(ESTADO, JSON.stringify(estado, null, 1));
-const chave = (b, c) => b.arquivo.split("/").pop() + "|" + c.frente;
+const chave = c => c._b.arquivo.split("/").pop() + "|" + c.frente;
+const materias = [...new Set(baralhos.map(x => x.materia))].sort((x, y) => x.localeCompare(y, "pt"));
+const doMat = mt => baralhos.filter(x => x.materia === mt);
+const soma = bs => bs.reduce((t, x) => t + x.cards.length, 0);
 
 // ---------- estilo ----------
 const raiz = dv.container;
@@ -46,10 +52,17 @@ css.textContent = `
 .fc-topo{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px}
 .fc-titulo{font-size:1.6em;font-weight:700;letter-spacing:-.01em}
 .fc-titulo small{display:block;font-size:.5em;font-weight:500;color:var(--text-muted);letter-spacing:0;margin-top:2px}
-.fc-sel{padding:6px 10px;border-radius:8px;max-width:340px}
+.fc-sel{padding:6px 10px;border-radius:8px;max-width:300px}
+.fc-sel.mat{font-weight:600}
 .fc-modos{display:inline-flex;background:var(--background-modifier-form-field);border-radius:10px;padding:3px;gap:2px}
 .fc-modos button{background:transparent;box-shadow:none;border:0;border-radius:8px;padding:5px 12px;color:var(--text-muted);cursor:pointer;font-size:.9em}
 .fc-modos button.on{background:var(--background-primary);color:var(--text-normal);box-shadow:0 1px 3px rgba(0,0,0,.12);font-weight:600}
+.fc-partes{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px;align-items:center}
+.fc-partes .rot{font-size:.75em;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text-faint);margin-right:4px}
+.fc-partes button{height:auto;padding:4px 11px;border-radius:999px;font-size:.82em;cursor:pointer;background:var(--background-secondary);color:var(--text-muted);border:1px solid var(--background-modifier-border);box-shadow:none}
+.fc-partes button i{font-style:normal;opacity:.6;margin-left:4px}
+.fc-partes button i.v{color:var(--color-orange);opacity:1;font-weight:700}
+.fc-partes button.on{background:rgba(var(--color-accent-rgb),.15);color:var(--text-normal);border-color:var(--color-accent);font-weight:600}
 .fc-chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
 .fc-chip{display:flex;align-items:baseline;gap:6px;padding:6px 12px;border-radius:999px;font-size:.85em;background:var(--background-secondary);border:1px solid var(--background-modifier-border)}
 .fc-chip b{font-size:1.15em}
@@ -98,13 +111,26 @@ const tit = el("div", topo, "Flashcards", "fc-titulo");
 el("small", tit, "escada do cofre: 1 · 2 · 4 · 7 · 15 · 30 · 60 dias");
 const dir = el("div", topo, null);
 dir.style.cssText = "display:flex;gap:10px;align-items:center;flex-wrap:wrap";
+const selMat = el("select", dir, null, "dropdown fc-sel mat");
+for (const mt of materias) { const o = el("option", selMat, mt + "  ·  " + soma(doMat(mt))); o.value = mt; }
 const sel = el("select", dir, null, "dropdown fc-sel");
-for (const b of baralhos) { const o = el("option", sel, b.nome + "  ·  " + b.cards.length); o.value = b.arquivo; }
-if (estado.ultimo && baralhos.some(b => b.arquivo === estado.ultimo)) sel.value = estado.ultimo;
+function encherBaralhos() {
+  sel.innerHTML = "";
+  const bs = doMat(selMat.value);
+  if (bs.length > 1) { const o = el("option", sel, "Todos os baralhos  ·  " + soma(bs)); o.value = "*"; }
+  for (const x of bs) { const o = el("option", sel, x.nome + "  ·  " + x.cards.length); o.value = x.arquivo; }
+}
+const ult = estado.ultimo;
+const ultMat = ult && typeof ult === "object" ? ult.materia : (baralhos.find(x => x.arquivo === ult) || {}).materia;
+if (materias.includes(ultMat)) selMat.value = ultMat;
+encherBaralhos();
+const ultBar = ult && typeof ult === "object" ? ult.baralho : ult;
+if ([...sel.options].some(o => o.value === ultBar)) sel.value = ultBar;
 const modos = el("div", dir, null, "fc-modos");
 const btAgenda = el("button", modos, "Agenda de hoje");
 const btLivre = el("button", modos, "Treino livre");
 
+const partesBox = el("div", app_, null, "fc-partes");
 const chips = el("div", app_, null, "fc-chips");
 const barra = el("div", app_, null, "fc-barra");
 const barraIn = el("div", barra);
@@ -113,12 +139,44 @@ card.tabIndex = 0;
 const teclas = el("div", app_, null, "fc-teclas");
 teclas.innerHTML = "<kbd>espaço</kbd> vira · <kbd>1</kbd> errei · <kbd>2</kbd> hesitei · <kbd>3</kbd> acertei";
 
-let b, fila, livre, atual, virado, feitos, erros, total, repetidos;
+let b, sel_, fila, livre, atual, virado, feitos, erros, total, repetidos;
+
+// ---------- partes do baralho (campo "grupo" do card) ----------
+// b = baralho escolhido (null quando "Todos os baralhos"); sel_ = baralhos em estudo
+const grupos = bx => bx ? [...new Set(bx.cards.map(c => c.grupo).filter(Boolean))] : [];
+const escolhidas = () => b ? (estado.partes[b.arquivo] || []).filter(g => grupos(b).includes(g)) : [];
+const cardsAtivos = () => {
+  if (!b) return sel_.flatMap(x => x.cards);
+  const e = escolhidas(); return e.length ? b.cards.filter(c => e.includes(c.grupo)) : b.cards;
+};
+
+function desenharPartes() {
+  partesBox.innerHTML = "";
+  const gs = grupos(b);
+  partesBox.style.display = gs.length > 1 ? "" : "none";
+  if (gs.length < 2) return;
+  el("span", partesBox, "Partes", "rot");
+  const e = escolhidas();
+  const botao = (rot, cs, on, clique) => {
+    const bt = el("button", partesBox, rot);
+    const venc = cs.filter(c => { const s = estado.cards[chave(c)]; return s && s.p <= hoje; }).length;
+    el("i", bt, String(cs.length));
+    if (venc) el("i", bt, "· " + venc + " hoje", "v");
+    bt.classList.toggle("on", on);
+    bt.onclick = clique;
+  };
+  botao("Tudo", b.cards, !e.length, () => { estado.partes[b.arquivo] = []; salvar(); montar(livre); });
+  for (const g of gs) botao(g, b.cards.filter(c => c.grupo === g), e.includes(g), () => {
+    const atual_ = escolhidas();
+    estado.partes[b.arquivo] = atual_.includes(g) ? atual_.filter(x => x !== g) : atual_.concat([g]);
+    salvar(); montar(livre);
+  });
+}
 
 function contar() {
   let vencidos = 0, novos = 0, prox = null;
-  for (const c of b.cards) {
-    const s = estado.cards[chave(b, c)];
+  for (const c of cardsAtivos()) {
+    const s = estado.cards[chave(c)];
     if (!s) novos++;
     else if (s.p <= hoje) vencidos++;
     else if (!prox || s.p < prox) prox = s.p;
@@ -127,20 +185,24 @@ function contar() {
 }
 
 function montar(modoLivre) {
-  b = baralhos.find(x => x.arquivo === sel.value);
-  estado.ultimo = b.arquivo;
+  b = sel.value === "*" ? null : baralhos.find(x => x.arquivo === sel.value);
+  sel_ = b ? [b] : doMat(selMat.value);
+  estado.ultimo = { materia: selMat.value, baralho: sel.value };
   livre = modoLivre; feitos = 0; erros = 0; repetidos = new Set();
   btAgenda.classList.toggle("on", !livre); btLivre.classList.toggle("on", livre);
-  if (livre) fila = embaralhar(b.cards.slice());
+  desenharPartes();
+  const ativos = cardsAtivos();
+  if (livre) fila = embaralhar(ativos.slice());
   else {
-    const nh = estado.novos[b.arquivo];
-    const jaNovos = nh && nh.data === hoje ? nh.qtd : 0;
-    const venc = [], novos = [];
-    for (const c of b.cards) {
-      const s = estado.cards[chave(b, c)];
-      if (!s) novos.push(c); else if (s.p <= hoje) venc.push(c);
+    // limite de novos por dia vale para cada baralho
+    const venc = [], novos = [], cota = new Map();
+    for (const x of sel_) { const nh = estado.novos[x.arquivo]; cota.set(x, NOVOS_POR_DIA - (nh && nh.data === hoje ? nh.qtd : 0)); }
+    for (const c of ativos) {
+      const s = estado.cards[chave(c)];
+      if (s) { if (s.p <= hoje) venc.push(c); }
+      else if (cota.get(c._b) > 0) { novos.push(c); cota.set(c._b, cota.get(c._b) - 1); }
     }
-    fila = embaralhar(venc).concat(novos.slice(0, Math.max(0, NOVOS_POR_DIA - jaNovos)));
+    fila = embaralhar(venc).concat(novos);
   }
   total = fila.length;
   mostrar();
@@ -179,6 +241,7 @@ function mostrar() {
     const fim = el("div", card, null, "fc-fim");
     el("div", fim, livre ? "Treino livre concluído" : (feitos ? "Agenda de hoje concluída" : "Nada para revisar hoje"), "grande");
     if (feitos) el("p", fim, (feitos - erros) + " de " + feitos + " certos (" + Math.round(100 * (feitos - erros) / feitos) + "%)");
+    if (escolhidas().length) el("p", fim, "Partes: " + escolhidas().join(", ") + " (clique em Tudo para o baralho inteiro)");
     if (!livre && k.novos) el("p", fim, k.novos + " cards novos entram nos próximos dias (até " + NOVOS_POR_DIA + " por dia)");
     if (k.prox) el("p", fim, "Próxima revisão: " + m(k.prox).format("DD/MM"));
     teclas.style.visibility = "hidden";
@@ -186,12 +249,13 @@ function mostrar() {
   }
   teclas.style.visibility = "visible";
   atual = fila[0]; virado = false;
-  const s = estado.cards[chave(b, atual)];
+  const s = estado.cards[chave(atual)];
   const p = partes(atual.frente);
   const meta = el("div", card, null, "fc-meta");
   if (livre) el("span", meta, "treino livre", "fc-tag livre");
   else if (s) el("span", meta, "revisão · " + rotDias(dias(s.n)), "fc-tag rev");
   else el("span", meta, "novo", "fc-tag novo");
+  if (!b) el("span", meta, atual._b.nome, "fc-tag livre");
   if (p.end) el("span", meta, p.end, "fc-end");
   el("div", card, p.corpo, "fc-frente");
   const acoes = el("div", card, null, "fc-acoes");
@@ -209,7 +273,7 @@ function virar() {
   if (v.ref) el("div", resp, v.ref, "ref");
   card.insertBefore(resp, acoes);
   acoes.innerHTML = "";
-  const s = estado.cards[chave(b, atual)];
+  const s = estado.cards[chave(atual)];
   const agendado = livre || (s && s.u === hoje);
   const prev = agendado ? ["", "", ""] : [rotDias(1), rotDias(dias(s ? s.n : 0)), rotDias(dias(s ? s.n + 1 : 1))];
   const grade = el("div", acoes, null, "fc-notas");
@@ -227,11 +291,11 @@ async function responder(r) {
   feitos++;
   if (r === 1) { erros++; if (!repetidos.has(c)) { repetidos.add(c); fila.push(c); } }
   if (!livre) {
-    const k = chave(b, c);
+    const k = chave(c);
     const s = estado.cards[k];
     if (!s) {
-      const nh = estado.novos[b.arquivo];
-      estado.novos[b.arquivo] = { data: hoje, qtd: (nh && nh.data === hoje ? nh.qtd : 0) + 1 };
+      const nh = estado.novos[c._b.arquivo];
+      estado.novos[c._b.arquivo] = { data: hoje, qtd: (nh && nh.data === hoje ? nh.qtd : 0) + 1 };
     }
     // o card errado volta na mesma sessão: só a primeira resposta do dia agenda
     if (!s || s.u !== hoje) {
@@ -251,6 +315,7 @@ app_.addEventListener("keydown", e => {
   if (e.key === " ") { e.preventDefault(); virar(); }
   else if (["1", "2", "3"].includes(e.key)) { e.preventDefault(); responder(Number(e.key)); }
 });
+selMat.onchange = () => { encherBaralhos(); montar(false); };
 sel.onchange = () => montar(false);
 btAgenda.onclick = () => montar(false);
 btLivre.onclick = () => montar(true);
@@ -258,8 +323,10 @@ montar(false);
 ```
 
 > [!info]- Como funciona
-> - Lê todo baralho `.json` de `Detalhes/Anki/` que tenha a lista `cards` (com `frente` e `verso`); escolha no menu do topo.
+> - Lê todo baralho `.json` de `Detalhes/Anki/` que tenha a lista `cards` (com `frente` e `verso`).
+> - **Matéria → baralho → partes.** O campo `baralho` do JSON é `<título da nota da matéria>::<sub-baralho>` (ex.: `P2 - Direito Tributário::Erros do slot S3 (20/11)`). O primeiro menu escolhe a matéria; o segundo, um baralho dela ou **Todos os baralhos** (aí cada card mostra de qual baralho veio).
 > - **Errei:** o card volta no fim da sessão e de novo amanhã. **Hesitei:** fica no mesmo degrau. **Acertei:** sobe um degrau da escada de `PY/espacamento.py` (1, 2, 4, 7, 15, 30, 60 dias). Cada botão mostra quando o card volta.
+> - **Partes:** baralho com o campo `grupo` nos cards mostra uma fileira de partes (no de multas: os incisos I a VI, parágrafos e comparações). Marque uma ou várias para estudar só elas; **Tudo** volta ao baralho inteiro. O número laranja é o que vence hoje naquela parte. A escolha fica gravada por baralho.
 > - Cards novos: até **20 por dia** em cada baralho (`NOVOS_POR_DIA` no código).
 > - **Treino livre** passa o baralho inteiro, embaralhado, sem mexer na agenda.
 > - O progresso fica em `Detalhes/Anki/estado-flashcards.json`. A chave de cada card é o texto da frente: se a frente mudar, o card volta como novo.

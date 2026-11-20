@@ -29,44 +29,11 @@
    "h": [
     [
      "2026-11-20",
-     2
-    ]
-   ]
-  },
-  "LTE RS - Multas formais (art. 11 Lei 6537).json|Art. 11, II, a (Lei 6.537/73): qual a multa?\nNão emitir documento fiscal de entrada ou aquisição de mercadorias (salvo se decorrer infração material)": {
-   "n": 0,
-   "p": "2026-11-21",
-   "u": "2026-11-20",
-   "h": [
-    [
-     "2026-11-20",
      1
     ]
    ]
   },
-  "LTE RS - Multas formais (art. 11 Lei 6537).json|Art. 11, II, b (Lei 6.537/73): qual a multa?\nContribuinte que não exibe, no trânsito, todos os documentos necessários à conferência da carga (mesmo que apresente os restantes depois)": {
-   "n": 0,
-   "p": "2026-11-21",
-   "u": "2026-11-20",
-   "h": [
-    [
-     "2026-11-20",
-     2
-    ]
-   ]
-  },
-  "LTE RS - Multas formais (art. 11 Lei 6537).json|Art. 11, II, c (Lei 6.537/73): qual a multa?\nTransportar mercadorias PRÓPRIAS desacompanhadas, no todo ou em parte, da documentação exigida": {
-   "n": 0,
-   "p": "2026-11-21",
-   "u": "2026-11-20",
-   "h": [
-    [
-     "2026-11-20",
-     1
-    ]
-   ]
-  },
-  "LTE RS - Multas formais (art. 11 Lei 6537).json|Art. 11, II, d (Lei 6.537/73): qual a multa?\nNão emitir documento de saída ou de prestação (transporte interestadual/intermunicipal, comunicação) não tributada, isenta ou com tributo já pago": {
+  "Direito Tributário - Erros do slot S3 (20-11).json|Competência tributária: características\nO ente é obrigado a exercer a competência tributária que a CF lhe deu?": {
    "n": 1,
    "p": "2026-11-22",
    "u": "2026-11-20",
@@ -76,156 +43,20 @@
      3
     ]
    ]
-  },
-  "LTE RS - Multas formais (art. 11 Lei 6537).json|Art. 11, II, e (Lei 6.537/73): qual a multa?\nEmitir documento fiscal sem os requisitos exigidos, com emendas, rasuras ou informações incorretas": {
-   "n": 0,
-   "p": "2026-11-21",
-   "u": "2026-11-20",
-   "h": [
-    [
-     "2026-11-20",
-     1
-    ]
-   ]
-  },
-  "LTE RS - Multas formais (art. 11 Lei 6537).json|Art. 11, II, f (Lei 6.537/73): qual a multa?\nPossuir documentos fiscais não utilizados com numeração ou seriação paralela": {
-   "n": 0,
-   "p": "2026-11-21",
-   "u": "2026-11-20",
-   "h": [
-    [
-     "2026-11-20",
-     1
-    ]
-   ]
-  },
-  "LTE RS - Multas formais (art. 11 Lei 6537).json|Art. 11, II, g (Lei 6.537/73): qual a multa?\nPossuir documentos fiscais não utilizados com impressão não autorizada, ou de contribuinte com inscrição baixada ou cancelada": {
-   "n": 0,
-   "p": "2026-11-21",
-   "u": "2026-11-20",
-   "h": [
-    [
-     "2026-11-20",
-     1
-    ]
-   ]
-  },
-  "LTE RS - Multas formais (art. 11 Lei 6537).json|Art. 11, II, h (Lei 6.537/73): qual a multa?\nExtraviar, perder, inutilizar, manter fora do estabelecimento ou não exibir DOCUMENTO fiscal ao Fiscal": {
-   "n": 0,
-   "p": "2026-11-21",
-   "u": "2026-11-20",
-   "h": [
-    [
-     "2026-11-20",
-     1
-    ]
-   ]
-  },
-  "LTE RS - Multas formais (art. 11 Lei 6537).json|Art. 11, II, i (Lei 6.537/73): qual a multa?\nEmitir documento fiscal que não corresponda a efetiva operação de circulação (exceto casos permitidos)": {
-   "n": 0,
-   "p": "2026-11-21",
-   "u": "2026-11-20",
-   "h": [
-    [
-     "2026-11-20",
-     1
-    ]
-   ]
-  },
-  "LTE RS - Multas formais (art. 11 Lei 6537).json|Art. 11, II, j (Lei 6.537/73): qual a multa?\nNão emitir MDF-e ou DAMDFE, ou emiti-los em desacordo com a legislação": {
-   "n": 0,
-   "p": "2026-11-21",
-   "u": "2026-11-20",
-   "h": [
-    [
-     "2026-11-20",
-     1
-    ]
-   ]
-  },
-  "LTE RS - Multas formais (art. 11 Lei 6537).json|Art. 11, II, k (Lei 6.537/73): qual a multa?\nNão encerrar o MDF-e após o fim do percurso": {
-   "n": 0,
-   "p": "2026-11-21",
-   "u": "2026-11-20",
-   "h": [
-    [
-     "2026-11-20",
-     1
-    ]
-   ]
-  },
-  "LTE RS - Multas formais (art. 11 Lei 6537).json|Art. 11, III, a (Lei 6.537/73): qual a multa?\nEscriturar crédito de ICM a que não tem direito, ou não estorná-lo quando obrigado": {
-   "n": 0,
-   "p": "2026-11-21",
-   "u": "2026-11-20",
-   "h": [
-    [
-     "2026-11-20",
-     1
-    ]
-   ]
-  },
-  "LTE RS - Multas formais (art. 11 Lei 6537).json|Art. 11, III, b (Lei 6.537/73): qual a multa?\nOmitir o registro de documento fiscal de ENTRADA ou aquisição de mercadorias": {
-   "n": 0,
-   "p": "2026-11-21",
-   "u": "2026-11-20",
-   "h": [
-    [
-     "2026-11-20",
-     1
-    ]
-   ]
-  },
-  "LTE RS - Multas formais (art. 11 Lei 6537).json|Art. 11, III, c (Lei 6.537/73): qual a multa?\nOmitir o registro de documento de SAÍDA não tributada ou isenta (ou tributada com imposto pago)": {
-   "n": 0,
-   "p": "2026-11-21",
-   "u": "2026-11-20",
-   "h": [
-    [
-     "2026-11-20",
-     1
-    ]
-   ]
-  },
-  "LTE RS - Multas formais (art. 11 Lei 6537).json|Art. 11, III, d, 1 (Lei 6.537/73): qual a multa?\nAtrasar a escrituração do livro Registro de Entradas ou Registro de Saídas": {
-   "n": 0,
-   "p": "2026-11-21",
-   "u": "2026-11-20",
-   "h": [
-    [
-     "2026-11-20",
-     1
-    ]
-   ]
-  },
-  "LTE RS - Multas formais (art. 11 Lei 6537).json|Art. 11, III, d, 2 (Lei 6.537/73): qual a multa?\nAtrasar a escrituração do livro Registro de Inventário": {
-   "n": 0,
-   "p": "2026-11-21",
-   "u": "2026-11-20",
-   "h": [
-    [
-     "2026-11-20",
-     1
-    ]
-   ]
-  },
-  "LTE RS - Multas formais (art. 11 Lei 6537).json|Art. 11, III, d, 3 (Lei 6.537/73): qual a multa?\nAtrasar a escrituração de qualquer outro livro fiscal": {
-   "n": 0,
-   "p": "2026-11-21",
-   "u": "2026-11-20",
-   "h": [
-    [
-     "2026-11-20",
-     1
-    ]
-   ]
   }
  },
  "novos": {
   "Detalhes/Anki/LTE RS - Multas formais (art. 11 Lei 6537).json": {
    "data": "2026-11-20",
-   "qtd": 20
+   "qtd": 3
+  },
+  "Detalhes/Anki/Direito Tributário - Erros do slot S3 (20-11).json": {
+   "data": "2026-11-20",
+   "qtd": 1
   }
  },
- "ultimo": "Detalhes/Anki/LTE RS - Multas formais (art. 11 Lei 6537).json"
+ "partes": {
+  "Detalhes/Anki/LTE RS - Multas formais (art. 11 Lei 6537).json": []
+ },
+ "ultimo": "Detalhes/Anki/Direito Tributário - Erros do slot S3 (20-11).json"
 }

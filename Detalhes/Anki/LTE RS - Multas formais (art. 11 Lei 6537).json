@@ -1,5 +1,5 @@
 {
-  "baralho": "SEFAZ RS::LTE RS::Multas formais (art. 11)",
+  "baralho": "P2 - Legislação Tributária Estadual (RS)::Multas formais (art. 11)",
   "fonte": "Lei 6.537/73, art. 11 (art. 12 revogado pela Lei 8.864/89); texto consolidado em SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md",
   "total": 91,
   "cards": [
@@ -12,7 +12,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "I · Cadastro"
     },
     {
       "id": 2,
@@ -23,7 +24,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "I · Cadastro"
     },
     {
       "id": 3,
@@ -34,7 +36,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "I · Cadastro"
     },
     {
       "id": 4,
@@ -45,7 +48,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "II · Documentos fiscais"
     },
     {
       "id": 5,
@@ -56,7 +60,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "II · Documentos fiscais"
     },
     {
       "id": 6,
@@ -67,7 +72,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "II · Documentos fiscais"
     },
     {
       "id": 7,
@@ -78,7 +84,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "II · Documentos fiscais"
     },
     {
       "id": 8,
@@ -89,7 +96,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "II · Documentos fiscais"
     },
     {
       "id": 9,
@@ -100,7 +108,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "II · Documentos fiscais"
     },
     {
       "id": 10,
@@ -111,7 +120,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "II · Documentos fiscais"
     },
     {
       "id": 11,
@@ -122,7 +132,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "II · Documentos fiscais"
     },
     {
       "id": 12,
@@ -133,7 +144,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "II · Documentos fiscais"
     },
     {
       "id": 13,
@@ -144,7 +156,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "II · Documentos fiscais"
     },
     {
       "id": 14,
@@ -155,7 +168,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "II · Documentos fiscais"
     },
     {
       "id": 15,
@@ -166,7 +180,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "III · Livros fiscais"
     },
     {
       "id": 16,
@@ -177,7 +192,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "III · Livros fiscais"
     },
     {
       "id": 17,
@@ -188,7 +204,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "III · Livros fiscais"
     },
     {
       "id": 18,
@@ -199,7 +216,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "III · Livros fiscais"
     },
     {
       "id": 19,
@@ -210,7 +228,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "III · Livros fiscais"
     },
     {
       "id": 20,
@@ -221,7 +240,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "III · Livros fiscais"
     },
     {
       "id": 21,
@@ -232,7 +252,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "III · Livros fiscais"
     },
     {
       "id": 22,
@@ -243,7 +264,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "III · Livros fiscais"
     },
     {
       "id": 23,
@@ -254,7 +276,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "III · Livros fiscais"
     },
     {
       "id": 24,
@@ -265,7 +288,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "IV · Informações"
     },
     {
       "id": 25,
@@ -276,7 +300,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "IV · Informações"
     },
     {
       "id": 26,
@@ -287,7 +312,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "IV · Informações"
     },
     {
       "id": 27,
@@ -298,7 +324,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "IV · Informações"
     },
     {
       "id": 28,
@@ -309,7 +336,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "IV · Informações"
     },
     {
       "id": 29,
@@ -320,7 +348,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "IV · Informações"
     },
     {
       "id": 30,
@@ -331,7 +360,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "IV · Informações"
     },
     {
       "id": 31,
@@ -342,7 +372,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "IV · Informações"
     },
     {
       "id": 32,
@@ -353,7 +384,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "IV · Informações"
     },
     {
       "id": 33,
@@ -364,7 +396,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "IV · Informações"
     },
     {
       "id": 34,
@@ -375,7 +408,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "IV · Informações"
     },
     {
       "id": 35,
@@ -386,7 +420,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "IV · Informações"
     },
     {
       "id": 36,
@@ -397,7 +432,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "IV · Informações"
     },
     {
       "id": 37,
@@ -408,7 +444,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "IV · Informações"
     },
     {
       "id": 38,
@@ -419,7 +456,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "IV · Informações"
     },
     {
       "id": 39,
@@ -430,7 +468,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "IV · Informações"
     },
     {
       "id": 40,
@@ -441,7 +480,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "IV · Informações"
     },
     {
       "id": 41,
@@ -452,7 +492,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "IV · Informações"
     },
     {
       "id": 42,
@@ -463,7 +504,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "V · Terceiros"
     },
     {
       "id": 43,
@@ -474,7 +516,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "V · Terceiros"
     },
     {
       "id": 44,
@@ -485,7 +528,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "V · Terceiros"
     },
     {
       "id": 45,
@@ -496,7 +540,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "V · Terceiros"
     },
     {
       "id": 46,
@@ -507,7 +552,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "V · Terceiros"
     },
     {
       "id": 47,
@@ -518,7 +564,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "V · Terceiros"
     },
     {
       "id": 48,
@@ -529,7 +576,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "V · Terceiros"
     },
     {
       "id": 49,
@@ -540,7 +588,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "V · Terceiros"
     },
     {
       "frente": "Art. 11, V, i (Lei 6.537/73): qual a multa?\nFornecer a contribuinte máquina registradora para controle fiscal que não preencha os requisitos da legislação",
@@ -551,7 +600,8 @@
         "art11",
         "multa_formal"
       ],
-      "id": 50
+      "id": 50,
+      "grupo": "V · Terceiros"
     },
     {
       "frente": "Art. 11, V, j (Lei 6.537/73): qual a multa?\nCredenciado para intervir em máquina registradora que não cumpre as exigências da legislação",
@@ -562,7 +612,8 @@
         "art11",
         "multa_formal"
       ],
-      "id": 51
+      "id": 51,
+      "grupo": "V · Terceiros"
     },
     {
       "frente": "Art. 11, V, l (Lei 6.537/73): qual a multa?\nCredenciado para intervir em máquina registradora que extravia ou perde dispositivo de segurança",
@@ -573,7 +624,8 @@
         "art11",
         "multa_formal"
       ],
-      "id": 52
+      "id": 52,
+      "grupo": "V · Terceiros"
     },
     {
       "id": 53,
@@ -584,7 +636,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "V · Terceiros"
     },
     {
       "id": 54,
@@ -595,7 +648,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "V · Terceiros"
     },
     {
       "id": 55,
@@ -606,7 +660,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "V · Terceiros"
     },
     {
       "id": 56,
@@ -617,7 +672,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "V · Terceiros"
     },
     {
       "id": 57,
@@ -628,7 +684,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "V · Terceiros"
     },
     {
       "id": 58,
@@ -639,7 +696,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "V · Terceiros"
     },
     {
       "id": 59,
@@ -650,7 +708,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "V · Terceiros"
     },
     {
       "id": 60,
@@ -661,7 +720,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "V · Terceiros"
     },
     {
       "frente": "Art. 11, VI, a (Lei 6.537/73): qual a multa?\nContribuinte que usa máquina registradora como controle fiscal sem autorização da Superintendência (salvo infração material)",
@@ -672,7 +732,8 @@
         "art11",
         "multa_formal"
       ],
-      "id": 61
+      "id": 61,
+      "grupo": "VI · Outras formais"
     },
     {
       "frente": "Art. 11, VI, b (Lei 6.537/73): qual a multa?\nUsar máquina registradora sem o dispositivo de segurança exigido (salvo infração material)",
@@ -683,7 +744,8 @@
         "art11",
         "multa_formal"
       ],
-      "id": 62
+      "id": 62,
+      "grupo": "VI · Outras formais"
     },
     {
       "frente": "Art. 11, VI, c (Lei 6.537/73): qual a multa?\nContribuinte que não informa à Fiscalização a cessação do uso de máquina registradora autorizada",
@@ -694,7 +756,8 @@
         "art11",
         "multa_formal"
       ],
-      "id": 63
+      "id": 63,
+      "grupo": "VI · Outras formais"
     },
     {
       "frente": "Art. 11, VI, d (Lei 6.537/73): qual a multa?\nRomper o dispositivo de segurança de máquina registradora sem autorização do Fiscal ou de agente credenciado",
@@ -705,7 +768,8 @@
         "art11",
         "multa_formal"
       ],
-      "id": 64
+      "id": 64,
+      "grupo": "VI · Outras formais"
     },
     {
       "frente": "Art. 11, VI, e (Lei 6.537/73): qual a multa?\nEmitir Cupom Fiscal, cupom de entrada de vasilhame ou Fita Detalhe fora das exigências (salvo infração material)",
@@ -716,7 +780,8 @@
         "art11",
         "multa_formal"
       ],
-      "id": 65
+      "id": 65,
+      "grupo": "VI · Outras formais"
     },
     {
       "frente": "Art. 11, VI, f (Lei 6.537/73): qual a multa?\nNão comunicar a perda dos totais acumulados na memória da máquina registradora, ou não mantê-la ligada à rede elétrica em caráter permanente",
@@ -727,7 +792,8 @@
         "art11",
         "multa_formal"
       ],
-      "id": 66
+      "id": 66,
+      "grupo": "VI · Outras formais"
     },
     {
       "frente": "Art. 11, VI, g (Lei 6.537/73): qual a multa?\nUsar ou manter, no recinto de atendimento ao público, equipamento que registre ou processe dados das operações sem autorização para integrar o sistema de emissão de documentos fiscais",
@@ -738,7 +804,8 @@
         "art11",
         "multa_formal"
       ],
-      "id": 67
+      "id": 67,
+      "grupo": "VI · Outras formais"
     },
     {
       "frente": "Art. 11, VI, h (Lei 6.537/73): qual a multa?\nNão fixar o cartaz exigido, ou fixá-lo de forma diversa da exigida",
@@ -749,7 +816,8 @@
         "art11",
         "multa_formal"
       ],
-      "id": 68
+      "id": 68,
+      "grupo": "VI · Outras formais"
     },
     {
       "frente": "Art. 11, VI, i (Lei 6.537/73): qual a multa?\nRetirar, ou permitir que se retire, do estabelecimento máquina registradora autorizada como controle fiscal (fora dos casos permitidos)",
@@ -760,7 +828,8 @@
         "art11",
         "multa_formal"
       ],
-      "id": 69
+      "id": 69,
+      "grupo": "VI · Outras formais"
     },
     {
       "frente": "Art. 11, VI, j (Lei 6.537/73): qual a multa?\nNão comunicar o recebimento ou a entrega de máquina registradora vinda de outra UF ou vendida a usuário final no RS, ou prestar informação inverídica",
@@ -771,7 +840,8 @@
         "art11",
         "multa_formal"
       ],
-      "id": 70
+      "id": 70,
+      "grupo": "VI · Outras formais"
     },
     {
       "frente": "Art. 11, VI, l, 1 (Lei 6.537/73): qual a multa?\nMáquina registradora autorizada com a etiqueta adesiva NÃO AFIXADA",
@@ -782,7 +852,8 @@
         "art11",
         "multa_formal"
       ],
-      "id": 71
+      "id": 71,
+      "grupo": "VI · Outras formais"
     },
     {
       "frente": "Art. 11, VI, l, 2 (Lei 6.537/73): qual a multa?\nMáquina registradora autorizada com a etiqueta adesiva RASURADA",
@@ -793,7 +864,8 @@
         "art11",
         "multa_formal"
       ],
-      "id": 72
+      "id": 72,
+      "grupo": "VI · Outras formais"
     },
     {
       "id": 73,
@@ -804,7 +876,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "VI · Outras formais"
     },
     {
       "frente": "Art. 11, VI, m, 1 (Lei 6.537/73): qual a multa?\nExtraviar, perder, inutilizar ou não exibir cupom de máquina registradora emitido para a entrada de vasilhame",
@@ -815,7 +888,8 @@
         "art11",
         "multa_formal"
       ],
-      "id": 74
+      "id": 74,
+      "grupo": "VI · Outras formais"
     },
     {
       "frente": "Art. 11, VI, m, 2 (Lei 6.537/73): qual a multa?\nExtraviar, perder, inutilizar ou não exibir Fita Detalhe de máquina registradora",
@@ -826,7 +900,8 @@
         "art11",
         "multa_formal"
       ],
-      "id": 75
+      "id": 75,
+      "grupo": "VI · Outras formais"
     },
     {
       "frente": "Art. 11, VI, n (Lei 6.537/73): qual a multa?\nInterligar máquinas registradoras entre si ou a computador, sem autorização, quando a homologação não permite (salvo infração material)",
@@ -837,7 +912,8 @@
         "art11",
         "multa_formal"
       ],
-      "id": 76
+      "id": 76,
+      "grupo": "VI · Outras formais"
     },
     {
       "frente": "Art. 11, VI, o (Lei 6.537/73): qual a multa?\nContribuinte obrigado ao equipamento de controle fiscal que não o utiliza",
@@ -848,7 +924,8 @@
         "art11",
         "multa_formal"
       ],
-      "id": 77
+      "id": 77,
+      "grupo": "VI · Outras formais"
     },
     {
       "frente": "Art. 11, VI, p (Lei 6.537/73): qual a multa?\nManter no recinto de atendimento equipamento de comprovante de cartão quando o comprovante deve sair do equipamento de controle fiscal (sem interligação nem autorização)",
@@ -859,7 +936,8 @@
         "art11",
         "multa_formal"
       ],
-      "id": 78
+      "id": 78,
+      "grupo": "VI · Outras formais"
     },
     {
       "id": 79,
@@ -870,7 +948,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "VI · Outras formais"
     },
     {
       "frente": "Art. 11, VI, s (Lei 6.537/73): qual a multa?\nManter em uso programa que permite ao equipamento de controle fiscal não imprimir o registro da operação junto com a captura de cada item",
@@ -881,7 +960,8 @@
         "art11",
         "multa_formal"
       ],
-      "id": 80
+      "id": 80,
+      "grupo": "VI · Outras formais"
     },
     {
       "id": 81,
@@ -892,7 +972,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "VI · Outras formais"
     },
     {
       "id": 82,
@@ -903,7 +984,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "VI · Outras formais"
     },
     {
       "id": 83,
@@ -914,7 +996,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "Parágrafos e art. 12"
     },
     {
       "id": 84,
@@ -925,7 +1008,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "Parágrafos e art. 12"
     },
     {
       "id": 85,
@@ -936,7 +1020,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "Parágrafos e art. 12"
     },
     {
       "id": 86,
@@ -947,7 +1032,8 @@
         "lei6537",
         "art11",
         "multa_formal"
-      ]
+      ],
+      "grupo": "Parágrafos e art. 12"
     },
     {
       "id": 87,
@@ -959,7 +1045,8 @@
         "art11",
         "multa_formal",
         "comparacao"
-      ]
+      ],
+      "grupo": "Comparações"
     },
     {
       "id": 88,
@@ -971,7 +1058,8 @@
         "art11",
         "multa_formal",
         "comparacao"
-      ]
+      ],
+      "grupo": "Comparações"
     },
     {
       "id": 89,
@@ -983,7 +1071,8 @@
         "art11",
         "multa_formal",
         "comparacao"
-      ]
+      ],
+      "grupo": "Comparações"
     },
     {
       "id": 90,
@@ -995,7 +1084,8 @@
         "art11",
         "multa_formal",
         "comparacao"
-      ]
+      ],
+      "grupo": "Comparações"
     },
     {
       "id": 91,
@@ -1007,7 +1097,8 @@
         "art11",
         "multa_formal",
         "comparacao"
-      ]
+      ],
+      "grupo": "Comparações"
     }
   ]
 }
