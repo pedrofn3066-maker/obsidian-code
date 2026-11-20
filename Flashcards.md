@@ -1,5 +1,6 @@
 ---
 tags: [flashcards]
+cssclasses: [flashcards-largo]
 ---
 
 ```dataviewjs
@@ -47,12 +48,14 @@ const raiz = dv.container;
 raiz.innerHTML = "";
 const css = document.createElement("style");
 css.textContent = `
-.fc{max-width:760px;margin:0 auto;font-size:15px}
+/* só nesta nota (cssclasses no frontmatter): passa por cima do comprimento de linha legível */
+.flashcards-largo{--file-line-width:1000px}
+.fc{max-width:960px;margin:0 auto;font-size:15px}
 .fc *{box-sizing:border-box}
 .fc-topo{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px}
 .fc-titulo{font-size:1.6em;font-weight:700;letter-spacing:-.01em}
 .fc-titulo small{display:block;font-size:.5em;font-weight:500;color:var(--text-muted);letter-spacing:0;margin-top:2px}
-.fc-sel{padding:6px 10px;border-radius:8px;max-width:300px}
+.fc-sel{padding:6px 34px 6px 12px;border-radius:8px;max-width:340px}
 .fc-sel.mat{font-weight:600}
 .fc-modos{display:inline-flex;background:var(--background-modifier-form-field);border-radius:10px;padding:3px;gap:2px}
 .fc-modos button{background:transparent;box-shadow:none;border:0;border-radius:8px;padding:5px 12px;color:var(--text-muted);cursor:pointer;font-size:.9em}
