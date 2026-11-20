@@ -1,0 +1,205 @@
+{
+  "baralho": "P2 - Contabilidade Avançada e de Custos::Erros de 18 a 20/11",
+  "fonte": "Erradas/ERRO *.md (entradas de 18 a 20/11) e MATERIAS/P2 - Contabilidade Avançada e de Custos.md",
+  "cards": [
+    {
+      "id": 1,
+      "frente": "Debêntures: custos de transação\nComissões e honorários pagos para emitir debêntures: onde ficam e como vão ao resultado?",
+      "verso": "Reduzem o passivo inicial (custos a amortizar, conta redutora) e vão ao resultado pela TAXA EFETIVA ao longo do prazo.\nNão são despesa imediata, nem apropriação linear ou pela taxa nominal.\n(CPC 08; nota:3220)",
+      "grupo": "Debêntures (CPC 08)",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 2,
+      "frente": "Debêntures: passivo inicial\nValor nominal R$ 10.000.000, vendidas por R$ 10.500.000, custos de colocação R$ 100.000. Qual o passivo líquido inicial?",
+      "verso": "R$ 10.400.000 = 10.000.000 + 500.000 (prêmio soma) − 100.000 (custos subtraem).\n(CPC 08; nota:3220 e lupa :3230-3237)",
+      "grupo": "Debêntures (CPC 08)",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 3,
+      "frente": "Debêntures: despesa do 1º ano\nCaptação de R$ 42.800.000, custos de R$ 416.000, taxa efetiva de 9%, parcela anual de R$ 5.258.951. Qual a base, a despesa e o saldo no fim do ano?",
+      "verso": "Base = 42.800.000 − 416.000 = 42.384.000.\nDespesa = 42.384.000 × 9% = 3.814.560.\nSaldo = 42.384.000 + 3.814.560 − 5.258.951 = 40.939.609.\n(FCC SEFAZ-GO 2026 Q26; nota:3220 e :3240)",
+      "grupo": "Debêntures (CPC 08)",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 4,
+      "frente": "Debêntures: prêmio na emissão\nOnde fica o prêmio recebido na emissão de debêntures?",
+      "verso": "No passivo (prêmio a apropriar), indo ao resultado pela taxa efetiva e reduzindo a despesa financeira.\nReserva de capital de prêmio é a regra antiga, extinta pela Lei 11.638/07 e pelo CPC 08.\n(CPC 08 (R1), item 14; nota:3210)",
+      "grupo": "Debêntures (CPC 08)",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 5,
+      "frente": "Debêntures: deságio\nDebêntures emitidas com deságio: como se contabiliza e como fica a despesa?",
+      "verso": "Deságio é conta redutora do passivo; a despesa pela taxa efetiva supera os juros nominais.\n(CPC 08 (R1); nota:3217)",
+      "grupo": "Debêntures (CPC 08)",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 6,
+      "frente": "Debêntures perpétuas\nDebênture sem vencimento fixado: quando o resgate fica exigível?",
+      "verso": "Só se a companhia deixar de pagar os juros, se for dissolvida ou nas condições da escritura.\nO debenturista não pode resgatar quando quiser.\n(Lei 6.404/76, art. 55, § 4º; nota:3202)",
+      "grupo": "Debêntures (CPC 08)",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 7,
+      "frente": "Debêntures: séries\nO que as debêntures da mesma série têm em comum?",
+      "verso": "Igual valor nominal e os mesmos direitos. Valores diferentes só entre séries, nunca dentro da mesma.\n(Lei 6.404/76, art. 53, parágrafo único)",
+      "grupo": "Debêntures (CPC 08)",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 8,
+      "frente": "CPC 26: tributo diferido\nAtivo fiscal diferido que se realiza em 8 meses: circulante ou não circulante?",
+      "verso": "Sempre NÃO CIRCULANTE, qualquer que seja o prazo (exceção à regra dos 12 meses).\nTambém não se desconta a valor presente (CPC 32).\n(CPC 26, item 56; nota:6047)",
+      "grupo": "Balanço (CPC 26)",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 9,
+      "frente": "CPC 26: covenant violado e waiver\nCovenant violado em 30/11/X1 (dívida exigível à vista). O banco dá carência em 20/01/X2, antes da autorização das demonstrações. Classificação em 31/12/X1?",
+      "verso": "Passivo CIRCULANTE. O waiver só mantém no não circulante se obtido ATÉ A DATA DO BALANÇO (e por 12 meses ou mais).\nObtido depois é evento subsequente sem ajuste: só se divulga.\n(CPC 26, itens 74 a 76; nota:6062-6071)",
+      "grupo": "Balanço (CPC 26)",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 10,
+      "frente": "CPC 26: compensação\nApresentar Clientes líquido da PECLD (ou o imobilizado líquido de depreciação ou impairment) é compensação vedada?",
+      "verso": "Não. Retificadora mede o próprio ativo: é mensuração, não compensação.\nCompensação é misturar itens diferentes (ativo com passivo, receita com despesa).\n(CPC 26, item 33; nota:6009)",
+      "grupo": "Balanço (CPC 26)",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 11,
+      "frente": "CPC 26: DRA\nA DRA está na Lei 6.404/76? Pode ir dentro da DMPL?",
+      "verso": "Não está na lei: é exigência do CPC 26. No Brasil é obrigatória e AUTÔNOMA, separada da DRE e da DMPL.\n(CPC 26; nota:5952 e :5982)",
+      "grupo": "Balanço (CPC 26)",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 12,
+      "frente": "CPC 26: terceiro balanço\nDemonstrações de 31/12/X2 com aplicação retrospectiva material no início do comparativo. Quais balanços?",
+      "verso": "31/12/X2, 31/12/X1 e 01/01/X1 (início do período comparativo mais antigo).\n(CPC 26, item 40A; nota:6017-6021)",
+      "grupo": "Balanço (CPC 26)",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 13,
+      "frente": "Ativo circulante: disponibilidades\nSaldo em banco em liquidação extrajudicial, com liberação depois do fim do exercício seguinte: onde vai?",
+      "verso": "Ativo realizável a longo prazo. Deixa de ser disponibilidade (sem liquidez imediata).\n(nota:6253)",
+      "grupo": "Balanço (CPC 26)",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 14,
+      "frente": "Bases de mensuração\nAtivo negociado por R$ 100; vender custaria R$ 3 de corretagem e comprar, R$ 2. Qual o valor justo?",
+      "verso": "R$ 100: preço de saída entre participantes do mercado, sem somar nem subtrair custos de transação.\n(CPC 00 (R2), itens 6.12 a 6.19, c/c CPC 46; nota:432-445)",
+      "grupo": "Estrutura Conceitual",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 15,
+      "frente": "Bases de mensuração\nCompare custo histórico, custo corrente, valor justo e valor em uso: entrada ou saída, e custos de transação?",
+      "verso": "Custo histórico e custo corrente: ENTRADA, somam os custos.\nValor justo: SAÍDA, premissas do mercado, nem soma nem subtrai.\nValor em uso / de cumprimento: saída, premissas da entidade.\n(CPC 00 (R2), itens 6.12 a 6.22; nota:432)",
+      "grupo": "Estrutura Conceitual",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 16,
+      "frente": "Características de melhoria\n'Usar os mesmos métodos para os mesmos itens, entre períodos ou entre entidades' é comparabilidade ou consistência?",
+      "verso": "Consistência (o meio). Comparabilidade é o objetivo: identificar semelhanças e diferenças.\n(CPC 00 (R2), item 2.26; nota:310)",
+      "grupo": "Estrutura Conceitual",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 17,
+      "frente": "Reconhecimento: matching\nA confrontação de receitas e despesas (matching) justifica reconhecer um ativo para diferir um gasto?",
+      "verso": "Não. Ela decorre do reconhecimento das mudanças em ativos e passivos; não é objetivo autônomo nem cria ativo que não atenda à definição.\n(CPC 00 (R2), item 5.5; nota:418)",
+      "grupo": "Estrutura Conceitual",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 18,
+      "frente": "Risco sacado (forfait / confirming)\nNo risco sacado, como a compradora contabiliza a dívida?",
+      "verso": "Baixa Fornecedores e reconhece Financiamentos (risco sacado), com encargos a transcorrer apropriados como despesa financeira.\nManter em Fornecedores esconde dívida bancária (caso Americanas).\n(nota:3088-3096)",
+      "grupo": "Passivos e câmbio",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 19,
+      "frente": "Variação cambial (CPC 02)\nDívida de US$ 20.000 registrada a R$ 5,00; no balanço a taxa é R$ 4,80. O que se faz?",
+      "verso": "Ajusta para R$ 96.000 e reconhece RECEITA FINANCEIRA de R$ 4.000 no resultado.\nAjuste acumulado de conversão (PL) é só para investimento no exterior.\n(CPC 02; Lei 6.404/76, art. 184, II; nota:3105 e :5032)",
+      "grupo": "Passivos e câmbio",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 20,
+      "frente": "Impairment: contrapartida\nContábil de R$ 600.000, recuperável de R$ 500.000. Perda de quanto e contra o quê?",
+      "verso": "R$ 100.000, a débito de despesa (resultado) e a crédito de perdas acumuladas (retificadora).\nSó vai contra o PL se houver reserva de reavaliação do ativo, até o saldo dela.\n(CPC 01; nota:2338 e :2345)",
+      "grupo": "Impairment (CPC 01)",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 21,
+      "frente": "Impairment: reversão\nQual o limite da reversão de uma perda por impairment?",
+      "verso": "Vale o MENOR de dois tetos: a perda já reconhecida e o valor contábil que o ativo teria sem a perda (depois da depreciação/amortização).\n(CPC 01; nota:2341-2343)",
+      "grupo": "Impairment (CPC 01)",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 22,
+      "frente": "Impairment: reversão (cálculo)\nIntangível de R$ 1.000.000, 10 anos. Ano 1: recuperável 720.000 (perda 180.000). Ano 2: amortiza 80.000 e o recuperável sobe a 900.000. Qual a reversão?",
+      "verso": "R$ 160.000. Saldo = 720.000 − 80.000 = 640.000; sem a perda seria 1.000.000 − 200.000 = 800.000; reversão = 800.000 − 640.000.\n(CPC 01; nota:2341-2343)",
+      "grupo": "Impairment (CPC 01)",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    }
+  ],
+  "total": 22
+}

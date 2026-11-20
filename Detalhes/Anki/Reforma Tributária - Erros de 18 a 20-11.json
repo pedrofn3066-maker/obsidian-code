@@ -1,0 +1,25 @@
+{
+  "baralho": "P2 - Reforma Tributária::Erros de 18 a 20/11",
+  "fonte": "Erradas/ERRO *.md (entradas de 18 a 20/11) e MATERIAS/P2 - Reforma Tributária.md",
+  "cards": [
+    {
+      "id": 1,
+      "frente": "ADCT: transição (2026)\nAlíquotas de IBS e CBS em 2026? E em 2027-2028?",
+      "verso": "2026: IBS 0,1% (só estadual) e CBS 0,9%.\n2027-2028: IBS 0,05% estadual + 0,05% municipal.\n(nota:2168 e :2170)",
+      "grupo": "Transição e repartição",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 2,
+      "frente": "Repartição: IPI e Imposto Seletivo\nQuanto do IPI e do IS a União entrega aos Estados e ao DF, e por qual critério?",
+      "verso": "10%, proporcional às EXPORTAÇÕES de produtos industrializados. (29% é da CIDE-combustíveis.)\n(nota:746-747)",
+      "grupo": "Transição e repartição",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    }
+  ],
+  "total": 2
+}

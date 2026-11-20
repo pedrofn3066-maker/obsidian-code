@@ -1,0 +1,16 @@
+{
+  "baralho": "P1 - Direito Administrativo::Erros de 18 a 20/11",
+  "fonte": "Erradas/ERRO *.md (entradas de 18 a 20/11) e MATERIAS/P1 - Direito Administrativo.md",
+  "cards": [
+    {
+      "id": 1,
+      "frente": "LGPD: encarregado\nO encarregado é agente de tratamento? O que o controlador deve fazer quanto a ele?",
+      "verso": "Não: agentes de tratamento são só o controlador e o operador.\nO controlador deve indicá-lo e divulgar sua identidade e contato, preferencialmente no sítio eletrônico.\n(LGPD, arts. 5º, IX, e 41, § 1º; nota:1371 e :1602)",
+      "grupo": "LGPD",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    }
+  ],
+  "total": 1
+}

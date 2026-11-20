@@ -1,0 +1,16 @@
+{
+  "baralho": "P2 - Fluência de Dados CD::Erros de 18 a 20/11",
+  "fonte": "Erradas/ERRO *.md (entradas de 18 a 20/11) e MATERIAS/P2 - Fluência de Dados CD.md",
+  "cards": [
+    {
+      "id": 1,
+      "frente": "Ferramentas de BI\nData Warehouse é ferramenta de dashboard, como o Power BI?",
+      "verso": "Não. DW (e Data Lake) é REPOSITÓRIO; ferramentas de BI e visualização são Power BI, Tableau, Qlik Sense.\n(nota:992 e :1267)",
+      "grupo": "BI",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    }
+  ],
+  "total": 1
+}

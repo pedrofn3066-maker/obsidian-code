@@ -1,0 +1,25 @@
+{
+  "baralho": "P1 - Micro e Finanças Públicas::Erros de 18 a 20/11",
+  "fonte": "Erradas/ERRO *.md (entradas de 18 a 20/11) e MATERIAS/P1 - Micro e Finanças Públicas.md",
+  "cards": [
+    {
+      "id": 1,
+      "frente": "Custo de oportunidade\nPedro pode estudar, fazer freelance ou dormir. Escolhe estudar. Qual o custo de oportunidade?",
+      "verso": "O benefício da MELHOR alternativa não escolhida, uma só (não a soma das renunciadas).\n(nota:35)",
+      "grupo": "Fundamentos",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 2,
+      "frente": "Elasticidade-renda\nA renda caiu e a fatia do orçamento gasta com X aumentou. X é inferior?",
+      "verso": "Não necessariamente: a fatia sobe sempre que ERD < 1, o que vale também para o bem normal necessário.\nQuem separa normal × inferior é só o SINAL da ERD.\n(nota:255)",
+      "grupo": "Fundamentos",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    }
+  ],
+  "total": 2
+}

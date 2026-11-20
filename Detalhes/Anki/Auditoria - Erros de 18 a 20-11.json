@@ -1,0 +1,34 @@
+{
+  "baralho": "P1 - Auditoria::Erros de 18 a 20/11",
+  "fonte": "Erradas/ERRO *.md (entradas de 18 a 20/11) e MATERIAS/P1 - Auditoria.md",
+  "cards": [
+    {
+      "id": 1,
+      "frente": "Decreto 6.022/2007: usuários do SPED\nQuais são os três grupos de usuários do SPED?",
+      "verso": "1) a Receita Federal;\n2) os fiscos de Estados, DF e Municípios, mediante convênio;\n3) órgãos da administração pública FEDERAL direta e indireta com atribuição legal de regulação, normatização, controle e fiscalização.\n(Decreto 6.022/2007, art. 3º; nota:1299-1302)",
+      "grupo": "SPED",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 2,
+      "frente": "ECD e ECF\nTransmitida a ECD, o que ela supre, o que o recibo dispensa e o que não some?",
+      "verso": "Supre a escrituração em papel; o recibo dispensa a autenticação dos livros na Junta.\nNÃO dispensa a guarda dos livros e documentos nos prazos legais.\n(IN RFB 2.003/2021; Decreto 6.022/2007; nota:1707 e :1298)",
+      "grupo": "SPED",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 3,
+      "frente": "Presunção de omissão de receitas\nEmpresa escritura empréstimo bancário que nunca existiu. Qual o efeito no balanço?",
+      "verso": "Passivo FICTÍCIO (registrado e não existe) e caixa superavaliado.\nOculto = existe e não foi registrado; fictício = registrado e não existe.\n(SEFAZ-SP 2025 Q73; nota:907-912 e :989-995)",
+      "grupo": "Omissão de receitas",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    }
+  ],
+  "total": 3
+}

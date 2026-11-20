@@ -1,0 +1,88 @@
+{
+  "baralho": "P2 - Finanças Públicas::Erros de 18 a 20/11",
+  "fonte": "Erradas/ERRO *.md (entradas de 18 a 20/11) e MATERIAS/P2 - Finanças Públicas.md",
+  "cards": [
+    {
+      "id": 1,
+      "frente": "Despesa corrente × de capital\nJuros e amortização da dívida: corrente ou de capital?",
+      "verso": "Juros: despesa CORRENTE (sem contrapartida, reduz o PL).\nAmortização do principal: despesa de CAPITAL (reduz a obrigação).\n(nota:161)",
+      "grupo": "Despesa pública",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 2,
+      "frente": "Despesa de capital (cálculo)\nPessoal 400, juros 100, amortização 300, obras 200. Quanto é despesa de capital?",
+      "verso": "500 = obras (investimentos) 200 + amortização 300. Pessoal e juros são correntes.\n(nota:161)",
+      "grupo": "Despesa pública",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 3,
+      "frente": "Instrumentos contra externalidades\nQue certeza dá cada instrumento: limite de emissão, imposto de Pigou e licenças negociáveis?",
+      "verso": "Limite: certeza do nível de emissão.\nPigou: certeza do custo da redução.\nLicenças negociáveis: teto de emissão garantido, ao menor custo total.\n(nota:111 e :113)",
+      "grupo": "Externalidades",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 4,
+      "frente": "Licenças negociáveis\nO governo quer garantir um teto de emissão e que a redução saia ao menor custo total. Qual instrumento?",
+      "verso": "Licenças negociáveis. (Coase = sem governo; subsídio de Pigou = externalidade positiva.)\n(nota:111)",
+      "grupo": "Externalidades",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 5,
+      "frente": "Função alocativa\nMedida do governo para reduzir externalidade negativa é exercício de qual função?",
+      "verso": "Função ALOCATIVA (qualquer medida contra externalidade).\n(nota:111)",
+      "grupo": "Externalidades",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 6,
+      "frente": "Limite × taxa\nEntre limite de emissão e taxa por unidade, qual dá incentivo contínuo a reduzir? Qual se prefere com boa informação?",
+      "verso": "A taxa (cada unidade a menos é imposto a menos); com boa informação sobre custos e benefícios, prefere-se a taxa.\nCom informação incompleta, o limite (garante o nível).\n(nota:108-109)",
+      "grupo": "Externalidades",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 7,
+      "frente": "Teorema de Coase\nQuais as duas condições de Coase? O titular do direito muda o resultado eficiente?",
+      "verso": "Direitos de propriedade definidos E barganha barata. Com milhares de vítimas a barganha falha e o governo intervém.\nO titular do direito muda só quem paga a quem, não a eficiência.\n(nota:102)",
+      "grupo": "Externalidades",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 8,
+      "frente": "Imposto de Pigou\nO imposto de Pigou distorce como os outros tributos?",
+      "verso": "Não: aumenta a eficiência, porque faz o poluidor pagar o custo social que o preço ignorava.\n(nota:109)",
+      "grupo": "Externalidades",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 9,
+      "frente": "Externalidade negativa: superoferta\nPor que a firma poluidora produz em 'excesso de oferta'?",
+      "verso": "Decide pelo custo privado; como CS > CP, o bem sai barato demais e é produzido acima do ótimo social.\nNão é sobra por falta de comprador.\n(nota:96)",
+      "grupo": "Externalidades",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    }
+  ],
+  "total": 9
+}

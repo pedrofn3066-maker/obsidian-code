@@ -1,0 +1,313 @@
+{
+  "baralho": "P2 - Legislação Tributária Estadual (RS)::Erros de 18 a 20/11",
+  "fonte": "Erradas/ERRO *.md (entradas de 18 a 20/11) e SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md",
+  "cards": [
+    {
+      "id": 1,
+      "frente": "Lei 6.537/73, art. 11, II e III\nSaída isenta: multa por NÃO REGISTRAR o documento e por NÃO EMITIR o documento?",
+      "verso": "Não registrar saída isenta/paga: 10 UPF-RS fixos (III, c).\nNão emitir documento: 10% do valor, mín. 30 UPF-RS (II, d).\n(nota:7863 e :7929)",
+      "grupo": "Lei 6.537/73: multas",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 2,
+      "frente": "Lei 6.537/73, art. 11, III\nMulta por omitir o registro de documento de ENTRADA × de SAÍDA isenta?",
+      "verso": "Entrada: 5% do valor, mín. 5 UPF-RS (III, b).\nSaída isenta ou paga: 10 UPF-RS (III, c).\n(nota:7856 e :7929)",
+      "grupo": "Lei 6.537/73: multas",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 3,
+      "frente": "Lei 6.537/73, art. 11, IV: Simples Nacional\nEmpresa do Simples: multa por não entregar a declaração não anual × a guia informativa não anual?",
+      "verso": "Declaração não anual: 60 UPF-RS por período (IV, i).\nGuia informativa não anual: 30 UPF-RS por guia (IV, c).\n(nota:7870 e :7876)",
+      "grupo": "Lei 6.537/73: multas",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 4,
+      "frente": "Lei 6.537/73, art. 11, IV, i\nDeclaração não anual do Simples com imposto informado a menor: qual a multa?",
+      "verso": "2,5% da diferença, mín. 15 UPF-RS. (Não entregar: 60 UPF-RS; outra informação: 15 UPF-RS.)\n(nota:7876)",
+      "grupo": "Lei 6.537/73: multas",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 5,
+      "frente": "Lei 6.537/73, art. 11, IV, c\nGuia informativa ANUAL não entregue × NÃO ANUAL não entregue?",
+      "verso": "Anual: 1% do valor adicionado, mín. 50 UPF-RS por guia.\nNão anual: 120 UPF-RS por guia (Simples: 30).\n(nota:7870 e :7961)",
+      "grupo": "Lei 6.537/73: multas",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 6,
+      "frente": "Lei 6.537/73, art. 10, § 5º\nA multa em UPF-RS usa a UPF-RS de qual mês?",
+      "verso": "Do mês IMEDIATAMENTE ANTERIOR ao da lavratura do Auto.\n(nota:7827 e :7886)",
+      "grupo": "Lei 6.537/73: multas",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 7,
+      "frente": "Lei 6.537/73, arts. 28 e 45\nPrazo da impugnação e do recurso voluntário?",
+      "verso": "Impugnação: 30 dias da notificação.\nRecurso voluntário (ao TARF, só prova documental): 15 dias da intimação da decisão.\n(nota:8387, :8431 e :8529)",
+      "grupo": "Lei 6.537/73: processo",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 8,
+      "frente": "Lei 6.537/73, arts. 44 a 46\nRecurso voluntário interposto fora do prazo: é recebido?",
+      "verso": "É recebido SEM efeito suspensivo, e o Relator julga a tempestividade.\n(nota:8529)",
+      "grupo": "Lei 6.537/73: processo",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 9,
+      "frente": "Lei 6.537/73, art. 67, parágrafo único\nAuto notificado, sem pagamento nem impugnação: até quando a inscrição automática em Dívida Ativa?",
+      "verso": "Até o 61º dia da notificação. Com impugnação: esgotados os prazos. Parcelamento cancelado: até o 31º dia do cancelamento.\n(nota:8697 e :8724)",
+      "grupo": "Lei 6.537/73: processo",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 10,
+      "frente": "Lei 6.537/73, arts. 67, I, e 69-A\nLançamento julgado improcedente em definitivo: o que acontece com o depósito?",
+      "verso": "É restituído DE OFÍCIO, em até 60 dias, com SELIC. (Conversão em receita é para quem perdeu.)\n(nota:8697 e :8752)",
+      "grupo": "Lei 6.537/73: processo",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 11,
+      "frente": "Lei 6.537/73, art. 77\nConsulta válida: quais os efeitos quanto ao tributo não vencido, ao vencido e à infração formal?",
+      "verso": "Não vencido: prazo suspenso.\nVencido: vale como denúncia espontânea, se pagar em 15 dias da solução.\nInfração meramente formal: punibilidade excluída.\n(nota:8925 e :8945)",
+      "grupo": "Lei 6.537/73: consulta e outros",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 12,
+      "frente": "Lei 6.537/73, arts. 78 e 80\nConsulta formulada depois do início do procedimento fiscal: que efeito tem? Cabe recurso da solução?",
+      "verso": "Nenhum efeito (também a com dados inexatos ou protelatória).\nA solução é irrecorrível (chefia do órgão, em 30 dias).\n(nota:8924-8926 e :8963)",
+      "grupo": "Lei 6.537/73: consulta e outros",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 13,
+      "frente": "Lei 6.537/73, art. 96-A\nTermo de Conformidade Tributária: pode ser coletivo? Que proteção dá?",
+      "verso": "Individual ou coletivo. Na vigência, nenhum procedimento fiscal sobre o objeto contra quem age em estrita consonância com ele.\n(nota:9108)",
+      "grupo": "Lei 6.537/73: consulta e outros",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 14,
+      "frente": "Lei 6.537/73, arts. 92 a 95\nCabe restituição de tributo já objeto de decisão administrativa definitiva? Pedido mal instruído?",
+      "verso": "Não cabe restituição nesse caso.\nMal instruído: intimação com 20 dias para completar, sob pena de arquivamento.\n(nota:9080-9104)",
+      "grupo": "Lei 6.537/73: consulta e outros",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 15,
+      "frente": "Lei 9.298/91, art. 4º\nCrédito abaixo do piso que a PGE não ajuizou: está perdoado?",
+      "verso": "Não. Continua inscrito em Dívida Ativa e é cobrado pela via administrativa.\n(nota:8839)",
+      "grupo": "Dívida ativa e taxas",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 16,
+      "frente": "Lei 9.298/91, art. 3º\nA PGE pode desistir da execução de crédito dentro do piso em que condição?",
+      "verso": "Se não houver embargos, salvo desistência do embargante sem ônus para a Fazenda.\n(O ato conjunto PGE–Sefaz é do prazo de remessa da CDA.)\n(nota:8838)",
+      "grupo": "Dívida ativa e taxas",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 17,
+      "frente": "Lei 8.109/85, art. 3º, § 1º\nComo se prova a isenção de quem tem Certificado de Regularidade do ICMS? E a da microempresa?",
+      "verso": "Certificado de Regularidade: com o próprio certificado.\nMicroempresa e microprodutor rural: documento do órgão estadual.\n(nota:10517-10518)",
+      "grupo": "Dívida ativa e taxas",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 18,
+      "frente": "Lei 8.109/85, art. 4º\nAlvará anual concedido pela 1ª vez no 3º trimestre: quanto paga de taxa?",
+      "verso": "Proporcional aos TRIMESTRES não decorridos.\n(nota:10638 e :10665)",
+      "grupo": "Dívida ativa e taxas",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 19,
+      "frente": "Lei 8.109/85, art. 5º\nPrazos de renovação: alvará anual, Título II, Título VII e mensal?",
+      "verso": "Anual: até 31 de março.\nTítulo II: 120 dias antes do fim da vigência.\nTítulo VII: último dia útil do ano.\nMensal: até o dia 5 do mês.\n(nota:10639 e :10671)",
+      "grupo": "Dívida ativa e taxas",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 20,
+      "frente": "ITCD: Súmulas 112 a 114 do STF\nImposto causa mortis: momento da alíquota, da base de cálculo e da exigência?",
+      "verso": "Alíquota: abertura da sucessão (112).\nBase: valor dos bens na data da avaliação (113).\nExigência: só depois da homologação do cálculo (114).\n(nota:7640, :7645 e :7649)",
+      "grupo": "ITCD",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 21,
+      "frente": "ITCD: progressividade\nO ITCMD pode ser progressivo sem emenda constitucional?",
+      "verso": "Sim (RE 562.045/RS), ao contrário do IPTU.\n(nota:7641)",
+      "grupo": "ITCD",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 22,
+      "frente": "Lei 8.820/89, art. 53\nQual a posição do CTN em relação à lei do ICMS gaúcho?",
+      "verso": "O CTN aplica-se só SUPLETIVA OU SUBSIDIARIAMENTE; a Lei 8.820/89 (e a 6.537/73 no procedimento) é que regula.\n(nota:489 e :542)",
+      "grupo": "ICMS: lei e jurisprudência",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 23,
+      "frente": "STF: ST e antecipação\nVeículo exigido para: ST ao atacadista, ST progressiva e antecipação de pagamento?",
+      "verso": "ST ao atacadista: lei ordinária estadual + decreto (ADI 5.702/RS).\nST progressiva: lei complementar federal (RE 598.677/RS).\nAntecipação: não é benefício fiscal, dispensa LC e convênio (ADI 2.805/RS).\n(nota:5434 e :5500)",
+      "grupo": "ICMS: lei e jurisprudência",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 24,
+      "frente": "Diferimento: natureza\nDiferimento do ICMS é benefício fiscal que exige convênio?",
+      "verso": "Não. Só adia o pagamento de fato gerador já ocorrido; não é isenção nem benefício e dispensa convênio (ADI 2.056).\n(nota:5034 e :5508)",
+      "grupo": "ICMS: lei e jurisprudência",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 25,
+      "frente": "LC 192/2022, art. 6º, § 2º\nIncentivos nos combustíveis de incidência única (inclusive isentas) são concedidos como?",
+      "verso": "Nos termos da LC 24/75 (convênio no CONFAZ).\nO quórum próprio da LC 192 é do convênio das alíquotas.\n(nota:443 e :454)",
+      "grupo": "ICMS: lei e jurisprudência",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 26,
+      "frente": "RICMS, art. 1º, XXI, NOTA 02\nCalçadista remete amostra ao representante: o que é mostruário?",
+      "verso": "Um pé de cada modelo: em produto de várias unidades, só é mostruário com UMA unidade das partes.\n(nota:669-671)",
+      "grupo": "ICMS: lei e jurisprudência",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 27,
+      "frente": "Lei 8.820/89, art. 24, § 2º\nO Executivo pode condicionar o prazo de pagamento do ICMS a garantia?",
+      "verso": "Não. A Lei 11.458/00 trocou 'poderá' por 'não poderá'.\n(nota:2891 e :2952)",
+      "grupo": "ICMS: obrigação principal",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 28,
+      "frente": "Lei 8.820/89, art. 21, § 3º\nSaldo credor do período: transfere-se? É atualizado?",
+      "verso": "Transfere-se ao período seguinte; a atualização monetária só valeu até 1º/1/2010 (depois, vedada).\n(nota:2889 e :2934)",
+      "grupo": "ICMS: obrigação principal",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 29,
+      "frente": "Lei 8.820/89, art. 16\nImposto destacado a maior em documento idôneo dá crédito? Veículo de transporte pessoal?",
+      "verso": "Destacado a maior: não dá crédito, mesmo com documento idôneo.\nVeículo de transporte pessoal: presume-se alheio à atividade (salvo prova em contrário).\n(nota:2332 e :2441)",
+      "grupo": "ICMS: obrigação principal",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 30,
+      "frente": "Lei 8.820/89, art. 15, § 8º\nCrédito de bem do ativo permanente que entra em março: como se apropria?",
+      "verso": "1/48 por mês, com a primeira fração em MARÇO, mês da entrada.\n(nota:2330 e :2400)",
+      "grupo": "ICMS: obrigação principal",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 31,
+      "frente": "Lei 8.820/89, arts. 25 e 31\nDiferimento do art. 25 × do art. 31: quem paga depois?",
+      "verso": "Art. 25 (sem transferência): o próprio contribuinte (ex.: energia importada da Argentina).\nArt. 31 (com transferência, Apêndice II, Seção I, dentro do RS): o destinatário ou o tomador.\n(nota:3122-3124, :3132 e :3152)",
+      "grupo": "ICMS: obrigação principal",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 32,
+      "frente": "Lei 8.820/89, art. 31\nA entrada em estabelecimento de microempresa encerra o diferimento? E a saída a contribuinte eventual?",
+      "verso": "Microempresa: sim, é hipótese de etapa posterior.\nContribuinte eventual (ou não inscrito): o diferimento não ocorre.\n(nota:3126, :3162 e :3180)",
+      "grupo": "ICMS: obrigação principal",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 33,
+      "frente": "Lei 8.820/89, art. 31, § 8º\nDiferimento parcial: qual o piso do valor a pagar?",
+      "verso": "4% (era 12% na redação de 2009). Pode haver diferimento parcial em mercadoria sujeita à ST.\n(nota:3128 e :3232)",
+      "grupo": "ICMS: obrigação principal",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    },
+    {
+      "id": 34,
+      "frente": "Lei 8.820/89, arts. 33 e 37\nPreço ao consumidor final acima da base da ST × abaixo: consequência?",
+      "verso": "Acima: o substituído responde pela diferença (complementa).\nAbaixo: restituição, na forma do Executivo.\n(nota:3474 e :3478)",
+      "grupo": "ICMS: obrigação principal",
+      "tags": [
+        "erros_18a20_11"
+      ]
+    }
+  ],
+  "total": 34
+}
