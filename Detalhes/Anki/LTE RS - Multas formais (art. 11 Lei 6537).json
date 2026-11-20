@@ -1,0 +1,1013 @@
+{
+  "baralho": "SEFAZ RS::LTE RS::Multas formais (art. 11)",
+  "fonte": "Lei 6.537/73, art. 11 (art. 12 revogado pela Lei 8.864/89); texto consolidado em SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md",
+  "total": 91,
+  "cards": [
+    {
+      "id": 1,
+      "frente": "Art. 11, I, a (Lei 6.537/73): qual a multa?\nOperar o estabelecimento sem inscrição no CGC/TE",
+      "verso": "10% do valor das mercadorias entradas no período, não inferior a 50 UPF-RS\n(art. 11, I, a)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 2,
+      "frente": "Art. 11, I, b (Lei 6.537/73): qual a multa?\nOmitir informação ou prestar informação inverídica ao se inscrever ou ao requerer alteração no CGC/TE",
+      "verso": "50 UPF-RS\n(art. 11, I, b)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 3,
+      "frente": "Art. 11, I, c (Lei 6.537/73): qual a multa?\nNão comunicar modificação nos dados cadastrais (inclusive alteração de sede ou encerramento das atividades)",
+      "verso": "50 UPF-RS\n(art. 11, I, c)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 4,
+      "frente": "Art. 11, II, a (Lei 6.537/73): qual a multa?\nNão emitir documento fiscal de entrada ou aquisição de mercadorias (salvo se decorrer infração material)",
+      "verso": "10% do valor das mercadorias, não inferior a 5 UPF-RS\n(art. 11, II, a)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 5,
+      "frente": "Art. 11, II, b (Lei 6.537/73): qual a multa?\nContribuinte que não exibe, no trânsito, todos os documentos necessários à conferência da carga (mesmo que apresente os restantes depois)",
+      "verso": "5% do valor das mercadorias descritas nos documentos não exibidos desde logo, não inferior a 5 UPF-RS\n(art. 11, II, b)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 6,
+      "frente": "Art. 11, II, c (Lei 6.537/73): qual a multa?\nTransportar mercadorias PRÓPRIAS desacompanhadas, no todo ou em parte, da documentação exigida",
+      "verso": "10% do valor das mercadorias, não inferior a 5 UPF-RS\n(art. 11, II, c)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 7,
+      "frente": "Art. 11, II, d (Lei 6.537/73): qual a multa?\nNão emitir documento de saída ou de prestação (transporte interestadual/intermunicipal, comunicação) não tributada, isenta ou com tributo já pago",
+      "verso": "10% do valor das mercadorias ou do preço do serviço, não inferior a 30 UPF-RS\n(art. 11, II, d)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 8,
+      "frente": "Art. 11, II, e (Lei 6.537/73): qual a multa?\nEmitir documento fiscal sem os requisitos exigidos, com emendas, rasuras ou informações incorretas",
+      "verso": "5% do valor das mercadorias ou dos serviços, não inferior a 5 UPF-RS\n(art. 11, II, e)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 9,
+      "frente": "Art. 11, II, f (Lei 6.537/73): qual a multa?\nPossuir documentos fiscais não utilizados com numeração ou seriação paralela",
+      "verso": "Não inferior a 250 UPF-RS, de 1 UPF-RS por documento\n(art. 11, II, f)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 10,
+      "frente": "Art. 11, II, g (Lei 6.537/73): qual a multa?\nPossuir documentos fiscais não utilizados com impressão não autorizada, ou de contribuinte com inscrição baixada ou cancelada",
+      "verso": "Não inferior a 250 UPF-RS, de 1 UPF-RS por documento\n(art. 11, II, g)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 11,
+      "frente": "Art. 11, II, h (Lei 6.537/73): qual a multa?\nExtraviar, perder, inutilizar, manter fora do estabelecimento ou não exibir DOCUMENTO fiscal ao Fiscal",
+      "verso": "Não inferior a 150 UPF-RS, de 0,5 UPF-RS por documento\n(art. 11, II, h)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 12,
+      "frente": "Art. 11, II, i (Lei 6.537/73): qual a multa?\nEmitir documento fiscal que não corresponda a efetiva operação de circulação (exceto casos permitidos)",
+      "verso": "20% do valor das mercadorias consignado no documento, não inferior a 10 UPF-RS\n(art. 11, II, i)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 13,
+      "frente": "Art. 11, II, j (Lei 6.537/73): qual a multa?\nNão emitir MDF-e ou DAMDFE, ou emiti-los em desacordo com a legislação",
+      "verso": "10% do valor das mercadorias ou do preço do serviço, não inferior a 30 UPF-RS\n(art. 11, II, j)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 14,
+      "frente": "Art. 11, II, k (Lei 6.537/73): qual a multa?\nNão encerrar o MDF-e após o fim do percurso",
+      "verso": "5% do valor das mercadorias ou do preço do serviço, não inferior a 5 UPF-RS, por evento não realizado\n(art. 11, II, k)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 15,
+      "frente": "Art. 11, III, a (Lei 6.537/73): qual a multa?\nEscriturar crédito de ICM a que não tem direito, ou não estorná-lo quando obrigado",
+      "verso": "30% do crédito indevido, não inferior a 5 UPF-RS\n(art. 11, III, a)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 16,
+      "frente": "Art. 11, III, b (Lei 6.537/73): qual a multa?\nOmitir o registro de documento fiscal de ENTRADA ou aquisição de mercadorias",
+      "verso": "5% do valor das mercadorias, não inferior a 5 UPF-RS\n(art. 11, III, b)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 17,
+      "frente": "Art. 11, III, c (Lei 6.537/73): qual a multa?\nOmitir o registro de documento de SAÍDA não tributada ou isenta (ou tributada com imposto pago)",
+      "verso": "10 UPF-RS (valor fixo)\n(art. 11, III, c)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 18,
+      "frente": "Art. 11, III, d, 1 (Lei 6.537/73): qual a multa?\nAtrasar a escrituração do livro Registro de Entradas ou Registro de Saídas",
+      "verso": "1% do valor das operações não escrituradas, não inferior a 5 UPF-RS\n(art. 11, III, d, 1)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 19,
+      "frente": "Art. 11, III, d, 2 (Lei 6.537/73): qual a multa?\nAtrasar a escrituração do livro Registro de Inventário",
+      "verso": "15 UPF-RS por inventário\n(art. 11, III, d, 2)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 20,
+      "frente": "Art. 11, III, d, 3 (Lei 6.537/73): qual a multa?\nAtrasar a escrituração de qualquer outro livro fiscal",
+      "verso": "5 UPF-RS\n(art. 11, III, d, 3)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 21,
+      "frente": "Art. 11, III, e (Lei 6.537/73): qual a multa?\nEscriturar livro fiscal de forma diversa da estabelecida",
+      "verso": "5 UPF-RS\n(art. 11, III, e)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 22,
+      "frente": "Art. 11, III, f (Lei 6.537/73): qual a multa?\nExtraviar, perder, inutilizar ou não exibir LIVRO fiscal ao Fiscal",
+      "verso": "Registro de Inventário: 50 UPF-RS por inventário não apresentado; demais livros: 50 UPF-RS por mês ou fração de escrituração não apresentada\n(art. 11, III, f)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 23,
+      "frente": "Art. 11, III, g (Lei 6.537/73): qual a multa?\nEscriturar crédito de ICM recebido por transferência, sem pagamento pelo transferente e com conluio",
+      "verso": "120% do crédito escriturado, não inferior a 250 UPF-RS\n(art. 11, III, g)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 24,
+      "frente": "Art. 11, IV, a, 1 (Lei 6.537/73): qual a multa?\nOmissão ou incorreção em guia informativa do ICMS que resulte em saldo devedor menor que o devido",
+      "verso": "5% sobre a diferença informada a menor, não inferior a 30 UPF-RS\n(art. 11, IV, a, 1)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 25,
+      "frente": "Art. 11, IV, a, 2 (Lei 6.537/73): qual a multa?\nOmissão ou incorreção em guia informativa ANUAL que resulte em valor adicionado menor que o efetivo",
+      "verso": "1% sobre o valor adicionado informado a menor, não inferior a 30 UPF-RS\n(art. 11, IV, a, 2)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 26,
+      "frente": "Art. 11, IV, a, 3 (Lei 6.537/73): qual a multa?\nQualquer outra omissão ou incorreção em guia informativa do ICMS",
+      "verso": "30 UPF-RS, exceto se na mesma guia já ocorreu a infração do item 1 ou 2\n(art. 11, IV, a, 3)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 27,
+      "frente": "Art. 11, IV, b (Lei 6.537/73): qual a multa?\nOmitir ou prestar informação incorreta em guia de arrecadação (GA)",
+      "verso": "20 UPF-RS\n(art. 11, IV, b)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 28,
+      "frente": "Art. 11, IV, c, 1 (Lei 6.537/73): qual a multa?\nNão entregar guia informativa NÃO anual do ICMS (contribuinte fora do Simples Nacional)",
+      "verso": "120 UPF-RS por guia\n(art. 11, IV, c, 1)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 29,
+      "frente": "Art. 11, IV, c, 2 (Lei 6.537/73): qual a multa?\nNão entregar guia informativa ANUAL do ICMS",
+      "verso": "1% do valor adicionado no período, não inferior a 50 UPF-RS por guia\n(art. 11, IV, c, 2)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 30,
+      "frente": "Art. 11, IV, c, 3 (Lei 6.537/73): qual a multa?\nNão entregar guia informativa não anual do ICMS devida por optante do SIMPLES NACIONAL",
+      "verso": "30 UPF-RS por guia\n(art. 11, IV, c, 3)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 31,
+      "frente": "Art. 11, IV, c, 4 (Lei 6.537/73): qual a multa?\nNão entregar outros documentos (exceto em meio eletrônico) com informações devidas à Receita Estadual",
+      "verso": "5 UPF-RS por documento, não inferior a 30 UPF-RS\n(art. 11, IV, c, 4)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 32,
+      "frente": "Art. 11, IV, d (Lei 6.537/73): qual a multa?\nNão cumprir intimação lavrada por Fiscal de Tributos Estaduais",
+      "verso": "300 UPF-RS\n(art. 11, IV, d)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 33,
+      "frente": "Art. 11, IV, e, 1 (Lei 6.537/73): qual a multa?\nInformações em meio eletrônico fornecidas em padrão diferente do exigido",
+      "verso": "0,5% do valor das operações ou prestações, não inferior a 60 UPF-RS por período de apuração\n(art. 11, IV, e, 1)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 34,
+      "frente": "Art. 11, IV, e, 2 (Lei 6.537/73): qual a multa?\nNão entregar arquivos eletrônicos, ou omitir/prestar informações incorretas neles (sem infração específica em outra alínea)",
+      "verso": "1% do valor das operações ou prestações, não inferior a 120 UPF-RS por período de apuração\n(art. 11, IV, e, 2)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 35,
+      "frente": "Art. 11, IV, f (Lei 6.537/73): qual a multa?\nContribuinte que não presta outras informações devidas ou embaraça a ação fiscal",
+      "verso": "120 UPF-RS\n(art. 11, IV, f)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 36,
+      "frente": "Art. 11, IV, g (Lei 6.537/73): qual a multa?\nContribuinte que omite ou informa errado, resultando base de cálculo do ITCD inferior à real",
+      "verso": "100 UPF-RS\n(art. 11, IV, g)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 37,
+      "frente": "Art. 11, IV, h, 1 (Lei 6.537/73): qual a multa?\nEFD: não entregar os arquivos na forma ou no prazo",
+      "verso": "120 UPF-RS por período de apuração\n(art. 11, IV, h, 1)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 38,
+      "frente": "Art. 11, IV, h, 2 (Lei 6.537/73): qual a multa?\nEFD: omitir informações ou prestar informações incorretas",
+      "verso": "1% do valor das operações ou prestações, não inferior a 120 UPF-RS\n(art. 11, IV, h, 2)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 39,
+      "frente": "Art. 11, IV, i, 1 (Lei 6.537/73): qual a multa?\nDeclaração não anual do Simples Nacional: não entregar os arquivos",
+      "verso": "60 UPF-RS por período de apuração\n(art. 11, IV, i, 1)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 40,
+      "frente": "Art. 11, IV, i, 2 (Lei 6.537/73): qual a multa?\nDeclaração não anual do Simples Nacional: omissão ou erro que resulte em imposto informado a menor",
+      "verso": "2,5% sobre a diferença informada a menor, não inferior a 15 UPF-RS\n(art. 11, IV, i, 2)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 41,
+      "frente": "Art. 11, IV, i, 3 (Lei 6.537/73): qual a multa?\nDeclaração não anual do Simples Nacional: qualquer outra omissão ou incorreção",
+      "verso": "15 UPF-RS\n(art. 11, IV, i, 3)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 42,
+      "frente": "Art. 11, V, a (Lei 6.537/73): qual a multa?\nImprimir ou confeccionar, para terceiros, documentos fiscais sem autorização",
+      "verso": "Não inferior a 350 UPF-RS, de 1 UPF-RS por documento\n(art. 11, V, a)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 43,
+      "frente": "Art. 11, V, b (Lei 6.537/73): qual a multa?\nAdulterar, falsificar ou viciar livro, documento fiscal ou de arrecadação, ou inserir elementos falsos",
+      "verso": "120% do imposto devido, não inferior a 100 UPF-RS; sem imposto devido: 100 UPF-RS\n(art. 11, V, b)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 44,
+      "frente": "Art. 11, V, c (Lei 6.537/73): qual a multa?\nTransportador que entrega a outro destinatário ou endereço sem declarar previamente, por escrito, na repartição do recebedor",
+      "verso": "10% do valor das mercadorias, não inferior a 10 UPF-RS\n(art. 11, V, c)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 45,
+      "frente": "Art. 11, V, d (Lei 6.537/73): qual a multa?\nTransportador que não declara a entrega a comerciantes ambulantes não estabelecidos no RS",
+      "verso": "10% do valor das mercadorias, não inferior a 10 UPF-RS\n(art. 11, V, d)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 46,
+      "frente": "Art. 11, V, e (Lei 6.537/73): qual a multa?\nTRANSPORTADOR que não exibe, no trânsito, todos os documentos para conferência da carga",
+      "verso": "5% do valor das mercadorias dos documentos não exibidos desde logo, não inferior a 5 UPF-RS\n(art. 11, V, e)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 47,
+      "frente": "Art. 11, V, f (Lei 6.537/73): qual a multa?\nTransportar ou depositar mercadorias de TERCEIROS sem a documentação exigida",
+      "verso": "10% do valor das mercadorias, não inferior a 5 UPF-RS\n(art. 11, V, f)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 48,
+      "frente": "Art. 11, V, g (Lei 6.537/73): qual a multa?\nQualquer pessoa (inclusive instituição financeira) que não presta informações devidas ou embaraça a ação fiscal",
+      "verso": "50 UPF-RS\n(art. 11, V, g)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 49,
+      "frente": "Art. 11, V, h (Lei 6.537/73): qual a multa?\nManter livros fiscais de contribuintes em local não autorizado (terceiro)",
+      "verso": "10 UPF-RS por livro\n(art. 11, V, h)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "frente": "Art. 11, V, i (Lei 6.537/73): qual a multa?\nFornecer a contribuinte máquina registradora para controle fiscal que não preencha os requisitos da legislação",
+      "verso": "200 UPF-RS\n(art. 11, V, i)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ],
+      "id": 50
+    },
+    {
+      "frente": "Art. 11, V, j (Lei 6.537/73): qual a multa?\nCredenciado para intervir em máquina registradora que não cumpre as exigências da legislação",
+      "verso": "50 UPF-RS\n(art. 11, V, j)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ],
+      "id": 51
+    },
+    {
+      "frente": "Art. 11, V, l (Lei 6.537/73): qual a multa?\nCredenciado para intervir em máquina registradora que extravia ou perde dispositivo de segurança",
+      "verso": "Não inferior a 250 UPF-RS, de 50 UPF-RS por unidade\n(art. 11, V, l)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ],
+      "id": 52
+    },
+    {
+      "id": 53,
+      "frente": "Art. 11, V, m (Lei 6.537/73): qual a multa?\nFornecer a terceiros dispositivo de segurança para máquina registradora sem cumprir as exigências",
+      "verso": "Não inferior a 350 UPF-RS, de 50 UPF-RS por unidade\n(art. 11, V, m)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 54,
+      "frente": "Art. 11, V, n, o, p (Lei 6.537/73): qual a multa?\nTerceiro (fabricante, credenciado, interventor) que inicializa equipamento de controle fiscal não autorizado, não comunica sua entrega ou o lacra de forma a permitir acesso",
+      "verso": "200 UPF-RS (em \"p\", por equipamento; em \"n\", sem prejuízo do descredenciamento)\n(art. 11, V, n, o, p)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 55,
+      "frente": "Art. 11, V, q (Lei 6.537/73): qual a multa?\nUtilizar, desenvolver ou fornecer programa aplicativo fiscal em desacordo com a legislação",
+      "verso": "100 UPF-RS por infração\n(art. 11, V, q)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 56,
+      "frente": "Art. 11, V, r (Lei 6.537/73): qual a multa?\nAdministradora de shopping center que não entrega informações dos contribuintes do empreendimento",
+      "verso": "100 UPF-RS por contribuinte cujas informações não foram entregues\n(art. 11, V, r)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 57,
+      "frente": "Art. 11, V, s (Lei 6.537/73): qual a multa?\nAdministradora de cartão de crédito ou débito que não entrega as informações das operações",
+      "verso": "1.000 UPF-RS por mês sem entrega\n(art. 11, V, s)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 58,
+      "frente": "Art. 11, V, t (Lei 6.537/73): qual a multa?\nAdministradora de cartão que fornece equipamento de comprovante fora dos requisitos",
+      "verso": "300 UPF-RS por equipamento, por mês em que o contribuinte o mantiver\n(art. 11, V, t)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 59,
+      "frente": "Art. 11, V, u (Lei 6.537/73): qual a multa?\nAdministradora de cartão que não cumpre outras exigências da legislação",
+      "verso": "300 UPF-RS\n(art. 11, V, u)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 60,
+      "frente": "Art. 11, V, v (Lei 6.537/73): qual a multa?\nTERCEIRO que omite ou informa errado, resultando base de cálculo do ITCD inferior à real",
+      "verso": "30 UPF-RS (o contribuinte, no IV, g, paga 100 UPF-RS)\n(art. 11, V, v)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "frente": "Art. 11, VI, a (Lei 6.537/73): qual a multa?\nContribuinte que usa máquina registradora como controle fiscal sem autorização da Superintendência (salvo infração material)",
+      "verso": "10% do valor das mercadorias saídas no período, não inferior a 200 UPF-RS\n(art. 11, VI, a)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ],
+      "id": 61
+    },
+    {
+      "frente": "Art. 11, VI, b (Lei 6.537/73): qual a multa?\nUsar máquina registradora sem o dispositivo de segurança exigido (salvo infração material)",
+      "verso": "50 UPF-RS\n(art. 11, VI, b)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ],
+      "id": 62
+    },
+    {
+      "frente": "Art. 11, VI, c (Lei 6.537/73): qual a multa?\nContribuinte que não informa à Fiscalização a cessação do uso de máquina registradora autorizada",
+      "verso": "10 UPF-RS\n(art. 11, VI, c)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ],
+      "id": 63
+    },
+    {
+      "frente": "Art. 11, VI, d (Lei 6.537/73): qual a multa?\nRomper o dispositivo de segurança de máquina registradora sem autorização do Fiscal ou de agente credenciado",
+      "verso": "50 UPF-RS\n(art. 11, VI, d)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ],
+      "id": 64
+    },
+    {
+      "frente": "Art. 11, VI, e (Lei 6.537/73): qual a multa?\nEmitir Cupom Fiscal, cupom de entrada de vasilhame ou Fita Detalhe fora das exigências (salvo infração material)",
+      "verso": "10 UPF-RS\n(art. 11, VI, e)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ],
+      "id": 65
+    },
+    {
+      "frente": "Art. 11, VI, f (Lei 6.537/73): qual a multa?\nNão comunicar a perda dos totais acumulados na memória da máquina registradora, ou não mantê-la ligada à rede elétrica em caráter permanente",
+      "verso": "100 UPF-RS\n(art. 11, VI, f)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ],
+      "id": 66
+    },
+    {
+      "frente": "Art. 11, VI, g (Lei 6.537/73): qual a multa?\nUsar ou manter, no recinto de atendimento ao público, equipamento que registre ou processe dados das operações sem autorização para integrar o sistema de emissão de documentos fiscais",
+      "verso": "297,7483 UPF-RS por equipamento\n(art. 11, VI, g)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ],
+      "id": 67
+    },
+    {
+      "frente": "Art. 11, VI, h (Lei 6.537/73): qual a multa?\nNão fixar o cartaz exigido, ou fixá-lo de forma diversa da exigida",
+      "verso": "50 UPF-RS por ponto de emissão de documentos fiscais e por caixa\n(art. 11, VI, h)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ],
+      "id": 68
+    },
+    {
+      "frente": "Art. 11, VI, i (Lei 6.537/73): qual a multa?\nRetirar, ou permitir que se retire, do estabelecimento máquina registradora autorizada como controle fiscal (fora dos casos permitidos)",
+      "verso": "150 UPF-RS\n(art. 11, VI, i)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ],
+      "id": 69
+    },
+    {
+      "frente": "Art. 11, VI, j (Lei 6.537/73): qual a multa?\nNão comunicar o recebimento ou a entrega de máquina registradora vinda de outra UF ou vendida a usuário final no RS, ou prestar informação inverídica",
+      "verso": "100 UPF-RS\n(art. 11, VI, j)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ],
+      "id": 70
+    },
+    {
+      "frente": "Art. 11, VI, l, 1 (Lei 6.537/73): qual a multa?\nMáquina registradora autorizada com a etiqueta adesiva NÃO AFIXADA",
+      "verso": "20 UPF-RS\n(art. 11, VI, l, 1)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ],
+      "id": 71
+    },
+    {
+      "frente": "Art. 11, VI, l, 2 (Lei 6.537/73): qual a multa?\nMáquina registradora autorizada com a etiqueta adesiva RASURADA",
+      "verso": "10 UPF-RS\n(art. 11, VI, l, 2)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ],
+      "id": 72
+    },
+    {
+      "id": 73,
+      "frente": "Art. 11, VI, l, 3 (Lei 6.537/73): qual a multa?\nMáquina registradora com etiqueta adesiva afixada em local não visível ao público (menor multa do inciso VI)",
+      "verso": "5 UPF-RS\n(art. 11, VI, l, 3)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "frente": "Art. 11, VI, m, 1 (Lei 6.537/73): qual a multa?\nExtraviar, perder, inutilizar ou não exibir cupom de máquina registradora emitido para a entrada de vasilhame",
+      "verso": "100 UPF-RS\n(art. 11, VI, m, 1)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ],
+      "id": 74
+    },
+    {
+      "frente": "Art. 11, VI, m, 2 (Lei 6.537/73): qual a multa?\nExtraviar, perder, inutilizar ou não exibir Fita Detalhe de máquina registradora",
+      "verso": "50 UPF-RS por bobina ou fração\n(art. 11, VI, m, 2)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ],
+      "id": 75
+    },
+    {
+      "frente": "Art. 11, VI, n (Lei 6.537/73): qual a multa?\nInterligar máquinas registradoras entre si ou a computador, sem autorização, quando a homologação não permite (salvo infração material)",
+      "verso": "200 UPF-RS por equipamento\n(art. 11, VI, n)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ],
+      "id": 76
+    },
+    {
+      "frente": "Art. 11, VI, o (Lei 6.537/73): qual a multa?\nContribuinte obrigado ao equipamento de controle fiscal que não o utiliza",
+      "verso": "1% do valor das operações ou prestações não registradas no equipamento, não inferior a 100 UPF-RS, por período de apuração\n(art. 11, VI, o)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ],
+      "id": 77
+    },
+    {
+      "frente": "Art. 11, VI, p (Lei 6.537/73): qual a multa?\nManter no recinto de atendimento equipamento de comprovante de cartão quando o comprovante deve sair do equipamento de controle fiscal (sem interligação nem autorização)",
+      "verso": "300 UPF-RS por equipamento\n(art. 11, VI, p)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ],
+      "id": 78
+    },
+    {
+      "id": 79,
+      "frente": "Art. 11, VI, q, r (Lei 6.537/73): qual a multa?\nAlterar hardware de equipamento de controle fiscal, ou alterar/zerar totalizador ou contador",
+      "verso": "1.000 UPF-RS por equipamento, aplicável ao contribuinte e ao terceiro responsável\n(art. 11, VI, q, r)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "frente": "Art. 11, VI, s (Lei 6.537/73): qual a multa?\nManter em uso programa que permite ao equipamento de controle fiscal não imprimir o registro da operação junto com a captura de cada item",
+      "verso": "200 UPF-RS por equipamento\n(art. 11, VI, s)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ],
+      "id": 80
+    },
+    {
+      "id": 81,
+      "frente": "Art. 11, VI, t (Lei 6.537/73): qual a multa?\nUsar sistema eletrônico de processamento de dados para emitir documento ou escriturar livro sem prévia comunicação",
+      "verso": "120 UPF-RS por período de apuração de utilização\n(art. 11, VI, t)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 82,
+      "frente": "Art. 11, VI, u (Lei 6.537/73): qual a multa?\nContribuinte que usa ou mantém equipamento de comprovante de cartão fora dos requisitos",
+      "verso": "300 UPF-RS por equipamento, por mês em que for utilizado ou mantido\n(art. 11, VI, u)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 83,
+      "frente": "Art. 11 (Lei 6.537/73): qual UPF-RS se usa para calcular as multas formais?",
+      "verso": "A UPF-RS vigente no mês imediatamente anterior ao da lavratura do auto de lançamento (art. 11, § 2º)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 84,
+      "frente": "Art. 11 (Lei 6.537/73): qual o teto de cada multa formal?",
+      "verso": "Não pode passar de 75 vezes o respectivo valor mínimo, quando previsto (art. 11, § 3º)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 85,
+      "frente": "Art. 11 (Lei 6.537/73): equipamentos emissores de cupom equiparam-se à máquina registradora?",
+      "verso": "Sim, para os efeitos do artigo, exceto quanto ao inciso VI, alínea \"n\" (art. 11, § 1º)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 86,
+      "frente": "Art. 11 (Lei 6.537/73): o art. 12 ainda traz multas formais?",
+      "verso": "Não: o art. 12 está revogado; as infrações formais estão todas no art. 11",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal"
+      ]
+    },
+    {
+      "id": 87,
+      "frente": "Art. 11: transporte sem documentação — mercadoria PRÓPRIA (II, c) × de TERCEIROS (V, f). Qual a multa de cada?",
+      "verso": "As duas: 10% do valor das mercadorias, não inferior a 5 UPF-RS",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal",
+        "comparacao"
+      ]
+    },
+    {
+      "id": 88,
+      "frente": "Art. 11: base de cálculo do ITCD inferior à real — contribuinte (IV, g) × terceiro (V, v)",
+      "verso": "Contribuinte: 100 UPF-RS; terceiro: 30 UPF-RS",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal",
+        "comparacao"
+      ]
+    },
+    {
+      "id": 89,
+      "frente": "Art. 11: embaraço à fiscalização — contribuinte (IV, f) × qualquer pessoa/instituição financeira (V, g)",
+      "verso": "Contribuinte: 120 UPF-RS; qualquer pessoa: 50 UPF-RS",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal",
+        "comparacao"
+      ]
+    },
+    {
+      "id": 90,
+      "frente": "Art. 11: não exibir no trânsito todos os documentos — contribuinte (II, b) × transportador (V, e)",
+      "verso": "Os dois: 5% do valor das mercadorias dos documentos não exibidos desde logo, não inferior a 5 UPF-RS",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal",
+        "comparacao"
+      ]
+    },
+    {
+      "id": 91,
+      "frente": "Art. 11: perder ou não exibir — documento fiscal (II, h) × livro fiscal (III, f)",
+      "verso": "Documento: mín. 150 UPF-RS, de 0,5 UPF-RS por documento. Livro: 50 UPF-RS por inventário (Registro de Inventário) ou por mês ou fração (demais livros)",
+      "tags": [
+        "LTE_RS",
+        "lei6537",
+        "art11",
+        "multa_formal",
+        "comparacao"
+      ]
+    }
+  ]
+}
