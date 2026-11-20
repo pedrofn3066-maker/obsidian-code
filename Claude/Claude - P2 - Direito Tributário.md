@@ -8,6 +8,64 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 20/11
+
+> [!question]- 20/11/2026 · P2 - Direito Tributário · facultativa; LRF só sanciona imposto não instituído (análise enxuta do lote P2 da /slot S3)
+> **Explicação do Tutor:**
+> Competência: ==facultativa== no exercício, mas inalterável, irrenunciável, indelegável. Na LRF, requisito = todos os tributos; ==sanção (transferência voluntária) = só imposto==.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Características e classificação da competência]] — `MATERIAS/P2 - Direito Tributário.md:1088` · LC 101/2000, art. 11
+
+> [!question]- 20/11/2026 · P2 - Direito Tributário · fato gerador só no registro no RGI (análise enxuta do lote P2 da /slot S3)
+> **Explicação do Tutor:**
+> ITBI nasce ==só no registro no RGI==. Promessa quitada, escritura lavrada e registro em títulos e documentos: ainda nada. Lei municipal que antecipe é inconstitucional.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)]] — `MATERIAS/P2 - Direito Tributário.md:6605-6606` · STF, Tema 1.124
+
+> [!question]- 20/11/2026 · P2 - Direito Tributário · só guerra externa; lei ordinária ou MP; pode ser cumulativo (análise enxuta do lote P2 da /slot S3)
+> **Explicação do Tutor:**
+> IEG × residual: residual = ==LC, não cumulativo, FG/BC novos==; IEG = ==lei ordinária ou MP, pode ser cumulativo, só guerra externa==, suprimido em até 5 anos da paz.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Residual | Extraordinário (IEG) |
+> > | --- | --- | --- |
+> > | Veículo | lei complementar | lei ordinária ou MP |
+> > | Cumulatividade | não cumulativo | pode ser cumulativo |
+> > | Hipótese | qualquer tempo | guerra externa (iminência ou caso) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Características e classificação da competência]] — `MATERIAS/P2 - Direito Tributário.md:1104` · CF, art. 154, II; CTN, art. 76
+
+> [!question]- 20/11/2026 · P2 - Direito Tributário · imunidade só até o capital subscrito; excedente paga (análise enxuta do lote P2 da /slot S3)
+> **Explicação do Tutor:**
+> Integralização com imóvel: ==imune só até o capital subscrito==; o excedente em reserva de capital ==paga ITBI== (Tema 796).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)]] — `MATERIAS/P2 - Direito Tributário.md:6609` · STF, Tema 796
+
+> [!question]- 20/11/2026 · P2 - Direito Tributário · IRPJ + CSLL é bis in idem, não bitributação (análise enxuta do lote P2 da /slot S3)
+> **Explicação do Tutor:**
+> ==Mesmo ente → bis in idem (pode)==; ==entes diferentes → bitributação (não pode, salvo IEG)==. IRPJ + CSLL e PIS + COFINS: bis in idem.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Características e classificação da competência]] — `MATERIAS/P2 - Direito Tributário.md:1106`
+
+> [!question]- 20/11/2026 · P2 - Direito Tributário · SV 31: locação de bem móvel fora; serviço junto entra (análise enxuta do lote P2 da /slot S3)
+> **Explicação do Tutor:**
+> SV 31: ==locação de bem móvel não paga ISS==; o ==serviço junto== (concomitante) paga, só ele.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#IPTU, ISS e ITBI: jurisprudência nova]] — `MATERIAS/P2 - Direito Tributário.md:6484-6487` · SV 31; ARE 656.709
+
+> [!question]- 20/11/2026 · P2 - Direito Tributário · manipulado sob encomenda = ISS; prateleira = ICMS (análise enxuta do lote P2 da /slot S3)
+> **Explicação do Tutor:**
+> Farmácia de manipulação: ==encomenda → ISS==, ==prateleira → ICMS==. Mesma lógica do serviço personalizado × mercadoria de massa.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#IPTU, ISS e ITBI: jurisprudência nova]] — `MATERIAS/P2 - Direito Tributário.md:6484` · STF, Tema 379
+
 ### 18/11
 
 > [!question]- 18/11/2026 · P2 - Direito Tributário · novo critério jurídico só para fato gerador posterior (análise enxuta do lote P3 da /slot S3)

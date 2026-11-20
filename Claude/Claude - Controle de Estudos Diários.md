@@ -22,6 +22,32 @@ tags:
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
 >   * **Assunto:** impugnação 30 dias, recurso voluntário 15 dias (lote R2 da /revisao S1).
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** consulta exclui a punibilidade só das infrações formais (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** Certificado de Regularidade: prova com o próprio certificado (reincidência) (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** consulta depois do início da fiscalização não tem efeito (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** crédito abaixo do piso não é perdoado (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** imposto causa mortis só é exigível depois da homologação do cálculo (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** concessão tardia paga proporcional aos trimestres que faltam (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** desistência da execução só sem embargos (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** restituição barrada por decisão administrativa definitiva (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** alíquota é da abertura da sucessão; avaliação é da base (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** alvará mensal renova até o dia 5 (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** Termo de Conformidade pode ser coletivo (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** consulta exclui justamente a punibilidade formal (reincidência) (lote 1 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** consulta depois do início da fiscalização não tem efeito nenhum (reincidência) (lote 1 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
 >   * **Assunto:** custos de transação pela taxa efetiva, não pela nominal (lote R1 da /revisao S1).
 >   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
@@ -38,6 +64,21 @@ tags:
 >   * **Ação:** Salvo em Claude - P1 - Estatística (análise enxuta).
 >   * **Assunto:** não ocorrem ambos é 1 − P(A∩B) (lote R2 da /revisao S1).
 >   * **Ação:** Salvo em Claude - P1 - Estatística (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
+>   * **Assunto:** facultativa; LRF só sanciona imposto não instituído (lote P2 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta).
+>   * **Assunto:** fato gerador só no registro no RGI (lote P2 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta).
+>   * **Assunto:** só guerra externa; lei ordinária ou MP; pode ser cumulativo (lote P2 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+>   * **Assunto:** imunidade só até o capital subscrito; excedente paga (lote P2 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta).
+>   * **Assunto:** IRPJ + CSLL é bis in idem, não bitributação (lote P2 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta).
+>   * **Assunto:** SV 31: locação de bem móvel fora; serviço junto entra (lote P2 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta).
+>   * **Assunto:** manipulado sob encomenda = ISS; prateleira = ICMS (lote P2 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta).
 
 > [!calendar]- 📅 19/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]

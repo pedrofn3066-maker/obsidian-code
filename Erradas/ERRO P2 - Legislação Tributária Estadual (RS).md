@@ -41,7 +41,7 @@ tags:
 
 ### 20/11
 
-> [!calendar]- 📅 20/11/2026 (2 dúvidas · clique para expandir)
+> [!calendar]- 📅 20/11/2026 (15 dúvidas · clique para expandir)
 > > [!question]- 20/11 07:33 · LTE-RS · Treino de multas da Lei 6.537/73 pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — omitir registro de saída isenta é 10 UPF-RS fixos
 > > Na escrita fiscal, o contribuinte deixa de registrar documento fiscal de saída isenta de mercadoria. Pela Lei 6.537/73, a multa correta é:
 > >
@@ -102,6 +102,321 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: processo contencioso, recursos e definitividade]]
 > > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8387, 8431 e 8529 (Lei 6.537/73, arts. 28 e 45)
+>
+> > [!question]- 20/11 10:25 · Legislação Tributária Estadual (RS) · Treino de consulta da Lei 6.537/73 pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — consulta exclui a punibilidade só das infrações formais
+> > Formulada consulta regular, em relação à espécie consultada, ela:
+> >
+> > (A) <mark style="background:#affad1">exclui a punibilidade quanto às infrações meramente formais.</mark>
+> > (B) suspende o prazo de recolhimento dos tributos já vencidos.
+> > (C) exclui toda punibilidade, inclusive pela falta de pagamento.
+> > (D) produz efeitos ainda que formulada depois do início de procedimento fiscal.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">tem solução sujeita a recurso ao TARF.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A consulta protege o consulente, mas pouco: ==exclui a punibilidade só das infrações meramente formais== e <span class="g-cond">suspende o prazo dos tributos não vencidos</span>. A marcada (E) erra porque a solução é ==irrecorrível== (chefia do órgão, 30 dias). B troca não vencidos por vencidos (para o vencido, a consulta vale como denúncia espontânea, se pagar em 15 dias da solução).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Débito | Efeito da consulta |
+> > > | --- | --- |
+> > > | tributo não vencido | prazo suspenso |
+> > > | tributo vencido | denúncia espontânea, se pagar em 15 dias da solução |
+> > > | infração formal | punibilidade excluída |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Recurso ao TARF numa solução de consulta: não existe, ela é irrecorrível.
+> >
+> > > [!quote]- 📜 Texto literal — art. 77, Lei 6.537/73
+> > > I - suspende o curso do prazo de recolhimento dos tributos não vencidos à data em que for formulada; [...] III - exclui a punibilidade do consulente, no que se refere às infrações meramente formais;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: consulta, apreensão, restituição e Termo de Conformidade]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8925` e `:8945` (Lei 6.537/73, art. 77, I e III; art. 80)
+>
+> > [!question]- 20/11 10:25 · Legislação Tributária Estadual (RS) · Treino de isenções da Lei 8.109/85 pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — Certificado de Regularidade: prova com o próprio certificado (reincidência)
+> > Empresa com Certificado de Regularidade do ICMS pede à SEFAZ um serviço necessário à sua atividade mercantil. Quanto à taxa:
+> >
+> > (A) paga integralmente, pois a isenção é só da microempresa.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">é isenta, comprovando por documento do órgão estadual que é microempresa.</mark>
+> > (C) <mark style="background:#affad1">é isenta, comprovando a condição com a apresentação do próprio certificado.</mark>
+> > (D) é isenta, comprovando com Boletim de Ocorrência.
+> > (E) paga metade, mediante requerimento.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Cada isenção tem a sua prova. Quem tem o ==Certificado de Regularidade do ICMS== prova com ==o próprio certificado==. A marcada (B) é a prova da ==microempresa e do microprodutor rural== (<span class="g-cond">documento do órgão estadual</span>). **Reincidência:** é o mesmo erro de 19/11, agora em caso prático.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Isenção | Prova |
+> > > | --- | --- |
+> > > | microempresa e microprodutor rural | documento do órgão estadual |
+> > > | Certificado de Regularidade do ICMS | o próprio certificado |
+> > > | 2ª via da Cédula (roubo) | Boletim de Ocorrência |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência (19/11 e 20/11): a prova da microempresa colada no Certificado de Regularidade.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.109/85: isenções (art. 3º)]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:10518` e `:10517` (Lei 8.109/85, art. 3º, XVII, e § 1º, b e c)
+>
+> > [!question]- 20/11 10:25 · Legislação Tributária Estadual (RS) · Treino de consulta da Lei 6.537/73 pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — consulta depois do início da fiscalização não tem efeito
+> > **Não** produz efeito a consulta:
+> >
+> > (A) escrita, sobre fato concreto de interesse do consulente.
+> > (B) que trata de uma só matéria.
+> > (C) apresentada na repartição local do órgão de fiscalização.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">sobre fato gerador ainda não ocorrido.</mark>
+> > (E) <mark style="background:#affad1">formulada depois do início de procedimento fiscal contra o consulente.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Consulta é para quem pergunta ==antes== de ser fiscalizado. Não têm efeito as consultas com dados inexatos, as ==meramente protelatórias== e as <span class="g-cond">formuladas após o início de procedimento fiscal</span>. A marcada (D) é válida: a lei pede a data do fato gerador ==se já ocorrido==, logo admite consulta sobre fato futuro.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Fato gerador ainda não ocorrido parece motivo de recusa, mas a lei só pede a data dele 'se já ocorrido'.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: consulta, apreensão, restituição e Termo de Conformidade]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8926` e `:8924` (Lei 6.537/73, arts. 75 e 78, III)
+>
+> > [!question]- 20/11 10:25 · Legislação Tributária Estadual (RS) · Treino de cobrança judicial da Dívida Ativa (Lei 9.298/91) pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — crédito abaixo do piso não é perdoado
+> > Crédito que a PGE deixou de ajuizar por estar abaixo do piso:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">fica extinto por remissão.</mark>
+> > (B) <mark style="background:#affad1">continua inscrito em Dívida Ativa e cobrável pela via administrativa.</mark>
+> > (C) torna-se inexigível, embora siga inscrito.
+> > (D) é baixado do sistema de controle no mesmo ato.
+> > (E) gera responsabilidade do servidor se prescrever.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Não ajuizar ==não é perdoar==: a sustação da cobrança judicial <span class="g-cond">não importa inexigibilidade</span>; o crédito ==continua inscrito== e é cobrado pela ==via administrativa==. A marcada (A) chama de remissão o que é só dispensa de ajuizar. C erra porque o crédito segue exigível; E erra porque a prescrição não gera responsabilidade do servidor.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > 'Extinto' ou 'perdoado' para crédito que só não foi ajuizado.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 9.298/91: cobrança judicial da Dívida Ativa]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8839` (Lei 9.298/91, art. 4º; art. 7º na :8846)
+>
+> > [!question]- 20/11 10:25 · Legislação Tributária Estadual (RS) · Treino de ITCD na jurisprudência do STF pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — imposto causa mortis só é exigível depois da homologação do cálculo
+> > Sobre o imposto *causa mortis*, segundo súmulas do STF, assinale a **correta**:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">é exigível antes da homologação do cálculo.</mark>
+> > (B) calcula-se sobre o valor dos bens na data da abertura da sucessão.
+> > (C) <mark style="background:#affad1">não é exigível antes da homologação do cálculo.</mark>
+> > (D) incide sobre os honorários do advogado do inventariante homologados pelo juiz.
+> > (E) não incide no inventário por morte presumida.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > No inventário, o imposto só pode ser cobrado ==depois que o juiz homologa o cálculo== (Súmula 114). A marcada (A) inverte a súmula. Cada súmula tem o seu momento: ==alíquota== da <span class="g-cond">abertura da sucessão</span> (112), ==base== pelo valor <span class="g-cond">na data da avaliação</span> (113), ==exigência== só <span class="g-cond">depois da homologação</span> (114). D e E também invertem (honorários não sofrem incidência; morte presumida sofre).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Súmula | O quê | Momento |
+> > > | --- | --- | --- |
+> > > | 112 | alíquota | abertura da sucessão |
+> > > | 113 | base de cálculo | data da avaliação |
+> > > | 114 | exigência | depois da homologação do cálculo |
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- ITCD: jurisprudência do STF e EC 132 (herdada da antiga nota da Bahia)]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7649`, `:7640`, `:7645` e `:7624` (Súmulas STF 112 a 115 e 331)
+>
+> > [!question]- 20/11 10:25 · Legislação Tributária Estadual (RS) · Treino de renovação e pagamento da Lei 8.109/85 pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — concessão tardia paga proporcional aos trimestres que faltam
+> > Alvará anual concedido pela primeira vez no terceiro trimestre do ano. A taxa:
+> >
+> > (A) é devida integralmente.
+> > (B) é proporcional aos meses já decorridos do ano.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">fica isenta no primeiro ano.</mark>
+> > (D) <mark style="background:#affad1">é proporcional ao número de trimestres não decorridos.</mark>
+> > (E) é devida em dobro.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Quem tira o alvará anual tarde paga só pelo que falta do ano: ==proporcional aos trimestres não decorridos==, quando a concessão inicial vem <span class="g-cond">depois do primeiro trimestre</span>. A marcada (C) inventa uma isenção de primeiro ano que a lei não tem. Só nos itens 1, 2 e 5 do Título VII a proporção é por ==meses== não decorridos.
+> >
+> > > [!quote]- 📜 Texto literal — art. 4º, § 1º, Lei 8.109/85
+> > > Nos casos de concessão inicial após o primeiro trimestre do exercício, a taxa será cobrada proporcionalmente ao número de trimestres não decorridos.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.109/85: renovação, pagamento e mora (arts. 4º a 7º)]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:10638` e `:10665` (Lei 8.109/85, art. 4º, §§ 1º e 2º)
+>
+> > [!question]- 20/11 10:25 · Legislação Tributária Estadual (RS) · Treino de cobrança judicial da Dívida Ativa (Lei 9.298/91) pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — desistência da execução só sem embargos
+> > A PGE pode desistir de execução fiscal de crédito dentro do piso, condicionada:
+> >
+> > (A) <mark style="background:#affad1">à inexistência de embargos à execução, salvo desistência do embargante sem ônus para a Fazenda.</mark>
+> > (B) à existência de embargos à execução.
+> > (C) à concordância expressa do devedor.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">a autorização do Secretário da Fazenda.</mark>
+> > (E) a o crédito estar inscrito há mais de 5 anos.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A PGE pode largar a execução de crédito pequeno, mas ==só se não houver embargos== — com embargos, só se o ==embargante desistir sem ônus para a Fazenda==. A marcada (D) inventa uma autorização do Secretário que a lei não pede (o ato conjunto PGE–Sefaz é do prazo de remessa da CDA, não da desistência).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Contaminação: o ato conjunto PGE e Secretário da Fazenda é do prazo de remessa, não da desistência.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 9.298/91: cobrança judicial da Dívida Ativa]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8838` (Lei 9.298/91, art. 3º e parágrafo único)
+>
+> > [!question]- 20/11 10:25 · Legislação Tributária Estadual (RS) · Treino de restituição da Lei 6.537/73 pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — restituição barrada por decisão administrativa definitiva
+> > Assinale a **correta** sobre o pedido de restituição:
+> >
+> > (A) não se admite para tributo pago antes de 2010.
+> > (B) processo não instruído é arquivado de imediato, sem intimação.
+> > (C) <mark style="background:#affad1">não se admite para tributo cuja exigência já foi objeto de decisão definitiva na esfera administrativa.</mark>
+> > (D) não alcança multa nem juros pagos indevidamente.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">o contribuinte intimado tem 60 dias para completar a instrução.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Se a cobrança já foi discutida e decidida ==em definitivo na esfera administrativa==, não cabe pedir restituição. A marcada (E) erra o prazo: processo mal instruído gera intimação com <span class="g-prazo">20 dias</span> para completar, sob pena de arquivamento. A erra (pagamento antes de 2010 só muda a atualização); D erra (tributo, multa e juros são restituíveis).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: consulta, apreensão, restituição e Termo de Conformidade]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9081`, `:9080` e `:9104` (Lei 6.537/73, arts. 92, 93 e 95)
+>
+> > [!question]- 20/11 10:25 · Legislação Tributária Estadual (RS) · Treino de ITCD na jurisprudência do STF pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — alíquota é da abertura da sucessão; avaliação é da base
+> > Julgue sobre o ITCMD/ITCD:
+> > I. A alíquota é a vigente na data da avaliação dos bens.
+> > II. O imposto causa mortis é calculado sobre o valor dos bens na data da avaliação.
+> > III. O ITCMD pode ser progressivo sem previsão em emenda constitucional.
+> >
+> > Está correto o que se afirma em:
+> >
+> > (A) I, apenas.
+> > (B) II, apenas.
+> > (C) I e II, apenas.
+> > (D) <mark style="background:#affad1">II e III, apenas.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">I, II e III.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > II e III certos; I errado. A ==data da avaliação== serve à ==base de cálculo== (Súmula 113); a ==alíquota== é a vigente <span class="g-cond">ao tempo da abertura da sucessão</span> (Súmula 112). Você marcou E e aceitou o I, que cola o momento da base na alíquota. O III está certo: o STF admitiu ITCMD progressivo sem EC (ao contrário do IPTU).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Súmula | O quê | Momento |
+> > > | --- | --- | --- |
+> > > | 112 | alíquota | abertura da sucessão |
+> > > | 113 | base de cálculo | data da avaliação |
+> > > | 114 | exigência | depois da homologação |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência na alíquota (errou em 19/11): o momento da base (avaliação) levado para a alíquota.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- ITCD: jurisprudência do STF e EC 132 (herdada da antiga nota da Bahia)]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7640`, `:7645` e `:7641` (Súmulas STF 112 e 113; RE 562.045/RS)
+>
+> > [!question]- 20/11 10:25 · Legislação Tributária Estadual (RS) · Treino de renovação e pagamento da Lei 8.109/85 pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — alvará mensal renova até o dia 5
+> > Os alvarás mensais são renovados:
+> >
+> > (A) até 31 de março.
+> > (B) até o último dia útil do mês anterior.
+> > (C) no mínimo 120 dias antes do fim da vigência.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">até o dia 15 do mês a que se referirem.</mark>
+> > (E) <mark style="background:#affad1">até o dia 5 do mês a que se referirem.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O alvará mensal renova ==no próprio mês==, até o <span class="g-prazo">dia 5</span> do mês a que se refere. A marcada (D) troca o dia. As outras são prazos de outros alvarás: 31 de março (anuais, regra geral), 120 dias antes (Título II) e último dia útil do ano (Título VII).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Alvará | Renovação |
+> > > | --- | --- |
+> > > | anual (regra) | até 31 de março |
+> > > | Título II | 120 dias antes do fim da vigência |
+> > > | Título VII | último dia útil do ano |
+> > > | mensal | até o dia 5 do mês |
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.109/85: renovação, pagamento e mora (arts. 4º a 7º)]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:10639` e `:10671` (Lei 8.109/85, art. 5º)
+>
+> > [!question]- 20/11 10:25 · Legislação Tributária Estadual (RS) · Treino de Termo de Conformidade Tributária (Lei 6.537/73) pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — Termo de Conformidade pode ser coletivo
+> > Sobre o Termo de Conformidade Tributária, assinale a **correta**:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">só pode ser celebrado individualmente.</mark>
+> > (B) <mark style="background:#affad1">pode ser coletivo, e durante a vigência nenhum procedimento fiscal sobre o objeto é instaurado contra o participante que agir em estrita consonância com ele.</mark>
+> > (C) dispensa o pagamento dos tributos abrangidos.
+> > (D) é celebrado pela PGE.
+> > (E) dele cabe recurso ao TARF.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O Termo é um acordo da Receita Estadual com o contribuinte sobre como aplicar a lei a um fato concreto. Pode ser <span class="g-cond">individual ou coletivo</span> (setor ou associação, com os participantes identificados). Enquanto vigora, ==nenhum procedimento fiscal sobre o objeto== atinge quem age em estrita consonância com ele — a mesma proteção da solução de consulta.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: consulta, apreensão, restituição e Termo de Conformidade]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9108` (Lei 6.537/73, art. 96-A, §§ 1º e 2º)
+>
+> > [!question]- 20/11 10:39 · Legislação Tributária Estadual (RS) · Treino de consulta da Lei 6.537/73 pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — consulta exclui justamente a punibilidade formal (reincidência)
+> > Uma empresa, sem procedimento fiscal em curso, formula consulta regular sobre um ICMS que vence em 10 dias e sobre a entrega de uma declaração, infração meramente formal. Em relação à espécie consultada, é **correto** afirmar:
+> >
+> > (A) O prazo do ICMS continua correndo; só a penalidade formal fica excluída.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">O prazo do ICMS fica suspenso, mas a penalidade pela infração formal permanece.</mark>
+> > (C) <mark style="background:#affad1">O prazo do ICMS fica suspenso e a punibilidade pela infração meramente formal fica excluída.</mark>
+> > (D) Toda punibilidade fica excluída, inclusive a pela falta de pagamento de imposto já vencido.
+> > (E) O prazo do ICMS fica suspenso e, da solução, cabe recurso ao TARF.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A consulta válida faz as duas coisas: <span class="g-cond">suspende o prazo do tributo não vencido</span> **e** ==exclui a punibilidade das infrações meramente formais==. A marcada (B) acerta a suspensão, mas mantém a multa formal — é exatamente a que a lei perdoa. O limite é o outro: a falta de pagamento não é perdoada (D erra).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência (P1 e lote 1 de 20/11): na P1 marcou recurso ao TARF, aqui manteve a multa formal que a lei exclui.
+> >
+> > > [!quote]- 📜 Texto literal — art. 77, Lei 6.537/73
+> > > I - suspende o curso do prazo de recolhimento dos tributos não vencidos à data em que for formulada; [...] III - exclui a punibilidade do consulente, no que se refere às infrações meramente formais;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: consulta, apreensão, restituição e Termo de Conformidade]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8925` e `:8951` (Lei 6.537/73, art. 77, I e III)
+>
+> > [!question]- 20/11 10:39 · Legislação Tributária Estadual (RS) · Treino de consulta da Lei 6.537/73 pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — consulta depois do início da fiscalização não tem efeito nenhum (reincidência)
+> > O auditor iniciou a fiscalização da empresa X em 3 de março. Em 10 de março, a empresa formulou consulta sobre a matéria fiscalizada. Essa consulta:
+> >
+> > (A) suspende o prazo de recolhimento dos tributos não vencidos.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">exclui a punibilidade quanto às infrações meramente formais.</mark>
+> > (C) impede qualquer ação fiscal enquanto não for solucionada.
+> > (D) vale como denúncia espontânea, se o débito for pago em 15 dias da solução.
+> > (E) <mark style="background:#affad1">não produz os efeitos da consulta, por ter sido formulada após o início do procedimento fiscal.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A ordem dos fatos decide: consulta feita ==depois do início do procedimento fiscal== <span class="g-cond">não produz nenhum dos efeitos</span> da consulta. A marcada (B) dá a ela um efeito (excluir a punibilidade formal) que só a consulta válida tem. A, C e D são os outros efeitos da consulta válida, todos afastados aqui.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Consulta | Efeitos |
+> > > | --- | --- |
+> > > | antes do procedimento, dados corretos, não protelatória | suspende prazo, exclui multa formal, denúncia espontânea do vencido |
+> > > | depois do início do procedimento | nenhum |
+> > > | dados inexatos ou protelatória | nenhum |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência (P1 e lote 1 de 20/11): aplica um efeito da consulta válida à consulta tardia.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: consulta, apreensão, restituição e Termo de Conformidade]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8926` e `:8963` (Lei 6.537/73, art. 78, III)
 
 ### 19/11
 

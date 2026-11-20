@@ -37,6 +37,140 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: processo contencioso, recursos e definitividade]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8387, 8431 e 8529 (Lei 6.537/73, arts. 28 e 45)
 
+> [!question]- 20/11/2026 · P2 - Legislação Tributária Estadual (RS) · consulta exclui a punibilidade só das infrações formais (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Consulta: ==suspende o prazo do tributo não vencido==, vira ==denúncia espontânea== do vencido (pague em 15 dias da solução) e ==exclui só a punibilidade das infrações formais==. A solução é da chefia, ==irrecorrível==, em 30 dias.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Débito | Efeito da consulta |
+> > | --- | --- |
+> > | tributo não vencido | prazo suspenso |
+> > | tributo vencido | denúncia espontânea, se pagar em 15 dias da solução |
+> > | infração formal | punibilidade excluída |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: consulta, apreensão, restituição e Termo de Conformidade]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8925` e `:8945` (Lei 6.537/73, art. 77, I e III; art. 80)
+
+> [!question]- 20/11/2026 · P2 - Legislação Tributária Estadual (RS) · Certificado de Regularidade: prova com o próprio certificado (reincidência) (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Isenção de taxa e a sua prova: ==microempresa → documento do órgão estadual==; ==Certificado de Regularidade do ICMS → o próprio certificado==; 2ª via da Cédula por roubo → Boletim de Ocorrência. Errou 2 vezes trazendo a prova da microempresa para o certificado.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Isenção | Prova |
+> > | --- | --- |
+> > | microempresa e microprodutor rural | documento do órgão estadual |
+> > | Certificado de Regularidade do ICMS | o próprio certificado |
+> > | 2ª via da Cédula (roubo) | Boletim de Ocorrência |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.109/85: isenções (art. 3º)]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:10518` e `:10517` (Lei 8.109/85, art. 3º, XVII, e § 1º, b e c)
+
+> [!question]- 20/11/2026 · P2 - Legislação Tributária Estadual (RS) · consulta depois do início da fiscalização não tem efeito (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Consulta sem efeito: ==dados inexatos==, ==protelatória== (dispositivo claro ou questão já decidida em definitivo publicada há mais de 30 dias) e ==feita depois do início do procedimento fiscal==. Fato gerador futuro pode ser consultado.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: consulta, apreensão, restituição e Termo de Conformidade]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8926` e `:8924` (Lei 6.537/73, arts. 75 e 78, III)
+
+> [!question]- 20/11/2026 · P2 - Legislação Tributária Estadual (RS) · crédito abaixo do piso não é perdoado (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Abaixo do piso a PGE ==pode não ajuizar==, mas o crédito ==continua inscrito e exigível== pela via administrativa (sustação ≠ inexigibilidade). Baixa só depois de ==5 anos== da devolução da CDA. Prescrição não responsabiliza o servidor.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 9.298/91: cobrança judicial da Dívida Ativa]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8839` (Lei 9.298/91, art. 4º; art. 7º na :8846)
+
+> [!question]- 20/11/2026 · P2 - Legislação Tributária Estadual (RS) · imposto causa mortis só é exigível depois da homologação do cálculo (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Três momentos do ITCD causa mortis: ==alíquota → abertura da sucessão==, ==base → data da avaliação==, ==exigência → só depois da homologação do cálculo==. Honorários do advogado do inventariante: não incide; morte presumida: incide.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Súmula | O quê | Momento |
+> > | --- | --- | --- |
+> > | 112 | alíquota | abertura da sucessão |
+> > | 113 | base de cálculo | data da avaliação |
+> > | 114 | exigência | depois da homologação do cálculo |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- ITCD: jurisprudência do STF e EC 132 (herdada da antiga nota da Bahia)]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7649`, `:7640`, `:7645` e `:7624` (Súmulas STF 112 a 115 e 331)
+
+> [!question]- 20/11/2026 · P2 - Legislação Tributária Estadual (RS) · concessão tardia paga proporcional aos trimestres que faltam (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Alvará anual concedido ==depois do 1º trimestre== paga ==proporcional aos trimestres não decorridos== (itens 1, 2 e 5 do Título VII: meses não decorridos). Não há isenção de primeiro ano.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.109/85: renovação, pagamento e mora (arts. 4º a 7º)]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:10638` e `:10665` (Lei 8.109/85, art. 4º, §§ 1º e 2º)
+
+> [!question]- 20/11/2026 · P2 - Legislação Tributária Estadual (RS) · desistência da execução só sem embargos (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Desistência da execução de crédito dentro do piso: ==sem embargos==, ou com ==desistência do embargante sem ônus para a Fazenda==. Não depende de Secretário nem do devedor.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 9.298/91: cobrança judicial da Dívida Ativa]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8838` (Lei 9.298/91, art. 3º e parágrafo único)
+
+> [!question]- 20/11/2026 · P2 - Legislação Tributária Estadual (RS) · restituição barrada por decisão administrativa definitiva (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Restituição na Lei 6.537: ==tributo, multa ou juros== pagos indevidamente; processo mal instruído → intimação e ==20 dias== para completar; ==não cabe== se a exigência já teve ==decisão administrativa definitiva==.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: consulta, apreensão, restituição e Termo de Conformidade]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9081`, `:9080` e `:9104` (Lei 6.537/73, arts. 92, 93 e 95)
+
+> [!question]- 20/11/2026 · P2 - Legislação Tributária Estadual (RS) · alíquota é da abertura da sucessão; avaliação é da base (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> ==Alíquota → abertura da sucessão== (112); ==base → data da avaliação== (113). Errou 2 vezes trocando esses momentos (19/11 e 20/11). Progressividade do ITCMD: ==pode, sem EC==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Súmula | O quê | Momento |
+> > | --- | --- | --- |
+> > | 112 | alíquota | abertura da sucessão |
+> > | 113 | base de cálculo | data da avaliação |
+> > | 114 | exigência | depois da homologação |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- ITCD: jurisprudência do STF e EC 132 (herdada da antiga nota da Bahia)]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7640`, `:7645` e `:7641` (Súmulas STF 112 e 113; RE 562.045/RS)
+
+> [!question]- 20/11/2026 · P2 - Legislação Tributária Estadual (RS) · alvará mensal renova até o dia 5 (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Prazos de renovação da Lei 8.109: ==anuais até 31 de março==; Título II ==120 dias antes== do fim da vigência; Título VII ==último dia útil do ano==; ==mensais até o dia 5== do mês.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Alvará | Renovação |
+> > | --- | --- |
+> > | anual (regra) | até 31 de março |
+> > | Título II | 120 dias antes do fim da vigência |
+> > | Título VII | último dia útil do ano |
+> > | mensal | até o dia 5 do mês |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.109/85: renovação, pagamento e mora (arts. 4º a 7º)]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:10639` e `:10671` (Lei 8.109/85, art. 5º)
+
+> [!question]- 20/11/2026 · P2 - Legislação Tributária Estadual (RS) · Termo de Conformidade pode ser coletivo (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Termo de Conformidade Tributária: celebrado pela ==Receita Estadual==, ==individual ou coletivamente==; na vigência, ==nenhum procedimento fiscal== sobre o objeto contra quem segue o termo à risca (mesma lógica da consulta).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: consulta, apreensão, restituição e Termo de Conformidade]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9108` (Lei 6.537/73, art. 96-A, §§ 1º e 2º)
+
+> [!question]- 20/11/2026 · P2 - Legislação Tributária Estadual (RS) · consulta exclui justamente a punibilidade formal (reincidência) (análise enxuta do lote 1 da /aula)
+> **Explicação do Tutor:**
+> Consulta válida: ==prazo do não vencido suspenso== + ==punibilidade FORMAL excluída==. O que ela não perdoa é a falta de pagamento. Errou 2 vezes em 20/11 (P1 e aula): primeiro achou que havia recurso, depois que a multa formal ficava.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: consulta, apreensão, restituição e Termo de Conformidade]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8925` e `:8951` (Lei 6.537/73, art. 77, I e III)
+
+> [!question]- 20/11/2026 · P2 - Legislação Tributária Estadual (RS) · consulta depois do início da fiscalização não tem efeito nenhum (reincidência) (análise enxuta do lote 1 da /aula)
+> **Explicação do Tutor:**
+> Primeira pergunta diante de qualquer consulta: ==já começou a fiscalização?== Se sim, ==nenhum efeito== (nem suspensão, nem exclusão da multa formal, nem denúncia espontânea). Também não têm efeito a consulta com dados inexatos e a protelatória.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Consulta | Efeitos |
+> > | --- | --- |
+> > | antes do procedimento, dados corretos, não protelatória | suspende prazo, exclui multa formal, denúncia espontânea do vencido |
+> > | depois do início do procedimento | nenhum |
+> > | dados inexatos ou protelatória | nenhum |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: consulta, apreensão, restituição e Termo de Conformidade]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8926` e `:8963` (Lei 6.537/73, art. 78, III)
+
 ### 19/11
 
 > [!question]- 19/11/2026 · P2 - Legislação Tributária Estadual (RS) · ST ao atacadista por lei ordinária estadual; ST progressiva exige LC federal (análise enxuta do lote R1 da /revisao S1)

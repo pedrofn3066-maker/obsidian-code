@@ -66,6 +66,160 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 20/11
+
+> [!calendar]- 📅 20/11/2026 (7 dúvidas · clique para expandir)
+> > [!question]- 20/11 15:03 · Direito Tributário · Treino de características da competência pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — facultativa; LRF só sanciona imposto não instituído
+> > Sobre a competência tributária, é **correto** afirmar:
+> >
+> > (A) pode ser alterada por lei complementar de normas gerais.
+> > (B) o ente pode renunciar a ela por lei própria.
+> > (C) <mark style="background:#affad1">seu exercício é facultativo, e a LRF só veda transferências voluntárias ao ente que deixa de instituir **impostos**.</mark>
+> > (D) se o ente não a exercer por cinco anos, ela passa à União.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">a LRF veda transferências voluntárias ao ente que não institua qualquer tributo de sua competência, inclusive taxas.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O ente ==decide se institui== o tributo (exercício facultativo; o IGF nunca foi criado). A LRF põe a instituição de todos os tributos como requisito de gestão, mas a <span class="g-cond">sanção</span> (vedar transferências voluntárias) recai só sobre os ==impostos== não instituídos. **(E)** estende a sanção às taxas.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Art. 11 da LRF fala em "todos os tributos" no caput, e a banca usa isso para estender a sanção às taxas.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Características e classificação da competência]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:1088` · LC 101/2000, art. 11
+>
+> > [!question]- 20/11 15:03 · Direito Tributário · Treino de ITBI pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — fato gerador só no registro no RGI
+> > Ana assina promessa de compra e venda de um imóvel, quita o preço e registra o contrato em títulos e documentos. A escritura só é registrada no Registro de Imóveis um ano depois. O fato gerador do ITBI ocorre:
+> >
+> > (A) na promessa quitada.
+> > (B) na lavratura da escritura no tabelionato.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">no registro do contrato em títulos e documentos.</mark>
+> > (D) quando a lei municipal o fixar, podendo antecipá-lo para a promessa quitada.
+> > (E) <mark style="background:#affad1">só no registro da transferência no Registro de Imóveis.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O ITBI tributa a ==transmissão da propriedade==, e ela só acontece com o <span class="g-cond">registro no Registro de Imóveis</span> (CC, art. 1.245). Promessa, contrato de gaveta e registro em ==títulos e documentos== não transferem nada, nem quitados. **(C)** confunde o cartório: títulos e documentos só dá publicidade ao contrato.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar o Registro de Imóveis por outro cartório (notas ou títulos e documentos).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:6605-6606` · STF, Tema 1.124
+>
+> > [!question]- 20/11 15:03 · Direito Tributário · Treino de imposto extraordinário de guerra pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — só guerra externa; lei ordinária ou MP; pode ser cumulativo
+> > Sobre o imposto extraordinário de guerra, é **correto**:
+> >
+> > (A) depende de lei complementar, como o residual.
+> > (B) tem de ser não cumulativo.
+> > (C) seu fato gerador é a própria guerra externa.
+> > (D) <mark style="background:#affad1">pode ser instituído por lei ordinária ou medida provisória, mesmo cumulativo, e é suprimido em até 5 anos depois da paz.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">também pode ser instituído em caso de guerra civil.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O IEG é a competência ==extraordinária== da União, para ==guerra externa== (iminência ou caso). Não tem as amarras do residual: <span class="g-cond">lei ordinária ou MP</span>, pode ser cumulativo, e cai em até <span class="g-prazo">5 anos</span> da paz. **(E)** erra: guerra civil não autoriza o IEG.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Residual | Extraordinário (IEG) |
+> > > | --- | --- | --- |
+> > > | Veículo | lei complementar | lei ordinária ou MP |
+> > > | Cumulatividade | não cumulativo | pode ser cumulativo |
+> > > | Hipótese | qualquer tempo | guerra externa (iminência ou caso) |
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Características e classificação da competência]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:1104` · CF, art. 154, II; CTN, art. 76
+>
+> > [!question]- 20/11 15:03 · Direito Tributário · Treino de ITBI pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — imunidade só até o capital subscrito; excedente paga
+> > O sócio subscreve R$ 200 mil de capital e o integraliza com um imóvel de R$ 500 mil. Os R$ 300 mil restantes vão para reserva de capital. A sociedade não tem atividade imobiliária preponderante. O ITBI:
+> >
+> > (A) <mark style="background:#affad1">incide sobre os R$ 300 mil que excedem o capital subscrito.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">não incide sobre nada, porque a imunidade alcança o imóvel inteiro.</mark>
+> > (C) incide sobre os R$ 500 mil, porque houve ágio.
+> > (D) incide sobre os R$ 200 mil.
+> > (E) não incide sobre parte alguma, desde que a integralização ocorra em até 2 anos da constituição.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A imunidade protege a ==realização de capital==: só o valor que vira quota. O que passa do <span class="g-num">capital subscrito</span> e vai para ==reserva de capital== não é integralização e paga ITBI (STF, Tema 796). **(B)** estende a imunidade ao imóvel inteiro.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca diz que a imunidade alcança o imóvel todo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:6609` · STF, Tema 796
+>
+> > [!question]- 20/11 15:03 · Direito Tributário · Treino de bitributação × bis in idem pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — IRPJ + CSLL é bis in idem, não bitributação
+> > Assinale a **correta**:
+> >
+> > (A) bis in idem é a tributação do mesmo fato gerador por entes distintos, e é vedado.
+> > (B) a bitributação é vedada em qualquer hipótese, sem exceção.
+> > (C) <mark style="background:#affad1">a CF não veda o bis in idem, que é o mesmo ente tributar o mesmo fato mais de uma vez; a bitributação por entes distintos é vedada, salvo o imposto extraordinário de guerra.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">a cobrança de IRPJ e CSLL sobre o lucro é bitributação.</mark>
+> > (E) II e ISS sobre a mesma importação de serviço configuram bitributação vedada.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A diferença está em ==quem cobra==: <span class="g-comp">mesmo ente</span> duas vezes = ==bis in idem== (permitido); <span class="g-comp">entes distintos</span> = ==bitributação== (vedada, salvo IEG). **(D)** erra: IRPJ e CSLL são da União, então é bis in idem.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Exemplo de bis in idem apresentado como bitributação.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Características e classificação da competência]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:1106`
+>
+> > [!question]- 20/11 15:03 · Direito Tributário · Treino de ISS pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — SV 31: locação de bem móvel fora; serviço junto entra
+> > Sobre o ISS e a locação de bens móveis, é **correto**:
+> >
+> > (A) o ISS incide sobre a locação pura de bens móveis.
+> > (B) a locação de bens móveis sujeita-se ao ICMS.
+> > (C) <mark style="background:#affad1">o ISS não incide sobre a locação de bens móveis, mas incide sobre o serviço prestado junto com ela.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">se o contrato prevê manutenção, o ISS incide sobre o valor total da locação.</mark>
+> > (E) a Súmula Vinculante 31 foi superada pela LC 116/2003.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Locar é ==dar coisa==, não fazer: por isso a SV 31 tira a <span class="g-cond">locação de bens móveis</span> do ISS. Se houver serviço ==concomitante==, o ISS pega só esse serviço. **(D)** erra ao jogar o valor total da locação na base.
+> >
+> > > [!quote]- 📜 Texto literal — Súmula Vinculante 31
+> > > É inconstitucional a incidência do Imposto sobre Serviços de Qualquer Natureza – ISS sobre operações de locação de bens móveis.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#IPTU, ISS e ITBI: jurisprudência nova]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:6484-6487` · SV 31; ARE 656.709
+>
+> > [!question]- 20/11 15:03 · Direito Tributário · Treino de ISS × ICMS pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — manipulado sob encomenda = ISS; prateleira = ICMS
+> > Uma farmácia de manipulação vende um medicamento manipulado sob encomenda e um produto pronto, de prateleira. Incidem, respectivamente:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">ICMS e ISS.</mark>
+> > (B) ISS nos dois.
+> > (C) ICMS nos dois.
+> > (D) <mark style="background:#affad1">ISS e ICMS.</mark>
+> > (E) ISS no encomendado e nenhum imposto no de prateleira.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O critério é o mesmo do software por encomenda: ==feito sob encomenda = serviço (ISS)==; ==pronto, para venda em massa = mercadoria (ICMS)==. A farmácia paga <span class="g-comp">ISS</span> no manipulado e <span class="g-comp">ICMS</span> no de prateleira (STF, Tema 379). **(A)** inverteu.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Inverter a ordem (encomenda/prateleira) nas alternativas.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#IPTU, ISS e ITBI: jurisprudência nova]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:6484` · STF, Tema 379
+
 ### 18/11
 
 > [!calendar]- 📅 18/11/2026 (3 dúvidas · clique para expandir)

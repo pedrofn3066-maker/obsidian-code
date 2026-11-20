@@ -7637,7 +7637,7 @@ Os valores são atualizados pela variação da UPF-RS (nota do Anexo e art. 7º,
 
 **Alíquotas**
 **Jurisprudência (Resumo VINTEUM D. Tributário)**
-- **Súmula STF 112:** o imposto causa mortis é devido pela <mark>alíquota vigente ao tempo da abertura da sucessão</mark>. — *Resumo Jurisp. Trib., p. 35*
+- **Súmula STF 112:** o imposto causa mortis é devido pela <mark><mark style="background:rgba(255,0,0,0.25)">alíquota vigente ao tempo da abertura da sucessão</mark></mark>. — *Resumo Jurisp. Trib., p. 35*
 - A **progressividade** vale para impostos pessoais e também para os reais (art. 145, § 1º, da CF não a proíbe). O ITCMD, imposto real, <mark>pode ser progressivo</mark> mesmo sem previsão expressa na CF. Ao contrário do IPTU (Súmula STF 668), <mark>não é necessária EC</mark> (STF, Plenário, RE 562.045/RS, 6/2/2013, Info 694). — *Resumo Jurisp. Trib., p. 37*
 
 **Base de cálculo**
@@ -7646,7 +7646,7 @@ Os valores são atualizados pela variação da UPF-RS (nota do Anexo e art. 7º,
 
 **Cálculo, lançamento, pagamento e restituição**
 **Jurisprudência (Resumo VINTEUM D. Tributário)**
-- **Súmula STF 114:** o imposto causa mortis <mark>não é exigível antes da homologação do cálculo</mark>. — *Resumo Jurisp. Trib., p. 35*
+- **Súmula STF 114:** o imposto causa mortis <mark><mark style="background:rgba(255,0,0,0.25)">não é exigível antes da homologação do cálculo</mark></mark>. — *Resumo Jurisp. Trib., p. 35*
 - **Doação não declarada:** o prazo decadencial inicia no primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido efetuado, conforme os arts. 144 e 173, I, do CTN (STJ, 1ª Seção, REsp 1.841.798/MG, 20/04/2021, Info 694). — *Resumo Jurisp. Trib., p. 36*
 
 
@@ -8835,8 +8835,8 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 **Piso de ajuizamento, desistência e sustação (arts. 2º a 4º, p. 1-2)**
 
 - <mark>Piso</mark> (art. 2º): a PGE fica autorizada a **não ajuizar** a cobrança de créditos de até <mark>R$ 10.000,00</mark>. Para os de <mark>ICMS</mark>, o piso é o <mark>dobro</mark> (§ 1º). O valor é reajustado automaticamente a cada 1º dia do mês, pelo índice dos créditos da Fazenda mais os juros moratórios (§ 2º). Na apuração entram o principal e os acessórios de <mark>todos os créditos inscritos em nome do mesmo sujeito passivo</mark> e ainda em cobrança administrativa (§ 3º).
-- <mark>Desistência</mark> (art. 3º, p. 1-2): a PGE pode desistir das execuções fiscais e pedir a extinção dos processos cujos créditos se enquadrem nos limites do art. 2º, desde que <mark>não haja embargos à execução</mark>, salvo se o embargante desistir sem ônus para a Fazenda (parágrafo único).
-- <mark>Sustação não é perdão</mark> (art. 4º, p. 2): sustar a cobrança judicial **não torna o crédito inexigível**; permanecem a inscrição em Dívida Ativa e a cobrança administrativa pelo órgão que inscreveu, sem prejuízo do procedimento judicial.
+- <mark>Desistência</mark> (art. 3º, p. 1-2): a PGE pode desistir das execuções fiscais e pedir a extinção dos processos cujos créditos se enquadrem nos limites do art. 2º, desde que <mark><mark style="background:rgba(255,0,0,0.25)">não haja embargos à execução</mark></mark>, salvo se o embargante desistir sem ônus para a Fazenda (parágrafo único).
+- <mark>Sustação não é perdão</mark> (art. 4º, p. 2): sustar a cobrança judicial **<mark style="background:rgba(255,0,0,0.25)">não torna o crédito inexigível</mark>**; permanecem a inscrição em Dívida Ativa e a cobrança administrativa pelo órgão que inscreveu, sem prejuízo do procedimento judicial.
 
 **Controle, inviabilidade e baixa (arts. 5º a 7º-A e 7º, p. 2)**
 
@@ -8922,8 +8922,8 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 **Consulta (arts. 75 a 80, p. 27)**
 
 - <mark>Direito de consulta</mark> (art. 75): consulta **escrita** sobre a aplicação da legislação a **fato concreto** de interesse do sujeito passivo, com a qualificação do consulente, a matéria de direito objeto da dúvida, a data do fato gerador (se já ocorrido) e a declaração de existência ou não de procedimento fiscal contra ele. Cada consulta trata de uma só matéria (só se acumulam questões conexas). Apresenta-se na repartição local do órgão de fiscalização, com parecer técnico, e vai à autoridade competente (art. 76).
-- <mark>Efeitos</mark> (art. 77), em relação à espécie consultada: **suspende** o prazo de recolhimento dos tributos não vencidos (I); tem o caráter de **denúncia espontânea** quanto a débito já vencido, se em **15 dias** da intimação da solução o sujeito passivo proceder nos termos do art. 18 (II); **exclui a punibilidade** quanto às infrações **meramente formais** (III); impede ação fiscal durante os prazos e nas condições do artigo (IV). O prazo suspenso volta a fluir da **ciência da solução**, com **mínimo de 15 dias** para pagar (parágrafo único).
-- <mark>Não produzem efeitos</mark> (art. 78) as consultas com dados inexatos ou inverídicos (I); **meramente protelatórias**, isto é, sobre disposições claramente expressas ou questão já resolvida por decisão administrativa definitiva publicada há mais de 30 dias (II); formuladas **após o início de procedimento fiscal** (III).
+- <mark>Efeitos</mark> (art. 77), em relação à espécie consultada: **suspende** o prazo de recolhimento dos tributos não vencidos (I); tem o caráter de **denúncia espontânea** quanto a débito já vencido, se em **15 dias** da intimação da solução o sujeito passivo proceder nos termos do art. 18 (II); **exclui a punibilidade** quanto às <mark style="background:rgba(255,0,0,0.25)">infrações **meramente formais**</mark> (III); impede ação fiscal durante os prazos e nas condições do artigo (IV). O prazo suspenso volta a fluir da **ciência da solução**, com **mínimo de 15 dias** para pagar (parágrafo único).
+- <mark>Não produzem efeitos</mark> (art. 78) as consultas com dados inexatos ou inverídicos (I); **meramente protelatórias**, isto é, sobre disposições claramente expressas ou questão já resolvida por decisão administrativa definitiva publicada há mais de 30 dias (II); <mark style="background:rgba(255,0,0,0.25)">formuladas **após o início de procedimento fiscal**</mark> (III).
 - <mark>Proteção</mark> (art. 79): nenhum procedimento fiscal é instaurado contra quem age em estrita consonância com a solução de que foi intimado, enquanto não for reformada. A reforma não obriga ao pagamento do tributo cujo fato gerador ocorreu entre a intimação da solução reformada e a nova orientação, salvo se o valor foi recebido de outrem ou transferido a terceiros (§ 1º). O sujeito passivo também é considerado intimado com a publicação, no Diário Oficial, de ato normativo ou solução de outro que verse sobre a mesma matéria (§ 2º).
 - <mark>Solução</mark> (art. 80): dada em caráter **irrecorrível** pela chefia do órgão, em **30 dias** da apresentação; o prazo é suspenso em diligência ou força maior.
 
@@ -8948,7 +8948,7 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 >
 > II - adquire o caráter de denúncia espontânea em relação a débito já vencido à data de seu ingresso, desde que, dentro de 15 (quinze) dias da data da intimação da solução, o sujeito passivo proceda em conformidade com o disposto no artigo 18;
 >
-> III - exclui a punibilidade do consulente, no que se refere às infrações meramente formais;
+> III - <mark style="background:rgba(255,0,0,0.25)">exclui a punibilidade do consulente</mark>, no que se refere às infrações meramente formais;
 >
 > IV - impede qualquer ação fiscal durante os prazos e nas condições previstos neste artigo.
 >
@@ -8960,7 +8960,7 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 >
 > II - que sejam meramente protelatórias assim entendidas as que versem sobre disposições claramente expressas na legislação tributária ou sobre questão de direito já resolvida por decisão administrativa definitiva, publicada há mais de 30 (trinta) dias da apresentação da consulta;
 >
-> III - formulada após o início de procedimento fiscal.
+> III - <mark style="background:rgba(255,0,0,0.25)">formulada após o início de procedimento fiscal</mark>.
 >
 > Art. 79 - Nenhum procedimento fiscal será instaurado contra sujeito passivo que agir em estrita consonância com solução a consulta, de que tenha sido intimado, enquanto não reformada.
 >
@@ -9078,7 +9078,7 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 **Restituição (arts. 92 a 95, p. 29-30)**
 
 - <mark>Requisitos</mark> (art. 92): requerimento instruído com prova das condições legais, para tributo, multa ou juros pagos indevidamente. Pagamento **anterior a 2010**: atualização monetária até 1º/1/2010 mais SELIC desde então; pagamento **a partir de 2010**: SELIC, do 1º dia do mês seguinte ao do pagamento até o mês anterior ao da restituição, mais 1% no mês da restituição (parágrafo único).
-- Se o processo não estiver instruído, o contribuinte é intimado e tem **20 dias** para completar, sob pena de arquivamento (art. 93). A competência é a do processo contencioso (art. 94). **Não se admite** pedido de restituição de tributo cuja exigência já foi objeto de **decisão definitiva** na esfera administrativa (art. 95).
+- Se o processo não estiver instruído, o contribuinte é intimado e tem <mark style="background:rgba(255,0,0,0.25)">**20 dias**</mark> para completar, sob pena de arquivamento (art. 93). A competência é a do processo contencioso (art. 94). **Não se admite** pedido de restituição de tributo cuja exigência já foi <mark style="background:rgba(255,0,0,0.25)">objeto de **decisão definitiva**</mark> na esfera administrativa (art. 95).
 
 > [!quote]- Texto literal: Arts. 92 a 95 (Lei 6.537/73, pp. 29–30)
 > Art. 92 - O deferimento de restituição de tributo, multa ou juros, indevidamente pagos, dependerá de requerimento instruído com a prova de preenchimento das condições e requisitos legais. (Redação Lei 10.904/96)
@@ -9105,7 +9105,7 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 
 **Termo de Conformidade Tributária (art. 96-A, p. 30)**
 
-- A Receita Estadual pode celebrar com o sujeito passivo **Termo de Conformidade Tributária** sobre a adequada aplicação da legislação a fato concreto, na forma e prazos de instruções normativas. Pode ser celebrado por empresas, individual ou coletivamente (no segundo caso, com os contribuintes do setor ou da associação previamente identificados e os poderes do representante) (§ 1º). Durante a vigência, nenhum procedimento fiscal relacionado ao objeto é instaurado contra o participante que agir em estrita consonância com ele (§ 2º).
+- A Receita Estadual pode celebrar com o sujeito passivo **Termo de Conformidade Tributária** sobre a adequada aplicação da legislação a fato concreto, na forma e prazos de instruções normativas. Pode ser celebrado por empresas, <mark style="background:rgba(255,0,0,0.25)">individual ou coletivamente</mark> (no segundo caso, com os contribuintes do setor ou da associação previamente identificados e os poderes do representante) (§ 1º). Durante a vigência, nenhum procedimento fiscal relacionado ao objeto é instaurado contra o participante que agir em estrita consonância com ele (§ 2º).
 
 > [!quote]- Texto literal: Art. 96-A (Lei 6.537/73, p. 30)
 > Art. 96-A - A Receita Estadual poderá celebrar com o sujeito passivo Termo de Conformidade Tributária sobre a adequada aplicação da legislação tributária em relação a fato concreto, na forma, nas condições e nos prazos estabelecidos em instruções normativas publicadas pelo órgão. (Acrescentado Lei 15.576/20)
@@ -10515,7 +10515,7 @@ As alterações cadastrais posteriores ao registro inicial **não** são registr
 | --- | --- | --- |
 | § 1º, a | incisos I e VI (servidores) | comunicação da repartição de que o servidor está no efetivo exercício das funções |
 | § 1º, b | inciso XII (microempresa e microprodutor rural) | documento do órgão estadual competente que comprove a condição |
-| § 1º, c | inciso XVII (Certificado de Regularidade do ICMS) | apresentação do próprio documento |
+| § 1º, c | inciso XVII (Certificado de Regularidade do ICMS) | <mark style="background:rgba(255,0,0,0.25)">apresentação do próprio documento</mark> |
 | § 1º, d | inciso XXIII (2ª via da Cédula, vítima de roubo) | Boletim de Ocorrência do órgão competente |
 | § 2º | inciso XIII (alteração de registro de veículo) | vale também para a entrada de veículos para revenda por inscritos no CGC/TE, acobertada por nota fiscal modelo 1 ou 1A |
 | § 3º | inciso XX (inspeção sanitária, item 12 do Título II) | valor recolhido ao fundo equivalente ao do item 12 do Título II e atendimento às instruções da Receita Estadual |
@@ -10635,8 +10635,8 @@ As alterações cadastrais posteriores ao registro inicial **não** são registr
 **Renovação (arts. 4º e 5º, p. 5-6)**
 
 - <mark>Regra geral</mark> (art. 4º): alvarás e registros anuais são renovados <mark>até <mark style="background:rgba(255,0,0,0.25)">31 de março</mark></mark> de cada ano. **Exceções:** o **Título II** e o inciso VIII do item 2 do Título III, renovados anualmente conforme a **data de emissão**, com pedido de renovação **no mínimo 120 dias antes** do fim da vigência; e o **Título VII**, renovado até o **último dia útil do ano civil**.
-- <mark>Concessão tardia</mark>: a concessão inicial **depois do primeiro trimestre** paga a taxa **proporcional ao número de trimestres não decorridos** (§ 1º). Para os itens 1, 2 e 5 do Título VII expedidos **depois do primeiro mês**, a proporção é pelos **meses** não decorridos do ano (§ 2º).
-- <mark>Alvarás mensais</mark> (art. 5º): renovados até o **dia 5** do mês a que se referirem.
+- <mark>Concessão tardia</mark>: a concessão inicial **depois do primeiro trimestre** paga a taxa **<mark style="background:rgba(255,0,0,0.25)">proporcional ao número de trimestres não decorridos</mark>** (§ 1º). Para os itens 1, 2 e 5 do Título VII expedidos **depois do primeiro mês**, a proporção é pelos **meses** não decorridos do ano (§ 2º).
+- <mark>Alvarás mensais</mark> (art. 5º): renovados até o <mark style="background:rgba(255,0,0,0.25)">**dia 5**</mark> do mês a que se referirem.
 
 **Pagamento (art. 6º, p. 6-8)**
 
