@@ -3,14 +3,14 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 4.816720257234726
+    "scroll": 67.11003444505775
   },
   "Painel/Fila de revisão por tópico.md": {
     "expandedKeys": [
       "item-1-0",
       "item-2-5"
     ],
-    "scroll": 0
+    "scroll": 60.9163516628552
   },
   "MATERIAS/P1 - Direito Administrativo.md": {
     "expandedKeys": [
@@ -30,7 +30,7 @@
   },
   "Painel/Hoje.md": {
     "expandedKeys": [],
-    "scroll": 2.760330578512397,
+    "scroll": 0,
     "cursor": {
       "from": {
         "line": 3,
@@ -57,7 +57,7 @@
   },
   "Painel/Ganho potencial.md": {
     "expandedKeys": [],
-    "scroll": 27.9621409921671
+    "scroll": 10.786860360039604
   },
   "Painel/Dia/2026-11-04.md": {
     "expandedKeys": [
@@ -84,9 +84,11 @@
       "item-1-85",
       "item-1-20",
       "item-1-50",
-      "item-2-26"
+      "item-1-62",
+      "item-1-4",
+      "item-1-55"
     ],
-    "scroll": 5624.978187919463
+    "scroll": 8699.554054054053
   },
   "MATERIAS/P1 - Direito Empresarial.md": {
     "scroll": 891.652380952381,
@@ -112,7 +114,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 23.058905406760502
+    "scroll": 0
   },
   "MATERIAS/MATERIAS.md": {
     "scroll": 10.155940594059405,
@@ -291,7 +293,7 @@
     "scroll": 39.531213191990574
   },
   "MATERIAS/P1 - Estatística.md": {
-    "scroll": 127.89473684210526,
+    "scroll": 805.5608072916667,
     "expandedKeys": [
       "item-1-0",
       "item-1-3",
@@ -327,8 +329,11 @@
     "expandedKeys": []
   },
   "Claude/Claude - Controle de Estudos Diários.md": {
-    "expandedKeys": [],
-    "scroll": 0
+    "expandedKeys": [
+      "item-1-0",
+      "item-2-1"
+    ],
+    "scroll": 90.31097005208333
   },
   "MATERIAS/P2 - CASP.md": {
     "expandedKeys": [
@@ -468,5 +473,77 @@
   },
   "MATERIAS/P2 - Reforma Tributária.md": {
     "scroll": 1208.9914981617646
+  },
+  "Erradas/ERRO P2 - Fluência de Dados CD.md": {
+    "scroll": 59.20754716981132
+  },
+  "Erradas/ERRO Fluência de Dados BD.md": {
+    "scroll": 17.875
+  },
+  "Erradas/ERRO Fluência de Dados SGE.md": {
+    "scroll": 7.540983606557377
+  },
+  "Erradas/ERRO Fluência de Dados SGE-C.md": {
+    "scroll": 16
+  },
+  "Erradas/Erradas.md": {
+    "scroll": 7.666666666666667
+  },
+  "Erradas/ERRO TECNOLOGIA DA INFORMAÇÃO.md": {
+    "scroll": 13.107142857142858
+  },
+  "Questoes/Discursivas/00 Estrutura das peças (parecer e decisão).md": {
+    "scroll": 28.801204819277107
+  },
+  "Questoes/Discursivas/01 Direito Tributário - ISS × ICMS no fornecimento de medicamento em clínica (parecer).md": {
+    "scroll": 22.71158392434988
+  },
+  "Questoes/Discursivas/02 Direito Tributário - Lançamento direto (de ofício) conceito, hipóteses e atribuições.md": {
+    "scroll": 18.057471264367816
+  },
+  "Questoes/Discursivas/06 Reforma Tributária - Tributos extintos, benefício por redução de alíquota e alíquota de referência.md": {
+    "scroll": 4.329896907216495
+  },
+  "Questoes/Discursivas/07 Auditoria - Etapas da auditoria interna e relatório (NBC TI 01).md": {
+    "scroll": 10.596491228070175
+  },
+  "Questoes/Discursivas/03 Direito Administrativo - Objeto × natureza do serviço na escolha da modalidade (Lei 14.133).md": {
+    "scroll": 16
+  },
+  "Questoes/Discursivas/05 Fluência de Dados - Normalização de tabela com atributo multivalorado.md": {
+    "scroll": 21.48207171314741
+  },
+  "Questoes/Discursivas/11 Direito Tributário - Imunidade × isenção × alíquota zero; recíproca em empresa pública e tributo indireto.md": {
+    "scroll": 18.795321637426902
+  },
+  "Questoes/Discursivas/16 Direito Tributário - IPVA alíquota por uso, veículo importado e EC 132.md": {
+    "scroll": 12.313725490196079
+  },
+  "Questoes/Discursivas/Discursivas.md": {
+    "scroll": 19.39903846153846
+  },
+  "Questoes/Discursivas/Pontos fracos.md": {
+    "scroll": 0
+  },
+  "Claude/Claude - P2 - Legislação Tributária Estadual (RS).md": {
+    "expandedKeys": [
+      "item-2-1",
+      "item-1-0"
+    ],
+    "scroll": 0.2641748630732202
+  },
+  "Claude/Claude - P1 - Direito Empresarial.md": {
+    "expandedKeys": [
+      "item-2-1",
+      "item-1-0"
+    ],
+    "scroll": 86.62334462758658
+  },
+  "Claude/Claude - P1 - Estatística.md": {
+    "expandedKeys": [
+      "item-2-1",
+      "item-1-0"
+    ],
+    "scroll": 46.0440625
   }
 }

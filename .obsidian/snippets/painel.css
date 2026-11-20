@@ -60,6 +60,15 @@ a.tag[href="#s/dominado"] { background: var(--gu-ok); color: #fff; border-radius
 .nx-card .nx-num.alerta { color: #b8860b; }
 .nx-card .nx-rot { font-size: 0.72em; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-muted); margin-top: 4px; }
 @media (max-width: 700px) { .nx-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+/* Olho do card "Questões hoje" (19/11/2026) */
+.nx-card-olho { position: relative; }
+.nx-olho { position: absolute; top: 10px; right: 10px; width: 30px; height: 30px; padding: 5px; border: none; border-radius: 8px; background: transparent; box-shadow: none; color: var(--text-muted); cursor: pointer; }
+.nx-olho:hover { background: var(--nx-vazio); color: var(--nx-forte); }
+.nx-olho svg { width: 20px; height: 20px; display: block; }
+.nx-sens .m { display: none; color: var(--text-faint); letter-spacing: 0.08em; }
+body.nx-oculto .nx-sens .v { display: none; }
+body.nx-oculto .nx-sens .m { display: inline; }
+body.nx-oculto .nx-card .nx-num.alerta { color: var(--nx-forte); }
 
 .nx-alerta { display: flex; justify-content: space-between; align-items: center; gap: 12px; background: var(--nx-fundo-alerta); border: 1px solid var(--nx-borda-alerta); border-radius: 14px; padding: 12px 18px; margin: 0.4em 0 0.8em; }
 .nx-alerta b { display: block; }

@@ -539,7 +539,7 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 >
 > I - as disposições das Leis 6.537, de 27 de fevereiro de 1973 e 6.427, de 13 de outubro de 1972, com suas alterações; e
 >
-> II - supletiva ou subsidiariamente as disposições contidas no Código Tributário Nacional.
+> II - <mark style="background:rgba(255,0,0,0.25)">supletiva ou subsidiariamente</mark> as disposições contidas no Código Tributário Nacional.
 
 **RICMS (Decreto 37.699/97, atualizado até o Decreto 59.001, de 15/10/2026)**
 
@@ -2888,7 +2888,7 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 - <mark>Art. 21</mark> (p. 49-50): o montante devido é o <mark>saldo devedor</mark> do período. **Débito**: alíquota sobre a base; imposto de responsabilidade dos arts. 7º a 9º e 31 (exceto o do art. 7º, IV); diferimento do art. 25 (exceto quando a saída posterior gerar débito); outros débitos (§ 1º). **Crédito**: imposto cobrado nas entradas e serviços; outros créditos admitidos (§ 2º).
 - O <mark>saldo credor</mark> transfere-se ao período seguinte; a atualização monetária vale **só até 1º/1/2010**, sendo vedada depois (§ 3º, Lei 13.379/10).
 - Débitos e créditos apuram-se <mark>por estabelecimento</mark> (§ 4º); a apuração ou o pagamento podem ser centralizados nas hipóteses do regulamento (§ 5º). Os débitos dos arts. 7º, IV e 33 são apurados em separado, sem dedução de crédito, salvo disposição diversa para o art. 33 (§ 6º). Valores acrescidos, inclusive atualização, não contam como imposto para crédito ou dedução (§ 7º). Créditos excedentes podem ser transferidos a outro estabelecimento do mesmo contribuinte no Estado (§ 8º).
-- <mark>Pagamento</mark> (art. 24, p. 63-64): em estabelecimento bancário credenciado, nos prazos do regulamento (caput); também em órgão da Secretaria da Fazenda (§ 1º). ⚠️ <mark>O Poder Executivo não pode condicionar o prazo de pagamento a garantia</mark> (§ 2º, Lei 11.458/00; a redação anterior dizia "poderá"). Incentivo financeiro à antecipação é autorizado (§ 3º), com taxa limitada à média do Sistema Financeiro Estadual (§ 5º).
+- <mark>Pagamento</mark> (art. 24, p. 63-64): em estabelecimento bancário credenciado, nos prazos do regulamento (caput); também em órgão da Secretaria da Fazenda (§ 1º). ⚠️ <mark>O Poder Executivo <mark style="background:rgba(255,0,0,0.25)">não pode condicionar o prazo de pagamento a garantia</mark></mark> (§ 2º, Lei 11.458/00; a redação anterior dizia "poderá"). Incentivo financeiro à antecipação é autorizado (§ 3º), com taxa limitada à média do Sistema Financeiro Estadual (§ 5º).
 - <mark>Antecipação</mark>: o comércio que adquire sem ST as mercadorias do Apêndice II, Seção II, paga o imposto da operação subsequente na entrada no território, no desembaraço ou na licitação (§ 6º); pode ser exigido pagamento antecipado em outras hipóteses, exceto nas saídas de couro e pele (§ 7º). Pelo § 8º (Lei 15.576/20), nos recebimentos de mercadorias de outra UF o imposto da operação subsequente é pago antecipadamente, total ou parcialmente, na entrada no território, **exceto** quando a diferença entre a alíquota interna e a interestadual for igual ou inferior a 6%; o Executivo pode autorizar prazo posterior, prever exceções e definir condições. O varejista que receba mercadoria com a transferência de responsabilidade do art. 33, § 13, "c" paga o imposto da operação subsequente na entrada no estabelecimento (§ 11).
 - <mark>Pagamento eletrônico</mark> (art. 24-A, Lei 15.436/20, p. 65): pode ser feito por sistema eletrônico, em documento eletrônico padronizado. O imposto do concessionário, permissionário ou autorizado de serviço público é creditado diretamente ao Estado quando a fatura traz o valor destacado (§ 1º); não prejudica créditos presumidos (§ 2º) nem exclui a obrigação do contribuinte se o consumidor não pagar a fatura (§ 3º); a implantação pode ser gradual, começando pelos devedores contumazes (§ 5º).
 
@@ -5431,7 +5431,7 @@ Só incide ICMS se houver a **venda do bem** ao arrendatário; enquanto isso nã
 - [ ] status [dom:: 2] [peso:: 3]
 
 **Jurisprudência (Resumo VINTEUM D. Tributário)**
-- A ST com atribuição ao **estabelecimento atacadista** do recolhimento nas operações subsequentes pode ser instituída por <mark><mark style="background:rgba(255,0,0,0.25)">lei ordinária estadual</mark></mark>, regulamentada por decreto (STF, Plenário, ADI 5.702/RS, 21/10/2022, Info 1073). A ST **progressiva** reclama previsão em <mark>lei complementar federal</mark> (STF, Plenário, RE 598.677/RS, 26/3/2021, Info 1011). ⚠️ Os dois julgados aparecem juntos no resumo: comparar o que cada um exige. — *Resumo Jurisp. Trib., p. 32–33*
+- A ST com atribuição ao **estabelecimento atacadista** do recolhimento nas operações subsequentes pode ser instituída por <mark><mark style="background:rgba(255,0,0,0.25)">lei ordinária estadual</mark></mark>, regulamentada por decreto (STF, Plenário, ADI 5.702/RS, 21/10/2022, Info 1073). A ST **progressiva** reclama previsão em <mark><mark style="background:rgba(255,0,0,0.25)">lei complementar federal</mark></mark> (STF, Plenário, RE 598.677/RS, 26/3/2021, Info 1011). ⚠️ Os dois julgados aparecem juntos no resumo: comparar o que cada um exige. — *Resumo Jurisp. Trib., p. 32–33*
 
 **Art. 6º — atribuição por lei estadual, só operações internas**
 
@@ -5494,10 +5494,10 @@ A regra geral do art. 12 I é a **saída** da mercadoria; para a ST (p/ frente o
 > - Jurisprudência já registrada acima (RE 593.849, restituição quando a base efetiva é menor que a presumida): mesma lógica do art. 10 deste artigo.
 
 ### Antecipação tributária parcial e total
-- [ ] status [dom:: 2] [peso:: 3]
+- [x] status [dom:: 2] [peso:: 3] ✅ 2026-11-19
 
 **Jurisprudência (Resumo VINTEUM D. Tributário)**
-- O regime de **antecipação de pagamento** do ICMS <mark><mark style="background:rgba(255,0,0,0.25)">não é benefício fiscal próprio</mark></mark> e não atrai a exigência de regulamentação por lei complementar (STF, Plenário, ADI 2.805/RS, 06/08/2024, Info 1144). — *Resumo Jurisp. Trib., p. 32*
+- O regime de **antecipação de pagamento** do ICMS <mark><mark style="background:rgba(255,0,0,0.25)">não é benefício fiscal próprio</mark></mark> e <mark style="background:rgba(255,0,0,0.25)">não atrai a exigência de regulamentação por lei complementar</mark> (STF, Plenário, ADI 2.805/RS, 06/08/2024, Info 1144). — *Resumo Jurisp. Trib., p. 32*
 
 ### Diferimento e suspensão
 - [ ] status [dom:: 2] [peso:: 3]
@@ -8526,7 +8526,7 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 **Recursos e julgamento no TARF (arts. 41 a 65, p. 19-23)**
 
 - <mark>Recurso de ofício</mark> (arts. 41 a 43, p. 19-20): respeitado o art. 39-A, a autoridade de 1ª instância **recorre de ofício**, com efeito suspensivo, a uma das Câmaras do TARF sempre que decidir contra a Fazenda, no todo ou em parte, **podendo deixar de fazê-lo** quando: o valor em discussão não exceder **3.850 UPFs-RS** (data do Auto, na impugnação; data da decisão, na restituição) (I); a decisão se fundar exclusivamente em **erro de fato** (II); a decisão se referir exclusivamente a **obrigação acessória** (III). É interposto por declaração na própria decisão (§ 1º) e devolve o conhecimento **só da parte recorrida** (art. 43). Se subir recurso voluntário e o caso era também de ofício, a Câmara conhece plenamente do processo, como se houvesse recurso de ofício (§ 4º).
-- <mark>Recurso voluntário</mark> (arts. 44 a 48, p. 20): cabe das decisões de 1ª instância contrárias ao sujeito passivo ou ao requerente, no todo ou em parte, inclusive sobre restituição, a uma das Câmaras, **com efeito suspensivo**; só admite prova **documental**. Prazo de **15 dias** da intimação (art. 45). O recurso fora do prazo é recebido **sem efeito suspensivo** e o Relator julga a tempestividade (art. 46). Não se conhece de petição que reúna recursos de mais de uma decisão, salvo o mesmo assunto e contribuinte (art. 48).
+- <mark>Recurso voluntário</mark> (arts. 44 a 48, p. 20): cabe das decisões de 1ª instância contrárias ao sujeito passivo ou ao requerente, no todo ou em parte, inclusive sobre restituição, a uma das Câmaras, **com efeito suspensivo**; só admite prova **documental**. Prazo de **15 dias** da intimação (art. 45). O recurso fora do prazo é recebido **sem efeito suspensivo** e <mark style="background:rgba(255,0,0,0.25)">o Relator julga a tempestividade</mark> (art. 46). Não se conhece de petição que reúna recursos de mais de uma decisão, salvo o mesmo assunto e contribuinte (art. 48).
 - <mark>Segunda instância</mark> (arts. 49 a 57, p. 20-21): julga o TARF, exceto os processos do art. 39-A. Recebido o processo, é distribuído ao **Defensor da Fazenda** em 5 dias; ele tem **15 dias** para parecer ou pedir diligência (arts. 50 e 51). A distribuição ao Relator é por ordem de chegada e sorteio, com vista de **10 dias**; o **Revisor** tem 3 dias e deve ser Juiz da Fazenda se o Relator representar os contribuintes, e vice-versa (arts. 52 e 53). O acórdão é lavrado pelo Relator em **10 dias** (art. 56). O Defensor da Fazenda é intimado das decisões, e o recorrido tem 15 dias para se manifestar dos recursos dele (art. 57).
 - <mark>Pedido de esclarecimento</mark> (arts. 58 e 59, p. 21-22): das decisões omissas, contraditórias ou obscuras, ao Relator do acórdão, **com efeito suspensivo**, em **5 dias** da ciência. Acolhido, **interrompe** o prazo do recurso extraordinário; não acolhido, apenas o **suspende**.
 - <mark>Pedido de reconsideração</mark> (arts. 60 a 62, p. 22): cabe das decisões das Câmaras que **derem provimento a recurso de ofício**; é interposto pelo sujeito passivo em **10 dias** da intimação, com efeito suspensivo, e não pode ser distribuído ao mesmo Juiz que relatou. Só é admitido uma segunda vez se a decisão anterior versou **exclusivamente sobre preliminar**.
@@ -8721,7 +8721,7 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 >
 > a) assim que esgotados os prazos referidos no "caput" deste artigo, quando tiver havido impugnação ao lançamento; (Redação Lei 10.768/96)
 >
-> b) até o 61º (sexagésimo primeiro) dia contado: (Redação Lei 10.768/96)
+> b) <mark style="background:rgba(255,0,0,0.25)">até o 61º (sexagésimo primeiro) dia contado</mark>: (Redação Lei 10.768/96)
 >
 > 1 - da notificação do Auto de Lançamento, se não tiver havido impugnação ao lançamento ou em relação à parte do crédito tributário não impugnada nem paga. (Acrescentado Lei 10.768/96)
 >
@@ -8749,7 +8749,7 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 >
 > § 3º - Na hipótese das multas de que trata o § 2º do art. 9º, a contar do primeiro dia do mês subseqüente ao da inscrição em Dívida Ativa, serão aplicados juros equivalentes à taxa referencial do Sistema Especial de Liquidação e de Custódia - SELIC para títulos federais, acumulada mensalmente, até o mês anterior ao do pagamento, e de 1% (um por cento) no mês do pagamento. (Redação Lei 13.379/10)
 >
-> Art. 69-A - Nos casos de lançamento julgado improcedente em decisão administrativa ou judicial definitiva, o depósito administrativo em dinheiro do valor do crédito tributário questionado ou o pagamento indevido promovido em decorrência desse lançamento, será restituído, de ofício, em até 60 (sessenta) dias: (Acrescentado Lei 13.379/10)
+> Art. 69-A - Nos casos de lançamento julgado improcedente em decisão administrativa ou judicial definitiva, o depósito administrativo em dinheiro do valor do crédito tributário questionado ou o pagamento indevido promovido em decorrência desse lançamento, <mark style="background:rgba(255,0,0,0.25)">será restituído, de ofício, em até 60 (sessenta) dias</mark>: (Acrescentado Lei 13.379/10)
 >
 > I - na hipótese de depósito ou de pagamento anterior a 1º de janeiro de 2010: (Acrescentado Lei 13.379/10)
 >
@@ -10562,7 +10562,7 @@ As alterações cadastrais posteriores ao registro inicial **não** são registr
 >
 > XVI - a segunda via da Cédula de Identidade Civil para maiores de 65 (sessenta e cinco) anos, salvo nas hipóteses dos incisos III e IV do item 1 do Título III da Tabela de Incidência anexa a esta Lei; (Redação Lei 15.598/21)
 >
-> XVII - os contribuintes possuidores de Certificado de Regularidade do ICMS, quando relativa a serviços necessários às suas atividades mercantis; (Acrescentado Lei 11.079/98)
+> XVII - os contribuintes possuidores de Certificado de Regularidade do ICMS, <mark style="background:rgba(255,0,0,0.25)">quando relativa a serviços necessários às suas atividades mercantis</mark>; (Acrescentado Lei 11.079/98)
 >
 > XVIII - a expedição de Cédula de Identidade Civil para as pessoas que declararem estado de pobreza, na forma da Lei Federal n.º 7.115, de 29 de agosto de 1983, salvo nas hipóteses dos incisos III e IV do item 1 do Título III da Tabela de Incidência anexa a esta Lei; (Redação Lei 15.598/21)
 >

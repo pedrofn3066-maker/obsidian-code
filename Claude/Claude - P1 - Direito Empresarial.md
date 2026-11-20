@@ -8,6 +8,36 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 19/11
+
+> [!question]- 19/11/2026 · P1 - Direito Empresarial · extraconcursais precedem todos os concursais (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> Na falência existem **degraus**: 1º restituições → 2º ==extraconcursais== (art. 84: despesas da massa, tributos e serviços **após** a falência) → 3º ==concursais== (art. 83: trabalhistas até 150 SM, garantia real, tributários anteriores...). Trabalhistas lideram **apenas** o 3º degrau, nunca passam na frente dos extraconcursais.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Degrau | O que entra | Exemplos |
+> > | --- | --- | --- |
+> > | 1º | Restituições (arts. 85–86) | Bem de terceiro arrecadado |
+> > | 2º | **Extraconcursais** (art. 84) | Despesas da massa, serviços/tributos **após** a falência |
+> > | 3º | **Concursais** (art. 83) | I trabalhistas (até 150 SM) → II garantia real → III tributários (anteriores) → VI quirografários... |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Empresarial#Ordem de pagamento na falência]] — P1 - Direito Empresarial.md:608-609, 636 e 646 (Lei 11.101/2005, arts. 83, 84 e 149)
+
+> [!question]- 19/11/2026 · P1 - Direito Empresarial · tributário fora; trabalhista só com negociação coletiva (análise enxuta do lote R2 da /revisao S1)
+> **Explicação do Tutor:**
+> Na ==recuperação extrajudicial== (art. 161, § 1º), **crédito tributário nunca entra** (Fisco fora); **crédito trabalhista e de acidente de trabalho entra**, mas **só mediante negociação coletiva com o sindicato** da categoria.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Crédito na Recuperação Extrajudicial | Entra no plano? |
+> > | --- | --- |
+> > | **Tributário** | **Não** (fora por lei) |
+> > | **Trabalhista / acidente de trabalho** | **Sim, mas só** com **negociação coletiva** com o sindicato |
+> > | Art. 49, § 3º (fiduciário, leasing etc.) e art. 86, II (ACC) | **Não** |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Empresarial#Recuperação extrajudicial]] — P1 - Direito Empresarial.md:920 e :930 (Lei 11.101/2005, art. 161, § 1º)
+
 ### 18/11
 
 > [!question]- 18/11/2026 · P1 - Direito Empresarial · extraconcursais vêm antes até da garantia real (análise enxuta do lote R2 da /revisao S1)

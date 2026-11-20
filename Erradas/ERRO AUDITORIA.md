@@ -30,6 +30,92 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 19/11
+
+> [!calendar]- 📅 19/11/2026 (3 dúvidas · clique para expandir)
+> > [!question]- 19/11 18:47 · Auditoria · Treino de usuários do SPED (Decreto 6.022/2007) pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — terceiro grupo de usuários é só da administração FEDERAL com atribuição de fiscalização
+> > Pelo Decreto 6.022/2007, além da Receita Federal e dos fiscos conveniados, são usuários do SPED os órgãos e entidades da administração pública
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">federal, estadual e municipal, direta e indireta, independentemente de atribuição de fiscalização.</mark>
+> > (B) federal direta, excluída a indireta, com atribuição de fiscalização tributária.
+> > (C) estadual e municipal com atribuição de regulação, mediante convênio com as Juntas Comerciais.
+> > (D) federal direta e indireta, desde que as pessoas jurídicas fiscalizadas não sejam imunes nem isentas.
+> > (E) <mark style="background:#affad1">federal direta e indireta com atribuição legal de regulação, normatização, controle e fiscalização dos empresários e das pessoas jurídicas.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Os usuários do SPED são três grupos: a Receita Federal; os fiscos de Estados, DF e Municípios **por convênio**; e os órgãos da administração pública ==federal== direta e indireta que tenham <span class="g-cond">atribuição legal de regulação, normatização, controle e fiscalização</span>. Estados e Municípios só entram pelo convênio, nunca de modo genérico. **(A)** junta as três esferas e ainda tira a exigência de atribuição de fiscalização: erra nos dois eixos.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Usuário | Como entra |
+> > > | --- | --- |
+> > > | Receita Federal | administra o SPED |
+> > > | Fiscos de Estados, DF e Municípios | mediante convênio com a RFB |
+> > > | Órgãos federais diretos e indiretos | se tiverem atribuição legal de regulação, normatização, controle e fiscalização |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (errou em 12/10): estender o terceiro grupo às esferas estadual e municipal ou dispensar a atribuição de fiscalização.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#1. DECRETO Nº 6.022/2007]]
+> > > **Fonte:** `MATERIAS/P1 - Auditoria.md:1299-1302` · Decreto 6.022/2007, art. 3º
+>
+> > [!question]- 19/11 18:47 · Auditoria · Treino de ECD e ECF pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — recibo da ECD dispensa a autenticação dos livros pela Junta
+> > Uma sociedade anônima transmitiu ao SPED a ECD e a ECF do ano-calendário. Assinale a **correta**.
+> >
+> > (A) <mark style="background:#affad1">A ECD substitui a escrituração em papel, a ECF apura o IRPJ e a CSLL, e a transmissão não dispensa a guarda dos livros e documentos nos prazos legais.</mark>
+> > (B) A ECF substitui o Diário e o Razão em papel, e a ECD substituiu a antiga DIPJ.
+> > (C) Depois de transmitir a ECD, a sociedade não precisa mais guardar os livros e documentos.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">O recibo de entrega da ECD não dispensa a autenticação dos livros pela Junta Comercial.</mark>
+> > (E) ECD e ECF são módulos estaduais do SPED, regulados por Ajuste SINIEF.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Transmitir a ECD faz duas coisas e deixa de fazer uma. Ela ==supre a escrituração em papel== e o recibo de entrega ==dispensa a autenticação dos livros== por outros órgãos (Junta Comercial, Registro Civil de PJ). O que **não** some é o dever de <span class="g-cond">guardar os livros e documentos</span> nos prazos legais (Decreto 6.022/2007). **(D)** nega a dispensa da autenticação, que é justamente o efeito do recibo. **(A)** junta os três pontos certos: ECD substitui o papel, ECF apura IRPJ/CSLL, guarda continua.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Efeito da ECD transmitida | Sim ou não |
+> > > | --- | --- |
+> > > | Supre a escrituração em papel | sim |
+> > > | Recibo dispensa autenticação na Junta | sim |
+> > > | Dispensa guardar livros e documentos | não |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Confundir "dispensa a autenticação" (sim) com "dispensa a guarda" (não).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#4. ECD e ECF (outros módulos do SPED)]]
+> > > **Fonte:** `MATERIAS/P1 - Auditoria.md:1707` (IN RFB 2.003/2021, arts. 6º e 9º) · `:1298` (Decreto 6.022/2007) · `:1328-1329`
+>
+> > [!question]- 19/11 19:22 · Auditoria · Treino de ativo e passivo ocultos ou fictícios pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — empréstimo simulado é passivo fictício, sem ativo oculto
+> > Uma empresa escritura um empréstimo bancário que nunca existiu para justificar entradas de dinheiro sem origem. Na auditoria, o efeito no balanço é
+> >
+> > (A) passivo oculto e caixa subavaliado.
+> > (B) ativo fictício e passivo subavaliado.
+> > (C) passivo oculto e caixa superavaliado.
+> > (D) <mark style="background:#affad1">passivo fictício e caixa superavaliado.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">ativo oculto e passivo fictício.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Duas perguntas separam os casos: *está registrado?* e *existe?*. O empréstimo está registrado e não existe, então é ==passivo fictício==. A contrapartida é um débito em Caixa por uma entrada que não houve, e por isso o ==Caixa fica superavaliado== (foi o caso III da SEFAZ-SP 2025 Q73). **(E)** acerta o passivo, mas inventa um <span class="g-cond">ativo oculto</span>: oculto é o que existe e não foi registrado, e aqui nenhum ativo ficou fora dos livros. A redação do enunciado ("entradas de dinheiro sem origem") ficou ambígua quanto a o dinheiro ter entrado ou não. Na prova, empréstimo simulado = entrada de caixa fictícia.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Registrado? | Existe? |
+> > > | --- | --- | --- |
+> > > | Oculto (Ativo ou Passivo) | não | sim |
+> > > | Fictício (Ativo ou Passivo) | sim | não |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Juntar o passivo fictício certo com um ativo oculto que o caso não tem.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)]]
+> > > **Fonte:** `MATERIAS/P1 - Auditoria.md:907-912` e lupa `:989-995` · SEFAZ-SP 2025 Básicos Q73 (caso III) · `Erradas/ERRO AUDITORIA.md:1603`
+
 ### 16/11
 
 > [!calendar]- 📅 16/11/2026 (2 dúvidas · clique para expandir)

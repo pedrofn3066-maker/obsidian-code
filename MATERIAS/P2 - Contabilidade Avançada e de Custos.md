@@ -415,7 +415,7 @@ Os elementos dividem-se em patrimoniais (Balanço Patrimonial) e de desempenho (
     2. **Representação Fidedigna:** considera-se o nível de **incerteza na mensuração**. O uso de estimativas razoáveis é comum e não prejudica a utilidade das informações, desde que a estimativa seja descrita e justificada com transparência `(item 5.19, p. 63)`.
     3. **Restrição de Custo:** os benefícios da informação devem superar o custo de levantá-la.
   - ⚠️ **Superação da regra antiga do R1:** No CPC 00 (R1), exigia-se cumulativamente que o fluxo fosse provável (> 50%) e que o custo fosse confiavelmente mensurável. No CPC 00 (R2), os critérios foram flexibilizados para o binômio *relevância + representação fidedigna*.
-- **Confrontação entre Custos e Receitas (*Matching*, item 5.5):** o reconhecimento de despesas simultaneamente com a respectiva receita (ex.: CMV reconhecido no momento da venda da mercadoria) decorre do reconhecimento de mudanças em ativos e passivos. **Contudo, a confrontação NÃO é um objetivo autônomo da Estrutura Conceitual e NÃO autoriza o reconhecimento de ativos ou passivos artificiais no balanço** (ex.: diferimento indevido de gastos que não atendam à definição de ativo) `(CPC 00, p. 63 e FCC TJ-ES)`.
+- **Confrontação entre Custos e Receitas (*Matching*, item 5.5):** o reconhecimento de despesas simultaneamente com a respectiva receita (ex.: CMV reconhecido no momento da venda da mercadoria) decorre do reconhecimento de mudanças em ativos e passivos. **Contudo, a confrontação <mark style="background:rgba(255,0,0,0.25)">NÃO é um objetivo autônomo</mark> da Estrutura Conceitual e NÃO autoriza o reconhecimento de ativos ou passivos artificiais no balanço** (ex.: diferimento indevido de gastos que não atendam à definição de ativo) `(CPC 00, p. 63 e FCC TJ-ES)`.
 - **Desreconhecimento / Baixa (itens 5.26 a 5.33):**
   - **Ativo:** retirado do balanço quando a entidade **perde o controle** da totalidade ou de parte do ativo (venda, perda, sinistro, doação) `(item 5.26, p. 64)`.
   - **Passivo:** retirado do balanço quando a entidade **não tem mais uma obrigação presente** pela totalidade ou parte do passivo (liquidação, perdão da dívida ou substituição de obrigações).
@@ -429,7 +429,7 @@ Os elementos patrimoniais são quantificados em unidades monetárias. O CPC 00 (
 | Base de Mensuração | Conceito Central | Perspectiva | Natureza do Fluxo | Custos de Transação |
 | :--- | :--- | :--- | :--- | :--- |
 | **Custo Histórico** `(itens 6.4–6.9)` | Contraprestação paga/recebida na data de transação original, ajustada por depreciação, amortização e impairment. | Específica da transação histórica | Entrada (para ativo) / Recebimento (para passivo) | **Adicionados** ao custo do ativo; **deduzidos** do passivo inicial. |
-| **Valor Justo** *(Fair Value)* `(itens 6.12–6.19 c/c CPC 46)` | Preço que seria recebido na venda de ativo ou pago na transferência de passivo em transação não forçada entre participantes de mercado na data de mensuração. | **Participantes do Mercado** (independente da entidade) | **Saída** (preço de liquidação no mercado) | **NÃO são incluídos** nem na compra/assunção nem na alienação final. |
+| **Valor Justo** *(Fair Value)* `(itens 6.12–6.19 c/c CPC 46)` | Preço que seria recebido na venda de ativo ou pago na transferência de passivo em transação não forçada entre participantes de mercado na data de mensuração. | **<mark style="background:rgba(255,0,0,0.25)">Participantes do Mercado</mark>** (independente da entidade) | **Saída** (preço de liquidação no mercado) | **NÃO são incluídos** nem na compra/assunção nem na alienação final. |
 | **Valor em Uso** (Ativo) / **Valor de Cumprimento** (Passivo) `(itens 6.17–6.20)` | Valor presente dos fluxos de caixa futuros que a entidade espera obter do uso contínuo e alienação final do ativo (ou desembolsar para quitar a obrigação). | **Específica da Entidade** (premissas próprias) | **Saída / Cumprimento** (geração futura de caixa) | **NÃO inclui** custos de aquisição; **INCLUI** o valor presente dos custos de transação esperados na alienação ou cumprimento. |
 | **Custo Corrente** *(Current Cost / Reposição)* `(itens 6.21–6.22)` | Custo de ativo equivalente na data de mensuração, compreendendo a contraprestação que seria paga na data mais os custos de transação. | Específica da transação atualizada | **Entrada** (custo de reposição atual) | **Adicionados** ao custo do ativo na data de mensuração; **deduzidos** do passivo equivalente. |
 
@@ -2340,7 +2340,7 @@ Sequência que evita comparar grandezas incompatíveis:
 
 <mark style="background:#fff88f">O "teto normativo" da reversão citado no item 3 são **dois limites**, e vale o **menor** dos dois:</mark>
 (a) até o limite da **perda já reconhecida** anteriormente para aquele ativo;
-(b) até o **valor contábil líquido de depreciação/amortização/exaustão** que o ativo teria se nenhuma perda tivesse sido reconhecida nos anos anteriores.
+(b) até o **valor contábil líquido de depreciação/amortização/exaustão** <mark style="background:rgba(255,0,0,0.25)">que o ativo teria se nenhuma perda tivesse sido reconhecida</mark> nos anos anteriores.
 
 **Ativo com reserva de reavaliação:** se o ativo desvalorizado tiver [[#Reavaliação|reserva de reavaliação]] constituída, a perda é **descontada dessa reserva** (lançada no PL) em vez de ir direto ao resultado; só o que **exceder** o saldo da reserva vai para o Resultado. Mesma lógica de assimetria da Reavaliação do Imobilizado, no sentido inverso: lá o aumento não passa pelo resultado, aqui a perda "consome" o que o aumento já havia constituído.
 
@@ -3085,7 +3085,7 @@ C – Empréstimos e Financiamentos    (Passivo Circulante ou PNC)  Valor Nomina
 
 ### Risco Sacado ou *Forfait* (Confirming / Operação Fornecedor-Banco)
 Operação estruturada em que o comprador de mercadorias convence uma instituição financeira a antecipar o pagamento de faturas ao seu fornecedor (p. 6-8):
-- **Natureza jurídica e econômica:** a empresa compradora deixa de ter uma dívida comercial com seu fornecedor (passivo de funcionamento sem juros explícitos) e <mark style="background:#fff88f"><mark style="background:rgba(255,0,0,0.25)">passa a figurar como devedora de um empréstimo financeiro oneroso perante o banco</mark></mark>, <mark style="background:rgba(255,0,0,0.25)">assumindo despesas financeiras</mark>.
+- **Natureza jurídica e econômica:** a empresa compradora <mark style="background:rgba(255,0,0,0.25)">deixa de ter uma dívida comercial com seu fornecedor</mark> (passivo de funcionamento sem juros explícitos) e <mark style="background:#fff88f"><mark style="background:rgba(255,0,0,0.25)">passa a figurar como devedora de um empréstimo financeiro oneroso perante o banco</mark></mark>, <mark style="background:rgba(255,0,0,0.25)">assumindo despesas financeiras</mark>.
 - **Caso Americanas S.A.:** a ocultação dessa dívida sob a rubrica comum de "Fornecedores" em vez de "Financiamentos / Risco Sacado" mascarou o endividamento bancário real da companhia.
 - **Lançamento contábil no comprador:**
   ```
@@ -3199,7 +3199,7 @@ Debêntures são títulos de dívida de médio e longo prazo emitidos privativam
 
 ### 1. Características e Debêntures Perpétuas
 - **Remuneração:** conferem ao debenturista remuneração pré ou pós-fixada (juros), atualização monetária e, eventualmente, participação nos lucros da companhia ou direito de conversão em ações (debêntures conversíveis).
-- **Debêntures Perpétuas (Lei 6.404/76, art. 55, § 4º):** títulos emitidos sem vencimento prefixado. O resgate antecipado só ocorre nas hipóteses estritas de: (1) inadimplência da companhia no pagamento de juros periódicos; (2) dissolução/liquidação da companhia; ou (3) condições resolutivas expressamente pactuadas na escritura de emissão.
+- **Debêntures Perpétuas (Lei 6.404/76, art. 55, § 4º):** títulos emitidos sem vencimento prefixado. O resgate antecipado só ocorre nas hipóteses estritas de: (1) <mark style="background:rgba(255,0,0,0.25)">inadimplência da companhia no pagamento de juros periódicos</mark>; (2) dissolução/liquidação da companhia; ou (3) condições resolutivas expressamente pactuadas na escritura de emissão.
 
 ---
 
@@ -3207,17 +3207,17 @@ Debêntures são títulos de dívida de médio e longo prazo emitidos privativam
 
 🚨 **Mudança Estrutural da Lei 11.638/07 e CPC 08:**
 Historicamente, o ágio na emissão de debêntures era creditado diretamente no [[#- Contas do Patrimônio Líquido (Capital Social; Ações; Reservas...)|Patrimônio Líquido]] como "Reserva de Capital — Prêmio na Emissão de Debêntures". **Essa prática foi completamente extinta:**
-- Conforme o CPC 08 (item 14), o prêmio na emissão de debêntures é lançado no <mark style="background:#fff88f">PASSIVO (como acréscimo ou em conta de Prêmio a Apropriar)</mark>, sendo amortizado ao longo do prazo do título pela **taxa efetiva de juros como redução da despesa financeira**. O prêmio **nunca** transita pelo PL no reconhecimento inicial!
+- Conforme o CPC 08 (item 14), o prêmio na emissão de debêntures é lançado no <mark style="background:#fff88f">PASSIVO (como acréscimo ou em conta de Prêmio a Apropriar)</mark>, sendo amortizado ao longo do prazo do título pela **taxa efetiva de juros como redução da despesa financeira**. O prêmio **nunca** <mark style="background:rgba(255,0,0,0.25)">transita pelo PL no reconhecimento inicial</mark>!
 
 **Os Três Cenários de Emissão de Debêntures:**
 
 | Modalidade de Emissão | Condição de Mercado | Lançamento Contábil no Reconhecimento Inicial | Efeito Subsequente no Resultado |
 | --- | --- | --- | --- |
 | **Ao Par** (Valor de face) | Taxa contratual = taxa praticada no mercado | `D Caixa / Bancos 100`<br>`C Debêntures a Pagar (Passivo) 100` | Despesa Financeira apurada pela taxa contratual |
-| **Com Deságio** (Abaixo do par) | Juros nominais inferiores ao mercado ou risco elevado; captação líquida menor | `D Bancos 95`<br>`D (-) Deságio a Amortizar (Redutora do Passivo) 5`<br>`C Debêntures a Pagar (Passivo) 100` | Despesa Financeira pela taxa efetiva (eleva o encargo financeiro além dos juros nominais) |
+| **Com Deságio** (Abaixo do par) | Juros nominais inferiores ao mercado ou risco elevado; captação líquida menor | `D Bancos 95`<br>`D (-) Deságio a Amortizar (Redutora do Passivo) 5`<br>`C Debêntures a Pagar (Passivo) 100` | Despesa Financeira pela taxa efetiva (<mark style="background:rgba(255,0,0,0.25)">eleva o encargo financeiro além dos juros nominais</mark>) |
 | **Com Ágio / Prêmio** (Acima do par) | Grande demanda / juros nominais acima do mercado; captação líquida superior | `D Bancos 110`<br>`C Debêntures a Pagar (Passivo) 100`<br>`C Prêmio na Emissão a Apropriar (Passivo) 10` | O prêmio é amortizado no resultado reduzindo a despesa financeira do período |
 
-- **Custos de transação de emissão (CPC 08):** taxas de consultoria jurídica, auditoria e comissões dos bancos coordenadores reduzem o valor líquido do passivo inicial (`D (-) Custos de Transação a Amortizar no Passivo`), sendo apropriados na taxa efetiva.
+- **Custos de transação de emissão (CPC 08):** taxas de consultoria jurídica, auditoria e comissões dos bancos coordenadores <mark style="background:rgba(255,0,0,0.25)">reduzem o valor líquido do passivo inicial</mark> (`D (-) Custos de Transação a Amortizar no Passivo`), sendo apropriados na taxa efetiva.
 
 > [!quote]- Texto literal: Lei 6.404/76, art. 55, § 4º e CPC 08 (R1), itens 5, 8 e 14 (LDI CPC 14, p. 22-26)
 > "Art. 55, § 4º A debênture poderá ser emitida sem vencimento fixado, caso em que o seu resgate só se tornará exigível na hipótese de inadimplência da obrigação de pagar juros ou de dissolução da companhia, ou nas demais condições previstas na escritura de emissão."
@@ -5949,7 +5949,7 @@ As bancas examinadoras cobram intensamente o confronto entre a exigência societ
 | Demonstração dos Lucros ou Prejuízos Acumulados (DLPA) | Obrigatório (pode ser absorvida pela DMPL) | Obrigatório (pode ser absorvida pela DMPL) |
 | Demonstração dos Fluxos de Caixa (DFC) | Obrigatório | Obrigatório apenas se PL $\ge$ R$ 2.000.000 |
 | Demonstração do Valor Adicionado (DVA) | Obrigatório (art. 176, V, incluído pela Lei 11.638/07) | Dispensada / Não obrigatória |
-| Demonstração do Resultado Abrangente (DRA) | Não prevista na Lei 6.404/76 | Não prevista na Lei 6.404/76 |
+| Demonstração do Resultado Abrangente (DRA) | <mark style="background:rgba(255,0,0,0.25)">Não prevista na Lei 6.404/76</mark> | Não prevista na Lei 6.404/76 |
 
 **De acordo com o CPC 26 (R1), item 10:**
 
@@ -6006,7 +6006,7 @@ Itens de natureza ou função similar devem ser agrupados, a menos que sejam mat
 
 #### Proibição Geral de Compensação e Contas Retificadoras (itens 32 a 35)
 - **Regra geral:** a entidade **não deve compensar** ativos e passivos, nem receitas e despesas, a menos que exigido ou expressamente permitido por um pronunciamento técnico (item 32). A apresentação separada preserva a capacidade dos usuários de avaliar transações e fluxos futuros.
-- ⚠️ **Regra de Ouro em Provas (item 33):** a apresentação de **ativos líquidos de contas redutoras/retificadoras** (provisões para obsolescência de estoques ao VRL, Perdas Estimadas com Créditos de Liquidação Duvidosa - PECLD sobre clientes, depreciação acumulada, amortização e perdas por impairment) <mark style="background:#fff88f">NÃO É COMPENSAÇÃO</mark>! A banca tenta anular itens afirmando que abater PECLD de duplicatas a receber fere o princípio da não compensação.
+- ⚠️ **Regra de Ouro em Provas (item 33):** a apresentação de **<mark style="background:rgba(255,0,0,0.25)">ativos líquidos de contas redutoras/retificadoras</mark>** (provisões para obsolescência de estoques ao VRL, Perdas Estimadas com Créditos de Liquidação Duvidosa - PECLD sobre clientes, depreciação acumulada, amortização e perdas por impairment) <mark style="background:#fff88f">NÃO É COMPENSAÇÃO</mark>! A banca tenta anular itens afirmando que abater PECLD de duplicatas a receber fere o princípio da não compensação.
 - **Transações acessórias (item 34):** ganhos e perdas na alienação de ativos não circulantes (imobilizado, intangível) são apresentados pelo montante líquido (preço de venda menos valor contábil e despesas de alienação).
 
 #### Frequência e Alteração da Data de Encerramento (itens 36 e 37)
@@ -6018,7 +6018,7 @@ O conjunto completo de demonstrações contábeis deve ser apresentado pelo meno
 A entidade deve apresentar um terceiro Balanço Patrimonial — posicionado no início do período comparativo mais antigo — nas seguintes hipóteses cumulativas:
 - Aplicação retrospectiva de política contábil, reapresentação retrospectiva de itens ou reclassificação de itens das suas demonstrações contábeis; e
 - Essa modificação tiver efeito material sobre as informações do balanço no início do período comparativo mais antigo.
-*Exemplo:* No balanço de 31/12/X2 (comparativo com 31/12/X1), havendo mudança de política retrospectiva material, apresenta-se: BP 31/12/X2, BP 31/12/X1 e **BP 01/01/X1**.
+*Exemplo:* No balanço de 31/12/X2 (comparativo com 31/12/X1), havendo mudança de política retrospectiva material, apresenta-se: BP 31/12/X2, BP 31/12/X1 e **<mark style="background:rgba(255,0,0,0.25)">BP 01/01/X1</mark>**.
 
 > [!quote]- Texto literal: CPC 26 (R1), itens 9, 15, 16, 19, 32, 33, 36 e 40A (princípios gerais) (CPC 26 LDI SEFAZ-RS, p. 7-15)
 > 9. As demonstrações contábeis são uma representação estruturada da posição patrimonial e financeira e do desempenho da entidade. O objetivo das demonstrações contábeis é o de proporcionar informação acerca da posição patrimonial e financeira, do desempenho e dos fluxos de caixa da entidade que seja útil a um grande número de usuários em suas avaliações e tomada de decisões econômicas. (...)
@@ -6044,7 +6044,7 @@ A entidade deve apresentar um terceiro Balanço Patrimonial — posicionado no i
 
 - **Ausência de formato e ordem rígida internacional:** O CPC 26 **não prescreve a ordem ou formato** em que as contas devem ser apresentadas no balanço. No Brasil, adota-se a ordem de liquidez e exigibilidade por força da Lei 6.404/76 (art. 178), mas o padrão IFRS autoriza apresentação baseada estritamente na ordem de liquidez quando for mais confiável e relevante (ex.: bancos e instituições financeiras, item 60).
 - **Linhas Mínimas Obrigatórias (item 54):** caixa e equivalentes, contas a receber, estoques, ativos biológicos, ativos mantidos para venda (CPC 31), investimentos por equivalência patrimonial, propriedades para investimento, imobilizado, intangíveis, fornecedores/contas a pagar, provisões, passivos financeiros, ativos/obrigações tributárias correntes, tributos diferidos ativos e passivos, participações de não controladores no PL e capital emitido/reservas.
-- 🚨 **Proibição Absoluta de Tributos Diferidos no Circulante (item 56):** <mark style="background:#fff88f">impostos diferidos, ativos ou passivos, são SEMPRE classificados no Não Circulante</mark>, qualquer que seja o prazo esperado de recuperação ou realização do crédito tributário!
+- 🚨 **Proibição Absoluta de Tributos Diferidos no Circulante (item 56):** <mark style="background:#fff88f">impostos diferidos, ativos ou passivos, são SEMPRE classificados no Não Circulante</mark>, <mark style="background:rgba(255,0,0,0.25)">qualquer que seja o prazo esperado de recuperação</mark> ou realização do crédito tributário!
 - **Critérios Taxativos do Ativo Circulante (item 66):** um ativo é circulante se satisfizer **qualquer** das 4 condições alternativas:
   (a) espera-se realizar, vender ou consumir no decurso normal do ciclo operacional da entidade;
   (b) mantido essencialmente com o propósito de ser negociado (*trading*);
@@ -6059,7 +6059,7 @@ A entidade deve apresentar um terceiro Balanço Patrimonial — posicionado no i
 - **Ciclo Operacional (item 68):** tempo entre a aquisição de ativos para processamento e sua realização em caixa ou equivalentes de caixa. Quando não for claramente identificável, **pressupõe-se que tenha a duração de 12 meses**.
 - **Refinanciamento de Dívidas (*Roll-Over* de Longo Prazo — item 73):** se a entidade tiver a faculdade contratual discricionária e a expectativa de refinanciar/rolar uma dívida de curto prazo por pelo menos doze meses sob linha contratada existente, classifica como **Passivo Não Circulante**. Se o refinanciamento não depender apenas da entidade (depender de novo acordo ou de aprovação do credor), é **Passivo Circulante**.
 - **Descumprimento de Covenants e Waiver (itens 74 e 75):** se uma entidade descumprir uma cláusula contratual (*covenant*) de empréstimo de longo prazo antes ou na data do balanço, tornando a obrigação exigível à vista:
-  - O passivo é classificado como **Circulante**, mesmo que o credor tenha concordado, **após a data do balanço** mas antes da autorização para emissão, em não exigir o pagamento antecipado em razão da violação (item 74).
+  - O passivo é classificado como **Circulante**, mesmo que o credor tenha concordado, **<mark style="background:rgba(255,0,0,0.25)">após a data do balanço</mark>** mas antes da autorização para emissão, em não exigir o pagamento antecipado em razão da violação (item 74).
   - O passivo só se mantém no **Não Circulante** se o credor tiver concordado formalmente, <mark style="background:#fff88f">ATÉ a data do balanço (31/12)</mark>, em conceder dilação de prazo (*waiver*) que impeça a cobrança por pelo menos doze meses após a data de encerramento (item 75).
 
 > [!quote]- Texto literal: CPC 26 (R1), itens 56, 66, 69, 73, 74 e 75 (BP, circulante e covenants) (CPC 26 LDI SEFAZ-RS, p. 28, 32, 36, 42)
@@ -6250,7 +6250,7 @@ O Ativo Circulante é composto por três grupos fundamentais:
 
 1. **Disponibilidades:**
    - Recursos financeiros imediatos: caixa, depósitos bancários à vista e aplicações em títulos com liquidez imediata e risco insignificante de mudança de valor.
-   - ⚠️ **Restrições de liquidez:** depósitos em instituições financeiras sob **liquidação extrajudicial** ou saldos bancários bloqueados judicialmente com liberação estimada para além do exercício subsequente **deixam de ser disponibilidades imediatas** e devem ser reclassificados para o **Ativo Realizável a Longo Prazo (ARLP)** (com constituição de PECLD sobre o saldo duvidoso).
+   - ⚠️ **Restrições de liquidez:** depósitos em instituições financeiras sob **liquidação extrajudicial** ou saldos bancários bloqueados judicialmente com liberação estimada para além do exercício subsequente **<mark style="background:rgba(255,0,0,0.25)">deixam de ser disponibilidades imediatas</mark>** e devem ser reclassificados para o **Ativo Realizável a Longo Prazo (ARLP)** (com constituição de PECLD sobre o saldo duvidoso).
 2. **Direitos realizáveis no curso do exercício social subsequente:**
    - **Critério temporal ordinário:** todo direito cuja data de realização ocorra até o término do exercício social seguinte ao do balanço levantado.
    - ⚠️ **Exceção do Ciclo Operacional maior que o exercício social (art. 179, parágrafo único c/c CPC 26, item 66):** se o ciclo operacional da entidade durar mais de 1 ano (ex.: estaleiros navais, construção aeronáutica, vinícolas de envelhecimento lento), a classificação no circulante **terá por base o prazo desse ciclo**. Logo, direitos realizáveis dentro do ciclo (mesmo após 14 ou 18 meses) são **Ativo Circulante**.

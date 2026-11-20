@@ -39,6 +39,406 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 19/11
+
+> [!calendar]- 📅 19/11/2026 (15 dúvidas · clique para expandir)
+> > [!question]- 19/11 07:39 · Legislação Tributária Estadual (RS) · Treino de substituição tributária — instrumento normativo pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — ST ao atacadista por lei ordinária estadual; ST progressiva exige LC federal
+> > O Estado do Rio Grande do Sul pretende instituir a substituição tributária com atribuição ao estabelecimento atacadista do recolhimento do ICMS nas operações subsequentes, bem como disciplinar a substituição tributária progressiva. À luz da jurisprudência do STF, assinale a alternativa correta.
+> >
+> > (A) A ST atribuída ao atacadista exige lei complementar estadual, e a ST progressiva pode ser instituída por decreto estadual.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Ambas dependem exclusivamente de convênio no âmbito do CONFAZ, dispensando lei.</mark>
+> > (C) A ST atribuída ao atacadista pode ser instituída por decreto autônomo do Governador, sem lei prévia.
+> > (D) A ST progressiva pode ser criada por lei ordinária estadual, enquanto a ST ao atacadista exige lei complementar federal.
+> > (E) <mark style="background:#affad1">A ST atribuída ao atacadista pode ser instituída por lei ordinária estadual, regulamentada por decreto; já a ST progressiva reclama previsão em lei complementar federal.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Para o STF, a ==ST atribuída ao atacadista== nas operações subsequentes pode ser instituída por <span class="g-comp">lei ordinária estadual</span>, regulamentada por decreto (ADI 5.702/RS), enquanto a ==ST progressiva== exige previsão em <span class="g-comp">lei complementar federal</span> (RE 598.677/RS). A alternativa B erra ao dizer que ambas dispensam lei e dependem só de convênio CONFAZ — acordo entre Estados (art. 9º da LC 87/96) é exigência para a ST em operações interestaduais, não substitui a lei.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Modalidade / Situação | Instrumento exigido |
+> > > | --- | --- |
+> > > | ST atribuída ao **atacadista** (ADI 5.702/RS) | **Lei ordinária estadual**, regulamentada por decreto |
+> > > | ST **progressiva** (RE 598.677/RS) | **Lei complementar federal** |
+> > > | ST em operações **interestaduais** (LC 87/96, art. 9º) | **Acordo específico** entre Estados interessados |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (18/11 e 19/11): misturar o acordo entre Estados da ST interestadual com a exigência de lei para instituir a ST (ordinária estadual no atacadista; LC federal na progressiva).
+> >
+> > > [!tip] 💡 Macete
+> > > Atacadista = lei ordinária estadual (+ decreto); Progressiva = LC federal; Interestadual = acordo entre Estados.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#Substituição tributária — regras gerais e modalidades]]
+> > > **Fonte:** P2 - Legislação Tributária Estadual (RS).md:5434 (Resumo Jurisp. Trib., p. 32–33)
+>
+> > [!question]- 19/11 09:37 · Legislação Tributária Estadual (RS) · Treino de antecipação de pagamento do ICMS pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — não é benefício fiscal e dispensa lei complementar
+> > Segundo a jurisprudência do STF sobre o regime de antecipação de pagamento do ICMS instituído por Estado-membro, assinale a alternativa correta.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Configura benefício fiscal próprio, exigindo convênio unânime no CONFAZ e lei complementar federal.</mark>
+> > (B) <mark style="background:#affad1">Não configura benefício fiscal próprio e não atrai a exigência de regulamentação por lei complementar.</mark>
+> > (C) Exige lei complementar federal por se equiparar integralmente à substituição tributária progressiva.
+> > (D) É inconstitucional em qualquer hipótese, por antecipar a cobrança antes do encerramento do período de apuração.
+> > (E) Só pode ser instituído mediante resolução do Senado Federal com alíquota uniforme em todo o território nacional.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Para o STF (ADI 2.805/RS, Info 1144), o regime de ==antecipação de pagamento do ICMS== <span class="g-cond">não é benefício fiscal próprio</span> (pelo contrário, antecipa a entrada de caixa para o Fisco) e <span class="g-comp">não atrai a exigência de regulamentação por lei complementar</span>. A alternativa A erra duas vezes: chama antecipação de benefício fiscal e exige convênio CONFAZ + LC federal.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Instituto no ICMS | É benefício fiscal? | Exige LC federal / CONFAZ? |
+> > > | --- | --- | --- |
+> > > | **Antecipação de pagamento** (ADI 2.805/RS) | **Não** | **Dispensa** LC federal e convênio |
+> > > | **Diferimento** (ADI 2.056) | **Não** (só adia pagamento) | **Dispensa** convênio |
+> > > | **ST progressiva** (RE 598.677/RS) | Não | **Exige** LC federal |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (18/11 e 19/11): tratar antecipação de pagamento como benefício fiscal ou exigir LC/CONFAZ — antecipar cobrança favorece o Fisco, não concede benefício.
+> >
+> > > [!tip] 💡 Macete
+> > > Antecipação cobra mais cedo: não é benefício, dispensa CONFAZ e dispensa LC federal.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#Antecipação tributária parcial e total]]
+> > > **Fonte:** P2 - Legislação Tributária Estadual (RS).md:5500 (STF, ADI 2.805/RS; Resumo Jurisp. Trib., p. 32)
+>
+> > [!question]- 19/11 09:37 · Legislação Tributária Estadual (RS) · Treino de apuração e pagamento do ICMS-RS pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — Executivo não pode condicionar prazo de pagamento a garantia
+> > Um regulamento estadual do ICMS no Rio Grande do Sul pretende condicionar a concessão de determinado prazo de pagamento do imposto à prestação de garantia pelo contribuinte. À luz da Lei Estadual do ICMS-RS, essa exigência é
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">válida, pois a lei autoriza expressamente o Poder Executivo a condicionar o prazo de pagamento à prestação de garantia.</mark>
+> > (B) válida apenas para contribuintes do comércio varejista ou em regime de estimativa.
+> > (C) válida somente quando acompanhada de incentivo financeiro à antecipação do pagamento.
+> > (D) <mark style="background:#affad1">vedada, pois o Poder Executivo não pode condicionar o prazo de pagamento do imposto à prestação de garantia.</mark>
+> > (E) obrigatória para contribuintes que apuram o imposto de forma centralizada no Estado.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Na Lei 8.820/89 (art. 24, § 2º, redação dada pela Lei 11.458/00), o ==Poder Executivo não pode condicionar o prazo de pagamento do ICMS à prestação de garantia==. A alternativa A cai justamente na redação **antiga** (antes de 2000), que dizia 'poderá' — hoje a lei <span class="g-cond">proíbe</span> essa condicionante.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (18/11 e 19/11): achar que o Executivo pode exigir garantia para dar prazo de pagamento (a lei de 2000 trocou 'poderá' por 'não pode').
+> >
+> > > [!tip] 💡 Macete
+> > > Prazo de pagamento do ICMS-RS: Executivo **não pode** exigir garantia (só pode dar incentivo financeiro à antecipação).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Obrigação principal: apuração e pagamento]]
+> > > **Fonte:** P2 - Legislação Tributária Estadual (RS).md:2891 (Lei 8.820/89, art. 24, § 2º, p. 63–64)
+>
+> > [!question]- 19/11 14:36 · Legislação Tributária Estadual (RS) · Treino de ITCD na jurisprudência do STF pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — alíquota é a da abertura da sucessão; a avaliação é marco da base
+> > Segundo a jurisprudência sumulada do STF, o imposto *causa mortis* é devido pela alíquota vigente
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">na data da avaliação dos bens.</mark>
+> > (B) <mark style="background:#affad1">ao tempo da abertura da sucessão.</mark>
+> > (C) na data da homologação do cálculo.
+> > (D) no trânsito em julgado da sentença de partilha.
+> > (E) no momento do pagamento do imposto.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Cada súmula do ITCD fixa um marco diferente: a ==alíquota== é a vigente <span class="g-prazo">ao tempo da abertura da sucessão</span> (Súmula 112); a **base de cálculo** é o valor dos bens <span class="g-prazo">na data da avaliação</span> (Súmula 113). **(A)** trouxe o marco da base para a alíquota.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | O quê | Marco | Súmula STF |
+> > > | --- | --- | --- |
+> > > | alíquota | abertura da sucessão | 112 |
+> > > | base de cálculo | data da avaliação | 113 |
+> > > | exigibilidade | após homologação do cálculo | 114 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC troca o marco da alíquota pelo da base (avaliação).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- ITCD: jurisprudência do STF e EC 132 (herdada da antiga nota da Bahia)]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7640` e `:7645` (Resumo Jurisp. Trib., p. 35)
+>
+> > [!question]- 19/11 14:36 · Legislação Tributária Estadual (RS) · Treino de multas formais da Lei 6.537/73 pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — declaração não anual do Simples: não entregar é 60 UPF-RS; 2,5% é para imposto informado a menor
+> > Na declaração não anual do Simples Nacional, a multa formal varia conforme a conduta. Assinale a correspondência **correta**.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Não entregar: 2,5% da diferença, mínimo de 15 UPF-RS.</mark>
+> > (B) <mark style="background:#affad1">Omitir ou errar, com imposto informado a menor: 2,5% da diferença, mínimo de 15 UPF-RS.</mark>
+> > (C) Omitir ou errar, com imposto informado a menor: 5% da diferença, mínimo de 30 UPF-RS.
+> > (D) Não entregar: 120 UPF-RS por período.
+> > (E) Qualquer outra informação incorreta: 30 UPF-RS.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Na declaração não anual do Simples, a multa segue a conduta: ==não entregar== é valor fixo, <span class="g-num">60 UPF-RS por período</span>; ==omitir ou errar com imposto a menor== é <span class="g-num">2,5% da diferença, mín. 15 UPF-RS</span>; outra informação, 15 UPF-RS. **(A)** colou o percentual da diferença na não entrega: sem declaração não há diferença informada para medir.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Conduta (Simples, não anual) | Multa |
+> > > | --- | --- |
+> > > | não entregar | 60 UPF-RS por período |
+> > > | imposto informado a menor | 2,5% da diferença, mín. 15 UPF-RS |
+> > > | outra informação | 15 UPF-RS |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (12/11, 13/11): o percentual migra para a conduta de não entregar.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7876` (Lei 6.537/73, art. 11, IV, "i")
+>
+> > [!question]- 19/11 14:36 · Legislação Tributária Estadual (RS) · Treino de recurso voluntário (Lei 6.537/73) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — recurso voluntário fora do prazo é recebido sem efeito suspensivo
+> > Sobre o recurso voluntário, assinale a **correta**.
+> >
+> > (A) É interposto no mesmo prazo da impugnação, 30 dias da intimação, com efeito suspensivo.
+> > (B) Admite qualquer meio de prova, inclusive a pericial.
+> > (C) Cabe também das decisões de primeira e única instância, nos Autos de até 3.850 UPF-RS.
+> > (D) <mark style="background:#affad1">Se interposto fora do prazo, é recebido sem efeito suspensivo, e o Relator julga a tempestividade.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">Se interposto fora do prazo, a repartição não o recebe.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O recurso intempestivo ==não é barrado na porta==: é <span class="g-cond">recebido sem efeito suspensivo</span>, e quem decide a tempestividade é o <span class="g-comp">Relator</span>. **(E)** troca isso pela recusa de recebimento. O prazo é de <span class="g-prazo">15 dias da intimação</span> (a impugnação é que tem 30), com efeito suspensivo, e só cabe prova documental.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Intempestivo: a FCC diz que 'não é recebido'; a lei diz que é recebido sem efeito suspensivo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: processo contencioso, recursos e definitividade]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8529` (Lei 6.537/73, arts. 44 a 46)
+>
+> > [!question]- 19/11 14:36 · Legislação Tributária Estadual (RS) · Treino de multas formais da Lei 6.537/73 pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — omitir registro de saída isenta é 10 UPF-RS fixos; 10% mín. 30 é não emitir o documento
+> > Deixar de registrar o documento fiscal de uma saída **isenta** de mercadoria sujeita o contribuinte a multa de
+> >
+> > (A) 5% do valor das mercadorias, mínimo de 5 UPF-RS.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">10% do valor das mercadorias, mínimo de 30 UPF-RS.</mark>
+> > (C) <mark style="background:#affad1">10 UPF-RS.</mark>
+> > (D) 50 UPF-RS por mês.
+> > (E) 20% do valor consignado, mínimo de 10 UPF-RS.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Duas condutas vizinhas com a mesma saída isenta: ==não emitir== o documento é <span class="g-num">10% do valor, mín. 30 UPF-RS</span> (II, "d"); emitido mas ==não registrado== é multa fixa de <span class="g-num">10 UPF-RS</span> (III, "c"). **(B)** é a multa de não emitir. Não registrar a **entrada** é 5%, mín. 5 UPF-RS.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Conduta (saída isenta/paga) | Multa |
+> > > | --- | --- |
+> > > | não emitir documento | 10% do valor, mín. 30 UPF-RS |
+> > > | não registrar documento de saída | 10 UPF-RS |
+> > > | não registrar documento de entrada | 5% do valor, mín. 5 UPF-RS |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O '10' das duas multas: 10% (não emitir) × 10 UPF-RS (não registrar).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7863`, `:7856` e `:7929` (Lei 6.537/73, art. 11, II, "d", e III, "b" e "c")
+>
+> > [!question]- 19/11 14:36 · Legislação Tributária Estadual (RS) · Treino de multas formais da Lei 6.537/73 pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — UPF-RS da multa é a do mês imediatamente anterior ao da lavratura
+> > Sobre as multas formais da Lei 6.537/73, considere:
+> > I. Deixar de entregar guia informativa não anual: 120 UPF-RS por guia; para a empresa do Simples Nacional, 30 UPF-RS por guia.
+> > II. As multas fixadas em UPF-RS usam o valor da UPF-RS do mês da lavratura do Auto.
+> > III. Pago o crédito depois do 30º dia da notificação do Auto e antes da inscrição em Dívida Ativa, a multa da infração formal é reduzida em 25%.
+> > Está **correto** o que se afirma em
+> >
+> > (A) I, apenas.
+> > (B) II e III, apenas.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">I, II e III.</mark>
+> > (D) <mark style="background:#affad1">I e III, apenas.</mark>
+> > (E) I e II, apenas.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A multa formal em UPF-RS é convertida pela ==UPF-RS do mês imediatamente anterior== ao da lavratura do Auto, não a do próprio mês: por isso a II é falsa. A I está certa (guia não anual: <span class="g-num">120 UPF-RS</span>; Simples: <span class="g-num">30 UPF-RS</span> por guia; os 60 UPF-RS são da **declaração** não anual do Simples, outra alínea) e a III também (redução de <span class="g-num">25%</span>). **(C)** aceitou a II.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Simples Nacional | Não entregar |
+> > > | --- | --- |
+> > > | guia informativa não anual | 30 UPF-RS por guia |
+> > > | declaração não anual | 60 UPF-RS por período |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > 'Mês da lavratura' no lugar de 'mês anterior'; e 30 (guia) × 60 (declaração) no Simples.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7886`, `:7870` e `:7827` (Lei 6.537/73, art. 10, § 5º, e art. 11, IV, "c", e § 2º)
+>
+> > [!question]- 19/11 15:40 · Legislação Tributária Estadual (RS) · Treino de mostruário no RICMS pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — produto de várias unidades (calçado) só é mostruário com uma unidade de cada parte
+> > Uma calçadista remete ao seu representante comercial amostras com valor comercial, para ele apresentar aos clientes. Pelo RICMS, é operação com **mostruário** a remessa de
+> >
+> > (A) três pares idênticos do mesmo modelo, cor e acabamento, em numerações diferentes.
+> > (B) <mark style="background:#affad1">um pé de cada modelo da coleção.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">um par completo de cada modelo.</mark>
+> > (D) amostras sem valor comercial a potenciais clientes.
+> > (E) amostras com valor comercial a terceiros que não são empregados nem representantes.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Mostruário é amostra para mostrar, não para vender: em produto formado por ==mais de uma unidade== (meias, calçados, luvas, brincos), só conta como mostruário se tiver <span class="g-cond">apenas uma unidade das partes</span>. Um **par** completo já é o produto vendável; o mostruário é **um pé**. **(C)** ignorou a NOTA 02.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > 'Par completo' parece amostra natural, mas a NOTA 02 exige uma unidade das partes.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:671` e `:669` (RICMS, Livro I, art. 1º, XXI, NOTAS 01 e 02)
+>
+> > [!question]- 19/11 15:40 · Legislação Tributária Estadual (RS) · Treino de multas formais da Lei 6.537/73 pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — Simples que não entrega a declaração não anual paga 60 UPF-RS por período; 30 é da guia
+> > Uma empresa do Simples Nacional **deixou de entregar** a declaração não anual de um período. A multa formal é de
+> >
+> > (A) 2,5% do imposto devido no período, mínimo de 15 UPF-RS.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">30 UPF-RS por guia.</mark>
+> > (C) <mark style="background:#affad1">60 UPF-RS por período.</mark>
+> > (D) 120 UPF-RS por período.
+> > (E) 15 UPF-RS.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Você tinha certeza e a regra é outra: no Simples há ==duas obrigações== diferentes. Deixar de entregar a ==declaração não anual== custa <span class="g-num">60 UPF-RS por período</span> (IV, "i"); deixar de entregar a ==guia informativa não anual== custa <span class="g-num">30 UPF-RS por guia</span> (IV, "c"). **(B)** trouxe a multa da guia para a declaração.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Simples Nacional | Multa |
+> > > | --- | --- |
+> > > | guia informativa não anual não entregue | 30 UPF-RS por guia |
+> > > | declaração não anual não entregue | 60 UPF-RS por período |
+> > > | declaração com imposto a menor | 2,5% da diferença, mín. 15 UPF-RS |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (12/11, 13/11, 19/11 P3) e agora ilusão de saber: 30 (guia) × 60 (declaração).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7876` e `:7870` (Lei 6.537/73, art. 11, IV, "c" e "i")
+>
+> > [!question]- 19/11 15:40 · Legislação Tributária Estadual (RS) · Treino de Dívida Ativa (Lei 6.537/73) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — sem impugnação, inscrição automática até o 61º dia da notificação
+> > O Auto foi notificado, e o sujeito passivo não pagou nem impugnou. A inscrição em Dívida Ativa é feita automaticamente
+> >
+> > (A) até o 31º dia da notificação do Auto.
+> > (B) <mark style="background:#affad1">até o 61º dia da notificação do Auto.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">assim que se esgota o prazo de 15 dias para pagar.</mark>
+> > (D) até o 180º dia da notificação do Auto.
+> > (E) só depois de frustrada a cobrança amigável.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A inscrição é ==automática== e o marco depende do caso: ==sem impugnação==, até o <span class="g-prazo">61º dia da notificação</span> do Auto (30 dias de impugnação mais 30 de folga); ==com impugnação==, assim que esgotados os prazos (inclusive os 15 dias do art. 66); ==parcelamento cancelado==, até o <span class="g-prazo">31º dia</span> do cancelamento. **(C)** pegou os 15 dias do cumprimento da decisão.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Inscrição automática |
+> > > | --- | --- |
+> > > | sem impugnação | até o 61º dia da notificação |
+> > > | com impugnação | esgotados os prazos |
+> > > | parcelamento cancelado | até o 31º dia do cancelamento |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > 15 dias é o prazo de cumprimento da decisão (art. 66), não o da inscrição.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: efeitos das decisões, inadimplemento, dívida ativa e parcelamento]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8697` e `:8724` (Lei 6.537/73, art. 67, parágrafo único)
+>
+> > [!question]- 19/11 15:40 · Legislação Tributária Estadual (RS) · Treino de normas aplicáveis ao ICMS (Lei 8.820/89) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — o CTN só se aplica ao ICMS gaúcho supletiva ou subsidiariamente
+> > Sobre a Lei 8.820/89, é **incorreto** afirmar:
+> >
+> > (A) mercadoria é o bem móvel, novo ou usado, inclusive semoventes.
+> > (B) a energia elétrica é considerada mercadoria.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">aplicam-se ao ICMS a Lei 6.537/73 e, supletiva ou subsidiariamente, o CTN.</mark>
+> > (D) <mark style="background:#affad1">o CTN prevalece sobre a Lei 8.820/89, que só se aplica supletivamente.</mark>
+> > (E) o procedimento tributário administrativo do ICMS segue a Lei 6.537/73.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A hierarquia é a inversa da (D): a lei gaúcha regula o ICMS, com a Lei 6.537/73 para o procedimento, e o ==CTN entra só supletiva ou subsidiariamente==. **(C)** é a cópia literal do art. 53, por isso é correta; o item pedia a **incorreta**, que é a (D).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Comando 'incorreto': você marcou a alternativa literal (correta).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:489` e `:542` (Lei 8.820/89, art. 53)
+>
+> > [!question]- 19/11 15:40 · Legislação Tributária Estadual (RS) · Treino de multas formais da Lei 6.537/73 pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — não registrar saída isenta é 10 UPF-RS; 5% mín. 5 é da entrada não registrada
+> > Numa saída isenta, o contribuinte emitiu a nota, mas **não a registrou**. Noutra saída isenta, **nem emitiu** a nota. As multas são, respectivamente,
+> >
+> > (A) <mark style="background:#affad1">10 UPF-RS; e 10% do valor das mercadorias, mínimo de 30 UPF-RS.</mark>
+> > (B) 10% do valor das mercadorias, mínimo de 30 UPF-RS; e 10 UPF-RS.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">5% do valor, mínimo de 5 UPF-RS; e 10% do valor, mínimo de 30 UPF-RS.</mark>
+> > (D) 10 UPF-RS; e 20% do valor, mínimo de 10 UPF-RS.
+> > (E) 10 UPF-RS nas duas.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Três condutas vizinhas: ==saída isenta não registrada== → <span class="g-num">10 UPF-RS</span>; ==entrada não registrada== → <span class="g-num">5% do valor, mín. 5 UPF-RS</span>; ==saída isenta sem nota== → <span class="g-num">10% do valor, mín. 30 UPF-RS</span>. **(C)** trouxe a multa da **entrada** para a saída. A segunda parte você acertou.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Conduta | Multa |
+> > > | --- | --- |
+> > > | não registrar entrada | 5% do valor, mín. 5 UPF-RS |
+> > > | não registrar saída isenta/paga | 10 UPF-RS |
+> > > | não emitir nota de saída isenta/paga | 10% do valor, mín. 30 UPF-RS |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (19/11 P3): agora a troca foi entrada × saída.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7863` e `:7856` (Lei 6.537/73, art. 11, II, "d", e III, "b" e "c")
+>
+> > [!question]- 19/11 15:40 · Legislação Tributária Estadual (RS) · Treino de efeitos das decisões (Lei 6.537/73) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — lançamento improcedente: depósito volta de ofício em até 60 dias, com SELIC
+> > O lançamento foi julgado improcedente em decisão definitiva. O depósito em dinheiro feito pelo sujeito passivo
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">é convertido em receita orçamentária.</mark>
+> > (B) <mark style="background:#affad1">é restituído de ofício, em até 60 dias, com juros pela SELIC.</mark>
+> > (C) é restituído a requerimento, em até 180 dias.
+> > (D) é restituído de ofício, em até 15 dias, sem acréscimos.
+> > (E) fica compensado com débitos futuros do contribuinte.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Quem ganhou recebe de volta ==sem pedir==: o depósito é restituído ==de ofício==, em até <span class="g-prazo">60 dias</span>, com SELIC (art. 69-A). A ==conversão em receita== (A) é o destino do depósito do contribuinte que **perdeu** ou deixou esgotar os prazos sem pagar nem impugnar (art. 67, I).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A conversão em receita vale para quem perdeu, não para quem ganhou.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: efeitos das decisões, inadimplemento, dívida ativa e parcelamento]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8752` e `:8697` (Lei 6.537/73, arts. 67, I, e 69-A)
+>
+> > [!question]- 19/11 15:40 · Legislação Tributária Estadual (RS) · Treino de isenções da Lei 8.109/85 pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — Certificado de Regularidade do ICMS: isenção nos serviços mercantis, prova com o próprio certificado
+> > Quem possui Certificado de Regularidade do ICMS
+> >
+> > (A) é isento de todas as taxas estaduais.
+> > (B) é isento só da taxa de licenciamento de veículo.
+> > (C) <mark style="background:#affad1">é isento das taxas dos serviços necessários às suas atividades mercantis e comprova a condição com o próprio certificado.</mark>
+> > (D) tem redução de 50% nas taxas, mediante requerimento.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">é isento, desde que comprove por documento do órgão estadual ser microempresa.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Cada isenção tem a sua prova: o ==Certificado de Regularidade do ICMS== isenta as taxas dos <span class="g-cond">serviços necessários às atividades mercantis</span>, e a prova é ==o próprio certificado== (§ 1º, "c"). O ==documento do órgão estadual== (E) é a prova da **microempresa e do microprodutor rural** (§ 1º, "b").
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Isenção | Prova |
+> > > | --- | --- |
+> > > | microempresa e microprodutor rural | documento do órgão estadual |
+> > > | Certificado de Regularidade do ICMS | o próprio certificado |
+> > > | 2ª via da Cédula (roubo) | Boletim de Ocorrência |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Prova da microempresa trazida para o Certificado de Regularidade.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.109/85: isenções (art. 3º)]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:10565` e `:10518` (Lei 8.109/85, art. 3º, XVII, e § 1º, "c")
+
 ### 18/11
 
 > [!calendar]- 📅 18/11/2026 (13 dúvidas · clique para expandir)

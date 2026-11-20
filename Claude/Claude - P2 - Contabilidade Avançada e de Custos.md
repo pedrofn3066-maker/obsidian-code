@@ -8,6 +8,176 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 19/11
+
+> [!question]- 19/11/2026 · P2 - Contabilidade Avançada e de Custos · baixa Fornecedores e reconhece financiamento bancário (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> No ==risco sacado==, a essência supera a forma: o banco paga o fornecedor e a compradora passa a dever ao **banco**, com juros. Lançamento: **D — Fornecedores**, **D — (-) Encargos Financeiros a Transcorrer**, **C — Financiamentos (Risco Sacado)**; juros vão para **Despesa Financeira** na DRE.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Rubrica | Antes do risco sacado | Depois do risco sacado |
+> > | --- | --- | --- |
+> > | Passivo Circulante | Fornecedores (comercial) | Financiamentos — Risco Sacado (bancário) |
+> > | Encargos da antecipação | Não há juros explícitos | (-) Encargos a Transcorrer → Despesa Financeira na DRE |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Risco Sacado ou *Forfait* (Confirming / Operação Fornecedor-Banco)]] — P2 - Contabilidade Avançada e de Custos.md:3088-3096
+
+> [!question]- 19/11/2026 · P2 - Contabilidade Avançada e de Custos · DRA autônoma e fora da Lei 6.404 (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> A ==DRA== é do CPC 26, não da Lei 6.404. No Brasil é obrigatória e ==autônoma==: nunca dentro da DMPL nem colada na DRE.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Demonstração | Lei 6.404 | CPC 26 |
+> > | --- | --- | --- |
+> > | DRA | não prevista | obrigatória, autônoma |
+> > | DFC | fechada só com PL ≥ R$ 2 mi | idem |
+> > | DVA | só aberta | se exigida |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#2. O Conjunto Completo de Demonstrações Contábeis (item 10)]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5952` e `:5982`
+
+> [!question]- 19/11/2026 · P2 - Contabilidade Avançada e de Custos · resgate só nas três hipóteses (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Debênture ==perpétua==: resgate só em três casos, falta de ==juros==, ==dissolução== ou condição da ==escritura==. Nunca "a pedido do debenturista".
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#1. Características e Debêntures Perpétuas]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3202` · Lei 6.404/76, art. 55, § 4º (literal na nota, :3228)
+
+> [!question]- 19/11/2026 · P2 - Contabilidade Avançada e de Custos · mesmos métodos = consistência, não comparabilidade (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> ==Consistência== = mesmos métodos para os mesmos itens (o meio). ==Comparabilidade== = ver semelhanças e diferenças (o fim). Uniformidade não é objetivo.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#2. Características de Melhoria]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:310` · CPC 00 (R2), item 2.26
+
+> [!question]- 19/11/2026 · P2 - Contabilidade Avançada e de Custos · prêmio no passivo, não reserva de capital (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Prêmio na emissão de debêntures: ==passivo== (prêmio a apropriar), apropriado ==pela taxa efetiva==, reduzindo a despesa financeira. Reserva de capital é regra morta.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#2. Mensuração Inicial e o Fim das Reservas de Prêmio no PL (CPC 08)]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3210` · CPC 08 (R1), item 14 (literal na nota)
+
+> [!question]- 19/11/2026 · P2 - Contabilidade Avançada e de Custos · waiver depois do balanço não salva o não circulante (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Covenant violado: dívida ==circulante==, salvo ==waiver até a data do balanço== por 12 meses ou mais. Acordo depois de 31/12 não reclassifica.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#4. Regras Específicas do Balanço Patrimonial (itens 54 a 80A)]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6062-6063` · CPC 26, itens 74 e 75
+
+> [!question]- 19/11/2026 · P2 - Contabilidade Avançada e de Custos · deságio é redutora do passivo (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> ==Deságio== = redutora do passivo; despesa ==pela taxa efetiva==, maior que a nominal. ==Prêmio== = acréscimo ao passivo; despesa menor que a nominal. Nenhum dos dois passa pelo PL.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#2. Mensuração Inicial e o Fim das Reservas de Prêmio no PL (CPC 08)]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3217` · CPC 08 (R1)
+
+> [!question]- 19/11/2026 · P2 - Contabilidade Avançada e de Custos · líquido de retificadora não é compensação (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Vedação de compensação: ativo × passivo, receita × despesa. Ativo ==líquido de retificadora== (PECLD, depreciação, impairment) ==não é compensação==.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Proibição Geral de Compensação e Contas Retificadoras (itens 32 a 35)]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6009` · CPC 26, item 33
+
+> [!question]- 19/11/2026 · P2 - Contabilidade Avançada e de Custos · custos reduzem o passivo, não são despesa imediata (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Custos de transação de dívida: ==redutora do passivo==, apropriados ==pela taxa efetiva==. Nada de despesa no dia da captação.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#2. Mensuração Inicial e o Fim das Reservas de Prêmio no PL (CPC 08)]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3220` · CPC 08 (R1); FCC SEFAZ-GO 2026 Q26 (na nota)
+
+> [!question]- 19/11/2026 · P2 - Contabilidade Avançada e de Custos · matching não é objetivo autônomo (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> ==Matching== é consequência, não objetivo: decorre do reconhecimento de ativos e passivos e ==não autoriza== ativo ou passivo que não atenda à definição.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Capítulo 5: Reconhecimento e Desreconhecimento]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:418` · CPC 00 (R2), item 5.5
+
+> [!question]- 19/11/2026 · P2 - Contabilidade Avançada e de Custos · aplicação retrospectiva material pede o BP de 01/01/X1 (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> ==3º balanço==: aplicação ou reapresentação retrospectiva, ou reclassificação, com efeito material ⇒ BP no ==início do comparativo mais antigo== (X2, X1 e 01/01/X1). Só balanço, sem DRE extra.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#O 3º Balanço Patrimonial (itens 40A a 40D)]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6017-6021` · CPC 26, item 40A
+
+> [!question]- 19/11/2026 · P2 - Contabilidade Avançada e de Custos · mercado + saída + sem custos de transação = valor justo (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> ==Valor justo== = premissa do ==mercado==, valor de ==saída==, sem custos de transação. Custo corrente é ==entrada== (reposição). Valor em uso é premissa da ==entidade==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Base | Premissa | Fluxo | Custos de transação |
+> > | --- | --- | --- | --- |
+> > | Custo histórico | transação | entrada | somam |
+> > | Custo corrente | transação hoje | entrada | somam |
+> > | Valor justo | mercado | saída | não entram |
+> > | Valor em uso / cumprimento | entidade | saída | só os da alienação |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Capítulo 6: Bases de Mensuração]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:432` · CPC 00 (R2), itens 6.12 a 6.22
+
+> [!question]- 19/11/2026 · P2 - Contabilidade Avançada e de Custos · diferido é sempre não circulante (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> ==Tributo diferido== (ativo ou passivo) = ==sempre não circulante==, mesmo que realize em 8 meses. O prazo de 12 meses não se aplica.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#4. Regras Específicas do Balanço Patrimonial (itens 54 a 80A)]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6047` · CPC 26, item 56
+
+> [!question]- 19/11/2026 · P2 - Contabilidade Avançada e de Custos · banco em liquidação extrajudicial vai para o ARLP (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> ==Disponibilidade== exige liquidez imediata. Banco em ==liquidação extrajudicial== ou bloqueio além do exercício seguinte ⇒ ==ARLP==.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Ativo Circulante (AC) — Critérios de Composição (art. 179, I)]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6253`
+
+> [!question]- 19/11/2026 · P2 - Contabilidade Avançada e de Custos · custos de transação reduzem o passivo, não somam (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> Debênture: passivo inicial = ==valor líquido captado== (preço de venda − custos). ==Prêmio soma==, ==custos subtraem==; tudo vai ao resultado pela taxa efetiva.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#2. Mensuração Inicial e o Fim das Reservas de Prêmio no PL (CPC 08)]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3220` e lupa `:3230-3237` · CPC 08 (R1)
+
+> [!question]- 19/11/2026 · P2 - Contabilidade Avançada e de Custos · perda vai ao resultado, contra perdas acumuladas (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> Impairment: ==D Perda (despesa) / C Perdas acumuladas (retificadora)==. PL só absorve se houver ==reserva de reavaliação== do ativo, até o saldo; o excesso vai ao resultado.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#2.3. Roteiro de Cálculo e Reconhecimento da Perda]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2338` e `:2345` · CPC 01
+
+> [!question]- 19/11/2026 · P2 - Contabilidade Avançada e de Custos · vale o menor teto: perda reconhecida ou valor sem a perda (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> Reversão de impairment: o ==menor== entre a ==perda reconhecida== e o ==valor contábil sem a perda== (custo − amortização normal). Nunca até o valor recuperável. Goodwill não reverte.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Teto | Valor | Saldo máximo |
+> > | --- | --- | --- |
+> > | Perda reconhecida | 180.000 | 820.000 |
+> > | Contábil sem a perda | — | 800.000 |
+> > | Vale o menor | 160.000 | 800.000 |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#2.3. Roteiro de Cálculo e Reconhecimento da Perda]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2341-2343` · CPC 01
+
+> [!question]- 19/11/2026 · P2 - Contabilidade Avançada e de Custos · base é o valor líquido; taxa é a efetiva (análise enxuta do lote 2 da /aula)
+> **Explicação do Tutor:**
+> Debênture no cálculo: ==base = preço de venda − custos==; despesa = base × ==taxa efetiva==; saldo = base + despesa − parcela. Taxa nominal e valor de face só servem para a parcela.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Passo | Conta | Valor |
+> > | --- | --- | --- |
+> > | Base | 42.800.000 − 416.000 | 42.384.000 |
+> > | Despesa | base × 9% | 3.814.560 |
+> > | Saldo final | base + despesa − parcela | 40.939.609 |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#2. Mensuração Inicial e o Fim das Reservas de Prêmio no PL (CPC 08)]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3220` e prova anterior na nota (:3240, FCC SEFAZ-GO 2026 Q26, gab. E)
+
+> [!question]- 19/11/2026 · P2 - Contabilidade Avançada e de Custos · mesma série, mesmo valor nominal e mesmos direitos (análise enxuta do lote 2 da /aula)
+> **Explicação do Tutor:**
+> Debêntures: ==várias emissões== possíveis, cada uma em ==séries==; dentro da série, ==igual valor nominal e mesmos direitos==. Valor nominal em moeda nacional, salvo obrigação que a lei permita em moeda estrangeira.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#1. Características e Debêntures Perpétuas]] — Lei 6.404/76, art. 53 e parágrafo único (`.vault-meta/pdf-md/Lei 6.404-1976 S.A. (Planalto, consolidada).md:1426`); art. 54 (moeda nacional); art. 55, § 4º (perpétua)
+
 ### 18/11
 
 > [!question]- 18/11/2026 · P2 - Contabilidade Avançada e de Custos · dívida vira financiamento bancário, não fica em Fornecedores (análise enxuta do lote R5 da /revisao S1)

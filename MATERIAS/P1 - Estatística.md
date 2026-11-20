@@ -833,6 +833,14 @@ $$P(A \cap B) = P(A)P(B), \quad P(A \cap C) = P(A)P(C), \quad P(B \cap C) = P(B)
 > [!warning]- Lupa: a pegadinha clássica de banca!
 > Se $P(A) > 0$ e $P(B) > 0$, eventos **mutuamente excludentes são fortemente dependentes**: se $A$ ocorre, a chance de $B$ cai a zero ($P(B \mid A) = 0 \ne P(B)$). Só poderiam ser ambos se pelo menos um deles tivesse probabilidade $0$.
 
+> [!example]- 📊 Gráfico: excludentes × independentes × nem um nem outro (um lançamento de dado)
+> Exemplo ilustrativo (sem lastro). Os números saem das fórmulas da tabela acima.
+> ![[Grafico - eventos excludentes x independentes.png]]
+
+> [!example]- 📊 Gráfico: independência vista como área
+> Exemplo ilustrativo (sem lastro). $P(A \cap B)$ é o retângulo de lados $P(A)$ e $P(B)$.
+> ![[Grafico - independencia como area.png]]
+
 > [!tip] Ponte com o cofre
 > A independência entre ensaios repetidos é a hipótese central de Bernoulli e Binomial em [[#Distribuições Discretas]].
 ## Probabilidade do Evento Complementar

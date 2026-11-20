@@ -8,6 +8,49 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 19/11
+
+> [!question]- 19/11/2026 · P1 - Auditoria · terceiro grupo de usuários é só da administração FEDERAL com atribuição de fiscalização (análise enxuta do lote P5 da /slot S5)
+> **Explicação do Tutor:**
+> Usuários do SPED = ==RFB== + ==fiscos estaduais, distrital e municipais por convênio== + ==órgãos federais== (diretos e indiretos) com atribuição de regulação, normatização, controle e fiscalização. Estado e Município sem convênio não são usuários; órgão federal sem atribuição de fiscalização também não.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Usuário | Como entra |
+> > | --- | --- |
+> > | Receita Federal | administra o SPED |
+> > | Fiscos de Estados, DF e Municípios | mediante convênio com a RFB |
+> > | Órgãos federais diretos e indiretos | se tiverem atribuição legal de regulação, normatização, controle e fiscalização |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#1. DECRETO Nº 6.022/2007]] — `MATERIAS/P1 - Auditoria.md:1299-1302` · Decreto 6.022/2007, art. 3º
+
+> [!question]- 19/11/2026 · P1 - Auditoria · recibo da ECD dispensa a autenticação dos livros pela Junta (análise enxuta do lote P5 da /slot S5)
+> **Explicação do Tutor:**
+> ECD transmitida: ==supre o papel== e o recibo ==dispensa a autenticação== na Junta Comercial. Não dispensa a ==guarda dos livros e documentos== nos prazos legais. ECD = livros contábeis; ECF = IRPJ e CSLL (substituiu a DIPJ).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Efeito da ECD transmitida | Sim ou não |
+> > | --- | --- |
+> > | Supre a escrituração em papel | sim |
+> > | Recibo dispensa autenticação na Junta | sim |
+> > | Dispensa guardar livros e documentos | não |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#4. ECD e ECF (outros módulos do SPED)]] — `MATERIAS/P1 - Auditoria.md:1707` (IN RFB 2.003/2021, arts. 6º e 9º) · `:1298` (Decreto 6.022/2007) · `:1328-1329`
+
+> [!question]- 19/11/2026 · P1 - Auditoria · empréstimo simulado é passivo fictício, sem ativo oculto (análise enxuta do lote P6 da /slot S5)
+> **Explicação do Tutor:**
+> Empréstimo simulado escriturado: a dívida está registrada e não existe, logo ==passivo fictício==; a entrada de caixa também é fictícia, e o ==Caixa fica superavaliado==. Oculto = existe e não foi registrado; fictício = foi registrado e não existe. Vale para Ativo e para Passivo.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Registrado? | Existe? |
+> > | --- | --- | --- |
+> > | Oculto (Ativo ou Passivo) | não | sim |
+> > | Fictício (Ativo ou Passivo) | sim | não |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)]] — `MATERIAS/P1 - Auditoria.md:907-912` e lupa `:989-995` · SEFAZ-SP 2025 Básicos Q73 (caso III) · `Erradas/ERRO AUDITORIA.md:1603`
+
 ### 16/11
 
 > [!question]- 16/11/2026 · P1 - Auditoria · vouching vai do registro ao documento e testa existência (análise enxuta do lote R1 da /revisao S1)

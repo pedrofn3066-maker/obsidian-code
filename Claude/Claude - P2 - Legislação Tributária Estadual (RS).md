@@ -8,6 +8,182 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 19/11
+
+> [!question]- 19/11/2026 · P2 - Legislação Tributária Estadual (RS) · ST ao atacadista por lei ordinária estadual; ST progressiva exige LC federal (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> Separe três caixas na ST: ==atacadista== (ST nas operações subsequentes) cabe em **lei ordinária estadual** regulamentada por decreto (ADI 5.702/RS); ==ST progressiva== (para frente, regra geral) exige **lei complementar federal** (RE 598.677/RS); e ==acordo CONFAZ== só entra na ST **interestadual**, nunca dispensando lei.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Modalidade / Situação | Instrumento exigido |
+> > | --- | --- |
+> > | ST atribuída ao **atacadista** (ADI 5.702/RS) | **Lei ordinária estadual**, regulamentada por decreto |
+> > | ST **progressiva** (RE 598.677/RS) | **Lei complementar federal** |
+> > | ST em operações **interestaduais** (LC 87/96, art. 9º) | **Acordo específico** entre Estados interessados |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#Substituição tributária — regras gerais e modalidades]] — P2 - Legislação Tributária Estadual (RS).md:5434 (Resumo Jurisp. Trib., p. 32–33)
+
+> [!question]- 19/11/2026 · P2 - Legislação Tributária Estadual (RS) · não é benefício fiscal e dispensa lei complementar (análise enxuta do lote R2 da /revisao S1)
+> **Explicação do Tutor:**
+> Pense no sentido econômico: ==antecipação de pagamento do ICMS== faz o contribuinte pagar **mais cedo**, então **não é benefício fiscal próprio** (não precisa de CONFAZ) e **não exige lei complementar** (STF, ADI 2.805/RS).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Instituto no ICMS | É benefício fiscal? | Exige LC federal / CONFAZ? |
+> > | --- | --- | --- |
+> > | **Antecipação de pagamento** (ADI 2.805/RS) | **Não** | **Dispensa** LC federal e convênio |
+> > | **Diferimento** (ADI 2.056) | **Não** (só adia pagamento) | **Dispensa** convênio |
+> > | **ST progressiva** (RE 598.677/RS) | Não | **Exige** LC federal |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#Antecipação tributária parcial e total]] — P2 - Legislação Tributária Estadual (RS).md:5500 (STF, ADI 2.805/RS; Resumo Jurisp. Trib., p. 32)
+
+> [!question]- 19/11/2026 · P2 - Legislação Tributária Estadual (RS) · Executivo não pode condicionar prazo de pagamento a garantia (análise enxuta do lote R2 da /revisao S1)
+> **Explicação do Tutor:**
+> Guarde a proibição seca da Lei 8.820/89 (art. 24, § 2º): o ==Poder Executivo não pode condicionar o prazo de pagamento a garantia==. O que o Executivo **pode** fazer no art. 24 é dar incentivo financeiro à antecipação (§ 3º), nunca exigir garantia pelo prazo.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Obrigação principal: apuração e pagamento]] — P2 - Legislação Tributária Estadual (RS).md:2891 (Lei 8.820/89, art. 24, § 2º, p. 63–64)
+
+> [!question]- 19/11/2026 · P2 - Legislação Tributária Estadual (RS) · alíquota é a da abertura da sucessão; a avaliação é marco da base (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Três marcos, três súmulas: ==alíquota → abertura da sucessão== (112); ==base → data da avaliação== (113); ==exigência → depois da homologação do cálculo== (114). A morte fixa a lei aplicável (alíquota); a avaliação fixa o valor.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | O quê | Marco | Súmula STF |
+> > | --- | --- | --- |
+> > | alíquota | abertura da sucessão | 112 |
+> > | base de cálculo | data da avaliação | 113 |
+> > | exigibilidade | após homologação do cálculo | 114 |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- ITCD: jurisprudência do STF e EC 132 (herdada da antiga nota da Bahia)]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7640` e `:7645` (Resumo Jurisp. Trib., p. 35)
+
+> [!question]- 19/11/2026 · P2 - Legislação Tributária Estadual (RS) · declaração não anual do Simples: não entregar é 60 UPF-RS; 2,5% é para imposto informado a menor (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Simples, declaração não anual: ==não entregou → 60 UPF-RS/período==; ==informou imposto a menor → 2,5% da diferença (mín. 15)==; outro erro → 15. Percentual só existe quando há diferença para medir.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Conduta (Simples, não anual) | Multa |
+> > | --- | --- |
+> > | não entregar | 60 UPF-RS por período |
+> > | imposto informado a menor | 2,5% da diferença, mín. 15 UPF-RS |
+> > | outra informação | 15 UPF-RS |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7876` (Lei 6.537/73, art. 11, IV, "i")
+
+> [!question]- 19/11/2026 · P2 - Legislação Tributária Estadual (RS) · recurso voluntário fora do prazo é recebido sem efeito suspensivo (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Recurso voluntário: ==15 dias da intimação==, efeito suspensivo, ==só prova documental==; fora do prazo ==é recebido sem efeito suspensivo== e o Relator julga a tempestividade. A repartição não recusa.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: processo contencioso, recursos e definitividade]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8529` (Lei 6.537/73, arts. 44 a 46)
+
+> [!question]- 19/11/2026 · P2 - Legislação Tributária Estadual (RS) · omitir registro de saída isenta é 10 UPF-RS fixos; 10% mín. 30 é não emitir o documento (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Saída isenta: ==não emitiu → 10%, mín. 30 UPF-RS==; ==emitiu e não registrou → 10 UPF-RS fixos==. Entrada não registrada → 5%, mín. 5. O 'dez' aparece nas duas: num é percentual, no outro é UPF.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Conduta (saída isenta/paga) | Multa |
+> > | --- | --- |
+> > | não emitir documento | 10% do valor, mín. 30 UPF-RS |
+> > | não registrar documento de saída | 10 UPF-RS |
+> > | não registrar documento de entrada | 5% do valor, mín. 5 UPF-RS |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7863`, `:7856` e `:7929` (Lei 6.537/73, art. 11, II, "d", e III, "b" e "c")
+
+> [!question]- 19/11/2026 · P2 - Legislação Tributária Estadual (RS) · UPF-RS da multa é a do mês imediatamente anterior ao da lavratura (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> UPF-RS da multa formal: ==mês imediatamente anterior ao da lavratura==. Simples: ==guia não entregue → 30 UPF-RS==; ==declaração não anual não entregue → 60 UPF-RS==. Formal paga após o 30º dia e antes da Dívida Ativa: ==−25%==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Simples Nacional | Não entregar |
+> > | --- | --- |
+> > | guia informativa não anual | 30 UPF-RS por guia |
+> > | declaração não anual | 60 UPF-RS por período |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7886`, `:7870` e `:7827` (Lei 6.537/73, art. 10, § 5º, e art. 11, IV, "c", e § 2º)
+
+> [!question]- 19/11/2026 · P2 - Legislação Tributária Estadual (RS) · produto de várias unidades (calçado) só é mostruário com uma unidade de cada parte (análise enxuta do lote P4 da /slot S3)
+> **Explicação do Tutor:**
+> Mostruário (RICMS): amostra ==com valor comercial==, a ==empregado ou representante==; ==sem peças idênticas==; produto de várias unidades (calçado, meia, luva, brinco) ==só com uma unidade de cada parte== (um pé, um brinco).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:671` e `:669` (RICMS, Livro I, art. 1º, XXI, NOTAS 01 e 02)
+
+> [!question]- 19/11/2026 · P2 - Legislação Tributária Estadual (RS) · Simples que não entrega a declaração não anual paga 60 UPF-RS por período; 30 é da guia (análise enxuta do lote P4 da /slot S3)
+> **Explicação do Tutor:**
+> Simples Nacional: ==guia não anual não entregue → 30 UPF-RS por guia==; ==declaração não anual não entregue → 60 UPF-RS por período==; declaração com imposto a menor → 2,5% da diferença, mín. 15. Guia e declaração são obrigações diferentes.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Simples Nacional | Multa |
+> > | --- | --- |
+> > | guia informativa não anual não entregue | 30 UPF-RS por guia |
+> > | declaração não anual não entregue | 60 UPF-RS por período |
+> > | declaração com imposto a menor | 2,5% da diferença, mín. 15 UPF-RS |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7876` e `:7870` (Lei 6.537/73, art. 11, IV, "c" e "i")
+
+> [!question]- 19/11/2026 · P2 - Legislação Tributária Estadual (RS) · sem impugnação, inscrição automática até o 61º dia da notificação (análise enxuta do lote P4 da /slot S3)
+> **Explicação do Tutor:**
+> Inscrição automática em Dívida Ativa: ==sem impugnação → até o 61º dia da notificação==; ==com impugnação → assim que esgotados os prazos==; ==moratória cancelada → até o 31º dia==. A remessa da certidão à PGE é depois de 180 dias da inscrição.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Inscrição automática |
+> > | --- | --- |
+> > | sem impugnação | até o 61º dia da notificação |
+> > | com impugnação | esgotados os prazos |
+> > | parcelamento cancelado | até o 31º dia do cancelamento |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: efeitos das decisões, inadimplemento, dívida ativa e parcelamento]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8697` e `:8724` (Lei 6.537/73, art. 67, parágrafo único)
+
+> [!question]- 19/11/2026 · P2 - Legislação Tributária Estadual (RS) · o CTN só se aplica ao ICMS gaúcho supletiva ou subsidiariamente (análise enxuta do lote P4 da /slot S3)
+> **Explicação do Tutor:**
+> Lei 8.820, art. 53: aplicam-se ao ICMS as ==Leis 6.537/73 e 6.427/72== e, ==supletiva ou subsidiariamente, o CTN==. Na 'assinale a incorreta', a alternativa literal é a correta e fica de fora.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:489` e `:542` (Lei 8.820/89, art. 53)
+
+> [!question]- 19/11/2026 · P2 - Legislação Tributária Estadual (RS) · não registrar saída isenta é 10 UPF-RS; 5% mín. 5 é da entrada não registrada (análise enxuta do lote P4 da /slot S3)
+> **Explicação do Tutor:**
+> Registro omitido: ==entrada → 5%, mín. 5 UPF-RS==; ==saída isenta ou paga → 10 UPF-RS fixos==. Nota não emitida na saída isenta → ==10%, mín. 30 UPF-RS==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Conduta | Multa |
+> > | --- | --- |
+> > | não registrar entrada | 5% do valor, mín. 5 UPF-RS |
+> > | não registrar saída isenta/paga | 10 UPF-RS |
+> > | não emitir nota de saída isenta/paga | 10% do valor, mín. 30 UPF-RS |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7863` e `:7856` (Lei 6.537/73, art. 11, II, "d", e III, "b" e "c")
+
+> [!question]- 19/11/2026 · P2 - Legislação Tributária Estadual (RS) · lançamento improcedente: depósito volta de ofício em até 60 dias, com SELIC (análise enxuta do lote P4 da /slot S3)
+> **Explicação do Tutor:**
+> Depósito: ==perdeu ou deixou correr os prazos → vira receita== (art. 67, I); ==lançamento improcedente em decisão definitiva → restituição de ofício em até 60 dias, com SELIC== (art. 69-A).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: efeitos das decisões, inadimplemento, dívida ativa e parcelamento]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8752` e `:8697` (Lei 6.537/73, arts. 67, I, e 69-A)
+
+> [!question]- 19/11/2026 · P2 - Legislação Tributária Estadual (RS) · Certificado de Regularidade do ICMS: isenção nos serviços mercantis, prova com o próprio certificado (análise enxuta do lote P4 da /slot S3)
+> **Explicação do Tutor:**
+> Lei 8.109, provas das isenções: ==microempresa ou microprodutor rural → documento do órgão estadual==; ==Certificado de Regularidade do ICMS → o próprio certificado, só para serviços das atividades mercantis==; 2ª via da Cédula por roubo → Boletim de Ocorrência.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Isenção | Prova |
+> > | --- | --- |
+> > | microempresa e microprodutor rural | documento do órgão estadual |
+> > | Certificado de Regularidade do ICMS | o próprio certificado |
+> > | 2ª via da Cédula (roubo) | Boletim de Ocorrência |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.109/85: isenções (art. 3º)]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:10565` e `:10518` (Lei 8.109/85, art. 3º, XVII, e § 1º, "c")
+
 ### 18/11
 
 > [!question]- 18/11/2026 · P2 - Legislação Tributária Estadual (RS) · diferimento não é benefício que exige convênio (análise enxuta do lote R3 da /revisao S1)

@@ -6,7 +6,7 @@ saem das fórmulas da nota (normal padrão, binomial, Poisson); os parâmetros s
 só para ilustrar e o gráfico é rotulado como ilustrativo no callout.
 
 Uso:
-  python3 PY/grafico-estatistica.py            # grava os três PNG em Excalidraw/Estatística/
+  python3 PY/grafico-estatistica.py            # grava os PNG em Excalidraw/Estatística/
   python3 PY/grafico-estatistica.py --conferir # só imprime os valores calculados
 """
 from __future__ import annotations
@@ -32,6 +32,7 @@ VERMELHO_BG = (255, 201, 201)
 LARANJA = (232, 89, 12)
 LARANJA_BG = (255, 216, 168)
 TEAL_BG = (191, 233, 233)
+AZUL_BG = (165, 216, 255)
 FUNDO = (255, 255, 255)
 
 S = 2  # fator de supersampling
@@ -239,6 +240,133 @@ def fig_binom_poisson():
     texto(d, (W / 2, 330), "figura ilustrativa — n grande e p pequeno: as duas praticamente coincidem", fonte(11), CINZA, anchor="ma")
     salvar(img, "Grafico - binomial x Poisson.png")
 
+# ---------------------------------------------------------------- figura 4
+FONTE_UNI = "/System/Library/Fonts/Supplemental/Arial Unicode.ttf"
+
+
+def fonte_u(t: int):
+    return ImageFont.truetype(FONTE_UNI, t * S)
+
+
+def circulo(d, c, r, cor_bg, cor):
+    """Círculo translúcido (para a interseção aparecer mais escura)."""
+    camada = Image.new("RGBA", d._image.size, (0, 0, 0, 0))
+    cx, cy = c
+    ImageDraw.Draw(camada).ellipse([((cx - r) * S, (cy - r) * S), ((cx + r) * S, (cy + r) * S)],
+                                   fill=cor_bg + (110,), outline=cor + (255,), width=S + 1)
+    d._image.paste(Image.alpha_composite(d._image.convert("RGBA"), camada).convert("RGB"), (0, 0))
+
+
+def fig_eventos():
+    """Um lançamento de dado, três pares de eventos: excludentes, independentes, nem um nem outro."""
+    W, H = 990, 470
+    img, d = tela(W, H)
+    f_num = fonte_u(17)
+    f = fonte_u(12)
+    f_tit = fonte_u(15)
+    pw = 310
+    paineis = [
+        dict(titulo="Mutuamente excludentes", cor=VERMELHO, sep=150, r=58,
+             so_a=["1", "2"], inter=[], so_b=["5", "6"], fora=["3", "4"],
+             linhas=["A = {1, 2}    B = {5, 6}", "A ∩ B = ∅  →  P(A ∩ B) = 0",
+                     "P(B | A) = 0  ≠  P(B) = 1/3", "→ não andam juntos: são DEPENDENTES"]),
+        dict(titulo="Independentes", cor=VERDE, sep=80, r=72,
+             so_a=["4", "6"], inter=["2"], so_b=["1"], fora=["3", "5"],
+             linhas=["A = {2, 4, 6}    B = {1, 2}", "P(A ∩ B) = 1/6 = 1/2 · 1/3",
+                     "P(B | A) = 1/3 = P(B)", "→ saber A não muda a chance de B"]),
+        dict(titulo="Nem um nem outro", cor=LARANJA, sep=80, r=72,
+             so_a=["2"], inter=["4", "6"], so_b=["5"], fora=["1", "3"],
+             linhas=["A = {2, 4, 6}    B = {4, 5, 6}", "P(A ∩ B) = 2/6  ≠  1/2 · 1/2",
+                     "P(B | A) = 2/3  ≠  P(B) = 1/2", "→ têm interseção e são dependentes"]),
+    ]
+    for i, pn in enumerate(paineis):
+        ox = 20 + i * (pw + 10)
+        cx = ox + pw / 2
+        texto(d, (cx, 22), pn["titulo"], f_tit, pn["cor"], anchor="ma")
+        # espaço amostral
+        r0, r1 = (ox + 10, 52), (ox + pw - 10, 272)
+        d.rectangle([(r0[0] * S, r0[1] * S), (r1[0] * S, r1[1] * S)], outline=CINZA, width=S)
+        texto(d, (r0[0] + 8, r0[1] + 6), "Ω", f, CINZA)
+        cy = 166
+        ca = (cx - pn["sep"] / 2, cy)
+        cb = (cx + pn["sep"] / 2, cy)
+        circulo(d, ca, pn["r"], AZUL_BG, AZUL)
+        circulo(d, cb, pn["r"], VERMELHO_BG, VERMELHO)
+        texto(d, (ca[0] - pn["r"] * 0.55, cy - pn["r"] - 4), "A", f_tit, AZUL, anchor="mb")
+        texto(d, (cb[0] + pn["r"] * 0.55, cy - pn["r"] - 4), "B", f_tit, VERMELHO, anchor="mb")
+
+        def coluna(xs, nums):
+            n = len(nums)
+            for j, t in enumerate(nums):
+                y = cy + (j - (n - 1) / 2) * 34
+                texto(d, (xs, y), t, f_num, TINTA, anchor="mm")
+
+        if pn["inter"]:
+            coluna(ca[0] - pn["r"] * 0.45, pn["so_a"])
+            coluna(cx, pn["inter"])
+            coluna(cb[0] + pn["r"] * 0.45, pn["so_b"])
+        else:
+            coluna(ca[0], pn["so_a"])
+            coluna(cb[0], pn["so_b"])
+        texto(d, (r0[0] + 22, r1[1] - 20), pn["fora"][0], f_num, CINZA, anchor="mm")
+        texto(d, (r1[0] - 22, r1[1] - 20), pn["fora"][1], f_num, CINZA, anchor="mm")
+        for k, lin in enumerate(pn["linhas"]):
+            cor = pn["cor"] if k == 3 else TINTA
+            texto(d, (cx, 292 + k * 26), lin, f, cor, anchor="ma")
+    texto(d, (W / 2, 412), "Ω = {1, 2, 3, 4, 5, 6}: um lançamento de dado honesto, cada face com 1/6",
+          fonte_u(11), CINZA, anchor="ma")
+    texto(d, (W / 2, 432), "figura ilustrativa (sem lastro de prova) — os números saem das fórmulas da nota",
+          fonte_u(11), CINZA, anchor="ma")
+    salvar(img, "Grafico - eventos excludentes x independentes.png")
+
+
+def fig_independencia_area():
+    """Independência como área: P(A∩B) é um retângulo de lados P(A) e P(B)."""
+    W, H = 760, 400
+    img, d = tela(W, H)
+    f = fonte_u(12)
+    f_tit = fonte_u(15)
+    texto(d, (W / 2, 20), "Independência vista como área (quadrado = Ω, área total 1)", f_tit, TINTA, anchor="ma")
+    lado = 260
+    x0, y0 = 60, 70
+    pa, pb = 1 / 2, 1 / 3
+    # A = faixa vertical à esquerda, B = faixa horizontal embaixo
+    for caixa, cor in (
+        ([(x0 * S, y0 * S), ((x0 + lado * pa) * S, (y0 + lado) * S)], AZUL_BG),
+        ([(x0 * S, (y0 + lado * (1 - pb)) * S), ((x0 + lado) * S, (y0 + lado) * S)], VERMELHO_BG),
+    ):  # uma camada por evento, para a interseção sair mais escura
+        camada = Image.new("RGBA", img.size, (0, 0, 0, 0))
+        ImageDraw.Draw(camada).rectangle(caixa, fill=cor + (140,))
+        img = Image.alpha_composite(img.convert("RGBA"), camada).convert("RGB")
+    d = ImageDraw.Draw(img)
+    d.rectangle([(x0 * S, y0 * S), ((x0 + lado) * S, (y0 + lado) * S)], outline=CINZA, width=S)
+    d.line([((x0 + lado * pa) * S, y0 * S), ((x0 + lado * pa) * S, (y0 + lado) * S)], fill=AZUL, width=S + 1)
+    d.line([(x0 * S, (y0 + lado * (1 - pb)) * S), ((x0 + lado) * S, (y0 + lado * (1 - pb)) * S)], fill=VERMELHO, width=S + 1)
+    texto(d, (x0 + lado * pa / 2, y0 + 40), "A", f_tit, AZUL, anchor="mm")
+    texto(d, (x0 + lado * 0.75, y0 + lado * (1 - pb / 2)), "B", f_tit, VERMELHO, anchor="mm")
+    texto(d, (x0 + lado * pa / 2, y0 + lado * (1 - pb / 2)), "A ∩ B", f, TINTA, anchor="mm")
+    # cotas
+    texto(d, (x0 + lado * pa / 2, y0 + lado + 10), "P(A) = 1/2", f, AZUL, anchor="ma")
+    texto(d, (x0 + lado + 10, y0 + lado * (1 - pb / 2)), "P(B) = 1/3", f, VERMELHO, anchor="lm")
+    # explicação à direita
+    tx = 430
+    linhas = [
+        ("Área de A ∩ B = base × altura", TINTA),
+        ("= P(A) · P(B) = 1/2 · 1/3 = 1/6", TINTA),
+        ("", TINTA),
+        ("Dentro de A, a faixa de B ocupa 1/3", TINTA),
+        ("— a mesma fração que B ocupa em Ω:", TINTA),
+        ("P(B | A) = (1/6) / (1/2) = 1/3 = P(B)", VERDE),
+        ("", TINTA),
+        ("Se A e B não se cruzassem (excludentes),", TINTA),
+        ("a área de A ∩ B seria 0 ≠ P(A) · P(B):", TINTA),
+        ("excludentes com P > 0 nunca são independentes.", VERMELHO),
+    ]
+    for k, (lin, cor) in enumerate(linhas):
+        texto(d, (tx, 90 + k * 24), lin, f, cor)
+    texto(d, (W / 2, 368), "figura ilustrativa (sem lastro de prova)", fonte_u(11), CINZA, anchor="ma")
+    salvar(img, "Grafico - independencia como area.png")
+
 
 def conferir():
     n, p = 20, 0.2
@@ -257,3 +385,5 @@ if __name__ == "__main__":
         fig_regioes()
         fig_alfa_beta()
         fig_binom_poisson()
+        fig_eventos()
+        fig_independencia_area()

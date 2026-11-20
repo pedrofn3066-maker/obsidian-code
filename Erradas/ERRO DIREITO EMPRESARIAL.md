@@ -24,6 +24,77 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 19/11
+
+> [!calendar]- 📅 19/11/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 19/11 07:39 · Direito Empresarial · Treino de ordem de pagamento na falência pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — extraconcursais precedem todos os concursais
+> > Decretada a falência de uma sociedade empresária, o administrador judicial levanta recursos com a realização do ativo e precisa definir a ordem de pagamento entre: (i) créditos trabalhistas de serviços prestados antes da falência (até 150 salários-mínimos), (ii) créditos tributários anteriores à decretação e (iii) despesas de administração da massa e tributos de fatos geradores ocorridos após a falência. Conforme a Lei de Falências,
+> >
+> > (A) os créditos trabalhistas anteriores à falência são pagos antes de qualquer crédito extraconcursal.
+> > (B) os créditos tributários anteriores à falência concorrem em igualdade de condições com os extraconcursais.
+> > (C) <mark style="background:#affad1">os créditos extraconcursais, como despesas da massa e tributos de fatos geradores posteriores à falência, são pagos com precedência sobre todos os concursais, inclusive trabalhistas e tributários.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">os créditos extraconcursais só são pagos depois dos trabalhistas e dos credores com garantia real.</mark>
+> > (E) os tributos de fatos geradores ocorridos após a decretação da falência entram na classe concursal tributária, após os trabalhistas e os com garantia real.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Na falência, os ==créditos extraconcursais== (despesas da massa, remuneração do administrador judicial, tributos de fatos geradores **posteriores** à falência) ocupam um degrau <span class="g-cond">acima de todos os concursais</span> — só entram depois das restituições. A D erra ao colocar trabalhistas e garantia real antes dos extraconcursais: esses dois lideram apenas a fila interna dos **concursais** (art. 83), que só começa a receber depois que os extraconcursais (art. 84) forem quitados.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Degrau | O que entra | Exemplos |
+> > > | --- | --- | --- |
+> > > | 1º | Restituições (arts. 85–86) | Bem de terceiro arrecadado |
+> > > | 2º | **Extraconcursais** (art. 84) | Despesas da massa, serviços/tributos **após** a falência |
+> > > | 3º | **Concursais** (art. 83) | I trabalhistas (até 150 SM) → II garantia real → III tributários (anteriores) → VI quirografários... |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (18/11 e 19/11): deixar o reflexo de 'trabalhista vem primeiro' pular o degrau dos extraconcursais.
+> >
+> > > [!tip] 💡 Macete
+> > > Extraconcursal = fora e acima do concurso (art. 84 vence todos do art. 83, inclusive trabalhistas e garantia real).
+> >
+> > > [!quote]- 📜 Texto literal — Lei 11.101/2005, art. 84, caput e V
+> > > Art. 84. Serão considerados créditos extraconcursais e serão pagos com precedência sobre os mencionados no art. 83 desta Lei, na ordem a seguir, aqueles relativos: (...) V - aos tributos relativos a fatos geradores ocorridos após a decretação da falência, respeitada a ordem estabelecida no art. 83 desta Lei.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Empresarial#Ordem de pagamento na falência]]
+> > > **Fonte:** P1 - Direito Empresarial.md:608-609, 636 e 646 (Lei 11.101/2005, arts. 83, 84 e 149)
+>
+> > [!question]- 19/11 09:37 · Direito Empresarial · Treino de recuperação extrajudicial pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — tributário fora; trabalhista só com negociação coletiva
+> > Uma sociedade empresária em crise econômico-financeira decide negociar um plano de recuperação extrajudicial e pretende incluir nele: (i) débitos de ICMS inscritos em dívida ativa e (ii) créditos trabalhistas de seus empregados. Conforme a Lei de Falências e Recuperação,
+> >
+> > (A) ambos os créditos podem ser incluídos livremente no plano, desde que haja adesão de mais da metade dos credores.
+> > (B) <mark style="background:#affad1">os créditos tributários não se sujeitam à recuperação extrajudicial, e os créditos trabalhistas só se sujeitam mediante negociação coletiva com o sindicato da respectiva categoria profissional.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">os créditos trabalhistas estão totalmente excluídos da recuperação extrajudicial, mas os tributários podem ser incluídos com anuência da Fazenda.</mark>
+> > (D) ambos os créditos estão absolutamente vedados na recuperação extrajudicial, mesmo havendo negociação coletiva com o sindicato.
+> > (E) os créditos trabalhistas se sujeitam automaticamente ao plano extrajudicial, sem necessidade de participação sindical, enquanto os tributários dependem de autorização judicial.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Na ==recuperação extrajudicial== (art. 161, § 1º), os créditos de natureza ==tributária== ficam <span class="g-cond">totalmente de fora</span> (exceto — nunca entram), enquanto os créditos ==trabalhistas e de acidentes de trabalho== <span class="g-cond">podem entrar, mas exigem negociação coletiva com o sindicato</span> da respectiva categoria profissional. A C inverteu exatamente os dois.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Crédito na Recuperação Extrajudicial | Entra no plano? |
+> > > | --- | --- |
+> > > | **Tributário** | **Não** (fora por lei) |
+> > > | **Trabalhista / acidente de trabalho** | **Sim, mas só** com **negociação coletiva** com o sindicato |
+> > > | Art. 49, § 3º (fiduciário, leasing etc.) e art. 86, II (ACC) | **Não** |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (18/11 e 19/11): inverter tributário com trabalhista na extrajudicial (antes da reforma de 2020 trabalhista era excluído; hoje entra com sindicato, e tributário continua fora).
+> >
+> > > [!tip] 💡 Macete
+> > > Extrajudicial: Fisco = FORA; Trabalhista = SINDICATO (negociação coletiva).
+> >
+> > > [!quote]- 📜 Texto literal — Lei 11.101/2005, art. 161, § 1º
+> > > § 1º Estão sujeitos à recuperação extrajudicial todos os créditos existentes na data do pedido, exceto os créditos de natureza tributária e aqueles previstos no § 3º do art. 49 e no inciso II do caput do art. 86 desta Lei, e a sujeição dos créditos de natureza trabalhista e por acidentes de trabalho exige negociação coletiva com o sindicato da respectiva categoria profissional.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Empresarial#Recuperação extrajudicial]]
+> > > **Fonte:** P1 - Direito Empresarial.md:920 e :930 (Lei 11.101/2005, art. 161, § 1º)
+
 ### 18/11
 
 > [!calendar]- 📅 18/11/2026 (5 dúvidas · clique para expandir)

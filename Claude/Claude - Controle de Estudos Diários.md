@@ -107,6 +107,13 @@ tags:
 >   * **Ação:** Salvo em Claude - P1 - Estatística (análise enxuta).
 >   * **Assunto:** "não ocorrem ambos" é o complementar da interseção (lote P4 da /slot S4).
 >   * **Ação:** Salvo em Claude - P1 - Estatística (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Auditoria|P1 - Auditoria]]
+>   * **Assunto:** terceiro grupo de usuários é só da administração FEDERAL com atribuição de fiscalização (lote P5 da /slot S5).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
+>   * **Assunto:** recibo da ECD dispensa a autenticação dos livros pela Junta (lote P5 da /slot S5).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
+>   * **Assunto:** empréstimo simulado é passivo fictício, sem ativo oculto (lote P6 da /slot S5).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
 
 > [!calendar]- 📅 18/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Fluência de Dados CD|P2 - Fluência de Dados CD]]

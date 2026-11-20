@@ -14,6 +14,22 @@ Foco: **SEFAZ-RS (FCC)**, edital pendente. Sentar, abrir esta nota e seguir a or
 ```dataviewjs
 // Cards do topo (06/11/2026): lê Questoes/Diario e a linha "Hoje" do Painel/Fila de revisão por tópico.
 const iso = (d) => d.toFormat ? d.toFormat("yyyy-MM-dd") : String(d).slice(0, 10);
+// Olho (19/11/2026): oculta os números de questões feitas (hoje, 7 dias, 14 dias e a Meta da semana), para estudar
+// pelo aprendizado e não pela contagem. Oculto por padrão; o estado fica no localStorage deste aparelho e vale para os dois blocos.
+const OLHO_ABERTO = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="3.2"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg>`;
+const OLHO_FECHADO = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 9.5c2.5 3.2 5.6 4.8 9 4.8s6.5-1.6 9-4.8"/><path d="M6.4 12.6 5 15M9.9 14l-.6 2.7M12 14.3v2.9M14.1 14l.6 2.7M17.6 12.6l1.4 2.4"/></svg>`;
+const NX_CHAVE = "nx-ocultar-qhoje";
+const nxOculto = () => localStorage.getItem(NX_CHAVE) !== "0";
+const sens = (v) => `<span class="nx-sens"><span class="v">${v}</span><span class="m">•••</span></span>`;
+const nxAplicar = () => {
+  const o = nxOculto();
+  document.body.classList.toggle("nx-oculto", o);
+  document.querySelectorAll(".nx-olho").forEach((b) => { b.innerHTML = o ? OLHO_FECHADO : OLHO_ABERTO; b.title = o ? "Mostrar números de questões" : "Ocultar números de questões"; });
+  document.querySelectorAll(".nx-dia[data-q]").forEach((d) => { d.title = o ? d.dataset.d : `${d.dataset.d}: ${d.dataset.q} questões`; });
+};
+const nxLigar = (raiz) => raiz.querySelectorAll(".nx-olho").forEach((b) => b.addEventListener("click", (e) => {
+  e.preventDefault(); e.stopPropagation(); localStorage.setItem(NX_CHAVE, nxOculto() ? "0" : "1"); nxAplicar();
+}));
 const hojeD = dv.date("today");
 const hoje = iso(hojeD);
 const cad = dv.pages('"Questoes/Diario"').where((p) => p.tipo === "caderno" && p.data && !p.file.name.startsWith("_"));
@@ -44,13 +60,15 @@ else if (ilusao > 0) el(`<div class="nx-alerta"><div><b>${ilusao} ilusão(ões) 
 
 el(`<div class="nx-cards">
 <div class="nx-card"><div class="nx-num ${voltam > 0 ? "alerta" : ""}">${Number.isFinite(voltam) ? voltam : "—"}</div><div class="nx-rot">Conceitos voltam hoje</div></div>
-<div class="nx-card"><div class="nx-num">${qHoje}</div><div class="nx-rot">Questões hoje</div></div>
-<div class="nx-card"><div class="nx-num">${selo(pct7)}</div><div class="nx-rot">Acerto 7 dias · ${t7} questões</div></div>
+<div class="nx-card nx-card-olho"><button class="nx-olho" aria-label="Mostrar ou ocultar números de questões"></button><div class="nx-num">${sens(qHoje)}</div><div class="nx-rot">Questões hoje</div></div>
+<div class="nx-card"><div class="nx-num">${selo(pct7)}</div><div class="nx-rot">Acerto 7 dias · ${sens(t7)} questões</div></div>
 <div class="nx-card"><div class="nx-num">${seq}</div><div class="nx-rot">Dias seguidos</div></div>
 </div>`);
 
-const q14 = dias(14).map((k) => `<div class="nx-dia ${porDia[k]?.t ? "cheio" : ""} ${k === hoje ? "hoje" : ""}" title="${k.slice(8)}/${k.slice(5, 7)}: ${porDia[k]?.t ?? 0} questões"></div>`).join("");
+const q14 = dias(14).map((k) => `<div class="nx-dia ${porDia[k]?.t ? "cheio" : ""} ${k === hoje ? "hoje" : ""}" data-d="${k.slice(8)}/${k.slice(5, 7)}" data-q="${porDia[k]?.t ?? 0}"></div>`).join("");
 el(`<div class="nx-seq"><div class="nx-rot">Últimos 14 dias</div><div class="nx-dias">${q14}</div></div>`);
+nxLigar(dv.container);
+nxAplicar();
 ```
 
 ## Meta da semana
@@ -59,6 +77,22 @@ el(`<div class="nx-seq"><div class="nx-rot">Últimos 14 dias</div><div class="nx
 // Meta da semana do cofre (14/11/2026, no lugar da meta do Guruja): lê o bloco json de Painel/Fechamento da semana
 // (meta_semana, gravada por PY/fechamento-semana.py) e soma o Questoes/Diario da semana corrente por `bloco`.
 const iso = (d) => d.toFormat ? d.toFormat("yyyy-MM-dd") : String(d).slice(0, 10);
+// Olho (19/11/2026): oculta os números de questões feitas (hoje, 7 dias, 14 dias e a Meta da semana), para estudar
+// pelo aprendizado e não pela contagem. Oculto por padrão; o estado fica no localStorage deste aparelho e vale para os dois blocos.
+const OLHO_ABERTO = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="3.2"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg>`;
+const OLHO_FECHADO = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 9.5c2.5 3.2 5.6 4.8 9 4.8s6.5-1.6 9-4.8"/><path d="M6.4 12.6 5 15M9.9 14l-.6 2.7M12 14.3v2.9M14.1 14l.6 2.7M17.6 12.6l1.4 2.4"/></svg>`;
+const NX_CHAVE = "nx-ocultar-qhoje";
+const nxOculto = () => localStorage.getItem(NX_CHAVE) !== "0";
+const sens = (v) => `<span class="nx-sens"><span class="v">${v}</span><span class="m">•••</span></span>`;
+const nxAplicar = () => {
+  const o = nxOculto();
+  document.body.classList.toggle("nx-oculto", o);
+  document.querySelectorAll(".nx-olho").forEach((b) => { b.innerHTML = o ? OLHO_FECHADO : OLHO_ABERTO; b.title = o ? "Mostrar números de questões" : "Ocultar números de questões"; });
+  document.querySelectorAll(".nx-dia[data-q]").forEach((d) => { d.title = o ? d.dataset.d : `${d.dataset.d}: ${d.dataset.q} questões`; });
+};
+const nxLigar = (raiz) => raiz.querySelectorAll(".nx-olho").forEach((b) => b.addEventListener("click", (e) => {
+  e.preventDefault(); e.stopPropagation(); localStorage.setItem(NX_CHAVE, nxOculto() ? "0" : "1"); nxAplicar();
+}));
 const hojeD = dv.date("today");
 const seg = hojeD.minus({ days: hojeD.weekday - 1 });
 const dom = seg.plus({ days: 6 });
@@ -87,16 +121,19 @@ if (!ms) {
     : " · fechamento de semana anterior: rode o 📊 Fechamento da semana";
   const el = (html) => { const d = dv.el("div", ""); d.innerHTML = html; return d; };
   el(`<div class="nx-cards">
-<div class="nx-card"><div class="nx-num ${total < esperado ? "alerta" : ""}">${total} / ${ms.total}</div><div class="nx-rot">Questões na semana · ${pct}%</div></div>
+<div class="nx-card nx-card-olho"><button class="nx-olho" aria-label="Mostrar ou ocultar números de questões"></button><div class="nx-num ${total < esperado ? "alerta" : ""}">${sens(total)} / ${ms.total}</div><div class="nx-rot">Questões na semana · ${sens(pct + "%")}</div></div>
 <div class="nx-card"><div class="nx-num">${esperado}</div><div class="nx-rot">Esperado até hoje</div></div>
 <div class="nx-card"><div class="nx-num">${ms.novos}</div><div class="nx-rot">Headings novos na meta</div></div>
-<div class="nx-card"><div class="nx-num">${Math.max(0, Math.ceil((ms.total - total) / Math.max(1, 7 - diaSem)))}</div><div class="nx-rot">Por dia para fechar</div></div>
+<div class="nx-card"><div class="nx-num">${sens(Math.max(0, Math.ceil((ms.total - total) / Math.max(1, 7 - diaSem))))}</div><div class="nx-rot">Por dia para fechar</div></div>
 </div>`);
   const linhas = Object.entries(ms.blocos).filter(([, m]) => m.questoes > 0)
     .map(([b, m]) => [b, feito[b] || 0, m.questoes, (feito[b] || 0) - m.questoes, m.novos || "—", `${m.treinados} de ${m.headings}`])
-    .sort((a, b) => a[3] - b[3]);
+    .sort((a, b) => a[3] - b[3])
+    .map(([b, f, m, sd, n, c]) => [b, sens(f), m, sens(sd), n, c]);
   dv.paragraph(`Semana de ${seg.toFormat("dd/MM")} a ${dom.toFormat("dd/MM")}${aviso}. Mais atrasado primeiro; critério em [[Fechamento da semana#Meta da semana]].`);
   dv.table(["Bloco", "Feitas", "Meta", "Saldo", "Headings novos", "Cobertura da /aula"], linhas);
+  nxLigar(dv.container);
+  nxAplicar();
 }
 ```
 

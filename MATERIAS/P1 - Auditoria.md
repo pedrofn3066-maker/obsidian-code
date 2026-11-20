@@ -909,7 +909,7 @@ O corte serve principalmente para verificar a observância do **princípio da co
   - **fictício:** registrado, mas não existe. Ex.: máquina mantida no Imobilizado para aproveitar créditos, mas o bem não existe ou já foi alienado.
 - 💣 **Passivos ocultos ou fictícios:**
   - **oculto:** não registrado, mas existe. Ex.: dívidas não registradas ou registradas a menor;
-  - **fictício:** registrado, mas não existe. Pode ser consequência do saldo credor de caixa: sem escriturar a entrada de dinheiro, a empresa não contabiliza o pagamento de fornecedores e empréstimos, cumpre as obrigações e as mantém nos registros.
+  - **fictício:** <mark style="background:rgba(255,0,0,0.25)">registrado, mas não existe</mark>. Pode ser consequência do saldo credor de caixa: sem escriturar a entrada de dinheiro, a empresa não contabiliza o pagamento de fornecedores e empréstimos, cumpre as obrigações e as mantém nos registros.
 - **Suprimentos não comprovados.**
 - **Omissão do registro de pagamentos efetuados.**
 - **Desfalques de caixa:**
@@ -1299,7 +1299,7 @@ A NBC TA 560(R1) trata da responsabilidade do auditor independente em relação 
 - **<mark style="background:rgba(255,0,0,0.25)">Usuários do SPED</mark>:** _(deverão estabelecer, no âmbito de suas competências, a **obrigatoriedade**, **periodicidade** e **prazos** de apresentação dos livros e documentos)_
     - **Secretaria da Receita Federal** do Ministério da Fazenda.
     - **Administrações tributárias** dos **Estados**, do **Distrito Federal** e dos **Municípios**, mediante **convênio** celebrado com a Secretaria da Receita Federal.
-    - **Órgãos e entidades da administração pública federal direta e indireta** que tenham atribuição legal de **regulação**, **normatização**, **controle** e **fiscalização** dos empresários e das pessoas jurídicas, **inclusive imunes ou isentas.**
+    - **Órgãos e entidades da <mark style="background:rgba(255,0,0,0.25)">administração pública federal direta e indireta</mark>** que tenham atribuição legal de **regulação**, **normatização**, **controle** e **fiscalização** dos empresários e das pessoas jurídicas, **inclusive imunes ou isentas.**
 - O SPED é administrado pela **Secretária da Receita Federal** com a participação dos seus usuários acima.
 - A Secretaria da Receita Federal do Brasil do Ministério da Fazenda **poderá solicitar** a participação de **representantes dos empresários**, **das pessoas jurídicas**, inclusive imunes ou isentas, e de **entidades de âmbito nacional representativas dos profissionais da área contábil**, nas atividades relacionadas ao SPED.
 - O acesso às informações armazenadas no SPED deverá ser **compartilhado com seus usuários**, no limite de suas respectivas competências e **sem prejuízo da observância à legislação referente aos sigilos comercial, fiscal e bancário**.
@@ -1704,7 +1704,7 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
     - **Lucro presumido** com escrituração contábil simplificada (Livro Caixa), nas condições da lei.
     - <mark style="background:#fff88f">**Itaipu Binacional.**</mark>
 - **Prazo** (art. 5º, redação da IN RFB 2.142/2023): até o **último dia útil do mês de junho** do ano subsequente ao ano-calendário.
-- **Efeitos jurídicos** (arts. 6º e 9º): o **recibo de entrega da ECD** emitido pelo SPED **dispensa** a autenticação dos livros contábeis por outros órgãos (Junta Comercial, Registro Civil de Pessoas Jurídicas etc.); a escrituração digital **supre** a exigência de escrituração em papel.
+- **Efeitos jurídicos** (arts. 6º e 9º): o **recibo de entrega da ECD** emitido pelo SPED **dispensa** <mark style="background:rgba(255,0,0,0.25)">a autenticação dos livros contábeis por outros órgãos</mark> (Junta Comercial, Registro Civil de Pessoas Jurídicas etc.); a escrituração digital **supre** a exigência de escrituração em papel.
 
 > [!tip]- Lupa: a dispensa da ECD pode virar exigência em outro regime
 > **A ideia em uma frase:** o Simples Nacional dispensa a ECD, mas a **falta de ECD** (ou de Livro Caixa regular) é, ela mesma, hipótese de **exclusão de ofício** do Simples quando a ME/EPP recebeu aporte de capital — a dispensa de um regime vira exigência no outro.

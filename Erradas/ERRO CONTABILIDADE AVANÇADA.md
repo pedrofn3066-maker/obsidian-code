@@ -32,6 +32,452 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 19/11
+
+> [!calendar]- 📅 19/11/2026 (19 dúvidas · clique para expandir)
+> > [!question]- 19/11 07:39 · Contabilidade Avançada e de Custos · Treino de risco sacado (forfait / confirming) pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — baixa Fornecedores e reconhece financiamento bancário
+> > Na operação de risco sacado (forfait / confirming), sob a ótica contábil da empresa compradora, assinale a alternativa correta.
+> >
+> > (A) <mark style="background:#affad1">A obrigação é baixada de Fornecedores e reconhecida como financiamento bancário, apropriando-se os encargos da antecipação como despesa financeira ao longo do prazo.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">A dívida deve ser mantida integralmente na rubrica Fornecedores, pois a natureza comercial original não se altera perante o banco.</mark>
+> > (C) A operação gera apenas nota explicativa, sem qualquer alteração de classificação no Passivo Circulante.
+> > (D) Os encargos financeiros da operação integram o custo do estoque adquirido, sem transitar por despesa financeira na DRE.
+> > (E) A empresa compradora reconhece um ativo financeiro contra o banco em contrapartida à baixa de Fornecedores.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > No ==risco sacado== (*forfait* / *confirming*), a compradora deixa de dever uma obrigação comercial sem juros ao fornecedor e passa a dever um <span class="g-cond">empréstimo financeiro oneroso ao banco</span>. Contabilmente, baixa-se ==Fornecedores== (débito) e reconhece-se ==Financiamentos — Risco Sacado== (crédito), com Encargos Financeiros a Transcorrer apropriados como despesa financeira na DRE. A B erra ao manter a dívida em Fornecedores — justamente a prática que mascarou o endividamento bancário no caso Americanas S.A.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Rubrica | Antes do risco sacado | Depois do risco sacado |
+> > > | --- | --- | --- |
+> > > | Passivo Circulante | Fornecedores (comercial) | Financiamentos — Risco Sacado (bancário) |
+> > > | Encargos da antecipação | Não há juros explícitos | (-) Encargos a Transcorrer → Despesa Financeira na DRE |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (18/11 e 19/11): achar que a dívida continua em Fornecedores por ter nascido de uma compra comercial.
+> >
+> > > [!tip] 💡 Macete
+> > > Caso Americanas: risco sacado mascarado em Fornecedores = errado; certo é baixar Fornecedores e reconhecer Financiamento bancário + despesa financeira.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Risco Sacado ou *Forfait* (Confirming / Operação Fornecedor-Banco)]]
+> > > **Fonte:** P2 - Contabilidade Avançada e de Custos.md:3088-3096
+>
+> > [!question]- 19/11 09:59 · Contabilidade Avançada · Treino de conjunto completo do CPC 26 pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — DRA autônoma e fora da Lei 6.404
+> > Sobre a Demonstração do Resultado Abrangente (DRA) no Brasil, é **correto** afirmar:
+> >
+> > (A) pode vir dentro da DMPL, como permite a norma internacional.
+> > (B) <mark style="background:#affad1">é obrigatória e apresentada como demonstração autônoma, separada da DRE e da DMPL.</mark>
+> > (C) é dispensada para a companhia fechada com PL inferior a R$ 2.000.000.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">está entre as demonstrações exigidas pela Lei 6.404/76.</mark>
+> > (E) substitui a DMPL no conjunto completo de demonstrações.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A DRA é exigência do ==CPC 26==, não da lei: a Lei 6.404/76 <span class="g-cond">não prevê a DRA</span>. No Brasil ela é obrigatória para aberta e fechada e sai ==autônoma==, proibida dentro da DMPL ou junto da DRE. **(D)** põe na lei o que é do CPC; o PL de R$ 2 milhões **(C)** é a regra da DFC.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Demonstração | Lei 6.404 | CPC 26 |
+> > > | --- | --- | --- |
+> > > | DRA | não prevista | obrigatória, autônoma |
+> > > | DFC | fechada só com PL ≥ R$ 2 mi | idem |
+> > > | DVA | só aberta | se exigida |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca põe a DRA no rol da Lei 6.404 ou deixa apresentá-la na DMPL (IFRS).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#2. O Conjunto Completo de Demonstrações Contábeis (item 10)]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5952` e `:5982`
+>
+> > [!question]- 19/11 09:59 · Contabilidade Avançada · Treino de debêntures perpétuas pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — resgate só nas três hipóteses
+> > A debênture emitida sem vencimento fixado tem resgate exigível:
+> >
+> > (A) <mark style="background:#affad1">só se a companhia deixar de pagar os juros, se ela for dissolvida ou nas demais condições previstas na escritura de emissão.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">a qualquer tempo, a pedido do debenturista.</mark>
+> > (C) depois de dez anos da emissão, salvo cláusula em contrário.
+> > (D) só na liquidação da companhia, sem nenhuma outra hipótese.
+> > (E) nunca, porque não tem vencimento.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Sem vencimento não quer dizer resgatável quando o credor quiser: o resgate só fica exigível na <span class="g-cond">inadimplência dos juros</span>, na <span class="g-cond">dissolução</span> ou nas ==condições da escritura==. **(B)** dá ao debenturista um direito que a lei não dá.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 6.404/76, art. 55, § 4º
+> > > A debênture poderá ser emitida sem vencimento fixado, caso em que o seu resgate só se tornará exigível na hipótese de inadimplência da obrigação de pagar juros ou de dissolução da companhia, ou nas demais condições previstas na escritura de emissão.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#1. Características e Debêntures Perpétuas]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3202` · Lei 6.404/76, art. 55, § 4º (literal na nota, :3228)
+>
+> > [!question]- 19/11 09:59 · Contabilidade Avançada · Treino de características de melhoria pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — mesmos métodos = consistência, não comparabilidade
+> > Usar os mesmos métodos para os mesmos itens, de um período para outro na entidade ou entre entidades no mesmo período, corresponde à:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">comparabilidade.</mark>
+> > (B) <mark style="background:#affad1">consistência.</mark>
+> > (C) uniformidade.
+> > (D) verificabilidade.
+> > (E) neutralidade.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A definição "mesmos métodos para os mesmos itens" é da ==consistência==, que é o **meio**. A ==comparabilidade== é o **objetivo**: identificar semelhanças e diferenças entre itens. **(A)** troca o meio pelo fim, o mesmo erro do caderno de 21/10 (MANAUSPREV, item III).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (21/10): a FCC copia a definição de consistência e chama de comparabilidade.
+> >
+> > > [!tip] 💡 Macete
+> > > Mesmos MÉTODOS = consistência; SEMELHANÇAS e diferenças = comparabilidade.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#2. Características de Melhoria]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:310` · CPC 00 (R2), item 2.26
+>
+> > [!question]- 19/11 09:59 · Contabilidade Avançada · Treino de prêmio na emissão de debêntures pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — prêmio no passivo, não reserva de capital
+> > O prêmio recebido na emissão de debêntures deve ser:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">creditado em reserva de capital, no patrimônio líquido.</mark>
+> > (B) reconhecido como receita financeira no ato da emissão.
+> > (C) <mark style="background:#affad1">incorporado ao passivo e apropriado ao resultado ao longo do prazo pela taxa efetiva de juros.</mark>
+> > (D) registrado como conta redutora do passivo.
+> > (E) levado a outros resultados abrangentes.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O prêmio é juro pago a mais na frente: fica no ==passivo== (acréscimo ou prêmio a apropriar) e vai ao resultado ==pela taxa efetiva==, reduzindo a despesa financeira. **(A)** é a regra antiga, extinta pela Lei 11.638/07 e pelo CPC 08: o prêmio <span class="g-cond">nunca transita pelo PL</span>.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reserva de capital de prêmio de debêntures é a regra revogada; a FCC usa como distrator (CVM, Q65).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#2. Mensuração Inicial e o Fim das Reservas de Prêmio no PL (CPC 08)]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3210` · CPC 08 (R1), item 14 (literal na nota)
+>
+> > [!question]- 19/11 09:59 · Contabilidade Avançada · Treino de covenants e waiver pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — waiver depois do balanço não salva o não circulante
+> > Em 31/12/X1 a empresa descumpriu uma cláusula de um empréstimo de longo prazo, e a dívida ficou exigível à vista. Em 20/01/X2, antes de autorizar a emissão das demonstrações, o credor concordou em não exigir o pagamento antecipado. No BP de 31/12/X1, essa dívida é:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">não circulante, porque o credor concordou antes da emissão das demonstrações.</mark>
+> > (B) não circulante, desde que o acordo esteja nas notas explicativas.
+> > (C) dividida entre circulante e não circulante, conforme o prazo original.
+> > (D) <mark style="background:#affad1">circulante, porque o acordo de não exigir o pagamento veio depois da data do balanço.</mark>
+> > (E) baixada do passivo e divulgada como passivo contingente.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O que vale é a situação ==na data do balanço==: em 31/12/X1 a dívida era exigível à vista, então é ==circulante==. O perdão (*waiver*) só a mantém no não circulante se obtido <span class="g-prazo">até a data do balanço</span> e por pelo menos 12 meses. **(A)** usa a data de autorização da emissão, que não conta.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC põe o acordo entre a data do balanço e a autorização da emissão para tentar o não circulante.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#4. Regras Específicas do Balanço Patrimonial (itens 54 a 80A)]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6062-6063` · CPC 26, itens 74 e 75
+>
+> > [!question]- 19/11 09:59 · Contabilidade Avançada · Treino de deságio na emissão de debêntures pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — deságio é redutora do passivo
+> > Uma companhia emite debêntures abaixo do valor nominal (com deságio). Pelo CPC 08:
+> >
+> > (A) o deságio vai para a despesa financeira no ato da emissão.
+> > (B) o deságio é registrado no ativo, como despesa antecipada.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">o deságio reduz diretamente o capital social.</mark>
+> > (D) a despesa financeira do período é calculada pela taxa nominal sobre o valor de face.
+> > (E) <mark style="background:#affad1">o deságio fica em conta redutora do passivo, e a despesa pela taxa efetiva supera os juros nominais.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Deságio é o espelho do prêmio: a captação foi menor, então o passivo líquido é menor (==redutora do passivo==) e a despesa sai ==pela taxa efetiva==, que <span class="g-cond">supera os juros nominais</span>. Debênture é dívida: nada passa por capital social **(C)**.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#2. Mensuração Inicial e o Fim das Reservas de Prêmio no PL (CPC 08)]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3217` · CPC 08 (R1)
+>
+> > [!question]- 19/11 09:59 · Contabilidade Avançada · Treino de compensação no CPC 26 pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — líquido de retificadora não é compensação
+> > Apresentar no balanço as contas a receber líquidas das perdas estimadas com créditos de liquidação duvidosa:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">é compensação vedada, salvo autorização expressa de outro pronunciamento.</mark>
+> > (B) <mark style="background:#affad1">não é compensação.</mark>
+> > (C) só é permitido para a companhia fechada.
+> > (D) exige o valor bruto na face do balanço e o líquido nas notas.
+> > (E) é compensação permitida só quando o valor for imaterial.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Compensar é misturar ativo com passivo (ou receita com despesa). Mostrar um ativo ==líquido da sua retificadora== (PECLD, depreciação, impairment, ajuste ao VRL) <span class="g-cond">não é compensação</span>: é o mesmo ativo medido pelo valor certo. **(A)** aplica a vedação geral a um caso que ela não alcança.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC diz que o líquido de PECLD ou de depreciação é compensação vedada.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Proibição Geral de Compensação e Contas Retificadoras (itens 32 a 35)]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6009` · CPC 26, item 33
+>
+> > [!question]- 19/11 09:59 · Contabilidade Avançada · Treino de custos de transação de debêntures pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — custos reduzem o passivo, não são despesa imediata
+> > As comissões e taxas pagas para emitir debêntures:
+> >
+> > (A) <mark style="background:#affad1">reduzem o valor líquido do passivo inicial e vão ao resultado pela taxa efetiva.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">são despesa do período em que a emissão ocorre.</mark>
+> > (C) formam um ativo intangível amortizado em 5 anos.
+> > (D) são debitadas em reserva de capital.
+> > (E) aumentam o valor do passivo, como o prêmio.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Os custos de emissão fazem parte do custo da dívida: ==reduzem o valor líquido do passivo== (custos a amortizar, redutora) e vão ao resultado ==pela taxa efetiva== ao longo do prazo. <span class="g-cond">Não há despesa no momento da captação</span>; **(B)** lança tudo de uma vez.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Despesa de captação de uma vez" é o distrator dos cadernos.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#2. Mensuração Inicial e o Fim das Reservas de Prêmio no PL (CPC 08)]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3220` · CPC 08 (R1); FCC SEFAZ-GO 2026 Q26 (na nota)
+>
+> > [!question]- 19/11 09:59 · Contabilidade Avançada · Treino de confrontação de receitas e despesas pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — matching não é objetivo autônomo
+> > Sobre a confrontação entre receitas e despesas (*matching*) na Estrutura Conceitual, é **correto** afirmar:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">é objetivo autônomo da Estrutura Conceitual.</mark>
+> > (B) permite diferir no balanço um gasto que não atende à definição de ativo.
+> > (C) depende de o fluxo ser provável, isto é, de chance acima de 50%.
+> > (D) só se aplica a empresas comerciais, pelo CMV.
+> > (E) <mark style="background:#affad1">decorre do reconhecimento das mudanças em ativos e passivos e não autoriza reconhecer ativo ou passivo que não atenda à definição.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > No CPC 00 (R2) quem manda são as definições de ativo e passivo: a despesa casa com a receita ==como consequência== do reconhecimento das mudanças neles. A confrontação <span class="g-cond">não é objetivo autônomo</span> e não serve para criar ativo artificial (diferir gasto). **(C)** é o critério de probabilidade do R1, superado.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC (TJ-ES) trata o matching como objetivo que justifica diferir gasto.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Capítulo 5: Reconhecimento e Desreconhecimento]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:418` · CPC 00 (R2), item 5.5
+>
+> > [!question]- 19/11 09:59 · Contabilidade Avançada · Treino de terceiro balanço patrimonial pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — aplicação retrospectiva material pede o BP de 01/01/X1
+> > Nas demonstrações de 31/12/X2, comparativas com X1, a entidade aplicou retrospectivamente uma nova política contábil, com efeito material no início do período comparativo. Ela deve apresentar balanços patrimoniais em:
+> >
+> > (A) 31/12/X2 apenas, com a mudança nas notas.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">31/12/X2 e 31/12/X1 apenas.</mark>
+> > (C) <mark style="background:#affad1">31/12/X2, 31/12/X1 e 01/01/X1.</mark>
+> > (D) 31/12/X2, 31/12/X1 e 31/12/X0, com a DRE de X0.
+> > (E) 31/12/X2 e 01/01/X2.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Mudança retrospectiva (política, reapresentação ou reclassificação) com efeito material no início do comparativo exige um ==terceiro balanço==, no <span class="g-prazo">início do período comparativo mais antigo</span>: 01/01/X1. **(B)** é o par normal, sem a mudança.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#O 3º Balanço Patrimonial (itens 40A a 40D)]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6017-6021` · CPC 26, item 40A
+>
+> > [!question]- 19/11 09:59 · Contabilidade Avançada · Treino de bases de mensuração pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — mercado + saída + sem custos de transação = valor justo
+> > A base de mensuração que usa as premissas dos participantes do mercado, é um valor de saída e não inclui custos de transação é o:
+> >
+> > (A) custo histórico.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">custo corrente.</mark>
+> > (C) valor em uso.
+> > (D) <mark style="background:#affad1">valor justo.</mark>
+> > (E) valor de cumprimento.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Duas perguntas resolvem: ==de quem é a premissa== e ==entrada ou saída==. Mercado + saída = ==valor justo==, sem custos de transação. O custo corrente **(B)** é valor de <span class="g-cond">entrada</span> (reposição hoje) e soma os custos de transação; valor em uso e de cumprimento usam premissas da própria entidade.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Base | Premissa | Fluxo | Custos de transação |
+> > > | --- | --- | --- | --- |
+> > > | Custo histórico | transação | entrada | somam |
+> > > | Custo corrente | transação hoje | entrada | somam |
+> > > | Valor justo | mercado | saída | não entram |
+> > > | Valor em uso / cumprimento | entidade | saída | só os da alienação |
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Capítulo 6: Bases de Mensuração]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:432` · CPC 00 (R2), itens 6.12 a 6.22
+>
+> > [!question]- 19/11 09:59 · Contabilidade Avançada · Treino de tributos diferidos no balanço pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — diferido é sempre não circulante
+> > Um ativo fiscal diferido que deve se realizar em 8 meses é classificado no balanço como:
+> >
+> > (A) ativo circulante, porque se realiza em até 12 meses.
+> > (B) <mark style="background:#affad1">ativo não circulante, qualquer que seja o prazo de realização.</mark>
+> > (C) ativo circulante ou não circulante, à escolha da administração.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">redutor do passivo fiscal corrente.</mark>
+> > (E) conta do patrimônio líquido.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Tributo diferido é a exceção ao critério dos 12 meses: ativo ou passivo, fica ==sempre no não circulante==, <span class="g-cond">qualquer que seja o prazo</span> de realização. **(D)** mistura diferido com corrente; a compensação entre eles só vem em hipótese própria do CPC 32.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC dá prazo curto (8 meses) para puxar para o circulante.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#4. Regras Específicas do Balanço Patrimonial (itens 54 a 80A)]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6047` · CPC 26, item 56
+>
+> > [!question]- 19/11 10:23 · Contabilidade Avançada · Treino de disponibilidades no balanço pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — banco em liquidação extrajudicial vai para o ARLP
+> > A empresa tem saldo num banco que entrou em liquidação extrajudicial, com liberação esperada só depois do fim do exercício seguinte. No balanço, esse saldo vai para:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Disponibilidades, porque é depósito bancário.</mark>
+> > (B) Ativo circulante, em outros créditos.
+> > (C) <mark style="background:#affad1">Ativo realizável a longo prazo.</mark>
+> > (D) Investimentos.
+> > (E) Imobilizado.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Disponibilidade é dinheiro de ==liquidez imediata==. Saldo em banco sob liquidação extrajudicial, ou bloqueado com liberação depois do exercício seguinte, <span class="g-cond">deixa de ser disponibilidade</span> e vai para o ==ARLP==, pelo prazo de realização. **(A)** olha a natureza (depósito) e esquece a liquidez.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC usa "é depósito bancário" para segurar o saldo em Disponibilidades.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Ativo Circulante (AC) — Critérios de Composição (art. 179, I)]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6253`
+>
+> > [!question]- 19/11 10:23 · Contabilidade Avançada · Treino de debêntures com prêmio e custos de transação pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — custos de transação reduzem o passivo, não somam
+> > Uma companhia emite debêntures de valor nominal R$ 10.000.000 e as vende por R$ 10.500.000. Os custos de colocação pagos aos bancos foram de R$ 100.000. No reconhecimento inicial, o passivo líquido das debêntures é:
+> >
+> > (A) R$ 10.000.000, com R$ 500.000 em reserva de capital e R$ 100.000 em despesa.
+> > (B) R$ 10.500.000, com R$ 100.000 em despesa.
+> > (C) <mark style="background:#affad1">R$ 10.400.000.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 10.600.000.</mark>
+> > (E) R$ 9.900.000.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O passivo inicial é o ==valor líquido captado==: 10.000.000 + 500.000 de prêmio − 100.000 de custos = <span class="g-num">R$ 10.400.000</span>. O prêmio você acertou (soma ao passivo); o erro foi o sinal dos custos: eles são ==redutora do passivo==, não acréscimo. **(D)** somou os custos.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente no dia (P1, questão 13): custos de transação de novo fora do lugar. Prêmio soma, custos subtraem.
+> >
+> > > [!tip] 💡 Macete
+> > > Passivo inicial = o que entrou no caixa: preço de venda − custos.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#2. Mensuração Inicial e o Fim das Reservas de Prêmio no PL (CPC 08)]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3220` e lupa `:3230-3237` · CPC 08 (R1)
+>
+> > [!question]- 19/11 10:23 · Contabilidade Avançada · Treino de impairment pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — perda vai ao resultado, contra perdas acumuladas
+> > Uma máquina custou R$ 1.000.000 e tem depreciação acumulada de R$ 400.000. O valor em uso é R$ 500.000 e o valor justo líquido de despesas de venda é R$ 450.000. A empresa deve reconhecer:
+> >
+> > (A) perda de R$ 150.000, a crédito direto da conta da máquina.
+> > (B) perda de R$ 150.000, a débito de despesa e a crédito de perdas acumuladas.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">perda de R$ 100.000, a débito de ajuste de avaliação patrimonial.</mark>
+> > (D) <mark style="background:#affad1">perda de R$ 100.000, a débito de despesa e a crédito de perdas acumuladas (retificadora do ativo).</mark>
+> > (E) perda de R$ 500.000, pela diferença entre custo e valor em uso.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O valor (100.000 = 600.000 − 500.000, o maior recuperável) você acertou; errou a ==contrapartida==. A perda é ==despesa no resultado==, a crédito de <span class="g-cond">perdas acumuladas, retificadora do ativo</span>. Só vai contra o PL quando há ==reserva de reavaliação== do próprio ativo, até o saldo dela. **(C)** joga a perda em AAP sem reserva nenhuma.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > AAP (ou PL) como contrapartida da perda: só com reserva de reavaliação, e só até o saldo dela.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#2.3. Roteiro de Cálculo e Reconhecimento da Perda]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2338` e `:2345` · CPC 01
+>
+> > [!question]- 19/11 10:23 · Contabilidade Avançada · Treino de reversão do impairment pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — vale o menor teto: perda reconhecida ou valor sem a perda
+> > Um intangível custou R$ 1.000.000, com amortização linear em 10 anos e sem valor residual. No fim do 1º ano, o valor recuperável era R$ 720.000, e a perda foi reconhecida. No 2º ano, a amortização foi recalculada sobre o saldo reduzido. No fim do 2º ano, o valor recuperável sobe para R$ 900.000. A reversão da perda a reconhecer é:
+> >
+> > (A) R$ 260.000
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 180.000</mark>
+> > (C) zero, porque perda de intangível não se reverte.
+> > (D) R$ 80.000
+> > (E) <mark style="background:#affad1">R$ 160.000</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A reversão tem ==dois tetos== e vale o ==menor==: (a) a perda já reconhecida e (b) <span class="g-cond">o valor contábil que o ativo teria sem a perda</span>. Conta: ano 1, 900.000 − 720.000 = perda de 180.000; ano 2, 720.000 − 80.000 = 640.000. Sem a perda, o saldo seria 1.000.000 − 200.000 = 800.000. Reversão = 800.000 − 640.000 = <span class="g-num">160.000</span>. **(B)** devolve a perda inteira e esquece que a amortização do ano 2 já "consumiu" parte dela.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Teto | Valor | Saldo máximo |
+> > > | --- | --- | --- |
+> > > | Perda reconhecida | 180.000 | 820.000 |
+> > > | Contábil sem a perda | — | 800.000 |
+> > > | Vale o menor | 160.000 | 800.000 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC dá recuperável alto (900.000) para puxar a reversão até ele ou até a perda inteira.
+> >
+> > > [!tip] 💡 Macete
+> > > Refaça o ativo como se a perda nunca tivesse existido: esse saldo é o teto.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#2.3. Roteiro de Cálculo e Reconhecimento da Perda]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2341-2343` · CPC 01
+>
+> > [!question]- 19/11 10:47 · Contabilidade Avançada · Treino de debêntures pela taxa efetiva pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — base é o valor líquido; taxa é a efetiva
+> > Em 31/12/2023, a Alfa S.A. emitiu debêntures de R$ 40.000.000, a 10% ao ano, para pagamento em 15 parcelas anuais iguais de R$ 5.258.951. Ela pagou R$ 416.000 de custos de transação na emissão e vendeu os títulos por R$ 42.800.000. A taxa efetiva da operação é 9% ao ano. O impacto no resultado de 2024 e o valor contábil líquido das debêntures em 31/12/2024, depois do pagamento da primeira parcela, são, em reais:
+> >
+> > (A) 4.016.000 e 41.557.049
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">4.268.000 e 41.809.049</mark>
+> > (C) 3.958.400 e 38.283.449
+> > (D) 4.696.000 e 42.237.049
+> > (E) <mark style="background:#affad1">3.814.560 e 40.939.609</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Duas escolhas decidem a conta: a ==base== é o valor líquido captado e a ==taxa== é a efetiva. Base = 42.800.000 − 416.000 = <span class="g-num">42.384.000</span>; despesa = 42.384.000 × <span class="g-num">9%</span> = 3.814.560; saldo = 42.384.000 + 3.814.560 − 5.258.951 = 40.939.609. **(B)** parte dos 42.800.000 sem tirar os custos (o saldo 41.809.049 = 42.800.000 + 4.268.000 − 5.258.951 mostra isso), o mesmo erro de sinal dos custos da P1 e da P2.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Passo | Conta | Valor |
+> > > | --- | --- | --- |
+> > > | Base | 42.800.000 − 416.000 | 42.384.000 |
+> > > | Despesa | base × 9% | 3.814.560 |
+> > > | Saldo final | base + despesa − parcela | 40.939.609 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente no dia (3ª vez): custos de transação esquecidos na base. A FCC põe preço de venda e taxa nominal à mão para tentar.
+> >
+> > > [!tip] 💡 Macete
+> > > Primeiro tire os custos do preço de venda; só então aplique a taxa efetiva.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#2. Mensuração Inicial e o Fim das Reservas de Prêmio no PL (CPC 08)]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3220` e prova anterior na nota (:3240, FCC SEFAZ-GO 2026 Q26, gab. E)
+>
+> > [!question]- 19/11 10:47 · Contabilidade Avançada · Treino de emissões e séries de debêntures pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — mesma série, mesmo valor nominal e mesmos direitos
+> > Sobre a emissão de debêntures, segundo a Lei 6.404/76, é **correto** afirmar:
+> >
+> > (A) a companhia só pode fazer uma emissão de debêntures enquanto houver títulos em circulação.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">dentro de uma mesma série, as debêntures podem ter valores nominais diferentes.</mark>
+> > (C) o valor nominal pode ser expresso livremente em moeda estrangeira.
+> > (D) <mark style="background:#affad1">as debêntures da mesma série têm igual valor nominal e conferem a seus titulares os mesmos direitos.</mark>
+> > (E) a debênture sem vencimento fixado pode ser resgatada a qualquer tempo, a pedido do debenturista.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A companhia pode fazer ==mais de uma emissão==, e cada emissão se divide em ==séries==. A série é o grupo homogêneo: <span class="g-cond">igual valor nominal e mesmos direitos</span>. Valores diferentes só entre séries, nunca dentro da mesma. **(B)** desmancha justamente o que define a série. Este ponto não está na nota de Debêntures (só na lei).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC (ALMS 2026) troca série por emissão e mexe no valor nominal dentro da série.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 6.404/76, art. 53
+> > > A companhia poderá efetuar mais de uma emissão de debêntures, e cada emissão pode ser dividida em séries. Parágrafo único. As debêntures da mesma série terão igual valor nominal e conferirão a seus titulares os mesmos direitos.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#1. Características e Debêntures Perpétuas]]
+> > > **Fonte:** Lei 6.404/76, art. 53 e parágrafo único (`.vault-meta/pdf-md/Lei 6.404-1976 S.A. (Planalto, consolidada).md:1426`); art. 54 (moeda nacional); art. 55, § 4º (perpétua)
+
 ### 18/11
 
 > [!calendar]- 📅 18/11/2026 (2 dúvidas · clique para expandir)
