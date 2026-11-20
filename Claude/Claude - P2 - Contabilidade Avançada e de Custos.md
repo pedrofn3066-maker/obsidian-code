@@ -8,6 +8,51 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 20/11
+
+> [!question]- 20/11/2026 · P2 - Contabilidade Avançada e de Custos · custos de transação pela taxa efetiva, não pela nominal (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> Debênture: custos de transação ==reduzem o passivo inicial== (redutora) e são apropriados ==pela taxa efetiva==, que fica maior que a nominal. Nunca despesa imediata, nunca PL, nunca linear.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#2. Mensuração Inicial e o Fim das Reservas de Prêmio no PL (CPC 08)]] — MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3220 (CPC 08)
+
+> [!question]- 20/11/2026 · P2 - Contabilidade Avançada e de Custos · diferido sempre no não circulante (análise enxuta do lote R2 da /revisao S1)
+> **Explicação do Tutor:**
+> Imposto diferido (ativo ou passivo) é ==sempre não circulante==, mesmo que se realize em 8 meses. Exceção à regra dos 12 meses, e sem valor presente.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#4. Regras Específicas do Balanço Patrimonial (itens 54 a 80A)]] — MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6047 e 6066 (CPC 26, item 56)
+
+> [!question]- 20/11/2026 · P2 - Contabilidade Avançada e de Custos · waiver depois do balanço não salva o não circulante (análise enxuta do lote R3 da /revisao S1)
+> **Explicação do Tutor:**
+> Covenant violado: dívida vira ==circulante==, salvo waiver de pelo menos 12 meses obtido ==até a data do balanço==. Waiver depois do balanço, mesmo antes de autorizar as demonstrações, não reclassifica.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#4. Regras Específicas do Balanço Patrimonial (itens 54 a 80A)]] — MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6063 e 6071 (CPC 26, itens 74 a 76)
+
+> [!question]- 20/11/2026 · P2 - Contabilidade Avançada e de Custos · ativo líquido de PECLD não é compensação (análise enxuta do lote R3 da /revisao S1)
+> **Explicação do Tutor:**
+> ==Ativo líquido de retificadora== (PECLD, depreciação, impairment, ajuste ao VRL) ==não é compensação==: é mensuração do próprio ativo. Vedado é abater ativo de passivo ou receita de despesa.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Proibição Geral de Compensação e Contas Retificadoras (itens 32 a 35)]] — MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6009 e 6036 (CPC 26, item 33)
+
+> [!question]- 20/11/2026 · P2 - Contabilidade Avançada e de Custos · valor justo é preço de saída puro, sem custos de transação (análise enxuta do lote R4 da /revisao S1)
+> **Explicação do Tutor:**
+> ==Valor justo== é preço de ==saída== entre participantes do mercado, ==sem custos de transação== (nem soma, nem subtrai). Custo histórico e corrente são de entrada e somam os custos.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Base | Entrada ou saída | Custos de transação |
+> > | --- | --- | --- |
+> > | Custo histórico | entrada | soma |
+> > | Custo corrente | entrada | soma |
+> > | Valor justo | saída | nem soma nem subtrai |
+> > | Valor em uso | saída | subtrai (premissas da entidade) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Capítulo 6: Bases de Mensuração]] — MATERIAS/P2 - Contabilidade Avançada e de Custos.md:432, 441 e 445 (Estrutura Conceitual, itens 6.12–6.19, c/c CPC 46)
+
 ### 19/11
 
 > [!question]- 19/11/2026 · P2 - Contabilidade Avançada e de Custos · baixa Fornecedores e reconhece financiamento bancário (análise enxuta do lote R1 da /revisao S1)

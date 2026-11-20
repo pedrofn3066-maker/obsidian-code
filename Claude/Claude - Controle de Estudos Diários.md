@@ -16,6 +16,29 @@ tags:
 
 ### Novembro 2026
 
+> [!calendar]- 📅 20/11/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** omitir registro de saída isenta é 10 UPF-RS fixos (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** impugnação 30 dias, recurso voluntário 15 dias (lote R2 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
+>   * **Assunto:** custos de transação pela taxa efetiva, não pela nominal (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+>   * **Assunto:** diferido sempre no não circulante (lote R2 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+>   * **Assunto:** waiver depois do balanço não salva o não circulante (lote R3 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+>   * **Assunto:** ativo líquido de PECLD não é compensação (lote R3 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+>   * **Assunto:** valor justo é preço de saída puro, sem custos de transação (lote R4 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Estatística|P1 - Estatística]]
+>   * **Assunto:** excludentes com P > 0 são dependentes (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P1 - Estatística (análise enxuta).
+>   * **Assunto:** não ocorrem ambos é 1 − P(A∩B) (lote R2 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P1 - Estatística (análise enxuta, com quadro).
+
 > [!calendar]- 📅 19/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
 >   * **Assunto:** ST ao atacadista por lei ordinária estadual; ST progressiva exige LC federal (lote R1 da /revisao S1).

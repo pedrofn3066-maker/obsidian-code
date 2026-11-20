@@ -26,6 +26,63 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 20/11
+
+> [!calendar]- 📅 20/11/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 20/11 07:33 · Estatística · Treino de independência × exclusão pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — excludentes com P > 0 são dependentes
+> > Um dado honesto é lançado uma vez. Sejam A = sai a face 1 e B = sai a face 2. É correto afirmar que A e B são:
+> >
+> > (A) <mark style="background:#affad1">mutuamente excludentes e dependentes, porque P(B | A) = 0 ≠ P(B).</mark>
+> > (B) independentes, porque P(A ∩ B) = P(A) · P(B).
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">ao mesmo tempo mutuamente excludentes e independentes.</mark>
+> > (D) independentes, porque a ocorrência de um não altera o lado do dado.
+> > (E) compatíveis, com P(A ∪ B) = 1/36.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Excludentes não acontecem juntos; independentes não se influenciam. Se A ocorreu, B ficou ==impossível==: P(B | A) = 0, enquanto P(B) = 1/6. Logo A **influencia** B: são ==dependentes==. Os dois rótulos só convivem se um dos eventos tiver probabilidade zero. Aqui P(A∩B) = 0 ≠ 1/6 · 1/6 = 1/36.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente: 'excludente' soa como 'não se misturam', e a cabeça traduz por 'independentes'. É o contrário.
+> >
+> > > [!tip] 💡 Macete
+> > > Excludente = se um acontece, o outro morre: isso é a maior dependência possível.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Estatística#Eventos Independentes e Eventos Mutuamente Excludentes]]
+> > > **Fonte:** MATERIAS/P1 - Estatística.md:831 e 834
+>
+> > [!question]- 20/11 07:42 · Estatística · Treino de leis de De Morgan pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — não ocorrem ambos é 1 − P(A∩B)
+> > Sejam A e B eventos com P(A) = 0,5, P(B) = 0,4 e P(A ∩ B) = 0,2. A probabilidade de que A e B não ocorram ambos é:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">0,3</mark>
+> > (B) 0,7
+> > (C) 0,2
+> > (D) 0,5
+> > (E) <mark style="background:#affad1">0,8</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > "Não ocorrem ambos" nega só o "os dois juntos": é o complementar da ==interseção==, 1 − P(A∩B) = 1 − 0,2 = 0,8. Já "nem A nem B" nega a ==união==: 1 − P(A∪B) = 1 − (0,5 + 0,4 − 0,2) = 1 − 0,7 = 0,3, que foi a A marcada.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Frase | Evento | Conta |
+> > > | --- | --- | --- |
+> > > | não ocorrem ambos | (A∩B)ᶜ | 1 − P(A∩B) |
+> > > | nem A nem B | (A∪B)ᶜ | 1 − P(A∪B) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente: ontem trocou as mesmas duas frases.
+> >
+> > > [!tip] 💡 Macete
+> > > 'Ambos' = interseção; 'nem…nem' = nenhum = fora da união.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Estatística#Probabilidade do Evento Complementar]]
+> > > **Fonte:** MATERIAS/P1 - Estatística.md:857 a 862
+
 ### 19/11
 
 > [!calendar]- 📅 19/11/2026 (7 dúvidas · clique para expandir)

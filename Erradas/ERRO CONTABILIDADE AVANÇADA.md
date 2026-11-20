@@ -32,6 +32,137 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 20/11
+
+> [!calendar]- 📅 20/11/2026 (5 dúvidas · clique para expandir)
+> > [!question]- 20/11 07:33 · Contabilidade Avançada · Treino de debêntures (CPC 08) pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — custos de transação pela taxa efetiva, não pela nominal
+> > Uma companhia emite debêntures ao par com valor nominal de R$ 1.000.000 e paga R$ 20.000 em comissões aos bancos coordenadores e em honorários jurídicos. Segundo o CPC 08, é correto afirmar:
+> >
+> > (A) os R$ 20.000 são despesa do período em que a emissão ocorre.
+> > (B) os R$ 20.000 são ativados no intangível e amortizados linearmente.
+> > (C) <mark style="background:#affad1">o passivo é reconhecido inicialmente por R$ 980.000, e os custos vão ao resultado pela taxa efetiva de juros.</mark>
+> > (D) os R$ 20.000 reduzem a reserva de capital no patrimônio líquido.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">os custos vão ao resultado linearmente, pela taxa nominal da escritura.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Custo de emitir a dívida é parte do custo da dívida: ==reduz o passivo inicial== (1.000.000 − 20.000 = 980.000, numa conta redutora) e vai ao resultado ==pela taxa efetiva de juros==, não pela nominal nem em linha reta. A E acerta o destino (resultado) e erra o método: a taxa efetiva é justamente a que embute esses custos.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (5ª vez no dia 19 e hoje): o distrator troca 'taxa efetiva' por 'linear' ou 'nominal'.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#2. Mensuração Inicial e o Fim das Reservas de Prêmio no PL (CPC 08)]]
+> > > **Fonte:** MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3220 (CPC 08)
+>
+> > [!question]- 20/11 07:42 · Contabilidade Avançada · Treino de classificação no balanço (CPC 26) pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — diferido sempre no não circulante
+> > Em 31/12/X1, uma companhia tem ativo fiscal diferido que espera realizar em 8 meses. Segundo o CPC 26, no balanço patrimonial esse ativo deve ser apresentado:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">no ativo circulante, porque a realização ocorre em até 12 meses.</mark>
+> > (B) no circulante ou no não circulante, à escolha da administração, divulgada em nota.
+> > (C) no ativo circulante, pelo valor presente.
+> > (D) <mark style="background:#affad1">no ativo não circulante, qualquer que seja o prazo esperado de realização.</mark>
+> > (E) compensado com o passivo circulante de tributos a recolher.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Tributo diferido é a exceção à regra dos 12 meses: ativo ou passivo fiscal diferido ==nunca vai para o circulante==, ==qualquer que seja o prazo== de realização (CPC 26, item 56). A A aplicou a regra geral do prazo, que aqui não vale. Também não se desconta a valor presente (CPC 32, item 53).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente: ontem marcou com chute; hoje caiu de novo na regra geral dos 12 meses.
+> >
+> > > [!quote]- 📜 Texto literal — CPC 26 (R1), item 56
+> > > Quando a entidade apresentar separadamente ativos e passivos circulantes e não circulantes no balanço patrimonial, os impostos diferidos ativos e passivos não devem ser classificados como ativos ou passivos circulantes.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#4. Regras Específicas do Balanço Patrimonial (itens 54 a 80A)]]
+> > > **Fonte:** MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6047 e 6066 (CPC 26, item 56)
+>
+> > [!question]- 20/11 07:50 · Contabilidade Avançada · Treino de covenants e waiver (CPC 26) pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — waiver depois do balanço não salva o não circulante
+> > Em 30/11/X1, uma companhia violou um covenant de empréstimo de longo prazo, e a dívida tornou-se exigível à vista. O banco concedeu, em 20/01/X2, carência de 18 meses. As demonstrações de 31/12/X1 foram autorizadas em 28/02/X2. Segundo o CPC 26, em 31/12/X1 o empréstimo deve ser classificado no:
+> >
+> > (A) <mark style="background:#affad1">passivo circulante, porque a carência não foi concedida até a data do balanço.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">passivo não circulante, porque a carência foi obtida antes da autorização das demonstrações.</mark>
+> > (C) passivo não circulante, porque a carência supera 12 meses.
+> > (D) passivo não circulante, mantido o prazo original do contrato.
+> > (E) patrimônio líquido, até a renegociação definitiva.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O balanço retrata a situação ==na data do balanço==: em 31/12/X1 o banco podia cobrar à vista, então a dívida é ==circulante==. O waiver só mantém no não circulante se concedido <span class="g-prazo">até a data do balanço</span> (item 75); obtido depois, mesmo antes da autorização das demonstrações, é evento subsequente que ==não altera a classificação== (evento subsequente sem ajuste, CPC 24; nota:6433), só se divulga. A B usou a data de autorização, que não conta aqui.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente: a banca usa a data de autorização das demonstrações como se fosse a data do balanço.
+> >
+> > > [!tip] 💡 Macete
+> > > Waiver vale se chegou até 31/12; depois disso, só nota explicativa.
+> >
+> > > [!quote]- 📜 Texto literal — CPC 26 (R1), item 75
+> > > Todavia, o passivo deve ser classificado como não circulante se o credor tiver concordado até a data do balanço em prover um período de carência que termine pelo menos doze meses após a data do balanço, dentro do qual a entidade possa retificar a violação e durante o qual o credor não pode exigir a liquidação imediata.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#4. Regras Específicas do Balanço Patrimonial (itens 54 a 80A)]]
+> > > **Fonte:** MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6063 e 6071 (CPC 26, itens 74 a 76)
+>
+> > [!question]- 20/11 07:50 · Contabilidade Avançada · Treino de vedação de compensação (CPC 26) pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — ativo líquido de PECLD não é compensação
+> > Sobre a vedação de compensação no CPC 26, é correto afirmar:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">apresentar Clientes líquido da PECLD é compensação vedada.</mark>
+> > (B) apresentar o imobilizado líquido da depreciação acumulada é compensação vedada.
+> > (C) a entidade pode apresentar só o saldo líquido entre Clientes e Fornecedores, desde que o divulgue em nota.
+> > (D) <mark style="background:#affad1">a mensuração de ativos líquidos de PECLD, depreciação ou impairment não é compensação.</mark>
+> > (E) a compensação entre receitas e despesas é sempre permitida na DRE.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Compensação vedada é misturar ==dois itens diferentes== (um ativo com um passivo, uma receita com uma despesa), como abater Fornecedores de Clientes. A PECLD, a depreciação e o impairment não são outro item: ==medem o próprio ativo==. Apresentar Clientes líquido da PECLD é mensuração, ==não compensação== (item 33).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente: 'líquido de' soa como compensação, mas a retificadora é parte da medida do ativo.
+> >
+> > > [!tip] 💡 Macete
+> > > Retificadora mede o mesmo ativo (pode); ativo contra passivo é outro item (não pode).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Proibição Geral de Compensação e Contas Retificadoras (itens 32 a 35)]]
+> > > **Fonte:** MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6009 e 6036 (CPC 26, item 33)
+>
+> > [!question]- 20/11 08:05 · Contabilidade Avançada · Treino de bases de mensuração (Estrutura Conceitual e CPC 46) pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — valor justo é preço de saída puro, sem custos de transação
+> > Um ativo é negociado em mercado ativo por R$ 100. Para vendê-lo, a entidade pagaria R$ 3 de corretagem; para comprá-lo, R$ 2. Pela Estrutura Conceitual e pelo CPC 46, o valor justo desse ativo é:
+> >
+> > (A) R$ 97, preço de venda menos os custos de transação.
+> > (B) <mark style="background:#affad1">R$ 100, preço de saída entre participantes do mercado, sem somar nem subtrair custos de transação.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 102, preço de entrada mais os custos de compra.</mark>
+> > (D) o valor em uso para a entidade, pelas premissas dela.
+> > (E) o custo histórico corrigido.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Valor justo é o ==preço que se receberia ao vender== o ativo entre participantes do mercado: valor de ==saída==, com premissas do mercado, e ==sem somar nem subtrair custos de transação==. R$ 100. A C é preço de entrada mais custo de compra, raciocínio de custo histórico ou corrente; a A (R$ 97) seria valor justo menos despesa de venda, outra medida.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Base | Entrada ou saída | Custos de transação |
+> > > | --- | --- | --- |
+> > > | Custo histórico | entrada | soma |
+> > > | Custo corrente | entrada | soma |
+> > > | Valor justo | saída | nem soma nem subtrai |
+> > > | Valor em uso | saída | subtrai (premissas da entidade) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente: ontem errou o mesmo ponto; hoje foi para o preço de entrada.
+> >
+> > > [!tip] 💡 Macete
+> > > Valor justo = cotação pura de saída: o número do mercado, sem corretagem nenhuma.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Capítulo 6: Bases de Mensuração]]
+> > > **Fonte:** MATERIAS/P2 - Contabilidade Avançada e de Custos.md:432, 441 e 445 (Estrutura Conceitual, itens 6.12–6.19, c/c CPC 46)
+
 ### 19/11
 
 > [!calendar]- 📅 19/11/2026 (19 dúvidas · clique para expandir)

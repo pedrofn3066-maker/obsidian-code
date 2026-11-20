@@ -8,6 +8,35 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 20/11
+
+> [!question]- 20/11/2026 · P2 - Legislação Tributária Estadual (RS) · omitir registro de saída isenta é 10 UPF-RS fixos (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> Saída isenta ou com imposto pago: ==não emitir== o documento custa 10%, mín. 30 UPF-RS; ==não registrar== custa só 10 UPF-RS fixos. Entrada não registrada: 5%, mín. 5 UPF-RS.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Conduta | Multa |
+> > | --- | --- |
+> > | não emitir documento de saída isenta ou paga (II, d) | 10%, mín. 30 UPF-RS |
+> > | omitir registro de entrada (III, b) | 5%, mín. 5 UPF-RS |
+> > | omitir registro de saída isenta ou paga (III, c) | 10 UPF-RS fixos |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7863 e 7929 (Lei 6.537/73, art. 11, III, "c")
+
+> [!question]- 20/11/2026 · P2 - Legislação Tributária Estadual (RS) · impugnação 30 dias, recurso voluntário 15 dias (análise enxuta do lote R2 da /revisao S1)
+> **Explicação do Tutor:**
+> Lei 6.537/73: ==impugnação em 30 dias== da notificação; ==recurso voluntário em 15 dias== da intimação. Primeiro o maior, depois a metade.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Peça | Prazo | Conta de |
+> > | --- | --- | --- |
+> > | Impugnação | 30 dias | notificação ou intimação do Auto |
+> > | Recurso voluntário | 15 dias | intimação da decisão de 1ª instância |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: processo contencioso, recursos e definitividade]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8387, 8431 e 8529 (Lei 6.537/73, arts. 28 e 45)
+
 ### 19/11
 
 > [!question]- 19/11/2026 · P2 - Legislação Tributária Estadual (RS) · ST ao atacadista por lei ordinária estadual; ST progressiva exige LC federal (análise enxuta do lote R1 da /revisao S1)

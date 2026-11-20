@@ -39,6 +39,70 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 20/11
+
+> [!calendar]- 📅 20/11/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 20/11 07:33 · LTE-RS · Treino de multas da Lei 6.537/73 pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — omitir registro de saída isenta é 10 UPF-RS fixos
+> > Na escrita fiscal, o contribuinte deixa de registrar documento fiscal de saída isenta de mercadoria. Pela Lei 6.537/73, a multa correta é:
+> >
+> > (A) 5% do valor das mercadorias, não inferior a 5 UPF-RS.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">10% do valor das mercadorias, não inferior a 30 UPF-RS.</mark>
+> > (C) 30% do valor, não inferior a 5 UPF-RS.
+> > (D) 120% do valor, não inferior a 250 UPF-RS.
+> > (E) <mark style="background:#affad1">10 UPF-RS.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Deixar de **registrar** a saída isenta (ou com imposto já pago) é falha só de escrita, sem imposto em jogo: a multa é ==fixa, de <span class="g-num">10 UPF-RS</span>==. A B (10%, mín. 30 UPF-RS) é a multa de **não emitir** o documento dessa saída (art. 11, II, "d"): emitir × registrar. Omitir o registro de **entrada** é 5%, mín. 5 UPF-RS.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Conduta | Multa |
+> > > | --- | --- |
+> > > | não emitir documento de saída isenta ou paga (II, d) | 10%, mín. 30 UPF-RS |
+> > > | omitir registro de entrada (III, b) | 5%, mín. 5 UPF-RS |
+> > > | omitir registro de saída isenta ou paga (III, c) | 10 UPF-RS fixos |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (3ª vez): a banca põe a multa de NÃO EMITIR o documento no lugar da de NÃO REGISTRAR.
+> >
+> > > [!tip] 💡 Macete
+> > > Registrar saída isenta: nada de percentual, porque não há imposto; é valor fixo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7863 e 7929 (Lei 6.537/73, art. 11, III, "c")
+>
+> > [!question]- 20/11 07:42 · LTE-RS · Treino de processo administrativo da Lei 6.537/73 pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — impugnação 30 dias, recurso voluntário 15 dias
+> > Um contribuinte gaúcho é notificado de um Auto de Lançamento. Pela Lei 6.537/73, ele pode impugnar e, se perder em 1ª instância, interpor recurso voluntário. Os prazos são, respectivamente:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">15 dias da notificação e 30 dias da intimação da decisão.</mark>
+> > (B) <mark style="background:#affad1">30 dias da notificação e 15 dias da intimação da decisão.</mark>
+> > (C) 30 dias da notificação e 30 dias da intimação da decisão.
+> > (D) 20 dias da ciência e 15 dias da intimação da decisão.
+> > (E) 30 dias da lavratura do Auto e 15 dias da publicação da decisão.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O prazo encolhe conforme o processo anda: a ==impugnação== (defesa inicial, com toda a prova) tem <span class="g-prazo">30 dias</span> da notificação; o ==recurso voluntário== ao TARF, que só admite prova documental, tem <span class="g-prazo">15 dias</span> da intimação da decisão. A A inverteu os dois prazos.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Peça | Prazo | Conta de |
+> > > | --- | --- | --- |
+> > > | Impugnação | 30 dias | notificação ou intimação do Auto |
+> > > | Recurso voluntário | 15 dias | intimação da decisão de 1ª instância |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente: ontem errou o mesmo par. A banca inverte 30 e 15.
+> >
+> > > [!tip] 💡 Macete
+> > > Defesa grande, prazo grande (30); recurso depois, prazo metade (15).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: processo contencioso, recursos e definitividade]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8387, 8431 e 8529 (Lei 6.537/73, arts. 28 e 45)
+
 ### 19/11
 
 > [!calendar]- 📅 19/11/2026 (15 dúvidas · clique para expandir)

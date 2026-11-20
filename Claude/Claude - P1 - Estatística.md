@@ -8,6 +8,28 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 20/11
+
+> [!question]- 20/11/2026 · P1 - Estatística · excludentes com P > 0 são dependentes (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> Com P(A) > 0 e P(B) > 0, ==mutuamente excludentes nunca são independentes==: P(A∩B) = 0, mas P(A)·P(B) > 0. Teste rápido: P(B | A) = 0 ≠ P(B).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Estatística#Eventos Independentes e Eventos Mutuamente Excludentes]] — MATERIAS/P1 - Estatística.md:831 e 834
+
+> [!question]- 20/11/2026 · P1 - Estatística · não ocorrem ambos é 1 − P(A∩B) (análise enxuta do lote R2 da /revisao S1)
+> **Explicação do Tutor:**
+> ==Não ocorrem ambos== = 1 − P(A∩B). ==Nem A nem B== = 1 − P(A∪B). A palavra 'ambos' puxa a interseção.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Frase | Evento | Conta |
+> > | --- | --- | --- |
+> > | não ocorrem ambos | (A∩B)ᶜ | 1 − P(A∩B) |
+> > | nem A nem B | (A∪B)ᶜ | 1 − P(A∪B) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Estatística#Probabilidade do Evento Complementar]] — MATERIAS/P1 - Estatística.md:857 a 862
+
 ### 19/11
 
 > [!question]- 19/11/2026 · P1 - Estatística · P(A) = 0 não quer dizer evento impossível (análise enxuta do lote P4 da /slot S4)
