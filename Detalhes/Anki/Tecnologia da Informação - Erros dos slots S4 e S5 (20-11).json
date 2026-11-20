@@ -1,0 +1,51 @@
+{
+  "baralho": "P2 - Tecnologia da Informação::Erros de 20/11",
+  "fonte": "Erradas/ERRO TECNOLOGIA DA INFORMAÇÃO.md (20/11) e MATERIAS/P2 - Tecnologia da Informação.md",
+  "cards": [
+    {
+      "id": 1,
+      "frente": "COBIT 2019: perfil de risco × cenário de ameaças\nO que mede cada um desses fatores de projeto e quais são as opções?",
+      "verso": "Perfil de risco: categorias de cenários de risco, avaliadas por probabilidade × impacto.\nCenário de ameaças: só normal × alto.\nReincidente (10/11 e 20/11): a palavra \"cenários\" puxa para o fator errado.\n(nota:1489-1491)",
+      "grupo": "COBIT 2019: fatores de projeto",
+      "tags": [
+        "erros_20_11"
+      ]
+    },
+    {
+      "id": 2,
+      "frente": "COBIT 2019\nQual fator de projeto avalia categorias de cenários de risco por probabilidade × impacto?",
+      "verso": "Perfil de risco. (Cenário de ameaças é só normal × alto.)\n(nota:1489)",
+      "grupo": "COBIT 2019: fatores de projeto",
+      "tags": [
+        "erros_20_11"
+      ]
+    },
+    {
+      "id": 3,
+      "frente": "BPMN: tarefa de serviço\nComo é a tarefa de serviço e como ela difere da de usuário, da manual e da de script?",
+      "verso": "Serviço: o sistema executa sozinho, sem intervenção humana; ícone de duas engrenagens.\nUsuário: pessoa com auxílio de sistema.\nManual: pessoa sem sistema.\nScript: há um roteiro a seguir (checklist).\n(FCC, Infraero 2011; nota:961-966)",
+      "grupo": "BPMN: tipos de tarefa",
+      "tags": [
+        "erros_20_11"
+      ]
+    },
+    {
+      "id": 4,
+      "frente": "Tecnologias de BPM: BAM × BPA\nQual monitora o desempenho em tempo real e emite alertas? E o que faz a outra?",
+      "verso": "BAM (Business Activity Monitoring): monitora em tempo real e alerta não conformidade — o M é de monitorar.\nBPA (Business Process Analysis): modelagem em múltiplas dimensões.\n(nota:831, 835)",
+      "grupo": "Tecnologias de BPM",
+      "tags": [
+        "erros_20_11"
+      ]
+    },
+    {
+      "id": 5,
+      "frente": "Tecnologias de BPM: modelagem\nQuais tecnologias de BPM são de modelagem de processos? E o BPMS?",
+      "verso": "Modelagem: BPA, EA e repository (CESPE, TRE-PE 2016).\nBPMS: reúne um pouco de tudo — modelagem, regras, simulação, automação e acompanhamento.\nBRMS: regras de negócio. BAM: monitoramento.\n(nota:831-839)",
+      "grupo": "Tecnologias de BPM",
+      "tags": [
+        "erros_20_11"
+      ]
+    }
+  ]
+}

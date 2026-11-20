@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 20/11
+
+> [!question]- 20/11/2026 · P1 - Administração e Governança Pública · gerencialismo puro vê contribuinte; consumerismo vê cliente (análise enxuta do lote P4 da /slot S4)
+> **Explicação do Tutor:**
+> Escada do gerencialismo: ==puro = contribuinte== (eficiência), ==consumerismo = cliente== (efetividade), ==PSO = cidadão== (equidade). Cidadão só no último degrau.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Forma | Usuário | Foco |
+> > | --- | --- | --- |
+> > | Gerencialismo puro | contribuinte (taxpayer) | eficiência |
+> > | Consumerismo | cliente | efetividade/qualidade |
+> > | PSO | cidadão | equidade |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Administração e Governança Pública#1. REFORMAS ADMINISTRATIVAS]] — `MATERIAS/P1 - Administração e Governança Pública.md:96, 108, 118`
+
 ### 06/11
 
 > [!question]- 06/11/2026 · Administração e Governança Pública · Disfunções da burocracia e as três formas do gerencialismo (P10 da /slot S4)

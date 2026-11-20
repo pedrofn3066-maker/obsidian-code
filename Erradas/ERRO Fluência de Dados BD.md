@@ -24,6 +24,39 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 20/11
+
+> [!calendar]- 📅 20/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 20/11 18:06 · Fluência de Dados · Treino de Big Data, os 5 V's pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — dado incompleto ou de fonte duvidosa = Veracidade, não Valor
+> > O Fisco cruza bilhões de registros de notas fiscais e percebe que muitos chegam incompletos ou de fontes duvidosas. A preocupação é com o V da:
+> >
+> > (A) Velocidade.
+> > (B) Variedade.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">Valor.</mark>
+> > (D) <mark style="background:#affad1">Veracidade.</mark>
+> > (E) Volume.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Dado incompleto, impreciso ou de fonte questionável é problema de ==Veracidade==: a <span class="g-cond">qualidade e a confiabilidade</span> do dado, risco que cresce com o volume. ==Valor== é outra coisa: a capacidade de tirar conhecimento e benefício da análise, que é o objetivo final. **(C)** confundiu a confiança no dado com o benefício que ele gera.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | V | Pergunta |
+> > > | --- | --- |
+> > > | Veracidade | posso confiar no dado? |
+> > > | Valor | o que ganho analisando? |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Ilusão de saber: marcou Valor com certeza. Na P5 (mesmo dia) acertou Veracidade só por chute.
+> >
+> > > [!tip] 💡 Macete
+> > > Veracidade = verdade do dado; Valor = vantagem da análise.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados BD#- Big Data]]
+> > > **Fonte:** `MATERIAS/P2 - Fluência de Dados BD.md:822-823`
+
 ### 13/11
 
 > [!calendar]- 📅 13/11/2026 (2 dúvidas · clique para expandir)

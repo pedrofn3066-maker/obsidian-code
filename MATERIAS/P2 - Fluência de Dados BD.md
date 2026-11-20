@@ -819,7 +819,7 @@ Portanto, a afirmação de que uma zona de disponibilidade é composta por um co
 | **Volume**     | quantidade de dados gerados                                                                                          |
 | **Velocidade** | ritmo de geração e necessidade de processamento                                                                      |
 | **Variedade**  | estruturados, semiestruturados, não estruturados                                                                     |
-| **Veracidade** | qualidade e confiabilidade — grande volume aumenta o risco de dados imprecisos, incompletos ou de fonte questionável |
+| **Veracidade** | <mark style="background:rgba(255,0,0,0.25)">qualidade e confiabilidade</mark> — grande volume aumenta o risco de dados imprecisos, incompletos ou de fonte questionável |
 | **Valor**      | capacidade de extrair conhecimento e benefício da análise — é o objetivo final                                       |
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q28 (gab. E · preliminar)

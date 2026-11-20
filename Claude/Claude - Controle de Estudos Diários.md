@@ -79,6 +79,19 @@ tags:
 >   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta).
 >   * **Assunto:** manipulado sob encomenda = ISS; prateleira = ICMS (lote P2 da /slot S3).
 >   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Administração e Governança Pública|P1 - Administração e Governança Pública]]
+>   * **Assunto:** gerencialismo puro vê contribuinte; consumerismo vê cliente (lote P4 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Administração e Governança Pública (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Tecnologia da Informação|P2 - Tecnologia da Informação]]
+>   * **Assunto:** probabilidade × impacto de cenários = perfil de risco (lote P5 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Tecnologia da Informação (análise enxuta, com quadro).
+>   * **Assunto:** automática, sem humano, duas engrenagens = tarefa de serviço (lote P5 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Tecnologia da Informação (análise enxuta, com quadro).
+>   * **Assunto:** monitorar em tempo real e alertar = BAM; BPA é modelagem (lote P6 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Tecnologia da Informação (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Fluência de Dados BD|P2 - Fluência de Dados BD]]
+>   * **Assunto:** dado incompleto ou de fonte duvidosa = Veracidade, não Valor (lote P6 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Fluência de Dados BD (análise enxuta, com quadro).
 
 > [!calendar]- 📅 19/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]

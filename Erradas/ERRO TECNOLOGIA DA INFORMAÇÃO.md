@@ -20,6 +20,97 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 20/11
+
+> [!calendar]- 📅 20/11/2026 (3 dúvidas · clique para expandir)
+> > [!question]- 20/11 17:58 · Tecnologia da Informação · Treino de COBIT 2019, fatores de projeto pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — probabilidade × impacto de cenários = perfil de risco
+> > Ao desenhar o sistema de governança pelo COBIT 2019, a equipe avalia a probabilidade e o impacto de categorias de cenários de risco de I&T. Esse fator de projeto é o:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">cenário de ameaças.</mark>
+> > (B) problemas relacionados à I&T.
+> > (C) requisitos de conformidade.
+> > (D) <mark style="background:#affad1">perfil de risco.</mark>
+> > (E) papel da TI.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Os dois fatores falam de risco, mas medem coisas diferentes. O ==perfil de risco== reúne as <span class="g-cond">categorias de cenários de risco</span>, avaliadas por <span class="g-cond">probabilidade × impacto</span>. O ==cenário de ameaças== é só uma régua de duas posições: <span class="g-num">normal × alto</span>. **(A)** caiu no nome parecido: viu "cenários" e escolheu "cenário de ameaças".
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Fator | O que mede | Opções |
+> > > | --- | --- | --- |
+> > > | Perfil de risco | categorias de cenários de risco | probabilidade × impacto |
+> > > | Cenário de ameaças | ambiente de ameaças | normal × alto |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A palavra "cenários" no enunciado puxa para "cenário de ameaças". Reincidência: o mesmo par errado em 10/11.
+> >
+> > > [!tip] 💡 Macete
+> > > Probabilidade × impacto = risco = perfil. Ameaça só tem dois níveis.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#Componentes, áreas de foco e fatores de projeto]]
+> > > **Fonte:** `MATERIAS/P2 - Tecnologia da Informação.md:1489-1491`
+>
+> > [!question]- 20/11 17:58 · Tecnologia da Informação · Treino de BPMN, tipos de tarefa pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — automática, sem humano, duas engrenagens = tarefa de serviço
+> > No BPMN, a tarefa executada automaticamente, sem intervenção humana, representada por duas engrenagens sobrepostas, é a tarefa:
+> >
+> > (A) de usuário.
+> > (B) manual.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">de execução de script.</mark>
+> > (D) de regra de negócio.
+> > (E) <mark style="background:#affad1">de serviço.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O critério é ==quem executa==. A tarefa ==de serviço== roda <span class="g-cond">sem intervenção humana</span>, e o ícone são duas engrenagens. A ==de execução de script== segue um roteiro (*checklist*), e a ==de usuário== é feita por uma pessoa com apoio de sistema. **(C)** associou "automático" a script.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Tarefa | Quem executa |
+> > > | --- | --- |
+> > > | De serviço | sistema, sem humano (duas engrenagens) |
+> > > | De usuário | pessoa com auxílio de sistema |
+> > > | Manual | pessoa sem sistema |
+> > > | De script | roteiro a seguir (checklist) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Automático" puxa para script; no BPMN, o automático sem humano é a tarefa de serviço (FCC, Infraero 2011).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#2. Elementos do BPMN: eventos, atividades e gateways]]
+> > > **Fonte:** `MATERIAS/P2 - Tecnologia da Informação.md:961-967`
+>
+> > [!question]- 20/11 18:06 · Tecnologia da Informação · Treino de tecnologias de BPM pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — monitorar em tempo real e alertar = BAM; BPA é modelagem
+> > A tecnologia de BPM que monitora o desempenho em tempo real e emite alertas de não conformidade é o:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">BPA.</mark>
+> > (B) <mark style="background:#affad1">BAM.</mark>
+> > (C) BRMS.
+> > (D) EA.
+> > (E) Repository.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O ==BAM== (*Business Activity Monitoring*) <span class="g-cond">monitora o desempenho em tempo real e emite alertas</span>; o "M" é de monitoramento. O ==BPA== (*Business Process Analysis*) é ferramenta de <span class="g-cond">modelagem</span>, junto com o EA e o repository. **(A)** trocou monitorar por modelar.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Sigla | Faz |
+> > > | --- | --- |
+> > > | BPA, EA, Repository | modelagem |
+> > > | BRMS | regras de negócio |
+> > > | BPMS | um pouco de tudo, inclusive simulação |
+> > > | BAM | monitoramento em tempo real e alertas |
+> >
+> > > [!tip] 💡 Macete
+> > > BAM = Monitoring: o M é de monitorar; BPA = Analysis: desenha e analisa o modelo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#7. Organização e Tecnologias de BPM]]
+> > > **Fonte:** `MATERIAS/P2 - Tecnologia da Informação.md:831-839`
+
 ### 15/11
 
 > [!calendar]- 📅 15/11/2026 (1 dúvida · clique para expandir)

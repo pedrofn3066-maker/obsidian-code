@@ -241,6 +241,182 @@
      3
     ]
    ]
+  },
+  "Micro e Finanças Públicas - Erros de 18 a 20-11.json|Custo de oportunidade\nPedro pode estudar, fazer freelance ou dormir. Escolhe estudar. Qual o custo de oportunidade?": {
+   "n": 1,
+   "p": "2026-11-22",
+   "u": "2026-11-20",
+   "h": [
+    [
+     "2026-11-20",
+     3
+    ]
+   ]
+  },
+  "Micro e Finanças Públicas - Erros de 18 a 20-11.json|Elasticidade-renda\nA renda caiu e a fatia do orçamento gasta com X aumentou. X é inferior?": {
+   "n": 1,
+   "p": "2026-11-22",
+   "u": "2026-11-20",
+   "h": [
+    [
+     "2026-11-20",
+     3
+    ]
+   ]
+  },
+  "Auditoria - Erros de 18 a 20-11.json|Decreto 6.022/2007: usuários do SPED\nQuais são os três grupos de usuários do SPED?": {
+   "n": 1,
+   "p": "2026-11-22",
+   "u": "2026-11-20",
+   "h": [
+    [
+     "2026-11-20",
+     3
+    ]
+   ]
+  },
+  "Auditoria - Erros de 18 a 20-11.json|ECD e ECF\nTransmitida a ECD, o que ela supre, o que o recibo dispensa e o que não some?": {
+   "n": 0,
+   "p": "2026-11-21",
+   "u": "2026-11-20",
+   "h": [
+    [
+     "2026-11-20",
+     2
+    ]
+   ]
+  },
+  "Auditoria - Erros de 18 a 20-11.json|Presunção de omissão de receitas\nEmpresa escritura empréstimo bancário que nunca existiu. Qual o efeito no balanço?": {
+   "n": 0,
+   "p": "2026-11-21",
+   "u": "2026-11-20",
+   "h": [
+    [
+     "2026-11-20",
+     2
+    ]
+   ]
+  },
+  "Direito Administrativo - Erros de 18 a 20-11.json|LGPD: encarregado\nO encarregado é agente de tratamento? O que o controlador deve fazer quanto a ele?": {
+   "n": 0,
+   "p": "2026-11-21",
+   "u": "2026-11-20",
+   "h": [
+    [
+     "2026-11-20",
+     2
+    ]
+   ]
+  },
+  "Fluência de Dados CD - Erros de 18 a 20-11.json|Ferramentas de BI\nData Warehouse é ferramenta de dashboard, como o Power BI?": {
+   "n": 1,
+   "p": "2026-11-22",
+   "u": "2026-11-20",
+   "h": [
+    [
+     "2026-11-20",
+     3
+    ]
+   ]
+  },
+  "Reforma Tributária - Erros de 18 a 20-11.json|ADCT: transição (2026)\nAlíquotas de IBS e CBS em 2026? E em 2027-2028?": {
+   "n": 1,
+   "p": "2026-11-22",
+   "u": "2026-11-20",
+   "h": [
+    [
+     "2026-11-20",
+     3
+    ]
+   ]
+  },
+  "Reforma Tributária - Erros de 18 a 20-11.json|Repartição: IPI e Imposto Seletivo\nQuanto do IPI e do IS a União entrega aos Estados e ao DF, e por qual critério?": {
+   "n": 1,
+   "p": "2026-11-22",
+   "u": "2026-11-20",
+   "h": [
+    [
+     "2026-11-20",
+     3
+    ]
+   ]
+  },
+  "Direito Empresarial - Erros de 18 a 20-11.json|Falência: ordem de pagamento\nQual a ordem de pagamento na falência entre restituições, extraconcursais e concursais?": {
+   "n": 0,
+   "p": "2026-11-21",
+   "u": "2026-11-20",
+   "h": [
+    [
+     "2026-11-20",
+     2
+    ]
+   ]
+  },
+  "Direito Empresarial - Erros de 18 a 20-11.json|Falência: restituição do vendedor a crédito\nO vendedor a crédito pode pedir restituição da coisa entregue ao devedor em que condição?": {
+   "n": 0,
+   "p": "2026-11-21",
+   "u": "2026-11-20",
+   "h": [
+    [
+     "2026-11-20",
+     1
+    ]
+   ]
+  },
+  "Direito Empresarial - Erros de 18 a 20-11.json|Ineficácia × revocatória\nPagamento de dívida não vencida dentro do termo legal: precisa provar fraude para ser ineficaz?": {
+   "n": 0,
+   "p": "2026-11-21",
+   "u": "2026-11-20",
+   "h": [
+    [
+     "2026-11-20",
+     2
+    ]
+   ]
+  },
+  "Direito Empresarial - Erros de 18 a 20-11.json|Falido: inabilitação\nAté quando o falido fica inabilitado para a atividade empresarial?": {
+   "n": 1,
+   "p": "2026-11-22",
+   "u": "2026-11-20",
+   "h": [
+    [
+     "2026-11-20",
+     3
+    ]
+   ]
+  },
+  "Direito Empresarial - Erros de 18 a 20-11.json|Recuperação extrajudicial: créditos\nNa recuperação extrajudicial, entram os créditos tributários? E os trabalhistas?": {
+   "n": 1,
+   "p": "2026-11-22",
+   "u": "2026-11-20",
+   "h": [
+    [
+     "2026-11-20",
+     3
+    ]
+   ]
+  },
+  "Direito Empresarial - Erros de 18 a 20-11.json|Recuperação extrajudicial: vedações e efeitos\nO plano extrajudicial pode prever pagamento antecipado? O pedido suspende ações e execuções?": {
+   "n": 0,
+   "p": "2026-11-21",
+   "u": "2026-11-20",
+   "h": [
+    [
+     "2026-11-20",
+     1
+    ]
+   ]
+  },
+  "Finanças Públicas - Erros de 18 a 20-11.json|Despesa corrente × de capital\nJuros e amortização da dívida: corrente ou de capital?": {
+   "n": 1,
+   "p": "2026-11-22",
+   "u": "2026-11-20",
+   "h": [
+    [
+     "2026-11-20",
+     3
+    ]
+   ]
   }
  },
  "novos": {
@@ -251,13 +427,41 @@
   "Detalhes/Anki/Direito Tributário - Erros do slot S3 (20-11).json": {
    "data": "2026-11-20",
    "qtd": 19
+  },
+  "Detalhes/Anki/Micro e Finanças Públicas - Erros de 18 a 20-11.json": {
+   "data": "2026-11-20",
+   "qtd": 2
+  },
+  "Detalhes/Anki/Auditoria - Erros de 18 a 20-11.json": {
+   "data": "2026-11-20",
+   "qtd": 3
+  },
+  "Detalhes/Anki/Direito Administrativo - Erros de 18 a 20-11.json": {
+   "data": "2026-11-20",
+   "qtd": 1
+  },
+  "Detalhes/Anki/Fluência de Dados CD - Erros de 18 a 20-11.json": {
+   "data": "2026-11-20",
+   "qtd": 1
+  },
+  "Detalhes/Anki/Reforma Tributária - Erros de 18 a 20-11.json": {
+   "data": "2026-11-20",
+   "qtd": 2
+  },
+  "Detalhes/Anki/Direito Empresarial - Erros de 18 a 20-11.json": {
+   "data": "2026-11-20",
+   "qtd": 6
+  },
+  "Detalhes/Anki/Finanças Públicas - Erros de 18 a 20-11.json": {
+   "data": "2026-11-20",
+   "qtd": 1
   }
  },
  "partes": {
   "Detalhes/Anki/LTE RS - Multas formais (art. 11 Lei 6537).json": []
  },
  "ultimo": {
-  "materia": "P2 - Direito Tributário",
-  "baralho": "Detalhes/Anki/Direito Tributário - Erros do slot S3 (20-11).json"
+  "materia": "P2 - Finanças Públicas",
+  "baralho": "Detalhes/Anki/Finanças Públicas - Erros de 18 a 20-11.json"
  }
 }

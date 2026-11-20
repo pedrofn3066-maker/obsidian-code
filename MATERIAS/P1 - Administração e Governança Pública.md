@@ -105,7 +105,7 @@ Na burocracia lembre-se sempre do FIP:
             - Aumento da **competitividade**, **estímulo** **à concorrência**;
             - Busca alternativas ao monopólio estatal na prestação dos serviços públicos;
             - **Foco - efetividade (qualidade dos serviços - Gestão da Qualidade Total);**
-            - Usuário do serviço público - **cliente (não considera como cidadão)**;
+            - Usuário do serviço público - **<mark style="background:rgba(255,0,0,0.25)">cliente (não considera como cidadão)</mark>**;
             -  **Disfunções**:
                 - Competitividade **não** é aplicável a qualquer serviço público;
                 - Visão limitada do usuário como cliente - usuário do serviço público não pode ser tratado como cliente. 

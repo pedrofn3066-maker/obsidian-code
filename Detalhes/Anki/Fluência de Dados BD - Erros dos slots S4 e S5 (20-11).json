@@ -1,0 +1,24 @@
+{
+  "baralho": "P2 - Fluência de Dados BD::Erros de 20/11",
+  "fonte": "Erradas/ERRO Fluência de Dados BD.md (20/11) e MATERIAS/P2 - Fluência de Dados BD.md",
+  "cards": [
+    {
+      "id": 1,
+      "frente": "Big Data: Veracidade × Valor\nO que mede cada um desses V's?",
+      "verso": "Veracidade: qualidade e confiabilidade do dado (incompleto, impreciso, de fonte questionável); o risco cresce com o volume.\nValor: capacidade de extrair conhecimento e benefício da análise — o objetivo final.\nMacete: Veracidade = verdade do dado; Valor = vantagem da análise.\nIlusão de saber em 20/11.\n(nota:822-823)",
+      "grupo": "Big Data: 5 V's",
+      "tags": [
+        "erros_20_11"
+      ]
+    },
+    {
+      "id": 2,
+      "frente": "Big Data\nO Fisco recebe registros incompletos ou de fontes duvidosas. Qual dos 5 V's está em jogo?",
+      "verso": "Veracidade (qualidade e confiabilidade), não Valor.\n(nota:822)",
+      "grupo": "Big Data: 5 V's",
+      "tags": [
+        "erros_20_11"
+      ]
+    }
+  ]
+}

@@ -832,7 +832,7 @@ Abordagens de melhoria *(p. 75-77)*:
 | **EA** (*Enterprise Architecture*) | modela o negócio por fluxos de trabalho e de dados, ligando hardware e software ao negócio; visão de alto nível, sem simulação nem decomposição detalhada |
 | **BRMS** (*Business Rules Management Systems*) | estabelece, formaliza e organiza as regras de negócio |
 | **BPMS** (*Business Process Management Suite*) | reúne um pouco de cada ferramenta: modelagem, regras, <mark>simulação</mark>, automação e acompanhamento de desempenho |
-| **BAM** (*Business Activity Monitoring*) | monitora o desempenho em tempo real e emite alertas de não conformidade |
+| **BAM** (*Business Activity Monitoring*) | <mark style="background:rgba(255,0,0,0.25)">monitora o desempenho em tempo real</mark> e emite alertas de não conformidade |
 | **SOA** e **EAI** | princípios de infraestrutura que dão suporte ao BPMS; o EAI cria adaptadores para acessar sistemas legados |
 | **Repository** | repositório corporativo com informações sobre o funcionamento da organização (dono do processo, ligações, métricas, regras) |
 
@@ -958,7 +958,7 @@ A **tarefa** é atômica (o menor nível de granularidade) e é desenhada como r
 | Tarefa | Característica |
 | --- | --- |
 | Abstrata | a mais usada nos estágios iniciais do desenho do processo |
-| De serviço | ocorre automaticamente, <mark>sem intervenção humana</mark>; o ícone são **duas engrenagens sobrepostas** (FCC, Infraero 2011) |
+| De serviço | ocorre automaticamente, <mark>sem intervenção humana</mark>; o ícone são **<mark style="background:rgba(255,0,0,0.25)">duas engrenagens sobrepostas</mark>** (FCC, Infraero 2011) |
 | De recebimento | recebe mensagem; parecida com o evento intermediário de recebimento |
 | De envio | envia mensagem; parecida com o evento intermediário de envio |
 | De usuário | uma pessoa executa **com auxílio de um sistema** |
@@ -1486,7 +1486,7 @@ Componentes **genéricos** aplicam-se a qualquer situação e precisam ser perso
 | --- | --- |
 | Estratégia organizacional | arquétipos: crescimento/aquisição, inovação/diferenciação, liderança em custo, serviço ao cliente/estabilidade (importância de 1 a 5) |
 | Objetivos organizacionais | 13 objetivos corporativos (EG01-EG13) nas 4 dimensões do BSC |
-| Perfil de risco | <mark style="background:rgba(255,0,0,0.25)">categorias de cenários de risco</mark> (probabilidade × impacto) |
+| Perfil de risco | <mark style="background:rgba(255,0,0,0.25)">categorias de cenários de risco</mark> <mark style="background:rgba(255,0,0,0.25)">(probabilidade × impacto)</mark> |
 | Problemas relacionados à I&T | pontos de dor (severidade de 1 a 3) |
 | Cenário de ameaças | normal × alto |
 | Requisitos de conformidade | baixo, normal, alto |

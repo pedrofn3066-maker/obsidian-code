@@ -8,6 +8,51 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 20/11
+
+> [!question]- 20/11/2026 · P2 - Tecnologia da Informação · probabilidade × impacto de cenários = perfil de risco (análise enxuta do lote P5 da /slot S5)
+> **Explicação do Tutor:**
+> COBIT 2019: ==perfil de risco== = categorias de cenários de risco, por ==probabilidade × impacto==; ==cenário de ameaças== = só ==normal × alto==. Reincidente (10/11 e 20/11).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Fator | O que mede | Opções |
+> > | --- | --- | --- |
+> > | Perfil de risco | categorias de cenários de risco | probabilidade × impacto |
+> > | Cenário de ameaças | ambiente de ameaças | normal × alto |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Tecnologia da Informação#Componentes, áreas de foco e fatores de projeto]] — `MATERIAS/P2 - Tecnologia da Informação.md:1489-1491`
+
+> [!question]- 20/11/2026 · P2 - Tecnologia da Informação · automática, sem humano, duas engrenagens = tarefa de serviço (análise enxuta do lote P5 da /slot S5)
+> **Explicação do Tutor:**
+> BPMN: ==serviço = sistema sozinho (duas engrenagens)==; ==usuário = pessoa + sistema==; ==manual = só pessoa==; ==script = roteiro==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Tarefa | Quem executa |
+> > | --- | --- |
+> > | De serviço | sistema, sem humano (duas engrenagens) |
+> > | De usuário | pessoa com auxílio de sistema |
+> > | Manual | pessoa sem sistema |
+> > | De script | roteiro a seguir (checklist) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Tecnologia da Informação#2. Elementos do BPMN: eventos, atividades e gateways]] — `MATERIAS/P2 - Tecnologia da Informação.md:961-967`
+
+> [!question]- 20/11/2026 · P2 - Tecnologia da Informação · monitorar em tempo real e alertar = BAM; BPA é modelagem (análise enxuta do lote P6 da /slot S5)
+> **Explicação do Tutor:**
+> Tecnologias de BPM: ==BAM monitora em tempo real e alerta==; ==BPA, EA e repository modelam==; ==BRMS cuida das regras==; ==BPMS junta tudo==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Sigla | Faz |
+> > | --- | --- |
+> > | BPA, EA, Repository | modelagem |
+> > | BRMS | regras de negócio |
+> > | BPMS | um pouco de tudo, inclusive simulação |
+> > | BAM | monitoramento em tempo real e alertas |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Tecnologia da Informação#7. Organização e Tecnologias de BPM]] — `MATERIAS/P2 - Tecnologia da Informação.md:831-839`
+
 ### 15/11
 
 > [!question]- 15/11/2026 · P2 - Tecnologia da Informação · segurança depende de força do algoritmo, sigilo e comprimento da chave; algoritmo é público (análise enxuta do lote 1 da /aula)

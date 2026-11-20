@@ -8,6 +8,21 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 20/11
+
+> [!question]- 20/11/2026 · P2 - Fluência de Dados BD · dado incompleto ou de fonte duvidosa = Veracidade, não Valor (análise enxuta do lote P6 da /slot S5)
+> **Explicação do Tutor:**
+> 5 V's: ==Veracidade = qualidade e confiabilidade== (dado incompleto, de fonte duvidosa); ==Valor = benefício extraído da análise==. Ilusão de saber em 20/11.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | V | Pergunta |
+> > | --- | --- |
+> > | Veracidade | posso confiar no dado? |
+> > | Valor | o que ganho analisando? |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Fluência de Dados BD#- Big Data]] — `MATERIAS/P2 - Fluência de Dados BD.md:822-823`
+
 ### 13/11
 
 > [!question]- 13/11/2026 · Fluência de Dados BD · SQL: o WHERE escolhe linhas, não colunas (P7 da /slot S5, reincidente do P4)

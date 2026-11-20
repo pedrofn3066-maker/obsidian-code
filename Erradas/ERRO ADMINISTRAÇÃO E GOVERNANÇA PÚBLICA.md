@@ -26,6 +26,40 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 20/11
+
+> [!calendar]- 📅 20/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 20/11 15:50 · Administração e Governança Pública · Treino de formas do gerencialismo pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — gerencialismo puro vê contribuinte; consumerismo vê cliente
+> > No gerencialismo puro e no consumerismo, o usuário do serviço público é visto, respectivamente, como:
+> >
+> > (A) cidadão e cliente.
+> > (B) <mark style="background:#affad1">contribuinte (*taxpayer*) e cliente.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">cliente e cidadão.</mark>
+> > (D) contribuinte e cidadão.
+> > (E) cliente e contribuinte.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > As três formas do gerencialismo andam em escada, e cada uma amplia a visão do usuário: ==gerencialismo puro → contribuinte (taxpayer)==, com foco em <span class="g-cond">eficiência</span> e corte de gastos; ==consumerismo → cliente==, com foco em <span class="g-cond">efetividade</span> e qualidade; ==PSO → cidadão==, com foco em equidade. **(C)** pulou o primeiro degrau e pôs o cidadão no consumerismo, que justamente **não** considera o usuário cidadão.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Forma | Usuário | Foco |
+> > > | --- | --- | --- |
+> > > | Gerencialismo puro | contribuinte (taxpayer) | eficiência |
+> > > | Consumerismo | cliente | efetividade/qualidade |
+> > > | PSO | cidadão | equidade |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar a ordem da escada: cidadão aparece cedo demais.
+> >
+> > > [!tip] 💡 Macete
+> > > Paga → compra → participa: contribuinte, cliente, cidadão.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Administração e Governança Pública#1. REFORMAS ADMINISTRATIVAS]]
+> > > **Fonte:** `MATERIAS/P1 - Administração e Governança Pública.md:96, 108, 118`
+
 ### 06/11
 
 > [!calendar]- 📅 06/11/2026 (2 dúvidas · clique para expandir)
