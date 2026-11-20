@@ -100,6 +100,34 @@ css.textContent = `
 .fc-fim{text-align:center;padding:20px 0;margin:auto 0}
 .fc-fim .grande{font-size:1.5em;font-weight:700;margin-bottom:6px}
 .fc-fim p{color:var(--text-muted);margin:4px 0}
+/* paleta Fresh (20/11/2026, inspirada no Fresh Cards): moldura creme, card branco, oliva e amarelo do 00 INÍCIO (painel.css); selecionado em preto, o resto no amarelo do alerta */
+.theme-light .fc{--fc-moldura:#f4f0e6;--fc-creme:#ece4d3;--fc-creme-bd:#e0d6c1;--fc-off:#fff7e0;--fc-off-bd:#f0d58a;--fc-off-tx:#7a5b00;--fc-azul:#788c5d;--fc-ouro:#b8860b;--fc-oliva-bg:#f1f4ea;--fc-oliva-bd:#cfdcbc;--fc-trilho:#e3ddcf;--fc-card:#ffffff;--fc-card-bd:#e6dfcf;--fc-chip:#fffdf8;--fc-resp:#f1f4ea;--fc-preto:#141413;--fc-sobre-preto:#faf9f5;
+  --fc-e-bg:#fbe9e7;--fc-e-bd:#f0c6bf;--fc-e-tx:#b4483a;--fc-h-bg:#fcf1df;--fc-h-bd:#efd5a6;--fc-h-tx:#a8740f;--fc-a-bg:#e9f2e4;--fc-a-bd:#c8dcbb;--fc-a-tx:#4f7a37}
+.theme-dark .fc{--fc-moldura:#24231f;--fc-creme:#33302a;--fc-creme-bd:#45413a;--fc-off:#3a3220;--fc-off-bd:#8a7334;--fc-off-tx:#f0d985;--fc-azul:#90a173;--fc-ouro:#e0b45a;--fc-oliva-bg:#2a3123;--fc-oliva-bd:#3f4a33;--fc-trilho:#3a3832;--fc-card:#2b2a26;--fc-card-bd:#3f3c35;--fc-chip:#2b2a26;--fc-resp:#2a3123;--fc-preto:#faf9f5;--fc-sobre-preto:#141413;
+  --fc-e-bg:#3a2522;--fc-e-bd:#5a3530;--fc-e-tx:#e8998c;--fc-h-bg:#352d1c;--fc-h-bd:#55462a;--fc-h-tx:#e0b45a;--fc-a-bg:#26301f;--fc-a-bd:#3d4b32;--fc-a-tx:#9cc283}
+.fc{background:var(--fc-moldura);border-radius:20px;padding:24px 26px 26px}
+.fc-titulo{font-weight:800;color:var(--fc-preto)}
+.fc-sel{background-color:var(--fc-creme)!important;border:1px solid var(--fc-creme-bd)!important;box-shadow:none!important;color:var(--fc-preto)}
+.fc-modos{background:var(--fc-off)!important;border:1px solid var(--fc-off-bd)}
+.fc-modos button{color:var(--fc-off-tx)}
+.fc-modos button.on{background:var(--fc-preto)!important;color:var(--fc-sobre-preto)!important;box-shadow:none}
+.fc-partes button{background:var(--fc-off)!important;border-color:var(--fc-off-bd);color:var(--fc-off-tx)}
+.fc-partes button.on{background:var(--fc-preto)!important;color:var(--fc-sobre-preto)!important;border-color:var(--fc-preto)}
+.fc-partes button i{color:var(--fc-ouro);opacity:1}
+.fc-partes button.on i{color:var(--fc-sobre-preto);opacity:.75}
+.fc-chip{background:var(--fc-chip);border-color:var(--fc-card-bd)}
+.fc-chip.novo b{color:var(--fc-ouro)}
+.fc-barra{background:var(--fc-trilho)}
+.fc-barra div{background:var(--fc-azul)}
+.fc-card{background:var(--fc-card);border-color:var(--fc-card-bd);box-shadow:0 4px 18px rgba(60,50,30,.06)}
+.fc-card:focus{border-color:var(--fc-card-bd)}
+.fc-tag.novo{background:var(--fc-off);color:var(--fc-off-tx)}
+.fc-resp{background:var(--fc-resp);border:1px solid var(--fc-oliva-bd);border-left:4px solid var(--fc-azul);border-radius:0 12px 12px 0}
+.fc-mostrar{background:var(--fc-preto)!important;color:var(--fc-sobre-preto)!important;box-shadow:none}
+.fc-notas .e{background:var(--fc-e-bg)!important;border-color:var(--fc-e-bd);color:var(--fc-e-tx)}
+.fc-notas .h{background:var(--fc-h-bg)!important;border-color:var(--fc-h-bd);color:var(--fc-h-tx)}
+.fc-notas .a{background:var(--fc-a-bg)!important;border-color:var(--fc-a-bd);color:var(--fc-a-tx)}
+.fc-fim .grande{color:var(--fc-preto)}
 @keyframes fcin{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
 `;
 raiz.appendChild(css);
@@ -324,12 +352,3 @@ btAgenda.onclick = () => montar(false);
 btLivre.onclick = () => montar(true);
 montar(false);
 ```
-
-> [!info]- Como funciona
-> - Lê todo baralho `.json` de `Detalhes/Anki/` que tenha a lista `cards` (com `frente` e `verso`).
-> - **Matéria → baralho → partes.** O campo `baralho` do JSON é `<título da nota da matéria>::<sub-baralho>` (ex.: `P2 - Direito Tributário::Erros do slot S3 (20/11)`). O primeiro menu escolhe a matéria; o segundo, um baralho dela ou **Todos os baralhos** (aí cada card mostra de qual baralho veio).
-> - **Errei:** o card volta no fim da sessão e de novo amanhã. **Hesitei:** fica no mesmo degrau. **Acertei:** sobe um degrau da escada de `PY/espacamento.py` (1, 2, 4, 7, 15, 30, 60 dias). Cada botão mostra quando o card volta.
-> - **Partes:** baralho com o campo `grupo` nos cards mostra uma fileira de partes (no de multas: os incisos I a VI, parágrafos e comparações). Marque uma ou várias para estudar só elas; **Tudo** volta ao baralho inteiro. O número laranja é o que vence hoje naquela parte. A escolha fica gravada por baralho.
-> - Cards novos: até **20 por dia** em cada baralho (`NOVOS_POR_DIA` no código).
-> - **Treino livre** passa o baralho inteiro, embaralhado, sem mexer na agenda.
-> - O progresso fica em `Detalhes/Anki/estado-flashcards.json`. A chave de cada card é o texto da frente: se a frente mudar, o card volta como novo.
