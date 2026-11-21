@@ -23,6 +23,45 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Contabilidade Avançada e de Custos#4. Regras Específicas do Balanço Patrimonial (itens 54 a 80A)]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6063`, `:6064` e `:6071` (CPC 26, itens 74 e 75)
 
+> [!question]- 21/11/2026 · P2 - Contabilidade Avançada e de Custos · fator limitante: MC por kg, e o mix cabe no material (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Recurso escasso manda: ==MC ÷ unidade do fator limitante== (kg, hora-máquina). Ordene do maior para o menor, preencha a demanda do primeiro e jogue o saldo no segundo. Antes de marcar, some o consumo: o mix tem de caber no recurso. Lucro bruto e MC unitária sozinha são distratores.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Produto | MC/un. | kg/un. | MC por kg | Ordem |
+> > | --- | --- | --- | --- | --- |
+> > | Especial 1 | 10 | 5 | 2,00 | 1º (100 un. = 500 kg) |
+> > | Especial 2 | 12 | 8 | 1,50 | 2º (1.200 kg ÷ 8 = 150 un.) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Margem de Contribuição]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:8387` (MCu; a regra do fator limitante não está na nota, só em Questoes/Pontos C03 CUST) · FCC Pref. São Luís 2018 (caderno 108013425, Q4)
+
+> [!question]- 21/11/2026 · P2 - Contabilidade Avançada e de Custos · gasto na compra (a prazo também), desembolso no pagamento (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> ==Gasto== nasce na **aquisição** (o bem passa a ser da empresa), mesmo a prazo. ==Desembolso== é só o **pagamento**. Compra a prazo: gasto primeiro, desembolso depois; à vista: os dois juntos. Desembolso nunca vem antes do gasto numa compra a prazo.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Data | Fato | Nome |
+> > | --- | --- | --- |
+> > | 01/01 | compra a prazo, MP entra no estoque | gasto (vira investimento) |
+> > | 01/02 | pagamento | desembolso |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Definições — diferença entre gastos, despesas, custos e perdas]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:7817` e `:7818` (TEC / Eliseu Martins, p. 1–2)
+
+> [!question]- 21/11/2026 · P2 - Contabilidade Avançada e de Custos · compara o real com o aplicado (taxa × volume real), não com o orçado (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> Variação total dos CIF = real − ==aplicado==, e o aplicado é **taxa padrão × volume real**. O orçado só entra na decomposição (variação de orçamento). Real abaixo do aplicado = favorável. Itens ilustrativos com produção acima do orçado invertem o sinal de quem compara com o orçado.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Base | Valor | Real − base |
+> > | --- | --- | --- |
+> > | Orçado (taxa × volume orçado) | 300.000 | 20.000 D (não é a variação total) |
+> > | Aplicado (taxa × volume real) | 330.000 | 10.000 F ✓ |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Custo Padrão]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:8421`
+
 ### 20/11
 
 > [!question]- 20/11/2026 · P2 - Contabilidade Avançada e de Custos · custos de transação pela taxa efetiva, não pela nominal (análise enxuta do lote R1 da /revisao S1)

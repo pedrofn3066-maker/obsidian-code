@@ -1,6 +1,6 @@
 ---
 tipo: agenda
-atualizado: 2026-11-19
+atualizado: 2026-11-21
 ---
 
 # Agenda
@@ -198,13 +198,13 @@ dv.table(["Matéria", "Última", "Próxima sessão"], linhas);
 
 ## Contabilidade de Custos (Definições e Custeio por Absorção)
 
-**Treinado:** [[P2 - Contabilidade Avançada e de Custos#Definições — diferença entre gastos, despesas, custos e perdas]] (24/10, parte 1) e [[P2 - Contabilidade Avançada e de Custos#Custeio por Absorção: Caso Geral sem Departamentalização]] (24/10, parte 1: conceito, 3 etapas, rateio, custo unitário e CPV) · **Caderno:** [[ERRO CONTABILIDADE AVANÇADA#24/10]] (3 entradas)
+**Treinado:** [[P2 - Contabilidade Avançada e de Custos#Definições — diferença entre gastos, despesas, custos e perdas]] (24/10 e 21/11, partes 1 a 3), [[P2 - Contabilidade Avançada e de Custos#Custeio por Absorção: Caso Geral sem Departamentalização]] (24/10 e 21/11, com capacidade normal), [[P2 - Contabilidade Avançada e de Custos#Margem de Contribuição]], [[P2 - Contabilidade Avançada e de Custos#Custo Padrão]] e [[P2 - Contabilidade Avançada e de Custos#Custeio Baseado em Atividades (ABC)]] (21/11, /slot S2) · **Caderno:** [[ERRO CONTABILIDADE AVANÇADA#21/11]] (3 entradas de 21/11) e [[ERRO CONTABILIDADE AVANÇADA#24/10]]
 
 > [!todo] Próxima sessão
-> Abrir pela fila de **26/10**: os 11 conceitos (4 de Definições, 7 de Absorção) em ângulos novos, principalmente definição e comparação, porque os acertos de hoje foram quase todos em caso prático. Depois, lote 1 de **Departamentalização** (já escrita na nota, nunca treinada: departamento = centro de custos, produção × serviços, primário × secundário). Ainda sem treino: parte 2 de Absorção (custos fixos indiretos e capacidade normal) e as partes 2 e 3 de Definições (exemplos, fronteira do produto pronto, perda normal × anormal, efeito no resultado).
+> Abrir pela **variação total dos CIF** (real − **aplicado**, e aplicado = taxa padrão × volume **real**): chute certo no P1 e erro no P2; depois as variações de quantidade e de eficiência (base = preço/taxa **padrão**), que saíram no chute. Em seguida, **gasto × desembolso** (reincidente: gasto na aquisição, a prazo também; desembolso no pagamento) em ângulo de sequência. Ainda sem treino: **Ponto de Equilíbrio** (heading sem texto: ler a fonte pelo /absorver-pdf), **Alavancagem Operacional (GAO)**, **Departamentalização**, **Equivalente de Produção** e **Subprodutos, Sucatas e Coprodutos**.
 
-> [!info]- Desempenho (24/10, /aula)
-> **12 de 15** (80%) em 5 lotes, estilo FCC. Definições: 4 de 6; Absorção: 8 de 9. Padrão dos 3 erros: **ordem** (despesa na compra, custo na venda) e **base do rateio** (partes iguais em vez de proporcional aos custos diretos). Os três pontos voltaram certos em outro ângulo. Funcionou: comparar os termos pelo momento em que ocorrem e fazer a conta com o percentual do produto nos custos diretos. Nenhum conceito dominado ainda.
+> [!info]- Desempenho (21/11, /slot S2)
+> **27 de 30** (90%) em 2 baterias, estilo FCC. P1: 14 de 15 (Margem 5 de 6, Custo Padrão 5 de 5, Absorção 4 de 4); P2: 13 de 15 (ABC 5 de 5, Definições 6 de 7, retornos 2 de 3). Erros: **fator limitante** (seguiu a demanda sem conferir o material; voltou certo no P2), **gasto × desembolso** invertido (reincidente de 24/10) e **variação dos CIF** comparada com o orçado. Nenhuma ilusão de saber; 7 chutes certos, 4 deles em custo padrão e ABC. Funcionou: MC por unidade do fator e somar o consumo antes de marcar.
 
 ## CASP (Provisões, passivos e ativos contingentes: NBC TSP 03 R1)
 

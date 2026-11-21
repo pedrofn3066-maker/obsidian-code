@@ -20,6 +20,12 @@ tags:
 > * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
 >   * **Assunto:** waiver depois da data do balanço não salva o não circulante (lote R1 da /revisao S1).
 >   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** fator limitante: MC por kg, e o mix cabe no material (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** gasto na compra (a prazo também), desembolso no pagamento (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** compara o real com o aplicado (taxa × volume real), não com o orçado (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P1 - Macro Economia|P1 - Macro Economia]]
 >   * **Assunto:** aumento de reservas e redução de obrigações vão a débito (lote R3 da /revisao).
 >   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta, com quadro).

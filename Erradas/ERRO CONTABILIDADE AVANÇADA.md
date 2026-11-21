@@ -34,7 +34,7 @@ tags:
 
 ### 21/11
 
-> [!calendar]- 📅 21/11/2026 (1 dúvida · clique para expandir)
+> [!calendar]- 📅 21/11/2026 (4 dúvidas · clique para expandir)
 > > [!question]- 21/11 11:03 · Contabilidade Avançada · Treino de covenant e waiver no BP pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — waiver depois da data do balanço não salva o não circulante
 > > Sobre a classificação no balanço patrimonial segundo o CPC 26, é **correto** afirmar:
 > >
@@ -68,6 +68,96 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#4. Regras Específicas do Balanço Patrimonial (itens 54 a 80A)]]
 > > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6063`, `:6064` e `:6071` (CPC 26, itens 74 e 75)
+>
+> > [!question]- 21/11 12:42 · Contabilidade de Custos · Treino de margem de contribuição pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — fator limitante: MC por kg, e o mix cabe no material
+> > Dados por unidade (1 kg cada produto): **Especial 1**, lucro bruto R$ 12, MC R$ 10, 5 kg de material e demanda de 100 un./semana. **Especial 2**, lucro bruto R$ 15, MC R$ 12, 8 kg de material e demanda de 200 un./semana. Só há 1.700 kg de material por semana. Para maximizar o lucro, devem ser produzidas por semana, de Especial 1 e Especial 2, respectivamente:
+> >
+> > (A) 0 e 200
+> > (B) 20 e 200
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">100 e 200</mark>
+> > (D) 0 e 212
+> > (E) <mark style="background:#affad1">100 e 150</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Com ==fator limitante== (material escasso), a decisão é pela ==MC por unidade do fator==, não pela MC unitária nem pelo lucro bruto. Especial 1: 10 ÷ 5 kg = <span class="g-num">R$ 2,00/kg</span>; Especial 2: 12 ÷ 8 kg = <span class="g-num">R$ 1,50/kg</span>. Atende-se primeiro toda a demanda do Especial 1 (100 × 5 = 500 kg) e o saldo vai para o Especial 2 (1.200 ÷ 8 = 150). **(C)** 100 e 200 consumiria 500 + 1.600 = 2.100 kg, acima dos 1.700 disponíveis: é só a demanda de mercado, ignorando a restrição.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Produto | MC/un. | kg/un. | MC por kg | Ordem |
+> > > | --- | --- | --- | --- | --- |
+> > > | Especial 1 | 10 | 5 | 2,00 | 1º (100 un. = 500 kg) |
+> > > | Especial 2 | 12 | 8 | 1,50 | 2º (1.200 kg ÷ 8 = 150 un.) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Alternativa que repete a demanda de mercado sem conferir se o material cabe; e (B), que prioriza a maior MC unitária.
+> >
+> > > [!tip] 💡 Macete
+> > > Restrição no enunciado? Divida a MC pelo recurso escasso, ordene, e confira o consumo total antes de marcar.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Margem de Contribuição]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:8387` (MCu; a regra do fator limitante não está na nota, só em Questoes/Pontos C03 CUST) · FCC Pref. São Luís 2018 (caderno 108013425, Q4)
+>
+> > [!question]- 21/11 13:23 · Contabilidade de Custos · Treino de gasto × desembolso pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — gasto na compra (a prazo também), desembolso no pagamento
+> > A empresa compra matéria-prima a prazo em 01/01 e paga em 01/02. É **correto** afirmar:
+> >
+> > (A) em 01/01 não há gasto, porque ainda não houve pagamento
+> > (B) o gasto e o desembolso ocorrem juntos, em 01/02
+> > (C) <mark style="background:#affad1">em 01/01 há o gasto; em 01/02, o desembolso</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">em 01/01 há o desembolso; em 01/02, o gasto</mark>
+> > (E) em 01/01 a matéria-prima já é custo de produção
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > ==Gasto== é a **aquisição**: nasce quando o bem passa a ser da empresa, à vista ou <span class="g-cond">a prazo</span>. ==Desembolso== é o **pagamento**. Na compra a prazo, o gasto vem primeiro (01/01) e o desembolso depois (01/02). **(D)** inverte a ordem: em 01/01 não saiu dinheiro nenhum, então não pode haver desembolso.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Data | Fato | Nome |
+> > > | --- | --- | --- |
+> > > | 01/01 | compra a prazo, MP entra no estoque | gasto (vira investimento) |
+> > > | 01/02 | pagamento | desembolso |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (errou em 24/10): trocar a ordem ou amarrar o gasto ao pagamento.
+> >
+> > > [!tip] 💡 Macete
+> > > Gasto = Ganhou o bem; Desembolso = Dinheiro saiu.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Definições — diferença entre gastos, despesas, custos e perdas]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:7817` e `:7818` (TEC / Eliseu Martins, p. 1–2)
+>
+> > [!question]- 21/11 13:23 · Contabilidade de Custos · Treino de custo padrão, variação dos CIF pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — compara o real com o aplicado (taxa × volume real), não com o orçado
+> > O CIF orçado foi de R$ 300.000 para 100.000 unidades (taxa padrão de R$ 3,00). No real, foram produzidas 110.000 unidades, com CIF de R$ 320.000. A variação total dos CIF (custo real − custo aplicado) foi de:
+> >
+> > (A) R$ 20.000 desfavorável
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 20.000 favorável</mark>
+> > (C) R$ 30.000 favorável
+> > (D) R$ 10.000 desfavorável
+> > (E) <mark style="background:#affad1">R$ 10.000 favorável</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A variação total dos CIF compara o real com o ==custo aplicado==, que é a <span class="g-cond">taxa padrão × volume real</span>, e não com o orçado. Aplicado = 3,00 × 110.000 = 330.000; real = 320.000; diferença de 10.000 a menos = **favorável**. **(B)** compara o real com o orçado (320.000 × 300.000), que dá 20.000 e, nesse caso, seria desfavorável, não favorável.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Base | Valor | Real − base |
+> > > | --- | --- | --- |
+> > > | Orçado (taxa × volume orçado) | 300.000 | 20.000 D (não é a variação total) |
+> > > | Aplicado (taxa × volume real) | 330.000 | 10.000 F ✓ |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Na P1 você acertou esse ponto no chute; agora errou. Produção acima do orçado faz o aplicado passar do orçado.
+> >
+> > > [!tip] 💡 Macete
+> > > Variação total = Real − Aplicado; Aplicado usa o volume REAL.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Custo Padrão]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:8421`
 
 ### 20/11
 

@@ -7815,7 +7815,7 @@ ___
 - <mark>Gasto</mark> = **aquisição** de produto ou serviço que gera sacrifício financeiro (entrega ou promessa de entrega de ativos, normalmente dinheiro).
 - ⚠️ Para ser gasto <mark style="background:rgba(255,0,0,0.25)">**não precisa ter havido pagamento**</mark>: à vista, a prazo ou parcelado, tanto faz. O que caracteriza o gasto é o bem passar para a propriedade da empresa, com o reconhecimento da dívida (se parcelado) ou da redução do ativo (se à vista).
 - <mark>Desembolso</mark> = **pagamento**, decréscimo financeiro. Se a compra é à vista, o desembolso ocorre junto com o gasto.
-- Exemplo do PDF: 100 un. de matéria-prima a R$ 1,00 (total R$ 100,00), comprada a prazo em 01/01 e paga em 01/02. Em 01/01 há o **gasto**; em 01/02, 30 dias depois, o **desembolso**.
+- Exemplo do PDF: 100 un. de matéria-prima a R$ 1,00 (total R$ 100,00), comprada a prazo em 01/01 e paga em 01/02. Em 01/01 há o **gasto**; em 01/02, <mark style="background:rgba(255,0,0,0.25)">30 dias depois</mark>, o **desembolso**.
 
 **2. Investimento** (p.2–3)
 
@@ -8418,7 +8418,7 @@ Finalidade: planejamento e controle de custos via orçamento — permite compara
 Exemplo — variação total de custos indiretos de produção no mês:
 - Custo indireto estimado: R$ 500.000,00 · Volume estimado: 200.000 · taxa de aplicação padrão: 2,5 (500.000/200.000)
 - Custo indireto real: R$ 516.600,00 · Volume real: 180.000
-- **Variação Total dos CIF** = Custo Real − Custo Aplicado, sendo Custo Aplicado = taxa padrão × volume real
+- **Variação Total dos CIF** = Custo Real − Custo Aplicado, sendo Custo Aplicado = <mark style="background:rgba(255,0,0,0.25)">taxa padrão × volume real</mark>
 
 <mark style="background:#fff88f">2,50 × 180.000 = R$ 450.000 aplicado → 516.600 − 450.000 = R$ 66.600 desfavorável</mark>
 
