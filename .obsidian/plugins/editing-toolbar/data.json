@@ -1,5 +1,5 @@
 {
-  "lastVersion": "4.1.13",
+  "lastVersion": "4.1.14",
   "aestheticStyle": "default",
   "positionStyle": "following",
   "menuCommands": [
@@ -433,7 +433,7 @@
   "cMenuNumRows": 12,
   "cMenuWidth": 57,
   "cMenuFontColor": "#0070c0",
-  "cMenuBackgroundColor": "#fff88f",
+  "cMenuBackgroundColor": "rgba(255, 183, 139, 0.55)",
   "autohide": false,
   "Iscentered": true,
   "custom_bg1": "#FFB78B8C",

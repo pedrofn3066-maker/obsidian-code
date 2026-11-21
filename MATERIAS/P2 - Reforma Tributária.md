@@ -1554,7 +1554,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)
-- [x] status [dom:: 1] [peso:: 3] [prova:: 2] ✅ 2026-10-30
+- [x] status [dom:: 1] [peso:: 3] [prova:: 2] ✅ 2026-11-20
 
 - **Art. 36:** <mark class="prova" style="background:rgba(0,170,170,0.28)">o adquirente contribuinte do **<mark style="background:rgba(255,0,0,0.25)">regime regular</mark>** </mark><mark class="prova" style="background:rgba(0,170,170,0.28)"><mark style="background:rgba(255,0,0,0.25)">pode pagar o IBS e a CBS da operação</mark> se o pagamento ao fornecedor for feito por instrumento **que não permita a segregação** do split</mark>. §1º: <mark style="background:rgba(255,0,0,0.25)">a opção se exerce</mark> **exclusivamente** pelo recolhimento. §3º: o valor recolhido (I) <mark style="background:rgba(255,0,0,0.25)">só paga débitos ainda não extintos das respectivas operações</mark>; (II) <mark style="background:rgba(255,0,0,0.25)">o excedente é transferido ao contribuinte</mark> em até <mark>3 dias úteis</mark>. §4º: CGIBS e RFB criam mecanismo para o fornecedor **acompanhar** o recolhimento. *(Resumo LC 214 Tít. I, p. 51–52)*
 - **Art. 37:** o art. 29 <mark style="background:rgba(255,0,0,0.25)">(pagamento pelo contribuinte) aplica-se</mark>, <mark style="background:rgba(255,0,0,0.25)">no que couber</mark>, ao pagamento por aquele a quem a LC atribuir a condição de **responsável**. *(Resumo LC 214 Tít. I, p. 52)*

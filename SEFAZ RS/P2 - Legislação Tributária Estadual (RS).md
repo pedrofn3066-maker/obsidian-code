@@ -3467,9 +3467,9 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 
 ## - Obrigação principal: substituição tributária
 
-- [ ] status [dom:: 0] [peso:: 3]
+- [x] status [dom:: 0] [peso:: 3] ✅ 2026-11-20
 
-- Arts. 29-30 (p. 69): a ST segue o Capítulo VII, os acordos com outras UF e a legislação aplicável. Nas **operações interestaduais** depende de acordo específico com as UF interessadas; ficaram recepcionados os acordos anteriores a 31/10/1996. Novos acordos vão à Assembleia no rito do art. 28 (§ 1º), e o Executivo pode estender as disposições às operações internas (§ 2º).
+- Arts. 29-30 (p. 69): a ST segue o Capítulo VII, os acordos com outras UF e a legislação aplicável. Nas **operações interestaduais** depende de acordo específico com as UF interessadas; ficaram recepcionados os acordos anteriores a 31/10/1996. Novos acordos vão à Assembleia no rito do art. 28 (§ 1º), e <mark style="background:rgba(255, 183, 139, 0.55)">o Executivo pode estender as disposições às operações internas</mark> (§ 2º).
 - <mark>Substitutos tributários</mark> (art. 33, p. 73-75). Nas operações subsequentes com mercadorias do regulamento e dos acordos: o estabelecimento industrializador; o que recebeu mercadoria de outra UF sem ST; o importador; o que adquiriu importado apreendido ou abandonado; qualquer outro indicado em acordo e regulamento; o distribuidor de produtos farmacêuticos; o atacadista, se o regulamento assim estabelecer; e o estabelecimento que tenha firmado **Termo de Acordo** com a Receita Estadual para assumir a responsabilidade (alíneas "a" a "h" do inciso I). Veículos novos motorizados **de duas rodas**: os mesmos contribuintes do inciso I (II). Combustíveis e lubrificantes: refinaria, distribuidora e os do inciso I (III). Também: o contribuinte de outra UF que remeta mercadoria ao Estado, conforme acordo, inclusive quanto ao diferencial de alíquota (IV); o remetente de petróleo e energia elétrica de outra UF a consumidor final (V); o contribuinte do Estado que entregue carga a transportador de outra UF (VI); o revendedor ambulante de outra UF (VII); o que vende a revendedor não inscrito (VIII); a empresa de venda porta a porta, com Termo de Acordo (IX); a editora do "kit" (X); o contribuinte de outra UF com Termo de Acordo com a Receita Estadual (XI).
 - <mark>Substituto não se livra por não ter cobrado do substituído</mark> (§ 3º). Fica excluída a responsabilidade do substituto quanto a alteração de preço ou de alíquota posterior à saída, exceto se auferir valores decorrentes da alteração ou houver estoques em empresas interdependentes, controladas ou controladora (§ 2º). O substituído tem sua responsabilidade excluída nas operações subsequentes, **exceto** nas alíneas "a" a "h" do § 1º, entre elas: infração na aquisição; aquisição de contribuinte em Regime Especial de Fiscalização sem comprovação do pagamento da ST (g); e preço ao consumidor final **<mark style="background:rgba(255,0,0,0.25)">superior</mark>** à base usada no cálculo da ST (h, Lei 15.056/17).
 - Entrada de mercadoria ou bem no estabelecimento do adquirente conta como fato gerador para a exigência por ST (§ 8º). O Executivo pode definir que o imposto do inciso I, "b" a "d", "g" e "h", seja devido na entrada no território ou no estabelecimento (§ 12), suspender a ST quando prejudicial ao Estado e **transferir a responsabilidade ao destinatário contribuinte do Estado**, com imposto devido na entrada no estabelecimento (§ 13, "c").
@@ -9121,7 +9121,7 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 
 ## - Tribunal Administrativo de Recursos Fiscais (TARF)
 
-- [ ] status [dom:: 0] [peso:: 3]
+- [x] status [dom:: 0] [peso:: 3] ✅ 2026-11-20
 
 **Composição e funcionamento (arts. 97 a 107, p. 31-33)**
 

@@ -714,6 +714,28 @@
      2
     ]
    ]
+  },
+  "Contabilidade Avançada e de Custos - Erros de 18 a 20-11.json|Bases de mensuração\nAtivo negociado por R$ 100; vender custaria R$ 3 de corretagem e comprar, R$ 2. Qual o valor justo?": {
+   "n": 1,
+   "p": "2026-11-22",
+   "u": "2026-11-20",
+   "h": [
+    [
+     "2026-11-20",
+     3
+    ]
+   ]
+  },
+  "Contabilidade Avançada e de Custos - Erros de 18 a 20-11.json|Bases de mensuração\nCompare custo histórico, custo corrente, valor justo e valor em uso: entrada ou saída, e custos de transação?": {
+   "n": 1,
+   "p": "2026-11-22",
+   "u": "2026-11-20",
+   "h": [
+    [
+     "2026-11-20",
+     3
+    ]
+   ]
   }
  },
  "novos": {
@@ -759,7 +781,7 @@
   },
   "Detalhes/Anki/Contabilidade Avançada e de Custos - Erros de 18 a 20-11.json": {
    "data": "2026-11-20",
-   "qtd": 13
+   "qtd": 15
   }
  },
  "partes": {

@@ -3,7 +3,6 @@
   "cssTheme": "AnuPpuccin",
   "showRibbon": false,
   "enabledCssSnippets": [
-    "branco",
     "extended-colorschemes",
     "frame-laterais",
     "vault-colors",
@@ -13,7 +12,8 @@
     "painel",
     "its-frontmatter",
     "custom-background",
-    "tabelas-bonitas"
+    "tabelas-bonitas",
+    "branco"
   ],
   "showViewHeader": true,
   "nativeMenus": true,
