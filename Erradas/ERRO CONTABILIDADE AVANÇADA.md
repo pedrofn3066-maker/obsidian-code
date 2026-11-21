@@ -32,6 +32,43 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 21/11
+
+> [!calendar]- 📅 21/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 21/11 11:03 · Contabilidade Avançada · Treino de covenant e waiver no BP pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — waiver depois da data do balanço não salva o não circulante
+> > Sobre a classificação no balanço patrimonial segundo o CPC 26, é **correto** afirmar:
+> >
+> > (A) Um tributo diferido ativo com realização esperada em 8 meses deve ser apresentado no ativo circulante.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Um empréstimo de longo prazo com covenant violado antes da data do balanço permanece no não circulante se o credor concordar em não exigir a dívida depois da data do balanço, mas antes da autorização para emissão.</mark>
+> > (C) <mark style="background:#affad1">Impostos diferidos, ativos ou passivos, ficam no não circulante, qualquer que seja o prazo esperado de realização.</mark>
+> > (D) Um passivo fiscal diferido com liquidação esperada em até 12 meses é classificado como circulante.
+> > (E) O período de carência (*waiver*) mantém o passivo no não circulante desde que seja concedido em até 12 meses após a data do balanço.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A foto do balanço é tirada na data do balanço: o que o credor concede **depois** não muda a classificação. Covenant violado até a data do balanço deixa a dívida exigível sob demanda, logo ==circulante==, ainda que o waiver venha <span class="g-prazo">após a data do balanço</span> e antes da emissão (item 74). Só fica no não circulante se a carência for concedida <span class="g-prazo">até a data do balanço</span> e durar pelo menos 12 meses (item 75). **(B)** descreve exatamente o caso do item 74 e dá a conclusão oposta.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Waiver concedido | Classificação |
+> > > | --- | --- |
+> > > | até a data do balanço (carência ≥ 12 meses) | não circulante |
+> > > | depois da data do balanço, antes da emissão | circulante |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (R3 de 20/11): a banca põe o waiver entre o balanço e a emissão para parecer que ainda vale.
+> >
+> > > [!tip] 💡 Macete
+> > > Waiver é como seguro: tem que estar assinado antes do sinistro (a data do balanço).
+> >
+> > > [!quote]- 📜 Texto literal — CPC 26 (R1), itens 74 e 75
+> > > 74. Quando a entidade violar uma cláusula contratual (covenant) de empréstimo de longo prazo até ou antes da data do balanço, tornando o passivo exigível sob demanda, o passivo deve ser classificado como circulante, mesmo que o credor tenha concordado, após a data do balanço e antes da autorização para emissão das demonstrações contábeis, em não exigir a liquidação como consequência da violação. (...)
+> > > 75. Todavia, o passivo deve ser classificado como não circulante se o credor tiver concordado até a data do balanço em prover um período de carência que termine pelo menos doze meses após a data do balanço (...)
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#4. Regras Específicas do Balanço Patrimonial (itens 54 a 80A)]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6063`, `:6064` e `:6071` (CPC 26, itens 74 e 75)
+
 ### 20/11
 
 > [!calendar]- 📅 20/11/2026 (5 dúvidas · clique para expandir)

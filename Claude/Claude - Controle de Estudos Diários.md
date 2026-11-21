@@ -16,6 +16,17 @@ tags:
 
 ### Novembro 2026
 
+> [!calendar]- 📅 21/11/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
+>   * **Assunto:** waiver depois da data do balanço não salva o não circulante (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Macro Economia|P1 - Macro Economia]]
+>   * **Assunto:** aumento de reservas e redução de obrigações vão a débito (lote R3 da /revisao).
+>   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Constitucional|P1 - Direito Constitucional]]
+>   * **Assunto:** provimento do TJ: decreto vinculado, sem Assembleia (lote R3 da /revisao).
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta, com quadro).
+
 > [!calendar]- 📅 20/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
 >   * **Assunto:** omitir registro de saída isenta é 10 UPF-RS fixos (lote R1 da /revisao S1).

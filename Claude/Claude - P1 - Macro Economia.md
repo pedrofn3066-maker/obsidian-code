@@ -8,6 +8,23 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 21/11
+
+> [!question]- 21/11/2026 · P1 - Macro Economia · aumento de reservas e redução de obrigações vão a débito (análise enxuta do lote R3 da /revisao)
+> **Explicação do Tutor:**
+> No BP, crédito = entra divisa (exportação, receita, ==redução de reservas==, aumento de obrigações). Débito = sai divisa (importação, despesa, ==aumento de reservas==, redução de obrigações). Reservas andam ao contrário da intuição.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Crédito (C) | Débito (D) |
+> > | --- | --- |
+> > | exportações | importações |
+> > | receitas | despesas |
+> > | redução de ativos de reserva | aumento de ativos de reserva |
+> > | aumento de obrigações | redução de obrigações |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Macro Economia#- Balanço de Pagamentos;]] — `MATERIAS/P1 - Macro Economia.md:394` a `:399` (partidas dobradas, p. 6–8)
+
 ### 16/11
 
 > [!question]- 16/11/2026 · P1 - Macro Economia · aumento de reservas vai a débito; exportação, a crédito (análise enxuta do lote R1 da /revisao S1)

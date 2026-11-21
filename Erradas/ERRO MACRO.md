@@ -24,6 +24,41 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 21/11
+
+> [!calendar]- 📅 21/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 21/11 11:27 · Macroeconomia · Treino de partidas dobradas no BP pela /revisao (estilo FCC, item ilustrativo, sem lastro de prova) — aumento de reservas e redução de obrigações vão a débito
+> > Num período, o país **aumentou** seus ativos de reserva e **reduziu** suas obrigações com o exterior. No Balanço de Pagamentos (partidas dobradas), esses dois registros são lançados, respectivamente, a:
+> >
+> > (A) <mark style="background:#affad1">débito; débito.</mark>
+> > (B) crédito; crédito.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">crédito; débito.</mark>
+> > (D) débito; crédito.
+> > (E) fora do BP, porque são só variações patrimoniais.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Pense no dinheiro: crédito é o que ==traz divisa== para o país, e débito é o que ==usa divisa==. Aumentar reservas usa divisas (o país compra moeda estrangeira), então vai a <span class="g-cond">débito</span>. Pagar e reduzir obrigações também usa divisas e vai a <span class="g-cond">débito</span>. **(C)** inverteu o lado das reservas: a crédito vai a **redução** de reservas.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Crédito (C) | Débito (D) |
+> > > | --- | --- |
+> > > | exportações | importações |
+> > > | receitas | despesas |
+> > > | redução de ativos de reserva | aumento de ativos de reserva |
+> > > | aumento de obrigações | redução de obrigações |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente: 'aumento' soa como entrada e puxa para crédito; com reservas é ao contrário.
+> >
+> > > [!tip] 💡 Macete
+> > > Reserva sobe = o país gastou divisa para comprá-la = débito.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Macro Economia#- Balanço de Pagamentos;]]
+> > > **Fonte:** `MATERIAS/P1 - Macro Economia.md:394` a `:399` (partidas dobradas, p. 6–8)
+
 ### 16/11
 
 > [!calendar]- 📅 16/11/2026 (1 dúvida · clique para expandir)

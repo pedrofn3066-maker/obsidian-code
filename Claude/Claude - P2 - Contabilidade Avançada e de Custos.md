@@ -8,6 +8,21 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 21/11
+
+> [!question]- 21/11/2026 · P2 - Contabilidade Avançada e de Custos · waiver depois da data do balanço não salva o não circulante (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> Covenant quebrado até a data do balanço = dívida ==circulante==. Só o waiver concedido ==até a data do balanço==, com carência de 12 meses ou mais, mantém o não circulante. Waiver entre o balanço e a emissão não salva: é evento posterior que não altera a classificação.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Waiver concedido | Classificação |
+> > | --- | --- |
+> > | até a data do balanço (carência ≥ 12 meses) | não circulante |
+> > | depois da data do balanço, antes da emissão | circulante |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#4. Regras Específicas do Balanço Patrimonial (itens 54 a 80A)]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6063`, `:6064` e `:6071` (CPC 26, itens 74 e 75)
+
 ### 20/11
 
 > [!question]- 20/11/2026 · P2 - Contabilidade Avançada e de Custos · custos de transação pela taxa efetiva, não pela nominal (análise enxuta do lote R1 da /revisao S1)

@@ -1,0 +1,371 @@
+{
+  "baralho": "Erros recorrentes::Ilusões de saber e reincidentes (até 21/11)",
+  "fonte": "Questoes/Aula/*.md (conceitos com 3+ erros ou erro com certeza) e as notas citadas no verso",
+  "cards": [
+    {
+      "id": 1,
+      "frente": "Balanço de Pagamentos (partidas dobradas)\nAumento de ativos de reserva e redução de obrigações vão a crédito ou a débito?",
+      "verso": "Os dois a DÉBITO.\nCrédito = entra divisa: exportações, receitas, REDUÇÃO de reservas, AUMENTO de obrigações.\nDébito = sai divisa: importações, despesas, AUMENTO de reservas, REDUÇÃO de obrigações.\nMacete: reserva sobe = o país gastou divisa para comprá-la.\n6 erros, 3 com certeza (ilusão de saber).\n(P1 - Macro Economia.md:394-399)",
+      "grupo": "Macroeconomia",
+      "tags": [
+        "ilusao",
+        "reincidente"
+      ]
+    },
+    {
+      "id": 2,
+      "frente": "DMPL\nConstituir reserva de lucros altera o total do PL? E reserva de capital?",
+      "verso": "Reserva de LUCROS: NÃO altera o total (só move de conta, sai de lucros acumulados).\nReserva de CAPITAL: ALTERA (entra recurso de fora do resultado).\nTambém alteram: dividendos, aumento de capital com recursos novos, ações em tesouraria.\n5 erros, 2 com certeza.\n(P1 - Contabilidade Geral.md:170)",
+      "grupo": "Contabilidade Geral",
+      "tags": [
+        "ilusao",
+        "reincidente"
+      ]
+    },
+    {
+      "id": 3,
+      "frente": "CPC 26 · covenant violado antes da data do balanço\nO waiver concedido DEPOIS da data do balanço (mas antes da emissão) mantém o passivo no não circulante?",
+      "verso": "NÃO. Passivo vai ao CIRCULANTE (item 74).\nSó fica no não circulante se o credor concordou ATÉ A DATA DO BALANÇO com carência que termine pelo menos 12 meses depois (item 75).\nMacete: waiver é seguro, tem de estar assinado antes do sinistro.\nIlusão de saber em 21/11 (4º erro).\n(P2 - Contabilidade Avançada e de Custos.md:6063-6071)",
+      "grupo": "Contabilidade Avançada",
+      "tags": [
+        "ilusao",
+        "reincidente"
+      ]
+    },
+    {
+      "id": 4,
+      "frente": "CPC 26 · tributos diferidos\nTributo diferido ativo com realização em 8 meses: circulante ou não circulante?",
+      "verso": "SEMPRE NÃO CIRCULANTE, qualquer que seja o prazo de realização (item 56).\n(P2 - Contabilidade Avançada e de Custos.md:6047)",
+      "grupo": "Contabilidade Avançada",
+      "tags": [
+        "reincidente"
+      ]
+    },
+    {
+      "id": 5,
+      "frente": "CPC 26 · despesas na DRE\nQuem classifica as despesas pelo método da FUNÇÃO fica dispensado de informar a natureza?",
+      "verso": "NÃO. Deve divulgar nas NOTAS a natureza das despesas, incluindo depreciação, amortização e benefícios a empregados (item 104).\nIlusão de saber em 17/11.\n(P2 - Contabilidade Avançada e de Custos.md:6093)",
+      "grupo": "Contabilidade Avançada",
+      "tags": [
+        "ilusao"
+      ]
+    },
+    {
+      "id": 6,
+      "frente": "CPC 32\nAtivo fiscal diferido nasce de diferenças temporárias tributáveis ou dedutíveis?",
+      "verso": "DEDUTÍVEIS (mais prejuízos fiscais e créditos fiscais não utilizados).\nTributáveis geram PASSIVO fiscal diferido.\n(P2 - Contabilidade Avançada e de Custos.md:3317)",
+      "grupo": "Contabilidade Avançada",
+      "tags": [
+        "ilusao"
+      ]
+    },
+    {
+      "id": 7,
+      "frente": "Lei 14.133 · modo de disputa\nEm técnica e preço, qual modo é vedado? E em menor preço ou maior desconto?",
+      "verso": "Técnica e preço: vedado o modo ABERTO (art. 56, § 2º).\nMenor preço ou maior desconto: vedado o FECHADO ISOLADO (§ 1º).\n5 erros, 1 com certeza.\n(P1 - Direito Administrativo.md:3199)",
+      "grupo": "Direito Administrativo",
+      "tags": [
+        "ilusao",
+        "reincidente"
+      ]
+    },
+    {
+      "id": 8,
+      "frente": "Lei 8.112 · licença para mandato classista\nConta como efetivo exercício?",
+      "verso": "Sim, EXCETO para promoção por merecimento (art. 102, VIII, c).\nLicença sem remuneração, duração do mandato, renovável na reeleição (art. 92).\nIlusão de saber em 09/11.\n(P1 - Direito Administrativo.md:5470)",
+      "grupo": "Direito Administrativo",
+      "tags": [
+        "ilusao"
+      ]
+    },
+    {
+      "id": 9,
+      "frente": "ICMS · transporte\nQuando ocorre o fato gerador na prestação de serviço de transporte interestadual e intermunicipal?",
+      "verso": "No INÍCIO da prestação (não na entrega, não na contratação).\n5 erros, 1 com certeza.\n(SEFAZ RS/P2 - LTE (RS).md:919)",
+      "grupo": "LTE-RS",
+      "tags": [
+        "ilusao",
+        "reincidente"
+      ]
+    },
+    {
+      "id": 10,
+      "frente": "Lei 6.537/73 · infrações materiais\nMulta das privilegiadas, básicas e qualificadas?",
+      "verso": "Privilegiada 40% · Básica 60% · Qualificada 100% do tributo devido (art. 9º).\nAfastadas (§ 2º) se o tributo em atraso é IPVA ou está declarado em guia ou confissão: aí vale a moratória do art. 71 (antes da inscrição) ou 25% (inscrito).\n(SEFAZ RS/P2 - LTE (RS).md:7705)",
+      "grupo": "LTE-RS",
+      "tags": [
+        "ilusao",
+        "reincidente"
+      ]
+    },
+    {
+      "id": 11,
+      "frente": "Lei 6.537/73 · contencioso\nPrazo da impugnação e do recurso voluntário?",
+      "verso": "Impugnação: 30 DIAS da notificação ou intimação (art. 28).\nRecurso voluntário: 15 DIAS da intimação (art. 45), com efeito suspensivo.\n(SEFAZ RS/P2 - LTE (RS).md:8387 e 8529)",
+      "grupo": "LTE-RS",
+      "tags": [
+        "ilusao",
+        "reincidente"
+      ]
+    },
+    {
+      "id": 12,
+      "frente": "Lei 6.537/73 · consulta\nA consulta exclui a punibilidade de quais infrações? E se for feita após o início do procedimento fiscal?",
+      "verso": "Exclui só as infrações MERAMENTE FORMAIS (art. 77, III).\nFormulada após o início de procedimento fiscal: NÃO produz efeitos (art. 78, III).\nErrou 2 vezes em 20/11.\n(SEFAZ RS/P2 - LTE (RS).md:8925-8926)",
+      "grupo": "LTE-RS",
+      "tags": [
+        "reincidente"
+      ]
+    },
+    {
+      "id": 13,
+      "frente": "Lei 6.537/73 · Simples Nacional\nDeclaração NÃO anual com imposto informado a menor: qual a multa?",
+      "verso": "2,5% da DIFERENÇA informada a menor, mínimo 15 UPF-RS.\nNão entregar: 60 UPF-RS por período.\n4 erros, 1 com certeza.\n(SEFAZ RS/P2 - LTE (RS).md:7876)",
+      "grupo": "LTE-RS",
+      "tags": [
+        "ilusao",
+        "reincidente"
+      ]
+    },
+    {
+      "id": 14,
+      "frente": "Lei 6.537/73 · guia informativa ANUAL\nNão entregar × entregar com valor adicionado a menor?",
+      "verso": "Não entregar a guia anual: 1% do valor adicionado, mín. 50 UPF-RS.\nOmissão/incorreção na guia anual: 1% do valor adicionado a menor, mín. 30 UPF-RS.\nGuia não anual não entregue: 120 UPF-RS (Simples: 30).\n(SEFAZ RS/P2 - LTE (RS).md:7868 e 7870)",
+      "grupo": "LTE-RS",
+      "tags": [
+        "reincidente"
+      ]
+    },
+    {
+      "id": 15,
+      "frente": "Lei 6.537/73 · omitir registro\nOmitir registro de documento de ENTRADA × de SAÍDA não tributada ou isenta?",
+      "verso": "Entrada: 5% do valor das mercadorias, mín. 5 UPF-RS.\nSaída não tributada ou isenta: 10 UPF-RS.\n(SEFAZ RS/P2 - LTE (RS).md:7863)",
+      "grupo": "LTE-RS",
+      "tags": [
+        "reincidente"
+      ]
+    },
+    {
+      "id": 16,
+      "frente": "Lei 6.537/73 · não emitir documento\nNão emitir documento de saída NÃO tributada ou isenta (ou tributada já paga): multa?",
+      "verso": "10% do valor das mercadorias ou do serviço, não inferior a 30 UPF-RS.\n(SEFAZ RS/P2 - LTE (RS).md:7907)",
+      "grupo": "LTE-RS",
+      "tags": [
+        "reincidente"
+      ]
+    },
+    {
+      "id": 17,
+      "frente": "Lei 6.537/73 · crédito por transferência com conluio\nEscriturar crédito recebido sem pagamento do transferente, com conluio: multa?",
+      "verso": "120% do crédito, mínimo 250 UPF-RS.\n(SEFAZ RS/P2 - LTE (RS).md:7867)",
+      "grupo": "LTE-RS",
+      "tags": [
+        "reincidente"
+      ]
+    },
+    {
+      "id": 18,
+      "frente": "Lei 6.537/73 · desistência da impugnação\nQual a redução e a condição?",
+      "verso": "25% da multa da parte desistida, com pagamento INTEGRAL em até 15 dias da homologação; vedada qualquer outra redução (art. 10, § 6º).\nIlusão de saber em 30/10.\n(SEFAZ RS/P2 - LTE (RS).md:7714)",
+      "grupo": "LTE-RS",
+      "tags": [
+        "ilusao"
+      ]
+    },
+    {
+      "id": 19,
+      "frente": "Lei 6.537/73 · Auto de Lançamento\nCabe Auto (e impugnação) para ICMS que o próprio contribuinte declarou em guia informativa?",
+      "verso": "NÃO. Dispensa de Auto: pagamento antecipado sujeito a homologação, ICMS declarado em guia não anual, tributo em termo de confissão (art. 17).\nO valor declarado NÃO é impugnável (§ 4º). Pagar o Auto: 30 dias.\n(SEFAZ RS/P2 - LTE (RS).md:8148)",
+      "grupo": "LTE-RS",
+      "tags": [
+        "ilusao",
+        "reincidente"
+      ]
+    },
+    {
+      "id": 20,
+      "frente": "ITCD · responsável\nDiretor que age com excesso de poderes responde até quando?",
+      "verso": "Pessoalmente, LIMITADO AO PERÍODO DO CARGO (art. 9º, II). O CTN (art. 135) não traz essa limitação expressa.\nIlusão de saber em 13/11.\n(SEFAZ RS/P2 - LTE (RS).md:6854)",
+      "grupo": "LTE-RS",
+      "tags": [
+        "ilusao"
+      ]
+    },
+    {
+      "id": 21,
+      "frente": "ITCD · inventário\nVenda de bem no curso do inventário, com autorização judicial, muda o prazo de pagamento?",
+      "verso": "NÃO altera o prazo (art. 30, § 1º).\nIlusão de saber em 13/11.\n(SEFAZ RS/P2 - LTE (RS).md:7354)",
+      "grupo": "LTE-RS",
+      "tags": [
+        "ilusao"
+      ]
+    },
+    {
+      "id": 22,
+      "frente": "ITCD · usufruto simultâneo com direito de acrescer\nQuando ocorre o fato gerador?",
+      "verso": "Na MORTE DE UM DOS USUFRUTUÁRIOS (art. 4º, d).\nIlusão de saber em 08/11.\n(SEFAZ RS/P2 - LTE (RS).md:6482)",
+      "grupo": "LTE-RS",
+      "tags": [
+        "ilusao"
+      ]
+    },
+    {
+      "id": 23,
+      "frente": "Multa isolada (STF, Tema 487)\nTeto com tributo vinculado? E sem tributo, só com valor da operação?",
+      "verso": "Com tributo vinculado: 60% do tributo (até 100% com agravantes).\nSem tributo, com valor de operação: 20% desse valor (até 30% com agravantes).\n5 erros, 1 com certeza.\n(P2 - Direito Tributário.md:7697)",
+      "grupo": "Direito Tributário",
+      "tags": [
+        "ilusao",
+        "reincidente"
+      ]
+    },
+    {
+      "id": 24,
+      "frente": "Prescrição · Súmula 653/STJ\nPedido de parcelamento INDEFERIDO interrompe a prescrição?",
+      "verso": "SIM: o pedido, mesmo indeferido, interrompe (é reconhecimento do débito).\nParcelamento ≠ denúncia espontânea (Tema 101).\n3 erros, 2 com certeza.\n(P2 - Direito Tributário.md:2318)",
+      "grupo": "Direito Tributário",
+      "tags": [
+        "ilusao",
+        "reincidente"
+      ]
+    },
+    {
+      "id": 25,
+      "frente": "Denúncia espontânea (CTN, art. 138)\nO que se paga junto?",
+      "verso": "Tributo + JUROS DE MORA. Sem multa punitiva nem moratória.\nFeita após o início de procedimento de fiscalização ligado à infração não é espontânea.\n2 erros com certeza.\n(P2 - Direito Tributário.md:1818)",
+      "grupo": "Direito Tributário",
+      "tags": [
+        "ilusao"
+      ]
+    },
+    {
+      "id": 26,
+      "frente": "Decadência (art. 173)\nTermo inicial geral × após anulação do lançamento por vício formal?",
+      "verso": "Geral: 1º dia do EXERCÍCIO SEGUINTE àquele em que o lançamento poderia ter sido feito.\nVício formal: data em que se torna DEFINITIVA a decisão que anulou o lançamento.\nEx.: fato de 2018 sem pagamento → decadência em 31/12/2023.\n(P2 - Direito Tributário.md:2497)",
+      "grupo": "Direito Tributário",
+      "tags": [
+        "ilusao",
+        "reincidente"
+      ]
+    },
+    {
+      "id": 27,
+      "frente": "Competência tributária\nO exercício é obrigatório? Qual a sanção da LRF?",
+      "verso": "FACULTATIVO. A LRF (art. 11) só pune quem não institui IMPOSTOS: veda transferências voluntárias. Taxas e contribuições ficam fora.\n(P2 - Direito Tributário.md:1088)",
+      "grupo": "Direito Tributário",
+      "tags": [
+        "reincidente"
+      ]
+    },
+    {
+      "id": 28,
+      "frente": "Espécies tributárias\nA destinação da receita importa para a natureza do tributo?",
+      "verso": "Para impostos e taxas, não (CTN, art. 4º). Para os FINALÍSTICOS (contribuições especiais e empréstimo compulsório), SIM.\nIlusão de saber em 16/11.\n(P2 - Direito Tributário.md:186 e 204)",
+      "grupo": "Direito Tributário",
+      "tags": [
+        "ilusao"
+      ]
+    },
+    {
+      "id": 29,
+      "frente": "ITBI (STF, Temas 1.124 e 796)\nQuando ocorre o fato gerador? E a imunidade na integralização de capital vai até onde?",
+      "verso": "Fato gerador: só no REGISTRO no Registro de Imóveis (compromisso, escritura, contrato de gaveta não).\nImunidade: só até o CAPITAL SUBSCRITO; o excedente levado a reserva de capital paga ITBI.\n(P2 - Direito Tributário.md:6605-6609)",
+      "grupo": "Direito Tributário",
+      "tags": [
+        "reincidente"
+      ]
+    },
+    {
+      "id": 30,
+      "frente": "Intervenção do Estado em Município (CF, art. 35, IV)\nProvimento do TJ: decreto vinculado ou discricionário? Passa pela Assembleia?",
+      "verso": "VINCULADO e SEM controle da Assembleia. O PGJ representa, o TJ dá provimento e requisita ao Governador.\nIncisos I a III (dívida fundada 2 anos, contas, ensino/saúde): espontânea, discricionária, com Assembleia.\nNão cabe RE contra o acórdão do TJ (Súmula 637).\n(P1 - Direito Constitucional.md:2486 e 2525)",
+      "grupo": "Direito Constitucional",
+      "tags": [
+        "ilusao",
+        "reincidente"
+      ]
+    },
+    {
+      "id": 31,
+      "frente": "Municípios\nMunicípio não consta do art. 24 (concorrente). Pode legislar sobre essas matérias?",
+      "verso": "Sim: compete-lhe SUPLEMENTAR a legislação federal e a estadual no que couber (art. 30, II).\nIlusão de saber em 13/11.\n(P1 - Direito Constitucional.md:2384)",
+      "grupo": "Direito Constitucional",
+      "tags": [
+        "ilusao"
+      ]
+    },
+    {
+      "id": 32,
+      "frente": "Prescrição antes do trânsito em julgado (art. 109)\nRegula-se pela pena aplicada ou pela cominada? E pena máxima de exatos 12 anos?",
+      "verso": "Pelo MÁXIMO da pena privativa de liberdade COMINADA.\nA faixa 'superior a 8 e até 12' INCLUI o 12: pena máxima de 12 anos prescreve em 16.\n2 erros com certeza.\n(P1 - Penal.md:1295-1301 e 1340)",
+      "grupo": "Penal",
+      "tags": [
+        "ilusao"
+      ]
+    },
+    {
+      "id": 33,
+      "frente": "Ressarcimento (LC 214)\nPrazo para apreciar o pedido?",
+      "verso": "Até 30 dias: programas de conformidade que atendam ao art. 40.\nAté 60 dias: demais pedidos que atendam ao art. 40.\nAté 180 dias: demais casos.\n(P2 - Reforma Tributária.md:1603-1607)",
+      "grupo": "Reforma Tributária",
+      "tags": [
+        "ilusao",
+        "reincidente"
+      ]
+    },
+    {
+      "id": 34,
+      "frente": "CGIBS · Assessoria de Relações Institucionais\nQuem a dirige e o que ela faz?",
+      "verso": "Dirigida pelo 1º VICE-PRESIDENTE (esfera diversa da do Presidente), subordinada ao Conselho Superior; é o canal de OUVIDORIA e articulação com governadores, prefeitos, Congresso, Judiciário, controle externo e sociedade civil (art. 19).\nIlusão de saber em 10/11.\n(P2 - Reforma Tributária.md:2796)",
+      "grupo": "Reforma Tributária",
+      "tags": [
+        "ilusao"
+      ]
+    },
+    {
+      "id": 35,
+      "frente": "Restos a pagar NÃO processados\nComo se calcula o saldo a pagar?",
+      "verso": "Inscritos em exercícios anteriores + inscritos em 31/12 do exercício anterior − PAGOS − CANCELADOS.\nOs liquidados aparecem no quadro, mas NÃO entram na conta.\n4 erros.\n(P2 - CASP.md:2467)",
+      "grupo": "CASP",
+      "tags": [
+        "reincidente"
+      ]
+    },
+    {
+      "id": 36,
+      "frente": "Balanço Orçamentário\nDespesa executada é a empenhada, a liquidada ou a paga? Despesas pagas incluem restos a pagar?",
+      "verso": "Despesa executada = EMPENHADA.\nDespesas pagas NÃO incluem pagamento de restos a pagar.\n(P2 - CASP.md:2400 e 2421)",
+      "grupo": "CASP",
+      "tags": [
+        "reincidente"
+      ]
+    },
+    {
+      "id": 37,
+      "frente": "Excludentes × independentes\nA e B mutuamente excludentes, com P(A) > 0 e P(B) > 0. Podem ser independentes?",
+      "verso": "NUNCA. São DEPENDENTES: se A ocorre, B fica impossível: P(B|A) = 0 ≠ P(B).\nMacete: excludente = se um acontece, o outro morre.\n(P1 - Estatística.md:831-834)",
+      "grupo": "Estatística",
+      "tags": [
+        "reincidente"
+      ]
+    },
+    {
+      "id": 38,
+      "frente": "Leis de De Morgan\n'Nem A nem B' × 'não ocorrem ambos'?",
+      "verso": "Nem A nem B = 1 − P(A ∪ B).\nNão ocorrem ambos = 1 − P(A ∩ B).\n(P1 - Estatística.md:859-861)",
+      "grupo": "Estatística",
+      "tags": [
+        "reincidente"
+      ]
+    },
+    {
+      "id": 39,
+      "frente": "Agrupar por similaridade, sem rótulos: K-Means ou KNN?",
+      "verso": "K-MEANS (não supervisionado): exige k prévio, centroide = média, sensível a outliers.\nKNN é CLASSIFICAÇÃO (supervisionado): rotula pelos vizinhos mais próximos.\nIlusão de saber em 13/11.\n(P2 - Fluência de Dados CD.md:599 e 680)",
+      "grupo": "Fluência de Dados CD",
+      "tags": [
+        "ilusao"
+      ]
+    }
+  ]
+}

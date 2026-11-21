@@ -29,6 +29,39 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 21/11
+
+> [!calendar]- 📅 21/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 21/11 11:27 · Direito Constitucional · Treino de intervenção estadual em Município pela /revisao (estilo FCC, item ilustrativo, sem lastro de prova) — provimento do TJ: decreto vinculado, sem Assembleia
+> > Na intervenção do Estado em Município porque o Tribunal de Justiça deu provimento a representação (para assegurar princípios da Constituição Estadual ou para prover a execução de lei, de ordem ou de decisão judicial), é **correto** afirmar:
+> >
+> > (A) É espontânea: o Governador a decreta sem provocação.
+> > (B) <mark style="background:#affad1">É provocada por representação do Procurador-Geral de Justiça ao TJ, e o decreto do Governador é ato vinculado.</mark>
+> > (C) Depende de requisição do STF ao Governador.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">O decreto é discricionário e vai à Assembleia Legislativa em 24 horas.</mark>
+> > (E) Cabe recurso extraordinário contra o acórdão do TJ que defere o pedido.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Quando o Judiciário já decidiu, o Governador só ==cumpre==: o TJ dá provimento à representação do PGJ e requisita, e o decreto é <span class="g-cond">ato vinculado</span>, dispensado o controle político da Assembleia. **(D)** descreve a intervenção espontânea (dívida fundada, contas, ensino e saúde), que é discricionária e vai à Assembleia. Contra o acórdão do TJ não cabe RE (Súmula 637/STF).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Hipótese (art. 35) | Iniciativa | Decreto | Assembleia |
+> > > | --- | --- | --- | --- |
+> > > | I a III (dívida, contas, ensino/saúde) | espontânea | discricionário | aprecia |
+> > > | IV (provimento do TJ) | PGJ → TJ requisita | vinculado | dispensada |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente: a banca empresta a regra da intervenção espontânea (discricionária, com Assembleia) para a do inciso IV.
+> >
+> > > [!tip] 💡 Macete
+> > > Juiz mandou, Governador obedece: vinculado e sem Assembleia.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#- Intervenção Federal e Estadual (arts. 34 a 36 da CF/1988);]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Constitucional.md:2486` e `:2525` (CF, art. 35, IV; Súmula 637/STF)
+
 ### 16/11
 
 > [!calendar]- 📅 16/11/2026 (1 dúvida · clique para expandir)

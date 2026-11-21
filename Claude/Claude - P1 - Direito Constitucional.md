@@ -8,6 +8,21 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 21/11
+
+> [!question]- 21/11/2026 · P1 - Direito Constitucional · provimento do TJ: decreto vinculado, sem Assembleia (análise enxuta do lote R3 da /revisao)
+> **Explicação do Tutor:**
+> Art. 35, IV: o PGJ representa, o TJ dá provimento e requisita, e o decreto do Governador é ==vinculado==, sem controle da Assembleia. Discricionário e com Assembleia só nos incisos I a III (==espontânea==).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Hipótese (art. 35) | Iniciativa | Decreto | Assembleia |
+> > | --- | --- | --- | --- |
+> > | I a III (dívida, contas, ensino/saúde) | espontânea | discricionário | aprecia |
+> > | IV (provimento do TJ) | PGJ → TJ requisita | vinculado | dispensada |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Constitucional#- Intervenção Federal e Estadual (arts. 34 a 36 da CF/1988);]] — `MATERIAS/P1 - Direito Constitucional.md:2486` e `:2525` (CF, art. 35, IV; Súmula 637/STF)
+
 ### 16/11
 
 > [!question]- 16/11/2026 · P1 - Direito Constitucional · sem controle da Assembleia; decreto só suspende o ato (análise enxuta do lote R1 da /revisao S1)
