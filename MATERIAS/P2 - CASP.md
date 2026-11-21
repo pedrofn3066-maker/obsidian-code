@@ -904,7 +904,7 @@ Depois da perda, a **depreciação futura** é <mark style="background:rgba(255,
 
 #### Reversão
 
-Só se houve **mudança nas estimativas** desde a última perda reconhecida — reconhecida imediatamente como VPA.
+Só se houve **<mark style="background:rgba(255,0,0,0.25)">mudança nas estimativas</mark>** desde a última perda reconhecida — reconhecida imediatamente como VPA.
 
 O valor contábil após a reversão não pode exceder o que teria sido apurado — líquido de depreciação/amortização — caso nenhuma perda tivesse sido reconhecida em períodos anteriores (MCASP 10ª edição).
 

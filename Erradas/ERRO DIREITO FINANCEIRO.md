@@ -28,6 +28,71 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 21/11
+
+> [!calendar]- 📅 21/11/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 21/11 17:26 · Direito Financeiro · Treino de leis orçamentárias pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — o que é regionalizado no PPA e no PLOA
+> > Sobre as leis orçamentárias na CF/88, assinale a **correta**.
+> >
+> > (A) O PPA será acompanhado de demonstrativo regionalizado do efeito, sobre receitas e despesas, de isenções, anistias e subsídios.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">A LDO estabelecerá, de forma regionalizada, as diretrizes, os objetivos e as metas para as despesas de capital.</mark>
+> > (C) <mark style="background:#affad1">O projeto de lei orçamentária será acompanhado de demonstrativo regionalizado do efeito, sobre receitas e despesas, de isenções, anistias, remissões, subsídios e benefícios.</mark>
+> > (D) A LOA estabelecerá a política de aplicação das agências financeiras oficiais de fomento.
+> > (E) Os planos e programas nacionais, regionais e setoriais serão elaborados em consonância com a LDO.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > "Regionalizado" aparece duas vezes no art. 165: no ==PPA== (diretrizes, objetivos e metas para despesas de capital) e no ==PLOA== (demonstrativo do efeito das renúncias). A LDO não tem nada regionalizado. **(B)** põe na LDO a frase do PPA; a certa (C) é a do PLOA.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Peça | O que é regionalizado |
+> > > | --- | --- |
+> > > | PPA (§ 1º) | diretrizes, objetivos e metas (despesas de capital e programas continuados) |
+> > > | PLOA (§ 6º) | demonstrativo do efeito de isenções, anistias, remissões, subsídios |
+> > > | LDO (§ 2º) | nada: metas e prioridades, orienta a LOA, legislação tributária, fomento |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar a peça dona da palavra "regionalizado". Reincidente (errou em 01/11).
+> >
+> > > [!quote]- 📜 Texto literal — art. 165, §§ 1º e 6º, CF
+> > > § 1º A lei que instituir o plano plurianual estabelecerá, de forma regionalizada, as diretrizes, objetivos e metas da administração pública federal para as despesas de capital e outras delas decorrentes e para as relativas aos programas de duração continuada.
+> > > § 6º O projeto de lei orçamentária será acompanhado de demonstrativo regionalizado do efeito, sobre as receitas e despesas, decorrente de isenções, anistias, remissões, subsídios e benefícios de natureza financeira, tributária e creditícia.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Financeiro#LOA - Lei Orçamentária Anual (CF/1988 e Lei nº 4.320/1964)]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Financeiro.md:463` e `:375` · CF/88, art. 165
+>
+> > [!question]- 21/11 17:43 · Direito Financeiro · Treino de despesas de exercícios anteriores pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — DEA paga com dotação específica do orçamento atual
+> > Em março de 2026, um órgão reconhece a dívida de um serviço prestado em 2025 que não foi empenhado na época. O orçamento de 2025 tinha crédito próprio com saldo suficiente. O pagamento:
+> >
+> > (A) é feito como restos a pagar processados, de forma extraorçamentária.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">depende da reabertura do crédito de 2025.</mark>
+> > (C) <mark style="background:#affad1">é despesa orçamentária de 2026, paga com dotação específica, discriminada por elementos.</mark>
+> > (D) é proibido, porque faltou empenho prévio no exercício de origem.
+> > (E) é registrado como dívida fundada.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O exercício de 2025 fechou e o crédito dele morreu com ele. Despesa que nunca foi empenhada vira ==DEA== e é paga como ==despesa orçamentária do exercício atual==, à conta de <span class="g-cond">dotação específica</span> consignada no orçamento de 2026, discriminada por elementos. **(B)** tenta ressuscitar o crédito de 2025: não existe reabertura para isso (o art. 37 manda usar dotação do orçamento vigente).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Restos a pagar | DEA |
+> > > | --- | --- | --- |
+> > > | empenho no exercício de origem | sim | não (ou anulado) |
+> > > | pagamento | extraorçamentário | orçamentário, do exercício atual, dotação específica |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Achar que a despesa velha usa o crédito velho: usa dotação nova, do orçamento em curso.
+> >
+> > > [!quote]- 📜 Texto literal — art. 37, Lei 4.320/64
+> > > Art. 37. As despesas de exercícios encerrados, para as quais o orçamento respectivo consignava crédito próprio, com saldo suficiente para atendê-las, que não se tenham processado na época própria, bem como os Restos a Pagar com prescrição interrompida e os compromissos reconhecidos após o encerramento do exercício correspondente poderão ser pagos à conta de dotação específica consignada no orçamento, discriminada por elementos, obedecida, sempre que possível, a ordem cronológica.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Financeiro#- Despesa de exercícios anteriores]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Financeiro.md:1131` e `:1143` · Lei 4.320, art. 37 (p. 15-16)
+
 ### 14/11
 
 > [!calendar]- 📅 14/11/2026 (3 dúvidas · clique para expandir)

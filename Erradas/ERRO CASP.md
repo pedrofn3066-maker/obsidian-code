@@ -37,6 +37,121 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 21/11
+
+> [!calendar]- 📅 21/11/2026 (4 dúvidas · clique para expandir)
+> > [!question]- 21/11 17:26 · CASP · Treino de redução ao valor recuperável pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — perda vai para o resultado como VPD
+> > Pelas NBC TSP 09 e 10, quando o valor contábil de um ativo supera o valor recuperável, a perda por desvalorização:
+> >
+> > (A) <mark style="background:#affad1">é reconhecida imediatamente no resultado, como VPD, contra uma conta redutora do ativo.</mark>
+> > (B) é reconhecida diretamente no patrimônio líquido, como ajuste de avaliação patrimonial.
+> > (C) só é reconhecida se o ativo for gerador de caixa.
+> > (D) é diferida e reconhecida ao longo da vida útil restante.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">é reconhecida como VPA, a crédito de conta redutora.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Perda é ==variação patrimonial diminutiva (VPD)==, lançada ==imediatamente no resultado==: D Perda por Desvalorização (VPD) / C Perda Estimada por Valor Não Recuperável (redutora do ativo). **(E)** troca o sinal: VPA é o lançamento da **reversão**, não da perda.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Evento | Lançamento |
+> > > | --- | --- |
+> > > | perda (VC > VR) | VPD no resultado, contra redutora do ativo |
+> > > | reversão (mudou a estimativa) | VPA no resultado |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar VPD por VPA: a VPA é da reversão. Reincidente (errou em 14/11 por caso prático).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#Mecânica do teste — igual nas duas normas]]
+> > > **Fonte:** `MATERIAS/P2 - CASP.md:899` · NBC TSP 09/10 via Possati (2018)
+>
+> > [!question]- 21/11 17:53 · CASP · Treino de redução ao valor recuperável pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — valor contábil já líquido da perda anterior
+> > Um imobilizado não gerador de caixa tem custo bruto de R$ 200.000, depreciação acumulada de R$ 50.000 e perda por redução ao valor recuperável já registrada de R$ 20.000. No teste atual: valor justo R$ 140.000, valor justo líquido de despesas de venda R$ 118.000 e valor em uso R$ 125.000. Pela NBC TSP 09, a entidade deve:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">reconhecer perda de R$ 25.000.</mark>
+> > (B) não reconhecer perda, porque o valor justo supera o valor contábil.
+> > (C) <mark style="background:#affad1">reconhecer perda de R$ 5.000.</mark>
+> > (D) reconhecer perda de R$ 12.000.
+> > (E) reconhecer perda de R$ 10.000.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O ==valor contábil== é o que está no balanço hoje: custo − depreciação − ==perdas já registradas== = 200 − 50 − 20 = 130 mil. O recuperável é o maior entre líquido de venda (118) e valor em uso (125) = 125 mil. Perda = 130 − 125 = <span class="g-num">5 mil</span>. **(A)** esqueceu a perda anterior (150 − 125 = 25).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Passo | Conta |
+> > > | --- | --- |
+> > > | VC | 200 − 50 − 20 = 130 |
+> > > | VR | maior (118; 125) = 125; valor justo bruto (140) não entra |
+> > > | perda | 130 − 125 = 5 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Perda anterior no enunciado: ela já reduziu o valor contábil; não some de novo nem ignore.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#Mecânica do teste — igual nas duas normas]]
+> > > **Fonte:** `MATERIAS/P2 - CASP.md:893` (mecânica do teste) · caderno CASP Bloco III, Q10 e Q11 (formato)
+>
+> > [!question]- 21/11 17:53 · CASP · Treino de redução ao valor recuperável pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — a perda pode ser revertida
+> > Sobre a perda por redução ao valor recuperável reconhecida num ativo não gerador de caixa, assinale a **correta**.
+> >
+> > (A) Substitui o reconhecimento sistemático da depreciação nos períodos seguintes.
+> > (B) <mark style="background:#affad1">Pode ser revertida, como VPA, quando houver mudança nas estimativas, sem que o valor contábil ultrapasse o que existiria, líquido de depreciação, se a perda não tivesse sido reconhecida.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">Não pode ser revertida em períodos futuros.</mark>
+> > (D) É revertida pela simples passagem do tempo, porque o valor presente do potencial de serviços aumenta.
+> > (E) É reconhecida diretamente no patrimônio líquido, sem passar pelo resultado.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > No setor público a perda ==pode ser revertida==, mas só se houve <span class="g-cond">mudança nas estimativas</span> desde a última perda; a reversão é ==VPA== e tem teto: o valor contábil que existiria, líquido de depreciação, sem a perda. **(C)** nega a reversão. A passagem do tempo sozinha não reverte (D), e a perda não substitui a depreciação (A): esta continua, recalculada sobre o valor revisado.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Perda | Reversão |
+> > > | --- | --- | --- |
+> > > | quando | VC > VR | mudança nas estimativas |
+> > > | lançamento | VPD (classe 3) | VPA (classe 4) |
+> > > | limite | — | VC sem a perda, líquido de depreciação |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Não pode ser revertida" é o distrator: no ativo público a perda reverte, desde que a estimativa tenha mudado.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#Reversão]]
+> > > **Fonte:** `MATERIAS/P2 - CASP.md:907-908` · caderno CASP Bloco III, Q15 (formato)
+>
+> > [!question]- 21/11 17:59 · CASP · Treino de redução ao valor recuperável pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — valor contábil já líquido da perda anterior (ilusão de saber)
+> > Antes do teste de redução ao valor recuperável, um imóvel público tem custo de R$ 500.000, depreciação acumulada de R$ 120.000 e perda por redução ao valor recuperável já registrada de R$ 30.000. O valor contábil a comparar com o valor recuperável é de:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 380.000.</mark>
+> > (B) <mark style="background:#affad1">R$ 350.000.</mark>
+> > (C) R$ 500.000.
+> > (D) R$ 470.000.
+> > (E) R$ 410.000.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A perda registrada antes ==já saiu do ativo== pela conta redutora (classe 1, saldo credor). Então o ==valor contábil== de hoje é custo − depreciação − perda anterior = 500 − 120 − 30 = <span class="g-num">350 mil</span>. **(A)** parou na depreciação (380) e esqueceu a redutora da perda: o mesmo erro do lote 4, agora com certeza.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Conta do ativo | Valor |
+> > > | --- | --- |
+> > > | custo | 500 |
+> > > | (−) depreciação acumulada | 120 |
+> > > | (−) perda por valor recuperável já registrada | 30 |
+> > > | = valor contábil | 350 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente no mesmo dia, a 2ª vez com certeza: toda redutora do ativo entra no valor contábil, não só a depreciação.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#Mecânica do teste — igual nas duas normas]]
+> > > **Fonte:** `MATERIAS/P2 - CASP.md:893-897` (lançamento na redutora do ativo) · caderno CASP Bloco III, Q10 e Q11 (formato)
+
 ### 17/11
 
 > [!calendar]- 📅 17/11/2026 (1 dúvida · clique para expandir)

@@ -1128,7 +1128,7 @@ O empenho gera **passivo financeiro** (art. 105, § 3º, da Lei 4.320: dívidas 
 
 *Fonte: Lei nº 4.320/1964, art. 37. Origem: `(Lei 4.320, p. 15-16)`.*
 
-As <mark>Despesas de Exercícios Encerrados (DEA)</mark> são as despesas para as quais o orçamento respectivo consignava crédito próprio, com saldo suficiente para atendê-las, mas que **não se processaram na época própria** — mais os <mark>Restos a Pagar com prescrição interrompida</mark> e os **compromissos reconhecidos após o encerramento do exercício** correspondente. Podem ser pagas à conta de dotação específica, discriminada por elementos, observada, sempre que possível, a **ordem cronológica** (art. 37) (Lei 4.320, p. 15-16).
+As <mark>Despesas de Exercícios Encerrados (DEA)</mark> são as despesas para as quais o orçamento respectivo consignava crédito próprio, com saldo suficiente para atendê-las, mas que **não se processaram na época própria** — mais os <mark>Restos a Pagar com prescrição interrompida</mark> e os **compromissos reconhecidos após o encerramento do exercício** correspondente. Podem ser pagas à conta de <mark style="background:rgba(255,0,0,0.25)">dotação específica</mark>, discriminada por elementos, observada, sempre que possível, a **ordem cronológica** (art. 37) (Lei 4.320, p. 15-16).
 
 ⚠️ **A distinção mais cobrada da banca:**
 
@@ -1140,7 +1140,7 @@ As <mark>Despesas de Exercícios Encerrados (DEA)</mark> são as despesas para a
 (Lei 4.320, p. 15-16, quadro "Não confundir!" do PDF)
 
 > [!quote]- Texto literal: Art. 37 (Lei 4.320, p. 15-16)
-> Art. 37. As despesas de exercícios encerrados, para as quais o orçamento respectivo consignava crédito próprio, com saldo suficiente para atendê-las, que não se tenham processado na época própria, bem como os Restos a Pagar com prescrição interrompida e os compromissos reconhecidos após o encerramento do exercício correspondente poderão ser pagos à conta de dotação específica consignada no orçamento, discriminada por elementos, obedecida, sempre que possível, a ordem cronológica.
+> Art. 37. As despesas de exercícios encerrados, para as quais o orçamento respectivo consignava crédito próprio, com saldo suficiente para atendê-las, que não se tenham processado na época própria, bem como os Restos a Pagar com prescrição interrompida e os compromissos reconhecidos após o encerramento do exercício correspondente poderão ser pagos à conta de <mark style="background:rgba(255,0,0,0.25)">dotação específica consignada no orçamento</mark>, discriminada por elementos, obedecida, sempre que possível, a ordem cronológica.
 
 > [!tip]- Lupa: por que DEA é orçamentária e Restos a Pagar é extraorçamentária
 > **A ideia em uma frase:** se a despesa já tinha passado pelo empenho no exercício de origem, o pagamento depois é só um acerto de caixa (extraorçamentário); se nunca foi empenhada, o pagamento agora precisa nascer de novo, com dotação e empenho no exercício atual (orçamentário).

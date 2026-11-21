@@ -8,6 +8,64 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 21/11
+
+> [!question]- 21/11/2026 · P2 - CASP · perda vai para o resultado como VPD (análise enxuta do lote P5 da /slot S4)
+> **Explicação do Tutor:**
+> Impairment no setor público: se o valor contábil passa do recuperável, a diferença é ==VPD no resultado==, de imediato, contra conta redutora do ativo. ==VPA== só aparece na **reversão**, que exige mudança de estimativa.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Evento | Lançamento |
+> > | --- | --- |
+> > | perda (VC > VR) | VPD no resultado, contra redutora do ativo |
+> > | reversão (mudou a estimativa) | VPA no resultado |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#Mecânica do teste — igual nas duas normas]] — `MATERIAS/P2 - CASP.md:899` · NBC TSP 09/10 via Possati (2018)
+
+> [!question]- 21/11/2026 · P2 - CASP · valor contábil já líquido da perda anterior (análise enxuta do lote 4 da /aula)
+> **Explicação do Tutor:**
+> Valor contábil = custo − depreciação − ==perdas já registradas==. Compare com o ==maior== entre líquido de venda e valor em uso. Valor justo bruto e custo de reposição são distratores.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Passo | Conta |
+> > | --- | --- |
+> > | VC | 200 − 50 − 20 = 130 |
+> > | VR | maior (118; 125) = 125; valor justo bruto (140) não entra |
+> > | perda | 130 − 125 = 5 |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#Mecânica do teste — igual nas duas normas]] — `MATERIAS/P2 - CASP.md:893` (mecânica do teste) · caderno CASP Bloco III, Q10 e Q11 (formato)
+
+> [!question]- 21/11/2026 · P2 - CASP · a perda pode ser revertida (análise enxuta do lote 4 da /aula)
+> **Explicação do Tutor:**
+> Perda por impairment ==é reversível== (VPA), só com ==mudança nas estimativas==, até o valor que haveria sem a perda. Tempo passando não reverte. A depreciação continua, recalculada.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Perda | Reversão |
+> > | --- | --- | --- |
+> > | quando | VC > VR | mudança nas estimativas |
+> > | lançamento | VPD (classe 3) | VPA (classe 4) |
+> > | limite | — | VC sem a perda, líquido de depreciação |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#Reversão]] — `MATERIAS/P2 - CASP.md:907-908` · caderno CASP Bloco III, Q15 (formato)
+
+> [!question]- 21/11/2026 · P2 - CASP · valor contábil já líquido da perda anterior (ilusão de saber) (análise enxuta do lote 5 da /aula)
+> **Explicação do Tutor:**
+> Valor contábil = custo − ==todas as redutoras==: depreciação acumulada **e** ==perda por valor recuperável já registrada==. A perda anterior está numa conta da classe 1 de saldo credor, então já reduziu o ativo.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Conta do ativo | Valor |
+> > | --- | --- |
+> > | custo | 500 |
+> > | (−) depreciação acumulada | 120 |
+> > | (−) perda por valor recuperável já registrada | 30 |
+> > | = valor contábil | 350 |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#Mecânica do teste — igual nas duas normas]] — `MATERIAS/P2 - CASP.md:893-897` (lançamento na redutora do ativo) · caderno CASP Bloco III, Q10 e Q11 (formato)
+
 ### 17/11
 
 > [!question]- 17/11/2026 · P2 - CASP · saldo a pagar não desconta os liquidados (análise enxuta do lote R2 da /revisao S1)

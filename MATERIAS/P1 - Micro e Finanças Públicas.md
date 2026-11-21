@@ -75,6 +75,10 @@ Andar sobre a curva é um tradeoff: mais cerveja exige menos pizza (p. 21).
 | Guerras, calamidades, emigração, intervenções do governo ou de sindicatos | desloca para dentro |
 | Empregar fatores que já existiam e estavam ociosos | <mark>não desloca</mark>: o ponto sai de baixo da curva e vai para cima dela |
 
+> [!example] 📊 Figura: Curva de Possibilidades de Produção (CPP) — eficiência, concavidade e deslocamentos
+> Figura ilustrativa (sem lastro). Note que a concavidade vem da **especialização** (custo de oportunidade crescente) e que empregar fatores ociosos move um ponto de dentro para cima da curva sem deslocá-la.
+> ![[Grafico - cpp e custo de oportunidade.svg]]
+
 > [!info]- Ponte
 > [[#- Conceitos básicos: Economia, escassez, escolha e custo de oportunidade;]] — o que se perde de um bem ao andar sobre a curva é o custo de oportunidade. [[#Custos]] — as curvas de transformação da economia de escopo usam o mesmo desenho (côncava, convexa, linear).
 
@@ -165,8 +169,12 @@ Macete do PDF (p. 66): <mark>preço e quantidade na mesma direção = mudou a de
 
 **Álgebra do equilíbrio (p. 76–78; incidência MÉDIA).** Iguale qD = qO e jogue o preço em qualquer das funções. Exemplo do PDF: qD = 400 − 10p e qO = 100 + 5p → 300 = 15p → p = 20 e q = 200. PETROBRAS (Certo): Q = 2.100 − 100p e Q = 1.800 + 200p → p = 1 e Q = 2.000.
 
+> [!example] 📊 Figura: Demanda e Oferta — movimento ao longo × deslocamento, excedentes e teto de preços
+> Figura ilustrativa (sem lastro). À esquerda: preço do próprio bem (endógena) move **ao longo**; fatores exógenos **deslocam** a curva. À direita: excedentes (EC, EP) e o triângulo de peso morto gerado pelo teto de preços.
+> ![[Grafico - demanda oferta deslocamento e excedentes.svg]]
+
 > [!info]- Ponte
-> [[#Efeitos Renda e Substituição]] — inferior e Giffen pela decomposição em efeito renda e substituição. [[#Elasticidade Preço Cruzada]] — o sinal da cruzada mede substitutos e complementares. [[#Falhas de mercado e intervenção estatal]] — as FCC SEFAZ-SP Q87 e Q92 (controle de preço) apontam para lá. [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q42]] — choques simultâneos em substitutos (café e chá). [[P2 - Finanças Públicas#Incidência tributária e ônus excedente]] — o peso morto do tributo é o mesmo triângulo (heading ainda a preencher).
+> [[#Efeitos Renda e Substituição]] — inferior e Giffen pela decomposição em efeito renda e substituição. [[#Elasticidade Preço Cruzada]] — o sinal da cruzada mede substitutos e complementares. [[#Falhas de mercado e intervenção estatal]] — as FCC SEFAZ-SP Q87 e Q92 (controle de preço) apontam para lá. [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q42]] — choques simultâneos em substitutos (café e chá). [[P2 - Finanças Públicas#Incidência tributária e ônus excedente]] — o peso morto do tributo é o mesmo triângulo.
 
 ## - Elasticidades;
 
@@ -232,6 +240,10 @@ FCC/SEFAZ-CE 2026 (p. 18–19): preço de R$ 100 para R$ 80, quantidade de 400 p
 | Barreiras à entrada | as firmas estabelecidas enfrentam demanda menos elástica (o consumidor tem poucas alternativas) |
 
 ⚠️ Pegadinha do peso no orçamento: mais peso na renda = <mark>mais</mark> elástica, não menos.
+
+> [!example] 📊 Figura: elasticidade variando ao longo da demanda linear e curva da Receita Total ($RT = P \times Q$)
+> Figura ilustrativa (sem lastro). A elasticidade nunca é constante numa reta linear: é elástica no topo, unitária no ponto médio (onde a RT é máxima) e inelástica na base.
+> ![[Grafico - elasticidade linear e receita total.svg]]
 
 > [!info]- Ponte
 > [[ERRO MICRO E FINANÇAS PÚBLICAS#📎 Anotações antigas (por banca)]] — erros FGV 1 (demanda linear "unitária") e 3 (peso no orçamento "mais inelástica"), que este heading responde. [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q33]] — a mesma elasticidade-arco em prova. [[#- Estruturas de mercado;]] — o monopolista não opera no trecho inelástico da demanda (cap. 7).
@@ -485,6 +497,10 @@ Observação do PDF: os resultados são negativos quando a lei da demanda é obs
 > **Passo a passo (exemplo do PDF).** Efeito substituição = −3 nos três casos. Bem normal: −3 − 2 = −5 (total maior que o ES, em módulo). Inferior: −3 − (−1) = −2 (total menor). Giffen: −3 − (−4) = +1 (o sinal vira).
 >
 > **O erro clássico.** Atribuir à demanda marshalliana a propriedade "mantém a utilidade constante" (é da hicksiana) ou dizer que a hicksiana inclui o efeito renda.
+
+> [!example] 📊 Figura: equilíbrio do consumidor ($TMS = p_1/p_2$), imposto (renda × consumo) e efeitos renda × substituição
+> Figura ilustrativa (sem lastro). Mostra a tangência do ótimo, por que o imposto sobre a renda preserva utilidade maior que o sobre o consumo (para a mesma arrecadação) e a decomposição Normal × Inferior × Giffen.
+> ![[Grafico - consumidor equilibrio e efeitos renda substituicao.svg]]
 
 > [!info]- Ponte
 > [[#Elasticidade Renda da Demanda]] — a classificação de bem normal e inferior pelo sinal da elasticidade-renda é a mesma que define o sinal do efeito renda.
@@ -845,6 +861,10 @@ O 2º e o 3º graus são cobrados só conceitualmente (p. 33–34).
 
 **Monopsônio (p. 36–37).** <mark>Um único comprador</mark>, que consegue comprar abaixo do preço que vigoraria com muitos compradores (CEBRASPE/ANAC, Certo). O comprador competitivo tem despesa marginal constante (igual ao preço); o monopsonista enfrenta oferta crescente, e sua <mark>despesa marginal tem o dobro da inclinação da despesa média</mark>, como no monopólio. Resultado: <mark>compra menos, a preço menor</mark>. O PDF estima que o monopsônio cai umas 50 vezes menos que o monopólio.
 
+> [!example] 📊 Figura: Concorrência Perfeita ($P = CMg$) × Monopólio ($RMg = CMg$, lucro, peso morto e regulação)
+> Figura ilustrativa (sem lastro). Compare visualmente o ponto de fechamento no curto prazo ($P < CVMe_{\text{mín}}$), o lucro econômico zero no longo prazo competitivo e a formação de peso morto no monopólio ($P_M > P_C$ e $Q_M < Q_C$).
+> ![[Grafico - concorrencia perfeita x monopolio.svg]]
+
 > [!info]- Ponte
 > [[#Elasticidade Preço da Demanda]] — por que o trecho inelástico tem RMg negativa (receita total × elasticidade). [[#- Demanda e Oferta;]] — o peso morto é o mesmo triângulo do controle de preços. [[P2 - Finanças Públicas#Bens públicos, externalidades e monopólio natural]] — o monopólio natural como falha de mercado. [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q34]] — lucro do monopolista no gráfico de curto prazo. [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q65]] — imposto sobre o lucro do monopolista (o PDF não trata desse imposto).
 
@@ -1037,4 +1057,11 @@ Confessar é <mark>estratégia dominante</mark> para os dois, e o resultado é u
 
 ### Efeitos econômicos da tributação sobre o consumo
 - [ ] status [dom:: 2] [peso:: 2]
+
+- **Cunha fiscal ($t = P_c - P_v$):** o tributo sobre o consumo reduz a quantidade transacionada ($Q_t < Q_0$), eleva o preço pago pelo consumidor ($P_c > P_0$), reduz o preço líquido recebido pelo produtor ($P_v < P_0$) e gera **ônus excedente (peso morto)** proporcional ao **quadrado da alíquota** ($PM \propto t^2$).
+- **Incidência econômica:** recai em maior proporção sobre o lado **mais inelástico** (consumidor paga $\frac{EPO}{EPO + |EPD|}$); independe de quem recolhe a guia (incidência legal).
+- **Efeito distributivo:** tende a ser **regressivo** quando incide uniformemente sobre bens essenciais, atenuado por **seletividade** e **não cumulatividade** (IVA / IBS-CBS).
+
+> [!info]- Ponte (conteúdo completo e figuras)
+> Ver o desenvolvimento completo com as figuras da **Cunha Fiscal / Peso Morto**, **Curva de Laffer** e **Regra de Ramsey** em [[P2 - Finanças Públicas#Teoria da tributação: eficiência, equidade, progressividade]], [[P2 - Finanças Públicas#Incidência tributária e ônus excedente]] e [[P2 - Finanças Públicas#Tributação sobre consumo, renda e patrimônio]].
 

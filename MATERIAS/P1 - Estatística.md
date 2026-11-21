@@ -448,6 +448,16 @@ $$CV = \frac{\sigma}{\mu} \times 100\% \quad (\text{pop.}) \qquad \text{ou} \qqu
 - Multiplicar ou dividir todos os valores por uma constante $k$: a variância fica multiplicada por **$k^2$**; amplitude, $A_{IQ}$, desvio médio e desvio padrão ficam multiplicados por **$|k|$** (não $k^2$).
 - Essas duas regras valem só para as medidas **absolutas**. O coeficiente de variação (relativa) faz o oposto: soma/subtração de constante **altera** o CV (muda a média sem mudar o desvio padrão), e multiplicação/divisão por constante **não altera** (desvio padrão e média mudam na mesma proporção — o $k$ cancela na divisão).
 
+> [!example] 📊 Figura: transformação linear na dispersão ($Y = aX + b$), CV e denominador amostral
+> Exemplo ilustrativo (sem lastro). Mostra por que somar constante desloca a curva sem mudar $\sigma$ (mas muda o CV), enquanto multiplicar estica $\sigma$ por $|a|$ e $\sigma^2$ por $a^2$ (mantendo o CV).
+> ![[Grafico - transformacao linear dispersao.svg]]
+
+> [!tip]- Foco FCC (SEFAZ-RS): receita rápida para resolver $Y = aX + b$ sem travar
+> Quando a banca pede qual transformação linear leva uma série de $(\bar{x}, s_x^2)$ para $(\bar{y}, s_y^2)$:
+> 1. **Ache $a$ primeiro pela variância (ou desvio padrão):** $s_y^2 = a^2 \cdot s_x^2 \implies |a| = \sqrt{s_y^2 / s_x^2}$ (o $+b$ some da variância!).
+> 2. **Ache $b$ depois pela média:** $\bar{y} = a \cdot \bar{x} + b \implies b = \bar{y} - a \cdot \bar{x}$.
+> 3. **Conferência de prova:** se o enunciado compara dois grupos deslocados ($B = A + k$), as variâncias do **mesmo tipo** são iguais, mas $s^2_{\text{amostral}} > \sigma^2_{\text{populacional}}$ sempre.
+
 > [!info]- Ponte do cofre: Medidas Separatrizes, Boxplot e Variância
 > - A **Amplitude Interquartílica ($A_{IQ} = Q_3 - Q_1$)** define a altura da caixa do **Boxplot** e a regra de detecção de *outliers* ($Q_1 - 1,5\cdot A_{IQ}$ e $Q_3 + 1,5\cdot A_{IQ}$) em [[MATERIAS/P1 - Estatística#Mediana e Separatrizes]].
 > - A soma dos desvios em relação à média ser nula ($\sum (x_i - \bar{x}) = 0$) e a minimização da soma dos desvios quadráticos na média são demonstradas em [[MATERIAS/P1 - Estatística#Médias]].
@@ -517,6 +527,16 @@ Mede o grau de achatamento ou afilamento de uma distribuição em relação à *
 > - **Mnemônica:** no Percentílico (**P**), quem é grande ($> 0,263$) é **P**laticúrtica!
 > **Lastro:** Estratégia Concursos LDI Estatística, Aula 6 (Assimetria e Curtose), p. 111–116.
 
+> [!example] 📊 Figura: assimetria ($M_o, M_d, \bar{x}$) e curtose (Leptocúrtica × Mesocúrtica × Platicúrtica)
+> Figura ilustrativa (sem lastro). Observe que a cauda longa puxa a média ($\bar{x}$) e que os sinais de $\alpha_4$ e $C_P$ apontam em sentidos opostos.
+> ![[Grafico - assimetria e curtose.svg]]
+
+> [!tip]- Foco FCC (SEFAZ-RS): como identificar assimetria olhando um Box Plot
+> Sem precisar de conta, olhe a posição da linha da mediana ($Q_2$) dentro da caixa e o comprimento dos bigodes:
+> - **Assimétrica positiva (à direita):** mediana mais próxima de $Q_1$, parte superior da caixa ($Q_3 - M_d$) e bigode direito mais longos (típico de **distribuição de renda e faturamento de empresas** — muitos pequenos, poucos muito grandes).
+> - **Assimétrica negativa (à esquerda):** mediana mais próxima de $Q_3$, parte inferior da caixa ($M_d - Q_1$) e bigode esquerdo mais longos.
+> - **Simétrica:** mediana centralizada na caixa e bigodes de mesmo comprimento ($A_q = 0$).
+
 > [!info]- Ponte do cofre: Moda de Pearson e Desvio Quartílico
 > - A dedução do 2º Coeficiente de Pearson ($A_{Md}$) usa diretamente a fórmula empírica da **Moda de Pearson** ($M_o = 3 M_d - 2\bar{x}$) vista em [[MATERIAS/P1 - Estatística#Moda]].
 > - O numerador do Coeficiente Percentílico de Curtose ($C_P$) é a **Amplitude Semi-interquartílica / Desvio Quartílico** ($D_Q$) detalhada em [[MATERIAS/P1 - Estatística#Medidas de Dispersão]].
@@ -559,9 +579,29 @@ $$r_{XY,Z} = \frac{r_{XY} - r_{XZ} \cdot r_{YZ}}{\sqrt{(1 - r_{XZ}^2)(1 - r_{YZ}
 > [!warning]- Lupa: correlação alta não prova causalidade (efeito de $Z$)
 > Se $r_{XY}$ muda bastante quando calculamos $r_{XY,Z}$, a relação inicial entre $X$ e $Y$ estava distorcida pela variável $Z$ (relação espúria ou confundida).
 
+> [!example] 📊 Figura: diagramas de dispersão e padrões do coeficiente de Pearson ($r$)
+> Figura ilustrativa (sem lastro). Destaque para o 4º quadro: relação quadrática forte (parábola) com $r = 0$ — $r = 0$ significa ausência de relação **linear**, nunca independência.
+> ![[Grafico - correlacao dispersao.svg]]
+
 ### Coeficiente de Correlação Ordinal de Spearman
 - [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/61/assuntos/1969?indice=1&materia=982)
+
+Medida **não paramétrica** de associação entre duas variáveis baseada nos **postos (rankings)** atribuídos às observações, em vez dos valores brutos. Varia de **$-1$ a $+1$**, como Pearson, mas avalia qualquer relação **monótona** (crescente ou decrescente), mesmo que **não linear**.
+
+- **Fórmula (sem empates nos postos):**
+  $$r_s = 1 - \frac{6 \sum_{i=1}^n d_i^2}{n(n^2 - 1)}$$
+  onde $d_i = \text{posto}(x_i) - \text{posto}(y_i)$ é a diferença entre os postos de cada par e $n$ é o número de pares observados.
+
+| Critério | Pearson ($r$) | Spearman ($r_s$) |
+| --- | --- | --- |
+| **Tipo de relação** | Apenas **linear** | Qualquer relação **monótona** (linear ou curva crescente/decrescente) |
+| **Escala de dados** | Quantitativa (intervalar/razão) | **Ordinal** (rankings) ou quantitativa convertida em postos |
+| **Sensibilidade a *outliers*** | **Alta** (muito afetado por extremos) | **Baixa** (robusto, pois usa apenas a ordem) |
+| **Pressuposto de normalidade** | Exigido nos testes paramétricos | **Não** exige normalidade (não paramétrico) |
+
+> [!tip]- Foco FCC (SEFAZ-RS): quando escolher Spearman em vez de Pearson
+> Se o enunciado trouxer **ranking de auditores/contribuintes**, escala **ordinal** (baixo/médio/alto), presença de ***outliers* fortes** ou uma curva sempre crescente (ex.: exponencial) sem linearidade, a resposta da banca é **Spearman** (e não Pearson). Na prática, $r_s$ nada mais é do que o próprio Pearson aplicado aos postos.
 
 ### Regressão Linear Simples
 - [ ] status [dom:: 2] [peso:: 14.0] [prova:: 2]
@@ -641,6 +681,16 @@ Os resíduos $e_i = y_i - \hat{y}_i$ servem para diagnosticar as 4 suposições 
 | **Normalidade** | Pontos alinhados na diagonal do gráfico **Q-Q** (ou P-P) normal | Desvios sistemáticos da diagonal (caudas pesadas/assimetria); ~95% dos resíduos padronizados $d_i = e_i/\sqrt{\hat{\sigma}^2}$ devem estar em $(-2, +2)$ |
 | **Homocedasticidade** | Faixa horizontal (retangular) de dispersão constante | Formato **triangular / funil** $\implies$ **heterocedasticidade**; corrigir via **Mínimos Quadrados Ponderados** ou transformações ($\ln(y)$, $1/y$) |
 
+> [!example] 📊 Figura: reta de MQO, resíduos ($e_i$) e diagnóstico visual dos 4 pressupostos
+> Figura ilustrativa (sem lastro). À esquerda: a reta sempre passa por $(\bar{X}, \bar{Y})$ e minimiza $\sum e_i^2$. À direita: compare o gráfico ideal (faixa horizontal) com as três violações clássicas cobradas em prova.
+> ![[Grafico - regressao mqo e residuos.svg]]
+
+> [!tip]- Foco FCC (SEFAZ-RS): leitura rápida de saídas de regressão em auditoria fiscal
+> Em provas fiscais recentes da FCC (como SEFAZ-CE 2026), a banca entrega os números prontos ($R^2$, $s_e$, $\hat{\alpha}$, $\hat{\beta}$) e cobra interpretação:
+> - **Não inverta $X$ e $Y$:** $\hat{\beta}$ mede a variação média de **$Y$** para cada $+1$ unidade de **$X$** (não o contrário).
+> - **Sinal de $r$:** na regressão simples, $r = \pm\sqrt{R^2}$ — o sinal de $r$ é **sempre o mesmo sinal de $\hat{\beta}$**.
+> - **Erro padrão da estimativa ($s_e = \sqrt{QMR}$):** mede o desvio típico dos resíduos em torno da reta; resíduos dentro de $\pm 2 s_e$ são esperados (~95% sob normalidade), enquanto desvios além de $\pm 2 s_e$ ou $\pm 3 s_e$ sinalizam *outliers* / indícios para malha fiscal.
+
 > [!tip] Ponte com o cofre
 > A estatística $F = QMM/QMR$ da tabela ANOVA usa diretamente [[#Distribuição F (Snedecor)]] em [[#Distribuições Contínuas]].
 
@@ -651,6 +701,21 @@ Os resíduos $e_i = y_i - \hat{y}_i$ servem para diagnosticar as 4 suposições 
 ## Medidas de Desigualdade e Concentração
 - [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/61/assuntos/3337?indice=1&materia=982)
+
+Medem o grau de **concentração** de uma variável não negativa (como renda, patrimônio ou **arrecadação de ICMS por contribuinte**) — tema clássico de provas fiscais (Estatística e Finanças Públicas).
+
+- **Curva de Lorenz:** plota no eixo horizontal a **% acumulada da população** (ordenada do menor para o maior valor) e no eixo vertical a **% acumulada da renda/arrecadação**.
+  - A **diagonal de 45°** representa a **igualdade perfeita** (ex.: 40% da população detém exatamente 40% da renda).
+  - Quanto mais afastada ("barriguda") a curva ficar abaixo da diagonal, **maior a desigualdade / concentração**.
+- **Índice de Gini ($G$):** razão entre a área $A$ (entre a diagonal e a curva de Lorenz) e a área total do triângulo inferior ($A + B = 0{,}5$):
+  $$G = \frac{A}{A + B} = 2A, \qquad 0 \le G \le 1$$
+  - **$G = 0$:** igualdade perfeita (todos têm o mesmo valor; curva coincide com a diagonal).
+  - **$G = 1$:** concentração máxima (um único indivíduo/contribuinte detém 100% do total).
+  - **Propriedade de escala:** multiplicar a renda de todos por uma constante positiva $k$ **não altera** o Índice de Gini (é invariante à escala, mas somar constante positiva a todos **reduz** o Gini).
+
+> [!example] 📊 Figura: curva de Lorenz e Índice de Gini
+> Figura ilustrativa (sem lastro). Visualização das áreas $A$ e $B$ e interpretação fiscal do coeficiente de Gini.
+> ![[Grafico - curva de lorenz e gini.svg]]
     
 ## Números Índices
 - [ ] status [dom:: 2] [peso:: 2]
@@ -860,9 +925,14 @@ $$P(A^c \cap B^c) = P((A \cup B)^c) = 1 - P(A \cup B) \quad \text{("nem } A \tex
 
 $$P(A^c \cup B^c) = P((A \cap B)^c) = 1 - P(A \cap B) \quad \text{("não ocorrem ambos")}$$
 
-> [!tip]- Lupa: atalho para "pelo menos um" e "nem A nem B"
+> [!tip]- Lupa: atalho para "pelo menos um", "nem A nem B" e "não ocorrem ambos"
 > - **"Pelo menos um"** equivale à união ($A \cup B$) ou ao complementar de "nenhum": $P(\text{pelo menos um}) = 1 - P(\text{nenhum})$.
-> - **"Nem A nem B"** equivale a $A^c \cap B^c = (A \cup B)^c = 1 - P(A \cup B)$.
+> - **"Nem A nem B" (nenhum):** $(A \cup B)^c = A^c \cap B^c = 1 - P(A \cup B)$. Para eventos **independentes**, use $P(\text{nenhum}) = (1 - P(A))(1 - P(B))$ — **nunca** $1 - P(A) - P(B)$ (que só vale para excludentes!).
+> - **"Não ocorrem ambos":** $(A \cap B)^c = A^c \cup B^c = 1 - P(A \cap B)$ (inclui só $A$, só $B$ e nenhum; exclui apenas o miolo $A \cap B$).
+
+> [!example] 📊 Figura: Leis de De Morgan no Diagrama de Venn (as 4 frases-armadilha)
+> Figura ilustrativa (sem lastro). Compare os quadros (3) e (4) para não trocar "nem A nem B" por "não ocorrem ambos".
+> ![[Grafico - de morgan venn.svg]]
 ## Teorema da Probabilidade Total
 (https://www.tecconcursos.com.br/aulas/materias/61/assuntos/892?indice=1&materia=882)
 
@@ -908,6 +978,10 @@ $$P(A_i \mid B) = \frac{P(B \mid A_i) \cdot P(A_i)}{\sum_{j=1}^{n} P(B \mid A_j)
 
 > [!note]- Exemplo rápido de leitura do enunciado
 > Conhece a taxa de inadimplência por faixa de risco ($P(I \mid A), P(I \mid B), P(I \mid C)$) e as proporções de cada faixa ($P(A), P(B), P(C)$), e pergunta: *"dado que o cliente ficou inadimplente, qual a probabilidade de ser do grupo $A$?"* ($P(A \mid I)$) $\implies$ **Bayes**.
+
+> [!example] 📊 Figura: árvore de probabilidade — Probabilidade Total × Teorema de Bayes (cenário fiscal)
+> Exemplo ilustrativo (sem lastro). Mostra a diferença visual entre avançar e somar os ramos (Probabilidade Total) e voltar dividindo o ramo específico pela soma total (Bayes).
+> ![[Grafico - arvore probabilidade total e bayes.svg]]
 ## Cálculo de Probabilidades Usando Análise Combinatória
 (https://www.tecconcursos.com.br/aulas/materias/61/assuntos/893?indice=1&materia=882)
 
@@ -922,6 +996,13 @@ Exemplo: urna com 2 bolas vermelhas e 3 pretas; sorteiam-se 2 de uma vez. P(as d
     
 ## Cálculo de Probabilidade a Partir de Áreas
 (https://www.tecconcursos.com.br/aulas/materias/61/assuntos/9328?indice=1&materia=882)
+
+Quando o espaço amostral é **contínuo** (um segmento de reta, uma região plana ou um sólido) e todos os pontos têm a mesma chance de escolha (**distribuição uniforme** no domínio), a probabilidade é a razão entre a medida favorável e a medida total (**probabilidade geométrica**):
+
+$$P(A) = \frac{\text{Comprimento / Área / Volume de } A}{\text{Comprimento / Área / Volume de } \Omega}$$
+
+- **Consequência direta (ponte com contínuas):** um ponto isolado tem área zero, logo $P(X = x_0) = 0$ — mesmo que o ponto pertença ao espaço amostral (ver [[#Axiomas de Kolmogorov e Propriedades]] e [[#Distribuições Contínuas]]).
+- **Aplicação típica em prova:** problemas de encontro em intervalos de tempo (quadrado $[0, T] \times [0, T]$ com faixa $|x - y| \le d$) ou áreas sob funções densidade de probabilidade (f.d.p.) triangulares/retangulares, onde a área total sob o gráfico vale sempre **$1$**.
 
 ---
 
@@ -1003,6 +1084,10 @@ Variável aleatória **discreta** assume valores **enumeráveis** (contagem: 0, 
 > > [!example]- 📊 Gráfico: binomial(n = 20; p = 0,20) e Poisson(λ = n·p = 4)
 > > ![[Grafico - binomial x Poisson.png]]
 
+> [!example] 📊 Figura: mapa de decisão — qual distribuição discreta escolher pelo enunciado
+> Figura ilustrativa (sem lastro). Fluxograma com as 4 perguntas em ordem + lembrete dos pares que mais geram confusão (Poisson × Exponencial e Binomial × Hipergeométrica).
+> ![[Grafico - mapa decisao distribuicoes discretas.svg]]
+
 
 > [!tip]- Distribuição de Bernoulli ($X \sim \text{Ber}(p)$)
 > - **Estrutura:** um **único ensaio** com apenas 2 resultados possíveis: **sucesso ($X = 1$)** com probabilidade $p$, ou **fracasso ($X = 0$)** com probabilidade complementar $q = 1 - p$.
@@ -1050,6 +1135,10 @@ Variável aleatória **contínua** assume qualquer valor dentro de um intervalo 
 **Padronização:** <mark style="background:rgba(255,0,0,0.25)">Z = (X - μ) / σ</mark> transforma qualquer normal em **normal padrão** N(0,1), a única que está tabelada (é assim que se calcula qualquer probabilidade normal na prova — sempre padroniza primeiro, depois consulta a tabela ou usa o Z dado pelo enunciado).
 
 **Regra empírica (68-95-99,7):** aproximadamente 68% dos dados caem em μ±1σ; <mark style="background:rgba(255,0,0,0.25)">95% em μ±2σ</mark>; 99,7% em μ±3σ.
+
+> [!example] 📊 Figura: distribuição Normal — regra empírica (68% – 95% – 99,7%), padronização $Z$ e combinação de normais
+> Figura ilustrativa (sem lastro). Note as fatias simétricas ($34{,}1\%$, $13{,}6\%$, $2{,}1\%$) e os dois alertas clássicos: usar $\sigma$ (não $\sigma^2$) em $Z$ e **somar** variâncias mesmo em $X_1 - X_2$.
+> ![[Grafico - normal regra empirica e z.svg]]
 
 > [!tip]- Lupa: padronizar e ler o resultado (exemplo ilustrativo)
 > **A ideia em uma frase:** toda questão de normal se resolve em dois passos — padronizar (achar Z) e depois olhar a tabela (ou usar o Z que a própria questão fornece).
@@ -1174,6 +1263,15 @@ $$f_Y(y) = \frac{f_X(\sqrt{y}) + f_X(-\sqrt{y})}{2\sqrt{y}}, \quad y > 0$$
 
 > [!warning]- Lupa: pegadinha clássica de FGV e CESPE — Cotas é NÃO probabilística!
 > Embora a amostragem por **cotas** use proporções conhecidas da população, falta o sorteio aleatório dentro dos subgrupos. Portanto: AAS, Sistemática, Estratificada e Conglomerados = **probabilísticas**; Cotas = **NÃO probabilística**.
+
+> [!example] 📊 Figura: amostragem probabilística (4 técnicas) e interpretação frequentista do Intervalo de Confiança
+> Figura ilustrativa (sem lastro). À esquerda: contraste visual entre Estratificada (homogêneo dentro, sorteia de todos) e Conglomerados (heterogêneo dentro, sorteia alguns grupos inteiros). À direita: 95% dos ICs construídos capturam o $\mu$ fixo, e como $n$ e $(1-\alpha)$ alteram a largura do intervalo.
+> ![[Grafico - amostragem e intervalo confianca.svg]]
+
+> [!tip]- Foco FCC (SEFAZ-RS): amostragem e IC na prática da auditoria fiscal
+> - **Estratificada na fiscalização:** dividir notas fiscais por **faixa de valor** (pequenas, médias, grandes) — cada faixa é homogênea por dentro e o auditor sorteia notas de **todas** as faixas (garantindo cobertura nas notas de alto valor).
+> - **Conglomerados na fiscalização:** escolher aleatoriamente **algumas filiais ou meses** (cada um contendo operações variadas) e auditar **100%** das notas daqueles grupos selecionados.
+> - **Relação quadrática no tamanho da amostra ($n \propto 1/e^2$):** para **reduzir a margem de erro pela metade** mantendo o mesmo nível de confiança, a FCC cobra direto que é preciso **quadruplicar ($4\times$)** o tamanho da amostra $n$ (não dobrar!).
 
 *Fonte: Estratégia Concursos, "Resumo sobre Distribuição Amostral" (ISS-BH), mais fórmulas-padrão de intervalo de confiança.*
 
@@ -1338,6 +1436,18 @@ $$IC(\sigma^2) = \left[\frac{(n - 1)s^2}{\chi^2_{\text{sup}}} \; ; \; \frac{(n -
 > **Trecho usado:** "p-valor: probabilidade de obter uma estatística de teste igual ou mais extrema que a observada, assumindo H0 verdadeira"
 > **Como cobrou:** conceito — a certa é «(E) a hipótese nula (H₀) é a afirmação de "não irregularidade" … o Erro Tipo I ocorre ao acusar indevidamente um contribuinte»; (C) inverte H₀ e H₁ e (D) diz que o p-valor é a probabilidade de inocência
 > **Lastro:** PDF p. 6 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q27]]
+
+> [!tip]- Foco FCC (SEFAZ-RS): analogia da autuação fiscal (Erro Tipo I × Tipo II × p-valor)
+> Para nunca mais inverter os dois erros quando a banca escreve o caso como narrativa (padrão FCC em SEFAZ-CE e SEFAZ-MT 2026), traduza imediatamente para uma **auditoria fiscal**:
+> - **$H_0$ (presunção inicial):** contribuinte **regular** (sem irregularidade / sem efeito).
+> - **$H_1$ (suspeita do fisco):** contribuinte **irregular** (há sonegação / há efeito).
+>
+> | Decisão do Auditor | Contribuinte Regular ($H_0$ verdadeira) | Contribuinte Irregular ($H_0$ falsa) |
+> | --- | --- | --- |
+> | **Autuar (Rejeitar $H_0$)** | **Erro Tipo I ($\alpha$)** — falso positivo: autua quem está regular | **Acerto — Potência ($1 - \beta$)** — pega o sonegador |
+> | **Não autuar (Não rejeitar $H_0$)** | **Acerto ($1 - \alpha$)** — libera quem está regular | **Erro Tipo II ($\beta$)** — falso negativo: deixa passar a sonegação |
+>
+> - **Pegadinha nº 1 da FCC sobre o p-valor:** o p-valor **NÃO** é a probabilidade de $H_0$ ser verdadeira (nem a "probabilidade de inocência do contribuinte"). Ele é a probabilidade de observar dados tão ou mais extremos que os da amostra **assumindo que $H_0$ é verdadeira** — na prática, é o **menor nível de significância $\alpha$** com o qual ainda se rejeita $H_0$.
 
 **Passo a passo padrão de resolução:**
 1. Escrever H0 e H1 a partir do enunciado (a palavra-chave — "igual", "maior", "diferente" — define o tipo de teste).

@@ -119,6 +119,10 @@ Qualquer medida do governo para reduzir externalidade negativa ou incentivar a p
 >
 > **O erro clássico.** Dizer que pelo teorema de Coase o resultado depende de quem recebe o direito de propriedade (não depende, se a barganha for sem custo), ou que o imposto de Pigou reduz a eficiência como os demais tributos (ele a aumenta, porque corrige uma falha).
 
+> [!example] 📊 Figura: externalidade negativa ($CS > CP$) e comparativo dos 4 instrumentos de correção
+> Figura ilustrativa (sem lastro). Resume os 4 mecanismos que a FCC mais troca entre si: Coase (privado), Imposto de Pigou (certeza de custo), Limite de emissão (certeza de nível) e Licenças negociáveis (teto ao menor custo total).
+> ![[Grafico - bens publicos externalidades e instrumentos.svg]]
+
 **Monopólio natural.** Barreira das economias de escala, peso morto e regulação (p = CMe como melhor solução prática) estão em [[P1 - Micro e Finanças Públicas#Monopólio e monopsônio]].
 
 > [!info]- Ponte
@@ -127,14 +131,77 @@ Qualquer medida do governo para reduzir externalidade negativa ou incentivar a p
 ### Federalismo fiscal e repartição de competências
 - [ ] status [dom:: 2] [peso:: 3]
 
+Analisa como as funções fiscais (alocativa, distributiva e estabilizadora), as receitas tributárias e as despesas devem ser divididas entre União, Estados e Municípios.
+
+- **Divisão clássica das funções (Musgrave / Oates):**
+  - **Estabilizadora e Distributiva:** devem ficar concentradas no **governo central (União)** — governos locais têm economias abertas (vazamento fiscal) e mobilidade de contribuintes (ricos migram se o imposto local subir; pobres migram para onde há mais benefícios).
+  - **Alocativa (bens públicos locais):** ganha eficiência quando **descentralizada** para Estados e Municípios, mais próximos das preferências locais.
+- **Teorema da Descentralização (Oates):** na ausência de economias de escala e de transbordamentos (*spillovers*) interjurisdicionais, a provisão descentralizada de bens públicos locais gera bem-estar **igual ou superior** à provisão centralizada uniforme.
+- **Modelo de Tiebout ("votar com os pés"):** cada jurisdição oferta um pacote de bens públicos e tributos; o cidadão revela sua preferência migrando para a localidade desejada (ver [[#Bens públicos, externalidades e monopólio natural]]).
+- **Guerra fiscal e transferências intergovernamentais:**
+  - **Guerra fiscal:** competição tributária predatória entre entes subnacionais (ex.: benefícios de ICMS sem convênio CONFAZ) que erode a base arrecadatória e distorce a alocação produtiva.
+  - **Transferências livres (incondicionais):** corrigem desequilíbrios verticais e horizontais (ex.: FPE, FPM), mantendo autonomia do ente recebedor.
+  - **Transferências condicionadas / de contrapartida (*matching grants*):** corrigem **externalidades interjurisdicionais** (*spillovers*, ex.: saneamento ou rodovia que beneficia municípios vizinhos).
+
+> [!info]- Ponte
+> [[P2 - Direito Tributário]] e [[P2 - Reforma Tributária]] — repartição constitucional de competências tributárias e receitas (CF/88, arts. 153–162) e a transição para o princípio do destino no IBS/CBS (que reduz a guerra fiscal).
+
 ### Teoria da tributação: eficiência, equidade, progressividade
 - [ ] status [dom:: 2] [peso:: 3]
+
+Estuda como desenhar um sistema tributário que arrecade minimizando distorções (**eficiência**) e distribuindo a carga de forma justa (**equidade**).
+
+- **Critérios de justiça fiscal (Equidade):**
+  - **Princípio do Benefício:** cada contribuinte paga na proporção do benefício que recebe do serviço público (ex.: taxas, pedágios, contribuição de melhoria). Limitação: inviável para bens públicos puros (carona) e para a função distributiva.
+  - **Princípio da Capacidade Contributiva (capacidade de pagamento):** cada um paga conforme sua aptidão econômica, desdobrado em:
+    - **Equidade horizontal:** contribuintes em situação econômica igual pagam o mesmo imposto.
+    - **Equidade vertical:** contribuintes com maior capacidade econômica pagam mais.
+- **Progressividade, Proporcionalidade e Regressividade (pela alíquota efetiva = imposto ÷ renda):**
+  - **Progressivo:** alíquota efetiva **aumenta** com a renda (ex.: IRPF). Promove redistribuição.
+  - **Proporcional (neutro em relação à renda):** alíquota efetiva é **constante** para todas as faixas.
+  - **Regressivo:** alíquota efetiva **diminui** conforme a renda sobe (ex.: tributos indiretos sobre o consumo essencial, pois famílias de menor renda consomem fração maior da sua renda).
+- **Neutralidade e Eficiência (Tributação Ótima):**
+  - **Neutralidade:** o tributo não deve distorcer as decisões alocativas de preços relativos. O único tributo estritamente neutro (sem efeito substituição e **peso morto zero**) é o **imposto de montante fixo (*lump-sum* / capitação)** — eficiente, mas altamente **regressivo**.
+  - **Regra de Ramsey (Regra da Elasticidade Inversa):** para minimizar o peso morto na tributação sobre mercadorias, as alíquotas devem ser **inversamente proporcionais à elasticidade-preço da demanda**:
+    $$\frac{t_1}{t_2} = \frac{|EPD_2|}{|EPD_1|}$$
+    *(Bens mais inelásticos sofrem alíquota maior → menor distorção na quantidade, mas gera trade-off com a equidade, pois bens inelásticos costumam ser essenciais).*
+  - **Curva de Laffer:** relaciona alíquota ($t$) e receita tributária ($R$). Em $t = 0\%$ e $t = 100\%$, a arrecadação tende a zero; existe uma alíquota ótima $t^*$ que maximiza a receita. Na **zona proibitiva** ($t > t^*$), elevar a alíquota **reduz** a arrecadação por desestímulo econômico, informalidade e evasão.
+
+> [!example] 📊 Figura: Curva de Laffer, Regra de Ramsey e trade-off eficiência × equidade
+> Figura ilustrativa (sem lastro). Visualize a zona normal vs. proibitiva de Laffer e por que a Regra de Ramsey (eficiente) conflita com a equidade vertical.
+> ![[Grafico - curva de laffer e ramsey.svg]]
 
 ### Incidência tributária e ônus excedente
 - [ ] status [dom:: 2] [peso:: 3]
 
+- **Incidência legal (de direito) × Incidência econômica (de fato):**
+  - **Legal:** quem a lei obriga a recolher a guia (sujeito passivo).
+  - **Econômica:** quem efetivamente perde poder de compra com a alteração dos preços após o imposto. **Independe** de a lei cobrar do comprador ou do vendedor — a **cunha fiscal** ($t = P_c - P_v$) produz exatamente a mesma divisão econômica.
+- **Regra das Elasticidades (o ponto mais cobrado pela FCC):** quem tem menor flexibilidade para fugir do mercado (**lado mais inelástico**) arca com a **maior parcela** do tributo:
+  $$\text{Parcela do Consumidor} = \frac{EPO}{EPO + |EPD|}, \qquad \text{Parcela do Produtor} = \frac{|EPD|}{EPO + |EPD|}$$
+  - **Casos extremos:** demanda perfeitamente inelástica ($|EPD| = 0$) $\implies$ **100% no consumidor** e peso morto zero; demanda perfeitamente elástica ($|EPD| = \infty$) $\implies$ **100% no produtor**.
+- **Ônus Excedente (Peso Morto / Perda de Eficiência / Triângulo de Harberger):** perda de excedente total (consumidor + produtor) causada pelas trocas economicamente vantajosas que deixam de acontecer por causa do tributo:
+  $$PM = \frac{1}{2} \cdot t \cdot \Delta Q \quad \Longrightarrow \quad PM \propto t^2$$
+  - **Propriedade quadrática (pegadinha clássica FCC):** o peso morto cresce com o **quadrado da alíquota** — **dobrar** a alíquota **quadruplica ($4\times$)** o peso morto (daí a preferência por **bases amplas com alíquotas baixas**).
+  - Quanto mais **elásticas** a oferta e a demanda, maior a redução da quantidade ($\Delta Q$) e **maior o peso morto**.
+
+> [!example] 📊 Figura: cunha fiscal ($t = P_c - P_v$), peso morto ($PM \propto t^2$) e regra da elasticidade
+> Figura ilustrativa (sem lastro). Compare a divisão da carga tributária entre demanda inelástica e demanda elástica.
+> ![[Grafico - incidencia tributaria e peso morto.svg]]
+
 ### Tributação sobre consumo, renda e patrimônio
 - [ ] status [dom:: 2] [peso:: 3]
+
+| Base tributária | Natureza típica | Equidade / Efeitos econômicos | Pontos-chave para a FCC (SEFAZ-RS) |
+| --- | --- | --- | --- |
+| **Consumo** (ICMS, IPI, ISS, IBS/CBS) | **Indireto** (repassado no preço) | Tende à **regressividade** (menor renda consome proporção maior); **não cumulatividade** (IVA) evita efeito cascata e distorção nas cadeias produtivas | **Seletividade** (alíquotas menores para essenciais, maiores para supérfluos/nocivos) atenua a regressividade; **cumulatividade** incentiva verticalização artificial |
+| **Renda** (IRPF, IRPJ) | **Direto** (pessoal) | Permite **progressividade** (equidade vertical) e personalização (deduções); atua como **estabilizador automático** do ciclo | Alíquotas marginais muito altas podem gerar **efeito substituição** entre trabalho e lazer (desestímulo à oferta de trabalho / poupança) |
+| **Patrimônio** (IPTU, IPVA, ITCD) | **Direto** (real) | Base mais visível e de menor mobilidade (sobretudo imóveis → menor peso morto e menor evasão) | ITCD e IPTU progressivos reforçam equidade; tributação sobre capital móvel sofre concorrência tributária internacional |
+
+> [!tip]- Foco FCC (SEFAZ-RS): tributo cumulativo × não cumulativo (IVA) e imposto seletivo
+> - **Cumulativo (efeito cascata):** incide sobre o valor bruto em cada etapa sem crédito da etapa anterior — distorce preços relativos, encarece exportações e incentiva a integração vertical.
+> - **Não cumulativo (IVA / IBS-CBS):** tributa apenas o **valor adicionado** em cada etapa (crédito amplo), garantindo **neutralidade** ao longo da cadeia produtiva e desoneração de investimentos e exportações.
+> - **Imposto sobre renda × consumo (mesma arrecadação):** como visto em [[P1 - Micro e Finanças Públicas#Equilíbrio do Consumidor]], para a mesma receita do governo, um imposto sobre a renda deixa o consumidor em curva de indiferença **mais alta** que um imposto específico sobre um bem (pois não distorce preços relativos).
 
 ### Orçamento público: princípios, PPA, LDO, LOA
 - [ ] status [dom:: 2] [peso:: 3]
@@ -176,6 +243,10 @@ Qualquer medida do governo para reduzir externalidade negativa ou incentivar a p
 >
 > **O erro clássico.** Atribuir guerras a Wagner, ou ler "o gasto cresce" como crescimento só em valor absoluto: a lei fala em crescer **mais que a renda**, logo em proporção do PIB.
 
+> [!example] 📊 Figura: teorias do crescimento dos gastos públicos e classificação Corrente × Capital
+> Figura ilustrativa (sem lastro). Contrasta a curva contínua de Wagner, os degraus de Peacock-Wiseman, os 3 estágios de Musgrave-Rostow e a pegadinha clássica da dívida (Juros = Corrente; Amortização + Obras = Capital).
+> ![[Grafico - crescimento dos gastos publicos.svg]]
+
 > [!info]- Ponte
 > - [[P1 - Direito Financeiro#- Despesa: Conceitos, classificações e estágio]]: a classificação orçamentária da despesa (categorias econômicas, correntes e de capital) que o PDF resume aqui.
 > - [[P1 - Macro Economia#- Dívida Pública, NFSP e Tipos de Déficit Público no Brasil]]: o mesmo PDF trata o financiamento do déficit e a dívida (cap. 19.3 em diante) nesse heading.
@@ -197,4 +268,26 @@ Qualquer medida do governo para reduzir externalidade negativa ou incentivar a p
 
 ### Política fiscal e ciclo econômico
 - [ ] status [dom:: 2] [peso:: 3]
+
+É o uso dos **gastos públicos ($G$)** e da **tributação ($T$)** para cumprir a **função estabilizadora** (atenuar flutuações do PIB, emprego e inflação).
+
+| Tipo de política | Contexto do ciclo | Instrumentos | Efeito buscado |
+| --- | --- | --- | --- |
+| **Expansionista** | Recessão / hiato negativo (desemprego) | **$\uparrow G$** e/ou **$\downarrow T$** (ou $\uparrow$ transferências) | Estimula demanda agregada e emprego |
+| **Contracionista** | Superaquecimento / pressão inflacionária | **$\downarrow G$** e/ou **$\uparrow T$** | Contém demanda agregada e inflação |
+| **Anticíclica (contracíclica)** | Atua **contra** o ciclo | Expansionista na crise; contracionista no auge | **Suaviza** as oscilações do PIB |
+| **Pró-cíclica** | Atua **a favor** do ciclo | Gasta mais no auge e corta na crise | **Amplifica** a volatilidade econômica |
+
+- **Estabilizadores automáticos:** mecanismos que agem **sem necessidade de nova lei ou decisão discricionária** do governo — exemplos clássicos de prova: **Imposto de Renda progressivo** (arrecadação cai mais rápido que a renda na recessão) e **seguro-desemprego** (gasto sobe automaticamente quando o desemprego aumenta).
+- **Limites da política fiscal expansionista (muito cobrados pela FCC):**
+  - **Efeito deslocamento (*crowding-out*):** aumento do gasto financiado por emissão de dívida eleva a demanda por fundos emprestáveis $\implies$ sobe a taxa de juros ($r$) $\implies$ **reduz o investimento privado ($I$)**, amortecendo (ou anulando, no caso clássico extremo) o efeito sobre o PIB.
+  - **Equivalência Ricardiana (Barro-Ricardo):** famílias racionais percebem que um corte de impostos hoje financiado por dívida exigirá impostos maiores no futuro; logo, **poupam** o valor economizado em vez de consumir, tornando a política fiscal expansionista via dívida ineficaz sobre a demanda agregada.
+  - **Defasagens (*lags*):** atrasos de reconhecimento, decisão legislativa e implementação podem fazer o estímulo chegar tarde demais (quando a economia já se recuperou, tornando-se pró-cíclico).
+
+> [!example] 📊 Figura: política fiscal anticíclica, estabilizadores automáticos, crowding-out e equivalência ricardiana
+> Figura ilustrativa (sem lastro). Mostra como a política anticíclica suaviza o ciclo econômico em torno do PIB potencial e resume os dois limites teóricos clássicos cobrados pela FCC.
+> ![[Grafico - politica fiscal e ciclo economico.svg]]
+
+> [!info]- Ponte
+> [[P1 - Macro Economia]] — multiplicador dos gastos públicos, multiplicador dos tributos, Teorema de Haavelmo (orçamento equilibrado = multiplicador 1) e modelo IS-LM.
 

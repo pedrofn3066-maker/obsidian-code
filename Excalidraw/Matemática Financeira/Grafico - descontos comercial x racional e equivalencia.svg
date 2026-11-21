@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 455" width="960" height="455">
+<rect width="960" height="455" fill="#FFFFFF" rx="8"/>
+<text x="480.0" y="26.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#1E222A" text-anchor="middle">Descontos (Comercial × Racional e Taxa Efetiva) + Equivalência de Capitais na Data Focal</text>
+<rect x="20.0" y="48.0" width="466.0" height="372.0" rx="10" fill="#F6F8FB" stroke="#D8DDE6" stroke-width="1.3"/>
+<text x="253.0" y="70.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1971C2" text-anchor="middle">1) Mesmo Título (N), Mesma Taxa (i) e Prazo (n)</text>
+<text x="40.0" y="102.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1E222A" text-anchor="start">Valor Nominal (N = 1.000 — valor de face no vencimento):</text>
+<rect x="40.0" y="112.0" width="426.0" height="26.0" rx="5" fill="#C3E2FF" stroke="#1971C2" stroke-width="1.3"/>
+<text x="253.0" y="130.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#1971C2" text-anchor="middle">N = R$ 1.000,00  (100%)</text>
+<text x="40.0" y="162.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#2B8A3E" text-anchor="start">Desconto Racional (&#x27;por dentro&#x27; — incide sobre A):</text>
+<rect x="40.0" y="172.0" width="355.0" height="28.0" rx="5" fill="#BCF0C6" stroke="#2B8A3E" stroke-width="1.3"/>
+<rect x="395.0" y="172.0" width="71.0" height="28.0" rx="5" fill="#FFDDB3" stroke="#E05C10" stroke-width="1.3"/>
+<text x="217.0" y="190.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#2B8A3E" text-anchor="middle">A_R = 833,33  (maior líquido)</text>
+<text x="430.0" y="190.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="9.8" font-weight="700" fill="#E05C10" text-anchor="middle">D_R=167</text>
+<text x="40.0" y="224.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#D63031" text-anchor="start">Desconto Comercial (&#x27;por fora&#x27; — bancos — incide sobre N):</text>
+<rect x="40.0" y="234.0" width="341.0" height="28.0" rx="5" fill="#BFE9E9" stroke="#008C8C" stroke-width="1.3"/>
+<rect x="381.0" y="234.0" width="85.0" height="28.0" rx="5" fill="#FFCDCD" stroke="#D63031" stroke-width="1.3"/>
+<text x="210.0" y="252.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#008C8C" text-anchor="middle">A_C = 800,00  (menor líquido)</text>
+<text x="423.0" y="252.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="9.8" font-weight="700" fill="#D63031" text-anchor="middle">D_C=200</text>
+<rect x="36.0" y="280.0" width="434.0" height="126.0" rx="8" fill="#FFFFFF" stroke="#D8DDE6" stroke-width="1.3"/>
+<text x="48.0" y="300.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#1E222A" text-anchor="start">Relações cobradas pela FCC (Simples e Composto):</text>
+<text x="48.0" y="320.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#D63031" text-anchor="start">• SEMPRE:  D_C &gt; D_R   e   A_C &lt; A_R  (para mesma taxa e prazo).</text>
+<text x="48.0" y="340.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1971C2" text-anchor="start">• No simples:  D_C = D_R · (1 + i·n)   |   D_C = N·i·n   |   D_R = A·i·n</text>
+<text x="48.0" y="360.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1E222A" text-anchor="start">• Taxa Efetiva (medida &#x27;por dentro&#x27; sobre o valor líquido A_C):</text>
+<text x="48.0" y="380.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#E05C10" text-anchor="start">  i_ef = i_CS / (1 − i_CS · n)   →   sempre MAIOR que a taxa comercial!</text>
+<text x="48.0" y="396.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="9.8" font-weight="400" fill="#69707C" text-anchor="start">  (No exemplo: 10% comercial/mês em 2 meses = 12,5% efetivo/mês!)</text>
+<rect x="504.0" y="48.0" width="436.0" height="372.0" rx="10" fill="#F6F8FB" stroke="#D8DDE6" stroke-width="1.3"/>
+<text x="722.0" y="70.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#008C8C" text-anchor="middle">2) Equivalência de Capitais: Transporte para a Data Focal</text>
+<text x="722.0" y="88.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#D63031" text-anchor="middle">Nunca some ou compare valores em datas diferentes!</text>
+<line x1="540.0" y1="212.0" x2="904.0" y2="212.0" stroke="#1E222A" stroke-width="2.0"/>
+<polygon points="904.0,212.0 897.1,216.0 897.1,208.0" fill="#1E222A"/>
+<line x1="560.0" y1="206.0" x2="560.0" y2="218.0" stroke="#1E222A" stroke-width="1.4"/>
+<text x="560.0" y="234.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#1E222A" text-anchor="middle">t = 0</text>
+<line x1="626.0" y1="206.0" x2="626.0" y2="218.0" stroke="#1E222A" stroke-width="1.4"/>
+<text x="626.0" y="234.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#1E222A" text-anchor="middle">t = 1</text>
+<line x1="692.0" y1="206.0" x2="692.0" y2="218.0" stroke="#1E222A" stroke-width="1.4"/>
+<text x="692.0" y="234.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#1E222A" text-anchor="middle">t = 2</text>
+<line x1="758.0" y1="206.0" x2="758.0" y2="218.0" stroke="#1E222A" stroke-width="1.4"/>
+<text x="758.0" y="234.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#7950F2" text-anchor="middle">DF (t=3)</text>
+<line x1="824.0" y1="206.0" x2="824.0" y2="218.0" stroke="#1E222A" stroke-width="1.4"/>
+<text x="824.0" y="234.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#1E222A" text-anchor="middle">t = 4</text>
+<line x1="890.0" y1="206.0" x2="890.0" y2="218.0" stroke="#1E222A" stroke-width="1.4"/>
+<text x="890.0" y="234.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#1E222A" text-anchor="middle">t = 5</text>
+<line x1="758.0" y1="118.0" x2="758.0" y2="286.0" stroke="#7950F2" stroke-width="2.0" stroke-dasharray="5,3"/>
+<rect x="716.0" y="104.0" width="84.0" height="22.0" rx="6" fill="#E0D4FF" stroke="#7950F2" stroke-width="1.2"/>
+<text x="758.0" y="119.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#7950F2" text-anchor="middle">DATA FOCAL</text>
+<line x1="626.0" y1="160.0" x2="752.0" y2="160.0" stroke="#2B8A3E" stroke-width="2.2"/>
+<polygon points="752.0,160.0 745.9,163.5 745.9,156.5" fill="#2B8A3E"/>
+<text x="692.0" y="146.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#2B8A3E" text-anchor="middle">Avançar (×)</text>
+<text x="692.0" y="177.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#2B8A3E" text-anchor="middle">C · (1 + i)²</text>
+<line x1="890.0" y1="160.0" x2="764.0" y2="160.0" stroke="#E05C10" stroke-width="2.2"/>
+<polygon points="764.0,160.0 770.1,156.5 770.1,163.5" fill="#E05C10"/>
+<text x="824.0" y="146.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#E05C10" text-anchor="middle">Retroceder (÷)</text>
+<text x="824.0" y="177.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#E05C10" text-anchor="middle">N / (1 + i)²</text>
+<rect x="520.0" y="294.0" width="404.0" height="112.0" rx="8" fill="#FFFFFF" stroke="#D8DDE6" stroke-width="1.3"/>
+<text x="534.0" y="314.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#1E222A" text-anchor="start">Regras de Ouro da Equivalência (FCC):</text>
+<text x="534.0" y="334.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#2B8A3E" text-anchor="start">• Regime Composto: a escolha da data focal NÃO muda o resultado!</text>
+<text x="534.0" y="353.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="400" fill="#69707C" text-anchor="start">  (Dica: escolha a última data para MULTIPLICAR em vez de dividir.)</text>
+<text x="534.0" y="374.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#D63031" text-anchor="start">• Regime Simples: a data focal IMPORTA (use a que o enunciado pedir).</text>
+<text x="534.0" y="393.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1971C2" text-anchor="start">• Desconto composto em equivalência = sempre RACIONAL: N / (1+i)ⁿ.</text>
+<text x="480.0" y="439.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="400" fill="#69707C" text-anchor="middle">figura ilustrativa (sem lastro de prova) — exemplo com N = 1.000, i = 10% a.m. e n = 2 meses</text>
+</svg>

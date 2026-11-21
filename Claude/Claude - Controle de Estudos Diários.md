@@ -32,6 +32,41 @@ tags:
 > * **Matéria:** [[Claude - P1 - Direito Constitucional|P1 - Direito Constitucional]]
 >   * **Assunto:** provimento do TJ: decreto vinculado, sem Assembleia (lote R3 da /revisao).
 >   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** regra por trimestres não decorridos; meses só nos itens 1, 2 e 5 do Título VII (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** comissão de leiloeiro fica fora; distribuidor, contador, escrivão e oficial estão dentro (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** DIFAL é interna do destino menos interestadual (lote P4 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** optante pelo Simples no RICMS: receita bruta até R$ 3,6 milhões (lote P4 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** redução de 20% ao ano só a partir do 12º ano, hoje afastada pela EC 132 (lote P4 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** LC 190/2022 só observa a anterioridade nonagesimal (lote P4 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** LC 160 afasta as restrições do art. 14 da LRF (lote P4 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** leis do DIFAL anteriores à LC 190 valem, mas só produzem efeitos depois dela (lote P4 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** peças idênticas, mesmo com numeração diferente, não formam mostruário (lote P4 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** crédito anterior abate só do débito da origem, nunca do DIFAL (lote 2 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - CASP|P2 - CASP]]
+>   * **Assunto:** perda vai para o resultado como VPD (lote P5 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta, com quadro).
+>   * **Assunto:** valor contábil já líquido da perda anterior (lote 4 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta, com quadro).
+>   * **Assunto:** a perda pode ser revertida (lote 4 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta, com quadro).
+>   * **Assunto:** valor contábil já líquido da perda anterior (ilusão de saber) (lote 5 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Financeiro|P1 - Direito Financeiro]]
+>   * **Assunto:** o que é regionalizado no PPA e no PLOA (lote P5 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Financeiro (análise enxuta, com quadro).
+>   * **Assunto:** DEA paga com dotação específica do orçamento atual (lote P5 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Financeiro (análise enxuta, com quadro).
 
 > [!calendar]- 📅 20/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]

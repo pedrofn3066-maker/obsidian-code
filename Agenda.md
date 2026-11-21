@@ -534,3 +534,13 @@ dv.table(["Matéria", "Última", "Próxima sessão"], linhas);
 
 > [!info]- Desempenho (19/11, /slot S2 e /aula de Debêntures)
 > **Slot S2: 19 de 35** (54%): P1 8/20 (CPC 00 4/7, Debêntures 1/5, CPC 26 3/8), P2 11/15 (Roteiro 2/4, BP 3/4, CPC 23 4/4, retornos 2/3). **Aula: 10 de 12** (L1 3/3 iniciante, L2 1/3 intermediário, L3 3/3 iniciante, L4 3/3 intermediário). Padrão do dia: **sinal dos custos de transação** (despesa ou soma ao passivo, 4 erros até firmar no cálculo) e regras da Lei 6.404 que a nota não traz (séries, garantias). Funcionou: a regra "passivo inicial = o que entrou no caixa" e fazer a conta em três passos (tirar custos, taxa efetiva, abater a parcela). Calibração da aula: certeza 4/4, chute 1/2, nenhuma ilusão de saber.
+
+## CASP (Redução ao valor recuperável: NBC TSP 09 e 10)
+
+**Treinado:** [[P2 - CASP#- Redução ao valor recuperável]], [[P2 - CASP#Mecânica do teste — igual nas duas normas]] e [[P2 - CASP#Reversão]] (21/11) · **Caderno:** [[ERRO CASP#21/11]] (4 entradas)
+
+> [!todo] Próxima sessão
+> Abrir no **avançado** por um caso combinado: perda anterior no enunciado (valor contábil = custo − depreciação − **perda já registrada**; ilusão de saber em 21/11), depreciação recalculada sobre o valor revisado e reversão como VPA com teto (o valor que existiria sem a perda, líquido de depreciação). Em 23/11 volta o lançamento (D VPD classe 3 / C redutora classe 1, saldo credor). Ainda sem treino: quadro gerador × não gerador de caixa, valor em uso de cada um e reclassificação (só com clara evidência, sem refazer o teste); usar as Q16, Q17, Q19 e Q21 do caderno CASP Bloco III, ainda não cobertas.
+
+> [!info]- Desempenho (21/11, /slot S4 e /aula)
+> **Aula: 6 de 9** (67%): L4 1/3 intermediário, L5 2/3 iniciante, L6 3/3 iniciante, com as Q10–Q15 e Q18 do caderno FCC do Bloco III. Antes, na bateria P5 do /slot S4, a perda como VPD errou de novo (2ª vez desde 14/11). Padrões: **esquecer a perda anterior** no valor contábil (2×, a 2ª com certeza) e negar a reversão (1×, chute). Funcionou: montar a conta do valor contábil antes de olhar as alternativas (3/3 no L6) e a regra "o maior entre líquido de venda e valor em uso", com valor justo bruto e custo de reposição como distratores.

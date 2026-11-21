@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 495" width="920" height="495">
+<defs><clipPath id="ca_0"><circle cx="110" cy="157" r="46"/></clipPath><clipPath id="cb_0"><circle cx="164" cy="157" r="46"/></clipPath><clipPath id="ca_1"><circle cx="554" cy="157" r="46"/></clipPath><clipPath id="cb_1"><circle cx="608" cy="157" r="46"/></clipPath><clipPath id="ca_2"><circle cx="110" cy="369" r="46"/></clipPath><clipPath id="cb_2"><circle cx="164" cy="369" r="46"/></clipPath><clipPath id="ca_3"><circle cx="554" cy="369" r="46"/></clipPath><clipPath id="cb_3"><circle cx="608" cy="369" r="46"/></clipPath></defs>
+<rect width="920" height="495" fill="#FFFFFF" rx="8"/>
+<text x="460.0" y="26.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#1E222A" text-anchor="middle">Leis de De Morgan no Diagrama de Venn: as 4 Frases que a Banca Troca</text>
+<rect x="22.0" y="48.0" width="432.0" height="198.0" rx="10" fill="#F6F8FB" stroke="#D8DDE6" stroke-width="1.2"/>
+<text x="38.0" y="72.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1971C2" text-anchor="start">1) A ou B  (&#x27;pelo menos um&#x27;)</text>
+<rect x="38.0" y="86.0" width="198.0" height="142.0" rx="4" fill="#FFFFFF" stroke="#69707C" stroke-width="1.1"/>
+<circle cx="110.0" cy="157.0" r="46.0" fill="#C3E2FF"/>
+<circle cx="164.0" cy="157.0" r="46.0" fill="#C3E2FF"/>
+<rect x="38.0" y="86.0" width="198.0" height="142.0" rx="4" fill="none" stroke="#69707C" stroke-width="1.1"/>
+<circle cx="110.0" cy="157.0" r="46.0" fill="none" stroke="#1E222A" stroke-width="1.8"/>
+<circle cx="164.0" cy="157.0" r="46.0" fill="none" stroke="#1E222A" stroke-width="1.8"/>
+<text x="45.0" y="102.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#69707C" text-anchor="start">Ω</text>
+<text x="92.0" y="162.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1E222A" text-anchor="middle">A</text>
+<text x="182.0" y="162.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1E222A" text-anchor="middle">B</text>
+<text x="250.0" y="110.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#69707C" text-anchor="start">Evento:</text>
+<text x="250.0" y="130.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1E222A" text-anchor="start">A ∪ B</text>
+<text x="250.0" y="162.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#69707C" text-anchor="start">Conta:</text>
+<text x="250.0" y="182.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1971C2" text-anchor="start">P(A) + P(B) − P(A ∩ B)</text>
+<rect x="466.0" y="48.0" width="432.0" height="198.0" rx="10" fill="#F6F8FB" stroke="#D8DDE6" stroke-width="1.2"/>
+<text x="482.0" y="72.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#008C8C" text-anchor="start">2) A e B  (&#x27;ambos ocorrem&#x27;)</text>
+<rect x="482.0" y="86.0" width="198.0" height="142.0" rx="4" fill="#FFFFFF" stroke="#69707C" stroke-width="1.1"/>
+<circle cx="608" cy="157" r="46" fill="#BFE9E9" clip-path="url(#ca_1)"/>
+<rect x="482.0" y="86.0" width="198.0" height="142.0" rx="4" fill="none" stroke="#69707C" stroke-width="1.1"/>
+<circle cx="554.0" cy="157.0" r="46.0" fill="none" stroke="#1E222A" stroke-width="1.8"/>
+<circle cx="608.0" cy="157.0" r="46.0" fill="none" stroke="#1E222A" stroke-width="1.8"/>
+<text x="489.0" y="102.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#69707C" text-anchor="start">Ω</text>
+<text x="536.0" y="162.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1E222A" text-anchor="middle">A</text>
+<text x="626.0" y="162.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1E222A" text-anchor="middle">B</text>
+<text x="694.0" y="110.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#69707C" text-anchor="start">Evento:</text>
+<text x="694.0" y="130.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1E222A" text-anchor="start">A ∩ B</text>
+<text x="694.0" y="162.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#69707C" text-anchor="start">Conta:</text>
+<text x="694.0" y="182.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#008C8C" text-anchor="start">P(A ∩ B)</text>
+<rect x="22.0" y="260.0" width="432.0" height="198.0" rx="10" fill="#F6F8FB" stroke="#D63031" stroke-width="1.6"/>
+<text x="38.0" y="284.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#D63031" text-anchor="start">3) Nem A nem B  (&#x27;nenhum&#x27;)</text>
+<rect x="38.0" y="298.0" width="198.0" height="142.0" rx="4" fill="#FFCDCD" stroke="#69707C" stroke-width="1.1"/>
+<circle cx="110.0" cy="369.0" r="46.0" fill="#FFFFFF"/>
+<circle cx="164.0" cy="369.0" r="46.0" fill="#FFFFFF"/>
+<rect x="38.0" y="298.0" width="198.0" height="142.0" rx="4" fill="none" stroke="#69707C" stroke-width="1.1"/>
+<circle cx="110.0" cy="369.0" r="46.0" fill="none" stroke="#1E222A" stroke-width="1.8"/>
+<circle cx="164.0" cy="369.0" r="46.0" fill="none" stroke="#1E222A" stroke-width="1.8"/>
+<text x="45.0" y="314.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#69707C" text-anchor="start">Ω</text>
+<text x="92.0" y="374.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1E222A" text-anchor="middle">A</text>
+<text x="182.0" y="374.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1E222A" text-anchor="middle">B</text>
+<text x="250.0" y="322.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#69707C" text-anchor="start">Evento:</text>
+<text x="250.0" y="342.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1E222A" text-anchor="start">(A ∪ B)ᶜ = Aᶜ ∩ Bᶜ</text>
+<text x="250.0" y="374.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#69707C" text-anchor="start">Conta:</text>
+<text x="250.0" y="394.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#D63031" text-anchor="start">1 − P(A ∪ B)</text>
+<text x="250.0" y="418.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#D63031" text-anchor="start">Tudo FORA dos círculos!</text>
+<rect x="466.0" y="260.0" width="432.0" height="198.0" rx="10" fill="#F6F8FB" stroke="#E05C10" stroke-width="1.6"/>
+<text x="482.0" y="284.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#E05C10" text-anchor="start">4) Não ocorrem ambos</text>
+<rect x="482.0" y="298.0" width="198.0" height="142.0" rx="4" fill="#FFDDB3" stroke="#69707C" stroke-width="1.1"/>
+<circle cx="608" cy="369" r="46" fill="#FFFFFF" clip-path="url(#ca_3)"/>
+<rect x="482.0" y="298.0" width="198.0" height="142.0" rx="4" fill="none" stroke="#69707C" stroke-width="1.1"/>
+<circle cx="554.0" cy="369.0" r="46.0" fill="none" stroke="#1E222A" stroke-width="1.8"/>
+<circle cx="608.0" cy="369.0" r="46.0" fill="none" stroke="#1E222A" stroke-width="1.8"/>
+<text x="489.0" y="314.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#69707C" text-anchor="start">Ω</text>
+<text x="536.0" y="374.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1E222A" text-anchor="middle">A</text>
+<text x="626.0" y="374.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1E222A" text-anchor="middle">B</text>
+<text x="694.0" y="322.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#69707C" text-anchor="start">Evento:</text>
+<text x="694.0" y="342.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1E222A" text-anchor="start">(A ∩ B)ᶜ = Aᶜ ∪ Bᶜ</text>
+<text x="694.0" y="374.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#69707C" text-anchor="start">Conta:</text>
+<text x="694.0" y="394.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#E05C10" text-anchor="start">1 − P(A ∩ B)</text>
+<text x="694.0" y="418.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#E05C10" text-anchor="start">Tudo EXCETO o miolo!</text>
+<text x="460.0" y="478.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="400" fill="#69707C" text-anchor="middle">figura ilustrativa (sem lastro de prova) — &#x27;nem A nem B&#x27; exclui a união; &#x27;não ocorrem ambos&#x27; exclui só a interseção</text>
+</svg>

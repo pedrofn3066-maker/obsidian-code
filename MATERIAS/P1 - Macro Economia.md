@@ -540,6 +540,13 @@ O iPad (p. 49–50) não altera o saldo em transações correntes (a balança co
 >
 > **O erro clássico.** Lançar contrapartida em reservas quando a transferência é feita em bens (iPad) ou quando o lucro é reinvestido.
 
+> [!example] 📊 Figura: Balanço de Pagamentos (BPM6), Partidas Dobradas e Fluxo Circular
+> ![[Excalidraw/Macro Economia/Grafico - balanco de pagamentos e partidas dobradas.svg]]
+> *Figura ilustrativa (sem lastro de prova). Pontos críticos FCC/SEFAZ-RS:*
+> - **Reservas têm sinal trocado na intuição:** aumento de reservas internacionais é lançado a **DÉBITO (−)**; redução de reservas é lançada a **CRÉDITO (+)**.
+> - **Lucros e dividendos** pertencem à **Renda Primária (Transações Correntes)**, nunca à Conta Financeira; lucro reinvestido gera débito em Renda Primária e crédito em IED (Conta Financeira), sem tocar em reservas.
+> - **Identidade externa:** $-TC = S_{\text{ext}}$ (déficit em Transações Correntes implica poupança externa positiva, financiada pela Conta Capital + Financeira). Entrada de IED isolada **não** garante aumento de reservas (depende do saldo global do BP).
+
 **Mudanças do BPM6 (p. 52–53; incidência BAIXA).**
 
 | Item | Mudança |
@@ -572,6 +579,18 @@ O iPad (p. 49–50) não altera o saldo em transações correntes (a balança co
 ### Modelo Keynesiano.
 - [ ] status [dom:: 2] [peso:: 2]
 Resumo tec: (https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1655)
+
+No modelo keynesiano simples (curto prazo, preços rígidos e capacidade ociosa), é a **demanda agregada ($DA$)** que determina o nível de produto/renda ($Y$), invertendo a Lei de Say dos clássicos ("a oferta cria sua própria demanda").
+
+- **Função consumo:** $C = c_0 + c_1 \cdot Y_d$, onde $c_0$ é o consumo autônomo, $Y_d = Y - T$ é a renda disponível e $c_1 = \text{PMgC} = \frac{\Delta C}{\Delta Y_d}$ é a propensão marginal a consumir ($0 < c_1 < 1$, inclinação da curva). Como $c_1 < 1$, parte de cada real adicional é poupada ($\text{PMgS} = 1 - c_1$, logo $\text{PMgC} + \text{PMgS} = 1$).
+- **Equilíbrio (Cruz Keynesiana):** ocorre onde $DA = Y$ (reta de $45^\circ$), o que equivale a **Injeções = Vazamentos**: $I + G + X = S + T + M$.
+- **Multiplicador dos gastos ($k_G$):** em economia fechada com tributos autônomos, $k_G = \frac{1}{1 - c_1}$. Com imposto proporcional sobre a renda ($t$) e propensão marginal a importar ($m$), $k = \frac{1}{1 - c_1(1 - t) + m}$ — **quanto maiores os vazamentos ($s, t, m$), menor o multiplicador**.
+- **Multiplicador dos tributos ($k_T$):** $k_T = \frac{-c_1}{1 - c_1}$. Em módulo, $|k_T| < k_G$, porque um corte de imposto não vira $100\%$ consumo (uma fração $1 - c_1$ vaza para poupança).
+- **Teorema de Haavelmo (orçamento equilibrado):** se o governo aumenta gastos e tributos no mesmo valor ($\Delta G = \Delta T$), o impacto líquido sobre a renda **não é neutro** — o multiplicador líquido é exatamente $1$ ($k_G + k_T = \frac{1 - c_1}{1 - c_1} = 1 \Rightarrow \Delta Y = \Delta G$).
+
+> [!example] 📊 Figura: Cruz Keynesiana, Função Consumo e Multiplicadores
+> ![[Excalidraw/Macro Economia/Grafico - modelo keynesiano cruz e multiplicador.svg]]
+> *Figura ilustrativa (sem lastro de prova). Atenção FCC: na função consumo, $c_1 < 1$ explica por que existe poupança positiva com o aumento da renda; já o Teorema de Haavelmo derruba a pegadinha de que $\Delta G = \Delta T$ teria efeito nulo sobre o PIB.*
 
 
 # - Bloco B:  
@@ -758,6 +777,13 @@ Relações entre as variáveis (p. 34):
 >
 > **O erro clássico.** Trocar "juros" por "renda" na sensibilidade: o item CEBRASPE/ANM do PDF (p. 25) dizia que a política fiscal rende mais quanto maior a sensibilidade da demanda por moeda **à renda**, e estava errado; o certo era a sensibilidade **aos juros** (LM mais horizontal). A segunda armadilha é achar que juros fixados pelo BC enfraquecem a fiscal.
 
+> [!example] 📊 Figura: Modelo IS-LM — 4 Regiões de Desequilíbrio e 4 Casos Extremos
+> ![[Excalidraw/Macro Economia/Grafico - modelo is lm casos extremos e regioes.svg]]
+> *Figura ilustrativa (sem lastro de prova). Checagem rápida contra pegadinhas FCC:*
+> - **Gasto público ($G$) e tributos ($T$)** deslocam a **IS** (nunca a LM); **oferta de moeda ($M$)** desloca a **LM**.
+> - A **LM** iguala **oferta real de moeda e demanda por moeda** ($M/P = L(Y, i)$) — nunca "demanda especulativa = demanda transacional".
+> - **Regiões fora do equilíbrio:** à direita da IS há **EOB** (excesso de oferta de bens); à direita da LM há **EDM** (excesso de demanda por moeda).
+
 > [!info]- Ponte
 > - [[P1 - Macro Economia#Os 4 casos extremos]] e [[P1 - Macro Economia#Efeito Crowding Out (deslocamento)]]: o PDF 15 trata os casos especiais (armadilha da liquidez e caso clássico, p. 38–41) e o crowding out, que já estão nesses headings; este bloco acrescenta a derivação das curvas, a álgebra e a eficácia pela inclinação.
 > - [[P1 - Macro Economia#- Política Fiscal e Monetária;]]: classificação das medidas expansionistas e restritivas que se traduzem em deslocamentos de IS e LM.
@@ -872,6 +898,13 @@ Com inflação esperada maior, as empresas preferem vender depois do aumento esp
 > **Passo a passo.** Na DA, expectativa de preço maior leva à direita (PDF, p. 12). Na OA, o mesmo aumento da inflação esperada leva à esquerda (p. 16), porque as empresas adiam a venda.
 >
 > **O erro clássico.** Decorar uma tabela só e reaplicar na outra. Os demais itens também se opõem entre si: o juro maior desloca a DA para a esquerda, e o salário maior desloca a OA para a esquerda.
+
+> [!example] 📊 Figura: Oferta e Demanda Agregada (OA-DA) — Curto × Longo Prazo e Lucas × Keynes
+> ![[Excalidraw/Macro Economia/Grafico - oferta e demanda agregada oa da.svg]]
+> *Figura ilustrativa (sem lastro de prova). Alertas FCC/SEFAZ-RS:*
+> - **Longo prazo (OALP vertical):** expansão da DA eleva **apenas os preços ($P\uparrow$)**; no curto prazo keynesiano extremo (OA horizontal), eleva **apenas a renda ($Y\uparrow$)**.
+> - **Inflação esperada ($\pi^e\uparrow$):** desloca a **DA para a direita** (antecipa consumo) e a **OA para a esquerda** (reajuste de custos/salários) — sentidos opostos!
+> - **OA de Lucas (Novo-Clássica):** deriva de **preços flexíveis + assimetria/informação imperfeita** (confusão entre preço relativo e nível geral de preços). **Nunca** associe rigidez nominal à curva de Lucas (rigidez é explicação keynesiana).
 
 > [!info]- Ponte
 > - [[P1 - Macro Economia#- Modelo IS-LM;]]: a DA se deduz do IS-LM; as curvas e suas inclinações estão nos headings "Curva IS" e "Curva LM".
@@ -1029,6 +1062,12 @@ Quadro-resumo da p. 37 (figura do PDF; "−" = sem efeito):
 >
 > **O erro clássico.** Decorar a regra da perfeita mobilidade e aplicar nas outras linhas. Sem mobilidade, a fiscal é ineficaz no fixo e eficaz no flexível, e na imperfeita as duas políticas deixam de ser nulas e a eficácia depende de a BP ser mais ou menos inclinada que a LM.
 
+> [!example] 📊 Figura: Mundell-Fleming (IS-LM-BP), Mobilidade de Capitais e Cadeia Cambial
+> ![[Excalidraw/Macro Economia/Grafico - mundell fleming is lm bp e cambio.svg]]
+> *Figura ilustrativa (sem lastro de prova). Pontos críticos FCC/SEFAZ-RS:*
+> - **Cadeia cambial (convenção do incerto, R$/US$):** queda de juros ($i\downarrow$) $\rightarrow$ saída de capitais $\rightarrow$ **depreciação cambial** (a taxa nominal $e$ **sobe**) $\rightarrow$ produto nacional fica mais barato lá fora ($X\uparrow$) e importado mais caro ($M\downarrow$) $\rightarrow$ **exportações líquidas ($X - M$) melhoram** (sob a condição de Marshall-Lerner: $|\varepsilon_X| + |\varepsilon_M| > 1$).
+> - **Mobilidade perfeita (BP horizontal):** câmbio **fixo** dá eficácia máxima à **fiscal** (monetária fica passiva/ineficaz); câmbio **flutuante** dá eficácia máxima à **monetária** (fiscal sofre *crowding out* cambial via apreciação).
+
 > [!info]- Ponte
 > - [[P1 - Macro Economia#- Regimes Cambiais;]]: o câmbio fixo, flexível e a flutuação suja que este modelo usa como hipótese (PDF 17).
 > - [[P1 - Macro Economia#- Balanço de Pagamentos;]]: as contas do BP e o erro de 28/10 sobre juros, câmbio e balança: [[ERRO MACRO#28/10]] (a questão #279663, queda de juros com intenso fluxo de capitais, é o caso "perfeita mobilidade, câmbio flexível, monetária expansiva").
@@ -1040,6 +1079,20 @@ Quadro-resumo da p. 37 (figura do PDF; "−" = sem efeito):
 # - Bloco D:  
 ## - Sistema Monetário;
 - [ ] status [dom:: 2] [peso:: 2]
+
+- **Base Monetária ($B$ ou $M_0$):** passivo monetário do Banco Central — $B = \text{PMPP} + R$ (papel-moeda em poder do público $+$ reservas bancárias voluntárias e compulsórias).
+- **Agregados monetários (liquidez decrescente):**
+  - **$M_1 = \text{PMPP} + DV$** (depósitos à vista nos bancos comerciais — moeda em sentido estrito).
+  - **$M_2 = M_1 +$** depósitos de poupança $+$ títulos privados (CDB, LCI, LCA).
+  - **$M_3 = M_2 +$** quotas de fundos de renda fixa $+$ operações compromissadas com títulos federais.
+  - **$M_4 = M_3 +$** títulos públicos de alta liquidez (Selic) em poder do público não financeiro.
+- **Multiplicador bancário ($m = M_1 / B$):**
+  $$m = \frac{1}{c + r(1 - c)} = \frac{1}{1 - d(1 - R)}$$
+  onde $c = \text{PMPP}/M_1$ é a preferência do público por papel-moeda (e $d = 1 - c = DV/M_1$), e $r$ (ou $R$) é a taxa de reservas bancárias (compulsórias $+$ voluntárias). **Quanto menor $c$ e menor o compulsório $r$, maior o multiplicador bancário.**
+- **Instrumentos clássicos de Política Monetária do BACEN:**
+  1. **Open Market (operações de mercado aberto):** o mais ágil e usado diariamente — **compra** de títulos pelo BC **injeta** moeda (expansionista, $i\downarrow$); **venda** de títulos **enxuga** moeda (contracionista, $i\uparrow$).
+  2. **Depósito compulsório:** reduzindo a alíquota, sobra mais reserva livre nos bancos $\rightarrow$ multiplica crédito ($M\uparrow$).
+  3. **Taxa de redesconto:** juros dos empréstimos de liquidez do BC aos bancos comerciais — taxa maior encarece liquidez (contracionista).
 ## - Regimes Cambiais;
 - [ ] status [dom:: 2] [peso:: 2]
 
@@ -1166,6 +1219,13 @@ A Phillips espelha a OA: movimentos **na** curva vêm da demanda; movimentos **d
 > **Passo a passo (p. 20–22).** DA sobe: preços e renda sobem, a inflação sobe e o desemprego cai, tudo sobre a curva. Choque favorável de oferta: renda maior e preços menores, o que só é possível deslocando a Phillips para a esquerda.
 >
 > **O erro clássico.** Tratar um choque de custos (salário, matéria-prima) como movimento ao longo da curva. É deslocamento da curva, como o ε positivo do choque adverso.
+
+> [!example] 📊 Figura: Curva de Phillips (CP × LP), Expectativas Racionais e Lei de Okun
+> ![[Excalidraw/Macro Economia/Grafico - curva de phillips e expectativas.svg]]
+> *Figura ilustrativa (sem lastro de prova). Pontos críticos FCC/SEFAZ-RS:*
+> - **Curto prazo** = negativamente inclinada (trade-off entre inflação e desemprego); **Longo prazo** = **vertical** na taxa natural de desemprego ($u_N$ / NAIRU).
+> - **Choques de demanda (DA)** movem **AO LONGO** da Curva de Phillips; **choques de oferta ($\varepsilon$)** e revisões de **expectativas ($\pi^e$)** **DESLOCAM** a curva inteira.
+> - **Expectativas Racionais (Lucas/Sargent):** os agentes usam **toda a informação disponível**; logo, política monetária **antecipada** é ineficaz para mover o produto real **mesmo no curto prazo** (só uma surpresa não antecipada gera desvio temporário).
 
 > [!info]- Ponte
 > - [[P1 - Macro Economia#- Oferta e Demanda Agregada.]]: as curvas DA e OA de que a Phillips é o espelho.
@@ -1301,6 +1361,13 @@ Restrição orçamentária (questão FUNIVERSA/COFECON, p. 24–25): Bt − Bt�
 > **Passo a passo (exemplo do PDF, p. 34).** Dívida de 80% do PIB, r = 5% e g = 2%. (1) Diferencial r − g = 3%. (2) b·(r − g) = 0,8 × 3% = 2,4% do PIB. (3) Esse é o primário que deixa Δb em zero. Com primário menor, Δb fica positivo e a razão sobe; com primário maior, a razão cai.
 >
 > **O erro clássico.** A banca troca as letras (r − y, z no lugar de s) ou o termo: superávit primário igual aos juros **reais** (certo, p. 25), e não aos juros nominais nem ao déficit nominal.
+
+> [!example] 📊 Figura: NFSP (Acima × Abaixo da Linha), Camadas do Déficit e Dinâmica Dívida/PIB
+> ![[Excalidraw/Macro Economia/Grafico - nfsp camadas deficit e divida pib.svg]]
+> *Figura ilustrativa (sem lastro de prova). Pontos críticos FCC/SEFAZ-RS (peso 12,7% na prova!):*
+> - **Abaixo da linha (BCB / NFSP):** mede a variação da dívida líquida — **dívida sobe ($+$) = DÉFICIT**; **dívida cai ($-$) = SUPERÁVIT** (sinal invertido em relação ao critério acima da linha da STN).
+> - **Camadas da NFSP:** **Primário** (sem juros) $\xrightarrow{+\text{ juros reais}}$ **Operacional** $\xrightarrow{+\text{ correção monetária e cambial}}$ **Nominal**.
+> - **Estabilidade da Dívida/PIB:** $\Delta b = b(r - g) - s$ usa **juro real ($r$)** e **crescimento real ($g$)**; com $g = 0$, estabilizar $b$ exige superávit primário igual aos **juros reais** (déficit operacional zero).
 
 **Dívida pública no Brasil (p. 36–55).**
 

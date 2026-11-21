@@ -202,6 +202,10 @@ Onde: 
 | n=1                    | O montante simples é igual ao montante composto.       |
 | 0<n<1                  | O montante simples é maior do que o montante composto. |
 | n>1                    | O montante simples é menor do que o montante composto. |
+
+> [!example] 📊 Figura: Juros Simples × Compostos (PA vs. PG) e Convenções Linear × Exponencial
+> Figura ilustrativa (sem lastro). Destaque para o trecho $0 < n < 1$, onde o montante simples supera o composto — exatamente o motivo de a Convenção Linear gerar montante maior que a Exponencial em prazos fracionários.
+> ![[Grafico - juros simples x compostos e convencoes.svg]]
 ## - Descontos Simples e Compostos (racional e comercial);
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 4]
 
@@ -410,6 +414,10 @@ onde:
     
 - Em alguns problemas, é indicado trocar (1+i)(1+i) por X e resolver a equação do segundo grau para encontrar o valor da taxa de juros. 
 
+> [!example] 📊 Figura: Desconto Comercial × Racional, Taxa Efetiva e Equivalência na Data Focal
+> Figura ilustrativa (sem lastro). Visualiza por que $D_C > D_R$ e $A_C < A_R$ para o mesmo título, taxa e prazo, e como transportar fluxos para a data focal (avançando com $\times(1+i)^n$ e voltando com $\div(1+i)^n$).
+> ![[Grafico - descontos comercial x racional e equivalencia.svg]]
+
 > [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q35 (Gerais)
 > **Q35 (Gerais, gab. C · oficial, definitivo)**
 > **Trecho usado:** "Desconto RACIONAL simples (por dentro)|Desconto COMERCIAL simples (por fora)|"
@@ -469,8 +477,22 @@ Onde, 
 - Quando o período da taxa coincide com o período da capitalização. 
 - Exemplo: 2% ao mês com capitalização mensal. 
 
+> [!example] 📊 Figura: pipeline de conversão de taxas (Nominal → Efetiva → Equivalente) e Equação de Fisher
+> Figura ilustrativa (sem lastro). Resume a ordem obrigatória na FCC (nominal $\xrightarrow{\text{proporcional}}$ efetiva $\xrightarrow{\text{composta}}$ equivalente) e por que a taxa real em Fisher é sempre menor que a subtração direta.
+> ![[Grafico - taxas nominal efetiva equivalente e fisher.svg]]
+
 ## - Convenção Linear e Exponencial;
 - [ ] status [dom:: 2] [peso:: 3]
+
+Aplicam-se no **regime de juros compostos** quando o prazo $n$ não é um número inteiro de períodos de capitalização: $n = k + f$, sendo $k$ a parte inteira e $0 < f < 1$ a parte fracionária (ex.: 2 anos e 6 meses $\implies k = 2$ e $f = 0{,}5$).
+
+| Convenção | Como capitaliza | Fórmula | Comparação |
+| --- | --- | --- | --- |
+| **Linear** | Composto na parte inteira ($k$) + **simples** na fração ($f$) | $M_L = C \cdot (1+i)^k \cdot (1 + i \cdot f)$ | **$M_L > M_E$** sempre (para $0 < f < 1$) |
+| **Exponencial** | Composto na parte inteira e na fração | $M_E = C \cdot (1+i)^{k+f}$ | Menor que a linear na fração; exige raiz/tabela |
+
+> [!tip]- Foco FCC (SEFAZ-RS): por que a Convenção Linear é sempre maior
+> Como visto na comparação dos regimes em [[#- Juros Simples e Compostos;]], para qualquer prazo $0 < f < 1$ o regime **simples** rende mais que o **composto** ($1 + i\cdot f > (1+i)^f$). Se a banca não indicar qual convenção usar em prova sem tabela de raízes, costuma aplicar a **linear** — mas sempre confira se o enunciado entrega uma potência fracionária (pista da exponencial).
 ## - Capitalização Contínua.
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
@@ -658,8 +680,14 @@ Muitas vezes, questões disponibilizam os fatores para possibilitar as resoluç
 
 **2 RENDAS DIFERIDAS** 
 
-- Quando a primeira prestação não está no primeiro período.
-- Ex.: Compra de um eletrodoméstico em 12 vezes, começando a pagar em 3 meses.
+- Quando a primeira prestação não está no primeiro período (há carência de $c$ períodos antes do início da série postecipada — ou seja, a 1ª parcela vence em $t = c + 1$).
+- Ex.: Compra de um eletrodoméstico em 12 vezes, começando a pagar em 3 meses ($c = 2$ períodos de carência; 1ª parcela em $t = 3$).
+- **Fórmula do Valor Atual (traz para $t = c$ como postecipada e depois desconta $c$ períodos até $t = 0$):**
+  $$A_{\text{dif}} = \frac{P \cdot a_{n\neg i}}{(1 + i)^c}$$
+
+> [!example] 📊 Figura: diagramas de fluxo de caixa — Postecipada, Antecipada, Diferida e Perpétua
+> Figura ilustrativa (sem lastro). Compare a data do 1º pagamento em cada série para escolher o fator correto sem errar o expoente de desconto.
+> ![[Grafico - fluxos series uniformes e diferidas.svg]]
 # Bloco C
 ## - Sistemas de Amortização;
 
@@ -757,10 +785,10 @@ Veja a⚡**questão** **[#1896862](https://www.tecconcursos.com.br/questoes/189
 **3. SAC X PRICE**
 
 - Tudo o mais constante, a primeira prestação será maior no SAC e a última será maior no PRICE . 
-- 📚Vejamos os gráficos de saldo devedor e composição das parcelas nos dois sistemas:  
-      
 
-                             Fonte das imagens: [https://falandoeminvestir.com.br/blog/sac-ou-price-entenda-as-diferencas/](https://falandoeminvestir.com.br/blog/sac-ou-price-entenda-as-diferencas/)
+> [!example] 📊 Figura: SAC × Price × SAM × Americano — composição das parcelas e evolução do saldo devedor
+> Figura ilustrativa (sem lastro). Simulação exata ($D = 120$, $i = 10\%$, $n = 6$): observe que os juros da 1ª parcela são iguais ($J_1 = D \cdot i$), o SAC amortiza mais rápido (menor total de juros) e a Price mantém a prestação constante com amortização em PG.
+> ![[Grafico - sac x price x sam x americano.svg]]
 
 **4. SISTEMA DE AMORTIZAÇÃO MISTO | SISTEMA AMERICANO DE AMORTIZAÇÃO | SINKING FUND (FUNDO DE AMORTIZAÇÃO)**
 
@@ -833,14 +861,26 @@ Além disso, teremos o pagamento da amortização de 2.000,00. Somando tudo, a p
 ### Sistema de Amortização Americano
 - [ ] status [dom:: 2] [peso:: 3]
 (https://www.tecconcursos.com.br/aulas/materias/20/assuntos/716?indice=1&materia=713)
-    
+
+- **Funcionamento:** o devedor paga **apenas os juros** periodicamente ($J_t = D \cdot i$, constantes) e devolve **100% do principal ($D$)** de uma só vez no último período ($P_n = D + D \cdot i$).
+- **Saldo devedor:** permanece igual a $D$ até o penúltimo período e zera no último. Por isso, é o sistema com **maior total de juros pagos** ($\sum J = n \cdot D \cdot i$).
+- **Sinking Fund (Fundo de Amortização):** opcionalmente, o devedor faz depósitos periódicos num fundo paralelo que rende taxa $i_f$ para acumular $D$ até o vencimento ($Dep = \frac{D}{S_{n\neg i_f}}$).
+
 ### Sistema de Amortização Alemão
 - [ ] status [dom:: 2] [peso:: 3]
 (https://www.tecconcursos.com.br/aulas/materias/20/assuntos/717?indice=1&materia=713)
-    
+
+- **Marca registrada (pegadinha FCC):** os **juros são pagos antecipadamente** (o 1º juro $J_0 = D \cdot i$ é pago já na **data 0**, no ato do empréstimo!).
+- **Prestações:** constantes de $t = 1$ até $t = n$ (apenas o desembolso em $t = 0$ é diferente, igual a $J_0$).
+- **Amortizações:** crescentes em PG; a última prestação ($t = n$) é composta **100% por amortização** (pois os juros do último período já foram pagos em $t = n - 1$).
+
 ### Sistemas Mistos de Amortização
 - [ ] status [dom:: 2] [peso:: 3]
 (https://www.tecconcursos.com.br/aulas/materias/20/assuntos/718?indice=1&materia=713)
+
+- **SAM (Sistema de Amortização Misto):** cada elemento (prestação, juros, amortização e saldo devedor) em qualquer período $t$ é exatamente a **média aritmética** entre o SAC e a Price:
+  $$P_{\text{SAM},t} = \frac{P_{\text{SAC},t} + P_{\text{Price},t}}{2}, \qquad A_{\text{SAM},t} = \frac{A_{\text{SAC},t} + A_{\text{Price},t}}{2}$$
+- Fica sempre entre o SAC e a Price em total de juros pagos: **SAC < SAM < Price < Americano**.
 
 ## Fluxo de caixa, VPL e TIR
 - [x] status [dom:: 3] [peso:: 3] ✅ 2026-09-18
@@ -912,11 +952,17 @@ Como calcular a Taxa interna de retorno
 
 **6. RELAÇÃO ENTRE VPL, TMA E TIR**
 
-                                                                                         Fonte: ChatGPT (2025)
-
 - Se TMA > TIR, então VPL < 0
 - Se TMA = TIR, então VPL = 0
 - Se TMA < TIR, então VPL > 0
+
+> [!example] 📊 Figura: perfil VPL(i) × TIR × TMA e conflito entre projetos (Interseção de Fisher)
+> Figura ilustrativa (sem lastro). Mostra a curva decrescente do VPL em função da TMA e por que, em projetos mutuamente exclusivos abaixo da Taxa de Fisher, o projeto com menor TIR pode ter maior VPL.
+> ![[Grafico - perfil vpl tir tma e intersecao fisher.svg]]
+
+> [!tip]- Foco FCC (SEFAZ-RS): desempate entre VPL e TIR em projetos mutuamente exclusivos
+> - **Projeto isolado (fluxo convencional):** VPL e TIR sempre dão a **mesma decisão** ($VPL > 0 \iff TIR > TMA$).
+> - **Projetos mutuamente exclusivos (só pode escolher um):** se houver conflito entre maior VPL e maior TIR (por escala diferente ou perfil temporal diferente, abaixo da **Taxa de Interseção de Fisher**), o critério teoricamente superior e cobrado como gabarito é o **VPL** (ou a **TIR incremental** aplicada ao fluxo diferencial $B - A$).
 
 <mark style="background:#b1ffff">1º Problema: multiplicidade de taxas</mark>
 
@@ -969,4 +1015,16 @@ e) C é melhor que A, que é melhor que B.
 
 ## Problemas aplicados a cálculo tributário
 - [ ] status [dom:: 2] [peso:: 3]
+
+Na carreira fiscal (SEFAZ-RS / FCC), os conceitos de equivalência de capitais, VPL/TIR e juros aparecem com frequência em dois contextos práticos:
+
+1. **Tributo à vista com desconto × parcelamento (IPVA, IPTU, ICMS):**
+   - Compare sempre na **data 0** descontando as parcelas pela **TMA** (taxa de aplicação financeira do contribuinte): se $VP_{\text{parcelado}} > VP_{\text{à vista}}$, compensa pagar à vista.
+   - "Parcelamento sem juros" quando existe desconto para pagamento à vista **possui taxa de juros embutida** (calculada igualando $VP_{\text{à vista}}$ ao valor presente das parcelas — isto é, a TIR da operação).
+2. **Atualização de crédito tributário em atraso (principal + multa + juros de mora):**
+   - No CTN e na regra geral da **SELIC** em tributos, os juros moratórios acumulam-se em **regime simples** (soma das taxas mensais da SELIC), mas em questões de Matemática Financeira siga **estritamente** o regime e a base de incidência (só principal ou principal + multa) especificados no enunciado.
+
+> [!example] 📊 Figura: decisão fiscal (à vista × parcelamento) e composição de crédito tributário em atraso
+> Figura ilustrativa (sem lastro). Liga equivalência de capitais e VPL/TIR ao cotidiano da auditoria e arrecadação tributária.
+> ![[Grafico - calculo tributario parcelamento x a vista.svg]]
 

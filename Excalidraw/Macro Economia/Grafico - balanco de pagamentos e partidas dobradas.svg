@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 580" width="1020" height="580">
+  <defs>
+    <marker id="arrow-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F172A"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1D4ED8"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#047857"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B45309"/>
+    </marker>
+    <marker id="arrow-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#6D28D9"/>
+    </marker>
+  </defs>
+  <rect width="1020" height="580" rx="12" fill="#F8FAFC"/>
+  <text x="24" y="34" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="700" fill="#0F172A">Balanço de Pagamentos (BPM6), Partidas Dobradas e Fluxo Circular</text>
+  <text x="24" y="54" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#475569">Estrutura contábil, regra de ouro dos sinais (foco em reservas) e identidades externas</text>
+  <rect x="24" y="72" width="470" height="474" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="42" y="98" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#1D4ED8">1. Estrutura do Balanço de Pagamentos (BPM6)</text>
+  <rect x="42" y="112" width="434" height="152" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.3"/>
+  <text x="56" y="134" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="700" fill="#1D4ED8">TRANSAÇÕES CORRENTES (TC)</text>
+  <text x="56" y="155" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="400" fill="#0F172A">• Balança Comercial (Bens): Exportações (X) − Importações (M)</text>
+  <text x="56" y="175" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="400" fill="#0F172A">• Serviços: viagens, transportes, seguros, propriedade intelectual</text>
+  <text x="56" y="195" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#DC2626">• Renda Primária: juros, lucros e dividendos, salários</text>
+  <text x="70" y="212" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.8" font-weight="600" fill="#DC2626">↳ Pegadinha FCC: lucros/dividendos ficam na TC, NÃO na Financeira!</text>
+  <text x="56" y="232" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="400" fill="#0F172A">• Renda Secundária: transferências unilaterais (doações, remessas)</text>
+  <text x="56" y="252" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.2" font-weight="700" fill="#1D4ED8">Identidade-chave:  −TC = S_ext (poupança externa tem sinal OPOSTO)</text>
+  <rect x="42" y="276" width="434" height="108" rx="8" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.3"/>
+  <text x="56" y="298" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="700" fill="#6D28D9">CONTA CAPITAL + CONTA FINANCEIRA</text>
+  <text x="56" y="319" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.3" font-weight="400" fill="#0F172A">• Conta Capital: ativos não produzidos (patentes/marcas), perdão dívida</text>
+  <text x="56" y="339" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.3" font-weight="400" fill="#0F172A">• Conta Financeira: IED (investimento direto), carteira (ações/títulos),</text>
+  <text x="70" y="356" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.3" font-weight="400" fill="#0F172A">derivativos e outros investimentos (empréstimos, créditos comerciais)</text>
+  <text x="56" y="375" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#6D28D9">↳ Déficit em TC é financiado pela Conta Capital + Financeira.</text>
+  <line x1="42" y1="398" x2="476" y2="398" stroke="#DC2626" stroke-width="2" stroke-dasharray="6,4"/>
+  <text x="259" y="414" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="700" fill="#DC2626">▲ ACIMA DA LINHA (autônomas)  |  ABAIXO DA LINHA (compensatórias) ▼</text>
+  <rect x="42" y="424" width="434" height="106" rx="8" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.3"/>
+  <text x="56" y="446" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.2" font-weight="700" fill="#B45309">ATIVOS DE RESERVA (Haveres da Autoridade Monetária)</text>
+  <text x="56" y="466" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.3" font-weight="400" fill="#0F172A">• Ouro monetário, DES (FMI), divisas (dólares/euros) no Banco Central.</text>
+  <text x="56" y="486" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.3" font-weight="400" fill="#0F172A">• Erros e Omissões: conta de fechamento estatístico para BP = 0.</text>
+  <text x="56" y="508" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.2" font-weight="700" fill="#DC2626">• IED sozinho NÃO garante aumento de reservas (depende do saldo total!).</text>
+  <rect x="514" y="72" width="482" height="294" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="532" y="98" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#DC2626">2. Partidas Dobradas — Regra dos Sinais (Foco de Erro!)</text>
+  <rect x="532" y="114" width="218" height="178" rx="8" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.3"/>
+  <text x="641" y="136" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#047857">CRÉDITO (+)</text>
+  <text x="544" y="160" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.3" font-weight="400" fill="#0F172A">✓ Exportação de bens/serviços</text>
+  <text x="544" y="182" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.3" font-weight="400" fill="#0F172A">✓ Recebimento de rendas</text>
+  <text x="544" y="204" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.3" font-weight="400" fill="#0F172A">✓ Entrada de capital / IED</text>
+  <text x="544" y="226" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.3" font-weight="400" fill="#0F172A">✓ Aumento de obrigações</text>
+  <rect x="542" y="240" width="198" height="42" rx="6" fill="#DCFCE7" stroke="#047857" stroke-width="1.3"/>
+  <text x="641" y="257" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.2" font-weight="700" fill="#047857">REDUÇÃO DE RESERVAS</text>
+  <text x="641" y="273" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="400" fill="#475569">(sai ativo = entra divisa no caixa)</text>
+  <rect x="762" y="114" width="218" height="178" rx="8" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.3"/>
+  <text x="871" y="136" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#DC2626">DÉBITO (−)</text>
+  <text x="774" y="160" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.3" font-weight="400" fill="#0F172A">✗ Importação de bens/serviços</text>
+  <text x="774" y="182" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.3" font-weight="400" fill="#0F172A">✗ Remessa de lucros/juros</text>
+  <text x="774" y="204" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.3" font-weight="400" fill="#0F172A">✗ Saída de capital / empréstimo</text>
+  <text x="774" y="226" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.3" font-weight="400" fill="#0F172A">✗ Redução de obrigações</text>
+  <rect x="772" y="240" width="198" height="42" rx="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.3"/>
+  <text x="871" y="257" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.2" font-weight="700" fill="#DC2626">AUMENTO DE RESERVAS</text>
+  <text x="871" y="273" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="400" fill="#475569">(compra ativo = sinal negativo!)</text>
+  <rect x="532" y="304" width="448" height="48" rx="6" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.3"/>
+  <text x="544" y="323" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#B45309">Atenção (Contrapartida sem caixa): lucro reinvestido → Débito em Renda</text>
+  <text x="544" y="341" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="400" fill="#0F172A">Primária + Crédito em IED (Financeira). Doação em bens → NÃO mexe em reservas!</text>
+  <rect x="514" y="382" width="482" height="164" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="532" y="408" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#047857">3. Fluxo Circular da Renda: Injeções × Vazamentos</text>
+  <rect x="532" y="422" width="214" height="72" rx="8" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.3"/>
+  <text x="639" y="443" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#047857">INJEÇÕES (ampliam Y)</text>
+  <text x="639" y="464" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700" fill="#0F172A">I  +  G  +  X</text>
+  <text x="639" y="483" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.3" font-weight="400" fill="#475569">Investimento + Gastos Gov. + Export.</text>
+  <text x="755" y="463" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="700" fill="#1D4ED8">=</text>
+  <rect x="766" y="422" width="214" height="72" rx="8" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.3"/>
+  <text x="873" y="443" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#DC2626">VAZAMENTOS (retiram Y)</text>
+  <text x="873" y="464" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700" fill="#0F172A">S  +  T  +  M</text>
+  <text x="873" y="483" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.3" font-weight="400" fill="#475569">Poupança + Tributos + Importações</text>
+  <text x="532" y="518" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.2" font-weight="600" fill="#1D4ED8">Equilíbrio macroeconômico:  I + G + X = S + T + M   ⇔   (S − I) + (T − G) = (X − M)</text>
+  <text x="532" y="536" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.8" font-weight="400" fill="#475569">Déficit em TC (X − M &lt; 0) significa que o país absorve poupança externa (S_ext &gt; 0).</text>
+  <text x="1000" y="568" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-style="italic" fill="#475569">figura ilustrativa (sem lastro de prova) — SEFAZ-RS / FCC</text>
+</svg>

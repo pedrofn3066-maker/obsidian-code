@@ -8,6 +8,108 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 21/11
+
+> [!question]- 21/11/2026 · P2 - Legislação Tributária Estadual (RS) · regra por trimestres não decorridos; meses só nos itens 1, 2 e 5 do Título VII (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Concessão tardia de taxa da Lei 8.109: a ==regra é trimestre== (após o 1º trimestre, paga os trimestres que faltam). ==Mês é exceção==, só itens 1, 2 e 5 do Título VII. Na prova: se a alternativa põe 'meses' como regra geral, está invertida.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Proporção |
+> > | --- | --- |
+> > | regra: concessão inicial após o 1º trimestre | trimestres não decorridos |
+> > | itens 1, 2 e 5 do Título VII, após o 1º mês | meses não decorridos |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.109/85: renovação, pagamento e mora (arts. 4º a 7º)]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:10638` · `:10667-10669`
+
+> [!question]- 21/11/2026 · P2 - Legislação Tributária Estadual (RS) · comissão de leiloeiro fica fora; distribuidor, contador, escrivão e oficial estão dentro (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Taxa Única de Serviços Judiciais: ==dentro== estão os serviços do próprio juízo (distribuidor, contador, partidor, escrivão, oficial de justiça). ==Fora== fica quem é pago à parte: leiloeiro, perito, avaliador, depositário, tradutor, testemunha, e a certidão. Pergunta-chave: o serviço é do cartório ou de um terceiro?
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Dentro da taxa única | Fora da taxa única |
+> > | --- | --- |
+> > | distribuidor, contador, partidor, escrivão, oficial de justiça | comissão dos leiloeiros, perito, avaliador, depositário, tradutor |
+> > | todos os atos processuais | certidão (salvo previsão legal), diária de testemunha, condução do oficial |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 14.634/2014]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:10771-10772` · `:10797-10799` · PDF (Lei 14.634/2014, p. 1-2)
+
+> [!question]- 21/11/2026 · P2 - Legislação Tributária Estadual (RS) · DIFAL é interna do destino menos interestadual (análise enxuta do lote P4 da /slot S3)
+> **Explicação do Tutor:**
+> DIFAL: a origem fica com a ==interestadual==; o destino, com a ==diferença (interna do destino − interestadual)==. Nunca a interna da origem.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Estado | Fica com |
+> > | --- | --- |
+> > | origem | alíquota interestadual |
+> > | destino | interna do destino − interestadual |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#Alíquotas interestaduais e DIFAL (EC 87/2015 e LC 190/2022)]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5629` · PDF (LC 87/96, p. 12)
+
+> [!question]- 21/11/2026 · P2 - Legislação Tributária Estadual (RS) · optante pelo Simples no RICMS: receita bruta até R$ 3,6 milhões (análise enxuta do lote P4 da /slot S3)
+> **Explicação do Tutor:**
+> Optante pelo Simples no RICMS: receita bruta até ==R$ 3,6 milhões== (o sublimite do ICMS). R$ 360 mil é o teto da ME e R$ 4,8 milhões o da EPP: não confunda.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:663` · RICMS (Dec. 37.699/97)
+
+> [!question]- 21/11/2026 · P2 - Legislação Tributária Estadual (RS) · redução de 20% ao ano só a partir do 12º ano, hoje afastada pela EC 132 (análise enxuta do lote P4 da /slot S3)
+> **Explicação do Tutor:**
+> LC 160, § 2º-A: redução de 20% ao ano só ==a partir do 12º ano==, para comércio, agro in natura e portos e aeroportos. Na prática, ==afastada pela EC 132== (art. 128 tem a sua própria escada de redução).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#Lei Complementar nº 160/17]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5109` e `:5113` · PDF (LC 160/2017, p. 5-6)
+
+> [!question]- 21/11/2026 · P2 - Legislação Tributária Estadual (RS) · LC 190/2022 só observa a anterioridade nonagesimal (análise enxuta do lote P4 da /slot S3)
+> **Explicação do Tutor:**
+> ADI 7066: a LC 190/2022 ==não criou tributo novo==, só regulamentou o DIFAL; por isso basta a ==noventena==, sem a anterioridade anual.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#Alíquotas interestaduais e DIFAL (EC 87/2015 e LC 190/2022)]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5619` e `:5622` · Resumo Imp. Estados e DF, p. 21
+
+> [!question]- 21/11/2026 · P2 - Legislação Tributária Estadual (RS) · LC 160 afasta as restrições do art. 14 da LRF (análise enxuta do lote P4 da /slot S3)
+> **Explicação do Tutor:**
+> LC 160 ==afasta== o art. 14 da LRF (estimativa de impacto e compensação da renúncia) no que atrapalhar a convalidação. Se a alternativa 'exige' estimativa e compensação, está errada para a LC 160.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#Lei Complementar nº 160/17]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5129` · PDF (LC 160/2017)
+
+> [!question]- 21/11/2026 · P2 - Legislação Tributária Estadual (RS) · leis do DIFAL anteriores à LC 190 valem, mas só produzem efeitos depois dela (análise enxuta do lote P4 da /slot S3)
+> **Explicação do Tutor:**
+> Leis estaduais do DIFAL feitas entre a EC 87 e a LC 190: ==válidas==, mas com ==efeito só depois da LC 190==. Faltava a lei complementar, não convênio.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#Alíquotas interestaduais e DIFAL (EC 87/2015 e LC 190/2022)]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5617` · Resumo Jurisp. Trib., p. 30-31
+
+> [!question]- 21/11/2026 · P2 - Legislação Tributária Estadual (RS) · peças idênticas, mesmo com numeração diferente, não formam mostruário (análise enxuta do lote P4 da /slot S3)
+> **Explicação do Tutor:**
+> Mostruário = ==uma peça de cada==. Várias peças idênticas (só muda a numeração): ==não é mostruário==. Produto composto: só uma unidade de cada parte. Em 'não se considera', confira se a alternativa não é a hipótese válida.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Mostruário? |
+> > | --- | --- |
+> > | uma unidade de cada parte (uma meia, um brinco) | sim |
+> > | várias peças idênticas, numerações diferentes | não |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:669-671` · RICMS (Dec. 37.699/97)
+
+> [!question]- 21/11/2026 · P2 - Legislação Tributária Estadual (RS) · crédito anterior abate só do débito da origem, nunca do DIFAL (análise enxuta do lote 2 da /aula)
+> **Explicação do Tutor:**
+> Venda a não contribuinte de outra UF: o crédito anterior do remetente ==abate só o débito da origem==. O ==DIFAL vai cheio ao destino==. Pense: o crédito nasceu na origem e morre na origem.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Débito | Recebe crédito anterior? |
+> > | --- | --- |
+> > | imposto da origem (interestadual) | sim, só ele |
+> > | DIFAL (destino) | não |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#Não cumulatividade — direito ao crédito]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5680` · `.vault-meta/pdf-md/LC87_Kandir_2col.docx_6b4a21.md:494`
+
 ### 20/11
 
 > [!question]- 20/11/2026 · P2 - Legislação Tributária Estadual (RS) · omitir registro de saída isenta é 10 UPF-RS fixos (análise enxuta do lote R1 da /revisao S1)

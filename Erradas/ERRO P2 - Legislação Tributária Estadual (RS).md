@@ -39,6 +39,270 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 21/11
+
+> [!calendar]- 📅 21/11/2026 (10 dúvidas · clique para expandir)
+> > [!question]- 21/11 14:23 · Legislação Tributária Estadual (RS) · Treino de taxas da Lei 8.109/85 pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — regra por trimestres não decorridos; meses só nos itens 1, 2 e 5 do Título VII
+> > Sobre a taxa na concessão inicial feita depois do começo do exercício, é **correto** afirmar:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">a regra é a proporção pelos meses não decorridos; por exceção, alguns itens do Título VII seguem os trimestres.</mark>
+> > (B) <mark style="background:#affad1">depois do 1º trimestre, a regra é a proporção pelos trimestres não decorridos; nos itens 1, 2 e 5 do Título VII expedidos depois do 1º mês, a proporção é pelos meses não decorridos.</mark>
+> > (C) a taxa é sempre integral, e a proporção só vale para microempresas.
+> > (D) o primeiro exercício é isento, e a taxa é integral a partir do segundo.
+> > (E) depois do 1º trimestre, a taxa é proporcional aos trimestres já decorridos.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A **regra** da concessão tardia é por ==trimestres não decorridos== (concessão <span class="g-cond">depois do primeiro trimestre</span>). Os ==meses não decorridos== são a **exceção**, só para os itens 1, 2 e 5 do Título VII expedidos <span class="g-cond">depois do primeiro mês</span>. A marcada (A) inverteu regra e exceção.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Proporção |
+> > > | --- | --- |
+> > > | regra: concessão inicial após o 1º trimestre | trimestres não decorridos |
+> > > | itens 1, 2 e 5 do Título VII, após o 1º mês | meses não decorridos |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Inverter regra e exceção. Reincidência: mesmo ponto errado em 20/11 (lá, inventou isenção de primeiro ano).
+> >
+> > > [!quote]- 📜 Texto literal — art. 4º, §§ 1º e 2º, Lei 8.109/85
+> > > § 1º - Nos casos de concessão inicial após o primeiro trimestre do exercício, a taxa será cobrada proporcionalmente ao número de trimestres não decorridos.
+> > > § 2º - Quando a concessão/autorização referente aos itens 1, 2 e 5 do Título VII da Tabela de Incidência for expedida após o primeiro mês, a taxa será cobrada proporcionalmente ao número de meses não decorridos no respectivo ano.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.109/85: renovação, pagamento e mora (arts. 4º a 7º)]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:10638` · `:10667-10669`
+>
+> > [!question]- 21/11 14:23 · Legislação Tributária Estadual (RS) · Treino de Taxa Única de Serviços Judiciais (Lei 14.634/2014) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — comissão de leiloeiro fica fora; distribuidor, contador, escrivão e oficial estão dentro
+> > A Taxa Única de Serviços Judiciais abrange todos os atos processuais. **Não** está incluído nela o valor
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">dos serviços do distribuidor.</mark>
+> > (B) dos serviços do contador.
+> > (C) dos serviços do oficial de justiça.
+> > (D) <mark style="background:#affad1">da comissão dos leiloeiros.</mark>
+> > (E) dos serviços do escrivão.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A taxa única cobre ==todos os atos processuais==, <span class="g-cond">inclusive</span> os serviços do ==distribuidor, contador, partidor, escrivão e oficial de justiça==. Fica **fora** o que não é serviço do cartório: ==comissão dos leiloeiros==, remuneração de perito, avaliador, depositário e tradutor, diária de testemunha, condução do oficial e certidão. A marcada (A), o distribuidor, está expressamente **dentro**.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Dentro da taxa única | Fora da taxa única |
+> > > | --- | --- |
+> > > | distribuidor, contador, partidor, escrivão, oficial de justiça | comissão dos leiloeiros, perito, avaliador, depositário, tradutor |
+> > > | todos os atos processuais | certidão (salvo previsão legal), diária de testemunha, condução do oficial |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Serviço do oficial de justiça está dentro; a despesa de condução dele está fora.
+> >
+> > > [!quote]- 📜 Texto literal — art. 2º, Lei 14.634/2014
+> > > Art. 2º - A Taxa Única de Serviços Judiciais abrange todos os atos processuais, inclusive os relativos aos serviços de distribuidor, contador, partidor, escrivão e oficial de justiça. Na Taxa Única de Serviços Judiciais não se incluem:
+> > > I - a comissão dos leiloeiros;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 14.634/2014]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:10771-10772` · `:10797-10799` · PDF (Lei 14.634/2014, p. 1-2)
+>
+> > [!question]- 21/11 14:44 · Legislação Tributária Estadual (RS) · Treino de DIFAL pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — DIFAL é interna do destino menos interestadual
+> > Numa venda interestadual a consumidor final, o imposto devido ao Estado de destino é
+> >
+> > (A) o valor da alíquota interna do destino, inteira.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">o valor da alíquota interestadual.</mark>
+> > (C) <mark style="background:#affad1">a diferença entre a alíquota interna do Estado de destino e a interestadual.</mark>
+> > (D) a diferença entre a alíquota interna da origem e a interestadual.
+> > (E) a soma da alíquota interna do destino com a interestadual.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O DIFAL serve para o destino não perder receita: a origem fica com a ==alíquota interestadual== e o destino recebe só a ==diferença entre a sua alíquota interna e a interestadual==. A marcada (B) é a parte da **origem**, não a do destino.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Estado | Fica com |
+> > > | --- | --- |
+> > > | origem | alíquota interestadual |
+> > > | destino | interna do destino − interestadual |
+> >
+> > > [!quote]- 📜 Texto literal — art. 13, § 3º, LC 87/96
+> > > § 3º No caso da alínea "b" do inciso IX e do inciso X do caput deste artigo, o imposto a pagar ao Estado de destino será o valor correspondente à diferença entre a alíquota interna do Estado de destino e a interestadual.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#Alíquotas interestaduais e DIFAL (EC 87/2015 e LC 190/2022)]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5629` · PDF (LC 87/96, p. 12)
+>
+> > [!question]- 21/11 14:44 · Legislação Tributária Estadual (RS) · Treino de definições do RICMS pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — optante pelo Simples no RICMS: receita bruta até R$ 3,6 milhões
+> > O RICMS considera optante pelo Simples Nacional a ME ou EPP enquadrada no regime quanto ao ICMS que tem, em cada ano-calendário, receita bruta igual ou inferior a
+> >
+> > (A) R$ 4.800.000,00.
+> > (B) <mark style="background:#affad1">R$ 3.600.000,00.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 360.000,00.</mark>
+> > (D) R$ 1.800.000,00.
+> > (E) R$ 81.000,00.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Para o RICMS, optante pelo Simples é a ME ou EPP no regime quanto ao ICMS com receita bruta de até <span class="g-num">R$ 3.600.000,00</span> por ano (o sublimite do ICMS). A marcada (C), R$ 360 mil, é o teto da **microempresa** na LC 123, e os R$ 4,8 milhões são o teto geral da EPP.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar o sublimite do ICMS (3,6 mi) pelo teto da ME (360 mil) ou da EPP (4,8 mi). Reincidência: errou em 21/10 (drill).
+> >
+> > > [!quote]- 📜 Texto literal — RICMS, Livro I, art. 1º, XIX
+> > > XIX - considera-se optante pelo Simples Nacional a microempresa ou empresa de pequeno porte enquadrada no regime tributário do Simples Nacional relativamente ao recolhimento do ICMS, que auferir, em cada ano-calendário, receita bruta igual ou inferior a R$3.600.000,00 (três milhões e seiscentos mil reais), conforme Lei Complementar nº 123, de 14/12/06;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:663` · RICMS (Dec. 37.699/97)
+>
+> > [!question]- 21/11 14:44 · Legislação Tributária Estadual (RS) · Treino de LC 160/17 pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — redução de 20% ao ano só a partir do 12º ano, hoje afastada pela EC 132
+> > A LC 160/17 prevê a redução de 20% ao ano na fruição dos benefícios convalidados para atividades comerciais, produtos agropecuários in natura e portos e aeroportos ligados ao comércio internacional. É **correto** afirmar que essa redução
+> >
+> > (A) <mark style="background:#affad1">começa no 12º ano após a produção de efeitos do convênio e, segundo o PDF, não se aplica mais por causa da regra de redução da EC 132/2023.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">começa no 1º ano após o convênio.</mark>
+> > (C) alcança todos os benefícios, inclusive os de prazo de 1 ano.
+> > (D) é de 10% ao ano.
+> > (E) é obrigatória e se soma à redução da EC 132/2023.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A redução de 20% ao ano não é imediata: só vale ==a partir de 1º de janeiro do décimo segundo ano== após a produção de efeitos do convênio, e só para os benefícios de 15 anos ligados a comércio, agro *in natura* e portos e aeroportos. Hoje ela ==não se aplica==: a EC 132/2023 (art. 128) impõe a sua própria redução e afasta a do § 2º-A. A marcada (B) adiantou o início para o 1º ano.
+> >
+> > > [!quote]- 📜 Texto literal — art. 3º, § 2º-A, LC 160/2017
+> > > A partir de 1º de janeiro do décimo segundo ano posterior à produção de efeitos do respectivo convênio, a concessão e a prorrogação de que trata o § 2º deste artigo deverão observar a redução em 20% (vinte por cento) ao ano [...]
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#Lei Complementar nº 160/17]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5109` e `:5113` · PDF (LC 160/2017, p. 5-6)
+>
+> > [!question]- 21/11 14:44 · Legislação Tributária Estadual (RS) · Treino de DIFAL pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — LC 190/2022 só observa a anterioridade nonagesimal
+> > Quanto à anterioridade da LC 190/2022, que regulamentou o DIFAL, o STF (ADI 7066) decidiu que ela
+> >
+> > (A) precisa respeitar a anterioridade anual e a nonagesimal.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">não precisa respeitar nenhuma anterioridade.</mark>
+> > (C) <mark style="background:#affad1">precisa respeitar só a anterioridade nonagesimal, porque não criou nova relação tributária.</mark>
+> > (D) precisa respeitar só a anterioridade anual.
+> > (E) só vale a partir de resolução do Senado.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A LC 190/2022 só ==regulamentou== o DIFAL que a EC 87/2015 já previa; ==não criou nova relação tributária==. Por isso o STF exigiu só a ==anterioridade nonagesimal== (vigência após 90 dias), e não a anual. A marcada (B) dispensa qualquer anterioridade, mas os 90 dias foram exigidos.
+> >
+> > > [!quote]- 📜 Texto literal — ADI 7066 (STF)
+> > > [...] a Lei Complementar nº 190/2022 não estabeleceu nova relação tributária e, consequentemente, deve ter vigência após 90 dias de sua promulgação, fixando a necessidade de observação apenas da anterioridade nonagesimal.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#Alíquotas interestaduais e DIFAL (EC 87/2015 e LC 190/2022)]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5619` e `:5622` · Resumo Imp. Estados e DF, p. 21
+>
+> > [!question]- 21/11 14:44 · Legislação Tributária Estadual (RS) · Treino de LC 160/17 pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — LC 160 afasta as restrições do art. 14 da LRF
+> > Para permitir a convalidação dos benefícios, a LC 160/17, quanto às restrições à renúncia de receita do art. 14 da LRF,
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">exige a estimativa de impacto e as medidas de compensação.</mark>
+> > (B) <mark style="background:#affad1">afasta as restrições que possam comprometer a sua implementação.</mark>
+> > (C) suspende toda a LRF para os Estados.
+> > (D) remete o tema a resolução do Senado.
+> > (E) afasta só os impedimentos de transferências voluntárias.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > **Ilusão de saber:** você marcou com certeza a regra **geral** da LRF. A LC 160 faz o contrário: para a convalidação andar, ela ==afasta as restrições do art. 14 da LRF== (estimativa de impacto e compensação da renúncia) <span class="g-cond">que possam comprometer a implementação</span> da lei. A marcada (A) seria a regra de qualquer benefício novo, não a desta lei.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Aplicar a regra geral da LRF (exigir estimativa e compensação) onde a LC 160 a afasta. Reincidência: errou em 17/11, agora com certeza.
+> >
+> > > [!quote]- 📜 Texto literal — art. 4º, LC 160/2017
+> > > São afastadas as restrições decorrentes da aplicação do art. 14 da Lei Complementar nº 101, de 4 de maio de 2000, que possam comprometer a implementação das disposições desta Lei Complementar.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#Lei Complementar nº 160/17]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5129` · PDF (LC 160/2017)
+>
+> > [!question]- 21/11 14:44 · Legislação Tributária Estadual (RS) · Treino de DIFAL pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — leis do DIFAL anteriores à LC 190 valem, mas só produzem efeitos depois dela
+> > As leis estaduais que instituíram o DIFAL nas vendas a não contribuinte depois da EC 87/2015 e antes da LC 190/2022 são
+> >
+> > (A) inconstitucionais.
+> > (B) constitucionais, com efeitos desde que foram editadas.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">válidas só se ratificadas por convênio.</mark>
+> > (D) inconstitucionais, e é preciso uma nova lei.
+> > (E) <mark style="background:#affad1">constitucionais, mas só produzem efeitos a partir da vigência da LC 190/2022.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O STF salvou essas leis: são ==constitucionais==, mas ficaram ==sem efeito até a LC 190/2022== entrar em vigor, e valem no que forem compatíveis com ela. Convênio não entra na história (a marcada C): o que faltava era a lei complementar.
+> >
+> > > [!quote]- 📜 Texto literal — RE 1.426.271/CE (STF, Info 1196)
+> > > São constitucionais as leis estaduais e distritais editadas após a EC 87/2015 e antes da LC 190/2022 que instituíram o DIFAL nas operações a consumidor final não contribuinte, mas essas leis produzem efeitos somente a partir da vigência da LC 190/2022 e naquilo que for compatível.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#Alíquotas interestaduais e DIFAL (EC 87/2015 e LC 190/2022)]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5617` · Resumo Jurisp. Trib., p. 30-31
+>
+> > [!question]- 21/11 14:44 · Legislação Tributária Estadual (RS) · Treino de mostruário no RICMS pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — peças idênticas, mesmo com numeração diferente, não formam mostruário
+> > Pelo RICMS, **não** se considera mostruário aquele formado por
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">uma unidade de cada parte de um produto composto.</mark>
+> > (B) <mark style="background:#affad1">mais de uma peça com características idênticas, ainda que com numeração diferente.</mark>
+> > (C) amostra com valor comercial.
+> > (D) amostra remetida a representante.
+> > (E) amostra remetida a empregado.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O mostruário é **uma** peça de cada: ==mais de uma peça com características idênticas== (mesma cor e modelo, só ==numeração diferente==) não é mostruário (NOTA 01). A marcada (A) é justamente o mostruário **válido** do produto composto: uma unidade de cada parte (NOTA 02), que você acertou na questão 1 desta bateria.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Mostruário? |
+> > > | --- | --- |
+> > > | uma unidade de cada parte (uma meia, um brinco) | sim |
+> > > | várias peças idênticas, numerações diferentes | não |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > No 'não se considera', você marcou a hipótese que é mostruário. Reincidência: errou em 21/10; o ponto parecia dominado desde 19/11.
+> >
+> > > [!quote]- 📜 Texto literal — RICMS, Livro I, art. 1º, XXI, NOTAS 01 e 02
+> > > NOTA 01 - Não se considera mostruário aquele formado por mais de uma peça com características idênticas, tais como: mesma cor, mesmo modelo, espessura, acabamento e numeração diferente.
+> > > NOTA 02 - Na hipótese de produto formado por mais de uma unidade, tais como meias, calçados, luvas, brincos, somente é considerado como mostruário se composto apenas por uma unidade das partes que o compõem.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:669-671` · RICMS (Dec. 37.699/97)
+>
+> > [!question]- 21/11 15:05 · Legislação Tributária Estadual (RS) · Treino de DIFAL e crédito (art. 20-A da LC 87/96) pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — crédito anterior abate só do débito da origem, nunca do DIFAL
+> > Na saída de mercadoria a consumidor final **não contribuinte** de outro Estado, o crédito do remetente relativo às operações e prestações anteriores
+> >
+> > (A) é deduzido do débito total da operação, somando o da origem e o DIFAL.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">é deduzido apenas do DIFAL devido ao destino.</mark>
+> > (C) é vedado, porque a operação é a consumidor final.
+> > (D) <mark style="background:#affad1">é deduzido apenas do débito do imposto devido à unidade federada de origem.</mark>
+> > (E) é transferido ao Estado de destino.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O crédito que o remetente acumulou nas compras é da relação dele com a **origem**, então só abate o ==débito do imposto devido à UF de origem== (a parte interestadual). O ==DIFAL vai inteiro ao destino==, sem desconto de crédito. A marcada (B) fez o contrário: abateu do DIFAL, o que tiraria receita do destino.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Débito | Recebe crédito anterior? |
+> > > | --- | --- |
+> > > | imposto da origem (interestadual) | sim, só ele |
+> > > | DIFAL (destino) | não |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Abater o crédito do DIFAL ou do total; o 20-A restringe à origem.
+> >
+> > > [!quote]- 📜 Texto literal — art. 20-A, LC 87/96
+> > > Art. 20-A. Nas hipóteses dos incisos XIV e XVI do caput do art. 12 desta Lei Complementar, o crédito relativo às operações e prestações anteriores deve ser deduzido apenas do débito correspondente ao imposto devido à unidade federada de origem.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#Não cumulatividade — direito ao crédito]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5680` · `.vault-meta/pdf-md/LC87_Kandir_2col.docx_6b4a21.md:494`
+
 ### 20/11
 
 > [!calendar]- 📅 20/11/2026 (15 dúvidas · clique para expandir)

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 455" width="960" height="455">
+<rect width="960" height="455" fill="#FFFFFF" rx="8"/>
+<text x="480.0" y="26.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#1E222A" text-anchor="middle">Despesa Pública: Teorias do Crescimento dos Gastos e Classificação Corrente × Capital</text>
+<rect x="20.0" y="48.0" width="496.0" height="372.0" rx="10" fill="#F6F8FB" stroke="#D8DDE6" stroke-width="1.3"/>
+<text x="268.0" y="70.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1971C2" text-anchor="middle">Wagner (contínuo) × Peacock-Wiseman (degraus nas crises)</text>
+<line x1="68.0" y1="290.0" x2="492.0" y2="290.0" stroke="#69707C" stroke-width="1.5"/>
+<line x1="68.0" y1="290.0" x2="68.0" y2="98.0" stroke="#69707C" stroke-width="1.5"/>
+<text x="492.0" y="306.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#69707C" text-anchor="end">Tempo / Desenvolvimento</text>
+<text x="60.0" y="102.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#69707C" text-anchor="end">G / PIB</text>
+<polyline points="68.0,263.1 75.1,262.3 82.1,261.2 89.2,259.9 96.3,258.4 103.3,256.9 110.4,255.3 117.5,253.7 124.5,252.0 131.6,250.2 138.7,248.4 145.7,246.5 152.8,244.6 159.9,242.7 166.9,240.7 174.0,238.7 181.1,236.6 188.1,234.5 195.2,232.4 202.3,230.3 209.3,228.1 216.4,225.9 223.5,223.7 230.5,221.4 237.6,219.1 244.7,216.8 251.7,214.5 258.8,212.2 265.9,209.8 272.9,207.4 280.0,205.0 287.1,202.6 294.1,200.1 301.2,197.6 308.3,195.2 315.3,192.6 322.4,190.1 329.5,187.6 336.5,185.0 343.6,182.4 350.7,179.8 357.7,177.2 364.8,174.6 371.9,172.0 378.9,169.3 386.0,166.6 393.1,163.9 400.1,161.2 407.2,158.5 414.3,155.8 421.3,153.1 428.4,150.3 435.5,147.5 442.5,144.7 449.6,141.9 456.7,139.1 463.7,136.3 470.8,133.5 477.9,130.6 484.9,127.8 492.0,124.9" fill="none" stroke="#1971C2" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6,4"/>
+<polyline points="68.0,255.4 186.7,249.7 203.7,182.5 229.1,203.6 347.8,197.8 364.8,126.8 390.2,147.9 483.5,144.1" fill="none" stroke="#E05C10" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="203.7" y="171.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#D63031" text-anchor="middle">Crise 1</text>
+<text x="364.8" y="115.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#D63031" text-anchor="middle">Crise 2</text>
+<text x="288.5" y="211.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#E05C10" text-anchor="middle">Novo patamar (não volta!)</text>
+<text x="424.2" y="174.8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1971C2" text-anchor="middle">Wagner (G/PIB ↑)</text>
+<rect x="36.0" y="314.0" width="464.0" height="92.0" rx="8" fill="#FFFFFF" stroke="#D8DDE6" stroke-width="1.3"/>
+<text x="50.0" y="333.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#1E222A" text-anchor="start">Musgrave &amp; Rostow (3 estágios — atenção à ordem!):</text>
+<rect x="48.0" y="344.0" width="140.0" height="50.0" rx="6" fill="#C3E2FF" stroke="#1971C2" stroke-width="1.2"/>
+<text x="118.0" y="362.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1971C2" text-anchor="middle">1. Inicial</text>
+<text x="118.0" y="380.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="400" fill="#1E222A" text-anchor="middle">Infraestrutura e educ. básica</text>
+<rect x="198.0" y="344.0" width="140.0" height="50.0" rx="6" fill="#BFE9E9" stroke="#008C8C" stroke-width="1.2"/>
+<text x="268.0" y="362.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#008C8C" text-anchor="middle">2. Intermediário</text>
+<text x="268.0" y="380.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="400" fill="#1E222A" text-anchor="middle">Invest. público complementa</text>
+<rect x="348.0" y="344.0" width="140.0" height="50.0" rx="6" fill="#BCF0C6" stroke="#2B8A3E" stroke-width="1.2"/>
+<text x="418.0" y="362.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#2B8A3E" text-anchor="middle">3. Maturidade</text>
+<text x="418.0" y="380.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="400" fill="#1E222A" text-anchor="middle">Serviços sociais e transf.</text>
+<rect x="532.0" y="48.0" width="408.0" height="372.0" rx="10" fill="#F6F8FB" stroke="#D8DDE6" stroke-width="1.3"/>
+<text x="736.0" y="70.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1E222A" text-anchor="middle">Categoria Econômica: Corrente × Capital</text>
+<rect x="548.0" y="88.0" width="376.0" height="142.0" rx="8" fill="#FFF5F5" stroke="#D63031" stroke-width="1.5"/>
+<text x="562.0" y="110.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#D63031" text-anchor="start">DESPESAS CORRENTES (Reduzem o PL)</text>
+<text x="562.0" y="132.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#1E222A" text-anchor="start">• Pessoal e encargos sociais</text>
+<text x="562.0" y="152.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#1E222A" text-anchor="start">• Custeio / manutenção / consumo</text>
+<text x="562.0" y="172.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#1E222A" text-anchor="start">• Transferências constitucionais</text>
+<text x="562.0" y="194.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#D63031" text-anchor="start">• JUROS da dívida pública  ← pegadinha FCC!</text>
+<text x="562.0" y="214.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="400" fill="#69707C" text-anchor="start">(Sem contrapartida patrimonial → reduz disponibilidade e PL)</text>
+<rect x="548.0" y="244.0" width="376.0" height="160.0" rx="8" fill="#EBFBEE" stroke="#2B8A3E" stroke-width="1.5"/>
+<text x="562.0" y="266.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#2B8A3E" text-anchor="start">DESPESAS DE CAPITAL (NÃO reduzem o PL)</text>
+<text x="562.0" y="288.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#2B8A3E" text-anchor="start">• INVESTIMENTOS: obras, edificações, equipamentos</text>
+<text x="562.0" y="308.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="400" fill="#69707C" text-anchor="start">  (gera um bem/ativo no patrimônio)</text>
+<text x="562.0" y="330.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#2B8A3E" text-anchor="start">• AMORTIZAÇÃO do principal da dívida</text>
+<text x="562.0" y="350.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="400" fill="#69707C" text-anchor="start">  (reduz uma obrigação/passivo)</text>
+<text x="562.0" y="374.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#1E222A" text-anchor="start">• Inversões financeiras (aquisição de imóveis/títulos)</text>
+<text x="562.0" y="393.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#1971C2" text-anchor="start">Avalia: capacidade de poupança, investimento e rigidez!</text>
+<text x="480.0" y="439.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="400" fill="#69707C" text-anchor="middle">figura ilustrativa (sem lastro de prova) — resumo das teorias de gasto e classificação econômica</text>
+</svg>

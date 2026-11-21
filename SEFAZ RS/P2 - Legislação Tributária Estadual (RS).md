@@ -5106,7 +5106,7 @@ Linha do tempo: reunião → **10 dias** (resolução no DOU, art. 2º §3º) �
 
 **Art. 3º §2º-A — redução escalonada**
 
-> A partir de 1º de janeiro do décimo segundo ano posterior à produção de efeitos do respectivo convênio, a concessão e a prorrogação de que trata o § 2º deste artigo deverão observar a redução em 20% (vinte por cento) ao ano com relação ao direito de fruição das isenções, dos incentivos e dos benefícios fiscais ou financeiros-fiscais vinculados ao ICMS destinados à manutenção ou ao incremento das atividades comerciais, às prestações interestaduais com produtos agropecuários e extrativos vegetais in natura e à manutenção ou ao incremento das atividades portuária e aeroportuária vinculadas ao comércio internacional.
+> A partir de 1º de janeiro do <mark style="background:rgba(255,0,0,0.25)">décimo segundo ano posterior</mark> à produção de efeitos do respectivo convênio, a concessão e a prorrogação de que trata o § 2º deste artigo deverão observar a redução em 20% (vinte por cento) ao ano com relação ao direito de fruição das isenções, dos incentivos e dos benefícios fiscais ou financeiros-fiscais vinculados ao ICMS destinados à manutenção ou ao incremento das atividades comerciais, às prestações interestaduais com produtos agropecuários e extrativos vegetais in natura e à manutenção ou ao incremento das atividades portuária e aeroportuária vinculadas ao comércio internacional.
 (LC 160/2017, art. 3º §2º-A, p. 5)
 
 > [!warning]- Na prática, superado pela Reforma Tributária
@@ -5126,7 +5126,7 @@ Linha do tempo: reunião → **10 dias** (resolução no DOU, art. 2º §3º) �
 
 **Art. 4º — afasta a LRF**
 
-> São afastadas as restrições decorrentes da aplicação do art. 14 da Lei Complementar nº 101, de 4 de maio de 2000, <mark style="background:rgba(255,0,0,0.25)">que possam comprometer a implementação</mark> das disposições desta Lei Complementar.
+> <mark style="background:rgba(255,0,0,0.25)">São afastadas as restrições</mark> decorrentes da aplicação do art. 14 da Lei Complementar nº 101, de 4 de maio de 2000, <mark style="background:rgba(255,0,0,0.25)">que possam comprometer a implementação</mark> das disposições desta Lei Complementar.
 (LC 160/2017, art. 4º, p. 6)
 
 **Art. 5º — remissão afasta sanções da LC 24/75, mas veda restituição**
@@ -5619,14 +5619,14 @@ A regra geral do art. 12 I é a **saída** da mercadoria; para a ST (p/ frente o
 - **ADI 7066 (STF):** a <mark>LC 190/2022 não estabeleceu nova relação tributária</mark> — só regulamentou o DIFAL já previsto na CF/EC 87/2015. Logo, sujeita-se apenas à <mark>anterioridade nonagesimal</mark> (vigência após 90 dias), <mark>não</mark> à anterioridade anual. — *Resumo Imp. Estados e DF, p. 21*
 
 > [!quote]- Texto literal: ADI 7066 (STF) (Resumo Impostos dos Estados e do DF, p. 21)
-> [...] a Lei Complementar nº 190/2022 não estabeleceu nova relação tributária e, consequentemente, deve ter vigência após 90 dias de sua promulgação, fixando a necessidade de observação apenas da anterioridade nonagesimal.
+> [...] a Lei Complementar nº 190/2022 não estabeleceu nova relação tributária e, consequentemente, deve ter vigência após 90 dias de sua promulgação, fixando a necessidade de observação <mark style="background:rgba(255,0,0,0.25)">apenas da anterioridade nonagesimal</mark>.
 
 > [!info]- Ponte
 > - RE 1.426.271/CE (já registrado acima, neste mesmo heading): complementa — as leis estaduais/distritais do DIFAL editadas entre a EC 87/2015 e a LC 190/2022 só produzem efeitos a partir da LC 190/2022.
 
 **Art. 13, §3º, §6º-7º — cálculo do DIFAL**
 
-> § 3º No caso da alínea "b" do inciso IX e do inciso X do caput deste artigo, o imposto a pagar ao Estado de destino será o valor correspondente à diferença entre a alíquota interna do Estado de destino e a interestadual.
+> § 3º No caso da alínea "b" do inciso IX e do inciso X do caput deste artigo, o imposto a pagar ao Estado de destino será o valor correspondente à <mark style="background:rgba(255,0,0,0.25)">diferença entre a alíquota interna do Estado de destino e a interestadual</mark>.
 > § 6º Utilizar-se-á, para os efeitos do inciso IX do caput (DIFAL): I - a alíquota prevista para a operação ou prestação interestadual, para estabelecer a base de cálculo da operação ou prestação no Estado de origem; II - a alíquota prevista para a operação ou prestação interna, para estabelecer a base de cálculo da operação ou prestação no Estado de destino.
 > § 7º Utilizar-se-á, para os efeitos do inciso X do caput, a alíquota prevista para a operação ou prestação interna no Estado de destino para estabelecer a base de cálculo da operação ou prestação.
 (LC 87/96, art. 13 §3º, §6º-7º, p. 12)
@@ -5677,7 +5677,7 @@ A regra geral do art. 12 I é a **saída** da mercadoria; para a ST (p/ frente o
 
 **Art. 20-A — crédito do DIFAL só contra o débito da origem**
 
-> Art. 20-A. Nas hipóteses dos incisos XIV e XVI do caput do art. 12 [operações a não contribuinte], o crédito relativo às operações e prestações anteriores deve ser deduzido apenas do débito correspondente ao imposto devido à unidade federada de origem.
+> Art. 20-A. Nas hipóteses dos incisos XIV e XVI do caput do art. 12 [operações a não contribuinte], o crédito relativo às operações e prestações anteriores deve ser deduzido <mark style="background:rgba(255,0,0,0.25)">apenas do débito correspondente ao imposto devido à unidade federada de origem</mark>.
 (LC 87/96, art. 20-A, p. 15)
 
 **Art. 33 — crédito de uso/consumo, energia e comunicação, datas até 2033**
@@ -10635,7 +10635,7 @@ As alterações cadastrais posteriores ao registro inicial **não** são registr
 **Renovação (arts. 4º e 5º, p. 5-6)**
 
 - <mark>Regra geral</mark> (art. 4º): alvarás e registros anuais são renovados <mark>até <mark style="background:rgba(255,0,0,0.25)">31 de março</mark></mark> de cada ano. **Exceções:** o **Título II** e o inciso VIII do item 2 do Título III, renovados anualmente conforme a **data de emissão**, com pedido de renovação **no mínimo 120 dias antes** do fim da vigência; e o **Título VII**, renovado até o **último dia útil do ano civil**.
-- <mark>Concessão tardia</mark>: a concessão inicial **depois do primeiro trimestre** paga a taxa **<mark style="background:rgba(255,0,0,0.25)">proporcional ao número de trimestres não decorridos</mark>** (§ 1º). Para os itens 1, 2 e 5 do Título VII expedidos **depois do primeiro mês**, a proporção é pelos **meses** não decorridos do ano (§ 2º).
+- <mark>Concessão tardia</mark>: a concessão inicial **depois do primeiro trimestre** paga a taxa **<mark style="background:rgba(255,0,0,0.25)">proporcional ao número de trimestres não decorridos</mark>** (§ 1º). Para os itens 1, 2 e 5 do Título VII expedidos **depois do primeiro mês**, a proporção é pelos **<mark style="background:rgba(255,0,0,0.25)">meses</mark>** não decorridos do ano (§ 2º).
 - <mark>Alvarás mensais</mark> (art. 5º): renovados até o <mark style="background:rgba(255,0,0,0.25)">**dia 5**</mark> do mês a que se referirem.
 
 **Pagamento (art. 6º, p. 6-8)**
@@ -10666,7 +10666,7 @@ As alterações cadastrais posteriores ao registro inicial **não** são registr
 >
 > § 1º - Nos casos de concessão inicial após o primeiro trimestre do exercício, a taxa será cobrada proporcionalmente ao número de trimestres não decorridos. (Redação Lei 13.935/12)
 >
-> § 2º - Quando a concessão/autorização referente aos itens 1, 2 e 5 do Título VII da Tabela de Incidência for expedida após o primeiro mês, a taxa será cobrada proporcionalmente ao número de meses não decorridos no respectivo ano. (Redação Lei 13.935/12)
+> § 2º - Quando a concessão/autorização referente aos itens 1, 2 e 5 do Título VII da Tabela de Incidência for expedida após o primeiro mês, a taxa será cobrada proporcionalmente ao <mark style="background:rgba(255,0,0,0.25)">número de meses não decorridos</mark> no respectivo ano. (Redação Lei 13.935/12)
 >
 > Art. 5º - Os alvarás mensais, previsto na Tabela de Incidência, serão renovados até o dia cinco (5) do mês a que se referirem.
 >
@@ -10769,7 +10769,7 @@ As alterações cadastrais posteriores ao registro inicial **não** são registr
 
 - <mark>Fato gerador</mark> (art. 1º): a prestação de serviços públicos de **natureza forense**, devida pelas partes ao Estado, nos feitos e cartas: ações de conhecimento (I) e de execução (II); ações cautelares, tutela antecipada e tutela cautelar **requeridas em caráter antecedente** (III); jurisdição voluntária e contenciosa (IV); procedimentos de legislação esparsa (V); embargos de devedor, cumprimento de sentença e impugnação ao cumprimento (VI); ações criminais (VII); ações dos Juizados Especiais (VIII); incidente de desconsideração da personalidade jurídica e produção antecipada de prova (IX); cartas precatória, rogatória, de ordem e arbitral (X). Os incisos III e VI têm redação, e os IX e X foram acrescentados, pela Lei 15.016/17.
 - <mark>O que a taxa abrange</mark> (art. 2º, caput): **todos os atos processuais**, inclusive os serviços de distribuidor, contador, partidor, escrivão e oficial de justiça.
-- ⚠️ <mark>O que não inclui</mark> (art. 2º, I a VII): a comissão dos leiloeiros; a **expedição de certidão** (ressalvadas as hipóteses previstas em lei); a remuneração de perito, assistente técnico, avaliador, depositário, tradutor, intérprete e administrador; a indenização de viagem e a diária de testemunha; as despesas de condução dos oficiais de justiça; a requisição de autos ao arquivo judicial centralizado; e todas as demais despesas que não correspondam aos serviços do caput.
+- ⚠️ <mark>O que não inclui</mark> (art. 2º, I a VII): <mark style="background:rgba(255,0,0,0.25)">a comissão dos leiloeiros</mark>; a **expedição de certidão** (ressalvadas as hipóteses previstas em lei); a remuneração de perito, assistente técnico, avaliador, depositário, tradutor, intérprete e administrador; a indenização de viagem e a diária de testemunha; as despesas de condução dos oficiais de justiça; a requisição de autos ao arquivo judicial centralizado; e todas as demais despesas que não correspondam aos serviços do caput.
 
 > [!quote]- Texto literal: arts. 1º e 2º (Lei 14.634/2014, p. 1-2)
 > Art. 1º - Passa a ser regida por esta Lei a Taxa Única de Serviços Judiciais, que tem por fato gerador a prestação de serviços públicos de natureza forense, devida pelas partes ao Estado, nos seguintes feitos e cartas: (Redação dada pelo art. 1º da Lei 15.016, de
@@ -10796,7 +10796,7 @@ As alterações cadastrais posteriores ao registro inicial **não** são registr
 >
 > Art. 2º - A Taxa Única de Serviços Judiciais abrange todos os atos processuais, inclusive os relativos aos serviços de distribuidor, contador, partidor, escrivão e oficial de justiça. Na Taxa Única de Serviços Judiciais não se incluem:
 >
-> I - a comissão dos leiloeiros;
+> I - <mark style="background:rgba(255,0,0,0.25)">a comissão dos leiloeiros</mark>;
 >
 > II - a expedição de certidão, ressalvadas as hipóteses previstas em lei; (Redação dada pelo art. 1º da Lei 15.016, de
 >

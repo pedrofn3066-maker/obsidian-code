@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" width="960" height="460">
+<rect width="960" height="460" fill="#FFFFFF" rx="8"/>
+<text x="480.0" y="26.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#1E222A" text-anchor="middle">Juros Simples × Juros Compostos e Convenções Linear × Exponencial (Prazo Fracionário)</text>
+<rect x="20.0" y="48.0" width="492.0" height="376.0" rx="10" fill="#F6F8FB" stroke="#D8DDE6" stroke-width="1.3"/>
+<text x="266.0" y="70.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#1971C2" text-anchor="middle">1) Crescimento Linear (PA) × Exponencial (PG)  [i = 40% ilustrativo]</text>
+<line x1="68.0" y1="316.0" x2="482.0" y2="316.0" stroke="#69707C" stroke-width="1.5"/>
+<line x1="68.0" y1="316.0" x2="68.0" y2="98.0" stroke="#69707C" stroke-width="1.5"/>
+<text x="482.0" y="332.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#69707C" text-anchor="end">Prazo (n)</text>
+<text x="60.0" y="102.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#69707C" text-anchor="end">M / C</text>
+<rect x="68.0" y="98.0" width="138.0" height="218.0" rx="0" fill="#FFF9DB" fill-opacity="0.55"/>
+<polyline points="68.0,302.4 74.9,300.5 81.8,298.6 88.7,296.8 95.6,294.9 102.5,293.0 109.4,291.1 116.3,289.3 123.2,287.4 130.1,285.5 137.0,283.6 143.9,281.8 150.8,279.9 157.7,278.0 164.6,276.1 171.5,274.3 178.4,272.4 185.3,270.5 192.2,268.7 199.1,266.8 206.0,264.9 212.9,263.0 219.8,261.2 226.7,259.3 233.6,257.4 240.5,255.5 247.4,253.7 254.3,251.8 261.2,249.9 268.1,248.0 275.0,246.2 281.9,244.3 288.8,242.4 295.7,240.6 302.6,238.7 309.5,236.8 316.4,234.9 323.3,233.1 330.2,231.2 337.1,229.3 344.0,227.4 350.9,225.6 357.8,223.7 364.7,221.8 371.6,219.9 378.5,218.1 385.4,216.2 392.3,214.3 399.2,212.4 406.1,210.6 413.0,208.7 419.9,206.8 426.8,205.0 433.7,203.1 440.6,201.2 447.5,199.3 454.4,197.5 461.3,195.6 468.2,193.7 475.1,191.8 482.0,190.0" fill="none" stroke="#1971C2" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="68.0,302.4 74.9,300.9 81.8,299.3 88.7,297.7 95.6,296.1 102.5,294.5 109.4,292.8 116.3,291.1 123.2,289.3 130.1,287.5 137.0,285.7 143.9,283.8 150.8,281.9 157.7,279.9 164.6,277.9 171.5,275.9 178.4,273.8 185.3,271.6 192.2,269.4 199.1,267.2 206.0,264.9 212.9,262.6 219.8,260.2 226.7,257.7 233.6,255.2 240.5,252.7 247.4,250.1 254.3,247.4 261.2,244.7 268.1,241.9 275.0,239.0 281.9,236.1 288.8,233.1 295.7,230.1 302.6,227.0 309.5,223.8 316.4,220.6 323.3,217.2 330.2,213.8 337.1,210.4 344.0,206.8 350.9,203.2 357.8,199.5 364.7,195.7 371.6,191.8 378.5,187.9 385.4,183.8 392.3,179.7 399.2,175.5 406.1,171.1 413.0,166.7 419.9,162.2 426.8,157.6 433.7,152.9 440.6,148.1 447.5,143.1 454.4,138.1 461.3,133.0 468.2,127.7 475.1,122.3 482.0,116.8" fill="none" stroke="#D63031" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="68.0" y1="316.0" x2="68.0" y2="321.0" stroke="#69707C" stroke-width="1.1"/>
+<text x="68.0" y="333.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#69707C" text-anchor="middle">n=0</text>
+<line x1="206.0" y1="316.0" x2="206.0" y2="321.0" stroke="#69707C" stroke-width="1.1"/>
+<text x="206.0" y="333.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1E222A" text-anchor="middle">n=1</text>
+<line x1="344.0" y1="316.0" x2="344.0" y2="321.0" stroke="#69707C" stroke-width="1.1"/>
+<text x="344.0" y="333.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#69707C" text-anchor="middle">n=2</text>
+<line x1="482.0" y1="316.0" x2="482.0" y2="321.0" stroke="#69707C" stroke-width="1.1"/>
+<text x="482.0" y="333.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#69707C" text-anchor="middle">n=3</text>
+<line x1="206.0" y1="316.0" x2="206.0" y2="264.9" stroke="#1E222A" stroke-width="1.3" stroke-dasharray="4,3"/>
+<circle cx="68.0" cy="302.4" r="4.2" fill="#1E222A"/>
+<circle cx="206.0" cy="264.9" r="5.2" fill="#2B8A3E" stroke="#1E222A" stroke-width="1.2"/>
+<text x="137.0" y="176.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#E05C10" text-anchor="middle">0 &lt; n &lt; 1:</text>
+<text x="137.0" y="196.8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#E05C10" text-anchor="middle">SIMPLES &gt; COMP.</text>
+<text x="216.9" y="280.6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#2B8A3E" text-anchor="start">n = 1: IGUAIS</text>
+<text x="378.5" y="142.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#D63031" text-anchor="end">Composto (PG)</text>
+<text x="461.3" y="208.4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#1971C2" text-anchor="end">Simples (PA)</text>
+<rect x="36.0" y="344.0" width="460.0" height="68.0" rx="8" fill="#FFFFFF" stroke="#D8DDE6" stroke-width="1.3"/>
+<text x="48.0" y="363.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#E05C10" text-anchor="start">• 0 &lt; n &lt; 1: Montante Simples &gt; Composto (juros simples rende mais na fração!).</text>
+<text x="48.0" y="382.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#2B8A3E" text-anchor="start">• n = 1: Montante Simples = Composto = C·(1 + i).</text>
+<text x="48.0" y="401.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#D63031" text-anchor="start">• n &gt; 1: Montante Composto &gt; Simples (juros sobre juros aceleram em PG).</text>
+<rect x="528.0" y="48.0" width="412.0" height="376.0" rx="10" fill="#F6F8FB" stroke="#D8DDE6" stroke-width="1.3"/>
+<text x="734.0" y="70.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#7950F2" text-anchor="middle">2) Prazo Fracionário (n = k + f): Linear × Exponencial</text>
+<text x="734.0" y="88.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#69707C" text-anchor="middle">Ex.: 2 anos e 6 meses (k = 2 inteiros + f = 0,5 ano)</text>
+<rect x="544.0" y="104.0" width="380.0" height="114.0" rx="8" fill="#FFFFFF" stroke="#1971C2" stroke-width="1.5"/>
+<rect x="544.0" y="104.0" width="380.0" height="24.0" rx="8" fill="#C3E2FF" stroke="#1971C2" stroke-width="1.0"/>
+<text x="558.0" y="120.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#1971C2" text-anchor="start">Convenção LINEAR (mista: composto + simples na fração)</text>
+<text x="734.0" y="152.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1E222A" text-anchor="middle">M_L = C · (1 + i)ᵏ · (1 + i · f)</text>
+<text x="558.0" y="178.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#1E222A" text-anchor="start">• Parte inteira (k): capitalização composta.</text>
+<text x="558.0" y="196.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1971C2" text-anchor="start">• Parte fracionária (f): capitalização simples (rende MAIS!).</text>
+<text x="558.0" y="211.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="400" fill="#69707C" text-anchor="start">• Mais fácil de calcular sem calculadora científica.</text>
+<rect x="544.0" y="230.0" width="380.0" height="104.0" rx="8" fill="#FFFFFF" stroke="#7950F2" stroke-width="1.5"/>
+<rect x="544.0" y="230.0" width="380.0" height="24.0" rx="8" fill="#E0D4FF" stroke="#7950F2" stroke-width="1.0"/>
+<text x="558.0" y="246.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#7950F2" text-anchor="start">Convenção EXPONENCIAL (tudo composto)</text>
+<text x="734.0" y="278.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1E222A" text-anchor="middle">M_E = C · (1 + i)^(k + f)</text>
+<text x="558.0" y="304.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#1E222A" text-anchor="start">• Usa juros compostos na parte inteira E na fracionária.</text>
+<text x="558.0" y="322.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="400" fill="#69707C" text-anchor="start">• Exige raiz ou logaritmo (ou tabela dada pela banca).</text>
+<rect x="544.0" y="346.0" width="380.0" height="66.0" rx="8" fill="#FFF9DB" stroke="#E05C10" stroke-width="1.3"/>
+<text x="734.0" y="368.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#D63031" text-anchor="middle">Regra de Ouro (FCC):  M_Linear  &gt;  M_Exponencial</text>
+<text x="734.0" y="388.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#1E222A" text-anchor="middle">Sempre! Porque na fração (0 &lt; f &lt; 1), juros simples &gt; composto.</text>
+<text x="734.0" y="403.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="400" fill="#69707C" text-anchor="middle">(Se o prazo for inteiro, f = 0, as duas convenções são iguais.)</text>
+<text x="480.0" y="444.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="400" fill="#69707C" text-anchor="middle">figura ilustrativa (sem lastro de prova) — comparação entre regimes e convenções de prazo fracionário</text>
+</svg>

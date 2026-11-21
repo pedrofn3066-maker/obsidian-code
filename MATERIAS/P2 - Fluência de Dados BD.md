@@ -175,6 +175,10 @@ Antes dos SGBDs, cada setor mantinha seus próprios **arquivos esparsos**, com d
 >
 > **O erro clássico:** a banca troca os pares ("independência lógica é alterar o esquema interno"), diz que os registros ficam no nível conceitual ou externo (ficam só no interno), ou diz que a independência lógica é a fácil de obter nos SGBDs atuais (é a difícil).
 
+> [!example] 📊 Figura: Arquitetura ANSI/SPARC (3 esquemas) × Fases do Projeto de BD
+> Figura ilustrativa (sem lastro). Separa visualmente os três esquemas (independência física × lógica) das 4 fases de construção (requisitos → conceitual → lógico → físico).
+> ![[Grafico - ansi sparc e fases projeto.svg]]
+
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados BD#- Conceitos e Fases de Projeto e Modelagem de Dados|Conceitos e Fases de Projeto]] e [[P2 - Fluência de Dados BD#modelagem de um banco de dados|Modelagem de um banco de dados]]: as fases conceitual, lógica e física **não** são os três esquemas.
 > - [[P2 - Fluência de Dados BD#1.6 AS REGRAS DE CODD|Regras de Codd]]: a #8 (independência de dados físicos) e a #9 (independência lógica de dados) cobrem o mesmo par.
@@ -273,6 +277,10 @@ O projeto de banco de dados representa a estrutura em três níveis de abstraç�
 >
 > **O erro clássico:** a banca inverte um "Sim/Não" do quadro (ex.: dizer que REPEATABLE READ ainda admite leitura não repetitiva), troca **deadlock** (espera circular por objetos) por **starvation** (espera indefinida por prioridade; a fila FIFO resolve), diz que timestamp também gera deadlock, ou atribui ao bloqueio compartilhado o que é do exclusivo.
 
+> [!example] 📊 Figura: ciclo de estados da transação, matriz de isolamento e Locks × 2PC
+> Figura ilustrativa (sem lastro). Destaca a escada de isolamento (3 → 2 → 1 → 0 anomalias) e a diferença entre *Exclusive Lock* (isolamento / evita *dirty read*) e 2PC/3PC (atomicidade distribuída).
+> ![[Grafico - transacoes estados acid e isolamento.svg]]
+
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados BD#Banco de dados relacional; modelo entidade-relacionamento; normalização|Banco de dados relacional; modelo ER; normalização]] (linhas 452–456 da nota): a questão FGV com as alternativas A–E (trigger, shared lock, exclusive lock, 2PC, 3PC) sobre o que evita *dirty read*. A regra do exclusive lock está aqui, na tabela de bloqueios.
 > - [[ERRO Fluência de Dados BD]]: entrada de 22/10 ("Transações: o que evita dirty read"), onde o caderno registra: Isolamento (o "I" do ACID) = locks; atomicidade em vários bancos = 2PC/3PC. O quadro de níveis de isolamento só existia lá como comentário do TEC.
@@ -346,6 +354,11 @@ As tarefas do DA ocorrem principalmente **antes da construção** do banco, porq
 | **NoSQL** | modelos não tabulares para grandes volumes | ver o heading NoSQL |
 
 ⚠️ Na SELECON (CM Várzea Grande 2022), a estrutura em árvore com um só pai e irmãos ordenados era o modelo **hierárquico**. No CESPE (CAU-BR 2024), ocultar a implementação interna da classe e expor interfaces públicas é **encapsulamento**. *(p. 70-72)*
+
+- **SGBD Federado × Multibanco:**
+  - **Federado:** cada banco membro mantém **autonomia local** (esquema, armazenamento e DBA próprios), enquanto uma camada de integração (*middleware*) com **esquema global** permite consulta unificada.
+  - **Multibanco:** autonomia completa, **sem esquema global** compartilhado.
+- **Banco de Dados Vetorial:** armazena dados como **vetores numéricos de dimensão fixa (*embeddings*)** e executa buscas por **similaridade** (ex.: distância cosseno/euclidiana) — muito usado em IA generativa (RAG) e busca semântica (não confundir com banco relacional!).
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados BD#NoSQL]]: os modelos não relacionais em detalhe.
@@ -615,6 +628,26 @@ A **cardinalidade** indica quantas ocorrências de uma entidade podem ou devem a
 - #tec/resumo 
 (https://www.tecconcursos.com.br/aulas/materias/141/assuntos/2380).
 
+Processo sistemático de decomposição de tabelas relacionais para **eliminar redundâncias desnecessárias** e **anomalias de inserção, atualização e exclusão**. As formas normais são **cumulativas** (para estar na 3FN, precisa estar antes na 1FN e na 2FN).
+
+| Forma Normal | Requisito prévio | O que elimina | Critério técnico de prova (FCC / Discursiva) |
+| --- | --- | --- | --- |
+| **1FN** | — | Atributos **multivalorados**, compostos e grupos repetitivos | Todos os atributos devem ser **atômicos** (indivisíveis; 1 valor por célula) |
+| **2FN** | 1FN | **Dependência funcional parcial** | Todo atributo não-chave depende da **chave primária inteira** (só há risco de violar 2FN com **PK composta**!) |
+| **3FN** | 2FN | **Dependência funcional transitiva** (não-chave $\to$ não-chave) | Para toda dependência não trivial $X \to A$: **$X$ é superchave OU $A$ é membro de chave candidata** |
+| **FNBC** | 3FN | Dependência em que determinante não é superchave | Para toda dependência não trivial $X \to Y$: **$X$ tem que ser superchave** (sem a 2ª saída da 3FN!) |
+| **4FN** | FNBC | **Dependência multivalorada** ($X \twoheadrightarrow Y$) | Elimina dois ou mais fatos multivalorados independentes na mesma tabela |
+| **5FN** | 4FN | **Dependência de junção** (*join dependency*) | Elimina anomalias resolvíveis por projeções (decomposição sem perda) |
+
+> [!example] 📊 Figura: escada da normalização (1FN → 2FN → 3FN → FNBC → 4FN) com exemplos fiscais
+> Figura ilustrativa (sem lastro). Visualize o teste de cada degrau e a diferença exata entre 3FN e FNBC (tema recorrente em objetivas e discursivas da FCC).
+> ![[Grafico - normalizacao 1fn a 4fn.svg]]
+
+> [!tip]- Foco FCC (Discursiva + Objetiva): roteiro de 3 passos para normalizar até 3FN
+> 1. **Tem lista/vários valores numa célula (ex.: telefones ou itens na mesma linha)?** Tire para uma nova tabela com FK da original $\implies$ atingiu **1FN**.
+> 2. **A chave primária é composta $(A, B)$ e existe coluna que depende só de $A$ ou só de $B$?** Separe essa coluna numa tabela própria com PK $A$ (ou $B$) $\implies$ atingiu **2FN**.
+> 3. **Existe coluna não-chave determinando outra não-chave (ex.: `cod_municipio → nome_municipio`)?** Extraia para uma nova tabela (`MUNICIPIO(cod_municipio PK, nome_municipio)`) deixando `cod_municipio` como FK $\implies$ atingiu **3FN**.
+
 
 
 
@@ -705,6 +738,10 @@ As **chaves primárias** das tabelas <font color="#548dd4">Dimensão</font> s�
 > **Passo a passo:** (1) Olhe se alguma dimensão aponta para outra tabela além da fato. Se sim, é floco de neve. (2) Se há mais de uma fato compartilhando dimensões, é constelação. (3) Para desempenho e simplicidade, a resposta da banca é a estrela.
 > **Erro clássico:** dizer que no floco de neve a fato é normalizada, chamar a fato de "desnormalizada" (o PDF diz que não é correto, p. 109) ou afirmar que na constelação as fatos é que são compartilhadas (CESPE, TCE-RJ 2021).
 
+> [!example] 📊 Figura: Esquema Estrela × Floco de Neve × Constelação de Fatos
+> Figura ilustrativa (sem lastro). Contraste visual: Estrela (menos joins, mais rápido), Floco de Neve (dimensões normalizadas, economiza disco) e Constelação (fatos compartilham dimensões conformes, sem ligação direta entre fatos).
+> ![[Grafico - estrela floco de neve e constelacao.svg]]
+
 > [!tip]- Lupa: aditiva × semiaditiva × não aditiva
 > **A ideia:** a pergunta é "somar isso faz sentido?", dimensão por dimensão.
 > **Passo a passo:** some o valor de venda de dois dias: faz sentido, logo é aditiva. Some o estoque de dois produtos no mesmo dia (50 + 30 = 80): faz sentido; some o estoque do mesmo produto em dois dias (50 + 47): não faz, logo é semiaditiva, porque falha no tempo. Some a margem de dois produtos (30% + 25%): não faz em dimensão nenhuma, logo é não aditiva. *(p. 39-40)*
@@ -769,7 +806,11 @@ A pergunta pede que se identifique, entre as opções, o tipo de aplicação que
 > [!tip]- Lupa: qual sentido de drill-across e drill-through usar?
 > **A ideia:** o PDF registra a polêmica; a prova costuma usar o sentido de "navegação".
 > **Passo a passo:** (1) O enunciado fala em pular um nível da mesma hierarquia? Drill-across (sentido de prova; FCC, DPE-SP 2009). (2) Fala em comparar fatos ou data marts diferentes por uma dimensão comum? Drill-across no sentido de Kimball. (3) Fala em sair do resumo para ver os registros de origem, ou recuperar detalhe de outra estrutura? Drill-through (CESPE, TCE-MG 2018). (4) Fala em ir de uma dimensão a outra? Drill-through, no sentido usado em prova. A nota acima já traz esse sentido.
-> **Erro clássico:** responder drill-down quando a questão diz "pular um nível". O drill-down desce a hierarquia passo a passo.
+> **Erro clássico:** responder drill-down quando a questão diz "pular um nível". O drill-down desce a hierarquia passo a passo. Além disso, lembre que **decomposição (*slice/dice*)** cria uma exibição **bidimensional** do cubo.
+
+> [!example] 📊 Figura: Operações no Cubo OLAP (Slice, Dice, Drill-Down, Roll-Up, Pivot) × OLTP
+> Figura ilustrativa (sem lastro). Visualiza as operações do cubo multidimensional e o contraste estrutural OLTP × OLAP.
+> ![[Grafico - cubo olap e oltp.svg]]
 
 
 
@@ -804,6 +845,10 @@ De forma geral, existem muitas formas de classificar os modelos de abordagens em
 - **Isolamento de falhas:** O objetivo principal é que, se uma AZ falhar (devido a desastres naturais, falhas de energia, etc.), as outras AZs na mesma região continuem operando, garantindo a resiliência das aplicações.
 
 Portanto, a afirmação de que uma zona de disponibilidade é composta por um conjunto de datacenters que <font color="#9bbb59">não são compartilhados com outras zonas de disponibilidade</font> está **correta**. O não compartilhamento é fundamental para o isolamento e a alta disponibilidade.
+
+> [!example] 📊 Figura: Cloud Computing — matriz de responsabilidade (IaaS × PaaS × SaaS) e Zonas de Disponibilidade
+> Figura ilustrativa (sem lastro). Destaca a linha divisória do **Sistema Operacional (SO)**: cliente administra SO e VMs = **IaaS**; cliente fica só com Aplicações e Dados = **PaaS**; provedor cuida de tudo = **SaaS**.
+> ![[Grafico - cloud iaas paas saas e az.svg]]
 
 # Bloco D:
 
@@ -914,10 +959,22 @@ O Gartner define Data and Analytics (D&A) como a forma como as organizações ge
 ## - Definições e Funções de Data Warehouse e Data Mart
 - [ ] status [dom:: 2] [peso:: 3]
 
-> [!warning]- Pendência de autoria
-> As capturas trazem Data Lake — conceito vizinho e frequentemente contrastado com Data Warehouse — mas não descrevem Data Warehouse nem Data Mart diretamente. O núcleo do heading (definição e função de DW/DM propriamente ditos) ainda precisa de captura própria.
+- **Data Warehouse (DW — definição clássica de Bill Inmon):** repositório centralizado de dados corporativos para apoio à decisão, definido por **4 características obrigatórias** (decorar para FCC/CEBRASPE):
+  1. **Orientado a assuntos (*subject-oriented*):** organizado por temas de negócio (ex.: arrecadação, contribuinte, fiscalização), não por sistemas operacionais.
+  2. **Integrado (*integrated*):** consolida dados de múltiplas fontes com padrões, códigos e formatos unificados (via ETL).
+  3. **Variante no tempo (*time-variant*):** guarda séries **históricas** longas (anos), sempre associadas a uma dimensão de tempo.
+  4. **Não volátil (*non-volatile*):** dados são **carregados e consultados**, não sobrescritos nem excluídos em operações rotineiras (só carga e leitura).
+- **Data Mart (DM):** subconjunto do Data Warehouse focado em **um único departamento ou área de negócio** (ex.: DM de ICMS, DM de IPVA) — menor custo e implementação mais rápida.
+  - **Abordagem *Top-Down* (Inmon):** constrói primeiro o DW corporativo normalizado (CIF) e dele deriva os Data Marts.
+  - **Abordagem *Bottom-Up* (Kimball):** constrói primeiro os Data Marts dimensionais (com dimensões conformes) que, integrados, formam o DW.
+- **Data Lake** é um repositório centralizado que armazena **todos os tipos de dados** — estruturados, semiestruturados e não estruturados — geralmente em sua forma bruta/original (*schema-on-read*, enquanto o DW usa *schema-on-write*).
 
-**Data Lake** é um repositório centralizado que armazena **todos os tipos de dados** — estruturados, semiestruturados e não estruturados — geralmente em sua forma bruta/original.
+| Critério | Data Warehouse (DW) | Data Mart (DM) | Data Lake |
+| --- | --- | --- | --- |
+| **Escopo** | Corporativo (toda a organização) | Departamental / área específica | Corporativo (dados brutos e variados) |
+| **Tipo de dado** | Estruturado e tratado | Estruturado e tratado | Estruturado, semiestruturado e não estruturado |
+| **Esquema** | *Schema-on-write* (definido antes da carga) | *Schema-on-write* | *Schema-on-read* (definido na leitura/análise) |
+| **Fluxo típico** | ETL | ETL (ou derivado do DW) | ELT |
 
 ⚠️ Não é necessário usar plataformas diferentes para cada tipo de dado — um dos principais benefícios do Data Lake é justamente centralizar volumes variados (logs de servidor, vídeos, CSV, dados de sensores) para processamento e análise posteriores. Tecnologias típicas: Hadoop, Amazon S3, Azure Data Lake.
 
@@ -1134,6 +1191,14 @@ UPDATE produto SET estoque = estoque - 20, valor = valor * 1,2 WHERE codigo = 17
 
 ## - Sublinguagens SQL (DDL, DML, DQL, DCL e DTL)
 - [ ] status [dom:: 2] [peso:: 3]
+
+| Sublinguagem | Significado | Comandos principais | O que faz |
+| --- | --- | --- | --- |
+| **DDL** | *Data Definition Language* | `CREATE`, `ALTER`, `DROP`, `TRUNCATE` | Define e altera a **estrutura** dos objetos (tabelas, views, índices) |
+| **DML** | *Data Manipulation Language* | `INSERT`, `UPDATE`, `DELETE` | Manipula os **dados** (linhas) dentro das tabelas |
+| **DQL** | *Data Query Language* | `SELECT` | Consulta/recupera dados (alguns autores incluem dentro de DML) |
+| **DCL** | *Data Control Language* | `GRANT`, `REVOKE` | Controla **permissões e acesso** de usuários |
+| **DTL / TCL** | *Data/Transaction Control Language* | `BEGIN`, `COMMIT`, `ROLLBACK`, `SAVEPOINT` | Controla **transações** (confirmar ou desfazer blocos de operações) |
 ## - Procedimentos Armazenados (Stored Procedures)
 
 ### SGBD
@@ -1184,6 +1249,22 @@ C)** **Exclusive lock**: um bloqueio exclusivo previne outros usuários de aces
 
 ## SQL: consulta, agregação, junção
 - [ ] status [dom:: 2] [peso:: 3]
+
+- **Tipos de JOIN (junção explícita):**
+  - `INNER JOIN` (ou apenas `JOIN`): retorna **somente** as linhas que têm correspondência nas duas tabelas.
+  - `LEFT [OUTER] JOIN`: retorna **todas** as linhas da tabela à esquerda + correspondências da direita (`NULL` onde não houver par).
+  - `RIGHT [OUTER] JOIN`: retorna **todas** as linhas da tabela à direita + correspondências da esquerda.
+  - `FULL [OUTER] JOIN`: retorna todas as linhas de ambas as tabelas, preenchendo com `NULL` onde faltar par.
+  - `CROSS JOIN`: produto cartesiano (combina cada linha de A com todas de B; sem cláusula `ON`).
+- **Agregação (`GROUP BY`) e Filtragem (`WHERE` × `HAVING`):**
+  - **`WHERE`** filtra **linhas individuais ANTES** do `GROUP BY` — **não** aceita funções de agregação (`SUM`, `COUNT`, `AVG`).
+  - **`HAVING`** filtra **grupos DEPOIS** do `GROUP BY` — aceita funções de agregação (ex.: `HAVING SUM(valor) > 100000`).
+  - **`COUNT(*)` × `COUNT(coluna)`:** `COUNT(*)` conta todas as linhas (inclusive `NULL`); `COUNT(coluna)` ignora os `NULL` daquela coluna.
+  - **Ordem lógica de execução:** `FROM / JOIN` $\to$ `WHERE` $\to$ `GROUP BY` $\to$ `HAVING` $\to$ `SELECT` $\to$ `DISTINCT` $\to$ `ORDER BY` $\to$ `LIMIT`.
+
+> [!example] 📊 Figura: tipos de JOIN (Venn), ordem lógica de execução do SELECT e as 5 sublinguagens SQL
+> Figura ilustrativa (sem lastro). Visualiza exatamente o que cada JOIN retorna e por que `WHERE` e `HAVING` atuam em etapas diferentes do `SELECT`.
+> ![[Grafico - sql joins e ordem execucao.svg]]
 
 
 ## NoSQL

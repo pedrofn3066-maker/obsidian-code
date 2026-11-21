@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 560" width="1020" height="560">
+  <defs>
+    <marker id="arrow-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F172A"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1D4ED8"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#047857"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B45309"/>
+    </marker>
+    <marker id="arrow-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#6D28D9"/>
+    </marker>
+  </defs>
+  <rect width="1020" height="560" rx="12" fill="#F8FAFC"/>
+  <text x="24" y="34" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="700" fill="#0F172A">Curva de Phillips (CP × LP), Expectativas Racionais e Lei de Okun</text>
+  <text x="24" y="54" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#475569">Trade-off no curto prazo, verticalidade no longo prazo (u_N), deslocamento vs. movimento ao longo</text>
+  <rect x="24" y="72" width="480" height="454" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="42" y="98" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#1D4ED8">1. Curva de Phillips: Curto Prazo × Longo Prazo</text>
+  <line x1="84" y1="466" x2="466" y2="466" stroke="#0F172A" stroke-width="2" marker-end="url(#arrow-dark)"/>
+  <line x1="84" y1="466" x2="84" y2="122" stroke="#0F172A" stroke-width="2" marker-end="url(#arrow-dark)"/>
+  <text x="462" y="486" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#0F172A">Desemprego (u)</text>
+  <text x="74" y="130" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#0F172A">Inflação (π)</text>
+  <line x1="264" y1="132" x2="264" y2="466" stroke="#DC2626" stroke-width="2.8"/>
+  <text x="264" y="126" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#DC2626">Phillips LP (Vertical)</text>
+  <text x="264" y="484" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#DC2626">u_N (NAIRU)</text>
+  <path d="M 134 252 Q 210 356 410 412" fill="none" stroke="#1D4ED8" stroke-width="2.8"/>
+  <text x="416" y="416" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#1D4ED8">CP₁ (πᵉ₁)</text>
+  <path d="M 154 162 Q 230 266 430 322" fill="none" stroke="#B45309" stroke-width="2.8" stroke-dasharray="6,4"/>
+  <text x="434" y="326" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.2" font-weight="700" fill="#B45309">CP₂ (πᵉ₂ / ε↑)</text>
+  <circle cx="264" cy="364" r="5" fill="#1D4ED8"/>
+  <text x="274" y="378" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="700" fill="#1D4ED8">A (LP inicial)</text>
+  <circle cx="176" cy="306" r="5" fill="#047857"/>
+  <text x="106" y="304" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="700" fill="#047857">B (DA↑ no CP)</text>
+  <circle cx="264" cy="274" r="5" fill="#DC2626"/>
+  <text x="274" y="270" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="700" fill="#DC2626">C (LP final: só π↑)</text>
+  <path d="M 254 358 Q 214 340 184 314" fill="none" stroke="#047857" stroke-width="2" marker-end="url(#arrow-green)"/>
+  <line x1="340" y1="386" x2="340" y2="306" stroke="#B45309" stroke-width="2.2" marker-end="url(#arrow-amber)"/>
+  <text x="348" y="344" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.2" font-weight="700" fill="#B45309">Deslocamento</text>
+  <text x="348" y="358" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.8" font-weight="600" fill="#B45309">(choque oferta / πᵉ↑)</text>
+  <text x="42" y="512" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.8" font-weight="700" fill="#1D4ED8">Equação com expectativas:  π = πᵉ − β·(u − u_N) + ε   (ε = choque de oferta)</text>
+  <rect x="522" y="72" width="474" height="152" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="540" y="98" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="700" fill="#DC2626">2. Movimento AO LONGO × DESLOCAMENTO (Pegadinha FCC)</text>
+  <rect x="540" y="112" width="212" height="96" rx="8" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.3"/>
+  <text x="646" y="132" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#047857">AO LONGO da Phillips</text>
+  <text x="552" y="154" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#0F172A">• Choques de DEMANDA (DA)</text>
+  <text x="552" y="173" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.8" font-weight="400" fill="#475569">• Política fiscal / monetária</text>
+  <text x="552" y="192" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.8" font-weight="600" fill="#047857">• Trade-off: π↑ com u↓ (CP)</text>
+  <rect x="766" y="112" width="212" height="96" rx="8" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.3"/>
+  <text x="872" y="132" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#B45309">DESLOCA a Phillips</text>
+  <text x="778" y="154" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#0F172A">• Choques de OFERTA (ε)</text>
+  <text x="778" y="173" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.8" font-weight="400" fill="#475569">• Mudança na πᵉ (expectativa)</text>
+  <text x="778" y="192" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.8" font-weight="600" fill="#DC2626">• Choque adverso → estagflação</text>
+  <rect x="522" y="238" width="474" height="176" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="540" y="264" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="700" fill="#6D28D9">3. Expectativas Adaptativas × Racionais (Lucas)</text>
+  <rect x="540" y="278" width="212" height="120" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.3"/>
+  <text x="646" y="298" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#1D4ED8">Adaptativas (Friedman)</text>
+  <text x="552" y="320" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.8" font-weight="400" fill="#0F172A">• Olham inflação passada</text>
+  <text x="552" y="338" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.8" font-weight="600" fill="#1D4ED8">  (πᵉ_t = π_{t−1}).</text>
+  <text x="552" y="360" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.8" font-weight="400" fill="#0F172A">• Política funciona no CP,</text>
+  <text x="552" y="378" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.8" font-weight="700" fill="#0F172A">  mas é NEUTRA no LP.</text>
+  <rect x="766" y="278" width="212" height="120" rx="8" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.3"/>
+  <text x="872" y="298" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#6D28D9">Racionais (Lucas / Sargent)</text>
+  <text x="778" y="320" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.8" font-weight="700" fill="#0F172A">• Usam TODA informação disp.</text>
+  <text x="778" y="340" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.8" font-weight="700" fill="#DC2626">• Política ANTECIPADA é</text>
+  <text x="788" y="356" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.8" font-weight="700" fill="#DC2626">ineficaz NEM NO CP!</text>
+  <text x="778" y="378" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.8" font-weight="600" fill="#6D28D9">• Só SURPRESA move Y real.</text>
+  <rect x="522" y="428" width="474" height="98" rx="8" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.3"/>
+  <text x="540" y="452" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#047857">4. Lei de Okun (Ponte Produto × Desemprego)</text>
+  <text x="540" y="475" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.2" font-weight="400" fill="#0F172A">Relação negativa entre variação do desemprego (Δu) e crescimento do PIB acima</text>
+  <text x="540" y="494" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.2" font-weight="600" fill="#047857">da tendência:  u − u_{−1} = −β · (g_Y − ḡ_Y).  Produto cresce acima do potencial → u cai.</text>
+  <text x="1000" y="548" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-style="italic" fill="#475569">figura ilustrativa (sem lastro de prova) — SEFAZ-RS / FCC</text>
+</svg>

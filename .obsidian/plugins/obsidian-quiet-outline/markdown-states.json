@@ -3,7 +3,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 182.9781309185606
+    "scroll": 181.47609375
   },
   "Painel/Fila de revisão por tópico.md": {
     "expandedKeys": [
@@ -85,7 +85,7 @@
       "item-1-80",
       "item-1-4"
     ],
-    "scroll": 3244.2751348586307,
+    "scroll": 663.4119975145883,
     "cursor": {
       "from": {
         "line": 3471,
@@ -175,7 +175,7 @@
       "item-1-27",
       "item-2-36"
     ],
-    "scroll": 1020.7927327228097
+    "scroll": 242.5809832317073
   },
   "Excalidraw/Direito Tributário/Direito Tributário.md": {
     "expandedKeys": []
@@ -300,7 +300,7 @@
     "scroll": 39.531213191990574
   },
   "MATERIAS/P1 - Estatística.md": {
-    "scroll": 813.0144614361702,
+    "scroll": 1070.292241115196,
     "expandedKeys": [
       "item-1-0",
       "item-1-3",
@@ -344,12 +344,40 @@
   },
   "MATERIAS/P2 - CASP.md": {
     "expandedKeys": [
-      "item-1-87",
-      "item-2-98",
       "item-1-3",
-      "item-2-4"
+      "item-2-4",
+      "item-2-9",
+      "item-2-16",
+      "item-3-17",
+      "item-2-21",
+      "item-2-27",
+      "item-1-29",
+      "item-2-34",
+      "item-2-40",
+      "item-2-44",
+      "item-2-47",
+      "item-2-58",
+      "item-1-65",
+      "item-2-66",
+      "item-2-74",
+      "item-2-78",
+      "item-2-83",
+      "item-1-93",
+      "item-2-96",
+      "item-2-105",
+      "item-2-110"
     ],
-    "scroll": 2154.119097222222
+    "scroll": 2586.46875,
+    "cursor": {
+      "from": {
+        "line": 2595,
+        "ch": 54
+      },
+      "to": {
+        "line": 2595,
+        "ch": 54
+      }
+    }
   },
   "Painel/Plano do dia.md": {
     "expandedKeys": [

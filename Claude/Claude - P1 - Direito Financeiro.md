@@ -8,6 +8,35 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 21/11
+
+> [!question]- 21/11/2026 · P1 - Direito Financeiro · o que é regionalizado no PPA e no PLOA (análise enxuta do lote P5 da /slot S4)
+> **Explicação do Tutor:**
+> Duas peças levam "regionalizado": o ==PPA== (DOM para despesas de capital) e o ==PLOA== (demonstrativo das renúncias). A ==LDO== não tem nada regionalizado: se a alternativa diz "LDO, de forma regionalizada", está errada.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Peça | O que é regionalizado |
+> > | --- | --- |
+> > | PPA (§ 1º) | diretrizes, objetivos e metas (despesas de capital e programas continuados) |
+> > | PLOA (§ 6º) | demonstrativo do efeito de isenções, anistias, remissões, subsídios |
+> > | LDO (§ 2º) | nada: metas e prioridades, orienta a LOA, legislação tributária, fomento |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Financeiro#LOA - Lei Orçamentária Anual (CF/1988 e Lei nº 4.320/1964)]] — `MATERIAS/P1 - Direito Financeiro.md:463` e `:375` · CF/88, art. 165
+
+> [!question]- 21/11/2026 · P1 - Direito Financeiro · DEA paga com dotação específica do orçamento atual (análise enxuta do lote P5 da /slot S4)
+> **Explicação do Tutor:**
+> Despesa de ano fechado que não foi empenhada é ==DEA==: paga-se com ==dotação específica do orçamento atual==, como despesa orçamentária do exercício do pagamento. O crédito do ano velho não reabre. Já empenhada e não paga = restos a pagar, pagamento extraorçamentário.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Restos a pagar | DEA |
+> > | --- | --- | --- |
+> > | empenho no exercício de origem | sim | não (ou anulado) |
+> > | pagamento | extraorçamentário | orçamentário, do exercício atual, dotação específica |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Financeiro#- Despesa de exercícios anteriores]] — `MATERIAS/P1 - Direito Financeiro.md:1131` e `:1143` · Lei 4.320, art. 37 (p. 15-16)
+
 ### 14/11
 
 > [!question]- 14/11/2026 · P1 - Direito Financeiro · dívida consolidada = prazo superior a 12 meses (análise enxuta do lote P18 da /slot S4)
