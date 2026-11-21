@@ -63,7 +63,7 @@ def corta_em(V, path, marcador, extra="\n"):
     path.write_text(t[: i + len(marcador)] + extra, encoding="utf-8")
 
 
-def limpar(V):
+def limpar(V, manter_excalidraw=False):
     esvaziar_pasta(V, "Questoes/Diario")
     esvaziar_pasta(V, "Questoes/Aula")
     esvaziar_pasta(V, "Painel/Dia", manter=("Dia.md",))
@@ -100,6 +100,29 @@ def limpar(V):
     corta_em(V, V / "Detalhes/Análise/Análise.md", "## 4. Painel Vivo (Atualizado Automaticamente)",
              "\n\n*(Clique em 🔬 Atualizar Análises para preencher com os seus dados.)*\n")
 
+    # progresso dos flashcards e pontos fracos da /redacao (desde 19-20/11)
+    est = V / "Detalhes/Anki/estado-flashcards.json"
+    if est.exists():
+        est.write_text('{\n "cards": {}\n}\n', encoding="utf-8")
+        log.append("Flashcards: progresso zerado (os baralhos ficam)")
+    pf = V / "Questoes/Discursivas/Pontos fracos.md"
+    if pf.exists():
+        t = pf.read_text(encoding="utf-8")
+        t = re.sub(r"(\|( --- \|)+\n)(\|[^\n]*\|\n)+", r"\1", t)
+        i = t.find("## Sessões")
+        if i >= 0:
+            t = t[: i + len("## Sessões")] + "\n"
+        pf.write_text(t, encoding="utf-8")
+        log.append("Discursivas/Pontos fracos: zerado")
+
+    if not manter_excalidraw:
+        limpar_mapas(V)
+    else:
+        log.append("Excalidraw: mantido inteiro (--manter-excalidraw)")
+    _resto(V)
+
+
+def limpar_mapas(V):
     # mapas de erro do Excalidraw + callouts/links que apontam para eles
     mapas = [f for f in (V / "Excalidraw").rglob("*.excalidraw.md")
              if f.name.startswith(("Mapa de erros", "Mapa de raciocínio"))]
@@ -129,6 +152,9 @@ def limpar(V):
         if mudou:
             f.write_text("\n".join(out), encoding="utf-8")
     log.append(f"Excalidraw: {len(mapas)} mapas de erro removidos, {tirados} embeds/links tirados")
+
+
+def _resto(V):
 
     # Meta Guruja
     g = V / "SEFAZ RS/Meta Guruja.md"
@@ -166,10 +192,63 @@ def limpar(V):
         log.append(f"{script}: {'ok' if r.returncode == 0 else 'FALHOU ' + r.stderr.strip()[-200:]}")
 
 
+LEIA_ME = """# Como usar este cofre (nexus limpo)
+
+Cópia do cofre de estudo sem as métricas do dono: sem Diario, logs da /aula, cadernos de erro,
+Claude/, Agenda, progresso dos flashcards nem cookie do TEC. Conteúdo, scripts, skills, plugins e
+mapas do Excalidraw vêm junto.
+
+## 1. Abrir no Obsidian
+
+- Descompacte e **mantenha o nome da pasta `nexus`**: os botões dos painéis usam `vault=nexus`.
+- Obsidian → *Abrir pasta como cofre* → `nexus`. Aceite ativar os plugins da comunidade.
+- Dataview: deixe ligado *Enable JavaScript Queries* (os painéis e o `Flashcards.md` dependem disso).
+- Os botões chamam o plugin *Shell commands*, que roda `python3` na pasta do cofre (macOS/Linux).
+
+## 2. Python
+
+Precisa de Python 3.10+. Os scripts de `PY/` usam quase só a biblioteca padrão; para o resto:
+
+    python3 -m pip install -r PY/requirements.txt
+
+(openpyxl para o `/importar-tec`, pymupdf para PDFs, Pillow para imagens, requests para o TEC.)
+
+## 3. Git (para o S1 e o Plano do dia)
+
+O S1 e o Plano do dia leem datas do git. Dentro da pasta do cofre:
+
+    git init && git add -A && git commit -m "início"
+
+## 4. Skills (Claude Code)
+
+As skills estão em `.agents/skills/` (e `.claude/skills` aponta para lá). Abra o Claude Code na
+pasta do cofre e digite `/aula`, `/slot`, `/revisao`, `/caderno` etc. Leia o `CLAUDE.md` antes:
+ele e as skills falam do dono original e do concurso SEFAZ-RS (banca FCC). Adapte nome,
+concurso e datas para você.
+
+## 5. O que esperar no começo
+
+- Painéis e filas aparecem vazios até haver registros seus (cadernos do TEC ou /aula).
+- 🔬 Atualizar Análises dá erro até existir algum log da /aula.
+- Os grifos vermelhos em `MATERIAS/` e os baralhos de `Detalhes/Anki/` vieram dos erros do dono:
+  são conteúdo, pode apagar se quiser começar do zero.
+"""
+
+REQ = "openpyxl\npymupdf\nPillow\nrequests\n"
+
+
+def instrucoes(V):
+    (V / "LEIA-ME (como usar).md").write_text(LEIA_ME, encoding="utf-8")
+    (V / "PY/requirements.txt").write_text(REQ, encoding="utf-8")
+    log.append("LEIA-ME (como usar).md e PY/requirements.txt criados")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--saida", default=str(Path.home() / "Downloads"))
     ap.add_argument("--manter-pasta", action="store_true")
+    ap.add_argument("--manter-excalidraw", action="store_true",
+                    help="não tira os mapas de erro/raciocínio do Excalidraw nem os embeds deles")
     args = ap.parse_args()
 
     saida = Path(args.saida).expanduser().resolve()
@@ -183,7 +262,8 @@ def main():
     cmd = ["rsync", "-a"] + [f"--exclude={e}" for e in EXCLUIR] + [f"{COFRE}/", f"{V}/"]
     subprocess.run(cmd, check=True)
 
-    limpar(V)
+    limpar(V, args.manter_excalidraw)
+    instrucoes(V)
 
     print("Zipando ...")
     zip_final.unlink(missing_ok=True)

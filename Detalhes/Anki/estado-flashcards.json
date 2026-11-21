@@ -706,12 +706,16 @@
   },
   "Contabilidade Avançada e de Custos - Erros de 18 a 20-11.json|Ativo circulante: disponibilidades\nSaldo em banco em liquidação extrajudicial, com liberação depois do fim do exercício seguinte: onde vai?": {
    "n": 0,
-   "p": "2026-11-21",
-   "u": "2026-11-20",
+   "p": "2026-11-22",
+   "u": "2026-11-21",
    "h": [
     [
      "2026-11-20",
      2
+    ],
+    [
+     "2026-11-21",
+     1
     ]
    ]
   },
@@ -734,6 +738,50 @@
     [
      "2026-11-20",
      3
+    ]
+   ]
+  },
+  "Contabilidade Avançada e de Custos - Erros de 18 a 20-11.json|Características de melhoria\n'Usar os mesmos métodos para os mesmos itens, entre períodos ou entre entidades' é comparabilidade ou consistência?": {
+   "n": 1,
+   "p": "2026-11-23",
+   "u": "2026-11-21",
+   "h": [
+    [
+     "2026-11-21",
+     3
+    ]
+   ]
+  },
+  "Contabilidade Avançada e de Custos - Erros de 18 a 20-11.json|Reconhecimento: matching\nA confrontação de receitas e despesas (matching) justifica reconhecer um ativo para diferir um gasto?": {
+   "n": 1,
+   "p": "2026-11-23",
+   "u": "2026-11-21",
+   "h": [
+    [
+     "2026-11-21",
+     3
+    ]
+   ]
+  },
+  "Contabilidade Avançada e de Custos - Erros de 18 a 20-11.json|Risco sacado (forfait / confirming)\nNo risco sacado, como a compradora contabiliza a dívida?": {
+   "n": 0,
+   "p": "2026-11-22",
+   "u": "2026-11-21",
+   "h": [
+    [
+     "2026-11-21",
+     2
+    ]
+   ]
+  },
+  "Contabilidade Avançada e de Custos - Erros de 18 a 20-11.json|Variação cambial (CPC 02)\nDívida de US$ 20.000 registrada a R$ 5,00; no balanço a taxa é R$ 4,80. O que se faz?": {
+   "n": 0,
+   "p": "2026-11-22",
+   "u": "2026-11-21",
+   "h": [
+    [
+     "2026-11-21",
+     2
     ]
    ]
   }
@@ -780,8 +828,8 @@
    "qtd": 5
   },
   "Detalhes/Anki/Contabilidade Avançada e de Custos - Erros de 18 a 20-11.json": {
-   "data": "2026-11-20",
-   "qtd": 15
+   "data": "2026-11-21",
+   "qtd": 4
   }
  },
  "partes": {
