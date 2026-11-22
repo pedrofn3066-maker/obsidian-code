@@ -1,0 +1,31 @@
+{
+ "baralho": "P1 - Micro e Finanças Públicas::Erros e recorrentes",
+ "fonte": "Reorganizado em 22/11/2026 a partir dos baralhos por data (em antigos/) e dos erros recorrentes de Questoes/Aula; tópico = ## da nota, subtópico = ###",
+ "total": 2,
+ "cards": [
+  {
+   "frente": "Custo de oportunidade\nPedro pode estudar, fazer freelance ou dormir. Escolhe estudar. Qual o custo de oportunidade?",
+   "verso": "O benefício da MELHOR alternativa não escolhida, uma só (não a soma das renunciadas).\n(nota:35)",
+   "topico": "Conceitos básicos: Economia, escassez, escolha e custo de oportunidade",
+   "subtopico": "Geral",
+   "heading": "- Conceitos básicos: Economia, escassez, escolha e custo de oportunidade;",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Micro e Finanças Públicas - Erros de 18 a 20-11.json",
+   "id": 1
+  },
+  {
+   "frente": "Elasticidade-renda\nA renda caiu e a fatia do orçamento gasta com X aumentou. X é inferior?",
+   "verso": "Não necessariamente: a fatia sobe sempre que ERD < 1, o que vale também para o bem normal necessário.\nQuem separa normal × inferior é só o SINAL da ERD.\n(nota:255)",
+   "topico": "Elasticidades",
+   "subtopico": "Elasticidade Renda da Demanda",
+   "heading": "Elasticidade Renda da Demanda",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Micro e Finanças Públicas - Erros de 18 a 20-11.json",
+   "id": 2
+  }
+ ]
+}

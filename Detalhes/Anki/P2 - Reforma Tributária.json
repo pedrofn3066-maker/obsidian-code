@@ -1,0 +1,111 @@
+{
+ "baralho": "P2 - Reforma Tributária::Erros e recorrentes",
+ "fonte": "Reorganizado em 22/11/2026 a partir dos baralhos por data (em antigos/) e dos erros recorrentes de Questoes/Aula; tópico = ## da nota, subtópico = ###",
+ "total": 8,
+ "cards": [
+  {
+   "frente": "Repartição: IPI e Imposto Seletivo\nQuanto do IPI e do IS a União entrega aos Estados e ao DF, e por qual critério?",
+   "verso": "10%, proporcional às EXPORTAÇÕES de produtos industrializados. (29% é da CIDE-combustíveis.)\n(nota:746-747)",
+   "topico": "EC nº 132/2023 (geral)",
+   "subtopico": "Repartição das receitas tributárias (arts. 158 a 162)",
+   "heading": "Repartição das receitas tributárias (arts. 158 a 162)",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Reforma Tributária - Erros de 18 a 20-11.json",
+   "id": 1
+  },
+  {
+   "frente": "Recolhimento pelo adquirente (LC 214)\nPara que serve o valor recolhido e para onde vai o excedente?",
+   "verso": "Só paga os débitos ainda não extintos daquelas operações.\nO excedente é transferido ao CONTRIBUINTE (fornecedor) em até 3 dias úteis; não vira crédito de quem pagou.\n3 erros no ponto.\n(P2 - Reforma Tributária.md:1559 · LC 214/2025, art. 36, § 3º)",
+   "topico": "Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)",
+   "subtopico": "Geral",
+   "heading": "Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)",
+   "tags": [
+    "reincidente",
+    "recorrente"
+   ],
+   "origem": "recorrentes 22-11",
+   "id": 2
+  },
+  {
+   "frente": "Recolhimento pelo adquirente (LC 214)\nÉ obrigação? Quem pode optar e como?",
+   "verso": "É FACULDADE (\"pode\"), só do adquirente contribuinte do REGIME REGULAR, quando paga por instrumento que não permite a segregação.\nA opção se exerce exclusivamente pelo próprio recolhimento.\n3 erros no ponto.\n(P2 - Reforma Tributária.md:1559 · LC 214/2025, art. 36, caput e § 1º)",
+   "topico": "Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)",
+   "subtopico": "Geral",
+   "heading": "Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)",
+   "tags": [
+    "reincidente",
+    "recorrente"
+   ],
+   "origem": "recorrentes 22-11",
+   "id": 3
+  },
+  {
+   "frente": "Ressarcimento (LC 214)\nPrazo para apreciar o pedido?",
+   "verso": "Até 30 dias: programas de conformidade que atendam ao art. 40.\nAté 60 dias: demais pedidos que atendam ao art. 40.\nAté 180 dias: demais casos.\n(P2 - Reforma Tributária.md:1603-1607)",
+   "topico": "Ressarcimento: prazos (art. 39, §§ 3º a 11)",
+   "subtopico": "Geral",
+   "heading": "Ressarcimento: prazos (art. 39, §§ 3º a 11)",
+   "tags": [
+    "ilusao",
+    "reincidente",
+    "recorrente"
+   ],
+   "origem": "Erros recorrentes - Ilusões e reincidentes (21-11).json",
+   "id": 4
+  },
+  {
+   "frente": "Crédito de IBS e CBS\nEm quanto tempo se extingue, contado de quando? Pode ser transferido?",
+   "verso": "5 anos, contados do 1º dia do período SEGUINTE ao da apropriação (não da própria apropriação).\nVEDADA a transferência a outra pessoa.\nSó passa à sucessora na fusão, cisão ou incorporação, mantida a data original.\n2 erros no ponto (o último em 22/11).\n(P2 - Reforma Tributária.md:1688 · LC 214/2025, arts. 54 e 55)",
+   "topico": "Não cumulatividade: utilização, prazo e transferência (arts. 53 a 56)",
+   "subtopico": "Geral",
+   "heading": "Não cumulatividade: utilização, prazo e transferência (arts. 53 a 56)",
+   "tags": [
+    "reincidente",
+    "recorrente"
+   ],
+   "origem": "recorrentes 22-11",
+   "id": 5
+  },
+  {
+   "frente": "LC 214 · presunção de omissão de receita\nValores informados por terceiros MAIORES ou MENORES que o declarado?",
+   "verso": "MAIORES: terceiros informam mais do que o contribuinte declarou = receita escondida.\nInformado inferior não gera presunção.\nAtivo oculto (existe e não está na contabilidade) também é omissão.\n2 erros, 1 com certeza.\n(P2 - Reforma Tributária.md:1723 e :1730 · LC 214/2025, art. 335, V e XII)",
+   "topico": "Fiscalização: omissão de receita e presunções (art. 335)",
+   "subtopico": "Geral",
+   "heading": "Fiscalização: omissão de receita e presunções (art. 335)",
+   "tags": [
+    "reincidente",
+    "ilusao",
+    "recorrente"
+   ],
+   "origem": "recorrentes 22-11",
+   "id": 6
+  },
+  {
+   "frente": "ADCT: transição (2026)\nAlíquotas de IBS e CBS em 2026? E em 2027-2028?",
+   "verso": "2026: IBS 0,1% (só estadual) e CBS 0,9%.\n2027-2028: IBS 0,05% estadual + 0,05% municipal.\n(nota:2168 e :2170)",
+   "topico": "ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)",
+   "subtopico": "Geral",
+   "heading": "ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Reforma Tributária - Erros de 18 a 20-11.json",
+   "id": 7
+  },
+  {
+   "frente": "CGIBS · Assessoria de Relações Institucionais\nQuem a dirige e o que ela faz?",
+   "verso": "Dirigida pelo 1º VICE-PRESIDENTE (esfera diversa da do Presidente), subordinada ao Conselho Superior; é o canal de OUVIDORIA e articulação com governadores, prefeitos, Congresso, Judiciário, controle externo e sociedade civil (art. 19).\nIlusão de saber em 10/11.\n(P2 - Reforma Tributária.md:2796)",
+   "topico": "Secretaria-Geral e Assessoria de Relações Institucionais (arts. 18 a 20)",
+   "subtopico": "Geral",
+   "heading": "Secretaria-Geral e Assessoria de Relações Institucionais (arts. 18 a 20)",
+   "tags": [
+    "ilusao",
+    "recorrente"
+   ],
+   "origem": "Erros recorrentes - Ilusões e reincidentes (21-11).json",
+   "id": 8
+  }
+ ]
+}

@@ -66,6 +66,65 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 22/11
+
+> [!calendar]- 📅 22/11/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 22/11 15:43 · Direito Tributário · Treino de fato gerador do ITBI pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — escritura não é fato gerador do ITBI; só o registro no Registro de Imóveis (reincidente)
+> > Um compromisso de compra e venda de imóvel foi quitado e registrado no cartório de títulos e documentos, mas a escritura ainda não foi registrada no Registro de Imóveis. Pelo STF, o ITBI:
+> >
+> > (A) é devido na quitação do compromisso.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">é devido na lavratura da escritura pública.</mark>
+> > (C) é devido no registro em títulos e documentos.
+> > (D) <mark style="background:#affad1">só é devido com o registro da transferência no Registro de Imóveis.</mark>
+> > (E) pode ser cobrado antes, se a lei municipal previr.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A propriedade do imóvel só se transfere com o ==registro no Registro de Imóveis== (CC, art. 1.245), e é aí que nasce o ITBI. A escritura pública (B) é só o título: lavrada e não registrada, ainda não transferiu nada. Compromisso quitado, cessão e registro em títulos e documentos também <span class="g-cond">não configuram fato gerador</span>, e a cobrança antes do registro é inconstitucional (Tema 1.124).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Ato | Fato gerador do ITBI? |
+> > > | --- | --- |
+> > > | compromisso quitado | não |
+> > > | escritura pública lavrada | não |
+> > > | registro em títulos e documentos | não |
+> > > | registro no Registro de Imóveis | sim |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (20/11). A escritura parece o ato definitivo, mas o título só transfere com o registro.
+> >
+> > > [!tip] 💡 Macete
+> > > Quem não registra não é dono, e o ITBI só nasce quando há dono novo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)]]
+> > > **Fonte:** MATERIAS/P2 - Direito Tributário.md:6604-6606 (STF, Tema 1.124)
+>
+> > [!question]- 22/11 15:54 · Direito Tributário · Treino de normas complementares pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — decreto não é norma complementar; práticas reiteradas são (reincidente)
+> > São normas complementares das leis, dos tratados e dos decretos, exceto:
+> >
+> > (A) os atos normativos expedidos pelas autoridades administrativas.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">as práticas reiteradamente observadas pelas autoridades administrativas.</mark>
+> > (C) os convênios entre União, Estados, DF e Municípios.
+> > (D) <mark style="background:#affad1">os decretos do Poder Executivo.</mark>
+> > (E) as decisões de órgão administrativo a que a lei atribua eficácia normativa.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Normas complementares são as que ==complementam== leis, tratados e ==decretos==; logo o decreto é o complementado, não o complemento. A lista tem quatro itens: atos normativos das autoridades, decisões administrativas com eficácia normativa dada por lei, ==práticas reiteradamente observadas== pelas autoridades e convênios entre os entes. A (B) é norma complementar, e quem a segue fica livre de penalidade, juros de mora e correção da base.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (17/11). O próprio caput entrega a resposta: decreto aparece como o que é complementado.
+> >
+> > > [!tip] 💡 Macete
+> > > Lei, tratado e decreto em cima; atos, decisões, práticas e convênios embaixo, completando.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Fontes da legislação tributária (arts. 96 a 100 do CTN)]]
+> > > **Fonte:** MATERIAS/P2 - Direito Tributário.md:1234-1240 (CTN, art. 100)
+
 ### 20/11
 
 > [!calendar]- 📅 20/11/2026 (7 dúvidas · clique para expandir)

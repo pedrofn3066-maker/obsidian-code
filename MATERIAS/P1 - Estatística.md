@@ -1165,7 +1165,7 @@ Variável aleatória **contínua** assume qualquer valor dentro de um intervalo 
 > [!tip]- Normal: combinações lineares e Aproximação da Binomial
 > - **Soma e diferença de Normais independentes:** se $X_1 \sim N(\mu_1, \sigma_1^2)$ e $X_2 \sim N(\mu_2, \sigma_2^2)$ são independentes:
 >   - $X_1 + X_2 \sim N(\mu_1 + \mu_2,\ \sigma_1^2 + \sigma_2^2)$
->   - $X_1 - X_2 \sim N(\mu_1 - \mu_2,\ \sigma_1^2 + \sigma_2^2)$ *(atenção: **soma** as variâncias mesmo na subtração!)*
+>   - $X_1 - X_2 \sim N(\mu_1 - \mu_2,\ \sigma_1^2 + \sigma_2^2)$ *(atenção: **soma** <mark style="background:rgba(255,0,0,0.25)">as variâncias mesmo na subtração</mark>!)*
 >   - Transformação linear: $Y = a X + b \implies Y \sim N(a\mu + b,\ a^2 \sigma^2)$.
 > - **Aproximação da Binomial pela Normal (via TCL):** para $X \sim B(n, p)$ com $n$ grande ($np \ge 5$ e $nq \ge 5$), aproxima-se por:
 >   $$Y \sim N\big(\mu = np,\ \sigma^2 = np(1-p)\big)$$

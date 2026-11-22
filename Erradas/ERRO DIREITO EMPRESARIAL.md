@@ -24,6 +24,64 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 22/11
+
+> [!calendar]- 📅 22/11/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 22/11 12:12 · Direito Empresarial · Treino de inabilitação do falido pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — inabilitação vai da decretação até a sentença de extinção das obrigações, sem prazo fixo (reincidente)
+> > O falido fica inabilitado para exercer qualquer atividade empresarial:
+> >
+> > (A) <mark style="background:#affad1">da decretação da falência até a sentença que extingue suas obrigações.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">por 5 anos contados da sentença de falência.</mark>
+> > (C) só até o encerramento da falência.
+> > (D) do termo legal até a arrecadação dos bens.
+> > (E) pelo prazo que o juiz fixar, até 10 anos.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A inabilitação ==não tem prazo em anos==: começa na <span class="g-prazo">decretação da falência</span> e dura <span class="g-prazo">até a sentença que extingue suas obrigações</span>. Depois disso, o falido pode pedir ao juiz a anotação no registro. Os "5 anos" da (B) não existem no art. 102; o encerramento da falência (C) também não basta, porque o que liberta é a extinção das obrigações.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente: em 18/11 você também marcou um prazo fixo. A banca põe anos para tentar quem não lembra o marco.
+> >
+> > > [!tip] 💡 Macete
+> > > Começa com a decretação e termina com a extinção das obrigações: são marcos, não anos.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Empresarial#Falido e autofalência]]
+> > > **Fonte:** MATERIAS/P1 - Direito Empresarial.md:767 (Lei 11.101/2005, art. 102)
+>
+> > [!question]- 22/11 15:54 · Direito Empresarial · Treino de ineficácia na falência pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — pagar dívida não vencida no termo legal é ineficaz sem prova de fraude; conluio é da revocatória (reincidente)
+> > Dentro do termo legal, o devedor paga uma dívida ainda não vencida a um credor que não sabia da crise. Decretada a falência, esse pagamento:
+> >
+> > (A) é válido, porque o credor estava de boa-fé.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">só pode ser revogado se ficarem provados o conluio e o prejuízo.</mark>
+> > (C) é válido, se feito na forma prevista no contrato.
+> > (D) é nulo de pleno direito, com perdas e danos.
+> > (E) <mark style="background:#affad1">é ineficaz perante a massa, tenha ou não o credor conhecimento da crise.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > São duas portas diferentes. A ==ineficácia objetiva== pega uma lista fechada de atos, entre eles o pagamento de dívida não vencida dentro do termo legal, <span class="g-cond">tenha ou não o contratante conhecimento da crise</span> e haja ou não intenção de fraudar: não se prova nada além do ato e da data. A ==revocatória== (B) é para os demais atos e exige conluio fraudulento e prejuízo efetivo. Boa-fé do credor (A) não salva; e o ato não é nulo (D), só não produz efeito perante a massa.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Art. 129 (ineficácia) | Art. 130 (revocatória) |
+> > > | --- | --- | --- |
+> > > | Atos | lista fechada | qualquer ato |
+> > > | Prova de fraude | não | conluio e prejuízo |
+> > > | Boa-fé do terceiro | irrelevante | afasta |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (18/11). Ato da lista do art. 129 nunca pede prova de fraude.
+> >
+> > > [!tip] 💡 Macete
+> > > Está na lista do 129? Ineficaz e pronto. Fora da lista: revocatória, com conluio e prejuízo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Empresarial#Ineficácia e ação revocatória]]
+> > > **Fonte:** MATERIAS/P1 - Direito Empresarial.md:819-820 (Lei 11.101/2005, arts. 129 e 130)
+
 ### 19/11
 
 > [!calendar]- 📅 19/11/2026 (2 dúvidas · clique para expandir)

@@ -8,6 +8,50 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 22/11
+
+> [!question]- 22/11/2026 · P2 - Legislação Tributária Estadual (RS) · cada isenção tem sua prova; servidor prova com comunicação da repartição (análise enxuta do lote P1 da /slot S4)
+> **Explicação do Tutor:**
+> São três provas no ==§ 1º==: servidor, ==comunicação da repartição== (efetivo exercício); microempresa e microprodutor rural, ==documento do órgão estadual==; Certificado de Regularidade, ==o próprio certificado==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Isenção | Prova (§ 1º) |
+> > | --- | --- |
+> > | servidores (I e VI) | comunicação da repartição: efetivo exercício |
+> > | microempresa e microprodutor rural (XII) | documento do órgão estadual |
+> > | Certificado de Regularidade do ICMS (XVII) | o próprio documento |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.109/85: isenções (art. 3º)]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:10516-10518` (Lei 8.109/85, art. 3º, § 1º, a, b e c)
+
+> [!question]- 22/11/2026 · P2 - Legislação Tributária Estadual (RS) · lançamento improcedente: restituição de ofício em até 60 dias (análise enxuta do lote P3 da /slot S4)
+> **Explicação do Tutor:**
+> Lançamento improcedente em decisão definitiva → o depósito volta ==de ofício==, em até ==60 dias==, com SELIC. Não depende de pedido: a regra de pedido é a da restituição comum de indébito.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: efeitos das decisões, inadimplemento, dívida ativa e parcelamento]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8700` e `:8752` · Lei 6.537/73, art. 69-A
+
+> [!question]- 22/11/2026 · P2 - Legislação Tributária Estadual (RS) · decisão administrativa definitiva fecha a porta da restituição (análise enxuta do lote P4 da /slot S4)
+> **Explicação do Tutor:**
+> Exigência já ==decidida em definitivo na esfera administrativa== → pedido de restituição ==não é admitido==. Não confundir com o lançamento julgado improcedente, em que o depósito volta de ofício em 60 dias.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: consulta, apreensão, restituição e Termo de Conformidade]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9081` e `:9104` · Lei 6.537/73, art. 95
+
+> [!question]- 22/11/2026 · P2 - Legislação Tributária Estadual (RS) · saída isenta ou não tributada omitida: 10 UPF-RS fixos (análise enxuta do lote P4 da /slot S4)
+> **Explicação do Tutor:**
+> Omissão de registro: ==entrada = 5% do valor, mín. 5 UPF-RS==; ==saída não tributada ou isenta = 10 UPF-RS fixos==. O percentual vai para a entrada, porque ali a mercadoria pode estar sem nota.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Omissão de registro | Multa |
+> > | --- | --- |
+> > | documento de entrada | 5% do valor, mín. 5 UPF-RS |
+> > | saída não tributada ou isenta | 10 UPF-RS |
+> > | crédito transferido sem pagamento, com conluio | 120% do crédito, mín. 250 UPF-RS |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7863` · Lei 6.537/73, art. 11, III, "b" e "c"
+
 ### 21/11
 
 > [!question]- 21/11/2026 · P2 - Legislação Tributária Estadual (RS) · regra por trimestres não decorridos; meses só nos itens 1, 2 e 5 do Título VII (análise enxuta do lote P3 da /slot S3)

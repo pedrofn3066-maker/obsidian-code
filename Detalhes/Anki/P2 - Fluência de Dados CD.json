@@ -1,0 +1,32 @@
+{
+ "baralho": "P2 - Fluência de Dados CD::Erros e recorrentes",
+ "fonte": "Reorganizado em 22/11/2026 a partir dos baralhos por data (em antigos/) e dos erros recorrentes de Questoes/Aula; tópico = ## da nota, subtópico = ###",
+ "total": 2,
+ "cards": [
+  {
+   "frente": "Agrupar por similaridade, sem rótulos: K-Means ou KNN?",
+   "verso": "K-MEANS (não supervisionado): exige k prévio, centroide = média, sensível a outliers.\nKNN é CLASSIFICAÇÃO (supervisionado): rotula pelos vizinhos mais próximos.\nIlusão de saber em 13/11.\n(P2 - Fluência de Dados CD.md:599 e 680)",
+   "topico": "Clusterização: K-Means, DBSCAN e SOM",
+   "subtopico": "Geral",
+   "heading": "Clusterização: K-Means, DBSCAN e SOM",
+   "tags": [
+    "ilusao",
+    "recorrente"
+   ],
+   "origem": "Erros recorrentes - Ilusões e reincidentes (21-11).json",
+   "id": 1
+  },
+  {
+   "frente": "Ferramentas de BI\nData Warehouse é ferramenta de dashboard, como o Power BI?",
+   "verso": "Não. DW (e Data Lake) é REPOSITÓRIO; ferramentas de BI e visualização são Power BI, Tableau, Qlik Sense.\n(nota:992 e :1267)",
+   "topico": "Business Intelligence e Analytics",
+   "subtopico": "Geral",
+   "heading": "- Business Intelligence e Analytics",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Fluência de Dados CD - Erros de 18 a 20-11.json",
+   "id": 2
+  }
+ ]
+}

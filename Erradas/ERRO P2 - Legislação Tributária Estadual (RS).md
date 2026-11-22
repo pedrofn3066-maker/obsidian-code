@@ -39,6 +39,120 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 22/11
+
+> [!calendar]- 📅 22/11/2026 (4 dúvidas · clique para expandir)
+> > [!question]- 22/11 05:17 · Legislação Tributária Estadual (RS) · Treino de isenções da Lei 8.109/85 pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — cada isenção tem sua prova; servidor prova com comunicação da repartição
+> > Sobre a prova da isenção das taxas (Lei 8.109/85), julgue:
+> > I. Microempresa e microprodutor rural provam a condição com documento do órgão estadual competente.
+> > II. O detentor do Certificado de Regularidade do ICMS prova a condição com documento do órgão estadual que ateste ser microempresa.
+> > III. O servidor prova com comunicação da repartição de que está no efetivo exercício das funções.
+> > Está correto o que se afirma em:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">I, apenas.</mark>
+> > (B) I e II, apenas.
+> > (C) <mark style="background:#affad1">I e III, apenas.</mark>
+> > (D) II e III, apenas.
+> > (E) I, II e III.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O § 1º do art. 3º dá ==uma prova para cada isenção==: servidor, ==comunicação da repartição== de que está no efetivo exercício (III, certa); microempresa e microprodutor rural, documento do órgão estadual (I, certa); Certificado de Regularidade, ==o próprio certificado== (II, errada). Você acertou o ponto da reincidência (II) e descartou a III, que é a prova dos servidores.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Isenção | Prova (§ 1º) |
+> > > | --- | --- |
+> > > | servidores (I e VI) | comunicação da repartição: efetivo exercício |
+> > > | microempresa e microprodutor rural (XII) | documento do órgão estadual |
+> > > | Certificado de Regularidade do ICMS (XVII) | o próprio documento |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente no tema (19/11, 20/11): a FCC embaralha as provas entre as alíneas do § 1º.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.109/85: isenções (art. 3º)]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:10516-10518` (Lei 8.109/85, art. 3º, § 1º, a, b e c)
+>
+> > [!question]- 22/11 08:16 · LTE-RS · Treino de restituição do depósito (Lei 6.537/73) pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — lançamento improcedente: restituição de ofício em até 60 dias
+> > Julgado improcedente o lançamento em decisão definitiva, o depósito administrativo em dinheiro feito pelo contribuinte será:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">restituído mediante pedido do contribuinte, em até 60 dias</mark>
+> > (B) restituído de ofício, em até 30 dias
+> > (C) <mark style="background:#affad1">restituído de ofício, em até 60 dias</mark>
+> > (D) convertido em crédito fiscal para compensação futura
+> > (E) restituído de ofício, em até 90 dias, sem acréscimos
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Lançamento derrubado em decisão definitiva: o Estado devolve ==sem o contribuinte pedir==, <span class="g-cond">de ofício</span>, em até <span class="g-prazo">60 dias</span>, com SELIC. **(A)** acerta o prazo e troca o gatilho (pedido × de ofício). Reincidente: errou o mesmo ponto em 19/11.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Prazo certo com o gatilho trocado: 'mediante pedido'.
+> >
+> > > [!quote]- 📜 Texto literal — art. 69-A, Lei 6.537/73
+> > > Nos casos de lançamento julgado improcedente em decisão administrativa ou judicial definitiva, o depósito administrativo em dinheiro do valor do crédito tributário questionado ou o pagamento indevido promovido em decorrência desse lançamento, será restituído, de ofício, em até 60 (sessenta) dias
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: efeitos das decisões, inadimplemento, dívida ativa e parcelamento]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8700` e `:8752` · Lei 6.537/73, art. 69-A
+>
+> > [!question]- 22/11 08:47 · LTE-RS · Treino de restituição (Lei 6.537/73) pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — decisão administrativa definitiva fecha a porta da restituição
+> > O pedido de restituição de tributo cuja exigência já foi objeto de **decisão definitiva na esfera administrativa**:
+> >
+> > (A) <mark style="background:#affad1">não será admitido</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">é admitido, no prazo de 5 anos</mark>
+> > (C) é admitido só com depósito prévio
+> > (D) é admitido se a decisão foi favorável ao Fisco
+> > (E) é convertido em consulta
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Se a exigência do tributo já foi discutida e ==decidida em definitivo na via administrativa==, o contribuinte não reabre o assunto por pedido de restituição: o pedido <span class="g-cond">não será admitido</span>. **(B)** traz o prazo geral da repetição de indébito, que não se aplica a esse caso. Reincidente (20/11).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Prazo de 5 anos da restituição comum usado para afastar a vedação.
+> >
+> > > [!quote]- 📜 Texto literal — art. 95, Lei 6.537/73
+> > > Não será admitido pedido de restituição de tributo cuja exigência já tenha sido objeto de decisão definitiva na esfera administrativa.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: consulta, apreensão, restituição e Termo de Conformidade]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9081` e `:9104` · Lei 6.537/73, art. 95
+>
+> > [!question]- 22/11 08:47 · LTE-RS · Treino de multas por omissão de registro (Lei 6.537/73) pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — saída isenta ou não tributada omitida: 10 UPF-RS fixos
+> > A multa por **omitir o registro de documento de saída não tributada ou isenta** é de:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">5% do valor das mercadorias, mínimo de 5 UPF-RS</mark>
+> > (B) 120% do crédito, mínimo de 250 UPF-RS
+> > (C) 20% do valor consignado, mínimo de 10 UPF-RS
+> > (D) 50 UPF-RS por mês ou fração
+> > (E) <mark style="background:#affad1">10 UPF-RS</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Omitir o registro de ==saída== não tributada ou isenta não esconde imposto, então a multa é ==fixa==: <span class="g-num">10 UPF-RS</span>. **(A)** é a multa da omissão de ==entrada== (5% do valor, mín. 5 UPF-RS), a alínea vizinha. Reincidente: mesma troca entrada × saída de 20/11.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Omissão de registro | Multa |
+> > > | --- | --- |
+> > > | documento de entrada | 5% do valor, mín. 5 UPF-RS |
+> > > | saída não tributada ou isenta | 10 UPF-RS |
+> > > | crédito transferido sem pagamento, com conluio | 120% do crédito, mín. 250 UPF-RS |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca põe a multa da entrada na pergunta da saída.
+> >
+> > > [!tip] 💡 Macete
+> > > Entrada pesa no valor (5%); saída isenta é tarifa fixa (10 UPF).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7863` · Lei 6.537/73, art. 11, III, "b" e "c"
+
 ### 21/11
 
 > [!calendar]- 📅 21/11/2026 (10 dúvidas · clique para expandir)

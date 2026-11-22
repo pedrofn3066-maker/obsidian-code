@@ -8,6 +8,34 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 22/11
+
+> [!question]- 22/11/2026 · P2 - Direito Tributário · escritura não é fato gerador do ITBI; só o registro no Registro de Imóveis (reincidente) (análise enxuta do lote P6 da /slot S4)
+> **Explicação do Tutor:**
+> ITBI nasce no ==registro no Registro de Imóveis==, não na escritura, no compromisso nem na quitação.
+> Cobrar antes do registro é inconstitucional (Tema 1.124).
+> Escritura = título; registro = transferência.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ato | Fato gerador do ITBI? |
+> > | --- | --- |
+> > | compromisso quitado | não |
+> > | escritura pública lavrada | não |
+> > | registro em títulos e documentos | não |
+> > | registro no Registro de Imóveis | sim |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)]] — MATERIAS/P2 - Direito Tributário.md:6604-6606 (STF, Tema 1.124)
+
+> [!question]- 22/11/2026 · P2 - Direito Tributário · decreto não é norma complementar; práticas reiteradas são (reincidente) (análise enxuta do lote P6 da /slot S4)
+> **Explicação do Tutor:**
+> Normas complementares (art. 100): ==atos normativos, decisões com eficácia normativa, práticas reiteradas e convênios==.
+> ==Decreto não é==: ele está no caput, como norma complementada.
+> Seguir norma complementar exclui penalidade, juros e correção monetária.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Fontes da legislação tributária (arts. 96 a 100 do CTN)]] — MATERIAS/P2 - Direito Tributário.md:1234-1240 (CTN, art. 100)
+
 ### 20/11
 
 > [!question]- 20/11/2026 · P2 - Direito Tributário · facultativa; LRF só sanciona imposto não instituído (análise enxuta do lote P2 da /slot S3)

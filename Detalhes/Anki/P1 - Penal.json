@@ -1,0 +1,34 @@
+{
+ "baralho": "P1 - Penal::Erros e recorrentes",
+ "fonte": "Reorganizado em 22/11/2026 a partir dos baralhos por data (em antigos/) e dos erros recorrentes de Questoes/Aula; tópico = ## da nota, subtópico = ###",
+ "total": 2,
+ "cards": [
+  {
+   "frente": "Prescrição antes do trânsito em julgado (art. 109)\nRegula-se pela pena aplicada ou pela cominada? E pena máxima de exatos 12 anos?",
+   "verso": "Pelo MÁXIMO da pena privativa de liberdade COMINADA.\nA faixa 'superior a 8 e até 12' INCLUI o 12: pena máxima de 12 anos prescreve em 16.\n2 erros com certeza.\n(P1 - Penal.md:1295-1301 e 1340)",
+   "topico": "Extinção da punibilidade.",
+   "subtopico": "Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)",
+   "heading": "Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)",
+   "tags": [
+    "ilusao",
+    "recorrente"
+   ],
+   "origem": "Erros recorrentes - Ilusões e reincidentes (21-11).json",
+   "id": 1
+  },
+  {
+   "frente": "Prescrição depois do trânsito em julgado\nQue pena entra, que tabela vale e de onde vêm o +1/3 e a metade?",
+   "verso": "Entra a pena APLICADA, na MESMA tabela do art. 109.\n+1/3: só do REINCIDENTE.\nMetade: só pela IDADE (art. 115).\n2 erros, 1 com certeza.\n(CP, arts. 109, 110 e 115)",
+   "topico": "Extinção da punibilidade.",
+   "subtopico": "Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)",
+   "heading": "Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)",
+   "tags": [
+    "reincidente",
+    "ilusao",
+    "recorrente"
+   ],
+   "origem": "recorrentes 22-11",
+   "id": 2
+  }
+ ]
+}

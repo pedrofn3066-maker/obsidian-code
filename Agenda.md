@@ -1,6 +1,6 @@
 ---
 tipo: agenda
-atualizado: 2026-11-21
+atualizado: 2026-11-22
 ---
 
 # Agenda
@@ -544,3 +544,13 @@ dv.table(["Matéria", "Última", "Próxima sessão"], linhas);
 
 > [!info]- Desempenho (21/11, /slot S4 e /aula)
 > **Aula: 6 de 9** (67%): L4 1/3 intermediário, L5 2/3 iniciante, L6 3/3 iniciante, com as Q10–Q15 e Q18 do caderno FCC do Bloco III. Antes, na bateria P5 do /slot S4, a perda como VPD errou de novo (2ª vez desde 14/11). Padrões: **esquecer a perda anterior** no valor contábil (2×, a 2ª com certeza) e negar a reversão (1×, chute). Funcionou: montar a conta do valor contábil antes de olhar as alternativas (3/3 no L6) e a regra "o maior entre líquido de venda e valor em uso", com valor justo bruto e custo de reposição como distratores.
+
+## Contabilidade Avançada (CPC 00: Bases de Mensuração)
+
+**Treinado:** [[P2 - Contabilidade Avançada e de Custos#Capítulo 6: Bases de Mensuração]] (22/11, `/aula`, lotes 1 e 2; antes, /slot S4 P3 e P4) · **Caderno:** [[ERRO CONTABILIDADE AVANÇADA#22/11]] · **Aula:** [[Claude - P2 - Contabilidade Avançada e de Custos]]
+
+> [!todo] Próxima sessão
+> Aquecimento em 23/11 com o **custo corrente** em outro ângulo (caso de reposição × venda: corrente = repor, com custos de transação; justo = vender, sem eles). Em 24/11 voltam valor em uso e custos de transação (passivo: deduzidos). Depois, **`/aula` em [[P2 - Contabilidade Avançada e de Custos#7. Confronto Crítico: CPC 46 × Art. 183 e VRL]]**, ainda sem item. Valor justo volta em 29/11 para confirmar o domínio.
+
+> [!info]- Desempenho (22/11, /aula)
+> **4 de 6**: L1 2/3, L2 2/3, ambos iniciante. Padrões: **troca entre bases** (2×, ambos chute): custo de transação no passivo (deduzido) e custo corrente lido como valor justo (entrada × saída). Funcionou: o quadro de duas perguntas (entrada ou saída? mercado ou entidade?) — o valor justo, errado 4× desde 19/11, saiu certo duas vezes, a segunda com certeza.

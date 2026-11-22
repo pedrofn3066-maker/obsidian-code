@@ -1,0 +1,59 @@
+{
+ "baralho": "P1 - Direito Administrativo::Erros e recorrentes",
+ "fonte": "Reorganizado em 22/11/2026 a partir dos baralhos por data (em antigos/) e dos erros recorrentes de Questoes/Aula; tópico = ## da nota, subtópico = ###",
+ "total": 4,
+ "cards": [
+  {
+   "frente": "LGPD: encarregado\nO encarregado é agente de tratamento? O que o controlador deve fazer quanto a ele?",
+   "verso": "Não: agentes de tratamento são só o controlador e o operador.\nO controlador deve indicá-lo e divulgar sua identidade e contato, preferencialmente no sítio eletrônico.\n(LGPD, arts. 5º, IX, e 41, § 1º; nota:1371 e :1602)",
+   "topico": "LGPD — Agentes de tratamento e responsabilidade (arts. 37 a 45)",
+   "subtopico": "Geral",
+   "heading": "LGPD — Agentes de tratamento e responsabilidade (arts. 37 a 45)",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Direito Administrativo - Erros de 18 a 20-11.json",
+   "id": 1
+  },
+  {
+   "frente": "Lei 14.133 · modo de disputa\nEm técnica e preço, qual modo é vedado? E em menor preço ou maior desconto?",
+   "verso": "Técnica e preço: vedado o modo ABERTO (art. 56, § 2º).\nMenor preço ou maior desconto: vedado o FECHADO ISOLADO (§ 1º).\n5 erros, 1 com certeza.\n(P1 - Direito Administrativo.md:3199)",
+   "topico": "Licitações e Contratos Administrativos (Lei nº 14.133/2021).",
+   "subtopico": "Julgamento, habilitação e encerramento (arts. 55 a 71)",
+   "heading": "Julgamento, habilitação e encerramento (arts. 55 a 71)",
+   "tags": [
+    "ilusao",
+    "reincidente",
+    "recorrente"
+   ],
+   "origem": "Erros recorrentes - Ilusões e reincidentes (21-11).json",
+   "id": 2
+  },
+  {
+   "frente": "Lei 14.133 · prazos mínimos de propostas\nServiço por menor preço ou maior desconto: quantos dias úteis no comum e no especial?",
+   "verso": "Comum: 10 dias úteis.\nEspecial: 25 dias úteis.\nVocê já foi para 35 e para 10: o par é 10/25.\n4 erros no ponto.\n(P1 - Direito Administrativo.md:3306-3307 · Lei 14.133/2021, art. 55, II, a e b)",
+   "topico": "Licitações e Contratos Administrativos (Lei nº 14.133/2021).",
+   "subtopico": "Julgamento, habilitação e encerramento (arts. 55 a 71)",
+   "heading": "Julgamento, habilitação e encerramento (arts. 55 a 71)",
+   "tags": [
+    "reincidente",
+    "recorrente"
+   ],
+   "origem": "recorrentes 22-11",
+   "id": 3
+  },
+  {
+   "frente": "Lei 8.112 · licença para mandato classista\nConta como efetivo exercício?",
+   "verso": "Sim, EXCETO para promoção por merecimento (art. 102, VIII, c).\nLicença sem remuneração, duração do mandato, renovável na reeleição (art. 92).\nIlusão de saber em 09/11.\n(P1 - Direito Administrativo.md:5470)",
+   "topico": "Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112/1990).",
+   "subtopico": "Licenças (arts. 81 a 92 e 102)",
+   "heading": "Licenças (arts. 81 a 92 e 102)",
+   "tags": [
+    "ilusao",
+    "recorrente"
+   ],
+   "origem": "Erros recorrentes - Ilusões e reincidentes (21-11).json",
+   "id": 4
+  }
+ ]
+}

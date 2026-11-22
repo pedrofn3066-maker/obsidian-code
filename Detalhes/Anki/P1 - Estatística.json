@@ -1,0 +1,129 @@
+{
+ "baralho": "P1 - Estatística::Erros e recorrentes",
+ "fonte": "Reorganizado em 22/11/2026 a partir dos baralhos por data (em antigos/) e dos erros recorrentes de Questoes/Aula; tópico = ## da nota, subtópico = ###",
+ "total": 10,
+ "cards": [
+  {
+   "frente": "Estatística × parâmetro\nA média de 200 notas fiscais sorteadas é estatística ou parâmetro?",
+   "verso": "Estatística: medida da AMOSTRA. Parâmetro é medida da população.\n(nota:53-54)",
+   "topico": "Bloco A: Estatística Descritiva",
+   "subtopico": "Geral",
+   "heading": "Bloco A: Estatística Descritiva",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Estatística - Erros de 18 a 20-11.json",
+   "id": 1
+  },
+  {
+   "frente": "Excludentes × independentes\nA e B mutuamente excludentes, com P(A) > 0 e P(B) > 0. Podem ser independentes?",
+   "verso": "NUNCA. São DEPENDENTES: se A ocorre, B fica impossível: P(B|A) = 0 ≠ P(B).\nMacete: excludente = se um acontece, o outro morre.\n(P1 - Estatística.md:831-834)",
+   "topico": "Eventos Independentes e Eventos Mutuamente Excludentes",
+   "subtopico": "Geral",
+   "heading": "Eventos Independentes e Eventos Mutuamente Excludentes",
+   "tags": [
+    "reincidente",
+    "recorrente"
+   ],
+   "origem": "Erros recorrentes - Ilusões e reincidentes (21-11).json",
+   "id": 2
+  },
+  {
+   "frente": "Excludentes × independentes\nA e B são mutuamente excludentes, com P(A) e P(B) > 0. São independentes?",
+   "verso": "Não: são DEPENDENTES. Se A ocorre, P(B | A) = 0 ≠ P(B).\nSó convivem os dois rótulos se um dos eventos tiver probabilidade zero.\n(nota:831 e :834)",
+   "topico": "Eventos Independentes e Eventos Mutuamente Excludentes",
+   "subtopico": "Geral",
+   "heading": "Eventos Independentes e Eventos Mutuamente Excludentes",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Estatística - Erros de 18 a 20-11.json",
+   "id": 3
+  },
+  {
+   "frente": "Leis de De Morgan\n'Nem A nem B' × 'não ocorrem ambos'?",
+   "verso": "Nem A nem B = 1 − P(A ∪ B).\nNão ocorrem ambos = 1 − P(A ∩ B).\n(P1 - Estatística.md:859-861)",
+   "topico": "Probabilidade do Evento Complementar",
+   "subtopico": "Geral",
+   "heading": "Probabilidade do Evento Complementar",
+   "tags": [
+    "reincidente",
+    "recorrente"
+   ],
+   "origem": "Erros recorrentes - Ilusões e reincidentes (21-11).json",
+   "id": 4
+  },
+  {
+   "frente": "Complementares\n'A e B não ocorrem ambos' × 'nem A nem B': qual a conta de cada um?",
+   "verso": "Não ocorrem ambos = 1 − P(A∩B).\nNem A nem B = 1 − P(A∪B).\n(nota:851-862)",
+   "topico": "Probabilidade do Evento Complementar",
+   "subtopico": "Geral",
+   "heading": "Probabilidade do Evento Complementar",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Estatística - Erros de 18 a 20-11.json",
+   "id": 5
+  },
+  {
+   "frente": "Complementares (cálculo)\nP(A) = 0,5, P(B) = 0,4, P(A∩B) = 0,2. Quanto vale 'não ocorrem ambos' e 'nem A nem B'?",
+   "verso": "Não ambos = 1 − 0,2 = 0,8.\nNem A nem B = 1 − (0,5 + 0,4 − 0,2) = 0,3.\n(nota:857-862)",
+   "topico": "Probabilidade do Evento Complementar",
+   "subtopico": "Geral",
+   "heading": "Probabilidade do Evento Complementar",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Estatística - Erros de 18 a 20-11.json",
+   "id": 6
+  },
+  {
+   "frente": "Independentes: nenhum e pelo menos um\nA e B independentes, P(A) = 0,4 e P(B) = 0,5. P(nenhum) e P(pelo menos um)?",
+   "verso": "Nenhum = 0,6 × 0,5 = 0,30; pelo menos um = 0,70.\n1 − P(A) − P(B) só vale para excludentes.\n(nota:797, :819 e :856)",
+   "topico": "Probabilidade do Evento Complementar",
+   "subtopico": "Geral",
+   "heading": "Probabilidade do Evento Complementar",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Estatística - Erros de 18 a 20-11.json",
+   "id": 7
+  },
+  {
+   "frente": "Probabilidade por combinatória\nUrna com 4 brancas e 2 pretas; tiram-se 2 de uma vez. P(duas brancas)?",
+   "verso": "C(4,2) / C(6,2) = 6/15 = 2/5. Numerador e denominador contados do mesmo jeito (sem ordem).\n(nota:906)",
+   "topico": "Cálculo de Probabilidades Usando Análise Combinatória",
+   "subtopico": "Geral",
+   "heading": "Cálculo de Probabilidades Usando Análise Combinatória",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Estatística - Erros de 18 a 20-11.json",
+   "id": 8
+  },
+  {
+   "frente": "Axiomas de Kolmogorov\nP(A) = 0 implica A = ∅? E se A ⊆ B?",
+   "verso": "Não: evento impossível tem P = 0, mas P = 0 não prova que é vazio (ponto exato numa contínua).\nSe A ⊆ B, P(A) ≤ P(B) (monotonicidade).\n(nota:725 e :729)",
+   "topico": "Cálculo de Probabilidade a Partir de Áreas",
+   "subtopico": "Geral",
+   "heading": "Cálculo de Probabilidade a Partir de Áreas",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Estatística - Erros de 18 a 20-11.json",
+   "id": 9
+  },
+  {
+   "frente": "Normal: combinação linear\nX₁ ~ N(10; 9) e X₂ ~ N(4; 16), independentes. Distribuição de X₁ − X₂?",
+   "verso": "N(6; 25). A média segue o sinal; as variâncias SOMAM mesmo na subtração (o −1 sai ao quadrado).\n(nota:1071)",
+   "topico": "Distribuições Contínuas",
+   "subtopico": "Geral",
+   "heading": "Distribuições Contínuas",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Estatística - Erros de 18 a 20-11.json",
+   "id": 10
+  }
+ ]
+}

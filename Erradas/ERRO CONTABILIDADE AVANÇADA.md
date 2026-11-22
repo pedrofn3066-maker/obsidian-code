@@ -32,6 +32,226 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 22/11
+
+> [!calendar]- 📅 22/11/2026 (7 dúvidas · clique para expandir)
+> > [!question]- 22/11 05:17 · Contabilidade Avançada · Treino de covenant e waiver no BP pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — waiver obtido até a data do balanço, com carência de 12 meses ou mais, mantém no não circulante
+> > Balanço em 31/12/X1. Em novembro de X1 a companhia violou cláusula de empréstimo de longo prazo, tornando-o exigível. Em 15/12/X1 o credor concordou formalmente com uma carência que vence em 30/06/X3. Em 31/12/X1 o empréstimo é:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">circulante, porque o covenant foi violado antes da data do balanço.</mark>
+> > (B) <mark style="background:#affad1">não circulante, porque a carência foi concedida até a data do balanço e vence mais de 12 meses depois dela.</mark>
+> > (C) circulante, porque a carência só vale se concedida antes da violação.
+> > (D) não circulante só se a carência for confirmada até a emissão das demonstrações.
+> > (E) dividido entre circulante e não circulante, pela metade.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O que decide é **quando** o credor concedeu a carência, não quando o covenant foi violado. Violação sozinha joga a dívida no circulante (item 74); mas, se o credor concordou <span class="g-prazo">até a data do balanço</span> com carência que termina <span class="g-num">pelo menos 12 meses</span> depois dela, a dívida ==fica no não circulante== (item 75). Aqui: carência em 15/12/X1, vencendo em 30/06/X3 (18 meses). **(A)** parou no item 74 e esqueceu a exceção.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação em 31/12 | Classificação |
+> > > | --- | --- |
+> > > | covenant violado, sem waiver | circulante |
+> > > | waiver até 31/12, carência ≥ 12 meses | não circulante |
+> > > | waiver depois de 31/12, antes da emissão | circulante |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente pelo outro lado: antes você salvava o waiver tardio; agora negou o waiver tempestivo. A régua é uma só: a data do balanço.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#4. Regras Específicas do Balanço Patrimonial (itens 54 a 80A)]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6063-6064` (CPC 26, itens 74 e 75)
+>
+> > [!question]- 22/11 08:16 · Contabilidade Avançada · Treino de variação cambial passiva pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — real desvalorizado aumenta a dívida em dólar: despesa financeira
+> > A empresa tem um empréstimo em dólar. No fechamento, o real se **desvalorizou** frente ao dólar. O registro correto é:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">receita financeira, pois a dívida em reais diminui</mark>
+> > (B) ajuste em outros resultados abrangentes, sem passar pelo resultado
+> > (C) nenhum registro até a liquidação da dívida
+> > (D) <mark style="background:#affad1">despesa financeira, pois a dívida em reais aumenta</mark>
+> > (E) despesa financeira, mantida a dívida pela taxa da contratação
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Real desvalorizado = ==dólar mais caro==: cada dólar devido custa mais reais, então a ==dívida em reais aumenta== e a diferença é <span class="g-cond">despesa financeira</span> (D Despesa com variação cambial passiva / C Empréstimos). **(A)** é o caso inverso (real valorizado). A dívida é atualizada pela taxa ==da data do balanço==, não da contratação. Reincidente (17/11).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Câmbio no fechamento | Dívida em reais | Resultado |
+> > > | --- | --- | --- |
+> > > | real desvaloriza (dólar sobe) | aumenta | despesa financeira |
+> > > | real valoriza (dólar cai) | diminui | receita financeira |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > 'Desvalorização do real' soa como perda do ativo; na dívida, o que importa é quantos reais o dólar custa.
+> >
+> > > [!tip] 💡 Macete
+> > > Devo em dólar e o dólar subiu: devo mais.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Variações Cambiais em Moeda Estrangeira (CPC 02)]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3104` · Lei 6.404/76, art. 184, II
+>
+> > [!question]- 22/11 08:16 · Contabilidade Avançada · Treino de bases de mensuração pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — valor justo é valor de saída visto pelo mercado
+> > Pela Estrutura Conceitual, o **valor justo**:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">reflete premissas próprias da entidade e é um valor de entrada</mark>
+> > (B) <mark style="background:#affad1">é um valor de saída, visto pelos participantes do mercado, sem custos de transação</mark>
+> > (C) inclui os custos de transação da aquisição
+> > (D) inclui o valor presente dos custos de transação esperados na alienação
+> > (E) equivale ao custo corrente de reposição
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Valor justo é o ==preço de saída== (vender o ativo, transferir o passivo) pela ótica dos ==participantes do mercado==, não da entidade, e ==sem custos de transação==. **(A)** troca os dois eixos: premissa própria é do valor em uso, e valor de entrada é do custo histórico e do custo corrente. **(D)** descreve o valor em uso. Reincidente (20/11).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Base | Perspectiva | Fluxo |
+> > > | --- | --- | --- |
+> > > | custo histórico / corrente | transação | entrada |
+> > > | valor justo | mercado | saída |
+> > > | valor em uso | entidade | saída |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Premissas próprias da entidade = valor em uso, não valor justo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Capítulo 6: Bases de Mensuração]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:432` e `:437` · Estrutura Conceitual, itens 6.12–6.19
+>
+> > [!question]- 22/11 08:47 · Contabilidade Avançada · Treino de reversão de impairment pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — reversão vai até o valor que o ativo teria sem a perda, não até o recuperável
+> > Imobilizado com valor contábil atual de 300, depois de uma perda de 100 reconhecida antes. Sem aquela perda, o valor contábil depreciado seria hoje 360. O valor recuperável atual é 400. A reversão máxima é:
+> >
+> > (A) 100
+> > (B) <mark style="background:#affad1">60</mark>
+> > (C) 40
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">0</mark>
+> > (E) 160
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Com o recuperável (400) acima do contábil (300) e perda anterior, ==cabe reversão==, mas só até o teto: o ==menor== entre a perda já reconhecida (300 + 100 = 400) e o ==valor que o ativo teria sem a perda== (<span class="g-num">360</span>). Teto 360 → reversão de 360 − 300 = <span class="g-num">60</span>. **(D)** nega a reversão, que é justamente o caso dela; **(A)** reverte a perda inteira e passa do custo depreciado. Reincidente (19/11).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Limite | Saldo máximo |
+> > > | --- | --- |
+> > > | perda já reconhecida | 300 + 100 = 400 |
+> > > | contábil sem a perda | 360 |
+> > > | vale o menor | 360 → reversão de 60 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Achar que recuperável acima do contábil encerra o teste sem reversão.
+> >
+> > > [!tip] 💡 Macete
+> > > A reversão nunca leva o ativo acima do que ele valeria se a perda não tivesse existido.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#2.3. Roteiro de Cálculo e Reconhecimento da Perda]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2315` e `:2341-2343` · CPC 01
+>
+> > [!question]- 22/11 08:47 · Contabilidade Avançada · Treino de bases de mensuração pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — premissa própria da entidade é valor em uso, não valor justo
+> > A base de mensuração de **saída** que usa premissas **específicas da entidade**, e não as dos participantes do mercado, é:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">o valor justo</mark>
+> > (B) o custo histórico
+> > (C) o custo corrente
+> > (D) <mark style="background:#affad1">o valor em uso</mark>
+> > (E) o valor justo líquido de despesas de venda
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > **Ilusão de saber:** você tinha certeza, e a regra é outra. As duas bases de saída se separam pela ==perspectiva==: o ==valor justo== olha para os ==participantes do mercado==; o ==valor em uso== olha para a ==entidade== (premissas próprias, fluxos que ela espera obter). **(A)** é exatamente a troca que a pergunta descreve. Terceira vez no mesmo ponto (20/11, P3 e agora).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Base | Perspectiva | Fluxo |
+> > > | --- | --- | --- |
+> > > | custo histórico / corrente | transação | entrada |
+> > > | valor justo | mercado | saída |
+> > > | valor em uso | entidade | saída |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Saída + premissa própria = valor em uso; saída + mercado = valor justo.
+> >
+> > > [!tip] 💡 Macete
+> > > Justo é do mercado; uso é meu.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Capítulo 6: Bases de Mensuração]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:432-433` e `:437` · Estrutura Conceitual, itens 6.12–6.20
+>
+> > [!question]- 22/11 11:20 · Contabilidade Avançada · Treino de Bases de mensuração: custos de transação no custo histórico do passivo pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — Descartou a afirmativa I (no custo histórico do passivo, os custos de transação são deduzidos do valor recebido), que é verdadeira.
+> > Sobre os custos de transação nas bases de mensuração, considere: I. No custo histórico de um passivo, eles são deduzidos do valor recebido. II. O valor justo não é aumentado pelos custos de transação incorridos na aquisição do ativo. III. O valor em uso inclui o valor presente dos custos de transação que a entidade espera ter na alienação final. Está **correto** o que se afirma em:
+> >
+> > (A) I, apenas
+> > (B) II, apenas
+> > (C) I e II, apenas
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">II e III, apenas</mark>
+> > (E) <mark style="background:#affad1">I, II e III</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > As três são verdadeiras: **(E)**. No ==custo histórico==, os custos de transação <span class="g-cond">somam no ativo</span> e <span class="g-cond">saem do passivo</span> (I); o ==valor justo== não leva custo de transação (II); o ==valor em uso== inclui o valor presente dos custos esperados na alienação (III). **(D)** descarta a I, que é verdadeira.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Base | Custos de transação |
+> > > | --- | --- |
+> > > | Custo histórico | somam no ativo; deduzidos do passivo |
+> > > | Valor justo | não entram |
+> > > | Valor em uso/cumprimento | não inclui os da aquisição; inclui o VP dos da alienação/cumprimento |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC testa o espelho ativo × passivo: no passivo o custo de transação reduz o valor inicial (você recebe 100, paga 3 de custo, o passivo nasce por 97).
+> >
+> > > [!tip] 💡 Macete
+> > > Custo histórico = o que saiu ou entrou de caixa de verdade: ativo + custos; passivo − custos.
+> >
+> > > [!quote]- 📜 Texto literal — CPC 00 (R2), custo histórico (nota, linha 430)
+> > > Custos de transação: **adicionados** ao custo do ativo; **deduzidos** do passivo inicial.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Capítulo 6: Bases de Mensuração]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:430` · CPC 00 (R2) (pdf-md 22, p. 66–70)
+>
+> > [!question]- 22/11 11:27 · Contabilidade Avançada · Treino de Bases de mensuração: custo corrente × valor justo pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — Trocou custo corrente (entrada: quanto custaria repor hoje, com custos de transação) pela definição de valor justo (saída: preço de venda entre participantes do mercado).
+> > O **custo corrente** de um ativo corresponde:
+> >
+> > (A) <mark style="background:#affad1">ao custo de um ativo equivalente na data de mensuração, incluindo a contraprestação que seria paga e os custos de transação incorridos nessa data</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">ao preço que seria recebido na venda do ativo, em transação não forçada entre participantes do mercado</mark>
+> > (C) ao valor presente dos fluxos de caixa que a entidade espera obter com o uso e a alienação do ativo
+> > (D) à contraprestação paga na data da transação original, ajustada por depreciação e impairment
+> > (E) ao custo de um ativo equivalente na data de mensuração, excluídos os custos de transação
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > **(A)**. O ==custo corrente== é valor de <span class="g-cond">entrada</span>: quanto custaria repor hoje um ativo equivalente, <span class="g-cond">mais os custos de transação</span> dessa data. **(B)** é a definição de ==valor justo== (saída), **(C)** é valor em uso, **(D)** é custo histórico e **(E)** tira os custos de transação, que no custo corrente entram.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Base | Entrada/saída | Custos de transação |
+> > > | --- | --- | --- |
+> > > | Custo histórico | entrada (passado) | somam no ativo; deduzidos do passivo |
+> > > | Custo corrente | entrada (hoje) | somam no ativo; deduzidos do passivo |
+> > > | Valor justo | saída (mercado) | não entram |
+> > > | Valor em uso | saída (entidade) | inclui os da alienação |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Valor atual" engloba valor justo, valor em uso e custo corrente; a FCC põe a definição de valor justo no lugar do custo corrente.
+> >
+> > > [!tip] 💡 Macete
+> > > Corrente = repor (comprar de novo hoje). Justo = vender.
+> >
+> > > [!quote]- 📜 Texto literal — CPC 00 (R2), custo corrente
+> > > O custo corrente de ativo é o custo de ativo equivalente na data de mensuração, compreendendo a contraprestação que seria paga na data de mensuração mais os custos de transação que seriam incorridos nessa data.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Capítulo 6: Bases de Mensuração]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:434` · CPC 00 (R2) (pdf-md 22:735, p. 69–70)
+
 ### 21/11
 
 > [!calendar]- 📅 21/11/2026 (4 dúvidas · clique para expandir)

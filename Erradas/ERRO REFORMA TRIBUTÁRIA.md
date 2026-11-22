@@ -46,6 +46,33 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 22/11
+
+> [!calendar]- 📅 22/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 22/11 15:54 · Reforma Tributária · Treino de prazo e transferência do crédito pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — crédito de IBS/CBS: 5 anos do 1º dia do período seguinte à apropriação e intransferível (reincidente)
+> > O direito de utilizar crédito de IBS e CBS:
+> >
+> > (A) extingue-se em 10 anos.
+> > (B) pode ser transferido a terceiros, com autorização do Comitê Gestor.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">extingue-se em 5 anos contados da apropriação e pode ser transferido.</mark>
+> > (D) perde-se na incorporação da empresa.
+> > (E) <mark style="background:#affad1">extingue-se em 5 anos contados do 1º dia do período seguinte ao da apropriação, vedada a transferência a outra pessoa.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O crédito tem prazo e dono. ==Prazo==: 5 anos, contados <span class="g-prazo">do 1º dia do período subsequente</span> ao da apropriação (não da própria apropriação). ==Dono==: é <span class="g-cond">vedada a transferência</span> a outra pessoa. A única passagem admitida é na fusão, cisão ou incorporação, para a sucessora, mantida a data original. A (C) erra duas vezes: o marco do prazo e a transferência.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (15/11). A banca muda o marco do prazo e libera a transferência na mesma alternativa.
+> >
+> > > [!tip] 💡 Macete
+> > > Cinco anos a partir do mês seguinte, e o crédito não sai da empresa (só vai junto na sucessão).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Não cumulatividade: utilização, prazo e transferência (arts. 53 a 56)]]
+> > > **Fonte:** MATERIAS/P2 - Reforma Tributária.md:1688 (LC 214/2025, arts. 54 e 55)
+
 ### 18/11
 
 > [!calendar]- 📅 18/11/2026 (2 dúvidas · clique para expandir)

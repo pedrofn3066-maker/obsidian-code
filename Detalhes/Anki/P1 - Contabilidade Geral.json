@@ -1,0 +1,21 @@
+{
+ "baralho": "P1 - Contabilidade Geral::Erros e recorrentes",
+ "fonte": "Reorganizado em 22/11/2026 a partir dos baralhos por data (em antigos/) e dos erros recorrentes de Questoes/Aula; tópico = ## da nota, subtópico = ###",
+ "total": 1,
+ "cards": [
+  {
+   "frente": "DMPL\nConstituir reserva de lucros altera o total do PL? E reserva de capital?",
+   "verso": "Reserva de LUCROS: NÃO altera o total (só move de conta, sai de lucros acumulados).\nReserva de CAPITAL: ALTERA (entra recurso de fora do resultado).\nTambém alteram: dividendos, aumento de capital com recursos novos, ações em tesouraria.\n5 erros, 2 com certeza.\n(P1 - Contabilidade Geral.md:170)",
+   "topico": "DFC, DMPL e DVA",
+   "subtopico": "DMPL",
+   "heading": "DMPL",
+   "tags": [
+    "ilusao",
+    "reincidente",
+    "recorrente"
+   ],
+   "origem": "Erros recorrentes - Ilusões e reincidentes (21-11).json",
+   "id": 1
+  }
+ ]
+}

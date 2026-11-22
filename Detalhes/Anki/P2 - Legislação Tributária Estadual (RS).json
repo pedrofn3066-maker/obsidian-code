@@ -1,0 +1,2029 @@
+{
+ "baralho": "P2 - Legislação Tributária Estadual (RS)::Erros e recorrentes",
+ "fonte": "Reorganizado em 22/11/2026 a partir dos baralhos por data (em antigos/) e dos erros recorrentes de Questoes/Aula; tópico = ## da nota, subtópico = ###",
+ "total": 143,
+ "cards": [
+  {
+   "frente": "LC 192/2022, art. 6º, § 2º\nIncentivos nos combustíveis de incidência única (inclusive isentas) são concedidos como?",
+   "verso": "Nos termos da LC 24/75 (convênio no CONFAZ).\nO quórum próprio da LC 192 é do convênio das alíquotas.\n(nota:443 e :454)",
+   "topico": "ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)",
+   "subtopico": "Geral",
+   "heading": "- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Legislação Tributária Estadual (RS) - Erros de 18 a 20-11.json",
+   "id": 1
+  },
+  {
+   "frente": "ICMS monofásico de combustíveis (LC 192)\nNos derivados de petróleo, a quem cabe o imposto? Vale a não incidência nas remessas interestaduais?",
+   "verso": "Derivados de petróleo: o ICMS monofásico cabe INTEIRO ao Estado do consumo.\nNa incidência única NÃO se aplica a não incidência da CF nas remessas interestaduais de combustíveis (é por isso que o imposto pode ir ao Estado de consumo).\n3 erros no ponto.\n(SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:395-402 · LC 192/2022, art. 3º)",
+   "topico": "ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)",
+   "subtopico": "Geral",
+   "heading": "- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)",
+   "tags": [
+    "reincidente",
+    "recorrente"
+   ],
+   "origem": "recorrentes 22-11",
+   "id": 2
+  },
+  {
+   "frente": "Lei 8.820/89, art. 53\nQual a posição do CTN em relação à lei do ICMS gaúcho?",
+   "verso": "O CTN aplica-se só SUPLETIVA OU SUBSIDIARIAMENTE; a Lei 8.820/89 (e a 6.537/73 no procedimento) é que regula.\n(nota:489 e :542)",
+   "topico": "Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura",
+   "subtopico": "Geral",
+   "heading": "- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Legislação Tributária Estadual (RS) - Erros de 18 a 20-11.json",
+   "id": 3
+  },
+  {
+   "frente": "RICMS, art. 1º, XXI, NOTA 02\nCalçadista remete amostra ao representante: o que é mostruário?",
+   "verso": "Um pé de cada modelo: em produto de várias unidades, só é mostruário com UMA unidade das partes.\n(nota:669-671)",
+   "topico": "Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura",
+   "subtopico": "Geral",
+   "heading": "- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Legislação Tributária Estadual (RS) - Erros de 18 a 20-11.json",
+   "id": 4
+  },
+  {
+   "frente": "ICMS · transporte\nQuando ocorre o fato gerador na prestação de serviço de transporte interestadual e intermunicipal?",
+   "verso": "No INÍCIO da prestação (não na entrega, não na contratação).\n5 erros, 1 com certeza.\n(SEFAZ RS/P2 - LTE (RS).md:919)",
+   "topico": "Obrigação principal: fato gerador, momento e local da operação e da prestação",
+   "subtopico": "Geral",
+   "heading": "- Obrigação principal: fato gerador, momento e local da operação e da prestação",
+   "tags": [
+    "ilusao",
+    "reincidente",
+    "recorrente"
+   ],
+   "origem": "Erros recorrentes - Ilusões e reincidentes (21-11).json",
+   "id": 5
+  },
+  {
+   "frente": "Lei 8.820/89, art. 16\nImposto destacado a maior em documento idôneo dá crédito? Veículo de transporte pessoal?",
+   "verso": "Destacado a maior: não dá crédito, mesmo com documento idôneo.\nVeículo de transporte pessoal: presume-se alheio à atividade (salvo prova em contrário).\n(nota:2332 e :2441)",
+   "topico": "Obrigação principal: crédito fiscal",
+   "subtopico": "Geral",
+   "heading": "- Obrigação principal: crédito fiscal",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Legislação Tributária Estadual (RS) - Erros de 18 a 20-11.json",
+   "id": 6
+  },
+  {
+   "frente": "Lei 8.820/89, art. 15, § 8º\nCrédito de bem do ativo permanente que entra em março: como se apropria?",
+   "verso": "1/48 por mês, com a primeira fração em MARÇO, mês da entrada.\n(nota:2330 e :2400)",
+   "topico": "Obrigação principal: crédito fiscal",
+   "subtopico": "Geral",
+   "heading": "- Obrigação principal: crédito fiscal",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Legislação Tributária Estadual (RS) - Erros de 18 a 20-11.json",
+   "id": 7
+  },
+  {
+   "frente": "Lei 8.820/89, art. 24, § 2º\nO Executivo pode condicionar o prazo de pagamento do ICMS a garantia?",
+   "verso": "Não. A Lei 11.458/00 trocou 'poderá' por 'não poderá'.\n(nota:2891 e :2952)",
+   "topico": "Obrigação principal: apuração e pagamento",
+   "subtopico": "Geral",
+   "heading": "- Obrigação principal: apuração e pagamento",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Legislação Tributária Estadual (RS) - Erros de 18 a 20-11.json",
+   "id": 8
+  },
+  {
+   "frente": "Lei 8.820/89, art. 21, § 3º\nSaldo credor do período: transfere-se? É atualizado?",
+   "verso": "Transfere-se ao período seguinte; a atualização monetária só valeu até 1º/1/2010 (depois, vedada).\n(nota:2889 e :2934)",
+   "topico": "Obrigação principal: apuração e pagamento",
+   "subtopico": "Geral",
+   "heading": "- Obrigação principal: apuração e pagamento",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Legislação Tributária Estadual (RS) - Erros de 18 a 20-11.json",
+   "id": 9
+  },
+  {
+   "frente": "Lei 8.820/89, arts. 25 e 31\nDiferimento do art. 25 × do art. 31: quem paga depois?",
+   "verso": "Art. 25 (sem transferência): o próprio contribuinte (ex.: energia importada da Argentina).\nArt. 31 (com transferência, Apêndice II, Seção I, dentro do RS): o destinatário ou o tomador.\n(nota:3122-3124, :3132 e :3152)",
+   "topico": "Obrigação principal: diferimento",
+   "subtopico": "Geral",
+   "heading": "- Obrigação principal: diferimento",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Legislação Tributária Estadual (RS) - Erros de 18 a 20-11.json",
+   "id": 10
+  },
+  {
+   "frente": "Lei 8.820/89, art. 31\nA entrada em estabelecimento de microempresa encerra o diferimento? E a saída a contribuinte eventual?",
+   "verso": "Microempresa: sim, é hipótese de etapa posterior.\nContribuinte eventual (ou não inscrito): o diferimento não ocorre.\n(nota:3126, :3162 e :3180)",
+   "topico": "Obrigação principal: diferimento",
+   "subtopico": "Geral",
+   "heading": "- Obrigação principal: diferimento",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Legislação Tributária Estadual (RS) - Erros de 18 a 20-11.json",
+   "id": 11
+  },
+  {
+   "frente": "Lei 8.820/89, art. 31, § 8º\nDiferimento parcial: qual o piso do valor a pagar?",
+   "verso": "4% (era 12% na redação de 2009). Pode haver diferimento parcial em mercadoria sujeita à ST.\n(nota:3128 e :3232)",
+   "topico": "Obrigação principal: diferimento",
+   "subtopico": "Geral",
+   "heading": "- Obrigação principal: diferimento",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Legislação Tributária Estadual (RS) - Erros de 18 a 20-11.json",
+   "id": 12
+  },
+  {
+   "frente": "Lei 8.820/89, arts. 33 e 37\nPreço ao consumidor final acima da base da ST × abaixo: consequência?",
+   "verso": "Acima: o substituído responde pela diferença (complementa).\nAbaixo: restituição, na forma do Executivo.\n(nota:3474 e :3478)",
+   "topico": "Obrigação principal: substituição tributária",
+   "subtopico": "Geral",
+   "heading": "- Obrigação principal: substituição tributária",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Legislação Tributária Estadual (RS) - Erros de 18 a 20-11.json",
+   "id": 13
+  },
+  {
+   "frente": "Diferimento: natureza\nDiferimento do ICMS é benefício fiscal que exige convênio?",
+   "verso": "Não. Só adia o pagamento de fato gerador já ocorrido; não é isenção nem benefício e dispensa convênio (ADI 2.056).\n(nota:5034 e :5508)",
+   "topico": "Lei Complementar nº 24/75",
+   "subtopico": "Geral",
+   "heading": "- Lei Complementar nº 24/75",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Legislação Tributária Estadual (RS) - Erros de 18 a 20-11.json",
+   "id": 14
+  },
+  {
+   "frente": "LC 160/2017 e a LRF\nA convalidação dos benefícios precisa cumprir o art. 14 da LRF?",
+   "verso": "Não. A LC 160 AFASTA as restrições do art. 14 da LRF (estimativa de impacto e compensação da renúncia) que possam comprometer sua implementação.\nA regra geral da LRF é para benefício novo, não para esta convalidação.\n2 erros, 1 com certeza.\n(SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5129 · LC 160/2017)",
+   "topico": "Lei Complementar nº 160/17",
+   "subtopico": "Geral",
+   "heading": "Lei Complementar nº 160/17",
+   "tags": [
+    "reincidente",
+    "ilusao",
+    "recorrente"
+   ],
+   "origem": "recorrentes 22-11",
+   "id": 15
+  },
+  {
+   "frente": "STF: ST e antecipação\nVeículo exigido para: ST ao atacadista, ST progressiva e antecipação de pagamento?",
+   "verso": "ST ao atacadista: lei ordinária estadual + decreto (ADI 5.702/RS).\nST progressiva: lei complementar federal (RE 598.677/RS).\nAntecipação: não é benefício fiscal, dispensa LC e convênio (ADI 2.805/RS).\n(nota:5434 e :5500)",
+   "topico": "ICMS: institutos (lupas e jurisprudência da LC 87)",
+   "subtopico": "Substituição tributária — regras gerais e modalidades",
+   "heading": "Substituição tributária — regras gerais e modalidades",
+   "tags": [
+    "erros_18a20_11",
+    "recorrente"
+   ],
+   "origem": "Legislação Tributária Estadual (RS) - Erros de 18 a 20-11.json",
+   "id": 16
+  },
+  {
+   "frente": "ITCD · usufruto simultâneo com direito de acrescer\nQuando ocorre o fato gerador?",
+   "verso": "Na MORTE DE UM DOS USUFRUTUÁRIOS (art. 4º, d).\nIlusão de saber em 08/11.\n(SEFAZ RS/P2 - LTE (RS).md:6482)",
+   "topico": "Lei 8.821/89 e Decreto 33.156/89",
+   "subtopico": "Geral",
+   "heading": "- Lei 8.821/89 e Decreto 33.156/89",
+   "tags": [
+    "ilusao",
+    "recorrente"
+   ],
+   "origem": "Erros recorrentes - Ilusões e reincidentes (21-11).json",
+   "id": 17
+  },
+  {
+   "frente": "ITCD-RS · bens no exterior\nAs hipóteses de incidência sobre bens no exterior (art. 3º, III, a e b) estão vigentes?",
+   "verso": "Não. Continuam escritas na Lei 8.821/89, mas foram declaradas inconstitucionais pelo STF (ADI 6.825) e o regulamento retirou o texto (Decreto 56.480/22).\nEscrito não é igual a vigente.\n3 erros no ponto.\n(SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6298 e :6328-6330)",
+   "topico": "Lei 8.821/89 e Decreto 33.156/89",
+   "subtopico": "Geral",
+   "heading": "- Lei 8.821/89 e Decreto 33.156/89",
+   "tags": [
+    "reincidente",
+    "recorrente"
+   ],
+   "origem": "recorrentes 22-11",
+   "id": 18
+  },
+  {
+   "frente": "ITCD · responsável\nDiretor que age com excesso de poderes responde até quando?",
+   "verso": "Pessoalmente, LIMITADO AO PERÍODO DO CARGO (art. 9º, II). O CTN (art. 135) não traz essa limitação expressa.\nIlusão de saber em 13/11.\n(SEFAZ RS/P2 - LTE (RS).md:6854)",
+   "topico": "ITCD: contribuinte e responsável",
+   "subtopico": "Geral",
+   "heading": "- ITCD: contribuinte e responsável",
+   "tags": [
+    "ilusao",
+    "recorrente"
+   ],
+   "origem": "Erros recorrentes - Ilusões e reincidentes (21-11).json",
+   "id": 19
+  },
+  {
+   "frente": "ITCD-RS · ajuste da avaliação pela UPF-RS\nAté que data se ajusta o valor: imposto vencido, não vencido e pago em 30 dias?",
+   "verso": "Vencido e não pago: até a data do VENCIMENTO (depois, acréscimos da Lei 6.537).\nNão vencido: até a data do PAGAMENTO.\nNão vencido pago em 30 dias da avaliação: SEM ajuste.\n3 erros no ponto.\n(SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6906 e :6922-6928 · Lei 8.821/89, art. 13)",
+   "topico": "ITCD: base de cálculo, avaliação e alíquotas",
+   "subtopico": "Geral",
+   "heading": "- ITCD: base de cálculo, avaliação e alíquotas",
+   "tags": [
+    "reincidente",
+    "recorrente"
+   ],
+   "origem": "recorrentes 22-11",
+   "id": 20
+  },
+  {
+   "frente": "ITCD · inventário\nVenda de bem no curso do inventário, com autorização judicial, muda o prazo de pagamento?",
+   "verso": "NÃO altera o prazo (art. 30, § 1º).\nIlusão de saber em 13/11.\n(SEFAZ RS/P2 - LTE (RS).md:7354)",
+   "topico": "ITCD: pagamento, obrigações acessórias e de terceiros",
+   "subtopico": "Geral",
+   "heading": "- ITCD: pagamento, obrigações acessórias e de terceiros",
+   "tags": [
+    "ilusao",
+    "recorrente"
+   ],
+   "origem": "Erros recorrentes - Ilusões e reincidentes (21-11).json",
+   "id": 21
+  },
+  {
+   "frente": "ITCD: Súmulas 112 a 114 do STF\nImposto causa mortis: momento da alíquota, da base de cálculo e da exigência?",
+   "verso": "Alíquota: abertura da sucessão (112).\nBase: valor dos bens na data da avaliação (113).\nExigência: só depois da homologação do cálculo (114).\n(nota:7640, :7645 e :7649)",
+   "topico": "ITCD: jurisprudência do STF e EC 132 (herdada da antiga nota da Bahia)",
+   "subtopico": "Geral",
+   "heading": "- ITCD: jurisprudência do STF e EC 132 (herdada da antiga nota da Bahia)",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Legislação Tributária Estadual (RS) - Erros de 18 a 20-11.json",
+   "id": 22
+  },
+  {
+   "frente": "ITCD: progressividade\nO ITCMD pode ser progressivo sem emenda constitucional?",
+   "verso": "Sim (RE 562.045/RS), ao contrário do IPTU.\n(nota:7641)",
+   "topico": "ITCD: jurisprudência do STF e EC 132 (herdada da antiga nota da Bahia)",
+   "subtopico": "Geral",
+   "heading": "- ITCD: jurisprudência do STF e EC 132 (herdada da antiga nota da Bahia)",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Legislação Tributária Estadual (RS) - Erros de 18 a 20-11.json",
+   "id": 23
+  },
+  {
+   "frente": "Lei 6.537/73 · infrações materiais\nMulta das privilegiadas, básicas e qualificadas?",
+   "verso": "Privilegiada 40% · Básica 60% · Qualificada 100% do tributo devido (art. 9º).\nAfastadas (§ 2º) se o tributo em atraso é IPVA ou está declarado em guia ou confissão: aí vale a moratória do art. 71 (antes da inscrição) ou 25% (inscrito).\n(SEFAZ RS/P2 - LTE (RS).md:7705)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Geral",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "ilusao",
+    "reincidente",
+    "recorrente"
+   ],
+   "origem": "Erros recorrentes - Ilusões e reincidentes (21-11).json",
+   "id": 24
+  },
+  {
+   "frente": "Lei 6.537/73 · Simples Nacional\nDeclaração NÃO anual com imposto informado a menor: qual a multa?",
+   "verso": "2,5% da DIFERENÇA informada a menor, mínimo 15 UPF-RS.\nNão entregar: 60 UPF-RS por período.\n4 erros, 1 com certeza.\n(SEFAZ RS/P2 - LTE (RS).md:7876)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Geral",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "ilusao",
+    "reincidente",
+    "recorrente"
+   ],
+   "origem": "Erros recorrentes - Ilusões e reincidentes (21-11).json",
+   "id": 25
+  },
+  {
+   "frente": "Lei 6.537/73 · guia informativa ANUAL\nNão entregar × entregar com valor adicionado a menor?",
+   "verso": "Não entregar a guia anual: 1% do valor adicionado, mín. 50 UPF-RS.\nOmissão/incorreção na guia anual: 1% do valor adicionado a menor, mín. 30 UPF-RS.\nGuia não anual não entregue: 120 UPF-RS (Simples: 30).\n(SEFAZ RS/P2 - LTE (RS).md:7868 e 7870)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Geral",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "reincidente",
+    "recorrente"
+   ],
+   "origem": "Erros recorrentes - Ilusões e reincidentes (21-11).json",
+   "id": 26
+  },
+  {
+   "frente": "Lei 6.537/73 · omitir registro\nOmitir registro de documento de ENTRADA × de SAÍDA não tributada ou isenta?",
+   "verso": "Entrada: 5% do valor das mercadorias, mín. 5 UPF-RS.\nSaída não tributada ou isenta: 10 UPF-RS.\n(SEFAZ RS/P2 - LTE (RS).md:7863)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Geral",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "reincidente",
+    "recorrente"
+   ],
+   "origem": "Erros recorrentes - Ilusões e reincidentes (21-11).json",
+   "id": 27
+  },
+  {
+   "frente": "Lei 6.537/73 · não emitir documento\nNão emitir documento de saída NÃO tributada ou isenta (ou tributada já paga): multa?",
+   "verso": "10% do valor das mercadorias ou do serviço, não inferior a 30 UPF-RS.\n(SEFAZ RS/P2 - LTE (RS).md:7907)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Geral",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "reincidente",
+    "recorrente"
+   ],
+   "origem": "Erros recorrentes - Ilusões e reincidentes (21-11).json",
+   "id": 28
+  },
+  {
+   "frente": "Lei 6.537/73 · crédito por transferência com conluio\nEscriturar crédito recebido sem pagamento do transferente, com conluio: multa?",
+   "verso": "120% do crédito, mínimo 250 UPF-RS.\n(SEFAZ RS/P2 - LTE (RS).md:7867)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Geral",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "reincidente",
+    "recorrente"
+   ],
+   "origem": "Erros recorrentes - Ilusões e reincidentes (21-11).json",
+   "id": 29
+  },
+  {
+   "frente": "Lei 6.537/73 · desistência da impugnação\nQual a redução e a condição?",
+   "verso": "25% da multa da parte desistida, com pagamento INTEGRAL em até 15 dias da homologação; vedada qualquer outra redução (art. 10, § 6º).\nIlusão de saber em 30/10.\n(SEFAZ RS/P2 - LTE (RS).md:7714)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Geral",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "ilusao",
+    "recorrente"
+   ],
+   "origem": "Erros recorrentes - Ilusões e reincidentes (21-11).json",
+   "id": 30
+  },
+  {
+   "frente": "Art. 11, I, a (Lei 6.537/73): qual a multa?\nOperar o estabelecimento sem inscrição no CGC/TE",
+   "verso": "10% do valor das mercadorias entradas no período, não inferior a 50 UPF-RS\n(art. 11, I, a)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · I · Cadastro",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 31
+  },
+  {
+   "frente": "Art. 11, I, b (Lei 6.537/73): qual a multa?\nOmitir informação ou prestar informação inverídica ao se inscrever ou ao requerer alteração no CGC/TE",
+   "verso": "50 UPF-RS\n(art. 11, I, b)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · I · Cadastro",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 32
+  },
+  {
+   "frente": "Art. 11, I, c (Lei 6.537/73): qual a multa?\nNão comunicar modificação nos dados cadastrais (inclusive alteração de sede ou encerramento das atividades)",
+   "verso": "50 UPF-RS\n(art. 11, I, c)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · I · Cadastro",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 33
+  },
+  {
+   "frente": "Art. 11, II, a (Lei 6.537/73): qual a multa?\nNão emitir documento fiscal de entrada ou aquisição de mercadorias (salvo se decorrer infração material)",
+   "verso": "10% do valor das mercadorias, não inferior a 5 UPF-RS\n(art. 11, II, a)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · II · Documentos fiscais",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 34
+  },
+  {
+   "frente": "Art. 11, II, b (Lei 6.537/73): qual a multa?\nContribuinte que não exibe, no trânsito, todos os documentos necessários à conferência da carga (mesmo que apresente os restantes depois)",
+   "verso": "5% do valor das mercadorias descritas nos documentos não exibidos desde logo, não inferior a 5 UPF-RS\n(art. 11, II, b)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · II · Documentos fiscais",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 35
+  },
+  {
+   "frente": "Art. 11, II, c (Lei 6.537/73): qual a multa?\nTransportar mercadorias PRÓPRIAS desacompanhadas, no todo ou em parte, da documentação exigida",
+   "verso": "10% do valor das mercadorias, não inferior a 5 UPF-RS\n(art. 11, II, c)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · II · Documentos fiscais",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 36
+  },
+  {
+   "frente": "Art. 11, II, d (Lei 6.537/73): qual a multa?\nNão emitir documento de saída ou de prestação (transporte interestadual/intermunicipal, comunicação) não tributada, isenta ou com tributo já pago",
+   "verso": "10% do valor das mercadorias ou do preço do serviço, não inferior a 30 UPF-RS\n(art. 11, II, d)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · II · Documentos fiscais",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 37
+  },
+  {
+   "frente": "Art. 11, II, e (Lei 6.537/73): qual a multa?\nEmitir documento fiscal sem os requisitos exigidos, com emendas, rasuras ou informações incorretas",
+   "verso": "5% do valor das mercadorias ou dos serviços, não inferior a 5 UPF-RS\n(art. 11, II, e)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · II · Documentos fiscais",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 38
+  },
+  {
+   "frente": "Art. 11, II, f (Lei 6.537/73): qual a multa?\nPossuir documentos fiscais não utilizados com numeração ou seriação paralela",
+   "verso": "Não inferior a 250 UPF-RS, de 1 UPF-RS por documento\n(art. 11, II, f)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · II · Documentos fiscais",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 39
+  },
+  {
+   "frente": "Art. 11, II, g (Lei 6.537/73): qual a multa?\nPossuir documentos fiscais não utilizados com impressão não autorizada, ou de contribuinte com inscrição baixada ou cancelada",
+   "verso": "Não inferior a 250 UPF-RS, de 1 UPF-RS por documento\n(art. 11, II, g)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · II · Documentos fiscais",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 40
+  },
+  {
+   "frente": "Art. 11, II, h (Lei 6.537/73): qual a multa?\nExtraviar, perder, inutilizar, manter fora do estabelecimento ou não exibir DOCUMENTO fiscal ao Fiscal",
+   "verso": "Não inferior a 150 UPF-RS, de 0,5 UPF-RS por documento\n(art. 11, II, h)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · II · Documentos fiscais",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 41
+  },
+  {
+   "frente": "Art. 11, II, i (Lei 6.537/73): qual a multa?\nEmitir documento fiscal que não corresponda a efetiva operação de circulação (exceto casos permitidos)",
+   "verso": "20% do valor das mercadorias consignado no documento, não inferior a 10 UPF-RS\n(art. 11, II, i)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · II · Documentos fiscais",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 42
+  },
+  {
+   "frente": "Art. 11, II, j (Lei 6.537/73): qual a multa?\nNão emitir MDF-e ou DAMDFE, ou emiti-los em desacordo com a legislação",
+   "verso": "10% do valor das mercadorias ou do preço do serviço, não inferior a 30 UPF-RS\n(art. 11, II, j)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · II · Documentos fiscais",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 43
+  },
+  {
+   "frente": "Art. 11, II, k (Lei 6.537/73): qual a multa?\nNão encerrar o MDF-e após o fim do percurso",
+   "verso": "5% do valor das mercadorias ou do preço do serviço, não inferior a 5 UPF-RS, por evento não realizado\n(art. 11, II, k)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · II · Documentos fiscais",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 44
+  },
+  {
+   "frente": "Art. 11, III, a (Lei 6.537/73): qual a multa?\nEscriturar crédito de ICM a que não tem direito, ou não estorná-lo quando obrigado",
+   "verso": "30% do crédito indevido, não inferior a 5 UPF-RS\n(art. 11, III, a)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · III · Livros fiscais",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 45
+  },
+  {
+   "frente": "Art. 11, III, b (Lei 6.537/73): qual a multa?\nOmitir o registro de documento fiscal de ENTRADA ou aquisição de mercadorias",
+   "verso": "5% do valor das mercadorias, não inferior a 5 UPF-RS\n(art. 11, III, b)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · III · Livros fiscais",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 46
+  },
+  {
+   "frente": "Art. 11, III, c (Lei 6.537/73): qual a multa?\nOmitir o registro de documento de SAÍDA não tributada ou isenta (ou tributada com imposto pago)",
+   "verso": "10 UPF-RS (valor fixo)\n(art. 11, III, c)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · III · Livros fiscais",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 47
+  },
+  {
+   "frente": "Art. 11, III, d, 1 (Lei 6.537/73): qual a multa?\nAtrasar a escrituração do livro Registro de Entradas ou Registro de Saídas",
+   "verso": "1% do valor das operações não escrituradas, não inferior a 5 UPF-RS\n(art. 11, III, d, 1)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · III · Livros fiscais",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 48
+  },
+  {
+   "frente": "Art. 11, III, d, 2 (Lei 6.537/73): qual a multa?\nAtrasar a escrituração do livro Registro de Inventário",
+   "verso": "15 UPF-RS por inventário\n(art. 11, III, d, 2)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · III · Livros fiscais",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 49
+  },
+  {
+   "frente": "Art. 11, III, d, 3 (Lei 6.537/73): qual a multa?\nAtrasar a escrituração de qualquer outro livro fiscal",
+   "verso": "5 UPF-RS\n(art. 11, III, d, 3)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · III · Livros fiscais",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 50
+  },
+  {
+   "frente": "Art. 11, III, e (Lei 6.537/73): qual a multa?\nEscriturar livro fiscal de forma diversa da estabelecida",
+   "verso": "5 UPF-RS\n(art. 11, III, e)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · III · Livros fiscais",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 51
+  },
+  {
+   "frente": "Art. 11, III, f (Lei 6.537/73): qual a multa?\nExtraviar, perder, inutilizar ou não exibir LIVRO fiscal ao Fiscal",
+   "verso": "Registro de Inventário: 50 UPF-RS por inventário não apresentado; demais livros: 50 UPF-RS por mês ou fração de escrituração não apresentada\n(art. 11, III, f)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · III · Livros fiscais",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 52
+  },
+  {
+   "frente": "Art. 11, III, g (Lei 6.537/73): qual a multa?\nEscriturar crédito de ICM recebido por transferência, sem pagamento pelo transferente e com conluio",
+   "verso": "120% do crédito escriturado, não inferior a 250 UPF-RS\n(art. 11, III, g)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · III · Livros fiscais",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 53
+  },
+  {
+   "frente": "Art. 11, IV, a, 1 (Lei 6.537/73): qual a multa?\nOmissão ou incorreção em guia informativa do ICMS que resulte em saldo devedor menor que o devido",
+   "verso": "5% sobre a diferença informada a menor, não inferior a 30 UPF-RS\n(art. 11, IV, a, 1)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · IV · Informações",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 54
+  },
+  {
+   "frente": "Art. 11, IV, a, 2 (Lei 6.537/73): qual a multa?\nOmissão ou incorreção em guia informativa ANUAL que resulte em valor adicionado menor que o efetivo",
+   "verso": "1% sobre o valor adicionado informado a menor, não inferior a 30 UPF-RS\n(art. 11, IV, a, 2)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · IV · Informações",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 55
+  },
+  {
+   "frente": "Art. 11, IV, a, 3 (Lei 6.537/73): qual a multa?\nQualquer outra omissão ou incorreção em guia informativa do ICMS",
+   "verso": "30 UPF-RS, exceto se na mesma guia já ocorreu a infração do item 1 ou 2\n(art. 11, IV, a, 3)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · IV · Informações",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 56
+  },
+  {
+   "frente": "Art. 11, IV, b (Lei 6.537/73): qual a multa?\nOmitir ou prestar informação incorreta em guia de arrecadação (GA)",
+   "verso": "20 UPF-RS\n(art. 11, IV, b)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · IV · Informações",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 57
+  },
+  {
+   "frente": "Art. 11, IV, c, 1 (Lei 6.537/73): qual a multa?\nNão entregar guia informativa NÃO anual do ICMS (contribuinte fora do Simples Nacional)",
+   "verso": "120 UPF-RS por guia\n(art. 11, IV, c, 1)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · IV · Informações",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 58
+  },
+  {
+   "frente": "Art. 11, IV, c, 2 (Lei 6.537/73): qual a multa?\nNão entregar guia informativa ANUAL do ICMS",
+   "verso": "1% do valor adicionado no período, não inferior a 50 UPF-RS por guia\n(art. 11, IV, c, 2)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · IV · Informações",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 59
+  },
+  {
+   "frente": "Art. 11, IV, c, 3 (Lei 6.537/73): qual a multa?\nNão entregar guia informativa não anual do ICMS devida por optante do SIMPLES NACIONAL",
+   "verso": "30 UPF-RS por guia\n(art. 11, IV, c, 3)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · IV · Informações",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 60
+  },
+  {
+   "frente": "Art. 11, IV, c, 4 (Lei 6.537/73): qual a multa?\nNão entregar outros documentos (exceto em meio eletrônico) com informações devidas à Receita Estadual",
+   "verso": "5 UPF-RS por documento, não inferior a 30 UPF-RS\n(art. 11, IV, c, 4)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · IV · Informações",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 61
+  },
+  {
+   "frente": "Art. 11, IV, d (Lei 6.537/73): qual a multa?\nNão cumprir intimação lavrada por Fiscal de Tributos Estaduais",
+   "verso": "300 UPF-RS\n(art. 11, IV, d)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · IV · Informações",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 62
+  },
+  {
+   "frente": "Art. 11, IV, e, 1 (Lei 6.537/73): qual a multa?\nInformações em meio eletrônico fornecidas em padrão diferente do exigido",
+   "verso": "0,5% do valor das operações ou prestações, não inferior a 60 UPF-RS por período de apuração\n(art. 11, IV, e, 1)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · IV · Informações",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 63
+  },
+  {
+   "frente": "Art. 11, IV, e, 2 (Lei 6.537/73): qual a multa?\nNão entregar arquivos eletrônicos, ou omitir/prestar informações incorretas neles (sem infração específica em outra alínea)",
+   "verso": "1% do valor das operações ou prestações, não inferior a 120 UPF-RS por período de apuração\n(art. 11, IV, e, 2)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · IV · Informações",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 64
+  },
+  {
+   "frente": "Art. 11, IV, f (Lei 6.537/73): qual a multa?\nContribuinte que não presta outras informações devidas ou embaraça a ação fiscal",
+   "verso": "120 UPF-RS\n(art. 11, IV, f)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · IV · Informações",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 65
+  },
+  {
+   "frente": "Art. 11, IV, g (Lei 6.537/73): qual a multa?\nContribuinte que omite ou informa errado, resultando base de cálculo do ITCD inferior à real",
+   "verso": "100 UPF-RS\n(art. 11, IV, g)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · IV · Informações",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 66
+  },
+  {
+   "frente": "Art. 11, IV, h, 1 (Lei 6.537/73): qual a multa?\nEFD: não entregar os arquivos na forma ou no prazo",
+   "verso": "120 UPF-RS por período de apuração\n(art. 11, IV, h, 1)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · IV · Informações",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 67
+  },
+  {
+   "frente": "Art. 11, IV, h, 2 (Lei 6.537/73): qual a multa?\nEFD: omitir informações ou prestar informações incorretas",
+   "verso": "1% do valor das operações ou prestações, não inferior a 120 UPF-RS\n(art. 11, IV, h, 2)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · IV · Informações",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 68
+  },
+  {
+   "frente": "Art. 11, IV, i, 1 (Lei 6.537/73): qual a multa?\nDeclaração não anual do Simples Nacional: não entregar os arquivos",
+   "verso": "60 UPF-RS por período de apuração\n(art. 11, IV, i, 1)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · IV · Informações",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 69
+  },
+  {
+   "frente": "Art. 11, IV, i, 2 (Lei 6.537/73): qual a multa?\nDeclaração não anual do Simples Nacional: omissão ou erro que resulte em imposto informado a menor",
+   "verso": "2,5% sobre a diferença informada a menor, não inferior a 15 UPF-RS\n(art. 11, IV, i, 2)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · IV · Informações",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal",
+    "recorrente"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 70
+  },
+  {
+   "frente": "Art. 11, IV, i, 3 (Lei 6.537/73): qual a multa?\nDeclaração não anual do Simples Nacional: qualquer outra omissão ou incorreção",
+   "verso": "15 UPF-RS\n(art. 11, IV, i, 3)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · IV · Informações",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 71
+  },
+  {
+   "frente": "Art. 11, V, a (Lei 6.537/73): qual a multa?\nImprimir ou confeccionar, para terceiros, documentos fiscais sem autorização",
+   "verso": "Não inferior a 350 UPF-RS, de 1 UPF-RS por documento\n(art. 11, V, a)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · V · Terceiros",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 72
+  },
+  {
+   "frente": "Art. 11, V, b (Lei 6.537/73): qual a multa?\nAdulterar, falsificar ou viciar livro, documento fiscal ou de arrecadação, ou inserir elementos falsos",
+   "verso": "120% do imposto devido, não inferior a 100 UPF-RS; sem imposto devido: 100 UPF-RS\n(art. 11, V, b)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · V · Terceiros",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 73
+  },
+  {
+   "frente": "Art. 11, V, c (Lei 6.537/73): qual a multa?\nTransportador que entrega a outro destinatário ou endereço sem declarar previamente, por escrito, na repartição do recebedor",
+   "verso": "10% do valor das mercadorias, não inferior a 10 UPF-RS\n(art. 11, V, c)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · V · Terceiros",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 74
+  },
+  {
+   "frente": "Art. 11, V, d (Lei 6.537/73): qual a multa?\nTransportador que não declara a entrega a comerciantes ambulantes não estabelecidos no RS",
+   "verso": "10% do valor das mercadorias, não inferior a 10 UPF-RS\n(art. 11, V, d)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · V · Terceiros",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 75
+  },
+  {
+   "frente": "Art. 11, V, e (Lei 6.537/73): qual a multa?\nTRANSPORTADOR que não exibe, no trânsito, todos os documentos para conferência da carga",
+   "verso": "5% do valor das mercadorias dos documentos não exibidos desde logo, não inferior a 5 UPF-RS\n(art. 11, V, e)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · V · Terceiros",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 76
+  },
+  {
+   "frente": "Art. 11, V, f (Lei 6.537/73): qual a multa?\nTransportar ou depositar mercadorias de TERCEIROS sem a documentação exigida",
+   "verso": "10% do valor das mercadorias, não inferior a 5 UPF-RS\n(art. 11, V, f)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · V · Terceiros",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 77
+  },
+  {
+   "frente": "Art. 11, V, g (Lei 6.537/73): qual a multa?\nQualquer pessoa (inclusive instituição financeira) que não presta informações devidas ou embaraça a ação fiscal",
+   "verso": "50 UPF-RS\n(art. 11, V, g)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · V · Terceiros",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 78
+  },
+  {
+   "frente": "Art. 11, V, h (Lei 6.537/73): qual a multa?\nManter livros fiscais de contribuintes em local não autorizado (terceiro)",
+   "verso": "10 UPF-RS por livro\n(art. 11, V, h)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · V · Terceiros",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 79
+  },
+  {
+   "frente": "Art. 11, V, i (Lei 6.537/73): qual a multa?\nFornecer a contribuinte máquina registradora para controle fiscal que não preencha os requisitos da legislação",
+   "verso": "200 UPF-RS\n(art. 11, V, i)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · V · Terceiros",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 80
+  },
+  {
+   "frente": "Art. 11, V, j (Lei 6.537/73): qual a multa?\nCredenciado para intervir em máquina registradora que não cumpre as exigências da legislação",
+   "verso": "50 UPF-RS\n(art. 11, V, j)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · V · Terceiros",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 81
+  },
+  {
+   "frente": "Art. 11, V, l (Lei 6.537/73): qual a multa?\nCredenciado para intervir em máquina registradora que extravia ou perde dispositivo de segurança",
+   "verso": "Não inferior a 250 UPF-RS, de 50 UPF-RS por unidade\n(art. 11, V, l)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · V · Terceiros",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 82
+  },
+  {
+   "frente": "Art. 11, V, m (Lei 6.537/73): qual a multa?\nFornecer a terceiros dispositivo de segurança para máquina registradora sem cumprir as exigências",
+   "verso": "Não inferior a 350 UPF-RS, de 50 UPF-RS por unidade\n(art. 11, V, m)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · V · Terceiros",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 83
+  },
+  {
+   "frente": "Art. 11, V, n, o, p (Lei 6.537/73): qual a multa?\nTerceiro (fabricante, credenciado, interventor) que inicializa equipamento de controle fiscal não autorizado, não comunica sua entrega ou o lacra de forma a permitir acesso",
+   "verso": "200 UPF-RS (em \"p\", por equipamento; em \"n\", sem prejuízo do descredenciamento)\n(art. 11, V, n, o, p)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · V · Terceiros",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 84
+  },
+  {
+   "frente": "Art. 11, V, q (Lei 6.537/73): qual a multa?\nUtilizar, desenvolver ou fornecer programa aplicativo fiscal em desacordo com a legislação",
+   "verso": "100 UPF-RS por infração\n(art. 11, V, q)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · V · Terceiros",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 85
+  },
+  {
+   "frente": "Art. 11, V, r (Lei 6.537/73): qual a multa?\nAdministradora de shopping center que não entrega informações dos contribuintes do empreendimento",
+   "verso": "100 UPF-RS por contribuinte cujas informações não foram entregues\n(art. 11, V, r)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · V · Terceiros",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 86
+  },
+  {
+   "frente": "Art. 11, V, s (Lei 6.537/73): qual a multa?\nAdministradora de cartão de crédito ou débito que não entrega as informações das operações",
+   "verso": "1.000 UPF-RS por mês sem entrega\n(art. 11, V, s)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · V · Terceiros",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 87
+  },
+  {
+   "frente": "Art. 11, V, t (Lei 6.537/73): qual a multa?\nAdministradora de cartão que fornece equipamento de comprovante fora dos requisitos",
+   "verso": "300 UPF-RS por equipamento, por mês em que o contribuinte o mantiver\n(art. 11, V, t)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · V · Terceiros",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 88
+  },
+  {
+   "frente": "Art. 11, V, u (Lei 6.537/73): qual a multa?\nAdministradora de cartão que não cumpre outras exigências da legislação",
+   "verso": "300 UPF-RS\n(art. 11, V, u)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · V · Terceiros",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 89
+  },
+  {
+   "frente": "Art. 11, V, v (Lei 6.537/73): qual a multa?\nTERCEIRO que omite ou informa errado, resultando base de cálculo do ITCD inferior à real",
+   "verso": "30 UPF-RS (o contribuinte, no IV, g, paga 100 UPF-RS)\n(art. 11, V, v)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · V · Terceiros",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 90
+  },
+  {
+   "frente": "Art. 11, VI, a (Lei 6.537/73): qual a multa?\nContribuinte que usa máquina registradora como controle fiscal sem autorização da Superintendência (salvo infração material)",
+   "verso": "10% do valor das mercadorias saídas no período, não inferior a 200 UPF-RS\n(art. 11, VI, a)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · VI · Outras formais",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 91
+  },
+  {
+   "frente": "Art. 11, VI, b (Lei 6.537/73): qual a multa?\nUsar máquina registradora sem o dispositivo de segurança exigido (salvo infração material)",
+   "verso": "50 UPF-RS\n(art. 11, VI, b)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · VI · Outras formais",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 92
+  },
+  {
+   "frente": "Art. 11, VI, c (Lei 6.537/73): qual a multa?\nContribuinte que não informa à Fiscalização a cessação do uso de máquina registradora autorizada",
+   "verso": "10 UPF-RS\n(art. 11, VI, c)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · VI · Outras formais",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 93
+  },
+  {
+   "frente": "Art. 11, VI, d (Lei 6.537/73): qual a multa?\nRomper o dispositivo de segurança de máquina registradora sem autorização do Fiscal ou de agente credenciado",
+   "verso": "50 UPF-RS\n(art. 11, VI, d)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · VI · Outras formais",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 94
+  },
+  {
+   "frente": "Art. 11, VI, e (Lei 6.537/73): qual a multa?\nEmitir Cupom Fiscal, cupom de entrada de vasilhame ou Fita Detalhe fora das exigências (salvo infração material)",
+   "verso": "10 UPF-RS\n(art. 11, VI, e)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · VI · Outras formais",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 95
+  },
+  {
+   "frente": "Art. 11, VI, f (Lei 6.537/73): qual a multa?\nNão comunicar a perda dos totais acumulados na memória da máquina registradora, ou não mantê-la ligada à rede elétrica em caráter permanente",
+   "verso": "100 UPF-RS\n(art. 11, VI, f)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · VI · Outras formais",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 96
+  },
+  {
+   "frente": "Art. 11, VI, g (Lei 6.537/73): qual a multa?\nUsar ou manter, no recinto de atendimento ao público, equipamento que registre ou processe dados das operações sem autorização para integrar o sistema de emissão de documentos fiscais",
+   "verso": "297,7483 UPF-RS por equipamento\n(art. 11, VI, g)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · VI · Outras formais",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 97
+  },
+  {
+   "frente": "Art. 11, VI, h (Lei 6.537/73): qual a multa?\nNão fixar o cartaz exigido, ou fixá-lo de forma diversa da exigida",
+   "verso": "50 UPF-RS por ponto de emissão de documentos fiscais e por caixa\n(art. 11, VI, h)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · VI · Outras formais",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 98
+  },
+  {
+   "frente": "Art. 11, VI, i (Lei 6.537/73): qual a multa?\nRetirar, ou permitir que se retire, do estabelecimento máquina registradora autorizada como controle fiscal (fora dos casos permitidos)",
+   "verso": "150 UPF-RS\n(art. 11, VI, i)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · VI · Outras formais",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 99
+  },
+  {
+   "frente": "Art. 11, VI, j (Lei 6.537/73): qual a multa?\nNão comunicar o recebimento ou a entrega de máquina registradora vinda de outra UF ou vendida a usuário final no RS, ou prestar informação inverídica",
+   "verso": "100 UPF-RS\n(art. 11, VI, j)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · VI · Outras formais",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 100
+  },
+  {
+   "frente": "Art. 11, VI, l, 1 (Lei 6.537/73): qual a multa?\nMáquina registradora autorizada com a etiqueta adesiva NÃO AFIXADA",
+   "verso": "20 UPF-RS\n(art. 11, VI, l, 1)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · VI · Outras formais",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 101
+  },
+  {
+   "frente": "Art. 11, VI, l, 2 (Lei 6.537/73): qual a multa?\nMáquina registradora autorizada com a etiqueta adesiva RASURADA",
+   "verso": "10 UPF-RS\n(art. 11, VI, l, 2)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · VI · Outras formais",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 102
+  },
+  {
+   "frente": "Art. 11, VI, l, 3 (Lei 6.537/73): qual a multa?\nMáquina registradora com etiqueta adesiva afixada em local não visível ao público (menor multa do inciso VI)",
+   "verso": "5 UPF-RS\n(art. 11, VI, l, 3)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · VI · Outras formais",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 103
+  },
+  {
+   "frente": "Art. 11, VI, m, 1 (Lei 6.537/73): qual a multa?\nExtraviar, perder, inutilizar ou não exibir cupom de máquina registradora emitido para a entrada de vasilhame",
+   "verso": "100 UPF-RS\n(art. 11, VI, m, 1)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · VI · Outras formais",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 104
+  },
+  {
+   "frente": "Art. 11, VI, m, 2 (Lei 6.537/73): qual a multa?\nExtraviar, perder, inutilizar ou não exibir Fita Detalhe de máquina registradora",
+   "verso": "50 UPF-RS por bobina ou fração\n(art. 11, VI, m, 2)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · VI · Outras formais",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 105
+  },
+  {
+   "frente": "Art. 11, VI, n (Lei 6.537/73): qual a multa?\nInterligar máquinas registradoras entre si ou a computador, sem autorização, quando a homologação não permite (salvo infração material)",
+   "verso": "200 UPF-RS por equipamento\n(art. 11, VI, n)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · VI · Outras formais",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 106
+  },
+  {
+   "frente": "Art. 11, VI, o (Lei 6.537/73): qual a multa?\nContribuinte obrigado ao equipamento de controle fiscal que não o utiliza",
+   "verso": "1% do valor das operações ou prestações não registradas no equipamento, não inferior a 100 UPF-RS, por período de apuração\n(art. 11, VI, o)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · VI · Outras formais",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 107
+  },
+  {
+   "frente": "Art. 11, VI, p (Lei 6.537/73): qual a multa?\nManter no recinto de atendimento equipamento de comprovante de cartão quando o comprovante deve sair do equipamento de controle fiscal (sem interligação nem autorização)",
+   "verso": "300 UPF-RS por equipamento\n(art. 11, VI, p)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · VI · Outras formais",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 108
+  },
+  {
+   "frente": "Art. 11, VI, q, r (Lei 6.537/73): qual a multa?\nAlterar hardware de equipamento de controle fiscal, ou alterar/zerar totalizador ou contador",
+   "verso": "1.000 UPF-RS por equipamento, aplicável ao contribuinte e ao terceiro responsável\n(art. 11, VI, q, r)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · VI · Outras formais",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 109
+  },
+  {
+   "frente": "Art. 11, VI, s (Lei 6.537/73): qual a multa?\nManter em uso programa que permite ao equipamento de controle fiscal não imprimir o registro da operação junto com a captura de cada item",
+   "verso": "200 UPF-RS por equipamento\n(art. 11, VI, s)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · VI · Outras formais",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 110
+  },
+  {
+   "frente": "Art. 11, VI, t (Lei 6.537/73): qual a multa?\nUsar sistema eletrônico de processamento de dados para emitir documento ou escriturar livro sem prévia comunicação",
+   "verso": "120 UPF-RS por período de apuração de utilização\n(art. 11, VI, t)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · VI · Outras formais",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 111
+  },
+  {
+   "frente": "Art. 11, VI, u (Lei 6.537/73): qual a multa?\nContribuinte que usa ou mantém equipamento de comprovante de cartão fora dos requisitos",
+   "verso": "300 UPF-RS por equipamento, por mês em que for utilizado ou mantido\n(art. 11, VI, u)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · VI · Outras formais",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 112
+  },
+  {
+   "frente": "Art. 11 (Lei 6.537/73): qual UPF-RS se usa para calcular as multas formais?",
+   "verso": "A UPF-RS vigente no mês imediatamente anterior ao da lavratura do auto de lançamento (art. 11, § 2º)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · Parágrafos e art. 12",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 113
+  },
+  {
+   "frente": "Art. 11 (Lei 6.537/73): qual o teto de cada multa formal?",
+   "verso": "Não pode passar de 75 vezes o respectivo valor mínimo, quando previsto (art. 11, § 3º)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · Parágrafos e art. 12",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 114
+  },
+  {
+   "frente": "Art. 11 (Lei 6.537/73): equipamentos emissores de cupom equiparam-se à máquina registradora?",
+   "verso": "Sim, para os efeitos do artigo, exceto quanto ao inciso VI, alínea \"n\" (art. 11, § 1º)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · Parágrafos e art. 12",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 115
+  },
+  {
+   "frente": "Art. 11 (Lei 6.537/73): o art. 12 ainda traz multas formais?",
+   "verso": "Não: o art. 12 está revogado; as infrações formais estão todas no art. 11",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · Parágrafos e art. 12",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 116
+  },
+  {
+   "frente": "Art. 11: transporte sem documentação — mercadoria PRÓPRIA (II, c) × de TERCEIROS (V, f). Qual a multa de cada?",
+   "verso": "As duas: 10% do valor das mercadorias, não inferior a 5 UPF-RS",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · Comparações",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal",
+    "comparacao"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 117
+  },
+  {
+   "frente": "Art. 11: base de cálculo do ITCD inferior à real — contribuinte (IV, g) × terceiro (V, v)",
+   "verso": "Contribuinte: 100 UPF-RS; terceiro: 30 UPF-RS",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · Comparações",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal",
+    "comparacao"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 118
+  },
+  {
+   "frente": "Art. 11: embaraço à fiscalização — contribuinte (IV, f) × qualquer pessoa/instituição financeira (V, g)",
+   "verso": "Contribuinte: 120 UPF-RS; qualquer pessoa: 50 UPF-RS",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · Comparações",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal",
+    "comparacao"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 119
+  },
+  {
+   "frente": "Art. 11: não exibir no trânsito todos os documentos — contribuinte (II, b) × transportador (V, e)",
+   "verso": "Os dois: 5% do valor das mercadorias dos documentos não exibidos desde logo, não inferior a 5 UPF-RS",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · Comparações",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal",
+    "comparacao"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 120
+  },
+  {
+   "frente": "Art. 11: perder ou não exibir — documento fiscal (II, h) × livro fiscal (III, f)",
+   "verso": "Documento: mín. 150 UPF-RS, de 0,5 UPF-RS por documento. Livro: 50 UPF-RS por inventário (Registro de Inventário) ou por mês ou fração (demais livros)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Multas formais · Comparações",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "LTE_RS",
+    "lei6537",
+    "art11",
+    "multa_formal",
+    "comparacao"
+   ],
+   "origem": "LTE RS - Multas formais (art. 11 Lei 6537).json",
+   "id": 121
+  },
+  {
+   "frente": "Lei 6.537/73, art. 11, II e III\nSaída isenta: multa por NÃO REGISTRAR o documento e por NÃO EMITIR o documento?",
+   "verso": "Não registrar saída isenta/paga: 10 UPF-RS fixos (III, c).\nNão emitir documento: 10% do valor, mín. 30 UPF-RS (II, d).\n(nota:7863 e :7929)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Geral",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Legislação Tributária Estadual (RS) - Erros de 18 a 20-11.json",
+   "id": 122
+  },
+  {
+   "frente": "Lei 6.537/73, art. 11, III\nMulta por omitir o registro de documento de ENTRADA × de SAÍDA isenta?",
+   "verso": "Entrada: 5% do valor, mín. 5 UPF-RS (III, b).\nSaída isenta ou paga: 10 UPF-RS (III, c).\n(nota:7856 e :7929)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Geral",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "erros_18a20_11",
+    "recorrente"
+   ],
+   "origem": "Legislação Tributária Estadual (RS) - Erros de 18 a 20-11.json",
+   "id": 123
+  },
+  {
+   "frente": "Lei 6.537/73, art. 11, IV: Simples Nacional\nEmpresa do Simples: multa por não entregar a declaração não anual × a guia informativa não anual?",
+   "verso": "Declaração não anual: 60 UPF-RS por período (IV, i).\nGuia informativa não anual: 30 UPF-RS por guia (IV, c).\n(nota:7870 e :7876)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Geral",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Legislação Tributária Estadual (RS) - Erros de 18 a 20-11.json",
+   "id": 124
+  },
+  {
+   "frente": "Lei 6.537/73, art. 11, IV, i\nDeclaração não anual do Simples com imposto informado a menor: qual a multa?",
+   "verso": "2,5% da diferença, mín. 15 UPF-RS. (Não entregar: 60 UPF-RS; outra informação: 15 UPF-RS.)\n(nota:7876)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Geral",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Legislação Tributária Estadual (RS) - Erros de 18 a 20-11.json",
+   "id": 125
+  },
+  {
+   "frente": "Lei 6.537/73, art. 11, IV, c\nGuia informativa ANUAL não entregue × NÃO ANUAL não entregue?",
+   "verso": "Anual: 1% do valor adicionado, mín. 50 UPF-RS por guia.\nNão anual: 120 UPF-RS por guia (Simples: 30).\n(nota:7870 e :7961)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Geral",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Legislação Tributária Estadual (RS) - Erros de 18 a 20-11.json",
+   "id": 126
+  },
+  {
+   "frente": "Lei 6.537/73, art. 10, § 5º\nA multa em UPF-RS usa a UPF-RS de qual mês?",
+   "verso": "Do mês IMEDIATAMENTE ANTERIOR ao da lavratura do Auto.\n(nota:7827 e :7886)",
+   "topico": "Lei 6.537/73: infrações e penalidades",
+   "subtopico": "Geral",
+   "heading": "- Lei 6.537/73: infrações e penalidades",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Legislação Tributária Estadual (RS) - Erros de 18 a 20-11.json",
+   "id": 127
+  },
+  {
+   "frente": "Lei 6.537/73 · Auto de Lançamento\nCabe Auto (e impugnação) para ICMS que o próprio contribuinte declarou em guia informativa?",
+   "verso": "NÃO. Dispensa de Auto: pagamento antecipado sujeito a homologação, ICMS declarado em guia não anual, tributo em termo de confissão (art. 17).\nO valor declarado NÃO é impugnável (§ 4º). Pagar o Auto: 30 dias.\n(SEFAZ RS/P2 - LTE (RS).md:8148)",
+   "topico": "Lei 6.537/73: início do procedimento, lançamento, intimações e nulidades",
+   "subtopico": "Geral",
+   "heading": "- Lei 6.537/73: início do procedimento, lançamento, intimações e nulidades",
+   "tags": [
+    "ilusao",
+    "reincidente",
+    "recorrente"
+   ],
+   "origem": "Erros recorrentes - Ilusões e reincidentes (21-11).json",
+   "id": 128
+  },
+  {
+   "frente": "Lei 6.537/73 · contencioso\nPrazo da impugnação e do recurso voluntário?",
+   "verso": "Impugnação: 30 DIAS da notificação ou intimação (art. 28).\nRecurso voluntário: 15 DIAS da intimação (art. 45), com efeito suspensivo.\n(SEFAZ RS/P2 - LTE (RS).md:8387 e 8529)",
+   "topico": "Lei 6.537/73: processo contencioso, recursos e definitividade",
+   "subtopico": "Geral",
+   "heading": "- Lei 6.537/73: processo contencioso, recursos e definitividade",
+   "tags": [
+    "ilusao",
+    "reincidente",
+    "recorrente"
+   ],
+   "origem": "Erros recorrentes - Ilusões e reincidentes (21-11).json",
+   "id": 129
+  },
+  {
+   "frente": "Lei 6.537/73, arts. 28 e 45\nPrazo da impugnação e do recurso voluntário?",
+   "verso": "Impugnação: 30 dias da notificação.\nRecurso voluntário (ao TARF, só prova documental): 15 dias da intimação da decisão.\n(nota:8387, :8431 e :8529)",
+   "topico": "Lei 6.537/73: processo contencioso, recursos e definitividade",
+   "subtopico": "Geral",
+   "heading": "- Lei 6.537/73: processo contencioso, recursos e definitividade",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Legislação Tributária Estadual (RS) - Erros de 18 a 20-11.json",
+   "id": 130
+  },
+  {
+   "frente": "Lei 6.537/73, arts. 44 a 46\nRecurso voluntário interposto fora do prazo: é recebido?",
+   "verso": "É recebido SEM efeito suspensivo, e o Relator julga a tempestividade.\n(nota:8529)",
+   "topico": "Lei 6.537/73: processo contencioso, recursos e definitividade",
+   "subtopico": "Geral",
+   "heading": "- Lei 6.537/73: processo contencioso, recursos e definitividade",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Legislação Tributária Estadual (RS) - Erros de 18 a 20-11.json",
+   "id": 131
+  },
+  {
+   "frente": "Lei 6.537/73, art. 67, parágrafo único\nAuto notificado, sem pagamento nem impugnação: até quando a inscrição automática em Dívida Ativa?",
+   "verso": "Até o 61º dia da notificação. Com impugnação: esgotados os prazos. Parcelamento cancelado: até o 31º dia do cancelamento.\n(nota:8697 e :8724)",
+   "topico": "Lei 6.537/73: efeitos das decisões, inadimplemento, dívida ativa e parcelamento",
+   "subtopico": "Geral",
+   "heading": "- Lei 6.537/73: efeitos das decisões, inadimplemento, dívida ativa e parcelamento",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Legislação Tributária Estadual (RS) - Erros de 18 a 20-11.json",
+   "id": 132
+  },
+  {
+   "frente": "Lei 6.537/73, arts. 67, I, e 69-A\nLançamento julgado improcedente em definitivo: o que acontece com o depósito?",
+   "verso": "É restituído DE OFÍCIO, em até 60 dias, com SELIC. (Conversão em receita é para quem perdeu.)\n(nota:8697 e :8752)",
+   "topico": "Lei 6.537/73: efeitos das decisões, inadimplemento, dívida ativa e parcelamento",
+   "subtopico": "Geral",
+   "heading": "- Lei 6.537/73: efeitos das decisões, inadimplemento, dívida ativa e parcelamento",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Legislação Tributária Estadual (RS) - Erros de 18 a 20-11.json",
+   "id": 133
+  },
+  {
+   "frente": "Lei 9.298/91, art. 4º\nCrédito abaixo do piso que a PGE não ajuizou: está perdoado?",
+   "verso": "Não. Continua inscrito em Dívida Ativa e é cobrado pela via administrativa.\n(nota:8839)",
+   "topico": "Lei 9.298/91: cobrança judicial da Dívida Ativa",
+   "subtopico": "Geral",
+   "heading": "- Lei 9.298/91: cobrança judicial da Dívida Ativa",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Legislação Tributária Estadual (RS) - Erros de 18 a 20-11.json",
+   "id": 134
+  },
+  {
+   "frente": "Lei 9.298/91, art. 3º\nA PGE pode desistir da execução de crédito dentro do piso em que condição?",
+   "verso": "Se não houver embargos, salvo desistência do embargante sem ônus para a Fazenda.\n(O ato conjunto PGE–Sefaz é do prazo de remessa da CDA.)\n(nota:8838)",
+   "topico": "Lei 9.298/91: cobrança judicial da Dívida Ativa",
+   "subtopico": "Geral",
+   "heading": "- Lei 9.298/91: cobrança judicial da Dívida Ativa",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Legislação Tributária Estadual (RS) - Erros de 18 a 20-11.json",
+   "id": 135
+  },
+  {
+   "frente": "Lei 6.537/73 · consulta\nA consulta exclui a punibilidade de quais infrações? E se for feita após o início do procedimento fiscal?",
+   "verso": "Exclui só as infrações MERAMENTE FORMAIS (art. 77, III).\nFormulada após o início de procedimento fiscal: NÃO produz efeitos (art. 78, III).\nErrou 2 vezes em 20/11.\n(SEFAZ RS/P2 - LTE (RS).md:8925-8926)",
+   "topico": "Lei 6.537/73: consulta, apreensão, restituição e Termo de Conformidade",
+   "subtopico": "Geral",
+   "heading": "- Lei 6.537/73: consulta, apreensão, restituição e Termo de Conformidade",
+   "tags": [
+    "reincidente",
+    "recorrente"
+   ],
+   "origem": "Erros recorrentes - Ilusões e reincidentes (21-11).json",
+   "id": 136
+  },
+  {
+   "frente": "Lei 6.537/73, art. 77\nConsulta válida: quais os efeitos quanto ao tributo não vencido, ao vencido e à infração formal?",
+   "verso": "Não vencido: prazo suspenso.\nVencido: vale como denúncia espontânea, se pagar em 15 dias da solução.\nInfração meramente formal: punibilidade excluída.\n(nota:8925 e :8945)",
+   "topico": "Lei 6.537/73: consulta, apreensão, restituição e Termo de Conformidade",
+   "subtopico": "Geral",
+   "heading": "- Lei 6.537/73: consulta, apreensão, restituição e Termo de Conformidade",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Legislação Tributária Estadual (RS) - Erros de 18 a 20-11.json",
+   "id": 137
+  },
+  {
+   "frente": "Lei 6.537/73, arts. 78 e 80\nConsulta formulada depois do início do procedimento fiscal: que efeito tem? Cabe recurso da solução?",
+   "verso": "Nenhum efeito (também a com dados inexatos ou protelatória).\nA solução é irrecorrível (chefia do órgão, em 30 dias).\n(nota:8924-8926 e :8963)",
+   "topico": "Lei 6.537/73: consulta, apreensão, restituição e Termo de Conformidade",
+   "subtopico": "Geral",
+   "heading": "- Lei 6.537/73: consulta, apreensão, restituição e Termo de Conformidade",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Legislação Tributária Estadual (RS) - Erros de 18 a 20-11.json",
+   "id": 138
+  },
+  {
+   "frente": "Lei 6.537/73, art. 96-A\nTermo de Conformidade Tributária: pode ser coletivo? Que proteção dá?",
+   "verso": "Individual ou coletivo. Na vigência, nenhum procedimento fiscal sobre o objeto contra quem age em estrita consonância com ele.\n(nota:9108)",
+   "topico": "Lei 6.537/73: consulta, apreensão, restituição e Termo de Conformidade",
+   "subtopico": "Geral",
+   "heading": "- Lei 6.537/73: consulta, apreensão, restituição e Termo de Conformidade",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Legislação Tributária Estadual (RS) - Erros de 18 a 20-11.json",
+   "id": 139
+  },
+  {
+   "frente": "Lei 6.537/73, arts. 92 a 95\nCabe restituição de tributo já objeto de decisão administrativa definitiva? Pedido mal instruído?",
+   "verso": "Não cabe restituição nesse caso.\nMal instruído: intimação com 20 dias para completar, sob pena de arquivamento.\n(nota:9080-9104)",
+   "topico": "Lei 6.537/73: consulta, apreensão, restituição e Termo de Conformidade",
+   "subtopico": "Geral",
+   "heading": "- Lei 6.537/73: consulta, apreensão, restituição e Termo de Conformidade",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Legislação Tributária Estadual (RS) - Erros de 18 a 20-11.json",
+   "id": 140
+  },
+  {
+   "frente": "Lei 8.109/85, art. 3º, § 1º\nComo se prova a isenção de quem tem Certificado de Regularidade do ICMS? E a da microempresa?",
+   "verso": "Certificado de Regularidade: com o próprio certificado.\nMicroempresa e microprodutor rural: documento do órgão estadual.\n(nota:10517-10518)",
+   "topico": "Lei 8.109/85: isenções (art. 3º)",
+   "subtopico": "Geral",
+   "heading": "- Lei 8.109/85: isenções (art. 3º)",
+   "tags": [
+    "erros_18a20_11",
+    "recorrente"
+   ],
+   "origem": "Legislação Tributária Estadual (RS) - Erros de 18 a 20-11.json",
+   "id": 141
+  },
+  {
+   "frente": "Lei 8.109/85, art. 4º\nAlvará anual concedido pela 1ª vez no 3º trimestre: quanto paga de taxa?",
+   "verso": "Proporcional aos TRIMESTRES não decorridos.\n(nota:10638 e :10665)",
+   "topico": "Lei 8.109/85: renovação, pagamento e mora (arts. 4º a 7º)",
+   "subtopico": "Geral",
+   "heading": "- Lei 8.109/85: renovação, pagamento e mora (arts. 4º a 7º)",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Legislação Tributária Estadual (RS) - Erros de 18 a 20-11.json",
+   "id": 142
+  },
+  {
+   "frente": "Lei 8.109/85, art. 5º\nPrazos de renovação: alvará anual, Título II, Título VII e mensal?",
+   "verso": "Anual: até 31 de março.\nTítulo II: 120 dias antes do fim da vigência.\nTítulo VII: último dia útil do ano.\nMensal: até o dia 5 do mês.\n(nota:10639 e :10671)",
+   "topico": "Lei 8.109/85: renovação, pagamento e mora (arts. 4º a 7º)",
+   "subtopico": "Geral",
+   "heading": "- Lei 8.109/85: renovação, pagamento e mora (arts. 4º a 7º)",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Legislação Tributária Estadual (RS) - Erros de 18 a 20-11.json",
+   "id": 143
+  }
+ ]
+}

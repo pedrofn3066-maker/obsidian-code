@@ -1,0 +1,43 @@
+{
+ "baralho": "P1 - Auditoria::Erros e recorrentes",
+ "fonte": "Reorganizado em 22/11/2026 a partir dos baralhos por data (em antigos/) e dos erros recorrentes de Questoes/Aula; tópico = ## da nota, subtópico = ###",
+ "total": 3,
+ "cards": [
+  {
+   "frente": "Presunção de omissão de receitas\nEmpresa escritura empréstimo bancário que nunca existiu. Qual o efeito no balanço?",
+   "verso": "Passivo FICTÍCIO (registrado e não existe) e caixa superavaliado.\nOculto = existe e não foi registrado; fictício = registrado e não existe.\n(SEFAZ-SP 2025 Q73; nota:907-912 e :989-995)",
+   "topico": "Testes em Áreas Específicas das Demonstrações Contábeis",
+   "subtopico": "Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)",
+   "heading": "Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Auditoria - Erros de 18 a 20-11.json",
+   "id": 1
+  },
+  {
+   "frente": "Decreto 6.022/2007: usuários do SPED\nQuais são os três grupos de usuários do SPED?",
+   "verso": "1) a Receita Federal;\n2) os fiscos de Estados, DF e Municípios, mediante convênio;\n3) órgãos da administração pública FEDERAL direta e indireta com atribuição legal de regulação, normatização, controle e fiscalização.\n(Decreto 6.022/2007, art. 3º; nota:1299-1302)",
+   "topico": "Auditoria Fiscal",
+   "subtopico": "1. DECRETO Nº 6.022/2007",
+   "heading": "1. DECRETO Nº 6.022/2007",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Auditoria - Erros de 18 a 20-11.json",
+   "id": 2
+  },
+  {
+   "frente": "ECD e ECF\nTransmitida a ECD, o que ela supre, o que o recibo dispensa e o que não some?",
+   "verso": "Supre a escrituração em papel; o recibo dispensa a autenticação dos livros na Junta.\nNÃO dispensa a guarda dos livros e documentos nos prazos legais.\n(IN RFB 2.003/2021; Decreto 6.022/2007; nota:1707 e :1298)",
+   "topico": "Auditoria Fiscal",
+   "subtopico": "4. ECD e ECF (outros módulos do SPED)",
+   "heading": "4. ECD e ECF (outros módulos do SPED)",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Auditoria - Erros de 18 a 20-11.json",
+   "id": 3
+  }
+ ]
+}

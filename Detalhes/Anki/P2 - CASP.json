@@ -1,0 +1,60 @@
+{
+ "baralho": "P2 - CASP::Erros e recorrentes",
+ "fonte": "Reorganizado em 22/11/2026 a partir dos baralhos por data (em antigos/) e dos erros recorrentes de Questoes/Aula; tópico = ## da nota, subtópico = ###",
+ "total": 4,
+ "cards": [
+  {
+   "frente": "Impairment no setor público\nDepois de reconhecer a perda, sobre que valor segue a depreciação?",
+   "verso": "Sobre o VALOR CONTÁBIL REVISADO (menos residual), pela vida útil remanescente.\nEx.: contábil 100.000, recuperável 80.000, 4 anos → 80.000 ÷ 4 = 20.000/ano.\nNão é a perda ÷ vida, nem a base antiga.\n4 erros no ponto (acertou em 22/11).\n(P2 - CASP.md:901 · NBC TSP 09 e 10)",
+   "topico": "Redução ao valor recuperável",
+   "subtopico": "Mecânica do teste — igual nas duas normas",
+   "heading": "Mecânica do teste — igual nas duas normas",
+   "tags": [
+    "reincidente",
+    "recorrente"
+   ],
+   "origem": "recorrentes 22-11",
+   "id": 1
+  },
+  {
+   "frente": "Impairment no setor público\nO valor contábil comparado com o recuperável já desconta o quê?",
+   "verso": "Custo − depreciação acumulada − PERDAS JÁ REGISTRADAS.\nEx.: 200 − 50 − 20 = 130; recuperável 125 → perda 5 (não 25).\n2 erros, 1 com certeza.\n(P2 - CASP.md:893 · NBC TSP 09)",
+   "topico": "Redução ao valor recuperável",
+   "subtopico": "Mecânica do teste — igual nas duas normas",
+   "heading": "Mecânica do teste — igual nas duas normas",
+   "tags": [
+    "reincidente",
+    "ilusao",
+    "recorrente"
+   ],
+   "origem": "recorrentes 22-11",
+   "id": 2
+  },
+  {
+   "frente": "Balanço Orçamentário\nDespesa executada é a empenhada, a liquidada ou a paga? Despesas pagas incluem restos a pagar?",
+   "verso": "Despesa executada = EMPENHADA.\nDespesas pagas NÃO incluem pagamento de restos a pagar.\n(P2 - CASP.md:2400 e 2421)",
+   "topico": "Balanço Orçamentário",
+   "subtopico": "Colunas do Quadro Principal",
+   "heading": "Colunas do Quadro Principal",
+   "tags": [
+    "reincidente",
+    "recorrente"
+   ],
+   "origem": "Erros recorrentes - Ilusões e reincidentes (21-11).json",
+   "id": 3
+  },
+  {
+   "frente": "Restos a pagar NÃO processados\nComo se calcula o saldo a pagar?",
+   "verso": "Inscritos em exercícios anteriores + inscritos em 31/12 do exercício anterior − PAGOS − CANCELADOS.\nOs liquidados aparecem no quadro, mas NÃO entram na conta.\n4 erros.\n(P2 - CASP.md:2467)",
+   "topico": "Balanço Orçamentário",
+   "subtopico": "Restos a pagar — os dois quadros",
+   "heading": "Restos a pagar — os dois quadros",
+   "tags": [
+    "reincidente",
+    "recorrente"
+   ],
+   "origem": "Erros recorrentes - Ilusões e reincidentes (21-11).json",
+   "id": 4
+  }
+ ]
+}

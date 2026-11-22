@@ -37,6 +37,74 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 22/11
+
+> [!calendar]- 📅 22/11/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 22/11 05:17 · Direito Administrativo · Treino de prazos mínimos de propostas pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — serviço especial por menor preço: 25 dias úteis; o 10 é do serviço comum
+> > Licitação de **serviço especial**, critério de **menor preço**. O prazo mínimo para apresentar propostas, contado da divulgação do edital, é de:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">10 dias úteis.</mark>
+> > (B) 15 dias úteis.
+> > (C) <mark style="background:#affad1">25 dias úteis.</mark>
+> > (D) 35 dias úteis.
+> > (E) 60 dias úteis.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Serviço por menor preço ou maior desconto tem dois prazos: ==comum <span class="g-prazo">10 dias úteis</span>== e ==especial <span class="g-prazo">25 dias úteis</span>==. **(A)** pegou o prazo do serviço comum. Da outra vez você foi para o 35; agora para o 10: o par 10/25 ainda não está fixado.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Objeto/critério | Prazo (dias úteis) |
+> > > | --- | --- |
+> > > | bens, menor preço | 8 |
+> > > | serviço comum, menor preço | 10 |
+> > > | serviço especial, menor preço | 25 |
+> > > | semi-integrada / técnica e preço / melhor técnica | 35 |
+> > > | contratação integrada | 60 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (16/11: 35; hoje: 10). A FCC cerca o 25 pelos dois lados.
+> >
+> > > [!tip] 💡 Macete
+> > > Especial = 25, um quarto de século de especialidade; comum = 10.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Julgamento, habilitação e encerramento (arts. 55 a 71)]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Administrativo.md:3306-3307` (Lei 14.133/2021, art. 55, II, a e b)
+>
+> > [!question]- 22/11 06:01 · Direito Administrativo · Treino de prazos mínimos de propostas pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — obra especial por maior desconto: 25 dias úteis; 35 é semi-integrada e técnica e preço
+> > Licitação de **obra especial de engenharia**, critério de **maior desconto**. O prazo mínimo para apresentar propostas é de:
+> >
+> > (A) 8 dias úteis.
+> > (B) 10 dias úteis.
+> > (C) 15 dias úteis.
+> > (D) <mark style="background:#affad1">25 dias úteis.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">35 dias úteis.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O par do art. 55, II vale para ==serviços e obras== julgados por ==menor preço ou maior desconto==: comum <span class="g-prazo">10 dias úteis</span>; ==especial <span class="g-prazo">25 dias úteis</span>==, inclusive obra especial de engenharia. **(E)** voltou ao 35, que é da semi-integrada e das hipóteses residuais (e da técnica e preço, inciso IV). Maior desconto tem o mesmo prazo do menor preço.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Objeto/critério | Prazo (dias úteis) |
+> > > | --- | --- |
+> > > | serviço ou obra comum, menor preço ou maior desconto | 10 |
+> > > | serviço ou obra especial, menor preço ou maior desconto | 25 |
+> > > | semi-integrada e residuais | 35 |
+> > > | integrada | 60 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > 3ª vez em 7 dias (16/11: 35; 22/11 P1: 10; 22/11 P2: 35). Trocar o critério (maior desconto) não muda o prazo.
+> >
+> > > [!tip] 💡 Macete
+> > > Menor preço ou maior desconto: 10 o comum, 25 o especial. 35 só quando o regime ou o critério muda (semi-integrada, técnica e preço).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Julgamento, habilitação e encerramento (arts. 55 a 71)]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Administrativo.md:3306-3309` (Lei 14.133/2021, art. 55, II, a, b e d)
+
 ### 18/11
 
 > [!calendar]- 📅 18/11/2026 (1 dúvida · clique para expandir)

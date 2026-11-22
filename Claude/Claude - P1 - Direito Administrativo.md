@@ -8,6 +8,39 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 22/11
+
+> [!question]- 22/11/2026 · P1 - Direito Administrativo · serviço especial por menor preço: 25 dias úteis; o 10 é do serviço comum (análise enxuta do lote P1 da /slot S4)
+> **Explicação do Tutor:**
+> Serviços por menor preço: ==comum 10== e ==especial 25== dias úteis. 35 é semi-integrada, técnica e preço ou melhor técnica; 60 é integrada; 8 e 15 são de bens.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Objeto/critério | Prazo (dias úteis) |
+> > | --- | --- |
+> > | bens, menor preço | 8 |
+> > | serviço comum, menor preço | 10 |
+> > | serviço especial, menor preço | 25 |
+> > | semi-integrada / técnica e preço / melhor técnica | 35 |
+> > | contratação integrada | 60 |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Administrativo#Julgamento, habilitação e encerramento (arts. 55 a 71)]] — `MATERIAS/P1 - Direito Administrativo.md:3306-3307` (Lei 14.133/2021, art. 55, II, a e b)
+
+> [!question]- 22/11/2026 · P1 - Direito Administrativo · obra especial por maior desconto: 25 dias úteis; 35 é semi-integrada e técnica e preço (análise enxuta do lote P2 da /slot S4)
+> **Explicação do Tutor:**
+> No art. 55, II, quem decide é o par ==critério + objeto==: menor preço ou maior desconto dá ==10 (comum)== e ==25 (especial)==, serviço ou obra. 35 é semi-integrada e residuais; 60 é integrada.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Objeto/critério | Prazo (dias úteis) |
+> > | --- | --- |
+> > | serviço ou obra comum, menor preço ou maior desconto | 10 |
+> > | serviço ou obra especial, menor preço ou maior desconto | 25 |
+> > | semi-integrada e residuais | 35 |
+> > | integrada | 60 |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Administrativo#Julgamento, habilitação e encerramento (arts. 55 a 71)]] — `MATERIAS/P1 - Direito Administrativo.md:3306-3309` (Lei 14.133/2021, art. 55, II, a, b e d)
+
 ### 18/11
 
 > [!question]- 18/11/2026 · P1 - Direito Administrativo · encarregado não é agente de tratamento (análise enxuta do lote R3 da /revisao S1)

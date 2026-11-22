@@ -8,6 +8,46 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 22/11
+
+> [!question]- 22/11/2026 · P1 - Estatística · X − Y: subtrai médias, soma variâncias (análise enxuta do lote P3 da /slot S4)
+> **Explicação do Tutor:**
+> X ± Y (independentes): ==média = μ1 ± μ2==; ==variância = σ1² + σ2²== nos dois casos. Desvio padrão não se soma: soma-se a variância e tira-se a raiz.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Estatística#Distribuições Contínuas]] — `MATERIAS/P1 - Estatística.md:1166` e `:1168`
+
+> [!question]- 22/11/2026 · P1 - Estatística · não ocorrem ambos é 1 − P(A∩B), não 1 − P(A∪B) (ilusão de saber, reincidente) (análise enxuta do lote P5 da /slot S4)
+> **Explicação do Tutor:**
+> "Não ocorrem ambos" = ==1 − P(A∩B)==: só o miolo sai.
+> "Nem A nem B" = ==1 − P(A∪B)==: sai tudo que tem A ou B.
+> Pergunte: o enunciado nega o "e" ou o "ou"?
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Expressão | Complementar de | Fórmula |
+> > | --- | --- | --- |
+> > | não ocorrem ambos | interseção | 1 − P(A∩B) |
+> > | nem A nem B | união | 1 − P(A∪B) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Estatística#Probabilidade do Evento Complementar]] — MATERIAS/P1 - Estatística.md:924-926 e lupa :931
+
+> [!question]- 22/11/2026 · P1 - Estatística · nem A nem B = produto dos complementares (0,42); 0,88 é não ocorrem ambos (troca do par, 2ª vez no dia) (análise enxuta do lote P6 da /slot S4)
+> **Explicação do Tutor:**
+> ==Nem A nem B== = fora dos dois círculos = 1 − P(A∪B); com independentes, (1−P(A))(1−P(B)).
+> ==Não ocorrem ambos== = fora só do miolo = 1 − P(A∩B).
+> Antes de calcular, desenhe a região que sobra.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Pergunta | Fórmula | Aqui |
+> > | --- | --- | --- |
+> > | nem A nem B (nenhum) | 1 − P(A∪B) = (1−P(A))(1−P(B)) | 0,42 |
+> > | não ocorrem ambos | 1 − P(A∩B) | 0,88 |
+> > | pelo menos um | P(A∪B) | 0,58 |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Estatística#Probabilidade do Evento Complementar]] — MATERIAS/P1 - Estatística.md:924 e lupa :930
+
 ### 20/11
 
 > [!question]- 20/11/2026 · P1 - Estatística · excludentes com P > 0 são dependentes (análise enxuta do lote R1 da /revisao S1)

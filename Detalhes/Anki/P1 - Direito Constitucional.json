@@ -1,0 +1,61 @@
+{
+ "baralho": "P1 - Direito Constitucional::Erros e recorrentes",
+ "fonte": "Reorganizado em 22/11/2026 a partir dos baralhos por data (em antigos/) e dos erros recorrentes de Questoes/Aula; tópico = ## da nota, subtópico = ###",
+ "total": 4,
+ "cards": [
+  {
+   "frente": "Municípios\nMunicípio não consta do art. 24 (concorrente). Pode legislar sobre essas matérias?",
+   "verso": "Sim: compete-lhe SUPLEMENTAR a legislação federal e a estadual no que couber (art. 30, II).\nIlusão de saber em 13/11.\n(P1 - Direito Constitucional.md:2384)",
+   "topico": "Organização do Estado (arts. 18 a 33)",
+   "subtopico": "Municípios - Organização e Competências (arts. 29 a 31 da CF/1988)",
+   "heading": "Municípios - Organização e Competências (arts. 29 a 31 da CF/1988)",
+   "tags": [
+    "ilusao",
+    "recorrente"
+   ],
+   "origem": "Erros recorrentes - Ilusões e reincidentes (21-11).json",
+   "id": 1
+  },
+  {
+   "frente": "Intervenção do Estado em Município (CF, art. 35, IV)\nProvimento do TJ: decreto vinculado ou discricionário? Passa pela Assembleia?",
+   "verso": "VINCULADO e SEM controle da Assembleia. O PGJ representa, o TJ dá provimento e requisita ao Governador.\nIncisos I a III (dívida fundada 2 anos, contas, ensino/saúde): espontânea, discricionária, com Assembleia.\nNão cabe RE contra o acórdão do TJ (Súmula 637).\n(P1 - Direito Constitucional.md:2486 e 2525)",
+   "topico": "Intervenção Federal e Estadual (arts. 34 a 36 da CF/1988)",
+   "subtopico": "Geral",
+   "heading": "- Intervenção Federal e Estadual (arts. 34 a 36 da CF/1988);",
+   "tags": [
+    "ilusao",
+    "reincidente",
+    "recorrente"
+   ],
+   "origem": "Erros recorrentes - Ilusões e reincidentes (21-11).json",
+   "id": 2
+  },
+  {
+   "frente": "Intervenção estadual em Município por ordem judicial\nQuem provoca, o Governador pode recusar e a Assembleia aprecia?",
+   "verso": "O TJ dá provimento a representação (para prover execução de lei, ordem ou decisão judicial).\nO Governador fica VINCULADO a decretar.\nDispensa-se a apreciação da Assembleia; o decreto se limita a suspender o ato, se bastar.\nRequisição do STF/STJ/TSE é da intervenção FEDERAL.\n3 erros, 1 com certeza.\n(P1 - Direito Constitucional.md:1650-1661 · CF, arts. 35, IV, e 36, § 3º)",
+   "topico": "Intervenção Federal e Estadual (arts. 34 a 36 da CF/1988)",
+   "subtopico": "Geral",
+   "heading": "- Intervenção Federal e Estadual (arts. 34 a 36 da CF/1988);",
+   "tags": [
+    "reincidente",
+    "ilusao",
+    "recorrente"
+   ],
+   "origem": "recorrentes 22-11",
+   "id": 3
+  },
+  {
+   "frente": "Espécies normativas do Legislativo\nQue veículo sai de: competência do CN com sanção, exclusiva do CN, privativa de cada Casa e delegação ao Presidente?",
+   "verso": "CN com sanção: LEI.\nExclusiva do CN (sem sanção): DECRETO LEGISLATIVO.\nPrivativa de cada Casa: RESOLUÇÃO.\nExceção: delegação ao Presidente é do CN, mas sai por RESOLUÇÃO.\n3 erros no ponto.\n(P1 - Direito Constitucional.md:2172-2174 e :2245)",
+   "topico": "Poder Legislativo (arts. 44 a 75)",
+   "subtopico": "Das Atribuições do Congresso Nacional (arts. 48 a 50 da CF/1988)",
+   "heading": "- Das Atribuições do Congresso Nacional (arts. 48 a 50 da CF/1988)",
+   "tags": [
+    "reincidente",
+    "recorrente"
+   ],
+   "origem": "recorrentes 22-11",
+   "id": 4
+  }
+ ]
+}

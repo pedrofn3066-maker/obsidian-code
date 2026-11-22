@@ -8,6 +8,33 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 22/11
+
+> [!question]- 22/11/2026 · P1 - Direito Empresarial · inabilitação vai da decretação até a sentença de extinção das obrigações, sem prazo fixo (reincidente) (análise enxuta do lote P5 da /slot S4)
+> **Explicação do Tutor:**
+> Inabilitação do falido: da ==decretação da falência== até a ==sentença que extingue as obrigações==.
+> Não há prazo em anos, e o encerramento da falência sozinho não basta.
+> Acabou, ele pede ao juiz a anotação no registro.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Empresarial#Falido e autofalência]] — MATERIAS/P1 - Direito Empresarial.md:767 (Lei 11.101/2005, art. 102)
+
+> [!question]- 22/11/2026 · P1 - Direito Empresarial · pagar dívida não vencida no termo legal é ineficaz sem prova de fraude; conluio é da revocatória (reincidente) (análise enxuta do lote P6 da /slot S4)
+> **Explicação do Tutor:**
+> Pagar ==dívida não vencida no termo legal== é ==ineficaz== perante a massa, sem prova de fraude e mesmo com credor de boa-fé.
+> Conluio e prejuízo são requisitos só da ==revocatória== (atos fora da lista).
+> Ineficaz não é nulo: só não vale contra a massa.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Art. 129 (ineficácia) | Art. 130 (revocatória) |
+> > | --- | --- | --- |
+> > | Atos | lista fechada | qualquer ato |
+> > | Prova de fraude | não | conluio e prejuízo |
+> > | Boa-fé do terceiro | irrelevante | afasta |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Empresarial#Ineficácia e ação revocatória]] — MATERIAS/P1 - Direito Empresarial.md:819-820 (Lei 11.101/2005, arts. 129 e 130)
+
 ### 19/11
 
 > [!question]- 19/11/2026 · P1 - Direito Empresarial · extraconcursais precedem todos os concursais (análise enxuta do lote R1 da /revisao S1)

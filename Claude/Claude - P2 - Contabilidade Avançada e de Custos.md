@@ -8,6 +8,106 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 22/11
+
+> [!question]- 22/11/2026 · P2 - Contabilidade Avançada e de Custos · waiver obtido até a data do balanço, com carência de 12 meses ou mais, mantém no não circulante (análise enxuta do lote P1 da /slot S4)
+> **Explicação do Tutor:**
+> Covenant violado leva ao ==circulante==, **salvo** waiver obtido ==até a data do balanço== com carência de ==pelo menos 12 meses== após ela. A data da violação não importa; importa a data da concordância do credor.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação em 31/12 | Classificação |
+> > | --- | --- |
+> > | covenant violado, sem waiver | circulante |
+> > | waiver até 31/12, carência ≥ 12 meses | não circulante |
+> > | waiver depois de 31/12, antes da emissão | circulante |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#4. Regras Específicas do Balanço Patrimonial (itens 54 a 80A)]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6063-6064` (CPC 26, itens 74 e 75)
+
+> [!question]- 22/11/2026 · P2 - Contabilidade Avançada e de Custos · real desvalorizado aumenta a dívida em dólar: despesa financeira (análise enxuta do lote P3 da /slot S4)
+> **Explicação do Tutor:**
+> Passivo em moeda estrangeira: ==dólar sobe (real desvaloriza) → dívida sobe → despesa financeira==; dólar cai → receita financeira. Atualiza pela taxa ==do balanço==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Câmbio no fechamento | Dívida em reais | Resultado |
+> > | --- | --- | --- |
+> > | real desvaloriza (dólar sobe) | aumenta | despesa financeira |
+> > | real valoriza (dólar cai) | diminui | receita financeira |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Variações Cambiais em Moeda Estrangeira (CPC 02)]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3104` · Lei 6.404/76, art. 184, II
+
+> [!question]- 22/11/2026 · P2 - Contabilidade Avançada e de Custos · valor justo é valor de saída visto pelo mercado (análise enxuta do lote P3 da /slot S4)
+> **Explicação do Tutor:**
+> Valor justo olha para o ==mercado na saída==; valor em uso olha para a ==entidade na saída==; custo histórico e corrente são ==entrada==. Valor justo não soma nem desconta custos de transação.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Base | Perspectiva | Fluxo |
+> > | --- | --- | --- |
+> > | custo histórico / corrente | transação | entrada |
+> > | valor justo | mercado | saída |
+> > | valor em uso | entidade | saída |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Capítulo 6: Bases de Mensuração]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:432` e `:437` · Estrutura Conceitual, itens 6.12–6.19
+
+> [!question]- 22/11/2026 · P2 - Contabilidade Avançada e de Custos · reversão vai até o valor que o ativo teria sem a perda, não até o recuperável (análise enxuta do lote P4 da /slot S4)
+> **Explicação do Tutor:**
+> Recuperável > contábil com perda anterior → ==reversão==, limitada ao ==menor== entre a perda já reconhecida e o ==valor contábil depreciado sem a perda==. O saldo para no custo depreciado, não no recuperável.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Limite | Saldo máximo |
+> > | --- | --- |
+> > | perda já reconhecida | 300 + 100 = 400 |
+> > | contábil sem a perda | 360 |
+> > | vale o menor | 360 → reversão de 60 |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#2.3. Roteiro de Cálculo e Reconhecimento da Perda]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2315` e `:2341-2343` · CPC 01
+
+> [!question]- 22/11/2026 · P2 - Contabilidade Avançada e de Custos · premissa própria da entidade é valor em uso, não valor justo (análise enxuta do lote P4 da /slot S4)
+> **Explicação do Tutor:**
+> Valor justo = ==mercado na saída==; valor em uso = ==entidade na saída==. 'Premissas próprias da entidade' na alternativa aponta sempre para o valor em uso (ou de cumprimento, no passivo).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Base | Perspectiva | Fluxo |
+> > | --- | --- | --- |
+> > | custo histórico / corrente | transação | entrada |
+> > | valor justo | mercado | saída |
+> > | valor em uso | entidade | saída |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Capítulo 6: Bases de Mensuração]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:432-433` e `:437` · Estrutura Conceitual, itens 6.12–6.20
+
+> [!question]- 22/11/2026 · P2 - Contabilidade Avançada e de Custos · Descartou a afirmativa I (no custo histórico do passivo, os custos de transação são deduzidos do valor recebido), que é verdadeira. (análise enxuta do lote 1 da /aula)
+> **Explicação do Tutor:**
+> No ==custo histórico== o custo de transação acompanha o caixa: no ativo <span class="g-cond">soma</span>, no passivo <span class="g-cond">deduz</span> (recebe 100, paga 3, o passivo nasce por 97). Você aceitou II e III e duvidou só do lado do passivo.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Base | Custos de transação |
+> > | --- | --- |
+> > | Custo histórico | somam no ativo; deduzidos do passivo |
+> > | Valor justo | não entram |
+> > | Valor em uso/cumprimento | não inclui os da aquisição; inclui o VP dos da alienação/cumprimento |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Capítulo 6: Bases de Mensuração]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:430` · CPC 00 (R2) (pdf-md 22, p. 66–70)
+
+> [!question]- 22/11/2026 · P2 - Contabilidade Avançada e de Custos · Trocou custo corrente (entrada: quanto custaria repor hoje, com custos de transação) pela definição de valor justo (saída: preço de venda entre participantes do mercado). (análise enxuta do lote 2 da /aula)
+> **Explicação do Tutor:**
+> O ==custo corrente== é o "comprar de novo hoje": <span class="g-cond">entrada</span>, com custos de transação somados. O preço de <span class="g-cond">venda</span> entre participantes é o ==valor justo==. Chute entre duas bases de valor atual.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Base | Entrada/saída | Custos de transação |
+> > | --- | --- | --- |
+> > | Custo histórico | entrada (passado) | somam no ativo; deduzidos do passivo |
+> > | Custo corrente | entrada (hoje) | somam no ativo; deduzidos do passivo |
+> > | Valor justo | saída (mercado) | não entram |
+> > | Valor em uso | saída (entidade) | inclui os da alienação |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Capítulo 6: Bases de Mensuração]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:434` · CPC 00 (R2) (pdf-md 22:735, p. 69–70)
+
 ### 21/11
 
 > [!question]- 21/11/2026 · P2 - Contabilidade Avançada e de Custos · waiver depois da data do balanço não salva o não circulante (análise enxuta do lote R1 da /revisao S1)

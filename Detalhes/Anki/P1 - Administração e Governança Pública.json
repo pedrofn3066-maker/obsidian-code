@@ -1,0 +1,31 @@
+{
+ "baralho": "P1 - Administração e Governança Pública::Erros e recorrentes",
+ "fonte": "Reorganizado em 22/11/2026 a partir dos baralhos por data (em antigos/) e dos erros recorrentes de Questoes/Aula; tópico = ## da nota, subtópico = ###",
+ "total": 2,
+ "cards": [
+  {
+   "frente": "Formas do gerencialismo: o usuário\nComo o gerencialismo puro, o consumerismo e a PSO veem o usuário do serviço público, e qual o foco de cada um?",
+   "verso": "Gerencialismo puro: contribuinte (taxpayer), foco na eficiência.\nConsumerismo: cliente, foco na efetividade e na qualidade.\nPSO: cidadão, foco na equidade, accountability e participação.\nMacete: paga → compra → participa.\n(nota:96, 107-108, 117-118)",
+   "topico": "Evolução da administração pública no Brasil",
+   "subtopico": "1. REFORMAS ADMINISTRATIVAS",
+   "heading": "1. REFORMAS ADMINISTRATIVAS",
+   "tags": [
+    "erros_20_11"
+   ],
+   "origem": "Administração e Governança Pública - Erros dos slots S4 e S5 (20-11).json",
+   "id": 1
+  },
+  {
+   "frente": "Consumerismo e cidadão\nO consumerismo trata o usuário do serviço público como cidadão?",
+   "verso": "Não. Trata como cliente, e não o considera cidadão; essa visão limitada é uma das disfunções dele. Cidadão só na PSO.\n(nota:108, 111, 118)",
+   "topico": "Evolução da administração pública no Brasil",
+   "subtopico": "1. REFORMAS ADMINISTRATIVAS",
+   "heading": "1. REFORMAS ADMINISTRATIVAS",
+   "tags": [
+    "erros_20_11"
+   ],
+   "origem": "Administração e Governança Pública - Erros dos slots S4 e S5 (20-11).json",
+   "id": 2
+  }
+ ]
+}

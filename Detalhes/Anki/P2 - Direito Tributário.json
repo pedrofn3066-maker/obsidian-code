@@ -1,0 +1,410 @@
+{
+ "baralho": "P2 - Direito Tributário::Erros e recorrentes",
+ "fonte": "Reorganizado em 22/11/2026 a partir dos baralhos por data (em antigos/) e dos erros recorrentes de Questoes/Aula; tópico = ## da nota, subtópico = ###",
+ "total": 31,
+ "cards": [
+  {
+   "frente": "Espécies tributárias\nA destinação da receita importa para a natureza do tributo?",
+   "verso": "Para impostos e taxas, não (CTN, art. 4º). Para os FINALÍSTICOS (contribuições especiais e empréstimo compulsório), SIM.\nIlusão de saber em 16/11.\n(P2 - Direito Tributário.md:186 e 204)",
+   "topico": "Natureza Jurídica dos Tributos",
+   "subtopico": "Correntes sobre as espécies e o critério da base de cálculo",
+   "heading": "Correntes sobre as espécies e o critério da base de cálculo",
+   "tags": [
+    "ilusao",
+    "recorrente"
+   ],
+   "origem": "Erros recorrentes - Ilusões e reincidentes (21-11).json",
+   "id": 1
+  },
+  {
+   "frente": "Competência tributária: características\nO ente é obrigado a exercer a competência tributária que a CF lhe deu?",
+   "verso": "Não. O exercício é facultativo: o ente decide se institui (ex.: o IGF, art. 153, VII, nunca foi instituído).\nMas a competência é inalterável, irrenunciável, indelegável e imprescritível.\n(nota:1088)",
+   "topico": "Competência Tributária",
+   "subtopico": "Características e classificação da competência",
+   "heading": "Características e classificação da competência",
+   "tags": [
+    "direito_tributario",
+    "erros_slot_2011"
+   ],
+   "origem": "Direito Tributário - Erros do slot S3 (20-11).json",
+   "id": 2
+  },
+  {
+   "frente": "Competência tributária: LRF, art. 11\nO ente deixa de instituir um tributo da sua competência. Em que caso a LRF veda transferências voluntárias a ele?",
+   "verso": "Só se o tributo não instituído for IMPOSTO.\nO caput do art. 11 põe 'todos os tributos' como requisito de gestão; a sanção alcança só os impostos.\n(LC 101/2000, art. 11; nota:1088)",
+   "topico": "Competência Tributária",
+   "subtopico": "Características e classificação da competência",
+   "heading": "Características e classificação da competência",
+   "tags": [
+    "direito_tributario",
+    "erros_slot_2011"
+   ],
+   "origem": "Direito Tributário - Erros do slot S3 (20-11).json",
+   "id": 3
+  },
+  {
+   "frente": "Competência tributária: pegadinha da LRF\nMunicípio não institui taxa de coleta de lixo. Fica impedido de receber transferências voluntárias?",
+   "verso": "Não. A vedação da LRF é só para imposto não instituído; taxa não instituída não gera a sanção.\n(LC 101/2000, art. 11; nota:1088)",
+   "topico": "Competência Tributária",
+   "subtopico": "Características e classificação da competência",
+   "heading": "Características e classificação da competência",
+   "tags": [
+    "direito_tributario",
+    "erros_slot_2011"
+   ],
+   "origem": "Direito Tributário - Erros do slot S3 (20-11).json",
+   "id": 4
+  },
+  {
+   "frente": "Imposto extraordinário de guerra (IEG)\nEm que hipótese a União pode instituir o IEG? Guerra civil serve?",
+   "verso": "Na iminência ou no caso de GUERRA EXTERNA.\nGuerra civil não autoriza o IEG.\n(CF, art. 154, II; nota:1104)",
+   "topico": "Competência Tributária",
+   "subtopico": "Características e classificação da competência",
+   "heading": "Características e classificação da competência",
+   "tags": [
+    "direito_tributario",
+    "erros_slot_2011"
+   ],
+   "origem": "Direito Tributário - Erros do slot S3 (20-11).json",
+   "id": 5
+  },
+  {
+   "frente": "Imposto extraordinário de guerra (IEG)\nQual o veículo do IEG e ele precisa ser não cumulativo?",
+   "verso": "Lei ordinária ou medida provisória (sem reserva de LC).\nPode ser cumulativo.\n(CF, art. 154, II; nota:1104)",
+   "topico": "Competência Tributária",
+   "subtopico": "Características e classificação da competência",
+   "heading": "Características e classificação da competência",
+   "tags": [
+    "direito_tributario",
+    "erros_slot_2011"
+   ],
+   "origem": "Direito Tributário - Erros do slot S3 (20-11).json",
+   "id": 6
+  },
+  {
+   "frente": "Imposto extraordinário de guerra (IEG)\nO fato gerador do IEG é a própria guerra? Até quando ele dura?",
+   "verso": "Não: o FG é um fato econômico do contribuinte, compreendido ou não na competência da União.\nÉ suprimido em até 5 anos da celebração da paz.\n(CF, art. 154, II; CTN, art. 76; nota:1104)",
+   "topico": "Competência Tributária",
+   "subtopico": "Características e classificação da competência",
+   "heading": "Características e classificação da competência",
+   "tags": [
+    "direito_tributario",
+    "erros_slot_2011"
+   ],
+   "origem": "Direito Tributário - Erros do slot S3 (20-11).json",
+   "id": 7
+  },
+  {
+   "frente": "Residual × extraordinária\nCompare o imposto residual e o IEG: veículo, cumulatividade e hipótese.",
+   "verso": "Residual: lei complementar, não cumulativo, FG/BC diversos dos discriminados, a qualquer tempo.\nIEG: lei ordinária ou MP, pode ser cumulativo, só guerra externa (iminência ou caso).\n(CF, art. 154, I e II; nota:1102-1104)",
+   "topico": "Competência Tributária",
+   "subtopico": "Características e classificação da competência",
+   "heading": "Características e classificação da competência",
+   "tags": [
+    "direito_tributario",
+    "erros_slot_2011"
+   ],
+   "origem": "Direito Tributário - Erros do slot S3 (20-11).json",
+   "id": 8
+  },
+  {
+   "frente": "Bitributação × bis in idem\nQual a diferença entre bis in idem e bitributação, e qual é vedada?",
+   "verso": "Bis in idem: o MESMO ente tributa o mesmo FG mais de uma vez → não é vedado.\nBitributação: entes DISTINTOS tributam o mesmo FG → vedada (invasão de competência), salvo o IEG.\n(nota:1106)",
+   "topico": "Competência Tributária",
+   "subtopico": "Características e classificação da competência",
+   "heading": "Características e classificação da competência",
+   "tags": [
+    "direito_tributario",
+    "erros_slot_2011"
+   ],
+   "origem": "Direito Tributário - Erros do slot S3 (20-11).json",
+   "id": 9
+  },
+  {
+   "frente": "Bitributação × bis in idem\nIRPJ e CSLL sobre o mesmo lucro: bitributação ou bis in idem?",
+   "verso": "Bis in idem (os dois são da União), e é permitido. O mesmo vale para PIS + COFINS.\n(nota:1106)",
+   "topico": "Competência Tributária",
+   "subtopico": "Características e classificação da competência",
+   "heading": "Características e classificação da competência",
+   "tags": [
+    "direito_tributario",
+    "erros_slot_2011"
+   ],
+   "origem": "Direito Tributário - Erros do slot S3 (20-11).json",
+   "id": 10
+  },
+  {
+   "frente": "Bitributação × bis in idem\nQual a única exceção à vedação da bitributação?",
+   "verso": "O imposto extraordinário de guerra (pode ter FG compreendido ou não na competência da União).\n(CF, art. 154, II; nota:1104-1106)",
+   "topico": "Competência Tributária",
+   "subtopico": "Características e classificação da competência",
+   "heading": "Características e classificação da competência",
+   "tags": [
+    "direito_tributario",
+    "erros_slot_2011"
+   ],
+   "origem": "Direito Tributário - Erros do slot S3 (20-11).json",
+   "id": 11
+  },
+  {
+   "frente": "Bitributação × bis in idem\nII e ISS sobre a mesma importação de serviço configuram bitributação?",
+   "verso": "Não. Os fatos geradores são distintos (RE 429.306).\n(nota:1106)",
+   "topico": "Competência Tributária",
+   "subtopico": "Características e classificação da competência",
+   "heading": "Características e classificação da competência",
+   "tags": [
+    "direito_tributario",
+    "erros_slot_2011"
+   ],
+   "origem": "Direito Tributário - Erros do slot S3 (20-11).json",
+   "id": 12
+  },
+  {
+   "frente": "Competência tributária\nO exercício é obrigatório? Qual a sanção da LRF?",
+   "verso": "FACULTATIVO. A LRF (art. 11) só pune quem não institui IMPOSTOS: veda transferências voluntárias. Taxas e contribuições ficam fora.\n(P2 - Direito Tributário.md:1088)",
+   "topico": "Competência Tributária",
+   "subtopico": "Características e classificação da competência",
+   "heading": "Características e classificação da competência",
+   "tags": [
+    "reincidente",
+    "recorrente"
+   ],
+   "origem": "Erros recorrentes - Ilusões e reincidentes (21-11).json",
+   "id": 13
+  },
+  {
+   "frente": "CTN · normas complementares\nQuais são? Decreto é norma complementar?",
+   "verso": "São 4: atos normativos das autoridades; decisões administrativas com eficácia normativa dada por lei; PRÁTICAS REITERADAS das autoridades; convênios entre os entes.\nDECRETO NÃO é: ele está no caput, como norma complementada.\nSeguir norma complementar exclui penalidade, juros de mora e correção da base.\n3 erros no ponto (o último em 22/11).\n(P2 - Direito Tributário.md:1234-1240 · CTN, art. 100)",
+   "topico": "Legislação Tributária",
+   "subtopico": "Fontes da legislação tributária (arts. 96 a 100 do CTN)",
+   "heading": "Fontes da legislação tributária (arts. 96 a 100 do CTN)",
+   "tags": [
+    "reincidente",
+    "recorrente"
+   ],
+   "origem": "recorrentes 22-11",
+   "id": 14
+  },
+  {
+   "frente": "Denúncia espontânea (CTN, art. 138)\nO que se paga junto?",
+   "verso": "Tributo + JUROS DE MORA. Sem multa punitiva nem moratória.\nFeita após o início de procedimento de fiscalização ligado à infração não é espontânea.\n2 erros com certeza.\n(P2 - Direito Tributário.md:1818)",
+   "topico": "Responsabilidade Tributária",
+   "subtopico": "Geral",
+   "heading": "Responsabilidade Tributária",
+   "tags": [
+    "ilusao",
+    "recorrente"
+   ],
+   "origem": "Erros recorrentes - Ilusões e reincidentes (21-11).json",
+   "id": 15
+  },
+  {
+   "frente": "Lançamento: mudança de critério jurídico\nNovo critério jurídico do lançamento (inclusive por sentença arbitral) alcança, para o mesmo sujeito passivo, quais fatos?",
+   "verso": "Só fato gerador ocorrido DEPOIS da sua introdução. O marco é a data do fato gerador, não a do lançamento.\n(CTN, art. 146; LC 236/2026; nota:2091 e :2094)",
+   "topico": "Crédito Tributário",
+   "subtopico": "Constituição do crédito e lançamento (LC 236/2026)",
+   "heading": "Constituição do crédito e lançamento (LC 236/2026)",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Direito Tributário - Erros do slot S3 (20-11).json",
+   "id": 16
+  },
+  {
+   "frente": "Decadência no lançamento por homologação\nHouve pagamento parcial, sem dolo, fraude ou simulação. De quando conta a decadência para lançar a diferença?",
+   "verso": "Da ocorrência do FATO GERADOR (art. 150, §§ 4º e 6º).\nO 1º dia do exercício seguinte (art. 173, I) é para quando nada foi pago ou houve dolo, fraude ou simulação.\n(CTN, art. 150, §§ 4º a 6º; nota:2101 e :2105)",
+   "topico": "Crédito Tributário",
+   "subtopico": "Constituição do crédito e lançamento (LC 236/2026)",
+   "heading": "Constituição do crédito e lançamento (LC 236/2026)",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Direito Tributário - Erros do slot S3 (20-11).json",
+   "id": 17
+  },
+  {
+   "frente": "Depósito do montante integral\nNa via administrativa, o que o depósito integral acrescenta? E se o processo judicial for extinto sem mérito?",
+   "verso": "Na administrativa, só evita os juros de mora (a impugnação já suspende).\nExtinto sem mérito, o depósito converte-se em renda da Fazenda (REsp 901.052).\n(CTN, art. 151; nota:2159)",
+   "topico": "Crédito Tributário",
+   "subtopico": "Art. 151 atualizado (LC 236/2026), parcelamento e depósito",
+   "heading": "Art. 151 atualizado (LC 236/2026), parcelamento e depósito",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Direito Tributário - Erros do slot S3 (20-11).json",
+   "id": 18
+  },
+  {
+   "frente": "Prescrição · Súmula 653/STJ\nPedido de parcelamento INDEFERIDO interrompe a prescrição?",
+   "verso": "SIM: o pedido, mesmo indeferido, interrompe (é reconhecimento do débito).\nParcelamento ≠ denúncia espontânea (Tema 101).\n3 erros, 2 com certeza.\n(P2 - Direito Tributário.md:2318)",
+   "topico": "Crédito Tributário",
+   "subtopico": "Extinção: arbitragem, mediação, indébito e prescrição (LC 236/2026)",
+   "heading": "Extinção: arbitragem, mediação, indébito e prescrição (LC 236/2026)",
+   "tags": [
+    "ilusao",
+    "reincidente",
+    "recorrente"
+   ],
+   "origem": "Erros recorrentes - Ilusões e reincidentes (21-11).json",
+   "id": 19
+  },
+  {
+   "frente": "Decadência (art. 173)\nTermo inicial geral × após anulação do lançamento por vício formal?",
+   "verso": "Geral: 1º dia do EXERCÍCIO SEGUINTE àquele em que o lançamento poderia ter sido feito.\nVício formal: data em que se torna DEFINITIVA a decisão que anulou o lançamento.\nEx.: fato de 2018 sem pagamento → decadência em 31/12/2023.\n(P2 - Direito Tributário.md:2497)",
+   "topico": "Crédito Tributário",
+   "subtopico": "Extinção: arbitragem, mediação, indébito e prescrição (LC 236/2026)",
+   "heading": "Extinção: arbitragem, mediação, indébito e prescrição (LC 236/2026)",
+   "tags": [
+    "ilusao",
+    "reincidente",
+    "recorrente"
+   ],
+   "origem": "Erros recorrentes - Ilusões e reincidentes (21-11).json",
+   "id": 20
+  },
+  {
+   "frente": "Simples Nacional · crédito de ICMS\nQuando o OPTANTE não consigna o crédito na nota, e quando o ADQUIRENTE não se credita?",
+   "verso": "Duas listas, dois destinatários.\nEMITENTE optante não consigna: valor fixo, ICMS não devido pelo Simples, isenção estadual na faixa, operação imune, regime de caixa, comunicação e transporte.\nADQUIRENTE não se credita: mercadoria que não vai para comercialização ou industrialização (uso e consumo).\nOperação interna não impede nada.\n4 erros no ponto.\n(P2 - Direito Tributário.md:4233-4243 · Res. CGSN 140/2018, arts. 58 a 62)",
+   "topico": "Simples Nacional",
+   "subtopico": "Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)",
+   "heading": "Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)",
+   "tags": [
+    "reincidente",
+    "recorrente"
+   ],
+   "origem": "recorrentes 22-11",
+   "id": 21
+  },
+  {
+   "frente": "ISS: locação de bens móveis (SV 31)\nIncide ISS sobre a locação de bens móveis?",
+   "verso": "Não. A SV 31 declara inconstitucional o ISS sobre locação de bens móveis (locar é dar, não fazer).\n(SV 31; nota:6484-6487)",
+   "topico": "Impostos Federais, Estaduais, Municipais",
+   "subtopico": "IPTU, ISS e ITBI: jurisprudência nova",
+   "heading": "IPTU, ISS e ITBI: jurisprudência nova",
+   "tags": [
+    "direito_tributario",
+    "erros_slot_2011"
+   ],
+   "origem": "Direito Tributário - Erros do slot S3 (20-11).json",
+   "id": 22
+  },
+  {
+   "frente": "ISS: locação com serviço junto\nContrato de locação de máquina inclui manutenção. Sobre o que incide o ISS?",
+   "verso": "Só sobre o serviço concomitante (a manutenção), não sobre o valor total da locação.\n(ARE 656.709; nota:6484)",
+   "topico": "Impostos Federais, Estaduais, Municipais",
+   "subtopico": "IPTU, ISS e ITBI: jurisprudência nova",
+   "heading": "IPTU, ISS e ITBI: jurisprudência nova",
+   "tags": [
+    "direito_tributario",
+    "erros_slot_2011"
+   ],
+   "origem": "Direito Tributário - Erros do slot S3 (20-11).json",
+   "id": 23
+  },
+  {
+   "frente": "ISS × ICMS: farmácia de manipulação (Tema 379)\nFarmácia de manipulação: qual imposto no manipulado sob encomenda e qual no produto de prateleira?",
+   "verso": "Sob encomenda → ISS.\nPronto, de prateleira → ICMS.\n(A banca inverte a ordem nas alternativas.)\n(STF, Tema 379; nota:6484)",
+   "topico": "Impostos Federais, Estaduais, Municipais",
+   "subtopico": "IPTU, ISS e ITBI: jurisprudência nova",
+   "heading": "IPTU, ISS e ITBI: jurisprudência nova",
+   "tags": [
+    "direito_tributario",
+    "erros_slot_2011"
+   ],
+   "origem": "Direito Tributário - Erros do slot S3 (20-11).json",
+   "id": 24
+  },
+  {
+   "frente": "ITBI: momento do fato gerador (Tema 1.124)\nQuando ocorre o fato gerador do ITBI?",
+   "verso": "Só com o registro da transferência da propriedade no Registro de Imóveis (CC, art. 1.245).\nCobrar antes disso é inconstitucional.\n(STF, Tema 1.124; nota:6605)",
+   "topico": "Impostos Federais, Estaduais, Municipais",
+   "subtopico": "7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)",
+   "heading": "7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)",
+   "tags": [
+    "direito_tributario",
+    "erros_slot_2011"
+   ],
+   "origem": "Direito Tributário - Erros do slot S3 (20-11).json",
+   "id": 25
+  },
+  {
+   "frente": "ITBI: momento do fato gerador (Tema 1.124)\nPromessa de compra e venda quitada e registrada em títulos e documentos gera ITBI?",
+   "verso": "Não. Promessa, cessão e contrato de gaveta, mesmo quitados ou registrados em títulos e documentos, não transferem a propriedade.\nO cartório certo é o Registro de Imóveis.\n(STF, Tema 1.124; nota:6606)",
+   "topico": "Impostos Federais, Estaduais, Municipais",
+   "subtopico": "7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)",
+   "heading": "7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)",
+   "tags": [
+    "direito_tributario",
+    "erros_slot_2011"
+   ],
+   "origem": "Direito Tributário - Erros do slot S3 (20-11).json",
+   "id": 26
+  },
+  {
+   "frente": "ITBI: integralização de capital (Tema 796)\nAté onde vai a imunidade do ITBI na integralização de capital com imóvel?",
+   "verso": "Só até o valor do capital subscrito (o que vira quota).\nO que excede e vai para reserva de capital (ágio na subscrição) paga ITBI.\n(STF, Tema 796; nota:6609)",
+   "topico": "Impostos Federais, Estaduais, Municipais",
+   "subtopico": "7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)",
+   "heading": "7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)",
+   "tags": [
+    "direito_tributario",
+    "erros_slot_2011"
+   ],
+   "origem": "Direito Tributário - Erros do slot S3 (20-11).json",
+   "id": 27
+  },
+  {
+   "frente": "ITBI: integralização de capital (Tema 796)\nSócio subscreve R$ 200 mil e integraliza com imóvel de R$ 500 mil; R$ 300 mil vão para reserva de capital. Sobre quanto incide o ITBI?",
+   "verso": "Sobre os R$ 300 mil que excedem o capital subscrito. Os R$ 200 mil são imunes.\n(STF, Tema 796; nota:6609)",
+   "topico": "Impostos Federais, Estaduais, Municipais",
+   "subtopico": "7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)",
+   "heading": "7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)",
+   "tags": [
+    "direito_tributario",
+    "erros_slot_2011"
+   ],
+   "origem": "Direito Tributário - Erros do slot S3 (20-11).json",
+   "id": 28
+  },
+  {
+   "frente": "ITBI: integralização × atividade preponderante (Tema 1.348)\nA ressalva da atividade imobiliária preponderante (art. 37 do CTN) afasta a imunidade na integralização de capital?",
+   "verso": "Não. Na integralização a imunidade é incondicionada; a ressalva vale só para fusão, incorporação, cisão ou extinção.\n(STF, Tema 1.348; nota:6611)",
+   "topico": "Impostos Federais, Estaduais, Municipais",
+   "subtopico": "7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)",
+   "heading": "7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)",
+   "tags": [
+    "direito_tributario",
+    "erros_slot_2011"
+   ],
+   "origem": "Direito Tributário - Erros do slot S3 (20-11).json",
+   "id": 29
+  },
+  {
+   "frente": "ITBI (STF, Temas 1.124 e 796)\nQuando ocorre o fato gerador? E a imunidade na integralização de capital vai até onde?",
+   "verso": "Fato gerador: só no REGISTRO no Registro de Imóveis (compromisso, escritura, contrato de gaveta não).\nImunidade: só até o CAPITAL SUBSCRITO; o excedente levado a reserva de capital paga ITBI.\n(P2 - Direito Tributário.md:6605-6609)",
+   "topico": "Impostos Federais, Estaduais, Municipais",
+   "subtopico": "7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)",
+   "heading": "7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)",
+   "tags": [
+    "reincidente",
+    "recorrente"
+   ],
+   "origem": "Erros recorrentes - Ilusões e reincidentes (21-11).json",
+   "id": 30
+  },
+  {
+   "frente": "Multa isolada (STF, Tema 487)\nTeto com tributo vinculado? E sem tributo, só com valor da operação?",
+   "verso": "Com tributo vinculado: 60% do tributo (até 100% com agravantes).\nSem tributo, com valor de operação: 20% desse valor (até 30% com agravantes).\n5 erros, 1 com certeza.\n(P2 - Direito Tributário.md:7697)",
+   "topico": "Jurisprudência em Matéria Tributária",
+   "subtopico": "Geral",
+   "heading": "Jurisprudência em Matéria Tributária",
+   "tags": [
+    "ilusao",
+    "reincidente",
+    "recorrente"
+   ],
+   "origem": "Erros recorrentes - Ilusões e reincidentes (21-11).json",
+   "id": 31
+  }
+ ]
+}

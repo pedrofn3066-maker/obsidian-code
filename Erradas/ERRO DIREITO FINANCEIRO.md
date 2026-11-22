@@ -28,6 +28,38 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 22/11
+
+> [!calendar]- 📅 22/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 22/11 06:01 · Direito Financeiro · Treino de despesas de exercícios anteriores pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — RAP com prescrição interrompida entra como DEA
+> > Pode ser paga como despesa de exercícios anteriores, à conta de dotação específica do orçamento atual:
+> >
+> > (A) <mark style="background:#affad1">restos a pagar com prescrição interrompida.</mark>
+> > (B) despesa empenhada e liquidada no ano anterior, inscrita em restos a pagar processados e ainda não prescrita.
+> > (C) despesa do exercício seguinte, antecipada.
+> > (D) despesa de 2025 paga com o crédito de 2025 reaberto.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">dívida fundada, por definição.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A DEA tem ==três portas== no art. 37 da Lei 4.320: (1) despesa com ==crédito próprio e saldo== que não se processou na época; (2) ==restos a pagar com prescrição interrompida==; (3) compromissos reconhecidos depois do encerramento do exercício. **(E)** não tem base: dívida fundada é outro instituto. **(B)** é RAP vivo, pago de forma extraorçamentária, sem dotação nova.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Como paga |
+> > > | --- | --- |
+> > > | RAP inscrito e não prescrito | extraorçamentário (RAP) |
+> > > | RAP com prescrição interrompida | DEA, dotação do orçamento atual |
+> > > | crédito próprio, não processado na época | DEA |
+> > > | compromisso reconhecido após o encerramento | DEA |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC lista as três hipóteses do art. 37; a do RAP com prescrição interrompida é a que menos se lembra.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Financeiro#- Despesa de exercícios anteriores]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Financeiro.md:1131` e `:1143` (Lei 4.320/64, art. 37)
+
 ### 21/11
 
 > [!calendar]- 📅 21/11/2026 (2 dúvidas · clique para expandir)

@@ -32,7 +32,7 @@ for (const f of lista) {
     }
   } catch (e) { /* json que não é baralho */ }
 }
-let estado = { cards: {}, novos: {}, partes: {}, ultimo: null };
+let estado = { cards: {}, novos: {}, partes: {}, filtros: {}, ultimo: null };
 if (await ad.exists(ESTADO)) {
   try { estado = Object.assign(estado, JSON.parse(await ad.read(ESTADO))); }
   catch (e) { new Notice("estado-flashcards.json ilegível: começando do zero"); }
@@ -60,7 +60,10 @@ css.textContent = `
 .fc-modos{display:inline-flex;background:var(--background-modifier-form-field);border-radius:10px;padding:3px;gap:2px}
 .fc-modos button{background:transparent;box-shadow:none;border:0;border-radius:8px;padding:5px 12px;color:var(--text-muted);cursor:pointer;font-size:.9em}
 .fc-modos button.on{background:var(--background-primary);color:var(--text-normal);box-shadow:0 1px 3px rgba(0,0,0,.12);font-weight:600}
-.fc-partes{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px;align-items:center}
+.fc-partes{display:flex;flex-direction:column;gap:8px;margin-bottom:14px}
+.fc-partes .linha{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.fc-partes .linha.sub{padding-left:14px;border-left:2px solid var(--background-modifier-border)}
+.fc-partes button.rec{font-weight:700}
 .fc-partes .rot{font-size:.75em;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text-faint);margin-right:4px}
 .fc-partes button{height:auto;padding:4px 11px;border-radius:999px;font-size:.82em;cursor:pointer;background:var(--background-secondary);color:var(--text-muted);border:1px solid var(--background-modifier-border);box-shadow:none}
 .fc-partes button i{font-style:normal;opacity:.6;margin-left:4px}
@@ -172,36 +175,86 @@ teclas.innerHTML = "<kbd>espaço</kbd> vira · <kbd>1</kbd> errei · <kbd>2</kbd
 
 let b, sel_, fila, livre, atual, virado, feitos, erros, total, repetidos;
 
-// ---------- partes do baralho (campo "grupo" do card) ----------
+// ---------- filtros do baralho: tópico (## da nota) → subtópico (###) e só recorrentes ----------
 // b = baralho escolhido (null quando "Todos os baralhos"); sel_ = baralhos em estudo
-const grupos = bx => bx ? [...new Set(bx.cards.map(c => c.grupo).filter(Boolean))] : [];
-const escolhidas = () => b ? (estado.partes[b.arquivo] || []).filter(g => grupos(b).includes(g)) : [];
+// card sem "topico" (baralho antigo) usa o "grupo" como tópico
+const topo_ = c => c.topico || c.grupo || "Sem tópico";
+const sub_ = c => c.subtopico || "Geral";
+const chaveSub = c => topo_(c) + "›" + sub_(c);
+const ehRec = c => (c.tags || []).some(t => t === "recorrente" || t === "reincidente" || t === "ilusao");
+const unicos = a => [...new Set(a)];
+function filtro() {
+  if (!b) return { t: [], s: [], rec: false };
+  estado.filtros = estado.filtros || {};
+  const f = Object.assign({ t: [], s: [], rec: false }, estado.filtros[b.arquivo]);
+  const ts = new Set(b.cards.map(topo_));
+  f.t = f.t.filter(x => ts.has(x));
+  const ss = new Set(b.cards.filter(c => f.t.includes(topo_(c))).map(chaveSub));
+  f.s = f.s.filter(x => ss.has(x));
+  return f;
+}
+const gravarFiltro = f => { estado.filtros[b.arquivo] = f; salvar(); montar(livre); };
+const passaTopico = (f, c) => {
+  if (!f.t.length) return true;
+  const t = topo_(c);
+  if (!f.t.includes(t)) return false;
+  const subs = f.s.filter(x => x.startsWith(t + "›"));
+  return !subs.length || subs.includes(chaveSub(c));
+};
 const cardsAtivos = () => {
   if (!b) return sel_.flatMap(x => x.cards);
-  const e = escolhidas(); return e.length ? b.cards.filter(c => e.includes(c.grupo)) : b.cards;
+  const f = filtro();
+  return b.cards.filter(c => (!f.rec || ehRec(c)) && passaTopico(f, c));
+};
+const descFiltro = () => {
+  const f = filtro(), p = [];
+  if (f.rec) p.push("só recorrentes");
+  if (f.t.length) p.push(f.t.join(", "));
+  if (f.s.length) p.push(f.s.map(x => x.split("›")[1]).join(", "));
+  return p.join(" · ");
 };
 
 function desenharPartes() {
   partesBox.innerHTML = "";
-  const gs = grupos(b);
-  partesBox.style.display = gs.length > 1 ? "" : "none";
-  if (gs.length < 2) return;
-  el("span", partesBox, "Partes", "rot");
-  const e = escolhidas();
-  const botao = (rot, cs, on, clique) => {
-    const bt = el("button", partesBox, rot);
+  const ts = b ? unicos(b.cards.map(topo_)) : [];
+  const temRec = b && b.cards.some(ehRec);
+  partesBox.style.display = b && (ts.length > 1 || temRec) ? "" : "none";
+  if (!b) return;
+  const f = filtro();
+  const base = b.cards.filter(c => !f.rec || ehRec(c));
+  const botao = (pai, rot, cs, on, clique, cls) => {
+    const bt = el("button", pai, rot, cls);
     const venc = cs.filter(c => { const s = estado.cards[chave(c)]; return s && s.p <= hoje; }).length;
     el("i", bt, String(cs.length));
     if (venc) el("i", bt, "· " + venc + " hoje", "v");
     bt.classList.toggle("on", on);
     bt.onclick = clique;
   };
-  botao("Tudo", b.cards, !e.length, () => { estado.partes[b.arquivo] = []; salvar(); montar(livre); });
-  for (const g of gs) botao(g, b.cards.filter(c => c.grupo === g), e.includes(g), () => {
-    const atual_ = escolhidas();
-    estado.partes[b.arquivo] = atual_.includes(g) ? atual_.filter(x => x !== g) : atual_.concat([g]);
-    salvar(); montar(livre);
-  });
+  const l1 = el("div", partesBox, null, "linha");
+  el("span", l1, "Tópicos", "rot");
+  botao(l1, "Tudo", base, !f.t.length, () => gravarFiltro({ t: [], s: [], rec: f.rec }));
+  for (const t of ts) {
+    const cs = base.filter(c => topo_(c) === t);
+    if (!cs.length) continue;
+    botao(l1, t, cs, f.t.includes(t), () => {
+      const nt = f.t.includes(t) ? f.t.filter(x => x !== t) : f.t.concat([t]);
+      gravarFiltro({ t: nt, s: f.s.filter(x => nt.some(y => x.startsWith(y + "›"))), rec: f.rec });
+    });
+  }
+  if (temRec) botao(l1, "★ Só recorrentes", b.cards.filter(ehRec), f.rec, () => gravarFiltro({ t: f.t, s: f.s, rec: !f.rec }), "rec");
+  // subtópicos dos tópicos escolhidos
+  const subs = unicos(base.filter(c => f.t.includes(topo_(c))).map(chaveSub));
+  if (subs.length > 1 || (subs.length === 1 && !subs[0].endsWith("›Geral"))) {
+    const l2 = el("div", partesBox, null, "linha sub");
+    el("span", l2, "Subtópicos", "rot");
+    for (const k of subs) {
+      const [t, s] = k.split("›");
+      const rot = f.t.length > 1 ? t + " › " + s : s;
+      botao(l2, rot, base.filter(c => chaveSub(c) === k), f.s.includes(k), () => {
+        gravarFiltro({ t: f.t, s: f.s.includes(k) ? f.s.filter(x => x !== k) : f.s.concat([k]), rec: f.rec });
+      });
+    }
+  }
 }
 
 function contar() {
@@ -272,7 +325,7 @@ function mostrar() {
     const fim = el("div", card, null, "fc-fim");
     el("div", fim, livre ? "Treino livre concluído" : (feitos ? "Agenda de hoje concluída" : "Nada para revisar hoje"), "grande");
     if (feitos) el("p", fim, (feitos - erros) + " de " + feitos + " certos (" + Math.round(100 * (feitos - erros) / feitos) + "%)");
-    if (escolhidas().length) el("p", fim, "Partes: " + escolhidas().join(", ") + " (clique em Tudo para o baralho inteiro)");
+    if (descFiltro()) el("p", fim, "Filtro: " + descFiltro() + " (clique em Tudo e desligue ★ para o baralho inteiro)");
     if (!livre && k.novos) el("p", fim, k.novos + " cards novos entram nos próximos dias (até " + NOVOS_POR_DIA + " por dia)");
     if (k.prox) el("p", fim, "Próxima revisão: " + m(k.prox).format("DD/MM"));
     teclas.style.visibility = "hidden";
@@ -287,6 +340,8 @@ function mostrar() {
   else if (s) el("span", meta, "revisão · " + rotDias(dias(s.n)), "fc-tag rev");
   else el("span", meta, "novo", "fc-tag novo");
   if (!b) el("span", meta, atual._b.nome, "fc-tag livre");
+  if (ehRec(atual)) el("span", meta, "★ recorrente", "fc-tag rev");
+  el("span", meta, topo_(atual) + (sub_(atual) !== "Geral" ? " › " + sub_(atual) : ""), "fc-end");
   if (p.end) el("span", meta, p.end, "fc-end");
   el("div", card, p.corpo, "fc-frente");
   const acoes = el("div", card, null, "fc-acoes");

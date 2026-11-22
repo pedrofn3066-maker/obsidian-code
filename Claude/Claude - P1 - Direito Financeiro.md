@@ -8,6 +8,23 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 22/11
+
+> [!question]- 22/11/2026 · P1 - Direito Financeiro · RAP com prescrição interrompida entra como DEA (análise enxuta do lote P2 da /slot S4)
+> **Explicação do Tutor:**
+> DEA (art. 37 da Lei 4.320) cobre ==três casos==: crédito próprio com saldo não processado na época, ==RAP com prescrição interrompida== e compromissos reconhecidos após o encerramento. Paga-se com ==dotação específica do orçamento atual==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Como paga |
+> > | --- | --- |
+> > | RAP inscrito e não prescrito | extraorçamentário (RAP) |
+> > | RAP com prescrição interrompida | DEA, dotação do orçamento atual |
+> > | crédito próprio, não processado na época | DEA |
+> > | compromisso reconhecido após o encerramento | DEA |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Financeiro#- Despesa de exercícios anteriores]] — `MATERIAS/P1 - Direito Financeiro.md:1131` e `:1143` (Lei 4.320/64, art. 37)
+
 ### 21/11
 
 > [!question]- 21/11/2026 · P1 - Direito Financeiro · o que é regionalizado no PPA e no PLOA (análise enxuta do lote P5 da /slot S4)

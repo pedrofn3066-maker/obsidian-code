@@ -1,0 +1,67 @@
+{
+ "baralho": "P2 - Tecnologia da Informação::Erros e recorrentes",
+ "fonte": "Reorganizado em 22/11/2026 a partir dos baralhos por data (em antigos/) e dos erros recorrentes de Questoes/Aula; tópico = ## da nota, subtópico = ###",
+ "total": 5,
+ "cards": [
+  {
+   "frente": "Tecnologias de BPM: BAM × BPA\nQual monitora o desempenho em tempo real e emite alertas? E o que faz a outra?",
+   "verso": "BAM (Business Activity Monitoring): monitora em tempo real e alerta não conformidade — o M é de monitorar.\nBPA (Business Process Analysis): modelagem em múltiplas dimensões.\n(nota:831, 835)",
+   "topico": "Gerenciamento de Processos de Negócio (BPM/BPMN)",
+   "subtopico": "Business Process Management — BPM",
+   "heading": "- Business Process Management — BPM",
+   "tags": [
+    "erros_20_11"
+   ],
+   "origem": "Tecnologia da Informação - Erros dos slots S4 e S5 (20-11).json",
+   "id": 1
+  },
+  {
+   "frente": "Tecnologias de BPM: modelagem\nQuais tecnologias de BPM são de modelagem de processos? E o BPMS?",
+   "verso": "Modelagem: BPA, EA e repository (CESPE, TRE-PE 2016).\nBPMS: reúne um pouco de tudo — modelagem, regras, simulação, automação e acompanhamento.\nBRMS: regras de negócio. BAM: monitoramento.\n(nota:831-839)",
+   "topico": "Gerenciamento de Processos de Negócio (BPM/BPMN)",
+   "subtopico": "Business Process Management — BPM",
+   "heading": "- Business Process Management — BPM",
+   "tags": [
+    "erros_20_11"
+   ],
+   "origem": "Tecnologia da Informação - Erros dos slots S4 e S5 (20-11).json",
+   "id": 2
+  },
+  {
+   "frente": "BPMN: tarefa de serviço\nComo é a tarefa de serviço e como ela difere da de usuário, da manual e da de script?",
+   "verso": "Serviço: o sistema executa sozinho, sem intervenção humana; ícone de duas engrenagens.\nUsuário: pessoa com auxílio de sistema.\nManual: pessoa sem sistema.\nScript: há um roteiro a seguir (checklist).\n(FCC, Infraero 2011; nota:961-966)",
+   "topico": "Gerenciamento de Processos de Negócio (BPM/BPMN)",
+   "subtopico": "Business Process Model and Notation — BPMN",
+   "heading": "- Business Process Model and Notation — BPMN",
+   "tags": [
+    "erros_20_11"
+   ],
+   "origem": "Tecnologia da Informação - Erros dos slots S4 e S5 (20-11).json",
+   "id": 3
+  },
+  {
+   "frente": "COBIT 2019: perfil de risco × cenário de ameaças\nO que mede cada um desses fatores de projeto e quais são as opções?",
+   "verso": "Perfil de risco: categorias de cenários de risco, avaliadas por probabilidade × impacto.\nCenário de ameaças: só normal × alto.\nReincidente (10/11 e 20/11): a palavra \"cenários\" puxa para o fator errado.\n(nota:1489-1491)",
+   "topico": "COBIT 2019",
+   "subtopico": "Componentes, áreas de foco e fatores de projeto",
+   "heading": "Componentes, áreas de foco e fatores de projeto",
+   "tags": [
+    "erros_20_11"
+   ],
+   "origem": "Tecnologia da Informação - Erros dos slots S4 e S5 (20-11).json",
+   "id": 4
+  },
+  {
+   "frente": "COBIT 2019\nQual fator de projeto avalia categorias de cenários de risco por probabilidade × impacto?",
+   "verso": "Perfil de risco. (Cenário de ameaças é só normal × alto.)\n(nota:1489)",
+   "topico": "COBIT 2019",
+   "subtopico": "Componentes, áreas de foco e fatores de projeto",
+   "heading": "Componentes, áreas de foco e fatores de projeto",
+   "tags": [
+    "erros_20_11"
+   ],
+   "origem": "Tecnologia da Informação - Erros dos slots S4 e S5 (20-11).json",
+   "id": 5
+  }
+ ]
+}

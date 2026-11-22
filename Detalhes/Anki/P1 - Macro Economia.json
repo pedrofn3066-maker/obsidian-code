@@ -1,0 +1,21 @@
+{
+ "baralho": "P1 - Macro Economia::Erros e recorrentes",
+ "fonte": "Reorganizado em 22/11/2026 a partir dos baralhos por data (em antigos/) e dos erros recorrentes de Questoes/Aula; tópico = ## da nota, subtópico = ###",
+ "total": 1,
+ "cards": [
+  {
+   "frente": "Balanço de Pagamentos (partidas dobradas)\nAumento de ativos de reserva e redução de obrigações vão a crédito ou a débito?",
+   "verso": "Os dois a DÉBITO.\nCrédito = entra divisa: exportações, receitas, REDUÇÃO de reservas, AUMENTO de obrigações.\nDébito = sai divisa: importações, despesas, AUMENTO de reservas, REDUÇÃO de obrigações.\nMacete: reserva sobe = o país gastou divisa para comprá-la.\n6 erros, 3 com certeza (ilusão de saber).\n(P1 - Macro Economia.md:394-399)",
+   "topico": "Balanço de Pagamentos",
+   "subtopico": "Geral",
+   "heading": "- Balanço de Pagamentos;",
+   "tags": [
+    "ilusao",
+    "reincidente",
+    "recorrente"
+   ],
+   "origem": "Erros recorrentes - Ilusões e reincidentes (21-11).json",
+   "id": 1
+  }
+ ]
+}

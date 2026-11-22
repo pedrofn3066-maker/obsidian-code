@@ -16,6 +16,60 @@ tags:
 
 ### Novembro 2026
 
+> [!calendar]- 📅 22/11/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
+>   * **Assunto:** waiver obtido até a data do balanço, com carência de 12 meses ou mais, mantém no não circulante (lote P1 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** real desvalorizado aumenta a dívida em dólar: despesa financeira (lote P3 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** valor justo é valor de saída visto pelo mercado (lote P3 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** reversão vai até o valor que o ativo teria sem a perda, não até o recuperável (lote P4 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** premissa própria da entidade é valor em uso, não valor justo (lote P4 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** Descartou a afirmativa I (no custo histórico do passivo, os custos de transação são deduzidos do valor recebido), que é verdadeira. (lote 1 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** Trocou custo corrente (entrada: quanto custaria repor hoje, com custos de transação) pela definição de valor justo (saída: preço de venda entre participantes do mercado). (lote 2 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** cada isenção tem sua prova; servidor prova com comunicação da repartição (lote P1 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** lançamento improcedente: restituição de ofício em até 60 dias (lote P3 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** decisão administrativa definitiva fecha a porta da restituição (lote P4 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** saída isenta ou não tributada omitida: 10 UPF-RS fixos (lote P4 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]
+>   * **Assunto:** serviço especial por menor preço: 25 dias úteis; o 10 é do serviço comum (lote P1 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (análise enxuta, com quadro).
+>   * **Assunto:** obra especial por maior desconto: 25 dias úteis; 35 é semi-integrada e técnica e preço (lote P2 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Financeiro|P1 - Direito Financeiro]]
+>   * **Assunto:** RAP com prescrição interrompida entra como DEA (lote P2 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Financeiro (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Estatística|P1 - Estatística]]
+>   * **Assunto:** X − Y: subtrai médias, soma variâncias (lote P3 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Estatística (análise enxuta).
+>   * **Assunto:** não ocorrem ambos é 1 − P(A∩B), não 1 − P(A∪B) (ilusão de saber, reincidente) (lote P5 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Estatística (análise enxuta, com quadro).
+>   * **Assunto:** nem A nem B = produto dos complementares (0,42); 0,88 é não ocorrem ambos (troca do par, 2ª vez no dia) (lote P6 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Estatística (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Empresarial|P1 - Direito Empresarial]]
+>   * **Assunto:** inabilitação vai da decretação até a sentença de extinção das obrigações, sem prazo fixo (reincidente) (lote P5 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Empresarial (análise enxuta).
+>   * **Assunto:** pagar dívida não vencida no termo legal é ineficaz sem prova de fraude; conluio é da revocatória (reincidente) (lote P6 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Empresarial (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
+>   * **Assunto:** escritura não é fato gerador do ITBI; só o registro no Registro de Imóveis (reincidente) (lote P6 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+>   * **Assunto:** decreto não é norma complementar; práticas reiteradas são (reincidente) (lote P6 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
+>   * **Assunto:** crédito de IBS/CBS: 5 anos do 1º dia do período seguinte à apropriação e intransferível (reincidente) (lote P6 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta).
+
 > [!calendar]- 📅 21/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
 >   * **Assunto:** waiver depois da data do balanço não salva o não circulante (lote R1 da /revisao S1).

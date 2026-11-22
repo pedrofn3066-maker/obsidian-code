@@ -1,0 +1,107 @@
+{
+ "baralho": "P1 - Direito Empresarial::Erros e recorrentes",
+ "fonte": "Reorganizado em 22/11/2026 a partir dos baralhos por data (em antigos/) e dos erros recorrentes de Questoes/Aula; tópico = ## da nota, subtópico = ###",
+ "total": 8,
+ "cards": [
+  {
+   "frente": "Falência: ordem de pagamento\nQual a ordem de pagamento na falência entre restituições, extraconcursais e concursais?",
+   "verso": "1º restituições; 2º extraconcursais (art. 84: despesas da massa, tributos de FG posterior à falência); 3º concursais (art. 83: trabalhista até 150 SM, garantia real, tributário…).\nExtraconcursal vem antes até da garantia real.\n(Lei 11.101/2005, arts. 83, 84 e 149; nota:608-646)",
+   "topico": "Recuperação e falência (Lei 11.101/2005)",
+   "subtopico": "Ordem de pagamento na falência",
+   "heading": "Ordem de pagamento na falência",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Direito Empresarial - Erros de 18 a 20-11.json",
+   "id": 1
+  },
+  {
+   "frente": "Falência · ordem de pagamento\nExtraconcursais vêm antes ou depois dos trabalhistas e da garantia real?",
+   "verso": "ANTES de todos os concursais (só depois das restituições).\nTrabalhistas e garantia real lideram só a fila interna dos CONCURSAIS (art. 83).\nExtraconcursais (art. 84): despesas da massa, administrador judicial, tributos de fatos geradores posteriores à falência.\n3 erros no ponto (acertou em 22/11).\n(P1 - Direito Empresarial.md:608-609, 636 e 646 · Lei 11.101, arts. 83, 84 e 149)",
+   "topico": "Recuperação e falência (Lei 11.101/2005)",
+   "subtopico": "Ordem de pagamento na falência",
+   "heading": "Ordem de pagamento na falência",
+   "tags": [
+    "reincidente",
+    "recorrente"
+   ],
+   "origem": "recorrentes 22-11",
+   "id": 2
+  },
+  {
+   "frente": "Falência: restituição do vendedor a crédito\nO vendedor a crédito pode pedir restituição da coisa entregue ao devedor em que condição?",
+   "verso": "Se entregue nos 15 DIAS anteriores ao REQUERIMENTO da falência e se ainda não alienada.\n(Lei 11.101/2005, art. 85, parágrafo único; nota:678 e :686)",
+   "topico": "Recuperação e falência (Lei 11.101/2005)",
+   "subtopico": "Pedido de restituição",
+   "heading": "Pedido de restituição",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Direito Empresarial - Erros de 18 a 20-11.json",
+   "id": 3
+  },
+  {
+   "frente": "Falido: inabilitação\nAté quando o falido fica inabilitado para a atividade empresarial?",
+   "verso": "Da decretação da falência até a sentença que EXTINGUE SUAS OBRIGAÇÕES. Não há prazo em anos.\n(Lei 11.101/2005, art. 102; nota:767)",
+   "topico": "Recuperação e falência (Lei 11.101/2005)",
+   "subtopico": "Falido e autofalência",
+   "heading": "Falido e autofalência",
+   "tags": [
+    "erros_18a20_11",
+    "recorrente"
+   ],
+   "origem": "Direito Empresarial - Erros de 18 a 20-11.json",
+   "id": 4
+  },
+  {
+   "frente": "Ineficácia × revocatória\nPagamento de dívida não vencida dentro do termo legal: precisa provar fraude para ser ineficaz?",
+   "verso": "Não. Os atos do art. 129 são ineficazes objetivamente, com ou sem conhecimento da crise ou intenção de fraudar.\nA revocatória (art. 130) é que exige conluio fraudulento e prejuízo.\n(Lei 11.101/2005, arts. 129 e 130; nota:819-820)",
+   "topico": "Recuperação e falência (Lei 11.101/2005)",
+   "subtopico": "Ineficácia e ação revocatória",
+   "heading": "Ineficácia e ação revocatória",
+   "tags": [
+    "erros_18a20_11",
+    "recorrente"
+   ],
+   "origem": "Direito Empresarial - Erros de 18 a 20-11.json",
+   "id": 5
+  },
+  {
+   "frente": "Recuperação extrajudicial: créditos\nNa recuperação extrajudicial, entram os créditos tributários? E os trabalhistas?",
+   "verso": "Tributários: não se sujeitam.\nTrabalhistas e de acidente de trabalho: só mediante negociação coletiva com o sindicato da categoria.\n(Lei 11.101/2005, art. 161, § 1º; nota:920 e :930)",
+   "topico": "Recuperação e falência (Lei 11.101/2005)",
+   "subtopico": "Recuperação extrajudicial",
+   "heading": "Recuperação extrajudicial",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Direito Empresarial - Erros de 18 a 20-11.json",
+   "id": 6
+  },
+  {
+   "frente": "Recuperação extrajudicial: vedações e efeitos\nO plano extrajudicial pode prever pagamento antecipado? O pedido suspende ações e execuções?",
+   "verso": "Pagamento antecipado de dívidas é vedado (§ 2º).\nO pedido NÃO suspende ações nem execuções (§ 4º).\n(Lei 11.101/2005, art. 161, §§ 2º e 4º; nota:920-921)",
+   "topico": "Recuperação e falência (Lei 11.101/2005)",
+   "subtopico": "Recuperação extrajudicial",
+   "heading": "Recuperação extrajudicial",
+   "tags": [
+    "erros_18a20_11"
+   ],
+   "origem": "Direito Empresarial - Erros de 18 a 20-11.json",
+   "id": 7
+  },
+  {
+   "frente": "Recuperação extrajudicial\nCréditos tributários e trabalhistas se sujeitam ao plano?",
+   "verso": "Tributários: NUNCA (ficam de fora).\nTrabalhistas e de acidente de trabalho: só mediante NEGOCIAÇÃO COLETIVA com o sindicato.\nE o plano não pode prever pagamento antecipado.\n3 erros no ponto (acertou em 22/11).\n(P1 - Direito Empresarial.md:920-921 · Lei 11.101, art. 161, §§ 1º e 2º)",
+   "topico": "Recuperação e falência (Lei 11.101/2005)",
+   "subtopico": "Recuperação extrajudicial",
+   "heading": "Recuperação extrajudicial",
+   "tags": [
+    "reincidente",
+    "recorrente"
+   ],
+   "origem": "recorrentes 22-11",
+   "id": 8
+  }
+ ]
+}

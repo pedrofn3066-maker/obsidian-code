@@ -26,6 +26,94 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 22/11
+
+> [!calendar]- 📅 22/11/2026 (3 dúvidas · clique para expandir)
+> > [!question]- 22/11 08:16 · Estatística · Treino de diferença de normais pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — X − Y: subtrai médias, soma variâncias
+> > X ~ N(50; 16) e Y ~ N(30; 9), independentes (o segundo parâmetro é a variância). A variável X − Y tem:
+> >
+> > (A) média 20 e variância 7
+> > (B) média 80 e variância 25
+> > (C) média 20 e desvio padrão 7
+> > (D) <mark style="background:#affad1">média 20 e variância 25</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">média 80 e variância 7</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Na diferença de normais independentes, a ==média subtrai== (50 − 30 = <span class="g-num">20</span>) e a ==variância sempre soma== (16 + 9 = <span class="g-num">25</span>). **(E)** inverteu as duas operações: somou as médias e subtraiu as variâncias. A incerteza das duas variáveis se acumula, nunca se cancela. Reincidente (19/11).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Subtrair variâncias porque a variável é uma diferença.
+> >
+> > > [!tip] 💡 Macete
+> > > Média segue o sinal; variância só soma.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Estatística#Distribuições Contínuas]]
+> > > **Fonte:** `MATERIAS/P1 - Estatística.md:1166` e `:1168`
+>
+> > [!question]- 22/11 11:58 · Estatística · Treino de evento complementar pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — não ocorrem ambos é 1 − P(A∩B), não 1 − P(A∪B) (ilusão de saber, reincidente)
+> > Sejam A e B eventos com P(A ∩ B) = 0,2. A probabilidade de A e B não ocorrerem ambos é:
+> >
+> > (A) 0,2
+> > (B) <mark style="background:#affad1">0,8</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">1 − P(A ∪ B), qualquer que seja P(A ∪ B)</mark>
+> > (D) P(A) + P(B)
+> > (E) 0,04
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > "Não ocorrem ambos" tira só o miolo: é o complementar da ==interseção==, 1 − P(A∩B) = 1 − 0,2 = <span class="g-num">0,8</span>. Inclui só A, só B e nenhum. A (C) é a fórmula de "nem A nem B" (complementar da ==união==), que exclui também só A e só B. Você trocou interseção por união, com certeza.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Expressão | Complementar de | Fórmula |
+> > > | --- | --- | --- |
+> > > | não ocorrem ambos | interseção | 1 − P(A∩B) |
+> > > | nem A nem B | união | 1 − P(A∪B) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (19/11 e 20/11) e agora com certeza: a palavra "ambos" puxa a união, mas o que se nega é o "e".
+> >
+> > > [!tip] 💡 Macete
+> > > Negou o E (ambos) → 1 − interseção. Negou o OU (nem um nem outro) → 1 − união.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Estatística#Probabilidade do Evento Complementar]]
+> > > **Fonte:** MATERIAS/P1 - Estatística.md:924-926 e lupa :931
+>
+> > [!question]- 22/11 15:54 · Estatística · Treino de nem A nem B com independentes pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — nem A nem B = produto dos complementares (0,42); 0,88 é não ocorrem ambos (troca do par, 2ª vez no dia)
+> > A e B são independentes, com P(A) = 0,3 e P(B) = 0,4. A probabilidade de não ocorrer nem A nem B é:
+> >
+> > (A) 0,30
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">0,88</mark>
+> > (C) 0,12
+> > (D) <mark style="background:#affad1">0,42</mark>
+> > (E) 0,58
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > "Nem A nem B" = nenhum dos dois = complementar da ==união==. Com independentes, é o ==produto dos complementares==: (1 − 0,3)(1 − 0,4) = 0,7 × 0,6 = <span class="g-num">0,42</span>. Os 0,88 que você marcou são 1 − P(A∩B) = 1 − 0,12, ou seja, "não ocorrem ambos", o par trocado de novo, agora no sentido oposto ao da P5. 0,30 é o atalho proibido 1 − P(A) − P(B); 0,58 é a própria união.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Pergunta | Fórmula | Aqui |
+> > > | --- | --- | --- |
+> > > | nem A nem B (nenhum) | 1 − P(A∪B) = (1−P(A))(1−P(B)) | 0,42 |
+> > > | não ocorrem ambos | 1 − P(A∩B) | 0,88 |
+> > > | pelo menos um | P(A∪B) | 0,58 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Segunda troca do par no mesmo dia (P5, questão 3, foi ao contrário). As duas frases negam coisas diferentes.
+> >
+> > > [!tip] 💡 Macete
+> > > "Nem" = nenhum = fora dos dois círculos. "Não ambos" = fora só do miolo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Estatística#Probabilidade do Evento Complementar]]
+> > > **Fonte:** MATERIAS/P1 - Estatística.md:924 e lupa :930
+
 ### 20/11
 
 > [!calendar]- 📅 20/11/2026 (2 dúvidas · clique para expandir)

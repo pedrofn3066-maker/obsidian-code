@@ -1,6 +1,6 @@
 {
  "cards": {
-  "LTE RS - Multas formais (art. 11 Lei 6537).json|Art. 11, I, a (Lei 6.537/73): qual a multa?\nOperar o estabelecimento sem inscrição no CGC/TE": {
+  "P2 - Legislação Tributária Estadual (RS).json|Art. 11, I, a (Lei 6.537/73): qual a multa?\nOperar o estabelecimento sem inscrição no CGC/TE": {
    "n": 0,
    "p": "2026-11-21",
    "u": "2026-11-20",
@@ -11,7 +11,7 @@
     ]
    ]
   },
-  "LTE RS - Multas formais (art. 11 Lei 6537).json|Art. 11, I, b (Lei 6.537/73): qual a multa?\nOmitir informação ou prestar informação inverídica ao se inscrever ou ao requerer alteração no CGC/TE": {
+  "P2 - Legislação Tributária Estadual (RS).json|Art. 11, I, b (Lei 6.537/73): qual a multa?\nOmitir informação ou prestar informação inverídica ao se inscrever ou ao requerer alteração no CGC/TE": {
    "n": 0,
    "p": "2026-11-21",
    "u": "2026-11-20",
@@ -22,7 +22,7 @@
     ]
    ]
   },
-  "LTE RS - Multas formais (art. 11 Lei 6537).json|Art. 11, I, c (Lei 6.537/73): qual a multa?\nNão comunicar modificação nos dados cadastrais (inclusive alteração de sede ou encerramento das atividades)": {
+  "P2 - Legislação Tributária Estadual (RS).json|Art. 11, I, c (Lei 6.537/73): qual a multa?\nNão comunicar modificação nos dados cadastrais (inclusive alteração de sede ou encerramento das atividades)": {
    "n": 0,
    "p": "2026-11-21",
    "u": "2026-11-20",
@@ -33,7 +33,7 @@
     ]
    ]
   },
-  "Direito Tributário - Erros do slot S3 (20-11).json|Competência tributária: características\nO ente é obrigado a exercer a competência tributária que a CF lhe deu?": {
+  "P2 - Direito Tributário.json|Competência tributária: características\nO ente é obrigado a exercer a competência tributária que a CF lhe deu?": {
    "n": 1,
    "p": "2026-11-22",
    "u": "2026-11-20",
@@ -44,7 +44,7 @@
     ]
    ]
   },
-  "Direito Tributário - Erros do slot S3 (20-11).json|Competência tributária: LRF, art. 11\nO ente deixa de instituir um tributo da sua competência. Em que caso a LRF veda transferências voluntárias a ele?": {
+  "P2 - Direito Tributário.json|Competência tributária: LRF, art. 11\nO ente deixa de instituir um tributo da sua competência. Em que caso a LRF veda transferências voluntárias a ele?": {
    "n": 0,
    "p": "2026-11-21",
    "u": "2026-11-20",
@@ -55,7 +55,7 @@
     ]
    ]
   },
-  "Direito Tributário - Erros do slot S3 (20-11).json|Competência tributária: pegadinha da LRF\nMunicípio não institui taxa de coleta de lixo. Fica impedido de receber transferências voluntárias?": {
+  "P2 - Direito Tributário.json|Competência tributária: pegadinha da LRF\nMunicípio não institui taxa de coleta de lixo. Fica impedido de receber transferências voluntárias?": {
    "n": 1,
    "p": "2026-11-22",
    "u": "2026-11-20",
@@ -66,7 +66,7 @@
     ]
    ]
   },
-  "Direito Tributário - Erros do slot S3 (20-11).json|Imposto extraordinário de guerra (IEG)\nEm que hipótese a União pode instituir o IEG? Guerra civil serve?": {
+  "P2 - Direito Tributário.json|Imposto extraordinário de guerra (IEG)\nEm que hipótese a União pode instituir o IEG? Guerra civil serve?": {
    "n": 1,
    "p": "2026-11-22",
    "u": "2026-11-20",
@@ -77,7 +77,7 @@
     ]
    ]
   },
-  "Direito Tributário - Erros do slot S3 (20-11).json|Imposto extraordinário de guerra (IEG)\nQual o veículo do IEG e ele precisa ser não cumulativo?": {
+  "P2 - Direito Tributário.json|Imposto extraordinário de guerra (IEG)\nQual o veículo do IEG e ele precisa ser não cumulativo?": {
    "n": 1,
    "p": "2026-11-22",
    "u": "2026-11-20",
@@ -88,7 +88,7 @@
     ]
    ]
   },
-  "Direito Tributário - Erros do slot S3 (20-11).json|Imposto extraordinário de guerra (IEG)\nO fato gerador do IEG é a própria guerra? Até quando ele dura?": {
+  "P2 - Direito Tributário.json|Imposto extraordinário de guerra (IEG)\nO fato gerador do IEG é a própria guerra? Até quando ele dura?": {
    "n": 1,
    "p": "2026-11-22",
    "u": "2026-11-20",
@@ -99,7 +99,7 @@
     ]
    ]
   },
-  "Direito Tributário - Erros do slot S3 (20-11).json|Residual × extraordinária\nCompare o imposto residual e o IEG: veículo, cumulatividade e hipótese.": {
+  "P2 - Direito Tributário.json|Residual × extraordinária\nCompare o imposto residual e o IEG: veículo, cumulatividade e hipótese.": {
    "n": 0,
    "p": "2026-11-21",
    "u": "2026-11-20",
@@ -110,7 +110,7 @@
     ]
    ]
   },
-  "Direito Tributário - Erros do slot S3 (20-11).json|Bitributação × bis in idem\nQual a diferença entre bis in idem e bitributação, e qual é vedada?": {
+  "P2 - Direito Tributário.json|Bitributação × bis in idem\nQual a diferença entre bis in idem e bitributação, e qual é vedada?": {
    "n": 1,
    "p": "2026-11-22",
    "u": "2026-11-20",
@@ -121,7 +121,7 @@
     ]
    ]
   },
-  "Direito Tributário - Erros do slot S3 (20-11).json|Bitributação × bis in idem\nIRPJ e CSLL sobre o mesmo lucro: bitributação ou bis in idem?": {
+  "P2 - Direito Tributário.json|Bitributação × bis in idem\nIRPJ e CSLL sobre o mesmo lucro: bitributação ou bis in idem?": {
    "n": 1,
    "p": "2026-11-22",
    "u": "2026-11-20",
@@ -132,7 +132,7 @@
     ]
    ]
   },
-  "Direito Tributário - Erros do slot S3 (20-11).json|Bitributação × bis in idem\nQual a única exceção à vedação da bitributação?": {
+  "P2 - Direito Tributário.json|Bitributação × bis in idem\nQual a única exceção à vedação da bitributação?": {
    "n": 0,
    "p": "2026-11-21",
    "u": "2026-11-20",
@@ -143,7 +143,7 @@
     ]
    ]
   },
-  "Direito Tributário - Erros do slot S3 (20-11).json|Bitributação × bis in idem\nII e ISS sobre a mesma importação de serviço configuram bitributação?": {
+  "P2 - Direito Tributário.json|Bitributação × bis in idem\nII e ISS sobre a mesma importação de serviço configuram bitributação?": {
    "n": 1,
    "p": "2026-11-22",
    "u": "2026-11-20",
@@ -154,7 +154,7 @@
     ]
    ]
   },
-  "Direito Tributário - Erros do slot S3 (20-11).json|ITBI: momento do fato gerador (Tema 1.124)\nQuando ocorre o fato gerador do ITBI?": {
+  "P2 - Direito Tributário.json|ITBI: momento do fato gerador (Tema 1.124)\nQuando ocorre o fato gerador do ITBI?": {
    "n": 0,
    "p": "2026-11-21",
    "u": "2026-11-20",
@@ -165,7 +165,7 @@
     ]
    ]
   },
-  "Direito Tributário - Erros do slot S3 (20-11).json|ITBI: momento do fato gerador (Tema 1.124)\nPromessa de compra e venda quitada e registrada em títulos e documentos gera ITBI?": {
+  "P2 - Direito Tributário.json|ITBI: momento do fato gerador (Tema 1.124)\nPromessa de compra e venda quitada e registrada em títulos e documentos gera ITBI?": {
    "n": 1,
    "p": "2026-11-22",
    "u": "2026-11-20",
@@ -176,7 +176,7 @@
     ]
    ]
   },
-  "Direito Tributário - Erros do slot S3 (20-11).json|ITBI: integralização de capital (Tema 796)\nAté onde vai a imunidade do ITBI na integralização de capital com imóvel?": {
+  "P2 - Direito Tributário.json|ITBI: integralização de capital (Tema 796)\nAté onde vai a imunidade do ITBI na integralização de capital com imóvel?": {
    "n": 1,
    "p": "2026-11-22",
    "u": "2026-11-20",
@@ -187,7 +187,7 @@
     ]
    ]
   },
-  "Direito Tributário - Erros do slot S3 (20-11).json|ITBI: integralização de capital (Tema 796)\nSócio subscreve R$ 200 mil e integraliza com imóvel de R$ 500 mil; R$ 300 mil vão para reserva de capital. Sobre quanto incide o ITBI?": {
+  "P2 - Direito Tributário.json|ITBI: integralização de capital (Tema 796)\nSócio subscreve R$ 200 mil e integraliza com imóvel de R$ 500 mil; R$ 300 mil vão para reserva de capital. Sobre quanto incide o ITBI?": {
    "n": 1,
    "p": "2026-11-22",
    "u": "2026-11-20",
@@ -198,7 +198,7 @@
     ]
    ]
   },
-  "Direito Tributário - Erros do slot S3 (20-11).json|ITBI: integralização × atividade preponderante (Tema 1.348)\nA ressalva da atividade imobiliária preponderante (art. 37 do CTN) afasta a imunidade na integralização de capital?": {
+  "P2 - Direito Tributário.json|ITBI: integralização × atividade preponderante (Tema 1.348)\nA ressalva da atividade imobiliária preponderante (art. 37 do CTN) afasta a imunidade na integralização de capital?": {
    "n": 0,
    "p": "2026-11-21",
    "u": "2026-11-20",
@@ -209,7 +209,7 @@
     ]
    ]
   },
-  "Direito Tributário - Erros do slot S3 (20-11).json|ISS: locação de bens móveis (SV 31)\nIncide ISS sobre a locação de bens móveis?": {
+  "P2 - Direito Tributário.json|ISS: locação de bens móveis (SV 31)\nIncide ISS sobre a locação de bens móveis?": {
    "n": 1,
    "p": "2026-11-22",
    "u": "2026-11-20",
@@ -220,7 +220,7 @@
     ]
    ]
   },
-  "Direito Tributário - Erros do slot S3 (20-11).json|ISS: locação com serviço junto\nContrato de locação de máquina inclui manutenção. Sobre o que incide o ISS?": {
+  "P2 - Direito Tributário.json|ISS: locação com serviço junto\nContrato de locação de máquina inclui manutenção. Sobre o que incide o ISS?": {
    "n": 1,
    "p": "2026-11-22",
    "u": "2026-11-20",
@@ -231,7 +231,7 @@
     ]
    ]
   },
-  "Direito Tributário - Erros do slot S3 (20-11).json|ISS × ICMS: farmácia de manipulação (Tema 379)\nFarmácia de manipulação: qual imposto no manipulado sob encomenda e qual no produto de prateleira?": {
+  "P2 - Direito Tributário.json|ISS × ICMS: farmácia de manipulação (Tema 379)\nFarmácia de manipulação: qual imposto no manipulado sob encomenda e qual no produto de prateleira?": {
    "n": 1,
    "p": "2026-11-22",
    "u": "2026-11-20",
@@ -242,7 +242,7 @@
     ]
    ]
   },
-  "Micro e Finanças Públicas - Erros de 18 a 20-11.json|Custo de oportunidade\nPedro pode estudar, fazer freelance ou dormir. Escolhe estudar. Qual o custo de oportunidade?": {
+  "P1 - Micro e Finanças Públicas.json|Custo de oportunidade\nPedro pode estudar, fazer freelance ou dormir. Escolhe estudar. Qual o custo de oportunidade?": {
    "n": 1,
    "p": "2026-11-22",
    "u": "2026-11-20",
@@ -253,7 +253,7 @@
     ]
    ]
   },
-  "Micro e Finanças Públicas - Erros de 18 a 20-11.json|Elasticidade-renda\nA renda caiu e a fatia do orçamento gasta com X aumentou. X é inferior?": {
+  "P1 - Micro e Finanças Públicas.json|Elasticidade-renda\nA renda caiu e a fatia do orçamento gasta com X aumentou. X é inferior?": {
    "n": 1,
    "p": "2026-11-22",
    "u": "2026-11-20",
@@ -264,7 +264,7 @@
     ]
    ]
   },
-  "Auditoria - Erros de 18 a 20-11.json|Decreto 6.022/2007: usuários do SPED\nQuais são os três grupos de usuários do SPED?": {
+  "P1 - Auditoria.json|Decreto 6.022/2007: usuários do SPED\nQuais são os três grupos de usuários do SPED?": {
    "n": 1,
    "p": "2026-11-22",
    "u": "2026-11-20",
@@ -275,7 +275,7 @@
     ]
    ]
   },
-  "Auditoria - Erros de 18 a 20-11.json|ECD e ECF\nTransmitida a ECD, o que ela supre, o que o recibo dispensa e o que não some?": {
+  "P1 - Auditoria.json|ECD e ECF\nTransmitida a ECD, o que ela supre, o que o recibo dispensa e o que não some?": {
    "n": 0,
    "p": "2026-11-21",
    "u": "2026-11-20",
@@ -286,7 +286,7 @@
     ]
    ]
   },
-  "Auditoria - Erros de 18 a 20-11.json|Presunção de omissão de receitas\nEmpresa escritura empréstimo bancário que nunca existiu. Qual o efeito no balanço?": {
+  "P1 - Auditoria.json|Presunção de omissão de receitas\nEmpresa escritura empréstimo bancário que nunca existiu. Qual o efeito no balanço?": {
    "n": 0,
    "p": "2026-11-21",
    "u": "2026-11-20",
@@ -297,7 +297,7 @@
     ]
    ]
   },
-  "Direito Administrativo - Erros de 18 a 20-11.json|LGPD: encarregado\nO encarregado é agente de tratamento? O que o controlador deve fazer quanto a ele?": {
+  "P1 - Direito Administrativo.json|LGPD: encarregado\nO encarregado é agente de tratamento? O que o controlador deve fazer quanto a ele?": {
    "n": 0,
    "p": "2026-11-21",
    "u": "2026-11-20",
@@ -308,7 +308,7 @@
     ]
    ]
   },
-  "Fluência de Dados CD - Erros de 18 a 20-11.json|Ferramentas de BI\nData Warehouse é ferramenta de dashboard, como o Power BI?": {
+  "P2 - Fluência de Dados CD.json|Ferramentas de BI\nData Warehouse é ferramenta de dashboard, como o Power BI?": {
    "n": 1,
    "p": "2026-11-22",
    "u": "2026-11-20",
@@ -319,7 +319,7 @@
     ]
    ]
   },
-  "Reforma Tributária - Erros de 18 a 20-11.json|ADCT: transição (2026)\nAlíquotas de IBS e CBS em 2026? E em 2027-2028?": {
+  "P2 - Reforma Tributária.json|ADCT: transição (2026)\nAlíquotas de IBS e CBS em 2026? E em 2027-2028?": {
    "n": 1,
    "p": "2026-11-22",
    "u": "2026-11-20",
@@ -330,7 +330,7 @@
     ]
    ]
   },
-  "Reforma Tributária - Erros de 18 a 20-11.json|Repartição: IPI e Imposto Seletivo\nQuanto do IPI e do IS a União entrega aos Estados e ao DF, e por qual critério?": {
+  "P2 - Reforma Tributária.json|Repartição: IPI e Imposto Seletivo\nQuanto do IPI e do IS a União entrega aos Estados e ao DF, e por qual critério?": {
    "n": 1,
    "p": "2026-11-22",
    "u": "2026-11-20",
@@ -341,7 +341,7 @@
     ]
    ]
   },
-  "Direito Empresarial - Erros de 18 a 20-11.json|Falência: ordem de pagamento\nQual a ordem de pagamento na falência entre restituições, extraconcursais e concursais?": {
+  "P1 - Direito Empresarial.json|Falência: ordem de pagamento\nQual a ordem de pagamento na falência entre restituições, extraconcursais e concursais?": {
    "n": 0,
    "p": "2026-11-21",
    "u": "2026-11-20",
@@ -352,7 +352,7 @@
     ]
    ]
   },
-  "Direito Empresarial - Erros de 18 a 20-11.json|Falência: restituição do vendedor a crédito\nO vendedor a crédito pode pedir restituição da coisa entregue ao devedor em que condição?": {
+  "P1 - Direito Empresarial.json|Falência: restituição do vendedor a crédito\nO vendedor a crédito pode pedir restituição da coisa entregue ao devedor em que condição?": {
    "n": 0,
    "p": "2026-11-21",
    "u": "2026-11-20",
@@ -363,7 +363,7 @@
     ]
    ]
   },
-  "Direito Empresarial - Erros de 18 a 20-11.json|Ineficácia × revocatória\nPagamento de dívida não vencida dentro do termo legal: precisa provar fraude para ser ineficaz?": {
+  "P1 - Direito Empresarial.json|Ineficácia × revocatória\nPagamento de dívida não vencida dentro do termo legal: precisa provar fraude para ser ineficaz?": {
    "n": 0,
    "p": "2026-11-21",
    "u": "2026-11-20",
@@ -374,7 +374,7 @@
     ]
    ]
   },
-  "Direito Empresarial - Erros de 18 a 20-11.json|Falido: inabilitação\nAté quando o falido fica inabilitado para a atividade empresarial?": {
+  "P1 - Direito Empresarial.json|Falido: inabilitação\nAté quando o falido fica inabilitado para a atividade empresarial?": {
    "n": 1,
    "p": "2026-11-22",
    "u": "2026-11-20",
@@ -385,7 +385,7 @@
     ]
    ]
   },
-  "Direito Empresarial - Erros de 18 a 20-11.json|Recuperação extrajudicial: créditos\nNa recuperação extrajudicial, entram os créditos tributários? E os trabalhistas?": {
+  "P1 - Direito Empresarial.json|Recuperação extrajudicial: créditos\nNa recuperação extrajudicial, entram os créditos tributários? E os trabalhistas?": {
    "n": 1,
    "p": "2026-11-22",
    "u": "2026-11-20",
@@ -396,7 +396,7 @@
     ]
    ]
   },
-  "Direito Empresarial - Erros de 18 a 20-11.json|Recuperação extrajudicial: vedações e efeitos\nO plano extrajudicial pode prever pagamento antecipado? O pedido suspende ações e execuções?": {
+  "P1 - Direito Empresarial.json|Recuperação extrajudicial: vedações e efeitos\nO plano extrajudicial pode prever pagamento antecipado? O pedido suspende ações e execuções?": {
    "n": 0,
    "p": "2026-11-21",
    "u": "2026-11-20",
@@ -407,7 +407,7 @@
     ]
    ]
   },
-  "Finanças Públicas - Erros de 18 a 20-11.json|Despesa corrente × de capital\nJuros e amortização da dívida: corrente ou de capital?": {
+  "P2 - Finanças Públicas.json|Despesa corrente × de capital\nJuros e amortização da dívida: corrente ou de capital?": {
    "n": 1,
    "p": "2026-11-22",
    "u": "2026-11-20",
@@ -418,7 +418,7 @@
     ]
    ]
   },
-  "Finanças Públicas - Erros de 18 a 20-11.json|Despesa de capital (cálculo)\nPessoal 400, juros 100, amortização 300, obras 200. Quanto é despesa de capital?": {
+  "P2 - Finanças Públicas.json|Despesa de capital (cálculo)\nPessoal 400, juros 100, amortização 300, obras 200. Quanto é despesa de capital?": {
    "n": 1,
    "p": "2026-11-22",
    "u": "2026-11-20",
@@ -429,7 +429,7 @@
     ]
    ]
   },
-  "Finanças Públicas - Erros de 18 a 20-11.json|Instrumentos contra externalidades\nQue certeza dá cada instrumento: limite de emissão, imposto de Pigou e licenças negociáveis?": {
+  "P2 - Finanças Públicas.json|Instrumentos contra externalidades\nQue certeza dá cada instrumento: limite de emissão, imposto de Pigou e licenças negociáveis?": {
    "n": 0,
    "p": "2026-11-21",
    "u": "2026-11-20",
@@ -440,7 +440,7 @@
     ]
    ]
   },
-  "Finanças Públicas - Erros de 18 a 20-11.json|Licenças negociáveis\nO governo quer garantir um teto de emissão e que a redução saia ao menor custo total. Qual instrumento?": {
+  "P2 - Finanças Públicas.json|Licenças negociáveis\nO governo quer garantir um teto de emissão e que a redução saia ao menor custo total. Qual instrumento?": {
    "n": 0,
    "p": "2026-11-21",
    "u": "2026-11-20",
@@ -451,7 +451,7 @@
     ]
    ]
   },
-  "Finanças Públicas - Erros de 18 a 20-11.json|Função alocativa\nMedida do governo para reduzir externalidade negativa é exercício de qual função?": {
+  "P2 - Finanças Públicas.json|Função alocativa\nMedida do governo para reduzir externalidade negativa é exercício de qual função?": {
    "n": 1,
    "p": "2026-11-22",
    "u": "2026-11-20",
@@ -462,7 +462,7 @@
     ]
    ]
   },
-  "Finanças Públicas - Erros de 18 a 20-11.json|Limite × taxa\nEntre limite de emissão e taxa por unidade, qual dá incentivo contínuo a reduzir? Qual se prefere com boa informação?": {
+  "P2 - Finanças Públicas.json|Limite × taxa\nEntre limite de emissão e taxa por unidade, qual dá incentivo contínuo a reduzir? Qual se prefere com boa informação?": {
    "n": 0,
    "p": "2026-11-21",
    "u": "2026-11-20",
@@ -473,7 +473,7 @@
     ]
    ]
   },
-  "Finanças Públicas - Erros de 18 a 20-11.json|Teorema de Coase\nQuais as duas condições de Coase? O titular do direito muda o resultado eficiente?": {
+  "P2 - Finanças Públicas.json|Teorema de Coase\nQuais as duas condições de Coase? O titular do direito muda o resultado eficiente?": {
    "n": 0,
    "p": "2026-11-21",
    "u": "2026-11-20",
@@ -484,7 +484,7 @@
     ]
    ]
   },
-  "Finanças Públicas - Erros de 18 a 20-11.json|Imposto de Pigou\nO imposto de Pigou distorce como os outros tributos?": {
+  "P2 - Finanças Públicas.json|Imposto de Pigou\nO imposto de Pigou distorce como os outros tributos?": {
    "n": 1,
    "p": "2026-11-22",
    "u": "2026-11-20",
@@ -495,7 +495,7 @@
     ]
    ]
   },
-  "Finanças Públicas - Erros de 18 a 20-11.json|Externalidade negativa: superoferta\nPor que a firma poluidora produz em 'excesso de oferta'?": {
+  "P2 - Finanças Públicas.json|Externalidade negativa: superoferta\nPor que a firma poluidora produz em 'excesso de oferta'?": {
    "n": 1,
    "p": "2026-11-22",
    "u": "2026-11-20",
@@ -506,7 +506,7 @@
     ]
    ]
   },
-  "Direito Tributário - Erros do slot S3 (20-11).json|Lançamento: mudança de critério jurídico\nNovo critério jurídico do lançamento (inclusive por sentença arbitral) alcança, para o mesmo sujeito passivo, quais fatos?": {
+  "P2 - Direito Tributário.json|Lançamento: mudança de critério jurídico\nNovo critério jurídico do lançamento (inclusive por sentença arbitral) alcança, para o mesmo sujeito passivo, quais fatos?": {
    "n": 0,
    "p": "2026-11-21",
    "u": "2026-11-20",
@@ -517,7 +517,7 @@
     ]
    ]
   },
-  "Tecnologia da Informação - Erros dos slots S4 e S5 (20-11).json|COBIT 2019: perfil de risco × cenário de ameaças\nO que mede cada um desses fatores de projeto e quais são as opções?": {
+  "P2 - Tecnologia da Informação.json|COBIT 2019: perfil de risco × cenário de ameaças\nO que mede cada um desses fatores de projeto e quais são as opções?": {
    "n": 1,
    "p": "2026-11-22",
    "u": "2026-11-20",
@@ -528,7 +528,7 @@
     ]
    ]
   },
-  "Tecnologia da Informação - Erros dos slots S4 e S5 (20-11).json|COBIT 2019\nQual fator de projeto avalia categorias de cenários de risco por probabilidade × impacto?": {
+  "P2 - Tecnologia da Informação.json|COBIT 2019\nQual fator de projeto avalia categorias de cenários de risco por probabilidade × impacto?": {
    "n": 0,
    "p": "2026-11-21",
    "u": "2026-11-20",
@@ -539,7 +539,7 @@
     ]
    ]
   },
-  "Tecnologia da Informação - Erros dos slots S4 e S5 (20-11).json|BPMN: tarefa de serviço\nComo é a tarefa de serviço e como ela difere da de usuário, da manual e da de script?": {
+  "P2 - Tecnologia da Informação.json|BPMN: tarefa de serviço\nComo é a tarefa de serviço e como ela difere da de usuário, da manual e da de script?": {
    "n": 0,
    "p": "2026-11-21",
    "u": "2026-11-20",
@@ -550,7 +550,7 @@
     ]
    ]
   },
-  "Tecnologia da Informação - Erros dos slots S4 e S5 (20-11).json|Tecnologias de BPM: BAM × BPA\nQual monitora o desempenho em tempo real e emite alertas? E o que faz a outra?": {
+  "P2 - Tecnologia da Informação.json|Tecnologias de BPM: BAM × BPA\nQual monitora o desempenho em tempo real e emite alertas? E o que faz a outra?": {
    "n": 0,
    "p": "2026-11-21",
    "u": "2026-11-20",
@@ -561,7 +561,7 @@
     ]
    ]
   },
-  "Tecnologia da Informação - Erros dos slots S4 e S5 (20-11).json|Tecnologias de BPM: modelagem\nQuais tecnologias de BPM são de modelagem de processos? E o BPMS?": {
+  "P2 - Tecnologia da Informação.json|Tecnologias de BPM: modelagem\nQuais tecnologias de BPM são de modelagem de processos? E o BPMS?": {
    "n": 0,
    "p": "2026-11-21",
    "u": "2026-11-20",
@@ -572,142 +572,190 @@
     ]
    ]
   },
-  "Contabilidade Avançada e de Custos - Erros de 18 a 20-11.json|Debêntures: custos de transação\nComissões e honorários pagos para emitir debêntures: onde ficam e como vão ao resultado?": {
-   "n": 1,
-   "p": "2026-11-22",
-   "u": "2026-11-20",
+  "P2 - Contabilidade Avançada e de Custos.json|Debêntures: custos de transação\nComissões e honorários pagos para emitir debêntures: onde ficam e como vão ao resultado?": {
+   "n": 2,
+   "p": "2026-11-26",
+   "u": "2026-11-22",
    "h": [
     [
      "2026-11-20",
      3
-    ]
-   ]
-  },
-  "Contabilidade Avançada e de Custos - Erros de 18 a 20-11.json|Debêntures: passivo inicial\nValor nominal R$ 10.000.000, vendidas por R$ 10.500.000, custos de colocação R$ 100.000. Qual o passivo líquido inicial?": {
-   "n": 1,
-   "p": "2026-11-22",
-   "u": "2026-11-20",
-   "h": [
+    ],
     [
-     "2026-11-20",
+     "2026-11-22",
      3
     ]
    ]
   },
-  "Contabilidade Avançada e de Custos - Erros de 18 a 20-11.json|Debêntures: despesa do 1º ano\nCaptação de R$ 42.800.000, custos de R$ 416.000, taxa efetiva de 9%, parcela anual de R$ 5.258.951. Qual a base, a despesa e o saldo no fim do ano?": {
-   "n": 1,
-   "p": "2026-11-22",
-   "u": "2026-11-20",
+  "P2 - Contabilidade Avançada e de Custos.json|Debêntures: passivo inicial\nValor nominal R$ 10.000.000, vendidas por R$ 10.500.000, custos de colocação R$ 100.000. Qual o passivo líquido inicial?": {
+   "n": 2,
+   "p": "2026-11-26",
+   "u": "2026-11-22",
    "h": [
     [
      "2026-11-20",
      3
-    ]
-   ]
-  },
-  "Contabilidade Avançada e de Custos - Erros de 18 a 20-11.json|Debêntures: prêmio na emissão\nOnde fica o prêmio recebido na emissão de debêntures?": {
-   "n": 1,
-   "p": "2026-11-22",
-   "u": "2026-11-20",
-   "h": [
+    ],
     [
-     "2026-11-20",
+     "2026-11-22",
      3
     ]
    ]
   },
-  "Contabilidade Avançada e de Custos - Erros de 18 a 20-11.json|Debêntures: deságio\nDebêntures emitidas com deságio: como se contabiliza e como fica a despesa?": {
-   "n": 1,
-   "p": "2026-11-22",
-   "u": "2026-11-20",
+  "P2 - Contabilidade Avançada e de Custos.json|Debêntures: despesa do 1º ano\nCaptação de R$ 42.800.000, custos de R$ 416.000, taxa efetiva de 9%, parcela anual de R$ 5.258.951. Qual a base, a despesa e o saldo no fim do ano?": {
+   "n": 2,
+   "p": "2026-11-26",
+   "u": "2026-11-22",
    "h": [
     [
      "2026-11-20",
      3
-    ]
-   ]
-  },
-  "Contabilidade Avançada e de Custos - Erros de 18 a 20-11.json|Debêntures perpétuas\nDebênture sem vencimento fixado: quando o resgate fica exigível?": {
-   "n": 1,
-   "p": "2026-11-22",
-   "u": "2026-11-20",
-   "h": [
+    ],
     [
-     "2026-11-20",
+     "2026-11-22",
      3
     ]
    ]
   },
-  "Contabilidade Avançada e de Custos - Erros de 18 a 20-11.json|Debêntures: séries\nO que as debêntures da mesma série têm em comum?": {
-   "n": 1,
-   "p": "2026-11-22",
-   "u": "2026-11-20",
+  "P2 - Contabilidade Avançada e de Custos.json|Debêntures: prêmio na emissão\nOnde fica o prêmio recebido na emissão de debêntures?": {
+   "n": 2,
+   "p": "2026-11-26",
+   "u": "2026-11-22",
    "h": [
     [
      "2026-11-20",
      3
-    ]
-   ]
-  },
-  "Contabilidade Avançada e de Custos - Erros de 18 a 20-11.json|CPC 26: tributo diferido\nAtivo fiscal diferido que se realiza em 8 meses: circulante ou não circulante?": {
-   "n": 1,
-   "p": "2026-11-22",
-   "u": "2026-11-20",
-   "h": [
+    ],
     [
-     "2026-11-20",
+     "2026-11-22",
      3
     ]
    ]
   },
-  "Contabilidade Avançada e de Custos - Erros de 18 a 20-11.json|CPC 26: covenant violado e waiver\nCovenant violado em 30/11/X1 (dívida exigível à vista). O banco dá carência em 20/01/X2, antes da autorização das demonstrações. Classificação em 31/12/X1?": {
+  "P2 - Contabilidade Avançada e de Custos.json|Debêntures: deságio\nDebêntures emitidas com deságio: como se contabiliza e como fica a despesa?": {
    "n": 1,
-   "p": "2026-11-22",
-   "u": "2026-11-20",
+   "p": "2026-11-24",
+   "u": "2026-11-22",
    "h": [
     [
      "2026-11-20",
      3
+    ],
+    [
+     "2026-11-22",
+     2
     ]
    ]
   },
-  "Contabilidade Avançada e de Custos - Erros de 18 a 20-11.json|CPC 26: compensação\nApresentar Clientes líquido da PECLD (ou o imobilizado líquido de depreciação ou impairment) é compensação vedada?": {
-   "n": 1,
-   "p": "2026-11-22",
-   "u": "2026-11-20",
+  "P2 - Contabilidade Avançada e de Custos.json|Debêntures perpétuas\nDebênture sem vencimento fixado: quando o resgate fica exigível?": {
+   "n": 2,
+   "p": "2026-11-26",
+   "u": "2026-11-22",
    "h": [
     [
      "2026-11-20",
      3
-    ]
-   ]
-  },
-  "Contabilidade Avançada e de Custos - Erros de 18 a 20-11.json|CPC 26: DRA\nA DRA está na Lei 6.404/76? Pode ir dentro da DMPL?": {
-   "n": 1,
-   "p": "2026-11-22",
-   "u": "2026-11-20",
-   "h": [
+    ],
     [
-     "2026-11-20",
+     "2026-11-22",
      3
     ]
    ]
   },
-  "Contabilidade Avançada e de Custos - Erros de 18 a 20-11.json|CPC 26: terceiro balanço\nDemonstrações de 31/12/X2 com aplicação retrospectiva material no início do comparativo. Quais balanços?": {
-   "n": 1,
-   "p": "2026-11-22",
-   "u": "2026-11-20",
+  "P2 - Contabilidade Avançada e de Custos.json|Debêntures: séries\nO que as debêntures da mesma série têm em comum?": {
+   "n": 2,
+   "p": "2026-11-26",
+   "u": "2026-11-22",
    "h": [
     [
      "2026-11-20",
      3
+    ],
+    [
+     "2026-11-22",
+     3
     ]
    ]
   },
-  "Contabilidade Avançada e de Custos - Erros de 18 a 20-11.json|Ativo circulante: disponibilidades\nSaldo em banco em liquidação extrajudicial, com liberação depois do fim do exercício seguinte: onde vai?": {
-   "n": 0,
-   "p": "2026-11-22",
-   "u": "2026-11-21",
+  "P2 - Contabilidade Avançada e de Custos.json|CPC 26: tributo diferido\nAtivo fiscal diferido que se realiza em 8 meses: circulante ou não circulante?": {
+   "n": 2,
+   "p": "2026-11-26",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-20",
+     3
+    ],
+    [
+     "2026-11-22",
+     3
+    ]
+   ]
+  },
+  "P2 - Contabilidade Avançada e de Custos.json|CPC 26: covenant violado e waiver\nCovenant violado em 30/11/X1 (dívida exigível à vista). O banco dá carência em 20/01/X2, antes da autorização das demonstrações. Classificação em 31/12/X1?": {
+   "n": 2,
+   "p": "2026-11-26",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-20",
+     3
+    ],
+    [
+     "2026-11-22",
+     3
+    ]
+   ]
+  },
+  "P2 - Contabilidade Avançada e de Custos.json|CPC 26: compensação\nApresentar Clientes líquido da PECLD (ou o imobilizado líquido de depreciação ou impairment) é compensação vedada?": {
+   "n": 2,
+   "p": "2026-11-26",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-20",
+     3
+    ],
+    [
+     "2026-11-22",
+     3
+    ]
+   ]
+  },
+  "P2 - Contabilidade Avançada e de Custos.json|CPC 26: DRA\nA DRA está na Lei 6.404/76? Pode ir dentro da DMPL?": {
+   "n": 2,
+   "p": "2026-11-26",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-20",
+     3
+    ],
+    [
+     "2026-11-22",
+     3
+    ]
+   ]
+  },
+  "P2 - Contabilidade Avançada e de Custos.json|CPC 26: terceiro balanço\nDemonstrações de 31/12/X2 com aplicação retrospectiva material no início do comparativo. Quais balanços?": {
+   "n": 2,
+   "p": "2026-11-26",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-20",
+     3
+    ],
+    [
+     "2026-11-22",
+     3
+    ]
+   ]
+  },
+  "P2 - Contabilidade Avançada e de Custos.json|Ativo circulante: disponibilidades\nSaldo em banco em liquidação extrajudicial, com liberação depois do fim do exercício seguinte: onde vai?": {
+   "n": 1,
+   "p": "2026-11-24",
+   "u": "2026-11-22",
    "h": [
     [
      "2026-11-20",
@@ -716,32 +764,44 @@
     [
      "2026-11-21",
      1
-    ]
-   ]
-  },
-  "Contabilidade Avançada e de Custos - Erros de 18 a 20-11.json|Bases de mensuração\nAtivo negociado por R$ 100; vender custaria R$ 3 de corretagem e comprar, R$ 2. Qual o valor justo?": {
-   "n": 1,
-   "p": "2026-11-22",
-   "u": "2026-11-20",
-   "h": [
+    ],
     [
-     "2026-11-20",
+     "2026-11-22",
      3
     ]
    ]
   },
-  "Contabilidade Avançada e de Custos - Erros de 18 a 20-11.json|Bases de mensuração\nCompare custo histórico, custo corrente, valor justo e valor em uso: entrada ou saída, e custos de transação?": {
-   "n": 1,
-   "p": "2026-11-22",
-   "u": "2026-11-20",
+  "P2 - Contabilidade Avançada e de Custos.json|Bases de mensuração\nAtivo negociado por R$ 100; vender custaria R$ 3 de corretagem e comprar, R$ 2. Qual o valor justo?": {
+   "n": 2,
+   "p": "2026-11-26",
+   "u": "2026-11-22",
    "h": [
     [
      "2026-11-20",
      3
+    ],
+    [
+     "2026-11-22",
+     3
     ]
    ]
   },
-  "Contabilidade Avançada e de Custos - Erros de 18 a 20-11.json|Características de melhoria\n'Usar os mesmos métodos para os mesmos itens, entre períodos ou entre entidades' é comparabilidade ou consistência?": {
+  "P2 - Contabilidade Avançada e de Custos.json|Bases de mensuração\nCompare custo histórico, custo corrente, valor justo e valor em uso: entrada ou saída, e custos de transação?": {
+   "n": 1,
+   "p": "2026-11-24",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-20",
+     3
+    ],
+    [
+     "2026-11-22",
+     2
+    ]
+   ]
+  },
+  "P2 - Contabilidade Avançada e de Custos.json|Características de melhoria\n'Usar os mesmos métodos para os mesmos itens, entre períodos ou entre entidades' é comparabilidade ou consistência?": {
    "n": 1,
    "p": "2026-11-23",
    "u": "2026-11-21",
@@ -752,7 +812,7 @@
     ]
    ]
   },
-  "Contabilidade Avançada e de Custos - Erros de 18 a 20-11.json|Reconhecimento: matching\nA confrontação de receitas e despesas (matching) justifica reconhecer um ativo para diferir um gasto?": {
+  "P2 - Contabilidade Avançada e de Custos.json|Reconhecimento: matching\nA confrontação de receitas e despesas (matching) justifica reconhecer um ativo para diferir um gasto?": {
    "n": 1,
    "p": "2026-11-23",
    "u": "2026-11-21",
@@ -763,82 +823,253 @@
     ]
    ]
   },
-  "Contabilidade Avançada e de Custos - Erros de 18 a 20-11.json|Risco sacado (forfait / confirming)\nNo risco sacado, como a compradora contabiliza a dívida?": {
+  "P2 - Contabilidade Avançada e de Custos.json|Risco sacado (forfait / confirming)\nNo risco sacado, como a compradora contabiliza a dívida?": {
    "n": 0,
-   "p": "2026-11-22",
-   "u": "2026-11-21",
+   "p": "2026-11-23",
+   "u": "2026-11-22",
    "h": [
     [
      "2026-11-21",
+     2
+    ],
+    [
+     "2026-11-22",
      2
     ]
    ]
   },
-  "Contabilidade Avançada e de Custos - Erros de 18 a 20-11.json|Variação cambial (CPC 02)\nDívida de US$ 20.000 registrada a R$ 5,00; no balanço a taxa é R$ 4,80. O que se faz?": {
-   "n": 0,
-   "p": "2026-11-22",
-   "u": "2026-11-21",
+  "P2 - Contabilidade Avançada e de Custos.json|Variação cambial (CPC 02)\nDívida de US$ 20.000 registrada a R$ 5,00; no balanço a taxa é R$ 4,80. O que se faz?": {
+   "n": 1,
+   "p": "2026-11-24",
+   "u": "2026-11-22",
    "h": [
     [
      "2026-11-21",
      2
+    ],
+    [
+     "2026-11-22",
+     3
+    ]
+   ]
+  },
+  "P2 - Contabilidade Avançada e de Custos.json|Impairment: contrapartida\nContábil de R$ 600.000, recuperável de R$ 500.000. Perda de quanto e contra o quê?": {
+   "n": 0,
+   "p": "2026-11-23",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-22",
+     2
+    ]
+   ]
+  },
+  "P2 - Contabilidade Avançada e de Custos.json|Impairment: reversão\nQual o limite da reversão de uma perda por impairment?": {
+   "n": 1,
+   "p": "2026-11-24",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-22",
+     3
+    ]
+   ]
+  },
+  "P2 - Contabilidade Avançada e de Custos.json|Impairment: reversão (cálculo)\nIntangível de R$ 1.000.000, 10 anos. Ano 1: recuperável 720.000 (perda 180.000). Ano 2: amortiza 80.000 e o recuperável sobe a 900.000. Qual a reversão?": {
+   "n": 1,
+   "p": "2026-11-24",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-22",
+     3
+    ]
+   ]
+  },
+  "P1 - Macro Economia.json|Balanço de Pagamentos (partidas dobradas)\nAumento de ativos de reserva e redução de obrigações vão a crédito ou a débito?": {
+   "n": 1,
+   "p": "2026-11-24",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-22",
+     3
+    ]
+   ]
+  },
+  "P1 - Contabilidade Geral.json|DMPL\nConstituir reserva de lucros altera o total do PL? E reserva de capital?": {
+   "n": 1,
+   "p": "2026-11-24",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-22",
+     3
+    ]
+   ]
+  },
+  "P2 - Contabilidade Avançada e de Custos.json|CPC 26 · covenant violado antes da data do balanço\nO waiver concedido DEPOIS da data do balanço (mas antes da emissão) mantém o passivo no não circulante?": {
+   "n": 1,
+   "p": "2026-11-24",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-22",
+     3
+    ]
+   ]
+  },
+  "P2 - Contabilidade Avançada e de Custos.json|CPC 26 · tributos diferidos\nTributo diferido ativo com realização em 8 meses: circulante ou não circulante?": {
+   "n": 1,
+   "p": "2026-11-24",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-22",
+     3
+    ]
+   ]
+  },
+  "P2 - Contabilidade Avançada e de Custos.json|CPC 26 · despesas na DRE\nQuem classifica as despesas pelo método da FUNÇÃO fica dispensado de informar a natureza?": {
+   "n": 1,
+   "p": "2026-11-24",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-22",
+     3
+    ]
+   ]
+  },
+  "P2 - Contabilidade Avançada e de Custos.json|CPC 32\nAtivo fiscal diferido nasce de diferenças temporárias tributáveis ou dedutíveis?": {
+   "n": 0,
+   "p": "2026-11-23",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-22",
+     2
+    ]
+   ]
+  },
+  "P1 - Direito Administrativo.json|Lei 14.133 · modo de disputa\nEm técnica e preço, qual modo é vedado? E em menor preço ou maior desconto?": {
+   "n": 0,
+   "p": "2026-11-23",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-22",
+     1
+    ]
+   ]
+  },
+  "P1 - Direito Administrativo.json|Lei 8.112 · licença para mandato classista\nConta como efetivo exercício?": {
+   "n": 0,
+   "p": "2026-11-23",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-22",
+     2
+    ]
+   ]
+  },
+  "P1 - Administração e Governança Pública.json|Formas do gerencialismo: o usuário\nComo o gerencialismo puro, o consumerismo e a PSO veem o usuário do serviço público, e qual o foco de cada um?": {
+   "n": 1,
+   "p": "2026-11-24",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-22",
+     3
+    ]
+   ]
+  },
+  "P1 - Administração e Governança Pública.json|Consumerismo e cidadão\nO consumerismo trata o usuário do serviço público como cidadão?": {
+   "n": 1,
+   "p": "2026-11-24",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-22",
+     3
+    ]
+   ]
+  },
+  "P1 - Direito Constitucional.json|Municípios\nMunicípio não consta do art. 24 (concorrente). Pode legislar sobre essas matérias?": {
+   "n": 1,
+   "p": "2026-11-24",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-22",
+     3
     ]
    ]
   }
  },
  "novos": {
-  "Detalhes/Anki/LTE RS - Multas formais (art. 11 Lei 6537).json": {
+  "Detalhes/Anki/P2 - Legislação Tributária Estadual (RS).json": {
    "data": "2026-11-20",
    "qtd": 3
   },
-  "Detalhes/Anki/Direito Tributário - Erros do slot S3 (20-11).json": {
+  "Detalhes/Anki/P2 - Direito Tributário.json": {
    "data": "2026-11-20",
    "qtd": 20
   },
-  "Detalhes/Anki/Micro e Finanças Públicas - Erros de 18 a 20-11.json": {
+  "Detalhes/Anki/P1 - Micro e Finanças Públicas.json": {
    "data": "2026-11-20",
    "qtd": 2
   },
-  "Detalhes/Anki/Auditoria - Erros de 18 a 20-11.json": {
+  "Detalhes/Anki/P1 - Auditoria.json": {
    "data": "2026-11-20",
    "qtd": 3
   },
-  "Detalhes/Anki/Direito Administrativo - Erros de 18 a 20-11.json": {
+  "Detalhes/Anki/P1 - Direito Administrativo.json": {
    "data": "2026-11-20",
    "qtd": 1
   },
-  "Detalhes/Anki/Fluência de Dados CD - Erros de 18 a 20-11.json": {
+  "Detalhes/Anki/P2 - Fluência de Dados CD.json": {
    "data": "2026-11-20",
    "qtd": 1
   },
-  "Detalhes/Anki/Reforma Tributária - Erros de 18 a 20-11.json": {
+  "Detalhes/Anki/P2 - Reforma Tributária.json": {
    "data": "2026-11-20",
    "qtd": 2
   },
-  "Detalhes/Anki/Direito Empresarial - Erros de 18 a 20-11.json": {
+  "Detalhes/Anki/P1 - Direito Empresarial.json": {
    "data": "2026-11-20",
    "qtd": 6
   },
-  "Detalhes/Anki/Finanças Públicas - Erros de 18 a 20-11.json": {
+  "Detalhes/Anki/P2 - Finanças Públicas.json": {
    "data": "2026-11-20",
    "qtd": 9
   },
-  "Detalhes/Anki/Tecnologia da Informação - Erros dos slots S4 e S5 (20-11).json": {
+  "Detalhes/Anki/P2 - Tecnologia da Informação.json": {
    "data": "2026-11-20",
    "qtd": 5
   },
-  "Detalhes/Anki/Contabilidade Avançada e de Custos - Erros de 18 a 20-11.json": {
-   "data": "2026-11-21",
-   "qtd": 4
+  "Detalhes/Anki/P2 - Contabilidade Avançada e de Custos.json": {
+   "data": "2026-11-22",
+   "qtd": 3
+  },
+  "Detalhes/Anki/P1 - Macro Economia.json": {
+   "data": "2026-11-22",
+   "qtd": 8
+  },
+  "Detalhes/Anki/P1 - Administração e Governança Pública.json": {
+   "data": "2026-11-22",
+   "qtd": 2
+  },
+  "Detalhes/Anki/P1 - Direito Constitucional.json": {
+   "data": "2026-11-22",
+   "qtd": 1
   }
  },
- "partes": {
-  "Detalhes/Anki/LTE RS - Multas formais (art. 11 Lei 6537).json": [],
-  "Detalhes/Anki/Direito Tributário - Erros do slot S3 (20-11).json": [],
-  "Detalhes/Anki/Contabilidade Avançada e de Custos - Erros de 18 a 20-11.json": []
- },
+ "partes": {},
+ "filtros": {},
  "ultimo": {
-  "materia": "P2 - Contabilidade Avançada e de Custos",
-  "baralho": "Detalhes/Anki/Contabilidade Avançada e de Custos - Erros de 18 a 20-11.json"
+  "materia": "P1 - Direito Constitucional",
+  "baralho": "Detalhes/Anki/P1 - Direito Constitucional.json"
  }
 }

@@ -131,8 +131,29 @@
       "meta": false,
       "platform": "darwin",
       "shift": false
+    },
+    {
+      "action": "sendToObsidian",
+      "actionArg": null,
+      "alt": false,
+      "ctrl": true,
+      "key": "p",
+      "meta": false,
+      "platform": "win32",
+      "shift": false
+    },
+    {
+      "action": "sendToObsidian",
+      "actionArg": null,
+      "alt": false,
+      "ctrl": false,
+      "key": "p",
+      "meta": true,
+      "platform": "darwin",
+      "shift": false
     }
   ],
+  "keymappingDefaultsVersion": 1,
   "language": "",
   "macOSOptionKeyPassthrough": true,
   "rightClickAction": "copyPaste",

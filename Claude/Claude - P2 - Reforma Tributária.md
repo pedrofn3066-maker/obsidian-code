@@ -8,6 +8,17 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 22/11
+
+> [!question]- 22/11/2026 · P2 - Reforma Tributária · crédito de IBS/CBS: 5 anos do 1º dia do período seguinte à apropriação e intransferível (reincidente) (análise enxuta do lote P6 da /slot S4)
+> **Explicação do Tutor:**
+> Crédito de IBS/CBS: ==5 anos do 1º dia do período seguinte== à apropriação.
+> ==Intransferível==; na fusão, cisão ou incorporação passa à sucessora com a data original.
+> Desconfie de alternativa que conta "da apropriação" ou que deixa transferir.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Não cumulatividade: utilização, prazo e transferência (arts. 53 a 56)]] — MATERIAS/P2 - Reforma Tributária.md:1688 (LC 214/2025, arts. 54 e 55)
+
 ### 18/11
 
 > [!question]- 18/11/2026 · P2 - Reforma Tributária · 2026: IBS 0,1% estadual e CBS 0,9% (análise enxuta do lote P5 da /slot S5)
