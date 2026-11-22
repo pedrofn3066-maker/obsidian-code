@@ -1006,6 +1006,94 @@
      3
     ]
    ]
+  },
+  "P1 - Direito Constitucional.json|Intervenção do Estado em Município (CF, art. 35, IV)\nProvimento do TJ: decreto vinculado ou discricionário? Passa pela Assembleia?": {
+   "n": 1,
+   "p": "2026-11-24",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-22",
+     3
+    ]
+   ]
+  },
+  "P1 - Direito Constitucional.json|Intervenção estadual em Município por ordem judicial\nQuem provoca, o Governador pode recusar e a Assembleia aprecia?": {
+   "n": 1,
+   "p": "2026-11-24",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-22",
+     3
+    ]
+   ]
+  },
+  "P1 - Direito Constitucional.json|Espécies normativas do Legislativo\nQue veículo sai de: competência do CN com sanção, exclusiva do CN, privativa de cada Casa e delegação ao Presidente?": {
+   "n": 1,
+   "p": "2026-11-24",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-22",
+     3
+    ]
+   ]
+  },
+  "P1 - Estatística.json|Estatística × parâmetro\nA média de 200 notas fiscais sorteadas é estatística ou parâmetro?": {
+   "n": 1,
+   "p": "2026-11-24",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-22",
+     3
+    ]
+   ]
+  },
+  "P1 - Estatística.json|Excludentes × independentes\nA e B mutuamente excludentes, com P(A) > 0 e P(B) > 0. Podem ser independentes?": {
+   "n": 1,
+   "p": "2026-11-24",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-22",
+     3
+    ]
+   ]
+  },
+  "P1 - Estatística.json|Excludentes × independentes\nA e B são mutuamente excludentes, com P(A) e P(B) > 0. São independentes?": {
+   "n": 1,
+   "p": "2026-11-24",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-22",
+     3
+    ]
+   ]
+  },
+  "P1 - Estatística.json|Leis de De Morgan\n'Nem A nem B' × 'não ocorrem ambos'?": {
+   "n": 1,
+   "p": "2026-11-24",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-22",
+     3
+    ]
+   ]
+  },
+  "P1 - Estatística.json|Complementares\n'A e B não ocorrem ambos' × 'nem A nem B': qual a conta de cada um?": {
+   "n": 1,
+   "p": "2026-11-24",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-22",
+     3
+    ]
+   ]
   }
  },
  "novos": {
@@ -1063,13 +1151,17 @@
   },
   "Detalhes/Anki/P1 - Direito Constitucional.json": {
    "data": "2026-11-22",
-   "qtd": 1
+   "qtd": 4
+  },
+  "Detalhes/Anki/P1 - Estatística.json": {
+   "data": "2026-11-22",
+   "qtd": 5
   }
  },
  "partes": {},
  "filtros": {},
  "ultimo": {
-  "materia": "P1 - Direito Constitucional",
-  "baralho": "Detalhes/Anki/P1 - Direito Constitucional.json"
+  "materia": "P1 - Estatística",
+  "baralho": "Detalhes/Anki/P1 - Estatística.json"
  }
 }
