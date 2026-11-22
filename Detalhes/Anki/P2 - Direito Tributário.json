@@ -1,7 +1,7 @@
 {
  "baralho": "P2 - Direito Tributário::Erros e recorrentes",
  "fonte": "Reorganizado em 22/11/2026 a partir dos baralhos por data (em antigos/) e dos erros recorrentes de Questoes/Aula; tópico = ## da nota, subtópico = ###",
- "total": 31,
+ "total": 47,
  "cards": [
   {
    "frente": "Espécies tributárias\nA destinação da receita importa para a natureza do tributo?",
@@ -405,6 +405,203 @@
    ],
    "origem": "Erros recorrentes - Ilusões e reincidentes (21-11).json",
    "id": 31
+  },
+  {
+   "frente": "Decadência no lançamento por homologação\nQuando se usa o art. 150, §4º e quando se usa o art. 173, I?",
+   "verso": "150, §4º (5 anos do fato gerador): só se houve pagamento antecipado E sem dolo, fraude ou simulação.\nSem pagamento OU com dolo/fraude/simulação: 173, I (1º dia do exercício seguinte).\nCobrado: FCC SEFAZ-GO 2026 Q40 e SEFAZ-SP 2025 Q3. Você errou 3x na /aula (contou do fato gerador sem pagamento).\n(P2 - Direito Tributário.md:2488)",
+   "topico": "Crédito Tributário;",
+   "subtopico": "Extinção: arbitragem, mediação, indébito e prescrição (LC 236/2026)",
+   "heading": "Decadência e prescrição (arts. 173 e 174)",
+   "tags": [
+    "prova_x_erro",
+    "recorrente"
+   ],
+   "origem": "Provas anteriores × erros (22-11)",
+   "id": 32
+  },
+  {
+   "frente": "Decadência pelo art. 173, I\nFato de 2018, sem pagamento: em que dia a decadência se completa?",
+   "verso": "31/12/2023: o prazo começa em 01/01/2019 (1º dia do exercício seguinte) e corre 5 anos inteiros. Não existe \"5 anos mais um ano\" (FCC SEFAZ-MT 2026 Q43). Seu erro 3x na /aula.\n(P2 - Direito Tributário.md:2488)",
+   "topico": "Crédito Tributário;",
+   "subtopico": "Extinção: arbitragem, mediação, indébito e prescrição (LC 236/2026)",
+   "heading": "Decadência e prescrição (arts. 173 e 174)",
+   "tags": [
+    "prova_x_erro",
+    "recorrente"
+   ],
+   "origem": "Provas anteriores × erros (22-11)",
+   "id": 33
+  },
+  {
+   "frente": "Art. 173, II\nAnulado o lançamento, de quando corre o novo prazo, e para qual vício?",
+   "verso": "Só vício FORMAL. Os 5 anos contam da data em que se torna definitiva a decisão que anulou, não do 1º dia do exercício seguinte.\nVocê já trocou os dois marcos do art. 173 (erro + 2 itens da /aula).\n(P2 - Direito Tributário.md:2488)",
+   "topico": "Crédito Tributário;",
+   "subtopico": "Extinção: arbitragem, mediação, indébito e prescrição (LC 236/2026)",
+   "heading": "Decadência e prescrição (arts. 173 e 174)",
+   "tags": [
+    "prova_x_erro"
+   ],
+   "origem": "Provas anteriores × erros (22-11)",
+   "id": 34
+  },
+  {
+   "frente": "Prescrição × decadência\nQual delas se interrompe? E o parcelamento com confissão faz o quê?",
+   "verso": "Só a PRESCRIÇÃO se interrompe; a decadência não (seu erro 3x na /aula).\nParcelamento com confissão = ato inequívoco de reconhecimento do débito: interrompe a prescrição (FCC SEFAZ-SP 2025 Q7). A prescrição conta da constituição definitiva, não do ajuizamento.\n(P2 - Direito Tributário.md:2488)",
+   "topico": "Crédito Tributário;",
+   "subtopico": "Extinção: arbitragem, mediação, indébito e prescrição (LC 236/2026)",
+   "heading": "Decadência e prescrição (arts. 173 e 174)",
+   "tags": [
+    "prova_x_erro",
+    "recorrente"
+   ],
+   "origem": "Provas anteriores × erros (22-11)",
+   "id": 35
+  },
+  {
+   "frente": "Simples Nacional, ICMS no DAS\nQuais ICMS ficam FORA do DAS cobrados pela FCC?",
+   "verso": "Importação e ICMS-ST na condição de substituto (FCC SEFAZ-SP 2025 Q43), entre outros do art. 13, §1º.\nO \"normal\" do optante vai no DAS.\n(P2 - Direito Tributário.md:4148)",
+   "topico": "Simples Nacional;",
+   "subtopico": "Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)",
+   "heading": "Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)",
+   "tags": [
+    "prova_x_erro"
+   ],
+   "origem": "Provas anteriores × erros (22-11)",
+   "id": 36
+  },
+  {
+   "frente": "Simples, vedações (art. 17)\nSócio domiciliado no exterior? Transporte de passageiros?",
+   "verso": "Sócio domiciliado no exterior: veda (todos têm de transferir o domicílio).\nTransporte intermunicipal/interestadual de passageiros: vedado, salvo fluvial ou com características de urbano/metropolitano; o intramunicipal é permitido (FCC SEFAZ-GO 2026 Q39).\nDébito com exigibilidade suspensa não veda (seu erro na /aula).\n(P2 - Direito Tributário.md:4148)",
+   "topico": "Simples Nacional;",
+   "subtopico": "Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)",
+   "heading": "Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)",
+   "tags": [
+    "prova_x_erro"
+   ],
+   "origem": "Provas anteriores × erros (22-11)",
+   "id": 37
+  },
+  {
+   "frente": "Simples, crédito de ICMS ao comprador\nQuem decide se o optante pode consignar o crédito: a situação do vendedor ou o destino da mercadoria?",
+   "verso": "A do VENDEDOR (emitente): valor fixo, regime de caixa, operação imune etc. não consignam. O destino (uso e consumo) é regra do COMPRADOR.\nSeu erro mais repetido aqui: 4x na /aula + 1 no caderno.\n(P2 - Direito Tributário.md:4148)",
+   "topico": "Simples Nacional;",
+   "subtopico": "Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)",
+   "heading": "Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)",
+   "tags": [
+    "prova_x_erro",
+    "recorrente"
+   ],
+   "origem": "Provas anteriores × erros (22-11)",
+   "id": 38
+  },
+  {
+   "frente": "CTN, art. 134 (pais, tutores, tabeliães)\nResponde pela multa? Qual a condição?",
+   "verso": "Responde só pelo tributo e pelas penalidades de caráter MORATÓRIO, nunca pelas punitivas (FCC SEFAZ-SP 2025 Q32). Condição: impossibilidade de exigir do contribuinte, não a insolvência (seu erro na /aula).\n(P2 - Direito Tributário.md:1753)",
+   "topico": "Responsabilidade Tributária",
+   "subtopico": "Geral",
+   "heading": "Responsabilidade Tributária",
+   "tags": [
+    "prova_x_erro"
+   ],
+   "origem": "Provas anteriores × erros (22-11)",
+   "id": 39
+  },
+  {
+   "frente": "Sucessão causa mortis\nAté onde responde o legatário? E meeiro e herdeiros?",
+   "verso": "Legatário: até o limite do legado. Meeiro e herdeiros: até o montante do quinhão ou da meação (FCC SEFAZ-SP 2025 Q4).\n(P2 - Direito Tributário.md:1753)",
+   "topico": "Responsabilidade Tributária",
+   "subtopico": "Geral",
+   "heading": "Responsabilidade Tributária",
+   "tags": [
+    "prova_x_erro"
+   ],
+   "origem": "Provas anteriores × erros (22-11)",
+   "id": 40
+  },
+  {
+   "frente": "Art. 128 do CTN\nQue lei atribui responsabilidade a terceiro, e com que limites?",
+   "verso": "Lei ORDINÁRIA basta, de modo EXPRESSO, a terceiro VINCULADO ao fato gerador, excluindo o contribuinte OU deixando-o em caráter supletivo (FCC SEFAZ-SP 2025 Q10). A banca troca LC × lei, expresso × tácito, vinculado × não vinculado (seu erro).\n(P2 - Direito Tributário.md:1753)",
+   "topico": "Responsabilidade Tributária",
+   "subtopico": "Geral",
+   "heading": "Responsabilidade Tributária",
+   "tags": [
+    "prova_x_erro"
+   ],
+   "origem": "Provas anteriores × erros (22-11)",
+   "id": 41
+  },
+  {
+   "frente": "Denúncia espontânea (art. 138)\nO que o contribuinte paga?",
+   "verso": "Tributo + juros de mora. Afasta TODAS as multas, punitiva e moratória (STJ). Seu erro 3x, uma como ilusão de saber: juros ≠ multa.\n(P2 - Direito Tributário.md:1753)",
+   "topico": "Responsabilidade Tributária",
+   "subtopico": "Geral",
+   "heading": "Responsabilidade Tributária",
+   "tags": [
+    "prova_x_erro",
+    "recorrente"
+   ],
+   "origem": "Provas anteriores × erros (22-11)",
+   "id": 42
+  },
+  {
+   "frente": "Art. 145 do CTN\nPor quais meios o lançamento regularmente notificado pode ser alterado?",
+   "verso": "Impugnação do sujeito passivo, recurso de ofício e iniciativa de ofício (art. 149). Não há determinação da Procuradoria (FCC ISS Manaus 2026 Q33), nem recurso voluntário.\n(P2 - Direito Tributário.md:1933)",
+   "topico": "Crédito Tributário;",
+   "subtopico": "Lançamento",
+   "heading": "Lançamento",
+   "tags": [
+    "prova_x_erro"
+   ],
+   "origem": "Provas anteriores × erros (22-11)",
+   "id": 43
+  },
+  {
+   "frente": "Art. 150 do CTN\nLançamento por homologação vale só para impostos?",
+   "verso": "Não: para TRIBUTOS cuja legislação atribua ao sujeito passivo o dever de antecipar o pagamento sem prévio exame. A banca troca o gênero (tributos) pela espécie (impostos), seu erro. Pagamento a menor: lançamento de ofício da diferença (FCC SEFAZ-SP 2025 Q33).\n(P2 - Direito Tributário.md:1933)",
+   "topico": "Crédito Tributário;",
+   "subtopico": "Lançamento",
+   "heading": "Lançamento",
+   "tags": [
+    "prova_x_erro"
+   ],
+   "origem": "Provas anteriores × erros (22-11)",
+   "id": 44
+  },
+  {
+   "frente": "Art. 144 e art. 149, IV\nQual lei rege o lançamento? Falsidade em declaração obrigatória gera o quê?",
+   "verso": "A vigente na data do fato gerador, ainda que depois modificada ou revogada (FCC ISS Manaus 2026 Q33).\nFalsidade, erro ou omissão em elemento de declaração obrigatória: lançamento feito ou revisto de ofício (FCC SEFAZ-MT 2026 Q34).\n(P2 - Direito Tributário.md:1933)",
+   "topico": "Crédito Tributário;",
+   "subtopico": "Lançamento",
+   "heading": "Lançamento",
+   "tags": [
+    "prova_x_erro"
+   ],
+   "origem": "Provas anteriores × erros (22-11)",
+   "id": 45
+  },
+  {
+   "frente": "ISS, art. 3º, XVI da LC 116\nA exceção do local dos bens vigiados vale para escolta (11.03)?",
+   "verso": "Não. Só o 11.02 (vigilância, segurança, monitoramento) vai ao local dos bens/domicílio das pessoas. Escolta (11.03) segue a regra: estabelecimento prestador. Seu erro.\n(P2 - Direito Tributário.md:6201)",
+   "topico": "Impostos Federais, Estaduais, Municipais",
+   "subtopico": "2. Imposto sobre Serviços - ISS",
+   "heading": "2. Imposto sobre Serviços - ISS",
+   "tags": [
+    "prova_x_erro"
+   ],
+   "origem": "Provas anteriores × erros (22-11)",
+   "id": 46
+  },
+  {
+   "frente": "ISS × ICMS em serviço com material\nObra de arte sob encomenda (40.01): incide ICMS sobre material?",
+   "verso": "Não: item sem ressalva = ISS sobre serviço e mercadoria. Só os itens com ressalva (ex.: 39.01, 14.06, 14.09, 7.06) exigem material do tomador para ficar só no ISS (FCC SEFAZ-CE 2026 Q14).\nÁguas marítimas: ISS do estabelecimento prestador (FCC ISS Manaus Q34).\n(P2 - Direito Tributário.md:6201)",
+   "topico": "Impostos Federais, Estaduais, Municipais",
+   "subtopico": "2. Imposto sobre Serviços - ISS",
+   "heading": "2. Imposto sobre Serviços - ISS",
+   "tags": [
+    "prova_x_erro"
+   ],
+   "origem": "Provas anteriores × erros (22-11)",
+   "id": 47
   }
  ]
 }

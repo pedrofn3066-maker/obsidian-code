@@ -1094,6 +1094,61 @@
      3
     ]
    ]
+  },
+  "P1 - Estatística.json|Complementares (cálculo)\nP(A) = 0,5, P(B) = 0,4, P(A∩B) = 0,2. Quanto vale 'não ocorrem ambos' e 'nem A nem B'?": {
+   "n": 1,
+   "p": "2026-11-24",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-22",
+     3
+    ]
+   ]
+  },
+  "P1 - Estatística.json|Independentes: nenhum e pelo menos um\nA e B independentes, P(A) = 0,4 e P(B) = 0,5. P(nenhum) e P(pelo menos um)?": {
+   "n": 1,
+   "p": "2026-11-24",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-22",
+     3
+    ]
+   ]
+  },
+  "P1 - Estatística.json|Probabilidade por combinatória\nUrna com 4 brancas e 2 pretas; tiram-se 2 de uma vez. P(duas brancas)?": {
+   "n": 1,
+   "p": "2026-11-24",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-22",
+     3
+    ]
+   ]
+  },
+  "P1 - Estatística.json|Axiomas de Kolmogorov\nP(A) = 0 implica A = ∅? E se A ⊆ B?": {
+   "n": 1,
+   "p": "2026-11-24",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-22",
+     3
+    ]
+   ]
+  },
+  "P1 - Estatística.json|Normal: combinação linear\nX₁ ~ N(10; 9) e X₂ ~ N(4; 16), independentes. Distribuição de X₁ − X₂?": {
+   "n": 1,
+   "p": "2026-11-24",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-22",
+     3
+    ]
+   ]
   }
  },
  "novos": {
@@ -1155,13 +1210,19 @@
   },
   "Detalhes/Anki/P1 - Estatística.json": {
    "data": "2026-11-22",
-   "qtd": 5
+   "qtd": 10
   }
  },
  "partes": {},
- "filtros": {},
+ "filtros": {
+  "Detalhes/Anki/P2 - Direito Tributário.json": {
+   "t": [],
+   "s": [],
+   "rec": false
+  }
+ },
  "ultimo": {
-  "materia": "P1 - Estatística",
-  "baralho": "Detalhes/Anki/P1 - Estatística.json"
+  "materia": "P2 - Direito Tributário",
+  "baralho": "Detalhes/Anki/P2 - Direito Tributário.json"
  }
 }

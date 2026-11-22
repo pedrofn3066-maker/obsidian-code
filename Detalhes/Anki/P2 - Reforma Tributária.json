@@ -1,7 +1,7 @@
 {
  "baralho": "P2 - Reforma Tributária::Erros e recorrentes",
  "fonte": "Reorganizado em 22/11/2026 a partir dos baralhos por data (em antigos/) e dos erros recorrentes de Questoes/Aula; tópico = ## da nota, subtópico = ###",
- "total": 8,
+ "total": 11,
  "cards": [
   {
    "frente": "Repartição: IPI e Imposto Seletivo\nQuanto do IPI e do IS a União entrega aos Estados e ao DF, e por qual critério?",
@@ -106,6 +106,45 @@
    ],
    "origem": "Erros recorrentes - Ilusões e reincidentes (21-11).json",
    "id": 8
+  },
+  {
+   "frente": "LC 214, art. 36\nQuem pode recolher pelo adquirente e quando?",
+   "verso": "Só o adquirente do regime REGULAR, como faculdade, exercida exclusivamente pelo recolhimento, quando o instrumento de pagamento não permite o split (FCC SEFAZ-GO 2026 Q55). Seu erro 3x na /aula.\n(P2 - Reforma Tributária.md:1556)",
+   "topico": "Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)",
+   "subtopico": "Geral",
+   "heading": "Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)",
+   "tags": [
+    "prova_x_erro",
+    "recorrente"
+   ],
+   "origem": "Provas anteriores × erros (22-11)",
+   "id": 9
+  },
+  {
+   "frente": "Valor recolhido pelo adquirente\nPara que serve? E o que sobra?",
+   "verso": "Exclusivamente para os débitos ainda não extintos das respectivas operações; não vira saldo do adquirente. Seu erro 3x.\nCompensação é com créditos de IBS/CBS, nunca de ICMS, ISS, IPI ou COFINS (FCC SEFAZ-GO Q55).\n(P2 - Reforma Tributária.md:1556)",
+   "topico": "Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)",
+   "subtopico": "Geral",
+   "heading": "Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)",
+   "tags": [
+    "prova_x_erro",
+    "recorrente"
+   ],
+   "origem": "Provas anteriores × erros (22-11)",
+   "id": 10
+  },
+  {
+   "frente": "LC 214, art. 37\nO responsável tem regime de pagamento próprio?",
+   "verso": "Não. Aplicam-se a ele as regras de pagamento do contribuinte (art. 29), no que couber. Seu erro reincidente (16/11 e depois): imaginar regime separado.\n(P2 - Reforma Tributária.md:1556)",
+   "topico": "Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)",
+   "subtopico": "Geral",
+   "heading": "Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)",
+   "tags": [
+    "prova_x_erro",
+    "recorrente"
+   ],
+   "origem": "Provas anteriores × erros (22-11)",
+   "id": 11
   }
  ]
 }

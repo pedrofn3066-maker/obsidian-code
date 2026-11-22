@@ -1,7 +1,7 @@
 {
  "baralho": "P2 - Contabilidade Avançada e de Custos::Erros e recorrentes",
  "fonte": "Reorganizado em 22/11/2026 a partir dos baralhos por data (em antigos/) e dos erros recorrentes de Questoes/Aula; tópico = ## da nota, subtópico = ###",
- "total": 40,
+ "total": 48,
  "cards": [
   {
    "frente": "Bases de mensuração\nAtivo negociado por R$ 100; vender custaria R$ 3 de corretagem e comprar, R$ 2. Qual o valor justo?",
@@ -492,6 +492,108 @@
    ],
    "origem": "Contabilidade de Custos - Erros do slot S2 e Definições (21-11).json",
    "id": 40
+  },
+  {
+   "frente": "CPC 26, covenant violado\nO waiver (carência ≥ 12 meses) mantém a dívida no não circulante quando?",
+   "verso": "Só se obtido ATÉ a data do balanço. Waiver entre o balanço e a autorização para emissão não salva: a dívida vai ao circulante.\nVocê errou 4x na /aula e 2x no caderno, pelos dois lados. A régua é uma: data do balanço.\n(P2 - Contabilidade Avançada e de Custos.md:5933)",
+   "topico": "- Apresentação das Demonstrações Contábeis (CPC 26);",
+   "subtopico": "Geral",
+   "heading": "- Apresentação das Demonstrações Contábeis (CPC 26);",
+   "tags": [
+    "prova_x_erro",
+    "recorrente"
+   ],
+   "origem": "Provas anteriores × erros (22-11)",
+   "id": 41
+  },
+  {
+   "frente": "CPC 26, ciclo operacional longo\nCiclo de 20 meses: venda a prazo para receber em 14 meses é circulante?",
+   "verso": "Sim. Ativo realizável dentro do ciclo operacional é circulante, mesmo além de 12 meses. Imobilizado e marca de uso duradouro seguem não circulantes (FCC SEFAZ-GO 2026 Q69).\nTributos diferidos: sempre não circulante (seu erro 2x).\n(P2 - Contabilidade Avançada e de Custos.md:5933)",
+   "topico": "- Apresentação das Demonstrações Contábeis (CPC 26);",
+   "subtopico": "Geral",
+   "heading": "- Apresentação das Demonstrações Contábeis (CPC 26);",
+   "tags": [
+    "prova_x_erro",
+    "recorrente"
+   ],
+   "origem": "Provas anteriores × erros (22-11)",
+   "id": 42
+  },
+  {
+   "frente": "CPC 26, compensação\nApresentar o ativo líquido de PECLD, depreciação ou impairment é compensação vedada?",
+   "verso": "Não. Mensurar o ativo líquido dessas retificadoras não é compensação (seu erro 2x na /aula). Compensação vedada é ativo × passivo ou receita × despesa, salvo exigida ou permitida por pronunciamento.\n(P2 - Contabilidade Avançada e de Custos.md:5933)",
+   "topico": "- Apresentação das Demonstrações Contábeis (CPC 26);",
+   "subtopico": "Geral",
+   "heading": "- Apresentação das Demonstrações Contábeis (CPC 26);",
+   "tags": [
+    "prova_x_erro",
+    "recorrente"
+   ],
+   "origem": "Provas anteriores × erros (22-11)",
+   "id": 43
+  },
+  {
+   "frente": "CPC 00, características qualitativas\nQuais são as fundamentais e quais as de melhoria?",
+   "verso": "Fundamentais: relevância e representação fidedigna.\nMelhoria: comparabilidade, verificabilidade, tempestividade e compreensibilidade (FCC SEFAZ-MT 2026 Q67).\nComparabilidade é o objetivo; consistência é o meio (seu erro 2x).\n(P2 - Contabilidade Avançada e de Custos.md:229)",
+   "topico": "- Contabilidade Básica;",
+   "subtopico": "Estrutura conceitual, princípios e regimes (CPC 00);",
+   "heading": "Estrutura conceitual, princípios e regimes (CPC 00);",
+   "tags": [
+    "prova_x_erro",
+    "recorrente"
+   ],
+   "origem": "Provas anteriores × erros (22-11)",
+   "id": 44
+  },
+  {
+   "frente": "Valor justo\nÉ valor de entrada ou de saída? Inclui custos de transação?",
+   "verso": "Valor de SAÍDA, com premissas de participantes do mercado, SEM custos de transação. Custo histórico soma os custos de transação; valor em uso inclui os da alienação.\nSeu erro 4x na /aula.\n(P2 - Contabilidade Avançada e de Custos.md:229)",
+   "topico": "- Contabilidade Básica;",
+   "subtopico": "Estrutura conceitual, princípios e regimes (CPC 00);",
+   "heading": "Estrutura conceitual, princípios e regimes (CPC 00);",
+   "tags": [
+    "prova_x_erro",
+    "recorrente"
+   ],
+   "origem": "Provas anteriores × erros (22-11)",
+   "id": 45
+  },
+  {
+   "frente": "CPC 23, mudança de vida útil ou valor residual\nRetrospectiva ou prospectiva? Como calcular?",
+   "verso": "Mudança de ESTIMATIVA: prospectiva. Novo valor contábil menos novo residual, dividido pela vida útil remanescente.\nCaiu em 3 provas FCC de 2026 (SEFAZ-CE Q64, SEFAZ-GO Q66, SEFAZ-MT Q66) e na SEFAZ-SP 2025 Q64.\n(P2 - Contabilidade Avançada e de Custos.md:1837)",
+   "topico": "- Contabilidade Básica;",
+   "subtopico": "- Políticas, erros e estimativas contábeis (CPC 23);",
+   "heading": "- Políticas, erros e estimativas contábeis (CPC 23);",
+   "tags": [
+    "prova_x_erro"
+   ],
+   "origem": "Provas anteriores × erros (22-11)",
+   "id": 46
+  },
+  {
+   "frente": "CPC 23, difícil distinguir\nSe não dá para separar mudança de política de mudança de estimativa?",
+   "verso": "Trata-se como mudança de ESTIMATIVA: aplicação prospectiva. Seu erro com certeza (ilusão de saber): levou a regra geral \"política = retrospectiva\" para a exceção.\n(P2 - Contabilidade Avançada e de Custos.md:1837)",
+   "topico": "- Contabilidade Básica;",
+   "subtopico": "- Políticas, erros e estimativas contábeis (CPC 23);",
+   "heading": "- Políticas, erros e estimativas contábeis (CPC 23);",
+   "tags": [
+    "prova_x_erro",
+    "recorrente"
+   ],
+   "origem": "Provas anteriores × erros (22-11)",
+   "id": 47
+  },
+  {
+   "frente": "CPC 23, erro de período anterior\nErro imaterial e não intencional exige reapresentação retrospectiva?",
+   "verso": "Não. A retificação retrospectiva é do erro MATERIAL (FCC ISS Manaus 2026 Q76).\n(P2 - Contabilidade Avançada e de Custos.md:1837)",
+   "topico": "- Contabilidade Básica;",
+   "subtopico": "- Políticas, erros e estimativas contábeis (CPC 23);",
+   "heading": "- Políticas, erros e estimativas contábeis (CPC 23);",
+   "tags": [
+    "prova_x_erro"
+   ],
+   "origem": "Provas anteriores × erros (22-11)",
+   "id": 48
   }
  ]
 }

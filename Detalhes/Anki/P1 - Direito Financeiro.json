@@ -1,0 +1,57 @@
+{
+ "baralho": "P1 - Direito Financeiro::Erros e recorrentes",
+ "fonte": "Criado em 22/11/2026 (cards provas anteriores × erros)",
+ "total": 4,
+ "cards": [
+  {
+   "frente": "LRF, despesa com pessoal (art. 18, §2º)\nJanela e regime de apuração?",
+   "verso": "Mês de referência + 11 meses ANTERIORES, pelo regime de COMPETÊNCIA.\nPegadinha em que você caiu 3x: \"regime de caixa\" e \"meses seguintes\". Inativos e pensionistas entram (FCC SEFAZ-CE 2026 Q60 e SEFAZ-MT 2026 Q49).\n(P1 - Direito Financeiro.md:1253)",
+   "topico": "Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)",
+   "subtopico": "Geral",
+   "heading": "Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)",
+   "tags": [
+    "prova_x_erro",
+    "recorrente"
+   ],
+   "origem": "Provas anteriores × erros (22-11)",
+   "id": 1
+  },
+  {
+   "frente": "LRF, renúncia de receita (art. 14)\nEstimativa de impacto para quais exercícios? Quando entra em vigor se compensada?",
+   "verso": "Exercício de início da vigência + os DOIS seguintes. Se compensada, só vigora quando implementadas as medidas de compensação (FCC SEFAZ-CE 2026 Q60).\nMesma régua de \"dois\": despesa obrigatória continuada = período superior a DOIS exercícios (art. 17; a FCC trocou por três na SEFAZ-MT Q49). Você errou \"três\" no Anexo de Metas.\n(P1 - Direito Financeiro.md:1253)",
+   "topico": "Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)",
+   "subtopico": "Geral",
+   "heading": "Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)",
+   "tags": [
+    "prova_x_erro"
+   ],
+   "origem": "Provas anteriores × erros (22-11)",
+   "id": 2
+  },
+  {
+   "frente": "LRF, art. 9º\nMeta de resultado em risco no bimestre: o que fazer, por quem e em que prazo?",
+   "verso": "Os Poderes e o MP, por ato próprio, promovem limitação de empenho e de movimentação financeira nos 30 dias seguintes ao bimestre. Não há aumento de receita imposto, nem cancelamento automático de empenhos (FCC SEFAZ-GO 2026 Q45).\n(P1 - Direito Financeiro.md:1253)",
+   "topico": "Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)",
+   "subtopico": "Geral",
+   "heading": "Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)",
+   "tags": [
+    "prova_x_erro"
+   ],
+   "origem": "Provas anteriores × erros (22-11)",
+   "id": 3
+  },
+  {
+   "frente": "LRF, art. 2º\nEmpresa controlada × estatal dependente: o aporte para aumento de participação acionária torna dependente?",
+   "verso": "Não. Dependente = controlada que recebe recursos do controlador para pessoal, custeio ou capital, EXCLUÍDOS os de aumento de participação acionária. A banca troca \"excluídos\" por \"incluídos\" (seu erro, 2x).\n(P1 - Direito Financeiro.md:1253)",
+   "topico": "Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)",
+   "subtopico": "Geral",
+   "heading": "Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)",
+   "tags": [
+    "prova_x_erro",
+    "recorrente"
+   ],
+   "origem": "Provas anteriores × erros (22-11)",
+   "id": 4
+  }
+ ]
+}
