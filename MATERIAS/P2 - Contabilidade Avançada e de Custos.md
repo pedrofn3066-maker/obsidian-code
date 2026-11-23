@@ -1666,7 +1666,7 @@ A mensuração do valor justo presume que a transação de venda do ativo ou tra
 
 | Conceito | Definição Normativa | Critério de Escolha e Obrigatoriedade |
 | :--- | :--- | :--- |
-| **Mercado Principal** `(item 16-a)` | Mercado com o **maior volume e maior nível de atividade** para o ativo ou passivo. | **Prevalência Absoluta:** Se a entidade tiver acesso ao mercado principal, ela **DEVE obrigatoriamente utilizar o preço desse mercado**, mesmo que o preço em outro mercado seja mais vantajoso! `(p. 9–10)`. |
+| **Mercado Principal** `(item 16-a)` | Mercado com o **maior volume e maior nível de atividade** para o ativo ou passivo. | **Prevalência Absoluta:** Se a entidade tiver acesso ao mercado principal, ela **DEVE obrigatoriamente utilizar o preço desse mercado**, <mark style="background:rgba(255,0,0,0.25)">mesmo que o preço em outro mercado seja mais vantajoso</mark>! `(p. 9–10)`. |
 | **Mercado Mais Vantajoso** `(item 16-b)` | Mercado que **maximiza o valor a receber** pelo ativo (ou minimiza o valor a pagar pelo passivo), **após considerar custos de transação e custos de transporte**. | Aplicado **apenas se não houver mercado principal** (ou se a entidade não tiver acesso a ele). Presume-se, na falta de evidência em contrário, que o mercado onde a entidade normalmente opera é o mercado principal ou mais vantajoso `(item 17)`. |
 
 ---
@@ -1680,7 +1680,7 @@ A mensuração do valor justo presume que a transação de venda do ativo ou tra
    - **NÃO são uma característica do ativo ou passivo** (são específicos da transação e variam conforme a entidade).
    - **REGRA:** Os custos de transação são considerados para **identificar** qual é o mercado mais vantajoso, mas **NÃO SÃO DEDUZIDOS DO VALOR JUSTO!** São contabilizados como despesa do período conforme as normas aplicáveis `(p. 9–11)`.
 2. **Custos de Transporte (item 26):**
-   - Se a **localização for uma característica do ativo** (muito comum em commodities agrícolas e minerais, como soja, café ou minério de ferro), o preço de mercado **DEVE SER AJUSTADO (DEDUZIDO) DOS CUSTOS DE TRANSPORTE** para levar o bem do local atual até o mercado principal/mais vantajoso.
+   - Se a **localização for uma característica do ativo** (muito comum em commodities agrícolas e minerais, como soja, café ou minério de ferro), o preço de mercado **<mark style="background:rgba(255,0,0,0.25)">DEVE SER AJUSTADO (DEDUZIDO) DOS CUSTOS DE TRANSPORTE</mark>** para levar o bem do local atual até o mercado principal/mais vantajoso.
 
 $$\text{Valor Justo} = \text{Preço de Mercado} - \text{Custo de Transporte}$$
 
@@ -1730,7 +1730,7 @@ O CPC 46 estabelece uma hierarquia de 3 níveis para os **dados de entrada (*inp
 | Nível | Definição Normativa dos Dados de Entrada (*Inputs*) | Exemplos Típicos em Provas | Confiabilidade |
 | :--- | :--- | :--- | :--- |
 | **Nível 1** *(Maior Prioridade)* | Preços cotados (**não ajustados**) em **mercados ativos** para ativos ou passivos **idênticos** aos quais a entidade tem acesso na data de mensuração `(item 76)`. | Ações negociadas na B3, títulos públicos federais com liquidez diária contínua, commodities padronizadas em bolsas de futuros. | **Máxima** (dados observáveis diretos; ajustes são vedados, salvo exceções raríssimas do item 79). |
-| **Nível 2** | Dados de entrada observáveis para o ativo ou passivo, direta ou indiretamente, **exceto preços cotados do Nível 1** `(item 81)`. | Preços cotados para itens **similares** em mercados ativos; preços para itens idênticos/similares em mercados **não ativos**; taxas de juros observáveis, curvas de rendimento (*yield curves*), volatilidades implícitas e *spreads* de crédito. | **Intermediária** (dados observáveis indiretos ou corroborados pelo mercado). |
+| **Nível 2** | Dados de entrada observáveis para o ativo ou passivo, direta ou indiretamente, **<mark style="background:rgba(255,0,0,0.25)">exceto preços cotados do Nível 1</mark>** `(item 81)`. | Preços cotados para itens **similares** em mercados ativos; preços para itens idênticos/similares em mercados **não ativos**; taxas de juros observáveis, curvas de rendimento (*yield curves*), volatilidades implícitas e *spreads* de crédito. | **Intermediária** (dados observáveis indiretos ou corroborados pelo mercado). |
 | **Nível 3** *(Menor Prioridade)* | Dados de entrada **NÃO observáveis** para o ativo ou passivo `(item 86)`. | Estimativas internas da própria entidade, projeções de fluxo de caixa futuro da administração, premissas internas de risco e taxa de desconto estimada quando não há dados de mercado disponíveis. | **Mínima** (utilizado apenas na ausência de dados observáveis; exige divulgações extensas em notas explicativas). |
 
 > [!tip]- Lupa: A Fronteira entre os Níveis 1, 2 e 3
@@ -5496,7 +5496,7 @@ R$ 6.500.000 - R$ 4.600.000 = **R$ 1.900.000**
 - **Lei 6.404/76 (art. 183, III e IV c/c art. 248):** o custo de aquisição é o critério residual para participações societárias permanentes fora do alcance do MEP. Deduz-se provisão para perdas prováveis se a perda for comprovada como permanente `(CPC 18, p. 6–7)`.
 - **Bonificações em ações/quotas sem custo adicional:** <mark style="background:#fff88f">não alteram o valor contábil do investimento</mark> (art. 183, III); alteram unicamente a quantidade de ações detidas e diminuem o custo médio unitário `(CPC 18, p. 6)`.
 - ⚠️ **Tratamento dos dividendos no método de custo (art. 416 do RIR/Decreto 9.580/2018):**
-  - *Recebidos até 6 meses após a aquisição (ou se a distribuição já estava deliberada/acordada na compra):* são registrados como **<mark style="background:rgba(255,0,0,0.25)">redução do custo do investimento</mark>** (`D Dividendos a Receber / C Investimento`), pois o preço pago já embutia esse resultado `(CPC 18, p. 8–9)`.
+  - *<mark style="background:rgba(255,0,0,0.25)">Recebidos até 6 meses após a aquisição</mark> (ou se a distribuição já estava deliberada/acordada na compra):* são registrados como **<mark style="background:rgba(255,0,0,0.25)">redução do custo do investimento</mark>** (`D Dividendos a Receber / C Investimento`), pois o preço pago já embutia esse resultado `(CPC 18, p. 8–9)`.
   - *Recebidos após 6 meses (regra geral):* são reconhecidos como **receita de dividendos na DRE** (`D Dividendos a Receber / C Receita de Dividendos - Resultado`) na data da distribuição formal `(CPC 18, p. 9–10)`.
 - **Normas Internacionais / CPC 48:** investimentos permanentes em instrumentos patrimoniais devem ser mensurados a **Valor Justo** (CPC 48); o método de custo é estritamente excepcional, admitido apenas quando não houver mensuração confiável a valor justo `(CPC 18, p. 35–37)`.
 
@@ -5506,7 +5506,7 @@ R$ 6.500.000 - R$ 4.600.000 = **R$ 1.900.000**
 > IV - os demais investimentos, pelo custo de aquisição, deduzido de provisão para atender às perdas prováveis na realização do seu valor, ou para redução do custo de aquisição ao valor de mercado, quando este for inferior;
 
 > [!quote]- Texto literal: Art. 416 do Decreto nº 9.580/2018 - RIR (CPC 18, p. 8)
-> Art. 416. Os lucros ou os dividendos recebidos pela pessoa jurídica, em decorrência de participação societária avaliada pelo custo de aquisição, adquirida até seis meses antes da data da sua percepção, serão registrados pelo contribuinte como diminuição do valor do custo e não influenciarão as contas de resultado.
+> Art. 416. Os lucros ou os dividendos recebidos pela pessoa jurídica, em decorrência de participação societária avaliada pelo custo de aquisição, <mark style="background:rgba(255,0,0,0.25)">adquirida até seis meses antes da data da sua percepção</mark>, serão registrados pelo contribuinte como diminuição do valor do custo e não influenciarão as contas de resultado.
 
 > [!quote]- Texto literal: Item B5.2.3 do CPC 48 - Instrumentos Financeiros (CPC 18, p. 37)
 > B5.2.3 Todos os investimentos em instrumentos patrimoniais e contratos relativos a esses instrumentos devem ser mensurados ao valor justo. Contudo, em circunstâncias limitadas, o custo pode ser uma estimativa apropriada do valor justo. Esse pode ser o caso se não houver informações suficientes mais recentes disponíveis para mensurar o valor justo, ou se houver ampla gama de mensurações ao valor justo possíveis e o custo representar a melhor estimativa do valor justo nessa gama.
@@ -5610,7 +5610,7 @@ O investimento é reconhecido inicialmente pelo custo e ajustado periodicamente 
 | :--- | :--- | :--- | :--- |
 | **Lucro Líquido do exercício** | Aumenta o investimento (`% part. × Lucro`) | `D Investimentos / C Receita de REP` | **SIM (DRE)** |
 | **Prejuízo Líquido do exercício** | Reduz o investimento (`% part. × Prejuízo`) | `D Despesa/Perda de REP / C Investimentos` | **SIM (DRE)** |
-| **Outros Resultados Abrangentes (ORA/AAP/AAC)** | Ajusta o investimento na proporção detida | `D/C Investimentos / C/D ORA (PL da investidora)` | **NÃO (vai direto ao PL)** |
+| **Outros Resultados Abrangentes (ORA/AAP/AAC)** | Ajusta o investimento na proporção detida | `D/C Investimentos / C/D ORA (PL da investidora)` | **NÃO (<mark style="background:rgba(255,0,0,0.25)">vai direto ao PL</mark>)** |
 | **Dividendos declarados/distribuídos** | Reduz o investimento (`% part. × Dividendos`) | `D Dividendos a Receber / C Investimentos` | **NÃO (reduz Ativo)** |
 
 > [!quote]- Texto literal: Item 10 do CPC 18 (R3) - Definição do Método da Equivalência Patrimonial (CPC 18, p. 12, 50)
@@ -5663,7 +5663,7 @@ A entidade deve descontinuar o uso do MEP <mark style="background:rgba(255,0,0,0
   - Perdas além de zero (e passivo): **somente** são reconhecidas na extensão em que o investidor tiver incorrido em obrigações legais ou construtivas (avales, garantias, compromissos formais) ou efetuado desembolsos em nome da investida `(CPC 18, p. 86, 89)`.
   - Retomada do MEP: se a coligada voltar a apurar lucros, a investidora só retoma o reconhecimento de receitas de equivalência após a sua fatia nos lucros superar integralmente o saldo de perdas não reconhecidas `(CPC 18, p. 86)`.
 - **Controladas (item 39A):**
-  - O prejuízo da controlada <mark style="background:#fff88f">continua sendo reconhecido integralmente</mark> pela investidora no balanço individual, mesmo após o investimento ter sido reduzido a zero `(CPC 18, p. 89–91)`.
+  - O prejuízo da controlada <mark style="background:#fff88f"><mark style="background:rgba(255,0,0,0.25)">continua sendo reconhecido integralmente</mark></mark> pela investidora no balanço individual, mesmo após o investimento ter sido reduzido a zero `(CPC 18, p. 89–91)`.
   - A controladora reconhece uma **provisão para perdas (passivo a descoberto)** no passivo não circulante, garantindo que o patrimônio líquido e o resultado líquido do balanço individual sejam rigorosamente iguais aos obtidos no balanço consolidado `(CPC 18, p. 89–90)`.
 
 > [!quote]- Texto literal: Itens 38, 39 e 39A do CPC 18 (R3) - Prejuízos da Investida Além do Investimento (CPC 18, p. 85, 86, 90)
@@ -5773,6 +5773,9 @@ Ao adquirir participação avaliada por MEP com valor desembolsado superior ao p
 ## - Dividendos e Juros sobre Capital Próprio; e
 - [ ] status [dom:: 1] [peso:: 3]
 
+> [!example]- 🗺️ Mapa mental: 2. Declarado
+> ![[Mapa - DFC, dividendos e destino do lucro.excalidraw#^frame=fraf10d36676|700]]
+
 **De onde podem sair** (art. 201, LSA): lucro líquido do exercício, lucros acumulados, reserva de lucros e — só no caso das **ações preferenciais** — reserva de capital.
 
 Distribuir em desacordo gera responsabilidade **solidária** de administradores e fiscais, que devem repor o valor à caixa social. ⚠️ Os acionistas **não** são obrigados a restituir dividendos recebidos de **boa-fé**; presume-se má-fé quando distribuídos sem levantamento do balanço ou em desacordo com ele.
@@ -5802,7 +5805,7 @@ O pagamento pode se limitar à parcela do lucro líquido já **realizada**, desd
 
 **Lançamento do dividendo obrigatório a distribuir:** `D Lucros Acumulados / C Dividendos a Pagar (Passivo)`.
 
-**Dividendos adicionais propostos:** o saldo remanescente de lucros acumulados **não distribuídos** — se **declarado antes** do encerramento do período contábil, fica registrado no **PL** até a aprovação pela Assembleia (quando migra para o Passivo); se **declarado depois** do período contábil, **não é contabilizado**, só é **divulgado em Nota Explicativa**.
+**Dividendos adicionais propostos:** o saldo remanescente de lucros acumulados **não distribuídos** — se **declarado antes** do encerramento do período contábil, fica registrado no **PL** até a aprovação pela Assembleia (quando migra para o Passivo); se **declarado depois** do período contábil, **não é contabilizado**, só é **<mark style="background:rgba(255,0,0,0.25)">divulgado em Nota Explicativa</mark>**.
 
 **Lançamento do adicional proposto antes do período contábil:** `D Lucros Acumulados / C Dividendo Adicional Proposto (PL)`.
 
@@ -7088,6 +7091,9 @@ O CPC 26 classifica os ORA em dois grupos com base na possibilidade de futura tr
 ## - Demonstração de Fluxo de Caixa (CPC 03)
 - [x] status [dom:: 2] [peso:: 3] [prova:: 2] ✅ 2026-09-14
 
+> [!example]- 🗺️ Mapa mental: DFC: dividendos e o destino do lucro
+> ![[Mapa - DFC, dividendos e destino do lucro.excalidraw|700]]
+
 Os equivalentes de caixa são mantidos com a finalidade de atender a compromissos de caixa de curto prazo e não para investimento ou outros fins. Para que um investimento se qualifique como equivalente de caixa, ele precisa ter conversibilidade imediata em um montante conhecido de caixa e estar sujeito a um insignificante risco de mudança de valor. **Portanto, um investimento normalmente se qualifica como equivalente de caixa somente quando tem vencimento de curto prazo, por exemplo, três meses ou menos, a contar da data de aquisição.**
 
 <mark style="background:#fff88f">Instrumentos patrimoniais em regra NÃO se qualificam como equivalentes de caixa</mark> — exceto quando substancialmente equivalentes a caixa, como ações preferenciais resgatáveis com prazo curto definido de resgate.
@@ -7213,7 +7219,7 @@ FC = FCO + FCI + FCF
 
 **Classificações Específicas e Pegadinhas Clássicas de Atividades (CPC 03 R2)**:
 - **Arrendamento Mercantil (CPC 06 R2):**
-  - Pagamentos pelo arrendatário para amortização do principal do passivo relativo a arrendamento: <mark style="background:#fff88f">Atividade de Financiamento (FCF)</mark> (item 17-e) `(CPC 03, p. 26–27, 34)`.
+  - Pagamentos pelo arrendatário para amortização do principal do passivo relativo a arrendamento: <mark style="background:#fff88f"><mark style="background:rgba(255,0,0,0.25)">Atividade de Financiamento (FCF)</mark></mark> (item 17-e) `(CPC 03, p. 26–27, 34)`.
   - Pagamentos de juros relativos ao arrendamento: seguem a política adotada para juros pagos (preferencialmente Operacional ou Financiamento) `(CPC 03, p. 34)`.
   - Arrendamentos de curto prazo ou de ativos de pequeno valor pagos à vista: <mark style="background:#fff88f">Atividade Operacional (FCO)</mark> `(CPC 03, p. 23, 34)`.
 - ⚠️ **Ativos mantidos para locação a terceiros que são subsequentemente vendidos (CPC 27, item 68A c/c CPC 03, item 14):**
@@ -7384,7 +7390,7 @@ Subvenção governamental é assistência do governo, em regra pecuniária, gera
 
 <mark style="background:#fff88f">Deve ser reconhecida como **receita** ao longo do período necessário, confrontada com as despesas correspondentes pelo regime de competência — em "Outras Receitas Operacionais".</mark>
 
-⚠️ **A subvenção jamais pode ser creditada diretamente no PL.** É a pegadinha mais direta do tópico.
+⚠️ **A subvenção <mark style="background:rgba(255,0,0,0.25)">jamais pode ser creditada diretamente no PL</mark>.** É a pegadinha mais direta do tópico.
 
 **Reconhecimento** — não se reconhece receita até que seja razoável que a entidade cumprirá **todas** as condições e que a subvenção **será** recebida. O simples recebimento não prova que as condições foram ou serão cumpridas.
 
