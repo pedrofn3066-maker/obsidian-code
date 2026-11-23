@@ -34,9 +34,18 @@ Opcionais no spec (desde 05/11/2026, pedido do Pedro: menos esticado na horizont
                          claro nas caixas (desde 06/11/2026, pedido do Pedro: a hachura interna
                          atrapalhava a leitura).
   "preenchimento": "hachura"  só se pedido: volta o hachurado de lápis de cor dentro das caixas.
+Frames por ramo (desde 23/11/2026; Excalidraw 2.29.3+):
+  Cada ramo de 1º nível sai dentro de um frame com o nome dele ("frame" no nó troca o nome, se o
+  texto da caixa for longo). O ID do frame é estável (hash do arquivo + nome do ramo), então o embed
+  `![[<desenho>#^frame=<id>]]` continua valendo quando o mapa é regerado. "frames": false desliga.
+  "embutir_em" num ramo de 1º nível: com --embutir, esse ramo entra SÓ com o frame dele, no heading
+  dele (um mapa por matéria, cada heading mostra o seu pedaço). O "embutir_em" do topo continua
+  embutindo o mapa inteiro; pode omitir.
+  "largura": px do embed na nota (padrão 700; 0 = sem largura).
 O desenho é gravado sem compressão (o plugin comprime ao salvar). Rodar de novo sobrescreve o
 desenho; o embed não é duplicado.
 """
+import hashlib
 import json
 import random
 import re
@@ -148,6 +157,9 @@ def _layout(raiz):
 
 
 MISTO = {"on": False}
+FRAMES = {"on": True, "arquivo": "", "lista": []}
+PAD_FRAME = 30      # folga entre as caixas do ramo e a borda do frame
+LARG_EMBED = 700    # largura padrão do embed na nota (px)
 
 
 def _coluna(no, x, y):
@@ -191,9 +203,12 @@ def _layout_vertical(raiz, ncol):
     cols = [[(filhos[i], *medidas[i]) for i in sorted(c)] for c in cols_i if c]
     cols.sort(key=lambda c: filhos.index(c[0][0]))
     largs = [max(l for _, _, l in c) for c in cols]
-    total_w = sum(largs) + GAP_COL * (len(cols) - 1)
+    # com frames (23/11): colunas mais afastadas e ramos mais abaixo, para a descida da seta e o
+    # barramento correrem por fora dos frames, sem riscar o nome deles
+    gap_col = GAP_COL + 2 * PAD_FRAME if FRAMES["on"] else GAP_COL
+    total_w = sum(largs) + gap_col * (len(cols) - 1)
     raiz["_x"], raiz["_y"] = -raiz["_w"] / 2, 0
-    y0 = raiz["_h"] + 80
+    y0 = raiz["_h"] + (80 + PAD_FRAME + 40 if FRAMES["on"] else 80)
     raiz["_barra_y"] = raiz["_h"] + 40   # barramento: a seta corre por cima das colunas
     x = -total_w / 2
     for c, w in zip(cols, largs):
@@ -202,7 +217,7 @@ def _layout_vertical(raiz, ncol):
             b2, _ = _coluna(f, x, y)
             f["_lado"] = 0
             y = b2 + GAP_Y * 2.5
-        x += w + GAP_COL
+        x += w + gap_col
 
 
 def _base(tipo_el, x, y, w, h, cor, fundo):
@@ -218,7 +233,19 @@ def _base(tipo_el, x, y, w, h, cor, fundo):
     }
 
 
-def _elementos(no, pai, els, textos, lado=1):
+def _id_frame(arquivo, texto):
+    """ID estável do frame (mesmo arquivo + mesmo ramo = mesmo ID), para o embed #^frame= não
+    quebrar quando o mapa é regerado."""
+    return "fr" + hashlib.sha1(f"{Path(arquivo).name}|{_norm(texto)}".encode()).hexdigest()[:10]
+
+
+def _elementos(no, pai, els, textos, lado=1, frame=None):
+    if FRAMES["on"] and pai is not None and pai["_tipo"] == "raiz":
+        # cada ramo de 1º nível ganha um frame com o nome dele (23/11/2026, Excalidraw 2.29.3)
+        frame = {"id": _id_frame(FRAMES["arquivo"], no.get("frame") or no["texto"]),
+                 "nome": (no.get("frame") or no["texto"]).strip(), "no": no, "els": []}
+        FRAMES["lista"].append(frame)
+    ini = len(els)
     cor, fundo = CORES[no["_tipo"]]
     if ESTILO.get("hachura"):
         fundo = FUNDO_LAPIS[no["_tipo"]]
@@ -244,7 +271,8 @@ def _elementos(no, pai, els, textos, lado=1):
             # vertical, raiz → ramo: desce da raiz, corre pelo barramento, desce pela margem da coluna
             x0, y0 = pai["_x"] + pai["_w"] / 2, pai["_y"] + pai["_h"]
             x1, y1 = no["_x"], no["_y"] + no["_h"] / 2
-            xm, yb = no["_x"] - 18 - x0, pai["_barra_y"] - y0
+            recuo = PAD_FRAME + 18 if FRAMES["on"] else 18   # com frame, desce por fora dele
+            xm, yb = no["_x"] - recuo - x0, pai["_barra_y"] - y0
             pts = [[0, 0], [0, round(yb, 2)], [round(xm, 2), round(yb, 2)],
                    [round(xm, 2), round(y1 - y0, 2)], [round(x1 - x0, 2), round(y1 - y0, 2)]]
         elif lado == 2:
@@ -304,9 +332,46 @@ def _elementos(no, pai, els, textos, lado=1):
             els.append(rt)
             textos.append((rt["id"], rot))
     no["_caixa"], no["_caixa_el"] = caixa["id"], caixa
+    if frame is not None:
+        for e in els[ini:]:
+            # a seta raiz → ramo (e o rótulo dela) fica fora do frame: liga o centro ao frame
+            if pai is not None and pai["_tipo"] == "raiz" and e["type"] == "arrow":
+                continue
+            if e.get("containerId") and any(x["id"] == e["containerId"] and x["type"] == "arrow"
+                                            and x.get("frameId") is None for x in els[ini:]):
+                continue
+            e["frameId"] = frame["id"]
+            frame["els"].append(e)
     for f in no.get("filhos", []):
         f.setdefault("_lado", no.get("_lado", lado))
-        _elementos(f, no, els, textos, f["_lado"])
+        _elementos(f, no, els, textos, f["_lado"], frame)
+
+
+def _caixa_limite(e):
+    if e["type"] == "arrow":
+        xs = [e["x"] + p[0] for p in e["points"]]
+        ys = [e["y"] + p[1] for p in e["points"]]
+        return min(xs), min(ys), max(xs), max(ys)
+    return e["x"], e["y"], e["x"] + e["width"], e["y"] + e["height"]
+
+
+def _montar_frames(els):
+    """Cria um elemento frame por ramo, em volta das caixas dele, e reordena: no Excalidraw os
+    filhos de um frame vêm logo antes do frame na lista de elementos."""
+    if not FRAMES["lista"]:
+        return els
+    dentro = {id(e) for fr in FRAMES["lista"] for e in fr["els"]}
+    saida = [e for e in els if id(e) not in dentro]
+    for fr in FRAMES["lista"]:
+        caixas = [_caixa_limite(e) for e in fr["els"]]
+        x0 = min(c[0] for c in caixas) - PAD_FRAME
+        y0 = min(c[1] for c in caixas) - PAD_FRAME
+        x1 = max(c[2] for c in caixas) + PAD_FRAME
+        y1 = max(c[3] for c in caixas) + PAD_FRAME
+        el = _base("frame", x0, y0, x1 - x0, y1 - y0, "#bbbbbb", "transparent")
+        el.update({"id": fr["id"], "name": fr["nome"], "roundness": None, "strokeWidth": 1, "roughness": 0})
+        saida += fr["els"] + [el]
+    return saida
 
 
 def _esboco(no, prof=0):
@@ -321,16 +386,17 @@ def _norm(s):
     return re.sub(r"\s+", " ", s.replace("\xa0", " ")).strip().rstrip(";").strip().lower()
 
 
-def _embutir(spec, arquivo):
-    alvo = spec["embutir_em"]
+def _embutir(alvo, titulo, destino, largura):
+    """Embute `destino` (o desenho inteiro, ou `<desenho>#^frame=<id>` para um ramo só) num callout
+    recolhido logo abaixo do heading de `alvo`. Não duplica: o mesmo destino na mesma nota é pulado."""
     nota = RAIZ / alvo["nota"]
     linhas = nota.read_text(encoding="utf-8").split("\n")
-    nome = Path(arquivo).name.removesuffix(".md")
-    if any(f"![[{nome}" in l for l in linhas):
-        print(f"embed já existe em {alvo['nota']}")
+    if any(re.search(re.escape(f"![[{destino}") + r"[\]|]", l) for l in linhas):
+        print(f"embed já existe em {alvo['nota']} ({destino})")
         return
+    embed = f"> ![[{destino}|{largura}]]" if largura else f"> ![[{destino}]]"
     if not alvo.get("heading"):
-        linhas += ["", f"> [!example]- 🗺️ Mapa mental: {spec['titulo']}", f"> ![[{nome}]]", ""]
+        linhas += ["", f"> [!example]- 🗺️ Mapa mental: {titulo}", embed, ""]
         nota.write_text("\n".join(linhas), encoding="utf-8")
         print(f"embed no fim de {alvo['nota']}")
         return
@@ -340,7 +406,7 @@ def _embutir(spec, arquivo):
     if idx is None:
         sys.exit(f"heading não encontrado: {alvo['heading']} (use PY/achar-heading.py)")
     j = idx + 1
-    bloco = [f"> [!example]- 🗺️ Mapa mental: {spec['titulo']}", f"> ![[{nome}]]", ""]
+    bloco = [f"> [!example]- 🗺️ Mapa mental: {titulo}", embed, ""]
     # a linha "- [ ] status" pode vir colada no heading ou depois de uma linha em branco
     k = j
     while k < len(linhas) and not linhas[k].strip():
@@ -375,12 +441,18 @@ def main():
         MISTO["on"] = True
         LARG_CHARS.update({"ramo": 30})
         globals()["LARG_PADRAO"] = 24
+    # IDs e seeds fixos por arquivo (23/11/2026): regerar com o desenho aberto no Obsidian fazia o
+    # plugin juntar a cena velha e a nova (IDs sorteados) e duplicar as caixas; com o mesmo ID, a
+    # caixa nova substitui a velha
+    random.seed(hashlib.sha1(Path(arquivo).name.encode()).hexdigest())
+    FRAMES.update({"on": spec.get("frames", True) is not False, "arquivo": arquivo, "lista": []})
     if spec.get("layout") in ("vertical", "misto"):
         _layout_vertical(spec["raiz"], spec.get("colunas", 2))
     else:
         _layout(spec["raiz"])
     els, textos = [], []
     _elementos(spec["raiz"], None, els, textos)
+    els = _montar_frames(els)
     dados = {
         "type": "excalidraw", "version": 2, "source": "https://github.com/zsviczian/obsidian-excalidraw-plugin",
         "elements": els,
@@ -404,9 +476,19 @@ def main():
     destino.parent.mkdir(parents=True, exist_ok=True)
     destino.write_text("\n".join(corpo), encoding="utf-8")
     n = sum(1 for e in els if e["type"] == "rectangle")
-    print(f"gravado {arquivo} ({n} nós, {len(links)} com link)")
-    if "--embutir" in args and spec.get("embutir_em"):
-        _embutir(spec, arquivo)
+    print(f"gravado {arquivo} ({n} nós, {len(links)} com link, {len(FRAMES['lista'])} frames)")
+    nome = Path(arquivo).name.removesuffix(".md")
+    for fr in FRAMES["lista"]:
+        print(f"  frame '{fr['nome']}' → ![[{nome}#^frame={fr['id']}]]")
+    if "--embutir" in args:
+        largura = spec.get("largura", LARG_EMBED)
+        if spec.get("embutir_em"):
+            _embutir(spec["embutir_em"], spec["titulo"], nome, largura)
+        # cada ramo com "embutir_em" próprio entra só com o frame dele no heading dele
+        for fr in FRAMES["lista"]:
+            alvo = fr["no"].get("embutir_em")
+            if alvo:
+                _embutir(alvo, fr["nome"], f"{nome}#^frame={fr['id']}", largura)
 
 
 if __name__ == "__main__":

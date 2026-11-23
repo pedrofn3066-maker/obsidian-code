@@ -4,16 +4,16 @@
   "showRibbon": false,
   "enabledCssSnippets": [
     "extended-colorschemes",
-    "frame-laterais",
     "vault-colors",
     "outline-heading-colors",
-    "negrito-dourado",
     "grifos",
     "painel",
     "its-frontmatter",
     "custom-background",
     "tabelas-bonitas",
-    "branco"
+    "branco",
+    "frame-laterais",
+    "foco-energia"
   ],
   "showViewHeader": true,
   "nativeMenus": true,
