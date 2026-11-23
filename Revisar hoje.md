@@ -62,25 +62,47 @@ const card = (n, rot, alerta) => `<div class="nx-card"><div class="nx-num ${aler
 el(`<div class="nx-cards">${card(ilu.length, "① Ilusões de saber", true)}${card(reler.length, "② Reler antes")}${card(refazer.length, "③ Refazer questões")}${card("~" + total + " min", "① a ③ hoje")}</div>`);
 
 if (ilu.length) {
-  md.push(`> [!danger] ① Agora · ~${ilu.length * 2} min · digite \`/revisao\`\n> **${ilu.length} ilusão(ões) de saber**: pontos que você já errou **achando que sabia**. São os mais perigosos na prova. A \`/revisao\` começa por eles; você só responde.\n>\n` +
+  md.push(`> [!passo|agora] ① Agora · ~${ilu.length * 2} min · digite \`/revisao\`\n> **${ilu.length} ilusão(ões) de saber**: pontos que você já errou **achando que sabia**. São os mais perigosos na prova. A \`/revisao\` começa por eles; você só responde.\n>\n` +
     ilu.map((r) => `> - ${link(r.alvo)}: ${corta(r.resto.replace(/^—\s*/, ""), 90)}`).join("\n"));
 } else {
-  md.push("> [!success] ① Nenhuma ilusão de saber esperando. Pode ir direto ao ②.");
+  md.push("> [!passo|agora] ① Nenhuma ilusão de saber esperando. Pode ir direto ao ②.");
 }
 
 if (reler.length) {
-  md.push(`> [!warning] ② Reler antes de treinar · ~${reler.length * 5} min\n> Você errou **por não saber o conteúdo**. Questão agora só reforça o chute: **abra o link, leia o heading (5 min)** e só depois faça questões dele no slot.\n>\n` +
+  md.push(`> [!passo|agora] ② Reler antes de treinar · ~${reler.length * 5} min\n> Você errou **por não saber o conteúdo**. Questão agora só reforça o chute: **abra o link, leia o heading (5 min)** e só depois faça questões dele no slot.\n>\n` +
     reler.map((r) => `> - ${link(r.alvo)}: ${/sem conteúdo escrito/.test(r.pq) ? "⚠️ heading **vazio**: precisa ser escrito (\`/aula\` ou \`/absorver-pdf\`)" : r.pq.split(" · ")[0]}`).join("\n"));
 }
 
 if (refazer.length) {
-  md.push(`> [!todo] ③ Refazer questões · ~${refazer.length * 5} min · no \`/slot\` ou no TEC\n> Aqui o erro foi **de atenção**: a correção já está escrita. Não precisa reler, só refazer umas questões do tópico.\n>\n` +
+  md.push(`> [!passo|agora] ③ Refazer questões · ~${refazer.length * 5} min · no \`/slot\` ou no TEC\n> Aqui o erro foi **de atenção**: a correção já está escrita. Não precisa reler, só refazer umas questões do tópico.\n>\n` +
     refazer.map((r) => `> - ${link(r.alvo)}: ${r.pq.split(" · ")[0]}`).join("\n"));
+}
+
+// ④ Flashcards vencidos (Flashcards.md: baralhos .json de Detalhes/Anki e o estado-flashcards.json)
+let fcVenc = 0;
+const fcPorMat = {};
+try {
+  const ad = app.vault.adapter, PASTA = "Detalhes/Anki";
+  const est = JSON.parse(await ad.read(PASTA + "/estado-flashcards.json")).cards || {};
+  const hojeISO = hojeD.toFormat("yyyy-MM-dd");
+  for (const f of (await ad.list(PASTA)).files.filter((f) => f.endsWith(".json") && !f.endsWith("estado-flashcards.json"))) {
+    const d = JSON.parse(await ad.read(f));
+    if (!Array.isArray(d.cards)) continue;
+    const mat = String(d.baralho || "").split("::")[0].replace(/^P\d - /, "") || "Sem matéria";
+    for (const c of d.cards) {
+      const s = est[f.split("/").pop() + "|" + c.frente];
+      if (s && s.p <= hojeISO) { fcVenc++; fcPorMat[mat] = (fcPorMat[mat] || 0) + 1; }
+    }
+  }
+} catch (e) {}
+if (fcVenc) {
+  const top = Object.entries(fcPorMat).sort((a, z) => z[1] - a[1]).map(([m, n]) => `${m} ${n}`).join(" · ");
+  md.push(`> [!passo|depois] ④ Flashcards vencidos · ~${Math.ceil(fcVenc / 2)} min · abra os [[Flashcards]]\n> **${fcVenc} cards** voltam hoje. Escolha *Todas as matérias* para fazer tudo intercalado. Errou um? O link 📖 do card abre o trecho.\n>\n> ${top}`);
 }
 
 if (esq.length) {
   const top = esq.slice(0, 5);
-  md.push(`> [!example]- ④ Se sobrar tempo: tópicos esfriando (${esq.length})\n> Faz tempo que você não vê. Os 5 de **maior peso** no edital; o resto o \`/slot\` puxa aos poucos.\n>\n` +
+  md.push(`> [!passo|depois]- ⑤ Se sobrar tempo: tópicos esfriando (${esq.length})\n> Faz tempo que você não vê. Os 5 de **maior peso** no edital; o resto o \`/slot\` puxa aos poucos.\n>\n` +
     top.map((r) => `> - ${link(r.alvo, ` · peso ${r.peso}`)}: ${r.pq.split(" · ")[0]}`).join("\n"));
 }
 
@@ -89,20 +111,21 @@ const notas = [...rel.matchAll(/^\| \[\[([^\]]+)\]\] \|[^|]*\|[^|]*\|[^|]*\|[^|]
   .map((m) => ({ nota: m[1], sit: m[2].trim() }))
   .filter((n) => /vencida|vence hoje/.test(n.sit));
 if (notas.length) {
-  md.push(`> [!abstract]- ⑤ Nota inteira para reler esta semana (${notas.length})\n> Releitura corrida da nota (não questões), numa janela livre da semana. Depois de reler, ponha \`revisado: ${hojeD.toFormat("yyyy-MM-dd")}\` no frontmatter da nota.\n>\n` +
+  md.push(`> [!passo|depois]- ⑥ Nota inteira para reler esta semana (${notas.length})\n> Releitura corrida da nota (não questões), numa janela livre da semana. Depois de reler, ponha \`revisado: ${hojeD.toFormat("yyyy-MM-dd")}\` no frontmatter da nota.\n>\n` +
     notas.map((n) => `> - [[${n.nota}]]: ${n.sit}`).join("\n"));
 }
 
-md.push(`> [!quote] ✋ Pode ignorar, a \`/revisao\` e o \`/slot\` cuidam disto sozinhos\n> ${nConceitos} conceitos da /aula que "voltam hoje", ${nDominados} dominados em manutenção${nReinc ? ` e ${nReinc} reincidentes antigos do caderno` : ""}. Eles entram aos poucos dentro das baterias. **Você não precisa abrir nem contar.**`);
+md.push(`> [!passo|ignorar] ✋ Pode ignorar, a \`/revisao\` e o \`/slot\` cuidam disto sozinhos\n> ${nConceitos} conceitos da /aula que "voltam hoje", ${nDominados} dominados em manutenção${nReinc ? ` e ${nReinc} reincidentes antigos do caderno` : ""}. Eles entram aos poucos dentro das baterias. **Você não precisa abrir nem contar.**`);
 
 dv.paragraph(md.join("\n\n"));
 ```
 
-> [!info]- O que é cada coisa
+> [!passo|ignorar]- O que é cada coisa
 > - **Ilusão de saber:** você respondeu com `!` (certeza) e errou. Vai primeiro porque, sem treino, você repete o erro com a mesma confiança na prova.
 > - **Reler × refazer:** a diferença está no tipo do erro. Errou por **não saber** (`desconhecimento`, ou menos de 60% de acerto) → reler o heading antes. Errou por **atenção**, com a correção já escrita → só refazer questões.
 > - **Esfriando:** tópico que passou do intervalo da escada (1/2/4/7/15/30/60 dias, de `PY/espacamento.py`) sem ser visto.
 > - **Peso:** quanto o tópico vale no edital, pelo checklist VINTEUM da nota.
+> - **Cores:** dourado é para fazer agora (① a ③), oliva é para quando der (④ a ⑥), cinza não precisa abrir.
 > - **Tempo (~):** estimativa grosseira deste painel: 2 min por ilusão e 5 min por tópico de ② e ③.
 > - **De onde vem:** tudo sai da [[Fila de revisão por tópico]] e da [[Agenda de releitura]], que os scripts regeram (o 📅 Plano do dia regera as duas quando são de outro dia). A **[[Agenda]]** é outra coisa: o recado da última aula de cada matéria, para quando a matéria cair no slot.
 

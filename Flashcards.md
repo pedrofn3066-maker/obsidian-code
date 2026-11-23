@@ -40,7 +40,10 @@ if (await ad.exists(ESTADO)) {
 const salvar = () => ad.write(ESTADO, JSON.stringify(estado, null, 1));
 const chave = c => c._b.arquivo.split("/").pop() + "|" + c.frente;
 const materias = [...new Set(baralhos.map(x => x.materia))].sort((x, y) => x.localeCompare(y, "pt"));
-const doMat = mt => baralhos.filter(x => x.materia === mt);
+const TODAS = "*todas*";
+const doMat = mt => mt === TODAS ? baralhos : baralhos.filter(x => x.materia === mt);
+const vencido = c => { const s = estado.cards[chave(c)]; return !!s && s.p <= hoje; };
+const curta = mt => mt.replace(/^P\d - /, "");
 const soma = bs => bs.reduce((t, x) => t + x.cards.length, 0);
 
 // ---------- estilo ----------
@@ -69,7 +72,9 @@ css.textContent = `
 .fc-partes button i{font-style:normal;opacity:.6;margin-left:4px}
 .fc-partes button i.v{color:var(--color-orange);opacity:1;font-weight:700}
 .fc-partes button.on{background:rgba(var(--color-accent-rgb),.15);color:var(--text-normal);border-color:var(--color-accent);font-weight:600}
-.fc-chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.fc-chips{display:flex;gap:6px;flex-wrap:wrap;align-items:baseline;margin:2px 0 8px;font-size:.85em;color:var(--text-muted)}
+.fc-chips b{color:var(--fc-preto);font-weight:700}
+.fc-chips .sep{opacity:.5}
 .fc-chip{display:flex;align-items:baseline;gap:6px;padding:6px 12px;border-radius:999px;font-size:.85em;background:var(--background-secondary);border:1px solid var(--background-modifier-border)}
 .fc-chip b{font-size:1.15em}
 .fc-chip.venc b{color:var(--color-orange)} .fc-chip.novo b{color:var(--color-blue)}
@@ -131,6 +136,25 @@ css.textContent = `
 .fc-notas .h{background:var(--fc-h-bg)!important;border-color:var(--fc-h-bd);color:var(--fc-h-tx)}
 .fc-notas .a{background:var(--fc-a-bg)!important;border-color:var(--fc-a-bd);color:var(--fc-a-tx)}
 .fc-fim .grande{color:var(--fc-preto)}
+/* resumo do dia (23/11/2026): mesmo desenho dos nx-cards do 00 INÍCIO e do Revisar hoje */
+.fc-resumo{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:4px 0 12px}
+.fc-num-card{background:var(--fc-card);border:1px solid var(--fc-card-bd);border-radius:14px;padding:12px 16px}
+.fc-num-card .n{font-size:1.7em;font-weight:800;line-height:1.1;color:var(--fc-preto)}
+.fc-num-card.alerta .n{color:var(--fc-ouro)}
+.fc-num-card .r{font-size:.7em;letter-spacing:.06em;text-transform:uppercase;color:var(--text-muted);margin-top:4px}
+@media (max-width:700px){.fc-resumo{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.fc-pormat{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.fc-pormat .rot{font-size:.75em;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text-faint);margin-right:4px}
+.fc-pormat button{height:auto;padding:4px 11px;border-radius:999px;font-size:.82em;cursor:pointer;background:var(--fc-chip)!important;border:1px solid var(--fc-card-bd);color:var(--text-normal);box-shadow:none}
+.fc-pormat button i{font-style:normal;font-weight:700;color:var(--fc-ouro);margin-left:6px}
+.fc-pormat button.on{background:var(--fc-preto)!important;color:var(--fc-sobre-preto)!important;border-color:var(--fc-preto)}
+.fc-pormat button.on i{color:var(--fc-sobre-preto)}
+.fc-abrir{display:inline-block;margin-top:10px;font-size:.85em;color:var(--fc-azul)!important;text-decoration:none}
+.fc-abrir:hover{text-decoration:underline}
+.fc-fim-rot{margin-top:14px!important;font-weight:600;color:var(--fc-e-tx)!important}
+.fc-errados{text-align:left;max-width:640px;margin:6px auto 0;padding-left:18px}
+.fc-errados li{margin:6px 0}
+.fc-errados .q{font-size:.85em;color:var(--text-muted)}
 @keyframes fcin{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
 `;
 raiz.appendChild(css);
@@ -146,17 +170,20 @@ el("small", tit, "escada do cofre: 1 · 2 · 4 · 7 · 15 · 30 · 60 dias");
 const dir = el("div", topo, null);
 dir.style.cssText = "display:flex;gap:10px;align-items:center;flex-wrap:wrap";
 const selMat = el("select", dir, null, "dropdown fc-sel mat");
-for (const mt of materias) { const o = el("option", selMat, mt + "  ·  " + soma(doMat(mt))); o.value = mt; }
+{ const v = baralhos.flatMap(x => x.cards).filter(vencido).length; const o = el("option", selMat, "Todas as matérias (intercaladas)  ·  " + v + " hoje"); o.value = TODAS; }
+for (const mt of materias) { const v = doMat(mt).flatMap(x => x.cards).filter(vencido).length; const o = el("option", selMat, curta(mt) + "  ·  " + soma(doMat(mt)) + (v ? "  ·  " + v + " hoje" : "")); o.value = mt; }
 const sel = el("select", dir, null, "dropdown fc-sel");
 function encherBaralhos() {
   sel.innerHTML = "";
   const bs = doMat(selMat.value);
   if (bs.length > 1) { const o = el("option", sel, "Todos os baralhos  ·  " + soma(bs)); o.value = "*"; }
-  for (const x of bs) { const o = el("option", sel, x.nome + "  ·  " + x.cards.length); o.value = x.arquivo; }
+  if (selMat.value !== TODAS) for (const x of bs) { const o = el("option", sel, x.nome + "  ·  " + x.cards.length); o.value = x.arquivo; }
+  // um baralho só (o caso de hoje: "Erros e recorrentes" por matéria): o 2º seletor não escolhe nada, some
+  sel.style.display = sel.options.length > 1 ? "" : "none";
 }
 const ult = estado.ultimo;
 const ultMat = ult && typeof ult === "object" ? ult.materia : (baralhos.find(x => x.arquivo === ult) || {}).materia;
-if (materias.includes(ultMat)) selMat.value = ultMat;
+if (ultMat === TODAS || materias.includes(ultMat)) selMat.value = ultMat; else selMat.value = TODAS;
 encherBaralhos();
 const ultBar = ult && typeof ult === "object" ? ult.baralho : ult;
 if ([...sel.options].some(o => o.value === ultBar)) sel.value = ultBar;
@@ -164,6 +191,30 @@ const modos = el("div", dir, null, "fc-modos");
 const btAgenda = el("button", modos, "Agenda de hoje");
 const btLivre = el("button", modos, "Treino livre");
 
+const resumo = el("div", app_, null, "fc-resumo");
+const porMat = el("div", app_, null, "fc-pormat");
+function desenharResumo() {
+  resumo.innerHTML = ""; porMat.innerHTML = "";
+  const todos = baralhos.flatMap(x => x.cards);
+  const venc = todos.filter(vencido).length;
+  const novosHoje = baralhos.reduce((t, x) => { const nh = estado.novos[x.arquivo]; return t + Math.min(x.cards.filter(c => !estado.cards[chave(c)]).length, NOVOS_POR_DIA - (nh && nh.data === hoje ? nh.qtd : 0)); }, 0);
+  let feitosH = 0, certosH = 0;
+  for (const s of Object.values(estado.cards)) for (const [d, r] of (s.h || [])) if (d === hoje) { feitosH++; if (r > 1) certosH++; }
+  const cx = (n, rot, cls) => { const d = el("div", resumo, null, "fc-num-card " + (cls || "")); el("div", d, String(n), "n"); el("div", d, rot, "r"); };
+  cx(venc, "Vencidos hoje", venc ? "alerta" : "");
+  cx(novosHoje, "Novos liberados");
+  cx(feitosH, "Respondidos hoje");
+  cx(feitosH ? Math.round(100 * certosH / feitosH) + "%" : "—", "Acerto hoje");
+  const mats = materias.map(mt => [mt, doMat(mt).flatMap(x => x.cards).filter(vencido).length]).filter(x => x[1]).sort((a, z) => z[1] - a[1]);
+  if (!mats.length) return;
+  el("span", porMat, "Vencidos por matéria", "rot");
+  for (const [mt, n] of mats) {
+    const bt = el("button", porMat, curta(mt));
+    el("i", bt, String(n));
+    bt.classList.toggle("on", selMat.value === mt);
+    bt.onclick = () => { selMat.value = mt; encherBaralhos(); montar(false); };
+  }
+}
 const partesBox = el("div", app_, null, "fc-partes");
 const chips = el("div", app_, null, "fc-chips");
 const barra = el("div", app_, null, "fc-barra");
@@ -178,8 +229,10 @@ let b, sel_, fila, livre, atual, virado, feitos, erros, total, repetidos;
 // ---------- filtros do baralho: tópico (## da nota) → subtópico (###) e só recorrentes ----------
 // b = baralho escolhido (null quando "Todos os baralhos"); sel_ = baralhos em estudo
 // card sem "topico" (baralho antigo) usa o "grupo" como tópico
-const topo_ = c => c.topico || c.grupo || "Sem tópico";
-const sub_ = c => c.subtopico || "Geral";
+// heading do cofre vem com "- " e ";" do checklist: "Crédito Tributário;" e "Crédito Tributário" são o mesmo tópico (23/11/2026)
+const limpaT = s => String(s || "").replace(/^[-\s]+/, "").replace(/[\s;.,:]+$/, "").trim();
+const topo_ = c => limpaT(c.topico || c.grupo) || "Sem tópico";
+const sub_ = c => limpaT(c.subtopico) || "Geral";
 const chaveSub = c => topo_(c) + "›" + sub_(c);
 const ehRec = c => (c.tags || []).some(t => t === "recorrente" || t === "reincidente" || t === "ilusao");
 const unicos = a => [...new Set(a)];
@@ -274,6 +327,7 @@ function montar(modoLivre) {
   estado.ultimo = { materia: selMat.value, baralho: sel.value };
   livre = modoLivre; feitos = 0; erros = 0; repetidos = new Set();
   btAgenda.classList.toggle("on", !livre); btLivre.classList.toggle("on", livre);
+  desenharResumo();
   desenharPartes();
   const ativos = cardsAtivos();
   if (livre) fila = embaralhar(ativos.slice());
@@ -292,15 +346,15 @@ function montar(modoLivre) {
   mostrar();
 }
 
-function chip(cls, n, rot) { const c = el("div", chips, null, "fc-chip " + cls); el("b", c, String(n)); el("span", c, rot); }
+// linha da sessão (23/11/2026): o topo já mostra o dia; aqui só o que está selecionado e o placar desta rodada
+function linha(partes) { chips.innerHTML = ""; partes.forEach((p, i) => { if (i) el("span", chips, "·", "sep"); const s = el("span", chips); if (p[0] != null) el("b", s, String(p[0])); s.append(" " + p[1]); }); }
 
 function painel() {
-  chips.innerHTML = "";
   const k = contar();
-  if (livre) chip("novo", fila.length, "na fila");
-  else { chip("venc", k.vencidos, "vencidos"); chip("novo", k.novos, "novos no baralho"); }
-  chip("ok", feitos - erros, "certos");
-  chip("err", erros, "errados");
+  const onde = selMat.value === TODAS ? "Todas as matérias" : curta(selMat.value);
+  const ps = [[null, "Nesta sessão (" + onde + (descFiltro() ? ", " + descFiltro() : "") + "):"], [fila.length, "a fazer"]];
+  ps.push([feitos - erros, "certos"], [erros, "errados"]);
+  linha(ps);
   barraIn.style.width = (feitos + fila.length ? Math.round(100 * feitos / (feitos + fila.length)) : 100) + "%";
 }
 
@@ -325,6 +379,18 @@ function mostrar() {
     const fim = el("div", card, null, "fc-fim");
     el("div", fim, livre ? "Treino livre concluído" : (feitos ? "Agenda de hoje concluída" : "Nada para revisar hoje"), "grande");
     if (feitos) el("p", fim, (feitos - erros) + " de " + feitos + " certos (" + Math.round(100 * (feitos - erros) / feitos) + "%)");
+    if (repetidos.size) {
+      el("p", fim, "Errados nesta sessão: leia o trecho antes de amanhã", "fc-fim-rot");
+      const ul = el("ul", fim, null, "fc-errados");
+      for (const c of repetidos) {
+        const li = el("li", ul);
+        const h = c.subtopico || c.topico;
+        const a = el("a", li, curta(c._b.materia) + " › " + topo_(c) + (sub_(c) !== "Geral" ? " › " + sub_(c) : ""));
+        a.href = "#";
+        if (h) a.onclick = (e) => { e.preventDefault(); app.workspace.openLinkText(c._b.materia + "#" + h, "", "tab"); };
+        el("div", li, partes(c.frente).corpo.split("\n")[0], "q");
+      }
+    }
     if (descFiltro()) el("p", fim, "Filtro: " + descFiltro() + " (clique em Tudo e desligue ★ para o baralho inteiro)");
     if (!livre && k.novos) el("p", fim, k.novos + " cards novos entram nos próximos dias (até " + NOVOS_POR_DIA + " por dia)");
     if (k.prox) el("p", fim, "Próxima revisão: " + m(k.prox).format("DD/MM"));
@@ -339,7 +405,8 @@ function mostrar() {
   if (livre) el("span", meta, "treino livre", "fc-tag livre");
   else if (s) el("span", meta, "revisão · " + rotDias(dias(s.n)), "fc-tag rev");
   else el("span", meta, "novo", "fc-tag novo");
-  if (!b) el("span", meta, atual._b.nome, "fc-tag livre");
+  if (selMat.value === TODAS) el("span", meta, curta(atual._b.materia), "fc-tag livre");
+  else if (!b) el("span", meta, atual._b.nome, "fc-tag livre");
   if (ehRec(atual)) el("span", meta, "★ recorrente", "fc-tag rev");
   el("span", meta, topo_(atual) + (sub_(atual) !== "Geral" ? " › " + sub_(atual) : ""), "fc-end");
   if (p.end) el("span", meta, p.end, "fc-end");
@@ -357,6 +424,13 @@ function virar() {
   const resp = el("div", card, null, "fc-resp");
   el("div", resp, v.txt, "txt");
   if (v.ref) el("div", resp, v.ref, "ref");
+  // link para o heading de onde o card saiu (subtópico se houver), para ler o trecho quando errar
+  const h = atual.subtopico || atual.topico;
+  if (h && /^P\d - /.test(atual._b.materia)) {
+    const a = el("a", resp, "📖 Abrir o trecho no cofre", "fc-abrir");
+    a.href = "#";
+    a.onclick = (e) => { e.preventDefault(); app.workspace.openLinkText(atual._b.materia + "#" + h, "", "tab"); };
+  }
   card.insertBefore(resp, acoes);
   acoes.innerHTML = "";
   const s = estado.cards[chave(atual)];
@@ -390,6 +464,7 @@ async function responder(r) {
       estado.cards[k] = { n: nivel, p: emDias(dias(nivel)), u: hoje, h: ((s && s.h) || []).concat([[hoje, r]]).slice(-20) };
     }
     await salvar();
+    desenharResumo();
   }
   mostrar();
 }
@@ -407,3 +482,6 @@ btAgenda.onclick = () => montar(false);
 btLivre.onclick = () => montar(true);
 montar(false);
 ```
+
+> [!pilulas] Ir para
+> [[00 INÍCIO|🏠 00 INÍCIO]] [[Revisar hoje|🔁 Revisar hoje]] [[Agenda|🗓️ Agenda]]

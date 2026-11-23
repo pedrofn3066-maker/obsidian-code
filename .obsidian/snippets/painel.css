@@ -103,3 +103,22 @@ body.nx-oculto .nx-card .nx-num.alerta { color: var(--nx-forte); }
 .callout[data-callout="pilulas"] .callout-content p { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0 0; }
 .callout[data-callout="pilulas"] a.internal-link { display: inline-block; padding: 5px 14px; border: 1px solid var(--nx-borda); border-radius: 999px; background: var(--nx-card); color: var(--text-normal); text-decoration: none; font-size: 0.9em; }
 .callout[data-callout="pilulas"] a.internal-link:hover { background: var(--background-modifier-hover); }
+
+/* ===== Callout de passo dos painéis (Revisar hoje, 23/11/2026) =====
+   > [!passo|agora] ① Título    dourado: fazer agora
+   > [!passo|depois]- ⑤ Título  oliva: quando der
+   > [!passo|ignorar] ✋ Título  cinza: não precisa abrir
+   Card branco como os nx-cards, a urgência só na barra da esquerda. Não usar os
+   callouts de nota (tip = Lupa, warning = Pendência, quote = Texto literal) em painel. */
+body .callout[data-callout="passo"] { --callout-color: 184, 134, 11 !important; background: var(--nx-card) !important; padding: 14px 18px !important; margin: 0 0 12px !important; }
+body.theme-dark .callout[data-callout="passo"] { --callout-color: 224, 180, 90 !important; }
+body .callout[data-callout="passo"][data-callout-metadata*="depois"] { --callout-color: 120, 140, 93 !important; }
+body.theme-dark .callout[data-callout="passo"][data-callout-metadata*="depois"] { --callout-color: 144, 161, 115 !important; }
+body .callout[data-callout="passo"][data-callout-metadata*="ignorar"] { --callout-color: 160, 155, 145 !important; background: transparent !important; }
+body .markdown-rendered .callout[data-callout="passo"],
+body .markdown-source-view .callout[data-callout="passo"] { border: 1px solid var(--nx-borda) !important; border-left: 5px solid rgb(var(--callout-color)) !important; border-radius: 14px !important; }
+body .callout[data-callout="passo"] .callout-title { color: var(--nx-forte) !important; background: transparent !important; padding: 0 !important; font-size: 1.05em; }
+body .callout[data-callout="passo"] .callout-icon { display: none !important; }
+body .callout[data-callout="passo"] .callout-fold { color: var(--text-muted) !important; }
+body .callout[data-callout="passo"] .callout-content { padding: 8px 0 0 !important; background: transparent !important; }
+body .callout[data-callout="passo"][data-callout-metadata*="ignorar"] .callout-title { color: var(--text-muted) !important; }
