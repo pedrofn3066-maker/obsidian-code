@@ -34,211 +34,287 @@
    ]
   },
   "P2 - Direito Tributário.json|Competência tributária: características\nO ente é obrigado a exercer a competência tributária que a CF lhe deu?": {
-   "n": 1,
-   "p": "2026-11-22",
-   "u": "2026-11-20",
+   "n": 2,
+   "p": "2026-11-26",
+   "u": "2026-11-22",
    "h": [
     [
      "2026-11-20",
+     3
+    ],
+    [
+     "2026-11-22",
      3
     ]
    ]
   },
   "P2 - Direito Tributário.json|Competência tributária: LRF, art. 11\nO ente deixa de instituir um tributo da sua competência. Em que caso a LRF veda transferências voluntárias a ele?": {
    "n": 0,
-   "p": "2026-11-21",
-   "u": "2026-11-20",
+   "p": "2026-11-23",
+   "u": "2026-11-22",
    "h": [
     [
      "2026-11-20",
      2
+    ],
+    [
+     "2026-11-22",
+     1
     ]
    ]
   },
   "P2 - Direito Tributário.json|Competência tributária: pegadinha da LRF\nMunicípio não institui taxa de coleta de lixo. Fica impedido de receber transferências voluntárias?": {
-   "n": 1,
-   "p": "2026-11-22",
-   "u": "2026-11-20",
+   "n": 2,
+   "p": "2026-11-26",
+   "u": "2026-11-22",
    "h": [
     [
      "2026-11-20",
+     3
+    ],
+    [
+     "2026-11-22",
      3
     ]
    ]
   },
   "P2 - Direito Tributário.json|Imposto extraordinário de guerra (IEG)\nEm que hipótese a União pode instituir o IEG? Guerra civil serve?": {
-   "n": 1,
-   "p": "2026-11-22",
-   "u": "2026-11-20",
+   "n": 2,
+   "p": "2026-11-26",
+   "u": "2026-11-22",
    "h": [
     [
      "2026-11-20",
+     3
+    ],
+    [
+     "2026-11-22",
      3
     ]
    ]
   },
   "P2 - Direito Tributário.json|Imposto extraordinário de guerra (IEG)\nQual o veículo do IEG e ele precisa ser não cumulativo?": {
-   "n": 1,
-   "p": "2026-11-22",
-   "u": "2026-11-20",
+   "n": 2,
+   "p": "2026-11-26",
+   "u": "2026-11-22",
    "h": [
     [
      "2026-11-20",
+     3
+    ],
+    [
+     "2026-11-22",
      3
     ]
    ]
   },
   "P2 - Direito Tributário.json|Imposto extraordinário de guerra (IEG)\nO fato gerador do IEG é a própria guerra? Até quando ele dura?": {
-   "n": 1,
-   "p": "2026-11-22",
-   "u": "2026-11-20",
+   "n": 2,
+   "p": "2026-11-26",
+   "u": "2026-11-22",
    "h": [
     [
      "2026-11-20",
+     3
+    ],
+    [
+     "2026-11-22",
      3
     ]
    ]
   },
   "P2 - Direito Tributário.json|Residual × extraordinária\nCompare o imposto residual e o IEG: veículo, cumulatividade e hipótese.": {
-   "n": 0,
-   "p": "2026-11-21",
-   "u": "2026-11-20",
+   "n": 1,
+   "p": "2026-11-24",
+   "u": "2026-11-22",
    "h": [
     [
      "2026-11-20",
      2
+    ],
+    [
+     "2026-11-22",
+     3
     ]
    ]
   },
   "P2 - Direito Tributário.json|Bitributação × bis in idem\nQual a diferença entre bis in idem e bitributação, e qual é vedada?": {
-   "n": 1,
-   "p": "2026-11-22",
-   "u": "2026-11-20",
+   "n": 2,
+   "p": "2026-11-26",
+   "u": "2026-11-22",
    "h": [
     [
      "2026-11-20",
+     3
+    ],
+    [
+     "2026-11-22",
      3
     ]
    ]
   },
   "P2 - Direito Tributário.json|Bitributação × bis in idem\nIRPJ e CSLL sobre o mesmo lucro: bitributação ou bis in idem?": {
-   "n": 1,
-   "p": "2026-11-22",
-   "u": "2026-11-20",
+   "n": 2,
+   "p": "2026-11-26",
+   "u": "2026-11-22",
    "h": [
     [
      "2026-11-20",
+     3
+    ],
+    [
+     "2026-11-22",
      3
     ]
    ]
   },
   "P2 - Direito Tributário.json|Bitributação × bis in idem\nQual a única exceção à vedação da bitributação?": {
    "n": 0,
-   "p": "2026-11-21",
-   "u": "2026-11-20",
+   "p": "2026-11-23",
+   "u": "2026-11-22",
    "h": [
     [
      "2026-11-20",
+     2
+    ],
+    [
+     "2026-11-22",
      2
     ]
    ]
   },
   "P2 - Direito Tributário.json|Bitributação × bis in idem\nII e ISS sobre a mesma importação de serviço configuram bitributação?": {
-   "n": 1,
-   "p": "2026-11-22",
-   "u": "2026-11-20",
+   "n": 0,
+   "p": "2026-11-23",
+   "u": "2026-11-22",
    "h": [
     [
      "2026-11-20",
      3
+    ],
+    [
+     "2026-11-22",
+     1
     ]
    ]
   },
   "P2 - Direito Tributário.json|ITBI: momento do fato gerador (Tema 1.124)\nQuando ocorre o fato gerador do ITBI?": {
-   "n": 0,
-   "p": "2026-11-21",
-   "u": "2026-11-20",
+   "n": 1,
+   "p": "2026-11-24",
+   "u": "2026-11-22",
    "h": [
     [
      "2026-11-20",
      2
+    ],
+    [
+     "2026-11-22",
+     3
     ]
    ]
   },
   "P2 - Direito Tributário.json|ITBI: momento do fato gerador (Tema 1.124)\nPromessa de compra e venda quitada e registrada em títulos e documentos gera ITBI?": {
-   "n": 1,
-   "p": "2026-11-22",
-   "u": "2026-11-20",
+   "n": 2,
+   "p": "2026-11-26",
+   "u": "2026-11-22",
    "h": [
     [
      "2026-11-20",
+     3
+    ],
+    [
+     "2026-11-22",
      3
     ]
    ]
   },
   "P2 - Direito Tributário.json|ITBI: integralização de capital (Tema 796)\nAté onde vai a imunidade do ITBI na integralização de capital com imóvel?": {
-   "n": 1,
-   "p": "2026-11-22",
-   "u": "2026-11-20",
+   "n": 2,
+   "p": "2026-11-26",
+   "u": "2026-11-22",
    "h": [
     [
      "2026-11-20",
+     3
+    ],
+    [
+     "2026-11-22",
      3
     ]
    ]
   },
   "P2 - Direito Tributário.json|ITBI: integralização de capital (Tema 796)\nSócio subscreve R$ 200 mil e integraliza com imóvel de R$ 500 mil; R$ 300 mil vão para reserva de capital. Sobre quanto incide o ITBI?": {
-   "n": 1,
-   "p": "2026-11-22",
-   "u": "2026-11-20",
+   "n": 2,
+   "p": "2026-11-26",
+   "u": "2026-11-22",
    "h": [
     [
      "2026-11-20",
+     3
+    ],
+    [
+     "2026-11-22",
      3
     ]
    ]
   },
   "P2 - Direito Tributário.json|ITBI: integralização × atividade preponderante (Tema 1.348)\nA ressalva da atividade imobiliária preponderante (art. 37 do CTN) afasta a imunidade na integralização de capital?": {
-   "n": 0,
-   "p": "2026-11-21",
-   "u": "2026-11-20",
+   "n": 1,
+   "p": "2026-11-24",
+   "u": "2026-11-22",
    "h": [
     [
      "2026-11-20",
      1
+    ],
+    [
+     "2026-11-22",
+     3
     ]
    ]
   },
   "P2 - Direito Tributário.json|ISS: locação de bens móveis (SV 31)\nIncide ISS sobre a locação de bens móveis?": {
-   "n": 1,
-   "p": "2026-11-22",
-   "u": "2026-11-20",
+   "n": 2,
+   "p": "2026-11-26",
+   "u": "2026-11-22",
    "h": [
     [
      "2026-11-20",
+     3
+    ],
+    [
+     "2026-11-22",
      3
     ]
    ]
   },
   "P2 - Direito Tributário.json|ISS: locação com serviço junto\nContrato de locação de máquina inclui manutenção. Sobre o que incide o ISS?": {
-   "n": 1,
-   "p": "2026-11-22",
-   "u": "2026-11-20",
+   "n": 2,
+   "p": "2026-11-26",
+   "u": "2026-11-22",
    "h": [
     [
      "2026-11-20",
+     3
+    ],
+    [
+     "2026-11-22",
      3
     ]
    ]
   },
   "P2 - Direito Tributário.json|ISS × ICMS: farmácia de manipulação (Tema 379)\nFarmácia de manipulação: qual imposto no manipulado sob encomenda e qual no produto de prateleira?": {
    "n": 1,
-   "p": "2026-11-22",
-   "u": "2026-11-20",
+   "p": "2026-11-24",
+   "u": "2026-11-22",
    "h": [
     [
      "2026-11-20",
      3
+    ],
+    [
+     "2026-11-22",
+     2
     ]
    ]
   },
@@ -507,13 +583,17 @@
    ]
   },
   "P2 - Direito Tributário.json|Lançamento: mudança de critério jurídico\nNovo critério jurídico do lançamento (inclusive por sentença arbitral) alcança, para o mesmo sujeito passivo, quais fatos?": {
-   "n": 0,
-   "p": "2026-11-21",
-   "u": "2026-11-20",
+   "n": 1,
+   "p": "2026-11-24",
+   "u": "2026-11-22",
    "h": [
     [
      "2026-11-20",
      2
+    ],
+    [
+     "2026-11-22",
+     3
     ]
    ]
   },
@@ -1149,6 +1229,226 @@
      3
     ]
    ]
+  },
+  "P2 - Direito Tributário.json|Espécies tributárias\nA destinação da receita importa para a natureza do tributo?": {
+   "n": 1,
+   "p": "2026-11-24",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-22",
+     3
+    ]
+   ]
+  },
+  "P2 - Direito Tributário.json|Competência tributária\nO exercício é obrigatório? Qual a sanção da LRF?": {
+   "n": 0,
+   "p": "2026-11-23",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-22",
+     2
+    ]
+   ]
+  },
+  "P2 - Direito Tributário.json|CTN · normas complementares\nQuais são? Decreto é norma complementar?": {
+   "n": 1,
+   "p": "2026-11-24",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-22",
+     3
+    ]
+   ]
+  },
+  "P2 - Direito Tributário.json|Denúncia espontânea (CTN, art. 138)\nO que se paga junto?": {
+   "n": 0,
+   "p": "2026-11-23",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-22",
+     2
+    ]
+   ]
+  },
+  "P2 - Direito Tributário.json|Decadência no lançamento por homologação\nHouve pagamento parcial, sem dolo, fraude ou simulação. De quando conta a decadência para lançar a diferença?": {
+   "n": 0,
+   "p": "2026-11-23",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-22",
+     1
+    ]
+   ]
+  },
+  "P2 - Direito Tributário.json|Depósito do montante integral\nNa via administrativa, o que o depósito integral acrescenta? E se o processo judicial for extinto sem mérito?": {
+   "n": 0,
+   "p": "2026-11-23",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-22",
+     2
+    ]
+   ]
+  },
+  "P2 - Direito Tributário.json|Prescrição · Súmula 653/STJ\nPedido de parcelamento INDEFERIDO interrompe a prescrição?": {
+   "n": 1,
+   "p": "2026-11-24",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-22",
+     3
+    ]
+   ]
+  },
+  "P2 - Direito Tributário.json|Decadência (art. 173)\nTermo inicial geral × após anulação do lançamento por vício formal?": {
+   "n": 0,
+   "p": "2026-11-23",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-22",
+     2
+    ]
+   ]
+  },
+  "P2 - Direito Tributário.json|Simples Nacional · crédito de ICMS\nQuando o OPTANTE não consigna o crédito na nota, e quando o ADQUIRENTE não se credita?": {
+   "n": 0,
+   "p": "2026-11-23",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-22",
+     1
+    ]
+   ]
+  },
+  "P2 - Direito Tributário.json|ITBI (STF, Temas 1.124 e 796)\nQuando ocorre o fato gerador? E a imunidade na integralização de capital vai até onde?": {
+   "n": 1,
+   "p": "2026-11-24",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-22",
+     3
+    ]
+   ]
+  },
+  "P2 - Direito Tributário.json|Multa isolada (STF, Tema 487)\nTeto com tributo vinculado? E sem tributo, só com valor da operação?": {
+   "n": 0,
+   "p": "2026-11-23",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-22",
+     2
+    ]
+   ]
+  },
+  "P2 - Direito Tributário.json|Decadência no lançamento por homologação\nQuando se usa o art. 150, §4º e quando se usa o art. 173, I?": {
+   "n": 0,
+   "p": "2026-11-23",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-22",
+     2
+    ]
+   ]
+  },
+  "P2 - Direito Tributário.json|Decadência pelo art. 173, I\nFato de 2018, sem pagamento: em que dia a decadência se completa?": {
+   "n": 1,
+   "p": "2026-11-24",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-22",
+     3
+    ]
+   ]
+  },
+  "P2 - Direito Tributário.json|Art. 173, II\nAnulado o lançamento, de quando corre o novo prazo, e para qual vício?": {
+   "n": 0,
+   "p": "2026-11-23",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-22",
+     2
+    ]
+   ]
+  },
+  "P2 - Direito Tributário.json|Prescrição × decadência\nQual delas se interrompe? E o parcelamento com confissão faz o quê?": {
+   "n": 1,
+   "p": "2026-11-24",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-22",
+     3
+    ]
+   ]
+  },
+  "P2 - Direito Tributário.json|Simples Nacional, ICMS no DAS\nQuais ICMS ficam FORA do DAS cobrados pela FCC?": {
+   "n": 0,
+   "p": "2026-11-23",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-22",
+     2
+    ]
+   ]
+  },
+  "P2 - Direito Tributário.json|Simples, vedações (art. 17)\nSócio domiciliado no exterior? Transporte de passageiros?": {
+   "n": 0,
+   "p": "2026-11-23",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-22",
+     2
+    ]
+   ]
+  },
+  "P2 - Direito Tributário.json|Simples, crédito de ICMS ao comprador\nQuem decide se o optante pode consignar o crédito: a situação do vendedor ou o destino da mercadoria?": {
+   "n": 1,
+   "p": "2026-11-24",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-22",
+     3
+    ]
+   ]
+  },
+  "P2 - Direito Tributário.json|CTN, art. 134 (pais, tutores, tabeliães)\nResponde pela multa? Qual a condição?": {
+   "n": 1,
+   "p": "2026-11-24",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-22",
+     3
+    ]
+   ]
+  },
+  "P2 - Direito Tributário.json|Sucessão causa mortis\nAté onde responde o legatário? E meeiro e herdeiros?": {
+   "n": 1,
+   "p": "2026-11-24",
+   "u": "2026-11-22",
+   "h": [
+    [
+     "2026-11-22",
+     3
+    ]
+   ]
   }
  },
  "novos": {
@@ -1157,7 +1457,7 @@
    "qtd": 3
   },
   "Detalhes/Anki/P2 - Direito Tributário.json": {
-   "data": "2026-11-20",
+   "data": "2026-11-22",
    "qtd": 20
   },
   "Detalhes/Anki/P1 - Micro e Finanças Públicas.json": {

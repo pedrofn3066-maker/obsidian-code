@@ -3,14 +3,14 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 176.88127000505392
+    "scroll": 175.66666666666666
   },
   "Painel/Fila de revisão por tópico.md": {
     "expandedKeys": [
       "item-1-0",
       "item-2-5"
     ],
-    "scroll": 3.6910302888615467
+    "scroll": 0
   },
   "MATERIAS/P1 - Direito Administrativo.md": {
     "expandedKeys": [
@@ -30,7 +30,7 @@
   },
   "Painel/Hoje.md": {
     "expandedKeys": [],
-    "scroll": 10.242688322591096,
+    "scroll": 0,
     "cursor": {
       "from": {
         "line": 3,
@@ -57,7 +57,7 @@
   },
   "Painel/Ganho potencial.md": {
     "expandedKeys": [],
-    "scroll": 10.786860360039604
+    "scroll": 7.411348470052084
   },
   "Painel/Dia/2026-11-04.md": {
     "expandedKeys": [
@@ -146,7 +146,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 44.755794339653804
+    "scroll": 0
   },
   "Erradas/ERRO DIREITO ADMINISTRATIVO.md": {
     "expandedKeys": [
@@ -175,7 +175,7 @@
       "item-1-27",
       "item-2-36"
     ],
-    "scroll": 242.5809832317073
+    "scroll": 580.0196078431372
   },
   "Excalidraw/Direito Tributário/Direito Tributário.md": {
     "expandedKeys": []
@@ -330,7 +330,7 @@
       "item-1-0",
       "item-2-3"
     ],
-    "scroll": 18.58063319943986
+    "scroll": 0
   },
   "Claude/Claude.md": {
     "expandedKeys": []
@@ -642,7 +642,7 @@
   },
   "Flashcards.md": {
     "expandedKeys": [],
-    "scroll": 3.2461294456509475
+    "scroll": 3.4191464861377483
   },
   "CLAUDE.md": {
     "expandedKeys": [
@@ -664,5 +664,43 @@
       "item-1-8"
     ],
     "scroll": 241.31235638786765
+  },
+  "MATERIAS/P1 - Administração Geral.md": {
+    "scroll": 60.256862095424104,
+    "expandedKeys": [
+      "item-3-4",
+      "item-2-2",
+      "item-1-1",
+      "item-3-6",
+      "item-1-14",
+      "item-1-18",
+      "item-1-27",
+      "item-1-33",
+      "item-3-11",
+      "item-2-8",
+      "item-3-9"
+    ],
+    "cursor": {
+      "from": {
+        "line": 13,
+        "ch": 61
+      },
+      "to": {
+        "line": 13,
+        "ch": 61
+      }
+    }
+  },
+  "Detalhes/Teste frames mapa.md": {
+    "expandedKeys": [
+      "item-1-0"
+    ],
+    "scroll": 0
+  },
+  "Detalhes/Slots - histórico (Bahia).md": {
+    "expandedKeys": [
+      "item-1-0"
+    ],
+    "scroll": 49.27904761904762
   }
 }

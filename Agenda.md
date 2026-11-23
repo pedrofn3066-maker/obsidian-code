@@ -1,6 +1,6 @@
 ---
 tipo: agenda
-atualizado: 2026-11-22
+atualizado: 2026-11-23
 ---
 
 # Agenda
@@ -261,7 +261,7 @@ dv.table(["Matéria", "Última", "Próxima sessão"], linhas);
 **Treinado:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] (29/10, arts. 1º a 10 e art. 11, I–II e §§ 2º–3º; 11/11, arts. 7º a 11, 13 a 15 e 138; 12/11 (/slot S3, P11–P15), art. 11 II "b"/"d", §§ 2º–3º, art. 10 § 5º, art. 13, arts. 1º–6º e V "a"/"b"/"g"; 12/11 (/aula P27–P29), art. 11, III "b", "c", "f", "g" e IV "a", "c", "d", "e", "f", "h", "i") · **Caderno:** [[ERRO P2 - Legislação Tributária Estadual (RS)#12/11]] (7 entradas hoje) e [[ERRO P2 - Legislação Tributária Estadual (RS)#11/11]] · **Aula:** [[Claude - P2 - Legislação Tributária Estadual (RS)]]
 
 > [!todo] Próxima sessão
-> Abrir com lote **iniciante** nos **3 pares que caíram no P29** (vencem em 13/11): entrada (`5%, mín. 5`) × saída isenta/não tributada (`10 UPF-RS`), Simples declaração não anual (`2,5%, mín. 15`) × guia comum (`5%, mín. 30`), e EFD não entregue (`120`) × Simples não entregue (`60`). Depois, seguir para o que **ainda não teve item**: art. 11, III (`"a"`, `"d"`, `"e"`, `"h"`), IV (`"b"`, `"g"`, `"j"`), I e VI, e arts. 14–15 (efeitos do remisso e cancelamento de inscrição).
+> **23/11 (/revisao R4):** errou de novo (chute) a entrada × saída isenta: marcou os `10%, mín. 30 UPF-RS` do **não emitir** (II, "d") para o **não registrar** entrada (III, "b": `5%, mín. 5`). Abrir pelo verbo: emitir (II) × registrar (III). Depois, abrir com lote **iniciante** nos **3 pares que caíram no P29** (vencem em 13/11): entrada (`5%, mín. 5`) × saída isenta/não tributada (`10 UPF-RS`), Simples declaração não anual (`2,5%, mín. 15`) × guia comum (`5%, mín. 30`), e EFD não entregue (`120`) × Simples não entregue (`60`). Depois, seguir para o que **ainda não teve item**: art. 11, III (`"a"`, `"d"`, `"e"`, `"h"`), IV (`"b"`, `"g"`, `"j"`), I e VI, e arts. 14–15 (efeitos do remisso e cancelamento de inscrição).
 
 > [!info]- Desempenho (12/11, /aula P27–P29)
 > **4 de 9** itens (44% · 11 de 16 linhas no log) em 3 lotes: P27 1/3 (intermediário), P28 3/3 (iniciante) e P29 0/3 (intermediário; no item 3 acertou 3 de 4 degraus e errou só EFD `120 × 60`). No dia todo (S3 + P27–P29), **31/38** na matéria no Diario.
@@ -313,7 +313,7 @@ dv.table(["Matéria", "Última", "Próxima sessão"], linhas);
 **Treinado:** [[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]] (04/11) · **Caderno:** [[ERRO DIREITO PENAL]] (bloco `04/11`) · **Aula:** [[Claude - P1 - Direito Penal]]
 
 > [!todo] Próxima sessão
-> Abrir pela fila de **05/11**: trânsito para a acusação, pena aplicada com termo inicial **nunca anterior à denúncia ou queixa** (o último resultado foi erro). Em **06/11**, o **+1/3 do reincidente incide sobre o prazo da tabela**, não sobre a pena, e a fuga do condenado ou revogação do livramento (prescrição pelo tempo que resta da pena). Em **08/11**, pena máxima antes do trânsito, pena aplicada nos degraus e a fronteira do "até 12". Depois, ainda sem treino: causas suspensivas e interruptivas, redução etária pela metade e prescrição executória. Pendência na nota: o art. 110, *caput* e os arts. 111 a 114, 116, 118 e 119 não estão em `P1 - Penal`.
+> **Recomendado pela /revisao de 23/11:** `/aula` neste heading, que segue como ilusão de saber na fila (+1/3 do reincidente). A revisão não conseguiu montar item porque a regra (art. 110, *caput*) não está escrita na nota: a aula precisa primeiro do texto oficial. Abrir pela fila de **05/11**: trânsito para a acusação, pena aplicada com termo inicial **nunca anterior à denúncia ou queixa** (o último resultado foi erro). Em **06/11**, o **+1/3 do reincidente incide sobre o prazo da tabela**, não sobre a pena, e a fuga do condenado ou revogação do livramento (prescrição pelo tempo que resta da pena). Em **08/11**, pena máxima antes do trânsito, pena aplicada nos degraus e a fronteira do "até 12". Depois, ainda sem treino: causas suspensivas e interruptivas, redução etária pela metade e prescrição executória. Pendência na nota: o art. 110, *caput* e os arts. 111 a 114, 116, 118 e 119 não estão em `P1 - Penal`.
 
 > [!info]- Desempenho (04/11, /aula e /revisao)
 > **11 de 19** (58%): prescrição na `/aula` 10 de 17 em 4 lotes (3/5, 1/4, 2/4 e 4/4), mais 1 de 2 na `/revisao`. Padrão do erro: tratar a **pena como se fosse o prazo** (a pena só escolhe a faixa da tabela), **fase trocada** (pena aplicada antes do trânsito), **fronteira do "até"** (12 exatos prescrevem em 16) e o **+1/3 somado à pena**; 4 dos 8 erros foram com certeza (ilusão de saber). Funcionou: o drill de faixa → prazo, que deixou o lote 4 em 4 de 4, com as duas mecânicas que falharam voltando certas. Nenhum conceito está dominado ainda (precisa de duas certas em lotes diferentes). Grifos vermelhos na nota (linhas 1293 a 1341).
@@ -477,13 +477,13 @@ dv.table(["Matéria", "Última", "Próxima sessão"], linhas);
 
 ## Revisão S1 (erros do dia anterior)
 
-**Treinado:** os 40 erros de 16/11, em 38 itens e 6 rodadas (17/11, /revisao S1) · **Log:** [[Questoes/Aula/2026-11-17]] · **Cadernos:** [[ERRO CONTABILIDADE AVANÇADA#17/11]], [[ERRO DIREITO TRIBUTÁRIO#17/11]], [[ERRO REFORMA TRIBUTÁRIA#17/11]] e [[ERRO CASP#17/11]]
+**Treinado:** 19 dos 22 erros de 22/11 (17 conceitos), em 21 itens e 4 rodadas (23/11, /revisao S1 + fila) · **Log:** [[Questoes/Aula/2026-11-23]] · **Caderno:** [[ERRO P2 - Legislação Tributária Estadual (RS)#23/11]]
 
 > [!todo] Próxima sessão
-> No S1 de 18/11 voltam os 9 erros de 17/11: 5 de Contabilidade Avançada (DRA 2×, função × natureza, extraordinário, reembolso), 2 de Direito Tributário (três sentidos de "vinculado", art. 100), 1 de Reforma (art. 37) e 1 de CASP (saldo de restos a pagar não processados). Os 2 chutes certos também voltam: saldo credor de caixa e devolução de exercício anterior. **Somam-se os 12 erros do S3 de 17/11** (Contabilidade Avançada, ver a seção "S3 de 17/11"): carteira de clientes sem controle, insumos da DVA com tributos, taxa do AVP (2×: líquida e subsidiada), Diário resumido 30 dias, câmbio 6× (venda em US$ 3×, dívida em US$, estoque na taxa do dia, goodwill no exterior) e custos de transação; e os 5 chutes certos (INSS retido, dividendos de anos anteriores, Caixa, Razão × Diário, taxa média dos resultados).
+> No S1 de 24/11 volta o único erro de 23/11: **multas da 6.537** (não **registrar** entrada `5%, mín. 5 UPF-RS` e saída isenta `10 UPF-RS` × não **emitir** saída isenta `10%, mín. 30 UPF-RS`), reincidente de 22/11. Voltam também os 4 chutes certos: ineficácia × revocatória (falência), restituição vedada após decisão administrativa definitiva (6.537), custo corrente × valor justo e prazo de propostas para **bens** (8/15 dias úteis; serviços 10/25). Ficaram sem item na revisão: a prescrição do reincidente na Penal (regra sem texto na nota: ver a seção da Penal) e a isenção da 8.109 já confirmada. **Ação recomendada:** `/aula` em [[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]].
 
-> [!info]- Desempenho (17/11, /revisao S1)
-> **29 de 38** (76%): R1 6/6, R2 5/6, R3 4/6, R4 4/6, R5 5/7, R6 5/7. Por matéria: Direito Tributário 10/12, LTE-RS 6/6, Contabilidade Avançada 5/10, Reforma 3/4, CASP 0/1, Auditoria, Macro, Administrativo e Constitucional 5/5. Certeza 7 de 8 (1 ilusão de saber: função × natureza); chutes 2 de 4. Funcionou: todo erro voltou com ângulo novo e um nível abaixo.
+> [!info]- Desempenho (23/11, /revisao S1 + fila)
+> **20 de 21** itens (23 de 24 linhas no log): R1 6/6 (S1), R2 5/5, R3 5/5, R4 4/5. Por matéria (linhas): Contabilidade Avançada 6/6, LTE-RS 6/7, Direito Tributário 3/3, Administrativo, Estatística e Empresarial 2/2, Direito Financeiro, Reforma e CASP 1/1. As 2 ilusões de saber de 22/11 (valor justo e De Morgan) e as de antes (função × natureza no CPC 26, *waiver*, LC 160 × LRF) viraram acerto; certeza 2 de 2, chutes 4 de 5 (o errado: multas da 6.537, não emitir × não registrar). Funcionou: cada erro de ontem voltou em ângulo novo, e os avançados combinados (ITBI + crédito IBS/CBS; CPC 01 + NBC TSP; CTN + consulta na 6.537) saíram todos certos.
 
 ## Contabilidade Avançada (S3 de 17/11: DVA, Imobilizado, Mercadorias, AVP, Livros e CPC 02 câmbio)
 
@@ -550,7 +550,7 @@ dv.table(["Matéria", "Última", "Próxima sessão"], linhas);
 **Treinado:** [[P2 - Contabilidade Avançada e de Custos#Capítulo 6: Bases de Mensuração]] (22/11, `/aula`, lotes 1 e 2; antes, /slot S4 P3 e P4) · **Caderno:** [[ERRO CONTABILIDADE AVANÇADA#22/11]] · **Aula:** [[Claude - P2 - Contabilidade Avançada e de Custos]]
 
 > [!todo] Próxima sessão
-> Aquecimento em 23/11 com o **custo corrente** em outro ângulo (caso de reposição × venda: corrente = repor, com custos de transação; justo = vender, sem eles). Em 24/11 voltam valor em uso e custos de transação (passivo: deduzidos). Depois, **`/aula` em [[P2 - Contabilidade Avançada e de Custos#7. Confronto Crítico: CPC 46 × Art. 183 e VRL]]**, ainda sem item. Valor justo volta em 29/11 para confirmar o domínio.
+> **23/11 (/revisao):** custos de transação (caso numérico: histórico 103.000 × justo 97.000) certo; custo corrente × valor justo certo, mas por **chute**: volta em 24/11 em outro ângulo. Antes: aquecimento em 23/11 com o **custo corrente** em outro ângulo (caso de reposição × venda: corrente = repor, com custos de transação; justo = vender, sem eles). Em 24/11 voltam valor em uso e custos de transação (passivo: deduzidos). Depois, **`/aula` em [[P2 - Contabilidade Avançada e de Custos#7. Confronto Crítico: CPC 46 × Art. 183 e VRL]]**, ainda sem item. Valor justo volta em 29/11 para confirmar o domínio.
 
 > [!info]- Desempenho (22/11, /aula)
 > **4 de 6**: L1 2/3, L2 2/3, ambos iniciante. Padrões: **troca entre bases** (2×, ambos chute): custo de transação no passivo (deduzido) e custo corrente lido como valor justo (entrada × saída). Funcionou: o quadro de duas perguntas (entrada ou saída? mercado ou entidade?) — o valor justo, errado 4× desde 19/11, saiu certo duas vezes, a segunda com certeza.

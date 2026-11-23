@@ -39,6 +39,42 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 23/11
+
+> [!calendar]- 📅 23/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 23/11 11:02 · Legislação Tributária Estadual (RS) · Treino de multas da Lei 6.537/73 pela /revisao (estilo FCC, item ilustrativo, sem lastro de prova) — omitir registro de entrada é 5% (mín. 5 UPF-RS); de saída isenta, 10 UPF-RS fixas (reincidente)
+> > A fiscalização constata que um contribuinte deixou de registrar a nota fiscal de entrada de mercadorias no valor de R$ 50.000 e deixou de registrar uma nota de saída isenta. Pela Lei 6.537/73 (RS), as multas dessas duas infrações são, respectivamente:
+> >
+> > (A) 10 UPF-RS; e 5% do valor das mercadorias, no mínimo 5 UPF-RS.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">10% do valor das mercadorias, no mínimo 30 UPF-RS; e 10 UPF-RS.</mark>
+> > (C) <mark style="background:#affad1">5% do valor das mercadorias, no mínimo 5 UPF-RS; e 10 UPF-RS.</mark>
+> > (D) 5% do valor das mercadorias, no mínimo 5 UPF-RS; e 10% do valor, no mínimo 30 UPF-RS.
+> > (E) 120% do valor, no mínimo 250 UPF-RS; e 10 UPF-RS.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Omitir o **registro** de documento já emitido é infração formal leve do inciso III: ==entrada não registrada = <span class="g-num">5% do valor das mercadorias, mín. 5 UPF-RS</span>== (III, b) e ==saída não tributada ou isenta não registrada = <span class="g-num">10 UPF-RS</span> fixas== (III, c).
+> > > A B trouxe os 10%, mín. 30 UPF-RS, que são de outra conduta: **não emitir** o documento de saída não tributada, isenta ou com tributo pago (II, d). Não registrar ≠ não emitir.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Conduta | Multa |
+> > > | --- | --- |
+> > > | não **emitir** documento de saída isenta ou paga (II, d) | 10% do valor, mín. 30 UPF-RS |
+> > > | não **registrar** documento de entrada (III, b) | 5% do valor, mín. 5 UPF-RS |
+> > > | não **registrar** saída isenta ou não tributada (III, c) | 10 UPF-RS |
+> > > | crédito transferido sem pagamento, com conluio (III, g) | 120% do crédito, mín. 250 UPF-RS |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC troca o verbo: não emitir (inciso II, mais grave) × não registrar (inciso III, mais leve). Reincidente: errado em 22/11 e de novo em 23/11.
+> >
+> > > [!tip] 💡 Macete
+> > > Emitir pesa mais que registrar: quem não emite esconde a operação; quem não registra só falhou na escrita.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7863 e :7856 (Lei 6.537/73, art. 11, III, b e c; II, d)
+
 ### 22/11
 
 > [!calendar]- 📅 22/11/2026 (4 dúvidas · clique para expandir)

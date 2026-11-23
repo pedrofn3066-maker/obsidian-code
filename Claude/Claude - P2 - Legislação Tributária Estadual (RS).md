@@ -8,6 +8,23 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 23/11
+
+> [!question]- 23/11/2026 · P2 - Legislação Tributária Estadual (RS) · omitir registro de entrada é 5% (mín. 5 UPF-RS); de saída isenta, 10 UPF-RS fixas (reincidente) (análise enxuta do lote R4 da /revisao)
+> **Explicação do Tutor:**
+> Na 6.537, ==não registrar== é inciso III (leve): entrada 5% mín. 5 UPF-RS; saída isenta 10 UPF-RS fixas. ==Não emitir== saída isenta é inciso II: 10%, mín. 30 UPF-RS. Leia o verbo antes do número.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Conduta | Multa |
+> > | --- | --- |
+> > | não **emitir** documento de saída isenta ou paga (II, d) | 10% do valor, mín. 30 UPF-RS |
+> > | não **registrar** documento de entrada (III, b) | 5% do valor, mín. 5 UPF-RS |
+> > | não **registrar** saída isenta ou não tributada (III, c) | 10 UPF-RS |
+> > | crédito transferido sem pagamento, com conluio (III, g) | 120% do crédito, mín. 250 UPF-RS |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7863 e :7856 (Lei 6.537/73, art. 11, III, b e c; II, d)
+
 ### 22/11
 
 > [!question]- 22/11/2026 · P2 - Legislação Tributária Estadual (RS) · cada isenção tem sua prova; servidor prova com comunicação da repartição (análise enxuta do lote P1 da /slot S4)

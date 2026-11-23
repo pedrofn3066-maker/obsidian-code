@@ -16,6 +16,11 @@ tags:
 
 ### Novembro 2026
 
+> [!calendar]- 📅 23/11/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** omitir registro de entrada é 5% (mín. 5 UPF-RS); de saída isenta, 10 UPF-RS fixas (reincidente) (lote R4 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+
 > [!calendar]- 📅 22/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
 >   * **Assunto:** waiver obtido até a data do balanço, com carência de 12 meses ou mais, mantém no não circulante (lote P1 da /slot S4).
