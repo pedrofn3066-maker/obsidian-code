@@ -131,7 +131,7 @@ TAREFAS_ESPECIAIS = {
          "Rode `python3 PY/fechamento-semana.py` (só depois de registrar o simulado e a correção). Abra a nota, "
          "confira o ranking do Ganho potencial, os rodízios de S5 e a Fila de reforço; o plano da semana lê dali.",
          [("Fechamento da semana", "Painel/Fechamento da semana"),
-          ("Ganho potencial", "Painel/Ganho potencial"),
+          ("Ganho potencial", "Detalhes/Painel/Ganho potencial"),
           ("Fila de reforço", "Detalhes/Painel/Fila de reforço")]),
         ("fechar", "Diagnóstico de erro", 15,
          "Agrupe os erros da semana por erro_tipo: o que mais se repete manda no plano.",
@@ -2307,7 +2307,7 @@ def render_nota(p, antigo):
     out = ["---", "tipo: plano-dia", f"data: {hoje.isoformat()}",
            f"gerado: {datetime.now().strftime('%Y-%m-%d %H:%M')}", "---",
            f"# Plano do dia — {p['dia']}, {hoje.strftime('%d/%m/%Y')}", "",
-           f"semana {p['semana']} do ciclo · fase {p['fase']} · [[Painel/Hoje|Hoje]] · [[Painel/Plano do dia|critérios]] · "
+           f"semana {p['semana']} do ciclo · fase {p['fase']} · [[Detalhes/Painel/Hoje|Hoje]] · [[Painel/Plano do dia|critérios]] · "
            f"[[Painel/Slots (Grade Semanal)|grade]]", ""]
     if not p["fechamento_ok"]:
         out += [f"> [!warning] Fechamento", f"> {p['fechamento']}", ""]

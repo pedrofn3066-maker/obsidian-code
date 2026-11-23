@@ -96,7 +96,7 @@ def limpar(V, manter_excalidraw=False):
 
     corta_em(V, V / "Questoes/Capturas.md", "## Capturas", "\n\n")
     corta_em(V, V / "Questoes/Duvidas.md", "Dúvidas respondidas, por matéria:")
-    corta_em(V, V / "Painel/S1 - Revisão de ontem.md", "# Registro")
+    corta_em(V, V / "Detalhes/Painel/S1 - Revisão de ontem.md", "# Registro")
     corta_em(V, V / "Detalhes/Análise/Análise.md", "## 4. Painel Vivo (Atualizado Automaticamente)",
              "\n\n*(Clique em 🔬 Atualizar Análises para preencher com os seus dados.)*\n")
 

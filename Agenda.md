@@ -20,7 +20,11 @@ const linhas = txt.split(/^## /m).slice(1).map((sec) => {
   const nome = sec.split("\n")[0].trim();
   const m = sec.match(/>\s*\[!todo\][^\n]*\n((?:>[^\n]*\n?)+)/);
   let acao = m ? limpa(m[1].replace(/^>\s?/gm, "")) : "—";
-  if (acao.length > 170) acao = acao.slice(0, 170).replace(/\s\S*$/, "") + "…";
+  // Só a 1ª frase, sem o prefixo de data "17/11 (S1):" (23/11/2026): o texto inteiro fica na seção da matéria.
+  acao = acao.replace(/^\d{2}\/\d{2}(\s*\([^)]*\))?:\s*/, "").replace(/^\d+[.)]\s*/, "");
+  const frase = (acao.match(/^.+?[^\d\s][.!?](?=\s+[A-ZÀ-Ú*("]|$)/) || [acao])[0];
+  const resto = frase.length < acao.length;
+  acao = frase.length > 160 ? frase.slice(0, 160).replace(/\s\S*$/, "") + "…" : frase + (resto ? " (…)" : "");
   // Último desempenho: o callout "Desempenho (DD/MM, ...)" com "**X de Y** (NN%)". Selo: .nx-selo do painel.css (06/11/2026).
   const d = sec.match(/\[!info\][^\n]*Desempenho \((\d{2}\/\d{2})[^\n]*\n>\s*\*\*(\d+) de (\d+)\*\*/);
   let selo = "—";
@@ -32,7 +36,8 @@ const linhas = txt.split(/^## /m).slice(1).map((sec) => {
   }
   return [`[[Agenda#${alvo(nome)}|${nome}]]`, selo, acao];
 });
-dv.table(["Matéria", "Última", "Próxima sessão"], linhas);
+dv.paragraph("Primeira frase do recado da última sessão. Clique na matéria para ler o recado inteiro. Para saber **o que revisar hoje**, use o [[Revisar hoje]].");
+dv.table(["Matéria", "Última", "Comece por"], linhas);
 ```
 
 > [!tip] Regra de ouro dos erros

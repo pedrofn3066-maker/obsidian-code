@@ -4,6 +4,8 @@ tipo: painel
 
 # S1 — Revisão de ontem
 
+> [!tip] Para saber o que revisar hoje, abra o [[Revisar hoje]]. Esta nota é o detalhe do S1, para consulta.
+
 <div class="botoes-painel"><a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=planodia01">📅 Plano do dia</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=s1ontem01">🧠 S1 - Revisão de ontem</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=fechasemana01">📊 Fechamento da semana</a></div>
 
 Painel do slot **S1** (30 min, todos os dias): recuperação de memória do que entrou no vault no dia anterior, **sem consultar a nota**.
