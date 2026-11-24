@@ -2,8 +2,8 @@
  "cards": {
   "P2 - Legislação Tributária Estadual (RS).json|Art. 11, I, a (Lei 6.537/73): qual a multa?\nOperar o estabelecimento sem inscrição no CGC/TE": {
    "n": 0,
-   "p": "2026-11-24",
-   "u": "2026-11-23",
+   "p": "2026-11-25",
+   "u": "2026-11-24",
    "h": [
     [
      "2026-11-20",
@@ -11,6 +11,10 @@
     ],
     [
      "2026-11-23",
+     1
+    ],
+    [
+     "2026-11-24",
      1
     ]
    ]
@@ -283,9 +287,9 @@
    ]
   },
   "P2 - Direito Tributário.json|ITBI: integralização × atividade preponderante (Tema 1.348)\nA ressalva da atividade imobiliária preponderante (art. 37 do CTN) afasta a imunidade na integralização de capital?": {
-   "n": 1,
-   "p": "2026-11-24",
-   "u": "2026-11-22",
+   "n": 2,
+   "p": "2026-11-28",
+   "u": "2026-11-24",
    "h": [
     [
      "2026-11-20",
@@ -293,6 +297,10 @@
     ],
     [
      "2026-11-22",
+     3
+    ],
+    [
+     "2026-11-24",
      3
     ]
    ]
@@ -328,9 +336,9 @@
    ]
   },
   "P2 - Direito Tributário.json|ISS × ICMS: farmácia de manipulação (Tema 379)\nFarmácia de manipulação: qual imposto no manipulado sob encomenda e qual no produto de prateleira?": {
-   "n": 1,
-   "p": "2026-11-24",
-   "u": "2026-11-22",
+   "n": 2,
+   "p": "2026-11-28",
+   "u": "2026-11-24",
    "h": [
     [
      "2026-11-20",
@@ -339,6 +347,10 @@
     [
      "2026-11-22",
      2
+    ],
+    [
+     "2026-11-24",
+     3
     ]
    ]
   },
@@ -733,9 +745,9 @@
    ]
   },
   "P2 - Tecnologia da Informação.json|COBIT 2019\nQual fator de projeto avalia categorias de cenários de risco por probabilidade × impacto?": {
-   "n": 0,
-   "p": "2026-11-24",
-   "u": "2026-11-23",
+   "n": 1,
+   "p": "2026-11-26",
+   "u": "2026-11-24",
    "h": [
     [
      "2026-11-20",
@@ -744,6 +756,10 @@
     [
      "2026-11-23",
      1
+    ],
+    [
+     "2026-11-24",
+     3
     ]
    ]
   },
@@ -1101,12 +1117,16 @@
    ]
   },
   "P2 - Contabilidade Avançada e de Custos.json|Impairment: reversão\nQual o limite da reversão de uma perda por impairment?": {
-   "n": 1,
-   "p": "2026-11-24",
-   "u": "2026-11-22",
+   "n": 2,
+   "p": "2026-11-28",
+   "u": "2026-11-24",
    "h": [
     [
      "2026-11-22",
+     3
+    ],
+    [
+     "2026-11-24",
      3
     ]
    ]
@@ -1234,23 +1254,31 @@
    ]
   },
   "P1 - Administração e Governança Pública.json|Consumerismo e cidadão\nO consumerismo trata o usuário do serviço público como cidadão?": {
-   "n": 1,
-   "p": "2026-11-24",
-   "u": "2026-11-22",
+   "n": 2,
+   "p": "2026-11-28",
+   "u": "2026-11-24",
    "h": [
     [
      "2026-11-22",
+     3
+    ],
+    [
+     "2026-11-24",
      3
     ]
    ]
   },
   "P1 - Direito Constitucional.json|Municípios\nMunicípio não consta do art. 24 (concorrente). Pode legislar sobre essas matérias?": {
-   "n": 1,
-   "p": "2026-11-24",
-   "u": "2026-11-22",
+   "n": 2,
+   "p": "2026-11-28",
+   "u": "2026-11-24",
    "h": [
     [
      "2026-11-22",
+     3
+    ],
+    [
+     "2026-11-24",
      3
     ]
    ]
@@ -1289,12 +1317,16 @@
    ]
   },
   "P1 - Estatística.json|Estatística × parâmetro\nA média de 200 notas fiscais sorteadas é estatística ou parâmetro?": {
-   "n": 1,
-   "p": "2026-11-24",
-   "u": "2026-11-22",
+   "n": 2,
+   "p": "2026-11-28",
+   "u": "2026-11-24",
    "h": [
     [
      "2026-11-22",
+     3
+    ],
+    [
+     "2026-11-24",
      3
     ]
    ]
@@ -1377,34 +1409,46 @@
    ]
   },
   "P1 - Estatística.json|Axiomas de Kolmogorov\nP(A) = 0 implica A = ∅? E se A ⊆ B?": {
-   "n": 1,
-   "p": "2026-11-24",
-   "u": "2026-11-22",
+   "n": 2,
+   "p": "2026-11-28",
+   "u": "2026-11-24",
    "h": [
     [
      "2026-11-22",
+     3
+    ],
+    [
+     "2026-11-24",
      3
     ]
    ]
   },
   "P1 - Estatística.json|Normal: combinação linear\nX₁ ~ N(10; 9) e X₂ ~ N(4; 16), independentes. Distribuição de X₁ − X₂?": {
-   "n": 1,
-   "p": "2026-11-24",
-   "u": "2026-11-22",
+   "n": 2,
+   "p": "2026-11-28",
+   "u": "2026-11-24",
    "h": [
     [
      "2026-11-22",
+     3
+    ],
+    [
+     "2026-11-24",
      3
     ]
    ]
   },
   "P2 - Direito Tributário.json|Espécies tributárias\nA destinação da receita importa para a natureza do tributo?": {
-   "n": 1,
-   "p": "2026-11-24",
-   "u": "2026-11-22",
+   "n": 2,
+   "p": "2026-11-28",
+   "u": "2026-11-24",
    "h": [
     [
      "2026-11-22",
+     3
+    ],
+    [
+     "2026-11-24",
      3
     ]
    ]
@@ -1425,12 +1469,16 @@
    ]
   },
   "P2 - Direito Tributário.json|CTN · normas complementares\nQuais são? Decreto é norma complementar?": {
-   "n": 1,
-   "p": "2026-11-24",
-   "u": "2026-11-22",
+   "n": 2,
+   "p": "2026-11-28",
+   "u": "2026-11-24",
    "h": [
     [
      "2026-11-22",
+     3
+    ],
+    [
+     "2026-11-24",
      3
     ]
    ]
@@ -1467,8 +1515,8 @@
   },
   "P2 - Direito Tributário.json|Depósito do montante integral\nNa via administrativa, o que o depósito integral acrescenta? E se o processo judicial for extinto sem mérito?": {
    "n": 0,
-   "p": "2026-11-24",
-   "u": "2026-11-23",
+   "p": "2026-11-25",
+   "u": "2026-11-24",
    "h": [
     [
      "2026-11-22",
@@ -1477,6 +1525,10 @@
     [
      "2026-11-23",
      1
+    ],
+    [
+     "2026-11-24",
+     2
     ]
    ]
   },
@@ -1507,9 +1559,9 @@
    ]
   },
   "P2 - Direito Tributário.json|Simples Nacional · crédito de ICMS\nQuando o OPTANTE não consigna o crédito na nota, e quando o ADQUIRENTE não se credita?": {
-   "n": 0,
-   "p": "2026-11-24",
-   "u": "2026-11-23",
+   "n": 1,
+   "p": "2026-11-26",
+   "u": "2026-11-24",
    "h": [
     [
      "2026-11-22",
@@ -1518,6 +1570,10 @@
     [
      "2026-11-23",
      2
+    ],
+    [
+     "2026-11-24",
+     3
     ]
    ]
   },
@@ -1548,9 +1604,9 @@
    ]
   },
   "P2 - Direito Tributário.json|Decadência no lançamento por homologação\nQuando se usa o art. 150, §4º e quando se usa o art. 173, I?": {
-   "n": 0,
-   "p": "2026-11-24",
-   "u": "2026-11-23",
+   "n": 1,
+   "p": "2026-11-26",
+   "u": "2026-11-24",
    "h": [
     [
      "2026-11-22",
@@ -1559,16 +1615,24 @@
     [
      "2026-11-23",
      2
+    ],
+    [
+     "2026-11-24",
+     3
     ]
    ]
   },
   "P2 - Direito Tributário.json|Decadência pelo art. 173, I\nFato de 2018, sem pagamento: em que dia a decadência se completa?": {
-   "n": 1,
-   "p": "2026-11-24",
-   "u": "2026-11-22",
+   "n": 2,
+   "p": "2026-11-28",
+   "u": "2026-11-24",
    "h": [
     [
      "2026-11-22",
+     3
+    ],
+    [
+     "2026-11-24",
      3
     ]
    ]
@@ -1642,22 +1706,30 @@
   },
   "P2 - Direito Tributário.json|CTN, art. 134 (pais, tutores, tabeliães)\nResponde pela multa? Qual a condição?": {
    "n": 1,
-   "p": "2026-11-24",
-   "u": "2026-11-22",
+   "p": "2026-11-26",
+   "u": "2026-11-24",
    "h": [
     [
      "2026-11-22",
      3
+    ],
+    [
+     "2026-11-24",
+     2
     ]
    ]
   },
   "P2 - Direito Tributário.json|Sucessão causa mortis\nAté onde responde o legatário? E meeiro e herdeiros?": {
-   "n": 1,
-   "p": "2026-11-24",
-   "u": "2026-11-22",
+   "n": 2,
+   "p": "2026-11-28",
+   "u": "2026-11-24",
    "h": [
     [
      "2026-11-22",
+     3
+    ],
+    [
+     "2026-11-24",
      3
     ]
    ]
@@ -1829,23 +1901,42 @@
   },
   "P2 - Reforma Tributária.json|Ressarcimento (LC 214)\nPrazo para apreciar o pedido?": {
    "n": 0,
-   "p": "2026-11-24",
-   "u": "2026-11-23",
+   "p": "2026-11-25",
+   "u": "2026-11-24",
    "h": [
     [
      "2026-11-23",
+     2
+    ],
+    [
+     "2026-11-24",
      2
     ]
    ]
   },
   "P2 - Reforma Tributária.json|Crédito de IBS e CBS\nEm quanto tempo se extingue, contado de quando? Pode ser transferido?": {
    "n": 0,
-   "p": "2026-11-24",
-   "u": "2026-11-23",
+   "p": "2026-11-25",
+   "u": "2026-11-24",
    "h": [
     [
      "2026-11-23",
      1
+    ],
+    [
+     "2026-11-24",
+     2
+    ]
+   ]
+  },
+  "P2 - Reforma Tributária.json|LC 214 · presunção de omissão de receita\nValores informados por terceiros MAIORES ou MENORES que o declarado?": {
+   "n": 1,
+   "p": "2026-11-26",
+   "u": "2026-11-24",
+   "h": [
+    [
+     "2026-11-24",
+     3
     ]
    ]
   }
@@ -1876,8 +1967,8 @@
    "qtd": 1
   },
   "Detalhes/Anki/P2 - Reforma Tributária.json": {
-   "data": "2026-11-23",
-   "qtd": 4
+   "data": "2026-11-24",
+   "qtd": 1
   },
   "Detalhes/Anki/P1 - Direito Empresarial.json": {
    "data": "2026-11-23",
@@ -1933,7 +2024,7 @@
   }
  },
  "ultimo": {
-  "materia": "P2 - Reforma Tributária",
-  "baralho": "Detalhes/Anki/P2 - Reforma Tributária.json"
+  "materia": "*todas*",
+  "baralho": "*"
  }
 }

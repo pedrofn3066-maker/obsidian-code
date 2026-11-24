@@ -579,3 +579,13 @@ dv.table(["Matéria", "Última", "Comece por"], linhas);
 
 > [!info]- Desempenho (24/11, /aula)
 > **3 de 6**: lote 5 (intermediário) 3/3, lote 6 (avançado) 0/3. No dia, somando slot S3 e caderno temático: 28 de 36. Padrão: **tirar do PL o que é troca interna** (3×, reincidente do CD1: adicional proposto, capitalização, absorção de prejuízo); conteúdo novo: piso de 25% (1). Isolados os pontos saem certos; combinados num caso, o reflexo antigo volta. Sem ilusão de saber; quase tudo sem marca de confiança.
+
+## Direito Penal (Crimes contra a Administração Pública)
+
+**Treinado:** [[P1 - Penal#- Crimes contra a Administração Pública]] e os 9 sub-headings (24/11: /slot S4, lote P1, e /aula, lotes 7 a 14; arts. 312 a 337 e 327) · **Caderno:** [[ERRO DIREITO PENAL#24/11]] · **Aula:** [[Claude - P1 - Penal]]
+
+> [!todo] Próxima sessão
+> **25/11 (/revisao ou /aula):** abrir com lote **iniciante** só em **tráfico de influência × corrupção ativa** (errou 3× nos lotes 11 e 14), pela pergunta "a oferta chegou ao funcionário?": ofereceu ao funcionário = corrupção ativa; cobrou de terceiro a pretexto de influir = tráfico, e insinuar que parte vai ao funcionário é só o **aumento da metade**. Depois, o **art. 336** (edital e lacre: qualquer pessoa pratica; detenção de 1 mês a 1 ano, ou multa) e os chutes certos dos arts. 322 a 326 (sigilo com dano = reclusão de 2 a 6 anos; violência arbitrária soma a pena da violência). Em **26/11**, a fila devolve o aumento da terça parte só para chefia. Funcionário por equiparação dominado (volta em 01/12). Pendência na nota: o excesso de exação está descrito como pena maior que a da concussão, mas a concussão é reclusão de 2 a 12 anos desde a Lei 13.964/2019 (CP do Planalto); corrigir pelo `/triar-inbox`.
+
+> [!info]- Desempenho (24/11, /slot S4 e /aula)
+> **27 de 46** no dia: slot S4 (P1) 9/18; /aula 18/28 em 8 lotes (7: 4/4, 8: 2/4, 9: 0/3, 10: 3/3, 11: 3/4, 12: 3/3, 13: 2/3, 14: 1/4). Padrões: **número trocado entre vizinhos** (5: 1/3 × metade, chefia como metade, pena do 336 × 337) e **tráfico × corrupção ativa** (3, aberto). Funcionou: âncoras ("chefe ganha a terça", "o traficante racha meio a meio", "ato saiu? detenção; não saiu? reclusão") e o drill de lacuna (lote 10 3/3); resistência e privilegiada × prevaricação com 3 acertos seguidos. Calibração: certeza 3/3, sem marca 11/18, chute 4/7; nenhuma ilusão de saber.

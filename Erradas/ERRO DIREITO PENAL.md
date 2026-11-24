@@ -26,7 +26,7 @@ tags:
 
 ### 24/11
 
-> [!calendar]- 📅 24/11/2026 (14 dúvidas · clique para expandir)
+> [!calendar]- 📅 24/11/2026 (19 dúvidas · clique para expandir)
 > > [!question]- 24/11 15:05 · Penal · Treino de crimes contra a Administração Pública pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — funcionário público por equiparação (art. 327, § 1º)
 > > Sobre o conceito de funcionário público para os efeitos penais, é correto afirmar:
 > >
@@ -386,6 +386,143 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Penal#Crimes de particular: usurpação, resistência, desobediência e desacato (arts. 328 a 331 do CP)]]
 > > > **Fonte:** P1 - Penal:2218 e 2257-2263; CP, art. 329 (inbox CP, L4047-4053)
+>
+> > [!question]- 24/11 18:16 · Penal · Treino de crimes contra a Administração Pública pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — tráfico de influência × corrupção ativa (a quem se oferece ou de quem se cobra)
+> > Sobre a corrupção ativa e os crimes vizinhos, é correto afirmar:
+> >
+> > (A) <mark style="background:#affad1">O verbo "dar" aparece no crime de quem corrompe testemunha ou perito, mas não na corrupção ativa comum.</mark>
+> > (B) A corrupção ativa só existe se o funcionário aceitar a vantagem oferecida.
+> > (C) Quem entrega o dinheiro exigido pelo funcionário pratica corrupção ativa.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">Quem cobra de terceiro vantagem a pretexto de influir em ato de funcionário pratica corrupção ativa.</mark>
+> > (E) Na corrupção ativa, a pena aumenta da metade se o funcionário retarda o ato de ofício.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Olhe ==para quem vai a vantagem==. Na corrupção ativa, o particular ==oferece ou promete AO funcionário==. No tráfico de influência, o agente ==cobra DE um terceiro== (o empresário) <span class="g-cond">a pretexto de influir</span> no funcionário: vende uma influência, e quem paga é vítima. A (D) descreve o tráfico com o nome da corrupção ativa. A (A) está certa: "dar" está nos arts. 343 (testemunha, perito) e 337-B, não no 333.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Crime | Quem age | Direção da vantagem |
+> > > | --- | --- | --- |
+> > > | Corrupção ativa | particular | oferece ou promete ao funcionário |
+> > > | Tráfico de influência | qualquer pessoa | cobra de terceiro, a pretexto de influir no funcionário |
+> > > | Concussão | funcionário | exige do particular |
+> > > | Corrupção passiva | funcionário | solicita, recebe ou aceita promessa |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC descreve o "intermediário que cobra para influir" e chama de corrupção ativa.
+> >
+> > > [!tip] 💡 Macete
+> > > Corrupção ativa: o dinheiro VAI para o funcionário. Tráfico: o dinheiro FICA com o intermediário.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Penal#Tráfico de influência e corrupção ativa (arts. 332 e 333 do CP)]]
+> > > **Fonte:** P1 - Penal:2281-2285 e 2290-2293; CP, arts. 332 e 333
+>
+> > [!question]- 24/11 18:31 · Penal · Treino de crimes contra a Administração Pública pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — inutilização de edital ou violação de sinal: detenção ou multa (não a reclusão do art. 337)
+> > Sobre o crime de inutilização de edital ou de sinal, é correto afirmar:
+> >
+> > (A) <mark style="background:#affad1">Comete o crime quem viola o selo empregado, por ordem de funcionário público, para fechar um estabelecimento interditado.</mark>
+> > (B) Só o funcionário público pode praticá-lo.
+> > (C) Só há crime se o edital foi afixado por ordem judicial.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">A pena é de reclusão, de dois a cinco anos.</mark>
+> > (E) O crime exige a destruição total do edital; sujá-lo não basta.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Romper o ==lacre (selo ou sinal) posto por ordem de funcionário para fechar um objeto== é o crime do edital e do sinal (art. 336), que qualquer pessoa pratica. A pena é leve: <span class="g-num">detenção de 1 mês a 1 ano, ou multa</span>. A (D) trouxe a pena do vizinho, a subtração ou inutilização de documento confiado a funcionário (art. 337, reclusão de 2 a 5 anos).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Crime | Objeto | Pena |
+> > > | --- | --- | --- |
+> > > | Edital ou sinal (art. 336) | edital afixado; selo ou lacre | detenção de 1 mês a 1 ano, ou multa |
+> > > | Documento sob custódia (art. 337) | livro, processo, documento | reclusão de 2 a 5 anos, se não for crime mais grave |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC troca as penas dos vizinhos 336 e 337.
+> >
+> > > [!tip] 💡 Macete
+> > > Papel na parede ou lacre (336) = pena leve; processo sob custódia (337) = reclusão.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Penal#Concorrência, edital, selo e documento (arts. 335 a 337 do CP)]]
+> > > **Fonte:** P1 - Penal:2452 e 2453; CP, arts. 336 e 337 (inbox CP, L4137, L4143)
+>
+> > [!question]- 24/11 18:37 · Penal · Treino de crimes contra a Administração Pública pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — edital e lacre: qualquer pessoa pratica; detenção ou multa (reincidente)
+> > Assinale a alternativa que associa corretamente a conduta à pena prevista no Código Penal.
+> >
+> > (A) Rasgar edital afixado por ordem de funcionário público: reclusão, de dois a cinco anos.
+> > (B) <mark style="background:#affad1">Romper o lacre posto por ordem de funcionário num estabelecimento interditado: detenção, de um mês a um ano, ou multa.</mark>
+> > (C) Inutilizar processo confiado à custódia de funcionário: detenção, de um mês a um ano, ou multa.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">Rasgar edital afixado por ordem de funcionário público: crime que só o funcionário pode praticar.</mark>
+> > (E) Inutilizar processo confiado à custódia de funcionário: reclusão, de dois a cinco anos, ainda que o fato constitua crime mais grave.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Os arts. 335 a 337 são ==crimes do particular contra a Administração==: qualquer pessoa rasga o edital ou rompe o lacre. O edital é afixado <span class="g-cond">por ordem de funcionário</span>, mas quem pratica o crime não precisa sê-lo. Pena do edital e do lacre: ==detenção de 1 mês a 1 ano, ou multa==. A (D) inverteu quem pratica e quem ordena. Reincidente no lote 13 (ali, a pena).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "por ordem de funcionário" descreve o edital, não o autor do crime.
+> >
+> > > [!tip] 💡 Macete
+> > > Papel na parede ou lacre na porta: qualquer pessoa, pena leve.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Penal#Concorrência, edital, selo e documento (arts. 335 a 337 do CP)]]
+> > > **Fonte:** P1 - Penal:2452 e 2487; CP, art. 336
+>
+> > [!question]- 24/11 18:37 · Penal · Treino de crimes contra a Administração Pública pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — intermediário que cobra para influir = tráfico de influência (reincidente)
+> > Tiago diz a um empresário autuado que é amigo do fiscal e cobra dele uma quantia para "resolver" a autuação. Tiago nunca fala com o fiscal. Tiago cometeu
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">corrupção ativa.</mark>
+> > (B) corrupção passiva.
+> > (C) concussão.
+> > (D) advocacia administrativa.
+> > (E) <mark style="background:#affad1">tráfico de influência.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Corrupção ativa exige que o particular ==ofereça ou prometa algo AO funcionário==. Tiago não ofereceu nada ao fiscal: ele ==cobrou DO empresário== <span class="g-cond">a pretexto de influir</span> no fiscal. Vendeu uma influência que nem usou; o empresário é vítima. É tráfico de influência. Reincidente (lote 11).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Pergunta | Corrupção ativa | Tráfico de influência |
+> > > | --- | --- | --- |
+> > > | Para quem vai a vantagem? | para o funcionário | fica com o intermediário |
+> > > | De quem é cobrada/oferecida? | particular oferece ao funcionário | intermediário cobra de terceiro |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Amigo do fiscal" que cobra para resolver: a FCC espera tráfico, não corrupção.
+> >
+> > > [!tip] 💡 Macete
+> > > Dinheiro VAI ao funcionário = corrupção ativa; dinheiro FICA com o intermediário = tráfico.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Penal#Tráfico de influência e corrupção ativa (arts. 332 e 333 do CP)]]
+> > > **Fonte:** P1 - Penal:2281 e 2290-2293; CP, art. 332
+>
+> > [!question]- 24/11 18:37 · Penal · Treino de crimes contra a Administração Pública pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — insinuar que a vantagem vai ao funcionário não muda o crime: tráfico com aumento da metade
+> > No caso de Tiago (cobra do empresário para "resolver" a autuação, sem falar com o fiscal), suponha que ele diga ao empresário que parte do dinheiro irá para o fiscal. Nesse caso,
+> >
+> > (A) <mark style="background:#affad1">a pena do crime de Tiago aumenta da metade.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Tiago passa a responder por corrupção ativa.</mark>
+> > (C) a pena do crime de Tiago aumenta de um terço.
+> > (D) o fiscal passa a responder por corrupção passiva, ainda que não saiba de nada.
+> > (E) a pena aumenta da terça parte, como nos crimes funcionais de quem ocupa cargo em comissão.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Dizer que parte vai ao fiscal ==não muda o crime==: Tiago continua sem oferecer nada ao fiscal, só cobrando do empresário. É o caso que a lei previu como ==aumento do tráfico de influência==: <span class="g-num">metade</span> se o agente alega ou insinua que a vantagem também se destina ao funcionário. A insinuação é o aumento, não outro crime.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC troca "insinua que vai ao funcionário" por corrupção ativa; é só o aumento da metade do tráfico.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Penal#Tráfico de influência e corrupção ativa (arts. 332 e 333 do CP)]]
+> > > **Fonte:** P1 - Penal:2281; CP, art. 332, parágrafo único
 
 ### 08/11
 

@@ -170,3 +170,63 @@ tags:
 >
 > > [!info]- 🔗 Na matéria
 > > [[P1 - Penal#Crimes de particular: usurpação, resistência, desobediência e desacato (arts. 328 a 331 do CP)]] — P1 - Penal:2218 e 2257-2263; CP, art. 329 (inbox CP, L4047-4053)
+
+> [!question]- 24/11/2026 · P1 - Penal · tráfico de influência × corrupção ativa (a quem se oferece ou de quem se cobra) (análise enxuta do lote 11 da /aula)
+> **Explicação do Tutor:**
+> ==Corrupção ativa==: particular oferece ou promete ==ao funcionário==.
+> ==Tráfico de influência==: cobra ==de um terceiro== a pretexto de influir no funcionário (vende influência; quem paga é vítima). Se insinua que a vantagem vai ao funcionário, ==metade==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Crime | Quem age | Direção da vantagem |
+> > | --- | --- | --- |
+> > | Corrupção ativa | particular | oferece ou promete ao funcionário |
+> > | Tráfico de influência | qualquer pessoa | cobra de terceiro, a pretexto de influir no funcionário |
+> > | Concussão | funcionário | exige do particular |
+> > | Corrupção passiva | funcionário | solicita, recebe ou aceita promessa |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Penal#Tráfico de influência e corrupção ativa (arts. 332 e 333 do CP)]] — P1 - Penal:2281-2285 e 2290-2293; CP, arts. 332 e 333
+
+> [!question]- 24/11/2026 · P1 - Penal · inutilização de edital ou violação de sinal: detenção ou multa (não a reclusão do art. 337) (análise enxuta do lote 13 da /aula)
+> **Explicação do Tutor:**
+> ==Edital ou lacre (336)==: detenção de 1 mês a 1 ano, ou multa; qualquer pessoa; basta rasgar, inutilizar ou sujar.
+> ==Documento sob custódia de funcionário (337)==: reclusão de 2 a 5 anos, subsidiário.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Crime | Objeto | Pena |
+> > | --- | --- | --- |
+> > | Edital ou sinal (art. 336) | edital afixado; selo ou lacre | detenção de 1 mês a 1 ano, ou multa |
+> > | Documento sob custódia (art. 337) | livro, processo, documento | reclusão de 2 a 5 anos, se não for crime mais grave |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Penal#Concorrência, edital, selo e documento (arts. 335 a 337 do CP)]] — P1 - Penal:2452 e 2453; CP, arts. 336 e 337 (inbox CP, L4137, L4143)
+
+> [!question]- 24/11/2026 · P1 - Penal · edital e lacre: qualquer pessoa pratica; detenção ou multa (reincidente) (análise enxuta do lote 14 da /aula)
+> **Explicação do Tutor:**
+> Art. 336: ==qualquer pessoa== rasga, inutiliza ou suja edital afixado por ordem de funcionário, ou rompe selo ou lacre: ==detenção de 1 mês a 1 ano, ou multa==.
+> O "funcionário" do tipo é quem ordenou, não quem pratica.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Penal#Concorrência, edital, selo e documento (arts. 335 a 337 do CP)]] — P1 - Penal:2452 e 2487; CP, art. 336
+
+> [!question]- 24/11/2026 · P1 - Penal · intermediário que cobra para influir = tráfico de influência (reincidente) (análise enxuta do lote 14 da /aula)
+> **Explicação do Tutor:**
+> Tráfico de influência: alguém ==cobra de terceiro== dizendo que influirá no funcionário (vende influência). Corrupção ativa: alguém ==oferece ao funcionário==.
+> Pergunte: o dinheiro vai ou fica?
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Pergunta | Corrupção ativa | Tráfico de influência |
+> > | --- | --- | --- |
+> > | Para quem vai a vantagem? | para o funcionário | fica com o intermediário |
+> > | De quem é cobrada/oferecida? | particular oferece ao funcionário | intermediário cobra de terceiro |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Penal#Tráfico de influência e corrupção ativa (arts. 332 e 333 do CP)]] — P1 - Penal:2281 e 2290-2293; CP, art. 332
+
+> [!question]- 24/11/2026 · P1 - Penal · insinuar que a vantagem vai ao funcionário não muda o crime: tráfico com aumento da metade (análise enxuta do lote 14 da /aula)
+> **Explicação do Tutor:**
+> No tráfico, ==insinuar que o dinheiro vai ao funcionário== não vira corrupção ativa: é o ==aumento da metade== do próprio tráfico.
+> Corrupção ativa só se a oferta chegar ao funcionário.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Penal#Tráfico de influência e corrupção ativa (arts. 332 e 333 do CP)]] — P1 - Penal:2281; CP, art. 332, parágrafo único

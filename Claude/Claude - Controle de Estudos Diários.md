@@ -93,6 +93,16 @@ tags:
 >   * **Ação:** Salvo em Claude - P1 - Penal (análise enxuta, com quadro).
 >   * **Assunto:** resistência só vira reclusão se o ato NÃO se executa (reincidente) (lote 9 da /aula).
 >   * **Ação:** Salvo em Claude - P1 - Penal (análise enxuta).
+>   * **Assunto:** tráfico de influência × corrupção ativa (a quem se oferece ou de quem se cobra) (lote 11 da /aula).
+>   * **Ação:** Salvo em Claude - P1 - Penal (análise enxuta, com quadro).
+>   * **Assunto:** inutilização de edital ou violação de sinal: detenção ou multa (não a reclusão do art. 337) (lote 13 da /aula).
+>   * **Ação:** Salvo em Claude - P1 - Penal (análise enxuta, com quadro).
+>   * **Assunto:** edital e lacre: qualquer pessoa pratica; detenção ou multa (reincidente) (lote 14 da /aula).
+>   * **Ação:** Salvo em Claude - P1 - Penal (análise enxuta).
+>   * **Assunto:** intermediário que cobra para influir = tráfico de influência (reincidente) (lote 14 da /aula).
+>   * **Ação:** Salvo em Claude - P1 - Penal (análise enxuta, com quadro).
+>   * **Assunto:** insinuar que a vantagem vai ao funcionário não muda o crime: tráfico com aumento da metade (lote 14 da /aula).
+>   * **Ação:** Salvo em Claude - P1 - Penal (análise enxuta).
 > * **Matéria:** [[Claude - P2 - Fluência de Dados CD|P2 - Fluência de Dados CD]]
 >   * **Assunto:** Data Mesh é descentralizado por domínios, não subconjunto do DW (lote P4 da /slot S5).
 >   * **Ação:** Salvo em Claude - P2 - Fluência de Dados CD (análise enxuta, com quadro).
