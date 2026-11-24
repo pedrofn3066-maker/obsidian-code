@@ -805,7 +805,7 @@ Formalidades **extrínsecas** dos livros: encadernação, **numeração sequenci
 | **Razão** | facultativo | principal | sistemático | saldo individualizado de cada conta (razonetes) |
 | **Caixa** | facultativo | auxiliar | sistemático | só fatos com movimentação financeira; venda e compra a prazo **não** entram |
 | **Contas-Correntes** (antigo Haveres e Deveres) | facultativo | auxiliar | sistemático | direitos e obrigações (clientes, fornecedores, bancos) |
-| **Registro de Duplicatas** | obrigatório **específico** | auxiliar | sistemático | duplicatas emitidas em vendas a prazo |
+| **Registro de Duplicatas** | <mark style="background:rgba(255,0,0,0.25)">obrigatório **específico**</mark> | auxiliar | sistemático | duplicatas emitidas em vendas a prazo |
 
 Sobre o Razão, o PDF diz que a regra geral é facultativo, com exceção na legislação fiscal para certas empresas do lucro real, e que "para fins de prova" ele é classificado como facultativo (p. 21).
 
@@ -5789,7 +5789,7 @@ Lucro líquido ajustado, que é a base de cálculo:
 | (+) Lucro líquido do exercício |
 | (−) Reserva legal **constituída no exercício** (art. 202, I, "a") |
 | (−) Reserva para contingências **constituída no exercício** (art. 202, I, "b") |
-| (+) Reversão da reserva para contingências **formada em exercícios anteriores** (art. 202, I, "b") |
+| <mark style="background:rgba(255,0,0,0.25)">(+) Reversão da reserva para contingências</mark> **formada em exercícios anteriores** (art. 202, I, "b") |
 
 ⚠️ <mark style="background:#fff88f">**As reservas usadas no ajuste são as constituídas <span class="g-cond">no ano da distribuição</span>**</mark> — não as que já vinham de anos anteriores. É onde a questão costuma pegar.
 
@@ -5850,7 +5850,7 @@ O pagamento pode se limitar à parcela do lucro líquido já **realizada**, desd
 >
 > § 1º O estatuto poderá estabelecer o dividendo como porcentagem do lucro ou do capital social, ou fixar outros critérios para determiná-lo, desde que sejam regulados com precisão e minúcia e não sujeitem os acionistas minoritários ao arbítrio dos órgãos de administração ou da maioria.
 >
-> § 2o Quando o estatuto for omisso e a assembléia-geral deliberar alterá-lo para introduzir norma sobre a matéria, o dividendo obrigatório não poderá ser inferior a 25% (vinte e cinco por cento) do lucro líquido ajustado nos termos do inciso I deste artigo. (Redação dada pela Lei nº 10.303, de 2001)
+> § 2o Quando o estatuto for omisso e a assembléia-geral deliberar alterá-lo para introduzir norma sobre a matéria, o dividendo obrigatório <mark style="background:rgba(255,0,0,0.25)">não poderá ser inferior a 25% (vinte e cinco por cento) do lucro líquido ajustado</mark> nos termos do inciso I deste artigo. (Redação dada pela Lei nº 10.303, de 2001)
 >
 > § 3o A assembléia-geral pode, desde que não haja oposição de qualquer acionista presente, deliberar a distribuição de dividendo inferior ao obrigatório, nos termos deste artigo, ou a retenção de todo o lucro líquido, nas seguintes sociedades: (Redação dada pela Lei nº 10.303, de 2001)
 >
@@ -6854,7 +6854,7 @@ Demonstração matricial que evidencia todas as alterações ocorridas no Patrim
 | **Outros Resultados Abrangentes do Período (ORA)** | **SIM** | Aumenta/Reduz (±) | Contrapartida em contas patrimoniais (AAP) |
 | **Constituição de Reservas de Lucros** | <mark style="background:rgba(255,0,0,0.25)">**NÃO**</mark> | Zero | Sai de Lucros Acumulados para a Reserva (permutativa) |
 | **Reversão de Reservas de Lucros** | **NÃO** | Zero | Sai da Reserva para Lucros Acumulados (permutativa) |
-| **Aumento de Capital com Reservas ou Lucros** | **NÃO** | Zero | Sai de Reservas/Lucros e entra em Capital Social (permutativa) |
+| **Aumento de Capital com Reservas ou Lucros** | <mark style="background:rgba(255,0,0,0.25)">**NÃO**</mark> | Zero | Sai de Reservas/Lucros e entra em Capital Social (permutativa) |
 | **Compensação de Prejuízos com Reservas** | <mark style="background:rgba(255,0,0,0.25)">**NÃO**</mark> | Zero | Sai de Reservas para abater Prejuízos Acumulados |
 | **Realização do Ajuste de Avaliação Patrimonial p/ Lucros** | **NÃO** | Zero | Transferência direta dentro do PL (CPC 33 / CPC 48) |
 

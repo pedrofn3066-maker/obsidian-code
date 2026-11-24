@@ -23,6 +23,133 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Legislação Tributária Estadual (RS)#- Demais formas de extinção do crédito tributário: dação em pagamento e transação]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9409, 9410 e 9424 · Lei 6.537/73, arts. 131 e 132 (p. 38-39)
 
+> [!question]- 24/11/2026 · P2 - Legislação Tributária Estadual (RS) · saldo credor vai para o período seguinte (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Na apuração do ICMS, sobra de crédito ==transporta para o período seguinte==; sobra de débito é paga ==no prazo fixado pelo Estado==. Restituição em dinheiro com 90 dias é coisa da ST (fato gerador presumido que não ocorreu), não do saldo credor comum.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Resultado do período | Destino |
+> > | --- | --- |
+> > | créditos = débitos | liquidados por compensação |
+> > | débitos > créditos | diferença paga no prazo fixado pelo Estado |
+> > | créditos > débitos | diferença transportada para o período seguinte |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#Apuração, período, compensação e prazos de recolhimento]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5722` · PDF (LC 87/96, art. 24, p. 16)
+
+> [!question]- 24/11/2026 · P2 - Legislação Tributária Estadual (RS) · local do transporte é onde a prestação começa (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Transporte: ==tudo no início==. O fato gerador ocorre no início da prestação, e o local também é ==onde ela tem início==. Quem puxa para o destino é só o DIFAL, não a prestação em si.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Transporte | Regra |
+> > | --- | --- |
+> > | momento do FG | início da prestação |
+> > | local da prestação | onde ela tem início |
+> > | transportador irregular | onde ele se encontre |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei Complementar nº 87/96]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5372` · PDF (LC 87/96, art. 11, II, a)
+
+> [!question]- 24/11/2026 · P2 - Legislação Tributária Estadual (RS) · benefícios caem na proporção das alíquotas, 2029 a 2032 (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> De 2029 a 2032 o ICMS ==desce em degraus== (10/20/30/40% da alíquota de 2028) e o benefício ==desce junto, na mesma proporção==. Nada se extingue em 2029; a régua de 20% ao ano do §2º-A da LC 160 fica afastada.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#Benefícios fiscais estaduais, LC 24/75, CONFAZ e guerra fiscal]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5766-5768` · PDF (LC 87/96, art. 31-A, p. 18)
+
+> [!question]- 24/11/2026 · P2 - Legislação Tributária Estadual (RS) · crédito dos 90 dias é provisório; decisão contrária, estorna em 15 dias (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Restituição de ST: ==90 dias sem decisão → pode se creditar== (crédito provisório); ==decisão contrária irrecorrível → estorna em 15 dias da notificação==, atualizado e com acréscimos. O crédito nunca fica definitivo só pelo silêncio.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#ST — base presumida, MVA, ressarcimento e restituição]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5486-5488` · PDF (LC 87/96, art. 10, p. 5-6)
+
+> [!question]- 24/11/2026 · P2 - Legislação Tributária Estadual (RS) · 5 anos contados da emissão do documento (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Crédito de ICMS: ==documento idôneo== (e escrituração no prazo, se a lei exigir) e ==5 anos da emissão do documento==. Não confundir com a decadência do CTN, que conta do exercício seguinte.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Prazo | Marco inicial |
+> > | --- | --- |
+> > | uso do crédito de ICMS (LC 87) | emissão do documento |
+> > | decadência (CTN, art. 173, I) | 1º dia do exercício seguinte |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#Vedações ao crédito, estorno e manutenção de crédito]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5705` · PDF (LC 87/96, art. 23, p. 15-16)
+
+> [!question]- 24/11/2026 · P2 - Legislação Tributária Estadual (RS) · estimativa por porte ou atividade é permitida; consolidação nacional não (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Regimes que a lei estadual pode criar: ==por mercadoria (no período ou em cada operação)== e ==estimativa por porte ou atividade== (parcelas, impugnação, ajuste no fim, obrigações acessórias mantidas). A compensação entre estabelecimentos para ==no limite do Estado==; consolidar o país inteiro não existe.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Pode (art. 26) | Não pode |
+> > | --- | --- |
+> > | cotejo por mercadoria no período | consolidar estabelecimentos de vários Estados |
+> > | cotejo por mercadoria em cada operação | estimativa sem direito de impugnar |
+> > | estimativa por porte ou atividade, com ajuste | dispensa de obrigação acessória por estar na estimativa |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#Regimes especiais e regime simplificado]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5740` e `:5726` · PDF (LC 87/96, arts. 25 e 26, p. 16-17)
+
+> [!question]- 24/11/2026 · P2 - Legislação Tributária Estadual (RS) · desconta o ICMS da operação própria, calculado sobre a base própria (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> ICMS-ST = ==(alíquota interna × BC-ST) − (alíquota própria × BC própria)==. Cada alíquota com a sua base: o desconto é o ==imposto efetivamente devido na venda do substituto==, não a alíquota própria aplicada sobre a BC-ST.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Parcela | Alíquota | Base | Valor |
+> > | --- | --- | --- | --- |
+> > | ICMS da cadeia | interna do destino (17%) | BC-ST (1.500) | 255 |
+> > | ICMS próprio | da operação própria (12%) | BC própria (1.000) | 120 |
+> > | ICMS-ST | — | — | 135 |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#ST — base presumida, MVA, ressarcimento e restituição]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5473` e `:5477` (fórmula) · PDF (LC 87/96, art. 8º, p. 4-5)
+
+> [!question]- 24/11/2026 · P2 - Legislação Tributária Estadual (RS) · quatro destinações com 15 anos; demais casos, 1 ano (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Fruição na LC 160: ==15 ou 1, sem meio-termo==. As quatro destinações listadas (fomento e infraestrutura, porto e aeroporto internacionais, comércio com real remetente, agro in natura interestadual) vão até ==15 anos==; ==o resto, 1 ano==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Destinação | Prazo máximo |
+> > | --- | --- |
+> > | fomento agro/industrial, infraestrutura, templos e entidades beneficentes | 15 anos |
+> > | porto e aeroporto ligados ao comércio internacional | 15 anos |
+> > | comércio (beneficiário = real remetente) | 15 anos |
+> > | interestaduais com agro e extrativo in natura | 15 anos |
+> > | demais casos | 1 ano |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#Lei Complementar nº 160/17]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5094-5096` e tabela `:5105` · PDF (LC 160/2017, art. 3º, § 2º, p. 5)
+
+> [!question]- 24/11/2026 · P2 - Legislação Tributária Estadual (RS) · preço usual a consumidor final pode substituir o somatório; sugerido pelo fabricante é faculdade da lei (análise enxuta do lote 2 da /aula)
+> **Explicação do Tutor:**
+> Base da ST: ==somatório com MVA== (regra), ==preço usual a consumidor== (alternativa do § 6º), ==preço fixado por órgão público== (é a base) e ==preço sugerido pelo fabricante== (a lei pode adotar, não é obrigatório). Palavra "obrigatoriamente" no sugerido é a pegadinha.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Base da ST | Força |
+> > | --- | --- | --- |
+> > | regra (inciso II) | preço do substituto + encargos + MVA | regra |
+> > | preço usual a consumidor final (§ 6º) | pode substituir o somatório | alternativa |
+> > | preço fixado por órgão público (§ 2º) | é a base | obrigatória |
+> > | preço sugerido pelo fabricante (§ 3º) | lei pode adotar | faculdade |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#ST — base presumida, MVA, ressarcimento e restituição]] —  `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5489` (§ 6º; §§ 2º e 3º não estão na nota) · pdf-md LC87_Kandir:149-151 e 155 (LC 87/96, art. 8º, p. 5)
+
+> [!question]- 24/11/2026 · P2 - Legislação Tributária Estadual (RS) · quem pede a restituição é o substituído, não o substituto (análise enxuta do lote 3 da /aula)
+> **Explicação do Tutor:**
+> Restituição na ST é do ==substituído== (quem suportou o imposto no preço), não do substituto que só reteve e recolheu. Fato gerador presumido que não ocorre (furto, perecimento) → substituído pede; ==90 dias sem decisão → credita-se==; decisão contrária irrecorrível → estorna em 15 dias.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Papel | Quem é | Na restituição |
+> > | --- | --- | --- |
+> > | substituto | indústria: retém e recolhe | não pede |
+> > | substituído | varejista: suporta o ICMS-ST no preço | pede, e se credita após 90 dias |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#ST — base presumida, MVA, ressarcimento e restituição]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5501` · pdf-md LC87_Kandir:166 (LC 87/96, art. 10, p. 5)
+
 ### 23/11
 
 > [!question]- 23/11/2026 · P2 - Legislação Tributária Estadual (RS) · omitir registro de entrada é 5% (mín. 5 UPF-RS); de saída isenta, 10 UPF-RS fixas (reincidente) (análise enxuta do lote R4 da /revisao)

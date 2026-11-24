@@ -1,6 +1,6 @@
 ---
 tipo: agenda
-atualizado: 2026-11-23
+atualizado: 2026-11-24
 ---
 
 # Agenda
@@ -559,3 +559,23 @@ dv.table(["Matéria", "Última", "Comece por"], linhas);
 
 > [!info]- Desempenho (22/11, /aula)
 > **4 de 6**: L1 2/3, L2 2/3, ambos iniciante. Padrões: **troca entre bases** (2×, ambos chute): custo de transação no passivo (deduzido) e custo corrente lido como valor justo (entrada × saída). Funcionou: o quadro de duas perguntas (entrada ou saída? mercado ou entidade?) — o valor justo, errado 4× desde 19/11, saiu certo duas vezes, a segunda com certeza.
+
+## Legislação Tributária Estadual do RS (ICMS: substituição tributária)
+
+**Treinado:** [[P2 - Legislação Tributária Estadual (RS)#ST — base presumida, MVA, ressarcimento e restituição]] (24/11, /aula, depois da bateria P1 do /slot S2) · **Caderno:** [[ERRO P2 - Legislação Tributária Estadual (RS)#24/11]] · **Mapa:** [[Mapa de erros - Substituição tributária (24-11).excalidraw]] · **Aula:** [[Claude - P2 - Legislação Tributária Estadual (RS)]]
+
+> [!todo] Próxima sessão
+> **25 e 26/11 (/revisao):** volta a **restituição** em caso narrado, abrindo pelo **sujeito** (substituído, não substituto: errou 3×, firmou só no lote 4), mais as **bases alternativas** (preço fixado por órgão público é a base; sugerido pelo fabricante, a lei pode adotar; preço usual de mercado no lugar do somatório) e o RE 593.849. Cálculo do ICMS-ST dominado (volta em 01/12). Ainda sem item: momentos de pagamento da ST para trás (art. 8º, § 1º), fixação da MVA e os vizinhos (ST regras gerais; ST na Lei 8.820).
+
+> [!info]- Desempenho (24/11, /aula)
+> **10 de 12** (83%): lote 1 3/3, lote 2 2/3, lote 3 2/3, lote 4 3/3. Padrões: **sujeito trocado** substituto × substituído (1, reincidente) e **lacuna** das bases alternativas (1; a nota não traz os §§ 2º e 3º do art. 8º). Sem ilusão de saber; chute 2/3, sem marca 8/9. Funcionou: a fórmula escrita passo a passo virou o cálculo, errado em 17/11 e 24/11, em dominado.
+
+## Contabilidade Avançada (PL na DMPL e dividendos)
+
+**Treinado:** [[P2 - Contabilidade Avançada e de Custos#O que altera o PL Total vs Mutações Permutativas]] e [[P2 - Contabilidade Avançada e de Custos#- Dividendos e Juros sobre Capital Próprio; e]] (24/11, `/aula`, lotes 5 e 6; antes, `/slot S3` P2 e P3 e `/caderno` temático CD1 e CD2) · **Caderno:** [[ERRO CONTABILIDADE AVANÇADA#24/11]] · **Aula:** [[Claude - P2 - Contabilidade Avançada e de Custos]]
+
+> [!todo] Próxima sessão
+> **25/11 (/revisao ou /aula):** lote intermediário, um item por ponto, nos três frágeis: **dividendo adicional proposto** declarado antes do encerramento fica no **PL** (C Dividendo Adicional Proposto; só o mínimo vai ao passivo), **teste da contrapartida** (capitalização de reservas e absorção de prejuízo por reserva não mudam o PL total) e o **piso de 25%** do lucro ajustado quando a assembleia altera estatuto omisso. Depois, um **caso combinado** de PL final para ver se o reflexo segura. Lucro ajustado com reversão de contingência dominado (volta em 01/12). Ainda sem item: JCP e art. 202, §§ 3º a 6º.
+
+> [!info]- Desempenho (24/11, /aula)
+> **3 de 6**: lote 5 (intermediário) 3/3, lote 6 (avançado) 0/3. No dia, somando slot S3 e caderno temático: 28 de 36. Padrão: **tirar do PL o que é troca interna** (3×, reincidente do CD1: adicional proposto, capitalização, absorção de prejuízo); conteúdo novo: piso de 25% (1). Isolados os pontos saem certos; combinados num caso, o reflexo antigo volta. Sem ilusão de saber; quase tudo sem marca de confiança.

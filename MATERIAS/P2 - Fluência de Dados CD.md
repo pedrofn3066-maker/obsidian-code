@@ -1162,7 +1162,7 @@ Mnemônico do bizu: <mark style="background:#fff88f">SLA → CLIENTE · OLA → 
 
 #### Data Lake
 
-O Data Lake adota <mark class="prova" style="background:rgba(0,170,170,0.28)">**schema-on-read**: os dados entram brutos e só são estruturados quando alguém precisa usá-los</mark>. O Data Warehouse, ao contrário, exige **schema-on-write**: a modelagem vem antes do armazenamento.
+O Data Lake adota <mark class="prova" style="background:rgba(0,170,170,0.28)">**schema-on-read**: os dados entram brutos e só são estruturados quando alguém precisa usá-los</mark>. O Data Warehouse, ao contrário, exige **schema-on-write**: <mark style="background:rgba(255,0,0,0.25)">a modelagem vem antes do armazenamento</mark>.
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q6 (gab. E · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q14 (gab. E · preliminar)
 > **Trecho usado:** "schema-on-read: os dados entram brutos e só são estruturados quando alguém precisa usá-los. O Data Warehouse, ao contrário, exige schema-on-write: a modelagem vem antes do…"
@@ -1209,7 +1209,7 @@ O Data Lake adota <mark class="prova" style="background:rgba(0,170,170,0.28)">**
 
 *(p. 120)*
 
-**Data Mesh**: abordagem **descentralizada**: a responsabilidade pelo tratamento, qualidade e disponibilização dos dados fica com os **domínios de negócio**, que mantêm seus conjuntos como **produtos de dados** (*data products*), com padrões de acesso, qualidade e documentação. A governança é **federada**: diretrizes comuns com autonomia por domínio. *(p. 89-92, 121-122)*
+**Data Mesh**: abordagem **descentralizada**: a responsabilidade pelo tratamento, qualidade e disponibilização dos dados fica com os **<mark style="background:rgba(255,0,0,0.25)">domínios de negócio</mark>**, que mantêm seus conjuntos como **produtos de dados** (*data products*), com padrões de acesso, qualidade e documentação. A governança é **federada**: diretrizes comuns com autonomia por domínio. *(p. 89-92, 121-122)*
 
 | | Data Warehouse | Data Mart | Data Lake | Data Mesh |
 | --- | --- | --- | --- | --- |

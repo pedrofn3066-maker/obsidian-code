@@ -25,6 +25,72 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 24/11
+
+> [!calendar]- 📅 24/11/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 24/11 16:32 · Fluência de Dados CD · Treino de Data Warehouse e Data Mart pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — Data Mesh é descentralizado por domínios, não subconjunto do DW
+> > Sobre o Data Mesh, é correto afirmar:
+> >
+> > (A) é uma arquitetura centralizada, em que a TI central responde por todos os dados.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">é um subconjunto especializado do DW, voltado a KPIs por setor.</mark>
+> > (C) guarda dados brutos centralizados, com schema-on-read.
+> > (D) adota governança centralizada e rígida, como a do DW corporativo.
+> > (E) <mark style="background:#affad1">descentraliza por domínios de negócio, que tratam os dados como produtos, com governança federada.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > ==Data Mesh== é a abordagem ==descentralizada==: cada ==domínio de negócio== cuida dos próprios dados e os entrega como ==produtos de dados==, com governança ==federada== (diretrizes comuns, autonomia por domínio). A B descreve o ==Data Mart== (subconjunto especializado do DW, KPIs por setor). A C é o Data Lake; A e D são o DW corporativo.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Repositório | Arquitetura | Governança |
+> > > | --- | --- | --- |
+> > > | Data Warehouse | centralizada e estruturada | centralizada e rígida |
+> > > | Data Mart | subconjunto especializado do DW | local, sob as diretrizes do DW |
+> > > | Data Lake | centralizada, dados brutos | inicialmente flexível |
+> > > | Data Mesh | descentralizada por domínios | federada |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC troca a linha da tabela: dá ao Data Mesh o atributo do Data Mart (setor) ou do DW (centralizado).
+> >
+> > > [!tip] 💡 Macete
+> > > Mesh = malha: vários nós (domínios), nenhum centro.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados CD#Data Lakehouse e Data Mesh]]
+> > > **Fonte:** P2 - Fluência de Dados CD:1212 e 1216 (tabela DW × Data Mart × Data Lake × Data Mesh)
+>
+> > [!question]- 24/11 18:05 · Fluência de Dados CD · Treino de Data Warehouse e Data Mart pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — DW é schema-on-write; Data Lake é schema-on-read
+> > Comparando DW, Data Lake e Data Lakehouse, é correto afirmar:
+> >
+> > (A) o Data Lake oferece transações ACID, e o Lakehouse, não.
+> > (B) o Lakehouse aceita só dados estruturados, como o DW.
+> > (C) <mark style="background:#affad1">o Lakehouse aceita todos os tipos de dado e tem transações ACID, como o DW.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">o DW define o esquema na leitura, e o Data Lake, na escrita.</mark>
+> > (E) o Lakehouse tem governança baixa e custo alto.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O ==DW== modela antes de guardar: ==schema-on-write== (dado tratado pelo ETL antes da carga). O ==Data Lake== guarda bruto e só estrutura na hora de usar: ==schema-on-read==. A D inverteu os dois. A certa é a C: o ==Lakehouse== aceita todos os tipos de dado (como o lake) e tem ==transações ACID== (como o DW).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | DW | Data Lake | Lakehouse |
+> > > | --- | --- | --- | --- |
+> > > | Esquema | na escrita (write) | na leitura (read) | na leitura ou na escrita |
+> > > | Tipos de dado | estruturados | todos | todos |
+> > > | ACID | sim | não | sim |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC inverte write/read entre DW e lake; na P4 você acertou a mesma ideia no caso da SEFAZ-GO, aqui caiu na troca direta.
+> >
+> > > [!tip] 💡 Macete
+> > > DW = Warehouse = Write (modela antes). Lake = Leitura.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados CD#Data Lake]]
+> > > **Fonte:** P2 - Fluência de Dados CD:1165 e tabela DW × Lake × Lakehouse (1199-1207)
+
 ### 18/11
 
 > [!calendar]- 📅 18/11/2026 (1 dúvida · clique para expandir)

@@ -11,6 +11,9 @@ tags:
 ---
 
 ## 🎯 Mapeamento de Pontos Cegos
+> [!example]- 🗺️ Mapa mental: Substituição tributária: meus erros e dúvidas (24/11)
+> ![[Mapa de erros - Substituição tributária (24-11).excalidraw|700]]
+
 > [!example]- 🗺️ Mapa mental: Erros e chutes do S5 de 18/11 (foco em ST)
 > ![[Mapa de erros - ST e slot S5 (18-11).excalidraw]]
 
@@ -41,7 +44,7 @@ tags:
 
 ### 24/11
 
-> [!calendar]- 📅 24/11/2026 (1 dúvida · clique para expandir)
+> [!calendar]- 📅 24/11/2026 (11 dúvidas · clique para expandir)
 > > [!question]- 24/11 07:06 · LTE RS · Treino de transação (Lei 6.537/73) pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — 20% é de quem não embarga a execução; desistir do recurso dá 30% (reincidente)
 > > LTE-RS · Transação na Lei 6.537/73. Sobre a redução da multa, assinale a alternativa INCORRETA:
 > >
@@ -71,6 +74,303 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Tributária Estadual (RS)#- Demais formas de extinção do crédito tributário: dação em pagamento e transação]]
 > > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9409, 9410 e 9424 · Lei 6.537/73, arts. 131 e 132 (p. 38-39)
+>
+> > [!question]- 24/11 09:44 · Legislação Tributária Estadual (RS) · Treino de apuração do ICMS pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — saldo credor vai para o período seguinte
+> > Pela LC 87/96, se no período de apuração os créditos superarem os débitos, a diferença:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">é restituída em dinheiro em até 90 dias.</mark>
+> > (B) <mark style="background:#affad1">é transportada para o período seguinte.</mark>
+> > (C) extingue-se ao fim do exercício.
+> > (D) só pode ser transferida a outro contribuinte.
+> > (E) deve ser estornada no mesmo período.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Na apuração, crédito e débito se compensam no período; o que sobra de crédito ==vira saldo credor e vai para o período seguinte==, não volta em dinheiro. **(A)** mistura com os <span class="g-num">90 dias</span> do pedido de restituição da ST (art. 10, §1º), que é outra coisa.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Resultado do período | Destino |
+> > > | --- | --- |
+> > > | créditos = débitos | liquidados por compensação |
+> > > | débitos > créditos | diferença paga no prazo fixado pelo Estado |
+> > > | créditos > débitos | diferença transportada para o período seguinte |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Contaminação pela ST: os 90 dias são do pedido de restituição, não do saldo credor.
+> >
+> > > [!quote]- 📜 Texto literal — art. 24, LC 87/96
+> > > III - se o montante dos créditos superar os dos débitos, a diferença será transportada para o período seguinte.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#Apuração, período, compensação e prazos de recolhimento]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5722` · PDF (LC 87/96, art. 24, p. 16)
+>
+> > [!question]- 24/11 09:44 · Legislação Tributária Estadual (RS) · Treino de local da prestação de transporte pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — local do transporte é onde a prestação começa
+> > Uma transportadora de Caxias do Sul é contratada por uma indústria de Pelotas para levar carga de Porto Alegre a Florianópolis (SC). Sobre o ICMS dessa prestação, assinale a **correta**.
+> >
+> > (A) O fato gerador ocorre na entrega da carga em SC, e o local da prestação é SC.
+> > (B) O fato gerador ocorre na contratação do frete, e o local é o estabelecimento do tomador, em Pelotas.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">O fato gerador ocorre no início da prestação, e o local é onde ela termina (SC).</mark>
+> > (D) <mark style="background:#affad1">O fato gerador ocorre no início da prestação, e o local é onde ela começa (Porto Alegre, RS).</mark>
+> > (E) O fato gerador ocorre na entrega em SC, e o local é onde a prestação começa (RS).
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > No transporte, ==momento e local andam juntos: os dois ficam no início da prestação==. O fato gerador ocorre no início, e o local da prestação (que define o Estado que cobra) é ==onde a prestação tem início==, aqui Porto Alegre. **(C)** acertou o momento e mandou o local para o destino.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Transporte | Regra |
+> > > | --- | --- |
+> > > | momento do FG | início da prestação |
+> > > | local da prestação | onde ela tem início |
+> > > | transportador irregular | onde ele se encontre |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência: o local do transporte já caiu como caso prático em 15/11. Destino só entra no DIFAL a não contribuinte.
+> >
+> > > [!quote]- 📜 Texto literal — art. 11, II, a, LC 87/96
+> > > II - tratando-se de prestação de serviço de transporte: a) onde tenha início a prestação;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei Complementar nº 87/96]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5372` · PDF (LC 87/96, art. 11, II, a)
+>
+> > [!question]- 24/11 09:44 · Legislação Tributária Estadual (RS) · Treino de benefícios de ICMS na transição pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — benefícios caem na proporção das alíquotas, 2029 a 2032
+> > Pela LC 87/96, de 2029 a 2032 os benefícios fiscais de ICMS:
+> >
+> > (A) <mark style="background:#affad1">são reduzidos na mesma proporção da redução das alíquotas (10%, 20%, 30% e 40%).</mark>
+> > (B) ficam mantidos integralmente até a extinção do ICMS.
+> > (C) são reduzidos em 20% ao ano a partir do 12º ano do convênio.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">extinguem-se em 1º de janeiro de 2029.</mark>
+> > (E) são reduzidos conforme deliberação unânime do CONFAZ.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Em 2029 começa uma ==descida gradual==, não um corte: as alíquotas caem <span class="g-num">10%, 20%, 30% e 40%</span> de 2029 a 2032, e os benefícios ==caem na mesma proporção==. **(D)** transforma o início da redução em extinção. O ICMS só sai de cena em 2033.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > 2029 é o começo da redução, não o fim do benefício.
+> >
+> > > [!quote]- 📜 Texto literal — art. 31-A, § 2º, LC 87/96
+> > > § 2º No período de que trata o caput, os benefícios ou os incentivos fiscais ou financeiros relativos ao imposto serão reduzidos na mesma proporção da redução das alíquotas prevista nos incisos do caput.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#Benefícios fiscais estaduais, LC 24/75, CONFAZ e guerra fiscal]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5766-5768` · PDF (LC 87/96, art. 31-A, p. 18)
+>
+> > [!question]- 24/11 09:44 · Legislação Tributária Estadual (RS) · Treino de restituição do ICMS-ST pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — crédito dos 90 dias é provisório; decisão contrária, estorna em 15 dias
+> > O substituído pediu restituição do ICMS-ST de um fato gerador presumido que não se realizou. O fisco não decidiu em 90 dias, ele se creditou e depois veio decisão contrária irrecorrível. Ele deve:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">manter o crédito, que se tornou definitivo com o decurso dos 90 dias.</mark>
+> > (B) estornar o crédito em 30 dias, sem acréscimos.
+> > (C) aguardar o lançamento de ofício.
+> > (D) estornar o crédito em 90 dias da notificação.
+> > (E) <mark style="background:#affad1">estornar o crédito em 15 dias da notificação, atualizado e com os acréscimos legais.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O silêncio de 90 dias dá um ==crédito provisório==, não definitivo. Se vier decisão contrária irrecorrível, o substituído estorna em <span class="g-prazo">15 dias</span> da notificação, ==atualizado e com os acréscimos legais==. **(A)** trata o prazo de 90 dias como se fosse homologação tácita.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência: errou este mesmo conceito em 17/11. Os 90 dias autorizam o crédito; não o tornam definitivo.
+> >
+> > > [!quote]- 📜 Texto literal — art. 10, §§ 1º e 2º, LC 87/96
+> > > § 1º Formulado o pedido de restituição e não havendo deliberação no prazo de noventa dias, o contribuinte substituído poderá se creditar, em sua escrita fiscal, do valor objeto do pedido, devidamente atualizado. § 2º [...] sobrevindo decisão contrária irrecorrível, o contribuinte substituído, no prazo de quinze dias da respectiva notificação, procederá ao estorno dos créditos lançados, também devidamente atualizados, com o pagamento dos acréscimos legais cabíveis.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#ST — base presumida, MVA, ressarcimento e restituição]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5486-5488` · PDF (LC 87/96, art. 10, p. 5-6)
+>
+> > [!question]- 24/11 09:44 · Legislação Tributária Estadual (RS) · Treino de prazo do crédito de ICMS pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — 5 anos contados da emissão do documento
+> > Pela LC 87/96, o direito de utilizar o crédito de ICMS:
+> >
+> > (A) extingue-se em 5 anos contados da entrada da mercadoria.
+> > (B) extingue-se em 2 anos contados da escrituração.
+> > (C) <mark style="background:#affad1">depende da idoneidade da documentação e extingue-se em 5 anos contados da emissão do documento.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">extingue-se em 5 anos contados do fim do exercício.</mark>
+> > (E) não se extingue enquanto houver débito a compensar.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O crédito depende de ==documento idôneo== e vale por <span class="g-prazo">5 anos</span> contados da ==data de emissão do documento==. **(D)** puxou o marco do CTN (1º dia do exercício seguinte, da decadência); aqui o relógio começa na emissão da nota.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Prazo | Marco inicial |
+> > > | --- | --- |
+> > > | uso do crédito de ICMS (LC 87) | emissão do documento |
+> > > | decadência (CTN, art. 173, I) | 1º dia do exercício seguinte |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Contaminação pelo CTN: "exercício" é marco da decadência, não do crédito de ICMS.
+> >
+> > > [!quote]- 📜 Texto literal — art. 23, parágrafo único, LC 87/96
+> > > Parágrafo único. O direito de utilizar o crédito extingue-se depois de decorridos cinco anos contados da data de emissão do documento.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#Vedações ao crédito, estorno e manutenção de crédito]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5705` · PDF (LC 87/96, art. 23, p. 15-16)
+>
+> > [!question]- 24/11 09:58 · Legislação Tributária Estadual (RS) · Treino de regimes alternativos de apuração pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — estimativa por porte ou atividade é permitida; consolidação nacional não
+> > Em substituição à apuração por período, a lei estadual pode estabelecer, **exceto**:
+> >
+> > (A) <mark style="background:#affad1">cotejo consolidado entre créditos e débitos de todos os estabelecimentos do sujeito passivo no país.</mark>
+> > (B) cotejo entre créditos e débitos por mercadoria ou serviço dentro de determinado período.
+> > (C) cotejo entre créditos e débitos por mercadoria ou serviço em cada operação.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">pagamento em parcelas periódicas por estimativa, conforme o porte ou a atividade do estabelecimento.</mark>
+> > (E) ajuste da estimativa ao fim do período, com base na escrituração regular.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A LC 87 deixa a lei estadual trocar a apuração comum por três regimes: cotejo por mercadoria no período, cotejo por mercadoria em cada operação e ==estimativa por porte ou atividade==, paga em parcelas e ajustada no fim. O que não existe é ==juntar estabelecimentos de vários Estados==: a compensação entre estabelecimentos só vale ==dentro do mesmo Estado==. **(D)** é exatamente o regime de estimativa permitido.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Pode (art. 26) | Não pode |
+> > > | --- | --- |
+> > > | cotejo por mercadoria no período | consolidar estabelecimentos de vários Estados |
+> > > | cotejo por mercadoria em cada operação | estimativa sem direito de impugnar |
+> > > | estimativa por porte ou atividade, com ajuste | dispensa de obrigação acessória por estar na estimativa |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A estimativa soa como privilégio indevido, mas está na lei; o detalhe trocado foi o "no país" no lugar de "no Estado".
+> >
+> > > [!quote]- 📜 Texto literal — art. 26, III, e art. 25, LC 87/96
+> > > III - que, em função do porte ou da atividade do estabelecimento, o imposto seja pago em parcelas periódicas e calculado por estimativa, para um determinado período, assegurado ao sujeito passivo o direito de impugná-la e instaurar processo contraditório. / Art. 25. [...] os débitos e créditos devem ser apurados em cada estabelecimento, compensando-se os saldos credores e devedores entre os estabelecimentos do mesmo sujeito passivo localizados no Estado.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#Regimes especiais e regime simplificado]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5740` e `:5726` · PDF (LC 87/96, arts. 25 e 26, p. 16-17)
+>
+> > [!question]- 24/11 09:58 · Legislação Tributária Estadual (RS) · Treino de cálculo do ICMS-ST pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — desconta o ICMS da operação própria, calculado sobre a base própria
+> > (Valores ilustrativos.) Na operação própria do substituto, a base é R$ 1.000,00 e a alíquota é de 12%. A BC-ST, já com a MVA, é de R$ 1.500,00, e a alíquota interna do destino é de 17%. O ICMS-ST a recolher é:
+> >
+> > (A) R$ 255,00.
+> > (B) <mark style="background:#affad1">R$ 135,00.</mark>
+> > (C) R$ 180,00.
+> > (D) R$ 85,00.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 75,00.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O ICMS-ST é o imposto da cadeia inteira menos o que o substituto ==já paga na própria venda==. Cadeia: 17% × 1.500 = 255. Operação própria: ==12% × 1.000 (a base própria)== = 120. ST = 255 − 120 = <span class="g-num">135</span>. **(E)** aplicou os 12% sobre a BC-ST (12% × 1.500 = 180) e descontou 180, um imposto que ninguém pagou.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Parcela | Alíquota | Base | Valor |
+> > > | --- | --- | --- | --- |
+> > > | ICMS da cadeia | interna do destino (17%) | BC-ST (1.500) | 255 |
+> > > | ICMS próprio | da operação própria (12%) | BC própria (1.000) | 120 |
+> > > | ICMS-ST | — | — | 135 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência: errou este conceito em 17/11. Cada alíquota vai com a sua base; a base da ST não serve para o ICMS próprio.
+> >
+> > > [!quote]- 📜 Texto literal — art. 8º, § 5º, LC 87/96
+> > > § 5º O imposto a ser pago por substituição tributária [...] corresponderá à diferença entre o valor resultante da aplicação da alíquota prevista para as operações ou prestações internas do Estado de destino sobre a respectiva base de cálculo e o valor do imposto devido pela operação ou prestação própria do substituto.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#ST — base presumida, MVA, ressarcimento e restituição]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5473` e `:5477` (fórmula) · PDF (LC 87/96, art. 8º, p. 4-5)
+>
+> > [!question]- 24/11 10:06 · Legislação Tributária Estadual (RS) · Treino de prazos de fruição da LC 160 pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — quatro destinações com 15 anos; demais casos, 1 ano
+> > Benefícios reinstituídos pela LC 160/17 podem ser fruídos, no máximo, até:
+> >
+> > (A) 1 ano, na atividade comercial; 15 anos, nos demais casos.
+> > (B) <mark style="background:#affad1">15 anos, na atividade comercial com o beneficiário como real remetente; 1 ano, nos demais casos.</mark>
+> > (C) 15 anos, em todos os casos.
+> > (D) 5 anos, na atividade comercial; 1 ano, nos demais casos.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">15 anos, na atividade comercial; 5 anos, nos demais casos.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A régua tem só dois degraus: ==15 anos== para as quatro destinações listadas (fomento agropecuário, industrial e de infraestrutura; porto e aeroporto ligados ao comércio internacional; comércio com o beneficiário como real remetente; interestaduais com agro in natura) e ==1 ano para os demais==. **(E)** inventou um degrau intermediário de <span class="g-num">5 anos</span>.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Destinação | Prazo máximo |
+> > > | --- | --- |
+> > > | fomento agro/industrial, infraestrutura, templos e entidades beneficentes | 15 anos |
+> > > | porto e aeroporto ligados ao comércio internacional | 15 anos |
+> > > | comércio (beneficiário = real remetente) | 15 anos |
+> > > | interestaduais com agro e extrativo in natura | 15 anos |
+> > > | demais casos | 1 ano |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Não existe prazo de 5 anos: é 15 ou 1.
+> >
+> > > [!quote]- 📜 Texto literal — art. 3º, § 2º, V, LC 160/2017
+> > > V - 31 de dezembro do primeiro ano posterior à produção de efeitos do respectivo convênio, quanto aos demais.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#Lei Complementar nº 160/17]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5094-5096` e tabela `:5105` · PDF (LC 160/2017, art. 3º, § 2º, p. 5)
+>
+> > [!question]- 24/11 11:01 · Legislação Tributária Estadual (RS) · Treino de bases alternativas da ST pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — preço usual a consumidor final pode substituir o somatório; sugerido pelo fabricante é faculdade da lei
+> > Sobre a base de cálculo da ST nas operações subsequentes, assinale a **incorreta**.
+> >
+> > (A) Se o preço final a consumidor for fixado por órgão público competente, a base é esse preço.
+> > (B) Existindo preço final sugerido pelo fabricante ou importador, a lei pode adotá-lo como base.
+> > (C) A margem de valor agregado é fixada a partir de preços usualmente praticados no mercado, pela média ponderada dos preços coletados.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">A base pode ser o preço a consumidor final usualmente praticado no mercado, em vez do somatório preço + encargos + margem.</mark>
+> > (E) <mark style="background:#affad1">Existindo preço sugerido pelo fabricante, ele é obrigatoriamente a base da ST.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A BC-ST tem ==quatro caminhos==: o somatório (preço do substituto + encargos + MVA); o ==preço usual a consumidor final no mercado==, que pode substituir o somatório; o preço fixado por órgão público, que é a base; e o preço sugerido pelo fabricante, que a lei <span class="g-cond">pode</span> adotar. **(D)** é verdadeira (§ 6º). A falsa é **(E)**: o sugerido é ==faculdade do legislador==, não obrigação.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Base da ST | Força |
+> > > | --- | --- | --- |
+> > > | regra (inciso II) | preço do substituto + encargos + MVA | regra |
+> > > | preço usual a consumidor final (§ 6º) | pode substituir o somatório | alternativa |
+> > > | preço fixado por órgão público (§ 2º) | é a base | obrigatória |
+> > > | preço sugerido pelo fabricante (§ 3º) | lei pode adotar | faculdade |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Obrigatoriamente" no preço sugerido: é "poderá a lei". E o preço usual de mercado não é invenção, está no § 6º.
+> >
+> > > [!quote]- 📜 Texto literal — art. 8º, §§ 2º, 3º e 6º, LC 87/96
+> > > § 2º Tratando-se de mercadoria ou serviço cujo preço final a consumidor, único ou máximo, seja fixado por órgão público competente, a base de cálculo do imposto, para fins de substituição tributária, é o referido preço por ele estabelecido. § 3º Existindo preço final a consumidor sugerido pelo fabricante ou importador, poderá a lei estabelecer como base de cálculo este preço. [...] § 6º Em substituição ao disposto no inciso II do caput, a base de cálculo em relação às operações ou prestações subsequentes poderá ser o preço a consumidor final usualmente praticado no mercado considerado [...]
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#ST — base presumida, MVA, ressarcimento e restituição]]
+> > > **Fonte:**  `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5489` (§ 6º; §§ 2º e 3º não estão na nota) · pdf-md LC87_Kandir:149-151 e 155 (LC 87/96, art. 8º, p. 5)
+>
+> > [!question]- 24/11 11:46 · Legislação Tributária Estadual (RS) · Treino de restituição do ICMS-ST pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — quem pede a restituição é o substituído, não o substituto
+> > Uma indústria (substituta) reteve e recolheu o ICMS-ST na venda a um varejista (substituído). A mercadoria foi furtada no estoque do varejista e nunca chegou ao consumidor. Assinale a **correta**.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Quem tem direito à restituição é a indústria, que recolheu o imposto.</mark>
+> > (B) <mark style="background:#affad1">O varejista tem direito à restituição; sem decisão em 90 dias sobre o pedido, pode se creditar do valor atualizado.</mark>
+> > (C) Não há restituição, porque a ST é definitiva mesmo que o fato gerador presumido não ocorra.
+> > (D) Só haveria restituição se a mercadoria tivesse sido vendida por preço superior à base presumida.
+> > (E) O varejista pede a restituição; sem decisão em 90 dias, o crédito lançado torna-se definitivo.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Quem paga o imposto **de fato** na ST é o ==substituído==: a indústria só reteve o valor, cobrando-o no preço do varejista. Por isso a lei dá a restituição ao <span class="g-comp">contribuinte substituído</span>, e é ele quem se credita depois de 90 dias sem decisão. **(A)** olha para quem recolheu (a indústria), e não para quem suportou o imposto.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Papel | Quem é | Na restituição |
+> > > | --- | --- | --- |
+> > > | substituto | indústria: retém e recolhe | não pede |
+> > > | substituído | varejista: suporta o ICMS-ST no preço | pede, e se credita após 90 dias |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência (17/11 e 24/11): trocar substituído por substituto. Pergunte: quem pagou a conta no preço?
+> >
+> > > [!quote]- 📜 Texto literal — art. 10, caput, LC 87/96
+> > > Art. 10. É assegurado ao contribuinte substituído o direito à restituição do valor do imposto pago por força da substituição tributária, correspondente ao fato gerador presumido que não se realizar.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#ST — base presumida, MVA, ressarcimento e restituição]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5501` · pdf-md LC87_Kandir:166 (LC 87/96, art. 10, p. 5)
 
 ### 23/11
 

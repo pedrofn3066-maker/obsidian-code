@@ -1,0 +1,172 @@
+---
+materia: P1 - Penal
+tipo: gemini-resumos
+tags:
+---
+
+# 🤖 Resumos Claude: [[P1 - Penal]]
+
+## 💭 Dúvidas respondidas
+
+### 24/11
+
+> [!question]- 24/11/2026 · P1 - Penal · funcionário público por equiparação (art. 327, § 1º) (análise enxuta do lote P1 da /slot S4)
+> **Explicação do Tutor:**
+> Funcionário público penal = ==cargo, emprego ou função, ainda que transitório ou sem remuneração==.
+> Equiparados: ==paraestatal== e ==empresa contratada ou conveniada para atividade típica==.
+> O aumento de 1/3 (§ 2º) é para cargo em comissão ou direção/assessoramento; a lista não cita autarquia.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Penal#- Crimes contra a Administração Pública]] — P1 - Penal:1819-1820; CP, art. 327 (nota:1839-1843)
+
+> [!question]- 24/11/2026 · P1 - Penal · SV 24: material (art. 1º, I a IV) × formal (art. 1º, V, e art. 2º) (análise enxuta do lote P1 da /slot S4)
+> **Explicação do Tutor:**
+> SV 24 = só ==art. 1º, I a IV== (material: suprimir ou reduzir tributo).
+> ==Art. 1º, V (negar nota) e art. 2º inteiro são formais==: não esperam o lançamento.
+> Marco do material: ==decisão administrativa definitiva==, não o auto de infração.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Tipo | Natureza | Precisa de lançamento definitivo? |
+> > | --- | --- | --- |
+> > | Art. 1º, I a IV | material | sim (SV 24) |
+> > | Art. 1º, V (negar nota) | formal | não |
+> > | Art. 2º (todos) | formal | não |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Penal#Crimes dos particulares (arts. 1º e 2º da Lei 8.137 de 1990)]] — P1 - Penal:2521-2524
+
+> [!question]- 24/11/2026 · P1 - Penal · arrependimento eficaz × tentativa (quem impediu o resultado) (análise enxuta do lote P1 da /slot S4)
+> **Explicação do Tutor:**
+> Pergunte ==quem impediu a consumação==: o próprio agente → art. 15; algo alheio a ele → tentativa.
+> Ainda tinha meios e parou = ==desistência==; já esgotou os meios e agiu para evitar = ==arrependimento eficaz==.
+> Se o resultado ocorre mesmo assim, não há art. 15.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Figura | Não consumou por quê | Efeito |
+> > | --- | --- | --- |
+> > | Tentativa | circunstância alheia à vontade | pena reduzida de 1/3 a 2/3 |
+> > | Desistência voluntária | parou, ainda tinha meios | só os atos praticados |
+> > | Arrependimento eficaz | esgotou os meios e agiu para impedir | só os atos praticados |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Penal#4 - DESISTÊNCIA VOLUNTÁRIA E ARREPENDIMENTO EFICAZ]] — P1 - Penal:733-746 e 791-797; CP, arts. 14, II, e 15
+
+> [!question]- 24/11/2026 · P1 - Penal · corrupção passiva privilegiada × prevaricação (pedido de outrem × interesse pessoal) (análise enxuta do lote P1 da /slot S4)
+> **Explicação do Tutor:**
+> Servidor falha no dever sem vantagem: pergunte ==por que==.
+> ==Pedido de outrem== = 317, § 2º (privilegiada); ==interesse ou sentimento pessoal== = prevaricação; ==indulgência== com subordinado = condescendência.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Crime | Motivo |
+> > | --- | --- |
+> > | Corrupção passiva privilegiada | cede a pedido ou influência de outrem |
+> > | Prevaricação | interesse ou sentimento pessoal |
+> > | Condescendência criminosa | indulgência com subordinado |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Penal#Facilitação de contrabando, prevaricação, condescendência e advocacia administrativa (arts. 318 a 321 do CP)]] — P1 - Penal:2066-2075
+
+> [!question]- 24/11/2026 · P1 - Penal · lei excepcional × temporária; as duas têm ultra-atividade (análise enxuta do lote P1 da /slot S4)
+> **Explicação do Tutor:**
+> Art. 3º: ==excepcional OU temporária== → as duas têm ultra-atividade.
+> Temporária = ==data no texto==; excepcional = ==enquanto durar a situação anormal==.
+> O fim delas não é abolitio criminis.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Penal#Lei Excepcional ou Temporária (art. 3º do CP)]] — P1 - Penal:100-103 e 111 (art. 3º do CP)
+
+> [!question]- 24/11/2026 · P1 - Penal · resistência × desobediência; resistência qualificada se o ato não se executa (análise enxuta do lote P1 da /slot S4)
+> **Explicação do Tutor:**
+> ==Opôs-se com violência ou ameaça== = resistência; ==só não cumpriu== = desobediência; ==ofendeu== = desacato.
+> Resistência: ato não executado → ==reclusão de 1 a 3 anos==; pena da violência ==soma==; basta "ameaça".
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Penal#Crimes de particular: usurpação, resistência, desobediência e desacato (arts. 328 a 331 do CP)]] — P1 - Penal:2218-2220 e 2261
+
+> [!question]- 24/11/2026 · P1 - Penal · concurso de pessoas na Lei 8.137 exige dolo (análise enxuta do lote P1 da /slot S4)
+> **Explicação do Tutor:**
+> Art. 11 da Lei 8.137: concorre "de qualquer modo", mas ==na medida da culpabilidade==.
+> Sem ==dolo== (executor de rotina que não conhece a fraude) não responde. Vantagem econômica não é requisito.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Penal#Concurso de pessoas (art. 11 da Lei 8.137 de 1990)]] — P1 - Penal:2646-2649; FCC 2025 SEFAZ-SP Q25 (callout da nota)
+
+> [!question]- 24/11/2026 · P1 - Penal · efeitos do erro de tipo × erro de proibição (análise enxuta do lote P1 da /slot S4)
+> **Explicação do Tutor:**
+> ==Tipo== = engano sobre o fato → ==exclui o dolo== (evitável: culpa, se houver).
+> ==Proibição== = engano sobre a licitude → culpabilidade: inevitável ==isenta==, evitável ==reduz 1/6 a 1/3==.
+> Desconhecer a lei é inescusável.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Erro de tipo | Erro de proibição |
+> > | --- | --- | --- |
+> > | Atinge | dolo (fato típico) | culpabilidade |
+> > | Inevitável | exclui dolo e culpa | isenta de pena |
+> > | Evitável | pune por culpa, se previsto | reduz de 1/6 a 1/3 |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Penal#Erros de tipo e de proibição]] — P1 - Penal:816-823; CP, arts. 20 e 21
+
+> [!question]- 24/11/2026 · P1 - Penal · corrupção ativa: oferecer ou prometer (sem "dar") (análise enxuta do lote P1 da /slot S4)
+> **Explicação do Tutor:**
+> Art. 333 = ==oferecer ou prometer== (sem "dar"); consuma com a oferta.
+> Particular que ==cede à exigência== não é corruptor: o funcionário comete concussão.
+> Aumento de ==1/3== se o funcionário omite, retarda ou infringe dever.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Penal#Tráfico de influência e corrupção ativa (arts. 332 e 333 do CP)]] — P1 - Penal:1989 e 2283-2284
+
+> [!question]- 24/11/2026 · P1 - Penal · majorante de 1/3 do art. 327, § 2º: só cargo em comissão, direção ou assessoramento (análise enxuta do lote 8 da /aula)
+> **Explicação do Tutor:**
+> Art. 327: caput e § 1º dizem ==quem é funcionário== (o crime existe); o § 2º é ==aumento de 1/3 só para chefia==: cargo em comissão, direção ou assessoramento.
+> Alcança adm. direta, SEM, EP e fundação pública; a lista ==não cita autarquia==.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Penal#- Crimes contra a Administração Pública]] — P1 - Penal:1821; CP, art. 327, § 2º (nota:1843)
+
+> [!question]- 24/11/2026 · P1 - Penal · aumentos: corrupção (ativa e passiva) 1/3 × tráfico de influência metade (análise enxuta do lote 8 da /aula)
+> **Explicação do Tutor:**
+> ==Corrupção (ativa e passiva) = 1/3== se o ato é retardado, omitido ou feito contra o dever.
+> ==Tráfico de influência = metade== se insinua que a vantagem vai ao funcionário.
+> Cargo em comissão (art. 327, § 2º) também = 1/3.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Crime | Aumento | Quando |
+> > | --- | --- | --- |
+> > | Corrupção passiva | 1/3 | retarda, deixa de praticar ou infringe dever |
+> > | Corrupção ativa | 1/3 | retarda, omite ou infringe dever |
+> > | Tráfico de influência | metade | insinua que a vantagem vai ao funcionário |
+> > | Funcionário em cargo em comissão | 1/3 | art. 327, § 2º |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Penal#Concussão, excesso de exação e corrupção passiva (arts. 316 e 317 do CP)]] — P1 - Penal:1987, 2281 e 2283; CP, arts. 317, § 1º, 332, parágrafo único, e 333, parágrafo único (inbox CP, L3937, L4077, L4081)
+
+> [!question]- 24/11/2026 · P1 - Penal · cargo de chefia: aumento da TERÇA parte, não da metade (reincidente) (análise enxuta do lote 9 da /aula)
+> **Explicação do Tutor:**
+> Art. 327, § 2º: chefia (cargo em comissão, direção ou assessoramento) → pena aumentada ==da terça parte==.
+> Metade, no capítulo, ==só no tráfico de influência==.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Penal#- Crimes contra a Administração Pública]] — P1 - Penal:1821; CP, art. 327, § 2º
+
+> [!question]- 24/11/2026 · P1 - Penal · metade só no tráfico de influência; cargo em comissão é 1/3 (reincidente) (análise enxuta do lote 9 da /aula)
+> **Explicação do Tutor:**
+> ==Metade = só tráfico de influência== (insinua que a vantagem vai ao funcionário).
+> Todo o resto do grupo (corrupção ativa, passiva, chefia) = ==1/3==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Aumento | Onde |
+> > | --- | --- |
+> > | metade | só tráfico de influência (insinua que a vantagem vai ao funcionário) |
+> > | 1/3 | corrupção passiva, corrupção ativa, chefia do art. 327, § 2º |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Penal#Concussão, excesso de exação e corrupção passiva (arts. 316 e 317 do CP)]] — P1 - Penal:2281 e 1821; CP, art. 332, parágrafo único (inbox CP, L4077)
+
+> [!question]- 24/11/2026 · P1 - Penal · resistência só vira reclusão se o ato NÃO se executa (reincidente) (análise enxuta do lote 9 da /aula)
+> **Explicação do Tutor:**
+> Resistência: ==ato executado mesmo assim = simples (detenção 2 meses a 2 anos)==; ==ato não executado = reclusão 1 a 3 anos==.
+> Sempre soma a pena da violência; basta "ameaça".
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Penal#Crimes de particular: usurpação, resistência, desobediência e desacato (arts. 328 a 331 do CP)]] — P1 - Penal:2218 e 2257-2263; CP, art. 329 (inbox CP, L4047-4053)

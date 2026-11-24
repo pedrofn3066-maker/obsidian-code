@@ -38,6 +38,119 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Contabilidade Avançada e de Custos#- Dividendos e Juros sobre Capital Próprio; e]] — MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5807
 
+> [!question]- 24/11/2026 · P2 - Contabilidade Avançada e de Custos · saldo de uma conta → Razão (unidade: conta); registros do dia em ordem → Diário (unidade: lançamento) (análise enxuta do lote P2 da /slot S3)
+> **Explicação do Tutor:**
+> Razão = ==conta== (pergunta "quanto tem em Fornecedores?"); Diário = ==lançamento== (pergunta "o que aconteceu no dia 5?"). Erro reincidente: a troca das unidades.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Razão | Diário |
+> > | --- | --- | --- |
+> > | unidade de registro | conta | lançamento |
+> > | ordem | sistemático | cronológico |
+> > | serve para | saldo de cada conta | todos os fatos, dia a dia |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Livros contábeis]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:767`
+
+> [!question]- 24/11/2026 · P2 - Contabilidade Avançada e de Custos · Registro de Duplicatas é obrigatório específico (só de quem emite duplicata), auxiliar e sistemático (análise enxuta do lote P2 da /slot S3)
+> **Explicação do Tutor:**
+> Três rótulos independentes: obrigatoriedade (==comum== só o Diário), fatos (principal × auxiliar) e ordem (sistemático × cronológico). Duplicatas: ==específico== · auxiliar · sistemático.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Livro | Obrigatoriedade | Fatos | Ordem |
+> > | --- | --- | --- | --- |
+> > | Diário | obrigatório comum | principal | cronológico |
+> > | Registro de Duplicatas | obrigatório específico | auxiliar | sistemático |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Livros contábeis]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:791` e `:808`
+
+> [!question]- 24/11/2026 · P2 - Contabilidade Avançada e de Custos · incorporação de reservas ao capital não altera o PL: somar os 50 mil deu 735 em vez de 685 (análise enxuta do lote CD1 da /caderno)
+> **Explicação do Tutor:**
+> Pergunta-chave: entrou ou saiu algo do PL? ==Capitalização de reservas== = troca interna, efeito zero (nota:6857).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Evento | Efeito no PL total |
+> > | --- | --- |
+> > | lucro, integralização em dinheiro, venda de tesouraria | + |
+> > | dividendos obrigatórios, compra de tesouraria | − |
+> > | reservas, capitalização de reservas | zero |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#O que altera o PL Total vs Mutações Permutativas]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6857`
+
+> [!question]- 24/11/2026 · P2 - Contabilidade Avançada e de Custos · dividendo adicional proposto fica no PL; venda de tesouraria entra pelo valor recebido (80), não pelo ganho (35) (análise enxuta do lote CD1 da /caderno)
+> **Explicação do Tutor:**
+> Adicional proposto = ==PL até a assembleia== (nota:5808). Venda de tesouraria: entra o ==caixa todo== (custo + LVAT), nota:6853.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Item | No PL total |
+> > | --- | --- |
+> > | dividendo obrigatório | − (vai ao passivo) |
+> > | dividendo adicional proposto | zero (fica no PL) |
+> > | venda de tesouraria | + valor recebido (80) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#O que altera o PL Total vs Mutações Permutativas]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5808` e `:6853`
+
+> [!question]- 24/11/2026 · P2 - Contabilidade Avançada e de Custos · lucro ajustado soma a reversão da reserva para contingências: 250 − 12,5 + 150 = 387,5; mínimo = 193.750 (análise enxuta do lote CD2 da /caderno)
+> **Explicação do Tutor:**
+> Lucro ajustado = lucro − ==legal do ano== − ==contingência do ano== + ==reversão de contingência==. Estatuto omisso: 50% disso.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Lucro ajustado (art. 202, I) | Sinal |
+> > | --- | --- |
+> > | lucro líquido | + |
+> > | reserva legal do ano | − |
+> > | reserva para contingências do ano | − |
+> > | reversão de contingência de anos anteriores | + |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#- Dividendos e Juros sobre Capital Próprio; e]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5792` e `:5845`
+
+> [!question]- 24/11/2026 · P2 - Contabilidade Avançada e de Custos · adicional declarado antes do encerramento fica no PL (C Dividendo Adicional Proposto); só o mínimo sai para o passivo (análise enxuta do lote 6 da /aula)
+> **Explicação do Tutor:**
+> Só o ==mínimo== vira passivo. O ==adicional== declarado antes do encerramento fica no PL até a assembleia; o declarado depois nem é lançado.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Dividendo | Lançamento | PL total |
+> > | --- | --- | --- |
+> > | mínimo obrigatório | C Dividendos a Pagar (passivo) | − |
+> > | adicional declarado antes do encerramento | C Dividendo Adicional Proposto (PL) | zero |
+> > | adicional declarado depois | nenhum, só nota explicativa | zero |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#- Dividendos e Juros sobre Capital Próprio; e]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5808` e `:5810`
+
+> [!question]- 24/11/2026 · P2 - Contabilidade Avançada e de Custos · capitalização de reserva e absorção de prejuízo por reserva também não alteram o PL total (análise enxuta do lote 6 da /aula)
+> **Explicação do Tutor:**
+> Teste da ==contrapartida==: se as duas pernas do lançamento estão no PL, o total não muda.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Evento | Contrapartida | PL total |
+> > | --- | --- | --- |
+> > | capital com reserva | outra conta do PL | zero |
+> > | reversão de reserva | outra conta do PL | zero |
+> > | absorção de prejuízo por reserva | outra conta do PL | zero |
+> > | venda de tesouraria | caixa | + |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#O que altera o PL Total vs Mutações Permutativas]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6856`, `:6857` e `:6858`
+
+> [!question]- 24/11/2026 · P2 - Contabilidade Avançada e de Custos · assembleia que altera estatuto omisso não pode fixar menos de 25% do lucro líquido ajustado (análise enxuta do lote 6 da /aula)
+> **Explicação do Tutor:**
+> Omisso = ==50%==; omisso e a assembleia altera = piso de ==25%== do lucro ajustado.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Estatuto | Dividendo obrigatório |
+> > | --- | --- |
+> > | omisso | 50% do lucro ajustado |
+> > | omisso, assembleia altera | ≥ 25% do lucro ajustado |
+> > | fixa percentual | o percentual fixado |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#- Dividendos e Juros sobre Capital Próprio; e]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5799` e `:5853`
+
 ### 23/11
 
 > [!question]- 23/11/2026 · P2 - Contabilidade Avançada e de Custos · mercado principal prevalece sobre o mais vantajoso (análise enxuta do lote P2 da /slot S3)

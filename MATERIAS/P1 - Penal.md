@@ -99,7 +99,7 @@ O Código Penal disciplina no art. 3º as normas de vigência temporária ou tra
 
 - **Espécies de leis intermitentes** *(doutrina, sem lastro em lei)*:
   - **Lei temporária em sentido estrito:** Possui prazo de vigência prefixado no próprio texto normativo (termo final cronológico determinado).
-  - **Lei excepcional:** Vigora enquanto persistirem circunstâncias anormais que motivaram sua edição (como guerra, comoção intestina ou calamidade pública), perdendo a vigência quando cessada a situação fática, sem prazo prefixado em calendário.
+  - **Lei excepcional:** <mark style="background:rgba(255,0,0,0.25)">Vigora enquanto persistirem circunstâncias anormais</mark> que motivaram sua edição (como guerra, comoção intestina ou calamidade pública), perdendo a vigência quando cessada a situação fática, sem prazo prefixado em calendário.
 - **Ultra-atividade legal (art. 3º do CP):** Ambas as modalidades aplicam-se aos fatos praticados durante seu período de vigência, ainda que o processo ou o julgamento ocorram após o encerramento do prazo ou cessadas as circunstâncias determinantes. O dispositivo impede a frustração da tutela penal pelo mero retardamento da marcha processual.
 - **Autorrevogação vs *Abolitio criminis* superveniente** *(doutrina, sem lastro em lei)*: A expiração do prazo ou o restabelecimento da normalidade constitui termo resolutivo natural, subsistindo a punibilidade dos atos pretéritos. Contudo, se sobrevier ulterior lei ordinária que desaprove abstratamente a conduta (mudança de juízo de valor ético-social), ocorre autêntica *abolitio criminis*, impondo-se a retroatividade benéfica.
 
@@ -739,7 +739,7 @@ Os requisitos são os da tentativa, com uma troca (doutrina, sem lastro em lei):
 
 | | Desistência voluntária | Arrependimento eficaz |
 | --- | --- | --- |
-| Momento | Durante a execução, enquanto ainda há meios a empregar | Depois de esgotados os meios, antes da consumação |
+| Momento | Durante a execução, enquanto ainda há meios a empregar | <mark style="background:rgba(255,0,0,0.25)">Depois de esgotados os meios, antes da consumação</mark> |
 | O que o agente faz | Para: uma omissão basta | Age para evitar o resultado: uma ação é necessária |
 | Condição | A execução não é concluída | O resultado efetivamente não ocorre |
 | Consequência (art. 15) | Responde só pelos atos já praticados | Responde só pelos atos já praticados |
@@ -818,7 +818,7 @@ Os dois erros recaem em elementos diferentes do crime e produzem efeitos diferen
 | Sobre o que recai | Elemento constitutivo do tipo legal: o agente se engana sobre a realidade | A ilicitude do fato: o agente conhece a realidade, mas julga a conduta lícita |
 | Onde produz efeito | Fato típico: exclui o **dolo** | Culpabilidade: atinge a potencial consciência da ilicitude |
 | Erro inevitável | Exclui também a culpa; o fato é atípico (doutrina) | **Isenta de pena** |
-| Erro evitável | Exclui o dolo, mas permite a punição por crime culposo, se previsto em lei | A pena **poderá** ser diminuída de um sexto a um terço |
+| Erro evitável | <mark style="background:rgba(255,0,0,0.25)">Exclui o dolo, mas permite a punição por crime culposo, se previsto em lei</mark> | A pena **poderá** ser diminuída de um sexto a um terço |
 
 ⚠️ O art. 21 diz que **o desconhecimento da lei é inescusável**. Não confundir com o erro sobre a ilicitude do fato: ignorar que existe uma lei não é, por si só, erro de proibição que isente.
 
@@ -1817,8 +1817,8 @@ A prescrição penal desdobra-se em prescrição da pretensão punitiva (PPP - a
 Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em regra, **crimes próprios**: exigem que o autor seja funcionário público. O art. 327 define quem é funcionário **para fins penais**, e o conceito é mais largo que o do Direito Administrativo.
 
 - **Conceito (art. 327, caput):** <mark style="background:#fff88f">quem, embora transitoriamente ou sem remuneração, exerce cargo, emprego ou função pública</mark>.
-- **Equiparados (§ 1º):** quem exerce cargo, emprego ou função em entidade paraestatal e quem trabalha para empresa prestadora de serviço contratada ou conveniada para a execução de atividade **típica** da Administração Pública.
-- **Majorante (§ 2º):** a pena **aumenta da terça parte** quando os autores forem ocupantes de cargos em comissão ou de função de direção ou assessoramento de órgão da administração direta, sociedade de economia mista, empresa pública ou fundação instituída pelo poder público. ⚠️ A lista da lei não menciona autarquia; pela redação do texto, o dirigente de autarquia não é alcançado. Como a jurisprudência trata o ponto fica em pendência.
+- **Equiparados (§ 1º):** quem exerce cargo, emprego ou função em entidade paraestatal e quem trabalha para empresa prestadora de serviço <mark style="background:rgba(255,0,0,0.25)">contratada ou conveniada para a execução de atividade</mark> **típica** da Administração Pública.
+- **Majorante (§ 2º):** a pena **<mark style="background:rgba(255,0,0,0.25)">aumenta da terça parte</mark>** <mark style="background:rgba(255,0,0,0.25)">quando os autores forem ocupantes de cargos em comissão</mark> ou de função de direção ou assessoramento de órgão da administração direta, sociedade de economia mista, empresa pública ou fundação instituída pelo poder público. ⚠️ A lista da lei não menciona autarquia; pela redação do texto, o dirigente de autarquia não é alcançado. Como a jurisprudência trata o ponto fica em pendência.
 - **Comunicabilidade (art. 30):** como a qualidade de funcionário é elementar do crime próprio, ela se comunica ao particular que participa do crime. A doutrina exige que o particular **conheça** a condição (doutrina, sem lastro em lei).
 - **Múnus público** (tutor, curador, inventariante) não é função pública, segundo a doutrina (sem lastro em lei).
 - **Perda do cargo (art. 92, I, "a"):** efeito da condenação a pena privativa de liberdade igual ou superior a um ano nos crimes praticados com abuso de poder ou violação de dever para com a Administração. ⚠️ O § 1º do art. 92 (antes, parágrafo único) diz que os efeitos **não são automáticos** e devem ser declarados motivadamente na sentença. O § 2º, III, torna automáticos certos efeitos, mas só para crimes específicos (contra a mulher por razões da condição do sexo feminino e certos crimes do ECA), e não para os crimes funcionais. A versão anterior da nota citava a regra como parágrafo único.
@@ -1984,7 +1984,7 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 - **§ 1º (excesso de exação):** o funcionário exige **tributo ou contribuição social** que sabe ou deveria saber indevido, ou, quando devido, emprega na cobrança meio vexatório ou gravoso que a lei não autoriza. Pena de reclusão de 3 a 8 anos e multa, maior que a do caput.
 - **§ 2º:** o funcionário **desvia**, em proveito próprio ou de outrem, o que recebeu indevidamente para recolher aos cofres públicos.
 - **Art. 317, caput (corrupção passiva):** o funcionário **solicita** ou **recebe**, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em razão dela, vantagem indevida, ou **aceita promessa** de tal vantagem. Pela doutrina, solicitar e aceitar promessa são condutas formais, e receber é material; e a corrupção é **própria** quando o ato visado é contrário ao dever e **imprópria** quando é lícito (doutrina, sem lastro em lei).
-- **§ 1º:** a pena é **aumentada de um terço** se, em consequência da vantagem ou promessa, o funcionário retarda ou deixa de praticar qualquer ato de ofício ou o pratica infringindo dever funcional.
+- **§ 1º:** a pena é **<mark style="background:rgba(255,0,0,0.25)">aumentada de um terço</mark>** se, em consequência da vantagem ou promessa, o funcionário retarda ou deixa de praticar qualquer ato de ofício ou o pratica infringindo dever funcional.
 - **§ 2º (figura privilegiada):** o funcionário pratica, deixa de praticar ou retarda ato de ofício, com infração de dever funcional, **cedendo a pedido ou influência de outrem**: detenção de 3 meses a 1 ano, ou multa.
 - **Particular:** quem apenas cede à exigência do funcionário não pratica corrupção ativa; essa pressupõe oferecer ou prometer vantagem (art. 333, tratado em [[#Tráfico de influência e corrupção ativa (arts. 332 e 333 do CP)]]).
 
@@ -2071,7 +2071,7 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 
 | Crime | O servidor... | Motivo ou condição que o define | Base |
 | --- | --- | --- | --- |
-| Corrupção passiva privilegiada | Pratica, deixa de praticar ou retarda ato de ofício, com infração de dever funcional | **Cedendo a pedido ou influência de outrem** | Art. 317, § 2º |
+| Corrupção passiva privilegiada | Pratica, deixa de praticar ou retarda ato de ofício, com infração de dever funcional | **<mark style="background:rgba(255,0,0,0.25)">Cedendo a pedido ou influência de outrem</mark>** | Art. 317, § 2º |
 | Prevaricação | Retarda, deixa de praticar ou pratica contra disposição expressa de lei | **Para satisfazer interesse ou sentimento pessoal** | Art. 319 |
 | Condescendência criminosa | Deixa de responsabilizar subordinado ou de levar o fato à autoridade | **Por indulgência** | Art. 320 |
 
@@ -2215,7 +2215,7 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 - [ ] status [dom:: 1] [peso:: 2]
 
 - **Art. 328 (usurpação de função pública):** usurpar o exercício de função pública (detenção de 3 meses a 2 anos e multa). O **parágrafo único** eleva a pena (reclusão de 2 a 5 anos e multa) **se do fato o agente aufere vantagem**. Pela doutrina, exige-se a prática de ato da função usurpada; o que o separa do art. 324 é o vínculo: no 324 o agente exerce função pública que lhe cabe, antes de cumprir as exigências ou depois de saber da exoneração; no 328, usurpa função que não lhe cabe (doutrina, sem lastro em lei).
-- **Art. 329 (resistência):** opor-se à execução de **ato legal**, mediante **violência ou ameaça** a funcionário competente para executá-lo ou a quem lhe esteja prestando auxílio (detenção de 2 meses a 2 anos). O **§ 1º** eleva a pena (reclusão de 1 a 3 anos) se o ato, em razão da resistência, não se executa. O **§ 2º** manda aplicar as penas "sem prejuízo das correspondentes à violência", isto é, soma-se a pena da violência. ⚠️ O tipo diz **"ameaça"**, não "grave ameaça".
+- **Art. 329 (resistência):** opor-se à execução de **ato legal**, mediante **violência ou ameaça** a funcionário competente para executá-lo ou a quem lhe esteja prestando auxílio (detenção de 2 meses a 2 anos). O **§ 1º** eleva a pena (reclusão de 1 a 3 anos) <mark style="background:rgba(255,0,0,0.25)">se o ato, em razão da resistência, não se executa</mark>. O **§ 2º** manda aplicar as penas "sem prejuízo das correspondentes à violência", isto é, soma-se a pena da violência. ⚠️ O tipo diz **"ameaça"**, não "grave ameaça".
 - **Art. 330 (desobediência):** desobedecer a **ordem legal** de funcionário público (detenção de 15 dias a 6 meses e multa). A doutrina o trata como crime formal, e a forma omissiva não admite tentativa (doutrina, sem lastro em lei).
 - **Art. 331 (desacato):** desacatar funcionário público **no exercício da função ou em razão dela** (detenção de 6 meses a 2 anos, ou multa). Pela doutrina, basta que a ofensa seja em razão da função, ainda que fora do expediente, e exige-se a presença do funcionário; a ofensa feita no mesmo contexto da resistência é absorvida por ela; contra vários funcionários no mesmo contexto prevalece o crime único (doutrina, sem lastro em lei).
 
@@ -2258,7 +2258,7 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 >
 > Pena - detenção, de dois meses a dois anos.
 >
-> § 1º - Se o ato, em razão da resistência, não se executa:
+> § 1º - <mark style="background:rgba(255,0,0,0.25)">Se o ato, em razão da resistência, não se executa</mark>:
 >
 > Pena - reclusão, de um a três anos.
 >
@@ -2278,10 +2278,10 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 ### Tráfico de influência e corrupção ativa (arts. 332 e 333 do CP)
 - [ ] status [dom:: 1] [peso:: 2]
 
-- **Art. 332 (tráfico de influência):** solicitar, exigir, cobrar ou obter, para si ou para outrem, vantagem ou promessa de vantagem, <mark style="background:#fff88f">a pretexto de influir</mark> em ato praticado por funcionário público no exercício da função. O parágrafo único aumenta a pena **da metade** se o agente alega ou insinua que a vantagem também se destina ao funcionário. Pela doutrina, o agente vende uma influência que não tem ou não pretende usar, e quem paga é vítima; é crime comum (qualquer pessoa pratica), tipo misto alternativo, com "obter" material e os demais verbos formais (doutrina, sem lastro em lei).
+- **Art. 332 (tráfico de influência):** solicitar, exigir, cobrar ou obter, para si ou para outrem, vantagem ou promessa de vantagem, <mark style="background:#fff88f">a pretexto de influir</mark> em ato praticado por funcionário público no exercício da função. O parágrafo único aumenta a pena **da metade** <mark style="background:rgba(255,0,0,0.25)">se o agente alega ou insinua que a vantagem também se destina ao funcionário</mark>. Pela doutrina, o agente vende uma influência que não tem ou não pretende usar, e quem paga é vítima; é crime comum (qualquer pessoa pratica), tipo misto alternativo, com "obter" material e os demais verbos formais (doutrina, sem lastro em lei).
 - ⚠️ Se o alvo da suposta influência é juiz, jurado, órgão do Ministério Público, funcionário de justiça, perito, tradutor, intérprete ou testemunha, o crime é o do **art. 357** (exploração de prestígio). Se a influência é real e o agente de fato corrompe o servidor, a doutrina vê corrupção ativa (doutrina, sem lastro em lei).
 - **Art. 333 (corrupção ativa):** <mark style="background:#fff88f">oferecer ou prometer</mark> vantagem indevida a funcionário público, **para determiná-lo** a praticar, omitir ou retardar ato de ofício. O parágrafo único aumenta a pena **de um terço** se, em razão da vantagem ou promessa, o funcionário retarda ou omite ato de ofício, ou o pratica infringindo dever funcional.
-- ⚠️ O art. 333 **não traz o verbo "dar"**: só "oferecer ou prometer". Os arts. 337-B e 343 trazem "dar", como se vê no texto literal de cada um.
+- ⚠️ O art. 333 **<mark style="background:rgba(255,0,0,0.25)">não traz o verbo "dar"</mark>**: só "oferecer ou prometer". Os arts. 337-B e 343 trazem "dar", como se vê no texto literal de cada um.
 - **Doutrina sobre o art. 333** (sem lastro em lei): é crime formal e consuma-se com a oferta ou a promessa, ainda que o funcionário recuse; admite tentativa na forma escrita; não se pune a corrupção **subsequente**, o "agrado" depois do ato já praticado; a ativa e a passiva não são necessariamente bilaterais; o pedido de favor sem oferta de vantagem não é corrupção ativa.
 - **Formas especiais:** o **art. 337-B** pune quem promete, oferece ou **dá** vantagem indevida a funcionário público estrangeiro em transação comercial internacional (reclusão de 1 a 8 anos e multa); o **art. 343** pune quem **dá**, oferece ou promete vantagem a testemunha, perito, contador, tradutor ou intérprete, para falsa afirmação, negativa ou silêncio sobre a verdade (reclusão de 3 a 4 anos e multa).
 
@@ -2519,7 +2519,7 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 - [ ] status [dom:: 1] [peso:: 2] [prova:: 2]
 
 - **Art. 1º (crimes materiais, salvo inciso V):** <mark style="background:#fff88f">suprimir ou reduzir tributo, ou contribuição social e qualquer acessório</mark>, mediante conduta prevista nos incisos I a V → reclusão de 2 a 5 anos, e multa. Parágrafo único: a falta de atendimento de exigência da autoridade, no prazo de 10 dias (conversível em horas pela complexidade), caracteriza a infração do inciso V.
-- ⚠️ <mark style="background:#fff88f">Súmula Vinculante 24 do STF</mark>: "Não se tipifica crime material contra a ordem tributária, previsto no art. 1º, incisos I a IV, da Lei nº 8.137/90, antes do lançamento definitivo do tributo." A tipificação depende do encerramento do processo administrativo fiscal com decisão definitiva. É a mesma lógica da SV 24 que o Tema 1166 estendeu ao art. 168-A. O inciso V (negar nota fiscal) e todos os incisos do art. 2º são crimes formais e independem de lançamento definitivo.
+- ⚠️ <mark style="background:#fff88f">Súmula Vinculante 24 do STF</mark>: "Não se tipifica crime material contra a ordem tributária, previsto no art. 1º, incisos I a IV, da Lei nº 8.137/90, antes do lançamento definitivo do tributo." A tipificação depende do encerramento do processo administrativo fiscal com decisão definitiva. É a mesma lógica da SV 24 que o Tema 1166 estendeu ao art. 168-A. O inciso V (negar nota fiscal) e <mark style="background:rgba(255,0,0,0.25)">todos os incisos do art. 2º são crimes formais</mark> e independem de lançamento definitivo.
 - **Art. 2º (crimes formais):** condutas da mesma natureza com pena de detenção de 6 meses a 2 anos, e multa: I - prestar declaração falsa ou omitir rendas/bens para eximir-se de tributo; II - deixar de recolher tributo descontado ou cobrado na qualidade de sujeito passivo; III - exigir/receber percentagem sobre incentivo fiscal; IV - aplicar incentivo fiscal em desacordo; V - utilizar/divulgar programa com contabilidade paralela ("caixa dois").
 - **Causas de aumento de pena (art. 12):** as penas dos arts. 1º e 2º podem ser aumentadas de **1/3 (um terço) até a metade** se o crime: I - ocasionar grave dano à coletividade; II - for cometido por servidor público no exercício de suas funções; III - for praticado em serviços ou comércio de bens essenciais à vida ou à saúde; IV - envolver bens alcançados pelas imunidades do art. 150, VI, da CF (inciso IV incluído pela LC 224/2025). Embora a rubrica da lei use o termo "agravar", a doutrina o trata como causa especial de aumento em razão da fração prevista (doutrina, sem lastro em lei).
 - Classificação (doutrina, sem lastro em lei): os crimes do art. 1º, I a IV, são materiais (exigem o resultado naturalístico supressão/redução) e admitem tentativa; o art. 1º, V, e os do art. 2º são formais (consumam-se com a própria conduta).
@@ -2646,7 +2646,7 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 
 - **Art. 11:** quem, de qualquer modo, inclusive por meio de pessoa jurídica, concorre para os crimes definidos na lei incide nas penas a estes cominadas, <mark style="background:#fff88f">na medida de sua culpabilidade</mark>.
 - **Parágrafo único:** quando a venda ao consumidor for efetuada por sistema de entrega ao consumo ou por intermédio de outro em que o preço ao consumidor é estabelecido ou sugerido pelo fabricante ou concedente, o ato por este praticado **não alcança o distribuidor ou revendedor**.
-- <mark style="background:#fff88f">Imputação subjetiva e exigência de dolo</mark> (doutrina, sem lastro em lei): para a responsabilização em concurso de pessoas é indispensável a comprovação do **dolo** (consciência e vontade de fraudar o Fisco ou colaborar na supressão). Não responde quem atua como mero executor de ordens rotineiras sem conhecimento da fraude (ausência de dolo). A obtenção de vantagem econômica direta não é requisito de tipicidade para a coautoria ou participação.
+- <mark style="background:#fff88f">Imputação subjetiva e exigência de dolo</mark> (doutrina, sem lastro em lei): para a responsabilização em concurso de pessoas é indispensável a comprovação do **dolo** (consciência e vontade de fraudar o Fisco ou colaborar na supressão). <mark style="background:rgba(255,0,0,0.25)">Não responde quem atua como mero executor de ordens rotineiras sem conhecimento da fraude</mark> (ausência de dolo). A obtenção de vantagem econômica direta não é requisito de tipicidade para a coautoria ou participação.
 
 > [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q25 (gab. A · oficial)
 > **Diagnóstico:** auditor fiscal constata omissão fraudulenta determinada por administrador e executada por contador com contabilidade paralela, enquanto funcionário operacional apenas arquivava documentos sem conhecer o conteúdo. O gabarito fixa que respondem apenas o administrador e o contador que agiram dolosamente, excluindo o funcionário operacional por ausência de dolo.

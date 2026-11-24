@@ -34,7 +34,7 @@ tags:
 
 ### 24/11
 
-> [!calendar]- 📅 24/11/2026 (2 dúvidas · clique para expandir)
+> [!calendar]- 📅 24/11/2026 (10 dúvidas · clique para expandir)
 > > [!question]- 24/11 09:20 · Contabilidade Avançada · Treino de MEP (reflexo do ORA) pela /revisao (estilo FCC, item ilustrativo, sem lastro de prova) — ORA reflexo aumenta ou reduz o investimento contra o PL; não é baixa como dividendo (reincidente)
 > > Contabilidade Avançada · MEP. Os outros resultados abrangentes reconhecidos pela investida refletem-se nas demonstrações individuais da investidora:
 > >
@@ -90,6 +90,237 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#- Dividendos e Juros sobre Capital Próprio; e]]
 > > > **Fonte:** MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5807
+>
+> > [!question]- 24/11 10:26 · Contabilidade Avançada e de Custos · Treino de Razão × Diário pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — saldo de uma conta → Razão (unidade: conta); registros do dia em ordem → Diário (unidade: lançamento)
+> > No fim do mês, o contador precisa do saldo da conta Fornecedores e depois quer conferir, na ordem em que aconteceram, todos os registros de 05/03. Ele consulta, nessa ordem:
+> >
+> > (A) <mark style="background:#affad1">o Razão, cuja unidade de registro é a conta, e o Diário, cuja unidade é o lançamento.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">o Diário, cuja unidade é a conta, e o Razão, cuja unidade é o lançamento.</mark>
+> > (C) o Razão, que é cronológico, e o Diário, que é sistemático.
+> > (D) o Caixa, livro principal, e o Razão, livro cronológico.
+> > (E) o Diário nas duas consultas, porque só ele é livro principal.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Saldo de **uma conta** se lê no ==Razão==, que se organiza **por conta** (sistemático); os registros do dia, em ordem, estão no ==Diário==, que se organiza **por lançamento** (cronológico). **(B)** inverte as duas unidades de registro.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Razão | Diário |
+> > > | --- | --- | --- |
+> > > | unidade de registro | conta | lançamento |
+> > > | ordem | sistemático | cronológico |
+> > > | serve para | saldo de cada conta | todos os fatos, dia a dia |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar a unidade de registro: o Razão é por conta, o Diário por lançamento (reincidente: 29/10 e 24/11).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Livros contábeis]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:767`
+>
+> > [!question]- 24/11 10:26 · Contabilidade Avançada e de Custos · Treino de classificação dos livros pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — Registro de Duplicatas é obrigatório específico (só de quem emite duplicata), auxiliar e sistemático
+> > O livro Registro de Duplicatas é classificado como:
+> >
+> > (A) obrigatório comum, principal e cronológico.
+> > (B) facultativo, principal e sistemático.
+> > (C) facultativo, auxiliar e cronológico.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">obrigatório comum, auxiliar e sistemático.</mark>
+> > (E) <mark style="background:#affad1">obrigatório específico, auxiliar e sistemático.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O Registro de Duplicatas é ==obrigatório **específico**==: só o exige quem vende a prazo emitindo duplicata. **Obrigatório comum**, de todas as empresas, hoje é só o ==Diário==. **(D)** acerta auxiliar e sistemático, mas troca específico por comum.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Livro | Obrigatoriedade | Fatos | Ordem |
+> > > | --- | --- | --- | --- |
+> > > | Diário | obrigatório comum | principal | cronológico |
+> > > | Registro de Duplicatas | obrigatório específico | auxiliar | sistemático |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Obrigatório comum é só o Diário; o resto que é obrigatório depende da atividade (específico).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Livros contábeis]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:791` e `:808`
+>
+> > [!question]- 24/11 11:18 · Contabilidade Avançada e de Custos · Treino de PL final na DMPL pela /caderno (estilo FCC, item ilustrativo, sem lastro de prova) — incorporação de reservas ao capital não altera o PL: somar os 50 mil deu 735 em vez de 685
+> > PL inicial de R$ 400.000. Eventos do ano: lucro de 200.000; incorporação de reservas ao capital, 50.000; integralização em dinheiro, 80.000; destinações do lucro a reservas, 65.000; dividendos obrigatórios, 40.000; compra de ações em tesouraria, 15.000; venda de ações em tesouraria, 60.000. O PL final é de:
+> >
+> > (A) 725.000
+> > (B) 620.000
+> > (C) <mark style="background:#affad1">685.000</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">735.000</mark>
+> > (E) 595.000
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Só entra o que vem de fora do PL ou sai dele: 400 + 200 (lucro) + 80 (dinheiro) − 40 (dividendos) − 15 (compra de tesouraria) + 60 (venda de tesouraria) = ==685 mil==. A ==incorporação de reservas ao capital== só troca o valor de conta. **(D)** = 685 + 50: somou a capitalização.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Evento | Efeito no PL total |
+> > > | --- | --- |
+> > > | lucro, integralização em dinheiro, venda de tesouraria | + |
+> > > | dividendos obrigatórios, compra de tesouraria | − |
+> > > | reservas, capitalização de reservas | zero |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Aumento de capital com reservas parece aumento de capital, mas é permutativo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#O que altera o PL Total vs Mutações Permutativas]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6857`
+>
+> > [!question]- 24/11 11:18 · Contabilidade Avançada e de Custos · Treino de aumento do PL na DMPL pela /caderno (estilo FCC, item ilustrativo, sem lastro de prova) — dividendo adicional proposto fica no PL; venda de tesouraria entra pelo valor recebido (80), não pelo ganho (35)
+> > Lucro 320.000; aumento de capital 120.000 (50.000 com reservas de lucros, 70.000 em dinheiro); reservas legal, estatutária e para expansão; dividendos obrigatórios 75.000 e adicionais propostos 97.000; venda por 80.000 de ações em tesouraria compradas por 45.000. O aumento do PL foi de:
+> >
+> > (A) <mark style="background:#affad1">395.000</mark>
+> > (B) 298.000
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">253.000</mark>
+> > (D) 445.000
+> > (E) 400.000
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > 320 + 70 − 75 + 80 = ==395 mil==. Dois pontos: (1) o ==dividendo adicional proposto== fica no **PL** até a assembleia; só o obrigatório vai ao passivo. (2) A ==venda de ações em tesouraria== aumenta o PL pelo **valor recebido** (custo volta + ganho na reserva LVAT), não só pelo ganho. **(C)** 253 = 320 + 70 − 75 − 97 + 35: errou os dois.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Item | No PL total |
+> > > | --- | --- |
+> > > | dividendo obrigatório | − (vai ao passivo) |
+> > > | dividendo adicional proposto | zero (fica no PL) |
+> > > | venda de tesouraria | + valor recebido (80) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Tratar o adicional proposto como saída e contar só o ganho da venda de tesouraria.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#O que altera o PL Total vs Mutações Permutativas]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5808` e `:6853`
+>
+> > [!question]- 24/11 11:42 · Contabilidade Avançada e de Custos · Treino de dividendo mínimo com estatuto omisso pela /caderno (estilo FCC, item ilustrativo, sem lastro de prova) — lucro ajustado soma a reversão da reserva para contingências: 250 − 12,5 + 150 = 387,5; mínimo = 193.750
+> > PL de 1.287.600 (com reserva de contingência de 150.000). Emissão de 1.000 ações (nominal 200, a 220); reversão total da contingência; lucro de 250.000 (5% reserva legal, 15% expansão); dividendo mínimo com estatuto omisso e o resto de lucros acumulados proposto como adicional. O PL final é de:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">1.638.850</mark>
+> > (B) 1.407.600
+> > (C) 1.567.600
+> > (D) <mark style="background:#affad1">1.563.850</mark>
+> > (E) 1.543.850
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Estatuto omisso: ==metade do lucro líquido ajustado==, que **desconta** a reserva legal e a contingência constituídas no ano e **soma** a ==reversão da reserva para contingências== de anos anteriores. Ajustado = 250 − 12,5 + 150 = 387,5; mínimo = 193.750. PL = 1.287.600 + 220.000 + 250.000 − 193.750 = **1.563.850**. **(A)** = mínimo sem a reversão (118.750).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Lucro ajustado (art. 202, I) | Sinal |
+> > > | --- | --- |
+> > > | lucro líquido | + |
+> > > | reserva legal do ano | − |
+> > > | reserva para contingências do ano | − |
+> > > | reversão de contingência de anos anteriores | + |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Esquecer de somar a reversão da contingência ao lucro ajustado.
+> >
+> > > [!quote]- 📜 Texto literal — art. 202, I, Lei 6.404/76
+> > > I - metade do lucro líquido do exercício diminuído ou acrescido dos seguintes valores: a) importância destinada à constituição da reserva legal (art. 193); e b) importância destinada à formação da reserva para contingências (art. 195) e reversão da mesma reserva formada em exercícios anteriores;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Dividendos e Juros sobre Capital Próprio; e]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5792` e `:5845`
+>
+> > [!question]- 24/11 12:07 · Contabilidade Avançada e de Custos · Treino de dividendo adicional proposto no PL pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — adicional declarado antes do encerramento fica no PL (C Dividendo Adicional Proposto); só o mínimo sai para o passivo
+> > PL de 600.000 (com contingência antiga de 40.000). Lucro 200.000; reserva legal 10.000; nova contingência 30.000; reversão da antiga; dividendo mínimo (estatuto omisso); adicional de 20.000 declarado antes do encerramento. PL final:
+> >
+> > (A) 720.000
+> > (B) 685.000
+> > (C) <mark style="background:#affad1">700.000</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">680.000</mark>
+> > (E) 600.000
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Ajustado = 200 − 10 − 30 + 40 = 200; mínimo = 100 (sai para o passivo). O ==adicional declarado antes do encerramento== é D Lucros Acumulados / C ==Dividendo Adicional Proposto (PL)==: troca de conta dentro do PL. PL = 600 + 200 − 100 = **700**. **(D)** 680 tirou os 20 do adicional. O mínimo você acertou.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Dividendo | Lançamento | PL total |
+> > > | --- | --- | --- |
+> > > | mínimo obrigatório | C Dividendos a Pagar (passivo) | − |
+> > > | adicional declarado antes do encerramento | C Dividendo Adicional Proposto (PL) | zero |
+> > > | adicional declarado depois | nenhum, só nota explicativa | zero |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Declarado" parece dívida; antes da assembleia o adicional ainda é PL. Reincidente (CD1 de hoje).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Dividendos e Juros sobre Capital Próprio; e]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5808` e `:5810`
+>
+> > [!question]- 24/11 12:07 · Contabilidade Avançada e de Custos · Treino de mutações permutativas do PL pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — capitalização de reserva e absorção de prejuízo por reserva também não alteram o PL total
+> > Não alteram o PL total: I aumento de capital com reserva de lucros; II reversão de contingência para lucros acumulados; III adicional declarado depois do encerramento; IV venda de tesouraria acima do custo; V absorção de prejuízo por reserva de lucros.
+> >
+> > (A) I e V, apenas.
+> > (B) I, II e V, apenas.
+> > (C) I, II, III, IV e V.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">II e III, apenas.</mark>
+> > (E) <mark style="background:#affad1">I, II, III e V, apenas.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Só a ==IV== muda o total (entra caixa). ==I== (capital ← reserva), ==II== (lucros acumulados ← reserva) e ==V== (prejuízo acumulado ← reserva) são **trocas de conta dentro do PL**; ==III== não tem lançamento. **(D)** deixou de fora I e V.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Evento | Contrapartida | PL total |
+> > > | --- | --- | --- |
+> > > | capital com reserva | outra conta do PL | zero |
+> > > | reversão de reserva | outra conta do PL | zero |
+> > > | absorção de prejuízo por reserva | outra conta do PL | zero |
+> > > | venda de tesouraria | caixa | + |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Aumento de capital" e "absorção de prejuízo" soam como movimento, mas a contrapartida é outra conta do PL. Reincidente.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#O que altera o PL Total vs Mutações Permutativas]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6856`, `:6857` e `:6858`
+>
+> > [!question]- 24/11 12:07 · Contabilidade Avançada e de Custos · Treino de dividendo obrigatório: estatuto omisso alterado pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — assembleia que altera estatuto omisso não pode fixar menos de 25% do lucro líquido ajustado
+> > O estatuto é omisso sobre o dividendo obrigatório, e a assembleia decide alterá-lo para introduzir norma sobre o assunto. O dividendo obrigatório:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">pode ser fixado em qualquer percentual, inclusive 10%, porque a assembleia é soberana.</mark>
+> > (B) <mark style="background:#affad1">não pode ser inferior a 25% do lucro líquido ajustado.</mark>
+> > (C) continua sendo, obrigatoriamente, 50% do lucro líquido ajustado.
+> > (D) pode ser de qualquer percentual, desde que nenhum acionista presente se oponha.
+> > (E) não pode ser inferior a 25% do lucro líquido, sem nenhum ajuste.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Três cenários: estatuto ==omisso== → 50% do lucro ajustado; assembleia ==altera o estatuto omisso== → piso de <span class="g-num">25%</span> do lucro **ajustado**; percentual ==fixado== no estatuto → esse percentual. **(A)** ignora o piso; **(D)** mistura com o § 3º (dividendo menor sem oposição, só em casos específicos).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Estatuto | Dividendo obrigatório |
+> > > | --- | --- |
+> > > | omisso | 50% do lucro ajustado |
+> > > | omisso, assembleia altera | ≥ 25% do lucro ajustado |
+> > > | fixa percentual | o percentual fixado |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A assembleia altera o estatuto, mas não abaixo do piso de 25%.
+> >
+> > > [!quote]- 📜 Texto literal — art. 202, § 2º, Lei 6.404/76
+> > > Quando o estatuto for omisso e a assembléia-geral deliberar alterá-lo para introduzir norma sobre a matéria, o dividendo obrigatório não poderá ser inferior a 25% (vinte e cinco por cento) do lucro líquido ajustado nos termos do inciso I deste artigo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Dividendos e Juros sobre Capital Próprio; e]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5799` e `:5853`
 
 ### 23/11
 

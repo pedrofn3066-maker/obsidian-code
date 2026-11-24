@@ -8,6 +8,39 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 24/11
+
+> [!question]- 24/11/2026 · P2 - Fluência de Dados CD · Data Mesh é descentralizado por domínios, não subconjunto do DW (análise enxuta do lote P4 da /slot S5)
+> **Explicação do Tutor:**
+> ==Data Mesh== = malha de ==domínios de negócio==, cada um dono dos seus ==produtos de dados==, governança ==federada==.
+> ==Data Mart== = pedaço do DW para um setor (KPIs). Não confundir "por setor" (Mart) com "por domínio" (Mesh): o Mart depende do DW central; o Mesh não tem centro.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Repositório | Arquitetura | Governança |
+> > | --- | --- | --- |
+> > | Data Warehouse | centralizada e estruturada | centralizada e rígida |
+> > | Data Mart | subconjunto especializado do DW | local, sob as diretrizes do DW |
+> > | Data Lake | centralizada, dados brutos | inicialmente flexível |
+> > | Data Mesh | descentralizada por domínios | federada |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Fluência de Dados CD#Data Lakehouse e Data Mesh]] — P2 - Fluência de Dados CD:1212 e 1216 (tabela DW × Data Mart × Data Lake × Data Mesh)
+
+> [!question]- 24/11/2026 · P2 - Fluência de Dados CD · DW é schema-on-write; Data Lake é schema-on-read (análise enxuta do lote P5 da /slot S5)
+> **Explicação do Tutor:**
+> ==DW== = ==schema-on-write==: modela antes de guardar (ETL). ==Data Lake== = ==schema-on-read==: guarda bruto, estrutura ao ler (ELT).
+> ==Lakehouse== = todos os tipos de dado do lake + ==ACID== e governança do DW. Macete: Warehouse = Write.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | DW | Data Lake | Lakehouse |
+> > | --- | --- | --- | --- |
+> > | Esquema | na escrita (write) | na leitura (read) | na leitura ou na escrita |
+> > | Tipos de dado | estruturados | todos | todos |
+> > | ACID | sim | não | sim |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Fluência de Dados CD#Data Lake]] — P2 - Fluência de Dados CD:1165 e tabela DW × Lake × Lakehouse (1199-1207)
+
 ### 18/11
 
 > [!question]- 18/11/2026 · P2 - Fluência de Dados CD · Data Warehouse é repositório, não ferramenta de dashboard (análise enxuta do lote R1 da /revisao S1)

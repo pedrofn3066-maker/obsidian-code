@@ -24,6 +24,369 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 24/11
+
+> [!calendar]- 📅 24/11/2026 (14 dúvidas · clique para expandir)
+> > [!question]- 24/11 15:05 · Penal · Treino de crimes contra a Administração Pública pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — funcionário público por equiparação (art. 327, § 1º)
+> > Sobre o conceito de funcionário público para os efeitos penais, é correto afirmar:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Só é funcionário público quem ocupa cargo efetivo e remunerado.</mark>
+> > (B) O exercício transitório da função afasta a condição de funcionário público, que exige vínculo permanente.
+> > (C) <mark style="background:#affad1">Equipara-se a funcionário público quem trabalha para empresa prestadora de serviço contratada ou conveniada para executar atividade típica da Administração Pública.</mark>
+> > (D) A pena aumenta da metade quando o autor ocupa cargo em comissão ou função de direção em órgão da administração direta.
+> > (E) O aumento de pena para ocupantes de cargo em comissão alcança expressamente os dirigentes de autarquia.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Para o Direito Penal, ==funcionário público é conceito largo==: basta exercer cargo, emprego ou função pública, <span class="g-cond">embora transitoriamente ou sem remuneração</span>. E o § 1º ainda ==equipara== quem trabalha em entidade paraestatal e em ==empresa contratada ou conveniada para atividade típica da Administração==. A (A) exige cargo efetivo e remuneração, justamente o que o caput dispensa.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC restringe o conceito penal ao administrativo (efetivo, remunerado, permanente); o art. 327 dispensa os três.
+> >
+> > > [!quote]- 📜 Texto literal — art. 327, caput e § 1º, do CP
+> > > Art. 327 - Considera-se funcionário público, para os efeitos penais, quem, embora transitoriamente ou sem remuneração, exerce cargo, emprego ou função pública. § 1º - Equipara-se a funcionário público quem exerce cargo, emprego ou função em entidade paraestatal, e quem trabalha para empresa prestadora de serviço contratada ou conveniada para a execução de atividade típica da Administração Pública.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Penal#- Crimes contra a Administração Pública]]
+> > > **Fonte:** P1 - Penal:1819-1820; CP, art. 327 (nota:1839-1843)
+>
+> > [!question]- 24/11 15:05 · Penal · Treino de crimes contra a ordem tributária pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — SV 24: material (art. 1º, I a IV) × formal (art. 1º, V, e art. 2º)
+> > Sobre os crimes contra a ordem tributária praticados por particulares, é correto afirmar:
+> >
+> > (A) Todos os crimes do art. 1º só se tipificam após o lançamento definitivo, inclusive o de negar nota fiscal.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Os crimes do art. 2º são materiais e dependem do lançamento definitivo do tributo.</mark>
+> > (C) O crime material se tipifica com a lavratura do auto de infração, ainda que o contribuinte impugne o lançamento.
+> > (D) A Súmula Vinculante 24 alcança os incisos I a V do art. 1º e o inciso II do art. 2º.
+> > (E) <mark style="background:#affad1">Negar ou deixar de fornecer nota fiscal obrigatória é crime formal e não depende de lançamento definitivo.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A SV 24 só segura o crime ==material==, o que exige o resultado (suprimir ou reduzir tributo): <span class="g-cond">art. 1º, incisos I a IV</span>. O ==inciso V (negar nota) e todo o art. 2º são formais==: consumam-se com a conduta, sem esperar lançamento definitivo. A (B) inverteu: o art. 2º tem pena menor (detenção de 6 meses a 2 anos) justamente por ser formal.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Tipo | Natureza | Precisa de lançamento definitivo? |
+> > > | --- | --- | --- |
+> > > | Art. 1º, I a IV | material | sim (SV 24) |
+> > > | Art. 1º, V (negar nota) | formal | não |
+> > > | Art. 2º (todos) | formal | não |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC estende a SV 24 ao inciso V ou ao art. 2º (o caso do ICMS não recolhido, art. 2º, II, é formal).
+> >
+> > > [!quote]- 📜 Texto literal — Súmula Vinculante 24 do STF
+> > > Não se tipifica crime material contra a ordem tributária, previsto no art. 1º, incisos I a IV, da Lei nº 8.137/90, antes do lançamento definitivo do tributo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Penal#Crimes dos particulares (arts. 1º e 2º da Lei 8.137 de 1990)]]
+> > > **Fonte:** P1 - Penal:2521-2524
+>
+> > [!question]- 24/11 15:05 · Penal · Treino de teoria do crime pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — arrependimento eficaz × tentativa (quem impediu o resultado)
+> > Caio põe veneno no café de Davi, que bebe tudo. Arrependido, Caio leva Davi ao hospital, que aplica o antídoto, e Davi sobrevive. Caio
+> >
+> > (A) <mark style="background:#affad1">praticou arrependimento eficaz e responde só pelos atos já praticados.</mark>
+> > (B) praticou desistência voluntária, porque parou por vontade própria antes de esgotar os meios de execução.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">responde por tentativa de homicídio, com a pena do crime consumado reduzida de um a dois terços.</mark>
+> > (D) praticou arrependimento posterior, com a pena reduzida de um a dois terços.
+> > (E) praticou crime impossível, porque o resultado não se produziu.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A pergunta que separa os institutos é ==por que o crime não se consumou==. Na tentativa, por <span class="g-cond">circunstância alheia à vontade do agente</span>; aqui foi o ==próprio Caio quem agiu para impedir o resultado==, depois de esgotar os meios (Davi já tinha bebido tudo): ==arrependimento eficaz== (art. 15), e ele só responde pelos atos já praticados. A (C) seria certa se o socorro viesse de terceiro sem participação dele.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Figura | Não consumou por quê | Efeito |
+> > > | --- | --- | --- |
+> > > | Tentativa | circunstância alheia à vontade | pena reduzida de 1/3 a 2/3 |
+> > > | Desistência voluntária | parou, ainda tinha meios | só os atos praticados |
+> > > | Arrependimento eficaz | esgotou os meios e agiu para impedir | só os atos praticados |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Mesmo erro do caderno do Guruja (Q15 e Q14 de 26/10): confundir tentativa com o art. 15. Reincidência no mesmo par.
+> >
+> > > [!quote]- 📜 Texto literal — art. 15 do CP
+> > > Art. 15 - O agente que, voluntariamente, desiste de prosseguir na execução ou impede que o resultado se produza, só responde pelos atos já praticados.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Penal#4 - DESISTÊNCIA VOLUNTÁRIA E ARREPENDIMENTO EFICAZ]]
+> > > **Fonte:** P1 - Penal:733-746 e 791-797; CP, arts. 14, II, e 15
+>
+> > [!question]- 24/11 15:32 · Penal · Treino de crimes contra a Administração Pública pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — corrupção passiva privilegiada × prevaricação (pedido de outrem × interesse pessoal)
+> > Lia, servidora, segura por semanas o processo de um contribuinte porque o chefe de outro setor lhe pediu esse favor. Ela não recebe nem aceita vantagem alguma. Lia cometeu
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">prevaricação.</mark>
+> > (B) condescendência criminosa.
+> > (C) <mark style="background:#affad1">corrupção passiva na forma privilegiada.</mark>
+> > (D) advocacia administrativa.
+> > (E) tráfico de influência.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Nos três crimes o servidor falha no dever sem vantagem, e o ==motivo== decide. ==Cedeu a pedido ou influência de outrem== → corrupção passiva privilegiada (art. 317, § 2º). Agiu por conta própria, <span class="g-cond">para satisfazer interesse ou sentimento pessoal</span> → prevaricação (art. 319). Chefe que não pune subordinado por indulgência → condescendência (art. 320). Lia atendeu ao pedido do colega: privilegiada, não prevaricação.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Crime | Motivo |
+> > > | --- | --- |
+> > > | Corrupção passiva privilegiada | cede a pedido ou influência de outrem |
+> > > | Prevaricação | interesse ou sentimento pessoal |
+> > > | Condescendência criminosa | indulgência com subordinado |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC descreve o favor pedido por terceiro e oferece prevaricação; prevaricação é motivo próprio do servidor.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Penal#Facilitação de contrabando, prevaricação, condescendência e advocacia administrativa (arts. 318 a 321 do CP)]]
+> > > **Fonte:** P1 - Penal:2066-2075
+>
+> > [!question]- 24/11 15:32 · Penal · Treino de lei penal no tempo pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — lei excepcional × temporária; as duas têm ultra-atividade
+> > Sobre as leis excepcionais e temporárias, é correto afirmar:
+> >
+> > (A) <mark style="background:#affad1">A lei excepcional vigora enquanto durarem as circunstâncias anormais que a motivaram; a temporária tem o termo final fixado no próprio texto.</mark>
+> > (B) A lei temporária vigora enquanto durar a situação anormal; a excepcional traz no texto a data em que deixa de vigorar.
+> > (C) Encerrada a vigência, as duas deixam de alcançar os fatos praticados durante ela.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">Só a lei temporária tem ultra-atividade; a lei excepcional segue a regra geral da retroatividade benéfica.</mark>
+> > (E) O fim da vigência da lei temporária descriminaliza a conduta e tem os efeitos de uma abolitio criminis.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O art. 3º do CP dá ultra-atividade às ==duas==: a lei excepcional <span class="g-cond">ou</span> temporária aplica-se ao fato praticado durante sua vigência, mesmo depois de acabar o prazo ou cessar a situação. A diferença entre elas é só o ==termo final==: a temporária traz a data no texto; a excepcional dura ==enquanto persistir a situação anormal== (guerra, calamidade). A (D) tirou a excepcional da regra, e o artigo cita as duas juntas. Na questão 5 você acertou o caso da temporária; aqui faltou estender à excepcional.
+> >
+> > > [!quote]- 📜 Texto literal — art. 3º do CP
+> > > Art. 3º - A lei excepcional ou temporária, embora decorrido o período de sua duração ou cessadas as circunstâncias que a determinaram, aplica-se ao fato praticado durante sua vigência.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Penal#Lei Excepcional ou Temporária (art. 3º do CP)]]
+> > > **Fonte:** P1 - Penal:100-103 e 111 (art. 3º do CP)
+>
+> > [!question]- 24/11 15:32 · Penal · Treino de crimes contra a Administração Pública pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — resistência × desobediência; resistência qualificada se o ato não se executa
+> > Sobre os crimes praticados por particular contra a Administração em geral, é correto afirmar:
+> >
+> > (A) A resistência exige violência ou grave ameaça contra o funcionário.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Quem apenas se recusa, sem violência nem ameaça, a cumprir ordem legal de funcionário comete resistência.</mark>
+> > (C) Só há desacato se a ofensa ocorrer durante o expediente, e nunca fora dele.
+> > (D) Na resistência, a pena da violência empregada fica absorvida pela do crime.
+> > (E) <mark style="background:#affad1">Se, em razão da resistência, o ato legal não se executa, a pena é mais grave.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > ==Resistência exige oposição com violência ou ameaça== a quem executa o ato legal. A ==mera recusa, sem violência nem ameaça, é desobediência== (art. 330), por isso a (B) erra. Certa é a (E): o § 1º do art. 329 eleva a pena (<span class="g-num">reclusão de 1 a 3 anos</span>) <span class="g-cond">se o ato, em razão da resistência, não se executa</span>. Também: o tipo diz só "ameaça" (não grave), e a pena da violência se soma (§ 2º).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Na resistência a FCC troca "ameaça" por "grave ameaça" e diz que a violência é absorvida (o § 2º manda somar).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Penal#Crimes de particular: usurpação, resistência, desobediência e desacato (arts. 328 a 331 do CP)]]
+> > > **Fonte:** P1 - Penal:2218-2220 e 2261
+>
+> > [!question]- 24/11 15:32 · Penal · Treino de crimes contra a ordem tributária pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — concurso de pessoas na Lei 8.137 exige dolo
+> > Um administrador determina a omissão de receitas; o contador a executa com contabilidade paralela; um auxiliar só arquiva documentos, sem conhecer o conteúdo. Respondem pelo crime
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">os três, porque o art. 11 pune quem de qualquer modo concorre, independentemente do dolo.</mark>
+> > (B) <mark style="background:#affad1">o administrador e o contador, na medida de sua culpabilidade; o auxiliar, não, por ausência de dolo.</mark>
+> > (C) só o administrador, porque é quem obtém a vantagem econômica.
+> > (D) só a pessoa jurídica, porque a omissão foi praticada por meio dela.
+> > (E) só o contador, por ser o executor material da fraude.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > "De qualquer modo" amplia ==como== se concorre, não dispensa o ==dolo==: o art. 11 pune <span class="g-cond">na medida de sua culpabilidade</span>, e os crimes da Lei 8.137 são dolosos. O auxiliar que arquiva sem conhecer a fraude não tem dolo e não responde. Foi exatamente o gabarito da FCC na SEFAZ-SP 2025, Q25 (só administrador e contador).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "De qualquer modo" é a isca para responsabilizar quem não sabia da fraude.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Penal#Concurso de pessoas (art. 11 da Lei 8.137 de 1990)]]
+> > > **Fonte:** P1 - Penal:2646-2649; FCC 2025 SEFAZ-SP Q25 (callout da nota)
+>
+> > [!question]- 24/11 15:32 · Penal · Treino de teoria do crime pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — efeitos do erro de tipo × erro de proibição
+> > Sobre o erro de tipo e o erro de proibição, é correto afirmar:
+> >
+> > (A) O erro de tipo evitável diminui a pena de um sexto a um terço.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">O erro de proibição exclui o dolo.</mark>
+> > (C) O desconhecimento da lei, quando inevitável, isenta de pena.
+> > (D) <mark style="background:#affad1">O erro de tipo evitável exclui o dolo, mas permite a punição por crime culposo, se previsto em lei.</mark>
+> > (E) O erro de proibição evitável isenta de pena.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > ==Erro de tipo== (engano sobre a realidade) mora no fato típico e ==exclui o dolo==; se evitável, <span class="g-cond">permite punir por culpa, se previsto em lei</span>. ==Erro de proibição== (sabe o que faz, acha que pode) mora na culpabilidade: inevitável ==isenta de pena==; evitável ==pode diminuir de 1/6 a 1/3==. A (B) deu ao erro de proibição o efeito do erro de tipo — é a troca clássica que a nota aponta. E o desconhecimento da lei é inescusável (C).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Erro de tipo | Erro de proibição |
+> > > | --- | --- | --- |
+> > > | Atinge | dolo (fato típico) | culpabilidade |
+> > > | Inevitável | exclui dolo e culpa | isenta de pena |
+> > > | Evitável | pune por culpa, se previsto | reduz de 1/6 a 1/3 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC troca os efeitos: "erro de proibição exclui o dolo" ou "erro de tipo evitável reduz 1/6 a 1/3".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Penal#Erros de tipo e de proibição]]
+> > > **Fonte:** P1 - Penal:816-823; CP, arts. 20 e 21
+>
+> > [!question]- 24/11 15:32 · Penal · Treino de crimes contra a Administração Pública pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — corrupção ativa: oferecer ou prometer (sem "dar")
+> > Sobre a corrupção ativa, é correto afirmar:
+> >
+> > (A) <mark style="background:#affad1">O particular que apenas cede à exigência de vantagem feita pelo funcionário não pratica corrupção ativa.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Seus verbos são oferecer, prometer ou dar vantagem indevida a funcionário público.</mark>
+> > (C) A pena aumenta da metade se, em razão da vantagem, o funcionário omite o ato de ofício.
+> > (D) Comete corrupção ativa quem cobra vantagem de um empresário a pretexto de influir em ato de funcionário público.
+> > (E) Só se consuma se o funcionário aceitar a vantagem oferecida.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Corrupção ativa é o particular que ==toma a iniciativa==: <span class="g-cond">oferecer ou prometer</span> vantagem ao funcionário. O art. 333 ==não tem o verbo "dar"== (quem tem são os arts. 337-B e 343), por isso a (B) erra. Quem só ==cede à exigência== do funcionário é vítima da concussão, não corruptor: (A) certa. Aumento é de ==um terço==, não metade (C); cobrar a pretexto de influir é tráfico de influência (D).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC acrescenta o verbo "dar" ao art. 333.
+> >
+> > > [!quote]- 📜 Texto literal — art. 333 do CP (núcleo)
+> > > Oferecer ou prometer vantagem indevida a funcionário público, para determiná-lo a praticar, omitir ou retardar ato de ofício.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Penal#Tráfico de influência e corrupção ativa (arts. 332 e 333 do CP)]]
+> > > **Fonte:** P1 - Penal:1989 e 2283-2284
+>
+> > [!question]- 24/11 15:54 · Penal · Treino de crimes contra a Administração Pública pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — majorante de 1/3 do art. 327, § 2º: só cargo em comissão, direção ou assessoramento
+> > Sobre o conceito de funcionário público para fins penais e o aumento de pena dos crimes funcionais, é correto afirmar:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">O aumento da terça parte se aplica a qualquer funcionário público que pratique crime funcional, ocupe ou não cargo em comissão.</mark>
+> > (B) Quem trabalha em empresa contratada para atividade típica da Administração se equipara a funcionário público e, só por isso, tem a pena aumentada da terça parte.
+> > (C) <mark style="background:#affad1">O aumento da terça parte alcança quem ocupa cargo em comissão ou função de direção ou assessoramento em órgão da administração direta, sociedade de economia mista, empresa pública ou fundação instituída pelo poder público.</mark>
+> > (D) A pena aumenta da metade quando o autor do crime funcional ocupa cargo em comissão.
+> > (E) Quem exerce função pública de forma transitória e sem remuneração não é funcionário público para fins penais, salvo se ocupar cargo em comissão.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Ser funcionário (ou equiparado) ==faz o crime funcional existir==; o ==aumento da terça parte é um plus só para quem manda==: <span class="g-cond">cargo em comissão ou função de direção ou assessoramento</span> em administração direta, sociedade de economia mista, empresa pública ou fundação pública. A (A) estendeu o aumento a todo funcionário. A lista não cita autarquia.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC estende o aumento a todo funcionário ou ao equiparado, ou troca 1/3 por metade.
+> >
+> > > [!quote]- 📜 Texto literal — art. 327, § 2º, do CP
+> > > A pena será aumentada da terça parte quando os autores dos crimes previstos neste Capítulo forem ocupantes de cargos em comissão ou de função de direção ou assessoramento de órgão da administração direta, sociedade de economia mista, empresa pública ou fundação instituída pelo poder público.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Penal#- Crimes contra a Administração Pública]]
+> > > **Fonte:** P1 - Penal:1821; CP, art. 327, § 2º (nota:1843)
+>
+> > [!question]- 24/11 15:54 · Penal · Treino de crimes contra a Administração Pública pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — aumentos: corrupção (ativa e passiva) 1/3 × tráfico de influência metade
+> > Quanto às causas de aumento e às penas dos crimes contra a Administração em geral, é correto afirmar:
+> >
+> > (A) <mark style="background:#affad1">Na corrupção ativa, a pena aumenta de um terço se, em razão da vantagem ou promessa, o funcionário retarda ou omite ato de ofício.</mark>
+> > (B) No tráfico de influência, a pena aumenta de um terço se o agente alega ou insinua que a vantagem também se destina ao funcionário.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">Na corrupção passiva, a pena aumenta da metade se, em consequência da vantagem, o funcionário deixa de praticar ato de ofício.</mark>
+> > (D) Na corrupção passiva privilegiada, a pena é de reclusão, de dois a doze anos, e multa.
+> > (E) Na corrupção ativa, a pena aumenta da metade se o funcionário pratica o ato infringindo dever funcional.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > As ==duas corrupções andam juntas==: se o ato é retardado, omitido ou praticado com infração de dever, a pena aumenta <span class="g-num">de um terço</span>, tanto na passiva (art. 317, § 1º) quanto na ativa (art. 333, parágrafo único). ==Metade é só do tráfico de influência==, quando o agente insinua que a vantagem vai também para o funcionário. A (C) deu à passiva a fração do tráfico.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Crime | Aumento | Quando |
+> > > | --- | --- | --- |
+> > > | Corrupção passiva | 1/3 | retarda, deixa de praticar ou infringe dever |
+> > > | Corrupção ativa | 1/3 | retarda, omite ou infringe dever |
+> > > | Tráfico de influência | metade | insinua que a vantagem vai ao funcionário |
+> > > | Funcionário em cargo em comissão | 1/3 | art. 327, § 2º |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Corrupção = 1/3 (ativa e passiva); metade só no tráfico.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Penal#Concussão, excesso de exação e corrupção passiva (arts. 316 e 317 do CP)]]
+> > > **Fonte:** P1 - Penal:1987, 2281 e 2283; CP, arts. 317, § 1º, 332, parágrafo único, e 333, parágrafo único (inbox CP, L3937, L4077, L4081)
+>
+> > [!question]- 24/11 16:18 · Penal · Treino de crimes contra a Administração Pública pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — cargo de chefia: aumento da TERÇA parte, não da metade (reincidente)
+> > Numa empresa pública, o diretor de um departamento e um servidor sem cargo de chefia praticam, cada um, um peculato. Quanto ao aumento de pena previsto para os crimes funcionais, é correto afirmar que
+> >
+> > (A) os dois têm a pena aumentada da terça parte, porque ambos são funcionários públicos para fins penais.
+> > (B) nenhum dos dois tem aumento, porque ele só vale para órgãos da administração direta.
+> > (C) só o servidor sem cargo de chefia tem a pena aumentada.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">o diretor tem a pena aumentada da metade.</mark>
+> > (E) <mark style="background:#affad1">só o diretor tem a pena aumentada da terça parte.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Você acertou ==quem== (só o diretor, função de direção em empresa pública) e errou ==quanto==: o aumento do art. 327, § 2º, é da <span class="g-num">terça parte</span>, não da metade. Metade, neste capítulo, só no tráfico de influência. Reincidente: no lote 8 o erro foi o alcance; agora, a fração.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Chefia = terça parte. A FCC troca por metade.
+> >
+> > > [!tip] 💡 Macete
+> > > "Chefe ganha a TERÇA": o § 2º diz literalmente "terça parte".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Penal#- Crimes contra a Administração Pública]]
+> > > **Fonte:** P1 - Penal:1821; CP, art. 327, § 2º
+>
+> > [!question]- 24/11 16:18 · Penal · Treino de crimes contra a Administração Pública pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — metade só no tráfico de influência; cargo em comissão é 1/3 (reincidente)
+> > Entre os crimes contra a Administração em geral, o aumento de pena da metade está previsto
+> >
+> > (A) na corrupção passiva, se o funcionário retarda o ato de ofício em consequência da vantagem.
+> > (B) <mark style="background:#affad1">no tráfico de influência, se o agente alega ou insinua que a vantagem também se destina ao funcionário.</mark>
+> > (C) na corrupção ativa, se, em razão da vantagem, o funcionário omite o ato de ofício.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">nos crimes funcionais praticados por ocupante de cargo em comissão.</mark>
+> > (E) na corrupção passiva, se o funcionário pratica o ato infringindo dever funcional.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Neste capítulo ==só o tráfico de influência aumenta da metade==: quando o agente <span class="g-cond">alega ou insinua que a vantagem também se destina ao funcionário</span>. Corrupção passiva, corrupção ativa e chefia (art. 327, § 2º) aumentam ==de um terço==. A (D) atribuiu à chefia a fração do tráfico: é o mesmo erro da questão 1 deste lote.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Aumento | Onde |
+> > > | --- | --- |
+> > > | metade | só tráfico de influência (insinua que a vantagem vai ao funcionário) |
+> > > | 1/3 | corrupção passiva, corrupção ativa, chefia do art. 327, § 2º |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente nos lotes 8 e 9: troca 1/3 por metade.
+> >
+> > > [!tip] 💡 Macete
+> > > "O traficante racha meio a meio": metade é só do tráfico.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Penal#Concussão, excesso de exação e corrupção passiva (arts. 316 e 317 do CP)]]
+> > > **Fonte:** P1 - Penal:2281 e 1821; CP, art. 332, parágrafo único (inbox CP, L4077)
+>
+> > [!question]- 24/11 16:18 · Penal · Treino de crimes contra a Administração Pública pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — resistência só vira reclusão se o ato NÃO se executa (reincidente)
+> > João insulta na rua, no dia seguinte, o fiscal que o autuou, por causa da autuação. Maria, com ameaça, tenta impedir que o fiscal apreenda mercadorias, mas a apreensão acaba sendo feita no mesmo dia. Pedro, sem violência nem ameaça, recusa-se a entregar documentos exigidos por ordem legal do fiscal. Essas condutas configuram, respectivamente,
+> >
+> > (A) fato atípico, porque o fiscal estava fora do expediente; resistência simples; desobediência.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">desacato; resistência punida com reclusão de um a três anos; desobediência.</mark>
+> > (C) <mark style="background:#affad1">desacato; resistência punida com detenção; desobediência.</mark>
+> > (D) desacato; desobediência, porque não houve violência; resistência.
+> > (E) desacato; fato atípico, porque a ameaça não foi grave; desobediência.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A resistência tem dois degraus e o que decide é ==o ato saiu ou não saiu==. Ato executado mesmo assim → resistência simples, <span class="g-num">detenção de 2 meses a 2 anos</span>. Ato <span class="g-cond">não se executa</span> por causa da resistência → reclusão de 1 a 3 anos. A apreensão de Maria foi feita: degrau simples. João (ofensa em razão da função) e Pedro (recusa passiva) você classificou certo.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (slot Q13, lote 8 no chute): aplica a reclusão sem conferir se o ato deixou de ser executado.
+> >
+> > > [!tip] 💡 Macete
+> > > "Ato saiu? detenção. Ato não saiu? reclusão."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Penal#Crimes de particular: usurpação, resistência, desobediência e desacato (arts. 328 a 331 do CP)]]
+> > > **Fonte:** P1 - Penal:2218 e 2257-2263; CP, art. 329 (inbox CP, L4047-4053)
+
 ### 08/11
 
 > [!calendar]- 📅 08/11/2026 (1 dúvida · clique para expandir)

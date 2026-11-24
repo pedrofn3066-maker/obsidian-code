@@ -3,7 +3,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 11.15
+    "scroll": 0
   },
   "Painel/Fila de revisão por tópico.md": {
     "expandedKeys": [
@@ -22,7 +22,7 @@
       "item-2-8",
       "item-2-45"
     ],
-    "scroll": 3209.7616525423728
+    "scroll": 3208.2295081967213
   },
   "Questoes/Provas/IBAM 2026 - Guarulhos - Agente de Fiscalização G.md": {
     "expandedKeys": [],
@@ -652,7 +652,7 @@
   },
   "Painel/Slots (Grade Semanal).md": {
     "expandedKeys": [],
-    "scroll": 21.85789855097381
+    "scroll": 0
   },
   "Detalhes/Anki/LEIA-ME.md": {
     "expandedKeys": []
@@ -701,7 +701,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 49.27904761904762
+    "scroll": 93.41269841269842
   },
   "Painel/Revisar hoje.md": {
     "expandedKeys": [],
@@ -709,7 +709,7 @@
   },
   "Revisar hoje.md": {
     "expandedKeys": [],
-    "scroll": 0
+    "scroll": 59.09511228533685
   },
   "Detalhes/Questoes/Paineis/Evolucao.md": {
     "expandedKeys": [
@@ -725,5 +725,29 @@
   },
   "Detalhes/Questoes/Paineis/Semana por materia.md": {
     "expandedKeys": []
+  },
+  "Detalhes/Painel/Dia.md": {
+    "scroll": 0
+  },
+  "Detalhes/Painel/Diagnóstico de erro.md": {
+    "scroll": 7.945611866501854
+  },
+  "Detalhes/Painel/Leitura de provas anteriores.md": {
+    "scroll": 8.694444444444445
+  },
+  "Detalhes/Painel/Por slot.md": {
+    "scroll": 0
+  },
+  "Detalhes/Painel/Cobertura VINTEUM.md": {
+    "scroll": 138.3092876465284
+  },
+  "Detalhes/Detalhes.md": {
+    "scroll": 0
+  },
+  "2026-11-24.md": {
+    "scroll": 0.1721311475409836
+  },
+  "Detalhes/Painel/Hoje.md": {
+    "scroll": 4.518518518518518
   }
 }

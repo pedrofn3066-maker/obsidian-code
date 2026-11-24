@@ -20,14 +20,84 @@ tags:
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
 >   * **Assunto:** 20% é de quem não embarga a execução; desistir do recurso dá 30% (reincidente) (lote R1 da /revisao S1).
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** saldo credor vai para o período seguinte (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** local do transporte é onde a prestação começa (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** benefícios caem na proporção das alíquotas, 2029 a 2032 (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** crédito dos 90 dias é provisório; decisão contrária, estorna em 15 dias (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** 5 anos contados da emissão do documento (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** estimativa por porte ou atividade é permitida; consolidação nacional não (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** desconta o ICMS da operação própria, calculado sobre a base própria (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** quatro destinações com 15 anos; demais casos, 1 ano (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** preço usual a consumidor final pode substituir o somatório; sugerido pelo fabricante é faculdade da lei (lote 2 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** quem pede a restituição é o substituído, não o substituto (lote 3 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
 >   * **Assunto:** ORA reflexo aumenta ou reduz o investimento contra o PL; não é baixa como dividendo (reincidente) (lote R3 da /revisao).
 >   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
 >   * **Assunto:** adicional declarado depois da data do balanço não entra no balanço; só nota (ilusão de saber, reincidente) (lote R4 da /revisao).
 >   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** saldo de uma conta → Razão (unidade: conta); registros do dia em ordem → Diário (unidade: lançamento) (lote P2 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** Registro de Duplicatas é obrigatório específico (só de quem emite duplicata), auxiliar e sistemático (lote P2 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** incorporação de reservas ao capital não altera o PL: somar os 50 mil deu 735 em vez de 685 (lote CD1 da /caderno).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** dividendo adicional proposto fica no PL; venda de tesouraria entra pelo valor recebido (80), não pelo ganho (35) (lote CD1 da /caderno).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** lucro ajustado soma a reversão da reserva para contingências: 250 − 12,5 + 150 = 387,5; mínimo = 193.750 (lote CD2 da /caderno).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** adicional declarado antes do encerramento fica no PL (C Dividendo Adicional Proposto); só o mínimo sai para o passivo (lote 6 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** capitalização de reserva e absorção de prejuízo por reserva também não alteram o PL total (lote 6 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** assembleia que altera estatuto omisso não pode fixar menos de 25% do lucro líquido ajustado (lote 6 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P2 - CASP|P2 - CASP]]
 >   * **Assunto:** DFC pública usa as três atividades da privada, não corrente/capital; principal do arrendamento é financiamento (lote R4 da /revisao).
 >   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Penal|P1 - Penal]]
+>   * **Assunto:** funcionário público por equiparação (art. 327, § 1º) (lote P1 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Penal (análise enxuta).
+>   * **Assunto:** SV 24: material (art. 1º, I a IV) × formal (art. 1º, V, e art. 2º) (lote P1 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Penal (análise enxuta, com quadro).
+>   * **Assunto:** arrependimento eficaz × tentativa (quem impediu o resultado) (lote P1 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Penal (análise enxuta, com quadro).
+>   * **Assunto:** corrupção passiva privilegiada × prevaricação (pedido de outrem × interesse pessoal) (lote P1 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Penal (análise enxuta, com quadro).
+>   * **Assunto:** lei excepcional × temporária; as duas têm ultra-atividade (lote P1 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Penal (análise enxuta).
+>   * **Assunto:** resistência × desobediência; resistência qualificada se o ato não se executa (lote P1 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Penal (análise enxuta).
+>   * **Assunto:** concurso de pessoas na Lei 8.137 exige dolo (lote P1 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Penal (análise enxuta).
+>   * **Assunto:** efeitos do erro de tipo × erro de proibição (lote P1 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Penal (análise enxuta, com quadro).
+>   * **Assunto:** corrupção ativa: oferecer ou prometer (sem "dar") (lote P1 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Penal (análise enxuta).
+>   * **Assunto:** majorante de 1/3 do art. 327, § 2º: só cargo em comissão, direção ou assessoramento (lote 8 da /aula).
+>   * **Ação:** Salvo em Claude - P1 - Penal (análise enxuta).
+>   * **Assunto:** aumentos: corrupção (ativa e passiva) 1/3 × tráfico de influência metade (lote 8 da /aula).
+>   * **Ação:** Salvo em Claude - P1 - Penal (análise enxuta, com quadro).
+>   * **Assunto:** cargo de chefia: aumento da TERÇA parte, não da metade (reincidente) (lote 9 da /aula).
+>   * **Ação:** Salvo em Claude - P1 - Penal (análise enxuta).
+>   * **Assunto:** metade só no tráfico de influência; cargo em comissão é 1/3 (reincidente) (lote 9 da /aula).
+>   * **Ação:** Salvo em Claude - P1 - Penal (análise enxuta, com quadro).
+>   * **Assunto:** resistência só vira reclusão se o ato NÃO se executa (reincidente) (lote 9 da /aula).
+>   * **Ação:** Salvo em Claude - P1 - Penal (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Fluência de Dados CD|P2 - Fluência de Dados CD]]
+>   * **Assunto:** Data Mesh é descentralizado por domínios, não subconjunto do DW (lote P4 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Fluência de Dados CD (análise enxuta, com quadro).
+>   * **Assunto:** DW é schema-on-write; Data Lake é schema-on-read (lote P5 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Fluência de Dados CD (análise enxuta, com quadro).
 
 > [!calendar]- 📅 23/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]

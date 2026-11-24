@@ -3119,6 +3119,9 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 
 - [ ] status [dom:: 0] [peso:: 3]
 
+> [!example]- 🗺️ Mapa mental: Diferimento x ST
+> ![[Mapa de erros - Substituição tributária (24-11).excalidraw#^frame=frbe478c6060|700]]
+
 - <mark>Art. 25</mark> (p. 65-66): <mark>difere-se para a etapa posterior, sem a transferência da obrigação tributária correspondente</mark>, o pagamento do imposto devido por contribuinte do Estado: (I) na importação de energia elétrica procedente da Argentina; (III) nas demais importações e operações internas previstas em regulamento. As hipóteses de etapa posterior são definidas em regulamento (§ 1º); a responsabilidade pelo imposto diferido pode ser excluída nos casos do § 2º. O inciso II (veículos importados por complexo industrial) não consta mais do texto vigente.
 - <mark>Art. 31</mark> (p. 69-72): difere-se para a etapa posterior o imposto das operações e prestações da Seção I do Apêndice II entre estabelecimentos no Estado, <mark>hipótese em que a responsabilidade pelo pagamento fica transferida ao destinatário da mercadoria ou ao tomador do serviço</mark>.
 - ⚠️ A diferença que a banca explora: no art. 25 **não há** transferência da obrigação; no art. 31 a responsabilidade **passa** ao destinatário ou tomador.
@@ -3468,6 +3471,9 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 ## - Obrigação principal: substituição tributária
 
 - [x] status [dom:: 0] [peso:: 3] ✅ 2026-11-20
+
+> [!example]- 🗺️ Mapa mental: Preço final x base
+> ![[Mapa de erros - Substituição tributária (24-11).excalidraw#^frame=frb51f9642d9|700]]
 
 - Arts. 29-30 (p. 69): a ST segue o Capítulo VII, os acordos com outras UF e a legislação aplicável. Nas **operações interestaduais** depende de acordo específico com as UF interessadas; ficaram recepcionados os acordos anteriores a 31/10/1996. Novos acordos vão à Assembleia no rito do art. 28 (§ 1º), e <mark style="background:rgba(255, 183, 139, 0.55)">o Executivo pode estender as disposições às operações internas</mark> (§ 2º).
 - <mark>Substitutos tributários</mark> (art. 33, p. 73-75). Nas operações subsequentes com mercadorias do regulamento e dos acordos: o estabelecimento industrializador; o que recebeu mercadoria de outra UF sem ST; o importador; o que adquiriu importado apreendido ou abandonado; qualquer outro indicado em acordo e regulamento; o distribuidor de produtos farmacêuticos; o atacadista, se o regulamento assim estabelecer; e o estabelecimento que tenha firmado **Termo de Acordo** com a Receita Estadual para assumir a responsabilidade (alíneas "a" a "h" do inciso I). Veículos novos motorizados **de duas rodas**: os mesmos contribuintes do inciso I (II). Combustíveis e lubrificantes: refinaria, distribuidora e os do inciso I (III). Também: o contribuinte de outra UF que remeta mercadoria ao Estado, conforme acordo, inclusive quanto ao diferencial de alíquota (IV); o remetente de petróleo e energia elétrica de outra UF a consumidor final (V); o contribuinte do Estado que entregue carga a transportador de outra UF (VI); o revendedor ambulante de outra UF (VII); o que vende a revendedor não inscrito (VIII); a empresa de venda porta a porta, com Termo de Acordo (IX); a editora do "kit" (X); o contribuinte de outra UF com Termo de Acordo com a Receita Estadual (XI).
@@ -5093,7 +5099,7 @@ Linha do tempo: reunião → **10 dias** (resolução no DOU, art. 2º §3º) �
 > II - [...] às atividades portuária e aeroportuária vinculadas ao comércio internacional, incluída a operação subsequente à da importação, praticada pelo contribuinte importador;
 > III - [...] às atividades comerciais, desde que o beneficiário seja o real remetente da mercadoria;
 > IV - [...] às operações e às prestações interestaduais com produtos agropecuários e extrativos vegetais in natura;
-> V - 31 de dezembro do primeiro ano posterior à produção de efeitos do respectivo convênio, quanto aos demais.
+> V - 31 de dezembro do <mark style="background:rgba(255,0,0,0.25)">primeiro ano posterior</mark> à produção de efeitos do respectivo convênio, quanto aos demais.
 (LC 160/2017, art. 3º §2º, p. 5)
 
 | Destinação do benefício | Prazo máximo |
@@ -5369,7 +5375,7 @@ Só incide ICMS se houver a **venda do bem** ao arrendatário; enquanto isso nã
 
 **Art. 11, II-V — transporte, comunicação, exterior, DIFAL**
 
-> II - tratando-se de prestação de serviço de transporte: a) onde tenha início a prestação; b) onde se encontre o transportador, quando em situação irregular.
+> II - tratando-se de prestação de serviço de transporte: a) <mark style="background:rgba(255,0,0,0.25)">onde tenha início a prestação</mark>; b) onde se encontre o transportador, quando em situação irregular.
 > III - tratando-se de prestação onerosa de serviço de comunicação: a) o da prestação do serviço de radiodifusão sonora e de som e imagem; b) o do estabelecimento da concessionária ou permissionária que forneça ficha, cartão ou assemelhados com que o serviço é pago; c-1) o do estabelecimento ou domicílio do tomador do serviço, quando prestado por meio de satélite; d) onde seja cobrado o serviço, nos demais casos.
 > IV - tratando-se de serviços prestados ou iniciados no exterior, o do estabelecimento ou do domicílio do destinatário.
 > V - tratando-se de operações ou prestações interestaduais destinadas a consumidor final, em relação ao DIFAL: a) o do estabelecimento do destinatário, quando este for contribuinte do imposto; b) o do estabelecimento do remetente ou onde tiver início a prestação, quando o destinatário ou tomador não for contribuinte do imposto.
@@ -5430,6 +5436,9 @@ Só incide ICMS se houver a **venda do bem** ao arrendatário; enquanto isso nã
 ### Substituição tributária — regras gerais e modalidades
 - [ ] status [dom:: 2] [peso:: 3]
 
+> [!example]- 🗺️ Mapa mental: Instrumento normativo
+> ![[Mapa de erros - Substituição tributária (24-11).excalidraw#^frame=fr4c9cd9647e|700]]
+
 **Jurisprudência (Resumo VINTEUM D. Tributário)**
 - A ST com atribuição ao **estabelecimento atacadista** do recolhimento nas operações subsequentes pode ser instituída por <mark><mark style="background:rgba(255,0,0,0.25)">lei ordinária estadual</mark></mark>, regulamentada por decreto (STF, Plenário, ADI 5.702/RS, 21/10/2022, Info 1073). A ST **progressiva** reclama previsão em <mark><mark style="background:rgba(255,0,0,0.25)">lei complementar federal</mark></mark> (STF, Plenário, RE 598.677/RS, 26/3/2021, Info 1011). ⚠️ Os dois julgados aparecem juntos no resumo: comparar o que cada um exige. — *Resumo Jurisp. Trib., p. 32–33*
 
@@ -5462,6 +5471,12 @@ A regra geral do art. 12 I é a **saída** da mercadoria; para a ST (p/ frente o
 ### ST — base presumida, MVA, ressarcimento e restituição
 - [ ] status [dom:: 2] [peso:: 3]
 
+> [!example]- 🗺️ Mapa mental: Restituição na ST
+> ![[Mapa de erros - Substituição tributária (24-11).excalidraw#^frame=fraae4ca6d65|700]]
+
+> [!example]- 🗺️ Mapa mental: Cálculo do ICMS-ST
+> ![[Mapa de erros - Substituição tributária (24-11).excalidraw#^frame=frd76384077d|700]]
+
 **Jurisprudência (Resumo VINTEUM D. Tributário)**
 - É devida a **restituição** da diferença do ICMS pago a mais na ST para frente se a base de cálculo efetiva for <mark>inferior à presumida</mark> (STF, Plenário, RE 593.849/MG, 19/10/2016, Info 844). — *Resumo Jurisp. Trib., p. 33*
 
@@ -5471,10 +5486,10 @@ A regra geral do art. 12 I é a **saída** da mercadoria; para a ST (p/ frente o
 > § 1º [...] o imposto devido pelas operações ou prestações antecedentes será pago pelo responsável, quando: I – da entrada ou recebimento da mercadoria, do bem ou do serviço; II - da saída subsequente por ele promovida, ainda que isenta ou não tributada; III - ocorrer qualquer saída ou evento que impossibilite a ocorrência do fato determinante do pagamento do imposto.
 > § 4º A margem a que se refere a alínea c do inciso II será estabelecida com base em preços usualmente praticados no mercado considerado, obtidos por levantamento, ainda que por amostragem, ou através de informações e outros elementos fornecidos por entidades representativas dos respectivos setores, adotando-se a média ponderada dos preços coletados.
 > § 5º O imposto a ser pago por substituição tributária [...] corresponderá à diferença entre o valor resultante da aplicação da alíquota prevista para as operações ou prestações internas do Estado de destino sobre a respectiva base de cálculo <mark style="background:rgba(255,0,0,0.25)">e o valor do imposto devido pela operação ou prestação própria do substituto</mark>.
-> § 6º Em substituição ao disposto no inciso II do caput, a base de cálculo [...] poderá ser o preço a consumidor final usualmente praticado no mercado considerado [...], adotando-se para sua apuração as regras estabelecidas no § 4º.
+> § 6º Em substituição ao disposto no inciso II do caput, a base de cálculo [...] poderá ser o <mark style="background:rgba(255,0,0,0.25)">preço a consumidor final usualmente praticado no mercado considerado</mark> [...], adotando-se para sua apuração as regras estabelecidas no § 4º.
 (LC 87/96, art. 8º, p. 4-5)
 
-⚠️ Fórmula do §5º: **ICMSst = (alíquota interna × BCst) − (alíquota da operação própria × BCop)**.
+⚠️ Fórmula do §5º: **ICMSst = (alíquota interna × BCst) − <mark style="background:rgba(255,0,0,0.25)">(alíquota da operação própria × BCop)</mark>**.
 
 > [!tip]- Lupa: BC da ST passo a passo
 > A ideia é cobrar antecipadamente o ICMS que será devido lá na frente, na venda ao consumidor final — por isso a base soma o preço + frete/seguro + uma margem que represente o preço final de mercado.
@@ -5483,9 +5498,9 @@ A regra geral do art. 12 I é a **saída** da mercadoria; para a ST (p/ frente o
 
 **Art. 10 — restituição do ICMS-ST**
 
-> Art. 10. É assegurado ao contribuinte substituído o direito à restituição do valor do imposto pago por força da substituição tributária, correspondente ao fato gerador presumido que não se realizar.
+> Art. 10. É <mark style="background:rgba(255,0,0,0.25)">assegurado ao contribuinte substituído</mark> o direito à restituição do valor do imposto pago por força da substituição tributária, correspondente ao fato gerador presumido que não se realizar.
 > § 1º Formulado o pedido de restituição e não havendo deliberação no prazo de noventa dias, <mark style="background:rgba(255,0,0,0.25)">o contribuinte substituído poderá se creditar</mark>, em sua escrita fiscal, do valor objeto do pedido, devidamente atualizado.
-> § 2º [...] sobrevindo decisão contrária irrecorrível, o contribuinte substituído, no prazo de quinze dias da respectiva notificação, procederá ao estorno dos créditos lançados, também devidamente atualizados, com o pagamento dos acréscimos legais cabíveis.
+> § 2º [...] sobrevindo decisão contrária irrecorrível, o contribuinte substituído, <mark style="background:rgba(255,0,0,0.25)">no prazo de quinze dias da respectiva notificação</mark>, procederá ao estorno dos créditos lançados, também devidamente atualizados, com o pagamento dos acréscimos legais cabíveis.
 (LC 87/96, art. 10, p. 5-6)
 
 ⚠️ **90 dias** sem decisão → pode se creditar; decisão contrária → **15 dias** para estornar.
@@ -5702,7 +5717,7 @@ A regra geral do art. 12 I é a **saída** da mercadoria; para a ST (p/ frente o
 
 **Art. 23 — condição e prazo do crédito**
 
-> Art. 23. O direito de crédito, para efeito de compensação com débito do imposto, reconhecido ao estabelecimento que tenha recebido as mercadorias ou para o qual tenham sido prestados os serviços, está condicionado à idoneidade da documentação e, se for o caso, à escrituração nos prazos e condições estabelecidos na legislação. Parágrafo único. O direito de utilizar o crédito extingue-se depois de decorridos cinco anos contados da data de emissão do documento.
+> Art. 23. O direito de crédito, para efeito de compensação com débito do imposto, reconhecido ao estabelecimento que tenha recebido as mercadorias ou para o qual tenham sido prestados os serviços, está condicionado à idoneidade da documentação e, se for o caso, à escrituração nos prazos e condições estabelecidos na legislação. Parágrafo único. O direito de utilizar o crédito extingue-se depois de decorridos <mark style="background:rgba(255,0,0,0.25)">cinco anos contados da data de emissão do documento</mark>.
 (LC 87/96, art. 23, p. 15-16)
 
 ### Crédito acumulado: formação, utilização e transferência
@@ -5719,7 +5734,7 @@ A regra geral do art. 12 I é a **saída** da mercadoria; para a ST (p/ frente o
 
 **Art. 24 — período de apuração**
 
-> Art. 24. A legislação tributária estadual disporá sobre o período de apuração do imposto. [...] I - as obrigações consideram-se liquidadas por compensação até o montante dos créditos escriturados no mesmo período mais o saldo credor de período ou períodos anteriores; II - se o montante dos débitos do período superar o dos créditos, a diferença será liquidada dentro do prazo fixado pelo Estado; III - se o montante dos créditos superar os dos débitos, a diferença será transportada para o período seguinte.
+> Art. 24. A legislação tributária estadual disporá sobre o período de apuração do imposto. [...] I - as obrigações consideram-se liquidadas por compensação até o montante dos créditos escriturados no mesmo período mais o saldo credor de período ou períodos anteriores; II - se o montante dos débitos do período superar o dos créditos, a diferença será liquidada dentro do prazo fixado pelo Estado; III - se o montante dos créditos superar os dos débitos, a diferença será <mark style="background:rgba(255,0,0,0.25)">transportada para o período seguinte</mark>.
 (LC 87/96, art. 24, p. 16)
 
 **Art. 25, caput — apuração por estabelecimento**
@@ -5737,7 +5752,7 @@ A regra geral do art. 12 I é a **saída** da mercadoria; para a ST (p/ frente o
 
 **Art. 26, III + §1º-2º — regime por estimativa**
 
-> III - que, em função do porte ou da atividade do estabelecimento, o imposto seja pago em parcelas periódicas e calculado por estimativa, para um determinado período, assegurado ao sujeito passivo o direito de impugná-la e instaurar processo contraditório.
+> III - que, <mark style="background:rgba(255,0,0,0.25)">em função do porte ou da atividade do estabelecimento</mark>, o imposto seja pago em parcelas periódicas e calculado por estimativa, para um determinado período, assegurado ao sujeito passivo o direito de impugná-la e instaurar processo contraditório.
 > § 1º Na hipótese do inciso III, ao fim do período, será feito o ajuste com base na escrituração regular do contribuinte, que pagará a diferença apurada, se positiva; caso contrário, a diferença será compensada com o pagamento referente ao período ou períodos imediatamente seguintes.
 > § 2º A inclusão de estabelecimento no regime de que trata o inciso III não dispensa o sujeito passivo do cumprimento de obrigações acessórias.
 (LC 87/96, art. 26 III, §1º-2º, p. 17)
@@ -5763,7 +5778,7 @@ A regra geral do art. 12 I é a **saída** da mercadoria; para a ST (p/ frente o
 
 **Art. 31-A — redução gradual de alíquotas rumo ao IBS/CBS**
 
-> Art. 31-A. Em relação aos fatos geradores ocorridos de 1º de janeiro de 2029 a 31 de dezembro de 2032, as alíquotas do imposto serão reduzidas nas seguintes proporções das alíquotas previstas nas legislações dos Estados ou do Distrito Federal, vigentes em 31 de dezembro de 2028: I - 10%, em 2029; II - 20%, em 2030; III - 30%, em 2031; e IV - 40%, em 2032.
+> Art. 31-A. Em relação aos fatos geradores ocorridos de 1º de janeiro de 2029 a 31 de dezembro de 2032, as alíquotas do imposto serão reduzidas nas seguintes proporções das alíquotas previstas nas legislações dos Estados ou do Distrito Federal, vigentes em 31 de dezembro de 2028: <mark style="background:rgba(255,0,0,0.25)">I - 10%, em 2029</mark>; II - 20%, em 2030; III - 30%, em 2031; e IV - 40%, em 2032.
 > § 1º O disposto no caput aplica-se a todas as operações e prestações tributadas pelo imposto, inclusive: I - aos combustíveis sobre os quais a incidência ocorre uma única vez (LC 192/2022); II - às alíquotas estabelecidas nas Resoluções do Senado nº 22/1989 e nº 13/2012.
 > § 2º No período de que trata o caput, os benefícios ou os incentivos fiscais ou financeiros relativos ao imposto serão <mark style="background:rgba(255,0,0,0.25)">reduzidos na mesma proporção da redução das alíquotas</mark>.
 > § 5º Compete ao Conselho Nacional de Política Fazendária (Confaz) estabelecer a disciplina a ser observada [...]. § 6º [...] as deliberações serão aprovadas por maioria simples dos votos.
