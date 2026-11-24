@@ -253,7 +253,7 @@ O IBS é informado pelo <mark style="background:#fff88f">princípio da neutralid
 >
 > VI - as hipóteses de diferimento e desoneração do imposto aplicáveis aos regimes aduaneiros especiais e às zonas de processamento de exportação;
 >
-> VII - o processo administrativo fiscal do imposto;
+> VII - <mark style="background:rgba(255,0,0,0.25)">o processo administrativo fiscal do imposto</mark>;
 >
 > VIII - as hipóteses de devolução do imposto a pessoas físicas, inclusive os limites e os beneficiários, com o objetivo de reduzir as desigualdades de renda;
 >
@@ -319,9 +319,9 @@ LC disporá sobre regimes específicos para:
 >
 > IV - serviços de hotelaria, parques de diversão e parques temáticos, agências de viagens e de turismo, bares e restaurantes, atividade esportiva desenvolvida por Sociedade Anônima do Futebol e aviação regional, podendo prever hipóteses de alterações nas alíquotas, nas bases de cálculo e nas regras de creditamento, admitida a não aplicação do disposto no § 1º, V a VIII;
 >
-> V - operações alcançadas por tratado ou convenção internacional, inclusive referentes a missões diplomáticas, repartições consulares, representações de organismos internacionais e respectivos funcionários acreditados;
+> V - operações alcançadas por <mark style="background:rgba(255,0,0,0.25)">tratado ou convenção internacional</mark>, inclusive referentes a missões diplomáticas, repartições consulares, representações de organismos internacionais e respectivos funcionários acreditados;
 >
-> VI - serviços de transporte coletivo de passageiros rodoviário intermunicipal e interestadual, ferroviário e hidroviário, podendo prever hipóteses de alterações nas alíquotas e nas regras de creditamento, admitida a não aplicação do disposto no § 1º, V a VIII.
+> VI - serviços de transporte coletivo de passageiros <mark style="background:rgba(255,0,0,0.25)">rodoviário intermunicipal e interestadual, ferroviário e hidroviário</mark>, podendo prever hipóteses de alterações nas alíquotas e nas regras de creditamento, admitida a não aplicação do disposto no § 1º, V a VIII.
 
 ### Art. 156-A, §§ 7º a 13: isenção, imunidade, alíquotas de referência e cashback
 - [ ] status [dom:: 2] [peso:: 3]

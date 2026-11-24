@@ -8,6 +8,133 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 23/11
+
+> [!question]- 23/11/2026 · P2 - Contabilidade Avançada e de Custos · mercado principal prevalece sobre o mais vantajoso (análise enxuta do lote P2 da /slot S3)
+> **Explicação do Tutor:**
+> No CPC 46 a ordem é fixa: ==mercado principal== (maior volume e atividade) e, só na falta dele, ==mercado mais vantajoso==. Com acesso ao principal, o preço dele vale mesmo que outro mercado pague mais.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#2. Onde a Transação Ocorre: Mercado Principal × Mercado Mais Vantajoso]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1669` · CPC 46, item 16 a 18
+
+> [!question]- 23/11/2026 · P2 - Contabilidade Avançada e de Custos · transporte deduz, transação não (análise enxuta do lote P2 da /slot S3)
+> **Explicação do Tutor:**
+> Valor justo = ==preço − transporte==. O ==custo de transação== só ajuda a eleger o mercado mais vantajoso e vai para a despesa. Exemplo da nota: Recife 28 − 3 de frete = 25 (a comissão de 1 não sai).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Custo | Escolhe o mercado? | Deduz do valor justo? |
+> > | --- | --- | --- |
+> > | Transação | sim | não |
+> > | Transporte | sim | sim (localização é característica) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#3. Tratamento Crítico de Custos de Transação vs. Custos de Transporte]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1681-1685` · CPC 46, itens 25 e 26
+
+> [!question]- 23/11/2026 · P2 - Contabilidade Avançada e de Custos · similar em mercado ativo é nível 2 (análise enxuta do lote P2 da /slot S3)
+> **Explicação do Tutor:**
+> Nível 1 = ==idêntico + mercado ativo + sem ajuste==. Basta perder uma dessas condições (similar, ou mercado não ativo) para virar ==nível 2==. Fonte interna = nível 3.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Nível | Dado de entrada |
+> > | --- | --- |
+> > | 1 | preço cotado não ajustado, item idêntico, mercado ativo |
+> > | 2 | observável, exceto nível 1 (similar; ou mercado não ativo; curvas de juros) |
+> > | 3 | não observável (projeção interna) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#5. Hierarquia de Valor Justo (Níveis 1, 2 e 3)]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1732-1734` · CPC 46, itens 76, 81 e 86
+
+> [!question]- 23/11/2026 · P2 - Contabilidade Avançada e de Custos · adicional declarado depois do período só vai à nota explicativa (análise enxuta do lote P2 da /slot S3)
+> **Explicação do Tutor:**
+> Só o ==mínimo obrigatório== vai direto ao passivo. O adicional declarado ==antes== do encerramento fica no PL até a assembleia; declarado ==depois==, não se contabiliza, só aparece em nota explicativa.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Dividendo | Onde fica |
+> > | --- | --- |
+> > | Mínimo obrigatório | Passivo (Dividendos a Pagar) |
+> > | Adicional declarado antes do encerramento | PL, até a assembleia aprovar |
+> > | Adicional declarado depois do encerramento | Só nota explicativa |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#- Dividendos e Juros sobre Capital Próprio; e]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5803-5807`
+
+> [!question]- 23/11/2026 · P2 - Contabilidade Avançada e de Custos · subvenção passa pelo resultado antes da reserva de incentivos (análise enxuta do lote P2 da /slot S3)
+> **Explicação do Tutor:**
+> Subvenção = ==receita na DRE==, sempre. Só depois, por ==proposta da administração + assembleia== (art. 195-A), a parcela do lucro dela decorrente vai para a reserva de incentivos fiscais e pode sair da base do dividendo obrigatório.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#- Subvenções (CPC 07);]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:7385-7387` · `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3956` (Lei 6.404, art. 195-A)
+
+> [!question]- 23/11/2026 · P2 - Contabilidade Avançada e de Custos · dividendo até 6 meses da compra reduz o custo (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Participação ao custo: dividendo recebido ==até 6 meses== da compra ==reduz o custo== (o preço já incluía esse lucro). Depois de 6 meses, é ==receita de dividendos==. No MEP o dividendo sempre baixa o investimento.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Dividendo de participação ao custo | Registro |
+> > | --- | --- |
+> > | Até 6 meses da aquisição | C Investimento (reduz o custo) |
+> > | Depois de 6 meses | C Receita de Dividendos (DRE) |
+> > | Participação no MEP (qualquer prazo) | C Investimento |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5499-5500` · `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5509` (RIR, art. 416)
+
+> [!question]- 23/11/2026 · P2 - Contabilidade Avançada e de Custos · ORA reflexo vai ao PL, não à receita de equivalência (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> No MEP só o ==lucro ou prejuízo== da investida vira receita de equivalência. O ==ORA reflexo== ajusta o investimento contra o PL da investidora, e o ==dividendo== só troca investimento por dividendos a receber.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Evento na investida | Investimento | DRE da investidora |
+> > | --- | --- | --- |
+> > | Lucro | + % | sim (equivalência) |
+> > | ORA | + ou − % | não (vai ao PL) |
+> > | Dividendos | − % | não |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5609-5614` · lupa em `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5619-5626` (CPC 18, item 10)
+
+> [!question]- 23/11/2026 · P2 - Contabilidade Avançada e de Custos · LÑR só sobre a parte em estoque, líquida de tributos (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> LÑR = lucro intragrupo × ==% ainda em estoque== × (1 − alíquota). Na ==coligada==, deduz do lucro da investida e depois aplica o %; na ==controlada==, aplica o % e depois deduz o LÑR inteiro.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Filtro | Conta | Valor |
+> > | --- | --- | --- |
+> > | ① parte em estoque | 60.000 × 50% | 30.000 |
+> > | ② líquido de IR/CSLL | 30.000 × 0,66 | 19.800 |
+> > | ③ coligada: deduz e aplica % | (400.000 − 19.800) × 30% | 114.060 |
+> > | controlada (comparação) | 400.000 × 30% − 19.800 | 100.200 |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#6. Resultado da Equivalência Patrimonial (REP)]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5585-5586` · `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5687-5703` · `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5714-5716` (CPC 18, item 28)
+
+> [!question]- 23/11/2026 · P2 - Contabilidade Avançada e de Custos · principal do arrendamento vai ao financiamento (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Na DFC pergunte ==de onde vem o dinheiro==: arrendamento é dívida, então o principal pago é ==FCF== (item 17-e). Os juros seguem a política de juros. O ativo entrou sem caixa e só aparece em nota explicativa.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Pagamento | Atividade |
+> > | --- | --- |
+> > | Principal do arrendamento | FCF |
+> > | Juros do arrendamento | política de juros (FCO ou FCF) |
+> > | Arrendamento curto ou de baixo valor | FCO |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#- Demonstração de Fluxo de Caixa (CPC 03)]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:7182` · `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:7221-7224` (CPC 03, itens 12 e 17-e)
+
+> [!question]- 23/11/2026 · P2 - Contabilidade Avançada e de Custos · controlada reconhece todo o prejuízo, com provisão (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> ==Coligada== para no zero; só gera passivo com garantia ou obrigação assumida. ==Controlada== (item 39A) reconhece ==todo o prejuízo==, com provisão no passivo, porque o individual tem de bater com o consolidado.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Investida | Perda além do zero | Passivo |
+> > | --- | --- | --- |
+> > | Coligada / joint venture | para no zero | só com garantia ou obrigação assumida |
+> > | Controlada | reconhece tudo | provisão para perdas, sempre |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5659-5667` (CPC 18, itens 38, 39 e 39A)
+
 ### 22/11
 
 > [!question]- 22/11/2026 · P2 - Contabilidade Avançada e de Custos · waiver obtido até a data do balanço, com carência de 12 meses ou mais, mantém no não circulante (análise enxuta do lote P1 da /slot S4)

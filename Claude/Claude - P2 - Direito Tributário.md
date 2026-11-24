@@ -8,6 +8,21 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 23/11
+
+> [!question]- 23/11/2026 · P2 - Direito Tributário · produção de eventos volta à regra geral do estabelecimento prestador (análise enxuta do lote P5 da /slot S5)
+> **Explicação do Tutor:**
+> Item 12 (diversão) = ISS ==onde o evento acontece==; mas a ==produção== do evento (12.13) é exceção e volta ao ==estabelecimento prestador==. Lembre: execução no palco, produção no escritório.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Serviço | Onde se paga o ISS |
+> > | --- | --- |
+> > | espetáculo, show, diversão (item 12) | local da execução |
+> > | produção do evento (12.13) | estabelecimento prestador (regra geral) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#2. Imposto sobre Serviços - ISS]] — `MATERIAS/P2 - Direito Tributário.md:6306` · LC 116/2003, art. 3º, XVIII
+
 ### 22/11
 
 > [!question]- 22/11/2026 · P2 - Direito Tributário · escritura não é fato gerador do ITBI; só o registro no Registro de Imóveis (reincidente) (análise enxuta do lote P6 da /slot S4)

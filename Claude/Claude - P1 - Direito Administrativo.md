@@ -8,6 +8,49 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 23/11
+
+> [!question]- 23/11/2026 · P1 - Direito Administrativo · vedação à recontratação não impede disputar a licitação (análise enxuta do lote P4 da /slot S4)
+> **Explicação do Tutor:**
+> ADI 6.890: é ==constitucional vedar a recontratação direta== da empresa na mesma emergência; ela ==pode disputar a licitação substitutiva==. A vedação é da via direta, não da competição.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Administrativo#Jurisprudência em Matéria Administrativa]] — `MATERIAS/P1 - Direito Administrativo.md:6129` (STF, ADI 6.890, 06/09/2024; Lei 14.133, art. 75, VIII)
+
+> [!question]- 23/11/2026 · P1 - Direito Administrativo · município pode vedar parentes de agentes políticos, não de todo servidor (análise enxuta do lote P4 da /slot S4)
+> **Explicação do Tutor:**
+> Tema 1.001: lei ==municipal pode vedar== a licitação com empresas de parentes de ==prefeito, vice, vereadores e secretários==; não pode alcançar parentes de ==servidores efetivos sem cargo em comissão ou função de confiança==.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Administrativo#Jurisprudência em Matéria Administrativa]] — `MATERIAS/P1 - Direito Administrativo.md:6131` (STF, Tema 1.001, RE 910.552)
+
+> [!question]- 23/11/2026 · P1 - Direito Administrativo · fim da culpa não alcança condenação transitada (análise enxuta do lote P4 da /slot S4)
+> **Explicação do Tutor:**
+> Tema 1.199: o fim da improbidade culposa ==retroage só sem trânsito em julgado==; com trânsito, ==nem na execução==. Os ==novos prazos de prescrição não retroagem==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Fim da culpa | Novos prazos de prescrição |
+> > | --- | --- | --- |
+> > | Com trânsito em julgado | não retroage (nem na execução) | não retroagem |
+> > | Sem trânsito | retroage; juiz verifica o dolo | não retroagem; contam de 26/10/2021 |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Administrativo#Improbidade administrativa (Lei 8.429/92 com as alterações de 2021)]] — `MATERIAS/P1 - Direito Administrativo.md:5643-5644` · `MATERIAS/P1 - Direito Administrativo.md:6171` (STF, ARE 843.989, Tema 1.199)
+
+> [!question]- 23/11/2026 · P1 - Direito Administrativo · ressarcimento fundado em decisão de TC prescreve (análise enxuta do lote P4 da /slot S4)
+> **Explicação do Tutor:**
+> Imprescritível é só o ==ressarcimento por ato doloso da LIA==. ==Sanções== prescrevem sempre, e o ressarcimento ==fundado em decisão de TC== também prescreve (Tema 899).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Pretensão | Prescreve? | Base |
+> > | --- | --- | --- |
+> > | Sanções da LIA | sim, sempre | art. 23 |
+> > | Ressarcimento por ato doloso da LIA | não | RE 852.475 |
+> > | Ressarcimento fundado em decisão de TC | sim | Tema 899 |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Administrativo#Improbidade administrativa (Lei 8.429/92 com as alterações de 2021)]] — `MATERIAS/P1 - Direito Administrativo.md:6025` · `MATERIAS/P1 - Direito Administrativo.md:6190` (STF, RE 852.475 e Tema 899)
+
 ### 22/11
 
 > [!question]- 22/11/2026 · P1 - Direito Administrativo · serviço especial por menor preço: 25 dias úteis; o 10 é do serviço comum (análise enxuta do lote P1 da /slot S4)

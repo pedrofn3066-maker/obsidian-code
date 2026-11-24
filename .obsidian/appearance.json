@@ -19,7 +19,7 @@
   "nativeMenus": true,
   "baseFontSizeAction": true,
   "translucency": false,
-  "accentColor": "#c0b430",
+  "accentColor": "",
   "interfaceFontFamily": "",
   "textFontFamily": "",
   "monospaceFontFamily": "Arial"

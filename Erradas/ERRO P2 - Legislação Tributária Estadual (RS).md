@@ -41,7 +41,7 @@ tags:
 
 ### 23/11
 
-> [!calendar]- 📅 23/11/2026 (1 dúvida · clique para expandir)
+> [!calendar]- 📅 23/11/2026 (12 dúvidas · clique para expandir)
 > > [!question]- 23/11 11:02 · Legislação Tributária Estadual (RS) · Treino de multas da Lei 6.537/73 pela /revisao (estilo FCC, item ilustrativo, sem lastro de prova) — omitir registro de entrada é 5% (mín. 5 UPF-RS); de saída isenta, 10 UPF-RS fixas (reincidente)
 > > A fiscalização constata que um contribuinte deixou de registrar a nota fiscal de entrada de mercadorias no valor de R$ 50.000 e deixou de registrar uma nota de saída isenta. Pela Lei 6.537/73 (RS), as multas dessas duas infrações são, respectivamente:
 > >
@@ -74,6 +74,301 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]]
 > > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7863 e :7856 (Lei 6.537/73, art. 11, III, b e c; II, d)
+>
+> > [!question]- 23/11 11:35 · LTE RS · Treino de Constituição do Estado (sistema tributário) pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — regulamentação consolidada no máximo a cada 2 anos
+> > Segundo a Constituição do Estado, o Poder Executivo publicará regulamentação tributária consolidada:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">anualmente, junto com a lei orçamentária.</mark>
+> > (B) a cada quatro anos, junto com o plano plurianual.
+> > (C) somente quando houver alteração da lei do imposto.
+> > (D) a cada cinco anos, no máximo.
+> > (E) <mark style="background:#affad1">no máximo a cada dois anos.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A CE-RS obriga o Executivo a ==consolidar e publicar a regulamentação tributária== com periodicidade máxima de <span class="g-prazo">dois anos</span>. Não há vínculo com a lei orçamentária anual (A) nem com o PPA (B): o prazo é próprio do sistema tributário e é um teto ("no máximo"), não uma data fixa.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC troca o teto de 2 anos por ciclos orçamentários (anual, PPA de 4 anos).
+> >
+> > > [!quote]- 📜 Texto literal — CE-RS, art. 140, § 2º
+> > > O Poder Executivo estadual fará publicar, no máximo a cada dois anos, regulamentação tributária consolidada.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Constituição do Estado do RS: disposições gerais e impostos do Estado]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:50 e 69 · CE-RS, art. 140, § 2º (DocumentoPdf.pdf, p. 18)
+>
+> > [!question]- 23/11 11:35 · LTE RS · Treino de diferimento (Lei 8.820/89) pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — diferimento parcial: piso de 4% e pode alcançar a ST
+> > O Executivo gaúcho quer instituir diferimento parcial numa operação com mercadoria destinada à comercialização. A lei permite isso desde que:
+> >
+> > (A) o valor a pagar não fique abaixo de 12%.
+> > (B) a parcela diferida não passe de 4%.
+> > (C) haja convênio no CONFAZ ratificado pela Assembleia.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">a mercadoria não esteja sujeita à substituição tributária, vedação absoluta.</mark>
+> > (E) <mark style="background:#affad1">não resulte valor a pagar inferior a 4%.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O diferimento parcial tem um ==piso de imposto a pagar==: a operação não pode resultar em valor a pagar <span class="g-num">inferior a 4%</span> (era 12% na redação antiga). A ST **não** é vedação: a lei <span class="g-cond">autoriza</span> o Executivo a aplicar o diferimento parcial a mercadorias sujeitas à substituição tributária, nos termos do regulamento. Você lembrou do 4% certo, mas a lembrança forte da ST veio de outro ponto: no diferimento integral do art. 31, a saída submetida à ST da Seção III é caso de "não ocorre" (§ 2º, a, 3), e esse mesmo item já ressalva o § 8º, II.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | ST |
+> > > | --- | --- |
+> > > | Diferimento do art. 31 (integral) | saída submetida à ST: **não ocorre** (§ 2º, a, 3), observado o § 8º, II |
+> > > | Diferimento parcial (§ 8º, I) | o Executivo **pode autorizar** a aplicação à ST (§ 8º, II) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Vedação absoluta": a ressalva do § 2º, a, 3 aponta justamente para a permissão do § 8º, II. Reincidência no ponto do diferimento parcial (errou em 18/11 a exceção).
+> >
+> > > [!quote]- 📜 Texto literal — Lei 8.820/89, art. 31, § 8º, II
+> > > II - autorizar que o diferimento parcial seja aplicado nas operações com mercadorias submetidas ao regime de substituição tributária nos termos da Seção III, nos termos e condições previstos em regulamento.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Obrigação principal: diferimento]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:3128 e 3236 · Lei 8.820/89, art. 31, § 8º (p. 69-72)
+>
+> > [!question]- 23/11 11:35 · LTE RS · Treino de TARF (Lei 6.537/73) pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — quórum: Plenário 2/3, Câmaras totalidade
+> > Sobre o funcionamento do TARF, é correto afirmar:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">o Plenário funciona com maioria absoluta e as Câmaras com dois terços dos membros.</mark>
+> > (B) <mark style="background:#affad1">o Plenário funciona com a presença mínima de dois terços dos membros, e as Câmaras com a totalidade, assegurada a representação paritária.</mark>
+> > (C) o Presidente do TARF vota em todos os processos e ainda tem o voto de qualidade.
+> > (D) a ausência dos Defensores da Fazenda impede a deliberação.
+> > (E) as Câmaras decidem por unanimidade.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O quórum é mais exigente no órgão menor: o ==Plenário== funciona com a presença mínima de <span class="g-num">dois terços</span> dos membros e as ==Câmaras== com a <span class="g-num">totalidade</span>, para garantir a paridade Fazenda × contribuintes. Os dois decidem por maioria, e os Presidentes só desempatam. A alternativa A deslocou os 2/3 do Plenário para as Câmaras.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Órgão | Presença mínima | Decide por |
+> > > | --- | --- | --- |
+> > > | Plenário | 2/3 dos membros | maioria |
+> > > | Câmaras | totalidade (paritária) | maioria |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O CBPT também tem 2/3 e maioria simples; no TARF, a Câmara exige a totalidade.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 6.537/73, art. 99
+> > > Art. 99 - O Plenário do TARF funcionará com a presença mínima de dois terços dos seus membros e as Câmaras com a sua totalidade, assegurada a representação paritária, e decidirão por maioria de votos.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Tribunal Administrativo de Recursos Fiscais (TARF)]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9131 e 9173 · Lei 6.537/73, art. 99 (p. 32)
+>
+> > [!question]- 23/11 11:35 · LTE RS · Treino de transação (Lei 6.537/73) pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — redução da multa: 30% desistência do recurso, 20% sem embargos
+> > Considere: (I) o sujeito passivo ajuizou ação para desconstituir o crédito, a sentença foi favorável ao réu e ele desiste do recurso, pagando de uma só vez em 30 dias do trânsito em julgado; (II) na execução fiscal, o devedor não oferece embargos e paga de uma só vez no prazo para oferecê-los. A multa pode ser reduzida, respectivamente, em:
+> >
+> > (A) 20% e 30%.
+> > (B) 30% e 30%.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">50% e 20%.</mark>
+> > (D) <mark style="background:#affad1">30% e 20%.</mark>
+> > (E) 20% e 20%.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A transação premia quem ==abre mão do litígio== pagando à vista: quem perdeu a ação e ==desiste do recurso== tem a multa reduzida em <span class="g-num">30%</span>; quem ==não embarga== a execução fiscal, em <span class="g-num">20%</span>. Você acertou os 20% e inflou os 30% para 50%: não há redução de 50% nesse Título.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Não confundir com as reduções de multa por pagamento ou parcelamento do Auto de Lançamento, que são outro mecanismo da Lei 6.537.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Demais formas de extinção do crédito tributário: dação em pagamento e transação]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9409, 9410, 9416 e 9424 · Lei 6.537/73, arts. 131 e 132 (p. 38-39)
+>
+> > [!question]- 23/11 11:56 · LTE RS · Treino de dação em pagamento (Lei 6.537/73) pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — bem acima de 75%: sem indenização da diferença ou outro bem em 15 dias
+> > Avaliado, o imóvel oferecido em dação vale mais de 75% do débito da proposta. O proponente pode, por escrito:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">receber em precatório a indenização da diferença.</mark>
+> > (B) <mark style="background:#affad1">pedir a dação equivalente ao percentual, sem direito a indenização da diferença, ou oferecer outro bem em até 15 dias da ciência da avaliação, uma só vez.</mark>
+> > (C) aditar a proposta incluindo outros débitos até atingir o valor do bem.
+> > (D) renovar a proposta original, incluindo débitos posteriores.
+> > (E) oferecer outro bem quantas vezes quiser, até o fim do processo.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O Estado ==nunca devolve a diferença==: se o bem passa de 75% do débito, o proponente escolhe entre a dação limitada ao percentual, <span class="g-cond">sem direito a indenização</span> da diferença, ou oferecer outro bem em <span class="g-prazo">15 dias</span> da ciência da avaliação, <span class="g-num">uma só vez</span>. A alternativa A inventa uma indenização em precatório; a lei a afasta "a qualquer título". C e D erram porque a proposta original não pode ser renovada, substituída nem aditada.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Precatório aparece na Lei 15.038/17 (compensação de Dívida Ativa), não na dação.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 6.537/73, art. 126, § 2º, a
+> > > a) propor que a dação em pagamento se efetive equivalente ao percentual antes mencionado, hipótese em que não lhe caberá o direito de exigir indenização, a qualquer título, da diferença;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Demais formas de extinção do crédito tributário: dação em pagamento e transação]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9309 e 9358-9364 · Lei 6.537/73, art. 126, §§ 2º e 3º (p. 37)
+>
+> > [!question]- 23/11 11:56 · LTE RS · Treino de TARF (Lei 6.537/73) pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — impedimentos dos membros do TARF
+> > Os membros do TARF estão impedidos de discutir e votar processos, EXCETO:
+> >
+> > (A) <mark style="background:#affad1">os de contribuinte do mesmo setor econômico da entidade que os indicou.</mark>
+> > (B) os de interesse de parentes seus até o terceiro grau, inclusive.
+> > (C) os de interesse de empresa de que sejam acionistas.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">aqueles em que tenham proferido decisão de mérito na primeira instância.</mark>
+> > (E) os de interesse de empresa a que estejam ligados por vínculo profissional.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O impedimento protege a ==imparcialidade concreta==: interesse próprio ou de parente até o 3º grau, vínculo com a empresa (diretor, sócio, acionista, conselheiro fiscal, assessor, vínculo profissional) e ==ter julgado o mérito na 1ª instância== (quem já decidiu não revisa a própria decisão). Ser indicado por uma federação do mesmo setor do contribuinte **não** impede: a representação dos contribuintes é da essência do TARF paritário.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 6.537/73, art. 105, III
+> > > III - em que houverem proferido decisão sobre o mérito, na primeira instância.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Tribunal Administrativo de Recursos Fiscais (TARF)]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9133 e 9198 · Lei 6.537/73, art. 105 (p. 33)
+>
+> > [!question]- 23/11 11:56 · LTE RS · Treino de dação e transação (Lei 6.537/73) pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — reutilização só depois de 24 meses
+> > Quem extinguiu um crédito por dação em pagamento ou por transação só pode voltar a usar qualquer dessas formas:
+> >
+> > (A) depois de 12 meses da efetivação.
+> > (B) <mark style="background:#affad1">depois de 24 meses da efetivação.</mark>
+> > (C) depois de 36 meses da efetivação.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">depois de quitado o saldo remanescente.</mark>
+> > (E) a qualquer tempo, sem restrição.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A lei põe uma ==quarentena== no benefício: dação ou transação só pode ser reutilizada pelo beneficiário depois de <span class="g-prazo">24 meses</span> da efetivação. O saldo remanescente (D) é outra regra: é pago de uma só vez ou por moratória, e não libera nova dação. Os 36 meses (C) são de outra hipótese: quem substituiu o bem não faz nova proposta antes disso.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Prazo | Regra |
+> > > | --- | --- |
+> > > | 24 meses | reutilizar dação ou transação, contados da efetivação |
+> > > | 36 meses | nova proposta de quem substituiu o bem |
+> > > | 15 dias | oferecer outro bem, da ciência da avaliação |
+> > > | 90 dias | documentação e escritura pública |
+> >
+> > > [!quote]- 📜 Texto literal — Lei 6.537/73, art. 114, § 2º
+> > > § 2º - A utilização de qualquer das formas previstas neste Título somente poderá ser reutilizada pelo beneficiário decorridos 24 (vinte e quatro) meses de sua efetivação.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Demais formas de extinção do crédito tributário: dação em pagamento e transação]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9263 e 9279 · Lei 6.537/73, art. 114, § 2º (p. 34)
+>
+> > [!question]- 23/11 12:19 · LTE RS · Treino de dação em pagamento (Lei 6.537/73) pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — bens da dação: alienação sem autorização legislativa específica
+> > Sobre a dação em pagamento de imóveis, assinale a INCORRETA:
+> >
+> > (A) O imóvel deve estar situado no Estado, desonerado e livre de ônus.
+> > (B) Sendo rural, no mínimo 80% da área total deve ser própria para agricultura ou pecuária.
+> > (C) Na data do registro, 25% do crédito extinto são creditados à conta dos municípios.
+> > (D) <mark style="background:#affad1">Os imóveis recebidos só podem ser alienados pelo Executivo com autorização legislativa específica para cada bem.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">Os créditos de imposto inscritos em Dívida Ativa após 30/4/1999 não podem ser extintos por dação de imóvel.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Os bens recebidos em dação entram no patrimônio do Estado com ==disponibilidade plena==: o Executivo pode aliená-los a título oneroso <span class="g-cond">independentemente de autorização legislativa específica</span>, por valor não inferior ao do recebimento atualizado. A E, que você marcou, é verdadeira: créditos de imposto inscritos depois de 30/4/1999 não podem ser extintos por dação de imóvel (art. 114, § 4º). A lei autorizativa existe só do lado do município que quer comprar o bem.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A lei autorizativa do art. 129 é do município interessado, não do Estado que aliena.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 6.537/73, art. 129, caput
+> > > Art. 129 - O Poder Executivo poderá alienar, a título oneroso, os bens recebidos nos termos desta lei independentemente de autorização legislativa específica.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Demais formas de extinção do crédito tributário: dação em pagamento e transação]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9311 e 9384 · Lei 6.537/73, arts. 114, § 4º, e 129 (p. 34 e 38)
+>
+> > [!question]- 23/11 12:28 · LTE RS · Treino de transação (Lei 6.537/73) pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — desistiu do recurso após perder no TJ: multa -30%, não 20%
+> > A Comercial Serrana ajuizou ação para anular um Auto de Lançamento e perdeu no Tribunal de Justiça. Ela desiste do recurso e paga todo o crédito, em moeda e de uma só vez, 20 dias depois do trânsito em julgado. A multa do Auto:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">pode ser reduzida em 20%, porque o crédito já estava em litígio.</mark>
+> > (B) pode ser reduzida em 50%, por pagamento integral à vista.
+> > (C) <mark style="background:#affad1">pode ser reduzida em 30%.</mark>
+> > (D) não pode ser reduzida, porque a redução só existe na execução fiscal sem embargos.
+> > (E) pode ser reduzida em 30%, desde que o pagamento seja parcelado em até 30 parcelas.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Quem ==perdeu a ação e desiste do recurso==, pagando à vista em até <span class="g-prazo">30 dias do trânsito em julgado</span>, tem a multa reduzida em <span class="g-num">30%</span>. Os <span class="g-num">20%</span> são de outra porta: a ==execução fiscal sem embargos==, paga à vista no prazo dos embargos. Âncora: o 30 aparece duas vezes na mesma regra (30% e 30 dias); a execução fiscal fica com o 20.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Redução da multa | Pagamento |
+> > > | --- | --- | --- |
+> > > | perdeu a ação e desiste do recurso | 30% | à vista, em 30 dias do trânsito |
+> > > | execução fiscal sem embargos | 20% | à vista, no prazo dos embargos |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência no mesmo dia: no S2 você inflou os 30% para 50%; agora trocou pelos 20% da execução fiscal.
+> >
+> > > [!tip] 💡 Macete
+> > > Desistiu do recurso: 30% e 30 dias. Não embargou: 20%.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Demais formas de extinção do crédito tributário: dação em pagamento e transação]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9409, 9410 e 9416 · Lei 6.537/73, arts. 131 e 132 (pdf-md vigente:1329 e 1342, p. 38-39)
+>
+> > [!question]- 23/11 15:16 · LTE RS · Treino de TARF (Lei 6.537/73) pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — presidência substituta: Juiz mais antigo, depois o mais idoso
+> > No impedimento ocasional e simultâneo do Presidente e dos três Vice-Presidentes do TARF, a Presidência cabe:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">ao Secretário de Estado da Fazenda.</mark>
+> > (B) <mark style="background:#affad1">ao mais antigo dos Juízes presentes ou, sendo iguais na antiguidade, ao mais idoso.</mark>
+> > (C) ao mais idoso dos Juízes presentes ou, sendo iguais na idade, ao mais antigo.
+> > (D) ao Defensor da Fazenda mais antigo.
+> > (E) a um Juiz representante da Fazenda, escolhido por sorteio.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A falta ==ocasional== da cúpula do TARF se resolve ==dentro do próprio colegiado==: preside o <span class="g-cond">mais antigo dos Juízes presentes</span> e, no empate de antiguidade, o <span class="g-cond">mais idoso</span>. O Secretário da Fazenda (A) só entra por fora em duas hipóteses da lei: nomeia e demite o Presidente e os Vices, e avoca os julgamentos quando o quórum trava por 5 sessões seguidas pela ausência dos contribuintes. Levar a presidência para um agente da Fazenda quebraria a equidistância que a lei exige de quem preside.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Quem age |
+> > > | --- | --- |
+> > > | falta ocasional do Presidente e dos 3 Vices | Juiz mais antigo presente; empate: o mais idoso |
+> > > | 5 sessões seguidas sem quórum (ausência dos contribuintes) | Secretário da Fazenda avoca |
+> > > | nomeação e demissão do Presidente e dos Vices | Secretário da Fazenda, livremente |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A ordem é antiguidade primeiro, idade depois (a alternativa C inverte).
+> >
+> > > [!quote]- 📜 Texto literal — Lei 6.537/73, art. 101
+> > > Art. 101 - No impedimento ocasional e simultâneo do Presidente e dos Vice-Presidentes, exerce a Presidência do TARF o mais antigo dos Juízes presentes ou, sendo iguais na antigüidade, o mais idoso.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Tribunal Administrativo de Recursos Fiscais (TARF)]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9189 (só no texto literal; o resumo omite) · Lei 6.537/73, art. 101 (pdf-md vigente:1103)
+>
+> > [!question]- 23/11 15:53 · LTE RS · Treino de TARF (Lei 6.537/73) pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — presidência das Câmaras: Presidente a 1ª, 1º Vice a 2ª, 2º Vice a Suplementar
+> > Sobre a presidência das Câmaras do TARF, é correto afirmar:
+> >
+> > (A) <mark style="background:#affad1">O Presidente do TARF preside também a Primeira Câmara, e o Primeiro Vice-Presidente preside a Segunda.</mark>
+> > (B) Cada Câmara elege o seu Presidente entre os Juízes que a compõem.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">A Câmara Suplementar é presidida pelo Terceiro Vice-Presidente.</mark>
+> > (D) Os Presidentes das Câmaras votam em todos os processos e ainda têm o voto de desempate.
+> > (E) O Presidente do TARF preside a Câmara Suplementar enquanto ela funcionar.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > As presidências seguem ==a ordem da cúpula, na ordem das Câmaras==: o Presidente do TARF preside a <span class="g-comp">Primeira Câmara</span>, o 1º Vice a <span class="g-comp">Segunda</span> e o <span class="g-comp">2º Vice</span> a Suplementar. O 3º Vice fica sem Câmara. Você puxou o 3º Vice para a terceira Câmara pela contagem, mas a fila anda um degrau só: Presidente, 1º Vice, 2º Vice.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Órgão | Presidente |
+> > > | --- | --- |
+> > > | Plenário e 1ª Câmara | Presidente do TARF |
+> > > | 2ª Câmara | 1º Vice-Presidente |
+> > > | Câmara Suplementar | 2º Vice-Presidente |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A contagem 3ª Câmara → 3º Vice é a armadilha: a Suplementar fica com o 2º Vice.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 6.537/73, art. 99, § 6º
+> > > § 6º - O Presidente do TARF exercerá, também, a Presidência da Primeira Câmara, cabendo ao Primeiro Vice-presidente o exercício da Presidência da Segunda Câmara.. A Câmara Suplementar será presidida pelo Segundo Vice-presidente.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Tribunal Administrativo de Recursos Fiscais (TARF)]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9185 (só no texto literal; o resumo omite) · Lei 6.537/73, art. 99, § 6º
 
 ### 22/11
 

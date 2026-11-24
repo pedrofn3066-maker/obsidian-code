@@ -3,7 +3,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 175.66666666666666
+    "scroll": 11.15
   },
   "Painel/Fila de revisão por tópico.md": {
     "expandedKeys": [
@@ -30,7 +30,7 @@
   },
   "Painel/Hoje.md": {
     "expandedKeys": [],
-    "scroll": 0,
+    "scroll": 23.632943568886628,
     "cursor": {
       "from": {
         "line": 3,
@@ -146,7 +146,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 0
+    "scroll": 29.879862700228834
   },
   "Erradas/ERRO DIREITO ADMINISTRATIVO.md": {
     "expandedKeys": [
@@ -253,7 +253,7 @@
       "item-2-321",
       "item-2-327"
     ],
-    "scroll": 8405.729583333334
+    "scroll": 6852.494283201408
   },
   "SEFAZ RS/Meta Guruja.md": {
     "expandedKeys": [
@@ -642,13 +642,13 @@
   },
   "Flashcards.md": {
     "expandedKeys": [],
-    "scroll": 3.4191464861377483
+    "scroll": 0
   },
   "CLAUDE.md": {
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 12.307326982606131
+    "scroll": 0
   },
   "Painel/Slots (Grade Semanal).md": {
     "expandedKeys": [],
@@ -702,5 +702,28 @@
       "item-1-0"
     ],
     "scroll": 49.27904761904762
+  },
+  "Painel/Revisar hoje.md": {
+    "expandedKeys": [],
+    "scroll": 4.760450160771704
+  },
+  "Revisar hoje.md": {
+    "expandedKeys": [],
+    "scroll": 0
+  },
+  "Detalhes/Questoes/Paineis/Evolucao.md": {
+    "expandedKeys": [
+      "item-1-0"
+    ],
+    "scroll": 0
+  },
+  "Detalhes/Questoes/Paineis/Mes por bloco.md": {
+    "expandedKeys": []
+  },
+  "Detalhes/Questoes/Paineis/Paineis.md": {
+    "expandedKeys": []
+  },
+  "Detalhes/Questoes/Paineis/Semana por materia.md": {
+    "expandedKeys": []
   }
 }

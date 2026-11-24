@@ -29,6 +29,33 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 23/11
+
+> [!calendar]- 📅 23/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 23/11 17:16 · Direito Constitucional · Treino de mandado de segurança (Súmula 430) pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — reconsideração administrativa não interrompe o prazo do MS
+> > O interessado pediu reconsideração administrativa de um ato e depois quer impetrar mandado de segurança. O pedido de reconsideração
+> >
+> > (A) interrompe o prazo do mandado de segurança.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">suspende o prazo do mandado de segurança até a decisão.</mark>
+> > (C) reabre o prazo por inteiro.
+> > (D) é condição para impetrar o mandado de segurança.
+> > (E) <mark style="background:#affad1">não interrompe o prazo do mandado de segurança.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O prazo do MS conta da ciência do ato e ==corre mesmo enquanto se pede reconsideração==: o pedido administrativo não interrompe nem suspende esse prazo. Quem insiste na via administrativa arrisca perder o MS. **(B)** tratou a reconsideração como causa suspensiva, que a súmula não admite.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Interromper e suspender são os dois verbos-isca; a súmula nega o efeito sobre o prazo.
+> >
+> > > [!quote]- 📜 Texto literal — Súmula STF 430
+> > > Pedido de reconsideração na via administrativa não interrompe o prazo para o mandado de segurança.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Jurisprudência: remédios constitucionais]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Constitucional.md:4625` · `MATERIAS/P1 - Direito Constitucional.md:4639` (Súmula STF 430)
+
 ### 21/11
 
 > [!calendar]- 📅 21/11/2026 (1 dúvida · clique para expandir)

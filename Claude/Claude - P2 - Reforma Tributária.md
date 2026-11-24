@@ -8,6 +8,47 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 23/11
+
+> [!question]- 23/11/2026 · P2 - Reforma Tributária · o PAF do IBS é matéria de lei complementar; a alíquota é de cada ente (análise enxuta do lote P5 da /slot S5)
+> **Explicação do Tutor:**
+> No IBS, a ==lei complementar nacional== uniformiza as regras: inclusive o ==processo administrativo fiscal== (§ 5º, VII). O que fica com cada ente é a ==alíquota própria==, por lei específica. Na prova, "EXCETO" com alíquota do ente é o intruso da lista.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Quem define | O quê |
+> > | --- | --- |
+> > | Lei complementar (§ 5º) | distribuição, compensação, ressarcimento, destino, bens de capital, regimes aduaneiros, PAF, cashback, acessórias |
+> > | Lei específica de cada ente (§ 1º, V) | a alíquota própria |
+> > | Senado (resolução) | a alíquota de referência |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Art. 156-A, § 5º: reservas de lei complementar]] — `MATERIAS/P2 - Reforma Tributária.md:220` e `:256` · Resumo EC 132/2023 (VINTEUM), pp. 14–16
+
+> [!question]- 23/11/2026 · P2 - Reforma Tributária · transporte coletivo do regime específico não inclui o urbano (análise enxuta do lote P5 da /slot S5)
+> **Explicação do Tutor:**
+> Transporte coletivo no regime específico do IBS: ==rodoviário intermunicipal e interestadual, ferroviário e hidroviário==. Urbano fica fora; o aéreo entra só como ==aviação regional==, no inciso da hotelaria e do turismo.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Inciso do § 6º | Setores |
+> > | --- | --- |
+> > | IV | hotelaria, parques, agências de turismo, bares e restaurantes, SAF, aviação regional |
+> > | VI | transporte coletivo rodoviário intermunicipal e interestadual, ferroviário e hidroviário |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Art. 156-A, § 6º: regimes específicos de tributação]] — `MATERIAS/P2 - Reforma Tributária.md:292` e `:324` · Resumo EC 132/2023 (VINTEUM), pp. 17–19
+
+> [!question]- 23/11/2026 · P2 - Reforma Tributária · operações de tratado e missões diplomáticas têm regime específico (análise enxuta do lote P5 da /slot S5)
+> **Explicação do Tutor:**
+> Seis regimes específicos: ==combustíveis==, ==financeiros/imóveis/saúde/prognósticos==, ==cooperativas==, ==hotelaria e turismo==, ==tratados (missões diplomáticas)== e ==transporte coletivo==. Exportação não está lá: tem ==não incidência== com manutenção de créditos.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Regime específico (§ 6º) | Fora do § 6º |
+> > | --- | --- |
+> > | combustíveis; financeiros, imóveis, saúde, prognósticos; cooperativas; hotelaria e turismo; tratados; transporte coletivo | exportação (não incidência, § 1º, III) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Art. 156-A, § 6º: regimes específicos de tributação]] — `MATERIAS/P2 - Reforma Tributária.md:291` e `:322`; exportação em `:88` · Resumo EC 132/2023 (VINTEUM), pp. 17–19
+
 ### 22/11
 
 > [!question]- 22/11/2026 · P2 - Reforma Tributária · crédito de IBS/CBS: 5 anos do 1º dia do período seguinte à apropriação e intransferível (reincidente) (análise enxuta do lote P6 da /slot S4)

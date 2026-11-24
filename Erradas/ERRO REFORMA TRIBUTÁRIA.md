@@ -46,6 +46,99 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 23/11
+
+> [!calendar]- 📅 23/11/2026 (3 dúvidas · clique para expandir)
+> > [!question]- 23/11 22:00 · Reforma Tributária · Treino de reservas de lei complementar do IBS pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — o PAF do IBS é matéria de lei complementar; a alíquota é de cada ente
+> > A Constituição manda a lei complementar do IBS dispor sobre os temas abaixo, **EXCETO**:
+> >
+> > (A) forma e prazo do ressarcimento de créditos acumulados pelo contribuinte.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">processo administrativo fiscal do imposto.</mark>
+> > (C) diferimento e desoneração nos regimes aduaneiros especiais e nas zonas de processamento de exportação.
+> > (D) <mark style="background:#affad1">a alíquota própria de cada Estado e de cada Município.</mark>
+> > (E) critérios das obrigações acessórias, visando à sua simplificação.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O IBS tem ==uma lei complementar nacional== para as regras comuns (distribuição, compensação, ressarcimento, destino, bens de capital, regimes aduaneiros, ==processo administrativo fiscal==, cashback e acessórias), mas a ==alíquota é de cada ente, por lei específica própria==. **(B)** está na lista do § 5º, inciso VII: o PAF do IBS é <span class="g-comp">matéria de lei complementar</span>, justamente para ser único no país. A exceção é **(D)**.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Quem define | O quê |
+> > > | --- | --- |
+> > > | Lei complementar (§ 5º) | distribuição, compensação, ressarcimento, destino, bens de capital, regimes aduaneiros, PAF, cashback, acessórias |
+> > > | Lei específica de cada ente (§ 1º, V) | a alíquota própria |
+> > > | Senado (resolução) | a alíquota de referência |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O PAF parece coisa de cada fisco, mas no IBS é nacional, por lei complementar.
+> >
+> > > [!quote]- 📜 Texto literal — art. 156-A, § 5º, VII, CF (EC 132/2023)
+> > > § 5º Lei complementar disporá sobre: (...) VII - o processo administrativo fiscal do imposto;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Art. 156-A, § 5º: reservas de lei complementar]]
+> > > **Fonte:** `MATERIAS/P2 - Reforma Tributária.md:220` e `:256` · Resumo EC 132/2023 (VINTEUM), pp. 14–16
+>
+> > [!question]- 23/11 22:00 · Reforma Tributária · Treino de regimes específicos do IBS pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — transporte coletivo do regime específico não inclui o urbano
+> > A Constituição prevê regime específico de IBS para o transporte coletivo de passageiros
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">urbano e metropolitano.</mark>
+> > (B) aéreo regular nacional.
+> > (C) de qualquer modal, desde que seja serviço público.
+> > (D) só ferroviário.
+> > (E) <mark style="background:#affad1">rodoviário intermunicipal e interestadual, ferroviário e hidroviário.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O regime específico do transporte coletivo pega só o ==rodoviário intermunicipal e interestadual, o ferroviário e o hidroviário==. O ==urbano e metropolitano== **não** está no § 6º (marcou **A**); o aéreo aparece só como ==aviação regional==, num inciso à parte, junto com hotelaria e bares.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Inciso do § 6º | Setores |
+> > > | --- | --- |
+> > > | IV | hotelaria, parques, agências de turismo, bares e restaurantes, SAF, aviação regional |
+> > > | VI | transporte coletivo rodoviário intermunicipal e interestadual, ferroviário e hidroviário |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Urbano" soa natural para transporte coletivo, mas não está na lista do regime específico.
+> >
+> > > [!quote]- 📜 Texto literal — art. 156-A, § 6º, VI, CF (EC 132/2023)
+> > > VI - serviços de transporte coletivo de passageiros rodoviário intermunicipal e interestadual, ferroviário e hidroviário, podendo prever hipóteses de alterações nas alíquotas e nas regras de creditamento, admitida a não aplicação do disposto no § 1º, V a VIII.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Art. 156-A, § 6º: regimes específicos de tributação]]
+> > > **Fonte:** `MATERIAS/P2 - Reforma Tributária.md:292` e `:324` · Resumo EC 132/2023 (VINTEUM), pp. 17–19
+>
+> > [!question]- 23/11 22:00 · Reforma Tributária · Treino de regimes específicos do IBS pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — operações de tratado e missões diplomáticas têm regime específico
+> > **NÃO** está entre os setores para os quais a Constituição prevê regime específico do IBS:
+> >
+> > (A) combustíveis e lubrificantes.
+> > (B) sociedades cooperativas.
+> > (C) <mark style="background:#affad1">exportação de produtos agropecuários.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">operações alcançadas por tratado ou convenção internacional, como as de missões diplomáticas.</mark>
+> > (E) hotelaria, bares e restaurantes e aviação regional.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > As operações alcançadas por ==tratado ou convenção internacional== (missões diplomáticas, repartições consulares, organismos internacionais e funcionários acreditados) **têm** regime específico. A intrusa é **(C)**: exportação não precisa de regime específico, porque o IBS ==não incide na exportação==, mantidos os créditos (imunidade do § 1º).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Regime específico (§ 6º) | Fora do § 6º |
+> > > | --- | --- |
+> > > | combustíveis; financeiros, imóveis, saúde, prognósticos; cooperativas; hotelaria e turismo; tratados; transporte coletivo | exportação (não incidência, § 1º, III) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Missão diplomática parece imunidade, mas a EC a pôs como regime específico.
+> >
+> > > [!quote]- 📜 Texto literal — art. 156-A, § 6º, V, CF (EC 132/2023)
+> > > V - operações alcançadas por tratado ou convenção internacional, inclusive referentes a missões diplomáticas, repartições consulares, representações de organismos internacionais e respectivos funcionários acreditados;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Art. 156-A, § 6º: regimes específicos de tributação]]
+> > > **Fonte:** `MATERIAS/P2 - Reforma Tributária.md:291` e `:322`; exportação em `:88` · Resumo EC 132/2023 (VINTEUM), pp. 17–19
+
 ### 22/11
 
 > [!calendar]- 📅 22/11/2026 (1 dúvida · clique para expandir)

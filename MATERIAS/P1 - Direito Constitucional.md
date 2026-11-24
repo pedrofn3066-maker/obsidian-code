@@ -4636,7 +4636,7 @@ Origem do bloco: *Resumo Jurisprudência — Direito Constitucional* (VINTEUM Gu
 > >
 > > **Súmula STF 268** (p. 12) — Não cabe mandado de segurança contra decisão judicial com trânsito em julgado.
 > >
-> > **Súmula STF 430** (p. 12) — Pedido de reconsideração na via administrativa não interrompe o prazo para o mandado de segurança.
+> > **Súmula STF 430** (p. 12) — Pedido de reconsideração na via administrativa <mark style="background:rgba(255,0,0,0.25)">não interrompe o prazo para o mandado de segurança</mark>.
 > >
 > > **Súmula STF 625** (p. 13) — Controvérsia sobre matéria de direito não impede concessão de mandado de segurança.
 > >

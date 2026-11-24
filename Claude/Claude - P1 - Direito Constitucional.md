@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 23/11
+
+> [!question]- 23/11/2026 · P1 - Direito Constitucional · reconsideração administrativa não interrompe o prazo do MS (análise enxuta do lote P4 da /slot S4)
+> **Explicação do Tutor:**
+> Súmula 430: ==reconsideração administrativa não interrompe o prazo do MS==. O prazo segue correndo desde a ciência do ato.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Constitucional#Jurisprudência: remédios constitucionais]] — `MATERIAS/P1 - Direito Constitucional.md:4625` · `MATERIAS/P1 - Direito Constitucional.md:4639` (Súmula STF 430)
+
 ### 21/11
 
 > [!question]- 21/11/2026 · P1 - Direito Constitucional · provimento do TJ: decreto vinculado, sem Assembleia (análise enxuta do lote R3 da /revisao)

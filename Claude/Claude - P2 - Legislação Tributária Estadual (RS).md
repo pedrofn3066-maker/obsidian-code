@@ -25,6 +25,123 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7863 e :7856 (Lei 6.537/73, art. 11, III, b e c; II, d)
 
+> [!question]- 23/11/2026 · P2 - Legislação Tributária Estadual (RS) · regulamentação consolidada no máximo a cada 2 anos (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Na CE-RS, a ==regulamentação tributária consolidada== sai **no máximo a cada dois anos** (art. 140, § 2º). Não confundir com ciclos do orçamento (anual) nem do PPA (quatro anos).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Constituição do Estado do RS: disposições gerais e impostos do Estado]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:50 e 69 · CE-RS, art. 140, § 2º (DocumentoPdf.pdf, p. 18)
+
+> [!question]- 23/11/2026 · P2 - Legislação Tributária Estadual (RS) · diferimento parcial: piso de 4% e pode alcançar a ST (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Diferimento parcial: ==valor a pagar nunca abaixo de 4%==, e o Executivo **pode** estendê-lo à ST (§ 8º, II). A vedação de ST mora no diferimento integral (§ 2º, a, 3), que já ressalva o § 8º, II.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | ST |
+> > | --- | --- |
+> > | Diferimento do art. 31 (integral) | saída submetida à ST: **não ocorre** (§ 2º, a, 3), observado o § 8º, II |
+> > | Diferimento parcial (§ 8º, I) | o Executivo **pode autorizar** a aplicação à ST (§ 8º, II) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Obrigação principal: diferimento]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:3128 e 3236 · Lei 8.820/89, art. 31, § 8º (p. 69-72)
+
+> [!question]- 23/11/2026 · P2 - Legislação Tributária Estadual (RS) · quórum: Plenário 2/3, Câmaras totalidade (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> TARF: ==Plenário com 2/3==, ==Câmaras com a totalidade== (paridade), decisão por maioria, Presidente só desempata. Órgão menor, quórum cheio.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Órgão | Presença mínima | Decide por |
+> > | --- | --- | --- |
+> > | Plenário | 2/3 dos membros | maioria |
+> > | Câmaras | totalidade (paritária) | maioria |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Tribunal Administrativo de Recursos Fiscais (TARF)]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9131 e 9173 · Lei 6.537/73, art. 99 (p. 32)
+
+> [!question]- 23/11/2026 · P2 - Legislação Tributária Estadual (RS) · redução da multa: 30% desistência do recurso, 20% sem embargos (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Transação na Lei 6.537: ==desistiu do recurso== após sentença favorável ao Estado → multa **−30%** (paga à vista em 30 dias do trânsito); ==não embargou== a execução → **−20%** (paga à vista no prazo dos embargos).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Demais formas de extinção do crédito tributário: dação em pagamento e transação]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9409, 9410, 9416 e 9424 · Lei 6.537/73, arts. 131 e 132 (p. 38-39)
+
+> [!question]- 23/11/2026 · P2 - Legislação Tributária Estadual (RS) · bem acima de 75%: sem indenização da diferença ou outro bem em 15 dias (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Dação acima de 75%: ==dação no percentual, sem indenização da diferença==, ou ==outro bem em 15 dias==, uma só vez. A proposta original não se renova nem se adita.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Demais formas de extinção do crédito tributário: dação em pagamento e transação]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9309 e 9358-9364 · Lei 6.537/73, art. 126, §§ 2º e 3º (p. 37)
+
+> [!question]- 23/11/2026 · P2 - Legislação Tributária Estadual (RS) · impedimentos dos membros do TARF (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Impedimentos no TARF: ==interesse pessoal ou de parente até o 3º grau==, ==empresa a que esteja ligado== e ==decisão de mérito na 1ª instância==. A indicação por federação do setor é o próprio desenho paritário, não impedimento.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Tribunal Administrativo de Recursos Fiscais (TARF)]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9133 e 9198 · Lei 6.537/73, art. 105 (p. 33)
+
+> [!question]- 23/11/2026 · P2 - Legislação Tributária Estadual (RS) · reutilização só depois de 24 meses (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Dação e transação: ==reutilizar só 24 meses depois da efetivação==. 36 meses é a espera de quem trocou o bem; 15 dias, o prazo para trocar.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Prazo | Regra |
+> > | --- | --- |
+> > | 24 meses | reutilizar dação ou transação, contados da efetivação |
+> > | 36 meses | nova proposta de quem substituiu o bem |
+> > | 15 dias | oferecer outro bem, da ciência da avaliação |
+> > | 90 dias | documentação e escritura pública |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Demais formas de extinção do crédito tributário: dação em pagamento e transação]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9263 e 9279 · Lei 6.537/73, art. 114, § 2º (p. 34)
+
+> [!question]- 23/11/2026 · P2 - Legislação Tributária Estadual (RS) · bens da dação: alienação sem autorização legislativa específica (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Bens da dação: o Executivo ==aliena sem autorização legislativa específica== (onerosa, valor ≥ recebimento atualizado). Quem precisa de lei autorizativa é o ==município== que se habilita a comprar.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Demais formas de extinção do crédito tributário: dação em pagamento e transação]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9311 e 9384 · Lei 6.537/73, arts. 114, § 4º, e 129 (p. 34 e 38)
+
+> [!question]- 23/11/2026 · P2 - Legislação Tributária Estadual (RS) · desistiu do recurso após perder no TJ: multa -30%, não 20% (análise enxuta do lote 1 da /aula)
+> **Explicação do Tutor:**
+> Transação: ==desistiu do recurso== depois de perder → **−30%** (à vista, 30 dias do trânsito). ==Não embargou a execução== → **−20%**. O 30 vem em dobro na mesma regra.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Redução da multa | Pagamento |
+> > | --- | --- | --- |
+> > | perdeu a ação e desiste do recurso | 30% | à vista, em 30 dias do trânsito |
+> > | execução fiscal sem embargos | 20% | à vista, no prazo dos embargos |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Demais formas de extinção do crédito tributário: dação em pagamento e transação]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9409, 9410 e 9416 · Lei 6.537/73, arts. 131 e 132 (pdf-md vigente:1329 e 1342, p. 38-39)
+
+> [!question]- 23/11/2026 · P2 - Legislação Tributária Estadual (RS) · presidência substituta: Juiz mais antigo, depois o mais idoso (análise enxuta do lote 2 da /aula)
+> **Explicação do Tutor:**
+> Faltaram o Presidente e os 3 Vices ao mesmo tempo: preside o ==Juiz mais antigo presente==; empate, o ==mais idoso==. O Secretário só nomeia e demite a cúpula e avoca quando o quórum trava.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Quem age |
+> > | --- | --- |
+> > | falta ocasional do Presidente e dos 3 Vices | Juiz mais antigo presente; empate: o mais idoso |
+> > | 5 sessões seguidas sem quórum (ausência dos contribuintes) | Secretário da Fazenda avoca |
+> > | nomeação e demissão do Presidente e dos Vices | Secretário da Fazenda, livremente |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Tribunal Administrativo de Recursos Fiscais (TARF)]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9189 (só no texto literal; o resumo omite) · Lei 6.537/73, art. 101 (pdf-md vigente:1103)
+
+> [!question]- 23/11/2026 · P2 - Legislação Tributária Estadual (RS) · presidência das Câmaras: Presidente a 1ª, 1º Vice a 2ª, 2º Vice a Suplementar (análise enxuta do lote 3 da /aula)
+> **Explicação do Tutor:**
+> Presidências: ==Presidente → 1ª Câmara==, ==1º Vice → 2ª Câmara==, ==2º Vice → Suplementar==. O 3º Vice não preside Câmara. A fila anda um degrau por Câmara.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Órgão | Presidente |
+> > | --- | --- |
+> > | Plenário e 1ª Câmara | Presidente do TARF |
+> > | 2ª Câmara | 1º Vice-Presidente |
+> > | Câmara Suplementar | 2º Vice-Presidente |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Tribunal Administrativo de Recursos Fiscais (TARF)]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9185 (só no texto literal; o resumo omite) · Lei 6.537/73, art. 99, § 6º
+
 ### 22/11
 
 > [!question]- 22/11/2026 · P2 - Legislação Tributária Estadual (RS) · cada isenção tem sua prova; servidor prova com comunicação da repartição (análise enxuta do lote P1 da /slot S4)

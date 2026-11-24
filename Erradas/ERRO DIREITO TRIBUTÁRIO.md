@@ -66,6 +66,36 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 23/11
+
+> [!calendar]- 📅 23/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 23/11 22:00 · Direito Tributário · Treino de local do ISS pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — produção de eventos volta à regra geral do estabelecimento prestador
+> > Uma produtora de espetáculos estabelecida no Município A produz um show executado no Município B. O ISS sobre a produção do evento é devido
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">ao Município B, onde o show é executado.</mark>
+> > (B) ao Município onde está o tomador do serviço.
+> > (C) repartido entre A e B, na proporção da receita.
+> > (D) ao Estado, porque o espetáculo é serviço de comunicação.
+> > (E) <mark style="background:#affad1">ao Município A, onde fica o estabelecimento prestador.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Diversão, lazer e entretenimento pagam ISS ==no local da execução==, **exceto a produção** de eventos e espetáculos (subitem 12.13), que volta à ==regra geral: estabelecimento prestador==. **(A)** aplicou a exceção (execução) justamente ao serviço que a lei tirou dela: a <span class="g-cond">exceção da exceção</span>.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Serviço | Onde se paga o ISS |
+> > > | --- | --- |
+> > > | espetáculo, show, diversão (item 12) | local da execução |
+> > > | produção do evento (12.13) | estabelecimento prestador (regra geral) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Quem produz o show não é quem o executa: a produção segue o prestador.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#2. Imposto sobre Serviços - ISS]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:6306` · LC 116/2003, art. 3º, XVIII
+
 ### 22/11
 
 > [!calendar]- 📅 22/11/2026 (2 dúvidas · clique para expandir)

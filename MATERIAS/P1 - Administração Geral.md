@@ -11,7 +11,7 @@ prioridade: complementar
 
 # Administração Geral
 
-> ****Zero na âncora BA 2019** — disciplina autônoma em CE 2026**
+> **Zero na âncora BA 2019** — disciplina autônoma em CE 2026
 > Prioridade: **complementar**
 
 Cobertura preventiva. Disciplina de leitura rápida e alto rendimento em prova objetiva, porque é conceitual e pouco profunda.

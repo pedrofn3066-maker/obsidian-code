@@ -6303,7 +6303,7 @@ Ex: _Se você, futuro aprovado, mora no município de Recife e guarda sua Merce
 
 **💡Agenciamento de mão-de-obra** →→ Empresa A apenas intermedeia (faz a ponte) a contratação do empregado, nesse caso o vínculo jurídico é com a empresa B que quer o empregado.
 
-📍 XVIII – da **execução dos serviços** de **diversão, lazer, entretenimento e congêneres**, no caso dos serviços descritos nos subitens do item 12, **exceto o 12.13, da lista anexa**; 12 – Serviços de diversões, lazer, entretenimento e congêneres.
+📍 XVIII – da **execução dos serviços** de **diversão, lazer, entretenimento e congêneres**, no caso dos serviços descritos nos subitens do item 12, **<mark style="background:rgba(255,0,0,0.25)">exceto o 12.13, da lista anexa</mark>**; 12 – Serviços de diversões, lazer, entretenimento e congêneres.
 
 12.13 – **Produção**, mediante ou sem encomenda prévia, de **eventos, espetáculos, entrevistas**, **shows**_,_ **ballet** , danças, desfiles, bailes, teatros, óperas, concertos, recitais, festivais e congêneres.
 

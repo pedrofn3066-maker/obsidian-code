@@ -37,6 +37,106 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 23/11
+
+> [!calendar]- 📅 23/11/2026 (4 dúvidas · clique para expandir)
+> > [!question]- 23/11 17:16 · Direito Administrativo · Treino de jurisprudência (contratação emergencial) pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — vedação à recontratação não impede disputar a licitação
+> > Sobre a contratação direta por emergência na Lei 14.133/2021, o STF (ADI 6.890) decidiu que é
+> >
+> > (A) inconstitucional a vedação à recontratação da empresa contratada na emergência.
+> > (B) <mark style="background:#affad1">constitucional a vedação à recontratação da empresa com base na mesma emergência, e ela pode participar da licitação que substitui a contratação direta.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">constitucional a vedação, que também impede a empresa de participar da licitação substitutiva.</mark>
+> > (D) válida a prorrogação da contratação emergencial enquanto durar a situação, sem limite.
+> > (E) inconstitucional a própria contratação direta por emergência.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O STF manteve a ==vedação à recontratação direta== da empresa com base na mesma emergência, mas o que fica vedado é só a nova contratação **sem licitação**. A empresa <span class="g-cond">pode participar da licitação substitutiva</span>, disputando em igualdade com as demais. **(C)** estendeu a vedação à licitação, que a decisão expressamente preserva.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Estender a vedação da contratação direta à licitação: a FCC troca 'recontratar' por 'participar'.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Jurisprudência em Matéria Administrativa]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Administrativo.md:6129` (STF, ADI 6.890, 06/09/2024; Lei 14.133, art. 75, VIII)
+>
+> > [!question]- 23/11 17:16 · Direito Administrativo · Treino de jurisprudência (nepotismo em licitação) pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — município pode vedar parentes de agentes políticos, não de todo servidor
+> > Lei municipal proíbe de participar de licitações as empresas de parentes do prefeito, do vice, dos vereadores, dos secretários e de todos os servidores efetivos do município. Segundo o STF (Tema 1.001), a lei
+> >
+> > (A) <mark style="background:#affad1">é válida quanto ao prefeito, ao vice, aos vereadores e aos secretários, mas não pode alcançar parentes de servidores efetivos que não ocupem cargo em comissão nem função de confiança.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">é inconstitucional por inteiro, porque só lei federal trata de licitação.</mark>
+> > (C) é válida por inteiro.
+> > (D) é válida somente quanto aos parentes do prefeito.
+> > (E) é inconstitucional porque restringe a competitividade.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O município ==pode legislar== para proibir a participação de empresas de parentes de quem tem poder de influência local: prefeito, vice, vereadores e secretários, uma regra de moralidade e impessoalidade. O que não pode é estender a vedação, de forma genérica, a <span class="g-cond">parentes de servidores efetivos sem cargo em comissão nem função de confiança</span>. **(B)** tratou o tema como competência só da União; a norma geral é federal, mas o município pode suplementar.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Achar que só a União legisla sobre licitação: a norma geral é federal, a vedação por moralidade cabe ao município.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Jurisprudência em Matéria Administrativa]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Administrativo.md:6131` (STF, Tema 1.001, RE 910.552)
+>
+> > [!question]- 23/11 17:16 · Direito Administrativo · Treino de improbidade (Tema 1.199) pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — fim da culpa não alcança condenação transitada
+> > A Lei 14.230/2021 acabou com a improbidade culposa. Tício foi condenado por improbidade culposa, com trânsito em julgado antes da lei. Mévio responde a ação, ainda sem trânsito, por ato culposo. Segundo o STF (Tema 1.199),
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">a lei nova retroage para os dois.</mark>
+> > (B) <mark style="background:#affad1">a lei nova não alcança Tício, nem na execução das penas, mas alcança Mévio, e o juiz deve verificar se houve dolo.</mark>
+> > (C) a lei nova não retroage para nenhum dos dois.
+> > (D) a lei nova alcança Tício só na execução das penas, e alcança Mévio.
+> > (E) a lei nova alcança Mévio, e os novos prazos de prescrição também retroagem para a ação dele.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O STF não aplicou a retroatividade penal plena à improbidade. O marco é o ==trânsito em julgado==: com trânsito, a condenação culposa fica de pé, <span class="g-cond">nem na execução das penas</span> ela cai (Tício); sem trânsito, a lei nova alcança o processo e o juiz verifica se houve dolo (Mévio). Os prazos novos de prescrição não retroagem. **(A)** aplicou a retroatividade plena.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Fim da culpa | Novos prazos de prescrição |
+> > > | --- | --- | --- |
+> > > | Com trânsito em julgado | não retroage (nem na execução) | não retroagem |
+> > > | Sem trânsito | retroage; juiz verifica o dolo | não retroagem; contam de 26/10/2021 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A lógica do Direito Penal (lei mais benéfica retroage sempre) não vale aqui: a coisa julgada segura a condenação.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Improbidade administrativa (Lei 8.429/92 com as alterações de 2021)]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Administrativo.md:5643-5644` · `MATERIAS/P1 - Direito Administrativo.md:6171` (STF, ARE 843.989, Tema 1.199)
+>
+> > [!question]- 23/11 17:16 · Direito Administrativo · Treino de improbidade (prescrição do ressarcimento) pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — ressarcimento fundado em decisão de TC prescreve
+> > Sobre a prescrição na improbidade administrativa, segundo o STF,
+> >
+> > (A) a ação para aplicar as sanções é imprescritível quando o ato é doloso.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">todo ressarcimento ao erário é imprescritível, inclusive o fundado em decisão de Tribunal de Contas.</mark>
+> > (C) o ressarcimento por ato doloso prescreve com as sanções.
+> > (D) <mark style="background:#affad1">as sanções sempre prescrevem; o ressarcimento por ato doloso tipificado na LIA é imprescritível; o ressarcimento fundado em decisão de Tribunal de Contas prescreve.</mark>
+> > (E) o ressarcimento só é imprescritível quando houver condenação criminal.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > São três regimes. As ==sanções== da LIA sempre prescrevem. O ==ressarcimento por ato doloso tipificado na LIA== é imprescritível (RE 852.475). Já a execução do ressarcimento ==fundado em decisão de Tribunal de Contas== <span class="g-cond">prescreve</span> (Tema 899). **(B)** apagou a exceção do TC: não é todo ressarcimento que escapa da prescrição.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Pretensão | Prescreve? | Base |
+> > > | --- | --- | --- |
+> > > | Sanções da LIA | sim, sempre | art. 23 |
+> > > | Ressarcimento por ato doloso da LIA | não | RE 852.475 |
+> > > | Ressarcimento fundado em decisão de TC | sim | Tema 899 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O 'inclusive' estende a imprescritibilidade ao título do TC, que é a exceção do Tema 899.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Improbidade administrativa (Lei 8.429/92 com as alterações de 2021)]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Administrativo.md:6025` · `MATERIAS/P1 - Direito Administrativo.md:6190` (STF, RE 852.475 e Tema 899)
+
 ### 22/11
 
 > [!calendar]- 📅 22/11/2026 (2 dúvidas · clique para expandir)

@@ -32,6 +32,289 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 23/11
+
+> [!calendar]- 📅 23/11/2026 (10 dúvidas · clique para expandir)
+> > [!question]- 23/11 15:31 · Contabilidade Avançada · Treino de CPC 46 (mercado principal) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — mercado principal prevalece sobre o mais vantajoso
+> > A entidade tem acesso ao mercado principal de um ativo. Outro mercado paga mais por ele, mesmo depois dos custos de transação e de transporte. O valor justo é mensurado
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">no mercado mais vantajoso, porque maximiza o valor a receber.</mark>
+> > (B) pela média ponderada dos preços dos dois mercados.
+> > (C) <mark style="background:#affad1">no mercado principal, ainda que o preço em outro mercado seja mais vantajoso.</mark>
+> > (D) no mercado em que a entidade adquiriu o ativo.
+> > (E) no mercado mais vantajoso, desde que a administração pretenda vender o ativo nele.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O mercado mais vantajoso é **subsidiário**: só entra ==na ausência do mercado principal== (ou sem acesso a ele). Havendo acesso ao principal, usa-se o preço dele <span class="g-cond">mesmo que outro mercado pague mais</span>. **(A)** aplica o critério do mais vantajoso onde ele não cabe.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O enunciado mostra um mercado que paga mais para tentar você a abandonar o principal.
+> >
+> > > [!tip] 💡 Macete
+> > > Principal primeiro; mais vantajoso só na falta dele.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#2. Onde a Transação Ocorre: Mercado Principal × Mercado Mais Vantajoso]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1669` · CPC 46, item 16 a 18
+>
+> > [!question]- 23/11 15:31 · Contabilidade Avançada · Treino de CPC 46 (custos de transação × transporte) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — transporte deduz, transação não
+> > Na mensuração do valor justo de uma commodity cuja localização é característica do ativo,
+> >
+> > (A) <mark style="background:#affad1">o custo de transporte é deduzido do preço de mercado, mas o custo de transação não.</mark>
+> > (B) os custos de transação e de transporte são deduzidos.
+> > (C) o custo de transação é deduzido, mas o de transporte não.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">nenhum dos dois custos é deduzido.</mark>
+> > (E) o custo de transação só é deduzido quando não há mercado principal.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Os dois custos têm papéis diferentes. O ==custo de transação== não é característica do ativo: serve só para **escolher** o mercado mais vantajoso e não sai do valor justo. Já o ==custo de transporte== sai, quando a localização é característica do ativo: valor justo = preço − transporte. **(D)** estendeu ao transporte a regra que vale só para a transação.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Custo | Escolhe o mercado? | Deduz do valor justo? |
+> > > | --- | --- | --- |
+> > > | Transação | sim | não |
+> > > | Transporte | sim | sim (localização é característica) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A lógica de que o valor justo é bruto vale para a transação, não para o frete.
+> >
+> > > [!tip] 💡 Macete
+> > > Frete fica, comissão não: o frete leva o bem até o mercado.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#3. Tratamento Crítico de Custos de Transação vs. Custos de Transporte]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1681-1685` · CPC 46, itens 25 e 26
+>
+> > [!question]- 23/11 15:31 · Contabilidade Avançada · Treino de CPC 46 (hierarquia) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — similar em mercado ativo é nível 2
+> > Classificam-se no **Nível 2** da hierarquia de valor justo
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">os preços cotados, não ajustados, em mercados ativos para ativos idênticos.</mark>
+> > (B) <mark style="background:#affad1">os preços cotados para ativos similares em mercados ativos.</mark>
+> > (C) as projeções internas de fluxo de caixa da administração.
+> > (D) as premissas internas de risco, sem dado de mercado disponível.
+> > (E) o preço de compra pago pela própria entidade.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A hierarquia classifica os **dados de entrada**. O nível 1 exige item ==idêntico== em mercado ==ativo==. Basta o item ser apenas ==similar==, ou o mercado não ser ativo, para cair no nível 2. Dado interno (projeção da administração) é nível 3. **(A)** é a definição literal do nível 1.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Nível | Dado de entrada |
+> > > | --- | --- |
+> > > | 1 | preço cotado não ajustado, item idêntico, mercado ativo |
+> > > | 2 | observável, exceto nível 1 (similar; ou mercado não ativo; curvas de juros) |
+> > > | 3 | não observável (projeção interna) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A alternativa do nível 1 vem completa e soa certa; a questão pedia o nível 2.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#5. Hierarquia de Valor Justo (Níveis 1, 2 e 3)]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1732-1734` · CPC 46, itens 76, 81 e 86
+>
+> > [!question]- 23/11 15:49 · Contabilidade Avançada · Treino de dividendos (adicional proposto) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — adicional declarado depois do período só vai à nota explicativa
+> > O dividendo adicional ao mínimo obrigatório, declarado **depois** do encerramento do período contábil, é
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">registrado no passivo circulante.</mark>
+> > (B) registrado no PL até a aprovação da assembleia.
+> > (C) registrado em reserva especial.
+> > (D) registrado em reserva de lucros a realizar.
+> > (E) <mark style="background:#affad1">não contabilizado, apenas divulgado em nota explicativa.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O que decide é a **data da declaração**, não a aprovação. Declarado ==antes== do encerramento, o adicional fica no **PL** (Dividendo Adicional Proposto) até a assembleia aprovar, e só então vai ao passivo. Declarado ==depois== do encerramento, <span class="g-cond">não é contabilizado</span>: aparece só em nota explicativa. **(A)** supôs que declarar dispensa a assembleia, mas nem o declarado antes vai direto ao passivo.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Dividendo | Onde fica |
+> > > | --- | --- |
+> > > | Mínimo obrigatório | Passivo (Dividendos a Pagar) |
+> > > | Adicional declarado antes do encerramento | PL, até a assembleia aprovar |
+> > > | Adicional declarado depois do encerramento | Só nota explicativa |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Achar que declarar é o mesmo que aprovar: o adicional não vira passivo antes da assembleia.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Dividendos e Juros sobre Capital Próprio; e]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5803-5807`
+>
+> > [!question]- 23/11 15:49 · Contabilidade Avançada · Treino de CPC 07 e reserva de incentivos fiscais pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — subvenção passa pelo resultado antes da reserva de incentivos
+> > A Cia. Alfa teve redução de ICMS que caracteriza subvenção para investimento e quer destiná-la à reserva de incentivos fiscais (art. 195-A da Lei 6.404/76). O tratamento correto é este:
+> >
+> > (A) a constituição da reserva dispensa proposta da administração e deliberação da assembleia.
+> > (B) <mark style="background:#affad1">a subvenção é reconhecida no resultado e, por proposta da administração e aprovação da assembleia, a parcela do lucro dela decorrente pode ir para a reserva de incentivos fiscais.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">a subvenção é registrada diretamente no PL, sem transitar pela DRE.</mark>
+> > (D) a reserva é constituída pelo valor bruto do incentivo, independentemente do resultado.
+> > (E) é vedado reconhecer a subvenção no resultado, e ela deve ser registrada como ajuste de capital.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A ordem tem dois tempos: ==primeiro o resultado, depois a reserva==. A subvenção entra como **receita** na DRE. A **parcela do lucro** que ela gerou pode então ser destinada à reserva de incentivos fiscais, <span class="g-comp">por proposta da administração e deliberação da assembleia</span>. **(C)** pula a DRE, que é justamente o que o CPC 07 proíbe: a subvenção ==jamais== é creditada direto no PL.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reserva de incentivos é conta do PL, o que leva a crer que a subvenção vai direto para lá. Ela vem do lucro, depois da DRE.
+> >
+> > > [!tip] 💡 Macete
+> > > Receita → lucro → reserva: nunca pule a DRE.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Subvenções (CPC 07);]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:7385-7387` · `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3956` (Lei 6.404, art. 195-A)
+>
+> > [!question]- 23/11 16:21 · Contabilidade Avançada · Treino de método de custo (dividendos) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — dividendo até 6 meses da compra reduz o custo
+> > Em 10/03, a Cia. X comprou 8% da Cia. Y, sem influência significativa, e avaliou a participação ao custo. Em 20/07, recebeu R$ 40.000 de dividendos de Y. O registro correto é
+> >
+> > (A) <mark style="background:#affad1">débito em Caixa ou Dividendos a Receber e crédito em Investimento, reduzindo o custo.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">débito em Caixa ou Dividendos a Receber e crédito em Receita de Dividendos.</mark>
+> > (C) débito em Caixa ou Dividendos a Receber e crédito em Receita de Equivalência Patrimonial.
+> > (D) débito em Investimento e crédito em Caixa.
+> > (E) nenhum registro até o fim do exercício.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Num investimento avaliado ao custo, o dividendo recebido até <span class="g-prazo">6 meses</span> da aquisição é tratado como devolução de parte do preço pago, porque o preço já embutia aquele lucro. Por isso ==abate o custo do investimento== e não passa pelo resultado. Entre 10/03 e 20/07 passaram cerca de 4 meses. **(B)** é a regra geral, que só vale depois de 6 meses.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Dividendo de participação ao custo | Registro |
+> > > | --- | --- |
+> > > | Até 6 meses da aquisição | C Investimento (reduz o custo) |
+> > > | Depois de 6 meses | C Receita de Dividendos (DRE) |
+> > > | Participação no MEP (qualquer prazo) | C Investimento |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca dá as datas para você contar os meses; sem olhar a data, vai-se na receita.
+> >
+> > > [!quote]- 📜 Texto literal — art. 416, Decreto 9.580/2018 (RIR)
+> > > Os lucros ou os dividendos recebidos pela pessoa jurídica, em decorrência de participação societária avaliada pelo custo de aquisição, adquirida até seis meses antes da data da sua percepção, serão registrados pelo contribuinte como diminuição do valor do custo e não influenciarão as contas de resultado.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5499-5500` · `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5509` (RIR, art. 416)
+>
+> > [!question]- 23/11 16:21 · Contabilidade Avançada · Treino de MEP (reflexo do ORA) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — ORA reflexo vai ao PL, não à receita de equivalência
+> > A Cia. A tem 40% da coligada B, registrados por R$ 200.000 no início do ano. No ano, B teve lucro de R$ 60.000, declarou dividendos de R$ 20.000 e reconheceu ORA credor de R$ 10.000. No balanço de A, o investimento e a receita de equivalência na DRE são, respectivamente,
+> >
+> > (A) R$ 224.000 e R$ 28.000
+> > (B) R$ 232.000 e R$ 32.000
+> > (C) R$ 216.000 e R$ 24.000
+> > (D) <mark style="background:#affad1">R$ 220.000 e R$ 24.000</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 220.000 e R$ 28.000</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O MEP espelha a **natureza** de cada mutação da investida. O lucro vai à DRE (40% × 60.000 = **24.000** de equivalência). O ==ORA vai direto ao PL== da investidora (4.000), sem passar pela DRE. O dividendo só baixa o investimento (−8.000). Investimento: 200.000 + 24.000 + 4.000 − 8.000 = **220.000**. Você acertou o saldo, mas pôs o ORA dentro da receita de equivalência (28.000).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Evento na investida | Investimento | DRE da investidora |
+> > > | --- | --- | --- |
+> > > | Lucro | + % | sim (equivalência) |
+> > > | ORA | + ou − % | não (vai ao PL) |
+> > > | Dividendos | − % | não |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A alternativa traz o saldo certo do investimento com a receita inflada pelo ORA.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5609-5614` · lupa em `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5619-5626` (CPC 18, item 10)
+>
+> > [!question]- 23/11 16:44 · Contabilidade Avançada · Treino de MEP (lucro não realizado) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — LÑR só sobre a parte em estoque, líquida de tributos
+> > A Cia. A tem 30% da coligada B. B teve lucro de R$ 400.000 e vendeu mercadorias a A com lucro de R$ 60.000; metade dessas mercadorias continua no estoque de A. A alíquota de IR/CSLL é de 34%. O resultado de equivalência patrimonial de A é
+> >
+> > (A) R$ 120.000
+> > (B) R$ 111.000
+> > (C) <mark style="background:#affad1">R$ 114.060</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 108.120</mark>
+> > (E) R$ 100.200
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Só é ==não realizado== o lucro das mercadorias que **ainda estão no estoque** de A; a metade revendida já se realizou. São três filtros, nesta ordem: ① % em estoque: 60.000 × 50% = 30.000; ② ==líquido de tributos==: 30.000 × 0,66 = 19.800; ③ coligada: (400.000 − 19.800) × 30% = **114.060**. **(D)** pulou o filtro ①: usou o lucro inteiro (60.000 × 0,66 = 39.600).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Filtro | Conta | Valor |
+> > > | --- | --- | --- |
+> > > | ① parte em estoque | 60.000 × 50% | 30.000 |
+> > > | ② líquido de IR/CSLL | 30.000 × 0,66 | 19.800 |
+> > > | ③ coligada: deduz e aplica % | (400.000 − 19.800) × 30% | 114.060 |
+> > > | controlada (comparação) | 400.000 × 30% − 19.800 | 100.200 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC monta uma alternativa para cada filtro esquecido: 120.000 (nenhum), 111.000 (sem tributo), 108.120 (sem % em estoque), 100.200 (regra de controlada).
+> >
+> > > [!tip] 💡 Macete
+> > > Estoque → tributo → participação: a ordem dos três filtros.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#6. Resultado da Equivalência Patrimonial (REP)]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5585-5586` · `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5687-5703` · `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5714-5716` (CPC 18, item 28)
+>
+> > [!question]- 23/11 16:44 · Contabilidade Avançada · Treino de DFC (arrendamento) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — principal do arrendamento vai ao financiamento
+> > O arrendatário pagou uma parcela de R$ 12.000: R$ 9.000 de amortização do principal e R$ 3.000 de juros. A entidade classifica juros pagos como operacionais. Na DFC,
+> >
+> > (A) <mark style="background:#affad1">os R$ 9.000 vão para o FCF e os R$ 3.000 para o FCO.</mark>
+> > (B) os R$ 12.000 vão para o FCI, porque financiaram um ativo.
+> > (C) os R$ 12.000 vão para o FCF, porque uma transação não pode ser dividida entre atividades.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">os R$ 9.000 vão para o FCI e os R$ 3.000 para o FCO.</mark>
+> > (E) os R$ 12.000 vão para o FCO.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O arrendamento é uma **dívida**: o arrendatário pagar o principal é ==amortizar um passivo==, e amortização de dívida tomada é ==financiamento== (FCF). O ativo de direito de uso entrou sem caixa, por isso não há saída no FCI. Você dividiu certo os juros (FCO) e o principal, mas mandou o principal para o investimento por associá-lo ao bem.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Pagamento | Atividade |
+> > > | --- | --- |
+> > > | Principal do arrendamento | FCF |
+> > > | Juros do arrendamento | política de juros (FCO ou FCF) |
+> > > | Arrendamento curto ou de baixo valor | FCO |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Pensar no bem (imobilizado → investimento) em vez de na dívida que está sendo paga.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Demonstração de Fluxo de Caixa (CPC 03)]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:7182` · `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:7221-7224` (CPC 03, itens 12 e 17-e)
+>
+> > [!question]- 23/11 16:44 · Contabilidade Avançada · Treino de MEP (prejuízo além do investimento) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — controlada reconhece todo o prejuízo, com provisão
+> > A parcela da investidora no prejuízo da investida (R$ 150.000) supera o valor contábil do investimento (R$ 100.000). Não há garantias nem obrigações assumidas. É **correto** afirmar:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Se a investida for coligada ou controlada, a perda reconhecida limita-se a R$ 100.000.</mark>
+> > (B) <mark style="background:#affad1">Se for coligada, a investidora reconhece R$ 100.000, zera o investimento e não registra passivo; se for controlada, reconhece R$ 150.000, com provisão de R$ 50.000 no passivo.</mark>
+> > (C) Se for coligada, reconhece R$ 150.000, com provisão no passivo; se for controlada, a perda limita-se a R$ 100.000.
+> > (D) Nos dois casos, a investidora reconhece R$ 150.000 e uma provisão de R$ 50.000.
+> > (E) Se for coligada, a investidora registra provisão de R$ 50.000 no passivo e divulga em nota explicativa.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A falta de garantias só limita a perda na ==coligada==, onde a investidora para no zero. Na ==controlada== a regra é outra (CPC 18, item 39A): ela <span class="g-cond">continua reconhecendo o prejuízo integralmente</span> mesmo com o investimento zerado, com ==provisão para perdas no passivo==, para que o PL e o resultado do balanço individual fiquem iguais aos do consolidado. **(A)** estendeu à controlada a regra da coligada.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Investida | Perda além do zero | Passivo |
+> > > | --- | --- | --- |
+> > > | Coligada / joint venture | para no zero | só com garantia ou obrigação assumida |
+> > > | Controlada | reconhece tudo | provisão para perdas, sempre |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Não há garantias" é a condição da coligada; a FCC põe o dado para você aplicá-lo também à controlada.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5659-5667` (CPC 18, itens 38, 39 e 39A)
+
 ### 22/11
 
 > [!calendar]- 📅 22/11/2026 (7 dúvidas · clique para expandir)

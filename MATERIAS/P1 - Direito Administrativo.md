@@ -6126,9 +6126,9 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
   - *Tese 3*: Configura comportamento negligente passível de gerar responsabilidade subsidiária quando o Poder Público contratante **permanecer inerte após ter sido notificado formalmente** de infração trabalhista pelo trabalhador, sindicato, Ministério do Trabalho e Emprego, Ministério Público ou Defensoria Pública.
   - *Tese 4*: A Administração responde ainda por assegurar condições de salubridade e segurança nas dependências onde o serviço terceirizado é executado (art. 5º-A da Lei 6.019/74) e exigir regularidade na retenção dos encargos contratuais.
 - **STF — ADI 6.890 (06/09/2024)**:
-  - Declarou a constitucionalidade da vedação legal à recontratação de empresa dispensada de licitação por emergência (art. 75, VIII da Lei 14.133/2021) quando fundada na mesma situação fática emergencial que ultrapasse 1 ano, permitindo a participação da empresa no certame licitatório substitutivo.
+  - Declarou a constitucionalidade da vedação legal à recontratação de empresa dispensada de licitação por emergência (art. 75, VIII da Lei 14.133/2021) quando fundada na mesma situação fática emergencial que ultrapasse 1 ano, <mark style="background:rgba(255,0,0,0.25)">permitindo a participação da empresa no certame licitatório substitutivo</mark>.
 - **STF — Tema 1.001 de Repercussão Geral (RE 910.552)**:
-  - Leis municipais podem proibir a participação de empresas pertencentes a parentes de prefeito, vice, vereadores e secretários em licitações locais (nepotismo); mas **não podem estender essa vedação genérica a parentes de servidores públicos efetivos que não exerçam cargos em comissão ou função de confiança**.
+  - Leis municipais podem proibir a participação de empresas pertencentes a parentes de prefeito, vice, vereadores e secretários em licitações locais (nepotismo); mas **não podem estender essa vedação genérica a <mark style="background:rgba(255,0,0,0.25)">parentes de servidores públicos efetivos</mark> que não exerçam cargos em comissão ou função de confiança**.
 
 
 [[MATERIAL/JURISPRUDENCIAS/Resumo-Jurisprudencia-D.-Administrativo-Fiscal-4.0-V1.0.pdf|Resumo-Jurisprudencia-D.-Administrativo-Fiscal-4.0-V1.0]]
@@ -6168,7 +6168,7 @@ ___
 
 | Julgado | Tese em uma linha | Onde está |
 | --- | --- | --- |
-| STF, Tema 1.199 (ARE 843.989) | fim da culpa retroage sem trânsito; não retroage com trânsito nem na prescrição | [[P1 - Direito Administrativo#Conceito, natureza e dolo (art. 1º)]] |
+| STF, Tema 1.199 (ARE 843.989) | fim da culpa retroage sem trânsito; <mark style="background:rgba(255,0,0,0.25)">não retroage com trânsito</mark> nem na prescrição | [[P1 - Direito Administrativo#Conceito, natureza e dolo (art. 1º)]] |
 | STF, Tema 309 (RE 610.523 e 656.558) | inconstitucional a modalidade culposa da redação originária | [[P1 - Direito Administrativo#Conceito, natureza e dolo (art. 1º)]] |
 | STF, ADIs 7156 e 7236 | dolo e dosimetria constitucionais; interpretação conforme do art. 1º, § 8º, do art. 21, § 4º, do art. 23-C e da indisponibilidade; caem "benefícios diretos" e os §§ 10-C, 10-D e 10-F, I; solidariedade só no ressarcimento | [[P1 - Direito Administrativo#Apuração e ação de improbidade (arts. 14 a 18-A)]] |
 | STJ, Inf. 802 e REsp 2.061.719-TO | continuidade típico-normativa (nepotismo e promoção pessoal nos incisos XI e XII) | [[P1 - Direito Administrativo#Conceito, natureza e dolo (art. 1º)]] |
@@ -6187,7 +6187,7 @@ ___
 | STJ, Tema 1284 | vedação ao reexame não alcança sentença anterior à Lei 14.230 | [[P1 - Direito Administrativo#Apuração e ação de improbidade (arts. 14 a 18-A)]] |
 | STJ, Temas 1213 e 1257 | solidariedade na indisponibilidade; regras novas nos processos em curso | [[P1 - Direito Administrativo#Apuração e ação de improbidade (arts. 14 a 18-A)]] |
 | STJ, CC 174.764-MA | Justiça Federal pela parte federal no processo, não pela verba | [[P1 - Direito Administrativo#Apuração e ação de improbidade (arts. 14 a 18-A)]] |
-| STF, RE 852.475 e Tema 899 | ressarcimento por ato doloso é imprescritível; o fundado em decisão de TC prescreve | [[P1 - Direito Administrativo#Prescrição e ressarcimento (art. 23)]] |
+| STF, RE 852.475 e Tema 899 | ressarcimento por ato doloso é imprescritível; <mark style="background:rgba(255,0,0,0.25)">o fundado em decisão de TC prescreve</mark> | [[P1 - Direito Administrativo#Prescrição e ressarcimento (art. 23)]] |
 | STJ, Tema 1089 | ação prossegue pelo ressarcimento com as sanções prescritas | [[P1 - Direito Administrativo#Prescrição e ressarcimento (art. 23)]] |
 
 

@@ -47,7 +47,7 @@ status: 🟡 ICMS (Lei 8.820 e RICMS, 2026) e ITCD (Lei 8.821, 2024, e Decreto 3
 
 - <mark>Art. 140</mark> (p. 18): o sistema tributário é regido pela **Constituição Federal, pela Constituição do Estado, por leis complementares e ordinárias e pelas leis orgânicas municipais**.
   - § 1º: compreende **impostos**, **taxas** (exercício do poder de polícia ou utilização, efetiva ou potencial, de serviços públicos específicos e divisíveis) e **contribuição de melhoria** (obras públicas). ⚠️ O rol do § 1º nomeia só essas três espécies.
-  - § 2º: o Poder Executivo publica **regulamentação tributária consolidada no máximo a cada dois anos**.
+  - § 2º: o Poder Executivo publica **regulamentação tributária consolidada <mark style="background:rgba(255,0,0,0.25)">no máximo a cada dois anos</mark>**.
 - <mark>Art. 141</mark> (p. 18): anistia, remissão, isenção, benefícios e incentivos fiscais e dilatação de prazos de pagamento de tributo **só mediante autorização legislativa**. Parágrafo único: isenções e benefícios objeto de **convênios** com as demais unidades da Federação têm **prazo certo e condições determinadas** e só têm eficácia <mark style="background:rgba(255,0,0,0.25)">**após ratificação pela Assembleia**</mark>.
 - <mark>Art. 142</mark> (p. 18): são inaplicáveis as disposições legais que excluam ou limitem o **direito de fiscalizar** pessoas ou entidades ligadas, direta ou indiretamente, ao fato gerador dos tributos estaduais.
   - § 1º (EC 60/2011): o Estado pode firmar **convênios com os municípios** para informações e dados, em especial sobre o trânsito de mercadorias, para resguardar o ingresso de tributos estaduais em que tenham participação; o Estado informa aos municípios os dados das operações com **cartões de crédito** e outros, para fiscalização e recolhimento do **ISS**.
@@ -66,7 +66,7 @@ status: 🟡 ICMS (Lei 8.820 e RICMS, 2026) e ITCD (Lei 8.821, 2024, e Decreto 3
 >
 > III - contribuição de melhoria, decorrente de obras públicas.
 >
-> § 2º O Poder Executivo estadual fará publicar, no máximo a cada dois anos, regulamentação tributária consolidada.
+> § 2º O Poder Executivo estadual fará publicar, <mark style="background:rgba(255,0,0,0.25)">no máximo a cada dois anos</mark>, regulamentação tributária consolidada.
 >
 > Art. 141 A concessão de anistia, remissão, isenção, benefícios e incentivos fiscais, bem como de dilatação de prazos de pagamento de tributo só será feita mediante autorização legislativa.
 >
@@ -3125,7 +3125,7 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 - <mark>Etapa posterior</mark> (art. 31, § 1º, "a"): a saída subsequente da mercadoria, no mesmo estado ou industrializada, pelo responsável, ainda que isenta ou não tributada, salvo novo diferimento; a entrada no destinatário, quando destinada ao ativo permanente ou ao uso ou consumo; <mark style="background:rgba(255,0,0,0.25)">a entrada em estabelecimento de microempresa</mark>; qualquer saída ou evento que impossibilite o fato determinante do pagamento; e, desde a Lei 15.576/20, a entrada no destinatário quando houver previsão de pagamento do imposto das operações subsequentes nessa entrada. Para o transporte do item XXXVI do Apêndice II, a regra depende de o tomador ser o destinatário ou o remetente (alínea "b").
 - <mark>Não ocorre o diferimento</mark> (§ 2º) nas saídas para destinatário não inscrito no CGC/TE; inscrito na categoria geral com tratamento especial, <mark style="background:rgba(255,0,0,0.25)">ou como contribuinte eventual</mark>; sujeitas à ST da Seção III (observado o § 8º, II); sem documento fiscal idôneo; e nos demais casos do § 2º. Nas prestações de serviço: tomador não inscrito, em categoria geral com tratamento especial ou eventual, ou prestação sem documento idôneo.
 - O destinatário deve fornecer o documento fiscal, no prazo do regulamento: o produtor, nas saídas ao abrigo do diferimento; os demais contribuintes, nas saídas de mercadorias adquiridas ao abrigo do diferimento (§ 3º). O Poder Executivo pode suspender o diferimento quando prejudicial ao Estado, definir outras etapas posteriores, prorrogar prazos e dispensar a exigência do § 3º (§ 6º).
-- ⚠️ <mark>Diferimento parcial</mark> (§ 8º, Lei 15.576/20): o Executivo pode defini-lo nas operações com mercadorias para comercialização ou industrialização **desde que não resulte valor a pagar inferior a 4%** (era 12% na redação de 2009) e nas operações de Central de Negócios; e pode autorizar que ele se aplique a mercadorias sujeitas à ST. O § 9º trata de diferimento para aço destinado a fabricantes de sistemas construtivos e estruturas metálicas.
+- ⚠️ <mark>Diferimento parcial</mark> (§ 8º, Lei 15.576/20): o Executivo pode defini-lo nas operações com mercadorias para comercialização ou industrialização **desde que não resulte valor a pagar inferior a 4%** (era 12% na redação de 2009) e nas operações de Central de Negócios; e pode autorizar que ele <mark style="background:rgba(255,0,0,0.25)">se aplique a mercadorias sujeitas à ST</mark>. O § 9º trata de diferimento para aço destinado a fabricantes de sistemas construtivos e estruturas metálicas.
 - Art. 32 (p. 73): o imposto devido nessa seção é calculado pela alíquota correspondente sobre a base da operação ou prestação do contribuinte substituído.
 
 > [!quote]- Texto literal: Arts. 25, 31 (sem o § 7º) e 32 (Lei 8.820/89, pp. 65–66, 69–73)
@@ -3233,7 +3233,7 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 >
 > b) nas operações promovidas por contribuinte que exerça a atividade de Central de Negócios, em valor correspondente à diferença entre o imposto incidente na saída da mercadoria com destino a estabelecimento comercial associado e o imposto relativo à entrada dessa mesma mercadoria, nos termos e condições previstos em regulamento; (Redação Lei 15.576/20)
 >
-> II - autorizar que o diferimento parcial seja aplicado nas operações com mercadorias submetidas ao regime de substituição tributária nos termos da Seção III, nos termos e condições previstos em regulamento. (Redação Lei 15.576/20)
+> II - autorizar que o diferimento parcial seja aplicado nas operações com mercadorias <mark style="background:rgba(255,0,0,0.25)">submetidas ao regime de substituição tributária</mark> nos termos da Seção III, nos termos e condições previstos em regulamento. (Redação Lei 15.576/20)
 >
 > § 9º - O Poder Executivo poderá, ainda, definir hipóteses de diferimento para operações com as mercadorias classificadas nos códigos 7208.27.90, 7208.36.10, 7208.37.00, 7208.38.10, 7208.39.10, 7208.51.00, 7208.52.00, 7210.49.10, 7210.61.00, 7210.70.10, 7216.33.00 e 7216.61.10, da NBM/SHNCM, destinadas a estabelecimentos fabricantes de sistemas construtivos (prédio de aço) e de estruturas metálicas, classificados, respectivamente, nos códigos 9406.90.20 e 7308.20.00, da NBM/SH-NCM. (Acrescentado Lei 15.576/20)
 >
@@ -9128,7 +9128,7 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 - <mark>Composição</mark> (art. 97, p. 31): **8 Juízes** com suplentes, bacharéis em Ciências Jurídicas e Sociais, e **1 Presidente** com 1º, 2º e 3º Vice-Presidentes, nomeados pelo Secretário da Fazenda; **4 Juízes representam a Fazenda e 4, os contribuintes**. O Presidente e os Vice-Presidentes são de livre escolha e demissão do Secretário, entre bacharéis de reconhecida competência e idoneidade e **equidistantes** dos interesses da Fazenda e dos contribuintes (§ 1º). Os Juízes da Fazenda e seus suplentes são **Fiscais de Tributos Estaduais**, dispensados das funções ordinárias enquanto em exercício (§ 2º). Os dos contribuintes e seus suplentes (de 2 a 5 por Juiz) saem de listas de **seis nomes**, no mínimo, indicadas pela Federação das Associações Comerciais, pela Federação das Indústrias, pela Federação da Agricultura e pela Organização das Cooperativas do Estado (§ 3º).
 - <mark>Estrutura</mark> (art. 97, §§ 5º a 10, p. 31): o TARF funciona em plenário ou dividido em **duas Câmaras Permanentes** ou em duas Permanentes e **uma Suplementar**. A Suplementar tem caráter transitório, autorizada pelo Secretário por proposta do Presidente do TARF, por no máximo **2 anos** (§ 6º); tem composição idêntica à das Permanentes (§ 7º); os contribuintes nela são representados por Juízes de duas das quatro entidades, sorteadas pelo Pleno (§ 8º). Cada Câmara tem um Secretário e o Pleno, um Secretário Geral (§ 10).
 - <mark>Mandato</mark> (art. 98, p. 31): **2 anos**, admitida a recondução por igual período; os Juízes permanecem até a posse dos novos titulares. ⚠️ O PDF traz junto a remissão "Ver ADI nº 2.405-1" (D.J.U. 17/02/2006), sem dizer o alcance.
-- <mark>Quórum e votação</mark> (art. 99, p. 32): o **Plenário** funciona com a presença mínima de **dois terços** dos membros; as **Câmaras**, com a **totalidade**, assegurada a representação **paritária**; decidem por maioria. O Presidente do TARF e os das Câmaras têm **apenas o voto de desempate** (§ 1º). A falta dos Defensores da Fazenda não impede a deliberação (§ 2º). Se o Plenário ou uma Câmara deixar de se reunir por **5 sessões consecutivas** por falta de quórum causada pela ausência de representantes dos contribuintes ou das Cooperativas, o Secretário da Fazenda pode **avocar** o julgamento, com decisão irrecorrível na esfera administrativa (§ 3º). O Regimento assegura **2 Juízes da Fazenda** em cada Câmara (§ 5º).
+- <mark>Quórum e votação</mark> (art. 99, p. 32): o **Plenário** funciona com a presença mínima de **<mark style="background:rgba(255,0,0,0.25)">dois terços</mark>** dos membros; as **Câmaras**, com a **totalidade**, assegurada a representação **paritária**; decidem por maioria. O Presidente do TARF e os das Câmaras têm **apenas o voto de desempate** (§ 1º). A falta dos Defensores da Fazenda não impede a deliberação (§ 2º). Se o Plenário ou uma Câmara deixar de se reunir por **5 sessões consecutivas** por falta de quórum causada pela ausência de representantes dos contribuintes ou das Cooperativas, o Secretário da Fazenda pode **avocar** o julgamento, com decisão irrecorrível na esfera administrativa (§ 3º). O Regimento assegura **2 Juízes da Fazenda** em cada Câmara (§ 5º).
 - <mark>Vacância</mark> (art. 100): a falta a **5 sessões consecutivas** ou **10 alternadas**, por ano de mandato, importa renúncia tácita, salvo motivo plenamente justificado.
 - <mark>Impedimentos</mark> (art. 105): os membros não discutem nem votam processos de seu interesse pessoal ou de parentes até o **3º grau** (I); de empresa de que sejam diretores, administradores, sócios, acionistas, membros do Conselho Fiscal, assessores ou a que estejam ligados por vínculo profissional (II); em que tenham proferido decisão de mérito em **1ª instância** (III).
 - <mark>Regimento Interno</mark> (art. 106): determina, no mínimo, a distribuição proporcional dos processos por ordem cronológica; igualdade de tratamento às partes; **pautas no Diário Oficial com 48 horas** de antecedência; direito de **vista**; direito de **defesa oral** nos recursos; **3 sessões semanais** por Câmara e **2 mensais** do Plenário, no mínimo; composição e competência das Câmaras e do Plenário; requisitos do recurso do art. 63, § 1º.
@@ -9170,7 +9170,7 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 >
 > Parágrafo único - Os Juízes permanecerão no exercício de suas funções até a posse dos novos titulares, mesmo após o término de seus mandatos.
 >
-> Art. 99 - O Plenário do TARF funcionará com a presença mínima de dois terços dos seus membros e as Câmaras com a sua totalidade, assegurada a representação paritária, e decidirão por maioria de votos. (Redação Lei 10.582/95)
+> Art. 99 - O Plenário do TARF funcionará com a presença mínima de dois terços dos seus membros e <mark style="background:rgba(255,0,0,0.25)">as Câmaras com a sua totalidade</mark>, assegurada a representação paritária, e decidirão por maioria de votos. (Redação Lei 10.582/95)
 >
 > § 1º - O Presidente do TARF e os Presidentes das Câmaras têm apenas o voto de desempate. (Redação Lei 8.694/88)
 >
@@ -9182,11 +9182,11 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 >
 > § 5º - O Regimento Interno estabelecerá, além de outras disposições, a composição das Câmaras, assegurada a participação, em cada uma delas, de 2 Juízes representantes da Fazenda. (Acrescentado Lei 8.694/88)
 >
-> § 6º - O Presidente do TARF exercerá, também, a Presidência da Primeira Câmara, cabendo ao Primeiro Vice-presidente o exercício da Presidência da Segunda Câmara.. A Câmara Suplementar será presidida pelo Segundo Vice-presidente. (Redação Lei 9.764/92)
+> § 6º - O Presidente do TARF exercerá, também, a Presidência da Primeira Câmara, cabendo ao Primeiro Vice-presidente o exercício da Presidência da Segunda Câmara.. A Câmara Suplementar será <mark style="background:rgba(255,0,0,0.25)">presidida pelo Segundo Vice-presidente</mark>. (Redação Lei 9.764/92)
 >
 > Art. 100 - A falta de comparecimento de qualquer Juiz a 5 (cinco) sessões consecutivas ou a 10 (dez) alternadas, por ano de mandato, importará, salvo motivo plenamente justificado, em renúncia tácita, devendo o Presidente comunicar o fato ao Secretário da Fazenda, para o efeito de preenchimento da vaga.
 >
-> Art. 101 - No impedimento ocasional e simultâneo do Presidente e dos Vice-Presidentes, exerce a Presidência do TARF o mais antigo dos Juízes presentes ou, sendo iguais na antigüidade, o mais idoso.
+> Art. 101 - No impedimento ocasional e simultâneo do Presidente e dos Vice-Presidentes, exerce a Presidência do TARF <mark style="background:rgba(255,0,0,0.25)">o mais antigo dos Juízes presentes</mark> ou, sendo iguais na antigüidade, o mais idoso.
 
 > [!quote]- Texto literal: Arts. 105 a 109, 111 a 113 (Lei 6.537/73, pp. 33–34)
 > Art. 105 - Os membros do TARF são impedidos de discutir e votar processos:
@@ -9195,7 +9195,7 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 >
 > II - de interesse da empresa de que sejam diretores, administradores, sócios, acionistas, membros do Conselho Fiscal, assessores ou a que estejam ligados por vínculo profissional;
 >
-> III - em que houverem proferido decisão sobre o mérito, na primeira instância.
+> III - <mark style="background:rgba(255,0,0,0.25)">em que houverem proferido decisão sobre o mérito, na primeira instância</mark>.
 >
 > Art. 106 - O TARF terá seu Regimento Interno, que determinará, no mínimo:
 >
@@ -9260,7 +9260,7 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 
 **Disposições gerais (arts. 114 a 121, p. 34-36)**
 
-- <mark>Condições</mark> (art. 114): a extinção por este Título fica condicionada a que, na **dação de bens imóveis**, o valor do bem **não seja superior a 75%** do total do crédito (I, "a") e que, no mínimo, **25%** do valor quitado pela entrega dos bens seja, na mesma data, pago em **moeda corrente** (I, "b"); e a que, na **transação**, o pagamento seja **integralmente em moeda corrente** (II). O saldo remanescente é pago de uma só vez, integralmente ou mediante moratória (§ 1º). Qualquer das formas só pode ser **reutilizada** pelo beneficiário **24 meses** depois de efetivada (§ 2º). No registro, **25%** do crédito extinto são creditados aos **municípios** (§ 3º). Os créditos inscritos em Dívida Ativa depois de **30/4/1999**, de inadimplência de **imposto**, **não** podem ser objeto de dação de imóvel (§ 4º).
+- <mark>Condições</mark> (art. 114): a extinção por este Título fica condicionada a que, na **dação de bens imóveis**, o valor do bem **não seja superior a 75%** do total do crédito (I, "a") e que, no mínimo, **25%** do valor quitado pela entrega dos bens seja, na mesma data, pago em **moeda corrente** (I, "b"); e a que, na **transação**, o pagamento seja **integralmente em moeda corrente** (II). O saldo remanescente é pago de uma só vez, integralmente ou mediante moratória (§ 1º). Qualquer das formas só pode ser **reutilizada** pelo beneficiário **<mark style="background:rgba(255,0,0,0.25)">24 meses</mark>** depois de efetivada (§ 2º). No registro, **25%** do crédito extinto são creditados aos **municípios** (§ 3º). Os créditos inscritos em Dívida Ativa depois de **30/4/1999**, de inadimplência de **imposto**, **não** podem ser objeto de dação de imóvel (§ 4º).
 - <mark>Proposta</mark> (arts. 115 a 119, p. 35): só é recebida se abranger a **totalidade** do crédito (ou o saldo) e importa **renúncia** a recursos administrativos e judiciais, inclusive verbas de sucumbência; **não suspende** a execução fiscal nem o recolhimento de qualquer crédito (art. 115). Ao crédito somam-se custas e honorários, estes **até 2%** da dívida (art. 116). A proposição **não gera direito** e só é aceita se houver **interesse da administração** (art. 118). Não pode propor quem praticou **fraude a credores** ou **crime contra a ordem tributária** da Lei 8.137/90 (art. 119). Anualmente, a Secretaria da Fazenda e a PGE enviam relatório ao Legislativo (art. 120). O Executivo pode exigir certidões e, na dação, receber bens para extinguir créditos constituídos, ainda que não inscritos em Dívida Ativa (art. 121).
 
 > [!quote]- Texto literal: Arts. 114 a 121 (Lei 6.537/73, pp. 34–36)
@@ -9276,7 +9276,7 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 >
 > § 1º - O saldo eventualmente remanescente deverá ser pago de uma só vez, integralmente ou mediante moratória. (Acrescentado Lei 11.475/00)
 >
-> § 2º - A utilização de qualquer das formas previstas neste Título somente poderá ser reutilizada pelo beneficiário decorridos 24 (vinte e quatro) meses de sua efetivação. (Acrescentado Lei 11.475/00)
+> § 2º - A utilização de qualquer das formas previstas neste Título somente poderá ser reutilizada pelo beneficiário <mark style="background:rgba(255,0,0,0.25)">decorridos 24 (vinte e quatro) meses</mark> de sua efetivação. (Acrescentado Lei 11.475/00)
 >
 > § 3º - Na data da efetivação do respectivo registro no órgão competente, deverá ser creditado, à conta dos municípios, 25% (vinte e cinco por cento) do montante do crédito tributário extinto. (Acrescentado Lei 11.475/00)
 >
@@ -9306,9 +9306,9 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 
 - <mark>Objeto</mark> (art. 122): os créditos inscritos em Dívida Ativa podem ser extintos, total ou parcialmente, mediante dação de bens. A proposta é por escrito, com os dados do proponente, do sujeito passivo, do crédito e do bem; para imóvel, junta certidão de propriedade atualizada e planta ou croqui (art. 124, § 1º). Aceita a proposta, o interessado tem **90 dias** para a documentação (§ 4º).
 - <mark>Avaliação</mark> (art. 125): o valor venal do imóvel é expresso em moeda e convertido em **UPF-RS** pelo valor da data da avaliação (§ 1º); imóvel de patrimônio histórico e áreas de preservação são avaliados pelos preços de imóveis da região sem as restrições (§ 3º).
-- <mark>Limite de 75%</mark> (art. 126): a dação só se efetiva se o valor do bem for **igual ou inferior a 75%** do débito da proposta original, que **não pode ser renovada, substituída nem aditada**. Se o valor for **menor** que o crédito, o saldo é pago em moeda (ainda que parcelado) ou compensado com crédito fiscal (§ 1º). Se o valor for **superior a 75%**, o proponente pode, por escrito: pedir a dação **equivalente ao percentual**, sem direito a indenização da diferença ("a"); ou oferecer **outro bem** em até **15 dias** da ciência da avaliação ("b") (§ 2º), **uma só vez**, sob pena de anulação (§ 3º). A renúncia à indenização, em imóveis, consta da escritura pública (§ 4º). Quem substituiu o bem não pode fazer nova proposta antes de **36 meses** (§ 5º).
+- <mark>Limite de 75%</mark> (art. 126): a dação só se efetiva se o valor do bem for **igual ou inferior a 75%** do débito da proposta original, que **não pode ser renovada, substituída nem aditada**. Se o valor for **menor** que o crédito, o saldo é pago em moeda (ainda que parcelado) ou compensado com crédito fiscal (§ 1º). Se o valor for **superior a 75%**, o proponente pode, por escrito: pedir a dação **equivalente ao percentual**, <mark style="background:rgba(255,0,0,0.25)">sem direito a indenização da diferença</mark> ("a"); ou oferecer **outro bem** em até **15 dias** da ciência da avaliação ("b") (§ 2º), **uma só vez**, sob pena de anulação (§ 3º). A renúncia à indenização, em imóveis, consta da escritura pública (§ 4º). Quem substituiu o bem não pode fazer nova proposta antes de **36 meses** (§ 5º).
 - <mark>Imóvel aceito</mark> (art. 127): desonerado, livre de ônus, **situado no Estado**, matriculado em nome do proprietário e, se rural, com no mínimo **80%** da área total própria para agricultura ou pecuária (o trecho que ressalvava áreas de preservação foi declarado inconstitucional). A **escritura pública** é celebrada em **90 dias** da ciência do despacho, sob pena de caducidade (§ 2º), e as despesas de publicação e cartório são do proponente (§ 3º).
-- <mark>Destino dos bens</mark> (arts. 128 e 129): integram o patrimônio do Estado com disponibilidade plena, e os imóveis são **tombados** (art. 128). O Executivo pode alienar a título oneroso, sem autorização legislativa específica, por valor não inferior ao do recebimento mais atualização (art. 129, § 1º); o **município** interessado se habilita com lei autorizativa e desconto no repasse do ICMS, e o pagamento pode ser em até **240 prestações** com deduções mensais do repasse (§§ 2º e 3º).
+- <mark>Destino dos bens</mark> (arts. 128 e 129): integram o patrimônio do Estado com disponibilidade plena, e os imóveis são **tombados** (art. 128). O Executivo pode alienar a título oneroso, <mark style="background:rgba(255,0,0,0.25)">sem autorização legislativa específica</mark>, por valor não inferior ao do recebimento mais atualização (art. 129, § 1º); o **município** interessado se habilita com lei autorizativa e desconto no repasse do ICMS, e o pagamento pode ser em até **240 prestações** com deduções mensais do repasse (§§ 2º e 3º).
 
 > [!quote]- Texto literal: Arts. 122 a 129 (Lei 6.537/73, pp. 36–38)
 > Art. 122 - Os créditos tributários inscritos como Dívida Ativa poderão ser extintos, total ou parcialmente, mediante dação de bens. (Acrescentado Lei 11.475/00)
@@ -9357,7 +9357,7 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 >
 > § 2º - Se o valor do bem ou bens forem superioras a 75% (setenta e cinco por cento) do valor do crédito tributário, o proponente poderá, mediante manifestação por escrito: (Acrescentado Lei 11.475/00)
 >
-> a) propor que a dação em pagamento se efetive equivalente ao percentual antes mencionado, hipótese em que não lhe caberá o direito de exigir indenização, a qualquer título, da diferença; (Acrescentado Lei 11.475/00)
+> a) propor que a dação em pagamento se efetive equivalente ao percentual antes mencionado, hipótese em que <mark style="background:rgba(255,0,0,0.25)">não lhe caberá o direito de exigir indenização</mark>, a qualquer título, da diferença; (Acrescentado Lei 11.475/00)
 >
 > b) oferecer outro bem em substituição, desde que o prazo não exceda a 15 (quinze) dias, contado da data da ciência da respectiva avaliação. (Acrescentado Lei 11.475/00)
 >
@@ -9381,7 +9381,7 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 >
 > Parágrafo único - ~~Os imóveis assim recebidos, preferencialmente, deverão ser destinados em programas habitacionais de interesse social ou, ainda, em programas de assentamento agrário.~~ (Acrescentado Lei 11.475/00) [Declarada a inconstitucionalidade na ADI 2.405-1, DJU 17/02/2006]
 >
-> Art. 129 - O Poder Executivo poderá alienar, a título oneroso, os bens recebidos nos termos desta lei independentemente de autorização legislativa específica. (Acrescentado Lei 11.475/00)
+> Art. 129 - O Poder Executivo poderá alienar, a título oneroso, os bens recebidos nos termos desta lei <mark style="background:rgba(255,0,0,0.25)">independentemente de autorização legislativa específica</mark>. (Acrescentado Lei 11.475/00)
 >
 > § 1º - O valor da alienação dos bens na forma deste artigo não poderá ser inferior àquele pelo qual foi recebido, acrescido da atualização apurada mediante nova avaliação. (Acrescentado Lei 11.475/00)
 >
@@ -9406,14 +9406,14 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 **Transação (arts. 130 a 133, p. 38-39)**
 
 - <mark>Litígio judicial</mark> (art. 130): os créditos em litígio judicial podem ser extintos, total ou parcialmente, mediante transação com o Estado (o trecho sobre a competência do Procurador-Geral foi declarado inconstitucional).
-- <mark>Desistência do recurso</mark> (art. 131): se o sujeito passivo ajuíza ação para desconstituir o crédito e a sentença do Tribunal de Justiça é favorável ao **réu**, a multa do Auto pode ser reduzida em **30%**, havendo **desistência do recurso** e pagamento em moeda **de uma só vez**, em **30 dias** do trânsito em julgado. Vale também para créditos constituídos em face de **depósito judicial** (§ 1º) e para a **sentença de primeiro grau** (§ 3º).
+- <mark>Desistência do recurso</mark> (art. 131): se o sujeito passivo ajuíza ação para desconstituir o crédito e a sentença do Tribunal de Justiça é favorável ao **réu**, a multa do Auto pode ser reduzida em **<mark style="background:rgba(255,0,0,0.25)">30%</mark>**, havendo **desistência do recurso** e pagamento em moeda **de uma só vez**, em **30 dias** do trânsito em julgado. Vale também para créditos constituídos em face de **depósito judicial** (§ 1º) e para a **sentença de primeiro grau** (§ 3º).
 - <mark>Execução fiscal</mark> (art. 132): a multa do crédito inscrito em Dívida Ativa pode ser reduzida em **20%** se o devedor **não oferecer embargos** à execução fiscal e pagar de uma só vez no prazo para oferecê-los.
 - Aplicam-se, no que couber, os arts. 1.025 e seguintes do Código Civil (art. 133).
 
 > [!quote]- Texto literal: Arts. 130 a 133 (Lei 6.537/73, pp. 38–39)
 > Art. 130 - Os créditos tributários em litígio judicial poderão ser extintos, total ou parcialmente, mediante transação com o Estado, ~~sendo competente para transigir o Procurador-Geral do Estado.~~ (Acrescentado Lei 11.475/00) [Declarada a inconstitucionalidade na ADI 2.405-1, DJU 17/02/2006]
 >
-> Art. 131 - Na hipótese em que o sujeito passivo promover ação judicial, visando à desconstituição do crédito tributário e a sentença do Tribunal de Justiça do Estado do Rio Grande do Sul for favorável ao réu, a multa constante do Auto de Lançamento poderá ser reduzida em 30% (trinta por cento), caso haja desistência do recurso da referida sentença, e o pagamento, em moeda corrente nacional, do respectivo crédito tributário efetue-se de uma só vez, no prazo de trinta dias, contados do trânsito em julgado da sentença. (Acrescentado Lei 11.475/00)
+> Art. 131 - Na hipótese em que o sujeito passivo promover ação judicial, visando à desconstituição do crédito tributário e a sentença do Tribunal de Justiça do Estado do Rio Grande do Sul for favorável ao réu, a multa constante do Auto de Lançamento poderá ser <mark style="background:rgba(255,0,0,0.25)">reduzida em 30% (trinta por cento)</mark>, caso haja desistência do recurso da referida sentença, e o pagamento, em moeda corrente nacional, do respectivo crédito tributário efetue-se de uma só vez, no prazo de trinta dias, contados do trânsito em julgado da sentença. (Acrescentado Lei 11.475/00)
 >
 > § 1º - O disposto no "caput" aplica-se, também, para os casos em que o crédito tributário foi constituído em face de depósito judicial, após a propositura da ação judicial contra o Estado. (Acrescentado Lei 11.475/00)
 >
