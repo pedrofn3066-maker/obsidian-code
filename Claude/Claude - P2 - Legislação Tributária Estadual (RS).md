@@ -8,6 +8,21 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 24/11
+
+> [!question]- 24/11/2026 · P2 - Legislação Tributária Estadual (RS) · 20% é de quem não embarga a execução; desistir do recurso dá 30% (reincidente) (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> Duas portas na Lei 6.537/73: ==desistir do recurso== após perder a ação = <span class="g-num">30%</span>; ==não embargar a execução fiscal== = <span class="g-num">20%</span>. Ambas exigem pagamento único em moeda. Em item 'incorreta', leia cada alternativa contra o gatilho, não só o número.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Gatilho | Redução |
+> > | --- | --- | --- |
+> > | Ação judicial perdida (TJ ou 1º grau) | desistência do recurso + pagamento único em 30 dias do trânsito | 30% |
+> > | Execução fiscal (Dívida Ativa) | não oferecer embargos + pagamento único no prazo deles | 20% |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Demais formas de extinção do crédito tributário: dação em pagamento e transação]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9409, 9410 e 9424 · Lei 6.537/73, arts. 131 e 132 (p. 38-39)
+
 ### 23/11
 
 > [!question]- 23/11/2026 · P2 - Legislação Tributária Estadual (RS) · omitir registro de entrada é 5% (mín. 5 UPF-RS); de saída isenta, 10 UPF-RS fixas (reincidente) (análise enxuta do lote R4 da /revisao)

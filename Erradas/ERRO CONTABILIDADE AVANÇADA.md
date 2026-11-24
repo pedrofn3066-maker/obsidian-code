@@ -32,6 +32,65 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 24/11
+
+> [!calendar]- 📅 24/11/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 24/11 09:20 · Contabilidade Avançada · Treino de MEP (reflexo do ORA) pela /revisao (estilo FCC, item ilustrativo, sem lastro de prova) — ORA reflexo aumenta ou reduz o investimento contra o PL; não é baixa como dividendo (reincidente)
+> > Contabilidade Avançada · MEP. Os outros resultados abrangentes reconhecidos pela investida refletem-se nas demonstrações individuais da investidora:
+> >
+> > (A) como receita de equivalência patrimonial, na DRE.
+> > (B) apenas em nota explicativa, sem ajuste do investimento.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">como redução do investimento, da mesma forma que os dividendos.</mark>
+> > (D) como ganho de capital no resultado do período.
+> > (E) <mark style="background:#affad1">ajustando o investimento na proporção detida, em contrapartida de outros resultados abrangentes no PL da investidora, sem passar pela DRE.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > No MEP o investimento ==acompanha o PL da investida==: o ORA dela (ajuste de avaliação patrimonial, conversão etc.) entra na investidora <span class="g-cond">na proporção detida</span>, ajustando o investimento contra o ORA do PL da investidora, sem DRE. Dividendo é outra coisa: é parte do PL que a investida entrega, por isso só **reduz** o investimento (contra Dividendos a Receber). A C pegou o lançamento do dividendo e aplicou ao ORA; o ORA pode aumentar ou reduzir o investimento, conforme o sinal.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Evento na investida | Investimento | Contrapartida | DRE? |
+> > > | --- | --- | --- | --- |
+> > > | Lucro | aumenta | Receita de REP | sim |
+> > > | ORA | ajusta (+/−) | ORA no PL | não |
+> > > | Dividendos | reduz | Dividendos a Receber | não |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (23/11 errou o mesmo ponto marcando outra saída): a FCC põe dividendos e ORA lado a lado porque nenhum passa pela DRE.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]]
+> > > **Fonte:** MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5609-5614 (CPC 18, item 10)
+>
+> > [!question]- 24/11 09:29 · Contabilidade Avançada · Treino de dividendos adicionais propostos pela /revisao (estilo FCC, item ilustrativo, sem lastro de prova) — adicional declarado depois da data do balanço não entra no balanço; só nota (ilusão de saber, reincidente)
+> > Contabilidade Avançada · Dividendos. O balanço é de 31/12/X1. Em 20/02/X2, antes da assembleia, a administração declara dividendos adicionais ao mínimo obrigatório. No balanço de X1, esses dividendos adicionais:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">são reconhecidos no passivo, como dividendos a pagar.</mark>
+> > (B) são reconhecidos no PL, como dividendo adicional proposto.
+> > (C) são reconhecidos no passivo e revertidos se a assembleia os rejeitar.
+> > (D) são reconhecidos em reserva de lucros a realizar.
+> > (E) <mark style="background:#affad1">não são contabilizados; são apenas divulgados em nota explicativa.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O que decide é ==quando o adicional foi declarado==. Declarado <span class="g-cond">antes do encerramento</span> do período, fica no **PL** até a assembleia aprovar, e só então vai ao passivo. Declarado <span class="g-cond">depois</span>, como em 20/02/X2, não há obrigação na data do balanço: ==não é contabilizado==, só vai para a nota explicativa. Passivo de dividendos a pagar (A) é só o mínimo obrigatório; o adicional nunca vai direto ao passivo.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Dividendo | Onde fica no balanço |
+> > > | --- | --- |
+> > > | Mínimo obrigatório | passivo (dividendos a pagar) |
+> > > | Adicional declarado antes do fim do período | PL, até a assembleia |
+> > > | Adicional declarado depois do período | não contabiliza; nota explicativa |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Ilusão de saber e reincidente (23/11 marcou A também): o adicional nunca é passivo antes da assembleia.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Dividendos e Juros sobre Capital Próprio; e]]
+> > > **Fonte:** MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5807
+
 ### 23/11
 
 > [!calendar]- 📅 23/11/2026 (10 dúvidas · clique para expandir)

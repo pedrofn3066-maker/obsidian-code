@@ -16,6 +16,19 @@ tags:
 
 ### Novembro 2026
 
+> [!calendar]- 📅 24/11/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** 20% é de quem não embarga a execução; desistir do recurso dá 30% (reincidente) (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
+>   * **Assunto:** ORA reflexo aumenta ou reduz o investimento contra o PL; não é baixa como dividendo (reincidente) (lote R3 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** adicional declarado depois da data do balanço não entra no balanço; só nota (ilusão de saber, reincidente) (lote R4 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - CASP|P2 - CASP]]
+>   * **Assunto:** DFC pública usa as três atividades da privada, não corrente/capital; principal do arrendamento é financiamento (lote R4 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta).
+
 > [!calendar]- 📅 23/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
 >   * **Assunto:** omitir registro de entrada é 5% (mín. 5 UPF-RS); de saída isenta, 10 UPF-RS fixas (reincidente) (lote R4 da /revisao).

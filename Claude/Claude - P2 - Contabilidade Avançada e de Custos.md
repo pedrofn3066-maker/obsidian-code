@@ -8,6 +8,36 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 24/11
+
+> [!question]- 24/11/2026 · P2 - Contabilidade Avançada e de Custos · ORA reflexo aumenta ou reduz o investimento contra o PL; não é baixa como dividendo (reincidente) (análise enxuta do lote R3 da /revisao)
+> **Explicação do Tutor:**
+> No MEP, cada evento do PL da investida tem uma porta: ==lucro → REP na DRE==; ==ORA → ORA no PL da investidora==; ==dividendo → reduz o investimento== (contra Dividendos a Receber). Os dois últimos não passam pela DRE, mas só o dividendo é baixa.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Evento na investida | Investimento | Contrapartida | DRE? |
+> > | --- | --- | --- | --- |
+> > | Lucro | aumenta | Receita de REP | sim |
+> > | ORA | ajusta (+/−) | ORA no PL | não |
+> > | Dividendos | reduz | Dividendos a Receber | não |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]] — MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5609-5614 (CPC 18, item 10)
+
+> [!question]- 24/11/2026 · P2 - Contabilidade Avançada e de Custos · adicional declarado depois da data do balanço não entra no balanço; só nota (ilusão de saber, reincidente) (análise enxuta do lote R4 da /revisao)
+> **Explicação do Tutor:**
+> Três caixas: ==mínimo obrigatório → passivo==; ==adicional declarado antes do fim do período → PL== até a assembleia; ==adicional declarado depois → só nota explicativa==. Data da declaração × data do balanço decide.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Dividendo | Onde fica no balanço |
+> > | --- | --- |
+> > | Mínimo obrigatório | passivo (dividendos a pagar) |
+> > | Adicional declarado antes do fim do período | PL, até a assembleia |
+> > | Adicional declarado depois do período | não contabiliza; nota explicativa |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#- Dividendos e Juros sobre Capital Próprio; e]] — MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5807
+
 ### 23/11
 
 > [!question]- 23/11/2026 · P2 - Contabilidade Avançada e de Custos · mercado principal prevalece sobre o mais vantajoso (análise enxuta do lote P2 da /slot S3)

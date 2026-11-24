@@ -9407,7 +9407,7 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 
 - <mark>Litígio judicial</mark> (art. 130): os créditos em litígio judicial podem ser extintos, total ou parcialmente, mediante transação com o Estado (o trecho sobre a competência do Procurador-Geral foi declarado inconstitucional).
 - <mark>Desistência do recurso</mark> (art. 131): se o sujeito passivo ajuíza ação para desconstituir o crédito e a sentença do Tribunal de Justiça é favorável ao **réu**, a multa do Auto pode ser reduzida em **<mark style="background:rgba(255,0,0,0.25)">30%</mark>**, havendo **desistência do recurso** e pagamento em moeda **de uma só vez**, em **30 dias** do trânsito em julgado. Vale também para créditos constituídos em face de **depósito judicial** (§ 1º) e para a **sentença de primeiro grau** (§ 3º).
-- <mark>Execução fiscal</mark> (art. 132): a multa do crédito inscrito em Dívida Ativa pode ser reduzida em **20%** se o devedor **não oferecer embargos** à execução fiscal e pagar de uma só vez no prazo para oferecê-los.
+- <mark>Execução fiscal</mark> (art. 132): a multa do crédito inscrito em Dívida Ativa pode ser reduzida em **20%** se o devedor **não oferecer embargos** <mark style="background:rgba(255,0,0,0.25)">à execução fiscal e pagar de uma só vez</mark> no prazo para oferecê-los.
 - Aplicam-se, no que couber, os arts. 1.025 e seguintes do Código Civil (art. 133).
 
 > [!quote]- Texto literal: Arts. 130 a 133 (Lei 6.537/73, pp. 38–39)
@@ -9421,7 +9421,7 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 >
 > § 3º - O disposto no "caput" aplica-se, ainda, na hipótese de sentença de primeiro grau. (Acrescentado Lei 11.475/00)
 >
-> Art. 132 - A multa constante do crédito tributário inscrito como Dívida Ativa poderá ser reduzida de 20% (vinte por cento), na hipótese de o devedor não oferecer embargos à ação de execução fiscal, e o respectivo pagamento, em moeda corrente nacional, ocorra de uma só vez no prazo fixado para oferecer o referido recurso. (Acrescentado Lei 11.475/00)
+> Art. 132 - A multa constante do crédito tributário inscrito como Dívida Ativa poderá ser <mark style="background:rgba(255,0,0,0.25)">reduzida de 20% (vinte por cento)</mark>, na hipótese de o devedor não oferecer embargos à ação de execução fiscal, e o respectivo pagamento, em moeda corrente nacional, ocorra de uma só vez no prazo fixado para oferecer o referido recurso. (Acrescentado Lei 11.475/00)
 >
 > Art. 133 - Aplicam-se, no que couber, as disposições dos arts. 1.025 e seguintes do Código Civil Brasileiro. (Acrescentado Lei 11.475/00)
 

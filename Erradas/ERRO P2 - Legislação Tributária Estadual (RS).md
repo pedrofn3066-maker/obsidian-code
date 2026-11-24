@@ -39,6 +39,39 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 24/11
+
+> [!calendar]- 📅 24/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 24/11 07:06 · LTE RS · Treino de transação (Lei 6.537/73) pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — 20% é de quem não embarga a execução; desistir do recurso dá 30% (reincidente)
+> > LTE-RS · Transação na Lei 6.537/73. Sobre a redução da multa, assinale a alternativa INCORRETA:
+> >
+> > (A) a redução de 30% exige que o sujeito passivo desista do recurso e pague o crédito em moeda, de uma só vez, em 30 dias do trânsito em julgado.
+> > (B) a redução por desistência do recurso também se aplica quando a sentença favorável ao Estado é de primeiro grau.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">o devedor que não oferece embargos à execução fiscal e paga de uma só vez, no prazo para oferecê-los, tem a multa reduzida em 20%.</mark>
+> > (D) <mark style="background:#affad1">a redução de 20% é a concedida a quem desiste do recurso contra sentença do Tribunal de Justiça favorável ao réu.</mark>
+> > (E) a redução por desistência do recurso também alcança o crédito constituído em face de depósito judicial, depois de proposta a ação.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > São ==duas reduções com gatilhos diferentes==: quem **perdeu a ação** contra o Estado e **desiste do recurso** ganha <span class="g-num">30%</span> (art. 131); quem está em **execução fiscal** e **não embarga**, pagando no prazo dos embargos, ganha <span class="g-num">20%</span> (art. 132). A C é verdadeira (é o art. 132); a D cola os 20% no gatilho do art. 131, e por isso é a incorreta.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Gatilho | Redução |
+> > > | --- | --- | --- |
+> > > | Ação judicial perdida (TJ ou 1º grau) | desistência do recurso + pagamento único em 30 dias do trânsito | 30% |
+> > > | Execução fiscal (Dívida Ativa) | não oferecer embargos + pagamento único no prazo deles | 20% |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Terceira vez que os percentuais se trocam (23/11 duas vezes): no 'incorreta', a afirmação certa sobre o 20% virou a marcada.
+> >
+> > > [!tip] 💡 Macete
+> > > Quem já perdeu e larga o recurso ganha mais (30); quem só não embarga, menos (20).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Demais formas de extinção do crédito tributário: dação em pagamento e transação]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9409, 9410 e 9424 · Lei 6.537/73, arts. 131 e 132 (p. 38-39)
+
 ### 23/11
 
 > [!calendar]- 📅 23/11/2026 (12 dúvidas · clique para expandir)

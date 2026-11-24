@@ -5610,7 +5610,7 @@ O investimento é reconhecido inicialmente pelo custo e ajustado periodicamente 
 | :--- | :--- | :--- | :--- |
 | **Lucro Líquido do exercício** | Aumenta o investimento (`% part. × Lucro`) | `D Investimentos / C Receita de REP` | **SIM (DRE)** |
 | **Prejuízo Líquido do exercício** | Reduz o investimento (`% part. × Prejuízo`) | `D Despesa/Perda de REP / C Investimentos` | **SIM (DRE)** |
-| **Outros Resultados Abrangentes (ORA/AAP/AAC)** | Ajusta o investimento na proporção detida | `D/C Investimentos / C/D ORA (PL da investidora)` | **NÃO (<mark style="background:rgba(255,0,0,0.25)">vai direto ao PL</mark>)** |
+| **Outros Resultados Abrangentes (ORA/AAP/AAC)** | <mark style="background:rgba(255,0,0,0.25)">Ajusta o investimento na proporção detida</mark> | `D/C Investimentos / C/D ORA (PL da investidora)` | **NÃO (<mark style="background:rgba(255,0,0,0.25)">vai direto ao PL</mark>)** |
 | **Dividendos declarados/distribuídos** | Reduz o investimento (`% part. × Dividendos`) | `D Dividendos a Receber / C Investimentos` | **NÃO (reduz Ativo)** |
 
 > [!quote]- Texto literal: Item 10 do CPC 18 (R3) - Definição do Método da Equivalência Patrimonial (CPC 18, p. 12, 50)
@@ -5805,7 +5805,7 @@ O pagamento pode se limitar à parcela do lucro líquido já **realizada**, desd
 
 **Lançamento do dividendo obrigatório a distribuir:** `D Lucros Acumulados / C Dividendos a Pagar (Passivo)`.
 
-**Dividendos adicionais propostos:** o saldo remanescente de lucros acumulados **não distribuídos** — se **declarado antes** do encerramento do período contábil, fica registrado no **PL** até a aprovação pela Assembleia (quando migra para o Passivo); se **declarado depois** do período contábil, **não é contabilizado**, só é **<mark style="background:rgba(255,0,0,0.25)">divulgado em Nota Explicativa</mark>**.
+**Dividendos adicionais propostos:** o saldo remanescente de lucros acumulados **não distribuídos** — se **declarado antes** do encerramento do período contábil, fica registrado no **PL** até a aprovação pela Assembleia (quando migra para o Passivo); se **declarado depois** do período contábil, **<mark style="background:rgba(255,0,0,0.25)">não é contabilizado</mark>**, só é **<mark style="background:rgba(255,0,0,0.25)">divulgado em Nota Explicativa</mark>**.
 
 **Lançamento do adicional proposto antes do período contábil:** `D Lucros Acumulados / C Dividendo Adicional Proposto (PL)`.
 

@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 24/11
+
+> [!question]- 24/11/2026 · P2 - CASP · DFC pública usa as três atividades da privada, não corrente/capital; principal do arrendamento é financiamento (análise enxuta do lote R4 da /revisao)
+> **Explicação do Tutor:**
+> DFC pública = ==três atividades, igual à privada== (operacional, investimento, financiamento); corrente/capital é do orçamento. Arrendamento no arrendatário: ==principal → financiamento==; juros → política de juros pagos; curto prazo e pequeno valor → operacional.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#- DFC]] — MATERIAS/P2 - CASP.md:2646 · MATERIAS/P2 - Contabilidade Avançada e de Custos.md:7182 e 7221-7224 (CPC 03, itens 12 e 17-e)
+
 ### 21/11
 
 > [!question]- 21/11/2026 · P2 - CASP · perda vai para o resultado como VPD (análise enxuta do lote P5 da /slot S4)

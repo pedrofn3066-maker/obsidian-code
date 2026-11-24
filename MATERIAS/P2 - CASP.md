@@ -2643,7 +2643,7 @@ Como alocação do resultado, divulga-se o resultado atribuível a **não contro
 **Fonte:** NBC TSP 12 — Demonstração dos Fluxos de Caixa, via [NBC TSP Resumidas e Esquematizadas](https://www.estrategiaconcursos.com.br) (Possati, 2018).
 
 > [!info]- Correção de uma suposição anterior
-> O callout de lacuna que existia aqui apostava que a DFC pública seria classificada por "natureza orçamentária" (corrente/capital). **Errado** — conferido contra a NBC TSP 12: a estrutura é a **mesma** da privada, três atividades (operacional/investimento/financiamento). O que muda são os itens de linha, típicos do setor público (impostos, transferências, dotações).
+> O callout de lacuna que existia aqui apostava que a DFC pública seria classificada por "natureza orçamentária" (corrente/capital). **Errado** — conferido contra a NBC TSP 12: a estrutura é a **mesma** da privada, <mark style="background:rgba(255,0,0,0.25)">três atividades (operacional/investimento/financiamento)</mark>. O que muda são os itens de linha, típicos do setor público (impostos, transferências, dotações).
 
 Estrutura igual à [[P2 - Contabilidade Avançada e de Custos#- Demonstração de Fluxo de Caixa (CPC 03)\|DFC privada (CPC 03)]] — mesmas três atividades, mesmos dois métodos. O que muda são os itens de linha, típicos do setor público.
 

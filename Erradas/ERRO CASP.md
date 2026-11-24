@@ -37,6 +37,30 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 24/11
+
+> [!calendar]- 📅 24/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 24/11 09:29 · CASP · Treino de DFC pública × CPC 03 (combinado com Contabilidade Avançada) pela /revisao (estilo FCC, item ilustrativo, sem lastro de prova) — DFC pública usa as três atividades da privada, não corrente/capital; principal do arrendamento é financiamento
+> > Avançado combinado (Contabilidade Avançada + CASP). Tema comum: a Demonstração dos Fluxos de Caixa. Assinale a alternativa correta:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">a DFC do setor público classifica os fluxos por natureza orçamentária, em correntes e de capital.</mark>
+> > (B) cada transação tem todos os seus fluxos classificados numa única atividade, pela natureza predominante.
+> > (C) <mark style="background:#affad1">no arrendamento, a amortização do principal pelo arrendatário é fluxo de financiamento, e os juros seguem a política adotada para juros pagos.</mark>
+> > (D) os pagamentos de arrendamentos de curto prazo ou de ativos de pequeno valor são fluxos de financiamento.
+> > (E) a DFC do setor público tem estrutura própria, distinta da privada e sem atividade de financiamento.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A DFC pública (NBC TSP 12) tem ==a mesma estrutura da privada==: <span class="g-cond">operacional, investimento e financiamento</span>. O que muda são as linhas (impostos, transferências, dotações), não a classificação: corrente/capital é linguagem do orçamento, não da DFC (A ← CASP). No CPC 03, uma mesma transação pode ter fluxos em mais de uma atividade; no arrendamento, o ==principal vai para financiamento== e os juros seguem a política de juros pagos (C ← Contabilidade Avançada). D erra: curto prazo e pequeno valor são operacionais.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC usa a classificação econômica do orçamento (corrente/capital) como se fosse da DFC pública.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#- DFC]]
+> > > **Fonte:** MATERIAS/P2 - CASP.md:2646 · MATERIAS/P2 - Contabilidade Avançada e de Custos.md:7182 e 7221-7224 (CPC 03, itens 12 e 17-e)
+
 ### 21/11
 
 > [!calendar]- 📅 21/11/2026 (4 dúvidas · clique para expandir)

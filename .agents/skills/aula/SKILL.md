@@ -117,6 +117,8 @@ Sem Palácio da Memória, a menos que ele peça (isso é do `/tutor`).
 
 **Estilo FCC.** O formato vem das provas FCC do cofre: leia 1 ou 2 questões de `Questoes/Provas/` que caíram no heading (`grep -l "Nota#Heading" Questoes/Provas/*.md`; o `risco-heading.py` já diz quais) ou do caderno, e copie **o comando**; o tamanho segue o nível. 5 alternativas (A–E), cada uma uma afirmação completa; a errada costuma trocar a abrangência, a exceção ou a periodicidade. Misture "assinale a correta", "a incorreta" e, às vezes, "I, II, III". Cada distrator é um dado real trocado (de preferência um erro que o Pedro já cometeu), **um eixo por distrator**. Rotule `(estilo FCC)`. Jeito novo de a FCC cobrar: registre (regra 8 do `CLAUDE.md`).
 
+**Gabarito embaralhado** (pedido de 24/11/2026; vale para todas as skills que geram questão A–E: `/aula`, `/revisao`, `/slot`, `/vespera`, `/caderno`, `/treino`). Antes de enviar o lote, liste a letra certa de cada item e redistribua: nunca a mesma letra em 3 itens seguidos, no máximo 2 itens com a mesma letra numa rodada de até 6 e, de uma rodada para a outra, não repita a mesma sequência. A alternativa certa não fica sempre na mais longa nem na mais completa.
+
 **Outros formatos** (no máximo 1 por lote, rotulado `drill`): Certo/Errado em **par gêmeo** (um item literal e um trocado, separados por pelo menos um item; o valor trocado existe em outro dispositivo da mesma nota), **lacuna** para número e prazo, **ordene** para sequência.
 
 **Layout no chat.** Cabeçalho `**1.** *(estilo FCC)*` e enunciado; **linha em branco**; alternativas em lista (`- **A)** texto`); termo-chave do comando em negrito (**correta**, **incorreta**, **exceto**); `---` entre itens.
