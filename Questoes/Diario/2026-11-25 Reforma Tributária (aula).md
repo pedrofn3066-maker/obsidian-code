@@ -30,7 +30,7 @@ assuntos:
   - "CBS (art. 195, V e §§ 15 a 18)"
 slot:
 total: 36
-acertos: 29
+acertos: 30
 tempo_min:
 erro_tipo:
 banca: FCC
@@ -46,6 +46,5 @@ obs: "Gerado de Questoes/Aula/2026-11-25.md pela /aula. Itens inéditos curtos, 
 - 📚Os Blocos são: — 1/3
 - Importação de bens materiais (arts. 65 a 78) — 0/1
 - Arts. 43 (§ 4º), 50 e 105, I, j (CF, EC 132) — 0/1
-- Princípios gerais do Sistema Tributário e LC (arts. 145 e 146) — 0/1
 
 Log completo: [[2026-11-25]] (`Questoes/Aula/`).

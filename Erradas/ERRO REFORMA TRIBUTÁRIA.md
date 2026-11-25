@@ -48,7 +48,7 @@ tags:
 
 ### 25/11
 
-> [!calendar]- 📅 25/11/2026 (7 dúvidas · clique para expandir)
+> [!calendar]- 📅 25/11/2026 (6 dúvidas · clique para expandir)
 > > [!question]- 25/11 15:40 · Reforma Tributária · Treino de IBS: regimes específicos (art. 156-A, § 6º) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — o regime das cooperativas é optativo, não obrigatório
 > > Nos regimes específicos do IBS, a lei complementar pode
 > >
@@ -190,36 +190,6 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Reforma Tributária#📚Os Blocos são:]]
 > > > **Fonte:** P2 - Reforma Tributária.md:59 e 62
->
-> > [!question]- 25/11 20:34 · Reforma Tributária · Treino de princípios do STN pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — atenuar efeitos regressivos (ilusão de saber)
-> > Sobre os princípios do Sistema Tributário Nacional incluídos pela EC 132, assinale a correta:
-> >
-> > (A) o rol inclui a neutralidade
-> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">as alterações na legislação buscarão atenuar efeitos progressivos</mark>
-> > (C) o rol inclui a justiça fiscal e a eficiência tributária
-> > (D) <mark style="background:#affad1">a cooperação e a defesa do meio ambiente estão entre esses princípios</mark>
-> > (E) as alterações na legislação devem priorizar a tributação da renda e do patrimônio em detrimento do consumo
-> >
-> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
-> >
-> > > [!success] ✅ Resposta — D
-> > > Ilusão de saber: você marcou com certeza. Tributo ==regressivo== pesa mais, proporcionalmente, sobre quem ganha menos (é o caso do consumo). Por isso a CF manda ==atenuar os efeitos regressivos==: atenuar a progressividade seria o contrário de justiça tributária. Trocar <span class="g-cond">regressivos</span> por "progressivos" é a pegadinha que a própria nota avisa. A certa (D) é o rol do § 3º: simplicidade, transparência, justiça tributária, ==cooperação e defesa do meio ambiente==.
-> >
-> > > [!example]- 🧩 Quadro
-> > > | Dispositivo | O que diz | Troca da banca |
-> > > | --- | --- | --- |
-> > > | § 3º | simplicidade, transparência, justiça tributária, cooperação, defesa do meio ambiente | neutralidade (é do IBS), justiça fiscal, eficiência |
-> > > | § 4º | atenuar efeitos regressivos | progressivos; priorizar renda e patrimônio |
-> >
-> > > [!warning] ⚠️ Pegadinha da banca
-> > > A nota já avisa: a banca troca regressivos por progressivos.
-> >
-> > > [!tip] 💡 Macete
-> > > Regressivo = o pobre paga mais em proporção; a reforma quer reduzir isso.
-> >
-> > > [!info] 🔗 Na matéria
-> > > [[P2 - Reforma Tributária#Princípios gerais do Sistema Tributário e LC (arts. 145 e 146)]]
-> > > **Fonte:** P2 - Reforma Tributária.md:450 e 468 (CF, art. 145, §§ 3º e 4º)
 
 ### 23/11
 

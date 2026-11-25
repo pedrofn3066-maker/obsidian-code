@@ -35,8 +35,6 @@ tags:
 >   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta).
 >   * **Assunto:** conflitos com o Comitê Gestor vão ao STJ (lote P4 da /slot S5).
 >   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta).
->   * **Assunto:** atenuar efeitos regressivos (ilusão de saber) (lote P4 da /slot S5).
->   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P2 - Finanças Públicas|P2 - Finanças Públicas]]
 >   * **Assunto:** lump-sum é neutro e regressivo (lote P3 da /slot S4).
 >   * **Ação:** Salvo em Claude - P2 - Finanças Públicas (análise enxuta, com quadro).

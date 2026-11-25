@@ -122,7 +122,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 0
+    "scroll": 37.053744493392074
   },
   "MATERIAS/MATERIAS.md": {
     "scroll": 7.520484924316406,
@@ -798,5 +798,13 @@
   },
   "Detalhes/Questoes/Questoes.md": {
     "expandedKeys": []
+  },
+  "Detalhes/Análise/03 - Calibração Metacognitiva, Confiança e Brier Score.md": {
+    "expandedKeys": [
+      "item-1-0",
+      "item-2-2",
+      "item-2-7"
+    ],
+    "scroll": 27.382978723404257
   }
 }

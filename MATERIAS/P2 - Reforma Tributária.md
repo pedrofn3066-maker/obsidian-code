@@ -465,7 +465,7 @@ Estados, DF e Municípios exercem, <mark style="background:#fff88f">de forma int
 
 ⚠️ O princípio da <mark style="background:#fff88f">neutralidade</mark> não está no rol do § 3º: é do IBS (art. 156-A, § 1º).
 
-**Art. 145, § 4º:** as alterações na legislação tributária buscarão atenuar efeitos <mark style="background:#fff88f"><mark style="background:rgba(255,0,0,0.25)">regressivos</mark></mark>. ⚠️ A banca pode trocar por "progressivos".
+**Art. 145, § 4º:** as alterações na legislação tributária buscarão atenuar efeitos <mark style="background:#fff88f">regressivos</mark>. ⚠️ A banca pode trocar por "progressivos".
 
 **Art. 146 (cabe à lei complementar):**
 - alínea "c": adequado tratamento tributário ao <mark style="background:#fff88f">ato cooperativo</mark> das sociedades cooperativas, inclusive quanto a IBS e CBS;
