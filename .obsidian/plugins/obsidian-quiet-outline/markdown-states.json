@@ -3,7 +3,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 3.0836012861736335
+    "scroll": 0
   },
   "Painel/Fila de revisão por tópico.md": {
     "expandedKeys": [
@@ -20,9 +20,10 @@
       "item-1-44",
       "item-1-79",
       "item-2-8",
-      "item-2-45"
+      "item-2-45",
+      "item-2-85"
     ],
-    "scroll": 3208.2295081967213
+    "scroll": 5445.736842105263
   },
   "Questoes/Provas/IBAM 2026 - Guarulhos - Agente de Fiscalização G.md": {
     "expandedKeys": [],
@@ -146,7 +147,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 29.879862700228834
+    "scroll": 0
   },
   "Erradas/ERRO DIREITO ADMINISTRATIVO.md": {
     "expandedKeys": [
@@ -197,63 +198,22 @@
   },
   "MATERIAS/P2 - Contabilidade Avançada e de Custos.md": {
     "expandedKeys": [
-      "item-1-2",
-      "item-2-3",
-      "item-3-4",
-      "item-3-11",
-      "item-3-29",
-      "item-3-31",
-      "item-3-71",
-      "item-3-83",
-      "item-3-94",
-      "item-1-101",
-      "item-2-102",
-      "item-3-107",
-      "item-3-114",
-      "item-3-125",
-      "item-3-132",
-      "item-3-139",
-      "item-1-142",
-      "item-2-144",
-      "item-2-148",
-      "item-2-150",
-      "item-2-154",
-      "item-2-158",
-      "item-3-161",
-      "item-3-169",
-      "item-2-182",
-      "item-1-189",
-      "item-2-190",
-      "item-2-198",
-      "item-3-201",
-      "item-2-208",
-      "item-2-212",
-      "item-2-221",
-      "item-2-227",
-      "item-2-232",
-      "item-1-235",
-      "item-2-236",
-      "item-3-239",
-      "item-3-250",
-      "item-3-255",
-      "item-2-257",
-      "item-3-259",
-      "item-3-264",
-      "item-2-269",
-      "item-2-276",
-      "item-2-281",
-      "item-2-284",
-      "item-2-287",
-      "item-1-292",
-      "item-2-293",
-      "item-2-299",
-      "item-2-306",
       "item-1-313",
-      "item-2-316",
-      "item-2-321",
-      "item-2-327"
+      "item-2-236",
+      "item-1-235",
+      "item-3-250",
+      "item-2-144",
+      "item-1-142",
+      "item-3-11",
+      "item-2-3",
+      "item-1-2",
+      "item-4-13",
+      "item-3-4",
+      "item-4-17",
+      "item-2-293",
+      "item-1-292"
     ],
-    "scroll": 6852.494283201408
+    "scroll": 7090.592592592592
   },
   "SEFAZ RS/Meta Guruja.md": {
     "expandedKeys": [
@@ -367,7 +327,7 @@
       "item-2-105",
       "item-2-110"
     ],
-    "scroll": 2586.46875,
+    "scroll": 2451.4117647058824,
     "cursor": {
       "from": {
         "line": 2595,
@@ -502,12 +462,15 @@
       "item-1-30",
       "item-1-51",
       "item-1-81",
-      "item-1-122"
+      "item-1-122",
+      "item-3-59",
+      "item-2-52",
+      "item-3-56"
     ],
-    "scroll": 69.0309206940407
+    "scroll": 2145.549019607843
   },
   "MATERIAS/P2 - Reforma Tributária.md": {
-    "scroll": 1558.0316491788321,
+    "scroll": 335.7857142857143,
     "cursor": {
       "from": {
         "line": 1556,
@@ -519,7 +482,11 @@
       }
     },
     "expandedKeys": [
-      "item-1-42"
+      "item-1-4",
+      "item-2-5",
+      "item-1-42",
+      "item-1-71",
+      "item-2-11"
     ]
   },
   "Erradas/ERRO P2 - Fluência de Dados CD.md": {
@@ -642,7 +609,7 @@
   },
   "Flashcards.md": {
     "expandedKeys": [],
-    "scroll": 101.8609865470852
+    "scroll": 1.3898916967509025
   },
   "CLAUDE.md": {
     "expandedKeys": [
@@ -701,7 +668,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 93.41269841269842
+    "scroll": 0
   },
   "Painel/Revisar hoje.md": {
     "expandedKeys": [],
@@ -709,13 +676,13 @@
   },
   "Revisar hoje.md": {
     "expandedKeys": [],
-    "scroll": 59.09511228533685
+    "scroll": 0
   },
   "Detalhes/Questoes/Paineis/Evolucao.md": {
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 0
+    "scroll": 1.603305785123967
   },
   "Detalhes/Questoes/Paineis/Mes por bloco.md": {
     "expandedKeys": []
@@ -727,27 +694,109 @@
     "expandedKeys": []
   },
   "Detalhes/Painel/Dia.md": {
-    "scroll": 0
+    "scroll": 14.904347826086957,
+    "expandedKeys": []
   },
   "Detalhes/Painel/Diagnóstico de erro.md": {
-    "scroll": 7.945611866501854
+    "scroll": 7.945611866501854,
+    "expandedKeys": []
   },
   "Detalhes/Painel/Leitura de provas anteriores.md": {
-    "scroll": 8.694444444444445
+    "scroll": 0,
+    "expandedKeys": [
+      "item-1-0"
+    ]
   },
   "Detalhes/Painel/Por slot.md": {
-    "scroll": 0
+    "scroll": 0,
+    "expandedKeys": [
+      "item-1-0"
+    ]
   },
   "Detalhes/Painel/Cobertura VINTEUM.md": {
-    "scroll": 138.3092876465284
+    "scroll": 0,
+    "expandedKeys": [
+      "item-1-0"
+    ]
   },
   "Detalhes/Detalhes.md": {
-    "scroll": 0
+    "scroll": 0,
+    "expandedKeys": [
+      "item-1-0"
+    ]
   },
   "2026-11-24.md": {
     "scroll": 0.1721311475409836
   },
   "Detalhes/Painel/Hoje.md": {
+    "scroll": 0,
+    "expandedKeys": []
+  },
+  "MATERIAS/P1 - Direito Constitucional.md": {
+    "expandedKeys": [
+      "item-1-0",
+      "item-3-6",
+      "item-2-4",
+      "item-1-3",
+      "item-2-13",
+      "item-2-17",
+      "item-2-19",
+      "item-2-21",
+      "item-3-37",
+      "item-2-36",
+      "item-1-121",
+      "item-3-8",
+      "item-2-15"
+    ],
+    "scroll": 1130.0247349823321
+  },
+  "MATERIAS/P2 - Tecnologia da Informação.md": {
+    "expandedKeys": [
+      "item-1-0",
+      "item-2-2",
+      "item-3-24",
+      "item-4-25",
+      "item-5-34",
+      "item-4-33"
+    ],
+    "scroll": 939.3536231884058
+  },
+  "Detalhes/Painel/S1 - Revisão de ontem.md": {
+    "expandedKeys": [
+      "item-1-0",
+      "item-1-6"
+    ],
     "scroll": 0
+  },
+  "Detalhes/Painel/Fila de reforço.md": {
+    "expandedKeys": []
+  },
+  "Detalhes/Painel/Fila de revisão.md": {
+    "expandedKeys": [],
+    "scroll": 0
+  },
+  "Detalhes/Painel/Ganho potencial.md": {
+    "expandedKeys": [],
+    "scroll": 34.76523545706371
+  },
+  "Detalhes/Ciclos de estudo (VINTEUM).md": {
+    "expandedKeys": [
+      "item-2-1"
+    ],
+    "scroll": 82.16666666666667
+  },
+  "Detalhes/README.md": {
+    "expandedKeys": []
+  },
+  "Detalhes/WIKI.md": {
+    "expandedKeys": [
+      "item-1-0"
+    ]
+  },
+  "Detalhes/Questoes/Paineis/Topicos pendentes (Tasks).md": {
+    "expandedKeys": []
+  },
+  "Detalhes/Questoes/Questoes.md": {
+    "expandedKeys": []
   }
 }

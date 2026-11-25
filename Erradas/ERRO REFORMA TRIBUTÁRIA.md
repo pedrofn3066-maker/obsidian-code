@@ -46,6 +46,67 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 25/11
+
+> [!calendar]- 📅 25/11/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 25/11 15:40 · Reforma Tributária · Treino de IBS: regimes específicos (art. 156-A, § 6º) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — o regime das cooperativas é optativo, não obrigatório
+> > Nos regimes específicos do IBS, a lei complementar pode
+> >
+> > (A) <mark style="background:#affad1">para combustíveis, prever incidência única com alíquotas uniformes e específicas por unidade de medida, vedado o crédito nas aquisições para distribuição, comercialização ou revenda.</mark>
+> > (B) para serviços financeiros, vedar a incidência sobre receita ou faturamento.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">para cooperativas, impor um regime obrigatório.</mark>
+> > (D) para combustíveis, permitir alíquotas ad valorem diferentes em cada Estado.
+> > (E) para o transporte coletivo urbano municipal de passageiros, alterar alíquotas e regras de creditamento.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O regime específico das ==cooperativas== é <span class="g-cond">optativo</span>: a Constituição diz que ele "será optativo", para assegurar a competitividade, e a lei complementar define a não incidência nas operações entre cooperativa e associados. **(C)** inverte isso para obrigatório. A certa (A) é o regime dos combustíveis: incidência única, alíquotas ==uniformes e específicas== por unidade de medida e ==sem crédito== nas aquisições para revenda.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Setor | O que a LC pode |
+> > > | --- | --- |
+> > > | Combustíveis | incidência única, alíquota ad rem uniforme, sem crédito na revenda |
+> > > | Serviços financeiros, imóveis, saúde, prognósticos | incidência sobre **receita ou faturamento** |
+> > > | Cooperativas | regime **optativo**, com não incidência entre cooperativa e associados |
+> > > | Transporte coletivo | **intermunicipal e interestadual**, ferroviário e hidroviário |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar optativo por obrigatório; trocar o transporte intermunicipal pelo urbano municipal.
+> >
+> > > [!quote]- 📜 Texto literal — CF, art. 156-A, § 6º, III
+> > > III - sociedades cooperativas, que será optativo, com vistas a assegurar sua competitividade, observados os princípios da livre concorrência e da isonomia tributária, definindo, inclusive:
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Art. 156-A, § 6º: regimes específicos de tributação]]
+> > > **Fonte:** `MATERIAS/P2 - Reforma Tributária.md:287-289` e `:314` · CF, art. 156-A, § 6º, I e III (EC 132/2023)
+>
+> > [!question]- 25/11 15:40 · Reforma Tributária · Treino de Fundeb e IBS (art. 212-A, II) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — entram 20% das parcelas estaduais do IBS, não a CBS
+> > Com a EC 132/2023, os fundos do Fundeb passam a ser formados também por
+> >
+> > (A) 20% das parcelas dos Municípios no IBS.
+> > (B) 25% das parcelas dos Estados no IBS.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">20% da CBS.</mark>
+> > (D) <mark style="background:#affad1">20% das parcelas dos Estados no IBS e da parcela do DF relativa à sua competência estadual.</mark>
+> > (E) 20% do total do IBS, incluídas as parcelas municipais.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O Fundeb é formado por recursos ==estaduais==, então entram <span class="g-num">20%</span> das ==parcelas dos Estados no IBS== e da parcela do DF relativa à sua competência estadual, ao lado do ICMS, do IPVA e do ITCMD de sempre. **(C)** põe a CBS, que é tributo **federal** e não entra nesses fundos. A parcela municipal do IBS também fica de fora (A e E).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar o IBS estadual pela CBS (federal) ou pela parcela municipal; trocar 20% por 25%.
+> >
+> > > [!quote]- 📜 Texto literal — CF, art. 212-A, II, a e b
+> > > II - os fundos referidos no inciso I do caput deste artigo serão constituídos por 20% (vinte por cento):
+> > > a) das parcelas dos Estados no imposto de que trata o art. 156-A;
+> > > b) da parcela do Distrito Federal no imposto de que trata o art. 156-A, relativa ao exercício de sua competência estadual, nos termos do art. 156-A, § 2º; e
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Fundeb e IBS (CF art. 212-A, II)]]
+> > > **Fonte:** `MATERIAS/P2 - Reforma Tributária.md:949` e `:954-958` · CF, art. 212-A, II (EC 132/2023, PDF pp. 36-37)
+
 ### 23/11
 
 > [!calendar]- 📅 23/11/2026 (3 dúvidas · clique para expandir)

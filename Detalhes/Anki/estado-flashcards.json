@@ -35,9 +35,9 @@
    ]
   },
   "P2 - Legislação Tributária Estadual (RS).json|Art. 11, I, c (Lei 6.537/73): qual a multa?\nNão comunicar modificação nos dados cadastrais (inclusive alteração de sede ou encerramento das atividades)": {
-   "n": 0,
-   "p": "2026-11-24",
-   "u": "2026-11-23",
+   "n": 1,
+   "p": "2026-11-26",
+   "u": "2026-11-24",
    "h": [
     [
      "2026-11-20",
@@ -46,6 +46,10 @@
     [
      "2026-11-23",
      1
+    ],
+    [
+     "2026-11-24",
+     3
     ]
    ]
   },
@@ -144,9 +148,9 @@
    ]
   },
   "P2 - Direito Tributário.json|Residual × extraordinária\nCompare o imposto residual e o IEG: veículo, cumulatividade e hipótese.": {
-   "n": 1,
-   "p": "2026-11-24",
-   "u": "2026-11-22",
+   "n": 2,
+   "p": "2026-11-28",
+   "u": "2026-11-24",
    "h": [
     [
      "2026-11-20",
@@ -154,6 +158,10 @@
     ],
     [
      "2026-11-22",
+     3
+    ],
+    [
+     "2026-11-24",
      3
     ]
    ]
@@ -208,9 +216,9 @@
    ]
   },
   "P2 - Direito Tributário.json|Bitributação × bis in idem\nII e ISS sobre a mesma importação de serviço configuram bitributação?": {
-   "n": 1,
-   "p": "2026-11-25",
-   "u": "2026-11-23",
+   "n": 2,
+   "p": "2026-11-29",
+   "u": "2026-11-25",
    "h": [
     [
      "2026-11-20",
@@ -222,6 +230,10 @@
     ],
     [
      "2026-11-23",
+     3
+    ],
+    [
+     "2026-11-25",
      3
     ]
    ]
@@ -415,9 +427,9 @@
    ]
   },
   "P1 - Auditoria.json|Presunção de omissão de receitas\nEmpresa escritura empréstimo bancário que nunca existiu. Qual o efeito no balanço?": {
-   "n": 1,
-   "p": "2026-11-25",
-   "u": "2026-11-23",
+   "n": 2,
+   "p": "2026-11-29",
+   "u": "2026-11-25",
    "h": [
     [
      "2026-11-20",
@@ -425,6 +437,10 @@
     ],
     [
      "2026-11-23",
+     3
+    ],
+    [
+     "2026-11-25",
      3
     ]
    ]
@@ -505,9 +521,9 @@
    ]
   },
   "P1 - Direito Empresarial.json|Falência: restituição do vendedor a crédito\nO vendedor a crédito pode pedir restituição da coisa entregue ao devedor em que condição?": {
-   "n": 0,
-   "p": "2026-11-24",
-   "u": "2026-11-23",
+   "n": 1,
+   "p": "2026-11-27",
+   "u": "2026-11-25",
    "h": [
     [
      "2026-11-20",
@@ -516,6 +532,10 @@
     [
      "2026-11-23",
      2
+    ],
+    [
+     "2026-11-25",
+     3
     ]
    ]
   },
@@ -715,9 +735,9 @@
    ]
   },
   "P2 - Direito Tributário.json|Lançamento: mudança de critério jurídico\nNovo critério jurídico do lançamento (inclusive por sentença arbitral) alcança, para o mesmo sujeito passivo, quais fatos?": {
-   "n": 1,
-   "p": "2026-11-24",
-   "u": "2026-11-22",
+   "n": 2,
+   "p": "2026-11-29",
+   "u": "2026-11-25",
    "h": [
     [
      "2026-11-20",
@@ -726,13 +746,17 @@
     [
      "2026-11-22",
      3
+    ],
+    [
+     "2026-11-25",
+     3
     ]
    ]
   },
   "P2 - Tecnologia da Informação.json|COBIT 2019: perfil de risco × cenário de ameaças\nO que mede cada um desses fatores de projeto e quais são as opções?": {
-   "n": 0,
-   "p": "2026-11-24",
-   "u": "2026-11-23",
+   "n": 1,
+   "p": "2026-11-26",
+   "u": "2026-11-24",
    "h": [
     [
      "2026-11-20",
@@ -741,6 +765,10 @@
     [
      "2026-11-23",
      1
+    ],
+    [
+     "2026-11-24",
+     3
     ]
    ]
   },
@@ -764,9 +792,9 @@
    ]
   },
   "P2 - Tecnologia da Informação.json|BPMN: tarefa de serviço\nComo é a tarefa de serviço e como ela difere da de usuário, da manual e da de script?": {
-   "n": 0,
-   "p": "2026-11-24",
-   "u": "2026-11-23",
+   "n": 1,
+   "p": "2026-11-26",
+   "u": "2026-11-24",
    "h": [
     [
      "2026-11-20",
@@ -775,6 +803,10 @@
     [
      "2026-11-23",
      2
+    ],
+    [
+     "2026-11-24",
+     3
     ]
    ]
   },
@@ -795,8 +827,8 @@
   },
   "P2 - Tecnologia da Informação.json|Tecnologias de BPM: modelagem\nQuais tecnologias de BPM são de modelagem de processos? E o BPMS?": {
    "n": 1,
-   "p": "2026-11-25",
-   "u": "2026-11-23",
+   "p": "2026-11-27",
+   "u": "2026-11-25",
    "h": [
     [
      "2026-11-20",
@@ -805,6 +837,10 @@
     [
      "2026-11-23",
      3
+    ],
+    [
+     "2026-11-25",
+     2
     ]
    ]
   },
@@ -869,9 +905,9 @@
    ]
   },
   "P2 - Contabilidade Avançada e de Custos.json|Debêntures: deságio\nDebêntures emitidas com deságio: como se contabiliza e como fica a despesa?": {
-   "n": 1,
-   "p": "2026-11-24",
-   "u": "2026-11-22",
+   "n": 2,
+   "p": "2026-11-29",
+   "u": "2026-11-25",
    "h": [
     [
      "2026-11-20",
@@ -880,6 +916,10 @@
     [
      "2026-11-22",
      2
+    ],
+    [
+     "2026-11-25",
+     3
     ]
    ]
   },
@@ -1023,9 +1063,9 @@
    ]
   },
   "P2 - Contabilidade Avançada e de Custos.json|Bases de mensuração\nCompare custo histórico, custo corrente, valor justo e valor em uso: entrada ou saída, e custos de transação?": {
-   "n": 1,
-   "p": "2026-11-24",
-   "u": "2026-11-22",
+   "n": 2,
+   "p": "2026-11-29",
+   "u": "2026-11-25",
    "h": [
     [
      "2026-11-20",
@@ -1034,6 +1074,10 @@
     [
      "2026-11-22",
      2
+    ],
+    [
+     "2026-11-25",
+     3
     ]
    ]
   },
@@ -1068,9 +1112,9 @@
    ]
   },
   "P2 - Contabilidade Avançada e de Custos.json|Risco sacado (forfait / confirming)\nNo risco sacado, como a compradora contabiliza a dívida?": {
-   "n": 0,
-   "p": "2026-11-24",
-   "u": "2026-11-23",
+   "n": 1,
+   "p": "2026-11-26",
+   "u": "2026-11-24",
    "h": [
     [
      "2026-11-21",
@@ -1083,6 +1127,10 @@
     [
      "2026-11-23",
      2
+    ],
+    [
+     "2026-11-24",
+     3
     ]
    ]
   },
@@ -1165,12 +1213,16 @@
    ]
   },
   "P2 - Contabilidade Avançada e de Custos.json|CPC 26 · covenant violado antes da data do balanço\nO waiver concedido DEPOIS da data do balanço (mas antes da emissão) mantém o passivo no não circulante?": {
-   "n": 1,
-   "p": "2026-11-24",
-   "u": "2026-11-22",
+   "n": 2,
+   "p": "2026-11-28",
+   "u": "2026-11-24",
    "h": [
     [
      "2026-11-22",
+     3
+    ],
+    [
+     "2026-11-24",
      3
     ]
    ]
@@ -1187,12 +1239,16 @@
    ]
   },
   "P2 - Contabilidade Avançada e de Custos.json|CPC 26 · despesas na DRE\nQuem classifica as despesas pelo método da FUNÇÃO fica dispensado de informar a natureza?": {
-   "n": 1,
-   "p": "2026-11-24",
-   "u": "2026-11-22",
+   "n": 2,
+   "p": "2026-11-28",
+   "u": "2026-11-24",
    "h": [
     [
      "2026-11-22",
+     3
+    ],
+    [
+     "2026-11-24",
      3
     ]
    ]
@@ -1243,12 +1299,16 @@
    ]
   },
   "P1 - Administração e Governança Pública.json|Formas do gerencialismo: o usuário\nComo o gerencialismo puro, o consumerismo e a PSO veem o usuário do serviço público, e qual o foco de cada um?": {
-   "n": 1,
-   "p": "2026-11-24",
-   "u": "2026-11-22",
+   "n": 2,
+   "p": "2026-11-28",
+   "u": "2026-11-24",
    "h": [
     [
      "2026-11-22",
+     3
+    ],
+    [
+     "2026-11-24",
      3
     ]
    ]
@@ -1284,12 +1344,16 @@
    ]
   },
   "P1 - Direito Constitucional.json|Intervenção do Estado em Município (CF, art. 35, IV)\nProvimento do TJ: decreto vinculado ou discricionário? Passa pela Assembleia?": {
-   "n": 1,
-   "p": "2026-11-24",
-   "u": "2026-11-22",
+   "n": 2,
+   "p": "2026-11-28",
+   "u": "2026-11-24",
    "h": [
     [
      "2026-11-22",
+     3
+    ],
+    [
+     "2026-11-24",
      3
     ]
    ]
@@ -1306,12 +1370,16 @@
    ]
   },
   "P1 - Direito Constitucional.json|Espécies normativas do Legislativo\nQue veículo sai de: competência do CN com sanção, exclusiva do CN, privativa de cada Casa e delegação ao Presidente?": {
-   "n": 1,
-   "p": "2026-11-24",
-   "u": "2026-11-22",
+   "n": 2,
+   "p": "2026-11-28",
+   "u": "2026-11-24",
    "h": [
     [
      "2026-11-22",
+     3
+    ],
+    [
+     "2026-11-24",
      3
     ]
    ]
@@ -1332,23 +1400,31 @@
    ]
   },
   "P1 - Estatística.json|Excludentes × independentes\nA e B mutuamente excludentes, com P(A) > 0 e P(B) > 0. Podem ser independentes?": {
-   "n": 1,
-   "p": "2026-11-24",
-   "u": "2026-11-22",
+   "n": 2,
+   "p": "2026-11-28",
+   "u": "2026-11-24",
    "h": [
     [
      "2026-11-22",
+     3
+    ],
+    [
+     "2026-11-24",
      3
     ]
    ]
   },
   "P1 - Estatística.json|Excludentes × independentes\nA e B são mutuamente excludentes, com P(A) e P(B) > 0. São independentes?": {
-   "n": 1,
-   "p": "2026-11-24",
-   "u": "2026-11-22",
+   "n": 2,
+   "p": "2026-11-28",
+   "u": "2026-11-24",
    "h": [
     [
      "2026-11-22",
+     3
+    ],
+    [
+     "2026-11-24",
      3
     ]
    ]
@@ -1365,12 +1441,16 @@
    ]
   },
   "P1 - Estatística.json|Complementares\n'A e B não ocorrem ambos' × 'nem A nem B': qual a conta de cada um?": {
-   "n": 1,
-   "p": "2026-11-24",
-   "u": "2026-11-22",
+   "n": 2,
+   "p": "2026-11-28",
+   "u": "2026-11-24",
    "h": [
     [
      "2026-11-22",
+     3
+    ],
+    [
+     "2026-11-24",
      3
     ]
    ]
@@ -1387,23 +1467,31 @@
    ]
   },
   "P1 - Estatística.json|Independentes: nenhum e pelo menos um\nA e B independentes, P(A) = 0,4 e P(B) = 0,5. P(nenhum) e P(pelo menos um)?": {
-   "n": 1,
-   "p": "2026-11-24",
-   "u": "2026-11-22",
+   "n": 2,
+   "p": "2026-11-28",
+   "u": "2026-11-24",
    "h": [
     [
      "2026-11-22",
+     3
+    ],
+    [
+     "2026-11-24",
      3
     ]
    ]
   },
   "P1 - Estatística.json|Probabilidade por combinatória\nUrna com 4 brancas e 2 pretas; tiram-se 2 de uma vez. P(duas brancas)?": {
-   "n": 1,
-   "p": "2026-11-24",
-   "u": "2026-11-22",
+   "n": 2,
+   "p": "2026-11-28",
+   "u": "2026-11-24",
    "h": [
     [
      "2026-11-22",
+     3
+    ],
+    [
+     "2026-11-24",
      3
     ]
    ]
@@ -1454,9 +1542,9 @@
    ]
   },
   "P2 - Direito Tributário.json|Competência tributária\nO exercício é obrigatório? Qual a sanção da LRF?": {
-   "n": 0,
-   "p": "2026-11-24",
-   "u": "2026-11-23",
+   "n": 1,
+   "p": "2026-11-26",
+   "u": "2026-11-24",
    "h": [
     [
      "2026-11-22",
@@ -1465,6 +1553,10 @@
     [
      "2026-11-23",
      2
+    ],
+    [
+     "2026-11-24",
+     3
     ]
    ]
   },
@@ -1514,9 +1606,9 @@
    ]
   },
   "P2 - Direito Tributário.json|Depósito do montante integral\nNa via administrativa, o que o depósito integral acrescenta? E se o processo judicial for extinto sem mérito?": {
-   "n": 0,
-   "p": "2026-11-25",
-   "u": "2026-11-24",
+   "n": 1,
+   "p": "2026-11-27",
+   "u": "2026-11-25",
    "h": [
     [
      "2026-11-22",
@@ -1529,16 +1621,24 @@
     [
      "2026-11-24",
      2
+    ],
+    [
+     "2026-11-25",
+     3
     ]
    ]
   },
   "P2 - Direito Tributário.json|Prescrição · Súmula 653/STJ\nPedido de parcelamento INDEFERIDO interrompe a prescrição?": {
-   "n": 1,
-   "p": "2026-11-24",
-   "u": "2026-11-22",
+   "n": 2,
+   "p": "2026-11-28",
+   "u": "2026-11-24",
    "h": [
     [
      "2026-11-22",
+     3
+    ],
+    [
+     "2026-11-24",
      3
     ]
    ]
@@ -1578,20 +1678,24 @@
    ]
   },
   "P2 - Direito Tributário.json|ITBI (STF, Temas 1.124 e 796)\nQuando ocorre o fato gerador? E a imunidade na integralização de capital vai até onde?": {
-   "n": 1,
-   "p": "2026-11-24",
-   "u": "2026-11-22",
+   "n": 2,
+   "p": "2026-11-28",
+   "u": "2026-11-24",
    "h": [
     [
      "2026-11-22",
+     3
+    ],
+    [
+     "2026-11-24",
      3
     ]
    ]
   },
   "P2 - Direito Tributário.json|Multa isolada (STF, Tema 487)\nTeto com tributo vinculado? E sem tributo, só com valor da operação?": {
-   "n": 0,
-   "p": "2026-11-24",
-   "u": "2026-11-23",
+   "n": 1,
+   "p": "2026-11-27",
+   "u": "2026-11-25",
    "h": [
     [
      "2026-11-22",
@@ -1600,6 +1704,10 @@
     [
      "2026-11-23",
      2
+    ],
+    [
+     "2026-11-25",
+     3
     ]
    ]
   },
@@ -1638,9 +1746,9 @@
    ]
   },
   "P2 - Direito Tributário.json|Art. 173, II\nAnulado o lançamento, de quando corre o novo prazo, e para qual vício?": {
-   "n": 1,
-   "p": "2026-11-25",
-   "u": "2026-11-23",
+   "n": 2,
+   "p": "2026-11-29",
+   "u": "2026-11-25",
    "h": [
     [
      "2026-11-22",
@@ -1649,16 +1757,24 @@
     [
      "2026-11-23",
      3
+    ],
+    [
+     "2026-11-25",
+     3
     ]
    ]
   },
   "P2 - Direito Tributário.json|Prescrição × decadência\nQual delas se interrompe? E o parcelamento com confissão faz o quê?": {
-   "n": 1,
-   "p": "2026-11-24",
-   "u": "2026-11-22",
+   "n": 2,
+   "p": "2026-11-28",
+   "u": "2026-11-24",
    "h": [
     [
      "2026-11-22",
+     3
+    ],
+    [
+     "2026-11-24",
      3
     ]
    ]
@@ -1735,13 +1851,17 @@
    ]
   },
   "P1 - Direito Administrativo.json|Lei 14.133 · prazos mínimos de propostas\nServiço por menor preço ou maior desconto: quantos dias úteis no comum e no especial?": {
-   "n": 0,
-   "p": "2026-11-24",
-   "u": "2026-11-23",
+   "n": 1,
+   "p": "2026-11-27",
+   "u": "2026-11-25",
    "h": [
     [
      "2026-11-23",
      2
+    ],
+    [
+     "2026-11-25",
+     3
     ]
    ]
   },
@@ -1823,23 +1943,31 @@
    ]
   },
   "P2 - CASP.json|Balanço Orçamentário\nDespesa executada é a empenhada, a liquidada ou a paga? Despesas pagas incluem restos a pagar?": {
-   "n": 0,
-   "p": "2026-11-24",
-   "u": "2026-11-23",
+   "n": 1,
+   "p": "2026-11-26",
+   "u": "2026-11-24",
    "h": [
     [
      "2026-11-23",
      2
+    ],
+    [
+     "2026-11-24",
+     3
     ]
    ]
   },
   "P2 - CASP.json|Restos a pagar NÃO processados\nComo se calcula o saldo a pagar?": {
-   "n": 1,
-   "p": "2026-11-25",
-   "u": "2026-11-23",
+   "n": 2,
+   "p": "2026-11-29",
+   "u": "2026-11-25",
    "h": [
     [
      "2026-11-23",
+     3
+    ],
+    [
+     "2026-11-25",
      3
     ]
    ]
@@ -1867,13 +1995,17 @@
    ]
   },
   "P2 - Fluência de Dados CD.json|Agrupar por similaridade, sem rótulos: K-Means ou KNN?": {
-   "n": 0,
-   "p": "2026-11-24",
-   "u": "2026-11-23",
+   "n": 1,
+   "p": "2026-11-26",
+   "u": "2026-11-24",
    "h": [
     [
      "2026-11-23",
      2
+    ],
+    [
+     "2026-11-24",
+     3
     ]
    ]
   },

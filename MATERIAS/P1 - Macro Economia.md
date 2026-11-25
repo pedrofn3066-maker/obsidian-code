@@ -100,7 +100,7 @@ Cobertura preventiva. Priorize o recorte que sustenta Finanças Públicas e a an
 
 **Produto (p. 12–14).** Total da produção de bens e serviços da economia num período, <mark>medido em valores monetários</mark> (o preço é a unidade comum), contando só <mark>bens e serviços finais</mark>. "Final" não é natureza do produto: é não ter sido usado na produção de outro bem (o pneu do supermercado é final; o pneu agregado ao carro zero quilômetro é intermediário). Outra forma de apurar é o **valor adicionado** = valor bruto da etapa − consumo intermediário (notebook de R$ 3.000 com componentes de R$ 2.000 → valor adicionado de R$ 1.000); o produto é a soma do valor adicionado de todas as unidades produtivas.
 
-**Fluxo × estoque (p. 13).** Fluxo é medido <mark>num período</mark> (salário); estoque é medido <mark>num instante</mark> (saldo bancário, "uma fotografia"). Os fluxos determinam os estoques.
+**Fluxo × estoque (p. 13).** Fluxo é medido <mark>num período</mark> <mark style="background:rgba(255,0,0,0.25)">(salário)</mark>; estoque é medido <mark>num instante</mark> (saldo bancário, "uma fotografia"). Os fluxos determinam os estoques.
 
 ⚠️ Dupla contagem (CEBRASPE/FUNPRESP, p. 19): ocorre quando o bem **intermediário** é computado no produto, não quando o bem final é computado. Gabarito: Errado.
 
@@ -156,7 +156,7 @@ Fluxo circular da riqueza (p. 22–24): as famílias são donas dos fatores; fam
 - **M − X + RLEE − TUR** = poupança externa (poupança do resto do mundo).
 - **S** = poupança privada (famílias).
 
-Portanto <mark>I = Sp + Sg + Sext</mark>. Governo que gasta mais do que arrecada tem poupança negativa: ou o investimento diminui, ou a poupança externa aumenta (governo financiado pelo resto do mundo, com mais dívida externa). Juntando privada e governo em poupança interna, <mark>I = Sint + Sext</mark>: com poupança interna negativa, o investimento é financiado por poupança externa positiva, isto é, importações > exportações, o que é um **déficit em transações correntes**.
+Portanto <mark>I = Sp + Sg + Sext</mark>. Governo que gasta mais do que arrecada tem poupança negativa: ou o investimento diminui, ou a poupança externa aumenta (governo financiado pelo resto do mundo, com mais dívida externa). Juntando privada e governo em poupança interna, <mark>I = Sint + Sext</mark>: com poupança interna negativa, o investimento é financiado por <mark style="background:rgba(255,0,0,0.25)">poupança externa positiva, isto é</mark>, importações > exportações, o que é um **déficit em transações correntes**.
 
 ⚠️ Poupança externa = poupança do resto do mundo, <mark>não é reserva internacional</mark> (reservas são os recursos do país em moeda estrangeira e outros ativos). Poupança externa positiva não é "boa": o país é devedor líquido no período. Negativa: o país financia o resto do mundo (credor, superavitário).
 

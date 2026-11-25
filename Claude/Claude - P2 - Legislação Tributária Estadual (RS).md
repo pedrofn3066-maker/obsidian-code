@@ -8,6 +8,49 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 25/11
+
+> [!question]- 25/11/2026 · P2 - Legislação Tributária Estadual (RS) · alteração cadastral vai ao órgão de trânsito, em 30 dias (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Obrigações acessórias do IPVA-RS (Decreto, art. 15): o documento de quitação ou de desoneração do ==exercício em curso== fica ==no veículo==; a alteração cadastral vai ao ==órgão de trânsito em 30 dias==, porque é o cadastro do DETRAN-RS que serve ao IPVA.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.115/85 e Decreto 32.144/85: obrigações, fiscalização, receita e normas aplicáveis]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:10330` e `:10391` · Decreto 32.144/85, art. 15, V e VI (p. 12)
+
+> [!question]- 25/11/2026 · P2 - Legislação Tributária Estadual (RS) · o Fisco apreende veículos, mediante termo (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> IPVA-RS: administração e fiscalização ==privativas da Receita Estadual==. O Decreto deixa o Fisco ==apreender veículos==, livros e documentos, sempre ==mediante termo==, para exame fiscal ou em caso de infração. A Lei só fala em livros e documentos; o veículo vem do Decreto.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Fonte | O que o Fisco apreende |
+> > | --- | --- |
+> > | Lei 8.115, art. 15, III | livros, papéis e documentos |
+> > | Decreto 32.144, art. 16, III | **veículos**, livros, papéis e documentos (exame fiscal ou infração) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.115/85 e Decreto 32.144/85: obrigações, fiscalização, receita e normas aplicáveis]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:10332` e `:10405` · Decreto 32.144/85, art. 16, III (p. 13)
+
+> [!question]- 25/11/2026 · P2 - Legislação Tributária Estadual (RS) · multa e juros são reduzidos, não extintos (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Creditamento indevido de precatório no ICMS mensal (Lei 15.038, art. 7º): ==multa reduzida a 25% do imposto== e ==juros reduzidos em 40%==, nunca extintos. Depende de ==convênio (LC 24/75)== e de ==adesão em 150 dias==, contados da lei ou do convênio, o que vier por último.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 15.038/17: compensação de Dívida Ativa com precatórios]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9476` e `:9558` · Lei 15.038/17, art. 7º (p. 3)
+
+> [!question]- 25/11/2026 · P2 - Legislação Tributária Estadual (RS) · perda da isenção: proporcional desde o mês da perda, não desde a aquisição (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> IPVA-RS: ==perda do direito à exoneração== → imposto ==proporcional==, reduzido pelos meses anteriores ao mês da perda, pago de uma vez até o ==dia 15 do mês seguinte==. Só a ==prova falsa== volta à data da aquisição.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Desde quando o imposto é devido |
+> > | --- | --- |
+> > | Prova falsa no reconhecimento | desde a **aquisição** |
+> > | Deixou de usar o veículo nos fins do benefício | desde que **deixou de usar** |
+> > | Perda do direito, após o prazo normal | proporcional: meses **a partir do mês da perda**; até o dia 15 do mês seguinte |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.115/85 e Decreto 32.144/85: base de cálculo, alíquotas, imposto devido e descontos]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9940`, `:10015` e `:10149` · Decreto 32.144/85, arts. 12, § 2º, e 14, § 4º (pp. 8-9)
+
 ### 24/11
 
 > [!question]- 24/11/2026 · P2 - Legislação Tributária Estadual (RS) · 20% é de quem não embarga a execução; desistir do recurso dá 30% (reincidente) (análise enxuta do lote R1 da /revisao S1)

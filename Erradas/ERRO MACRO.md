@@ -24,6 +24,91 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 25/11
+
+> [!calendar]- 📅 25/11/2026 (3 dúvidas · clique para expandir)
+> > [!question]- 25/11 16:51 · Macroeconomia · Treino de fluxo circular ampliado pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — importação atenua o fluxo; exportação alimenta
+> > No fluxo circular da renda em versão ampliada (com governo, mercado financeiro e resto do mundo),
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">as exportações são negativas para a economia doméstica, porque tornam escassos os bens disponíveis à população.</mark>
+> > (B) as famílias atuam apenas como consumidoras da renda no mercado de bens e serviços.
+> > (C) o mercado financeiro aumenta o fluxo da renda doméstica ao criar moeda.
+> > (D) a tributação não afeta a economia, pois equivale apenas a uma parte da renda das famílias.
+> > (E) <mark style="background:#affad1">as importações têm efeito atenuador sobre o fluxo doméstico da renda.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Exportação é ==despesa do resto do mundo com a nossa produção==: entra no fluxo e remunera os fatores daqui (por isso X soma em D = C + I + G + X − M). Importação é produção de fora: o dinheiro ==vaza== do fluxo doméstico, por isso M entra com sinal negativo e ==atenua== o fluxo. A A olha a quantidade de bens disponível, não o fluxo de renda.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente: é a mesma alternativa marcada no caderno C01 (Q2) em 28/10 e o erro de 29/10. Exportação 'tira bens do país' parece lógico, mas o fluxo circular mede renda.
+> >
+> > > [!tip] 💡 Macete
+> > > X = injeção (alguém de fora compra de nós); M = vazamento (nós compramos de fora).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Macro Economia#Conceitos e Identidades Macroeconômicos]]
+> > > **Fonte:** P1 - Macro Economia.md:135 (Despesa: D = C + I + G + X − M); C01 MACRO (Guruja) Q2
+>
+> > [!question]- 25/11 16:51 · Macroeconomia · Treino de financiamento do investimento pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — Sext = M − X + RLEE − TUR
+> > Em uma economia aberta e com governo, o governo gasta mais do que arrecada e a poupança interna é negativa. É correto afirmar:
+> >
+> > (A) a poupança externa positiva corresponde ao aumento das reservas internacionais do país.
+> > (B) a poupança do governo é medida por G − T.
+> > (C) <mark style="background:#affad1">o investimento é financiado por poupança externa positiva, o que corresponde a um déficit em transações correntes.</mark>
+> > (D) poupança externa positiva indica que o país é credor líquido do resto do mundo no período.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">a poupança externa é dada por X − M + RLEE.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Poupança externa é o resto do mundo financiando o país: aparece quando ==importamos mais do que exportamos== (déficit em transações correntes). Por isso o sinal é ==M − X== + RLEE − TUR, não X − M. Com I = Sint + Sext e Sint negativa, só a Sext positiva fecha a conta. A E inverteu o sinal do comércio; a B inverteu o do governo (Sg = T − G); a A confundiu com reservas.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Poupança | Fórmula |
+> > > | --- | --- |
+> > > | Privada (Sp) | S |
+> > > | Governo (Sg) | T − G |
+> > > | Externa (Sext) | M − X + RLEE − TUR |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Os dois sinais que a banca troca: Sg = T − G e Sext = M − X (e Sext não é reserva).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Macro Economia#Conceitos e Identidades Macroeconômicos]]
+> > > **Fonte:** P1 - Macro Economia.md:153–161 (I = S + T − G + M − X + RLEE − TUR)
+>
+> > [!question]- 25/11 16:51 · Macroeconomia · Treino de conceitos básicos pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — fluxo × estoque e investimento bruto
+> > Sobre os conceitos básicos das Contas Nacionais, é correto afirmar:
+> >
+> > (A) <mark style="background:#affad1">em Contas Nacionais, o investimento é a formação bruta de capital fixo mais a variação de estoques e, sem especificação, entende-se bruto.</mark>
+> > (B) a compra de ações por uma família é investimento, nas Contas Nacionais.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">o salário é variável estoque, e o saldo bancário é variável fluxo.</mark>
+> > (D) há dupla contagem quando um bem final é computado no produto.
+> > (E) a absorção interna é C + G + I + X − M.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > ==Fluxo== se mede num período (o salário do mês); ==estoque== num instante, como uma fotografia (o saldo da conta hoje). A C inverteu os dois. A A é a definição da nota: investimento é acréscimo do capital físico, ==I = FBKF + ΔE==, e sem especificação é bruto. Você ficou entre A e C: a A estava certa por inteiro.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Variável | Medida | Exemplo |
+> > > | --- | --- | --- |
+> > > | Fluxo | num período | salário, produto, investimento |
+> > > | Estoque | num instante | saldo bancário, capital, dívida |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Os 7 conceitos (produto, renda, consumo, poupança, investimento, absorção, despesa) são todos fluxo.
+> >
+> > > [!tip] 💡 Macete
+> > > Estoque = fotografia; fluxo = filme.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Macro Economia#Conceitos e Identidades Macroeconômicos]]
+> > > **Fonte:** P1 - Macro Economia.md:103 (fluxo × estoque) e :122 (investimento)
+
 ### 21/11
 
 > [!calendar]- 📅 21/11/2026 (1 dúvida · clique para expandir)

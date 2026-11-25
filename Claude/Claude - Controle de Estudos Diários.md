@@ -16,6 +16,39 @@ tags:
 
 ### Novembro 2026
 
+> [!calendar]- 📅 25/11/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** alteração cadastral vai ao órgão de trânsito, em 30 dias (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** o Fisco apreende veículos, mediante termo (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** multa e juros são reduzidos, não extintos (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** perda da isenção: proporcional desde o mês da perda, não desde a aquisição (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
+>   * **Assunto:** o regime das cooperativas é optativo, não obrigatório (lote P2 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
+>   * **Assunto:** entram 20% das parcelas estaduais do IBS, não a CBS (lote P2 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Finanças Públicas|P2 - Finanças Públicas]]
+>   * **Assunto:** lump-sum é neutro e regressivo (lote P3 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Finanças Públicas (análise enxuta, com quadro).
+>   * **Assunto:** peso morto cresce com o quadrado da alíquota (lote P3 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Finanças Públicas (análise enxuta).
+>   * **Assunto:** matching grants corrigem spillovers (lote P3 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Finanças Públicas (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Macro Economia|P1 - Macro Economia]]
+>   * **Assunto:** importação atenua o fluxo; exportação alimenta (lote P3 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta).
+>   * **Assunto:** Sext = M − X + RLEE − TUR (lote P3 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta, com quadro).
+>   * **Assunto:** fluxo × estoque e investimento bruto (lote P3 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Micro e Finanças Públicas|P1 - Micro e Finanças Públicas]]
+>   * **Assunto:** economia de escala é custo médio caindo (lote P3 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Micro e Finanças Públicas (análise enxuta, com quadro).
+
 > [!calendar]- 📅 24/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
 >   * **Assunto:** 20% é de quem não embarga a execução; desistir do recurso dá 30% (reincidente) (lote R1 da /revisao S1).

@@ -3061,7 +3061,7 @@ Quota de Exaustão = Custo Contábil da Jazida/Reserva × Taxa de Exaustão
 ## - Fornecedores;
 - [ ] status [dom:: 2] [peso:: 3]
 ## - Empréstimos; 
-- [x] status [dom:: 3] [peso:: 3] [prova:: 1] ✅ 2026-09-21
+- [x] status [dom:: 3] [peso:: 3] [prova:: 1] ✅ 2026-11-24
 
 A contabilização de empréstimos e financiamentos obtidos segue o **CPC 08 (R1)** (Custos de Transação e Prêmios na Emissão de Títulos) e a Lei 6.404/76 (art. 184, II) (CPC 14 LDI SEFAZ-RS, p. 9-20, 53-64).
 
@@ -7089,7 +7089,7 @@ O CPC 26 classifica os ORA em dois grupos com base na possibilidade de futura tr
 # Bloco F:
 
 ## - Demonstração de Fluxo de Caixa (CPC 03)
-- [x] status [dom:: 2] [peso:: 3] [prova:: 2] ✅ 2026-09-14
+- [x] status [dom:: 2] [peso:: 3] [prova:: 2] ✅ 2026-11-25
 
 > [!example]- 🗺️ Mapa mental: DFC: dividendos e o destino do lucro
 > ![[Mapa - DFC, dividendos e destino do lucro.excalidraw|700]]

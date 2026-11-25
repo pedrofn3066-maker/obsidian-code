@@ -42,6 +42,118 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 25/11
+
+> [!calendar]- 📅 25/11/2026 (4 dúvidas · clique para expandir)
+> > [!question]- 25/11 11:53 · Legislação Tributária Estadual (RS) · Treino de IPVA: obrigações do contribuinte pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — alteração cadastral vai ao órgão de trânsito, em 30 dias
+> > Pelo regulamento do IPVA-RS, é obrigação do contribuinte
+> >
+> > (A) conservar no veículo os documentos de quitação de todos os exercícios não prescritos.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">informar à Receita Estadual, em 15 dias, qualquer alteração cadastral.</mark>
+> > (C) conservar os documentos de quitação apenas em seu poder, dispensado de portá-los no veículo.
+> > (D) <mark style="background:#affad1">conservar no veículo o documento de quitação ou de desoneração e informar ao órgão de trânsito, em 30 dias, qualquer alteração cadastral.</mark>
+> > (E) informar ao órgão de trânsito, em 60 dias, a alteração cadastral, salvo se o veículo for imune.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A alteração cadastral do veículo é comunicada a quem mantém o cadastro: o ==órgão de trânsito==, no prazo de <span class="g-prazo">30 dias</span>, e o documento de quitação (ou de desoneração) do exercício fica ==no veículo==. **(B)** erra duas vezes: troca o destinatário (Receita Estadual) e o prazo (15 dias). Faz sentido: o cadastro do DETRAN-RS é o que serve ao IPVA, e a Receita lê as informações de lá.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Receita Estadual no lugar do órgão de trânsito, e 15 dias no lugar de 30.
+> >
+> > > [!quote]- 📜 Texto literal — Decreto 32.144/85, art. 15, VI
+> > > VI - informar ao órgão de trânsito competente, no prazo de 30 (trinta) dias, qualquer alteração cadastral ocorrida.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.115/85 e Decreto 32.144/85: obrigações, fiscalização, receita e normas aplicáveis]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:10330` e `:10391` · Decreto 32.144/85, art. 15, V e VI (p. 12)
+>
+> > [!question]- 25/11 11:53 · Legislação Tributária Estadual (RS) · Treino de IPVA: administração e fiscalização pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — o Fisco apreende veículos, mediante termo
+> > Pelo regulamento, a administração e a fiscalização do IPVA-RS
+> >
+> > (A) são exercidas pelo DETRAN-RS, que lança o imposto de ofício.
+> > (B) são concorrentes entre a Receita Estadual e o DETRAN-RS.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">competem à Receita Estadual, mas a apreensão de veículos é atribuição do órgão de trânsito.</mark>
+> > (D) competem à Receita Estadual, que pode apreender documentos e veículos sem lavrar termo.
+> > (E) <mark style="background:#affad1">competem privativamente à Receita Estadual e aos Fiscais de Tributos Estaduais, que podem apreender, mediante termo, veículos, livros e documentos necessários ao exame fiscal ou em caso de infração.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A fiscalização do IPVA é ==privativa da Receita Estadual== (e dos Fiscais de Tributos Estaduais), e o próprio Fisco pode ==apreender veículos==, além de livros e documentos, sempre <span class="g-cond">mediante termo</span>, para exame fiscal ou em caso de infração. **(C)** tira do Fisco a apreensão do veículo e a dá ao trânsito; o regulamento a inclui expressamente. Atenção: a **Lei** fala só em livros, papéis e documentos; o **Decreto** acrescenta os veículos.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Fonte | O que o Fisco apreende |
+> > > | --- | --- |
+> > > | Lei 8.115, art. 15, III | livros, papéis e documentos |
+> > > | Decreto 32.144, art. 16, III | **veículos**, livros, papéis e documentos (exame fiscal ou infração) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Dar ao órgão de trânsito a apreensão do veículo, ou dispensar o termo.
+> >
+> > > [!quote]- 📜 Texto literal — Decreto 32.144/85, art. 16, III
+> > > III - apreender, mediante termo, veículos, livros, papéis e documentos necessários ao exame fiscal ou no caso de infração à legislação tributária.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.115/85 e Decreto 32.144/85: obrigações, fiscalização, receita e normas aplicáveis]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:10332` e `:10405` · Decreto 32.144/85, art. 16, III (p. 13)
+>
+> > [!question]- 25/11 11:53 · Legislação Tributária Estadual (RS) · Treino de Lei 15.038/17: creditamento indevido de precatório pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — multa e juros são reduzidos, não extintos
+> > Um contribuinte foi autuado por creditar indevidamente valor de precatório para compensar o ICMS mensal na escrita fiscal. Ele pode ter
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">a multa e os juros extintos, se aderir em 150 dias.</mark>
+> > (B) a multa reduzida a 40% do imposto e os juros reduzidos em 25%, sem depender de convênio.
+> > (C) a multa reduzida a 25% do imposto e os juros reduzidos em 40%, sem necessidade de adesão.
+> > (D) <mark style="background:#affad1">a multa reduzida a 25% do imposto e os juros reduzidos em 40%, desde que haja convênio autorizativo (LC 24/75) e adesão em 150 dias.</mark>
+> > (E) a multa reduzida a 25% do imposto, com os juros integrais, e adesão em 90 dias.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O benefício é de ==redução==, não de extinção: a multa cai para <span class="g-num">25% do valor do imposto</span> e os juros são reduzidos em <span class="g-num">40%</span>. As condições são duas e cumulativas: <span class="g-cond">convênio autorizativo</span> (é benefício de ICMS, então passa pela LC 24/75) e <span class="g-prazo">adesão em 150 dias</span> da publicação da lei ou do convênio, o que vier por último. **(A)** acertou o prazo de adesão, mas trocou a redução por extinção.
+> >
+> > > [!tip] 💡 Macete
+> > > 25 na multa, 40 nos juros, 150 dias para aderir: reduz, não perdoa.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 15.038/17, art. 7º
+> > > Art. 7º - Tratando-se de dívida decorrente de lançamento efetuado em virtude do indevido creditamento do valor de precatório para compensação com o ICMS mensal, realizado em guia informativa ou na escrita fiscal, a multa incidente ficará reduzida para 25% (vinte e cinco por cento) do valor do imposto, e os juros ficarão reduzidos em 40% (quarenta por cento).
+> > > Parágrafo único - O benefício referido no "caput" fica condicionado:
+> > > I - à aprovação de convênio autorizativo, na forma da Lei Complementar Federal nº 24, de 7 de janeiro de 1975;
+> > > II - à adesão do interessado no prazo de 150 (cento e cinquenta) dias, contados da publicação desta Lei ou do convênio de que trata o inciso I, o que ocorrer por último.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 15.038/17: compensação de Dívida Ativa com precatórios]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9476` e `:9558` · Lei 15.038/17, art. 7º (p. 3)
+>
+> > [!question]- 25/11 11:53 · Legislação Tributária Estadual (RS) · Treino de IPVA: perda do direito à exoneração pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — perda da isenção: proporcional desde o mês da perda, não desde a aquisição
+> > Um veículo usado isento do IPVA-RS perde a isenção em agosto, depois do prazo normal de pagamento do exercício. O imposto do ano
+> >
+> > (A) <mark style="background:#affad1">é reduzido proporcionalmente aos meses anteriores ao mês da perda e pago de uma vez até o dia 15 do mês seguinte, sem ultrapassar o ano-calendário.</mark>
+> > (B) é devido integralmente desde 1º de janeiro, com pagamento até 30 de abril do ano seguinte.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">é devido desde a data da aquisição do veículo.</mark>
+> > (D) é reduzido pelos meses posteriores ao mês da perda.
+> > (E) é pago em parcelas até dezembro, com redução pelos meses anteriores à perda.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Na perda comum do direito à exoneração, o imposto é ==proporcional==: reduz-se pelos meses do ano <span class="g-cond">anteriores ao mês da perda</span> (paga-se só o período sem benefício), em parcela única até o <span class="g-prazo">dia 15 do mês seguinte</span> ao da perda. **(C)** é a regra da ==prova falsa== (devido desde a aquisição), que você acertou com certeza na Q13: houve contaminação. Desde a aquisição só vale para quem fraudou a prova.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Desde quando o imposto é devido |
+> > > | --- | --- |
+> > > | Prova falsa no reconhecimento | desde a **aquisição** |
+> > > | Deixou de usar o veículo nos fins do benefício | desde que **deixou de usar** |
+> > > | Perda do direito, após o prazo normal | proporcional: meses **a partir do mês da perda**; até o dia 15 do mês seguinte |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Levar a regra punitiva da prova falsa (desde a aquisição) para a perda comum do benefício.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.115/85 e Decreto 32.144/85: base de cálculo, alíquotas, imposto devido e descontos]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9940`, `:10015` e `:10149` · Decreto 32.144/85, arts. 12, § 2º, e 14, § 4º (pp. 8-9)
+
 ### 24/11
 
 > [!calendar]- 📅 24/11/2026 (11 dúvidas · clique para expandir)

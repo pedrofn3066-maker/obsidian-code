@@ -8,6 +8,42 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 25/11
+
+> [!question]- 25/11/2026 · P1 - Macro Economia · importação atenua o fluxo; exportação alimenta (análise enxuta do lote P3 da /slot S4)
+> **Explicação do Tutor:**
+> No fluxo circular, ==exportação é injeção== (o resto do mundo gasta com a nossa produção e remunera nossos fatores) e ==importação é vazamento== (atenua o fluxo doméstico). Daí o sinal de X − M na despesa. Pensar em 'escassez de bens' é a armadilha: o fluxo mede renda.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Macro Economia#Conceitos e Identidades Macroeconômicos]] — P1 - Macro Economia.md:135 (Despesa: D = C + I + G + X − M); C01 MACRO (Guruja) Q2
+
+> [!question]- 25/11/2026 · P1 - Macro Economia · Sext = M − X + RLEE − TUR (análise enxuta do lote P3 da /slot S4)
+> **Explicação do Tutor:**
+> ==I = Sp + Sg + Sext==, com Sg = ==T − G== e Sext = ==M − X + RLEE − TUR==. Sext positiva = déficit em transações correntes = país devedor, não reserva. Governo deficitário com poupança interna negativa: o investimento vem de fora.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Poupança | Fórmula |
+> > | --- | --- |
+> > | Privada (Sp) | S |
+> > | Governo (Sg) | T − G |
+> > | Externa (Sext) | M − X + RLEE − TUR |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Macro Economia#Conceitos e Identidades Macroeconômicos]] — P1 - Macro Economia.md:153–161 (I = S + T − G + M − X + RLEE − TUR)
+
+> [!question]- 25/11/2026 · P1 - Macro Economia · fluxo × estoque e investimento bruto (análise enxuta do lote P3 da /slot S4)
+> **Explicação do Tutor:**
+> ==Fluxo== = num período (salário, PIB); ==estoque== = num instante (saldo, capital). Investimento nas Contas Nacionais = ==FBKF + ΔE==, bruto se nada disser; aplicação financeira não é investimento.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Variável | Medida | Exemplo |
+> > | --- | --- | --- |
+> > | Fluxo | num período | salário, produto, investimento |
+> > | Estoque | num instante | saldo bancário, capital, dívida |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Macro Economia#Conceitos e Identidades Macroeconômicos]] — P1 - Macro Economia.md:103 (fluxo × estoque) e :122 (investimento)
+
 ### 21/11
 
 > [!question]- 21/11/2026 · P1 - Macro Economia · aumento de reservas e redução de obrigações vão a débito (análise enxuta do lote R3 da /revisao)

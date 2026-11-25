@@ -8,6 +8,30 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 25/11
+
+> [!question]- 25/11/2026 · P2 - Reforma Tributária · o regime das cooperativas é optativo, não obrigatório (análise enxuta do lote P2 da /slot S3)
+> **Explicação do Tutor:**
+> Regimes específicos do IBS (§ 6º): ==cooperativas em regime optativo==; ==combustíveis== com incidência única, alíquota ad rem uniforme e ==sem crédito na revenda==; serviços financeiros e imóveis podem ser tributados sobre a ==receita ou o faturamento==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Setor | O que a LC pode |
+> > | --- | --- |
+> > | Combustíveis | incidência única, alíquota ad rem uniforme, sem crédito na revenda |
+> > | Serviços financeiros, imóveis, saúde, prognósticos | incidência sobre **receita ou faturamento** |
+> > | Cooperativas | regime **optativo**, com não incidência entre cooperativa e associados |
+> > | Transporte coletivo | **intermunicipal e interestadual**, ferroviário e hidroviário |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Art. 156-A, § 6º: regimes específicos de tributação]] — `MATERIAS/P2 - Reforma Tributária.md:287-289` e `:314` · CF, art. 156-A, § 6º, I e III (EC 132/2023)
+
+> [!question]- 25/11/2026 · P2 - Reforma Tributária · entram 20% das parcelas estaduais do IBS, não a CBS (análise enxuta do lote P2 da /slot S3)
+> **Explicação do Tutor:**
+> Fundeb depois da EC 132: ==20% das parcelas dos Estados no IBS== (e do DF, na competência estadual), somados aos impostos estaduais de sempre. A ==CBS é federal== e não entra; a parcela municipal do IBS também não.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Fundeb e IBS (CF art. 212-A, II)]] — `MATERIAS/P2 - Reforma Tributária.md:949` e `:954-958` · CF, art. 212-A, II (EC 132/2023, PDF pp. 36-37)
+
 ### 23/11
 
 > [!question]- 23/11/2026 · P2 - Reforma Tributária · o PAF do IBS é matéria de lei complementar; a alíquota é de cada ente (análise enxuta do lote P5 da /slot S5)

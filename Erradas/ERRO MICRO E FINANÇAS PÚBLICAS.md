@@ -20,6 +20,112 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 25/11
+
+> [!calendar]- 📅 25/11/2026 (4 dúvidas · clique para expandir)
+> > [!question]- 25/11 16:51 · Finanças Públicas · Treino de teoria da tributação pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — lump-sum é neutro e regressivo
+> > Sobre a teoria da tributação, é correto afirmar:
+> >
+> > (A) um imposto regressivo tem alíquota efetiva constante em todas as faixas de renda.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">o imposto de montante fixo (lump-sum) é neutro e fortemente progressivo.</mark>
+> > (C) pela equidade horizontal, contribuintes com maior capacidade econômica pagam mais.
+> > (D) <mark style="background:#affad1">o imposto de montante fixo é o único estritamente neutro, com peso morto zero, mas é altamente regressivo.</mark>
+> > (E) o princípio do benefício é o mais adequado para financiar bens públicos puros e a função distributiva.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O imposto de montante fixo cobra o mesmo valor de todos: não muda preço relativo nenhum, por isso é ==neutro, com peso morto zero==. Mas, sendo o mesmo valor para rico e pobre, pesa mais na renda de quem ganha menos: é <span class="g-cond">==altamente regressivo==</span>. A B acertou a neutralidade e trocou o efeito distributivo (regressivo → progressivo).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Conceito | Alíquota efetiva × renda |
+> > > | --- | --- |
+> > > | Progressivo | aumenta |
+> > > | Proporcional | constante |
+> > > | Regressivo | diminui (lump-sum, consumo essencial) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC junta uma qualidade verdadeira (neutro) com um efeito trocado (progressivo).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Finanças Públicas#Teoria da tributação: eficiência, equidade, progressividade]]
+> > > **Fonte:** P2 - Finanças Públicas.md:164 (Teoria da tributação: neutralidade e eficiência)
+>
+> > [!question]- 25/11 16:51 · Microeconomia · Treino de economias de escala e escopo pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — economia de escala é custo médio caindo
+> > Sobre economias de escala e de escopo, é correto afirmar:
+> >
+> > (A) índice de economias de escala (IES) positivo indica deseconomias de escala.
+> > (B) <mark style="background:#affad1">há economias de escala quando o custo marginal é menor que o custo médio, isto é, quando a elasticidade do custo é menor que 1.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">economia de escala significa que o custo total diminui quando a produção aumenta.</mark>
+> > (D) uma curva de transformação convexa indica economias de escopo.
+> > (E) há economia de escopo quando duas empresas separadas produzem mais que uma única empresa com os mesmos insumos.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Economia de escala é a produção crescer ==proporcionalmente mais que os custos==: dobra-se a produção e o custo não chega a dobrar. O custo total ==sempre cresce==; o que cai é o ==custo médio==, porque o CMg fica abaixo dele (EC = CMg/CMe < 1, IES > 0). A C confundiu custo total com custo médio.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | IES | Escala | CMg × CMe | EC |
+> > > | --- | --- | --- | --- |
+> > > | > 0 | economias | CMg < CMe | < 1 |
+> > > | < 0 | deseconomias | CMg > CMe | > 1 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar 'custo médio cai' por 'custo total cai'; e côncava (economias de escopo) por convexa.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Micro e Finanças Públicas#Custos]]
+> > > **Fonte:** P1 - Micro e Finanças Públicas.md:678–683 (Economias de escala) e lupa :690
+>
+> > [!question]- 25/11 16:51 · Finanças Públicas · Treino de ônus excedente pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — peso morto cresce com o quadrado da alíquota
+> > Tudo mais constante, se a alíquota de um imposto específico dobra, o peso morto
+> >
+> > (A) dobra.
+> > (B) cai à metade.
+> > (C) <mark style="background:#affad1">quadruplica.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">não se altera, pois depende apenas das elasticidades.</mark>
+> > (E) diminui quanto mais elásticas forem a oferta e a demanda.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O peso morto é o triângulo das trocas que deixam de acontecer: PM = ½ · t · ΔQ, e a queda da quantidade (ΔQ) também cresce com t. Resultado: ==PM ∝ t²==, e ==dobrar a alíquota quadruplica== o peso morto. As elasticidades mudam o tamanho do triângulo (mais elásticas, maior), mas a alíquota continua pesando ao quadrado; a D tirou a alíquota da conta.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Dobra (A) é a resposta intuitiva; a FCC cobra o quadrado. E elasticidade maior aumenta o peso morto (E inverte).
+> >
+> > > [!tip] 💡 Macete
+> > > Base ampla, alíquota baixa: a alíquota pesa ao quadrado.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Finanças Públicas#Incidência tributária e ônus excedente]]
+> > > **Fonte:** P2 - Finanças Públicas.md:184–186 (Ônus excedente, propriedade quadrática)
+>
+> > [!question]- 25/11 16:51 · Finanças Públicas · Treino de transferências intergovernamentais pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — matching grants corrigem spillovers
+> > Sobre federalismo fiscal e transferências intergovernamentais, é correto afirmar:
+> >
+> > (A) as transferências livres, como o FPE e o FPM, servem principalmente para corrigir transbordamentos entre jurisdições.
+> > (B) <mark style="background:#affad1">as transferências condicionadas de contrapartida (matching grants) corrigem externalidades interjurisdicionais, como um saneamento que beneficia municípios vizinhos.</mark>
+> > (C) a guerra fiscal amplia a base arrecadatória dos entes subnacionais.
+> > (D) no modelo de Tiebout, o cidadão revela suas preferências votando nas eleições locais.
+> > (E) o teorema da descentralização de Oates vale mesmo com economias de escala e transbordamentos.
+> >
+> > **Marquei:** 🟥 — · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Em branco. Cada transferência tem um alvo: as ==livres== (FPE, FPM) corrigem ==desequilíbrios verticais e horizontais== e preservam a autonomia; as ==condicionadas de contrapartida== corrigem ==externalidades interjurisdicionais== (o saneamento que beneficia o vizinho). A A trocou os alvos; a C inverteu a guerra fiscal (erode a base); a D trocou 'votar com os pés' por voto; a E tirou a condição do teorema de Oates (sem escala e sem transbordamentos).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Transferência | Corrige |
+> > > | --- | --- |
+> > > | Livre (FPE, FPM) | desequilíbrio vertical e horizontal |
+> > > | Condicionada / matching grant | spillover entre jurisdições |
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Finanças Públicas#Federalismo fiscal e repartição de competências]]
+> > > **Fonte:** P2 - Finanças Públicas.md:139–144 (Oates, Tiebout, guerra fiscal e transferências)
+
 ### 18/11
 
 > [!calendar]- 📅 18/11/2026 (10 dúvidas · clique para expandir)

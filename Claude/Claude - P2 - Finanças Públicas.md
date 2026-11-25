@@ -8,6 +8,42 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 25/11
+
+> [!question]- 25/11/2026 · P2 - Finanças Públicas · lump-sum é neutro e regressivo (análise enxuta do lote P3 da /slot S4)
+> **Explicação do Tutor:**
+> O ==lump-sum== é o único tributo ==neutro== (sem efeito substituição, peso morto zero), mas é ==regressivo==: valor igual para todos pesa mais no pobre. Eficiência e equidade puxam para lados opostos.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Conceito | Alíquota efetiva × renda |
+> > | --- | --- |
+> > | Progressivo | aumenta |
+> > | Proporcional | constante |
+> > | Regressivo | diminui (lump-sum, consumo essencial) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Finanças Públicas#Teoria da tributação: eficiência, equidade, progressividade]] — P2 - Finanças Públicas.md:164 (Teoria da tributação: neutralidade e eficiência)
+
+> [!question]- 25/11/2026 · P2 - Finanças Públicas · peso morto cresce com o quadrado da alíquota (análise enxuta do lote P3 da /slot S4)
+> **Explicação do Tutor:**
+> ==PM = ½·t·ΔQ ∝ t²==: dobrar a alíquota ==quadruplica== o peso morto. Mais elásticas oferta e demanda, maior o ΔQ e maior o peso morto. Daí a preferência por base ampla com alíquota baixa.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Finanças Públicas#Incidência tributária e ônus excedente]] — P2 - Finanças Públicas.md:184–186 (Ônus excedente, propriedade quadrática)
+
+> [!question]- 25/11/2026 · P2 - Finanças Públicas · matching grants corrigem spillovers (análise enxuta do lote P3 da /slot S4)
+> **Explicação do Tutor:**
+> ==Transferência livre== (FPE, FPM) corrige desequilíbrio entre entes e mantém a autonomia; ==matching grant== corrige ==spillover==. Tiebout = ==votar com os pés== (mudar-se). Oates só vale ==sem economias de escala e sem transbordamentos==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Transferência | Corrige |
+> > | --- | --- |
+> > | Livre (FPE, FPM) | desequilíbrio vertical e horizontal |
+> > | Condicionada / matching grant | spillover entre jurisdições |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Finanças Públicas#Federalismo fiscal e repartição de competências]] — P2 - Finanças Públicas.md:139–144 (Oates, Tiebout, guerra fiscal e transferências)
+
 ### 18/11
 
 > [!question]- 18/11/2026 · P2 - Finanças Públicas · juros são despesa corrente; só a amortização é de capital (análise enxuta do lote P1 da /slot S4)

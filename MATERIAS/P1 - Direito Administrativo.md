@@ -5462,7 +5462,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - [[P2 - Estatuto dos Servidores do RS (LC 10.098)#- Férias (arts. 67 a 77)]]: férias no Estatuto do RS.
 
 ### Licenças (arts. 81 a 92 e 102)
-- [ ] status [dom:: 0] [peso:: 2]
+- [x] status [dom:: 0] [peso:: 2] ✅ 2026-11-25
 - **Rol:** doença em pessoa da família; afastamento do cônjuge ou companheiro; serviço militar; atividade política; capacitação; interesses particulares; mandato classista (Lei 8.112/1990, art. 81, I a VII; Planalto). Na licença por doença em pessoa da família é <mark style="background:#fff88f">vedado exercer atividade remunerada</mark> (§ 3º).
 - **Atividade política:** da escolha em convenção até a véspera do registro da candidatura, licença <mark style="background:#fff88f">sem remuneração</mark>; do registro até o décimo dia após a eleição, licença com os vencimentos do cargo efetivo, só por três meses (Lei 8.112/1990, art. 86, caput e § 2º; Planalto).
 - **Capacitação:** após cada <mark style="background:#fff88f">quinquênio</mark> de efetivo exercício, até três meses, com remuneração, no interesse da Administração; os períodos não se acumulam (Lei 8.112/1990, art. 87; Planalto).

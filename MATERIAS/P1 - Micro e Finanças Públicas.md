@@ -675,7 +675,7 @@ Relações (p. 17): a curva de CT é a soma das curvas de CF e CV. O <mark>CMg c
 
 **Curto × longo prazo (p. 27–34).** O longo prazo é composto de vários curtos prazos. A curva de custo total de longo prazo toca (tangencia) as de curto prazo e é inferior a elas nos demais pontos. O <mark>CTMe de longo prazo é a envoltória inferior</mark> dos CTMe de curto prazo. No ponto de tangência q*, <mark>CMg de curto prazo = CMg de longo prazo</mark>; abaixo de q*, o CMg de curto prazo é menor que o de longo prazo.
 
-**Economias de escala (p. 31–35).** Economias: a produção aumenta proporcionalmente mais que os custos (dobra-se a produção e os custos não chegam a dobrar). Deseconomias: o contrário. Elasticidade do custo: <mark>EC = (ΔC/C)/(Δq/q) = CMg/CMe</mark>. <mark>IES = 1 − EC = 1 − CMg/CMe</mark>.
+**Economias de escala (p. 31–35).** Economias: a produção aumenta proporcionalmente mais que os custos (<mark style="background:rgba(255,0,0,0.25)">dobra-se a produção e os custos não chegam a dobrar</mark>). Deseconomias: o contrário. Elasticidade do custo: <mark>EC = (ΔC/C)/(Δq/q) = CMg/CMe</mark>. <mark>IES = 1 − EC = 1 − CMg/CMe</mark>.
 
 | IES | Custos | Escala | CMg × CMe | EC |
 | --- | --- | --- | --- | --- |

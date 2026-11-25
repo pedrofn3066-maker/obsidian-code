@@ -9555,7 +9555,7 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 >
 > § 2º - Em caso de indeferimento do pedido de compensação, aplica-se ao débito inscrito em dívida ativa e ao precatório o tratamento regular previsto na legislação vigente.
 >
-> Art. 7º - Tratando-se de dívida decorrente de lançamento efetuado em virtude do indevido creditamento do valor de precatório para compensação com o ICMS mensal, realizado em guia informativa ou na escrita fiscal, a multa incidente ficará reduzida para 25% (vinte e cinco por cento) do valor do imposto, e os juros ficarão reduzidos em 40% (quarenta por cento).
+> Art. 7º - Tratando-se de dívida decorrente de lançamento efetuado em virtude do indevido creditamento do valor de precatório para compensação com o ICMS mensal, realizado em guia informativa ou na escrita fiscal, a multa incidente <mark style="background:rgba(255,0,0,0.25)">ficará reduzida para 25% (vinte e cinco por cento) do valor do imposto</mark>, e os juros ficarão reduzidos em 40% (quarenta por cento).
 >
 > Parágrafo único - O benefício referido no "caput" fica condicionado:
 >
@@ -10146,7 +10146,7 @@ Calendário de 2026, veículos **usados** (Dec, art. 14, I, pp. 8-9):
 
 - <mark>Veículo novo</mark> (Dec, art. 14, III, p. 9): pagamento único até o **<mark style="background:rgba(255,0,0,0.25)">dia 15 do mês seguinte ao da aquisição</mark>**, desde que não ultrapasse o ano-calendário da aquisição. O novo é considerado usado a partir do primeiro dia do ano-calendário seguinte ao da primeira aquisição (§ 2º).
 - <mark>Usado não registrado no País</mark> (§ 3º): para multa e acréscimos, considera-se vencido o prazo em **15 de janeiro** do ano seguinte ao da primeira aquisição. <mark>Importado</mark> (§ 7º): primeiro pagamento **em uma única vez, no desembaraço aduaneiro**.
-- <mark>Perda do direito à exoneração</mark> (§ 4º): se a perda ocorrer em data igual ou posterior à do prazo do inciso I, pagamento **em uma única vez até o dia 15 do mês seguinte** ao da perda, sem ultrapassar o ano-calendário.
+- <mark>Perda do direito à exoneração</mark> (§ 4º): se a perda ocorrer em data igual ou posterior à do prazo do inciso I, pagamento **<mark style="background:rgba(255,0,0,0.25)">em uma única vez até o dia 15 do mês seguinte</mark>** ao da perda, sem ultrapassar o ano-calendário.
 - <mark>Dia sem expediente bancário</mark> (§ 6º): o prazo se prorroga para o **primeiro dia útil subsequente**.
 
 **Alterações cadastrais (Dec, art. 14, §§ 8º, 9º, 12 e 20, pp. 9-11)**
@@ -10388,7 +10388,7 @@ As alterações cadastrais posteriores ao registro inicial **não** são registr
 >
 > V - conservar, no veículo, o documento comprobatório de quitação do imposto ou de sua desoneração, para fins de apresentação à autoridade competente, quando solicitado. (Acrescentado Decreto 33.432/90)
 >
-> VI - informar ao órgão de trânsito competente, no prazo de 30 (trinta) dias, qualquer alteração cadastral ocorrida. (Acrescentado Decreto 38.068/97)
+> VI - informar ao órgão de trânsito competente, <mark style="background:rgba(255,0,0,0.25)">no prazo de 30 (trinta) dias</mark>, qualquer alteração cadastral ocorrida. (Acrescentado Decreto 38.068/97)
 >
 > § 1º - Ficam dispensados da obrigação prevista no inciso V deste artigo os contribuintes exonerados do pagamento do imposto em decorrência da imunidade referida no inciso I do art. 3º, e das isenções previstas nos incisos II, IV ou V, todos do art. 4º. (Redação Decreto 37.131/96)
 >
@@ -10402,7 +10402,7 @@ As alterações cadastrais posteriores ao registro inicial **não** são registr
 >
 > II - lavrar termos, notificações, intimações e outras peças fiscais, efetuando ou revendo de ofício, quando for o caso, o lançamento do crédito tributário;
 >
-> III - apreender, mediante termo, veículos, livros, papéis e documentos necessários ao exame fiscal ou no caso de infração à legislação tributária.
+> III - <mark style="background:rgba(255,0,0,0.25)">apreender, mediante termo, veículos</mark>, livros, papéis e documentos necessários ao exame fiscal ou no caso de infração à legislação tributária.
 >
 > Art. 17 - O Cadastro de Veículos do Departamento Estadual de Trânsito do Rio Grande do Sul (DETRAN-RS) servirá, no que concerne ao IPVA, aos fins do Cadastro Geral de Contribuintes de Tributos Estaduais, devendo aquele Departamento franquear à Receita Estadual as informações necessárias à fiscalização e arrecadação do imposto, bem como promover no referido cadastro as modificações indispensáveis à atividade tributária. (Redação Decreto 44.776/06)
 >

@@ -203,7 +203,7 @@ O IBS é informado pelo <mark style="background:#fff88f">princípio da neutralid
 > **Lastro:** PDF pp. 76–82 · questões TIC SEFAZ-SP 2026 (prova ainda não absorvida no cofre).
 
 ### Art. 156-A, § 5º: reservas de lei complementar
-- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
+- [x] status [dom:: 2] [peso:: 3] [prova:: 1] ✅ 2026-11-25
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 14–16.*
 
@@ -311,7 +311,7 @@ LC disporá sobre regimes específicos para:
 >
 > b) hipóteses em que o imposto incidirá sobre a receita ou o faturamento, com alíquota uniforme em todo o território nacional, admitida a não aplicação do disposto no § 1º, V a VII, e, em relação aos adquirentes dos bens e serviços de que trata este inciso, também do disposto no § 1º, VIII;
 >
-> III - sociedades cooperativas, que será optativo, com vistas a assegurar sua competitividade, observados os princípios da livre concorrência e da isonomia tributária, definindo, inclusive:
+> III - sociedades cooperativas, <mark style="background:rgba(255,0,0,0.25)">que será optativo</mark>, com vistas a assegurar sua competitividade, observados os princípios da livre concorrência e da isonomia tributária, definindo, inclusive:
 >
 > a) as hipóteses em que o imposto não incidirá sobre as operações realizadas entre a sociedade cooperativa e seus associados, entre estes e aquela e pelas sociedades cooperativas entre si quando associadas para a consecução dos objetivos sociais;
 >
@@ -324,7 +324,7 @@ LC disporá sobre regimes específicos para:
 > VI - serviços de transporte coletivo de passageiros <mark style="background:rgba(255,0,0,0.25)">rodoviário intermunicipal e interestadual, ferroviário e hidroviário</mark>, podendo prever hipóteses de alterações nas alíquotas e nas regras de creditamento, admitida a não aplicação do disposto no § 1º, V a VIII.
 
 ### Art. 156-A, §§ 7º a 13: isenção, imunidade, alíquotas de referência e cashback
-- [ ] status [dom:: 2] [peso:: 3]
+- [x] status [dom:: 2] [peso:: 3] ✅ 2026-11-25
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 20.*
 
@@ -953,7 +953,7 @@ Os fundos do inciso I do art. 212-A serão constituídos por <mark style="backgr
 >
 > II - os fundos referidos no inciso I do caput deste artigo serão constituídos por 20% (vinte por cento):
 >
-> a) das parcelas dos Estados no imposto de que trata o art. 156-A;
+> a) <mark style="background:rgba(255,0,0,0.25)">das parcelas dos Estados no imposto de que trata o art. 156-A</mark>;
 >
 > b) da parcela do Distrito Federal no imposto de que trata o art. 156-A, relativa ao exercício de sua competência estadual, nos termos do art. 156-A, § 2º; e
 >

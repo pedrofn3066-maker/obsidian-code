@@ -161,7 +161,7 @@ Estuda como desenhar um sistema tributário que arrecade minimizando distorçõe
   - **Proporcional (neutro em relação à renda):** alíquota efetiva é **constante** para todas as faixas.
   - **Regressivo:** alíquota efetiva **diminui** conforme a renda sobe (ex.: tributos indiretos sobre o consumo essencial, pois famílias de menor renda consomem fração maior da sua renda).
 - **Neutralidade e Eficiência (Tributação Ótima):**
-  - **Neutralidade:** o tributo não deve distorcer as decisões alocativas de preços relativos. O único tributo estritamente neutro (sem efeito substituição e **peso morto zero**) é o **imposto de montante fixo (*lump-sum* / capitação)** — eficiente, mas altamente **regressivo**.
+  - **Neutralidade:** o tributo não deve distorcer as decisões alocativas de preços relativos. O único tributo estritamente neutro (sem efeito substituição e **peso morto zero**) é o **imposto de montante fixo (*lump-sum* / capitação)** — <mark style="background:rgba(255,0,0,0.25)">eficiente, mas altamente</mark> **regressivo**.
   - **Regra de Ramsey (Regra da Elasticidade Inversa):** para minimizar o peso morto na tributação sobre mercadorias, as alíquotas devem ser **inversamente proporcionais à elasticidade-preço da demanda**:
     $$\frac{t_1}{t_2} = \frac{|EPD_2|}{|EPD_1|}$$
     *(Bens mais inelásticos sofrem alíquota maior → menor distorção na quantidade, mas gera trade-off com a equidade, pois bens inelásticos costumam ser essenciais).*
@@ -182,7 +182,7 @@ Estuda como desenhar um sistema tributário que arrecade minimizando distorçõe
   - **Casos extremos:** demanda perfeitamente inelástica ($|EPD| = 0$) $\implies$ **100% no consumidor** e peso morto zero; demanda perfeitamente elástica ($|EPD| = \infty$) $\implies$ **100% no produtor**.
 - **Ônus Excedente (Peso Morto / Perda de Eficiência / Triângulo de Harberger):** perda de excedente total (consumidor + produtor) causada pelas trocas economicamente vantajosas que deixam de acontecer por causa do tributo:
   $$PM = \frac{1}{2} \cdot t \cdot \Delta Q \quad \Longrightarrow \quad PM \propto t^2$$
-  - **Propriedade quadrática (pegadinha clássica FCC):** o peso morto cresce com o **quadrado da alíquota** — **dobrar** a alíquota **quadruplica ($4\times$)** o peso morto (daí a preferência por **bases amplas com alíquotas baixas**).
+  - **Propriedade quadrática (pegadinha clássica FCC):** <mark style="background:rgba(255,0,0,0.25)">o peso morto cresce com o</mark> **quadrado da alíquota** — **dobrar** a alíquota **quadruplica ($4\times$)** o peso morto (daí a preferência por **bases amplas com alíquotas baixas**).
   - Quanto mais **elásticas** a oferta e a demanda, maior a redução da quantidade ($\Delta Q$) e **maior o peso morto**.
 
 > [!example] 📊 Figura: cunha fiscal ($t = P_c - P_v$), peso morto ($PM \propto t^2$) e regra da elasticidade
