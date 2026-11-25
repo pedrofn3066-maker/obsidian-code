@@ -32,6 +32,38 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Reforma Tributária#Fundeb e IBS (CF art. 212-A, II)]] — `MATERIAS/P2 - Reforma Tributária.md:949` e `:954-958` · CF, art. 212-A, II (EC 132/2023, PDF pp. 36-37)
 
+> [!question]- 25/11/2026 · P2 - Reforma Tributária · base inclui II e IS; exclui IPI, ICMS e ISS (análise enxuta do lote P4 da /slot S5)
+> **Explicação do Tutor:**
+> Na importação de bens, a base é o ==valor aduaneiro== somado a II, ==IS==, Siscomex, AFRMM, Cide e direitos antidumping.
+> Só ==IPI, ICMS e ISS== não compõem a base: são os tributos que a reforma extingue.
+> O IS integra a base do IBS e da CBS também na operação interna (art. 153, § 6º, IV).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Importação de bens materiais (arts. 65 a 78)]] — P2 - Reforma Tributária.md:1743 (LC 214, art. 69, § 2º)
+
+> [!question]- 25/11/2026 · P2 - Reforma Tributária · conflitos com o Comitê Gestor vão ao STJ (análise enxuta do lote P4 da /slot S5)
+> **Explicação do Tutor:**
+> Conflito entre entes, ou entre entes e o ==Comitê Gestor==, sobre IBS e CBS: julgamento ==originário do STJ== (CF, art. 105, I, j).
+> O Comitê é parte nesses conflitos. Ele julga o contencioso administrativo do contribuinte, não briga federativa.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Arts. 43 (§ 4º), 50 e 105, I, j (CF, EC 132)]] — P2 - Reforma Tributária.md:866 (CF, art. 105, I, j, EC 132)
+
+> [!question]- 25/11/2026 · P2 - Reforma Tributária · atenuar efeitos regressivos (ilusão de saber) (análise enxuta do lote P4 da /slot S5)
+> **Explicação do Tutor:**
+> Art. 145, § 4º: as alterações buscam ==atenuar efeitos regressivos==; regressivo é o tributo que pesa mais sobre a renda menor.
+> "Progressivos" é a troca clássica. Você caiu nela com certeza: é ilusão de saber.
+> O rol do § 3º é STJ + Coopera + Defesa do Meio Ambiente; neutralidade é do IBS.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Dispositivo | O que diz | Troca da banca |
+> > | --- | --- | --- |
+> > | § 3º | simplicidade, transparência, justiça tributária, cooperação, defesa do meio ambiente | neutralidade (é do IBS), justiça fiscal, eficiência |
+> > | § 4º | atenuar efeitos regressivos | progressivos; priorizar renda e patrimônio |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Princípios gerais do Sistema Tributário e LC (arts. 145 e 146)]] — P2 - Reforma Tributária.md:450 e 468 (CF, art. 145, §§ 3º e 4º)
+
 ### 23/11
 
 > [!question]- 23/11/2026 · P2 - Reforma Tributária · o PAF do IBS é matéria de lei complementar; a alíquota é de cada ente (análise enxuta do lote P5 da /slot S5)

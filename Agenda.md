@@ -1,6 +1,6 @@
 ---
 tipo: agenda
-atualizado: 2026-11-24
+atualizado: 2026-11-25
 ---
 
 # Agenda
@@ -132,18 +132,13 @@ dv.table(["Matéria", "Última", "Comece por"], linhas);
 
 ## Direito Tributário (CTN: Fiscalização e ISS)
 
-**Treinado:** [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]] e [[P2 - Direito Tributário#2. Imposto sobre Serviços - ISS]] · **Caderno:** [[ERRO DIREITO TRIBUTÁRIO]] (bloco `13/10`, 5 entradas) · **Aula:** [[Claude - P2 - Direito Tributário#13/10]]
+**Treinado:** [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]] e [[P2 - Direito Tributário#2. Imposto sobre Serviços - ISS]] (13/10; ISS de novo em 25/11, /slot S3, lote P2), [[P2 - Direito Tributário#1. Introdução ao Imposto Predial e Territorial Urbano - IPTU]] e [[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)]] (25/11, P2) · **Caderno:** [[ERRO DIREITO TRIBUTÁRIO]] (bloco `13/10`, 5 entradas) · **Aula:** [[Claude - P2 - Direito Tributário#13/10]]
 
 > [!todo] Próxima sessão
-> **Súmula 524 do STJ** (intermediação × fornecimento): 4 erros até a manhã de 13/10, depois 3 de 3 num lote à tarde; volta pela fila em 14/10 para confirmar com outro ângulo. Passar ao **ITBI do CTN** (3 erros: imunidade na integralização e consolidação fiduciária). Ainda sem treino: no ISS, exportação e substituição tributária; em Fiscalização, o art. 194 e o art. 198, §3º, incisos I e IV. Pendente: conferir a Súmula 588 do STF (bancos), que diverge da nota.
+> **25/11 (S3):** impostos municipais 8 de 8, com o **ITBI na integralização** (imunidade só até o capital subscrito, Tema 796; sem a restrição da atividade preponderante, Tema 1.348) certo com certeza. Subir para o **intermediário** nos municipais. Ainda sem item: SV 31 (locação de bens móveis) e Tema 379 (farmácia de manipulação) no ISS; exportação e substituição tributária do ISS; ITBI na alienação fiduciária (a garantia não incide; a consolidação é novo fato gerador) e base de cálculo do art. 38 (LC 227/26). Pendente desde 13/10: a **Súmula 524 do STJ** (intermediação × fornecimento) com outro ângulo e conferir a Súmula 588 do STF (bancos), que diverge da nota.
 
-> [!info]- Desempenho na `/aula` de 13/10 (27 de 32, 84%)
-> Lotes: Fiscalização 3/3, 3/5, 3/4, 5/5, 3/3; ISS 3/3, 3/3, 2/3, 2/3.
-> - **Súmula 524, à tarde:** lote 12, 3 de 3 (caso prático, exceção e drill), sem desconfiar do item literal.
-> - **Súmula 524 do STJ, intermediação × fornecimento (2 hoje, 4 no total com 22/09):** troco os dois casos.
-> - **Desconfiar de item literal (2):** art. 196, parágrafo único, e o drill do fornecimento.
-> - **Requisitar × compartilhar (2):** dominado ao fim do dia.
-> - **Funcionou:** achar o acréscimo inventado no fim da frase ("pedido prévio", "só privadas", "cópia simples").
+> [!info]- Desempenho (25/11, /slot S3; antes, /aula de 13/10)
+> **25/11:** IPTU 2/2, ISS 3/3 (local da obra, responsável, alíquota mínima na avançada com o IBS), ITBI 2/2; certeza 3 de 3. **13/10:** 27 de 32 (84%), com a Súmula 524 (4 erros) e desconfiança de item literal (2) como padrões.
 
 ## Simples Nacional (LC 123/2006)
 
@@ -422,13 +417,13 @@ dv.table(["Matéria", "Última", "Comece por"], linhas);
 
 ## Reforma Tributária (EC 132/2023: IBS, art. 156-A)
 
-**Treinado:** [[P2 - Reforma Tributária#Art. 156-A: princípios e características do IBS]] (13/11, lote P9; 18/11, lote P4), [[P2 - Reforma Tributária#Art. 156-A, § 5º: reservas de lei complementar]] (13/11, lote P10), [[P2 - Reforma Tributária#Art. 156-A, § 6º: regimes específicos de tributação]], [[P2 - Reforma Tributária#Art. 156-A, §§ 7º a 13: isenção, imunidade, alíquotas de referência e cashback]] e [[P2 - Reforma Tributária#Art. 156-B: Comitê Gestor do IBS]] (18/11, /slot S3, lotes P3 e P4, primeira vez) · **Caderno:** [[ERRO REFORMA TRIBUTÁRIA]] (sem entrada nova; erro antigo no bloco `26/10`)
+**Treinado:** [[P2 - Reforma Tributária#Art. 156-A: princípios e características do IBS]] (13/11; 18/11; 25/11, lote P2), [[P2 - Reforma Tributária#Art. 156-A, § 5º: reservas de lei complementar]] (13/11), [[P2 - Reforma Tributária#Art. 156-A, § 6º: regimes específicos de tributação]] (18/11; 25/11, lote P2 e /aula, lotes 1 e 2), [[P2 - Reforma Tributária#Art. 156-A, §§ 7º a 13: isenção, imunidade, alíquotas de referência e cashback]], [[P2 - Reforma Tributária#Art. 156-B: Comitê Gestor do IBS]] e [[P2 - Reforma Tributária#Fundeb e IBS (CF art. 212-A, II)]] (25/11, /slot S3 e /aula); no bloco 5 da LC 214, contencioso, representação, art. 335 e Imposto Seletivo (25/11, P2) · **Caderno:** [[ERRO REFORMA TRIBUTÁRIA]] (2 entradas em 25/11: cooperativas e Fundeb; erro antigo no bloco `26/10`) · **Aula:** [[Claude - P2 - Reforma Tributária]]
 
 > [!todo] Próxima sessão
-> **18/11 (S3):** o IBS saiu 14 de 14, e os §§ 6º, 7º a 13 e o 156-B estrearam todos no iniciante. Subir para o **intermediário** no [[P2 - Reforma Tributária#Art. 156-B: Comitê Gestor do IBS]], começando pelo que ainda não teve item: §§ 5º a 8º (presidente com notório saber, compartilhamento com a RFB e a PGFN, soluções integradas, contencioso integrado de IBS e CBS) e o § 2º, III (financiamento por percentual da arrecadação). No § 6º, faltam os incisos II, IV, V e VI (financeiros e imóveis com incidência sobre a receita; hotelaria e SAF; tratados; transporte coletivo). No 156-A, faltam o § 3º (sujeito passivo no exterior) e o § 4º (retenção do saldo credor pelo Comitê). Confirmar os dois chutes certos: a anterioridade (instituição e majoração com as duas; só a alíquota de referência à parte) e o [[P2 - Reforma Tributária#Imposto Seletivo: tabaco em folhas tratadas (regime específico)]] (venda só a industrializadora, salvo exportação e entre estabelecimentos de beneficiamento por enfardamento). O erro de 26/10 (crédito condicionado ao **recolhimento do imposto**) continua pendente de comparação.
+> **25/11:** o lote 3 (avançado) da /aula ficou **sem resposta**. Abrir por ele: o inciso IV do § 6º (bares e restaurantes podem ter alíquotas, bases e créditos alterados e afastar o § 1º, V a VIII; só a **SAF**, não o clube associação civil; aviação regional no rol), a parcela do **DF** no Fundeb (só a da competência estadual) e imóveis (receita ou faturamento) × hotelaria (alíquotas, bases e créditos). Cooperativas (regime **optativo**) e Fundeb (20% das parcelas **estaduais**, sem a CBS) erraram por chute na P2 e voltaram certos na /aula: confirmar em outro dia e outro ângulo. Ainda sem item nesta rodada: o § 5º do 156-A, o § 3º (sujeito passivo no exterior), o § 4º (retenção do saldo credor) e o § 2º, III, do 156-B (financiamento). O erro de 26/10 (crédito condicionado ao recolhimento) continua pendente.
 
-> [!info]- Desempenho (18/11, /slot S3)
-> **14 de 14** (100%) no IBS: P3 7/7 (Comitê Gestor 3, regimes específicos 2, isenção e cashback 2) e P4 7/7 (princípios 5, Comitê Gestor 2). Certeza 6 de 6. Nenhuma ilusão de saber e 1 chute certo (anterioridade do IBS). Antes, em 13/11: 6 de 6 nos princípios e no § 5º.
+> [!info]- Desempenho (25/11, /slot S3 e /aula)
+> **Reforma na P2: 10 de 12** (IBS 6/8, bloco 5 4/4). Os 2 erros foram **chutes** em leitura do rol (cooperativas "obrigatório"; Fundeb com a CBS), não confusão entre setores. **/aula: 6 de 6** (lote 1 3/3, lote 2 3/3), cobrindo os incisos I, II, III, V e VI e o Fundeb; o tratado (errado em 23/11) voltou certo em caso prático. Nenhuma ilusão de saber.
 
 ## CASP (Balanço Patrimonial: NBC TSP 11 e MCASP)
 
@@ -452,13 +447,13 @@ dv.table(["Matéria", "Última", "Comece por"], linhas);
 
 ## Legislação Tributária Estadual do RS (IPVA, Taxas e CE-RS)
 
-**Treinado:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.115/85 e Decreto 32.144/85: isenções (art. 4º)]], [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.115/85 e Decreto 32.144/85: contribuinte, responsável e inscrição]], [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.115/85 e Decreto 32.144/85: base de cálculo, alíquotas, imposto devido e descontos]], [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.115/85 e Decreto 32.144/85: pagamento, prazos de 2026 e parcelamento]], [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.109/85: isenções (art. 3º)]], [[P2 - Legislação Tributária Estadual (RS)#- Lei 14.634/2014]] e [[P2 - Legislação Tributária Estadual (RS)#- Constituição do Estado do RS: disposições gerais e impostos do Estado]] (16/11, /slot S2 e /aula); no mesmo slot, ICMS (incidência, isenção, contribuinte e responsável) 12/12 · **Caderno:** [[ERRO P2 - Legislação Tributária Estadual (RS)#16/11]] (6 entradas) · **Aula:** [[Claude - P2 - Legislação Tributária Estadual (RS)]]
+**Treinado:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.115/85 e Decreto 32.144/85: isenções (art. 4º)]], [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.115/85 e Decreto 32.144/85: contribuinte, responsável e inscrição]], [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.115/85 e Decreto 32.144/85: base de cálculo, alíquotas, imposto devido e descontos]], [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.115/85 e Decreto 32.144/85: pagamento, prazos de 2026 e parcelamento]] (16/11; 25/11, /slot S2, lote P1), [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.115/85 e Decreto 32.144/85: obrigações, fiscalização, receita e normas aplicáveis]] e [[P2 - Legislação Tributária Estadual (RS)#- Lei 15.038/17: compensação de Dívida Ativa com precatórios]] (25/11, P1, primeira vez), [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.109/85: isenções (art. 3º)]], [[P2 - Legislação Tributária Estadual (RS)#- Lei 14.634/2014]] e [[P2 - Legislação Tributária Estadual (RS)#- Constituição do Estado do RS: disposições gerais e impostos do Estado]] (16/11) · **Caderno:** [[ERRO P2 - Legislação Tributária Estadual (RS)]] (4 entradas em 25/11; 6 em 16/11) · **Aula:** [[Claude - P2 - Legislação Tributária Estadual (RS)]]
 
 > [!todo] Próxima sessão
-> **17/11 (S1):** os 6 erros de 16/11 voltaram certos (6 de 6; fiduciária e 20 anos com certeza). Agora, lote **intermediário** nesses pontos, abrindo pelas **isenções da Lei 8.109** (licenciamento de veículo e ME/microprodutor rural isentos; 2ª via da CNH só em roubo com BO; Simples só no item 10 do Título VI): acertou no chute. Depois, em ângulo novo: veículo antigo (mais de 20 anos; carroceria alterada conta do ano da alteração), alienação fiduciária (devedor contribuinte, banco supletivo), HC e HD sem taxa judiciária e sucessor e meeiro (pessoal, até a partilha, limitado ao quinhão; não confundir com o art. 11). Confirmar os chutes certos: repasse da CE-RS e a combinada das UPF-RS (IPVA < 4 UPF do imposto; taxa < 2 UPF por documento, salvo Títulos V e XII). Ainda sem item: IPVA (obrigações, fiscalização e repartição da receita; descontos do bom condutor e da Nota Fiscal Gaúcha; parcelamento) e, na Lei 14.634, base de cálculo, URC e preparo.
+> **25/11 (S2):** abrir pela **contaminação** da P1: na perda comum do direito à exoneração, o IPVA é **proporcional** (reduzido pelos meses anteriores ao mês da perda) e pago até o dia 15 do mês seguinte; só a **prova falsa** volta à data da aquisição. Depois, os dois erros das obrigações do IPVA, com outro ângulo: alteração cadastral ao **órgão de trânsito, em 30 dias**; o **Decreto** deixa o Fisco apreender **veículos**, mediante termo (a Lei só fala em livros e documentos). **Lei 15.038** pede /aula: 5 de 6, mas 5 chutes; abrir pelo art. 7º (multa **reduzida** a 25% e juros em 40%, com convênio e adesão em 150 dias: reduz, não perdoa) e confirmar 90%, 10% em 6 parcelas × 3 parcelas em atraso, honorários de 2% e pedido que não suspende a exigibilidade. Ainda sem item: dispensa de portar o documento (imunes e isentos dos incisos II, IV e V), cessão de precatório, descontos do bom condutor e da Nota Fiscal Gaúcha, parcelamento do IPVA e, na Lei 14.634, base de cálculo, URC e preparo.
 
-> [!info]- Desempenho (16/11, /slot S2 e /aula)
-> **29 de 35** (83%), por questão: P1 9/15, P2 15/15, lote 4 5/5. Padrão dos 6 erros da P1: **heading nunca treinado** (alíquotas, contribuinte e isenções do IPVA; Lei 14.634; isenções da Lei 8.109) e a troca **art. 9º × art. 11** do ITCD (reincidente). Sem ilusão de saber; certeza 12/12, sem marca 15/16, chute 4/9. Funcionou: a explicação curta antes do lote 4 virou os 5 erros em acerto.
+> [!info]- Desempenho (25/11, /slot S2, lote P1)
+> **16 de 20** (80%): LC 192 5/5, Lei 15.038 5/6, IPVA obrigações 3/5, IPVA revisão 3/4 (a avançada de fiduciária + veículo novo saiu certa). Padrão: **dado trocado em heading novo** (destinatário e prazo da alteração cadastral; quem apreende o veículo), **contaminação** (prova falsa → perda da isenção) e 1 chute errado (art. 7º da 15.038). Nenhuma ilusão de saber; 5 chutes certos, todos na Lei 15.038.
 
 ## Direito Tributário (Bloco A: natureza jurídica e espécies)
 
@@ -502,13 +497,13 @@ dv.table(["Matéria", "Última", "Comece por"], linhas);
 
 ## Direito Tributário (Crédito tributário: lançamento e suspensão, LC 236/2026)
 
-**Treinado:** [[P2 - Direito Tributário#Constituição do crédito e lançamento (LC 236/2026)]] (18/11, /slot S3, lotes P3 e P4, primeira vez), [[P2 - Direito Tributário#Lançamento]], [[P2 - Direito Tributário#Suspensão do Crédito tributário]] e [[P2 - Direito Tributário#Art. 151 atualizado (LC 236/2026), parcelamento e depósito]] (18/11, lotes P3 e P4) · **Caderno:** [[ERRO DIREITO TRIBUTÁRIO]] (bloco `18/11`, 3 entradas) · **Aula:** [[Claude - P2 - Direito Tributário]]
+**Treinado:** [[P2 - Direito Tributário#Constituição do crédito e lançamento (LC 236/2026)]], [[P2 - Direito Tributário#Suspensão do Crédito tributário]] e [[P2 - Direito Tributário#Art. 151 atualizado (LC 236/2026), parcelamento e depósito]] (18/11; 25/11, /slot S3, lote P2), [[P2 - Direito Tributário#Moratória (arts. 152 a 155)]] (25/11, primeira vez) e [[P2 - Direito Tributário#Lançamento]] (18/11) · **Caderno:** [[ERRO DIREITO TRIBUTÁRIO]] (bloco `18/11`, 3 entradas; nenhuma em 25/11) · **Aula:** [[Claude - P2 - Direito Tributário]]
 
 > [!todo] Próxima sessão
-> **Abrir pelo erro do depósito integral** (P4): se o processo é extinto sem mérito, o depósito **converte-se em renda**, não é devolvido; na via administrativa, ele só evita juros. Voltar com outro ângulo, junto com a fiança (Tema 378: não se equipara) e o depósito prévio para recorrer (SV 21). Os dois erros de **marco temporal** da P3 (critério jurídico novo só para fato gerador posterior; pagamento parcial conta do fato gerador) voltaram certos na P4. A fila os traz de novo em 19/11, e o de critério jurídico ainda sem marca de certeza. Confirmar o chute certo do **§ 3º do art. 142** (as multas só ficam afastadas se a suspensão precede o procedimento de ofício). Ainda sem item: as **percentagens da dosimetria** (art. 142, §§ 5º a 10, e o teto do art. 113-A), que pedem a fonte, e o rol completo do art. 149. No `### Lançamento`, subir para o intermediário nos pontos de caderno já usados (C09:Q16, C01 Revisão:Q11, C06:Q10).
+> **25/11 (S3):** os três erros antigos voltaram certos em ângulo novo (depósito sem mérito → conversão em renda; pagamento parcial → decadência do fato gerador; parcelamento não exclui juros e multas), e a avançada do lançamento preventivo com depósito (multa afastada só se a suspensão precede o procedimento de ofício) saiu certa. Confirmar o **chute certo** do parcelamento de ofício (não interrompe a prescrição; a adesão interrompe). Ainda sem item: o **rol novo de 10 causas** do art. 151 (transação, mediação, arbitragem, seguro garantia e fiança aceitos), as percentagens da dosimetria (art. 142, §§ 5º a 10, e teto do art. 113-A), o rol completo do art. 149 e a moratória geral × individual.
 
-> [!info]- Desempenho (18/11, /slot S3)
-> **Lançamento e vizinhos: 17 de 19**: P3 7/9 (erros: critério jurídico × data do lançamento; pagamento parcial × art. 173, I) e P4 10/10. **Suspensão: 1 de 2** (parcelamento certo na combinada; depósito sem mérito errado na P4). Padrão: **marco temporal trocado** (2 erros na P3, os dois corrigidos na P4) e **consequência do depósito** (1). Nenhuma ilusão de saber; 1 chute certo (§ 3º do art. 142). A Súmula 436, dominada, voltou certa na avançada combinada com a 360. Slot inteiro: P3 23/25 e P4 19/20, total de 42 de 45.
+> [!info]- Desempenho (25/11, /slot S3, lote P2)
+> **Direito Tributário: 15 de 15** na parte de crédito e municipais da P2 (LC 236 3/3 com uma avançada, suspensão e art. 151 4/4, moratória 1/1; IPTU, ISS e ITBI 8/8 com uma avançada ISS × IBS). Certeza 4 de 4, 1 chute certo. Slot S3 inteiro: **23 de 25**.
 
 ## Legislação Tributária Estadual do RS (ICMS: diferimento, Lei 8.820/89, arts. 25 a 32)
 

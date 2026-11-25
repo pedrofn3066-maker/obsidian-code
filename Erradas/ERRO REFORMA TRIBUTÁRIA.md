@@ -48,7 +48,7 @@ tags:
 
 ### 25/11
 
-> [!calendar]- 📅 25/11/2026 (2 dúvidas · clique para expandir)
+> [!calendar]- 📅 25/11/2026 (7 dúvidas · clique para expandir)
 > > [!question]- 25/11 15:40 · Reforma Tributária · Treino de IBS: regimes específicos (art. 156-A, § 6º) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — o regime das cooperativas é optativo, não obrigatório
 > > Nos regimes específicos do IBS, a lei complementar pode
 > >
@@ -106,6 +106,120 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Reforma Tributária#Fundeb e IBS (CF art. 212-A, II)]]
 > > > **Fonte:** `MATERIAS/P2 - Reforma Tributária.md:949` e `:954-958` · CF, art. 212-A, II (EC 132/2023, PDF pp. 36-37)
+>
+> > [!question]- 25/11 20:34 · Reforma Tributária · Treino de organização em blocos pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — IS fica com a Administração do IBS/CBS
+> > Na divisão da reforma em blocos de estudo, o Imposto Seletivo da LC 214 fica no mesmo bloco de:
+> >
+> > (A) regimes aduaneiros especiais e ZPE
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">regra-matriz de incidência do IBS e da CBS</mark>
+> > (C) cashback e Cesta Básica Nacional
+> > (D) <mark style="background:#affad1">administração do IBS e da CBS</mark>
+> > (E) avaliação quinquenal e compras governamentais
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O ==Imposto Seletivo== da LC 214 é estudado junto da ==Administração do IBS e da CBS== (Bloco 5). A regra-matriz (B) é só do IBS e da CBS, no Bloco 2. Foi chute: a tabela de blocos ainda não está fixada.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#📚Os Blocos são:]]
+> > > **Fonte:** P2 - Reforma Tributária.md:60
+>
+> > [!question]- 25/11 20:34 · Reforma Tributária · Treino de importação de bens materiais pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — base inclui II e IS; exclui IPI, ICMS e ISS
+> > Na importação de bens materiais, não compõe a base de cálculo do IBS e da CBS:
+> >
+> > (A) <mark style="background:#affad1">o ICMS</mark>
+> > (B) o Imposto de Importação
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">o Imposto Seletivo</mark>
+> > (D) o AFRMM
+> > (E) os direitos antidumping
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A base do IBS e da CBS na importação é o ==valor aduaneiro acrescido== dos tributos e direitos devidos até a liberação: II, ==Imposto Seletivo==, Siscomex, AFRMM, Cide-Combustíveis, antidumping, compensatórios e salvaguardas. Ficam de fora só os tributos que a reforma extingue: <span class="g-cond">IPI, ICMS e ISS</span>. O IS (C) entra na base, como no art. 153, § 6º, IV, que o põe na base do IBS e da CBS.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC já usou a exclusão do II e do IS como distrator (SEFAZ-GO Q56).
+> >
+> > > [!tip] 💡 Macete
+> > > Entra quem continua existindo (II, IS); sai quem a reforma extingue (IPI, ICMS, ISS).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Importação de bens materiais (arts. 65 a 78)]]
+> > > **Fonte:** P2 - Reforma Tributária.md:1743 (LC 214, art. 69, § 2º)
+>
+> > [!question]- 25/11 20:34 · Reforma Tributária · Treino de Comitê Gestor e Judiciário pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — conflitos com o Comitê Gestor vão ao STJ
+> > Conflitos entre entes federativos, ou entre eles e o Comitê Gestor do IBS, sobre o IBS e a CBS são julgados originariamente:
+> >
+> > (A) pelo STF
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">pelo próprio Comitê Gestor, em instância única</mark>
+> > (C) <mark style="background:#affad1">pelo STJ</mark>
+> > (D) pelo Senado Federal
+> > (E) pelo TRF da região do ente
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O Comitê Gestor é ==parte== desses conflitos, não juiz deles: a EC 132 deu ao <span class="g-comp">STJ</span>, ==originariamente==, o julgamento dos conflitos entre entes, ou entre eles e o Comitê Gestor, sobre o IBS e a CBS. O Comitê uniformiza a interpretação e julga o contencioso administrativo do contribuinte, que é outra coisa.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar o foro judicial (STJ) pelo papel administrativo do Comitê Gestor.
+> >
+> > > [!quote]- 📜 Texto literal — CF, art. 105, I, j (EC 132/2023)
+> > > Art. 105. Compete ao Superior Tribunal de Justiça: I - processar e julgar, originariamente: [...] j) os conflitos entre entes federativos, ou entre estes e o Comitê Gestor do Imposto sobre Bens e Serviços, relacionados aos tributos previstos nos arts. 156-A e 195, V;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Arts. 43 (§ 4º), 50 e 105, I, j (CF, EC 132)]]
+> > > **Fonte:** P2 - Reforma Tributária.md:866 (CF, art. 105, I, j, EC 132)
+>
+> > [!question]- 25/11 20:34 · Reforma Tributária · Treino de organização em blocos pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — importação e exportação ficam no Bloco 4, não no dos regimes aduaneiros
+> > As importações e exportações do IBS e da CBS ficam no mesmo bloco de:
+> >
+> > (A) <mark style="background:#affad1">operacionalização, cashback e Cesta Básica Nacional</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">regimes aduaneiros especiais, ZPE e ZFM</mark>
+> > (C) modalidades de extinção e não cumulatividade
+> > (D) regime de transição do ICMS
+> > (E) devolução ao turista estrangeiro
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > As regras gerais de ==importação e exportação== (arts. 63 a 83) estão no Bloco 4, junto de ==operacionalização, cashback e Cesta Básica Nacional==. Os ==regimes aduaneiros especiais==, a ZPE e a ZFM (B) são outro bloco (7): são exceções às regras gerais, não as regras gerais.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#📚Os Blocos são:]]
+> > > **Fonte:** P2 - Reforma Tributária.md:59 e 62
+>
+> > [!question]- 25/11 20:34 · Reforma Tributária · Treino de princípios do STN pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — atenuar efeitos regressivos (ilusão de saber)
+> > Sobre os princípios do Sistema Tributário Nacional incluídos pela EC 132, assinale a correta:
+> >
+> > (A) o rol inclui a neutralidade
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">as alterações na legislação buscarão atenuar efeitos progressivos</mark>
+> > (C) o rol inclui a justiça fiscal e a eficiência tributária
+> > (D) <mark style="background:#affad1">a cooperação e a defesa do meio ambiente estão entre esses princípios</mark>
+> > (E) as alterações na legislação devem priorizar a tributação da renda e do patrimônio em detrimento do consumo
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Ilusão de saber: você marcou com certeza. Tributo ==regressivo== pesa mais, proporcionalmente, sobre quem ganha menos (é o caso do consumo). Por isso a CF manda ==atenuar os efeitos regressivos==: atenuar a progressividade seria o contrário de justiça tributária. Trocar <span class="g-cond">regressivos</span> por "progressivos" é a pegadinha que a própria nota avisa. A certa (D) é o rol do § 3º: simplicidade, transparência, justiça tributária, ==cooperação e defesa do meio ambiente==.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Dispositivo | O que diz | Troca da banca |
+> > > | --- | --- | --- |
+> > > | § 3º | simplicidade, transparência, justiça tributária, cooperação, defesa do meio ambiente | neutralidade (é do IBS), justiça fiscal, eficiência |
+> > > | § 4º | atenuar efeitos regressivos | progressivos; priorizar renda e patrimônio |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A nota já avisa: a banca troca regressivos por progressivos.
+> >
+> > > [!tip] 💡 Macete
+> > > Regressivo = o pobre paga mais em proporção; a reforma quer reduzir isso.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Princípios gerais do Sistema Tributário e LC (arts. 145 e 146)]]
+> > > **Fonte:** P2 - Reforma Tributária.md:450 e 468 (CF, art. 145, §§ 3º e 4º)
 
 ### 23/11
 
