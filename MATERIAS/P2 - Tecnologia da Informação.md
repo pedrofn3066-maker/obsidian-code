@@ -1192,7 +1192,7 @@ Domínio de desempenho é um <mark>grupo de atividades relacionadas, críticas p
 | Categoria | Natureza | Exemplos |
 | --- | --- | --- |
 | **Prevenção** | custo da <mark>conformidade</mark>; evita defeitos | requisitos, planejamento e garantia da qualidade, treinamento |
-| **Avaliação** | custo da <mark>conformidade</mark>; mede e monitora | verificação, auditorias da qualidade, avaliação de fornecedores |
+| **Avaliação** | custo da <mark>conformidade</mark>; mede e monitora | <mark style="background:rgba(255,0,0,0.25)">verificação, auditorias da qualidade</mark>, avaliação de fornecedores |
 | **Falha interna** | custo da <mark>não conformidade</mark>; antes de o cliente receber | desperdício, sucata, retrabalho, análise de falhas |
 | **Falha externa** | custo da <mark>não conformidade</mark>; depois da entrega | devoluções, prejuízo à reputação |
 

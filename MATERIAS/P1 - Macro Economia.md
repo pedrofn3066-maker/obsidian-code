@@ -119,7 +119,7 @@ Versão simplificada: todo o capital como um só, remunerado com lucro. <mark>Y 
 
 **Poupança (p. 17).** Parte da renda não destinada ao consumo: <mark>S = Y − C</mark>.
 
-**Investimento (p. 17–18).** Em Contas Nacionais é o acréscimo do estoque físico de capital, não aplicação financeira: <mark>I = FBKF + ΔE</mark> (formação bruta de capital fixo + variação de estoques). Investimento líquido: IL = I − depreciação. ⚠️ Sem especificar, "investimento" e "produto" são BRUTOS.
+**Investimento (p. 17–18).** Em Contas Nacionais é o acréscimo do estoque físico de capital, não aplicação financeira: <mark>I = FBKF + ΔE</mark> (formação bruta de capital fixo + variação de estoques). Investimento líquido: IL = I − depreciação. ⚠️ Sem especificar, "investimento" e "produto" <mark style="background:rgba(255,0,0,0.25)">são BRUTOS</mark>.
 
 **Absorção interna (p. 18).** O que a sociedade absorve para consumir ou aumentar o estoque de capital: <mark>Ab = C + G + I</mark> = C + G + FBKF + ΔE = C total + I.
 

@@ -32,6 +32,41 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 26/11
+
+> [!calendar]- 📅 26/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 26/11 10:17 · Contabilidade Avançada e de Custos · Treino de dividendos adicionais e dividendo obrigatório pela /revisao (estilo FCC, item ilustrativo, sem lastro de prova) — adicional declarado depois do período não é contabilizado; estatuto omisso alterado: piso de 25%
+> > Sobre dividendos, na Lei 6.404/76 e no seu tratamento contábil, assinale a **correta**:
+> >
+> > (A) o dividendo adicional declarado depois do encerramento do período é registrado no passivo circulante na data do balanço.
+> > (B) o dividendo adicional declarado antes do encerramento vai direto para o passivo, antes da aprovação da assembleia.
+> > (C) <mark style="background:#affad1">se o estatuto é omisso e a assembleia o altera para regular a matéria, o dividendo obrigatório não pode ser inferior a 25% do lucro líquido ajustado.</mark>
+> > (D) com estatuto omisso, sem alteração, o dividendo obrigatório é de 25% do lucro líquido ajustado.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">o dividendo adicional declarado depois do período fica registrado no PL até a aprovação da assembleia.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O dividendo adicional segue a **data da declaração**: declarado **antes** do encerramento, fica no ==PL até a assembleia==; declarado **depois**, ==não é contabilizado==, só vai para a <span class="g-cond">nota explicativa</span>. **(E)** aplicou ao 'depois' a regra do 'antes'. A certa **(C)**: estatuto omisso que a assembleia altera tem piso de <span class="g-num">25%</span> do lucro ajustado; sem alteração, é a **metade** (por isso **(D)** erra).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Registro |
+> > > | --- | --- |
+> > > | adicional declarado antes do encerramento | PL (Dividendo Adicional Proposto) até a assembleia; depois, passivo |
+> > > | adicional declarado depois do encerramento | não contabiliza; só nota explicativa |
+> > > | estatuto omisso, sem alteração | metade do lucro ajustado |
+> > > | estatuto omisso alterado pela assembleia | não inferior a 25% do lucro ajustado |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (ilusão de saber em 24/11): o 'depois' puxa a regra do 'antes'.
+> >
+> > > [!tip] 💡 Macete
+> > > Depois do balanço, o balanço já fechou: não entra nele, só na nota.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Dividendos e Juros sobre Capital Próprio; e]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5808` e `:5801`, `:5853` · Lei 6.404/76, art. 202, § 2º
+
 ### 24/11
 
 > [!calendar]- 📅 24/11/2026 (10 dúvidas · clique para expandir)

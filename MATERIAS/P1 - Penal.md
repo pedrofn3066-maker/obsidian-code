@@ -1345,7 +1345,7 @@ A prescrição penal desdobra-se em prescrição da pretensão punitiva (PPP - a
 > V - em quatro anos, se o máximo da pena é igual a um ano ou, sendo superior, não excede a dois;
 > VI - em 3 (três) anos, se o máximo da pena é inferior a 1 (um) ano.
 > 
-> Art. 115 - São reduzidos de metade os prazos de prescrição quando o criminoso era, ao tempo do crime, menor de 21 (vinte e um) anos, ou, na data da sentença, maior de 70 (setenta) anos.
+> Art. 115 - <mark style="background:rgba(255,0,0,0.25)">São reduzidos de metade os prazos de prescrição</mark> quando o criminoso era, ao tempo do crime, menor de 21 (vinte e um) anos, ou, na data da sentença, maior de 70 (setenta) anos.
 > 
 > Art. 117 - O curso da prescrição interrompe-se:
 > I - pelo recebimento da denúncia ou da queixa;

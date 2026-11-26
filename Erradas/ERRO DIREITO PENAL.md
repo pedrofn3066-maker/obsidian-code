@@ -24,6 +24,36 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 26/11
+
+> [!calendar]- 📅 26/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 26/11 10:29 · Penal · Treino de redução etária da prescrição pela /revisao (estilo FCC, item ilustrativo, sem lastro de prova) — a redução de metade do art. 115 vale antes e depois do trânsito
+> > Tício, com 20 anos de idade ao tempo do fato, pratica crime cuja pena máxima cominada é de exatamente 12 anos, sem envolver violência sexual contra a mulher. Ainda não há sentença transitada em julgado. O prazo da prescrição da pretensão punitiva é de:
+> >
+> > (A) <mark style="background:#affad1">8 anos, porque a pena máxima de 12 anos se enquadra na faixa de 16 anos, que é reduzida de metade pela idade do agente.</mark>
+> > (B) 10 anos, porque a pena máxima de 12 anos se enquadra na faixa de 20 anos, que é reduzida de metade pela idade do agente.
+> > (C) 16 anos, porque a redução pela idade só se aplica a quem tem mais de 70 anos na data do fato.
+> > (D) 6 anos, porque o prazo de 12 anos é reduzido de metade pela idade do agente.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">16 anos, porque a redução etária só se aplica à prescrição da pretensão executória.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A redução etária corta pela metade ==os prazos de prescrição==, sem distinguir punitiva de executória: vale **antes e depois** do trânsito. Gatilhos: <span class="g-cond">menor de 21 ao tempo do crime</span> ou <span class="g-cond">maior de 70 na data da sentença</span>. Conta: pena máxima de 12 cabe na faixa 'mais de 8 até 12' = <span class="g-num">16</span> anos; metade = <span class="g-num">8</span>. **(E)** inventou a restrição à executória.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A faixa você acertou (16); o erro foi achar que a redução espera o trânsito em julgado.
+> >
+> > > [!tip] 💡 Macete
+> > > O art. 115 fala em 'prazos de prescrição', no plural e sem adjetivo: todos.
+> >
+> > > [!quote]- 📜 Texto literal — art. 115, CP
+> > > Art. 115 - São reduzidos de metade os prazos de prescrição quando o criminoso era, ao tempo do crime, menor de 21 (vinte e um) anos, ou, na data da sentença, maior de 70 (setenta) anos.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]]
+> > > **Fonte:** `MATERIAS/P1 - Penal.md:1301`, `:1310` e `:1348` · CP, arts. 109, II, e 115
+
 ### 24/11
 
 > [!calendar]- 📅 24/11/2026 (19 dúvidas · clique para expandir)

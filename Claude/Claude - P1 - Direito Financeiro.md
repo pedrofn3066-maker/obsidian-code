@@ -178,8 +178,8 @@ tags:
 > > **Onde está:** [[P1 - Direito Financeiro#A Atividade Financeira do Estado]] (`MATERIAS/P1 - Direito Financeiro.md:70-72`) · grifado em vermelho
 > > **Seus erros:** [[ERRO DIREITO FINANCEIRO#01/11]]
 
-[!question]- 01/11/2026 · P1 - Direito Financeiro · RREO: Poder Executivo, bimestral, até 30 dias (a periodicidade quadrimestral é do RGF)
-**Pergunta:** erro da `/absorver-caderno` (lote T16, chute): marquei que o RREO sai até 30 dias após cada quadrimestre.
+> [!question]- 01/11/2026 · P1 - Direito Financeiro · RREO: Poder Executivo, bimestral, até 30 dias (a periodicidade quadrimestral é do RGF)
+> **Pergunta:** erro da `/absorver-caderno` (lote T16, chute): marquei que o RREO sai até 30 dias após cada quadrimestre.
 >
 > **Explicação do Tutor:**
 > O ==RREO== é do ==Poder Executivo== e sai ==a cada bimestre==, até <span class="g-prazo">30 dias</span> depois dele. O ==quadrimestre== é a periodicidade do RGF, outro relatório.

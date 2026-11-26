@@ -16,6 +16,20 @@ tags:
 
 ### Novembro 2026
 
+> [!calendar]- 📅 26/11/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
+>   * **Assunto:** adicional declarado depois do período não é contabilizado; estatuto omisso alterado: piso de 25% (lote R3 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Macro Economia|P1 - Macro Economia]]
+>   * **Assunto:** investimento é FBKF + ΔE e, sem especificar, é bruto (lote R3 da /revisao).
+>   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Tecnologia da Informação|P2 - Tecnologia da Informação]]
+>   * **Assunto:** verificação e auditoria da qualidade são avaliação, custo da conformidade (lote R4 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Tecnologia da Informação (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Penal|P1 - Penal]]
+>   * **Assunto:** a redução de metade do art. 115 vale antes e depois do trânsito (lote R4 da /revisao).
+>   * **Ação:** Salvo em Claude - P1 - Penal (análise enxuta).
+
 > [!calendar]- 📅 25/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
 >   * **Assunto:** alteração cadastral vai ao órgão de trânsito, em 30 dias (lote P1 da /slot S2).
@@ -990,8 +1004,9 @@ tags:
 >   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
 >   * **Assunto:** CPC 02: conversão da controlada no exterior — capital social pela taxa histórica e lucros acumulados pela média (AAC = fechamento × histórica no capital; fechamento × média nos lucros); ponto de baixa evidência, sem PDF no cofre (rodada P5).
 >   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
-
 >   * **Assunto:** Impairment: marca com vida útil indefinida não se amortiza — o valor contábil vai inteiro para o teste de recuperabilidade e a perda é de R$ 500.000 (Q12 do /caderno C10 CTBGA).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** Intangível: controle é requisito da definição — "pode ou não estar sob controle" derruba a alternativa; e a baixa de incobrável coberta pela PECLD não gera despesa nova (item combinado do /caderno C10 CTBGA).
 >   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
 >   * **Assunto:** Documentos no trânsito (Lei 6.537/73, art. 11, II, "b"): o 5% incide só sobre as mercadorias descritas nos documentos não exibidos, com mínimo de 5 UPF-RS, e a exibição posterior não afasta a multa (P11 da /slot S3).
@@ -1002,9 +1017,6 @@ tags:
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
 >   * **Assunto:** Livros (entrada 5% mín. 5 × saída 10 UPF-RS × conluio 120% mín. 250), Simples declaração não anual (2,5% mín. 15 UPF-RS) e EFD não entregue (120 UPF-RS × 60 do Simples) (lote P29 da /aula).
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
-
->   * **Assunto:** Intangível: controle é requisito da definição — "pode ou não estar sob controle" derruba a alternativa; e a baixa de incobrável coberta pela PECLD não gera despesa nova (item combinado do /caderno C10 CTBGA).
->   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P1 - Auditoria|P1 - Auditoria]]
 >   * **Assunto:** Objetivo da auditoria (aumentar o grau de confiança) × objetivos gerais do auditor (segurança razoável + relatório, NBC TA 200 item 11): a banca embaralha os dois nos dois sentidos; lote P24 da /slot S5, 2 de 3.
 >   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
@@ -1033,8 +1045,8 @@ tags:
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
 >   * **Assunto:** Lei 13.036: exclusão do diferido vale para ME e EPP; só as taxas da Junta são da microempresa (aula L4).
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
-* **Assunto:** Divulgação de devedores (Lei 6.537/73, art. 13): exige crédito inscrito em Dívida Ativa, exceto parcelado; marquei crédito apenas vencido (aula 7).
-  * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** Divulgação de devedores (Lei 6.537/73, art. 13): exige crédito inscrito em Dívida Ativa, exceto parcelado; marquei crédito apenas vencido (aula 7).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P1 - Macro Economia|P1 - Macro Economia]]
 >   * **Assunto:** IS-LM: gasto público desloca a IS (não a LM), renda e juros sobem (lote CD1 da /caderno, 1 erro).
 >   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta, com quadro).
@@ -1065,7 +1077,6 @@ tags:
 > * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
 >   * **Assunto:** Ressarcimento: saldo credor corrigido pela Selic mensal mais 1% no mês do pagamento (P4 da /slot S5, chute).
 >   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
-
 > * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
 >   * **Assunto:** DMPL: reserva de lucros não altera o total do PL, só muda de conta (aula de DMPL, item 1, 5ª vez).
 >   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).

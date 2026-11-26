@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 26/11
+
+> [!question]- 26/11/2026 · P1 - Macro Economia · investimento é FBKF + ΔE e, sem especificar, é bruto (análise enxuta do lote R3 da /revisao)
+> **Explicação do Tutor:**
+> Investimento = ==FBKF + ΔE== (máquinas, construções e estoques; ação não entra). Sem especificar, é ==bruto==; líquido = bruto − depreciação, só se o enunciado disser.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Macro Economia#Conceitos e Identidades Macroeconômicos]] — `MATERIAS/P1 - Macro Economia.md:122`
+
 ### 25/11
 
 > [!question]- 25/11/2026 · P1 - Macro Economia · importação atenua o fluxo; exportação alimenta (análise enxuta do lote P3 da /slot S4)

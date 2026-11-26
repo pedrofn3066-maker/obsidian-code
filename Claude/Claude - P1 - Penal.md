@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 26/11
+
+> [!question]- 26/11/2026 · P1 - Penal · a redução de metade do art. 115 vale antes e depois do trânsito (análise enxuta do lote R4 da /revisao)
+> **Explicação do Tutor:**
+> Redução etária (art. 115): ==metade de qualquer prazo de prescrição==, punitiva ou executória. Gatilhos: menor de 21 ==ao tempo do crime== ou maior de 70 ==na data da sentença==. Exceção: crimes de violência sexual contra a mulher (Lei 15.160/2025).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]] — `MATERIAS/P1 - Penal.md:1301`, `:1310` e `:1348` · CP, arts. 109, II, e 115
+
 ### 24/11
 
 > [!question]- 24/11/2026 · P1 - Penal · funcionário público por equiparação (art. 327, § 1º) (análise enxuta do lote P1 da /slot S4)

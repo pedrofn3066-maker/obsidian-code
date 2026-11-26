@@ -8,6 +8,23 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 26/11
+
+> [!question]- 26/11/2026 · P2 - Contabilidade Avançada e de Custos · adicional declarado depois do período não é contabilizado; estatuto omisso alterado: piso de 25% (análise enxuta do lote R3 da /revisao)
+> **Explicação do Tutor:**
+> Dividendo adicional: a ==data da declaração== decide. Antes do encerramento: PL até a assembleia. Depois: ==não contabiliza==, só nota explicativa. Estatuto omisso: metade do lucro ajustado; se a assembleia alterar, piso de ==25%==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Registro |
+> > | --- | --- |
+> > | adicional declarado antes do encerramento | PL (Dividendo Adicional Proposto) até a assembleia; depois, passivo |
+> > | adicional declarado depois do encerramento | não contabiliza; só nota explicativa |
+> > | estatuto omisso, sem alteração | metade do lucro ajustado |
+> > | estatuto omisso alterado pela assembleia | não inferior a 25% do lucro ajustado |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#- Dividendos e Juros sobre Capital Próprio; e]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5808` e `:5801`, `:5853` · Lei 6.404/76, art. 202, § 2º
+
 ### 24/11
 
 > [!question]- 24/11/2026 · P2 - Contabilidade Avançada e de Custos · ORA reflexo aumenta ou reduz o investimento contra o PL; não é baixa como dividendo (reincidente) (análise enxuta do lote R3 da /revisao)

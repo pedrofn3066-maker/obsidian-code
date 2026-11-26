@@ -24,6 +24,33 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 26/11
+
+> [!calendar]- 📅 26/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 26/11 10:17 · Macro Economia · Treino de investimento nas Contas Nacionais pela /revisao (estilo FCC, item ilustrativo, sem lastro de prova) — investimento é FBKF + ΔE e, sem especificar, é bruto
+> > Em Contas Nacionais, uma economia registra no ano a compra de máquinas e a construção de fábricas, um aumento de estoques e a aquisição de ações pelas famílias. O investimento corresponde:
+> >
+> > (A) só à aquisição de ações, por ser aplicação da poupança.
+> > (B) à soma das três parcelas.
+> > (C) só às máquinas e construções, pois a variação de estoques não é investimento.
+> > (D) <mark style="background:#affad1">à formação bruta de capital fixo mais a variação de estoques, sem as ações; sem outra especificação, trata-se de investimento bruto.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">à formação bruta de capital fixo mais a variação de estoques, deduzida a depreciação, pois o investimento é líquido por padrão.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Investimento em Contas Nacionais é o acréscimo do **estoque físico de capital**: ==I = FBKF + ΔE==; ação é aplicação financeira e fica fora. **(E)** acertou a soma, mas trocou o padrão: sem especificar, investimento é <span class="g-cond">BRUTO</span>; o líquido (I − depreciação) só quando o enunciado pede.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente de 25/11: a alternativa certa na soma e errada no 'bruto/líquido'.
+> >
+> > > [!tip] 💡 Macete
+> > > Sem adjetivo, é bruto: o 'B' de FBKF já avisa.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Macro Economia#Conceitos e Identidades Macroeconômicos]]
+> > > **Fonte:** `MATERIAS/P1 - Macro Economia.md:122`
+
 ### 25/11
 
 > [!calendar]- 📅 25/11/2026 (3 dúvidas · clique para expandir)

@@ -20,6 +20,41 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 26/11
+
+> [!calendar]- 📅 26/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 26/11 10:29 · Tecnologia da Informação · Treino de custo da qualidade no PMBOK 7 pela /revisao (estilo FCC, item ilustrativo, sem lastro de prova) — verificação e auditoria da qualidade são avaliação, custo da conformidade
+> > O gerente de um projeto contabiliza os gastos com auditorias da qualidade e com a verificação das entregas antes de enviá-las ao cliente. No PMBOK 7, esses gastos são custos da qualidade de:
+> >
+> > (A) prevenção, classificados como custo da não conformidade.
+> > (B) falha interna, classificados como custo da não conformidade.
+> > (C) falha externa, classificados como custo da conformidade.
+> > (D) <mark style="background:#affad1">avaliação, classificados como custo da conformidade.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">prevenção, classificados como custo da conformidade, porque evitam defeitos.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O custo da qualidade tem dois lados: **conformidade** (gastar para dar certo) e **não conformidade** (pagar porque deu errado). Na conformidade, ==prevenção== **evita** o defeito (requisitos, planejamento, treinamento) e ==avaliação== **mede e monitora** (<span class="g-cond">verificação, auditorias da qualidade</span>, avaliação de fornecedores). **(E)** acertou o lado (conformidade), mas trocou a categoria: auditar e verificar não evita defeito, **detecta**.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Categoria | Lado | Verbo |
+> > > | --- | --- | --- |
+> > > | prevenção | conformidade | evitar (treinar, planejar) |
+> > > | avaliação | conformidade | medir (verificar, auditar) |
+> > > | falha interna | não conformidade | antes do cliente (retrabalho, sucata) |
+> > > | falha externa | não conformidade | depois da entrega (devolução, reputação) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC (CGM-SP 2025) também deu a avaliação como gabarito, trocando prevenção e falhas nos distratores.
+> >
+> > > [!tip] 💡 Macete
+> > > Auditor não conserta nem previne: auditor **avalia**.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#Os 8 domínios de desempenho]]
+> > > **Fonte:** `MATERIAS/P2 - Tecnologia da Informação.md:1194-1195` · PMBOK 7 (aula 12, p. 118-121)
+
 ### 20/11
 
 > [!calendar]- 📅 20/11/2026 (3 dúvidas · clique para expandir)

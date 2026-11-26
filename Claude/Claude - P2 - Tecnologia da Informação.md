@@ -8,6 +8,23 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 26/11
+
+> [!question]- 26/11/2026 · P2 - Tecnologia da Informação · verificação e auditoria da qualidade são avaliação, custo da conformidade (análise enxuta do lote R4 da /revisao)
+> **Explicação do Tutor:**
+> Custo da qualidade: ==conformidade== = prevenção (evitar) + ==avaliação== (medir: verificação, auditoria). Não conformidade = falha interna (antes do cliente) + falha externa (depois). Auditoria é avaliação, não prevenção.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Categoria | Lado | Verbo |
+> > | --- | --- | --- |
+> > | prevenção | conformidade | evitar (treinar, planejar) |
+> > | avaliação | conformidade | medir (verificar, auditar) |
+> > | falha interna | não conformidade | antes do cliente (retrabalho, sucata) |
+> > | falha externa | não conformidade | depois da entrega (devolução, reputação) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Tecnologia da Informação#Os 8 domínios de desempenho]] — `MATERIAS/P2 - Tecnologia da Informação.md:1194-1195` · PMBOK 7 (aula 12, p. 118-121)
+
 ### 20/11
 
 > [!question]- 20/11/2026 · P2 - Tecnologia da Informação · probabilidade × impacto de cenários = perfil de risco (análise enxuta do lote P5 da /slot S5)
