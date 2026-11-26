@@ -42,6 +42,250 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 26/11
+
+> [!calendar]- 📅 26/11/2026 (9 dúvidas · clique para expandir)
+> > [!question]- 26/11 12:12 · LTE (RS) · Treino de IPVA: jurisprudência pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — imunidade subjetiva só como contribuinte de direito
+> > Para o STF (repercussão geral), a imunidade tributária subjetiva:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">alcança o beneficiário também como contribuinte de fato, quando ele suporta o ônus econômico.</mark>
+> > (B) <mark style="background:#affad1">aplica-se ao beneficiário na posição de contribuinte de direito, mas não na de simples contribuinte de fato.</mark>
+> > (C) depende da repercussão econômica do tributo para ser reconhecida.
+> > (D) só se aplica aos impostos indiretos.
+> > (E) alcança o vendedor que repassa o tributo no preço cobrado do ente imune.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A imunidade subjetiva protege o ente imune quando **ele** é o sujeito passivo da lei (==contribuinte de direito==). Quando só compra e paga o tributo embutido no preço (==contribuinte de fato==), não há imunidade: a <span class="g-cond">repercussão econômica é irrelevante</span>. **(A)** dá a imunidade justamente ao contribuinte de fato.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Suporta o ônus econômico" soa justo, mas é o critério que o STF rejeitou.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- IPVA: jurisprudência e EC 132 (herdada da antiga nota da Bahia)]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:10423` · STF, RE 608.872/MG (Info 855)
+>
+> > [!question]- 26/11 12:12 · LTE (RS) · Treino de IPVA: jurisprudência pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — credor fiduciário só responde após consolidar a propriedade
+> > O STF julgou inconstitucional atribuir ao **credor fiduciário**, como contribuinte ou responsável, o IPVA do veículo alienado fiduciariamente, ressalvada:
+> >
+> > (A) a hipótese de o credor ser instituição financeira.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">a existência de lei estadual específica que o declare responsável.</mark>
+> > (C) a falta de comunicação da alienação ao órgão de trânsito.
+> > (D) a hipótese de o devedor fiduciante ser contribuinte de fato.
+> > (E) <mark style="background:#affad1">a consolidação da propriedade plena em nome do credor, por inadimplemento do devedor.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Enquanto o banco é só credor fiduciário, ele ==não é dono de fato== do veículo: nem contribuinte nem responsável. Só passa a responder quando a ==propriedade plena se consolida== nele, por inadimplemento do devedor. **(B)** é exatamente o que o STF derrubou: a lei estadual (de MG) que o fazia responsável. A Lei gaúcha 8.115/85 ainda diz "supletivamente, ao credor fiduciário"; pergunta "segundo a lei" → supletivo; "segundo o STF" → inconstitucional, salvo consolidação.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Pergunta | Resposta |
+> > > | --- | --- |
+> > > | Lei 8.115/85 (texto) | fiduciante contribuinte; credor fiduciário supletivamente |
+> > > | STF, RE 1.355.870 (2025) | credor fiduciário não pode ser contribuinte nem responsável |
+> > > | Ressalva | consolidação da propriedade plena no credor |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A letra da lei do RS ainda prevê o credor supletivo; a FCC pode cobrar a lei ou a tese: leia o comando.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- IPVA: jurisprudência e EC 132 (herdada da antiga nota da Bahia)]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:10431` (STF, RE 1.355.870/MG, Info 1193) × `:9850` e `:9880` (Lei 8.115/85, art. 7º, I)
+>
+> > [!question]- 26/11 12:12 · LTE (RS) · Treino de diferimento pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — contribuinte eventual: não há diferimento algum
+> > Há saída interna de mercadoria do Apêndice II para destinatário inscrito no CGC/TE como **contribuinte eventual**. Nesse caso:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">ocorre o diferimento, mas sem transferir a responsabilidade ao destinatário.</mark>
+> > (B) ocorre o diferimento, e o destinatário responde pelo imposto.
+> > (C) ocorre diferimento parcial, com pagamento mínimo de 4%.
+> > (D) <mark style="background:#affad1">não ocorre o diferimento.</mark>
+> > (E) ocorre o diferimento só se a mercadoria for para microempresa.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Destinatário ==contribuinte eventual== (ou categoria geral com tratamento especial, ou não inscrito) <span class="g-cond">barra o diferimento por inteiro</span>: o remetente paga na saída. Não existe o meio-termo "ocorre, mas sem transferência". **(A)** mistura o regime das importações/operações internas do regulamento (sem transferência) com a lista do "não ocorrerá".
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência: o mesmo meio-termo "ocorre sem transferência" que a Agenda de 18/11 já apontava.
+> >
+> > > [!tip] 💡 Macete
+> > > Lista do "não ocorrerá" = tudo ou nada; "sem transferência" é outro regime, não uma saída intermediária.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Obrigação principal: diferimento]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:3129` e literal `:3183` (Lei 8.820/89, art. 31, § 2º, a, 2)
+>
+> > [!question]- 26/11 12:12 · LTE (RS) · Treino de combustíveis (LC 192) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — carvão mineral fora do rol do monofásico
+> > Nas operações com incidência única da LC 192/2022:
+> >
+> > (A) <mark style="background:#affad1">no território nacional, o fato gerador ocorre na saída do etanol anidro, do diesel e do GLP do estabelecimento produtor.</mark>
+> > (B) são contribuintes o produtor e o importador, excluídos os equiparados a produtor e os que produzem de forma residual.
+> > (C) com gasolina e diesel interestaduais entre contribuintes, o imposto é repartido entre origem e destino.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">na importação de carvão mineral, o fato gerador ocorre no desembaraço aduaneiro.</mark>
+> > (E) com gasolina e diesel interestaduais para não contribuinte, o imposto vai para o Estado de origem.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O desembaraço é mesmo o fato gerador na importação, mas só para os combustíveis do rol: ==gasolina e etanol anidro, diesel e biodiesel, GLP==. ==Carvão mineral== (e etanol hidratado) ==não está no rol==, então não há fato gerador monofásico. **(A)** está certa: saída do estabelecimento do produtor, no território nacional.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC acerta o marco (desembaraço) e erra o produto (carvão): confira o rol antes do momento.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:356` e `:365` (LC 192/2022, art. 2º) · `:431`-`:437` (art. 5º)
+>
+> > [!question]- 26/11 12:31 · LTE (RS) · Treino de diferimento pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — novo diferimento empurra a etapa posterior
+> > Nas operações do Apêndice II com diferimento, considera-se **etapa posterior**:
+> >
+> > (A) a entrada da mercadoria em estabelecimento industrial para industrialização.
+> > (B) <mark style="background:#affad1">a entrada da mercadoria no destinatário, quando ela vai para o ativo permanente ou para uso ou consumo.</mark>
+> > (C) a saída subsequente da mercadoria, salvo se for isenta ou não tributada.
+> > (D) a entrada da mercadoria para comercialização.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">a saída subsequente da mercadoria, ainda que com novo diferimento.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Etapa posterior é o ==momento em que o adiamento acaba== e o responsável paga. Regra: a saída seguinte, <span class="g-cond">ainda que isenta ou não tributada</span>, ==salvo se ocorrer novo diferimento== (aí o adiamento passa adiante). Também acaba quando a mercadoria ==sai da cadeia==: entrada para ativo permanente ou uso e consumo, entrada em microempresa, evento que impeça o fato gerador. **(E)** inverte a ressalva: com novo diferimento a etapa **não** ocorre.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Evento | Etapa posterior? |
+> > > | --- | --- |
+> > > | saída seguinte (mesmo isenta) | sim |
+> > > | saída seguinte com novo diferimento | não: adia de novo |
+> > > | entrada p/ comercializar ou industrializar | não: paga na saída |
+> > > | entrada p/ ativo ou uso e consumo | sim |
+> > > | entrada em microempresa | sim |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar "salvo se ocorrer novo diferimento" por "ainda que com novo diferimento"; ou "ainda que isenta" por "salvo se isenta".
+> >
+> > > [!tip] 💡 Macete
+> > > Pergunte: depois deste evento ainda vai haver uma saída onde cobrar? Se não, a conta fecha agora.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Obrigação principal: diferimento]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:3128` e literal `:3161` (Lei 8.820/89, art. 31, § 1º, a)
+>
+> > [!question]- 26/11 12:31 · LTE (RS) · Treino de IPVA: jurisprudência pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — filiação obrigatória para isenção é inconstitucional
+> > Sobre a isenção de IPVA de veículos de transporte escolar, assinale a **correta**.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">A lei estadual pode exigir filiação a cooperativa, porque a isenção é benefício facultativo.</mark>
+> > (B) A isenção do transporte escolar é imunidade e dispensa lei.
+> > (C) <mark style="background:#affad1">É inconstitucional exigir que os motoristas autônomos sejam filiados a sindicato ou cooperativa para ter a isenção.</mark>
+> > (D) Só lei complementar federal pode conceder isenção de IPVA.
+> > (E) A exigência de filiação vale se prevista em convênio do CONFAZ.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O Estado pode pôr condições à isenção, mas ==não pode condicioná-la à filiação== a sindicato ou cooperativa (STF, ADI 5.268). A filiação não é obrigação acessória de controle: é forçar o motorista a se associar, e a CF garante que ==ninguém será compelido a associar-se== (art. 5º, XX). Controle do beneficiário se faz por cadastro e documento, não por filiação. **(A)** usa o "benefício facultativo" para justificar a condição vedada.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Isenção é favor, então o Estado põe a condição que quiser": não pode pôr condição inconstitucional.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- IPVA: jurisprudência e EC 132 (herdada da antiga nota da Bahia)]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:10433` (ADI 5.268/MG, Info 1062) · `MATERIAS/P1 - Direito Constitucional.md:849` (CF, art. 5º, XX). A nota de LTE não traz o fundamento; a ponte com o art. 5º, XX é leitura minha.
+>
+> > [!question]- 26/11 12:31 · LTE (RS) · Treino de multas da EFD pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — não entregar EFD é fixo por período
+> > Um contribuinte da categoria geral deixa de entregar a EFD de 3 períodos de apuração. A multa total é de:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">1% das operações, não inferior a 120 UPF-RS.</mark>
+> > (B) <mark style="background:#affad1">120 UPF-RS por período, ou seja, 360 UPF-RS.</mark>
+> > (C) 60 UPF-RS por período, ou seja, 180 UPF-RS.
+> > (D) 120 UPF-RS, uma vez só.
+> > (E) 30 UPF-RS por guia, ou seja, 90 UPF-RS.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Na EFD a lei separa dois atos: ==não entregar== o arquivo é multa fixa de <span class="g-num">120 UPF-RS</span> <span class="g-cond">por período de apuração</span>; ==entregar com omissão ou erro== é <span class="g-num">1%</span> das operações, mín. 120 UPF-RS. Faz sentido: sem arquivo não há o que medir; com arquivo errado, mede-se o tamanho do erro. **(A)** é a multa da entrega com erro.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | EFD | Multa |
+> > > | --- | --- |
+> > > | não entregar | 120 UPF-RS por período |
+> > > | entregar com omissão/erro | 1% das operações, mín. 120 UPF-RS |
+> > > | Simples Nacional, declaração não anual não entregue | 60 UPF-RS por período |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O 120 aparece nas duas: fixo (não entrega) × mínimo (erro).
+> >
+> > > [!tip] 💡 Macete
+> > > Não entregou: fixo por período. Entregou errado: proporcional, com piso.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7890` e literal `:7996`/`:7998` (Lei 6.537/73, art. 11, IV, h, 1 e 2)
+>
+> > [!question]- 26/11 16:40 · LTE (RS) · Treino de diferimento pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — remessa entre estabelecimentos da mesma pessoa: diferimento sem transferência
+> > Uma empresa faz remessa interna de mercadoria entre dois estabelecimentos seus, ambos inscritos no CGC/TE, numa hipótese de diferimento que o RICMS prevê para esse tipo de remessa. Assinale a **correta**.
+> >
+> > (A) A responsabilidade pelo pagamento passa ao estabelecimento destinatário, como no Apêndice II.
+> > (B) Não há diferimento, porque remessa entre estabelecimentos da mesma pessoa é sempre tributada na saída.
+> > (C) O diferimento só ocorre se o destinatário for optante do Simples Nacional.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">Paga-se na saída, no mínimo, 4% do valor da operação.</mark>
+> > (E) <mark style="background:#affad1">O pagamento é diferido sem transferência da obrigação: o contribuinte continua o mesmo.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A remessa entre estabelecimentos da ==mesma pessoa== está no diferimento ==sem transferência== (Lei, art. 25; RICMS, Livro I, art. 53, I): o pagamento vai para a etapa posterior, mas o contribuinte é o mesmo. **(D)** traz o piso de <span class="g-num">4%</span>, que é do ==diferimento parcial== que o Executivo define para mercadorias de comercialização ou industrialização; não é regra desta remessa.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Regime | Responsável | Exemplo |
+> > > | --- | --- | --- |
+> > > | sem transferência (Lei 25; RICMS L. I, 53) | o próprio contribuinte | remessa entre estabelecimentos da mesma pessoa; importações |
+> > > | com transferência (Lei 31; RICMS L. III, 1º) | destinatário ou tomador | Apêndice II entre estabelecimentos do RS |
+> > > | parcial (Lei 31, § 8º) | paga parte na saída, piso 4% | comercialização ou industrialização, se o Executivo definir |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Contaminação: o 4% do parcial invadiu outro regime.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Obrigação principal: diferimento]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:3250` (RICMS, Livro I, art. 53, I) · `:3125` e literal `:3135` (Lei 8.820/89, art. 25) · 4%: `:3131`
+>
+> > [!question]- 26/11 17:59 · LTE (RS) · Treino de diferimento pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — ST afasta o diferimento
+> > Uma indústria gaúcha vende a outro contribuinte do RS, inscrito na categoria geral sem tratamento especial, com nota fiscal idônea, uma mercadoria do Apêndice II que também está sujeita à substituição tributária. Não há regra de diferimento parcial para essa operação. Nesse caso:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">ocorre o diferimento, e a responsabilidade passa ao destinatário.</mark>
+> > (B) ocorre o diferimento, sem transferência da obrigação.
+> > (C) ocorre o diferimento parcial, com piso de 4%.
+> > (D) o destinatário paga o imposto na saída que ele promover depois.
+> > (E) <mark style="background:#affad1">não ocorre o diferimento.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Mercadoria na ==substituição tributária== não entra no diferimento: o imposto já tem outro caminho de cobrança (o substituto antecipa), então o Estado não adia. A lista do "não ocorre" tem cinco portas: destinatário não inscrito; categoria geral <span class="g-cond">com tratamento especial</span> ou eventual; <span class="g-cond">sujeita à ST</span>; sem documento idôneo; e o caso do produtor. Você marcou A porque viu Apêndice II + destinatário regular + nota idônea e aplicou o art. 31; faltou checar a ST. A única saída para ST é o diferimento parcial autorizado pelo Executivo (§ 8º, II), e o enunciado disse que ele não existe ali.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Diferimento? |
+> > > | --- | --- |
+> > > | Apêndice II, destinatário categoria geral sem tratamento especial, nota idônea | sim, transfere ao destinatário |
+> > > | Mesma operação, mas mercadoria sujeita à ST | não ocorre |
+> > > | ST com diferimento parcial autorizado (§ 8º, II) | só o parcial |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC enche o caso de requisitos cumpridos (inscrito, nota idônea, Apêndice II) para esconder o único que derruba: a ST.
+> >
+> > > [!tip] 💡 Macete
+> > > Antes de aplicar o art. 31, passe o checklist do não ocorre: inscrito? tratamento especial/eventual? ST? nota idônea?
+> >
+> > > [!quote]- 📜 Texto literal — Lei 8.820/89, art. 31, § 2º, a, 3
+> > > Não ocorrerá o diferimento: a) nas saídas de mercadorias: 3 - submetidas ao regime de substituição tributária nos termos da Seção III, observado o disposto no inciso II do § 8º.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Obrigação principal: diferimento]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:3129 e :3185 (Lei 8.820/89, art. 31, § 2º, a, 3); :3239 (§ 8º, II)
+
 ### 25/11
 
 > [!calendar]- 📅 25/11/2026 (4 dúvidas · clique para expandir)

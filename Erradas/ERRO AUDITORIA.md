@@ -30,6 +30,30 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 26/11
+
+> [!calendar]- 📅 26/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 26/11 17:58 · Auditoria · Treino de Auditoria Interna pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — planejamento da auditoria interna: o operacional entra; saldo do balanço não
+> > Na NBC TI 01, não é fator a considerar no planejamento da auditoria interna:
+> >
+> > (A) o conhecimento da política e dos instrumentos de gestão de riscos da entidade.
+> > (B) o uso do trabalho de especialistas.
+> > (C) o resultado e as providências tomadas em trabalhos anteriores semelhantes.
+> > (D) <mark style="background:#affad1">o valor dos ativos e passivos apurados no balanço do exercício.</mark>
+> > (E) o conhecimento da missão e dos objetivos estratégicos da entidade.
+> >
+> > **Marquei:** 🟩 D (acerto com motivo errado) · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Acertei pelo motivo errado: descartei a D por "parecer operacional", mas o ==conhecimento detalhado das atividades operacionais== e dos sistemas contábil e de controles internos é fator expresso do planejamento (alínea b). O critério certo: os fatores tratam de ==conhecer a entidade, seus riscos e os procedimentos== (riscos, operações, controles, especialistas, trabalhos anteriores, missão); o valor dos saldos do balanço não está na lista.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "operacional" está dentro do planejamento, não fora: a FCC pode usar o termo na alternativa certa.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#Auditoria Interna;]]
+> > > **Fonte:** MATERIAS/P1 - Auditoria.md:119-129
+
 ### 19/11
 
 > [!calendar]- 📅 19/11/2026 (3 dúvidas · clique para expandir)

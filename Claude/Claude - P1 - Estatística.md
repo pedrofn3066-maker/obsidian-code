@@ -8,6 +8,16 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 26/11
+
+> [!question]- 26/11/2026 · P1 - Estatística · binomial: o fracasso vai elevado a n − k (análise enxuta do lote P3 da /slot S4)
+> **Explicação do Tutor:**
+> Binomial: ==C(n,k)·p^k·q^(n−k)==. Os expoentes somam n: k sucessos e n − k fracassos.
+> Erro de 26/11: elevei o q a 1 (9/32). Antes de marcar, some os expoentes.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Estatística#Variáveis Aleatórias Discretas: Esperança, Variância e Covariância]] — MATERIAS/P1 - Estatística.md:1040
+
 ### 22/11
 
 > [!question]- 22/11/2026 · P1 - Estatística · X − Y: subtrai médias, soma variâncias (análise enxuta do lote P3 da /slot S4)

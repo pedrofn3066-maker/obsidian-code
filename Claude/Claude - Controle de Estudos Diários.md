@@ -20,6 +20,22 @@ tags:
 > * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
 >   * **Assunto:** adicional declarado depois do período não é contabilizado; estatuto omisso alterado: piso de 25% (lote R3 da /revisao).
 >   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** diferença de conversão vai ao AAC no PL, não ao resultado (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** marcas e patentes são bens imateriais, não direitos (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** variação do investimento no exterior vai ao AAC, não ao resultado (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+>   * **Assunto:** funções são controlar e apurar o resultado; escriturar e demonstrar são técnicas (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** dividendos reduzem o PL mas nunca são despesa (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+>   * **Assunto:** alta do dólar aumenta a dívida em reais e gera despesa, não receita (lote 2 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** goodwill do exterior é ativo da controlada e sua variação cambial vai a ORA, não à DRE (lote 2 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+>   * **Assunto:** o AAC é a sobra do balanço convertido e vai ao PL, não ao resultado (lote 2 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P1 - Macro Economia|P1 - Macro Economia]]
 >   * **Assunto:** investimento é FBKF + ΔE e, sem especificar, é bruto (lote R3 da /revisao).
 >   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta).
@@ -29,6 +45,36 @@ tags:
 > * **Matéria:** [[Claude - P1 - Penal|P1 - Penal]]
 >   * **Assunto:** a redução de metade do art. 115 vale antes e depois do trânsito (lote R4 da /revisao).
 >   * **Ação:** Salvo em Claude - P1 - Penal (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** imunidade subjetiva só como contribuinte de direito (lote P2 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** credor fiduciário só responde após consolidar a propriedade (lote P2 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** contribuinte eventual: não há diferimento algum (lote P2 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** carvão mineral fora do rol do monofásico (lote P2 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** novo diferimento empurra a etapa posterior (lote P2 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** filiação obrigatória para isenção é inconstitucional (lote P2 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** não entregar EFD é fixo por período (lote P2 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** remessa entre estabelecimentos da mesma pessoa: diferimento sem transferência (lote 2 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** ST afasta o diferimento (lote 3 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Estatística|P1 - Estatística]]
+>   * **Assunto:** binomial: o fracasso vai elevado a n − k (lote P3 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Estatística (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Matemática Financeira|P2 - Matemática Financeira]]
+>   * **Assunto:** TMA < TIR dá VPL positivo (lote P3 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Matemática Financeira (análise enxuta, com quadro).
+>   * **Assunto:** excludentes: maior VPL, não maior TIR (lote P3 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Matemática Financeira (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Auditoria|P1 - Auditoria]]
+>   * **Assunto:** planejamento da auditoria interna: o operacional entra; saldo do balanço não (lote P4 da /slot S5).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta).
 
 > [!calendar]- 📅 25/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]

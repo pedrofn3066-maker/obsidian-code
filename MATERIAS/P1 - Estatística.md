@@ -1037,7 +1037,7 @@ Variável aleatória **discreta** assume valores **enumeráveis** (contagem: 0, 
 | Distribuição | Quando usar (palavra-chave do enunciado) | P(X=k) | E(X) | V(X) |
 | --- | --- | --- | --- | --- |
 | **Bernoulli** | um único ensaio, sucesso/fracasso | P(1)=p, P(0)=q | p | p·q |
-| **Binomial** | n ensaios **independentes**, **com reposição**, mesma probabilidade p | C(n,k)·pᵏ·q^(n-k) | n·p | n·p·q |
+| **Binomial** | n ensaios **independentes**, **com reposição**, mesma probabilidade p | C(n,k)·pᵏ·<mark style="background:rgba(255,0,0,0.25)">q^(n-k)</mark> | n·p | n·p·q |
 | **Geométrica** | nº de ensaios **até o 1º sucesso** | q^(k-1)·p | 1/p | q/p² |
 | **Hipergeométrica** | seleção **sem reposição** de população **finita** (N itens, S "sucessos") | [C(S,k)·C(N-S,n-k)] / C(N,n) | n·S/N | — |
 | **Poisson** | nº de eventos **num intervalo fixo** (tempo/espaço), taxa média λ conhecida, sem n definido | e^(-λ)·λᵏ/k! | λ | λ |

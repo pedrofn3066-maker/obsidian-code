@@ -8,6 +8,16 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 26/11
+
+> [!question]- 26/11/2026 · P1 - Auditoria · planejamento da auditoria interna: o operacional entra; saldo do balanço não (análise enxuta do lote P4 da /slot S5)
+> **Explicação do Tutor:**
+> Planejamento da auditoria interna (NBC TI 01): ==atividades operacionais e controles internos ENTRAM==, com gestão de riscos, especialistas, trabalhos anteriores e missão.
+> O que não entra: os valores do balanço. Em 26/11 acertei achando que "operacional" ficava fora.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#Auditoria Interna;]] — MATERIAS/P1 - Auditoria.md:119-129
+
 ### 19/11
 
 > [!question]- 19/11/2026 · P1 - Auditoria · terceiro grupo de usuários é só da administração FEDERAL com atribuição de fiscalização (análise enxuta do lote P5 da /slot S5)

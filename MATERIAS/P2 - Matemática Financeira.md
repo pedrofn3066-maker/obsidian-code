@@ -954,7 +954,7 @@ Como calcular a Taxa interna de retorno
 
 - Se TMA > TIR, então VPL < 0
 - Se TMA = TIR, então VPL = 0
-- Se TMA < TIR, então VPL > 0
+- Se TMA < TIR, então <mark style="background:rgba(255,0,0,0.25)">VPL &gt; 0</mark>
 
 > [!example] 📊 Figura: perfil VPL(i) × TIR × TMA e conflito entre projetos (Interseção de Fisher)
 > Figura ilustrativa (sem lastro). Mostra a curva decrescente do VPL em função da TMA e por que, em projetos mutuamente exclusivos abaixo da Taxa de Fisher, o projeto com menor TIR pode ter maior VPL.
@@ -962,7 +962,7 @@ Como calcular a Taxa interna de retorno
 
 > [!tip]- Foco FCC (SEFAZ-RS): desempate entre VPL e TIR em projetos mutuamente exclusivos
 > - **Projeto isolado (fluxo convencional):** VPL e TIR sempre dão a **mesma decisão** ($VPL > 0 \iff TIR > TMA$).
-> - **Projetos mutuamente exclusivos (só pode escolher um):** se houver conflito entre maior VPL e maior TIR (por escala diferente ou perfil temporal diferente, abaixo da **Taxa de Interseção de Fisher**), o critério teoricamente superior e cobrado como gabarito é o **VPL** (ou a **TIR incremental** aplicada ao fluxo diferencial $B - A$).
+> - **Projetos mutuamente exclusivos (só pode escolher um):** se houver conflito entre maior VPL e maior TIR (por escala diferente ou perfil temporal diferente, abaixo da **Taxa de Interseção de Fisher**), <mark style="background:rgba(255,0,0,0.25)">o critério teoricamente superior e cobrado como gabarito é o</mark> **VPL** (ou a **TIR incremental** aplicada ao fluxo diferencial $B - A$).
 
 <mark style="background:#b1ffff">1º Problema: multiplicidade de taxas</mark>
 

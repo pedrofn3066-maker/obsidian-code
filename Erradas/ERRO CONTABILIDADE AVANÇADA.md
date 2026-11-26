@@ -34,7 +34,7 @@ tags:
 
 ### 26/11
 
-> [!calendar]- 📅 26/11/2026 (1 dúvida · clique para expandir)
+> [!calendar]- 📅 26/11/2026 (9 dúvidas · clique para expandir)
 > > [!question]- 26/11 10:17 · Contabilidade Avançada e de Custos · Treino de dividendos adicionais e dividendo obrigatório pela /revisao (estilo FCC, item ilustrativo, sem lastro de prova) — adicional declarado depois do período não é contabilizado; estatuto omisso alterado: piso de 25%
 > > Sobre dividendos, na Lei 6.404/76 e no seu tratamento contábil, assinale a **correta**:
 > >
@@ -66,6 +66,218 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#- Dividendos e Juros sobre Capital Próprio; e]]
 > > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5808` e `:5801`, `:5853` · Lei 6.404/76, art. 202, § 2º
+>
+> > [!question]- 26/11 11:29 · Contabilidade Avançada · Treino de conversão de controlada no exterior (CPC 02) pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — diferença de conversão vai ao AAC no PL, não ao resultado
+> > Controlada no exterior: capital integralizado com US$ 1 = R$ 4,00; taxa média do período R$ 5,00; taxa de fechamento R$ 5,50. Na conversão do PL da controlada:
+> >
+> > (A) capital social e lucros acumulados vão pela taxa de fechamento
+> > (B) <mark style="background:#affad1">capital pela taxa de R$ 4,00, lucros pela média de R$ 5,00; a diferença até o fechamento vai ao ajuste acumulado de conversão</mark>
+> > (C) capital pela média e lucros pela histórica
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">capital pela histórica, com a diferença de conversão no resultado do exercício</mark>
+> > (E) tudo pela média, inclusive ativos e passivos
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > As taxas você acertou (capital pela histórica). O erro foi o destino da diferença: na conversão de operação no exterior a diferença ==não passa pelo resultado==; vai direto ao PL, no <span class="g-comp">Ajuste Acumulado de Conversão</span>. **(D)** manda a diferença para a DRE. A variação que vai ao resultado é a de **transação** em moeda estrangeira (dívida em US$, exportação a receber), não a de conversão de investida.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Diferença cambial vai para |
+> > > | --- | --- |
+> > > | Transação em moeda estrangeira (item monetário) | resultado |
+> > > | Conversão das DC de investida no exterior | PL, Ajuste Acumulado de Conversão |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar o destino da diferença de conversão: AAC no PL × resultado.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Ajustes de Conversão de Câmbio (CPC 02);]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5028-5032`
+>
+> > [!question]- 26/11 11:29 · Contabilidade Avançada · Treino de componentes patrimoniais pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — marcas e patentes são bens imateriais, não direitos
+> > Assinale a classificação **correta**:
+> >
+> > (A) tributos a recuperar: obrigação
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">marcas e patentes: direito</mark>
+> > (C) salários a pagar: direito
+> > (D) adiantamento a fornecedores: obrigação
+> > (E) <mark style="background:#affad1">clientes a prazo: direito</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > **Bem** é coisa útil e avaliável em dinheiro, material ou ==imaterial==: marcas, patentes e softwares são bens intangíveis. **Direito** é crédito a receber ou recuperar de terceiros (clientes a prazo, tributos a recuperar, adiantamentos). **(B)** confunde intangível com direito: a marca é da empresa, não um crédito contra alguém.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Elemento | Exemplo |
+> > > | --- | --- |
+> > > | Bem imaterial | marcas, patentes, softwares |
+> > > | Direito | clientes a prazo, tributos a recuperar, adiantamentos |
+> > > | Obrigação | fornecedores, salários e impostos a pagar |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Chamar intangível de direito.
+> >
+> > > [!tip] 💡 Macete
+> > > Direito tem devedor do outro lado; bem não tem.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#4. Componentes Patrimoniais e Equação Fundamental]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:126-128`
+>
+> > [!question]- 26/11 11:29 · Contabilidade Avançada · Treino de conversão de investida no exterior (CPC 02) pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — variação do investimento no exterior vai ao AAC, não ao resultado
+> > Sobre a conversão das demonstrações de investida no exterior, assinale a **incorreta**:
+> >
+> > (A) ativos e passivos são convertidos pela taxa de fechamento
+> > (B) <mark style="background:#affad1">a variação cambial do investimento no exterior é reconhecida no resultado do exercício da investidora</mark>
+> > (C) o capital social fica pela taxa histórica
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">a diferença de conversão vai ao ajuste acumulado de conversão, no PL</mark>
+> > (E) receitas e despesas usam a taxa da transação ou a média do período
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Mesmo erro da questão 4, no mesmo lote: o ajuste do investimento no exterior por variação cambial ==não transita pelo resultado==; vai ao PL, em Ajuste Acumulado de Conversão. Por isso **(D)** é correta e **(B)** é a incorreta. Você marcou como errada justamente a regra certa.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência no lote (Q4 e Q9): destino da diferença de conversão.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Ajustes de Conversão de Câmbio (CPC 02);]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5030-5032`
+>
+> > [!question]- 26/11 11:29 · Contabilidade Avançada · Treino de funções × técnicas contábeis pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — funções são controlar e apurar o resultado; escriturar e demonstrar são técnicas
+> > As funções administrativa e econômica da Contabilidade consistem, respectivamente, em:
+> >
+> > (A) apurar o lucro e controlar o patrimônio
+> > (B) auditar e analisar
+> > (C) <mark style="background:#affad1">controlar o patrimônio e apurar o resultado</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">escriturar e demonstrar</mark>
+> > (E) controlar o caixa e apurar tributos
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > São dois eixos diferentes: **funções** dizem *para que* a Contabilidade serve (==administrativa = controlar o patrimônio==; ==econômica = apurar o resultado==); **técnicas** dizem *como* ela opera (escriturar, demonstrar, auditar, analisar). **(D)** lista duas técnicas no lugar de funções. A (A) é a inversão clássica que a banca usa.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Eixo | Conteúdo |
+> > > | --- | --- |
+> > > | Objeto | patrimônio |
+> > > | Campo de aplicação | azienda |
+> > > | Funções | administrativa (controle) e econômica (resultado) |
+> > > | Técnicas | escrituração, demonstrações, auditoria, análise |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar função por técnica, ou inverter administrativa e econômica.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#5. As Quatro Técnicas Contábeis Fundamentais]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:189` (lupa) e `:172-177`
+>
+> > [!question]- 26/11 11:29 · Contabilidade Avançada · Treino de transações com sócios × resultado pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — dividendos reduzem o PL mas nunca são despesa
+> > Sobre variações do PL e o resultado do período, assinale a **correta**:
+> >
+> > (A) o ágio na emissão de ações é receita do exercício
+> > (B) <mark style="background:#affad1">os custos de transação na emissão de ações reduzem o PL, sem transitar pela DRE</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">os dividendos pagos são despesa da entidade</mark>
+> > (D) os custos de emissão de ações aumentam a reserva de capital
+> > (E) a recompra de ações para tesouraria é despesa
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Transação com sócio **não é resultado**: aporte (capital, ágio na emissão) aumenta o PL e ==nunca é receita==; distribuição (dividendos, devolução de capital, recompra) reduz o PL e ==nunca é despesa==. Dividendo é destinação do lucro, depois da DRE. **(C)** chama distribuição de despesa. A certa (B) segue a mesma lógica: o custo de emitir ações reduz o PL direto, sem DRE. A ← Componentes; B, D ← PL Total; C, E ← Componentes.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Dividendo como despesa: é distribuição de lucro, abaixo da DRE.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#4. Componentes Patrimoniais e Equação Fundamental]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:159-160` e `:6851`
+>
+> > [!question]- 26/11 16:46 · Contabilidade Avançada · Treino de variação cambial de passivo em moeda estrangeira pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — alta do dólar aumenta a dívida em reais e gera despesa, não receita
+> > Importação de máquina por US$ 80.000 a prazo, com US$ 1 = R$ 5,00; no encerramento, sem pagamento, US$ 1 = R$ 5,40. A obrigação e o efeito cambial são:
+> >
+> > (A) R$ 400.000, taxa do contrato, sem efeito cambial
+> > (B) <mark style="background:#affad1">R$ 432.000, despesa de variação cambial de R$ 32.000 no resultado</mark>
+> > (C) R$ 432.000, receita de variação cambial de R$ 32.000
+> > (D) R$ 432.000, R$ 32.000 no AAC do PL
+> > (E) R$ 416.000, taxa média, despesa de R$ 16.000
+> >
+> > **Marquei:** 🟩 B (acerto com motivo errado) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Você marcou **(B)**, que é a certa, mas pensou em receita por ser compra. O que decide não é compra × venda, e sim **o lado do balanço**: o fornecedor é ==passivo== em dólar; o dólar subiu, a dívida em reais aumentou (80.000 × 5,40 = R$ 432.000) e os R$ 32.000 a mais são <span class="g-comp">despesa de variação cambial</span>. A máquina fica pela taxa do dia da compra; quem é atualizado é o item monetário (a dívida).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Item em US$ | Dólar sobe | Dólar cai |
+> > > | --- | --- | --- |
+> > > | Passivo (fornecedor, empréstimo) | despesa | receita |
+> > > | Ativo (cliente no exterior) | receita | despesa |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Achar que compra gera receita cambial: quem decide é o lado (passivo ou ativo) e a direção do câmbio.
+> >
+> > > [!tip] 💡 Macete
+> > > Devo em dólar e o dólar subiu: perdi.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Variações Cambiais em Moeda Estrangeira (CPC 02)]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3100-3106`
+>
+> > [!question]- 26/11 16:46 · Contabilidade Avançada · Treino de goodwill de controlada no exterior (CPC 02) pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — goodwill do exterior é ativo da controlada e sua variação cambial vai a ORA, não à DRE
+> > Companhia com empréstimo em dólar e controlada no exterior adquirida com goodwill. Assinale a **incorreta**:
+> >
+> > (A) alteração da moeda funcional é prospectiva, pela taxa da data da alteração
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">o goodwill é ativo da controlada no exterior, na moeda funcional dela</mark>
+> > (C) a queda do dólar reduz a dívida em reais e gera receita financeira
+> > (D) receitas e despesas pela taxa média, inadequada se as taxas flutuarem demais
+> > (E) <mark style="background:#affad1">a variação cambial do goodwill, na conversão, vai à DRE consolidada</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > **(B)** é verdadeira: o goodwill e os ajustes a valor justo da aquisição são tratados como ==ativo da entidade no exterior==, expressos na moeda funcional dela e convertidos pela taxa de fechamento. A incorreta é **(E)**: como é conversão de investida, a variação vai a <span class="g-comp">outros resultados abrangentes (ORA)</span>, nunca à DRE. Origem: A, D ← Ajustes de Conversão; B, E ← Ágio de controlada no exterior; C ← Variações Cambiais.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Estranhar que o goodwill "pertence" à controlada e deixar passar a variação do goodwill na DRE.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Ajustes de Conversão de Câmbio (CPC 02);]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5043-5047`
+>
+> > [!question]- 26/11 16:46 · Contabilidade Avançada · Treino de cálculo do ajuste acumulado de conversão (CPC 02) pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — o AAC é a sobra do balanço convertido e vai ao PL, não ao resultado
+> > Controlada no exterior: ativo US$ 1.000 e passivo US$ 400 (fechamento R$ 5,50); capital US$ 500 (integralizado a R$ 4,00); lucros acumulados US$ 100 (média R$ 5,00). O Ajuste Acumulado de Conversão é de:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 800, no resultado do exercício</mark>
+> > (B) R$ 750, no PL
+> > (C) R$ 300, no PL
+> > (D) <mark style="background:#affad1">R$ 800, no PL</mark>
+> > (E) zero, pois o balanço convertido fecha sozinho
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O valor você acertou; errou o destino, pela terceira vez hoje (P1 Q4 e Q9). Conta: PL líquido ao fechamento = (1.000 − 400) × 5,50 = R$ 3.300. PL pelas taxas próprias = capital 500 × 4,00 + lucros 100 × 5,00 = R$ 2.500. Sobra = R$ 800 = AAC, que ==não transita pelo resultado==: vai ao PL.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Conta | US$ | Taxa | R$ |
+> > > | --- | --- | --- | --- |
+> > > | Ativo − passivo | 600 | 5,50 | 3.300 |
+> > > | Capital | 500 | 4,00 | 2.000 |
+> > > | Lucros acumulados | 100 | 5,00 | 500 |
+> > > | AAC (sobra) | — | — | 800 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Acertar a conta e mandar a sobra para a DRE.
+> >
+> > > [!tip] 💡 Macete
+> > > Conversão de investida: a sobra fica em casa (PL).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Ajustes de Conversão de Câmbio (CPC 02);]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5026-5032`
 
 ### 24/11
 

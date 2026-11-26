@@ -123,7 +123,7 @@ A Contabilidade é uma **Ciência Social** que possui objeto, finalidade, funç�
 #### 4. Componentes Patrimoniais e Equação Fundamental
 
 O patrimônio decompõe-se estruturalmente em elementos positivos (ativo) e negativos (passivo exigível):
-- **Bens:** coisas materiais (tangíveis, como estoques, móveis, veículos) ou imateriais (intangíveis, como marcas, patentes, softwares) úteis e avaliáveis em dinheiro.
+- **Bens:** coisas materiais (tangíveis, como estoques, móveis, veículos) ou imateriais (intangíveis, como <mark style="background:rgba(255,0,0,0.25)">marcas, patentes, softwares</mark>) úteis e avaliáveis em dinheiro.
   - *Classificação operacional dos bens:* de uso (imobilizado), de troca/venda (mercadorias/produtos), de renda (propriedades para investimento) e numerários (dinheiro em caixa e bancos).
 - **Direitos:** valores e créditos que a entidade tem a receber ou recuperar de terceiros (clientes a prazo, tributos a recuperar, adiantamentos).
 - **Obrigações:** dívidas e compromissos exigíveis assumidos perante terceiros (fornecedores, empréstimos bancários, salários e impostos a pagar).
@@ -157,7 +157,7 @@ O patrimônio decompõe-se estruturalmente em elementos positivos (ativo) e nega
 As modificações na riqueza própria (PL) da entidade originam-se de duas fontes estritamente distintas (NBC TG Estrutura Conceitual, itens 4.68 a 4.72):
 1. **Transações diretas com os sócios (proprietários):**
    - *Aportes de capital:* subscrição e integralização de capital social, ágio na emissão de ações. Aumentam o PL, mas <mark style="background:#fff88f">NUNCA constituem receita</mark> da entidade.
-   - *Distribuições aos sócios:* pagamento de dividendos, devolução de capital, recompra de ações em tesouraria. Reduzem o PL, mas <mark style="background:#fff88f">NUNCA constituem despesa</mark> da entidade.
+   - *Distribuições aos sócios:* <mark style="background:rgba(255,0,0,0.25)">pagamento de dividendos</mark>, devolução de capital, recompra de ações em tesouraria. Reduzem o PL, mas <mark style="background:#fff88f">NUNCA constituem despesa</mark> da entidade.
 2. **Resultado das operações no período (Rédito):**
    - É o confronto sistemático entre as **Receitas** (aumentos de ativos ou reduções de passivos que geram acréscimos no PL, que não sejam aportes dos proprietários) e as **Despesas** (reduções de ativos ou aumentos de passivos que geram decréscimos no PL, que não sejam distribuições aos proprietários) apuradas na DRE sob o regime de competência:
      $$\text{Rédito (Resultado Líquido)} = \text{Receitas do Período} - \text{Despesas do Período}$$
@@ -5029,7 +5029,7 @@ Uma entidade mantém atividades em moeda estrangeira de duas formas: **transaç�
 
 **Ajuste Acumulado de Conversão (AAC)** é a diferença originada entre a taxa de fechamento e a histórica na conversão do **capital social**, e entre a taxa de fechamento e a média na conversão dos **lucros acumulados**.
 
-⚠️ O ajuste de um investimento no exterior por variação cambial **não transita pelo resultado** — vai direto ao PL, em Ajuste Acumulado de Conversão.
+⚠️ O ajuste de um investimento no exterior por variação cambial **<mark style="background:rgba(255,0,0,0.25)">não transita pelo resultado</mark>** — vai direto ao PL, em Ajuste Acumulado de Conversão.
 
 -Resumo tec:
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/4747).  #tec/resumo 
@@ -5044,7 +5044,7 @@ O ágio (goodwill) apurado na aquisição de controlada/coligada no exterior é 
 
 Na conversão para o Balanço Patrimonial consolidado, usa-se a **taxa de câmbio de fechamento** (é item patrimonial).
 
-⚠️ **Pegadinha FCC:** a variação cambial resultante da conversão do ágio **não vai para a DRE** — é ganho/perda teórico, sem entrada de caixa. Vai para **Outros Resultados Abrangentes (ORA)**, dentro do PL, na conta *Ajuste Acumulado de Conversão*.
+⚠️ **Pegadinha FCC:** a variação cambial resultante da conversão do ágio **<mark style="background:rgba(255,0,0,0.25)">não vai para a DRE</mark>** — é ganho/perda teórico, sem entrada de caixa. Vai para **Outros Resultados Abrangentes (ORA)**, dentro do PL, na conta *Ajuste Acumulado de Conversão*.
 
 Combo de prova: (1) ativo da entidade no exterior — (2) moeda funcional de lá — (3) taxa de fechamento — (4) diferença cambial → ORA/PL, nunca DRE.
 

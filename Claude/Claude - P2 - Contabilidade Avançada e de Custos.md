@@ -25,6 +25,97 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Contabilidade Avançada e de Custos#- Dividendos e Juros sobre Capital Próprio; e]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5808` e `:5801`, `:5853` · Lei 6.404/76, art. 202, § 2º
 
+> [!question]- 26/11/2026 · P2 - Contabilidade Avançada e de Custos · diferença de conversão vai ao AAC no PL, não ao resultado (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Conversão de investida no exterior: capital à ==taxa histórica==, lucros à média, ativos e passivos ao fechamento; a sobra vai ao ==Ajuste Acumulado de Conversão (PL)==, nunca ao resultado. Resultado só recebe a variação de **transação** em moeda estrangeira.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Diferença cambial vai para |
+> > | --- | --- |
+> > | Transação em moeda estrangeira (item monetário) | resultado |
+> > | Conversão das DC de investida no exterior | PL, Ajuste Acumulado de Conversão |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#- Ajustes de Conversão de Câmbio (CPC 02);]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5028-5032`
+
+> [!question]- 26/11/2026 · P2 - Contabilidade Avançada e de Custos · marcas e patentes são bens imateriais, não direitos (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Bem = coisa (material ou ==imaterial==: marca, patente, software). Direito = crédito contra terceiro (==clientes, tributos a recuperar, adiantamentos==). Pergunta-chave: existe um devedor? Se não, é bem.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Elemento | Exemplo |
+> > | --- | --- |
+> > | Bem imaterial | marcas, patentes, softwares |
+> > | Direito | clientes a prazo, tributos a recuperar, adiantamentos |
+> > | Obrigação | fornecedores, salários e impostos a pagar |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#4. Componentes Patrimoniais e Equação Fundamental]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:126-128`
+
+> [!question]- 26/11/2026 · P2 - Contabilidade Avançada e de Custos · variação do investimento no exterior vai ao AAC, não ao resultado (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Conversão de investida no exterior: diferença vai ao ==AAC (PL)==. Resultado só com variação de ==transação== em moeda estrangeira.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#- Ajustes de Conversão de Câmbio (CPC 02);]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5030-5032`
+
+> [!question]- 26/11/2026 · P2 - Contabilidade Avançada e de Custos · funções são controlar e apurar o resultado; escriturar e demonstrar são técnicas (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Função = ==para quê== (controlar o patrimônio; apurar o resultado). Técnica = ==como== (escriturar, demonstrar, auditar, analisar). Administrativa ↔ controle; econômica ↔ lucro.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Eixo | Conteúdo |
+> > | --- | --- |
+> > | Objeto | patrimônio |
+> > | Campo de aplicação | azienda |
+> > | Funções | administrativa (controle) e econômica (resultado) |
+> > | Técnicas | escrituração, demonstrações, auditoria, análise |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#5. As Quatro Técnicas Contábeis Fundamentais]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:189` (lupa) e `:172-177`
+
+> [!question]- 26/11/2026 · P2 - Contabilidade Avançada e de Custos · dividendos reduzem o PL mas nunca são despesa (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Sócio não gera resultado: aporte ==nunca é receita==, distribuição (dividendos, recompra) ==nunca é despesa==. Custos de emissão de ações também vão direto ao PL.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#4. Componentes Patrimoniais e Equação Fundamental]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:159-160` e `:6851`
+
+> [!question]- 26/11/2026 · P2 - Contabilidade Avançada e de Custos · alta do dólar aumenta a dívida em reais e gera despesa, não receita (análise enxuta do lote 2 da /aula)
+> **Explicação do Tutor:**
+> Item monetário em moeda estrangeira vai à ==taxa de fechamento==. Passivo em US$ com alta do dólar = ==despesa==; com queda = receita. Ativo em US$ é o espelho.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Item em US$ | Dólar sobe | Dólar cai |
+> > | --- | --- | --- |
+> > | Passivo (fornecedor, empréstimo) | despesa | receita |
+> > | Ativo (cliente no exterior) | receita | despesa |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Variações Cambiais em Moeda Estrangeira (CPC 02)]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3100-3106`
+
+> [!question]- 26/11/2026 · P2 - Contabilidade Avançada e de Custos · goodwill do exterior é ativo da controlada e sua variação cambial vai a ORA, não à DRE (análise enxuta do lote 2 da /aula)
+> **Explicação do Tutor:**
+> Goodwill de aquisição no exterior = ==ativo da entidade no exterior==, na moeda funcional dela, convertido pelo fechamento; variação → ==ORA (PL)==, não DRE. Cobrado na FCC 2025 SEFAZ-SP Q53.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#- Ajustes de Conversão de Câmbio (CPC 02);]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5043-5047`
+
+> [!question]- 26/11/2026 · P2 - Contabilidade Avançada e de Custos · o AAC é a sobra do balanço convertido e vai ao PL, não ao resultado (análise enxuta do lote 2 da /aula)
+> **Explicação do Tutor:**
+> AAC = (ativo − passivo) × fechamento − (capital × histórica + lucros × média). Destino: ==PL, Ajuste Acumulado de Conversão==, nunca o resultado.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Conta | US$ | Taxa | R$ |
+> > | --- | --- | --- | --- |
+> > | Ativo − passivo | 600 | 5,50 | 3.300 |
+> > | Capital | 500 | 4,00 | 2.000 |
+> > | Lucros acumulados | 100 | 5,00 | 500 |
+> > | AAC (sobra) | — | — | 800 |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#- Ajustes de Conversão de Câmbio (CPC 02);]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5026-5032`
+
 ### 24/11
 
 > [!question]- 24/11/2026 · P2 - Contabilidade Avançada e de Custos · ORA reflexo aumenta ou reduz o investimento contra o PL; não é baixa como dividendo (reincidente) (análise enxuta do lote R3 da /revisao)

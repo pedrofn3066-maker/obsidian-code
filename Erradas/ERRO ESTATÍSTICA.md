@@ -26,6 +26,33 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 26/11
+
+> [!calendar]- 📅 26/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 26/11 17:23 · Estatística · Treino de Distribuições Discretas pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — binomial: o fracasso vai elevado a n − k
+> > A probabilidade de uma declaração ter erro é 1/4. Examinando 4 declarações de forma independente, a probabilidade de exatamente 2 terem erro é
+> >
+> > (A) <mark style="background:#affad1">27/128</mark>
+> > (B) 27/256
+> > (C) 9/256
+> > (D) 27/64
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">9/32</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Na binomial, cada caminho com k sucessos tem ==k sucessos e n − k fracassos==, e todos entram no produto. Aqui: C(4,2)·(1/4)²·(3/4)² = 6·(1/16)·(9/16) = 54/256 = 27/128. A marcada (9/32 = 6·1/16·3/4) elevou o fracasso a 1, em vez de <span class="g-num">n − k = 2</span>: só contou um dos dois fracassos.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > o distrator 9/32 é exatamente o resultado de esquecer um fracasso; 9/256 é esquecer o C(n,k).
+> >
+> > > [!tip] 💡 Macete
+> > > confira: o expoente do p e o do q somam n (2 + 2 = 4).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Estatística#Variáveis Aleatórias Discretas: Esperança, Variância e Covariância]]
+> > > **Fonte:** MATERIAS/P1 - Estatística.md:1040
+
 ### 22/11
 
 > [!calendar]- 📅 22/11/2026 (3 dúvidas · clique para expandir)

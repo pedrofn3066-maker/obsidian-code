@@ -8,6 +8,108 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 26/11
+
+> [!question]- 26/11/2026 · P2 - Legislação Tributária Estadual (RS) · imunidade subjetiva só como contribuinte de direito (análise enxuta do lote P2 da /slot S3)
+> **Explicação do Tutor:**
+> Imunidade subjetiva = quem é ==contribuinte de direito==. Ente imune comprando mercadoria (contribuinte de fato) paga o ICMS/IPI embutido; a ==repercussão econômica é irrelevante== (RE 608.872, repercussão geral).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- IPVA: jurisprudência e EC 132 (herdada da antiga nota da Bahia)]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:10423` · STF, RE 608.872/MG (Info 855)
+
+> [!question]- 26/11/2026 · P2 - Legislação Tributária Estadual (RS) · credor fiduciário só responde após consolidar a propriedade (análise enxuta do lote P2 da /slot S3)
+> **Explicação do Tutor:**
+> Credor fiduciário: o STF (RE 1.355.870, 2025) vedou fazê-lo contribuinte ou responsável pelo IPVA, ==salvo consolidação da propriedade plena== por inadimplemento. A Lei 8.115/85 (art. 7º, I) ainda diz ==supletivamente==: comando "segundo a lei" ≠ "segundo o STF".
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Pergunta | Resposta |
+> > | --- | --- |
+> > | Lei 8.115/85 (texto) | fiduciante contribuinte; credor fiduciário supletivamente |
+> > | STF, RE 1.355.870 (2025) | credor fiduciário não pode ser contribuinte nem responsável |
+> > | Ressalva | consolidação da propriedade plena no credor |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- IPVA: jurisprudência e EC 132 (herdada da antiga nota da Bahia)]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:10431` (STF, RE 1.355.870/MG, Info 1193) × `:9850` e `:9880` (Lei 8.115/85, art. 7º, I)
+
+> [!question]- 26/11/2026 · P2 - Legislação Tributária Estadual (RS) · contribuinte eventual: não há diferimento algum (análise enxuta do lote P2 da /slot S3)
+> **Explicação do Tutor:**
+> Destinatário ==eventual==, com ==tratamento especial== ou ==não inscrito==: o diferimento do Apêndice II ==não ocorre==, ponto. "Sem transferência" é o traço do outro regime (importação e operações internas do regulamento), nunca uma versão reduzida deste.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Obrigação principal: diferimento]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:3129` e literal `:3183` (Lei 8.820/89, art. 31, § 2º, a, 2)
+
+> [!question]- 26/11/2026 · P2 - Legislação Tributária Estadual (RS) · carvão mineral fora do rol do monofásico (análise enxuta do lote P2 da /slot S3)
+> **Explicação do Tutor:**
+> Rol fechado da LC 192: ==gasolina/etanol anidro, diesel/biodiesel, GLP==. Carvão mineral e etanol hidratado ficam fora. Alternativa com o marco certo e o produto errado é falsa.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:356` e `:365` (LC 192/2022, art. 2º) · `:431`-`:437` (art. 5º)
+
+> [!question]- 26/11/2026 · P2 - Legislação Tributária Estadual (RS) · novo diferimento empurra a etapa posterior (análise enxuta do lote P2 da /slot S3)
+> **Explicação do Tutor:**
+> Etapa posterior = onde o diferimento ==acaba==. Saída seguinte paga ==mesmo isenta==, ==salvo novo diferimento==. Mercadoria que sai da cadeia (==ativo, uso e consumo, microempresa==) paga na entrada.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Evento | Etapa posterior? |
+> > | --- | --- |
+> > | saída seguinte (mesmo isenta) | sim |
+> > | saída seguinte com novo diferimento | não: adia de novo |
+> > | entrada p/ comercializar ou industrializar | não: paga na saída |
+> > | entrada p/ ativo ou uso e consumo | sim |
+> > | entrada em microempresa | sim |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Obrigação principal: diferimento]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:3128` e literal `:3161` (Lei 8.820/89, art. 31, § 1º, a)
+
+> [!question]- 26/11/2026 · P2 - Legislação Tributária Estadual (RS) · filiação obrigatória para isenção é inconstitucional (análise enxuta do lote P2 da /slot S3)
+> **Explicação do Tutor:**
+> Isenção pode ter condições, mas ==não a filiação obrigatória== a sindicato ou cooperativa (ADI 5.268). Ponte: CF, art. 5º, XX, ==ninguém é compelido a associar-se==.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- IPVA: jurisprudência e EC 132 (herdada da antiga nota da Bahia)]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:10433` (ADI 5.268/MG, Info 1062) · `MATERIAS/P1 - Direito Constitucional.md:849` (CF, art. 5º, XX). A nota de LTE não traz o fundamento; a ponte com o art. 5º, XX é leitura minha.
+
+> [!question]- 26/11/2026 · P2 - Legislação Tributária Estadual (RS) · não entregar EFD é fixo por período (análise enxuta do lote P2 da /slot S3)
+> **Explicação do Tutor:**
+> EFD: ==não entregar = 120 UPF-RS por período==; ==informar errado = 1% das operações, mín. 120==. Sem arquivo não há base para percentual.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | EFD | Multa |
+> > | --- | --- |
+> > | não entregar | 120 UPF-RS por período |
+> > | entregar com omissão/erro | 1% das operações, mín. 120 UPF-RS |
+> > | Simples Nacional, declaração não anual não entregue | 60 UPF-RS por período |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7890` e literal `:7996`/`:7998` (Lei 6.537/73, art. 11, IV, h, 1 e 2)
+
+> [!question]- 26/11/2026 · P2 - Legislação Tributária Estadual (RS) · remessa entre estabelecimentos da mesma pessoa: diferimento sem transferência (análise enxuta do lote 2 da /aula)
+> **Explicação do Tutor:**
+> Mesma empresa mandando para si mesma: diferimento ==sem transferência== (não há outro sujeito a quem passar). O ==4%== só existe no ==diferimento parcial== definido pelo Executivo.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Regime | Responsável | Exemplo |
+> > | --- | --- | --- |
+> > | sem transferência (Lei 25; RICMS L. I, 53) | o próprio contribuinte | remessa entre estabelecimentos da mesma pessoa; importações |
+> > | com transferência (Lei 31; RICMS L. III, 1º) | destinatário ou tomador | Apêndice II entre estabelecimentos do RS |
+> > | parcial (Lei 31, § 8º) | paga parte na saída, piso 4% | comercialização ou industrialização, se o Executivo definir |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Obrigação principal: diferimento]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:3250` (RICMS, Livro I, art. 53, I) · `:3125` e literal `:3135` (Lei 8.820/89, art. 25) · 4%: `:3131`
+
+> [!question]- 26/11/2026 · P2 - Legislação Tributária Estadual (RS) · ST afasta o diferimento (análise enxuta do lote 3 da /aula)
+> **Explicação do Tutor:**
+> Diferimento do Apêndice II ==não ocorre== quando a mercadoria está na ==substituição tributária==, mesmo com destinatário inscrito e nota idônea. Exceção: diferimento parcial que o Executivo autorize para ST (§ 8º, II). Na prova, cheque a lista do "não ocorre" antes de concluir pela transferência ao destinatário.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Diferimento? |
+> > | --- | --- |
+> > | Apêndice II, destinatário categoria geral sem tratamento especial, nota idônea | sim, transfere ao destinatário |
+> > | Mesma operação, mas mercadoria sujeita à ST | não ocorre |
+> > | ST com diferimento parcial autorizado (§ 8º, II) | só o parcial |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Obrigação principal: diferimento]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:3129 e :3185 (Lei 8.820/89, art. 31, § 2º, a, 3); :3239 (§ 8º, II)
+
 ### 25/11
 
 > [!question]- 25/11/2026 · P2 - Legislação Tributária Estadual (RS) · alteração cadastral vai ao órgão de trânsito, em 30 dias (análise enxuta do lote P1 da /slot S2)
