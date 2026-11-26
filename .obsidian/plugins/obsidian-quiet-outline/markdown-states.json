@@ -1,9 +1,7 @@
 {
   "00 INÍCIO.md": {
-    "expandedKeys": [
-      "item-1-0"
-    ],
-    "scroll": 0
+    "expandedKeys": [],
+    "scroll": 6.09967845659164
   },
   "Painel/Fila de revisão por tópico.md": {
     "expandedKeys": [
@@ -198,22 +196,18 @@
   },
   "MATERIAS/P2 - Contabilidade Avançada e de Custos.md": {
     "expandedKeys": [
-      "item-1-313",
-      "item-2-236",
-      "item-1-235",
-      "item-3-250",
-      "item-2-144",
       "item-1-142",
-      "item-3-11",
-      "item-2-3",
-      "item-1-2",
-      "item-4-13",
-      "item-3-4",
-      "item-4-17",
-      "item-2-293",
-      "item-1-292"
+      "item-1-235",
+      "item-2-158",
+      "item-3-161",
+      "item-3-169",
+      "item-2-182",
+      "item-2-190",
+      "item-1-189",
+      "item-2-281",
+      "item-2-284"
     ],
-    "scroll": 7090.592592592592
+    "scroll": 3765.3977272727275
   },
   "SEFAZ RS/Meta Guruja.md": {
     "expandedKeys": [
@@ -290,7 +284,7 @@
       "item-1-0",
       "item-2-3"
     ],
-    "scroll": 0
+    "scroll": 177.00318133616116
   },
   "Claude/Claude.md": {
     "expandedKeys": []
@@ -300,7 +294,7 @@
       "item-1-0",
       "item-2-1"
     ],
-    "scroll": 36.39240133351293
+    "scroll": 0
   },
   "MATERIAS/P2 - CASP.md": {
     "expandedKeys": [
@@ -349,7 +343,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 158.82394323935057
+    "scroll": 0
   },
   "Questoes/Cadernos/Direito Financeiro/2026-10-26 C01 AFO (Ninja - FCC) - Guruja.md": {
     "expandedKeys": [
@@ -682,7 +676,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 1.603305785123967
+    "scroll": 28.968144044321328
   },
   "Detalhes/Questoes/Paineis/Mes por bloco.md": {
     "expandedKeys": []
@@ -806,5 +800,36 @@
       "item-2-7"
     ],
     "scroll": 27.382978723404257
+  },
+  "Claude/Claude - P1 - Macro Economia.md": {
+    "scroll": 11.69811320754717,
+    "expandedKeys": [
+      "item-2-1",
+      "item-1-0"
+    ]
+  },
+  "Claude/Claude - P1 - Micro e Finanças Públicas.md": {
+    "scroll": 10.075471698113208
+  },
+  "MATERIAS/P1 - Micro e Finanças Públicas.md": {
+    "scroll": 671.020202020202
+  },
+  "Claude/Claude - P2 - Finanças Públicas.md": {
+    "scroll": 3.7884615384615383
+  },
+  "MATERIAS/P1 - Macro Economia.md": {
+    "expandedKeys": [
+      "item-2-5",
+      "item-1-3"
+    ],
+    "scroll": 112.62751677852349
+  },
+  "2026-11-23.md": {
+    "expandedKeys": [],
+    "scroll": 0
+  },
+  "Questoes/Diario/2026-11-23 Reforma Tributária (aula).md": {
+    "expandedKeys": [],
+    "scroll": 0
   }
 }

@@ -1,7 +1,7 @@
 {
-  "theme": "moonstone",
   "cssTheme": "AnuPpuccin",
   "showRibbon": false,
+  "theme": "moonstone",
   "enabledCssSnippets": [
     "extended-colorschemes",
     "vault-colors",
