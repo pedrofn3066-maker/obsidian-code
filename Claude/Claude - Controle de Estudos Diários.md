@@ -75,6 +75,14 @@ tags:
 > * **Matéria:** [[Claude - P1 - Auditoria|P1 - Auditoria]]
 >   * **Assunto:** planejamento da auditoria interna: o operacional entra; saldo do balanço não (lote P4 da /slot S5).
 >   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta).
+>   * **Assunto:** EFD: um arquivo por estabelecimento, mesmo com contabilidade centralizada (lote P5 da /slot S5).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta).
+>   * **Assunto:** aumentar a confiança é objetivo da auditoria, não do auditor (lote P5 da /slot S5).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
+>   * **Assunto:** circunstâncias externas de negócio pesam no risco inerente (lote P5 da /slot S5).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
+>   * **Assunto:** conciliar demonstrações com os registros é substantivo, não analítico (lote P5 da /slot S5).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta).
 
 > [!calendar]- 📅 25/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]

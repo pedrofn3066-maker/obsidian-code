@@ -18,6 +18,54 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P1 - Auditoria#Auditoria Interna;]] — MATERIAS/P1 - Auditoria.md:119-129
 
+> [!question]- 26/11/2026 · P1 - Auditoria · EFD: um arquivo por estabelecimento, mesmo com contabilidade centralizada (análise enxuta do lote P5 da /slot S5)
+> **Explicação do Tutor:**
+> EFD-ICMS/IPI: ==um arquivo por estabelecimento==, mesmo com contabilidade ou apuração centralizada.
+> Exceção: mesma UF + Convênio/Protocolo/Ajuste com inscrição centralizada.
+> Reincidente: errei em 30/10 e de novo, por chute, em 26/11.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#2. AJUSTE SINIEF Nº 02/2009 — EFD]] — MATERIAS/P1 - Auditoria.md:1476 e :1481 (Ajuste SINIEF 02/2009, cl. 6ª)
+
+> [!question]- 26/11/2026 · P1 - Auditoria · aumentar a confiança é objetivo da auditoria, não do auditor (análise enxuta do lote P5 da /slot S5)
+> **Explicação do Tutor:**
+> ==Objetivo da auditoria==: aumentar a confiança dos usuários.
+> ==Objetivos gerais do auditor== (NBC TA 200, item 11): segurança razoável + relatório. Só esses dois.
+> Reincidente: troquei em 12/11 e em 26/11.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Plano | O que busca |
+> > | --- | --- |
+> > | Auditoria (atividade) | aumentar a confiança dos usuários nas demonstrações |
+> > | Auditor (objetivos gerais, item 11) | segurança razoável + relatório com base nas evidências |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#Normas Profissionais do Auditor Independente;]] — MATERIAS/P1 - Auditoria.md:59-61 (NBC TA 200 (R1), item 11)
+
+> [!question]- 26/11/2026 · P1 - Auditoria · circunstâncias externas de negócio pesam no risco inerente (análise enxuta do lote P5 da /slot S5)
+> **Explicação do Tutor:**
+> Classifique o risco pelo dono: ==inerente== (natureza da conta e ambiente, inclusive externo), ==controle== (controles da entidade), ==detecção== (procedimentos do auditor).
+> Circunstâncias externas de negócio → risco inerente. Errei em 26/11 marcando detecção.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Risco | De quem é | O que move |
+> > | --- | --- | --- |
+> > | Inerente | da conta e do ambiente da entidade | natureza da conta, estimativas, circunstâncias externas |
+> > | De controle | dos controles da entidade | falha do controle interno em prevenir ou detectar |
+> > | De detecção | do auditor | eficácia dos procedimentos dele |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#2. RISCO DE AUDITORIA]] — MATERIAS/P1 - Auditoria.md:247 e :221-230 (NBC TA 200/315)
+
+> [!question]- 26/11/2026 · P1 - Auditoria · conciliar demonstrações com os registros é substantivo, não analítico (análise enxuta do lote P5 da /slot S5)
+> **Explicação do Tutor:**
+> ==Conciliar demonstrações × registros== no encerramento = procedimento substantivo (teste de detalhe), não analítico.
+> Analítico compara valores entre si para achar o atípico; conciliar confere valor contra registro.
+> Reincidente crônico: voltei ao analítico em 26/11.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#- Testes e Procedimentos em Auditoria;]] — MATERIAS/P1 - Auditoria.md:304-306 (NBC TA 330, procedimentos de encerramento)
+
 ### 19/11
 
 > [!question]- 19/11/2026 · P1 - Auditoria · terceiro grupo de usuários é só da administração FEDERAL com atribuição de fiscalização (análise enxuta do lote P5 da /slot S5)

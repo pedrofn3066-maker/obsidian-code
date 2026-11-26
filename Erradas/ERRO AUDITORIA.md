@@ -32,7 +32,7 @@ tags:
 
 ### 26/11
 
-> [!calendar]- 📅 26/11/2026 (1 dúvida · clique para expandir)
+> [!calendar]- 📅 26/11/2026 (5 dúvidas · clique para expandir)
 > > [!question]- 26/11 17:58 · Auditoria · Treino de Auditoria Interna pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — planejamento da auditoria interna: o operacional entra; saldo do balanço não
 > > Na NBC TI 01, não é fator a considerar no planejamento da auditoria interna:
 > >
@@ -53,6 +53,112 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Auditoria#Auditoria Interna;]]
 > > > **Fonte:** MATERIAS/P1 - Auditoria.md:119-129
+>
+> > [!question]- 26/11 18:13 · Auditoria · Treino de Ajuste SINIEF 02/2009 (EFD) pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — EFD: um arquivo por estabelecimento, mesmo com contabilidade centralizada
+> > Um contribuinte tem três estabelecimentos no RS e faz a contabilidade de forma centralizada na matriz. Não há Convênio, Protocolo ou Ajuste que preveja inscrição centralizada. A EFD deve ser entregue
+> >
+> > (A) <mark style="background:#affad1">em arquivo individualizado por estabelecimento.</mark>
+> > (B) em arquivo único da matriz, porque a contabilidade é centralizada.
+> > (C) em arquivo único, se a apuração do ICMS for centralizada.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">em um arquivo por UF, que reúne todos os estabelecimentos.</mark>
+> > (E) apenas pelo estabelecimento de maior faturamento.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A EFD é ==individualizada por estabelecimento==, <span class="g-cond">ainda que</span> a apuração dos impostos ou a contabilidade sejam centralizadas. A exceção é estreita: estabelecimentos na mesma UF quando Convênio, Protocolo ou Ajuste prevê inscrição centralizada (ou Ato COTEPE e regime especial da UF). Sem isso, não existe "arquivo por UF": a marcada D inventou um agrupamento que o Ajuste não prevê.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > a FCC oferece a centralização (contábil ou da apuração) como motivo para arquivo único; não é.
+> >
+> > > [!tip] 💡 Macete
+> > > EFD segue a inscrição estadual: cada IE, um arquivo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#2. AJUSTE SINIEF Nº 02/2009 — EFD]]
+> > > **Fonte:** MATERIAS/P1 - Auditoria.md:1476 e :1481 (Ajuste SINIEF 02/2009, cl. 6ª)
+>
+> > [!question]- 26/11 18:13 · Auditoria · Treino de Normas Profissionais do Auditor Independente pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — aumentar a confiança é objetivo da auditoria, não do auditor
+> > "Aumentar o grau de confiança dos usuários nas demonstrações contábeis" é, na NBC TA 200,
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">um dos objetivos gerais do auditor independente.</mark>
+> > (B) a finalidade do relatório da auditoria interna.
+> > (C) <mark style="background:#affad1">o objetivo da auditoria em si, que não se confunde com os objetivos gerais do auditor.</mark>
+> > (D) responsabilidade primária da administração.
+> > (E) o mesmo que obter segurança absoluta.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > São dois planos: a ==auditoria== (a atividade) existe para aumentar a confiança dos usuários; o ==auditor== tem só dois objetivos gerais: (i) obter <span class="g-cond">segurança razoável</span> de que as demonstrações estão livres de distorção relevante e (ii) emitir o relatório com base nas evidências. A marcada pôs a finalidade da atividade na lista do profissional.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Plano | O que busca |
+> > > | --- | --- |
+> > > | Auditoria (atividade) | aumentar a confiança dos usuários nas demonstrações |
+> > > | Auditor (objetivos gerais, item 11) | segurança razoável + relatório com base nas evidências |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > reincidente: mesma troca de 12/11 (comparação).
+> >
+> > > [!tip] 💡 Macete
+> > > a confiança é do usuário (fim da auditoria); a segurança razoável é do auditor (meio).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#Normas Profissionais do Auditor Independente;]]
+> > > **Fonte:** MATERIAS/P1 - Auditoria.md:59-61 (NBC TA 200 (R1), item 11)
+>
+> > [!question]- 26/11 18:13 · Auditoria · Treino de Risco de Auditoria pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — circunstâncias externas de negócio pesam no risco inerente
+> > Circunstâncias externas que dão origem a riscos de negócio podem influenciar o risco
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">de detecção</mark>
+> > (B) de controle
+> > (C) <mark style="background:#affad1">inerente</mark>
+> > (D) de amostragem
+> > (E) de auditoria, mas não o de distorção relevante
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O ==risco inerente== é a suscetibilidade da afirmação à distorção **antes** de qualquer controle: vem da natureza da conta e do ambiente da entidade (cálculos complexos, estimativas incertas e circunstâncias <span class="g-cond">externas</span> de negócio, como mercado e regulação). O risco de detecção marcado é do **auditor**: depende só da eficácia dos procedimentos dele, e o ambiente externo da entidade não o move.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Risco | De quem é | O que move |
+> > > | --- | --- | --- |
+> > > | Inerente | da conta e do ambiente da entidade | natureza da conta, estimativas, circunstâncias externas |
+> > > | De controle | dos controles da entidade | falha do controle interno em prevenir ou detectar |
+> > > | De detecção | do auditor | eficácia dos procedimentos dele |
+> >
+> > > [!tip] 💡 Macete
+> > > pergunte "de quem é o risco?": entidade e mundo lá fora → inerente; controle da entidade → controle; auditor → detecção.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#2. RISCO DE AUDITORIA]]
+> > > **Fonte:** MATERIAS/P1 - Auditoria.md:247 e :221-230 (NBC TA 200/315)
+>
+> > [!question]- 26/11 18:13 · Auditoria · Treino de Testes e Procedimentos em Auditoria pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — conciliar demonstrações com os registros é substantivo, não analítico
+> > No encerramento, confrontar ou conciliar as informações das demonstrações contábeis com os registros que as suportam é
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">procedimento analítico</mark>
+> > (B) revisão analítica
+> > (C) circularização
+> > (D) <mark style="background:#affad1">procedimento substantivo obrigatório</mark>
+> > (E) teste de controle
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Conciliar é ==voltar de cada cifra das demonstrações à escrituração que a suporta e conferir se bate==: isso é teste de detalhe, um <span class="g-cond">procedimento substantivo</span> que a NBC TA 330 manda incluir no encerramento. O procedimento analítico olha o **comportamento** dos valores (índices, tendências) para achar o atípico; não confere valor contra registro.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > reincidente: marquei o analítico em 29/09, 06/10, 05/11 e 06/11, e de novo em 26/11.
+> >
+> > > [!tip] 💡 Macete
+> > > conferir número contra registro = detalhe (substantivo); comparar números entre si = analítico.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#- Testes e Procedimentos em Auditoria;]]
+> > > **Fonte:** MATERIAS/P1 - Auditoria.md:304-306 (NBC TA 330, procedimentos de encerramento)
 
 ### 19/11
 

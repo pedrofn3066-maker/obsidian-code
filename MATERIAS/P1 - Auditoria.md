@@ -244,7 +244,7 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 > **Como cobrou:** conceito — a certa é a (C): estimativas e incentivos elevam o risco inerente, a falha de revisão eleva o risco de controle e o auditor reduz o risco de detecção
 > **Lastro:** PDF p. 13 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q42]]
 
-⚠️ Circunstâncias **EXTERNAS** que dão origem a riscos de negócios podem influenciar o **risco** **INERENTE**.
+⚠️ Circunstâncias **EXTERNAS** que dão origem a riscos de negócios podem influenciar o **risco** **<mark style="background:rgba(255,0,0,0.25)">INERENTE</mark>**.
 
 - ⬆️ **Riscos de distorção relevante** ⬇️ **Risco de detecção** _(as evidências devem ser mais persuasivas)_
 - A avaliação dos riscos é antes uma questão de **JULGAMENTO PROFISSIONAL** que uma questão passível de mensuração precisa.
@@ -1473,7 +1473,7 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
     - **A:** Registros **mais detalhados**. _(é também o perfil **residual**!)_
     - **B:** Informações de forma **sintética**.
     - **C:** mais sintético que o B.
-- O contribuinte que possuir **mais de um estabelecimento** deverá prestar as informações relativas à EFD em arquivo digital **<mark style="background:rgba(255,0,0,0.25)">individualizado por estabelecimento</mark>**, **ainda que** a **apuração** dos impostos ou a escrituração contábil seja efetuada de forma **centralizada**.
+- O contribuinte que possuir **mais de um estabelecimento** deverá prestar as informações relativas à EFD em arquivo digital **<mark style="background:rgba(255,0,0,0.25)">individualizado por estabelecimento</mark>**, **<mark style="background:rgba(255,0,0,0.25)">ainda que</mark>** a **apuração** dos impostos ou a escrituração contábil seja efetuada de forma **centralizada**.
     
     ⚠️ _**Convênio, Protocolo, Ajuste ou até mesmo a Administração Tributária das UFs podem criar exceções!**_
 

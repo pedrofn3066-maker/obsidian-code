@@ -251,6 +251,9 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 
 - [x] status [dom:: 2.5] [peso:: 3] [prova:: 3] ✅ 2026-10-29
 
+> [!example]- 🗺️ Mapa mental: LC 192
+> ![[Mapa de erros - LTE, slot S3 e diferimento (26-11).excalidraw#^frame=fr40273c07d2|700]]
+
 > [!info] Fonte e data do texto
 > **Constituição Federal, art. 155, § 2º** e **Lei Complementar nº 192, de 11/03/2022**, ambas no texto do Planalto (`planalto.gov.br`), conferido em **27/10/2026**. O § 2º da CF foi extraído da página da Constituição **sem o texto riscado** (redações antigas dos incisos VII, VIII, IX, "a" e X, "a"), e a conferência foi por hash do texto vigente (36 parágrafos). Na LC 192 as redações da **LC 227/2026** (art. 2º, I e II; §§ 1º a 3º) são as vigentes no Planalto; os §§ 4º e 5º do art. 6º foram revogados pela **LC 201/2023**. O Planalto marca na CF "Vide EC 132/2023" e na LC 192 "Vide ADIN 7181", "Vide ADI 7191" e "Vide LC 214/2025 (Produção de efeitos)": **não li o conteúdo dessas remissões**; confirme antes de tratar o regime de combustíveis ou a transição da EC 132 como definitivos. Esta seção nasceu por decisão do Pedro de reunir aqui o ICMS na Constituição e as leis complementares nacionais; na nota da Bahia a LC 192 fica com o heading vazio.
 
@@ -3118,6 +3121,9 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 ## - Obrigação principal: diferimento
 
 - [ ] status [dom:: 0] [peso:: 3]
+
+> [!example]- 🗺️ Mapa mental: Diferimento
+> ![[Mapa de erros - LTE, slot S3 e diferimento (26-11).excalidraw#^frame=fr4f0c096fa4|700]]
 
 > [!example]- 🗺️ Mapa mental: Diferimento x ST
 > ![[Mapa de erros - Substituição tributária (24-11).excalidraw#^frame=frbe478c6060|700]]
@@ -7671,6 +7677,9 @@ Os valores são atualizados pela variação da UPF-RS (nota do Anexo e art. 7º,
 
 - [ ] status [dom:: 0] [peso:: 3]
 
+> [!example]- 🗺️ Mapa mental: Multas 6.537
+> ![[Mapa de erros - LTE, slot S3 e diferimento (26-11).excalidraw#^frame=fr1d4b00a4d1|700]]
+
 > [!example]- 🗺️ Mapa mental: Erros na Lei 6.537/73: multas e reduções
 > ![[Mapa de erros - Lei 6.537-73, multas (04-11).excalidraw]]
 
@@ -10414,6 +10423,9 @@ As alterações cadastrais posteriores ao registro inicial **não** são registr
 > - Vinculação ao Veículo e Responsabilidade (art. 13) (nota da Bahia, arquivada): na Bahia, o comprovante de pagamento acompanha o veículo.
 
 ## - IPVA: jurisprudência e EC 132 (herdada da antiga nota da Bahia)
+
+> [!example]- 🗺️ Mapa mental: IPVA jurisprudência
+> ![[Mapa de erros - LTE, slot S3 e diferimento (26-11).excalidraw#^frame=frdc3a37dd11|700]]
 
 > [!warning] Fonte e cuidado
 > Resumos de terceiros (Resumo VINTEUM / Resumo Jurisp. Trib.) copiados da nota da Bahia **sem conferência** no STF/STJ. Teses nacionais, aplicáveis ao IPVA gaúcho.
