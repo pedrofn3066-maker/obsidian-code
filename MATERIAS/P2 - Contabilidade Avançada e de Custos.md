@@ -6045,6 +6045,9 @@ A entidade deve apresentar um terceiro Balanço Patrimonial — posicionado no i
 
 ### 4. Regras Específicas do Balanço Patrimonial (itens 54 a 80A)
 
+> [!example]- 🗺️ Mapa mental: Waiver (CPC 26)
+> ![[Mapa de erros - Reincidentes da revisão (27-11).excalidraw#^frame=fr6601467551|700]]
+
 - **Ausência de formato e ordem rígida internacional:** O CPC 26 **não prescreve a ordem ou formato** em que as contas devem ser apresentadas no balanço. No Brasil, adota-se a ordem de liquidez e exigibilidade por força da Lei 6.404/76 (art. 178), mas o padrão IFRS autoriza apresentação baseada estritamente na ordem de liquidez quando for mais confiável e relevante (ex.: bancos e instituições financeiras, item 60).
 - **Linhas Mínimas Obrigatórias (item 54):** caixa e equivalentes, contas a receber, estoques, ativos biológicos, ativos mantidos para venda (CPC 31), investimentos por equivalência patrimonial, propriedades para investimento, imobilizado, intangíveis, fornecedores/contas a pagar, provisões, passivos financeiros, ativos/obrigações tributárias correntes, tributos diferidos ativos e passivos, participações de não controladores no PL e capital emitido/reservas.
 - 🚨 **Proibição Absoluta de Tributos Diferidos no Circulante (item 56):** <mark style="background:#fff88f">impostos diferidos, ativos ou passivos, são SEMPRE classificados no Não Circulante</mark>, <mark style="background:rgba(255,0,0,0.25)">qualquer que seja o prazo esperado de recuperação</mark> ou realização do crédito tributário!
@@ -6582,6 +6585,9 @@ Cada linha de dedução possui regras estritas reiteradamente exploradas em prov
 ---
 
 ### Métodos de Apresentação das Despesas Operacionais (CPC 26, itens 99 a 105)
+
+> [!example]- 🗺️ Mapa mental: Despesa por função
+> ![[Mapa de erros - Reincidentes da revisão (27-11).excalidraw#^frame=fre905ce79a3|700]]
 
 O CPC 26 concede à entidade a faculdade de classificar suas despesas operacionais por um de dois métodos:
 

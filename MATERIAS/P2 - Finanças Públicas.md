@@ -68,6 +68,9 @@ Concessão: transfere por tempo determinado o direito de explorar a atividade, c
 ### Bens públicos, externalidades e monopólio natural
 - [x] status [dom:: 4] [peso:: 3] ✅ 2026-09-18
 
+> [!example]- 🗺️ Mapa mental: Licenças negociáveis
+> ![[Mapa de erros - Reincidentes da revisão (27-11).excalidraw#^frame=frb2eb216e02|700]]
+
 *Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 10 (Prof. Celso Natale). As páginas citadas são as do PDF.*
 
 **Bens privados × bens públicos (p. 25–29).**

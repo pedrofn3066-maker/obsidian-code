@@ -2332,6 +2332,9 @@ Escrituração: [[P2 - Contabilidade Avançada e de Custos#- Escrituração, Bal
 ## - Balanço Orçamentário
 - [x] status [dom:: 1] [peso:: 3] ✅ 2026-09-19
 
+> [!example]- 🗺️ Mapa mental: Balanço Orçamentário
+> ![[Mapa de erros - Reincidentes da revisão (27-11).excalidraw#^frame=fr03cb7237de|700]]
+
 **Fonte:** MCASP 11ª edição (STN), Parte V — Demonstrações Contábeis Aplicadas ao Setor Público.
 
 **Base legal:** Lei 4.320/1964, art. 102 — demonstra receitas e despesas **previstas em confronto com as realizadas**. NBC TSP 13 exige essa comparação nas DCs de quem publica orçamento aprovado.

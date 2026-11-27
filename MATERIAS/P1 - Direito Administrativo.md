@@ -3195,6 +3195,9 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 ### Julgamento, habilitação e encerramento (arts. 55 a 71)
 - [x] status [dom:: 1] [peso:: 2] [prova:: 1] ✅ 2026-10-02
 
+> [!example]- 🗺️ Mapa mental: Garantia de proposta
+> ![[Mapa de erros - Reincidentes da revisão (27-11).excalidraw#^frame=fre7105de33c|700]]
+
 - **Art. 55 — prazos mínimos de propostas e lances** (contados da divulgação do edital): bens, <span class="g-prazo">8 dias úteis</span> em menor preço ou maior desconto e <span class="g-prazo">15</span> nas demais hipóteses; serviços e obras, <span class="g-prazo">10</span> em menor preço ou maior desconto para serviços comuns e obras e serviços comuns de engenharia, <span class="g-prazo">25</span> para serviços especiais e obras e serviços especiais de engenharia, <span class="g-prazo">60</span> na contratação integrada e <span class="g-prazo">35</span> na semi-integrada ou nas demais hipóteses; maior lance, <span class="g-prazo">15</span>; técnica e preço ou melhor técnica ou conteúdo artístico, <span class="g-prazo">35</span>. § 1º: modificações no edital implicam nova divulgação na mesma forma e os mesmos prazos, <span class="g-cond">exceto</span> quando a alteração não comprometer a formulação das propostas. § 2º: no SUS (Ministério da Saúde), os prazos podem, por decisão fundamentada, ser reduzidos até a metade. *(PDF p.2)*
 - **Arts. 56 e 57 — modo de disputa:** pode ser, isolada ou conjuntamente, (I) **aberto** (lances públicos e sucessivos, crescentes ou decrescentes) ou (II) **fechado** (propostas em sigilo até a data e hora de divulgação). § 1º: <span class="g-cond">o fechado isolado é vedado</span> em menor preço ou maior desconto. § 2º: <mark style="background:rgba(255,0,0,0.25)"><span class="g-cond">o aberto é vedado</span> em técnica e preço</mark>. § 3º: são intermediários os lances iguais ou inferiores ao maior já ofertado (maior lance) ou iguais ou superiores ao menor já ofertado (demais critérios). § 4º: se a diferença para o segundo colocado for de <span class="g-num">pelo menos 5%</span>, a Administração pode admitir o reinício da disputa aberta para as demais colocações. § 5º: em obras e serviços de engenharia, o vencedor reelabora e apresenta as planilhas de quantitativos, custos unitários, BDI e encargos sociais, adequadas ao valor final. Art. 57: o edital pode fixar intervalo mínimo de diferença entre os lances. *(PDF p.2)*
 - **Art. 58 — garantia de proposta:** pode ser exigida, na apresentação da proposta, como requisito de pré-habilitação. § 1º: não pode superar <mark style="background:rgba(255,0,0,0.25)"><span class="g-num">1%</span></mark> do valor estimado. § 2º: é devolvida em <span class="g-prazo">10 dias úteis</span> da assinatura do contrato ou do fracasso da licitação. § 3º: a recusa em assinar o contrato ou em apresentar os documentos implica a <mark style="background:#fff88f">execução do valor integral</mark>. § 4º: pode ser prestada nas modalidades do art. 96, § 1º. *(PDF p.2)*
@@ -3463,6 +3466,9 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 
 ### Contratação direta (arts. 72 a 75)
 - [x] status [dom:: 1] [peso:: 2] ✅ 2026-10-02
+
+> [!example]- 🗺️ Mapa mental: Contratação emergencial
+> ![[Mapa de erros - Reincidentes da revisão (27-11).excalidraw#^frame=fr3afce03d43|700]]
 
 - **Classificação Tripartite da Contratação Direta (pdf9_p27.png e pdf9_p60.png)**:
   - <mark style="background:rgba(240, 200, 0, 0.2)">Inexigibilidade (art. 74)</mark>: inviabilidade fática ou jurídica de competição; **rol exemplificativo** ("em especial"):

@@ -81,6 +81,9 @@ Cobertura preventiva. Priorize o recorte que sustenta Finanças Públicas e a an
 ### Conceitos e Identidades Macroeconômicos
 - [ ] status [dom:: 2] [peso:: 2]
 
+> [!example]- 🗺️ Mapa mental: Investimento
+> ![[Mapa de erros - Reincidentes da revisão (27-11).excalidraw#^frame=frfacf1f94aa|700]]
+
 
 (https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1651?indice=1&materia=1648)
     ![[Pasted image 20260830132042.png]]

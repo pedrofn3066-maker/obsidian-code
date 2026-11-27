@@ -272,6 +272,9 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 
 ## - Testes e Procedimentos em Auditoria;
 - [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
+> [!example]- 🗺️ Mapa mental: Conciliação no encerramento
+> ![[Mapa de erros - Reincidentes da revisão (27-11).excalidraw#^frame=fra89073b9f8|700]]
+
 (https://www.tecconcursos.com.br/aulas/materias/29/assuntos/2736)
 
 > NBC TA 330, item 18 — <mark style="background:rgba(240, 200, 0, 0.2)">independentemente dos riscos identificados de distorção relevante, o auditor deve planejar e executar procedimentos substantivos para cada classe de transações, saldo de contas e divulgações significativas</mark>. <mark style="background:rgba(255,0,0,0.25)">Obrigação expressa, não condicionada ao nível de risco avaliado.</mark>
@@ -1371,6 +1374,9 @@ A NBC TA 560(R1) trata da responsabilidade do auditor independente em relação 
 
 ### 2. AJUSTE SINIEF Nº 02/2009 — EFD
 - [x] status [dom:: 1] [peso:: 2] [prova:: 2] ✅ 2026-09-15
+
+> [!example]- 🗺️ Mapa mental: EFD por estabelecimento
+> ![[Mapa de erros - Reincidentes da revisão (27-11).excalidraw#^frame=frf3dbf0afdb|700]]
 
 - Poderão utilizar a **EFD** os contribuintes do **ICMS** e/ou do **IPI**.
     

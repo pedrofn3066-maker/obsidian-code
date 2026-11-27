@@ -1289,7 +1289,7 @@ A punibilidade consubstancia a consequência jurídica ordinária do fato típic
 ### Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)
 
 > [!example]- 🗺️ Mapa mental: Erros em prescrição penal (arts. 109 a 119)
-> ![[Mapa de erros - Prescrição penal (04-11).excalidraw]]
+> ![[Mapa de erros - Prescrição penal (04-11).excalidraw|700]]
 
 A prescrição penal desdobra-se em prescrição da pretensão punitiva (PPP - antes do trânsito em julgado para a acusação) e prescrição da pretensão executória (PPE - após o trânsito em julgado).
 
