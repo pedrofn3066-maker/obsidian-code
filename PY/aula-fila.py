@@ -17,10 +17,13 @@ Conceito = a linha "Conceito" do log, agrupada por heading (textos parecidos con
   - Intervalos: vêm da escada única de PY/espacamento.py (a mesma do plano do dia e da Agenda de releitura).
   - Volta: o último resultado foi errado → volta 1 dia depois; 1 certa depois do erro → volta em 2 dias
     (4 dias se a certa veio com `!`). Certa com `?` é acerto frágil: não conta para a sequência.
+  - A sequência conta DIAS, não linhas (desde 27/11/2026): um dia só vale como acerto se todas as respostas
+    dele ao conceito contam. Errar e acertar no mesmo dia (o acerto-eco logo depois da correção) deixa o dia
+    como erro: o conceito volta amanhã. Duas certas no mesmo dia valem um dia só.
     O intervalo é limitado a um terço dos dias que faltam para a prova.
   - Só acertos: conceito que nunca foi errado e tem 1 certa não entra em "Voltam hoje"; vai para "Só acertos"
     (só a contagem, ou a lista com --tudo) e a revisão dele é confirmar com outro ângulo.
-  - Dominado: as 2 últimas respostas foram certas, em lotes diferentes e com ângulos diferentes
+  - Dominado: os 2 últimos dias com o conceito foram de acerto, com ângulos diferentes entre eles
     (ângulo em branco não impede). Dominado não some: volta em 7 dias, depois em 15, 30 e a cada 60
     (cada rodada conta uma data diferente com acerto; um erro zera e o conceito volta ao ciclo de 1 dia).
     Enquanto não vence, fica em "Dominados"; no modo véspera aparece como "manutenção".
@@ -124,24 +127,45 @@ def par_confirma(a, b):
     return lotes_dif and ang_dif
 
 
+def dias_do_hist(h, hoje):
+    """Junta o histórico de um conceito por dia. Um dia é de acerto ("ok") só se todas as respostas dele
+    contam (esp.conta): errar e acertar no mesmo dia (acerto-eco logo depois da correção) é dia de erro."""
+    dias = []
+    for r in h:
+        d = data_do_arquivo(r["arq"], hoje)
+        if dias and dias[-1]["dia"] == d:
+            dias[-1]["rows"].append(r)
+        else:
+            dias.append({"dia": d, "rows": [r]})
+    for x in dias:
+        x["ok"] = all(esp.conta(r) for r in x["rows"])
+    return dias
+
+
+def dias_confirmam(a, b):
+    """Dois dias de acerto confirmam o conceito se alguma resposta de um e alguma do outro vieram de ângulos
+    diferentes (ângulo em branco não impede)."""
+    return any(par_confirma(x, y) for x in a["rows"] for y in b["rows"])
+
+
 def avaliar(c, hoje):
-    """Preenche estado, venc (data), streak, angulo_sug, dominado."""
+    """Preenche estado, venc (data), streak (em dias), angulo_sug, dominado."""
     h = c["hist"]
+    dias = dias_do_hist(h, hoje)
     streak = 0
-    for r in reversed(h):
-        if not esp.conta(r):   # errada, certa-motivo-errado ou certa no chute (`?`) interrompem
+    for x in reversed(dias):
+        if not x["ok"]:   # dia com errada, certa-motivo-errado ou certa no chute (`?`) interrompe
             break
         streak += 1
     ult = h[-1]
-    dia_ult = data_do_arquivo(ult["arq"], hoje)
-    dominado = streak >= 2 and par_confirma(h[-1], h[-2])
+    dia_ult = dias[-1]["dia"]
+    dominado = streak >= 2 and dias_confirmam(dias[-1], dias[-2])
     rodada = 0
     if dominado:
-        # rodada = quantas datas com acerto vieram depois do dia em que o conceito virou dominado
-        corrida = h[-streak:]
-        i0 = next(k for k in range(1, len(corrida)) if par_confirma(corrida[k], corrida[k - 1]))
-        dia_dom = data_do_arquivo(corrida[i0]["arq"], hoje)
-        rodada = len({data_do_arquivo(r["arq"], hoje) for r in corrida[i0 + 1:]} - {dia_dom})
+        # rodada = quantos dias de acerto vieram depois do dia em que o conceito virou dominado
+        corrida = dias[-streak:]
+        i0 = next(k for k in range(1, len(corrida)) if dias_confirmam(corrida[k], corrida[k - 1]))
+        rodada = len(corrida) - i0 - 1
     nivel = esp.nivel_conceito(streak, ult.get("conf"), rodada if dominado else None)
     intervalo = limitar(esp.dias(nivel), hoje)
     c["rodada"] = rodada
