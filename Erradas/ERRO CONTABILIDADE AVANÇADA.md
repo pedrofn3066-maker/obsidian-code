@@ -1403,10 +1403,11 @@ tags:
 > > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
 > >
 > > > [!success] ✅ Resposta — A
-> > > Sem vencimento não quer dizer resgatável quando o credor quiser: o resgate só fica exigível na <span class="g-cond">inadimplência dos juros</span>, na <span class="g-cond">dissolução</span> ou nas ==condições da escritura==. **(B)** dá ao debenturista um direito que a lei não dá.
+> > > Sem vencimento não quer dizer resgatável quando o credor quiser: o resgate só fica exigível na <span class="g-cond">inadimplência dos juros</span>, na <span class="g-cond">dissolução</span> ou nas ==condições previstas no título==. **(B)** dá ao debenturista um direito que a lei não dá.
 > >
 > > > [!quote]- 📜 Texto literal — Lei 6.404/76, art. 55, § 4º
-> > > A debênture poderá ser emitida sem vencimento fixado, caso em que o seu resgate só se tornará exigível na hipótese de inadimplência da obrigação de pagar juros ou de dissolução da companhia, ou nas demais condições previstas na escritura de emissão.
+> > > A companhia poderá emitir debêntures cujo vencimento somente ocorra nos casos de inadimplência da obrigação de pagar juros e dissolução da companhia, ou de outras condições previstas no título. (Incluído pela Lei nº 12.431, de 2011)
+> > > ⚠️ Corrigido na auditoria de 27/11: o texto anterior não era o da lei.
 > >
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#1. Características e Debêntures Perpétuas]]
@@ -2299,7 +2300,8 @@ tags:
 > > > Se há variação cambial, o saldo em US$ tem de estar no fechamento: a variação é exatamente a diferença entre os dois.
 > >
 > > > [!quote]- 📜 Texto literal — Lei 6.404/1976, art. 184, II
-> > > II – os recursos em moeda estrangeira com paridade estabelecida pelo órgão competente serão convertidos em moeda nacional à taxa de câmbio em vigor na data do balanço;
+> > > II - as obrigações em moeda estrangeira, com cláusula de paridade cambial, serão convertidas em moeda nacional à taxa de câmbio em vigor na data do balanço;
+> > > ⚠️ Corrigido na auditoria de 27/11: o texto anterior não era o da lei.
 > >
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#- Ajustes de Conversão de Câmbio (CPC 02);]]
