@@ -693,7 +693,7 @@ ${blocoAlvos(g, ctx)}`;
   passo('Conferindo o lastro de cada item no cofre');
   await conferirLastros(itens, ctx);
   const emb = embaralhar(itens, ult?.seq || '');
-  return { tipo, app, itens: emb.itens.map((it, k) => ({ ...it, id: String(k + 1), resp: { marcou: '', conf: '', coment: '' } })), seq: emb.seq, fora: partes.flatMap(p => p.fora), aviso: partes.map(p => p.aviso).filter(Boolean).join(' · '), ctx, cur: 0, t0: Date.now(), vies };
+  return { tipo, app, itens: emb.itens.map((it, k) => ({ ...it, id: String(k + 1), resp: { marcou: '', conf: null, coment: '' } })), seq: emb.seq, fora: partes.flatMap(p => p.fora), aviso: partes.map(p => p.aviso).filter(Boolean).join(' · '), ctx, cur: 0, t0: Date.now(), vies };
 }
 
 /* ---------- correção ---------- */
@@ -769,7 +769,7 @@ ${trechos || '(nenhum)'}`;
 
 function montarRegistro(rod) {
   return { lote: rod.lote, origem: rod.origem, itens: rod.itens.map(it => {
-    const o = { angulo: it.angulo, marcou: it.resp.marcou, gab: it.gab, estilo: it.estilo === 'drill' ? 'drill' : 'FCC', conf: it.resp.conf, nivel: it.nivel };
+    const o = { angulo: it.angulo, marcou: it.resp.marcou, gab: it.gab, estilo: it.estilo === 'drill' ? 'drill' : 'FCC', conf: it.resp.conf || '', nivel: it.nivel };
     if (it.questao) o.questao = String(it.questao);
     const r = it.corr.resultado;
     if (it.pontos.length > 1) {
@@ -1290,10 +1290,12 @@ function bolhas(it, k, corr) {
     return `<button class="cb ${c}" data-i="${k}" data-l="${L}" aria-label="Item ${it.id}, ${L}">${L[0]}</button>`; }).join('') + (ops.length === 2 ? '<span></span><span></span><span></span>' : '');
 }
 function cartao(rod, corr) {
-  const feitas = rod.itens.filter(i => i.resp.marcou).length;
+  const comConf = i => rod.preteste || (i.resp.conf !== null && i.resp.conf !== undefined);
+  const feitas = rod.itens.filter(i => i.resp.marcou && comConf(i)).length;
+  const semLetra = rod.itens.filter(i => !i.resp.marcou).length, semConf = rod.itens.filter(i => i.resp.marcou && !comConf(i)).length;
   return `<aside class="card"><h3><span>Cartão-resposta</span><span>${feitas}/${rod.itens.length}</span></h3><div class="crows">
-  ${rod.itens.map((it, k) => `<div class="crow ${!corr && k === rod.cur ? 'cur' : ''}"><span class="n">${it.id}</span>${bolhas(it, k, corr)}<span class="cc">${it.resp.conf || ''}</span></div>`).join('')}</div>
-  ${corr ? '' : `<div class="cardfoot"><button class="go" data-acao="corrigir" ${feitas < rod.itens.length ? 'disabled' : ''}>${rod.preteste ? 'Ver gabarito e a explicação' : 'Corrigir e gravar'}</button><span class="hd">${feitas < rod.itens.length ? `Falta${rod.itens.length - feitas > 1 ? 'm' : ''} ${rod.itens.length - feitas}.` : 'Tudo respondido.'} Teclas: A–E, ! certeza, ? chute, ← →</span></div>`}</aside>`;
+  ${rod.itens.map((it, k) => `<div class="crow ${!corr && k === rod.cur ? 'cur' : ''}"><span class="n">${it.id}</span>${bolhas(it, k, corr)}<span class="cc">${it.resp.conf === null || it.resp.conf === undefined ? (corr || rod.preteste ? '' : '<span class="warn">·</span>') : esc(it.resp.conf)}</span></div>`).join('')}</div>
+  ${corr ? '' : `<div class="cardfoot"><button class="go" data-acao="corrigir" ${feitas < rod.itens.length ? 'disabled' : ''}>${rod.preteste ? 'Ver gabarito e a explicação' : 'Corrigir e gravar'}</button><span class="hd">${feitas < rod.itens.length ? [semLetra ? `Falta${semLetra > 1 ? 'm' : ''} ${semLetra} resposta(s).` : '', semConf ? `<span class="warn">Marque a confiança em ${semConf} (certeza, sem marca ou chute).</span>` : ''].filter(Boolean).join(' ') : 'Tudo respondido.'} Teclas: A–E, ! certeza, S sem marca, ? chute, ← →</span></div>`}</aside>`;
 }
 const NOMES = { S1: 'Rodada S1', FILA: 'Rodada da fila', SIM: 'Simulado', SLOT: 'Bateria do slot', CD: 'Bateria do caderno', AULA: 'Lote da aula', AQUEC: 'Aquecimento', PRE: 'Pré-teste: errar aqui é esperado, ainda não expliquei' };
 function vRodada() {
@@ -1573,7 +1575,8 @@ document.addEventListener('keydown', ev => {
   const rod = s.atual, it = rod.itens[rod.cur]; const k = ev.key;
   if (it.estilo !== 'drill' && /^[a-e]$/i.test(k)) marcar(rod.cur, k.toUpperCase());
   else if (it.estilo === 'drill' && /^[ce]$/i.test(k)) marcar(rod.cur, k.toLowerCase() === 'c' ? 'Certo' : 'Errado');
-  else if (k === '!' || k === '?') { it.resp.conf = it.resp.conf === k ? '' : k; save(); render(); }
+  else if (k === '!' || k === '?') { it.resp.conf = it.resp.conf === k ? null : k; save(); render(); }
+  else if (k === 's' || k === 'S') { it.resp.conf = ''; save(); render(); }
   else if (k === 'ArrowRight' && rod.cur < rod.itens.length - 1) { rod.cur++; save(); render(); }
   else if (k === 'ArrowLeft' && rod.cur > 0) { rod.cur--; save(); render(); }
 });
