@@ -245,3 +245,15 @@ Em `P1 - Auditoria.md`, **nenhum commit de 11/11 mexeu na nota**. O único toque
 | 1804 | NBC TA 570, eventos ou condições (comentário do TEC, #1806342) | `e69f52b` (07/10) |
 
 - **Nada a corrigir.** A nota não foi tocada. Para conferir os 3, falta o texto oficial das NBC TA 265, 330 e 570 (CFC), que o próprio `ERRO AUDITORIA` (linha 20) já registra como "ainda fora do cofre".
+
+## Estatística (27/11)
+
+- **`P2 - Estatística Aplicada.md`:** não tem nada a reauditar. Nenhum commit de 11/11 mexeu nela (a última alteração é de 24/10), e ela não tem callout "Texto literal".
+- **`P1 - Estatística.md`:** nenhum commit de 11/11 mexeu nela; as alterações mais próximas são de 12/11 em diante. A nota tem **2** callouts "Texto literal da fonte", os dois de 12/11 (`26fe6a4`):
+
+| Linha | Callout | Sem o HTML | Veredito |
+| --- | --- | --- | --- |
+| 189 | propriedades do somatório e desvios (aula 2, Médias, p. 12–16 e 34–36) | 0 em todos os trechos | **não é literal.** É resumo em LaTeX com dedução própria (derivada de $f(a)$, $f''(a) = 2n$). A matemática está certa: as quatro propriedades do somatório e o mínimo de $\sum (x_i - a)^2$ em $a = \bar{x}$. |
+| 307 | hipóteses de Czuber, King e amplitudes não constantes (aula 4, Moda) | 0 em todos os trechos | **não é literal.** É resumo com fórmulas. Confere em substância: as fórmulas de Czuber e King (em King, $f_{post}$ no numerador) e a troca das frequências pela densidade $d_i = f_i / h_i$ quando as amplitudes diferem, como a aula 4 faz nos exercícios ("a classe modal será dada pela classe com maior densidade de frequência"). |
+
+- **Aplicado em 27/11 (sem commit):** os 2 passaram de "Texto literal da fonte" a "Resumo da aula", como em Língua Portuguesa. O conteúdo não mudou.

@@ -186,7 +186,7 @@ Vale notar duas outras importantes relações:
 >   6. **Sensibilidade a valores extremos (Outliers):** a média é fortemente afetada por valores discrepantes (não robusta), ao contrário da mediana e da moda.
 > **Lastro:** Estratégia Concursos LDI Estatística, Aula 2 (Médias), p. 19–38.
 
-> [!quote]- Texto literal da fonte: propriedades do somatório e desvios
+> [!quote]- Resumo da aula: propriedades do somatório e desvios
 > - **Propriedades do operador somatório ($\sum$):**
 >   1. Somatório de constante: $\sum_{i=1}^n c = n \cdot c$
 >   2. Fator comum multiplicativo: $\sum_{i=1}^n c \cdot x_i = c \sum_{i=1}^n x_i$
@@ -304,7 +304,7 @@ Vale notar duas outras importantes relações:
 >    $$M_o = l_{\text{inf}} + \left(\frac{f_{\text{post}}}{f_{\text{ant}} + f_{\text{post}}}\right) \cdot h$$
 > **Lastro:** Estratégia Concursos LDI Estatística, Aula 4 (Moda), p. 182–208 e 259–260.
 
-> [!quote]- Texto literal da fonte: hipóteses de Czuber, King e amplitudes não constantes
+> [!quote]- Resumo da aula: hipóteses de Czuber, King e amplitudes não constantes
 > - **Hipótese de Czuber:** a moda divide o intervalo da classe modal em distâncias proporcionais às diferenças entre a frequência da classe modal e as frequências das classes adjacentes ($\Delta_1$ e $\Delta_2$).
 > - **Hipótese de King:** a moda divide o intervalo da classe modal em distâncias inversamente proporcionais às frequências das classes adjacentes (por isso $f_{\text{post}}$ vai ao numerador).
 > - **Distribuições com amplitudes não constantes ($h_i$ diferentes):** para utilizar Czuber e King, é necessário substituir as frequências absolutas ($f_i$) pelas respectivas **densidades de frequência** ($d_i = \frac{f_i}{h_i}$):
