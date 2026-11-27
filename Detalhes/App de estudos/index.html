@@ -1113,8 +1113,56 @@ function proximaAula(s) {
   if (!s.explicacao) { if (s.nuncaTreinado && !s.preteste) return rodadaAula(s, 'PRE'); return aulaExplicar(s); }
   return rodadaAula(s, 'AULA');
 }
+/* ---------- conferência da explicação da /aula (citações e números) ---------- */
+const QTD = /(R\$\s*\d[\d.,]*|\d+(?:[.,]\d+)?\s*(?:%|por cento\b|dias?\b|anos?\b|meses\b|mês\b|horas?\b|UPF(?:-RS)?\b|vezes\b))/gi;
+const escRe = x => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+async function citasDaLinha(linha, nomes, padrao) {
+  const out = [];
+  for (const m of linha.matchAll(/(\.vault-meta\/[^\s:`)\]]+\.md):\s*(\d{1,6})(?:\s*[–-]\s*(\d{1,6}))?/g)) out.push({ path: m[1], ini: +m[2], fim: +(m[3] || m[2]) });
+  for (const n of nomes) {
+    const re = new RegExp(escRe(n.nome) + '(?:\\.md)?\\s*:\\s*(\\d{1,6})(?:\\s*[–-]\\s*(\\d{1,6}))?', 'g');
+    for (const m of linha.matchAll(re)) out.push({ path: n.path, ini: +m[1], fim: +(m[2] || m[1]) });
+  }
+  if (!out.length && padrao) for (const m of linha.matchAll(/\b(?:linhas?|l\.)\s*(\d{2,6})(?:\s*[–-]\s*(\d{2,6}))?/gi)) out.push({ path: padrao, ini: +m[1], fim: +(m[2] || m[1]) });
+  return out;
+}
+async function conferirExplicacao(texto, padrao, secTexto) {
+  const nomes = [];
+  for (const x of await indice()) if (!nomes.some(n => n.path === x.path)) nomes.push({ nome: x.path, path: x.path }, { nome: x.nota, path: x.path });
+  nomes.sort((a, b) => b.nome.length - a.nome.length);
+  const arqs = new Map(); const ler = async p => { if (!arqs.has(p)) arqs.set(p, seguro(p) ? rd(p).then(t => t.split('\n')).catch(() => null) : Promise.resolve(null)); return arqs.get(p); };
+  const L = String(texto || '').split('\n');
+  const janelas = [], probs = []; let verif = 0, exemplo = false;
+  const porLinha = [];
+  for (const l of L) {
+    if (/^#{1,6}\s/.test(l)) exemplo = /exemplo|hist[oó]ria/i.test(l);
+    if (/exemplo ilustrativo/i.test(l)) exemplo = true;
+    const cs = await citasDaLinha(l, nomes, padrao); const jan = [];
+    for (const c of cs) {
+      const A = await ler(c.path);
+      if (!A) { probs.push({ trecho: l.trim().slice(0, 160), motivo: `cita ${c.path}, que não existe no cofre` }); continue; }
+      if (c.ini < 1 || c.ini > A.length) { probs.push({ trecho: l.trim().slice(0, 160), motivo: `cita ${c.path.replace(/^.*\//, '')}:${c.ini}, linha que não existe (o arquivo tem ${A.length})` }); continue; }
+      verif++; const w = A.slice(Math.max(0, c.ini - 6), Math.min(A.length, Math.max(c.fim, c.ini) + 5)).join('\n'); jan.push(w); janelas.push(`${c.path}:${c.ini}\n${w}`);
+    }
+    porLinha.push({ l, jan, exemplo });
+  }
+  const tudo = normTxt(secTexto + '\n' + janelas.join('\n'));
+  for (const { l, jan, exemplo: ex } of porLinha) {
+    if (ex) continue;
+    for (const q of l.match(QTD) || []) {
+      const num = (q.match(/\d[\d.,]*\d|\d/) || [''])[0].replace(/[.,]$/, ''); if (!num) continue;
+      const re = new RegExp('(^|[^\\d])' + escRe(num) + '(?![\\d])');
+      const onde = jan.length ? normTxt(jan.join('\n')) : tudo;
+      verif++;
+      if (!re.test(onde)) probs.push({ trecho: l.trim().replace(/\s+/g, ' ').slice(0, 160), motivo: `"${q.trim()}" não está ${jan.length ? 'nas linhas citadas' : 'no trecho lido nem nas linhas citadas'}` });
+    }
+  }
+  const vistos = new Set();
+  return { verif, problemas: probs.filter(p => { const k = p.trecho + p.motivo; if (vistos.has(k)) return false; vistos.add(k); return true; }), janelas: janelas.join('\n\n').slice(0, 12000) };
+}
+
 async function aulaExplicar(s, maisSimples) {
-  delete s.erro; s.fase = 'explicando'; S.err = ''; s.passos = []; s.t0 = Date.now(); s.explicacao = ''; save(); render();
+  delete s.erro; s.fase = 'explicando'; S.err = ''; s.passos = []; s.t0 = Date.now(); s.explicacao = ''; delete s.conferencia; save(); render();
   const passo = mkPasso(s);
   try {
     const alvo = { nota: s.nota, heading: s.heading, link: s.link, linha: s.linha };
@@ -1136,6 +1184,28 @@ ${c.pontos ? 'pontos de caderno:\n' + c.pontos : ''}
 trecho lido (${c.path}, linhas ${c.sec?.ini}–${c.sec?.fim}):
 ${c.sec?.texto || '(heading não achado)'}`;
     s.explicacao = await pedir(prompt, { tools: true, json: false, rotulo: 'Claude explicando', passo, s, onText: t => { s.explicacao = t; if (s.fase === 'explicando' && S.sess === s) render(); } });
+    passo('Conferindo citações e números da explicação no cofre');
+    let conf = await conferirExplicacao(s.explicacao, c.path, c.sec?.texto || '');
+    if (conf.problemas.length) {
+      passo(`Claude corrigindo ${conf.problemas.length} trecho(s) sem lastro`);
+      try {
+        const fix = await pedir(`Você revisa uma explicação da /aula para o Pedro (AFRE SEFAZ-RS, banca FCC). A conferência automática achou trechos cuja citação ou número NÃO bate com o cofre. Corrija SÓ esses trechos: use o número e a linha que o cofre traz (trecho lido e linhas citadas abaixo); se o cofre não sustentar, tire o número ou escreva "(o cofre não traz esse número)". Não mude mais nada, não acrescente fato novo e mantenha o markdown. Devolva a explicação INTEIRA corrigida, sem comentário antes ou depois.
+
+===== PROBLEMAS =====
+${conf.problemas.map(p => `- ${p.motivo} — trecho: "${p.trecho}"`).join('\n')}
+===== EXPLICAÇÃO =====
+${s.explicacao}
+===== TRECHO LIDO (${c.path}) =====
+${c.sec?.texto || ''}
+===== LINHAS CITADAS =====
+${conf.janelas}`, { json: false, rotulo: 'Claude corrigindo a explicação', passo, s });
+        if (fix && fix.trim().length > s.explicacao.length * 0.6) {
+          const conf2 = await conferirExplicacao(fix, c.path, c.sec?.texto || '');
+          if (conf2.problemas.length < conf.problemas.length) { s.explicacao = fix.trim(); conf = { ...conf2, corrigidos: conf.problemas.length - conf2.problemas.length }; }
+        }
+      } catch (e) { if (e?.code === 'cancelled') throw e; }
+    }
+    s.conferencia = { verif: conf.verif, problemas: conf.problemas, corrigidos: conf.corrigidos || 0 };
     s.fase = 'explicado';
   } catch (e) { s.erro = falha(e); if (S.sess === s) S.err = s.erro; s.fase = 'explicado'; }
   save(); render();
@@ -1394,6 +1464,7 @@ function vExplicacao() {
   const s = S.sess, pre = s.preteste?.itens?.[0];
   return `<div class="grid"><section><h1>${esc(sub(s.link))}</h1><p class="hd">${esc(s.nota)}</p>
   ${pre ? `<div class="res ${pre.corr.resultado === 'certa' ? 'ok' : 'bad'}"><h4>Pré-teste: marcou ${esc(pre.resp.marcou)}, gabarito ${esc(pre.gab)}</h4><p class="hd">Não registrado: o lote seguinte cobre o mesmo conceito.</p></div>` : ''}
+  ${s.conferencia && s.fase === 'explicado' ? (s.conferencia.problemas.length ? `<div class="res bad"><h4>Conferência: ${s.conferencia.problemas.length} trecho(s) sem lastro no cofre</h4><p class="hd">Confira estes pontos na nota antes de confiar neles${s.conferencia.corrigidos ? ` (${s.conferencia.corrigidos} já foram corrigidos)` : ''}.</p><ul class="list">${s.conferencia.problemas.map(p => `<li>${esc(p.motivo)}<div class="hd">${esc(p.trecho)}</div></li>`).join('')}</ul></div>` : `<p class="hd">Conferência: ${s.conferencia.verif} citação(ões) e número(s) batem com o cofre${s.conferencia.corrigidos ? `; ${s.conferencia.corrigidos} trecho(s) foram corrigidos antes de aparecer` : ''}.</p>`) : ''}
   <article class="sheet expl md">${s.explicacao ? md(s.explicacao) : `<p class="hd">Claude preparando a explicação… há <span id="cron">0 s</span></p><ul class="steps">${(S.sess?.passos || []).map(p => `<li class="${p.on ? 'on' : 'ok'}">${esc(p.t)}</li>`).join('')}</ul>`}</article>
   ${erroHtml()}
   ${s.fase === 'explicado' ? `<div class="row" style="margin-top:18px"><button class="go" data-acao="nova">Treinar: lote de 3 (recomendado)</button><button class="ghost" data-acao="reexplicar">Não entendi: mais simples</button><button class="ghost" data-acao="fechar">Fechar</button></div>` : '<button class="ghost" data-acao="parar" style="margin-top:14px">Parar</button>'}
