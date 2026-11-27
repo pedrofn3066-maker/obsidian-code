@@ -499,7 +499,7 @@ const SCHEMA_RODADA = `{
   "angulo": "definição | caso prático | exceção | comparação | sequência",
   "estilo": "FCC | drill",
   "motivo": "por que este item, uma linha",
-  "tema": "sub-heading ou tema curto, para o cabeçalho",
+  "tema": "assunto amplo para o cabeçalho (ex.: ITCD, fato gerador), SEM pista da resposta: nunca a palavra, data ou número que decide o item",
   "enunciado": "texto do item; **negrito** no termo do comando (correta, incorreta, exceto); itens I, II, III em linhas separadas com \\n",
   "alternativas": [{"letra": "A", "texto": "…", "origem": "[[Nota#Heading]] ou Q<n> (só em item combinado)"}, … as 5, A a E; drill: []],
   "gab": "C (drill: Certo ou Errado)",
@@ -1284,6 +1284,20 @@ function vPrep(tit) {
   return `<h1>${tit}</h1><p class="hd">há <span id="cron">0 s</span></p><ul class="steps">${(S.sess?.passos || []).map(p => `<li class="${p.on ? 'on' : 'ok'}">${esc(p.t)}</li>`).join('')}</ul>
   <button class="ghost" data-acao="parar">Parar</button>`;
 }
+// Título do item durante a rodada: o tema ou o sub-heading, desde que não entregue a resposta.
+// Entrega = traz uma palavra (5+ letras) ou número que só aparece na alternativa certa (não no enunciado nem nas erradas).
+function pistaNoTitulo(tit, it) {
+  if (!tit || it.estilo === 'drill' || !Array.isArray(it.alternativas)) return false;
+  const pal = t => new Set((normTxt(t).match(/[a-z]{5,}|\d+/g) || []));
+  const g = LETRAS.indexOf(it.gab); if (g < 0) return false;
+  const outras = new Set([...pal(it.enunciado), ...it.alternativas.filter((_, k) => k !== g).flatMap(a => [...pal(a.texto)])]);
+  const so = [...pal(it.alternativas[g].texto)].filter(w => !outras.has(w));
+  const t = pal(tit); return so.some(w => t.has(w));
+}
+function tituloSemPista(it) {
+  for (const c of [it.tema, sub(it.pontos[0].heading)]) if (c && !pistaNoTitulo(c, it)) return c;
+  return '';
+}
 function bolhas(it, k, corr) {
   const ops = it.estilo === 'drill' ? ['Certo', 'Errado'] : LETRAS;
   return ops.map(L => { let c = ''; if (corr) { if (L === it.gab) c = 'gab'; else if (L === it.resp.marcou) c = 'wrong'; } else if (L === it.resp.marcou) c = 'fill';
@@ -1301,7 +1315,8 @@ const NOMES = { S1: 'Rodada S1', FILA: 'Rodada da fila', SIM: 'Simulado', SLOT: 
 function vRodada() {
   const rod = S.sess.atual, it = rod.itens[rod.cur];
   const ops = it.estilo === 'drill' ? [{ letra: 'Certo', texto: 'Certo' }, { letra: 'Errado', texto: 'Errado' }] : it.alternativas;
-  const cab = it.questao ? `${esc(it.tema || sub(it.pontos[0].heading))} <i>(FCC${it.fonte_banco ? ' · ' + esc(it.fonte_banco) : ''})</i>` : `(estilo ${it.estilo === 'drill' ? 'drill' : 'FCC'}) · ${esc(it.tema || sub(it.pontos[0].heading))}`;
+  const tit = tituloSemPista(it);
+  const cab = it.questao ? `${esc(tit)} <i>(FCC${it.fonte_banco ? ' · ' + esc(it.fonte_banco) : ''})</i>` : `(estilo ${it.estilo === 'drill' ? 'drill' : 'FCC'})${tit ? ' · ' + esc(tit) : ''}`;
   return `<div class="grid"><section>
   <p class="hd" style="margin:0 0 8px">${NOMES[rod.tipo] || 'Rodada'}${rod.aviso ? ' · ' + esc(rod.aviso) : ''}${rod.fora.length ? ` · ${rod.fora.length} alvo(s) ficaram fora` : ''}</p>
   <article class="sheet">
