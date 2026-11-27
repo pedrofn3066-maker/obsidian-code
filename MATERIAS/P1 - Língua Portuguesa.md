@@ -148,7 +148,7 @@ Português e Informática são disciplinas importantes; esta exige prática cons
 - **Pronome demonstrativo neutro "o":** o pronome oblíquo átono *o* (invariável) funciona como <mark>pronome demonstrativo com valor anafórico</mark> quando equivale a *isso* ou quando retoma um adjetivo/predicativo antecedente (*"Ela o é por definição" = "Ela é seletiva por definição"*) (LDI Pronomes, p. 20).
 - **Pronome adjetivo vs Pronome substantivo:** o pronome adjetivo acompanha e determina um substantivo expresso (*"Estes livros são meus"*); o pronome substantivo substitui o substantivo, ocupando a posição do núcleo sintático e operando substituição/anáfora (*"aqueles são de Pedro"*) (LDI Pronomes, p. 3–4).
 
-> [!quote]- Texto literal: Pronome "o" demonstrativo (LDI Pronomes, p. 20)
+> [!quote]- Resumo da aula: Pronome "o" demonstrativo (LDI Pronomes, p. 20)
 > No trecho "O que faz com que a memória se torne seletiva não é o mundo atual, informatizado... Ela o é por definição", o termo "o" remete ao elemento seletiva. Aqui, temos o "o" como pronome demonstrativo, retomando o adjetivo "seletiva": Ela o é por definição => Ela é seletiva por definição.
 
 > [!tip]- Lupa: O pronome "o" com valor de demonstrativo ou predicativo
@@ -249,7 +249,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/3/assuntos/3818)
 - **A fim de x Afim (LDI Ortografia e Acentuação, p. 111):** <mark>A fim de</mark> é locução prepositiva de finalidade (= *com a intenção de, para*); <mark>Afim</mark> é adjetivo (= *semelhante, que possui afinidade: matérias afins*).
 - **A par x Ao par (LDI Ortografia e Acentuação, p. 112):** <mark>A par</mark> significa informado, ciente (*"Estou a par do edital"*); <mark>Ao par</mark> indica equivalência cambial ou de títulos de mesmo valor no mercado financeiro.
 
-> [!quote]- Texto literal: Expressões Problemáticas (LDI Ortografia e Acentuação, p. 109–114)
+> [!quote]- Resumo da aula: Expressões Problemáticas (LDI Ortografia e Acentuação, p. 109–114)
 > Porque: Conjunção explicativa ou causal. Por que: É usado em frases interrogativas, diretas ou indiretas, ou pode ser Por (preposição) + Que (pronome relativo), equivalente a "pelo qual", "pela qual". Por quê: É o mesmo caso acima, quando ocorre em final de período ou antes de pausa. Porquê: É substantivo, equivale a "motivo", "razão"; vem com artigo. Onde: Usado para verbos que pedem a preposição "em". Aonde: Usado para verbos que pedem a preposição "a". Mal: oposto de bem. Advérbio ou conjunção temporal ("logo que"). Mau: oposto de bom. Adjetivo. Há: Verbo impessoal haver, tempo passado, distância transcorrida. A: preposição, sentido de limite, distância ou tempo futuro. A fim de: sentido de propósito, para. Afim: semelhante, correlato. A par: informado. Ao par: equivalente em valor.
 
 > [!info]- Ponte
@@ -272,7 +272,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/3/assuntos/3818)
 | Monossílabo tônico | Única | <mark>A(s), E(s), O(s)</mark> + ditongos abertos (*éu, éi, ói*) | *pá, pé, nó, mês, dói, véu* (*bem/cem* sem acento) |
 | Paroxítona | Penúltima | Todas, <mark>exceto</mark> A(s), E(s), O(s), Em, Ens; + <mark>ditongo oral</mark> | *fácil, tórax, júri, bíceps, órfão, água, série* |
 
-> [!quote]- Texto literal: Regras Gerais de Acentuação (LDI Ortografia e Acentuação, p. 16–22)
+> [!quote]- Resumo da aula: Regras Gerais de Acentuação (LDI Ortografia e Acentuação, p. 16–22)
 > Todas as proparoxítonas são acentuadas. Basta que a palavra tenha a tônica na antepenúltima sílaba que será obrigatório acentuá-la. Essa regra prevalece sobre qualquer outra. Acentuam-se as oxítonas terminadas em A(s), E(s), O(s), Em, Ens e também em ditongos abertos: éu, éi, ói. Acentuam-se os monossílabos tônicos terminados em A, E, O e ditongos abertos éu, éi, ói. Todas as paroxítonas são acentuadas, exceto aquelas terminadas em A(s), E(s), O(s), EM, ENS. Além da regra geral residual, acentuam-se as paroxítonas terminadas em ditongo. Já em consonância com a nova ortografia, as paroxítonas que tragam ditongo aberto não são acentuadas: heroico, assembleia, ideia, boia. Se o ditongo aberto estiver na oxítona, será acentuado. Méier e Destróier são acentuadas, pois terminam em R e caem na regra geral. Hífen é acentuado porque é paroxítono terminado por EN; se estiver no plural, Hifens, sua terminação cai em EM, ENS, e, portanto, não será acentuado.
 
 > [!tip]- Lupa: O espelho entre Oxítonas e Paroxítonas e a armadilha do plural em -ENS
@@ -290,7 +290,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/3/assuntos/3818)
   2. *I* ou *U* tônico precedido de <mark>ditongo decrescente em paroxítonas</mark> NÃO leva acento (*fei-u-ra, bai-u-ca, bo-cai-u-va, sau-i-pe*). Em oxítonas mantém acento (*Piauí, tuiuiú*).
   3. Hiatos de letras repetidas *ee* e *oo* não são acentuados (*creem, deem, leem, veem, voo, enjoo*).
 
-> [!quote]- Texto literal: Regra do Hiato (LDI Ortografia e Acentuação, p. 43–44)
+> [!quote]- Resumo da aula: Regra do Hiato (LDI Ortografia e Acentuação, p. 43–44)
 > Devemos acentuar o "i" e o "u" tônicos, em hiato com vogal ou ditongo anterior, formando sílaba sozinhos ou com s: caí, faísca, Paraíba, egoísta, ruído, saúde, saúva, balaústre. Essa é a principal regra fora daquele quadro e NÃO CONSIDERA A CLASSIFICAÇÃO TÔNICA, pois vale para oxítonas (açaí) ou paroxítonas (saúde). Em sentido contrário, os I ou U tônicos nos hiatos não são acentuados quando formam sílaba com letra que não seja s: cair, juiz, ainda, diurno, ruim... Exceção 1: hiato seguido de NH na próxima sílaba não deve ser acentuado: rainha, bainha, moinho. Exceção 2: o "u" ou "i" tônico que venha após um ditongo decrescente numa paroxítona não é acentuado: feiura, baiuca, bocaiuva, sauipe. Se for oxítona (Piauí), haverá acento. Não se acentuam os hiatos eem e oo(s): creem, deem, leem, enjoo, voo.
 
 > [!tip]- Lupa: A autonomia do Hiato frente à posição da sílaba tônica
@@ -313,7 +313,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/3/assuntos/3818)
   3. **Prefixo "CO-":** <mark>aglutina sempre</mark>, mesmo diante de letra igual (*cooperativa, coobrigado, coordenar*).
   4. **Prefixos tônicos (*pré-, pró-, pós-*):** acentuados levam hífen (*pré-história, pós-graduação, pró-ativo*); átonos aglutinam sem hífen (*prever, pospor, propor*).
 
-> [!quote]- Texto literal: Hífen na Prefixação (LDI Ortografia e Acentuação, p. 63–64)
+> [!quote]- Resumo da aula: Hífen na Prefixação (LDI Ortografia e Acentuação, p. 63–64)
 > Os diferentes se atraem: vogais e consoantes diferentes se unem diretamente, não podendo ser separadas por hífen: autoestrada, agroindustrial, infraestrutura, semianalfabeto, hipermercado. Os iguais se repelem: o hífen é usado para separar letras iguais na prefixação: micro-ondas, contra-ataque, anti-inflamatório, super-romântico, sub-bibliotecário. Exceção: prefixo "CO" não tem hífen, mesmo que a próxima letra seja igual: cooperativa, coobrigado. Se a consoante após a vogal que termina o prefixo for S ou R, esta deve ser duplicada: minissaia, contrarregra, ultrassom, antissocial, antirracismo, corresponsável.
 
 > [!tip]- Lupa: O funil do Hífen com prefixos em 3 passos
@@ -357,7 +357,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/3/assuntos/3818)
   - Plural leva acento circunflexo: <mark>eles mantêm, elas provêm, os governos intervêm</mark> (diferencial de número).
 - ⚠️ **Diferenciais extintos pelo Acordo:** perderam totalmente o acento diferencial as formas *para* (verbo), *pela* (verbo), *polo* (substantivo) e *pera* (substantivo).
 
-> [!quote]- Texto literal: Acentos Diferenciais (LDI Ortografia e Acentuação, p. 52–53)
+> [!quote]- Resumo da aula: Acentos Diferenciais (LDI Ortografia e Acentuação, p. 52–53)
 > Utilizaremos o acento diferencial para diferenciar Pôde (pretérito perfeito do indicativo) de Pode (presente do indicativo). Além disso, a forma verbal pôr mantém o acento circunflexo para se diferenciar da preposição por. Por fim, aspecto muitíssimo cobrado em concordância verbal, temos o acento diferencial de número nos verbos ter e vir e seus derivados: Ele tem / Eles têm; Ela vem / Elas vêm; O governo intervém / Os governos intervêm. Três principais acentos diferenciais que permanecem: Pôde vs Pode; Pôr vs Por; Têm e vêm vs Tem e Vem. Palavras que NÃO trazem mais acentos diferenciais: pela (verbo), polo, pelo (substantivo), pera.
 
 > [!tip]- Lupa: Acento diferencial em verbos derivados de Ter e Vir
@@ -372,7 +372,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/3/assuntos/3818)
 - **Concordância do verbo auxiliar com o sujeito paciente:** em locuções passivas sintéticas formadas por pronome apassivador SE, o pronome pode ligar-se ao verbo auxiliar ou ao infinitivo, e é o <mark>verbo auxiliar que deve concordar obrigatoriamente em número com o sujeito paciente</mark> (*"Deverão exibir-se advertências"* ou *"Devem-se exibir advertências"* = *advertências devem ser exibidas*) (LDI Correlação Verbal e Vozes Verbais, p. 22–24).
 - ⚠️ **Pegadinha da mesóclise no singular:** a construção *"dever-se-á exibir advertências"* é erro grave de concordância verbal com sujeito paciente plural; a forma culta exige a flexão plural do auxiliar: *"dever-se-ão exibir advertências"* (LDI Correlação Verbal e Vozes Verbais, p. 22–23).
 
-> [!quote]- Texto literal: Concordância em Locução Passiva Sintética (LDI Correlação Verbal e Vozes Verbais, p. 22–24)
+> [!quote]- Resumo da aula: Concordância em Locução Passiva Sintética (LDI Correlação Verbal e Vozes Verbais, p. 22–24)
 > A passiva sintética também aparece com locução verbal: o SE se liga ao auxiliar ou ao infinitivo, e é o auxiliar que concorda com o sujeito paciente: Devem-se exibir advertências / Deverão exibir-se advertências (= advertências devem ser exibidas). A mesóclise "dever-se-á exibir advertências" erra a concordância: o sujeito é plural (dever-se-ão). Duas falhas de concordância comuns: o verbo deve concordar com o sujeito paciente, e o particípio, com o substantivo determinado: Agora se deverão exibir advertências / Também fica proibida a peça publicitária.
 
 > [!tip]- Lupa: O sujeito paciente plural que puxa o auxiliar na locução com SE
@@ -412,7 +412,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/3/assuntos/3818)
   - *"A cidade **em** que / **onde** resido é calma."* (residir em)
 - **Pronome relativo "Cujo":** expressa relação de posse (*possuidor cujo possuído*), concorda em gênero e número com o termo consequente e <mark>REJEITA terminantemente artigo posterior</mark> (*cujo o / cuja a* são construções incorretas). Se o verbo da oração adjetiva exigir preposição, ela antecede *cujo* (*"O autor **a** cuja obra me referi"*).
 
-> [!quote]- Texto literal: Preposição e Pronomes Relativos (LDI Pronomes, p. 21–22)
+> [!quote]- Resumo da aula: Preposição e Pronomes Relativos (LDI Pronomes, p. 21–22)
 > Os pronomes relativos (que, o qual, cujo, quem, onde) introduzem orações subordinadas adjetivas. A preposição exigida pela regência do verbo da oração adjetiva deve vir antes do pronome relativo: "As pessoas a quem perguntaram a localização"; "A casa aonde vou" (verbo ir exige preposição a).
 
 > [!tip]- Lupa: O salto da preposição para a frente do pronome relativo
@@ -497,7 +497,7 @@ Em "de afastar usuários das complexidades", há oração subordinada reduzida d
 - Verbos na 1ª pessoa do plural (*nós*) seguidos do pronome *nos* → perdem a consoante /s/ final (*alistamos + nos = alistamo-nos; animamos + nos = animamo-nos*) (LDI Pronomes, p. 35).
 - **Acentuação na ênclise:** para efeito de acento tônico, o pronome em ênclise é desconsiderado; analisa-se exclusivamente a forma verbal isolada (*visitá-la* = *visitá*, oxítona em -A; *comê-la* = *comê*, oxítona em -E) (LDI Ortografia e Acentuação, p. 18).
 
-> [!quote]- Texto literal: Alterações fonéticas e posições pronominais (LDI Pronomes, p. 18, 35–36)
+> [!quote]- Resumo da aula: Alterações fonéticas e posições pronominais (LDI Pronomes, p. 18, 35–36)
 > As posições do pronome oblíquo átono têm nomes específicos: próclise antes do verbo, ênclise após o verbo, mesóclise no meio do verbo. Quando os verbos são terminados em /r/, /s/, /z/ + o, os, a, as, teremos: lo, los, la, las. Não pude dissuadir a menina => dissuadi-la. Felicitamos as aprovadas => Felicitamo-las. Fiz isso porque quis fazer isso => Fi-lo porque o quis. Vamos pôr o menino de castigo => pô-lo de castigo. Quando os verbos são terminados em som nasal, como /m/, /ão/, /õe/ + o, os, a, as, teremos simples acréscimo de /n/: no, nos, na, nas. Viram a barata e mataram-na. Lembre-se: após verbos na primeira pessoa do plural seguidos do pronome -nos, corta-se o /s/ final: Alistamo-nos no quartel. Com verbos seguidos de pronomes, analisamos somente o verbo, ignorando o pronome oblíquo átono em ênclise: assassiná-la, prepará-la, comê-la.
 
 > [!tip]- Lupa: A hierarquia da Colocação Pronominal e a pegadinha do "Também"
@@ -603,7 +603,7 @@ Em resumo: a inserção da vírgula após "modificados" é absolutamente correta
   1. <mark>Impedimento sintático:</mark> verbos sem objeto direto (intransitivos, ligação e transitivos indiretos) não admitem conversão passiva (*"Gosto de café"* ❌ não vira passiva).
   2. <mark>Impedimento semântico:</mark> verbos que indicam posse (*ter*), existência (*haver* impessoal), medida de massa (*pesar*) ou semântica passiva (*levar um soco, tomar um susto, sofrer*) rejeitam transposição passiva (*"Tive um cão"* ❌ não vira *"um cão foi tido por mim"*).
 
-> [!quote]- Texto literal: Correlações essenciais e conversão de vozes (LDI Correlação Verbal e Vozes Verbais, p. 8, 21–22, 24)
+> [!quote]- Resumo da aula: Correlações essenciais e conversão de vozes (LDI Correlação Verbal e Vozes Verbais, p. 8, 21–22, 24)
 > Para resolver as questões de reescrita, o que importa é a dupla: conjunção + tempo da subordinada -> tempo da principal. Se você estudasse, passaria. Nunca "se estudasse, passará" nem "se estudar, passaria". Caso você estude, passará; com "caso", a prova espera o presente do subjuntivo, não o futuro: "caso você estudar" é a forma que a banca aponta como erro. Pedi que viesse (errado: "pediu que sejam revistos"). Na conversão, o verbo SER assume o tempo e o modo do verbo original, que vai para o particípio: atira -> é atirado; atirou -> foi atirado; atirava -> era atirado; tem atirado -> tem sido atirado. A voz passiva pressupõe um paciente recebendo efeitos; verbos de posse (ter), existência (haver) ou semântica passiva (levar, sofrer) não aceitam transposição: "tive um cachorro" não vira "um cachorro foi tido".
 
 > [!tip]- Lupa: O gabarito mecânico da Correlação e da Voz Passiva na Reescrita

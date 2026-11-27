@@ -743,7 +743,7 @@ A **Contribuição para o Custeio do Serviço de Iluminação Pública e Sistema
 - **Cobrança na fatura de energia (§ 2º):** é facultada a cobrança diretamente na fatura de consumo de energia elétrica, mediante convênio com a concessionária distribuidora.
 
 **Jurisprudência vinculante do STF:**
-- **Súmula Vinculante 41:** "A iluminação pública não pode ser remunerada mediante taxa." (Serviço uti universi, indivisível e insuscetível de taxa).
+- **Súmula Vinculante 41:** "O serviço de iluminação pública não pode ser remunerado mediante taxa." (Serviço uti universi, indivisível e insuscetível de taxa).
 - **STF, Tema 44 (RE 573.675):** É constitucional a cobrança da COSIP calculada de forma fixa ou progressiva em função do consumo de energia elétrica. Trata-se de tributo de arrecadação vinculada (sui generis).
 
 > [!quote]- Texto literal: Art. 82-A do CTN (LC nº 227/2026) e Súmula Vinculante 41 (Aula 01 - LC 227/26, pp. 27-28)
@@ -753,7 +753,7 @@ A **Contribuição para o Custeio do Serviço de Iluminação Pública e Sistema
 > II - custeio, expansão e melhoria de sistemas de monitoramento para segurança e preservação de logradouros públicos: a aquisição, a implementação, a instalação, a expansão, a manutenção, a operação, a gestão e o desenvolvimento dos projetos, dos sistemas, das tecnologias, dos meios de transmissão da informação, da infraestrutura e dos equipamentos destinados ao monitoramento para administração, controle, segurança, preservação e prevenção a desastres em vias, logradouros públicos e equipamentos públicos comunitários e urbanos, em qualquer área do território municipal ou distrital, incluídos os ativos necessários ao funcionamento de centros integrados de operação e controle e à integração de sistemas de gestão de monitoramento pela administração pública.
 > § 2º É facultada a cobrança da contribuição a que se refere o caput deste artigo na fatura de consumo de energia elétrica.
 >
-> Súmula Vinculante 41 do STF: "A iluminação pública não pode ser remunerada mediante taxa."
+> Súmula Vinculante 41 do STF: "O serviço de iluminação pública não pode ser remunerado mediante taxa."
 
 > [!tip]- Lupa: COSIP no CTN (art. 82-A) — o que pode e o que não pode ser custeado
 > **A ideia em uma frase:** a COSIP financia a luz e a vigilância dos espaços públicos da cidade inteira, rateada pela conta de luz, mas não paga a energia das repartições públicas nem pode ser cobrada como taxa.
