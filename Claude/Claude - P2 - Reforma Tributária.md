@@ -8,6 +8,29 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 27/11
+
+> [!question]- 27/11/2026 · P2 - Reforma Tributária · Quórum cumulativo: maioria absoluta dos dois blocos, população só no municipal (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Lembre: ==dois blocos==, cada um com maioria absoluta (14 de 27). A ==população (mais de 50%)== é só do bloco municipal. ==60%== só no Regulamento Único e nas matérias estruturantes.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Bloco | Exigência |
+> > | --- | --- |
+> > | Estados/DF | maioria absoluta (14 de 27) |
+> > | Municípios/DF | maioria absoluta (14 de 27) E mais de 50% da população |
+> > | Regulamento Único | maioria absoluta dos Estados/DF E municipais com 60% da população |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Conselho Superior do CGIBS: deliberações e competências (arts. 10 e 11)]] — MATERIAS/P2 - Reforma Tributária.md:2707
+
+> [!question]- 27/11/2026 · P2 - Reforma Tributária · Ordem: período de apuração, exercício, período fiscalizado (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Art. 335, § 3º: último dia do ==período de apuração==, depois do ==exercício==, por fim do ==período fiscalizado==. Decore a sequência, porque a banca só embaralha a ordem.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Fiscalização: omissão de receita e presunções (art. 335)]] — MATERIAS/P2 - Reforma Tributária.md:1836
+
 ### 25/11
 
 > [!question]- 25/11/2026 · P2 - Reforma Tributária · o regime das cooperativas é optativo, não obrigatório (análise enxuta do lote P2 da /slot S3)

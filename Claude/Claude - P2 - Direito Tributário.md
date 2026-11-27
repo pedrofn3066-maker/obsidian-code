@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 27/11
+
+> [!question]- 27/11/2026 · P2 - Direito Tributário · Base do IOF-crédito inclui juros; contribuinte é qualquer das partes (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> No IOF-crédito, a base é ==principal + juros==. O contribuinte é ==qualquer das partes==, conforme a lei. No câmbio e no crédito, o fato gerador é a ==entrega ou disponibilização==, não a assinatura do contrato. Título (debênture) paga IOF ==uma só vez==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Operação | Fato gerador | Base de cálculo |
+> > | --- | --- | --- |
+> > | Crédito | entrega ou disponibilização dos recursos | principal + juros |
+> > | Câmbio | entrega ou disponibilização da moeda | valor em moeda nacional |
+> > | Seguro | emissão da apólice ou recebimento do prêmio | prêmio |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#5. Imposto sobre Operações Financeiras — IOF (arts. 63 a 67)]] — MATERIAS/P2 - Direito Tributário.md:6530
+
 ### 23/11
 
 > [!question]- 23/11/2026 · P2 - Direito Tributário · produção de eventos volta à regra geral do estabelecimento prestador (análise enxuta do lote P5 da /slot S5)

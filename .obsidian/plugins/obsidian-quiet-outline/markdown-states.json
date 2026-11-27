@@ -469,7 +469,7 @@
     "scroll": 2145.549019607843
   },
   "MATERIAS/P2 - Reforma Tributária.md": {
-    "scroll": 335.7857142857143,
+    "scroll": 2701.389534883721,
     "cursor": {
       "from": {
         "line": 1556,
@@ -485,7 +485,8 @@
       "item-2-5",
       "item-1-42",
       "item-1-71",
-      "item-2-11"
+      "item-2-11",
+      "item-1-83"
     ]
   },
   "Erradas/ERRO P2 - Fluência de Dados CD.md": {
@@ -936,5 +937,12 @@
       "item-2-2"
     ],
     "scroll": 14.673076923076923
+  },
+  "Erradas/ERRO REFORMA TRIBUTÁRIA.md": {
+    "expandedKeys": [
+      "item-1-0",
+      "item-2-2"
+    ],
+    "scroll": 72.27307990690457
   }
 }

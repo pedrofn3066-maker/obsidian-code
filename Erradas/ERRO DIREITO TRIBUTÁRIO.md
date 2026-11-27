@@ -66,6 +66,37 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 27/11
+
+> [!calendar]- 📅 27/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 27/11 11:58 · Direito Tributário · Treino de IOF no CTN: base de cálculo, fato gerador e contribuinte pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — Base do IOF-crédito inclui juros; contribuinte é qualquer das partes
+> > A respeito do Imposto sobre Operações Financeiras, segundo o CTN, assinale a **correta**.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Na operação de crédito, a base de cálculo é apenas o principal, sem os juros.</mark>
+> > (B) <mark style="background:#affad1">O contribuinte do imposto é qualquer das partes, conforme a lei definir.</mark>
+> > (C) No seguro, o fato gerador é o pagamento da indenização ao segurado.
+> > (D) A operação de crédito documentada por debênture sofre IOF duas vezes.
+> > (E) Na operação de câmbio, o fato gerador é a celebração do contrato de câmbio.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O IOF-crédito tem ==base de cálculo== no ==montante total da obrigação== (principal + juros). Por isso a A, que fala só do principal, está errada. O ==contribuinte== do IOF é ==qualquer das partes==, conforme a lei definir. No câmbio, o fato gerador é a entrega ou disponibilização da moeda, não a celebração do contrato.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Operação | Fato gerador | Base de cálculo |
+> > > | --- | --- | --- |
+> > > | Crédito | entrega ou disponibilização dos recursos | principal + juros |
+> > > | Câmbio | entrega ou disponibilização da moeda | valor em moeda nacional |
+> > > | Seguro | emissão da apólice ou recebimento do prêmio | prêmio |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Apenas o principal, sem os juros" troca o montante total da obrigação.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#5. Imposto sobre Operações Financeiras — IOF (arts. 63 a 67)]]
+> > > **Fonte:** MATERIAS/P2 - Direito Tributário.md:6530
+
 ### 23/11
 
 > [!calendar]- 📅 23/11/2026 (1 dúvida · clique para expandir)

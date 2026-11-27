@@ -1833,7 +1833,7 @@ XIII - receita líquida inferior ao custo dos produtos/mercadorias vendidos ou d
 
 § 1º Valor da receita omitida (inclusive por presunções legais específicas) <mark style="background:#fff88f">integra a BC para lançamento da CBS e do IBS</mark> — considerado também para tributos federais.
 § 2º Ônus da prova de desconstituição das presunções é do <mark style="background:#fff88f">sujeito passivo</mark>.
-§ 3º Momento do fato gerador não identificável → presume-se ocorrido no último dia, na ordem: (I) período de apuração; (II) exercício; (III) período fiscalizado.
+§ 3º Momento do fato gerador não identificável → presume-se ocorrido no último dia, na ordem: <mark style="background:rgba(255,0,0,0.25)">(I) período de apuração; (II) exercício; (III) período fiscalizado</mark>.
 § 4º Local da operação não identificável → domicílio principal do sujeito passivo.
 
 ## Imposto Seletivo: incidência única, fato gerador e base de cálculo
@@ -2707,8 +2707,8 @@ LC nº 227/2026, Título I, Capítulo III, Seção II (Do Conselho Superior do C
 Art. 10: a aprovação das deliberações do Conselho Superior exige, <mark>cumulativamente</mark>, a concordância de dois blocos federativos (regra originária do art. 156-B, § 4º, da CF):
 1. **Bloco Estadual:** maioria absoluta dos representantes dos Estados e do DF (pelo menos <mark>14 de 27 votos</mark>);
 2. **Bloco Municipal:** cumulativamente:
-   - a) maioria absoluta dos representantes dos Municípios e do DF (pelo menos <mark>14 de 27 votos</mark>); E
-   - b) que os representantes favoráveis correspondam a entes que representem <mark>mais de 50% da população nacional</mark>.
+   - a) <mark style="background:rgba(255,0,0,0.25)">maioria absoluta dos representantes dos Municípios e do DF</mark> (pelo menos <mark>14 de 27 votos</mark>); E
+   - b) que os representantes favoráveis correspondam a entes que representem <mark>mais de 50% da <mark style="background:rgba(255,0,0,0.25)">população nacional</mark></mark>.
 
 Ademais, para a edição do Regulamento Único e matérias estruturantes definidas no Regimento Interno, a lei exige quórum qualificado reforçado: maioria absoluta dos Estados/DF e representantes municipais que perfaçam ao menos <mark>60% da população do País</mark>.
 

@@ -46,6 +46,14 @@ tags:
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
 >   * **Assunto:** residual causa mortis é fato jurídico; formalização do ato é da doação (lote P2 da /slot S2).
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
+>   * **Assunto:** Base do IOF-crédito inclui juros; contribuinte é qualquer das partes (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
+>   * **Assunto:** Quórum cumulativo: maioria absoluta dos dois blocos, população só no municipal (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
+>   * **Assunto:** Ordem: período de apuração, exercício, período fiscalizado (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta).
 
 > [!calendar]- 📅 26/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]

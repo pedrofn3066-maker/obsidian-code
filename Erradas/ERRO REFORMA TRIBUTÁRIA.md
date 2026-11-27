@@ -46,6 +46,63 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 27/11
+
+> [!calendar]- 📅 27/11/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 27/11 11:58 · Reforma Tributária · Treino de Quórum de deliberação do Conselho Superior do CGIBS pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — Quórum cumulativo: maioria absoluta dos dois blocos, população só no municipal
+> > Para a aprovação de uma deliberação ordinária do Conselho Superior do CGIBS, a LC nº 227/2026 exige, cumulativamente:
+> >
+> > Assinale a **correta**.
+> >
+> > (A) maioria simples dos 54 membros, sem exigência de maioria em cada bancada.
+> > (B) maioria absoluta de Estados/DF, bastando dos Municípios mais de 50% da população.
+> > (C) <mark style="background:#affad1">maioria absoluta de Estados/DF e de Municípios/DF, estes representando mais de 50% da população.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">maioria absoluta de cada bancada, com mais de 50% da população exigida dos Estados.</mark>
+> > (E) maioria absoluta de cada bancada, com votos que representem 60% da população do País.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Cada bloco aprova por maioria absoluta (14 de 27). O critério de população (mais de 50% da população nacional) vale só para o bloco ==municipal==, que precisa dos dois requisitos juntos. Os Estados só precisam de maioria absoluta. A D marcada trocou o lado: pôs a população nos Estados. O 60% da população é outra coisa: é o quórum reforçado do Regulamento Único.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Bloco | Exigência |
+> > > | --- | --- |
+> > > | Estados/DF | maioria absoluta (14 de 27) |
+> > > | Municípios/DF | maioria absoluta (14 de 27) E mais de 50% da população |
+> > > | Regulamento Único | maioria absoluta dos Estados/DF E municipais com 60% da população |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca troca o bloco que tem a exigência de população e mistura o 50% com o 60%.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Conselho Superior do CGIBS: deliberações e competências (arts. 10 e 11)]]
+> > > **Fonte:** MATERIAS/P2 - Reforma Tributária.md:2707
+>
+> > [!question]- 27/11 11:58 · Reforma Tributária · Treino de Omissão de receita: momento do fato gerador não identificável pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — Ordem: período de apuração, exercício, período fiscalizado
+> > Segundo a LC nº 214/2025, quando não for possível identificar o momento do fato gerador, presume-se que ele ocorreu no último dia, observada a ordem de preferência: assinale a alternativa **correta**.
+> >
+> > (A) do período fiscalizado, depois do exercício e, por fim, do período de apuração.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">do exercício, depois do período de apuração e, por fim, do período fiscalizado.</mark>
+> > (C) do período de apuração, depois do período fiscalizado e, por fim, do exercício.
+> > (D) do exercício, depois do período fiscalizado e, por fim, do período de apuração.
+> > (E) <mark style="background:#affad1">do período de apuração, depois do exercício e, por fim, do período fiscalizado.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Se o momento do fato gerador não for identificável, presume-se que ocorreu no último dia, nesta ordem: (I) ==período de apuração==; (II) ==exercício==; (III) ==período fiscalizado==. Vai do período menor para o maior, e o período fiscalizado fica por último. A B marcada trocou as posições de apuração e exercício.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Todas as alternativas usam os mesmos três termos. Só a ordem muda.
+> >
+> > > [!tip] 💡 Macete
+> > > Apuração → Exercício → Fiscalizado (A-E-F).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Fiscalização: omissão de receita e presunções (art. 335)]]
+> > > **Fonte:** MATERIAS/P2 - Reforma Tributária.md:1836
+
 ### 25/11
 
 > [!calendar]- 📅 25/11/2026 (6 dúvidas · clique para expandir)

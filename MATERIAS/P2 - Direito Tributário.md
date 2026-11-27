@@ -6527,12 +6527,12 @@ Seletivo em função da essencialidade e não cumulativo (arts. 48 e 49). Arts. 
 *(CTN comentado, Guruja, p. 27–28)*
 | Operação | Fato gerador | Base de cálculo |
 | --- | --- | --- |
-| Crédito | entrega ou disponibilização dos recursos | montante total da obrigação (principal + juros) |
+| Crédito | entrega ou disponibilização dos recursos | <mark style="background:rgba(255,0,0,0.25)">montante total da obrigação (principal + juros)</mark> |
 | Câmbio | entrega ou disponibilização da moeda (nacional ou estrangeira) | valor em moeda nacional recebido ou posto à disposição |
 | Seguro | emissão da apólice ou recebimento do prêmio | montante do prêmio |
 | Títulos e valores mobiliários | emissão, transmissão, pagamento ou resgate | emissão: valor nominal + ágio (se houver); transmissão: preço, valor nominal ou cotação (conforme a lei); resgate: preço |
 
-**Contribuinte:** qualquer das partes, conforme a lei definir. ⚠️ O art. 67 (destinação da receita líquida) também **não foi recepcionado** (CF 167, IV). ⚠️ **Exclusão recíproca:** operação de crédito documentada por título (ex.: debênture) sofre o IOF **uma só vez** — como crédito (inciso I) **ou** como operação com título (inciso IV), nunca ambos.
+**Contribuinte:** <mark style="background:rgba(255,0,0,0.25)">qualquer das partes, conforme a lei definir</mark>. ⚠️ O art. 67 (destinação da receita líquida) também **não foi recepcionado** (CF 167, IV). ⚠️ **Exclusão recíproca:** operação de crédito documentada por título (ex.: debênture) sofre o IOF **uma só vez** — como crédito (inciso I) **ou** como operação com título (inciso IV), nunca ambos.
 
 ### 6. Imposto sobre a Renda (IR) e ITR (arts. 29 a 31 e 43 a 45)
 - [ ] status [dom:: 3] [peso:: 3]

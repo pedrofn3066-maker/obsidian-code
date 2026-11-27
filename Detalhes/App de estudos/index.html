@@ -180,7 +180,16 @@ async function sh(cmd, opt = {}) {
   return D.childProcess.exec(pre + cmd, { cwd: vault(), timeout: opt.timeout || 120000, input: opt.input });
 }
 const rd = rel => D.fs.readFile(vault() + '/' + rel, 'utf8');
-const seguro = rel => typeof rel === 'string' && rel && !rel.startsWith('/') && !rel.split('/').includes('..');
+// Caminhos que vêm do Claude (ferramentas, fontes e citações): só as pastas de estudo, nunca arquivo oculto
+// (PY/.tec-cookie guarda a sessão do TEC) nem fora do cofre.
+const PASTAS_ESTUDO = ['MATERIAS', 'SEFAZ RS', 'Questoes', 'Erradas', 'Claude', 'wiki', '.vault-meta/pdf-md'];
+const seguro = rel => {
+  if (typeof rel !== 'string' || !rel || rel.startsWith('/') || rel.startsWith('~')) return false;
+  const p = rel.replace(/\/+$/, ''), partes = p.split('/');
+  if (partes.includes('..') || partes.includes('.')) return false;
+  const base = PASTAS_ESTUDO.find(d => p === d || p.startsWith(d + '/')); if (!base) return false;
+  return !partes.slice(base.split('/').length).some(x => x.startsWith('.'));
+};
 const notaCache = new Map();
 async function notaPath(nota) {
   if (notaCache.has(nota)) return notaCache.get(nota);
@@ -631,6 +640,28 @@ gabarito: ${it.gab} · lastro: ${it.lastro} · fonte: ${it.fonte}`).join('\n\n')
   }
   return { ajustados, restantes: alvo.length - ajustados };
 }
+/* ---------- redação do conceito: a da fila, para o histórico não se dividir ---------- */
+// Coeficiente de Dice nos pares de letras (0 a 1), sobre o texto normalizado.
+function dice(a, b) {
+  const bg = t => { const x = normTxt(t).replace(/\s+/g, ' '), m = new Map(); for (let i = 0; i < x.length - 1; i++) { const k = x.slice(i, i + 2); m.set(k, (m.get(k) || 0) + 1); } return m; };
+  const A = bg(a), B = bg(b); let inter = 0, na = 0, nb = 0;
+  for (const v of A.values()) na += v; for (const v of B.values()) nb += v;
+  for (const [k, v] of A) inter += Math.min(v, B.get(k) || 0);
+  return na + nb ? 2 * inter / (na + nb) : 0;
+}
+// Item que mira um conceito da fila (campo "alvo"), no mesmo heading e com redação parecida, grava com a redação da fila.
+function redacaoDaFila(itens, alvos) {
+  for (const it of itens) {
+    const a = alvos[(it.alvo | 0) - 1];
+    if (!a?.conceito || /…\s*$/.test(a.conceito)) continue;
+    const link = parseLink(a.link)?.link;
+    for (const p of it.pontos) {
+      if (p.heading !== link || p.conceito === a.conceito) continue;
+      if (dice(p.conceito, a.conceito) >= 0.6) { p.conceitoOrig = p.conceito; p.conceito = String(a.conceito).replace(/\|/g, '/'); }
+    }
+  }
+  return itens;
+}
 function intercalar(itens) {
   const fila = [...itens], out = [];
   while (fila.length) { const prev = out.at(-1)?.nota; let k = fila.findIndex(x => x.nota !== prev); if (k < 0) k = 0; out.push(fila.splice(k, 1)[0]); }
@@ -690,7 +721,7 @@ ${rm ? `===== REGRAS DO COFRE: /${app === 'simulado' ? 'revisao' : app} =====\n$
 ===== ALVOS =====
 ${blocoAlvos(g, ctx)}`;
     const res = await pedir(prompt, { tools: true, rotulo: gs.length > 1 ? `Claude montando (parte ${gi + 1} de ${gs.length})` : 'Claude montando', passo, s });
-    return { itens: validos(res), fora: (res?.fora || []).map(f => ({ ...f, alvoLink: g[(f.alvo | 0) - 1]?.link || '' })), aviso: res?.aviso || '' };
+    return { itens: redacaoDaFila(validos(res), g), fora: (res?.fora || []).map(f => ({ ...f, alvoLink: g[(f.alvo | 0) - 1]?.link || '' })), aviso: res?.aviso || '' };
   }), 3);
   let itens = partes.flatMap(p => p.itens);
   if (!itens.length) throw new Error('O Claude não devolveu nenhum item válido. ' + partes.map(p => p.aviso).join(' '));
