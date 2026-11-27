@@ -29,6 +29,23 @@ tags:
 > * **Matéria:** [[Claude - P2 - CASP|P2 - CASP]]
 >   * **Assunto:** saldo da dotação = dotação atualizada − empenhada (lote R5 da /revisao).
 >   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** Etapa posterior x hipóteses em que não ocorre o diferimento (lote R8 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** Art. 25 não transfere a obrigação; art. 31 transfere ao destinatário (lote R8 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** exclusão da espontaneidade: 90 dias, prorrogável sucessivamente (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** Comunicação eletrônica é tempestiva até 24h do último dia do prazo (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** Procurador deve ser advogado na OAB; caução de rato (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** doação residual: fato gerador na formalização, não no registro (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** alínea c da causa mortis: Lei residual, Regulamento partilha antecipada (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** residual causa mortis é fato jurídico; formalização do ato é da doação (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
 
 > [!calendar]- 📅 26/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]

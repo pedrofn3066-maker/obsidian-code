@@ -9,9 +9,10 @@ assuntos:
   - "Métodos de Apresentação das Despesas Operacionais (CPC 26, itens 99 a 105)"
   - "4. Regras Específicas do Balanço Patrimonial (itens 54 a 80A)"
   - "5. As Quatro Técnicas Contábeis Fundamentais"
+  - "4. Componentes Patrimoniais e Equação Fundamental"
 slot:
-total: 6
-acertos: 6
+total: 10
+acertos: 10
 tempo_min:
 erro_tipo:
 banca: FCC

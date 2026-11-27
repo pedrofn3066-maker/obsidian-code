@@ -42,6 +42,226 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 27/11
+
+> [!calendar]- 📅 27/11/2026 (8 dúvidas · clique para expandir)
+> > [!question]- 27/11 08:29 · Legislação Tributária Estadual (RS) · Treino de Diferimento, etapa posterior (art. 31) pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — Etapa posterior x hipóteses em que não ocorre o diferimento
+> > Um estabelecimento recebeu mercadoria com pagamento do imposto diferido, em operação da Seção I do Apêndice II entre estabelecimentos no Estado (Lei 8.820/89, art. 31). Nesse regime, considera-se etapa posterior, nas operações com mercadorias, a **correta**:
+> >
+> > (A) Saída subsequente da mercadoria somente quando tributada, excluídas as saídas isentas ou não tributadas.
+> > (B) Saída subsequente da mercadoria industrializada, ainda que a saída seja novamente diferida.
+> > (C) Entrada da mercadoria em estabelecimento de qualquer contribuinte inscrito na categoria geral.
+> > (D) <mark style="background:#affad1">Entrada da mercadoria no estabelecimento destinatário, quando destinada ao ativo permanente ou ao uso ou consumo.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">Saída da mercadoria para destinatário não inscrito no CGC/TE.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > ==Etapa posterior== (art. 31, § 1º, "a") é o evento que encerra o diferimento: saída subsequente (mesmo isenta ou não tributada, salvo novo diferimento) ou entrada no destinatário para ativo permanente ou uso e consumo. A letra E (saída para destinatário não inscrito no CGC/TE) é caso de ==não ocorrência do diferimento== (§ 2º), outra lista. Por isso não é etapa posterior. A letra D é a correta.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Lista | O que é | Exemplo |
+> > > | --- | --- | --- |
+> > > | § 1º (etapa posterior) | Momento em que o diferimento termina | Entrada para ativo ou uso e consumo |
+> > > | § 2º (não ocorre) | Casos em que nem há diferimento | Saída para destinatário não inscrito |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar a lista do § 2º (não ocorre o diferimento) pela do § 1º (etapa posterior).
+> >
+> > > [!quote]- 📜 Texto literal — art. 31, § 1º, "a", 2, Lei 8.820/89
+> > > a entrada de mercadoria no estabelecimento destinatário, quando destinada ao ativo permanente ou ao uso ou consumo;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Obrigação principal: diferimento]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:3134
+>
+> > [!question]- 27/11 08:29 · Legislação Tributária Estadual (RS) · Treino de Diferimento do art. 25 x art. 31 pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — Art. 25 não transfere a obrigação; art. 31 transfere ao destinatário
+> > Na Lei 8.820/89, o diferimento aplicável à importação de energia elétrica procedente da Argentina e às demais operações previstas em regulamento (art. 25) caracteriza-se por ser **correto** afirmar que:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">A responsabilidade pelo pagamento fica transferida ao destinatário da mercadoria.</mark>
+> > (B) Aplica-se às operações da Seção I do Apêndice II realizadas entre estabelecimentos no Estado.
+> > (C) As hipóteses de ocorrência da etapa posterior são definidas na própria lei, sem depender de regulamento.
+> > (D) A responsabilidade pelo imposto diferido nunca pode ser excluída.
+> > (E) <mark style="background:#affad1">O pagamento é diferido para a etapa posterior, sem a transferência da obrigação tributária correspondente.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > No ==art. 25==, difere-se o pagamento para a etapa posterior ==sem a transferência da obrigação tributária==. A letra A descreve o ==art. 31==, em que a responsabilidade passa ao destinatário ou tomador. Por isso A erra. A letra E é a correta.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Artigo | Operações | Responsabilidade |
+> > > | --- | --- | --- |
+> > > | 25 | Importação de energia da Argentina e operações previstas em regulamento | Não é transferida |
+> > > | 31 | Seção I do Apêndice II, entre estabelecimentos no Estado | Transferida ao destinatário ou tomador |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca põe no art. 25 a transferência de responsabilidade, que é do art. 31.
+> >
+> > > [!quote]- 📜 Texto literal — art. 25, caput, Lei 8.820/89
+> > > Difere-se para a etapa posterior, sem a transferência da obrigação tributária correspondente, o pagamento do imposto devido por contribuinte deste Estado:
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Obrigação principal: diferimento]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:3131
+>
+> > [!question]- 27/11 10:15 · Legislação Tributária Estadual (RS) · Treino de início do procedimento e exclusão da espontaneidade pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — exclusão da espontaneidade: 90 dias, prorrogável sucessivamente
+> > Sobre o início do procedimento administrativo tendente à imposição tributária na Lei nº 6.537/73, assinale a **incorreta**.
+> >
+> > (A) <mark style="background:#affad1">A exclusão da espontaneidade é sustentada por 90 dias, prorrogável uma única vez, por igual período, por ato escrito que indique o prosseguimento dos trabalhos.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Independentemente de intimação, o início do procedimento exclui também a espontaneidade dos demais envolvidos.</mark>
+> > (C) A comunicação da Receita sobre divergências a serem sanadas mediante autorregularização não é considerada início de procedimento fiscal.
+> > (D) O primeiro ato de ofício, escrito, de servidor competente para a fiscalização, cientificado o sujeito passivo, dá início ao procedimento.
+> > (E) O início do procedimento exclui a espontaneidade do sujeito passivo em relação às infrações anteriores.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A exclusão da espontaneidade vale ==90 dias== e pode ser ==prorrogada sucessivamente==, por igual período, por qualquer outro ato escrito que indique o prosseguimento dos trabalhos. A alternativa A troca "sucessivamente" por "uma única vez", por isso é a incorreta. A B, que você marcou, reproduz o § 1º: os demais envolvidos perdem a espontaneidade independentemente de intimação.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca troca "sucessivamente" por "uma única vez" e mantém o resto do texto igual.
+> >
+> > > [!quote]- 📜 Texto literal — art. 16, § 2º, Lei 6.537/73
+> > > A exclusão a que se refere o parágrafo anterior será sustentada pelo prazo de 90 (noventa) dias, prorrogável, sucessivamente, por igual período, por qualquer outro ato escrito que indique o prosseguimento dos trabalhos.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: início do procedimento, lançamento, intimações e nulidades]]
+> > > **Fonte:** MATERIAS/P2 - Legislação Tributária Estadual (RS).md:8189
+>
+> > [!question]- 27/11 10:15 · Legislação Tributária Estadual (RS) · Treino de Lei 6.537/73: comunicação eletrônica do credenciado pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — Comunicação eletrônica é tempestiva até 24h do último dia do prazo
+> > Sobre a comunicação por meio eletrônico entre o sujeito passivo credenciado e a Receita Estadual, assinale a **correta**.
+> >
+> > (A) <mark style="background:#affad1">Se enviada para atender prazo legal, é tempestiva a comunicação transmitida até as vinte e quatro horas do último dia do prazo.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">É tempestiva a comunicação transmitida até o fim do expediente da repartição no último dia do prazo.</mark>
+> > (C) A comunicação do credenciado considera-se realizada no dia em que a Receita consultar o seu teor.
+> > (D) A comunicação eletrônica não é considerada pessoal, dependendo de aviso de recebimento.
+> > (E) A comunicação eletrônica dispensa credenciamento prévio quando há assinatura eletrônica.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O prazo da comunicação eletrônica do credenciado vai até as ==vinte e quatro horas do último dia==, e não até o fim do expediente da repartição. A alternativa B marcada troca o limite do dia (expediente) pelo limite certo (24h). Isso vale porque o meio eletrônico não depende do horário de funcionamento da repartição.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Prazo geral só inicia/vence em dia de expediente, mas a transmissão eletrônica conta até 24h do último dia.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: início do procedimento, lançamento, intimações e nulidades]]
+> > > **Fonte:** MATERIAS/P2 - Legislação Tributária Estadual (RS).md:8339
+>
+> > [!question]- 27/11 10:15 · Legislação Tributária Estadual (RS) · Treino de Lei 6.537/73: representação do sujeito passivo pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — Procurador deve ser advogado na OAB; caução de rato
+> > No tocante à intervenção do sujeito passivo no procedimento tributário administrativo (Lei nº 6.537/73), assinale a **incorreta**.
+> >
+> > (A) <mark style="background:#affad1">O procurador pode ser qualquer pessoa capaz, não se exigindo que seja advogado.</mark>
+> > (B) Os entes jurídicos intervêm diretamente por seus dirigentes legalmente constituídos.
+> > (C) Dirigentes e procuradores devem comprovar que detêm os poderes de representação.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">O procurador que não puder apresentar com a defesa a prova de habilitação pode prestar caução "de rato".</mark>
+> > (E) O sujeito passivo pode intervir pessoalmente.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O sujeito passivo intervém pessoalmente ou por procurador ==advogado== inscrito na OAB; entes jurídicos, por dirigentes legalmente constituídos; os poderes devem ser comprovados. ==Caução "de rato"== é a garantia de que a prova de habilitação do procurador será apresentada depois, e a lei a permite. A alternativa A é a incorreta porque diz que qualquer pessoa capaz serve; a D, marcada por chute, está correta.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Em questão de 'incorreta', o termo desconhecido (caução de rato) costuma estar no item certo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: início do procedimento, lançamento, intimações e nulidades]]
+> > > **Fonte:** MATERIAS/P2 - Legislação Tributária Estadual (RS).md:8175
+>
+> > [!question]- 27/11 10:43 · Legislação Tributária Estadual (RS) · Treino de momento do fato gerador do ITCD na doação pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — doação residual: fato gerador na formalização, não no registro
+> > Pedro doou quotas de uma sociedade a Carla por contrato assinado em 10/3, com alteração registrada em 20/3. A situação não se enquadra em nenhuma hipótese específica de doação. Assinale a **correta**.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">O fato gerador ocorre em 20/3, data do registro.</mark>
+> > (B) O fato gerador ocorre na data do pagamento do imposto.
+> > (C) <mark style="background:#affad1">O fato gerador ocorre em 10/3, data da formalização do ato ou negócio jurídico, e não do registro.</mark>
+> > (D) Há dois fatos geradores, um em 10/3 e outro em 20/3.
+> > (E) O fato gerador ocorre na data em que Carla aceitar tacitamente a doação.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Nas doações que não se encaixam nas hipóteses específicas (usufruto, consolidação, antecipação de legítima, nua-propriedade), o fato gerador é a ==formalização do ato ou negócio jurídico==. O registro não define o momento. A alternativa A (20/3, registro) erra por trazer a regra do ITBI. No caso, o contrato foi assinado em 10/3, então o fato gerador é 10/3.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Contaminação do ITBI: lá o registro da transferência é o que vale; no ITCD, a formalização do ato.
+> >
+> > > [!tip] 💡 Macete
+> > > ITCD residual = assinou, gerou. Registro não conta.
+> >
+> > > [!quote]- 📜 Texto literal — art. 4º, II, "f", Lei 8.821/89
+> > > na data da formalização do ato ou negócio jurídico, nos casos não previstos nas alíneas "a" a "e".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]]
+> > > **Fonte:** MATERIAS/P2 - Legislação Tributária Estadual (RS).md:6507
+>
+> > [!question]- 27/11 10:43 · Legislação Tributária Estadual (RS) · Treino de ITCD: momento do fato gerador causa mortis, alínea c pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — alínea c da causa mortis: Lei residual, Regulamento partilha antecipada
+> > Compare a Lei 8.821/89 e o Decreto 33.156/89 quanto à alínea "c" do momento do fato gerador na transmissão causa mortis. Assinale a **correta**.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Na Lei, a alínea "c" é a partilha por antecipação de legítima, e no Regulamento é o fato jurídico residual.</mark>
+> > (B) A alínea "c" é idêntica nos dois textos: fato jurídico residual.
+> > (C) <mark style="background:#affad1">Na Lei, a alínea "c" é o fato jurídico residual (casos não previstos nas alíneas "a" e "b"), e no Regulamento é a partilha por antecipação de legítima.</mark>
+> > (D) A Lei não prevê a partilha por antecipação de legítima em nenhuma hipótese.
+> > (E) O Regulamento não prevê hipótese residual para a transmissão por doação.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A alínea "c" da causa mortis **não é igual** na Lei e no Regulamento.
+> > > Na ==Lei== (art. 4º, I, "c") é o ==fato jurídico residual==, nos casos não previstos em "a" e "b".
+> > > No ==Regulamento== (art. 3º) é a ==partilha por antecipação de legítima==, que na Lei só aparece na doação (art. 4º, II, "c").
+> > > A alternativa A troca as posições: põe a partilha na Lei e o residual no Regulamento.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Alínea "c" (causa mortis) | Lei 8.821/89 | Decreto 33.156/89 |
+> > > | --- | --- | --- |
+> > > | Conteúdo | fato jurídico residual | partilha por antecipação de legítima |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A partilha por antecipação de legítima é doação na Lei, mas causa mortis no Regulamento.
+> >
+> > > [!tip] 💡 Macete
+> > > Lei = residual (fato jurídico); Regulamento = partilha antecipada.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]]
+> > > **Fonte:** MATERIAS/P2 - Legislação Tributária Estadual (RS).md:6517
+>
+> > [!question]- 27/11 10:43 · Legislação Tributária Estadual (RS) · Treino de ITCD: residual da causa mortis x residual da doação pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — residual causa mortis é fato jurídico; formalização do ato é da doação
+> > Nos casos de transmissão causa mortis não previstos na abertura da sucessão nem na morte do fiduciário, a Lei 8.821/89 fixa o fato gerador. Assinale a **correta**.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Na data da formalização do ato ou negócio jurídico.</mark>
+> > (B) Na data da partilha por antecipação de legítima.
+> > (C) Na data do pagamento do imposto.
+> > (D) Na data da sentença de homologação da partilha.
+> > (E) <mark style="background:#affad1">Na data da ocorrência do fato jurídico.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Na causa mortis, o que não é abertura da sucessão (a) nem morte do fiduciário (b) cai na alínea "c": ==data da ocorrência do fato jurídico==.
+> > > A ==formalização do ato ou negócio jurídico== é o residual da ==doação== (art. 4º, II, "f"), não da causa mortis.
+> > > A alternativa A traz o residual de outro bloco.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Bloco | Residual |
+> > > | --- | --- |
+> > > | Causa mortis (I, "c") | data da ocorrência do fato jurídico |
+> > > | Doação (II, "f") | data da formalização do ato ou negócio jurídico |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Os dois residuais têm redação parecida, mas ficam em blocos diferentes: causa mortis = fato jurídico; doação = formalização do ato ou negócio.
+> >
+> > > [!quote]- 📜 Texto literal — art. 4º, I, "c", Lei 8.821/89
+> > > c) na data da ocorrência do fato jurídico, nos casos não previstos nas alíneas "a" e "b";
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]]
+> > > **Fonte:** MATERIAS/P2 - Legislação Tributária Estadual (RS).md:6493
+
 ### 26/11
 
 > [!calendar]- 📅 26/11/2026 (9 dúvidas · clique para expandir)

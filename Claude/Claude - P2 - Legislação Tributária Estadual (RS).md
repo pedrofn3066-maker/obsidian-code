@@ -8,6 +8,87 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 27/11
+
+> [!question]- 27/11/2026 · P2 - Legislação Tributária Estadual (RS) · Etapa posterior x hipóteses em que não ocorre o diferimento (análise enxuta do lote R8 da /revisao S1)
+> **Explicação do Tutor:**
+> Duas listas do art. 31 não se misturam: ==etapa posterior== (§ 1º) é quando o diferimento acaba; ==não ocorre o diferimento== (§ 2º) é quando ele nem começa. Destinatário não inscrito no CGC/TE é § 2º. Entrada para ==ativo permanente ou uso e consumo== é § 1º.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Lista | O que é | Exemplo |
+> > | --- | --- | --- |
+> > | § 1º (etapa posterior) | Momento em que o diferimento termina | Entrada para ativo ou uso e consumo |
+> > | § 2º (não ocorre) | Casos em que nem há diferimento | Saída para destinatário não inscrito |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Obrigação principal: diferimento]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:3134
+
+> [!question]- 27/11/2026 · P2 - Legislação Tributária Estadual (RS) · Art. 25 não transfere a obrigação; art. 31 transfere ao destinatário (análise enxuta do lote R8 da /revisao S1)
+> **Explicação do Tutor:**
+> ==Art. 25== = diferimento ==sem transferência== da obrigação. ==Art. 31== = a responsabilidade ==fica transferida== ao destinatário ou tomador. Se a questão fala em Seção I do Apêndice II ou em transferência, é art. 31.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Artigo | Operações | Responsabilidade |
+> > | --- | --- | --- |
+> > | 25 | Importação de energia da Argentina e operações previstas em regulamento | Não é transferida |
+> > | 31 | Seção I do Apêndice II, entre estabelecimentos no Estado | Transferida ao destinatário ou tomador |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Obrigação principal: diferimento]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:3131
+
+> [!question]- 27/11/2026 · P2 - Legislação Tributária Estadual (RS) · exclusão da espontaneidade: 90 dias, prorrogável sucessivamente (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Na exclusão da espontaneidade, guarde ==90 dias== e ==prorrogável, sucessivamente==, sem limite de uma prorrogação só. Se o item disser "uma única vez", está errado. O § 1º também vale: os demais envolvidos perdem a espontaneidade ==independentemente de intimação==.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: início do procedimento, lançamento, intimações e nulidades]] — MATERIAS/P2 - Legislação Tributária Estadual (RS).md:8189
+
+> [!question]- 27/11/2026 · P2 - Legislação Tributária Estadual (RS) · Comunicação eletrônica é tempestiva até 24h do último dia do prazo (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Na comunicação eletrônica do credenciado, vale ==até as 24 horas do último dia do prazo==. Não confundir com o ==expediente da repartição==, que só importa para o dia de início e de vencimento do prazo (art. 22).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: início do procedimento, lançamento, intimações e nulidades]] — MATERIAS/P2 - Legislação Tributária Estadual (RS).md:8339
+
+> [!question]- 27/11/2026 · P2 - Legislação Tributária Estadual (RS) · Procurador deve ser advogado na OAB; caução de rato (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Procurador = ==advogado inscrito na OAB==. Poderes comprovados; sem prova de habilitação, cabe ==caução "de rato"== (promessa de juntar depois). Dirigentes representam os entes jurídicos.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: início do procedimento, lançamento, intimações e nulidades]] — MATERIAS/P2 - Legislação Tributária Estadual (RS).md:8175
+
+> [!question]- 27/11/2026 · P2 - Legislação Tributária Estadual (RS) · doação residual: fato gerador na formalização, não no registro (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> Na doação do ITCD gaúcho, o caso ==residual== (art. 4º, II, "f") tem fato gerador na ==formalização do ato ou negócio jurídico==, e não no registro. Não confundir com o ==ITBI==, em que o registro da transferência é que conta. Se a banca der datas de contrato e de registro, vale a do contrato.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]] — MATERIAS/P2 - Legislação Tributária Estadual (RS).md:6507
+
+> [!question]- 27/11/2026 · P2 - Legislação Tributária Estadual (RS) · alínea c da causa mortis: Lei residual, Regulamento partilha antecipada (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> Na ==Lei==, a alínea "c" da causa mortis é o ==fato jurídico== residual. No ==Regulamento==, é a ==partilha por antecipação de legítima==. Na Lei, essa partilha só aparece na doação (art. 4º, II, "c"). Se a questão compara os dois textos, desconfie de alternativas que invertem os lados.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Alínea "c" (causa mortis) | Lei 8.821/89 | Decreto 33.156/89 |
+> > | --- | --- | --- |
+> > | Conteúdo | fato jurídico residual | partilha por antecipação de legítima |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]] — MATERIAS/P2 - Legislação Tributária Estadual (RS).md:6517
+
+> [!question]- 27/11/2026 · P2 - Legislação Tributária Estadual (RS) · residual causa mortis é fato jurídico; formalização do ato é da doação (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> Residual da ==causa mortis== (art. 4º, I, "c"): data da ==ocorrência do fato jurídico==. Residual da ==doação== (art. 4º, II, "f"): data da ==formalização do ato ou negócio jurídico==. Na hora da prova, veja primeiro se o enunciado é causa mortis ou doação.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Bloco | Residual |
+> > | --- | --- |
+> > | Causa mortis (I, "c") | data da ocorrência do fato jurídico |
+> > | Doação (II, "f") | data da formalização do ato ou negócio jurídico |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]] — MATERIAS/P2 - Legislação Tributária Estadual (RS).md:6493
+
 ### 26/11
 
 > [!question]- 26/11/2026 · P2 - Legislação Tributária Estadual (RS) · imunidade subjetiva só como contribuinte de direito (análise enxuta do lote P2 da /slot S3)

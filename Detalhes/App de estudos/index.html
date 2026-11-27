@@ -1,0 +1,1385 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nexus Estudos</title>
+<script type="application/json" id="claude-artifacts-manifest">{"permissions":["full-access","shortcuts"]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: a study desk tool, calm and exact, for long sessions
+   IDEA the FCC cartão-resposta: vermilion-printed bubbles you fill, a prova sheet beside it
+   PICTURE the live answer sheet (rows of A–E bubbles + confidence) that turns green/red on correction
+   COLOUR white paper, warm ink, vermilion print #d4452a, salmon tint fields; night = brown-black paper
+   TYPE Archivo 700 for titles and numbers, Source Serif 4 for the questions, Inter for controls
+   LAYOUT laptop: question sheet left, answer card right (sticky); phone: question, then card */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15100e);--ink:light-dark(#1d1916,#f3ece6);--mut:light-dark(#6b5f58,#ab9f97);--pr:light-dark(#d4452a,#ff7b5d);--tint:light-dark(#fdeee8,#271b17);--rule:light-dark(#efcabd,#4a3129);--ok:light-dark(#17784a,#5fd39a);--bad:light-dark(#a3122a,#ff5f7a);--okt:light-dark(#e3f4ea,#13281d);--badt:light-dark(#fbe3e7,#311519)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,textarea:focus-visible,input:focus-visible{outline:2px solid var(--pr);outline-offset:2px}
+.bar{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:14px;height:52px;padding:0 16px 0 84px;background:var(--bg);border-bottom:1px solid var(--rule)}
+.drag{-webkit-app-region:drag;app-region:drag;align-self:stretch;display:flex;align-items:center}
+.bar nav,.bar button,.stat{-webkit-app-region:no-drag;app-region:no-drag}
+.grow{flex:1;align-self:stretch;-webkit-app-region:drag;app-region:drag}
+.brand{font:800 17px Archivo,sans-serif;letter-spacing:-.01em;white-space:nowrap}
+.brand b{color:var(--pr)}
+.tabs{display:flex;gap:4px;overflow-x:auto}
+.tab{border:0;background:none;padding:6px 10px;border-radius:6px;color:var(--mut);white-space:nowrap}
+.tab[aria-current=true]{background:var(--tint);color:var(--ink);font-weight:600}
+.tab .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--pr);margin-left:6px;vertical-align:middle}
+.stat{display:flex;gap:14px;align-items:center;font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--mut)}
+.stat strong{color:var(--ink);font:700 15px Archivo,sans-serif}
+main{max-width:1240px;margin:0 auto;padding:24px max(4vw,16px) 48px}
+h1{font:700 clamp(28px,4vw,40px)/1.05 Archivo,sans-serif;letter-spacing:-.02em;margin:0 0 6px;text-wrap:balance}
+h2{font:700 20px/1.2 Archivo,sans-serif;margin:0 0 10px}
+.sub{color:var(--mut);margin:0 0 22px;max-width:75ch}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:28px;align-items:start}
+.panel{border:1px solid var(--rule);border-radius:12px;padding:18px}
+.tinted{background:var(--tint);border-color:transparent}
+.modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(14em,1fr));gap:10px;margin-bottom:18px}
+.mode{text-align:left;border:1.5px solid var(--rule);background:var(--bg);border-radius:12px;padding:14px;min-height:44px}
+.mode b{display:block;font:700 16px Archivo,sans-serif;margin-bottom:2px}
+.mode span{color:var(--mut);font-size:14px}
+.mode[aria-pressed=true]{border-color:var(--pr);box-shadow:inset 0 0 0 1px var(--pr)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 18px}
+.chip{border:1px solid var(--rule);background:var(--bg);border-radius:999px;padding:8px 14px;min-height:40px;white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.go{background:var(--pr);color:#fff;border:0;border-radius:10px;padding:12px 20px;font-weight:600;min-height:46px}
+.go:disabled{opacity:.45;cursor:default}
+.ghost{background:none;border:1px solid var(--rule);border-radius:10px;padding:10px 16px;min-height:44px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.lbl{font-weight:600;margin:0 0 4px}
+.list{list-style:none;margin:0;padding:0}
+.list li{padding:9px 0;border-top:1px solid var(--rule);font-size:14px}
+.list li:first-child{border-top:0}
+.pick{width:100%;text-align:left;background:none;border:0;padding:8px 6px;border-radius:8px}
+.pick:hover,.pick[aria-pressed=true]{background:var(--tint)}
+.tinted .pick:hover,.tinted .pick[aria-pressed=true]{background:var(--bg)}
+.tag{display:inline-block;font-size:12px;padding:1px 7px;border-radius:999px;background:var(--tint);color:var(--pr);font-weight:600;margin-right:6px;white-space:nowrap}
+.tinted .tag{background:var(--bg)}
+.hd{color:var(--mut);font-size:13px;overflow-wrap:anywhere}
+.done{text-decoration:line-through;opacity:.55}
+.steps{list-style:none;padding:0;margin:14px 0}
+.steps li{padding:6px 0 6px 26px;position:relative;color:var(--mut)}
+.steps li::before{content:"";position:absolute;left:4px;top:12px;width:10px;height:10px;border-radius:50%;border:2px solid var(--rule)}
+.steps li.on{color:var(--ink)}
+.steps li.on::before{border-color:var(--pr);animation:pulse 1s infinite alternate}
+.steps li.ok::before{background:var(--pr);border-color:var(--pr)}
+@keyframes pulse{to{transform:scale(1.35)}}
+@media(prefers-reduced-motion:reduce){.steps li.on::before{animation:none}}
+.sheet{border:1px solid var(--rule);border-radius:14px;padding:clamp(18px,3vw,32px);background:var(--bg)}
+.qhead{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:12px;color:var(--mut);font-size:13px}
+.qn{font:800 28px Archivo,sans-serif;color:var(--pr)}
+.enun{font:17px/1.6 "Source Serif 4",Georgia,serif;margin:0 0 16px}
+.enun p{margin:0 0 8px}
+.alts{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.alt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;border:1px solid transparent;background:none;border-radius:10px;padding:9px 10px;font:16px/1.5 "Source Serif 4",Georgia,serif}
+.alt:hover{background:var(--tint)}
+.alt[aria-pressed=true]{border-color:var(--pr);background:var(--tint)}
+.bub{flex:none;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--pr);color:var(--pr);display:grid;place-items:center;font:700 13px Inter,sans-serif}
+[aria-pressed=true]>.bub{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.conf{display:flex;gap:6px;flex-wrap:wrap;margin:16px 0 10px}
+textarea,input[type=text],input[type=search]{width:100%;font:16px/1.45 Inter,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--rule);border-radius:10px;padding:10px 12px}
+textarea{min-height:64px;resize:vertical}
+.nav{display:flex;justify-content:space-between;gap:10px;margin-top:16px;flex-wrap:wrap}
+.card{position:sticky;top:68px;border:1.5px solid var(--pr);border-radius:14px;overflow:hidden;max-height:calc(100vh - 84px);display:flex;flex-direction:column}
+.card h3{margin:0;padding:10px 14px;background:var(--pr);color:#fff;font:700 14px Archivo,sans-serif;display:flex;justify-content:space-between}
+.crows{overflow-y:auto}
+.crow{display:grid;grid-template-columns:34px repeat(5,30px) 1fr;align-items:center;gap:4px;padding:5px 10px;border-top:1px solid var(--rule)}
+.crow.cur{background:var(--tint)}
+.crow .n{font:700 13px Archivo,sans-serif;color:var(--pr);text-align:right;padding-right:6px}
+.cb{width:26px;height:26px;border-radius:50%;border:1.5px solid var(--pr);background:none;color:var(--pr);font:600 11px Inter,sans-serif;padding:0}
+.cb.fill{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.cb.gab{background:var(--ok);border-color:var(--ok);color:#fff}
+.cb.wrong{background:var(--bad);border-color:var(--bad);color:#fff}
+.cc{text-align:right;font-weight:700;color:var(--mut)}
+.cardfoot{padding:12px 14px;border-top:1px solid var(--rule);display:grid;gap:8px}
+.res{border-radius:12px;padding:16px;margin-bottom:12px;border:1px solid var(--rule)}
+.res.ok{background:var(--okt);border-color:transparent}
+.res.bad{background:var(--badt);border-color:transparent}
+.res h4{margin:0 0 6px;font:700 16px Archivo,sans-serif;display:flex;gap:8px;flex-wrap:wrap;align-items:baseline}
+.md p{margin:0 0 8px}.md ul{margin:0 0 8px;padding-left:20px}.md h3{font:700 17px Archivo,sans-serif;margin:16px 0 6px}
+.md pre{background:var(--tint);border-radius:8px;padding:10px;overflow-x:auto;font-size:13px}
+.md table,.tb{border-collapse:collapse;margin:8px 0;font-size:14px}
+.md td,.md th,.tb td,.tb th{border-bottom:1px solid var(--rule);padding:6px 10px;text-align:left;vertical-align:top}
+.tb td.r{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.expl{font:16px/1.6 "Source Serif 4",Georgia,serif}
+mark{background:light-dark(#ffe58a,#5a4a10);color:inherit}
+code{font-size:13px;overflow-wrap:anywhere}
+.scroll{overflow-x:auto}
+.big{font:800 clamp(40px,6vw,64px)/1 Archivo,sans-serif;letter-spacing:-.02em}
+.relato{white-space:pre-wrap;font:13px/1.5 ui-monospace,Menlo,monospace;background:var(--tint);border-radius:10px;padding:12px;overflow-x:auto}
+.warn{color:var(--bad)}
+.err{border:1px solid var(--bad);color:var(--bad);border-radius:10px;padding:12px;margin:12px 0;white-space:pre-wrap;overflow-wrap:anywhere}
+.banner{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;background:var(--tint);border-radius:12px;padding:12px 16px;margin-bottom:18px}
+details.cfg{margin-top:26px}
+details.cfg summary{cursor:pointer;color:var(--mut)}
+.gate{max-width:560px;margin:12vh auto;text-align:center;padding:0 16px}
+.slots{display:grid;gap:12px;margin-bottom:18px}
+.slot{text-align:left;border:1.5px solid var(--rule);background:var(--bg);border-radius:12px;padding:14px 16px}
+.slot:disabled{opacity:.55;cursor:default}
+.slot[aria-pressed=true]{border-color:var(--pr);box-shadow:inset 0 0 0 1px var(--pr)}
+.slot b{font:700 16px Archivo,sans-serif}
+.slot ul{margin:8px 0 0;padding-left:18px;font-size:14px}
+@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}.card{position:static;max-height:none}.bar{padding-left:16px}.brand{display:none}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}}
+</style>
+</head>
+<body>
+<header class="bar">
+  <span class="brand drag">Nexus <b>Estudos</b></span>
+  <nav class="tabs" id="tabs" aria-label="Modos"></nav>
+  <span class="grow"></span><div class="stat"><span id="tm"></span><span id="pl"></span></div>
+</header>
+<main id="app"><p class="sub">Carregando…</p></main>
+<script>
+{
+const $ = s => document.querySelector(s);
+const app = $('#app');
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const LS = 'nexus-estudos-v1';
+const pad = n => String(n).padStart(2, '0');
+const iso = d => `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const br = s => s ? s.slice(8,10) + '/' + s.slice(5,7) : '';
+const HOJE = iso(new Date());
+const LETRAS = ['A','B','C','D','E'];
+const MODOS = {
+  revisao: { nome: 'Revisão', prefixo: 'R' },
+  slot: { nome: 'Slot', prefixo: 'P' },
+  aula: { nome: 'Aula', prefixo: '' },
+  caderno: { nome: 'Caderno', prefixo: 'CD' },
+  simulado: { nome: 'Simulado', prefixo: 'R' }
+};
+
+let D = null, SAMPLE = null, HOME = '', TOOLS = false, CTLS = [];
+let stored = {};
+try { stored = JSON.parse(localStorage.getItem(LS) || '{}'); } catch {}
+const S = { cfg: Object.assign({ vault: '~/Documents/nexus', tier: 'default' }, stored.cfg || {}),
+  tab: MODOS[stored.tab] ? stored.tab : 'revisao',
+  sessoes: {}, info: {}, err: '',
+  ui: { revisao: { modo: 's1fila', tempo: 40, materia: '' }, slot: { slot: '', tam: 0 }, aula: { busca: '', escolha: null, aquec: true }, caderno: { nota: '', bloco: '', tam: 20 }, simulado: { tam: 20 } } };
+for (const [k, v] of Object.entries(stored.sessoes || {})) if (v && v.dia === HOJE && MODOS[k]) S.sessoes[k] = v;
+if (stored.sess && stored.sess.dia === HOJE && MODOS[stored.sess.app] && !S.sessoes[stored.sess.app]) S.sessoes[stored.sess.app] = stored.sess;
+Object.defineProperty(S, 'sess', { get() { return S.sessoes[S.tab] || null; }, set(v) { S.sessoes[S.tab] = v; } });
+const save = () => { try { localStorage.setItem(LS, JSON.stringify({ cfg: S.cfg, tab: S.tab, sessoes: S.sessoes })); } catch {} };
+
+/* ---------- cofre: arquivos e scripts ---------- */
+const q = s => "'" + String(s).replace(/'/g, "'\\''") + "'";
+const vault = () => S.cfg.vault.replace(/^~(?=\/|$)/, HOME).replace(/\/+$/, '');
+async function sh(cmd, opt = {}) {
+  const pre = 'export PATH="/Library/Frameworks/Python.framework/Versions/Current/bin:/opt/homebrew/bin:/usr/local/bin:$PATH" LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8 PYTHONIOENCODING=utf-8 PYTHONUTF8=1; cd ' + q(vault()) + ' && ';
+  return D.childProcess.exec(pre + cmd, { cwd: vault(), timeout: opt.timeout || 120000, input: opt.input });
+}
+const rd = rel => D.fs.readFile(vault() + '/' + rel, 'utf8');
+const seguro = rel => typeof rel === 'string' && rel && !rel.startsWith('/') && !rel.split('/').includes('..');
+const notaCache = new Map();
+async function notaPath(nota) {
+  if (notaCache.has(nota)) return notaCache.get(nota);
+  let p = null;
+  for (const dir of ['MATERIAS', 'SEFAZ RS']) if (await D.fs.exists(`${vault()}/${dir}/${nota}.md`)) { p = `${dir}/${nota}.md`; break; }
+  notaCache.set(nota, p); return p;
+}
+let INDICE = null;
+async function indice() {
+  if (INDICE) return INDICE;
+  const out = [];
+  for (const dir of ['MATERIAS', 'SEFAZ RS']) {
+    for (const e of await D.fs.readdir(`${vault()}/${dir}`)) {
+      if (!e.isFile || !/^P\d - .*\.md$/.test(e.name)) continue;
+      const path = `${dir}/${e.name}`, nota = e.name.slice(0, -3);
+      const L = (await rd(path)).split('\n'); let fence = false;
+      L.forEach((l, i) => { if (/^```/.test(l)) fence = !fence; const m = !fence && HRE.exec(l); if (m) out.push({ nota, path, heading: m[2], nivel: m[1].length, linha: i + 1, link: `[[${nota}#${m[2]}]]` }); });
+    }
+  }
+  return INDICE = out;
+}
+const semPont = s => s.replace(/[;:.\s]+$/, '');
+async function acharHeading(heading, nota) {
+  const idx = await indice(); const h = heading.trim();
+  return idx.find(x => x.heading === h && (!nota || x.nota === nota)) || idx.find(x => x.heading === h)
+    || idx.find(x => semPont(x.heading) === semPont(h) && (!nota || x.nota === nota)) || idx.find(x => semPont(x.heading.replace(/^- /, '')) === semPont(h.replace(/^- /, ''))) || null;
+}
+let LOGS = null;
+async function logsTodos() {
+  if (LOGS) return LOGS;
+  const cont = {};
+  for (const e of await D.fs.readdir(vault() + '/Questoes/Aula')) {
+    if (!/^\d{4}-\d\d-\d\d\.md$/.test(e.name)) continue;
+    for (const r of parseLog(await rd('Questoes/Aula/' + e.name))) { const lk = parseLink(r['Heading']); if (lk) { const c = cont[lk.link] || (cont[lk.link] = { n: 0, e: 0 }); c.n++; if (/errada/.test(r['Resultado'] || '')) c.e++; } }
+  }
+  return LOGS = cont;
+}
+
+/* ---------- parsers (puros) ---------- */
+function parseLink(s) {
+  const m = /\[\[([^\]#|]+)#([^\]|]+)\]\]/.exec(s || '');
+  return m ? { nota: m[1].trim(), heading: m[2].trim(), link: `[[${m[1].trim()}#${m[2].trim()}]]` } : null;
+}
+function splitRow(l) {
+  const out = []; let cur = '', d = 0;
+  for (let i = 1; i < l.length; i++) {
+    const c = l[i];
+    if (c === '[' && l[i+1] === '[') { d++; cur += '[['; i++; continue; }
+    if (c === ']' && l[i+1] === ']') { d--; cur += ']]'; i++; continue; }
+    if (c === '|' && d <= 0) { out.push(cur.trim()); cur = ''; continue; }
+    cur += c;
+  }
+  return out;
+}
+function parseLog(txt) {
+  let head = null; const rows = [];
+  for (const l of (txt || '').split('\n')) {
+    if (!l.startsWith('|')) continue;
+    const c = splitRow(l);
+    if (!head) { if (c.includes('Lote')) head = c; continue; }
+    if (/^:?-{3,}/.test(c[0] || '') || c[0] === 'Lote') continue;
+    const o = {}; head.forEach((h, i) => o[h] = c[i] ?? ''); rows.push(o);
+  }
+  return rows;
+}
+const HRE = /^(#{1,6})\s+(.*?)\s*$/;
+function secao(txt, heading, cap = 90, linha = 0) {
+  const L = txt.split('\n'); let i = -1, lev = 0;
+  if (linha) { const m = HRE.exec(L[linha - 1] || ''); if (m && semPont(m[2]) === semPont(heading)) { i = linha - 1; lev = m[1].length; } }
+  for (let k = 0; i < 0 && k < L.length; k++) { const m = HRE.exec(L[k]); if (m && m[2] === heading) { i = k; lev = m[1].length; } }
+  if (i < 0) return null;
+  let j = i + 1;
+  while (j < L.length) { const m = /^(#{1,6})\s/.exec(L[j]); if (m && m[1].length <= lev) break; j++; }
+  const fim = Math.min(j, i + cap);
+  const corpo = L.slice(i, fim).map((x, k) => `${i+1+k}: ${x.length > 700 ? x.slice(0, 700) + '…' : x}`).join('\n');
+  const filhos = [];
+  for (let k = i + 1; k < j; k++) { const m = HRE.exec(L[k]); if (m) { const dm = /\[dom:: *(\d+)\]/.exec(L[k+1] || '') || /\[dom:: *(\d+)\]/.exec(L[k+2] || ''); filhos.push({ heading: m[2], nivel: m[1].length, linha: k + 1, dom: dm ? +dm[1] : null }); } }
+  return { ini: i + 1, fim, total: j, filhos, texto: corpo + (j > fim ? `\n(… o heading segue até a linha ${j}; use ler_linhas para o resto)` : '') };
+}
+function headingAcima(L, idx) { for (let k = idx; k >= 0; k--) { const m = HRE.exec(L[k]); if (m) return m[2]; } return null; }
+function secKey(l) { if (l.includes('🎯')) return 'ilusao'; const m = /^## (\d)\./.exec(l); return m ? 's' + m[1] : 'outro'; }
+function parsePainel(txt) {
+  const out = []; let sec = null, grp = null;
+  for (const l of (txt || '').split('\n')) {
+    if (l.startsWith('## ')) { sec = secKey(l); grp = null; continue; }
+    if (!sec) continue;
+    if (l.startsWith('### ')) { grp = parseLink(l); continue; }
+    if (!/^(\| |- )/.test(l) || /^\| *(---|Conceito|Tópico)/.test(l)) continue;
+    const own = parseLink(l);
+    const lk = own || (l.startsWith('- ') ? grp : null);
+    if (!lk) continue;
+    const ctx = (l.startsWith('|') ? splitRow(l).join(' · ') : l.slice(2)).replace(/\[\[[^\]]+\]\]\s*—?\s*/, '').slice(0, 300);
+    out.push({ ...lk, sec, ctx, angulo: (/ângulo sugerido: \*\*(.+?)\*\*/.exec(l) || [])[1] || '' });
+  }
+  return out;
+}
+function parseS1(txt) {
+  const blocks = []; let cur = null;
+  for (const l of (txt || '').split('\n')) {
+    const m = /^>>> (\d\d:\d\d) · (.+)$/.exec(l);
+    if (m) { cur = { hora: m[1], path: m[2].trim(), linhas: [] }; blocks.push(cur); continue; }
+    if (cur && l.startsWith('    ')) cur.linhas.push(l.slice(4));
+  }
+  return blocks;
+}
+function parsePlano(txt) {
+  const slots = []; let s = null, sec = null, it = null;
+  for (const l of (txt || '').split('\n')) {
+    let m = /^(S\d) · (\d+) min · (.+)$/.exec(l);
+    if (m) { s = { id: m[1], min: +m[2], rotulo: m[3].trim(), itens: [], aula: [] }; slots.push(s); sec = null; it = null; continue; }
+    if (!s) continue;
+    m = /^  (Ler|Fazer questões|Revisar|Corrigir|Completar o slot)\b/.exec(l);
+    if (m) { sec = m[1]; it = null; continue; }
+    m = /^    (\d+)\. (?:\[(.+?)\] )?(.+?)(?:  → (.+?))?(  ✓ feito.*)?\s*$/.exec(l);
+    if (m && sec) { it = { sec, n: +m[1], nota: m[2] || '', topico: m[3].trim(), heading: (m[4] || m[3]).trim(), feito: !!m[5], det: [], min: 10 }; s.itens.push(it); continue; }
+    if (it && /^ {6,}\S/.test(l)) { it.det.push(l.trim()); const t = /⏱ (\d+)–(\d+) min/.exec(l); if (t) it.min = Math.max(5, +t[2] - +t[1]); }
+    m = /→ “\/aula (.+?) › (.+?)”/.exec(l); if (m) s.aula.push({ nota: m[1].trim(), heading: m[2].trim() });
+  }
+  return slots;
+}
+function parseFilaAula(txt) {
+  const out = []; let sec = null, cur = null;
+  for (const l of (txt || '').split('\n')) {
+    const h = /^== (.+?) \(\d+\)/.exec(l);
+    if (h) { sec = /Voltam hoje/.test(h[1]) ? 'volta' : /Dominados que vencem/.test(h[1]) ? 'dominado' : null; cur = null; continue; }
+    if (!sec) continue;
+    const m = /^- (\[\[[^\]]+\]\]) — (.+)$/.exec(l);
+    if (m) { const lk = parseLink(m[1]); cur = lk ? { ...lk, conceito: m[2].trim(), sec, ilusao: false, angulo: '' } : null; if (cur) out.push(cur); continue; }
+    if (cur && /🎯certeza/.test(l)) cur.ilusao = true;
+    const a = /ângulo sugerido: (.+)$/.exec(l); if (cur && a) cur.angulo = a[1].trim();
+  }
+  return out;
+}
+function parseBloco(txt) {
+  const topicos = []; let t = null;
+  const L = (txt || '').split('\n');
+  const head = L.find(l => /TEC ligado/.test(l)) || '';
+  for (const l of L) {
+    const m = /^## (\d+)\. (.+?)\s+\(linha (\d+) · dom (\S+) · (\d+) heading/.exec(l);
+    if (m) { t = { n: +m[1], titulo: m[2].trim(), linha: +m[3], dom: m[4], corpo: [], banco: [], ameaca: 0 }; topicos.push(t); continue; }
+    if (/^## /.test(l)) { t = null; continue; }
+    if (!t) continue;
+    t.corpo.push(l);
+    if (/^\s+- \[/.test(l)) t.ameaca += /ilusão|volta hoje/.test(l) ? 2 : 1;
+    const ce = /caderno de erros \((\d+)\)/.exec(l); if (ce) t.ameaca += +ce[1];
+    if (/NUNCA TREINADO/.test(l)) t.ameaca += 3;
+    const b = /^\s+- (.+?) · .*?(Questoes\/[^·]+?\.md):(\d+)/.exec(l);
+    if (b) { const cob = l.includes('✓ coberta'); t.banco.push({ chave: b[1].trim(), path: b[2].trim(), linha: +b[3], coberta: cob }); if (!cob) t.ameaca += 1; }
+  }
+  return { head: head.trim(), topicos };
+}
+
+/* ---------- levantamentos ---------- */
+async function levantarS1() {
+  const dias = (await D.fs.readdir(vault() + '/Questoes/Aula')).map(e => e.name).filter(n => /^\d{4}-\d\d-\d\d\.md$/.test(n)).map(n => n.slice(0, 10)).filter(d => d < HOJE).sort();
+  const ontem = dias.at(-1) || '';
+  const cal = iso(new Date(Date.now() - 864e5));
+  const rowsHoje = parseLog(await rd(`Questoes/Aula/${HOJE}.md`).catch(() => ''));
+  const jaHoje = new Set(rowsHoje.filter(r => /^R\d+/.test(r['Lote'])).map(r => r['Conceito']));
+  const alvos = []; const vistos = new Set(); let revistos = 0;
+  if (ontem) {
+    for (const r of parseLog(await rd(`Questoes/Aula/${ontem}.md`))) {
+      if (!/^(errada|certa-motivo-errado)$/.test(r['Resultado'] || '')) continue;
+      const lk = parseLink(r['Heading']); if (!lk) continue;
+      const k = lk.link + '|' + r['Conceito']; if (vistos.has(k)) continue; vistos.add(k);
+      if (jaHoje.has(r['Conceito'])) { revistos++; continue; }
+      const ilusao = (r['Conf'] || '').includes('!');
+      alvos.push({ ...lk, tipo: 'erro', conceito: r['Conceito'], ilusao, motivo: `errou em ${br(ontem)}${ilusao ? ' com certeza (ilusão de saber)' : ''}, lote ${r['Lote']}, ângulo usado: ${r['Ângulo'] || '—'}, nível ${r['Nível'] || '—'}` });
+    }
+    alvos.sort((a, b) => b.ilusao - a.ilusao);
+    try {
+      for (const e of await D.fs.readdir(vault() + '/Questoes/Diario')) {
+        if (!e.name.startsWith(ontem) || e.name.includes('(aula)')) continue;
+        const t = await rd('Questoes/Diario/' + e.name);
+        const ini = t.search(/^## Erros a revisar\s*$/m); const resto = ini < 0 ? [] : t.slice(ini).split('\n').slice(1); const fimS = resto.findIndex(x => x.startsWith('## '));
+        for (const l of (fimS < 0 ? resto : resto.slice(0, fimS))) {
+          const lk = parseLink(l); if (!l.startsWith('- ') || !lk) continue;
+          alvos.push({ ...lk, tipo: 'tec', conceito: '', motivo: 'caderno do TEC de ' + br(ontem), extra: l.slice(2, 500) });
+        }
+      }
+    } catch {}
+  }
+  const mex = [];
+  if (cal === ontem) {
+    const r = await sh("sh PY/s1-ontem.sh -p | awk '/^>>> /{k=($0 ~ / · (MATERIAS|SEFAZ RS)\\//)} k'", { timeout: 60000 });
+    for (const b of parseS1(r.stdout)) {
+      if (!/^(MATERIAS|SEFAZ RS)\//.test(b.path)) continue;
+      const txt = await rd(b.path).catch(() => null); if (!txt) continue;
+      const L = txt.split('\n'); const porH = new Map();
+      for (const d of b.linhas) {
+        const k = d.trim().slice(0, 60); if (k.length < 12) continue;
+        const idx = L.findIndex(x => x.includes(k)); if (idx < 0) continue;
+        const h = headingAcima(L, idx); if (!h) continue;
+        if (!porH.has(h)) porH.set(h, []); porH.get(h).push(`${idx+1}: ${L[idx].slice(0, 400)}`);
+      }
+      const nota = b.path.replace(/^.*\//, '').replace(/\.md$/, '');
+      [...porH].slice(0, 2).forEach(([h, ls]) => mex.push({ nota, heading: h, link: `[[${nota}#${h}]]`, tipo: 'mexida', conceito: '', motivo: `nota mexida em ${br(ontem)} às ${b.hora}: item de recuperação sobre o que entrou`, extra: 'linhas que entraram ou foram grifadas:\n' + ls.slice(0, 6).join('\n') }));
+    }
+  }
+  return { ontem, cal, revistos, alvos: [...alvos, ...mex] };
+}
+async function levantarFila() {
+  const r = await sh('python3 PY/revisao-fila.py', { timeout: 120000 });
+  if (r.code) throw new Error('revisao-fila.py falhou: ' + (r.stderr || r.stdout).slice(0, 400));
+  const txt = await rd('Painel/Fila de revisão por tópico.md');
+  const resumo = (/\*\*Hoje \([^)]*\):\*\*([^\n]*)/.exec(txt) || [])[1] || '';
+  const ordem = ['ilusao', 's1', 's2', 's6', 's4', 's3', 's5'];
+  const itens = parsePainel(txt).filter(x => ordem.includes(x.sec)).sort((a, b) => ordem.indexOf(a.sec) - ordem.indexOf(b.sec));
+  return { resumo: resumo.trim(), itens };
+}
+const SECNOME = { ilusao: '🎯 ilusão de saber', s1: 'reler antes de refazer', s2: 'refazer questões', s3: 'esquecimento ou agenda vencida', s4: 'conceito que volta hoje', s5: 'dominado que vence (manutenção)', s6: 'reincidente do caderno sem treino' };
+async function escolherFila(s, n, materia, capNota) {
+  const f = s.fila || (s.fila = await levantarFila());
+  const usados = new Set(s.usados || []);
+  const pend = (s.voltar || []).map(t => ({ ...t, motivo: 'errou na rodada anterior: volta em outro ângulo, um nível abaixo' }));
+  const out = []; const porNota = {}; let dom = 0; const cap = materia ? 99 : (capNota || 1);
+  for (const c of [...pend, ...f.itens]) {
+    if (out.length >= n + 2) break;
+    if (materia && c.nota !== materia) continue;
+    if (!pend.includes(c) && usados.has(c.link)) continue;
+    if (out.some(o => o.link === c.link)) continue;
+    if ((porNota[c.nota] || 0) >= cap) continue;
+    if (c.sec === 's5' && dom >= Math.max(1, Math.floor(n / 5))) continue;
+    if (!(await notaPath(c.nota))) continue;
+    if (c.sec === 's5') dom++;
+    porNota[c.nota] = (porNota[c.nota] || 0) + 1;
+    out.push(c.tipo ? c : { ...c, tipo: 'fila', conceito: ['ilusao', 's4', 's5'].includes(c.sec) ? c.ctx.split(' — ')[0].split(' · ')[0].replace(/\s*\(rodada \d+\)$/, '') : '', motivo: (SECNOME[c.sec] || c.sec) + ' · ' + c.ctx });
+  }
+  s.voltar = [];
+  return out;
+}
+async function levantarPlano() {
+  const r = await sh('python3 PY/plano-dia.py --texto', { timeout: 120000 });
+  if (r.code) throw new Error('plano-dia.py falhou: ' + (r.stderr || r.stdout).slice(0, 400));
+  return parsePlano(r.stdout);
+}
+async function aquecimentoAlvos(excluirNota) {
+  const r = await sh('python3 PY/aula-fila.py | head -400', { timeout: 90000 });
+  const ent = parseFilaAula(r.stdout);
+  const ord = [...ent.filter(e => e.ilusao), ...ent.filter(e => e.sec === 'volta' && !e.ilusao), ...ent.filter(e => e.sec === 'dominado')];
+  const out = [];
+  for (const e of ord) { if (out.length >= 3) break; if (out.some(o => o.link === e.link) || e.nota === excluirNota) continue; if (!(await notaPath(e.nota))) continue;
+    out.push({ ...e, tipo: 'aquec', motivo: e.ilusao ? '🎯 ilusão de saber (aquecimento)' : e.sec === 'dominado' ? 'dominado que vence hoje (aquecimento)' : 'conceito que volta hoje (aquecimento)' }); }
+  return out;
+}
+
+async function contexto(alvos, passo, opt = {}) {
+  const ctx = {}; const uniq = [...new Map(alvos.map(a => [a.link, a])).values()];
+  let i = 0;
+  const work = async a => {
+    const path = await notaPath(a.nota); const c = { path };
+    if (path) {
+      const txt = await rd(path); c.sec = secao(txt, a.heading, opt.cap || 90, a.linha || 0);
+      if (c.sec && opt.fila !== false) {
+        const [f, p] = await Promise.all([sh(`python3 PY/aula-fila.py ${q(path)} ${q(a.heading)}`, { timeout: 90000 }), sh(`python3 PY/pontos-heading.py ${q(path)} ${q(a.heading)}`, { timeout: 60000 })]);
+        c.fila = (f.stdout || '').split('\n').filter(l => !/^== .*\(0\) ==$/.test(l)).join('\n').slice(0, 3500);
+        c.pontos = (p.stdout || '').slice(0, 2500);
+      }
+      if (c.sec && opt.risco) { const r = await sh(`python3 PY/risco-heading.py ${q(path)} ${q(a.heading)}`, { timeout: 60000 }); c.risco = (r.stdout || '').slice(0, 3000); }
+    }
+    ctx[a.link] = c; passo(`Lendo os headings (${++i} de ${uniq.length})`);
+  };
+  const fila = [...uniq];
+  await Promise.all(Array.from({ length: 4 }, async () => { while (fila.length) await work(fila.shift()); }));
+  return ctx;
+}
+
+/* ---------- regras do cofre (lidas das skills) ---------- */
+const REG = {};
+async function regra(skill, de, ate) {
+  const k = skill + de + ate; if (REG[k] !== undefined) return REG[k];
+  const t = await rd(`.agents/skills/${skill}`).catch(() => '');
+  const i = t.indexOf(de); const j = ate ? t.indexOf(ate, i + 1) : -1;
+  return REG[k] = i < 0 ? '' : t.slice(i, j < 0 ? undefined : j);
+}
+const regrasLote = () => regra('aula/SKILL.md', '## Passo 4', '## Passo 5');
+const regrasCorr = () => regra('aula/SKILL.md', '## Passo 5', '## Passo 6');
+const regrasReg = () => regra('aula/registro.md', '## Campos', '## Relato');
+async function regrasModo(app, fase) {
+  if (app === 'revisao' || app === 'simulado') return fase === 'montar' ? regra('revisao/SKILL.md', '## Passo 1', '## Passo 3') : regra('revisao/SKILL.md', '## Passo 3', '## Passo 4');
+  if (app === 'slot') return fase === 'montar' ? regra('slot/SKILL.md', '## Passo 2', '## Passo 3') : regra('slot/SKILL.md', '## Passo 3', '## Passo 4');
+  if (app === 'caderno') return fase === 'montar' ? regra('caderno/SKILL.md', '## Passo 2', '## Passo 3') : regra('caderno/SKILL.md', '## Passo 3', '## Passo 4');
+  if (app === 'aula') return fase === 'montar' ? regra('aula/SKILL.md', '## Passo 1', '## Passo 3') : '';
+  return '';
+}
+
+/* ---------- Claude ---------- */
+const TOOLS_DEF = passo => [
+  { name: 'ler_linhas', description: 'Lê linhas de um arquivo do cofre (caminho relativo à raiz, ex. "MATERIAS/P1 - Penal.md", "Questoes/Cadernos/<matéria>/<arquivo>.md" ou ".vault-meta/pdf-md/<arquivo>.md"), numeradas. Até 160 linhas por chamada.',
+    inputSchema: { type: 'object', properties: { arquivo: { type: 'string' }, inicio: { type: 'integer' }, fim: { type: 'integer' } }, required: ['arquivo', 'inicio', 'fim'] },
+    async execute(i) { const a = String(i.arquivo); if (!seguro(a)) throw new Error('caminho inválido'); const ini = Math.max(1, Number(i.inicio) | 0), fim = Math.min(ini + 159, Number(i.fim) | 0 || ini + 80);
+      passo?.(`Claude lendo ${a.replace(/^.*\//, '')} (${ini}–${fim})`);
+      const L = (await rd(a)).split('\n'); return L.slice(ini - 1, fim).map((x, k) => `${ini + k}: ${x.slice(0, 700)}`).join('\n') || '(sem linhas)'; } },
+  { name: 'buscar', description: 'grep sem diferenciar maiúsculas num arquivo ou pasta do cofre (padrão: .vault-meta/pdf-md, o texto extraído das leis e PDFs). Devolve até 40 linhas "arquivo:linha:texto". Use para achar a fonte (lei, PDF) de um ponto da nota.',
+    inputSchema: { type: 'object', properties: { termo: { type: 'string' }, onde: { type: 'string' } }, required: ['termo'] },
+    async execute(i) { const onde = String(i.onde || '.vault-meta/pdf-md'); if (!seguro(onde)) throw new Error('caminho inválido');
+      passo?.(`Claude buscando "${String(i.termo).slice(0, 40)}"`);
+      const r = await sh(`grep -rniF -m 15 -- ${q(String(i.termo))} ${q(onde)} | cut -c1-320 | head -40`, { timeout: 30000 }); return r.stdout || '(nada achado)'; } }
+];
+function falha(e) {
+  const m = { not_granted: 'Você não permitiu o app usar o Claude.', sampling_disabled: 'O Claude não está disponível para esta conta.', rate_limited: 'Limite de uso do Claude atingido. Tente daqui a pouco.', session_expired: 'Sessão do Claude expirou: entre de novo no app do Claude.', cancelled: 'Parado.', invalid_json: 'O Claude devolveu um formato inválido. Tente de novo.', refused: 'O Claude recusou o pedido.', prompt_too_large: 'Contexto grande demais para uma chamada.' };
+  return (e && m[e.code]) || (e && (e.message || e.code)) || String(e);
+}
+const AVISO_FERRAMENTAS = 'FERRAMENTAS (ler_linhas, buscar): use só quando o material abaixo não bastar; faça todas as leituras de que precisa de uma vez, com chamadas em paralelo, e no máximo 2 rodadas de ferramentas.';
+async function pedir(prompt, { tools = false, json = true, rotulo = 'Claude', passo, onText, s = null } = {}) {
+  const ctl = new AbortController(); ctl.s = s; CTLS.push(ctl);
+  const opt = { signal: ctl.signal, modelTier: S.cfg.tier, onText: ({ text }) => { passo?.(`${rotulo}: escrevendo (${text.length.toLocaleString('pt-BR')} caracteres)`); onText?.(text); } };
+  if (tools && TOOLS) opt.tools = TOOLS_DEF(passo); else opt.cache = false;
+  try { return json ? await SAMPLE.json(prompt, opt) : (await SAMPLE(prompt, opt)).text; } finally { CTLS = CTLS.filter(c => c !== ctl); }
+}
+async function emParalelo(tarefas, lim = 3) {
+  const res = new Array(tarefas.length); let i = 0;
+  await Promise.all(Array.from({ length: Math.min(lim, tarefas.length) }, async () => { while (i < tarefas.length) { const k = i++; res[k] = await tarefas[k](); } }));
+  return res;
+}
+
+const SCHEMA_RODADA = `{
+ "itens": [{
+  "alvo": 1,
+  "nivel": "iniciante | intermediário | avançado",
+  "angulo": "definição | caso prático | exceção | comparação | sequência",
+  "estilo": "FCC | drill",
+  "motivo": "por que este item, uma linha",
+  "tema": "sub-heading ou tema curto, para o cabeçalho",
+  "enunciado": "texto do item; **negrito** no termo do comando (correta, incorreta, exceto); itens I, II, III em linhas separadas com \\n",
+  "alternativas": [{"letra": "A", "texto": "…", "origem": "[[Nota#Heading]] ou Q<n> (só em item combinado)"}, … as 5, A a E; drill: []],
+  "gab": "C (drill: Certo ou Errado)",
+  "pontos": [{"heading": "[[Nota#Heading exato, o mais específico]]", "conceito": "até ~12 palavras, sem |"}],
+  "questao": "só em questão leve de banco: <idCaderno>:Q<n> ou <prova>#Q<n> (várias separadas por vírgula); senão vazio",
+  "fonte_banco": "só em questão leve: prova ou caderno curto, ex. SEFAZ-SP 2025",
+  "fonte": "MATERIAS/<nota>.md:<linha> · outra fonte lida (pdf-md:linha)",
+  "lastro": "frase curta copiada da linha lida que decide o gabarito"
+ }],
+ "fora": [{"alvo": 3, "motivo": "uma linha (ex.: ponto nunca visto, vai para a /aula; sem linha que sustente; questão sem lastro no cofre)"}],
+ "aviso": "opcional, uma linha (ex.: a nota diverge da fonte em X)"
+}`;
+
+function blocoAlvos(alvos, ctx) {
+  const ja = {};
+  return alvos.map((a, i) => {
+    const c = ctx[a.link] || {};
+    const l = [`### Alvo ${i + 1} — ${a.link}${a.cota ? ` · ${a.cota} item(ns) deste alvo` : ''}`, `motivo: ${a.motivo}`];
+    if (a.conceito) l.push(`conceito do log (copie a redação EXATA em pontos[].conceito; se estiver cortado com "…", pegue a redação inteira na fila abaixo): ${a.conceito}`);
+    if (a.angulo) l.push(`ângulo sugerido: ${a.angulo}`);
+    if (a.extra) l.push(a.extra);
+    if (ja[a.link]) l.push(`(arquivo, fila e trecho: os mesmos do Alvo ${ja[a.link]})`);
+    else {
+      ja[a.link] = i + 1;
+      if (!c.path) l.push('NOTA NÃO ENCONTRADA no cofre: ponha este alvo em "fora".');
+      else if (!c.sec) l.push(`arquivo ${c.path}: HEADING NÃO ENCONTRADO: ponha em "fora".`);
+      else {
+        l.push(`arquivo: ${c.path}`);
+        if (c.sec.filhos.length) l.push('sub-headings (território): ' + c.sec.filhos.map(f => `${f.heading} (linha ${f.linha}${f.dom != null ? `, dom ${f.dom}` : ''})`).join(' · '));
+        if (c.fila) l.push('fila da /aula para este heading (aula-fila.py):\n' + c.fila);
+        if (c.pontos) l.push('pontos de caderno (pontos-heading.py):\n' + c.pontos);
+        if (c.risco) l.push('provas e erros (risco-heading.py):\n' + c.risco);
+        l.push(`trecho lido (${c.path}, linhas ${c.sec.ini}–${c.sec.fim}):\n${c.sec.texto}`);
+      }
+    }
+    return l.join('\n');
+  }).join('\n\n');
+}
+
+function validos(res) {
+  return (res?.itens || []).filter(it => it && it.enunciado && Array.isArray(it.pontos) && it.pontos.length && it.pontos.every(p => parseLink(p.heading) && p.conceito)
+    && (it.estilo === 'drill' ? /^(Certo|Errado)$/.test(it.gab) : (Array.isArray(it.alternativas) && it.alternativas.length === 5 && LETRAS.includes(it.gab))))
+    .map(it => { it.pontos.forEach(p => { p.heading = parseLink(p.heading).link; p.conceito = String(p.conceito).replace(/\|/g, '/'); });
+      if (it.estilo !== 'drill') it.alternativas = LETRAS.map((L, k) => ({ letra: L, texto: String(it.alternativas[k]?.texto ?? it.alternativas[k] ?? ''), origem: it.alternativas[k]?.origem || '' }));
+      it.nota = parseLink(it.pontos[0].heading).nota; return it; });
+}
+function intercalar(itens) {
+  const fila = [...itens], out = [];
+  while (fila.length) { const prev = out.at(-1)?.nota; let k = fila.findIndex(x => x.nota !== prev); if (k < 0) k = 0; out.push(fila.splice(k, 1)[0]); }
+  return out;
+}
+function embaralhar(itens, ultima) {
+  let best = null;
+  for (let t = 0; t < 30; t++) {
+    const seq = [], cnt = {};
+    const lim = itens.length <= 6 ? 2 : Math.ceil(itens.length / 4);
+    const out = itens.map(it => {
+      if (it.estilo === 'drill') { seq.push(it.gab[0]); return it; }
+      const n = seq.length;
+      const ops = LETRAS.filter(x => !(n >= 2 && seq[n-1] === x && seq[n-2] === x) && (cnt[x] || 0) < lim);
+      const alvo = ops.length ? ops[Math.floor(Math.random() * ops.length)] : it.gab;
+      seq.push(alvo); cnt[alvo] = (cnt[alvo] || 0) + 1;
+      const alts = it.alternativas.map(a => ({ ...a })); const iG = LETRAS.indexOf(it.gab), iA = LETRAS.indexOf(alvo);
+      [alts[iG].texto, alts[iA].texto] = [alts[iA].texto, alts[iG].texto];
+      [alts[iG].origem, alts[iA].origem] = [alts[iA].origem, alts[iG].origem];
+      return { ...it, alternativas: alts, gab: alvo };
+    });
+    best = { itens: out, seq: seq.join('') };
+    if (best.seq !== ultima) break;
+  }
+  return best;
+}
+function grupos(alvos, porChamada) {
+  if (!alvos.some(a => a.cota)) return [alvos];
+  const g = []; let cur = [], soma = 0;
+  for (const a of alvos) { if (cur.length && soma + (a.cota || 0) > porChamada) { g.push(cur); cur = []; soma = 0; } cur.push(a); soma += a.cota || 0; }
+  if (cur.length) g.push(cur);
+  return g;
+}
+
+async function construir({ s, app, tipo, tarefa, alvos, ctx, passo, porChamada = 8 }) {
+  const [rl, rm] = await Promise.all([regrasLote(), regrasModo(app, 'montar')]);
+  const ult = (s.rodadas || []).at(-1);
+  const gs = grupos(alvos, porChamada);
+  const partes = await emParalelo(gs.map((g, gi) => async () => {
+    const n = g.reduce((s, a) => s + (a.cota || 0), 0);
+    const prompt = `Você monta questões para o Pedro, que estuda para Auditor Fiscal da Receita Estadual do RS (banca FCC), no app de estudos do cofre Obsidian "nexus". Português do Brasil.
+
+O app mostra as questões, recolhe as respostas (letra, confiança ! ou ? e comentário) e grava o registro. Por isso, das regras abaixo IGNORE: layout no chat, molde de resposta, linha de resposta, rótulo "item ilustrativo", envio em duas mensagens, comandos de registro e de leitura de arquivos que você não tem. Todo o resto vale: estilo FCC, níveis, regra do endereço, um eixo por distrator, lastro, conceito, ângulo, questão leve.
+
+TAREFA: ${tarefa}${gs.length > 1 ? `\nEsta é a parte ${gi + 1} de ${gs.length} da bateria: monte ${n} item(ns), a cota de cada alvo abaixo.` : n ? `\nMonte ${n} item(ns), pela cota indicada nos alvos.` : ''}
+
+LASTRO: cada item só com fato que está no material abaixo (linhas numeradas) ou que você ler com as ferramentas (a fonte da lei costuma estar em .vault-meta/pdf-md; as questões dos cadernos em Questoes/Cadernos). "fonte" cita nota:linha. Sem linha que sustente, sem item: ponha o alvo em "fora" com o motivo. Nunca invente artigo, número, prazo ou exceção. "pontos[].heading" é o heading MAIS ESPECÍFICO onde o conceito está escrito, copiado exatamente como aparece no trecho (sem o "#" do markdown), no formato [[Nota#Heading]]. Questão leve de banco: reescreva (nunca copie o texto do TEC ou da prova) e preencha "questao" com a chave.
+GABARITO: distribua as letras certas (nunca 3 iguais seguidas); a certa não pode ser sempre a mais longa. O app ainda reembaralha.${ult?.seq ? `\nÚltima sequência de gabaritos: ${ult.seq}.` : ''}
+${TOOLS ? AVISO_FERRAMENTAS : ''}
+
+Responda SÓ com JSON neste formato:
+${SCHEMA_RODADA}
+
+===== REGRAS DO COFRE: /aula, Passo 4 (níveis, estilo FCC, endereço) =====
+${rl}
+${rm ? `===== REGRAS DO COFRE: /${app === 'simulado' ? 'revisao' : app} =====\n${rm}` : ''}
+===== ALVOS =====
+${blocoAlvos(g, ctx)}`;
+    const res = await pedir(prompt, { tools: true, rotulo: gs.length > 1 ? `Claude montando (parte ${gi + 1} de ${gs.length})` : 'Claude montando', passo, s });
+    return { itens: validos(res), fora: (res?.fora || []).map(f => ({ ...f, alvoLink: g[(f.alvo | 0) - 1]?.link || '' })), aviso: res?.aviso || '' };
+  }), 3);
+  let itens = partes.flatMap(p => p.itens);
+  if (!itens.length) throw new Error('O Claude não devolveu nenhum item válido. ' + partes.map(p => p.aviso).join(' '));
+  if (itens.length > 3) itens = intercalar(itens);
+  const emb = embaralhar(itens, ult?.seq || '');
+  return { tipo, app, itens: emb.itens.map((it, k) => ({ ...it, id: String(k + 1), resp: { marcou: '', conf: '', coment: '' } })), seq: emb.seq, fora: partes.flatMap(p => p.fora), aviso: partes.map(p => p.aviso).filter(Boolean).join(' · '), ctx, cur: 0, t0: Date.now() };
+}
+
+/* ---------- correção ---------- */
+const CORR_MODO = {
+  revisao: 'Na /revisao a correção é CURTA: acertou, uma linha; errou, o CONCEITO em uma frase, "X → Y" e a pegadinha.',
+  simulado: 'Simulado da /revisao: correção CURTA: acertou, uma linha; errou, o CONCEITO em uma frase, "X → Y" e a pegadinha.',
+  slot: 'Correção ENXUTA da /slot: certa sem chute, 1 linha; certa com ?, errada ou certa-motivo-errado, 2 a 4 linhas com o conceito, por que a marcada erra e a fonte. Questão de caderno combinada: "A ← Q3, C ← Q7".',
+  caderno: 'Correção ENXUTA da /caderno: certa sem chute, 1 linha; certa com ?, errada ou certa-motivo-errado, 2 a 4 linhas com o conceito, por que a marcada erra e a fonte.',
+  aula: 'Correção COMPLETA da /aula (Passo 5): acertou, uma linha com o porquê; errou, o conceito em uma frase simples, o que mudou (X → Y), o texto literal do dispositivo com o dado trocado em **negrito**, a pegadinha em uma linha; reincidência, diga.'
+};
+async function corrigir(rod, passo, s) {
+  const app = rod.app;
+  const [rc, rr, rm] = await Promise.all([regrasCorr(), regrasReg(), regrasModo(app, 'corrigir')]);
+  const cadernos = (await D.fs.readdir(vault() + '/Erradas')).map(e => e.name).filter(n => n.startsWith('ERRO ')).map(n => n.replace(/\.md$/, ''));
+  const partes = []; for (let i = 0; i < rod.itens.length; i += 8) partes.push(rod.itens.slice(i, i + 8));
+  const ctxDe = h => rod.ctx?.[h] || Object.values(rod.ctx || {}).find(x => x.path && h.startsWith(`[[${x.path.replace(/^.*\//, '').replace(/\.md$/, '')}#`));
+  const res = await emParalelo(partes.map((parte, pi) => async () => {
+    const itensTxt = parte.map(it => {
+      const alts = it.estilo === 'drill' ? '(drill: Certo/Errado)' : it.alternativas.map(a => `(${a.letra}) ${a.texto}${a.origem ? `   [origem: ${a.origem}]` : ''}`).join('\n');
+      return `### Item ${it.id} — ${it.nivel}, ${it.angulo}, ${it.estilo}${it.questao ? `, questão leve ${it.questao}` : ''}
+pontos: ${it.pontos.map(p => `${p.heading} — ${p.conceito}`).join(' ; ')}
+enunciado: ${it.enunciado}
+${alts}
+gabarito: ${it.gab} · fonte: ${it.fonte} · lastro: ${it.lastro}
+PEDRO MARCOU: ${it.resp.marcou} · confiança: ${it.resp.conf === '!' ? '! (certeza)' : it.resp.conf === '?' ? '? (chute)' : 'sem marca (média)'}${it.resp.coment ? ` · comentário dele: "${it.resp.coment}"` : ''}
+resultado pelo gabarito: ${it.resp.marcou === it.gab ? 'acertou a letra' : 'ERROU'}`;
+    }).join('\n\n');
+    const trechos = [...new Set(parte.filter(it => it.resp.marcou !== it.gab || it.resp.coment).flatMap(it => it.pontos.map(p => p.heading)))]
+      .map(h => { const c = ctxDe(h); return c?.sec ? `### ${h} (${c.path}, linhas ${c.sec.ini}–${c.sec.fim})\n${c.sec.texto}` : ''; }).filter((x, i, a) => x && a.indexOf(x) === i).join('\n\n');
+    const prompt = `Você corrige questões do Pedro (AFRE SEFAZ-RS, banca FCC) no app de estudos do cofre "nexus". Português do Brasil, direto, menos jargão.
+
+${CORR_MODO[app] || CORR_MODO.revisao} Destaque certeza-e-errou (ilusão de saber: diga com todas as letras) e chute-e-acertou (acerto frágil, volta em outro ângulo). O app grava o registro com o seu bloco "erro" pelo PY/aula-registrar.py: siga os CAMPOS DO REGISTRO abaixo. IGNORE as instruções de ordem de mensagem, ferramentas, AskUserQuestion, comandos, tabela parcial e Leitura (o app faz a tabela e a Leitura).
+
+Resultado: "errada" se a letra não bate com o gabarito; "certa" se bate; "certa-motivo-errado" só se bate e o comentário dele mostra raciocínio errado. Item combinado (mais de um ponto): devolva "pontos" com o resultado de cada ponto ("errada" só no ponto que ele errou: o da alternativa que marcou ou o da certa que não marcou).
+"desconhecimento": true quando o erro mostra que ele não entende o ponto (não só confundiu um detalhe): o app manda o heading para a /aula.
+Bloco "erro": obrigatório em errada e certa-motivo-errado, null nos outros. NÃO repita enunciado nem alternativas (o app preenche). "caderno" é um destes: ${cadernos.join(', ')}. "grifos": só com trecho copiado EXATAMENTE de uma linha numerada dos TRECHOS LIDOS (curto, sem marcação no meio, nunca heading nem linha inteira); sem certeza do texto exato, grifos: []. "fonte" no formato \`<arquivo>:<linha>\`.
+"correcao": markdown curto (negrito, listas, ==termo==; sem HTML).
+
+Responda SÓ com JSON:
+{"itens":[{"id":"1","resultado":"certa|errada|certa-motivo-errado","desconhecimento":false,"correcao":"…","pontos":[{"heading":"[[…]]","conceito":"…","resultado":"…"}] (só item combinado),"erro":{"caderno":"ERRO …","materia":"…","tema":"…","resumo":"…","resposta":"…","fonte":"…","quadro":"opcional","pegadinha":"opcional","macete":"opcional","literal":{"titulo":"…","texto":"…"} (opcional),"tutor":"3 a 4 linhas com ==termo==","grifos":[{"nota":"MATERIAS/<nota>.md","linha":123,"trecho":"…"}]} ou null}],
+ "diagnostico":"1 a 2 linhas: o que os erros têm em comum (termo trocado, contaminação, número, leitura apressada), ilusões de saber, chutes certos; sem elogio vazio"}
+
+===== REGRAS DE CORREÇÃO (Passo 5 da /aula) =====
+${rc}
+${rm ? `===== CORREÇÃO NA /${app} =====\n${rm}` : ''}
+===== CAMPOS DO REGISTRO (registro.md) =====
+${rr}
+===== ITENS E RESPOSTAS =====
+${itensTxt}
+===== TRECHOS LIDOS (para fonte e grifos) =====
+${trechos || '(nenhum)'}`;
+    return pedir(prompt, { rotulo: partes.length > 1 ? `Claude corrigindo (parte ${pi + 1} de ${partes.length})` : 'Claude corrigindo', passo, s });
+  }), 3);
+  const por = Object.fromEntries(res.flatMap(r => r?.itens || []).map(x => [String(x.id), x]));
+  for (const it of rod.itens) {
+    const c = por[it.id] || {};
+    const r = it.resp.marcou === it.gab ? (c.resultado === 'certa-motivo-errado' ? 'certa-motivo-errado' : 'certa') : 'errada';
+    it.corr = { resultado: r, texto: c.correcao || '', erro: r === 'certa' ? null : (c.erro || null), pontos: Array.isArray(c.pontos) ? c.pontos : null, desc: !!c.desconhecimento };
+  }
+  rod.placar = `${rod.itens.filter(i => i.corr.resultado === 'certa').length} de ${rod.itens.length}`;
+  rod.diag = res.map(r => r?.diagnostico).filter(Boolean).join(' ');
+}
+
+function montarRegistro(rod) {
+  return { lote: rod.lote, origem: rod.origem, itens: rod.itens.map(it => {
+    const o = { angulo: it.angulo, marcou: it.resp.marcou, gab: it.gab, estilo: it.estilo === 'drill' ? 'drill' : 'FCC', conf: it.resp.conf, nivel: it.nivel };
+    if (it.questao) o.questao = String(it.questao);
+    const r = it.corr.resultado;
+    if (it.pontos.length > 1) {
+      const dados = it.corr.pontos && it.corr.pontos.length === it.pontos.length ? it.corr.pontos : null;
+      const errPonto = r === 'certa' ? null : (it.alternativas.find(a => a.letra === it.resp.marcou)?.origem || it.alternativas.find(a => a.letra === it.gab)?.origem || it.pontos[0].heading);
+      o.pontos = it.pontos.map((p, k) => ({ heading: p.heading, conceito: p.conceito,
+        resultado: r === 'certa' ? 'certa' : dados ? (dados[k].resultado || 'certa') : (parseLink(errPonto)?.link === p.heading ? r : 'certa') }));
+      if (r !== 'certa' && !o.pontos.some(p => p.resultado !== 'certa')) o.pontos[0].resultado = r;
+    } else Object.assign(o, { heading: it.pontos[0].heading, conceito: it.pontos[0].conceito, resultado: r });
+    if (it.corr.erro) {
+      const e = { ...it.corr.erro, enunciado: it.enunciado };
+      if (it.estilo !== 'drill') e.alternativas = Object.fromEntries(it.alternativas.map(a => [a.letra, a.texto]));
+      if (!Array.isArray(e.grifos)) e.grifos = [];
+      o.erro = e;
+    }
+    return o;
+  }) };
+}
+async function proximoLote(prefixo) {
+  const rows = parseLog(await rd(`Questoes/Aula/${HOJE}.md`).catch(() => ''));
+  const re = prefixo ? new RegExp(`^${prefixo}(\\d+)$`) : /^(\d+)$/;
+  let n = 0; for (const r of rows) { const m = re.exec(r['Lote'] || ''); if (m) n = Math.max(n, +m[1]); }
+  return prefixo + (n + 1);
+}
+async function registrar(rod, semGrifos) {
+  if (!rod.lote) { rod.lote = await proximoLote(MODOS[rod.app].prefixo); save(); }
+  const dados = montarRegistro(rod);
+  if (semGrifos) dados.itens.forEach(i => { if (i.erro) i.erro.grifos = []; });
+  const js = JSON.stringify(dados);
+  const dry = await sh('python3 PY/aula-registrar.py --dry -', { input: js });
+  if (dry.code || /^ERRO/m.test(dry.stderr + dry.stdout)) throw new Error((dry.stderr || dry.stdout).trim().slice(0, 1200));
+  const r = await sh('python3 PY/aula-registrar.py -', { input: js });
+  if (r.code || /^ERRO/m.test(r.stderr + r.stdout)) throw new Error((r.stderr || r.stdout).trim().slice(0, 1200));
+  notaCache.clear(); INDICE = null; LOGS = null;
+  return (r.stdout + (r.stderr ? '\n' + r.stderr : '')).trim();
+}
+
+/* ---------- fluxo comum ---------- */
+const mkPasso = s => t => {
+  const p = s.passos || (s.passos = []), key = t.split(/[(:]/)[0], last = p.at(-1);
+  if (last && last.key === key) last.t = t;
+  else { if (last) last.on = false; p.push({ t, key, on: true }); }
+  if (S.sess === s && ['preparando', 'corrigindo', 'explicando'].includes(s.fase) && !(s.fase === 'explicando' && s.explicacao)) render();
+};
+async function preparar(s, fn) {
+  delete s.erro; const volta = s.fase; s.fase = 'preparando'; s.passos = []; S.err = ''; s.t0 = Date.now(); render();
+  try { await fn(mkPasso(s)); }
+  catch (e) {
+    s.erro = falha(e); if (S.sess === s) S.err = s.erro;
+    if (S.sessoes[s.app] === s) { s.fase = s.ultima ? 'correcao' : (volta && volta !== 'preparando') ? volta : 'inicio'; if (s.fase === 'inicio' && !s.rodadas?.length) S.sessoes[s.app] = null; }
+  }
+  save(); render();
+}
+function iniciarRodada(s, rod) {
+  s.usados = [...new Set([...(s.usados || []), ...rod.itens.flatMap(i => i.pontos.map(p => p.heading))])];
+  s.atual = rod; s.fase = 'rodada';
+}
+let FILA_REG = Promise.resolve();
+async function finalizar(s) {
+  delete s.erro; const rod = s.atual; s.fase = 'corrigindo'; s.passos = []; S.err = ''; s.t0 = Date.now(); rod.t1 = rod.t1 || Date.now(); save(); render();
+  const passo = mkPasso(s);
+  try {
+    if (rod.preteste) { rod.itens.forEach(it => it.corr = { resultado: it.resp.marcou === it.gab ? 'certa' : 'errada', texto: '' }); delete rod.ctx; s.preteste = rod; s.atual = null; return aulaExplicar(s); }
+    if (!rod.itens[0].corr) { passo('Claude corrigindo'); await corrigir(rod, passo, s); save(); }
+    passo('Gravando pelo aula-registrar.py');
+    const vez = FILA_REG.then(() => registrar(rod, rod.semGrifos)); FILA_REG = vez.catch(() => {});
+    rod.relato = await vez;
+    delete rod.ctx; s.rodadas = [...(s.rodadas || []), rod]; s.atual = null; s.ultima = rod;
+    s.voltar = rod.itens.filter(i => i.corr.resultado !== 'certa').map(i => { const lk = parseLink(i.pontos[0].heading); return { ...lk, tipo: 'volta', conceito: i.pontos[0].conceito, sec: 'volta', ctx: '' }; });
+    if (s.app === 'slot') { passo('Conferindo o ✓ no plano do dia'); try { s.plano = await levantarPlano(); } catch {} }
+    if (s.app === 'caderno') { passo('Atualizando a cobertura do bloco'); try { const r = await sh(`python3 PY/bloco-banco.py ${q(s.path)} ${q(s.bloco)}`); s.banco = parseBloco(r.stdout); } catch {} }
+    s.fase = 'correcao';
+  } catch (e) { s.erro = falha(e); if (S.sess === s) S.err = s.erro; s.fase = 'falhou'; }
+  save(); render();
+}
+
+/* ---------- revisão e simulado ---------- */
+function rodadaRevisao(s) {
+  return preparar(s, async passo => {
+    let tipo, alvos;
+    if (s.app === 'revisao' && (s.s1Pend || []).length) { tipo = 'S1'; alvos = s.s1Pend.slice(0, 6); passo(`S1: ${alvos.length} alvos do dia ${br(s.s1Dia)}`); }
+    else {
+      if (s.app === 'revisao' && s.modo === 's1') throw new Error('O S1 já acabou. Feche a sessão.');
+      tipo = s.app === 'simulado' ? 'SIM' : 'FILA';
+      passo('Lendo a fila de revisão');
+      const n = tipo === 'SIM' ? s.tam : 5;
+      alvos = await escolherFila(s, n, s.materia || '', tipo === 'SIM' ? Math.max(2, Math.ceil(n / 6)) : 1);
+      if (tipo === 'SIM') alvos = alvos.slice(0, n).map(a => ({ ...a, cota: 1 }));
+      if (!alvos.length) throw new Error('A fila não trouxe nenhum heading do cofre para esta escolha.');
+    }
+    const ctx = await contexto(alvos, passo, { cap: tipo === 'SIM' ? 60 : 90 });
+    const tarefa = tipo === 'S1'
+      ? `RODADA S1 da /revisao (recuperação do que ele errou e mexeu no último dia de estudo, ${br(s.s1Dia)}). Um item por alvo (${alvos.length} alvos), matérias misturadas. Erro de ontem volta com ÂNGULO NOVO e redação nova (o ângulo usado está no motivo; a fila sugere o próximo), um nível abaixo do usado se ele errou; ilusão de saber primeiro. Nota mexida vira item de RECUPERAÇÃO do que entrou. Nível de partida: intermediário quando o ponto já tem histórico; iniciante se o motivo indicar erro no iniciante.`
+      : tipo === 'SIM'
+      ? `SIMULADO da /revisao: um item por alvo, TODOS no nível avançado (enunciado de até ~6 linhas, alternativas completas), matérias misturadas. Sem correção no meio.`
+      : `RODADA DA FILA da /revisao: 5 itens de matérias diferentes, escolhidos entre os alvos na ordem dada (a ordem já é a de prioridade: erro da rodada anterior, ilusão de saber, reler, refazer, reincidente, volta hoje, esquecimento, dominado). Os 2 últimos alvos são reserva: use-os só para o item avançado combinado ou para trocar um alvo sem lastro. Nível: começa no intermediário (o ponto já foi visto); quem errou da última vez volta um nível abaixo; dominado vai no avançado. PELO MENOS 1 item é AVANÇADO COMBINADO de duas matérias da fila (alternativas com "origem" e "pontos" com os dois headings). Ângulo diferente do último usado.`;
+    const rod = await construir({ app: s.app, tipo, tarefa, alvos, ctx, passo, s, porChamada: 7 });
+    rod.origem = tipo === 'S1' ? '/revisao S1' : '/revisao';
+    if (tipo === 'S1') s.s1Pend = s.s1Pend.slice(alvos.length);
+    iniciarRodada(s, rod);
+  });
+}
+
+/* ---------- slot ---------- */
+function cotasSlot(slot, tam) {
+  const pend = slot.itens.filter(i => !i.feito && i.sec !== 'Ler');
+  const total = pend.reduce((s, i) => s + i.min, 0) || 1;
+  const n = tam || Math.max(15, Math.min(25, Math.round(total / 3)));
+  const cot = pend.map(i => ({ it: i, cota: Math.max(2, Math.round(n * i.min / total)) }));
+  let soma = cot.reduce((s, c) => s + c.cota, 0);
+  const sobra = [];
+  while (soma > n && cot.length > 1) { const x = cot.pop(); soma -= x.cota; sobra.unshift(x.it); }
+  if (soma > n && cot.length) { cot[0].cota = n; soma = n; }
+  let k = 0;
+  while (soma < n && cot.length && cot.some(x => x.cota < 8)) { const c = cot[k++ % cot.length]; if (c.cota < 8) { c.cota++; soma++; } }
+  return { n: soma, cot, sobra };
+}
+function rodadaSlot(s) {
+  return preparar(s, async passo => {
+    if (!s.plano) { passo('Lendo o plano do dia'); s.plano = await levantarPlano(); }
+    const slot = s.plano.find(x => x.id === s.slot);
+    if (!slot) throw new Error('Slot não achado no plano de hoje.');
+    const { n, cot, sobra } = cotasSlot(slot, s.tam);
+    const volta = (s.voltar || []).slice(0, Math.floor((n || 15) / 4)); s.voltar = [];
+    if (!cot.length && !volta.length) throw new Error('Este slot não tem item pendente de questão (Ler fica fora da /slot).');
+    passo('Achando os headings do slot');
+    const alvos = []; s.semHeading = [];
+    for (const c of cot) {
+      const h = await acharHeading(c.it.heading, c.it.nota) || await acharHeading(c.it.topico, c.it.nota);
+      if (!h) { s.semHeading.push(c.it.heading); continue; }
+      alvos.push({ nota: h.nota, heading: h.heading, link: h.link, linha: h.linha, cota: c.cota, itemPlano: `${c.it.sec} ${c.it.n}`, motivo: `${c.it.sec}: ${c.it.topico}${c.it.topico !== c.it.heading ? ' → ' + c.it.heading : ''}`, extra: c.it.det.slice(0, 6).join('\n') });
+    }
+    for (const v of volta) alvos.push({ ...v, cota: 1, motivo: 'errou na bateria anterior: volta com ângulo novo, um nível abaixo' });
+    if (!alvos.length) throw new Error('Nenhum heading do slot foi achado no cofre: ' + s.semHeading.join('; '));
+    const ctx = await contexto(alvos, passo);
+    const tarefa = `BATERIA do slot ${slot.id} (${slot.rotulo}) da /slot. Siga o Passo 2 da /slot: fonte pelo tipo do item (Fazer questões = uma questão por sub-heading do território, dom mais baixo e sem item no log primeiro, heading nunca treinado no iniciante; Revisar e Completar o slot = conceitos que voltam na fila, ilusão de saber primeiro, ângulo novo e redação exata; Corrigir = mesmo ponto com outro ângulo, sem repetir o enunciado; "tem texto e nunca foi treinado" = iniciante da nota). Os cadernos absorvidos (pontos-heading) completam a cota e dão o intermediário e o avançado como QUESTÃO LEVE (leia a ### Q<n> com ler_linhas; campo "questao" = <idCaderno>:Q<n>). Nível por conceito: sem histórico, iniciante; certo da última vez, um acima; errado, um abaixo. Até 1 em cada 5 pode ser avançada combinada de dois pontos do slot. Uma questão por conceito.`;
+    const rod = await construir({ app: 'slot', tipo: 'SLOT', tarefa, alvos, ctx, passo, s, porChamada: 8 });
+    rod.origem = `/slot ${slot.id}`; rod.sobra = sobra.map(i => i.heading); rod.alvosPlano = alvos.filter(a => a.itemPlano).map(a => ({ link: a.link, item: a.itemPlano, heading: a.heading }));
+    iniciarRodada(s, rod);
+  });
+}
+
+/* ---------- caderno ---------- */
+function cotasBloco(banco, tam) {
+  const ts = banco.topicos; if (!ts.length) return [];
+  const base = ts.map(t => ({ t, cota: 2 })); let soma = base.length * 2;
+  const peso = ts.map(t => t.ameaca + 1); const tot = peso.reduce((a, b) => a + b, 0);
+  const resto = Math.max(0, tam - soma);
+  base.forEach((b, i) => { b.cota += Math.floor(resto * peso[i] / tot); });
+  soma = base.reduce((s, b) => s + b.cota, 0);
+  const ord = [...base].sort((a, b) => b.t.ameaca - a.t.ameaca); let k = 0;
+  while (soma < tam) { ord[k++ % ord.length].cota++; soma++; }
+  return base;
+}
+function rodadaCaderno(s) {
+  return preparar(s, async passo => {
+    if (!s.banco) { passo('Rodando bloco-banco.py'); const r = await sh(`python3 PY/bloco-banco.py ${q(s.path)} ${q(s.bloco)}`); if (r.code) throw new Error((r.stderr || r.stdout).slice(0, 500)); s.banco = parseBloco(r.stdout); }
+    const cot = cotasBloco(s.banco, s.tam);
+    if (!cot.length) throw new Error('O bloco-banco.py não trouxe tópicos para este bloco.');
+    const idx = await indice(); const nota = s.nota;
+    passo('Lendo as questões de banco do bloco');
+    const alvos = []; const voltar = s.voltar || []; s.voltar = [];
+    for (const { t, cota } of cot) {
+      const h = idx.find(x => x.nota === nota && x.linha === t.linha) || idx.find(x => x.nota === nota && semPont(x.heading) === semPont(t.titulo));
+      if (!h) continue;
+      const naoCob = t.banco.filter(b => !b.coberta).slice(0, Math.min(4, cota));
+      const qs = [];
+      for (const b of naoCob) { try { const L = (await rd(b.path)).split('\n'); qs.push(`--- ${b.chave} (${b.path}:${b.linha})\n` + L.slice(b.linha - 1, b.linha + 24).join('\n').slice(0, 2200)); } catch {} }
+      const fimT = idx.find(x => x.nota === nota && x.linha > h.linha && x.nivel <= h.nivel)?.linha || Infinity;
+      const volta = voltar.filter(v => { const x = idx.find(y => y.link === v.link); return x && x.linha >= h.linha && x.linha < fimT; }).slice(0, 2);
+      alvos.push({ nota, heading: h.heading, link: h.link, linha: h.linha, cota, motivo: `tópico ${t.n} do ${s.bloco}`,
+        extra: `banco do tópico (bloco-banco.py):\n${t.corpo.join('\n').slice(0, 3500)}${volta.length ? `\nerros da bateria anterior que voltam (ângulo novo, um nível abaixo; no máximo 1 em 4): ${volta.map(v => `${v.link} — ${v.conceito}`).join('; ')}` : ''}${qs.length ? `\nquestões de banco não cobertas (texto do TEC/prova: só formato e distratores; o fato vem da nota):\n${qs.join('\n')}` : ''}` });
+    }
+    const ctx = await contexto(alvos, passo, { fila: false, cap: 40 });
+    const tarefa = `BATERIA da /caderno no ${s.bloco} de ${nota}: rodízio por todos os tópicos (cada alvo é um tópico ## do bloco, com a sua cota), sub-headings diferentes antes de repetir. Fontes, nesta ordem, por tópico: fila de revisão (volta hoje, ilusão de saber: ângulo novo, redação exata do conceito); questão do TEC não coberta (errou, sem resposta, acertou) como QUESTÃO LEVE; questão de prova não coberta, também leve; por último, sub-heading sem banco recebe questão lida da nota. Questão de banco leva "questao" com a chave exata (<idCaderno>:Q<n> ou <prova>#Q<n>) e "fonte_banco". Gabarito "gab sem": sai da nota e da lei lidas agora, ou a questão vai para "fora" como "sem lastro no cofre"; gabarito do banco que contradiz o cofre: fora. O trecho do tópico vem cortado: leia com ler_linhas o sub-heading da nota que sustenta cada questão (todas as leituras de uma vez). Nível por conceito; até 1 em 5 avançada combinada de dois tópicos.`;
+    const rod = await construir({ app: 'caderno', tipo: 'CD', tarefa, alvos, ctx, passo, s, porChamada: 8 });
+    rod.origem = '/caderno';
+    iniciarRodada(s, rod);
+  });
+}
+function leituraCaderno(rod) {
+  const its = rod.itens, ok = its.filter(i => i.corr.resultado === 'certa').length, pct = ok / its.length;
+  const ilus = its.filter(i => i.corr.resultado !== 'certa' && i.resp.conf === '!').length;
+  if (pct >= .85 && !ilus) return { tam: Math.min(25, its.length + 5), txt: '≥ 85% sem ilusão de saber: +5 questões, um nível acima nos tópicos limpos.' };
+  if (pct < .6 || ilus >= 3) return { tam: 15, txt: '< 60% ou 3+ ilusões de saber: 15 questões, um nível abaixo, metade nos tópicos que erraram.' };
+  return { tam: Math.max(15, Math.min(25, its.length)), txt: '60–84%: mesmo tamanho; os erros voltam em outro ângulo, um nível abaixo.' };
+}
+
+/* ---------- aula ---------- */
+function rodadaAula(s, tipo) {
+  return preparar(s, async passo => {
+    let alvos, tarefa, ctx;
+    if (tipo === 'AQUEC') {
+      passo('Rodando aula-fila.py (aquecimento)');
+      alvos = await aquecimentoAlvos(s.nota);
+      if (!alvos.length) { s.aquecFeito = true; passo('Fila vazia: sem aquecimento'); return proximaAula(s); }
+      ctx = await contexto(alvos, passo, { cap: 60 });
+      tarefa = `AQUECIMENTO da /aula (Passo 0b): ${alvos.length} itens, um por alvo, conceitos de headings diferentes que voltam hoje, cada um no ÂNGULO SUGERIDO, com redação nova e a redação EXATA do conceito em pontos[].conceito. Lastro enxuto (a linha da nota e o dispositivo). Nível intermediário (o ponto já foi visto), um abaixo se o último foi erro.`;
+    } else if (tipo === 'PRE') {
+      alvos = [{ nota: s.nota, heading: s.heading, link: s.link, linha: s.linha, cota: 1, motivo: 'pré-teste: heading nunca treinado' }];
+      ctx = await contexto(alvos, passo, { risco: true });
+      tarefa = 'PRÉ-TESTE da /aula (Passo 3): 1 pergunta básica (iniciante, A–E, enunciado curto) sobre a ideia central do heading, ANTES de ele estudar. Não é registrada.';
+    } else {
+      const ts = s.territorio; const k = s.terrIdx % ts.length; const subh = ts[k];
+      alvos = [{ nota: s.nota, heading: subh.heading, link: `[[${s.nota}#${subh.heading}]]`, linha: subh.linha, cota: 3, motivo: `território do heading ${s.heading}: sub-heading ${k + 1} de ${ts.length}` }];
+      for (const v of (s.voltar || []).filter(v => v.nota === s.nota).slice(0, 2)) alvos.unshift({ ...v, motivo: 'errou no lote anterior: volta com outra redação, um nível abaixo (conta dentro dos 3 itens)' });
+      s.voltar = [];
+      ctx = await contexto(alvos, passo, { risco: true });
+      const hist = (s.rodadas || []).filter(r => r.tipo === 'AULA').flatMap(r => r.itens.map(i => `${i.pontos[0].conceito} — ${i.nivel} — ${i.corr.resultado}`)).slice(-12);
+      tarefa = `LOTE da /aula: 3 itens no território (sub-heading indicado), pontos diferentes dos lotes anteriores. Siga o Passo 2 (alvo: volta hoje e ilusão primeiro, reincidente, ponto com mais provas FCC) e o Passo 4: pelo menos 2 de 3 de conceito reincidente quando há; pelo menos 1 item sobre algo que a nota omitiu ou resumiu frente à fonte, quando houver (use buscar em .vault-meta/pdf-md); do intermediário em diante, pelo menos 1 item com ponto de caderno, quando há. Nível: heading sem item no log começa no iniciante; lote anterior todo certo, sobe um; erro, desce um no mesmo ponto com outra redação. No máximo 1 drill por lote.${hist.length ? `\nHistórico desta sessão (conceito — nível — resultado):\n${hist.join('\n')}` : ''}`;
+    }
+    const rod = await construir({ app: 'aula', tipo, tarefa, alvos, ctx, passo, s, porChamada: 8 });
+    rod.origem = '/aula';
+    if (tipo === 'PRE') rod.preteste = true;
+    if (tipo === 'AQUEC') s.aquecFeito = true;
+    if (tipo === 'AULA') s.terrIdx++;
+    iniciarRodada(s, rod);
+  });
+}
+function proximaAula(s) {
+  if (s.ui_aquec && !s.aquecFeito) return rodadaAula(s, 'AQUEC');
+  if (!s.explicacao) { if (s.nuncaTreinado && !s.preteste) return rodadaAula(s, 'PRE'); return aulaExplicar(s); }
+  return rodadaAula(s, 'AULA');
+}
+async function aulaExplicar(s, maisSimples) {
+  delete s.erro; s.fase = 'explicando'; S.err = ''; s.passos = []; s.t0 = Date.now(); s.explicacao = ''; save(); render();
+  const passo = mkPasso(s);
+  try {
+    const alvo = { nota: s.nota, heading: s.heading, link: s.link, linha: s.linha };
+    const ctx = await contexto([alvo], passo, { risco: true, cap: 140 });
+    const c = ctx[s.link] || {};
+    const p3 = await regra('aula/SKILL.md', '## Passo 3', '## Passo 4');
+    const pre = s.preteste?.itens?.[0];
+    const prompt = `Você dá a parte "explicar simples" da /aula ao Pedro (AFRE SEFAZ-RS, banca FCC), no app de estudos do cofre "nexus". Português do Brasil, menos jargão. Siga o PASSO 3 abaixo (ideia em uma frase, a história com exemplo rotulado "exemplo ilustrativo (sem lastro)", a cinemática passo a passo, os números do trecho numa tabelinha com o que a banca troca, o erro que quero evitar). Curto: o ponto é ele conseguir responder depois. Lastro só do trecho lido abaixo (ou do que ler com as ferramentas; a fonte da lei costuma estar em .vault-meta/pdf-md): cite nota:linha. Se a nota omitir ou divergir da fonte, avise em uma linha. Nunca invente artigo, número, prazo ou exceção. Saída em markdown (### para seções, listas, tabelas, **negrito**, ==termo==; sem HTML). Ignore do Passo 3 a parte do pré-teste (o app já fez).${maisSimples ? '\nEle disse que não entendeu: refaça MAIS SIMPLES, com outro exemplo e frases curtas.' : ''}
+${pre ? `\nPRÉ-TESTE feito antes: "${pre.enunciado}" — ele marcou ${pre.resp.marcou}, gabarito ${pre.gab} (${pre.alternativas.find(a => a.letra === pre.gab)?.texto || ''}). Abra dizendo o gabarito do pré-teste e por quê, em 2 linhas.` : ''}
+${TOOLS ? AVISO_FERRAMENTAS : ''}
+
+===== PASSO 3 DA /aula =====
+${p3}
+===== HEADING: ${s.link} =====
+território (sub-headings): ${(s.territorio || []).map(t => t.heading).join(' · ')}
+${c.fila ? 'fila (aula-fila.py):\n' + c.fila : ''}
+${c.risco ? 'provas e erros (risco-heading.py):\n' + c.risco : ''}
+${c.pontos ? 'pontos de caderno:\n' + c.pontos : ''}
+trecho lido (${c.path}, linhas ${c.sec?.ini}–${c.sec?.fim}):
+${c.sec?.texto || '(heading não achado)'}`;
+    s.explicacao = await pedir(prompt, { tools: true, json: false, rotulo: 'Claude explicando', passo, s, onText: t => { s.explicacao = t; if (s.fase === 'explicando' && S.sess === s) render(); } });
+    s.fase = 'explicado';
+  } catch (e) { s.erro = falha(e); if (S.sess === s) S.err = s.erro; s.fase = 'explicado'; }
+  save(); render();
+}
+async function territorioAula(link) {
+  const lk = parseLink(link); const path = await notaPath(lk.nota);
+  if (!path) throw new Error('Nota não achada: ' + lk.nota);
+  const sec = secao(await rd(path), lk.heading, 5);
+  if (!sec) throw new Error('Heading não achado: ' + lk.heading);
+  const logs = await logsTodos();
+  const filhos = sec.filhos.map(f => ({ ...f, n: logs[`[[${lk.nota}#${f.heading}]]`]?.n || 0, e: logs[`[[${lk.nota}#${f.heading}]]`]?.e || 0 }));
+  const proprio = { heading: lk.heading, linha: sec.ini, dom: null, n: logs[lk.link]?.n || 0, e: logs[lk.link]?.e || 0 };
+  const terr = filhos.length ? [...filhos].sort((a, b) => (a.n > 0) - (b.n > 0) || b.e - a.e || (a.dom ?? 9) - (b.dom ?? 9)) : [proprio];
+  return { ...lk, path, linha: sec.ini, terr, nunca: proprio.n + filhos.reduce((s, f) => s + f.n, 0) === 0, tamanho: sec.total - sec.ini };
+}
+
+/* ---------- desenho ---------- */
+function inline(s) {
+  return s.replace(/`([^`]+)`/g, '<code>$1</code>').replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/==(.+?)==/g, '<mark>$1</mark>').replace(/(^|[^*])\*([^*\s][^*]*?)\*/g, '$1<i>$2</i>');
+}
+function md(src) {
+  const L = esc(src || '').split('\n'); let h = '', i = 0;
+  while (i < L.length) {
+    const l = L[i];
+    if (/^```/.test(l)) { const b = []; i++; while (i < L.length && !/^```/.test(L[i])) b.push(L[i++]); i++; h += '<pre>' + b.join('\n') + '</pre>'; continue; }
+    if (/^#{1,6}\s/.test(l)) { h += '<h3>' + inline(l.replace(/^#+\s/, '')) + '</h3>'; i++; continue; }
+    if (/^\s*\|/.test(l)) { const rows = []; while (i < L.length && /^\s*\|/.test(L[i])) rows.push(L[i++]);
+      h += '<div class="scroll"><table>' + rows.filter(r => !/^\s*\|\s*:?-{2,}/.test(r)).map((r, k) => '<tr>' + r.trim().replace(/^\||\|$/g, '').split('|').map(c => `<${k ? 'td' : 'th'}>${inline(c.trim())}</${k ? 'td' : 'th'}>`).join('') + '</tr>').join('') + '</table></div>'; continue; }
+    if (/^\s*([-*]|\d+\.)\s/.test(l)) { let li = ''; while (i < L.length && /^\s*([-*]|\d+\.)\s/.test(L[i])) li += '<li>' + inline(L[i++].replace(/^\s*([-*]|\d+\.)\s/, '')) + '</li>'; h += '<ul>' + li + '</ul>'; continue; }
+    if (/^&gt;\s?/.test(l)) { h += '<p class="hd">' + inline(l.replace(/^&gt;\s?/, '')) + '</p>'; i++; continue; }
+    if (l.trim()) h += '<p>' + inline(l) + '</p>';
+    i++;
+  }
+  return h;
+}
+const titulo = h => { const p = parseLink(h); return p ? `${p.nota.replace(/^P\d - /, '')} › ${p.heading.replace(/^- /, '')}` : h; };
+const mat = h => (parseLink(h)?.nota || '').replace(/^P\d - /, '');
+const sub = h => (parseLink(h)?.heading || '').replace(/^- /, '');
+
+function tabs() {
+  $('#tabs').innerHTML = Object.entries(MODOS).map(([k, m]) => `<button class="tab" data-tab="${k}" aria-current="${S.tab === k}">${m.nome}${S.sessoes[k] ? '<span class="dot"></span>' : ''}</button>`).join('');
+}
+function topo() {
+  tabs();
+  const s = S.sess; const tot = (s?.rodadas || []).flatMap(r => r.itens);
+  $('#pl').innerHTML = tot.length ? `Placar <strong>${tot.filter(i => i.corr.resultado === 'certa').length}/${tot.length}</strong>` : '';
+}
+setInterval(() => {
+  const s = S.sess; $('#tm').innerHTML = s?.inicio ? `<strong>${Math.floor((Date.now() - s.inicio) / 60000)}</strong>${s.tempo ? ` de ${s.tempo}` : ''} min` : '';
+  const e = $('#cron'); if (e && s?.t0) e.textContent = `${Math.floor((Date.now() - s.t0) / 1000)} s`;
+}, 1000);
+const erroHtml = () => S.err ? `<div class="err">${esc(S.err)}</div>` : '';
+
+function vRevisaoInicio() {
+  const i = S.info.revisao || {}, s1 = i.s1, f = i.fila, u = S.ui.revisao;
+  const modos = [['s1fila', 'S1 + fila', 'O que errou e mexeu ontem, depois rodadas mistas da fila. Recomendado.'], ['s1', 'Só S1', 'Para depois do S1.'], ['materia', 'Uma matéria', 'Só a fila de uma matéria.']];
+  const mats = [...new Set((f?.itens || []).map(x => x.nota))].filter(Boolean);
+  return `<h1>Revisão de hoje</h1>
+  <p class="sub">${s1 ? `S1 do dia <b>${br(s1.ontem)}</b>${s1.cal !== s1.ontem ? ' (último dia com log; as notas mexidas não entram)' : ''}: ${s1.alvos.filter(a => a.tipo !== 'mexida').length} erro(s) a retomar, ${s1.alvos.filter(a => a.tipo === 'mexida').length} trecho(s) de nota mexida${s1.revistos ? `, ${s1.revistos} já revisto(s) hoje` : ''}.` : 'Levantando o S1…'} ${f?.resumo ? 'Fila: ' + esc(f.resumo) : ''}</p>
+  <div class="grid"><div>
+    <p class="lbl">Modo</p>
+    <div class="modes">${modos.map(([k, a, b]) => `<button class="mode" data-set="revisao.modo" data-v="${k}" aria-pressed="${u.modo === k}"><b>${a}</b><span>${b}</span></button>`).join('')}</div>
+    ${u.modo === 'materia' ? `<p class="lbl">Matéria</p><div class="chips">${mats.map(x => `<button class="chip" data-set="revisao.materia" data-v="${esc(x)}" aria-pressed="${u.materia === x}">${esc(x.replace(/^P\d - /, ''))}</button>`).join('') || '<span class="hd">Carregando a fila…</span>'}</div>` : ''}
+    <p class="lbl">Tempo</p>
+    <div class="chips">${[20, 40, 60, 90].map(x => `<button class="chip" data-set="revisao.tempo" data-v="${x}" aria-pressed="${u.tempo === x}">${x} min</button>`).join('')}</div>
+    <div class="row"><button class="go" data-acao="comecar" ${!s1 || !f || (u.modo === 'materia' && !u.materia) || !SAMPLE ? 'disabled' : ''}>Começar</button></div>
+    ${erroHtml()}${cfgHtml()}
+  </div>
+  <aside class="panel tinted"><h2>O que volta no S1</h2>
+    ${s1 ? (s1.alvos.length ? `<ul class="list">${s1.alvos.slice(0, 14).map(a => `<li>${a.ilusao ? '<span class="tag">🎯 certeza</span>' : a.tipo === 'mexida' ? '<span class="tag">nota mexida</span>' : a.tipo === 'tec' ? '<span class="tag">TEC</span>' : ''}${esc(a.conceito || a.heading)}<div class="hd">${esc(titulo(a.link))}</div></li>`).join('')}</ul>${s1.alvos.length > 14 ? `<p class="hd">e mais ${s1.alvos.length - 14}</p>` : ''}` : '<p class="hd">Nada de ontem para retomar. A sessão vai direto para a fila.</p>') : '<p class="hd">Lendo o log de ontem…</p>'}
+  </aside></div>`;
+}
+function vSlotInicio() {
+  const pl = S.info.slot?.plano, u = S.ui.slot;
+  if (!pl) return `<h1>Slot do plano do dia</h1><p class="sub">Lendo o plano do dia (plano-dia.py --texto)…</p>${erroHtml()}`;
+  const util = pl.filter(s => s.itens.some(i => !i.feito && i.sec !== 'Ler'));
+  if (!u.slot && util[0]) u.slot = util[0].id;
+  const esc1 = pl.find(s => s.id === u.slot);
+  const rec = esc1 ? cotasSlot(esc1, 0).n : 20;
+  const tam = u.tam || rec;
+  return `<h1>Slot do plano do dia</h1><p class="sub">Baterias de 15 a 25 questões com as matérias do slot intercaladas, completadas com os cadernos absorvidos. Ler, simulado e fechamento ficam fora. O ✓ é conferido no plano depois de cada bateria.</p>
+  <div class="grid"><div>
+  <div class="slots">${pl.map(s => { const pend = s.itens.filter(i => !i.feito && i.sec !== 'Ler'); const ok = pend.length > 0;
+    return `<button class="slot" data-set="slot.slot" data-v="${s.id}" aria-pressed="${u.slot === s.id}" ${ok ? '' : 'disabled'}><b>${s.id} · ${esc(s.rotulo)}</b> <span class="hd">${s.min} min${ok ? ` · ${pend.length} item(ns) pendente(s)` : s.id === 'S1' ? ' · use a aba Revisão' : ' · sem item de questão pendente'}</span>
+      ${s.itens.length ? `<ul>${s.itens.slice(0, 8).map(i => `<li class="${i.feito ? 'done' : ''}"><span class="tag">${esc(i.sec)}</span>${esc(i.heading)}${i.feito ? ' ✓' : ''}</li>`).join('')}${s.itens.length > 8 ? `<li class="hd">e mais ${s.itens.length - 8}</li>` : ''}</ul>` : ''}</button>`; }).join('')}</div>
+  </div><aside class="panel tinted"><h2>Bateria</h2>
+    <p class="hd">Pelas faixas ⏱ pendentes do ${esc(u.slot || 'slot')}, a recomendação é <b>${rec}</b> questões (~3 min cada).</p>
+    <div class="chips">${[15, 20, 25, rec].filter((x, i, a) => a.indexOf(x) === i).sort((a, b) => a - b).map(x => `<button class="chip" data-set="slot.tam" data-v="${x}" aria-pressed="${tam === x}">${x}</button>`).join('')}</div>
+    <button class="go" data-acao="comecar" ${u.slot && SAMPLE ? '' : 'disabled'}>Começar o ${esc(u.slot || 'slot')}</button>
+    ${erroHtml()}
+  </aside></div>`;
+}
+function vAulaInicio() {
+  const u = S.ui.aula, inf = S.info.aula || {};
+  const termo = u.busca.trim().toLowerCase();
+  const res = termo.length >= 2 && inf.indice ? inf.indice.filter(x => (x.nota + ' ' + x.heading).toLowerCase().includes(termo)).slice(0, 25) : [];
+  const t = inf.terr;
+  return `<h1>Aula</h1><p class="sub">Escolha o heading. O app mostra o território, faz o aquecimento, o pré-teste (se nunca treinado), explica e treina em lotes de 3, registrando tudo.</p>
+  <div class="grid"><div>
+    <input type="search" id="busca" placeholder="${inf.indice ? 'Buscar heading (ex.: diferimento, CPC 02, prescrição)' : 'Lendo os headings do cofre…'}" value="${esc(u.busca)}" autocomplete="off">
+    <ul class="list" style="margin-top:8px">${res.map(x => `<li><button class="pick" data-escolha="${esc(x.link)}" aria-pressed="${u.escolha === x.link}">${esc(x.heading)}<div class="hd">${esc(x.nota)} · linha ${x.linha}</div></button></li>`).join('')}</ul>
+    ${termo.length >= 2 && inf.indice && !res.length ? '<p class="hd">Nenhum heading com esse termo.</p>' : ''}
+    ${!res.length && inf.sugestoes?.length ? `<p class="lbl" style="margin-top:14px">Onde parou (plano do dia)</p><ul class="list">${inf.sugestoes.map(x => `<li><button class="pick" data-escolha="${esc(x.link)}" aria-pressed="${u.escolha === x.link}">${esc(x.heading)}<div class="hd">${esc(x.nota)}</div></button></li>`).join('')}</ul>` : ''}
+    ${erroHtml()}
+  </div>
+  <aside class="panel tinted"><h2>Território</h2>
+   ${t ? `<p><b>${esc(t.heading)}</b><br><span class="hd">${esc(t.nota)} · ${t.tamanho} linhas${t.nunca ? ' · nunca treinado: tem pré-teste' : ''}</span></p>
+     <div class="scroll"><table class="tb"><tr><th>Sub-heading</th><th>dom</th><th>log</th></tr>${t.terr.map(f => `<tr><td>${esc(f.heading.replace(/^- /, ''))}</td><td class="r">${f.dom ?? '—'}</td><td class="r">${f.n ? `${f.n}${f.e ? ` (${f.e}✗)` : ''}` : 'nunca'}</td></tr>`).join('')}</table></div>
+     ${t.terr.length > 5 || t.tamanho > 80 ? '<p class="hd">Território grande: a sessão cobre uma parte, na ordem da tabela (sem log e com erro primeiro).</p>' : ''}
+     <div class="chips"><button class="chip" data-set="aula.aquec" data-v="1" aria-pressed="${u.aquec}">Com aquecimento</button><button class="chip" data-set="aula.aquec" data-v="0" aria-pressed="${!u.aquec}">Direto no trecho</button></div>
+     <button class="go" data-acao="comecar" ${SAMPLE ? '' : 'disabled'}>Começar a aula</button>`
+   : u.escolha ? '<p class="hd">Montando o território…</p>' : '<p class="hd">Busque e escolha um heading.</p>'}
+  </aside></div>`;
+}
+function vCadernoInicio() {
+  const u = S.ui.caderno, inf = S.info.caderno || {};
+  return `<h1>Caderno</h1><p class="sub">Um bloco da matéria em baterias de 15 a 25 questões, em rodízio por todos os tópicos, tiradas da fila, dos cadernos do TEC e das provas, até a cobertura.</p>
+  <div class="grid"><div>
+    <p class="lbl">Matéria</p>
+    <div class="chips">${(inf.notas || []).map(n => `<button class="chip" data-set="caderno.nota" data-v="${esc(n)}" aria-pressed="${u.nota === n}">${esc(n.replace(/^P\d - /, ''))}</button>`).join('') || '<span class="hd">Lendo as notas com blocos…</span>'}</div>
+    ${u.nota ? `<p class="lbl">Bloco</p>${inf.blocos ? `<ul class="list">${inf.blocos.map(b => `<li><button class="pick" data-set="caderno.bloco" data-v="${esc(b.nome)}" aria-pressed="${u.bloco === b.nome}"><b>${esc(b.nome)}</b><div class="hd">${esc(b.topicos)}</div></button></li>`).join('')}</ul>` : '<p class="hd">Rodando bloco-banco.py --blocos…</p>'}` : ''}
+    ${erroHtml()}
+  </div><aside class="panel tinted"><h2>Bateria</h2>
+    <div class="chips">${[15, 20, 25].map(x => `<button class="chip" data-set="caderno.tam" data-v="${x}" aria-pressed="${u.tam === x}">${x}</button>`).join('')}</div>
+    <p class="hd">A primeira tem 20; as próximas seguem a 📍 Leitura de cada correção.</p>
+    <button class="go" data-acao="comecar" ${u.nota && u.bloco && SAMPLE ? '' : 'disabled'}>Começar o caderno</button>
+  </aside></div>`;
+}
+function vSimuladoInicio() {
+  const u = S.ui.simulado, f = S.info.simulado?.fila;
+  return `<h1>Simulado</h1><p class="sub">Itens avançados, matérias misturadas, tirados da fila de revisão (o que você já viu e não fixou). Resposta no fim, correção só depois do último, com placar por matéria e tempo médio por item. Registra como /revisao (lote R).</p>
+  <div class="grid"><div>
+   <p class="lbl">Tamanho</p><div class="chips">${[10, 20, 30].map(x => `<button class="chip" data-set="simulado.tam" data-v="${x}" aria-pressed="${u.tam === x}">${x} itens</button>`).join('')}</div>
+   <p class="hd">~90 s por item na prova. A montagem de 20 ou 30 itens corre em partes paralelas e leva alguns minutos.</p>
+   <button class="go" data-acao="comecar" ${SAMPLE && f ? '' : 'disabled'}>Começar o simulado</button>${erroHtml()}
+  </div><aside class="panel tinted"><h2>Fila de hoje</h2><p class="hd">${f ? esc(f.resumo) : 'Lendo a fila…'}</p></aside></div>`;
+}
+function cfgHtml() {
+  return `<details class="cfg"><summary>Ajustes</summary><div style="display:grid;gap:10px;margin-top:10px;max-width:520px">
+    <label>Pasta do cofre<input type="text" id="cfgv" value="${esc(S.cfg.vault)}"></label>
+    <div class="chips"><button class="chip" data-tier="default" aria-pressed="${S.cfg.tier === 'default'}">Claude padrão</button><button class="chip" data-tier="complex" aria-pressed="${S.cfg.tier === 'complex'}">Claude máximo (mais lento)</button></div>
+    <div class="row"><button class="ghost" data-acao="teste">Testar ambiente</button><button class="ghost" data-acao="atalho">Ativar atalho ⌥⇧N</button></div>
+    <div id="testeout" class="hd"></div></div></details>`;
+}
+function vPrep(tit) {
+  return `<h1>${tit}</h1><p class="hd">há <span id="cron">0 s</span></p><ul class="steps">${(S.sess?.passos || []).map(p => `<li class="${p.on ? 'on' : 'ok'}">${esc(p.t)}</li>`).join('')}</ul>
+  <button class="ghost" data-acao="parar">Parar</button>`;
+}
+function bolhas(it, k, corr) {
+  const ops = it.estilo === 'drill' ? ['Certo', 'Errado'] : LETRAS;
+  return ops.map(L => { let c = ''; if (corr) { if (L === it.gab) c = 'gab'; else if (L === it.resp.marcou) c = 'wrong'; } else if (L === it.resp.marcou) c = 'fill';
+    return `<button class="cb ${c}" data-i="${k}" data-l="${L}" aria-label="Item ${it.id}, ${L}">${L[0]}</button>`; }).join('') + (ops.length === 2 ? '<span></span><span></span><span></span>' : '');
+}
+function cartao(rod, corr) {
+  const feitas = rod.itens.filter(i => i.resp.marcou).length;
+  return `<aside class="card"><h3><span>Cartão-resposta</span><span>${feitas}/${rod.itens.length}</span></h3><div class="crows">
+  ${rod.itens.map((it, k) => `<div class="crow ${!corr && k === rod.cur ? 'cur' : ''}"><span class="n">${it.id}</span>${bolhas(it, k, corr)}<span class="cc">${it.resp.conf || ''}</span></div>`).join('')}</div>
+  ${corr ? '' : `<div class="cardfoot"><button class="go" data-acao="corrigir" ${feitas < rod.itens.length ? 'disabled' : ''}>${rod.preteste ? 'Ver gabarito e a explicação' : 'Corrigir e gravar'}</button><span class="hd">${feitas < rod.itens.length ? `Falta${rod.itens.length - feitas > 1 ? 'm' : ''} ${rod.itens.length - feitas}.` : 'Tudo respondido.'} Teclas: A–E, ! certeza, ? chute, ← →</span></div>`}</aside>`;
+}
+const NOMES = { S1: 'Rodada S1', FILA: 'Rodada da fila', SIM: 'Simulado', SLOT: 'Bateria do slot', CD: 'Bateria do caderno', AULA: 'Lote da aula', AQUEC: 'Aquecimento', PRE: 'Pré-teste: errar aqui é esperado, ainda não expliquei' };
+function vRodada() {
+  const rod = S.sess.atual, it = rod.itens[rod.cur];
+  const ops = it.estilo === 'drill' ? [{ letra: 'Certo', texto: 'Certo' }, { letra: 'Errado', texto: 'Errado' }] : it.alternativas;
+  const cab = it.questao ? `${esc(it.tema || sub(it.pontos[0].heading))} <i>(FCC${it.fonte_banco ? ' · ' + esc(it.fonte_banco) : ''})</i>` : `(estilo ${it.estilo === 'drill' ? 'drill' : 'FCC'}) · ${esc(it.tema || sub(it.pontos[0].heading))}`;
+  return `<div class="grid"><section>
+  <p class="hd" style="margin:0 0 8px">${NOMES[rod.tipo] || 'Rodada'}${rod.aviso ? ' · ' + esc(rod.aviso) : ''}${rod.fora.length ? ` · ${rod.fora.length} alvo(s) ficaram fora` : ''}</p>
+  <article class="sheet">
+    <div class="qhead"><span class="qn">${it.id}</span><span>${esc(mat(it.pontos[0].heading))}${it.pontos.length > 1 && mat(it.pontos[1].heading) !== mat(it.pontos[0].heading) ? ' + ' + esc(mat(it.pontos[1].heading)) : ''} · ${cab} · ${esc(it.nivel)}</span></div>
+    <div class="enun">${md(it.enunciado)}</div>
+    <ul class="alts">${ops.map(a => `<li><button class="alt" data-l="${a.letra}" aria-pressed="${it.resp.marcou === a.letra}"><span class="bub">${a.letra[0]}</span><span>${it.estilo === 'drill' ? '' : inline(esc(a.texto))}</span></button></li>`).join('')}</ul>
+    <div class="conf" role="group" aria-label="Confiança">${[['!', '! certeza'], ['', 'sem marca'], ['?', '? chute']].map(([v, l]) => `<button class="chip" data-conf="${v}" aria-pressed="${it.resp.conf === v}">${l}</button>`).join('')}</div>
+    <textarea id="coment" placeholder="Comentário livre (opcional): por que marcou, o que ficou em dúvida">${esc(it.resp.coment)}</textarea>
+    <div class="nav"><button class="ghost" data-acao="ant" ${rod.cur ? '' : 'disabled'}>← Anterior</button><button class="ghost" data-acao="prox" ${rod.cur < rod.itens.length - 1 ? '' : 'disabled'}>Próxima →</button></div>
+  </article>${erroHtml()}
+  </section>${cartao(rod, false)}</div>`;
+}
+function paraAula(rod) {
+  const its = rod.itens; const porH = {}, porM = {};
+  its.forEach(i => { const h = i.pontos[0].heading, m = mat(h); porM[m] = porM[m] || [0, 0]; porM[m][1]++; if (i.corr.resultado === 'certa') porM[m][0]++;
+    if (i.corr.resultado !== 'certa') { porH[h] = porH[h] || { n: 0, motivo: new Set() }; porH[h].n++; if (i.resp.conf === '!') porH[h].motivo.add('ilusão de saber'); if (i.corr.desc) porH[h].motivo.add('desconhecimento'); } });
+  const fracas = new Set(Object.entries(porM).filter(([, [a, b]]) => b >= 2 && a / b < .6).map(([m]) => m));
+  return Object.entries(porH).filter(([h, v]) => v.n >= 2 || v.motivo.size || fracas.has(mat(h))).map(([h, v]) => ({ h, motivo: [...v.motivo, v.n >= 2 ? `${v.n} erros` : '', fracas.has(mat(h)) ? 'matéria < 60%' : ''].filter(Boolean).join(', ') }));
+}
+function vCorrecao() {
+  const s = S.sess, rod = s.ultima;
+  const conf = c => c === '!' ? 'certeza' : c === '?' ? 'chute' : '—';
+  const resl = it => { const r = it.corr.resultado, c = it.resp.conf; return r === 'certa' ? (c === '?' ? 'acerto frágil (chute)' : 'certa') : r === 'errada' ? (c === '!' ? '🎯 ilusão de saber' : 'errada') : 'certa, motivo errado'; };
+  const passou = (Date.now() - s.inicio) / 60000;
+  const aulaL = s.app === 'aula' ? [] : paraAula(rod);
+  const porGrupo = {}; rod.itens.forEach(i => { const g = s.app === 'caderno' ? sub(i.pontos[0].heading) : mat(i.pontos[0].heading); porGrupo[g] = porGrupo[g] || [0, 0]; porGrupo[g][1]++; if (i.corr.resultado === 'certa') porGrupo[g][0]++; });
+  let acoes = [], extra = '';
+  if (s.app === 'revisao') { const temS1 = (s.s1Pend || []).length; acoes = temS1 ? [['nova', `Próxima rodada do S1 (${s.s1Pend.length} alvos)`], ['fechar', 'Fechar a sessão']] : s.modo === 's1' ? [['fechar', 'Fechar a sessão']] : [['nova', 'Outra rodada da fila'], ['fechar', 'Fechar a sessão']]; }
+  else if (s.app === 'simulado') acoes = [['fechar', 'Ver a ficha do simulado'], ['nova', 'Outro simulado']];
+  else if (s.app === 'slot') {
+    const slot = s.plano?.find(x => x.id === s.slot); const pend = slot ? slot.itens.filter(i => !i.feito && i.sec !== 'Ler') : [];
+    const semV = slot ? (rod.alvosPlano || []).filter(a => { const it = slot.itens.find(i => i.heading === a.heading); return it && !it.feito; }) : [];
+    extra = slot ? `<p class="lbl" style="margin-top:14px">Itens do ${esc(slot.id)} no plano (conferido de novo)</p><ul class="list">${slot.itens.filter(i => i.sec !== 'Ler').map(i => `<li class="${i.feito ? 'done' : ''}"><span class="tag">${esc(i.sec)}</span>${esc(i.heading)} ${i.feito ? '✓' : '<span class="hd">sem ✓ ainda</span>'}</li>`).join('')}</ul>${semV.length ? '<p class="hd">Item treinado e ainda sem ✓: o conceito pode ter sido gravado num vizinho fora do heading do item. A caixinha manual do HTML do plano resolve.</p>' : ''}${rod.sobra?.length ? `<p class="hd">Ficaram para a próxima bateria: ${esc(rod.sobra.join('; '))}.</p>` : ''}${s.semHeading?.length ? `<p class="hd warn">Sem heading achado no cofre: ${esc(s.semHeading.join('; '))}.</p>` : ''}` : '';
+    acoes = pend.length || s.voltar?.length ? [['nova', `Outra bateria (${pend.length} item(ns) pendente(s)${s.voltar?.length ? `, ${s.voltar.length} erro(s) voltando` : ''})`], ['fechar', 'Fechar o slot']] : [['fechar', 'Fechar o slot'], ['nova', 'Outra bateria']];
+  } else if (s.app === 'caderno') {
+    const l = leituraCaderno(rod); s.tam = l.tam;
+    const nunca = (s.banco?.topicos || []).filter(t => /NUNCA TREINADO/.test(t.corpo.join(' '))).map(t => t.titulo);
+    extra = `<p class="lbl" style="margin-top:14px">📍 Leitura</p><ul class="list"><li><b>Padrão:</b> ${esc(rod.diag || '—')}</li><li><b>Próxima bateria:</b> ${esc(l.txt)} (${l.tam} questões)</li><li><b>Cobertura:</b> ${esc(s.banco?.head || '—')}${nunca.length ? ` · tópicos nunca treinados: ${esc(nunca.join('; '))}` : ''}</li></ul>`;
+    acoes = [['nova', `Próxima bateria (${l.tam} questões)`], ['fechar', 'Fechar o caderno']];
+  } else if (s.app === 'aula') {
+    const tudo = rod.itens.every(i => i.corr.resultado === 'certa');
+    acoes = rod.tipo === 'AQUEC' ? [['nova', 'Seguir para o trecho'], ['fechar', 'Fechar a sessão']] : [['nova', tudo ? 'Novo lote (um nível acima)' : 'Novo lote (o que errou, outra redação, um nível abaixo)'], ['prox-sub', 'Próximo sub-heading'], ['reexplicar', 'Não entendi: explicar mais simples'], ['fechar', 'Fechar a sessão']];
+  }
+  const tm = rod.tipo === 'SIM' && rod.t1 ? ` · ${Math.round((rod.t1 - rod.t0) / 1000 / rod.itens.length)} s por item` : '';
+  return `<div class="grid"><section>
+  <div class="row" style="align-items:baseline;gap:16px"><span class="big">${rod.placar}</span><h1 style="margin:0">Lote ${esc(rod.lote)}${tm}</h1></div>
+  <p class="sub">${esc(rod.diag)}</p>
+  ${rod.itens.map(it => `<div class="res ${it.corr.resultado === 'certa' ? 'ok' : 'bad'}"><h4><span class="qn" style="font-size:20px">${it.id}</span>${esc(resl(it))}<span class="hd">marcou ${esc(it.resp.marcou)} · gabarito ${esc(it.gab)} · ${esc(titulo(it.pontos[0].heading))}${it.questao ? ' · ' + esc(it.questao) : ''}</span></h4><div class="md">${md(it.corr.texto)}</div><p class="hd">Fonte: ${esc(it.fonte)}</p></div>`).join('')}
+  <div class="scroll"><table class="tb"><tr><th>Item</th><th>Você marcou</th><th>Confiança</th><th>Gabarito</th><th>Resultado</th></tr>${rod.itens.map(it => `<tr><td>${it.id}</td><td>${esc(it.resp.marcou)}</td><td>${conf(it.resp.conf)}</td><td>${esc(it.gab)}</td><td>${esc(it.corr.resultado)}</td></tr>`).join('')}</table></div>
+  ${rod.itens.length > 5 ? `<div class="scroll"><table class="tb"><tr><th>${s.app === 'caderno' ? 'Tópico' : 'Matéria'}</th><th>Placar</th></tr>${Object.entries(porGrupo).map(([m, [a, b]]) => `<tr><td>${esc(m)}</td><td class="r">${a} de ${b}</td></tr>`).join('')}</table></div>` : ''}
+  ${extra}
+  ${s.app !== 'aula' ? `<p class="lbl" style="margin-top:14px">→ /aula</p>${aulaL.length ? `<ul class="list">${aulaL.map(x => `<li><button class="pick" data-ir-aula="${esc(x.h)}">${esc(titulo(x.h))}<div class="hd">${esc(x.motivo)} · encerra esta sessão e abre na aba Aula</div></button></li>`).join('')}</ul>` : '<p class="hd">Nada para a /aula nesta rodada.</p>'}` : ''}
+  ${rod.fora?.length ? `<p class="lbl" style="margin-top:14px">Ficaram fora</p><ul class="list">${rod.fora.map(f => `<li>${esc(f.motivo)}${f.alvoLink ? `<div class="hd">${esc(titulo(f.alvoLink))}</div>` : ''}</li>`).join('')}</ul>` : ''}
+  <p class="lbl" style="margin-top:14px">Registro</p><div class="relato">${esc(rod.relato)}</div>
+  ${erroHtml()}
+  <div class="row" style="margin-top:18px">${acoes.map(([a, t], k) => `<button class="${k ? 'ghost' : 'go'}" data-acao="${a}">${esc(t)}${k ? '' : ' (recomendada)'}</button>`).join('')}<span class="hd">${Math.round(passou)}${s.tempo ? ` de ${s.tempo}` : ''} min${s.tempo && passou > s.tempo ? ' · tempo esgotado' : ''}</span></div>
+  </section>${cartao(rod, true)}</div>`;
+}
+function vExplicacao() {
+  const s = S.sess, pre = s.preteste?.itens?.[0];
+  return `<div class="grid"><section><h1>${esc(sub(s.link))}</h1><p class="hd">${esc(s.nota)}</p>
+  ${pre ? `<div class="res ${pre.corr.resultado === 'certa' ? 'ok' : 'bad'}"><h4>Pré-teste: marcou ${esc(pre.resp.marcou)}, gabarito ${esc(pre.gab)}</h4><p class="hd">Não registrado: o lote seguinte cobre o mesmo conceito.</p></div>` : ''}
+  <article class="sheet expl md">${s.explicacao ? md(s.explicacao) : `<p class="hd">Claude preparando a explicação… há <span id="cron">0 s</span></p><ul class="steps">${(S.sess?.passos || []).map(p => `<li class="${p.on ? 'on' : 'ok'}">${esc(p.t)}</li>`).join('')}</ul>`}</article>
+  ${erroHtml()}
+  ${s.fase === 'explicado' ? `<div class="row" style="margin-top:18px"><button class="go" data-acao="nova">Treinar: lote de 3 (recomendado)</button><button class="ghost" data-acao="reexplicar">Não entendi: mais simples</button><button class="ghost" data-acao="fechar">Fechar</button></div>` : '<button class="ghost" data-acao="parar" style="margin-top:14px">Parar</button>'}
+  </section><aside class="panel tinted"><h2>Território</h2><ul class="list">${(s.territorio || []).map((t, k) => `<li>${k < s.terrIdx ? '✓ ' : ''}${esc(t.heading.replace(/^- /, ''))}<div class="hd">dom ${t.dom ?? '—'} · ${t.n ? t.n + ' no log' : 'nunca treinado'}</div></li>`).join('')}</ul></aside></div>`;
+}
+function vFalhou() {
+  const rod = S.sess.atual;
+  return `<h1>Não deu para gravar</h1><p class="sub">A correção ${rod?.itens?.[0]?.corr ? 'já foi feita e está guardada' : 'não terminou'}. Nada foi gravado se o registrador acusou ERRO.</p>
+  ${erroHtml()}
+  <div class="row"><button class="go" data-acao="retentar">Tentar de novo</button>${rod?.itens?.[0]?.corr ? '<button class="ghost" data-acao="semgrifo">Gravar sem os grifos</button><button class="ghost" data-acao="recorrigir">Corrigir de novo</button>' : ''}<button class="ghost" data-acao="voltar">Voltar às respostas</button></div>`;
+}
+function vFim() {
+  const s = S.sess, rods = s.rodadas || [], its = rods.flatMap(r => r.itens);
+  const ok = its.filter(i => i.corr.resultado === 'certa').length;
+  const porTopico = s.app === 'caderno' || s.app === 'aula';
+  const porM = {}; its.forEach(i => { const m = porTopico ? sub(i.pontos[0].heading) : mat(i.pontos[0].heading); porM[m] = porM[m] || [0, 0]; porM[m][1]++; if (i.corr.resultado === 'certa') porM[m][0]++; });
+  const falhas = its.filter(i => i.corr.resultado !== 'certa').slice(0, 10);
+  const ilus = its.filter(i => i.corr.resultado !== 'certa' && i.resp.conf === '!');
+  const chutes = its.filter(i => i.corr.resultado === 'certa' && i.resp.conf === '?');
+  const fora = rods.flatMap(r => r.fora || []);
+  const usadas = its.filter(i => i.questao).length;
+  const alvo = falhas[0] ? titulo(falhas[0].pontos[0].heading) : '';
+  const tempoSim = s.app === 'simulado' && rods.at(-1)?.t1 ? `<p class="hd">Tempo médio: ${Math.round((rods.at(-1).t1 - rods.at(-1).t0) / 1000 / rods.at(-1).itens.length)} s por item (prova: ~90 s).</p>` : '';
+  let acao = fora.length ? `<b>/aula</b> nos pontos que ficaram fora: ${esc(fora.slice(0, 3).map(f => f.alvoLink ? titulo(f.alvoLink) : f.motivo).join('; '))}` : alvo ? `<b>/aula</b> em ${esc(alvo)}, o primeiro conceito que ainda falhou.` : 'Seguir o plano: nada falhou nesta sessão.';
+  if (s.app === 'slot' && !falhas.length) { const prox = s.plano?.find(x => x.id > s.slot && x.itens.some(i => !i.feito && i.sec !== 'Ler')); if (prox) acao = `Próximo slot: <b>${esc(prox.id)} · ${esc(prox.rotulo)}</b>.`; }
+  return `<h1>Ficha · ${esc(MODOS[s.app].nome)}${s.app === 'slot' ? ' ' + esc(s.slot) : s.app === 'caderno' ? ' · ' + esc(s.bloco) : s.app === 'aula' ? ' · ' + esc(sub(s.link)) : ''}</h1>
+  <p class="sub">${its.length} itens em ${rods.length} lote(s), ${Math.round((Date.now() - s.inicio) / 60000)} min.${usadas ? ` ${usadas} questão(ões) de banco (cadernos e provas).` : ''}</p>
+  <div class="grid"><section>
+   <div class="big">${ok} de ${its.length}</div>${tempoSim}
+   <div class="scroll"><table class="tb"><tr><th>Lote</th><th>Itens</th><th>Placar</th></tr>${rods.map(r => `<tr><td>${esc(r.lote)}</td><td class="r">${r.itens.length}</td><td class="r">${esc(r.placar)}</td></tr>`).join('')}</table></div>
+   <div class="scroll"><table class="tb"><tr><th>${porTopico ? 'Tópico' : 'Matéria'}</th><th>Placar</th></tr>${Object.entries(porM).map(([m, [a, b]]) => `<tr><td>${esc(m)}</td><td class="r">${a} de ${b}</td></tr>`).join('')}</table></div>
+   ${ilus.length || chutes.length ? `<p class="hd">${ilus.length} ilusão(ões) de saber · ${chutes.length} chute(s) certo(s), que voltam em outro ângulo.</p>` : ''}
+   <h2 style="margin-top:18px">Ainda falharam</h2>${falhas.length ? `<ul class="list">${falhas.map(i => `<li>${esc(i.pontos[0].heading)}<div class="hd">${esc(i.pontos[0].conceito)}</div></li>`).join('')}</ul>` : '<p class="hd">Nenhum.</p>'}
+   ${s.app === 'aula' ? `<h2 style="margin-top:18px">Território</h2><ul class="list">${(s.territorio || []).map((t, k) => `<li>${k < s.terrIdx ? 'com item nesta sessão' : '<b>ainda não coberto</b>'} · ${esc(t.heading.replace(/^- /, ''))}</li>`).join('')}</ul>${s.calib ? `<h2 style="margin-top:18px">Calibração</h2><div class="relato">${esc(s.calib)}</div>` : ''}<p class="hd">A Agenda.md não é gravada pelo app: peça no chat se quiser atualizá-la.</p>` : ''}
+   ${s.app === 'caderno' && s.banco ? `<h2 style="margin-top:18px">Cobertura</h2><p class="hd">${esc(s.banco.head)}</p>` : ''}
+  </section><aside class="panel tinted"><h2>Próximo passo</h2><p>${acao}</p>
+  <button class="go" data-acao="nova-sessao">Nova sessão</button></aside></div>`;
+}
+
+function vInicioTab() {
+  return { revisao: vRevisaoInicio, slot: vSlotInicio, aula: vAulaInicio, caderno: vCadernoInicio, simulado: vSimuladoInicio }[S.tab]();
+}
+function render() {
+  topo();
+  const s = S.sess;
+  if (s && s.erro && !S.err) S.err = s.erro;
+  if (!s) app.innerHTML = vInicioTab();
+  else if (s.fase === 'preparando') app.innerHTML = vPrep('Montando');
+  else if (s.fase === 'corrigindo') app.innerHTML = vPrep('Corrigindo e gravando');
+  else if (s.fase === 'rodada') app.innerHTML = vRodada();
+  else if (s.fase === 'correcao' && s.ultima) app.innerHTML = vCorrecao();
+  else if (s.fase === 'explicando' || s.fase === 'explicado') app.innerHTML = vExplicacao();
+  else if (s.fase === 'falhou') app.innerHTML = vFalhou();
+  else if (s.fase === 'fim') app.innerHTML = vFim();
+  else { S.sess = null; app.innerHTML = vInicioTab(); }
+}
+
+/* ---------- carregar dados de cada aba ---------- */
+async function carregar(tab = S.tab) {
+  try {
+    if (tab === 'revisao' && !S.info.revisao?.fila) {
+      S.info.revisao = {}; render();
+      S.info.revisao.s1 = await levantarS1(); render();
+      S.info.revisao.fila = await levantarFila(); S.info.simulado = { fila: S.info.revisao.fila };
+    } else if (tab === 'simulado' && !S.info.simulado?.fila) {
+      const f = S.info.revisao?.fila || await levantarFila(); S.info.simulado = { fila: f };
+    } else if (tab === 'slot' && !S.info.slot?.plano) {
+      S.info.slot = {}; render(); S.info.slot.plano = await levantarPlano();
+    } else if (tab === 'aula' && !S.info.aula?.indice) {
+      S.info.aula = { ...(S.info.aula || {}) }; render();
+      S.info.aula.indice = await indice(); render();
+      const pl = S.info.slot?.plano || await levantarPlano().catch(() => []); S.info.slot = S.info.slot || {}; S.info.slot.plano = pl;
+      const sug = []; for (const sl of pl) for (const a of sl.aula) { const h = await acharHeading(a.heading, a.nota); if (h && !sug.some(x => x.link === h.link)) sug.push(h); }
+      S.info.aula.sugestoes = sug;
+    } else if (tab === 'caderno' && !S.info.caderno?.notas) {
+      S.info.caderno = {}; render();
+      const idx = await indice(); S.info.caderno.notas = [...new Set(idx.filter(x => x.nivel === 1 && /^Bloco /.test(x.heading)).map(x => x.nota))];
+    }
+  } catch (e) { S.err = 'Não consegui ler o cofre em ' + S.cfg.vault + ': ' + falha(e); }
+  render();
+}
+async function escolherAula(link) {
+  S.ui.aula.escolha = link; S.info.aula = S.info.aula || {}; S.info.aula.terr = null; S.err = ''; render();
+  try { S.info.aula.terr = await territorioAula(link); } catch (e) { S.err = falha(e); }
+  render();
+}
+async function blocosDe(nota) {
+  S.info.caderno.blocos = null; S.ui.caderno.bloco = ''; render();
+  try {
+    const path = await notaPath(nota);
+    const r = await sh(`python3 PY/bloco-banco.py ${q(path)} --blocos`);
+    S.info.caderno.blocos = r.stdout.split('\n').map(l => /^- (Bloco [^:]+):.*?tópico\(s\): (.+)$/.exec(l)).filter(Boolean).map(m => ({ nome: m[1].trim(), topicos: m[2] }));
+  } catch (e) { S.err = falha(e); }
+  render();
+}
+async function comecar() {
+  if (S.sess) return;
+  const t = S.tab, base = { app: t, dia: HOJE, inicio: Date.now(), rodadas: [], usados: [] };
+  S.err = '';
+  if (t === 'revisao') {
+    const u = S.ui.revisao, inf = S.info.revisao;
+    S.sess = { ...base, modo: u.modo, tempo: u.tempo, materia: u.modo === 'materia' ? u.materia : '', s1Pend: u.modo === 'materia' ? [] : (inf.s1?.alvos || []), s1Dia: inf.s1?.ontem, fila: inf.fila };
+    return rodadaRevisao(S.sess);
+  }
+  if (t === 'simulado') { S.sess = { ...base, tam: S.ui.simulado.tam, tempo: Math.ceil(S.ui.simulado.tam * 1.5), fila: S.info.simulado.fila }; return rodadaRevisao(S.sess); }
+  if (t === 'slot') { const u = S.ui.slot; const pl = S.info.slot.plano; const sl = pl.find(x => x.id === u.slot); S.sess = { ...base, slot: u.slot, tam: u.tam || cotasSlot(sl, 0).n, tempo: sl?.min, plano: pl }; return rodadaSlot(S.sess); }
+  if (t === 'caderno') { const u = S.ui.caderno; S.sess = { ...base, nota: u.nota, path: await notaPath(u.nota), bloco: u.bloco, tam: u.tam }; return rodadaCaderno(S.sess); }
+  if (t === 'aula') {
+    const tr = S.info.aula.terr; const hoje = parseLog(await rd(`Questoes/Aula/${HOJE}.md`).catch(() => ''));
+    const jaAquec = hoje.some(r => /^\d+$/.test(r['Lote']));
+    S.sess = { ...base, nota: tr.nota, heading: tr.heading, link: tr.link, linha: tr.linha, territorio: tr.terr, terrIdx: 0, nuncaTreinado: tr.nunca, ui_aquec: S.ui.aula.aquec && !jaAquec, aquecFeito: false };
+    return proximaAula(S.sess);
+  }
+}
+async function fechar(s) {
+  s.fase = 'fim';
+  if (s.app === 'aula') { try { const r = await sh('python3 PY/aula-fila.py --calibracao | head -8'); s.calib = r.stdout.trim(); } catch {} }
+  save(); render();
+}
+
+/* ---------- eventos ---------- */
+function marcar(k, L) { const rod = S.sess.atual; rod.itens[k].resp.marcou = L; save(); render(); }
+document.addEventListener('click', async ev => {
+  const b = ev.target.closest('button'); if (!b || b.disabled) return;
+  const s = S.sess, rod = s?.atual, d = b.dataset;
+  if (d.tab) return irTab(d.tab);
+  if (!app.contains(b)) return;
+  if (d.set) {
+    const [tab, campo] = d.set.split('.'); let v = d.v;
+    if (['tempo', 'tam'].includes(campo)) v = +v; if (campo === 'aquec') v = v === '1';
+    if (tab === 'slot' && campo === 'slot' && S.ui.slot.slot !== v) S.ui.slot.tam = 0;
+    S.ui[tab][campo] = v; render();
+    if (d.set === 'caderno.nota') blocosDe(v);
+    return;
+  }
+  if (d.escolha) { escolherAula(d.escolha); return; }
+  if (d.irAula) { const temAula = !!S.sessoes.aula; S.ui.aula.busca = ''; await irTab('aula'); if (!temAula) escolherAula(d.irAula); else S.ui.aula.escolha = d.irAula; return; }
+  if (d.tier) { S.cfg.tier = d.tier; save(); render(); return; }
+  if (b.classList.contains('alt') && rod) return marcar(rod.cur, d.l);
+  if (b.classList.contains('cb') && rod && s.fase === 'rodada') { rod.cur = +d.i; return marcar(+d.i, d.l); }
+  if ('conf' in d && rod) { rod.itens[rod.cur].resp.conf = d.conf; save(); render(); return; }
+  switch (d.acao) {
+    case 'comecar': return comecar();
+    case 'parar': CTLS.filter(c => c.s === s).forEach(c => c.abort()); return;
+    case 'ant': rod.cur--; save(); return render();
+    case 'prox': rod.cur++; save(); return render();
+    case 'corrigir': return finalizar(s);
+    case 'nova':
+      if (s.app === 'revisao' || s.app === 'simulado') { if (s.app === 'simulado') s.usados = []; return rodadaRevisao(s); }
+      if (s.app === 'slot') return rodadaSlot(s);
+      if (s.app === 'caderno') return rodadaCaderno(s);
+      if (s.app === 'aula') return proximaAula(s);
+      return;
+    case 'prox-sub': s.voltar = []; return rodadaAula(s, 'AULA');
+    case 'reexplicar': return aulaExplicar(s, true);
+    case 'fechar': return fechar(s);
+    case 'nova-sessao': S.sess = null; delete S.info[S.tab]; if (S.tab === 'revisao') delete S.info.simulado; INDICE = null; LOGS = null; save(); return carregar();
+    case 'retentar': return finalizar(s);
+    case 'semgrifo': rod.semGrifos = true; return finalizar(s);
+    case 'recorrigir': rod.itens.forEach(i => delete i.corr); return finalizar(s);
+    case 'voltar': rod.itens.forEach(i => delete i.corr); s.fase = 'rodada'; S.err = ''; save(); return render();
+    case 'teste': { const out = $('#testeout'); out.textContent = 'Testando…';
+      try { const r = await sh('python3 --version; ls PY/aula-registrar.py PY/revisao-fila.py PY/plano-dia.py PY/bloco-banco.py'); out.textContent = (r.stdout + r.stderr).trim() || 'ok'; } catch (e) { out.textContent = falha(e); } return; }
+    case 'atalho': try { const ok = await D.globalShortcut.register('Alt+Shift+N', () => D.window.show()); $('#testeout').textContent = ok ? 'Atalho ⌥⇧N ativo enquanto o app estiver aberto.' : 'O atalho não foi registrado (já usado por outro app?).'; } catch (e) { $('#testeout').textContent = falha(e); } return;
+  }
+});
+let buscaT = 0;
+app.addEventListener('input', ev => {
+  if (ev.target.id === 'coment' && S.sess?.atual) { S.sess.atual.itens[S.sess.atual.cur].resp.coment = ev.target.value; save(); }
+  if (ev.target.id === 'busca') { S.ui.aula.busca = ev.target.value; clearTimeout(buscaT); buscaT = setTimeout(() => { const el0 = $('#busca'); const pos = el0?.selectionStart ?? 0; render(); const el = $('#busca'); if (el) { el.focus(); el.setSelectionRange(pos, pos); } }, 200); }
+});
+app.addEventListener('change', ev => { if (ev.target.id === 'cfgv') { S.cfg.vault = ev.target.value.trim() || '~/Documents/nexus'; save(); notaCache.clear(); INDICE = null; LOGS = null; S.info = {}; carregar(); } });
+const ORDEM = Object.keys(MODOS);
+async function irTab(t) { if (!MODOS[t]) return; S.tab = t; S.err = ''; save(); render(); window.scrollTo(0, 0); await carregar(t); }
+document.addEventListener('keydown', ev => {
+  if ((ev.metaKey || ev.ctrlKey) && /^[1-5]$/.test(ev.key)) { ev.preventDefault(); irTab(ORDEM[+ev.key - 1]); return; }
+  const s = S.sess; if (s?.fase !== 'rodada' || s.app !== S.tab || ev.target.closest('textarea,input') || ev.metaKey || ev.ctrlKey) return;
+  const rod = s.atual, it = rod.itens[rod.cur]; const k = ev.key;
+  if (it.estilo !== 'drill' && /^[a-e]$/i.test(k)) marcar(rod.cur, k.toUpperCase());
+  else if (it.estilo === 'drill' && /^[ce]$/i.test(k)) marcar(rod.cur, k.toLowerCase() === 'c' ? 'Certo' : 'Errado');
+  else if (k === '!' || k === '?') { it.resp.conf = it.resp.conf === k ? '' : k; save(); render(); }
+  else if (k === 'ArrowRight' && rod.cur < rod.itens.length - 1) { rod.cur++; save(); render(); }
+  else if (k === 'ArrowLeft' && rod.cur > 0) { rod.cur--; save(); render(); }
+});
+
+/* ---------- partida ---------- */
+function icone() {
+  const c = document.createElement('canvas'); c.width = c.height = 256; const g = c.getContext('2d');
+  g.fillStyle = '#d4452a'; g.fillRect(0, 0, 256, 256);
+  g.fillStyle = '#ffffff'; g.beginPath(); g.roundRect(40, 30, 176, 196, 14); g.fill();
+  for (let r = 0; r < 4; r++) for (let k = 0; k < 4; k++) {
+    g.beginPath(); g.arc(78 + k * 34, 74 + r * 38, 12, 0, 7);
+    if ((r * 3 + k * 2) % 5 === 1) { g.fillStyle = '#1d1916'; g.fill(); } else { g.strokeStyle = '#d4452a'; g.lineWidth = 4; g.stroke(); }
+  }
+  return c.toDataURL('image/png');
+}
+function portao(html) { tabs(); app.innerHTML = `<div class="gate">${html}</div>`; }
+(async () => {
+  tabs();
+  D = await claude.use('desktop');
+  if (!D?.fs) {
+    if ((await D?.install?.state()) === 'available') { portao(`<h1>Nexus Estudos</h1><p class="sub">Revisão, slot, aula, caderno e simulado do cofre, com o Claude montando e corrigindo as questões. Roda como app no Mac porque lê o cofre e grava pelo aula-registrar.py.</p><button class="go" id="inst">Instalar como app</button>`);
+      $('#inst').onclick = () => D.install.request().catch(() => {}); }
+    else portao(`<h1>Nexus Estudos</h1><p class="sub">Este app só funciona instalado pelo app do Claude no Mac (menu do artefato → Instalar como app).</p>`);
+    return;
+  }
+  D.app.dock.setIcon(icone()).catch(() => {});
+  D.window.setOptions({ titleBarStyle: 'hiddenInset', dragHeight: 52, width: 1120, height: 780, minWidth: 420, minHeight: 520 }).catch(() => {});
+  D.Menu.setApplicationMenu([{ role: 'editMenu' }, { label: 'Modos', submenu: ORDEM.map((k, i) => ({ label: MODOS[k].nome, accelerator: `CmdOrCtrl+${i + 1}`, click: () => irTab(k) })) }]).catch(() => {});
+  SAMPLE = await claude.use('sample');
+  if (SAMPLE) { try { TOOLS = !!(await SAMPLE.limits()).tools; } catch { TOOLS = false; } }
+  try { HOME = await D.os.homedir(); } catch {}
+  const st = await D.permissions.state('full-access').catch(() => 'unavailable');
+  if (st === 'granted' && HOME) {
+    for (const [k, s] of Object.entries(S.sessoes)) {
+      if (!s) continue;
+      if (s.fase === 'preparando' || s.fase === 'corrigindo') s.fase = s.atual ? (s.atual.itens[0]?.corr ? 'falhou' : 'rodada') : (s.ultima ? 'correcao' : s.explicacao ? 'explicado' : null);
+      if (s.fase === 'explicando') s.fase = 'explicado';
+      if (s.fase === 'falhou') s.erro = 'O app fechou no meio da gravação. Tente de novo: lote repetido é pulado pelo registrador.';
+      if (!s.fase) S.sessoes[k] = null;
+    }
+    return carregar();
+  }
+  portao(`<h1>Acesso ao cofre</h1><p class="sub">O app precisa ler o cofre e rodar os scripts de PY/ (aula-fila, revisao-fila, plano-dia, bloco-banco, aula-registrar). Ele só grava pelo aula-registrar.py.</p>${st === 'denied' ? '<button class="go" id="perm2">Abrir permissões</button>' : st === 'unavailable' ? '<p class="warn">O acesso total ainda não está disponível nesta janela.</p><button class="ghost" id="recarregar">Tentar de novo</button>' : '<button class="go" id="perm">Permitir acesso</button>'}`);
+  $('#perm')?.addEventListener('click', async () => { await D.permissions.request(['full-access']).catch(() => {}); try { HOME = await D.os.homedir(); carregar(); } catch (e) { portao(`<p class="err">${esc(falha(e))}</p>`); } });
+  $('#recarregar')?.addEventListener('click', () => location.reload());
+  $('#perm2')?.addEventListener('click', () => D.permissions.manage().then(() => location.reload()).catch(() => {}));
+})();
+}
+</script>
+</body>
+</html>

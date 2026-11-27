@@ -1,7 +1,9 @@
 {
   "00 INÍCIO.md": {
-    "expandedKeys": [],
-    "scroll": 6.09967845659164
+    "expandedKeys": [
+      "item-1-0"
+    ],
+    "scroll": 0
   },
   "Painel/Fila de revisão por tópico.md": {
     "expandedKeys": [
@@ -84,7 +86,7 @@
       "item-1-80",
       "item-1-4"
     ],
-    "scroll": 663.4119975145883,
+    "scroll": 659.3592233009708,
     "cursor": {
       "from": {
         "line": 3471,
@@ -112,15 +114,18 @@
   "Detalhes/Análise/01 - Psicometria, TRI e Engenharia de Distratores (FCC).md": {
     "expandedKeys": [
       "item-1-0",
-      "item-2-1"
+      "item-2-1",
+      "item-2-5",
+      "item-2-10"
     ],
-    "scroll": 51.60144927536232
+    "scroll": 103.9936224489796
   },
   "Detalhes/Análise/Análise.md": {
     "expandedKeys": [
-      "item-1-0"
+      "item-1-0",
+      "item-2-4"
     ],
-    "scroll": 37.053744493392074
+    "scroll": 80.49286987522282
   },
   "MATERIAS/MATERIAS.md": {
     "scroll": 7.520484924316406,
@@ -184,7 +189,7 @@
       "item-1-0",
       "item-2-2"
     ],
-    "scroll": 33.82828282828283
+    "scroll": 0
   },
   "MATERIAS/P1 - Contabilidade Geral.md": {
     "expandedKeys": [
@@ -284,7 +289,7 @@
       "item-1-0",
       "item-2-3"
     ],
-    "scroll": 177.00318133616116
+    "scroll": 0
   },
   "Claude/Claude.md": {
     "expandedKeys": []
@@ -294,7 +299,7 @@
       "item-1-0",
       "item-2-1"
     ],
-    "scroll": 0
+    "scroll": 16.754716981132077
   },
   "MATERIAS/P2 - CASP.md": {
     "expandedKeys": [
@@ -436,7 +441,7 @@
       "item-2-7",
       "item-2-10"
     ],
-    "scroll": 0
+    "scroll": 57.716981132075475
   },
   "Detalhes/Análise/04 - Correlação no Grafo, Dependência Local e Fadiga por Slot.md": {
     "expandedKeys": [
@@ -447,7 +452,7 @@
       "item-2-9",
       "item-3-12"
     ],
-    "scroll": 1.133988511827257
+    "scroll": 137.0398406374502
   },
   "MATERIAS/P2 - Direito Tributário.md": {
     "expandedKeys": [
@@ -496,7 +501,8 @@
     "scroll": 16
   },
   "Erradas/Erradas.md": {
-    "scroll": 7.666666666666667
+    "scroll": 7.666666666666667,
+    "expandedKeys": []
   },
   "Erradas/ERRO TECNOLOGIA DA INFORMAÇÃO.md": {
     "scroll": 13.107142857142858
@@ -539,7 +545,7 @@
       "item-2-1",
       "item-1-0"
     ],
-    "scroll": 0.2641748630732202
+    "scroll": 10.09433962264151
   },
   "Claude/Claude - P1 - Direito Empresarial.md": {
     "expandedKeys": [
@@ -603,13 +609,13 @@
   },
   "Flashcards.md": {
     "expandedKeys": [],
-    "scroll": 1.3898916967509025
+    "scroll": 3.7725631768953067
   },
   "CLAUDE.md": {
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 0
+    "scroll": 33.32133072407045
   },
   "Painel/Slots (Grade Semanal).md": {
     "expandedKeys": [],
@@ -622,9 +628,13 @@
     "expandedKeys": [
       "item-1-3",
       "item-2-9",
-      "item-1-8"
+      "item-1-8",
+      "item-3-39",
+      "item-2-36",
+      "item-1-35",
+      "item-1-0"
     ],
-    "scroll": 241.31235638786765
+    "scroll": 1472.4666666666667
   },
   "MATERIAS/P1 - Administração Geral.md": {
     "scroll": 60.256862095424104,
@@ -670,13 +680,13 @@
   },
   "Revisar hoje.md": {
     "expandedKeys": [],
-    "scroll": 0
+    "scroll": 106.81486988847584
   },
   "Detalhes/Questoes/Paineis/Evolucao.md": {
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 28.968144044321328
+    "scroll": 0.38016528925619836
   },
   "Detalhes/Questoes/Paineis/Mes por bloco.md": {
     "expandedKeys": []
@@ -714,7 +724,7 @@
     ]
   },
   "Detalhes/Detalhes.md": {
-    "scroll": 0,
+    "scroll": 28.288666249217282,
     "expandedKeys": [
       "item-1-0"
     ]
@@ -799,7 +809,7 @@
       "item-2-2",
       "item-2-7"
     ],
-    "scroll": 27.382978723404257
+    "scroll": 121
   },
   "Claude/Claude - P1 - Macro Economia.md": {
     "scroll": 11.69811320754717,
@@ -831,5 +841,100 @@
   "Questoes/Diario/2026-11-23 Reforma Tributária (aula).md": {
     "expandedKeys": [],
     "scroll": 0
+  },
+  "Detalhes/Análise/05 - Roadmap de Implementação em Python (PY) e Painéis.md": {
+    "expandedKeys": [
+      "item-1-0"
+    ],
+    "scroll": 51.69398907103825
+  },
+  "PY/__pycache__/__pycache__.md": {
+    "expandedKeys": []
+  },
+  "PY/hooks/hooks.md": {
+    "expandedKeys": []
+  },
+  "PY/PY.md": {
+    "expandedKeys": []
+  },
+  "Detalhes/Questoes/_exemplo-caderno.md": {
+    "expandedKeys": []
+  },
+  "Detalhes/Questoes/_template-caderno.md": {
+    "expandedKeys": []
+  },
+  "Questoes/Cadernos/Auditoria/2026-10-24 C02 AUD (Ninja - FCC) - Guruja.md": {
+    "expandedKeys": [
+      "item-2-1",
+      "item-1-0",
+      "item-2-11"
+    ],
+    "scroll": 157
+  },
+  "Questoes/Cadernos/Auditoria/2026-11-06 C05 AUD (Ninja - FCC) - Guruja.md": {
+    "expandedKeys": [
+      "item-2-1",
+      "item-1-0",
+      "item-2-8",
+      "item-2-14",
+      "item-2-18",
+      "item-2-22"
+    ],
+    "scroll": 266.2142857142857
+  },
+  "Questoes/Cadernos/CASP/2026-11-08 CONTABILIDADADE PÚBLICA - Bloco III - FCC (Fiscal 4.0) VINTEUM.md": {
+    "expandedKeys": []
+  },
+  "Questoes/Cadernos/CASP/2026-11-08 CONTABILIDADADE PÚBLICA - Bloco I - FCC (Fiscal 4.0) VINTEUM.md": {
+    "expandedKeys": [
+      "item-2-1",
+      "item-1-0"
+    ],
+    "scroll": 79.3
+  },
+  "Questoes/Cadernos/CASP/2026-11-08 CONTABILIDADADE PÚBLICA - Bloco VIII - FCC (Fiscal 4.0) VINTEUM.md": {
+    "expandedKeys": [
+      "item-2-1",
+      "item-1-0"
+    ],
+    "scroll": 171.43859649122808
+  },
+  "Claude/Claude - P1 - Auditoria.md": {
+    "expandedKeys": [
+      "item-2-1",
+      "item-1-0"
+    ],
+    "scroll": 0
+  },
+  "Claude/Claude - P1 - Administração e Governança Pública.md": {
+    "expandedKeys": [
+      "item-2-1",
+      "item-1-0"
+    ],
+    "scroll": 0
+  },
+  "Claude/Claude - P1 - Direito Civil.md": {
+    "expandedKeys": [
+      "item-2-1",
+      "item-1-0"
+    ],
+    "scroll": 0
+  },
+  "Claude/Claude - P1 - Direito Financeiro.md": {
+    "expandedKeys": [
+      "item-2-1",
+      "item-1-0"
+    ],
+    "scroll": 0
+  },
+  "Excalidraw/Legislação Tributária Estadual (RS)/Legislação Tributária Estadual (RS).md": {
+    "expandedKeys": []
+  },
+  "Erradas/ERRO CONTABILIDADE AVANÇADA.md": {
+    "expandedKeys": [
+      "item-1-0",
+      "item-2-2"
+    ],
+    "scroll": 14.673076923076923
   }
 }

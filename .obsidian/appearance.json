@@ -1,7 +1,7 @@
 {
+  "theme": "moonstone",
   "cssTheme": "AnuPpuccin",
   "showRibbon": false,
-  "theme": "moonstone",
   "enabledCssSnippets": [
     "extended-colorschemes",
     "vault-colors",
@@ -13,7 +13,8 @@
     "tabelas-bonitas",
     "branco",
     "frame-laterais",
-    "foco-energia"
+    "foco-energia",
+    "foco-estudo"
   ],
   "showViewHeader": true,
   "nativeMenus": true,
