@@ -602,7 +602,7 @@ function viesDoItem(it) {
   const g = LETRAS.indexOf(it.gab); if (g < 0) return '';
   const outros = txt.filter((_, k) => k !== g);
   const maior = Math.max(...outros.map(t => t.length));
-  if (txt[g].length > maior * 1.15) return `a certa tem ${txt[g].length} caracteres; a maior errada, ${maior}`;
+  if (txt[g].length > maior * 1.10) return `a certa tem ${txt[g].length} caracteres; a maior errada, ${maior}`;
   if (JUSTIF.test(txt[g]) && !outros.some(t => JUSTIF.test(t))) return `só a certa traz justificativa embutida ("${(JUSTIF.exec(txt[g]) || [''])[0]}")`;
   return '';
 }
