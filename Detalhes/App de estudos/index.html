@@ -546,6 +546,38 @@ function validos(res) {
       if (it.estilo !== 'drill') it.alternativas = LETRAS.map((L, k) => ({ letra: L, texto: String(it.alternativas[k]?.texto ?? it.alternativas[k] ?? ''), origem: it.alternativas[k]?.origem || '' }));
       it.nota = parseLink(it.pontos[0].heading).nota; return it; });
 }
+/* ---------- conferência do lastro (determinística) ---------- */
+const normTxt = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
+  .replace(/^\s*\d+:\s/gm, ' ').replace(/<[^>]+>/g, ' ').replace(/[*_=`>#|\[\]"“”'‘’()]/g, ' ').replace(/\s+/g, ' ').trim();
+function lastroNoTexto(lastro, texto) {
+  const l = normTxt(lastro), t = normTxt(texto);
+  if (!l || l.length < 8) return false;
+  if (t.includes(l)) return true;
+  // aceita reticências e pequenos cortes: 90% das palavras de 3+ letras, na ordem, dentro do texto
+  const ws = l.split(' ').filter(w => w.length >= 3 && w !== '...'); if (ws.length < 3) return false;
+  let pos = 0, ok = 0;
+  for (const w of ws) { const k = t.indexOf(w, pos); if (k >= 0) { ok++; pos = k + w.length; } }
+  return ok / ws.length >= 0.9;
+}
+async function linhasDaFonte(fonte) {
+  const out = [];
+  for (const parte of String(fonte || '').split(/\s*[·;]\s*/)) {
+    const m = /^(.*?\.md):\s*(\d+)(?:\s*[–-]\s*(\d+))?/.exec(parte.trim()); if (!m) continue;
+    let path = m[1].trim();
+    if (!path.includes('/')) path = await notaPath(path.replace(/\.md$/, '')) || path;
+    if (!seguro(path)) continue;
+    const ini = +m[2], fim = Math.min(+(m[3] || m[2]), ini + 40);
+    try { const L = (await rd(path)).split('\n'); out.push(`${path}:${ini}${fim > ini ? '–' + fim : ''}\n` + L.slice(Math.max(0, ini - 4), fim + 3).map((x, k) => `${Math.max(1, ini - 3) + k}: ${x.slice(0, 700)}`).join('\n')); } catch {}
+  }
+  return out.join('\n\n');
+}
+async function conferirLastros(itens, ctx) {
+  const secs = Object.values(ctx || {}).map(c => c.sec?.texto || '').join('\n');
+  await Promise.all(itens.map(async it => {
+    it.fonteTxt = (await linhasDaFonte(it.fonte)).slice(0, 4000);
+    it.lastroOk = lastroNoTexto(it.lastro, it.fonteTxt) || lastroNoTexto(it.lastro, secs);
+  }));
+}
 function intercalar(itens) {
   const fila = [...itens], out = [];
   while (fila.length) { const prev = out.at(-1)?.nota; let k = fila.findIndex(x => x.nota !== prev); if (k < 0) k = 0; out.push(fila.splice(k, 1)[0]); }
@@ -610,6 +642,8 @@ ${blocoAlvos(g, ctx)}`;
   let itens = partes.flatMap(p => p.itens);
   if (!itens.length) throw new Error('O Claude não devolveu nenhum item válido. ' + partes.map(p => p.aviso).join(' '));
   if (itens.length > 3) itens = intercalar(itens);
+  passo('Conferindo o lastro de cada item no cofre');
+  await conferirLastros(itens, ctx);
   const emb = embaralhar(itens, ult?.seq || '');
   return { tipo, app, itens: emb.itens.map((it, k) => ({ ...it, id: String(k + 1), resp: { marcou: '', conf: '', coment: '' } })), seq: emb.seq, fora: partes.flatMap(p => p.fora), aviso: partes.map(p => p.aviso).filter(Boolean).join(' · '), ctx, cur: 0, t0: Date.now() };
 }
@@ -635,13 +669,17 @@ async function corrigir(rod, passo, s) {
 pontos: ${it.pontos.map(p => `${p.heading} — ${p.conceito}`).join(' ; ')}
 enunciado: ${it.enunciado}
 ${alts}
-gabarito: ${it.gab} · fonte: ${it.fonte} · lastro: ${it.lastro}
+gabarito de quem montou: ${it.gab} · fonte: ${it.fonte} · lastro: ${it.lastro}
+conferência automática do lastro: ${it.lastroOk ? 'a frase está no cofre' : 'A FRASE NÃO FOI ACHADA no trecho nem nas linhas citadas: confira com cuidado redobrado'}
+${it.fonteTxt ? `linhas citadas na fonte:\n${it.fonteTxt}` : '(fonte sem linhas legíveis)'}
 PEDRO MARCOU: ${it.resp.marcou} · confiança: ${it.resp.conf === '!' ? '! (certeza)' : it.resp.conf === '?' ? '? (chute)' : 'sem marca (média)'}${it.resp.coment ? ` · comentário dele: "${it.resp.coment}"` : ''}
 resultado pelo gabarito: ${it.resp.marcou === it.gab ? 'acertou a letra' : 'ERROU'}`;
     }).join('\n\n');
-    const trechos = [...new Set(parte.filter(it => it.resp.marcou !== it.gab || it.resp.coment).flatMap(it => it.pontos.map(p => p.heading)))]
+    const trechos = [...new Set(parte.flatMap(it => it.pontos.map(p => p.heading)))]
       .map(h => { const c = ctxDe(h); return c?.sec ? `### ${h} (${c.path}, linhas ${c.sec.ini}–${c.sec.fim})\n${c.sec.texto}` : ''; }).filter((x, i, a) => x && a.indexOf(x) === i).join('\n\n');
     const prompt = `Você corrige questões do Pedro (AFRE SEFAZ-RS, banca FCC) no app de estudos do cofre "nexus". Português do Brasil, direto, menos jargão.
+
+PRIMEIRO, CONFIRA O GABARITO de cada item, por conta própria e sem confiar em quem montou: leia o enunciado e as 5 alternativas contra os TRECHOS LIDOS e as linhas citadas (e, se precisar, a lei em .vault-meta/pdf-md com as ferramentas). O gabarito confere só se a alternativa indicada é verdadeira pelo cofre, as outras quatro são falsas (ou, no drill, o Certo/Errado bate com o texto) e o lastro sustenta isso. Se outra alternativa também estiver certa, se nenhuma estiver, se o enunciado for ambíguo ou se o cofre não sustentar, "gabarito_confere": false, com "gab_motivo" em uma linha citando nota:linha e "gab_certo" com a letra que o cofre sustenta (vazio se nenhuma ou mais de uma). Se o Pedro contestar o gabarito no comentário, refaça a conferência com rigor e responda à objeção dele no "gab_motivo". Item com gabarito que não confere não é gravado: escreva a "correcao" explicando o problema e o que o cofre diz, e "erro": null.
 
 ${CORR_MODO[app] || CORR_MODO.revisao} Destaque certeza-e-errou (ilusão de saber: diga com todas as letras) e chute-e-acertou (acerto frágil, volta em outro ângulo). O app grava o registro com o seu bloco "erro" pelo PY/aula-registrar.py: siga os CAMPOS DO REGISTRO abaixo. IGNORE as instruções de ordem de mensagem, ferramentas, AskUserQuestion, comandos, tabela parcial e Leitura (o app faz a tabela e a Leitura).
 
@@ -651,8 +689,10 @@ Bloco "erro": obrigatório em errada e certa-motivo-errado, null nos outros. NÃ
 "correcao": markdown curto (negrito, listas, ==termo==; sem HTML).
 
 Responda SÓ com JSON:
-{"itens":[{"id":"1","resultado":"certa|errada|certa-motivo-errado","desconhecimento":false,"correcao":"…","pontos":[{"heading":"[[…]]","conceito":"…","resultado":"…"}] (só item combinado),"erro":{"caderno":"ERRO …","materia":"…","tema":"…","resumo":"…","resposta":"…","fonte":"…","quadro":"opcional","pegadinha":"opcional","macete":"opcional","literal":{"titulo":"…","texto":"…"} (opcional),"tutor":"3 a 4 linhas com ==termo==","grifos":[{"nota":"MATERIAS/<nota>.md","linha":123,"trecho":"…"}]} ou null}],
+{"itens":[{"id":"1","gabarito_confere":true,"gab_certo":"","gab_motivo":"","resultado":"certa|errada|certa-motivo-errado","desconhecimento":false,"correcao":"…","pontos":[{"heading":"[[…]]","conceito":"…","resultado":"…"}] (só item combinado),"erro":{"caderno":"ERRO …","materia":"…","tema":"…","resumo":"…","resposta":"…","fonte":"…","quadro":"opcional","pegadinha":"opcional","macete":"opcional","literal":{"titulo":"…","texto":"…"} (opcional),"tutor":"3 a 4 linhas com ==termo==","grifos":[{"nota":"MATERIAS/<nota>.md","linha":123,"trecho":"…"}]} ou null}],
  "diagnostico":"1 a 2 linhas: o que os erros têm em comum (termo trocado, contaminação, número, leitura apressada), ilusões de saber, chutes certos; sem elogio vazio"}
+
+${TOOLS ? AVISO_FERRAMENTAS : ''}
 
 ===== REGRAS DE CORREÇÃO (Passo 5 da /aula) =====
 ${rc}
@@ -663,13 +703,17 @@ ${rr}
 ${itensTxt}
 ===== TRECHOS LIDOS (para fonte e grifos) =====
 ${trechos || '(nenhum)'}`;
-    return pedir(prompt, { rotulo: partes.length > 1 ? `Claude corrigindo (parte ${pi + 1} de ${partes.length})` : 'Claude corrigindo', passo, s });
+    return pedir(prompt, { tools: true, rotulo: partes.length > 1 ? `Claude conferindo e corrigindo (parte ${pi + 1} de ${partes.length})` : 'Claude conferindo e corrigindo', passo, s });
   }), 3);
   const por = Object.fromEntries(res.flatMap(r => r?.itens || []).map(x => [String(x.id), x]));
   for (const it of rod.itens) {
     const c = por[it.id] || {};
     const r = it.resp.marcou === it.gab ? (c.resultado === 'certa-motivo-errado' ? 'certa-motivo-errado' : 'certa') : 'errada';
-    it.corr = { resultado: r, texto: c.correcao || '', erro: r === 'certa' ? null : (c.erro || null), pontos: Array.isArray(c.pontos) ? c.pontos : null, desc: !!c.desconhecimento };
+    const gabOk = !c.id ? null : c.gabarito_confere !== false;
+    it.corr = { resultado: r, texto: c.correcao || '', erro: r === 'certa' ? null : (c.erro || null), pontos: Array.isArray(c.pontos) ? c.pontos : null, desc: !!c.desconhecimento,
+      gabOk, gabCerto: LETRAS.includes(c.gab_certo) || /^(Certo|Errado)$/.test(c.gab_certo || '') ? c.gab_certo : '', gabMotivo: c.gab_motivo || '' };
+    // item que a conferência rejeitou ou que nem foi conferido: parado para o Pedro decidir; lastro não achado também pede olho
+    it.anular = gabOk === false || gabOk === null;
   }
   rod.placar = `${rod.itens.filter(i => i.corr.resultado === 'certa').length} de ${rod.itens.length}`;
   rod.diag = res.map(r => r?.diagnostico).filter(Boolean).join(' ');
@@ -741,7 +785,13 @@ async function finalizar(s) {
   const passo = mkPasso(s);
   try {
     if (rod.preteste) { rod.itens.forEach(it => it.corr = { resultado: it.resp.marcou === it.gab ? 'certa' : 'errada', texto: '' }); delete rod.ctx; s.preteste = rod; s.atual = null; return aulaExplicar(s); }
-    if (!rod.itens[0].corr) { passo('Claude corrigindo'); await corrigir(rod, passo, s); save(); }
+    if (!rod.itens[0].corr) { passo('Claude conferindo o gabarito e corrigindo'); await corrigir(rod, passo, s); save(); }
+    if (!rod.revisado && rod.itens.some(i => i.anular)) { s.fase = 'revisar'; save(); render(); return; }
+    rod.revisado = true;
+    const anul = rod.itens.filter(i => i.anular);
+    if (anul.length) { rod.anulados = [...(rod.anulados || []), ...anul]; rod.itens = rod.itens.filter(i => !i.anular); }
+    rod.placar = `${rod.itens.filter(i => i.corr.resultado === 'certa').length} de ${rod.itens.length}`;
+    if (!rod.itens.length) { rod.relato = 'Nada gravado: todos os itens do lote foram anulados.'; delete rod.ctx; s.rodadas = [...(s.rodadas || []), rod]; s.atual = null; s.ultima = rod; s.voltar = []; s.fase = 'correcao'; save(); render(); return; }
     passo('Gravando pelo aula-registrar.py');
     const vez = FILA_REG.then(() => registrar(rod, rod.semGrifos)); FILA_REG = vez.catch(() => {});
     rod.relato = await vez;
@@ -1096,7 +1146,7 @@ function vRodada() {
     <div class="enun">${md(it.enunciado)}</div>
     <ul class="alts">${ops.map(a => `<li><button class="alt" data-l="${a.letra}" aria-pressed="${it.resp.marcou === a.letra}"><span class="bub">${a.letra[0]}</span><span>${it.estilo === 'drill' ? '' : inline(esc(a.texto))}</span></button></li>`).join('')}</ul>
     <div class="conf" role="group" aria-label="Confiança">${[['!', '! certeza'], ['', 'sem marca'], ['?', '? chute']].map(([v, l]) => `<button class="chip" data-conf="${v}" aria-pressed="${it.resp.conf === v}">${l}</button>`).join('')}</div>
-    <textarea id="coment" placeholder="Comentário livre (opcional): por que marcou, o que ficou em dúvida">${esc(it.resp.coment)}</textarea>
+    <textarea id="coment" placeholder="Comentário livre (opcional): por que marcou, o que ficou em dúvida. Duvida do gabarito? Diga aqui: a correção confere de novo com rigor.">${esc(it.resp.coment)}</textarea>
     <div class="nav"><button class="ghost" data-acao="ant" ${rod.cur ? '' : 'disabled'}>← Anterior</button><button class="ghost" data-acao="prox" ${rod.cur < rod.itens.length - 1 ? '' : 'disabled'}>Próxima →</button></div>
   </article>${erroHtml()}
   </section>${cartao(rod, false)}</div>`;
@@ -1136,15 +1186,30 @@ function vCorrecao() {
   return `<div class="grid"><section>
   <div class="row" style="align-items:baseline;gap:16px"><span class="big">${rod.placar}</span><h1 style="margin:0">Lote ${esc(rod.lote)}${tm}</h1></div>
   <p class="sub">${esc(rod.diag)}</p>
-  ${rod.itens.map(it => `<div class="res ${it.corr.resultado === 'certa' ? 'ok' : 'bad'}"><h4><span class="qn" style="font-size:20px">${it.id}</span>${esc(resl(it))}<span class="hd">marcou ${esc(it.resp.marcou)} · gabarito ${esc(it.gab)} · ${esc(titulo(it.pontos[0].heading))}${it.questao ? ' · ' + esc(it.questao) : ''}</span></h4><div class="md">${md(it.corr.texto)}</div><p class="hd">Fonte: ${esc(it.fonte)}</p></div>`).join('')}
+  ${rod.itens.map(it => `<div class="res ${it.corr.resultado === 'certa' ? 'ok' : 'bad'}"><h4><span class="qn" style="font-size:20px">${it.id}</span>${esc(resl(it))}<span class="hd">marcou ${esc(it.resp.marcou)} · gabarito ${esc(it.gab)} · ${esc(titulo(it.pontos[0].heading))}${it.questao ? ' · ' + esc(it.questao) : ''}</span></h4><div class="md">${md(it.corr.texto)}</div><p class="hd">Fonte: ${esc(it.fonte)}${it.lastroOk === false ? ' · <span class="warn">lastro não achado no cofre; a conferência manteve o gabarito</span>' : ''}</p></div>`).join('')}
   <div class="scroll"><table class="tb"><tr><th>Item</th><th>Você marcou</th><th>Confiança</th><th>Gabarito</th><th>Resultado</th></tr>${rod.itens.map(it => `<tr><td>${it.id}</td><td>${esc(it.resp.marcou)}</td><td>${conf(it.resp.conf)}</td><td>${esc(it.gab)}</td><td>${esc(it.corr.resultado)}</td></tr>`).join('')}</table></div>
   ${rod.itens.length > 5 ? `<div class="scroll"><table class="tb"><tr><th>${s.app === 'caderno' ? 'Tópico' : 'Matéria'}</th><th>Placar</th></tr>${Object.entries(porGrupo).map(([m, [a, b]]) => `<tr><td>${esc(m)}</td><td class="r">${a} de ${b}</td></tr>`).join('')}</table></div>` : ''}
   ${extra}
   ${s.app !== 'aula' ? `<p class="lbl" style="margin-top:14px">→ /aula</p>${aulaL.length ? `<ul class="list">${aulaL.map(x => `<li><button class="pick" data-ir-aula="${esc(x.h)}">${esc(titulo(x.h))}<div class="hd">${esc(x.motivo)} · encerra esta sessão e abre na aba Aula</div></button></li>`).join('')}</ul>` : '<p class="hd">Nada para a /aula nesta rodada.</p>'}` : ''}
+  ${rod.anulados?.length ? `<p class="lbl" style="margin-top:14px">Anulados (gabarito em dúvida, não gravados)</p><ul class="list">${rod.anulados.map(i => `<li>Item ${esc(i.id)}: ${esc(i.pontos[0].conceito)}<div class="hd">${esc(i.corr.gabMotivo || 'não conferido')}${i.corr.gabCerto ? ` · a conferência aponta ${esc(i.corr.gabCerto)}` : ''}</div></li>`).join('')}</ul>` : ''}
   ${rod.fora?.length ? `<p class="lbl" style="margin-top:14px">Ficaram fora</p><ul class="list">${rod.fora.map(f => `<li>${esc(f.motivo)}${f.alvoLink ? `<div class="hd">${esc(titulo(f.alvoLink))}</div>` : ''}</li>`).join('')}</ul>` : ''}
   <p class="lbl" style="margin-top:14px">Registro</p><div class="relato">${esc(rod.relato)}</div>
   ${erroHtml()}
   <div class="row" style="margin-top:18px">${acoes.map(([a, t], k) => `<button class="${k ? 'ghost' : 'go'}" data-acao="${a}">${esc(t)}${k ? '' : ' (recomendada)'}</button>`).join('')}<span class="hd">${Math.round(passou)}${s.tempo ? ` de ${s.tempo}` : ''} min${s.tempo && passou > s.tempo ? ' · tempo esgotado' : ''}</span></div>
+  </section>${cartao(rod, true)}</div>`;
+}
+function vRevisar() {
+  const rod = S.sess.atual, susp = rod.itens.filter(i => i.corr.gabOk !== true), ok = rod.itens.length - susp.length;
+  return `<div class="grid"><section><h1>Gabarito em dúvida</h1>
+  <p class="sub">A conferência não confirmou o gabarito de ${susp.length} item(ns). Nada foi gravado ainda. Item anulado não entra no log, no caderno de erros nem na fila; os outros ${ok} são gravados normalmente.</p>
+  ${susp.map(it => { const k = rod.itens.indexOf(it); const ops = it.estilo === 'drill' ? [] : it.alternativas;
+    return `<div class="res bad"><h4><span class="qn" style="font-size:20px">${it.id}</span>${it.corr.gabOk === null ? 'não conferido' : 'gabarito não confere'}<span class="hd">marcou ${esc(it.resp.marcou)} · gabarito de quem montou ${esc(it.gab)}${it.corr.gabCerto ? ` · a conferência aponta ${esc(it.corr.gabCerto)}` : ''} · ${esc(titulo(it.pontos[0].heading))}</span></h4>
+    <div class="md">${md(it.enunciado)}</div>${ops.length ? `<ul class="list">${ops.map(a => `<li>${a.letra === it.gab ? '<b>' : ''}(${a.letra}) ${inline(esc(a.texto))}${a.letra === it.gab ? '</b>' : ''}</li>`).join('')}</ul>` : ''}
+    ${it.corr.gabMotivo ? `<p><b>Por quê:</b> ${inline(esc(it.corr.gabMotivo))}</p>` : ''}<div class="md">${md(it.corr.texto)}</div>
+    <p class="hd">Fonte: ${esc(it.fonte)} · lastro ${it.lastroOk ? 'achado no cofre' : '<span class="warn">não achado no cofre</span>'}</p>
+    <div class="conf" role="group" aria-label="Decisão do item ${it.id}"><button class="chip" data-anular="${k}" data-v="1" aria-pressed="${!!it.anular}">Anular (não grava)</button><button class="chip" data-anular="${k}" data-v="0" aria-pressed="${!it.anular}">Manter o gabarito ${esc(it.gab)} e gravar</button></div></div>`; }).join('')}
+  ${erroHtml()}
+  <div class="row" style="margin-top:18px"><button class="go" data-acao="gravar-revisado">Gravar o lote (${rod.itens.filter(i => !i.anular).length} de ${rod.itens.length})</button><button class="ghost" data-acao="recorrigir">Conferir e corrigir de novo</button><button class="ghost" data-acao="voltar">Voltar às respostas</button></div>
   </section>${cartao(rod, true)}</div>`;
 }
 function vExplicacao() {
@@ -1201,6 +1266,7 @@ function render() {
   else if (s.fase === 'preparando') app.innerHTML = vPrep('Montando');
   else if (s.fase === 'corrigindo') app.innerHTML = vPrep('Corrigindo e gravando');
   else if (s.fase === 'rodada') app.innerHTML = vRodada();
+  else if (s.fase === 'revisar' && s.atual) app.innerHTML = vRevisar();
   else if (s.fase === 'correcao' && s.ultima) app.innerHTML = vCorrecao();
   else if (s.fase === 'explicando' || s.fase === 'explicado') app.innerHTML = vExplicacao();
   else if (s.fase === 'falhou') app.innerHTML = vFalhou();
@@ -1272,6 +1338,10 @@ async function fechar(s) {
 }
 
 /* ---------- eventos ---------- */
+function restaurar(rod) {
+  if (rod.anulados?.length) { rod.itens = [...rod.itens, ...rod.anulados].sort((a, b) => a.id - b.id); rod.anulados = []; }
+  rod.itens.forEach(i => { delete i.corr; delete i.anular; }); rod.revisado = false;
+}
 function marcar(k, L) { const rod = S.sess.atual; rod.itens[k].resp.marcou = L; save(); render(); }
 document.addEventListener('click', async ev => {
   const b = ev.target.closest('button'); if (!b || b.disabled) return;
@@ -1291,6 +1361,7 @@ document.addEventListener('click', async ev => {
   if (d.tier) { S.cfg.tier = d.tier; save(); render(); return; }
   if (b.classList.contains('alt') && rod) return marcar(rod.cur, d.l);
   if (b.classList.contains('cb') && rod && s.fase === 'rodada') { rod.cur = +d.i; return marcar(+d.i, d.l); }
+  if ('anular' in d && rod && s.fase === 'revisar') { rod.itens[+d.anular].anular = d.v === '1'; save(); render(); return; }
   if ('conf' in d && rod) { rod.itens[rod.cur].resp.conf = d.conf; save(); render(); return; }
   switch (d.acao) {
     case 'comecar': return comecar();
@@ -1310,8 +1381,9 @@ document.addEventListener('click', async ev => {
     case 'nova-sessao': S.sess = null; delete S.info[S.tab]; if (S.tab === 'revisao') delete S.info.simulado; INDICE = null; LOGS = null; save(); return carregar();
     case 'retentar': return finalizar(s);
     case 'semgrifo': rod.semGrifos = true; return finalizar(s);
-    case 'recorrigir': rod.itens.forEach(i => delete i.corr); return finalizar(s);
-    case 'voltar': rod.itens.forEach(i => delete i.corr); s.fase = 'rodada'; S.err = ''; save(); return render();
+    case 'gravar-revisado': rod.revisado = true; return finalizar(s);
+    case 'recorrigir': restaurar(rod); return finalizar(s);
+    case 'voltar': restaurar(rod); s.fase = 'rodada'; S.err = ''; save(); return render();
     case 'teste': { const out = $('#testeout'); out.textContent = 'Testando…';
       try { const r = await sh('python3 --version; ls PY/aula-registrar.py PY/revisao-fila.py PY/plano-dia.py PY/bloco-banco.py'); out.textContent = (r.stdout + r.stderr).trim() || 'ok'; } catch (e) { out.textContent = falha(e); } return; }
     case 'atalho': try { const ok = await D.globalShortcut.register('Alt+Shift+N', () => D.window.show()); $('#testeout').textContent = ok ? 'Atalho ⌥⇧N ativo enquanto o app estiver aberto.' : 'O atalho não foi registrado (já usado por outro app?).'; } catch (e) { $('#testeout').textContent = falha(e); } return;
