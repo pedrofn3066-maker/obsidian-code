@@ -220,7 +220,7 @@ A aplicação prática da ciência contábil realiza-se por meio de quatro técn
 > [!info]- Ponte
 > - [[#- Contabilidade Básica;|Contabilidade Básica]]: introdução epistemológica e estrutural para toda a disciplina.
 > - [[#Estrutura conceitual, princípios e regimes (CPC 00);|CPC 00 (Estrutura Conceitual)]]: conexão com a teoria da utilidade da informação contábil para usuários primários.
-> - [[### - Escrituração, Balancete, Atos e Fatos;|Escrituração e Técnicas Contábeis]]: desdobramento da técnica de escrituração, livros obrigatórios (Diário/Razão) e partidas dobradas.
+> - [[#- Escrituração, Balancete, Atos e Fatos;|Escrituração e Técnicas Contábeis]]: desdobramento da técnica de escrituração, livros obrigatórios (Diário/Razão) e partidas dobradas.
 > - [[#- Balanço Patrimonial;|Balanço Patrimonial]]: concretização da função administrativa e evidenciação do Ativo, Passivo e PL.
 > - [[#- Demonstração do Resultado do Exercício;|DRE]]: concretização da função econômica na apuração do lucro líquido do exercício.
 
@@ -679,10 +679,10 @@ O Princípio da Competência exige que as receitas sejam reconhecidas quando gan
 
 > [!info]- Ponte
 > - [[P2 - Contabilidade Avançada e de Custos#Estrutura conceitual, princípios e regimes (CPC 00);|CPC 00 (Estrutura Conceitual)]]: conexão dos princípios tradicionais com as características qualitativas de neutralidade, prudência e bases de mensuração.
-> - [[P2 - Contabilidade Avançada e de Custos## - Apresentação das Demonstrações Contábeis (CPC 26);|CPC 26 (Apresentação das Demonstrações)]]: aplicação mandatória da premissa de continuidade e divulgação obrigatória quando as DC's não forem elaboradas sob continuidade.
-> - [[P2 - Contabilidade Avançada e de Custos### - Mensuração a Valor Justo (CPC 46)|CPC 46 (Mensuração a Valor Justo)]]: transição do registro pelo valor original para as bases de valor de mercado e preço de saída.
-> - [[P2 - Contabilidade Avançada e de Custos## - Demonstração de Fluxo de Caixa (CPC 03)|CPC 03 (DFC)]]: único demonstrativo contábil societário estruturado sob o Regime de Caixa.
-> - [[P2 - Contabilidade Avançada e de Custos## - Demonstração do Resultado do Exercício;|CPC 26 / DRE]]: confronto de receitas e despesas correlatas regido estritamente pelo Princípio da Competência.
+> - [[P2 - Contabilidade Avançada e de Custos#- Apresentação das Demonstrações Contábeis (CPC 26);|CPC 26 (Apresentação das Demonstrações)]]: aplicação mandatória da premissa de continuidade e divulgação obrigatória quando as DC's não forem elaboradas sob continuidade.
+> - [[P2 - Contabilidade Avançada e de Custos#- Mensuração a Valor Justo (CPC 46)|CPC 46 (Mensuração a Valor Justo)]]: transição do registro pelo valor original para as bases de valor de mercado e preço de saída.
+> - [[P2 - Contabilidade Avançada e de Custos#- Demonstração de Fluxo de Caixa (CPC 03)|CPC 03 (DFC)]]: único demonstrativo contábil societário estruturado sob o Regime de Caixa.
+> - [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado do Exercício;|CPC 26 / DRE]]: confronto de receitas e despesas correlatas regido estritamente pelo Princípio da Competência.
 
 
 ### - Escrituração, Balancete, Atos e Fatos;
@@ -1030,7 +1030,7 @@ As **contas retificadoras (ou redutoras)** figuram no mesmo grupo contábil do e
 
 > [!info]- Ponte
 > - [[P2 - Contabilidade Avançada e de Custos#Balancete de verificação|Balancete de verificação]]: é a igualdade entre débitos e créditos das partidas dobradas que ele testa.
-> - [[### - Escrituração, Balancete, Atos e Fatos;#4. Atos Administrativos e Fatos Contábeis (Permutativos, Modificativos e Mistos)|Atos e fatos contábeis]]: classificação completa em permutativos, modificativos e mistos, fechando a lacuna com a doutrina e questões de prova.
+> - [[#Atos Administrativos e Fatos Contábeis (Permutativos, Modificativos e Mistos)|Atos e fatos contábeis]]: classificação completa em permutativos, modificativos e mistos, fechando a lacuna com a doutrina e questões de prova.
 > - [[P2 - Contabilidade Avançada e de Custos#Escrituração (Lei 6.404/76)|Escrituração (Lei 6.404/76)]]: as formalidades intrínsecas aqui detalham a tabela de exigências.
 > - [[P2 - Contabilidade Avançada e de Custos#- Duplicatas Descontadas;|Duplicatas Descontadas]]: o Registro de Duplicatas e os Juros Ativos como distrator.
 > - [[P2 - Contabilidade Avançada e de Custos#- Capital Social (Subscrito, a Realizar, Realizado)|Capital Social]]: subscrição e integralização já estão lá.
@@ -1626,19 +1626,19 @@ Venda de mercadorias por R$ 100.000 em duas parcelas: 5% a receber em 60 dias (c
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q57]]
 
 > [!info]- Ponte
-> - [[P2 - Contabilidade Avançada e de Custos### - Mensuração a Valor Justo (CPC 46)|CPC 46 (Mensuração a Valor Justo)]]: premissas de preço de saída e técnicas de avaliação por abordagem de receita (fluxo de caixa descontado).
-> - [[P2 - Contabilidade Avançada e de Custos## - Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)|CPC 25 (Provisões)]]: desconto obrigatório a valor presente das provisões de longo prazo quando o efeito do tempo do dinheiro for material (item 45 do CPC 25).
-> - [[P2 - Contabilidade Avançada e de Custos## - Estoques (CPC 16)|CPC 16 (Estoques)]]: regra mandatória de que o custo de aquisição de estoques a prazo exclui os encargos financeiros embutidos apurados pelo AVP.
-> - [[P2 - Contabilidade Avançada e de Custos### - Receita com Contrato com Cliente (CPC 47)|CPC 47 (Receita de Contrato)]]: tratamento do componente de financiamento significativo em contratos com clientes, harmonizado com o CPC 12.
-> - [[P2 - Contabilidade Avançada e de Custos### - Imobilizado (CPC 27);|CPC 27 (Imobilizado)]]: reconhecimento do preço à vista equivalente como custo inicial do ativo imobilizado financiado a prazo.
-> - [[P2 - Contabilidade Avançada e de Custos## - Demonstração do Resultado do Exercício;|CPC 26 / DRE]]: segregação transparente entre a receita bruta de vendas (operacional) e as receitas e despesas financeiras apropriadas no exercício.
+> - [[P2 - Contabilidade Avançada e de Custos#- Mensuração a Valor Justo (CPC 46)|CPC 46 (Mensuração a Valor Justo)]]: premissas de preço de saída e técnicas de avaliação por abordagem de receita (fluxo de caixa descontado).
+> - [[P2 - Contabilidade Avançada e de Custos#- Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)|CPC 25 (Provisões)]]: desconto obrigatório a valor presente das provisões de longo prazo quando o efeito do tempo do dinheiro for material (item 45 do CPC 25).
+> - [[P2 - Contabilidade Avançada e de Custos#- Estoques (CPC 16)|CPC 16 (Estoques)]]: regra mandatória de que o custo de aquisição de estoques a prazo exclui os encargos financeiros embutidos apurados pelo AVP.
+> - [[P2 - Contabilidade Avançada e de Custos#- Receita com Contrato com Cliente (CPC 47)|CPC 47 (Receita de Contrato)]]: tratamento do componente de financiamento significativo em contratos com clientes, harmonizado com o CPC 12.
+> - [[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);|CPC 27 (Imobilizado)]]: reconhecimento do preço à vista equivalente como custo inicial do ativo imobilizado financiado a prazo.
+> - [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado do Exercício;|CPC 26 / DRE]]: segregação transparente entre a receita bruta de vendas (operacional) e as receitas e despesas financeiras apropriadas no exercício.
 
 ### - Mensuração a Valor Justo (CPC 46)|CPC 46 (Mensuração a Valor Justo)]]: premissas de preço de saída e técnicas de avaliação por abordagem de receita (fluxo de caixa descontado).
-> - [[P2 - Contabilidade Avançada e de Custos## - Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)|CPC 25 (Provisões)]]: desconto obrigatório a valor presente das provisões de longo prazo quando o efeito do tempo do dinheiro for material (item 45 do CPC 25).
-> - [[P2 - Contabilidade Avançada e de Custos## - Estoques (CPC 16)|CPC 16 (Estoques)]]: regra mandatória de que o custo de aquisição de estoques a prazo exclui os encargos financeiros embutidos apurados pelo AVP.
-> - [[P2 - Contabilidade Avançada e de Custos### - Receita com Contrato com Cliente (CPC 47)|CPC 47 (Receita de Contrato)]]: tratamento do componente de financiamento significativo em contratos com clientes, harmonizado com o CPC 12.
-> - [[P2 - Contabilidade Avançada e de Custos### - Imobilizado (CPC 27);|CPC 27 (Imobilizado)]]: reconhecimento do preço à vista equivalente como custo inicial do ativo imobilizado financiado a prazo.
-> - [[P2 - Contabilidade Avançada e de Custos## - Demonstração do Resultado do Exercício;|CPC 26 / DRE]]: segregação transparente entre a receita bruta de vendas (operacional) e as receitas e despesas financeiras apropriadas no exercício.
+> - [[P2 - Contabilidade Avançada e de Custos#- Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)|CPC 25 (Provisões)]]: desconto obrigatório a valor presente das provisões de longo prazo quando o efeito do tempo do dinheiro for material (item 45 do CPC 25).
+> - [[P2 - Contabilidade Avançada e de Custos#- Estoques (CPC 16)|CPC 16 (Estoques)]]: regra mandatória de que o custo de aquisição de estoques a prazo exclui os encargos financeiros embutidos apurados pelo AVP.
+> - [[P2 - Contabilidade Avançada e de Custos#- Receita com Contrato com Cliente (CPC 47)|CPC 47 (Receita de Contrato)]]: tratamento do componente de financiamento significativo em contratos com clientes, harmonizado com o CPC 12.
+> - [[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);|CPC 27 (Imobilizado)]]: reconhecimento do preço à vista equivalente como custo inicial do ativo imobilizado financiado a prazo.
+> - [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado do Exercício;|CPC 26 / DRE]]: segregação transparente entre a receita bruta de vendas (operacional) e as receitas e despesas financeiras apropriadas no exercício.
 
 ### - Mensuração a Valor Justo (CPC 46)
 - [x] status [dom:: 1] [peso:: 3] ✅ 2026-09-14
@@ -1836,7 +1836,7 @@ O valor justo atua como base obrigatória ou facultativa em múltiplos pronuncia
 ---
 
 > [!info]- Ponte
-> - [[### Estrutura conceitual, princípios e regimes (CPC 00);|Estrutura Conceitual (CPC 00 R2)]]: Capítulo 6 Mensuração (confronto entre Custo Histórico, Valor Justo, Valor em Uso e Custo Corrente).
+> - [[#Estrutura conceitual, princípios e regimes (CPC 00);|Estrutura Conceitual (CPC 00 R2)]]: Capítulo 6 Mensuração (confronto entre Custo Histórico, Valor Justo, Valor em Uso e Custo Corrente).
 > - [[#- Instrumentos Financeiros (CPC 48);|Instrumentos Financeiros (CPC 48)]]: aplicação prática da hierarquia de valor justo nas aplicações financeiras e instrumentos derivativos.
 > - [[#- Propriedades para Investimento|Propriedades para Investimento (CPC 28)]]: opção de mensuração a valor justo com impacto direto na DRE e dispensa de depreciação.
 > - [[#- Redução ao Valor Recuperável de Ativos (CPC 01)|Impairment (CPC 01)]]: apuração do Valor Justo Líquido de Despesas de Venda (VJLV).
@@ -1918,7 +1918,7 @@ Quando for impraticável determinar o efeito em períodos anteriores, aplica-se 
 
 **Alcance e Exceções Expressas (Item 5):**
 O CPC 47 aplica-se a todos os contratos com clientes, **exceto:**
-- Contratos de arrendamento mercantis ([[## - Arrendamento (CPC 06);|CPC 06]]);
+- Contratos de arrendamento mercantis ([[#- Arrendamento (CPC 06);|CPC 06]]);
 - Contratos de seguro (CPC 50);
 - Instrumentos financeiros e direitos contratuais abrangidos pelos CPCs 18, 19, 35, 36 e 48;
 - Permutas não monetárias entre entidades do mesmo setor para facilitar vendas a clientes (ex.: permuta temporária de barris de petróleo entre refinarias para abastecer clientes regionais).
@@ -2144,7 +2144,7 @@ A apresentação no balanço patrimonial obedece à cronologia entre a execuçã
 > [!info]- Ponte
 > - [[#- Operações com Receitas e Despesas Antecipadas]]: confronto entre a contabilidade tradicional de receitas antecipadas e o conceito moderno de passivo de contrato.
 > - [[#- Demonstração do Resultado Abrangente (DRA); e]]: evidenciação das receitas operacionais e impactos na DRA.
-> - [[## - Estoques (CPC 16)]]: produtos acabados e em elaboração antes da transferência do controle ao cliente.
+> - [[#- Estoques (CPC 16)]]: produtos acabados e em elaboração antes da transferência do controle ao cliente.
 > - [[Questoes/Pontos/2026-11-05 C07 CTBGA (Ninja - FCC) - Guruja]]: #2266737 e #2448038.
 
 
@@ -2508,7 +2508,7 @@ O **CPC 48 (NBC TG 48 / IFRS 9)** estabelece os princípios para a classificaç�
 - **Alcance Geral (item 1.1):** aplica-se a todos os instrumentos financeiros (ativos financeiros, passivos financeiros e contratos para comprar ou vender itens não financeiros sujeitos à liquidação pelo valor líquido).
 - **Exceções Expressas do Alcance (itens 2.1 e 2.2, CPC 48, p. 3–5):**
   - Participações em controladas, coligadas e empreendimentos controlados em conjunto ([[#- Demonstrações Consolidadas (CPC 36 R3 e Lei 6.404)|CPC 36]], [[#- Investimentos MEP (CPC 18);|CPC 18]] e CPC 35);
-  - Direitos e obrigações previstos em contratos de arrendamento mercantil ([[## - Arrendamento (CPC 06);|CPC 06]]);
+  - Direitos e obrigações previstos em contratos de arrendamento mercantil ([[#- Arrendamento (CPC 06);|CPC 06]]);
   - Planos de benefícios a empregados (CPC 33);
   - Instrumentos financeiros emitidos pela própria entidade que atendam à definição de **instrumento patrimonial** (ações próprias / ações em tesouraria, opções e bônus de subscrição — CPC 39);
   - Contratos de seguro (CPC 11 / CPC 50);
@@ -2983,7 +2983,7 @@ A entidade avalia se a vida útil do ativo intangível é definida ou indefinida
 > 2. A banca afirma que gastos com pesquisa podem ser capitalizados se o projeto for bem-sucedido. **ERRADO: pesquisa é 100% despesa!**
 > 3. A banca diz que o ativo intangível é um ativo monetário. **ERRADO: é ativo NÃO monetário.**
 
-> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos### - Ativo Imobilizado (CPC 27)|Imobilizado (CPC 27)]] — distinção entre software integrado (hardware) e software autônomo (intangível); [[P2 - Contabilidade Avançada e de Custos### - Redução ao Valor Recuperável (CPC 01);|Impairment (CPC 01)]] — teste anual obrigatório para intangíveis com vida útil indefinida e goodwill; [[P2 - Contabilidade Avançada e de Custos## - Combinação de Negócios (CPC 15);|CPC 15]] — ágio por rentabilidade futura (goodwill).
+> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);|Imobilizado (CPC 27)]] — distinção entre software integrado (hardware) e software autônomo (intangível); [[P2 - Contabilidade Avançada e de Custos#- Redução ao Valor Recuperável (CPC 01);|Impairment (CPC 01)]] — teste anual obrigatório para intangíveis com vida útil indefinida e goodwill; [[P2 - Contabilidade Avançada e de Custos#- Combinação de Negócios (CPC 15);|CPC 15]] — ágio por rentabilidade futura (goodwill).
 
 ### - Depreciação, Amortização e Exaustão;
 - [ ] status [dom:: 1] [peso:: 3] [prova:: 2]
@@ -4174,7 +4174,7 @@ Conta **híbrida** do Patrimônio Líquido (pode ter saldo **devedor** ou **cred
 > - Afirmar que a contrapartida da variação de valor justo de propriedade para investimento vai para o AAP. **Errado**: Propriedade para Investimento avaliada a VJ tem variação reconhecida diretamente no **resultado** (CPC 28), nunca em AAP!
 > - Confundir itens que se reciclam para a DRE (títulos da dívida VJORA, hedge de fluxo de caixa, câmbio do exterior) com itens não recicláveis (instrumentos de capital no VJORA e ganhos atuariais CPC 33).
 
-> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos## - Demonstração do Resultado Abrangente (CPC 26)|DRA]] — reflexo do AAP nos Outros Resultados Abrangentes; [[P2 - Contabilidade Avançada e de Custos### - Ativo Imobilizado (CPC 27)|Ativo Imobilizado]] — vedação à reavaliação espontânea e ICPC 10.
+> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado Abrangente (DRA); e|DRA]] — reflexo do AAP nos Outros Resultados Abrangentes; [[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);|Ativo Imobilizado]] — vedação à reavaliação espontânea e ICPC 10.
 
 ### - Ações em Tesouraria
 - [ ] status [dom:: 2] [peso:: 3]
@@ -4240,7 +4240,7 @@ Conta **retificadora** do Patrimônio Líquido (apresenta saldo **devedor**), qu
 > 1. A banca inclui o lucro da venda de ações em tesouraria como "Outras Receitas Operacionais" na DRE para testar o candidato. **ERRADO: nunca vai para a DRE!**
 > 2. Afirma que ações em tesouraria geram direito a dividendos que a própria empresa recebe. **ERRADO: direitos políticos e patrimoniais ficam suspensos.**
 
-> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos### - Reservas de Capital|Reservas de Capital]] — Reserva de alienação de ações em tesouraria (LVAT); [[P2 - Contabilidade Avançada e de Custos### - Capital Social|Capital Social]] — cancelamento de ações e redução de capital.
+> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Reservas de Capital|Reservas de Capital]] — Reserva de alienação de ações em tesouraria (LVAT); [[P2 - Contabilidade Avançada e de Custos#- Capital Social (Subscrito, a Realizar, Realizado)|Capital Social]] — cancelamento de ações e redução de capital.
 - [ ] status [dom:: 2] [peso:: 3]
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/4733?indice=1&materia=4726)
     
@@ -4527,7 +4527,7 @@ O Apêndice C do CPC 25 elenca situações práticas que são cobradas de forma 
 
 **Conceito (CPC 28, item 5).** Propriedade para Investimento (PPI) é a propriedade (terreno ou edifício — ou parte de edifício — ou ambos) mantida (pelo proprietário ou pelo arrendatário como ativo de direito de uso) para **auferir aluguel ou para valorização do capital (ou para ambas as finalidades)**, e não para:
 - (a) Uso na produção ou fornecimento de bens ou serviços, ou para finalidades administrativas (**Propriedade Ocupada pelo Proprietário — [[#- Imobilizado (CPC 27);|CPC 27]]**); ou
-- (b) Venda no curso ordinário do negócio (**Estoque — [[## - Estoques (CPC 16)|CPC 16]]**).
+- (b) Venda no curso ordinário do negócio (**Estoque — [[#- Estoques (CPC 16)|CPC 16]]**).
 
 **Classificação no Balanço:** **Ativo Não Circulante — Investimentos** (Lei 6.404/1976, art. 179, III).
 
@@ -4687,8 +4687,8 @@ A transferência de ou para a categoria de Propriedade para Investimento só dev
 
 > [!info]- Ponte
 > - [[#- Imobilizado (CPC 27);|CPC 27 - Ativo Imobilizado]]: regras de reconhecimento inicial, custos diretamente atribuíveis e cessação de capitalização.
-> - [[## - Estoques (CPC 16)|CPC 16 - Estoques]]: confronto do custo com o valor realizável líquido (VRL).
-> - [[## - Ativo Não Circulante Mantido para Venda|CPC 31 - Ativo Não Circulante Mantido para Venda]]: classificação e cessação da depreciação quando a PPI ou Imobilizado for destinado à venda imediata altamente provável.
+> - [[#- Estoques (CPC 16)|CPC 16 - Estoques]]: confronto do custo com o valor realizável líquido (VRL).
+> - [[#- Ativo Não Circulante Mantido para Venda|CPC 31 - Ativo Não Circulante Mantido para Venda]]: classificação e cessação da depreciação quando a PPI ou Imobilizado for destinado à venda imediata altamente provável.
 
 ## - Ativo Não Circulante Mantido para Venda
 - [ ] status [dom:: 1] [peso:: 3]
@@ -5063,10 +5063,10 @@ Quando os ativos biológicos estiverem fisicamente agregados ao solo (ex.: flore
 > **Comentário:** Nos termos do art. 183, § 4º da Lei das S/A, os estoques de mercadorias fungíveis destinadas à venda (commodities agrícolas como soja, milho, café em grão e suco concentrado) podem ser avaliados pelo valor de mercado (cotação de bolsa de mercadorias) quando esse for o costume mercantil aceito pela técnica contábil, mitigando a rigidez do custo histórico na pós-colheita. Gabarito: B.
 
 > [!info]- Ponte
-> - [[P2 - Contabilidade Avançada e de Custos### - Imobilizado (CPC 27);|CPC 27 (Ativo Imobilizado)]]: classificação e depreciação das plantas portadoras (culturas permanentes) e o contraste com as florestas nativas sob exaustão.
-> - [[P2 - Contabilidade Avançada e de Custos## - Estoques (CPC 16)|CPC 16 (Estoques)]]: transição no ponto de colheita/abate, momento em que o VJ - DV do CPC 29 vira o custo de entrada do estoque, e regramento das commodities agrícolas fungíveis (art. 183, § 4º da Lei 6.404/76).
-> - [[P2 - Contabilidade Avançada e de Custos### - Mensuração a Valor Justo (CPC 46)|CPC 46 (Mensuração a Valor Justo)]]: premissas de preço de saída, mercados principais e dedução de despesas de venda na mensuração de rebanhos e safras.
-> - [[P2 - Contabilidade Avançada e de Custos## - Demonstração do Resultado do Exercício;|CPC 26 / DRE]]: lançamento obrigatório das variações no valor justo de ativos biológicos diretamente no resultado do exercício, sem trânsito pelo PL em AAP.
+> - [[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);|CPC 27 (Ativo Imobilizado)]]: classificação e depreciação das plantas portadoras (culturas permanentes) e o contraste com as florestas nativas sob exaustão.
+> - [[P2 - Contabilidade Avançada e de Custos#- Estoques (CPC 16)|CPC 16 (Estoques)]]: transição no ponto de colheita/abate, momento em que o VJ - DV do CPC 29 vira o custo de entrada do estoque, e regramento das commodities agrícolas fungíveis (art. 183, § 4º da Lei 6.404/76).
+> - [[P2 - Contabilidade Avançada e de Custos#- Mensuração a Valor Justo (CPC 46)|CPC 46 (Mensuração a Valor Justo)]]: premissas de preço de saída, mercados principais e dedução de despesas de venda na mensuração de rebanhos e safras.
+> - [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado do Exercício;|CPC 26 / DRE]]: lançamento obrigatório das variações no valor justo de ativos biológicos diretamente no resultado do exercício, sem trânsito pelo PL em AAP.
 
 
 ## - Ajustes de Conversão de Câmbio (CPC 02);
@@ -5355,10 +5355,10 @@ As operações de reorganização societária são instrumentos jurídicos que f
     - Fusão **indireta** → "A" e "B" **conservam** a personalidade jurídica e ficam ligadas a uma "C" (holding) com poder de controle sobre elas; os **benefícios fiscais são mantidos** por "A" e "B".
 
 > [!info]- Ponte
-> - [[## CPC 36 - Demonstrações Consolidadas;|CPC 36 - Demonstrações Consolidadas]]: procedimentos de consolidação linha a linha, alocação de mais-valia e destaque do Goodwill no ativo intangível.
-> - [[## - Investimentos MEP (CPC 18);|Investimentos MEP (CPC 18)]]: apuração e desdobramento do custo de aquisição na investidora individual (Valor Patrimonial, Mais-Valia e Goodwill).
+> - [[#CPC 36 - Demonstrações Consolidadas;|CPC 36 - Demonstrações Consolidadas]]: procedimentos de consolidação linha a linha, alocação de mais-valia e destaque do Goodwill no ativo intangível.
+> - [[#- Investimentos MEP (CPC 18);|Investimentos MEP (CPC 18)]]: apuração e desdobramento do custo de aquisição na investidora individual (Valor Patrimonial, Mais-Valia e Goodwill).
 > - [[#- Intangível (CPC 04);|CPC 04 - Ativo Intangível]] e [[#- Redução ao Valor Recuperável (CPC 01);|CPC 01 - Impairment]]: proibição de amortização e teste anual de impairment do Goodwill.
-> - [[### - Reservas de Capital|CPC 08 - Custos de Transação]]: custos de emissão de ações em conta redutora do PL, de forma destacada, líquidos de efeitos fiscais.
+> - [[#- Reservas de Capital|CPC 08 - Custos de Transação]]: custos de emissão de ações em conta redutora do PL, de forma destacada, líquidos de efeitos fiscais.
 
 ## CPC 36 - Demonstrações Consolidadas;
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
@@ -5429,7 +5429,7 @@ Consolidado = Saldo Controladora + Saldo Controladas + Débitos de Ajuste − Cr
 **Eliminações Obrigatórias:**
 1. **Eliminação do Investimento contra o PL da Controlada:**
    - O saldo da conta `Investimentos em Controladas` no ativo da controladora é eliminado contra as contas do `Patrimônio Líquido` da controlada.
-   - A **Mais-Valia de Ativos Líquidos** apurada na aquisição ([[## - Combinação de Negócios (CPC 15);|CPC 15]]) é alocada às respectivas contas de ativo/passivo no balanço consolidado.
+   - A **Mais-Valia de Ativos Líquidos** apurada na aquisição ([[#- Combinação de Negócios (CPC 15);|CPC 15]]) é alocada às respectivas contas de ativo/passivo no balanço consolidado.
    - O **Goodwill (Ágio por Rentabilidade Futura)** é destacado no Ativo Não Circulante Intangível Consolidado.
    - A parcela do PL pertencente aos demais sócios é reclassificada para a linha destacada de **Participação de Não Controladores (PNC)** no PL consolidado.
 2. **Eliminação de Saldos Recíprocos Intercompanhias:**
@@ -5537,8 +5537,8 @@ $$\text{Lucro Não Realizado (LNR)} = \text{Lucro Bruto da Operação Intercompa
      - Se o investimento for avaliado pelo **MEP**: o dividendo recebido é contabilizado como **Redução do Valor Contábil do Investimento** no ativo (`D – Caixa/Dividendos a Receber / C – Investimentos`).
 
 > [!info]- Ponte
-> - [[## - Investimentos MEP (CPC 18);|Investimentos MEP (CPC 18)]]: apuração do cálculo de equivalência patrimonial em coligadas e controladas e eliminação de lucros não realizados.
-> - [[## - Combinação de Negócios (CPC 15);|Combinação de Negócios (CPC 15)]]: mensuração do valor justo dos ativos líquidos adquiridos, mais-valia e goodwill na data da aquisição do controle.
+> - [[#- Investimentos MEP (CPC 18);|Investimentos MEP (CPC 18)]]: apuração do cálculo de equivalência patrimonial em coligadas e controladas e eliminação de lucros não realizados.
+> - [[#- Combinação de Negócios (CPC 15);|Combinação de Negócios (CPC 15)]]: mensuração do valor justo dos ativos líquidos adquiridos, mais-valia e goodwill na data da aquisição do controle.
 
 ## - Investimentos MEP (CPC 18);
 - [x] status [dom:: 3] [peso:: 3] ✅ 2026-09-17
@@ -5575,7 +5575,7 @@ R$ 6.500.000 - R$ 4.600.000 = **R$ 1.900.000**
 > [!quote]- Texto literal: Item B5.2.3 do CPC 48 - Instrumentos Financeiros (CPC 18, p. 37)
 > B5.2.3 Todos os investimentos em instrumentos patrimoniais e contratos relativos a esses instrumentos devem ser mensurados ao valor justo. Contudo, em circunstâncias limitadas, o custo pode ser uma estimativa apropriada do valor justo. Esse pode ser o caso se não houver informações suficientes mais recentes disponíveis para mensurar o valor justo, ou se houver ampla gama de mensurações ao valor justo possíveis e o custo representar a melhor estimativa do valor justo nessa gama.
 
-> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos### - Instrumentos Financeiros (CPC 48);|Instrumentos Financeiros (CPC 48)]] — mensuração residual a custo quando valor justo for inviável.
+> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Instrumentos Financeiros (CPC 48);|Instrumentos Financeiros (CPC 48)]] — mensuração residual a custo quando valor justo for inviável.
 
 **Conceito de Coligada e Influência Significativa (Art. 243 Lei 6.404/76 e CPC 18 R3)**:
 - **Coligada:** entidade sobre a qual o investidor detém <mark style="background:#fff88f">influência significativa</mark>, sem controlá-la (art. 243, § 1º Lei 6.404 e item 3 CPC 18 R3) `(CPC 18, p. 26, 46)`.
@@ -5602,7 +5602,7 @@ R$ 6.500.000 - R$ 4.600.000 = **R$ 1.900.000**
 > (d) intercâmbio de diretores ou gerentes; ou
 > (e) fornecimento de informação técnica essencial.
 
-> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos### 4.2. Controle Direto e Indireto|Controle Direto e Indireto]] — fronteira entre influência significativa (coligada) e preponderância permanente (controlada).
+> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#4.2. Controle Direto e Indireto|Controle Direto e Indireto]] — fronteira entre influência significativa (coligada) e preponderância permanente (controlada).
 
 ### 4.2. Controle Direto e Indireto
 - [ ] status [dom:: 3] [peso:: 3]
@@ -5627,7 +5627,7 @@ Considere que a empresa A controle a empresa B e que a empresa B controle a empr
 > Art. 15. § 2º O número de ações preferenciais sem direito a voto, ou sujeitas a restrição no exercício desse direito, não pode ultrapassar 50% (cinquenta por cento) do total das ações emitidas.
 > Art. 243. § 2º Considera-se controlada a sociedade na qual a controladora, diretamente ou através de outras controladas, é titular de direitos de sócio que lhe assegurem, de modo permanente, preponderância nas deliberações sociais e o poder de eleger a maioria dos administradores.
 
-> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos## CPC 36 - Demonstrações Consolidadas;|CPC 36 - Demonstrações Consolidadas]] — requisitos cumulativos de controle no CPC 36 (poder sobre a investida + exposição a retornos variáveis + capacidade de usar poder para afetar retornos).
+> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#CPC 36 - Demonstrações Consolidadas;|CPC 36 - Demonstrações Consolidadas]] — requisitos cumulativos de controle no CPC 36 (poder sobre a investida + exposição a retornos variáveis + capacidade de usar poder para afetar retornos).
 
 ### 5. Aplicação do MEP
 - [ ] status [dom:: 3] [peso:: 3]
@@ -5689,7 +5689,7 @@ O investimento é reconhecido inicialmente pelo custo e ajustado periodicamente 
 > - *Saldo final do Investimento:* 100.000 + 20.000 (REP) + 2.500 (ORA) − 5.000 (Dividendos) = **R$ 117.500** (= exatamente 50% do PL final de R$ 235.000).
 > **O erro clássico:** A banca soma a fatia de ORA (ou Ajuste de Conversão Cambial do CPC 02) dentro da "Receita com Equivalência Patrimonial" na DRE, quando ela deve transitar exclusivamente pelo patrimônio líquido via DRA; ou contabiliza dividendos recebidos no MEP como "Receita de Dividendos" (o que tributaria e duplicaria indevidamente o lucro já reconhecido pelo MEP).
 
-> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos## - Ajustes de Conversão de Câmbio (CPC 02);|Ajustes de Conversão de Câmbio (CPC 02)]] — AAC compõe ORA e altera investimento sem transitar pela DRE; errou em 09/10 e 27/10.
+> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Ajustes de Conversão de Câmbio (CPC 02);|Ajustes de Conversão de Câmbio (CPC 02)]] — AAC compõe ORA e altera investimento sem transitar pela DRE; errou em 09/10 e 27/10.
 
 **Descontinuidade do MEP (Itens 20 e 22 do CPC 18 R3)**:
 A entidade deve descontinuar o uso do MEP <mark style="background:rgba(255,0,0,0.25)">a partir da data em que o investimento deixar de ser coligada</mark> ou joint venture `(CPC 18, p. 58–59)`:
@@ -5705,7 +5705,7 @@ A entidade deve descontinuar o uso do MEP <mark style="background:rgba(255,0,0,0
 > (b) se a participação remanescente na antiga coligada ou empreendimento controlado em conjunto for um ativo financeiro, a entidade deve mensurar a participação remanescente ao valor justo (...) e reconhecer no resultado a diferença entre esse valor justo e o valor contábil anterior;
 > (c) quando a entidade descontinuar o uso do método da equivalência patrimonial, a entidade deve contabilizar todos os montantes previamente reconhecidos em outros resultados abrangentes em relação àquele investimento na mesma base que seria exigida se a investida tivesse alienado diretamente os ativos ou passivos relacionados.
 
-> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos### - Instrumentos Financeiros (CPC 48);|Instrumentos Financeiros (CPC 48)]] — mensuração a valor justo da fatia remanescente e reciclagem de ORA.
+> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Instrumentos Financeiros (CPC 48);|Instrumentos Financeiros (CPC 48)]] — mensuração a valor justo da fatia remanescente e reciclagem de ORA.
 
 **Requisitos das Demonstrações Contábeis para Aplicação do MEP (Itens 33 a 36 CPC 18 R3)**:
 - **Data das demonstrações e defasagem máxima:** utiliza-se a demonstração mais recente da coligada/controlada. Se o término do exercício for divergente, a investida elabora demonstrações na mesma data da investidora, salvo impraticabilidade, hipótese em que a defasagem máxima permitida é de <mark style="background:#fff88f">até 2 meses (60 dias)</mark>. Havendo defasagem, ajustam-se obrigatoriamente eventos relevantes ocorridos no intervalo `(CPC 18, p. 83–84, 92)`.
@@ -5719,7 +5719,7 @@ A entidade deve descontinuar o uso do MEP <mark style="background:rgba(255,0,0,0
 > 36. Exceto pelo descrito no item 36A, se a investida utilizar práticas contábeis diferentes daquelas adotadas pelo investidor em eventos e transações de mesma natureza em circunstâncias semelhantes, devem ser efetuados ajustes necessários para adequar as demonstrações contábeis da investida às práticas contábeis do investidor quando da utilização destas para aplicação do método da equivalência patrimonial.
 > ⚠️ Auditoria de 27/11: a versão de 11/11 trocava a numeração (35 = ajustes, 36 = práticas uniformes) e dizia defasagem máxima de **dois meses**. A transcrição acima diz **três meses**; o CPC 36 (item B93) diz dois meses para a consolidação. Prazo do CPC 18 pendente de conferência no texto oficial.
 
-> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos### - Políticas, erros e estimativas contábeis (CPC 23);|Políticas Contábeis (CPC 23)]] — necessidade de conciliação e harmonização de critérios antes do cálculo do MEP.
+> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);|Políticas Contábeis (CPC 23)]] — necessidade de conciliação e harmonização de critérios antes do cálculo do MEP.
 
 **Prejuízos Apurados pela Investida que Superam o Investimento (Itens 38, 39 e 39A CPC 18 R3)**:
 - **Coligadas (itens 38 e 39):**
@@ -5743,7 +5743,7 @@ A entidade deve descontinuar o uso do MEP <mark style="background:rgba(255,0,0,0
 > 2. *Se for Controlada:* reconhece os R$ 120.000 de prejuízo integralmente (`D Perda com MEP (Resultado) 120.000 / C Investimento 80.000 / C Provisão para Perdas em Controladas (Passivo) 40.000`). O balanço individual assume o passivo a descoberto para que o seu PL individual coincida perfeitamente com o PL do balanço consolidado.
 > **O erro clássico:** A banca generaliza dizendo que "em qualquer aplicação do MEP o reconhecimento de perdas é limitado ao valor contábil do investimento". Falso: isso é regra de coligada e joint venture; para controladas (item 39A), o reconhecimento de perdas é ilimitado e gera provisão passiva no balanço individual.
 
-> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos## - Provisões (CPC 25);|Provisões (CPC 25)]] — provisão para perdas e passivo a descoberto por garantias e avais assumidos.
+> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Provisões (CPC 25);|Provisões (CPC 25)]] — provisão para perdas e passivo a descoberto por garantias e avais assumidos.
 
 ### 6. Resultado da Equivalência Patrimonial (REP)
 - [ ] status [dom:: 3.5] [peso:: 3]
@@ -5800,7 +5800,7 @@ LÑR = (Lucro da Operação Intragrupo) × (% de Mercadorias em Estoque)
 > *(Cálculo alternativo equivalente: $(500.000 \times 40\%) - (33.000 \times 40\%) = 200.000 - 13.200 = \text{R\$} 186.800$)*.
 > **O erro clássico:** Deduzir o lucro não realizado bruto (sem descontar os 34% de IR/CSLL), encontrando erradamente $\text{R\$} 500.000 - 50.000 = 450.000 \times 40\% = \text{R\$} 180.000$ (alternativa com pegadinha da FCC/FGV), ou eliminar 100% do lucro em coligadas em vez de eliminar apenas a parcela proporcional à participação detida.
 
-> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos## - Tributos sobre Lucro (CPC 32); e|Tributos sobre Lucro (CPC 32)]] — tributos incidentes sobre lucros não realizados constituem ativos fiscais diferidos.
+> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Tributos sobre Lucro (CPC 32); e|Tributos sobre Lucro (CPC 32)]] — tributos incidentes sobre lucros não realizados constituem ativos fiscais diferidos.
 
 ## - Goodwill
 - [ ] status [dom:: 3] [peso:: 3]
@@ -5833,7 +5833,7 @@ Ao adquirir participação avaliada por MEP com valor desembolsado superior ao p
 > (b) qualquer parcela da participação do investidor no valor justo líquido dos ativos e passivos identificáveis da investida que exceder o custo do investimento (ganho por compra vantajosa) deve ser incluída como receita na determinação da participação do investidor no lucro ou prejuízo da investida no período em que o investimento for adquirido.
 > 24. Devem ser feitos ajustes apropriados na participação do investidor nos lucros ou prejuízos da investida após a aquisição para considerar, por exemplo, a depreciação dos ativos depreciáveis com base em seus valores justos na data da aquisição. Similarmente, devem ser feitos ajustes apropriados na participação do investidor nos lucros ou prejuízos da investida decorrentes de perdas por redução ao valor recuperável reconhecidas pela coligada ou pelo empreendimento controlado em conjunto, como no caso do ágio por expectativa de rentabilidade futura (goodwill) ou do ativo imobilizado.
 
-> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos## - Combinação de Negócios (CPC 15);|Combinação de Negócios (CPC 15)]] — alocação do preço de compra e mensuração a valor justo; [[P2 - Contabilidade Avançada e de Custos### - Redução ao Valor Recuperável (CPC 01);|Redução ao Valor Recuperável (CPC 01)]] — teste anual obrigatório de impairment sobre o goodwill.
+> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Combinação de Negócios (CPC 15);|Combinação de Negócios (CPC 15)]] — alocação do preço de compra e mensuração a valor justo; [[P2 - Contabilidade Avançada e de Custos#- Redução ao Valor Recuperável (CPC 01);|Redução ao Valor Recuperável (CPC 01)]] — teste anual obrigatório de impairment sobre o goodwill.
 
 ## - Dividendos e Juros sobre Capital Próprio; e
 - [ ] status [dom:: 1] [peso:: 3]
@@ -5991,7 +5991,7 @@ O montante dos JCP dedutível na apuração do Lucro Real e da base da CSLL não
 > 2. A banca afirma que o JCP é despesa financeira na DRE segundo as normas do CPC/IFRS: **ERRADO**, societariamente é distribuição de resultado.
 > 3. A banca diz que a base inclui ações em tesouraria: **ERRADO**, ações em tesouraria e prejuízos acumulados deduzem a base.
 
-> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos## - Demonstração dos Fluxos de Caixa (CPC 03);|DFC]] — classificação do JCP pago no fluxo das atividades operacionais ou de financiamento; [[P2 - Contabilidade Avançada e de Custos## - Demonstração do Resultado do Exercício (CPC 26);|DRE]] — conciliação fiscal e IRPJ/CSLL diferido.
+> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Demonstração de Fluxo de Caixa (CPC 03)|DFC]] — classificação do JCP pago no fluxo das atividades operacionais ou de financiamento; [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado do Exercício;|DRE]] — conciliação fiscal e IRPJ/CSLL diferido.
 
 ## - Lei 6.404 e suas alterações
 - [ ] status [dom:: 2] [peso:: 3]
@@ -6297,13 +6297,13 @@ A entidade deve divulgar nas notas explicativas o montante dos dividendos propos
 > **Lastro:** PDF p. 6 · [[IBAM 2025 - Mauá - AFTM#Q36]]
 
 > [!info]- Ponte
-> - [[P2 - Contabilidade Avançada e de Custos### - Políticas, erros e estimativas contábeis (CPC 23);|CPC 23 (Políticas, Mudanças de Estimativa e Retificação de Erros)]]: aplicação retrospectiva que acarreta a exigência do 3º Balanço Patrimonial (início do período comparativo mais antigo).
+> - [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);|CPC 23 (Políticas, Mudanças de Estimativa e Retificação de Erros)]]: aplicação retrospectiva que acarreta a exigência do 3º Balanço Patrimonial (início do período comparativo mais antigo).
 > - [[P2 - Contabilidade Avançada e de Custos#Estrutura conceitual, princípios e regimes (CPC 00);|CPC 00 (Estrutura Conceitual)]]: convergência na definição de usuários primários das DC's e limites dos relatórios gerais de propósito geral.
-> - [[P2 - Contabilidade Avançada e de Custos## - Demonstração do Resultado Abrangente (DRA); e|DRA (CPC 26)]]: detalhamento e estrutura dos Outros Resultados Abrangentes (recicláveis e não recicláveis) e a vedação de incorporação à DMPL no Brasil.
-> - [[P2 - Contabilidade Avançada e de Custos## - Instrumentos Financeiros (CPC 48);|CPC 48 (Instrumentos Financeiros)]]: mecânica de segregação de VJORA com reciclagem em títulos de dívida e sem reciclagem em ações patrimoniais.
-> - [[P2 - Contabilidade Avançada e de Custos## - Balanço Patrimonial;|Balanço Patrimonial]]: ordenação de contas pela Lei 6.404/76 e desdobramentos de liquidez e exigibilidade.
-> - [[P2 - Contabilidade Avançada e de Custos## - Demonstração do Resultado do Exercício;|DRE]]: confronto entre os modelos da Lei 6.404/76 e CPC 26 e a proibição absoluta de rubricas sob a denominação de itens extraordinários.
-> - [[P2 - Contabilidade Avançada e de Custos## - Dividendos e Juros sobre Capital Próprio; e|Dividendos e JCP]]: tratamento dos dividendos propostos não aprovados antes do encerramento das demonstrações.
+> - [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado Abrangente (DRA); e|DRA (CPC 26)]]: detalhamento e estrutura dos Outros Resultados Abrangentes (recicláveis e não recicláveis) e a vedação de incorporação à DMPL no Brasil.
+> - [[P2 - Contabilidade Avançada e de Custos#- Instrumentos Financeiros (CPC 48);|CPC 48 (Instrumentos Financeiros)]]: mecânica de segregação de VJORA com reciclagem em títulos de dívida e sem reciclagem em ações patrimoniais.
+> - [[P2 - Contabilidade Avançada e de Custos#- Balanço Patrimonial;|Balanço Patrimonial]]: ordenação de contas pela Lei 6.404/76 e desdobramentos de liquidez e exigibilidade.
+> - [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado do Exercício;|DRE]]: confronto entre os modelos da Lei 6.404/76 e CPC 26 e a proibição absoluta de rubricas sob a denominação de itens extraordinários.
+> - [[P2 - Contabilidade Avançada e de Custos#- Dividendos e Juros sobre Capital Próprio; e|Dividendos e JCP]]: tratamento dos dividendos propostos não aprovados antes do encerramento das demonstrações.
 
 ## - Balanço Patrimonial;
 - [ ] status [dom:: 2] [peso:: 3]
@@ -6545,7 +6545,7 @@ ightarrow$ No Balanço de 31/12/X1, a dívida é **Passivo Circulante**! O perd�
 > - A banca afirma que, se o credor concordou em não cobrar a dívida antes da publicação do balanço, o passivo pode continuar no Não Circulante. **ERRADO: CPC 26 item 74 proíbe expressamente! Fica no Circulante.**
 > - A banca diz que contas a pagar de fornecedores de 14 meses em empresa com ciclo de 18 meses é PNC. **ERRADO: é Passivo Circulante por ser passivo operacional do ciclo.**
 
-> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos## - Apresentação das Demonstrações Contábeis (CPC 26);|Apresentação das DC's (CPC 26)]] — ciclo operacional e conjunto completo; [[P2 - Contabilidade Avançada e de Custos### - Ajuste a Valor Presente (CPC 12); e|AVP (CPC 12)]] — desconto a valor presente de obrigações de longo prazo.
+> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Apresentação das Demonstrações Contábeis (CPC 26);|Apresentação das DC's (CPC 26)]] — ciclo operacional e conjunto completo; [[P2 - Contabilidade Avançada e de Custos#- Ajuste a Valor Presente (CPC 12); e|AVP (CPC 12)]] — desconto a valor presente de obrigações de longo prazo.
 
 ## - Demonstração do Resultado do Exercício;
 - [ ] status [dom:: 4] [peso:: 3] [prova:: 2]
@@ -6919,7 +6919,7 @@ A soma da distribuição (item 8) precisa **fechar** com o valor adicionado tota
 > 3. A banca pergunta se prejuízo do exercício entra na DVA: **SIM, entra no item 8.4 (Capitais Próprios) com sinal negativo.**
 > 4. A banca diz que S.A. de capital fechado é obrigada a publicar DVA. **ERRADO: a Lei 6.404 só obriga companhias abertas.**
 
-> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos## - Demonstração do Resultado do Exercício;|DRE]] — confronto entre o modelo bruto da DVA e o líquido da DRE; [[P2 - Contabilidade Avançada e de Custos### - Ativo Imobilizado (CPC 27)|Ativo Imobilizado]] — construção de ativos próprios (CPC 09, item 19); [[P2 - Contabilidade Avançada e de Custos## - Investimentos MEP (CPC 18);|MEP]] — receita recebida em transferência.
+> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado do Exercício;|DRE]] — confronto entre o modelo bruto da DVA e o líquido da DRE; [[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);|Ativo Imobilizado]] — construção de ativos próprios (CPC 09, item 19); [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);|MEP]] — receita recebida em transferência.
 
 ## - Demonstração de Mudança do Patrimônio Líquido (DMPL);
 - [ ] status [dom:: 1] [peso:: 3]
@@ -7006,7 +7006,7 @@ Demonstração matricial que evidencia todas as alterações ocorridas no Patrim
 > 1. A banca dá uma lista com reversão de reservas e retenção de lucros para tentar induzir o candidato a somá-las na variação total do PL. **ERRADO: reservas são permutações internas**.
 > 2. A banca afirma que "o aumento de capital sempre aumenta o PL total". **ERRADO: se for com aproveitamento de lucros ou reservas, o PL total permanece rigorosamente idêntico**.
 
-> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos## - Demonstração de Lucro e Prejuízo Acumulado (DLPA);|DLPA]] — detalhamento da coluna de Lucros Acumulados; [[P2 - Contabilidade Avançada e de Custos### - Ações em Tesouraria|Ações em Tesouraria]] — reflexo retificador na coluna correspondente.
+> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Demonstração de Lucro e Prejuízo Acumulado (DLPA);|DLPA]] — detalhamento da coluna de Lucros Acumulados; [[P2 - Contabilidade Avançada e de Custos#- Ações em Tesouraria|Ações em Tesouraria]] — reflexo retificador na coluna correspondente.
 
 ## - Demonstração de Lucro e Prejuízo Acumulado (DLPA);
 - [ ] status [dom:: 2] [peso:: 3]
@@ -7078,7 +7078,7 @@ Demonstração contábil que evidencia a evolução e a destinação da conta **
 > 1. A banca coloca "mudança na taxa de depreciação de veículos" como item de Ajuste de Exercícios Anteriores na DLPA. **ERRADO: é mudança de estimativa contábil (CPC 23) com efeito prospectivo na DRE!**
 > 2. A banca diz que a DLPA indica o lucro por ação. **ERRADO: a DLPA indica o dividendo por ação; quem indica o lucro por ação é a DRE.**
 
-> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos### - Políticas, erros e estimativas contábeis (CPC 23);|CPC 23]] — critérios de retrospectividade vs prospectividade; [[P2 - Contabilidade Avançada e de Custos## - Dividendos e Juros sobre Capital Próprio; e|Dividendos]] — apuração da base de cálculo.
+> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);|CPC 23]] — critérios de retrospectividade vs prospectividade; [[P2 - Contabilidade Avançada e de Custos#- Dividendos e Juros sobre Capital Próprio; e|Dividendos]] — apuração da base de cálculo.
 
 ## - Demonstração do Resultado Abrangente (DRA); e
 - [ ] status [dom:: 1] [peso:: 3]
@@ -7176,7 +7176,7 @@ O CPC 26 classifica os ORA em dois grupos com base na possibilidade de futura tr
 
 ![[Pasted image 20260827164840.png|941]]
 
-> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos## - Demonstração do Resultado do Exercício;|DRE]] — ponto de partida do resultado abrangente; [[P2 - Contabilidade Avançada e de Custos### - Ajuste de Avaliação Patrimonial|AAP]] — conta do PL que acolhe os outros resultados abrangentes; [[P2 - Contabilidade Avançada e de Custos## - Demonstração de Mudança do Patrimônio Líquido (DMPL);|DMPL]] — demonstração que evidencia todas as mutações.
+> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado do Exercício;|DRE]] — ponto de partida do resultado abrangente; [[P2 - Contabilidade Avançada e de Custos#- Ajuste de Avaliação Patrimonial|AAP]] — conta do PL que acolhe os outros resultados abrangentes; [[P2 - Contabilidade Avançada e de Custos#- Demonstração de Mudança do Patrimônio Líquido (DMPL);|DMPL]] — demonstração que evidencia todas as mutações.
 
 ## - Demonstrações Consolidadas
 - [ ] status [dom:: 2] [peso:: 3]
@@ -7223,7 +7223,7 @@ Os equivalentes de caixa são mantidos com a finalidade de atender a compromisso
 > 7. Equivalentes de caixa são mantidos com a finalidade de atender a compromissos de caixa de curto prazo e não para investimento ou outros fins. Para que um investimento seja qualificado como equivalente de caixa, ele deve ter conversibilidade imediata em montante conhecido de caixa e estar sujeito a um insignificante risco de mudança de valor. Portanto, um investimento normalmente só é qualificado como equivalente de caixa quando tem vencimento de curto prazo, por exemplo, três meses ou menos a contar da data de contratação.
 > 8. Empréstimos bancários são geralmente considerados como atividades de financiamento. Entretanto, saldos bancários a descoberto, decorrentes de empréstimos obtidos por meio de instrumentos como cheques especiais ou contas correntes garantidas que são liquidados em curto lapso temporal compõem parte integral da gestão de caixa da entidade. Nessas circunstâncias, saldos bancários a descoberto são incluídos como componente de caixa e equivalentes de caixa. Uma característica desses arranjos oferecidos pelos bancos é que frequentemente os saldos flutuam de devedor para credor.
 
-> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos## - Apresentação das Demonstrações Contábeis (CPC 26);|Apresentação das Demonstrações Contábeis (CPC 26)]] — elenco completo das demonstrações contábeis obrigatórias.
+> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Apresentação das Demonstrações Contábeis (CPC 26);|Apresentação das Demonstrações Contábeis (CPC 26)]] — elenco completo das demonstrações contábeis obrigatórias.
 
 **Objetivos e Benefícios das Informações de Fluxo de Caixa (CPC 03 R2)**:
 - Permite aos usuários avaliar mudanças nos ativos líquidos, a estrutura financeira (liquidez e solvência) e a adaptabilidade às circunstâncias operacionais `(CPC 03, p. 5, 21)`.
@@ -7234,7 +7234,7 @@ Os equivalentes de caixa são mantidos com a finalidade de atender a compromisso
 > 4. A demonstração dos fluxos de caixa, quando usada em conjunto com as demais demonstrações contábeis, proporciona informações que permitem que os usuários avaliem as mudanças nos ativos líquidos da entidade, sua estrutura financeira (inclusive sua liquidez e solvência) e sua capacidade para mudar os montantes e a época de ocorrência dos fluxos de caixa, a fim de adaptá-los às mudanças nas circunstâncias e oportunidades. As informações sobre os fluxos de caixa são úteis para avaliar a capacidade de a entidade gerar caixa e equivalentes de caixa e possibilitam aos usuários desenvolver modelos para avaliar e comparar o valor presente dos fluxos de caixa futuros de diferentes entidades. A demonstração dos fluxos de caixa também concorre para o incremento da comparabilidade na apresentação do desempenho operacional por diferentes entidades, visto que reduz os efeitos decorrentes do uso de diferentes critérios contábeis para as mesmas transações e eventos.
 > 5. Informações históricas dos fluxos de caixa são frequentemente utilizadas como indicador do montante, época de ocorrência e grau de certeza dos fluxos de caixa futuros. Também são úteis para averiguar a exatidão das estimativas passadas dos fluxos de caixa futuros, assim como para examinar a relação entre lucratividade e fluxos de caixa líquidos e o impacto das mudanças de preços.
 
-> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos### Estrutura conceitual, princípios e regimes (CPC 00);|Estrutura Conceitual (CPC 00)]] — regimes de competência vs caixa e utilidade da informação contábil.
+> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#Estrutura conceitual, princípios e regimes (CPC 00);|Estrutura Conceitual (CPC 00)]] — regimes de competência vs caixa e utilidade da informação contábil.
 
 **Apresentação em Base Líquida e Moeda Estrangeira (CPC 03 R2)**:
 - **Regra geral:** os fluxos de caixa devem ser apresentados em **base bruta** (entradas e saídas separadas).
@@ -7253,7 +7253,7 @@ Os equivalentes de caixa são mantidos com a finalidade de atender a compromisso
 > (c) aluguéis cobrados em nome de terceiros e repassados aos seus proprietários.
 > 25. Os fluxos de caixa advindos de transações em moeda estrangeira devem ser registrados na moeda funcional da entidade pela aplicação, ao montante em moeda estrangeira, das taxas de câmbio entre a moeda funcional e a moeda estrangeira observadas na data da ocorrência do fluxo de caixa.
 
-> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos## - Ajustes de Conversão de Câmbio (CPC 02);|Ajustes de Conversão de Câmbio (CPC 02)]] — conversão de demonstrações e variação cambial.
+> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Ajustes de Conversão de Câmbio (CPC 02);|Ajustes de Conversão de Câmbio (CPC 02)]] — conversão de demonstrações e variação cambial.
 
 **Transações Não Caixa (Itens 43 e 44 do CPC 03 R2)**:
 - Transações de investimento e financiamento que **não demandam o uso de caixa ou equivalentes de caixa** <mark style="background:#fff88f">não devem ser incluídas no corpo da demonstração dos fluxos de caixa</mark> `(CPC 03, p. 34, 49)`.
@@ -7266,7 +7266,7 @@ Os equivalentes de caixa são mantidos com a finalidade de atender a compromisso
 > (b) a aquisição de entidade por meio de emissão de instrumentos patrimoniais; e
 > (c) a conversão de dívida em instrumentos patrimoniais.
 
-> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos## - Apresentação das Demonstrações Contábeis (CPC 26);|Apresentação das Demonstrações Contábeis (CPC 26)]] — evidenciação obrigatória em Notas Explicativas.
+> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Apresentação das Demonstrações Contábeis (CPC 26);|Apresentação das Demonstrações Contábeis (CPC 26)]] — evidenciação obrigatória em Notas Explicativas.
 
 ### As três atividades
 
@@ -7341,7 +7341,7 @@ FC = FCO + FCI + FCF
 > 5. *Desconto de duplicatas recebendo R$ 19.000:* **FCO** na data da liberação do recurso.
 > **O erro clássico:** A banca classifica o pagamento do principal de arrendamento mercantil no investimento (porque financiou um ativo fixo), contrariando frontalmente o item 17(e); ou lança a receita total de venda de imobilizado no operacional em vez de lançar no investimento e expurgar o ganho de capital do resultado.
 
-> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos## - Duplicatas Descontadas;|Duplicatas Descontadas]] e [[P2 - Contabilidade Avançada e de Custos## - Arrendamento (CPC 06);|Arrendamento (CPC 06)]] — conciliação com os grupos patrimoniais.
+> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Duplicatas Descontadas;|Duplicatas Descontadas]] e [[P2 - Contabilidade Avançada e de Custos#- Arrendamento (CPC 06);|Arrendamento (CPC 06)]] — conciliação com os grupos patrimoniais.
 
 <mark style="background:#fff88f">Juros e dividendos/JCP têm classificação principal e alternativa (itens 31 a 34 do CPC 03 R2) — a entidade escolhe e divulga qual usa:</mark>
 
@@ -7362,7 +7362,7 @@ FC = FCO + FCI + FCF
 > 33. Os juros pagos e recebidos e os dividendos e os juros sobre o capital próprio recebidos são comumente classificados como fluxos de caixa operacionais em instituições financeiras. Todavia, não há consenso sobre a classificação desses fluxos de caixa para outras entidades. Os juros pagos e recebidos e os dividendos e os juros sobre o capital próprio recebidos podem ser classificados como fluxos de caixa operacionais (...). Alternativamente, os juros pagos podem ser classificados como fluxos de caixa de financiamento e os juros e dividendos recebidos podem ser classificados como fluxos de caixa de investimento (...).
 > 34. Os dividendos e os juros sobre o capital próprio pagos podem ser classificados como fluxos de caixa de financiamento porque são custos de obtenção de recursos financeiros. Alternativamente, os dividendos e os juros sobre o capital próprio pagos podem ser classificados como componente dos fluxos de caixa das atividades operacionais (...).
 
-> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos## - Dividendos e Juros sobre Capital Próprio; e|Dividendos e Juros sobre Capital Próprio]] — natureza societária e reflexo na DFC.
+> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Dividendos e Juros sobre Capital Próprio; e|Dividendos e Juros sobre Capital Próprio]] — natureza societária e reflexo na DFC.
 
 > [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q60 (Específicos), Q61 (Específicos)
 > **Q60 (Específicos, gab. D · oficial, definitivo)**
@@ -7458,7 +7458,7 @@ $$\text{Saldo Inicial} + \text{Entradas} - \text{Saídas} = \text{Saldo Final}$$
 >    - *Total do FCO:* $\text{R\$} 6.400 - 16.000 + 500 + 9.000 + 300 - 1.200 = \mathbf{- \text{R\$} 1.000}$ (Consumo operacional de caixa de R$ 1.000).
 > **O erro clássico:** Inverter sinais nas variações de capital de giro (tratar aumento de clientes como entrada de caixa em vez de dedução, ou tratar aumento de fornecedores como consumo em vez de geração); esquecer de somar despesas financeiras não pagas; ou não expurgar do lucro o ganho de capital de imobilizado vendido (que pertence integralmente ao FCI).
 
-> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos### - Provisões (CPC 25);|Provisões (CPC 25)]] — provisões sem saída de caixa adicionadas no método indireto; [[P2 - Contabilidade Avançada e de Custos## - Estoques (CPC 16)|Estoques (CPC 16)]] — variação de estoques e fórmula do CMV.
+> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Provisões (CPC 25);|Provisões (CPC 25)]] — provisões sem saída de caixa adicionadas no método indireto; [[P2 - Contabilidade Avançada e de Custos#- Estoques (CPC 16)|Estoques (CPC 16)]] — variação de estoques e fórmula do CMV.
 
 ⚠️ **Só o método direto** exige, obrigatoriamente, a conciliação entre lucro líquido e o FCO — apresentar o direto sem essa conciliação é erro.
 
