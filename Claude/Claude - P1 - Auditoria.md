@@ -8,6 +8,16 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 27/11
+
+> [!question]- 27/11/2026 · P1 - Auditoria · EFD individualizada por estabelecimento mesmo com escrituração centralizada (análise enxuta do lote R2 da /revisao)
+> **Explicação do Tutor:**
+> EFD: ==arquivo individualizado por estabelecimento==, ==ainda que== a apuração ou a contabilidade seja centralizada.
+> No RS, não entregar a EFD custa ==120 UPF-RS por período==; omitir ou informar errado, 1% das operações (mín. 120 UPF-RS).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#2. AJUSTE SINIEF Nº 02/2009 — EFD]] — MATERIAS/P1 - Auditoria.md:1476 (Ajuste SINIEF 2/2009); SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7899 (Lei 6.537/73, inciso IV, alínea h, da tabela de multas)
+
 ### 26/11
 
 > [!question]- 26/11/2026 · P1 - Auditoria · planejamento da auditoria interna: o operacional entra; saldo do balanço não (análise enxuta do lote P4 da /slot S5)

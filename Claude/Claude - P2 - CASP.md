@@ -8,6 +8,23 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 27/11
+
+> [!question]- 27/11/2026 · P2 - CASP · saldo da dotação = dotação atualizada − empenhada (análise enxuta do lote R5 da /revisao)
+> **Explicação do Tutor:**
+> Saldo da Dotação = ==dotação atualizada − empenhadas== (o que ainda não foi empenhado).
+> Saldo da receita = realizadas − previsão atualizada.
+> Despesa executada no orçamento é a ==empenhada==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Lado | Saldo | Conta |
+> > | --- | --- | --- |
+> > | Receita | Saldo (d) | realizadas (c) − previsão atualizada (b) |
+> > | Despesa | Saldo da Dotação (j) | dotação atualizada (f) − empenhadas (g) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#- Balanço Orçamentário]] — MATERIAS/P2 - CASP.md:2390 e 2403 (MCASP 11ª ed., PDF pp. 559–560 e 562)
+
 ### 24/11
 
 > [!question]- 24/11/2026 · P2 - CASP · DFC pública usa as três atividades da privada, não corrente/capital; principal do arrendamento é financiamento (análise enxuta do lote R4 da /revisao)

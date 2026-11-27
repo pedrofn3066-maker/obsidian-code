@@ -30,6 +30,30 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 27/11
+
+> [!calendar]- 📅 27/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 27/11 05:28 · Auditoria · Treino de EFD (Ajuste SINIEF 2/2009) pela /revisao (estilo FCC, item ilustrativo, sem lastro de prova) — EFD individualizada por estabelecimento mesmo com escrituração centralizada
+> > Um contribuinte do ICMS gaúcho tem três estabelecimentos, apura o imposto e escritura a contabilidade de forma centralizada na matriz e deixou de entregar a EFD de um período. Pelo Ajuste SINIEF 2/2009 e pela Lei 6.537/73, é correto afirmar:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Basta um arquivo da EFD da matriz, porque a escrituração é centralizada, e a multa é de 120 UPF-RS por período.</mark>
+> > (B) A EFD é individualizada por estabelecimento, e a multa é de 1% das operações, sem valor mínimo.
+> > (C) <mark style="background:#affad1">A EFD é individualizada por estabelecimento, ainda que a escrituração seja centralizada, e a multa é de 120 UPF-RS por período.</mark>
+> > (D) A EFD só é individualizada se a apuração for descentralizada, e a multa é de 120 UPF-RS por documento.
+> > (E) A EFD é individualizada por estabelecimento, e a multa é de 30 UPF-RS por período.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A EFD é ==um arquivo por estabelecimento==: centralizar a apuração do imposto ou a contabilidade na matriz não junta os arquivos. A A acertou a multa (120 UPF-RS por período, Lei 6.537/73) e errou só a forma do arquivo. O detalhe que a banca troca é o <span class="g-cond">ainda que</span>: a centralização não afasta a individualização.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (26/11, lote P5, marcou D?): a centralização da apuração ou da contabilidade aparece como motivo para um arquivo só.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#2. AJUSTE SINIEF Nº 02/2009 — EFD]]
+> > > **Fonte:** MATERIAS/P1 - Auditoria.md:1476 (Ajuste SINIEF 2/2009); SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7899 (Lei 6.537/73, inciso IV, alínea h, da tabela de multas)
+
 ### 26/11
 
 > [!calendar]- 📅 26/11/2026 (5 dúvidas · clique para expandir)

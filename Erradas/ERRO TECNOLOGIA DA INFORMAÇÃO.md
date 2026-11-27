@@ -20,6 +20,30 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 27/11
+
+> [!calendar]- 📅 27/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 27/11 05:35 · Tecnologia da Informação · Treino de criptografia (número de chaves) pela /revisao (estilo FCC, item ilustrativo, sem lastro de prova) — assimétrica: 2n chaves, um par por pessoa
+> > Num grupo de 10 pessoas, cada par precisa se comunicar com sigilo. O número de chaves necessário com criptografia simétrica e com assimétrica é, respectivamente:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">45 e 10</mark>
+> > (B) <mark style="background:#affad1">45 e 20</mark>
+> > (C) 90 e 20
+> > (D) 100 e 20
+> > (E) 20 e 45
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Na ==assimétrica cada pessoa tem um par== (pública + privada): são <span class="g-num">2n</span> chaves, 20 para 10 pessoas. A A contou uma chave por pessoa, esquecendo que o par tem duas. Na simétrica cada dupla divide uma chave: <span class="g-num">n(n−1)/2</span> = 45.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca oferece n (uma chave por pessoa) para a assimétrica; o par conta duas.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]]
+> > > **Fonte:** MATERIAS/P2 - Tecnologia da Informação.md:454
+
 ### 26/11
 
 > [!calendar]- 📅 26/11/2026 (1 dúvida · clique para expandir)

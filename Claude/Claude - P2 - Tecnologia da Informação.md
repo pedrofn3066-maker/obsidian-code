@@ -8,6 +8,17 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 27/11
+
+> [!question]- 27/11/2026 · P2 - Tecnologia da Informação · assimétrica: 2n chaves, um par por pessoa (análise enxuta do lote R3 da /revisao)
+> **Explicação do Tutor:**
+> Simétrica: uma chave por ==dupla== → n(n−1)/2.
+> Assimétrica: um ==par por pessoa== (pública + privada) → 2n.
+> 10 pessoas: 45 e 20.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] — MATERIAS/P2 - Tecnologia da Informação.md:454
+
 ### 26/11
 
 > [!question]- 26/11/2026 · P2 - Tecnologia da Informação · verificação e auditoria da qualidade são avaliação, custo da conformidade (análise enxuta do lote R4 da /revisao)

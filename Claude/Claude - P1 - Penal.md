@@ -8,6 +8,17 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 27/11
+
+> [!question]- 27/11/2026 · P1 - Penal · redução de metade vale para toda prescrição (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> Art. 115 do CP: ==redução de metade== em ==todos os prazos de prescrição== (punitiva e executória).
+> Menor de 21 conta na data do ==crime==; maior de 70, na data da ==sentença==.
+> Alternativa que limita a uma espécie de prescrição está errada.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]] — MATERIAS/P1 - Penal.md:1348 (art. 115 do CP)
+
 ### 26/11
 
 > [!question]- 26/11/2026 · P1 - Penal · a redução de metade do art. 115 vale antes e depois do trânsito (análise enxuta do lote R4 da /revisao)

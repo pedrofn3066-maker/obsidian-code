@@ -451,7 +451,7 @@ Certificados seguem o padrão **X.509** (versão, número de série, algoritmo, 
 | Chaves | uma só, para cifrar e decifrar | par pública + privada | assimétrica para trocar a **chave de sessão** simétrica; o resto da comunicação é simétrico |
 | Vantagem | mais rápida, menor custo computacional, chaves menores | compartilhamento seguro da chave pública | desempenho da simétrica com a segurança da assimétrica |
 | Desvantagem | distribuição insegura da chave; difícil com muitos usuários | mais lenta (até cem vezes) e exige chaves maiores | implementação mais complexa |
-| Chaves num grupo de n pessoas | **n(n−1)/2** | **2n** | — |
+| Chaves num grupo de n pessoas | **n(n−1)/2** | **<mark style="background:rgba(255,0,0,0.25)">2n</mark>** | — |
 | Usos | arquivos, backups, VPNs | certificados digitais, assinatura | SSL/TLS, e-mail seguro (PGP), transações online |
 
 ⚠️ Na FCC TJ-PA 2009, o SSL usa sistemas **simétricos de chaves de sessão**. Na FCC SEAD-PB 2006 (Auditor Fiscal), a simétrica usa uma só chave para encriptar e decodificar. Na FCC TRT-19 2011, a regra fundamental é <mark style="background:rgba(255,0,0,0.25)">presumir que o criptoanalista conhece os métodos de criptografia</mark> (é o princípio de Kerckhoff, acima). *(p. 29, 34, 36)*

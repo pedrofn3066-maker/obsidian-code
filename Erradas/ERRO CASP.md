@@ -37,6 +37,36 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 27/11
+
+> [!calendar]- 📅 27/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 27/11 05:46 · CASP · Treino de Balanço Orçamentário (colunas) pela /revisao (estilo FCC, item ilustrativo, sem lastro de prova) — saldo da dotação = dotação atualizada − empenhada
+> > No Balanço Orçamentário (MCASP), o Saldo da Dotação corresponde a:
+> >
+> > (A) dotação inicial menos despesas empenhadas.
+> > (B) <mark style="background:#affad1">dotação atualizada menos despesas empenhadas.</mark>
+> > (C) dotação atualizada menos despesas liquidadas.
+> > (D) dotação atualizada menos despesas pagas.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">receitas realizadas menos previsão atualizada.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O Saldo da Dotação é a ==dotação ainda não empenhada==: <span class="g-cond">dotação atualizada</span> (f) menos <span class="g-cond">despesas empenhadas</span> (g). Usa o empenho porque, no orçamento, despesa executada é a empenhada. A E é o saldo do lado da receita (realizada − previsão atualizada), outra coluna do mesmo quadro.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Lado | Saldo | Conta |
+> > > | --- | --- | --- |
+> > > | Receita | Saldo (d) | realizadas (c) − previsão atualizada (b) |
+> > > | Despesa | Saldo da Dotação (j) | dotação atualizada (f) − empenhadas (g) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca troca o saldo da despesa pelo da receita, ou troca empenhada por liquidada ou paga.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#- Balanço Orçamentário]]
+> > > **Fonte:** MATERIAS/P2 - CASP.md:2390 e 2403 (MCASP 11ª ed., PDF pp. 559–560 e 562)
+
 ### 24/11
 
 > [!calendar]- 📅 24/11/2026 (1 dúvida · clique para expandir)

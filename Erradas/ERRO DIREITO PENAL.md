@@ -24,6 +24,33 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 27/11
+
+> [!calendar]- 📅 27/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 27/11 05:21 · Direito Penal · Treino de prescrição (redução pela idade) pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — redução de metade vale para toda prescrição
+> > O agente tinha 20 anos na data do crime e 25 na sentença. Sobre a redução de metade dos prazos de prescrição, é correto afirmar que:
+> >
+> > (A) <mark style="background:#affad1">alcança tanto a prescrição da pretensão punitiva quanto a da executória.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">alcança apenas a prescrição da pretensão executória.</mark>
+> > (C) exige que o agente ainda seja menor de 21 anos na data da sentença.
+> > (D) para o idoso, depende de ele ter mais de 70 anos na data do crime.
+> > (E) alcança apenas a prescrição calculada pela pena em abstrato.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A idade reduz pela ==metade os prazos de prescrição==, sem distinguir espécie: vale para a pretensão punitiva (abstrata, retroativa, intercorrente) e para a executória. A B restringe à executória, o que o art. 115 não faz. Os marcos são fixos: <span class="g-cond">menor de 21 ao tempo do crime</span> ou <span class="g-cond">maior de 70 na data da sentença</span>.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (26/11, lote R4, marcou E): a banca restringe a redução a uma espécie de prescrição; o art. 115 fala de 'os prazos de prescrição', todos.
+> >
+> > > [!quote]- 📜 Texto literal — art. 115 do CP
+> > > São reduzidos de metade os prazos de prescrição quando o criminoso era, ao tempo do crime, menor de 21 (vinte e um) anos, ou, na data da sentença, maior de 70 (setenta) anos.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]]
+> > > **Fonte:** MATERIAS/P1 - Penal.md:1348 (art. 115 do CP)
+
 ### 26/11
 
 > [!calendar]- 📅 26/11/2026 (1 dúvida · clique para expandir)

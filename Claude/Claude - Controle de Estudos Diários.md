@@ -16,6 +16,20 @@ tags:
 
 ### Novembro 2026
 
+> [!calendar]- 📅 27/11/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P1 - Penal|P1 - Penal]]
+>   * **Assunto:** redução de metade vale para toda prescrição (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P1 - Penal (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Auditoria|P1 - Auditoria]]
+>   * **Assunto:** EFD individualizada por estabelecimento mesmo com escrituração centralizada (lote R2 da /revisao).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Tecnologia da Informação|P2 - Tecnologia da Informação]]
+>   * **Assunto:** assimétrica: 2n chaves, um par por pessoa (lote R3 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Tecnologia da Informação (análise enxuta).
+> * **Matéria:** [[Claude - P2 - CASP|P2 - CASP]]
+>   * **Assunto:** saldo da dotação = dotação atualizada − empenhada (lote R5 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta, com quadro).
+
 > [!calendar]- 📅 26/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
 >   * **Assunto:** adicional declarado depois do período não é contabilizado; estatuto omisso alterado: piso de 25% (lote R3 da /revisao).
