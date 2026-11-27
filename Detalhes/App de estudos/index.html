@@ -804,6 +804,119 @@ async function finalizar(s) {
   save(); render();
 }
 
+/* ---------- Agenda.md (fechamento: proposta, prévia e gravação) ---------- */
+// Seções "## " da Agenda, fora de bloco de código. texto = do "## " até antes do próximo, sem as linhas em branco do fim.
+function secoesAgenda(txt) {
+  const L = txt.split('\n'), ini = []; let fence = false;
+  L.forEach((l, i) => { if (/^```/.test(l)) fence = !fence; else if (!fence && /^## /.test(l)) ini.push(i); });
+  return ini.map((i, k) => { const j = k + 1 < ini.length ? ini[k + 1] : L.length; const texto = L.slice(i, j).join('\n').replace(/\s+$/, '');
+    return { id: k + 1, titulo: L[i].replace(/^## /, '').trim(), texto }; });
+}
+// Aplica as mudanças sobre o texto ATUAL do disco. Seção existente: o texto antigo tem de estar lá, uma vez só.
+function aplicarAgenda(txt, mudancas, hoje) {
+  let out = txt;
+  for (const m of mudancas.filter(m => m.antigo)) {
+    const n = out.split(m.antigo).length - 1;
+    if (n !== 1) throw new Error(`A seção "${m.titulo}" mudou na Agenda desde a prévia (ou aparece ${n} vezes). Gere a prévia de novo.`);
+    out = out.replace(m.antigo, () => m.novo);
+  }
+  const novas = mudancas.filter(m => !m.antigo);
+  if (novas.length) out = out.replace(/\s*$/, '') + '\n\n' + novas.map(m => m.novo).join('\n\n') + '\n';
+  if (/^---\n[\s\S]*?\n---/.test(out)) out = /^---\n[\s\S]*?^atualizado:.*$/m.test(out) ? out.replace(/^(---\n[\s\S]*?^)atualizado:.*$/m, `$1atualizado: ${hoje}`) : out.replace(/^---\n/, `---\natualizado: ${hoje}\n`);
+  return out;
+}
+function validarAgenda(res, secs, relevantes) {
+  const porId = new Map(secs.map(x => [x.id, x])), titulos = new Set(secs.map(x => x.titulo));
+  const out = [], vistos = new Set();
+  for (const x of res?.secoes || []) {
+    const novo = String(x.texto || '').replace(/\s+$/, '');
+    if (!/^## \S/.test(novo)) throw new Error('O Claude devolveu uma seção sem o título "## ".');
+    if (/\n## /.test(novo)) throw new Error('O Claude juntou mais de uma seção num bloco só.');
+    if (!/> \[!todo\] Próxima sessão/.test(novo)) throw new Error(`A seção "${novo.split('\n')[0]}" veio sem o callout "> [!todo] Próxima sessão", que a tabela do topo lê.`);
+    const id = x.id == null || x.id === '' ? null : +x.id;
+    if (id != null) {
+      if (!relevantes.has(id) || !porId.has(id)) throw new Error(`O Claude quis mexer numa seção que não foi mostrada a ele (id ${x.id}).`);
+      if (vistos.has(id)) continue; vistos.add(id);
+      const s0 = porId.get(id); if (s0.texto === novo) continue;
+      out.push({ id, titulo: s0.titulo, antigo: s0.texto, novo });
+    } else {
+      const t = novo.split('\n')[0].replace(/^## /, '').trim();
+      if (titulos.has(t)) throw new Error(`Seção nova com título que já existe: "${t}".`);
+      out.push({ id: null, titulo: t, antigo: '', novo });
+    }
+  }
+  return out;
+}
+function linhasDaSessao(s) {
+  const out = [];
+  for (const r of s.rodadas || []) for (const it of r.itens || []) {
+    const pts = it.pontos.length > 1 && it.corr?.pontos?.length === it.pontos.length ? it.corr.pontos : it.pontos.map(p => ({ ...p, resultado: it.corr?.resultado }));
+    for (const p of pts) out.push(`${r.lote} | ${p.heading} | ${p.conceito} | ${it.angulo} | ${it.nivel} | conf ${it.resp.conf || '—'} | ${p.resultado || it.corr?.resultado}`);
+  }
+  return out;
+}
+async function agendaPropor(s) {
+  s.agenda = { fase: 'gerando' }; save(); render();
+  try {
+    const txt = await rd('Agenda.md');
+    const secs = secoesAgenda(txt);
+    const its = (s.rodadas || []).flatMap(r => r.itens || []);
+    if (!its.length) throw new Error('Esta sessão não gravou nenhum item.');
+    const links = [...new Set(its.flatMap(i => i.pontos.map(p => p.heading)))];
+    const rel = new Set(secs.filter(x => links.some(l => x.texto.includes(l)) || ((s.app === 'revisao' || s.app === 'simulado') && /^Revis/.test(x.titulo))).map(x => x.id));
+    const regras = await regra('aula/fechamento.md', '## Agenda', null);
+    const anul = (s.rodadas || []).flatMap(r => r.anulados || []).length;
+    const origem = s.app === 'slot' ? `/slot ${s.slot}` : s.app === 'caderno' ? `/caderno ${s.bloco}` : s.app === 'aula' ? '/aula' : s.app === 'simulado' ? 'simulado da /revisao' : '/revisao';
+    const prompt = `Você atualiza a Agenda.md do cofre "nexus" do Pedro (AFRE SEFAZ-RS, banca FCC) no fechamento de uma sessão feita no app Nexus Estudos. Português do Brasil, direto, no mesmo tom e formato das seções existentes.
+
+SESSÃO: ${origem} no app Nexus Estudos, ${br(HOJE)}/${HOJE.slice(0, 4)}. Placar por lote: ${(s.rodadas || []).map(r => `${r.lote} ${r.placar}`).join(', ')}.${anul ? ` ${anul} item(ns) anulados por gabarito em dúvida (não contam).` : ''}
+Linhas do log desta sessão (lote | heading | conceito | ângulo | nível | confiança | resultado):
+${linhasDaSessao(s).join('\n')}
+${s.calib ? `Calibração (aula-fila.py --calibracao):\n${s.calib}\n` : ''}
+O QUE FAZER: siga as regras abaixo. Para cada heading treinado, atualize a seção da Agenda que já o cobre (as SEÇÕES RELEVANTES, com id) ou crie uma seção nova no padrão das outras (id null). Em cada seção mexida:
+- linha **Treinado:** acrescente a data de hoje e o que foi feito (origem e lotes); **Caderno:** acrescente o bloco de hoje do caderno de erros quando houve erro; o resto da linha fica como está;
+- callout "> [!todo] Próxima sessão": reescreva com o que volta e quando (erro de hoje volta amanhã), o que confirmar em outro ângulo (chutes certos), o que segue pendente da versão anterior e ainda não foi treinado, e uma ação recomendada;
+- callout "> [!info]- Desempenho (DD/MM, origem)": substitua pelo de hoje (**X de Y** (NN%) no começo da 2ª linha, que a tabela do topo lê; lotes, padrões de erro, calibração, o que funcionou) e termine com uma frase "Antes (DD/MM): ..." com o placar do callout anterior;
+- todo o resto da seção fica IGUAL, letra por letra.
+Só dados desta sessão, do log acima e do que está nas seções: não invente data de revisão que não decorra da regra (erro → amanhã), nem número de artigo. Não mexa em seção sem item desta sessão.
+
+Responda SÓ com JSON: {"secoes":[{"id": 12 ou null, "texto": "a seção inteira em markdown, começando por ## e sem a próxima seção"}], "resumo": "uma linha do que mudou"}
+
+===== REGRAS (fechamento.md, Agenda) =====
+${regras}
+===== TÍTULOS DE TODAS AS SEÇÕES (para não duplicar) =====
+${secs.map(x => `${x.id}. ${x.titulo}`).join('\n')}
+===== SEÇÕES RELEVANTES (texto inteiro) =====
+${secs.filter(x => rel.has(x.id)).map(x => `### id ${x.id}\n${x.texto}`).join('\n\n') || '(nenhuma: crie as seções)'}`;
+    const res = await pedir(prompt, { rotulo: 'Claude escrevendo a Agenda', passo: t => { if (s.agenda) { s.agenda.passo = t; if (S.sess === s) render(); } }, s });
+    const mud = validarAgenda(res, secs, rel);
+    if (!mud.length) throw new Error('O Claude não propôs nenhuma mudança na Agenda.');
+    s.agenda = { fase: 'previa', mudancas: mud, resumo: res?.resumo || '' };
+  } catch (e) { s.agenda = { fase: 'erro', erro: falha(e) }; }
+  save(); render();
+}
+async function agendaGravar(s) {
+  const a = s.agenda; if (!a?.mudancas) return;
+  try {
+    const txt = await rd('Agenda.md');
+    const novo = aplicarAgenda(txt, a.mudancas, HOJE);
+    await D.fs.writeFile(vault() + '/Agenda.md', novo, 'utf8');
+    s.agenda = { fase: 'gravada', resumo: a.resumo, n: a.mudancas.length };
+  } catch (e) { a.erro = falha(e); }
+  save(); render();
+}
+function vAgenda(s) {
+  const a = s.agenda;
+  if (!a) return '';
+  if (a.fase === 'gerando') return `<h2 style="margin-top:18px">Agenda</h2><p class="hd">${esc(a.passo || 'Claude lendo a Agenda e escrevendo a proposta…')}</p>`;
+  if (a.fase === 'erro') return `<h2 style="margin-top:18px">Agenda</h2><p class="warn">${esc(a.erro)}</p><button class="ghost" data-acao="agenda">Tentar de novo</button>`;
+  if (a.fase === 'gravada') return `<h2 style="margin-top:18px">Agenda</h2><p>Agenda.md gravada: ${a.n} seção(ões). ${esc(a.resumo || '')}</p>`;
+  return `<h2 style="margin-top:18px">Agenda: prévia</h2><p class="sub">Nada foi gravado ainda. ${esc(a.resumo || '')}</p>
+  ${a.mudancas.map(m => `<div class="res"><h4>${m.antigo ? 'Atualizar' : 'Seção nova'} · ${esc(m.titulo)}</h4>${m.antigo ? `<details><summary class="hd">Como está hoje</summary><div class="relato">${esc(m.antigo)}</div></details>` : ''}<div class="relato">${esc(m.novo)}</div></div>`).join('')}
+  ${a.erro ? `<p class="warn">${esc(a.erro)}</p>` : ''}
+  <div class="row" style="margin-top:12px"><button class="go" data-acao="agenda-gravar">Gravar na Agenda</button><button class="ghost" data-acao="agenda">Gerar de novo</button><button class="ghost" data-acao="agenda-descartar">Descartar</button></div>`;
+}
+
 /* ---------- revisão e simulado ---------- */
 function rodadaRevisao(s) {
   return preparar(s, async passo => {
@@ -1249,10 +1362,12 @@ function vFim() {
    <div class="scroll"><table class="tb"><tr><th>${porTopico ? 'Tópico' : 'Matéria'}</th><th>Placar</th></tr>${Object.entries(porM).map(([m, [a, b]]) => `<tr><td>${esc(m)}</td><td class="r">${a} de ${b}</td></tr>`).join('')}</table></div>
    ${ilus.length || chutes.length ? `<p class="hd">${ilus.length} ilusão(ões) de saber · ${chutes.length} chute(s) certo(s), que voltam em outro ângulo.</p>` : ''}
    <h2 style="margin-top:18px">Ainda falharam</h2>${falhas.length ? `<ul class="list">${falhas.map(i => `<li>${esc(i.pontos[0].heading)}<div class="hd">${esc(i.pontos[0].conceito)}</div></li>`).join('')}</ul>` : '<p class="hd">Nenhum.</p>'}
-   ${s.app === 'aula' ? `<h2 style="margin-top:18px">Território</h2><ul class="list">${(s.territorio || []).map((t, k) => `<li>${k < s.terrIdx ? 'com item nesta sessão' : '<b>ainda não coberto</b>'} · ${esc(t.heading.replace(/^- /, ''))}</li>`).join('')}</ul>${s.calib ? `<h2 style="margin-top:18px">Calibração</h2><div class="relato">${esc(s.calib)}</div>` : ''}<p class="hd">A Agenda.md não é gravada pelo app: peça no chat se quiser atualizá-la.</p>` : ''}
+   ${s.app === 'aula' ? `<h2 style="margin-top:18px">Território</h2><ul class="list">${(s.territorio || []).map((t, k) => `<li>${k < s.terrIdx ? 'com item nesta sessão' : '<b>ainda não coberto</b>'} · ${esc(t.heading.replace(/^- /, ''))}</li>`).join('')}</ul>${s.calib ? `<h2 style="margin-top:18px">Calibração</h2><div class="relato">${esc(s.calib)}</div>` : ''}` : ''}
    ${s.app === 'caderno' && s.banco ? `<h2 style="margin-top:18px">Cobertura</h2><p class="hd">${esc(s.banco.head)}</p>` : ''}
+   ${vAgenda(s)}
   </section><aside class="panel tinted"><h2>Próximo passo</h2><p>${acao}</p>
-  <button class="go" data-acao="nova-sessao">Nova sessão</button></aside></div>`;
+  ${its.length && (!s.agenda || s.agenda.fase === 'erro') ? `<button class="go" data-acao="agenda" style="margin-bottom:8px">Atualizar a Agenda</button><p class="hd">Mostra a prévia antes de gravar.</p>` : ''}
+  <button class="${its.length && !s.agenda ? 'ghost' : 'go'}" data-acao="nova-sessao">Nova sessão</button></aside></div>`;
 }
 
 function vInicioTab() {
@@ -1378,6 +1493,9 @@ document.addEventListener('click', async ev => {
     case 'prox-sub': s.voltar = []; return rodadaAula(s, 'AULA');
     case 'reexplicar': return aulaExplicar(s, true);
     case 'fechar': return fechar(s);
+    case 'agenda': if (s.agenda?.fase !== 'gerando') return agendaPropor(s); return;
+    case 'agenda-gravar': return agendaGravar(s);
+    case 'agenda-descartar': delete s.agenda; save(); return render();
     case 'nova-sessao': S.sess = null; delete S.info[S.tab]; if (S.tab === 'revisao') delete S.info.simulado; INDICE = null; LOGS = null; save(); return carregar();
     case 'retentar': return finalizar(s);
     case 'semgrifo': rod.semGrifos = true; return finalizar(s);
@@ -1439,6 +1557,7 @@ function portao(html) { tabs(); app.innerHTML = `<div class="gate">${html}</div>
   if (st === 'granted' && HOME) {
     for (const [k, s] of Object.entries(S.sessoes)) {
       if (!s) continue;
+      if (s.agenda?.fase === 'gerando') s.agenda = { fase: 'erro', erro: 'O app fechou enquanto preparava a prévia da Agenda. Gere de novo.' };
       if (s.fase === 'preparando' || s.fase === 'corrigindo') s.fase = s.atual ? (s.atual.itens[0]?.corr ? 'falhou' : 'rodada') : (s.ultima ? 'correcao' : s.explicacao ? 'explicado' : null);
       if (s.fase === 'explicando') s.fase = 'explicado';
       if (s.fase === 'falhou') s.erro = 'O app fechou no meio da gravação. Tente de novo: lote repetido é pulado pelo registrador.';
