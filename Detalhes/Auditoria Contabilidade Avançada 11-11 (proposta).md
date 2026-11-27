@@ -162,3 +162,12 @@ Os 28 com "manter (confere)" batem com a fonte. Lembrete do método: semelhança
 4. **Seção 5**: SV 41 no Tributário; rótulo dos 10 callouts de Português.
 
 Nada foi gravado em `MATERIAS/`. Nada foi commitado.
+
+## Reauditoria de Língua Portuguesa sem o HTML (27/11)
+
+A comparação de antes contava o HTML dos grifos como texto. Foi refeita sem ele nos 11 callouts de `P1 - Língua Portuguesa`: o literal que ficou ("As funções do SE") e os 10 renomeados para "Resumo da aula", para ver se algum deles devia voltar a ser literal.
+
+- **"As funções do SE"** (LDI Correlação Verbal e Vozes Verbais, p. 20): **100**. Continua literal.
+- **Os 10 "Resumo da aula"**: o pior trecho fica entre 0 e 88 contra as aulas 2 (Ortografia e Acentuação), 5 (Pronomes) e 7 (Correlação Verbal e Vozes Verbais). Nenhum passou de 90 em todos os trechos. O que derruba a nota é sempre o mesmo: a aula cortada e emendada, com os exemplos e os comentários do professor tirados. Nada de grifo. O rótulo "Resumo da aula" está certo.
+- **Conferência à mão** dos trechos mais baixos: as regras batem com as aulas. Os casos olhados foram porque × por que × por quê × porquê, onde × aonde, a × há, oxítonas e paroxítonas, hiato (exceções do NH e do ditongo decrescente; "creem", "voo"), hífen nos prefixos (iguais se repelem, "co-", dobra do S e do R), acentos diferenciais (pôde, pôr, têm/vêm), "se deverão exibir", pronome relativo com preposição, ênclise com corte do S ("alistamo-nos"), correlação "se estudasse, passaria" e "caso estude, passará", e os verbos que não aceitam passiva. Neste último, a nota resume a lista da aula (levar, ganhar, receber, tomar, aguentar, sofrer, pesar, ter de posse, haver impessoal) como "posse (ter), existência (haver) ou semântica passiva (levar, sofrer)": a substância é a mesma.
+- **Nada a corrigir.** A nota não foi tocada nesta reauditoria.
