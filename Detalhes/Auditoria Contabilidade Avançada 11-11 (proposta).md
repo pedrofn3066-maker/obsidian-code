@@ -208,3 +208,21 @@ Cada trecho abaixo de 90 foi alinhado com a fonte do cofre e conferido à mão.
 - **Res. CGSN 140, art. 22, § 3º** (linha 4528): trocar pelo texto da `Resolucao_CGSN_1col.docx_588c13.md`, extraído por script, com aviso.
 - **LEF, art. 14** (linha 7298): repor "de que trata o artigo 7º, inciso IV" pelo `L6830.md`.
 - Os outros 10 não precisam de mudança.
+
+## Reauditoria da LTE do RS sem o HTML (27/11)
+
+Em `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md`, os commits de 11/11 (`1384de6` e `b39a027`) **não reescreveram texto nenhum**. Pelo diff, eles fizeram duas coisas:
+- puseram **grifos vermelhos** (`<mark style="background:rgba(255,0,0,0.25)">`) em trechos que já existiam: CF, art. 155, § 2º, VI; Lei 13.036/08, art. 3º (no resumo e no literal); LC 87/96, art. 32-A, § 1º (citado numa Ponte); 2 bullets de jurisprudência (ADI 6.152 e isenção de veículos para PcD); Lei 6.537/73, art. 13 (no resumo e no literal);
+- embutiram o mapa mental da Lei 13.036/08.
+
+Sem o HTML, os trechos mexidos em 11/11 dão:
+
+| Callout | Trecho de 11/11 | Nota |
+| --- | --- | --- |
+| CF/88, art. 155, § 2º (Planalto) | inciso VI | 100 |
+| Lei 13.036/08, arts. 1º a 6º | art. 3º | 100 (callout inteiro 100) |
+| Lei 6.537/73, arts. 13 a 15 | art. 13 | 100 |
+| Ponte do art. 32-A (LC 87/96, § 1º, I e II) | § 1º | 92 contra a aula 15; 88 contra o `LC87_Kandir_2col` (texto em 2 colunas) |
+
+- **Nada a corrigir.** O único defeito é estético: na linha da ADI 6.152, ficou um grifo dentro de outro (`<mark style=…><mark>convênio</mark></mark>`). A nota não foi tocada nesta reauditoria.
+- **Fora do escopo:** a nota tem **139** callouts "Texto literal", e **95** têm algum trecho abaixo de 90 (905 de 4.389 trechos). Em **61** deles o script não acha nenhuma sequência de 4 palavras no corpus, o que indica fonte fora do `.vault-meta/pdf-md/` ou extraída num formato que não casa (RICMS, decretos, IN RE), e não paráfrase. Nenhuma auditoria cobriu essa nota até hoje.

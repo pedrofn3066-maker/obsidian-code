@@ -135,10 +135,10 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 
 | Alínea | Não incide sobre |
 | --- | --- |
-| a | Operações que destinem ao exterior **produtos industrializados, "excluídos ou semi-elaborados"** (expressão do texto) |
+| a | Operações que destinem ao exterior **produtos industrializados, "excluídos os semielaborados"** (expressão do texto: os semielaborados **não** entram na não incidência) |
 | b | Operações que destinem **a outros Estados** petróleo, inclusive lubrificantes, combustíveis líquidos e gasosos dele derivados, e **energia elétrica** |
 | c | **Ouro**, nas hipóteses do art. 153, § 5º, da CF |
-| d | Operações realizadas por **microempresas ou microprodutores rurais**, assim definidos em lei, e **serviços de radiodifusão** |
+| d | Operações realizadas por **microempresas e microprodutores rurais**, assim definidos em lei, e **serviços de radiodifusão** |
 | e | Fornecimento de **materiais de origem mineral em estado bruto** destinados a **obras públicas realizadas pelo Estado** |
 
 > [!quote]- Texto literal: art. 145, §§ 3º a 7º (CE, p. 18-19)
@@ -168,15 +168,16 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 >
 > II - não incidirá:
 >
-> a) sobre operações que destinem ao exterior produtos industrializados, excluídos ou semi-elaborados;
+> a) sobre operações que destinem ao exterior produtos industrializados, excluídos os semielaborados;
 >
 > b) sobre operações que destinem a outros Estados petróleo, inclusive lubrificantes, combustíveis líquidos e gasosos dele derivados, e energia elétrica;
 >
 > c) sobre o ouro, nas hipóteses definidas no art. 153, § 5º, da Constituição Federal;
 >
-> d) sobre operações realizadas por microempresas ou microprodutores rurais, assim definidos em lei, e sobre serviços de radiodifusão;
+> d) sobre operações realizadas por microempresas e microprodutores rurais, assim definidos em lei, e sobre serviços de radiodifusão;
 >
 > e) sobre o fornecimento de materiais de origem mineral em estado bruto destinados a obras públicas realizadas pelo Estado;
+> ⚠️ Corrigido na auditoria de 27/11: na alínea "a" estava "excluídos ou semi-elaborados" (o texto é "excluídos os semielaborados": os semielaborados ficam fora da não incidência) e na "d", "microempresas ou microprodutores" (o texto é "e"). Texto extraído do PDF da CE-RS (inbox/).
 >
 > III - não compreenderá, em sua base de cálculo, o montante do imposto sobre produtos industrializados quando a operação, realizada entre contribuintes e relativa a produto destinado à industrialização ou à comercialização, configure fato gerador dos dois impostos.
 
@@ -234,7 +235,8 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 >
 > § 1º O disposto no "caput" não se aplica às leis que alteram normas para a apuração dos índices de participação dos municípios na arrecadação de impostos estaduais, que produzirão efeitos a razão de 1/5 (um quinto) das alterações instituídas, a cada ano, durante cinco anos, a partir de 1º de janeiro do ano subseqüente ao da aprovação da respectiva lei. (Parágrafo incluído pela Emenda Constitucional nº 21, de 11 de dezembro de 1997)
 >
-> § 2º O disposto no parágrafo anterior não se aplica às leis que tratem de criação, incorporação, fusão, desmembramento, anexação e extinção de municípios. (Parágrafo incluído pela Emenda Constitucional nº 21, de 11 de dezembro de 1997)
+> § 2º O disposto no parágrafo anterior não se aplica às leis que tratam de criação, incorporação, fusão, desmembramento, anexação e extinção de municípios. (Parágrafo incluído pela Emenda Constitucional nº 21, de 11 de dezembro de 1997)
+> ⚠️ Corrigido na auditoria de 27/11: "tratem" → "tratam", pelo PDF da CE-RS (inbox/).
 
 > [!info]- Ponte
 > - [[#- Obrigação principal: isenção]]: o art. 28 da Lei 8.820 (convênios submetidos à Assembleia, que publica o Decreto Legislativo em 10 dias) e o art. 58 (guerra fiscal, "no rito do art. 62 da Constituição do Estado") aplicam o art. 141 e o art. 62 acima. ⚠️ Não misturar os prazos: a Constituição dá **30 dias** para apreciar convênios (art. 53, XXIV) e para a urgência do Governador (art. 62); o art. 28 da Lei 8.820 fala em **10 dias** para o Decreto Legislativo.
@@ -382,6 +384,7 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 > I - 2/3 (dois terços) das unidades federadas; e (Incluído pela Lei Complementar nº 227, de 2026)
 >
 > II - 1/3 (um terço) das unidades federadas integrantes de cada 1 (uma) das 5 (cinco) regiões do País. (Incluído pela Lei Complementar nº 227, de 2026)
+> ⚠️ Auditoria de 27/11: o caput e o inciso III conferem com a redação original (PDF do MME na inbox/). Os incisos I e II ("e suas correntes") e os §§ 1º a 3º têm a redação da LC 227/2026, que não está no cofre: sem conferência literal.
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q9 (gab. D · preliminar)
 > **Como cobrou:** conta de quórum — 18 votos favoráveis em 27 UFs, mas só 1 dos 7 Estados do Norte; a certa diz que, com mais três votos do Norte, o convênio teria sido aprovado (1/3 de 7 pede 3). A (A) exigia unanimidade, que a lei não pede.
@@ -5778,7 +5781,7 @@ A regra geral do art. 12 I é a **saída** da mercadoria; para a ST (p/ frente o
 
 **Jurisprudência (Resumo VINTEUM D. Tributário)**
 - É inconstitucional norma estadual que concede benefício de ICMS em operações com **produtos originados do próprio território**, por violar o art. 152 da CF (proíbe discriminação por procedência ou destino) (STF, Plenário, ADI 5.363/MG, 12/9/2023, Info 1107). — *Resumo Jurisp. Trib., p. 32*
-- A **redução de alíquota** do ICMS exige comprovação do <mark style="background:rgba(255,0,0,0.25)">impacto financeiro e orçamentário</mark>, <mark style="background:rgba(255,0,0,0.25)"><mark>convênio</mark></mark> entre os estados e o DF e demonstração da <mark style="background:rgba(255,0,0,0.25)">essencialidade</mark> dos bens e serviços (STF, Plenário, ADI 6.152/MA, 30/9/2022, Info 1070). — *Resumo Jurisp. Trib., p. 32*
+- A **redução de alíquota** do ICMS exige comprovação do <mark style="background:rgba(255,0,0,0.25)">impacto financeiro e orçamentário</mark>, <mark style="background:rgba(255,0,0,0.25)">convênio</mark> entre os estados e o DF e demonstração da <mark style="background:rgba(255,0,0,0.25)">essencialidade</mark> dos bens e serviços (STF, Plenário, ADI 6.152/MA, 30/9/2022, Info 1070). — *Resumo Jurisp. Trib., p. 32*
 - É constitucional lei estadual ou distrital que, com amparo em **convênio do CONFAZ**, conceda **remissão** de créditos de ICMS oriundos de benefícios fiscais anteriormente julgados inconstitucionais (STF, Plenário, RE 851.421/DF, 17/12/2021, Info 1042). — *Resumo Jurisp. Trib., p. 32*
 - É constitucional a **isenção de ICMS na aquisição de veículos por pessoas com deficiência**, desde que haja expressa autorização em convênio do CONFAZ, <mark style="background:rgba(255,0,0,0.25)">ainda que posterior à lei estadual originária</mark>, devidamente alterada por nova lei (STF, Plenário, ADI 3.495/ES, 16/08/2024, Info 1146). — *Resumo Jurisp. Trib., p. 31*
 
