@@ -850,7 +850,7 @@ const mkPasso = s => t => {
   const p = s.passos || (s.passos = []), key = t.split(/[(:]/)[0], last = p.at(-1);
   if (last && last.key === key) last.t = t;
   else { if (last) last.on = false; p.push({ t, key, on: true }); }
-  if (S.sess === s && ['preparando', 'corrigindo', 'explicando'].includes(s.fase) && !(s.fase === 'explicando' && s.explicacao)) render();
+  if (S.sess === s && ['preparando', 'corrigindo', 'explicando'].includes(s.fase) ) render();
 };
 async function preparar(s, fn) {
   delete s.erro; const volta = s.fase; s.fase = 'preparando'; s.passos = []; S.err = ''; s.t0 = Date.now(); render();
@@ -1221,7 +1221,7 @@ ${c.risco ? 'provas e erros (risco-heading.py):\n' + c.risco : ''}
 ${c.pontos ? 'pontos de caderno:\n' + c.pontos : ''}
 trecho lido (${c.path}, linhas ${c.sec?.ini}–${c.sec?.fim}):
 ${c.sec?.texto || '(heading não achado)'}`;
-    s.explicacao = await pedir(prompt, { tools: true, json: false, rotulo: 'Claude explicando', passo, s, onText: t => { s.explicacao = t; if (s.fase === 'explicando' && S.sess === s) render(); } });
+    s.explicacao = await pedir(prompt, { tools: true, json: false, rotulo: 'Claude explicando', passo, s });
     passo('Conferindo citações e números da explicação no cofre');
     let conf = await conferirExplicacao(s.explicacao, c.path, c.sec?.texto || '');
     if (conf.problemas.length) {
@@ -1506,7 +1506,8 @@ function vExplicacao() {
   return `<div class="grid"><section><h1>${esc(sub(s.link))}</h1><p class="hd">${esc(s.nota)}</p>
   ${pre ? `<div class="res ${pre.corr.resultado === 'certa' ? 'ok' : 'bad'}"><h4>Pré-teste: marcou ${esc(pre.resp.marcou)}, gabarito ${esc(pre.gab)}</h4><p class="hd">Não registrado: o lote seguinte cobre o mesmo conceito.</p></div>` : ''}
   ${s.conferencia && s.fase === 'explicado' ? (s.conferencia.problemas.length ? `<div class="res bad"><h4>Conferência: ${s.conferencia.problemas.length} trecho(s) sem lastro no cofre</h4><p class="hd">Confira estes pontos na nota antes de confiar neles${s.conferencia.corrigidos ? ` (${s.conferencia.corrigidos} já foram corrigidos)` : ''}.</p><ul class="list">${s.conferencia.problemas.map(p => `<li>${esc(p.motivo)}<div class="hd">${esc(p.trecho)}</div></li>`).join('')}</ul></div>` : `<p class="hd">Conferência: ${s.conferencia.verif} citação(ões) e número(s) batem com o cofre${s.conferencia.corrigidos ? `; ${s.conferencia.corrigidos} trecho(s) foram corrigidos antes de aparecer` : ''}.</p>`) : ''}
-  <article class="sheet expl md">${s.explicacao ? md(s.explicacao) : `<p class="hd">Claude preparando a explicação… há <span id="cron">0 s</span></p><ul class="steps">${(S.sess?.passos || []).map(p => `<li class="${p.on ? 'on' : 'ok'}">${esc(p.t)}</li>`).join('')}</ul>`}</article>
+  ${s.fase === 'explicado' && s.explicacao && !s.conferencia ? '<p class="hd warn">Explicação não conferida no cofre (o app fechou ou parou no meio da conferência): confira os números na nota ou peça "Não entendi" para gerar outra.</p>' : ''}
+  <article class="sheet expl md">${s.fase === 'explicado' && s.explicacao ? md(s.explicacao) : s.fase === 'explicado' ? '<p class="hd">A explicação não terminou (o app fechou ou parou no meio). Use "Não entendi: mais simples" para gerar de novo.</p>' : `<p class="hd">Claude preparando a explicação; ela só aparece depois de conferida no cofre… há <span id="cron">0 s</span></p><ul class="steps">${(S.sess?.passos || []).map(p => `<li class="${p.on ? 'on' : 'ok'}">${esc(p.t)}</li>`).join('')}</ul>`}</article>
   ${erroHtml()}
   ${s.fase === 'explicado' ? `<div class="row" style="margin-top:18px"><button class="go" data-acao="nova">Treinar: lote de 3 (recomendado)</button><button class="ghost" data-acao="reexplicar">Não entendi: mais simples</button><button class="ghost" data-acao="fechar">Fechar</button></div>` : '<button class="ghost" data-acao="parar" style="margin-top:14px">Parar</button>'}
   </section><aside class="panel tinted"><h2>Território</h2><ul class="list">${(s.territorio || []).map((t, k) => `<li>${k < s.terrIdx ? '✓ ' : ''}${esc(t.heading.replace(/^- /, ''))}<div class="hd">dom ${t.dom ?? '—'} · ${t.n ? t.n + ' no log' : 'nunca treinado'}</div></li>`).join('')}</ul></aside></div>`;
