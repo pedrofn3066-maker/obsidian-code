@@ -578,6 +578,53 @@ async function conferirLastros(itens, ctx) {
     it.lastroOk = lastroNoTexto(it.lastro, it.fonteTxt) || lastroNoTexto(it.lastro, secs);
   }));
 }
+/* ---------- viés da alternativa certa (tamanho e justificativa embutida) ---------- */
+// Medido em 27/11/2026 nos cadernos de erros: a certa era a mais longa em 44% dos itens (acaso: 20%).
+const JUSTIF = /(\be não\b|\bpois\b|\bporque\b|\bjá que\b|\buma vez que\b|\bvisto que\b|\binclusive\b)/i;
+function viesDoItem(it) {
+  if (it.estilo === 'drill' || !Array.isArray(it.alternativas) || it.alternativas.length !== 5) return '';
+  const txt = it.alternativas.map(a => String(a.texto ?? a ?? '').replace(/\*\*|==/g, '').trim());
+  const g = LETRAS.indexOf(it.gab); if (g < 0) return '';
+  const outros = txt.filter((_, k) => k !== g);
+  const maior = Math.max(...outros.map(t => t.length));
+  if (txt[g].length > maior * 1.15) return `a certa tem ${txt[g].length} caracteres; a maior errada, ${maior}`;
+  if (JUSTIF.test(txt[g]) && !outros.some(t => JUSTIF.test(t))) return `só a certa traz justificativa embutida ("${(JUSTIF.exec(txt[g]) || [''])[0]}")`;
+  return '';
+}
+const certaMaisLonga = it => { if (it.estilo === 'drill') return false; const L = it.alternativas.map(a => String(a.texto || '').length), g = LETRAS.indexOf(it.gab); return L[g] === Math.max(...L) && L.filter(x => x === L[g]).length === 1; };
+async function equilibrar(itens, passo, s) {
+  const alvo = itens.map((it, k) => ({ it, k, motivo: viesDoItem(it) })).filter(x => x.motivo);
+  if (!alvo.length) return { ajustados: 0, restantes: 0 };
+  passo(`Equilibrando as alternativas de ${alvo.length} item(ns)`);
+  const prompt = `Você revisa questões de múltipla escolha (estilo FCC, 5 alternativas) do app de estudos do Pedro (AFRE SEFAZ-RS). Português do Brasil.
+
+PROBLEMA: nestes itens a alternativa certa se denuncia pela forma: é bem mais longa que as outras ou é a única com justificativa embutida ("e não...", "pois...", "inclusive..."). Quem treina assim aprende a escolher a mais longa, o que na prova não funciona.
+
+REESCREVA as 5 alternativas de cada item para que a forma não entregue o gabarito:
+- a certa fica enxuta: o fato, sem explicar por que as outras erram e sem "e não X";
+- os distratores ganham o mesmo nível de detalhe e um tamanho parecido (todas entre ~80% e ~120% da mediana), cada um errado num ÚNICO eixo trocado (prazo, verbo, sujeito, exceção, número), plausível;
+- mantenha a ORDEM das letras e o gabarito: a alternativa da letra do gabarito continua a única certa, com o MESMO conteúdo de verdade; os distratores continuam falsos pelo lastro;
+- não invente fato novo: use só o que está no enunciado, nas alternativas e no lastro.
+
+Responda SÓ com JSON: {"itens":[{"k": 0, "alternativas": ["texto A","texto B","texto C","texto D","texto E"]}]}
+
+${alvo.map(({ it, k, motivo }) => `### k ${k} — ${motivo}
+enunciado: ${it.enunciado}
+${it.alternativas.map((a, j) => `(${LETRAS[j]}) ${a.texto}`).join('\n')}
+gabarito: ${it.gab} · lastro: ${it.lastro} · fonte: ${it.fonte}`).join('\n\n')}`;
+  let res = null;
+  try { res = await pedir(prompt, { rotulo: 'Claude equilibrando as alternativas', passo, s }); } catch (e) { if (e?.code === 'cancelled') throw e; }
+  let ajustados = 0;
+  for (const x of res?.itens || []) {
+    const it = itens[x.k | 0]; if (!it || !alvo.some(a => a.k === (x.k | 0))) continue;
+    const alts = Array.isArray(x.alternativas) ? x.alternativas.map(t => String(typeof t === 'object' ? t?.texto ?? '' : t ?? '').replace(/^\(?[A-E]\)\s*/, '').trim()) : [];
+    if (alts.length !== 5 || alts.some(t => t.length < 3)) continue;
+    const novo = { ...it, alternativas: it.alternativas.map((a, j) => ({ ...a, texto: alts[j] })) };
+    if (viesDoItem(novo)) continue;   // ainda viciado: fica o original, contado como restante
+    it.alternativasOrig = it.alternativas; it.alternativas = novo.alternativas; it.equilibrado = true; ajustados++;
+  }
+  return { ajustados, restantes: alvo.length - ajustados };
+}
 function intercalar(itens) {
   const fila = [...itens], out = [];
   while (fila.length) { const prev = out.at(-1)?.nota; let k = fila.findIndex(x => x.nota !== prev); if (k < 0) k = 0; out.push(fila.splice(k, 1)[0]); }
@@ -625,7 +672,7 @@ O app mostra as questões, recolhe as respostas (letra, confiança ! ou ? e come
 TAREFA: ${tarefa}${gs.length > 1 ? `\nEsta é a parte ${gi + 1} de ${gs.length} da bateria: monte ${n} item(ns), a cota de cada alvo abaixo.` : n ? `\nMonte ${n} item(ns), pela cota indicada nos alvos.` : ''}
 
 LASTRO: cada item só com fato que está no material abaixo (linhas numeradas) ou que você ler com as ferramentas (a fonte da lei costuma estar em .vault-meta/pdf-md; as questões dos cadernos em Questoes/Cadernos). "fonte" cita nota:linha. Sem linha que sustente, sem item: ponha o alvo em "fora" com o motivo. Nunca invente artigo, número, prazo ou exceção. "pontos[].heading" é o heading MAIS ESPECÍFICO onde o conceito está escrito, copiado exatamente como aparece no trecho (sem o "#" do markdown), no formato [[Nota#Heading]]. Questão leve de banco: reescreva (nunca copie o texto do TEC ou da prova) e preencha "questao" com a chave.
-GABARITO: distribua as letras certas (nunca 3 iguais seguidas); a certa não pode ser sempre a mais longa. O app ainda reembaralha.${ult?.seq ? `\nÚltima sequência de gabaritos: ${ult.seq}.` : ''}
+GABARITO: distribua as letras certas (nunca 3 iguais seguidas). FORMA: a certa NÃO pode se denunciar: alternativas de tamanho parecido (a certa nunca a mais longa de longe), mesmo nível de detalhe, e a certa sem justificativa embutida ("e não X", "pois", "inclusive") que os distratores não tenham. O app mede isso e reescreve o item que se denuncia. O app ainda reembaralha.${ult?.seq ? `\nÚltima sequência de gabaritos: ${ult.seq}.` : ''}
 ${TOOLS ? AVISO_FERRAMENTAS : ''}
 
 Responda SÓ com JSON neste formato:
@@ -642,10 +689,11 @@ ${blocoAlvos(g, ctx)}`;
   let itens = partes.flatMap(p => p.itens);
   if (!itens.length) throw new Error('O Claude não devolveu nenhum item válido. ' + partes.map(p => p.aviso).join(' '));
   if (itens.length > 3) itens = intercalar(itens);
+  const vies = await equilibrar(itens, passo, s);
   passo('Conferindo o lastro de cada item no cofre');
   await conferirLastros(itens, ctx);
   const emb = embaralhar(itens, ult?.seq || '');
-  return { tipo, app, itens: emb.itens.map((it, k) => ({ ...it, id: String(k + 1), resp: { marcou: '', conf: '', coment: '' } })), seq: emb.seq, fora: partes.flatMap(p => p.fora), aviso: partes.map(p => p.aviso).filter(Boolean).join(' · '), ctx, cur: 0, t0: Date.now() };
+  return { tipo, app, itens: emb.itens.map((it, k) => ({ ...it, id: String(k + 1), resp: { marcou: '', conf: '', coment: '' } })), seq: emb.seq, fora: partes.flatMap(p => p.fora), aviso: partes.map(p => p.aviso).filter(Boolean).join(' · '), ctx, cur: 0, t0: Date.now(), vies };
 }
 
 /* ---------- correção ---------- */
@@ -1351,6 +1399,9 @@ function vFim() {
   const fora = rods.flatMap(r => r.fora || []);
   const usadas = its.filter(i => i.questao).length;
   const alvo = falhas[0] ? titulo(falhas[0].pontos[0].heading) : '';
+  const comAlt = its.filter(i => i.estilo !== 'drill'), longa = comAlt.filter(certaMaisLonga).length;
+  const ajust = rods.reduce((n, r) => n + (r.vies?.ajustados || 0), 0), rest = rods.reduce((n, r) => n + (r.vies?.restantes || 0), 0);
+  const viesTxt = comAlt.length ? `<p class="hd">Forma das alternativas: a certa foi a mais longa em ${longa} de ${comAlt.length} (${Math.round(100 * longa / comAlt.length)}%; por acaso, ~20%).${ajust ? ` ${ajust} item(ns) tiveram as alternativas equilibradas antes de aparecer.` : ''}${rest ? ` <span class="warn">${rest} continuaram se denunciando pela forma.</span>` : ''}</p>` : '';
   const tempoSim = s.app === 'simulado' && rods.at(-1)?.t1 ? `<p class="hd">Tempo médio: ${Math.round((rods.at(-1).t1 - rods.at(-1).t0) / 1000 / rods.at(-1).itens.length)} s por item (prova: ~90 s).</p>` : '';
   let acao = fora.length ? `<b>/aula</b> nos pontos que ficaram fora: ${esc(fora.slice(0, 3).map(f => f.alvoLink ? titulo(f.alvoLink) : f.motivo).join('; '))}` : alvo ? `<b>/aula</b> em ${esc(alvo)}, o primeiro conceito que ainda falhou.` : 'Seguir o plano: nada falhou nesta sessão.';
   if (s.app === 'slot' && !falhas.length) { const prox = s.plano?.find(x => x.id > s.slot && x.itens.some(i => !i.feito && i.sec !== 'Ler')); if (prox) acao = `Próximo slot: <b>${esc(prox.id)} · ${esc(prox.rotulo)}</b>.`; }
@@ -1360,6 +1411,7 @@ function vFim() {
    <div class="big">${ok} de ${its.length}</div>${tempoSim}
    <div class="scroll"><table class="tb"><tr><th>Lote</th><th>Itens</th><th>Placar</th></tr>${rods.map(r => `<tr><td>${esc(r.lote)}</td><td class="r">${r.itens.length}</td><td class="r">${esc(r.placar)}</td></tr>`).join('')}</table></div>
    <div class="scroll"><table class="tb"><tr><th>${porTopico ? 'Tópico' : 'Matéria'}</th><th>Placar</th></tr>${Object.entries(porM).map(([m, [a, b]]) => `<tr><td>${esc(m)}</td><td class="r">${a} de ${b}</td></tr>`).join('')}</table></div>
+   ${viesTxt}
    ${ilus.length || chutes.length ? `<p class="hd">${ilus.length} ilusão(ões) de saber · ${chutes.length} chute(s) certo(s), que voltam em outro ângulo.</p>` : ''}
    <h2 style="margin-top:18px">Ainda falharam</h2>${falhas.length ? `<ul class="list">${falhas.map(i => `<li>${esc(i.pontos[0].heading)}<div class="hd">${esc(i.pontos[0].conceito)}</div></li>`).join('')}</ul>` : '<p class="hd">Nenhum.</p>'}
    ${s.app === 'aula' ? `<h2 style="margin-top:18px">Território</h2><ul class="list">${(s.territorio || []).map((t, k) => `<li>${k < s.terrIdx ? 'com item nesta sessão' : '<b>ainda não coberto</b>'} · ${esc(t.heading.replace(/^- /, ''))}</li>`).join('')}</ul>${s.calib ? `<h2 style="margin-top:18px">Calibração</h2><div class="relato">${esc(s.calib)}</div>` : ''}` : ''}
