@@ -257,3 +257,20 @@ Em `P1 - Auditoria.md`, **nenhum commit de 11/11 mexeu na nota**. O único toque
 | 307 | hipóteses de Czuber, King e amplitudes não constantes (aula 4, Moda) | 0 em todos os trechos | **não é literal.** É resumo com fórmulas. Confere em substância: as fórmulas de Czuber e King (em King, $f_{post}$ no numerador) e a troca das frequências pela densidade $d_i = f_i / h_i$ quando as amplitudes diferem, como a aula 4 faz nos exercícios ("a classe modal será dada pela classe com maior densidade de frequência"). |
 
 - **Aplicado em 27/11 (sem commit):** os 2 passaram de "Texto literal da fonte" a "Resumo da aula", como em Língua Portuguesa. O conteúdo não mudou.
+
+## CASP (27/11)
+
+Em `P2 - CASP.md`, **nenhum commit de 11/11 mexeu na nota** (não há commit dela entre 10 e 13/11). Mesmo assim, os **56** callouts "Texto literal" foram comparados sem o HTML e sem as anotações, cortados nos "(...)" e conferidos por substring. O corpus foi o `.vault-meta/pdf-md/` (MCASP 11ª ed., NBC TSP, aulas) mais o bizu do Guruja da `inbox/` e o `ERRO CASP`, que vários callouts citam.
+
+- **Primeira passada:** 15 callouts com trechos abaixo de 90. Na conferência, quase tudo eram tabelas que a nota transcreve de **imagem** (quadros do bizu e do MCASP), que o PDF do MCASP 11ª ed. traz em duas colunas embaralhadas, e notas editoriais ("Códigos conferidos no PDF a 150 dpi", "No bizu o último item aparece como 'ei.'").
+- **Conferido à mão contra o MCASP 11ª ed. (2025):**
+  - os grupos do PCASP (classes 1 a 8, inclusive 5.3/6.3 Restos a Pagar, 7.5/8.5 Consórcios Públicos e a ausência de 4.7, 4.8, 7.7 e 8.7);
+  - os 15 códigos das 4 equações de conferência (6.2.2.1.3.0x, 6.3.1.x, 6.3.2.x, 5.2.2.x, 6.2.2.x, 8.2.1.1.1);
+  - o quadro de restos a pagar ("Saldo a Pagar", "Liquidados", "Pagos": 94–96);
+  - a Reserva do RPPS (códigos 997 e 999);
+  - o quadro dos regimes (receita por arrecadação, despesa por empenho, art. 35 da Lei 4.320; VPA e VPD por competência).
+  Tudo bate.
+- **Diferenças menores, sem mudar regra:**
+  - nas equações, dois nomes de conta estão abreviados em relação ao MCASP 11ª ed.: "Crédito Empenhado Liquidado" (o MCASP diz "Crédito Empenhado Liquidado **a Pagar**") e "Disponibilidade por Destinação de Recursos" (o MCASP diz "… **a Utilizar**"). A nota transcreve o quadro do bizu, que não diz a edição;
+  - no "o que não é parte relacionada" (NBC TSP 22, linha 1649, 87 contra a aula 16), falta, sem "(...)", o trecho "apesar de eles restringirem a liberdade de ação da entidade ou participarem no processo de tomada de decisão" e a marca "(b)".
+- **Nada a corrigir** no que diz a regra. **Aplicado em 27/11 (sem commit):** os dois nomes de conta ganharam o complemento do MCASP 11ª ed. ("a Pagar" e "a Utilizar"), e o trecho da NBC TSP 22 foi trocado pela transcrição inteira da aula 16 (com o parêntese e as marcas a) e b)), com aviso. `checar-markdown` e `checar-pontes` OK.

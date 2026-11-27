@@ -1646,7 +1646,8 @@ Critério da hierarquia: não é a natureza do custo (fixo/variável), mas a cap
 ⚠️ **Departamentos são partes relacionadas** (controle comum), mas a divulgação de transações entre eles **é dispensada** quando consistentes com o relacionamento operacional normal e em termos normais.
 
 > [!quote]- Texto literal: o que não é parte relacionada (NBC TSP 22, via PDF 16 p.80)
-> Não são partes relacionadas: (i) entidades que proporcionam financiamento no exercício de seus negócios; e (ii) sindicatos, no curso normal de suas atividades com uma entidade, tendo em vista apenas essas negociações; e entidade cujo relacionamento é apenas de agente (intermediário).
+> Não são partes relacionadas: a) (i) entidades que proporcionam financiamento no exercício de seus negócios; e (ii) sindicatos; no curso normal de suas atividades com uma entidade, tendo em vista apenas essas negociações (apesar de eles restringirem a liberdade de ação da entidade ou participarem no processo de tomada de decisão); e b) entidade cujo relacionamento é apenas de agente (intermediário).
+> ⚠️ Corrigido na auditoria de 27/11: faltava, sem "(...)", o trecho entre parênteses ("apesar de eles restringirem…") e as marcas a) e b). Texto da transcrição da aula (PDF 16, p. 80), extraído por script.
 
 > [!tip]- Lupa: a palavra-chave da parte relacionada
 > **A ideia em uma frase:** é parte relacionada quem tem **controle, influência significativa, controle comum, coligada/controlada ou pessoal-chave** — qualquer descrição sem nenhuma dessas palavras é distrator.
@@ -2073,13 +2074,13 @@ O MCASP dispõe de quatro regras de integridade (lançamentos contábeis; pagame
 >
 > | Contas da Classe 2 (Passivo) marcadas com o atributo Financeiro (F) | Soma das contas abaixo |
 > | --- | --- |
-> | = | 6.2.2.1.3.02.00 Crédito Empenhado em Liquidação + 6.2.2.1.3.03.00 Crédito Empenhado Liquidado + 6.3.1.7.2.00.00 Restos a Pagar Não Processados em Liquidação – Inscrição no Exercício + 6.3.2.7.0.00.00 Restos a Pagar Processados – Inscrição no Exercício + 6.3.1.2.0.00.00 Restos a Pagar Não Processados em Liquidação + 6.3.1.3.0.00.00 Restos a Pagar Não Processados Liquidados a Pagar + 6.3.2.1.0.00.00 Restos a Pagar Processados a Pagar + contas da Classe 2 (Passivo) marcadas com o atributo Financeiro (F) que se refiram a depósitos de terceiros (independentes da execução orçamentária) |
+> | = | 6.2.2.1.3.02.00 Crédito Empenhado em Liquidação + 6.2.2.1.3.03.00 Crédito Empenhado Liquidado a Pagar + 6.3.1.7.2.00.00 Restos a Pagar Não Processados em Liquidação – Inscrição no Exercício + 6.3.2.7.0.00.00 Restos a Pagar Processados – Inscrição no Exercício + 6.3.1.2.0.00.00 Restos a Pagar Não Processados em Liquidação + 6.3.1.3.0.00.00 Restos a Pagar Não Processados Liquidados a Pagar + 6.3.2.1.0.00.00 Restos a Pagar Processados a Pagar + contas da Classe 2 (Passivo) marcadas com o atributo Financeiro (F) que se refiram a depósitos de terceiros (independentes da execução orçamentária) |
 >
 > **3. Conferência de saldos das contas de disponibilidade de recursos**
 >
 > | Contas | Resultado |
 > | --- | --- |
-> | Contas da Classe 1 (Ativo) marcadas com o atributo Financeiro (F) (-) contas da Classe 2 (Passivo) marcadas com o atributo Financeiro (F) (-) 6.2.2.1.3.01.00 Crédito Empenhado a Liquidar (-) 6.3.1.7.1.00.00 Restos a Pagar Não Processados a Liquidar – Inscrição no Exercício (-) 6.3.1.1.0.00.00 Restos a Pagar Não Processados a Liquidar | 8.2.1.1.1.00.00 Disponibilidade por Destinação de Recursos (DDR) |
+> | Contas da Classe 1 (Ativo) marcadas com o atributo Financeiro (F) (-) contas da Classe 2 (Passivo) marcadas com o atributo Financeiro (F) (-) 6.2.2.1.3.01.00 Crédito Empenhado a Liquidar (-) 6.3.1.7.1.00.00 Restos a Pagar Não Processados a Liquidar – Inscrição no Exercício (-) 6.3.1.1.0.00.00 Restos a Pagar Não Processados a Liquidar | 8.2.1.1.1.00.00 Disponibilidade por Destinação de Recursos a Utilizar (DDR) |
 >
 > **4. Conferência da fixação da despesa orçamentária**
 >
@@ -2088,6 +2089,7 @@ O MCASP dispõe de quatro regras de integridade (lançamentos contábeis; pagame
 > | 5.2.2.1.0.00.00 Dotação Orçamentária + 5.2.2.2.0.00.00 Movimentação de Créditos Recebidos | 6.2.2.1.0.00.00 Disponibilidades de Crédito + 6.2.2.2.0.00.00 Movimentação de Créditos Concedidos |
 >
 > Códigos conferidos no PDF a 150 dpi. Os quadros do bizu não dizem a edição do MCASP.
+> ⚠️ Corrigido na auditoria de 27/11: dois nomes de conta completados pelo MCASP 11ª ed. (2025): "Crédito Empenhado Liquidado **a Pagar**" (6.2.2.1.3.03.00) e "Disponibilidade por Destinação de Recursos **a Utilizar**" (8.2.1.1.1.00.00). O quadro do bizu trazia os nomes abreviados.
 
 > [!quote]- Texto literal: Regras 1, 2 e 4 (Bizu Guruja CASP.4701.128372, §1.6)
 > Regra 1: Lançamentos Contábeis. O registro contábil deve ser feito pelo método das partidas dobradas e os lançamentos devem debitar e creditar contas que apresentem a mesma natureza de informação. Assim, os lançamentos estarão fechados dentro das classes 1 a 4 ou das classes 5 e 6 ou das classes 7 e 8: a. Lançamentos de natureza patrimonial: apenas debitam e creditam contas das classes 1, 2, 3 e 4. b. Lançamentos de natureza orçamentária: apenas debitam e creditam contas das classes 5 e 6. c. Lançamentos de natureza de controle: apenas debitam e creditam contas das classes 7 e 8. Os totais lançados a débito e a crédito em contas de mesma natureza de informação devem apresentar valores iguais.
