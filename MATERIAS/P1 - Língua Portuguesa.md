@@ -87,15 +87,16 @@ Na frase desta alternativa, o pronome "**cujo**" indica uma relação de posse e
 
 **📌 Pronomes Demonstrativos e Coesão Textual**
 
-✅ **este(s), esta(s), isto:** apontam para algo que **ainda será mencionado** no texto (valor catafórico).
+✅ **este(s), esta(s), isto:** apontam para algo que **<mark style="background:rgba(255,0,0,0.25)">ainda será mencionado</mark>** no texto (valor catafórico).
 **Ex.:**  
 Esta é a principal meta do candidato: alcançar a aprovação.
 **Ex.:**  
 Isto precisa ficar claro: organização e constância fazem diferença nos estudos.
+↪ **Exceção:** no par **este × aquele**, o "este" **retoma** o termo mais próximo (uso anafórico). Ver o bloco do *aquele*, abaixo.
 
 ---
 
-✅ **esse(s), essa(s), isso:** <mark class="prova" style="background:rgba(0,170,170,0.28)">retomam **algo que já foi mencionado** anteriormente (valor anafórico)</mark>.
+✅ **esse(s), essa(s), isso:** <mark class="prova" style="background:rgba(0,170,170,0.28)">retomam **algo que já foi mencionado** anteriormente (<mark style="background:rgba(255,0,0,0.25)">valor anafórico</mark>)</mark>.
 **Ex.:**  
 O aluno revisou todo o conteúdo. Esse comportamento aumenta muito o desempenho.
 **Ex.:**  

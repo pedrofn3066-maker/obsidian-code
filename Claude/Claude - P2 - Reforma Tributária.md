@@ -30,6 +30,30 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Reforma Tributária#Fiscalização: omissão de receita e presunções (art. 335)]] — MATERIAS/P2 - Reforma Tributária.md:1836
 
+> [!question]- 27/11/2026 · P2 - Reforma Tributária · Combustíveis: incidência única e crédito vedado na distribuição e revenda (análise enxuta do lote P4 da /slot S3)
+> **Explicação do Tutor:**
+> No regime específico de ==combustíveis e lubrificantes== a incidência é ==única==. O ==crédito é vedado== quando a compra é para distribuição, comercialização ou revenda. A alíquota é ==uniforme== no território, não fixada por Estado. Se a alternativa fala em crédito integral na revenda ou em incidência em cada etapa, está errada.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ponto | Regra |
+> > | --- | --- |
+> > | Incidência | única, qualquer que seja a finalidade |
+> > | Alíquota | uniforme em todo o território |
+> > | Crédito na revenda | vedado |
+> > | Crédito por sujeito passivo | permitido |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Art. 156-A, § 6º: regimes específicos de tributação]] — MATERIAS/P2 - Reforma Tributária.md:287
+
+> [!question]- 27/11/2026 · P2 - Reforma Tributária · opção do adquirente se exerce só pelo recolhimento (análise enxuta do lote P4 da /slot S3)
+> **Explicação do Tutor:**
+> No art. 36 o adquirente do ==regime regular== pode pagar o IBS e a CBS quando o pagamento ao fornecedor não permite o split.
+> A opção se exerce ==exclusivamente== pelo ==recolhimento==, sem comunicação, requerimento ou indicação no documento.
+> O valor recolhido só paga débitos ainda não extintos das respectivas operações.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)]] — MATERIAS/P2 - Reforma Tributária.md:1559 e :1564
+
 ### 25/11
 
 > [!question]- 25/11/2026 · P2 - Reforma Tributária · o regime das cooperativas é optativo, não obrigatório (análise enxuta do lote P2 da /slot S3)

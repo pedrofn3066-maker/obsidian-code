@@ -1,17 +1,17 @@
 ---
 tipo: painel
-gerado: 27/11/2026 11:25
+gerado: 27/11/2026 12:51
 ---
 
 # Fila de revisão por tópico
 
 <div class="botoes-painel"><a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=filarevisao01">🔁 Regerar a fila</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=planodia01">📅 Plano do dia</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=s1ontem01">🧠 S1 - Revisão de ontem</a></div>
 
-Gerado por `python3 PY/revisao-fila.py` em 27/11/2026 11:25. **Não edite à mão**: a skill `/revisao` roda o script no começo e lê este painel. Cada linha é um heading ou um conceito, não a matéria inteira.
+Gerado por `python3 PY/revisao-fila.py` em 27/11/2026 12:51. **Não edite à mão**: a skill `/revisao` roda o script no começo e lê este painel. Cada linha é um heading ou um conceito, não a matéria inteira.
 
 Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda vencida, esquecimento pelo `dom`, com o remédio do `erro_tipo`) e a **fila da /aula** (`PY/aula-fila.py`: o que volta hoje, ilusão de saber, dominados que vencem). Só RS; Santos e Bahia ficam de fora.
 
-**Hoje (27/11/2026):** 17 ilusão(ões) de saber · 1 tópico(s) para reler · 6 para refazer · 52 por esquecimento · 465 conceito(s) voltam hoje · 85 dominado(s) vencem.
+**Hoje (27/11/2026):** 17 ilusão(ões) de saber · 1 tópico(s) para reler · 7 para refazer · 49 por esquecimento · 462 conceito(s) voltam hoje · 84 dominado(s) vencem.
 
 ## 🎯 Ilusão de saber (errou com certeza) — vão primeiro
 
@@ -48,6 +48,7 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 | [[P2 - Legislação Tributária Estadual (RS)#- ICMS]] | errou em 27/11 (33%) · correção já escrita em 27/11 — refaça questões do tópico | 15.5% | 0 |
 | [[P2 - CASP#- Balanço Orçamentário]] | errou em 27/11 (50%) · correção já escrita em 27/11 — refaça questões do tópico | 6.3% | 1 |
 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | errou em 27/11 (67%) · correção já escrita em 27/11 — refaça questões do tópico | 8.8% | 0 |
+| [[P2 - Direito Tributário#Impostos Federais, Estaduais, Municipais]] | errou em 27/11 (67%) · correção já escrita em 27/11 — refaça questões do tópico | 5.8% | 4 |
 | [[P1 - Auditoria#- Auditoria Fiscal;]] | errou em 27/11 (67%) · correção já escrita em 27/11 — refaça questões do tópico | 4.3% | 0 |
 | [[P1 - Direito Empresarial#Âmbito e competência]] | errou em 17/11 (50%) · correção já escrita em 17/11 — refaça questões do tópico | 1.4% | — |
 | [[P1 - Direito Empresarial#Sociedades (Código Civil, arts. 981 a 1.122)]] | errou em 17/11 (67%) · correção já escrita em 17/11 — refaça questões do tópico | 1.4% | — |
@@ -57,7 +58,6 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 | Tópico | Por quê | Peso | dom |
 | --- | --- | --- | --- |
 | [[P1 - Direito Constitucional#- Poder Judiciário (arts. 92 a 126);]] | último contato 09/11 (18 dias) · intervalo de 7d para dom 0 | 6.5% | 0 |
-| [[P1 - Língua Portuguesa#Coesão, coerência]] | último contato 12/11 (15 dias) · intervalo de 7d para dom 0 | 5.8% | 0 |
 | [[P1 - Direito Constitucional#- Controle de Constitucionalidade;]] | último contato 09/11 (18 dias) · intervalo de 7d para dom 2 | 9.2% | 2 |
 | [[P2 - Tecnologia da Informação#ITIL 4]] | último contato 15/11 (12 dias) · intervalo de 7d para dom 2 | 10.2% | 2 |
 | [[P2 - Fluência de Dados CD#Aprendizado de máquina: tipos de aprendizado e tipos de problema]] | último contato 20/11 (7 dias) · intervalo de 7d para dom 0 | 9.9% | 0 |
@@ -81,7 +81,8 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 | [[P1 - Administração Geral#- Processo de planejamento]] | último contato 20/11 (7 dias) · intervalo de 7d para dom — | 3.3% | — |
 | [[P1 - Administração Geral#- Indicadores de desempenho]] | último contato 20/11 (7 dias) · intervalo de 7d para dom — | 3.3% | — |
 | [[P1 - Macro Economia#- Balanço de Pagamentos;]] | revisão agendada vencida desde 24/08 | 4.1% | 1 |
-| _(+27 tópico(s); rode com `--max N`)_ | | | |
+| [[P1 - Direito Constitucional#Jurisprudência: Legislativo e processo legislativo]] | último contato 09/11 (18 dias) · intervalo de 15d para dom 3 | 6.4% | 3 |
+| _(+24 tópico(s); rode com `--max N`)_ | | | |
 
 ## 4. Conceitos que voltam hoje (log da /aula)
 
@@ -241,7 +242,7 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 - adquirente de agropecuário in natura com suspensão responde pelo tributo se não exportar em 180 dias — ❌ 13/10 (drill) → ✅ 01/11 (FCC, caso prático) · ângulo sugerido: **definição**
 - exportadora comercial: patrimônio líquido igual ou superior ao maior entre R$ 1 milhão e o valor dos tributos suspensos — ✅ 13/10 (drill) → ❌ 01/11 (FCC, caso prático) → ✅ 01/11 (FCC, comparação) → ✅ 15/11 (FCC, caso prático) · ângulo sugerido: **definição**
 
-_(+250 heading(s); rode com `--max N`)_
+_(+249 heading(s); rode com `--max N`)_
 
 ## 5. Dominados que vencem hoje (manutenção, no máximo 1 item em cada 5)
 

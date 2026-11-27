@@ -48,7 +48,7 @@ tags:
 
 ### 27/11
 
-> [!calendar]- 📅 27/11/2026 (1 dúvida · clique para expandir)
+> [!calendar]- 📅 27/11/2026 (3 dúvidas · clique para expandir)
 > > [!question]- 27/11 11:58 · Reforma Tributária · Treino de Omissão de receita: momento do fato gerador não identificável pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — Ordem: período de apuração, exercício, período fiscalizado
 > > Segundo a LC nº 214/2025, quando não for possível identificar o momento do fato gerador, presume-se que ele ocorreu no último dia, observada a ordem de preferência: assinale a alternativa **correta**.
 > >
@@ -72,6 +72,68 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Reforma Tributária#Fiscalização: omissão de receita e presunções (art. 335)]]
 > > > **Fonte:** MATERIAS/P2 - Reforma Tributária.md:1836
+>
+> > [!question]- 27/11 12:49 · Reforma Tributária · Treino de Art. 156-A, § 6º: regime específico de combustíveis e lubrificantes pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — Combustíveis: incidência única e crédito vedado na distribuição e revenda
+> > Quanto ao regime específico de tributação de combustíveis e lubrificantes no IBS, previsto na Constituição Federal, assinale a **correta**.
+> >
+> > (A) <mark style="background:#affad1">É vedada a apropriação de créditos nas aquisições destinadas a distribuição, comercialização ou revenda.</mark>
+> > (B) O imposto incide em cada etapa da cadeia, conforme a finalidade do produto.
+> > (C) As alíquotas são ad valorem e fixadas livremente por cada Estado em sua legislação.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">É assegurado crédito integral nas aquisições destinadas a distribuição, comercialização ou revenda.</mark>
+> > (E) O regime se aplica apenas aos produtos destinados ao consumo final, excluídos os lubrificantes.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > No regime específico de ==combustíveis e lubrificantes== a incidência é ==única==, qualquer que seja a finalidade do produto.
+> > > A alíquota é uniforme em todo o território, específica por unidade de medida e diferenciada por produto.
+> > > É ==vedada== a apropriação de crédito nas aquisições destinadas a distribuição, comercialização ou revenda. O crédito só existe nas aquisições feitas por sujeito passivo do imposto.
+> > > A D (crédito integral na revenda) inverte a regra e por isso erra.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Ponto | Regra |
+> > > | --- | --- |
+> > > | Incidência | única, qualquer que seja a finalidade |
+> > > | Alíquota | uniforme em todo o território |
+> > > | Crédito na revenda | vedado |
+> > > | Crédito por sujeito passivo | permitido |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca inverte a regra do crédito (vedado → integral) ou troca incidência única por incidência em cada etapa.
+> >
+> > > [!tip] 💡 Macete
+> > > Combustível: cobra uma vez só, então não há crédito para quem revende.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Art. 156-A, § 6º: regimes específicos de tributação]]
+> > > **Fonte:** MATERIAS/P2 - Reforma Tributária.md:287
+>
+> > [!question]- 27/11 12:49 · Reforma Tributária · Treino de Recolhimento pelo adquirente (art. 36 LC 214/2025) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — opção do adquirente se exerce só pelo recolhimento
+> > Segundo a LC 214/2025, a opção do adquirente de pagar o IBS e a CBS da operação se exerce, de acordo com a alternativa **correta**:
+> >
+> > (A) mediante comunicação prévia ao fornecedor, feita antes da emissão do documento fiscal da operação.
+> > (B) mediante declaração anual, com efeitos para todas as operações do período seguinte.
+> > (C) mediante requerimento ao Comitê Gestor, deferido caso a caso após análise da operação.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">pela indicação da opção no documento fiscal emitido pelo fornecedor ao adquirente.</mark>
+> > (E) <mark style="background:#affad1">exclusivamente mediante o recolhimento do IBS e da CBS incidentes sobre a operação.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O adquirente que usa um instrumento de pagamento sem split não precisa pedir autorização nem avisar ninguém. Ele ==exerce a opção pagando== o IBS e a CBS da operação: o ato de recolher é a própria opção (art. 36, §1º). Por isso a D erra: criar formalidade no documento fiscal não está na lei. As outras (comunicação prévia, declaração anual, requerimento ao Comitê Gestor) também são formalidades inventadas.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca troca o ==meio== de exercer a opção por formalidades que parecem razoáveis (comunicar, declarar, requerer).
+> >
+> > > [!tip] 💡 Macete
+> > > Opção do adquirente = pagou, optou. Sem papel antes.
+> >
+> > > [!quote]- 📜 Texto literal — art. 36, §1º, LC 214/2025
+> > > a opção será exercida exclusivamente mediante o recolhimento do IBS e da CBS incidentes sobre a operação
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)]]
+> > > **Fonte:** MATERIAS/P2 - Reforma Tributária.md:1559 e :1564
 
 ### 25/11
 

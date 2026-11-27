@@ -21,6 +21,40 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 27/11
+
+> [!calendar]- 📅 27/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 27/11 14:25 · Português · Treino de Pronomes demonstrativos e coesão pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — este/esta/isto catafóricos; esse/essa/isso anafóricos
+> > Sobre o valor coesivo dos pronomes demonstrativos, assinale a **correta**.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Este, esta e isto retomam algo já mencionado, com valor anafórico.</mark>
+> > (B) Este e esta, numa enumeração, retomam sempre o termo mais distante.
+> > (C) Esse, essa e isso apontam para algo ainda por mencionar, com valor catafórico.
+> > (D) Aquele, aquela e aquilo normalmente retomam o termo mais próximo no texto.
+> > (E) <mark style="background:#affad1">Esse, essa e isso retomam algo já mencionado, com valor anafórico.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Os demonstrativos têm função de coesão. ==Esse, essa, isso== retomam algo já mencionado (anáfora). ==Este, esta, isto== apontam para algo que ainda será mencionado (catáfora).
+> > > A alternativa A atribui valor anafórico a este/esta/isto, e isso é a troca que a banca faz. A certa é a E.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Pronome | Valor | Aponta para |
+> > > | --- | --- | --- |
+> > > | este, esta, isto | catafórico | o que vem depois |
+> > > | esse, essa, isso | anafórico | o que já foi dito |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca troca anáfora por catáfora entre este e esse.
+> >
+> > > [!tip] 💡 Macete
+> > > ESSE = já passou (retoma). ESTE = está por vir (anuncia).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Língua Portuguesa#Coesão, coerência]]
+> > > **Fonte:** MATERIAS/P1 - Língua Portuguesa.md:90
+
 ### 08/10
 
 > [!calendar]- 📅 08/10/2026 (5 dúvidas · clique para expandir)

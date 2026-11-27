@@ -17,9 +17,10 @@ assuntos:
   - "Conselho Superior do CGIBS: deliberações e competências (arts. 10 e 11)"
   - "Imposto Seletivo: tabaco em folhas tratadas (regime específico)"
   - "Fiscalização: omissão de receita e presunções (art. 335)"
+  - "Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)"
 slot:
-total: 19
-acertos: 18
+total: 36
+acertos: 33
 tempo_min:
 erro_tipo:
 banca: FCC
@@ -30,6 +31,8 @@ obs: "Gerado de Questoes/Aula/2026-11-27.md pela /aula. Itens inéditos curtos, 
 
 ## Erros a revisar
 
-- Fiscalização: omissão de receita e presunções (art. 335) — 2/3
+- Art. 156-A, § 6º: regimes específicos de tributação — 3/4
+- Fiscalização: omissão de receita e presunções (art. 335) — 3/4
+- Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37) — 4/5
 
 Log completo: [[2026-11-27]] (`Questoes/Aula/`).

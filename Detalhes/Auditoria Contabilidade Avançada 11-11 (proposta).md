@@ -226,3 +226,7 @@ Sem o HTML, os trechos mexidos em 11/11 dão:
 
 - **Nada a corrigir.** O único defeito é estético: na linha da ADI 6.152, ficou um grifo dentro de outro (`<mark style=…><mark>convênio</mark></mark>`). A nota não foi tocada nesta reauditoria.
 - **Fora do escopo:** a nota tem **139** callouts "Texto literal", e **95** têm algum trecho abaixo de 90 (905 de 4.389 trechos). Em **61** deles o script não acha nenhuma sequência de 4 palavras no corpus, o que indica fonte fora do `.vault-meta/pdf-md/` ou extraída num formato que não casa (RICMS, decretos, IN RE), e não paráfrase. Nenhuma auditoria cobriu essa nota até hoje.
+
+## Contabilidade Geral (27/11)
+
+`P1 - Contabilidade Geral.md` **não tem nada a reauditar**. Nenhum commit de 11/11 (`1384de6`, `b39a027`) mexeu nela: a última alteração é de 09/11 (`0463a40`). A nota tem 493 linhas e **nenhum** callout "Texto literal". Os 15 callouts dela são 12 "Prova anterior", 1 aviso de fronteira da captura, 1 "Como preencher" e 1 aviso de que a nota é a superfície da Prova I.

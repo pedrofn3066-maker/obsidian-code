@@ -495,9 +495,9 @@ function falha(e) {
   return (e && m[e.code]) || (e && (e.message || e.code)) || String(e);
 }
 const AVISO_FERRAMENTAS = 'FERRAMENTAS (ler_linhas, buscar): use só quando o material abaixo não bastar; faça todas as leituras de que precisa de uma vez, com chamadas em paralelo, e no máximo 2 rodadas de ferramentas.';
-async function pedir(prompt, { tools = false, json = true, rotulo = 'Claude', passo, onText, s = null } = {}) {
+async function pedir(prompt, { tools = false, json = true, rotulo = 'Claude', passo, onText, s = null, tier = null } = {}) {
   const ctl = new AbortController(); ctl.s = s; CTLS.push(ctl);
-  const opt = { signal: ctl.signal, modelTier: S.cfg.tier, onText: ({ text }) => { passo?.(`${rotulo}: escrevendo (${text.length.toLocaleString('pt-BR')} caracteres)`); onText?.(text); } };
+  const opt = { signal: ctl.signal, modelTier: tier || S.cfg.tier, onText: ({ text }) => { passo?.(`${rotulo}: escrevendo (${text.length.toLocaleString('pt-BR')} caracteres)`); onText?.(text); } };
   if (tools && TOOLS) opt.tools = TOOLS_DEF(passo); else opt.cache = false;
   try { return json ? await SAMPLE.json(prompt, opt) : (await SAMPLE(prompt, opt)).text; } finally { CTLS = CTLS.filter(c => c !== ctl); }
 }
@@ -507,6 +507,12 @@ async function emParalelo(tarefas, lim = 3) {
   return res;
 }
 
+const PROFUNDIDADE = `PROFUNDIDADE (vale acima de qualquer regra de "questão leve" ou de corte): o Pedro quer questões desenvolvidas como as da prova da FCC, não perguntas de flashcard.
+- Enunciado com o comando completo e, no intermediário e no avançado, uma situação concreta (contribuinte, operação, servidor, ato, datas) de 2 a 5 linhas; o iniciante pode ser mais curto, mas nunca uma pergunta de uma linha sobre um nome ou uma definição solta.
+- Alternativas: frases completas de 1 a 3 linhas, todas plausíveis, cada distrator trocando um eixo (prazo, competência, exceção, verbo, sujeito, base de cálculo). Use também o formato de itens I, II, III com "está correto o que se afirma em" quando o trecho der.
+- Mistura da bateria: no máximo metade iniciante; pelo menos 1 em 3 intermediário ou avançado; de 10 itens para cima, pelo menos 2 avançados (caso que combina dois pontos ou caso adaptado de caderno ou prova). "Sem histórico = iniciante" vale só para heading que nunca foi treinado; conceito que já aparece na fila ou no log sobe pela tabela de níveis.
+- Ângulo: no máximo 1 em 3 de definição; prefira caso prático, exceção e comparação.
+- Questão leve de caderno ou prova: reescreva cortando só o que não decide o gabarito, mas mantenha a situação do caso e as alternativas completas.`;
 const SCHEMA_RODADA = `{
  "itens": [{
   "alvo": 1,
@@ -709,7 +715,7 @@ O app mostra as questões, recolhe as respostas (letra, confiança ! ou ? e come
 TAREFA: ${tarefa}${gs.length > 1 ? `\nEsta é a parte ${gi + 1} de ${gs.length} da bateria: monte ${n} item(ns), a cota de cada alvo abaixo.` : n ? `\nMonte ${n} item(ns), pela cota indicada nos alvos.` : ''}
 
 LASTRO: cada item só com fato que está no material abaixo (linhas numeradas) ou que você ler com as ferramentas (a fonte da lei costuma estar em .vault-meta/pdf-md; as questões dos cadernos em Questoes/Cadernos). "fonte" cita nota:linha. Sem linha que sustente, sem item: ponha o alvo em "fora" com o motivo. Nunca invente artigo, número, prazo ou exceção. "pontos[].heading" é o heading MAIS ESPECÍFICO onde o conceito está escrito, copiado exatamente como aparece no trecho (sem o "#" do markdown), no formato [[Nota#Heading]]. Questão leve de banco: reescreva (nunca copie o texto do TEC ou da prova) e preencha "questao" com a chave.
-GABARITO: distribua as letras certas (nunca 3 iguais seguidas). FORMA: a certa NÃO pode se denunciar: alternativas de tamanho parecido (a certa nunca a mais longa de longe), mesmo nível de detalhe, e a certa sem justificativa embutida ("e não X", "pois", "inclusive") que os distratores não tenham. O app mede isso e reescreve o item que se denuncia. O app ainda reembaralha.${ult?.seq ? `\nÚltima sequência de gabaritos: ${ult.seq}.` : ''}
+${tipo === 'PRE' ? '' : PROFUNDIDADE + '\n'}GABARITO: distribua as letras certas (nunca 3 iguais seguidas). FORMA: a certa NÃO pode se denunciar: alternativas de tamanho parecido (a certa nunca a mais longa de longe), mesmo nível de detalhe, e a certa sem justificativa embutida ("e não X", "pois", "inclusive") que os distratores não tenham. O app mede isso e reescreve o item que se denuncia. O app ainda reembaralha.${ult?.seq ? `\nÚltima sequência de gabaritos: ${ult.seq}.` : ''}
 ${TOOLS ? AVISO_FERRAMENTAS : ''}
 
 Responda SÓ com JSON neste formato:
@@ -720,7 +726,7 @@ ${rl}
 ${rm ? `===== REGRAS DO COFRE: /${app === 'simulado' ? 'revisao' : app} =====\n${rm}` : ''}
 ===== ALVOS =====
 ${blocoAlvos(g, ctx)}`;
-    const res = await pedir(prompt, { tools: true, rotulo: gs.length > 1 ? `Claude montando (parte ${gi + 1} de ${gs.length})` : 'Claude montando', passo, s });
+    const res = await pedir(prompt, { tools: true, rotulo: gs.length > 1 ? `Claude montando (parte ${gi + 1} de ${gs.length})` : 'Claude montando', passo, s, tier: tipo === 'PRE' ? null : 'complex' });
     return { itens: redacaoDaFila(validos(res), g), fora: (res?.fora || []).map(f => ({ ...f, alvoLink: g[(f.alvo | 0) - 1]?.link || '' })), aviso: res?.aviso || '' };
   }), 3);
   let itens = partes.flatMap(p => p.itens);
@@ -1062,7 +1068,7 @@ function rodadaSlot(s) {
     for (const v of volta) alvos.push({ ...v, cota: 1, motivo: 'errou na bateria anterior: volta com ângulo novo, um nível abaixo' });
     if (!alvos.length) throw new Error('Nenhum heading do slot foi achado no cofre: ' + s.semHeading.join('; '));
     const ctx = await contexto(alvos, passo);
-    const tarefa = `BATERIA do slot ${slot.id} (${slot.rotulo}) da /slot. Siga o Passo 2 da /slot: fonte pelo tipo do item (Fazer questões = uma questão por sub-heading do território, dom mais baixo e sem item no log primeiro, heading nunca treinado no iniciante; Revisar e Completar o slot = conceitos que voltam na fila, ilusão de saber primeiro, ângulo novo e redação exata; Corrigir = mesmo ponto com outro ângulo, sem repetir o enunciado; "tem texto e nunca foi treinado" = iniciante da nota). Os cadernos absorvidos (pontos-heading) completam a cota e dão o intermediário e o avançado como QUESTÃO LEVE (leia a ### Q<n> com ler_linhas; campo "questao" = <idCaderno>:Q<n>). Nível por conceito: sem histórico, iniciante; certo da última vez, um acima; errado, um abaixo. Até 1 em cada 5 pode ser avançada combinada de dois pontos do slot. Uma questão por conceito.`;
+    const tarefa = `BATERIA do slot ${slot.id} (${slot.rotulo}) da /slot. Siga o Passo 2 da /slot: fonte pelo tipo do item (Fazer questões = uma questão por sub-heading do território, dom mais baixo e sem item no log primeiro, heading nunca treinado no iniciante; Revisar e Completar o slot = conceitos que voltam na fila, ilusão de saber primeiro, ângulo novo e redação exata; Corrigir = mesmo ponto com outro ângulo, sem repetir o enunciado; "tem texto e nunca foi treinado" = iniciante da nota). Os cadernos absorvidos (pontos-heading) completam a cota e dão o intermediário e o avançado como QUESTÃO LEVE (leia a ### Q<n> com ler_linhas; campo "questao" = <idCaderno>:Q<n>). Nível por conceito: heading nunca treinado, iniciante; certo da última vez, um acima; errado, um abaixo; respeite a mistura mínima de PROFUNDIDADE. Até 1 em cada 4 pode ser avançada combinada de dois pontos do slot. Uma questão por conceito.`;
     const rod = await construir({ app: 'slot', tipo: 'SLOT', tarefa, alvos, ctx, passo, s, porChamada: 8 });
     rod.origem = `/slot ${slot.id}`; rod.sobra = sobra.map(i => i.heading); rod.alvosPlano = alvos.filter(a => a.itemPlano).map(a => ({ link: a.link, item: a.itemPlano, heading: a.heading }));
     iniciarRodada(s, rod);
@@ -1384,7 +1390,7 @@ function vSimuladoInicio() {
 function cfgHtml() {
   return `<details class="cfg"><summary>Ajustes</summary><div style="display:grid;gap:10px;margin-top:10px;max-width:520px">
     <label>Pasta do cofre<input type="text" id="cfgv" value="${esc(S.cfg.vault)}"></label>
-    <div class="chips"><button class="chip" data-tier="default" aria-pressed="${S.cfg.tier === 'default'}">Claude padrão</button><button class="chip" data-tier="complex" aria-pressed="${S.cfg.tier === 'complex'}">Claude máximo (mais lento)</button></div>
+    <div class="chips"><span class="hd">As questões são sempre montadas com o Claude máximo. Correção e explicação:</span><button class="chip" data-tier="default" aria-pressed="${S.cfg.tier === 'default'}">Claude padrão</button><button class="chip" data-tier="complex" aria-pressed="${S.cfg.tier === 'complex'}">Claude máximo (mais lento)</button></div>
     <div class="row"><button class="ghost" data-acao="teste">Testar ambiente</button><button class="ghost" data-acao="atalho">Ativar atalho ⌥⇧N</button></div>
     <div id="testeout" class="hd"></div></div></details>`;
 }

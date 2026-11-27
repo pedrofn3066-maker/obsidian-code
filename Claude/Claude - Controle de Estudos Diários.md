@@ -54,6 +54,13 @@ tags:
 >   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
 >   * **Assunto:** Ordem: período de apuração, exercício, período fiscalizado (lote P3 da /slot S3).
 >   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta).
+>   * **Assunto:** Combustíveis: incidência única e crédito vedado na distribuição e revenda (lote P4 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
+>   * **Assunto:** opção do adquirente se exerce só pelo recolhimento (lote P4 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Língua Portuguesa|P1 - Língua Portuguesa]]
+>   * **Assunto:** este/esta/isto catafóricos; esse/essa/isso anafóricos (lote P5 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Língua Portuguesa (análise enxuta, com quadro).
 
 > [!calendar]- 📅 26/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
