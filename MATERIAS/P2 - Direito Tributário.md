@@ -4525,7 +4525,8 @@ Início de atividade e RBT12 *(art. 22, §§2º a 4º, p. 26)*:
 >
 > § 2º No caso de início de atividade no próprio ano-calendário da opção pelo Simples Nacional, para efeito de determinação da alíquota no 1º (primeiro) mês de atividade, o sujeito passivo utilizará, como receita bruta total acumulada, a receita auferida no próprio mês de apuração multiplicada por 12 (doze).
 >
-> § 3º Na hipótese prevista no § 2º, para efeito de determinação da alíquota nos 11 (onze) meses meses anteriores ao do período de apuração, multiplicada por 12 (doze).
+> § 3º Na hipótese prevista no § 2º, para efeito de determinação da alíquota nos 11 (onze) meses posteriores ao do início de atividade, o sujeito passivo utilizará a média aritmética da receita bruta total auferida nos meses anteriores ao do período de apuração, multiplicada por 12 (doze).
+> ⚠️ Corrigido na auditoria de 27/11: o § 3º estava truncado ("nos 11 (onze) meses meses anteriores ao do período de apuração…") e sem a regra da média aritmética; texto da Resolução CGSN 140 extraído por script.
 >
 > § 4º Na hipótese de início de atividade em ano-calendário imediatamente anterior ao da opção pelo Simples Nacional, o sujeito passivo utilizará:
 > I - a regra prevista no § 3º até completar 12 (doze) meses de atividade; e
@@ -7295,7 +7296,8 @@ Não ocorrendo o pagamento nem a garantia da execução, a penhora poderá recai
 >
 > Art. 13 - O termo ou auto de penhora conterá, também, a avaliação dos bens penhorados, efetuada por quem o lavrar. § 1º - Impugnada a avaliação, pelo executado, ou pela Fazenda Pública, antes de publicado o edital de leilão, o Juiz, ouvida a outra parte, nomeará avaliador oficial para proceder a nova avaliação dos bens penhorados. § 2º - Se não houver, na Comarca, avaliador oficial ou este não puder apresentar o laudo de avaliação no prazo de 15 (quinze) dias, será nomeada pessoa ou entidade habilitada a critério do Juiz.
 >
-> Art. 14 - O Oficial de Justiça entregará contrafé e cópia do termo ou do auto de penhora ou arresto, com a ordem de registro: I - no Ofício próprio, se o bem for imóvel ou a ele equiparado; II - na repartição competente para emissão de certificado de registro, se for veículo; III - na Junta Comercial, na Bolsa de Valores, e na sociedade comercial, se forem ações, debênture, parte beneficiária, cota ou qualquer outro título, crédito ou direito societário nominativo.
+> Art. 14 - O Oficial de Justiça entregará contrafé e cópia do termo ou do auto de penhora ou arresto, com a ordem de registro de que trata o artigo 7º, inciso IV: I - no Ofício próprio, se o bem for imóvel ou a ele equiparado; II - na repartição competente para emissão de certificado de registro, se for veículo; III - na Junta Comercial, na Bolsa de Valores, e na sociedade comercial, se forem ações, debênture, parte beneficiária, cota ou qualquer outro título, crédito ou direito societário nominativo.
+> ⚠️ Corrigido na auditoria de 27/11: faltava "de que trata o artigo 7º, inciso IV" no art. 14 (texto da Lei 6.830, `L6830.md`).
 >
 > Art. 15 - Em qualquer fase do processo, será deferida pelo Juiz: I - ao executado, a substituição da penhora por depósito em dinheiro, fiança bancária ou seguro garantia; e II - à Fazenda Pública, a substituição dos bens penhorados por outros, independentemente da ordem enumerada no art. 11, bem como o reforço da penhora insuficiente.
 

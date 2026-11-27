@@ -171,3 +171,40 @@ A comparação de antes contava o HTML dos grifos como texto. Foi refeita sem el
 - **Os 10 "Resumo da aula"**: o pior trecho fica entre 0 e 88 contra as aulas 2 (Ortografia e Acentuação), 5 (Pronomes) e 7 (Correlação Verbal e Vozes Verbais). Nenhum passou de 90 em todos os trechos. O que derruba a nota é sempre o mesmo: a aula cortada e emendada, com os exemplos e os comentários do professor tirados. Nada de grifo. O rótulo "Resumo da aula" está certo.
 - **Conferência à mão** dos trechos mais baixos: as regras batem com as aulas. Os casos olhados foram porque × por que × por quê × porquê, onde × aonde, a × há, oxítonas e paroxítonas, hiato (exceções do NH e do ditongo decrescente; "creem", "voo"), hífen nos prefixos (iguais se repelem, "co-", dobra do S e do R), acentos diferenciais (pôde, pôr, têm/vêm), "se deverão exibir", pronome relativo com preposição, ênclise com corte do S ("alistamo-nos"), correlação "se estudasse, passaria" e "caso estude, passará", e os verbos que não aceitam passiva. Neste último, a nota resume a lista da aula (levar, ganhar, receber, tomar, aguentar, sofrer, pesar, ter de posse, haver impessoal) como "posse (ter), existência (haver) ou semântica passiva (levar, sofrer)": a substância é a mesma.
 - **Nada a corrigir.** A nota não foi tocada nesta reauditoria.
+
+## Reauditoria de Direito Tributário sem o HTML (27/11)
+
+Refeita sem o HTML dos grifos nos 3 callouts que o `1384de6` pôs em `P2 - Direito Tributário`. O callout das teses não tem "Texto literal" no título, então foi comparado à parte.
+
+| Linha | Callout | Pior trecho | Veredito |
+| --- | --- | --- | --- |
+| 749 | Art. 82-A do CTN (LC 227/2026) e Súmula Vinculante 41 | 94 | **confere.** O art. 82-A dá 100 em todos os trechos (CTN compilado e aula 01 da LC 227). A SV 41, já corrigida hoje, é "O serviço de iluminação pública não pode ser remunerado mediante taxa."; o 94 vem só do rótulo "Súmula Vinculante 41 do STF:". |
+| 6637 | Art. 38 do CTN com redação da LC 227/2026 | 100 | **confere** (caput, §§ 1º a 4º, incisos I a IV). |
+| 6648 | Teses dos Temas 1.124 e 796 do STF | 96 | **confere.** O texto das duas teses é idêntico ao das aulas (aula 01 da LC 227; aula 16, Impostos Municipais); o 96–98 vem dos rótulos "Tema … STF:". |
+
+- **Nada a corrigir** no que veio de 11/11. A nota não foi tocada nesta reauditoria.
+- **Fora do escopo, achado na mesma rodada:** dos 192 callouts "Texto literal" da nota, **12 de outros commits** têm trechos abaixo de 90 (CF arts. 149, 159 e ADCT 76; CTN arts. 184–191-A; LC 123 arts. 17, 18, 68–73-A; Res. CGSN 140 arts. 22, 81 e 84; LEF arts. 12–15; Tema 390). Não foram conferidos. Podem ser só corte "(...)" ou falta da fonte no corpus, como aconteceu na Reforma.
+
+### Os 12 literais de outros commits em Direito Tributário (27/11)
+
+Cada trecho abaixo de 90 foi alinhado com a fonte do cofre e conferido à mão.
+
+| Linha | Callout | Commit | Pior | Veredito |
+| --- | --- | --- | --- | --- |
+| 561 | CF, art. 149, caput e §§ 1º a 4º | `faf8929` (28/09) | 76 | **confere.** Só a nota editorial "(* NE do Senado… EC nº 103/2019)" fica abaixo. |
+| 2735 | CTN, arts. 184, 186, 187 e 191-A | `92f16b0` (19/09) | 82 | **confere.** O CTN compilado intercala "(Incluído pela Lcp nº 118, de 2005)" entre os incisos, e a nota não traz essas anotações. |
+| 3462 | CF, art. 159, I, "a" a "f" | `4276d32` (25/09) | 88 | **confere.** É um corte de trecho na alínea "f" (1% ao FPM no primeiro decêndio de setembro). |
+| 3505 | CF, art. 159, caput, III e §§ 1º a 4º | `faf8929` (28/09) | 55 | **confere.** Só a nota "(Os incisos I e II não aparecem nesta citação…)". |
+| 3568 | ADCT, art. 76 | `faf8929` (28/09) | 64 | **confere.** Só a nota "(* NE do Senado… ADI nº 2.031)". |
+| 4523 | Res. CGSN 140, art. 22, §§ 1º a 5º | `9916197` (20/09) | 79 | **erro.** O **§ 3º está truncado e emendado**. A nota diz: "para efeito de determinação da alíquota nos 11 (onze) meses meses anteriores ao do período de apuração, multiplicada por 12 (doze)". A resolução diz: "nos 11 (onze) meses **posteriores ao do início de atividade**, o sujeito passivo utilizará a **média aritmética** da receita bruta total auferida nos meses anteriores ao do período de apuração, multiplicada por 12 (doze)." Some a regra da média aritmética, e o "meses meses" denuncia o corte. Não achei esse texto em log, caderno de erros nem `Claude/`. |
+| 4628 | LC 123, art. 18, §§ 5º-B a 5º-M | `7b7b6d0` (04/10) | 85 | **confere.** É um trecho curto ("XVI - fisioterapia"), idêntico ao `Lcp 123.md`. |
+| 4969 | LC 123, art. 17 | `7b7b6d0` (04/10) | 58 | **confere.** Só as notas "(Alínea b do inciso X, itens vigentes)" e "(Alínea c…)"; as listas batem. |
+| 5514 | LC 123, arts. 68, 70, 71, 73 e 73-A | `7b7b6d0` (04/10) | 89 | **confere.** É o corte junto do título "CAPÍTULO XII". |
+| 5707 | Res. CGSN 140, arts. 81 e 84 | `9916197` (20/09) | 0 | **confere.** "II - obrigatoriamente, quando:" é curto demais para o índice; alinhado, dá 100. |
+| 7293 | LEF, arts. 12 a 15 | `61932b1` (15/11) | 83 | **erro de corte.** No art. 14, a nota traz "com a ordem de registro: I -…", e a lei (`L6830.md`) diz "com a ordem de registro **de que trata o artigo 7º, inciso IV**:". Falta a remissão ao art. 7º, IV, sem "(...)" marcando o corte. |
+| 7322 | Tese do Tema 390 (RE 636.562) | `61932b1` (15/11) | 78 | **confere com a aula.** O PDF da aula embaralha a tese (pula de "Lei de Execução" para "Após o decurso"), mas o texto da nota (natureza processual do prazo de 1 ano; depois, 5 anos de prescrição automaticamente) é o da tese. O cofre não tem o acórdão. |
+
+**Proposta (aplicada em 27/11, sem commit; os 2 trechos têm aviso "⚠️ Corrigido na auditoria de 27/11"; `checar-markdown` e `checar-pontes` OK):**
+- **Res. CGSN 140, art. 22, § 3º** (linha 4528): trocar pelo texto da `Resolucao_CGSN_1col.docx_588c13.md`, extraído por script, com aviso.
+- **LEF, art. 14** (linha 7298): repor "de que trata o artigo 7º, inciso IV" pelo `L6830.md`.
+- Os outros 10 não precisam de mudança.
