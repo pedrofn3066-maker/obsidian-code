@@ -137,3 +137,13 @@ Tabela das citações criadas em 11/11 (nota = semelhança com a fonte, 0–100;
   | `P1 - Macro Economia` | 0 | 2 | 10 |
 
   A de Contabilidade Avançada é a mais preocupante: o padrão é o mesmo, e com mais linhas apagadas do que na Reforma.
+
+## Reauditoria sem o HTML (27/11, depois da aplicação)
+
+A primeira conferência normalizava o texto sem tirar o HTML: o `<mark style=…>` dos grifos entrava na comparação e derrubava a nota de todo trecho grifado (achado na [[Auditoria Contabilidade Avançada - literais antigos (proposta)]]). Refeita na nota **inteira** (não só CGIBS/PAT/Distribuição), sem o HTML, contra todo o `.vault-meta/pdf-md/`.
+
+- **91 callouts "Texto literal", 552 trechos.** 81 callouts dão 90 ou mais em todos os trechos.
+- **10 callouts** têm 1 a 3 trechos abaixo de 90 (62–87). Em todos, o motivo é o corte com "(...)", que o `partial_ratio` não atravessa. Partido nos "(...)", cada pedaço dá **96–100** contra o `LC_227-2026_1col_6a83c7.md` (ou o resumo da LC 214), exceto os rótulos da própria nota ("Art. 110, caput:", "Art. 128:", "Art. 129, § 2º:") e uma emenda do art. 101, § 1º.
+- **Conferido à mão** (número, prazo e percentual): art. 110 (5% de 2029 a 2077; redução de 1/20 por ano de 2078 a 2096); art. 128 (80% população, 10% aprendizagem e equidade, 5% preservação ambiental, 5% em montantes iguais); art. 129, § 2º (3/4 em 2033–2040, metade em 2041–2048, 1/4 em 2049–2056, 1% a partir de 2057); art. 116, §§ 7º–8º (30 e 90 dias); art. 137 e 139, § 1º (240 parcelas, 90 dias); art. 72, II, "c"; art. 8º, § 7º (30%); art. 2º, §§ 4º e 8º (12 meses); art. 46, § 4º; arts. 97–101. **Todos batem com a lei.**
+- **Origem:** 8 do absorver de 23–24/09 (`1e48bae`, `ed76172`, `3bf4217`), o art. 72 da correção de hoje (`653f779`) e os arts. 97–101 de 11/11 (`1384de6`, repostos por conferirem).
+- **Nada a corrigir.** A conclusão da conferência anterior se mantém. A nota não foi tocada nesta reauditoria.
