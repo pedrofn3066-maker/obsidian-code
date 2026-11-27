@@ -230,3 +230,18 @@ Sem o HTML, os trechos mexidos em 11/11 dão:
 ## Contabilidade Geral (27/11)
 
 `P1 - Contabilidade Geral.md` **não tem nada a reauditar**. Nenhum commit de 11/11 (`1384de6`, `b39a027`) mexeu nela: a última alteração é de 09/11 (`0463a40`). A nota tem 493 linhas e **nenhum** callout "Texto literal". Os 15 callouts dela são 12 "Prova anterior", 1 aviso de fronteira da captura, 1 "Como preencher" e 1 aviso de que a nota é a superfície da Prova I.
+
+## Auditoria (27/11)
+
+Em `P1 - Auditoria.md`, **nenhum commit de 11/11 mexeu na nota**. O único toque perto dessa data é de 12/11 (`26fe6a4`): um grifo vermelho em "objetivo da auditoria em si", fora de callout literal. Mesmo assim, os **34** callouts "Texto literal" foram comparados sem o HTML e sem as anotações de redação, cortados nos "(...)" e conferidos por substring:
+
+- **31 conferem.** Os trechos abaixo de 90 que restam são títulos em negrito de uma linha ("**Abstenção de opinião**", "**Assinatura do auditor**"), que dão 100 por substring; o carimbo de data do PDF do TEC no meio da frase (NBC TA 700, item 33: 95; NBC TA 705, título: 86); e a nota editorial do callout dos acórdãos ("O '171' antes de 'margem' é ruído do PDF").
+- **3 sem fonte no cofre**, todos citados de **comentário do TEC**, que não está em `.vault-meta/pdf-md/` nem nas entradas do `ERRO AUDITORIA` (elas guardam só a questão):
+
+| Linha | Callout | Commit |
+| --- | --- | --- |
+| 311 | NBC TA 330, procedimentos de encerramento (comentário do TEC, #3952163) | `e69f52b` (07/10) |
+| 1738 | NBC TA 265, definição, A5 e A7 (comentário do TEC, #2893655) | `e69f52b` (07/10) |
+| 1804 | NBC TA 570, eventos ou condições (comentário do TEC, #1806342) | `e69f52b` (07/10) |
+
+- **Nada a corrigir.** A nota não foi tocada. Para conferir os 3, falta o texto oficial das NBC TA 265, 330 e 570 (CFC), que o próprio `ERRO AUDITORIA` (linha 20) já registra como "ainda fora do cofre".
