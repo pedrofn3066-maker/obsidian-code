@@ -189,7 +189,7 @@
       "item-1-0",
       "item-2-2"
     ],
-    "scroll": 0
+    "scroll": 1.0576923076923077
   },
   "MATERIAS/P1 - Contabilidade Geral.md": {
     "expandedKeys": [
@@ -469,7 +469,7 @@
     "scroll": 2145.549019607843
   },
   "MATERIAS/P2 - Reforma Tributária.md": {
-    "scroll": 2701.389534883721,
+    "scroll": 2697.6824324324325,
     "cursor": {
       "from": {
         "line": 1556,

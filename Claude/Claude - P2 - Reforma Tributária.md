@@ -10,19 +10,18 @@ tags:
 
 ### 27/11
 
-> [!question]- 27/11/2026 · P2 - Reforma Tributária · Quórum cumulativo: maioria absoluta dos dois blocos, população só no municipal (análise enxuta do lote P3 da /slot S3)
+> [!question]- 27/11/2026 · P2 - Reforma Tributária · Quórum cumulativo: maioria absoluta dos dois blocos, população só no estadual (análise enxuta do lote P3 da /slot S3; corrigido em 27/11)
 > **Explicação do Tutor:**
-> Lembre: ==dois blocos==, cada um com maioria absoluta (14 de 27). A ==população (mais de 50%)== é só do bloco municipal. ==60%== só no Regulamento Único e nas matérias estruturantes.
+> Lembre: ==dois blocos==, cada um com maioria absoluta (14 de 27). A ==população (mais de 50%)== é só do bloco ==estadual== (Estados e DF), como no art. 156-B, § 4º, da CF. O bloco municipal só precisa de maioria absoluta. Não existe quórum de 60% da população no art. 10 (LC 227/2026, art. 10, I, b, e II).
 >
 > > [!example]- 📊 Quadro de Confronto
 > > | Bloco | Exigência |
 > > | --- | --- |
-> > | Estados/DF | maioria absoluta (14 de 27) |
-> > | Municípios/DF | maioria absoluta (14 de 27) E mais de 50% da população |
-> > | Regulamento Único | maioria absoluta dos Estados/DF E municipais com 60% da população |
+> > | Estados/DF | maioria absoluta (14 de 27) E mais de 50% da população do País |
+> > | Municípios/DF | maioria absoluta (14 de 27) |
 >
 > > [!info]- 🔗 Na matéria
-> > [[P2 - Reforma Tributária#Conselho Superior do CGIBS: deliberações e competências (arts. 10 e 11)]] — MATERIAS/P2 - Reforma Tributária.md:2707
+> > [[P2 - Reforma Tributária#Conselho Superior do CGIBS: deliberações e competências (arts. 10 e 11)]] — MATERIAS/P2 - Reforma Tributária.md:2644
 
 > [!question]- 27/11/2026 · P2 - Reforma Tributária · Ordem: período de apuração, exercício, período fiscalizado (análise enxuta do lote P3 da /slot S3)
 > **Explicação do Tutor:**

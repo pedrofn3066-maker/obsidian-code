@@ -19,7 +19,7 @@ assuntos:
   - "Fiscalização: omissão de receita e presunções (art. 335)"
 slot:
 total: 19
-acertos: 17
+acertos: 18
 tempo_min:
 erro_tipo:
 banca: FCC
@@ -30,7 +30,6 @@ obs: "Gerado de Questoes/Aula/2026-11-27.md pela /aula. Itens inéditos curtos, 
 
 ## Erros a revisar
 
-- Conselho Superior do CGIBS: deliberações e competências (arts. 10 e 11) — 0/1
 - Fiscalização: omissão de receita e presunções (art. 335) — 2/3
 
 Log completo: [[2026-11-27]] (`Questoes/Aula/`).

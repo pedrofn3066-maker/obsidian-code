@@ -50,7 +50,7 @@ tags:
 >   * **Assunto:** Base do IOF-crédito inclui juros; contribuinte é qualquer das partes (lote P3 da /slot S3).
 >   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
->   * **Assunto:** Quórum cumulativo: maioria absoluta dos dois blocos, população só no municipal (lote P3 da /slot S3).
+>   * **Assunto:** Quórum cumulativo: maioria absoluta dos dois blocos, população só no estadual (lote P3 da /slot S3; corrigido em 27/11: o item estava certo).
 >   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
 >   * **Assunto:** Ordem: período de apuração, exercício, período fiscalizado (lote P3 da /slot S3).
 >   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta).
