@@ -301,9 +301,9 @@ LC disporá sobre regimes específicos para:
 >
 > a) serão as alíquotas uniformes em todo o território nacional, específicas por unidade de medida e diferenciadas por produto, admitida a não aplicação do disposto no § 1º, V a VII;
 >
-> b) será vedada a apropriação de créditos em relação às aquisições dos produtos de que trata este inciso destinados a distribuição, comercialização ou revenda;
+> b) <mark style="background:rgba(255,0,0,0.25)">será vedada a apropriação de créditos</mark> em relação às aquisições dos produtos de que trata este inciso destinados a distribuição, comercialização ou revenda;
 >
-> c) será concedido crédito nas aquisições dos produtos de que trata este inciso por sujeito passivo do imposto, observado o disposto na alínea "b" e no § 1º, VIII;
+> c) será concedido crédito nas aquisições dos produtos de que trata este inciso <mark style="background:rgba(255,0,0,0.25)">por sujeito passivo do imposto</mark>, observado o disposto na alínea "b" e no § 1º, VIII;
 >
 > II - serviços financeiros, operações com bens imóveis, planos de assistência à saúde e concursos de prognósticos, podendo prever:
 >

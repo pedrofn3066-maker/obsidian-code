@@ -1040,12 +1040,12 @@ Os seguintes atores são comumente mencionados em frameworks de governança de T
 
 |**Ator**|**Papel**|
 |---|---|
-|**Gestor da Informação**|Responsável por definir e gerenciar as autorizações de acesso lógico, garantindo que as permissões estejam alinhadas com as políticas de segurança da informação.|
+|**Gestor da Informação**|Responsável por <mark style="background:rgba(255,0,0,0.25)">definir e gerenciar as autorizações de acesso lógico</mark>, garantindo que as permissões estejam alinhadas com as políticas de segurança da informação.|
 |**Gestor de Processo**|Supervisiona a execução de processos específicos, mas não gerencia diretamente as autorizações de acesso.|
 |**Usuário**|Utiliza os sistemas e recursos de informação com base nas permissões concedidas. Não gerencia autorizações.|
-|**Gestor do Usuário**|Supervisiona as atividades dos usuários e pode solicitar alterações de permissões, mas não decide sobre as autorizações de acesso.|
+|**Gestor do Usuário**|Supervisiona as atividades dos usuários e pode solicitar alterações de permissões, mas <mark style="background:rgba(255,0,0,0.25)">não decide sobre as autorizações de acesso</mark>.|
 |**Custodiante do Recurso**|Responsável pela proteção física e integridade dos recursos de informação (ex.: servidores, bancos de dados). Não gerencia acesso lógico.|
-|**Administrador de Sistemas**|Configura e mantém os sistemas, incluindo a implementação das autorizações de acesso definidas pelo gestor da informação.|
+|**Administrador de Sistemas**|Configura e mantém os sistemas, incluindo a <mark style="background:rgba(255,0,0,0.25)">implementação das autorizações de acesso definidas pelo gestor da informação</mark>.|
 |**Auditor de Segurança**|Verifica se as autorizações de acesso estão em conformidade com as políticas de segurança e regulamentações.|
 |**Proprietário do Ativo**|Define a classificação e a criticidade dos ativos de informação, influenciando as políticas de acesso.|
 |**Comitê de Segurança**|Define as políticas e diretrizes gerais de segurança da informação, incluindo o gerenciamento de acesso.|
@@ -1055,16 +1055,16 @@ Os seguintes atores são comumente mencionados em frameworks de governança de T
 #### - ISO/IEC 27002 — Controles de Segurança da Informação
 - [ ] status [dom:: 2] [peso:: 3]
 
--- Na verdade, são 4 tipos de controles apontados na Norma ISO 27002/2022. **São eles: 1. Controles Organizacionais, 2. Controles de Pessoal, 3. Controles Físicos e 4. Controles Tecnológicos. Vejamos abaixo uma descrição sobre isso:**
-> Os controles da ISO 27002 são referenciados no Anexo da ISO 27001, para apoio à implementação de um Sistema de Gestão de Segurança da Informação (SGSI).
+-- Na verdade, <mark style="background:rgba(255,0,0,0.25)">são 4 tipos de controles</mark> apontados na Norma ISO 27002/2022. **São eles: 1. Controles Organizacionais, 2. Controles de Pessoal, 3. Controles Físicos e <mark style="background:rgba(255,0,0,0.25)">4. Controles Tecnológicos</mark>. Vejamos abaixo uma descrição sobre isso:**
+> Os controles da ISO 27002 são <mark style="background:rgba(255,0,0,0.25)">referenciados no Anexo da ISO 27001</mark>, para apoio à implementação de um Sistema de Gestão de Segurança da Informação (SGSI).
 
-<font color="#548dd4">Tipos de Controles:  </font>
+<font color="#548dd4"><mark style="background:rgba(255,0,0,0.25)">Tipos de Controles:</mark>  </font>
 **Preventivos:** controles que são projetados para **IMPEDIR** uma ameaça  
 **Detectivos:** controle que são projetados para **DETECTAR** uma ameaça  
 **Corretivos:** controles que são projetados para **CORRIGIR** uma ameaça  
   
 <font color="#76923c">Propriedades de Segurança da Informação  </font>
-Confidencialidade  
+<mark style="background:rgba(255,0,0,0.25)">Confidencialidade</mark>  
 Integridade  
 Disponibilidade  
 
@@ -1079,7 +1079,7 @@ Responder
 - **Broken Access Control** → **2. Permitir ações que necessitem de login sem que o login tenha sido feito.**  
     Falhas de controle de acesso permitem que usuários executem ações sem a devida autorização.
     
-- **Injection** → **4. Utilizar dados inseridos pelo usuário sem validação.**  
+- **Injection** → **4. Utilizar <mark style="background:rgba(255,0,0,0.25)">dados inseridos pelo usuário sem validação</mark>.**  
     Caracteriza ataques como SQL Injection e Command Injection.
     
 - **Cryptographic Failures** → **3. Transmitir senhas em claro.**  
@@ -1256,7 +1256,7 @@ A ITIL é um guia de **melhores práticas** para gerenciamento de serviços de T
 
 | | Utilidade | Garantia |
 | --- | --- | --- |
-| Em uma frase | <mark>o que o serviço faz</mark> | <mark>como o serviço funciona</mark> |
+| Em uma frase | <mark><mark style="background:rgba(255,0,0,0.25)">o que o serviço faz</mark></mark> | <mark><mark style="background:rgba(255,0,0,0.25)">como o serviço funciona</mark></mark> |
 | Adequação | <mark style="background:rgba(255,0,0,0.25)">ao **propósito**</mark> (finalidade) | <mark style="background:rgba(255,0,0,0.25)">ao **uso**</mark> |
 | Conteúdo | dar suporte ao desempenho do consumidor ou remover restrições dele | atender aos requisitos acordados: disponibilidade, capacidade, segurança e continuidade |
 

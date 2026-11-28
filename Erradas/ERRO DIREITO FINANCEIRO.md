@@ -28,6 +28,96 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 28/11
+
+> [!calendar]- 📅 28/11/2026 (3 dúvidas · clique para expandir)
+> > [!question]- 28/11 18:37 · Direito Financeiro · Treino de modalidades de empenho pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — global = valor conhecido e parcelado; estimativo = valor indeterminável; ordinário = uma vez
+> > Três despesas: (1) contrato de manutenção de informática, de valor conhecido, pago conforme as manutenções; (2) conta de energia, de valor que não se pode determinar; (3) compra de material de consumo paga de uma só vez. Os empenhos são, **respectivamente**,
+> >
+> > (A) estimativo, global e ordinário.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">ordinário, estimativo e global.</mark>
+> > (C) global, ordinário e estimativo.
+> > (D) <mark style="background:#affad1">global, estimativo e ordinário.</mark>
+> > (E) estimativo, ordinário e global.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Duas perguntas resolvem: o valor é conhecido? e é pago de uma vez? Valor <span class="g-cond">conhecido e parcelado</span> é ==global== (o contrato de manutenção); valor que ==não se pode determinar== é estimativo (energia); valor conhecido pago de uma só vez é ==ordinário== (material de consumo). **(B)** chamou o contrato parcelado de ordinário e a compra única de global.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Modalidade | Valor | Pagamento | Exemplo |
+> > > | --- | --- | --- | --- |
+> > > | Estimativo | indeterminável | — | água, energia, telefone |
+> > > | Global | conhecido | parcelado | contrato de manutenção |
+> > > | Ordinário | conhecido | uma só vez | material de consumo |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Já tinha acertado em intermediário; no caso com três despesas, inverteu global × ordinário.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 4.320/64, art. 60, §§ 2º e 3º
+> > > § 2º Será feito por estimativa o empenho da despesa cujo montante não se possa determinar.
+> > > § 3º É permitido o empenho global de despesas contratuais e outras, sujeitas a parcelamento.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Financeiro#Estágios da despesa]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Financeiro.md:1020` a `:1022` · Lei 4.320/64, art. 60
+>
+> > [!question]- 28/11 19:06 · Direito Financeiro · Treino de modalidades de empenho pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — global = contratual e parcelada (2º erro no dia)
+> > Pela Lei 4.320/64, o empenho **global** é permitido para
+> >
+> > (A) <mark style="background:#affad1">despesas contratuais e outras, sujeitas a parcelamento.</mark>
+> > (B) despesas cujo montante não se possa determinar.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">despesas de valor conhecido, pagas de uma só vez.</mark>
+> > (D) despesas de urgência, com empenho contemporâneo.
+> > (E) despesas extraorçamentárias, como a devolução de cauções.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O nome engana: ==global== não é a compra feita "de uma vez". É o contrato com valor conhecido e ==sujeito a parcelamento==: empenha-se o total e paga-se em parcelas, conforme a execução. A despesa de valor conhecido paga de uma só vez (**C**) é a do empenho <span class="g-cond">ordinário</span>, que a lei nem nomeia.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Modalidade | Valor | Pagamento |
+> > > | --- | --- | --- |
+> > > | Estimativo | indeterminável | — |
+> > > | Global | conhecido | parcelado |
+> > > | Ordinário | conhecido | uma só vez |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente no mesmo dia (P4 e P5): troca global × ordinário pela ideia de "global = tudo de uma vez".
+> >
+> > > [!tip] 💡 Macete
+> > > Global = contrato que se paga em gotas. Ordinário = compra comum, paga de uma vez.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 4.320/64, art. 60, § 3º
+> > > § 3º É permitido o empenho global de despesas contratuais e outras, sujeitas a parcelamento.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Financeiro#Estágios da despesa]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Financeiro.md:1021` · Lei 4.320/64, art. 60, § 3º
+>
+> > [!question]- 28/11 19:06 · Direito Financeiro · Treino de pagamento antecipado pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — vedado; admite-se parcela contratual na vigência, com cautelas ou garantias
+> > Sobre o pagamento antecipado (Decreto 93.872/86), é **correto** afirmar:
+> >
+> > (A) é a regra para serviços de utilidade pública.
+> > (B) é livre, desde que haja empenho prévio.
+> > (C) <mark style="background:#affad1">não é permitido, mas admite-se o pagamento de parcela contratual na vigência do contrato, na forma nele prevista, com as cautelas ou garantias indispensáveis.</mark>
+> > (D) é permitido para material e obra, mas vedado para serviços.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">dispensa a liquidação, que é feita no exercício seguinte.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A regra é ==não pagar antes de receber== (o pagamento só vem depois da liquidação). A exceção é estreita: ==parcela contratual== na vigência do contrato, na forma nele prevista, <span class="g-cond">com as indispensáveis cautelas ou garantias</span>. **(E)** inventa dispensa de liquidação; a ordem empenho → liquidação → pagamento não se quebra.
+> >
+> > > [!quote]- 📜 Texto literal — Decreto 93.872/86, art. 38
+> > > Não será permitido o pagamento antecipado de fornecimento de materiais, execução de obra, ou prestação de serviço, inclusive de utilidade pública, admitindo-se, todavia, mediante as indispensáveis cautelas ou garantias, o pagamento de parcela contratual na vigência do respectivo contrato, convênio, acordo ou ajuste, segundo a forma de pagamento nele estabelecida.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Financeiro#Estágios da despesa]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Financeiro.md:1067` · Decreto 93.872/86, art. 38
+
 ### 22/11
 
 > [!calendar]- 📅 22/11/2026 (1 dúvida · clique para expandir)

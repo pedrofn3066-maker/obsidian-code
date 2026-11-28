@@ -8,6 +8,123 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 28/11
+
+> [!question]- 28/11/2026 · P2 - CASP · absorção integral compara objeto final; baixa maturidade usa custeio direto (análise enxuta do lote P4 da /slot S4)
+> **Explicação do Tutor:**
+> Maturidade baixa → ==custeio direto==. Comparar objeto de custo ==final== entre entidades → ==absorção integral (pleno)==. ABC é técnica para indiretos, encorajada e não obrigatória.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Método recomendado |
+> > | --- | --- |
+> > | estágio inicial, baixa maturidade | custeio direto |
+> > | indiretos relevantes | absorção parcial ou integral |
+> > | comparar objeto de custo final entre entidades | absorção integral (pleno) |
+> > | rastrear indiretos até o objeto final | ABC (encorajado, não obrigatório) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#Obrigatoriedade e método de custeio]] — `MATERIAS/P2 - CASP.md:1520` e `:1526` · NBC TSP 34 (CFC, 2021)
+
+> [!question]- 28/11/2026 · P2 - CASP · arrecadação, natureza orçamentária: só classe 6 (análise enxuta do lote P4 da /slot S4)
+> **Explicação do Tutor:**
+> Classe 5 = ==aprovação== (LOA). Classe 6 = ==execução==. Arrecadação na natureza orçamentária: ==só a classe 6== (Receita a Realizar → Receita Realizada).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Evento | Lançamento orçamentário |
+> > | --- | --- |
+> > | previsão (LOA) | D 5.2.1.1 Previsão Inicial / C 6.2.1.1 Receita a Realizar |
+> > | arrecadação | D 6.2.1.1 Receita a Realizar / C 6.2.1.2 Receita Realizada |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#As 3 naturezas de informação e as 8 classes]] — `MATERIAS/P2 - CASP.md:1935` e `:1949` · MCASP 11ª ed., Parte IV
+
+> [!question]- 28/11/2026 · P2 - CASP · dígito 2 = Intra OFSS (análise enxuta do lote P4 da /slot S4)
+> **Explicação do Tutor:**
+> 5º nível: ==1 Consolidação== (fica), ==2 Intra== (mesmo ente), ==3 União, 4 Estado, 5 Município==. O dígito segue a contraparte.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Dígito | Nível |
+> > | --- | --- |
+> > | 1 | Consolidação (não exclui) |
+> > | 2 | Intra OFSS (mesmo ente) |
+> > | 3 | Inter União |
+> > | 4 | Inter Estado |
+> > | 5 | Inter Município |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#5º nível (subtítulo): consolidação — Intra e Inter OFSS]] — `MATERIAS/P2 - CASP.md:2001` · MCASP (Bizu Guruja CASP.4701.128372, §1.4.4)
+
+> [!question]- 28/11/2026 · P2 - CASP · gasto é o mais amplo; perda por impairment não vai ao objeto de custo (análise enxuta do lote P4 da /slot S4)
+> **Explicação do Tutor:**
+> ==Gasto== é o mais amplo. ==Perda não é custo==: impairment, indenização e catástrofe ficam fora do objeto de custo.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Termo | O que é |
+> > | --- | --- |
+> > | Gasto | dispêndio de ativo ou criação de passivo (o mais amplo) |
+> > | Custo | consumo de recursos para gerar bens/serviços |
+> > | Desembolso | o pagamento do gasto |
+> > | Investimento | ativo por benefício futuro |
+> > | Perda | consumo anormal e imprevisível, fora do custo |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#Definições que a banca testa por troca de termo]] — `MATERIAS/P2 - CASP.md:1497` e `:1480` · NBC TSP 34 (CFC, 2021)
+
+> [!question]- 28/11/2026 · P2 - CASP · débito e crédito na mesma natureza de informação (análise enxuta do lote P4 da /slot S4)
+> **Explicação do Tutor:**
+> Regra 1: partidas dobradas ==na mesma natureza==: 1–4, 5–6 ou 7–8. Nunca 6 contra 4.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#Regras de integridade do PCASP]] — `MATERIAS/P2 - CASP.md:2061` · MCASP (Bizu Guruja CASP.4701.128372, §1.6)
+
+> [!question]- 28/11/2026 · P2 - CASP · dígito pela contraparte: Município = 5 (2º erro no dia) (análise enxuta do lote P5 da /slot S4)
+> **Explicação do Tutor:**
+> ==Intra (2)== = dentro do mesmo ente. ==Inter== = outro ente, e o dígito é o da ==contraparte==: 3 União, 4 Estado, 5 Município.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Dígito | Quando |
+> > | --- | --- |
+> > | 1 | não se exclui na consolidação |
+> > | 2 | operação dentro do mesmo ente |
+> > | 3 / 4 / 5 | outro ente: União / Estado / Município |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#5º nível (subtítulo): consolidação — Intra e Inter OFSS]] — `MATERIAS/P2 - CASP.md:2001` a `:2005` · MCASP (Bizu Guruja CASP.4701.128372, §1.4.4)
+
+> [!question]- 28/11/2026 · P2 - CASP · R1 incluiu passivos de benefícios sociais e grupos de alienação (análise enxuta do lote P5 da /slot S4)
+> **Explicação do Tutor:**
+> R1 (2026) do BP: ==ativos mantidos para venda==, ==passivos de grupos de alienação== (NBC TSP 36) e ==passivos de benefícios sociais==. O resto da lista é antigo.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#Itens mínimos do Balanço Patrimonial (NBC TSP 11)]] — `MATERIAS/P2 - CASP.md:2605` · NBC TSP 11 (R1, 2026)
+
+> [!question]- 28/11/2026 · P2 - CASP · BP = classes 1 e 2; DVP = 3 e 4 (análise enxuta do lote P5 da /slot S4)
+> **Explicação do Tutor:**
+> ==BP = classes 1 e 2==. ==DVP = classes 3 e 4==. A equação 1 + 3 = 2 + 4 é conferência de saldos, não o mapa das demonstrações.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#PCASP e demonstrações: quais classes alimentam cada uma]] — `MATERIAS/P2 - CASP.md:2121` e `:2122` · MCASP 11ª ed. (Bizu Guruja CASP.4701.128372, §1.7)
+
+> [!question]- 28/11/2026 · P2 - CASP · atributos legais = F/P do superávit financeiro e dívida consolidada líquida (análise enxuta do lote P5 da /slot S4)
+> **Explicação do Tutor:**
+> Atributos ==legais== = os que a lei pede: ==F/P== (superávit financeiro, Lei 4.320) e ==dívida consolidada líquida== (LRF). Código, título, função e saldo são ==conceituais==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Atributos | Quais |
+> > | --- | --- |
+> > | Conceituais | código, título, função, natureza do saldo |
+> > | Legais | superávit financeiro (F/P), dívida consolidada líquida |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#Atributos da conta contábil]] — `MATERIAS/P2 - CASP.md:2045` · MCASP (Bizu Guruja CASP.4701.128372, §1.5)
+
+> [!question]- 28/11/2026 · P2 - CASP · relatório de custos: periodicidade mínima anual, com notas explicativas (análise enxuta do lote P5 da /slot S4)
+> **Explicação do Tutor:**
+> Relatório de custos: ==mínimo anual==, com ==notas explicativas== do modelo. Bimestre (RREO) e quadrimestre (RGF) são da LRF.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#Divulgação]] — `MATERIAS/P2 - CASP.md:1530` · NBC TSP 34 (CFC, 2021)
+
 ### 27/11
 
 > [!question]- 27/11/2026 · P2 - CASP · saldo da dotação = dotação atualizada − empenhada (análise enxuta do lote R5 da /revisao)

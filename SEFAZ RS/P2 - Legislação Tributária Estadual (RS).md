@@ -40,6 +40,9 @@ status: 🟡 ICMS (Lei 8.820 e RICMS, 2026) e ITCD (Lei 8.821, 2024, e Decreto 3
 ## - Constituição do Estado do RS: disposições gerais e impostos do Estado
 - [ ] status [dom:: 0] [peso:: 3]
 
+> [!example]- 🗺️ Mapa mental: CE-RS
+> ![[Mapa - Ratificação de convênios do ICMS (28-11).excalidraw#^frame=fr9b71e0cff7|700]]
+
 > [!info] Fonte e data do texto
 > **Constituição do Estado do Rio Grande do Sul** (PDF `DocumentoPdf.pdf`, 37 págs; as páginas citadas nesta seção são as desse PDF). O PDF **não traz data de consolidação**; a última emenda que ele cita é a **EC 82/2022** (Polícia Penal). Entram só o **Título V, Capítulo I (Sistema Tributário), arts. 140 a 145** (p. 18-19) e os dispositivos do processo legislativo ligados a tributos e convênios (**arts. 52, 53, 62 e 67**, p. 7-9). O restante da Constituição fica fora até o edital confirmar.
 
@@ -72,7 +75,7 @@ status: 🟡 ICMS (Lei 8.820 e RICMS, 2026) e ITCD (Lei 8.821, 2024, e Decreto 3
 >
 > Parágrafo único As isenções, os benefícios e incentivos fiscais objeto de convênios celebrados entre o Estado e as demais unidades da Federação serão estabelecidos por prazo certo e sob condições determinadas e <mark style="background:rgba(255,0,0,0.25)">somente terão eficácia após ratificação pela Assembléia Legislativa</mark>.
 >
-> Art. 142 São inaplicáveis quaisquer disposições legais excludentes ou limitativas do direito de fiscalizar pessoas ou entidades vinculadas, direta ou indiretamente, ao fato gerador dos tributos estaduais.
+> Art. 142 <mark style="background:rgba(255,0,0,0.25)">São inaplicáveis quaisquer disposições legais excludentes ou limitativas</mark> do direito de fiscalizar pessoas ou entidades vinculadas, direta ou indiretamente, ao fato gerador dos tributos estaduais.
 >
 > § 1º O Estado poderá firmar convênios com os municípios, incumbindo estes de prestar informações e coligir dados, em especial os relacionados com o trânsito de mercadorias ou produtos, com vista a resguardar o efetivo ingresso de tributos estaduais nos quais tenham participação, assim como o Estado deverá informar os dados das operações com cartões de crédito e outros às municipalidades, para fins de fiscalização e de recolhimento do Imposto sobre Serviços de Qualquer Natureza, como disposto no Código Tributário Nacional. (Parágrafo único transformado em 1º pela Emenda Constitucional nº 60, de 18 de agosto de 2011)
 >
@@ -91,7 +94,7 @@ status: 🟡 ICMS (Lei 8.820 e RICMS, 2026) e ITCD (Lei 8.821, 2024, e Decreto 3
 | I, "a" | <mark>ITCD</mark>: transmissão *causa mortis* e doação, de quaisquer bens ou direitos |
 | I, "b" | <mark>ICMS</mark>: operações de circulação de mercadorias e prestações de serviço de transporte interestadual e intermunicipal e de comunicação, ainda que iniciadas no exterior |
 | I, "c" | <mark>IPVA</mark>: propriedade de veículos automotores |
-| II | <mark>Adicional de até 5%</mark> do que for pago à União, por pessoas físicas ou jurídicas domiciliadas no Estado, a título do imposto do art. 153, III, da CF (renda), incidente sobre lucros, ganhos e rendimentos de capital |
+| II | <mark>Adicional de até 5%</mark> <mark style="background:rgba(255,0,0,0.25)">do que for pago à União</mark>, por pessoas físicas ou jurídicas domiciliadas no Estado, a título do imposto do art. 153, III, da CF (renda), incidente sobre lucros, ganhos e rendimentos de capital |
 
 > [!warning]- O PDF não diz se o adicional do inciso II tem eficácia
 > A Constituição do Estado traz o adicional de até 5% sobre o imposto de renda, mas o PDF não informa se ele foi regulamentado ou se está em vigor. Antes de tratar como regra viva, conferir a CF e a legislação do Estado.
@@ -221,7 +224,7 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 >
 > […]
 >
-> XXIV - apreciar convênios e acordos em que o Estado seja parte, no prazo de trinta dias, salvo se outro prazo for fixado por lei;
+> XXIV - apreciar convênios e acordos em que o Estado seja parte, no prazo de trinta dias, <mark style="background:rgba(255,0,0,0.25)">salvo se outro prazo for fixado por lei</mark>;
 >
 > Art. 62 Nos projetos de sua iniciativa o Governador poderá solicitar à Assembléia Legislativa que os aprecie em regime de urgência.
 >
@@ -233,7 +236,7 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 >
 > Art. 67 As leis vigorarão a partir do décimo dia de sua publicação oficial, salvo se, para tanto, estabelecerem outro prazo.
 >
-> § 1º O disposto no "caput" não se aplica às leis que alteram normas para a apuração dos índices de participação dos municípios na arrecadação de impostos estaduais, que produzirão efeitos a razão de 1/5 (um quinto) das alterações instituídas, a cada ano, durante cinco anos, a partir de 1º de janeiro do ano subseqüente ao da aprovação da respectiva lei. (Parágrafo incluído pela Emenda Constitucional nº 21, de 11 de dezembro de 1997)
+> § 1º O disposto no "caput" não se aplica às leis que alteram normas para a apuração dos índices de participação dos municípios na arrecadação de impostos estaduais, que produzirão efeitos <mark style="background:rgba(255,0,0,0.25)">a razão de 1/5 (um quinto) das alterações instituídas</mark>, a cada ano, durante cinco anos, a partir de 1º de janeiro do ano subseqüente ao da aprovação da respectiva lei. (Parágrafo incluído pela Emenda Constitucional nº 21, de 11 de dezembro de 1997)
 >
 > § 2º O disposto no parágrafo anterior não se aplica às leis que tratam de criação, incorporação, fusão, desmembramento, anexação e extinção de municípios. (Parágrafo incluído pela Emenda Constitucional nº 21, de 11 de dezembro de 1997)
 > ⚠️ Corrigido na auditoria de 27/11: "tratem" → "tratam", pelo PDF da CE-RS (inbox/).
@@ -1304,6 +1307,9 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 ## - Obrigação principal: isenção
 
 - [ ] status [dom:: 0] [peso:: 3]
+
+> [!example]- 🗺️ Mapa mental: Lei 8.820 art. 28
+> ![[Mapa - Ratificação de convênios do ICMS (28-11).excalidraw#^frame=fr3523cd70fb|700]]
 
 > [!warning]- Pendência
 > A lei traz poucas isenções diretas (art. 55). O grosso das isenções está no RICMS, Livro I, art. 9º, e a lista inteira **não será absorvida**: o RICMS entra aqui só no que explica o regime (arts. 9º e 10, no bloco abaixo).
@@ -4877,6 +4883,9 @@ As lupas, jurisprudência e pontes de cada dispositivo estão distribuídas pelo
 
 ## - Lei Complementar nº 24/75  
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
+> [!example]- 🗺️ Mapa mental: LC 24-75
+> ![[Mapa - Ratificação de convênios do ICMS (28-11).excalidraw#^frame=fr09df247295|700]]
+
 resumo tec: (https://www.tecconcursos.com.br/aulas/materias/210/assuntos/2321)
 
 **Recepção pela CF/88 (ADCT, art. 34, § 8º):** a LC 24/75 <mark>foi recepcionada</mark> pela Constituição de 1988 — é a lei complementar exigida pelo art. 155, § 2º, XII, "g" para regular a forma de concessão e revogação de isenções e benefícios de ICMS. — *Resumo LC 24/75, p. 3*
@@ -4907,7 +4916,7 @@ Os convênios a que alude o art. 1º, serão celebrados em reuniões para as qua
 > Art. 2º - Os convênios a que alude o art. 1º, serão celebrados em reuniões para as quais tenham sido convocados representantes de todos os Estados e do Distrito Federal, sob a presidência de representantes do Governo federal.
 	
 	Art. 10 - 
-Os **convênios** definirão as condições gerais em que se poderão conceder, unilateralmente, anistia, remissão, transação, moratória, parcelamento de débitos fiscais e ampliação do prazo de recolhimento do imposto de circulação de mercadorias.
+Os **convênios** definirão as <mark style="background:rgba(255,0,0,0.25)">condições gerais em que se poderão conceder, unilateralmente</mark>, anistia, remissão, transação, moratória, parcelamento de débitos fiscais e ampliação do prazo de recolhimento do imposto de circulação de mercadorias.
 
 
 ![[Captura de Tela 2026-09-01 às 11.28.51.png|944]]
@@ -5782,7 +5791,7 @@ A regra geral do art. 12 I é a **saída** da mercadoria; para a ST (p/ frente o
 **Jurisprudência (Resumo VINTEUM D. Tributário)**
 - É inconstitucional norma estadual que concede benefício de ICMS em operações com **produtos originados do próprio território**, por violar o art. 152 da CF (proíbe discriminação por procedência ou destino) (STF, Plenário, ADI 5.363/MG, 12/9/2023, Info 1107). — *Resumo Jurisp. Trib., p. 32*
 - A **redução de alíquota** do ICMS exige comprovação do <mark style="background:rgba(255,0,0,0.25)">impacto financeiro e orçamentário</mark>, <mark style="background:rgba(255,0,0,0.25)">convênio</mark> entre os estados e o DF e demonstração da <mark style="background:rgba(255,0,0,0.25)">essencialidade</mark> dos bens e serviços (STF, Plenário, ADI 6.152/MA, 30/9/2022, Info 1070). — *Resumo Jurisp. Trib., p. 32*
-- É constitucional lei estadual ou distrital que, com amparo em **convênio do CONFAZ**, conceda **remissão** de créditos de ICMS oriundos de benefícios fiscais anteriormente julgados inconstitucionais (STF, Plenário, RE 851.421/DF, 17/12/2021, Info 1042). — *Resumo Jurisp. Trib., p. 32*
+- É constitucional lei estadual ou distrital que, com amparo em **convênio do CONFAZ**, conceda **remissão** de créditos de ICMS <mark style="background:rgba(255,0,0,0.25)">oriundos de benefícios fiscais anteriormente julgados inconstitucionais</mark> (STF, Plenário, RE 851.421/DF, 17/12/2021, Info 1042). — *Resumo Jurisp. Trib., p. 32*
 - É constitucional a **isenção de ICMS na aquisição de veículos por pessoas com deficiência**, desde que haja expressa autorização em convênio do CONFAZ, <mark style="background:rgba(255,0,0,0.25)">ainda que posterior à lei estadual originária</mark>, devidamente alterada por nova lei (STF, Plenário, ADI 3.495/ES, 16/08/2024, Info 1146). — *Resumo Jurisp. Trib., p. 31*
 
 **Art. 31-A — redução gradual de alíquotas rumo ao IBS/CBS**
@@ -8503,7 +8512,7 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 - <mark>Competência</mark> (art. 36): Subsecretário da Receita Estadual ou Agentes Fiscais do Tesouro por ele designados (I); **Corregedor-Geral da Justiça**, quanto à penalidade a infrator membro ou servidor do Judiciário (II). A decisão é proferida em **15 dias**, resolve todas as questões e conclui pela procedência ou improcedência, total ou parcial (art. 37).
 - <mark>Indeferimento da inicial sem julgar o mérito</mark> (art. 38): parte manifestamente ilegítima ou sem prova de capacidade (I); pedido **intempestivo** (II); pedido que **questione a constitucionalidade ou a validade da legislação tributária** (III); pedido manifestamente protelatório, como o que não aponta erro de fato, não apresenta erro material de cálculo ou não apresenta divergência entre o lançamento e a legislação (IV); desistência (V). Irregularidade de representação: **15 dias** para sanar, sob pena de indeferimento (§ 1º). A ação judicial de objeto idêntico importa **desistência** da impugnação ou contestação (§ 2º).
 - <mark>Livre convencimento</mark> (art. 39): a autoridade fundamenta a decisão, não fica adstrita às alegações e forma livremente seu convencimento. Se os elementos forem insuficientes e o julgador for distinto do preparador, pode baixar em diligência.
-- <mark>Alçada</mark> (art. 39-A): julga-se em <mark style="background:rgba(255,0,0,0.25)">**primeira e única instância**</mark> a impugnação de Auto cujo valor, na lavratura, não ultrapasse **3.850 UPF-RS** e o pedido de restituição cujo valor, na data do pedido, não ultrapasse **3.850 UPF-RS**. Havendo mais de um Auto na mesma ação fiscal contra o mesmo sujeito passivo, somam-se enquanto não julgados em primeira instância (parágrafo único). A decisão de primeira instância só é reformada pela instância superior (art. 40).
+- <mark>Alçada</mark> (art. 39-A): julga-se em <mark style="background:rgba(255,0,0,0.25)">**primeira e única instância**</mark> a impugnação de Auto cujo valor, na lavratura, não ultrapasse **3.850 UPF-RS** e o pedido de restituição cujo valor, na data do pedido, não ultrapasse **3.850 UPF-RS**. Havendo mais de um Auto na mesma ação fiscal contra o mesmo sujeito passivo, <mark style="background:rgba(255,0,0,0.25)">somam-se enquanto não julgados em primeira instância</mark> (parágrafo único). A decisão de primeira instância só é reformada pela instância superior (art. 40).
 
 > [!quote]- Texto literal: Arts. 36 a 40 (Lei 6.537/73, pp. 18–19)
 > Art. 36 - O julgamento do processo em primeira instância compete: (Renumerado Lei 10.370/95)

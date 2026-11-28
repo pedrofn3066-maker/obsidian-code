@@ -8,6 +8,43 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 28/11
+
+> [!question]- 28/11/2026 · P1 - Direito Financeiro · global = valor conhecido e parcelado; estimativo = valor indeterminável; ordinário = uma vez (análise enxuta do lote P4 da /slot S4)
+> **Explicação do Tutor:**
+> ==Global== = contrato com valor conhecido e ==parcelado==. ==Ordinário== = valor conhecido, ==uma vez só==. ==Estimativo== = valor que não se pode determinar.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Modalidade | Valor | Pagamento | Exemplo |
+> > | --- | --- | --- | --- |
+> > | Estimativo | indeterminável | — | água, energia, telefone |
+> > | Global | conhecido | parcelado | contrato de manutenção |
+> > | Ordinário | conhecido | uma só vez | material de consumo |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Financeiro#Estágios da despesa]] — `MATERIAS/P1 - Direito Financeiro.md:1020` a `:1022` · Lei 4.320/64, art. 60
+
+> [!question]- 28/11/2026 · P1 - Direito Financeiro · global = contratual e parcelada (2º erro no dia) (análise enxuta do lote P5 da /slot S4)
+> **Explicação do Tutor:**
+> ==Global== = contrato de valor conhecido, ==pago em parcelas==. ==Ordinário== = valor conhecido, uma vez só. O nome "global" fala do empenho do total, não do pagamento.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Modalidade | Valor | Pagamento |
+> > | --- | --- | --- |
+> > | Estimativo | indeterminável | — |
+> > | Global | conhecido | parcelado |
+> > | Ordinário | conhecido | uma só vez |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Financeiro#Estágios da despesa]] — `MATERIAS/P1 - Direito Financeiro.md:1021` · Lei 4.320/64, art. 60, § 3º
+
+> [!question]- 28/11/2026 · P1 - Direito Financeiro · vedado; admite-se parcela contratual na vigência, com cautelas ou garantias (análise enxuta do lote P5 da /slot S4)
+> **Explicação do Tutor:**
+> Pagamento antecipado: ==vedado==, inclusive utilidade pública. Exceção: ==parcela contratual== na vigência, ==com cautelas ou garantias==. Nunca dispensa a liquidação.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Financeiro#Estágios da despesa]] — `MATERIAS/P1 - Direito Financeiro.md:1067` · Decreto 93.872/86, art. 38
+
 ### 22/11
 
 > [!question]- 22/11/2026 · P1 - Direito Financeiro · RAP com prescrição interrompida entra como DEA (análise enxuta do lote P2 da /slot S4)

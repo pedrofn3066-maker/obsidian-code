@@ -8,6 +8,104 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 28/11
+
+> [!question]- 28/11/2026 · P2 - Legislação Tributária Estadual (RS) · Diferimento do art. 31 transfere a responsabilidade ao destinatário; o do art. 25 não transfere (análise enxuta do lote R2 da /revisao S1)
+> **Explicação do Tutor:**
+> Diferimento é ==pagar depois==. No ==art. 25== a obrigação ==não é transferida==. No ==art. 31== (Seção I do Apêndice II) a responsabilidade ==passa ao destinatário ou tomador==. Na prova, identifique primeiro o artigo e depois diga quem paga na etapa posterior.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Art. 25 | Art. 31 |
+> > |---|---|---|
+> > | Transfere a obrigação? | Não | Sim, ao destinatário ou tomador |
+> > | Quando | Importação de energia da Argentina e operações previstas em regulamento | Seção I do Apêndice II, entre estabelecimentos no RS |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Obrigação principal: diferimento]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:3135
+
+> [!question]- 28/11/2026 · P2 - Legislação Tributária Estadual (RS) · Procurador deve ser advogado da OAB; sem prova de habilitação cabe caução de rato (análise enxuta do lote R2 da /revisao S1)
+> **Explicação do Tutor:**
+> No art. 19, o procurador é ==advogado inscrito na OAB==. Pessoa jurídica age por ==dirigentes==, com ==poderes comprovados==. Falta de prova de habilitação se supre com ==caução de rato==, sem exigir acordo.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: início do procedimento, lançamento, intimações e nulidades]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8178
+
+> [!question]- 28/11/2026 · P2 - Legislação Tributária Estadual (RS) · Alínea c da causa mortis: Lei = fato jurídico residual; Regulamento = partilha por antecipação de legítima (análise enxuta do lote R2 da /revisao S1)
+> **Explicação do Tutor:**
+> Causa mortis na Lei: "c" é o ==fato jurídico== residual. A ==formalização== é residual só da doação. No Regulamento, a "c" da causa mortis é a ==partilha por antecipação de legítima==. A banca explora essa diferença entre Lei e Decreto.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Lei 8.821 | Decreto 33.156 |
+> > |---|---|---|
+> > | Causa mortis, "c" | fato jurídico (residual) | partilha por antecipação de legítima |
+> > | Doação, "f" | formalização (residual) | formalização (residual) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6520
+
+> [!question]- 28/11/2026 · P2 - Legislação Tributária Estadual (RS) · impugnação em 30 dias; instância única até 3.850 UPF-RS, somando os Autos da mesma ação fiscal (análise enxuta do lote R5 da /revisao)
+> **Explicação do Tutor:**
+> No contencioso do RS: ==impugnação 30 dias== da notificação, ==recurso voluntário 15 dias== da intimação. Auto de até ==3.850 UPF-RS== na lavratura: ==primeira e única instância==, somando os Autos da mesma ação fiscal contra o mesmo sujeito passivo enquanto não julgados.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ato | Prazo | Conta de |
+> > | --- | --- | --- |
+> > | Impugnação (art. 28) | 30 dias | notificação ou intimação |
+> > | Recurso voluntário (art. 45) | 15 dias | intimação |
+> > | Instância única (art. 39-A) | até 3.850 UPF-RS | data da lavratura (soma dos Autos da mesma ação fiscal) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: processo contencioso, recursos e definitividade]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8414`, `:8458`, `:8506`, `:8548` · `MATERIAS/P2 - Reforma Tributária.md` (Ressarcimento: prazos)
+
+> [!question]- 28/11/2026 · P2 - Legislação Tributária Estadual (RS) · benefícios da LC 160 caem só pelo 31-A, sem o §2º-A (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Na transição 2029–2032, ==uma régua só==: alíquotas e benefícios caem 10/20/30/40%. Os benefícios convalidados pela LC 160 entram nessa mesma régua, ==sem a redução do § 2º-A== (o § 7º do 31-A afasta). Se a alternativa soma duas reduções, está errada.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#Benefícios fiscais estaduais, LC 24/75, CONFAZ e guerra fiscal]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5794` · PDF (LC 87/96, p. 18)
+
+> [!question]- 28/11/2026 · P2 - Legislação Tributária Estadual (RS) · 30 dias, salvo outro prazo fixado em lei (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Convênio na CE-RS: ==só a Assembleia== aprecia, sem sanção, em 30 dias ==salvo outro prazo em lei==. Para o ICMS, a Lei 8.820 usa essa brecha: 10 dias para o Decreto Legislativo, e o silêncio vale ratificação.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Constituição do Estado do RS: disposições gerais e impostos do Estado]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:224` · PDF (CE-RS, p. 7)
+
+> [!question]- 28/11/2026 · P2 - Legislação Tributária Estadual (RS) · exceção dos índices dos municípios: 1/5 ao ano por 5 anos (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Lei estadual vigora no ==10º dia==. Exceção única: ==índices dos municípios==, 1/5 ao ano por 5 anos; criação ou extinção de município fica fora da exceção. O 30 dias é de convênio, não de lei.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Constituição do Estado do RS: disposições gerais e impostos do Estado]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:236` · PDF (CE-RS, p. 9)
+
+> [!question]- 28/11/2026 · P2 - Legislação Tributária Estadual (RS) · concessão unilateral, mas nas condições gerais do convênio (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Art. 1º: o benefício em si (isenção, redução de BC, crédito presumido) exige convênio unânime. Art. 10: anistia, remissão, moratória e parcelamento saem ==unilateralmente==, mas ==nas condições gerais do convênio==.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei Complementar nº 24/75]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:4910` · PDF (LC 24/75, p. 3)
+
+> [!question]- 28/11/2026 · P2 - Legislação Tributária Estadual (RS) · lei estadual com convênio do CONFAZ basta (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Remissão de ICMS de benefício julgado inconstitucional: ==lei estadual + convênio do CONFAZ== (Tema 817). Não precisa de lei complementar federal. A LC 160 é a da convalidação; a LC 190 é a do DIFAL.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#Benefícios fiscais estaduais, LC 24/75, CONFAZ e guerra fiscal]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5785` · Resumo Jurisp. Trib., p. 32
+
+> [!question]- 28/11/2026 · P2 - Legislação Tributária Estadual (RS) · adicional de até 5% sobre o IR pago à União (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Art. 145 da CE-RS: I = ITCD, ICMS, IPVA; II = ==adicional de até 5% do IR== pago à União sobre lucros, ganhos e rendimentos de capital. O adicional é sobre tributo federal, não sobre o ITCD.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Constituição do Estado do RS: disposições gerais e impostos do Estado]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:94` · PDF (CE-RS, p. 18)
+
+> [!question]- 28/11/2026 · P2 - Legislação Tributária Estadual (RS) · Estado informa aos municípios as operações com cartões, para o ISS (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Art. 142 da CE-RS: ==nenhuma lei limita o direito de fiscalizar== quem está ligado ao fato gerador. Cartões: ==o Estado informa aos municípios==, de forma continuada e eletrônica, para o ISS.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Constituição do Estado do RS: disposições gerais e impostos do Estado]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:52` e `:75-79` · PDF (CE-RS, p. 18)
+
 ### 27/11
 
 > [!question]- 27/11/2026 · P2 - Legislação Tributária Estadual (RS) · Etapa posterior x hipóteses em que não ocorre o diferimento (análise enxuta do lote R8 da /revisao S1)
@@ -88,6 +186,62 @@ tags:
 >
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]] — MATERIAS/P2 - Legislação Tributária Estadual (RS).md:6493
+
+> [!question]- 27/11/2026 · P2 - Legislação Tributária Estadual (RS) · restituição vai a quem provou ter pago, com acréscimos (análise enxuta do lote P10 da /slot S2)
+> **Explicação do Tutor:**
+> Se o ato não se formalizou, o imposto é restituível (art. 32, I). A restituição inclui os ==acréscimos== e vai a ==quem provou ter pago== (art. 33). Não depende de decisão judicial, que é outro inciso (II).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- ITCD: pagamento, obrigações acessórias e de terceiros]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7379
+
+> [!question]- 27/11/2026 · P2 - Legislação Tributária Estadual (RS) · soma dos Autos passa da alçada: julga a 1ª instância, com recurso depois (análise enxuta do lote P10 da /slot S2)
+> **Explicação do Tutor:**
+> A alçada de ==3.850 UPF-RS== (art. 39-A) define se o julgamento é em ==única instância==. Na mesma ação fiscal, ==somam-se== os Autos ainda não julgados. Passou do limite: julga a 1ª instância e depois cabe recurso às Câmaras. Nunca vai direto ao TARF.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: processo contencioso, recursos e definitividade]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8549
+
+> [!question]- 27/11/2026 · P2 - Legislação Tributária Estadual (RS) · recurso voluntário: 15 dias da intimação, não da decisão (análise enxuta do lote P10 da /slot S2)
+> **Explicação do Tutor:**
+> Impugnação ==30 dias==, recurso voluntário ==15 dias==. O marco é sempre a ==intimação== ou notificação, nunca a lavratura nem a data em que a decisão foi proferida.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Etapa | Prazo | Marco |
+> > | --- | --- | --- |
+> > | Impugnação | 30 dias | notificação/intimação |
+> > | Recurso voluntário | 15 dias | intimação da decisão |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: processo contencioso, recursos e definitividade]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8600
+
+> [!question]- 27/11/2026 · P2 - Legislação Tributária Estadual (RS) · art. 38: constitucionalidade da lei é indeferimento sem mérito (análise enxuta do lote P10 da /slot S2)
+> **Explicação do Tutor:**
+> O art. 38 tem cinco incisos: ==ilegitimidade==, ==intempestivo==, ==constitucionalidade da lei==, ==protelatório== (sem erro de fato, de cálculo ou divergência) e ==desistência==. A impugnação que demonstra erro material de cálculo tem mérito e é julgada.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Inciso | Hipótese |
+> > | --- | --- |
+> > | I | parte ilegítima |
+> > | II | intempestivo |
+> > | III | questiona constitucionalidade/validade da lei |
+> > | IV | protelatório (sem erro de fato, de cálculo ou divergência) |
+> > | V | desistência |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: processo contencioso, recursos e definitividade]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8523
+
+> [!question]- 27/11/2026 · P2 - Legislação Tributária Estadual (RS) · doação: quem é contribuinte e quem é solidário; nu-proprietário no usufruto (análise enxuta do lote P10 da /slot S2)
+> **Explicação do Tutor:**
+> Na doação, olhe primeiro onde mora o ==doador==. Doador no País: ele é ==contribuinte== e o donatário é ==solidário==. Doador fora do País: ==inverte==. Extinção de usufruto por morte: contribuinte é o ==nu-proprietário==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Doador | Contribuinte | Solidário |
+> > | --- | --- | --- |
+> > | No País | doador | donatário |
+> > | Fora do País | donatário | doador |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- ITCD: contribuinte e responsável]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6881
 
 ### 26/11
 

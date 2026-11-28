@@ -46,6 +46,66 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 28/11
+
+> [!calendar]- 📅 28/11/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 28/11 10:37 · Reforma Tributária · Treino de omissão de receita e presunções (art. 335) pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — ordem do último dia presumido do fato gerador
+> > Num procedimento fiscal sobre os anos de 2027 e 2028, a fiscalização encontra saldo credor na conta Caixa da Gama Ltda., hipótese que a LC nº 214/2025 trata como omissão de receita sujeita à CBS e ao IBS. Os documentos, porém, não permitem identificar o momento em que ocorreram as operações omitidas. Nos termos da LC nº 214/2025, o fato gerador presume-se ocorrido
+> >
+> > Assinale a alternativa **correta**.
+> >
+> > (A) no último dia do exercício; não sendo possível, no do período de apuração; por fim, no do período fiscalizado.
+> > (B) <mark style="background:#affad1">no último dia do período de apuração; não sendo possível, no do exercício; por fim, no do período fiscalizado.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">no último dia do período fiscalizado; não sendo possível, no do exercício; por fim, no do período de apuração.</mark>
+> > (D) no primeiro dia do período de apuração; não sendo possível, no do exercício; por fim, no do período fiscalizado.
+> > (E) na data de ciência do início do procedimento fiscal, qualquer que seja o período de apuração ou o exercício.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Se o momento do fato gerador não puder ser identificado na omissão de receita, ele se presume no ==último dia== do ==período de apuração==. Se isso não for possível, vale o do ==exercício==. Por fim, o do ==período fiscalizado==. A alternativa C marcou a ordem inversa, partindo do período fiscalizado.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca embaralha a ordem dos três períodos. A ordem certa vai do menor (apuração) ao maior (fiscalizado).
+> >
+> > > [!tip] 💡 Macete
+> > > Apuração → Exercício → Fiscalizado: do menor para o maior.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Fiscalização: omissão de receita e presunções (art. 335)]]
+> > > **Fonte:** MATERIAS/P2 - Reforma Tributária.md:1836
+>
+> > [!question]- 28/11 10:37 · Reforma Tributária · Treino de regime específico de combustíveis (art. 156-A, § 6º, I) pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — combustíveis: crédito vedado na revenda e permitido ao sujeito passivo
+> > Uma distribuidora compra óleo diesel para revender a postos. Uma transportadora, que é sujeito passivo do imposto, compra óleo diesel para abastecer a própria frota. Pelo regime específico de combustíveis e lubrificantes previsto na Constituição (EC nº 132/2023), a lei complementar deverá observar que
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">a distribuidora apropria crédito na compra para revenda, já que o produto continua circulando na cadeia.</mark>
+> > (B) o imposto incide em cada etapa da cadeia, com crédito da etapa anterior para a distribuidora e a transportadora.
+> > (C) nenhuma das duas se credita, porque a incidência única afasta qualquer crédito nas compras de combustível.
+> > (D) <mark style="background:#affad1">a distribuidora não apropria crédito na compra para revenda, e a transportadora, sujeito passivo, tem crédito.</mark>
+> > (E) o crédito da transportadora depende de ela destinar o combustível a distribuição, comercialização ou revenda.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Nos combustíveis e lubrificantes o imposto incide ==uma única vez==. É ==vedado o crédito== nas aquisições para distribuição, comercialização ou revenda, como no caso da distribuidora. É ==concedido crédito== nas aquisições feitas por sujeito passivo do imposto, como a transportadora. A alternativa A aplicou a regra geral da não cumulatividade, que o regime específico afasta.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Comprador | Crédito |
+> > > | --- | --- |
+> > > | Distribuição, comercialização ou revenda | vedado (alínea b) |
+> > > | Sujeito passivo do imposto | concedido (alínea c) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Usar a regra geral de crédito na cadeia. O regime específico decide pela finalidade da compra.
+> >
+> > > [!quote]- 📜 Texto literal — art. 156-A, § 6º, I, "b" e "c", CF (EC 132/2023)
+> > > b) será vedada a apropriação de créditos em relação às aquisições dos produtos de que trata este inciso destinados a distribuição, comercialização ou revenda;
+> > > c) será concedido crédito nas aquisições dos produtos de que trata este inciso por sujeito passivo do imposto, observado o disposto na alínea "b" e no § 1º, VIII;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Art. 156-A, § 6º: regimes específicos de tributação]]
+> > > **Fonte:** MATERIAS/P2 - Reforma Tributária.md:304
+
 ### 27/11
 
 > [!calendar]- 📅 27/11/2026 (3 dúvidas · clique para expandir)

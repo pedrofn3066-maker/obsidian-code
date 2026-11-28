@@ -8127,7 +8127,7 @@ Conforme o exemplo do autor Eliseu Martins: “_o que não é controlável pelo 
 
 Exemplo do PDF (p. 1): em março compra-se matéria-prima por R$ 2,00 e fabrica-se o produto; em abril vende-se por R$ 5,00. A receita ocorre em abril, e pela confrontação a despesa de R$ 2,00 também só em abril. Em março o valor ficou ativado no produto.
 
-**Etapas do custeio por absorção** (p. 3 e 24): **1ª)** separar custos de despesas; **2ª)** apropriar os custos diretos; **3ª)** apropriar os custos indiretos.
+**Etapas do custeio por absorção** (p. 3 e 24): **1ª)** separar custos de despesas; **2ª)** <mark style="background:rgba(255,0,0,0.25)">apropriar os custos diretos</mark>; **3ª)** apropriar os custos indiretos.
 
 **Caso do PDF** (p. 2–3): fábrica de móveis (produtos A, B e C) com os dados de fevereiro:
 
@@ -8411,7 +8411,7 @@ O PDF refaz o exemplo do heading [[#Custeio por Absorção: Caso Geral sem Depar
 | Energia (R$ 2.000,00) | potência nominal × tempo ligado: 10% / 50% / 20% / 20% | 200,00 | 1.000,00 | 400,00 | 400,00 |
 | **Total (custo primário)** | | **2.416,00** | **4.076,00** | **6.188,00** | **5.760,00** |
 
-- <mark>Custo primário</mark> = custo originário do próprio setor (a linha do total acima).
+- <mark>Custo primário</mark> = <mark style="background:rgba(255,0,0,0.25)">custo originário do próprio setor</mark> (a linha do total acima).
 - <mark>Departamentos de produção</mark>: corte, acabamento e montagem, que lidam diretamente com os produtos. <mark>Departamento de serviços</mark>: manutenção, que presta serviço aos demais (resolve problemas de equipamentos e ferramentas).
 - ⚠️ Como a manutenção **não atua diretamente nos produtos**, o trabalho não termina aqui: o custo dela precisa ser redistribuído.
 
@@ -8425,7 +8425,7 @@ O PDF refaz o exemplo do heading [[#Custeio por Absorção: Caso Geral sem Depar
 
 - ⚠️ Os custos <mark>transferidos de outro departamento</mark> são os <mark>custos secundários</mark>. Primário = nasceu no setor; secundário = veio de outro setor.
 
-**3ª etapa: produção → produtos** (p. 4–5). Com as horas-homem (hh) que cada produto usa em cada setor, calcula-se o custo do hh de cada departamento (custo total ÷ total de hh):
+**3ª etapa: produção → produtos** (p. 4–5). Com as horas-homem (hh) que cada produto usa em cada setor, calcula-se o custo do hh de cada departamento (<mark style="background:rgba(255,0,0,0.25)">custo total ÷ total de hh</mark>):
 
 | Item | Corte | Acabamento | Montagem |
 | --- | --- | --- | --- |
@@ -8479,6 +8479,60 @@ Cada produto recebe, em cada setor, hh × custo do hh. Somando os custos diretos
 
 ### Ponto de Equilíbrio
 - [x] status [dom:: 4] [peso:: 3] ✅ 2026-09-16
+
+**Conceito** (TEC Ponto de Equilíbrio, p. 1). <mark>Ponto de equilíbrio (*break-even point*) é a quantidade vendida que iguala receitas e despesas</mark>, com resultado igual a zero: é a produção mínima para a empresa não ter prejuízo.
+
+Exemplo do PDF (p. 1): custo fixo R$ 300,00, custo variável R$ 2,00 por unidade, preço de venda R$ 6,00.
+
+- Receita total = 6q; custo total = 300 + 2q.
+- No equilíbrio: 6q = 300 + 2q → 4q = 300 → **q = 75 unidades** (lucro R$ 0,00).
+
+**Leitura do gráfico** (p. 2–3). As duas funções são retas (1º grau):
+
+- **Receita** (R = 6q) passa pela origem (0, 0) e por (75, 450).
+- **Custo total** (C = 300 + 2q) começa em (0, 300), no valor do custo fixo, e passa por (75, 450).
+- As retas se cruzam em **(75, 450)**: é o PE. ⚠️ Para quantidades **maiores** que 75, a receita fica acima do custo (lucro); para **menores**, o custo fica acima da receita (prejuízo). O PDF avisa que essa interpretação de gráfico é muito cobrada.
+
+> [!warning]- Divergência no PDF (p. 3): posição das retas abaixo do PE
+> A p. 3 diz que, para quantidades menores que 75, "a reta vermelha [custo] fica abaixo da azul [receita] e temos prejuízo". Isso contradiz a p. 2 e a própria conta (em q = 0, custo 300 > receita 0). Usei o que a conta mostra: abaixo do PE, o **custo fica acima** da receita.
+
+**Fórmula** (p. 3–4). Com custo variável unitário constante:
+
+<mark>q (equilíbrio) = (custo fixo + despesa fixa) ÷ margem de contribuição unitária (MCu)</mark>
+
+- MCu = preço de venda − custo variável unitário = 6,00 − 2,00 = R$ 4,00 → q = 300 ÷ 4 = 75.
+- Cada unidade vendida contribui com a MCu para abater os fixos; dividir o fixo total pela MCu dá quantas unidades zeram o fixo.
+- ⚠️ No PDF, "custos fixos (CF)" inclui também as **despesas fixas**.
+- Dedução (p. 4): pq = CF + CV × q → q × (p − CV) = CF → q = CF ÷ MCu.
+
+**Contábil, econômico e financeiro** (p. 4–7). Em todos, o custo fixo vai no numerador e a MCu no denominador; muda só o numerador.
+
+| Ponto de equilíbrio | Igualdade | Fórmula | No exemplo do PDF |
+| --- | --- | --- | --- |
+| **Contábil (PEC)** | receita total = custo total | CF ÷ MCu | 300 ÷ 4 |
+| **Econômico (PEE)** | receita total = custo total + custo de oportunidade | (CF + custo de oportunidade) ÷ MCu | capital de R$ 2.000,00 × juros de 1% = R$ 20,00 → 320 ÷ 4 |
+| **Financeiro (PEF)** | receita total = custo total − depreciação | (CF − depreciação) ÷ MCu | depreciação de R$ 100,00 nos fixos → (300 − 100) ÷ 4 |
+
+- <mark>PEE ≥ PEC ≥ PEF</mark> (p. 7): o econômico aumenta o numerador (soma o custo de capital); o financeiro diminui (tira o que não é desembolso, como a depreciação).
+- **Custo de oportunidade** (p. 5): quanto a empresa sacrificou de remuneração ao aplicar os recursos num investimento em vez de outro de risco semelhante. Exemplo do PDF: para produzir 50 mil canetas, a fábrica deixa de fazer 60 mil lápis; esses 60 mil lápis são o custo de oportunidade.
+
+> [!tip]- Lupa: ponto de equilíbrio em três passos
+> **A ideia em uma frase:** cada unidade vendida "paga" a sua MCu contra os fixos; o PE é o número de unidades que paga o fixo inteiro.
+>
+> **Passo a passo (exemplo do PDF):**
+> 1. Ache a MCu: preço − custo variável unitário (− despesa variável unitária, quando houver): 6 − 2 = 4.
+> 2. Monte o numerador conforme o PE pedido: contábil, só os fixos (300); econômico, fixos + custo de oportunidade (300 + 20 = 320); financeiro, fixos − depreciação (300 − 100 = 200).
+> 3. Divida pela MCu. Cálculo meu, a partir dos dados do PDF (que monta as frações sem escrever o resultado): PEC = 75, PEE = 80, PEF = 50, e a ordem PEE ≥ PEC ≥ PEF se confirma.
+>
+> **O erro clássico:** (a) mexer no denominador: custo de oportunidade e depreciação mudam **só o numerador**; (b) esquecer as despesas fixas no numerador ou a despesa variável (comissão, imposto sobre a venda) na MCu, como nas provas da FCC abaixo; (c) inverter a ordem e achar que o financeiro é o maior (ele tira a depreciação, então é o menor).
+
+> [!info]- Ponte
+> - [[#Margem de Contribuição]]: a fórmula da MCu (preço − custo variável − despesa variável unitária) que vai no denominador; ali está a SEFAZ-CE 2026 Q57 (576.000 ÷ 64 = 9.000).
+> - Provas FCC que cobraram o PE contábil por conta: [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q68]], [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q57]], [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q70]] e [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q34]] (impostos de 20% e comissão de 7% saem da MCu).
+> - [[Questoes/Pontos/2026-11-06 C03 CUST (Ninja - FCC) - Guruja|Pontos do caderno C03 CUST (06/11)]]: o ponto de caderno do tópico (lucro desejado somado aos fixos; margem de segurança), que este PDF não traz.
+> - [[#Alavancagem Operacional (GAO)]]: o GAO é mais alto perto do ponto de equilíbrio.
+> - [[#3. Classificação dos Custos]]: fixo × variável, base das duas retas.
+> - Você errou o tópico em caderno de 09/09 (44%).
 
 ⚠️ Quando o ponto de equilíbrio contábil resulta em valor fracionário (ex.: 7,5 dias) mas a unidade de medida do enunciado só admite valores inteiros (ex.: aluguel cobrado por diária integral), **arredonda-se para cima** — não é possível "empatar o jogo" com fração de diária, então o ponto de equilíbrio real passa a ser 8,0 dias.
 

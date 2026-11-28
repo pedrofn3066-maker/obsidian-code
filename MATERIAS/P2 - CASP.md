@@ -1477,7 +1477,7 @@ Já foi cobrada em peso no concurso da SEFAZ/PI.
 
 **Objetivos do sistema de custos:** mensurar/evidenciar os custos dos bens e serviços entregues à sociedade; apoiar a **avaliação de desempenho** (comparação entre entidades, públicas ou privadas); subsidiar decisões de **comprar ou alugar / produzir ou terceirizar**; apoiar **planejamento e orçamento**; direcionar políticas de **contingenciamento**; apoiar o monitoramento do planejamento estratégico.
 
-⚠️ **Perda não é custo:** perdas por **redução ao valor recuperável**, indenizações e catástrofes **não** são atribuídas aos objetos de custo. O custo do período é apurado pelo **regime de competência**, independentemente da execução orçamentária.
+⚠️ **Perda não é custo:** perdas por **redução ao valor recuperável**, <mark style="background:rgba(255,0,0,0.25)">indenizações e catástrofes</mark> **não** são atribuídas aos objetos de custo. O custo do período é apurado pelo **regime de competência**, independentemente da execução orçamentária.
 
 > [!quote]- Texto literal: usuários e características (NBC TSP 34, via PDF 21 p.9)
 > O usuário da informação de custos é qualquer pessoa ou entidade que utiliza a informação de custos para [...] subsidiar os processos de planejamento, tomada de decisão, monitoramento, avaliação de desempenho, transparência, prestação de contas e responsabilização. Os principais usuários da informação de custos são os gestores [...] São características qualitativas da informação de custos: relevância, representação fidedigna, compreensibilidade, tempestividade, comparabilidade e verificabilidade. As restrições [...] são materialidade, custo-benefício e alcance do equilíbrio apropriado entre as características qualitativas.
@@ -1523,11 +1523,11 @@ Cada entidade **deve** identificar, acumular e relatar seus custos em **base reg
 
 ⚠️ Uma vez adotado, o método deve ser usado **consistentemente**, para comparabilidade intertemporal — mudanças exigem documentação e explicação dos efeitos.
 
-**Análise comparativa entre entidades:** quando a comparação incide sobre o objeto de custo **final**, recomenda-se **absorção integral (pleno)** — evita subestimar os insumos consumidos. Quando incide sobre objetos **intermediários**, o método fica a critério da entidade.
+**Análise comparativa entre entidades:** <mark style="background:rgba(255,0,0,0.25)">quando a comparação incide sobre o objeto de custo</mark> **final**, recomenda-se **absorção integral (pleno)** — evita subestimar os insumos consumidos. Quando incide sobre objetos **intermediários**, o método fica a critério da entidade.
 
 #### Divulgação
 
-Recomendável relatório de custos em base regular, **periodicidade mínima anual**. Os relatórios devem vir acompanhados de **notas explicativas** sobre: o modelo de gerenciamento de custos (objetos, método, bases de mensuração), avaliação de fatores de desempenho, e predições de desempenho esperado.
+<mark style="background:rgba(255,0,0,0.25)">Recomendável relatório de custos em base regular</mark>, **periodicidade mínima anual**. Os relatórios devem vir acompanhados de **notas explicativas** sobre: o modelo de gerenciamento de custos (objetos, método, bases de mensuração), avaliação de fatores de desempenho, e predições de desempenho esperado.
 
 Relacionado: [[#- Regimes orçamentário e patrimonial\|Regimes Orçamentário e Patrimonial]], mesma lógica de regime de competência aplicada aos custos.
 
@@ -1932,7 +1932,7 @@ Estados, Distrito Federal e Municípios contribuem para a formação do **FUNDEB
 > **Como cobrou:** conceito — a certa é "(D) Registrar o ato administrativo em contas de compensação para evidenciar a obrigação potencial decorrente do contrato assinado". A nota só liga as classes 7 e 8 (controle) aos contingentes; o registro de contrato assinado em compensação não é dito.
 > **Lastro:** PDF p. 7 · [[IBAM 2025 - Mauá - AFTM#Q38]]
 
-⚠️ **As duas perguntas-padrão de "quais classes":** a banca dá uma operação e pergunta quais classes são usadas **numa determinada natureza de informação**. (1) Arrecadação de receita tributária, na natureza **orçamentária**: usa **apenas a classe 6** (`D 6.2.1.1 Receita a Realizar / C 6.2.1.2 Receita Realizada`) — FCC Pref. SP 2012. (2) Venda de imobilizado **com ganho**, na natureza **patrimonial**: usa as classes **1 e 4** (baixa do ativo na 1 + VPA de ganho na 4) — ESAF.
+⚠️ **As duas perguntas-padrão de "quais classes":** a banca dá uma operação e pergunta quais classes são usadas **numa determinada natureza de informação**. (1) <mark style="background:rgba(255,0,0,0.25)">Arrecadação de receita tributária, na natureza</mark> **orçamentária**: usa **apenas a classe 6** (`D 6.2.1.1 Receita a Realizar / C 6.2.1.2 Receita Realizada`) — FCC Pref. SP 2012. (2) Venda de imobilizado **com ganho**, na natureza **patrimonial**: usa as classes **1 e 4** (baixa do ativo na 1 + VPA de ganho na 4) — ESAF.
 
 > [!tip]- Lupa: antes de escolher a classe, veja a natureza pedida
 > **A ideia em uma frase:** cada natureza tem suas classes (patrimonial = 1–4; orçamentária = 5–6; controle = 7–8), e a banca troca a natureza para mudar o gabarito da mesma operação.
@@ -1998,10 +1998,10 @@ O bizu avisa que as questões sobre o 5º nível são **muito frequentes**. É <
 | Dígito | Nível | Na consolidação |
 | --- | --- | --- |
 | 1 | Consolidação | **não** será excluído |
-| 2 | Intra | excluído **dentro do mesmo ente** |
+| 2 | <mark style="background:rgba(255,0,0,0.25)">Intra</mark> | excluído **dentro do mesmo ente** |
 | 3 | Inter União | excluído ente × União |
 | 4 | Inter Estado | excluído ente × Estado |
-| 5 | Inter Município | excluído ente × Município |
+| 5 | <mark style="background:rgba(255,0,0,0.25)">Inter Município</mark> | excluído ente × Município |
 
 - **Detalhamento:** o ente só detalha a conta nos níveis **posteriores** ao que o PCASP traz (até o 6º nível no PCASP, só a partir do 7º), com <mark style="background:#fff88f">exceção do 5º nível</mark> das contas patrimoniais, que obrigatoriamente é classificado em Intra OFSS, Inter OFSS (União, estados ou municípios) ou Consolidação (§1.4.3).
 - **Uso obrigatório quando previsto:** o PCASP restringiu o detalhamento do 5º nível às contas relevantes para a consolidação; onde ele estiver previsto, o uso é obrigatório. Onde o PCASP prever só o dígito 1, o ente pode criar o 2 (§1.4.4).
@@ -2042,7 +2042,7 @@ O bizu avisa que as questões sobre o 5º nível são **muito frequentes**. É <
 Atributos são características próprias que distinguem uma conta das outras no plano; podem vir de conceito teórico, da lei ou do sistema operacional (Bizu Guruja CASP.4701.128372, §1.5).
 
 - **Conceituais:** **código** (estrutura numérica), **título/nome**, **função** (natureza dos atos e fatos registráveis) e **natureza do saldo**: devedora (saldo predominantemente devedor), credora (predominantemente credor) ou **mista/híbrida** (saldo devedor ou credor).
-- **Legais:** indicador do **superávit financeiro**, atributos **Financeiro (F)** e **Permanente (P)**, e indicador da **dívida consolidada líquida**.
+- **Legais:** indicador do **superávit financeiro**, atributos **Financeiro (F)** e **Permanente (P)**, <mark style="background:rgba(255,0,0,0.25)">e indicador da</mark> **dívida consolidada líquida**.
 
 > [!quote]- Texto literal: atributos da conta contábil (Bizu Guruja CASP.4701.128372, §1.5)
 > Atributos da conta contábil são características próprias que as distinguem de outras contas do plano de contas. Os atributos podem ser decorrentes de conceitos teóricos, da lei ou do sistema operacional utilizado.
@@ -2058,7 +2058,7 @@ Atributos são características próprias que distinguem uma conta das outras no
 
 O MCASP dispõe de quatro regras de integridade (lançamentos contábeis; pagamento e recebimento; equações contábeis; consistência dos registros e saldos). O bizu manda dar atenção, principalmente, às **duas primeiras** (Bizu Guruja CASP.4701.128372, §1.6):
 
-- **Regra 1 — Lançamentos:** partidas dobradas, debitando e creditando contas da **mesma natureza de informação**; <mark style="background:#fff88f">os lançamentos fecham dentro das classes 1 a 4, ou 5 e 6, ou 7 e 8</mark>. Os totais a débito e a crédito de mesma natureza devem ser iguais.
+- **Regra 1 — Lançamentos:** partidas dobradas, <mark style="background:rgba(255,0,0,0.25)">debitando e creditando contas da</mark> **mesma natureza de informação**; <mark style="background:#fff88f">os lançamentos fecham dentro das classes 1 a 4, ou 5 e 6, ou 7 e 8</mark>. Os totais a débito e a crédito de mesma natureza devem ser iguais.
 - **Regra 2 — Pagamento e recebimento:** conta com atributo **Permanente (P)** só se movimenta em contrapartida a VPA ou VPD; a outra conta P, para reclassificar ativo ou passivo; ou conta **Financeiro (F)**, para troca do atributo, **exclusivamente** quando houver a execução orçamentária da despesa ou da receita.
 - **Regra 3 — Equações contábeis:** quatro conferências de saldos (patrimoniais; passivo financeiro e execução orçamentária; disponibilidade de recursos; fixação da despesa). <mark style="background:#fff88f">Patrimonial: classe 1 + classe 3 (devedoras) = classe 2 + classe 4 (credoras)</mark>. Fixação da despesa: 5.2.2.1 Dotação + 5.2.2.2 Créditos Recebidos = 6.2.2.1 Disponibilidades de Crédito + 6.2.2.2 Créditos Concedidos. Os quadros completos estão no texto literal abaixo.
 - **Regra 4 — Consistência (análise pelo balancete):** saldo **invertido**; classificação inadequada de receitas e despesas; uso indevido de conta (ex. do bizu: escola com saldo em "Aeronaves"); saldos irrisórios ou sem movimento; e contas "Outros(as)" limitadas a <mark style="background:#fff88f">10% do total do grupo</mark>.
@@ -2118,7 +2118,7 @@ O MCASP dispõe de quatro regras de integridade (lançamentos contábeis; pagame
 
 Segundo o MCASP 11ª ed., transcrito no bizu (Bizu Guruja CASP.4701.128372, §1.7):
 
-- **Balanço Patrimonial:** classes **1** (Ativo) e **2** (Passivo e Patrimônio Líquido).
+- **Balanço Patrimonial:** classes **1** (Ativo) e **2** <mark style="background:rgba(255,0,0,0.25)">(Passivo e Patrimônio Líquido)</mark>.
 - **DVP:** classes **3** (VPD) e **4** (VPA).
 
 > [!quote]- Texto literal: PCASP e balanços (MCASP 11ª ed., transcrito no Bizu Guruja CASP.4701.128372, §1.7)
@@ -2602,7 +2602,7 @@ Tudo o que não se enquadra é **não circulante**.
 
 Imobilizado · propriedade para investimento · intangível · ativos financeiros · investimentos por equivalência patrimonial · estoques · valores a receber de transação **sem** contraprestação (impostos, transferências) · contas a receber de transação **com** contraprestação · caixa e equivalentes · tributos e transferências a pagar · contas a pagar de transação com contraprestação · provisões · passivos financeiros · participação de não controladores (<mark style="background:rgba(255,0,0,0.25)">destacada no PL</mark>) · patrimônio líquido atribuível à controladora.
 
-⚠️ **Três itens novos da revisão R1 (2026)**, ligados a normas que não existiam em 2018: **ativos mantidos para negociação/venda** (grupos de alienação, conforme NBC TSP 36 — Ativo Não Circulante Mantido para Venda e Operação Descontinuada) · **<mark style="background:rgba(255,0,0,0.25)">passivos de benefícios sociais</mark>** · **passivos incluídos em grupos de alienação mantidos para venda** (mesma NBC TSP 36).
+⚠️ **Três itens novos da revisão R1 (2026)**, <mark style="background:rgba(255,0,0,0.25)">ligados a normas que não existiam em 2018</mark>: **ativos mantidos para negociação/venda** (grupos de alienação, conforme NBC TSP 36 — Ativo Não Circulante Mantido para Venda e Operação Descontinuada) · **<mark style="background:rgba(255,0,0,0.25)">passivos de benefícios sociais</mark>** · **passivos incluídos em grupos de alienação mantidos para venda** (mesma NBC TSP 36).
 
 ⚠️ A norma **<mark style="background:rgba(255,0,0,0.25)">não determina ordem nem formato</mark>** de apresentação das contas — só o conteúdo mínimo.
 

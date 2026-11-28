@@ -1018,7 +1018,7 @@ O empenho gera **passivo financeiro** (art. 105, § 3º, da Lei 4.320: dívidas 
 | Modalidade | Quando | Exemplo do PDF |
 | --- | --- | --- |
 | **Estimativo** (art. 60, § 2º) | valor que **não se pode determinar** | água, energia e telefone |
-| **Global** (art. 60, § 3º) | valor conhecido, despesa **sujeita a parcelamento** | suporte técnico de informática, pago conforme as manutenções ao longo do contrato |
+| **Global** (art. 60, § 3º) | <mark style="background:rgba(255,0,0,0.25)">valor conhecido, despesa</mark> **<mark style="background:rgba(255,0,0,0.25)">sujeita a parcelamento</mark>** | suporte técnico de informática, pago conforme as manutenções ao longo do contrato |
 | **Ordinário** | valor conhecido, **pago de uma só vez** | compra de material de consumo |
 
 - **Reforço:** se o empenho for **insuficiente**, reforça-se pela diferença; não é preciso anular e empenhar de novo.
@@ -1064,7 +1064,7 @@ O empenho gera **passivo financeiro** (art. 105, § 3º, da Lei 4.320: dívidas 
 
 **Pagamento e ordem de pagamento** (TEC Estágios, p. 13–14 e 19). O pagamento é o **terceiro e último** estágio: a entrega do numerário ao fornecedor, depois do empenho e da liquidação. A **ordem de pagamento** (art. 64) é só o despacho formal da autoridade competente que determina o pagamento; quem processa o pagamento são os serviços de contabilidade. Na ordem dos atos, a ordem de pagamento vem **entre** a liquidação e o pagamento. O art. 65 trata do meio de pagamento.
 
-⚠️ **Pagamento antecipado** (Decreto 93.872, art. 38): não é a regra. Admite-se, com as indispensáveis cautelas ou garantias, o pagamento de **parcela contratual** na vigência do contrato, na forma nele prevista.
+⚠️ **Pagamento antecipado** (Decreto 93.872, art. 38): não é a regra. Admite-se, com as indispensáveis cautelas ou garantias, o pagamento de **parcela contratual** <mark style="background:rgba(255,0,0,0.25)">na vigência do contrato, na forma nele prevista</mark>.
 
 ⚠️ O Cebraspe já trocou os conceitos: atribuiu ao **pagamento** a "averiguação do direito adquirido pelo credor" (que é a liquidação) (TCU, **errado**, p. 14), e chamou a **liquidação** de "último estágio" (TCE-ES, **errado**, p. 15).
 

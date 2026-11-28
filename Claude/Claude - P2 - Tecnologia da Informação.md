@@ -19,6 +19,129 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] — MATERIAS/P2 - Tecnologia da Informação.md:454
 
+> [!question]- 27/11/2026 · P2 - Tecnologia da Informação · gestor da informação define as autorizações; administrador de sistemas implementa (análise enxuta do lote P7 da /slot S5)
+> **Explicação do Tutor:**
+> O ==gestor da informação== **define** as autorizações de acesso lógico. O ==administrador de sistemas== **implementa** o que foi definido. O ==gestor do usuário== só pede mudanças, o ==custodiante== cuida da proteção física e o ==auditor== só confere. Na prova, pergunte se o papel decide, executa ou verifica.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ator | O que faz com o acesso |
+> > | --- | --- |
+> > | Gestor da Informação | define e gerencia |
+> > | Administrador de Sistemas | implementa o que foi definido |
+> > | Gestor do Usuário | pode pedir alteração, não decide |
+> > | Auditor de Segurança | verifica a conformidade |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Tecnologia da Informação#Conceitos de Governança de TI]] — MATERIAS/P2 - Tecnologia da Informação.md:1043; MATERIAS/P2 - Tecnologia da Informação.md:1048
+
+> [!question]- 27/11/2026 · P2 - Tecnologia da Informação · 4 temas de controles: organizacionais, pessoal, físicos e tecnológicos (análise enxuta do lote P7 da /slot S5)
+> **Explicação do Tutor:**
+> A ISO 27002:2022 tem ==4 temas==: organizacionais, pessoal, físicos e tecnológicos. ==Preventivo/detectivo/corretivo== são tipos, ==CID== são propriedades, e ==identificar/proteger/detectar/responder== são conceitos de segurança cibernética. Antes de marcar, diga a qual das 4 listas a pergunta se refere.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Classificação | Itens |
+> > | --- | --- |
+> > | Temas (4) | organizacionais, pessoal, físicos, tecnológicos |
+> > | Tipos | preventivo, detectivo, corretivo |
+> > | Propriedades | confidencialidade, integridade, disponibilidade |
+> > | Segurança cibernética | identificar, proteger, detectar, responder |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Tecnologia da Informação#- ISO/IEC 27002 — Controles de Segurança da Informação]] — MATERIAS/P2 - Tecnologia da Informação.md:1058
+
+> [!question]- 27/11/2026 · P2 - Tecnologia da Informação · propriedades são confidencialidade, integridade e disponibilidade (análise enxuta do lote P7 da /slot S5)
+> **Explicação do Tutor:**
+> ==Propriedades== = ==CID== (confidencialidade, integridade, disponibilidade). Preventivo, detectivo e corretivo são o ==tipo== de controle, e não propriedade. Associe cada lista ao seu rótulo: propriedades = CID, tipos = efeito sobre a ameaça, temas = 4 grupos da norma.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Lista | Itens |
+> > | --- | --- |
+> > | Propriedades | confidencialidade, integridade, disponibilidade |
+> > | Tipos | preventivo, detectivo, corretivo |
+> > | Temas | organizacional, pessoal, físico, tecnológico |
+> > | Cibernética | identificar, proteger, detectar, responder |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Tecnologia da Informação#- ISO/IEC 27002 — Controles de Segurança da Informação]] — MATERIAS/P2 - Tecnologia da Informação.md:1066
+
+> [!question]- 27/11/2026 · P2 - Tecnologia da Informação · controles da 27002 ficam no Anexo da 27001 (análise enxuta do lote P7 da /slot S5)
+> **Explicação do Tutor:**
+> A ==27001== pede o SGSI e traz o Anexo. A ==27002== detalha os controles, em 4 grupos, entre eles preventivos, detectivos e corretivos. Anexo da 27001 → controles da 27002, nunca o contrário.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Tecnologia da Informação#- ISO/IEC 27002 — Controles de Segurança da Informação]] — MATERIAS/P2 - Tecnologia da Informação.md:1059
+
+> [!question]- 27/11/2026 · P2 - Tecnologia da Informação · dado do usuário sem validação é Injection (análise enxuta do lote P7 da /slot S5)
+> **Explicação do Tutor:**
+> Memorize as 4 marcas: ==Injection== = dado sem validação, ==Broken Access Control== = ação sem login, ==Cryptographic Failures== = senha em claro, ==Identification and Authentication Failures== = força bruta.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Categoria | Marca |
+> > | --- | --- |
+> > | Injection | dado sem validação |
+> > | Broken Access Control | ação sem login |
+> > | Cryptographic Failures | senha em claro |
+> > | Identification and Authentication Failures | força bruta |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Tecnologia da Informação#- ISO/IEC 27002 — Controles de Segurança da Informação]] — MATERIAS/P2 - Tecnologia da Informação.md:1082
+
+> [!question]- 27/11/2026 · P2 - Tecnologia da Informação · utilidade = o que faz; garantia = como funciona (análise enxuta do lote P7 da /slot S5)
+> **Explicação do Tutor:**
+> Pergunte se o requisito é função (==utilidade==) ou desempenho e qualidade (==garantia==). Disponibilidade, capacidade, segurança e continuidade são sempre garantia.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Utilidade | Garantia |
+> > | --- | --- | --- |
+> > | Frase | o que faz | como funciona |
+> > | Adequação | propósito | uso |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Tecnologia da Informação#Conceitos-chave de gerenciamento de serviços]] — MATERIAS/P2 - Tecnologia da Informação.md:1259
+
+> [!question]- 27/11/2026 · P2 - Tecnologia da Informação · SVS contém a CVS e as práticas, não o inverso (análise enxuta do lote P7 da /slot S5)
+> **Explicação do Tutor:**
+> O ==SVS== é a caixa grande e contém a ==CVS== (6 atividades) e as ==práticas== (34). Entradas: ==oportunidade e demanda==. Saída: ==valor==. Se o item disser que a CVS é composta pelo SVS ou pelas práticas, está invertido.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Tecnologia da Informação#Sistema de Valor de Serviço (SVS)]] — MATERIAS/P2 - Tecnologia da Informação.md:1338
+
+> [!question]- 27/11/2026 · P2 - Tecnologia da Informação · Gestor da informação decide o acesso; gestor do usuário só solicita (análise enxuta do lote P8 da /slot S5)
+> **Explicação do Tutor:**
+> ==Gestor da informação== decide o acesso lógico. ==Gestor do usuário== solicita, ==administrador== implementa e ==auditor== verifica. Na prova, procure o verbo: decidir, solicitar, implementar ou verificar.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ator | Papel no acesso |
+> > |---|---|
+> > | Gestor da informação | decide |
+> > | Gestor do usuário | solicita |
+> > | Administrador de sistemas | implementa |
+> > | Auditor de segurança | verifica |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Tecnologia da Informação#Conceitos de Governança de TI]] — MATERIAS/P2 - Tecnologia da Informação.md:1043
+
+> [!question]- 27/11/2026 · P2 - Tecnologia da Informação · Tipos de controle × propriedades × conceitos cibernéticos (análise enxuta do lote P8 da /slot S5)
+> **Explicação do Tutor:**
+> São ==três listas== diferentes. ==Tipos== de controle: preventivo, detectivo e corretivo. ==Propriedades==: CID (confidencialidade, integridade, disponibilidade). ==Cibernética==: identificar, proteger, detectar e responder. Na prova, confira se o rótulo bate com os itens.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Lista | Itens |
+> > |---|---|
+> > | Tipos de controle | preventivo, detectivo, corretivo |
+> > | Propriedades | confidencialidade, integridade, disponibilidade |
+> > | Cibernética | identificar, proteger, detectar, responder |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Tecnologia da Informação#- ISO/IEC 27002 — Controles de Segurança da Informação]] — MATERIAS/P2 - Tecnologia da Informação.md:1061
+
+> [!question]- 27/11/2026 · P2 - Tecnologia da Informação · Controles da 27002 no Anexo da 27001; 4 grupos, não só tecnológicos (análise enxuta do lote P8 da /slot S5)
+> **Explicação do Tutor:**
+> ==27001== é a norma do SGSI e traz o Anexo. ==27002== detalha os controles, em ==4 grupos==. Desconfie de "só" e "apenas" em alternativa que começa certa.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Tecnologia da Informação#- ISO/IEC 27002 — Controles de Segurança da Informação]] — MATERIAS/P2 - Tecnologia da Informação.md:1059
+
 ### 26/11
 
 > [!question]- 26/11/2026 · P2 - Tecnologia da Informação · verificação e auditoria da qualidade são avaliação, custo da conformidade (análise enxuta do lote R4 da /revisao)

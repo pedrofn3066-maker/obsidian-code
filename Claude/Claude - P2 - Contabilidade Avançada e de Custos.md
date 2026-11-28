@@ -8,6 +8,35 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 28/11
+
+> [!question]- 28/11/2026 · P2 - Contabilidade Avançada e de Custos · custo primário = o que nasceu no próprio departamento (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Primário × secundário = ==origem do custo no setor==. Primário: nasceu ali (1ª etapa, indiretos → departamentos). Secundário: ==veio transferido== de outro setor (2ª etapa, serviços → produção). Não confundir com direto × indireto.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Custo | Origem | Exemplo do PDF |
+> > | --- | --- | --- |
+> > | Primário | nasceu no próprio setor | corte: R$ 4.076,00 |
+> > | Secundário | transferido de outro setor | corte: + R$ 966,40 da manutenção |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Departamentalização]] — MATERIAS/P2 - Contabilidade Avançada e de Custos.md:8414 e :8426 (TEC Departamentalização, p. 1–4)
+
+> [!question]- 28/11/2026 · P2 - Contabilidade Avançada e de Custos · custo do hh usa só as hh do próprio departamento (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Custo do hh = ==custo total do departamento ÷ hh do próprio departamento== (o total já inclui o secundário). Depois, produto recebe hh dele no setor × custo do hh. Nunca dividir pelo total de hh da fábrica.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Departamentalização]] — MATERIAS/P2 - Contabilidade Avançada e de Custos.md:8428 e tabela :8437 (TEC Departamentalização, p. 4–5)
+
+> [!question]- 28/11/2026 · P2 - Contabilidade Avançada e de Custos · diretos são apropriados antes do rateio dos indiretos (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> Absorção em 3 etapas: ==separar custos de despesas== → ==apropriar diretos== → ==ratear indiretos==. Os diretos vêm antes porque, no caso do PDF, a proporção deles (55/30/15) é a base do rateio dos indiretos.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Custeio por Absorção: Caso Geral sem Departamentalização]] — MATERIAS/P2 - Contabilidade Avançada e de Custos.md:8130 (Cap. TEC Custeio, p. 3 e 24)
+
 ### 26/11
 
 > [!question]- 26/11/2026 · P2 - Contabilidade Avançada e de Custos · adicional declarado depois do período não é contabilizado; estatuto omisso alterado: piso de 25% (análise enxuta do lote R3 da /revisao)

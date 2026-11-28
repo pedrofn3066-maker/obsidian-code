@@ -215,8 +215,12 @@ const semPont = s => s.replace(/[;:.\s]+$/, '');
 async function acharHeading(heading, nota) {
   const idx = await indice(); const h = heading.trim();
   return idx.find(x => x.heading === h && (!nota || x.nota === nota)) || idx.find(x => x.heading === h)
-    || idx.find(x => semPont(x.heading) === semPont(h) && (!nota || x.nota === nota)) || idx.find(x => semPont(x.heading.replace(/^- /, '')) === semPont(h.replace(/^- /, ''))) || null;
+    || idx.find(x => semPont(x.heading) === semPont(h) && (!nota || x.nota === nota)) || idx.find(x => semPont(x.heading.replace(/^- /, '')) === semPont(h.replace(/^- /, '')))
+    // último recurso: o plano tira a numeração ("2. REFORMAS NO BRASIL" vira "REFORMAS NO BRASIL")
+    || (() => { const k = canonHeading(h); if (!k) return null; return idx.find(x => canonHeading(x.heading) === k && (!nota || x.nota === nota)) || idx.find(x => canonHeading(x.heading) === k); })()
+    || null;
 }
+const canonHeading = s => semPont(String(s || '').replace(/^-\s+/, '').replace(/^(?:\d+(?:\.\d+)*[.)\-–]?|[IVXLC]+[.)\-–])\s+/, '')).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/\s+/g, ' ').trim();
 let LOGS = null;
 async function logsTodos() {
   if (LOGS) return LOGS;

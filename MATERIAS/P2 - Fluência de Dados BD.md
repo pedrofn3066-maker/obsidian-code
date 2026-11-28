@@ -68,9 +68,9 @@ Se aparecer no edital baiano, é bloco de vantagem quase total: material escasso
 
 **SGBD e sistema de banco de dados** *(TEC · SGBD, p. 1–2)*
 
-<mark>SGBD</mark> = conjunto de programas que **cria e mantém** um banco de dados (dá suporte à criação, consulta e manutenção dos dados). Ex.: Oracle, MySQL, PostgreSQL, SQL Server. <mark>Sistema de banco de dados</mark> = banco de dados **+** SGBD.
+<mark>SGBD</mark> = <mark style="background:rgba(255,0,0,0.25)">conjunto de programas que</mark> **<mark style="background:rgba(255,0,0,0.25)">cria e mantém</mark>** um banco de dados (dá suporte à criação, consulta e manutenção dos dados). Ex.: Oracle, MySQL, PostgreSQL, SQL Server. <mark>Sistema de banco de dados</mark> = banco de dados **+** SGBD.
 
-⚠️ Banco de dados (os dados) ≠ SGBD (o software) ≠ sistema de banco de dados (os dois juntos).
+⚠️ Banco de dados (os dados) ≠ <mark style="background:rgba(255,0,0,0.25)">SGBD (o software)</mark> ≠ sistema de banco de dados (os dois juntos).
 
 Fluxo: os **programas de aplicação** consultam ou manipulam (inserem, atualizam, excluem) os dados; o comando SQL é recebido pelo SGBD, que acessa o banco e devolve o resultado. No exemplo do PDF, o caixa da loja física e o site de compras são duas aplicações que acessam o mesmo banco de produtos e estoque (p. 2).
 
@@ -81,17 +81,17 @@ Fluxo: os **programas de aplicação** consultam ou manipulam (inserem, atualiza
 | Característica | O que significa |
 | --- | --- |
 | <mark>Natureza autodescritiva</mark> | O SGBD contém a descrição detalhada da própria estrutura (estrutura de cada arquivo, tipos, restrições), guardada no **catálogo de dados**. No processamento tradicional, cada aplicação precisa conhecer a estrutura do arquivo. |
-| <mark>Isolamento entre programas e dados + abstração de dados</mark> | Os programas **não precisam ser alterados** quando a estrutura do banco muda: é a **independência de dados do programa**. A **abstração de dados** é a característica que a permite: o SGBD dá uma representação abstrata, sem detalhes de implementação. |
+| <mark>Isolamento entre programas e dados + abstração de dados</mark> | Os programas **não precisam ser alterados** quando a estrutura do banco muda: é a **<mark style="background:rgba(255,0,0,0.25)">independência de dados do programa</mark>**. A **abstração de dados** é a característica que a permite: o SGBD dá uma representação abstrata, sem detalhes de implementação. |
 | <mark>Múltiplas visões</mark> | Para cada grupo de usuários são exibidas **apenas as informações de seu interesse**. |
-| <mark>Compartilhamento de dados e transação multiusuário</mark> | Vários usuários e aplicações acessam os mesmos dados; o SGBD precisa **garantir o controle de concorrência**. As transações são unidades lógicas de trabalho que auxiliam o controle de concorrência e a consistência, com as quatro propriedades atomicidade, consistência, isolamento e durabilidade. |
+| <mark>Compartilhamento de dados e transação multiusuário</mark> | Vários usuários e aplicações acessam os mesmos dados; o SGBD precisa **garantir o controle de concorrência**. As transações são unidades lógicas de trabalho que auxiliam o controle de concorrência e a consistência, com as quatro propriedades <mark style="background:rgba(255,0,0,0.25)">atomicidade, consistência, isolamento e durabilidade</mark>. |
 
 > [!tip]- Lupa: abstração × independência de dados do programa
 > **A ideia em uma frase:** a independência de dados do programa é o **resultado** (a aplicação não muda quando a estrutura muda) e a abstração de dados é o **meio** que a viabiliza (a aplicação enxerga o dado sem os detalhes de como ele é guardado).
 >
 > **O passo a passo:**
 > 1. Abstração: o SGBD sabe quantos bytes o campo `data` ocupa e onde ele está no disco, mas só informa à aplicação que o campo devolve uma data no formato dd/mm/aaaa (TEC · SGBD, p. 3–4).
-> 2. Independência: se um campo novo é incluído na tabela, nada muda para os programas que acessavam os outros dados da mesma tabela (p. 3).
-> 3. Contraste: no processamento de arquivos a estrutura está **embutida nos programas**; incluir um campo no arquivo obriga a alterar a aplicação (p. 3).
+> 2. Independência: se um campo novo é incluído na tabela, <mark style="background:rgba(255,0,0,0.25)">nada muda para os programas</mark> que acessavam os outros dados da mesma tabela (p. 3).
+> 3. Contraste: no processamento de arquivos a estrutura está **<mark style="background:rgba(255,0,0,0.25)">embutida nos programas</mark>**; incluir um campo no arquivo obriga a alterar a aplicação (p. 3).
 >
 > **O erro clássico:** a banca inverte a comparação e diz que, no processamento tradicional de arquivos, as aplicações "não precisam conhecer" a estrutura dos dados (é o contrário), ou troca causa e efeito entre abstração e independência.
 
@@ -134,9 +134,9 @@ Antes dos SGBDs, cada setor mantinha seus próprios **arquivos esparsos**, com d
 | Redução de redundância | minimiza a duplicação desnecessária |
 | Minimização da inconsistência | menos informação conflitante ou desatualizada |
 | Melhoria na segurança | controle de acesso e permissões pelo SGBD |
-| Garantia de integridade | chaves primárias e estrangeiras e restrições de domínio |
+| Garantia de integridade | <mark style="background:rgba(255,0,0,0.25)">chaves primárias e estrangeiras e restrições de domínio</mark> |
 | Suporte a transações | propriedades ACID |
-| Padronização | estruturas, formatos e linguagens padronizadas (SQL) |
+| Padronização | <mark style="background:rgba(255,0,0,0.25)">estruturas, formatos e linguagens padronizadas (SQL)</mark> |
 | Conciliação de conflitos | harmoniza necessidades de acesso de vários usuários e departamentos |
 
 

@@ -8,6 +8,28 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 28/11
+
+> [!question]- 28/11/2026 · P2 - Reforma Tributária · ordem do último dia presumido do fato gerador (análise enxuta do lote R3 da /revisao S1)
+> **Explicação do Tutor:**
+> Omissão de receita com momento não identificável (art. 335, § 3º): presume-se o ==último dia== do ==período de apuração==. Sem isso, do ==exercício==. Sem isso, do ==período fiscalizado==. Vai sempre do menor período para o maior.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Fiscalização: omissão de receita e presunções (art. 335)]] — MATERIAS/P2 - Reforma Tributária.md:1836
+
+> [!question]- 28/11/2026 · P2 - Reforma Tributária · combustíveis: crédito vedado na revenda e permitido ao sujeito passivo (análise enxuta do lote R3 da /revisao S1)
+> **Explicação do Tutor:**
+> Combustíveis têm ==incidência única==. Revenda e distribuição: ==crédito vedado==. Sujeito passivo que compra: ==crédito concedido==. Pergunte sempre qual é a destinação da compra.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Comprador | Crédito |
+> > | --- | --- |
+> > | Distribuição, comercialização ou revenda | vedado (alínea b) |
+> > | Sujeito passivo do imposto | concedido (alínea c) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Art. 156-A, § 6º: regimes específicos de tributação]] — MATERIAS/P2 - Reforma Tributária.md:304
+
 ### 27/11
 
 > [!question]- 27/11/2026 · P2 - Reforma Tributária · Quórum cumulativo: maioria absoluta dos dois blocos, população só no estadual (análise enxuta do lote P3 da /slot S3; corrigido em 27/11)

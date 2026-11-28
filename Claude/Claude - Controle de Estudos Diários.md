@@ -16,6 +16,71 @@ tags:
 
 ### Novembro 2026
 
+> [!calendar]- 📅 28/11/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** Diferimento do art. 31 transfere a responsabilidade ao destinatário; o do art. 25 não transfere (lote R2 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** Procurador deve ser advogado da OAB; sem prova de habilitação cabe caução de rato (lote R2 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** Alínea c da causa mortis: Lei = fato jurídico residual; Regulamento = partilha por antecipação de legítima (lote R2 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** impugnação em 30 dias; instância única até 3.850 UPF-RS, somando os Autos da mesma ação fiscal (lote R5 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** benefícios da LC 160 caem só pelo 31-A, sem o §2º-A (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** 30 dias, salvo outro prazo fixado em lei (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** exceção dos índices dos municípios: 1/5 ao ano por 5 anos (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** concessão unilateral, mas nas condições gerais do convênio (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** lei estadual com convênio do CONFAZ basta (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** adicional de até 5% sobre o IR pago à União (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** Estado informa aos municípios as operações com cartões, para o ISS (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
+>   * **Assunto:** ordem do último dia presumido do fato gerador (lote R3 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta).
+>   * **Assunto:** combustíveis: crédito vedado na revenda e permitido ao sujeito passivo (lote R3 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
+>   * **Assunto:** custo primário = o que nasceu no próprio departamento (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** custo do hh usa só as hh do próprio departamento (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+>   * **Assunto:** diretos são apropriados antes do rateio dos indiretos (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+> * **Matéria:** [[Claude - P2 - CASP|P2 - CASP]]
+>   * **Assunto:** absorção integral compara objeto final; baixa maturidade usa custeio direto (lote P4 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta, com quadro).
+>   * **Assunto:** arrecadação, natureza orçamentária: só classe 6 (lote P4 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta, com quadro).
+>   * **Assunto:** dígito 2 = Intra OFSS (lote P4 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta, com quadro).
+>   * **Assunto:** gasto é o mais amplo; perda por impairment não vai ao objeto de custo (lote P4 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta, com quadro).
+>   * **Assunto:** débito e crédito na mesma natureza de informação (lote P4 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta).
+>   * **Assunto:** dígito pela contraparte: Município = 5 (2º erro no dia) (lote P5 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta, com quadro).
+>   * **Assunto:** R1 incluiu passivos de benefícios sociais e grupos de alienação (lote P5 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta).
+>   * **Assunto:** BP = classes 1 e 2; DVP = 3 e 4 (lote P5 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta).
+>   * **Assunto:** atributos legais = F/P do superávit financeiro e dívida consolidada líquida (lote P5 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta, com quadro).
+>   * **Assunto:** relatório de custos: periodicidade mínima anual, com notas explicativas (lote P5 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Direito Financeiro|P1 - Direito Financeiro]]
+>   * **Assunto:** global = valor conhecido e parcelado; estimativo = valor indeterminável; ordinário = uma vez (lote P4 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Financeiro (análise enxuta, com quadro).
+>   * **Assunto:** global = contratual e parcelada (2º erro no dia) (lote P5 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Financeiro (análise enxuta, com quadro).
+>   * **Assunto:** vedado; admite-se parcela contratual na vigência, com cautelas ou garantias (lote P5 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Financeiro (análise enxuta).
+
 > [!calendar]- 📅 27/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Penal|P1 - Penal]]
 >   * **Assunto:** redução de metade vale para toda prescrição (lote R1 da /revisao S1).
@@ -25,6 +90,26 @@ tags:
 >   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta).
 > * **Matéria:** [[Claude - P2 - Tecnologia da Informação|P2 - Tecnologia da Informação]]
 >   * **Assunto:** assimétrica: 2n chaves, um par por pessoa (lote R3 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Tecnologia da Informação (análise enxuta).
+>   * **Assunto:** gestor da informação define as autorizações; administrador de sistemas implementa (lote P7 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Tecnologia da Informação (análise enxuta, com quadro).
+>   * **Assunto:** 4 temas de controles: organizacionais, pessoal, físicos e tecnológicos (lote P7 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Tecnologia da Informação (análise enxuta, com quadro).
+>   * **Assunto:** propriedades são confidencialidade, integridade e disponibilidade (lote P7 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Tecnologia da Informação (análise enxuta, com quadro).
+>   * **Assunto:** controles da 27002 ficam no Anexo da 27001 (lote P7 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Tecnologia da Informação (análise enxuta).
+>   * **Assunto:** dado do usuário sem validação é Injection (lote P7 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Tecnologia da Informação (análise enxuta, com quadro).
+>   * **Assunto:** utilidade = o que faz; garantia = como funciona (lote P7 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Tecnologia da Informação (análise enxuta, com quadro).
+>   * **Assunto:** SVS contém a CVS e as práticas, não o inverso (lote P7 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Tecnologia da Informação (análise enxuta).
+>   * **Assunto:** Gestor da informação decide o acesso; gestor do usuário só solicita (lote P8 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Tecnologia da Informação (análise enxuta, com quadro).
+>   * **Assunto:** Tipos de controle × propriedades × conceitos cibernéticos (lote P8 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Tecnologia da Informação (análise enxuta, com quadro).
+>   * **Assunto:** Controles da 27002 no Anexo da 27001; 4 grupos, não só tecnológicos (lote P8 da /slot S5).
 >   * **Ação:** Salvo em Claude - P2 - Tecnologia da Informação (análise enxuta).
 > * **Matéria:** [[Claude - P2 - CASP|P2 - CASP]]
 >   * **Assunto:** saldo da dotação = dotação atualizada − empenhada (lote R5 da /revisao).
@@ -46,6 +131,16 @@ tags:
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
 >   * **Assunto:** residual causa mortis é fato jurídico; formalização do ato é da doação (lote P2 da /slot S2).
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** restituição vai a quem provou ter pago, com acréscimos (lote P10 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** soma dos Autos passa da alçada: julga a 1ª instância, com recurso depois (lote P10 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** recurso voluntário: 15 dias da intimação, não da decisão (lote P10 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** art. 38: constitucionalidade da lei é indeferimento sem mérito (lote P10 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** doação: quem é contribuinte e quem é solidário; nu-proprietário no usufruto (lote P10 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
 >   * **Assunto:** Base do IOF-crédito inclui juros; contribuinte é qualquer das partes (lote P3 da /slot S3).
 >   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
@@ -61,6 +156,22 @@ tags:
 > * **Matéria:** [[Claude - P1 - Língua Portuguesa|P1 - Língua Portuguesa]]
 >   * **Assunto:** este/esta/isto catafóricos; esse/essa/isso anafóricos (lote P5 da /slot S4).
 >   * **Ação:** Salvo em Claude - P1 - Língua Portuguesa (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Fluência de Dados CD|P2 - Fluência de Dados CD]]
+>   * **Assunto:** número contínuo é regressão, não classificação (lote P7 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Fluência de Dados CD (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Fluência de Dados BD|P2 - Fluência de Dados BD]]
+>   * **Assunto:** Sistema de banco de dados = banco + SGBD (lote P8 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Fluência de Dados BD (análise enxuta).
+>   * **Assunto:** Campo novo sem alterar programas = independência de dados (lote P8 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Fluência de Dados BD (análise enxuta, com quadro).
+>   * **Assunto:** Em arquivos, campo novo obriga alterar a aplicação (lote P8 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Fluência de Dados BD (análise enxuta).
+>   * **Assunto:** ACID: atomicidade, consistência, isolamento, durabilidade (lote P8 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Fluência de Dados BD (análise enxuta).
+>   * **Assunto:** Princípios de Date × mecanismos que os realizam (lote P8 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Fluência de Dados BD (análise enxuta, com quadro).
+>   * **Assunto:** SGBD é o software; banco são os dados; sistema = banco + SGBD (lote P9 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Fluência de Dados BD (análise enxuta, com quadro).
 
 > [!calendar]- 📅 26/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]

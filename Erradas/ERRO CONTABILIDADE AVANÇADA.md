@@ -32,6 +32,84 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 28/11
+
+> [!calendar]- 📅 28/11/2026 (3 dúvidas · clique para expandir)
+> > [!question]- 28/11 13:30 · Contabilidade de Custos · Treino de Departamentalização pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — custo primário = o que nasceu no próprio departamento
+> > Na departamentalização, o custo primário de um departamento é:
+> >
+> > (A) <mark style="background:#affad1">o custo que nasceu no próprio departamento.</mark>
+> > (B) o custo recebido dos departamentos de serviços.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">o custo direto dos produtos que passam por ele.</mark>
+> > (D) o total do departamento depois de receber a parcela da manutenção.
+> > (E) a parcela do departamento já distribuída aos produtos.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Primário e secundário falam de **onde o custo nasceu**, não de direto × indireto. ==Custo primário== é o que se origina no próprio setor (aluguel, depreciação, energia rateados a ele na 1ª etapa); ==custo secundário== é o que chega transferido de outro setor (a manutenção repassada ao corte). A marcada (C) troca o eixo: custo direto vai ao produto sem passar pelo rateio departamental, e não é o primário do departamento.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Custo | Origem | Exemplo do PDF |
+> > > | --- | --- | --- |
+> > > | Primário | nasceu no próprio setor | corte: R$ 4.076,00 |
+> > > | Secundário | transferido de outro setor | corte: + R$ 966,40 da manutenção |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca troca primário/secundário por direto/indireto: são eixos diferentes.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Departamentalização]]
+> > > **Fonte:** MATERIAS/P2 - Contabilidade Avançada e de Custos.md:8414 e :8426 (TEC Departamentalização, p. 1–4)
+>
+> > [!question]- 28/11 13:30 · Contabilidade de Custos · Treino de Departamentalização pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — custo do hh usa só as hh do próprio departamento
+> > No acabamento, o custo total (primário + secundário) é R$ 8.000, e os produtos usaram 400 hh nesse setor. A fábrica inteira somou 1.000 hh. O custo do hh do acabamento é:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 8,00</mark>
+> > (B) R$ 2,00
+> > (C) <mark style="background:#affad1">R$ 20,00</mark>
+> > (D) R$ 12,00
+> > (E) R$ 400,00
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Na 3ª etapa, o ==custo do hh de cada departamento== é o custo total **daquele** departamento (primário + secundário, já somados) dividido pelas hh **daquele** departamento: 8.000 ÷ 400 = R$ 20,00. A marcada (A) divide pelas 1.000 hh da fábrica toda, o erro clássico (c) da lupa. Não é preciso separar primário e secundário: o enunciado já dá o total.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O total de hh da fábrica é distrator: o divisor é só o do próprio setor.
+> >
+> > > [!tip] 💡 Macete
+> > > Cada setor tem a sua taxa: custo do setor ÷ hh do setor.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Departamentalização]]
+> > > **Fonte:** MATERIAS/P2 - Contabilidade Avançada e de Custos.md:8428 e tabela :8437 (TEC Departamentalização, p. 4–5)
+>
+> > [!question]- 28/11 14:02 · Contabilidade de Custos · Treino de Custeio por Absorção pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — diretos são apropriados antes do rateio dos indiretos
+> > A sequência das etapas do custeio por absorção é:
+> >
+> > (A) apropriar os custos diretos, separar custos de despesas, ratear os indiretos.
+> > (B) ratear os indiretos, apropriar os diretos, separar custos de despesas.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">separar custos de despesas, ratear os indiretos, apropriar os diretos.</mark>
+> > (D) <mark style="background:#affad1">separar custos de despesas, apropriar os custos diretos, apropriar os custos indiretos.</mark>
+> > (E) apropriar os diretos, ratear os indiretos, separar as despesas do período.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A ordem segue a lógica: primeiro decidir ==o que é custo== (só custo vai ao produto), depois ==apropriar os diretos== (medidos por produto, sem rateio) e só então ==ratear os indiretos==. Os diretos vêm antes porque são eles que dão a base do rateio no caso do PDF (55/30/15%). A marcada (C) inverte as duas últimas etapas.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Inverter diretos e indiretos: sem os diretos apropriados, não há a proporção usada para ratear os indiretos.
+> >
+> > > [!tip] 💡 Macete
+> > > Separa, Direto, Indireto: do que se mede ao que se rateia.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Custeio por Absorção: Caso Geral sem Departamentalização]]
+> > > **Fonte:** MATERIAS/P2 - Contabilidade Avançada e de Custos.md:8130 (Cap. TEC Custeio, p. 3 e 24)
+
 ### 26/11
 
 > [!calendar]- 📅 26/11/2026 (9 dúvidas · clique para expandir)

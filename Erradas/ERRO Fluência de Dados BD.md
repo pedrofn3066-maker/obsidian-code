@@ -24,6 +24,98 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 27/11
+
+> [!calendar]- 📅 27/11/2026 (3 dúvidas · clique para expandir)
+> > [!question]- 27/11 15:34 · Fluência de Dados BD · Treino de Banco de dados, SGBD e sistema de banco de dados pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — Sistema de banco de dados = banco + SGBD
+> > Num material de capacitação sobre a informatização da Receita Estadual, um analista precisa distinguir banco de dados, SGBD e sistema de banco de dados. Assinale a alternativa **correta**.
+> >
+> > (A) O SGBD corresponde aos dados armazenados, e o banco de dados é o software que os cria e mantém.
+> > (B) O sistema de banco de dados corresponde apenas ao SGBD, sem incluir os dados que ele mantém.
+> > (C) Oracle, MySQL e PostgreSQL são exemplos de sistemas de banco de dados, porque reúnem dados e aplicações.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">O SGBD é o conjunto de programas que cria e mantém o banco, e o sistema de banco de dados reúne só as aplicações.</mark>
+> > (E) <mark style="background:#affad1">O SGBD é o conjunto de programas que cria e mantém o banco, e o sistema de banco de dados reúne ambos.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > São três coisas diferentes. O banco de dados são os dados. O ==SGBD== é o software que cria e mantém esses dados. O ==sistema de banco de dados== é os dois juntos (banco + SGBD). A alternativa D acerta o SGBD, mas diz que o sistema reúne só as aplicações, e isso não está na nota.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca acerta a definição de SGBD e troca só a segunda metade da frase.
+> >
+> > > [!tip] 💡 Macete
+> > > Sistema = dados + software. Nada de aplicações na conta.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados BD#- Conceitos Iniciais de Banco de Dados]]
+> > > **Fonte:** MATERIAS/P2 - Fluência de Dados BD.md:71
+>
+> > [!question]- 27/11 15:34 · Fluência de Dados BD · Treino de Conceitos Iniciais de Banco de Dados pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — Princípios de Date × mecanismos que os realizam
+> > Num parecer sobre a migração para um SGBD, um consultor associou princípios da abordagem de banco de dados, na visão de C. J. Date, aos mecanismos concretos que os realizam. Assinale a associação **correta**.
+> >
+> > (A) Garantia de integridade: controle de acesso e permissões definidos pelo SGBD.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Suporte a transações: estruturas, formatos e linguagens padronizados, como o SQL.</mark>
+> > (C) Conciliação de conflitos: minimização da duplicação desnecessária dos dados.
+> > (D) <mark style="background:#affad1">Garantia de integridade: chaves primárias e estrangeiras e restrições de domínio.</mark>
+> > (E) Melhoria na segurança: propriedades ACID das transações executadas no banco.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Cada princípio de Date tem o seu mecanismo, e a banca embaralha as linhas da tabela.
+> > > - ==Garantia de integridade== = chaves primárias e estrangeiras e restrições de domínio.
+> > > - ==Suporte a transações== = propriedades ACID.
+> > > - ==Padronização== = estruturas, formatos e linguagens padronizadas (SQL). Você associou o SQL a transações, mas ele pertence à padronização.
+> > > - ==Melhoria na segurança== = controle de acesso e permissões.
+> > > - ==Conciliação de conflitos== = harmoniza as necessidades de acesso de vários usuários e departamentos.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Princípio (Date) | Mecanismo |
+> > > | --- | --- |
+> > > | Melhoria na segurança | controle de acesso e permissões |
+> > > | Garantia de integridade | chaves PK/FK e restrições de domínio |
+> > > | Suporte a transações | ACID |
+> > > | Padronização | estruturas, formatos e linguagens (SQL) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca troca o mecanismo de uma linha da tabela pelo de outra (SQL em transações, ACID em segurança).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados BD#- Conceitos Iniciais de Banco de Dados]]
+> > > **Fonte:** MATERIAS/P2 - Fluência de Dados BD.md:137
+>
+> > [!question]- 27/11 16:29 · Fluência de Dados BD · Treino de SGBD × banco de dados × sistema de banco de dados pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — SGBD é o software; banco são os dados; sistema = banco + SGBD
+> > Uma Secretaria da Fazenda usa o PostgreSQL para guardar os dados de contribuintes e de notas fiscais eletrônicas. Os sistemas de arrecadação consultam e atualizam esses dados. Na terminologia de banco de dados, é **correto** afirmar:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">O PostgreSQL é o banco de dados, e os registros de contribuintes e notas formam o SGBD que os processa.</mark>
+> > (B) <mark style="background:#affad1">O PostgreSQL é o SGBD, que cria e mantém o banco; o banco somado ao SGBD forma o sistema de banco de dados.</mark>
+> > (C) O sistema de banco de dados é apenas o PostgreSQL, ou seja, o conjunto de programas instalado no servidor.
+> > (D) O SGBD são os registros de contribuintes e notas, e o PostgreSQL é o sistema de banco de dados completo.
+> > (E) O PostgreSQL é o SGBD, e o sistema de banco de dados é formado apenas pelos registros de contribuintes e notas.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > São três coisas diferentes. O ==SGBD== é o conjunto de programas que cria e mantém o banco (PostgreSQL, Oracle, MySQL). O ==banco de dados== são os dados em si (registros de contribuintes e notas). O ==sistema de banco de dados== é os dois juntos. A alternativa A troca os papéis: põe os registros como se fossem o SGBD.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Termo | O que é |
+> > > | --- | --- |
+> > > | Banco de dados | os dados |
+> > > | SGBD | o software (PostgreSQL) |
+> > > | Sistema de banco de dados | banco + SGBD |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca troca qual dos termos é o software e qual é o dado.
+> >
+> > > [!tip] 💡 Macete
+> > > SGBD tem 'G' de gerenciador: é programa, não dado.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados BD#- Conceitos Iniciais de Banco de Dados]]
+> > > **Fonte:** MATERIAS/P2 - Fluência de Dados BD.md:71; MATERIAS/P2 - Fluência de Dados BD.md:73
+
 ### 20/11
 
 > [!calendar]- 📅 20/11/2026 (1 dúvida · clique para expandir)

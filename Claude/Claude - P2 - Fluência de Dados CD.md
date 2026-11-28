@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 27/11
+
+> [!question]- 27/11/2026 · P2 - Fluência de Dados CD · número contínuo é regressão, não classificação (análise enxuta do lote P7 da /slot S5)
+> **Explicação do Tutor:**
+> Olhe a saída: ==número== → regressão, ==categoria== → classificação, ==grupos sem rótulo== → clusterização. Regressão e classificação são supervisionadas. Clusterização é não supervisionada.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Problema | Saída |
+> > | --- | --- |
+> > | Classificação | Categoria |
+> > | Regressão | Número contínuo |
+> > | Clusterização | Grupos sem rótulo |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Fluência de Dados CD#Aprendizado de máquina: tipos de aprendizado e tipos de problema]] — MATERIAS/P2 - Fluência de Dados CD.md:564
+
 ### 24/11
 
 > [!question]- 24/11/2026 · P2 - Fluência de Dados CD · Data Mesh é descentralizado por domínios, não subconjunto do DW (análise enxuta do lote P4 da /slot S5)

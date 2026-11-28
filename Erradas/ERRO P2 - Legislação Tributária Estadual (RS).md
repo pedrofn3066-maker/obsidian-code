@@ -11,6 +11,9 @@ tags:
 ---
 
 ## 🎯 Mapeamento de Pontos Cegos
+> [!example]- 🗺️ Mapa mental: Erros do slot S3 de 28/11 (LC 24/75, benefícios e CE-RS)
+> ![[Mapa de erros - LTE, slot S3 (28-11).excalidraw|700]]
+
 > [!example]- 🗺️ Mapa mental: Substituição tributária: meus erros e dúvidas (24/11)
 > ![[Mapa de erros - Substituição tributária (24-11).excalidraw|700]]
 
@@ -42,9 +45,300 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 28/11
+
+> [!calendar]- 📅 28/11/2026 (11 dúvidas · clique para expandir)
+> > [!question]- 28/11 10:07 · Legislação Tributária Estadual (RS) · Treino de diferimento (art. 25 x art. 31, Lei 8.820/89) pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — Diferimento do art. 31 transfere a responsabilidade ao destinatário; o do art. 25 não transfere
+> > Uma indústria gaúcha vende um insumo listado na Seção I do Apêndice II da Lei 8.820/89 a outro estabelecimento localizado no Estado, com o imposto diferido. Meses depois, o adquirente promove a saída do produto industrializado, sem novo diferimento. Sobre o que acontece em cada etapa dessa operação, assinale a **correta**.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Na etapa posterior, o imposto diferido é cobrado da indústria remetente, que continuou responsável pelo pagamento.</mark>
+> > (B) Na etapa posterior, a responsabilidade é dividida entre remetente e adquirente, na proporção definida em regulamento.
+> > (C) Esse diferimento segue a regra da importação de energia elétrica da Argentina, sem transferir a obrigação ao adquirente.
+> > (D) A saída seguinte deixa de ser etapa posterior quando é isenta ou não tributada, e o imposto diferido fica dispensado.
+> > (E) <mark style="background:#affad1">Na etapa posterior, o imposto diferido é cobrado do adquirente, para quem a responsabilidade pelo pagamento foi transferida.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Diferimento é adiar o pagamento para a etapa posterior. A pergunta é quem paga depois.
+> > > - **Art. 25:** difere ==sem transferir a obrigação==. O remetente segue responsável.
+> > > - **Art. 31** (Seção I do Apêndice II, entre estabelecimentos no RS): a responsabilidade ==fica transferida ao destinatário== ou ao tomador.
+> > > No caso, a mercadoria é da Seção I, então vale o art. 31. A marcada (A) aplica o art. 25 e deixa o remetente responsável, o que está errado.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Art. 25 | Art. 31 |
+> > > |---|---|---|
+> > > | Transfere a obrigação? | Não | Sim, ao destinatário ou tomador |
+> > > | Quando | Importação de energia da Argentina e operações previstas em regulamento | Seção I do Apêndice II, entre estabelecimentos no RS |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Saída posterior isenta ou não tributada continua sendo etapa posterior, salvo novo diferimento.
+> >
+> > > [!tip] 💡 Macete
+> > > 25 = não transfere; 31 = transfere.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Obrigação principal: diferimento]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:3135
+>
+> > [!question]- 28/11 10:07 · Legislação Tributária Estadual (RS) · Treino de representação no procedimento (art. 19, Lei 6.537/73) pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — Procurador deve ser advogado da OAB; sem prova de habilitação cabe caução de rato
+> > A sociedade Beta Ltda. foi notificada de um Auto de Lançamento e vai impugná-lo. Considere as seguintes afirmações sobre quem pode atuar por ela no procedimento:
+> > I. A defesa pode ser apresentada diretamente pelos dirigentes legalmente constituídos de Beta, desde que comprovem os poderes de representação.
+> > II. Se Beta preferir um procurador, pode nomear seu contador, desde que a procuração tenha firma reconhecida.
+> > III. O procurador que não conseguir juntar à defesa a prova de habilitação pode prestar caução "de rato".
+> > Está **correto** o que se afirma em
+> >
+> > (A) I, apenas.
+> > (B) <mark style="background:#affad1">I e III, apenas.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">I e II, apenas.</mark>
+> > (D) II e III, apenas.
+> > (E) II, apenas.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O procurador precisa ser ==advogado inscrito na OAB==. Contador não pode, mesmo com firma reconhecida (II errada). Entes jurídicos atuam por dirigentes legalmente constituídos, com poderes comprovados (I certa). Sem prova de habilitação, o procurador pode prestar ==caução "de rato"== (III certa, art. 19, § 3º). Não depende de acordo.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Contador como procurador é a armadilha. A caução de rato é literal da lei.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: início do procedimento, lançamento, intimações e nulidades]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8178
+>
+> > [!question]- 28/11 10:07 · Legislação Tributária Estadual (RS) · Treino de ITCD: momento do fato gerador, Lei x Regulamento pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — Alínea c da causa mortis: Lei = fato jurídico residual; Regulamento = partilha por antecipação de legítima
+> > Ao preparar a notificação de ITCD de um espólio, um auditor confronta a Lei 8.821/89 com o Decreto 33.156/89 para fixar o momento do fato gerador nas transmissões causa mortis. Sobre as hipóteses previstas em cada diploma, assinale a **correta**.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Na causa mortis, a Lei traz uma hipótese residual: nos casos não previstos, o fato gerador ocorre na data da formalização do ato ou negócio jurídico.</mark>
+> > (B) Na Lei, a partilha por antecipação de legítima é momento do fato gerador só na causa mortis, e o Regulamento a transferiu para as doações.
+> > (C) Lei e Regulamento coincidem: ambos põem na causa mortis a partilha por antecipação de legítima, ao lado da abertura da sucessão e da morte do fiduciário.
+> > (D) <mark style="background:#affad1">Na causa mortis, a Lei traz uma hipótese residual, a data do fato jurídico nos casos não previstos; nesse lugar, o Regulamento prevê a partilha por antecipação de legítima.</mark>
+> > (E) Nos dois diplomas, na substituição de fideicomisso, o fato gerador ocorre na data da abertura da sucessão do fideicomitente, e não na morte do fiduciário.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Na Lei, o residual da causa mortis (art. 4º, I, "c") é a data do ==fato jurídico==. A ==formalização do ato== é o residual da doação (II, "f"). A marcada (A) troca os dois. No Regulamento, a alínea "c" da causa mortis é a ==partilha por antecipação de legítima==, que na Lei só aparece na doação.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Lei 8.821 | Decreto 33.156 |
+> > > |---|---|---|
+> > > | Causa mortis, "c" | fato jurídico (residual) | partilha por antecipação de legítima |
+> > > | Doação, "f" | formalização (residual) | formalização (residual) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Residual da doação = formalização; residual da causa mortis = fato jurídico.
+> >
+> > > [!tip] 💡 Macete
+> > > Doação formaliza; morte é fato.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6520
+>
+> > [!question]- 28/11 13:09 · LTE RS · Treino de prazos e alçada do contencioso (Lei 6.537/73) combinados com o ressarcimento do IBS/CBS pela /revisao (estilo FCC, item ilustrativo, sem lastro de prova) — impugnação em 30 dias; instância única até 3.850 UPF-RS, somando os Autos da mesma ação fiscal
+> > Sobre **prazos e alçadas** no processo administrativo tributário do RS (Lei 6.537/73) e no ressarcimento de créditos de IBS e CBS (LC 214/2025), assinale a **correta**.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">A impugnação ao Auto de Lançamento deve ser apresentada em 15 dias da notificação ou intimação.</mark>
+> > (B) O recurso voluntário apresentado fora do prazo não é recebido, e a autoridade de primeira instância declara a intempestividade.
+> > (C) <mark style="background:#affad1">É julgada em primeira e única instância a impugnação de Auto cujo valor, na lavratura, não ultrapasse 3.850 UPF-RS; os Autos da mesma ação fiscal contra o mesmo sujeito passivo se somam enquanto não julgados em primeira instância.</mark>
+> > (D) O pedido de ressarcimento do contribuinte em programa de conformidade que atenda aos requisitos legais deve ser apreciado em até 60 dias.
+> > (E) Sem manifestação da administração no prazo de apreciação, o pedido de ressarcimento é considerado indeferido, cabendo recurso em 15 dias.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Os dois prazos do contencioso gaúcho são diferentes: ==impugnação em <span class="g-prazo">30 dias</span> da notificação==; ==recurso voluntário em <span class="g-prazo">15 dias</span> da intimação==. **(A)** pôs na impugnação o prazo do recurso. A certa **(C)** é a alçada: Auto de até <span class="g-num">3.850 UPF-RS</span> na lavratura vai a ==primeira e única instância==, e <span class="g-cond">os Autos da mesma ação fiscal contra o mesmo sujeito passivo se somam</span> enquanto não julgados em 1ª instância. (B) erra porque o intempestivo é recebido sem efeito suspensivo e quem julga a tempestividade é o Relator; (D) e (E) trocam os 30 dias e o ressarcimento em 15 dias sem manifestação.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Ato | Prazo | Conta de |
+> > > | --- | --- | --- |
+> > > | Impugnação (art. 28) | 30 dias | notificação ou intimação |
+> > > | Recurso voluntário (art. 45) | 15 dias | intimação |
+> > > | Instância única (art. 39-A) | até 3.850 UPF-RS | data da lavratura (soma dos Autos da mesma ação fiscal) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar os 30 dias da impugnação pelos 15 do recurso voluntário (reincidente: errou em 19/11, 20/11 e 27/11).
+> >
+> > > [!tip] 💡 Macete
+> > > Primeiro se defende com folga (30), depois recorre com pressa (15).
+> >
+> > > [!quote]- 📜 Texto literal — art. 28 e art. 39-A, Lei 6.537/73
+> > > Art. 28 - A impugnação e a contestação, formalizadas por escrito e instruídas com os documentos em que se fundamentarem, serão apresentadas no prazo de 30 (trinta) dias, contado da notificação ou intimação, à repartição mencionada no artigo 24.
+> > > Art. 39-A - Será realizado, em primeira e única instância, o julgamento do processo: I - que tratar de impugnação de Auto de Lançamento, cujo valor, na data de lavratura, não ultrapasse o montante de 3.850 UPF-RS; [...] Parágrafo único - Na hipótese de, em uma mesma ação fiscal, ser lavrado mais de um Auto de Lançamento em relação ao mesmo sujeito passivo, [...] enquanto ainda não julgados em primeira instância, deverá ser considerado o valor do somatório dos Autos de Lançamento constituídos.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: processo contencioso, recursos e definitividade]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8414`, `:8458`, `:8506`, `:8548` · `MATERIAS/P2 - Reforma Tributária.md` (Ressarcimento: prazos)
+>
+> > [!question]- 28/11 14:44 · Legislação Tributária Estadual (RS) · Treino de redução gradual do ICMS (LC 87/96, art. 31-A) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — benefícios da LC 160 caem só pelo 31-A, sem o §2º-A
+> > De 2029 a 2032, as alíquotas do ICMS caem em relação às vigentes em 31/12/2028. Assinale a alternativa **correta**:
+> >
+> > (A) <mark style="background:#affad1">A redução é de 10%, 20%, 30% e 40%, e os benefícios fiscais do imposto caem na mesma proporção.</mark>
+> > (B) A redução é de 10%, 20%, 30% e 40%, e os benefícios fiscais ficam inteiros até 2032.
+> > (C) A redução é de 20%, 40%, 60% e 80%, e os benefícios caem na mesma proporção.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">A redução é de 10%, 20%, 30% e 40%, e os benefícios convalidados pela LC 160/2017 sofrem também a redução do § 2º-A do art. 3º daquela lei.</mark>
+> > (E) A redução é de 25% ao ano, só para operações internas.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Na transição, os benefícios do ICMS caem ==na mesma proporção da redução das alíquotas== (<span class="g-num">10/20/30/40%</span>). Os benefícios convalidados pela LC 160 seguem a mesma régua, ==não se aplicando a redução do § 2º-A== do art. 3º da LC 160. **(D)** soma as duas reduções; o § 7º manda aplicar só a do 31-A.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Somar a redução do §2º-A da LC 160 à do 31-A. Reincidente: 4ª vez no conceito.
+> >
+> > > [!quote]- 📜 Texto literal — LC 87/96, art. 31-A, § 7º
+> > > Os benefícios e incentivos fiscais ou financeiros referidos no art. 3º da Lei Complementar nº 160, de 7 de agosto de 2017, serão reduzidos na forma deste artigo, não se aplicando a redução prevista no § 2º-A do art. 3º da referida Lei Complementar.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#Benefícios fiscais estaduais, LC 24/75, CONFAZ e guerra fiscal]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5794` · PDF (LC 87/96, p. 18)
+>
+> > [!question]- 28/11 14:44 · Legislação Tributária Estadual (RS) · Treino de CE-RS: apreciação de convênios pela Assembleia pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — 30 dias, salvo outro prazo fixado em lei
+> > Pela Constituição do Estado do RS, a apreciação dos convênios e acordos em que o Estado seja parte:
+> >
+> > (A) compete à Assembleia, com sanção do Governador, em 10 dias.
+> > (B) compete ao Governador, por decreto, em 15 dias.
+> > (C) compete à Assembleia, com sanção do Governador, sem prazo.
+> > (D) <mark style="background:#affad1">compete exclusivamente à Assembleia, sem sanção do Governador, em 30 dias, salvo outro prazo fixado em lei.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">compete exclusivamente à Assembleia, em 30 dias improrrogáveis, mesmo que a lei fixe outro prazo.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Apreciar convênios é competência ==exclusiva da Assembleia== (sem sanção), no prazo de <span class="g-prazo">30 dias</span>, <span class="g-cond">salvo se outro prazo for fixado por lei</span>. **(E)** apaga a ressalva: a lei pode fixar outro prazo, e a Lei 8.820 (art. 28) fixa 10 dias para o Decreto Legislativo dos convênios de ICMS.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Tirar a ressalva "salvo se outro prazo for fixado por lei".
+> >
+> > > [!quote]- 📜 Texto literal — CE-RS, art. 53, XXIV
+> > > Compete exclusivamente à Assembléia Legislativa [...] apreciar convênios e acordos em que o Estado seja parte, no prazo de trinta dias, salvo se outro prazo for fixado por lei;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Constituição do Estado do RS: disposições gerais e impostos do Estado]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:224` · PDF (CE-RS, p. 7)
+>
+> > [!question]- 28/11 14:44 · Legislação Tributária Estadual (RS) · Treino de CE-RS: vigência das leis pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — exceção dos índices dos municípios: 1/5 ao ano por 5 anos
+> > Pela CE-RS, as leis vigoram a partir do 10º dia da publicação oficial, salvo prazo próprio. É exceção a essa regra a lei que:
+> >
+> > (A) <mark style="background:#affad1">altera as normas de apuração dos índices de participação dos municípios na arrecadação de impostos estaduais, que produz efeitos à razão de 1/5 das alterações a cada ano, durante cinco anos.</mark>
+> > (B) cria, incorpora ou extingue município, que produz efeitos à razão de 1/5 ao ano.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">aprova convênio de ICMS, que só vigora 30 dias depois.</mark>
+> > (D) altera os índices de participação dos municípios, que produz efeitos integrais em 1º de janeiro do ano seguinte.
+> > (E) trata da distribuição das rendas, que vigora na data da publicação.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A única exceção do art. 67 é a lei que mexe nos ==índices de participação dos municípios== na arrecadação estadual: ela produz efeitos à razão de <span class="g-num">1/5</span> das alterações <span class="g-prazo">a cada ano, durante cinco anos</span>, desde 1º de janeiro do ano seguinte. **(C)** traz o "30 dias" de outro lugar (apreciação de convênio, art. 53, e vigência do convênio na LC 24/75); a CE não cria vigência especial para convênio. **(B)** é o contrário: o § 2º tira da exceção as leis de criação e extinção de municípios.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Contaminação: o 30 de convênio (CE art. 53 e LC 24/75 art. 6º) entrou na vigência das leis.
+> >
+> > > [!quote]- 📜 Texto literal — CE-RS, art. 67, § 1º
+> > > O disposto no "caput" não se aplica às leis que alteram normas para a apuração dos índices de participação dos municípios na arrecadação de impostos estaduais, que produzirão efeitos a razão de 1/5 (um quinto) das alterações instituídas, a cada ano, durante cinco anos, a partir de 1º de janeiro do ano subseqüente ao da aprovação da respectiva lei.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Constituição do Estado do RS: disposições gerais e impostos do Estado]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:236` · PDF (CE-RS, p. 9)
+>
+> > [!question]- 28/11 14:44 · Legislação Tributária Estadual (RS) · Treino de LC 24/75: medidas unilaterais do art. 10 pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — concessão unilateral, mas nas condições gerais do convênio
+> > Pela LC 24/75, a anistia, a remissão, a transação, a moratória, o parcelamento de débitos e a ampliação do prazo de recolhimento do ICMS:
+> >
+> > (A) dependem de convênio aprovado por unanimidade, caso a caso.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">podem ser concedidos por lei estadual, sem relação com convênio.</mark>
+> > (C) dependem de ratificação de 4/5 das UFs.
+> > (D) foram vedados aos Estados pela LC 160/2017.
+> > (E) <mark style="background:#affad1">podem ser concedidos unilateralmente, nas condições gerais definidas em convênio.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Essas medidas recaem sobre o crédito que já existe, e o Estado pode concedê-las ==unilateralmente==, sem a unanimidade do art. 1º, mas ==nas condições gerais definidas em convênio==. **(B)** corta o convênio por inteiro. **(A)** vai ao extremo oposto: exige convênio caso a caso.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Ler "unilateralmente" como "sem convênio nenhum".
+> >
+> > > [!quote]- 📜 Texto literal — LC 24/75, art. 10
+> > > Os convênios definirão as condições gerais em que se poderão conceder, unilateralmente, anistia, remissão, transação, moratória, parcelamento de débitos fiscais e ampliação do prazo de recolhimento do imposto de circulação de mercadorias.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei Complementar nº 24/75]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:4910` · PDF (LC 24/75, p. 3)
+>
+> > [!question]- 28/11 15:10 · Legislação Tributária Estadual (RS) · Treino de remissão de ICMS de benefício inconstitucional (Tema 817) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — lei estadual com convênio do CONFAZ basta
+> > Lei gaúcha concede remissão de créditos de ICMS que vieram de um benefício já julgado inconstitucional, com base em convênio do CONFAZ. Pela CE-RS e pelo STF, é **correto** afirmar:
+> >
+> > (A) A remissão é inconstitucional, porque crédito vindo de benefício julgado inconstitucional nunca pode ser remitido.
+> > (B) <mark style="background:#affad1">A lei é constitucional, e a remissão, como os demais benefícios, exige autorização legislativa pela CE-RS.</mark>
+> > (C) A remissão dispensa lei: basta o decreto do Executivo ratificando o convênio.
+> > (D) A lei é constitucional, mas a CE-RS só exige autorização legislativa para isenção, não para remissão.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">A remissão só valeria por lei complementar federal.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O STF (RE 851.421, Tema 817) julgou ==constitucional a lei estadual== que, ==com amparo em convênio do CONFAZ==, remite créditos de ICMS vindos de benefício julgado inconstitucional. O instrumento é lei estadual mais convênio, não lei complementar federal. **(E)** confunde com a LC 160/2017, que é a lei complementar que autorizou o convênio de convalidação da guerra fiscal; a LC 190/2022 é a do DIFAL. A CE-RS (art. 141) completa: a remissão só sai com autorização legislativa.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Achar que remitir benefício inconstitucional exige lei complementar federal.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#Benefícios fiscais estaduais, LC 24/75, CONFAZ e guerra fiscal]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5785` · Resumo Jurisp. Trib., p. 32
+>
+> > [!question]- 28/11 15:10 · Legislação Tributária Estadual (RS) · Treino de CE-RS: competências do Estado (art. 145) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — adicional de até 5% sobre o IR pago à União
+> > Entre as competências do Estado, a CE-RS prevê a instituição de:
+> >
+> > (A) <mark style="background:#affad1">adicional de até 5% do que pessoas físicas ou jurídicas domiciliadas no Estado pagam à União a título de imposto de renda sobre lucros, ganhos e rendimentos de capital.</mark>
+> > (B) adicional de até 10% do IPI pago à União.
+> > (C) imposto sobre grandes fortunas.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">adicional de até 5% sobre o ITCD.</mark>
+> > (E) contribuição de iluminação pública.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Além do ITCD, do ICMS e do IPVA, o art. 145, II, da CE-RS prevê um ==adicional de até <span class="g-num">5%</span> sobre o imposto de renda pago à União== por domiciliados no Estado, incidente sobre ==lucros, ganhos e rendimentos de capital==. **(D)** cola o 5% no ITCD, que é tributo estadual, mas o adicional da CE recai sobre tributo **federal**. A nota avisa que o PDF não diz se esse adicional tem eficácia.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Escolher a alternativa só porque cita tributo estadual; o adicional recai sobre o IR federal.
+> >
+> > > [!quote]- 📜 Texto literal — CE-RS, art. 145, II
+> > > adicional de até cinco por cento do que for pago à União por pessoas físicas ou jurídicas domiciliadas no território do Estado, a título do imposto previsto no art. 153, III, da Constituição Federal, incidente sobre lucros, ganhos e rendimentos de capital.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Constituição do Estado do RS: disposições gerais e impostos do Estado]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:94` · PDF (CE-RS, p. 18)
+>
+> > [!question]- 28/11 15:10 · Legislação Tributária Estadual (RS) · Treino de CE-RS: direito de fiscalizar e dados de cartões pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — Estado informa aos municípios as operações com cartões, para o ISS
+> > Sobre a fiscalização dos tributos estaduais, a CE-RS:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">admite lei que limite a fiscalização de entidades ligadas ao fato gerador.</mark>
+> > (B) veda convênios do Estado com os municípios.
+> > (C) prevê que os municípios informem ao Estado as operações com cartões, para fiscalizar o ICMS.
+> > (D) <mark style="background:#affad1">prevê que o Estado informe aos municípios, de forma continuada e por meio eletrônico, as operações com cartões de crédito, de débito e outros, para fiscalizar o ISS.</mark>
+> > (E) prevê a entrega dos dados de cartões só mediante requisição judicial.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O art. 142 diz o contrário da A: são ==inaplicáveis== as disposições legais que excluam ou limitem o direito de fiscalizar quem está ligado ao fato gerador. Os §§ 1º e 2º preveem que o ==Estado informa aos municípios==, <span class="g-cond">de forma continuada, por meio eletrônico</span>, as operações com cartões, para o ISS. **(A)** inverte o caput.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O caput proíbe limitar a fiscalização; a alternativa que "admite lei limitadora" é a inversão.
+> >
+> > > [!quote]- 📜 Texto literal — CE-RS, art. 142, caput
+> > > São inaplicáveis quaisquer disposições legais excludentes ou limitativas do direito de fiscalizar pessoas ou entidades vinculadas, direta ou indiretamente, ao fato gerador dos tributos estaduais.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Constituição do Estado do RS: disposições gerais e impostos do Estado]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:52` e `:75-79` · PDF (CE-RS, p. 18)
+
 ### 27/11
 
-> [!calendar]- 📅 27/11/2026 (8 dúvidas · clique para expandir)
+> [!calendar]- 📅 27/11/2026 (13 dúvidas · clique para expandir)
 > > [!question]- 27/11 08:29 · Legislação Tributária Estadual (RS) · Treino de Diferimento, etapa posterior (art. 31) pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — Etapa posterior x hipóteses em que não ocorre o diferimento
 > > Um estabelecimento recebeu mercadoria com pagamento do imposto diferido, em operação da Seção I do Apêndice II entre estabelecimentos no Estado (Lei 8.820/89, art. 31). Nesse regime, considera-se etapa posterior, nas operações com mercadorias, a **correta**:
 > >
@@ -261,6 +555,139 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]]
 > > > **Fonte:** MATERIAS/P2 - Legislação Tributária Estadual (RS).md:6493
+>
+> > [!question]- 27/11 18:23 · Legislação Tributária Estadual (RS) · Treino de ITCD: restituição do indébito pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — restituição vai a quem provou ter pago, com acréscimos
+> > Carlos recolheu o ITCD de uma doação de imóvel que seria formalizada por escritura pública, com multa e juros incluídos na guia. Antes da lavratura, o doador desistiu e a escritura nunca foi feita. Segundo o Regulamento do ITCD (Decreto 33.156/89), é **correto** afirmar que:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">o valor pago pode ser restituído, com os acréscimos, somente a quem figura como contribuinte na DIT, seja quem for que tenha pago.</mark>
+> > (B) o valor pago pode ser restituído a quem prove ter feito o pagamento, mas a restituição alcança só o imposto, sem os acréscimos.
+> > (C) a restituição depende de decisão judicial transitada em julgado que declare a nulidade da doação, e a falta de formalização não basta.
+> > (D) <mark style="background:#affad1">o valor pago pode ser restituído, alcançando o imposto e os acréscimos incidentes sobre ele, a quem prove ter feito o pagamento.</mark>
+> > (E) o valor pago não pode ser restituído, mas pode ser aproveitado em nova doação entre as mesmas partes, no prazo de validade da avaliação.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O ITCD pago pode ser devolvido quando o ato que o motivou não se formalizou (art. 32, I). A devolução inclui os ==acréscimos== incidentes sobre o imposto (multa e juros) e vai a ==quem provar ter pago== (art. 33), não ao contribuinte da DIT. A letra A erra ao limitar a restituição ao contribuinte da DIT.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca troca "quem pagou" por "contribuinte" e corta os acréscimos.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- ITCD: pagamento, obrigações acessórias e de terceiros]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7379
+>
+> > [!question]- 27/11 18:23 · Legislação Tributária Estadual (RS) · Treino de Primeira e única instância (alçada) pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — soma dos Autos passa da alçada: julga a 1ª instância, com recurso depois
+> > Na mesma ação fiscal contra a empresa Delta Ltda., foram lavrados dois Autos de Lançamento: um de 2.000 UPF-RS e outro de 2.500 UPF-RS, valores na data da lavratura. A empresa impugnou os dois, e nenhum foi ainda julgado em primeira instância. Segundo a Lei 6.537/73, é **correto** afirmar que:
+> >
+> > (A) <mark style="background:#affad1">os valores dos Autos ainda não julgados em primeira instância se somam, e o total afasta o julgamento em primeira e única instância.</mark>
+> > (B) os valores se somam, mas o enquadramento usa o montante na data da decisão de primeira instância, e não na data da lavratura.
+> > (C) cada Auto é considerado isoladamente e, como nenhum ultrapassa o limite, ambos são julgados em primeira e única instância.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">os valores se somam e, como o total supera o limite, as impugnações vão direto a uma das Câmaras do TARF, sem passar pela primeira instância.</mark>
+> > (E) os valores só se somam se os Autos tratarem do mesmo tributo; do contrário, cada um é julgado em primeira e única instância.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A alçada de 3.850 UPF-RS serve para saber se o julgamento é em ==primeira e única instância==. Na mesma ação fiscal, somam-se os Autos ainda não julgados. Aqui o total é 4.500, acima do limite, então a única instância fica afastada. Isso não faz o processo pular a 1ª instância. Ele é julgado normalmente em primeira instância e, se a parte perder, cabe recurso voluntário às Câmaras do TARF. A letra D troca "afasta a única instância" por "vai direto ao TARF".
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Passar da alçada não elimina a 1ª instância. Elimina só o "única".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: processo contencioso, recursos e definitividade]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8549
+>
+> > [!question]- 27/11 18:23 · Legislação Tributária Estadual (RS) · Treino de Prazos: impugnação e recurso voluntário pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — recurso voluntário: 15 dias da intimação, não da decisão
+> > A empresa Alfa S.A. foi notificada de um Auto de Lançamento de 9.000 UPF-RS. Ela pretende impugnar e, se vencida em primeira instância, levar a discussão a uma das Câmaras do TARF. Segundo a Lei 6.537/73, quanto aos prazos dessas duas etapas, é **correto** afirmar que:
+> >
+> > (A) a impugnação deve ser apresentada em 15 dias da notificação, e o recurso voluntário, em 30 dias da intimação da decisão de primeira instância.
+> > (B) <mark style="background:#affad1">a impugnação deve ser apresentada em 30 dias da notificação, e o recurso voluntário, em 15 dias da intimação da decisão de primeira instância.</mark>
+> > (C) a impugnação deve ser apresentada em 30 dias da notificação, e o recurso voluntário, em 10 dias da intimação da decisão de primeira instância.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">a impugnação deve ser apresentada em 30 dias da notificação, e o recurso voluntário, em 15 dias da data em que a decisão de primeira instância foi proferida.</mark>
+> > (E) a impugnação deve ser apresentada em 30 dias da lavratura do Auto, e o recurso voluntário, em 15 dias da intimação da decisão de primeira instância.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Impugnação: 30 dias da notificação ou intimação (art. 28). Recurso voluntário: ==15 dias== contados da ==intimação== da decisão de 1ª instância (art. 45). O prazo não corre da data em que a decisão foi proferida. Só a intimação faz o prazo começar.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Etapa | Prazo | Marco |
+> > > | --- | --- | --- |
+> > > | Impugnação | 30 dias | notificação/intimação |
+> > > | Recurso voluntário | 15 dias | intimação da decisão |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O marco do prazo é a intimação, não a data da decisão nem a lavratura.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: processo contencioso, recursos e definitividade]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8600
+>
+> > [!question]- 27/11 18:23 · Legislação Tributária Estadual (RS) · Treino de Indeferimento da inicial sem julgamento do mérito pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — art. 38: constitucionalidade da lei é indeferimento sem mérito
+> > Um Agente Fiscal do Tesouro do Estado, designado para julgar em primeira instância, recebe várias impugnações contra Autos de Lançamento lavrados contra a empresa Beta Ltda. Segundo a Lei 6.537/73, a inicial será indeferida sem julgamento do mérito em todas as situações abaixo, **exceto** quando:
+> >
+> > (A) a impugnação for apresentada depois de esgotado o prazo contado da notificação do lançamento.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">a impugnação sustentar que a lei estadual que fundamenta o lançamento contraria a Constituição Federal.</mark>
+> > (C) a impugnação não apontar erro de fato, erro material de cálculo nem divergência entre o lançamento e a legislação.
+> > (D) <mark style="background:#affad1">a impugnação demonstrar erro material no cálculo do imposto lançado e pedir a redução do valor exigido no Auto.</mark>
+> > (E) o sujeito passivo desistir da impugnação administrativa por escrito, apresentada à repartição competente.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O art. 38 manda indeferir a inicial sem mérito quando: parte ilegítima (I); pedido intempestivo (II); pedido que ==questiona a constitucionalidade ou a validade== da legislação tributária (III); pedido manifestamente protelatório (IV); desistência (V). A letra B é o inciso III, então não é a exceção. A letra D demonstra erro material de cálculo. Isso é o que afasta o caráter protelatório, e o mérito é julgado.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Inciso | Hipótese |
+> > > | --- | --- |
+> > > | I | parte ilegítima |
+> > > | II | intempestivo |
+> > > | III | questiona constitucionalidade/validade da lei |
+> > > | IV | protelatório (sem erro de fato, de cálculo ou divergência) |
+> > > | V | desistência |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Em questão de exceção, o item que cita erro de cálculo ou divergência com a lei é o que sobra, porque é o que dá mérito ao pedido.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: processo contencioso, recursos e definitividade]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8523
+>
+> > [!question]- 27/11 18:23 · Legislação Tributária Estadual (RS) · Treino de ITCD: contribuinte e responsável pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — doação: quem é contribuinte e quem é solidário; nu-proprietário no usufruto
+> > Considere as situações abaixo, envolvendo o ITCD gaúcho:
+> > I. Com a morte de Marta, usufrutuária de um imóvel, extingue-se o usufruto. O contribuinte do imposto é Rui, nu-proprietário do bem.
+> > II. Paulo, domiciliado em Portugal, doa quotas sociais a Lia, residente em Porto Alegre. Lia é a contribuinte, e Paulo responde solidariamente pelo imposto devido por ela.
+> > III. Ana, residente em Caxias do Sul, doa dinheiro ao sobrinho. O sobrinho é o contribuinte, e Ana é solidariamente obrigada pelo imposto devido por ele.
+> > De acordo com a Lei nº 8.821/89, está correto o que se afirma em
+> >
+> > (A) <mark style="background:#affad1">I e II, apenas.</mark>
+> > (B) I, apenas.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">II e III, apenas.</mark>
+> > (D) III, apenas.
+> > (E) I, II e III.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Na doação, quem é ==contribuinte== depende de onde mora o doador. Doador domiciliado no País: ele é o contribuinte e o donatário é solidário. Doador fora do País: os papéis se invertem, o donatário é contribuinte e o doador é solidário. Na extinção do usufruto por morte, o contribuinte é o ==nu-proprietário==. Em III, Ana mora no País, então o solidário é o sobrinho, não ela. Marcar C também descartou o item I, que está certo.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Doador | Contribuinte | Solidário |
+> > > | --- | --- | --- |
+> > > | No País | doador | donatário |
+> > > | Fora do País | donatário | doador |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca põe o doador residente no País como solidário, invertendo os papéis.
+> >
+> > > [!quote]- 📜 Texto literal — arts. 8º, I, e 10, II e III, Lei 8.821/89
+> > > Art. 8º - Contribuinte do imposto é: I - nas doações: a) o doador, quando domiciliado ou residente no país; b) o donatário, quando o doador não for domiciliado ou residente no país; c) o nu-proprietário, na extinção do usufruto por morte do usufrutuário. Art. 10 - II - o donatário, quanto ao devido pelo doador residente ou domiciliado no País; III - o doador residente ou domiciliado fora do País, quanto ao devido pelo donatário.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- ITCD: contribuinte e responsável]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6881
 
 ### 26/11
 

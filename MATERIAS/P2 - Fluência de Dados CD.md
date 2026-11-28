@@ -561,8 +561,8 @@ Arquitetura de rede neural recorrente (RNN) que retém valores por intervalos ar
 | Problema | Saída | Exemplo do bizu |
 | --- | --- | --- |
 | **Classificação** | Categoria ou classe | Regular, médio risco, alto risco |
-| **Regressão** | Valor numérico contínuo | Estimar arrecadação futura |
-| **Clusterização** | Grupos formados por similaridade, sem rótulos prévios | Segmentar contribuintes (p. 4) |
+| **Regressão** | <mark style="background:rgba(255,0,0,0.25)">Valor numérico contínuo</mark> | Estimar arrecadação futura |
+| **Clusterização** | Grupos formados por similaridade, <mark style="background:rgba(255,0,0,0.25)">sem rótulos prévios</mark> | Segmentar contribuintes (p. 4) |
 
 Mnemônico do bizu: <mark style="background:#fff88f">TEM RÓTULO → supervisionado. NÃO TEM RÓTULO → não supervisionado. RECOMPENSA/PENALIDADE → reforço</mark> (p. 4).
 

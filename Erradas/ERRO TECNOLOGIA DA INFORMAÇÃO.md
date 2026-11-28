@@ -22,7 +22,7 @@ tags:
 
 ### 27/11
 
-> [!calendar]- 📅 27/11/2026 (1 dúvida · clique para expandir)
+> [!calendar]- 📅 27/11/2026 (11 dúvidas · clique para expandir)
 > > [!question]- 27/11 05:35 · Tecnologia da Informação · Treino de criptografia (número de chaves) pela /revisao (estilo FCC, item ilustrativo, sem lastro de prova) — assimétrica: 2n chaves, um par por pessoa
 > > Num grupo de 10 pessoas, cada par precisa se comunicar com sigilo. O número de chaves necessário com criptografia simétrica e com assimétrica é, respectivamente:
 > >
@@ -43,6 +43,278 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]]
 > > > **Fonte:** MATERIAS/P2 - Tecnologia da Informação.md:454
+>
+> > [!question]- 27/11 14:58 · Tecnologia da Informação · Treino de papéis em governança de TI e segurança da informação pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — gestor da informação define as autorizações; administrador de sistemas implementa
+> > Na Secretaria da Fazenda, uma nova equipe de analistas passará a usar o sistema de cobrança. O chefe da equipe pediu permissões de leitura e escrita, o setor de infraestrutura espera instruções para configurar os perfis e a auditoria vai conferir a conformidade depois. Segundo os papéis que costumam aparecer em frameworks de governança de TI e segurança da informação, quem deve definir e gerenciar essas autorizações de acesso lógico é o
+> >
+> > (A) gestor do usuário, que supervisiona a equipe e decide as permissões que ela vai receber.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">administrador de sistemas, que configura os sistemas e decide os perfis de acesso de cada usuário.</mark>
+> > (C) custodiante do recurso, que protege servidores e bancos de dados e gerencia o acesso lógico a eles.
+> > (D) <mark style="background:#affad1">gestor da informação, que define e gerencia as autorizações de acesso, alinhadas à política de segurança.</mark>
+> > (E) auditor de segurança, que verifica a conformidade das autorizações e as define quando ainda não existem.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Quem **define e gerencia** as autorizações de acesso lógico é o ==gestor da informação==, alinhado à política de segurança. O ==administrador de sistemas== só **implementa** o que o gestor definiu. A alternativa B troca "implementar" por "decidir".
+> > > Os outros papéis ficam assim: gestor do usuário supervisiona e pede mudanças, custodiante protege fisicamente os recursos, e auditor verifica a conformidade.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Ator | O que faz com o acesso |
+> > > | --- | --- |
+> > > | Gestor da Informação | define e gerencia |
+> > > | Administrador de Sistemas | implementa o que foi definido |
+> > > | Gestor do Usuário | pode pedir alteração, não decide |
+> > > | Auditor de Segurança | verifica a conformidade |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca põe o administrador como quem "decide os perfis". Quem decide é o gestor da informação, e o administrador executa.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#Conceitos de Governança de TI]]
+> > > **Fonte:** MATERIAS/P2 - Tecnologia da Informação.md:1043; MATERIAS/P2 - Tecnologia da Informação.md:1048
+>
+> > [!question]- 27/11 14:58 · Tecnologia da Informação · Treino de ISO/IEC 27002:2022, organização dos controles pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — 4 temas de controles: organizacionais, pessoal, físicos e tecnológicos
+> > Ao montar o plano de controles do SGSI de um órgão fazendário com base na ISO/IEC 27002:2022, a equipe precisa agrupar os controles segundo os temas que a própria norma adota. Os controles da norma estão organizados em
+> >
+> > (A) quatro temas: controles organizacionais, de pessoal, físicos e de continuidade.
+> > (B) <mark style="background:#affad1">quatro temas: controles organizacionais, de pessoal, físicos e tecnológicos.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">três temas: controles preventivos, detectivos e corretivos.</mark>
+> > (D) três temas: controles de confidencialidade, de integridade e de disponibilidade.
+> > (E) quatro temas: controles de identificar, proteger, detectar e responder.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A ISO 27002:2022 agrupa os controles em ==4 temas==: **organizacionais, de pessoal, físicos e tecnológicos**. Preventivo, detectivo e corretivo descrevem o **efeito** do controle sobre a ameaça (tipos), e não os temas. A alternativa C troca temas por tipos e ainda diz 3 em vez de 4.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Classificação | Itens |
+> > > | --- | --- |
+> > > | Temas (4) | organizacionais, pessoal, físicos, tecnológicos |
+> > > | Tipos | preventivo, detectivo, corretivo |
+> > > | Propriedades | confidencialidade, integridade, disponibilidade |
+> > > | Segurança cibernética | identificar, proteger, detectar, responder |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A nota traz 4 listas seguidas no mesmo bloco, e a banca troca o rótulo de uma pela lista de outra.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#- ISO/IEC 27002 — Controles de Segurança da Informação]]
+> > > **Fonte:** MATERIAS/P2 - Tecnologia da Informação.md:1058
+>
+> > [!question]- 27/11 14:58 · Tecnologia da Informação · Treino de ISO/IEC 27002:2022, propriedades de segurança da informação pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — propriedades são confidencialidade, integridade e disponibilidade
+> > Na ISO/IEC 27002:2022, os controles se relacionam, entre outras classificações, com as propriedades de segurança da informação e com os conceitos de segurança cibernética. São propriedades de segurança da informação:
+> >
+> > (A) identificar, proteger, detectar e responder.
+> > (B) organização, pessoal, ambiente físico e tecnologia.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">preventividade, detecção e correção.</mark>
+> > (D) confidencialidade, integridade e proteção.
+> > (E) <mark style="background:#affad1">confidencialidade, integridade e disponibilidade.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > As ==propriedades== de segurança da informação são **confidencialidade, integridade e disponibilidade**. A alternativa C lista os ==tipos de controle== (preventivo, detectivo, corretivo), que é outra classificação. As alternativas A e B também são de outras listas: A é segurança cibernética e B são os temas.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Lista | Itens |
+> > > | --- | --- |
+> > > | Propriedades | confidencialidade, integridade, disponibilidade |
+> > > | Tipos | preventivo, detectivo, corretivo |
+> > > | Temas | organizacional, pessoal, físico, tecnológico |
+> > > | Cibernética | identificar, proteger, detectar, responder |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência: no item 3 você também marcou C, que era a lista dos tipos de controle.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#- ISO/IEC 27002 — Controles de Segurança da Informação]]
+> > > **Fonte:** MATERIAS/P2 - Tecnologia da Informação.md:1066
+>
+> > [!question]- 27/11 14:58 · Tecnologia da Informação · Treino de ISO 27001 × 27002 pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — controles da 27002 ficam no Anexo da 27001
+> > Um órgão estadual que implementa um Sistema de Gestão de Segurança da Informação (SGSI) segundo a ISO/IEC 27001 passou a consultar também a ISO/IEC 27002. A relação entre as duas normas está **corretamente** descrita em:
+> >
+> > (A) A ISO/IEC 27002 substitui a ISO/IEC 27001 como norma que estabelece o SGSI, no apoio à implementação do órgão.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Os controles da ISO/IEC 27001 são referenciados no Anexo da ISO/IEC 27002, para apoio à implementação do SGSI.</mark>
+> > (C) <mark style="background:#affad1">Os controles da ISO/IEC 27002 são referenciados no Anexo da ISO/IEC 27001, para apoio à implementação do SGSI.</mark>
+> > (D) Os controles da ISO/IEC 27002 limitam-se aos corretivos, aplicados ao SGSI somente depois da ocorrência do incidente.
+> > (E) A ISO/IEC 27002 trata apenas dos controles tecnológicos, deixando os demais controles do SGSI para a ISO/IEC 27001.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A ==27001== é a norma que estabelece o SGSI. A ==27002== é o guia de controles, e esses controles são referenciados no ==Anexo da 27001==. A alternativa B troca o sentido da relação. A 27002 não substitui a 27001, e ela não trata só de controles tecnológicos: são 4 grupos (organizacionais, pessoas, físicos e tecnológicos).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca inverte quem referencia quem.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#- ISO/IEC 27002 — Controles de Segurança da Informação]]
+> > > **Fonte:** MATERIAS/P2 - Tecnologia da Informação.md:1059
+>
+> > [!question]- 27/11 14:58 · Tecnologia da Informação · Treino de OWASP: Injection × Broken Access Control pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — dado do usuário sem validação é Injection
+> > Num teste de segurança do portal do contribuinte, verificou-se que o campo de busca por inscrição estadual enviava o texto digitado direto para a consulta ao banco de dados, sem nenhuma validação. Com isso, o testador conseguiu alterar o comando executado no banco. Na classificação de riscos da OWASP, essa falha corresponde a
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Broken Access Control, caracterizada por permitir ações que exigem login sem que o login tenha sido feito.</mark>
+> > (B) Identification and Authentication Failures, caracterizada por permitir ataques de força bruta.
+> > (C) Cryptographic Failures, caracterizada por transmitir dados sensíveis, como senhas, em claro.
+> > (D) <mark style="background:#affad1">Injection, caracterizada por usar dados inseridos pelo usuário sem validação, como no SQL Injection.</mark>
+> > (E) Broken Access Control, caracterizada por usar dados inseridos pelo usuário sem validação.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Na lista da OWASP do cofre, cada categoria tem uma marca. ==Injection== é usar dados inseridos pelo usuário sem validação (SQL e Command Injection). ==Broken Access Control== é permitir ações que exigem login sem login. O caso traz um texto digitado indo direto ao banco, então é Injection. A alternativa A descreve certo o Broken Access Control, mas ele não é o que o caso mostra.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Categoria | Marca |
+> > > | --- | --- |
+> > > | Injection | dado sem validação |
+> > > | Broken Access Control | ação sem login |
+> > > | Cryptographic Failures | senha em claro |
+> > > | Identification and Authentication Failures | força bruta |
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#- ISO/IEC 27002 — Controles de Segurança da Informação]]
+> > > **Fonte:** MATERIAS/P2 - Tecnologia da Informação.md:1082
+>
+> > [!question]- 27/11 14:58 · Tecnologia da Informação · Treino de ITIL 4: utilidade × garantia pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — utilidade = o que faz; garantia = como funciona
+> > Uma Secretaria da Fazenda contrata um serviço de emissão de nota fiscal eletrônica com três requisitos: (1) calcular automaticamente o imposto destacado na nota; (2) ficar disponível 99,9% do mês; (3) suportar os picos de acesso dos últimos dias do mês sem lentidão. À luz dos conceitos de utilidade e garantia da ITIL 4, está **correto** afirmar:
+> >
+> > (A) O cálculo automático do imposto é garantia, porque expressa a adequação do serviço ao uso pelo consumidor.
+> > (B) <mark style="background:#affad1">O cálculo automático do imposto é utilidade, e o suporte aos picos de acesso é garantia, ligada à adequação ao uso.</mark>
+> > (C) A disponibilidade de 99,9% é utilidade, porque descreve o que o serviço faz pelo consumidor.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">O suporte aos picos de acesso é utilidade, porque representa a adequação do serviço ao seu propósito.</mark>
+> > (E) Disponibilidade e capacidade são utilidade, e a garantia se limita aos requisitos de segurança e continuidade.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > ==Utilidade== é o que o serviço faz e se adequa ao propósito. ==Garantia== é como o serviço funciona e se adequa ao uso: disponibilidade, capacidade, segurança e continuidade. Calcular o imposto é função do serviço, então é utilidade. 99,9% de disponibilidade e suporte a picos (capacidade) são garantia. A alternativa D põe capacidade na utilidade.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Utilidade | Garantia |
+> > > | --- | --- | --- |
+> > > | Frase | o que faz | como funciona |
+> > > | Adequação | propósito | uso |
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#Conceitos-chave de gerenciamento de serviços]]
+> > > **Fonte:** MATERIAS/P2 - Tecnologia da Informação.md:1259
+>
+> > [!question]- 27/11 14:58 · Tecnologia da Informação · Treino de ITIL 4: Sistema de Valor de Serviço pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — SVS contém a CVS e as práticas, não o inverso
+> > Considere as afirmações sobre o Sistema de Valor de Serviço (SVS) da ITIL 4:
+> > I. O SVS tem entre seus componentes a cadeia de valor de serviço e as práticas de gerenciamento.
+> > II. A cadeia de valor de serviço é composta pelas práticas de gerenciamento e pelo próprio SVS.
+> > III. As entradas do SVS são a oportunidade e a demanda, e a sua saída é o valor.
+> > Está **correto** o que se afirma em
+> >
+> > (A) <mark style="background:#affad1">I e III, apenas.</mark>
+> > (B) I, apenas.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">II e III, apenas.</mark>
+> > (D) I e II, apenas.
+> > (E) I, II e III.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O ==SVS== é o sistema inteiro. Dentro dele ficam princípios orientadores, governança, ==cadeia de valor de serviço==, práticas e melhoria contínua.
+> > > A CVS tem 6 atividades (engajar, planejar, projeto e transição, obter/construir, entregar e suportar, melhorar). Ela não é "composta pelas práticas e pelo SVS".
+> > > A intuição de que a cadeia de valor é a mais abrangente estava invertida. Quem abrange tudo é o SVS, que tem entradas (oportunidade e demanda) e saída (valor).
+> > > A alternativa C erra ao tornar o item II verdadeiro.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca inverte a relação de continência: a CVS fica como "composta por" práticas e SVS.
+> >
+> > > [!tip] 💡 Macete
+> > > Caixas uma dentro da outra: SVS > CVS e práticas.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#Sistema de Valor de Serviço (SVS)]]
+> > > **Fonte:** MATERIAS/P2 - Tecnologia da Informação.md:1338
+>
+> > [!question]- 27/11 15:34 · Tecnologia da Informação · Treino de Atores de governança de TI e acesso lógico pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — Gestor da informação decide o acesso; gestor do usuário só solicita
+> > Um auditor fiscal recém-lotado na fiscalização do ICMS precisa acessar o sistema de escrituração da Secretaria da Fazenda. O chefe imediato dele encaminha o pedido. A equipe de infraestrutura configura o perfil no sistema. Meses depois, a área de segurança examina as permissões concedidas. Considerando os papéis citados em frameworks de governança de TI e segurança da informação, como o COBIT e a ISO/IEC 27001, a decisão de conceder ou não esse acesso lógico cabe ao
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">gestor do usuário, que supervisiona as atividades do auditor e decide sobre as permissões de acesso concedidas a ele.</mark>
+> > (B) auditor de segurança, que verifica a conformidade das permissões e define as autorizações de acesso lógico do sistema.
+> > (C) administrador de sistemas, que configura o perfil no sistema e define as autorizações de acesso lógico aplicáveis.
+> > (D) custodiante do recurso, que responde pela proteção de servidores e bancos de dados e gerencia o acesso lógico a eles.
+> > (E) <mark style="background:#affad1">gestor da informação, que define e gerencia as autorizações de acesso lógico de acordo com as políticas de segurança.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Quem ==define e gerencia as autorizações de acesso lógico== é o gestor da informação. O gestor do usuário supervisiona e pode pedir mudanças, mas não decide. O administrador de sistemas só implementa o que foi definido, o auditor só verifica, e o custodiante cuida da proteção física e não gerencia acesso lógico.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Ator | Papel no acesso |
+> > > |---|---|
+> > > | Gestor da informação | decide |
+> > > | Gestor do usuário | solicita |
+> > > | Administrador de sistemas | implementa |
+> > > | Auditor de segurança | verifica |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O chefe imediato parece quem autoriza, mas quem autoriza é o dono da informação.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#Conceitos de Governança de TI]]
+> > > **Fonte:** MATERIAS/P2 - Tecnologia da Informação.md:1043
+>
+> > [!question]- 27/11 15:34 · Tecnologia da Informação · Treino de Listas associadas aos controles da ISO/IEC 27002 pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — Tipos de controle × propriedades × conceitos cibernéticos
+> > Num treinamento sobre a ISO/IEC 27002:2022, um auditor fiscal anotou três afirmações sobre as listas que a norma associa aos controles:
+> > I. As propriedades de segurança da informação são a confidencialidade, a integridade e a disponibilidade.
+> > II. Preventivo, detectivo e corretivo são as propriedades de segurança da informação às quais cada controle se vincula.
+> > III. Identificar, proteger, detectar e responder são conceitos de segurança cibernética, que formam uma lista à parte das propriedades de segurança da informação.
+> > Está **correto** o que se afirma em
+> >
+> > (A) I, apenas.
+> > (B) I e II, apenas.
+> > (C) <mark style="background:#affad1">I e III, apenas.</mark>
+> > (D) II e III, apenas.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">I, II e III.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A norma traz três listas separadas. Tipos de controle: preventivo, detectivo e corretivo. Propriedades de segurança: confidencialidade, integridade e disponibilidade. Conceitos de segurança cibernética: identificar, proteger, detectar e responder. A afirmação II põe a lista de tipos no lugar das propriedades, por isso está errada.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Lista | Itens |
+> > > |---|---|
+> > > | Tipos de controle | preventivo, detectivo, corretivo |
+> > > | Propriedades | confidencialidade, integridade, disponibilidade |
+> > > | Cibernética | identificar, proteger, detectar, responder |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca embaralha o rótulo de uma lista com os itens de outra.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#- ISO/IEC 27002 — Controles de Segurança da Informação]]
+> > > **Fonte:** MATERIAS/P2 - Tecnologia da Informação.md:1061
+>
+> > [!question]- 27/11 15:34 · Tecnologia da Informação · Treino de Relação entre ISO/IEC 27001 e 27002 pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — Controles da 27002 no Anexo da 27001; 4 grupos, não só tecnológicos
+> > A Receita Estadual decidiu implantar um Sistema de Gestão de Segurança da Informação (SGSI) com base na ISO/IEC 27001 e, para escolher os controles que vai adotar, consultará também a ISO/IEC 27002. Sobre a relação entre essas normas, assinale a alternativa **correta**.
+> >
+> > (A) <mark style="background:#affad1">Os controles da ISO/IEC 27002 são referenciados no Anexo da ISO/IEC 27001 para apoiar a implementação do SGSI.</mark>
+> > (B) Os controles da ISO/IEC 27001 são referenciados no Anexo da ISO/IEC 27002 para apoiar a implementação do SGSI.
+> > (C) Os controles da ISO/IEC 27002 são referenciados no Anexo da ISO/IEC 27005, que substitui a 27001 como modelo de SGSI.
+> > (D) Os controles da ISO/IEC 27002 substituem a ISO/IEC 27001 na implementação do SGSI e dispensam o Anexo desta.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">Os controles da ISO/IEC 27002 são referenciados no Anexo da ISO/IEC 27001, mas abrangem só controles tecnológicos.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Os controles da ISO 27002 são ==referenciados no Anexo da ISO 27001== para apoiar o SGSI. A 27002 tem quatro grupos: organizacionais, de pessoal, físicos e tecnológicos. A alternativa E começa certa, mas "só controles tecnológicos" é falso.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Alternativa com a primeira metade certa e a segunda restringindo o conteúdo ("só"). Leia até o fim.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#- ISO/IEC 27002 — Controles de Segurança da Informação]]
+> > > **Fonte:** MATERIAS/P2 - Tecnologia da Informação.md:1059
 
 ### 26/11
 

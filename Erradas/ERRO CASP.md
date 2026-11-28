@@ -37,6 +37,270 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 28/11
+
+> [!calendar]- 📅 28/11/2026 (10 dúvidas · clique para expandir)
+> > [!question]- 28/11 18:37 · CASP · Treino de NBC TSP 34 (métodos de custeio) pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — absorção integral compara objeto final; baixa maturidade usa custeio direto
+> > Quanto aos métodos de custeio, a NBC TSP 34 **recomenda** a
+> >
+> > (A) adoção do ABC quando se pretende comparar objetos de custo intermediário.
+> > (B) utilização do custeio variável para rastrear custos diretos até objetos de custo intermediário.
+> > (C) <mark style="background:#affad1">adoção da absorção integral para comparar o objeto de custo final de diferentes entidades.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">utilização do custeio pleno por entidades com menor maturidade do modelo de custos.</mark>
+> > (E) utilização do ABC para rastrear custos diretos até os objetos de custo final.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A norma manda o método crescer com a maturidade: começa no ==custeio direto== (estágio inicial) e só passa à absorção quando os indiretos ficam relevantes. Para comparar o objeto de custo <span class="g-cond">final</span> entre entidades, recomenda-se a ==absorção integral (pleno)==, para não subestimar insumos. **(D)** inverte: pleno não é para quem tem menor maturidade.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Método recomendado |
+> > > | --- | --- |
+> > > | estágio inicial, baixa maturidade | custeio direto |
+> > > | indiretos relevantes | absorção parcial ou integral |
+> > > | comparar objeto de custo final entre entidades | absorção integral (pleno) |
+> > > | rastrear indiretos até o objeto final | ABC (encorajado, não obrigatório) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > FCC troca a maturidade: põe o pleno ou a absorção na entidade iniciante.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#Obrigatoriedade e método de custeio]]
+> > > **Fonte:** `MATERIAS/P2 - CASP.md:1520` e `:1526` · NBC TSP 34 (CFC, 2021)
+>
+> > [!question]- 28/11 18:37 · CASP · Treino de PCASP (naturezas e classes) pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — arrecadação, natureza orçamentária: só classe 6
+> > Considerada **apenas a natureza de informação orçamentária**, a arrecadação de receita tributária movimenta, no PCASP,
+> >
+> > (A) as classes 1 e 4.
+> > (B) <mark style="background:#affad1">apenas a classe 6.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">as classes 5 e 6.</mark>
+> > (D) as classes 1, 4, 5 e 6.
+> > (E) as classes 7 e 8.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A classe 5 registra a ==aprovação== do orçamento (previsão da receita, dotação inicial); a classe 6, a ==execução==. A previsão já foi lançada na LOA (D 5 / C 6 Receita a Realizar); na arrecadação o lançamento fica <span class="g-cond">todo dentro da classe 6</span>: D 6.2.1.1 Receita a Realizar / C 6.2.1.2 Receita Realizada. **(C)** puxa a classe 5, que é do lançamento da previsão, não da arrecadação.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Evento | Lançamento orçamentário |
+> > > | --- | --- |
+> > > | previsão (LOA) | D 5.2.1.1 Previsão Inicial / C 6.2.1.1 Receita a Realizar |
+> > > | arrecadação | D 6.2.1.1 Receita a Realizar / C 6.2.1.2 Receita Realizada |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Confundir o par 5/6 da aprovação da LOA com a execução, que só mexe na 6.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#As 3 naturezas de informação e as 8 classes]]
+> > > **Fonte:** `MATERIAS/P2 - CASP.md:1935` e `:1949` · MCASP 11ª ed., Parte IV
+>
+> > [!question]- 28/11 18:37 · CASP · Treino de PCASP (5º nível, consolidação) pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — dígito 2 = Intra OFSS
+> > O 5º nível (subtítulo) das contas patrimoniais do PCASP serve à consolidação. Um saldo com o **dígito 2** nesse nível é
+> >
+> > (A) de Consolidação e não é excluído.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Inter OFSS – União.</mark>
+> > (C) Inter OFSS – Estado.
+> > (D) Inter OFSS – Município.
+> > (E) <mark style="background:#affad1">Intra OFSS, excluído nos consolidados do mesmo ente.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O 5º dígito diz ==com quem== foi a operação. O 1 não sai da consolidação; o <span class="g-num">2</span> é ==Intra OFSS== (operação dentro do mesmo ente, excluída nos consolidados dele); 3, 4 e 5 são Inter OFSS com União, Estado e Município, nessa ordem. **(B)** é o 3.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Dígito | Nível |
+> > > | --- | --- |
+> > > | 1 | Consolidação (não exclui) |
+> > > | 2 | Intra OFSS (mesmo ente) |
+> > > | 3 | Inter União |
+> > > | 4 | Inter Estado |
+> > > | 5 | Inter Município |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência de ponto: em 02/10 já trocou o dígito do 5º nível (marcou 1 no lugar de 3).
+> >
+> > > [!tip] 💡 Macete
+> > > 1 fica, 2 é de casa, 3-4-5 é União-Estado-Município (do maior para o menor).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#5º nível (subtítulo): consolidação — Intra e Inter OFSS]]
+> > > **Fonte:** `MATERIAS/P2 - CASP.md:2001` · MCASP (Bizu Guruja CASP.4701.128372, §1.4.4)
+>
+> > [!question]- 28/11 18:37 · CASP · Treino de NBC TSP 34 (definições) pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — gasto é o mais amplo; perda por impairment não vai ao objeto de custo
+> > Segundo a NBC TSP 34, é **correto** afirmar:
+> >
+> > (A) custo é o pagamento resultante do gasto.
+> > (B) <mark style="background:#affad1">gasto é o dispêndio de ativo ou a criação de passivo, relacionado ou não à obtenção de bens e serviços.</mark>
+> > (C) desembolso é o consumo de recursos para gerar bens ou serviços.
+> > (D) investimento é o consumo anormal e imprevisível de recursos.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">a perda por redução ao valor recuperável é atribuída ao objeto de custo do período.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > ==Gasto== é o termo mais amplo: dispêndio de ativo ou criação de passivo, ligado ou não a gerar bem ou serviço. Custo é o consumo de recursos para gerar o bem ou serviço. **(E)** erra porque perda (impairment, indenização, catástrofe) <span class="g-cond">não</span> é atribuída ao objeto de custo: ==perda não é custo==, vai ao resultado.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Termo | O que é |
+> > > | --- | --- |
+> > > | Gasto | dispêndio de ativo ou criação de passivo (o mais amplo) |
+> > > | Custo | consumo de recursos para gerar bens/serviços |
+> > > | Desembolso | o pagamento do gasto |
+> > > | Investimento | ativo por benefício futuro |
+> > > | Perda | consumo anormal e imprevisível, fora do custo |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC põe a perda por impairment no custo do objeto.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#Definições que a banca testa por troca de termo]]
+> > > **Fonte:** `MATERIAS/P2 - CASP.md:1497` e `:1480` · NBC TSP 34 (CFC, 2021)
+>
+> > [!question]- 28/11 18:37 · CASP · Treino de PCASP (regras de integridade) pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — débito e crédito na mesma natureza de informação
+> > Pela regra de integridade dos lançamentos do PCASP,
+> >
+> > (A) todo lançamento debita conta patrimonial e credita conta orçamentária.
+> > (B) os lançamentos de controle (classes 7 e 8) fecham contra a classe 2.
+> > (C) a classe 5 só se movimenta em contrapartida à classe 1.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">pode-se debitar a classe 6 e creditar a classe 4, desde que os totais sejam iguais.</mark>
+> > (E) <mark style="background:#affad1">débito e crédito ficam na mesma natureza de informação: fecham dentro das classes 1 a 4, ou 5 e 6, ou 7 e 8.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O PCASP existe para ==separar as naturezas==: o lançamento debita e credita contas da <span class="g-cond">mesma natureza de informação</span>, então fecha dentro de 1 a 4 (patrimonial), 5 e 6 (orçamentária) ou 7 e 8 (controle). **(D)** cruza a classe 6 (orçamentária) com a 4 (patrimonial); totais iguais não salvam.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Totais iguais parecem bastar; o que a regra exige é a mesma natureza.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#Regras de integridade do PCASP]]
+> > > **Fonte:** `MATERIAS/P2 - CASP.md:2061` · MCASP (Bizu Guruja CASP.4701.128372, §1.6)
+>
+> > [!question]- 28/11 19:06 · CASP · Treino de PCASP (5º nível, consolidação) pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — dígito pela contraparte: Município = 5 (2º erro no dia)
+> > Um Estado registra um valor a receber de um Município por uma transação entre os dois. Na conta do Estado, o 5º nível (subtítulo) recebe o dígito
+> >
+> > (A) 1, Consolidação.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">2, Intra OFSS.</mark>
+> > (C) 4, Inter OFSS – Estado.
+> > (D) <mark style="background:#affad1">5, Inter OFSS – Município.</mark>
+> > (E) 3, Inter OFSS – União.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O dígito diz ==com quem== foi a operação, ou seja, a ==contraparte==, não quem registra. ==Intra (2)== é só a operação dentro do <span class="g-cond">mesmo ente</span>. Estado com Município são entes distintos, então é Inter OFSS; a contraparte é o Município, logo dígito <span class="g-num">5</span>. **(B)** usou o Intra para dois entes diferentes.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Dígito | Quando |
+> > > | --- | --- |
+> > > | 1 | não se exclui na consolidação |
+> > > | 2 | operação dentro do mesmo ente |
+> > > | 3 / 4 / 5 | outro ente: União / Estado / Município |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (02/10 e P4 e P5 de 28/11). Hoje: Intra (2) lido como "entre entes". Intra = dentro.
+> >
+> > > [!tip] 💡 Macete
+> > > INTRA = dentro de casa; INTER = entre entes. Depois do INTER, o número é o da contraparte: 3 União, 4 Estado, 5 Município.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#5º nível (subtítulo): consolidação — Intra e Inter OFSS]]
+> > > **Fonte:** `MATERIAS/P2 - CASP.md:2001` a `:2005` · MCASP (Bizu Guruja CASP.4701.128372, §1.4.4)
+>
+> > [!question]- 28/11 19:06 · CASP · Treino de BP (itens novos da R1 de 2026) pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — R1 incluiu passivos de benefícios sociais e grupos de alienação
+> > Entre os itens que a revisão R1 (2026) da NBC TSP 11 **incluiu** no conteúdo mínimo do BP está
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">caixa e equivalentes de caixa.</mark>
+> > (B) provisões.
+> > (C) investimentos por equivalência patrimonial.
+> > (D) estoques.
+> > (E) <mark style="background:#affad1">passivos de benefícios sociais.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A R1 (2026) acrescentou ao conteúdo mínimo itens ligados a normas que <span class="g-cond">não existiam em 2018</span>: ==ativos mantidos para venda== e ==passivos em grupos de alienação== (NBC TSP 36) e ==passivos de benefícios sociais==. Caixa, provisões, equivalência e estoques (**A** a **D**) já eram da lista antiga.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente: errou a mesma lista em 14/11. A FCC mistura um item antigo e pergunta qual é o novo.
+> >
+> > > [!tip] 💡 Macete
+> > > Novo na R1 = o que tem norma nova: venda (TSP 36) e benefício social.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#Itens mínimos do Balanço Patrimonial (NBC TSP 11)]]
+> > > **Fonte:** `MATERIAS/P2 - CASP.md:2605` · NBC TSP 11 (R1, 2026)
+>
+> > [!question]- 28/11 19:06 · CASP · Treino de PCASP e demonstrações pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — BP = classes 1 e 2; DVP = 3 e 4
+> > Pelo MCASP, o Balanço Patrimonial é elaborado com as classes ___ e a DVP com as classes ___.
+> >
+> > (A) 5 e 6 · 7 e 8
+> > (B) 1 e 3 · 2 e 4
+> > (C) <mark style="background:#affad1">1 e 2 · 3 e 4</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">1, 2 e 3 · 4</mark>
+> > (E) 1 e 2 · 5 e 6
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Cada demonstração lê as classes do que ela mostra. O ==BP== mostra estoque de patrimônio: <span class="g-num">1</span> (Ativo) e <span class="g-num">2</span> (Passivo e PL). A ==DVP== mostra o fluxo do resultado: <span class="g-num">3</span> (VPD) e <span class="g-num">4</span> (VPA). **(D)** pôs a VPD no BP; a VPD só chega ao BP depois de apurada, pelo resultado no PL.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Lembrar a equação de integridade (1 + 3 = 2 + 4) e levar a classe 3 para o BP.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#PCASP e demonstrações: quais classes alimentam cada uma]]
+> > > **Fonte:** `MATERIAS/P2 - CASP.md:2121` e `:2122` · MCASP 11ª ed. (Bizu Guruja CASP.4701.128372, §1.7)
+>
+> > [!question]- 28/11 19:06 · CASP · Treino de PCASP (atributos da conta) pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — atributos legais = F/P do superávit financeiro e dívida consolidada líquida
+> > São atributos **legais** da conta contábil no PCASP
+> >
+> > (A) <mark style="background:#affad1">o indicador do superávit financeiro (atributos F e P) e o indicador da dívida consolidada líquida.</mark>
+> > (B) o código, o título e a função.
+> > (C) a natureza do saldo: devedora, credora ou mista.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">a classe, o grupo e o subgrupo.</mark>
+> > (E) o nível de desdobramento e o subtítulo de consolidação.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Os atributos se dividem em dois grupos. ==Conceituais==: código, título, função e natureza do saldo. ==Legais== (vêm da lei): o indicador do <span class="g-cond">superávit financeiro</span>, com os atributos Financeiro (F) e Permanente (P), e o indicador da dívida consolidada líquida. **(D)** é a estrutura do código da conta (níveis), não atributo.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Atributos | Quais |
+> > > | --- | --- |
+> > > | Conceituais | código, título, função, natureza do saldo |
+> > > | Legais | superávit financeiro (F/P), dívida consolidada líquida |
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#Atributos da conta contábil]]
+> > > **Fonte:** `MATERIAS/P2 - CASP.md:2045` · MCASP (Bizu Guruja CASP.4701.128372, §1.5)
+>
+> > [!question]- 28/11 19:06 · CASP · Treino de NBC TSP 34 (divulgação) pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — relatório de custos: periodicidade mínima anual, com notas explicativas
+> > Pela NBC TSP 34, o relatório de custos é recomendável em base regular, com periodicidade mínima
+> >
+> > (A) mensal, sem notas explicativas.
+> > (B) <mark style="background:#affad1">anual, acompanhado de notas explicativas sobre o modelo de gerenciamento de custos.</mark>
+> > (C) quadrimestral, junto com o RGF.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">bimestral, junto com o RREO.</mark>
+> > (E) quadrienal, junto com o PPA.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A NBC TSP 34 não amarra o relatório de custos aos relatórios fiscais da LRF. Ela recomenda periodicidade <span class="g-prazo">mínima anual</span>, com ==notas explicativas== sobre o modelo de gerenciamento de custos (objetos, método, bases de mensuração), fatores de desempenho e predições. **(D)** puxou o bimestre do RREO, que é da LRF.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Contaminação pelos prazos da LRF (RREO bimestral, RGF quadrimestral).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#Divulgação]]
+> > > **Fonte:** `MATERIAS/P2 - CASP.md:1530` · NBC TSP 34 (CFC, 2021)
+
 ### 27/11
 
 > [!calendar]- 📅 27/11/2026 (1 dúvida · clique para expandir)

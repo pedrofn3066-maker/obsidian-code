@@ -25,6 +25,113 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 27/11
+
+> [!calendar]- 📅 27/11/2026 (4 dúvidas · clique para expandir)
+> > [!question]- 27/11 14:58 · Fluência de Dados · Treino de Aprendizado de máquina: classificação × regressão × clusterização pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — número contínuo é regressão, não classificação
+> > Um órgão fazendário identificou duas demandas: estimar o número de dias até o encerramento de cada processo administrativo tributário, com base em processos já concluídos, e detectar grupos de autos de infração com características parecidas, sem nenhuma classificação prévia. A solução adequada envolve
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">classificação supervisionada para o número de dias e clusterização não supervisionada para os grupos de autos.</mark>
+> > (B) regressão não supervisionada para o número de dias e clusterização supervisionada, com rótulos, para os grupos.
+> > (C) regressão supervisionada para o número de dias e classificação supervisionada, com rótulos prévios, para os grupos.
+> > (D) <mark style="background:#affad1">regressão supervisionada para o número de dias e clusterização não supervisionada para os grupos de autos.</mark>
+> > (E) clusterização não supervisionada para o número de dias e regressão supervisionada para os grupos de autos.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O tipo de problema vem da saída. Categoria é ==classificação==, número contínuo é ==regressão==, grupos por similaridade sem rótulo são ==clusterização== (não supervisionada). Dias até o encerramento é um número, então regressão supervisionada. A alternativa A chamou de classificação uma saída numérica.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Problema | Saída |
+> > > | --- | --- |
+> > > | Classificação | Categoria |
+> > > | Regressão | Número contínuo |
+> > > | Clusterização | Grupos sem rótulo |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Prever algo não é sempre regressão, e prever um número não é classificação.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados CD#Aprendizado de máquina: tipos de aprendizado e tipos de problema]]
+> > > **Fonte:** MATERIAS/P2 - Fluência de Dados CD.md:564
+>
+> > [!question]- 27/11 15:34 · Fluência de Dados BD · Treino de Independência de dados × múltiplas visões pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — Campo novo sem alterar programas = independência de dados
+> > A equipe de TI da SEFAZ incluiu o campo e-mail do contador na tabela de contribuintes. Os programas que emitem certidões, que leem apenas o CNPJ e a razão social dessa mesma tabela, não foram alterados e continuaram funcionando normalmente. Assinale a alternativa que identifica **corretamente** o fenômeno.
+> >
+> > (A) É a natureza autodescritiva, pela qual cada programa de aplicação guarda a descrição da estrutura da tabela.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">São as múltiplas visões, pelas quais cada grupo de usuários enxerga apenas os campos de seu interesse.</mark>
+> > (C) É a independência de dados do programa, que só existe no processamento tradicional de arquivos.
+> > (D) É o controle de redundância, pelo qual o SGBD evita duplicar o campo novo nas aplicações.
+> > (E) <mark style="background:#affad1">É a independência de dados do programa, viabilizada pela abstração de dados oferecida pelo SGBD.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Se a estrutura muda e os programas ==continuam funcionando sem alteração==, o fenômeno é a ==independência de dados do programa==, viabilizada pela ==abstração de dados==. Múltiplas visões é outra coisa: cada grupo de usuários vê só o que lhe interessa. B erra por trocar o fenômeno. C erra porque a independência é característica do SGBD, não do processamento de arquivos.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Característica | Ideia |
+> > > | --- | --- |
+> > > | Independência de dados | estrutura muda, programa não muda |
+> > > | Múltiplas visões | cada grupo vê só o seu interesse |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca descreve o resultado (programa intacto) e oferece uma característica vizinha como distrator.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados BD#- Conceitos Iniciais de Banco de Dados]]
+> > > **Fonte:** MATERIAS/P2 - Fluência de Dados BD.md:84
+>
+> > [!question]- 27/11 15:34 · Fluência de Dados BD · Treino de Processamento de arquivos × SGBD pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — Em arquivos, campo novo obriga alterar a aplicação
+> > Um SGBD informa à aplicação de arrecadação apenas que o campo data_emissao devolve uma data no formato dd/mm/aaaa. Não revela quantos bytes o campo ocupa nem em que ponto do disco ele fica. Considere as afirmações:
+> > I. A situação descreve a abstração de dados, que é o meio que viabiliza a independência de dados do programa.
+> > II. A independência de dados do programa é a causa, e a abstração de dados é o resultado que dela decorre.
+> > III. No processamento tradicional de arquivos, a estrutura dos dados fica embutida nos programas, e incluir um campo obriga a alterar a aplicação.
+> > Está correto o que se afirma em
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">I, apenas.</mark>
+> > (B) <mark style="background:#affad1">I e III, apenas.</mark>
+> > (C) II e III, apenas.
+> > (D) III, apenas.
+> > (E) I, II e III.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > No processamento tradicional de arquivos a estrutura está ==embutida nos programas==, então incluir um campo obriga a alterar a aplicação. É o contraste que mostra a independência de dados do SGBD. A alternativa A errou ao descartar a III, que é literal da nota.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca inverte causa e efeito (II) e deixa certa a afirmação literal (III).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados BD#- Conceitos Iniciais de Banco de Dados]]
+> > > **Fonte:** MATERIAS/P2 - Fluência de Dados BD.md:94
+>
+> > [!question]- 27/11 15:34 · Fluência de Dados BD · Treino de Compartilhamento multiusuário e ACID pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — ACID: atomicidade, consistência, isolamento, durabilidade
+> > Dois auditores fiscais atualizam ao mesmo tempo o cadastro do mesmo contribuinte, cada um por uma aplicação diferente que acessa o mesmo banco de dados. Sobre a característica do SGBD envolvida nessa situação, assinale a alternativa **correta**.
+> >
+> > (A) <mark style="background:#affad1">É o compartilhamento de dados, e o SGBD precisa garantir o controle de concorrência entre os usuários.</mark>
+> > (B) É o compartilhamento de dados, e o controle de concorrência entre os auditores fica a cargo de cada aplicação.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">É o compartilhamento de dados, e as transações têm atomicidade, consistência, integridade e durabilidade.</mark>
+> > (D) É o compartilhamento de dados, e as transações são unidades físicas de armazenamento dos dados no disco.
+> > (E) São as múltiplas visões, e o SGBD deve garantir que cada auditor veja apenas os dados que ele mesmo alterou.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Com vários usuários no mesmo dado, o ==SGBD== garante o ==controle de concorrência==. As transações têm propriedades ACID: atomicidade, consistência, ==isolamento== e durabilidade. A alternativa C trocou isolamento por integridade.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Em ACID, o I é isolamento, não integridade.
+> >
+> > > [!tip] 💡 Macete
+> > > ACID: A-C-I-D = Atomicidade, Consistência, Isolamento, Durabilidade.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados BD#- Conceitos Iniciais de Banco de Dados]]
+> > > **Fonte:** MATERIAS/P2 - Fluência de Dados BD.md:86
+
 ### 24/11
 
 > [!calendar]- 📅 24/11/2026 (2 dúvidas · clique para expandir)

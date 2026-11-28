@@ -584,3 +584,39 @@ dv.table(["Matéria", "Última", "Comece por"], linhas);
 
 > [!info]- Desempenho (24/11, /slot S4 e /aula)
 > **27 de 46** no dia: slot S4 (P1) 9/18; /aula 18/28 em 8 lotes (7: 4/4, 8: 2/4, 9: 0/3, 10: 3/3, 11: 3/4, 12: 3/3, 13: 2/3, 14: 1/4). Padrões: **número trocado entre vizinhos** (5: 1/3 × metade, chefia como metade, pena do 336 × 337) e **tráfico × corrupção ativa** (3, aberto). Funcionou: âncoras ("chefe ganha a terça", "o traficante racha meio a meio", "ato saiu? detenção; não saiu? reclusão") e o drill de lacuna (lote 10 3/3); resistência e privilegiada × prevaricação com 3 acertos seguidos. Calibração: certeza 3/3, sem marca 11/18, chute 4/7; nenhuma ilusão de saber.
+
+## Tecnologia da Informação (Governança de TI, ISO/IEC 27002, ITIL 4)
+
+**Treinado:** 27/11/2026, /slot S5 no app Nexus Estudos, lotes P7, P8 e P9: [[P2 - Tecnologia da Informação#Conceitos de Governança de TI]], [[P2 - Tecnologia da Informação#- ISO/IEC 27002 — Controles de Segurança da Informação]], [[P2 - Tecnologia da Informação#Conceitos-chave de gerenciamento de serviços]], [[P2 - Tecnologia da Informação#Modelo de quatro dimensões]], [[P2 - Tecnologia da Informação#Sistema de Valor de Serviço (SVS)]], [[P2 - Tecnologia da Informação#As 34 práticas de gerenciamento]].
+**Caderno:** erros de 27/11/2026 (S5): gestor da informação e autorizações de acesso lógico (2 erros, P7 e P8); ISO/IEC 27002, quatro temas (1 erro, P7); propriedades CID (2 erros, P7 e P8); controles da 27002 referenciados no Anexo da 27001 (2 erros, P7 e P8); Injection (1 erro, P7); utilidade × garantia (1 erro, P7); SVS, CVS e práticas (1 erro, P7).
+
+> [!todo] Próxima sessão
+> **Amanhã (28/11):** voltam os itens errados hoje: gestor da informação e autorizações de acesso lógico; ISO/IEC 27002 (quatro temas, propriedades CID, controles referenciados no Anexo da 27001); Injection; utilidade × garantia; SVS (CVS, práticas, entradas e saída).
+> **Confirmar em outro ângulo (chutes certos):** os acertos com confiança "?" no P7 (nenhum nesta matéria; os "?" foram todos erros). Os acertos de P9 em gestor da informação, propriedades CID e controles do Anexo da 27001 ainda vêm após erros no mesmo dia, então reconfirmar em outro ângulo.
+> **Pendente da versão anterior:** nada registrado nesta seção, que é nova.
+> **Ação recomendada:** começar pelo caderno de erros de hoje e refazer a ISO/IEC 27002 (quatro temas e CID) com caso prático, que concentrou a maior parte dos erros.
+
+> [!info]- Desempenho (27/11, /slot S5)
+> **Lotes P7, P8 e P9 da sessão: 12 de 20 (60%) no P7, 17 de 25 (68%) no P8, 4 de 5 (80%) no P9** (placar geral da sessão, incluindo as outras matérias; esta matéria aparece nos três lotes).
+> **Padrões de erro:** ISO/IEC 27002 (CID, quatro temas, Anexo da 27001) errada 5 vezes nos lotes P7 e P8; gestor da informação errado 2 vezes (P7 e P8), acertado no P9 em comparação; Injection e utilidade × garantia errados 1 vez cada; SVS errado 1 vez.
+> **Calibração:** os acertos com confiança "—" foram em maioria de ITIL 4 e OWASP; os erros com "?" (quatro temas, CID, Anexo da 27001, utilidade × garantia, SVS) indicam que a insegurança era justificada.
+> **O que funcionou:** caso prático em ITIL 4 (mudança padrão × emergencial, incidente sem causa-raiz, cliente × usuário × patrocinador, comece onde você está), em OWASP (força bruta, Broken Access Control) e em preventivo × detectivo × corretivo.
+> Antes (27/11 não havia callout anterior): seção criada hoje.
+
+## Fluência de Dados (Aprendizado de máquina e Conceitos iniciais de Banco de Dados)
+
+**Treinado:** 27/11/2026, /slot S5 no app Nexus Estudos, lotes P7 e P8 (aprendizado de máquina) e P7, P8 e P9 (banco de dados): [[P2 - Fluência de Dados CD#Aprendizado de máquina: tipos de aprendizado e tipos de problema]], [[P2 - Fluência de Dados BD#- Conceitos Iniciais de Banco de Dados]].
+**Caderno:** erros de 27/11/2026 (S5): regressão prevê valor numérico contínuo (1 erro, P7); SGBD cria e mantém o banco, sistema = banco + SGBD (2 erros, P8 e P9); independência de dados em caso prático (1 erro, P8); arquivos com estrutura embutida nos programas (1 erro, P8); compartilhamento multiusuário, concorrência e ACID (1 erro, P8); Date, integridade por chaves e restrições de domínio (1 erro, P8).
+
+> [!todo] Próxima sessão
+> **Amanhã (28/11):** voltam os itens errados hoje: SGBD cria e mantém o banco (sistema = banco + SGBD); independência de dados; arquivos × banco (estrutura embutida nos programas); compartilhamento multiusuário com concorrência e transações ACID; Date e integridade por chaves e restrições de domínio; regressão como valor numérico contínuo.
+> **Confirmar em outro ângulo (chutes certos):** abstração é o meio e independência de dados é o resultado (acertou com "?" no P8, em comparação); independência de dados em comparação no P9 (acertou após erro no P8).
+> **Pendente da versão anterior:** nada registrado nesta seção, que é nova.
+> **Ação recomendada:** refazer SGBD × banco × sistema e independência de dados, que erraram em mais de um lote, antes de avançar para novos pontos.
+
+> [!info]- Desempenho (27/11, /slot S5)
+> **Lotes P7, P8 e P9 da sessão: 12 de 20 (60%) no P7, 17 de 25 (68%) no P8, 4 de 5 (80%) no P9** (placar geral da sessão, incluindo as outras matérias; esta matéria aparece nos três lotes).
+> **Padrões de erro:** SGBD × banco × sistema errado 2 vezes (P8 e P9); regressão errada 1 vez no P7 e acertada no P8 em comparação; independência de dados errada em caso prático no P8 e acertada em comparação no P9; arquivos × banco, ACID e Date errados 1 vez cada no P8.
+> **Calibração:** em aprendizado de máquina os acertos vieram com confiança "!" (reforço, clusterização, classificação), e o único erro com "!" foi regressão no P7, corrigida no P8; em banco de dados, a maior parte dos acertos veio com "—" (restrição de acesso, backup, redundância, flexibilidade e outros), e os erros com "?" foram SGBD e arquivos × banco.
+> **O que funcionou:** definição e caso prático nos benefícios do banco (redundância, múltiplas visões, restrição de acesso, backup, tempo reduzido, economias de escala, padrões); comparação em tipos de aprendizado e tipos de problema.
+> Antes (27/11 não havia callout anterior): seção criada hoje.

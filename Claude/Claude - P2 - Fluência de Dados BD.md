@@ -8,6 +8,73 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 27/11
+
+> [!question]- 27/11/2026 · P2 - Fluência de Dados BD · Sistema de banco de dados = banco + SGBD (análise enxuta do lote P8 da /slot S5)
+> **Explicação do Tutor:**
+> ==Banco de dados== = os dados. ==SGBD== = software que cria e mantém (Oracle, MySQL, PostgreSQL). ==Sistema de banco de dados== = banco + SGBD. Se a alternativa diz que o sistema é só o software ou só as aplicações, está errada.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Fluência de Dados BD#- Conceitos Iniciais de Banco de Dados]] — MATERIAS/P2 - Fluência de Dados BD.md:71
+
+> [!question]- 27/11/2026 · P2 - Fluência de Dados BD · Campo novo sem alterar programas = independência de dados (análise enxuta do lote P8 da /slot S5)
+> **Explicação do Tutor:**
+> Programa que ==não muda== quando a tabela muda = ==independência de dados==. A ==abstração== é o meio. ==Múltiplas visões== trata de quem enxerga o quê, não de mudança de estrutura.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Característica | Ideia |
+> > | --- | --- |
+> > | Independência de dados | estrutura muda, programa não muda |
+> > | Múltiplas visões | cada grupo vê só o seu interesse |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Fluência de Dados BD#- Conceitos Iniciais de Banco de Dados]] — MATERIAS/P2 - Fluência de Dados BD.md:84
+
+> [!question]- 27/11/2026 · P2 - Fluência de Dados BD · Em arquivos, campo novo obriga alterar a aplicação (análise enxuta do lote P8 da /slot S5)
+> **Explicação do Tutor:**
+> Arquivos: ==estrutura dentro do programa==, campo novo = ==mexer na aplicação==. SGBD: ==independência==. Abstração é o ==meio==, independência é o ==resultado==.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Fluência de Dados BD#- Conceitos Iniciais de Banco de Dados]] — MATERIAS/P2 - Fluência de Dados BD.md:94
+
+> [!question]- 27/11/2026 · P2 - Fluência de Dados BD · ACID: atomicidade, consistência, isolamento, durabilidade (análise enxuta do lote P8 da /slot S5)
+> **Explicação do Tutor:**
+> Vários usuários no mesmo dado: ==SGBD controla a concorrência==. ACID tem ==isolamento==, não integridade. Transação é unidade ==lógica==, não física.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Fluência de Dados BD#- Conceitos Iniciais de Banco de Dados]] — MATERIAS/P2 - Fluência de Dados BD.md:86
+
+> [!question]- 27/11/2026 · P2 - Fluência de Dados BD · Princípios de Date × mecanismos que os realizam (análise enxuta do lote P8 da /slot S5)
+> **Explicação do Tutor:**
+> Na tabela de Date, decore os pares: ==integridade = chaves e restrições de domínio==; ==transações = ACID==; ==padronização = SQL e formatos==; ==segurança = controle de acesso e permissões==. Na hora da prova, ache o princípio e confira se o mecanismo da alternativa é o da mesma linha.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Princípio (Date) | Mecanismo |
+> > | --- | --- |
+> > | Melhoria na segurança | controle de acesso e permissões |
+> > | Garantia de integridade | chaves PK/FK e restrições de domínio |
+> > | Suporte a transações | ACID |
+> > | Padronização | estruturas, formatos e linguagens (SQL) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Fluência de Dados BD#- Conceitos Iniciais de Banco de Dados]] — MATERIAS/P2 - Fluência de Dados BD.md:137
+
+> [!question]- 27/11/2026 · P2 - Fluência de Dados BD · SGBD é o software; banco são os dados; sistema = banco + SGBD (análise enxuta do lote P9 da /slot S5)
+> **Explicação do Tutor:**
+> ==SGBD== é software que cria e mantém o banco; PostgreSQL, Oracle e MySQL são SGBDs.
+> ==Banco de dados== são os dados armazenados.
+> ==Sistema de banco de dados== = banco + SGBD. Na prova, pergunte-se: isso é o programa ou o dado?
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Termo | O que é |
+> > | --- | --- |
+> > | Banco de dados | os dados |
+> > | SGBD | o software (PostgreSQL) |
+> > | Sistema de banco de dados | banco + SGBD |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Fluência de Dados BD#- Conceitos Iniciais de Banco de Dados]] — MATERIAS/P2 - Fluência de Dados BD.md:71; MATERIAS/P2 - Fluência de Dados BD.md:73
+
 ### 20/11
 
 > [!question]- 20/11/2026 · P2 - Fluência de Dados BD · dado incompleto ou de fonte duvidosa = Veracidade, não Valor (análise enxuta do lote P6 da /slot S5)

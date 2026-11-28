@@ -1,0 +1,23 @@
+---
+tipo: caderno
+data: 2026-11-27
+materia: "Fluência de Dados BD"
+bloco: "Fluência de Dados"
+assuntos:
+  - "- Conceitos Iniciais de Banco de Dados"
+slot:
+total: 23
+acertos: 17
+tempo_min:
+erro_tipo:
+banca: FCC
+origem: aula
+tec:
+obs: "Gerado de Questoes/Aula/2026-11-27.md pela /aula. Itens inéditos curtos, sem lastro de prova; contam como questões feitas."
+---
+
+## Erros a revisar
+
+- - Conceitos Iniciais de Banco de Dados — 17/23
+
+Log completo: [[2026-11-27]] (`Questoes/Aula/`).
