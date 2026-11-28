@@ -1461,6 +1461,9 @@ Registra provisão quando for provável a saída de recursos. Obrigação **não
 ## - NBC TSP 34
 - [ ] status [dom:: 1] [peso:: 3]
 
+> [!example]- 🗺️ Mapa mental: NBC TSP 34
+> ![[Mapa de erros - PCASP, NBC TSP 34 e BP (28-11).excalidraw#^frame=fr880ce6e07d|700]]
+
 **Fonte:** NBC TSP 34, de 18/11/2021 (texto oficial do CFC) + Manual de Informações do Sistema de Custos (MIC, 2ª edição, STN).
 
 **Objetivo:** estabelecer diretrizes para implementar o **sistema de custos** como instrumento de **governança pública** — não é só técnica contábil, é ferramenta de planejamento, decisão, monitoramento, avaliação de desempenho, transparência e responsabilização (*accountability*).
@@ -1898,6 +1901,9 @@ Estados, Distrito Federal e Municípios contribuem para a formação do **FUNDEB
 
 #### As 3 naturezas de informação e as 8 classes
 
+> [!example]- 🗺️ Mapa mental: Naturezas e classes
+> ![[Mapa de erros - PCASP, NBC TSP 34 e BP (28-11).excalidraw#^frame=fra0e57eae90|700]]
+
 <mark style="background:#fff88f">Esta segregação é o próprio motivo de existir do PCASP — é ela que impede que um lançamento orçamentário "contamine" o patrimonial, e vice-versa.</mark>
 
 | Natureza | Classes |
@@ -1993,6 +1999,9 @@ Exemplo já usado nos lançamentos desta nota: `2.x.7.x.x.xx.xx` (Provisões, cl
 
 #### 5º nível (subtítulo): consolidação — Intra e Inter OFSS
 
+> [!example]- 🗺️ Mapa mental: 5º nível (consolidação)
+> ![[Mapa de erros - PCASP, NBC TSP 34 e BP (28-11).excalidraw#^frame=fr1ddd13ff2a|700]]
+
 O bizu avisa que as questões sobre o 5º nível são **muito frequentes**. É <mark style="background:#fff88f">o 5º nível (subtítulo) das contas patrimoniais, classes 1, 2, 3 e 4, que segrega os saldos recíprocos para a consolidação</mark>. O dígito diz **com quem** foi a operação (Bizu Guruja CASP.4701.128372, §1.4.4):
 
 | Dígito | Nível | Na consolidação |
@@ -2038,6 +2047,9 @@ O bizu avisa que as questões sobre o 5º nível são **muito frequentes**. É <
 > - [[#NBC TSP 17 — Demonstrações Contábeis Consolidadas]] — não confundir: esta consolidação é do **BSPN** (nacional, por esfera); a NBC TSP 17 consolida controladora e controladas.
 
 #### Atributos da conta contábil
+
+> [!example]- 🗺️ Mapa mental: Atributos da conta
+> ![[Mapa de erros - PCASP, NBC TSP 34 e BP (28-11).excalidraw#^frame=frb8fb90a058|700]]
 
 Atributos são características próprias que distinguem uma conta das outras no plano; podem vir de conceito teórico, da lei ou do sistema operacional (Bizu Guruja CASP.4701.128372, §1.5).
 
@@ -2599,6 +2611,9 @@ Mesma lógica do [[P2 - Contabilidade Avançada e de Custos#- Balanço Patrimoni
 Tudo o que não se enquadra é **não circulante**.
 
 #### Itens mínimos do Balanço Patrimonial (NBC TSP 11)
+
+> [!example]- 🗺️ Mapa mental: BP conteúdo mínimo
+> ![[Mapa de erros - PCASP, NBC TSP 34 e BP (28-11).excalidraw#^frame=frb2babdbc6b|700]]
 
 Imobilizado · propriedade para investimento · intangível · ativos financeiros · investimentos por equivalência patrimonial · estoques · valores a receber de transação **sem** contraprestação (impostos, transferências) · contas a receber de transação **com** contraprestação · caixa e equivalentes · tributos e transferências a pagar · contas a pagar de transação com contraprestação · provisões · passivos financeiros · participação de não controladores (<mark style="background:rgba(255,0,0,0.25)">destacada no PL</mark>) · patrimônio líquido atribuível à controladora.
 

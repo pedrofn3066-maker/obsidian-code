@@ -924,6 +924,9 @@ A despesa se classifica nas mesmas duas <mark>categorias econômicas</mark> da r
 
 ### Estágios da despesa
 
+> [!example]- 🗺️ Mapa mental: Erros do S4 de 28/11 (Estágios da despesa)
+> ![[Mapa de erros - Estágios da despesa (28-11).excalidraw|700]]
+
 A despesa percorre: <mark>fixação</mark> (na LOA) → <mark>empenho</mark> → <mark>liquidação</mark> → <mark>pagamento</mark>.
 
 **Empenho** (arts. 58-61) — ato de autoridade competente que **cria para o Estado obrigação de pagamento**, pendente ou não de implemento de condição; não pode exceder o limite dos créditos concedidos; é **vedada despesa sem prévio empenho** (art. 60), ressalvados casos especiais em lei; pode ser **por estimativa**, quando o montante não se possa determinar, ou **global**, para despesas contratuais sujeitas a parcelamento (Lei 4.320, p. 23-24).

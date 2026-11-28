@@ -1,6 +1,6 @@
 ---
 tipo: agenda
-atualizado: 2026-11-27
+atualizado: 2026-11-28
 ---
 
 # Agenda
@@ -198,13 +198,13 @@ dv.table(["Matéria", "Última", "Comece por"], linhas);
 
 ## Contabilidade de Custos (Definições e Custeio por Absorção)
 
-**Treinado:** [[P2 - Contabilidade Avançada e de Custos#Definições — diferença entre gastos, despesas, custos e perdas]] (24/10 e 21/11, partes 1 a 3), [[P2 - Contabilidade Avançada e de Custos#Custeio por Absorção: Caso Geral sem Departamentalização]] (24/10 e 21/11, com capacidade normal), [[P2 - Contabilidade Avançada e de Custos#Margem de Contribuição]], [[P2 - Contabilidade Avançada e de Custos#Custo Padrão]] e [[P2 - Contabilidade Avançada e de Custos#Custeio Baseado em Atividades (ABC)]] (21/11, /slot S2) · **Caderno:** [[ERRO CONTABILIDADE AVANÇADA#21/11]] (3 entradas de 21/11) e [[ERRO CONTABILIDADE AVANÇADA#24/10]]
+**Treinado:** [[P2 - Contabilidade Avançada e de Custos#Definições — diferença entre gastos, despesas, custos e perdas]] (24/10 e 21/11, partes 1 a 3), [[P2 - Contabilidade Avançada e de Custos#Custeio por Absorção: Caso Geral sem Departamentalização]] (24/10 e 21/11, com capacidade normal), [[P2 - Contabilidade Avançada e de Custos#Margem de Contribuição]], [[P2 - Contabilidade Avançada e de Custos#Custo Padrão]] e [[P2 - Contabilidade Avançada e de Custos#Custeio Baseado em Atividades (ABC)]] (21/11, /slot S2), [[P2 - Contabilidade Avançada e de Custos#Ponto de Equilíbrio]] (28/11, /aula, depois do /absorver-pdf), [[P2 - Contabilidade Avançada e de Custos#Departamentalização]], [[P2 - Contabilidade Avançada e de Custos#Custeio Direto/Variável — comparação com Absorção, RKW e ABC]], [[P2 - Contabilidade Avançada e de Custos#Equivalente de Produção. Custo por Ordem e por Processo.]] e [[P2 - Contabilidade Avançada e de Custos#3. Classificação dos Custos]] (28/11, /slot S2) · **Caderno:** [[ERRO CONTABILIDADE AVANÇADA#28/11]] (3 entradas de 28/11), [[ERRO CONTABILIDADE AVANÇADA#21/11]] (3 entradas de 21/11) e [[ERRO CONTABILIDADE AVANÇADA#24/10]]
 
 > [!todo] Próxima sessão
-> Abrir pela **variação total dos CIF** (real − **aplicado**, e aplicado = taxa padrão × volume **real**): chute certo no P1 e erro no P2; depois as variações de quantidade e de eficiência (base = preço/taxa **padrão**), que saíram no chute. Em seguida, **gasto × desembolso** (reincidente: gasto na aquisição, a prazo também; desembolso no pagamento) em ângulo de sequência. Ainda sem treino: **Ponto de Equilíbrio** (heading sem texto: ler a fonte pelo /absorver-pdf), **Alavancagem Operacional (GAO)**, **Departamentalização**, **Equivalente de Produção** e **Subprodutos, Sucatas e Coprodutos**.
+> Aquecer pelos 3 erros de 28/11: **custo primário × secundário** (primário nasce no setor; secundário vem transferido, não é direto × indireto), **custo do hh** (custo total do departamento ÷ hh do **próprio** departamento, não da fábrica) e a **ordem da absorção** (separar custos e despesas → diretos → indiretos). Depois, **Ponto de Equilíbrio direto no avançado**: casos que cruzam MCu com despesa variável sobre o preço e custo de oportunidade, a ordem PEE ≥ PEC ≥ PEF num caso numérico e o GAO perto do PE. Ainda sem treino: **lucro desejado e margem de segurança** (só no caderno C03, não estão na nota), **Alavancagem Operacional (GAO)**, **Subprodutos, Sucatas e Coprodutos** e **CPP, CPA e CPV**; gasto × desembolso (reincidente de 24/10) segue pendente.
 
-> [!info]- Desempenho (21/11, /slot S2)
-> **27 de 30** (90%) em 2 baterias, estilo FCC. P1: 14 de 15 (Margem 5 de 6, Custo Padrão 5 de 5, Absorção 4 de 4); P2: 13 de 15 (ABC 5 de 5, Definições 6 de 7, retornos 2 de 3). Erros: **fator limitante** (seguiu a demanda sem conferir o material; voltou certo no P2), **gasto × desembolso** invertido (reincidente de 24/10) e **variação dos CIF** comparada com o orçado. Nenhuma ilusão de saber; 7 chutes certos, 4 deles em custo padrão e ABC. Funcionou: MC por unidade do fator e somar o consumo antes de marcar.
+> [!info]- Desempenho (28/11, /slot S2 e /aula)
+> **/slot S2: 17 de 20** em 1 bateria (questões 1–10: 8 de 10, com o item 3 corrigido; questões 11–20: 9 de 10): Custeio Variável 5 de 5, Departamentalização 3 de 5, Classificação 3 de 3, Absorção 2 de 3, Equivalente 2 de 2, Margem 2 de 2. Erros: **primário × secundário** trocado por direto × indireto, **custo do hh** dividido pelo total de hh da fábrica e **etapas da absorção** invertidas (chute). Nenhuma ilusão de saber (a certeza errada no item 3 foi digitação, corrigida no log); 2 chutes certos. **/aula Ponto de Equilíbrio: 6 de 6** (lote 1 iniciante, lote 2 intermediário), pré-teste certo. Funcionou: tirar imposto e comissão da MCu e mexer só no numerador do PEE e do PEF.
 
 ## CASP (Provisões, passivos e ativos contingentes: NBC TSP 03 R1)
 
