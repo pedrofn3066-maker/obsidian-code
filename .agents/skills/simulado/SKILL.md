@@ -1,0 +1,76 @@
+---
+name: simulado
+description: 'Simulado FCC no chat com questões reais do cofre (provas FCC resolvidas e cadernos do TEC), curtas, médias e grandes, na proporção do edital, em partes de 10 corrigidas uma a uma: treino de conteúdo, não de resistência. Digite /simulado.'
+disable-model-invocation: true
+---
+
+# Simulado (uma prova FCC emulada, com foco no conteúdo)
+
+Paths relativos à raiz do cofre (`nexus/`). **Palavra-guia: prova.** O simulado imita o **caderno de prova** da FCC: questões reais do banco, matérias na proporção do edital (formato CE 2026), tamanhos misturados (curta, média e grande), aplicado em **partes de 10** com correção ao fim de cada parte. O que ele treina é **conteúdo**: não há cronômetro, pausa proibida nem maratona de horas. O Pedro responde no tempo dele e a correção ensina.
+
+Vizinhos: a `/slot` cumpre o Plano do dia em baterias; a `/caderno` cobre um bloco de uma matéria; a `/revisao` puxa as filas; a `/aula` ensina o ponto fraco, e é para lá que vai o que o simulado mostrar que ele não entende.
+
+Reaproveita em vez de repetir. Antes de montar a primeira prova, e só uma vez na sessão: `grep -n '^## Passo' .agents/skills/aula/SKILL.md` e leia só os Passos 4 e 5 (estilo FCC, regra do endereço, gabarito embaralhado, confiança, correção) e o `.agents/skills/aula/registro.md`. **Registro** é **um comando por parte**, `PY/aula-registrar.py`, com `Lote` = `SM1`, `SM2`… pelo dia todo (uma parte, um lote) e `origem` = `/simulado`.
+
+## Passo 0 — formato da prova
+
+Pergunte numa linha, com opção clicável:
+- **tamanho:** 20 questões (padrão), 30 ou 40, sempre em **partes de 10**;
+- **recorte:** prova geral (padrão), só o bloco específico (`--especifico`), ou as matérias que ele disser (`--materias`).
+
+**Concluído** quando tamanho e recorte estão definidos.
+
+## Passo 1 — sortear a prova
+
+Rode `python3 PY/simulado-banco.py --sortear <N>` (mais `--especifico` ou `--materias "<parte do nome>,…"` no recorte). Ele lê as provas FCC de `Questoes/Provas/` e os cadernos do TEC de `Questoes/Cadernos/`, tira o que já foi usado em algum log (`questao` no registro), reparte as vagas na proporção do **formato CE 2026** (Legislação Tributária, Direito Tributário e Cont. Avançada com 20 de 160 cada; o `FORMATO` do script, tirado de `SEFAZ RS/SEFAZ RS.md`, que muda quando o edital do RS sair) e mistura os tamanhos (30% curtas, 45% médias, 25% grandes). Matéria com banco menor que a cota fica abaixo dela. Cada linha traz chave, fonte, tamanho, gabarito, `[[Nota#Heading]]` e o endereço `arquivo:linha`. Se não gostar do sorteio, rode outro com `--semente 1`, `2`…
+
+Para cada questão sorteada:
+1. leia a questão no endereço (o bloco `### Q<n>` inteiro);
+2. leia o lastro: a linha do heading na nota (`python3 PY/indice-materia.py "<nota>"` dá a linha) e o dispositivo;
+3. decida o gabarito pela nota e pela lei. `gab sem` (TEC sem gabarito confiável) tem o gabarito tirado da nota e da lei. Gabarito da prova ou do TEC que contradiz o cofre: a lei oficial manda. Nos dois casos, se não dá para apontar a linha, troque a questão por outra da mesma matéria e do mesmo tamanho (`--semente`).
+
+**Concluído** quando toda questão da prova tem gabarito com linha lida da nota ou da lei, ou foi trocada.
+
+## Passo 2 — aplicar a prova
+
+**Questão real, redação nova.** Cada questão mantém o que a FCC cobrou (o ponto, o comando, os distratores reais e o **tamanho**), mas é reescrita: troque nomes, valores, datas e a ordem das alternativas, sem mudar a resposta pela lei. Nunca cole o texto do TEC ou da prova.
+- **curta:** enunciado de 1 a 3 linhas, alternativas de uma linha;
+- **média:** enunciado de até ~6 linhas, alternativas completas, às vezes I, II e III;
+- **grande:** o caso inteiro (situação, valores, cálculo em cadeia, tabela pequena) e alternativas completas. Não encurte para virar média: o caso grande é o treino de interpretar.
+
+Gabarito embaralhado e regra do endereço do Passo 4 da `/aula`. Cabeçalho numa linha, sem a fonte para não dar pista: `**7** · Direito Tributário`. A ordem das matérias é a do sorteio (misturada), não por bloco, e a numeração continua de uma parte para a outra.
+
+**Partes de 10:** mande uma parte por vez (questões 1–10, depois 11–20…), na ordem do sorteio. Ele responde a parte, você corrige e registra (Passo 3), e só então sai a parte seguinte, já sorteada: a correção não muda a prova. A última linha de cada parte é o molde, só os números, um por linha (o `Tab` do chat preenche):
+
+```text
+Responda um por linha (! certeza, ? chute):
+1
+2
+3
+```
+
+Aceite também tudo numa linha (`1 A! 2 D 3 B?`). Nunca mostre gabarito no molde.
+
+**Concluído** quando a parte saiu inteira, cada questão no tamanho sorteado, com gabarito embaralhado, passando no teste do endereço e terminando com o molde.
+
+## Passo 3 — corrigir, registrar, triar (a cada parte)
+
+- **Ordem fixa** do Passo 5 da `/aula`: primeiro o registro (sem texto); depois uma mensagem só de texto com a correção. Nunca `AskUserQuestion` na vez da correção.
+- **Registro:** um comando para a parte. Em cada item, `questao` = a chave do sorteio; `nivel` pelo tamanho (curta = iniciante, média = intermediário, grande = avançado); `heading` no `###` mais específico onde o conceito está escrito; conceito que já está no log volta com a redação exata (`python3 PY/aula-fila.py "<nota>" "<heading>"`). Questão grande que cobra dois pontos de headings diferentes entra como combinado (`pontos`).
+- **Correção pelo conteúdo:** certa sem chute, uma linha. Certa com `?`, errada ou `certa-motivo-errado`: o **conceito** em uma frase, `X → Y`, o que a alternativa marcada trocou e a fonte (`nota:linha` e dispositivo). Na grande, mostre a conta ou o passo em que ele saiu do caminho.
+- **Placar da parte** por matéria em tabela, mais ilusões de saber (`!` errado) e chutes certos (`?` certo), e o acumulado da prova numa linha. Placar por tamanho (curtas, médias, grandes) numa linha: mostra se o erro está no conteúdo ou na interpretação do caso.
+- Depois da correção, na mesma mensagem, vem a parte seguinte; se era a última, o Passo 4.
+- **Triagem para a `/aula`:** vai para a lista *→ /aula* o heading com ilusão de saber, erro por **desconhecimento**, 2 erros ou mais na prova, ou matéria abaixo de 60%.
+
+**Concluído** quando o script de registro rodou sem `ERRO`, cada `ATENÇÃO` foi conferida e a correção saiu em texto puro, com o placar da parte por matéria e por tamanho, o acumulado e a lista *→ /aula* (mesmo vazia).
+
+## Passo 4 — fechar
+
+Depois da última parte, ficha curta: placar total da prova, por matéria e por tamanho, as provas e cadernos de onde vieram as questões, ilusões de saber, a lista *→ /aula* e **uma ação** (outra prova com outro recorte, ou a `/aula` no ponto mais fraco). O simulado no chat não marca o ✓ do item "Simulado" do Plano do dia: se ele fez a prova para cumprir o S2 ou o S3, lembre da caixinha manual do HTML.
+
+## Regras
+
+- Só registra: nunca edita `MATERIAS/` além do grifo vermelho de erro, nem `Agenda.md`, nem as provas resolvidas e os cadernos.
+- Sem questão sem lastro. Nunca invente artigo, número, prazo ou exceção.
+- Só FCC, só RS: legislação de outro estado e prova IBAM ficam fora (o script já filtra).
+- Português do Brasil, direto. Nunca commita nem apaga arquivo.
