@@ -773,7 +773,7 @@ A <mark>Classificação da Receita para Apuração do Resultado Primário</mark>
 
 | Receitas Primárias | Receitas Financeiras |
 | --- | --- |
-| predominantemente correntes (exceto juros): tributos, contribuições sociais, concessões, dividendos recebidos pela União, cota-parte de compensações financeiras, esforço próprio de arrecadação, doações e convênios; também receitas de capital primárias (alienação de bens, transferências de capital) | não contribuem para o resultado primário: emissão de títulos, operações de crédito de organismos oficiais, aplicações financeiras da União (juros recebidos), privatizações, amortização de empréstimos concedidos — criam/extinguem obrigação ou direito financeiro |
+| predominantemente correntes (exceto juros): tributos, contribuições sociais, concessões, <mark style="background:rgba(255,0,0,0.25)">dividendos recebidos pela União</mark>, cota-parte de compensações financeiras, esforço próprio de arrecadação, doações e convênios; também receitas de capital primárias (alienação de bens, transferências de capital) | não contribuem para o resultado primário: emissão de títulos, operações de crédito de organismos oficiais, <mark style="background:rgba(255,0,0,0.25)">aplicações financeiras da União (juros recebidos)</mark>, <mark style="background:rgba(255,0,0,0.25)">privatizações</mark>, amortização de empréstimos concedidos — criam/extinguem obrigação ou direito financeiro |
 
 (MCASP, p. 55)
 

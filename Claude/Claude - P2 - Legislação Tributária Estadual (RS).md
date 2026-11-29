@@ -8,6 +8,52 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 29/11
+
+> [!question]- 29/11/2026 · P2 - Legislação Tributária Estadual (RS) · isenção e crédito outorgado não entram no rol unilateral do art. 10 (análise enxuta do lote SM4 da /simulado)
+> **Explicação do Tutor:**
+> Art. 1º: ==benefício sobre a incidência== (isenção, redução de base, crédito outorgado) só por convênio unânime. Art. 10: ==medidas sobre a dívida== (anistia, remissão, transação, moratória, parcelamento, prazo) o Estado concede unilateralmente, nas condições gerais do convênio.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Medida | Como se concede |
+> > | --- | --- |
+> > | isenção, redução de BC, crédito outorgado, devolução | convênio, decisão unânime (art. 1º) |
+> > | anistia, remissão, transação, moratória, parcelamento, prazo | unilateral, nas condições gerais do convênio (art. 10) |
+> > | revogação de benefício | 4/5 dos presentes |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei Complementar nº 24/75]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:4953 (art. 2º, § 2º), :4971 e lupa art. 1º × art. 10 (l.~5004) · LC 24/75, arts. 1º, 2º e 10
+
+> [!question]- 29/11/2026 · P2 - Legislação Tributária Estadual (RS) · desistir da impugnação também reduz a multa: 25%, pagando em 15 dias da homologação (análise enxuta do lote P1 da /slot S4)
+> **Explicação do Tutor:**
+> Três descontos na multa pela desistência: ==impugnação administrativa 25%== (15 dias da homologação), ==recurso judicial após perder no TJ 30%==, ==sem embargos na execução 20%==. O de 25% fica nas penalidades (art. 10, § 6º), por isso some quando se estuda só a transação.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Momento | Conduta | Redução da multa |
+> > | --- | --- | --- |
+> > | impugnação administrativa | desiste antes do julgamento de 1ª instância | 25%, pagamento em 15 dias da homologação |
+> > | ação judicial perdida no TJ | desiste do recurso | 30%, pagamento em 30 dias do trânsito |
+> > | execução fiscal | não embarga | 20%, pagamento no prazo dos embargos |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7750` e literal `:7865` (art. 10, § 6º) · `:9445`-`:9446` e `:9460` (arts. 131 e 132)
+
+> [!question]- 29/11/2026 · P2 - Legislação Tributária Estadual (RS) · desistência da impugnação: −25% com pagamento em 15 dias da homologação (análise enxuta do lote P2 da /slot S4)
+> **Explicação do Tutor:**
+> Desistiu da impugnação antes do julgamento de 1ª instância: multa ==−25%==.
+> Condição: pagar tudo em até ==15 dias da homologação== da desistência.
+> Não soma com outra redução. 50% = à vista em 30 dias; 30% = depois do 30º dia.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Quando paga | Redução da multa (material) |
+> > | --- | --- |
+> > | À vista, em até 30 dias da notificação | 50% |
+> > | Integral, depois do 30º dia e antes da Dívida Ativa | 30% |
+> > | Desiste da impugnação antes do julgamento de 1ª instância | 25% da parte desistida, pago em 15 dias da homologação, vedada outra redução |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7746-7750 e 7865
+
 ### 28/11
 
 > [!question]- 28/11/2026 · P2 - Legislação Tributária Estadual (RS) · Diferimento do art. 31 transfere a responsabilidade ao destinatário; o do art. 25 não transfere (análise enxuta do lote R2 da /revisao S1)

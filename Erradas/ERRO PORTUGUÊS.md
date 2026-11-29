@@ -21,6 +21,33 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 29/11
+
+> [!calendar]- 📅 29/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 29/11 10:32 · Língua Portuguesa · Treino de concordância verbal pela /simulado (estilo FCC, item ilustrativo, sem lastro de prova) — verbo antes do sujeito concorda com ele
+> > As normas de concordância verbal estão plenamente observadas na frase:
+> >
+> > (A) O que mais chamam a atenção nas atitudes do Leão é a lealdade com que se dedica aos súditos.
+> > (B) <mark style="background:#affad1">Destaca-se, entre os méritos do Leão, a combinação de virtudes como a coragem, a prudência e a lealdade.</mark>
+> > (C) Não convêm à Raposa e ao Lobo, ao contrário do Leão, mostrar-se generosos com os outros animais.
+> > (D) Devem haver, nas fábulas clássicas, passagens simbólicas das quais resulta sua moral.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">Não há de prevalecer, como se vê nessa fábula, argumentos que justifiquem uma conduta egoísta.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O ==verbo concorda com o sujeito mesmo quando vem antes dele==. Em (E), o sujeito de "há de prevalecer" é "argumentos" (plural): o certo é <span class="g-num">hão de prevalecer</span>. Aqui "haver" é auxiliar (haver de + infinitivo), não o haver impessoal de existir, por isso flexiona. Na (B), o sujeito de "destaca-se" é "a combinação" (singular). (A) "o que" pede "chama"; (C) sujeito oracional (mostrar-se) pede "convém"; (D) haver = existir é impessoal e contamina o auxiliar: "deve haver".
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > a frase começa com o verbo no singular e o sujeito plural vem lá no fim, depois de uma intercalação
+> >
+> > > [!tip] 💡 Macete
+> > > ache o sujeito perguntando 'o que não há de prevalecer?' → argumentos (plural)
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Língua Portuguesa#Concordância nominal e verbal]]
+> > > **Fonte:** MATERIAS/P1 - Língua Portuguesa.md:249 (haver impessoal); o haver auxiliar não está na nota · norma gramatical
+
 ### 27/11
 
 > [!calendar]- 📅 27/11/2026 (1 dúvida · clique para expandir)

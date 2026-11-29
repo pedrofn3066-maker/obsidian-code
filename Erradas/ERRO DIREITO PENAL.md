@@ -24,6 +24,71 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 29/11
+
+> [!calendar]- 📅 29/11/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 29/11 19:36 · Penal · Treino de Lei 8.137/90 e SV 24 pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — crime material do art. 1º, I a IV, só se tipifica após o lançamento definitivo
+> > A empresa omite vendas e reduz o ICMS devido. O processo administrativo fiscal ainda não tem decisão definitiva. Quanto ao art. 1º, I, da Lei 8.137/90:
+> >
+> > (A) o crime é formal e se consuma com a própria omissão.
+> > (B) o crime se tipifica independentemente do lançamento.
+> > (C) a pena é de detenção de 6 meses a 2 anos.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">a conduta só se enquadra no art. 2º, II.</mark>
+> > (E) <mark style="background:#affad1">o crime material ainda não se tipifica, porque falta o lançamento definitivo do tributo.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Omitir operação para ==suprimir ou reduzir tributo== é crime ==material== do art. 1º (reclusão de 2 a 5 anos), e pela <span class="g-cond">SV 24</span> ele <span class="g-cond">não se tipifica antes do lançamento definitivo</span>, isto é, do fim do processo administrativo com decisão definitiva. A (D) erra: o art. 2º, II, é deixar de recolher tributo descontado ou cobrado, não reduzir o tributo por omissão.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Art. 1º, I a IV | Art. 2º |
+> > > | --- | --- | --- |
+> > > | Natureza | material (resultado: suprimir/reduzir) | formal |
+> > > | Pena | reclusão 2 a 5 anos, e multa | detenção 6 meses a 2 anos, e multa |
+> > > | SV 24 | só após lançamento definitivo | não se aplica |
+> >
+> > > [!tip] 💡 Macete
+> > > Material espera o lançamento; formal se consuma na conduta.
+> >
+> > > [!quote]- 📜 Texto literal — Súmula Vinculante 24 do STF
+> > > Não se tipifica crime material contra a ordem tributária, previsto no art. 1º, incisos I a IV, da Lei nº 8.137/90, antes do lançamento definitivo do tributo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Penal#Crimes dos particulares (arts. 1º e 2º da Lei 8.137 de 1990)]]
+> > > **Fonte:** MATERIAS/P1 - Penal.md:2521-2522
+>
+> > [!question]- 29/11 19:36 · Penal · Treino de Lei 8.137/90, art. 2º, II pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — não recolher tributo descontado ou cobrado é crime formal do art. 2º, II
+> > O sujeito passivo deixa de recolher, no prazo legal, o tributo que descontou ou cobrou nessa qualidade. A conduta é:
+> >
+> > (A) crime material do art. 1º, com reclusão de 2 a 5 anos.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">mero ilícito administrativo, sem repercussão penal.</mark>
+> > (C) <mark style="background:#affad1">crime formal do art. 2º, com detenção de 6 meses a 2 anos, e multa.</mark>
+> > (D) crime do art. 1º, V, porque depende de exigência da autoridade.
+> > (E) crime que só se tipifica depois do lançamento definitivo, pela SV 24.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > ==Deixar de recolher tributo descontado ou cobrado== na qualidade de sujeito passivo é crime do <span class="g-comp">art. 2º, II</span>, ==formal==, com <span class="g-num">detenção de 6 meses a 2 anos, e multa</span>. Não é mero ilícito administrativo (B): o valor descontado ou cobrado de terceiro e não repassado tem repercussão penal. A SV 24 (E) é só do art. 1º, I a IV.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Conduta | Dispositivo | Natureza |
+> > > | --- | --- | --- |
+> > > | omitir/fraudar para reduzir tributo | art. 1º, I a IV | material (SV 24) |
+> > > | negar nota fiscal | art. 1º, V | formal |
+> > > | não recolher tributo descontado ou cobrado | art. 2º, II | formal |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Erro em sequência no mesmo heading (Q12 e Q20): SV 24 e art. 2º, II, caem juntos na FCC (ISS Manaus 2026, Q50).
+> >
+> > > [!tip] 💡 Macete
+> > > Cobrou e não repassou: art. 2º, II, detenção.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Penal#Crimes dos particulares (arts. 1º e 2º da Lei 8.137 de 1990)]]
+> > > **Fonte:** MATERIAS/P1 - Penal.md:2523
+
 ### 27/11
 
 > [!calendar]- 📅 27/11/2026 (1 dúvida · clique para expandir)

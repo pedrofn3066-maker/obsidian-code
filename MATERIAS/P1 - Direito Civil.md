@@ -1151,10 +1151,10 @@ Art. 211 do CC - Se a decadência for <span class="g-cond">convencional</span>, 
 > Art. 203. A prescrição pode ser interrompida por qualquer interessado.
 > Art. 204. A interrupção da prescrição por um credor não aproveita os outros; semelhantemente, a interrupção operada contra o co-devedor, ou seu herdeiro, não prejudica aos demais coobrigados.
 
-- ⚠️ **Art. 206-A (prescrição intercorrente — Lei 14.195/2021):** observa o **mesmo prazo** da pretensão, com as causas de impedimento/suspensão/interrupção (e o art. 921 do CPC).
+- ⚠️ **Art. 206-A (prescrição intercorrente — Lei 14.195/2021):** observa o **mesmo prazo** da pretensão, <mark style="background:rgba(255,0,0,0.25)">com as causas de impedimento/suspensão/interrupção</mark> (e o art. 921 do CPC).
 
 > [!quote]- Texto literal: Art. 206-A, CC (Aula 07, p. 28)
-> A prescrição intercorrente observará o mesmo prazo de prescrição da pretensão, observadas as causas de impedimento, de suspensão e de interrupção da prescrição previstas neste Código e observado o disposto no art. 921 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil).
+> A prescrição intercorrente observará o mesmo prazo de prescrição da pretensão, <mark style="background:rgba(255,0,0,0.25)">observadas as causas de impedimento</mark>, de suspensão e de interrupção da prescrição previstas neste Código e observado o disposto no art. 921 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil).
 
 > [!quote]- Texto literal: CPC, art. 487, II (Aula 07, p. 5)
 > Haverá resolução de mérito quando o juiz: II - decidir, de ofício ou a requerimento, sobre a ocorrência de decadência ou prescrição;

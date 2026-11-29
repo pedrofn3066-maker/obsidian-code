@@ -39,6 +39,23 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - CASP#As 3 naturezas de informação e as 8 classes]] — MATERIAS/P2 - CASP.md:1941 e :2073 · FCC Pref. SP 2012
 
+> [!question]- 29/11/2026 · P2 - CASP · transferências recebidas são fluxo operacional (análise enxuta do lote P3 da /slot S4)
+> **Explicação do Tutor:**
+> DFC pública: ==transferências recebidas== são ==operacionais== (com tributos e concessões).
+> Financiamento = tomar/amortizar empréstimo contraído.
+> Juros pagos: operacional; principal: financiamento.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Fluxo | Atividade |
+> > | --- | --- |
+> > | tributos, transferências recebidas, concessões | operacional |
+> > | compra/venda de imobilizado, empréstimo concedido | investimento |
+> > | tomar/amortizar empréstimo contraído | financiamento |
+> > | juros pagos | operacional |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#- DFC]] — MATERIAS/P2 - CASP.md:2677 e 2683
+
 ### 28/11
 
 > [!question]- 28/11/2026 · P2 - CASP · absorção integral compara objeto final; baixa maturidade usa custeio direto (análise enxuta do lote P4 da /slot S4)

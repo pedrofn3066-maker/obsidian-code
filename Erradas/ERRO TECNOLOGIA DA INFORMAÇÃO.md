@@ -20,6 +20,71 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 29/11
+
+> [!calendar]- 📅 29/11/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 29/11 18:28 · Tecnologia da Informação · Treino de criptografia pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — simétrica n(n−1)/2; assimétrica 2n
+> > Dez pessoas querem se comunicar aos pares, com sigilo. O número de chaves necessárias é:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">45 na assimétrica e 20 na simétrica.</mark>
+> > (B) 20 nas duas.
+> > (C) 10 na assimétrica e 45 na simétrica.
+> > (D) <mark style="background:#affad1">45 na simétrica e 20 na assimétrica.</mark>
+> > (E) 90 na simétrica e 10 na assimétrica.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Na ==simétrica== cada **par** de pessoas precisa de uma chave secreta própria: <span class="g-num">n(n−1)/2</span> = 10×9/2 = 45. Na ==assimétrica== cada **pessoa** tem um par (pública + privada): <span class="g-num">2n</span> = 20. A marcada inverteu as duas fórmulas: a conta que cresce rápido (quadrática) é a da simétrica, por isso ela é difícil com muitos usuários.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Tipo | Chave por | Fórmula | n = 10 |
+> > > | --- | --- | --- | --- |
+> > > | Simétrica | par de pessoas | n(n−1)/2 | 45 |
+> > > | Assimétrica | pessoa (pública + privada) | 2n | 20 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência: o erro de 7 dias atrás também foi nesta contagem; desta vez as fórmulas saíram trocadas.
+> >
+> > > [!tip] 💡 Macete
+> > > Simétrica conta PARES (aperto de mão); assimétrica conta PESSOAS (cada uma com 2 chaves).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]]
+> > > **Fonte:** MATERIAS/P2 - Tecnologia da Informação.md:454
+>
+> > [!question]- 29/11 19:14 · Tecnologia da Informação · Treino de PMBOK 7, domínios de desempenho pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — preditivo/adaptativo/híbrido e cadência de entrega são do domínio Abordagem e ciclo de vida
+> > O domínio que trata de escolher entre o modelo preditivo, o adaptativo ou o híbrido, e de definir se haverá entrega única, múltiplas entregas ou entrega contínua, é o domínio de:
+> >
+> > (A) Planejamento.
+> > (B) Entrega.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">Trabalho do projeto.</mark>
+> > (D) Medição.
+> > (E) <mark style="background:#affad1">Abordagem de desenvolvimento e ciclo de vida.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O domínio ==Abordagem de desenvolvimento e ciclo de vida== cuida de <span class="g-comp">abordagem, cadência e fases</span>: escolhe entre preditiva, adaptativa ou híbrida e define a cadência (<span class="g-cond">entrega única, múltiplas, periódicas ou contínua</span>). O Trabalho do projeto, marcado, trata de processos, recursos físicos, aquisições e aprendizado (lean, retrospectivas, lições aprendidas).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Domínio | Palavra-chave |
+> > > | --- | --- |
+> > > | Abordagem e ciclo de vida | preditiva/adaptativa/híbrida; cadência de entrega; fases |
+> > > | Trabalho do projeto | processos, recursos físicos, aquisições, lições aprendidas |
+> > > | Entrega | escopo, qualidade, DoD |
+> > > | Medição | métrica, linha de base |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Entrega única ou contínua" puxa para Entrega ou Trabalho do projeto, mas é cadência, do domínio Abordagem.
+> >
+> > > [!tip] 💡 Macete
+> > > Abordagem = COMO e QUANDO entregar (modelo + cadência + fases).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#Os 8 domínios de desempenho]]
+> > > **Fonte:** MATERIAS/P2 - Tecnologia da Informação.md:1168
+
 ### 27/11
 
 > [!calendar]- 📅 27/11/2026 (11 dúvidas · clique para expandir)

@@ -24,6 +24,45 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P1 - Direito Financeiro#Estágios da despesa]] — MATERIAS/P1 - Direito Financeiro.md:1022 a :1025 · Lei 4.320/64, art. 60, §§ 2º e 3º
 
+> [!question]- 29/11/2026 · P1 - Direito Financeiro · juros e privatização ficam fora do primário (análise enxuta do lote SM2 da /simulado)
+> **Explicação do Tutor:**
+> Primário = receitas primárias − despesas primárias. ==Juros ficam fora== (senão vira resultado nominal) e ==privatização também== (é receita não primária, troca de ativo). Investimento é despesa primária e entra.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Financeiro#Classificação da Receita por Identificador de Resultado Primário]] — MATERIAS/P1 - Direito Financeiro.md:776 e :789 · MCASP (identificador de resultado primário)
+
+> [!question]- 29/11/2026 · P1 - Direito Financeiro · dividendos são primários; operação de crédito é financeira (análise enxuta do lote P2 da /slot S4)
+> **Explicação do Tutor:**
+> Financeira = ==cria/extingue direito ou obrigação financeira== (operação de crédito, títulos, juros, privatização).
+> ==Dividendos recebidos pela União== são primários.
+> Corrente quase sempre é primária, exceto juros; capital se divide.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Primária | Financeira |
+> > | --- | --- |
+> > | tributos, contribuições sociais, concessões, dividendos recebidos pela União | operação de crédito, emissão de títulos, juros recebidos |
+> > | alienação de bens, transferências de capital | privatizações, amortização de empréstimos concedidos |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Financeiro#Classificação da Receita por Identificador de Resultado Primário]] — MATERIAS/P1 - Direito Financeiro.md:776 (MCASP 11ª ed., p. 55)
+
+> [!question]- 29/11/2026 · P1 - Direito Financeiro · juros recebidos são financeiros; alienação de bens comum é primária (análise enxuta do lote P3 da /slot S4)
+> **Explicação do Tutor:**
+> Correntes: primárias, ==exceto juros==.
+> Capital: alienação de bens e transferências são ==primárias==; operação de crédito, privatização e amortização de empréstimo concedido são financeiras.
+> Dividendos e concessões: primários.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Item | Natureza | Por quê |
+> > | --- | --- | --- |
+> > | Dividendos, concessões | primária | corrente, sem ser juros |
+> > | Juros de aplicações | financeira | corrente, mas é juros |
+> > | Alienação de bens comum | primária | capital fora de crédito/dívida |
+> > | Operação de crédito, privatização | financeira | cria/extingue direito ou obrigação financeira |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Financeiro#Classificação da Receita por Identificador de Resultado Primário]] — MATERIAS/P1 - Direito Financeiro.md:776 e 791 (MCASP 11ª ed., p. 55)
+
 ### 28/11
 
 > [!question]- 28/11/2026 · P1 - Direito Financeiro · global = valor conhecido e parcelado; estimativo = valor indeterminável; ordinário = uma vez (análise enxuta do lote P4 da /slot S4)

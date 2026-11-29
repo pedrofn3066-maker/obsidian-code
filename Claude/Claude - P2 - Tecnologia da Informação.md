@@ -8,6 +8,39 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 29/11
+
+> [!question]- 29/11/2026 · P2 - Tecnologia da Informação · simétrica n(n−1)/2; assimétrica 2n (análise enxuta do lote P2 da /slot S4)
+> **Explicação do Tutor:**
+> Simétrica: uma chave por ==par de pessoas==, n(n−1)/2 (10 pessoas = 45).
+> Assimétrica: um par por ==pessoa==, 2n (10 pessoas = 20).
+> A quadrática é a simétrica: por isso ela escala mal.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Tipo | Chave por | Fórmula | n = 10 |
+> > | --- | --- | --- | --- |
+> > | Simétrica | par de pessoas | n(n−1)/2 | 45 |
+> > | Assimétrica | pessoa (pública + privada) | 2n | 20 |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] — MATERIAS/P2 - Tecnologia da Informação.md:454
+
+> [!question]- 29/11/2026 · P2 - Tecnologia da Informação · preditivo/adaptativo/híbrido e cadência de entrega são do domínio Abordagem e ciclo de vida (análise enxuta do lote P3 da /slot S4)
+> **Explicação do Tutor:**
+> Preditivo × adaptativo × híbrido e a ==cadência== (única, múltiplas, periódicas, contínua) são do domínio ==Abordagem de desenvolvimento e ciclo de vida==.
+> Trabalho do projeto = processos, recursos físicos, aquisições, lições aprendidas.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Domínio | Palavra-chave |
+> > | --- | --- |
+> > | Abordagem e ciclo de vida | preditiva/adaptativa/híbrida; cadência de entrega; fases |
+> > | Trabalho do projeto | processos, recursos físicos, aquisições, lições aprendidas |
+> > | Entrega | escopo, qualidade, DoD |
+> > | Medição | métrica, linha de base |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Tecnologia da Informação#Os 8 domínios de desempenho]] — MATERIAS/P2 - Tecnologia da Informação.md:1168
+
 ### 27/11
 
 > [!question]- 27/11/2026 · P2 - Tecnologia da Informação · assimétrica: 2n chaves, um par por pessoa (análise enxuta do lote R3 da /revisao)

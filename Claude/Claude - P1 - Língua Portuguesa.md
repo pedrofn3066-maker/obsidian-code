@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 29/11
+
+> [!question]- 29/11/2026 · P1 - Língua Portuguesa · verbo antes do sujeito concorda com ele (análise enxuta do lote SM2 da /simulado)
+> **Explicação do Tutor:**
+> Sujeito posposto não muda a regra: o verbo concorda com ele. ==Haver de + infinitivo== é locução com auxiliar pessoal (hão de prevalecer); só o ==haver = existir== é impessoal e fica no singular, levando junto o auxiliar (deve haver).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Língua Portuguesa#Concordância nominal e verbal]] — MATERIAS/P1 - Língua Portuguesa.md:249 (haver impessoal); o haver auxiliar não está na nota · norma gramatical
+
 ### 27/11
 
 > [!question]- 27/11/2026 · P1 - Língua Portuguesa · este/esta/isto catafóricos; esse/essa/isso anafóricos (análise enxuta do lote P5 da /slot S4)

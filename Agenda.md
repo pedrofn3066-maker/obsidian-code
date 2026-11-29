@@ -1,6 +1,6 @@
 ---
 tipo: agenda
-atualizado: 2026-11-28
+atualizado: 2026-11-29
 ---
 
 # Agenda
@@ -620,3 +620,29 @@ dv.table(["Matéria", "Última", "Comece por"], linhas);
 > **Calibração:** em aprendizado de máquina os acertos vieram com confiança "!" (reforço, clusterização, classificação), e o único erro com "!" foi regressão no P7, corrigida no P8; em banco de dados, a maior parte dos acertos veio com "—" (restrição de acesso, backup, redundância, flexibilidade e outros), e os erros com "?" foram SGBD e arquivos × banco.
 > **O que funcionou:** definição e caso prático nos benefícios do banco (redundância, múltiplas visões, restrição de acesso, backup, tempo reduzido, economias de escala, padrões); comparação em tipos de aprendizado e tipos de problema.
 > Antes (27/11 não havia callout anterior): seção criada hoje.
+
+## Simulados FCC (prova emulada)
+
+**Treinado:** 3 simulados de 20 questões reais em 29/11 (/simulado): prova geral, só o bloco específico e as matérias que erraram no dia, em 6 partes (SM1 a SM6) · **Log:** [[Questoes/Aula/2026-11-29]] · **Cadernos:** [[ERRO CONTABILIDADE AVANÇADA#29/11]], [[ERRO DIREITO TRIBUTÁRIO#29/11]], [[ERRO DIREITO FINANCEIRO#29/11]], [[ERRO DIREITO CIVIL#29/11]], [[ERRO PORTUGUÊS#29/11]], [[ERRO P2 - Legislação Tributária Estadual (RS)#29/11]]
+
+> [!todo] Próxima sessão
+> 29/11 (/simulado): `/aula` em [[P2 - Contabilidade Avançada e de Custos#Método direto × indireto]], porque a DFC caiu duas vezes no simulado 3: no indireto, o lucro na venda de terreno sai do lucro (o caixa da venda vai para investimento); no direto, a DFC mostra recebimentos e pagamentos brutos (recebido de clientes = inicial + vendas − final), sem lucro ajustado nem variação de clientes. Depois, `/aula` em [[P2 - Direito Tributário#Extinção do Crédito tributário]]: a consulta pendente do art. 161, § 2º, errada pela 3ª vez (condição = consulta dentro do prazo legal de pagamento; afasta juros, multa e garantias). Na `/revisao`: MEP com ajuste de conversão ([[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]], investimento = % × PL final), art. 10 da LC 24 ([[P2 - Legislação Tributária Estadual (RS)#- Lei Complementar nº 24/75]], isenção e crédito outorgado não são unilaterais), prescrição intercorrente ([[P1 - Direito Civil#- Prescrição e decadência;]], "observadas" as causas) e haver de + infinitivo ([[P1 - Língua Portuguesa#Concordância nominal e verbal]]). Confirmar em outro ângulo os chutes certos: DVA (PECLD e tributos recuperáveis), interrupção da prescrição e fiador, vacância da herança, créditos adicionais, LC 87 art. 24, LEF art. 4º, ITBI sobre usufruto, LGPD (solidariedade) e verdades e mentiras. Ainda sem simulado: o próximo pode ser 30 questões de prova geral.
+
+> [!info]- Desempenho (29/11, /simulado)
+> **52 de 60** (87%): simulado 1 (geral) 17/20 (SM1 10/10, SM2 7/10); simulado 2 (bloco específico) 17/20 (SM3 8/10, SM4 9/10); simulado 3 (matérias que erraram) 18/20 (SM5 9/10, SM6 9/10; a Q16 foi marcada errada por engano e corrigida para certa). Por tamanho: curtas 14/15, médias 23/26, grandes 15/19.
+> **Padrões de erro (8):** montar o caso contábil grande, 3 (MEP sem o AAC no investimento, DFC indireto sem tirar o lucro na venda, DFC direto, por não saber o método); termo trocado na letra da lei, 2 (intercorrente "observadas" → "sem"; rol do art. 10 da LC 24 com isenção); marco temporal reincidente, 1 (consulta pendente, 3ª vez); concordância com haver de, 1; resultado primário com juros, 1 (acertado no simulado 3).
+> **Calibração (linhas do log):** certeza 12/12, sem marca 33/36, chute 10/15; nenhuma ilusão de saber.
+> **O que funcionou:** refazer no simulado 3 as matérias dos erros: LTE 5/5 (inclusive o quórum da LC 24), Civil 3/3, Financeiro 2/2 (primário certo) e Português 2/2.
+
+## Slot S4: correção com caderno de erros (29/11)
+
+**Treinado:** 29/11/2026, /slot S4, baterias P1, P2 e P3 (60 questões, 19 itens Corrigir dos últimos 7 dias) · **Log:** [[Questoes/Aula/2026-11-29]] · **Cadernos:** [[ERRO DIREITO FINANCEIRO#29/11]], [[ERRO DIREITO PENAL#29/11]], [[ERRO CASP#29/11]], [[ERRO AUDITORIA#29/11]], [[ERRO TECNOLOGIA DA INFORMAÇÃO#29/11]], [[ERRO DIREITO CONSTITUCIONAL#29/11]], [[ERRO P2 - Legislação Tributária Estadual (RS)#29/11]]
+
+> [!todo] Próxima sessão
+> 29/11 (/slot S4): `/aula` em [[P1 - Direito Financeiro#Classificação da Receita por Identificador de Resultado Primário]]. A explicação já foi dada e o lote 1 (iniciante, 3 itens: receita financeira altera ativo e passivo financeiros; dividendos, juros, imóvel e privatização; cálculo do primário) ficou sem resposta, então recomece por ele. Depois, `/aula` em [[P1 - Penal#Crimes dos particulares (arts. 1º e 2º da Lei 8.137 de 1990)]] (SV 24 e art. 2º, II, errados na P3). Em segundo plano: [[P2 - CASP#- DFC]] (transferências recebidas são operacionais), [[P1 - Auditoria#2. RISCO DE AUDITORIA]] (não inclui apontar distorção inexistente) e [[P2 - Tecnologia da Informação#Os 8 domínios de desempenho]] (cadência é do domínio Abordagem). Fora do slot: Estatística, Matemática Financeira e Micro (um erro de cálculo cada).
+
+> [!info]- Desempenho (29/11, /slot S4)
+> **50 de 61 linhas** (60 questões; P1 tinha um item combinado): P1 iniciante 20/21, P2 iniciante 16/20, P3 intermediário 14/20.
+> **Padrões de erro (11):** fronteira primária × financeira, 3 no dia (juros, dividendos, alienação × privatização); reincidência no mesmo ponto, 3 (desistência da impugnação na P1 e P2, Súmula 430 de novo na suspensão, contagem de chaves); classificação trocada, 3 (DFC, domínio do PMBOK, Lei 8.137 art. 1º × 2º); definição com o caso inverso, 1 (risco de auditoria); mero ilícito × crime, 1.
+> **Calibração:** nenhuma ilusão de saber; os erros foram sem marca ou chute.
+> **O que funcionou:** erro voltando no mesmo slot com ângulo novo: escada das reduções do art. 10 (certa na P3), Súmula 430, chaves de criptografia e multa da EFD recuperados. Fluência CD 5/5, Cont. Avançada 6/6 e Reforma 4/4.

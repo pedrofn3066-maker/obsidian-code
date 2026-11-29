@@ -5,9 +5,11 @@ materia: "Fluência de Dados CD"
 bloco: "Fluência de Dados"
 assuntos:
   - "Aprendizado de máquina: tipos de aprendizado e tipos de problema"
+  - "Data Lake"
+  - "Data Lakehouse e Data Mesh"
 slot:
-total: 1
-acertos: 1
+total: 7
+acertos: 7
 tempo_min:
 erro_tipo:
 banca: FCC

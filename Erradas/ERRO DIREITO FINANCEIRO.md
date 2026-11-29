@@ -30,7 +30,7 @@ tags:
 
 ### 29/11
 
-> [!calendar]- 📅 29/11/2026 (1 dúvida · clique para expandir)
+> [!calendar]- 📅 29/11/2026 (4 dúvidas · clique para expandir)
 > > [!question]- 29/11 06:44 · Direito Financeiro · Treino de Estágios da despesa pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — valor conhecido e pago em parcelas = empenho global
 > > Um órgão contrata suporte técnico de informática por valor total conhecido, pago conforme as manutenções ocorrem ao longo do contrato. Pela Lei 4.320/64, a modalidade de empenho adequada é o empenho
 > >
@@ -58,6 +58,92 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Financeiro#Estágios da despesa]]
 > > > **Fonte:** MATERIAS/P1 - Direito Financeiro.md:1022 a :1025 · Lei 4.320/64, art. 60, §§ 2º e 3º
+>
+> > [!question]- 29/11 10:32 · Direito Financeiro · Treino de resultado primário pela /simulado (estilo FCC, item ilustrativo, sem lastro de prova) — juros e privatização ficam fora do primário
+> > Dados hipotéticos de um governo num ano (R$ bilhões): receita tributária 640; pessoal e custeio 420; investimentos 110; juros nominais da dívida 150; receitas de privatizações 25. O resultado primário (sinal negativo para déficit) é
+> >
+> > (A) <mark style="background:#affad1">110</mark>
+> > (B) 135
+> > (C) −40
+> > (D) 230
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">−15</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O ==resultado primário mede o esforço fiscal sem o efeito da dívida==: receitas primárias − despesas primárias. ==Juros== (despesa financeira) e ==privatização== (receita que não é primária) ficam fora. Conta: 640 − 420 − 110 = <span class="g-num">110</span>. A (E), −15, somou a privatização (+25) e tirou os juros (−150): isso se aproxima do resultado nominal, não do primário.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > a FCC põe juros e privatização na lista justamente para você somar tudo
+> >
+> > > [!tip] 💡 Macete
+> > > primário = sem juros e sem mexer em patrimônio financeiro (privatização, operação de crédito)
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Financeiro#Classificação da Receita por Identificador de Resultado Primário]]
+> > > **Fonte:** MATERIAS/P1 - Direito Financeiro.md:776 e :789 · MCASP (identificador de resultado primário)
+>
+> > [!question]- 29/11 18:43 · Direito Financeiro · Treino de resultado primário pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — dividendos são primários; operação de crédito é financeira
+> > É receita financeira, que não entra no resultado primário:
+> >
+> > (A) a arrecadação de tributos.
+> > (B) as contribuições sociais.
+> > (C) as concessões.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">os dividendos recebidos pela União.</mark>
+> > (E) <mark style="background:#affad1">a operação de crédito.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Receita ==financeira== é a que ==cria ou extingue obrigação ou direito financeiro==: operação de crédito, emissão de títulos, juros de aplicações, privatizações, amortização de empréstimos concedidos. Os <span class="g-cond">dividendos recebidos pela União</span> estão na lista das **primárias** (MCASP, p. 55), apesar do nome que soa financeiro. Corrente/capital ajuda só em parte: as correntes são quase todas primárias, exceto os juros; nas de capital há primárias (alienação de bens, transferências) e financeiras (operação de crédito).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Primária | Financeira |
+> > > | --- | --- |
+> > > | tributos, contribuições sociais, concessões, dividendos recebidos pela União | operação de crédito, emissão de títulos, juros recebidos |
+> > > | alienação de bens, transferências de capital | privatizações, amortização de empréstimos concedidos |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Dividendos soam financeiros, mas a União os conta como primários.
+> >
+> > > [!tip] 💡 Macete
+> > > Financeira mexe com dívida ou aplicação (pega, paga, rende juros); o resto é primária.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Financeiro#Classificação da Receita por Identificador de Resultado Primário]]
+> > > **Fonte:** MATERIAS/P1 - Direito Financeiro.md:776 (MCASP 11ª ed., p. 55)
+>
+> > [!question]- 29/11 19:36 · Direito Financeiro · Treino de resultado primário pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — juros recebidos são financeiros; alienação de bens comum é primária
+> > Na apuração do resultado primário da União, são receitas primárias: I. dividendos recebidos de estatais; II. juros de aplicações financeiras; III. alienação de bens (não ligada a crédito ou dívida); IV. operação de crédito; V. concessões. Estão corretos apenas os itens:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">I, II e V.</mark>
+> > (B) <mark style="background:#affad1">I, III e V.</mark>
+> > (C) II e IV.
+> > (D) I e V.
+> > (E) III e IV.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > As correntes são primárias <span class="g-cond">exceto os juros</span>: ==juros de aplicações financeiras== são receita financeira (II fora). Entre as de capital, a ==alienação de bens== comum é primária (III dentro); só a parte ligada a crédito ou dívida, como a operação de crédito (IV), é financeira. Dividendos (I) e concessões (V) são primários. Sobram I, III e V. A (A) trocou a alienação pelos juros.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Item | Natureza | Por quê |
+> > > | --- | --- | --- |
+> > > | Dividendos, concessões | primária | corrente, sem ser juros |
+> > > | Juros de aplicações | financeira | corrente, mas é juros |
+> > > | Alienação de bens comum | primária | capital fora de crédito/dívida |
+> > > | Operação de crédito, privatização | financeira | cria/extingue direito ou obrigação financeira |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência: terceiro erro de resultado primário hoje (/simulado, P2 e P3). O erro clássico da nota: achar que toda receita de capital é financeira.
+> >
+> > > [!tip] 💡 Macete
+> > > Corrente é primária, menos juros; capital é primária, menos dívida.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Financeiro#Classificação da Receita por Identificador de Resultado Primário]]
+> > > **Fonte:** MATERIAS/P1 - Direito Financeiro.md:776 e 791 (MCASP 11ª ed., p. 55)
 
 ### 28/11
 

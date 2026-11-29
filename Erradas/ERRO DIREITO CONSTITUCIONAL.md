@@ -29,6 +29,36 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 29/11
+
+> [!calendar]- 📅 29/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 29/11 18:43 · Direito Constitucional · Treino de mandado de segurança (Súmula 430) pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — reconsideração administrativa não interrompe o prazo do MS
+> > O prazo do mandado de segurança contra ato administrativo, segundo o STF:
+> >
+> > (A) é interrompido pelo pedido de reconsideração.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">fica suspenso enquanto o pedido de reconsideração está pendente.</mark>
+> > (C) <mark style="background:#affad1">não é interrompido pelo pedido de reconsideração na via administrativa.</mark>
+> > (D) só começa depois de esgotada a via administrativa.
+> > (E) recomeça com a resposta ao pedido de reconsideração.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O prazo do MS conta da ciência do ato e ==corre mesmo enquanto se pede reconsideração==: a Súmula 430 diz que o pedido de reconsideração na via administrativa <span class="g-cond">não interrompe</span> o prazo. A (B) trocou por suspensão, que a súmula não prevê: o prazo não para em nenhuma das duas formas. Quem espera a resposta da reconsideração arrisca perder o MS.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência: em 23/11 a marcada também foi a suspensão (mesma alternativa B).
+> >
+> > > [!tip] 💡 Macete
+> > > Reconsiderar não congela o relógio do MS.
+> >
+> > > [!quote]- 📜 Texto literal — Súmula STF 430
+> > > Pedido de reconsideração na via administrativa não interrompe o prazo para o mandado de segurança.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Jurisprudência: remédios constitucionais]]
+> > > **Fonte:** MATERIAS/P1 - Direito Constitucional.md:4625 e 4639
+
 ### 23/11
 
 > [!calendar]- 📅 23/11/2026 (1 dúvida · clique para expandir)

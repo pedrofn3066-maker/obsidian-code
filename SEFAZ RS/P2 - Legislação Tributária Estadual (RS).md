@@ -4950,7 +4950,7 @@ II - a exigibilidade do imposto não-pago ou devolvido e a i**neficácia da lei 
 **Art. 2º, §1º-3º — quórum das reuniões do CONFAZ**
 
 > § 1º - As reuniões se realizarão com a presença de representantes da maioria das Unidades da Federação.
-> § 2º - A concessão de benefícios dependerá sempre de decisão unânime dos Estados representados; a sua revogação total ou parcial dependerá de aprovação de quatro quintos, pelo menos, dos representantes presentes.
+> § 2º - A concessão de benefícios dependerá sempre de <mark style="background:rgba(255,0,0,0.25)">decisão unânime</mark> dos Estados representados; a sua revogação total ou parcial dependerá de aprovação de quatro quintos, pelo menos, dos representantes presentes.
 > § 3º - Dentro de 10 (dez) dias, contados da data final da reunião a que se refere este artigo, a resolução nela adotada será publicada no Diário Oficial da União.
 (LC 24/75, art. 2º, p. 1)
 
@@ -7862,7 +7862,7 @@ Os valores são atualizados pela variação da UPF-RS (nota do Anexo e art. 7º,
 >
 > § 5º - No caso de infrações tributárias formais, se o pagamento do crédito tributário ocorrer após o 30º (trigésimo) dia contado da notificação do Auto de Lançamento e antes de sua inscrição como Dívida Ativa, as multas serão reduzidas de <mark style="background:rgba(255,0,0,0.25)">25% (vinte e cinco por cento)</mark> de seu valor. (Redação Lei 11.079/98)
 >
-> § 6º - Na hipótese de desistência de impugnação do Auto de Lançamento, total ou parcialmente, antes da data do julgamento da primeira ou única instância, a multa, relativa à parte em que tenha ocorrido a desistência, será reduzida de 25% (vinte e cinco por cento) de seu valor, desde que o pagamento seja realizado <mark style="background:rgba(255,0,0,0.25)">integralmente em até 15 (quinze) dias contados da homologação da desistência</mark>, <mark style="background:rgba(255,0,0,0.25)">vedada a utilização de qualquer outra redução</mark>. (Acrescentado Lei 15.576/20)
+> § 6º - Na hipótese de desistência de impugnação do Auto de Lançamento, total ou parcialmente, antes da data do julgamento da primeira ou única instância, a multa, relativa à parte em que tenha ocorrido a desistência, <mark style="background:rgba(255,0,0,0.25)">será reduzida de 25% (vinte e cinco por cento)</mark> de seu valor, desde que o pagamento seja realizado <mark style="background:rgba(255,0,0,0.25)">integralmente em até 15 (quinze) dias contados da homologação da desistência</mark>, <mark style="background:rgba(255,0,0,0.25)">vedada a utilização de qualquer outra redução</mark>. (Acrescentado Lei 15.576/20)
 
 > [!tip]- Lupa: a redução da multa (art. 10)
 > **A ideia:** quanto mais cedo e mais completo o pagamento, maior o desconto **sobre a multa** (o tributo não encolhe), e quem impugna perde o desconto da parte impugnada.

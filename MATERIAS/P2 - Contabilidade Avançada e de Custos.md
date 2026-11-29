@@ -5661,7 +5661,7 @@ Fatos subsequentes, aplicando os 80%:
 
 Saldo do investimento no balanço individual: 240.000 + 72.000 − 18.000 = **294.000**.
 
-**Eventos que também alteram o Investimento pelo MEP, além de lucro/prejuízo/dividendos** — o [[#- Ajustes de Conversão de Câmbio (CPC 02);\|Ajuste Acumulado de Conversão (AAC)]] da investida no exterior, na proporção da participação:
+**Eventos que também alteram o Investimento pelo MEP, além de lucro/prejuízo/dividendos** — o [[#- Ajustes de Conversão de Câmbio (CPC 02);\|Ajuste Acumulado de Conversão (AAC)]] da investida no exterior, <mark style="background:rgba(255,0,0,0.25)">na proporção da participação</mark>:
 ```
 AAC credor na investida (↑ Investimento)  D Investimento em Coligadas/Controladas/ECC / C AAC (PL)
 AAC devedor na investida (↓ Investimento) D AAC (PL) / C Investimento em Coligadas/Controladas/ECC
@@ -7413,7 +7413,7 @@ ETAPA 2: AJUSTES AO LUCRO LÍQUIDO (Itens sem caixa e itens de investimento/fina
       - Ganho no Resultado de Equivalência Patrimonial (MEP)
       - Receitas financeiras não recebidas (juros a receber)
       - Variação cambial ativa não liquidada
-      - Ganho de capital na alienação de ativos não circulantes (pois o valor total da venda entra no FCI)
+      - <mark style="background:rgba(255,0,0,0.25)">Ganho de capital na alienação de ativos não circulantes</mark> (pois o valor total da venda entra no FCI)
   = LUCRO LÍQUIDO AJUSTADO
 
 ETAPA 3: VARIAÇÃO DO CAPITAL DE GIRO OPERACIONAL (Ativo e Passivo Circulante)
@@ -7429,7 +7429,7 @@ ETAPA 3: VARIAÇÃO DO CAPITAL DE GIRO OPERACIONAL (Ativo e Passivo Circulante)
 **Mecânica do Método Direto (Fórmula Universal do Razão)**:
 No método direto, cada linha do FCO é apurada confrontando os saldos patrimoniais com as contas da DRE `(CPC 03, p. 18–20, 45–48)`:
 $$\text{Saldo Inicial} + \text{Entradas} - \text{Saídas} = \text{Saldo Final}$$
-- **Recebimentos de Clientes:** $\text{Recebimentos} = \text{Clientes}_{\text{inicial}} + \text{Receita de Vendas} - \text{Clientes}_{\text{final}}$.
+- **<mark style="background:rgba(255,0,0,0.25)">Recebimentos de Clientes</mark>:** $\text{Recebimentos} = \text{Clientes}_{\text{inicial}} + \text{Receita de Vendas} - \text{Clientes}_{\text{final}}$.
 - **Compras de Mercadorias:** $\text{Compras} = \text{Estoques}_{\text{final}} + \text{CMV} - \text{Estoques}_{\text{inicial}}$.
 - **Pagamentos a Fornecedores:** $\text{Pagamentos} = \text{Fornecedores}_{\text{inicial}} + \text{Compras} - \text{Fornecedores}_{\text{final}}$.
 - **Pagamentos de Salários/Impostos:** $\text{Pagamentos} = \text{Passivo}_{\text{inicial}} + \text{Despesa da DRE} - \text{Passivo}_{\text{final}}$.

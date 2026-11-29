@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 29/11
+
+> [!question]- 29/11/2026 · P2 - Direito Tributário · condição é o prazo legal de pagamento; garantias também ficam afastadas (análise enxuta do lote SM3 da /simulado)
+> **Explicação do Tutor:**
+> O § 2º do art. 161 desliga o caput inteiro: ==sem juros de mora, sem penalidade e sem medida de garantia==. Condição única: consulta feita pelo devedor ==dentro do prazo legal para pagamento==. Auto de infração, fato gerador e 30 dias são marcos inventados pela banca.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Extinção do Crédito tributário]] — MATERIAS/P2 - Direito Tributário.md:2267-2269 · CTN, art. 161, caput e § 2º
+
 ### 27/11
 
 > [!question]- 27/11/2026 · P2 - Direito Tributário · Base do IOF-crédito inclui juros; contribuinte é qualquer das partes (análise enxuta do lote P3 da /slot S3)

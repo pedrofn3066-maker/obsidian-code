@@ -20,10 +20,18 @@ tags:
 > * **Matéria:** [[Claude - P1 - Direito Financeiro|P1 - Direito Financeiro]]
 >   * **Assunto:** valor conhecido e pago em parcelas = empenho global (lote R1 da /revisao S1).
 >   * **Ação:** Salvo em Claude - P1 - Direito Financeiro (análise enxuta, com quadro).
+>   * **Assunto:** juros e privatização ficam fora do primário (lote SM2 da /simulado).
+>   * **Ação:** Salvo em Claude - P1 - Direito Financeiro (análise enxuta).
+>   * **Assunto:** dividendos são primários; operação de crédito é financeira (lote P2 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Financeiro (análise enxuta, com quadro).
+>   * **Assunto:** juros recebidos são financeiros; alienação de bens comum é primária (lote P3 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Financeiro (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P2 - CASP|P2 - CASP]]
 >   * **Assunto:** o dígito do 5º nível é o da contraparte, não o de quem registra (lote R1 da /revisao S1).
 >   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta, com quadro).
 >   * **Assunto:** arrecadação tributária, natureza orçamentária = só classe 6 (lote R4 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta, com quadro).
+>   * **Assunto:** transferências recebidas são fluxo operacional (lote P3 da /slot S4).
 >   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
 >   * **Assunto:** 30 × 60 dias: o que separa é o programa de conformidade; o art. 40 vale para os dois (lote R3 da /revisao).
@@ -31,6 +39,44 @@ tags:
 > * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
 >   * **Assunto:** 1º separar custos de despesas, depois diretos, depois indiretos (lote R4 da /revisao).
 >   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+>   * **Assunto:** AAC reflexo também aumenta o investimento (lote SM3 da /simulado).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+>   * **Assunto:** lucro na venda de terreno sai do caixa operacional (lote SM5 da /simulado).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** no direto aparecem recebimentos e pagamentos, não ajustes do lucro (lote SM6 da /simulado).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Língua Portuguesa|P1 - Língua Portuguesa]]
+>   * **Assunto:** verbo antes do sujeito concorda com ele (lote SM2 da /simulado).
+>   * **Ação:** Salvo em Claude - P1 - Língua Portuguesa (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Direito Civil|P1 - Direito Civil]]
+>   * **Assunto:** intercorrente observa impedimento, suspensão e interrupção (lote SM2 da /simulado).
+>   * **Ação:** Salvo em Claude - P1 - Direito Civil (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
+>   * **Assunto:** condição é o prazo legal de pagamento; garantias também ficam afastadas (lote SM3 da /simulado).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** isenção e crédito outorgado não entram no rol unilateral do art. 10 (lote SM4 da /simulado).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** desistir da impugnação também reduz a multa: 25%, pagando em 15 dias da homologação (lote P1 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** desistência da impugnação: −25% com pagamento em 15 dias da homologação (lote P2 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Tecnologia da Informação|P2 - Tecnologia da Informação]]
+>   * **Assunto:** simétrica n(n−1)/2; assimétrica 2n (lote P2 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Tecnologia da Informação (análise enxuta, com quadro).
+>   * **Assunto:** preditivo/adaptativo/híbrido e cadência de entrega são do domínio Abordagem e ciclo de vida (lote P3 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Tecnologia da Informação (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Constitucional|P1 - Direito Constitucional]]
+>   * **Assunto:** reconsideração administrativa não interrompe o prazo do MS (lote P2 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Auditoria|P1 - Auditoria]]
+>   * **Assunto:** risco de auditoria não inclui o falso positivo; detecção reduz, nunca elimina (lote P3 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Penal|P1 - Penal]]
+>   * **Assunto:** crime material do art. 1º, I a IV, só se tipifica após o lançamento definitivo (lote P3 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Penal (análise enxuta, com quadro).
+>   * **Assunto:** não recolher tributo descontado ou cobrado é crime formal do art. 2º, II (lote P3 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Penal (análise enxuta, com quadro).
 
 > [!calendar]- 📅 28/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]

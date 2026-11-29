@@ -8,6 +8,39 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 29/11
+
+> [!question]- 29/11/2026 · P1 - Penal · crime material do art. 1º, I a IV, só se tipifica após o lançamento definitivo (análise enxuta do lote P3 da /slot S4)
+> **Explicação do Tutor:**
+> Art. 1º, I a IV = ==material== (reduzir/suprimir tributo), reclusão 2 a 5 anos.
+> ==SV 24==: não se tipifica antes do ==lançamento definitivo==.
+> Art. 2º = formal, detenção 6 meses a 2 anos.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Art. 1º, I a IV | Art. 2º |
+> > | --- | --- | --- |
+> > | Natureza | material (resultado: suprimir/reduzir) | formal |
+> > | Pena | reclusão 2 a 5 anos, e multa | detenção 6 meses a 2 anos, e multa |
+> > | SV 24 | só após lançamento definitivo | não se aplica |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Penal#Crimes dos particulares (arts. 1º e 2º da Lei 8.137 de 1990)]] — MATERIAS/P1 - Penal.md:2521-2522
+
+> [!question]- 29/11/2026 · P1 - Penal · não recolher tributo descontado ou cobrado é crime formal do art. 2º, II (análise enxuta do lote P3 da /slot S4)
+> **Explicação do Tutor:**
+> Não recolher tributo ==descontado ou cobrado==: art. 2º, II, crime ==formal==, detenção de 6 meses a 2 anos, e multa.
+> SV 24 vale só para o art. 1º, I a IV.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Conduta | Dispositivo | Natureza |
+> > | --- | --- | --- |
+> > | omitir/fraudar para reduzir tributo | art. 1º, I a IV | material (SV 24) |
+> > | negar nota fiscal | art. 1º, V | formal |
+> > | não recolher tributo descontado ou cobrado | art. 2º, II | formal |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Penal#Crimes dos particulares (arts. 1º e 2º da Lei 8.137 de 1990)]] — MATERIAS/P1 - Penal.md:2523
+
 ### 27/11
 
 > [!question]- 27/11/2026 · P1 - Penal · redução de metade vale para toda prescrição (análise enxuta do lote R1 da /revisao S1)

@@ -66,6 +66,33 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 29/11
+
+> [!calendar]- 📅 29/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 29/11 11:34 · Direito Tributário · Treino de consulta tributária pendente pela /simulado (estilo FCC, item ilustrativo, sem lastro de prova) — condição é o prazo legal de pagamento; garantias também ficam afastadas
+> > Independentemente das regras de cada ente sobre consulta tributária, o CTN estabelece que, na pendência de consulta sobre o crédito tributário,
+> >
+> > (A) não incidirá atualização monetária nem se aplicarão medidas de garantia, do protocolo até o 30º dia após a notificação da resposta, podendo incidir, nesse período, apenas juros de mora.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">não incidirão juros de mora nem penalidade pecuniária, se a consulta for formulada antes da lavratura do auto de infração, mas o órgão consultor poderá aplicar medidas de garantia conforme os fatos narrados pelo consulente.</mark>
+> > (C) não incidirão juros de mora, penalidade pecuniária nem atualização monetária, desde que a consulta seja formulada antes da ocorrência do fato gerador.
+> > (D) <mark style="background:#affad1">não incidirão juros de mora nem penalidade pecuniária, nem se aplicará medida de garantia prevista no CTN ou em lei tributária, desde que a consulta seja formulada pelo devedor dentro do prazo legal para pagamento do crédito.</mark>
+> > (E) não incidirá atualização monetária, se a consulta for formulada antes da lavratura do auto de infração, mas o órgão consultor poderá aplicar medidas de garantia previstas no CTN ou em lei tributária.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A consulta pendente ==afasta tudo o que o caput do art. 161 traz==: juros de mora, penalidades e medidas de garantia. A ==condição é o tempo da consulta==: formulada pelo devedor <span class="g-cond">dentro do prazo legal para pagamento do crédito</span>. A (B) troca a condição por "antes do auto de infração" e ainda libera as garantias, que o CTN afasta. Atualização monetária não é o que o § 2º afasta (A, C, E).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > reincidência: 3ª vez neste ponto; a FCC troca o marco temporal (prazo de pagamento → auto de infração, fato gerador) e devolve as garantias ao fisco
+> >
+> > > [!quote]- 📜 Texto literal — art. 161, caput e § 2º, CTN
+> > > Art. 161. O crédito não integralmente pago no vencimento é acrescido de juros de mora, seja qual for o motivo determinante da falta, sem prejuízo da imposição das penalidades cabíveis e da aplicação de quaisquer medidas de garantia previstas nesta Lei ou em lei tributária. [...] § 2º O disposto neste artigo não se aplica na pendência de consulta formulada pelo devedor dentro do prazo legal para pagamento do crédito.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Extinção do Crédito tributário]]
+> > > **Fonte:** MATERIAS/P2 - Direito Tributário.md:2267-2269 · CTN, art. 161, caput e § 2º
+
 ### 27/11
 
 > [!calendar]- 📅 27/11/2026 (1 dúvida · clique para expandir)

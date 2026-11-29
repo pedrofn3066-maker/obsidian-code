@@ -39,7 +39,7 @@ tags:
 
 ### 29/11
 
-> [!calendar]- 📅 29/11/2026 (2 dúvidas · clique para expandir)
+> [!calendar]- 📅 29/11/2026 (3 dúvidas · clique para expandir)
 > > [!question]- 29/11 06:44 · CASP · Treino de 5º nível do PCASP pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — o dígito do 5º nível é o da contraparte, não o de quem registra
 > > No PCASP, o Estado registra num ativo o saldo de uma transação feita com a União. Sobre o 5º nível (subtítulo) dessa conta, é correto afirmar:
 > >
@@ -96,6 +96,38 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - CASP#As 3 naturezas de informação e as 8 classes]]
 > > > **Fonte:** MATERIAS/P2 - CASP.md:1941 e :2073 · FCC Pref. SP 2012
+>
+> > [!question]- 29/11 19:36 · CASP · Treino de DFC (NBC TSP 12) pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — transferências recebidas são fluxo operacional
+> > Um ente público teve quatro fluxos de caixa: I. recebimento de transferências intergovernamentais; II. aquisição de imobilizado; III. amortização do principal de empréstimo contraído; IV. pagamento dos juros desse empréstimo. As atividades são, respectivamente:
+> >
+> > (A) <mark style="background:#affad1">operacional, investimento, financiamento e operacional.</mark>
+> > (B) operacional, investimento, financiamento e financiamento.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">financiamento, investimento, financiamento e operacional.</mark>
+> > (D) investimento, investimento, financiamento e financiamento.
+> > (E) operacional, operacional, investimento e operacional.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > No setor público, ==transferências recebidas== entram nas <span class="g-comp">atividades operacionais</span>, ao lado de impostos, taxas e concessões: são a receita do dia a dia do ente, não dinheiro emprestado. Financiamento é só tomar ou amortizar empréstimo (e o arrendamento financeiro). No pagamento do empréstimo, os ==juros== vão para operacional e o principal, para financiamento. A (C) tratou a transferência como financiamento.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Fluxo | Atividade |
+> > > | --- | --- |
+> > > | tributos, transferências recebidas, concessões | operacional |
+> > > | compra/venda de imobilizado, empréstimo concedido | investimento |
+> > > | tomar/amortizar empréstimo contraído | financiamento |
+> > > | juros pagos | operacional |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Transferência intergovernamental parece "financiar" o ente, mas é operacional.
+> >
+> > > [!tip] 💡 Macete
+> > > Financiamento só quando há dívida do próprio ente.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#- DFC]]
+> > > **Fonte:** MATERIAS/P2 - CASP.md:2677 e 2683
 
 ### 28/11
 

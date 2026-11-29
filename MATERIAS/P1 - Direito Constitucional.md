@@ -4622,7 +4622,7 @@ Origem do bloco: *Resumo Jurisprudência — Direito Constitucional* (VINTEUM Gu
 - **Súmula STF 266:** **não cabe MS** contra **lei em tese**.
 - **Súmula STF 267:** **não cabe MS** contra ato judicial **passível de recurso ou correição**.
 - **Súmula STF 268:** **não cabe MS** contra decisão judicial com **trânsito em julgado**.
-- **Súmula STF 430:** **pedido de reconsideração** na via administrativa **não interrompe** o prazo do mandado de segurança.
+- **Súmula STF 430:** **pedido de reconsideração** na via administrativa **<mark style="background:rgba(255,0,0,0.25)">não interrompe</mark>** o prazo do mandado de segurança.
 - **Súmula STF 625:** **controvérsia sobre matéria de direito não impede** a concessão de MS.
 - **Súmula STF 630:** a **entidade de classe** tem legitimação para o **MS coletivo** ainda quando a pretensão interesse **apenas a uma parte** da categoria.
 - **Súmula STF 632:** é **constitucional** lei que fixa **prazo de decadência** para impetrar MS.

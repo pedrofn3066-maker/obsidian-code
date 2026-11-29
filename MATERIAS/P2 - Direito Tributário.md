@@ -2266,7 +2266,7 @@ O **art. 144** (lei aplicável ao lançamento) está transcrito na seção de Vi
 - [ ] status [dom:: 1] [peso:: 3] [prova:: 2]
 Art. 161. O crédito não integralmente pago no vencimento **é acrescido de juros de mora, seja qual for o motivo determinante da falta, sem prejuízo da imposição das penalidades cabíveis** e da aplicação de quaisquer medidas de garantia previstas nesta Lei ou em lei tributária.
 § 1º Se a lei não dispuser de modo diverso, os juros de mora são calculados à taxa de um por cento ao mês.
-<mark style="background:rgba(240, 200, 0, 0.2)"> § 2º O disposto neste artigo não se aplica na pendência de consulta formulada pelo devedor dentro do prazo legal para pagamento do crédito.</mark>
+<mark style="background:rgba(240, 200, 0, 0.2)"> § 2º O disposto neste artigo não se aplica na pendência de consulta formulada pelo devedor <mark style="background:rgba(255,0,0,0.25)">dentro do prazo legal para pagamento do crédito</mark>.</mark>
 
 > [!tip]- Quadro dos meus erros: consulta pendente (art. 161, §2º)
 > | Efeito do caput do art. 161 | Na consulta pendente |

@@ -2349,6 +2349,9 @@ Escrituração: [[P2 - Contabilidade Avançada e de Custos#- Escrituração, Bal
 > [!example]- 🗺️ Mapa mental: Balanço Orçamentário
 > ![[Mapa de erros - Reincidentes da revisão (27-11).excalidraw#^frame=fr03cb7237de|700]]
 
+> [!example]- 🖼️ Estrutura: Balanço Orçamentário
+> ![[Detalhes/Imagens/Balanço Orçamentário - estrutura.svg|900]]
+
 **Fonte:** MCASP 11ª edição (STN), Parte V — Demonstrações Contábeis Aplicadas ao Setor Público.
 
 **Base legal:** Lei 4.320/1964, art. 102 — demonstra receitas e despesas **previstas em confronto com as realizadas**. NBC TSP 13 exige essa comparação nas DCs de quem publica orçamento aprovado.
@@ -2677,7 +2680,7 @@ Estrutura igual à [[P2 - Contabilidade Avançada e de Custos#- Demonstração d
 
 - (+) impostos, taxas, contribuições, multas
 - (+) venda de mercadorias e prestação de serviços
-- (+) **concessões, transferências e outras dotações/autorizações orçamentárias**
+- (+) **<mark style="background:rgba(255,0,0,0.25)">concessões, transferências e outras dotações/autorizações orçamentárias</mark>**
 - (+) royalties, honorários, comissões
 - (−) pagamentos a outras entidades públicas para financiar operações (**não** inclui empréstimo)
 - (−) fornecedores, empregados

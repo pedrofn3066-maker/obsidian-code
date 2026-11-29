@@ -45,6 +45,112 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 29/11
+
+> [!calendar]- 📅 29/11/2026 (3 dúvidas · clique para expandir)
+> > [!question]- 29/11 14:35 · LTE · Treino de convênios da LC 24/75 pela /simulado (estilo FCC, item ilustrativo, sem lastro de prova) — isenção e crédito outorgado não entram no rol unilateral do art. 10
+> > Segundo a Lei Complementar nº 24/1975, que trata dos convênios para a concessão de isenções do ICMS,
+> >
+> > (A) <mark style="background:#affad1">os convênios podem dispor que a aplicação de qualquer de suas cláusulas seja limitada a uma ou a algumas unidades da Federação.</mark>
+> > (B) considera-se rejeitado o convênio que não for expressamente ratificado por decreto de todas as unidades da Federação; na revogação de convênio anterior, basta a ratificação expressa de metade mais uma delas.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">os convênios definem as condições gerais para que cada ente conceda unilateralmente anistia, remissão, isenção, crédito outorgado e outros benefícios do ICMS.</mark>
+> > (D) os convênios ratificados obrigam todas as unidades da Federação, exceto as que, regularmente convocadas, não enviaram representante à reunião.
+> > (E) a inobservância de seus dispositivos pelo chefe do Poder Executivo acarreta a perda do mandato e a inelegibilidade por oito anos.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A LC 24 tem ==dois tipos de convênio==. Para ==conceder o benefício em si== (isenção, redução de base, crédito outorgado), o convênio exige <span class="g-cond">decisão unânime</span> dos Estados representados (art. 1º e art. 2º, § 2º). O rol do art. 10, em que o convênio só fixa condições gerais e o Estado concede ==unilateralmente==, é fechado em medidas sobre o crédito já existente: anistia, remissão, transação, moratória, parcelamento e ampliação de prazo. A (C) contrabandeou isenção e crédito outorgado para esse rol. A certa é a (A), literal da lei: a cláusula pode valer para só uma ou algumas UFs.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Medida | Como se concede |
+> > > | --- | --- |
+> > > | isenção, redução de BC, crédito outorgado, devolução | convênio, decisão unânime (art. 1º) |
+> > > | anistia, remissão, transação, moratória, parcelamento, prazo | unilateral, nas condições gerais do convênio (art. 10) |
+> > > | revogação de benefício | 4/5 dos presentes |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > a FCC mistura a lista do art. 10 (crédito já constituído) com os benefícios do art. 1º
+> >
+> > > [!tip] 💡 Macete
+> > > unilateral é só o que mexe na dívida (perdoa, parcela, adia); o que mexe na incidência exige unanimidade
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei Complementar nº 24/75]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:4953 (art. 2º, § 2º), :4971 e lupa art. 1º × art. 10 (l.~5004) · LC 24/75, arts. 1º, 2º e 10
+>
+> > [!question]- 29/11 15:46 · Legislação Tributária Estadual (RS) · Treino de reduções da multa (Lei 6.537/73) pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — desistir da impugnação também reduz a multa: 25%, pagando em 15 dias da homologação
+> > Julgue as afirmações sobre a Lei 6.537/73:
+> > I. Sentença do TJ favorável ao Estado em ação do sujeito passivo para desconstituir o crédito: a multa cai 30% se ele desistir do recurso e pagar de uma só vez em 30 dias do trânsito em julgado.
+> > II. Crédito inscrito em dívida ativa: a multa cai 20% se o devedor não embargar a execução e pagar de uma só vez no prazo dos embargos.
+> > III. Desistência da impugnação antes do julgamento de 1ª instância: a multa cai 25%, com pagamento integral em até 15 dias da homologação.
+> > Está **correto** o que se afirma em:
+> >
+> > (A) I, apenas.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">I e II, apenas.</mark>
+> > (C) II e III, apenas.
+> > (D) III, apenas.
+> > (E) <mark style="background:#affad1">I, II e III.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A lei dá ==três descontos na multa==, cada um num momento do litígio. Na esfera administrativa: quem ==desiste da impugnação antes do julgamento de 1ª ou única instância== tem a multa da parte desistida reduzida de <span class="g-num">25%</span>, se pagar integralmente em até <span class="g-prazo">15 dias da homologação</span>, vedada outra redução (art. 10, § 6º). Na esfera judicial: <span class="g-num">30%</span> se desistir do recurso depois de perder no TJ (art. 131) e <span class="g-num">20%</span> se não embargar a execução fiscal (art. 132). A **(B)** descartou a III, que é literal.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Momento | Conduta | Redução da multa |
+> > > | --- | --- | --- |
+> > > | impugnação administrativa | desiste antes do julgamento de 1ª instância | 25%, pagamento em 15 dias da homologação |
+> > > | ação judicial perdida no TJ | desiste do recurso | 30%, pagamento em 30 dias do trânsito |
+> > > | execução fiscal | não embarga | 20%, pagamento no prazo dos embargos |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > a FCC junta os três descontos numa I-II-III; o da desistência da impugnação mora nas penalidades, não na transação
+> >
+> > > [!tip] 💡 Macete
+> > > quanto mais tarde a desistência, menor o desconto na via judicial (30 → 20); a administrativa fica no meio, 25
+> >
+> > > [!quote]- 📜 Texto literal — art. 10, § 6º, Lei 6.537/73
+> > > Na hipótese de desistência de impugnação do Auto de Lançamento, total ou parcialmente, antes da data do julgamento da primeira ou única instância, a multa, relativa à parte em que tenha ocorrido a desistência, será reduzida de 25% (vinte e cinco por cento) de seu valor, desde que o pagamento seja realizado integralmente em até 15 (quinze) dias contados da homologação da desistência, vedada a utilização de qualquer outra redução.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7750` e literal `:7865` (art. 10, § 6º) · `:9445`-`:9446` e `:9460` (arts. 131 e 132)
+>
+> > [!question]- 29/11 18:28 · LTE RS · Treino de redução da multa pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — desistência da impugnação: −25% com pagamento em 15 dias da homologação
+> > Lavrado o Auto de Lançamento, o sujeito passivo impugna e, antes do julgamento de 1ª instância, desiste de parte da impugnação. Sobre a multa da parte desistida:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">cai 30%, com pagamento em 30 dias.</mark>
+> > (B) não há redução, porque a impugnação já foi apresentada.
+> > (C) <mark style="background:#affad1">cai 25%, se ele pagar tudo em até 15 dias da homologação da desistência, vedada outra redução.</mark>
+> > (D) cai 25%, e o desconto se soma às reduções por pagamento no prazo da impugnação.
+> > (E) cai 20%, se ele não embargar.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Quem ==desiste da impugnação== antes do julgamento de 1ª instância ganha <span class="g-num">25%</span> de redução da multa da parte desistida, se pagar tudo em até <span class="g-prazo">15 dias da homologação da desistência</span>, <span class="g-cond">vedada qualquer outra redução</span> (art. 10, § 6º). Os 30% da marcada são de outra faixa: pagamento integral depois do 30º dia da notificação e antes da inscrição em Dívida Ativa (infração material).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Quando paga | Redução da multa (material) |
+> > > | --- | --- |
+> > > | À vista, em até 30 dias da notificação | 50% |
+> > > | Integral, depois do 30º dia e antes da Dívida Ativa | 30% |
+> > > | Desiste da impugnação antes do julgamento de 1ª instância | 25% da parte desistida, pago em 15 dias da homologação, vedada outra redução |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência no mesmo dia (P1 e P2): o chute vai para os 30%, que são do pagamento depois do 30º dia.
+> >
+> > > [!tip] 💡 Macete
+> > > Desistiu = 25 em 15 (25% de desconto, 15 dias da homologação).
+> >
+> > > [!quote]- 📜 Texto literal — art. 10, § 6º, Lei 6.537/73
+> > > Na hipótese de desistência de impugnação do Auto de Lançamento, total ou parcialmente, antes da data do julgamento da primeira ou única instância, a multa, relativa à parte em que tenha ocorrido a desistência, será reduzida de 25% (vinte e cinco por cento) de seu valor, desde que o pagamento seja realizado integralmente em até 15 (quinze) dias contados da homologação da desistência, vedada a utilização de qualquer outra redução.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7746-7750 e 7865
+
 ### 28/11
 
 > [!calendar]- 📅 28/11/2026 (11 dúvidas · clique para expandir)

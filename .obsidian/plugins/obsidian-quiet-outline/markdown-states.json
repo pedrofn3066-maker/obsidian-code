@@ -3,7 +3,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 192.5
+    "scroll": 10.607063293457031
   },
   "Painel/Fila de revisão por tópico.md": {
     "expandedKeys": [
@@ -181,7 +181,7 @@
       "item-1-27",
       "item-2-36"
     ],
-    "scroll": 91.61333333333333
+    "scroll": 923.9936810661765
   },
   "Excalidraw/Direito Tributário/Direito Tributário.md": {
     "expandedKeys": []
@@ -293,7 +293,7 @@
       "item-1-0",
       "item-2-3"
     ],
-    "scroll": 0
+    "scroll": 1.3183279742765273
   },
   "Claude/Claude.md": {
     "expandedKeys": []
@@ -303,34 +303,15 @@
       "item-1-0",
       "item-2-1"
     ],
-    "scroll": 14.862745098039216
+    "scroll": 0
   },
   "MATERIAS/P2 - CASP.md": {
     "expandedKeys": [
-      "item-1-3",
-      "item-2-4",
-      "item-2-9",
-      "item-2-16",
-      "item-3-17",
-      "item-2-21",
-      "item-2-27",
-      "item-1-29",
-      "item-2-34",
-      "item-2-40",
-      "item-2-44",
-      "item-2-47",
-      "item-2-58",
-      "item-1-65",
-      "item-2-66",
-      "item-2-74",
-      "item-2-78",
-      "item-2-83",
       "item-1-93",
-      "item-2-96",
       "item-2-105",
-      "item-2-110"
+      "item-2-96"
     ],
-    "scroll": 2397.764196342637,
+    "scroll": 2345.810040509259,
     "cursor": {
       "from": {
         "line": 2595,
@@ -559,7 +540,7 @@
       "item-2-1",
       "item-1-0"
     ],
-    "scroll": 7.611111111111111
+    "scroll": 32.01302605210421
   },
   "Claude/Claude - P1 - Direito Empresarial.md": {
     "expandedKeys": [
@@ -694,13 +675,13 @@
   },
   "Revisar hoje.md": {
     "expandedKeys": [],
-    "scroll": 64.16091954022988
+    "scroll": 55.54326871018849
   },
   "Detalhes/Questoes/Paineis/Evolucao.md": {
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 0.38016528925619836
+    "scroll": 0
   },
   "Detalhes/Questoes/Paineis/Mes por bloco.md": {
     "expandedKeys": []
@@ -946,7 +927,7 @@
       "item-2-1",
       "item-1-0"
     ],
-    "scroll": 0
+    "scroll": 2.6153846153846154
   },
   "Excalidraw/Legislação Tributária Estadual (RS)/Legislação Tributária Estadual (RS).md": {
     "expandedKeys": []
@@ -1029,5 +1010,8 @@
       "item-3-8"
     ],
     "scroll": 215.72946859903382
+  },
+  "Excalidraw/Direito Financeiro/Direito Financeiro.md": {
+    "expandedKeys": []
   }
 }

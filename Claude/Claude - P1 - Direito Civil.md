@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 29/11
+
+> [!question]- 29/11/2026 · P1 - Direito Civil · intercorrente observa impedimento, suspensão e interrupção (análise enxuta do lote SM2 da /simulado)
+> **Explicação do Tutor:**
+> Intercorrente: ==mesmo prazo da pretensão + observadas as causas== de impedimento, suspensão e interrupção. Interrompida: ==recomeça do zero== do ato que interrompeu. Prazo prescricional não se altera por acordo; credor solidário só aproveita se indivisível; juros e acessórias em 3 anos.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Civil#- Prescrição e decadência;]] — MATERIAS/P1 - Direito Civil.md:1154, :1157 e :1106 · CC, arts. 202, parágrafo único, e 206-A
+
 ### 15/11
 
 > [!question]- 15/11/2026 · P1 - Direito Civil · janela, terraço ou varanda a menos de 1,5 m do terreno vizinho é proibido (art. 1.301); 3 m é a regra da zona rural (análise enxuta do lote P4 da /slot S4)

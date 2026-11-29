@@ -23,6 +23,33 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 29/11
+
+> [!calendar]- 📅 29/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 29/11 10:32 · Direito Civil · Treino de prescrição pela /simulado (estilo FCC, item ilustrativo, sem lastro de prova) — intercorrente observa impedimento, suspensão e interrupção
+> > Sobre a prescrição no Código Civil:
+> >
+> > (A) os prazos de prescrição podem ser alterados por acordo das partes, desde que haja homologação judicial.
+> > (B) suspensa a prescrição em favor de um dos credores solidários, a suspensão só aproveita aos demais se a obrigação for divisível.
+> > (C) <mark style="background:#affad1">a prescrição interrompida recomeça a correr da data do ato que a interrompeu, ou do último ato do processo para a interromper.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">a prescrição intercorrente observa o mesmo prazo da pretensão, sem aplicação das causas de impedimento, suspensão e interrupção previstas em lei.</mark>
+> > (E) prescreve em cinco anos a pretensão para haver juros, dividendos ou quaisquer prestações acessórias pagáveis periodicamente.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A ==prescrição intercorrente== (a que corre parada dentro do processo) tem o mesmo prazo da pretensão <span class="g-cond">observadas</span> as causas de impedimento, suspensão e interrupção, e não "sem" elas. A (D) trocou só essa palavra. A certa é a (C): interrompida, a prescrição ==recomeça do zero== da data do ato que a interrompeu ou do último ato do processo. (A) prazo prescricional não se altera por acordo; (B) só aproveita aos demais se a obrigação for <span class="g-cond">indivisível</span>; (E) juros e prestações acessórias prescrevem em <span class="g-num">3 anos</span>.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > a FCC copia o art. 206-A e troca 'observadas' por 'sem aplicação'
+> >
+> > > [!quote]- 📜 Texto literal — art. 206-A, CC
+> > > A prescrição intercorrente observará o mesmo prazo de prescrição da pretensão, observadas as causas de impedimento, de suspensão e de interrupção da prescrição previstas neste Código e observado o disposto no art. 921 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Civil#- Prescrição e decadência;]]
+> > > **Fonte:** MATERIAS/P1 - Direito Civil.md:1154, :1157 e :1106 · CC, arts. 202, parágrafo único, e 206-A
+
 ### 15/11
 
 > [!calendar]- 📅 15/11/2026 (2 dúvidas · clique para expandir)

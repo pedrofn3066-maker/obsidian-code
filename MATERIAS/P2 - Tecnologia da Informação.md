@@ -451,7 +451,7 @@ Certificados seguem o padrão **X.509** (versão, número de série, algoritmo, 
 | Chaves | uma só, para cifrar e decifrar | par pública + privada | assimétrica para trocar a **chave de sessão** simétrica; o resto da comunicação é simétrico |
 | Vantagem | mais rápida, menor custo computacional, chaves menores | compartilhamento seguro da chave pública | desempenho da simétrica com a segurança da assimétrica |
 | Desvantagem | distribuição insegura da chave; difícil com muitos usuários | mais lenta (até cem vezes) e exige chaves maiores | implementação mais complexa |
-| Chaves num grupo de n pessoas | **n(n−1)/2** | **<mark style="background:rgba(255,0,0,0.25)">2n</mark>** | — |
+| Chaves num grupo de n pessoas | **<mark style="background:rgba(255,0,0,0.25)">n(n−1)/2</mark>** | **<mark style="background:rgba(255,0,0,0.25)">2n</mark>** | — |
 | Usos | arquivos, backups, VPNs | certificados digitais, assinatura | SSL/TLS, e-mail seguro (PGP), transações online |
 
 ⚠️ Na FCC TJ-PA 2009, o SSL usa sistemas **simétricos de chaves de sessão**. Na FCC SEAD-PB 2006 (Auditor Fiscal), a simétrica usa uma só chave para encriptar e decodificar. Na FCC TRT-19 2011, a regra fundamental é <mark style="background:rgba(255,0,0,0.25)">presumir que o criptoanalista conhece os métodos de criptografia</mark> (é o princípio de Kerckhoff, acima). *(p. 29, 34, 36)*
@@ -1165,7 +1165,7 @@ Domínio de desempenho é um <mark>grupo de atividades relacionadas, críticas p
 | --- | --- | --- |
 | **Partes interessadas** | relação de trabalho produtiva e acordo com os objetivos | parte interessada afeta, é afetada ou se sente afetada; <mark>não se trata de amizade</mark>; as partes interessadas mudam durante o projeto *(p. 84-85, 94)* |
 | **Equipe** | cultura e ambiente para uma equipe de alto desempenho | propriedade compartilhada; liderança centralizada (gerente) × distribuída (equipes auto-organizadas, com facilitador) *(p. 86-90)* |
-| **Abordagem de desenvolvimento e ciclo de vida** | <mark style="background:rgba(255,0,0,0.25)">abordagem, cadência e fases</mark> | preditiva (escopo, prazo e custo definidos no início; cascata), adaptativa (requisitos incertos e voláteis; iterativa e incremental), híbrida; cadência: entrega única, múltiplas, periódicas, contínua *(p. 90-100)* |
+| **Abordagem de desenvolvimento e ciclo de vida** | <mark style="background:rgba(255,0,0,0.25)">abordagem, cadência e fases</mark> | preditiva (escopo, prazo e custo definidos no início; cascata), adaptativa (requisitos incertos e voláteis; iterativa e incremental), híbrida; <mark style="background:rgba(255,0,0,0.25)">cadência: entrega única, múltiplas, periódicas, contínua</mark> *(p. 90-100)* |
 | **Planejamento** | organização e coordenação iniciais e contínuas | estimativas; cronograma preditivo × adaptativo; orçamento com reservas; comunicação, recursos físicos, aquisições e mudanças *(p. 101-109)* |
 | **Trabalho do projeto** | processos, recursos físicos, aquisições e aprendizado | lean, retrospectivas e lições aprendidas; balanceamento de restrições; licitação, reunião com licitantes; conhecimento explícito × tácito *(p. 109-115)* |
 | **Entrega** | escopo e qualidade esperados | requisito, EAP, definição de pronto (DoD), custo da qualidade *(p. 115-121)* |

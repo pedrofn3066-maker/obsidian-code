@@ -30,6 +30,33 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 29/11
+
+> [!calendar]- 📅 29/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 29/11 19:14 · Auditoria · Treino de risco de auditoria pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — risco de auditoria não inclui o falso positivo; detecção reduz, nunca elimina
+> > Está correto:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">O risco de auditoria inclui o risco de o auditor dizer que há distorção relevante quando ela não existe.</mark>
+> > (B) O risco de detecção pode ser eliminado com procedimentos substantivos suficientes.
+> > (C) O risco de distorção relevante é avaliado depois da auditoria.
+> > (D) <mark style="background:#affad1">O risco de detecção depende da eficácia do procedimento de auditoria e de como o auditor o aplica; pode ser reduzido, mas nunca eliminado.</mark>
+> > (E) O risco de auditoria inclui os riscos de negócio do próprio auditor.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > ==Risco de auditoria== é só o de o auditor dar opinião inadequada <span class="g-cond">quando as DCs contêm distorção relevante</span> (deixar passar). Ele <span class="g-cond">não inclui</span> o caso inverso, apontar distorção que não existe, que a norma trata como geralmente insignificante; por isso a (A) erra. A (D) é a definição do ==risco de detecção==: função da eficácia do procedimento e de sua aplicação; reduz-se, nunca se elimina.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca soma o "falso positivo" ao risco de auditoria; ele fica fora.
+> >
+> > > [!tip] 💡 Macete
+> > > Risco de auditoria = deixar passar, nunca acusar à toa.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#2. RISCO DE AUDITORIA]]
+> > > **Fonte:** MATERIAS/P1 - Auditoria.md:218-226
+
 ### 27/11
 
 > [!calendar]- 📅 27/11/2026 (1 dúvida · clique para expandir)

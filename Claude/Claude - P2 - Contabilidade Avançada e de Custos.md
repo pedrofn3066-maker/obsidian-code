@@ -17,6 +17,43 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Contabilidade Avançada e de Custos#Custeio por Absorção: Caso Geral sem Departamentalização]] — MATERIAS/P2 - Contabilidade Avançada e de Custos.md:8130 (Cap. TEC Custeio, p. 3 e 24)
 
+> [!question]- 29/11/2026 · P2 - Contabilidade Avançada e de Custos · AAC reflexo também aumenta o investimento (análise enxuta do lote SM3 da /simulado)
+> **Explicação do Tutor:**
+> No MEP, ==investimento = % × PL da investida== no fim do período. Lucro → REP na DRE e soma ao investimento; ==AAC → PL da investidora e também soma ao investimento== (lançamento D Investimento / C AAC). Confira sempre: custo + REP + AAC = % × PL final.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]] — MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5664 e :5677 (CPC 18, item 10) · :5089 (CPC 02)
+
+> [!question]- 29/11/2026 · P2 - Contabilidade Avançada e de Custos · lucro na venda de terreno sai do caixa operacional (análise enxuta do lote SM5 da /simulado)
+> **Explicação do Tutor:**
+> Indireto = LL + o que não saiu de caixa − o que não entrou de caixa ± giro. ==Lucro na venda de imobilizado sai do lucro==, porque o valor recebido vai inteiro para o ==fluxo de investimento==. REP também sai; depreciação, provisões e juros não pagos voltam.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ajuste ao lucro | Sinal | Por quê |
+> > | --- | --- | --- |
+> > | depreciação, provisão, PECLD | + | despesa sem saída de caixa |
+> > | REP | − | receita sem entrada de caixa |
+> > | lucro na venda de imobilizado | − | o caixa da venda vai ao FCI |
+> > | juros não pagos | + | despesa sem saída de caixa (empréstimo é financiamento) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Método direto × indireto]] — MATERIAS/P2 - Contabilidade Avançada e de Custos.md:7389 (como resolver) e :7416 (ganho na alienação) · CPC 03
+
+> [!question]- 29/11/2026 · P2 - Contabilidade Avançada e de Custos · no direto aparecem recebimentos e pagamentos, não ajustes do lucro (análise enxuta do lote SM6 da /simulado)
+> **Explicação do Tutor:**
+> Método direto: ==recebimentos e pagamentos brutos== por natureza. Recebimento de clientes = ==inicial + vendas − final==; pagamento a fornecedores = compras + inicial − final (compras = CMV + estoque final − inicial). Lucro ajustado e variações de giro são do indireto.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Linha | Direto | Indireto |
+> > | --- | --- | --- |
+> > | ponto de partida | recebimentos de clientes | lucro líquido |
+> > | clientes | recebido = inicial + vendas − final | variação (aumento diminui caixa) |
+> > | fornecedores | pago = compras + inicial − final | variação (aumento soma caixa) |
+> > | depreciação | não aparece | soma ao lucro |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Método direto × indireto]] — MATERIAS/P2 - Contabilidade Avançada e de Custos.md:7432 · CPC 03, itens 18 e 19
+
 ### 28/11
 
 > [!question]- 28/11/2026 · P2 - Contabilidade Avançada e de Custos · custo primário = o que nasceu no próprio departamento (análise enxuta do lote P1 da /slot S2)

@@ -8,6 +8,17 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 29/11
+
+> [!question]- 29/11/2026 · P1 - Auditoria · risco de auditoria não inclui o falso positivo; detecção reduz, nunca elimina (análise enxuta do lote P3 da /slot S4)
+> **Explicação do Tutor:**
+> Risco de auditoria = opinião inadequada ==quando há distorção relevante== (deixar passar).
+> ==Não inclui== apontar distorção que não existe, nem riscos de negócio do auditor.
+> Risco de detecção: eficácia do procedimento; reduz-se, nunca se elimina.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#2. RISCO DE AUDITORIA]] — MATERIAS/P1 - Auditoria.md:218-226
+
 ### 27/11
 
 > [!question]- 27/11/2026 · P1 - Auditoria · EFD individualizada por estabelecimento mesmo com escrituração centralizada (análise enxuta do lote R2 da /revisao)

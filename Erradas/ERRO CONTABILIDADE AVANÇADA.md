@@ -34,7 +34,7 @@ tags:
 
 ### 29/11
 
-> [!calendar]- 📅 29/11/2026 (1 dúvida · clique para expandir)
+> [!calendar]- 📅 29/11/2026 (4 dúvidas · clique para expandir)
 > > [!question]- 29/11 07:06 · Contabilidade de Custos · Treino de Custeio por absorção pela /revisao (estilo FCC, item ilustrativo, sem lastro de prova) — 1º separar custos de despesas, depois diretos, depois indiretos
 > > No custeio por absorção, a sequência correta das etapas é:
 > >
@@ -58,6 +58,94 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#Custeio por Absorção: Caso Geral sem Departamentalização]]
 > > > **Fonte:** MATERIAS/P2 - Contabilidade Avançada e de Custos.md:8130 (Cap. TEC Custeio, p. 3 e 24)
+>
+> > [!question]- 29/11 11:34 · Contabilidade Avançada · Treino de MEP de coligada no exterior pela /simulado (estilo FCC, item ilustrativo, sem lastro de prova) — AAC reflexo também aumenta o investimento
+> > A Ponte S.A. comprou 30% da coligada Nordic AB (moeda funcional: coroa sueca) em 31/12/2024 por R$ 30.000.000. Lucro da Nordic em 2025, convertido: R$ 20.000.000. PL da Nordic em 31/12/2025, convertido: Capital 80.000.000; Reservas de Lucros 40.000.000; Ajustes acumulados de conversão 10.000.000; Total 130.000.000. Nas demonstrações de 2025, a Ponte S.A. deve apresentar
+> >
+> > (A) <mark style="background:#affad1">investimento de R$ 39.000.000 no ativo, REP de R$ 6.000.000 na DRE e ajustes acumulados de conversão de R$ 3.000.000 no PL.</mark>
+> > (B) investimento de R$ 36.000.000 no ativo e REP de R$ 6.000.000 na DRE, apenas.
+> > (C) investimento de R$ 39.000.000 no ativo e REP de R$ 9.000.000 na DRE, apenas.
+> > (D) investimento de R$ 36.000.000 no ativo, apenas.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">investimento de R$ 36.000.000 no ativo, REP de R$ 6.000.000 na DRE e ajustes acumulados de conversão de R$ 3.000.000 no PL.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Pelo MEP o ==investimento acompanha todo o PL da investida==, não só o lucro. O lucro entra pela DRE (30% × 20 mi = 6 mi de REP); o ajuste de conversão entra pelo PL (30% × 10 mi = 3 mi em AAC), e ==os dois somam ao investimento==: 30 + 6 + 3 = <span class="g-num">39 mi</span> = 30% × 130 mi. A (E) põe os 3 mi no PL da investidora mas esquece a contrapartida no ativo: 36 mi é só custo + REP.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > a (E) acerta o REP e o AAC e erra só o saldo do investimento
+> >
+> > > [!tip] 💡 Macete
+> > > conferência rápida: investimento final = % × PL final da investida
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]]
+> > > **Fonte:** MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5664 e :5677 (CPC 18, item 10) · :5089 (CPC 02)
+>
+> > [!question]- 29/11 14:59 · Contabilidade Avançada · Treino de DFC pelo método indireto pela /simulado (estilo FCC, item ilustrativo, sem lastro de prova) — lucro na venda de terreno sai do caixa operacional
+> > Barba Fina S.A. (valores da prova FCC SEFAZ-GO 2026 Q32 divididos por 2). LL 2024: 120.960. DRE: depreciação 216.000; despesa com provisão 360.000; perdas estimadas com clientes 36.000; REP 108.000; despesas financeiras 432.000 (não pagas); lucro na venda de terrenos 252.000. Variações: clientes 1.008.000 → 1.764.000; estoques 1.188.000 → 1.764.000; fornecedores 1.188.000 → 1.177.200; IRPJ e CSLL a pagar 0 → 51.840. O caixa das atividades operacionais de 2024 foi, em reais,
+> >
+> > (A) 522.000 (negativo).
+> > (B) 865.800 (positivo).
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">234.000 (negativo).</mark>
+> > (D) <mark style="background:#affad1">486.000 (negativo).</mark>
+> > (E) 1.108.800 (positivo).
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > No método indireto, o lucro líquido é ajustado por tudo que ==não é caixa operacional==. O ==lucro na venda do terreno== (252.000) entrou no lucro, mas o dinheiro da venda é fluxo de ==investimento==: tem de sair do operacional. A (C), −234.000, é exatamente o resultado sem essa exclusão (−486.000 + 252.000). Conta: 120.960 + 216.000 + 360.000 + 36.000 − 108.000 − <span class="g-num">252.000</span> + 432.000 = 804.960; giro: clientes −756.000, estoques −576.000, fornecedores −10.800, IR a pagar +51.840 = −1.290.960; total <span class="g-num">−486.000</span>.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Ajuste ao lucro | Sinal | Por quê |
+> > > | --- | --- | --- |
+> > > | depreciação, provisão, PECLD | + | despesa sem saída de caixa |
+> > > | REP | − | receita sem entrada de caixa |
+> > > | lucro na venda de imobilizado | − | o caixa da venda vai ao FCI |
+> > > | juros não pagos | + | despesa sem saída de caixa (empréstimo é financiamento) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > o lucro na venda fica escondido em 'outras receitas', perto da equivalência; é o mesmo tipo de ajuste (sai do lucro)
+> >
+> > > [!tip] 💡 Macete
+> > > ganho que não é da operação (REP, venda de ativo) sempre sai do lucro no indireto
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Método direto × indireto]]
+> > > **Fonte:** MATERIAS/P2 - Contabilidade Avançada e de Custos.md:7389 (como resolver) e :7416 (ganho na alienação) · CPC 03
+>
+> > [!question]- 29/11 15:22 · Contabilidade Avançada · Treino de DFC pelo método direto pela /simulado (estilo FCC, item ilustrativo, sem lastro de prova) — no direto aparecem recebimentos e pagamentos, não ajustes do lucro
+> > Wave Comércio S.A. (valores da FCC ISS Manaus 2026 Q83 multiplicados por 2). Clientes 860.000 → 1.180.000; estoques 300.000 → 414.000; imobilizado 0 → 690.000; fornecedores 280.000 → 867.000; IR a pagar 0 → 241.400. DRE: vendas líquidas 2.350.000; CMV (1.260.000); despesas comerciais (30.000); pessoal (240.000); depreciação (110.000); IR (241.400); LL 468.600. Pelo método direto, a DFC apresentará
+> >
+> > (A) <mark style="background:#affad1">recebimento de clientes de R$ 2.030.000, positivo.</mark>
+> > (B) lucro líquido ajustado de R$ 578.600, positivo.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">variação de clientes de R$ 320.000, negativa.</mark>
+> > (D) pagamento a fornecedores de R$ 587.000, positivo.
+> > (E) aquisição de imobilizado de R$ 690.000, negativa.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O ==método direto mostra entradas e saídas brutas de caixa== (recebido de clientes, pago a fornecedores, pago de salários); o ==indireto parte do lucro e ajusta== (lucro ajustado, variação de clientes, de estoques). "Variação de clientes" (C) e "lucro ajustado" (B) são linhas do indireto. Recebimento = clientes inicial + vendas − clientes final = 860.000 + 2.350.000 − 1.180.000 = <span class="g-num">2.030.000</span>. (D) pagamento é saída, negativo (e vale 1.260.000 + 114.000 − 587.000 = 787.000); (E) a aquisição foi 690.000 + 110.000 de depreciação = 800.000.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Linha | Direto | Indireto |
+> > > | --- | --- | --- |
+> > > | ponto de partida | recebimentos de clientes | lucro líquido |
+> > > | clientes | recebido = inicial + vendas − final | variação (aumento diminui caixa) |
+> > > | fornecedores | pago = compras + inicial − final | variação (aumento soma caixa) |
+> > > | depreciação | não aparece | soma ao lucro |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > a FCC mistura linhas do indireto (lucro ajustado, variação de clientes) nas alternativas do direto
+> >
+> > > [!tip] 💡 Macete
+> > > direto = extrato bancário por natureza; indireto = conciliação do lucro com o caixa
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Método direto × indireto]]
+> > > **Fonte:** MATERIAS/P2 - Contabilidade Avançada e de Custos.md:7432 · CPC 03, itens 18 e 19
 
 ### 28/11
 
