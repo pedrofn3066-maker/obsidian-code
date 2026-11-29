@@ -32,6 +32,33 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 29/11
+
+> [!calendar]- 📅 29/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 29/11 07:06 · Contabilidade de Custos · Treino de Custeio por absorção pela /revisao (estilo FCC, item ilustrativo, sem lastro de prova) — 1º separar custos de despesas, depois diretos, depois indiretos
+> > No custeio por absorção, a sequência correta das etapas é:
+> >
+> > (A) apropriar os custos indiretos; apropriar os custos diretos; separar custos de despesas.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">apropriar os custos diretos; separar custos de despesas; apropriar os custos indiretos.</mark>
+> > (C) separar custos de despesas; apropriar os custos indiretos; apropriar os custos diretos.
+> > (D) <mark style="background:#affad1">separar custos de despesas; apropriar os custos diretos; apropriar os custos indiretos.</mark>
+> > (E) apropriar os custos diretos e indiretos juntos; depois separar custos de despesas.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A primeira pergunta da absorção é ==o que é custo e o que é despesa==: só o custo vai para o produto, a despesa vai direto ao resultado. Depois vem o fácil, ==o custo direto== (vai sem rateio), e por último ==o indireto==, que precisa de rateio. A marcada (B) apropria diretos antes de separar: você estaria jogando no produto algo que talvez fosse despesa.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (28/11 e 29/11): a ordem começa pela separação, não pelos diretos.
+> >
+> > > [!tip] 💡 Macete
+> > > Separa → Direto → Indireto: do mais óbvio ao que precisa de rateio.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Custeio por Absorção: Caso Geral sem Departamentalização]]
+> > > **Fonte:** MATERIAS/P2 - Contabilidade Avançada e de Custos.md:8130 (Cap. TEC Custeio, p. 3 e 24)
+
 ### 28/11
 
 > [!calendar]- 📅 28/11/2026 (3 dúvidas · clique para expandir)

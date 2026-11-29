@@ -37,6 +37,66 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 29/11
+
+> [!calendar]- 📅 29/11/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 29/11 06:44 · CASP · Treino de 5º nível do PCASP pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — o dígito do 5º nível é o da contraparte, não o de quem registra
+> > No PCASP, o Estado registra num ativo o saldo de uma transação feita com a União. Sobre o 5º nível (subtítulo) dessa conta, é correto afirmar:
+> >
+> > (A) recebe o dígito 1 (Consolidação), porque o saldo não será excluído.
+> > (B) recebe o dígito 2 (Intra OFSS), porque a transação envolve o setor público.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">recebe o dígito 4 (Inter OFSS – Estado), porque quem registra é o Estado.</mark>
+> > (D) <mark style="background:#affad1">recebe o dígito 3 (Inter OFSS – União), porque o dígito segue a contraparte.</mark>
+> > (E) recebe o dígito 5 (Inter OFSS – Município), porque a operação é entre entes diferentes.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O 5º nível diz ==com quem== a operação foi feita, para a consolidação excluir o saldo recíproco. Se o Estado negocia com a União, o dígito é o da contraparte: ==<span class="g-num">3</span>, Inter OFSS – União==. A marcada (C) usou o dígito de quem registra (o próprio Estado): esse eixo não existe na tabela.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Dígito | Contraparte |
+> > > | --- | --- |
+> > > | 1 | Consolidação (não exclui) |
+> > > | 2 | Intra (mesmo ente) |
+> > > | 3 | União |
+> > > | 4 | Estado |
+> > > | 5 | Município |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (2º dia seguido): a banca põe o ente que registra para você marcar o dígito dele.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#5º nível (subtítulo): consolidação — Intra e Inter OFSS]]
+> > > **Fonte:** MATERIAS/P2 - CASP.md:2005 a :2013 · MCASP (Bizu Guruja CASP.4701.128372, §1.4.4)
+>
+> > [!question]- 29/11 07:06 · CASP · Treino de Naturezas e classes do PCASP pela /revisao (estilo FCC, item ilustrativo, sem lastro de prova) — arrecadação tributária, natureza orçamentária = só classe 6
+> > Na arrecadação de receita tributária por um ente público, considerando o PCASP, é correto afirmar:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">na natureza de informação orçamentária, o registro usa as classes 5 e 6.</mark>
+> > (B) <mark style="background:#affad1">na natureza orçamentária, o registro usa apenas a classe 6, e o lançamento fecha dentro da mesma natureza de informação.</mark>
+> > (C) o lançamento pode debitar conta da classe 1 e creditar conta da classe 6, por se tratar da mesma operação.
+> > (D) na natureza orçamentária, o registro usa as classes 1 e 4.
+> > (E) os lançamentos fecham dentro das classes 1 a 4 ou dentro das classes 5 a 8.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A natureza orçamentária tem duas classes: 5 (controles da aprovação: previsão e fixação) e 6 (controles da execução). A ==arrecadação é execução da receita==, então o registro fica ==só na classe <span class="g-num">6</span>==: D 6.2.1.1 Receita a Realizar / C 6.2.1.2 Receita Realizada. A classe 5 foi usada antes, na previsão da LOA, não na arrecadação. A marcada (A) junta aprovação e execução.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Momento | Natureza orçamentária |
+> > > | --- | --- |
+> > > | Previsão da receita (LOA) | classes 5 e 6 |
+> > > | Arrecadação | só classe 6 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (28/11 e 29/11): "orçamentária = 5 e 6" vale para a natureza, não para cada lançamento.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#As 3 naturezas de informação e as 8 classes]]
+> > > **Fonte:** MATERIAS/P2 - CASP.md:1941 e :2073 · FCC Pref. SP 2012
+
 ### 28/11
 
 > [!calendar]- 📅 28/11/2026 (10 dúvidas · clique para expandir)

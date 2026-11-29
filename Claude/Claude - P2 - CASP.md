@@ -8,6 +8,37 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 29/11
+
+> [!question]- 29/11/2026 · P2 - CASP · o dígito do 5º nível é o da contraparte, não o de quem registra (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> O 5º nível responde ==com quem== foi a operação: 1 consolidação, 2 intra, ==3 União==, 4 Estado, 5 Município. Nunca o dígito de quem registra.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Dígito | Contraparte |
+> > | --- | --- |
+> > | 1 | Consolidação (não exclui) |
+> > | 2 | Intra (mesmo ente) |
+> > | 3 | União |
+> > | 4 | Estado |
+> > | 5 | Município |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#5º nível (subtítulo): consolidação — Intra e Inter OFSS]] — MATERIAS/P2 - CASP.md:2005 a :2013 · MCASP (Bizu Guruja CASP.4701.128372, §1.4.4)
+
+> [!question]- 29/11/2026 · P2 - CASP · arrecadação tributária, natureza orçamentária = só classe 6 (análise enxuta do lote R4 da /revisao)
+> **Explicação do Tutor:**
+> Natureza orçamentária = classes 5 (aprovação) e 6 (execução). ==Arrecadar é executar==: o lançamento fica ==só na classe 6== (Receita a Realizar → Receita Realizada).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Momento | Natureza orçamentária |
+> > | --- | --- |
+> > | Previsão da receita (LOA) | classes 5 e 6 |
+> > | Arrecadação | só classe 6 |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#As 3 naturezas de informação e as 8 classes]] — MATERIAS/P2 - CASP.md:1941 e :2073 · FCC Pref. SP 2012
+
 ### 28/11
 
 > [!question]- 28/11/2026 · P2 - CASP · absorção integral compara objeto final; baixa maturidade usa custeio direto (análise enxuta do lote P4 da /slot S4)

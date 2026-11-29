@@ -16,6 +16,22 @@ tags:
 
 ### Novembro 2026
 
+> [!calendar]- 📅 29/11/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P1 - Direito Financeiro|P1 - Direito Financeiro]]
+>   * **Assunto:** valor conhecido e pago em parcelas = empenho global (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P1 - Direito Financeiro (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - CASP|P2 - CASP]]
+>   * **Assunto:** o dígito do 5º nível é o da contraparte, não o de quem registra (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta, com quadro).
+>   * **Assunto:** arrecadação tributária, natureza orçamentária = só classe 6 (lote R4 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
+>   * **Assunto:** 30 × 60 dias: o que separa é o programa de conformidade; o art. 40 vale para os dois (lote R3 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
+>   * **Assunto:** 1º separar custos de despesas, depois diretos, depois indiretos (lote R4 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+
 > [!calendar]- 📅 28/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
 >   * **Assunto:** Diferimento do art. 31 transfere a responsabilidade ao destinatário; o do art. 25 não transfere (lote R2 da /revisao S1).

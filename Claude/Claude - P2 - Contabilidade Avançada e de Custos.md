@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 29/11
+
+> [!question]- 29/11/2026 · P2 - Contabilidade Avançada e de Custos · 1º separar custos de despesas, depois diretos, depois indiretos (análise enxuta do lote R4 da /revisao)
+> **Explicação do Tutor:**
+> Absorção em 3 passos: ==1º separar custos de despesas==; 2º apropriar os ==diretos==; 3º ratear os ==indiretos==. Ninguém vai ao produto antes de saber se é custo.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Custeio por Absorção: Caso Geral sem Departamentalização]] — MATERIAS/P2 - Contabilidade Avançada e de Custos.md:8130 (Cap. TEC Custeio, p. 3 e 24)
+
 ### 28/11
 
 > [!question]- 28/11/2026 · P2 - Contabilidade Avançada e de Custos · custo primário = o que nasceu no próprio departamento (análise enxuta do lote P1 da /slot S2)

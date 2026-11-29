@@ -2008,7 +2008,7 @@ O bizu avisa que as questões sobre o 5º nível são **muito frequentes**. É <
 | --- | --- | --- |
 | 1 | Consolidação | **não** será excluído |
 | 2 | <mark style="background:rgba(255,0,0,0.25)">Intra</mark> | excluído **dentro do mesmo ente** |
-| 3 | Inter União | excluído ente × União |
+| 3 | <mark style="background:rgba(255,0,0,0.25)">Inter União</mark> | excluído ente × União |
 | 4 | Inter Estado | excluído ente × Estado |
 | 5 | <mark style="background:rgba(255,0,0,0.25)">Inter Município</mark> | excluído ente × Município |
 

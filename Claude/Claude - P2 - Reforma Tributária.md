@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 29/11
+
+> [!question]- 29/11/2026 · P2 - Reforma Tributária · 30 × 60 dias: o que separa é o programa de conformidade; o art. 40 vale para os dois (análise enxuta do lote R3 da /revisao)
+> **Explicação do Tutor:**
+> Os prazos curtos exigem o ==art. 40== (imobilizado ou até 150% da média de 24 meses). Dentro deles, ==programa de conformidade = 30 dias==, sem programa = 60. Fora do art. 40, ==180 dias==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Prazo | Art. 40 | Programa de conformidade |
+> > | --- | --- | --- |
+> > | 30 dias | sim | sim |
+> > | 60 dias | sim | não |
+> > | 180 dias | não | — |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Ressarcimento: prazos (art. 39, §§ 3º a 11)]] — MATERIAS/P2 - Reforma Tributária.md:1605 a :1607 e :1612 · LC 214/2025, arts. 39 e 40
+
 ### 28/11
 
 > [!question]- 28/11/2026 · P2 - Reforma Tributária · ordem do último dia presumido do fato gerador (análise enxuta do lote R3 da /revisao S1)

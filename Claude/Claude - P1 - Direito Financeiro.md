@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 29/11
+
+> [!question]- 29/11/2026 · P1 - Direito Financeiro · valor conhecido e pago em parcelas = empenho global (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> Duas perguntas: o valor é conhecido? É pago de uma vez? ==Conhecido e de uma vez = ordinário==; ==conhecido e parcelado = global==; ==indeterminável = estimativo== (água, luz, telefone).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Modalidade | Valor | Pagamento |
+> > | --- | --- | --- |
+> > | Ordinário | conhecido | de uma só vez |
+> > | Global | conhecido | em parcelas |
+> > | Estimativo | não determinável | — |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Financeiro#Estágios da despesa]] — MATERIAS/P1 - Direito Financeiro.md:1022 a :1025 · Lei 4.320/64, art. 60, §§ 2º e 3º
+
 ### 28/11
 
 > [!question]- 28/11/2026 · P1 - Direito Financeiro · global = valor conhecido e parcelado; estimativo = valor indeterminável; ordinário = uma vez (análise enxuta do lote P4 da /slot S4)

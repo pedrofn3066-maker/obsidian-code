@@ -28,6 +28,37 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 29/11
+
+> [!calendar]- 📅 29/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 29/11 06:44 · Direito Financeiro · Treino de Estágios da despesa pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — valor conhecido e pago em parcelas = empenho global
+> > Um órgão contrata suporte técnico de informática por valor total conhecido, pago conforme as manutenções ocorrem ao longo do contrato. Pela Lei 4.320/64, a modalidade de empenho adequada é o empenho
+> >
+> > (A) estimativo, porque o valor de cada parcela depende das manutenções realizadas.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">ordinário, porque o valor total do contrato já é conhecido.</mark>
+> > (C) <mark style="background:#affad1">global, porque o valor é conhecido e a despesa está sujeita a parcelamento.</mark>
+> > (D) dispensado, pois o contrato substitui a nota de empenho.
+> > (E) estimativo, porque toda despesa contratual de execução continuada é empenhada por estimativa.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Duas perguntas decidem a modalidade: o valor é conhecido? e é pago de uma vez? ==Valor conhecido + pago de uma só vez = ordinário==; ==valor conhecido + <span class="g-cond">sujeito a parcelamento</span> = global==; valor que não se pode determinar = estimativo. A marcada (B) acerta que o valor é conhecido, mas ignora o parcelamento: o ordinário é pago de uma vez.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Modalidade | Valor | Pagamento |
+> > > | --- | --- | --- |
+> > > | Ordinário | conhecido | de uma só vez |
+> > > | Global | conhecido | em parcelas |
+> > > | Estimativo | não determinável | — |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (3º erro desde 28/11): valor conhecido não basta para ordinário; o parcelamento puxa para global.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Financeiro#Estágios da despesa]]
+> > > **Fonte:** MATERIAS/P1 - Direito Financeiro.md:1022 a :1025 · Lei 4.320/64, art. 60, §§ 2º e 3º
+
 ### 28/11
 
 > [!calendar]- 📅 28/11/2026 (3 dúvidas · clique para expandir)

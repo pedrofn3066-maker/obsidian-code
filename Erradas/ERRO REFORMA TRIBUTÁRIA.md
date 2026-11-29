@@ -46,6 +46,37 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 29/11
+
+> [!calendar]- 📅 29/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 29/11 06:59 · Reforma Tributária · Treino de Ressarcimento: prazos pela /revisao (estilo FCC, item ilustrativo, sem lastro de prova) — 30 × 60 dias: o que separa é o programa de conformidade; o art. 40 vale para os dois
+> > Pela LC 214/2025, sobre o prazo de apreciação do pedido de ressarcimento de créditos de IBS e CBS, é correto afirmar:
+> >
+> > (A) <mark style="background:#affad1">é de até 30 dias para o contribuinte em programa de conformidade do CGIBS e da RFB que atenda aos requisitos legais.</mark>
+> > (B) é de até 60 dias para todo pedido que atenda aos requisitos legais, inclusive o do contribuinte em programa de conformidade.
+> > (C) é de até 180 dias para o contribuinte em programa de conformidade, por exigir análise mais detalhada.
+> > (D) sem manifestação no prazo, o pedido é tido por indeferido tacitamente.
+> > (E) o início da fiscalização do pedido antes do fim do prazo não suspende sua contagem.
+> >
+> > **Marquei:** 🟩 A (acerto com motivo errado) · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Acertou a letra, mas pelo motivo trocado. Os requisitos do art. 40 (crédito de ==ativo imobilizado== ou pedido até ==<span class="g-num">150%</span> da média mensal dos 24 meses anteriores==) são a porta de entrada **comum** aos prazos curtos. O que separa 30 de 60 dias é o ==<span class="g-cond">programa de conformidade</span>== do CGIBS e da RFB: atende ao art. 40 e está no programa → 30; atende ao art. 40 e não está → 60; os demais → 180.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Prazo | Art. 40 | Programa de conformidade |
+> > > | --- | --- | --- |
+> > > | 30 dias | sim | sim |
+> > > | 60 dias | sim | não |
+> > > | 180 dias | não | — |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Imobilizado e 150% não distinguem 30 de 60: os dois prazos exigem o art. 40.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Ressarcimento: prazos (art. 39, §§ 3º a 11)]]
+> > > **Fonte:** MATERIAS/P2 - Reforma Tributária.md:1605 a :1607 e :1612 · LC 214/2025, arts. 39 e 40
+
 ### 28/11
 
 > [!calendar]- 📅 28/11/2026 (2 dúvidas · clique para expandir)
