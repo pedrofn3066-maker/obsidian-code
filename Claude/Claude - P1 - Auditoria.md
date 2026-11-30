@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 30/11
+
+> [!question]- 30/11/2026 · P1 - Auditoria · não inclui falso positivo de distorção (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> Na hora da prova, ==risco de auditoria== é via única: só existe quando há **distorção relevante nas DCs** e o auditor erra a opinião. Apontar erro onde não existe é falso positivo e **não** entra no conceito; processo ou perda de imagem é **risco de negócio**.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Cenário | É risco de auditoria? | O que é |
+> > | --- | --- | --- |
+> > | Opinião inadequada havendo distorção relevante (I) | **Sim** | Risco de auditoria |
+> > | Apontar distorção quando não existe (II) | **Não** | Risco geralmente insignificante, fora do conceito |
+> > | Ação judicial / publicidade adversa (III) | **Não** | Risco de negócio do auditor |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#2. RISCO DE AUDITORIA]] — `MATERIAS/P1 - Auditoria.md:220-223`
+
 ### 29/11
 
 > [!question]- 29/11/2026 · P1 - Auditoria · risco de auditoria não inclui o falso positivo; detecção reduz, nunca elimina (análise enxuta do lote P3 da /slot S4)

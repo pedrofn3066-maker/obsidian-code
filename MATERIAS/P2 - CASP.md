@@ -2407,7 +2407,7 @@ Ambos aparecem no campo **Saldos de Exercícios Anteriores**. Para verificar o e
 
 #### Colunas do Quadro Principal
 
-**Colunas do Quadro Principal** (MCASP 11ª ed., PDF pp. 555–556, 559–560 e 562): a receita tem Previsão Inicial (a), Previsão Atualizada (b), Receitas Realizadas (c) e Saldo (d) = (c − b); a despesa tem Dotação Inicial (e), Dotação Atualizada (f), Despesas Empenhadas (g), Liquidadas (h), Pagas (i) e Saldo da Dotação (j) = (f − g).
+**Colunas do Quadro Principal** (MCASP 11ª ed., PDF pp. 555–556, 559–560 e 562): a receita tem Previsão Inicial (a), Previsão Atualizada (b), Receitas Realizadas (c) e Saldo (d) = (c − b); a despesa tem Dotação Inicial (e), Dotação Atualizada (f), Despesas Empenhadas (g), Liquidadas (h), Pagas (i) e <mark style="background:rgba(255,0,0,0.25)">Saldo da Dotação (j) = (f − g)</mark>.
 
 | Coluna | O que demonstra | Inclui / exclui |
 | --- | --- | --- |

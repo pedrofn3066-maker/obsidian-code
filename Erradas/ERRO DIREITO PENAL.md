@@ -24,6 +24,40 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 30/11
+
+> [!calendar]- 📅 30/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 30/11 18:54 · Direito Penal · Treino de Crimes contra a ordem tributária pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — art. 2º, II é crime formal e independe da SV 24
+> > Na Lei dos Crimes contra a Ordem Tributária (Lei nº 8.137/1990), a conduta de deixar de recolher, no prazo legal, valor de tributo ou contribuição social descontado ou cobrado na qualidade de sujeito passivo
+> >
+> > (A) é crime material, com pena de reclusão de 2 a 5 anos, e depende de lançamento definitivo do tributo.
+> > (B) <mark style="background:#affad1">é crime formal, com pena de detenção de 6 meses a 2 anos e multa, e independe de lançamento definitivo.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">é crime material, com pena de detenção de 6 meses a 2 anos e multa, tipificado apenas após decisão administrativa definitiva.</mark>
+> > (D) é crime formal, com pena de reclusão de 2 a 5 anos e multa, igual à das condutas de fraude fiscal do art. 1º.
+> > (E) configura mera infração administrativa, salvo se houver falsificação de documento fiscal.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Deixar de recolher tributo descontado ou cobrado (art. 2º, II, Lei 8.137/90) é <span class="g-cond">crime formal</span>, punido com <span class="g-prazo">detenção de 6 meses a 2 anos e multa</span>, e ==independe de lançamento definitivo==. A Súmula Vinculante 24 exige lançamento definitivo **apenas** para os crimes materiais do art. 1º, I a IV. **(C)** aplicou a SV 24 a um tipo formal do art. 2º.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Tipo (Lei 8.137/90) | Natureza | Pena | Exige lançamento definitivo (SV 24)? |
+> > > | --- | --- | --- | --- |
+> > > | Art. 1º, I a IV | Material | Reclusão 2 a 5 anos + multa | **Sim** |
+> > > | Art. 1º, V (negar nota) | Formal | Reclusão 2 a 5 anos + multa | **Não** |
+> > > | Art. 2º, I a V (inclui II: não recolher retido) | **Formal** | **Detenção 6 meses a 2 anos + multa** | **Não** |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência (errou em 29/11): estender a SV 24 (lançamento definitivo) aos crimes do art. 2º, que são todos formais.
+> >
+> > > [!quote]- 📜 Texto literal — art. 2º, II, Lei 8.137/1990 + SV 24
+> > > Art. 2º Constitui crime da mesma natureza: (...) II - deixar de recolher, no prazo legal, valor de tributo ou de contribuição social, descontado ou cobrado, na qualidade de sujeito passivo de obrigação e que deveria recolher aos cofres públicos; Pena - detenção, de 6 (seis) meses a 2 (dois) anos, e multa. | SV 24: Não se tipifica crime material contra a ordem tributária, previsto no art. 1º, incisos I a IV, da Lei nº 8.137/90, antes do lançamento definitivo do tributo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Penal#Crimes dos particulares (arts. 1º e 2º da Lei 8.137 de 1990)]]
+> > > **Fonte:** `MATERIAS/P1 - Penal.md:2522-2523, 2587, 2595`
+
 ### 29/11
 
 > [!calendar]- 📅 29/11/2026 (2 dúvidas · clique para expandir)

@@ -8,6 +8,24 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 30/11
+
+> [!question]- 30/11/2026 · P2 - Tecnologia da Informação · abordagem de desenvolvimento define abordagem, cadência e fases; medição trata de métricas (análise enxuta do lote R3 da /revisao)
+> **Explicação do Tutor:**
+> No PMBOK 7, **Abordagem de desenvolvimento e ciclo de vida** decide ==como e quando entregar== (preditiva/adaptativa/híbrida, cadência e fases). Já **Medição** trata de ==métricas, linhas de base e dashboards== para avaliar e corrigir o desempenho.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Domínio (PMBOK 7) | Objeto |
+> > | --- | --- |
+> > | **Abordagem de desenvolvimento e ciclo de vida** | Abordagem (preditiva/adaptativa/híbrida), cadência e fases |
+> > | **Medição** | Métricas, linha de base, dashboard e ações para manter desempenho |
+> > | **Planejamento** | Estimativas, cronograma, orçamento e reservas |
+> > | **Trabalho do projeto** | Processos, recursos físicos, aquisições, lições aprendidas |
+> > | **Entrega** | Escopo, qualidade, requisitos, EAP e DoD |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Tecnologia da Informação#Os 8 domínios de desempenho]] — `MATERIAS/P2 - Tecnologia da Informação.md:1168-1172`
+
 ### 29/11
 
 > [!question]- 29/11/2026 · P2 - Tecnologia da Informação · simétrica n(n−1)/2; assimétrica 2n (análise enxuta do lote P2 da /slot S4)

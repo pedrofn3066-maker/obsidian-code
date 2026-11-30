@@ -20,6 +20,39 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 30/11
+
+> [!calendar]- 📅 30/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 30/11 19:14 · Tecnologia da Informação · Treino de PMBOK 7 — 8 domínios de desempenho pela /revisao (estilo FCC, item ilustrativo, sem lastro de prova) — abordagem de desenvolvimento define abordagem, cadência e fases; medição trata de métricas
+> > No PMBOK 7ª edição, assinale a alternativa que define **corretamente** o objeto do domínio de desempenho **Abordagem de desenvolvimento e ciclo de vida**.
+> >
+> > (A) Organização e coordenação iniciais e contínuas, abrangendo estimativas, cronograma, orçamento com reservas e mudanças.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Avaliação do desempenho do projeto e adoção de ações corretivas com base em métricas, linhas de base e painéis de controle.</mark>
+> > (C) Processos, gerenciamento de recursos físicos, aquisições, lições aprendidas e balanceamento das restrições do projeto.
+> > (D) <mark style="background:#affad1">Definição da abordagem (preditiva, adaptativa ou híbrida), da cadência de entregas e das fases do projeto.</mark>
+> > (E) Escopo e qualidade esperados, envolvendo requisitos, estrutura analítica do projeto (EAP) e definição de pronto.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O domínio **Abordagem de desenvolvimento e ciclo de vida** trata de ==abordagem (preditiva, adaptativa ou híbrida), cadência de entregas e fases== do projeto. **(B)** descreve o domínio da **Medição** (métricas, linhas de base e painéis de controle). (A) é Planejamento; (C) é Trabalho do projeto; (E) é Entrega.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Domínio (PMBOK 7) | Objeto |
+> > > | --- | --- |
+> > > | **Abordagem de desenvolvimento e ciclo de vida** | Abordagem (preditiva/adaptativa/híbrida), cadência e fases |
+> > > | **Medição** | Métricas, linha de base, dashboard e ações para manter desempenho |
+> > > | **Planejamento** | Estimativas, cronograma, orçamento e reservas |
+> > > | **Trabalho do projeto** | Processos, recursos físicos, aquisições, lições aprendidas |
+> > > | **Entrega** | Escopo, qualidade, requisitos, EAP e DoD |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência (errou em 29/11): trocar o domínio Abordagem de desenvolvimento e ciclo de vida pelo domínio da Medição (métricas e linha de base).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#Os 8 domínios de desempenho]]
+> > > **Fonte:** `MATERIAS/P2 - Tecnologia da Informação.md:1168-1172`
+
 ### 29/11
 
 > [!calendar]- 📅 29/11/2026 (2 dúvidas · clique para expandir)

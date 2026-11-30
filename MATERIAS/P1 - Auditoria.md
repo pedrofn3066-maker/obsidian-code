@@ -218,7 +218,7 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 
 - 🔎 **Definições Importantes:** _(As bancas costumam tentar fazer confusão com os conceitos abaixo, fique atento!)_
     - **Risco de Auditoria:** Risco de que o auditor expresse uma **opinião de auditoria inadequada** **quando as DCs contiverem distorção relevante**.
-        - **<mark style="background:rgba(255,0,0,0.25)">NÃO inclui</mark>** o risco de que o auditor possa expressar uma opinião de que as DCs **contêm distorção relevante quando esse não é o caso**! _(Este risco geralmente é **insignificante**!)_
+        - **<mark style="background:rgba(255,0,0,0.25)">NÃO inclui</mark>** o risco de que o auditor possa expressar uma opinião de que as DCs **<mark style="background:rgba(255,0,0,0.25)">contêm distorção relevante quando esse não é o caso</mark>**! _(Este risco geralmente é **insignificante**!)_
         - O risco de auditoria é um termo **técnico** relacionado ao **processo de auditoria**, ele **NÃO** se refere aos riscos de negócio do auditor.  
             **Risco de Negócio:** Risco que resulta de condições, eventos, circunstâncias, ações ou falta de ações significativas que possam **afetar adversamente a capacidade da entidade de alcançar seus objetivos e executar suas estratégias**, ou do **estabelecimento de objetivos ou estratégias inadequadas**. _(ex: perda decorrente de litígio, publicidade adversa ou outros eventos surgidos em conexão com a auditoria das DCs)_
     - **Risco de Detecção:** Risco de que os procedimentos executados **pelo auditor** para reduzir os riscos de auditoria a um nível aceitável não detectem uma distorção.

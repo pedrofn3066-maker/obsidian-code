@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 30/11
+
+> [!question]- 30/11/2026 · P2 - CASP · saldo da dotação = dotação atualizada menos empenhadas; refinanciamento separado na LOA (análise enxuta do lote R3 da /revisao)
+> **Explicação do Tutor:**
+> No Quadro Principal do Balanço Orçamentário, o crédito orçamentário é consumido no **empenho**: por isso ==Saldo da Dotação = Dotação Atualizada − Despesas Empenhadas== (nunca − pagas). Na LRF, o ==refinanciamento da dívida== vem sempre em linha separada na LOA e nos créditos adicionais.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Item | Regra correta | Erro na questão |
+> > | --- | --- | --- |
+> > | Saldo da dotação (BO) | Dotação atualizada (f) − **Empenhadas** (g) | Trocou por despesas pagas |
+> > | Refinanciamento da dívida (LRF) | Demonstrado **separadamente** na LOA e créditos | Gabarito (C) |
+> > | RCL (LRF) | Mês + **11** anteriores, sem duplicidades | Trocou por 12 e com duplicidade |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#- Balanço Orçamentário]] — `MATERIAS/P2 - CASP.md:2410, 2423` · `MATERIAS/P1 - Direito Financeiro.md:1333`
+
 ### 29/11
 
 > [!question]- 29/11/2026 · P2 - CASP · o dígito do 5º nível é o da contraparte, não o de quem registra (análise enxuta do lote R1 da /revisao S1)

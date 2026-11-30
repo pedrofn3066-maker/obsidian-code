@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 30/11
+
+> [!question]- 30/11/2026 · P1 - Penal · art. 2º, II é crime formal e independe da SV 24 (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> Na Lei 8.137/90, só o ==art. 1º, I a IV== é crime material e espera lançamento definitivo (SV 24). O art. 1º, V (negar nota) e **todo o art. 2º** (inclusive deixar de recolher tributo descontado ou cobrado) são <span class="g-cond">crimes formais</span> — consumam-se na conduta, sem esperar o processo administrativo.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Tipo (Lei 8.137/90) | Natureza | Pena | Exige lançamento definitivo (SV 24)? |
+> > | --- | --- | --- | --- |
+> > | Art. 1º, I a IV | Material | Reclusão 2 a 5 anos + multa | **Sim** |
+> > | Art. 1º, V (negar nota) | Formal | Reclusão 2 a 5 anos + multa | **Não** |
+> > | Art. 2º, I a V (inclui II: não recolher retido) | **Formal** | **Detenção 6 meses a 2 anos + multa** | **Não** |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Penal#Crimes dos particulares (arts. 1º e 2º da Lei 8.137 de 1990)]] — `MATERIAS/P1 - Penal.md:2522-2523, 2587, 2595`
+
 ### 29/11
 
 > [!question]- 29/11/2026 · P1 - Penal · crime material do art. 1º, I a IV, só se tipifica após o lançamento definitivo (análise enxuta do lote P3 da /slot S4)

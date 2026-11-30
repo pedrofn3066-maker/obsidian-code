@@ -16,6 +16,20 @@ tags:
 
 ### Novembro 2026
 
+> [!calendar]- 📅 30/11/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P1 - Auditoria|P1 - Auditoria]]
+>   * **Assunto:** não inclui falso positivo de distorção (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Penal|P1 - Penal]]
+>   * **Assunto:** art. 2º, II é crime formal e independe da SV 24 (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P1 - Penal (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Tecnologia da Informação|P2 - Tecnologia da Informação]]
+>   * **Assunto:** abordagem de desenvolvimento define abordagem, cadência e fases; medição trata de métricas (lote R3 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Tecnologia da Informação (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - CASP|P2 - CASP]]
+>   * **Assunto:** saldo da dotação = dotação atualizada menos empenhadas; refinanciamento separado na LOA (lote R3 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta, com quadro).
+
 > [!calendar]- 📅 29/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Direito Financeiro|P1 - Direito Financeiro]]
 >   * **Assunto:** valor conhecido e pago em parcelas = empenho global (lote R1 da /revisao S1).

@@ -30,6 +30,37 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 30/11
+
+> [!calendar]- 📅 30/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 30/11 18:54 · Auditoria · Treino de Risco de auditoria pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — não inclui falso positivo de distorção
+> > Ao planejar os trabalhos em uma sociedade anônima, o auditor avalia três cenários: (I) emitir opinião sem ressalva quando as demonstrações contêm distorção relevante; (II) emitir opinião apontando distorção relevante quando as demonstrações estão livres dela; e (III) sofrer ação judicial e publicidade adversa decorrentes do trabalho. Segundo as normas de auditoria, caracteriza **risco de auditoria**
+> >
+> > (A) I, II e III.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">apenas I e II.</mark>
+> > (C) <mark style="background:#affad1">apenas I.</mark>
+> > (D) apenas II e III.
+> > (E) apenas I e III.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > ==Risco de auditoria== é apenas o risco de opinião inadequada quando as demonstrações ==contêm distorção relevante==. O cenário (II) é o falso positivo (apontar distorção que não existe), que **não integra** o risco de auditoria (geralmente é insignificante), e o cenário (III) é ==risco de negócio do auditor==. **(B)** inclui indevidamente o item II.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Cenário | É risco de auditoria? | O que é |
+> > > | --- | --- | --- |
+> > > | Opinião inadequada havendo distorção relevante (I) | **Sim** | Risco de auditoria |
+> > > | Apontar distorção quando não existe (II) | **Não** | Risco geralmente insignificante, fora do conceito |
+> > > | Ação judicial / publicidade adversa (III) | **Não** | Risco de negócio do auditor |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência (errou em 29/11): confundir falso positivo (apontar distorção inexistente) com risco de auditoria.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#2. RISCO DE AUDITORIA]]
+> > > **Fonte:** `MATERIAS/P1 - Auditoria.md:220-223`
+
 ### 29/11
 
 > [!calendar]- 📅 29/11/2026 (1 dúvida · clique para expandir)

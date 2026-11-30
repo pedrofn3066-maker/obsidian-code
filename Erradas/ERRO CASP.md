@@ -37,6 +37,40 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 30/11
+
+> [!calendar]- 📅 30/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 30/11 19:14 · CASP + Direito Financeiro · Treino de Balanço Orçamentário e LRF pela /revisao (estilo FCC, item ilustrativo, sem lastro de prova) — saldo da dotação = dotação atualizada menos empenhadas; refinanciamento separado na LOA
+> > Sobre as regras orçamentárias da **Lei de Responsabilidade Fiscal** e a apuração de saldos no **Balanço Orçamentário (MCASP)**, assinale a alternativa **correta**.
+> >
+> > (A) Na LRF, a receita corrente líquida é apurada somando as receitas arrecadadas no mês em referência e nos doze anteriores, incluídas as duplicidades.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">No Quadro Principal do Balanço Orçamentário, o saldo da dotação é calculado pela diferença entre a dotação atualizada e as despesas pagas no exercício.</mark>
+> > (C) <mark style="background:#affad1">Na LRF, o refinanciamento da dívida pública deve constar separadamente na lei orçamentária anual e nas leis de créditos adicionais.</mark>
+> > (D) No Balanço Orçamentário, o superávit financeiro de exercícios anteriores usado em créditos adicionais integra a receita orçamentária e o cálculo do resultado orçamentário.
+> > (E) No Quadro Principal do Balanço Orçamentário, a coluna de despesas pagas engloba os pagamentos de restos a pagar processados e não processados do exercício anterior.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > No Balanço Orçamentário, o ==saldo da dotação== (coluna j) é a **dotação atualizada menos as ==despesas empenhadas==** (f − g), e não menos as despesas pagas (como afirmou a **(B)** — o que já está empenhado comprometeu a dotação). O gabarito **(C)** reproduz o art. 5º, § 2º, da LRF: o ==refinanciamento da dívida== deve constar separadamente na LOA e nos créditos adicionais.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Item | Regra correta | Erro na questão |
+> > > | --- | --- | --- |
+> > > | Saldo da dotação (BO) | Dotação atualizada (f) − **Empenhadas** (g) | Trocou por despesas pagas |
+> > > | Refinanciamento da dívida (LRF) | Demonstrado **separadamente** na LOA e créditos | Gabarito (C) |
+> > > | RCL (LRF) | Mês + **11** anteriores, sem duplicidades | Trocou por 12 e com duplicidade |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência no BO (errou em 27/11): trocar despesas empenhadas por despesas pagas na fórmula do saldo da dotação.
+> >
+> > > [!quote]- 📜 Texto literal — LC 101/2000 (LRF), art. 5º, § 2º + MCASP 11ª ed.
+> > > LRF, art. 5º, § 2º: O refinanciamento da dívida pública constará separadamente na lei orçamentária e nas de crédito adicional. | MCASP: Saldo da Dotação (j) = (f − g) [Dotação Atualizada menos Despesas Empenhadas].
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#- Balanço Orçamentário]]
+> > > **Fonte:** `MATERIAS/P2 - CASP.md:2410, 2423` · `MATERIAS/P1 - Direito Financeiro.md:1333`
+
 ### 29/11
 
 > [!calendar]- 📅 29/11/2026 (3 dúvidas · clique para expandir)
