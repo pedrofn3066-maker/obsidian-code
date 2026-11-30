@@ -8,6 +8,50 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 30/11
+
+> [!question]- 30/11/2026 · P2 - Legislação Tributária Estadual (RS) · Assembleia aprecia convênios em 30 dias salvo outro prazo legal, sem sanção (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Na ==CE-RS (art. 53, XXIV)==, a Assembleia aprecia convênios **sem sanção** em <span class="g-prazo">30 dias</span>, *salvo outro prazo em lei*. Os <span class="g-prazo">10 dias</span> moram na Lei 8.820 (Decreto Legislativo do ICMS), não na Constituição.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Constituição do Estado do RS: disposições gerais e impostos do Estado]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:210, 227, 245`
+
+> [!question]- 30/11/2026 · P2 - Legislação Tributária Estadual (RS) · alvarás mensais são renovados até o dia 5 do mês (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Na Lei 8.109/85, ==alvará mensal renova até o dia 5== do próprio mês (art. 5º). O **dia 10** é só para **pagar** taxas dos Títulos IX, X e itens 10/11 do VI.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ato (Lei 8.109/85) | Prazo |
+> > | --- | --- |
+> > | Alvarás mensais — renovação (art. 5º) | Até o **dia 5** do mês |
+> > | Alvarás anuais — regra geral (art. 4º) | Até **31 de março** |
+> > | Pagamento Títulos IX, X e VI-10/11 (art. 6º) | Até o **dia 10** |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.109/85: renovação, pagamento e mora (arts. 4º a 7º)]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:10678, 10710`
+
+> [!question]- 30/11/2026 · P2 - Legislação Tributária Estadual (RS) · 10 dias da disponibilização no DTE apenas para correção de erro material (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> No Nos Conformes RS (art. 23, § 1º), o pedido no DTE é só para ==erro material== e o prazo é curto: <span class="g-prazo">10 dias</span> da disponibilização. Alteração de critérios pelo regulamento é que tem vacância de 6 meses (art. 27).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 15.576/20: Programa Nos Conformes RS (arts. 20 a 32)]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6185`
+
+> [!question]- 30/11/2026 · P2 - Legislação Tributária Estadual (RS) · adicional de até 5% do IR pago à União sobre lucros, ganhos e rendimentos de capital (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> Na CE-RS (art. 145, II), guarde os 3 recortes do adicional estadual de IR: teto <span class="g-num">até 5%</span>, base = ==IR pago à União sobre lucros, ganhos e rendimentos de capital==, e sujeitos ==domiciliados no Estado==.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Constituição do Estado do RS: disposições gerais e impostos do Estado]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:97, 118`
+
+> [!question]- 30/11/2026 · P2 - Legislação Tributária Estadual (RS) · corrigir informações só antes de procedimento fiscal; prorrogação pedida dentro do prazo inicial (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> No Código de Boas Práticas (Lei 15.576/20), os dois marcos de tempo são estritos: corrigir informações é ==antes de iniciado o procedimento fiscal== (art. 3º, VIII), e pedir prorrogação de intimação é ==dentro do prazo inicial== (art. 6º, § 3º). A autoridade não pode recusar protocolo.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 15.576/20: Código de Boas Práticas Tributárias (arts. 1º a 6º)]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5928, 5962, 5992, 6005`
+
 ### 29/11
 
 > [!question]- 29/11/2026 · P2 - Legislação Tributária Estadual (RS) · isenção e crédito outorgado não entram no rol unilateral do art. 10 (análise enxuta do lote SM4 da /simulado)

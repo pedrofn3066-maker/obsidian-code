@@ -8,6 +8,35 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 30/11
+
+> [!question]- 30/11/2026 · P2 - Reforma Tributária · Ressarcimento de créditos e PAF do IBS exigem lei complementar nacional (análise enxuta do lote P3 da /slot S5)
+> **Explicação do Tutor:**
+> No IBS não existe PAF nem prazo de ressarcimento estadual: ambos são ==reserva de lei complementar nacional== (art. 156-A, § 5º, III e VII). A única peça que cada Estado/Município aprova em casa é a ==alíquota própria por lei específica== (art. 156-A, § 1º, V), evitando 27+ legislações processuais diferentes.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Matéria no IBS | Instrumento exigido | Base |
+> > | --- | --- | --- |
+> > | Forma e prazo de ressarcimento de créditos acumulados | Lei complementar nacional | Art. 156-A, § 5º, III, CF |
+> > | Processo administrativo fiscal (PAF) do imposto | Lei complementar nacional | Art. 156-A, § 5º, VII, CF |
+> > | Fixação da alíquota própria de Estado, DF ou Município | Lei específica do respectivo ente | Art. 156-A, § 1º, V, CF |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Art. 156-A, § 5º: reservas de lei complementar]] — MATERIAS/P2 - Reforma Tributária.md:149, 216, 220, 242, 256
+
+> [!question]- 30/11/2026 · P2 - Reforma Tributária · 2027–2028: IBS divide 0,1% em 0,05% estadual + 0,05% municipal e CBS cai 0,1 p.p. (análise enxuta do lote P4 da /slot S5)
+> **Explicação do Tutor:**
+> Pense no teste de ==0,1%== do IBS entre 2026 e 2028: em 2026 ele é só ==0,1% estadual==; em ==2027 e 2028== ele se divide em ==0,05% estadual + 0,05% municipal== (continua somando `0,1%`), e a ==CBS== cheia de 2027 sofre ==redução de 0,1 ponto percentual== para manter a carga neutra.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Período | IBS Estadual | IBS Municipal | CBS | Base |
+> > | --- | --- | --- | --- | --- |
+> > | 2026 | 0,1% | 0% | 0,9% | Art. 125 ADCT |
+> > | 2027 e 2028 | 0,05% | 0,05% | Alíquota reduzida em 0,1 p.p. | Art. 127 ADCT |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)]] — MATERIAS/P2 - Reforma Tributária.md:2170, 2229
+
 ### 29/11
 
 > [!question]- 29/11/2026 · P2 - Reforma Tributária · 30 × 60 dias: o que separa é o programa de conformidade; o art. 40 vale para os dois (análise enxuta do lote R3 da /revisao)

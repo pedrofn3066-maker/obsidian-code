@@ -115,7 +115,7 @@ status: 🟡 ICMS (Lei 8.820 e RICMS, 2026) e ITCD (Lei 8.821, 2024, e Decreto 3
 >
 > c) propriedade de veículos automotores;
 >
-> II - adicional de até cinco por cento do que for pago à União por pessoas físicas ou jurídicas domiciliadas no território do Estado, a título do imposto previsto no art. 153, III, da Constituição Federal, incidente sobre lucros, ganhos e rendimentos de capital.
+> II - adicional de <mark style="background:rgba(255,0,0,0.25)">até cinco por cento do que for pago à União</mark> por pessoas físicas ou jurídicas domiciliadas no território do Estado, a título do imposto previsto no art. 153, III, da Constituição Federal, incidente sobre lucros, ganhos e rendimentos de capital.
 >
 > § 1º Relativamente ao imposto de que trata o inciso I, alínea a é competente o Estado para exigir o tributo sobre os bens imóveis e respectivos direitos quando situados em seu território, e sobre os bens móveis, títulos e créditos quando neste Estado se processar o inventário ou arrolamento, ou nele o doador tiver domicílio.
 >
@@ -224,7 +224,7 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 >
 > […]
 >
-> XXIV - apreciar convênios e acordos em que o Estado seja parte, no prazo de trinta dias, <mark style="background:rgba(255,0,0,0.25)">salvo se outro prazo for fixado por lei</mark>;
+> XXIV - apreciar convênios e acordos em que o Estado seja parte, <mark style="background:rgba(255,0,0,0.25)">no prazo de trinta dias</mark>, <mark style="background:rgba(255,0,0,0.25)">salvo se outro prazo for fixado por lei</mark>;
 >
 > Art. 62 Nos projetos de sua iniciativa o Governador poderá solicitar à Assembléia Legislativa que os aprecie em regime de urgência.
 >
@@ -5989,7 +5989,7 @@ A regra geral do art. 12 I é a **saída** da mercadoria; para a ST (p/ frente o
 >
 > § 2º - Ressalvadas as hipóteses de sigilo previstas na legislação própria, as obrigações previstas neste artigo são aplicáveis às pessoas físicas e jurídicas relacionadas no § 1º do art. 1º desta Lei.
 >
-> § 3º - Nas hipóteses previstas na legislação e, em caso de dificuldades na observação de prazos e de outras exigências relacionadas ao cumprimento de intimações, o contribuinte deverá informar a situação e formalizar pedido de prorrogação dentro do prazo inicialmente estabelecido, acompanhado da justificativa correspondente para fins de análise da autoridade fiscal.
+> § 3º - Nas hipóteses previstas na legislação e, em caso de dificuldades na observação de prazos e de outras exigências relacionadas ao cumprimento de intimações, o contribuinte deverá informar a situação e formalizar pedido de prorrogação <mark style="background:rgba(255,0,0,0.25)">dentro do prazo inicialmente estabelecido</mark>, acompanhado da justificativa correspondente para fins de análise da autoridade fiscal.
 
 > [!tip]- Lupa: direito, vedação e obrigação (arts. 3º, 5º e 6º)
 > **A ideia:** o Código tem três listas, cada uma com um sujeito: o contribuinte *tem direitos* (art. 3º), a autoridade fiscal *não pode* certas condutas (art. 5º) e o contribuinte *deve* certas condutas (art. 6º). A banca pega um item de uma lista e o atribui à outra.
@@ -6182,7 +6182,7 @@ A regra geral do art. 12 I é a **saída** da mercadoria; para a ST (p/ frente o
 - <mark>Diretrizes</mark> (art. 20, p. 8): programa da Receita Estadual para incentivar a conformidade fiscal, facilitar o cumprimento das obrigações, reduzir custos de conformidade, aperfeiçoar a comunicação com os contribuintes e **simplificar a legislação**. O contribuinte pode ser convidado a participar de projetos com instituições de ensino ou centros de pesquisa (art. 21); as parcerias são publicadas no Diário Oficial e no portal da transparência (§ 2º).
 - <mark>Classificação</mark> (art. 22, p. 8-9): os contribuintes do **ICMS** são classificados **de ofício** em **A, B, C, D e NC** (Não Classificado), pelo cumprimento das obrigações principais (I) e acessórias (II). Ordem decrescente de conformidade, considerados **todos os estabelecimentos**, por pontuação: **A** é a maior e **D** a menor (§ 1º). **NC** é **transitório**: implantação gradual do sistema, início das atividades, fornecedor estabelecido no exterior e demais casos do regulamento (§ 2º).
 - <mark>Critérios</mark> (art. 22, §§ 3º a 6º, p. 9): séries temporais, isoladas ou combinadas; também podem pesar o impacto e as penalidades aplicadas, a contumácia de atraso e a sujeição a regime especial de fiscalização, o porte e o segmento, a execução de atividades sustentáveis que preservem o meio ambiente, e o perfil dos **fornecedores** do contribuinte, que a Receita pode considerar na pontuação; a classificação é a aplicação combinada dos critérios, conforme o regulamento.
-- <mark>Ciência e correção</mark> (art. 23, p. 9): a classificação e a pontuação discriminada são disponibilizadas no **Domicílio Tributário Eletrônico**. O contribuinte pode requerer, em até **10 dias** da disponibilização, justificadamente, a correção de <mark style="background:rgba(255,0,0,0.25)">**erro material**</mark> (§ 1º). A classificação final fica disponível para **consulta pública** no site da Receita (§ 2º). Convênios com outras UFs permitem compartilhar informações sobre fornecedores (art. 24).
+- <mark>Ciência e correção</mark> (art. 23, p. 9): a classificação e a pontuação discriminada são disponibilizadas no **Domicílio Tributário Eletrônico**. O contribuinte pode requerer, em até **<mark style="background:rgba(255,0,0,0.25)">10 dias</mark>** da disponibilização, justificadamente, a correção de <mark style="background:rgba(255,0,0,0.25)">**erro material**</mark> (§ 1º). A classificação final fica disponível para **consulta pública** no site da Receita (§ 2º). Convênios com outras UFs permitem compartilhar informações sobre fornecedores (art. 24).
 - <mark>Simples, gradualidade e regulamento</mark> (arts. 25 a 27, p. 9): o regulamento pode fixar parâmetros e formas de apuração diferenciados para os optantes do **Simples Nacional**; a classificação pode ser implantada **gradualmente**, por regime de tributação, porte, atividade e outros fatores; e as alterações do regulamento sobre os critérios só entram em vigor **6 meses depois** da publicação.
 - <mark>Contrapartidas</mark> (arts. 28 a 30, p. 10): conforme a classificação, o contribuinte tem direito às contrapartidas definidas em regulamento; elas podem ser **graduadas pelo tempo de permanência** na categoria e **reduzidas ou suspensas** pela Receita conforme o impacto da divergência.
 - ⚠️ <mark>Finalidade e transparência</mark> (arts. 31 e 32, p. 10): a conformidade e a classificação aplicam-se **<mark style="background:rgba(255,0,0,0.25)">exclusivamente</mark>** para a concessão das contrapartidas previstas em regulamento. A Receita publica **anualmente** os resultados e benefícios do Programa em relação a custos e desempenho.
@@ -10707,7 +10707,7 @@ As alterações cadastrais posteriores ao registro inicial **não** são registr
 >
 > § 2º - Quando a concessão/autorização referente aos itens 1, 2 e 5 do Título VII da Tabela de Incidência for expedida após o primeiro mês, a taxa será cobrada proporcionalmente ao <mark style="background:rgba(255,0,0,0.25)">número de meses não decorridos</mark> no respectivo ano. (Redação Lei 13.935/12)
 >
-> Art. 5º - Os alvarás mensais, previsto na Tabela de Incidência, serão renovados até o dia cinco (5) do mês a que se referirem.
+> Art. 5º - Os alvarás mensais, previsto na Tabela de Incidência, serão renovados <mark style="background:rgba(255,0,0,0.25)">até o dia cinco (5) do mês a que se referirem</mark>.
 >
 > Art. 6º - O pagamento da taxa prevista nesta lei será efetuado sempre antes da prática de atividade especial dirigida ao contribuinte. (Redação Lei 10.606/95)
 >

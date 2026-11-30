@@ -29,6 +29,22 @@ tags:
 > * **Matéria:** [[Claude - P2 - CASP|P2 - CASP]]
 >   * **Assunto:** saldo da dotação = dotação atualizada menos empenhadas; refinanciamento separado na LOA (lote R3 da /revisao).
 >   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** Assembleia aprecia convênios em 30 dias salvo outro prazo legal, sem sanção (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** alvarás mensais são renovados até o dia 5 do mês (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** 10 dias da disponibilização no DTE apenas para correção de erro material (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** adicional de até 5% do IR pago à União sobre lucros, ganhos e rendimentos de capital (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** corrigir informações só antes de procedimento fiscal; prorrogação pedida dentro do prazo inicial (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
+>   * **Assunto:** Ressarcimento de créditos e PAF do IBS exigem lei complementar nacional (lote P3 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
+>   * **Assunto:** 2027–2028: IBS divide 0,1% em 0,05% estadual + 0,05% municipal e CBS cai 0,1 p.p. (lote P4 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
 
 > [!calendar]- 📅 29/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Direito Financeiro|P1 - Direito Financeiro]]

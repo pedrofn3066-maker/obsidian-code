@@ -239,7 +239,7 @@ O IBS é informado pelo <mark style="background:#fff88f">princípio da neutralid
 >
 > b) o recolhimento do imposto ocorra na liquidação financeira da operação;
 >
-> III - a forma e o prazo para ressarcimento de créditos acumulados pelo contribuinte;
+> III - <mark style="background:rgba(255,0,0,0.25)">a forma e o prazo para ressarcimento de créditos acumulados</mark> pelo contribuinte;
 >
 > IV - os critérios para a definição do destino da operação, que poderá ser, inclusive, o local da entrega, da disponibilização ou da localização do bem, o da prestação ou da disponibilização do serviço ou o do domicílio ou da localização do adquirente ou destinatário do bem ou serviço, admitidas diferenciações em razão das características da operação;
 >
@@ -2226,7 +2226,7 @@ São desvinculados de órgão, fundo ou despesa, <mark style="background:#fff88f
 >
 > a) terá suas alíquotas reduzidas a zero, exceto em relação aos produtos que tenham industrialização incentivada na Zona Franca de Manaus, conforme critérios estabelecidos em lei complementar; e b) <mark style="background:#fff88f">não incidirá de forma cumulativa com o Imposto Seletivo</mark>.
 >
-> Art. 127. Em 2027 e 2028, o IBS será cobrado à alíquota estadual de 0,05% e à alíquota municipal de 0,05%. Parágrafo único. No período referido no caput, a alíquota da CBS será reduzida em 0,1 ponto percentual.
+> Art. 127. Em 2027 e 2028, o IBS será cobrado à <mark style="background:rgba(255,0,0,0.25)">alíquota estadual de 0,05% e à alíquota municipal de 0,05%</mark>. Parágrafo único. No período referido no caput, a alíquota da CBS será <mark style="background:rgba(255,0,0,0.25)">reduzida em 0,1 ponto percentual</mark>.
 >
 > Art. 128. De 2029 a 2032, as alíquotas do ICMS e ISS, serão fixadas nas seguintes proporções das alíquotas fixadas nas respectivas legislações: - 9/10 em 2029; - 8/10 em 2030; - 7/10 em 2031; - 6/10 em 2032.
 >

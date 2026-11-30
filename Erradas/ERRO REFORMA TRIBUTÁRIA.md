@@ -46,6 +46,81 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 30/11
+
+> [!calendar]- 📅 30/11/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 30/11 20:23 · Reforma Tributária · Treino de EC nº 132/2023 (IBS) pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — Ressarcimento de créditos e PAF do IBS exigem lei complementar nacional
+> > Um Estado pretende disciplinar, por lei ordinária estadual própria, o prazo de ressarcimento de créditos acumulados do IBS e o processo administrativo fiscal aplicável ao imposto em seu território, mantendo por lei específica apenas a fixação de sua alíquota. À luz do art. 156-A da CF, essa iniciativa estadual é
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">integralmente válida, pois a autonomia federativa assegura a cada Estado legislar sobre processo administrativo e ressarcimento do IBS.</mark>
+> > (B) válida quanto ao processo administrativo fiscal estadual, cabendo à lei complementar nacional apenas a definição das alíquotas próprias.
+> > (C) <mark style="background:#affad1">inválida quanto ao ressarcimento e ao processo administrativo fiscal, matérias reservadas à lei complementar nacional, cabendo ao ente fixar sua alíquota própria por lei específica.</mark>
+> > (D) válida apenas se o Comitê Gestor do IBS homologar a lei ordinária estadual antes da publicação.
+> > (E) integralmente inválida, inclusive quanto à alíquota própria estadual, que só pode ser fixada por resolução do Senado Federal.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > No IBS, ==a legislação é nacional por lei complementar==: a <span class="g-comp">forma e o prazo de ressarcimento de créditos acumulados</span> e o <span class="g-comp">processo administrativo fiscal (PAF)</span> são reservas expressas de lei complementar federal (art. 156-A, § 5º, III e VII, CF).
+> > > Ao ente federativo (Estado, DF ou Município) compete apenas fixar sua ==alíquota própria por lei específica== (art. 156-A, § 1º, V, CF).
+> > > A (A) erra porque a autonomia federativa no IBS se exerce na definição da alíquota própria, não podendo lei estadual fragmentar ressarcimento ou PAF.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Matéria no IBS | Instrumento exigido | Base |
+> > > | --- | --- | --- |
+> > > | Forma e prazo de ressarcimento de créditos acumulados | Lei complementar nacional | Art. 156-A, § 5º, III, CF |
+> > > | Processo administrativo fiscal (PAF) do imposto | Lei complementar nacional | Art. 156-A, § 5º, VII, CF |
+> > > | Fixação da alíquota própria de Estado, DF ou Município | Lei específica do respectivo ente | Art. 156-A, § 1º, V, CF |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O PAF no ICMS/ISS era estadual/municipal; no IBS foi unificado na LC nacional (o PAF já tinha marcação vermelha anterior na nota).
+> >
+> > > [!tip] 💡 Macete
+> > > Ente federado só mexe na ==alíquota própria== (lei específica); todo o resto do motor do IBS (crédito, PAF, acessórias, compensação) vem da ==LC nacional==.
+> >
+> > > [!quote]- 📜 Texto literal — art. 156-A, § 1º, V e § 5º, III e VII, CF
+> > > § 1º (...) V - cada ente federativo fixará sua alíquota própria por lei específica;
+> > > § 5º Lei complementar disporá sobre: (...) III - a forma e o prazo para ressarcimento de créditos acumulados pelo contribuinte; (...) VII - o processo administrativo fiscal do imposto;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Art. 156-A, § 5º: reservas de lei complementar]]
+> > > **Fonte:** MATERIAS/P2 - Reforma Tributária.md:149, 216, 220, 242, 256
+>
+> > [!question]- 30/11 20:38 · Reforma Tributária · Treino de ADCT — transição do IBS e da CBS (arts. 124 a 129) pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — 2027–2028: IBS divide 0,1% em 0,05% estadual + 0,05% municipal e CBS cai 0,1 p.p.
+> > Comparando as alíquotas da fase inicial do período de transição entre 2026 e 2027–2028 no ADCT (arts. 125 e 127), assinale a alternativa correta.
+> >
+> > (A) Em 2027 e 2028, o IBS permanece integralmente estadual em 0,1%, sem parcela municipal, e a CBS mantém a alíquota de 0,9%.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Em 2027 e 2028, o IBS passa a 0,5% estadual e 0,5% municipal, mantendo-se inalterada a alíquota da CBS.</mark>
+> > (C) Em 2027 e 2028, o IBS passa a ser cobrado à alíquota estadual de 0,1% e municipal de 0,1%, sem redução da alíquota da CBS.
+> > (D) Apenas em 2029 passa a existir parcela municipal de IBS, permanecendo zero a alíquota dos Municípios em 2027 e 2028.
+> > (E) <mark style="background:#affad1">Em 2027 e 2028, o IBS é cobrado à alíquota estadual de 0,05% e municipal de 0,05%, e a alíquota da CBS é reduzida em 0,1 ponto percentual.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Em ==2027 e 2028==, o IBS mantém o total-teste de <span class="g-num">0,1%</span> repartido ao meio — <span class="g-num">0,05%</span> estadual e <span class="g-num">0,05%</span> municipal —, enquanto a alíquota da ==CBS== (que entra em definitivo em 2027) é <span class="g-num">reduzida em 0,1 ponto percentual</span> para compensar essa fatia do IBS (ADCT, art. 127).
+> > > A (B) erra duas vezes: infla o IBS para ==0,5% + 0,5%== (10 vezes maior que ==0,05% + 0,05%==) e ignora a redução de ==0,1 p.p.== na CBS.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Período | IBS Estadual | IBS Municipal | CBS | Base |
+> > > | --- | --- | --- | --- | --- |
+> > > | 2026 | 0,1% | 0% | 0,9% | Art. 125 ADCT |
+> > > | 2027 e 2028 | 0,05% | 0,05% | Alíquota reduzida em 0,1 p.p. | Art. 127 ADCT |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar `0,05%` (cinco centésimos, metade de `0,1%`) por `0,5%` (meio por cento) e esquecer que a CBS cai exatamente os `0,1 p.p.` do IBS-teste.
+> >
+> > > [!tip] 💡 Macete
+> > > Em ==2027–2028==, o `0,1%` de 2026 do IBS racha ao meio (`0,05%` Estado + `0,05%` Município) e a CBS desconta exatamente esse `0,1 p.p.`
+> >
+> > > [!quote]- 📜 Texto literal — art. 127, caput e parágrafo único, ADCT
+> > > Art. 127. Em 2027 e 2028, o IBS será cobrado à alíquota estadual de 0,05% e à alíquota municipal de 0,05%.
+> > > Parágrafo único. No período referido no caput, a alíquota da CBS será reduzida em 0,1 ponto percentual.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)]]
+> > > **Fonte:** MATERIAS/P2 - Reforma Tributária.md:2170, 2229
+
 ### 29/11
 
 > [!calendar]- 📅 29/11/2026 (1 dúvida · clique para expandir)

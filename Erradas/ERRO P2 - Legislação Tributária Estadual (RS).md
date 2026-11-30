@@ -45,6 +45,133 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 30/11
+
+> [!calendar]- 📅 30/11/2026 (5 dúvidas · clique para expandir)
+> > [!question]- 30/11 19:47 · Legislação Tributária Estadual (RS) · Treino de Constituição do Estado do RS — convênios pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — Assembleia aprecia convênios em 30 dias salvo outro prazo legal, sem sanção
+> > O Estado do Rio Grande do Sul celebra um convênio tributário e o submete à apreciação da Assembleia Legislativa. À luz da Constituição Estadual, assinale a alternativa **correta**.
+> >
+> > (A) <mark style="background:#affad1">A apreciação é de competência exclusiva da Assembleia, sem sanção do Governador, no prazo de 30 dias, salvo se outro prazo for fixado por lei.</mark>
+> > (B) A apreciação depende de sanção do Governador e deve ocorrer no prazo improrrogável de 30 dias, não podendo lei ordinária fixar prazo diverso.
+> > (C) A competência exclusiva é do Tribunal de Contas do Estado, que dispõe de 15 dias para homologar o convênio celebrado.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">A Assembleia aprecia o convênio em 10 dias por força da Constituição Estadual, sem possibilidade de alteração desse prazo por lei.</mark>
+> > (E) A apreciação cabe à Assembleia em conjunto com o Governador, no prazo de 45 dias contados da publicação no Diário Oficial da União.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Na Constituição Estadual (art. 53, XXIV), cabe **exclusivamente à Assembleia** (sem sanção) apreciar convênios em <span class="g-prazo">30 dias</span>, ==salvo se outro prazo for fixado por lei==. **(D)** misturou o prazo constitucional (30 dias, alterável por lei) com o prazo de 10 dias da Lei 8.820/89 (art. 28) para publicar o Decreto Legislativo de convênios de ICMS.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência (errou em 28/11): confundir os 30 dias da CE-RS com os 10 dias do Decreto Legislativo da Lei 8.820/89.
+> >
+> > > [!quote]- 📜 Texto literal — CE-RS, art. 53, XXIV
+> > > Compete exclusivamente à Assembléia Legislativa, além de outras atribuições previstas nesta Constituição: (...) XXIV - apreciar convênios e acordos em que o Estado seja parte, no prazo de trinta dias, salvo se outro prazo for fixado por lei;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Constituição do Estado do RS: disposições gerais e impostos do Estado]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:210, 227, 245`
+>
+> > [!question]- 30/11 19:47 · Legislação Tributária Estadual (RS) · Treino de Taxas (Lei 8.109/85) — alvarás mensais pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — alvarás mensais são renovados até o dia 5 do mês
+> > Na Lei nº 8.109/1985 (Taxa de Serviços Diversos), os alvarás e registros anuais seguem prazos específicos de renovação, com exceções na tabela. Já quanto aos **alvarás mensais**, a renovação deve ocorrer
+> >
+> > (A) <mark style="background:#affad1">até o dia 5 do mês a que se referirem.</mark>
+> > (B) até o 5º dia útil do mês subsequente ao da emissão.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">até o dia 10 do mês a que se referirem, em parcela única.</mark>
+> > (D) até o último dia útil do mês anterior ao de vigência.
+> > (E) até o dia 31 de março, tal como a regra geral dos alvarás anuais.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Pelo art. 5º da Lei 8.109/85, os ==alvarás mensais== são renovados até o <span class="g-prazo">dia 5</span> do mês a que se referirem. **(C)** contaminou com o **dia 10**, que é prazo de **pagamento** das taxas dos Títulos IX, X e itens 10/11 do Título VI (art. 6º).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Ato (Lei 8.109/85) | Prazo |
+> > > | --- | --- |
+> > > | Alvarás mensais — renovação (art. 5º) | Até o **dia 5** do mês |
+> > > | Alvarás anuais — regra geral (art. 4º) | Até **31 de março** |
+> > > | Pagamento Títulos IX, X e VI-10/11 (art. 6º) | Até o **dia 10** |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar o dia 5 da renovação mensal (art. 5º) pelo dia 10 do pagamento mensal de títulos específicos (art. 6º).
+> >
+> > > [!quote]- 📜 Texto literal — Lei RS 8.109/1985, art. 5º
+> > > Art. 5º - Os alvarás mensais, previsto na Tabela de Incidência, serão renovados até o dia cinco (5) do mês a que se referirem.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.109/85: renovação, pagamento e mora (arts. 4º a 7º)]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:10678, 10710`
+>
+> > [!question]- 30/11 19:47 · Legislação Tributária Estadual (RS) · Treino de Programa Nos Conformes RS — correção no DTE pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — 10 dias da disponibilização no DTE apenas para correção de erro material
+> > No Programa Nos Conformes RS (Lei nº 15.576/2020), disponibilizadas a classificação e a pontuação discriminada no Domicílio Tributário Eletrônico (DTE), o contribuinte poderá requerer, justificadamente, a correção de
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">mérito da metodologia de pontuação, no prazo de 30 dias da publicação no Diário Oficial.</mark>
+> > (B) enquadramento na categoria NC por ausência de contrapartida, no prazo de 15 dias da ciência.
+> > (C) <mark style="background:#affad1">erro material, no prazo de até 10 dias contados da disponibilização no DTE.</mark>
+> > (D) qualquer penalidade já transitada em julgado, no prazo de 5 dias úteis da intimação.
+> > (E) critérios do regulamento aplicáveis ao seu setor econômico, no prazo de 6 meses da publicação.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > No Nos Conformes RS (art. 23, § 1º), disponibilizada a classificação no **DTE**, o contribuinte tem <span class="g-prazo">até 10 dias</span> para pedir, justificadamente, apenas a correção de ==erro material==. **(A)** erra no objeto (não cabe discutir o mérito da metodologia), no prazo (30 dias → 10 dias) e no marco (DOE → DTE).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar erro material em 10 dias no DTE por revisão de metodologia em 30 dias.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 15.576/20: Programa Nos Conformes RS (arts. 20 a 32)]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6185`
+>
+> > [!question]- 30/11 19:59 · Legislação Tributária Estadual (RS) · Treino de Constituição do Estado do RS — adicional do IR pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — adicional de até 5% do IR pago à União sobre lucros, ganhos e rendimentos de capital
+> > Uma pessoa jurídica domiciliada em Porto Alegre apura ganho de capital tributado pelo Imposto de Renda da União. No texto da Constituição do Estado do RS, o adicional estadual previsto sobre esse imposto pode incidir em até
+> >
+> > (A) 2% sobre o lucro líquido contábil antes do Imposto de Renda federal.
+> > (B) 5% sobre a base de cálculo integral do Imposto de Renda, inclusive rendimentos do trabalho assalariado.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">10% do valor pago à União sobre quaisquer rendimentos de pessoas físicas ou jurídicas domiciliadas no País.</mark>
+> > (D) <mark style="background:#affad1">5% do que for pago à União a título de Imposto de Renda incidente sobre lucros, ganhos e rendimentos de capital.</mark>
+> > (E) 5% sobre o faturamento bruto mensal de pessoas jurídicas industriais e comerciais domiciliadas no Estado.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Pelo art. 145, II, da CE-RS, o adicional estadual é de <span class="g-num">até 5%</span> do que for pago à União a título de IR sobre ==lucros, ganhos e rendimentos de capital== por domiciliados no **Estado**. **(C)** trocou a alíquota (`5% → 10%`), ampliou para quaisquer rendimentos e trocou o território (`Estado → País`).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência (errou em 28/11): errar o teto de 5% e o recorte restrito a lucros, ganhos e rendimentos de capital de domiciliados no RS.
+> >
+> > > [!quote]- 📜 Texto literal — CE-RS, art. 145, II
+> > > Art. 145 Compete ao Estado instituir: (...) II - adicional de até cinco por cento do que for pago à União por pessoas físicas ou jurídicas domiciliadas no território do Estado, a título do imposto previsto no art. 153, III, da Constituição Federal, incidente sobre lucros, ganhos e rendimentos de capital.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Constituição do Estado do RS: disposições gerais e impostos do Estado]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:97, 118`
+>
+> > [!question]- 30/11 19:59 · Legislação Tributária Estadual (RS) · Treino de Código de Boas Práticas Tributárias — direitos e prazos pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — corrigir informações só antes de procedimento fiscal; prorrogação pedida dentro do prazo inicial
+> > À luz dos direitos do contribuinte, vedações à autoridade fiscal e obrigações previstos no Código de Boas Práticas Tributárias (Lei nº 15.576/2020), assinale a alternativa **correta**.
+> >
+> > (A) O contribuinte pode corrigir as informações entregues à Receita Estadual mesmo depois de iniciado o procedimento fiscal, bastando requerimento simples.
+> > (B) A autoridade fiscal pode recusar o recebimento de petições e requerimentos para protocolo nas unidades operacionais se entender faltar documento.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">Em caso de dificuldade no cumprimento de intimações, o contribuinte pode formalizar pedido de prorrogação até 15 dias após vencido o prazo inicial.</mark>
+> > (D) <mark style="background:#affad1">O contribuinte tem a faculdade de corrigir informações entregues à Receita Estadual apenas antes de iniciado o procedimento fiscal e devidamente autorizado, sendo vedado à autoridade recusar receber petições para protocolo.</mark>
+> > (E) O Código aplica-se apenas ao empresário titular do estabelecimento, não alcançando advogados nem contadores que representem o sujeito passivo.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > No Código de Boas Práticas (art. 6º, § 3º), em dificuldade de cumprir intimação, o pedido de prorrogação deve ser formalizado <span class="g-prazo">dentro do prazo inicialmente estabelecido</span>, e nunca após o vencimento como afirmou a **(C)**. O gabarito **(D)** junta o direito de corrigir informações ==antes de iniciado procedimento fiscal== (art. 3º, VIII) com a vedação à autoridade de ==recusar receber petições para protocolo== (art. 5º, IV).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar o pedido de prorrogação dentro do prazo inicial por um prazo inventado após o vencimento (15 dias).
+> >
+> > > [!quote]- 📜 Texto literal — Lei RS 15.576/2020, arts. 3º, VIII, 5º, IV e 6º, § 3º
+> > > Art. 3º, VIII - a faculdade de corrigir as informações entregues à Receita Estadual (...), desde que antes de iniciado procedimento fiscal e devidamente autorizado (...); Art. 5º, IV - [É vedado à autoridade fiscal] recusar receber petições, requerimentos ou comunicações apresentados para protocolo (...); Art. 6º, § 3º - (...) o contribuinte deverá informar a situação e formalizar pedido de prorrogação dentro do prazo inicialmente estabelecido, acompanhado da justificativa correspondente (...).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 15.576/20: Código de Boas Práticas Tributárias (arts. 1º a 6º)]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5928, 5962, 5992, 6005`
+
 ### 29/11
 
 > [!calendar]- 📅 29/11/2026 (3 dúvidas · clique para expandir)
