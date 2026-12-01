@@ -4,7 +4,7 @@ tipo: painel
 
 # Lacunas
 
-Onde estão as lacunas por bloco do QuestFlow (REGULAR FISCAL 4.0, banca FCC): o que você errou ou acertou com dúvida, dividido pelo total do bloco. Lê os contadores (`acertos_seguros`, `acertos_duvida`, `erros_desconhecimento`, `erros_desatencao`) das notas de `Questoes/Diario` (ver [[Questoes/LEIA-ME|LEIA-ME]]). Nota sem nenhum contador maior que zero fica de fora, para caderno antigo não aparecer com lacuna 0%. **Não edite os números à mão:** se algo parecer errado, confira o frontmatter da nota de origem.
+Onde estão as lacunas por bloco do QuestFlow (REGULAR FISCAL 4.0, banca FCC): o que você errou ou acertou com dúvida, dividido pelo total do bloco. Lê os contadores (`acertos_seguros`, `acertos_duvida`, `erros_desconhecimento`, `erros_desatencao`, `erros_confianca`) das notas de `Questoes/Diario` (ver [[Questoes/LEIA-ME|LEIA-ME]]). Nota sem nenhum contador maior que zero fica de fora, para caderno antigo não aparecer com lacuna 0%. **Não edite os números à mão:** se algo parecer errado, confira o frontmatter da nota de origem.
 
 A disciplina do QuestFlow de cada nota sai do `materia` (tabela de equivalência em [[#Dados do QuestFlow]]). Só `Contabilidade Avançada e de Custos` é ambígua (disciplinas 136 e 192): nela, preencha `disciplina_qf` na nota. Para limitar o painel a algumas disciplinas, troque `"ativas": "todas"` por uma lista de nomes. O `PY/plano-dia.py` lê o mesmo bloco de dados para mostrar até 3 linhas no [[Plano do dia]]: mantenha-o como JSON válido.
 
@@ -40,7 +40,7 @@ const disciplina = (p) => {
   const c = porMateria[p.materia] || [];
   return c.length === 1 ? c[0] : c.length > 1 ? "?" : null;
 };
-const conta = (p) => [num(p.acertos_seguros), num(p.acertos_duvida), num(p.erros_desconhecimento), num(p.erros_desatencao)];
+const conta = (p) => [num(p.acertos_seguros), num(p.acertos_duvida), num(p.erros_desconhecimento), num(p.erros_desatencao), num(p.erros_confianca)];
 
 const notas = dv.pages('"Questoes/Diario"').array().map((p) => ({ p, d: disciplina(p) })).filter((x) => x.d);
 const ambiguas = notas.filter((x) => x.d === "?" && (x.p.bloco_qf || conta(x.p).some((v) => v > 0))).map((x) => x.p.file.link);
@@ -53,9 +53,9 @@ const agg = {};
 for (const { p, d } of comContador) {
   const b = romano(p.bloco_qf) || "(sem bloco_qf)";
   const k = d.nome + "|" + b;
-  agg[k] ??= { d, b, pri: p.prioridade_qf, total: 0, seg: 0, dub: 0, desc: 0, desat: 0, notas: [], aviso: [] };
+  agg[k] ??= { d, b, pri: p.prioridade_qf, total: 0, seg: 0, dub: 0, desc: 0, desat: 0, conf: 0, notas: [], aviso: [] };
   const a = agg[k], c = conta(p);
-  a.total += num(p.total); a.seg += c[0]; a.dub += c[1]; a.desc += c[2]; a.desat += c[3];
+  a.total += num(p.total); a.seg += c[0]; a.dub += c[1]; a.desc += c[2]; a.desat += c[3]; a.conf += c[4];
   a.notas.push(p.file.link);
   if (c.reduce((x, y) => x + y, 0) !== num(p.total)) a.aviso.push(p.file.link);
   if (!a.pri && p.prioridade_qf) a.pri = p.prioridade_qf;
@@ -63,13 +63,13 @@ for (const { p, d } of comContador) {
 const linhas = Object.values(agg).map((a) => {
   const r = a.d.blocos.find((x) => x[0].toUpperCase() === a.b);
   const pri = semAcento(a.pri || (r ? r[2] : "")) || "—";
-  return { a, r, pri, taxa: a.total ? (a.desc + a.desat + a.dub) / a.total : 0 };
+  return { a, r, pri, taxa: a.total ? (a.desc + a.desat + a.conf + a.dub) / a.total : 0 };
 }).sort((x, y) => y.taxa - x.taxa || (ORDEM_PRI[x.pri] ?? 9) - (ORDEM_PRI[y.pri] ?? 9));
 if (!linhas.length) {
   dv.paragraph("Ainda sem nota com contadores do QuestFlow. Assim que o primeiro bloco for registrado, ele aparece aqui.");
 } else {
-  dv.table(["Disciplina", "Bloco", "Tema", "Prioridade", "Questões", "Lacuna", "Desconh.", "Desat.", "Dúvida", "Notas"],
-    linhas.map(({ a, r, pri, taxa }) => [a.d.nome, a.b, r ? r[1] : "—", pri, a.total, selo(taxa), a.desc, a.desat, a.dub, a.notas]));
+  dv.table(["Disciplina", "Bloco", "Tema", "Prioridade", "Questões", "Lacuna", "Desconh.", "Desat.", "Confiança", "Dúvida", "Notas"],
+    linhas.map(({ a, r, pri, taxa }) => [a.d.nome, a.b, r ? r[1] : "—", pri, a.total, selo(taxa), a.desc, a.desat, a.conf, a.dub, a.notas]));
   const avisos = linhas.flatMap(({ a }) => a.aviso);
   if (avisos.length) dv.paragraph("⚠️ Contadores que não somam o `total`: " + avisos.join(", ") + ". Corrija a nota, não o painel.");
 }
@@ -90,15 +90,15 @@ else dv.paragraph("Todos os blocos ALTA já têm pelo menos uma nota.");
 dv.header(2, "③ Soma por classe");
 const porD = {};
 for (const { p, d } of comContador) {
-  porD[d.nome] ??= [0, 0, 0, 0];
+  porD[d.nome] ??= [0, 0, 0, 0, 0];
   conta(p).forEach((v, i) => (porD[d.nome][i] += v));
 }
-const tot = Object.values(porD).reduce((s, c) => s.map((v, i) => v + c[i]), [0, 0, 0, 0]);
+const tot = Object.values(porD).reduce((s, c) => s.map((v, i) => v + c[i]), [0, 0, 0, 0, 0]);
 const linhaClasse = (nome, c) => {
-  const n = c.reduce((x, y) => x + y, 0), erros = c[2] + c[3];
-  return [nome, c[2], c[3], c[1], c[0], n, erros ? pct(c[2] / erros) : "—"];
+  const n = c.reduce((x, y) => x + y, 0), erros = c[2] + c[3] + c[4];
+  return [nome, c[2], c[3], c[4], c[1], c[0], n, erros ? pct((c[2] + c[4]) / erros) : "—"];
 };
-dv.table(["Disciplina", "Desconhecimento", "Desatenção", "Acerto c/ dúvida", "Acerto seguro", "Questões", "Erro por teoria"],
+dv.table(["Disciplina", "Desconhecimento", "Desatenção", "Confiança", "Acerto c/ dúvida", "Acerto seguro", "Questões", "Erro por teoria"],
   [...Object.entries(porD).sort().map(([k, c]) => linhaClasse(k, c)), linhaClasse("**Total**", tot)]);
 ```
 

@@ -33,13 +33,14 @@ espaço para o valor, com o tipo certo (número, data, lista):
 | `acertos_duvida` | acertos no chute ou com dúvida (contam como lacuna) |
 | `erros_desconhecimento` | erros por não saber a regra (falta de teoria) |
 | `erros_desatencao` | erros sabendo a regra (leitura, troca de palavra) |
+| `erros_confianca` | erros achando que sabia (marca `!`): ilusão de saber, o mais perigoso |
 
 Abaixo do frontmatter fica a seção **Erros a revisar**, para anotar em texto livre
 a regra ou pegadinha que causou o erro.
 
 **Contadores do QuestFlow** (desde 01/12/2026, opcionais): `acertos_seguros` +
-`acertos_duvida` = `acertos`; `erros_desconhecimento` + `erros_desatencao` =
-`total` − `acertos`. Erro por exceção (`erro_tipo: excecao`) conta em
+`acertos_duvida` = `acertos`; `erros_desconhecimento` + `erros_desatencao` +
+`erros_confianca` = `total` − `acertos`. Erro por exceção (`erro_tipo: excecao`) conta em
 `erros_desconhecimento`. `erro_tipo` continua sendo a causa dominante. Notas antigas
 não têm esses campos e ficam como estão: o painel [[Lacunas]] só usa a nota que
 tem pelo menos um contador maior que zero (campo ausente = 0). A tabela das 20
@@ -56,6 +57,22 @@ no chat só as exceções: `Q3 ?, Q7 d, Q12 !` (`?` dúvida, `d` distração, `!
 achando que sabia), com a regra se quiser. Errada sem marca conta como
 desconhecimento; certa sem marca, como acerto seguro. O favorito não baixa a
 anotação do TEC: não adianta marcar lá.
+
+Quem grava é o script (nunca à mão):
+`python3 PY/qf-diario.py <tec-caderno-*.json> "Q3 ?, Q7 d, Q12 !" --slot S3`
+mostra a nota; repita com `--gravar`. Disciplina e bloco saem do nome do caderno
+(`<MATÉRIA> - Bloco <romano> - FCC (Fiscal 4.0) VINTEUM`); `--materia` só quando a
+disciplina cobre duas matérias (136 e 189, por exemplo). A nota leva `tec: <idCaderno>`:
+rodar de novo atualiza os números em vez de duplicar, e a nota do `/importar-tec` do
+mesmo dia e matéria recebe os campos do QuestFlow se o total bater (se não bater, o
+script para). `PY/qf-marcas.py` só mostra os contadores, sem gravar.
+
+**Decisões do QuestFlow (01/12/2026):** errada com `!` vai para `erros_confianca`
+(conta como lacuna e como falta de teoria no painel); certa com `!` é acerto seguro;
+certa com `?` é acerto com dúvida; errada com `?` é desconhecimento (a nota cita o
+chute); `d` em certa é ignorado. Os contadores são preenchidos só pelo script, a
+partir das exceções do chat. No Plano do dia, o caderno do QuestFlow do slot
+**substitui** o tempo de *Fazer questões* (Tarefa 4, ainda não feita).
 
 ## Instalação
 

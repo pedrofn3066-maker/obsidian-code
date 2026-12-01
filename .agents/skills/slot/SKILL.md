@@ -29,6 +29,7 @@ Tabela curta: ação, tópico `→` heading, faixa `⏱`, quantas questões da b
 - Item já ✓ sai da lista.
 - **Ler** (heading sem texto) fica fora: diga em uma linha que é leitura de material (`/absorver-pdf`), não questão.
 - *Simulado* e *Fechar o ciclo* não são da `/slot`: diga e ofereça outro slot.
+- **Caderno do slot** (bloco do QuestFlow, desde 01/12/2026) se resolve no **TEC**, não na bateria: fica fora das cotas. Diga em uma linha o bloco, o link e o fecho: baixar com o 📚 e mandar no chat o JSON e só as exceções (`Q3 ?, Q7 d, Q12 !`), que vão para `python3 PY/qf-diario.py <json> "<exceções>" --slot <slot>` (prévia; `--gravar` depois do "sim"; regras em `Questoes/LEIA-ME.md`). Os itens de *Fazer questões* que o caderno substituiu não aparecem e não entram na bateria.
 - **Cotas:** as questões da bateria se dividem pelos itens na proporção da faixa `⏱`, no mínimo 2 por item. Não cabe tudo numa bateria: o que sobra vai para a próxima, na ordem do plano.
 
 **Concluído** quando todo item pendente do slot tem heading e cota (ou ficou para a bateria seguinte, dito na tabela).
@@ -44,6 +45,7 @@ Para cada item, monte o **território** (Passo 0 da `/aula`) a partir do heading
    - **Completar o slot** ("tem texto e nunca foi treinado"): uma questão iniciante lida da nota; conta para os headings novos da meta da semana.
    - **Onde parou:** o "Próxima sessão" da `Agenda.md` que o plano copia no item entra primeiro.
 2. **Bancos de questões reais** (provas FCC de `Questoes/Provas/` e cadernos de `Questoes/Cadernos/`). Entram **sempre**, não só para completar: pelo menos 1 em cada 3 questões da bateria vem daqui, e eles dão o intermediário e o avançado. Busque com `python3 PY/banco-questoes.py --buscar --heading "<heading do item>" --banca FCC --fiscal` e, para os pontos cobrados do território, `python3 PY/pontos-heading.py "<nota>" "<heading do item>"` (`… .md:<linha> Q<n> (gab: …)`). Leia a questão nessa linha e faça uma **questão leve** (Passo 2 da `/caderno`). Ordem: prova FCC fiscal → TEC FCC fiscal → outros TEC FCC; dentro de cada uma, pela prioridade da seção 4 de `_shared/busca-questoes.md` (ano, incidência FCC, ponto que ele **errou**), depois mais `vezes`, sem resposta, acertou. Questão ainda não coberta antes da já coberta; a mesma questão vista há menos de 30 dias não volta (seção 6). Gabarito `sem gabarito confiável`: sai da nota e da lei, lidas agora, ou a questão não entra.
+Questão do caderno VINTEUM que é o *Caderno do slot* de hoje (sem ✓) não entra na bateria como questão leve: ele vai encontrá-la no TEC.
 3. **Ainda falta** para chegar a 15: pegue itens pendentes de **outro slot do dia** (diga quais) e, por último, pontos dos cadernos da mesma matéria fora do território. Nunca invente questão sem linha lida para fechar número.
 
 **Mistura e nível:**

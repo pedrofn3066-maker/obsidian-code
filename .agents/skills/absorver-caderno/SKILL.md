@@ -18,6 +18,7 @@ Só FCC (regra 8 do `CLAUDE.md`): questão de outra banca também rende ponto. L
 - **Notas já gravadas:** `Questoes/Pontos/<nota>.md` e a nota do caderno de mesmo nome em `Questoes/Cadernos/` (pelo `pontos:` do frontmatter). Pule para o Passo 4 (serve na nuvem, onde não há Downloads).
 - JSON `parcial` ou com `avisos`: diga o que faltou antes de seguir.
 - A matéria vem do **nome do caderno**, como no Passo 1 do `/tec-erros`; sem casamento confiável, pergunte (`AskUserQuestion`), não crie nada.
+- **Bloco do QuestFlow resolvido no TEC** (`<MATÉRIA> - Bloco <romano> - FCC (Fiscal 4.0) VINTEUM`, desde 01/12/2026): o Diario é do `python3 PY/qf-diario.py <json> "<exceções>" --slot <slot>`, não desta skill. Se o Pedro mandou as exceções (`Q3 ?, Q7 d, Q12 !`), rode a prévia, mostre e grave com `--gravar` depois do "sim", antes do Passo 0b. Caderno já guardado sem resposta (os VINTEUM de 08/11): o Passo 0b regrava a nota com as respostas dele, e a nota de pontos que já existe só ganha as linhas novas (os erros dele), propostas no Passo 3.
 
 **Concluído** quando a fonte está lida pelo resumo e a matéria definida.
 
@@ -70,6 +71,6 @@ Desde 09/11/2026 o treino do caderno incorporado é da `/caderno` (`.agents/skil
 ## Regras
 
 - O JSON fica em `~/Downloads`. Texto do TEC entra no cofre **só** pela nota do caderno, gravada pelo `PY/tec-caderno-nota.py`; nunca em `MATERIAS/`, na nota de pontos ou no caderno de erros. O lastro do item continua sendo a nota da matéria e a lei, não o comentário do TEC.
-- Não escreve em `MATERIAS/` além do grifo vermelho do registro, nem em `Questoes/Diario/` pela mão (só o `aula-diario.py`). Nunca edita as notas do TEC (`/tec-erros`, `/importar-tec`).
+- Não escreve em `MATERIAS/` além do grifo vermelho do registro, nem em `Questoes/Diario/` pela mão (só o `aula-diario.py` e, para bloco do QuestFlow, o `qf-diario.py`). Nunca edita as notas do TEC (`/tec-erros`, `/importar-tec`).
 - Nunca invente artigo, número, prazo ou exceção. Sem linha lida, sem item.
 - Português do Brasil, direto. Nunca commita nem apaga arquivo.

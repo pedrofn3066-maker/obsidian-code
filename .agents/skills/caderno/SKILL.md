@@ -116,6 +116,8 @@ Cobertura completa de um bloco da Meta Guruja: proponha acrescentar o número da
 
 Quando o Pedro nomeia um caderno (Passo 0, item 3). `python3 PY/caderno-mapa.py "<nome>"` dá o mapa (questões por assunto, status, gabarito, heading, coberta), e `--pendentes` só as que faltam. As baterias seguem os Passos 2 e 3, com duas trocas: a fonte é só o caderno (erradas primeiro, depois o assunto com mais questões, sem resposta e acertou), e o **rodízio** é pelos assuntos (`##`) do caderno. Heading `?`: `python3 PY/achar-heading.py "<nota>" "<assunto>"`; sem heading achado, a questão fica `sem lastro no cofre`. Fecha como no Passo 4, com o `caderno-mapa.py` no lugar do `bloco-banco.py`.
 
+**Bloco do QuestFlow** (`<MATÉRIA> - Bloco <romano> - FCC (Fiscal 4.0) VINTEUM`, desde 01/12/2026): é o que o Plano do dia pode dar como *Caderno do slot*, e ali ele **mede** a lacuna no TEC. Se o bloco ainda não foi resolvido no TEC (sem nota no Diario com aquele `bloco_qf`), avise que a `/caderno` antes gasta as questões e recomende resolver no TEC primeiro (📚 + exceções → `PY/qf-diario.py`) e voltar aqui depois, nas erradas e nos `?`.
+
 ## Regras
 
 - Só registra, como a `/aula`: nunca edita `MATERIAS/` além do grifo vermelho de erro, nem as notas de `Questoes/Cadernos/`, `Questoes/Provas/` ou `Questoes/Diario/`.

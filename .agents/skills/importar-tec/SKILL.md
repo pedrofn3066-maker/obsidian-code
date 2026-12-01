@@ -15,7 +15,7 @@ Ele devolve, por disciplina: total e percentual, a árvore de **tópicos-folha**
 ## Antes de escrever qualquer nota
 
 1. **A data não está no arquivo.** O export não carrega data nenhuma. Se o Pedro não disser de que dia é, **pergunte** — não deduza pela data de modificação do arquivo nem pelo "hoje".
-2. **Confira se já existe nota pra essa data + matéria.** `ls "Questoes/Diario/<data>"*` — **ignore as notas que terminam em ` (aula).md`** (vêm da `/aula`, `origem: aula`, e não são caderno do TEC); se existir outra, pare e pergunte: pode ser reexport do mesmo caderno (duplicaria a contagem) ou uma segunda sessão do dia (aí é outro arquivo, com slot diferente).
+2. **Confira se já existe nota pra essa data + matéria.** `ls "Questoes/Diario/<data>"*` — **ignore as notas que terminam em ` (aula).md`** (vêm da `/aula`, `origem: aula`, e não são caderno do TEC); se existir outra, pare e pergunte: pode ser reexport do mesmo caderno (duplicaria a contagem) ou uma segunda sessão do dia (aí é outro arquivo, com slot diferente). Nota com `bloco_qf` é de bloco do QuestFlow, gravada pelo `PY/qf-diario.py`: o export do dia já traz essas questões, então tire o `total` e os `acertos` dela da nota nova (ou pergunte, se os assuntos não baterem).
 3. **Volume.** O script avisa acima de 120 questões. O mesmo export do TEC serve como acumulado de período/vida inteira — um de 2054 linhas já foi usado neste vault pra derivar o `dom` dos checklists VINTEUM (commit `f29c76a`). Se vier acumulado e for tratado como "o dia", polui o `Diario` inteiro.
 
 ## Mapear disciplina → matéria

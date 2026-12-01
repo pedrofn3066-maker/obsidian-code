@@ -1990,7 +1990,7 @@ def feito_hoje(acao, u, hoje):
 # ---------------------------------------------------------------------------
 
 LACUNAS = VAULT / "Painel" / "Lacunas.md"
-CONTADORES_QF = ("acertos_seguros", "acertos_duvida", "erros_desconhecimento", "erros_desatencao")
+CONTADORES_QF = ("acertos_seguros", "acertos_duvida", "erros_desconhecimento", "erros_desatencao", "erros_confianca")
 ORDEM_PRI_QF = {"alta": 0, "media": 1, "baixa": 2}
 
 
@@ -2042,17 +2042,17 @@ def lacunas(cadernos, stems_hoje=(), n=3):
     for (nome, b), a in agg.items():
         ref = next((x for x in a["d"]["blocos"] if x[0].upper() == b), None)
         pri = a["pri"] or (ref[2] if ref else "")
-        taxa = (a["erros_desconhecimento"] + a["erros_desatencao"] + a["acertos_duvida"]) / a["total"]
+        taxa = (a["erros_desconhecimento"] + a["erros_desatencao"] + a["erros_confianca"] + a["acertos_duvida"]) / a["total"]
         if taxa > 0:
             rank.append((taxa, pri, nome, b, ref[1] if ref else "", a))
     rank.sort(key=lambda r: (-r[0], ORDEM_PRI_QF.get(r[1], 9)))
     out = []
     for taxa, pri, nome, b, tema, a in rank[:n]:
-        d, t, du = a["erros_desconhecimento"], a["erros_desatencao"], a["acertos_duvida"]
-        remedio = "reler a teoria" if d >= t else "refazer marcando comando e negativas"
+        d, t, du, cf = a["erros_desconhecimento"], a["erros_desatencao"], a["acertos_duvida"], a["erros_confianca"]
+        remedio = "reler a teoria" if d + cf >= t else "refazer marcando comando e negativas"
         out.append(f"{nome} · Bloco {b}" + (f" — {tema}" if tema else "")
                    + f" ({pri or 's/ prioridade'}) · lacuna {pct_txt(taxa)}: {d} desconhecimento, {t} desatenção, "
-                   f"{du} dúvida → {remedio}")
+                   f"{cf} confiança, {du} dúvida → {remedio}")
     hoje_set = set(stems_hoje)
     ordem = sorted(discs, key=lambda d: not (hoje_set & set(d.get("notas", []))))
     filas = [[(d, b) for b in d["blocos"] if b[2] == "alta" and (d["nome"], b[0].upper()) not in abertos] for d in ordem]
@@ -2063,6 +2063,137 @@ def lacunas(cadernos, stems_hoje=(), n=3):
                 hoje_txt = " · slot de hoje" if hoje_set & set(d.get("notas", [])) else ""
                 out.append(f"{d['nome']} · Bloco {b} — {tema} (alta{f', {q} q.' if q else ''}) · ainda não aberto{hoje_txt}")
     return out
+
+
+# ---------------------------------------------------------------------------
+# Caderno do slot (desde 01/12/2026, Proposta A): cada slot comum ganha no máximo um bloco do QuestFlow para
+# resolver no TEC, que SUBSTITUI a seção "Fazer questões" (decisão do Pedro em 01/12/2026). A escolha fica
+# congelada na foto do dia (chave "caderno"); o ✓ vem de nota do Diario de hoje com aquele bloco_qf.
+# ---------------------------------------------------------------------------
+
+CADERNOS_TEC = VAULT / "Questoes" / "Cadernos"
+TEC_CADERNO = "https://www.tecconcursos.com.br/questoes/cadernos/{}"
+QF_DISCIPLINA = "https://vinteumconcursos.com.br/questflow/?qf_discipline={}"
+MIN_POR_QUESTAO = 3        # mesma conta da /slot
+CADERNO_Q = (15, 25)       # questões por turno
+CADERNO_MIN_SEM_QUESTOES = 45  # slot sem "Fazer questões": 15 questões
+_cadernos_qf = None
+
+
+def _parecido(a, b):
+    import difflib
+    return difflib.SequenceMatcher(None, chave(a), chave(b)).ratio()
+
+
+def cadernos_absorvidos(discs):
+    """{(disciplina, ROMANO): idCaderno} dos cadernos VINTEUM da FCC já em Questoes/Cadernos (nome
+    `<MATÉRIA> - Bloco <romano> - FCC ...`), para o link do TEC, que não expira. CEBRASPE fica de fora."""
+    global _cadernos_qf
+    if _cadernos_qf is None:
+        _cadernos_qf = {}
+        for f in CADERNOS_TEC.glob("*/*.md"):
+            cab = f.read_text(encoding="utf-8")[:800]
+            nome = re.search(r'^caderno:\s*"?(.+?)"?\s*$', cab, re.M)
+            idc = re.search(r"^idCaderno:\s*(\d+)", cab, re.M)
+            m = nome and re.match(r"^(.+?)\s+-\s+Bloco\s+([IVXLC]+)\s+-\s+FCC\b", nome.group(1), re.I)
+            if not (m and idc and discs):
+                continue
+            d = max(discs, key=lambda d: _parecido(m.group(1), d["nome"]))
+            if _parecido(m.group(1), d["nome"]) >= 0.8:
+                _cadernos_qf[(d["nome"], m.group(2).upper())] = idc.group(1)
+    return _cadernos_qf
+
+
+def estado_qf(cadernos, discs, hoje):
+    """{(disciplina, ROMANO): feitas antes de hoje, lacuna (erros + dúvida) e se há nota hoje}."""
+    por_materia = {}
+    for d in discs:
+        for m in d["materias"]:
+            por_materia.setdefault(nfc(m), []).append(d)
+    est = {}
+    for c in cadernos:
+        if not c.bloco_qf or c.data > hoje:
+            continue
+        d = disciplina_qf(c, discs, por_materia)
+        if not d or d == "?":
+            continue
+        e = est.setdefault((d["nome"], c.bloco_qf), {"feitas": 0, "antes": 0, "lacuna": 0, "hoje": False})
+        e["feitas"] += c.total or 0
+        e["lacuna"] += c.qf["erros_desconhecimento"] + c.qf["erros_desatencao"] + c.qf["erros_confianca"] + c.qf["acertos_duvida"]
+        if c.data == hoje:
+            e["hoje"] = True
+        else:
+            e["antes"] += c.total or 0
+    return est
+
+
+def caderno_do_slot(stems, cadernos, hoje, minutos, usados, fixo=None):
+    """O bloco do QuestFlow do slot, ou None. Disciplinas cujas `notas` estão no slot; entre os blocos com
+    questões por fazer, o já aberto de maior lacuna e, sem nenhum, o primeiro ainda não aberto por prioridade
+    (alta > media > baixa). Blocos de `feitos_questflow` sem nota no Diario contam como completos.
+    `fixo` = [disciplina, ROMANO] da foto do dia, que manda. `usados` evita o mesmo bloco em dois slots."""
+    todas = ler_questflow()
+    discs = [d for d in todas if set(d.get("notas", [])) & set(stems) and d["blocos"]]
+    est = estado_qf(cadernos, todas, hoje)
+    abertos, novos = [], []
+    for i, d in enumerate(discs):
+        feitos = {b.upper() for b in d.get("feitos_questflow", [])}
+        for j, b in enumerate(d["blocos"]):
+            rom, tema, pri, qtd = (list(b) + [None])[:4]
+            k = (d["nome"], rom.upper())
+            e = est.get(k, {"feitas": 0, "antes": 0, "lacuna": 0, "hoje": False})
+            cand = {"d": d, "rom": rom.upper(), "tema": tema, "pri": pri, "qtd": qtd or 0, **e}
+            if fixo and list(fixo) == list(k):
+                return _montar_caderno(cand, minutos, todas)
+            if fixo or k in usados or (rom.upper() in feitos and not e["feitas"]) or (qtd and e["feitas"] >= qtd):
+                continue
+            if e["feitas"]:
+                abertos.append(((-e["lacuna"] / e["feitas"], ORDEM_PRI_QF.get(pri, 9), i, j), cand))
+            else:
+                novos.append(((ORDEM_PRI_QF.get(pri, 9), i, j), cand))
+    for lista in (abertos, novos):
+        if lista:
+            return _montar_caderno(min(lista, key=lambda x: x[0])[1], minutos, todas)
+    return None
+
+
+def _montar_caderno(c, minutos, todas):
+    q_turno = max(CADERNO_Q[0], min(CADERNO_Q[1], minutos // MIN_POR_QUESTAO))
+    resta = c["qtd"] - c["antes"] if c["qtd"] else None
+    q = min(q_turno, resta) if resta and resta > 0 else q_turno
+    turnos = -(-c["qtd"] // q_turno) if c["qtd"] else None
+    idc = cadernos_absorvidos(todas).get((c["d"]["nome"], c["rom"]))
+    return {"disc": c["d"]["nome"], "id": c["d"]["id"], "rom": c["rom"], "tema": c["tema"], "pri": c["pri"] or "",
+            "qtd": c["qtd"], "feitas": c["antes"], "q": q, "min": q * MIN_POR_QUESTAO,
+            "turno": min(c["antes"] // q_turno + 1, turnos) if turnos else None, "turnos": turnos,
+            "feito": c["hoje"], "absorvido": bool(idc),
+            "link": TEC_CADERNO.format(idc) if idc else QF_DISCIPLINA.format(c["d"]["id"]),
+            "adiados": [], "ini": 0, "fim": q * MIN_POR_QUESTAO}
+
+
+def caderno_txt(cad, slot):
+    """(título, como) do caderno do slot, iguais nas três saídas."""
+    qtd = f"{cad['qtd']} q, " if cad["qtd"] else ""
+    turno = f" (turno {cad['turno']}/{cad['turnos']})" if cad["turnos"] and cad["turnos"] > 1 else ""
+    titulo = (f"Caderno do slot: {cad['disc']} · Bloco {cad['rom']}" + (f" — {cad['tema']}" if cad["tema"] else "")
+              + f" ({(cad['pri'] or 's/ prioridade').upper()}, {qtd}feitas {cad['feitas']}) → resolver {cad['q']} q{turno}")
+    como = (f"resolva no TEC sem consulta; ao terminar, baixe com o 📚 e mande no chat o JSON e só as exceções "
+            f"(Q3 ?, Q7 d, Q12 !) → PY/qf-diario.py --slot {slot}"
+            + ("" if cad["absorvido"] else " → /absorver-caderno")
+            + ". Erros por desconhecimento → /aula no heading; muitos ? → /treino curto; d → /tec-erros.")
+    if cad["adiados"]:
+        como += " Substitui Fazer questões (voltam no próximo plano): " + "; ".join(cad["adiados"]) + "."
+    return titulo, como
+
+
+def skill_do_item(acao, u=None, l=None):
+    """Skill sugerida ao lado do item (Proposta B): heading sem texto → /absorver-pdf; sem treino → /aula;
+    revisão vencida → /revisao; conceitos vencidos ou questões mistas → /slot."""
+    if l is not None:
+        return "/aula" if l["tipo"] == "nunca" else "/slot"
+    if acao == "ler":
+        return "/aula" if u.conteudo >= MIN_CONTEUDO else "/absorver-pdf → /aula"
+    return {"revisar": "/revisao", "questoes": "/slot"}.get(acao, "")
 
 
 def plano(hoje, refazer=False):
@@ -2080,11 +2211,12 @@ def plano(hoje, refazer=False):
     fase_rf = fase_reta_final(hoje)
     slots = []
     planejados = set()  # (caderno, assunto) de hoje que marcaram algum item do plano
+    usados_qf = set()  # blocos do QuestFlow já dados a um slot hoje
     for slot, minutos, rotulo in grade.get(dia, []):
         s = {"slot": slot, "min": minutos, "rotulo": rotulo, "funcao": FUNCAO_SLOT.get(slot, ""),
              "rodizio": None, "edital": None, "ganho": None, "notas": [], "secoes": [], "especial": None, "erros": [], "aviso": None,
              "usado": 0, "orcamento": 0, "tarefas": [], "cor": slot.lower(), "guruja": [], "troca": None,
-             "agenda": [], "completar": [], "completar_resto": 0, "base": 0}
+             "agenda": [], "completar": [], "completar_resto": 0, "base": 0, "caderno": None}
         if guruja:
             s["guruja"] = guruja["slots"].get(slot, [])
             s["troca"] = guruja["trocas"].get(slot)
@@ -2178,6 +2310,27 @@ def plano(hoje, refazer=False):
                 nova_foto[slot] = {"rotulo": rotulo, "secoes": [
                     [acao, [{"nota": u.nota.stem, "topico": u.topico, "razoes": razoes} for u, razoes, _ in its]]
                     for acao, its in s["secoes"]]}
+                # caderno do QuestFlow: a foto manda (None = o dia decidiu que não tem); foto antiga sem a chave escolhe agora
+                # o caderno fica com o tempo que "Fazer questões" teria no slot (só o que cabia)
+                alocar(minutos - meta_min, s["secoes"])
+                t_q = sum(x["min"] for a, its in s["secoes"] if a == "questoes" for _, _, x in its if x["cabe"])
+                livre = minutos - meta_min - MIN_REGISTRO
+                if congelado and congelado["rotulo"] == rotulo and "caderno" in congelado:
+                    fixo = congelado["caderno"]
+                    cad = fixo and caderno_do_slot([n.stem for n in s["notas"]], cadernos, hoje,
+                                                   t_q or CADERNO_MIN_SEM_QUESTOES, set(), fixo)
+                else:
+                    cad = caderno_do_slot([n.stem for n in s["notas"]], cadernos, hoje,
+                                          t_q or CADERNO_MIN_SEM_QUESTOES, usados_qf)
+                if cad and cad["min"] > livre:
+                    cad = None  # slot curto demais para um turno
+                nova_foto[slot]["caderno"] = [cad["disc"], cad["rom"]] if cad else None
+                cad_min = 0
+                if cad:
+                    usados_qf.add((cad["disc"], cad["rom"]))
+                    cad["adiados"] = [u.topico for a, its in s["secoes"] if a == "questoes" for u, _, _ in its]
+                    s["secoes"] = [(a, its) for a, its in s["secoes"] if a != "questoes"]
+                    s["caderno"], cad_min = cad, cad["min"]
                 citadas = set()
                 for acao, its in s["secoes"]:
                     for u, _, extra in its:
@@ -2189,17 +2342,25 @@ def plano(hoje, refazer=False):
                         if acao in ("questoes", "revisar"):
                             planejados.update((c.nome, t) for c, t in u.de_hoje)
                 s["agenda"] = agenda_do_slot_todo(agenda, unidades, {n.stem for n in s["notas"]}, citadas)
-                alocar(minutos - meta_min, s["secoes"])  # marca o que cabe; o flash só reforça o que cabe no slot
+                alocar(minutos - meta_min - cad_min, s["secoes"])  # marca o que cabe; o flash só reforça o que cabe no slot
                 flash = secao_flash(s["secoes"], unidades, hoje)
                 if flash:
                     s["secoes"].append(("flash", flash))
-                s["usado"], s["orcamento"] = alocar(minutos - meta_min, s["secoes"])
+                s["usado"], s["orcamento"] = alocar(minutos - meta_min - cad_min, s["secoes"])
                 s["base"] = s["usado"]
                 s["completar"], s["completar_resto"], extra_min = completar(
                     pares, s["secoes"], s["orcamento"] - s["usado"], hoje, cota_nunca=2 if slot == "S2" else 1)
                 for l in s["completar"]:
                     l["ini"], l["fim"] = l["ini"] + s["base"], l["fim"] + s["base"]
                 s["usado"] += extra_min
+                if cad_min:  # o caderno abre o slot: o resto do roteiro anda cad_min para a frente
+                    for _, its in s["secoes"]:
+                        for _, _, extra in its:
+                            if extra.get("cabe"):
+                                extra["ini"], extra["fim"] = extra["ini"] + cad_min, extra["fim"] + cad_min
+                    for l in s["completar"]:
+                        l["ini"], l["fim"] = l["ini"] + cad_min, l["fim"] + cad_min
+                    s["usado"], s["orcamento"] = s["usado"] + cad_min, s["orcamento"] + cad_min
         slots.append(s)
 
     if hoje == date.today() and nova_foto and nova_foto != foto:
@@ -2218,7 +2379,8 @@ def plano(hoje, refazer=False):
             "reta_final": ({"dia": fase_rf[0], "desc": fase_rf[1],
                             "faltam": (PROVA_SANTOS - hoje).days} if fase_rf else None),
             "fechamento_ok": fech is not None, "guruja": guruja,
-            "lacunas": lacunas(cadernos, {n.stem for s in slots for n in s["notas"]})}
+            "lacunas": [l for l in lacunas(cadernos, {n.stem for s in slots for n in s["notas"]}, 3 + len(usados_qf))
+                        if not any(l.startswith(f"{d} · Bloco {b} ") for d, b in usados_qf)][:3]}
 
 
 # ---------------------------------------------------------------------------
@@ -2310,8 +2472,14 @@ def render_texto(p):
             out.append(f"        como: {como}")
         for d, materia, texto, pct in s["erros"]:
             out.append(f"    - {data_txt(d)} · {materia} · {texto} ({pct_txt(pct)})")
-        if s["secoes"]:
+        if s["secoes"] or s["caderno"]:
             out.append(f"  roteiro: {s['usado']} min de {s['orcamento']} + {MIN_REGISTRO} de registro")
+        if s["caderno"]:
+            titulo, como = caderno_txt(s["caderno"], s["slot"])
+            out.append(f"  {titulo}{'  ✓ feito (Diario)' if s['caderno']['feito'] else ''}")
+            out.append(f"       ⏱ {s['caderno']['ini']}–{s['caderno']['fim']} min · → caderno TEC")
+            out.append(f"       abrir: {s['caderno']['link']}")
+            out.append(f"       como: {como}")
         for acao, itens in s["secoes"]:
             out.append(f"  {ROTULO_ACAO[acao]}")
             if not itens:
@@ -2320,7 +2488,8 @@ def render_texto(p):
                 prefixo = f"[{u.nota_exibida().stem}] " if varias_notas(s) else ""
                 alvo = seta(u)
                 marca = f"  ✓ feito ({extra['feito']})" if extra.get("feito") else ""
-                out.append(f"    {k}. {prefixo}{u.topico}{'  → ' + alvo if alvo else ''}{marca}")
+                sk = skill_do_item(acao, u)
+                out.append(f"    {k}. {prefixo}{u.topico}{'  → ' + alvo if alvo else ''}{'  · ' + sk if sk else ''}{marca}")
                 out.append(f"       {meta_item(u)}")
                 out.append(f"       {' · '.join(razoes)}")
                 out.append(f"       ⏱ {faixa(extra)}")
@@ -2337,7 +2506,7 @@ def render_texto(p):
             for k, l in enumerate(s["completar"], 1):
                 titulo, motivo = completar_txt(l)
                 prefixo = f"[{l['nota'].stem}] " if varias_notas(s) else ""
-                out.append(f"    {k}. {prefixo}{titulo}{'  ✓ feito (aula)' if l['feito'] else ''}")
+                out.append(f"    {k}. {prefixo}{titulo}  · {skill_do_item(None, l=l)}{'  ✓ feito (aula)' if l['feito'] else ''}")
                 out.append(f"       {motivo}")
                 out.append(f"       ⏱ {l['ini']}–{l['fim']} min")
             if s["completar_resto"]:
@@ -2427,7 +2596,7 @@ def render_nota(p, antigo):
         info = [s["funcao"]] + [x for x in (s["edital"], s["rodizio"] and f"rodízio: {s['rodizio']}", s["ganho"]) if x]
         if s["notas"]:
             info.append(" · ".join(_wikilink(n.stem) for n in s["notas"]))
-        if s["secoes"]:
+        if s["secoes"] or s["caderno"]:
             info.append(f"roteiro: {s['usado']} min de {s['orcamento']} + {MIN_REGISTRO} de registro")
         out.append(" · ".join(x for x in info if x))
         for aviso in filter(None, [s["aviso"], s["especial"]]):
@@ -2457,6 +2626,14 @@ def render_nota(p, antigo):
                 out.append(f"    - como: {como}" + (f" · {links}" if links else ""))
         for d, materia, texto, pct in s["erros"]:
             out.append(f"- {data_txt(d)} · {materia} · {texto} ({pct_txt(pct)})")
+        if s["caderno"]:
+            c = s["caderno"]
+            titulo, como = caderno_txt(c, sl)
+            out += ["", "### Caderno do slot (QuestFlow)"]
+            out.append(tarefa(f"{sl}:caderno:{c['disc']}:{c['rom']}",
+                              f"**{titulo.split(': ', 1)[1]}** · ⏱ {c['ini']}–{c['fim']} min · `caderno TEC`",
+                              "Diario" if c["feito"] else None))
+            out.append(f"    - [abrir]({c['link']}) · como: {como}")
         for acao, itens in s["secoes"]:
             out += ["", f"### {ROTULO_ACAO[acao]}"]
             if not itens:
@@ -2468,7 +2645,8 @@ def render_nota(p, antigo):
                 else:
                     link = _wikilink(u.nota.stem, None, u.topico)
                 prefixo = f"[{u.nota_exibida().stem}] " if varias_notas(s) else ""
-                texto = f"{prefixo}**{link}** · ⏱ {faixa(extra)}"
+                sk = skill_do_item(acao, u)
+                texto = f"{prefixo}**{link}** · ⏱ {faixa(extra)}" + (f" · `{sk}`" if sk else "")
                 out.append(tarefa(f"{sl}:{acao}:{u.topico}", texto, extra.get("feito")))
                 out.append(f"    - {meta_item(u)} · {' · '.join(razoes)}")
                 onde = [f"[{r}]({hr})" if hr else r for r, hr in extra["onde"]
@@ -2487,7 +2665,8 @@ def render_nota(p, antigo):
                 prefixo = f"[{l['nota'].stem}] " if varias_notas(s) else ""
                 link = _wikilink(l["nota"].stem, l["heading"][2], titulo)
                 out.append(tarefa(f"{sl}:completar:{l['nota'].stem}:{titulo}",
-                                  f"{prefixo}**{link}** · ⏱ {l['ini']}–{l['fim']} min", "aula" if l["feito"] else None))
+                                  f"{prefixo}**{link}** · ⏱ {l['ini']}–{l['fim']} min · `{skill_do_item(None, l=l)}`",
+                                  "aula" if l["feito"] else None))
                 out.append(f"    - {motivo}")
             if s["completar_resto"]:
                 out.append(f"- (+{s['completar_resto']} heading(s) com conceito vencido ou sem treino ficam para o próximo slot desta matéria)")
@@ -2687,7 +2866,7 @@ def render_html(p):
             h.append(f'<div class="notas">{links}</div>')
         for a in s["agenda"]:
             h.append(f'<div class="agenda{" velha" if a["velha"] else ""}">{escape(agenda_do_slot(s, a))}</div>')
-        if s["secoes"]:
+        if s["secoes"] or s["caderno"]:
             h.append(f'<div class="roteiro">roteiro: {s["usado"]} min de {s["orcamento"]} '
                      f"+ {MIN_REGISTRO} de registro</div>")
         if s["aviso"]:
@@ -2731,6 +2910,17 @@ def render_html(p):
             h.append("<ul>" + "".join(
                 f"<li>{data_txt(d)} · {escape(m)} · {escape(t)} ({pct_txt(pc)})</li>"
                 for d, m, t, pc in s["erros"]) + "</ul>")
+        if s["caderno"]:
+            c = s["caderno"]
+            titulo, como = caderno_txt(c, s["slot"])
+            h.append('<h3 class="questoes">Caderno do slot (QuestFlow)</h3><ul class="itens">'
+                     f'<li class="item questoes{" auto" if c["feito"] else ""}" data-k="{escape(s["slot"] + ":caderno:" + c["disc"] + ":" + c["rom"])}">'
+                     f'<label class="chk"><input type="checkbox"><span class="tempo">{c["ini"]}–{c["fim"]} min'
+                     f'{"<br>✓ Diario" if c["feito"] else ""}</span></label>'
+                     f'<div class="corpo"><span class="topico">{escape(titulo.split(": ", 1)[1])}</span>'
+                     f'<span class="onde"><a class="chip" href="{escape(c["link"])}">'
+                     f'{"Abrir caderno no TEC" if c["absorvido"] else "Abrir no QuestFlow"}</a></span>'
+                     f'<span class="como">{escape(como)}</span></div></li></ul>')
         for acao, itens in s["secoes"]:
             h.append(f'<h3 class="{acao}">{ROTULO_ACAO[acao]}</h3>')
             if not itens:
@@ -2743,6 +2933,8 @@ def render_html(p):
                 href = uri(u.heading[0], u.heading[3]) if u.heading else uri(u.nota)
                 alvo = seta(u)
                 alvo_html = f' <span class="alvo">→ {escape(alvo)}</span>' if alvo else ""
+                sk = skill_do_item(acao, u)
+                alvo_html += f' <span class="alvo">· {escape(sk)}</span>' if sk else ""
                 chips = "".join(
                     f'<a class="chip" href="{escape(hr)}">{escape(r)}</a>' if hr
                     else f'<span class="txt">{escape(r)}</span>'
@@ -2772,7 +2964,8 @@ def render_html(p):
                     f'<label class="chk"><input type="checkbox"><span class="tempo">{l["ini"]}–{l["fim"]} min'
                     f'{"<br>✓ aula" if l["feito"] else ""}</span></label>'
                     f'<div class="corpo">{nota}<a class="topico" href="{uri(l["nota"], l["heading"][2])}">'
-                    f'{escape(titulo)}</a><span class="razao">{escape(motivo)}</span></div></li>')
+                    f'{escape(titulo)}</a> <span class="alvo">· {escape(skill_do_item(None, l=l))}</span>'
+                    f'<span class="razao">{escape(motivo)}</span></div></li>')
             h.append("</ul>")
             if s["completar_resto"]:
                 h.append(f'<div class="vazio">+{s["completar_resto"]} heading(s) com conceito vencido ou sem treino '

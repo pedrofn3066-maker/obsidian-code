@@ -62,7 +62,22 @@ Gerar o plano de hoje (botão, `--nota` ou HTML; não o `--texto`) também reger
 
 ## Lacunas do QuestFlow (desde 01/12/2026)
 
-Abaixo do fechamento, o plano mostra até 3 linhas de [[Lacunas]]: os blocos do QuestFlow com maior taxa de lacuna ((desconhecimento + desatenção + dúvida) / total), com o remédio (mais desconhecimento → reler a teoria; mais desatenção → refazer marcando comando e negativas) e, se sobrar espaço, blocos ALTA ainda sem nota, primeiro das disciplinas que têm slot hoje (marcadas *slot de hoje*), um por disciplina. Só mostra: não muda a escolha dos itens dos slots. Disciplinas, equivalência com o `materia` e blocos são lidos do bloco JSON *Dados do QuestFlow* de [[Lacunas]] (`lacunas()` no script); desde 01/12/2026 valem as 20 disciplinas FCC do QuestFlow.
+Abaixo do fechamento, o plano mostra até 3 linhas de [[Lacunas]]: os blocos do QuestFlow com maior taxa de lacuna ((desconhecimento + desatenção + confiança + dúvida) / total), com o remédio (mais desconhecimento → reler a teoria; mais desatenção → refazer marcando comando e negativas) e, se sobrar espaço, blocos ALTA ainda sem nota, primeiro das disciplinas que têm slot hoje (marcadas *slot de hoje*), um por disciplina. Só mostra: não muda a escolha dos itens dos slots. Disciplinas, equivalência com o `materia` e blocos são lidos do bloco JSON *Dados do QuestFlow* de [[Lacunas]] (`lacunas()` no script); desde 01/12/2026 valem as 20 disciplinas FCC do QuestFlow.
+Bloco que já virou *Caderno do slot* hoje não se repete nessa lista.
+
+## Caderno do slot (desde 01/12/2026)
+
+Cada slot comum ganha **no máximo um bloco do QuestFlow** para resolver no TEC, que **substitui a seção *Fazer questões*** (decisão do Pedro em 01/12/2026): o caderno abre o slot com o tempo que *Fazer questões* teria (só os itens que cabiam; 45 min se o slot não tinha nenhum), a ~3 min por questão e entre 15 e 25 questões por turno. Os itens de *Fazer questões* que saíram aparecem no `como:` do caderno e voltam no próximo plano. Se o slot não comporta 15 questões, fica sem caderno.
+
+Escolha (`caderno_do_slot()` no script), entre as disciplinas do JSON *Dados do QuestFlow* de [[Lacunas]] cujas `notas` estão no slot:
+
+1. o bloco **já aberto** (com nota no Diario e `bloco_qf`) de maior lacuna, que ainda tenha questões por fazer (`qtd` menos as questões já lançadas no Diario); desempate pela prioridade (`alta` > `media` > `baixa`);
+2. sem nenhum aberto, o primeiro bloco **ainda não aberto** por prioridade. Blocos de `feitos_questflow` sem nota no Diario contam como completos;
+3. o mesmo bloco não entra em dois slots no mesmo dia.
+
+A escolha fica congelada na foto do dia (`.vault-meta/plano/AAAA-MM-DD.json`, chave `caderno`; `--refazer` escolhe de novo) e ganha ✓ quando há nota do Diario de hoje com aquele `bloco_qf`, gravada pelo `PY/qf-diario.py` (ver [[Questoes/LEIA-ME|LEIA-ME]]). O link é o do caderno no TEC quando ele já está em `Questoes/Cadernos/` (nome `<MATÉRIA> - Bloco <romano> - FCC (Fiscal 4.0) VINTEUM`; a versão CEBRASPE fica de fora); senão, o da disciplina no QuestFlow, e aí o caderno também passa pela `/absorver-caderno`.
+
+Ao lado de cada item vai a **skill sugerida**: *Ler* → `/aula` (ou `/absorver-pdf → /aula` se o heading não tem texto); *Revisar* → `/revisao`; *Fazer questões* sem caderno → `/slot`; *Completar o slot* → `/slot` (conceito vencido) ou `/aula` (heading nunca treinado).
 
 ## Meta do Guruja (desligada em 14/11/2026)
 
