@@ -28,7 +28,7 @@ const BLOCOS_QF = {
     ["IX", "Impostos Federais", "baixa", 20],
     ["X", "Impostos Estaduais", "media", 30],
     ["XI", "Impostos Municipais", "baixa", 20],
-    ["XII", "Jurisprudência Tributária", "a confirmar", null],
+    ["XII", "Jurisprudência Tributária", "baixa", 20],
   ],
 };
 
