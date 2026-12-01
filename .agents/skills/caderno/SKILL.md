@@ -31,7 +31,7 @@ Reaproveita, sem repetir aqui: **níveis, estilo FCC, regra do endereço e respo
 Rode `python3 PY/bloco-banco.py "<nota>" "<bloco>"` uma vez na sessão (`--pendentes` ao retomar um bloco já começado). Para cada tópico ele traz: log (itens, erros, `NUNCA TREINADO`), **fila** (volta hoje, ilusão de saber, dominado que vence, só acertos), **caderno de erros**, questões do **TEC** ligadas pela nota de pontos (chave `<idCaderno>:Q<n>`, status, gabarito, endereço) e questões das **provas** resolvidas (chave `<prova>#Q<n>`, endereço). No fim, os assuntos do TEC sem heading, com um tópico **sugerido** por palavras em comum.
 
 - **Assuntos sem heading:** a sugestão do script é só um palpite. Leia a questão no endereço e decida: cabe num sub-heading do bloco (anote qual) ou fica de fora (é de outro bloco). Assunto marcado `?` ou de outro bloco não entra.
-- Mostre uma tabela curta por tópico: questões de banco (TEC / provas / fila), não cobertas, nunca treinado, e a cota de cada tópico na bateria.
+- Mostre uma tabela curta por tópico: questões de banco (TEC / provas / fila), **ano mais recente** do banco do tópico, não cobertas, nunca treinado, e a cota de cada tópico na bateria.
 
 **Cotas:** cada tópico recebe pelo menos 2 questões por bateria; o resto se divide pelo peso de ameaça, nesta ordem: fila (volta hoje e ilusão de saber), erro no caderno de erros ou no TEC, tópico `NUNCA TREINADO`, mais questões de banco não cobertas.
 
@@ -41,7 +41,7 @@ Rode `python3 PY/bloco-banco.py "<nota>" "<bloco>"` uma vez na sessão (`--pende
 
 **Tamanho:** a primeira tem 20 questões; as próximas, o que a 📍 Leitura do Passo 3 decidir, entre 15 e 25. Pedro pediu outro número: vale o dele, dentro da faixa.
 
-**Fontes**, preenchendo a cota de cada tópico nesta ordem:
+**Fontes**, preenchendo a cota de cada tópico nesta ordem. Siga `_shared/busca-questoes.md` (ordem de fontes, filtros, cotas, diversificação, anti-repetição, dificuldade, checklist FCC); índice: `python3 PY/banco-questoes.py --bateria <N> --materias "<matéria>"`. **Provas FCC fiscais antes do TEC**; IBAM e outras bancas só como conteúdo reescrito em estilo FCC:
 1. **Fila de revisão:** conceito que volta hoje ou ilusão de saber, com ângulo novo e a redação exata do conceito. Erro do caderno de erros volta no **mesmo ponto com outro ângulo**, sem repetir o enunciado.
 2. **TEC:** questão não coberta do tópico, nesta ordem: errou, sem resposta, acertou. Vira **questão leve** (layout abaixo).
 3. **Provas antigas:** questão não coberta marcada no tópico, lida no endereço `### Q<n>`, também em questão leve. Prova IBAM entra só como conteúdo, reescrita em estilo FCC.
@@ -102,7 +102,7 @@ Aceite também tudo numa linha (`1 A! 2 D 3 B?`). Nunca mostre gabarito no molde
 
 ## Passo 4 — fechar
 
-Quando a cobertura fecha ou o Pedro para: rode `python3 PY/bloco-banco.py "<nota>" "<bloco>" --pendentes` e `python3 PY/aula-fila.py --calibracao`, e escreva a ficha:
+Quando a cobertura fecha ou o Pedro para: rode `python3 PY/bloco-banco.py "<nota>" "<bloco>" --pendentes` e `python3 PY/aula-fila.py --calibracao`, e escreva a ficha (com a linha **Ficha da bateria**, seção 9 de `_shared/busca-questoes.md`):
 - cobertura (`x de N`), as questões pendentes por tópico e os tópicos sem item certo;
 - tabela por bateria (lote, questões, placar) e placar por tópico;
 - ilusões de saber e chutes certos da sessão;

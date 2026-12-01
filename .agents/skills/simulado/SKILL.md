@@ -22,7 +22,7 @@ Pergunte numa linha, com opção clicável:
 
 ## Passo 1 — sortear a prova
 
-Rode `python3 PY/simulado-banco.py --sortear <N>` (mais `--especifico` ou `--materias "<parte do nome>,…"` no recorte). Ele lê as provas FCC de `Questoes/Provas/` e os cadernos do TEC de `Questoes/Cadernos/`, tira o que já foi usado em algum log (`questao` no registro), reparte as vagas na proporção do **formato CE 2026** (Legislação Tributária, Direito Tributário e Cont. Avançada com 20 de 160 cada; o `FORMATO` do script, tirado de `SEFAZ RS/SEFAZ RS.md`, que muda quando o edital do RS sair) e mistura os tamanhos (30% curtas, 45% médias, 25% grandes). Matéria com banco menor que a cota fica abaixo dela. Cada linha traz chave, fonte, tamanho, gabarito, `[[Nota#Heading]]` e o endereço `arquivo:linha`. Se não gostar do sorteio, rode outro com `--semente 1`, `2`…
+Rode `python3 PY/simulado-banco.py --sortear <N>` (mais `--especifico` ou `--materias "<parte do nome>,…"` no recorte). Ele lê as provas FCC de `Questoes/Provas/` e os cadernos do TEC de `Questoes/Cadernos/`, tira o que já foi usado em algum log (`questao` no registro), reparte as vagas na proporção do **formato CE 2026** (Legislação Tributária, Direito Tributário e Cont. Avançada com 20 de 160 cada; o `FORMATO` do script, tirado de `SEFAZ RS/SEFAZ RS.md`, que muda quando o edital do RS sair) e mistura os tamanhos (30% curtas, 45% médias, 25% grandes). Matéria com banco menor que a cota fica abaixo dela. Cada linha traz chave, fonte, tamanho, gabarito, `[[Nota#Heading]]` e o endereço `arquivo:linha`. O sorteio é **ponderado pela prioridade** de `_shared/busca-questoes.md` (seção 4: ano, incidência FCC, ponto errado); `--sem-pesos` volta ao sorteio uniforme. Siga o protocolo (ordem de fontes, filtros, anti-repetição, checklist FCC); só gabarito oficial ou confiável. Índice: `python3 PY/banco-questoes.py --buscar --fiscal`. Se não gostar do sorteio, rode outro com `--semente 1`, `2`…
 
 Para cada questão sorteada:
 1. leia a questão no endereço (o bloco `### Q<n>` inteiro);
@@ -66,7 +66,7 @@ Aceite também tudo numa linha (`1 A! 2 D 3 B?`). Nunca mostre gabarito no molde
 
 ## Passo 4 — fechar
 
-Depois da última parte, ficha curta: placar total da prova, por matéria e por tamanho, as provas e cadernos de onde vieram as questões, ilusões de saber, a lista *→ /aula* e **uma ação** (outra prova com outro recorte, ou a `/aula` no ponto mais fraco). O simulado no chat não marca o ✓ do item "Simulado" do Plano do dia: se ele fez a prova para cumprir o S2 ou o S3, lembre da caixinha manual do HTML.
+Depois da última parte, ficha curta com a linha **Ficha da bateria** (seção 9 do protocolo): placar total da prova, por matéria e por tamanho, as provas e cadernos de onde vieram as questões, ilusões de saber, a lista *→ /aula* e **uma ação** (outra prova com outro recorte, ou a `/aula` no ponto mais fraco). O simulado no chat não marca o ✓ do item "Simulado" do Plano do dia: se ele fez a prova para cumprir o S2 ou o S3, lembre da caixinha manual do HTML.
 
 ## Regras
 

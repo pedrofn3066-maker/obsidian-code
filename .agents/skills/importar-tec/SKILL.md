@@ -25,7 +25,11 @@ O vocabulário vem do próprio `Diario` (o script já cruza). Casamentos que nã
 | No export do TEC | No vault |
 | --- | --- |
 | Auditoria Privada | `Auditoria` |
-| Legislação Tributária dos Estados e do Distrito Federal | `Legislação Tributária Estadual` |
+| Legislação Tributária dos Estados e do Distrito Federal | `Legislação Tributária Estadual (RS)` |
+| Contabilidade Pública | `CASP` |
+| Contabilidade de Custos | `Contabilidade Avançada e de Custos` |
+| Ciências de Dados | `Fluência de Dados CD` |
+| Macroeconomia | `Macro Economia` |
 
 Quando o script marcar `?? sem casamento confiável — PERGUNTAR`, use `AskUserQuestion` com as matérias plausíveis (`python3 PY/diretorio-materias.py` lista as 28). **Não invente uma matéria nova** sem confirmar — matéria nova no `Diario` que não existe em `MATERIAS/` fica órfã nos painéis.
 
@@ -49,7 +53,7 @@ acertos: 9
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: <análise curta — ver abaixo>
 ---
@@ -58,6 +62,14 @@ obs: <análise curta — ver abaixo>
 
 - <tópico-folha com erro> — <acertos>/<total>. <o que revisar>
 ```
+
+**Valores permitidos (grave só estes; `python3 PY/normalizar-diario.py` conserta o resto):**
+
+| Campo | Valores |
+| --- | --- |
+| `origem` | `TEC` (sempre, sem "(importado)" nem "últimos 7 dias"; a `/aula` grava `aula`; `prova`, `manual`, `caderno` e `simulado` existem) |
+| `materia` | nome exato da nota em `MATERIAS/` sem o prefixo `P1 -`/`P2 -`, mantendo `(RS)` (é o que `plano-dia.py`, `simulado-banco.py` e `banco-questoes.py` usam): `Matemática Financeira`, `Macro Economia`, `Contabilidade Avançada e de Custos`, `Legislação Tributária Estadual (RS)`, `CASP`… (o que o script do Passo 0 sugere; `python3 PY/normalizar-diario.py --canonicos` lista) |
+| `banca` | vazio (campo do Pedro), ou `FCC`/`CESPE`/`VUNESP`/`FGV`/`IBAM`; `LEGADO` só em nota antiga que o Pedro marcar |
 
 Regras que não são óbvias:
 

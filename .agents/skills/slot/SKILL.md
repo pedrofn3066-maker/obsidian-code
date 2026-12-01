@@ -35,7 +35,7 @@ Tabela curta: ação, tópico `→` heading, faixa `⏱`, quantas questões da b
 
 ## Passo 2 — montar a bateria
 
-Para cada item, monte o **território** (Passo 0 da `/aula`) a partir do heading do item e preencha a cota nesta ordem de fontes:
+Para cada item, monte o **território** (Passo 0 da `/aula`) a partir do heading do item e preencha a cota nesta ordem de fontes. Siga `_shared/busca-questoes.md` (ordem de fontes, filtros, cotas, diversificação, anti-repetição, dificuldade, checklist FCC); índice: `python3 PY/banco-questoes.py --bateria <N> --materias "<matérias do slot>"`. **Bancos reais entram sempre, em pelo menos 1 de cada 3 questões**, na ordem prova FCC fiscal → TEC FCC fiscal → outros:
 
 1. **O que o plano manda**, pelo tipo do item:
    - **Fazer questões** (lido e nunca testado, ou reescrito depois): uma questão por sub-heading do território, de `dom` mais baixo e sem item no log primeiro, lida da nota. Heading nunca treinado começa no iniciante.
@@ -77,7 +77,7 @@ Aceite também tudo numa linha (`1 A! 2 D 3 B?`). Nunca mostre gabarito no molde
 
 ## Passo 4 — fechar o slot
 
-Ficha curta: tabela por item (tópico, questões, placar, ✓), placar por matéria, questões de cadernos usadas (quantas e de quais), sub-headings do território que ficaram sem questão, ilusões de saber, o que foi adiado com o motivo, a lista *→ /aula* e **uma ação**: o próximo slot ou a `/aula` no ponto mais fraco. Os 5 min de registro do plano (classificar o erro e mandar o resto pelo `/triar-inbox`) ficam com o Pedro.
+Ficha curta com a linha **Ficha da bateria** (seção 9 do protocolo): tabela por item (tópico, questões, placar, ✓), placar por matéria, questões de cadernos usadas (quantas e de quais), sub-headings do território que ficaram sem questão, ilusões de saber, o que foi adiado com o motivo, a lista *→ /aula* e **uma ação**: o próximo slot ou a `/aula` no ponto mais fraco. Os 5 min de registro do plano (classificar o erro e mandar o resto pelo `/triar-inbox`) ficam com o Pedro.
 
 ## Regras
 

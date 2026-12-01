@@ -9,6 +9,8 @@ alternativas, gabarito, o que o Pedro marcou e o comentário do TEC recolhido.
     python3 PY/tec-caderno-nota.py <json> [--materia "Direito Tributário"] [--seco]
 
 --seco mostra o caminho e a contagem sem gravar. Regerar sobrescreve a nota.
+--so-frontmatter atualiza só banca, bancas, ano_min, ano_max e fiscal_pct da nota que já existe
+(o corpo não muda; precisa do mesmo JSON do caderno).
 """
 import argparse
 import importlib.util
@@ -49,6 +51,63 @@ def citar(t):
     return "\n".join("> " + l if l.strip() else ">" for l in limpa(t).splitlines())
 
 
+FISCAL = re.compile(r"Auditor|Fiscal|Receita|SEFAZ|SEFIN|Tributos|AFTM|AFRE|Tributári|ISS|Fazenda", re.I)
+
+
+def banca_norm(b):
+    """Rótulo de banca padronizado. O TEC manda bancaSigla "Tec" nas questões que ele mesmo
+    escreve (inéditas, sem concurso de origem): não é banca de concurso, vira "TEC"."""
+    b = re.sub(r"\s+", " ", str(b or "")).strip()
+    if not b:
+        return "?"
+    return "TEC" if b.lower() == "tec" else b
+
+
+def fiscal(q):
+    conc = q.get("concurso") or {}
+    return bool(FISCAL.search(" ".join(str(x) for x in [conc.get("orgao"), conc.get("cargo")] if x)))
+
+
+def metricas(questoes):
+    """banca majoritária (ignora TEC e ? se houver banca de concurso), mapa, anos e % fiscal."""
+    cont = Counter(banca_norm(q.get("banca")) for q in questoes)
+    reais = Counter({k: v for k, v in cont.items() if k not in ("TEC", "?")})
+    banca = (reais or cont).most_common(1)[0][0] if cont else "?"
+    anos = [int(q["concurso"]["ano"]) for q in questoes
+            if str((q.get("concurso") or {}).get("ano") or "").isdigit()]
+    n_fisc = sum(fiscal(q) for q in questoes)
+    pct = round(100 * n_fisc / len(questoes)) if questoes else 0
+    return banca, cont, (min(anos) if anos else None), (max(anos) if anos else None), pct
+
+
+def fm_metricas(questoes):
+    banca, cont, amin, amax, pct = metricas(questoes)
+    mapa = ", ".join(f'"{k}": {v}' for k, v in cont.most_common())
+    return [f'banca: "{banca}"', f"bancas: {{{mapa}}}",
+            f"ano_min: {amin}" if amin else None, f"ano_max: {amax}" if amax else None,
+            f"fiscal_pct: {pct}"]
+
+
+CHAVES_METR = ("banca", "bancas", "ano_min", "ano_max", "fiscal_pct")
+
+
+def so_frontmatter(destino, questoes):
+    """Reescreve só as chaves de métrica no frontmatter da nota existente; o corpo não é tocado."""
+    if not destino.exists():
+        sys.exit(f"nota não existe: {destino} (rode sem --so-frontmatter para gerá-la)")
+    txt = destino.read_text(encoding="utf-8")
+    m = re.match(r"---\n(.*?)\n---\n", txt, re.S)
+    if not m:
+        sys.exit(f"sem frontmatter: {destino}")
+    linhas = [l for l in m.group(1).split("\n")
+              if not re.match(rf"({'|'.join(CHAVES_METR)}):", l)]
+    # métricas logo depois de 'questoes:' (ou no fim do bloco)
+    novas = [l for l in fm_metricas(questoes) if l]
+    i = next((k for k, l in enumerate(linhas) if l.startswith("questoes:")), len(linhas) - 1) + 1
+    linhas[i:i] = novas
+    destino.write_text("---\n" + "\n".join(linhas) + "\n---\n" + txt[m.end():], encoding="utf-8")
+
+
 def questao(q):
     conc = q.get("concurso") or {}
     alts = q.get("alternativas") or []
@@ -58,7 +117,7 @@ def questao(q):
     marc = next((a["letra"] for a in alts if a.get("marcada")), None)
     cab = " · ".join(x for x in [
         f"Q{q.get('numero')}", f"#{q.get('idQuestao')}",
-        " ".join(str(x) for x in [q.get("banca"), conc.get("cargo"), conc.get("ano")] if x),
+        " ".join(str(x) for x in [banca_norm(q.get("banca")) if q.get("banca") else None, conc.get("cargo"), conc.get("ano")] if x),
         ROTULO.get(q.get("status"), q.get("status") or "?"),
     ] if x)
     out = [f"### {cab}", "", limpa(q.get("enunciado")), ""]
@@ -81,6 +140,8 @@ def main():
     ap.add_argument("json", nargs="?")
     ap.add_argument("--materia")
     ap.add_argument("--seco", action="store_true")
+    ap.add_argument("--so-frontmatter", action="store_true",
+                    help="reescreve só banca/bancas/ano_min/ano_max/fiscal_pct da nota existente, sem tocar no corpo")
     a = ap.parse_args()
 
     caminho = a.json or tp.achar_json()
@@ -100,7 +161,7 @@ def main():
             break
     pontos = Path("Questoes/Pontos") / destino.name
     status = Counter(ROTULO.get(q.get("status"), q.get("status")) for q in questoes)
-    bancas = Counter(q.get("banca") for q in questoes)
+    bancas = Counter(banca_norm(q.get("banca")) for q in questoes)
 
     grupos = defaultdict(list)
     for q in questoes:
@@ -110,6 +171,7 @@ def main():
         "---", "tipo: caderno-tec", f"data: {iso}",
         f"idCaderno: {id_cad}" if id_cad else None,
         f'caderno: "{nome}"', f"materia: {materia}", f"questoes: {len(questoes)}",
+        *fm_metricas(questoes),
         "parcial: true" if parcial else None,
         f'pontos: "[[{pontos.with_suffix("").as_posix()}]]"',
         "---",
@@ -132,6 +194,10 @@ def main():
     print(f"{destino} — {len(questoes)} questões ({', '.join(f'{k} {v}' for k, v in status.most_common())})"
           + (" — PARCIAL" if parcial else ""))
     if a.seco:
+        return
+    if a.so_frontmatter:
+        so_frontmatter(destino, questoes)
+        print("frontmatter atualizado (corpo intacto)")
         return
     pasta.mkdir(parents=True, exist_ok=True)
     destino.write_text(texto, encoding="utf-8")

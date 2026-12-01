@@ -59,7 +59,7 @@ Ordem de escolha:
 
 Ponto **nunca visto** (sem log na `/aula` e sem caderno) não entra: diga quais são e indique `/aula`. Ponto que ele não entende: 3 linhas, marque `errada`, indique `/aula`.
 
-**Rodada** (5 itens de matérias diferentes) no padrão do Passo 4 da `/aula`, ângulo diferente do último usado. **Nível** (tabela do Passo 4 da `/aula`): a rodada começa no **intermediário**, porque o ponto já foi visto; quem errou da última vez volta um nível abaixo, dominado vai no avançado. Pelo menos 1 item por rodada é **avançado combinado** de duas matérias da fila. Fonte do intermediário e do avançado: `python3 PY/pontos-heading.py "<nota>" "<heading>"` em cada heading escolhido (os cadernos absorvidos dão o caso e os distratores reais; o fato vem da nota e da lei). **Simulado:** todo item no **avançado** (enunciado de até ~6 linhas, alternativas completas), matérias na proporção do peso VINTEUM, ordem embaralhada, uns ~90 s por item, sem corrigir no meio.
+**Rodada** (5 itens de matérias diferentes) no padrão do Passo 4 da `/aula` e de `_shared/busca-questoes.md` (ordem de fontes, filtros, diversificação, anti-repetição, checklist FCC; índice: `python3 PY/banco-questoes.py --bateria 5 --materias "<matérias>"`), com **pelo menos 1 item por rodada de prova real FCC** (`Questoes/Provas/FCC*.md`), ângulo diferente do último usado. **Nível** (tabela do Passo 4 da `/aula`): a rodada começa no **intermediário**, porque o ponto já foi visto; quem errou da última vez volta um nível abaixo, dominado vai no avançado. Pelo menos 1 item por rodada é **avançado combinado** de duas matérias da fila. Fonte do intermediário e do avançado: `python3 PY/pontos-heading.py "<nota>" "<heading>"` em cada heading escolhido (os cadernos absorvidos dão o caso e os distratores reais; o fato vem da nota e da lei). **Simulado:** todo item no **avançado** (enunciado de até ~6 linhas, alternativas completas), matérias na proporção do peso VINTEUM, ordem embaralhada, uns ~90 s por item, sem corrigir no meio.
 
 **Concluído** quando cada item tem conceito, motivo (da lista acima), ângulo, nível e linha lida, e a rodada termina com o **molde de resposta (Tab)**.
 
@@ -71,7 +71,7 @@ Ordem fixa do Passo 5 da `/aula`: primeiro o registro (`registro.md`, um comando
 
 ## Passo 4 — repetir ou fechar
 
-Sobrou tempo: ofereça **outra rodada** da fila (recomendada; o que errou volta em outro ângulo), ou **fechar**. Ao fechar, ficha curta: placar total e por matéria, até 10 conceitos que ainda falharam (`[[Nota#Heading]]` + a regra em uma frase), o que ficou dominado, e **uma ação para amanhã** (ex.: `/aula` nos pontos nunca vistos ou nos que ele não compreendeu).
+Sobrou tempo: ofereça **outra rodada** da fila (recomendada; o que errou volta em outro ângulo), ou **fechar**. Ao fechar, ficha curta com a linha **Ficha da bateria** (seção 9 do protocolo: fontes e anos usados): placar total e por matéria, até 10 conceitos que ainda falharam (`[[Nota#Heading]]` + a regra em uma frase), o que ficou dominado, e **uma ação para amanhã** (ex.: `/aula` nos pontos nunca vistos ou nos que ele não compreendeu).
 
 ## Regras
 

@@ -18,9 +18,12 @@ Fontes, sem inventar critério:
   - COBERTA: a chave aparece na coluna Questão de algum log em Questoes/Aula/.
 Tamanho pelo texto da questão (enunciado + alternativas): curta (até 600 caracteres), média (até 1.400), grande.
 Sorteio: cota por matéria no formato CE 2026 (FORMATO, abaixo; o de SEFAZ RS/SEFAZ RS.md), mistura de tamanhos 30/45/25, não
-cobertas primeiro, provas antes do TEC, embaralhado com semente = data de hoje (+ --semente). Só lê.
+cobertas primeiro, depois prioridade do protocolo `.agents/skills/_shared/busca-questoes.md` (seção 4: ano, incidência
+em provas FCC, erro e acerto recente do Pedro) e cotas por fonte (seção 3), embaralhado com semente = data de hoje
+(+ --semente). `--sem-pesos` volta ao critério antigo (provas antes do TEC). Só lê.
 """
 import argparse
+import importlib.util
 import random
 import re
 import unicodedata
@@ -112,10 +115,85 @@ def ler_provas():
             if not link:
                 continue
             t, n = tamanho("\n".join(corpo))
+            ano, fiscal = ano_cargo(prova, True)
             out.append(dict(chave=f"{prova}#Q{m.group(1)}", fonte="prova", nota=link[0], heading=link[1],
+                            ano=ano, fiscal=fiscal,
                             gab=g.group(1), tam=t, chars=n, onde=f"{f.relative_to(VAULT)}:{a + 1}",
                             tema=cab.split("—", 1)[-1].strip()[:90]))
     return out
+
+
+RE_FISCAL = re.compile(r"Auditor|Fiscal|Receita|SEFAZ|SEFIN|Tributos|AFTM|AFRE|Tributári|ISS|Fazenda")
+RE_PROVA_STEM = re.compile(r"^(\S+)\s+(\d{4})\s+-\s+(.+?)\s+-\s+(.+?)(?:\s+\((.*?)\))?$")
+RE_TEC_HDR = re.compile(r"^(\S+)\s+(.*?)(?:\s+\((.*?)\))?\s*(\d{4})?\s*$")
+
+
+def ano_cargo(texto, prova):
+    """(ano, cargo_fiscal) do nome da prova (`FCC 2025 - Órgão - Cargo`) ou do cabeçalho do TEC (`FCC Cargo (Órgão) 2024`)."""
+    if prova:
+        m = RE_PROVA_STEM.match(texto)
+        ano = int(m.group(2)) if m else None
+    else:
+        m = RE_TEC_HDR.match(texto)
+        ano = int(m.group(4)) if m and m.group(4) else None
+    return ano, bool(RE_FISCAL.search(texto))
+
+
+def logs_por_heading():
+    """`nota#heading` normalizado → [(data, resultado)] das linhas dos logs de Questoes/Aula/."""
+    por = {}
+    for f in AULA.glob("*.md"):
+        m = re.match(r"(\d{4}-\d{2}-\d{2})", f.stem)
+        if not m:
+            continue
+        for linha in nfc(f.read_text(encoding="utf-8")).split("\n"):
+            if not linha.startswith("| ") or "[[" not in linha:
+                continue
+            col = [c.strip() for c in linha.strip().strip("|").split("|")]
+            lk = RE_LINK.search(col[1]) if len(col) >= 8 else None
+            if lk:
+                por.setdefault(norm(f"{lk.group(1)}#{lk.group(2)}"), []).append((m.group(1), col[7].lower()))
+    return por
+
+
+def incidencia_fcc():
+    """`nota#heading` normalizado → nº de provas FCC que cobraram o heading (provas-recorrencia.py)."""
+    try:
+        spec = importlib.util.spec_from_file_location("provas_recorrencia", Path(__file__).parent / "provas-recorrencia.py")
+        pr = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(pr)
+        inc = {}
+        for r in pr.linhas_registro(PROVAS):
+            if r["prova"].startswith("FCC") and pr.valida(r):
+                inc.setdefault(norm(f"{r['nota']}#{r['heading']}"), set()).add(r["prova"])
+        return {k: len(v) for k, v in inc.items()}
+    except Exception:       # sem a incidência, o fator fica 1,0
+        return {}
+
+
+def pesar(banco):
+    """prioridade (seção 4 do protocolo) e fonte/cota (seção 3) em cada questão."""
+    logs, inc, hoje = logs_por_heading(), incidencia_fcc(), date.today()
+    for q in banco:
+        hk = norm(f"{q['nota']}#{q['heading']}")
+        regs = logs.get(hk, [])
+        errou = any(r.startswith("err") for _, r in regs)
+        acertou_14d = any(r.startswith("cert") and (hoje - date.fromisoformat(d)).days <= 14 for d, r in regs)
+        p = 1.5 if (q["ano"] or 0) >= 2024 else 1.0 if (q["ano"] or 0) >= 2020 else 0.6
+        p *= 1.5 if inc.get(hk, 0) >= 2 else 1.0
+        p *= 1.5 if errou else 1.0
+        p *= 0.7 if acertou_14d else 1.0
+        q["prioridade"] = p
+        # uma categoria só por questão, na ordem da seção 1: fila/erros (heading que o Pedro errou) ->
+        # prova FCC fiscal -> TEC FCC fiscal -> TEC outros cargos
+        if errou:
+            q["cat"] = "fila"
+        elif q["fonte"] == "prova" and q["fiscal"]:
+            q["cat"] = "prova"
+        elif q["fonte"] == "TEC" and q["fiscal"]:
+            q["cat"] = "tec_fiscal"
+        else:
+            q["cat"] = "tec_outros"
 
 
 def mapa_pontos(arq):
@@ -163,11 +241,13 @@ def ler_tec():
                 continue
             bloco = linhas[a + 1:b]
             gl = next((l for l in bloco if l.startswith("Gabarito:")), "")
-            g = re.search(r"Gabarito:\s*([A-E]|Certo|Errado)\b", gl)
+            g = re.search(r"Gabarito:\s*\**\s*([A-E]|Certo|Errado)\b", gl)
             corpo = [l for l in bloco if not l.startswith(("Gabarito:", "## "))]
             t, n = tamanho("\n".join(corpo))
             nota, h = mapa[m.group(2)]
+            ano, fiscal = ano_cargo(m.group(3), False)
             out.append(dict(chave=f"{idc.group(1)}:Q{m.group(1)}", fonte="TEC", nota=nota, heading=h,
+                            ano=ano, fiscal=fiscal,
                             gab=g.group(1) if g else "sem", tam=t, chars=n, onde=f"{f.relative_to(VAULT)}:{a + 1}",
                             tema=m.group(3)[:90]))
     return out
@@ -207,8 +287,10 @@ def repartir(n, pesos, rnd):
     return {k: v for k, v in base.items() if v}
 
 
-def sortear(banco, n, sem, filtro):
+def sortear(banco, n, sem, filtro, sem_pesos=False):
     rnd = random.Random(f"{date.today().isoformat()}-{sem}")
+    if not sem_pesos:       # protocolo, seções 2/3: o simulado só usa gabarito oficial ou confiável
+        banco = [q for q in banco if q["gab"] != "sem"]
     por_nota = {}
     for q in banco:
         por_nota.setdefault(q["nota"], []).append(q)
@@ -227,19 +309,68 @@ def sortear(banco, n, sem, filtro):
     rnd.shuffle(tamanhos)
     for qs in por_nota.values():
         rnd.shuffle(qs)
-        qs.sort(key=lambda q: (q["coberta"], q["gab"] == "sem", q["fonte"] != "prova"))
+        for q in qs:
+            q["_rnd"] = rnd.random()
+        if sem_pesos:      # comportamento antigo: provas antes do TEC
+            qs.sort(key=lambda q: (q["coberta"], q["gab"] == "sem", q["fonte"] != "prova"))
+        else:              # protocolo seção 4: amostragem ponderada (chave = u^(1/prioridade)), não cobertas primeiro
+            for q in qs:
+                q["_key"] = q["_rnd"] ** (1 / q["prioridade"])
+            qs.sort(key=lambda q: (q["coberta"], -q["_key"]))
+    restante = {} if sem_pesos else cotas_fonte(n)
     escolha, usadas = [], set()
     vagas = [k for k, v in cota.items() for _ in range(v)]
     rnd.shuffle(vagas)
     for k, t in zip(vagas, tamanhos):
         hs = {q["heading"] for q in escolha if q["nota"] == k}
         livres = [q for q in por_nota[k] if q["chave"] not in usadas]
-        q = (next((q for q in livres if q["tam"] == t and q["heading"] not in hs), None)
-             or next((q for q in livres if q["heading"] not in hs), None) or (livres[0] if livres else None))
+        q = achar(livres, t, hs, restante)
         if q:
             escolha.append(q)
             usadas.add(q["chave"])
+            if restante:
+                restante[q["cat"]] -= 1       # negativo = teto relaxado (q["_estouro"])
     return escolha, cota
+
+
+def achar(livres, t, hs, restante):
+    """Sem pesos: primeira da ordem (tamanho e heading novo primeiro). Com pesos: a cota por fonte é TETO em
+    todas as etapas; a fila/erros é a primeira a receber vaga (nunca passa da cota); entre as demais com vaga
+    e candidato vence a de maior saldo; só sem nenhuma, o teto é relaxado."""
+    if not restante:
+        for filtra_tam, filtra_h in [(True, True), (False, True), (False, False)]:
+            for q in livres:
+                if (not filtra_tam or q["tam"] == t) and (not filtra_h or q["heading"] not in hs):
+                    return q
+        return None
+    etapas = [(True, True, True), (True, False, True), (True, False, False),
+              (False, True, True), (False, False, True), (False, False, False)]
+    for com_teto, filtra_tam, filtra_h in etapas:
+        melhor = {}          # primeiro candidato (na ordem ponderada) de cada fonte
+        for q in livres:
+            c = q["cat"]
+            if c in melhor or (com_teto and restante.get(c, 0) <= 0):
+                continue
+            if c == "fila" and restante.get(c, 0) <= 0:     # a fila nunca passa da cota (nem com teto relaxado)
+                continue
+            if (filtra_tam and q["tam"] != t) or (filtra_h and q["heading"] in hs):
+                continue
+            melhor[c] = q
+        if melhor:
+            q = max(melhor.values(), key=lambda x: (x["cat"] == "fila", restante.get(x["cat"], 0), x["_key"]))
+            q["_estouro"] = not com_teto
+            return q
+    return None
+
+
+def cotas_fonte(n):
+    """Seção 3 do protocolo. O banco do simulado só tem FCC, então 'outras bancas' (5%) vai para o TEC fiscal."""
+    fila, prova, outros = int(n * 0.15), round(n * 0.30), round(n * 0.15)
+    return {"fila": fila, "prova": prova, "tec_outros": outros, "tec_fiscal": n - fila - prova - outros}
+
+
+ROTULO = {"prova": "prova FCC fiscal", "tec_fiscal": "TEC FCC fiscal", "tec_outros": "TEC outros cargos",
+          "fila": "fila/erros"}
 
 
 def norm(s):
@@ -254,11 +385,15 @@ def main():
     ap.add_argument("--semente", default="0")
     ap.add_argument("--incluir-cobertas", action="store_true")
     ap.add_argument("--especifico", action="store_true", help="só o bloco específico do formato CE")
+    ap.add_argument("--sem-pesos", action="store_true",
+                    help="comportamento antigo: não cobertas, depois provas antes do TEC (sem prioridade nem cotas por fonte)")
     a = ap.parse_args()
     cob = cobertas()
     banco = ler_provas() + ler_tec()
     for q in banco:
         q["coberta"] = q["chave"] in cob
+    if not a.sem_pesos:
+        pesar(banco)
     filtro = [x.strip() for x in a.materias.split(",")] if a.materias else None
     if a.especifico:
         filtro = [n for g in ESPECIFICO for n in FORMATO[g][1]]
@@ -280,10 +415,19 @@ def main():
             return
     if not a.incluir_cobertas:
         banco = [q for q in banco if not q["coberta"]]
-    escolha, cota = sortear(banco, a.sortear, a.semente, filtro)
+    escolha, cota = sortear(banco, a.sortear, a.semente, filtro, a.sem_pesos)
     print(f"SIMULADO — {len(escolha)} questões · semente {date.today().isoformat()}-{a.semente}")
     print("Cotas: " + " · ".join(f"{k.split(' - ', 1)[-1]} {v}" for k, v in sorted(cota.items(), key=lambda x: -x[1])))
     print("Tamanhos: " + " · ".join(f"{t} {sum(q['tam'] == t for q in escolha)}" for t in MISTURA))
+    if not a.sem_pesos:
+        alvo = cotas_fonte(a.sortear)
+        anos = [q["ano"] for q in escolha if q["ano"]]
+        estouro = sum(bool(q.get("_estouro")) for q in escolha)
+        print("Fontes (obtido/cota): " + " · ".join(f"{ROTULO[c]} {sum(q['cat'] == c for q in escolha)}/{alvo[c]}" for c in ROTULO)
+              + f" | anos {min(anos) if anos else '?'}–{max(anos) if anos else '?'}"
+              + (f" | teto relaxado em {estouro} (sem candidato de outra fonte)" if estouro else ""))
+        print(f"anos: 2024+ {sum(a >= 2024 for a in anos)} · 2020-23 {sum(2020 <= a < 2024 for a in anos)}"
+              f" · <2020 {sum(a < 2020 for a in anos)}")
     for i, q in enumerate(escolha, 1):
         print(f"\n{i}. {q['chave']} · {q['fonte']} · {q['tam']} ({q['chars']}) · gab {q['gab']}"
               f"\n   [[{q['nota']}#{q['heading']}]]\n   {q['onde']} · {q['tema']}")

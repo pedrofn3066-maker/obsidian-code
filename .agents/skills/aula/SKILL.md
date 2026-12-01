@@ -103,6 +103,8 @@ Sem Palácio da Memória, a menos que ele peça (isso é do `/tutor`).
 
 **O que entra.** Siga o alvo: pelo menos **2 dos 3 itens** são de conceito **reincidente**, quando há. Reincidente que volta usa **outro ângulo** (definição, caso prático, exceção, comparação, sequência) e outra redação; o erro dele vira o distrator mais tentador, e a direção LITERAL × TROCADO decide se o item é cópia fiel ou detalhe trocado. Cada lote cobre pontos diferentes dos anteriores. Alvo esgotado: conceitos, números e prazos, listas e sujeitos, exceções, comparações, sequência. Pelo menos **1 item por lote** sobre algo que a nota omitiu ou resumiu, quando houver. A partir do intermediário, pelo menos 1 item usa ponto de caderno, quando o território tem.
 
+**Banco de questões.** Siga `_shared/busca-questoes.md` (ordem de fontes, filtros, cotas, diversificação, anti-repetição, dificuldade, checklist FCC). Estilo de referência: `Questoes/Provas/FCC*.md`, preferindo SEFAZ/ISS e ano recente; passe o checklist FCC (seção 8) antes de enviar. Índice: `python3 PY/banco-questoes.py --buscar --heading "<heading>" --banca FCC --fiscal`.
+
 **Níveis.** Fonte única; `/revisao`, `/slot`, `/vespera` e `/caderno` apontam para cá.
 
 | Nível | O item | Tamanho | Fonte |
@@ -180,7 +182,7 @@ Cada linha vai no **heading mais específico do território** onde o conceito es
 
 ## Passo 8 — fechar a sessão (relatório geral e Agenda)
 
-Só quando o Pedro avisar que terminou, ou quando você perceber que o estudo acabou e ele disser "sim" para fechar. Leia então [fechamento.md](fechamento.md): relatório geral, calibração e atualização da `Agenda.md` (esta, só com o "sim").
+Só quando o Pedro avisar que terminou, ou quando você perceber que o estudo acabou e ele disser "sim" para fechar. Leia então [fechamento.md](fechamento.md): a linha **Ficha da bateria** (seção 9 de `_shared/busca-questoes.md`), relatório geral, calibração e atualização da `Agenda.md` (esta, só com o "sim").
 
 ## Regras
 
