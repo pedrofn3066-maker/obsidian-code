@@ -26,9 +26,25 @@ espaço para o valor, com o tipo certo (número, data, lista):
 | `banca`     | opcional: FCC, FGV, Cebraspe ou mista                                    |
 | `origem`    | `caderno` (padrão), `simulado` ou `revisao`                              |
 | `obs`       | observação livre e curta, se sobrar algo que `erro_tipo` não capturou    |
+| `bloco_qf`  | bloco do QuestFlow (ex.: `Bloco I`). Não confundir com `bloco`, que é o bloco de pontuação |
+| `prioridade_qf` | prioridade do bloco no QuestFlow: `alta`, `media` ou `baixa` (sem acento) |
+| `acertos_seguros` | acertos com certeza |
+| `acertos_duvida` | acertos no chute ou com dúvida (contam como lacuna) |
+| `erros_desconhecimento` | erros por não saber a regra (falta de teoria) |
+| `erros_desatencao` | erros sabendo a regra (leitura, troca de palavra) |
 
 Abaixo do frontmatter fica a seção **Erros a revisar**, para anotar em texto livre
 a regra ou pegadinha que causou o erro.
+
+**Contadores do QuestFlow** (desde 01/12/2026, opcionais): `acertos_seguros` +
+`acertos_duvida` = `acertos`; `erros_desconhecimento` + `erros_desatencao` =
+`total` − `acertos`. `erro_tipo` continua sendo a causa dominante. Notas antigas
+não têm esses campos e ficam como estão: o painel [[Lacunas]] só usa a nota que
+tem pelo menos um contador maior que zero (campo ausente = 0). As linhas
+`- Assunto — a/t` da seção continuam alimentando o Plano do dia; a tabela
+**Regras dos erros** logo abaixo (Regra cobrada | Dispositivo | Pegadinha FCC |
+Questão TEC | Classe) é a que vai para o caderno de erros. Sem artigo
+conferido, escreva `dispositivo pendente`.
 
 ## Instalação
 
@@ -42,7 +58,7 @@ Já feita neste cofre:
    `Questoes/Diario`, abra a paleta de comandos (Cmd/Ctrl+P) → **Templates:
    Insert template** → escolha **Questões - Caderno**.
 4. Tipos de propriedade registrados (`.obsidian/types.json`) para que `total`,
-   `acertos` e `tempo_min` apareçam como campo numérico, `data` como data e
+   `acertos`, `tempo_min` e os quatro contadores do QuestFlow apareçam como campo numérico, `data` como data e
    `assuntos` como lista de chips.
 
 ## Uso diário

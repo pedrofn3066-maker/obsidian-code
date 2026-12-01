@@ -4,10 +4,16 @@ data:
   "{ date:YYYY-MM-DD }":
 materia:
 bloco:
+bloco_qf:
+prioridade_qf:
 assuntos:
 slot:
 total:
 acertos:
+acertos_seguros: 0
+acertos_duvida: 0
+erros_desconhecimento: 0
+erros_desatencao: 0
 tempo_min:
 erro_tipo:
 banca:
@@ -19,3 +25,9 @@ tec:
 ## Erros a revisar
 
 - 
+
+### Regras dos erros
+
+| Regra cobrada | Dispositivo | Pegadinha FCC | Questão TEC | Classe |
+| --- | --- | --- | --- | --- |
+|  |  |  |  |  |
