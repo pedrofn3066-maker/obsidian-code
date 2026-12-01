@@ -30,6 +30,7 @@ Quem estuda não precisa abrir isto. Abra só para **procurar uma coisa específ
 | `Análise/` | raiz | Em 06/11: painel de Análise Quantitativa (TRI, Bayes, Brier, grafo) e as 5 notas de método. Consulta, não uso diário; `PY/analise-painel.py` já grava em `Detalhes/Análise/Análise.md` |
 | `skills-desativadas/copilot-raiz-2026-11-05/` | `copilot/` na raiz | Em 06/11: o plugin Copilot recriou `copilot/skills` na raiz (fora do git). O plugin saiu da lista de ativos em 06/11 |
 | `scratch-2026-11-10/` | `scratch/` na raiz | Em 10/11: rascunho de outro agente (11h33–11h39), com backup e teste da P1 de Direito Administrativo (`P1_Direito_Administrativo_backup.md`, `P1_test.md`, cerca de 2 MB) e os scripts `apply_to_p1.py`, `backup_p1.py`, `blocks_data.py` e `test_apply.py`. Nenhuma nota ou script usa |
+| `Painel/Histórico do progresso.md` | (nova) | Em 01/12: uma linha por dia do painel Progresso do Nexus (tópicos em dia, a revisar, sem teste, não vistos), gravada pelo `PY/progresso-vault.py --json`. Não edite à mão |
 
 ## Pastas técnicas escondidas da barra lateral
 

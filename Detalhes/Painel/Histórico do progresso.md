@@ -1,0 +1,13 @@
+---
+tipo: painel
+---
+# Histórico do progresso
+
+Uma linha por atualização do painel [Progresso do Nexus](https://claude.ai/artifact/6Gf6nFPVSjm5NCjZu71nfA),
+gravada pelo `PY/progresso-vault.py --json` ("atualiza o painel"). Não edite à mão: rodar de novo no mesmo dia
+troca a linha do dia. *Em dia (peso)* soma a importância dos tópicos em dia (peso do tópico na matéria × peso da
+matéria no edital), em % do cofre inteiro.
+
+| Data | Notas | Tópicos | Em dia | A revisar | Sem teste | Não visto | Em dia (%) | Em dia (peso) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01/12/2026 | 25 | 411 | 129 | 74 | 123 | 85 | 31,4% | 47,8% |

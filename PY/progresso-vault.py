@@ -6,6 +6,9 @@ progresso-vault.py — fotografia do que já foi visto no cofre, o que falta e q
     python3 PY/progresso-vault.py --json SAIDA    # grava os dados (JSON) para o painel gráfico
     python3 PY/progresso-vault.py --data 2026-11-02
 
+Com --json também grava uma linha por dia em Detalhes/Painel/Histórico do progresso.md (rodar de novo no
+mesmo dia troca a linha do dia, não duplica). É o registro do painel ao longo do tempo; não edite à mão.
+
 Reaproveita a lógica de PY/plano-dia.py (mesmo checklist, mesmo casamento de heading e de caderno,
 mesma classificação), então o número daqui bate com o que o Plano do dia recomenda. Só lê.
 
@@ -27,6 +30,20 @@ from datetime import date
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
+HISTORICO = RAIZ / "Detalhes" / "Painel" / "Histórico do progresso.md"
+CAB_HIST = """---
+tipo: painel
+---
+# Histórico do progresso
+
+Uma linha por atualização do painel [Progresso do Nexus](https://claude.ai/artifact/6Gf6nFPVSjm5NCjZu71nfA),
+gravada pelo `PY/progresso-vault.py --json` (\"atualiza o painel\"). Não edite à mão: rodar de novo no mesmo dia
+troca a linha do dia. *Em dia (peso)* soma a importância dos tópicos em dia (peso do tópico na matéria × peso da
+matéria no edital), em % do cofre inteiro.
+
+| Data | Notas | Tópicos | Em dia | A revisar | Sem teste | Não visto | Em dia (%) | Em dia (peso) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+"""
 spec = importlib.util.spec_from_file_location("plano_dia", RAIZ / "PY" / "plano-dia.py")
 pd = importlib.util.module_from_spec(spec)
 sys.modules["plano_dia"] = pd
@@ -108,6 +125,24 @@ def resumo(materias, hoje):
     return materias
 
 
+def gravar_historico(hoje, materias, por):
+    """Upsert da linha do dia na tabela do Histórico do progresso (ordem por data, mais nova no fim)."""
+    n = sum(por.values()) or 1
+    imp = sum(t["imp"] for m in materias for t in m["topicos"] if t["estado"] == "em_dia")
+    pct = lambda x: f"{x:.1f}".replace(".", ",") + "%"
+    linha = (f"| {hoje.strftime('%d/%m/%Y')} | {len(materias)} | {n} | {por.get('em_dia', 0)} | {por.get('revisar', 0)} | "
+             f"{por.get('sem_teste', 0)} | {por.get('nao_visto', 0)} | {pct(por.get('em_dia', 0) / n * 100)} | {pct(imp)} |")
+    txt = HISTORICO.read_text(encoding="utf-8") if HISTORICO.exists() else CAB_HIST
+    cab, _, corpo = txt.partition("| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n")
+    linhas = [l for l in corpo.splitlines() if l.startswith("| ") and not l.startswith(f"| {hoje.strftime('%d/%m/%Y')} ")]
+    linhas.append(linha)
+    linhas.sort(key=lambda l: date(*map(int, reversed(l[2:12].split("/")))))
+    HISTORICO.parent.mkdir(parents=True, exist_ok=True)
+    HISTORICO.write_text(cab + "| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n" + "\n".join(linhas) + "\n",
+                         encoding="utf-8")
+    print(f"histórico: {HISTORICO.relative_to(RAIZ)}")
+
+
 def main():
     ap = argparse.ArgumentParser(description="Progresso do cofre")
     ap.add_argument("--data")
@@ -130,6 +165,7 @@ def main():
                   for m in materias for t in m["topicos"]]
         Path(a.json).with_name("nexus-topicos.json").write_text(json.dumps(linhas, ensure_ascii=False), encoding="utf-8")
         print(f"gravado: {a.json}")
+        gravar_historico(hoje, materias, por)
 
 
 if __name__ == "__main__":
