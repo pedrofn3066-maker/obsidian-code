@@ -37,6 +37,80 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 30/11
+
+> [!calendar]- 📅 30/11/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 30/11 21:06 · Direito Administrativo · Treino de Formalização dos contratos (Lei 14.133, art. 95) pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — Entrega imediata dispensa termo de contrato qualquer que seja o valor; contrato verbal só vale em pronto pagamento até o teto
+> > Um órgão estadual adquiriu equipamentos laboratoriais no valor de R$ 280.000,00, por pregão eletrônico, para entrega imediata e integral em 15 dias, sem obrigações futuras nem assistência técnica. Paralelamente, contratou verbalmente serviço de manutenção elétrica de pronto pagamento no valor de R$ 80.000,00 em regime de adiantamento. À luz da Lei nº 14.133/2021 (arts. 95 e ss.), quanto à formalização:
+> >
+> > (A) ambos os ajustes exigem obrigatoriamente instrumento formal de contrato, pois superam o limite da dispensa em razão do valor.
+> > (B) <mark style="background:#affad1">na compra dos equipamentos, o termo de contrato pode ser substituído por nota de empenho ou ordem de fornecimento, independentemente do valor; já o contrato verbal é nulo e de nenhum efeito.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">na compra dos equipamentos, a substituição do termo de contrato é vedada pelo valor envolvido; o contrato verbal de pronto pagamento é válido por estar em regime de adiantamento.</mark>
+> > (D) apenas a contratação de obras admite substituição do instrumento contratual por carta-contrato ou nota de empenho, sendo válido o contrato verbal até o limite da dispensa de serviços comuns.
+> > (E) na compra, a substituição só é válida até R$ 100.000,00; o contrato verbal pode ser convalidado por simples apostila após a liquidação da despesa.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Pelo art. 95, II, o termo de contrato pode ser substituído por nota de empenho ou ordem de fornecimento nas ==compras com entrega imediata e integral== (sem obrigações futuras, inclusive assistência técnica), <span class="g-cond">independentemente de seu valor</span> — logo vale para os R$ 280 mil.
+> > > Já o ==contrato verbal é nulo e de nenhum efeito== (art. 95, § 2º), salvo pequenas compras ou pronto pagamento de até <span class="g-num">R$ 10.000,00</span> (R$ 13.098,41 atualizado), nunca R$ 80 mil.
+> > > A (C) inverteu os dois tetos: inventou teto para a entrega imediata (que não tem teto) e esqueceu o teto do contrato verbal.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Hipótese (art. 95) | Regra | Tem teto de valor? |
+> > > | --- | --- | --- |
+> > > | Substituição do instrumento na dispensa por valor (inc. I) | Pode usar empenho/carta-contrato | Sim (teto do art. 75, I e II) |
+> > > | Substituição em compra com entrega imediata e integral sem obrigações futuras (inc. II) | Pode usar empenho/ordem de compra | **Não** (`independentemente de seu valor`) |
+> > > | Contrato verbal de pequenas compras ou pronto pagamento (§ 2º) | Exceção à nulidade absoluta | **Sim** (R$ 10 mil na lei / R$ 13.098,41 atualizado) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar onde existe teto: a entrega imediata sem obrigações futuras não tem limite de valor; o contrato verbal tem teto baixo.
+> >
+> > > [!tip] 💡 Macete
+> > > Entrega imediata sem futuro = ==qualquer valor== (usa empenho). Contrato verbal = ==só miudeza== (até R$ 10 mil / R$ 13 mil).
+> >
+> > > [!quote]- 📜 Texto literal — art. 95, II e § 2º, Lei 14.133/2021
+> > > Art. 95. O instrumento de contrato é obrigatório, salvo nas seguintes hipóteses, em que a Administração poderá substituí-lo por outro instrumento hábil, como carta-contrato, nota de empenho de despesa, autorização de compra ou ordem de execução de serviço: (...) II - compras com entrega imediata e integral dos bens adquiridos e dos quais não resultem obrigações futuras, inclusive quanto a assistência técnica, independentemente de seu valor. (...) § 2º É nulo e de nenhum efeito o contrato verbal com a Administração, salvo o de pequenas compras ou o de prestação de serviços de pronto pagamento, assim entendidos aqueles de valor não superior a R$ 10.000,00 (dez mil reais).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]]
+> > > **Fonte:** MATERIAS/P1 - Direito Administrativo.md:3943, 4066, 4068
+>
+> > [!question]- 30/11 21:06 · Direito Administrativo · Treino de Duração dos contratos (Lei 14.133, art. 106) pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — Serviços e fornecimentos contínuos (incl. software) têm prazo inicial de até 5 anos
+> > Determinado órgão público estadual pretende celebrar contrato administrativo para fornecimento de plataforma de segurança cibernética com suporte técnico contínuo e especializado 24x7 pelo prazo inicial de 36 meses. De acordo com a Lei nº 14.133/2021 (art. 106), esse prazo de vigência inicial é
+> >
+> > (A) ilegal, porque contratos envolvendo programas de informática têm teto máximo inicial de 12 meses, prorrogável até 48 meses.
+> > (B) ilegal, pois a contratação de serviços e fornecimentos contínuos é adstrita ao exercício financeiro do orçamento vigente, vedada vigência plurianual inicial.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">legal apenas se houver investimento permanente do contratado reversível ao patrimônio público, caso em que o limite é de 36 meses.</mark>
+> > (D) legal apenas por dispensa de licitação com fundamento no art. 75, vedado na modalidade pregão ou concorrência.
+> > (E) <mark style="background:#affad1">compatível com a legislação, que autoriza celebrar contratos de serviços e fornecimentos contínuos — inclusive aluguel de equipamentos e utilização de programas de informática — com prazo inicial de até 5 anos.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Nos termos do art. 106 da Lei nº 14.133/2021, a Administração pode celebrar contratos de ==serviços e fornecimentos contínuos== com prazo inicial de <span class="g-prazo">até 5 anos</span> (prorrogáveis sucessivamente até 10 anos pelo art. 107), aplicando-se expressamente ao ==aluguel de equipamentos e à utilização de programas de informática== (§ 2º). Logo, 36 meses (3 anos) cabe perfeitamente.
+> > > A (C) misturou com contrato que gera receita ou de eficiência com investimento (art. 110, II), cujo prazo vai até 35 anos (não 36 meses) e exige benfeitorias permanentes reversíveis.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Tipo de contrato | Prazo máximo | Base |
+> > > | --- | --- | --- |
+> > > | Serviços e fornecimentos contínuos (incl. aluguel de equipamentos e software) | Até **5 anos** iniciais (prorrogável até **10 anos**) | Arts. 106 e 107 |
+> > > | Gera receita ou eficiência **com investimento** (benfeitorias reversíveis) | Até **35 anos** (sem investimento: até 10 anos) | Art. 110, I e II |
+> > > | Sistemas estruturantes de TI (operação continuada) | Até **15 anos** | Art. 114 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Misturar a regra geral de serviços contínuos/software (art. 106, até 5 anos) com os requisitos do art. 110 (contrato que gera receita com benfeitorias reversíveis).
+> >
+> > > [!tip] 💡 Macete
+> > > Serviço contínuo / software (art. 106): nasce até ==5 anos== e estica até ==10 anos==; investimento reversível é coisa de receita/eficiência (10 ou 35 anos).
+> >
+> > > [!quote]- 📜 Texto literal — art. 106, caput e § 2º, Lei 14.133/2021
+> > > Art. 106. A Administração poderá celebrar contratos com prazo de até 5 (cinco) anos nas hipóteses de serviços e fornecimentos contínuos (...) § 2º Aplica-se o disposto neste artigo ao aluguel de equipamentos e à utilização de programas de informática.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Duração e execução dos contratos (arts. 105 a 123)]]
+> > > **Fonte:** MATERIAS/P1 - Direito Administrativo.md:4195, 4250, 4255 · 107462548:Q21
+
 ### 23/11
 
 > [!calendar]- 📅 23/11/2026 (4 dúvidas · clique para expandir)

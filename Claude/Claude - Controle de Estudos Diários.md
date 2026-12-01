@@ -45,6 +45,16 @@ tags:
 >   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
 >   * **Assunto:** 2027–2028: IBS divide 0,1% em 0,05% estadual + 0,05% municipal e CBS cai 0,1 p.p. (lote P4 da /slot S5).
 >   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Constitucional|P1 - Direito Constitucional]]
+>   * **Assunto:** MI coletivo por mora na revisão geral anual é cabível, mas Judiciário só declara mora e determina manifestação do Executivo (lote P5 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta, com quadro).
+>   * **Assunto:** Regime comum: superpreferência vai até 3× a RPV; cessão dispensa anuência e afasta §§ 2º e 3º (lote P5 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]
+>   * **Assunto:** Entrega imediata dispensa termo de contrato qualquer que seja o valor; contrato verbal só vale em pronto pagamento até o teto (lote P5 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (análise enxuta, com quadro).
+>   * **Assunto:** Serviços e fornecimentos contínuos (incl. software) têm prazo inicial de até 5 anos (lote P5 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (análise enxuta, com quadro).
 
 > [!calendar]- 📅 29/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Direito Financeiro|P1 - Direito Financeiro]]

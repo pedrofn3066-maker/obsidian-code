@@ -8,6 +8,35 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 30/11
+
+> [!question]- 30/11/2026 · P1 - Direito Constitucional · MI coletivo por mora na revisão geral anual é cabível, mas Judiciário só declara mora e determina manifestação do Executivo (análise enxuta do lote P5 da /slot S4)
+> **Explicação do Tutor:**
+> Falta norma do art. 37, X? O remédio é ==Mandado de Injunção== (e não MS). Só que no mérito o STF trava na ==separação de Poderes== (Tema 624): ==declara a mora e manda o Executivo se manifestar fundamentadamente== — jamais ordena PL ou fixa índice.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ação | Cabimento na omissão do art. 37, X | O que o Judiciário faz no mérito |
+> > | --- | --- | --- |
+> > | Mandado de Injunção Coletivo | **Admissível** | Declara mora + determina manifestação fundamentada do Executivo |
+> > | Mandado de Segurança Coletivo | Inadmissível (não supre norma faltante) | — |
+> > | Pedido de índice ou envio de PL | Improcedente | Súmula Vinculante 37 / separação de Poderes |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Constitucional#Jurisprudência: remédios constitucionais]] — Questoes/Cadernos/Direito Constitucional/2026-10-23 C01 DCON (Ninja - FCC) - Guruja.md:238 (Tema 624 não está na nota de P1 - Direito Constitucional)
+
+> [!question]- 30/11/2026 · P1 - Direito Constitucional · Regime comum: superpreferência vai até 3× a RPV; cessão dispensa anuência e afasta §§ 2º e 3º (análise enxuta do lote P5 da /slot S4)
+> **Explicação do Tutor:**
+> No regime comum (art. 100, § 2º), a superpreferência vai até ==3× a RPV== (o quíntuplo é só no regime especial do ADCT 102). E pela regra do § 13, o credor cede ==sem anuência do devedor==, mas o cessionário ==não leva nem a superpreferência (§ 2º) nem a RPV (§ 3º)==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ponto | Regime Comum (art. 100, CF) | Regime Especial (ADCT, art. 102, § 2º) |
+> > | --- | --- | --- |
+> > | Teto da superpreferência | **3× a RPV** (triplo) | **5× a RPV** (quíntuplo) |
+> > | Cessão de precatório (§ 13) | Independe da concordância do devedor | Cessionário **perde** superpreferência (§ 2º) e RPV (§ 3º) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Constitucional#Dos Precatórios (art. 100 da CF/1988)]] — MATERIAS/P1 - Direito Constitucional.md:3387, 3398, 3438, 3459
+
 ### 29/11
 
 > [!question]- 29/11/2026 · P1 - Direito Constitucional · reconsideração administrativa não interrompe o prazo do MS (análise enxuta do lote P2 da /slot S4)

@@ -8,6 +8,36 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 30/11
+
+> [!question]- 30/11/2026 · P1 - Direito Administrativo · Entrega imediata dispensa termo de contrato qualquer que seja o valor; contrato verbal só vale em pronto pagamento até o teto (análise enxuta do lote P5 da /slot S4)
+> **Explicação do Tutor:**
+> No art. 95, separe duas portas: ==compra com entrega imediata e integral sem obrigações futuras== (inclusive assistência técnica) dispensa o termo de contrato ==independentemente do valor==; já ==contrato verbal== só escapa da nulidade em pequenas compras/pronto pagamento até ==R$ 10 mil== na lei (R$ 13.098,41 atualizado).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Hipótese (art. 95) | Regra | Tem teto de valor? |
+> > | --- | --- | --- |
+> > | Substituição do instrumento na dispensa por valor (inc. I) | Pode usar empenho/carta-contrato | Sim (teto do art. 75, I e II) |
+> > | Substituição em compra com entrega imediata e integral sem obrigações futuras (inc. II) | Pode usar empenho/ordem de compra | **Não** (`independentemente de seu valor`) |
+> > | Contrato verbal de pequenas compras ou pronto pagamento (§ 2º) | Exceção à nulidade absoluta | **Sim** (R$ 10 mil na lei / R$ 13.098,41 atualizado) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]] — MATERIAS/P1 - Direito Administrativo.md:3943, 4066, 4068
+
+> [!question]- 30/11/2026 · P1 - Direito Administrativo · Serviços e fornecimentos contínuos (incl. software) têm prazo inicial de até 5 anos (análise enxuta do lote P5 da /slot S4)
+> **Explicação do Tutor:**
+> Contrato contínuo (incl. ==aluguel de equipamentos e programas de informática==) tem vigência inicial de ==até 5 anos== (art. 106, § 2º) e teto de ==10 anos== com prorrogações (art. 107). Benfeitorias permanentes reversíveis pertencem ao art. 110 (gera receita ou eficiência: até 35 anos).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Tipo de contrato | Prazo máximo | Base |
+> > | --- | --- | --- |
+> > | Serviços e fornecimentos contínuos (incl. aluguel de equipamentos e software) | Até **5 anos** iniciais (prorrogável até **10 anos**) | Arts. 106 e 107 |
+> > | Gera receita ou eficiência **com investimento** (benfeitorias reversíveis) | Até **35 anos** (sem investimento: até 10 anos) | Art. 110, I e II |
+> > | Sistemas estruturantes de TI (operação continuada) | Até **15 anos** | Art. 114 |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Administrativo#Duração e execução dos contratos (arts. 105 a 123)]] — MATERIAS/P1 - Direito Administrativo.md:4195, 4250, 4255 · 107462548:Q21
+
 ### 23/11
 
 > [!question]- 23/11/2026 · P1 - Direito Administrativo · vedação à recontratação não impede disputar a licitação (análise enxuta do lote P4 da /slot S4)

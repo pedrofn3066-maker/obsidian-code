@@ -29,6 +29,76 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 30/11
+
+> [!calendar]- 📅 30/11/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 30/11 21:06 · Direito Constitucional · Treino de Jurisprudência: remédios constitucionais (Tema 624) pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — MI coletivo por mora na revisão geral anual é cabível, mas Judiciário só declara mora e determina manifestação do Executivo
+> > Diante da omissão reiterada do Chefe do Executivo em encaminhar projeto de lei para revisão geral anual da remuneração dos servidores públicos (art. 37, X, da CF), o sindicato da categoria impetrou mandado de injunção coletivo pedindo que o Judiciário declare a mora, fixe imediatamente o índice oficial de recomposição inflacionária ou ordene ao Executivo o envio do projeto de lei. Segundo a jurisprudência do STF, esse mandado de injunção coletivo é
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">inadmissível, por se tratar de hipótese exclusiva de mandado de segurança coletivo contra ato omissivo.</mark>
+> > (B) inadmissível, embora a ausência de envio do projeto gere automaticamente direito subjetivo à indenização aos servidores.
+> > (C) admissível, cabendo ao Judiciário, no mérito, suprir a lacuna fixando o índice provisório de correção monetária até a edição da lei.
+> > (D) <mark style="background:#affad1">admissível, porém, no mérito, cabe ao Judiciário tão somente declarar a mora legislativa e determinar que o Poder Executivo se manifeste fundamentadamente sobre a conveniência e possibilidade da recomposição.</mark>
+> > (E) admissível, cabendo ao Judiciário, no mérito, assinar prazo para que o Chefe do Executivo apresente o respectivo projeto de lei ao Legislativo.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > No Tema 624 do STF, o ==mandado de injunção coletivo é cabível== contra a omissão na revisão geral anual (art. 37, X, CF), porém o Judiciário ==não substitui o Executivo==: no mérito, limita-se a <span class="g-cond">declarar a mora e determinar que o Executivo se manifeste fundamentadamente</span> sobre conveniência e possibilidade de recomposição — sem impor envio de projeto de lei nem fixar índice.
+> > > A (A) erra ao negar cabimento ao MI e indicar MS coletivo (MS combate ato, não omissão legislativa de norma regulamentadora); reincidência do erro de 23/10 (`106735526:Q24`).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Ação | Cabimento na omissão do art. 37, X | O que o Judiciário faz no mérito |
+> > > | --- | --- | --- |
+> > > | Mandado de Injunção Coletivo | **Admissível** | Declara mora + determina manifestação fundamentada do Executivo |
+> > > | Mandado de Segurança Coletivo | Inadmissível (não supre norma faltante) | — |
+> > > | Pedido de índice ou envio de PL | Improcedente | Súmula Vinculante 37 / separação de Poderes |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência do caderno C01 (23/10, A→E): confundir improcedência do pedido de aumento/índice com inadmissibilidade do MI, trocando MI por MS.
+> >
+> > > [!tip] 💡 Macete
+> > > MI na revisão geral anual **entra** (é cabível), mas **não manda** enviar PL nem fixa índice: só pede explicação fundamentada ao Executivo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Jurisprudência: remédios constitucionais]]
+> > > **Fonte:** Questoes/Cadernos/Direito Constitucional/2026-10-23 C01 DCON (Ninja - FCC) - Guruja.md:238 (Tema 624 não está na nota de P1 - Direito Constitucional)
+>
+> > [!question]- 30/11 21:06 · Direito Constitucional · Treino de Precatórios — superpreferência e cessão (art. 100, §§ 2º e 13) pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — Regime comum: superpreferência vai até 3× a RPV; cessão dispensa anuência e afasta §§ 2º e 3º
+> > Dona Helena, 65 anos de idade, é titular de precatório de natureza alimentar de R$ 50.000,00 contra Município no regime comum do art. 100 da CF, cuja lei local fixa o teto da RPV em R$ 10.000,00. Posteriormente, antes do pagamento, Dona Helena cede a integralidade desse crédito a um fundo privado de investimentos. Considerando exclusivamente os §§ 2º, 3º e 13 do art. 100 da CF:
+> >
+> > (A) <mark style="background:#affad1">originariamente, até R$ 30.000,00 (triplo da RPV) teriam superpreferência, indo os R$ 20.000,00 restantes à ordem cronológica; contudo, com a cessão, não se aplicam ao cessionário a superpreferência nem o regime de RPV.</mark>
+> > (B) originariamente, todos os R$ 50.000,00 sairiam por superpreferência antes da fila cronológica, e o cessionário herda integralmente essa superpreferência ao adquirir o crédito.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">originariamente, a superpreferência alcançaria até R$ 50.000,00 (quíntuplo da RPV no art. 100), e a cessão dependeria de concordância prévia do Município devedor.</mark>
+> > (D) o crédito alimentar é imune ao regime de precatórios, devendo os R$ 50.000,00 ser pagos por RPV tanto a Dona Helena quanto ao cessionário.
+> > (E) o fracionamento da superpreferência é vedado pelo § 8º do art. 100, embora o cessionário possa aproveitar a RPV até R$ 10.000,00.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > No ==regime comum== (art. 100, § 2º), a superpreferência (alimentar + 60 anos, doença grave ou PcD) vai até <span class="g-num">3× a RPV</span> (`3 × R$ 10 mil = R$ 30 mil`, com fracionamento permitido); os R$ 20 mil restantes seguem a ordem cronológica. Além disso, a ==cessão independe da concordância do devedor==, mas <span class="g-cond">não se aplicam ao cessionário a superpreferência (§ 2º) nem a RPV (§ 3º)</span> (art. 100, § 13).
+> > > A (C) errou duas coisas: importou o ==quíntuplo== do regime especial (ADCT, art. 102, § 2º) para o art. 100, § 2º (que é ==triplo==) e exigiu concordância do devedor na cessão.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Ponto | Regime Comum (art. 100, CF) | Regime Especial (ADCT, art. 102, § 2º) |
+> > > | --- | --- | --- |
+> > > | Teto da superpreferência | **3× a RPV** (triplo) | **5× a RPV** (quíntuplo) |
+> > > | Cessão de precatório (§ 13) | Independe da concordância do devedor | Cessionário **perde** superpreferência (§ 2º) e RPV (§ 3º) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Misturar o triplo do art. 100, § 2º (regime comum) com o quíntuplo do ADCT, art. 102, § 2º (regime especial), e achar que a Fazenda precisa concordar com a cessão.
+> >
+> > > [!tip] 💡 Macete
+> > > Art. ==100== = ==3×== RPV; ADCT ==102== = ==5×== RPV. Cedeu o precatório? Sem anuência do ente, mas ==perde os §§ 2º e 3º==.
+> >
+> > > [!quote]- 📜 Texto literal — art. 100, §§ 2º e 13, CF/88
+> > > § 2º Os débitos de natureza alimentícia cujos titulares, originários ou por sucessão hereditária, tenham 60 (sessenta) anos de idade, ou sejam portadores de doença grave, ou pessoas com deficiência, assim definidos na forma da lei, serão pagos com preferência sobre todos os demais débitos, até o valor equivalente ao triplo fixado em lei para os fins do disposto no § 3º deste artigo, admitido o fracionamento para essa finalidade, sendo que o restante será pago na ordem cronológica de apresentação do precatório.
+> > > § 13. O credor poderá ceder, total ou parcialmente, seus créditos em precatórios a terceiros, independentemente da concordância do devedor, não se aplicando ao cessionário o disposto nos §§ 2º e 3º.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Dos Precatórios (art. 100 da CF/1988)]]
+> > > **Fonte:** MATERIAS/P1 - Direito Constitucional.md:3387, 3398, 3438, 3459
+
 ### 29/11
 
 > [!calendar]- 📅 29/11/2026 (1 dúvida · clique para expandir)
