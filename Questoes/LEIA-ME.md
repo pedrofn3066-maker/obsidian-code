@@ -50,6 +50,13 @@ painel, em *Dados do QuestFlow*. As linhas
 Questão TEC | Classe) é a que vai para o caderno de erros. Sem artigo
 conferido, escreva `dispositivo pendente`.
 
+**Como registrar um bloco do QuestFlow (desde 01/12/2026):** resolva no TEC,
+baixe com o favorito 📚 TEC Caderno (traz acerto e erro de cada questão) e mande
+no chat só as exceções: `Q3 ?, Q7 d, Q12 !` (`?` dúvida, `d` distração, `!` errou
+achando que sabia), com a regra se quiser. Errada sem marca conta como
+desconhecimento; certa sem marca, como acerto seguro. O favorito não baixa a
+anotação do TEC: não adianta marcar lá.
+
 ## Instalação
 
 Já feita neste cofre:
