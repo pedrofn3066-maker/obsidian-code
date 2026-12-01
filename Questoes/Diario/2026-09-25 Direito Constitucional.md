@@ -19,7 +19,7 @@ acertos: 16
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "73% (16/22). Os 6 erros caem todos no bloco Fiscalização/Controle Externo + Finanças Públicas (arts. 70-169) — os dois containers do cofre (Da Fiscalização Contábil... e Sistema Tributário Nacional) já estão em dom 2, e a amostra de hoje (22 questões, 6 subtópicos) confirma esse nível: nem lacuna total, nem domínio pleno. Já registrado em Erradas/ERRO DIREITO CONSTITUCIONAL.md (25/09), com o Pedro confirmando que é gap de conteúdo real (TCU, TCE, orçamento), não padrão comportamental — vale revisar o bloco inteiro (arts. 70-91 e 163-169), não só os pontos específicos errados."
 ---

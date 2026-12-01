@@ -21,7 +21,7 @@ acertos: 18
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: Erro concentrado no eixo "Administração Pública" da CF — arts. 37-38 (2/3) e arts. 39-41 sobre servidores (2/4), 4 erros em 7 questões desse bloco. Amostra pequena, mas o padrão repetido nos dois blocos vizinhos sugere ponto fraco real ali, não ruído isolado. "Dos Princípios Fundamentais" (1/3) tem heading ("Princípios Fundamentais (art. 1º a 4º)") mas sem conteúdo escrito, e não aparece no top do VINTEUM da matéria — baixa prioridade pelo peso.
 ---

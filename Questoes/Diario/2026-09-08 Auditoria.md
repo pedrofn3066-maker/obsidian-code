@@ -19,7 +19,7 @@ acertos: 9
 tempo_min:
 erro_tipo: desatencao
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: 82% no geral (Auditoria Independente 8/10, Auditoria Interna 1/1). Os dois erros caíram justamente nos dois tópicos que você anotou em MATERIAS no mesmo dia — NBC TA 540 (estimativas) e A9 (especialista da administração). A anotação foi correção de erro, não leitura solta. Amostragem 3/3 é o único tópico com amostra suficiente pra sustentar dom alto.
 ---

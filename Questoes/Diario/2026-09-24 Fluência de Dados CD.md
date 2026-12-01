@@ -12,7 +12,7 @@ acertos: 4
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: 100% em 4 questões, amostra pequena mas cobrindo os dois tópicos de maior peso do bloco (Big Data 9,6%, Data Mining 4,5%). Sem lacuna a reportar.
 ---

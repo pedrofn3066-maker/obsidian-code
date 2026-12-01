@@ -1,7 +1,7 @@
 ---
 tipo: caderno
 data: 2026-10-26
-materia: Contabilidade Pública
+materia: CASP
 bloco: Cont. Geral e Pública
 assuntos:
   - "Normas Gerais de Direito Financeiro"
@@ -15,7 +15,7 @@ acertos: 18
 tempo_min:
 erro_tipo: desconhecimento
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "Os 7 erros vêm do bloco de orçamento e Direito Financeiro, cujo conteúdo mora em P1 - Direito Financeiro (não em Contabilidade Pública): Princípios Orçamentários (8/11, 3 erros) concentra a maior parte, e é também o de maior peso no VINTEUM (9,0%, dom 4). Normas Gerais de Direito Financeiro (0/2) é amostra de 2, mas errou as duas; Fundos Especiais (2/3) e Créditos Adicionais (3/4, 6,6%, dom 4) são amostras pequenas. Técnicas e Espécies Orçamentárias (5/5) está sólido. Os erros desta nota não passaram pelo /tec-erros nesta sessão."
 ---

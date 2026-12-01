@@ -13,7 +13,7 @@ acertos: 16
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado — últimos 7 dias)
+origem: TEC
 obs: "Primeira vez que essa nota aparece no Diario (67% no geral). Ponto fraco real: ITIL v4, 50% (6/12) — bem abaixo de Planejamento Estratégico (86%) e Governança de TI (80%)."
 ---
 

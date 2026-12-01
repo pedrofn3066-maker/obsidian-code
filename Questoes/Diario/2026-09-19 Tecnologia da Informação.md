@@ -11,7 +11,7 @@ acertos: 1
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: Uma única questão (Engenharia Cartográfica e de Agrimensura); amostra pequena demais para concluir qualquer coisa.
 ---

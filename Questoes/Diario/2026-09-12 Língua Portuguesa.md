@@ -15,7 +15,7 @@ acertos: 14
 tempo_min: 39
 erro_tipo: desatencao
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: Maior volume de erro é Reescrita de Frases (3/8, 5 erradas) — a matéria já está em dom 3/peso 13,4% no VINTEUM, mas a amostra de hoje aponta ponto fraco específico ainda sem captura. Concordância teve 1 dos 5 erros já revisado na captura de hoje ("cada um" — concordância no singular); os outros 4 seguem sem registro. Coerência e Coesão (2/3) reforça o gap já mapeado como dom 0/peso 5,8% na matéria — nenhuma anotação nova aqui hoje.
 ---

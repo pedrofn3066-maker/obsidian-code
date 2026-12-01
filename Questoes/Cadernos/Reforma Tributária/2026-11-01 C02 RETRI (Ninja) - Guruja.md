@@ -5,6 +5,11 @@ idCaderno: 101518307
 caderno: "C02. RETRI (Ninja) - Guruja"
 materia: "Reforma Tributária"
 questoes: 28
+banca: "TEC"
+bancas: {"TEC": 28}
+ano_min: 2025
+ano_max: 2025
+fiscal_pct: 100
 pontos: "[[Questoes/Pontos/2026-11-01 C02 RETRI (Ninja) - Guruja]]"
 ---
 # Caderno — C02. RETRI (Ninja) - Guruja (22/08/2026)

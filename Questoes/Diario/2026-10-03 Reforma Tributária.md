@@ -19,7 +19,7 @@ acertos: 16
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "Caderno C07 da LC 214: 9 erros em 25, concentrados em quatro assuntos com 2 erros cada (alíquota zero 3/5, crédito e garantias 2/4, bens imóveis 1/3, compensação do IS 0/2) mais 1 em redução de 60% (5/6). Os 9 já estão em Erradas/ERRO REFORMA TRIBUTÁRIA.md e nenhum dos dispositivos está em MATERIAS/. Em 6 dos 9 o item tinha um único termo trocado (prazo, periodicidade, sujeito, momento); em 3 foi lei seca literal marcada Errado. Compensação do IS (arts. 477 a 479) foi 0/2: amostra pequena, mas é assunto novo para o cofre. Matéria crítica (peso 3); os blocos 'IBS/CBS sobre Operações' valem cerca de 2% cada, com dom 0 no VINTEUM. Alocação do dia: 25 questões aqui contra 23 de Português e 4 de Direito Tributário."
 ---

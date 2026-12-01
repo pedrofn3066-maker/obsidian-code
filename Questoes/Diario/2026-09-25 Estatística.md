@@ -15,7 +15,7 @@ acertos: 7
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: 54% (7/13) — primeiro caderno de Estatística no vault. Os 6 erros caem todos em Medidas de Dispersão (dom 0 no cofre antes de hoje), mas o conteúdo usado nas respostas já estava lá em negrito (fórmulas de desvio médio, variância populacional, coeficiente de variação, propriedades de transformação linear) — o problema não é falta de fonte, é aplicação em cálculo numérico. Amostra pequena (13 questões) para conclusão definitiva, mas os 2 erros concentrados em 'Propriedades das Medidas de Dispersão' (soma de constante, sistema a/b de Y=aX+b) já formam padrão, registrado em Erradas/ERRO ESTATÍSTICA.md (25/09).
 ---

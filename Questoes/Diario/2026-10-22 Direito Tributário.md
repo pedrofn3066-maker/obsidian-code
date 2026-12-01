@@ -30,7 +30,7 @@ acertos: 50
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "93% (50/54), mas o volume (54 questões em 20 tópicos) dilui o sinal: os 4 erros estão em dois tópicos de peso alto, Responsabilidade Tributária (2 de 5 erradas; 6,5% e dom 4 no VINTEUM) e Lançamento (2 de 7 erradas; 5,8% e dom 3). Responsabilidade volta a errar: soma 5 erros no assunto com os 3 de 29/09. Os dois erros de Lançamento são a mesma questão do art. 147 (FCC, duas vezes). Os dois erros de Responsabilidade são os arts. 128 e 134 (palavra somada ao inciso). Os demais 18 tópicos fecharam sem erro."
 ---

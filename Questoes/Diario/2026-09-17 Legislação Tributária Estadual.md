@@ -1,7 +1,7 @@
 ---
 tipo: caderno
 data: 2026-09-17
-materia: Legislação Tributária Estadual
+materia: Legislação Tributária Estadual (RS)
 bloco: Legislação Tributária
 assuntos:
   - Fato Gerador e Hipóteses de Não Incidência (arts. 1º e 2º da LC nº 116/2003)
@@ -13,7 +13,7 @@ acertos: 17
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: Caderno pequeno e conteúdo fora do escopo real da matéria — LC 116/2003 é ISS (tributo municipal) e "Lucro Real"/RIR é IRPJ (federal); nenhum dos dois aparece no VINTEUM de Legislação Tributária Estadual (BA), que só cobre ICMS, ITCMD, IPVA, Simples Nacional, Lei Kandir e CONFAZ. Mapeei aqui por decisão do Pedro, mas isso não move o painel de peso/dom desta matéria — sem prioridade acionável a tirar daqui. Único erro (Lucro Real, 2/3) triado em 17/09 — conteúdo de referência (conceito, adições/exclusões, compensação de prejuízos fiscais) escrito na própria nota, num bloco à parte sem tracker de dom/peso pra não distorcer o plano do dia.
 ---

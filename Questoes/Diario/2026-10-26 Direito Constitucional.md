@@ -13,7 +13,7 @@ acertos: 8
 tempo_min:
 erro_tipo: desatencao
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "Único erro em Do Imposto de Competência Compartilhada (arts. 156-A e 156-B da CF/1988), 6/7. Amostra pequena: 1 erro em 9 questões, e as outras duas folhas são 1/1. O conteúdo desse tópico mora em P2 - Reforma Tributária (headings 'Art. 156-A: ...'), não em P1 - Direito Constitucional. O erro desta nota não passou pelo /tec-erros nesta sessão."
 ---

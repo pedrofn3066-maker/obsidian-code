@@ -12,7 +12,7 @@ acertos: 16
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado — últimos 7 dias)
+origem: TEC
 obs: "Primeira vez que Direito Constitucional aparece no Diario. 62% no geral. Ponto fraco real: Finanças Públicas (arts. 163-169), 44% — dentro dela, 'Normas Gerais' (arts. 163/164-A) foi só 25%. Limitações do Poder de Tributar (arts. 150-152) também zerou (0/2)."
 ---
 

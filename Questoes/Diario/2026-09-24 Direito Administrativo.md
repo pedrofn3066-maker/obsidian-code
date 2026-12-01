@@ -23,7 +23,7 @@ acertos: 17
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "'Parlamentar Indireto (Tribunais de Contas e Controle Técnico-Financeiro)' e 'Controle Jurisdicional' não têm heading nenhum em P1 - Direito Administrativo.md — lacuna real, nunca estudada neste vault, não é erro de detalhe. 'Administração Indireta' só tem um heading-container (sem dom próprio) — o assunto existe na nota mas não está trackado como tópico de estudo. 'Bens Públicos' já tem dom 0 tracked e o erro confirma. Nenhum desses tópicos foi escrito hoje (o dia foi só Contabilidade Geral) — lacuna antiga reaparecendo, não erro de leitura fresca."
 ---

@@ -5,6 +5,11 @@ idCaderno: 108830329
 caderno: "ECONOMIA - Completo - FCC (Fiscal 4.0) VINTEUM"
 materia: Micro e Finanças Públicas
 questoes: 250
+banca: "FCC"
+bancas: {"FCC": 250}
+ano_min: 2016
+ano_max: 2026
+fiscal_pct: 38
 pontos: "[[Questoes/Pontos/2026-11-15 ECONOMIA - Completo - FCC (Fiscal 4.0) VINTEUM]]"
 ---
 # Caderno — ECONOMIA - Completo - FCC (Fiscal 4.0) VINTEUM (15/11/2026)

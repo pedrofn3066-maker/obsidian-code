@@ -20,7 +20,7 @@ acertos: 25
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "Matéria peso 3 (crítico). 'Taxas' foi o pior desempenho do dia (1/5) e cai exatamente no trecho que ele grifou hoje (art. 79 CTN, callout ERRO DIREITO TRIBUTÁRIO) — o bucket 'Tributos' segue dom 0 apesar do grifo pontual, então o erro é de leitura ainda rasa, não de detalhe. 'Contribuições Especiais' (2/3) não tem heading próprio em MATERIAS: o conteúdo (art. 149 CF, FUSEX, FGTS) existe como texto solto sob outro título, sem container dedicado — vale criar o heading. Jurisprudência de ISS e ITBI (2/3 cada) são amostras pequenas dentro de blocos já com dom 2 e 0. Contraste de alocação: Tributário (peso 3, crítico) levou 33 questões contra 24 de Auditoria (peso 2) — a alocação do dia já favorece a matéria certa."
 ---

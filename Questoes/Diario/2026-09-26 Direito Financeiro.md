@@ -24,7 +24,7 @@ acertos: 13
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "59% (13/22). O caderno do TEC juntava AFO, Direito Financeiro e Contabilidade Pública, mas todo o conteúdo cobrado era Lei de Responsabilidade Fiscal (LRF) — mapeado aqui em Direito Financeiro, não em Contabilidade Pública, porque é onde o cofre trata a LRF (Bloco D). Isso é justamente a maior lacuna VINTEUM da matéria: Bloco VII (16,0%, dom 0) e Bloco VIII (13,5%, dom 0) da LRF são o maior peso do edital em Direito Financeiro e seguem zerados. Nenhum dos 7 tópicos errados tem heading próprio no cofre — o Bloco D trata toda a LRF em só dois blocos de texto corrido (Bloco VII e VIII), sem granularidade por artigo, então os erros de hoje não têm registro específico em lugar nenhum. Amostra pequena por tópico (a maioria 1 questão), mas o erro se espalhou por quase todos os subtemas (receita, despesa, dívida, escrituração, RREO), sugerindo leitura ainda solta da lei seca, não erro pontual."
 ---

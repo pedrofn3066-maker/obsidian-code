@@ -11,7 +11,7 @@ acertos: 2
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "67% (2/3), uma questão só de LINDB (arts. 20 a 30), sem base para concluir. O peso é alto: a LINDB tem 11,1% do peso de Direito Civil e dom 0. Ainda sem /tec-erros do dia para este erro."
 ---

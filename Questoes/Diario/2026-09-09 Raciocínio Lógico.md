@@ -16,7 +16,7 @@ acertos: 18
 tempo_min: 59
 erro_tipo: desconhecimento
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: Melhor caderno do dia (95%). Conteúdo é matemática básica e geometria, não Matemática Financeira nem lógica proposicional — o TEC agrupa tudo em "Matemática", mas dentro do vault isso cai no bloco Mat. Fin./Estat./RLM. Único ponto fraco é Geometria Espacial, com amostra de 3.
 ---

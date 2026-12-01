@@ -14,7 +14,7 @@ acertos: 6
 tempo_min: 31
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 obs: Investimentos Avaliados pelo Custo ou MEP — 1/2 (50%); Balanço Patrimonial — 1/2 (50%). Os outros dois foram bem.
 ---
 

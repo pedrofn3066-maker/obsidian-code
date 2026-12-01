@@ -25,7 +25,7 @@ acertos: 13
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "65% (13/20), abaixo dos 70%. Os 7 erros caem em 7 assuntos diferentes (1 questão cada, 2 em Contratação Direta), então nenhum assunto isolado tem amostra para concluir. O padrão está no tipo de erro: 5 dos 7 são número ou palavra trocada na lei seca (20% no lugar de 25% no art. 125; 3 meses no lugar de 2 no art. 137, § 2º; 'a nulidade exonerará' no art. 149; 1ª no lugar da 3ª linha de defesa no art. 169; R$ 20.000 em publicidade no lugar do art. 75, X), e os outros 2 são a ordem do desempate (art. 60) e a dação em pagamento no art. 76, § 1º. Cinco dos 7 erros (arts. 60, 124 a 150 e 169) foram registrados quando o cofre ainda não tinha esses artigos, mas tópicos que também não tinham nota (Divulgação do edital, Fases 55 a 71, Formalização, Execução) saíram com acerto, então o gargalo não é só falta de nota. Definições (art. 6º), que errou em 18/09, saiu sem erro hoje. Licitações vale 17,4% e Contratos Administrativos 7,3% no VINTEUM. O plano-dia não vê estes 7 erros (marca Licitações como 'ok 100%'), porque os assuntos do TEC da Lei 14.133 não casam com nenhum tópico; priorize na revisão os números dos arts. 125, 137 e 149 e a ordem do art. 60. Os 7 erros já estão registrados em Erradas/ERRO DIREITO ADMINISTRATIVO."
 ---

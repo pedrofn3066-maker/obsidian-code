@@ -5,6 +5,11 @@ idCaderno: 108124625
 caderno: "CONTABILIDADADE GERAL E AVANÇADA - Bloco XI - FCC (Fiscal 4.0) VINTEUM"
 materia: Contabilidade Geral
 questoes: 25
+banca: "FCC"
+bancas: {"FCC": 25}
+ano_min: 2016
+ano_max: 2026
+fiscal_pct: 80
 pontos: "[[Questoes/Pontos/2026-11-08 CONTABILIDADADE GERAL E AVANÇADA - Bloco XI - FCC (Fiscal 4.0) VINTEUM]]"
 ---
 # Caderno — CONTABILIDADADE GERAL E AVANÇADA - Bloco XI - FCC (Fiscal 4.0) VINTEUM (08/11/2026)

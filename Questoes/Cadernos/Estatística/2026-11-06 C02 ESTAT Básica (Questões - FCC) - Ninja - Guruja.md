@@ -5,6 +5,11 @@ idCaderno: 108013227
 caderno: "C02. ESTAT Básica (Questões - FCC) - Ninja - Guruja"
 materia: Estatística
 questoes: 15
+banca: "FCC"
+bancas: {"FCC": 13, "FUNDATEC": 1, "VUNESP": 1}
+ano_min: 2022
+ano_max: 2026
+fiscal_pct: 40
 pontos: "[[Questoes/Pontos/2026-11-06 C02 ESTAT Básica (Questões - FCC) - Ninja - Guruja]]"
 ---
 # Caderno — C02. ESTAT Básica (Questões - FCC) - Ninja - Guruja (06/11/2026)

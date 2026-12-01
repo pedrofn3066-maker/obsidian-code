@@ -5,6 +5,11 @@ idCaderno: 106974716
 caderno: "C01. DPEN (Ninja - FCC) - Guruja"
 materia: Penal
 questoes: 18
+banca: "FCC"
+bancas: {"FCC": 18}
+ano_min: 2016
+ano_max: 2026
+fiscal_pct: 50
 pontos: "[[Questoes/Pontos/2026-10-26 C01 DPEN (Ninja - FCC) - Guruja]]"
 ---
 # Caderno — C01. DPEN (Ninja - FCC) - Guruja (26/10/2026)

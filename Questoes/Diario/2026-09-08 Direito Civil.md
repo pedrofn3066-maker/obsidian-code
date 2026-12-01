@@ -19,7 +19,7 @@ acertos: 8
 tempo_min:
 erro_tipo: desatencao
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: 80% no geral. O buraco está concentrado em Obrigações — 4/6 (67%), contra 2/2 em contratos gerais e 2/2 em espécies de contrato. Dentro de Obrigações, os dois erros são em Modalidades (1/2) e Inadimplemento (1/2).
 ---

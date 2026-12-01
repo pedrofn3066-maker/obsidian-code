@@ -5,6 +5,11 @@ idCaderno: 108830806
 caderno: "DIREITO ADMINISTRATIVO - Completo - FCC (Fiscal 4.0) VINTEUM"
 materia: Direito Administrativo
 questoes: 400
+banca: "FCC"
+bancas: {"FCC": 400}
+ano_min: 2021
+ano_max: 2026
+fiscal_pct: 26
 pontos: "[[Questoes/Pontos/2026-11-15 DIREITO ADMINISTRATIVO - Completo - FCC (Fiscal 4.0) VINTEUM]]"
 ---
 # Caderno — DIREITO ADMINISTRATIVO - Completo - FCC (Fiscal 4.0) VINTEUM (15/11/2026)

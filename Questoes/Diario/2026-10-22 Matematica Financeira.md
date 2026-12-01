@@ -1,7 +1,7 @@
 ---
 tipo: caderno
 data: 2026-10-22
-materia: Matematica Financeira
+materia: Matemática Financeira
 bloco: Mat. Fin./Estat./RLM
 assuntos:
   - "Progressão Aritmética"
@@ -11,7 +11,7 @@ acertos: 1
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "Uma questão, certa. Amostra de 1, sem leitura possível."
 ---

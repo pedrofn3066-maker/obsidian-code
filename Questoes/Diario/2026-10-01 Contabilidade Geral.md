@@ -32,7 +32,7 @@ acertos: 29
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "Caderno grande e bom: 83%, com as demonstrações e a análise (índices de rentabilidade, endividamento, vertical e horizontal, 12 de 12) todas certas. Os erros são 6 questões espalhadas: DMPL 0/1, DRA 0/1, Alavancagem Financeira 0/1, Dividendos 0/1 e Índices de Liquidez 3/5. Só Liquidez tem amostra para apontar, e mesmo assim são 2 erros. Dividendos está com dom 4 no checklist e errou a única questão, mas 1 questão não derruba o 4."
 ---

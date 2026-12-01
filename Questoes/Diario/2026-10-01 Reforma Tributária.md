@@ -13,7 +13,7 @@ acertos: 7
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "Caderno do bloco 3 da LC 214 (extinção, ressarcimento, não cumulatividade). Não cumulatividade foi 3/3 e Ressarcimento 1/1. O único erro foi 1 questão em Modalidades de Extinção dos Débitos; com 8 questões no total, não dá para concluir mais que isso. Matéria crítica (peso 3), mas só 8 questões hoje contra 35 de Contabilidade Geral e 30 do município de Santos."
 ---

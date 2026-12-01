@@ -23,7 +23,7 @@ acertos: 20
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "80% (20/25). Os 5 erros estão em 5 tópicos, todos registrados em ERRO PORTUGUÊS (08/10): acentuação, colocação pronominal, regência, concordância e Interpretação de textos (7/8, relação de sentido entre trechos). Interpretação, que pesa 32,8% do VINTEUM, foi 7/8. Os 4 erros de gramática (acentuação, colocação, regência e concordância, 0/4) estão em tópicos que o cofre quase não cobre. Reescrita (3/3) e Coesão (1/1) foram bem."
 ---

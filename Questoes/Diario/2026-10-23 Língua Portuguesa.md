@@ -19,7 +19,7 @@ acertos: 21
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "88% (21/24). Os 3 erros estão em Reescrita de Frases (6/8, 2 erros) e Interpretação de Textos (6/7, 1 erro). Reescrita pesa 13,4% no VINTEUM (dom 3), então os 2 erros ali são o ponto mais relevante do dia; Interpretação pesa 32,8% (dom 4), mas 1 erro em 7 é ruído. Gramática (concordância, vozes, correlação verbal, figuras) fechou sem erro."
 ---

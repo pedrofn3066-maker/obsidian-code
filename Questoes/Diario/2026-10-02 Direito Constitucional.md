@@ -28,7 +28,7 @@ acertos: 26
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "Reúne CF (13/16, 81%), Constituição de SP (7/12, 58%) e LOM de Santos (6/13, 46%), por decisão do Pedro. O desempenho cai quanto mais local o texto: a CF está bem, os erros fortes estão em Servidores da CE-SP (0/3) e Poder Executivo da LOM (0/3), os dois com amostra de 3. Na CF o erro é pontual (art. 75, Orçamentos, e 1 de 3 em Impostos dos Municípios, já registrado em ERRO DIREITO TRIBUTÁRIO). Pelo VINTEUM de Direito Constitucional, Sistema Tributário Nacional (6,9%, dom 4) está coberto; o que pesa e está zerado é Jurisprudência (20,3%, dom 0) e Poder Judiciário (6,5%, dom 0), sem nenhuma questão hoje. LOM e CE-SP têm nota própria em LTM (Direito Constitucional de Santos)."
 ---

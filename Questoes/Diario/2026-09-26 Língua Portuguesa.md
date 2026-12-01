@@ -21,7 +21,7 @@ acertos: 17
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "85% (17/20). Três erros pontuais e dispersos, sem repetição de padrão. Interpretação de Textos (5/6) é o maior peso da matéria (32,8%, dom 4) — um erro isolado numa área já dominada, não preocupa. Coerência/Coesão (1/2) é o único tópico do checklist VINTEUM ainda com dom 0 (peso 5,8%) e também errou hoje — é o ponto que mais vale reforçar, mesmo com amostra de só 2 questões. Formação e Estrutura das Palavras (0/1) cai no heading Morfologia e classes de palavras, que está vazio no cofre (dom 0, sem peso próprio no VINTEUM) — é o erro sem nenhum registro em lugar nenhum, mas amostra de 1 questão não justifica prioridade agora."
 ---

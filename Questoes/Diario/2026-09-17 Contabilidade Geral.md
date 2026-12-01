@@ -25,7 +25,7 @@ acertos: 16
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: Erro espalhado em ativo não circulante avançado e passivo — MEP (1/2), Goodwill (0/1), Passivo Exigível a LP (0/1), Folha de Pagamento/CPC 33 (0/1) e Provisões CPC 25 (1/2). Quatro desses cinco tópicos (MEP, Goodwill, Passivo Exigível LP, Folha de Pagamento) não têm nenhum heading na nota do vault — é lacuna real, não erro pontual. Provisões CPC 25 é o de maior peso VINTEUM da matéria (7,1%, dom 4) e mesmo assim errou 1/2, apesar do dom alto — sinal de domínio superestimado ali. Amostra pequena (1-2 questões) em quase todos, então não dá pra cravar nível de lacuna sem mais volume.
 ---

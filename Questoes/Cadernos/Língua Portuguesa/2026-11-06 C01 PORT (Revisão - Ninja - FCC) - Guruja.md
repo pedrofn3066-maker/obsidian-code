@@ -5,6 +5,11 @@ idCaderno: 108013485
 caderno: "C01. PORT (Revisão - Ninja - FCC) - Guruja"
 materia: Língua Portuguesa
 questoes: 22
+banca: "FCC"
+bancas: {"FCC": 22}
+ano_min: 2024
+ano_max: 2026
+fiscal_pct: 91
 pontos: "[[Questoes/Pontos/2026-11-06 C01 PORT (Revisão - Ninja - FCC) - Guruja]]"
 ---
 # Caderno — C01. PORT (Revisão - Ninja - FCC) - Guruja (06/11/2026)

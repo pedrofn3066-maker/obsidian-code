@@ -1,7 +1,7 @@
 ---
 tipo: caderno
 data: 2026-09-19
-materia: Contabilidade Pública
+materia: CASP
 bloco: Cont. Geral e Pública
 assuntos:
   - Conceitos, Objeto, Objetivos e Campo de Aplicação (Estrutura Conceitual - Prefácio e caps. 1 a 4)
@@ -16,7 +16,7 @@ acertos: 8
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "38% no geral, e o erro está espalhado: 5 dos 6 tópicos têm erro. O maior peso do dia é 'Conceitos, Objeto, Objetivos e Campo de Aplicação' (2/6, ~10,9% do CASP, dom 3) e 'Plano de Contas (PCASP)' (1/5, ~6,3%, dom 2) é o pior em proporção com amostra razoável. 'Variações Patrimoniais' 0/2 e 'Bases de Mensuração' 1/2 têm amostra pequena demais para concluir. 'Regimes Orçamentário e Patrimonial' 1/1 também não prova domínio."
 ---

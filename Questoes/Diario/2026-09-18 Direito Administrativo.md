@@ -28,7 +28,7 @@ acertos: 18
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: 2 dos 5 erros (Das Definições 0/1, Objetivos/Fases/Formalidades 0/1) caem na Lei 14.133/2021, que é o maior peso VINTEUM da matéria ("Licitações", 17,4%, dom 4) — e a nota já tem conteúdo sobre art. 6º e art. 17 (fases), escrito em 16/09 — o erro é de retenção, não de falta de anotação; dom 4 pode estar superestimado pra conceitos e fases iniciais da lei. Os outros três erros (Conceito p/ Agentes Públicos, Acumulação de Cargos, Atos de Improbidade) têm amostra de 1-2 questões cada — não dá pra concluir lacuna, só sinalizar.
 ---

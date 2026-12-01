@@ -15,7 +15,7 @@ acertos: 32
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "76% no geral, mas o erro se concentra em 'Governança e Qualidade de Dados' (13/21, 62%): 8 dos 10 erros do caderno estão ali, e é a única amostra grande o bastante para concluir algo. LLM 6/6 e BI 1/1 vão bem; 'Conceitos Iniciais de IA' (10/11) e 'IA Generativa' (2/3) têm 1 erro cada, sem amostra para priorizar."
 ---

@@ -15,7 +15,7 @@ acertos: 16
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "Todos os 5 tópicos foram escritos em MATERIAS hoje mesmo (commit 4d3a767, EC 139) — dom ainda 0 em todos, então os erros medem retenção de leitura recém-feita, não lacuna antiga. 'Dos Precatórios' com 0/3 é o mais grave: amostra pequena, mas 100% de erro no trecho que ele acabou de escrever — reler antes de repetir questões ali."
 ---

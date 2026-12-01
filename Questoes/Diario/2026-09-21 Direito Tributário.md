@@ -19,7 +19,7 @@ acertos: 26
 tempo_min:
 erro_tipo: excecao
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: Erro espalhado entre Taxas, Contribuições de Melhoria, Contribuições Especiais e jurisprudência de IPTU, amostras de 2-6 questões cada — nenhum tópico isolado se destaca como lacuna grave, desempenho geral (87%) é sólido.
 ---

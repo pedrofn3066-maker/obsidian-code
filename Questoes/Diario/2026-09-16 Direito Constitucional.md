@@ -12,7 +12,7 @@ acertos: 3
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: 100% em amostra pequena (3 questões) — sem erro a analisar.
 ---

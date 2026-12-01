@@ -5,6 +5,11 @@ idCaderno: 107453656
 caderno: "C02. DCON (Ninja - FCC) - Guruja"
 materia: "Direito Constitucional"
 questoes: 26
+banca: "FCC"
+bancas: {"FCC": 26}
+ano_min: 2021
+ano_max: 2026
+fiscal_pct: 50
 pontos: "[[Questoes/Pontos/2026-11-01 C02 DCON (Ninja - FCC) - Guruja]]"
 ---
 # Caderno — C02. DCON (Ninja - FCC) - Guruja (01/11/2026)

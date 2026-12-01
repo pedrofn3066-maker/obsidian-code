@@ -1,7 +1,7 @@
 ---
 tipo: caderno
 data: 2026-09-03
-materia: Matematica Financeira
+materia: Matemática Financeira
 bloco: Mat. Fin./Estat./RLM
 assuntos:
   - Sistemas de amortizacao

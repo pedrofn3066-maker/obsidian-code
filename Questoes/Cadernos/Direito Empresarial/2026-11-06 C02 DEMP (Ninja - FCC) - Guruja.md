@@ -5,6 +5,11 @@ idCaderno: 108013332
 caderno: "C02. DEMP (Ninja - FCC) - Guruja"
 materia: Direito Empresarial
 questoes: 22
+banca: "FCC"
+bancas: {"FCC": 22}
+ano_min: 2014
+ano_max: 2024
+fiscal_pct: 23
 pontos: "[[Questoes/Pontos/2026-11-06 C02 DEMP (Ninja - FCC) - Guruja]]"
 ---
 # Caderno — C02. DEMP (Ninja - FCC) - Guruja (06/11/2026)

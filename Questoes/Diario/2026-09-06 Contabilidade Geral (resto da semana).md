@@ -15,7 +15,7 @@ acertos: 22
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado — resto dos últimos 7 dias)
+origem: TEC
 obs: "Total da semana (TEC) pra Contabilidade Geral é 44/28 (64%); já havia 9/6 logado em 07/09. Este caderno é a diferença: 35/22 (63%). Pontos fracos: CPC 15 (Combinação de Negócios) e CPC 23 (Políticas Contábeis) zeraram; Patrimônio Líquido/Capital Social zerou; Demonstrações Contábeis (Balanço Patrimonial) 33% no total da semana."
 ---
 

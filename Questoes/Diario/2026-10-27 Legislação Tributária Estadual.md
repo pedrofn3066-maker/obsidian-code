@@ -1,7 +1,7 @@
 ---
 tipo: caderno
 data: 2026-10-27
-materia: Legislação Tributária Estadual
+materia: Legislação Tributária Estadual (RS)
 bloco: Legislação Tributária
 assuntos:
   - "Lei Complementar nº 24/1975 e CONFAZ"
@@ -16,7 +16,7 @@ acertos: 22
 tempo_min:
 erro_tipo: excecao
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "85% (22/26), com 4 erros: LC 24/75 e CONFAZ 13/15 (a amostra mais robusta do dia, 15 questões), Simples Nacional 4/5 em tributos e 0/1 em inscrição e baixa. O TEC rotulou a disciplina como Legislação Tributária Federal; foi alocada em Legislação Tributária Estadual porque LC 24/75 é a base nacional do ICMS e o Simples é cobrado junto. Os quóruns da LC 24/75 (reunir, conceder, revogar) estão em Erradas/ERRO P2 - Legislação Tributária Estadual (RS) e a baixa/art. 23 do Simples em Erradas/ERRO DIREITO TRIBUTÁRIO, ambos de 27/10."
 ---

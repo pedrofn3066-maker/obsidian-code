@@ -1,7 +1,7 @@
 ---
 tipo: caderno
 data: 2026-09-09
-materia: Contabilidade de Custos
+materia: Contabilidade Avançada e de Custos
 bloco: Cont. Avançada e de Custos
 assuntos:
   - Margem de Contribuição
@@ -17,7 +17,7 @@ acertos: 9
 tempo_min: 39
 erro_tipo: desconhecimento
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: Pior caderno do dia por margem larga — 50%, contra 67% do segundo pior. E cai justamente no bloco de maior peso do vault (Cont. Avançada e de Custos, 40 pontos). Ponto de Equilíbrio, que é 20,1% da disciplina de Custos no VINTEUM (o maior peso individual dela), veio 4/9. Todos os sete assuntos deste caderno são exatamente os que preenchemos no Bloco C ontem, o que torna o resultado um teste direto daquele material.
 ---

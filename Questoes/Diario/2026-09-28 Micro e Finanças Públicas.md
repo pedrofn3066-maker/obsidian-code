@@ -11,7 +11,7 @@ acertos: 1
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "1 questão, 100% (Princípios Teóricos da Tributação). Amostra de 1 não diz nada sobre domínio."
 ---

@@ -14,7 +14,7 @@ acertos: 2
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "Amostra de 4 questões, só dá para tratar como sinal: os 2 erros caíram em Probabilidade da União e Teorema da Probabilidade Total, e esses dois headings na nota são só um link do TEC, sem conteúdo. Os 2 acertos vieram de tópicos que têm texto. Probabilidades vale 20,1% e está com dom 0."
 ---

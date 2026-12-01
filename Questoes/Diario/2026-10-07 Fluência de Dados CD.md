@@ -17,7 +17,7 @@ acertos: 14
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "61% (14/23). 'TI - Ciência de Dados e IA' foi 11/20 (55%) e 'TI - Gestão e Governança de TI' (KPI/SLA) foi 3/3; somei os dois aqui a seu pedido. Os 9 erros vêm todos de Ciência de Dados e atravessam 4 de 6 tópicos: Data Mining 3 de 6, Machine Learning geral 3 de 6, algoritmos de classificação/regressão/clusterização 2 de 3 e treinamento e avaliação de modelos 1 de 3. No cofre, Machine Learning pesa 9,9% e Data Mining 4,5% da matéria, e os headings correspondentes estão com dom 0. Cada tópico tem só 3 a 6 questões, mas o padrão se repete em quase todos."
 ---

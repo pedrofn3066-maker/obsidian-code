@@ -5,6 +5,11 @@ idCaderno: 108013325
 caderno: "C02. ESTAT Inferencial (Ninja) - Guruja"
 materia: Estatística Aplicada
 questoes: 20
+banca: "CEBRASPE"
+bancas: {"CEBRASPE": 13, "FGV": 6, "FCC": 1}
+ano_min: 2018
+ano_max: 2026
+fiscal_pct: 40
 pontos: "[[Questoes/Pontos/2026-11-06 C02 ESTAT Inferencial (Ninja) - Guruja]]"
 ---
 # Caderno — C02. ESTAT Inferencial (Ninja) - Guruja (06/11/2026)

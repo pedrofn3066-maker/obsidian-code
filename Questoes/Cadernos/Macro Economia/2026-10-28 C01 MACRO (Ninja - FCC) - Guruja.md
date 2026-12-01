@@ -5,6 +5,11 @@ idCaderno: 107152267
 caderno: "C01. MACRO (Ninja - FCC) - Guruja"
 materia: Macro Economia
 questoes: 21
+banca: "FCC"
+bancas: {"FCC": 21}
+ano_min: 2015
+ano_max: 2026
+fiscal_pct: 33
 pontos: "[[Questoes/Pontos/2026-10-28 C01 MACRO (Ninja - FCC) - Guruja]]"
 ---
 # Caderno — C01. MACRO (Ninja - FCC) - Guruja (28/10/2026)

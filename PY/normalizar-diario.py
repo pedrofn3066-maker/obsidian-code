@@ -24,6 +24,7 @@ DIARIO = RAIZ / "Questoes" / "Diario"
 # A nota da LTE do RS mora em SEFAZ RS/, entao entra como fixo.
 CANONICOS_FIXOS = [
     "Legislação Tributária Estadual (RS)",
+    "Estatuto dos Servidores do RS (LC 10.098)",  # nota em SEFAZ RS/, igual ao materia: do Diario
 ]
 
 # chave normalizada (sem acento, minuscula, espacos unicos) -> canonico
@@ -44,6 +45,9 @@ ALIASES_MATERIA = {
     "legislacao tributaria dos estados e do distrito federal": "Legislação Tributária Estadual (RS)",
     "legislacao tributaria do estado do rio grande do sul": "Legislação Tributária Estadual (RS)",
     "auditoria privada": "Auditoria",
+    # TI avulsa do TEC (set/2026): so existe a nota "Tecnologia da Informação" (bloco Fluência de Dados); aprovar antes do --aplicar
+    "ti - desenvolvimento de sistemas": "Tecnologia da Informação",
+    "ti - engenharia de software": "Tecnologia da Informação",
 }
 
 # ---------- origem ----------
@@ -79,6 +83,7 @@ BANCA_ALIAS = {
     "fgv": "FGV",
     "ibam": "IBAM",
     "legado": "LEGADO",
+    "mista": "LEGADO",  # decisão do Pedro 01/12: banca mista vira LEGADO
 }
 BANCA_VAZIA = {"", "-", "--", "?", "n/a", "na", "null", "none", "~", "nenhuma", "indefinida"}
 

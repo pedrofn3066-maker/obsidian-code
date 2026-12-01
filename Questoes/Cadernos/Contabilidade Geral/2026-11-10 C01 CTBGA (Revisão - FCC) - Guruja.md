@@ -5,6 +5,11 @@ idCaderno: 108342947
 caderno: "C01. CTBGA (Revisão - FCC) - Guruja"
 materia: Contabilidade Geral
 questoes: 17
+banca: "FCC"
+bancas: {"FCC": 17}
+ano_min: 2018
+ano_max: 2026
+fiscal_pct: 82
 pontos: "[[Questoes/Pontos/2026-11-10 C01 CTBGA (Revisão - FCC) - Guruja]]"
 ---
 # Caderno — C01. CTBGA (Revisão - FCC) - Guruja (10/11/2026)

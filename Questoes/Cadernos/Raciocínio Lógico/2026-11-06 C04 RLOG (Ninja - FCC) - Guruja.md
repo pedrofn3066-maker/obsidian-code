@@ -5,6 +5,11 @@ idCaderno: 108013440
 caderno: "C04. RLOG (Ninja - FCC) - Guruja"
 materia: Raciocínio Lógico
 questoes: 18
+banca: "FCC"
+bancas: {"FCC": 18}
+ano_min: 2017
+ano_max: 2026
+fiscal_pct: 17
 pontos: "[[Questoes/Pontos/2026-11-06 C04 RLOG (Ninja - FCC) - Guruja]]"
 ---
 # Caderno — C04. RLOG (Ninja - FCC) - Guruja (06/11/2026)

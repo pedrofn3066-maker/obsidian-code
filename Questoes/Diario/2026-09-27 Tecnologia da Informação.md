@@ -13,7 +13,7 @@ acertos: 16
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "89% — o melhor desempenho do dia. Os 2 erros (Conceitos/Princípios de SI, 11/12; Criptografia, 4/5) são amostra razoável e ainda assim mantêm acerto alto — não indicam lacuna, mais provável desatenção pontual num universo grande de questões corretas."
 ---

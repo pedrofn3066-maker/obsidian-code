@@ -14,7 +14,7 @@ acertos: 16
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "64% — o pior bloco do dia, e concentrado exatamente nos 3 mesmos temas do caderno C05 RETRI Ninja processado hoje via /tec-erros (Erradas/ERRO REFORMA TRIBUTÁRIA.md): Operacionalização (2/5, 40%), Importações (6/10, 60%) e Exportações (5/7, 71%). Cashback/Cesta Básica saiu 100% (3/3), mas amostra pequena. O padrão já registrado no Mapeamento de Pontos Cegos daquela nota se confirma com número: 3 dos 4 temas de hoje são justamente onde a LC 227/2026 alterou dispositivos da LC 214/2025 original (consumo no país/exterior, pagamento posterior na importação) — Operacionalização/Importações/Exportações precisam de mais uma passada, não só revisão pontual."
 ---

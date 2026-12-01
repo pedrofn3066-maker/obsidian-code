@@ -28,7 +28,7 @@ acertos: 46
 tempo_min: 110
 erro_tipo: excecao
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: Erro concentrado no bloco reforma tributária/impostos em espécie — CBS (2/3), Comitê Gestor do IBS (7/8) e ISS (2/4, 50%) — mais "Jurisprudência sobre IPTU" zerada (0/2). Essa última cai direto no maior peso da matéria (Jurisprudência em Matéria Tributária, 14,6%, dom 0) e é exatamente o conteúdo que acabou de entrar na nota hoje pela triagem de capturas — bom timing pra revisão. ISS também tem heading novo de hoje; vale reler antes de refazer.
 ---

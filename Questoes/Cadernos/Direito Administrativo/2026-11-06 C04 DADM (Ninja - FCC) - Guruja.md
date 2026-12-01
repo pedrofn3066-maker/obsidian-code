@@ -5,6 +5,11 @@ idCaderno: 108013448
 caderno: "C04. DADM (Ninja - FCC) - Guruja"
 materia: Direito Administrativo
 questoes: 27
+banca: "FCC"
+bancas: {"FCC": 27}
+ano_min: 2025
+ano_max: 2026
+fiscal_pct: 26
 pontos: "[[Questoes/Pontos/2026-11-06 C04 DADM (Ninja - FCC) - Guruja]]"
 ---
 # Caderno — C04. DADM (Ninja - FCC) - Guruja (06/11/2026)

@@ -14,7 +14,7 @@ acertos: 10
 tempo_min:
 erro_tipo: desatencao
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "Os erros se concentram em Conceitos e Identidades (4 de 10) e Balanço de Pagamentos (4 de 6, o pior aproveitamento do caderno, 33%). Balanço de Pagamentos tem dom baixo no VINTEUM e peso de 4,1%. Modelo Keynesiano tem só 3 questões, amostra pequena. Os erros já estão analisados em Erradas/ERRO MACRO.md (sinal e parcela repetida nas identidades; classificação das rubricas no BP)."
 ---

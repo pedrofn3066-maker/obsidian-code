@@ -22,7 +22,7 @@ acertos: 17
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "85% numa amostra de 20 é sólido. Os 3 erros ficam todos na parte mais aplicada da matéria — Fraude e Erro (0/1), Opinião do Auditor/Relatórios (1/2) e Testes em Áreas Específicas das Demonstrações Contábeis (1/2) — e não em conceitos gerais. Amostra de 1-2 questões por tópico não dá pra concluir lacuna firme ainda, mas os 3 juntos apontam pro mesmo bloco: emissão de opinião/relatório e os testes que sustentam essa opinião."
 ---

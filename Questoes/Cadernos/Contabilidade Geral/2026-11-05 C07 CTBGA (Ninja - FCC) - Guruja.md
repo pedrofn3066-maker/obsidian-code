@@ -5,6 +5,11 @@ idCaderno: 107860091
 caderno: "C07. CTBGA (Ninja - FCC) - Guruja"
 materia: Contabilidade Geral
 questoes: 16
+banca: "FGV"
+bancas: {"FGV": 12, "FCC": 4}
+ano_min: 2023
+ano_max: 2023
+fiscal_pct: 31
 pontos: "[[Questoes/Pontos/2026-11-05 C07 CTBGA (Ninja - FCC) - Guruja]]"
 ---
 # Caderno — C07. CTBGA (Ninja - FCC) - Guruja (05/11/2026)

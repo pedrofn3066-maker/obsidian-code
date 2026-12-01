@@ -12,7 +12,7 @@ acertos: 10
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "1 erro em 11, em Contingências e Estimativas Contábeis: amostra de 1 questão não permite concluir nada. Amostragem em Auditoria foi 10/10 (peso VINTEUM 9,9%, dom 4). Contingências existe no cofre (P1 - Auditoria, linha 579) com dom 0."
 ---

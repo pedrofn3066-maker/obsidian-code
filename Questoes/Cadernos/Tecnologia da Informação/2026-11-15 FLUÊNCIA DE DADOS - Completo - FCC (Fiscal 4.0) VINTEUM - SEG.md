@@ -5,6 +5,11 @@ idCaderno: 108835908
 caderno: "FLUÊNCIA DE DADOS - Completo - FCC (Fiscal 4.0) VINTEUM - SEG"
 materia: Tecnologia da Informação
 questoes: 25
+banca: "FCC"
+bancas: {"FCC": 25}
+ano_min: 2022
+ano_max: 2026
+fiscal_pct: 100
 pontos: "[[Questoes/Pontos/2026-11-15 FLUÊNCIA DE DADOS - Completo - FCC (Fiscal 4.0) VINTEUM - SEG]]"
 ---
 # Caderno — FLUÊNCIA DE DADOS - Completo - FCC (Fiscal 4.0) VINTEUM - SEG (15/11/2026)

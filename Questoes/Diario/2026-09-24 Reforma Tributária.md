@@ -16,7 +16,7 @@ acertos: 18
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "Primeiro teste desses tópicos desde a absorção recente do LC 227/26 no vault (Título III e CGIBS/PAT). 'Das Modalidades de Extinção dos Débitos' (3/7, 43%) é o pior resultado do dia em qualquer matéria — o heading já é tracked, mas o conteúdo é recente e denso (arts. 27 a 37 da LC 214/2025). 'Da Não Cumulatividade' (7/10) já mostra domínio melhor apesar de ser o bloco mais extenso. CGIBS: 'Estrutura Organizacional' (5/6) confirma que a absorção recente já rende resultado; 'Controle Externo' não teve erro (1/1, amostra mínima). Sem escrita nova em Reforma Tributária hoje — os erros testam o que já foi absorvido em dias anteriores, não conteúdo fresco."
 ---

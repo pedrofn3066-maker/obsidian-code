@@ -5,6 +5,11 @@ idCaderno: 107375949
 caderno: "C02. CUST (Ninja - FCC) - Guruja"
 materia: "Contabilidade Avançada e de Custos"
 questoes: 16
+banca: "FCC"
+bancas: {"FCC": 16}
+ano_min: 2014
+ano_max: 2026
+fiscal_pct: 69
 pontos: "[[Questoes/Pontos/2026-10-31 C02 CUST (Ninja - FCC) - Guruja]]"
 ---
 # Caderno — C02. CUST (Ninja - FCC) - Guruja (31/10/2026)

@@ -25,7 +25,7 @@ acertos: 35
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "Os 5 erros caem todos no bloco de crédito tributário (Suspensão 2/4, Extinção 6/8, Mesclados 2/3); o resto foi 100%, inclusive ISS/LC 116 (8/8). Bate com as 4 dúvidas anotadas hoje entre 20:45 e 20:51 (moratória, parcelamento, consulta e prescrição), 3 delas erradas. Peso VINTEUM: Extinção 6,5% (dom 4), Suspensão 3,1% (dom 0). Amostra de 3 a 8 questões por tópico: dá para dizer onde o erro se concentra, não o tamanho da lacuna. Inclui as 6 questões que o TEC listou como Legislação Tributária Federal (LC 116/2003), juntadas aqui por decisão do Pedro."
 ---

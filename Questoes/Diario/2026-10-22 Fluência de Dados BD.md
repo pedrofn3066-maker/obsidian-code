@@ -23,7 +23,7 @@ acertos: 20
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "80% (20/25). Os 5 erros caem em 5 tópicos diferentes (projeto lógico × físico 0/1, transações 4/5, distribuídos 2/3, outros tipos e modelos 1/2, recuperação 1/2), o que indica matéria ainda nova e não uma lacuna isolada. Os headings correspondentes do cofre estão todos com dom 0. NoSQL (6 questões) e segurança, SGBD, view, trigger e DBA fecharam sem erro. Cada tópico tem de 1 a 5 questões, amostra pequena para concluir por tópico."
 ---

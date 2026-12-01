@@ -13,7 +13,7 @@ acertos: 8
 tempo_min:
 erro_tipo: desatencao
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "89% (8/9), amostra pequena demais para concluir. O único erro cai em Demanda e Oferta (4/5), heading de dom 2 que o cofre absorveu do Estratégia hoje à noite: o TEC testou o que acabou de entrar na nota. Escassez e Curva de Possibilidades fecharam 4/4. A nota de Micro não tem peso VINTEUM (matéria complementar), então o critério para priorizar é o erro, não a tabela. O erro ainda não tem entrada em ERRO MICRO E FINANÇAS PÚBLICAS."
 ---

@@ -27,7 +27,7 @@ acertos: 26
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "81% (26/32), a melhor taxa entre as amostras grandes do dia. São 6 erros com 1 questão errada por tópico: Legislação Tributária (arts. 96 a 112 do CTN) soma 2 erros, o bloco de Solidariedade, Capacidade e Responsabilidade soma 3 (Responsabilidade Tributária tem 6,5% do peso VINTEUM, dom 4) e a jurisprudência de Extinção do Crédito tem 1. Com 1-3 questões por tópico não dá para apontar um ponto cego. Ainda sem /tec-erros do dia para Direito Tributário."
 ---

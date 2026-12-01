@@ -20,7 +20,7 @@ acertos: 14
 tempo_min:
 erro_tipo: desconhecimento
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "67% (14/21), com 7 erros em 6 dos 10 tópicos. O que se repete: personalidade jurídica da sociedade (art. 985 × conta de participação, art. 993) aparece em três questões diferentes, e a escrituração (art. 1.185, fichas no lugar do Diário) em duas. Direito Empresarial é peso 2 e prioridade complementar, com dom 0 em todos os headings do VINTEUM porque a nota foi criada hoje (27/10). Os erros já estão em Erradas/ERRO DIREITO EMPRESARIAL (27/10). Tópicos com 1 questão de amostra (Registro, Sociedade Simples) são sinal, não conclusão."
 ---

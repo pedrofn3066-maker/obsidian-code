@@ -1,7 +1,7 @@
 ---
 tipo: caderno
 data: 2026-09-23
-materia: Contabilidade Pública
+materia: CASP
 bloco: Cont. Geral e Pública
 assuntos:
   - Conceitos Gerais (Orçamentária e Extraorçamentária, Afetação Patrimonial, Regularidade, Coercitividade)
@@ -28,7 +28,7 @@ acertos: 26
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "Matéria composta (Direito Financeiro + CASP), ambas dom 0 nos buckets que os erros tocam. 'Estágios da Receita Pública' (0/1) e 'Classificação da Despesa Orçamentária' (2/5) caem no bucket 'Classificação da Despesa e Estágios da Despesa Pública' (10,3% do peso, dom 0) — amostra pequena mas confirma lacuna já mapeada. 'Dívida Ativa' (1/3) e 'Dívida Fundada e Dívida Flutuante' (0/1) caem em 'Dívida Pública, Despesas de Exercícios Anteriores e Suprimento de Fundos' (9,8%, dom 0) — mesmo padrão. Do lado CASP, 'Balanço Orçamentário' (1/3), 'Balanço Financeiro' (1/3), DVP (2/3) e Mutações do PL (0/2) formam um cluster só de demonstrações contábeis: somaram 4/11 nesses erros — dom já é baixo (0 a 2) nesses buckets, questão de estudo represado, não de detalhe pontual. Nenhum desses tópicos foi escrito ou lido hoje (o dia foi de Reforma Tributária/LC 227) — é lacuna antiga reaparecendo, não erro de leitura fresca."
 ---

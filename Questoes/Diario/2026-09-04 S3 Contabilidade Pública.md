@@ -1,7 +1,7 @@
 ---
 tipo: caderno
 data: 2026-09-04
-materia: Contabilidade Pública
+materia: CASP
 bloco: Cont. Geral e Pública
 assuntos:
   - Demonstrações Contábeis Aplicadas ao Setor Público

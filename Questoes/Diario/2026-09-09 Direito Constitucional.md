@@ -11,7 +11,7 @@ acertos: 1
 tempo_min: 2
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: Uma questão só, sem valor diagnóstico. Registrado para o dia fechar. O art. 195 é o mesmo dispositivo que entrou hoje em Direito Tributário, pela captura sobre imunidade de contribuição previdenciária sobre aposentadoria e pensão do RGPS — mesmo artigo, dois ângulos.
 ---

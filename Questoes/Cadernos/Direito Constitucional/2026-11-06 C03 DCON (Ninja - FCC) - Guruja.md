@@ -5,6 +5,11 @@ idCaderno: 108013284
 caderno: "C03. DCON (Ninja - FCC) - Guruja"
 materia: Direito Constitucional
 questoes: 24
+banca: "FCC"
+bancas: {"FCC": 24}
+ano_min: 2025
+ano_max: 2026
+fiscal_pct: 25
 pontos: "[[Questoes/Pontos/2026-11-06 C03 DCON (Ninja - FCC) - Guruja]]"
 ---
 # Caderno — C03. DCON (Ninja - FCC) - Guruja (06/11/2026)

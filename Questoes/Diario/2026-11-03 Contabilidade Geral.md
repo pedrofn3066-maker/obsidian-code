@@ -13,7 +13,7 @@ acertos: 3
 tempo_min:
 erro_tipo: desatencao
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "60% (3/5), amostra pequena demais para concluir. Um erro cai no CPC 00 (2/3), tópico de 4,1% no VINTEUM e dom 4: deslize em tópico que o cofre diz dominado merece conferir qual ponto foi. O outro é escrituração (0/1), cujo heading está com dom 1. Os dois erros ainda não têm entrada em Erradas/ERRO CONTABILIDADE GERAL (rodar /tec-erros do caderno)."
 ---

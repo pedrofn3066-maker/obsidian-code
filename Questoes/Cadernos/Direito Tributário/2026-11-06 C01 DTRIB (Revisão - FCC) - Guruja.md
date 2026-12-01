@@ -5,6 +5,11 @@ idCaderno: 107966918
 caderno: "C01. DTRIB (Revisão - FCC) - Guruja"
 materia: Direito Tributário
 questoes: 17
+banca: "FCC"
+bancas: {"FCC": 17}
+ano_min: 2020
+ano_max: 2026
+fiscal_pct: 59
 pontos: "[[Questoes/Pontos/2026-11-06 C01 DTRIB (Revisão - FCC) - Guruja]]"
 ---
 # Caderno — C01. DTRIB (Revisão - FCC) - Guruja (06/11/2026)

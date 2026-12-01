@@ -15,7 +15,7 @@ acertos: 13
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "81% em 16. Os 3 erros caem em 3 tópicos diferentes, então nenhum tem amostra para firmar lacuna. O mais informativo é Testes em Áreas Específicas (5/6, 83%): é o tópico de maior peso da matéria (21,7%, dom 2) e vinha de 47%, 57% e 50% nos cadernos de setembro e fechou 100% em 01/10; hoje o capítulo do TEC sobre o tópico entrou na nota. Documentação (2/3) é o erro de prazos da NBC TA 230 (60 dias para montar, 5 anos de retenção), já registrado em ERRO AUDITORIA, e o cofre ainda não tem esses prazos. Opinião do Auditor (0/1) e o erro de Testes em Áreas não têm entrada em ERRO AUDITORIA hoje: dois erros ainda sem anotação."
 ---

@@ -19,7 +19,7 @@ acertos: 19
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: 95% — melhor desempenho do dia. Único erro (Função Sintática dos Pronomes Pessoais Átonos, 1/2) é amostra de 2 questões, matéria peso 2 complementar — não justifica bloco de estudo dedicado com esse tamanho de amostra.
 ---

@@ -31,7 +31,7 @@ acertos: 18
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "82% numa amostra grande (22 tópicos, quase todos com 1 questão só). Os 4 erros são pontuais e espalhados — não formam um padrão único: Investimentos Avaliados pelo Custo ou MEP (0/1), Ativo Imobilizado (0/1), Balanço Patrimonial (0/1) e SPED (1/2). O único com amostra de 2 é o SPED; os outros 3 são amostra de 1, então não dá pra afirmar lacuna ainda — cada um pede só 1 questão a mais pra confirmar se é padrão ou acaso."
 ---

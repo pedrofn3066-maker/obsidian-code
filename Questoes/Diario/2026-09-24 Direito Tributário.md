@@ -29,7 +29,7 @@ acertos: 26
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: 100% em 26 questões — inclui 5 questões do caderno TEC 'Legislação Tributária Federal' (LC nº 123/2006, Disposições Preliminares / Definição de ME-EPP / Acesso aos Mercados) que o TEC agrupou fora de Direito Tributário, mas cujos headings só existem em P2 - Direito Tributário.md. Amostra grande e sem erro — não indica lacuna, mas 'Disposições Preliminares' e 'Acesso aos Mercados' ainda estão como heading-container, sem dom próprio — vale criar tracker mesmo sem erro.
 ---

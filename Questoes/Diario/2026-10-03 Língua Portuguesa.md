@@ -22,7 +22,7 @@ acertos: 17
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "6 erros em 23 (74%). Interpretação de Textos concentra o erro (6/8) e é o único tópico com amostra para concluir algo; acentuação, coesão e mescladas foram 0/1 e colocação pronominal 1/2, amostra mínima. A nota de Língua Portuguesa tem heading para colocação pronominal (linha 176), coesão e coerência (linha 56) e interpretação (linha 53); acentuação não casou com nenhum heading."
 ---

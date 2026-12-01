@@ -17,7 +17,7 @@ acertos: 7
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "Reúne Direito Administrativo (5/5), Direito Digital (1/2) e Legislação Civil Especial/LINDB (1/1), por decisão do Pedro. O único erro é LGPD, arts. 1º a 6º (0/1): amostra de 1, não conclui nada; mas LGPD pesa 6,9% em DA com dom 0 e o cofre tem os arts. 2º e 6º (fundamentos e princípios) e 7º a 22, sem heading próprio para as disposições preliminares. Processo administrativo (9.784) e LAI levaram 4 acertos sem erro."
 ---

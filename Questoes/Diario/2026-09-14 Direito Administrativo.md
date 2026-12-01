@@ -16,7 +16,7 @@ acertos: 12
 tempo_min: 31
 erro_tipo: excecao
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: Caderno é 100% jurisprudência, e os 3 erros caem todos nela — "Licitações e Contratos" é o pior (3/8, quase metade errada, amostra grande o bastante pra confiar). "Jurisprudência em Matéria Administrativa" é o maior peso da matéria (10,9%) e estava com dom 0 — este caderno é o primeiro dado real sobre ela, e o resultado (12/19 nessa fatia) não é bom.
 ---

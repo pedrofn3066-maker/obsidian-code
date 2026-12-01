@@ -20,7 +20,7 @@ acertos: 29
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "83% (29/35). O caderno 'Legislação Tributária Federal' do TEC trouxe LC 116 (foi para Direito Tributário) e LC 227/2026 (fica aqui). Os 6 erros se concentram em duas frentes: estrutura do CGIBS (arts. 7º a 39) com 3 de 6, a pior taxa do dia e com headings de dom 0 no cofre (Diretoria Executiva, diretorias, arts. 25 a 39); e repartição de receita (Receita-Base 9/10 e Destinação 2/4), que já eram o ponto fraco em 30/09 (53%). Contencioso (5/5), Órgãos de Julgamento (1/1) e ITCMD (7/7) foram bem, o que sugere que o estudo do PAT e do ITCMD pós 30/09 funcionou."
 ---

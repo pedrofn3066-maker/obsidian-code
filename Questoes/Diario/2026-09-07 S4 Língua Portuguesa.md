@@ -14,7 +14,7 @@ acertos: 2
 tempo_min: 14
 erro_tipo: desatencao
 banca:
-origem: TEC (importado)
+origem: TEC
 obs: Amostra pequena (4 questões). Errou Sintaxe e Pontuação, acertou Coerência/Coesão e a mesclada.
 ---
 

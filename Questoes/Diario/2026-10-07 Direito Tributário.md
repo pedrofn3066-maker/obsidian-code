@@ -15,7 +15,7 @@ acertos: 6
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "100% (6/6), sem erros. Amostra pequena: 1 questão por tópico (2 em Fiscalização), então o resultado não prova domínio de nenhum deles."
 ---

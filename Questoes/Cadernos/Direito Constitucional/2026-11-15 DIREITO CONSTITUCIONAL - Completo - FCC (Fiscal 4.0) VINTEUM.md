@@ -5,6 +5,11 @@ idCaderno: 108835199
 caderno: "DIREITO CONSTITUCIONAL - Completo - FCC (Fiscal 4.0) VINTEUM"
 materia: Direito Constitucional
 questoes: 375
+banca: "FCC"
+bancas: {"FCC": 375}
+ano_min: 2020
+ano_max: 2026
+fiscal_pct: 29
 pontos: "[[Questoes/Pontos/2026-11-15 DIREITO CONSTITUCIONAL - Completo - FCC (Fiscal 4.0) VINTEUM]]"
 ---
 # Caderno — DIREITO CONSTITUCIONAL - Completo - FCC (Fiscal 4.0) VINTEUM (15/11/2026)

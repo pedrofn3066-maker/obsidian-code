@@ -12,7 +12,7 @@ acertos: 2
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: 100% em amostra pequena (2 questões), mesmo eixo temático (CBS/Comitê Gestor do IBS) do que Direito Constitucional e Reforma Tributária hoje — os três cadernos do dia convergem para EC 132/LC 227, reforçando o que foi lido. Sem erro.
 ---

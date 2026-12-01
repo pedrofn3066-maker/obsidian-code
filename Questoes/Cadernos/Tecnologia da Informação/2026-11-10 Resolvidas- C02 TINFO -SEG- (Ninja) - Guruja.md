@@ -5,6 +5,11 @@ idCaderno: 108343668
 caderno: "Resolvidas: C02. TINFO [SEG] (Ninja) - Guruja"
 materia: Tecnologia da Informação
 questoes: 24
+banca: "CEBRASPE"
+bancas: {"CEBRASPE": 17, "FCC": 4, "FGV": 3}
+ano_min: 2020
+ano_max: 2026
+fiscal_pct: 33
 pontos: "[[Questoes/Pontos/2026-11-10 Resolvidas- C02 TINFO -SEG- (Ninja) - Guruja]]"
 ---
 # Caderno — Resolvidas: C02. TINFO [SEG] (Ninja) - Guruja (10/11/2026)

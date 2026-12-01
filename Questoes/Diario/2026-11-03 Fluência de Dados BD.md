@@ -18,7 +18,7 @@ acertos: 36
 tempo_min:
 erro_tipo: desconhecimento
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "72% (36/50), somando as três disciplinas de TI do export (Banco de Dados 22/30, Ciência de Dados e IA 10/12, Redes 4/8); todos os tópicos casam com headings de P2 - Fluência de Dados BD. O pior é Cloud (4/8): os 4 erros são a fronteira IaaS × PaaS, quem administra o sistema operacional. Depois vem modelo relacional (7/12), que é 4,8% no VINTEUM, com chaves (UNIQUE × PRIMARY KEY) e características do relacional. Dimensional, OLAP, MER, normalização e tuning erraram 1 cada. Os 14 erros já estão em Erradas/ERRO Fluência de Dados BD (03/11). Nos itens CEBRASPE, palavra restritiva levou a marcar Certo e frase literal levou a marcar Errado."
 ---

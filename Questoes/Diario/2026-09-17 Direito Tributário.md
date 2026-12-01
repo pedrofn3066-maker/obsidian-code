@@ -21,7 +21,7 @@ acertos: 20
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: Três erros (Vigência 1/3, Interpretação 3/6, Fato Gerador 1/2) caem exatamente nos trechos que ele anotou hoje mesmo no CTN (arts. 144/106, 110/111 e 114) — errou nas questões apesar de ter acabado de estudar o ponto, então o problema não é falta de leitura, é fixação; vale refazer essas questões específicas em vez de reler o resumo. Responsabilidade Tributária (4/5) e Jurisprudência sobre ISS (2/3) já têm nota consolidada de dias anteriores — erro pontual, não lacuna. Já "Disposições Gerais sobre Obrigação Tributária" (3/4) é o único erro sem nenhuma anotação no vault — a distinção entre obrigação principal e acessória (art. 113 CTN) nunca virou nota, apesar de a matéria ser peso 3/crítico.
 ---

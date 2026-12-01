@@ -17,7 +17,7 @@ acertos: 9
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "Um erro só, em Desvio Padrão e Variância (0/1), amostra pequena demais para concluir; o cofre tem o conteúdo de dispersão (desvio padrão como raiz da variância), mas sem heading próprio. O achado é a alocação: 7 das 10 questões foram de média, variáveis e gráficos (Medidas de Posição, 11,6%, dom 3), enquanto Probabilidades (20,1%, dom 0), Testes de Hipóteses (9,9%, dom 0), Distribuições Contínuas (9,9%, dom 0) e Discretas (9,3%, dom 0) ficaram sem nenhuma questão."
 ---

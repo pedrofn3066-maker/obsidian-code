@@ -18,7 +18,7 @@ acertos: 24
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "89% (24/27). O caderno 'Legislação Tributária Federal' do TEC (C08) trouxe só LC 214/2025, por isso entra aqui. Os 3 erros estão em dois tópicos: Sujeição passiva (3/5) e Local da operação (3/4). Em Sujeição passiva os 2 erros têm a mesma raiz: estender a condição de contribuinte a quem a lei trata como não contribuinte (nanoempreendedor) ou como responsável solidário (adquirente sem documento fiscal), e o heading está com dom 0 no cofre. Em Local da operação foi o critério da entrega (bem material) colado no bem imaterial. Dois dos erros (SEFAZ-CE Q16 e Q17) já estavam absorvidos no cofre como prova anterior. Base de cálculo (6/6), Hipóteses de incidência (4/4) e Extinção dos débitos (3/3) foram bem; as amostras por tópico são pequenas."
 ---

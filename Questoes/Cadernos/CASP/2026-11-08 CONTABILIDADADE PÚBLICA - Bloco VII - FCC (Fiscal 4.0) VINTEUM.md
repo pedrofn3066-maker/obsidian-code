@@ -5,6 +5,11 @@ idCaderno: 108125550
 caderno: "CONTABILIDADADE PÚBLICA - Bloco VII - FCC (Fiscal 4.0) VINTEUM"
 materia: CASP
 questoes: 20
+banca: "FCC"
+bancas: {"FCC": 20}
+ano_min: 2021
+ano_max: 2026
+fiscal_pct: 20
 pontos: "[[Questoes/Pontos/2026-11-08 CONTABILIDADADE PÚBLICA - Bloco VII - FCC (Fiscal 4.0) VINTEUM]]"
 ---
 # Caderno — CONTABILIDADADE PÚBLICA - Bloco VII - FCC (Fiscal 4.0) VINTEUM (08/11/2026)

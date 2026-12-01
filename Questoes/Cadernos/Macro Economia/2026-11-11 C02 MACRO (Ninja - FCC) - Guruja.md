@@ -5,6 +5,11 @@ idCaderno: 108427266
 caderno: "C02. MACRO (Ninja - FCC) - Guruja"
 materia: Macro Economia
 questoes: 19
+banca: "FCC"
+bancas: {"FCC": 12, "FGV": 6, "CEBRASPE": 1}
+ano_min: 2014
+ano_max: 2025
+fiscal_pct: 42
 pontos: "[[Questoes/Pontos/2026-11-11 C02 MACRO (Ninja - FCC) - Guruja]]"
 ---
 # Caderno — C02. MACRO (Ninja - FCC) - Guruja (11/11/2026)

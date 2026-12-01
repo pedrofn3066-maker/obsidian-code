@@ -5,6 +5,11 @@ idCaderno: 107825669
 caderno: "C01. MICRO (Ninja - FCC) - Guruja"
 materia: Micro e Finanças Públicas
 questoes: 21
+banca: "FCC"
+bancas: {"FCC": 18, "CEBRASPE": 3}
+ano_min: 2014
+ano_max: 2026
+fiscal_pct: 57
 pontos: "[[Questoes/Pontos/2026-11-04 C01 MICRO (Ninja - FCC) - Guruja]]"
 ---
 # Caderno — C01. MICRO (Ninja - FCC) - Guruja (04/11/2026)

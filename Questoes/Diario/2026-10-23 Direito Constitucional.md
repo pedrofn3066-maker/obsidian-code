@@ -25,7 +25,7 @@ acertos: 15
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "58% (15/26), o pior caderno do dia, com 11 erros. Concentração: art. 5º (4/6) e a jurisprudência dos tribunais superiores (3 erros em 5 questões, nos três subtemas: direitos individuais, remédios e direitos políticos). No VINTEUM a Jurisprudência em Matéria Constitucional pesa 20,3% com dom 0, então é o ponto mais caro do dia. Direitos políticos somam 2 erros (soberania popular 1/2 e jurisprudência 0/1). Nacionalidade (4/4) e direitos sociais (2/2) fecharam limpos. Os 11 erros já foram registrados em Erradas/ERRO DIREITO CONSTITUCIONAL com pontos cegos; as amostras de 1 questão (interpretação, princípios fundamentais, características, ação popular, art. 8º) são sinal, não conclusão."
 ---

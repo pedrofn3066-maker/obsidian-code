@@ -26,7 +26,7 @@ acertos: 31
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "82% em 38, mas são dois cadernos diferentes: o de Direito Tributário clássico (10/10) e o de LC 116 e LC 123 (28 questões, que o TEC rotula 'Legislação Tributária Federal'), 21/28 = 75%. Os 7 erros estão todos na LC 123: Tributos e Contribuições (arts. 12 a 41) concentra 3 de 14, Disposições Preliminares 2 de 3, e Definição de ME/EPP e Regras Civis e Empresariais 1 cada. LC 116 (3/3), crédito e capitalização (2/2) ficaram limpos. Os 7 erros já estão em ERRO DIREITO TRIBUTÁRIO e a LC 123 foi absorvida em P2 - Direito Tributário hoje; o peso da LC 123 está dentro de 'Legislação Tributária' (9,2%, dom 3, já em Revisar). Tributos e Contribuições (14 questões) é a amostra grande que sustenta o próximo bloco; os demais, com 1 ou 3 questões, ainda não firmam lacuna."
 ---

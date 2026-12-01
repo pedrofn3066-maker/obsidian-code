@@ -27,7 +27,7 @@ acertos: 16
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "Os 5 erros caem em 5 tópicos diferentes, todos do bloco de Ativo Não Circulante e Instrumentos Financeiros (mais Liquidez), sem concentração em um só; o terço inicial do caderno (conceitos, escrituração, estoques) foi 100%. A amostra por tópico é de 1 questão, então não dá para dizer que um tópico é pior que outro. Pelo peso, Investimentos Avaliados pelo Custo ou MEP (6,9%, dom 2) e Instrumentos Financeiros (4,1%, dom 4) são os que valem o próximo bloco."
 ---

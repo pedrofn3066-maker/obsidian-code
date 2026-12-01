@@ -5,6 +5,11 @@ idCaderno: 107462548
 caderno: "C03. DADM (Ninja - FCC) - Guruja"
 materia: "Direito Administrativo"
 questoes: 27
+banca: "FCC"
+bancas: {"FCC": 27}
+ano_min: 2025
+ano_max: 2026
+fiscal_pct: 22
 pontos: "[[Questoes/Pontos/2026-11-01 C03 DADM (Ninja - FCC) - Guruja]]"
 ---
 # Caderno — C03. DADM (Ninja - FCC) - Guruja (01/11/2026)

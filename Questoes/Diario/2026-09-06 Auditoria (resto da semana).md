@@ -13,7 +13,7 @@ acertos: 15
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado — resto dos últimos 7 dias)
+origem: TEC
 obs: "Total da semana (TEC) pra Auditoria Privada é 52/32 (62%); já havia 26/17 logado em 04/09. Este caderno é só a diferença: 26/15 (58%). Auditoria Interna zerou (0/1), amostra mínima."
 ---
 

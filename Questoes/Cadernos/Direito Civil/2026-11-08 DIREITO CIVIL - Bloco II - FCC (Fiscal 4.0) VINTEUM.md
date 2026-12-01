@@ -5,6 +5,11 @@ idCaderno: 108144387
 caderno: "DIREITO CIVIL - Bloco II - FCC (Fiscal 4.0) VINTEUM"
 materia: Direito Civil
 questoes: 40
+banca: "FCC"
+bancas: {"FCC": 40}
+ano_min: 2022
+ano_max: 2026
+fiscal_pct: 25
 pontos: "[[Questoes/Pontos/2026-11-08 DIREITO CIVIL - Bloco II - FCC (Fiscal 4.0) VINTEUM]]"
 ---
 # Caderno — DIREITO CIVIL - Bloco II - FCC (Fiscal 4.0) VINTEUM (08/11/2026)

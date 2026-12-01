@@ -19,7 +19,7 @@ acertos: 14
 tempo_min: 25
 erro_tipo: desconhecimento
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: Imposto Seletivo concentra o erro — somando as 5 folhas de IS (Disposições Preliminares, Momento do FG, Alíquotas, Empresa Comercial Exportadora, Perdimento), o desempenho cai para 5/10 (50%), contra 9/12 (75%) no restante (Harmonização + Fiscalização). Harmonização (0/1) e Momento do FG (0/1) erraram mesmo com conteúdo próprio já lançado em MATERIAS/P2 - Reforma Tributária.md nesta mesma data — não é ausência de material, é fixação. Já Alíquotas, Sujeição Passiva (que acertou 2/2), Empresa Comercial Exportadora e Pena de Perdimento (parte do art. 428) não têm heading na nota — lacuna real de registro. Amostra de 1 questão na maioria dos tópicos de IS; só Fiscalização (11) e Perdimento (2) têm alguma robustez.
 ---

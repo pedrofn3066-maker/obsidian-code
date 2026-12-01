@@ -11,7 +11,7 @@ acertos: 4
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado — últimos 7 dias)
+origem: TEC
 obs: Amostra pequena (5 questões, um único sub-tema). 80% de acerto — ponto forte por enquanto.
 ---
 

@@ -1,7 +1,7 @@
 ---
 tipo: caderno
 data: 2026-09-06
-materia: Legislação Tributária Estadual
+materia: Legislação Tributária Estadual (RS)
 bloco: Legislação Tributária
 assuntos:
   - Guia Prático da EFD-ICMS/IPI (Registros)
@@ -12,7 +12,7 @@ acertos: 1
 tempo_min:
 erro_tipo: desconhecimento
 banca:
-origem: TEC (importado — últimos 7 dias)
+origem: TEC
 obs: Amostra mínima (2 questões). Errou o registro de EFD-ICMS/IPI, acertou a de Manifesto Eletrônico.
 ---
 

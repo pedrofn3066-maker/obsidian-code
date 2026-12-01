@@ -11,7 +11,7 @@ acertos: 3
 tempo_min:
 erro_tipo: excecao
 banca:
-origem: TEC (importado — últimos 7 dias)
+origem: TEC
 obs: Amostra pequena (5 questões, todas sobre Números Índices). 60% de acerto.
 ---
 

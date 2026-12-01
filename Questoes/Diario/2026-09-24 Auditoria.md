@@ -12,7 +12,7 @@ acertos: 5
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "Dois cadernos TEC diferentes ('Auditoria Privada' e 'Legislação Tributária dos Estados e do DF') mesclados aqui: o segundo é Ajuste SINIEF NF-e, que só tem heading tracked em P1 - Auditoria.md, não em Legislação Tributária Estadual. 'Testes em Áreas Específicas das Demonstrações Contábeis' é o maior peso do edital em Auditoria (21,7%) e ficou em 57% — é o ponto mais caro do dia nesta matéria, prioridade alta pro próximo bloco. O erro de SINIEF (1/2) é amostra pequena, mas confirma dom 0 já mapeado no bucket 'Tópicos de Auditoria Fiscal' (4,3%). Sem escrita em Auditoria hoje — nenhum dos dois erros bate com anotação do dia."
 ---

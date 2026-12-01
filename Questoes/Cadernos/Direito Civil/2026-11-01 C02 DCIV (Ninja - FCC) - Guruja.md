@@ -5,6 +5,11 @@ idCaderno: 107468167
 caderno: "C02. DCIV (Ninja - FCC) - Guruja"
 materia: Direito Civil
 questoes: 25
+banca: "FCC"
+bancas: {"FCC": 21, "VUNESP": 4}
+ano_min: 2019
+ano_max: 2026
+fiscal_pct: 16
 pontos: "[[Questoes/Pontos/2026-11-01 C02 DCIV (Ninja - FCC) - Guruja]]"
 ---
 # Caderno — C02. DCIV (Ninja - FCC) - Guruja (01/11/2026)

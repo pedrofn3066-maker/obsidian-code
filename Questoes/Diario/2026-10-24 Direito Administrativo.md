@@ -28,7 +28,7 @@ acertos: 20
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "71% (20/28), com 8 erros em dois grupos. Poderes e atos: Poder Regulamentar 1/2 (decreto autônomo) e Atos Mesclados 1/2 (ato vinculado não se revoga). Organização, controle e processo: Administração Indireta 2/4 (fundação estatal e precatório), Controle 0/1 (art. 71, X e § 1º), Lei 9.784 trâmite 0/1 (decisão coordenada, art. 49-B) e LINDB arts. 20 a 30 0/2 (arts. 24 e 29; a disciplina do TEC veio como Legislação Civil e Processual Civil Especial e foi alocada aqui). Os 8 erros já estão em Erradas/ERRO DIREITO ADMINISTRATIVO (24/10). No VINTEUM de Direito Administrativo, Organização Administrativa pesa 5,8% (dom 4), Processo Administrativo 5,7% (dom 3) e Atos 5,5% (dom 4); LINDB aparece com 11,1% e dom 0 no Direito Civil, o ponto mais caro do dia. Pontos de 1 a 2 questões são sinal, não conclusão."
 ---

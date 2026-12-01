@@ -11,7 +11,7 @@ acertos: 1
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "Amostra de 1 questão (art. 156 da CF), acerto. Não dá para concluir nada."
 ---

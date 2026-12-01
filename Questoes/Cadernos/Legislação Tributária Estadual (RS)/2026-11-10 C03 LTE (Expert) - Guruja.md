@@ -5,6 +5,11 @@ idCaderno: 108332206
 caderno: "C03. LTE (Expert) - Guruja"
 materia: Legislação Tributária Estadual (RS)
 questoes: 15
+banca: "FCC"
+bancas: {"FCC": 7, "FGV": 5, "CEBRASPE": 2, "FADESP": 1}
+ano_min: 2021
+ano_max: 2026
+fiscal_pct: 93
 pontos: "[[Questoes/Pontos/2026-11-10 C03 LTE (Expert) - Guruja]]"
 ---
 # Caderno — C03. LTE (Expert) - Guruja (10/11/2026)

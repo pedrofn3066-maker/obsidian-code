@@ -11,7 +11,7 @@ acertos: 4
 tempo_min: 22
 erro_tipo: desconhecimento
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs:
 ---

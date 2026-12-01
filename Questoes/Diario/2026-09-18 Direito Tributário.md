@@ -18,7 +18,7 @@ acertos: 23
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: Os dois erros mais relevantes (Princípios Tributários 2/3 e Interpretação/Integração 1/3) caem em blocos de peso VINTEUM alto — "Limitações ao Poder de Tributar" (10,5%, dom 4) e "Legislação Tributária" (9,2%, dom 4). Dom 4 indicava domínio alto ("Legislação Tributária" foi rebaixada pra 3), mas a taxa de erro aqui sugere retenção fraca nesses pontos específicos; como a matéria é peso 3/crítico, isso é prioridade real pro próximo bloco de estudo — mais do que IBS (10/11), que é ruído dentro de um tópico já bem coberto na nota de Reforma Tributária.
 ---

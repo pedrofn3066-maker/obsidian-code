@@ -11,7 +11,7 @@ acertos: 6
 tempo_min:
 erro_tipo: desconhecimento
 banca:
-origem: TEC (importado — últimos 7 dias)
+origem: TEC
 obs: 'RESOLVIDO: achei o conteúdo real — P2 - Fluência de Dados BD.md já tem uma seção própria "Cloud Computing (Computação em Nuvem)" com IaaS/PaaS/SaaS, que é exatamente o único subtema desta TEC. Não era um gap, só faltava localizar. Materia/bloco corrigidos. 75% de acerto, amostra pequena (8 questões).'
 ---
 

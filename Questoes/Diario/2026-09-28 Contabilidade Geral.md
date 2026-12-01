@@ -27,7 +27,7 @@ acertos: 18
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "90% numa amostra razoável (20 questões). Os 2 erros são Propriedades para Investimento (CPC 28), 0/1, e Depreciação, Amortização e Exaustão, 1/2 — amostra de 1-2 por tópico não fecha conclusão. Vale notar que Depreciação é da mesma família de Ativo Imobilizado, que também errou em 27/09 (0/1): se aparecer de novo, imobilizado/depreciação vira ponto de reforço."
 ---

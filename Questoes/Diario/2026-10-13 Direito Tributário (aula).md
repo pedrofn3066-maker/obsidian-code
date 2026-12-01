@@ -17,7 +17,7 @@ total: 54
 acertos: 43
 tempo_min:
 erro_tipo:
-banca: mista
+banca: LEGADO
 origem: aula
 tec:
 obs: "Gerado de Questoes/Aula/2026-10-13.md pela /aula. Itens inéditos curtos, sem lastro de prova; contam como questões feitas."

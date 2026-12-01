@@ -14,7 +14,7 @@ acertos: 29
 tempo_min:
 erro_tipo: excecao
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "Os 4 erros estão todos em ICMS (16/20); IBS (5/5), CBS (1/1) e Comitê Gestor do IBS (7/7) foram sem erro. A amostra de ICMS é grande o bastante (20 questões) para tratar como lacuna de conteúdo, não como acaso. No cofre, o heading de ICMS em P2 - Direito Tributário cobre só energia, telecomunicações, combustíveis e serviços (linha 5615); o tema mais amplo está em Impostos Estaduais (5,8%, dom 4). Os erros desta nota não passaram pelo /tec-erros nesta sessão."
 ---

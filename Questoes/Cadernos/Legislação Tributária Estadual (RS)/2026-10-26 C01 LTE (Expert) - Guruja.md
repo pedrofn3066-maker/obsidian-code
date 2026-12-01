@@ -5,6 +5,11 @@ idCaderno: 106969412
 caderno: "C01. LTE (Expert) - Guruja"
 materia: "Legislação Tributária Estadual (RS)"
 questoes: 20
+banca: "CEBRASPE"
+bancas: {"CEBRASPE": 9, "FGV": 7, "FCC": 4}
+ano_min: 2021
+ano_max: 2025
+fiscal_pct: 50
 pontos: "[[Questoes/Pontos/2026-10-26 C01 LTE (Expert) - Guruja]]"
 ---
 # Caderno — C01. LTE (Expert) - Guruja (26/10/2026)

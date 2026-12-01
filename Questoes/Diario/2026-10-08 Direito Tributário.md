@@ -27,7 +27,7 @@ acertos: 19
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "79% (19/24). Cinco erros, um em cada tópico: Princípios (1/2), Disposições gerais da legislação, arts. 96 a 100 (1/2), Espécies normativas, art. 146 (0/1), Fato gerador (0/1) e Responsabilidade tributária (2/3, 6,5% do VINTEUM). Dois deles giram em torno de lei complementar × lei ordinária (princípios e art. 146), tema que não estava no cofre. O erro de Fato gerador é uma questão já absorvida (IBAM São Vicente Q27, art. 118). Interpretação e integração (3/3) e Obrigação (2/2) foram bem. As amostras por tópico são de 1 a 3 questões."
 ---

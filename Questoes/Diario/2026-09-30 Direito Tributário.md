@@ -20,7 +20,7 @@ acertos: 19
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "76% (19/25). Os 6 erros se espalham por 5 folhas, então nenhuma tem amostra para concluir sozinha; o único agrupamento é Fiscalização Tributária (arts. 194 a 200), com 2 erros em 3 questões (art. 196, termo de início, e art. 197, III, administradoras de bens), e esses dois dispositivos não estavam no cofre. Os acertos concentram-se em Suspensão, Exclusão, Tópicos Mesclados e Jurisprudência (9/9 somados), o que contrasta com o erro em Extinção (3/4), onde a banca embaralhou suspensão e extinção no mesmo item. No VINTEUM, Extinção pesa 6,5% (dom 4) e Lançamento 5,8% (dom 3); Fiscalização e Dívida Ativa fazem parte de Administração Tributária (4,1%). Os 6 erros já foram registrados hoje via /tec-erros (caderno 08 DTRIB Ninja)."
 ---

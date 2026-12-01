@@ -5,6 +5,11 @@ idCaderno: 108013425
 caderno: "C03. CUST (Ninja - FCC) - Guruja"
 materia: "Contabilidade Avançada e de Custos"
 questoes: 17
+banca: "FCC"
+bancas: {"FCC": 16, "CEBRASPE": 1}
+ano_min: 2014
+ano_max: 2026
+fiscal_pct: 47
 pontos: "[[Questoes/Pontos/2026-11-06 C03 CUST (Ninja - FCC) - Guruja]]"
 ---
 # Caderno — C03. CUST (Ninja - FCC) - Guruja (06/11/2026)

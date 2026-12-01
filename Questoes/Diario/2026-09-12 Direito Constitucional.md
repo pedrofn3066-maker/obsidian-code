@@ -21,7 +21,7 @@ acertos: 8
 tempo_min: 44
 erro_tipo: desconhecimento
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: 6 dos 9 erros (Remédios Constitucionais ×2, Direitos Sociais/Trabalhadores, Direitos Políticos, Partidos Políticos, Intervenção Federal e Estadual) foram cobertos pelas jurisprudências triadas nesta mesma data (Súmula 429, MI/licença-paternidade, RE 883642, SV 18/"Prefeito itinerante", coligação partidária, Súmula 637) — as capturas de hoje vieram diretamente da revisão desses erros. Organização Político-Administrativa, Organização/Competências dos Entes Federativos e Administração Pública (pior proporção, 1/3) ficaram sem anotação nova — ponto cego do dia dentro do maior peso da matéria (Jurisprudência em Matéria Constitucional, 20,3% do edital, dom 0).
 ---

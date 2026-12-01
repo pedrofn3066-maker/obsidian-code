@@ -39,7 +39,7 @@ acertos: 23
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "72% (23/32). O TEC separou a LGPD (Direito Digital, 1/2) e a LINDB (Legislação Civil, 0/1); somei os dois aqui, pela convenção do Diario (02/10). Dos 9 erros, 8 estão registrados em ERRO DIREITO ADMINISTRATIVO (08/10) e 1 não: Hipóteses de Extinção dos Contratos (Lei 14.133, arts. 137 a 139, 1/2); se ele veio de outro caderno, falta rodar o /tec-erros. Concentração: Improbidade 0/2 (6,9% do VINTEUM; o cofre só tinha o art. 9º, X e parte do art. 11), LGPD operador × encarregado (6,9%, dom 0) e administração direta, questão que já estava absorvida como prova anterior (IBAM Guarulhos Q33). Licitações e contratos (Lei 14.133) foram 10/11 e a LAI 3/3. As amostras por tópico são de 1 a 2 questões."
 ---

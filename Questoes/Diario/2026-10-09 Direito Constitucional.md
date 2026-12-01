@@ -24,7 +24,7 @@ acertos: 30
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "Reúne CF (16/18, 89%), CE-SP (5/6, 83%) e LOM de Santos (9/13, 69%), como no caderno de 02/10. O desempenho volta a cair quanto mais local o texto: a LOM tem 4 erros espalhados em 4 dos 5 tópicos (sem concentração, amostras de 1 a 3), enquanto a CF errou só Direitos Sociais (art. 39, § 3º) e Competências da União (art. 23, XI). É o segundo erro em competências federativas em 4 dias (art. 22, XXX em 06/10). Pelo VINTEUM de Direito Constitucional, Competências da União (3,2%, dom 0) é o tópico errado com peso e domínio zerado; o que mais pesa na matéria, Jurisprudência (20,3%, dom 0) e Poder Judiciário (6,5%, dom 0), segue sem nenhuma questão."
 ---

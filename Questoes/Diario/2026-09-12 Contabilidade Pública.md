@@ -1,7 +1,7 @@
 ---
 tipo: caderno
 data: 2026-09-12
-materia: Contabilidade Pública
+materia: CASP
 bloco: Cont. Geral e Pública
 assuntos:
   - Redução ao Valor Recuperável (MCASP, NBC TSP 09 e 10)
@@ -20,7 +20,7 @@ acertos: 9
 tempo_min: 45
 erro_tipo: desconhecimento
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: 6 dos 8 erros (Redução ao Valor Recuperável, Balanço Orçamentário, Balanço Financeiro, DFC, NBC TSP 34) caem exatamente nos tópicos que entraram em CASP.md nesta mesma data (commits 8d634ed e 5422975) — dia de correção de erro, não leitura solta. DVP e Balanço Patrimonial (0/1 cada) ficaram sem qualquer anotação nova; DVP segue em dom 0 no VINTEUM e é o ponto cego real do dia nesta matéria.
 ---

@@ -35,7 +35,7 @@ acertos: 51
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "73% (51/70), o pior desempenho em amostra grande do dia. O caderno 'Legislação Tributária Federal' do TEC juntava LC 123/2006 (movida para Direito Tributário) com LC 214/2025 e LC 227/2026, que ficam aqui. Concentração dos erros: (1) ITCMD da LC 227/2026 (arts. 146 a 159): 25/31, 6 erros espalhados, com Base de Cálculo (arts. 152 a 155) em 1/3 e Disposições Preliminares em 1/2 — assunto que o cofre ainda não cobre, como já anotado nos erros de hoje; (2) PAT do IBS: Órgãos de Julgamento (0/2), Disposições Finais (0/1) e Contencioso (3/4), o mesmo bloco que já concentrou erros em 21/09; (3) LC 214 básica: Momento de Ocorrência do Fato Gerador (art. 10) 0/2, Hipóteses de Incidência 3/6 e Disposições Preliminares 0/1. Extinção dos Débitos (1/2) e Não Cumulatividade (1/2) foram registradas hoje via /tec-erros. Amostras de 1-2 questões, exceto Hipóteses de Incidência (6) e ITCMD, pedem cautela para generalizar."
 ---

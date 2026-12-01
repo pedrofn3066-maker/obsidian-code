@@ -5,6 +5,11 @@ idCaderno: 108144463
 caderno: "DIREITO CIVIL - Bloco VIII - FCC (Fiscal 4.0) VINTEUM"
 materia: Direito Civil
 questoes: 40
+banca: "FCC"
+bancas: {"FCC": 40}
+ano_min: 2021
+ano_max: 2026
+fiscal_pct: 22
 pontos: "[[Questoes/Pontos/2026-11-08 DIREITO CIVIL - Bloco VIII - FCC (Fiscal 4.0) VINTEUM]]"
 ---
 # Caderno — DIREITO CIVIL - Bloco VIII - FCC (Fiscal 4.0) VINTEUM (08/11/2026)

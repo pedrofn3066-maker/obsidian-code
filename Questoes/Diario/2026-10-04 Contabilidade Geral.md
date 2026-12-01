@@ -28,7 +28,7 @@ acertos: 18
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "72% em 25, com 7 erros em 6 tópicos, a maioria 0/1. O que se repete: CPC 26, DVA e Origens/Capital Circulante Líquido erraram as três questões (0/3), enquanto DFC, BP e DRE acertaram 3/3; o cluster de erro fica nessas três, não nas principais. Balancete de Verificação volta a errar (também em 15/09, 24/09 e 27/09) mesmo com anotação nova no tópico hoje. SPED/Decreto 6.022 fecha 2/4, os dois erros são ECD (órgãos públicos dispensados; contas referenciais só das analíticas) e já somam 4 erros no assunto desde 24/09. Cinco dos sete erros estão em ERRO CONTABILIDADE GERAL e os dois de SPED em ERRO AUDITORIA."
 ---

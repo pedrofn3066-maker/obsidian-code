@@ -19,7 +19,7 @@ acertos: 25
 tempo_min:
 erro_tipo: excecao
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "96% (25/26) e o único erro está em MEP, que é o ponto de maior peso do caderno no VINTEUM (6,9%, dom 2). É o segundo erro seguido no mesmo ponto (09/10 e 27/10): o ORA da investida entrou no resultado de equivalência, quando só a parcela do lucro passa pela DRE. Já está em Erradas/ERRO CONTABILIDADE GERAL (27/10). A amostra de MEP é de 10 questões com 1 erro, então o problema é de método (separar REP de ORA), não de volume."
 ---

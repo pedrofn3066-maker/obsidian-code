@@ -13,7 +13,7 @@ acertos: 8
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "Junta duas disciplinas do TEC (Matemática 6/8 e Raciocínio Lógico 2/2). Conjuntos foi 4/4 e Sequências 2/2. Os 2 erros estão em Análise Combinatória (2/4), que não tinha heading próprio na nota de RLM (criado em 01/10). Conjuntos vale 6,5% e Sequências 6,6% na tabela, os dois com dom 0 e 3."
 ---

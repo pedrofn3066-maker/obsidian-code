@@ -13,7 +13,7 @@ acertos: 22
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "Os dois erros caem em tópicos com dom já alto (4 e 5) — 'Evidência em Auditoria' e 'Fraude e Erro' não são lacuna de conteúdo, e sim atenção a detalhe: amostra pequena (12 e 10 questões), então 1-2 erros já derrubam bastante a %. 'Evidência em Auditoria' bate direto com o grifo de hoje na NBC TA 500 (suficiência/adequação), então vale reler esse trecho específico antes de repetir questões."
 ---

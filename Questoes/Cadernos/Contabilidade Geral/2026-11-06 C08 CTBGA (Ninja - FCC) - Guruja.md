@@ -5,6 +5,11 @@ idCaderno: 108013490
 caderno: "C08. CTBGA (Ninja - FCC) - Guruja"
 materia: Contabilidade Geral
 questoes: 17
+banca: "FCC"
+bancas: {"FCC": 13, "VUNESP": 4}
+ano_min: 2015
+ano_max: 2024
+fiscal_pct: 41
 pontos: "[[Questoes/Pontos/2026-11-06 C08 CTBGA (Ninja - FCC) - Guruja]]"
 ---
 # Caderno — C08. CTBGA (Ninja - FCC) - Guruja (06/11/2026)

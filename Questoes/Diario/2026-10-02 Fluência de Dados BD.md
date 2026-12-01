@@ -11,7 +11,7 @@ acertos: 0
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "Uma questão, errada. O assunto tem heading no cofre (P2 - Fluência de Dados BD, 'Conceitos Iniciais de Banco de Dados') e dom 4 no VINTEUM (4,8% do peso); com dom 4 e erro, vale conferir se foi desatenção antes de revisar o conteúdo. Amostra de 1."
 ---

@@ -13,7 +13,7 @@ acertos: 3
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "3 questões, todas certas (BD 1/1, Segurança 2/2); amostra pequena, sem leitura possível."
 ---

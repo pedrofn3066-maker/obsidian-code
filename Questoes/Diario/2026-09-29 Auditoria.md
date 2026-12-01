@@ -20,7 +20,7 @@ acertos: 16
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "73% (16/22). Os 6 erros são de 5 tópicos e já foram registrados hoje via /tec-erros (caderno C05 AUD Ninja). O ponto de conteúdo mais claro é Opinião do Auditor (0/2): as duas questões trocaram abstenção por opinião adversa. Os demais tópicos têm 1 erro em 2-3 questões e pedem cautela para generalizar. Testes e Procedimentos (14,6% do peso VINTEUM) e Amostragem (9,9%) têm peso alto, mas Opinião, Continuidade e Controle Interno estão com o heading vazio em MATERIAS, então o que errou hoje ainda não tem onde ser revisado."
 ---

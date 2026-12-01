@@ -26,7 +26,7 @@ acertos: 29
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "91% (29/32), junta o caderno de Direito Tributário (20/22) com o que o TEC rotula 'Legislação Tributária Federal' e que aqui era só LC 116 (9/10), como nos dias anteriores. Os 4 erros são pontuais, sem concentração: Taxas 2/3, Tópicos Variados 0/1 e local da operação do ISS 1/2. Amostra de 1 a 3 questões por tópico não permite apontar lacuna; o que merece atenção é Taxas, o único com 2 erros do mesmo tipo de matéria. ISS/IPTU/ITBI (CF e CTN) e a jurisprudência de ISS/ITBI fecharam 100%."
 ---

@@ -1,7 +1,7 @@
 ---
 tipo: caderno
 data: 2026-09-04
-materia: Contabilidade Avançada
+materia: Contabilidade Avançada e de Custos
 bloco: Cont. Avançada e de Custos
 assuntos:
   - Tributos sobre lucros

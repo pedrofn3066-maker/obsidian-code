@@ -25,7 +25,7 @@ acertos: 23
 tempo_min: 44
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: Dois erros, 1 questão cada (Regência Nominal e Verbal; Concordância Verbal e Nominal) — amostra insuficiente para apontar lacuna, ambos os headings já existem na nota.
 ---

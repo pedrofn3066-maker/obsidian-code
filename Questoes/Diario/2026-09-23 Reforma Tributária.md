@@ -16,7 +16,7 @@ acertos: 22
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "Todo o conteúdo errado aqui é exatamente o que ele reescreveu HOJE em Reforma Tributária: commit 1e48bae (18:58, Título I arts. 1º-53 = CGIBS, Título II arts. 54-102 = PAT) e commit ed76172 (19:21, Título III/IV confirmados). 'Estrutura Organizacional do CGIBS' (3/6, arts. 7-39) cobre um bloco extenso recém-escrito (Órgãos, Conselho Superior, Presidência, Corregedoria, Auditoria Interna, Diretoria Executiva) — 50% de acerto em conteúdo do mesmo dia é esperado (ainda não sedimentou), não é alarme. 'Receita-Base dos Entes Federativos' (9/17, arts. 105-113) é o pior bloco em volume: heading 'Receita Inicial e Receita-Base: composição e ajustes' tem dom marcado mas a amostra grande (17 questões, 53%) mostra que o texto foi lido mas não fixado — candidato natural a releitura antes de repetir questões. 'Disposições Preliminares' (2/4, arts. 103-104) e 'Distribuição da Receita Retida' (2/4, arts. 114-116) têm headings dedicados com tracker, amostra pequena. 'Destinação da Receita' (5/10, arts. 118-131) é o segundo maior volume de erro — heading 'Destinação da receita aos entes federativos: deduções, FCP e transparência' existe com tracker. Como é matéria peso 3 crítico e o dia inteiro de estudo foi investido aqui, o padrão é 'testar o que acabou de ler' — a leitura de hoje não falhou, só ainda não virou acerto de prova; questão é tempo de maturação, não de método."
 ---

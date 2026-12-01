@@ -1,7 +1,7 @@
 ---
 tipo: caderno
 data: 2026-09-14
-materia: Contabilidade Pública
+materia: CASP
 bloco: Cont. Geral e Pública
 assuntos:
   - Conceitos, Objeto, Objetivos e Campo de Aplicação (Estrutura Conceitual - Prefácio e caps. 1 a 4)
@@ -29,7 +29,7 @@ acertos: 12
 tempo_min: 37
 erro_tipo: desconhecimento
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: Erro espalhado por quase toda a árvore de MCASP/NBC TSP, não concentrado num só ponto. "Plano de Contas (PCASP)" (peso 6,3%) rendeu só 1/4 — amostra razoável e peso alto, prioridade real. "Balanço Orçamentário" (6,3%) e "Ativo Imobilizado" (3,6%, 0/2) reforçam a mesma fragilidade em demonstrações contábeis aplicadas ao setor público. 50% no total é baixo para matéria peso 3 crítico.
 ---

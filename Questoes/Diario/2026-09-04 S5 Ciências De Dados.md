@@ -1,7 +1,7 @@
 ---
 tipo: caderno
 data: 2026-09-04
-materia: Ciências De Dados
+materia: Fluência de Dados CD
 bloco: Fluência de Dados
 assuntos:
   - Gestão e Governança de TI 

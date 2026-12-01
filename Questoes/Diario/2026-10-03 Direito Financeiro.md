@@ -17,7 +17,7 @@ acertos: 4
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "Caderno de LRF: 5 erros em 9, e os três tópicos que acertaram tinham 1 questão cada. Despesas com Pessoal (arts. 18 a 24) é o único com amostra para concluir algo (1/3); Receita Pública, Escrituração e RREO foram 0/1, amostra mínima. As 9 questões o TEC listou em AFO, Direito Financeiro e Contabilidade Pública, mapeadas aqui por decisão do Pedro (o script sugeria Contabilidade Pública). A nota de Direito Financeiro tem a LRF nos Blocos VII e VIII (linhas 974 e 1257), sem heading próprio para pessoal, RREO ou escrituração."
 ---

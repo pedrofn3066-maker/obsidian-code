@@ -5,6 +5,11 @@ idCaderno: 107665638
 caderno: "C02. DPEN (Ninja - FCC) - Guruja"
 materia: Penal
 questoes: 17
+banca: "FCC"
+bancas: {"FCC": 12, "VUNESP": 5}
+ano_min: 2018
+ano_max: 2025
+fiscal_pct: 18
 pontos: "[[Questoes/Pontos/2026-11-03 C02 DPEN (Ninja - FCC) - Guruja]]"
 ---
 # Caderno — C02. DPEN (Ninja - FCC) - Guruja (03/11/2026)

@@ -21,7 +21,7 @@ acertos: 42
 tempo_min:
 erro_tipo: desconhecimento
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: 'Erro concentrado no PAT do IBS (LC 227/2026): "Contencioso Administrativo" 12/16, "Normas Processuais" 7/10, "Órgãos de Julgamento" 4/6 — lei nova, sem histórico de domínio (dom 0 nos headings antes de hoje). O commit "Reforma: PAT do IBS (LC 227) com grifos dos erros e macetes" (56b733e) já foi escrito hoje especificamente pra corrigir esses erros — MATERIAS/P2 - Reforma Tributária.md:1525 cita literalmente "caderno de 21/09/2026". Split do export original "Legislação Tributária Federal" do TEC: a parte de LC 123/2006 (Simples Nacional) foi para [[2026-09-21 Legislação Tributária Estadual]].'
 ---

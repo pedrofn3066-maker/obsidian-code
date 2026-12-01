@@ -11,7 +11,7 @@ acertos: 19
 tempo_min: 34
 erro_tipo: desatencao
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: Caderno de tópico único. Princípios Orçamentários vale 9,0% na tabela VINTEUM e está marcado com dom 4 no checklist — 5 erros em 24 numa amostra grande é sinal de que esse 4 está otimista. Foi hoje mesmo que Universalidade entrou na nota (não existia lá), junto com as duas exceções à Não Vinculação e o nome do princípio da Exclusividade.
 ---

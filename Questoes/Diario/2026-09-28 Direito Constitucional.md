@@ -13,7 +13,7 @@ acertos: 4
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "Amostra pequena (5 questões), toda ela sobre o Sistema Tributário Nacional da CF (arts. 145 a 162), não sobre Direito Constitucional 'puro'. O único erro é Princípios Gerais (arts. 145 a 149-B), 1/2 — a questão da COSIP (art. 149-A c/c art. 150, I e III), já registrada em Erradas/ERRO REFORMA TRIBUTÁRIA.md."
 ---

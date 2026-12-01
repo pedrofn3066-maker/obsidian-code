@@ -16,7 +16,7 @@ acertos: 15
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "Reúne Direito Tributário (9/11) e Legislação Tributária Federal (LC 116, 6/8), por decisão do Pedro. Os 4 erros estão todos em tributos municipais: ITBI (2/4), subitem 40.01 da lista da LC 116 (0/1) e o piso de 2% do art. 8º-A (2/3); IPTU (5/5) e local da prestação (4/4) estão firmes. Os 4 já foram registrados em ERRO DIREITO TRIBUTÁRIO e 3 dos 4 dispositivos já estavam no cofre; faltam a Súmula 656 e o art. 2º, I da LC 116. Impostos Municipais pesa 3,1% do VINTEUM de DT, então o retorno é de manutenção, não de prioridade. Contraste com o plano: o S2 de hoje previa Reforma Tributária e o export não traz nenhuma questão dela."
 ---

@@ -5,6 +5,11 @@ idCaderno: 107128372
 caderno: "C05. DTRIB (Ninja - FCC) - Guruja"
 materia: Direito Tributário
 questoes: 19
+banca: "FCC"
+bancas: {"FCC": 12, "VUNESP": 7}
+ano_min: 2015
+ano_max: 2026
+fiscal_pct: 42
 pontos: "[[Questoes/Pontos/2026-10-28 C05 DTRIB (Ninja - FCC) - Guruja]]"
 ---
 # Caderno — C05. DTRIB (Ninja - FCC) - Guruja (28/10/2026)

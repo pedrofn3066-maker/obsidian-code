@@ -5,6 +5,11 @@ idCaderno: 108834576
 caderno: "TECNOLOGIA DA INFORMAÇÃO - Completo - FCC (Fiscal 4.0) VINTEUM"
 materia: Tecnologia da Informação
 questoes: 355
+banca: "FCC"
+bancas: {"FCC": 355}
+ano_min: 2021
+ano_max: 2026
+fiscal_pct: 30
 pontos: "[[Questoes/Pontos/2026-11-15 TECNOLOGIA DA INFORMAÇÃO - Completo - FCC (Fiscal 4.0) VINTEUM]]"
 ---
 # Caderno — TECNOLOGIA DA INFORMAÇÃO - Completo - FCC (Fiscal 4.0) VINTEUM (15/11/2026)

@@ -5,6 +5,11 @@ idCaderno: 108835908
 caderno: "FLUÊNCIA DE DADOS - Completo - FCC (Fiscal 4.0) VINTEUM - LGPD"
 materia: Fluência de Dados SGE-C
 questoes: 15
+banca: "FCC"
+bancas: {"FCC": 15}
+ano_min: 2022
+ano_max: 2026
+fiscal_pct: 80
 pontos: "[[Questoes/Pontos/2026-11-15 FLUÊNCIA DE DADOS - Completo - FCC (Fiscal 4.0) VINTEUM - LGPD]]"
 ---
 # Caderno — FLUÊNCIA DE DADOS - Completo - FCC (Fiscal 4.0) VINTEUM - LGPD (15/11/2026)

@@ -11,7 +11,7 @@ acertos: 3
 tempo_min:
 erro_tipo: desconhecimento
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "60% (3/5) num assunto só, amostra pequena. Os dois erros caem em 'Tributos sobre Lucro', o mesmo heading em que entraram hoje cerca de 290 linhas do CPC 32 e o novo '### Lucro Presumido' (dom 0). O teste veio no dia da escrita, então o erro mede o que ainda não fixou, não leitura solta. O assunto do TEC mistura o CPC 32 (diferido) com a parte fiscal (Lucro Real, Presumido e Arbitrado); vale ver de que lado caiu cada erro. Os dois erros ainda não têm entrada em Erradas/ (rodar /tec-erros do caderno)."
 ---

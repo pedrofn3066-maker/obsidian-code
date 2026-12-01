@@ -5,6 +5,11 @@ idCaderno: 108125014
 caderno: "CONTABILIDADADE GERAL E AVANÇADA - Bloco IX - CEBRASPE (Fiscal 4.0) VINTEUM"
 materia: Contabilidade Geral
 questoes: 40
+banca: "CEBRASPE"
+bancas: {"CEBRASPE": 40}
+ano_min: 2021
+ano_max: 2026
+fiscal_pct: 25
 pontos: "[[Questoes/Pontos/2026-11-08 CONTABILIDADADE GERAL E AVANÇADA - Bloco IX - CEBRASPE (Fiscal 4.0) VINTEUM]]"
 ---
 # Caderno — CONTABILIDADADE GERAL E AVANÇADA - Bloco IX - CEBRASPE (Fiscal 4.0) VINTEUM (08/11/2026)

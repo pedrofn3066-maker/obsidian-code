@@ -20,7 +20,7 @@ acertos: 18
 tempo_min:
 erro_tipo: desatencao
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: Erro espalhado pelas quatro demonstrações contábeis (DRE, Balanço, DFC, e a nota geral de "Elaboração e Apresentação"), sem concentração num único CPC — amostra de 3-5 questões por tópico é pequena, mas o padrão sugere revisão geral da parte de demonstrações, não uma lacuna isolada.
 ---

@@ -5,6 +5,11 @@ idCaderno: 107036795
 caderno: "C01. DEMP (Ninja - FCC) - Guruja"
 materia: Direito Empresarial
 questoes: 21
+banca: "FCC"
+bancas: {"FCC": 21}
+ano_min: 2014
+ano_max: 2026
+fiscal_pct: 38
 pontos: "[[Questoes/Pontos/2026-10-27 C01 DEMP (Ninja - FCC) - Guruja]]"
 ---
 # Caderno — C01. DEMP (Ninja - FCC) - Guruja (27/10/2026)

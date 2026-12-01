@@ -12,7 +12,7 @@ acertos: 25
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado — últimos 7 dias)
+origem: TEC
 obs: "Primeira vez que Fluência de Dados CD aparece com volume real (69% no geral). Ponto fraco relativo: Conceitos Gerais de Machine Learning, 58% (7/12) — pior que Algoritmos de ML (64%) e Bancos de Dados Dimensionais (83%)."
 ---
 

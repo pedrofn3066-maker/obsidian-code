@@ -12,7 +12,7 @@ acertos: 34
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado — últimos 7 dias)
+origem: TEC
 obs: "Primeira vez que Reforma Tributária aparece no Diario com volume real (68% no geral, 50 questões). Ponto fraco real: Do Ressarcimento (arts. 39-40 da LC 214/2025), 20% (1/5) — o pior sub-tema de longe. Devolução Personalizada/Cashback e Cesta Básica também fraco, 40%."
 ---
 

@@ -12,7 +12,7 @@ acertos: 3
 tempo_min: 8
 erro_tipo: excecao
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: Amostra mínima (2 questões por tópico) — sem valor diagnóstico isolado. O único erro caiu em Interpretação de Textos, a habilidade central da prova; vale observar se o padrão se repete em cadernos maiores antes de tratar como lacuna.
 ---

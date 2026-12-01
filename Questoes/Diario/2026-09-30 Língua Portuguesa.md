@@ -26,7 +26,7 @@ acertos: 24
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "96% (24/25). O único erro foi em Interpretação de Textos (3/4): questão do IBAM sobre finalidade predominante do texto (argumentativo x expositivo, encadeamento dedutivo). Com 1 erro em 25 não dá para concluir lacuna de matéria; vale só notar que Interpretação é o maior peso do VINTEUM em Português (32,8%, dom 4) e que o heading do cofre está vazio. Coesão (3/3), Reescrita (4/4) e Pontuação (2/2) saíram limpos. O erro já foi registrado hoje via /tec-erros (caderno C01 PORT)."
 ---

@@ -15,7 +15,7 @@ acertos: 3
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "Amostra de 5 questões, uma por tópico: não dá para concluir padrão. Os dois erros são de fundamento (lei complementar do art. 146 e fato gerador, arts. 114 a 118 do CTN), e Fato Gerador está com dom 0 no VINTEUM, dentro de Legislação Tributária (9,2%). Nenhum dos dois está registrado em ERRO DIREITO TRIBUTÁRIO."
 ---

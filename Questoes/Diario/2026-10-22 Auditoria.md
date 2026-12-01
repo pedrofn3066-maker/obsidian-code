@@ -15,7 +15,7 @@ acertos: 24
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "96% (24/25), um único erro em 'Documentação de Auditoria/Papéis de Trabalho' (5/6). Amostra de 1 erro não define padrão. O heading do cofre tem dom 0; vale uma leitura rápida antes de dar o tópico por dominado. Auditoria Interna (14 questões, todas certas) está bem sólida; o volume do dia foi alto para uma matéria de 15 pontos."
 ---

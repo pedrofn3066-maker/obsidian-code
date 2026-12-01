@@ -16,7 +16,7 @@ acertos: 10
 tempo_min:
 erro_tipo: desconhecimento
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "Caderno todo de jurisprudência (STF/STJ), que no VINTEUM pesa 14,6% de Direito Tributário. O volume do erro está em Obrigação Tributária (4 de 9 erradas) e Imunidades (2 de 4); Princípios e Legislação Tributária têm 1 questão cada, amostra pequena demais para concluir. Aproveitamento de 53% num tópico de peso alto."
 ---

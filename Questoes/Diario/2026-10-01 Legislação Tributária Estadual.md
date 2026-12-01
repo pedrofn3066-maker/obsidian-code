@@ -1,7 +1,7 @@
 ---
 tipo: caderno
 data: 2026-10-01
-materia: Legislação Tributária Estadual
+materia: Legislação Tributária Estadual (RS)
 bloco: Legislação Tributária
 assuntos:
   - "Ajuste SINIEF nº 07/2005 - Nota Fiscal Eletrônica e Documento Auxiliar da Nota Fiscal Eletrônica"
@@ -11,7 +11,7 @@ acertos: 1
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "Uma única questão, certa, em Ajuste SINIEF 07/2005. Não permite concluir nada sobre o tópico. O que pesa aqui é o volume: matéria crítica (peso 3) com 1 questão no dia."
 ---

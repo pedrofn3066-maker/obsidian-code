@@ -20,7 +20,7 @@ acertos: 33
 tempo_min: 110
 erro_tipo: desatencao
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: Erro concentrado em Balanço Patrimonial (2/7, 29% — a pior taxa do caderno); o resto está espalhado em 1 erro por tópico (Estrutura Conceitual 9/10, Escrituração 6/7, Atos e Fatos 1/2, Estoques CPC 16 4/5, PEPS/UEPS 2/3, DFC 4/6). BP tinha peso 5.6% no VINTEUM e estava "lido e nunca testado" no plano de hoje — este é o primeiro teste real do tópico, e o resultado mostra que a leitura não converteu em acerto. DFC estava com dom 3 marcado em 14/09; 4/6 aqui sugere que esse dom está otimista.
 ---

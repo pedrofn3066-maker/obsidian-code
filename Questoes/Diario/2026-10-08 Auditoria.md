@@ -22,7 +22,7 @@ acertos: 16
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "76% (16/21). Os 5 erros estão em dois tópicos: Testes e Procedimentos (2/5, 14,6% do VINTEUM) e Amostragem (1/3, 9,9%). Fora deles o resultado foi 13/13 em 10 tópicos, então a lacuna é estreita. Três dos 5 erros são de NBC TA 530 (o TEC classificou um deles em Testes e Procedimentos), e o heading de Amostragem no cofre só tinha o A7. Houve também o procedimento analítico escolhido sozinho em risco elevado, pela terceira vez (29/09, 06/10 e hoje). As amostras por tópico são pequenas (3 e 5 questões)."
 ---

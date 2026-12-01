@@ -12,7 +12,7 @@ acertos: 2
 tempo_min:
 erro_tipo: desconhecimento
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: 2/2, mas amostra de 2 questões não sustenta conclusão nenhuma. Mesmo eixo SPED/ECD que apareceu na Auditoria e na LTE no mesmo dia — a pesquisa de SPED de terça atendeu três matérias ao mesmo tempo.
 ---

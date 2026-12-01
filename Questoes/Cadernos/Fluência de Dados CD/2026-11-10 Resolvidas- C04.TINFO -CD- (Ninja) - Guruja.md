@@ -5,6 +5,11 @@ idCaderno: 108373171
 caderno: "Resolvidas: C04.TINFO [CD] (Ninja) - Guruja"
 materia: Fluência de Dados CD
 questoes: 24
+banca: "CEBRASPE"
+bancas: {"CEBRASPE": 12, "FGV": 8, "FCC": 4}
+ano_min: 2022
+ano_max: 2026
+fiscal_pct: 25
 pontos: "[[Questoes/Pontos/2026-11-10 Resolvidas- C04.TINFO -CD- (Ninja) - Guruja]]"
 ---
 # Caderno — Resolvidas: C04.TINFO [CD] (Ninja) - Guruja (10/11/2026)

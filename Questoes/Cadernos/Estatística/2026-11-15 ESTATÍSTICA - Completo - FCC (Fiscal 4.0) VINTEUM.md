@@ -5,6 +5,11 @@ idCaderno: 108833083
 caderno: "ESTATÍSTICA - Completo - FCC (Fiscal 4.0) VINTEUM"
 materia: Estatística
 questoes: 205
+banca: "FCC"
+bancas: {"FCC": 205}
+ano_min: 2017
+ano_max: 2026
+fiscal_pct: 38
 pontos: "[[Questoes/Pontos/2026-11-15 ESTATÍSTICA - Completo - FCC (Fiscal 4.0) VINTEUM]]"
 ---
 # Caderno — ESTATÍSTICA - Completo - FCC (Fiscal 4.0) VINTEUM (15/11/2026)

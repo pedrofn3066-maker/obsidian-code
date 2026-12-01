@@ -5,6 +5,11 @@ idCaderno: 108013503
 caderno: "C03. PORT (Ninja - FCC) - Guruja"
 materia: Língua Portuguesa
 questoes: 26
+banca: "FCC"
+bancas: {"FCC": 26}
+ano_min: 2025
+ano_max: 2026
+fiscal_pct: 42
 pontos: "[[Questoes/Pontos/2026-11-06 C03 PORT (Ninja - FCC) - Guruja]]"
 ---
 # Caderno — C03. PORT (Ninja - FCC) - Guruja (06/11/2026)

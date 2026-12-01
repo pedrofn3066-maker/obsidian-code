@@ -5,6 +5,11 @@ idCaderno: 106933694
 caderno: "C01. AFO (Ninja - FCC) - Guruja"
 materia: Direito Financeiro
 questoes: 25
+banca: "FCC"
+bancas: {"FCC": 25}
+ano_min: 2016
+ano_max: 2026
+fiscal_pct: 36
 pontos: "[[Questoes/Pontos/2026-10-26 C01 AFO (Ninja - FCC) - Guruja]]"
 ---
 # Caderno — C01. AFO (Ninja - FCC) - Guruja (26/10/2026)

@@ -12,7 +12,7 @@ acertos: 2
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: 100% em amostra pequena (2 questões), ambas sobre EC 132/Reforma Tributária — exatamente o conteúdo que ele reescreveu hoje em Reforma Tributária (LC 227/26, Títulos I a IV). Sem erro; sem leitura adicional a apontar aqui.
 ---

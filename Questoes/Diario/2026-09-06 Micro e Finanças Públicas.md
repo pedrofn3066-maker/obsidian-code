@@ -11,7 +11,7 @@ acertos: 28
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado — últimos 7 dias)
+origem: TEC
 obs: "Primeira vez que esse bloco aparece no Diario (68% no geral). Ponto fraco real: Estruturas de Mercado, 45% — dentro dela, Monopólio e Concorrência Monopolística zeraram (amostra pequena, 1 questão cada). Eficiência nas Trocas também zerou (0/1)."
 ---
 

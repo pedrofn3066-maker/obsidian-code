@@ -5,6 +5,11 @@ idCaderno: 106944536
 caderno: "C03. CTBGA (Ninja - FCC) - Guruja"
 materia: Contabilidade Geral
 questoes: 18
+banca: "FCC"
+bancas: {"FCC": 18}
+ano_min: 2025
+ano_max: 2026
+fiscal_pct: 94
 pontos: "[[Questoes/Pontos/2026-10-26 C03 CTBGA (Ninja - FCC) - Guruja]]"
 ---
 # Caderno — C03. CTBGA (Ninja - FCC) - Guruja (26/10/2026)

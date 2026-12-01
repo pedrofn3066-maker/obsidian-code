@@ -13,7 +13,7 @@ acertos: 1
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "Amostra de 4 questões, não dá para medir domínio. ITBI foi 1/2 e as duas de LC 116/2003 (fato gerador; alíquota e base de cálculo) foram erradas. Essas duas o TEC listou como Legislação Tributária Federal e foram juntadas aqui por decisão do Pedro. A nota de Direito Tributário tem heading com tracker para ITBI (linha 4643) e para ISS (linha 4313)."
 ---

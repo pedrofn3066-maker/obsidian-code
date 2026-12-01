@@ -5,6 +5,11 @@ idCaderno: 102392047
 caderno: "C03. TINFO [BD] (Ninja) - Guruja"
 materia: Fluência de Dados BD
 questoes: 25
+banca: "CEBRASPE"
+bancas: {"CEBRASPE": 11, "FCC": 6, "FGV": 5, "FURB": 2, "VUNESP": 1}
+ano_min: 2023
+ano_max: 2026
+fiscal_pct: 72
 pontos: "[[Questoes/Pontos/2026-09-02 C03 TINFO -BD- (Ninja) - Guruja]]"
 ---
 # Caderno — C03. TINFO [BD] (Ninja) - Guruja (02/09/2026)

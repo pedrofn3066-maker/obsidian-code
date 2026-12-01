@@ -14,7 +14,7 @@ acertos: 5
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "Amostra pequena (6 questões). O único erro foi em Servidores Públicos (arts. 39 a 41), 1/2 — não dá pra concluir lacuna com 2 questões só, mas é o único tópico com repetição na amostra, então vale conferir qual dispositivo específico caiu antes de generalizar."
 ---

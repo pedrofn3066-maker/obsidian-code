@@ -24,7 +24,7 @@ acertos: 14
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "O erro se concentra na parte de receita e despesa (Classificação por Natureza da Receita 0/2, Classificação da Despesa 0/2, Estágios da Despesa 0/1, Regime de Adiantamento 0/1, Conceitos Gerais 0/1): 6 dos 10 erros. Crédito Adicional (3/3), RAP e Ciclo (1/1) foram bem, então a parte de lei orçamentária segura melhor que a de classificação. Cada tópico tem 1 a 2 questões, então serve de pista, não de diagnóstico. Princípios Orçamentários errou 1 de 4: era dom 4, mas já tinha 5 erros em 24 no caderno de 09/09."
 ---

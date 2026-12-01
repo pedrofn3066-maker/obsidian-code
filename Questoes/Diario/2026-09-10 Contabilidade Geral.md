@@ -21,7 +21,7 @@ acertos: 15
 tempo_min: 44
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs:
 ---

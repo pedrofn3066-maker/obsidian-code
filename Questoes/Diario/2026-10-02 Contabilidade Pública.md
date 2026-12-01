@@ -1,7 +1,7 @@
 ---
 tipo: caderno
 data: 2026-10-02
-materia: Contabilidade Pública
+materia: CASP
 bloco: Cont. Geral e Pública
 assuntos:
   - "Conceitos, Objeto, Objetivos e Campo de Aplicação (Estrutura Conceitual - Prefácio e caps. 1 a 4)"
@@ -22,7 +22,7 @@ acertos: 10
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "Os 12 erros se concentram em PCASP (0/3) e nas demonstrações (Balanço Orçamentário 0/2, Balanço Patrimonial 0/1, DVP 0/1); as questões de Bens Públicos, Variações Patrimoniais, Depreciação e Balanço Financeiro (1/1 cada) são amostra de 1 e não provam domínio. Pelo VINTEUM, o maior peso errado é Conceitos/Campo de Aplicação (10,9%, dom 3), mas o descompasso mais acionável é Balanço Orçamentário (6,3%, dom 1, 0/2) e PCASP (6,3%, dom 2, 0/3): os dois têm peso alto e domínio baixo, e PCASP é lacuna de conteúdo no cofre (só a estrutura geral e a fixação da despesa). Inventário e Avaliação Patrimonial estão com heading vazio em MATERIAS. Os 12 erros já foram registrados em Erradas/ERRO CASP.md."
 ---

@@ -5,6 +5,11 @@ idCaderno: 107442295
 caderno: "Resolvidas: C02.TINFO [CD] (Ninja) - Guruja"
 materia: "Fluência de Dados CD"
 questoes: 24
+banca: "CEBRASPE"
+bancas: {"CEBRASPE": 12, "FCC": 8, "FGV": 4}
+ano_min: 2019
+ano_max: 2026
+fiscal_pct: 8
 pontos: "[[Questoes/Pontos/2026-11-01 C02 TINFO CD (Ninja) - Guruja]]"
 ---
 # Caderno — Resolvidas: C02.TINFO [CD] (Ninja) - Guruja (01/11/2026)

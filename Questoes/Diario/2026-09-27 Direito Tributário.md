@@ -35,7 +35,7 @@ acertos: 33
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "82% numa amostra grande (40 questões, 24 tópicos). Os erros com amostra maior que 1 pesam mais: Princípios Tributários (3/4, 75%) e Repartição Constitucional de Receitas Tributárias (2/4, 50%) — este último já tem dom TEC 4 e peso VINTEUM 3,1% no cofre (MATERIAS/P2 - Direito Tributário.md:47), então o 50% de hoje pode ser blip de amostra pequena, mas vale conferir se é sempre o mesmo dispositivo (art. 157-162) que erra. Imunidades Tributárias (2/3) e Extinção do Crédito Tributário (1/2) têm amostra menor. Classificação Doutrinária (0/1) e Jurisprudência sobre Contribuições Especiais (0/1) são amostra de 1 só, sem força de conclusão ainda."
 ---

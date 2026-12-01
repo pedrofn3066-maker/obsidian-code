@@ -5,6 +5,11 @@ idCaderno: 107473108
 caderno: "C06. DTRIB (Ninja - FCC) - Guruja"
 materia: Direito Tributário
 questoes: 17
+banca: "FCC"
+bancas: {"FCC": 13, "FUNDATEC": 2, "VUNESP": 1, "FADESP": 1}
+ano_min: 2015
+ano_max: 2026
+fiscal_pct: 41
 pontos: "[[Questoes/Pontos/2026-11-01 C06 DTRIB (Ninja - FCC) - Guruja]]"
 ---
 # Caderno — C06. DTRIB (Ninja - FCC) - Guruja (01/11/2026)

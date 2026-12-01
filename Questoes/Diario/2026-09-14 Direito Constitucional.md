@@ -12,7 +12,7 @@ acertos: 6
 tempo_min: 22
 erro_tipo: desconhecimento
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: Amostra pequena, mas os dois únicos assuntos do dia são Reforma Tributária (arts. 156-A/156-B e EC 132) e os dois erraram algo. Some com o caderno de Direito Tributário do mesmo dia, que também errou CBS e Comitê Gestor do IBS — o dia inteiro aponta pra fragilidade em reforma tributária, não só ruído de amostra isolada.
 ---

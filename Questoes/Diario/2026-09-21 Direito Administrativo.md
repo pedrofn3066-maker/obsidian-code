@@ -19,7 +19,7 @@ acertos: 15
 tempo_min:
 erro_tipo: desatencao
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: Único erro grave é "Da Responsabilidade e do Ressarcimento de Danos" (0/2, arts. 42-45), amostra pequena mas 100% de erro chama atenção; os outros dois erros (arts. 1º-6º e 23-30) são isolados em blocos que a nota já cobre bem. Exportado pelo TEC como "Direito Digital" — mapeado para Direito Administrativo porque todo o conteúdo de LGPD do vault está em [[P1 - Direito Administrativo]], não existe matéria própria de Direito Digital na grade.
 ---

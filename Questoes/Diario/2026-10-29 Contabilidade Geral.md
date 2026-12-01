@@ -13,7 +13,7 @@ acertos: 8
 tempo_min:
 erro_tipo: desconhecimento
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "Os dois erros estão todos em DFC (2 de 4, 50%); Estoques e Operações com Mercadorias fecharam 100%. DFC tem dom baixo no VINTEUM (6,6% de cobrança), então vale o próximo bloco de Contabilidade Geral. Amostra de 4 questões ainda é pequena para concluir se o problema é a classificação das atividades (operacional, investimento, financiamento) ou o método indireto."
 ---

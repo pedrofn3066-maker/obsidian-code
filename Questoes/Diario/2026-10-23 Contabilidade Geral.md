@@ -15,7 +15,7 @@ acertos: 17
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "94% (17/18). O único erro foi em Redução ao Valor Recuperável (6/7), que no VINTEUM pesa 3,9% com dom 4. Com 1 erro em 7 é sinal, não conclusão: vale conferir só se foi pegadinha de redação da FCC (CPC 01 × art. 183, §3º, I, da Lei 6.404) antes de mexer no domínio. Imobilizado, intangível, instrumentos financeiros e depreciação (7/7) fecharam sem erro."
 ---

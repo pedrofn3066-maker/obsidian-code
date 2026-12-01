@@ -5,6 +5,11 @@ idCaderno: 108835908
 caderno: "FLUÊNCIA DE DADOS - Completo - FCC (Fiscal 4.0) VINTEUM - CD"
 materia: Fluência de Dados CD
 questoes: 189
+banca: "FCC"
+bancas: {"FCC": 189}
+ano_min: 2018
+ano_max: 2026
+fiscal_pct: 39
 pontos: "[[Questoes/Pontos/2026-11-15 FLUÊNCIA DE DADOS - Completo - FCC (Fiscal 4.0) VINTEUM - CD]]"
 ---
 # Caderno — FLUÊNCIA DE DADOS - Completo - FCC (Fiscal 4.0) VINTEUM - CD (15/11/2026)

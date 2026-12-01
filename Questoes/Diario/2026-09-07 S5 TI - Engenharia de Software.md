@@ -1,7 +1,7 @@
 ---
 tipo: caderno
 data: 2026-09-07
-materia: TI - Engenharia de Software
+materia: Tecnologia da Informação
 bloco: Fluência de Dados
 assuntos:
   - UML
@@ -14,7 +14,7 @@ acertos: 9
 tempo_min: 13
 erro_tipo: desconhecimento
 banca:
-origem: TEC (importado)
+origem: TEC
 obs: "PENDENTE: sem bloco no PONTOS do Ganho Potencial e sem nota em MATERIAS ainda. Pior sub-tema: Conceitos e Tipos de Testes de Software, 0/3 (0%). Testes de Software no geral 33%. UML 67%, Engenharia de Requisitos 50%."
 ---
 

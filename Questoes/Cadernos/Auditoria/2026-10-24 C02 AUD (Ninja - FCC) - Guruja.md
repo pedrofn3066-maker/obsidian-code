@@ -5,6 +5,11 @@ idCaderno: 106803563
 caderno: "C02. AUD (Ninja - FCC) - Guruja"
 materia: Auditoria
 questoes: 25
+banca: "FCC"
+bancas: {"FCC": 25}
+ano_min: 2016
+ano_max: 2026
+fiscal_pct: 68
 pontos: "[[Questoes/Pontos/2026-10-24 C02 AUD (Ninja - FCC) - Guruja]]"
 ---
 # Caderno — C02. AUD (Ninja - FCC) - Guruja (24/10/2026)

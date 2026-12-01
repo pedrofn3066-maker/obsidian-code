@@ -1,7 +1,7 @@
 ---
 tipo: caderno
 data: 2026-09-25
-materia: Contabilidade Pública
+materia: CASP
 bloco: Cont. Geral e Pública
 assuntos:
   - Bens Públicos
@@ -29,7 +29,7 @@ acertos: 12
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "55% (12/22), pior nota do dia. 7 dos 9 erros caem em headings vazios no cofre (Bens Públicos, Créditos e Obrigações, Estoques, Custos de Empréstimos, Ativo Biológico, Procedimentos Contábeis Específicos/FUNDEB, e parcialmente Ativo Intangível e Receita c/ Contraprestação) — não é falta de revisão, é conteúdo que ainda não entrou em MATERIAS/P2 - CASP.md; cada um com só 1 questão de amostra, não dá pra medir peso individual. O erro que sobra (Provisões, Passivos e Ativos Contingentes, 0/2) é diferente: peso VINTEUM 6.3%, dom 3 (já dominado no cofre), mas errou a aplicação nas duas questões — reconhecimento em conta patrimonial × conta de controle. Todos os 9 erros já estão detalhados em Erradas/ERRO CASP.md (25/09)."
 ---

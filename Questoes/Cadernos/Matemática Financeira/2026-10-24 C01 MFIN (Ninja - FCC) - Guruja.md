@@ -5,6 +5,11 @@ idCaderno: 106812570
 caderno: "C01. MFIN (Ninja - FCC) - Guruja"
 materia: Matemática Financeira
 questoes: 15
+banca: "FCC"
+bancas: {"FCC": 15}
+ano_min: 2019
+ano_max: 2026
+fiscal_pct: 80
 pontos: "[[Questoes/Pontos/2026-10-24 C01 MFIN (Ninja - FCC) - Guruja]]"
 ---
 # Caderno — C01. MFIN (Ninja - FCC) - Guruja (24/10/2026)

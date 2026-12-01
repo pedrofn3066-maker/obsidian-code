@@ -11,7 +11,7 @@ acertos: 3
 tempo_min:
 erro_tipo:
 banca:
-origem: TEC (importado)
+origem: TEC
 tec:
 obs: "Caderno de 3 questões num tópico só, sem erro. É o mesmo assunto que entrou na nota hoje (testes de superavaliação e subavaliação, imobilizado, investimentos, passivo), mas a amostra é pequena demais para concluir que a nota funcionou."
 ---

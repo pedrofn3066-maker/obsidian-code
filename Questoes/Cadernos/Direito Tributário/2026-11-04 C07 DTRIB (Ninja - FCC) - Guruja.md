@@ -5,6 +5,11 @@ idCaderno: 107799972
 caderno: "C07. DTRIB (Ninja - FCC) - Guruja"
 materia: Direito Tributário
 questoes: 20
+banca: "FGV"
+bancas: {"FGV": 9, "FCC": 6, "VUNESP": 3, "FUNDATEC": 2}
+ano_min: 2021
+ano_max: 2026
+fiscal_pct: 25
 pontos: "[[Questoes/Pontos/2026-11-04 C07 DTRIB (Ninja - FCC) - Guruja]]"
 ---
 # Caderno — C07. DTRIB (Ninja - FCC) - Guruja (04/11/2026)
