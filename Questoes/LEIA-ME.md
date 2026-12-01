@@ -38,7 +38,8 @@ a regra ou pegadinha que causou o erro.
 
 **Contadores do QuestFlow** (desde 01/12/2026, opcionais): `acertos_seguros` +
 `acertos_duvida` = `acertos`; `erros_desconhecimento` + `erros_desatencao` =
-`total` − `acertos`. `erro_tipo` continua sendo a causa dominante. Notas antigas
+`total` − `acertos`. Erro por exceção (`erro_tipo: excecao`) conta em
+`erros_desconhecimento`. `erro_tipo` continua sendo a causa dominante. Notas antigas
 não têm esses campos e ficam como estão: o painel [[Lacunas]] só usa a nota que
 tem pelo menos um contador maior que zero (campo ausente = 0). As linhas
 `- Assunto — a/t` da seção continuam alimentando o Plano do dia; a tabela
