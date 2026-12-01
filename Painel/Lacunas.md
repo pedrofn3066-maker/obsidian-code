@@ -6,7 +6,7 @@ tipo: painel
 
 Onde estão as lacunas por bloco do QuestFlow: o que você errou ou acertou com dúvida, dividido pelo total do bloco. Lê os contadores (`acertos_seguros`, `acertos_duvida`, `erros_desconhecimento`, `erros_desatencao`) das notas de `Questoes/Diario` (ver [[Questoes/LEIA-ME|LEIA-ME]]). Nota sem nenhum contador maior que zero fica de fora, para caderno antigo não aparecer com lacuna 0%. **Não edite os números à mão:** se algo parecer errado, confira o frontmatter da nota de origem.
 
-Escopo inicial: Direito Tributário. Para ampliar, acrescente a matéria em `MATERIAS_QF` e a tabela dela em `BLOCOS_QF`, no topo do código.
+Escopo inicial: Direito Tributário. Para ampliar, acrescente a matéria em `MATERIAS_QF` e a tabela dela em `BLOCOS_QF`, no topo do código. O `PY/plano-dia.py` lê essas duas listas daqui para mostrar os 3 piores blocos no [[Plano do dia]]: mantenha uma linha por bloco, no formato `["I", "Tema", "alta", 35]`.
 
 Requer **Enable JavaScript Queries** ativado nas configurações do Dataview.
 

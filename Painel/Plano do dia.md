@@ -60,6 +60,10 @@ O [[Fechamento da semana]] grava a meta do cofre, que substitui a do Guruja: por
 
 Gerar o plano de hoje (botão, `--nota` ou HTML; não o `--texto`) também regera a [[Agenda de releitura]] e a [[Fila de revisão por tópico]] quando elas são de outro dia. A Agenda de releitura tinha ficado parada de 31/10 a 14/11 porque nada a rodava.
 
+## Lacunas do QuestFlow (desde 01/12/2026)
+
+Abaixo do fechamento, o plano mostra até 3 linhas de [[Lacunas]]: os blocos do QuestFlow com maior taxa de lacuna ((desconhecimento + desatenção + dúvida) / total), com o remédio (mais desconhecimento → reler a teoria; mais desatenção → refazer marcando comando e negativas) e, se sobrar espaço, os próximos blocos ALTA ainda sem nota. Só mostra: não muda a escolha dos itens dos slots. A tabela de blocos e o filtro de matéria são lidos do topo do `dataviewjs` de [[Lacunas]] (`lacunas()` no script).
+
 ## Meta do Guruja (desligada em 14/11/2026)
 
 > [!warning] Desligada

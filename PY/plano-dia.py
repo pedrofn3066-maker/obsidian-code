@@ -671,6 +671,11 @@ class Caderno:
         self.acertos = _int(campos.get("acertos"))
         self.pares = pares_do_caderno(self.materia, self.data)
         self.origem = chave(str(campos.get("origem") or ""))  # "aula" nas notas geradas pelo PY/aula-diario.py
+        # QuestFlow (desde 01/12/2026): campo vazio no frontmatter chega como [] e vale 0 / "".
+        txt = lambda k: campos.get(k) if isinstance(campos.get(k), str) else ""
+        self.qf = {k: _int(campos.get(k)) or 0 for k in CONTADORES_QF}
+        self.bloco_qf = re.sub(r"(?i)^\s*bloco\s+", "", txt("bloco_qf")).strip().upper()
+        self.prioridade_qf = sem_acento(txt("prioridade_qf")).lower().strip()
         assuntos = campos.get("assuntos") if isinstance(campos.get("assuntos"), list) else []
         erros_nao_listados = (not erros and self.total and self.acertos is not None
                               and self.acertos < self.total)
@@ -1977,6 +1982,74 @@ def feito_hoje(acao, u, hoje):
     return None
 
 
+# ---------------------------------------------------------------------------
+# Lacunas do QuestFlow (desde 01/12/2026): os 3 piores blocos de Painel/Lacunas.md, só para mostrar.
+# A tabela de blocos e o filtro de matéria moram no topo do dataviewjs daquela nota (fonte única);
+# nada aqui mexe no score nem na escolha dos itens dos slots.
+# ---------------------------------------------------------------------------
+
+LACUNAS = VAULT / "Painel" / "Lacunas.md"
+CONTADORES_QF = ("acertos_seguros", "acertos_duvida", "erros_desconhecimento", "erros_desatencao")
+ORDEM_PRI_QF = {"alta": 0, "media": 1, "baixa": 2}
+
+
+def ler_lacunas_ref():
+    try:
+        t = LACUNAS.read_text(encoding="utf-8")
+    except OSError:
+        return [], {}
+    m = re.search(r"const MATERIAS_QF = \[(.*?)\];", t)
+    materias = [nfc(x) for x in re.findall(r'"([^"]+)"', m.group(1))] if m else []
+    blocos = {}
+    for mat, corpo in re.findall(r'^\s*"([^"]+)":\s*\[(.*?)^\s*\],', t, re.S | re.M):
+        blocos[nfc(mat)] = [(b, tema, sem_acento(pri).lower(), int(q) if q != "null" else None)
+                            for b, tema, pri, q in re.findall(
+                                r'\["([IVXLC]+)",\s*"([^"]*)",\s*"([^"]*)",\s*(\d+|null)\]', corpo)]
+    return materias, blocos
+
+
+def lacunas(cadernos, n=3):
+    """Até n linhas: os blocos com maior taxa de lacuna ((desconh. + desat. + dúvida) / total) e, se faltar,
+    os próximos blocos ALTA ainda sem nota. Mesma regra do painel: nota sem contador > 0 fica de fora."""
+    materias, blocos = ler_lacunas_ref()
+    agg, abertos = {}, set()
+    for c in cadernos:
+        if c.materia not in materias:
+            continue
+        if c.bloco_qf:
+            abertos.add((c.materia, c.bloco_qf))
+        if sum(c.qf.values()) <= 0 or not c.total:
+            continue
+        a = agg.setdefault((c.materia, c.bloco_qf or "?"), {"total": 0, "pri": "", **dict.fromkeys(CONTADORES_QF, 0)})
+        a["total"] += c.total
+        for k in CONTADORES_QF:
+            a[k] += c.qf[k]
+        a["pri"] = a["pri"] or c.prioridade_qf
+    ref = {(m, b): (tema, pri, q) for m, lst in blocos.items() for b, tema, pri, q in lst}
+    rank = []
+    for (mat, b), a in agg.items():
+        tema, pri, _ = ref.get((mat, b), ("", "", None))
+        pri = a["pri"] or pri
+        taxa = (a["erros_desconhecimento"] + a["erros_desatencao"] + a["acertos_duvida"]) / a["total"]
+        if taxa > 0:
+            rank.append((taxa, pri, mat, b, tema, a))
+    rank.sort(key=lambda r: (-r[0], ORDEM_PRI_QF.get(r[1], 9)))
+    out = []
+    for taxa, pri, mat, b, tema, a in rank[:n]:
+        d, t, du = a["erros_desconhecimento"], a["erros_desatencao"], a["acertos_duvida"]
+        remedio = "reler a teoria" if d >= t else "refazer marcando comando e negativas"
+        out.append(f"{mat} · Bloco {b}" + (f" — {tema}" if tema else "")
+                   + f" ({pri or 's/ prioridade'}) · lacuna {pct_txt(taxa)}: {d} desconhecimento, {t} desatenção, "
+                   f"{du} dúvida → {remedio}")
+    for mat in materias:
+        for b, tema, pri, q in blocos.get(mat, []):
+            if len(out) >= n:
+                break
+            if pri == "alta" and (mat, b) not in abertos:
+                out.append(f"{mat} · Bloco {b} — {tema} (alta{f', {q} q.' if q else ''}) · ainda não aberto")
+    return out
+
+
 def plano(hoje, refazer=False):
     foto = None if refazer else ler_foto(hoje)
     nova_foto = {}
@@ -2129,7 +2202,7 @@ def plano(hoje, refazer=False):
             "s1": s1, "slots": slots, "tem_grade": bool(grade), "fechamento": fech_msg,
             "reta_final": ({"dia": fase_rf[0], "desc": fase_rf[1],
                             "faltam": (PROVA_SANTOS - hoje).days} if fase_rf else None),
-            "fechamento_ok": fech is not None, "guruja": guruja}
+            "fechamento_ok": fech is not None, "guruja": guruja, "lacunas": lacunas(cadernos)}
 
 
 # ---------------------------------------------------------------------------
@@ -2187,6 +2260,9 @@ def render_texto(p):
         if g["sem_slot"]:
             out.append("  sem slot na janela (decida: adiar no Guruja ou trocar um slot na agenda de SEFAZ RS/Meta Guruja.md): "
                        + "; ".join(f"{titulo_guruja(a)} ({a['ideal']} min)" for a in g["sem_slot"]))
+    if p.get("lacunas"):
+        out.append("LACUNAS DO QUESTFLOW (Painel/Lacunas):")
+        out += [f"  · {l}" for l in p["lacunas"]]
     if not p["tem_grade"]:
         out.append("\n(tabela da Grade Semanal não encontrada)")
     for s in p["slots"]:
@@ -2324,6 +2400,8 @@ def render_nota(p, antigo):
         out.append("")
     if not p["tem_grade"]:
         out += ["> [!warning] Tabela da Grade Semanal não encontrada.", ""]
+    if p.get("lacunas"):
+        out += ["> [!question] Lacunas do QuestFlow · [[Painel/Lacunas|painel]]"] + [f"> - {l}" for l in p["lacunas"]] + [""]
     out += [f"> [!tip] Dica do dia", f"> {dica_do_dia(p)}", ""]
 
     out += ["## S1", tarefa("S1", p["s1"]), ""]
@@ -2573,6 +2651,9 @@ def render_html(p):
             f'<a class="chip" href="{abrir("Questoes/Capturas")}">Capturas</a>'
             '<button id="b-feitos">Ocultar feitos</button></div>')
 
+    if p.get("lacunas"):
+        h.append(f'<div class="dica"><strong>Lacunas do QuestFlow · <a href="{abrir("Painel/Lacunas")}">painel</a></strong>'
+                 + "<br>".join(escape(l) for l in p["lacunas"]) + "</div>")
     h.append(f'<div class="dica"><strong>Dica do dia</strong>{escape(dica_do_dia(p))}</div>')
     for s in p["slots"]:
         h.append(f'<div class="slot {s["cor"]}">')
