@@ -106,7 +106,7 @@ Quando a cobertura fecha ou o Pedro para: rode `python3 PY/bloco-banco.py "<nota
 - cobertura (`x de N`), as questões pendentes por tópico e os tópicos sem item certo;
 - tabela por bateria (lote, questões, placar) e placar por tópico;
 - ilusões de saber e chutes certos da sessão;
-- **padrão da FCC** neste bloco em 1 ou 2 linhas (o que ela troca), registrado onde a regra 8 do `CLAUDE.md` manda;
+- **padrão da FCC** neste bloco em 1 ou 2 linhas (o que ela troca, que comando usa, em que anos), tirado das provas FCC que cobraram os tópicos (`python3 PY/provas-recorrencia.py --heading "<Nota#Heading>"` nos tópicos com mais provas) e não só desta bateria, registrado onde a regra 8 do `CLAUDE.md` manda;
 - as `sem lastro no cofre`, para o `/triar-inbox`, e os assuntos do TEC que ficaram sem heading;
 - a lista *→ /aula* e **uma ação**: outra bateria, `/aula` no ponto mais fraco, ou o próximo bloco.
 

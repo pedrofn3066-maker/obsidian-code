@@ -22,7 +22,7 @@ Regras de leitura:
     anulada, "discorda" ou ausente = sem. Questão `sem` entra no índice (a skill decide se resolve na nota).
   - pedro: último resultado da chave nos logs de Questoes/Aula/ (certa/errada); sem log, o "acertou/errou" do
     cabeçalho do caderno do TEC; senão `sem`. Ponto errado/acertado (×1,5 / ×0,7 da prioridade) é por heading.
-  - fora: legislação de outro estado (regex FORA do simulado-banco, na disciplina), exceto nota do RS. Fica de
+  - fora: legislação de outro estado (regex FORA do simulado-banco, na disciplina), exceto nota ou caderno do RS. Fica de
     fora do --buscar e da --bateria, salvo --incluir-fora.
   - Bateria: cotas 30% prova FCC fiscal · 35% TEC FCC fiscal · 15% TEC FCC de outros cargos · 15% fila/erros do
     Pedro (questões em heading que ele já errou, ângulo novo) · 5% outras bancas (arredonda para baixo fila e
@@ -58,6 +58,31 @@ def _importar(nome_arquivo, apelido):
 SB = _importar("simulado-banco.py", "simulado_banco")
 PR = _importar("provas-recorrencia.py", "provas_recorrencia")
 nfc, norm = SB.nfc, PR.norm
+#   normalizar-diario.py → montar_mapa_materia/norm_materia (nome canônico da matéria e apelidos, como no Diario)
+ND = _importar("normalizar-diario.py", "normalizar_diario")
+MAPA_MATERIA = ND.montar_mapa_materia()
+MAPA_MATERIA[ND.chave("lte nacional")] = "Legislação Tributária Estadual (RS)"   # segmento do slot, mora na nota do RS
+ABREV = [(re.compile(r"^Dir\.\s*"), "Direito "), (re.compile(r"^Contab\.\s*"), "Contabilidade "),
+         (re.compile(r"^Adm\.\s*"), "Administração ")]
+
+
+def materia_canonica(nome):
+    """Nome da nota (sem P1/P2) para 'Dir. Tributário', 'Contab. Avançada', 'LTE' etc.; None se não houver."""
+    if not nome:
+        return None
+    v = nome.strip()
+    for rx, sub in ABREV:
+        v = rx.sub(sub, v)
+    return ND.norm_materia(v, MAPA_MATERIA)
+
+
+def termos_materia(termo):
+    """Termos de filtro: o que o Pedro digitou e, se for apelido, o nome canônico da nota."""
+    out = [norm(termo)]
+    c = materia_canonica(termo)
+    if c and norm(c) not in out:
+        out.append(norm(c))
+    return out
 
 PROVAS, CADERNOS, AULA = SB.PROVAS, SB.CADERNOS, SB.AULA
 RE_FISCAL = re.compile(r"Auditor|Fiscal|Receita|SEFAZ|SEFIN|Tributos|AFTM|AFRE|Tributári|\bISS\b|Fazenda")
@@ -279,7 +304,10 @@ def construir():
         q["_errou_ponto"], q["_acertou_14d"] = errou_ponto, acertou_14d
         q["cargo_fiscal"] = bool(RE_FISCAL.search(f"{q['cargo']} {q['orgao']} {q['_arquivo'] if q['fonte'] == 'prova' else ''}")) \
             and not RE_NAO_FISCAL.search(q["cargo"])
-        q["fora"] = bool(SB.FORA.search(q["_disc"]) and "(RS)" not in q["nota"])
+        # caderno do TEC arquivado na matéria do RS (LTE Expert do Guruja) traz ICMS nacional de vários estados: fica
+        q["fora"] = bool(SB.FORA.search(q["_disc"]) and "(RS)" not in q["nota"] and "(RS)" not in q["materia"])
+        if not q["fora"]:   # sem elo, a matéria vem da disciplina da prova ("Dir. Tributário"): passa ao nome da nota
+            q["materia"] = materia_canonica(q["materia"]) or q["materia"]
         q["comando"] = comando(q)
         # dificuldade (seção 7)
         d = 2 + errou_ponto
@@ -309,7 +337,7 @@ def filtrar(banco, a):
     for q in banco:
         if q["fora"] and not a.incluir_fora:
             continue
-        if getattr(a, "materia", None) and norm(a.materia) not in norm(f"{q['materia']} {q['nota']}"):
+        if getattr(a, "materia", None) and not any(f in norm(f"{q['materia']} {q['nota']}") for f in termos_materia(a.materia)):
             continue
         if getattr(a, "heading", None) and norm(a.heading) not in norm(q["heading"]):
             continue
@@ -461,12 +489,12 @@ def intercalar(escolha):
 def bateria(banco, n, materias, a):
     rnd_sem = a.semente
     random.seed(f"{HOJE.isoformat()}-{rnd_sem}")
-    filtro = [norm(x) for x in materias.split(",")] if materias else None
+    filtro = [termos_materia(x) for x in materias.split(",") if x.strip()] if materias else None
     pool, faltas_materia = [], []
     for q in banco:
         if q["fora"] and not a.incluir_fora:
             continue
-        if filtro and not any(f in norm(f"{q['materia']} {q['nota']}") for f in filtro):
+        if filtro and not any(f in norm(f"{q['materia']} {q['nota']}") for fs in filtro for f in fs):
             continue
         if a.so_gabarito and q["gabarito"] == "sem":
             continue
@@ -478,7 +506,7 @@ def bateria(banco, n, materias, a):
         pool.append(q)
     pool.sort(key=chave_ordem)
     if filtro:
-        faltas_materia = [f for f in filtro if not any(f in norm(f"{q['materia']} {q['nota']}") for q in pool)]
+        faltas_materia = [fs[0] for fs in filtro if not any(f in norm(f"{q['materia']} {q['nota']}") for q in pool for f in fs)]
     for q in pool:  # reprise só conta como "fila" quando o ponto foi errado; senão cai na categoria da fonte
         if q["_reprise"] and q["_cat"] != "fila":
             q["_cat"] = "fila"
@@ -544,7 +572,8 @@ def resumo(banco):
         d = {}
         for q in banco:
             k = chave_fn(q)
-            d[k] = d.get(k, 0) + 1
+            if k is not None:
+                d[k] = d.get(k, 0) + 1
         return d
 
     def mostra(titulo, d):
@@ -556,7 +585,8 @@ def resumo(banco):
           f"{sum(q['cargo_fiscal'] for q in banco)} de cargo fiscal · {sum(q['fora'] for q in banco)} fora (outro estado)")
     mostra("Por fonte", conta(lambda q: q["fonte"]))
     mostra("Por banca", conta(lambda q: q["banca"]))
-    mostra("Por matéria", conta(lambda q: q["materia"] or "(sem)"))
+    mostra("Por matéria (sem as de outro estado)", conta(lambda q: (q["materia"] or "(sem)") if not q["fora"] else None))
+    mostra("Fora (legislação de outro estado, só com --incluir-fora)", conta(lambda q: q["materia"] if q["fora"] else None))
     mostra("Por ano", conta(lambda q: q["ano"] or "?"))
     mostra("Por gabarito", conta(lambda q: q["gabarito"]))
     mostra("Sem elo com heading", conta(lambda q: "sem heading" if not q["heading"] else "com heading"))
