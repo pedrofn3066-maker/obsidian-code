@@ -41,7 +41,7 @@ Rode `python3 PY/bloco-banco.py "<nota>" "<bloco>"` uma vez na sessão (`--pende
 
 **Tamanho:** a primeira tem 20 questões; as próximas, o que a 📍 Leitura do Passo 3 decidir, entre 15 e 25. Pedro pediu outro número: vale o dele, dentro da faixa.
 
-**Fontes**, preenchendo a cota de cada tópico nesta ordem. Siga `_shared/busca-questoes.md` (ordem de fontes, filtros, cotas, diversificação, anti-repetição, dificuldade, checklist FCC); índice: `python3 PY/banco-questoes.py --bateria <N> --materias "<matéria>"`. **Provas FCC fiscais antes do TEC**; IBAM e outras bancas só como conteúdo reescrito em estilo FCC:
+**Fontes**, preenchendo a cota de cada tópico nesta ordem. Siga `_shared/busca-questoes.md` (ordem de fontes, filtros, cotas, diversificação, anti-repetição, dificuldade, checklist FCC); índice: `python3 PY/banco-questoes.py --bateria <N> --materias "<matéria>"`. **Provas FCC fiscais antes do TEC**; IBAM e outras bancas só como conteúdo reescrito em estilo FCC (item gerado sem questão pronta: rode antes `python3 PY/insumos-questao.py --heading "<Nota#Heading>" --n <N>`, siga a seção 10 de `_shared/busca-questoes.md` e cite na ficha o que veio de caderno, prova, nota e externa):
 1. **Fila de revisão:** conceito que volta hoje ou ilusão de saber, com ângulo novo e a redação exata do conceito. Erro do caderno de erros volta no **mesmo ponto com outro ângulo**, sem repetir o enunciado.
 2. **TEC:** questão não coberta do tópico, nesta ordem: errou, sem resposta, acertou. Vira **questão leve** (layout abaixo).
 3. **Provas antigas:** questão não coberta marcada no tópico, lida no endereço `### Q<n>`, também em questão leve. Prova IBAM entra só como conteúdo, reescrita em estilo FCC.

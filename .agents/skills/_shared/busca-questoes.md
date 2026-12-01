@@ -15,7 +15,7 @@ Preencha a bateria na ordem abaixo até bater as cotas da seção 3.
 3. **TEC FCC de cargo fiscal** (`Questoes/Cadernos/`), com gabarito confiável.
 4. **TEC FCC de outros cargos.**
 5. **Outras bancas** (CEBRASPE, FGV, VUNESP) **e IBAM**: entram só como conteúdo, rotuladas e **reescritas em estilo FCC**.
-6. **Questão de nota (inédita)**: só quando as fontes 1 a 5 não têm nada para o sub-heading. Diga a falta numa linha.
+6. **Questão de nota (inédita)**: só quando as fontes 1 a 5 não têm nada para o sub-heading. Diga a falta numa linha. Como montar o item gerado, com que insumos: seção 10.
 
 Quando `PY/banco-questoes.py` existir, use o índice dele em vez de abrir arquivos um a um. Até lá, use `pontos-heading.py`, `bloco-banco.py`, `simulado-banco.py` e `grep -l "Nota#Heading" Questoes/Provas/FCC*.md`.
 
@@ -110,4 +110,22 @@ O resultado vai de 1 a 5, com 1 como mínimo e 5 como máximo.
 
 `Fontes: prova FCC n · TEC FCC fiscal n · TEC outros n · fila n · outras bancas n · inéditas n | anos AAAA–AAAA | dificuldade média x,x | faltas: <tópicos sem banco>`
 
+Nas inéditas e combinadas, acrescente a **Ficha de insumos**: `Insumos: caderno n · prova n · nota n · externa n`, com o que de fato alimentou os itens gerados (seção 10).
+
 Essa linha mostra se as cotas foram cumpridas e onde falta questão para importar do TEC.
+
+## 10. Questões geradas (inéditas e combinadas)
+
+Vale para todo item que você **escreve** (inédito, combinado, leve sem questão pronta). Antes de escrever, rode `python3 PY/insumos-questao.py --heading "<Nota#Heading>" --n <N>` (`--json` e `--semente X` opcionais) e use o que ele devolver, nesta ordem de insumos:
+
+- **A. Cadernos absorvidos** (`Questoes/Pontos/*.md`, `Questoes/Cadernos/`): ponto cobrado, "detalhe que a banca troca" e distratores reais.
+- **B. Provas antigas absorvidas** (`Questoes/Provas/*.md`): ponto, distratores e estilo do comando.
+- **C. Trecho literal de `MATERIAS/`** (ou `SEFAZ RS/` na LTE-RS): é o **lastro** do gabarito, lido agora.
+- **D. Fonte externa** (lei no Planalto, site do tribunal): só em último caso, quando A a C não cobrem. Sempre marcada `[externa]` com a URL.
+
+Regras de diversificação:
+- Em cada bateria, use cadernos de origem **diferentes** e um **detalhe trocado diferente** por item (prazo, sujeito, exceção, competência, base).
+- Varie o comando (afirmativa correta, incorreta, "está correto o que se afirma em", caso concreto) e os anos de referência.
+- Anti-repetição de **30 dias**: não repita ponto + detalhe já usado no log nesse período (seção 6).
+- A questão gerada **nunca copia** enunciado de prova ou do TEC: reaproveita só o ponto, os distratores e o lastro, com enunciado novo. Cópia fiel é a fonte 2 ou 3 da seção 1, com a origem citada.
+- O checklist FCC da seção 8 continua obrigatório.

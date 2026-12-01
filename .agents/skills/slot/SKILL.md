@@ -35,7 +35,7 @@ Tabela curta: ação, tópico `→` heading, faixa `⏱`, quantas questões da b
 
 ## Passo 2 — montar a bateria
 
-Para cada item, monte o **território** (Passo 0 da `/aula`) a partir do heading do item e preencha a cota nesta ordem de fontes. Siga `_shared/busca-questoes.md` (ordem de fontes, filtros, cotas, diversificação, anti-repetição, dificuldade, checklist FCC); índice: `python3 PY/banco-questoes.py --bateria <N> --materias "<matérias do slot>"`. **Bancos reais entram sempre, em pelo menos 1 de cada 3 questões**, na ordem prova FCC fiscal → TEC FCC fiscal → outros:
+Para cada item, monte o **território** (Passo 0 da `/aula`) a partir do heading do item e preencha a cota nesta ordem de fontes. Siga `_shared/busca-questoes.md` (ordem de fontes, filtros, cotas, diversificação, anti-repetição, dificuldade, checklist FCC); índice: `python3 PY/banco-questoes.py --bateria <N> --materias "<matérias do slot>"`. Item gerado: rode antes `python3 PY/insumos-questao.py --heading "<Nota#Heading>" --n <N>` (seção 10 de `_shared/busca-questoes.md`) e cite na ficha o que veio de caderno, prova, nota e externa. **Bancos reais entram sempre, em pelo menos 1 de cada 3 questões**, na ordem prova FCC fiscal → TEC FCC fiscal → outros:
 
 1. **O que o plano manda**, pelo tipo do item:
    - **Fazer questões** (lido e nunca testado, ou reescrito depois): uma questão por sub-heading do território, de `dom` mais baixo e sem item no log primeiro, lida da nota. Heading nunca treinado começa no iniciante.
