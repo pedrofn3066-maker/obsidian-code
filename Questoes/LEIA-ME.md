@@ -26,6 +26,7 @@ espaço para o valor, com o tipo certo (número, data, lista):
 | `banca`     | opcional: FCC, FGV, Cebraspe ou mista                                    |
 | `origem`    | `caderno` (padrão), `simulado` ou `revisao`                              |
 | `obs`       | observação livre e curta, se sobrar algo que `erro_tipo` não capturou    |
+| `disciplina_qf` | disciplina do QuestFlow (nome ou id, ex.: `192`). Só obrigatória quando o `materia` cai em mais de uma disciplina, como `Contabilidade Avançada e de Custos` (136 ou 192); fora isso o painel deduz pelo `materia` |
 | `bloco_qf`  | bloco do QuestFlow (ex.: `Bloco I`). Não confundir com `bloco`, que é o bloco de pontuação |
 | `prioridade_qf` | prioridade do bloco no QuestFlow: `alta`, `media` ou `baixa` (sem acento) |
 | `acertos_seguros` | acertos com certeza |
@@ -41,7 +42,9 @@ a regra ou pegadinha que causou o erro.
 `total` − `acertos`. Erro por exceção (`erro_tipo: excecao`) conta em
 `erros_desconhecimento`. `erro_tipo` continua sendo a causa dominante. Notas antigas
 não têm esses campos e ficam como estão: o painel [[Lacunas]] só usa a nota que
-tem pelo menos um contador maior que zero (campo ausente = 0). As linhas
+tem pelo menos um contador maior que zero (campo ausente = 0). A tabela das 20
+disciplinas do QuestFlow, com a equivalência para o `materia`, fica no fim do
+painel, em *Dados do QuestFlow*. As linhas
 `- Assunto — a/t` da seção continuam alimentando o Plano do dia; a tabela
 **Regras dos erros** logo abaixo (Regra cobrada | Dispositivo | Pegadinha FCC |
 Questão TEC | Classe) é a que vai para o caderno de erros. Sem artigo

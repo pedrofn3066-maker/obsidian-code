@@ -4,6 +4,7 @@
     "data": "date",
     "materia": "text",
     "bloco": "text",
+    "disciplina_qf": "text",
     "bloco_qf": "text",
     "prioridade_qf": "text",
     "assuntos": "multitext",

@@ -676,6 +676,7 @@ class Caderno:
         self.qf = {k: _int(campos.get(k)) or 0 for k in CONTADORES_QF}
         self.bloco_qf = re.sub(r"(?i)^\s*bloco\s+", "", txt("bloco_qf")).strip().upper()
         self.prioridade_qf = sem_acento(txt("prioridade_qf")).lower().strip()
+        self.disciplina_qf = txt("disciplina_qf").strip()
         assuntos = campos.get("assuntos") if isinstance(campos.get("assuntos"), list) else []
         erros_nao_listados = (not erros and self.total and self.acertos is not None
                               and self.acertos < self.total)
@@ -1983,9 +1984,9 @@ def feito_hoje(acao, u, hoje):
 
 
 # ---------------------------------------------------------------------------
-# Lacunas do QuestFlow (desde 01/12/2026): os 3 piores blocos de Painel/Lacunas.md, só para mostrar.
-# A tabela de blocos e o filtro de matéria moram no topo do dataviewjs daquela nota (fonte única);
-# nada aqui mexe no score nem na escolha dos itens dos slots.
+# Lacunas do QuestFlow (desde 01/12/2026): até 3 linhas de Painel/Lacunas.md, só para mostrar.
+# Disciplinas, equivalência com o materia do Diario e blocos moram no bloco JSON "Dados do QuestFlow"
+# daquela nota (fonte única, o painel lê o mesmo); nada aqui mexe no score nem na escolha dos itens.
 # ---------------------------------------------------------------------------
 
 LACUNAS = VAULT / "Painel" / "Lacunas.md"
@@ -1993,60 +1994,74 @@ CONTADORES_QF = ("acertos_seguros", "acertos_duvida", "erros_desconhecimento", "
 ORDEM_PRI_QF = {"alta": 0, "media": 1, "baixa": 2}
 
 
-def ler_lacunas_ref():
+def ler_questflow():
+    """Disciplinas ativas do bloco ```json de Painel/Lacunas.md; [] se a nota ou o JSON faltar."""
     try:
         t = LACUNAS.read_text(encoding="utf-8")
-    except OSError:
-        return [], {}
-    m = re.search(r"const MATERIAS_QF = \[(.*?)\];", t)
-    materias = [nfc(x) for x in re.findall(r'"([^"]+)"', m.group(1))] if m else []
-    blocos = {}
-    for mat, corpo in re.findall(r'^\s*"([^"]+)":\s*\[(.*?)^\s*\],', t, re.S | re.M):
-        blocos[nfc(mat)] = [(b, tema, sem_acento(pri).lower(), int(q) if q != "null" else None)
-                            for b, tema, pri, q in re.findall(
-                                r'\["([IVXLC]+)",\s*"([^"]*)",\s*"([^"]*)",\s*(\d+|null)\]', corpo)]
-    return materias, blocos
+        q = json.loads(t.split("```json\n", 1)[1].split("\n```", 1)[0])
+    except (OSError, IndexError, ValueError):
+        return []
+    ativas = q.get("ativas", "todas")
+    return [d for d in q.get("disciplinas", []) if ativas == "todas" or d["nome"] in ativas]
 
 
-def lacunas(cadernos, n=3):
+def disciplina_qf(c, discs, por_materia):
+    """disciplina_qf (nome ou id) manda; sem ele, a única disciplina do materia. "?" = ambígua."""
+    if c.disciplina_qf:
+        alvo = chave(c.disciplina_qf)
+        return next((d for d in discs if chave(d["nome"]) == alvo or str(d["id"]) == c.disciplina_qf), "?")
+    cands = por_materia.get(c.materia, [])
+    return cands[0] if len(cands) == 1 else ("?" if cands else None)
+
+
+def lacunas(cadernos, stems_hoje=(), n=3):
     """Até n linhas: os blocos com maior taxa de lacuna ((desconh. + desat. + dúvida) / total) e, se faltar,
-    os próximos blocos ALTA ainda sem nota. Mesma regra do painel: nota sem contador > 0 fica de fora."""
-    materias, blocos = ler_lacunas_ref()
-    agg, abertos = {}, set()
+    blocos ALTA ainda sem nota, primeiro das disciplinas dos slots de hoje (um por disciplina, em rodízio).
+    Mesma regra do painel: nota sem contador > 0 fica de fora."""
+    discs = ler_questflow()
+    por_materia = {}
+    for d in discs:
+        for m in d["materias"]:
+            por_materia.setdefault(nfc(m), []).append(d)
+    agg, abertos = {}, {(d["nome"], b.upper()) for d in discs for b in d.get("feitos_questflow", [])}
     for c in cadernos:
-        if c.materia not in materias:
+        d = disciplina_qf(c, discs, por_materia)
+        if not d or d == "?":
             continue
         if c.bloco_qf:
-            abertos.add((c.materia, c.bloco_qf))
+            abertos.add((d["nome"], c.bloco_qf))
         if sum(c.qf.values()) <= 0 or not c.total:
             continue
-        a = agg.setdefault((c.materia, c.bloco_qf or "?"), {"total": 0, "pri": "", **dict.fromkeys(CONTADORES_QF, 0)})
+        a = agg.setdefault((d["nome"], c.bloco_qf or "?"),
+                           {"d": d, "total": 0, "pri": "", **dict.fromkeys(CONTADORES_QF, 0)})
         a["total"] += c.total
         for k in CONTADORES_QF:
             a[k] += c.qf[k]
         a["pri"] = a["pri"] or c.prioridade_qf
-    ref = {(m, b): (tema, pri, q) for m, lst in blocos.items() for b, tema, pri, q in lst}
     rank = []
-    for (mat, b), a in agg.items():
-        tema, pri, _ = ref.get((mat, b), ("", "", None))
-        pri = a["pri"] or pri
+    for (nome, b), a in agg.items():
+        ref = next((x for x in a["d"]["blocos"] if x[0].upper() == b), None)
+        pri = a["pri"] or (ref[2] if ref else "")
         taxa = (a["erros_desconhecimento"] + a["erros_desatencao"] + a["acertos_duvida"]) / a["total"]
         if taxa > 0:
-            rank.append((taxa, pri, mat, b, tema, a))
+            rank.append((taxa, pri, nome, b, ref[1] if ref else "", a))
     rank.sort(key=lambda r: (-r[0], ORDEM_PRI_QF.get(r[1], 9)))
     out = []
-    for taxa, pri, mat, b, tema, a in rank[:n]:
+    for taxa, pri, nome, b, tema, a in rank[:n]:
         d, t, du = a["erros_desconhecimento"], a["erros_desatencao"], a["acertos_duvida"]
         remedio = "reler a teoria" if d >= t else "refazer marcando comando e negativas"
-        out.append(f"{mat} · Bloco {b}" + (f" — {tema}" if tema else "")
+        out.append(f"{nome} · Bloco {b}" + (f" — {tema}" if tema else "")
                    + f" ({pri or 's/ prioridade'}) · lacuna {pct_txt(taxa)}: {d} desconhecimento, {t} desatenção, "
                    f"{du} dúvida → {remedio}")
-    for mat in materias:
-        for b, tema, pri, q in blocos.get(mat, []):
-            if len(out) >= n:
-                break
-            if pri == "alta" and (mat, b) not in abertos:
-                out.append(f"{mat} · Bloco {b} — {tema} (alta{f', {q} q.' if q else ''}) · ainda não aberto")
+    hoje_set = set(stems_hoje)
+    ordem = sorted(discs, key=lambda d: not (hoje_set & set(d.get("notas", []))))
+    filas = [[(d, b) for b in d["blocos"] if b[2] == "alta" and (d["nome"], b[0].upper()) not in abertos] for d in ordem]
+    while len(out) < n and any(filas):
+        for f in filas:
+            if f and len(out) < n:
+                d, (b, tema, _, q) = f.pop(0)
+                hoje_txt = " · slot de hoje" if hoje_set & set(d.get("notas", [])) else ""
+                out.append(f"{d['nome']} · Bloco {b} — {tema} (alta{f', {q} q.' if q else ''}) · ainda não aberto{hoje_txt}")
     return out
 
 
@@ -2202,7 +2217,8 @@ def plano(hoje, refazer=False):
             "s1": s1, "slots": slots, "tem_grade": bool(grade), "fechamento": fech_msg,
             "reta_final": ({"dia": fase_rf[0], "desc": fase_rf[1],
                             "faltam": (PROVA_SANTOS - hoje).days} if fase_rf else None),
-            "fechamento_ok": fech is not None, "guruja": guruja, "lacunas": lacunas(cadernos)}
+            "fechamento_ok": fech is not None, "guruja": guruja,
+            "lacunas": lacunas(cadernos, {n.stem for s in slots for n in s["notas"]})}
 
 
 # ---------------------------------------------------------------------------

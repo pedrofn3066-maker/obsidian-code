@@ -62,7 +62,7 @@ Gerar o plano de hoje (botão, `--nota` ou HTML; não o `--texto`) também reger
 
 ## Lacunas do QuestFlow (desde 01/12/2026)
 
-Abaixo do fechamento, o plano mostra até 3 linhas de [[Lacunas]]: os blocos do QuestFlow com maior taxa de lacuna ((desconhecimento + desatenção + dúvida) / total), com o remédio (mais desconhecimento → reler a teoria; mais desatenção → refazer marcando comando e negativas) e, se sobrar espaço, os próximos blocos ALTA ainda sem nota. Só mostra: não muda a escolha dos itens dos slots. A tabela de blocos e o filtro de matéria são lidos do topo do `dataviewjs` de [[Lacunas]] (`lacunas()` no script).
+Abaixo do fechamento, o plano mostra até 3 linhas de [[Lacunas]]: os blocos do QuestFlow com maior taxa de lacuna ((desconhecimento + desatenção + dúvida) / total), com o remédio (mais desconhecimento → reler a teoria; mais desatenção → refazer marcando comando e negativas) e, se sobrar espaço, blocos ALTA ainda sem nota, primeiro das disciplinas que têm slot hoje (marcadas *slot de hoje*), um por disciplina. Só mostra: não muda a escolha dos itens dos slots. Disciplinas, equivalência com o `materia` e blocos são lidos do bloco JSON *Dados do QuestFlow* de [[Lacunas]] (`lacunas()` no script); desde 01/12/2026 valem as 20 disciplinas FCC do QuestFlow.
 
 ## Meta do Guruja (desligada em 14/11/2026)
 

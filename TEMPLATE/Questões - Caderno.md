@@ -4,6 +4,7 @@ data:
   "{ date:YYYY-MM-DD }":
 materia:
 bloco:
+disciplina_qf:
 bloco_qf:
 prioridade_qf:
 assuntos:
