@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 01/12
+
+> [!question]- 01/12/2026 · P2 - Tecnologia da Informação · domínio abordagem de desenvolvimento e ciclo de vida (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> Os 8 domínios do PMBOK 7 têm fronteiras: cada um cobra o seu par de palavras. Ler o comando (correta × incorreta) antes de decidir.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Tecnologia da Informação#Os 8 domínios de desempenho]] — `MATERIAS/P2 - Tecnologia da Informação.md:1168` (Medição: `:1172`)
+
 ### 30/11
 
 > [!question]- 30/11/2026 · P2 - Tecnologia da Informação · abordagem de desenvolvimento define abordagem, cadência e fases; medição trata de métricas (análise enxuta do lote R3 da /revisao)

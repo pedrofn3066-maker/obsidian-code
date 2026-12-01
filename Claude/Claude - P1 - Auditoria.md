@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 01/12
+
+> [!question]- 01/12/2026 · P1 - Auditoria · risco de auditoria não inclui falso positivo (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> Na prova: risco de auditoria = opinião inadequada diante de distorção relevante. Falso positivo e risco de negócio ficam fora. Leia a polaridade de cada afirmativa antes de marcar.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#2. RISCO DE AUDITORIA]] — `MATERIAS/P1 - Auditoria.md:220-223`
+
 ### 30/11
 
 > [!question]- 30/11/2026 · P1 - Auditoria · não inclui falso positivo de distorção (análise enxuta do lote R1 da /revisao S1)

@@ -20,6 +20,33 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 01/12
+
+> [!calendar]- 📅 01/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 01/12 05:17 · Tecnologia da Informação · Treino de Gestão de Projetos (PMBOK 7) pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — domínio abordagem de desenvolvimento e ciclo de vida
+> > A respeito do domínio de desempenho **abordagem de desenvolvimento e ciclo de vida** do PMBOK 7, assinale a alternativa **incorreta**.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Define a abordagem do projeto, que pode ser preditiva, adaptativa ou híbrida.</mark>
+> > (B) Define a cadência de entrega, que pode ser única, múltipla, periódica ou contínua.
+> > (C) Organiza o projeto em fases, que podem ser sequenciais ou superpostas.
+> > (D) <mark style="background:#affad1">Define as métricas e as linhas de base usadas para avaliar o desempenho do projeto.</mark>
+> > (E) Relaciona a escolha da abordagem ao grau de incerteza e de volatilidade dos requisitos.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O domínio trata da ==abordagem== (preditiva, adaptativa, híbrida), da ==cadência== de entrega e das ==fases== do ciclo de vida. Métricas e linhas de base são do domínio ==Medição== — a **(D)** é a afirmação **incorreta**. Você marcou **(A)**, que é uma afirmação correta: o comando pedia a incorreta.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar os domínios: medição (métricas, linha de base) × abordagem (cadência, fases).
+> >
+> > > [!tip] 💡 Macete
+> > > A PEPA: abordagem, cadência e fases no 4º domínio; métricas e linha de base na Medição.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#Os 8 domínios de desempenho]]
+> > > **Fonte:** `MATERIAS/P2 - Tecnologia da Informação.md:1168` (Medição: `:1172`)
+
 ### 30/11
 
 > [!calendar]- 📅 30/11/2026 (1 dúvida · clique para expandir)

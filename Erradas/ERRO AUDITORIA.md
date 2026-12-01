@@ -30,6 +30,37 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 01/12
+
+> [!calendar]- 📅 01/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 01/12 05:17 · Auditoria · Treino de risco de auditoria pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — risco de auditoria não inclui falso positivo
+> > Sobre o risco de auditoria nas normas de auditoria independente, considere as afirmativas:
+> > I. Abrange o risco de o auditor emitir opinião sem ressalva sobre demonstrações contábeis que contenham distorção relevante.
+> > II. Abrange o risco de o auditor apontar distorção relevante em demonstrações contábeis que não a contenham.
+> > III. Não abrange o risco de negócio do auditor, como o de sofrer ação judicial e publicidade adversa em razão do trabalho.
+> > Está correto o que se afirma em:
+> >
+> > (A) I, II e III.
+> > (B) <mark style="background:#affad1">I e III apenas.</mark>
+> > (C) I e II apenas.
+> > (D) II e III apenas.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">I apenas.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > ==Risco de auditoria== é o risco de o auditor emitir opinião inadequada quando as demonstrações contêm distorção relevante. O risco de apontar distorção que **não existe** é o falso positivo: não integra o risco de auditoria, porque geralmente é insignificante. Ação judicial e publicidade adversa são ==risco de negócio==, também fora do conceito. A afirmativa III está **correta** (diz justamente que o risco de negócio não entra): a certa é I e III. **(E)** exclui III, que é verdadeira.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência (errou em 29/11 e em 30/11): ler III como se dissesse que o risco de negócio integra o risco de auditoria — ela diz o contrário.
+> >
+> > > [!tip] 💡 Macete
+> > > Risco de auditoria só olha o lado que prejudica: a distorção existe e o auditor não a pega.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#2. RISCO DE AUDITORIA]]
+> > > **Fonte:** `MATERIAS/P1 - Auditoria.md:220-223`
+
 ### 30/11
 
 > [!calendar]- 📅 30/11/2026 (1 dúvida · clique para expandir)

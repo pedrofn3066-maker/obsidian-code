@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 01/12
+
+> [!question]- 01/12/2026 · P2 - CASP · saldo da dotação (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> No Balanço Orçamentário, a coluna Saldo da Dotação é dotação atualizada (f) − despesas empenhadas (g). A dotação atualizada já absorve adicionais, reaberturas e anulações.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#- Balanço Orçamentário]] — `MATERIAS/P2 - CASP.md:2410`, `:2419` e `:2423` · MCASP 11ª ed., PDF pp. 559-560, 562
+
 ### 30/11
 
 > [!question]- 30/11/2026 · P2 - CASP · saldo da dotação = dotação atualizada menos empenhadas; refinanciamento separado na LOA (análise enxuta do lote R3 da /revisao)

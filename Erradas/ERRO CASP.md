@@ -37,6 +37,33 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 01/12
+
+> [!calendar]- 📅 01/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 01/12 05:17 · CASP · Treino de Balanço Orçamentário pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — saldo da dotação
+> > No Balanço Orçamentário de um ente, a dotação inicial de determinado programa era de R$ 800.000; no exercício, foram abertos créditos adicionais de R$ 200.000 e anulados R$ 50.000; as despesas empenhadas somaram R$ 700.000. O saldo da dotação do programa é de
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 50.000.</mark>
+> > (B) R$ 100.000.
+> > (C) R$ 300.000.
+> > (D) R$ 200.000.
+> > (E) <mark style="background:#affad1">R$ 250.000.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > **Sim, o crédito adicional entra.** O ==saldo da dotação== é a dotação atualizada menos as despesas empenhadas, e a ==dotação atualizada== é a inicial mais os créditos adicionais abertos ou reabertos e as atualizações monetárias, **menos** as anulações e cancelamentos. Conta: 800 + 200 − 50 = <span class="g-num">950</span>; 950 − 700 = **250**. A **(A)** somou apenas as anulações.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Duas contas erradas clássicas: esquecer as anulações (dá 300) ou usar a dotação inicial (dá 100).
+> >
+> > > [!tip] 💡 Macete
+> > > Saldo da dotação = f − g: é a dotação não empenhada, com adicionais e anulações já dentro da dotação atualizada.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#- Balanço Orçamentário]]
+> > > **Fonte:** `MATERIAS/P2 - CASP.md:2410`, `:2419` e `:2423` · MCASP 11ª ed., PDF pp. 559-560, 562
+
 ### 30/11
 
 > [!calendar]- 📅 30/11/2026 (1 dúvida · clique para expandir)

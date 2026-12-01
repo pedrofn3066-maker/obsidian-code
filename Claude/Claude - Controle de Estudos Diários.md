@@ -14,6 +14,20 @@ tags:
 
 ## 📈 Resumo das Discussões por Dia
 
+### Dezembro 2026
+
+
+> [!calendar]- 📅 01/12/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P1 - Auditoria|P1 - Auditoria]]
+>   * **Assunto:** risco de auditoria não inclui falso positivo (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Tecnologia da Informação|P2 - Tecnologia da Informação]]
+>   * **Assunto:** domínio abordagem de desenvolvimento e ciclo de vida (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Tecnologia da Informação (análise enxuta).
+> * **Matéria:** [[Claude - P2 - CASP|P2 - CASP]]
+>   * **Assunto:** saldo da dotação (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta).
+
 ### Novembro 2026
 
 > [!calendar]- 📅 30/11/2026 (Clique para expandir)

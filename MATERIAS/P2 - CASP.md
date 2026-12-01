@@ -2416,7 +2416,7 @@ Ambos aparecem no campo **Saldos de Exercícios Anteriores**. Para verificar o e
 | Receitas Realizadas | receitas arrecadadas | diretamente ou por outras instituições, como a rede bancária |
 | Saldo (receita) | excesso ou insuficiência de arrecadação | (c − b) |
 | Dotação Inicial | créditos iniciais da LOA, inalterados | |
-| Dotação Atualizada | inicial + créditos adicionais abertos ou reabertos + atualizações monetárias após a LOA | menos anulações e cancelamentos |
+| Dotação Atualizada | <mark style="background:rgba(255,0,0,0.25)">inicial + créditos adicionais abertos ou reabertos</mark> + atualizações monetárias após a LOA | menos anulações e cancelamentos |
 | Despesas Empenhadas | despesas empenhadas no exercício; <mark style="background:rgba(255,0,0,0.25)">**despesa executada é a empenhada**</mark> | inclui as em liquidação, liquidadas e pagas |
 | Despesas Liquidadas | liquidadas no exercício | inclui as pagas; <span class="g-cond">não inclui</span> a liquidação de restos a pagar não processados |
 | Despesas Pagas | pagas no exercício | <mark style="background:rgba(255,0,0,0.25)"><span class="g-cond">não inclui</span> o pagamento de restos a pagar</mark>, processados ou não |
