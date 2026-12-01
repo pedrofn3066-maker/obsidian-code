@@ -6,6 +6,10 @@ tipo: referencia
 
 ## Como funciona
 
+Para ver tudo por dia, abra o [[Diário por dia]] (desde 01/12/2026): um callout
+recolhível por dia, o mais novo no topo, montado sozinho a partir da pasta. As notas
+ficam soltas em `Diario/` porque os scripts leem uma por uma: não crie subpastas.
+
 Cada **caderno resolvido** vira **uma nota própria** dentro de `Questoes/Diario`.
 Os dados ficam nas propriedades (frontmatter) da nota — não em texto solto — então
 o Obsidian mostra, no topo da nota, uma tabela real com o nome de cada campo e um
@@ -55,8 +59,10 @@ conferido, escreva `dispositivo pendente`.
 baixe com o favorito 📚 TEC Caderno (traz acerto e erro de cada questão) e mande
 no chat só as exceções: `Q3 ?, Q7 d, Q12 !` (`?` dúvida, `d` distração, `!` errou
 achando que sabia), com a regra se quiser. Errada sem marca conta como
-desconhecimento; certa sem marca, como acerto seguro. O favorito não baixa a
-anotação do TEC: não adianta marcar lá.
+desconhecimento; certa sem marca, como acerto seguro. Desde 01/12/2026 o favorito
+também baixa a anotação do TEC (campo `anotacao`): se ela **começar** por `?`, `d` ou `!`
+(ex.: `? quase marquei a E`), vale como marca; a do chat manda quando as duas existem.
+Anotação que começa com texto é ignorada na contagem (só aparece na nota do caderno).
 
 Quem grava é o script (nunca à mão):
 `python3 PY/qf-diario.py <tec-caderno-*.json> "Q3 ?, Q7 d, Q12 !" --slot S3`

@@ -17,12 +17,76 @@ tags:
 - **Padrão comportamental, CEBRASPE (03/11/2026):** nos 2 itens C/E do lote (#3041222 e #3076416) marquei **Certo** e os dois eram **Errado**; em um deles o gatilho é a palavra absoluta "exclusiva". É o contrário do padrão de 22/10 (Errado em item Certo): a calibração do C/E ainda oscila. Em C/E de TI, procurar a palavra absoluta ("exclusivamente", "sempre", "somente") antes de marcar Certo.
 - **Bloco C de BD, primeiro caderno (C03 TINFO [BD] Ninja, 03/11/2026): 7 erros, 4 em Cloud Computing** (#3173385, #2876871, #3052940, #2589540): a fronteira **IaaS × PaaS**. Pergunta de decisão: **quem instala e administra o sistema operacional?** Cliente = IaaS (administra VM, SO, middleware, aplicação); provedor = PaaS (cliente só com **aplicações e dados**). Pontos isolados: **B-tree** é o índice padrão do relacional, não o bitmap (#2792736); **drill down detalha, drill up resume** (#2579736); **decomposição = slice/dice**, vista bidimensional do cubo (#3663365). A nota tem as definições de cloud, mas a divisão de responsabilidades só aparece em imagens; "decomposição" não aparece.
 - **Padrão comportamental, CEBRASPE (03/11/2026, C03):** nos 2 itens com palavra restritiva ("**necessariamente**" no #3173385, "**apenas**" no #2589540) marquei **Certo** e os dois eram **Errado**; nos itens que descreviam fato literal (#3663365 e #2876871) marquei **Errado** e eram **Certo**. Antes de julgar, ache o termo que muda a frase (palavra restritiva) e cheque se o conceito dela sustenta: na dúvida de frase longa e bem escrita, tende a ser Certo.
+- **Bloco II do QuestFlow (01/12/2026): 2 erros, os 2 em MER, na leitura da cardinalidade** (#3204376 e #2817162). Conteúdo para voltar: (1) **(x, y) = (mínimo, máximo)**, mínimo só 0 ou 1; mudar uma condição de um lado não mexe no outro; (2) **pé de galinha**: o símbolo junto da entidade se lê a partir do lado oposto, e o círculo dá o mínimo zero, não o "muitos". As 4 questões de diagrama do caderno dependem de figura.
 
 ---
 
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 01/12
+
+> [!calendar]- 📅 01/12/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 01/12 (mesma captura, sem hora registrada) · Fluência de Dados BD · FCC (BAHIAGÁS, Analista de Processos Organizacionais, 2024, #3204376) — Pé de galinha: cardinalidade de A para B
+> > Considere o seguinte diagrama de relacionamento (notação pé-de-galinha) entre duas entidades projetadas para um banco de dados relacional:
+> >
+> > [imagem do diagrama no TEC: https://cdn.tecconcursos.com.br/figuras/dbebc58c-77f3-4f21-b6dd-75c263772196]
+> >
+> > As cardinalidades mínima e máxima representadas no Relacionamento no sentido A para B são, correta e respectivamente,
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">nenhum ou muitos — um ou muitos.</mark>
+> > (B) um ou nenhum — um e somente um.
+> > (C) <mark style="background:#affad1">um ou nenhum — um ou muitos.</mark>
+> > (D) um e somente um — nenhum ou muitos.
+> > (E) um ou muitos — nenhum ou muitos.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> > **Obs.:** caderno do QuestFlow (Fluência de Dados · Bloco II), Q4; sem anotação.
+> >
+> > > [!success] ✅ Resposta — C
+> > > No pé de galinha, o símbolo junto de cada entidade diz <mark style="background:#fff88f">quantas ocorrências dela se ligam a uma ocorrência da outra</mark>, então se lê olhando o lado oposto. Pela legenda da nota: traço + círculo = <span class="g-num">zero ou um</span>; "garra" + traço = <span class="g-num">um ou vários</span>; "garra" + círculo = <span class="g-num">zero ou vários</span>.
+> > >
+> > > O TEC não publicou comentário e o diagrama é imagem: o gabarito vem só da alternativa correta. **(A)** leu o círculo como "nenhum ou **muitos**": o círculo dá o mínimo zero, mas o máximo sai do outro traço (um), não da garra.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Troca "zero ou um" por "zero ou vários" (círculo + traço × círculo + garra) e inverte o lado de leitura do símbolo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados BD#- Modelo Entidade-Relacionamento (MER)]] — não grifado (tabela da notação pé de galinha)
+> > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados BD.md:533` (legenda) e `:544` (lupa "ler a cardinalidade do lado oposto"); gabarito do TEC, sem comentário
+>
+> > [!question]- 01/12 (mesma captura, sem hora registrada) · Fluência de Dados BD · FCC (TRT 12ª Região, Analista Judiciário, 2023, #2817162) — Cardinalidade (mín., máx.): mudar só o mínimo
+> > Considere o seguinte diagrama hipotético de Entidade x Relacionamento:
+> >
+> > [imagem do diagrama no TEC: https://cdn.tecconcursos.com.br/figuras/5fa3c159-f8bc-4d8a-8c35-26580da8d754]
+> >
+> > Se um Processo puder ser analisado por, no mínimo, um ou por mais de um Juiz, então as cardinalidades, na respectiva ordem mínima e máxima, descritas como (1,1)
+> >
+> > (A) permanecem inalteradas e as (0,n) passam a ser (1,n).
+> > (B) permanecem inalteradas e as (0,n) também permanecem inalteradas.
+> > (C) passam a ser (n,1) e as (0,n) permanecem inalteradas.
+> > (D) <mark style="background:#affad1">passam a ser (1,n) e as (0,n) permanecem inalteradas.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">passam a ser (n,n) e as (0,n) passam a ser (1,n).</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> > **Obs.:** ? ( faz sentido na cabeça mas ainda nao peguei os dois numeros de cada)
+> >
+> > > [!success] ✅ Resposta — D
+> > > Na notação **(x, y)**, x é o <mark style="background:#fff88f">mínimo e y é o máximo</mark> de ocorrências associadas: mínimo <span class="g-num">1</span> = obrigatória; mínimo <span class="g-num">0</span> = opcional.
+> > >
+> > > "Analisado por, no mínimo, um ou por mais de um Juiz" mantém o mínimo em <span class="g-num">1</span> e só abre o máximo: **(1,1) → (1,n)**. O outro lado não foi mencionado, então o (0,n) fica como está. O TEC não publicou comentário; a leitura sai do enunciado e do gabarito.
+> > > **(E)** põe "n" no mínimo, o que não existe (mínimo é 0 ou 1), e mexe no lado que o enunciado não alterou; **(A)** e **(B)** não abrem o máximo; **(C)** inverte a ordem (mín., máx.).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Mudar uma condição de um lado só e oferecer alternativas que mexem nos dois lados ou trocam a ordem (mín., máx.).
+> >
+> > > [!tip] 💡 Macete
+> > > Primeiro número = "precisa ter?" (0 não, 1 sim); segundo = "até quantos?" (1 ou n).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados BD#- Modelo Entidade-Relacionamento (MER)]] — não grifado (definição de cardinalidade)
+> > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados BD.md:529`; gabarito do TEC, sem comentário
 
 ### 27/11
 

@@ -209,6 +209,7 @@ Uma ferramenta por momento (desde 03/11/2026):
 > - Matérias: [[MATERIAS]] · Cadernos de erros: [[Erradas]]
 > - Revisão em detalhe (o [[Revisar hoje]] já resume): [[Fila de revisão por tópico]] · [[Agenda de releitura]] · [[S1 - Revisão de ontem]]
 > - Aulas já feitas: [[Questoes/Aula/Aula|Aula]] · [[Claude - Controle de Estudos Diários]]
+> - Questões feitas, dia a dia (mais novo no topo): [[Diário por dia]]
 > - PDFs a absorver: pasta `inbox/` · Biblioteca: `MATERIAL/`, `wiki/concepts`
 > - Provas e cobertura: [[Leitura de provas anteriores]] · [[Cobertura VINTEUM]]
 > - Painéis do domingo e de consulta: [[Ganho potencial]] · [[Fila de reforço]] · [[Diagnóstico de erro]] · [[Detalhes/Painel/Hoje|Feito hoje]] · [[Dia]] (em `Detalhes/Painel/`)
