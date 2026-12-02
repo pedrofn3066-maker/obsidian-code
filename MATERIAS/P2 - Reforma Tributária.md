@@ -622,13 +622,13 @@ Art. 153, VIII: compete à União instituir imposto sobre <mark style="backgroun
 >
 > II - incidirá uma única vez sobre o bem ou serviço;
 >
-> III - não integrará sua própria base de cálculo;
+> III - <mark style="background:rgba(255,0,0,0.25)">não integrará sua própria base de cálculo</mark>;
 >
 > IV - integrará a base de cálculo dos tributos previstos nos arts. 155, II, 156, III, 156-A e 195, V;
 >
 > V - PODERÁ ter o mesmo fato gerador e base de cálculo de outros tributos;
 >
-> VI - terá suas alíquotas fixadas em lei ordinária, podendo ser específicas, por unidade de medida adotada, OU ad valorem;
+> VI - <mark style="background:rgba(255,0,0,0.25)">terá suas alíquotas fixadas em lei ordinária</mark>, podendo ser específicas, por unidade de medida adotada, OU ad valorem;
 >
 > VII - na extração, o imposto será cobrado independentemente da destinação, caso em que a alíquota MÁXIMA corresponderá a 1% (um por cento) do valor de mercado do produto."
 

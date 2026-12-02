@@ -8,6 +8,25 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 02/12
+
+> [!question]- 02/12/2026 · P2 - Reforma Tributária · IS: alíquotas por lei ordinária (obrigatório) e fora da própria base (análise enxuta do lote P4 da /slot S5)
+> **Explicação do Tutor:**
+> No IS, a ==lei ordinária== fixa as alíquotas ("terá"); o "podendo" só escolhe entre ==específica ou ad valorem==.
+> O IS ==fica fora da própria base== e ==entra na base== de ICMS, ISS, IBS e CBS.
+> O "poderá" do § 6º está no inciso V: mesmo fato gerador e base de outros tributos.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Inciso do § 6º | Verbo | Regra |
+> > | --- | --- | --- |
+> > | III | não integrará | a própria base do IS |
+> > | IV | integrará | base de ICMS, ISS, IBS e CBS |
+> > | V | poderá | mesmo fato gerador e base de outros tributos |
+> > | VI | terá (podendo ser) | alíquotas em lei ordinária, específicas ou ad valorem |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Imposto Seletivo (art. 153, VIII e § 6º)]] — MATERIAS/P2 - Reforma Tributária.md:625 e :631 (CF, art. 153, § 6º, III, IV, V e VI, EC 132/2023, PDF pp. 9-10)
+
 ### 30/11
 
 > [!question]- 30/11/2026 · P2 - Reforma Tributária · Ressarcimento de créditos e PAF do IBS exigem lei complementar nacional (análise enxuta do lote P3 da /slot S5)

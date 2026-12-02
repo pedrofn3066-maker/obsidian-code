@@ -46,6 +46,47 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 02/12
+
+> [!calendar]- 📅 02/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 02/12 20:06 · Reforma Tributária · Treino de Imposto Seletivo pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — IS: alíquotas por lei ordinária (obrigatório) e fora da própria base
+> > Julgue sobre o Imposto Seletivo:
+> > I. Terá alíquotas fixadas em lei ordinária, específicas por unidade de medida ou ad valorem.
+> > II. Integrará sua própria base de cálculo, mas não a do ICMS e a do ISS.
+> > III. Poderá ter o mesmo fato gerador e a mesma base de cálculo de outros tributos.
+> > Está correto o que se afirma em
+> >
+> > (A) I, apenas.
+> > (B) <mark style="background:#affad1">I e III, apenas.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">II e III, apenas.</mark>
+> > (D) I, II e III.
+> > (E) III, apenas.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O IS ==terá== alíquotas em <span class="g-comp">lei ordinária</span>: o "poderá" do inciso VI não é sobre a lei, é sobre a ==forma== da alíquota ("podendo ser específicas… ou ad valorem"). Então a I está certa. A II inverte o § 6º: o IS <span class="g-cond">não integra a própria base</span>, mas ==integra== a do ICMS, ISS, IBS e CBS. A III é literal ("PODERÁ ter o mesmo fato gerador"). Marcando C, você aceitou a II, que você mesmo já tinha acertado com certeza em 01/12.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Inciso do § 6º | Verbo | Regra |
+> > > | --- | --- | --- |
+> > > | III | não integrará | a própria base do IS |
+> > > | IV | integrará | base de ICMS, ISS, IBS e CBS |
+> > > | V | poderá | mesmo fato gerador e base de outros tributos |
+> > > | VI | terá (podendo ser) | alíquotas em lei ordinária, específicas ou ad valorem |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Na VI, o "podendo" fica com o tipo da alíquota; a lei ordinária é obrigatória. O "PODERÁ" que a banca troca mora na V.
+> >
+> > > [!quote]- 📜 Texto literal — CF, art. 153, § 6º, III, IV e VI
+> > > III - não integrará sua própria base de cálculo;
+> > > IV - integrará a base de cálculo dos tributos previstos nos arts. 155, II, 156, III, 156-A e 195, V;
+> > > VI - terá suas alíquotas fixadas em lei ordinária, podendo ser específicas, por unidade de medida adotada, OU ad valorem;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Imposto Seletivo (art. 153, VIII e § 6º)]]
+> > > **Fonte:** MATERIAS/P2 - Reforma Tributária.md:625 e :631 (CF, art. 153, § 6º, III, IV, V e VI, EC 132/2023, PDF pp. 9-10)
+
 ### 30/11
 
 > [!calendar]- 📅 30/11/2026 (2 dúvidas · clique para expandir)

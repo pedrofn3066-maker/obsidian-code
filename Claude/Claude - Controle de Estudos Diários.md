@@ -50,6 +50,9 @@ tags:
 >   * **Ação:** Salvo em Claude - P2 - Finanças Públicas (análise enxuta, com quadro).
 >   * **Assunto:** efeito Baumol: custo relativo dos serviços públicos sobe (lote P3 da /slot S4).
 >   * **Ação:** Salvo em Claude - P2 - Finanças Públicas (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
+>   * **Assunto:** IS: alíquotas por lei ordinária (obrigatório) e fora da própria base (lote P4 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
 
 > [!calendar]- 📅 01/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Auditoria|P1 - Auditoria]]
