@@ -8,6 +8,44 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 02/12
+
+> [!question]- 02/12/2026 · P1 - Macro Economia · royalties são serviço (propriedade intelectual), não conta capital (análise enxuta do lote P3 da /slot S4)
+> **Explicação do Tutor:**
+> No BP, pagar pelo ==uso== de patente, marca ou franquia é **serviço** (propriedade intelectual). Conta capital = ativos **não produzidos** e transferências de capital. Renda primária = lucros, dividendos, juros, salários.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Rubrica | Conta |
+> > | --- | --- |
+> > | lucros e dividendos | renda primária |
+> > | aluguel de equipamentos, royalties, seguros | serviços |
+> > | investimento direto, derivativos | conta financeira |
+> > | ativos não financeiros não produzidos | conta capital |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Macro Economia#- Balanço de Pagamentos;]] — `MATERIAS/P1 - Macro Economia.md:467` (propriedade intelectual em serviços) · `:426` (conta capital) · `:479` (renda primária)
+
+> [!question]- 02/12/2026 · P1 - Macro Economia · poupança externa positiva = déficit em transações correntes (análise enxuta do lote P3 da /slot S4)
+> **Explicação do Tutor:**
+> ==−TC = S_ext==: déficit em transações correntes ↔ poupança externa **positiva** (o mundo financia o país). Superávit ↔ S_ext negativa. Poupança externa ≠ reservas.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Macro Economia#- Balanço de Pagamentos;]] — `MATERIAS/P1 - Macro Economia.md:504` · `:164`
+
+> [!question]- 02/12/2026 · P1 - Macro Economia · saldo em TC inclui serviços e renda, não só a balança comercial (análise enxuta do lote P3 da /slot S4)
+> **Explicação do Tutor:**
+> TC = ==1 + 2 + 3 + 4== (bens, serviços, renda primária, renda secundária). Lucros e dividendos entram com sinal negativo quando remetidos. Conta financeira fica abaixo da linha.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Macro Economia#- Balanço de Pagamentos;]] — `MATERIAS/P1 - Macro Economia.md:425` · lupa `:437`
+
+> [!question]- 02/12/2026 · P1 - Macro Economia · BP registra a variação das reservas; a PII, o estoque (análise enxuta do lote P3 da /slot S4)
+> **Explicação do Tutor:**
+> BP = ==fluxo== → reservas como **variação**. PII = ==estoque== → reservas como **saldo**. Aumento de reservas vai a débito no BP.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Macro Economia#- Balanço de Pagamentos;]] — `MATERIAS/P1 - Macro Economia.md:500` · `:390` (BP é fluxo)
+
 ### 26/11
 
 > [!question]- 26/11/2026 · P1 - Macro Economia · investimento é FBKF + ΔE e, sem especificar, é bruto (análise enxuta do lote R3 da /revisao)

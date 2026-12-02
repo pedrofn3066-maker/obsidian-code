@@ -422,7 +422,7 @@ Exceção: transações em ativos estrangeiros entre dois residentes de setores 
 | 2. Balança de serviços | receitas e despesas de serviços |
 | 3. Renda primária | salários e ordenados; renda de investimentos; demais rendas primárias |
 | 4. Renda secundária | transferências correntes |
-| **Saldo em transações correntes** | 1 + 2 + 3 + 4 |
+| **Saldo em transações correntes** | <mark style="background:rgba(255,0,0,0.25)">1 + 2 + 3 + 4</mark> |
 | 5. Conta capital | ativos não financeiros não produzidos; transferências de capital |
 | 6. Conta financeira | investimento direto, em carteira, derivativos, outros investimentos, ativos de reserva |
 | 7. Erros e omissões | conta residual ("de chegada") |
@@ -464,7 +464,7 @@ A "linha" é o saldo em transações correntes (também "saldo da conta corrente
 | Serviços culturais, pessoais e recreativos | audiovisuais, saúde, educação | |
 | Serviços governamentais | gastos de governos e organismos não classificados em outro item (embaixadas, consulados, representações militares) | |
 
-Receitas e despesas são lançadas com sinal positivo e o saldo é a diferença (2018: receitas 34.023; despesas 67.973; saldo −33.950). VUNESP/IPSA: o registro pelo <mark>uso</mark> de patentes e marcas é em serviços de propriedade intelectual, na balança de serviços (gabarito a).
+Receitas e despesas são lançadas com sinal positivo e o saldo é a diferença (2018: receitas 34.023; despesas 67.973; saldo −33.950). VUNESP/IPSA: o registro pelo <mark>uso</mark> de patentes e marcas é em <mark style="background:rgba(255,0,0,0.25)">serviços de propriedade intelectual, na balança de serviços</mark> (gabarito a).
 
 > [!tip]- Lupa: em que conta vai cada operação
 > **A ideia em uma frase.** O BP separa o bem (balança comercial), o serviço que acompanha o bem, a renda de quem é dono do fator e a transferência sem contrapartida.
@@ -497,11 +497,11 @@ Receitas e despesas são lançadas com sinal positivo e o saldo é a diferença 
 
 Os atrasados (pagamentos que o país deveria ter feito e não fez) e os empréstimos de regularização (FMI, BIS) compõem, junto aos ativos de reserva, os capitais compensatórios: financiam diretamente o déficit em transações correntes. Investimento direto é visto como mais resiliente em crises que o em carteira. <mark>Greenfield</mark> (capital novo; aumenta o estoque de capital) × <mark>brownfield</mark> (só muda de dono entre residente e não residente; fusões e aquisições); o BP não diferencia os dois. CEBRASPE/CACD: aquisição de ações no mercado secundário e reinvestimento de lucros não aumentam o estoque de capital da economia (gabarito Certo).
 
-**Posição Internacional de Investimentos (p. 35–41; incidência MUITO BAIXA).** O BP mede fluxos; a PII mede o <mark>estoque</mark>: ativos (incluindo reservas) menos passivos externos, em determinado momento (apuração trimestral pelo BCB). Estrutura: ativos (investimento direto no exterior, carteira, derivativos, outros, ativos de reserva) × passivos (investimento direto no país, carteira, derivativos, outros). Diferença para o BP: "ativos de reserva" na PII é o saldo, no BP é a variação. No Brasil, passivos superam ativos: passivo externo líquido (dez/2020: −US$ 552,2 bilhões; passivo bruto ≈ US$ 1,46 trilhão; reservas ≈ US$ 355,6 bilhões).
+**Posição Internacional de Investimentos (p. 35–41; incidência MUITO BAIXA).** O BP mede fluxos; a PII mede o <mark>estoque</mark>: ativos (incluindo reservas) menos passivos externos, em determinado momento (apuração trimestral pelo BCB). Estrutura: ativos (investimento direto no exterior, carteira, derivativos, outros, ativos de reserva) × passivos (investimento direto no país, carteira, derivativos, outros). Diferença para o BP: "ativos de reserva" <mark style="background:rgba(255,0,0,0.25)">na PII é o saldo, no BP é a variação</mark>. No Brasil, passivos superam ativos: passivo externo líquido (dez/2020: −US$ 552,2 bilhões; passivo bruto ≈ US$ 1,46 trilhão; reservas ≈ US$ 355,6 bilhões).
 
 **Relações fundamentais (p. 41–46; incidência ALTA).**
 
-1. <mark><mark style="background:rgba(255,0,0,0.25)">−TC = S_ext</mark></mark>: o saldo em transações correntes com sinal invertido é a poupança externa (poupança do resto do mundo, não do Brasil, e ≠ ativos de reserva). Déficit em TC só é possível se o resto do mundo poupou.
+1. <mark><mark style="background:rgba(255,0,0,0.25)">−TC = S_ext</mark></mark>: o saldo em transações correntes com sinal invertido é a poupança externa (poupança do resto do mundo, não do Brasil, e ≠ ativos de reserva). <mark style="background:rgba(255,0,0,0.25)">Déficit em TC só é possível se o resto do mundo poupou</mark>.
 2. <mark>TC + CC + EO = CF</mark>.
 3. Separando ativos de reserva da conta financeira (CF*): <mark>TC + CC + EO − CF* = ativos de reserva</mark>. O lado esquerdo é o que se chama "saldo do BP": se positivo, há aquisição líquida de reservas. Na metodologia atual o saldo do BP é zero, mas bancas e economistas ainda usam esse nome.
 

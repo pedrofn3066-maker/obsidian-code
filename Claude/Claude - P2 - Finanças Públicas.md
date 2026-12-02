@@ -8,6 +8,37 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 02/12
+
+> [!question]- 02/12/2026 · P2 - Finanças Públicas · poupança, investimento e rigidez: classificação por categoria econômica (análise enxuta do lote P3 da /slot S4)
+> **Explicação do Tutor:**
+> Poupança, investimento e rigidez → ==categoria econômica== (correntes × capital). Agregada = visão por esfera, sem eficácia. Função = para onde vai o gasto (saúde, educação). Segunda vez que a agregada atrai.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Grau | Serve para |
+> > | --- | --- |
+> > | agregada | visão macro por esfera, participação na renda |
+> > | por categoria econômica | poupança, investimento, rigidez (correntes × capital) |
+> > | por função | distribuição entre as funções do Estado |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Finanças Públicas#Despesa pública: classificação e estágios]] — `MATERIAS/P2 - Finanças Públicas.md:228`
+
+> [!question]- 02/12/2026 · P2 - Finanças Públicas · efeito Baumol: custo relativo dos serviços públicos sobe (análise enxuta do lote P3 da /slot S4)
+> **Explicação do Tutor:**
+> ==Baumol==: serviço público = muito trabalho, pouca produtividade, salário de mercado → custo relativo sobe. Peacock-Wiseman = degraus; Wagner = cresce mais que a renda; Musgrave-Rostow = estágios.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Autor | Tese |
+> > | --- | --- |
+> > | Wagner | gasto cresce mais que a renda |
+> > | Peacock e Wiseman | degraus nas crises |
+> > | Musgrave e Rostow | estágios; na maturidade, social e transferências |
+> > | Baumol | custo relativo do serviço público sobe |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Finanças Públicas#Despesa pública: classificação e estágios]] — `MATERIAS/P2 - Finanças Públicas.md:240`
+
 ### 25/11
 
 > [!question]- 25/11/2026 · P2 - Finanças Públicas · lump-sum é neutro e regressivo (análise enxuta do lote P3 da /slot S4)

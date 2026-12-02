@@ -24,6 +24,101 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 02/12
+
+> [!calendar]- 📅 02/12/2026 (4 dúvidas · clique para expandir)
+> > [!question]- 02/12 15:58 · Macroeconomia · Treino de Balanço de Pagamentos pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — royalties são serviço (propriedade intelectual), não conta capital
+> > (FCC · SEFAZ-GO 2026, questão leve) Um país registra, pelas regras atuais do BCB: lucros e dividendos remetidos, aluguel de equipamentos, royalties e licenças, seguros, investimento direto e derivativos. Está **correto**:
+> >
+> > (A) lucros e dividendos vão para a conta financeira, junto com o investimento direto.
+> > (B) o aluguel de equipamentos vai para a renda primária.
+> > (C) investimento direto e derivativos entram em transações correntes.
+> > (D) <mark style="background:#affad1">lucros e dividendos são renda primária; aluguel, royalties e seguros são serviços; investimento direto e derivativos, conta financeira.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">royalties e licenças vão para a conta capital.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Royalties e licenças pagam o ==uso de propriedade intelectual==: é **serviço** (balança de serviços), não conta capital. A conta capital registra ativos não financeiros **não produzidos** e transferências de capital. Lucros e dividendos são ==renda primária==; aluguel e seguros, serviços; investimento direto e derivativos, conta financeira. **(E)** leva o pagamento pelo uso para a conta da compra/venda do ativo.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Rubrica | Conta |
+> > > | --- | --- |
+> > > | lucros e dividendos | renda primária |
+> > > | aluguel de equipamentos, royalties, seguros | serviços |
+> > > | investimento direto, derivativos | conta financeira |
+> > > | ativos não financeiros não produzidos | conta capital |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Uso de patente/marca = serviço; o que vai à conta capital é ativo não produzido e transferência de capital. Mesma questão errada no TEC (107152267:Q12).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Macro Economia#- Balanço de Pagamentos;]]
+> > > **Fonte:** `MATERIAS/P1 - Macro Economia.md:467` (propriedade intelectual em serviços) · `:426` (conta capital) · `:479` (renda primária)
+>
+> > [!question]- 02/12 15:58 · Macroeconomia · Treino de Balanço de Pagamentos pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — poupança externa positiva = déficit em transações correntes
+> > Em economia aberta, a poupança externa corresponde:
+> >
+> > (A) <mark style="background:#affad1">ao saldo em transações correntes com sinal invertido: é positiva quando o país tem déficit em transações correntes.</mark>
+> > (B) ao estoque de reservas internacionais do país.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">ao superávit em transações correntes.</mark>
+> > (D) ao saldo da balança comercial (exportações menos importações).
+> > (E) à variação dos ativos de reserva no período.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Poupança externa é a poupança do **resto do mundo** que financia o país: ==−TC = S_ext==. Há poupança externa positiva quando o país gasta mais do que recebe nas transações correntes, isto é, com **déficit**. **(C)** inverte o sinal: superávit em TC é poupança externa **negativa** (o país financia o resto do mundo).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (errou em 11/11 por comparação). Superávit em TC = S_ext negativa; não confundir com reservas.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Macro Economia#- Balanço de Pagamentos;]]
+> > > **Fonte:** `MATERIAS/P1 - Macro Economia.md:504` · `:164`
+>
+> > [!question]- 02/12 15:58 · Macroeconomia · Treino de Balanço de Pagamentos pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — saldo em TC inclui serviços e renda, não só a balança comercial
+> > (FCC · SEFAZ-GO 2026, questão leve) Dados em US$ milhões: exportações 34; importações 22; aluguel de equipamentos (7); royalties e licenças 11; seguros 6; lucros e dividendos (27); investimento direto 41; derivativos 15. O saldo em transações correntes é:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">12</mark>
+> > (B) <mark style="background:#affad1">(5)</mark>
+> > (C) 22
+> > (D) 51
+> > (E) 5
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Transações correntes = ==bens + serviços + renda primária + renda secundária==. Bens 34 − 22 = 12; serviços −7 + 11 + 6 = 10; renda primária −27 → **12 + 10 − 27 = −5**. **(A)** para no saldo comercial (12) e esquece serviços e rendas. Investimento direto e derivativos ficam abaixo da linha (conta financeira = 56).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Saldo comercial positivo não garante TC positivo: serviços e rendas costumam ser deficitários. Mesma questão errada no TEC (107152267:Q12, marcou 22 e 29).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Macro Economia#- Balanço de Pagamentos;]]
+> > > **Fonte:** `MATERIAS/P1 - Macro Economia.md:425` · lupa `:437`
+>
+> > [!question]- 02/12 15:58 · Macroeconomia · Treino de Balanço de Pagamentos pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — BP registra a variação das reservas; a PII, o estoque
+> > Sobre ativos de reserva, BP e Posição Internacional de Investimentos (PII), é **correto** afirmar:
+> >
+> > (A) <mark style="background:#affad1">no BP, ativos de reserva registram a variação das reservas no período; o estoque aparece na PII.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">o BP registra o estoque de reservas, e a PII, a variação.</mark>
+> > (C) o aumento de reservas é lançado a crédito no BP.
+> > (D) a PII mede fluxos trimestrais de transações, como o BP.
+> > (E) ativos de reserva ficam em transações correntes.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O BP é ==fluxo== (transações no período); a PII é ==estoque== (ativos menos passivos externos numa data). Por isso, ativos de reserva no BP = **variação**; na PII = **saldo**. **(B)** inverte os dois.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Acerto anterior (R1) foi com ?, então o conceito não estava firme. BP = fluxo; PII = estoque.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Macro Economia#- Balanço de Pagamentos;]]
+> > > **Fonte:** `MATERIAS/P1 - Macro Economia.md:500` · `:390` (BP é fluxo)
+
 ### 26/11
 
 > [!calendar]- 📅 26/11/2026 (1 dúvida · clique para expandir)

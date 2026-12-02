@@ -36,6 +36,20 @@ tags:
 >   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
 >   * **Assunto:** cartão de crédito é instituição financeira; factoring só por equiparação (lote P1 da /slot S3).
 >   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Macro Economia|P1 - Macro Economia]]
+>   * **Assunto:** royalties são serviço (propriedade intelectual), não conta capital (lote P3 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta, com quadro).
+>   * **Assunto:** poupança externa positiva = déficit em transações correntes (lote P3 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta).
+>   * **Assunto:** saldo em TC inclui serviços e renda, não só a balança comercial (lote P3 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta).
+>   * **Assunto:** BP registra a variação das reservas; a PII, o estoque (lote P3 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Finanças Públicas|P2 - Finanças Públicas]]
+>   * **Assunto:** poupança, investimento e rigidez: classificação por categoria econômica (lote P3 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Finanças Públicas (análise enxuta, com quadro).
+>   * **Assunto:** efeito Baumol: custo relativo dos serviços públicos sobe (lote P3 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Finanças Públicas (análise enxuta, com quadro).
 
 > [!calendar]- 📅 01/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Auditoria|P1 - Auditoria]]

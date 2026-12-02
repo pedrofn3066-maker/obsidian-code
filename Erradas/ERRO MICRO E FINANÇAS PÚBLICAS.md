@@ -20,6 +20,66 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 02/12
+
+> [!calendar]- 📅 02/12/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 02/12 15:58 · Finanças Públicas · Treino de Despesa pública pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — poupança, investimento e rigidez: classificação por categoria econômica
+> > Um analista quer avaliar a capacidade de poupança e de investimento de um ente e a rigidez da composição dos seus gastos. A classificação mais adequada, e o que ela separa, é:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">a agregada, que separa os gastos por esfera de governo.</mark>
+> > (B) <mark style="background:#affad1">por categoria econômica, que separa despesas correntes e de capital.</mark>
+> > (C) por função, que distribui o gasto entre educação, saúde, defesa etc.
+> > (D) a agregada, que mede a eficácia de cada gasto.
+> > (E) por função, que separa despesas correntes e de capital.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Quem mostra **poupança, investimento e rigidez** é a classificação ==por categoria econômica==, porque separa despesas **correntes** (custeio) das **de capital** (investimento, amortização). A **agregada** (A) dá a visão macro por esfera e a participação na renda, sem avaliar a eficácia do gasto; não mede capacidade de poupar.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Grau | Serve para |
+> > > | --- | --- |
+> > > | agregada | visão macro por esfera, participação na renda |
+> > > | por categoria econômica | poupança, investimento, rigidez (correntes × capital) |
+> > > | por função | distribuição entre as funções do Estado |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente: marcou a agregada também em 04/11 (P9). A palavra-gatilho é poupança/investimento → correntes × capital → categoria econômica.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Finanças Públicas#Despesa pública: classificação e estágios]]
+> > > **Fonte:** `MATERIAS/P2 - Finanças Públicas.md:228`
+>
+> > [!question]- 02/12 15:58 · Finanças Públicas · Treino de Despesa pública pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — efeito Baumol: custo relativo dos serviços públicos sobe
+> > Considere: I. Para Musgrave e Rostow, na maturidade o gasto se concentra em serviços sociais e transferências. II. Para Peacock e Wiseman, o gasto cresce de forma contínua e proporcional à renda. III. Pelo efeito Baumol, o custo relativo dos serviços públicos sobe porque eles têm pouco ganho de produtividade, mas os salários acompanham os do resto da economia. Está correto o que se afirma em:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">I, apenas.</mark>
+> > (B) II, apenas.
+> > (C) I e II, apenas.
+> > (D) <mark style="background:#affad1">I e III, apenas.</mark>
+> > (E) II e III, apenas.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O ==efeito Baumol== explica por que o gasto público sobe mesmo sem mais serviço: o setor usa muito trabalho e ganha pouca produtividade, mas os **salários acompanham** os do resto da economia, então o **custo relativo sobe**. III está certa. II erra: Peacock e Wiseman falam em **degraus** nas crises, não crescimento contínuo (isso lembra Wagner).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Autor | Tese |
+> > > | --- | --- |
+> > > | Wagner | gasto cresce mais que a renda |
+> > > | Peacock e Wiseman | degraus nas crises |
+> > > | Musgrave e Rostow | estágios; na maturidade, social e transferências |
+> > > | Baumol | custo relativo do serviço público sobe |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Baumol fica na linha 'Outros fatores' da tabela e passa despercebido.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Finanças Públicas#Despesa pública: classificação e estágios]]
+> > > **Fonte:** `MATERIAS/P2 - Finanças Públicas.md:240`
+
 ### 25/11
 
 > [!calendar]- 📅 25/11/2026 (4 dúvidas · clique para expandir)
