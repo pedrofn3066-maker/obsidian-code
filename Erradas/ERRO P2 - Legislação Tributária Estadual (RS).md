@@ -45,6 +45,216 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 02/12
+
+> [!calendar]- 📅 02/12/2026 (7 dúvidas · clique para expandir)
+> > [!question]- 02/12 14:32 · LTE-RS · Treino de Lei 6.537/73 (início do procedimento) pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — autorregularização: proteção só para as irregularidades descritas
+> > A Receita Estadual envia ao contribuinte uma comunicação de divergências na escrituração para que ele se autorregularize. Essa comunicação:
+> >
+> > (A) dá início ao procedimento fiscal e exclui a espontaneidade quanto a todas as infrações anteriores.
+> > (B) <mark style="background:#affad1">não é início de procedimento fiscal, e esse efeito vale só para as irregularidades descritas nela.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">não é início de procedimento e protege o contribuinte quanto a qualquer infração, mesmo as não descritas.</mark>
+> > (D) só dá início ao procedimento se o contribuinte não responder em 10 dias.
+> > (E) equivale ao Auto de Lançamento e abre o prazo de impugnação.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A comunicação de divergências para ==autorregularização não é início de procedimento fiscal==, então a espontaneidade continua, mas <span class="g-cond">só quanto às irregularidades descritas na comunicação</span>. Para o resto, nada muda: a C estende a proteção a qualquer infração, e a lei a restringe (§ 5º). A metade certa da C (não é início) é a isca.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC aceita a primeira metade (não é início) e troca o alcance: 'qualquer infração' em vez de 'só as descritas'.
+> >
+> > > [!quote]- 📜 Texto literal — art. 16, §§ 3º e 5º, Lei 6.537/73
+> > > § 3º - Para os efeitos deste artigo, não se considera como início de procedimento fiscal a comunicação da Receita Estadual sobre divergências ou inconsistências a serem sanadas pelo contribuinte mediante autorregularização.
+> > > § 5º - A exclusão do início do procedimento fiscal prevista no § 3.º restringe-se às irregularidades descritas na comunicação referida no § 4.º.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: início do procedimento, lançamento, intimações e nulidades]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8203-8207 · Lei 6.537/73, art. 16, §§ 3º a 5º (p. 12-13)
+>
+> > [!question]- 02/12 15:19 · Legislação Tributária Estadual (RS) · Treino de Lei 13.036/08 (Simples no ICMS) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — diferido nas entradas de ME e EPP: responsabilidade excluída, salvo primário para outra UF
+> > Pela Lei 13.036/08, nas entradas de mercadorias em estabelecimento do Simples Nacional, a responsabilidade pelo ICMS diferido
+> >
+> > (A) fica excluída só para a microempresa, não para a empresa de pequeno porte.
+> > (B) <mark style="background:#affad1">fica excluída para a microempresa e para a empresa de pequeno porte, salvo nas entradas de produtos primários que venham a sair para outra unidade da Federação.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">é mantida em todos os casos, porque o diferimento independe do regime.</mark>
+> > (D) fica excluída, inclusive para produtos primários destinados a outra unidade da Federação.
+> > (E) passa ao remetente das mercadorias.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A Lei 13.036 dá ao Simples do RS um ==benefício no diferimento==: fica **excluída** a responsabilidade pelo ICMS diferido nas **entradas** em estabelecimento de <span class="g-comp">ME e EPP</span>. A exceção é a entrada de <span class="g-cond">produtos primários que venham a sair para outra unidade da Federação</span>. A C nega o benefício inteiro; a A restringe à ME (essa restrição é das taxas e da Junta, art. 4º).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Benefício | Quem recebe | Ressalva |
+> > > | --- | --- | --- |
+> > > | Isenção do ICMS (art. 2º) | Simples com receita ≤ R$ 360 mil em 12 meses | facultativa, não cumulável |
+> > > | Diferido nas entradas (art. 3º) | ME e EPP | não vale para primário que sai para outra UF |
+> > > | Taxas e Junta (art. 4º) | só ME | atos posteriores até 2 UPF-RS |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca troca quem recebe cada benefício: diferido é ME e EPP; taxas e Junta é só ME.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 13.036/08: benefícios do Simples Nacional no ICMS]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:4644 (Lei 13.036/08, art. 3º, p. 1 do consolidado)
+>
+> > [!question]- 02/12 (caderno do QuestFlow, sem hora registrada) · Legislação Tributária Estadual (ITCMD) · FCC (Auditor Fiscal, SEFAZ-SP, 2026, #3846940) — competência do ITCMD com bens no exterior
+> > Marcos, viúvo, domiciliado em Salvador/BA, faleceu em outubro de 2024. Ele era pai de Fernando, domiciliado no Rio de Janeiro/RJ, e de Cristina, domiciliada em Buenos Aires, Argentina. Em decorrência de seu falecimento, ele deixou para Fernando uma casa de campo em Uberlândia/MG e, para Cristina, uma casa em Florença, Itália. Deixou, ainda, € 2 milhões para Cristina, depositados em agência bancária de Milão, Itália, e R$ 11 milhões para Fernando, depositados em agência bancária localizada em Vitória/ES.
+> >
+> > Com base nos fatos narrados acima e nas regras da Emenda Constitucional nº 132, de 20 de dezembro de 2023, relativamente à competência constitucional para tributar o ITCMD, essa competência
+> >
+> > (A) ocorrerá a favor do Estado da Bahia, quanto ao imóvel localizado em Uberlândia.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">ocorrerá a favor do Estado do Rio de Janeiro, quanto aos R$ 11 milhões de reais recebidos por Fernando.</mark>
+> > (C) não ocorrerá em favor de nenhum Estado brasileiro, relativamente aos bens localizados no exterior.
+> > (D) <mark style="background:#affad1">ocorrerá a favor do Estado da Bahia, quanto ao imóvel localizado na Itália.</mark>
+> > (E) só ocorrerá a favor de algum Estado brasileiro, quanto aos € 2 milhões de euros recebidos por Cristina, se houver acordo específico entre o Brasil e a Itália.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Com o de cujus domiciliado no Brasil, <mark style="background:#fff88f">o ITCMD dos bens no exterior, inclusive imóvel, é do Estado onde ele era domiciliado</mark>: aqui, a <span class="g-comp">Bahia</span> (regra transitória do art. 16 da EC 132, hoje LC 227/2026, art. 158, II, "a").
+> > > >
+> > > **(B)** dinheiro é bem móvel: segue o domicílio do de cujus (Bahia), não o do herdeiro (RJ) nem a agência (ES). **(A)** imóvel no Brasil é do Estado da situação (MG). **(C)** e **(E)** negam a competência que a regra transitória deu.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Bem | Regra | No caso |
+> > > | --- | --- | --- |
+> > > | Imóvel no Brasil | Estado da situação | Uberlândia → MG |
+> > > | Móvel (dinheiro) | domicílio do de cujus | R$ 11 mi → BA |
+> > > | Bem no exterior, de cujus no Brasil | domicílio do de cujus | Florença e Milão → BA |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Põe o domicílio do herdeiro ou a cidade da agência bancária como critério. Nenhum dos dois decide.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#ITCMD: sujeição ativa, competência por bem (arts. 158 e 159)]] — já estava grifado
+> > > A regra transitória do art. 16 da EC 132 não está no cofre; a LC 227 (art. 158, II, "a") dá o mesmo resultado.
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:4011-4017` (LC 227/2026, art. 158) · comentário do TEC
+>
+> > [!question]- 02/12 (caderno do QuestFlow, sem hora registrada) · Legislação Tributária Estadual (ITCMD) · FCC (Analista Legislativo, ALAP, 2020, #1239118) — alíquota atrelada ao Senado e competência por inventário
+> > Em meio a reformas visando ampliar suas receitas, determinado Estado da federação cogita promover mudanças na legislação que disciplina a incidência e cobrança do ITCMD, para o fim de estabelecer em lei que:
+> >
+> > **I**. sua alíquota deverá ser sempre equivalente à alíquota máxima fixada pelo Senado Federal, variando em conformidade com esta; e
+> >
+> > **II**. competirá ao Estado, relativamente a bens imóveis e respectivos direitos, nele situados, ou se nele ocorrer o processamento do inventário ou arrolamento, independentemente da situação dos bens.
+> >
+> > Considerada a disciplina constitucional em matéria tributária,
+> >
+> > (A) ambas medidas serão compatíveis com a Constituição Federal, desde que aprovadas mediante lei complementar.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">apenas a medida atinente à fixação da alíquota do ITCMD é incompatível com a Constituição Federal, por permitir que ocorra aumento de tributo sem lei específica que o estabeleça, ademais de o Senado não possuir competência para fixação de sua alíquota máxima.</mark>
+> > (C) apenas a medida atinente à competência para o ITCMD relativamente a bens imóveis e respectivos direitos é incompatível com a Constituição Federal, na hipótese em que no Estado se der o processamento do inventário ou arrolamento, independentemente da situação dos bens.
+> > (D) a medida atinente à fixação da alíquota do ITCMD é incompatível com a Constituição Federal, por não possuir o Senado competência para fixação de sua alíquota máxima; e a medida atinente à competência para o ITCMD relativamente a bens imóveis e respectivos direitos é incompatível com a Constituição Federal, apenas nos casos em que os bens estiverem situados no Estado.
+> > (E) <mark style="background:#affad1">a medida atinente à fixação da alíquota do ITCMD é incompatível com a Constituição Federal, por permitir que ocorra aumento de tributo sem lei específica que o estabeleça; e a medida atinente à competência para o ITCMD relativamente a bens imóveis e respectivos direitos é incompatível com a Constituição Federal, apenas na hipótese em que no Estado se der o processamento do inventário ou arrolamento, independentemente da situação dos bens.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > As duas medidas são inconstitucionais. I: o Senado fixa só o <mark style="background:#fff88f">teto</mark> (<span class="g-comp">alíquota máxima</span>); a alíquota tem de vir de lei estadual, e atrelá-la à resolução permite aumento sem lei (legalidade, CF art. 150, I). II: imóvel é sempre do Estado da situação; o inventário nunca puxa imóvel de outro Estado (CF art. 155, § 1º, I).
+> > > >
+> > > **(B)** erra duas vezes: deixa a medida II de fora e nega ao Senado a competência do teto, que ele tem.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A B começa com o fundamento certo (legalidade) e enfia no fim um erro ("o Senado não possui competência"). Leia a alternativa até o fim.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#10. ITCMD e IPVA (art. 155, I e III, CF)]] — já estava grifado
+> > > [[P2 - Reforma Tributária#ITCMD: alíquota e contribuintes (arts. 156 e 157)]]
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:6757` · `MATERIAS/P2 - Reforma Tributária.md:3957` (LC 227, art. 156, II) · comentário do TEC
+>
+> > [!question]- 02/12 (caderno do QuestFlow, sem hora registrada) · Legislação Tributária Estadual (ITCMD) · FCC (Auditor Fiscal, SEFAZ-GO, 2026, #3976055) — progressividade do ITCMD
+> > De acordo com a Constituição Federal, a progressividade do ITCD será estabelecida levando-se em conta
+> >
+> > (A) tanto o valor total da herança deixada, como o grau de parentesco entre o autor da herança e o legatário.
+> > (B) a condição de herdeiro legal ou de herdeiro testamentário, exceto nas situações em que o autor da herança não tenha deixado herdeiros legais.
+> > (C) o grau de parentesco entre o doador e o donatário.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">o valor total da herança deixada aos herdeiros legais.</mark>
+> > (E) <mark style="background:#affad1">o valor do quinhão recebido pelo herdeiro.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Desde a EC 132, o ITCMD <mark style="background:#fff88f">será progressivo em razão do valor do quinhão, do legado ou da doação</mark> (CF, art. 155, § 1º, VI). Progressividade obrigatória, medida pelo que <span class="g-cond">cada um recebe</span>.
+> > > >
+> > > **(D)** usa o monte total da herança; a CF olha a parte de cada herdeiro. **(A)**, **(B)** e **(C)** trazem parentesco ou tipo de herdeiro, que a CF não usa.
+> >
+> > > [!quote]- 📜 Texto literal — art. 155, § 1º, VI, CF/88
+> > > VI - será progressivo em razão do valor do quinhão, do legado ou da doação; (Incluído pela Emenda Constitucional nº 132, de 2023)
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Impostos dos Estados e DF: ITCMD, energia e telecomunicações, IPVA (art. 155)]] — já estava grifado
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:647` e `:675` · comentário do TEC
+>
+> > [!question]- 02/12 (caderno do QuestFlow, sem hora registrada) · Legislação Tributária Estadual (ITCMD) · FCC (Fiscal de Tributos Estaduais, SEFAZ-MT, 2026, #3863206) — bem móvel com doador e donatário no exterior
+> > Stavros, grego de nascimento, morou no Brasil por muitos anos, mas, em janeiro de 2025, ele retornou à Grécia, definitivamente, deixando no Brasil alguns bens de valor, especialmente automóveis.
+> >
+> > Em maio de 2025, ele doou a seu filho Aristóteles, domiciliado no Estado do Paraná, um veículo esportivo licenciado no Estado do Rio de Janeiro e que se encontrava guardado em garagem climatizada, localizada no Estado do Espírito Santo.
+> >
+> > Em agosto de 2025, ele doou a sua filha Afrodite, domiciliada na Argentina, uma casa localizada no Estado de Tocantins e uma caminhonete, licenciada no Distrito Federal, último domicílio de Stavros no Brasil, sendo que o referido veículo era utilizado exclusivamente dentro da fazenda de propriedade de Stavros, localizada no Estado de Goiás.
+> >
+> > Considerando os dados e informações fornecidos acima e o disposto na Emenda Constitucional nº 132, de 20 de dezembro de 2023, o ITCD referente à doação do bem móvel feita a
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Aristóteles compete Estado do Espírito Santo.</mark>
+> > (B) Afrodite compete ao Estado de Tocantins.
+> > (C) Aristóteles compete ao Estado do Rio de Janeiro.
+> > (D) <mark style="background:#affad1">Afrodite compete ao Estado de Goiás.</mark>
+> > (E) Afrodite compete ao Distrito Federal.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> > **Obs.:** ?
+> >
+> > > [!success] ✅ Resposta — D
+> > > Bem móvel com <mark style="background:#fff88f">transmitente e recebedor domiciliados no exterior</mark>: o imposto é do Estado <span class="g-comp">onde o bem está no Brasil</span> (Goiás, onde a caminhonete é usada). Se o donatário mora no Brasil, vale o domicílio dele: o carro de Aristóteles seria do <span class="g-comp">Paraná</span>.
+> > > >
+> > > **(A)** usa a garagem do ES; para Aristóteles a regra é o domicílio do donatário (PR). **(B)** Tocantins é a casa (imóvel), fora do comando. **(C)** e **(E)** usam o licenciamento e o último domicílio, que não decidem.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Doador | Donatário | Bem móvel vai para |
+> > > | --- | --- | --- |
+> > > | no Brasil | qualquer | domicílio do doador |
+> > > | no exterior | no Brasil | domicílio do donatário |
+> > > | no exterior | no exterior | Estado onde está o bem |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O comentário do TEC diz que a EC 132 pôs a regra direto no art. 155, § 1º, III, mas esse inciso continua remetendo à lei complementar. O gabarito D vem da LC 227/2026, art. 159, III. A mesma questão está na prova SEFAZ-MT (Gerais), Q39.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#ITCMD: sujeição ativa, competência por bem (arts. 158 e 159)]] — já estava grifado
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:4037-4039` (LC 227/2026, art. 159, II, "b", e III)
+>
+> > [!question]- 02/12 (caderno do QuestFlow, sem hora registrada) · Legislação Tributária Estadual (ITCMD) · FCC (Consultor Legislativo, CL-DF, 2018, #684693) — ITBI × ITCMD sobre imóvel e rebanho
+> > Carlos Eduardo, domiciliado no Distrito Federal, era proprietário de duas chácaras: Chácara São Carlos, em que ele criava um rebanho caprino, e Chácara Santo Eduardo, em que ele criava rebanho ovino, estando ambas localizadas no Distrito Federal. Cada uma delas foi avaliada em R$ 400.000,00, no exercício de 2016. O rebanho caprino e o ovino foram avaliados, na mesma data, pelos respectivos valores de R$ 150.000,00 e R$ 50.000,00.
+> >
+> > Em 2018, Carlos Eduardo vendeu a Marcelo a Chácara São Carlos, juntamente com todo o rebanho caprino que nela se encontrava, por R$ 550.000,00.
+> >
+> > Também em 2018, doou a Jandira a Chácara Santo Eduardo e o gado ovino que nele se encontrava, perfazendo um valor de R$ 450.000,00.
+> >
+> > Considerando que o Distrito Federal tem competência para instituir tanto tributos de competência estadual, como tributos de competência municipal, esta pessoa jurídica de direito público poderá lançar e cobrar o
+> >
+> > (A) ITCD, sobre a venda da Chácara São Carlos, mas não sobre a venda do gado que nela se encontrava; poderá, ainda, lançar e cobrar o ITBI sobre a doação da Chácara Santo Eduardo e do gado que nela se encontrava.
+> > (B) ITBI, sobre a venda da Chácara São Carlos e do gado que nela se encontrava; poderá, ainda, lançar e cobrar o ITCD sobre a doação da Chácara Santo Eduardo, mas não do gado que nela se encontrava.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">ITBI, sobre a venda da Chácara São Carlos e do gado que nela se encontrava; poderá, ainda, lançar e cobrar o ITCD sobre a doação da Chácara Santo Eduardo e do gado que nela se encontrava.</mark>
+> > (D) ITBI, sobre a venda da Chácara São Carlos, mas não sobre a venda do gado que nela se encontrava; poderá, ainda, lançar e cobrar o ITCD sobre a doação da Chácara Santo Eduardo, mas não do gado que nela se encontrava.
+> > (E) <mark style="background:#affad1">ITBI, sobre a venda da Chácara São Carlos, mas não sobre a venda do gado que nela se encontrava; poderá, ainda, lançar e cobrar o ITCD sobre a doação da Chácara Santo Eduardo e do gado que nela se encontrava.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> > **Obs.:** ? o rebanho entra na conta do ITBI? fiquei na dúvida mas estou contando que sim
+> >
+> > > [!success] ✅ Resposta — E
+> > > O <mark style="background:#fff88f">ITBI só alcança a transmissão onerosa de imóvel</mark>: o rebanho é bem móvel e fica fora, mesmo vendido junto com a chácara. Na doação, o ITCMD alcança <span class="g-cond">imóvel e móvel</span>: a chácara (situação no DF) e o gado (doador domiciliado no DF).
+> > > >
+> > > **(C)** estende o ITBI ao gado. **(B)** e **(D)** tiram o gado do ITCMD. **(A)** inverte os impostos.
+> >
+> > > [!tip] 💡 Macete
+> > > ITBI: só imóvel e só oneroso. ITCMD: qualquer bem, só gratuito.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)]] — já estava grifado
+> > > [[P2 - Direito Tributário#10. ITCMD e IPVA (art. 155, I e III, CF)]]
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:6574` (ITBI: imóveis) e `:6757` (ITCMD) · comentário do TEC
+
 ### 01/12
 
 > [!calendar]- 📅 01/12/2026 (2 dúvidas · clique para expandir)

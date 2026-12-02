@@ -17,6 +17,26 @@ tags:
 ### Dezembro 2026
 
 
+> [!calendar]- 📅 02/12/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
+>   * **Assunto:** materialidade é aspecto da relevância; ativo basta o potencial (lote R2 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Tecnologia da Informação|P2 - Tecnologia da Informação]]
+>   * **Assunto:** chaves: simétrica n(n−1)/2, assimétrica 2n (lote R3 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Tecnologia da Informação (análise enxuta, com quadro).
+>   * **Assunto:** assimétrica: par de chaves por pessoa, 2n (lote R4 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Tecnologia da Informação (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** autorregularização: proteção só para as irregularidades descritas (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** diferido nas entradas de ME e EPP: responsabilidade excluída, salvo primário para outra UF (lote P1 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
+>   * **Assunto:** quebra em qualquer fase; cadastro só a proteção ao crédito (lote P1 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+>   * **Assunto:** cartão de crédito é instituição financeira; factoring só por equiparação (lote P1 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+
 > [!calendar]- 📅 01/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Auditoria|P1 - Auditoria]]
 >   * **Assunto:** risco de auditoria não inclui falso positivo (lote R1 da /revisao S1).

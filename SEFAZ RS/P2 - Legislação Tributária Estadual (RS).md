@@ -4641,7 +4641,7 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 - <mark>Regime</mark> (art. 1º, p. 1): o tratamento diferenciado a microempresas e empresas de pequeno porte, para apurar e recolher o ICMS por regime único de arrecadação, segue esta Lei e a Lei Complementar Federal 123/2006.
 - <mark>Isenção do ICMS</mark> (art. 2º, p. 1): ficam isentas as empresas estabelecidas no RS e enquadradas no Simples Nacional cuja <mark>receita bruta acumulada nos 12 meses anteriores ao do período de apuração</mark> seja igual ou inferior a <mark>R$ 360.000,00</mark>.
 - ⚠️ <mark>Benefícios do art. 2º</mark> (parágrafo único): **não** se aplicam às hipóteses do art. 13, § 1º, XIII, da LC 123/2006, salvo disposição expressa em regulamento, e são de **adoção facultativa**, **sem cumulação** com qualquer outro benefício.
-- <mark>Diferido</mark> (art. 3º): fica excluída a responsabilidade pelo pagamento do ICMS diferido nas **entradas de mercadorias** em estabelecimento de <mark style="background:rgba(255,0,0,0.25)">microempresa e de empresa de pequeno porte</mark> do Simples. A exclusão **não vale** para as entradas de **produtos primários** que venham a sair para outra unidade da Federação.
+- <mark>Diferido</mark> (art. 3º): fica excluída a responsabilidade pelo pagamento do ICMS diferido nas **entradas de mercadorias** em estabelecimento de <mark style="background:rgba(255,0,0,0.25)">microempresa e de empresa de pequeno porte</mark> do Simples. A exclusão **não vale** para as entradas de **produtos primários** <mark style="background:rgba(255,0,0,0.25)">que venham a sair para outra unidade da Federação</mark>.
 - ⚠️ <mark>Taxas e emolumentos</mark> (art. 4º): só as **microempresas** (art. 3º, I, da LC 123/2006) ficam isentas da Taxa de Serviços Diversos, da Taxa de Cooperação sobre Bovinos e Ovinos, da Taxa de Cooperação e Defesa da Orizicultura (CDO) e dos emolumentos do registro na Junta Comercial. Os emolumentos dos atos **posteriores** ao registro não ficam isentos e não podem passar de <mark>2 UPF-RS</mark>.
 - <mark>Apoio e microprodutores</mark> (arts. 5º e 6º): o Poder Público promove apoio técnico (gerencial, tecnológico, mercadológico e financeiro), fomento à inovação e cooperação; fica mantido o tratamento dos **microprodutores rurais** da Lei 10.045/93.
 > [!quote]- Texto literal: Arts. 1º a 6º (Lei 13.036/08, p. 1)
@@ -8204,7 +8204,7 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 >
 > § 4º - A autorregularização consiste no saneamento, pelo contribuinte, das irregularidades decorrentes das divergências ou inconsistências identificadas pelo Fisco no exercício regular de sua atividade, desde que o contribuinte sane as irregularidades nos termos e condições estabelecidas na comunicação de que trata o § 3.º, que será regulamentada em instruções baixadas pela Receita Estadual. (Acrescentado Lei 13.711/11)
 >
-> § 5º - A exclusão do início do procedimento fiscal prevista no § 3.º restringe-se às irregularidades descritas na comunicação referida no § 4.º. (Acrescentado Lei 13.711/11)
+> § 5º - A exclusão do início do procedimento fiscal prevista no § 3.º <mark style="background:rgba(255,0,0,0.25)">restringe-se às irregularidades descritas na comunicação</mark> referida no § 4.º. (Acrescentado Lei 13.711/11)
 >
 > Art. 17 - A exigência do crédito tributário será formalizada em Auto de Lançamento por servidor a quem compete a fiscalização do tributo, exceto quanto: (Redação Lei 10.608/95)
 >

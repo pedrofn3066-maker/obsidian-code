@@ -8,6 +8,31 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 02/12
+
+> [!question]- 02/12/2026 · P2 - Legislação Tributária Estadual (RS) · autorregularização: proteção só para as irregularidades descritas (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Comunicação de autorregularização ==não é início de procedimento== (a espontaneidade fica), mas ==só para as irregularidades descritas nela==. Infração fora da comunicação não ganha proteção nenhuma. Na prova, desconfie de 'qualquer infração' ou 'todas as infrações anteriores'.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: início do procedimento, lançamento, intimações e nulidades]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8203-8207 · Lei 6.537/73, art. 16, §§ 3º a 5º (p. 12-13)
+
+> [!question]- 02/12/2026 · P2 - Legislação Tributária Estadual (RS) · diferido nas entradas de ME e EPP: responsabilidade excluída, salvo primário para outra UF (análise enxuta do lote P1 da /slot S3)
+> **Explicação do Tutor:**
+> Lei 13.036: nas entradas de ME e EPP do Simples, ==sem responsabilidade pelo ICMS diferido==.
+> Exceção: ==produto primário que sai para outra UF==.
+> Não confundir com taxas e Junta, que são só da microempresa.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Benefício | Quem recebe | Ressalva |
+> > | --- | --- | --- |
+> > | Isenção do ICMS (art. 2º) | Simples com receita ≤ R$ 360 mil em 12 meses | facultativa, não cumulável |
+> > | Diferido nas entradas (art. 3º) | ME e EPP | não vale para primário que sai para outra UF |
+> > | Taxas e Junta (art. 4º) | só ME | atos posteriores até 2 UPF-RS |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 13.036/08: benefícios do Simples Nacional no ICMS]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:4644 (Lei 13.036/08, art. 3º, p. 1 do consolidado)
+
 ### 01/12
 
 > [!question]- 01/12/2026 · P2 - Legislação Tributária Estadual (RS) · redução de 20%/ano do §2º-A é afastada pela transição do IBS (não cumula); UF pode reduzir benefício sem aumentá-lo (análise enxuta do lote P1 da /slot S2)
