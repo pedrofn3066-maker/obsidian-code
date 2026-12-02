@@ -8,6 +8,41 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 02/12
+
+> [!question]- 02/12/2026 · P2 - Direito Tributário · quebra em qualquer fase; cadastro só a proteção ao crédito (análise enxuta do lote P1 da /slot S3)
+> **Explicação do Tutor:**
+> Fora da violação do sigilo (§ 3º): o cadastro de ==cheques sem fundos e inadimplentes== vai só a ==entidades de proteção ao crédito==.
+> A quebra judicial (§ 4º) é ampla: ==qualquer ilícito, em qualquer fase== do inquérito ou do processo.
+> Frase ampla em lei de sigilo nem sempre é pegadinha: confira o § 4º.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Afirmação | Situação | Dispositivo |
+> > | --- | --- | --- |
+> > | I factoring | certa | art. 1º, § 2º |
+> > | II varejistas | errada: só proteção ao crédito | art. 1º, § 3º, II |
+> > | III qualquer ilícito, qualquer fase | certa | art. 1º, § 4º |
+> > | IV BACEN | certa | art. 2º, § 1º |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]] — MATERIAS/P2 - Direito Tributário.md:2951 (art. 1º, § 3º, II), 2978 (art. 1º, § 4º), 3013 (art. 2º, § 1º) · LC 105/2001, Planalto
+
+> [!question]- 02/12/2026 · P2 - Direito Tributário · cartão de crédito é instituição financeira; factoring só por equiparação (análise enxuta do lote P1 da /slot S3)
+> **Explicação do Tutor:**
+> LC 105: ==administradora de cartão de crédito é instituição financeira== (rol do § 1º).
+> ==Factoring== não é, mas obedece às mesmas normas (§ 2º).
+> Na prova, a troca é sempre entre os dois.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Quem | Situação na LC 105 | Dispositivo |
+> > | --- | --- | --- |
+> > | Administradora de cartão | é instituição financeira | art. 1º, § 1º, VI |
+> > | Factoring | não é, mas obedece às normas | art. 1º, § 2º |
+> > | Outras sociedades | se o CMN assim considerar | art. 1º, § 1º, XIII |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]] — MATERIAS/P2 - Direito Tributário.md:2923 (art. 1º, § 1º, VI) e § 2º logo abaixo · LC 105/2001, Planalto
+
 ### 29/11
 
 > [!question]- 29/11/2026 · P2 - Direito Tributário · condição é o prazo legal de pagamento; garantias também ficam afastadas (análise enxuta do lote SM3 da /simulado)

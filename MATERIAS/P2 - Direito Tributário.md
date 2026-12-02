@@ -2920,7 +2920,7 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 >
 > V – sociedades de crédito imobiliário;
 >
-> VI – administradoras de cartões de crédito;
+> VI – <mark style="background:rgba(255,0,0,0.25)">administradoras de cartões de crédito</mark>;
 >
 > VII – sociedades de arrendamento mercantil;
 >
@@ -2948,7 +2948,7 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 >
 > I – a troca de informações entre instituições financeiras, para fins cadastrais, inclusive por intermédio de centrais de risco, observadas as normas baixadas pelo Conselho Monetário Nacional e pelo Banco Central do Brasil;
 >
-> II - o fornecimento de informações constantes de cadastro de emitentes de cheques sem provisão de fundos e de devedores inadimplentes, a entidades de proteção ao crédito, observadas as normas baixadas pelo Conselho Monetário Nacional e pelo Banco Central do Brasil;
+> II - o fornecimento de informações constantes de cadastro de emitentes de cheques sem provisão de fundos e de devedores inadimplentes, <mark style="background:rgba(255,0,0,0.25)">a entidades de proteção ao crédito</mark>, observadas as normas baixadas pelo Conselho Monetário Nacional e pelo Banco Central do Brasil;
 >
 > III – o fornecimento das informações de que trata o § 2º do art. 11 da Lei nº 9.311, de 24 de outubro de 1996;
 >
@@ -2975,7 +2975,7 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 **Art. 1º, § 4º — a quebra de sigilo.** A quebra de sigilo <mark style="background:#fff88f">poderá ser decretada</mark>, quando necessária para apuração de **qualquer ilícito**, em **qualquer fase do inquérito ou do processo judicial**, e **especialmente** nos nove crimes do rol (terrorismo; tráfico de drogas; contrabando ou tráfico de armas; extorsão mediante sequestro; crimes contra o sistema financeiro nacional, contra a Administração Pública e contra a ordem tributária e a previdência social; lavagem de dinheiro; organização criminosa). O "especialmente" mostra que o rol é <span class="g-cond">exemplificativo</span>. *(LC 105/2001, art. 1º, § 4º)*
 
 > [!quote]- Texto literal: Art. 1º, § 4º, I a IX (LC 105/2001, texto do Planalto)
-> § 4º A quebra de sigilo poderá ser decretada, quando necessária para apuração de ocorrência de qualquer ilícito, em qualquer fase do inquérito ou do processo judicial, e especialmente nos seguintes crimes:
+> § 4º A quebra de sigilo poderá ser decretada, quando necessária para apuração de ocorrência de qualquer ilícito, <mark style="background:rgba(255,0,0,0.25)">em qualquer fase do inquérito ou do processo judicial</mark>, e especialmente nos seguintes crimes:
 >
 > I – de terrorismo;
 >

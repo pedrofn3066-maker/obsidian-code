@@ -20,6 +20,72 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 02/12
+
+> [!calendar]- 📅 02/12/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 02/12 05:18 · Tecnologia da Informação · Treino de criptografia pela /revisao (estilo FCC, item ilustrativo, sem lastro de prova) — chaves: simétrica n(n−1)/2, assimétrica 2n
+> > Dez pessoas querem trocar mensagens sigilosas entre si, duas a duas. O número de chaves necessárias é
+> >
+> > (A) 10 na criptografia simétrica e 45 na assimétrica.
+> > (B) 90 na simétrica e 20 na assimétrica.
+> > (C) 45 na simétrica e 10 na assimétrica.
+> > (D) <mark style="background:#affad1">45 na simétrica e 20 na assimétrica.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">20 na simétrica e 45 na assimétrica.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Na ==simétrica== cada **par** de pessoas divide uma chave secreta própria: <span class="g-num">n(n−1)/2</span> = 10×9/2 = 45. Na ==assimétrica== cada **pessoa** tem um par (pública + privada): <span class="g-num">2n</span> = 20. A E inverteu as duas fórmulas: a explosão de chaves é problema da simétrica, não da assimétrica.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Simétrica | Assimétrica |
+> > > | --- | --- | --- |
+> > > | Chave pertence a | cada par de pessoas | cada pessoa (par pública + privada) |
+> > > | Fórmula | n(n−1)/2 | 2n |
+> > > | n = 10 | 45 | 20 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC dá os dois números certos em lados trocados. Reincidência: errou o mesmo ponto em 27/11.
+> >
+> > > [!tip] 💡 Macete
+> > > Simétrica = segredo de casal (uma chave por par); assimétrica = cada um com o seu chaveiro de duas chaves.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]]
+> > > **Fonte:** MATERIAS/P2 - Tecnologia da Informação.md:454 (tabela simétrica × assimétrica)
+>
+> > [!question]- 02/12 05:27 · Tecnologia da Informação · Treino de criptografia pela /revisao (estilo FCC, item ilustrativo, sem lastro de prova) — assimétrica: par de chaves por pessoa, 2n
+> > Na criptografia assimétrica,
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">uma única chave secreta, dividida por cada par de usuários, serve para cifrar e decifrar.</mark>
+> > (B) <mark style="background:#affad1">cada usuário tem um par de chaves, uma pública e uma privada, e um grupo de n usuários precisa de 2n chaves.</mark>
+> > (C) um grupo de n usuários precisa de n(n−1)/2 chaves.
+> > (D) o principal problema é distribuir as chaves, porque a chave pública exige um canal seguro.
+> > (E) a cifragem é mais rápida que na simétrica e as chaves são menores.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Na ==assimétrica== cada usuário tem o seu **par** de chaves (pública + privada), daí <span class="g-num">2n</span> chaves no grupo. A A descreve a ==simétrica==: uma chave secreta única por par de usuários, que dá n(n−1)/2. É a mesma inversão da rodada anterior (R3): o que pertence ao par de pessoas é a simétrica; o que pertence a cada pessoa é a assimétrica.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Simétrica | Assimétrica |
+> > > | --- | --- | --- |
+> > > | Chaves | uma só, para cifrar e decifrar | par pública + privada |
+> > > | Dona da chave | cada par de pessoas | cada pessoa |
+> > > | Grupo de n | n(n−1)/2 | 2n |
+> > > | Velocidade | mais rápida | mais lenta, chaves maiores |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência no mesmo dia (R3 e R4) e em 27/11: a confusão é sempre de quem é a chave, se do par ou da pessoa.
+> >
+> > > [!tip] 💡 Macete
+> > > Simétrica = segredo de casal (uma chave por par); assimétrica = cada um com seu chaveiro de duas chaves.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]]
+> > > **Fonte:** MATERIAS/P2 - Tecnologia da Informação.md:451-454 (tabela simétrica × assimétrica)
+
 ### 01/12
 
 > [!calendar]- 📅 01/12/2026 (1 dúvida · clique para expandir)

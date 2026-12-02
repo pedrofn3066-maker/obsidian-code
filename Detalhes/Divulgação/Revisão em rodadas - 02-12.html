@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revisão em rodadas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* VOICE everyday: estudo para concurso, claro e prático
+   IDEA o cartão-resposta da prova: bolinhas A–E, campos em salmão, tinta vermelha da correção
+   PICTURE a própria bateria: questões marcáveis com confiança, corrigidas por rodada
+   COLOUR branco, tinta #15171c, salmão de cartão #ffd8c9, vermelho de correção #d8261b, azul de caneta #1e47c8
+   TYPE Barlow Condensed (campos do formulário) + Inter
+   LAYOUT faixa salmão com título e o roteiro do método; abas das rodadas; cartões de questão em uma coluna; regras do método no fim */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121318);--ink:light-dark(#15171c,#eceef3);--mute:light-dark(#5b6070,#a4a9b8);--form:light-dark(#ffd8c9,#3a221c);--form2:light-dark(#fff1ea,#22181a);--red:light-dark(#d8261b,#ff6b5e);--pen:light-dark(#1e47c8,#8ea8ff);--ok:light-dark(#0f7a43,#5fd39a);--line:light-dark(#e6c3b6,#4a3631);--card:light-dark(#ffffff,#191b21)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.top{background:var(--form);border-bottom:2px solid var(--line)}
+.head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:start}
+h1{font:700 clamp(36px,5.2vw,54px)/1.02 "Barlow Condensed",Inter,sans-serif;letter-spacing:-.01em;margin:0 0 14px;text-wrap:balance}
+h2{font:700 30px/1.1 "Barlow Condensed",Inter,sans-serif;margin:0 0 12px}
+.lede{font-size:17px;max-width:60ch;margin:0 0 16px}
+.tally{display:flex;flex-wrap:wrap;gap:10px 22px;margin:0;padding:0;list-style:none}
+.tally li{font-size:15px}.tally b{font:700 26px/1 "Barlow Condensed",sans-serif;display:block}
+.route{list-style:none;margin:0;padding:0;display:grid;gap:8px;counter-reset:s}
+.route li{background:var(--form2);border:1.5px solid var(--line);border-radius:6px;padding:10px 12px 10px 50px;position:relative;font-size:15px}
+.route li::before{counter-increment:s;content:counter(s);position:absolute;left:12px;top:10px;width:26px;height:26px;border:2px solid var(--red);border-radius:50%;display:grid;place-items:center;font:700 15px/1 "Barlow Condensed",sans-serif;color:var(--red)}
+.route b{display:block;font-weight:600}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.tabs button{font:600 15px/1 Inter,sans-serif;padding:12px 14px;border:1.5px solid var(--line);background:var(--form2);color:var(--ink);border-radius:6px;cursor:pointer;min-height:44px}
+.tabs button[aria-selected=true]{background:var(--red);border-color:var(--red);color:#fff}
+.tabs button:focus-visible,.alt:focus-visible,.cf button:focus-visible,.go:focus-visible{outline:3px solid var(--pen);outline-offset:2px}
+.rnote{margin:0 0 18px;color:var(--mute);max-width:70ch}
+.q{border:1.5px solid var(--line);border-radius:8px;background:var(--card);padding:18px clamp(14px,2.4vw,24px);margin:0 0 14px}
+.qh{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline;margin-bottom:8px}
+.qn{font:700 24px/1 "Barlow Condensed",sans-serif;color:var(--red)}
+.tag{font-size:13px;color:var(--mute)}
+.real{font-size:13px;font-weight:600;color:var(--pen)}
+.txt{margin:0 0 12px;white-space:pre-line}
+.alt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;background:none;border:0;border-radius:6px;padding:8px 6px;color:var(--ink);font:inherit;cursor:pointer;min-height:44px}
+.alt:hover{background:var(--form2)}
+.bub{flex:none;width:28px;height:28px;border:2px solid var(--red);border-radius:50%;display:grid;place-items:center;font:700 15px/1 "Barlow Condensed",sans-serif;color:var(--red);margin-top:-2px}
+.alt[aria-pressed=true] .bub{background:var(--pen);border-color:var(--pen);color:#fff}
+.alt.gab .bub{background:var(--ok);border-color:var(--ok);color:#fff}
+.alt.bad .bub{background:var(--red);border-color:var(--red);color:#fff}
+.cf{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px;font-size:14px;color:var(--mute)}
+.cf button{min-height:40px;padding:6px 12px;border:1.5px solid var(--line);border-radius:20px;background:var(--card);color:var(--ink);font:500 14px/1 Inter,sans-serif;cursor:pointer}
+.cf button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.fb{display:none;margin-top:12px;padding:12px 14px;border-left:4px solid var(--ok);background:var(--form2);border-radius:0 6px 6px 0}
+.fb.bad{border-color:var(--red)}
+.fb p{margin:0 0 6px}.fb p:last-child{margin:0}
+.done .fb{display:block}
+.verdict{font-weight:600}
+.go{font:600 16px/1 Inter,sans-serif;background:var(--red);color:#fff;border:0;border-radius:6px;padding:14px 20px;cursor:pointer;min-height:48px}
+.go[disabled]{opacity:.5;cursor:default}
+.bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:6px 0 24px}
+.sum{display:none;border:1.5px solid var(--line);border-radius:8px;padding:16px;margin:0 0 24px;background:var(--form2)}
+.done-r .sum{display:block}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left}
+th{font-weight:600}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px 28px}
+.rules div{border-top:2px solid var(--red);padding-top:10px}
+.rules h3{margin:0 0 6px;font-size:17px}
+.rules p{margin:0;color:var(--ink)}
+.foot{font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+code{font-size:14px;overflow-wrap:anywhere}
+@media(max-width:760px){.head{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}}
+@media(prefers-reduced-motion:no-preference){.fb{animation:in .25s ease-out}@keyframes in{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}}
+</style>
+</head>
+<body>
+<header class="band top">
+<div class="wrap head">
+<div>
+<h1>Revisão em rodadas: o método em 23 questões</h1>
+<p class="lede">Uma sessão real de revisão para auditor fiscal, no estilo FCC. Primeiro volta tudo o que foi errado ontem, depois a fila do que está esfriando. Cada resposta leva uma marca de confiança, e a correção sai curta, logo depois de cada rodada.</p>
+<ul class="tally">
+<li><b>4</b>rodadas</li>
+<li><b>23</b>questões</li>
+<li><b>15</b>matérias</li>
+<li><b>3</b>questões reais da FCC</li>
+</ul>
+</div>
+<ol class="route" aria-label="Roteiro do método">
+<li><b>S1: o erro de ontem primeiro</b>Todo erro do dia anterior volta, com outro ângulo e outra redação.</li>
+<li><b>Fila crítica, alicerce antes</b>Ilusões de saber, depois o que está esfriando, pelo peso da matéria.</li>
+<li><b>Resposta com confiança</b><code>!</code> certeza, <code>?</code> chute. Errar com certeza é o erro mais caro.</li>
+<li><b>Correção curta</b>Acertou: uma linha. Errou: o conceito, o que foi trocado e a pegadinha.</li>
+<li><b>Registro e volta</b>Tudo vai para o log; o que errou reaparece na próxima rodada, em outro ângulo.</li>
+</ol>
+</div>
+</header>
+
+<main class="band">
+<div class="wrap">
+<h2>Faça a bateria</h2>
+<div class="tabs" role="tablist" id="tabs"></div>
+<p class="rnote" id="rnote"></p>
+<div id="qs"></div>
+<div class="bar"><button class="go" id="go" type="button">Corrigir a rodada</button><span class="tag" id="hint">Marque as alternativas; a confiança é opcional.</span></div>
+<div class="sum" id="sum"></div>
+</div>
+</main>
+
+<section class="band" style="background:var(--form2);border-top:2px solid var(--line)">
+<div class="wrap">
+<h2>As regras por trás da bateria</h2>
+<div class="rules">
+<div><h3>Ângulo novo a cada volta</h3><p>O mesmo conceito volta como definição, caso prático, exceção, comparação ou sequência. Quem decorou a redação da última vez não acerta pela memória da frase.</p></div>
+<div><h3>Nível que sobe e desce</h3><p>Iniciante (um conceito), intermediário (exceção, número, comparação) e avançado (dois ou três pontos de matérias que a prova cruza). Acertou, sobe; errou, desce.</p></div>
+<div><h3>Dominado só em dias diferentes</h3><p>Errar e acertar no mesmo dia conta como dia de erro. O conceito só fica dominado com acertos em dois dias, por ângulos diferentes, e volta pela escada 1, 2, 4, 7, 15, 30 e 60 dias.</p></div>
+<div><h3>Sem fonte, sem questão</h3><p>Cada item aponta a linha da nota e o dispositivo. Se a regra não está no material, a questão não é feita, e o buraco vira pendência.</p></div>
+<div><h3>A letra certa não se repete</h3><p>O gabarito é embaralhado: nunca três letras iguais seguidas, nunca a alternativa certa sempre na mais longa.</p></div>
+<div><h3>Erro repetido vira aula</h3><p>Quando o mesmo ponto falha em duas rodadas, ele sai da revisão e vai para uma aula curta: o problema é compreensão, não memória.</p></div>
+</div>
+</div>
+</section>
+
+<footer class="band foot">
+<div class="wrap">Questões ilustrativas no estilo FCC, sem lastro de prova, com gabarito conferido na lei e no material de estudo; as três questões reais (FCC 2026, SEFAZ-GO, Auditor-Fiscal da Receita Estadual) estão marcadas. Conferir a legislação vigente antes de usar como fonte.</div>
+</footer>
+
+<script>
+{
+const R=[
+{id:"r1",nome:"S1 · rodada 1",nota:"Os erros de ontem, cada um com ângulo e redação novos. Seis matérias misturadas.",q:[
+{m:"Auditoria",t:"Segundo a NBC TA 200, o risco de auditoria é o risco de o auditor",a:["expressar opinião de que as demonstrações contábeis contêm distorção relevante quando isso não é o caso.","sofrer perdas decorrentes de litígio, publicidade adversa ou outros eventos ligados ao trabalho.","expressar opinião inadequada quando as demonstrações contábeis contiverem distorção relevante.","não detectar distorção relevante, risco que pode ser eliminado com procedimentos adicionais.","não detectar distorção relevante, sendo função exclusiva do risco de detecção."],g:2,e:"Risco de auditoria é a opinião inadequada quando há distorção relevante. O inverso (apontar distorção que não existe) fica de fora, e o risco nunca vai a zero.",s:"NBC TA 200"},
+{m:"CASP",t:"No quadro da execução das despesas do Balanço Orçamentário (MCASP), a coluna Saldo da Dotação é obtida por",a:["Dotação Atualizada menos Despesas Empenhadas.","Dotação Inicial menos Despesas Empenhadas.","Dotação Atualizada menos Despesas Liquidadas.","Dotação Atualizada menos Despesas Pagas.","Despesas Empenhadas menos Despesas Pagas."],g:0,e:"Saldo da Dotação = Dotação Atualizada − Despesas Empenhadas (f − g). Liquidadas e pagas não entram.",s:"MCASP 11ª ed."},
+{m:"Penal",t:"A Súmula Vinculante 24 exige o lançamento definitivo para tipificar os crimes materiais contra a ordem tributária. Escapa dessa exigência, por ser crime formal punido com detenção de 6 meses a 2 anos e multa, a conduta de",a:["suprimir tributo omitindo informação ou prestando declaração falsa às autoridades fazendárias.","suprimir tributo fraudando a fiscalização com a inserção de elementos inexatos em livro fiscal.","suprimir tributo falsificando ou alterando nota fiscal ou outro documento relativo à operação.","negar ou deixar de fornecer, quando obrigatório, nota fiscal relativa a venda de mercadoria.","deixar de recolher, no prazo legal, tributo descontado ou cobrado na qualidade de sujeito passivo."],g:4,e:"Deixar de recolher tributo descontado ou cobrado é crime formal do art. 2º, II, com detenção de 6 meses a 2 anos. Negar nota (art. 1º, V) também é formal, mas a pena é reclusão de 2 a 5 anos.",s:"Lei 8.137/90, arts. 1º e 2º"},
+{m:"Direito Civil",t:"Ana foi judicialmente declarada ausente. É casada com Bruno, de quem está separada de fato há 3 anos, tem os pais vivos e uma filha maior, Clara. Todos são capazes e não têm impedimento. A curadoria dos bens de Ana cabe",a:["a Bruno, porque só a separação judicial afasta o cônjuge da curadoria.","aos pais de Ana.","a Clara, porque o descendente prefere aos ascendentes.","a quem o juiz escolher, de forma discricionária, entre os parentes.","a Bruno e aos pais de Ana, em conjunto."],g:1,e:"O cônjuge é o curador, salvo se separado judicialmente ou de fato há mais de 2 anos. Na falta dele, vêm os pais e só depois os descendentes; o juiz escolhe só na falta de todos.",s:"Código Civil, art. 25"},
+{m:"Legislação Tributária Estadual (RS)",t:"A empresa X tem dois estabelecimentos no RS. No período, a matriz em Porto Alegre teve saldo devedor de R$ 50 mil e a filial em Caxias do Sul teve saldo credor de R$ 30 mil. Pela regra de apuração da LC 87/96, está correto afirmar:",a:["cada estabelecimento é autônomo e não se admite compensação entre eles; a matriz recolhe R$ 50 mil.","a compensação entre estabelecimentos só é admitida em regime especial concedido pelo fisco.","a filial poderia compensar seu saldo credor também com o de um estabelecimento da empresa em Santa Catarina.","os débitos e créditos são apurados em cada estabelecimento, e os saldos se compensam entre os do mesmo sujeito passivo no Estado; resta R$ 20 mil a recolher.","a apuração é centralizada pela raiz do CNPJ, em âmbito nacional, somando todos os estabelecimentos."],g:3,e:"Apura-se em cada estabelecimento, compensando saldos credores e devedores entre os do mesmo sujeito passivo localizados no Estado: 50 − 30 = R$ 20 mil.",s:"LC 87/96, art. 25"},
+{m:"Fluência de Dados",t:"Assinale a alternativa que descreve corretamente a atuação do engenheiro de dados.",a:["Projeta, implementa e mantém pipelines de dados, processos de integração e mecanismos de armazenamento e disponibilização de informações.","Apenas consome dados já tratados para produzir relatórios, sem atuar na infraestrutura.","Trabalha só com processamento em lote, porque fluxos em tempo real ficam fora da sua função.","Leva dados de uma única fonte para um repositório local, sem integração com data warehouses ou nuvem.","Tem como atribuição principal criar modelos de aprendizado de máquina e deixa os pipelines para outras equipes."],g:0,e:"O engenheiro de dados constrói e mantém a infraestrutura: pipelines de múltiplas fontes, em lote e em tempo real, para data warehouses e nuvem.",s:"material de Fluência de Dados"}]},
+{id:"r2",nome:"S1 · rodada 2",nota:"O resto dos erros de ontem. Duas questões do caderno viraram um item só quando cobravam o mesmo capítulo.",q:[
+{m:"Tecnologia da Informação",t:"No PMBOK 7ª edição, o domínio de desempenho Abordagem de desenvolvimento e ciclo de vida trata de",a:["métricas, linhas de base e painéis para avaliar o desempenho e agir.","relação de trabalho produtiva com quem afeta ou é afetado pelo projeto.","cultura e ambiente para uma equipe de alto desempenho.","abordagem, cadência e fases do projeto.","riscos, volatilidade, complexidade e ambiguidade."],g:3,e:"Abordagem, cadência e fases. As outras alternativas são os domínios Medição, Partes interessadas, Equipe e Incerteza.",s:"PMBOK 7ª ed."},
+{m:"CASP",t:"Pelas NBC TSP de redução ao valor recuperável, quando o valor contábil de um ativo supera o valor recuperável, a perda é",a:["registrada em ajuste do patrimônio líquido, sem afetar o resultado do período.","reconhecida imediatamente no resultado, como VPD, contra conta redutora do ativo.","diferida e reconhecida ao longo da vida útil remanescente do ativo.","apenas evidenciada em notas explicativas, sem lançamento.","reconhecida como VPA, contra conta redutora do ativo."],g:1,e:"A perda vai imediatamente para o resultado (VPD), contra a perda estimada redutora do ativo. A reversão, quando houver, é que vira VPA.",s:"NBC TSP 09 e 10"},
+{m:"Direito Administrativo",t:"A empresa Y foi contratada por dispensa emergencial com base na Lei 14.133/2021 e prestou o serviço por 1 ano. A mesma emergência continua. Segundo o STF (ADI 6.890),",a:["Y pode ser recontratada diretamente, porque a vedação à recontratação foi declarada inconstitucional.","Y fica impedida de participar da licitação que vai substituir a contratação emergencial.","Y não pode ser contratada para nenhuma outra emergência, nem nova e autônoma.","a vedação ofende a livre iniciativa e, por isso, só vale para empresas públicas.","a vedação à recontratação pela mesma emergência é constitucional, mas Y pode disputar a licitação substitutiva."],g:4,e:"A vedação foi julgada constitucional e vale para a mesma emergência. A empresa pode disputar a licitação substitutiva e ser contratada numa emergência nova e autônoma.",s:"STF, ADI 6.890 (2024)"},
+{m:"Legislação Tributária Estadual",t:"Os benefícios de ICMS convalidados pela LC 160/2017 e ligados à atividade comercial teriam, a partir do 12º ano, redução de 20% ao ano. Com a regra de transição do ICMS para o IBS, essa redução escalonada",a:["deixa de ser aplicada, e os benefícios passam a ser reduzidos na mesma proporção da redução das alíquotas de 2029 a 2032.","se soma à redução das alíquotas, e as duas réguas são aplicadas cumulativamente.","continua sendo aplicada, e a redução das alíquotas fica limitada aos benefícios não convalidados.","passa a ser de 10% ao ano, em vez de 20%.","só se mantém se for aprovada por unanimidade no Confaz."],g:0,e:"Na transição, os benefícios caem na mesma proporção das alíquotas (10%, 20%, 30% e 40% de 2029 a 2032), e a redução do § 2º-A da LC 160 deixa de se aplicar.",s:"LC 160/17, art. 3º, § 2º-A; regra de transição do ICMS"},
+{m:"Contabilidade (CPC 00)",t:"Considere as afirmações sobre a Estrutura Conceitual (CPC 00 R2):\nI. Materialidade é um aspecto da relevância específico da entidade, baseado na natureza ou na magnitude dos itens.\nII. Comparabilidade é uma característica qualitativa fundamental, ao lado da relevância.\nIII. Ao entregar um terreno ao banco para quitar um empréstimo, a entidade realiza o benefício econômico do recurso, extinguindo um passivo.\nIV. Para existir ativo, é preciso que seja provável que o direito produza benefícios econômicos.\nEstá correto o que se afirma APENAS em",a:["I e II.","II e IV.","I e III.","III e IV.","I, III e IV."],g:2,e:"I e III. Materialidade mora dentro da relevância (item 2.11). Comparabilidade é de melhoria. Quitar dívida entregando o bem realiza o benefício (4.16). Ativo pede só o potencial, nem certo nem provável (4.14).",s:"CPC 00 (R2)",lv:"avançado"},
+{m:"Direito Civil",t:"Sobre os direitos da personalidade no Código Civil, é INCORRETO afirmar:",a:["são intransmissíveis e irrenunciáveis.","o pseudônimo adotado para atividades lícitas tem a mesma proteção dada ao nome.","não se pode usar nome alheio em propaganda comercial sem autorização.","o nome não pode ser usado em publicação que exponha a pessoa ao desprezo público, mesmo sem intenção difamatória.","o rol previsto no Código é taxativo e não admite outros direitos além dos enumerados."],g:4,e:"O rol dos direitos da personalidade é exemplificativo. As demais alternativas repetem os arts. 11 e 17 a 19 do Código Civil.",s:"Código Civil, arts. 11 a 21"},
+{m:"Banco de Dados",t:"Num diagrama em pé de galinha entre CLIENTE e PEDIDO, aparece “garra + círculo” junto de PEDIDO e “dois traços” junto de CLIENTE. A leitura correta é:",a:["um cliente faz zero ou vários pedidos, e cada pedido pertence a um e apenas um cliente.","um cliente faz um ou vários pedidos, e cada pedido pertence a zero ou um cliente.","cada pedido tem zero ou vários clientes, e cada cliente faz exatamente um pedido.","um cliente faz zero ou um pedido, e cada pedido tem vários clientes.","o relacionamento é N:N, obrigatório dos dois lados."],g:0,e:"O símbolo junto de uma entidade diz quantas ocorrências dela se ligam a uma da outra: lê-se do lado oposto. Garra com círculo = zero ou vários; dois traços = um e apenas um.",s:"Modelo Entidade-Relacionamento"}]},
+{id:"r3",nome:"Fila crítica · rodada 1",nota:"Ilusões de saber antigas, pontos esquecidos de peso alto e um item avançado que cruza duas matérias. Duas questões são de prova real.",q:[
+{m:"Penal",t:"Na prescrição da pretensão punitiva calculada pela pena máxima cominada, está correto:",a:["pena máxima de 12 anos prescreve em 20 anos.","pena máxima de 12 anos prescreve em 16 anos.","pena máxima de 8 anos prescreve em 8 anos.","pena máxima de 4 anos prescreve em 4 anos.","pena máxima de 2 anos prescreve em 3 anos."],g:1,e:"A faixa “superior a 8 e até 12 anos” inclui o 12: prescreve em 16. Pena de 8 prescreve em 12, de 4 em 8, e de 2 em 4.",s:"Código Penal, art. 109"},
+{m:"Tecnologia da Informação",t:"Dez pessoas querem trocar mensagens sigilosas entre si, duas a duas. O número de chaves necessárias é",a:["10 na criptografia simétrica e 45 na assimétrica.","90 na simétrica e 20 na assimétrica.","45 na simétrica e 10 na assimétrica.","45 na simétrica e 20 na assimétrica.","20 na simétrica e 45 na assimétrica."],g:3,e:"Simétrica: uma chave por par de pessoas, n(n−1)/2 = 45. Assimétrica: um par de chaves por pessoa, 2n = 20. A pegadinha põe os dois números certos em lados trocados.",s:"criptografia simétrica × assimétrica"},
+{m:"Estatística",real:"FCC 2026 · SEFAZ-GO · Auditor-Fiscal",t:"Considere os eventos A, B e C. A e B são disjuntos, P(A ∪ C) = 2/3, P(B ∪ C) = 3/4 e P(A ∪ B ∪ C) = 11/12. Então P(C) vale",a:["2/3","3/4","1/2","1/4","1/3"],g:2,e:"Com A e B disjuntos, P(A∪C) + P(B∪C) = P(A∪B∪C) + P(C). Logo P(C) = 2/3 + 3/4 − 11/12 = 6/12 = 1/2.",s:"probabilidade da união"},
+{m:"Auditoria",real:"FCC 2026 · SEFAZ-GO · Auditor-Fiscal (adaptada)",t:"A auditoria das contas de resultado busca evidência apropriada e suficiente de que receitas e despesas foram reconhecidas conforme as normas aplicáveis. É procedimento adequado nessas contas:",a:["testar a movimentação física dos estoques, como procedimento principal e suficiente para validar a Receita de Vendas.","fazer revisão analítica comparando as receitas com orçamentos, como prova exaustiva que dispensa testes de detalhes.","testar as transações eletrônicas para obter segurança absoluta de que não houve distorção nem fraude.","analisar 100% das transações com CAATs, dispensando o julgamento profissional sobre movimentos atípicos.","indagar o pessoal de vendas, marketing ou jurídico sobre termos não usuais em remessas perto do fim do período, para achar cláusulas de devolução que afetem o corte das receitas."],g:4,e:"Indagar sobre termos não usuais perto do fim do período revela devoluções que afetam o corte (competência) da receita. As outras caem por termos absolutos: “suficiente”, “exaustiva”, “segurança absoluta”, “dispensando o julgamento”.",s:"testes de corte (cut-off)"},
+{m:"CASP + Contabilidade",t:"Sobre reconhecimento e mensuração de ativos, assinale a correta.",a:["No setor público, o teste de redução ao valor recuperável compara o valor recuperável com o valor contábil já líquido da depreciação acumulada e das perdas reconhecidas antes.","No setor público, o teste compara o valor recuperável com o custo histórico bruto, sem descontar a depreciação acumulada.","Pelo CPC 00 (R2), só existe ativo quando é provável que o direito gere benefícios econômicos.","Pelo CPC 00 (R2), materialidade é uma característica qualitativa de melhoria, independente da relevância.","No setor público, depois de revertida a perda, o valor contábil pode superar o valor que se teria apurado se a perda nunca tivesse sido reconhecida."],g:0,e:"Item combinado: cada alternativa cobra um ponto. O valor contábil entra no teste líquido de depreciação e perdas (A). Ativo pede só o potencial (C). Materialidade é aspecto da relevância (D). A reversão tem teto no valor sem a perda (E).",s:"NBC TSP 09/10 e CPC 00 (R2)",lv:"avançado"}]},
+{id:"r4",nome:"Fila crítica · rodada 2",nota:"O ponto errado na rodada anterior volta por outro ângulo, junto com mais uma ilusão de saber e uma questão real.",q:[
+{m:"Tecnologia da Informação",t:"Na criptografia assimétrica,",a:["uma única chave secreta, dividida por cada par de usuários, serve para cifrar e decifrar.","cada usuário tem um par de chaves, uma pública e uma privada, e um grupo de n usuários precisa de 2n chaves.","um grupo de n usuários precisa de n(n−1)/2 chaves.","o principal problema é distribuir as chaves, porque a chave pública exige um canal seguro.","a cifragem é mais rápida que na simétrica e as chaves são menores."],g:1,e:"Pergunte de quem é a chave. Do casal: simétrica, n(n−1)/2. De cada pessoa, em par pública/privada: assimétrica, 2n. A simétrica é a rápida; a assimétrica resolve a distribuição.",s:"criptografia simétrica × assimétrica"},
+{m:"Reforma Tributária",t:"Pela LC 214/2025, o pedido de ressarcimento do saldo credor de IBS e CBS deve ser apreciado em até",a:["30 dias, em todos os casos.","60 dias para contribuintes em programas de conformidade e 180 dias para os demais.","180 dias para contribuintes em programas de conformidade e 30 dias para os demais.","15 dias; sem manifestação nesse prazo, o crédito é ressarcido automaticamente.","30 dias para contribuintes em programas de conformidade que atendam ao art. 40; 60 dias para os demais pedidos que atendam ao art. 40; e 180 dias nos demais casos."],g:4,e:"30, 60 e 180 dias. Os 15 dias são outro prazo: o do ressarcimento depois que o prazo de apreciação passa sem manifestação.",s:"LC 214/2025, art. 39"},
+{m:"LTE (RS) + Direito Tributário",t:"Sobre as multas por infração ligadas à guia informativa do ICMS no RS, assinale a correta.",a:["A multa por omissão em guia informativa é tributo, por ser prestação pecuniária compulsória instituída em lei.","Deixar de entregar no prazo a guia informativa não anual gera multa de 30 UPF-RS por guia, para qualquer contribuinte.","A multa de 30 UPF-RS por qualquer outra omissão ou incorreção em guia informativa não se aplica quando, na mesma guia, ocorre a infração de diferença de imposto ou de valor adicionado informados a menor.","A natureza jurídica específica do tributo é determinada pela destinação legal do produto da arrecadação.","A multa por omissão em guia informativa anual é de 5% da diferença a menor, sem valor mínimo."],g:2,e:"A multa genérica não se acumula com a específica na mesma guia. Multa não é tributo: tributo não constitui sanção de ato ilícito (art. 3º do CTN). A obrigação acessória descumprida vira principal só quanto à penalidade (art. 113, § 3º), sem virar tributo.",s:"Lei 6.537/73 (RS), art. 11, IV; CTN, arts. 3º, 4º e 113",lv:"avançado"},
+{m:"Direito Financeiro",t:"Pela Constituição, a lei que instituir o plano plurianual vai estabelecer",a:["de forma centralizada, as metas e prioridades da administração para o exercício seguinte, orientando a elaboração da lei orçamentária anual.","a estimativa da receita e a fixação da despesa do exercício financeiro.","as diretrizes, objetivos e metas para todas as despesas correntes da administração.","de forma regionalizada, as diretrizes, objetivos e metas para as despesas de capital e outras delas decorrentes e para as relativas aos programas de duração continuada.","os planos e programas setoriais e regionais, que não precisam estar em consonância com o PPA."],g:3,e:"O PPA é regionalizado e trata de despesas de capital, das decorrentes delas e dos programas de duração continuada. A alternativa A descreve a LDO; a B, a LOA.",s:"CF/88, art. 165, § 1º"},
+{m:"Direito Tributário",real:"FCC 2026 · SEFAZ-GO · Auditor-Fiscal (adaptada)",t:"Um Estado instituiu por lei ordinária o “ICMS-Circulação Única”. O fato gerador é a propriedade, em 1º de janeiro de cada exercício, de relógios de pulso de luxo importados, de marcas e modelos que constam em relação oficial. Pela Constituição e pelo CTN,",a:["o Estado não poderia criar esse imposto: o nome não define a natureza do tributo, e o fato gerador revela um imposto sobre a propriedade de relógios, fora da competência estadual.","o Estado poderia criar o imposto até sair lei complementar federal sobre o tema, porque ele é um desdobramento do ICMS.","o Estado poderia criar o imposto com esses contornos, desde que por lei complementar e não por lei ordinária.","o imposto seria válido, por manter paralelismo com os veículos, que sofrem ICMS na saída e IPVA anual.","o imposto seria válido por lei ordinária, porque incidir uma vez por exercício afasta a cumulatividade."],g:0,e:"A natureza do tributo é dada pelo fato gerador; nome e destinação são irrelevantes (art. 4º do CTN). Propriedade de relógio não está entre os impostos estaduais.",s:"CTN, art. 4º"}]}
+];
+const L="ABCDE";
+const st={};
+R.forEach(r=>{st[r.id]={sel:r.q.map(()=>-1),cf:r.q.map(()=>""),done:false}});
+let cur=R[0].id;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const tabs=document.getElementById("tabs"),qs=document.getElementById("qs"),go=document.getElementById("go"),sum=document.getElementById("sum"),rnote=document.getElementById("rnote"),hint=document.getElementById("hint");
+function drawTabs(){tabs.innerHTML=R.map(r=>`<button role="tab" id="t-${r.id}" aria-selected="${r.id===cur}" data-r="${r.id}">${esc(r.nome)}${st[r.id].done?" ✓":""}</button>`).join("")}
+function draw(){
+const r=R.find(x=>x.id===cur),s=st[cur];
+rnote.textContent=r.nota;
+qs.className=s.done?"done-r":"";
+qs.innerHTML=r.q.map((q,i)=>{
+const ok=s.sel[i]===q.g;
+const alts=q.a.map((a,j)=>{let c="alt";if(s.done&&j===q.g)c+=" gab";else if(s.done&&j===s.sel[i])c+=" bad";return `<button type="button" class="${c}" id="q-${cur}-${i}-${j}" data-i="${i}" data-j="${j}" aria-pressed="${s.sel[i]===j}" ${s.done?"disabled":""}><span class="bub">${L[j]}</span><span>${esc(a)}</span></button>`}).join("");
+const cf=["!","?"].map(k=>`<button type="button" data-i="${i}" data-c="${k}" aria-pressed="${s.cf[i]===k}" ${s.done?"disabled":""}>${k==="!"?"! certeza":"? chute"}</button>`).join("");
+let v="";
+if(s.done){const c=s.cf[i];if(s.sel[i]<0)v="Sem resposta.";else if(!ok&&c==="!")v="Ilusão de saber: certeza e errou. É o erro mais caro e volta primeiro.";else if(ok&&c==="?")v="Acerto frágil: chute certo. Volta em outro ângulo.";else v=ok?"Acertou.":`Errou: ${L[s.sel[i]]} → ${L[q.g]}.`}
+const fb=s.done?`<div class="fb${ok?"":" bad"}"><p class="verdict">Gabarito ${L[q.g]}. ${esc(v)}</p><p>${esc(q.e)}</p><p class="tag">Fonte: ${esc(q.s)}</p></div>`:"";
+return `<article class="q${s.done?" done":""}"><div class="qh"><span class="qn">${i+1}.</span><span class="tag">${esc(q.m)} · ${q.lv||(q.real?"prova real":"estilo FCC")}</span>${q.real?`<span class="real">${esc(q.real)}</span>`:""}</div><p class="txt">${esc(q.t)}</p>${alts}<div class="cf"><span>Confiança:</span>${cf}</div>${fb}</article>`}).join("");
+go.disabled=s.done;go.textContent=s.done?"Rodada corrigida":"Corrigir a rodada";
+hint.textContent=s.done?"Escolha outra rodada acima.":"Marque as alternativas; a confiança é opcional.";
+drawSum();drawTabs();
+}
+function drawSum(){
+const r=R.find(x=>x.id===cur),s=st[cur];
+if(!s.done){sum.style.display="none";return}
+sum.style.display="block";
+let n=0,il=0,fr=0;
+const rows=r.q.map((q,i)=>{const ok=s.sel[i]===q.g;if(ok)n++;if(!ok&&s.cf[i]==="!")il++;if(ok&&s.cf[i]==="?")fr++;return `<tr><td>${i+1}</td><td>${s.sel[i]<0?"—":L[s.sel[i]]}</td><td>${s.cf[i]||"—"}</td><td>${L[q.g]}</td><td>${s.sel[i]<0?"sem resposta":ok?(s.cf[i]==="?"?"certa (frágil)":"certa"):"errada"}</td></tr>`}).join("");
+sum.innerHTML=`<h2 style="font-size:26px">${n} de ${r.q.length}</h2><div class="scroll"><table><thead><tr><th>Item</th><th>Você marcou</th><th>Confiança</th><th>Gabarito</th><th>Resultado</th></tr></thead><tbody>${rows}</tbody></table></div><p style="margin:12px 0 0">${il} ilusão(ões) de saber e ${fr} acerto(s) frágil(eis). No método, o que errou volta na próxima rodada em outro ângulo; erro repetido no mesmo ponto vai para uma aula curta.</p>`;
+}
+tabs.addEventListener("click",e=>{const b=e.target.closest("button[data-r]");if(!b)return;cur=b.dataset.r;draw();});
+qs.addEventListener("click",e=>{const s=st[cur];if(s.done)return;const a=e.target.closest(".alt");if(a){s.sel[+a.dataset.i]=+a.dataset.j;draw();document.getElementById(a.id)?.focus();return}const c=e.target.closest("button[data-c]");if(c){const i=+c.dataset.i;s.cf[i]=s.cf[i]===c.dataset.c?"":c.dataset.c;draw();}});
+go.addEventListener("click",()=>{st[cur].done=true;draw();sum.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"nearest"});});
+draw();
+}
+</script>
+</body>
+</html>

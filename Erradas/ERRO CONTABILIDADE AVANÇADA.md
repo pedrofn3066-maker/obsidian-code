@@ -32,6 +32,43 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 02/12
+
+> [!calendar]- 📅 02/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 02/12 05:11 · Contabilidade Avançada · Treino de CPC 00 (R2) pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — materialidade é aspecto da relevância; ativo basta o potencial
+> > Considere as afirmações sobre a Estrutura Conceitual (CPC 00 R2):
+> > I. Materialidade é um aspecto da relevância específico da entidade, baseado na natureza ou na magnitude dos itens.
+> > II. Comparabilidade é uma característica qualitativa fundamental, ao lado da relevância.
+> > III. Ao entregar um terreno ao banco para quitar um empréstimo, a entidade realiza o benefício econômico do recurso, extinguindo um passivo.
+> > IV. Para existir ativo, é preciso que seja provável que o direito produza benefícios econômicos.
+> > Está correto o que se afirma APENAS em
+> >
+> > (A) I e II.
+> > (B) II e IV.
+> > (C) <mark style="background:#affad1">I e III.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">III e IV.</mark>
+> > (E) I, III e IV.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > ==Materialidade== não é característica à parte: é um <span class="g-cond">aspecto da relevância</span> específico da entidade (natureza ou magnitude). Por isso o I é correto, e é o mesmo ponto da Q10 do TEC de ontem. O IV erra porque o ativo é o direito com ==potencial== de gerar benefícios: <span class="g-cond">não precisa ser certo nem provável</span>. O II troca uma característica de melhoria (comparabilidade) por fundamental. O III é correto: liquidar passivo entregando o recurso realiza o benefício econômico.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Afirmação | Situação | Por quê |
+> > > | --- | --- | --- |
+> > > | I | correta | materialidade = aspecto da relevância (2.11) |
+> > > | II | errada | comparabilidade é de melhoria |
+> > > | III | correta | extinguir passivo realiza o benefício (4.16) |
+> > > | IV | errada | basta o potencial, não exige provável (4.14) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC apresenta a materialidade como se fosse característica autônoma e põe 'provável' na definição de ativo, que no R2 só exige potencial. Reincidência: a materialidade é o mesmo ponto da Q10 do TEC de 01/12.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#1. Características Fundamentais]]
+> > > **Fonte:** MATERIAS/P2 - Contabilidade Avançada e de Custos.md:298, 368, 282, 524 (CPC 00 R2, itens 2.11, 4.14, 4.16)
+
 ### 29/11
 
 > [!calendar]- 📅 29/11/2026 (4 dúvidas · clique para expandir)

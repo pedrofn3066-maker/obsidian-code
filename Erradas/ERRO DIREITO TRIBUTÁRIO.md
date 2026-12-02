@@ -66,6 +66,77 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 02/12
+
+> [!calendar]- 📅 02/12/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 02/12 15:19 · Direito Tributário · Treino de sigilo bancário (LC 105/2001) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — quebra em qualquer fase; cadastro só a proteção ao crédito
+> > Julgue as afirmações sobre a LC 105/2001:
+> > I. Empresas de factoring obedecem às normas aplicáveis às instituições financeiras.
+> > II. Não viola o sigilo passar informações de patrimônio de pessoas físicas a grandes conglomerados varejistas de reputação ilibada.
+> > III. A quebra pode ser decretada para apurar qualquer ilícito, em qualquer fase do inquérito ou do processo judicial.
+> > IV. O sigilo não pode ser oposto ao Banco Central no desempenho de sua fiscalização.
+> > Está correto o que se afirma em
+> >
+> > (A) I, II e III, apenas.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">I, II e IV, apenas.</mark>
+> > (C) II, III e IV, apenas.
+> > (D) I, II, III e IV.
+> > (E) <mark style="background:#affad1">I, III e IV, apenas.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Você errou duas afirmações. A **II é falsa**: o § 3º só tira da violação o cadastro de ==emitentes de cheques sem fundos e devedores inadimplentes== passado a <span class="g-comp">entidades de proteção ao crédito</span>; patrimônio de pessoas físicas a varejistas é invenção da banca. A **III é verdadeira**: a quebra pode ser decretada para apurar <span class="g-cond">qualquer ilícito</span>, <span class="g-cond">em qualquer fase do inquérito ou do processo judicial</span> (art. 1º, § 4º). I (factoring, § 2º) e IV (BACEN, art. 2º, § 1º) estão certas.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Afirmação | Situação | Dispositivo |
+> > > | --- | --- | --- |
+> > > | I factoring | certa | art. 1º, § 2º |
+> > > | II varejistas | errada: só proteção ao crédito | art. 1º, § 3º, II |
+> > > | III qualquer ilícito, qualquer fase | certa | art. 1º, § 4º |
+> > > | IV BACEN | certa | art. 2º, § 1º |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC acrescenta um destinatário que soa plausível (grandes varejistas) à lista do § 3º; e apresenta a amplitude real do § 4º ('qualquer ilícito, qualquer fase') para parecer exagero.
+> >
+> > > [!quote]- 📜 Texto literal — LC 105/2001, art. 1º, § 4º
+> > > A quebra de sigilo poderá ser decretada, quando necessária para apuração de ocorrência de qualquer ilícito, em qualquer fase do inquérito ou do processo judicial (...)
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]]
+> > > **Fonte:** MATERIAS/P2 - Direito Tributário.md:2951 (art. 1º, § 3º, II), 2978 (art. 1º, § 4º), 3013 (art. 2º, § 1º) · LC 105/2001, Planalto
+>
+> > [!question]- 02/12 15:19 · Direito Tributário · Treino de sigilo bancário (LC 105/2001) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — cartão de crédito é instituição financeira; factoring só por equiparação
+> > Para os efeitos da LC 105/2001, as administradoras de cartão de crédito
+> >
+> > (A) não são instituições financeiras, e o sigilo não as alcança.
+> > (B) só se sujeitam ao sigilo se forem companhias abertas.
+> > (C) <mark style="background:#affad1">são consideradas instituições financeiras.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">obedecem às regras da LC 105 só por equiparação, como o factoring.</mark>
+> > (E) são instituições financeiras só se o Conselho Monetário Nacional assim decidir em cada caso.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > As ==administradoras de cartões de crédito== estão no **rol** do art. 1º, § 1º (inciso VI): <span class="g-cond">são consideradas instituições financeiras</span>. Quem entra só por equiparação é o ==factoring== (§ 2º: não é instituição financeira, mas obedece às normas delas). A D trocou os dois. A E descreve o inciso XIII, a vala comum das 'outras sociedades' que o CMN definir.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Quem | Situação na LC 105 | Dispositivo |
+> > > | --- | --- | --- |
+> > > | Administradora de cartão | é instituição financeira | art. 1º, § 1º, VI |
+> > > | Factoring | não é, mas obedece às normas | art. 1º, § 2º |
+> > > | Outras sociedades | se o CMN assim considerar | art. 1º, § 1º, XIII |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC troca o cartão de crédito (rol do § 1º) pelo factoring (equiparação do § 2º).
+> >
+> > > [!tip] 💡 Macete
+> > > Cartão está na lista; factoring está no anexo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]]
+> > > **Fonte:** MATERIAS/P2 - Direito Tributário.md:2923 (art. 1º, § 1º, VI) e § 2º logo abaixo · LC 105/2001, Planalto
+
 ### 29/11
 
 > [!calendar]- 📅 29/11/2026 (1 dúvida · clique para expandir)

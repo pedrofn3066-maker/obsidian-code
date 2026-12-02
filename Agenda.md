@@ -1,6 +1,6 @@
 ---
 tipo: agenda
-atualizado: 2026-11-30
+atualizado: 2026-12-02
 ---
 
 # Agenda
@@ -640,3 +640,15 @@ dv.table(["Matéria", "Última", "Comece por"], linhas);
 
 > [!info]- Desempenho (30/11, /slot S4 P5 — parcial 1–10)
 > **6 de 10 (60%)** no lote P5: Direito Constitucional 4/6 (Súmula 430 recuperada sem chute, súmula vinculante 2/3 certa, SV 10, retomada art. 102 e extradição no chute certo; errou Tema 624 `106735526:Q24` e Precatórios art. 100) e Contratos Administrativos 2/4 (acertou garantias `107462548:Q19` e matriz de riscos; errou formalização art. 95 e duração contínua art. 106 `107462548:Q21`). **Calibração:** 0 ilusões de saber; 3 chutes certos (SV 10, retomada art. 102 da Lei 14.133, extradição) e todos os 4 erros vieram no chute (`?`). Antes (29/11 S4): 50/61 linhas.
+
+## Direito Tributário (Sigilo bancário: LC 105/2001)
+
+**Treinado:** [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]] · **Log:** [[Questoes/Aula/2026-12-02]] · **Caderno:** [[ERRO DIREITO TRIBUTÁRIO#02/12]]
+
+> [!todo] Próxima sessão
+> **02/12 (/aula depois do /slot S3):** voltam em **03/12** as duas listas do art. 1º erradas na bateria P1 e acertadas na aula: **cartão de crédito está no rol (§ 1º, VI), factoring só obedece às normas (§ 2º)**; e o cadastro de cheques sem fundos e inadimplentes vai **só à proteção ao crédito** (§ 3º, II). Volta hoje ainda o sigilo do resultado dos exames do Fisco e a exclusão das operações do poder público do informe (art. 5º, § 3º). **Ainda sem item:** art. 3º (Judiciário; comissão de inquérito de servidor depende de autorização judicial), art. 4º (Legislativo e CPI, aprovação do Plenário), art. 9º (BACEN e CVM comunicam o MP em até 15 dias) e art. 10 (quebra fora das hipóteses: reclusão de 1 a 4 anos). Próximo lote no intermediário com esses artigos.
+
+> [!info]- Desempenho (02/12, /slot S3 P1 + /aula lote 1)
+> **Sigilo na bateria P1:** 3 de 5. Errou as duas questões de lista: factoring × cartão de crédito (`108013466:Q24`) e o § 3º com "varejistas" e o § 4º amplo (SEFAZ-MT 2026 Q45, chute). Acertou o exame pelo Fisco (art. 6º) e os dois pontos do informe (art. 5º, §§ 2º e 4º).
+> **/aula lote 1:** **3 de 3**, duas certezas certas: rol × equiparação, proteção ao crédito e Banco Central com quebra em qualquer fase.
+> **Padrão:** o erro é de **quem está em cada lista** do art. 1º, não do acesso pelo Fisco; frase ampla do § 4º é texto da lei, não pegadinha.

@@ -8,6 +8,40 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 02/12
+
+> [!question]- 02/12/2026 · P2 - Tecnologia da Informação · chaves: simétrica n(n−1)/2, assimétrica 2n (análise enxuta do lote R3 da /revisao)
+> **Explicação do Tutor:**
+> ==Simétrica==: uma chave por par de pessoas, n(n−1)/2; é ela que explode com muitos usuários.
+> ==Assimétrica==: um par de chaves por pessoa, 2n.
+> Para n = 10: 45 contra 20.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Simétrica | Assimétrica |
+> > | --- | --- | --- |
+> > | Chave pertence a | cada par de pessoas | cada pessoa (par pública + privada) |
+> > | Fórmula | n(n−1)/2 | 2n |
+> > | n = 10 | 45 | 20 |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] — MATERIAS/P2 - Tecnologia da Informação.md:454 (tabela simétrica × assimétrica)
+
+> [!question]- 02/12/2026 · P2 - Tecnologia da Informação · assimétrica: par de chaves por pessoa, 2n (análise enxuta do lote R4 da /revisao)
+> **Explicação do Tutor:**
+> Pergunte: a chave é de quem? Do ==par de pessoas== → simétrica, n(n−1)/2. De ==cada pessoa==, em par pública/privada → assimétrica, 2n.
+> A simétrica é rápida, mas a distribuição da chave é o problema; a assimétrica é lenta e resolve a distribuição.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Simétrica | Assimétrica |
+> > | --- | --- | --- |
+> > | Chaves | uma só, para cifrar e decifrar | par pública + privada |
+> > | Dona da chave | cada par de pessoas | cada pessoa |
+> > | Grupo de n | n(n−1)/2 | 2n |
+> > | Velocidade | mais rápida | mais lenta, chaves maiores |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] — MATERIAS/P2 - Tecnologia da Informação.md:451-454 (tabela simétrica × assimétrica)
+
 ### 01/12
 
 > [!question]- 01/12/2026 · P2 - Tecnologia da Informação · domínio abordagem de desenvolvimento e ciclo de vida (análise enxuta do lote R1 da /revisao S1)

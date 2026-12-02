@@ -8,6 +8,25 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 02/12
+
+> [!question]- 02/12/2026 · P2 - Contabilidade Avançada e de Custos · materialidade é aspecto da relevância; ativo basta o potencial (análise enxuta do lote R2 da /revisao S1)
+> **Explicação do Tutor:**
+> No CPC 00 (R2), ==materialidade== mora dentro da ==relevância==: é o aspecto dela específico de cada entidade.
+> Ativo é o direito com ==potencial== de benefícios; 'provável' é palavra do CPC antigo e das regras de reconhecimento, não da definição.
+> Entregar um bem para quitar uma dívida é uma das formas de o recurso gerar benefício.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Afirmação | Situação | Por quê |
+> > | --- | --- | --- |
+> > | I | correta | materialidade = aspecto da relevância (2.11) |
+> > | II | errada | comparabilidade é de melhoria |
+> > | III | correta | extinguir passivo realiza o benefício (4.16) |
+> > | IV | errada | basta o potencial, não exige provável (4.14) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#1. Características Fundamentais]] — MATERIAS/P2 - Contabilidade Avançada e de Custos.md:298, 368, 282, 524 (CPC 00 R2, itens 2.11, 4.14, 4.16)
+
 ### 29/11
 
 > [!question]- 29/11/2026 · P2 - Contabilidade Avançada e de Custos · 1º separar custos de despesas, depois diretos, depois indiretos (análise enxuta do lote R4 da /revisao)

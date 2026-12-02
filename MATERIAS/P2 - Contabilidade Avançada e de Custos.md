@@ -295,7 +295,7 @@ As características qualitativas dividem-se em dois grupos hierárquicos:
    - Para ser relevante, basta possuir **valor preditivo**, **valor confirmatório** ou ambos `(item 2.7)`:
      - *Valor Preditivo:* serve de subsídio para prognósticos dos usuários (não precisa ser uma previsão em si) `(item 2.8)`.
      - *Valor Confirmatório:* fornece feedback que confirma ou altera avaliações anteriores `(item 2.9)`.
-   - **Materialidade (item 2.11):** é um **aspecto da relevância específico da entidade**, baseado na natureza ou magnitude (ou ambas) dos itens. Uma informação é material se sua omissão, distorção ou obscuridade puder influenciar razoavelmente as decisões dos usuários primários. ⚠️ Não existe limite percentual ou quantitativo uniforme fixado em norma.
+   - **Materialidade (item 2.11):** é um **<mark style="background:rgba(255,0,0,0.25)">aspecto da relevância específico da entidade</mark>**, baseado na natureza ou magnitude (ou ambas) dos itens. Uma informação é material se sua omissão, distorção ou obscuridade puder influenciar razoavelmente as decisões dos usuários primários. ⚠️ Não existe limite percentual ou quantitativo uniforme fixado em norma.
 
 2. **Representação Fidedigna (itens 2.12 a 2.22):**
    - Representa a **essência econômica** dos fenômenos econômicos em palavras e números. Quando houver conflito, a **essência econômica prevalece sobre a forma legal** `(item 2.12, p. 23)`.
@@ -365,7 +365,7 @@ Os elementos dividem-se em patrimoniais (Balanço Patrimonial) e de desempenho (
 1. **Ativo (item 4.3):**
    > *Recurso econômico presente controlado pela entidade como resultado de eventos passados.*
    - **Recurso Econômico (item 4.4):** *um direito que tem o potencial de produzir benefícios econômicos.*
-   - **Potencial de gerar benefícios (item 4.14):** **não precisa ser certo nem provável** que o direito produzirá benefícios econômicos futuros; basta que o direito exista e que, em ao menos uma circunstância, tenha o potencial de gerar retornos além dos disponíveis para terceiros `(p. 55)`.
+   - **Potencial de gerar benefícios (item 4.14):** **<mark style="background:rgba(255,0,0,0.25)">não precisa ser certo nem provável</mark>** que o direito produzirá benefícios econômicos futuros; basta que o direito exista e que, em ao menos uma circunstância, tenha o potencial de gerar retornos além dos disponíveis para terceiros `(p. 55)`.
    - **Controle (item 4.19):** capacidade presente de direcionar o uso do recurso e obter seus benefícios, além da capacidade de **impedir outras partes** de fazê-lo.
    - **Independência de Forma e Propriedade:**
      - A substância física não é essencial (intangíveis são ativos).
