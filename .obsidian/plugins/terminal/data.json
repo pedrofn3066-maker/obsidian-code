@@ -9,6 +9,7 @@
   "hideStatusBar": "focused",
   "showTerminalTabPrefix": true,
   "tabStatus": "animated",
+  "showProgramIcon": true,
   "interceptKeysWhenFocused": true,
   "interceptLogging": true,
   "keymappings": [

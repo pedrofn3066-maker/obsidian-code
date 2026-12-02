@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 01/12
+
+> [!question]- 01/12/2026 · P1 - Penal · art. 2º, II: deixar de recolher tributo descontado ou cobrado (análise enxuta do lote R2 da /revisao)
+> **Explicação do Tutor:**
+> Na prova: o ICMS destacado e cobrado do consumidor é tributo descontado/cobrado — não recolher é o art. 2º, II. Não exigir lançamento e não confundir com o art. 1º, V (negar nota).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Penal#Crimes dos particulares (arts. 1º e 2º da Lei 8.137 de 1990)]] — `MATERIAS/P1 - Penal.md:2522-2523` · adaptado de FCC 2026 · ISS Manaus · Q50
+
 ### 30/11
 
 > [!question]- 30/11/2026 · P1 - Penal · art. 2º, II é crime formal e independe da SV 24 (análise enxuta do lote R1 da /revisao S1)

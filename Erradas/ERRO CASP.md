@@ -39,7 +39,7 @@ tags:
 
 ### 01/12
 
-> [!calendar]- 📅 01/12/2026 (1 dúvida · clique para expandir)
+> [!calendar]- 📅 01/12/2026 (2 dúvidas · clique para expandir)
 > > [!question]- 01/12 05:17 · CASP · Treino de Balanço Orçamentário pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — saldo da dotação
 > > No Balanço Orçamentário de um ente, a dotação inicial de determinado programa era de R$ 800.000; no exercício, foram abertos créditos adicionais de R$ 200.000 e anulados R$ 50.000; as despesas empenhadas somaram R$ 700.000. O saldo da dotação do programa é de
 > >
@@ -63,6 +63,27 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - CASP#- Balanço Orçamentário]]
 > > > **Fonte:** `MATERIAS/P2 - CASP.md:2410`, `:2419` e `:2423` · MCASP 11ª ed., PDF pp. 559-560, 562
+>
+> > [!question]- 01/12 06:04 · CASP · Treino de redução ao valor recuperável pela /revisao (estilo FCC, item ilustrativo, sem lastro de prova) — perda por impairment vai ao resultado, não ao PL
+> > No teste de redução ao valor recuperável das NBC TSP, é correto afirmar:
+> >
+> > (A) Compara-se o custo de aquisição do ativo com o valor recuperável, sem considerar a depreciação acumulada.
+> > (B) <mark style="background:#affad1">Compara-se o valor contábil, já líquido da depreciação e das perdas registradas antes, com o valor recuperável, que é o maior entre o valor justo líquido de despesas de venda e o valor em uso.</mark>
+> > (C) O valor recuperável é o menor entre o valor justo líquido de despesas de venda e o valor em uso.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">A perda é reconhecida no patrimônio líquido, como ajuste de avaliação patrimonial.</mark>
+> > (E) Depois de reconhecida a perda, a depreciação futura continua sendo calculada sobre o valor original do ativo.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A perda por desvalorização é uma ==variação patrimonial diminutiva==: entra <span class="g-cond">imediatamente no resultado</span>, a débito de VPD e a crédito da conta redutora do ativo. Não passa pelo PL como ajuste de avaliação patrimonial (isso é da reavaliação/valor justo em outros contextos). A B está certa: compara-se o valor contábil líquido (custo − depreciação − perdas acumuladas) com o recuperável, o MAIOR entre valor justo líquido e valor em uso.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar o destino da perda (resultado → PL). Reincidente no heading: o conceito já tinha sido treinado em lotes anteriores.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#Mecânica do teste — igual nas duas normas]]
+> > > **Fonte:** MATERIAS/P2 - CASP.md:899 (reconhecimento no resultado) e :784 (valor contábil líquido)
 
 ### 30/11
 

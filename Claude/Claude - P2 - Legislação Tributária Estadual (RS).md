@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 01/12
+
+> [!question]- 01/12/2026 · P2 - Legislação Tributária Estadual (RS) · redução de 20%/ano do §2º-A é afastada pela transição do IBS (não cumula); UF pode reduzir benefício sem aumentá-lo (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Os benefícios convalidados pela LC 160/17 entram na régua da Reforma Tributária (==10/20/30/40%== de 2029 a 2032), que ==afasta== (não cumula) a redução de 20% ao ano do § 2º-A. Além disso, a UF ==pode revogar ou reduzir== o benefício antes do termo final, só não pode deixar em valor superior ao anterior.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#Lei Complementar nº 160/17]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5133-5143 e 5799-5803 (LC 160/17, art. 3º, §§ 2º-A, 4º e 5º; LC 87/96, art. 31-A, § 7º)
+
+> [!question]- 01/12/2026 · P2 - Legislação Tributária Estadual (RS) · apuração por estabelecimento, compensando saldos credores e devedores entre estabelecimentos do mesmo sujeito passivo no Estado (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> Na apuração do ICMS (art. 25, caput, da LC 87/96), cada estabelecimento apura seus próprios débitos e créditos, mas os ==saldos credores e devedores se compensam== entre os estabelecimentos do ==mesmo sujeito passivo localizados no Estado==.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#Apuração, período, compensação e prazos de recolhimento]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5753-5766 (LC 87/96, arts. 24, 25, caput, e 26, I–II)
+
 ### 30/11
 
 > [!question]- 30/11/2026 · P2 - Legislação Tributária Estadual (RS) · Assembleia aprecia convênios em 30 dias salvo outro prazo legal, sem sanção (análise enxuta do lote P1 da /slot S2)

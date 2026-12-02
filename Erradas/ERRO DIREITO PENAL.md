@@ -24,6 +24,33 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 01/12
+
+> [!calendar]- 📅 01/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 01/12 05:37 · Penal · Treino de crimes contra a ordem tributária pela /revisao (estilo FCC, item ilustrativo, sem lastro de prova) — art. 2º, II: deixar de recolher tributo descontado ou cobrado
+> > Uma empresa retém dos clientes, nas notas fiscais, o ICMS destacado e, ao longo de vários meses, deixa de recolher os valores aos cofres públicos, usando-os para financiar suas atividades. Não há procedimento administrativo concluído. Segundo a Lei nº 8.137/1990, essa conduta
+> >
+> > (A) configura o crime do art. 1º, I — material, de reclusão de 2 a 5 anos, que depende do lançamento definitivo do tributo (SV 24).
+> > (B) <mark style="background:#affad1">configura o crime do art. 2º, II — formal, de detenção de 6 meses a 2 anos, que independe do lançamento definitivo.</mark>
+> > (C) é mero inadimplemento tributário, pois o ICMS destacado é tributo próprio do contribuinte, não descontado do consumidor.
+> > (D) só se tipifica depois da decisão administrativa definitiva, pois todos os crimes contra a ordem tributária são materiais.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">configura o crime do art. 1º, V, pois deixar de recolher equivale a negar nota fiscal obrigatória.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Deixar de recolher, no prazo legal, tributo ==descontado ou cobrado== do consumidor é o delito do ==art. 2º, II==, punido com detenção de 6 meses a 2 anos e multa. Todos os incisos do art. 2º são ==crimes formais==: consomem-se com a conduta e **independem** do lançamento definitivo (a SV 24 só alcança o art. 1º, I a IV, materiais). A **(E)** troca o tipo: o art. 1º, V é negar ou deixar de fornecer nota fiscal, não deixar de recolher.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência (errou em 30/11). Confundir art. 1º, I (material, reclusão de 2 a 5 anos, exige lançamento) com art. 2º, II (formal, detenção de 6 meses a 2 anos).
+> >
+> > > [!tip] 💡 Macete
+> > > Art. 1º = reclusão (2 a 5) e, salvo o V, material. Art. 2º = detenção (6 m a 2 anos), todo formal.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Penal#Crimes dos particulares (arts. 1º e 2º da Lei 8.137 de 1990)]]
+> > > **Fonte:** `MATERIAS/P1 - Penal.md:2522-2523` · adaptado de FCC 2026 · ISS Manaus · Q50
+
 ### 30/11
 
 > [!calendar]- 📅 30/11/2026 (1 dúvida · clique para expandir)

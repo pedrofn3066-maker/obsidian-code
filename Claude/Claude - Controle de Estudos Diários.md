@@ -27,6 +27,22 @@ tags:
 > * **Matéria:** [[Claude - P2 - CASP|P2 - CASP]]
 >   * **Assunto:** saldo da dotação (lote R1 da /revisao S1).
 >   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta).
+>   * **Assunto:** perda por impairment vai ao resultado, não ao PL (lote R4 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Penal|P1 - Penal]]
+>   * **Assunto:** art. 2º, II: deixar de recolher tributo descontado ou cobrado (lote R2 da /revisao).
+>   * **Ação:** Salvo em Claude - P1 - Penal (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]
+>   * **Assunto:** ADI 6.890: vedação de recontratação é constitucional, mas a empresa disputa a licitação (lote R4 da /revisao).
+>   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** redução de 20%/ano do §2º-A é afastada pela transição do IBS (não cumula); UF pode reduzir benefício sem aumentá-lo (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** apuração por estabelecimento, compensando saldos credores e devedores entre estabelecimentos do mesmo sujeito passivo no Estado (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Fluência de Dados CD|P2 - Fluência de Dados CD]]
+>   * **Assunto:** engenheiro faz a infraestrutura; modelos preditivos são do cientista (lote P3 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Fluência de Dados CD (análise enxuta, com quadro).
 
 ### Novembro 2026
 

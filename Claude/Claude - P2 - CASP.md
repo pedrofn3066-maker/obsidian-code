@@ -17,6 +17,13 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - CASP#- Balanço Orçamentário]] — `MATERIAS/P2 - CASP.md:2410`, `:2419` e `:2423` · MCASP 11ª ed., PDF pp. 559-560, 562
 
+> [!question]- 01/12/2026 · P2 - CASP · perda por impairment vai ao resultado, não ao PL (análise enxuta do lote R4 da /revisao)
+> **Explicação do Tutor:**
+> Impairment no setor público: valor contábil líquido > valor recuperável (o ==maior== entre valor justo líquido e valor em uso) → perda ==no resultado== (D VPD / C perda estimada, redutora). Nunca no PL. Depois, a depreciação é recalculada sobre o valor contábil revisado.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#Mecânica do teste — igual nas duas normas]] — MATERIAS/P2 - CASP.md:899 (reconhecimento no resultado) e :784 (valor contábil líquido)
+
 ### 30/11
 
 > [!question]- 30/11/2026 · P2 - CASP · saldo da dotação = dotação atualizada menos empenhadas; refinanciamento separado na LOA (análise enxuta do lote R3 da /revisao)

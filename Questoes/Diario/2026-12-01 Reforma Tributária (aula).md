@@ -5,9 +5,10 @@ materia: "Reforma Tributária"
 bloco: "Direito Tributário"
 assuntos:
   - "ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)"
+  - "Art. 156-A, § 5º: reservas de lei complementar"
 slot:
-total: 1
-acertos: 1
+total: 2
+acertos: 2
 tempo_min:
 erro_tipo:
 banca: FCC

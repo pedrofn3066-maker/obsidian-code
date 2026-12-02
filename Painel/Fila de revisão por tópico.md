@@ -1,17 +1,17 @@
 ---
 tipo: painel
-gerado: 01/12/2026 05:02
+gerado: 01/12/2026 05:50
 ---
 
 # Fila de revisão por tópico
 
 <div class="botoes-painel"><a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=filarevisao01">🔁 Regerar a fila</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=planodia01">📅 Plano do dia</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=s1ontem01">🧠 S1 - Revisão de ontem</a></div>
 
-Gerado por `python3 PY/revisao-fila.py` em 01/12/2026 05:02. **Não edite à mão**: a skill `/revisao` roda o script no começo e lê este painel. Cada linha é um heading ou um conceito, não a matéria inteira.
+Gerado por `python3 PY/revisao-fila.py` em 01/12/2026 05:50. **Não edite à mão**: a skill `/revisao` roda o script no começo e lê este painel. Cada linha é um heading ou um conceito, não a matéria inteira.
 
 Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda vencida, esquecimento pelo `dom`, com o remédio do `erro_tipo`) e a **fila da /aula** (`PY/aula-fila.py`: o que volta hoje, ilusão de saber, dominados que vencem). Só RS; Santos e Bahia ficam de fora.
 
-**Hoje (01/12/2026):** 7 ilusão(ões) de saber · 2 tópico(s) para reler · 15 para refazer · 63 por esquecimento · 544 conceito(s) voltam hoje · 107 dominado(s) vencem.
+**Hoje (01/12/2026):** 7 ilusão(ões) de saber · 3 tópico(s) para reler · 6 para refazer · 63 por esquecimento · 528 conceito(s) voltam hoje · 107 dominado(s) vencem.
 
 ## 🎯 Ilusão de saber (errou com certeza) — vão primeiro
 
@@ -29,26 +29,18 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 
 | Tópico | Por quê | Peso | dom |
 | --- | --- | --- | --- |
-| [[P1 - Direito Constitucional#Jurisprudência]] | errou em 30/11 (50%) · releia o heading antes de refazer questões | 20.3% | 0 |
-| [[P2 - Tecnologia da Informação#Gestão de Projetos (PMBOK 7)]] | errou em 30/11 (50%) · releia o heading antes de refazer questões | 13.7% | 0 |
+| [[P1 - Penal#- Crimes contra a Ordem Tributária]] | errou em 01/12 (0%) · releia o heading antes de refazer questões | 16.7% | 0 |
+| [[P2 - Tecnologia da Informação#Gestão de Projetos (PMBOK 7)]] | errou em 01/12 (0%) · releia o heading antes de refazer questões | 13.7% | 0 |
+| [[P1 - Auditoria#- Materialidade, Relevância e Risco em Auditoria Independente;]] | errou em 01/12 (0%) · releia o heading antes de refazer questões | 7.1% | 3 |
 
 ## 2. Refazer questões (desatenção, correção já escrita ou bateria curta)
 
 | Tópico | Por quê | Peso | dom |
 | --- | --- | --- | --- |
-| [[P1 - Direito Administrativo#- Licitações e Contratos Administrativos (Lei nº 14.133/2021).]] | errou em 30/11 (0%) · correção já escrita em 30/11 — refaça questões do tópico | 17.4% | 4 |
-| [[P1 - Penal#- Crimes contra a Ordem Tributária]] | errou em 30/11 (50%) · correção já escrita em 30/11 — refaça questões do tópico | 16.7% | 0 |
-| [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]] | errou em 30/11 (50%) · correção já escrita em 30/11 — refaça questões do tópico | 16.0% | 0 |
+| [[P2 - CASP#- Balanço Orçamentário]] | errou em 01/12 (0%) · correção já escrita em 01/12 — refaça questões do tópico | 6.3% | 1 |
 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | errou em 29/11 (50%) · correção já escrita em 29/11 — refaça questões do tópico | 8.8% | 0 |
-| [[P2 - Legislação Tributária Estadual (RS)#- Taxas]] | errou em 30/11 (0%) · correção já escrita em 30/11 — refaça questões do tópico | 4.0% | 0 |
 | [[P2 - CASP#- PCASP e escrituração contábil pública]] | errou em 29/11 (50%) · correção já escrita em 29/11 — refaça questões do tópico | 6.3% | 2 |
-| [[P2 - CASP#- Balanço Orçamentário]] | errou em 30/11 (50%) · correção já escrita em 30/11 — refaça questões do tópico | 6.3% | 1 |
-| [[P1 - Auditoria#- Materialidade, Relevância e Risco em Auditoria Independente;]] | errou em 30/11 (67%) · correção já escrita em 30/11 — refaça questões do tópico | 7.1% | 3 |
-| [[P1 - Direito Constitucional#Dos Precatórios (art. 100 da CF/1988)]] | errou em 30/11 (0%) · correção já escrita em 30/11 — refaça questões do tópico | 2.0% | 0 |
-| [[P2 - Reforma Tributária#EC nº 132/2023 (IBS)]] | errou em 30/11 (0%) · correção já escrita em 30/11 — refaça questões do tópico | 2.0% | 4 |
-| [[P2 - Legislação Tributária Estadual (RS)#- Conformidade e cidadania fiscal]] | errou em 30/11 (0%) · correção já escrita em 30/11 — refaça questões do tópico | 2.0% | 0 |
 | [[P2 - CASP#- BP]] | errou em 28/11 (67%) · correção já escrita em 28/11 — refaça questões do tópico | 4.0% | 1 |
-| [[P2 - Legislação Tributária Estadual (RS)#- Sistema Tributário do Estado]] | errou em 30/11 (50%) · correção já escrita em 30/11 — refaça questões do tópico | 2.0% | 0 |
 | [[P1 - Direito Empresarial#Âmbito e competência]] | errou em 17/11 (50%) · correção já escrita em 17/11 — refaça questões do tópico | 1.4% | — |
 | [[P1 - Direito Empresarial#Sociedades (Código Civil, arts. 981 a 1.122)]] | errou em 17/11 (67%) · correção já escrita em 17/11 — refaça questões do tópico | 1.4% | — |
 
@@ -92,12 +84,12 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 - extravio ou não exibição de livro fiscal: 50 UPF-RS por inventário ou por mês ou fração nos demais livros — ❌ 12/11 (FCC, exceção) → ✅ 12/11 (FCC, caso prático) → ✅ 18/11 (FCC, definição) → ✅ 19/11 (FCC, comparação) → ✅ 26/11 (FCC, sequência) · ângulo sugerido: **definição**
 - _(+7 conceito(s) neste heading)_
 
-### [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]] (10)
+### [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]] (9)
 - assinalar a incorreta sobre atos nulos de pleno direito no fim de mandato — ❌ 12/10 (legado) · ângulo sugerido: **definição**
 - assinalar a incorreta sobre benefícios e serviços da seguridade social na LRF — ❌ 12/10 (legado) · ângulo sugerido: **definição**
-- refinanciamento da dívida demonstrado separadamente na LOA; janela de onze meses anteriores — ❌ 12/10 (drill) → ❌ 30/11 (FCC, comparação) → ✅ 30/11 (FCC, exceção) · ângulo sugerido: **definição**
 - Anexo de Metas Fiscais traz metas do exercício e dos dois seguintes (item disse três) — ❌ 12/10 (drill) → ❌ 12/10 (drill) → ✅ 30/10 (FCC, caso prático) · ângulo sugerido: **definição**
-- _(+6 conceito(s) neste heading)_
+- LRF: sanção veda operação de crédito, exceto para pagar dívida mobiliária — ❌ 10/11 (FCC, exceção) → ✅ 11/11 (FCC, comparação) · ângulo sugerido: **definição**
+- _(+5 conceito(s) neste heading)_
 
 ### [[P1 - Direito Civil#Dos Direitos Reais (arts. 1.225 a 1.510)]] (7)
 - vizinhança: ramos e raízes cortados até o plano vertical, sem autorização do dono da árvore — ❌ 09/11 (FCC, definição) → ❌ 09/11 (FCC, caso prático) → ✅ 09/11 (FCC, caso prático) · ângulo sugerido: **exceção**
@@ -105,13 +97,6 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 - passagem forçada: imposta ao vizinho, judicialmente se preciso, mediante indenização — ❌ 09/11 (FCC, caso prático) → ✅ 09/11 (FCC, comparação) · ângulo sugerido: **definição**
 - posse: adquire-se pela própria pessoa ou por representante; imóvel presume posse dos móveis — ❌ 09/11 (FCC, definição) · ângulo sugerido: **caso prático**
 - _(+3 conceito(s) neste heading)_
-
-### [[P2 - CASP#- Balanço Orçamentário]] (6)
-- receita maior que a despesa empenhada: diferença na linha Superávit (item literal) — ❌ 12/10 (drill) · ângulo sugerido: **definição**
-- despesa por grupo de natureza e receita por origem — ❌ 12/10 (drill) · ângulo sugerido: **definição**
-- saldo da dotação: dotação atualizada menos despesas empenhadas — ❌ 12/10 (drill) → ✅ 30/10 (FCC, caso prático) → ❌ 27/11 (FCC, definição) → ❌ 30/11 (FCC, comparação) → ✅ 30/11 (FCC, exceção) · ângulo sugerido: **sequência**
-- déficit junto às receitas e superávit junto às despesas — ❌ 12/10 (drill) → ❌ 06/11 (FCC, caso prático) → ✅ 07/11 (FCC, comparação) · ângulo sugerido: **definição**
-- _(+2 conceito(s) neste heading)_
 
 ### [[P2 - Legislação Tributária Estadual (RS)#- ITCD: base de cálculo, avaliação e alíquotas]] (6)
 - ITCD: alienação no curso do inventário: base 50% se há meação, integral se não há — ❌ 13/11 (FCC, caso prático) → ✅ 13/11 (FCC, comparação) · ângulo sugerido: **definição**
@@ -153,6 +138,13 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 - alta complexidade tecnológica e defesa nacional são requisitos cumulativos — ❌ 12/10 (drill) · ângulo sugerido: **definição**
 - contratação direta indevida com dolo: contratado e agente respondem solidariamente — ❌ 12/10 (drill) · ângulo sugerido: **definição**
 - dispensa por valor: obras e serviços de engenharia até R$ 100.000, demais até R$ 50.000 — ❌ 12/10 (drill) → ✅ 15/11 (FCC, definição) · ângulo sugerido: **caso prático**
+- _(+1 conceito(s) neste heading)_
+
+### [[P2 - CASP#- Balanço Orçamentário]] (5)
+- receita maior que a despesa empenhada: diferença na linha Superávit (item literal) — ❌ 12/10 (drill) · ângulo sugerido: **definição**
+- despesa por grupo de natureza e receita por origem — ❌ 12/10 (drill) · ângulo sugerido: **definição**
+- déficit junto às receitas e superávit junto às despesas — ❌ 12/10 (drill) → ❌ 06/11 (FCC, caso prático) → ✅ 07/11 (FCC, comparação) · ângulo sugerido: **definição**
+- despesa executada é a empenhada; despesas pagas não incluem restos a pagar — ✅ 09/11 (FCC, caso prático) → ❌ 09/11 (FCC, comparação) → ✅ 09/11 (FCC, caso prático) → ✅ 09/11 (FCC, comparação) → ✅ 09/11 (FCC, exceção) → ✅ 10/11 (FCC, caso prático) · ângulo sugerido: **sequência**
 - _(+1 conceito(s) neste heading)_
 
 ### [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]] (5)
@@ -232,12 +224,6 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 - deságio fica em redutora do passivo; despesa pela taxa efetiva maior que a nominal — ❌ 19/11 (FCC, definição) → ✅ 19/11 (FCC, comparação) → ✅ 22/11 (FCC, caso prático) · ângulo sugerido: **exceção**
 - custos de transação reduzem o passivo inicial e vão ao resultado pela taxa efetiva — ❌ 19/11 (FCC, caso prático) → ✅ 19/11 (FCC, sequência) → ✅ 19/11 (FCC, comparação) → ✅ 19/11 (FCC, definição) → ❌ 20/11 (FCC, comparação) → ✅ 22/11 (FCC, definição) · ângulo sugerido: **exceção**
 
-### [[P2 - Legislação Tributária Estadual (RS)#- Constituição do Estado do RS: disposições gerais e impostos do Estado]] (4)
-- CE-RS: Assembleia aprecia convênios, sem sanção, em 30 dias salvo outro prazo legal — ❌ 28/11 (FCC, definição) → ❌ 30/11 (FCC, caso prático) · ângulo sugerido: **exceção**
-- CE-RS: leis vigoram no 10º dia; índices dos municípios produzem efeito 1/5 ao ano por 5 anos — ❌ 28/11 (FCC, exceção) → ✅ 30/11 (FCC, definição) · ângulo sugerido: **caso prático**
-- CE-RS: adicional de até 5% do IR pago à União sobre lucros, ganhos e rendimentos de capital — ❌ 28/11 (FCC, definição) → ❌ 30/11 (FCC, caso prático) · ângulo sugerido: **exceção**
-- CE-RS: regulamentação tributária consolidada no máximo a cada dois anos — ❌ 23/11 (FCC, definição) → ✅ 28/11 (FCC, definição) · ângulo sugerido: **caso prático**
-
 ### [[P2 - Tecnologia da Informação#- ISO/IEC 27002 — Controles de Segurança da Informação]] (4)
 - Injection: dados do usuário usados sem validação — ❌ 27/11 (FCC, caso prático) · ângulo sugerido: **definição**
 - Propriedades: confidencialidade, integridade e disponibilidade — ❌ 27/11 (FCC, comparação) → ❌ 27/11 (FCC, comparação) → ✅ 27/11 (FCC, caso prático) → ✅ 28/11 (FCC, definição) · ângulo sugerido: **exceção**
@@ -250,7 +236,13 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 - Date: garantia de integridade por chaves e restrições de domínio — ❌ 27/11 (FCC, comparação) · ângulo sugerido: **definição**
 - SGBD cria e mantém o banco; sistema = banco + SGBD — ❌ 27/11 (FCC, definição) → ❌ 27/11 (FCC, caso prático) → ✅ 28/11 (FCC, caso prático) · ângulo sugerido: **exceção**
 
-_(+279 heading(s); rode com `--max N`)_
+### [[P1 - Estatística#Distribuições Discretas]] (4)
+- Poisson: média e variância iguais a lambda — ❌ 12/11 (FCC, número) → ✅ 13/11 (FCC, comparação) · ângulo sugerido: **definição**
+- sem reposição de população finita é hipergeométrica, não binomial — ❌ 12/11 (FCC, comparação) → ✅ 13/11 (FCC, comparação) → ✅ 13/11 (FCC, caso prático) · ângulo sugerido: **definição**
+- n grande e p pequeno: binomial aproximada por Poisson com lambda = np — ❌ 12/11 (FCC, exceção) → ✅ 13/11 (FCC, comparação) · ângulo sugerido: **definição**
+- valores igualmente prováveis de a a b: uniforme discreta, não binomial — ❌ 12/11 (FCC, definição) → ✅ 13/11 (FCC, caso prático) · ângulo sugerido: **exceção**
+
+_(+272 heading(s); rode com `--max N`)_
 
 ## 5. Dominados que vencem hoje (manutenção, no máximo 1 item em cada 5)
 

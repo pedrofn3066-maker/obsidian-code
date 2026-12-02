@@ -37,6 +37,30 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 01/12
+
+> [!calendar]- 📅 01/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 01/12 06:04 · Direito Administrativo · Treino de jurisprudência de contratação direta pela /revisao (estilo FCC, item ilustrativo, sem lastro de prova) — ADI 6.890: vedação de recontratação é constitucional, mas a empresa disputa a licitação
+> > Um Município contratou a empresa X por dispensa emergencial. A situação passou de um ano e o Município abriu a licitação substitutiva. Segundo o STF (ADI 6.890), a vedação da Lei 14.133/2021 à recontratação emergencial
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">é inconstitucional, porque restringe a livre concorrência.</mark>
+> > (B) é constitucional e impede a empresa X de participar da licitação substitutiva.
+> > (C) <mark style="background:#affad1">é constitucional e impede só a recontratação direta pela mesma emergência. A empresa X pode participar da licitação substitutiva.</mark>
+> > (D) só vale para a União, porque os Municípios têm competência suplementar em licitações.
+> > (E) pode ser afastada se a nova emergência for declarada por decreto do Prefeito.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O STF ==validou== a vedação do art. 75, VIII: a empresa contratada por emergência não pode ser <span class="g-cond">recontratada diretamente</span> com base na mesma situação emergencial. Mas a vedação não a exclui do certame: ela <span class="g-cond">pode participar da licitação substitutiva</span>. A A erra a constitucionalidade; a B estende a vedação à licitação.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente: a mesma ADI já foi errada antes. Dois eixos: constitucional (sim) e alcance (só recontratação direta, não a licitação).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Jurisprudência em Matéria Administrativa]]
+> > > **Fonte:** MATERIAS/P1 - Direito Administrativo.md:6135 (ADI 6.890, 06/09/2024) e :3486
+
 ### 30/11
 
 > [!calendar]- 📅 30/11/2026 (2 dúvidas · clique para expandir)

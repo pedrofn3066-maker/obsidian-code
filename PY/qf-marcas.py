@@ -14,7 +14,7 @@ Regra (Questoes/LEIA-ME.md, decisões de 01/12/2026):
     errada · !               -> erros_confianca          (achava que sabia: ilusão de saber)
     sem resposta / anulada   -> fora dos contadores (sem resposta vira ponto a estudar)
 Invariante: soma dos contadores = certas + erradas. Se o JSON trouxer `anotacao` começando por ? d !,
-ela vale quando o chat não marcou a questão (o favorito atual não baixa a anotação).
+ela vale quando o chat não marcou a questão (o favorito baixa a anotação desde 01/12/2026).
 """
 import argparse
 import json

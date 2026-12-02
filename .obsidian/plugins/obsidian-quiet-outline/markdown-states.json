@@ -3,14 +3,14 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 0.8218773231629006
+    "scroll": 171.74074074074073
   },
   "Painel/Fila de revisão por tópico.md": {
     "expandedKeys": [
       "item-1-0",
       "item-2-5"
     ],
-    "scroll": 30.62358276643991
+    "scroll": 0
   },
   "MATERIAS/P1 - Direito Administrativo.md": {
     "expandedKeys": [
@@ -23,7 +23,7 @@
       "item-2-45",
       "item-2-85"
     ],
-    "scroll": 5510.254237288135
+    "scroll": 18.102236668481904
   },
   "Questoes/Provas/IBAM 2026 - Guarulhos - Agente de Fiscalização G.md": {
     "expandedKeys": [],
@@ -54,7 +54,7 @@
       "item-1-0",
       "item-2-5"
     ],
-    "scroll": 126.625
+    "scroll": 0
   },
   "Painel/Ganho potencial.md": {
     "expandedKeys": [],
@@ -88,7 +88,7 @@
       "item-2-26",
       "item-1-20"
     ],
-    "scroll": 3246.9195081050866,
+    "scroll": 3145.530655570652,
     "cursor": {
       "from": {
         "line": 3471,
@@ -152,7 +152,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 59.42
+    "scroll": 16.43803879310345
   },
   "Erradas/ERRO DIREITO ADMINISTRATIVO.md": {
     "expandedKeys": [
@@ -206,14 +206,14 @@
       "item-1-313",
       "item-2-327"
     ],
-    "scroll": 8512.381383692478,
+    "scroll": 669.2063078703703,
     "cursor": {
       "from": {
-        "line": 8479,
+        "line": 688,
         "ch": 0
       },
       "to": {
-        "line": 8479,
+        "line": 688,
         "ch": 0
       }
     }
@@ -293,7 +293,17 @@
       "item-1-0",
       "item-2-3"
     ],
-    "scroll": 0
+    "scroll": 3.5369774919614145,
+    "cursor": {
+      "from": {
+        "line": 5,
+        "ch": 0
+      },
+      "to": {
+        "line": 5,
+        "ch": 0
+      }
+    }
   },
   "Claude/Claude.md": {
     "expandedKeys": []
@@ -327,7 +337,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 60.19800051294192
+    "scroll": 40.24786324786325
   },
   "MATERIAS/P2 - Finanças Públicas.md": {
     "expandedKeys": [
@@ -460,7 +470,7 @@
       "item-2-47",
       "item-2-49"
     ],
-    "scroll": 2369.264705882353
+    "scroll": 86.68342141544117
   },
   "MATERIAS/P2 - Reforma Tributária.md": {
     "scroll": 2593.007662835249,
@@ -610,11 +620,11 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 33.32133072407045
+    "scroll": 7.504545454545455
   },
   "Painel/Slots (Grade Semanal).md": {
     "expandedKeys": [],
-    "scroll": 0
+    "scroll": 11.616978236607142
   },
   "Detalhes/Anki/LEIA-ME.md": {
     "expandedKeys": []
@@ -937,7 +947,7 @@
       "item-1-0",
       "item-2-2"
     ],
-    "scroll": 14.673076923076923
+    "scroll": 32.525252525252526
   },
   "Erradas/ERRO REFORMA TRIBUTÁRIA.md": {
     "expandedKeys": [
@@ -1013,5 +1023,80 @@
   },
   "Excalidraw/Direito Financeiro/Direito Financeiro.md": {
     "expandedKeys": []
+  },
+  "Detalhes/Painel/Histórico do progresso.md": {
+    "scroll": 1.5051052944719299
+  },
+  "Erradas/ERRO ADMINISTRAÇÃO GERAL.md": {
+    "scroll": 58.67294108072917
+  },
+  "Painel/Lacunas.md": {
+    "scroll": 0
+  },
+  "Erradas/ERRO DIREITO TRIBUTÁRIO.md": {
+    "scroll": 61.742561048497265
+  },
+  "Questoes/Cadernos/Direito Tributário/2026-10-28 C05 DTRIB (Ninja - FCC) - Guruja.md": {
+    "scroll": 143.12916666666666
+  },
+  "Questoes/Cadernos/Direito Tributário/2026-11-04 C07 DTRIB (Ninja - FCC) - Guruja.md": {
+    "scroll": 94.92234724281478
+  },
+  "Questoes/Pontos/2026-08-30 C03 RETRI (Ninja) - Guruja.md": {
+    "scroll": 17.98550864425667
+  },
+  "Questoes/Pontos/Banco/2026-08-17 101048130 P01.md": {
+    "scroll": 11.689990069415119
+  },
+  "Questoes/Diario/2026-09-02 S3 Ciências De Dados.md": {
+    "scroll": 17.054151282462897
+  },
+  "Questoes/Diario/2026-09-03 S5 Direito Administrativo.md": {
+    "scroll": 23.725332237151733
+  },
+  "Questoes/Pontos/2026-07-21 C10 DTRIB (Ninja) - SEFAZ-CE - Guruja.md": {
+    "scroll": 14.589178356713427
+  },
+  "Questoes/Pontos/2026-08-17 C01.TINFO -SGE- (Ninja) - Guruja.md": {
+    "scroll": 0
+  },
+  "Questoes/Pontos/Banco/2026-08-30 102158293 P01.md": {
+    "scroll": 14.464068644755596
+  },
+  "Questoes/Pontos/Banco/2026-08-30 102158293 P03.md": {
+    "scroll": 0
+  },
+  "Questoes/Diario/2026-09-01 S2 S3 Contabilidade Avançada.md": {
+    "scroll": 0
+  },
+  "Erradas/ERRO CONTABILIDADE GERAL.md": {
+    "scroll": 0
+  },
+  "Questoes/Diario/2026-09-03 S2 Contabilidade Pública.md": {
+    "scroll": 2.988439306358382
+  },
+  "Questoes/Diario/2026-12-01 S3 Contabilidade Geral - Bloco I.md": {
+    "scroll": 0
+  },
+  "Questoes/Diario/2026-12-01 Tecnologia da Informação (aula).md": {
+    "scroll": 5.2615384615384615
+  },
+  "Questoes/Diario/2026-09-03 S2 Direito Tributário.md": {
+    "scroll": 12.60882800608828
+  },
+  "Questoes/Diario/2026-09-04 S3 Contabilidade Pública.md": {
+    "scroll": 13.760115606936417
+  },
+  "Questoes/Diário por dia.md": {
+    "scroll": 2.1074380165289255
+  },
+  "Questoes/Diario/2026-12-01 S4 Direito Civil - Bloco I.md": {
+    "scroll": 1.4510556621880997
+  },
+  "Questoes/Diario/2026-12-01 Auditoria (aula).md": {
+    "scroll": 12.688111888111889
+  },
+  "Questoes/Aula/2026-12-01.md": {
+    "scroll": 0.9386281588447654
   }
 }

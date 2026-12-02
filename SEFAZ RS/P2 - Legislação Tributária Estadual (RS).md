@@ -5139,7 +5139,7 @@ Linha do tempo: reunião → **10 dias** (resolução no DOU, art. 2º §3º) �
 **Art. 3º §3º-8º — vigência, modificação e extensão dos benefícios**
 
 > § 3º - Os atos concessivos cujas exigências de publicação, de registro e de depósito, nos termos deste artigo, foram atendidas permanecerão vigentes e produzindo efeitos como normas regulamentadoras [...].
-> § 4º - A unidade federada concedente poderá revogar ou modificar o ato concessivo ou reduzir o seu alcance ou o montante das isenções, dos incentivos e dos benefícios fiscais ou financeiro-fiscais antes do termo final de fruição.
+> § 4º - A unidade federada concedente <mark style="background:rgba(255,0,0,0.25)">poderá revogar ou modificar</mark> o ato concessivo ou reduzir o seu alcance ou o montante das isenções, dos incentivos e dos benefícios fiscais ou financeiro-fiscais antes do termo final de fruição.
 > § 5º - O disposto no § 4º deste artigo não poderá resultar em isenções, incentivos ou benefícios fiscais ou financeiro-fiscais <mark style="background:rgba(255,0,0,0.25)">em valor superior</mark> ao que o contribuinte podia usufruir antes da modificação do ato concessivo.
 > § 6º - As unidades federadas deverão prestar informações sobre as isenções, os incentivos e os benefícios fiscais ou financeiro-fiscais vinculados ao ICMS e mantê-las atualizadas no Portal Nacional da Transparência Tributária [...].
 > § 7º - As unidades federadas poderão estender a concessão das isenções, dos incentivos e dos benefícios fiscais ou financeiro-fiscais referidos no § 2º deste artigo a outros contribuintes estabelecidos em seu território, sob as mesmas condições e nos prazos-limites de fruição.
@@ -5757,7 +5757,7 @@ A regra geral do art. 12 I é a **saída** da mercadoria; para a ST (p/ frente o
 
 **Art. 25, caput — apuração por estabelecimento**
 
-> Art. 25. Para efeito de aplicação do disposto no art. 24, os débitos e créditos devem ser apurados em cada estabelecimento, compensando-se os saldos credores e devedores entre os estabelecimentos do mesmo sujeito passivo localizados no Estado.
+> Art. 25. Para efeito de aplicação do disposto no art. 24, os débitos e créditos devem ser apurados em cada estabelecimento, <mark style="background:rgba(255,0,0,0.25)">compensando-se os saldos credores e devedores</mark> entre os estabelecimentos do mesmo sujeito passivo localizados no Estado.
 (LC 87/96, art. 25, caput, p. 16)
 
 **Art. 26, I-II — regimes alternativos por mercadoria/período/operação**

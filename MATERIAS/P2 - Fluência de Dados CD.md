@@ -222,7 +222,7 @@ Na maioria dos casos, as atividades se concentram em alguns, senão todos, deste
 
 #### Engenheiro de dados × cientista de dados
 
-<mark style="background:#fff88f">Engenheiro de dados</mark>: <mark class="prova" style="background:rgba(0,170,170,0.28)">projeta, implementa e mantém</mark> **pipelines de dados**, processos de integração, mecanismos de armazenamento e disponibilização de informações (item CORRETO). Desenvolve e otimiza pipelines que movem informações de múltiplas fontes para bancos de dados, data warehouses ou plataformas em nuvem, garantindo dados limpos, confiáveis e acessíveis. Gerencia o processamento em escala (fluxos em tempo real e em lote) para dar suporte a análise, BI e aprendizado de máquina, e cria a infraestrutura que torna possível a análise avançada.
+<mark style="background:#fff88f">Engenheiro de dados</mark>: <mark class="prova" style="background:rgba(0,170,170,0.28)">projeta, implementa e mantém</mark> **pipelines de dados**, <mark style="background:rgba(255,0,0,0.25)">processos de integração, mecanismos de armazenamento</mark> e disponibilização de informações (item CORRETO). Desenvolve e otimiza pipelines que movem informações de múltiplas fontes para bancos de dados, data warehouses ou plataformas em nuvem, garantindo dados limpos, confiáveis e acessíveis. Gerencia o processamento em escala (fluxos em tempo real e em lote) para dar suporte a análise, BI e aprendizado de máquina, e cria a infraestrutura que torna possível a análise avançada.
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q68 (gab. A · preliminar)
 > **Trecho usado:** "Engenheiro de dados: projeta, implementa e mantém pipelines de dados, processos de integração, mecanismos de armazenamento e disponibilização de informações"

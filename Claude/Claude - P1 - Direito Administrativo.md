@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 01/12
+
+> [!question]- 01/12/2026 · P1 - Direito Administrativo · ADI 6.890: vedação de recontratação é constitucional, mas a empresa disputa a licitação (análise enxuta do lote R4 da /revisao)
+> **Explicação do Tutor:**
+> ADI 6.890: vedação de ==recontratação emergencial== pela mesma emergência é ==constitucional==; a empresa ==pode disputar== a licitação substitutiva. Proíbe-se o atalho da dispensa, não a competição.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Administrativo#Jurisprudência em Matéria Administrativa]] — MATERIAS/P1 - Direito Administrativo.md:6135 (ADI 6.890, 06/09/2024) e :3486
+
 ### 30/11
 
 > [!question]- 30/11/2026 · P1 - Direito Administrativo · Entrega imediata dispensa termo de contrato qualquer que seja o valor; contrato verbal só vale em pronto pagamento até o teto (análise enxuta do lote P5 da /slot S4)

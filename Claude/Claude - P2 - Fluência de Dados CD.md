@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 01/12
+
+> [!question]- 01/12/2026 · P2 - Fluência de Dados CD · engenheiro faz a infraestrutura; modelos preditivos são do cientista (análise enxuta do lote P3 da /slot S5)
+> **Explicação do Tutor:**
+> ==Engenheiro de dados== = infraestrutura: pipelines, integração, armazenamento, disponibilização. ==Cientista de dados== = modelos preditivos e ML. Se a alternativa fala em prever ou treinar algoritmo, não é o engenheiro.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Papel | Faz |
+> > | --- | --- |
+> > | Engenheiro de dados | pipelines, integração, armazenamento, disponibilização |
+> > | Cientista de dados | modelos estatísticos preditivos, machine learning |
+> > | Analista de BI | painéis e visualização |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Fluência de Dados CD#Engenheiro de dados × cientista de dados]] — MATERIAS/P2 - Fluência de Dados CD.md:225 e :232 · FCC 2026 SEFAZ-CE Q68
+
 ### 27/11
 
 > [!question]- 27/11/2026 · P2 - Fluência de Dados CD · número contínuo é regressão, não classificação (análise enxuta do lote P7 da /slot S5)

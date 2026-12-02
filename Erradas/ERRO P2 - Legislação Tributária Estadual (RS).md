@@ -45,6 +45,61 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 01/12
+
+> [!calendar]- 📅 01/12/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 01/12 15:05 · Legislação Tributária Estadual (RS) · Treino de LC 160/17 e transição do IBS pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — redução de 20%/ano do §2º-A é afastada pela transição do IBS (não cumula); UF pode reduzir benefício sem aumentá-lo
+> > Um Estado prorrogou benefício fiscal de ICMS voltado a atividade comercial convalidado pela LC nº 160/2017. Considerando a interação entre a LC nº 160/2017 e a transição do ICMS para o IBS (LC nº 87/1996 e EC nº 132/2023), assinale a alternativa incorreta:
+> >
+> > (A) Os benefícios do art. 3º da LC nº 160/2017 serão reduzidos de 2029 a 2032 na mesma proporção da redução das alíquotas do ICMS (10%, 20%, 30% e 40%).
+> > (B) Não se aplica aos benefícios convalidados a redução escalonada de 20% ao ano a partir do 12º ano prevista originalmente na LC nº 160/2017.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">A unidade federada concedente pode reduzir o alcance ou o montante do benefício antes do termo final, desde que não resulte em valor superior ao que o contribuinte podia usufruir antes.</mark>
+> > (D) <mark style="background:#affad1">A partir de 1º de janeiro do 12º ano posterior aos efeitos do convênio, o benefício comercial sofrerá cumulativamente a redução de 20% ao ano da LC nº 160/2017 e a redução gradual da transição do IBS.</mark>
+> > (E) As deliberações do CONFAZ para disciplinar a redução gradual das alíquotas e benefícios entre 2029 e 2032 são aprovadas por maioria simples dos votos.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Na transição do ICMS para o IBS, os benefícios convalidados pela LC 160/17 sofrem ==apenas a redução gradual da transição== (<span class="g-num">10%, 20%, 30% e 40%</span> entre <span class="g-prazo">2029 e 2032</span>), ==não se aplicando== a redução escalonada de <span class="g-num">20% ao ano</span> a partir do <span class="g-prazo">12º ano</span> do § 2º-A da LC 160/17 — por isso a D é a incorreta (diz que cumulam). A C está correta: a UF pode revogar, modificar ou reduzir o benefício antes do termo final, desde que não resulte em valor superior ao usufruído antes.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência na LC 160 (§ 2º-A e §§ 4º–5º): achar que a UF não pode mexer no benefício antes do prazo e perder o absurdo de cumular as duas reduções na D.
+> >
+> > > [!quote]- 📜 Texto literal — LC 87/96, art. 31-A, § 7º
+> > > Os benefícios e incentivos fiscais ou financeiros referidos no art. 3º da Lei Complementar nº 160, de 7 de agosto de 2017, serão reduzidos na forma deste artigo, não se aplicando a redução prevista no § 2º-A do art. 3º da referida Lei Complementar.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#Lei Complementar nº 160/17]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5133-5143 e 5799-5803 (LC 160/17, art. 3º, §§ 2º-A, 4º e 5º; LC 87/96, art. 31-A, § 7º)
+>
+> > [!question]- 01/12 15:34 · Legislação Tributária Estadual (RS) · Treino de Apuração e compensação entre estabelecimentos (LC 87/96) pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — apuração por estabelecimento, compensando saldos credores e devedores entre estabelecimentos do mesmo sujeito passivo no Estado
+> > Considere as afirmações abaixo sobre a apuração do ICMS segundo a Lei Complementar nº 87/1996:
+> > I. Quando o montante dos créditos escriturados superar o dos débitos do período, a diferença será transportada para o período seguinte.
+> > II. Os débitos e créditos devem ser apurados em cada estabelecimento, compensando-se os saldos credores e devedores entre estabelecimentos do mesmo sujeito passivo localizados no Estado.
+> > III. Em substituição ao regime periódico por estabelecimento, a lei estadual pode estabelecer o cotejo entre créditos e débitos por mercadoria ou serviço dentro de determinado período, ou em cada operação.
+> > Está correto o que se afirma em:
+> >
+> > (A) I, apenas.
+> > (B) I e II, apenas.
+> > (C) II e III, apenas.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">I e III, apenas.</mark>
+> > (E) <mark style="background:#affad1">I, II e III.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > No ICMS, a apuração é feita ==por estabelecimento== (autonomia dos estabelecimentos), mas a LC 87/96 determina que se ==compensam os saldos credores e devedores entre os estabelecimentos do mesmo sujeito passivo localizados no Estado==. Por isso a afirmação II está correta (gabarito E). Ao marcar D (I e III), você deixou de fora a compensação centralizada de saldos dentro do mesmo Estado.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Lembrar da autonomia dos estabelecimentos e achar que ela proíbe a compensação de saldos entre filiais da mesma empresa no mesmo Estado.
+> >
+> > > [!quote]- 📜 Texto literal — LC 87/96, art. 25, caput
+> > > Para efeito de aplicação do disposto no art. 24, os débitos e créditos devem ser apurados em cada estabelecimento, compensando-se os saldos credores e devedores entre os estabelecimentos do mesmo sujeito passivo localizados no Estado.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#Apuração, período, compensação e prazos de recolhimento]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5753-5766 (LC 87/96, arts. 24, 25, caput, e 26, I–II)
+
 ### 30/11
 
 > [!calendar]- 📅 30/11/2026 (5 dúvidas · clique para expandir)

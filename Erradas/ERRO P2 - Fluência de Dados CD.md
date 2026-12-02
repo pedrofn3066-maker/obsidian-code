@@ -25,6 +25,40 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 01/12
+
+> [!calendar]- 📅 01/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 01/12 20:20 · Fluência de Dados · Treino de Governança de Dados (papéis) pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — engenheiro faz a infraestrutura; modelos preditivos são do cientista
+> > Numa equipe de auditoria que passa a trabalhar com análise de dados, cabe ao engenheiro de dados
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">elaborar modelos estatísticos preditivos e algoritmos de aprendizado de máquina.</mark>
+> > (B) definir as estratégias de auditoria e validar os achados da fiscalização.
+> > (C) gerir o orçamento dos projetos de infraestrutura de dados.
+> > (D) <mark style="background:#affad1">projetar, implementar e manter pipelines, integração, armazenamento e disponibilização dos dados.</mark>
+> > (E) elaborar painéis de visualização e a experiência do usuário dos indicadores.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O engenheiro de dados constrói o ==encanamento==: <span class="g-comp">projeta, implementa e mantém pipelines</span>, integração, armazenamento e disponibilização, deixando os dados limpos e acessíveis. ==Modelos preditivos e aprendizado de máquina== (A) são do ==cientista de dados==, que usa o que o engenheiro entrega. Reincidente: é a mesma troca anotada na nota.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Papel | Faz |
+> > > | --- | --- |
+> > > | Engenheiro de dados | pipelines, integração, armazenamento, disponibilização |
+> > > | Cientista de dados | modelos estatísticos preditivos, machine learning |
+> > > | Analista de BI | painéis e visualização |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente: a FCC dá ao engenheiro a tarefa do cientista (modelo preditivo).
+> >
+> > > [!tip] 💡 Macete
+> > > Engenheiro = encanador (leva o dado); cientista = quem tira previsão da água.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados CD#Engenheiro de dados × cientista de dados]]
+> > > **Fonte:** MATERIAS/P2 - Fluência de Dados CD.md:225 e :232 · FCC 2026 SEFAZ-CE Q68
+
 ### 27/11
 
 > [!calendar]- 📅 27/11/2026 (4 dúvidas · clique para expandir)
