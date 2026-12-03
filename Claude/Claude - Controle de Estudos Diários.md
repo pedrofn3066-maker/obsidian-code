@@ -17,6 +17,18 @@ tags:
 ### Dezembro 2026
 
 
+> [!calendar]- 📅 03/12/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** omitir registro de saída isenta é 10 UPF-RS fixas; 5% é da entrada (lote R2 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** omissão de registro de entrada é 5%, mín. 5 UPF-RS (lote R5 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
+>   * **Assunto:** opção pelo regular é do autônomo de carga, não do de pessoas (lote R2 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta).
+>   * **Assunto:** herança de móveis: Estado do domicílio do de cujus, não do herdeiro (lote R3 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
+
 > [!calendar]- 📅 02/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
 >   * **Assunto:** materialidade é aspecto da relevância; ativo basta o potencial (lote R2 da /revisao S1).

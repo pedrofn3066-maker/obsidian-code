@@ -45,6 +45,72 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 03/12
+
+> [!calendar]- 📅 03/12/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 03/12 09:06 · Legislação Tributária Estadual (RS) · Treino de multas da Lei 6.537/73 pela /revisao (estilo FCC, item ilustrativo, sem lastro de prova) — omitir registro de saída isenta é 10 UPF-RS fixas; 5% é da entrada
+> > Sobre créditos fiscais, considere a Lei 6.537/73 do RS e a LC 214/2025. Assinale a **correta**.
+> >
+> > (A) <mark style="background:#affad1">No RS, escriturar crédito de ICM recebido por transferência, sem que o transferente o tenha pago e com conluio entre as partes, sujeita o infrator a multa de 120% do crédito, não inferior a 250 UPF-RS.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">No RS, omitir o registro de documento de saída não tributada ou isenta sujeita o infrator a multa de 5% do valor das mercadorias, não inferior a 5 UPF-RS.</mark>
+> > (C) Pela LC 214/2025, o pedido de ressarcimento do contribuinte em programa de conformidade do CGIBS e da RFB que atenda ao art. 40 deve ser apreciado em até 60 dias.
+> > (D) Pela LC 214/2025, se não houver manifestação no prazo de apreciação, o crédito é ressarcido em até 30 dias.
+> > (E) Pela LC 214/2025, o pedido de ressarcimento fora das hipóteses do art. 40 deve ser apreciado em até 360 dias.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Omitir o registro de **saída** não tributada ou isenta (ou tributada com imposto pago) não gera imposto perdido: a multa é ==fixa==, de <span class="g-num">10 UPF-RS</span>. O percentual de <span class="g-num">5%, mín. 5 UPF-RS</span> é da omissão do registro de **entrada**. **(B)** transplantou a multa da entrada para a saída. **(A)** está certa: crédito transferido sem pagamento e com conluio é <span class="g-num">120% do crédito, mín. 250 UPF-RS</span>.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Omissão de registro | Multa |
+> > > | --- | --- |
+> > > | entrada (III, b) | 5% do valor das mercadorias, mín. 5 UPF-RS |
+> > > | saída isenta, não tributada ou paga (III, c) | 10 UPF-RS fixas |
+> > > | crédito transferido sem pagamento, com conluio (III, g) | 120% do crédito, mín. 250 UPF-RS |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (6ª vez desde 19/11): a banca troca a multa da entrada pela da saída.
+> >
+> > > [!tip] 💡 Macete
+> > > Saída já sem imposto a perder: valor fixo (10 UPF). Entrada esconde a circulação: percentual (5%).
+> >
+> > > [!quote]- 📜 Texto literal — art. 11, III, "c", Lei 6.537/73
+> > > c) omitir a registro documento fiscal relativo à saída ou ao fornecimento não tributados ou isentos de mercadorias, ou, se tributado, quando o imposto tenha sido pago: multa de 10 UPF-RS
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7899`, `:7963`, `:7965`, `:7903`
+>
+> > [!question]- 03/12 10:30 · Legislação Tributária Estadual (RS) · Treino de multas da Lei 6.537/73 pela /revisao (drill, item ilustrativo, sem lastro de prova) — omissão de registro de entrada é 5%, mín. 5 UPF-RS
+> > (drill: lacuna) Pela Lei 6.537/73 do RS, omitir o registro de documento fiscal de **saída** não tributada ou isenta gera multa de ____. Omitir o registro de documento fiscal de **entrada** gera multa de ____ do valor das mercadorias, não inferior a ____ UPF-RS.
+> >
+> > **Marquei:** 🟥 10 UPF-RS / 10% / 30 UPF-RS · **Gabarito:** 🟩 10 UPF-RS / 5% / 5 UPF-RS
+> >
+> > > [!success] ✅ Resposta — 10 UPF-RS / 5% / 5 UPF-RS
+> > > A saída você acertou: <span class="g-num">10 UPF-RS</span>, valor fixo. A **entrada** é ==5% do valor das mercadorias, não inferior a 5 UPF-RS==. Os seus <span class="g-num">10% e 30 UPF-RS</span> vêm de outras alíneas: 10% é a de não emitir documento de entrada ou transportar sem documento (II, a e c), e 30 UPF-RS é o mínimo do MDF-e (II, j). Na mesma sessão, o erro mudou de lugar: na R2 o 5% foi para a saída, agora a entrada ganhou números de outra alínea.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Conduta (art. 11) | Multa |
+> > > | --- | --- |
+> > > | III, b: omitir registro de entrada | 5%, mín. 5 UPF-RS |
+> > > | III, c: omitir registro de saída isenta, não tributada ou paga | 10 UPF-RS |
+> > > | II, a e c: não emitir doc. de entrada; transportar sem doc. | 10%, mín. 5 UPF-RS |
+> > > | II, j: MDF-e não emitido ou em desacordo | 10%, mín. 30 UPF-RS |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (7ª vez; 2ª hoje): números de alíneas vizinhas do art. 11 contaminam a III, b.
+> >
+> > > [!tip] 💡 Macete
+> > > Livro (III): entrada 5 e 5, saída 10 fixo. Documento e trânsito (II): 10%.
+> >
+> > > [!quote]- 📜 Texto literal — art. 11, III, "b", Lei 6.537/73
+> > > b) omitir a registro documento fiscal de entrada ou de aquisição de mercadorias, cuja circulação posterior tenha sido tributada ou, se isenta ou não tributada, tenha sido realizada com documento fiscal: multa equivalente a 5% do valor das mercadorias, não inferior a 5 UPF-RS
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]]
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7899`, `:7963`, `:7965`, `:7889`, `:7891`, `:7897`
+
 ### 02/12
 
 > [!calendar]- 📅 02/12/2026 (7 dúvidas · clique para expandir)

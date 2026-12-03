@@ -8,6 +8,37 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 03/12
+
+> [!question]- 03/12/2026 · P2 - Legislação Tributária Estadual (RS) · omitir registro de saída isenta é 10 UPF-RS fixas; 5% é da entrada (análise enxuta do lote R2 da /revisao)
+> **Explicação do Tutor:**
+> Omissão de registro no RS: ==entrada = 5% (mín. 5 UPF-RS)==, ==saída isenta, não tributada ou paga = 10 UPF-RS fixas==. Crédito transferido sem pagamento e com conluio: 120%, mín. 250 UPF-RS.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Omissão de registro | Multa |
+> > | --- | --- |
+> > | entrada (III, b) | 5% do valor das mercadorias, mín. 5 UPF-RS |
+> > | saída isenta, não tributada ou paga (III, c) | 10 UPF-RS fixas |
+> > | crédito transferido sem pagamento, com conluio (III, g) | 120% do crédito, mín. 250 UPF-RS |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7899`, `:7963`, `:7965`, `:7903`
+
+> [!question]- 03/12/2026 · P2 - Legislação Tributária Estadual (RS) · omissão de registro de entrada é 5%, mín. 5 UPF-RS (análise enxuta do lote R5 da /revisao)
+> **Explicação do Tutor:**
+> Omissão de registro no livro (art. 11, III): ==entrada = 5%, mín. 5 UPF-RS==; ==saída isenta, não tributada ou paga = 10 UPF-RS==. Os 10% e o mínimo de 30 UPF-RS são do inciso II (documento, trânsito, MDF-e).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Conduta (art. 11) | Multa |
+> > | --- | --- |
+> > | III, b: omitir registro de entrada | 5%, mín. 5 UPF-RS |
+> > | III, c: omitir registro de saída isenta, não tributada ou paga | 10 UPF-RS |
+> > | II, a e c: não emitir doc. de entrada; transportar sem doc. | 10%, mín. 5 UPF-RS |
+> > | II, j: MDF-e não emitido ou em desacordo | 10%, mín. 30 UPF-RS |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7899`, `:7963`, `:7965`, `:7889`, `:7891`, `:7897`
+
 ### 02/12
 
 > [!question]- 02/12/2026 · P2 - Legislação Tributária Estadual (RS) · autorregularização: proteção só para as irregularidades descritas (análise enxuta do lote P1 da /slot S2)

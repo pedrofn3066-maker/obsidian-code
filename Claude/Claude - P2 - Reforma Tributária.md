@@ -8,6 +8,31 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 03/12
+
+> [!question]- 03/12/2026 · P2 - Reforma Tributária · opção pelo regular é do autônomo de carga, não do de pessoas (análise enxuta do lote R2 da /revisao)
+> **Explicação do Tutor:**
+> Podem ==optar pelo regular==: SCP, condomínio edilício, consórcio de empresas, nanoempreendedor, produtor rural e ==transportador autônomo de carga==. O de pessoas (táxi, aplicativo) não está no art. 26.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Não contribuintes (art. 26)]] — `MATERIAS/P2 - Reforma Tributária.md:1436`, `:1437`; Questoes/Provas/FCC 2026 - SEFAZ-GO (Específicos) Q59
+
+> [!question]- 03/12/2026 · P2 - Reforma Tributária · herança de móveis: Estado do domicílio do de cujus, não do herdeiro (análise enxuta do lote R3 da /revisao)
+> **Explicação do Tutor:**
+> Herança de móveis: ==domicílio do de cujus==. Doação de móveis: ==domicílio do doador==. O domicílio do donatário só decide quando o doador mora no exterior. Imóvel: sempre a situação do bem.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Estado competente |
+> > | --- | --- |
+> > | imóvel | situação do bem |
+> > | móvel, herança, de cujus no Brasil | domicílio do de cujus |
+> > | móvel, doação, doador no Brasil | domicílio do doador |
+> > | doador no exterior, donatário no Brasil | domicílio do donatário (art. 16, II, a) |
+> > | doador e donatário no exterior | onde está o bem (art. 16, II, b) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Impostos dos Estados e DF: ITCMD, energia e telecomunicações, IPVA (art. 155)]] — `MATERIAS/P2 - Reforma Tributária.md:642`, `:647`, `:684`, `:2033–2035`
+
 ### 02/12
 
 > [!question]- 02/12/2026 · P2 - Reforma Tributária · IS: alíquotas por lei ordinária (obrigatório) e fora da própria base (análise enxuta do lote P4 da /slot S5)

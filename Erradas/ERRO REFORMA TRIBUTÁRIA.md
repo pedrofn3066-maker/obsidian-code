@@ -46,6 +46,63 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 03/12
+
+> [!calendar]- 📅 03/12/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 03/12 09:06 · Reforma Tributária · Treino de não contribuintes do IBS e da CBS pela /revisao (estilo FCC, item ilustrativo, sem lastro de prova) — opção pelo regular é do autônomo de carga, não do de pessoas
+> > A LC 214/2025 lista pessoas e entidades que não são contribuintes do IBS e da CBS. Algumas delas podem optar pelo regime regular, como:
+> >
+> > (A) a entidade de autogestão em planos de saúde, sem fins lucrativos.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">o transportador autônomo de pessoas, na modalidade táxi ou aplicativo.</mark>
+> > (C) o consórcio de consumidores para a compra de veículos.
+> > (D) <mark style="background:#affad1">a sociedade em conta de participação.</mark>
+> > (E) o condomínio formado entre os herdeiros de um imóvel residencial depois da partilha.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Dos não contribuintes, só alguns podem ==optar pelo regime regular==: os entes sem personalidade (condomínio edilício, consórcio de empresas e ==sociedade em conta de participação==), o nanoempreendedor, o produtor rural e o transportador autônomo <span class="g-cond">de carga</span>. **(B)** troca carga por pessoas. A (C) é consórcio de consumidores, não o de empresas (Lei 6.404, art. 278); a (E) não é condomínio edilício; a (A) não tem a opção.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Autônomo de carga × de pessoas; consórcio de empresas × de consumidores (FCC 2026 SEFAZ-GO Q59).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Não contribuintes (art. 26)]]
+> > > **Fonte:** `MATERIAS/P2 - Reforma Tributária.md:1436`, `:1437`; Questoes/Provas/FCC 2026 - SEFAZ-GO (Específicos) Q59
+>
+> > [!question]- 03/12 09:22 · Reforma Tributária · Treino de competência do ITCMD na EC 132 pela /revisao (estilo FCC, item ilustrativo, sem lastro de prova) — herança de móveis: Estado do domicílio do de cujus, não do herdeiro
+> > Roberto, domiciliado em Porto Alegre/RS, morreu em 2025 e deixou à filha Laura, domiciliada em Curitiba/PR, uma casa em Florianópolis/SC e aplicações financeiras. Em 2024, Klaus, tio de Laura domiciliado na Alemanha, doou a ela um automóvel que estava em Goiânia/GO. Pelo art. 155 da CF, com a redação da EC 132/2023, e pela regra provisória do art. 16 dessa emenda, assinale a **correta**.
+> >
+> > (A) O ITCMD sobre a casa é devido ao RS, Estado onde era domiciliado o falecido.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">O ITCMD sobre as aplicações financeiras é devido ao PR, Estado do domicílio da herdeira.</mark>
+> > (C) O ITCMD sobre o automóvel doado por Klaus é devido a GO, Estado onde o bem se encontra.
+> > (D) <mark style="background:#affad1">O ITCMD sobre as aplicações financeiras é devido ao RS e será progressivo em razão do valor do quinhão recebido por Laura.</mark>
+> > (E) A progressividade do ITCMD deve considerar o grau de parentesco entre o falecido e a herdeira.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Na herança de **bens móveis, títulos e créditos**, o ITCMD vai para o Estado onde era ==domiciliado o de cujus== (EC 132; antes era o do inventário). O domicílio do herdeiro não decide nada quando o falecido morava no Brasil. **(B)** pôs o domicílio da herdeira no lugar do domicílio do falecido. O domicílio do donatário só aparece na doação feita por <span class="g-cond">doador no exterior</span>, que é o caso do carro (PR, e não GO, porque Laura mora no Brasil). Imóvel: Estado da situação (SC). Progressividade: <span class="g-cond">valor do quinhão, do legado ou da doação</span>.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Estado competente |
+> > > | --- | --- |
+> > > | imóvel | situação do bem |
+> > > | móvel, herança, de cujus no Brasil | domicílio do de cujus |
+> > > | móvel, doação, doador no Brasil | domicílio do doador |
+> > > | doador no exterior, donatário no Brasil | domicílio do donatário (art. 16, II, a) |
+> > > | doador e donatário no exterior | onde está o bem (art. 16, II, b) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Repete o erro do TEC de 02/12 (SEFAZ-SP 2026): o domicílio do herdeiro tentando ocupar o lugar do domicílio do de cujus.
+> >
+> > > [!quote]- 📜 Texto literal — art. 155, § 1º, II, CF (EC 132/2023)
+> > > II – relativamente a bens móveis, títulos e créditos, compete ao Estado onde era domiciliado o de cujus, ou tiver domicílio o doador, ou ao Distrito Federal;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Impostos dos Estados e DF: ITCMD, energia e telecomunicações, IPVA (art. 155)]]
+> > > **Fonte:** `MATERIAS/P2 - Reforma Tributária.md:642`, `:647`, `:684`, `:2033–2035`
+
 ### 02/12
 
 > [!calendar]- 📅 02/12/2026 (1 dúvida · clique para expandir)
