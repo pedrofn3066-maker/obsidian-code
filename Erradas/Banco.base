@@ -1,0 +1,133 @@
+filters:
+  and:
+    - file.inFolder("Erradas/Banco")
+    - 'tipo == "erro-banco"'
+
+properties:
+  tema:
+    displayName: Erro
+  materia:
+    displayName: Matéria
+  secao:
+    displayName: Heading
+  origem:
+    displayName: Origem
+  banca:
+    displayName: Banca
+  marquei:
+    displayName: Marquei
+  gab:
+    displayName: Gab.
+  causa:
+    displayName: Causa
+  nivel:
+    displayName: Nível
+  situacao:
+    displayName: Situação
+  volta_em:
+    displayName: Volta em
+  erros_heading:
+    displayName: Erros no heading
+  caderno:
+    displayName: Caderno de erros
+
+views:
+  - type: table
+    name: "Ainda errando"
+    filters:
+      and:
+        - 'situacao == "ainda errando"'
+    order:
+      - data
+      - materia
+      - tema
+      - secao
+      - causa
+      - volta_em
+      - erros_heading
+    sort:
+      - property: volta_em
+        direction: ASC
+
+  - type: table
+    name: "Ilusões de saber"
+    filters:
+      and:
+        - 'causa == "ilusão de saber"'
+    order:
+      - data
+      - materia
+      - tema
+      - secao
+      - situacao
+      - volta_em
+    sort:
+      - property: data
+        direction: DESC
+
+  - type: table
+    name: "Por matéria"
+    groupBy:
+      property: materia
+      direction: ASC
+    order:
+      - data
+      - tema
+      - secao
+      - origem
+      - causa
+      - situacao
+    sort:
+      - property: data
+        direction: DESC
+
+  - type: table
+    name: "Reincidentes (3+ no heading)"
+    filters:
+      and:
+        - 'erros_heading >= 3'
+    groupBy:
+      property: secao
+      direction: ASC
+    order:
+      - data
+      - tema
+      - materia
+      - situacao
+      - erros_heading
+    sort:
+      - property: erros_heading
+        direction: DESC
+
+  - type: table
+    name: "Sem retreino"
+    filters:
+      and:
+        - 'situacao == "sem retreino"'
+    order:
+      - data
+      - materia
+      - tema
+      - secao
+      - origem
+      - banca
+      - caderno
+    sort:
+      - property: data
+        direction: DESC
+
+  - type: table
+    name: "Últimos 7 dias"
+    filters:
+      and:
+        - 'data >= today() - "7d"'
+    order:
+      - data
+      - materia
+      - tema
+      - origem
+      - causa
+      - situacao
+    sort:
+      - property: data
+        direction: DESC

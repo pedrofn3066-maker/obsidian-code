@@ -1,0 +1,33 @@
+---
+tipo: erro-banco
+data: 2026-11-23
+hora: "17:16"
+materia: "DIREITO ADMINISTRATIVO"
+caderno: "[[ERRO DIREITO ADMINISTRATIVO]]"
+origem: slot
+banca: ""
+id_tec: ""
+tema: "fim da culpa não alcança condenação transitada"
+marquei: "A"
+gab: "B"
+heading: "[[P1 - Direito Administrativo#Improbidade administrativa (Lei 8.429/92 com as alterações de 2021)]]"
+nota: "P1 - Direito Administrativo"
+secao: "Improbidade administrativa (Lei 8.429/92 com as alterações de 2021)"
+conceito: "Tema 1.199: fim da culpa retroage sem trânsito; não retroage com trânsito"
+conf: ""
+causa: ""
+nivel: "intermediário"
+lote: "P4"
+situacao: acertou depois
+volta_em: 2026-11-26
+erros_heading: 2
+---
+# fim da culpa não alcança condenação transitada
+
+Errei em 23/11/2026 às 17:16 · marquei A, gabarito B.
+
+Fonte: Treino de improbidade (Tema 1.199) pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova)
+
+Na matéria: [[P1 - Direito Administrativo#Improbidade administrativa (Lei 8.429/92 com as alterações de 2021)]]
+
+Entrada completa (enunciado e explicação): [[ERRO DIREITO ADMINISTRATIVO]], bloco de 23/11/2026.

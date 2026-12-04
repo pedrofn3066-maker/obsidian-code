@@ -2,7 +2,9 @@
   "useCache": true,
   "hideExcluded": false,
   "recencyBoost": "0",
-  "downrankedFoldersFilters": [],
+  "downrankedFoldersFilters": [
+    "Erradas/Banco"
+  ],
   "ignoreDiacritics": true,
   "ignoreArabicDiacritics": false,
   "indexedFileTypes": [],

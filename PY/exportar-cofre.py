@@ -67,6 +67,7 @@ def corta_em(V, path, marcador, extra="\n"):
 def limpar(V, manter_excalidraw=False):
     esvaziar_pasta(V, "Questoes/Diario")
     esvaziar_pasta(V, "Questoes/Aula")
+    esvaziar_pasta(V, "Erradas/Banco")
     esvaziar_pasta(V, "Painel/Dia", manter=("Dia.md",))
 
     # cadernos de erro: cabeçalho + seções vazias
@@ -290,7 +291,7 @@ Este é o cofre Obsidian **`nexus`**, exportado **limpo** (sem métricas pessoai
 - **Conteúdo:** `MATERIAS/`, `SEFAZ RS/`, `Questoes/Cadernos/`, `Questoes/Provas/`, `Questoes/Pontos/`, `Questoes/Discursivas/`, baralhos de flashcards em `Detalhes/Anki/`, `MATERIAL/`, `inbox/` e `wiki/`.
 - **Automação e Skills:** todos os scripts em `PY/` e todas as skills atualizadas em `.agents/skills/` (com link `.claude/skills -> ../.agents/skills`).
 - **Interface:** layout atual (`.obsidian/workspace.json`), todos os CSS snippets (`.obsidian/snippets/`), temas e configurações de plugins (`.obsidian/plugins/`, `.claudian/claudian-settings.json`).
-- **Zerados para o novo usuário:** `Questoes/Diario/`, `Questoes/Aula/`, `Erradas/ERRO *.md`, `Claude/`, `Agenda.md`, `Questoes/Capturas.md`, `Questoes/Duvidas.md`, `Detalhes/Anki/estado-flashcards.json`, `Detalhes/Painel/Histórico do progresso.md`, `Questoes/Discursivas/Pontos fracos.md`, `SEFAZ RS/Meta Guruja.md`, `feitos_questflow` em `Painel/Lacunas.md` e os painéis gerados (`Fechamento da semana`, `Fila de revisão por tópico`, `Agenda de releitura`).
+- **Zerados para o novo usuário:** `Questoes/Diario/`, `Questoes/Aula/`, `Erradas/ERRO *.md`, `Erradas/Banco/`, `Claude/`, `Agenda.md`, `Questoes/Capturas.md`, `Questoes/Duvidas.md`, `Detalhes/Anki/estado-flashcards.json`, `Detalhes/Painel/Histórico do progresso.md`, `Questoes/Discursivas/Pontos fracos.md`, `SEFAZ RS/Meta Guruja.md`, `feitos_questflow` em `Painel/Lacunas.md` e os painéis gerados (`Fechamento da semana`, `Fila de revisão por tópico`, `Agenda de releitura`).
 
 ---
 
