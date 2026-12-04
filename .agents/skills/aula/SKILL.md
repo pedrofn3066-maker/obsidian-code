@@ -125,7 +125,7 @@ Sem Palácio da Memória, a menos que ele peça (isso é do `/tutor`).
 
 **Layout no chat.** Cabeçalho `**1.** *(estilo FCC)*` e enunciado; **linha em branco**; alternativas em lista (`- **A)** texto`); termo-chave do comando em negrito (**correta**, **incorreta**, **exceto**); `---` entre itens.
 
-**Resposta com confiança.** Termine o lote com: `Responda numa linha, com ! se tiver certeza e ? se for chute: 1 X!, 2 X, 3 X?`. **O exemplo nunca traz letras reais**, só `X`. Aceite variações (`1b! 2d 3 errado?`); sem marca = confiança média, e não cobre a marca. Drill responde-se `certo`/`errado`. Certeza errada é **ilusão de saber**, o erro mais caro da prova; a marca vai para a coluna `Conf`.
+**Resposta com confiança.** Termine o lote com: `Responda numa linha, com ! se tiver certeza e ? se não tiver: 1 X!, 2 X?, 3 X?`. **O exemplo nunca traz letras reais**, só `X`. Aceite variações (`1b! 2d? 3 errado?`). **Desde 04/12/2026 toda resposta leva marca**: `!` = sei, `?` = não tenho certeza (dúvida ou chute). Resposta sem marca é corrigida normalmente (não trave a correção) e vai com `conf` vazio; na correção, uma linha lembra quais itens ficaram sem marca. O fechamento da semana mostra a calibração (acerto com `!`, com `?` e o quanto ficou sem marca). Drill responde-se `certo`/`errado`. Certeza errada é **ilusão de saber**, o erro mais caro da prova; a marca vai para a coluna `Conf`.
 
 **Rótulo e fonte.** `item ilustrativo (sem lastro de prova)` uma vez, no primeiro lote, valendo para todos. A Fonte vem **só na correção**: `nota:linha` e `PDF (arquivo, p. N)` ou `pdf-md:linha`. Item de redação literal sai da **fonte**, não do resumo. Se não consegue apontar a linha, não escreva o item. Nunca invente artigo, número, prazo ou exceção.
 

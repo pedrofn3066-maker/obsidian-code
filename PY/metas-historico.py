@@ -23,6 +23,12 @@ De onde vem cada coluna (nada é estimado):
         É uma aproximação da meta de headings novos, que conta só headings com texto das notas da grade.
   Dias com estudo
         dias da semana com pelo menos uma nota no Diario.
+  Simulado
+        itens de lote `SM…` (o /simulado) no log da /aula na semana. A grade prevê o simulado FCC
+        de domingo; semana fechada sem nenhum vira aviso na sugestão do fechamento.
+
+A sugestão (função `sugestao`, chamada pelo fechamento) também traz a calibração da marca de
+confiança dos últimos 7 dias de log (acerto com `!`, com `?` e quanto ficou sem marca).
 """
 import argparse
 import importlib.util
@@ -133,10 +139,49 @@ def carregar_metas():
     return metas
 
 
+def itens_aula():
+    """[(data, lote, conf, res)] de todas as linhas do log da /aula."""
+    out = []
+    for r in rv.indexar_aula():
+        try:
+            out.append((date.fromisoformat(r["arq"][:10]), r["lote"], r.get("conf", ""), r["res"]))
+        except ValueError:
+            continue
+    return out
+
+
+def calibracao(hoje, dias=7, itens=None):
+    """Linhas de markdown com o acerto por marca de confiança nos últimos `dias` de log."""
+    ini = hoje - timedelta(days=dias - 1)
+    its = [x for x in (itens if itens is not None else itens_aula()) if ini <= x[0] <= hoje]
+    if not its:
+        return [f"- **Calibração:** nenhum item no log da /aula de {ini:%d/%m} a {hoje:%d/%m}."]
+    grupos = {"!": [], "?": [], "": []}
+    for _, _, conf, res in its:
+        grupos["!" if "!" in conf else "?" if "?" in conf else ""].append(res == "certa")
+    def fmt(g, nome):
+        v = grupos[g]
+        return f"{nome} {sum(v)}/{len(v)} ({sum(v) / len(v):.0%})" if v else f"{nome} —"
+    ilus = sum(1 for ok in grupos["!"] if not ok)
+    L = [f"- **Calibração ({ini:%d/%m} a {hoje:%d/%m}, {len(its)} itens):** {fmt('!', 'certeza')}; "
+         f"{fmt('?', 'sem certeza')}; {len(grupos[''])} sem marca ({len(grupos['']) / len(its):.0%})."]
+    cert = grupos["!"]
+    if len(cert) >= 10 and sum(cert) / len(cert) < 0.9:
+        L.append(f"  - A certeza acertou menos de 90%: {ilus} ilusão(ões) de saber. `python3 PY/aula-fila.py --calibracao` "
+                 "mostra quais; elas vão primeiro na `/revisao`.")
+    duv = grupos["?"]
+    if len(duv) >= 10 and sum(duv) / len(duv) > 0.8:
+        L.append("  - O `?` acertou mais de 80%: você sabe mais do que acha nesses itens; pode marcar `!` com menos receio.")
+    if len(grupos[""]) / len(its) > 0.2:
+        L.append("  - Mais de 20% das respostas sem marca: marque `!` ou `?` em todas, senão a calibração não mede.")
+    return L
+
+
 def semanas(metas, hoje):
     """Uma entrada por semana já começada, da mais nova para a mais velha."""
     diario = ler_diario()
     prim = primeiros_treinos()
+    aula = itens_aula()
     out = []
     for s in sorted(metas, reverse=True):
         m = metas[s]
@@ -148,7 +193,8 @@ def semanas(metas, hoje):
         out.append({"seg": seg, "dom": dom, "meta": m["questoes"], "meta_novos": m["novos"],
                     "feitas": sum(x[1] for x in sem), "acertos": sum(x[2] for x in sem),
                     "novos": sum(1 for d in prim.values() if seg <= d <= dom),
-                    "dias": len({x[0] for x in sem}), "fechada": dom < hoje})
+                    "dias": len({x[0] for x in sem}), "fechada": dom < hoje,
+                    "simulado": sum(1 for d, lote, _, _ in aula if seg <= d <= dom and re.match(r"SM\d", lote))})
     return out
 
 
@@ -179,6 +225,14 @@ def sugestao(hoje, meta_atual=None):
         if len(acs) >= 2 and acs[0] < acs[1] - 0.05:
             L.append(f"- **Acerto caiu** de {acs[1]:.0%} para {acs[0]:.0%} na última semana fechada: antes de subir a carga, "
                      "priorize o retreino.")
+    if fechadas:
+        w = fechadas[0]
+        if not w["simulado"]:
+            L.append(f"- **Simulado:** nenhum na semana de {w['seg']:%d/%m} a {w['dom']:%d/%m}. O domingo da grade é de "
+                     "simulado FCC: rode a `/simulado` (20, 30 ou 40 questões) no próximo domingo.")
+        else:
+            L.append(f"- **Simulado:** {w['simulado']} questões na semana de {w['seg']:%d/%m}.")
+    L += calibracao(hoje)
     try:
         r = subprocess.run([sys.executable, str(RAIZ / "PY" / "erros-retreino.py"), "--resumo", "--hoje", hoje.isoformat()],
                            capture_output=True, text=True, check=True)
@@ -207,7 +261,8 @@ def main():
         pct = f"{w['feitas'] / w['meta']:.0%}" if w["meta"] else "—"
         ac = f"{w['acertos'] / w['feitas']:.0%}" if w["feitas"] else "—"
         linhas.append(f"| {w['seg']:%d/%m} a {w['dom']:%d/%m} | {'fechada' if w['fechada'] else 'em andamento'} | "
-                      f"{w['meta']} | {w['feitas']} | {pct} | {ac} | {w['meta_novos']} | {w['novos']} | {w['dias']} |")
+                      f"{w['meta']} | {w['feitas']} | {pct} | {ac} | {w['meta_novos']} | {w['novos']} | {w['dias']} | "
+                      f"{w['simulado'] or '—'} |")
 
     dados = {"versao": 1, "gerado_em": hoje.isoformat(),
              "metas": [metas[s] for s in sorted(metas)]}
@@ -216,8 +271,8 @@ def main():
          "Uma linha por semana: a meta que o [[Fechamento da semana]] gravou e o que foi feito. "
          "Gerado por `PY/metas-historico.py` (o fechamento roda o script sozinho); não edite à mão.", "",
          "| Semana | Situação | Meta de questões | Feitas | % da meta | Acerto | Meta de headings novos | "
-         "Headings de 1º treino | Dias com estudo |",
-         "| --- | --- | --- | --- | --- | --- | --- | --- | --- |"] + (linhas or ["| — | sem meta gravada | | | | | | | |"]) + [
+         "Headings de 1º treino | Dias com estudo | Simulado |",
+         "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |"] + (linhas or ["| — | sem meta gravada | | | | | | | | |"]) + [
          "",
          "> [!info]- De onde vêm os números",
          "> - **Meta**: `meta_semana` do fechamento daquela semana (existe desde 14/11/2026).",
@@ -225,6 +280,8 @@ def main():
          "domingo (cadernos do TEC e itens da /aula), como o card do 00 INÍCIO.",
          "> - **Headings de 1º treino**: headings que entraram no log da /aula pela primeira vez na semana. "
          "É uma aproximação: a meta conta só headings com texto das notas da grade.",
+         "> - **Simulado**: questões da `/simulado` (lotes `SM…` do log da /aula) na semana. A grade prevê o simulado "
+         "FCC de domingo.",
          "> - Semana **em andamento** ainda muda; o número fica fixo depois do domingo.",
          "",
          "## Dados", "", "Metas guardadas (lidas na próxima regeração; o fechamento só guarda a semana vigente).", "",

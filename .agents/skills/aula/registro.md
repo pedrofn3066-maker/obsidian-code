@@ -30,7 +30,7 @@ Se sair `ERRO: …`, nada foi gravado: corrija o JSON e rode de novo. Lote repet
 | `angulo` | `definição`, `caso prático`, `exceção`, `comparação` ou `sequência` (conta para o dominado: 2 certas seguidas em lotes e ângulos diferentes). |
 | `marcou`, `gab` | letra, ou `Certo`/`Errado` no drill. |
 | `estilo` | `FCC` (padrão) ou `drill`. |
-| `conf` | `!` certeza, `?` chute, vazio sem marca. |
+| `conf` | `!` certeza, `?` sem certeza (dúvida ou chute), vazio se ele não marcou (o relato avisa: lembre-o numa linha). |
 | `nivel` | `iniciante`, `intermediário` ou `avançado`. |
 | `questao` | só em questão leve de banco (`/caderno` e `/slot`): `<idCaderno>:Q<n>` (caderno do TEC) ou `<prova>#Q<n>` (prova resolvida, nome do arquivo sem `.md`), várias separadas por vírgula. |
 

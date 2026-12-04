@@ -511,6 +511,12 @@ def main():
               + (f" · tempo do lote: {seg_lote / 60:.0f} min" if seg_lote else "")]
     if aviso_tempo:
         relato.append(aviso_tempo)
+    # desde 04/12/2026 toda resposta leva ! ou ? (calibração da semana no fechamento); só avisa,
+    # para não travar bateria grande da /slot ou da /caderno
+    sem_marca = sum(1 for ln in linhas_log if not ln[COLUNAS.index("Conf")].strip())
+    if sem_marca:
+        relato.append(f"Marca de confiança: {sem_marca} de {len(linhas_log)} item(ns) sem ! ou ?; "
+                      "lembre o Pedro numa linha de marcar todas as respostas.")
     if puladas and not novas:
         print(relato[0] + "\nNada novo: o lote já estava registrado (não regravei caderno nem Claude/).")
         return

@@ -328,6 +328,35 @@ def meta_semana(seg, rodizios, hoje):
             "novos": sum(v["novos"] for v in blocos.values()), "blocos": blocos}
 
 
+def equilibrio(blocos):
+    """Alerta de equilíbrio por peso: questões por ponto da prova em JANELA dias, bloco a bloco,
+    contra a média. Só avisa (o ranking continua pelo ganho potencial)."""
+    tot_q = sum(b["questoes"] for b in blocos)
+    tot_p = sum(b["pontos"] for b in blocos if b["pontos"])
+    if not tot_q or not tot_p:
+        return []
+    media = tot_q / tot_p
+    pouco, muito = [], []
+    for b in sorted(blocos, key=lambda b: b["questoes"] / b["pontos"] if b["pontos"] else 0):
+        if not b["pontos"]:
+            continue
+        r = b["questoes"] / b["pontos"]
+        txt = f"{b['bloco']} ({r:.0f} por ponto, {b['pontos']} pontos)"
+        if r < media * 0.5:
+            pouco.append(txt)
+        elif r > media * 2:
+            muito.append(txt)
+    L = []
+    if pouco:
+        L.append(f"- **Equilíbrio por peso ({JANELA} dias):** a média é {media:.0f} questões por ponto da prova. "
+                 f"Abaixo da metade: {'; '.join(pouco)}. Ponto de prova vale igual em qualquer bloco: "
+                 "puxe esses na escolha dos rodízios e do *Completar o slot*.")
+    if muito:
+        L.append(f"- **Acima do dobro da média:** {'; '.join(muito)}. Se o acerto já passa da meta, dá para tirar "
+                 "tempo dele.")
+    return L
+
+
 def montar(hoje, seg):
     cads, blocos, por_bloco, notas, reforco, avisos, media = calcular(hoje)
     antigo = ler_antigo()
@@ -379,7 +408,7 @@ def montar(hoje, seg):
     except Exception as e:  # noqa: BLE001
         sug = [f"- (sugestão indisponível: {e})"]
     L += ["", "### Sugestão para a semana", "",
-          "Lida do [[Histórico de metas]] e do banco de erros (`Erradas/Banco/`).", ""] + sug
+          "Lida do [[Histórico de metas]] e do banco de erros (`Erradas/Banco/`).", ""] + equilibrio(blocos) + sug
     L += ["", f"**Prioridade da semana:** {', '.join(f'{i}. {b}' for i, b in enumerate(top, 1))}.", "",
           "## Slots da semana", "",
           "`#` é a posição do bloco no ranking. Rodízios de S5 mostram a matéria escolhida.", "",

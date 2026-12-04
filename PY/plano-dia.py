@@ -1450,6 +1450,39 @@ def cobertura_aula(stem, hoje):
     return sum(1 for _, _, txt, _ in folhas if chave_heading(txt) in treinados), len(folhas)
 
 
+_INCID = None
+
+
+def incidencia_fcc():
+    """{(nota, chave_heading): quantas vezes a FCC cobrou}: questões de prova FCC resolvida
+    (Questoes/Provas/FCC*.md) que marcam o heading, mais o `vezes` dos pontos FCC de
+    Questoes/Pontos/Banco/. Serve só para ordenar os headings nunca treinados."""
+    global _INCID
+    if _INCID is not None:
+        return _INCID
+    _INCID = {}
+    marc = re.compile(r"(?m)^> > \[\[([^\]#|]+)#([^\]|]+)\]\] — (?:marcado|mapeado|aviso)")
+    for arq in sorted((VAULT / "Questoes" / "Provas").glob("FCC*.md")):
+        for nota, head in marc.findall(arq.read_text(encoding="utf-8")):
+            k = (nfc(nota.strip()), chave_heading(head))
+            _INCID[k] = _INCID.get(k, 0) + 1
+    for arq in (VAULT / "Questoes" / "Pontos" / "Banco").glob("*.md"):
+        txt = arq.read_text(encoding="utf-8")[:2000]
+        b = re.search(r"(?m)^banca: (.*)$", txt)
+        if not b or "FCC" not in b.group(1):
+            continue
+        nota = re.search(r'(?m)^nota: "?([^"\n]+)"?$', txt)
+        sec = re.search(r'(?m)^secao: "?([^"\n]+)"?$', txt)
+        # vezes = nº de questões do ponto; conta pelos ids, porque em alguns pontos o campo `vezes`
+        # saiu com os números das questões grudados (ex.: 6192021222324)
+        ids = re.search(r"(?m)^ids: \[(.*)\]$", txt)
+        n = len(re.findall(r'"\d+"', ids.group(1))) if ids else 0
+        if nota and sec:
+            k = (nfc(nota.group(1).strip()), chave_heading(sec.group(1)))
+            _INCID[k] = _INCID.get(k, 0) + max(n, 1)
+    return _INCID
+
+
 def completar(pares, secoes, sobra, hoje, cota_nunca=1):
     """Linhas que enchem o tempo livre do slot. Cada uma: dict(nota, heading, tipo, n, exemplos, min,
     ilusao, feito). Devolve (linhas que cabem, quantas ficaram de fora, minutos usados)."""
@@ -1488,13 +1521,17 @@ def completar(pares, secoes, sobra, hoje, cota_nunca=1):
                        "exemplos": [c["texto"] for c in cs[:2]], "min": min(max(len(cs) * MIN_CONCEITO, 6), 20),
                        "feito": kh in {b for a, b in hoje_feitos if a == stem},
                        "ordem": (0, -ilusao, -len(cs))})
+    incid = incidencia_fcc()
     for stem, (n, cands) in notas.items():
         for i, nv, txt, proprio in folhas_com_texto(n, cands):
             kh = chave_heading(txt)
             if (stem, kh) in treinados or (stem, kh) in no_plano:
                 continue
+            # nunca treinado: primeiro o que a FCC mais cobrou (provas FCC + pontos dos cadernos FCC),
+            # depois a ordem da nota
+            fcc = incid.get((stem, kh), 0)
             linhas.append({"nota": n, "heading": (i, nv, txt), "tipo": "nunca", "n": proprio, "ilusao": 0,
-                           "exemplos": [], "min": MIN_NUNCA, "feito": False, "ordem": (1, 0, i)})
+                           "fcc": fcc, "exemplos": [], "min": MIN_NUNCA, "feito": False, "ordem": (1, -fcc, i)})
     linhas.sort(key=lambda l: l["ordem"])
     # a fila de vencidos é longa e engoliria o slot todo: `cota_nunca` headings sem treino têm vaga
     # garantida (2 no slot de leitura nova, 1 nos outros), senão a cobertura da nota nunca avança
@@ -1531,6 +1568,8 @@ def completar_txt(l):
             motivo += ": " + "; ".join(e if len(e) <= 110 else e[:107] + "…" for e in l["exemplos"])
     else:
         motivo = f"tem texto ({l['n']} linhas) e nunca foi treinado na /aula: leia o trecho e faça um lote iniciante"
+        if l.get("fcc"):
+            motivo += f" (a FCC cobrou {l['fcc']}x)"
     return titulo, motivo
 
 
