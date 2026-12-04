@@ -158,7 +158,9 @@ Sem Palácio da Memória, a menos que ele peça (isso é do `/tutor`).
 
 Abaixo, o placar (`2 de 3`) e uma a duas linhas de **diagnóstico**: o que os erros têm em comum (termo trocado, contaminação de outra regra, desconfiança de item literal, confusão de número), quantas ilusões de saber e chutes certos. Sem elogio vazio.
 
-**Concluído** quando a mensagem final da vez é texto puro e traz correção, tabela, placar, diagnóstico, relato e a pergunta do Passo 6.
+**Causa do erro (desde 04/12/2026):** se houve erro sem `!`, feche a correção com uma linha pedindo a causa, na ordem dos erros: *"Causa dos erros 2 e 4: d (não sabia), a (desatenção) ou e (exceção)? Pode responder junto com o próximo passo, ex.: `sim, d a`."* Erro com `!` já é ilusão de saber e não se pergunta. Quando ele responder, grave **antes de qualquer outra coisa** com `python3 PY/aula-registrar.py --causa <AAAA-MM-DD> <lote> "d, a"` (um valor por linha errada do lote, na ordem do log; com `!` use `!`). Se ele não responder, siga sem insistir: o erro fica sem causa.
+
+**Concluído** quando a mensagem final da vez é texto puro e traz correção, tabela, placar, diagnóstico, relato, o pedido de causa (se houve erro sem `!`) e a pergunta do Passo 6.
 
 "Acertei tudo?" no meio do estudo: responda com a tabela parcial daquele lote. O **relatório geral** só sai no fim (Passo 8).
 

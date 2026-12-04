@@ -4,7 +4,7 @@ Roda sozinho, sem pedir "sim", **antes** da mensagem da correção (ordem fixa d
 
 ```bash
 python3 PY/aula-registrar.py - <<'JSON'
-{ "lote": "3", "origem": "/aula", "itens": [ … ] }
+{ "lote": "3", "origem": "/aula", "inicio": "14:05", "itens": [ … ] }
 JSON
 ```
 
@@ -14,7 +14,11 @@ Se sair `ERRO: …`, nada foi gravado: corrija o JSON e rode de novo. Lote repet
 
 ## Campos
 
-**Do lote:** `lote` (`1`, `2`… na `/aula`; `R1`… `/revisao`; `P1`… `/slot`; `V1`… `/vespera`; `CD1`… `/caderno`), `origem` (entra no título da entrada: `/aula`, `/revisao S1`, `/slot S3`), `hora` opcional.
+**Do lote:** `lote` (`1`, `2`… na `/aula`; `R1`… `/revisao`; `P1`… `/slot`; `V1`… `/vespera`; `CD1`… `/caderno`), `origem` (entra no título da entrada: `/aula`, `/revisao S1`, `/slot S3`), `inicio` (ver abaixo) e `hora` opcional (só entra no título da entrada de erro).
+
+**Causa (desde 04/12/2026):** item errado aceita `causa` (`d` não sabia, `a` desatenção, `e` exceção, `!` tinha certeza) quando ela já é conhecida no registro; errado com `conf: "!"` vira `confianca` sozinho. O normal é a causa chegar depois da correção: aí rode `python3 PY/aula-registrar.py --causa <AAAA-MM-DD> <lote> "d, a"` (um valor por linha errada do lote, na ordem do log). Vai na coluna `Causa` do log, vira o `erro_tipo` da nota `(aula)` do Diario e a `causa` do banco de erros.
+
+**Tempo (desde 04/12/2026):** ao **mostrar** as questões do lote (ou da bateria), rode `date +%H:%M` e guarde a saída; no registro, mande-a como `"inicio"`. O script divide o tempo do lote (até 180 min) pelos itens, grava na coluna `Seg` do log, e o `aula-diario.py` soma isso no `tempo_min` do Diario. O fim é o relógio da máquina na hora do registro, então use o `date` da mesma máquina que roda o script (na nuvem o relógio é UTC, e tudo bem: só a diferença conta). Lote sem `inicio` fica sem tempo, e o relato avisa.
 
 **De cada item:**
 

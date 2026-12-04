@@ -31,6 +31,7 @@ Mostre **sempre** estas opções em toda sessão. Pergunte numa linha, com opç�
 - **só S1**: pare depois do Passo 1;
 - **uma matéria**: o recorte pedido, no Passo 2;
 - **simulado**: depois do S1, 10 a 20 itens no nível avançado (Passo 2), resposta no fim, correção só depois do último.
+- **retreino de erros** (desde 04/12/2026): pula o S1 e o painel; a fila vem de `python3 PY/erros-retreino.py [--materia "<MATÉRIA>"] [--n 6]`, que lê o banco de erros (`Erradas/Banco/`) e lista, por heading, os erros **sem retreino** e os que seguem **ainda errando**, com ilusão de saber primeiro. Uma rodada de 5 itens por vez, um heading por item (ou dois itens no mesmo heading quando ele tem 3+ erros), sempre em **ângulo diferente** do erro original e no nível intermediário; o item vai no heading listado. Leia a entrada completa no `ERRO *.md` só do erro que virar item. Erro que vira acerto sai da lista sozinho, porque o banco é regerado no fim de cada lote.
 
 **Concluído** quando tempo e modo estão definidos.
 
