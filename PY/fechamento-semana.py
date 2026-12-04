@@ -371,6 +371,15 @@ def montar(hoje, seg):
         m = ms["blocos"][b["bloco"]]
         cob = f"{m['treinados']} de {m['headings']}" + (f" ({m['treinados'] / m['headings']:.0%})" if m["headings"] else "")
         L.append(f"| {b['bloco']} | {m['min'] or 'sem slot'} | {m['questoes'] or '—'} | {m['novos'] or '—'} | {cob} |")
+    try:  # sugestão de carga e de matérias (PY/metas-historico.py); se falhar, o fechamento segue sem ela
+        _sm = importlib.util.spec_from_file_location("metas_historico", AQUI / "metas-historico.py")
+        _mh = importlib.util.module_from_spec(_sm)
+        _sm.loader.exec_module(_mh)
+        sug = _mh.sugestao(hoje, ms["total"])
+    except Exception as e:  # noqa: BLE001
+        sug = [f"- (sugestão indisponível: {e})"]
+    L += ["", "### Sugestão para a semana", "",
+          "Lida do [[Histórico de metas]] e do banco de erros (`Erradas/Banco/`).", ""] + sug
     L += ["", f"**Prioridade da semana:** {', '.join(f'{i}. {b}' for i, b in enumerate(top, 1))}.", "",
           "## Slots da semana", "",
           "`#` é a posição do bloco no ranking. Rodízios de S5 mostram a matéria escolhida.", "",

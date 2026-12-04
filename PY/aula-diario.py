@@ -19,6 +19,10 @@ Regras:
   - `origem: aula`; `banca` = IBAM, FCC ou mista (drill não conta como banca).
   - `tempo_min` = soma da coluna `Seg` do log (desde 04/12/2026, o aula-registrar.py grava o tempo de cada
     lote dividido pelos itens quando o lote traz `inicio`). Sem `Seg` no dia, fica o valor que já estava.
+  - `erro_tipo` = causa mais frequente da coluna `Causa` do log nos erros da matéria no dia (desde
+    04/12/2026; `confianca` conta como `desconhecimento`, empate fica com `desconhecimento`). Sem causa
+    no log, fica o valor que já estava. Os contadores do QuestFlow (`erros_*`) não são gravados aqui,
+    para as notas da /aula não entrarem no painel Lacunas.
   - Idempotente: regera a nota a partir do log. Preserva `slot`, `tempo_min` (quando o log não tem tempo),
     `erro_tipo` e `tec` se o Pedro já os tiver preenchido. Linhas repetidas (mesmo lote, heading e conceito) contam uma vez.
   - Nunca toca em notas do TEC (`origem: TEC (importado)`), só nas que terminam em ` (aula).md`.
@@ -36,6 +40,8 @@ AULA = VAULT / "Questoes" / "Aula"
 DIARIO = VAULT / "Questoes" / "Diario"
 PASTAS_NOTAS = [VAULT / "MATERIAS", VAULT / "LTM ISS SANTOS", VAULT / "SEFAZ RS"]
 PRESERVAR = ("slot", "tempo_min", "erro_tipo", "tec")
+CAUSA_ERRO_TIPO = {"desconhecimento": "desconhecimento", "confianca": "desconhecimento",
+                   "desatencao": "desatencao", "excecao": "excecao"}
 
 RE_LINK = re.compile(r"\[\[([^\]#|]+)(?:#([^\]|]+))?(?:\|[^\]]*)?\]\]")
 
@@ -137,6 +143,10 @@ def gerar(dia, rows):
         acertos = sum(1 for _, r in itens if r.get("resultado", "").strip().lower() == "certa")
         # tempo: soma da coluna Seg do log (tempo do lote dividido pelos itens, gravado pelo aula-registrar.py)
         seg = sum(int(r["seg"]) for _, r in itens if r.get("seg", "").strip().isdigit())
+        # causa dominante dos erros (coluna Causa do log); confiança conta como desconhecimento (a regra estava errada)
+        causas = [CAUSA_ERRO_TIPO.get(r.get("causa", "").strip(), "") for _, r in itens
+                  if r.get("resultado", "").strip().lower() != "certa"]
+        causas = [c for c in causas if c]
         por_heading = OrderedDict()
         for h, r in itens:
             a, t = por_heading.get(limpa(h), (0, 0))
@@ -149,6 +159,9 @@ def gerar(dia, rows):
         antigo = campos_existentes(caminho)
         if seg:
             antigo["tempo_min"] = str(max(1, round(seg / 60)))
+        if causas:
+            cont = {c: causas.count(c) for c in set(causas)}
+            antigo["erro_tipo"] = max(cont, key=lambda c: (cont[c], c == "desconhecimento"))
         fm = ["---", "tipo: caderno", f"data: {dia.isoformat()}", f"materia: {q(materia)}",
               f"bloco: {q(bloco_da_nota(stem))}" if bloco_da_nota(stem) else "bloco:", "assuntos:"]
         fm += [f"  - {q(h)}" for h in por_heading]

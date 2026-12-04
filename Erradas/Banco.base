@@ -66,6 +66,24 @@ views:
         direction: DESC
 
   - type: table
+    name: "Por causa"
+    filters:
+      and:
+        - 'causa != ""'
+    groupBy:
+      property: causa
+      direction: ASC
+    order:
+      - data
+      - materia
+      - tema
+      - secao
+      - situacao
+    sort:
+      - property: data
+        direction: DESC
+
+  - type: table
     name: "Por matéria"
     groupBy:
       property: materia
