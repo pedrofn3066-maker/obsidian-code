@@ -217,6 +217,7 @@
     "opencode": "normal"
   },
   "enableAutoScroll": true,
+  "enableFlavorTexts": true,
   "deferMathRenderingDuringStreaming": true,
   "pluginRenderedFenceLanguages": [],
   "expandFileEditsByDefault": false,
@@ -226,6 +227,7 @@
   "enableDualPane": false,
   "dualPaneSide": "right",
   "restoreTabsOnStartup": true,
+  "allowPluginAPIActions": false,
   "skillsSynced": true,
   "sessionManagerOrganization": "list",
   "sessionManagerSort": "last-updated",
