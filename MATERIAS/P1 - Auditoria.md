@@ -929,7 +929,7 @@ O PDF resume: um é contabilizado, mas não existe; o outro existe, mas não é 
 
 **Presunções legais: o detalhe do TEC** *(pp. 5–7; o PDF cita acórdãos do Conselho de Contribuintes e não indica o artigo da lei)*
 
-**Saldo credor de Caixa.** A escrituração que indica saldo credor de Caixa constitui <mark style="background:rgba(240, 200, 0, 0.2)">presunção legal de omissão de receitas</mark> *(p. 5)*. Na reconstituição do saldo, excluem-se valores de cheques que, embora destinados a suprir a conta, foram compensados por depósitos bancários; se ainda resultar saldo credor, presume-se receita omitida e não tributada.
+**Saldo credor de Caixa.** A escrituração que indica saldo credor de Caixa constitui <mark style="background:rgba(240, 200, 0, 0.2)">presunção legal de omissão de receitas</mark> *(p. 5)*. Na reconstituição do saldo, <mark style="background:rgba(255,0,0,0.25)">excluem-se valores de cheques</mark> que, embora destinados a suprir a conta, foram compensados por depósitos bancários; se ainda resultar saldo credor, presume-se receita omitida e não tributada.
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q53 (gab. E · preliminar)
 > **Trecho usado:** "A escrituração que indica saldo credor de Caixa constitui presunção legal de omissão de receitas"
@@ -937,7 +937,7 @@ O PDF resume: um é contabilizado, mas não existe; o outro existe, mas não é 
 > **Lastro:** PDF p. 15 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q53]]
 
 > [!quote]- Texto literal: reconstituição do Caixa (Acórdão 107-04.318, conforme o PDF, p. 5)
-> "Se a reconstituição do saldo da conta Caixa, mediante a exclusão de valores representados por cheques que, embora destinados a suprir esta conta, foram compensados em razão de depósitos bancários, resultar saldo credor, presume-se que o respectivo valor tem origem em receitas emitidas e não tributadas." [Acórdão 107-04.318 – 1º CC-MF/7ª Câmara de 20/0897]
+> "Se a reconstituição do saldo da conta Caixa, mediante a <mark style="background:rgba(255,0,0,0.25)">exclusão de valores representados por cheques</mark> que, embora destinados a suprir esta conta, foram compensados em razão de depósitos bancários, resultar saldo credor, presume-se que o respectivo valor tem origem em receitas emitidas e não tributadas." [Acórdão 107-04.318 – 1º CC-MF/7ª Câmara de 20/0897]
 
 **Suprimentos não comprovados.** Provada a omissão de receita (por indícios na escrituração ou outro elemento de prova), a autoridade pode **arbitrá-la** pelo valor dos recursos de Caixa fornecidos por administradores, sócios de sociedade não anônima, titular de empresa individual ou acionista controlador, se a efetividade da entrega e a origem não forem comprovadas *(p. 5)*. Vale para empréstimo e para aumento de capital; a prova exige documentação hábil, idônea e coincidente em datas e valores.
 

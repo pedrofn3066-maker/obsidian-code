@@ -26,6 +26,114 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 03/12
+
+> [!calendar]- 📅 03/12/2026 (4 dúvidas · clique para expandir)
+> > [!question]- 03/12 15:58 · Estatística · Treino de Probabilidade da União pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — eventos mutuamente excludentes com P>0 nunca são independentes
+> > Dois eventos A e B de um mesmo espaço amostral têm probabilidades estritamente positivas (P(A) > 0 e P(B) > 0). Sobre independência e exclusão mútua, assinale a alternativa incorreta.
+> >
+> > (A) Se A e B são mutuamente excludentes, então P(A ∩ B) = 0 e P(A ∪ B) = P(A) + P(B).
+> > (B) Se A e B são independentes, então P(A ∩ B) = P(A)·P(B) e P(B | A) = P(B).
+> > (C) <mark style="background:#affad1">Se A e B são mutuamente excludentes, eles podem ser simultaneamente independentes desde que P(A) + P(B) <= 1.</mark>
+> > (D) Se A e B são independentes, então seus complementares A^c e B^c também são eventos independentes.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">Se A e B são mutuamente excludentes, então P(B | A) = 0, o que os torna dependentes.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Com P(A) > 0 e P(B) > 0, eventos ==mutuamente excludentes nunca são independentes== (e vice-versa): se são excludentes, P(A ∩ B) = 0, enquanto a independência exigiria P(A ∩ B) = P(A)·P(B) > 0 — contradição. A alternativa (E) está correta porque, se A ocorre, B não pode ocorrer: <span class="g-cond">P(B | A) = 0 ≠ P(B)</span>, o que prova dependência forte. A incorreta é (C), pois P(A) + P(B) <= 1 não torna possível conciliar P(A ∩ B) = 0 com P(A)·P(B) > 0.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Propriedade | Independentes | Mutuamente excludentes (P > 0) |
+> > > |---|---|---|
+> > > | Interseção | P(A ∩ B) = P(A)·P(B) > 0 | P(A ∩ B) = 0 |
+> > > | Condicional | P(B \| A) = P(B) | P(B \| A) = 0 (fortemente dependentes) |
+> > > | União | P(A) + P(B) − P(A)·P(B) | P(A) + P(B) |
+> > > | Podem ser ambos? | Nunca (com P > 0) | Nunca (com P > 0) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Achar que mutuamente excludentes são 'independentes' por não terem interseção — é o oposto: se um ocorre, o outro zera (P(B|A)=0), logo são fortemente dependentes. Reincidente (errou em 13/10).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Estatística#Probabilidade da União]]
+> > > **Fonte:** MATERIAS/P1 - Estatística.md:856-857, 891-899
+>
+> > [!question]- 03/12 21:57 · Estatística · Treino de Distribuições Contínuas pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — regra empírica da normal (μ±2σ é 95%, não 68%) e aproximação Binomial→Poisson
+> > Em um sistema de monitoramento fiscal, 2% das declarações apresentam erros graves, e os valores de ICMS por operação seguem distribuição normal com média de R$ 80.000 e desvio padrão de R$ 10.000. Ao configurar os alertas, é correto afirmar que
+> >
+> > (A) notas acima de R$ 110.000 excedem três desvios padrão acima da média, o que atinge cerca de 5% da população total na normal.
+> > (B) a distribuição Exponencial prevê o valor total de ICMS mensal, pois a soma de variáveis independentes converge para decaimento constante.
+> > (C) <mark style="background:#affad1">o número de erros graves em lotes de 500 declarações segue Binomial (n = 500, p = 0,02), podendo ser aproximado por Poisson com λ = n·p = 10.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">o intervalo entre R$ 60.000 e R$ 100.000 cobre, pela regra empírica da normal, aproximadamente 68% de todas as operações fiscais.</mark>
+> > (E) a probabilidade de encontrar a primeira declaração irregular após a 10ª tentativa é calculada pela Binomial (n = 10, p = 0,02).
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Pela ==regra empírica da normal==, <span class="g-num">68%</span> estão em μ ± 1σ (R$ 70.000 a R$ 90.000), <span class="g-num">95%</span> em μ ± 2σ (R$ 60.000 a R$ 100.000) e <span class="g-num">99,7%</span> em μ ± 3σ (R$ 50.000 a R$ 110.000). A alternativa (D) erra ao atribuir 68% ao intervalo de ±2σ. A correta é (C): com n = 500 grande e p = 0,02 pequeno, a Binomial aproxima-se por ==Poisson com λ = n·p = 10==.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Intervalo | Desvios padrão | Regra empírica | Valores (μ=80k, σ=10k) |
+> > > |---|---|---|---|
+> > > | μ ± 1σ | 1σ | ≈ 68% | R$ 70.000 a R$ 90.000 |
+> > > | μ ± 2σ | 2σ | ≈ 95% | R$ 60.000 a R$ 100.000 |
+> > > | μ ± 3σ | 3σ | ≈ 99,7% | R$ 50.000 a R$ 110.000 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar 95% (μ±2σ) por 68% (μ±1σ) sem contar quantos desvios padrão cabem no intervalo. Reincidente (errou em 05/11).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Estatística#Distribuições Contínuas]]
+> > > **Fonte:** MATERIAS/P1 - Estatística.md:1137-1141; 108833083:Q104 (FCC 2026 SEFAZ-MT)
+>
+> > [!question]- 03/12 21:57 · Estatística · Treino de Teorema da Probabilidade Total pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — probabilidade total em árvore com quatro caminhos
+> > Chove em 1/3 dos dias. Dado que chove, há trânsito pesado com probabilidade 1/2; dado que não chove, há trânsito pesado com probabilidade 1/4. A probabilidade de atraso é: 1/2 com chuva e trânsito pesado; 1/8 sem chuva e sem trânsito pesado; e 1/4 nas outras duas situações (chuva sem trânsito, ou sem chuva com trânsito). Em um dia qualquer, a probabilidade de atraso é
+> >
+> > (A) <mark style="background:#affad1">11/48</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">7/48</mark>
+> > (C) 19/48
+> > (D) 17/48
+> > (E) 13/48
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > No ==Teorema da Probabilidade Total== em árvore, somam-se os quatro caminhos completos: chuva (1/3) dá (1/2·1/2 + 1/2·1/4) = 3/8, contribuindo com (1/3)·(3/8) = <span class="g-num">6/48</span>; sem chuva (2/3) dá (1/4·1/4 + 3/4·1/8) = 5/32, contribuindo com (2/3)·(5/32) = <span class="g-num">5/48</span>. Total = 6/48 + 5/48 = ==11/48== (A), não 7/48 (B).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Esquecer um dos ramos intermediários ou errar o denominador comum (48) ao somar os quatro caminhos da árvore.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Estatística#Teorema da Probabilidade Total]]
+> > > **Fonte:** Questoes/Provas/FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos).md:281-299
+>
+> > [!question]- 03/12 21:57 · Estatística · Treino de Distribuições Contínuas pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — diferença de normais independentes soma as variâncias (nunca subtrai)
+> > Duas variáveis aleatórias independentes seguem distribuição Normal: X1 ~ N(μ1 = 50, σ1² = 9) e X2 ~ N(μ2 = 30, σ2² = 16). Definindo-se D = X1 - X2, é correto afirmar que D segue distribuição Normal com
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">média 20 e variância 7, pois a subtração das variáveis reduz a variância pela diferença |σ1² - σ2²|.</mark>
+> > (B) média 20 e desvio padrão 7, pois somam-se os desvios padrão (σ1 + σ2 = 3 + 4).
+> > (C) <mark style="background:#affad1">média 20 e desvio padrão 5, pois a diferença de normais independentes subtrai as médias e soma as variâncias.</mark>
+> > (D) média 80 e variância 25, pois tanto as médias quanto as variâncias são somadas em combinações lineares.
+> > (E) média 20 e desvio padrão 1, pois o desvio padrão resultante é |σ1 - σ2|.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Na ==diferença de normais independentes== (D = X1 − X2), as médias se subtraem (μD = 50 − 30 = 20), mas as ==variâncias sempre se somam==: <span class="g-cond">Var(X1 − X2) = Var(X1) + Var(X2)</span> = 9 + 16 = 25, logo o desvio padrão é σD = √25 = 5 (C). A alternativa (A) cai na armadilha clássica de subtrair as variâncias (|9 − 16| = 7), pois Var(−X2) = (−1)²·Var(X2) = +Var(X2).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Operação (X1, X2 indep.) | Média | Variância | Desvio padrão |
+> > > |---|---|---|---|
+> > > | X1 + X2 | μ1 + μ2 | σ1² + σ2² | √(σ1² + σ2²) |
+> > > | X1 − X2 | μ1 − μ2 | σ1² + σ2² (SOMA!) | √(σ1² + σ2²) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Subtrair as variâncias na diferença X1 − X2 — a incerteza sempre acumula porque (−1)² = +1. Reincidente (errou em 19/11, 22/11 e agora 03/12 — 3ª vez!).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Estatística#Distribuições Contínuas]]
+> > > **Fonte:** MATERIAS/P1 - Estatística.md:1166-1169
+
 ### 26/11
 
 > [!calendar]- 📅 26/11/2026 (1 dúvida · clique para expandir)

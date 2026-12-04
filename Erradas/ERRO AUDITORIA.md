@@ -30,6 +30,39 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 03/12
+
+> [!calendar]- 📅 03/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 03/12 14:56 · Auditoria · Treino de Presunção de omissão de receitas pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — saldo credor de caixa e reconstituição
+> > Sobre o saldo credor de caixa como presunção legal de omissão de receitas, assinale a alternativa incorreta.
+> >
+> > (A) Em condições normais, a conta Caixa não pode apresentar saldo credor, sendo o caso clássico a receita de vendas à vista não escriturada para evitar tributação.
+> > (B) <mark style="background:#affad1">A omissão do registro contábil de pagamentos a fornecedores feitos em dinheiro é causa típica de saldo credor de caixa, por reduzir indevidamente o saldo devedor da conta.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">Na reconstituição do saldo da conta Caixa, excluem-se os valores de cheques que, embora destinados a suprir a conta, foram compensados por depósitos bancários.</mark>
+> > (D) Se, após a reconstituição do saldo da conta Caixa, ainda resultar saldo credor, presume-se que o valor tem origem em receitas omitidas e não tributadas.
+> > (E) A manutenção de passivo fictício e a existência de ativo oculto podem decorrer de um saldo credor de caixa que a empresa tenta evitar ou encobrir.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O ==saldo credor de caixa== decorre da omissão de ==recebimentos== (vendas à vista não escrituradas), enquanto os pagamentos continuam sendo lançados. Omitir o registro de pagamentos a fornecedores deixa de creditar o Caixa, mantendo o saldo ==devedor/superavaliado== — nunca credor (por isso a B é a incorreta). A C está correta: na reconstituição do Caixa, <span class="g-cond">excluem-se valores de cheques</span> destinados a suprir a conta que foram compensados por depósitos bancários.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Omissão | Efeito na conta Caixa | Resultado |
+> > > | --- | --- | --- |
+> > > | Recebimento (venda à vista) omitido | Falta débito no Caixa | Saldo credor (estouro de caixa) |
+> > > | Pagamento (compra/despesa) omitido | Falta crédito no Caixa | Caixa superavaliado (saldo devedor) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (errou em 15/11 e 16/11): desconfiou da regra correta de reconstituição do Caixa (exclusão de cheques compensados) e deixou passar a inversão de sinal da omissão de pagamentos.
+> >
+> > > [!quote]- 📜 Texto literal — Reconstituição do Caixa (Acórdão 107-04.318)
+> > > Se a reconstituição do saldo da conta Caixa, mediante a exclusão de valores representados por cheques que, embora destinados a suprir esta conta, foram compensados em razão de depósitos bancários, resultar saldo credor, presume-se que o respectivo valor tem origem em receitas emitidas e não tributadas.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)]]
+> > > **Fonte:** MATERIAS/P1 - Auditoria.md:909,932,940
+
 ### 01/12
 
 > [!calendar]- 📅 01/12/2026 (1 dúvida · clique para expandir)

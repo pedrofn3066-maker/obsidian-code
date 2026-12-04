@@ -8,6 +8,35 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 03/12
+
+> [!question]- 03/12/2026 · P2 - Contabilidade Avançada e de Custos · zona cinzenta entre política e estimativa resolve-se pela estimativa (prospectiva) (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Na zona cinzenta entre ==política contábil== e ==estimativa contábil==, o CPC 23 desempata sempre pela ==estimativa== (efeito prospectivo). Retroagir sem certeza distorceria comparativos; por isso a norma evita aplicação retrospectiva na dúvida.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]] — MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1866
+
+> [!question]- 03/12/2026 · P2 - Contabilidade Avançada e de Custos · Conta Mista de Mercadorias recebe EI e Compras a débito e Vendas a crédito (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Na ==Conta Mista de Mercadorias== (inventário periódico), pense como conta de estoque + resultado: ==EI e Compras a débito== (entradas) e ==Vendas a crédito== (saídas). Já a fórmula CMV = EI + CL − EF é sempre verdadeira no inventário periódico.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Dinâmica Contábil: Inventário Permanente × Periódico]] — MATERIAS/P2 - Contabilidade Avançada e de Custos.md:7703-7705
+
+> [!question]- 03/12/2026 · P2 - Contabilidade Avançada e de Custos · devolução de vendas reintegra estoque pelo CMV e estorna tributos; abatimento não mexe no estoque (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Separe ==devolução== (mercadoria volta: D Estoque / C CMV + ==estorno dos tributos sobre vendas==) de ==abatimento== (mercadoria fica com o cliente: reduz Receita Bruta, zero impacto no estoque/CMV e não consta na NF original).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Evento | Estoque / CMV | Tributos sobre vendas |
+> > | --- | --- | --- |
+> > | Devolução de vendas | Reintegra estoque (D Estoque / C CMV) | Estorna proporcionalmente |
+> > | Abatimento sobre vendas | Nenhum impacto | Não altera base original |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Devoluções, Abatimentos, Descontos e Fretes]] — MATERIAS/P2 - Contabilidade Avançada e de Custos.md:7756-7758, 7802
+
 ### 02/12
 
 > [!question]- 02/12/2026 · P2 - Contabilidade Avançada e de Custos · materialidade é aspecto da relevância; ativo basta o potencial (análise enxuta do lote R2 da /revisao S1)

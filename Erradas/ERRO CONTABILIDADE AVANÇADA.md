@@ -32,6 +32,82 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 03/12
+
+> [!calendar]- 📅 03/12/2026 (3 dúvidas · clique para expandir)
+> > [!question]- 03/12 12:06 · Contabilidade Avançada · Treino de CPC 23 pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — zona cinzenta entre política e estimativa resolve-se pela estimativa (prospectiva)
+> > Durante o encerramento do exercício, a controladoria de uma sociedade anônima revisou um critério de mensuração de ativos e constatou que, no caso concreto, era tecnicamente difícil distinguir se a alteração configurava mudança de política contábil ou mudança de estimativa contábil. De acordo com o CPC 23, a entidade deve
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">tratar a alteração como mudança de política contábil, aplicando-a retrospectivamente aos períodos comparativos apresentados.</mark>
+> > (B) <mark style="background:#affad1">tratar a alteração como mudança de estimativa contábil, aplicando seus efeitos de forma prospectiva.</mark>
+> > (C) aguardar pronunciamento interpretativo do órgão regulador e, enquanto isso, manter o critério anterior sem divulgação.
+> > (D) reconhecer o efeito acumulado diretamente em Ajustes de Exercícios Anteriores, no patrimônio líquido, por prudência.
+> > (E) optar livremente entre aplicação retrospectiva ou prospectiva, desde que justifique a escolha em notas explicativas.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Quando for difícil distinguir mudança de política contábil de mudança de estimativa contábil, o CPC 23 manda tratar a alteração como ==mudança de estimativa contábil==, com <span class="g-cond">aplicação prospectiva</span>. A alternativa A inverte a regra de desempate ao escolher política contábil e efeito retrospectivo.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Ilusão de saber reincidente (já errou com certeza em 03/11): na dúvida entre política e estimativa, nunca retroage — resolve-se pela estimativa.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]]
+> > > **Fonte:** MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1866
+>
+> > [!question]- 03/12 12:06 · Contabilidade Geral · Treino de Operações com Mercadorias pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — Conta Mista de Mercadorias recebe EI e Compras a débito e Vendas a crédito
+> > Em relação à dinâmica contábil do inventário permanente e do inventário periódico nas operações com mercadorias, assinale a alternativa incorreta.
+> >
+> > (A) No inventário permanente, cada venda gera simultaneamente o lançamento do faturamento e o da baixa do estoque contra o Custo das Mercadorias Vendidas (CMV).
+> > (B) No inventário periódico, os estoques são apurados fisicamente ao final do período, sem baixa contábil a cada operação de venda.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">A fórmula geral do CMV no inventário periódico corresponde ao Estoque Inicial somado às Compras Líquidas e diminuído do Estoque Final.</mark>
+> > (D) <mark style="background:#affad1">Na Conta Mista de Mercadorias utilizada no inventário periódico, o Estoque Inicial e as Compras são lançados a crédito, enquanto as Vendas são lançadas a débito.</mark>
+> > (E) O Resultado com Mercadorias (Lucro Bruto) é apurado pela diferença entre as Vendas Líquidas e o Custo das Mercadorias Vendidas (CMV).
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > No inventário periódico, a ==Conta Mista de Mercadorias== recebe <span class="g-cond">Estoque Inicial e Compras a débito</span> e <span class="g-cond">Vendas a crédito</span> — exatamente o oposto do que diz a letra D (por isso D é a incorreta). A letra C está correta: CMV = EI + Compras Líquidas − EF.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Inversão de débito/crédito na Conta Mista: entradas (EI e Compras) aumentam o saldo devedor; saídas (Vendas) entram a crédito.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Dinâmica Contábil: Inventário Permanente × Periódico]]
+> > > **Fonte:** MATERIAS/P2 - Contabilidade Avançada e de Custos.md:7703-7705
+>
+> > [!question]- 03/12 12:06 · Contabilidade Geral · Treino de Operações com Mercadorias pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — devolução de vendas reintegra estoque pelo CMV e estorna tributos; abatimento não mexe no estoque
+> > Considere as assertivas sobre devolução de vendas e abatimento sobre vendas:
+> > I. A devolução de vendas reintegra o estoque físico pelo CMV original e estorna proporcionalmente os tributos sobre vendas.
+> > II. O abatimento sobre vendas, concedido após a entrega para evitar devolução, é conta redutora da Receita Bruta e não produz impacto no estoque físico nem no CMV.
+> > III. O abatimento sobre vendas consta obrigatoriamente na nota fiscal original e reduz automaticamente o CMV apurado na venda.
+> > Está correto o que se afirma em
+> >
+> > (A) I, apenas.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">II, apenas.</mark>
+> > (C) I e III, apenas.
+> > (D) <mark style="background:#affad1">I e II, apenas.</mark>
+> > (E) I, II e III.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Na ==devolução de vendas==, a mercadoria volta fisicamente para a empresa: reintegra-se o estoque pelo CMV original (D Estoque / C CMV), deduz-se da Receita Bruta e <span class="g-cond">estornam-se proporcionalmente os tributos sobre vendas</span> (item I correto). Ao marcar B, você descartou o item I. O item II também está certo (abatimento reduz Receita Bruta sem tocar no estoque/CMV), e o III erra porque abatimento é posterior e não consta na NF original.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Evento | Estoque / CMV | Tributos sobre vendas |
+> > > | --- | --- | --- |
+> > > | Devolução de vendas | Reintegra estoque (D Estoque / C CMV) | Estorna proporcionalmente |
+> > > | Abatimento sobre vendas | Nenhum impacto | Não altera base original |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Esquecer que na devolução de vendas há dois estornos: o da mercadoria (D Estoque / C CMV) e o dos tributos sobre vendas (D ICMS a Recolher / C Despesa de ICMS).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Devoluções, Abatimentos, Descontos e Fretes]]
+> > > **Fonte:** MATERIAS/P2 - Contabilidade Avançada e de Custos.md:7756-7758, 7802
+
 ### 02/12
 
 > [!calendar]- 📅 02/12/2026 (1 dúvida · clique para expandir)

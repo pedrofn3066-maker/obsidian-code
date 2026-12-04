@@ -8,6 +8,57 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 03/12
+
+> [!question]- 03/12/2026 · P1 - Estatística · eventos mutuamente excludentes com P>0 nunca são independentes (análise enxuta do lote P6 da /slot S4)
+> **Explicação do Tutor:**
+> Com P(A) > 0 e P(B) > 0, ==excludentes e independentes são incompatíveis==. Excludentes têm interseção zero e P(B | A) = 0 ≠ P(B), logo são ==fortemente dependentes==. Só poderiam ser ambos se algum evento tivesse probabilidade zero.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Propriedade | Independentes | Mutuamente excludentes (P > 0) |
+> > |---|---|---|
+> > | Interseção | P(A ∩ B) = P(A)·P(B) > 0 | P(A ∩ B) = 0 |
+> > | Condicional | P(B \| A) = P(B) | P(B \| A) = 0 (fortemente dependentes) |
+> > | União | P(A) + P(B) − P(A)·P(B) | P(A) + P(B) |
+> > | Podem ser ambos? | Nunca (com P > 0) | Nunca (com P > 0) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Estatística#Probabilidade da União]] — MATERIAS/P1 - Estatística.md:856-857, 891-899
+
+> [!question]- 03/12/2026 · P1 - Estatística · regra empírica da normal (μ±2σ é 95%, não 68%) e aproximação Binomial→Poisson (análise enxuta do lote P7 da /slot S4)
+> **Explicação do Tutor:**
+> Antes de aplicar a ==regra empírica== (68–95–99,7), divida a distância até a média por σ para ver quantos desvios padrão são: 80k ± 20k = ±2σ → ==95%== (68% é só ±1σ = 70k a 90k).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Intervalo | Desvios padrão | Regra empírica | Valores (μ=80k, σ=10k) |
+> > |---|---|---|---|
+> > | μ ± 1σ | 1σ | ≈ 68% | R$ 70.000 a R$ 90.000 |
+> > | μ ± 2σ | 2σ | ≈ 95% | R$ 60.000 a R$ 100.000 |
+> > | μ ± 3σ | 3σ | ≈ 99,7% | R$ 50.000 a R$ 110.000 |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Estatística#Distribuições Contínuas]] — MATERIAS/P1 - Estatística.md:1137-1141; 108833083:Q104 (FCC 2026 SEFAZ-MT)
+
+> [!question]- 03/12/2026 · P1 - Estatística · probabilidade total em árvore com quatro caminhos (análise enxuta do lote P7 da /slot S4)
+> **Explicação do Tutor:**
+> Em árvore de 2 níveis, monte os 4 ramos em tabela (Chuva/Sem chuva × Trânsito/Sem trânsito), multiplique ao longo de cada ramo e ==reduza todos ao mesmo denominador== antes de somar.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Estatística#Teorema da Probabilidade Total]] — Questoes/Provas/FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos).md:281-299
+
+> [!question]- 03/12/2026 · P1 - Estatística · diferença de normais independentes soma as variâncias (nunca subtrai) (análise enxuta do lote P7 da /slot S4)
+> **Explicação do Tutor:**
+> Em D = X1 − X2 (independentes), ==média subtrai, variância SOMA==: Var(aX + bY) = a²Var(X) + b²Var(Y), e (−1)² = +1. Aqui: μ = 50−30 = 20, σ² = 9+16 = 25 → σ = 5.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Operação (X1, X2 indep.) | Média | Variância | Desvio padrão |
+> > |---|---|---|---|
+> > | X1 + X2 | μ1 + μ2 | σ1² + σ2² | √(σ1² + σ2²) |
+> > | X1 − X2 | μ1 − μ2 | σ1² + σ2² (SOMA!) | √(σ1² + σ2²) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Estatística#Distribuições Contínuas]] — MATERIAS/P1 - Estatística.md:1166-1169
+
 ### 26/11
 
 > [!question]- 26/11/2026 · P1 - Estatística · binomial: o fracasso vai elevado a n − k (análise enxuta do lote P3 da /slot S4)

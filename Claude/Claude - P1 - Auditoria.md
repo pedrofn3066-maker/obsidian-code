@@ -8,6 +8,21 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 03/12
+
+> [!question]- 03/12/2026 · P1 - Auditoria · saldo credor de caixa e reconstituição (análise enxuta do lote P4 da /slot S5)
+> **Explicação do Tutor:**
+> ==Saldo credor de caixa== só nasce de ==entrada omitida== (recebimento sem registro). Omitir ==pagamento== deixa de creditar o Caixa e o deixa superavaliado (devedor). Na reconstituição do Caixa, excluem-se os cheques destinados a suprir a conta que foram compensados por depósitos bancários.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Omissão | Efeito na conta Caixa | Resultado |
+> > | --- | --- | --- |
+> > | Recebimento (venda à vista) omitido | Falta débito no Caixa | Saldo credor (estouro de caixa) |
+> > | Pagamento (compra/despesa) omitido | Falta crédito no Caixa | Caixa superavaliado (saldo devedor) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)]] — MATERIAS/P1 - Auditoria.md:909,932,940
+
 ### 01/12
 
 > [!question]- 01/12/2026 · P1 - Auditoria · risco de auditoria não inclui falso positivo (análise enxuta do lote R1 da /revisao S1)

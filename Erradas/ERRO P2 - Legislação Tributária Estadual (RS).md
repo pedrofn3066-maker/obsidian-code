@@ -47,7 +47,7 @@ tags:
 
 ### 03/12
 
-> [!calendar]- 📅 03/12/2026 (2 dúvidas · clique para expandir)
+> [!calendar]- 📅 03/12/2026 (8 dúvidas · clique para expandir)
 > > [!question]- 03/12 09:06 · Legislação Tributária Estadual (RS) · Treino de multas da Lei 6.537/73 pela /revisao (estilo FCC, item ilustrativo, sem lastro de prova) — omitir registro de saída isenta é 10 UPF-RS fixas; 5% é da entrada
 > > Sobre créditos fiscais, considere a Lei 6.537/73 do RS e a LC 214/2025. Assinale a **correta**.
 > >
@@ -110,6 +110,173 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]]
 > > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7899`, `:7963`, `:7965`, `:7889`, `:7891`, `:7897`
+>
+> > [!question]- 03/12 12:27 · Legislação Tributária Estadual (RS) · Treino de ICMS monofásico (LC 192/2022) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — monofásico afasta a não incidência interestadual; derivado vai ao consumo e não derivado a não contribuinte vai à origem
+> > Uma refinaria localizada no Estado X vende gasolina (derivado de petróleo) para distribuidora localizada no Estado Y, enquanto uma usina no Estado X vende etanol anidro combustível (não derivado de petróleo) para adquirente não contribuinte localizado no Estado Z. Considerando exclusivamente as regras da LC nº 192/2022, é correto afirmar que:
+> >
+> > (A) <mark style="background:#affad1">na operação com gasolina, afasta-se a não incidência constitucional interestadual e o imposto cabe ao Estado onde ocorrer o consumo; na operação com etanol anidro a não contribuinte, o imposto cabe ao Estado de origem (X).</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">na operação com gasolina, aplica-se a não incidência constitucional interestadual; na operação com etanol anidro a não contribuinte, o imposto cabe ao Estado de destino (Z).</mark>
+> > (C) em ambas as operações, o imposto é repartido entre origem e destino na mesma proporcionalidade das demais mercadorias.
+> > (D) na operação com gasolina, o imposto cabe integralmente ao Estado de origem (X); na operação com etanol anidro a não contribuinte, o imposto cabe ao Estado de destino (Z).
+> > (E) na operação com gasolina, o imposto cabe ao Estado onde ocorrer o consumo; na operação com etanol anidro a não contribuinte, o imposto é repartido entre X e Z.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > No regime monofásico da LC 192/2022, ==não se aplica== a não incidência interestadual do art. 155, § 2º, X, 'b', da CF: para combustíveis ==derivados de petróleo== (gasolina), o imposto cabe ao <span class="g-comp">Estado onde ocorrer o consumo</span>; já para combustíveis ==não derivados de petróleo== (etanol anidro) destinados a ==não contribuinte== em outro Estado, o imposto cabe ao <span class="g-comp">Estado de origem</span>. A alternativa B inverte as duas regras: ressuscita a não incidência interestadual (que o art. 3º, I afasta) e manda o etanol a não contribuinte para o destino em vez da origem.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Combustível / operação | Destino do ICMS (LC 192/22, art. 3º) |
+> > > | --- | --- |
+> > > | Derivado de petróleo (gasolina, diesel) | **Estado do consumo** (afasta a não incidência do art. 155, § 2º, X, b) |
+> > > | Não derivado (etanol anidro, biodiesel) → contribuinte em outro Estado | **Repartido** origem/destino (mesma proporcionalidade) |
+> > > | Não derivado → **não contribuinte** em outro Estado | **Estado de origem** |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Misturar a regra geral do ICMS/DIFAL (destino) com o inciso IV da LC 192/22 (não contribuinte com não derivado vai à origem) e esquecer que o monofásico afasta o art. 155, § 2º, X, 'b'.
+> >
+> > > [!quote]- 📜 Texto literal — LC 192/2022, art. 3º, I, II e IV
+> > > Art. 3º Para a incidência do ICMS nos termos desta Lei Complementar, será observado o seguinte: I - não se aplicará o disposto na alínea b do inciso X do § 2º do art. 155 da Constituição Federal; II - nas operações com os combustíveis derivados de petróleo, o imposto caberá ao Estado onde ocorrer o consumo; (...) IV - nas operações interestaduais com combustíveis não incluídos no inciso II deste caput, destinadas a não contribuinte, o imposto caberá ao Estado de origem;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:404-415 (LC 192/2022, art. 3º, I, II e IV)
+>
+> > [!question]- 03/12 12:27 · Legislação Tributária Estadual (RS) · Treino de ICMS monofásico (LC 192/2022) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — incentivos fiscais no monofásico seguem a LC 24/75, inclusive operações não tributadas ou isentas
+> > Acerca da repartição de competências e dos incentivos fiscais no regime monofásico de combustíveis (CF/88 e LC nº 192/2022), considere as afirmações abaixo:
+> > I. Cabe à lei complementar definir os combustíveis sobre os quais o ICMS incidirá uma única vez, enquanto as alíquotas do imposto são definidas mediante deliberação dos Estados e do Distrito Federal.
+> > II. Os incentivos fiscais sobre as operações com os combustíveis da LC nº 192/2022, inclusive aquelas não tributadas ou isentas, serão concedidos nos termos da LC nº 24/1975.
+> > III. O convênio para deliberar hipóteses de suspensão do ICMS sobre hidrocarbonetos líquidos não combustíveis usados como insumo por centrais petroquímicas autorizadas pela ANP exige aprovação por unanimidade das 27 unidades federadas.
+> > Está correto o que se afirma em:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">I, apenas.</mark>
+> > (B) <mark style="background:#affad1">I e II, apenas.</mark>
+> > (C) I e III, apenas.
+> > (D) II e III, apenas.
+> > (E) I, II e III.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Mesmo no regime monofásico de combustíveis, os ==incentivos fiscais== — inclusive sobre operações ==não tributadas ou isentas== — continuam sujeitos à ==LC nº 24/1975== (convênio CONFAZ). Ao marcar A (I, apenas), você acertou que a III é falsa (o quórum da suspensão petroquímica é <span class="g-num">2/3</span> das UFs + <span class="g-num">1/3</span> de cada região, não unanimidade), mas rejeitou a II, que reproduz o art. 6º, § 2º, da LC 192/2022.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Desconfiar de 'inclusive aquelas não tributadas ou isentas' na regra da LC 24/75 para combustíveis monofásicos — a ressalva é literal na lei.
+> >
+> > > [!quote]- 📜 Texto literal — LC 192/2022, art. 6º, § 2º
+> > > § 2º Os incentivos fiscais sobre as operações com os combustíveis referidos no art. 2º desta Lei Complementar, inclusive aquelas não tributadas ou isentas do imposto, serão concedidos nos termos da Lei Complementar nº 24, de 7 de janeiro de 1975, obedecidos os demais ditames constitucionais e legais.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:452-463 (LC 192/2022, art. 6º, § 2º)
+>
+> > [!question]- 03/12 14:39 · Legislação Tributária Estadual (RS) · Treino de RICMS — mostruário pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — peças idênticas só com numeração diferente não formam mostruário
+> > Uma indústria de vestuário no RS remete a seu representante comercial três camisas do mesmo modelo, cor, espessura e acabamento, diferindo apenas na numeração (P, M e G), para apresentação a lojistas. Segundo o RICMS-RS, essa remessa:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">configura mostruário, pois a numeração distinta individualiza cada peça da amostra.</mark>
+> > (B) <mark style="background:#affad1">não se considera mostruário, pois é formada por mais de uma peça com características idênticas, ainda que com numeração diferente.</mark>
+> > (C) configura mostruário, desde que limitada a uma peça por tamanho disponível na grade.
+> > (D) configura operação de demonstração, por envolver mais de uma unidade remetida a representante.
+> > (E) configura mostruário somente se as peças não possuírem valor comercial.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > No RICMS-RS, ==não se considera mostruário== aquele formado por ==mais de uma peça com características idênticas== (mesma cor, modelo, espessura, acabamento), ==ainda que com numeração diferente==. A alternativa A cai justamente na exceção que o regulamento proíbe: mandar a grade de tamanhos (P, M, G) do mesmo modelo descaracteriza o mostruário.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (errou em 21/10 e 21/11): achar que numeração diferente (P, M, G) torna as peças distintas para fins de mostruário.
+> >
+> > > [!quote]- 📜 Texto literal — RICMS-RS, Livro I, art. 1º, XXI, NOTA 01
+> > > NOTA 01 - Não se considera mostruário aquele formado por mais de uma peça com características idênticas, tais como: mesma cor, mesmo modelo, espessura, acabamento e numeração diferente.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:678 (RICMS, Livro I, art. 1º, XXI, NOTA 01)
+>
+> > [!question]- 03/12 14:39 · Legislação Tributária Estadual (RS) · Treino de RICMS — mostruário × demonstração pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — mostruário tem valor comercial e vai a empregado/representante; demonstração vai a terceiros
+> > Assinale a alternativa incorreta quanto às definições de operação com mostruário e de demonstração previstas no RICMS-RS:
+> >
+> > (A) A demonstração é a operação pela qual o contribuinte remete mercadorias a terceiros, em quantidade necessária para se conhecer o produto.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">A operação com mostruário envolve a remessa de amostra de mercadoria com valor comercial.</mark>
+> > (C) <mark style="background:#affad1">A operação com mostruário caracteriza-se pela remessa direta da amostra a terceiros consumidores finais, enquanto a demonstração destina-se exclusivamente a empregados ou representantes.</mark>
+> > (D) No mostruário, o objetivo é que o empregado ou representante apresente o produto aos seus potenciais clientes.
+> > (E) A remessa de amostra sem distinção entre empregado/representante e terceiro descaracteriza a separação legal entre os dois institutos no RICMS-RS.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > No RICMS-RS, ==mostruário== é a remessa de amostra ==com valor comercial== a <span class="g-comp">empregado ou representante</span> (para apresentar a potenciais clientes), enquanto ==demonstração== é a remessa a <span class="g-comp">terceiros</span> em quantidade necessária para conhecer o produto. A alternativa B está correta (mostruário tem, sim, valor comercial — não confundir com amostra grátis); a incorreta é a C, que inverte os destinatários dos dois institutos.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Instituto | Destinatário | Característica |
+> > > | --- | --- | --- |
+> > > | **Mostruário** (XXI) | Empregado ou representante | Amostra **com valor comercial**, para apresentar a potenciais clientes |
+> > > | **Demonstração** (XX) | Terceiros | Quantidade necessária para se conhecer o produto |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Confundir 'mostruário' com 'amostra grátis' e achar que mostruário não teria valor comercial — o texto diz expressamente 'com valor comercial'.
+> >
+> > > [!quote]- 📜 Texto literal — RICMS-RS, Livro I, art. 1º, XX e XXI
+> > > XX - considera-se demonstração a operação pela qual o contribuinte remete mercadorias a terceiros, em quantidade necessária para se conhecer o produto; XXI - considera-se operação com mostruário a remessa de amostra de mercadoria, com valor comercial, a empregado ou representante, com o objetivo de estes apresentarem o produto aos seus potenciais clientes.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:674-676 (RICMS, Livro I, art. 1º, XX e XXI)
+>
+> > [!question]- 03/12 14:39 · Legislação Tributária Estadual (RS) · Treino de Taxas (Lei 8.109/85) — concessão tardia pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — regra geral proporcional a trimestres não decorridos; Título VII (itens 1, 2 e 5) por meses não decorridos
+> > Em 15 de maio (segundo trimestre do ano), dois contribuintes obtêm concessão inicial no RS: o Contribuinte Alfa recebe um alvará anual sob a regra geral (fora do Título VII), e o Contribuinte Beta obtém autorização enquadrada no item 1 do Título VII da Tabela de Incidência. De acordo com a Lei Estadual nº 8.109/1985, a cobrança proporcional da taxa observará, respectivamente:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">o número de meses não decorridos para Alfa, e o número de trimestres não decorridos para Beta.</mark>
+> > (B) <mark style="background:#affad1">o número de trimestres não decorridos para Alfa, e o número de meses não decorridos para Beta.</mark>
+> > (C) o valor integral anual para Alfa, e o número de meses não decorridos para Beta.
+> > (D) o número de trimestres não decorridos para ambos os contribuintes.
+> > (E) o número de meses não decorridos para ambos os contribuintes.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Na Lei 8.109/85, a ==regra geral== para concessão inicial após o 1º trimestre é cobrar proporcionalmente ao número de <span class="g-prazo">trimestres</span> não decorridos (§ 1º). A proporção por <span class="g-prazo">meses</span> não decorridos é a ==exceção== exclusiva dos ==itens 1, 2 e 5 do Título VII== expedidos após o 1º mês (§ 2º). A alternativa A inverteu a regra geral com a exceção.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Hipótese (Lei 8.109/85, art. 4º) | Gatilho | Proporcionalidade |
+> > > | --- | --- | --- |
+> > > | Regra geral (§ 1º) | Após o 1º trimestre | **Trimestres** não decorridos |
+> > > | Título VII, itens 1, 2 e 5 (§ 2º) | Após o 1º mês | **Meses** não decorridos |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Inverter trimestres × meses entre a regra geral e a exceção do Título VII (itens 1, 2 e 5). Marcado como desconhecimento — vai para /aula.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 8.109/85, art. 4º, §§ 1º e 2º
+> > > § 1º - Nos casos de concessão inicial após o primeiro trimestre do exercício, a taxa será cobrada proporcionalmente ao número de trimestres não decorridos. § 2º - Quando a concessão/autorização referente aos itens 1, 2 e 5 do Título VII da Tabela de Incidência for expedida após o primeiro mês, a taxa será cobrada proporcionalmente ao número de meses não decorridos no respectivo ano.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.109/85: renovação, pagamento e mora (arts. 4º a 7º)]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:10706-10708 (Lei 8.109/85, art. 4º, §§ 1º e 2º)
+>
+> > [!question]- 03/12 14:39 · Legislação Tributária Estadual (RS) · Treino de Lei 8.820/89 — empresas interdependentes pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — ilusão de saber: cônjuges e filhos menores somam para superar 50% do capital; filhos maiores não entram
+> > Na Empresa Alfa (RS), o sócio João detém 30% do capital da Empresa Beta; sua esposa detém 15% de Beta; seu filho menor de idade detém 10% de Beta; e seu filho maior de idade detém 20% de Beta. Considerando exclusivamente o critério de participação superior a 50% do capital previsto na Lei Estadual nº 8.820/1989 (art. 2º, III, 'a'):
+> >
+> > (A) Alfa e Beta não são interdependentes, pois apenas as cotas do próprio sócio (30%) são computadas.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Alfa e Beta são interdependentes apenas se somadas as cotas do filho maior, que totalizam 65% com João e esposa.</mark>
+> > (C) <mark style="background:#affad1">Alfa e Beta são interdependentes, pois somam-se as participações do sócio, do cônjuge e do filho menor (55%), não entrando o filho maior nesse cômputo.</mark>
+> > (D) Alfa e Beta são interdependentes porque o critério legal considera parentes até o terceiro grau, somando 75%.
+> > (E) Alfa e Beta não são interdependentes, pois o percentual mínimo exigido pela Lei nº 8.820/1989 é de 60% do capital.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Ilusão de saber: você tinha certeza, mas a regra é o inverso do que marcou. Para superar <span class="g-num">50%</span> do capital na interdependência da Lei 8.820/89, somam-se as participações dos sócios/acionistas e de seus ==cônjuges e filhos menores== (João 30% + esposa 15% + filho menor 10% = ==55%==); ==filhos maiores ficam fora== desse cômputo. A alternativa B errou ao excluir o filho menor e incluir o filho maior.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > ILUSÃO DE SABER (!): inverter filhos menores (entram) com filhos maiores (não entram) no critério de > 50% do capital.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 8.820/89, art. 2º, III, 'a'
+> > > III - consideram-se interdependentes duas empresas quando: a) uma delas, por si, seus sócios ou acionistas, e respectivos cônjuges ou filhos menores, for titular de mais de 50% (cinqüenta por cento) do capital da outra;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:519 (Lei 8.820/89, art. 2º, III, 'a')
 
 ### 02/12
 

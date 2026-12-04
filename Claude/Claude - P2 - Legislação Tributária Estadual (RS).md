@@ -39,6 +39,67 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] — `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7899`, `:7963`, `:7965`, `:7889`, `:7891`, `:7897`
 
+> [!question]- 03/12/2026 · P2 - Legislação Tributária Estadual (RS) · monofásico afasta a não incidência interestadual; derivado vai ao consumo e não derivado a não contribuinte vai à origem (análise enxuta do lote P2 da /slot S3)
+> **Explicação do Tutor:**
+> Na LC 192/2022, faça duas perguntas: (1) é derivado de petróleo? Se sim, afasta-se a não incidência interestadual e o imposto vai integralmente ao ==Estado do consumo==; (2) não é derivado de petróleo? Aí olhe o destinatário: contribuinte = repartição; não contribuinte = ==Estado de origem==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Combustível / operação | Destino do ICMS (LC 192/22, art. 3º) |
+> > | --- | --- |
+> > | Derivado de petróleo (gasolina, diesel) | **Estado do consumo** (afasta a não incidência do art. 155, § 2º, X, b) |
+> > | Não derivado (etanol anidro, biodiesel) → contribuinte em outro Estado | **Repartido** origem/destino (mesma proporcionalidade) |
+> > | Não derivado → **não contribuinte** em outro Estado | **Estado de origem** |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:404-415 (LC 192/2022, art. 3º, I, II e IV)
+
+> [!question]- 03/12/2026 · P2 - Legislação Tributária Estadual (RS) · incentivos fiscais no monofásico seguem a LC 24/75, inclusive operações não tributadas ou isentas (análise enxuta do lote P2 da /slot S3)
+> **Explicação do Tutor:**
+> Incentivo fiscal no ICMS monofásico de combustíveis ==não escapa da LC 24/75==: o art. 6º, § 2º manda aplicar a LC 24/75 inclusive às operações ==não tributadas ou isentas==. Só o convênio específico de suspensão para insumo petroquímico (art. 2º, § 3º) tem quórum próprio (<span class="g-num">2/3</span> das UFs e <span class="g-num">1/3</span> por região).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:452-463 (LC 192/2022, art. 6º, § 2º)
+
+> [!question]- 03/12/2026 · P2 - Legislação Tributária Estadual (RS) · peças idênticas só com numeração diferente não formam mostruário (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Mostruário no RICMS-RS é ==uma peça só== de cada modelo/cor/acabamento: mandar mais de uma peça idêntica mudando apenas a ==numeração== (P, M, G) ==não é mostruário==.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:678 (RICMS, Livro I, art. 1º, XXI, NOTA 01)
+
+> [!question]- 03/12/2026 · P2 - Legislação Tributária Estadual (RS) · mostruário tem valor comercial e vai a empregado/representante; demonstração vai a terceiros (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Separe três figuras: ==mostruário== tem ==valor comercial== e vai a ==empregado/representante==; ==demonstração== vai a ==terceiros==; amostra grátis é que não tem valor comercial.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Instituto | Destinatário | Característica |
+> > | --- | --- | --- |
+> > | **Mostruário** (XXI) | Empregado ou representante | Amostra **com valor comercial**, para apresentar a potenciais clientes |
+> > | **Demonstração** (XX) | Terceiros | Quantidade necessária para se conhecer o produto |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:674-676 (RICMS, Livro I, art. 1º, XX e XXI)
+
+> [!question]- 03/12/2026 · P2 - Legislação Tributária Estadual (RS) · regra geral proporcional a trimestres não decorridos; Título VII (itens 1, 2 e 5) por meses não decorridos (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Na Lei 8.109/85, guarde a ordem do art. 4º: ==regra geral = trimestres== (após o 1º trimestre); ==exceção do Título VII (itens 1, 2 e 5) = meses== (após o 1º mês).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Hipótese (Lei 8.109/85, art. 4º) | Gatilho | Proporcionalidade |
+> > | --- | --- | --- |
+> > | Regra geral (§ 1º) | Após o 1º trimestre | **Trimestres** não decorridos |
+> > | Título VII, itens 1, 2 e 5 (§ 2º) | Após o 1º mês | **Meses** não decorridos |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.109/85: renovação, pagamento e mora (arts. 4º a 7º)]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:10706-10708 (Lei 8.109/85, art. 4º, §§ 1º e 2º)
+
+> [!question]- 03/12/2026 · P2 - Legislação Tributária Estadual (RS) · ilusão de saber: cônjuges e filhos menores somam para superar 50% do capital; filhos maiores não entram (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Interdependência por capital (> 50%) na Lei 8.820/89: entram o sócio + ==cônjuge== + ==filhos menores==. ==Filho maior não entra== (nem outros parentes nessa alínea).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:519 (Lei 8.820/89, art. 2º, III, 'a')
+
 ### 02/12
 
 > [!question]- 02/12/2026 · P2 - Legislação Tributária Estadual (RS) · autorregularização: proteção só para as irregularidades descritas (análise enxuta do lote P1 da /slot S2)

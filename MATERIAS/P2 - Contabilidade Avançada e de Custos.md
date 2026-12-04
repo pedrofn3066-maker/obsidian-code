@@ -1863,7 +1863,7 @@ A entidade **deve** alterar a política se: for exigida por um CPC (obrigatória
 
 **Não configura mudança de política contábil:** adotar política para transação/evento que **difere em essência** dos anteriores; ou adotar política nova para transação/evento que **não ocorria antes**, ou que era **imaterial**. <mark style="background:rgba(255,0,0,0.25)">Nesses casos não há "mudança" a aplicar retrospectivamente</mark> — é a primeira vez que o fato acontece.
 
-⚠️ **Difícil separar mudança de política de mudança de estimativa?** A norma resolve <mark style="background:rgba(255,0,0,0.25)">pela **estimativa**</mark> — trata-se como mudança de estimativa contábil (aplicação prospectiva).
+⚠️ **Difícil separar mudança de política de mudança de estimativa?** A norma resolve <mark style="background:rgba(255,0,0,0.25)">pela **estimativa**</mark> — trata-se como mudança de estimativa contábil (<mark style="background:rgba(255,0,0,0.25)">aplicação prospectiva</mark>).
 
 **Retificação de erro:** erros de registro, mensuração, apresentação ou divulgação. Erro do período corrente descoberto no próprio período deve ser corrigido **antes** de as DC's serem autorizadas para publicação. **Erro material de período anterior** é corrigido **retrospectivamente**, no primeiro conjunto de DC's autorizado após a descoberta: reapresentam-se os valores comparativos do período em que ocorreu o erro, e os saldos de abertura (ativos, passivos, PL) do período anterior mais antigo apresentado.
 
@@ -7700,7 +7700,7 @@ As operações com mercadorias abrangem o ciclo de compra, estocagem, devoluçã
      - Baixa do Estoque: `D – Custo das Mercadorias Vendidas - CMV (DRE) / C – Estoque de Mercadorias (Ativo)`
 2. **Inventário Periódico:**
    - Não há controle a cada venda; os estoques são apurados fisicamente ao fim do período.
-   - Utilização da **Conta Mista de Mercadorias**: recebe o Estoque Inicial e Compras a débito e as Vendas a crédito.
+   - Utilização da **Conta Mista de Mercadorias**: recebe o <mark style="background:rgba(255,0,0,0.25)">Estoque Inicial e Compras a débito e as Vendas a crédito</mark>.
    - Fórmula geral do CMV:
      $$\text{CMV} = \text{Estoque Inicial (EI)} + \text{Compras Líquidas (CL)} − \text{Estoque Final (EF)}$$
    - Resultado com Mercadorias (Lucro Bruto):
@@ -7753,7 +7753,7 @@ A correta contabilização desses eventos exige confronto sistemático:
 
 | Evento | Momento da Ocorrência | Consta na Nota Fiscal? | Impacto no Estoque e no CMV | Impacto na DRE |
 | --- | --- | --- | --- | --- |
-| **Devolução de Vendas** | Posterior à entrega ao cliente (recusa/defeito). | Não na original; emite-se NF de entrada. | **Reintegra o estoque físico** pelo CMV original (`D Estoque / C CMV`). | **Redutora da Receita Bruta** (`D Devoluções de Vendas`). Estornam-se os tributos sobre vendas. |
+| **Devolução de Vendas** | Posterior à entrega ao cliente (recusa/defeito). | Não na original; emite-se NF de entrada. | **Reintegra o estoque físico** pelo CMV original (`D Estoque / C CMV`). | **Redutora da Receita Bruta** (`D Devoluções de Vendas`). <mark style="background:rgba(255,0,0,0.25)">Estornam-se os tributos sobre vendas</mark>. |
 | **Devolução de Compras** | Posterior ao recebimento de mercadorias. | NF de devolução. | **Diminui o estoque** pelo custo de entrada (`C Estoque`). | Anula a compra; estornam-se os créditos de tributos a recuperar. |
 | **Abatimento sobre Vendas** | Posterior à venda (concedido para evitar devolução). | **Não consta** na NF original. | **Nenhum** impacto no estoque físico nem no CMV. | **Redutora da Receita Bruta** (`D Abatimentos sobre Vendas`). Não altera a base tributária original. |
 | **Desconto Comercial (Incondicional)** | No **ato da negociação / faturamento**. | <mark style="background:#fff88f">**Consta na Nota Fiscal**</mark>. | No comprador: **reduz diretamente o custo do estoque**. | No vendedor: **dedução da Receita Bruta**. Reduz a base do ICMS, PIS/COFINS e IPI. |

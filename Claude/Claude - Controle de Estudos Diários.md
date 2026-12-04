@@ -23,11 +23,42 @@ tags:
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
 >   * **Assunto:** omissão de registro de entrada é 5%, mín. 5 UPF-RS (lote R5 da /revisao).
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** monofásico afasta a não incidência interestadual; derivado vai ao consumo e não derivado a não contribuinte vai à origem (lote P2 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** incentivos fiscais no monofásico seguem a LC 24/75, inclusive operações não tributadas ou isentas (lote P2 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** peças idênticas só com numeração diferente não formam mostruário (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** mostruário tem valor comercial e vai a empregado/representante; demonstração vai a terceiros (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** regra geral proporcional a trimestres não decorridos; Título VII (itens 1, 2 e 5) por meses não decorridos (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** ilusão de saber: cônjuges e filhos menores somam para superar 50% do capital; filhos maiores não entram (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
 > * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
 >   * **Assunto:** opção pelo regular é do autônomo de carga, não do de pessoas (lote R2 da /revisao).
 >   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta).
 >   * **Assunto:** herança de móveis: Estado do domicílio do de cujus, não do herdeiro (lote R3 da /revisao).
 >   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
+>   * **Assunto:** zona cinzenta entre política e estimativa resolve-se pela estimativa (prospectiva) (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+>   * **Assunto:** Conta Mista de Mercadorias recebe EI e Compras a débito e Vendas a crédito (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+>   * **Assunto:** devolução de vendas reintegra estoque pelo CMV e estorna tributos; abatimento não mexe no estoque (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Auditoria|P1 - Auditoria]]
+>   * **Assunto:** saldo credor de caixa e reconstituição (lote P4 da /slot S5).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Estatística|P1 - Estatística]]
+>   * **Assunto:** eventos mutuamente excludentes com P>0 nunca são independentes (lote P6 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Estatística (análise enxuta, com quadro).
+>   * **Assunto:** regra empírica da normal (μ±2σ é 95%, não 68%) e aproximação Binomial→Poisson (lote P7 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Estatística (análise enxuta, com quadro).
+>   * **Assunto:** probabilidade total em árvore com quatro caminhos (lote P7 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Estatística (análise enxuta).
+>   * **Assunto:** diferença de normais independentes soma as variâncias (nunca subtrai) (lote P7 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Estatística (análise enxuta, com quadro).
 
 > [!calendar]- 📅 02/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
