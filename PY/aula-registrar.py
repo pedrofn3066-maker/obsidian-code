@@ -17,7 +17,8 @@ O que faz, nesta ordem (nada é gravado se o JSON tiver erro):
      `Claude - Controle de Estudos Diários.md`.
   4. Cada `grifos` do erro: vermelho no trecho exato da linha indicada da nota (só envolve texto que já existe).
   5. `aula-diario.py` (itens contam como questões feitas).
-  6. Imprime o relato curto.
+  6. `erros-banco.py` (regera `Erradas/Banco/`; só regrava as notas que mudaram).
+  7. Imprime o relato curto.
 
 Campos do JSON (ver --modelo):
   lote      "3", "R1", "P2", "V1", "CD1"…
@@ -490,6 +491,10 @@ def main():
     if not a.dry:
         rc, out = rodar([str(PY / "aula-diario.py")])
         relato.append("Diario: " + (out.split("\n")[-1][:200] if out else "atualizado") + ("" if rc == 0 else " · ATENÇÃO: falhou"))
+    # ---------- 7. Banco de erros (Erradas/Banco/): a situação de cada erro muda com acerto também ----------
+    if not a.dry:
+        rc, out = rodar([str(PY / "erros-banco.py")])
+        relato.append("Banco de erros: " + (out.split("\n")[0][:200] if out else "atualizado") + ("" if rc == 0 else " · ATENÇÃO: falhou"))
     hs = sorted({ln[1] for ln in linhas_log})
     relato.append("headings: " + ", ".join(hs))
     print(("(dry: nada gravado)\n" if a.dry else "") + "\n".join(relato))

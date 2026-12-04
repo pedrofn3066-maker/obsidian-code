@@ -11,7 +11,7 @@ Erradas/Banco/, que o Erradas/Banco.base junta numa tabela filtrável
 
 Mesmo molde do PY/pontos-banco.py: a fonte continua sendo o caderno de erros (e o
 log da /aula em Questoes/Aula/); as notas do Banco são derivadas, não edite à mão
-(regerar sobrescreve). Nunca apaga nada: nota do Banco cuja entrada sumiu da fonte
+(regerar sobrescreve). O PY/aula-registrar.py regera no fim de cada lote. Nunca apaga nada: nota do Banco cuja entrada sumiu da fonte
 só é listada no fim.
 
 De onde vem cada propriedade (nada é inventado; o que a fonte não traz fica vazio):
@@ -226,6 +226,7 @@ def main():
     usados = set()
     escritos = set()
     resumo = Counter()
+    mudou = 0
     for e in sorted(entradas, key=lambda x: (x["arq"], x["data"], x["hora"])):
         seq[(e["arq"], e["data"])] += 1
         nome = f"{e['data'].isoformat()} {e['arq'][5:]} {seq[(e['arq'], e['data'])]:02d}"
@@ -281,11 +282,16 @@ def main():
         escritos.add(nome + ".md")
         if not a.dry:
             out.mkdir(parents=True, exist_ok=True)
-            (out / f"{nome}.md").write_text("\n".join(corpo), encoding="utf-8")
+            alvo, novo = out / f"{nome}.md", "\n".join(corpo)
+            # só regrava o que mudou: o Obsidian não reindexa 1.600 notas a cada lote
+            if not alvo.exists() or alvo.read_text(encoding="utf-8") != novo:
+                alvo.write_text(novo, encoding="utf-8")
+                mudou += 1
 
     sobras = sorted(p.name for p in out.glob("*.md") if p.name not in escritos) if out.exists() else []
     acao = "faria" if a.dry else "gravou"
-    print(f"{acao} {len(escritos)} erros de {len({e['arq'] for e in entradas})} cadernos em {out}")
+    print(f"{acao} {len(escritos)} erros de {len({e['arq'] for e in entradas})} cadernos em {out}"
+          + ("" if a.dry else f" ({mudou} nota(s) nova(s) ou mudada(s))"))
     print(f"  casados com o log da /aula: {len(usados)}")
     print("  " + " · ".join(f"{k}: {v}" for k, v in resumo.most_common()))
     if sobras:
