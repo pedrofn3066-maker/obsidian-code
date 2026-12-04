@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "intermediário"
 lote: "CD1"
-situacao: acertou depois
-volta_em: 2026-11-13
+situacao: dominado
+volta_em: 2026-12-11
 erros_heading: 7
 ---
 # sanção à UF irregular: representação do Governador, TCU verifica a União, crédito para dívida mobiliária continua permitido

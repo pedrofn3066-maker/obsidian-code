@@ -20,7 +20,7 @@ nivel: ""
 lote: "1"
 situacao: acertou depois
 volta_em: 2026-11-06
-erros_heading: 10
+erros_heading: 11
 ---
 # decadência legal: o juiz conhece de ofício
 

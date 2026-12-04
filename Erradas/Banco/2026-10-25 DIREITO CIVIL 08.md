@@ -20,7 +20,7 @@ nivel: ""
 lote: ""
 situacao: acertou o heading depois
 volta_em: 
-erros_heading: 10
+erros_heading: 11
 ---
 # Interrupção da prescrição contra o devedor principal prejudica o fiador (art. 204)
 

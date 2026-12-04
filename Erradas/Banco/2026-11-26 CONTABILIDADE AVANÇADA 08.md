@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "avançado"
 lote: "2"
-situacao: ainda errando
-volta_em: 2026-11-27
+situacao: acertou depois
+volta_em: 2026-12-06
 erros_heading: 8
 ---
 # goodwill do exterior é ativo da controlada e sua variação cambial vai a ORA, não à DRE

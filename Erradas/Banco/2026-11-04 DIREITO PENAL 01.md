@@ -20,7 +20,7 @@ nivel: ""
 lote: "3"
 situacao: dominado
 volta_em: 2026-12-10
-erros_heading: 17
+erros_heading: 18
 ---
 # reincidente: executória pela pena aplicada, prazo aumentado de um terço
 

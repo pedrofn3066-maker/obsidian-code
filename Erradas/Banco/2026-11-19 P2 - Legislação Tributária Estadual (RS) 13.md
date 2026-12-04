@@ -19,7 +19,7 @@ causa: ""
 nivel: "iniciante"
 lote: "P4"
 situacao: ainda errando
-volta_em: 2026-12-04
+volta_em: 2026-12-05
 erros_heading: 40
 ---
 # não registrar saída isenta é 10 UPF-RS; 5% mín. 5 é da entrada não registrada

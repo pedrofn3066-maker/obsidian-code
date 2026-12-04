@@ -19,7 +19,7 @@ causa: "chute"
 nivel: "iniciante"
 lote: "R4"
 situacao: ainda errando
-volta_em: 2026-12-04
+volta_em: 2026-12-05
 erros_heading: 40
 ---
 # omitir registro de entrada é 5% (mín. 5 UPF-RS); de saída isenta, 10 UPF-RS fixas (reincidente)

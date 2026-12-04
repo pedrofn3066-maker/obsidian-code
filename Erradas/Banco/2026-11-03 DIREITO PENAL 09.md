@@ -20,7 +20,7 @@ nivel: ""
 lote: ""
 situacao: acertou o heading depois
 volta_em: 
-erros_heading: 17
+erros_heading: 18
 ---
 # Multa alternativa ou cumulativa prescreve no prazo da pena privativa
 

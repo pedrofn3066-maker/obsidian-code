@@ -20,7 +20,7 @@ nivel: ""
 lote: "3"
 situacao: dominado
 volta_em: 2026-12-09
-erros_heading: 17
+erros_heading: 18
 ---
 # depois do trânsito: pena aplicada nos mesmos prazos do art. 109, sem redução
 

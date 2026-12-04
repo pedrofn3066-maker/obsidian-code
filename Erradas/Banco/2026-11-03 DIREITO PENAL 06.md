@@ -20,7 +20,7 @@ nivel: ""
 lote: "8"
 situacao: dominado
 volta_em: 2026-12-10
-erros_heading: 17
+erros_heading: 18
 ---
 # Prescrição: pena no estrangeiro suspende; multa isolada prescreve em 2 anos
 

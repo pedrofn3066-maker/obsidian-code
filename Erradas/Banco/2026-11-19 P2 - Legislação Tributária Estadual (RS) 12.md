@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "P4"
 situacao: dominado
 volta_em: 2026-12-04
-erros_heading: 15
+erros_heading: 16
 ---
 # o CTN só se aplica ao ICMS gaúcho supletiva ou subsidiariamente
 

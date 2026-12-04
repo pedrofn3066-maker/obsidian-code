@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "R1"
 situacao: acertou depois
 volta_em: 2026-12-03
-erros_heading: 17
+erros_heading: 18
 ---
 # redução de metade vale para toda prescrição
 

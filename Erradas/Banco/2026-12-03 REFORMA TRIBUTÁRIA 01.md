@@ -19,8 +19,8 @@ causa: "chute"
 nivel: "intermediário"
 lote: "R2"
 situacao: ainda errando
-volta_em: 2026-12-04
-erros_heading: 3
+volta_em: 2026-12-05
+erros_heading: 4
 ---
 # opção pelo regular é do autônomo de carga, não do de pessoas
 

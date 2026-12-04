@@ -20,7 +20,7 @@ nivel: ""
 lote: "R8"
 situacao: dominado
 volta_em: 2026-12-06
-erros_heading: 15
+erros_heading: 16
 ---
 # mostruário é amostra com valor comercial a empregado ou representante
 

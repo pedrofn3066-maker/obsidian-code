@@ -19,7 +19,7 @@ causa: ""
 nivel: "iniciante"
 lote: "R5"
 situacao: ainda errando
-volta_em: 2026-12-04
+volta_em: 2026-12-05
 erros_heading: 40
 ---
 # omissão de registro de entrada é 5%, mín. 5 UPF-RS

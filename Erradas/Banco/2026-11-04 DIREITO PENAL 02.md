@@ -20,7 +20,7 @@ nivel: ""
 lote: "1"
 situacao: dominado
 volta_em: 2026-11-28
-erros_heading: 17
+erros_heading: 18
 ---
 # antes do trânsito: pena máxima cominada, não a aplicada
 

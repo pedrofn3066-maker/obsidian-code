@@ -18,9 +18,9 @@ conf: ""
 causa: ""
 nivel: ""
 lote: ""
-situacao: sem retreino
+situacao: acertou o heading depois
 volta_em: 
-erros_heading: 3
+erros_heading: 4
 ---
 # SCP sem opção pelo regime regular: paga o sócio OSTENSIVO
 

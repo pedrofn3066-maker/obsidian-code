@@ -20,7 +20,7 @@ nivel: ""
 lote: ""
 situacao: acertou o heading depois
 volta_em: 
-erros_heading: 17
+erros_heading: 18
 ---
 # Reincidente: prazo +1/3 sobre a pena aplicada, depois do trânsito
 

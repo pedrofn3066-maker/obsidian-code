@@ -20,7 +20,7 @@ nivel: ""
 lote: "2"
 situacao: dominado
 volta_em: 2026-12-10
-erros_heading: 15
+erros_heading: 16
 ---
 # salga, secagem ou desidratação tiram o estado natural
 

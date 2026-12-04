@@ -20,7 +20,7 @@ nivel: ""
 lote: ""
 situacao: acertou o heading depois
 volta_em: 
-erros_heading: 3
+erros_heading: 4
 ---
 # Sujeição passiva: não contribuinte que pode optar (arts. 26, 164 e 165)
 

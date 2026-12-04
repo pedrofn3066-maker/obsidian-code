@@ -19,7 +19,7 @@ causa: "chute"
 nivel: "intermediário"
 lote: "P29"
 situacao: ainda errando
-volta_em: 2026-12-04
+volta_em: 2026-12-05
 erros_heading: 40
 ---
 # omitir saída isenta ou paga é 10 UPF-RS; entrada é 5%, mín. 5 UPF-RS; crédito com conluio é 120%, mín. 250 UPF-RS

@@ -20,7 +20,7 @@ nivel: ""
 lote: "2"
 situacao: dominado
 volta_em: 2026-11-28
-erros_heading: 17
+erros_heading: 18
 ---
 # o +1/3 do reincidente incide sobre o prazo da tabela, não sobre a pena
 

@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "P4"
 situacao: acertou depois
 volta_em: 2026-12-05
-erros_heading: 15
+erros_heading: 16
 ---
 # produto de várias unidades (calçado) só é mostruário com uma unidade de cada parte
 

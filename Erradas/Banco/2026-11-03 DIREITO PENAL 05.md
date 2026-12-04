@@ -20,7 +20,7 @@ nivel: ""
 lote: "7"
 situacao: ainda errando
 volta_em: 2026-11-04
-erros_heading: 17
+erros_heading: 18
 ---
 # Causa interruptiva (art. 117) × impeditiva (art. 116)
 

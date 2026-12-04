@@ -20,7 +20,7 @@ nivel: ""
 lote: "2"
 situacao: ainda errando
 volta_em: 2026-10-27
-erros_heading: 10
+erros_heading: 11
 ---
 # renúncia à prescrição: só depois de consumada
 

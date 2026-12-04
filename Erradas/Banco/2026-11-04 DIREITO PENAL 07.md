@@ -20,7 +20,7 @@ nivel: ""
 lote: "R1"
 situacao: dominado
 volta_em: 2026-12-10
-erros_heading: 17
+erros_heading: 18
 ---
 # a faixa "até 12" inclui o 12: pena de 12 anos exatos prescreve em 16
 

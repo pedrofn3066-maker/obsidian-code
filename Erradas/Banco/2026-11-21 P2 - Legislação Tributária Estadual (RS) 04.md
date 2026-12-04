@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "P4"
 situacao: dominado
 volta_em: 2026-12-10
-erros_heading: 15
+erros_heading: 16
 ---
 # optante pelo Simples no RICMS: receita bruta até R$ 3,6 milhões
 

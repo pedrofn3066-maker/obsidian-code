@@ -20,7 +20,7 @@ nivel: ""
 lote: "1"
 situacao: dominado
 volta_em: 2026-12-18
-erros_heading: 15
+erros_heading: 16
 ---
 # interdependência de empresas
 

@@ -19,8 +19,8 @@ causa: ""
 nivel: ""
 lote: "R5"
 situacao: ainda errando
-volta_em: 2026-11-02
-erros_heading: 10
+volta_em: 2026-12-05
+erros_heading: 11
 ---
 # decadência pode ser convencional; prescrição, só legal
 

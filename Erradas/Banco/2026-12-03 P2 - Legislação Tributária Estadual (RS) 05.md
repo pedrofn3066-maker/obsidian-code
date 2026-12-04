@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "P3"
 situacao: ainda errando
 volta_em: 2026-12-04
-erros_heading: 15
+erros_heading: 16
 ---
 # peças idênticas só com numeração diferente não formam mostruário
 

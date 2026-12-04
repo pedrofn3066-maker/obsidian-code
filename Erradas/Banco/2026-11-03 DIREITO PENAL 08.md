@@ -20,7 +20,7 @@ nivel: ""
 lote: ""
 situacao: acertou o heading depois
 volta_em: 
-erros_heading: 17
+erros_heading: 18
 ---
 # Crime continuado: a prescrição não soma o acréscimo da continuação
 

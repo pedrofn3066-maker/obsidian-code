@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "SM2"
 situacao: acertou depois
 volta_em: 2026-12-04
-erros_heading: 10
+erros_heading: 11
 ---
 # intercorrente observa impedimento, suspensão e interrupção
 

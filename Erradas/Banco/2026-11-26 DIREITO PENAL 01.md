@@ -20,7 +20,7 @@ nivel: "avançado"
 lote: "R4"
 situacao: acertou depois
 volta_em: 2026-12-03
-erros_heading: 17
+erros_heading: 18
 ---
 # a redução de metade do art. 115 vale antes e depois do trânsito
 

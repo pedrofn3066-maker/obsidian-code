@@ -19,8 +19,8 @@ causa: "chute"
 nivel: ""
 lote: "R3"
 situacao: ainda errando
-volta_em: 2026-11-07
-erros_heading: 17
+volta_em: 2026-12-05
+erros_heading: 18
 ---
 # trânsito para a acusação: pena aplicada, sem termo inicial anterior à denúncia ou queixa (reincidência)
 

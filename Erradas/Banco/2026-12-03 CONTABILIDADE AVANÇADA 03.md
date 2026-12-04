@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "intermediário"
 lote: "P1"
-situacao: ainda errando
-volta_em: 2026-12-04
+situacao: acertou depois
+volta_em: 2026-12-06
 erros_heading: 1
 ---
 # devolução de vendas reintegra estoque pelo CMV e estorna tributos; abatimento não mexe no estoque

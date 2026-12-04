@@ -19,7 +19,7 @@ causa: ""
 nivel: "iniciante"
 lote: "R1"
 situacao: ainda errando
-volta_em: 2026-12-04
+volta_em: 2026-12-05
 erros_heading: 40
 ---
 # omitir registro de saída isenta é 10 UPF-RS fixos

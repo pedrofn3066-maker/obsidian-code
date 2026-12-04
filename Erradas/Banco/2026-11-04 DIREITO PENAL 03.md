@@ -20,7 +20,7 @@ nivel: ""
 lote: "1"
 situacao: ainda errando
 volta_em: 2026-11-05
-erros_heading: 17
+erros_heading: 18
 ---
 # depois do trânsito, a pena aplicada entra nos degraus do art. 109
 
