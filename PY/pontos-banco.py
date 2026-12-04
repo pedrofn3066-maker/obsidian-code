@@ -22,6 +22,13 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 
 
+
+def vezes(cel):
+    """Primeiro número da célula Vezes ("6x (Q19, Q20, …)" → 6, "1 (+2 distrator)" → 1).
+    Antes juntava todos os dígitos e "6x (Q19, Q20)" virava 61920."""
+    m = re.search(r"\d+", cel or "")
+    return int(m.group()) if m else 0
+
 def frontmatter(texto):
     m = re.match(r"^---\n(.*?)\n---\n", texto, re.S)
     fm = {}
@@ -123,7 +130,7 @@ def main():
                 f"tema: {yq(titulo.group(1) if titulo else ponto[:60])}",
                 f"ponto: {yq(ponto)}",
                 f"detalhe: {yq(limpa(col(r, 'Detalhe')))}",
-                f"vezes: {int(re.sub(r'[^0-9]', '', col(r, 'Vezes')) or 0)}",
+                f"vezes: {vezes(col(r, 'Vezes'))}",
                 f"pedro: {yq(col(r, 'Pedro'))}",
                 f"gab: {yq(col(r, 'Gab'))}",
                 "gab_tec: [" + ", ".join(yq(f'#{i} {gab[i]}') for i in ids if i in gab) + "]",

@@ -1473,8 +1473,8 @@ def incidencia_fcc():
             continue
         nota = re.search(r'(?m)^nota: "?([^"\n]+)"?$', txt)
         sec = re.search(r'(?m)^secao: "?([^"\n]+)"?$', txt)
-        # vezes = nº de questões do ponto; conta pelos ids, porque em alguns pontos o campo `vezes`
-        # saiu com os números das questões grudados (ex.: 6192021222324)
+        # nº de questões do ponto, pelos ids do TEC (o `vezes` dá o mesmo desde a correção de 04/12/2026
+        # no pontos-banco.py; os ids não dependem de o banco ter sido regerado)
         ids = re.search(r"(?m)^ids: \[(.*)\]$", txt)
         n = len(re.findall(r'"\d+"', ids.group(1))) if ids else 0
         if nota and sec:
