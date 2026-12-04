@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 04/12
+
+> [!question]- 04/12/2026 · P2 - Reforma Tributária · consórcio de empresas (Lei 6.404) pode optar pelo regular; consórcio de consumidores não (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> Dos não contribuintes do art. 26 da LC 214/2025, podem ==optar pelo regime regular==: condomínio edilício, ==consórcio de empresas (Lei 6.404/76)==, SCP, nanoempreendedor, produtor rural e transportador autônomo ==de carga==. Fora da opção: consórcio de consumidores, autônomo de passageiros, autogestão em saúde e previdência fechada.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Não contribuintes (art. 26)]] — MATERIAS/P2 - Reforma Tributária.md:1436-1437
+
 ### 03/12
 
 > [!question]- 03/12/2026 · P2 - Reforma Tributária · opção pelo regular é do autônomo de carga, não do de pessoas (análise enxuta do lote R2 da /revisao)

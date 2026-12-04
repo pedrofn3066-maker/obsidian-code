@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 04/12
+
+> [!question]- 04/12/2026 · P2 - Legislação Tributária Estadual (RS) · cônjuges e filhos menores somam no capital; maiores não (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> Na interdependência da Lei 8.820/89 (ICMS-RS), o limite de ==mais de 50% do capital== só soma participações dos sócios/acionistas, seus ==cônjuges e filhos menores==. Filhos maiores e demais parentes (como parentes até 2º grau) ficam fora.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:495, :517-523, :580-582
+
 ### 03/12
 
 > [!question]- 03/12/2026 · P2 - Legislação Tributária Estadual (RS) · omitir registro de saída isenta é 10 UPF-RS fixas; 5% é da entrada (análise enxuta do lote R2 da /revisao)

@@ -45,6 +45,33 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 04/12
+
+> [!calendar]- 📅 04/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 04/12 06:51 · Legislação Tributária Estadual (RS) · Treino de empresas interdependentes pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — cônjuges e filhos menores somam no capital; maiores não
+> > Para fins do ICMS no Rio Grande do Sul (Lei nº 8.820/89), duas empresas (Alfa e Beta) têm o seguinte quadro societário: sócios de Alfa detêm 35% do capital de Beta, e os filhos maiores de idade desses sócios detêm outros 25% de Beta, não havendo diretor comum nem locação de veículos entre elas. Nesse cenário, assinale a alternativa correta:
+> >
+> > (A) Alfa e Beta são interdependentes, pois a soma das participações dos sócios e de seus filhos (60%) ultrapassa 50% do capital de Beta.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Alfa e Beta são interdependentes, pois qualquer parente até o segundo grau tem sua participação somada para aferição do limite de 50%.</mark>
+> > (C) Alfa e Beta só deixam de ser interdependentes se os filhos maiores não residirem com os sócios de Alfa.
+> > (D) Alfa e Beta são controladora e controlada, independentemente do percentual de capital, pela existência de vínculo familiar entre sócios.
+> > (E) <mark style="background:#affad1">Alfa e Beta não são interdependentes por participação societária, pois para atingir mais de 50% do capital somam-se apenas cônjuges e filhos menores, não entrando os filhos maiores.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Duas empresas são ==interdependentes== por capital quando uma delas, por si, seus sócios ou acionistas, e respectivos <span class="g-cond">cônjuges ou filhos menores</span>, detém <span class="g-num">mais de 50%</span> do capital da outra. **(B)** amplia indevidamente o rol para parentes até o 2º grau (confusão com a regra de FII/Fiagro da LC 214/2025). Como os filhos são maiores, seus 25% não se somam aos 35% dos sócios.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência de 03/12: não existe regra de parente até 2º grau aqui — a Lei 8.820/89 soma apenas cônjuges e filhos menores.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 8.820/89, art. 1º, parágrafo único, III, a
+> > > III - consideram-se interdependentes duas empresas quando: a) uma delas, por si, seus sócios ou acionistas, e respectivos cônjuges ou filhos menores, for titular de mais de 50% (cinqüenta por cento) do capital da outra;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:495, :517-523, :580-582
+
 ### 03/12
 
 > [!calendar]- 📅 03/12/2026 (8 dúvidas · clique para expandir)

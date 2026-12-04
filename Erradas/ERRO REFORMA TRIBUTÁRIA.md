@@ -46,6 +46,30 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 04/12
+
+> [!calendar]- 📅 04/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 04/12 06:51 · Reforma Tributária · Treino de não contribuintes do IBS e da CBS pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — consórcio de empresas (Lei 6.404) pode optar pelo regular; consórcio de consumidores não
+> > Nos termos da LC nº 214/2025, embora determinadas pessoas e entidades não sejam contribuintes do IBS e da CBS, a lei faculta a algumas delas a opção pelo regime regular. Assinale a alternativa em que todas as figuras listadas possuem essa faculdade de opção:
+> >
+> > (A) Condomínio edilício, entidade fechada de previdência complementar e produtor rural.
+> > (B) Nanoempreendedor, transportador autônomo de passageiros e sociedade em conta de participação.
+> > (C) Entidade de autogestão em saúde sem fins lucrativos, consórcio de empresas e nanoempreendedor.
+> > (D) <mark style="background:#affad1">Sociedade em conta de participação, produtor rural, nanoempreendedor e transportador autônomo de carga.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">Consórcio de consumidores de veículos, condomínio edilício e transportador autônomo de carga.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Podem ==optar pelo regime regular== do IBS/CBS os entes sem personalidade do art. 26 (condomínio edilício, ==consórcio de empresas== do art. 278 da Lei 6.404/76 e sociedade em conta de participação), o nanoempreendedor, o produtor rural e o transportador autônomo <span class="g-cond">de carga</span>. **(E)** erra ao trazer consórcio de consumidores de veículos, que não é o consórcio empresarial da Lei das S.A.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência de 03/12: consórcio de empresas (Lei 6.404/76, art. 278) × consórcio de consumidores de veículos (pegadinha real da FCC 2026 SEFAZ-GO Q59).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Não contribuintes (art. 26)]]
+> > > **Fonte:** MATERIAS/P2 - Reforma Tributária.md:1436-1437
+
 ### 03/12
 
 > [!calendar]- 📅 03/12/2026 (2 dúvidas · clique para expandir)

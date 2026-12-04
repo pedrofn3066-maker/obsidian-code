@@ -37,6 +37,33 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 04/12
+
+> [!calendar]- 📅 04/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 04/12 07:21 · Direito Administrativo · Treino de alteração contratual por tributo superveniente (Lei 14.133/21) pela /revisao (estilo FCC, item ilustrativo, sem lastro de prova) — tributo superveniente altera preços para mais ou para menos, se comprovada repercussão
+> > Em relação à alteração legal de tributação superveniente à apresentação da proposta, a Lei nº 14.133/2021
+> >
+> > (A) impõe o uso da arbitragem na resolução de controvérsias sobre eventual reequilíbrio contratual.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">impõe a revisão do equilíbrio contratual sempre que a empresa contratada sofre aumento na carga tributária.</mark>
+> > (C) <mark style="background:#affad1">impõe a revisão do equilíbrio contratual na hipótese de desoneração tributária com comprovada repercussão sobre os preços contratados.</mark>
+> > (D) estatui que a alocação do risco de aumento da carga tributária ao contratado na matriz de riscos implica renúncia ao pedido de restabelecimento do equilíbrio econômico-financeiro.
+> > (E) considera que o risco de aumento da carga tributária é caso fortuito interno, não sujeito à revisão do equilíbrio contratual.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O reequilíbrio econômico-financeiro por fato do príncipe / alteração tributária superveniente é ==via de mão dupla==: o art. 134 da Lei 14.133/21 manda alterar os preços <span class="g-cond">para mais ou para menos</span>, se houver criação, alteração ou extinção de tributos após a proposta com <span class="g-cond">comprovada repercussão</span> nos preços. Por isso, a **desoneração** também impõe revisão (redução do preço em favor da Administração). **(B)** erra no 'sempre', pois ignora a exigência de comprovada repercussão sobre os preços contratados.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Achar que reequilíbrio só protege o contratado (quando o tributo sobe): a desoneração também gera revisão para menos em favor da Administração.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 14.133/2021, art. 134
+> > > Art. 134. Os preços contratados serão alterados, para mais ou para menos, conforme o caso, se houver, após a data da apresentação da proposta, criação, alteração ou extinção de quaisquer tributos ou encargos legais ou a superveniência de disposições legais, com comprovada repercussão sobre os preços contratados.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Alteração dos contratos e dos preços (arts. 124 a 136)]]
+> > > **Fonte:** MATERIAS/P1 - Direito Administrativo.md:4366, :4448; Questoes/Provas/FCC 2026 - ISS Manaus - AFTM (Gerais).md:465
+
 ### 01/12
 
 > [!calendar]- 📅 01/12/2026 (1 dúvida · clique para expandir)

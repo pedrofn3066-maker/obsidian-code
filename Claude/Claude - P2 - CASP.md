@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 04/12
+
+> [!question]- 04/12/2026 · P2 - CASP · Passivo Financeiro independe de autorização orçamentária; Permanente depende (análise enxuta do lote R2 da /revisao)
+> **Explicação do Tutor:**
+> Na Lei 4.320/64 (art. 105), ==Financeiro = INDEPENDE== de autorização orçamentária (Ativo Financeiro e Passivo Financeiro); ==Permanente = DEPENDE== de autorização legislativa (Ativo Permanente e Passivo Permanente). Não misture com circulante × não circulante (que é o critério da NBC TSP 11).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#- BP]] — MATERIAS/P2 - CASP.md:2627-2648
+
 ### 01/12
 
 > [!question]- 01/12/2026 · P2 - CASP · saldo da dotação (análise enxuta do lote R1 da /revisao S1)

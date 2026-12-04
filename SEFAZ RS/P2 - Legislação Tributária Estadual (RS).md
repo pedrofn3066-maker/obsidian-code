@@ -579,7 +579,7 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 >
 > III - consideram-se interdependentes duas empresas quando: (Redação Dec. 50.222/13)
 >
-> a) uma delas, por si, seus sócios ou acionistas, e respectivos cônjuges e filhos menores, for titular de mais de 50% (cinquenta por cento) do capital da outra; (Redação Dec. 50.222/13)
+> a) uma delas, por si, seus sócios ou acionistas, e respectivos <mark style="background:rgba(255,0,0,0.25)">cônjuges e filhos menores</mark>, for titular de mais de 50% (cinquenta por cento) do capital da outra; (Redação Dec. 50.222/13)
 >
 > b) uma delas tiver participação na outra de 15% (quinze por cento) ou mais do capital social, por si, seus sócios ou acionistas, bem assim por intermédio de parentes destes até o segundo grau e respectivos cônjuges, se a participação societária for de pessoa física; (Redação Dec. 50.222/13)
 >

@@ -2643,7 +2643,7 @@ Imobilizado · propriedade para investimento · intangível · ativos financeiro
 > I - o Ativo Financeiro; II - o Ativo Permanente; III - o Passivo Financeiro; IV - o Passivo Permanente; V - o Saldo Patrimonial; VI - as Contas de Compensação.
 > § 1º O Ativo Financeiro compreenderá os créditos e valores realizáveis independentemente de autorização orçamentária e os valores numerários.
 > § 2º O Ativo Permanente compreenderá os bens, créditos e valores, cuja mobilização ou alienação dependa de autorização legislativa.
-> § 3º O Passivo Financeiro compreenderá as dívidas fundadas e outras cujo pagamento independa de autorização orçamentária.
+> § 3º O Passivo Financeiro compreenderá as dívidas fundadas e outras cujo pagamento <mark style="background:rgba(255,0,0,0.25)">independa de autorização orçamentária</mark>.
 > § 4º O Passivo Permanente compreenderá as dívidas fundadas e outras que dependam de autorização legislativa para amortização ou resgate.
 > § 5º Nas contas de compensação serão registrados os bens, valores, obrigações e situações não compreendidas nos parágrafos anteriores e que, imediata ou indiretamente, possam vir a afetar o patrimônio.
 

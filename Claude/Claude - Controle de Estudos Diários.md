@@ -17,6 +17,26 @@ tags:
 ### Dezembro 2026
 
 
+> [!calendar]- 📅 04/12/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** cônjuges e filhos menores somam no capital; maiores não (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
+>   * **Assunto:** consórcio de empresas (Lei 6.404) pode optar pelo regular; consórcio de consumidores não (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta).
+> * **Matéria:** [[Claude - P2 - CASP|P2 - CASP]]
+>   * **Assunto:** Passivo Financeiro independe de autorização orçamentária; Permanente depende (lote R2 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]
+>   * **Assunto:** tributo superveniente altera preços para mais ou para menos, se comprovada repercussão (lote R3 da /revisao).
+>   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Direito Civil|P1 - Direito Civil]]
+>   * **Assunto:** prescrição é sempre legal (art. 192 CC); só a decadência pode ser convencional (lote R3 da /revisao).
+>   * **Ação:** Salvo em Claude - P1 - Direito Civil (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Penal|P1 - Penal]]
+>   * **Assunto:** Lei 12.234/2010 veda prescrição retroativa entre a data do fato e o recebimento da denúncia (lote R3 da /revisao).
+>   * **Ação:** Salvo em Claude - P1 - Penal (análise enxuta).
+
 > [!calendar]- 📅 03/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
 >   * **Assunto:** omitir registro de saída isenta é 10 UPF-RS fixas; 5% é da entrada (lote R2 da /revisao).

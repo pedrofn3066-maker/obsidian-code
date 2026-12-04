@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 04/12
+
+> [!question]- 04/12/2026 · P1 - Direito Civil · prescrição é sempre legal (art. 192 CC); só a decadência pode ser convencional (análise enxuta do lote R3 da /revisao)
+> **Explicação do Tutor:**
+> Prescrição civil = ==sempre legal== (nunca pactuada, art. 192 CC) e começa na ==violação do direito==. Decadência = ==legal ou convencional== e começa no ==surgimento do direito==.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Civil#- Prescrição e decadência;]] — MATERIAS/P1 - Direito Civil.md:1033-1037
+
 ### 29/11
 
 > [!question]- 29/11/2026 · P1 - Direito Civil · intercorrente observa impedimento, suspensão e interrupção (análise enxuta do lote SM2 da /simulado)

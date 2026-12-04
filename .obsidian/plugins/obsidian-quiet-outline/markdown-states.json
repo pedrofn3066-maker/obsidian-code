@@ -3,7 +3,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 84.25476992143659
+    "scroll": 175.30075187969925
   },
   "Painel/Fila de revisão por tópico.md": {
     "expandedKeys": [
@@ -152,7 +152,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 184.35294117647058
+    "scroll": 4.241877256317689
   },
   "Erradas/ERRO DIREITO ADMINISTRATIVO.md": {
     "expandedKeys": [
@@ -620,7 +620,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 7.504545454545455
+    "scroll": 0
   },
   "Painel/Slots (Grade Semanal).md": {
     "expandedKeys": [],
@@ -685,7 +685,7 @@
   },
   "Revisar hoje.md": {
     "expandedKeys": [],
-    "scroll": 103.3407917383821
+    "scroll": 0
   },
   "Detalhes/Questoes/Paineis/Evolucao.md": {
     "expandedKeys": [
@@ -739,7 +739,7 @@
     "scroll": 0.1721311475409836
   },
   "Detalhes/Painel/Hoje.md": {
-    "scroll": 3.3388429752066116,
+    "scroll": 0,
     "expandedKeys": []
   },
   "MATERIAS/P1 - Direito Constitucional.md": {
@@ -1093,7 +1093,7 @@
     "scroll": 13.760115606936417
   },
   "Questoes/Diário por dia.md": {
-    "scroll": 8.509295295266543
+    "scroll": 0
   },
   "Questoes/Diario/2026-12-01 S4 Direito Civil - Bloco I.md": {
     "scroll": 1.4510556621880997
@@ -1115,5 +1115,11 @@
   },
   "Questoes/Diario/2026-11-30 CASP (aula).md": {
     "scroll": 0
+  },
+  "GEMINI.md": {
+    "scroll": 31.789473684210527
+  },
+  "Erradas/ERRO CASP.md": {
+    "scroll": 1507.566037735849
   }
 }

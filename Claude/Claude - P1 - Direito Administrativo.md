@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 04/12
+
+> [!question]- 04/12/2026 · P1 - Direito Administrativo · tributo superveniente altera preços para mais ou para menos, se comprovada repercussão (análise enxuta do lote R3 da /revisao)
+> **Explicação do Tutor:**
+> No art. 134 da Lei 14.133/21, o reequilíbrio por tributo superveniente à proposta vale ==para mais ou para menos== (desoneração reduz o preço em favor da Administração), sempre mediante ==comprovada repercussão== nos preços contratados.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Administrativo#Alteração dos contratos e dos preços (arts. 124 a 136)]] — MATERIAS/P1 - Direito Administrativo.md:4366, :4448; Questoes/Provas/FCC 2026 - ISS Manaus - AFTM (Gerais).md:465
+
 ### 01/12
 
 > [!question]- 01/12/2026 · P1 - Direito Administrativo · ADI 6.890: vedação de recontratação é constitucional, mas a empresa disputa a licitação (análise enxuta do lote R4 da /revisao)

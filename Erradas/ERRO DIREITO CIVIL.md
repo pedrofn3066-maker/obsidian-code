@@ -23,6 +23,30 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 04/12
+
+> [!calendar]- 📅 04/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 04/12 07:21 · Direito Civil · Treino de prescrição e decadência (item combinado com Penal) pela /revisao (estilo FCC, item ilustrativo, sem lastro de prova) — prescrição é sempre legal (art. 192 CC); só a decadência pode ser convencional
+> > Comparando o regime dos prazos de prescrição e decadência no Código Civil com a prescrição retroativa da pretensão punitiva no Código Penal, assinale a alternativa correta:
+> >
+> > (A) No Direito Civil, tanto a prescrição quanto a decadência podem ter seus prazos livremente pactuados em contrato; no Direito Penal, a prescrição retroativa pode ter termo inicial anterior ao recebimento da denúncia ou queixa para crimes atuais.
+> > (B) <mark style="background:#affad1">No Direito Civil, a prescrição é sempre legal e seu prazo inicia com a violação do direito, enquanto a decadência pode ser legal ou convencional e inicia com o surgimento do direito; no Direito Penal, após a Lei nº 12.234/2010, é vedada a prescrição retroativa com termo inicial anterior ao recebimento da denúncia ou queixa.</mark>
+> > (C) No Direito Civil, o prazo prescricional inicia com o surgimento do direito e o decadencial com a sua violação; no Direito Penal, a prescrição da pretensão punitiva antes do trânsito em julgado regula-se sempre pela pena mínima cominada em abstrato.
+> > (D) No Direito Civil, a decadência é sempre legal e não pode ser convencionada pelas partes; no Direito Penal, a redução prescricional pela metade do art. 115 aplica-se indistintamente a todos os crimes, inclusive os que envolvam violência sexual contra a mulher praticados após a Lei nº 15.160/2025.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">No Direito Civil, a prescrição pode ser convencional se envolver direitos patrimoniais; no Direito Penal, a prescrição retroativa continua sendo contada entre a data do fato e o recebimento da denúncia para qualquer crime praticado após 2010.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > No Código Civil, a ==prescrição é sempre legal== (os prazos de prescrição não podem ser alterados por acordo das partes — art. 192 do CC) e inicia com a violação do direito; só a ==decadência== pode ser legal ou <span class="g-cond">convencional</span> (inicia com o surgimento do direito). **(E)** erra ao admitir prescrição convencional para direitos patrimoniais.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência de 01/11: confundir quem pode ser convencional (só decadência; prescrição é sempre legal, mesmo em direitos patrimoniais).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Civil#- Prescrição e decadência;]]
+> > > **Fonte:** MATERIAS/P1 - Direito Civil.md:1033-1037
+
 ### 29/11
 
 > [!calendar]- 📅 29/11/2026 (1 dúvida · clique para expandir)

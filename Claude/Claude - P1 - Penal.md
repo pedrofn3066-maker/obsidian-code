@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 04/12
+
+> [!question]- 04/12/2026 · P1 - Penal · Lei 12.234/2010 veda prescrição retroativa entre a data do fato e o recebimento da denúncia (análise enxuta do lote R3 da /revisao)
+> **Explicação do Tutor:**
+> Prescrição retroativa (art. 110, § 1º, CP, pós-Lei 12.234/2010): ==nunca pode ter termo inicial anterior à denúncia ou queixa==. Entre o fato e o recebimento da denúncia, só corre prescrição pela pena máxima em abstrato.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]] — MATERIAS/P1 - Penal.md:1308
+
 ### 01/12
 
 > [!question]- 01/12/2026 · P1 - Penal · art. 2º, II: deixar de recolher tributo descontado ou cobrado (análise enxuta do lote R2 da /revisao)

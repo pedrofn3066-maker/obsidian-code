@@ -37,6 +37,33 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 04/12
+
+> [!calendar]- 📅 04/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 04/12 07:05 · CASP · Treino de Balanço Patrimonial na Lei 4.320/64 pela /revisao (estilo FCC, item ilustrativo, sem lastro de prova) — Passivo Financeiro independe de autorização orçamentária; Permanente depende
+> > A respeito da estrutura do Balanço Patrimonial sob o critério da Lei nº 4.320/1964 (financeiro × permanente) e das contas de compensação no setor público, assinale a alternativa incorreta:
+> >
+> > (A) <mark style="background:#affad1">O Passivo Financeiro compreende apenas as dívidas de curto prazo, cujo pagamento dependa de prévia autorização orçamentária no exercício seguinte.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">O Ativo Financeiro compreende os créditos e valores realizáveis independentemente de autorização orçamentária e os valores numerários.</mark>
+> > (C) O Ativo Permanente compreende os bens, créditos e valores cuja mobilização ou alienação dependa de autorização legislativa.
+> > (D) O Passivo Permanente compreende as dívidas fundadas e outras que dependam de autorização legislativa para amortização ou resgate.
+> > (E) As Contas de Compensação registram os bens, valores, obrigações e situações não compreendidas nos grupos patrimoniais que possam, imediata ou indiretamente, vir a afetar o patrimônio.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Na Lei 4.320/64, o critério do Balanço Patrimonial é a dependência de autorização orçamentária/legislativa: o ==Financeiro independe== de autorização e o ==Permanente depende==. **(A)** é a incorreta porque diz que o Passivo Financeiro *depende* de autorização orçamentária (e ainda restringe a curto prazo), quando o art. 105, § 3º abrange dívidas fundadas e outras cujo pagamento <span class="g-cond">independa de autorização orçamentária</span>. **(B)** reproduz fielmente o art. 105, § 1º.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Financeiro = INDEPENDE de autorização; Permanente = DEPENDE de autorização (trocar o critério orçamentário pelo de prazo circulante/curto prazo).
+> >
+> > > [!quote]- 📜 Texto literal — Lei 4.320/64, art. 105, § 3º
+> > > § 3º O Passivo Financeiro compreenderá as dívidas fundadas e outras cujo pagamento independa de autorização orçamentária.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#- BP]]
+> > > **Fonte:** MATERIAS/P2 - CASP.md:2627-2648
+
 ### 01/12
 
 > [!calendar]- 📅 01/12/2026 (2 dúvidas · clique para expandir)
