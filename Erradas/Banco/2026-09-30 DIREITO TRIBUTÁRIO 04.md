@@ -1,0 +1,33 @@
+---
+tipo: erro-banco
+data: 2026-09-30
+hora: ""
+materia: "DIREITO TRIBUTÁRIO"
+caderno: "[[ERRO DIREITO TRIBUTÁRIO]]"
+origem: questao real
+banca: "FGV"
+id_tec: ""
+tema: "Primeira formalidade da fiscalização: termo de início (art. 196)"
+marquei: "D"
+gab: "C"
+heading: "[[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]]"
+nota: "P2 - Direito Tributário"
+secao: "Fiscalização Tributária (arts. 194 a 200 do CTN)"
+conceito: ""
+conf: ""
+causa: ""
+nivel: ""
+lote: ""
+situacao: acertou o heading depois
+volta_em: 
+erros_heading: 7
+---
+# Primeira formalidade da fiscalização: termo de início (art. 196)
+
+Errei em 30/09/2026 · marquei D, gabarito C.
+
+Fonte: FGV (Fiscal de Tributos, Pref. Caraguatatuba, 2024)
+
+Na matéria: [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]]
+
+Entrada completa (enunciado e explicação): [[ERRO DIREITO TRIBUTÁRIO]], bloco de 30/09/2026.
