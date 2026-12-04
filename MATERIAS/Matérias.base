@@ -1,0 +1,79 @@
+filters:
+  or:
+    - and:
+        - file.inFolder("MATERIAS")
+        - or:
+            - file.name.startsWith("P1 - ")
+            - file.name.startsWith("P2 - ")
+    - and:
+        - file.inFolder("SEFAZ RS")
+        - file.name.startsWith("P2 - ")
+
+formulas:
+  prova_txt: 'if(prova == "I", "P1", if(prova == "II", "P2", prova))'
+
+properties:
+  file.name:
+    displayName: Nota
+  disciplina:
+    displayName: Disciplina
+  bloco:
+    displayName: Bloco
+  formula.prova_txt:
+    displayName: Prova
+  peso:
+    displayName: Peso
+  pontos:
+    displayName: Pontos
+  prioridade:
+    displayName: Prioridade
+  revisado:
+    displayName: Revisado em
+  origem:
+    displayName: Origem (provas de referência)
+
+views:
+  - type: table
+    name: "Por prioridade"
+    groupBy:
+      property: prioridade
+      direction: ASC
+    order:
+      - file.name
+      - bloco
+      - formula.prova_txt
+      - peso
+      - pontos
+      - revisado
+    sort:
+      - property: peso
+        direction: DESC
+    summaries:
+      pontos: Sum
+
+  - type: table
+    name: "Por bloco"
+    groupBy:
+      property: bloco
+      direction: ASC
+    order:
+      - file.name
+      - formula.prova_txt
+      - peso
+      - pontos
+      - prioridade
+      - revisado
+    summaries:
+      pontos: Sum
+
+  - type: table
+    name: "Revisão mais antiga"
+    order:
+      - file.name
+      - revisado
+      - prioridade
+      - peso
+      - bloco
+    sort:
+      - property: revisado
+        direction: ASC

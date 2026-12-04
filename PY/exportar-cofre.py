@@ -187,6 +187,15 @@ def _resto(V):
         hp.write_text(t, encoding="utf-8")
         log.append("Histórico do progresso: zerado")
 
+    # Histórico de metas (desde 04/12/2026): o metas-historico.py regera a partir do json; sem metas, nota vazia
+    hm = V / "Painel/Histórico de metas.md"
+    if hm.exists():
+        t = hm.read_text(encoding="utf-8")
+        t = re.sub(r"(\| --- \|[^\n]*\n)(\|[^\n]*\|\n?)+", r"\1", t)
+        t = re.sub(r"```json\n.*?\n```", "```json\n{\"versao\": 1, \"metas\": []}\n```", t, flags=re.S)
+        hm.write_text(t, encoding="utf-8")
+        log.append("Histórico de metas: zerado")
+
     # Lacunas (QuestFlow, desde 01/12/2026): tira blocos marcados como feitos pelo dono
     lac = V / "Painel/Lacunas.md"
     if lac.exists():
@@ -291,7 +300,7 @@ Este é o cofre Obsidian **`nexus`**, exportado **limpo** (sem métricas pessoai
 - **Conteúdo:** `MATERIAS/`, `SEFAZ RS/`, `Questoes/Cadernos/`, `Questoes/Provas/`, `Questoes/Pontos/`, `Questoes/Discursivas/`, baralhos de flashcards em `Detalhes/Anki/`, `MATERIAL/`, `inbox/` e `wiki/`.
 - **Automação e Skills:** todos os scripts em `PY/` e todas as skills atualizadas em `.agents/skills/` (com link `.claude/skills -> ../.agents/skills`).
 - **Interface:** layout atual (`.obsidian/workspace.json`), todos os CSS snippets (`.obsidian/snippets/`), temas e configurações de plugins (`.obsidian/plugins/`, `.claudian/claudian-settings.json`).
-- **Zerados para o novo usuário:** `Questoes/Diario/`, `Questoes/Aula/`, `Erradas/ERRO *.md`, `Erradas/Banco/`, `Claude/`, `Agenda.md`, `Questoes/Capturas.md`, `Questoes/Duvidas.md`, `Detalhes/Anki/estado-flashcards.json`, `Detalhes/Painel/Histórico do progresso.md`, `Questoes/Discursivas/Pontos fracos.md`, `SEFAZ RS/Meta Guruja.md`, `feitos_questflow` em `Painel/Lacunas.md` e os painéis gerados (`Fechamento da semana`, `Fila de revisão por tópico`, `Agenda de releitura`).
+- **Zerados para o novo usuário:** `Questoes/Diario/`, `Questoes/Aula/`, `Erradas/ERRO *.md`, `Erradas/Banco/`, `Claude/`, `Agenda.md`, `Questoes/Capturas.md`, `Questoes/Duvidas.md`, `Detalhes/Anki/estado-flashcards.json`, `Detalhes/Painel/Histórico do progresso.md`, `Painel/Histórico de metas.md`, `Questoes/Discursivas/Pontos fracos.md`, `SEFAZ RS/Meta Guruja.md`, `feitos_questflow` em `Painel/Lacunas.md` e os painéis gerados (`Fechamento da semana`, `Fila de revisão por tópico`, `Agenda de releitura`).
 
 ---
 

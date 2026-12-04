@@ -14,6 +14,8 @@ O que o fechamento decide (a grade NÃO é reescrita — ela continua sendo o pi
     python3 PY/fechamento-semana.py              # grava a nota (rode no slot de fechamento do domingo)
     python3 PY/fechamento-semana.py --dry-run    # só imprime, não grava
     python3 PY/fechamento-semana.py --data 2026-09-20   # simula outro dia
+
+Depois de gravar, roda PY/metas-historico.py (uma linha por semana em Painel/Histórico de metas.md).
 """
 import argparse
 import importlib.util
@@ -361,7 +363,8 @@ def montar(hoje, seg):
           f"grade dá ao bloco × o seu ritmo das últimas {ms['semanas']} semanas ({ms['base_questoes']} questões, "
           f"{num(ms['ritmo'])} por minuto de slot); contam cadernos do TEC e itens da /aula. Headings novos = "
           f"{NOVOS_POR_SLOT} por slot de 90 min, tirados dos que têm texto e nunca foram treinados (o [[Plano do dia]] "
-          "os traz em *Completar o slot*). O feito × meta aparece ao vivo no [[00 INÍCIO]].", "",
+          "os traz em *Completar o slot*). O feito × meta aparece ao vivo no [[00 INÍCIO]]; a série semana a semana "
+          "fica no [[Histórico de metas]].", "",
           "| Bloco | Minutos na grade | Meta de questões | Headings novos | Cobertura da /aula (treinados de com texto) |",
           "| --- | --- | --- | --- | --- |"]
     for b in blocos:
@@ -421,6 +424,11 @@ def main():
         return
     SAIDA.write_text(texto, encoding="utf-8")
     print(f"Gravado: {SAIDA.relative_to(pd.VAULT)} · semana de {seg:%d/%m/%Y}")
+    # Histórico de metas (Painel/Histórico de metas.md): guarda a meta desta semana e fecha a anterior.
+    import subprocess, sys
+    r = subprocess.run([sys.executable, str(AQUI / "metas-historico.py"), "--hoje", hoje.isoformat()],
+                       capture_output=True, text=True)
+    print((r.stdout + r.stderr).strip() or "Histórico de metas: sem saída", "" if r.returncode == 0 else "· ATENÇÃO: falhou")
     print("Prioridade:", "; ".join(f"{i}. {b}" for i, b in enumerate(top, 1)))
     for rot, r in rodizios.items():
         print(f"{NOME_RODIZIO.get(rot, rot)}: {r['motivo']}")

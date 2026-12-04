@@ -1,0 +1,134 @@
+filters:
+  and:
+    - file.inFolder("Questoes/Diario")
+    - 'tipo == "caderno"'
+
+formulas:
+  acerto: 'if(total > 0, (acertos / total * 100).round(0))'
+  erradas: 'if(total > 0, total - acertos)'
+
+properties:
+  data:
+    displayName: Data
+  materia:
+    displayName: Matéria
+  bloco:
+    displayName: Bloco
+  origem:
+    displayName: Origem
+  slot:
+    displayName: Slot
+  total:
+    displayName: Questões
+  acertos:
+    displayName: Acertos
+  formula.acerto:
+    displayName: Acerto (%)
+  formula.erradas:
+    displayName: Erradas
+  tempo_min:
+    displayName: Minutos
+  erro_tipo:
+    displayName: Causa do erro
+  banca:
+    displayName: Banca
+
+views:
+  - type: table
+    name: "Últimos 7 dias por matéria"
+    filters:
+      and:
+        - 'data >= today() - "7d"'
+    groupBy:
+      property: materia
+      direction: ASC
+    order:
+      - data
+      - file.name
+      - origem
+      - total
+      - acertos
+      - formula.acerto
+      - tempo_min
+    sort:
+      - property: data
+        direction: DESC
+    summaries:
+      total: Sum
+      acertos: Sum
+      formula.acerto: Average
+
+  - type: table
+    name: "Últimos 30 dias por bloco"
+    filters:
+      and:
+        - 'data >= today() - "30d"'
+    groupBy:
+      property: bloco
+      direction: ASC
+    order:
+      - data
+      - materia
+      - origem
+      - total
+      - acertos
+      - formula.acerto
+    sort:
+      - property: data
+        direction: DESC
+    summaries:
+      total: Sum
+      acertos: Sum
+      formula.acerto: Average
+
+  - type: table
+    name: "Por origem (TEC × /aula)"
+    filters:
+      and:
+        - 'data >= today() - "30d"'
+    groupBy:
+      property: origem
+      direction: ASC
+    order:
+      - data
+      - materia
+      - total
+      - acertos
+      - formula.acerto
+    summaries:
+      total: Sum
+      acertos: Sum
+      formula.acerto: Average
+
+  - type: table
+    name: "Cadernos abaixo de 70%"
+    filters:
+      and:
+        - 'data >= today() - "30d"'
+        - 'total >= 5'
+        - 'acertos / total < 0.7'
+    order:
+      - data
+      - materia
+      - total
+      - acertos
+      - formula.acerto
+      - erro_tipo
+    sort:
+      - property: formula.acerto
+        direction: ASC
+
+  - type: table
+    name: "Sem tempo registrado (TEC)"
+    filters:
+      and:
+        - 'origem == "TEC"'
+        - '!tempo_min'
+    order:
+      - data
+      - materia
+      - slot
+      - total
+    sort:
+      - property: data
+        direction: DESC
