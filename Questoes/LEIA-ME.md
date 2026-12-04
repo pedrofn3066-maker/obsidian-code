@@ -25,7 +25,7 @@ espaço para o valor, com o tipo certo (número, data, lista):
 | `slot`      | S2, S3, S4 ou S5                                                         |
 | `total`     | quantas questões tinha o caderno                                         |
 | `acertos`   | quantas você acertou                                                     |
-| `tempo_min` | minutos gastos no caderno inteiro (o painel calcula o ritmo por questão) |
+| `tempo_min` | minutos gastos no caderno inteiro (o painel calcula o ritmo por questão). Nas notas `(aula)`, desde 04/12/2026 vem sozinho: soma da coluna `Seg` do log da `/aula` (lotes registrados com `inicio`). Nos cadernos do TEC continua à mão |
 | `erro_tipo` | `desconhecimento`, `desatencao` ou `excecao` — a causa dominante do erro |
 | `banca`     | opcional: FCC, FGV, Cebraspe ou mista                                    |
 | `origem`    | `caderno` (padrão), `simulado` ou `revisao`                              |

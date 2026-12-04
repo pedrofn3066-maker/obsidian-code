@@ -17,8 +17,10 @@ Regras:
   - `assuntos` = os headings treinados; em `## Erros a revisar`, cada heading com erro vira
     `- Heading — acertos/total`, o formato que o plano-dia.py lê.
   - `origem: aula`; `banca` = IBAM, FCC ou mista (drill não conta como banca).
-  - Idempotente: regera a nota a partir do log. Preserva `slot`, `tempo_min`, `erro_tipo` e `tec` se o
-    Pedro já os tiver preenchido. Linhas repetidas (mesmo lote, heading e conceito) contam uma vez.
+  - `tempo_min` = soma da coluna `Seg` do log (desde 04/12/2026, o aula-registrar.py grava o tempo de cada
+    lote dividido pelos itens quando o lote traz `inicio`). Sem `Seg` no dia, fica o valor que já estava.
+  - Idempotente: regera a nota a partir do log. Preserva `slot`, `tempo_min` (quando o log não tem tempo),
+    `erro_tipo` e `tec` se o Pedro já os tiver preenchido. Linhas repetidas (mesmo lote, heading e conceito) contam uma vez.
   - Nunca toca em notas do TEC (`origem: TEC (importado)`), só nas que terminam em ` (aula).md`.
 """
 import argparse
@@ -133,6 +135,8 @@ def gerar(dia, rows):
     for (stem, materia), itens in por_materia.items():
         total = len(itens)
         acertos = sum(1 for _, r in itens if r.get("resultado", "").strip().lower() == "certa")
+        # tempo: soma da coluna Seg do log (tempo do lote dividido pelos itens, gravado pelo aula-registrar.py)
+        seg = sum(int(r["seg"]) for _, r in itens if r.get("seg", "").strip().isdigit())
         por_heading = OrderedDict()
         for h, r in itens:
             a, t = por_heading.get(limpa(h), (0, 0))
@@ -143,6 +147,8 @@ def gerar(dia, rows):
         nome = f"{dia.isoformat()} {materia} (aula).md"
         caminho = DIARIO / nome
         antigo = campos_existentes(caminho)
+        if seg:
+            antigo["tempo_min"] = str(max(1, round(seg / 60)))
         fm = ["---", "tipo: caderno", f"data: {dia.isoformat()}", f"materia: {q(materia)}",
               f"bloco: {q(bloco_da_nota(stem))}" if bloco_da_nota(stem) else "bloco:", "assuntos:"]
         fm += [f"  - {q(h)}" for h in por_heading]

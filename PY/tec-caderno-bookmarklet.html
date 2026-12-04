@@ -159,7 +159,7 @@ void (async () => {
         tem_gabarito: !!cN,
         // diagnóstico: campos crus do TEC sobre resposta/correção
         _raw: Object.fromEntries(Object.entries(q).filter(([k, v]) =>
-          /corre|gabar|acert|erro|resp|selec/i.test(k) && (v === null || ['string', 'number', 'boolean'].includes(typeof v)))),
+          /corre|gabar|acert|erro|resp|selec|tempo|time|dura|segund/i.test(k) && (v === null || ['string', 'number', 'boolean'].includes(typeof v)))),
       };
       try {
         const cRes = await pegar(`${BASE}/questoes/${q.idQuestao}/comentario?tokenPreVisualizacao=`);

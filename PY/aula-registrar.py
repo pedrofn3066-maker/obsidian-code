@@ -23,7 +23,10 @@ O que faz, nesta ordem (nada é gravado se o JSON tiver erro):
 Campos do JSON (ver --modelo):
   lote      "3", "R1", "P2", "V1", "CD1"…
   origem    texto livre que entra no título da entrada: "/aula", "/revisao S1", "/slot S3"…
-  hora      opcional, "hh:mm" (padrão: agora)
+  hora      opcional, "hh:mm" (padrão: agora); só entra no título da entrada de erro.
+  inicio    "hh:mm" em que o lote foi apresentado (`date +%H:%M` na mesma máquina, ao mostrar as questões).
+            O tempo do lote (relógio desta máquina no registro − inicio, até 180 min) é dividido pelos itens e vai na coluna `Seg` do log;
+            o aula-diario.py soma isso no `tempo_min` do Diario. Sem `inicio`, o tempo fica em branco.
   itens[]   heading, conceito, resultado ("certa" | "errada" | "certa-motivo-errado"), angulo, marcou, gab,
             estilo (padrão "FCC"), conf ("!" | "?" | ""), nivel, questao (questão leve de caderno: /caderno e /slot)
             item combinado: em vez de heading/conceito/resultado, "pontos": [{heading, conceito, resultado}, …]
@@ -45,7 +48,7 @@ from pathlib import Path
 VAULT = Path(__file__).resolve().parent.parent
 PY = Path(__file__).resolve().parent
 COLUNAS = ["Lote", "Heading", "Conceito", "Estilo", "Ângulo", "Marcou", "Gab", "Resultado", "Caderno", "Conf",
-           "Nível", "Questão"]
+           "Nível", "Questão", "Seg"]
 RESULTADOS = ("certa", "errada", "certa-motivo-errado")
 SECAO = "## 💭 Dúvidas respondidas"
 VERDE = '<mark style="background:#affad1">'
@@ -345,6 +348,21 @@ def main():
     hora = dados.get("hora") or f"{agora:%H:%M}"
     dia, data_iso = f"{agora:%d/%m}", f"{agora:%Y-%m-%d}"
     lote, origem = celula(dados.get("lote")), (dados.get("origem") or "/aula").strip()
+    # tempo do lote: de `inicio` (quando as questões foram mostradas) até `hora` (o registro)
+    seg_lote, aviso_tempo = None, ""
+    ini = str(dados.get("inicio") or "").strip()
+    if ini:
+        try:
+            h0, h1 = datetime.strptime(ini, "%H:%M"), datetime.strptime(f"{agora:%H:%M}", "%H:%M")  # relógio desta máquina
+            dur = (h1 - h0).total_seconds()
+            if 0 < dur <= 180 * 60:
+                seg_lote = dur
+            else:
+                aviso_tempo = f"tempo NÃO registrado: inicio {ini} e fim {agora:%H:%M} dão {dur / 60:.0f} min (aceito: 1 a 180)"
+        except ValueError:
+            aviso_tempo = f"tempo NÃO registrado: inicio '{ini}' não é hh:mm"
+    else:
+        aviso_tempo = "sem 'inicio': tempo do lote não registrado"
     if not lote:
         falha("falta 'lote'")
     if not dados.get("itens"):
@@ -376,7 +394,11 @@ def main():
             linhas_log.append([lote, h, celula(p["conceito"]), celula(item.get("estilo", "FCC")),
                                celula(item.get("angulo")), celula(item.get("marcou")), celula(item.get("gab")),
                                p["resultado"], cad_link if p["resultado"] != "certa" else "—",
-                               celula(item.get("conf")), celula(item.get("nivel")), celula(item.get("questao"))])
+                               celula(item.get("conf")), celula(item.get("nivel")), celula(item.get("questao")), ""])
+    if seg_lote and linhas_log:
+        por_item = max(1, round(seg_lote / len(linhas_log)))
+        for ln in linhas_log:
+            ln[-1] = str(por_item)
 
     # ---------- 2. log ----------
     log = VAULT / "Questoes" / "Aula" / f"{data_iso}.md"
@@ -412,7 +434,10 @@ def main():
     L = L[:ult + 1] + novas + L[ult + 1:]
     certos = sum(1 for ln in linhas_log if ln[7] == "certa")
     relato = [f"Registrei {len(novas)} linha(s) do lote {lote} ({certos} certa(s), {len(linhas_log) - certos} errada(s)) em "
-              f"Questoes/Aula/{log.name}" + (f" · {puladas} já estava(m) no log" if puladas else "")]
+              f"Questoes/Aula/{log.name}" + (f" · {puladas} já estava(m) no log" if puladas else "")
+              + (f" · tempo do lote: {seg_lote / 60:.0f} min" if seg_lote else "")]
+    if aviso_tempo:
+        relato.append(aviso_tempo)
     if puladas and not novas:
         print(relato[0] + "\nNada novo: o lote já estava registrado (não regravei caderno nem Claude/).")
         return
