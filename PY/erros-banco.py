@@ -22,8 +22,9 @@ De onde vem cada propriedade (nada é inventado; o que a fonte não traz fica va
   heading, nota, secao   primeiro wikilink [[Nota#Heading]] da entrada
   conceito, conf, nivel, lote   linha `errada` do log da /aula que aponta para este caderno
                   no mesmo dia e heading (só para erros da /aula, /slot, /revisao, /caderno...)
-  causa           `ilusão de saber` (errou marcando `!`) ou `chute` (errou marcando `?`);
-                  vazio quando não houve marca. Não deduz desconhecimento × desatenção.
+  causa           a coluna Causa do log da /aula (desde 04/12/2026: `não sabia`, `desatenção`,
+                  `exceção` ou `ilusão de saber`); sem ela, `ilusão de saber` (errou marcando `!`)
+                  ou `chute` (errou marcando `?`); vazio quando nada disso existe.
   situacao        pelo conceito do log, com a mesma regra da fila (avaliar do PY/aula-fila.py):
                   `dominado`, `acertou depois` (1+ dia de acerto desde o último erro) ou
                   `ainda errando`. Erro sem conceito no log (TEC, prova, dúvida):
@@ -57,6 +58,8 @@ ORIGENS = [  # (padrão no texto da fonte, origem) — o primeiro que casar vale
 ]
 # origem sem skill no título: `treino` (item ilustrativo), `tec` (tem #id do TEC),
 # `questao real` (banca e ano, sem id) ou `outro`.
+CAUSA_TXT = {"desconhecimento": "não sabia", "desatencao": "desatenção", "excecao": "exceção",
+             "confianca": "ilusão de saber"}
 BANCAS = ["FCC", "CEBRASPE", "CESPE", "FGV", "VUNESP", "IBAM", "FUNDATEC", "FADESP", "ESAF", "Inéditas"]
 
 
@@ -166,7 +169,7 @@ def indexar_log(hoje):
             def cell(nome):
                 j = (col or {}).get(nome, -1)
                 return cel[j] if 0 <= j < len(cel) else ""
-            extra.append({"caderno": cell("caderno"), "nivel": cell("nivel")})
+            extra.append({"caderno": cell("caderno"), "nivel": cell("nivel"), "causa_log": cell("causa")})
     if len(extra) == len(linhas):
         for r, x in zip(linhas, extra):
             r.update(x)
@@ -236,7 +239,8 @@ def main():
             usados.add(id(r))
         sit, volta = situacao(e, r, linhas)
         conf = (r or {}).get("conf", "")
-        causa = {"!": "ilusão de saber", "?": "chute"}.get(conf, "")
+        causa = (CAUSA_TXT.get((r or {}).get("causa_log", ""), "")
+                 or {"!": "ilusão de saber", "?": "chute"}.get(conf, ""))
         nota, secao = e["links"][0] if e["links"] else ("", "")
         head = f"[[{nota}#{secao}]]" if nota else ""
         resumo[sit] += 1

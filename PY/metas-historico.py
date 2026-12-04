@@ -120,13 +120,7 @@ def primeiros_treinos():
     return prim
 
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--hoje", default=None)
-    ap.add_argument("--dry", action="store_true")
-    a = ap.parse_args()
-    hoje = date.fromisoformat(a.hoje) if a.hoje else date.today()
-
+def carregar_metas():
     metas = {}
     if SAIDA.exists():
         for m in (json_da_nota(SAIDA.read_text(encoding="utf-8")) or {}).get("metas", []):
@@ -136,10 +130,14 @@ def main():
     atual = meta_de(json_da_nota(FECHAMENTO.read_text(encoding="utf-8"))) if FECHAMENTO.exists() else None
     if atual:
         metas[atual["semana"]] = atual  # o fechamento vigente sempre vence
+    return metas
 
+
+def semanas(metas, hoje):
+    """Uma entrada por semana já começada, da mais nova para a mais velha."""
     diario = ler_diario()
     prim = primeiros_treinos()
-    linhas = []
+    out = []
     for s in sorted(metas, reverse=True):
         m = metas[s]
         seg = date.fromisoformat(s)
@@ -147,14 +145,69 @@ def main():
         if seg > hoje:
             continue  # meta de semana que ainda não começou: entra quando começar
         sem = [x for x in diario if seg <= x[0] <= dom]
-        feitas, acertos = sum(x[1] for x in sem), sum(x[2] for x in sem)
-        novos = sum(1 for d in prim.values() if seg <= d <= dom)
-        dias = len({x[0] for x in sem})
-        estado = "em andamento" if dom >= hoje else "fechada"
-        pct = f"{feitas / m['questoes']:.0%}" if m["questoes"] else "—"
-        ac = f"{acertos / feitas:.0%}" if feitas else "—"
-        linhas.append(f"| {seg:%d/%m} a {dom:%d/%m} | {estado} | {m['questoes']} | {feitas} | {pct} | {ac} | "
-                      f"{m['novos']} | {novos} | {dias} |")
+        out.append({"seg": seg, "dom": dom, "meta": m["questoes"], "meta_novos": m["novos"],
+                    "feitas": sum(x[1] for x in sem), "acertos": sum(x[2] for x in sem),
+                    "novos": sum(1 for d in prim.values() if seg <= d <= dom),
+                    "dias": len({x[0] for x in sem}), "fechada": dom < hoje})
+    return out
+
+
+def sugestao(hoje, meta_atual=None):
+    """Linhas de markdown com a sugestão de carga e de matérias para a semana seguinte.
+    Só sugere: não muda a meta_semana que o plano usa."""
+    # o fechamento roda no domingo: a semana que termina hoje já conta como fechada aqui
+    fechadas = [w for w in semanas(carregar_metas(), hoje) if w["dom"] <= hoje and w["meta"]][:3]
+    L = []
+    if not fechadas:
+        L.append("- **Carga:** ainda não há semana fechada com meta para comparar; mantenha a meta calculada.")
+    else:
+        cump = [w["feitas"] / w["meta"] for w in fechadas]
+        media_cump = sum(cump) / len(cump)
+        media_feitas = sum(w["feitas"] for w in fechadas) / len(fechadas)
+        base = ", ".join(f"{w['seg']:%d/%m}: {w['feitas']} de {w['meta']} ({c:.0%})" for w, c in zip(fechadas, cump))
+        prop = int(round(media_feitas / 5.0) * 5)
+        ref = f" (a meta calculada é {meta_atual})" if meta_atual else ""
+        if media_cump < 0.85:
+            L.append(f"- **Carga:** nas últimas semanas fechadas você fez em média {media_cump:.0%} da meta ({base}). "
+                     f"Sugestão: mirar **{prop} questões**, o que você vem fazendo{ref}, e usar a sobra de tempo no retreino.")
+        elif media_cump > 1.15:
+            L.append(f"- **Carga:** você passou da meta nas últimas semanas fechadas ({base}), média {media_cump:.0%}. "
+                     f"Sugestão: subir para **{prop} questões**{ref}, se o acerto se mantiver.")
+        else:
+            L.append(f"- **Carga:** a meta está no tamanho certo ({base}), média {media_cump:.0%}. Sugestão: manter{ref}.")
+        acs = [w["acertos"] / w["feitas"] for w in fechadas if w["feitas"]]
+        if len(acs) >= 2 and acs[0] < acs[1] - 0.05:
+            L.append(f"- **Acerto caiu** de {acs[1]:.0%} para {acs[0]:.0%} na última semana fechada: antes de subir a carga, "
+                     "priorize o retreino.")
+    try:
+        r = subprocess.run([sys.executable, str(RAIZ / "PY" / "erros-retreino.py"), "--resumo", "--hoje", hoje.isoformat()],
+                           capture_output=True, text=True, check=True)
+        linhas = [l.split("\t") for l in r.stdout.splitlines() if l.count("\t") == 2]
+    except (OSError, subprocess.CalledProcessError):
+        linhas = []
+    if linhas:
+        top = linhas[:3]
+        txt = "; ".join(f"{m} ({n} erros pendentes" + (f", {il} ilusão(ões) de saber" if int(il) else "") + ")"
+                        for m, n, il in top)
+        L.append(f"- **Matérias para retreino:** {txt}. Rode a `/revisao` no modo *retreino de erros* "
+                 f"(`python3 PY/erros-retreino.py --materia \"{top[0][0]}\"` mostra a sessão).")
+    L.append("- Sugestão só: a meta usada pelo plano e pelo 00 INÍCIO continua a calculada acima.")
+    return L
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--hoje", default=None)
+    ap.add_argument("--dry", action="store_true")
+    a = ap.parse_args()
+    hoje = date.fromisoformat(a.hoje) if a.hoje else date.today()
+    metas = carregar_metas()
+    linhas = []
+    for w in semanas(metas, hoje):
+        pct = f"{w['feitas'] / w['meta']:.0%}" if w["meta"] else "—"
+        ac = f"{w['acertos'] / w['feitas']:.0%}" if w["feitas"] else "—"
+        linhas.append(f"| {w['seg']:%d/%m} a {w['dom']:%d/%m} | {'fechada' if w['fechada'] else 'em andamento'} | "
+                      f"{w['meta']} | {w['feitas']} | {pct} | {ac} | {w['meta_novos']} | {w['novos']} | {w['dias']} |")
 
     dados = {"versao": 1, "gerado_em": hoje.isoformat(),
              "metas": [metas[s] for s in sorted(metas)]}

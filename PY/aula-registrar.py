@@ -23,7 +23,18 @@ O que faz, nesta ordem (nada é gravado se o JSON tiver erro):
 Campos do JSON (ver --modelo):
   lote      "3", "R1", "P2", "V1", "CD1"…
   origem    texto livre que entra no título da entrada: "/aula", "/revisao S1", "/slot S3"…
-  hora      opcional, "hh:mm" (padrão: agora)
+  hora      opcional, "hh:mm" (padrão: agora); só entra no título da entrada de erro.
+  inicio    "hh:mm" em que o lote foi apresentado (`date +%H:%M` na mesma máquina, ao mostrar as questões).
+            O tempo do lote (relógio desta máquina no registro − inicio, até 180 min) é dividido pelos itens e vai na coluna `Seg` do log;
+            o aula-diario.py soma isso no `tempo_min` do Diario. Sem `inicio`, o tempo fica em branco.
+  itens[].causa  opcional, só em item errado: desconhecimento | desatencao | excecao | confianca
+            (ou d | a | e | !). Errado com conf "!" e sem causa vira `confianca` sozinho.
+
+Causa depois do registro (o Pedro responde na mensagem seguinte à correção):
+    python3 PY/aula-registrar.py --causa 2026-12-04 R3 "d, a"
+  grava a coluna Causa das linhas erradas do lote, na ordem em que estão no log (um valor por linha
+  errada: d = não sabia, a = desatenção, e = exceção, ! = tinha certeza); depois roda aula-diario.py e
+  erros-banco.py.
   itens[]   heading, conceito, resultado ("certa" | "errada" | "certa-motivo-errado"), angulo, marcou, gab,
             estilo (padrão "FCC"), conf ("!" | "?" | ""), nivel, questao (questão leve de caderno: /caderno e /slot)
             item combinado: em vez de heading/conceito/resultado, "pontos": [{heading, conceito, resultado}, …]
@@ -45,7 +56,10 @@ from pathlib import Path
 VAULT = Path(__file__).resolve().parent.parent
 PY = Path(__file__).resolve().parent
 COLUNAS = ["Lote", "Heading", "Conceito", "Estilo", "Ângulo", "Marcou", "Gab", "Resultado", "Caderno", "Conf",
-           "Nível", "Questão"]
+           "Nível", "Questão", "Seg", "Causa"]
+CAUSAS = {"d": "desconhecimento", "a": "desatencao", "e": "excecao", "!": "confianca",
+          "desconhecimento": "desconhecimento", "desatencao": "desatencao", "desatenção": "desatencao",
+          "excecao": "excecao", "exceção": "excecao", "confianca": "confianca", "confiança": "confianca"}
 RESULTADOS = ("certa", "errada", "certa-motivo-errado")
 SECAO = "## 💭 Dúvidas respondidas"
 VERDE = '<mark style="background:#affad1">'
@@ -329,12 +343,73 @@ def rodar(args):
     return r.returncode, (r.stdout + r.stderr).strip()
 
 
+def causa_item(item, resultado):
+    if resultado == "certa":
+        return ""
+    c = str(item.get("causa") or "").strip().lower()
+    if c:
+        if c not in CAUSAS:
+            falha(f"causa inválida '{c}' (use d, a, e ou !)")
+        return CAUSAS[c]
+    return "confianca" if str(item.get("conf") or "").strip() == "!" else ""
+
+
+def gravar_causa(data, lote, causas, dry=False):
+    """Preenche a coluna Causa das linhas erradas de um lote já registrado."""
+    vals = [c.strip().lower() for c in re.split(r"[,\s]+", causas) if c.strip()]
+    ruins = [c for c in vals if c not in CAUSAS]
+    if ruins:
+        falha(f"causa inválida: {', '.join(ruins)} (use d, a, e ou !)")
+    log = VAULT / "Questoes" / "Aula" / f"{data}.md"
+    if not log.exists():
+        falha(f"não achei Questoes/Aula/{data}.md")
+    L = log.read_text(encoding="utf-8").split("\n")
+    ih = next((k for k, l in enumerate(L) if l.startswith("| Lote")), None)
+    if ih is None:
+        falha(f"{log.name} sem o cabeçalho da tabela")
+    cab = [c.strip() for c in L[ih].strip().strip("|").split("|")]
+    if "Causa" not in cab:                                   # log antigo: acrescenta as colunas que faltam
+        faltam = [c for c in COLUNAS if c not in cab]
+        for k in range(ih, len(L)):
+            if L[k].startswith("|"):
+                L[k] = L[k].rstrip() + "".join((" --- |" if k == ih + 1 else f" {c} |" if k == ih else "  |") for c in faltam)
+        cab += faltam
+    iL, iR, iC = cab.index("Lote"), cab.index("Resultado"), cab.index("Causa")
+    alvo = []
+    for k in range(ih + 2, len(L)):
+        if L[k].startswith("|"):
+            c = [x.strip() for x in L[k].strip().strip("|").split("|")]
+            if len(c) > max(iL, iR) and c[iL] == lote and c[iR] != "certa":
+                alvo.append(k)
+    if not alvo:
+        falha(f"o lote {lote} não tem linha errada em {log.name}")
+    if len(vals) != len(alvo):
+        falha(f"o lote {lote} tem {len(alvo)} linha(s) errada(s) e vieram {len(vals)} causa(s)")
+    for k, v in zip(alvo, vals):
+        c = [x.strip() for x in L[k].strip().strip("|").split("|")]
+        c += [""] * (len(cab) - len(c))
+        c[iC] = CAUSAS[v]
+        L[k] = "| " + " | ".join(c) + " |"
+    resumo = ", ".join(CAUSAS[v] for v in vals)
+    if dry:
+        print(f"(dry) lote {lote} de {data}: {resumo}")
+        return
+    log.write_text("\n".join(L), encoding="utf-8")
+    rc1, out1 = rodar([str(PY / "aula-diario.py"), data])
+    rc2, out2 = rodar([str(PY / "erros-banco.py")])
+    print(f"Causa gravada no lote {lote} de {data}: {resumo}"
+          + ("" if rc1 == 0 else " · ATENÇÃO aula-diario falhou") + ("" if rc2 == 0 else " · ATENÇÃO erros-banco falhou"))
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("json", nargs="?")
     ap.add_argument("--dry", action="store_true")
     ap.add_argument("--modelo", action="store_true")
+    ap.add_argument("--causa", nargs=3, metavar=("DATA", "LOTE", "CAUSAS"))
     a = ap.parse_args()
+    if a.causa:
+        return gravar_causa(*a.causa, dry=a.dry)
     if a.modelo:
         print(json.dumps(MODELO, ensure_ascii=False, indent=1))
         return
@@ -345,6 +420,21 @@ def main():
     hora = dados.get("hora") or f"{agora:%H:%M}"
     dia, data_iso = f"{agora:%d/%m}", f"{agora:%Y-%m-%d}"
     lote, origem = celula(dados.get("lote")), (dados.get("origem") or "/aula").strip()
+    # tempo do lote: de `inicio` (quando as questões foram mostradas) até `hora` (o registro)
+    seg_lote, aviso_tempo = None, ""
+    ini = str(dados.get("inicio") or "").strip()
+    if ini:
+        try:
+            h0, h1 = datetime.strptime(ini, "%H:%M"), datetime.strptime(f"{agora:%H:%M}", "%H:%M")  # relógio desta máquina
+            dur = (h1 - h0).total_seconds()
+            if 0 < dur <= 180 * 60:
+                seg_lote = dur
+            else:
+                aviso_tempo = f"tempo NÃO registrado: inicio {ini} e fim {agora:%H:%M} dão {dur / 60:.0f} min (aceito: 1 a 180)"
+        except ValueError:
+            aviso_tempo = f"tempo NÃO registrado: inicio '{ini}' não é hh:mm"
+    else:
+        aviso_tempo = "sem 'inicio': tempo do lote não registrado"
     if not lote:
         falha("falta 'lote'")
     if not dados.get("itens"):
@@ -376,7 +466,12 @@ def main():
             linhas_log.append([lote, h, celula(p["conceito"]), celula(item.get("estilo", "FCC")),
                                celula(item.get("angulo")), celula(item.get("marcou")), celula(item.get("gab")),
                                p["resultado"], cad_link if p["resultado"] != "certa" else "—",
-                               celula(item.get("conf")), celula(item.get("nivel")), celula(item.get("questao"))])
+                               celula(item.get("conf")), celula(item.get("nivel")), celula(item.get("questao")), "",
+                               causa_item(item, p["resultado"])])
+    if seg_lote and linhas_log:
+        por_item = max(1, round(seg_lote / len(linhas_log)))
+        for ln in linhas_log:
+            ln[-1] = str(por_item)
 
     # ---------- 2. log ----------
     log = VAULT / "Questoes" / "Aula" / f"{data_iso}.md"
@@ -412,7 +507,10 @@ def main():
     L = L[:ult + 1] + novas + L[ult + 1:]
     certos = sum(1 for ln in linhas_log if ln[7] == "certa")
     relato = [f"Registrei {len(novas)} linha(s) do lote {lote} ({certos} certa(s), {len(linhas_log) - certos} errada(s)) em "
-              f"Questoes/Aula/{log.name}" + (f" · {puladas} já estava(m) no log" if puladas else "")]
+              f"Questoes/Aula/{log.name}" + (f" · {puladas} já estava(m) no log" if puladas else "")
+              + (f" · tempo do lote: {seg_lote / 60:.0f} min" if seg_lote else "")]
+    if aviso_tempo:
+        relato.append(aviso_tempo)
     if puladas and not novas:
         print(relato[0] + "\nNada novo: o lote já estava registrado (não regravei caderno nem Claude/).")
         return
