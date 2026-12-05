@@ -165,15 +165,18 @@ dv.table(["Matéria", "Última", "Comece por"], linhas);
 
 ## Tecnologia da Informação (Segurança da informação)
 
-**Heading:** [[P2 - Tecnologia da Informação#Segurança da informação; malwares; backup]] · **Caderno:** [[ERRO TECNOLOGIA DA INFORMAÇÃO]] (bloco `13/10`, 1 entrada) · **Aula:** [[Claude - P2 - Tecnologia da Informação]]
+**Heading:** [[P2 - Tecnologia da Informação#Gestão de Continuidade de Negócio (PCN)]], [[P2 - Tecnologia da Informação#BACKUP]], [[P2 - Tecnologia da Informação#Autenticação: os 3 Fatores e MFA]] · **Caderno:** [[ERRO TECNOLOGIA DA INFORMAÇÃO]] (bloco `04/12`, 6 entradas) · **Aula:** [[Claude - P2 - Tecnologia da Informação]]
 
 > [!todo] Próxima sessão
-> Treinar **"Certificação digital e assinatura eletrônica"** (criptografia simétrica, assimétrica e híbrida), que a IBAM Guarulhos Q31 cobrou. Confirmar com outro ângulo **controle físico × lógico** (biometria depende do recurso protegido). Lacuna: **malware** quase não tem regra na nota; se cair, ficou fora.
+> **Ação recomendada:** `/aula` nos subplanos do PCN, no par **Recuperação de Desastres × Continuidade Operacional** (3 erros em 04/12: P5, P6 e P7, todos por desconhecimento). Abrir pela pergunta "a crise já passou?": passou e volta ao nível original = Recuperação; caindo agora, ativo principal = Continuidade.
+> **Confirmar em outro dia e outro ângulo:** incremental × diferencial (errado no P5 e no P6, certo 3 de 3 no P7); cold × hot site (errado no P5, certo no P6 e no P7); chutes certos de MFA (TOTP × HOTP, FPIR × FNIR, identificação × autenticação) e do PCN (BIA, Administração de Crises, testes, recursos da NBR 15999).
+> **Ainda não treinado:** "Certificação digital e assinatura eletrônica" (criptografia simétrica, assimétrica e híbrida), pendente desde 14/10; malware quase sem regra na nota.
 
-> [!info]- Desempenho na `/aula` de 13 e 14/10 (3 lotes: 8 de 9)
-> Lotes: 3/3 (pilares e mecanismos), 2/3 (controles e autenticação), 3/3 (backup e ransomware).
-> - **Classificação fixa por tecnologia (1):** aceitou que o controle é físico ou lógico pela tecnologia; depende do recurso protegido e do uso. Registrado no caderno e voltou certo.
-> - **Funcionou:** tríade CID, definição de disponibilidade trocada na integridade, fatores de MFA (senha + PIN é o mesmo fator), antivírus não dispensa outras medidas, tipos de backup e ransomware.
+> [!info]- Desempenho no `/slot S5` de 04/12 (4 lotes: 22 de 28)
+> Lotes (só TI): P4 6/6 (MFA), P5 10/13 (PCN e backup), P6 1/3 (retornos), P7 5/6 (retreino dos erros).
+> - **Par trocado (6 erros):** Recuperação × Continuidade Operacional (3), incremental × diferencial (2), cold × hot site (1). Sabe os nomes e cola a definição no vizinho; o erro volta quando a definição vem disfarçada de caso.
+> - **Funcionou:** MFA inteiro (3 fatores, senha + PIN, autorização, biometria), testes e exceções do PCN, backup contra ransomware; retreino em ângulo novo recuperou incremental × diferencial e cold × hot.
+> - Antes (13 e 14/10, `/aula`): 8 de 9 em 3 lotes.
 
 ## Legislação Tributária Estadual do RS (ICMS: Lei 8.820/89 e RICMS, estrutura)
 
@@ -602,21 +605,19 @@ dv.table(["Matéria", "Última", "Comece por"], linhas);
 
 ## Fluência de Dados (Aprendizado de máquina e Conceitos iniciais de Banco de Dados)
 
-**Treinado:** 27/11/2026, /slot S5 no app Nexus Estudos, lotes P7 e P8 (aprendizado de máquina) e P7, P8 e P9 (banco de dados): [[P2 - Fluência de Dados CD#Aprendizado de máquina: tipos de aprendizado e tipos de problema]], [[P2 - Fluência de Dados BD#- Conceitos Iniciais de Banco de Dados]].
-**Caderno:** erros de 27/11/2026 (S5): regressão prevê valor numérico contínuo (1 erro, P7); SGBD cria e mantém o banco, sistema = banco + SGBD (2 erros, P8 e P9); independência de dados em caso prático (1 erro, P8); arquivos com estrutura embutida nos programas (1 erro, P8); compartilhamento multiusuário, concorrência e ACID (1 erro, P8); Date, integridade por chaves e restrições de domínio (1 erro, P8).
+**Treinado:** 04/12/2026, `/slot S5`, lotes P4 a P7: [[P2 - Fluência de Dados CD#Data Mining: fases do KDD (Knowledge Discovery in Databases)]], [[P2 - Fluência de Dados CD#- Ferramentas de BI e Visualização de Dados]], [[P2 - Fluência de Dados CD#- Business Intelligence e Analytics]], [[P2 - Fluência de Dados CD#Regras de Associação: Apriori e FP-Growth]], [[P2 - Fluência de Dados BD#- Modelagem e Mapeamento ER-relacional]], [[P2 - Fluência de Dados BD#- Modelo Entidade-Relacionamento (MER)]].
+**Caderno:** [[ERRO P2 - Fluência de Dados CD]] e [[ERRO Fluência de Dados BD]], erros de 04/12: associação com objetivo de "prever" (P4, desatenção); transformação antes da mineração no KDD (P4, desatenção); multivalorado = elipse de borda dupla (P6); participação total = linha dupla (P6); composto × multivalorado (P6); 1:n × n:1 pela chave estrangeira (P6, desatenção); cardinalidade mínima 0 = participação parcial (P7).
 
 > [!todo] Próxima sessão
-> **Amanhã (28/11):** voltam os itens errados hoje: SGBD cria e mantém o banco (sistema = banco + SGBD); independência de dados; arquivos × banco (estrutura embutida nos programas); compartilhamento multiusuário com concorrência e transações ACID; Date e integridade por chaves e restrições de domínio; regressão como valor numérico contínuo.
-> **Confirmar em outro ângulo (chutes certos):** abstração é o meio e independência de dados é o resultado (acertou com "?" no P8, em comparação); independência de dados em comparação no P9 (acertou após erro no P8).
-> **Pendente da versão anterior:** nada registrado nesta seção, que é nova.
-> **Ação recomendada:** refazer SGBD × banco × sistema e independência de dados, que erraram em mais de um lote, antes de avançar para novos pontos.
+> **Ação recomendada:** resolver no TEC o caderno do slot que ficou pendente em 04/12 (QuestFlow, Bloco II, Modelagem, Modelo Relacional e SGBD, 15 q, turno 2/3: https://www.tecconcursos.com.br/questoes/cadernos/110366871) e depois `/aula` em MER, em participação e cardinalidade mínima (mínimo 0 = opcional = parcial = linha simples; errou a definição no P7 depois de acertar o caso).
+> **Confirmar em outro dia e outro ângulo:** os pontos errados e recuperados no retreino P7 (associação não prevê, transformação antes da mineração, multivalorado em borda dupla, participação total, composto, 1:n pela FK); chutes certos: ordem do KDD, PK composta da associativa, data mining preditivo.
+> **Ainda não treinado no território:** MER estendido, entidade fraca e chave parcial em caso, autorrelacionamento (papel); pendentes de 27/11: SGBD × banco × sistema e independência de dados.
 
-> [!info]- Desempenho (27/11, /slot S5)
-> **Lotes P7, P8 e P9 da sessão: 12 de 20 (60%) no P7, 17 de 25 (68%) no P8, 4 de 5 (80%) no P9** (placar geral da sessão, incluindo as outras matérias; esta matéria aparece nos três lotes).
-> **Padrões de erro:** SGBD × banco × sistema errado 2 vezes (P8 e P9); regressão errada 1 vez no P7 e acertada no P8 em comparação; independência de dados errada em caso prático no P8 e acertada em comparação no P9; arquivos × banco, ACID e Date errados 1 vez cada no P8.
-> **Calibração:** em aprendizado de máquina os acertos vieram com confiança "!" (reforço, clusterização, classificação), e o único erro com "!" foi regressão no P7, corrigida no P8; em banco de dados, a maior parte dos acertos veio com "—" (restrição de acesso, backup, redundância, flexibilidade e outros), e os erros com "?" foram SGBD e arquivos × banco.
-> **O que funcionou:** definição e caso prático nos benefícios do banco (redundância, múltiplas visões, restrição de acesso, backup, tempo reduzido, economias de escala, padrões); comparação em tipos de aprendizado e tipos de problema.
-> Antes (27/11 não havia callout anterior): seção criada hoje.
+> [!info]- Desempenho no `/slot S5` de 04/12 (4 lotes: 25 de 32)
+> Lotes (só Fluência de Dados): P4 7/9 (KDD, BI, técnicas), P5 2/2 (retornos), P6 8/12 (ER-relacional e MER), P7 8/9 (retreino dos erros).
+> - **Par trocado (5 erros):** multivalorado × chave, total × parcial (2), composto × multivalorado, 1:n × n:1. **Leitura até o fim (2):** a alternativa começa certa e estraga no fim (P4).
+> - **Funcionou:** mapeamento 1:N e N:N com questões FCC (6 de 6, ISS Manaus 2026 e SEFAZ-AP 2022), Ferramentas de BI (os 2 conceitos da fila confirmados), técnicas de mineração em caso.
+> - Antes (27/11, `/slot S5`): aprendizado de máquina e conceitos iniciais de BD, 12/20, 17/25 e 4/5.
 
 ## Simulados FCC (prova emulada)
 
