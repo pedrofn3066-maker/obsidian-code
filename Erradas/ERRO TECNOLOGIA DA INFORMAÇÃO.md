@@ -20,6 +20,185 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 04/12
+
+> [!calendar]- 📅 04/12/2026 (6 dúvidas · clique para expandir)
+> > [!question]- 04/12 21:50 · Tecnologia da Informação · Treino de PCN, hot × cold site pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — cold site é inativo e tem pequeno intervalo de indisponibilidade
+> > Num **cold site**, em comparação com o hot site,
+> >
+> > (A) <mark style="background:#affad1">há um pequeno intervalo de indisponibilidade: o tempo de "ligar" o ambiente inativo.</mark>
+> > (B) os dois datacenters operam ativamente e compartilham recursos.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">não há indisponibilidade alguma na falha.</mark>
+> > (D) a manutenção é obrigatória em toda organização.
+> > (E) os testes são dispensados, porque o ambiente já está pronto.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O ==cold site== é um ambiente preparado, mas <span class="g-cond">inativo</span>: na falha há um ==pequeno intervalo de indisponibilidade==, o tempo de ligá-lo. Quem não tem indisponibilidade é o **hot site**, em que os dois datacenters operam ativamente. **(C)** descreveu o hot site.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Site | Estado | Na falha |
+> > > | --- | --- | --- |
+> > > | Hot | os dois ativos, compartilhando recursos | sem perda de dados nem de disponibilidade |
+> > > | Cold | preparado, mas inativo | pequeno intervalo de indisponibilidade |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Cold = frio = desligado: precisa esquentar (ligar) antes de assumir.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#Gestão de Continuidade de Negócio (PCN)]]
+> > > **Fonte:** `MATERIAS/P2 - Tecnologia da Informação.md:534-535` · Estratégia, PCN, p. 4-5
+>
+> > [!question]- 04/12 21:50 · Tecnologia da Informação · Treino de PCN, subplanos pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — níveis originais de operação = Recuperação de Desastres
+> > O subplano do PCN que planeja a volta da organização aos níveis originais de operação, depois de controlada a contingência e passada a crise, é o Plano de
+> >
+> > (A) Contingência.
+> > (B) Administração de Crises.
+> > (C) <mark style="background:#affad1">Recuperação de Desastres.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">Continuidade Operacional.</mark>
+> > (E) Gestão de Riscos.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Os subplanos se separam pelo **momento**. Passada a crise, ==voltar aos níveis originais de operação== é a **Recuperação de Desastres**. A **Continuidade Operacional (D)** age durante a queda: restabelece os <span class="g-cond">principais ativos</span> o quanto antes (exemplo da nota: a internet que caiu), reduzindo o tempo parado.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Subplano | Momento | Palavra-chave |
+> > > | --- | --- | --- |
+> > > | Contingência | tudo falhou | último caso, ação imediata |
+> > > | Administração de Crises | antes, durante e depois | funções e responsabilidades |
+> > > | Continuidade Operacional | durante a queda | principais ativos de volta |
+> > > | Recuperação de Desastres | passada a crise | níveis originais de operação |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC (DPE-AM 2017) descreveu os quatro planos e embaralhou os nomes; "níveis originais" era a Recuperação de Desastres.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#Gestão de Continuidade de Negócio (PCN)]]
+> > > **Fonte:** `MATERIAS/P2 - Tecnologia da Informação.md:544-547` · Estratégia, PCN, p. 5, 24-26
+>
+> > [!question]- 04/12 21:50 · Tecnologia da Informação · Treino de backup diferencial pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — diferencial copia tudo desde o último completo
+> > Uma Sefaz faz backup completo no domingo e diferencial de segunda a sábado. O diferencial de quarta copia
+> >
+> > (A) só o que mudou desde o diferencial de terça.
+> > (B) todos os dados, alterados ou não.
+> > (C) <mark style="background:#affad1">tudo o que mudou desde o backup completo de domingo.</mark>
+> > (D) só o que mudou na própria quarta.
+> > (E) apenas os arquivos marcados pelo incremental anterior.
+> >
+> > **Marquei:** 🟥  · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O diferencial ==não marca as flags== dos arquivos copiados, então não reconhece os diferenciais anteriores e copia ==tudo o que mudou desde o último backup completo== (segunda, terça e quarta). **(A)** e **(D)** descrevem o incremental, que parte do backup anterior de qualquer tipo; **(B)** é o completo. Questão deixada em branco.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Tipo | Copia | Marca a flag? |
+> > > | --- | --- | --- |
+> > > | Completo | tudo | sim |
+> > > | Incremental | o que mudou desde o último backup (qualquer tipo) | sim |
+> > > | Diferencial | o que mudou desde o último completo | não |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente: o mesmo conceito já caiu em 3 lotes antes (1 erro). O diferencial cresce a cada dia até o próximo completo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#BACKUP]]
+> > > **Fonte:** `MATERIAS/P2 - Tecnologia da Informação.md:343`
+>
+> > [!question]- 04/12 22:20 · Tecnologia da Informação · Treino de PCN, subplanos pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — internet caiu = Continuidade Operacional (reincidente, troca com Recuperação)
+> > A conexão de internet de uma Sefaz caiu. O subplano do PCN que restabelece o quanto antes esse ativo principal, reduzindo o tempo de queda, é o Plano de
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Recuperação de Desastres.</mark>
+> > (B) Administração de Crises.
+> > (C) Contingência.
+> > (D) <mark style="background:#affad1">Continuidade Operacional.</mark>
+> > (E) Gestão de Riscos.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Restabelecer os ==principais ativos== (o exemplo da própria nota é a internet que caiu), <span class="g-cond">reduzindo o tempo de queda</span>, é a **Continuidade Operacional**. A **Recuperação de Desastres (A)** age só **passada a crise**, para voltar aos níveis originais de operação. Na P5 você marcou Continuidade onde era Recuperação; agora fez o inverso: o par está trocado na memória.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Subplano | Momento | Palavra-chave |
+> > > | --- | --- | --- |
+> > > | Continuidade Operacional | durante a queda | principais ativos de volta, já |
+> > > | Recuperação de Desastres | passada a crise | níveis originais de operação |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (P5 e P6 de 04/12): Recuperação × Continuidade Operacional.
+> >
+> > > [!tip] 💡 Macete
+> > > Continuidade = continuar agora (ativo principal). Recuperação = recuperar tudo depois (nível original).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#Gestão de Continuidade de Negócio (PCN)]]
+> > > **Fonte:** `MATERIAS/P2 - Tecnologia da Informação.md:546-547` · Estratégia, PCN, p. 5
+>
+> > [!question]- 04/12 22:20 · Tecnologia da Informação · Treino de backup incremental × diferencial pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — incremental parte do último backup, não do completo
+> > Completo no domingo e **incremental** de segunda a sábado. O incremental de quarta copia
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">tudo o que mudou desde o completo de domingo.</mark>
+> > (B) todos os dados, alterados ou não.
+> > (C) <mark style="background:#affad1">só o que mudou desde o incremental de terça.</mark>
+> > (D) o mesmo que um diferencial de quarta.
+> > (E) nada, porque o incremental só roda depois de um diferencial.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O **incremental** marca as flags e ==acrescenta só o que mudou desde o backup anterior==, completo ou incremental: o de quarta leva só a mudança de quarta (desde o incremental de terça). **(A)** é a definição do **diferencial**, que não marca flag e copia tudo desde o <span class="g-cond">último completo</span>. Na P5 você deixou o diferencial em branco; agora deu ao incremental a regra do diferencial.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Tipo | Ponto de partida | Tamanho ao longo da semana |
+> > > | --- | --- | --- |
+> > > | Incremental | último backup (qualquer) | pequeno, só o do dia |
+> > > | Diferencial | último completo | cresce até o próximo completo |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (P5 e P6 de 04/12): incremental × diferencial trocados.
+> >
+> > > [!tip] 💡 Macete
+> > > InCREMENTAL = incremento do dia anterior. DIFerencial = diferença desde o completo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#BACKUP]]
+> > > **Fonte:** `MATERIAS/P2 - Tecnologia da Informação.md:343`
+>
+> > [!question]- 04/12 22:35 · Tecnologia da Informação · Treino de PCN, subplanos pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — crise acabou, voltar como antes = Recuperação de Desastres (3º erro do par)
+> > O incêndio no datacenter foi controlado e a crise acabou. Agora a Sefaz planeja voltar a operar exatamente como antes. O subplano em uso é o Plano de
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Continuidade Operacional.</mark>
+> > (B) Contingência.
+> > (C) <mark style="background:#affad1">Recuperação de Desastres.</mark>
+> > (D) Administração de Crises.
+> > (E) Gestão de Riscos.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Os sinais "crise acabou" e "voltar como antes" são a definição literal da ==Recuperação de Desastres==: volta aos <span class="g-cond">níveis originais de operação</span>, depois de controlada a contingência e passada a crise. A **Continuidade Operacional (A)** age **durante** a queda, devolvendo um ativo principal. Na mesma bateria você acertou a associação dos quatro (item 3): o erro aparece quando a definição vem disfarçada de caso.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Sinal no enunciado | Subplano |
+> > > | --- | --- |
+> > > | tudo falhou, ação imediata | Contingência |
+> > > | quem faz o quê | Administração de Crises |
+> > > | ativo principal caiu, voltar já | Continuidade Operacional |
+> > > | crise passou, voltar ao normal | Recuperação de Desastres |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente: 3º erro do par Recuperação × Continuidade Operacional em 04/12 (P5, P6, P7).
+> >
+> > > [!tip] 💡 Macete
+> > > Pergunte: a crise já passou? Sim → Recuperação. Não, está caindo agora → Continuidade.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#Gestão de Continuidade de Negócio (PCN)]]
+> > > **Fonte:** `MATERIAS/P2 - Tecnologia da Informação.md:546-547` · Estratégia, PCN, p. 5
+
 ### 02/12
 
 > [!calendar]- 📅 02/12/2026 (2 dúvidas · clique para expandir)

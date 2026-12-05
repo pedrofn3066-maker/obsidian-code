@@ -25,6 +25,127 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 04/12
+
+> [!calendar]- 📅 04/12/2026 (5 dúvidas · clique para expandir)
+> > [!question]- 04/12 22:20 · Fluência de Dados · Treino de MER, notação de atributos pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — multivalorado = elipse de borda dupla
+> > No diagrama ER, o atributo **multivalorado** (ex.: telefone) é representado por
+> >
+> > (A) elipse de bordas pontilhadas.
+> > (B) <mark style="background:#affad1">elipse de borda dupla.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">nome sublinhado.</mark>
+> > (D) losango de borda dupla.
+> > (E) retângulo dentro de retângulo.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O multivalorado ==pode conter vários valores== (vários telefones), e a borda **dupla** lembra "mais de um". **(C)** nome sublinhado é o **atributo-chave**, único por registro. Pontilhada (A) é o derivado; losango duplo (D), o relacionamento de identificação; retângulo duplo (E), a entidade fraca.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Símbolo | Significa |
+> > > | --- | --- |
+> > > | elipse de borda dupla | multivalorado |
+> > > | elipse pontilhada | derivado |
+> > > | nome sublinhado | atributo-chave |
+> > > | retângulo duplo | entidade fraca |
+> > > | losango duplo | relacionamento de identificação |
+> >
+> > > [!tip] 💡 Macete
+> > > Duplo no MER = "mais" ou "depende": borda dupla (vários valores), retângulo duplo (fraca), losango duplo (identifica a fraca), linha dupla (participação total).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados BD#- Modelo Entidade-Relacionamento (MER)]]
+> > > **Fonte:** `MATERIAS/P2 - Fluência de Dados BD.md:497-512` · TEC, MER, p. 1-11
+>
+> > [!question]- 04/12 22:20 · Fluência de Dados · Treino de MER, participação pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — participação total = linha dupla
+> > No MER, a participação **total** de uma entidade num relacionamento
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">é representada por linha simples.</mark>
+> > (B) significa que a entidade não precisa estar no relacionamento.
+> > (C) equivale à cardinalidade mínima 0.
+> > (D) só existe em relacionamento ternário.
+> > (E) <mark style="background:#affad1">é representada por linha dupla e indica dependência de existência (cardinalidade mínima 1).</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Participação **total**: a entidade ==precisa estar no relacionamento para existir== (dependência de existência, mínimo 1), desenhada com <span class="g-cond">linha dupla</span>. A **linha simples (A)** é a participação **parcial** (mínimo 0, opcional). Ex. da nota: Departamento tem participação total (precisa de um gerente); Empregado, parcial.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados BD#- Modelo Entidade-Relacionamento (MER)]]
+> > > **Fonte:** `MATERIAS/P2 - Fluência de Dados BD.md:510-511` e `:527` · TEC, MER, p. 5-10
+>
+> > [!question]- 04/12 22:20 · Fluência de Dados · Treino de MER, composto × multivalorado pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — composto não contém mais de um valor
+> > É **correto** afirmar:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">o atributo composto pode conter mais de um valor para o mesmo registro.</mark>
+> > (B) o multivalorado precisa ter, obrigatoriamente, mais de um valor.
+> > (C) o atributo derivado é representado por elipse de borda dupla.
+> > (D) <mark style="background:#affad1">o composto se divide em atributos simples (Endereço → rua, número); o multivalorado pode assumir vários valores, inclusive nenhum ou um só.</mark>
+> > (E) o atributo simples pode ser dividido em subatributos.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O **composto** ==se divide em partes== (Endereço → rua, número, bairro), mas cada registro tem <span class="g-cond">um só endereço</span>: não contém mais de um valor. Quem tem vários valores é o **multivalorado** (telefones), e mesmo ele não é obrigado a ter mais de um. **(A)** deu ao composto a característica do multivalorado.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Atributo | Divide em partes? | Vários valores? |
+> > > | --- | --- | --- |
+> > > | Composto | sim | não |
+> > > | Multivalorado | não | pode (0, 1 ou vários) |
+> > > | Simples | não | não |
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados BD#- Modelo Entidade-Relacionamento (MER)]]
+> > > **Fonte:** `MATERIAS/P2 - Fluência de Dados BD.md:515` · TEC, MER, p. 4
+>
+> > [!question]- 04/12 22:20 · Fluência de Dados · Treino de cardinalidade pela chave estrangeira pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — quem recebe a FK é o lado N: Tabela1 1:n Tabela2
+> > Tabela1 (CPF PK, Nome, Idade) e Tabela2 (CNPJ PK, RazaoSocial, UF, CPF). É **correto**:
+> >
+> > (A) a Tabela1 não seria entidade no MER, porque o CPF está em duas tabelas.
+> > (B) <mark style="background:#affad1">a Tabela1 se relaciona com a Tabela2 na ordem 1:n.</mark>
+> > (C) as tabelas se relacionam em n:m.
+> > (D) as duas podem ser unificadas numa única tabela normalizada.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">a Tabela1 se relaciona com a Tabela2 na ordem n:1.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A ==chave estrangeira mora no lado N==. O CPF aparece como FK na Tabela2: um CPF pode estar em vários CNPJs, e cada CNPJ tem um só CPF. Lida na ordem do enunciado (Tabela1 → Tabela2), a cardinalidade é <span class="g-num">1:n</span>. **(E)** n:1 inverte a leitura: seria o certo só lido de Tabela2 para Tabela1.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC fixa a ordem ("Tabela1 com Tabela2"): o primeiro número é o da primeira tabela citada.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados BD#- Modelagem e Mapeamento ER-relacional]]
+> > > **Fonte:** `MATERIAS/P2 - Fluência de Dados BD.md:600` · Questoes/Cadernos 108835908:Q35 (FCC SEFAZ-AP 2022)
+>
+> > [!question]- 04/12 22:35 · Fluência de Dados · Treino de MER, cardinalidade mínima pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — mínimo 0 = parcial, opcional; dependência de existência é mínimo 1
+> > A cardinalidade mínima **0** corresponde à
+> >
+> > (A) participação total, com linha dupla.
+> > (B) entidade fraca.
+> > (C) associação obrigatória.
+> > (D) <mark style="background:#affad1">participação parcial: a associação é opcional.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">dependência de existência.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Mínimo <span class="g-num">0</span> = a entidade pode não estar no relacionamento: ==associação opcional, participação parcial== (linha simples). **Dependência de existência (E)** é o oposto: participação **total**, mínimo <span class="g-num">1</span>, linha dupla. A restrição de participação é só outra forma de mostrar a cardinalidade mínima.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Mínimo | Associação | Participação | Linha |
+> > > | --- | --- | --- | --- |
+> > > | 0 | opcional | parcial | simples |
+> > > | 1 | obrigatória | total (dependência de existência) | dupla |
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados BD#- Modelo Entidade-Relacionamento (MER)]]
+> > > **Fonte:** `MATERIAS/P2 - Fluência de Dados BD.md:529-530` · TEC, MER, p. 5-10
+
 ### 01/12
 
 > [!calendar]- 📅 01/12/2026 (2 dúvidas · clique para expandir)

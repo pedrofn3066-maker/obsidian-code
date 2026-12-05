@@ -500,19 +500,19 @@ O **MER** é um dos modelos conceituais mais usados em projeto de banco de dados
 | **Entidade** | retângulo | "objeto" do mundo real, físico (cliente, veículo) ou abstrato (venda, conta bancária) |
 | **Atributo** | elipse | informação que caracteriza a entidade |
 | Atributo **composto** | estrutura de árvore, ligando o atributo aos subatributos | pode ser dividido em partes (Endereço → rua, número, bairro...) |
-| Atributo **multivalorado** | elipse de **borda dupla** | pode conter vários valores (telefone) |
+| Atributo **multivalorado** | elipse de **borda dupla** | <mark style="background:rgba(255,0,0,0.25)">pode conter vários valores (telefone)</mark> |
 | Atributo **derivado** | elipse de **bordas pontilhadas** | obtido de outros atributos armazenados (idade, a partir da data de nascimento) |
 | Atributo-**chave** | nome **sublinhado** | único para cada registro da entidade (CPF) |
 | **Relacionamento** | losango | como as entidades se associam |
 | Entidade **fraca** | retângulo dentro de retângulo | não tem atributo-chave |
 | Relacionamento de **identificação** | losango de borda dupla | liga a entidade fraca à forte |
 | **Chave parcial** | sublinhado **pontilhado** | identifica a fraca entre as ligadas à mesma entidade forte |
-| Participação **total** | linha **dupla** | a entidade precisa estar no relacionamento para existir |
+| Participação **total** | linha **dupla** | <mark style="background:rgba(255,0,0,0.25)">a entidade precisa estar no relacionamento para existir</mark> |
 | Participação **parcial** | linha **simples** | não é necessário estar no relacionamento |
 
 Outros tipos de atributo (p. 2–5): **simples** (atômico) = indivisível (CPF); de **valor único** = um só valor (data de nascimento); **armazenado** = salvo no banco; **domínio** = conjunto de valores válidos do atributo.
 
-⚠️ **Composto × multivalorado** (p. 4): o composto se divide em vários atributos simples e **não contém mais de um valor**; o multivalorado **pode** assumir vários valores (não é obrigatório ter mais de um: a pessoa pode ter nenhum, um ou vários cursos de graduação).
+⚠️ **Composto × multivalorado** (p. 4): <mark style="background:rgba(255,0,0,0.25)">o composto se divide em vários atributos simples</mark> e **não contém mais de um valor**; o multivalorado **pode** assumir vários valores (não é obrigatório ter mais de um: a pessoa pode ter nenhum, um ou vários cursos de graduação).
 
 > [!tip]- Lupa: composto × multivalorado
 > **A ideia em uma frase:** composto é sobre **partes** de um valor; multivalorado é sobre **quantidade** de valores.
@@ -527,7 +527,7 @@ Outros tipos de atributo (p. 2–5): **simples** (atômico) = indivisível (CPF)
 - **Papel** = função da entidade no relacionamento; pode ser omitido nos binários, mas é essencial nos **recursivos**.
 - **Recursivo** (unário, auto-relacionamento): a entidade se relaciona com ela mesma. Ex.: Empregado *supervisiona* Empregado, com papéis de supervisor e supervisionado.
 - **Cardinalidade** = número **mínimo e máximo** de instâncias de uma entidade que podem estar associadas a outra, na notação **(x, y)**. Mínimo **1** = associação **obrigatória**; mínimo **0** = **opcional**. Na prática é comum representar só os máximos: **1:1**, **1:N** (e N:1) e **N:N**.
-- **Restrição de participação** = forma alternativa de representar a cardinalidade mínima: *total* (dependência de existência, linha dupla) × *parcial* (linha simples). Ex.: Departamento tem participação total (precisa ser gerenciado por um empregado); Empregado, parcial.
+- **Restrição de participação** = <mark style="background:rgba(255,0,0,0.25)">forma alternativa de representar a cardinalidade mínima</mark>: *total* (dependência de existência, linha dupla) × *parcial* (linha simples). Ex.: Departamento tem participação total (precisa ser gerenciado por um empregado); Empregado, parcial.
 - **Atributo de relacionamento**: propriedade do relacionamento, não de uma entidade. Ex.: a data de matrícula do aluno na disciplina vai no relacionamento, porque o aluno cursa várias disciplinas e a disciplina tem vários alunos.
 
 **Notação pé de galinha** *(p. 9; legenda refeita da figura)*: notação alternativa para a cardinalidade, que as bancas gostam de explorar.
@@ -597,7 +597,7 @@ A **cardinalidade** indica quantas ocorrências de uma entidade podem ou devem a
 | Relacionamento | Solução ideal |
 | --- | --- |
 | **1:1** | depende da cardinalidade mínima, com três possibilidades (nova tabela, chave estrangeira ou fusão de tabelas); cai pouco em prova |
-| **1:N** | <mark>chave estrangeira do lado N</mark> (ex.: o cartão recebe a chave da pessoa) |
+| **1:N** | <mark>chave estrangeira do lado N</mark> (ex.: <mark style="background:rgba(255,0,0,0.25)">o cartão recebe a chave da pessoa</mark>) |
 | **N:N** | <mark>nova tabela</mark> (associativa), com as chaves primárias das duas tabelas e eventuais atributos do relacionamento |
 
 > [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q5 (gab. A · preliminar)

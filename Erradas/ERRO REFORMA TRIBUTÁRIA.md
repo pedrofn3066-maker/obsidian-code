@@ -48,7 +48,7 @@ tags:
 
 ### 04/12
 
-> [!calendar]- 📅 04/12/2026 (1 dúvida · clique para expandir)
+> [!calendar]- 📅 04/12/2026 (6 dúvidas · clique para expandir)
 > > [!question]- 04/12 06:51 · Reforma Tributária · Treino de não contribuintes do IBS e da CBS pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — consórcio de empresas (Lei 6.404) pode optar pelo regular; consórcio de consumidores não
 > > Nos termos da LC nº 214/2025, embora determinadas pessoas e entidades não sejam contribuintes do IBS e da CBS, a lei faculta a algumas delas a opção pelo regime regular. Assinale a alternativa em que todas as figuras listadas possuem essa faculdade de opção:
 > >
@@ -69,6 +69,158 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Reforma Tributária#Não contribuintes (art. 26)]]
 > > > **Fonte:** MATERIAS/P2 - Reforma Tributária.md:1436-1437
+>
+> > [!question]- 04/12 20:59 · Reforma Tributária · Treino de ITCMD: competência por bem (LC 227) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — móvel com doador e donatário no exterior vai ao Estado onde o bem está
+> > Stavros, domiciliado na Grécia, doa à filha Afrodite, domiciliada na Argentina, uma caminhonete licenciada no DF (o último domicílio dele no Brasil), usada só dentro de uma fazenda dele em Goiás. No mesmo ato, doa a ela uma casa no Tocantins. O ITCMD sobre a doação da caminhonete compete
+> >
+> > (A) ao Distrito Federal, último domicílio do doador no Brasil.
+> > (B) ao Estado do Tocantins, onde fica o imóvel doado no mesmo ato.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">a nenhum Estado, porque o doador e a donatária moram no exterior.</mark>
+> > (D) ao Estado do domicílio que a donatária informar na declaração de rendimentos.
+> > (E) <mark style="background:#affad1">ao Estado de Goiás, onde o bem se encontra.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Quando **os dois lados** (quem transmite e quem recebe) moram no exterior, o bem móvel não fica sem dono: o ITCMD vai ao ==Estado onde o bem se localiza, no Brasil==. **(C)** era a regra antiga (sem lei complementar, Tema 825 do STF); a EC 132 e a LC 227 fecharam esse buraco. Licenciamento e último domicílio são pistas falsas.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Bem móvel | Quem tributa |
+> > > | --- | --- |
+> > > | doador no Brasil | domicílio do doador |
+> > > | doador no exterior | domicílio do donatário |
+> > > | doador **e** donatário no exterior | <span class="g-cond">onde o bem está, no Brasil</span> |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Achar que, sem ninguém domiciliado aqui, não há competência; e usar licenciamento ou último domicílio.
+> >
+> > > [!quote]- 📜 Texto literal — art. 159, III, LC 227/2026
+> > > III - na transmissão causa mortis ou doação, em caso de transmitente e recebedor domiciliados no exterior, o Estado ou Distrito Federal onde se localizarem os bens, no Brasil.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#ITCMD: sujeição ativa, competência por bem (arts. 158 e 159)]]
+> > > **Fonte:** `MATERIAS/P2 - Reforma Tributária.md:3998` e `:4039` · PDF (LC 227/2026, p. 184)
+>
+> > [!question]- 04/12 20:59 · Reforma Tributária · Treino de Orçamento do CGIBS (LC 227) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — teto do financiamento é 0,2%; 0,05% é cidadania fiscal
+> > Todo ano, o Conselho Superior do CGIBS propõe o percentual do produto da arrecadação do IBS que vai financiar o CGIBS no exercício seguinte. Esse percentual
+> >
+> > (A) é fixo em 0,05% e depende de autorização legislativa no orçamento de cada ente.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">não pode passar de 0,05%, e a proposta é feita até 31 de julho.</mark>
+> > (C) <mark style="background:#affad1">não pode passar de 0,2%, e a proposta é feita até 31 de julho.</mark>
+> > (D) não pode passar de 0,2%, e só é rejeitado se todos os Legislativos dos entes de origem dos membros titulares se manifestarem nesse sentido.
+> > (E) não pode passar de 0,2%, e o silêncio desses Legislativos no prazo de 30 dias equivale à rejeição.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Há dois tetos: o que **financia o CGIBS** é de <span class="g-num">0,2%</span> da arrecadação do IBS de cada ente; o de <span class="g-num">0,05%</span> é só a fatia, dentro disso, que pode custear ==programas de cidadania fiscal==. **(B)** trocou um pelo outro. A data (até 31 de julho) estava certa.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Teto | Para quê |
+> > > | --- | --- |
+> > > | 0,2% | financiamento do CGIBS (proposta até 31/7) |
+> > > | 0,05% | programas de cidadania fiscal |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar o teto do financiamento (0,2%) pelo da cidadania fiscal (0,05%).
+> >
+> > > [!quote]- 📜 Texto literal — art. 47, I, LC 227/2026
+> > > O Conselho Superior do CGIBS proporá, anualmente, até 31 de julho: I - o percentual do produto da arrecadação do IBS de cada ente federativo que será destinado ao financiamento do CGIBS no exercício financeiro subsequente, o qual não poderá ser superior a 0,2% (dois décimos por cento) (...).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Orçamento do CGIBS: receitas, proposta e financiamento (arts. 45 a 48)]]
+> > > **Fonte:** `MATERIAS/P2 - Reforma Tributária.md:2866` e `:2873` · PDF (LC 227/2026, p. 67)
+>
+> > [!question]- 04/12 20:59 · Reforma Tributária · Treino de órgãos do CGIBS (LC 227) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — Secretaria-Geral = 2º Vice; Assessoria = 1º Vice
+> > Na estrutura do CGIBS, a Secretaria-Geral e a Assessoria de Relações Institucionais e Interfederativas, ambas subordinadas ao Conselho Superior, são dirigidas, respectivamente,
+> >
+> > (A) pelo Presidente e pelo Diretor-Executivo.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">pelo 1º Vice-Presidente e pelo 2º Vice-Presidente.</mark>
+> > (C) <mark style="background:#affad1">pelo 2º Vice-Presidente e pelo 1º Vice-Presidente.</mark>
+> > (D) pelo Diretor-Executivo e pelo Corregedor-Geral.
+> > (E) pelo 2º Vice-Presidente e pelo Presidente.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A ==Secretaria-Geral== (apoio interno ao Conselho) fica com o <span class="g-comp">2º Vice</span>, da mesma esfera do Presidente; a ==Assessoria de Relações Institucionais== (ouvidoria e interlocução externa) fica com o <span class="g-comp">1º Vice</span>, da esfera diversa. **(B)** inverteu os dois. Já há grifo vermelho nesse ponto na nota: é reincidência.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Órgão | Dirigente | Esfera |
+> > > | --- | --- | --- |
+> > > | Secretaria-Geral | 2º Vice | mesma do Presidente |
+> > > | Assessoria de Relações Institucionais | 1º Vice | diversa |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Inverter 1º e 2º Vice; reincidente (grifo vermelho anterior no 1º Vice).
+> >
+> > > [!tip] 💡 Macete
+> > > Quem fala com o lado de fora (Assessoria) é o Vice da outra esfera, o 1º.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Secretaria-Geral e Assessoria de Relações Institucionais (arts. 18 a 20)]]
+> > > **Fonte:** `MATERIAS/P2 - Reforma Tributária.md:2693` · PDF (LC 227/2026, p. 42-43)
+>
+> > [!question]- 04/12 20:59 · Reforma Tributária · Treino de ITCMD: competência por bem (LC 227) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — imóvel no exterior vai ao Estado do domicílio do de cujus no Brasil
+> > Marcos, domiciliado em Salvador/BA, morreu em outubro de 2024. Deixou ao filho Fernando, domiciliado no RJ, um imóvel em Uberlândia/MG e R$ 11 milhões numa agência de Vitória/ES. À filha Cristina, domiciliada em Buenos Aires, deixou uma casa em Florença e € 2 milhões numa agência de Milão. Pelas regras da EC 132/2023 (mantidas pela LC 227/2026), a competência do ITCMD
+> >
+> > (A) é da Bahia quanto ao imóvel de Uberlândia.
+> > (B) é do Rio de Janeiro quanto aos R$ 11 milhões de Fernando.
+> > (C) <mark style="background:#affad1">é da Bahia quanto à casa na Itália.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">não é de nenhum Estado quanto aos bens no exterior.</mark>
+> > (E) depende, quanto aos euros de Cristina, de acordo entre o Brasil e a Itália.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Bem no exterior **não escapa** do ITCMD: se o de cujus morava no Brasil, o imóvel lá fora é tributado pelo ==Estado do domicílio do de cujus== (Bahia). **(D)** é a regra velha do Tema 825 (sem lei complementar não se cobrava), que a EC 132 e a LC 227 superaram. Mesmo ponto errado no caderno de 01/12 (marcou B lá): reincidência no tema ITCMD × exterior.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Imóvel | Quem tributa |
+> > > | --- | --- |
+> > > | no Brasil | Estado da situação |
+> > > | no exterior, de cujus/doador no Brasil | <span class="g-cond">domicílio do de cujus ou doador</span> |
+> > > | no exterior, de cujus/doador fora | domicílio do sucessor ou donatário |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Achar que bem no exterior fica fora do ITCMD (regra antiga do Tema 825).
+> >
+> > > [!quote]- 📜 Texto literal — art. 158, II, LC 227/2026
+> > > II - situados no exterior, o Estado, ou Distrito Federal: a) do domicílio do de cujus ou do doador, se domiciliado no Brasil; ou b) do domicílio ou residência do sucessor ou donatário, se o de cujus ou o doador for domiciliado ou residente no exterior.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#ITCMD: sujeição ativa, competência por bem (arts. 158 e 159)]]
+> > > **Fonte:** `MATERIAS/P2 - Reforma Tributária.md:3995` e `:4017` · PDF (LC 227/2026, p. 183)
+>
+> > [!question]- 04/12 22:22 · Reforma Tributária · Treino de ITCMD: competência por bem (LC 227) pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — excesso de meação se reparte entre os Estados na proporção dos bens
+> > Num divórcio, o casal partilha dois imóveis: um em Caxias do Sul/RS, de R$ 600 mil, e outro em Joinville/SC, de R$ 400 mil. A partilha desigual gera excesso de meação de R$ 100 mil para um dos cônjuges. Segundo a LC 227/2026, o ITCMD sobre o excesso
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">é devido inteiro ao Estado de domicílio do cônjuge beneficiado.</mark>
+> > (B) é devido metade ao RS e metade a SC.
+> > (C) é devido só ao RS, onde está o imóvel de maior valor.
+> > (D) <mark style="background:#affad1">é devido ao RS e a SC, na proporção de 60% e 40% do excesso.</mark>
+> > (E) não é devido, porque partilha em divórcio não é fato gerador do ITCMD.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O excesso de meação não tem um bem só: ele sai do **patrimônio partilhado inteiro**. Por isso a lei reparte o imposto entre os Estados ==em percentual proporcional ao valor de cada bem no total partilhado==: aqui, <span class="g-num">60%</span> RS e <span class="g-num">40%</span> SC, aplicados aos R$ 100 mil, cada parte pela regra de competência do bem (imóvel = situação). **(A)** usou domicílio de pessoa, que não decide imóvel.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Bem | Valor | Fatia do excesso |
+> > > | --- | --- | --- |
+> > > | imóvel RS | 600 mil | 60% |
+> > > | imóvel SC | 400 mil | 40% |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Levar o excesso inteiro para o domicílio do beneficiado ou dividir meio a meio.
+> >
+> > > [!quote]- 📜 Texto literal — art. 159, § 1º, LC 227/2026
+> > > § 1º Em caso de fato gerador caracterizado como excesso de meação ou quinhão, o ITCMD será devido aos Estados e ao Distrito Federal, conforme as regras de competência previstas neste Livro, em percentual proporcional ao valor de cada bem ou direito no total do patrimônio partilhado, aplicado ao valor do respectivo excesso de meação ou quinhão.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#ITCMD: sujeição ativa, competência por bem (arts. 158 e 159)]]
+> > > **Fonte:** `MATERIAS/P2 - Reforma Tributária.md:4006` e `:4041` · PDF (LC 227/2026, p. 184)
 
 ### 03/12
 

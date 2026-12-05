@@ -66,6 +66,33 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 04/12
+
+> [!calendar]- 📅 04/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 04/12 20:59 · Direito Tributário · Treino de LC 105/2001 (sigilo bancário) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — quebra para qualquer ilícito; cadastro de inadimplentes só a proteção ao crédito
+> > Um juiz recebe, na fase de inquérito, pedido de quebra de sigilo bancário para apurar um ilícito que não está no rol de crimes enumerados na LC 105/2001. Ao mesmo tempo, um banco repassa a uma grande rede varejista o cadastro de devedores inadimplentes. Conforme a LC 105/2001,
+> >
+> > (A) <mark style="background:#affad1">a quebra pode ser decretada, porque cabe para apurar qualquer ilícito, em qualquer fase do inquérito ou do processo; o repasse à rede varejista viola o sigilo, porque a hipótese só alcança entidades de proteção ao crédito.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">a quebra só cabe para os crimes enumerados; o repasse à rede varejista não viola o sigilo.</mark>
+> > (C) a quebra só cabe na fase do processo judicial; o repasse não viola o sigilo se seguir as normas do CMN e do Banco Central.
+> > (D) a quebra pode ser decretada; o repasse não viola o sigilo, porque o cadastro de inadimplentes circula livremente.
+> > (E) a quebra só cabe para os crimes enumerados, e o repasse viola o sigilo.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A quebra cabe para ==qualquer ilícito==, em qualquer fase do inquérito ou do processo; o rol de crimes vem com **especialmente**, é exemplo, não limite. E o cadastro de cheques sem fundos e inadimplentes só pode ir, sem violar o sigilo, <span class="g-comp">a entidades de proteção ao crédito</span>: rede varejista não está lá. **(B)** errou as duas metades. Mesmo ponto errado em 02/12 (SEFAZ-MT Q45): reincidência.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Ler o rol de crimes como taxativo e esticar a hipótese do cadastro para quem não é entidade de proteção ao crédito.
+> >
+> > > [!quote]- 📜 Texto literal — art. 1º, § 4º, LC 105/2001
+> > > § 4º A quebra de sigilo poderá ser decretada, quando necessária para apuração de ocorrência de qualquer ilícito, em qualquer fase do inquérito ou do processo judicial, e especialmente nos seguintes crimes: (...)
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:2975` e `:2978` e literal do § 3º, II · Planalto, LC 105/2001
+
 ### 02/12
 
 > [!calendar]- 📅 02/12/2026 (2 dúvidas · clique para expandir)

@@ -19,8 +19,8 @@ causa: ""
 nivel: ""
 lote: "P10"
 situacao: dominado
-volta_em: 2026-11-27
-erros_heading: 3
+volta_em: 2026-12-19
+erros_heading: 4
 ---
 # PSO vê o usuário como cidadão (equidade)
 

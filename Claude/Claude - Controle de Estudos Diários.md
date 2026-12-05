@@ -21,9 +21,21 @@ tags:
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
 >   * **Assunto:** cônjuges e filhos menores somam no capital; maiores não (lote R1 da /revisao S1).
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta).
+>   * **Assunto:** imunidade subjetiva só como contribuinte de direito (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
 >   * **Assunto:** consórcio de empresas (Lei 6.404) pode optar pelo regular; consórcio de consumidores não (lote R1 da /revisao S1).
 >   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta).
+>   * **Assunto:** móvel com doador e donatário no exterior vai ao Estado onde o bem está (lote P1 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
+>   * **Assunto:** teto do financiamento é 0,2%; 0,05% é cidadania fiscal (lote P1 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
+>   * **Assunto:** Secretaria-Geral = 2º Vice; Assessoria = 1º Vice (lote P1 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
+>   * **Assunto:** imóvel no exterior vai ao Estado do domicílio do de cujus no Brasil (lote P1 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
+>   * **Assunto:** excesso de meação se reparte entre os Estados na proporção dos bens (lote 2 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P2 - CASP|P2 - CASP]]
 >   * **Assunto:** Passivo Financeiro independe de autorização orçamentária; Permanente depende (lote R2 da /revisao).
 >   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta).
@@ -36,6 +48,44 @@ tags:
 > * **Matéria:** [[Claude - P1 - Penal|P1 - Penal]]
 >   * **Assunto:** Lei 12.234/2010 veda prescrição retroativa entre a data do fato e o recebimento da denúncia (lote R3 da /revisao).
 >   * **Ação:** Salvo em Claude - P1 - Penal (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
+>   * **Assunto:** quebra para qualquer ilícito; cadastro de inadimplentes só a proteção ao crédito (lote P1 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Administração Geral|P1 - Administração Geral]]
+>   * **Assunto:** plano detalhado de tarefas, recursos, prazos e responsáveis é operacional (lote P2 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Administração Geral (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Administração e Governança Pública|P1 - Administração e Governança Pública]]
+>   * **Assunto:** competitividade é princípio do gerencialismo; desconcentração não (lote P2 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Administração e Governança Pública (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Fluência de Dados CD|P2 - Fluência de Dados CD]]
+>   * **Assunto:** associação descobre relações frequentes, não prevê resultado (lote P2 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Fluência de Dados CD (análise enxuta, com quadro).
+>   * **Assunto:** transformação vem antes da mineração; quatro primeiras fases = pré-processamento (lote P2 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Fluência de Dados CD (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Tecnologia da Informação|P2 - Tecnologia da Informação]]
+>   * **Assunto:** cold site é inativo e tem pequeno intervalo de indisponibilidade (lote P5 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Tecnologia da Informação (análise enxuta, com quadro).
+>   * **Assunto:** níveis originais de operação = Recuperação de Desastres (lote P5 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Tecnologia da Informação (análise enxuta, com quadro).
+>   * **Assunto:** diferencial copia tudo desde o último completo (lote P5 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Tecnologia da Informação (análise enxuta, com quadro).
+>   * **Assunto:** internet caiu = Continuidade Operacional (reincidente, troca com Recuperação) (lote P6 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Tecnologia da Informação (análise enxuta, com quadro).
+>   * **Assunto:** incremental parte do último backup, não do completo (lote P6 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Tecnologia da Informação (análise enxuta, com quadro).
+>   * **Assunto:** crise acabou, voltar como antes = Recuperação de Desastres (3º erro do par) (lote P7 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Tecnologia da Informação (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Fluência de Dados BD|P2 - Fluência de Dados BD]]
+>   * **Assunto:** multivalorado = elipse de borda dupla (lote P6 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Fluência de Dados BD (análise enxuta, com quadro).
+>   * **Assunto:** participação total = linha dupla (lote P6 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Fluência de Dados BD (análise enxuta).
+>   * **Assunto:** composto não contém mais de um valor (lote P6 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Fluência de Dados BD (análise enxuta, com quadro).
+>   * **Assunto:** quem recebe a FK é o lado N: Tabela1 1:n Tabela2 (lote P6 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Fluência de Dados BD (análise enxuta).
+>   * **Assunto:** mínimo 0 = parcial, opcional; dependência de existência é mínimo 1 (lote P7 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Fluência de Dados BD (análise enxuta, com quadro).
 
 > [!calendar]- 📅 03/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]

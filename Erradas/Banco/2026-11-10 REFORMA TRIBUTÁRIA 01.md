@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "R2"
 situacao: dominado
 volta_em: 2026-11-20
-erros_heading: 2
+erros_heading: 3
 ---
 # acerto com motivo errado: Assessoria é do 1º Vice, de esfera diversa
 

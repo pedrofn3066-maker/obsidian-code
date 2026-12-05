@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "iniciante"
 lote: "P1"
-situacao: acertou depois
-volta_em: 2026-11-30
+situacao: dominado
+volta_em: 2026-12-11
 erros_heading: 9
 ---
 # regulamentação consolidada no máximo a cada 2 anos

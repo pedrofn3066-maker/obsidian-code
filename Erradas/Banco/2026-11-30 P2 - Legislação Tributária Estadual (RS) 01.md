@@ -19,7 +19,7 @@ causa: "chute"
 nivel: "iniciante"
 lote: "P1"
 situacao: dominado
-volta_em: 2026-12-10
+volta_em: 2026-12-19
 erros_heading: 9
 ---
 # Assembleia aprecia convênios em 30 dias salvo outro prazo legal, sem sanção

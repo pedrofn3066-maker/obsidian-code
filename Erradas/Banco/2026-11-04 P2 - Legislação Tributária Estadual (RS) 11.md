@@ -19,7 +19,7 @@ causa: ""
 nivel: ""
 lote: "P7"
 situacao: dominado
-volta_em: 2026-12-04
+volta_em: 2026-12-19
 erros_heading: 15
 ---
 # morte do fiduciário na substituição de fideicomisso: causa mortis

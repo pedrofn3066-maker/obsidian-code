@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "P19"
 situacao: dominado
 volta_em: 2026-11-20
-erros_heading: 2
+erros_heading: 3
 ---
 # Assessoria: dirigida pelo 1º Vice, cuida da ouvidoria (com 3 representantes da sociedade civil)
 

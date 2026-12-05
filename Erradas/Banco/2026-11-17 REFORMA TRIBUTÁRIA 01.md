@@ -19,7 +19,7 @@ causa: ""
 nivel: "intermediário"
 lote: "R5"
 situacao: dominado
-volta_em: 2026-12-04
+volta_em: 2026-12-19
 erros_heading: 12
 ---
 # responsável segue as regras do contribuinte, no que couber

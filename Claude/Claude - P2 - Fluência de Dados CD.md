@@ -8,6 +8,38 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 04/12
+
+> [!question]- 04/12/2026 · P2 - Fluência de Dados CD · associação descobre relações frequentes, não prevê resultado (análise enxuta do lote P4 da /slot S5)
+> **Explicação do Tutor:**
+> Leia a alternativa até o fim: ==associação descobre o que anda junto== e é não supervisionada; quem prevê é classificação ou regressão. Grupo por semelhança, sem rótulo, é ==clusterização==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Técnica | Faz | Não faz |
+> > | --- | --- | --- |
+> > | Associação | relações frequentes entre itens | prever o resultado de um caso |
+> > | Clusterização | grupos por similaridade, sem rótulo | usar categorias prévias |
+> > | Classificação | atribuir classe com rótulo | agrupar sem categorias |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Fluência de Dados CD#Regras de Associação: Apriori e FP-Growth]] — `MATERIAS/P2 - Fluência de Dados CD.md:697` e `:565` · Questoes/Cadernos 108835908:Q146 (FCC MPE-PI 2025)
+
+> [!question]- 04/12/2026 · P2 - Fluência de Dados CD · transformação vem antes da mineração; quatro primeiras fases = pré-processamento (análise enxuta do lote P4 da /slot S5)
+> **Explicação do Tutor:**
+> No KDD, ==prepara antes, minera depois==: seleção, limpeza, enriquecimento e transformação são o pré-processamento; só então a mineração acha padrões, e o relatório fecha.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Navathe (6) | Estratégia (5) |
+> > | --- | --- |
+> > | seleção | seleção |
+> > | limpeza + enriquecimento | pré-processamento |
+> > | transformação | transformação |
+> > | mineração | mineração |
+> > | relatório e exibição | interpretação/avaliação |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Fluência de Dados CD#Data Mining: fases do KDD (Knowledge Discovery in Databases)]] — `MATERIAS/P2 - Fluência de Dados CD.md:321-328` e `:352`
+
 ### 01/12
 
 > [!question]- 01/12/2026 · P2 - Fluência de Dados CD · engenheiro faz a infraestrutura; modelos preditivos são do cientista (análise enxuta do lote P3 da /slot S5)

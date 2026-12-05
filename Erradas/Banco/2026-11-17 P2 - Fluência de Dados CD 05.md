@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "iniciante"
 lote: "P1"
-situacao: acertou depois
-volta_em: 2026-11-21
+situacao: dominado
+volta_em: 2026-12-11
 erros_heading: 3
 ---
 # dashboard interativo = Power BI, não OLTP

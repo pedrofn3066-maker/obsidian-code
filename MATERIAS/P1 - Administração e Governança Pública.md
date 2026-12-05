@@ -75,7 +75,7 @@ Na burocracia lembre-se sempre do FIP:
         - Descentralização (não Desconcentração!);
         - Accountability;
         - Desburocratização;
-        - Competitividade;
+        - <mark style="background:rgba(255,0,0,0.25)">Competitividade</mark>;
         -  Ética;
         -  Profissionalismo.
         - Princípios gerenciais das empresas privadas aplicados na administração pública;

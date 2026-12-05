@@ -20,7 +20,7 @@ nivel: ""
 lote: "T8"
 situacao: dominado
 volta_em: 2026-11-24
-erros_heading: 3
+erros_heading: 4
 ---
 # suporte é simétrico, confiança não; FP-Growth não gera candidatos
 

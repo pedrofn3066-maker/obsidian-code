@@ -18,9 +18,9 @@ conf: ""
 causa: ""
 nivel: ""
 lote: ""
-situacao: sem retreino
+situacao: acertou o heading depois
 volta_em: 
-erros_heading: 2
+erros_heading: 5
 ---
 # competência do ITCMD com bens no exterior
 

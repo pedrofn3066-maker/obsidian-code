@@ -2690,7 +2690,7 @@ Art. 17: alternância assegurada para a Presidência entre o conjunto Estados+DF
 
 LC nº 227/2026, Título I, Capítulo III, Seção III, Subseções III e IV (Da Secretaria-Geral e Da Assessoria de Relações Institucionais e Interfederativas), arts. 18 a 20. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.42-44.
 
-Art. 18: a Secretaria-Geral, subordinada ao Conselho Superior e <mark>dirigida pelo 2º Vice-Presidente</mark>, cuida do apoio técnico-administrativo ao Conselho Superior e da integração dos órgãos do CGIBS.
+Art. 18: a Secretaria-Geral, subordinada ao Conselho Superior e <mark>dirigida pelo <mark style="background:rgba(255,0,0,0.25)">2º Vice-Presidente</mark></mark>, cuida do apoio técnico-administrativo ao Conselho Superior e da integração dos órgãos do CGIBS.
 
 Art. 19: a Assessoria de Relações Institucionais e Interfederativas, subordinada ao Conselho Superior e <mark>dirigida pelo <mark style="background:rgba(255,0,0,0.25)">1º Vice-Presidente</mark></mark>, é responsável pela ouvidoria e pela interlocução institucional do CGIBS.
 
@@ -2870,7 +2870,7 @@ Art. 48: financiamento — retenção do percentual do art. 47, I, sobre a arrec
 ⚠️ Pegadinha de banca: não confundir os dois tetos percentuais — <mark>0,2%</mark> é o teto do financiamento do CGIBS (art. 47, I); <mark>0,05%</mark> é o teto, dentro desse orçamento, para programas de cidadania fiscal (art. 48, § 2º).
 
 > [!quote]- Texto literal — Art. 47, caput, I (p.67)
-> "O Conselho Superior do CGIBS proporá, anualmente, até 31 de julho: I - o percentual do produto da arrecadação do IBS de cada ente federativo que será destinado ao financiamento do CGIBS no exercício financeiro subsequente, o qual não poderá ser superior a 0,2% (dois décimos por cento) (...)."
+> "O Conselho Superior do CGIBS proporá, anualmente, até 31 de julho: I - o percentual do produto da arrecadação do IBS de cada ente federativo que será destinado ao financiamento do CGIBS no exercício financeiro subsequente, o qual não poderá ser superior a <mark style="background:rgba(255,0,0,0.25)">0,2% (dois décimos por cento)</mark> (...)."
 
 > [!info]- Ponte
 > - [[2026-09-15 Reforma Tributária]] — o caderno testou "Orçamento (arts. 45-48)" e acertou 100%, mas a nota, até esta rodada, só cobria o art. 42 (heading vizinho) — o acerto merece ser conferido de novo agora que o conteúdo certo está escrito.
@@ -4014,7 +4014,7 @@ Quem tem competência para exigir o imposto depende **do tipo de bem** e de onde
 >
 > II - situados no exterior, o Estado, ou Distrito Federal:
 >
-> a) do domicílio do de cujus ou do doador, se domiciliado no Brasil; ou
+> a) <mark style="background:rgba(255,0,0,0.25)">do domicílio do de cujus ou do doador, se domiciliado no Brasil</mark>; ou
 >
 > b) do domicílio ou residência do sucessor ou donatário, se o de cujus ou o doador for domiciliado ou residente no exterior.
 >
@@ -4036,9 +4036,9 @@ Quem tem competência para exigir o imposto depende **do tipo de bem** e de onde
 >
 > b) em caso de doador domiciliado no exterior, o Estado ou Distrito Federal de domicílio do donatário; e
 >
-> III - na transmissão causa mortis ou doação, em caso de transmitente e recebedor domiciliados no exterior, o Estado ou Distrito Federal onde se localizarem os bens, no Brasil.
+> III - na transmissão causa mortis ou doação, em caso de transmitente e recebedor domiciliados no exterior, o Estado ou Distrito Federal <mark style="background:rgba(255,0,0,0.25)">onde se localizarem os bens, no Brasil</mark>.
 >
-> § 1º Em caso de fato gerador caracterizado como excesso de meação ou quinhão, o ITCMD será devido aos Estados e ao Distrito Federal, conforme as regras de competência previstas neste Livro, em percentual proporcional ao valor de cada bem ou direito no total do patrimônio partilhado, aplicado ao valor do respectivo excesso de meação ou quinhão.
+> § 1º Em caso de fato gerador caracterizado como excesso de meação ou quinhão, o ITCMD será devido aos Estados e ao Distrito Federal, conforme as regras de competência previstas neste Livro, <mark style="background:rgba(255,0,0,0.25)">em percentual proporcional ao valor de cada bem ou direito no total do patrimônio partilhado</mark>, aplicado ao valor do respectivo excesso de meação ou quinhão.
 >
 > § 2º Presumir-se-á como domicílio o informado na declaração de rendimentos de que trata o caput do art. 7º da Lei nº 9.250, de 26 de dezembro de 1995, no caso de as pessoas mencionadas nos incisos do caput deste artigo possuírem mais de um domicílio.
 

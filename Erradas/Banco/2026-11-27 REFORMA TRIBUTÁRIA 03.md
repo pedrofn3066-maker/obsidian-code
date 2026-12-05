@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "iniciante"
 lote: "P4"
-situacao: ainda errando
-volta_em: 2026-11-29
+situacao: acertou depois
+volta_em: 2026-12-06
 erros_heading: 12
 ---
 # opção do adquirente se exerce só pelo recolhimento

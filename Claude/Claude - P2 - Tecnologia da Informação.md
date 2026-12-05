@@ -8,6 +8,91 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 04/12
+
+> [!question]- 04/12/2026 · P2 - Tecnologia da Informação · cold site é inativo e tem pequeno intervalo de indisponibilidade (análise enxuta do lote P5 da /slot S5)
+> **Explicação do Tutor:**
+> ==Hot site== tem os dois lados ligados, então a falha não para nada. ==Cold site== fica pronto, mas desligado, e há um pequeno intervalo de indisponibilidade até ligar.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Site | Estado | Na falha |
+> > | --- | --- | --- |
+> > | Hot | os dois ativos, compartilhando recursos | sem perda de dados nem de disponibilidade |
+> > | Cold | preparado, mas inativo | pequeno intervalo de indisponibilidade |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Tecnologia da Informação#Gestão de Continuidade de Negócio (PCN)]] — `MATERIAS/P2 - Tecnologia da Informação.md:534-535` · Estratégia, PCN, p. 4-5
+
+> [!question]- 04/12/2026 · P2 - Tecnologia da Informação · níveis originais de operação = Recuperação de Desastres (análise enxuta do lote P5 da /slot S5)
+> **Explicação do Tutor:**
+> "Níveis originais de operação, passada a crise" = ==Recuperação de Desastres==. "Principais ativos de volta, já" = ==Continuidade Operacional==. Pergunte em que momento da crise o plano age.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Subplano | Momento | Palavra-chave |
+> > | --- | --- | --- |
+> > | Contingência | tudo falhou | último caso, ação imediata |
+> > | Administração de Crises | antes, durante e depois | funções e responsabilidades |
+> > | Continuidade Operacional | durante a queda | principais ativos de volta |
+> > | Recuperação de Desastres | passada a crise | níveis originais de operação |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Tecnologia da Informação#Gestão de Continuidade de Negócio (PCN)]] — `MATERIAS/P2 - Tecnologia da Informação.md:544-547` · Estratégia, PCN, p. 5, 24-26
+
+> [!question]- 04/12/2026 · P2 - Tecnologia da Informação · diferencial copia tudo desde o último completo (análise enxuta do lote P5 da /slot S5)
+> **Explicação do Tutor:**
+> ==Diferencial = desde o último completo== (cresce dia a dia, não marca flag). ==Incremental = desde o último backup qualquer== (pequeno, marca flag). Na restauração: completo + último diferencial, ou completo + todos os incrementais.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Tipo | Copia | Marca a flag? |
+> > | --- | --- | --- |
+> > | Completo | tudo | sim |
+> > | Incremental | o que mudou desde o último backup (qualquer tipo) | sim |
+> > | Diferencial | o que mudou desde o último completo | não |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Tecnologia da Informação#BACKUP]] — `MATERIAS/P2 - Tecnologia da Informação.md:343`
+
+> [!question]- 04/12/2026 · P2 - Tecnologia da Informação · internet caiu = Continuidade Operacional (reincidente, troca com Recuperação) (análise enxuta do lote P6 da /slot S5)
+> **Explicação do Tutor:**
+> ==Continuidade Operacional== devolve o ativo principal durante a queda (internet). ==Recuperação de Desastres== devolve o nível original depois da crise.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Subplano | Momento | Palavra-chave |
+> > | --- | --- | --- |
+> > | Continuidade Operacional | durante a queda | principais ativos de volta, já |
+> > | Recuperação de Desastres | passada a crise | níveis originais de operação |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Tecnologia da Informação#Gestão de Continuidade de Negócio (PCN)]] — `MATERIAS/P2 - Tecnologia da Informação.md:546-547` · Estratégia, PCN, p. 5
+
+> [!question]- 04/12/2026 · P2 - Tecnologia da Informação · incremental parte do último backup, não do completo (análise enxuta do lote P6 da /slot S5)
+> **Explicação do Tutor:**
+> ==Incremental = desde o último backup qualquer== (marca flag, pequeno). ==Diferencial = desde o último completo== (não marca flag, cresce).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Tipo | Ponto de partida | Tamanho ao longo da semana |
+> > | --- | --- | --- |
+> > | Incremental | último backup (qualquer) | pequeno, só o do dia |
+> > | Diferencial | último completo | cresce até o próximo completo |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Tecnologia da Informação#BACKUP]] — `MATERIAS/P2 - Tecnologia da Informação.md:343`
+
+> [!question]- 04/12/2026 · P2 - Tecnologia da Informação · crise acabou, voltar como antes = Recuperação de Desastres (3º erro do par) (análise enxuta do lote P7 da /slot S5)
+> **Explicação do Tutor:**
+> Primeiro pergunte ==se a crise já passou==. Passou e quer voltar ao normal: ==Recuperação de Desastres==. Está caindo agora e precisa do ativo principal: ==Continuidade Operacional==
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Sinal no enunciado | Subplano |
+> > | --- | --- |
+> > | tudo falhou, ação imediata | Contingência |
+> > | quem faz o quê | Administração de Crises |
+> > | ativo principal caiu, voltar já | Continuidade Operacional |
+> > | crise passou, voltar ao normal | Recuperação de Desastres |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Tecnologia da Informação#Gestão de Continuidade de Negócio (PCN)]] — `MATERIAS/P2 - Tecnologia da Informação.md:546-547` · Estratégia, PCN, p. 5
+
 ### 02/12
 
 > [!question]- 02/12/2026 · P2 - Tecnologia da Informação · chaves: simétrica n(n−1)/2, assimétrica 2n (análise enxuta do lote R3 da /revisao)

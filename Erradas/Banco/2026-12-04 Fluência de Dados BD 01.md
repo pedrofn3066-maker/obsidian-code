@@ -1,0 +1,33 @@
+---
+tipo: erro-banco
+data: 2026-12-04
+hora: "22:20"
+materia: "Fluência de Dados BD"
+caderno: "[[ERRO Fluência de Dados BD]]"
+origem: slot
+banca: ""
+id_tec: ""
+tema: "multivalorado = elipse de borda dupla"
+marquei: "C"
+gab: "B"
+heading: "[[P2 - Fluência de Dados BD#- Modelo Entidade-Relacionamento (MER)]]"
+nota: "P2 - Fluência de Dados BD"
+secao: "- Modelo Entidade-Relacionamento (MER)"
+conceito: "multivalorado: elipse de borda dupla; derivado: pontilhada; chave: sublinhado"
+conf: "?"
+causa: "não sabia"
+nivel: "iniciante"
+lote: "P6"
+situacao: ainda errando
+volta_em: 2026-12-05
+erros_heading: 7
+---
+# multivalorado = elipse de borda dupla
+
+Errei em 04/12/2026 às 22:20 · marquei C, gabarito B.
+
+Fonte: Treino de MER, notação de atributos pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova)
+
+Na matéria: [[P2 - Fluência de Dados BD#- Modelo Entidade-Relacionamento (MER)]]
+
+Entrada completa (enunciado e explicação): [[ERRO Fluência de Dados BD]], bloco de 04/12/2026.

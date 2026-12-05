@@ -8,6 +8,65 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 04/12
+
+> [!question]- 04/12/2026 · P2 - Fluência de Dados BD · multivalorado = elipse de borda dupla (análise enxuta do lote P6 da /slot S5)
+> **Explicação do Tutor:**
+> No MER, ==borda dupla na elipse = multivalorado== (telefones); ==pontilhada = derivado== (idade); ==sublinhado = chave== (CPF).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Símbolo | Significa |
+> > | --- | --- |
+> > | elipse de borda dupla | multivalorado |
+> > | elipse pontilhada | derivado |
+> > | nome sublinhado | atributo-chave |
+> > | retângulo duplo | entidade fraca |
+> > | losango duplo | relacionamento de identificação |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Fluência de Dados BD#- Modelo Entidade-Relacionamento (MER)]] — `MATERIAS/P2 - Fluência de Dados BD.md:497-512` · TEC, MER, p. 1-11
+
+> [!question]- 04/12/2026 · P2 - Fluência de Dados BD · participação total = linha dupla (análise enxuta do lote P6 da /slot S5)
+> **Explicação do Tutor:**
+> ==Total = linha dupla = obrigatória (mínimo 1)==; parcial = linha simples = opcional (mínimo 0).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Fluência de Dados BD#- Modelo Entidade-Relacionamento (MER)]] — `MATERIAS/P2 - Fluência de Dados BD.md:510-511` e `:527` · TEC, MER, p. 5-10
+
+> [!question]- 04/12/2026 · P2 - Fluência de Dados BD · composto não contém mais de um valor (análise enxuta do lote P6 da /slot S5)
+> **Explicação do Tutor:**
+> ==Composto = partes de um valor só== (endereço). ==Multivalorado = vários valores possíveis== (telefones), sem obrigação de ter mais de um.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Atributo | Divide em partes? | Vários valores? |
+> > | --- | --- | --- |
+> > | Composto | sim | não |
+> > | Multivalorado | não | pode (0, 1 ou vários) |
+> > | Simples | não | não |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Fluência de Dados BD#- Modelo Entidade-Relacionamento (MER)]] — `MATERIAS/P2 - Fluência de Dados BD.md:515` · TEC, MER, p. 4
+
+> [!question]- 04/12/2026 · P2 - Fluência de Dados BD · quem recebe a FK é o lado N: Tabela1 1:n Tabela2 (análise enxuta do lote P6 da /slot S5)
+> **Explicação do Tutor:**
+> Ache a FK: ==a tabela que recebe a FK é o lado N==. Depois leia na ordem que o enunciado der: Tabela1 (dona da PK) 1 : n Tabela2 (com a FK).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Fluência de Dados BD#- Modelagem e Mapeamento ER-relacional]] — `MATERIAS/P2 - Fluência de Dados BD.md:600` · Questoes/Cadernos 108835908:Q35 (FCC SEFAZ-AP 2022)
+
+> [!question]- 04/12/2026 · P2 - Fluência de Dados BD · mínimo 0 = parcial, opcional; dependência de existência é mínimo 1 (análise enxuta do lote P7 da /slot S5)
+> **Explicação do Tutor:**
+> ==Mínimo 0 = opcional = parcial (linha simples)==. ==Mínimo 1 = obrigatória = total = dependência de existência (linha dupla)==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Mínimo | Associação | Participação | Linha |
+> > | --- | --- | --- | --- |
+> > | 0 | opcional | parcial | simples |
+> > | 1 | obrigatória | total (dependência de existência) | dupla |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Fluência de Dados BD#- Modelo Entidade-Relacionamento (MER)]] — `MATERIAS/P2 - Fluência de Dados BD.md:529-530` · TEC, MER, p. 5-10
+
 ### 27/11
 
 > [!question]- 27/11/2026 · P2 - Fluência de Dados BD · Sistema de banco de dados = banco + SGBD (análise enxuta do lote P8 da /slot S5)

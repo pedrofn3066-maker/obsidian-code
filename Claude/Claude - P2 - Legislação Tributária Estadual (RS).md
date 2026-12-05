@@ -17,6 +17,21 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:495, :517-523, :580-582
 
+> [!question]- 04/12/2026 · P2 - Legislação Tributária Estadual (RS) · imunidade subjetiva só como contribuinte de direito (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> A imunidade subjetiva vale para o ente na posição de ==contribuinte de direito== (ex.: IPVA do próprio veículo).
+> Como ==contribuinte de fato== (tributo embutido no preço da compra), não há imunidade.
+> A repercussão econômica é irrelevante (STF, RE 608.872, repercussão geral).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Posição do ente imune | Exemplo | Imunidade |
+> > | --- | --- | --- |
+> > | Contribuinte de direito | IPVA do veículo do Município | alcança |
+> > | Contribuinte de fato | ICMS embutido no preço da compra | não alcança |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- IPVA: jurisprudência e EC 132 (herdada da antiga nota da Bahia)]] — SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:10447 · STF, RE 608.872/MG (repercussão geral, Info 855), via resumo de jurisprudência da nota
+
 ### 03/12
 
 > [!question]- 03/12/2026 · P2 - Legislação Tributária Estadual (RS) · omitir registro de saída isenta é 10 UPF-RS fixas; 5% é da entrada (análise enxuta do lote R2 da /revisao)

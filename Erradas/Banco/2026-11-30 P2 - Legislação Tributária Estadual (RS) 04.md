@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "iniciante"
 lote: "P2"
-situacao: acertou depois
-volta_em: 2026-12-05
+situacao: dominado
+volta_em: 2026-12-11
 erros_heading: 9
 ---
 # adicional de até 5% do IR pago à União sobre lucros, ganhos e rendimentos de capital

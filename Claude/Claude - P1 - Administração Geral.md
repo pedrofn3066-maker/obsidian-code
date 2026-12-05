@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 04/12
+
+> [!question]- 04/12/2026 · P1 - Administração Geral · plano detalhado de tarefas, recursos, prazos e responsáveis é operacional (análise enxuta do lote P3 da /slot S4)
+> **Explicação do Tutor:**
+> Planejamento ==operacional==: o que fazer e ==como fazer==, tarefa por tarefa (recursos, prazos, responsáveis, procedimentos). Tático: departamento, médio prazo. Estratégico: organização inteira, longo prazo. Viu detalhe de tarefa, é operacional.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Administração Geral#- Processo de planejamento]] — MATERIAS/P1 - Administração Geral.md:221 (Chiavenato)
+
 ### 06/11
 
 > [!question]- 06/11/2026 · Administração Geral · Indicador social × indicador de desempenho (P5 da /slot S4)

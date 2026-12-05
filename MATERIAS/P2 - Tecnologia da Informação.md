@@ -340,7 +340,7 @@ Um único incidente pode violar múltiplos princípios. Por exemplo, um invasor 
 #### BACKUP
 - [ ] status [dom:: 2] [peso:: 3]
 
-A questão cobra o **tema backups.** Existem três tipos de backup, a saber: **completo, diferencial e incremental.** No backup completo, todos os dados são salvos, independente de quaisquer condições. No backup incremental, adiciona-se um pequeno incremento ao backup completo ou ao backup incremental anterior. Por fim  , **no backup diferencial, não são marcadas as "flags"**  de registro dos dados. Dessa maneira, ele não consegue reconhecer outros backups diferenciais e por esse motivo <mark style="background:rgba(255,0,0,0.25)">pega todos os dados após o último backup completo</mark>, mesmo que tenha sido executado um backup diferencial anterior.
+A questão cobra o **tema backups.** Existem três tipos de backup, a saber: **completo, diferencial e incremental.** No backup completo, todos os dados são salvos, independente de quaisquer condições. No backup incremental, adiciona-se um pequeno incremento ao backup completo ou <mark style="background:rgba(255,0,0,0.25)">ao backup incremental anterior</mark>. Por fim  , **no backup diferencial, não são marcadas as "flags"**  de registro dos dados. Dessa maneira, ele não consegue reconhecer outros backups diferenciais e por esse motivo <mark style="background:rgba(255,0,0,0.25)">pega todos os dados após o último backup completo</mark>, mesmo que tenha sido executado um backup diferencial anterior.
 
 **Ransomware** é um tipo de software malicioso (malware) que "sequestra" o computador ou os dados da vítima. Ele bloqueia o acesso ao sistema ou criptografa os arquivos importantes e, em seguida, exige o pagamento de um resgate (em inglês, _ransom_) para que o acesso seja restabelecido.
 > Como devo me proteger de **_ransomware_**?
@@ -532,7 +532,7 @@ O tema gira em torno de dois princípios: **manter a disponibilidade** e **não 
 
 - A forma mais básica de evitar perda é **duplicar** a informação: em discos diferentes, em servidores diferentes, em datacenters diferentes e distantes entre si, para suportar catástrofes regionais. *(p. 4-5)*
 - **Hot site**: os dois datacenters funcionam ativamente e compartilham recursos; se um falha, não há prejuízo de dados nem de disponibilidade.
-- **Cold site**: ambiente preparado, mas inativo; em caso de falha há um <mark>pequeno intervalo de indisponibilidade</mark>, o tempo de "ligar" o novo datacenter.
+- **Cold site**: <mark style="background:rgba(255,0,0,0.25)">ambiente preparado, mas inativo</mark>; em caso de falha há um <mark>pequeno intervalo de indisponibilidade</mark>, o tempo de "ligar" o novo datacenter.
 - ⚠️ O uso de ambientes temporários alternativos **não é obrigatório**: depende da criticidade e do custo. O CESPE (TJDFT 2015) trocou "pode" por "deve", e o item estava errado. *(p. 4, 19)*
 - Os planos precisam ser **testados periodicamente** (ex.: subir o cold site de vez em quando). Uma auditoria do PCN verifica se ele é exequível e se o pessoal está treinado (CESPE, EBSERH 2018). *(p. 5, 17)*
 - ⚠️ Manter os recursos em duplicidade **não é condição necessária**: há técnicas por paridade (RAID 5 e 6), e a criticidade decide (CESPE, EBSERH 2018). *(p. 17)*
@@ -543,8 +543,8 @@ O tema gira em torno de dois princípios: **manter a disponibilidade** e **não 
 | --- | --- |
 | **Plano de Contingência (emergência)** | usado em <mark>último caso</mark>, quando todas as prevenções falharam; define as necessidades e ações mais imediatas |
 | **Plano de Administração de Crises** | define <mark>funções e responsabilidades</mark> das equipes envolvidas no acionamento da contingência, antes, durante e depois da ocorrência |
-| **Plano de Recuperação de Desastres** | planeja a volta da empresa aos <mark>níveis originais de operação</mark>, depois de controlada a contingência e passada a crise |
-| **Plano de Continuidade Operacional** | restabelece o funcionamento dos <mark>principais ativos</mark> que suportam as operações, reduzindo o tempo de queda; exemplo: queda da conexão com a internet |
+| **Plano de Recuperação de Desastres** | planeja a volta da empresa aos <mark>níveis originais de operação</mark>, <mark style="background:rgba(255,0,0,0.25)">depois de controlada a contingência</mark> e passada a crise |
+| **Plano de Continuidade Operacional** | restabelece o funcionamento dos <mark>principais ativos</mark> que suportam as operações, <mark style="background:rgba(255,0,0,0.25)">reduzindo o tempo de queda</mark>; exemplo: queda da conexão com a internet |
 
 O plano de ações do PCN deve prever, entre outros: como o PCN é ativado; quem o ativa e por qual procedimento; quem é consultado antes e informado depois; quem vai para onde e quando; quais serviços ficam disponíveis, onde e quando; e como a informação será comunicada. *(p. 5-6)*
 

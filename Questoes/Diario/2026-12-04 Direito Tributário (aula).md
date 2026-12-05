@@ -5,11 +5,12 @@ materia: "Direito Tributário"
 bloco: "Direito Tributário"
 assuntos:
   - "Lançamento"
+  - "Sigilo bancário e acesso do Fisco (LC 105/2001)"
 slot:
-total: 1
-acertos: 1
+total: 4
+acertos: 3
 tempo_min:
-erro_tipo:
+erro_tipo: desconhecimento
 banca: FCC
 origem: aula
 tec:
@@ -18,6 +19,6 @@ obs: "Gerado de Questoes/Aula/2026-12-04.md pela /aula. Itens inéditos curtos, 
 
 ## Erros a revisar
 
-- Nenhum.
+- Sigilo bancário e acesso do Fisco (LC 105/2001) — 2/3
 
 Log completo: [[2026-12-04]] (`Questoes/Aula/`).

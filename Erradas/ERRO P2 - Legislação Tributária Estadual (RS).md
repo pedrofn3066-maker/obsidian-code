@@ -47,7 +47,7 @@ tags:
 
 ### 04/12
 
-> [!calendar]- 📅 04/12/2026 (1 dúvida · clique para expandir)
+> [!calendar]- 📅 04/12/2026 (2 dúvidas · clique para expandir)
 > > [!question]- 04/12 06:51 · Legislação Tributária Estadual (RS) · Treino de empresas interdependentes pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — cônjuges e filhos menores somam no capital; maiores não
 > > Para fins do ICMS no Rio Grande do Sul (Lei nº 8.820/89), duas empresas (Alfa e Beta) têm o seguinte quadro societário: sócios de Alfa detêm 35% do capital de Beta, e os filhos maiores de idade desses sócios detêm outros 25% de Beta, não havendo diretor comum nem locação de veículos entre elas. Nesse cenário, assinale a alternativa correta:
 > >
@@ -71,6 +71,36 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]]
 > > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:495, :517-523, :580-582
+>
+> > [!question]- 04/12 14:28 · LTE (RS) · Treino de IPVA: jurisprudência pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — imunidade subjetiva só como contribuinte de direito
+> > Um Município compra um veículo novo de uma concessionária, com o ICMS embutido no preço, e passa a ser o proprietário. Sobre a imunidade recíproca, segundo o STF:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">alcança o ICMS da compra, porque o Município suporta o ônus econômico.</mark>
+> > (B) não alcança o IPVA, porque o IPVA tem repercussão econômica.
+> > (C) <mark style="background:#affad1">alcança o Município como contribuinte de direito (o IPVA do veículo), mas não como simples contribuinte de fato do ICMS embutido no preço.</mark>
+> > (D) alcança os dois tributos, porque a repercussão econômica é irrelevante.
+> > (E) não alcança nenhum dos dois, porque o veículo não está vinculado a finalidade essencial.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A imunidade subjetiva protege o ente imune quando **ele** é o sujeito passivo definido na lei (==contribuinte de direito==): é o caso do IPVA do veículo do Município. Na compra, quem deve o ICMS é a concessionária; o Município só paga o imposto embutido no preço (==contribuinte de fato==), e aí a imunidade não alcança. A (A) erra porque usa o ônus econômico como critério, e o STF diz que a repercussão econômica é <span class="g-cond">irrelevante</span>.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Posição do ente imune | Exemplo | Imunidade |
+> > > | --- | --- | --- |
+> > > | Contribuinte de direito | IPVA do veículo do Município | alcança |
+> > > | Contribuinte de fato | ICMS embutido no preço da compra | não alcança |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente: errado em 26/11 (definição) e de novo hoje no caso prático. O distrator é "quem paga o ônus é imune", e a repercussão econômica não conta.
+> >
+> > > [!tip] 💡 Macete
+> > > Imune é quem a lei põe no polo passivo; quem só paga no preço, não.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- IPVA: jurisprudência e EC 132 (herdada da antiga nota da Bahia)]]
+> > > **Fonte:** SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:10447 · STF, RE 608.872/MG (repercussão geral, Info 855), via resumo de jurisprudência da nota
 
 ### 03/12
 

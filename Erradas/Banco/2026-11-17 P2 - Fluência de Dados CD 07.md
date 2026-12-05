@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "P2"
 situacao: ainda errando
 volta_em: 2026-11-23
-erros_heading: 3
+erros_heading: 4
 ---
 # princípio Apriori: superconjunto de infrequente nunca é frequente
 

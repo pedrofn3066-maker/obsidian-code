@@ -19,7 +19,7 @@ causa: "chute"
 nivel: "iniciante"
 lote: "P3"
 situacao: dominado
-volta_em: 2026-12-10
+volta_em: 2026-12-19
 erros_heading: 9
 ---
 # 30 dias, salvo outro prazo fixado em lei

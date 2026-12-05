@@ -325,7 +325,7 @@ Processo de descoberta de conhecimento em bancos de dados (Navathe), em seis fas
 5. Mineração de dados — <mark class="prova" style="background:rgba(0,170,170,0.28)">identificação de padrões e relacionamentos</mark> (agrupamento, regressão, classificação, associação etc.).
 6. Relatório e exibição da informação descoberta — resultados apresentados em listas, gráficos, tabelas etc.
 
-As quatro primeiras fases compõem o pré-processamento.
+As <mark style="background:rgba(255,0,0,0.25)">quatro primeiras fases</mark> compõem o pré-processamento.
 
 ⚠️ Não confundir enriquecimento com fases vizinhas: seleção de amostras pertence à fase de seleção; deduplicação de registros pertence à limpeza; integração de bases diferentes é combinar dados de fontes distintas numa única base; tratamento de valores nulos é técnica de limpeza — nenhuma dessas é enriquecimento.
 
@@ -694,7 +694,7 @@ Mnemônicos do bizu: <mark style="background:#fff88f">K-MEANS → precisa de K �
 ## Regras de Associação: Apriori e FP-Growth
 - [ ] status [dom:: 2] [peso:: 3]
 
-**Regras de associação** identificam relações frequentes entre itens em grandes bases (ex.: análise de cesta de compras, "fraldas e cerveja"); é tarefa não supervisionada. A relevância das regras se avalia por **suporte** e **confiança**. *(Estratégia, Mineração de Dados – Básico, p. 98-100)*
+**Regras de associação** identificam relações frequentes entre itens em grandes bases (ex.: análise de cesta de compras, "fraldas e cerveja"); é <mark style="background:rgba(255,0,0,0.25)">tarefa não supervisionada</mark>. A relevância das regras se avalia por **suporte** e **confiança**. *(Estratégia, Mineração de Dados – Básico, p. 98-100)*
 
 | Medida | Definição | Exemplo do PDF |
 | --- | --- | --- |

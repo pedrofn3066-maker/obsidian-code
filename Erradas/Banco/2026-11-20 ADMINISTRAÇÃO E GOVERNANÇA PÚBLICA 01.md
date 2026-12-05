@@ -19,8 +19,8 @@ causa: "chute"
 nivel: "iniciante"
 lote: "P4"
 situacao: dominado
-volta_em: 2026-11-29
-erros_heading: 3
+volta_em: 2026-12-19
+erros_heading: 4
 ---
 # gerencialismo puro vê contribuinte; consumerismo vê cliente
 

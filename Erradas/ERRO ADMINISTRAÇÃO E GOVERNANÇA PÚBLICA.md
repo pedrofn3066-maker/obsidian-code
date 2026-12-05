@@ -26,6 +26,30 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 04/12
+
+> [!calendar]- 📅 04/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 04/12 21:14 · Administração e Governança Pública · Treino de Reformas administrativas pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — competitividade é princípio do gerencialismo; desconcentração não
+> > São princípios do gerencialismo, exceto:
+> >
+> > (A) accountability.
+> > (B) <mark style="background:#affad1">desconcentração.</mark>
+> > (C) desburocratização.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">competitividade.</mark>
+> > (E) profissionalismo.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Os princípios do gerencialismo são ==descentralização==, accountability, desburocratização, ==competitividade==, ética e profissionalismo. A pegadinha é trocar <span class="g-cond">descentralização</span> (passar a decisão a outra entidade ou a quem está perto do cidadão) por desconcentração (redistribuir dentro da mesma pessoa jurídica). Competitividade está na lista: é a competição administrada do modelo gerencial.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A nota avisa: Descentralização (não Desconcentração!). Competitividade é princípio, e a competição administrada é característica do modelo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Administração e Governança Pública#1. REFORMAS ADMINISTRATIVAS]]
+> > > **Fonte:** MATERIAS/P1 - Administração e Governança Pública.md:74-80
+
 ### 20/11
 
 > [!calendar]- 📅 20/11/2026 (1 dúvida · clique para expandir)

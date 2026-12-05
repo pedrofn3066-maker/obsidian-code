@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 04/12
+
+> [!question]- 04/12/2026 · P2 - Direito Tributário · quebra para qualquer ilícito; cadastro de inadimplentes só a proteção ao crédito (análise enxuta do lote P1 da /slot S3)
+> **Explicação do Tutor:**
+> Quebra de sigilo: ==qualquer ilícito==, ==qualquer fase== (inquérito ou processo); o rol de crimes é só 'especialmente'. Cadastro de cheque sem fundo e inadimplentes: só ==entidades de proteção ao crédito==, nunca loja ou conglomerado.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]] — `MATERIAS/P2 - Direito Tributário.md:2975` e `:2978` e literal do § 3º, II · Planalto, LC 105/2001
+
 ### 02/12
 
 > [!question]- 02/12/2026 · P2 - Direito Tributário · quebra em qualquer fase; cadastro só a proteção ao crédito (análise enxuta do lote P1 da /slot S3)

@@ -17,6 +17,73 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Reforma Tributária#Não contribuintes (art. 26)]] — MATERIAS/P2 - Reforma Tributária.md:1436-1437
 
+> [!question]- 04/12/2026 · P2 - Reforma Tributária · móvel com doador e donatário no exterior vai ao Estado onde o bem está (análise enxuta do lote P1 da /slot S3)
+> **Explicação do Tutor:**
+> Bem móvel no ITCMD segue **domicílio**: do de cujus/doador se ele mora no Brasil; do sucessor/donatário se o transmitente mora fora. Se ==os dois moram no exterior==, o imposto vai ao ==Estado onde o bem está no Brasil==. Nunca é caso de ninguém tributar.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Bem móvel | Quem tributa |
+> > | --- | --- |
+> > | doador no Brasil | domicílio do doador |
+> > | doador no exterior | domicílio do donatário |
+> > | doador **e** donatário no exterior | <span class="g-cond">onde o bem está, no Brasil</span> |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#ITCMD: sujeição ativa, competência por bem (arts. 158 e 159)]] — `MATERIAS/P2 - Reforma Tributária.md:3998` e `:4039` · PDF (LC 227/2026, p. 184)
+
+> [!question]- 04/12/2026 · P2 - Reforma Tributária · teto do financiamento é 0,2%; 0,05% é cidadania fiscal (análise enxuta do lote P1 da /slot S3)
+> **Explicação do Tutor:**
+> Financiamento do CGIBS: até ==0,2%== do IBS de cada ente, proposto pelo Conselho Superior até ==31 de julho==. Os ==0,05%== são o teto, dentro desse dinheiro, para cidadania fiscal. Rejeição só por maioria absoluta dos Legislativos; silêncio em 30 dias = aprovação tácita.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Teto | Para quê |
+> > | --- | --- |
+> > | 0,2% | financiamento do CGIBS (proposta até 31/7) |
+> > | 0,05% | programas de cidadania fiscal |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Orçamento do CGIBS: receitas, proposta e financiamento (arts. 45 a 48)]] — `MATERIAS/P2 - Reforma Tributária.md:2866` e `:2873` · PDF (LC 227/2026, p. 67)
+
+> [!question]- 04/12/2026 · P2 - Reforma Tributária · Secretaria-Geral = 2º Vice; Assessoria = 1º Vice (análise enxuta do lote P1 da /slot S3)
+> **Explicação do Tutor:**
+> Secretaria-Geral = ==2º Vice== (casa, mesma esfera do Presidente). Assessoria de Relações Institucionais = ==1º Vice== (rua, esfera diversa, ouvidoria e interlocução). Ambas subordinadas ao Conselho Superior.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Órgão | Dirigente | Esfera |
+> > | --- | --- | --- |
+> > | Secretaria-Geral | 2º Vice | mesma do Presidente |
+> > | Assessoria de Relações Institucionais | 1º Vice | diversa |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Secretaria-Geral e Assessoria de Relações Institucionais (arts. 18 a 20)]] — `MATERIAS/P2 - Reforma Tributária.md:2693` · PDF (LC 227/2026, p. 42-43)
+
+> [!question]- 04/12/2026 · P2 - Reforma Tributária · imóvel no exterior vai ao Estado do domicílio do de cujus no Brasil (análise enxuta do lote P1 da /slot S3)
+> **Explicação do Tutor:**
+> Depois da EC 132, ==nenhum bem fica sem ITCMD== por estar no exterior. Imóvel lá fora: ==domicílio do de cujus/doador==, se ele morava no Brasil; se não, domicílio do sucessor/donatário. O Tema 825 (sem LC, sem cobrança) ficou para trás.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Imóvel | Quem tributa |
+> > | --- | --- |
+> > | no Brasil | Estado da situação |
+> > | no exterior, de cujus/doador no Brasil | <span class="g-cond">domicílio do de cujus ou doador</span> |
+> > | no exterior, de cujus/doador fora | domicílio do sucessor ou donatário |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#ITCMD: sujeição ativa, competência por bem (arts. 158 e 159)]] — `MATERIAS/P2 - Reforma Tributária.md:3995` e `:4017` · PDF (LC 227/2026, p. 183)
+
+> [!question]- 04/12/2026 · P2 - Reforma Tributária · excesso de meação se reparte entre os Estados na proporção dos bens (análise enxuta do lote 2 da /aula)
+> **Explicação do Tutor:**
+> Excesso de meação ou quinhão: o ITCMD se ==reparte entre os Estados dos bens==, na proporção do valor de cada bem no total partilhado, aplicada ao excesso. Não vai inteiro a um Estado, nem meio a meio, nem ao domicílio de quem ganhou.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Bem | Valor | Fatia do excesso |
+> > | --- | --- | --- |
+> > | imóvel RS | 600 mil | 60% |
+> > | imóvel SC | 400 mil | 40% |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#ITCMD: sujeição ativa, competência por bem (arts. 158 e 159)]] — `MATERIAS/P2 - Reforma Tributária.md:4006` e `:4041` · PDF (LC 227/2026, p. 184)
+
 ### 03/12
 
 > [!question]- 03/12/2026 · P2 - Reforma Tributária · opção pelo regular é do autônomo de carga, não do de pessoas (análise enxuta do lote R2 da /revisao)

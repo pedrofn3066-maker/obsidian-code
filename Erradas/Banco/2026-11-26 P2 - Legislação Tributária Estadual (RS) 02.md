@@ -18,9 +18,9 @@ conf: "?"
 causa: "chute"
 nivel: "iniciante"
 lote: "P2"
-situacao: acertou depois
-volta_em: 2026-11-29
-erros_heading: 3
+situacao: dominado
+volta_em: 2026-12-11
+erros_heading: 4
 ---
 # credor fiduciário só responde após consolidar a propriedade
 

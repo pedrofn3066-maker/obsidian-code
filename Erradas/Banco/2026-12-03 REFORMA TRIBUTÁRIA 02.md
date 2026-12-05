@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "avançado"
 lote: "R3"
-situacao: ainda errando
-volta_em: 2026-12-04
+situacao: acertou depois
+volta_em: 2026-12-06
 erros_heading: 2
 ---
 # herança de móveis: Estado do domicílio do de cujus, não do herdeiro

@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 04/12
+
+> [!question]- 04/12/2026 · P1 - Administração e Governança Pública · competitividade é princípio do gerencialismo; desconcentração não (análise enxuta do lote P3 da /slot S4)
+> **Explicação do Tutor:**
+> Princípios do gerencialismo: ==descentralização== (não desconcentração), accountability, desburocratização, ==competitividade==, ética e profissionalismo. Competição administrada também aparece entre as características do modelo, então competitividade nunca é o intruso.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Administração e Governança Pública#1. REFORMAS ADMINISTRATIVAS]] — MATERIAS/P1 - Administração e Governança Pública.md:74-80
+
 ### 20/11
 
 > [!question]- 20/11/2026 · P1 - Administração e Governança Pública · gerencialismo puro vê contribuinte; consumerismo vê cliente (análise enxuta do lote P4 da /slot S4)

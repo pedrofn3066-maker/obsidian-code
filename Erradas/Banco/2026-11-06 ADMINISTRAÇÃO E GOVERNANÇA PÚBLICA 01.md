@@ -18,9 +18,9 @@ conf: ""
 causa: ""
 nivel: ""
 lote: "P10"
-situacao: dominado
-volta_em: 2026-11-27
-erros_heading: 3
+situacao: acertou depois
+volta_em: 2026-12-06
+erros_heading: 4
 ---
 # disfunções são consequências indesejadas da burocracia
 

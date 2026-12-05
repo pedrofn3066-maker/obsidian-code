@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: ""
 lote: "B5"
-situacao: acertou depois
-volta_em: 2026-11-01
+situacao: dominado
+volta_em: 2026-12-11
 erros_heading: 2
 ---
 # restituição somente se a operação não gerou crédito e observado o art. 166 do CTN (art. 38)

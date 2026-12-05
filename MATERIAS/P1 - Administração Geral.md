@@ -218,7 +218,7 @@ resumo de administrador
 
 **Desdobramento hierárquico dos objetivos** — as <mark style="background:#fff88f">normas ocupam o nível mais restrito e detalhado</mark>, por tratarem das regras a seguir em cada procedimento para alcançar o objetivo.
 
-**Planejamento operacional** (Chiavenato) — preocupa-se com **o que fazer** e **como fazer**; caracteriza-se pelo detalhamento com que estabelece tarefas e operações. São planos de ação que especificam recursos, prazos, responsáveis e procedimentos.
+**Planejamento operacional** (Chiavenato) — preocupa-se com **o que fazer** e **como fazer**; <mark style="background:rgba(255,0,0,0.25)">caracteriza-se pelo detalhamento</mark> com que estabelece tarefas e operações. São planos de ação que especificam recursos, prazos, responsáveis e procedimentos.
 
 O **plano**, resultado do planejamento, responde: *o quê, quando, como, onde e por quem*.
 

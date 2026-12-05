@@ -20,6 +20,30 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 04/12
+
+> [!calendar]- 📅 04/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 04/12 21:14 · Administração Geral · Treino de Processo de planejamento pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — plano detalhado de tarefas, recursos, prazos e responsáveis é operacional
+> > Uma unidade de fiscalização elaborou documento que lista, para o mês, cada operação a executar, com recursos, prazos, responsáveis e procedimentos de cada tarefa. Esse documento é típico do planejamento
+> >
+> > (A) <mark style="background:#affad1">operacional, que se preocupa com o que fazer e como fazer, detalhando tarefas e operações.</mark>
+> > (B) estratégico, que define os objetivos de longo prazo da organização como um todo.
+> > (C) tático, que traduz os objetivos gerais para cada departamento no médio prazo.
+> > (D) estratégico, porque fixa recursos e prazos.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">tático, porque designa responsáveis.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O ==planejamento operacional== é o do <span class="g-cond">o que fazer e como fazer</span>: detalha cada tarefa e operação, com recursos, prazos, responsáveis e procedimentos. Designar responsáveis não torna o plano tático: o tático traduz os objetivos gerais para cada departamento, no médio prazo; quem desce ao nível da tarefa é o operacional.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Detalhe de tarefa, recurso, prazo e responsável = operacional; o tático fica no nível do departamento.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Administração Geral#- Processo de planejamento]]
+> > > **Fonte:** MATERIAS/P1 - Administração Geral.md:221 (Chiavenato)
+
 ### 06/11
 
 > [!calendar]- 📅 06/11/2026 (1 dúvida · clique para expandir)

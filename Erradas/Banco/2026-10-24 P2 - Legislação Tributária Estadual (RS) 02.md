@@ -19,7 +19,7 @@ causa: ""
 nivel: ""
 lote: "15"
 situacao: dominado
-volta_em: 2026-12-04
+volta_em: 2026-12-19
 erros_heading: 15
 ---
 # momentos do fato gerador na doação

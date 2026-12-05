@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "iniciante"
 lote: "P3"
-situacao: acertou depois
-volta_em: 2026-12-05
+situacao: dominado
+volta_em: 2026-12-11
 erros_heading: 9
 ---
 # adicional de até 5% sobre o IR pago à União

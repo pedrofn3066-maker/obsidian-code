@@ -18,9 +18,9 @@ conf: ""
 causa: ""
 nivel: "iniciante"
 lote: "P2"
-situacao: acertou depois
-volta_em: 2026-11-29
-erros_heading: 3
+situacao: ainda errando
+volta_em: 2026-12-05
+erros_heading: 4
 ---
 # imunidade subjetiva só como contribuinte de direito
 

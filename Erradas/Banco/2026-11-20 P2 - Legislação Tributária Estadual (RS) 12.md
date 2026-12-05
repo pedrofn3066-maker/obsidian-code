@@ -19,7 +19,7 @@ causa: "chute"
 nivel: "iniciante"
 lote: "P1"
 situacao: acertou depois
-volta_em: 2026-12-03
+volta_em: 2026-12-06
 erros_heading: 7
 ---
 # alvará mensal renova até o dia 5

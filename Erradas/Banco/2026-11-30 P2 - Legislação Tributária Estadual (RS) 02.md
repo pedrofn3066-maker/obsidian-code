@@ -19,7 +19,7 @@ causa: ""
 nivel: "intermediário"
 lote: "P1"
 situacao: acertou depois
-volta_em: 2026-12-03
+volta_em: 2026-12-06
 erros_heading: 7
 ---
 # alvarás mensais são renovados até o dia 5 do mês

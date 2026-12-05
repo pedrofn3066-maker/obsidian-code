@@ -25,6 +25,67 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 04/12
+
+> [!calendar]- 📅 04/12/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 04/12 21:29 · Fluência de Dados · Treino de técnicas de mineração pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — associação descobre relações frequentes, não prevê resultado
+> > Um órgão de justiça quer aplicar mineração de dados aos seus processos. A aplicação mais adequada é
+> >
+> > (A) detecção de anomalias, para achar os processos que seguem o fluxo padrão.
+> > (B) regras de associação, para prever a probabilidade de improcedência.
+> > (C) classificação, para agrupar processos por conteúdo sem categorias predefinidas.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">regras de associação, para achar crimes cometidos em conjunto, com o objetivo de prever o resultado de um julgamento.</mark>
+> > (E) <mark style="background:#affad1">clusterização, para agrupar processos semelhantes e descobrir novas relações entre os dados.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Regras de associação ==descobrem relações frequentes entre itens== (crimes que andam juntos) e são <span class="g-cond">tarefa não supervisionada</span>: não preveem o resultado de um caso. **(D)** começa certa e estraga no fim, com o objetivo de **prever** o julgamento. **(E)** é a certa: clusterização forma grupos por similaridade, sem rótulos prévios, e revela relações novas. (C) erra porque classificação exige categorias predefinidas (rótulo).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Técnica | Faz | Não faz |
+> > > | --- | --- | --- |
+> > > | Associação | relações frequentes entre itens | prever o resultado de um caso |
+> > > | Clusterização | grupos por similaridade, sem rótulo | usar categorias prévias |
+> > > | Classificação | atribuir classe com rótulo | agrupar sem categorias |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > FCC põe a técnica certa no começo e um objetivo de outra técnica (prever) no fim da alternativa.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados CD#Regras de Associação: Apriori e FP-Growth]]
+> > > **Fonte:** `MATERIAS/P2 - Fluência de Dados CD.md:697` e `:565` · Questoes/Cadernos 108835908:Q146 (FCC MPE-PI 2025)
+>
+> > [!question]- 04/12 21:29 · Fluência de Dados · Treino de fases do KDD pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — transformação vem antes da mineração; quatro primeiras fases = pré-processamento
+> > O KDD aparece em seis fases (Navathe) ou em cinco (seleção → pré-processamento → transformação → mineração → interpretação/avaliação). É **correto**:
+> >
+> > (A) a interpretação/avaliação do modelo de cinco fases corresponde à mineração do modelo de seis.
+> > (B) <mark style="background:#affad1">no modelo de seis fases, as quatro primeiras compõem o pré-processamento, e a mineração identifica padrões e relacionamentos.</mark>
+> > (C) o enriquecimento é a última fase nos dois modelos.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">a mineração antecede a transformação nos dois modelos.</mark>
+> > (E) no modelo de seis fases, a limpeza vem depois da mineração.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Nos dois modelos a ==transformação vem antes da mineração==: primeiro se preparam os dados, depois se buscam padrões. No de seis fases, <span class="g-num">as quatro primeiras</span> (seleção, limpeza, enriquecimento, transformação) são o pré-processamento; a 5ª, mineração, identifica padrões e relacionamentos. **(D)** inverte a ordem; o próprio enunciado mostrava transformação → mineração.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Navathe (6) | Estratégia (5) |
+> > > | --- | --- |
+> > > | seleção | seleção |
+> > > | limpeza + enriquecimento | pré-processamento |
+> > > | transformação | transformação |
+> > > | mineração | mineração |
+> > > | relatório e exibição | interpretação/avaliação |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A ordem estava no próprio enunciado (transformação → mineração).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados CD#Data Mining: fases do KDD (Knowledge Discovery in Databases)]]
+> > > **Fonte:** `MATERIAS/P2 - Fluência de Dados CD.md:321-328` e `:352`
+
 ### 01/12
 
 > [!calendar]- 📅 01/12/2026 (1 dúvida · clique para expandir)

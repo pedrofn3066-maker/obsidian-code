@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "iniciante"
 lote: "P3"
-situacao: ainda errando
-volta_em: 2026-12-01
+situacao: acertou depois
+volta_em: 2026-12-06
 erros_heading: 9
 ---
 # exceção dos índices dos municípios: 1/5 ao ano por 5 anos
