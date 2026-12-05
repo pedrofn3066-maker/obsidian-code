@@ -237,6 +237,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - CASP#- DFC]]
 > > > **Fonte:** MATERIAS/P2 - CASP.md:2677 e 2683
+> >
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q66 (gab. E, oficial), dFC: efeito da variação cambial no caixa · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q66]]
 
 ### 28/11
 
@@ -555,6 +557,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - CASP#- DFC]]
 > > > **Fonte:** MATERIAS/P2 - CASP.md:2646 · MATERIAS/P2 - Contabilidade Avançada e de Custos.md:7182 e 7221-7224 (CPC 03, itens 12 e 17-e)
+> >
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q66 (gab. E, oficial), dFC: efeito da variação cambial no caixa · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q66]]
 
 ### 21/11
 
@@ -2318,7 +2322,7 @@ tags:
 > > > [[P2 - CASP#- Intangível]] — a definição ("ativo não monetário, identificável, sem substância física") já está grounded, bate com o item III. Os dois critérios de reconhecimento (itens I e II, art. 28) não estão citados nessas palavras ainda.
 > > > **Fonte:** cofre `MATERIAS/P2 - CASP.md:508` (definição) · comentário do TEC, NBC TSP 08 (critérios de reconhecimento, sem fonte confirmada no cofre)
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — a FCC 2026 SEFAZ-MT (FTE, Específicos) Q64 (gab. A, preliminar) cobrou o intangível no CPC 04: amortização da vida útil definida a partir da disponibilidade para uso, não a definição × reconhecimento · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q64]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — a FCC 2026 SEFAZ-MT (FTE, Específicos) Q64 (gab. A, preliminar) cobrou o intangível no CPC 04: amortização da vida útil definida a partir da disponibilidade para uso, não a definição × reconhecimento · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q64]]
 >
 > > [!question]- 25/09 (mesma captura, sem hora registrada) · CASP · FCC (Auditor Fiscal da Fazenda Estadual SEFAZ CE, 2026) — Provisão × ativo/passivo contingente: cálculo consolidado de 6 itens
 > > Um auditor identificou 6 situações decorrentes de eventos passados: I. ação trabalhista, perda provável, R$ 500.000 (mensuração confiável). II. ação cível contra o Estado, perda possível, R$ 200.000. III. ação do Estado contra fornecedor, entrada provável, R$ 433.000. IV. reparação ambiental, saída provável e confiável, R$ 1.280.500. V. ação cível contra o Estado, perda remota, R$ 333.000. VI. obrigação solidária com outro ente: parcela do Estado R$ 450.000 (saída provável e confiável), parcela remanescente R$ 550.000 a cargo do outro ente. Nesse caso, as demonstrações contábeis evidenciarão:
@@ -2348,7 +2352,7 @@ tags:
 > > > [[P2 - CASP#- Provisões, passivos e ativos contingentes]] — as 3 condições da provisão, a tabela de probabilidade e a regra "nem passivo nem ativo contingente entram em contas patrimoniais, só em contas de controle" já estão no cofre.
 > > > **Fonte:** cofre `MATERIAS/P2 - CASP.md:627` (condições da provisão) · `MATERIAS/P2 - CASP.md:652` (contas de controle)
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🟰 É a própria questão da prova FCC 2026 SEFAZ-CE (Gerais) Q70 (gab. E, preliminar): registro e gabarito batem com o que você anotou; esta não conta como recorrência. ✅ Condiz — a mesma regra caiu na IBAM 2026 Guarulhos Q128 (gab. D, preliminar: passivo contingente não se reconhece no balanço) e Q126 (gab. E, preliminar: as 3 condições da provisão); o seu erro aqui foi no lado do ativo contingente, que Guarulhos não cobrou · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q70]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q128]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q126]] · **Também (23/10):** ✅ Condiz — a FCC 2026 SEFAZ-MT (FTE, Específicos) Q69 (gab. C, preliminar) cobrou a mesma distinção (CPC 25): processo com perda provável, mas sem estimativa confiável, é passivo contingente (divulga, não provisiona) · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q69]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🟰 É a própria questão da prova FCC 2026 SEFAZ-CE (Gerais) Q70 (gab. E, preliminar): registro e gabarito batem com o que você anotou; esta não conta como recorrência. ✅ Condiz — a mesma regra caiu na IBAM 2026 Guarulhos Q128 (gab. D, preliminar: passivo contingente não se reconhece no balanço) e Q126 (gab. E, preliminar: as 3 condições da provisão); o seu erro aqui foi no lado do ativo contingente, que Guarulhos não cobrou · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q70]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q128]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q126]] · **Também (23/10):** ✅ Condiz — a FCC 2026 SEFAZ-MT (FTE, Específicos) Q69 (gab. C, preliminar) cobrou a mesma distinção (CPC 25): processo com perda provável, mas sem estimativa confiável, é passivo contingente (divulga, não provisiona) · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q69]]
 >
 > > [!question]- 25/09 (mesma captura, sem hora registrada) · CASP · IBAM (Contador Pref Caruaru, 2023) — Provisão × contingência: o que é reconhecido em conta patrimonial (MCASP)
 > > Em consonância com os requisitos previstos no MCASP, é uma afirmativa correta relativamente ao tratamento contábil das provisões, passivos contingentes e ativos contingentes:
@@ -2365,7 +2369,7 @@ tags:
 > > > [[P2 - CASP#- Provisões, passivos e ativos contingentes]] — mesma regra da entrada anterior desta rodada (Q4122629); segundo erro seguido no mesmo assunto, registrado em 🎯 Mapeamento de Pontos Cegos.
 > > > **Fonte:** cofre `MATERIAS/P2 - CASP.md:627`
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** ✅ Condiz — IBAM 2026 Guarulhos Q128 (gab. D, preliminar) trouxe como distrator a mesma ideia que você marcou aqui (item III: reconhecer o passivo contingente no balanço) e a banca o deu como falso: é o erro que se repete; Q126 (gab. E, preliminar) cobrou o lado certo, provisão reconhecida com os 3 requisitos; FCC 2026 SEFAZ-CE (Gerais) Q70 (gab. E, preliminar) repetiu a regra no cálculo: só a provisão entra em conta patrimonial, e passivo e ativo contingente (mesmo provável) ficam fora · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q128]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q126]] · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q70]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** ✅ Condiz — IBAM 2026 Guarulhos Q128 (gab. D, preliminar) trouxe como distrator a mesma ideia que você marcou aqui (item III: reconhecer o passivo contingente no balanço) e a banca o deu como falso: é o erro que se repete; Q126 (gab. E, preliminar) cobrou o lado certo, provisão reconhecida com os 3 requisitos; FCC 2026 SEFAZ-CE (Gerais) Q70 (gab. E, preliminar) repetiu a regra no cálculo: só a provisão entra em conta patrimonial, e passivo e ativo contingente (mesmo provável) ficam fora · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q128]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q126]] · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q70]]
 >
 > > [!question]- 25/09 (mesma captura, sem hora registrada) · CASP · IBAM (Contador CM Blumenau, 2024) — Receita de transação com contraprestação: condições de estimativa confiável (MCASP)
 > > O resultado de uma transação pode ser estimado confiavelmente quando todas as condições forem satisfeitas. Descreve corretamente uma das condições a serem satisfeitas:

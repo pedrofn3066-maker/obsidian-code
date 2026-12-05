@@ -2,11 +2,16 @@
 disciplina: Fluência de Dados SGE
 bloco: Fluência de Dados
 revisado:
-prova: II
-peso: 3
+prova: I
+peso: 2
 pontos: 0
 origem: CE 2026 (novidade FCC)
 prioridade: importante
+pontos_rs: 0
+peso_rs: 3
+prioridade_rs: importante
+prova_rs: II
+foco: RFB 2023 (FGV) · desde 2026-12-05
 ---
 
 

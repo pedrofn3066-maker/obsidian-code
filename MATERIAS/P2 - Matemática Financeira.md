@@ -2,11 +2,16 @@
 disciplina: Matemática Financeira
 bloco: Mat. Fin./Estat./RLM
 revisado:
-prova: II
-peso: 3
-pontos: 30
+prova:
+peso: 2
+pontos: 0
 origem: BA 2019 · CE 2026
-prioridade: importante
+prioridade: complementar
+pontos_rs: 30
+peso_rs: 3
+prioridade_rs: importante
+prova_rs: II
+foco: RFB 2023 (FGV) · desde 2026-12-05
 ---
 
 # Matemática e Raciocínio Lógico

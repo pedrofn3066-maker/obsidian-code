@@ -1,0 +1,169 @@
+---
+tipo: inteligencia-prova
+banca: FGV
+cargo: Auditor-Fiscal da Receita Federal do Brasil (AFRFB)
+base: Edital 01/2022-RFB, provas de 19/03/2023 (Tipo 1)
+gerado: 2026-12-05
+---
+
+# Inteligência de prova: FGV em AFRFB
+
+Base: a única prova da FGV para AFRFB (Edital 01/2022, provas de 19/03/2023, caderno Tipo 1). Painel do concurso em [[RFB]].
+
+**Como os números foram obtidos.** As quantidades por disciplina e o número de cada questão saíram da posição do texto no PDF oficial (cabeçalho da disciplina seguido dos números em negrito) e fecham 80 + 60. As anuladas foram conferidas no gabarito definitivo. As métricas de estilo (seção 4) são contagens por palavra-chave no enunciado: dão ordem de grandeza, não classificação pedagógica.
+
+## 1. Fontes oficiais
+
+| Documento | URL | Cópia local |
+| --- | --- | --- |
+| Prova manhã, Tipo 1 | https://conhecimento.fgv.br/sites/default/files/concursos/cns101-auditor-fiscal-da-receita-federal-do-brasil-afrfbcns101-tipo-1.pdf | `inbox/RFB/provas-fgv/RFB-2023-AFRFB-Manha-Tipo1.pdf` |
+| Prova tarde, Tipo 1 | https://conhecimento.fgv.br/sites/default/files/concursos/cns201-auditor-fiscal-da-receita-federal-do-brasil-afrfbcns201-tipo-1.pdf | `inbox/RFB/provas-fgv/RFB-2023-AFRFB-Tarde-Tipo1.pdf` |
+| Gabarito definitivo | https://conhecimento.fgv.br/sites/default/files/concursos/serfb-gabarito-defintivo-auditor-_0.pdf | `inbox/RFB/provas-fgv/RFB-2023-Gabarito-Definitivo-Auditor.pdf` |
+| Página do concurso | https://conhecimento.fgv.br/concursos/rfb22 | — |
+
+O resultado definitivo da objetiva também está em `inbox/RFB/provas-fgv/`, mas tem nome e data de nascimento dos candidatos: não entra em nota.
+
+## 2. Estrutura (Tipo 1)
+
+### Manhã, Módulo I: 80 questões
+
+| Disciplina | Questões | Nº | Anuladas |
+| --- | ---: | --- | --- |
+| Língua Portuguesa | 10 | 1–10 | — |
+| Língua Inglesa | 8 | 11–18 | — |
+| Raciocínio Lógico-Matemático | 8 | 19–26 | 21 e 22 |
+| Estatística | 6 | 27–32 | — |
+| Economia e Finanças Públicas | 6 | 33–38 | — |
+| Administração Geral | 8 | 39–46 | — |
+| Administração Pública | 8 | 47–54 | — |
+| Auditoria | 8 | 55–62 | — |
+| Contabilidade Geral e Pública | 8 | 63–70 | — |
+| Fluência de Dados | 10 | 71–80 | — |
+
+### Tarde, Módulo II: 60 questões e 2 discursivas
+
+| Disciplina | Questões | Nº | Anuladas |
+| --- | ---: | --- | --- |
+| Direito Administrativo | 8 | 1–8 | — |
+| Direito Constitucional | 8 | 9–16 | — |
+| Direito Previdenciário | 8 | 17–24 | — |
+| Direito Tributário | 10 | 25–34 | — |
+| Legislação Tributária | 8 | 35–42 | — |
+| Comércio Internacional | 8 | 43–50 | 49 |
+| Legislação Aduaneira | 10 | 51–60 | 56 |
+
+Nenhuma disciplina passa de 10 em 140. Direito Tributário, Legislação Tributária, Comércio Internacional e Legislação Aduaneira somam 36 (26%).
+
+## 3. O que cada questão do Módulo II cobrou
+
+Rótulos meus, a partir do enunciado; nada do texto da prova é copiado.
+
+| Disciplina | Nº | Tema |
+| --- | --- | --- |
+| Dir. Administrativo | 1 | Lei 8.112/90 e STJ: mandado de segurança por demora na apreciação de aposentadoria |
+| | 3 | sigilo invocado por autarquia federal × CF e STJ |
+| | 4 | requisição administrativa de imóvel da União por Estado (CF e STF) |
+| | 5 | licitação internacional na Lei 14.133/2021 |
+| | 6 | cobrança por uso de faixa de domínio de rodovia concedida, contra autarquia (STJ) |
+| | 7 | ato administrativo e poderes, a partir de norma do CTB (doutrina e STF) |
+| | 8 | equilíbrio econômico-financeiro e matriz de riscos (Lei 14.133/2021) |
+| Dir. Constitucional | 9 | acesso a cargos no Município: proposta de lei × CF |
+| | 10 | emenda constitucional com três situações (sustação de regulamentos etc.) |
+| | 11 | servidor efetivo que assume cargo eletivo municipal |
+| | 12 | tratados de direitos humanos incorporados à ordem interna |
+| | 13 | orçamento e equilíbrio diante do risco de frustração de receita |
+| | 14 | criação de entidade com poder de polícia por lei municipal |
+| | 15 | controle concentrado de constitucionalidade |
+| | 16 | teorias sobre colisão de direitos fundamentais |
+| Dir. Previdenciário | 17 | regularização de recolhimentos de empresário (caso) |
+| | 18 | financiamento por grau de incapacidade dos riscos ambientais do trabalho (caso) |
+| | 19 | art. 201 da CF e prévio financiamento |
+| | 20 | origem e evolução: Lei Eloy Chaves (assertivas) |
+| | 21 | salário de contribuição na Lei 8.212/91 |
+| | 22 | falha de recolhimento no vínculo de empregado e aposentadoria (caso) |
+| | 23 | responsabilidade de sociedades empresárias e empregador doméstico |
+| | 24 | financiamento por grau de incapacidade dos riscos ambientais do trabalho |
+| Dir. Tributário | 25 | imunidade recíproca, IPTU e taxa de lixo em imóvel da União arrendado a empresa pública |
+| | 26 | decreto que altera prazo de pagamento: vigência |
+| | 27 | anuidade de conselho profissional: natureza e capacidade tributária |
+| | 28 | embaraço à fiscalização do ITR por foreiro |
+| | 29 | parcelamento no CTN |
+| | 30 | prazo para lançar a parcela não declarada nem paga (IPI) |
+| | 31 | crimes contra a ordem tributária e jurisprudência (pede a **incorreta**) |
+| | 32 | retroatividade benigna quando a obrigação acessória deixa de existir |
+| | 33 | ordem de preferência dos créditos na falência |
+| | 34 | medida cautelar fiscal (sequência V/F) |
+| Legislação Tributária | 35 | ganho de capital de pessoa física em alienação no mês |
+| | 36 | CSLL na base de cálculo do IRPJ (STF) |
+| | 37 | ITR: contribuinte e cobrança |
+| | 38 | doação com desconto em folha e IR (caso) |
+| | 39 | classificação de entidades (Senac, sindicato, condomínio) |
+| | 40 | hipótese de incidência do IPI |
+| | 41 | CIDE-Combustíveis |
+| | 42 | IOF sobre gastos no exterior |
+| Comércio Internacional | 43 | conceito de área de livre circulação (integração) |
+| | 44 | transporte multimodal |
+| | 45 | Mercosul: Protocolo de Olivos |
+| | 46 | dumping |
+| | 47 | barreiras e práticas protecionistas |
+| | 48 | facilitação de comércio (objetivos) |
+| | 49 | balanço de pagamentos (**anulada**) |
+| | 50 | tributos na exportação (assertivas) |
+| Legislação Aduaneira | 51 | precedência da fiscalização aduaneira |
+| | 52 | fato gerador do II para fins de cálculo |
+| | 53 | contribuinte do II |
+| | 54 | Taxa Siscomex (legislação e tribunais superiores) |
+| | 55 | característica dos regimes aduaneiros especiais |
+| | 56 | regimes especiais × regimes em áreas específicas (**anulada**) |
+| | 57 | hipótese de incidência do II |
+| | 58 | REPEX |
+| | 59 | admissão temporária para obra de infraestrutura |
+| | 60 | recintos aduaneiros |
+
+## 4. Estilo, por disciplina
+
+Contagens por palavra-chave no enunciado (heurística). *Caso* = enunciado com cenário, personagem ou ente fictício (Alfa, Beta). *Assertivas* = afirmativas I/II/III, sequência V/F ou "relacione". *Jurisprudência* = cita STF, STJ ou súmula. Mediana em caracteres, só do enunciado.
+
+| Disciplina | n | Mediana | Caso | Assertivas | Jurisprudência |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Língua Portuguesa | 10 | 505 | 0 | 0 | 0 |
+| Língua Inglesa | 8 | 97 | 0 | 1 | 0 |
+| RLM | 8 | 368 | 0 | 0 | 0 |
+| Estatística | 6 | 224 | 0 | 2 | 0 |
+| Economia e Finanças Públicas | 6 | 379 | 0 | 1 | 0 |
+| Administração Geral | 8 | 956 | 2 | 6 | 0 |
+| Administração Pública | 8 | 569 | 0 | 1 | 0 |
+| Auditoria | 8 | 299 | 0 | 0 | 0 |
+| Contabilidade Geral e Pública | 8 | 636 | 0 | 0 | 0 |
+| Fluência de Dados | 10 | 468 | 2 | 4 | 0 |
+| Direito Administrativo | 8 | 589 | 4+ | 0 | 5 |
+| Direito Constitucional | 8 | 734 | 8 | 0 | 1 |
+| Direito Previdenciário | 8 | 229 | 3 | 2 | 0 |
+| Direito Tributário | 10 | 421 | 6 | 7 | 1 |
+| Legislação Tributária | 8 | 425 | 6 | 5 | 1 |
+| Comércio Internacional | 8 | 233 | 0 | 0 | 0 |
+| Legislação Aduaneira | 10 | 141 | 0 | 0 | 0 |
+
+O que isso diz para o treino:
+
+1. **Constitucional, Administrativo, Tributário e Legislação Tributária vêm em caso.** Constitucional foi 8 de 8. O comando é fixo ("Diante desse cenário, assinale a afirmativa correta", "À luz da sistemática constitucional"). Treinar a regra aplicada a uma situação, não a letra solta.
+2. **Administrativo traz jurisprudência no comando** (5 de 8 citam STF ou STJ) junto com a Lei 14.133/2021 e a Lei 8.112/90.
+3. **Aduaneira e Comércio Internacional são diretos e curtos** (medianas de 141 e 233 caracteres): conceito e letra do Regulamento Aduaneiro. É onde o volume de leitura rende ponto mais rápido.
+4. **Assertivas e V/F** concentram-se em Administração Geral (6 de 8), Direito Tributário (7 de 10) e Legislação Tributária.
+5. **Negativa** ("incorreta") é rara: apareceu em poucos enunciados, como a 31 de Direito Tributário.
+6. Português e Inglês usaram textos de tema fiscal (origem dos tributos; ética nas finanças públicas).
+
+## 5. Discursivas (tarde)
+
+Duas questões em itens curtos, cada item pedindo "Justifique":
+
+1. **Tributário:** contribuição ao SESC sobre a folha × art. 149, § 2º, III, "a" da CF; lançamento durante liminar em mandado de segurança; legitimidade para a cobrança judicial.
+2. **Administrativo:** improbidade após a Lei 14.230/2021, em seis itens: declaração de imposto de renda na investidura, evolução patrimonial incompatível, indisponibilidade de bem de família, ilicitude na arrecadação de tributo, acordo de não persecução civil depois do ajuizamento e retroatividade da revogação da modalidade culposa segundo o STF.
+
+Treino: resposta curta com o fundamento legal ou o precedente em cada item.
+
+## 6. O que fica em aberto até o edital de 2026
+
+- Quantidade por disciplina e peso dos módulos (o `pontos` das notas usa a prova de 2023 como hipótese).
+- Conteúdo programático: notícias de 27/11/2026 falam em Economia e Finanças Públicas ampliada e Fluência de Dados com IA generativa ([Folha Dirigida](https://folha.qconcursos.com/n/concurso-receita-federal-2026-conteudo-programatico)); conferir no edital.
+- Outras provas fiscais da FGV para o banco (SEFAZ-MG 2023, SEFAZ-AM 2022, SEFAZ-ES 2021, Cuiabá 2024 e outras): não baixadas nem analisadas.

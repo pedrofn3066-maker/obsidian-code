@@ -24,7 +24,9 @@ Regras de leitura:
     cabeçalho do caderno do TEC; senão `sem`. Ponto errado/acertado (×1,5 / ×0,7 da prioridade) é por heading.
   - fora: legislação de outro estado (regex FORA do simulado-banco, na disciplina), exceto nota ou caderno do RS. Fica de
     fora do --buscar e da --bateria, salvo --incluir-fora.
-  - Bateria: cotas 30% prova FCC fiscal · 35% TEC FCC fiscal · 15% TEC FCC de outros cargos · 15% fila/erros do
+  - Banca: BANCAS_BANCO de PY/banca_alvo.py (banca-alvo FGV e FCC de apoio) contam como fonte principal; a
+    banca-alvo vem primeiro dentro de cada cota; outras bancas vão para a cota "outras".
+  - Bateria: cotas 30% prova fiscal · 35% TEC fiscal · 15% TEC de outros cargos · 15% fila/erros do
     Pedro (questões em heading que ele já errou, ângulo novo) · 5% outras bancas (arredonda para baixo fila e
     outras, a sobra vai para o TEC fiscal); fonte esgotada passa a cota para a próxima da ordem. A mesma
     questão só volta após 30 dias; errada há 7–30 dias volta igual uma vez, marcada (reprise).
@@ -38,6 +40,10 @@ import random
 import re
 import unicodedata
 from datetime import date, datetime
+import sys as _sys
+from pathlib import Path as _Path
+_sys.path.insert(0, str(_Path(__file__).resolve().parent))
+from banca_alvo import BANCA_ALVO, BANCAS_BANCO  # noqa: E402
 from pathlib import Path
 
 PY = Path(__file__).resolve().parent
@@ -280,10 +286,10 @@ def e_calculo(materia):
 def construir():
     banco = ler_provas() + ler_tec()
     por_chave, por_head = estatisticas_logs(ler_logs())
-    # incidência FCC: nº de provas FCC com gabarito A–E que marcaram o heading
+    # incidência: nº de provas da banca-alvo ou de apoio (PY/banca_alvo.py) com gabarito A–E que marcaram o heading
     inc = {}
     for r in PR.linhas_registro(PROVAS):
-        if r["prova"].startswith("FCC") and PR.valida(r):
+        if r["prova"].startswith(BANCAS_BANCO) and PR.valida(r):
             inc.setdefault(norm(f"{r['nota']}#{r['heading']}"), set()).add(r["prova"])
     rnd = random.Random(f"{HOJE.isoformat()}-ordem")
     for q in banco:
@@ -359,7 +365,7 @@ def filtrar(banco, a):
 
 
 def chave_ordem(q):
-    return (q["gabarito"] == "sem", -q["prioridade"], q["coberta"], -q["incidencia_fcc"], q["_rnd"])
+    return (q["gabarito"] == "sem", q["banca"].upper() != BANCA_ALVO, -q["prioridade"], q["coberta"], -q["incidencia_fcc"], q["_rnd"])
 
 
 def linha(q, extra=""):
@@ -387,7 +393,7 @@ def elegivel(q):
 def categoria(q, por_head_errou):
     if q["_errou_ponto"] and q["pedro"] != "errou" or (q["pedro"] == "errou" and q.get("_reprise")):
         return "fila"
-    if q["banca"].upper() != "FCC":
+    if q["banca"].upper() not in BANCAS_BANCO:
         return "outras"
     if q["fonte"] == "prova" and q["cargo_fiscal"]:
         return "prova"
@@ -397,7 +403,7 @@ def categoria(q, por_head_errou):
 
 
 ORDEM_CAT = ["fila", "prova", "tec_fiscal", "tec_outros", "outras"]
-ROTULO = {"fila": "fila/erros", "prova": "prova FCC fiscal", "tec_fiscal": "TEC FCC fiscal",
+ROTULO = {"fila": "fila/erros", "prova": "prova fiscal", "tec_fiscal": "TEC fiscal",
           "tec_outros": "TEC outros cargos", "outras": "outras bancas"}
 
 
@@ -541,8 +547,8 @@ def imprimir_bateria(escolha, n, quota, faltas_materia):
     print(f"BATERIA — {len(escolha)} de {n} questões · semente {HOJE.isoformat()}")
     for i, q in enumerate(escolha, 1):
         extra = ""
-        if q["banca"].upper() != "FCC":
-            extra += " · [outra banca, reescrita]"
+        if q["banca"].upper() != BANCA_ALVO:
+            extra += f" · [{q['banca']}, reescrita em estilo {BANCA_ALVO}]"
         if q.get("_reprise"):
             extra += " · (reprise)"
         extra += f" · cota {ROTULO[q['_cat']]}"

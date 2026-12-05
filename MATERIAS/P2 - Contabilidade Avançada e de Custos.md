@@ -2,11 +2,16 @@
 disciplina: Contabilidade Avançada e de Custos
 bloco: Cont. Avançada e de Custos
 revisado:
-prova: II
-peso: 3
+prova: I
+peso: 2
 pontos: 0
 origem: CE 2026 (20 q) · SP 2026
-prioridade: crítico
+prioridade: importante
+pontos_rs: 0
+peso_rs: 3
+prioridade_rs: crítico
+prova_rs: II
+foco: RFB 2023 (FGV) · desde 2026-12-05
 ---
 `
 ## Percentual de cobrança (VINTEUM Fiscal 4.0)
@@ -2305,7 +2310,13 @@ A empresa tem R$ 400.000 em Clientes e espera recuperar R$ 390.000. As regras le
 
 
 ### - Redução ao Valor Recuperável (CPC 01);
-- [ ] status [dom:: 3] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q67 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Redução ao valor recuperável; a certa é "(B) R$9.000 e R$2.000."
+> **Lastro:** PDF p. 15 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q67]]
+
 **1. Definições** :: ?
 📌 **Unidade Geradora de Caixa (UGCX)** ⇒ É o <font color="#c0504d">Menor</font> **Grupo Identificável de Ativos que Gera Entradas de Caixa,** entradas essas que são em **grande parte independentes** das entradas de caixa de outros ativos ou outros grupos de ativos.
 
@@ -3249,7 +3260,12 @@ Como a empresa mantém substancialmente todos os riscos de inadimplência dos re
 > **Comentário:** A assertiva está errada. Os juros descontados na operação de desconto não constituem despesa imediata no momento da contratação. Pelo regime de competência, são debitados em conta retificadora do passivo ("Encargos Financeiros a Transcorrer") e apropriados como despesa financeira na DRE ao longo do prazo da operação *pro rata tempore*. Gabarito: Errado.
 
 ## - Debêntures
-- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q64 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Prêmio na emissão de debêntures; a certa é "(A) Despesa Financeira."
+> **Lastro:** PDF p. 15 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q64]]
 
 Debêntures são títulos de dívida de médio e longo prazo emitidos privativamente por **sociedades por ações (S/A abertas ou fechadas)** para captar recursos diretamente junto a investidores no mercado de capitais (Lei 6.404/76, arts. 52 a 74 c/c CPC 08 R1) (CPC 14 LDI SEFAZ-RS, p. 21-27, 39, 41-46, 65-66).
 
@@ -4691,7 +4707,12 @@ A transferência de ou para a categoria de Propriedade para Investimento só dev
 > - [[#- Ativo Não Circulante Mantido para Venda|CPC 31 - Ativo Não Circulante Mantido para Venda]]: classificação e cessação da depreciação quando a PPI ou Imobilizado for destinado à venda imediata altamente provável.
 
 ## - Ativo Não Circulante Mantido para Venda
-- [ ] status [dom:: 1] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q63 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Ativo mantido para venda: mensuração e ganho; a certa é "(D) R$134.000."
+> **Lastro:** PDF p. 15 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q63]]
 
 **CPC 31, visão geral** (Cap. TEC CPC 31, p. 1-2): o pronunciamento trata de dois temas, os **ativos não circulantes mantidos para venda (ANCMV)** e a apresentação das **operações descontinuadas**. Um ativo não circulante é classificado como mantido para venda quando a entidade espera recuperar seu valor contábil <mark style="background:#fff88f">principalmente por transação de venda, e não pelo uso contínuo</mark>. Não basta a intenção de vender: o ativo precisa estar pronto para venda imediata, a venda deve ser altamente provável e os demais requisitos devem ser atendidos.
 
@@ -7516,7 +7537,12 @@ A forma de recebimento (dinheiro ou redução de passivo) **não** influencia o 
 
 
 ## - Estoques (CPC 16)
-- [ ] status [dom:: 4] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 4] [peso:: 3] [prova:: 3]
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q69 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Custo do estoque e perda anormal; a certa é "(C) R$7.650."
+> **Lastro:** PDF p. 16 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q69]]
 
 **Conceito (CPC 16, item 6).** Os estoques são ativos:
 - (a) Mantidos para **venda no curso normal dos negócios** (mercadorias de revenda e produtos acabados);

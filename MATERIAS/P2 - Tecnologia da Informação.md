@@ -2,11 +2,16 @@
 disciplina: Tecnologia da Informação
 bloco: Fluência de Dados
 revisado:
-prova: II
-peso: 3
-pontos: 30
+prova: I
+peso: 2
+pontos: 10
 origem: BA 2019
 prioridade: importante
+pontos_rs: 30
+peso_rs: 3
+prioridade_rs: importante
+prova_rs: II
+foco: RFB 2023 (FGV) · desde 2026-12-05
 ---
 
 # Tecnologia da Informação

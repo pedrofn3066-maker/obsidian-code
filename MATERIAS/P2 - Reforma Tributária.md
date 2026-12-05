@@ -4,10 +4,15 @@ tags:
 disciplina: Reforma Tributária
 bloco: Direito Tributário
 revisado:
-peso: 3
+peso: 2
 prova: II
 aliases:
 prioridade: crítico
+pontos: 0
+peso_rs: 3
+prioridade_rs: crítico
+prova_rs: II
+foco: RFB 2023 (FGV) · desde 2026-12-05
 ---
 # Reforma Tributária
 [[ERRO REFORMA TRIBUTÁRIA]]

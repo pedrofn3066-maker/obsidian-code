@@ -3,10 +3,15 @@ disciplina: Direito Tributário
 bloco: Direito Tributário
 revisado:
 prova: II
-peso: 3
-pontos: 30
+peso: 2
+pontos: 10
 origem: BA 2019 (Prova I) · CE 2026 · SP 2026
 prioridade: crítico
+pontos_rs: 30
+peso_rs: 3
+prioridade_rs: crítico
+prova_rs: II
+foco: RFB 2023 (FGV) · desde 2026-12-05
 ---
 
 # Direito Tributário
@@ -872,6 +877,11 @@ Distinção de regime: <mark style="background:#fff88f">preço público/tarifa �
 > [!quote]- Texto literal: Súmula STF 583 (Resumo Imunidades Tributárias, p. 23)
 > Promitente-comprador de imóvel residencial transcrito em nome de autarquia é contribuinte do imposto predial territorial urbano.
 
+> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q25 (gab. E · oficial)
+> **Trecho usado:** "não alcança taxas nem contribuições previdenciárias"
+> **Como cobrou:** jurisprudência — Imunidade recíproca: não alcança taxas; estatal concorrencial; a certa é "(E) A taxa de coleta de lixo domiciliar poderia ser cobrada diretamente da União, proprietária do imóvel."
+> **Lastro:** PDF p. 8 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q25]]
+
 **Religiosa (art. 150, VI, "b"):** incondicionada; não alcança a contribuição sindical (RE 129.930); imóvel alugado a terceiros fica imune se a renda for aplicada nas finalidades (SV 52/Súm. 724); ⚠️ a <mark>maçonaria não é religião</mark> (RE 562.351); cemitérios são extensão do templo (RE 578.562); o <mark>ônus da prova é do Fisco</mark> (ARE 800.395). A **EC 116/2022** (art. 156, §1º-A) imunizou o IPTU do templo mesmo quando a entidade é apenas <mark>locatária</mark>. *(Resumo Imunidades Tributárias, p. 28–31)*
 
 > [!quote]- Texto literal: CF, art. 156, §1º-A (Resumo Imunidades Tributárias, p. 30)
@@ -951,6 +961,11 @@ O CTN previa anterioridade só para impostos sobre patrimônio e renda (art. 104
 
 > [!quote]- Texto literal: Súmula Vinculante 50 (Resumo Princípios Tributários, p. 36)
 > Norma legal que altera o prazo de recolhimento de obrigação tributária não se sujeita ao princípio da anterioridade.
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q26 (gab. A · oficial)
+> **Trecho usado:** "alterar o prazo de recolhimento não se sujeita à legalidade"
+> **Como cobrou:** jurisprudência — Prazo de pagamento por decreto (SV 50); a certa é "(A) Tal Decreto é ato normativo apto para realizar essa alteração de prazo."
+> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q26]]
 
 **MP que institui/majora imposto (art. 62, §2º):** só produz efeitos no exercício seguinte se convertida em lei até o último dia do exercício de sua edição. ⚠️ vale só para <mark>impostos</mark> (não taxas/contribuições), com exceção de II, IE, IPI, IOF e IEG. *(Resumo Princípios Tributários, p. 45–47, 51)*
 
@@ -1091,6 +1106,16 @@ O art. 150, §5º ("a lei determinará medidas para que os consumidores sejam es
 > Art. 11. Constituem requisitos essenciais da responsabilidade na gestão fiscal a instituição, previsão e efetiva arrecadação de todos os tributos da competência constitucional do ente da Federação.
 
 **Parafiscalidade × capacidade ativa:** a lei pode nomear outra PJ como <mark>sujeito ativo</mark> (arrecadar/fiscalizar) e destinar-lhe os recursos; a arrecadação bancária **não** é capacidade ativa (art. 7º, §3º). Sobre o **Sistema S**: o STJ admitia (REsp 1.555.158/AL; AgInt REsp 1.824.474/RJ), mas o <mark>AgInt AREsp 2.394.679/SP (1ª Seção, 22/4/2024) negou</mark> a delegação (Lei 11.457/2007; nulidade do auto do SENAI). *(Resumo Competência Tributária, p. 9–12)*
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q27 (gab. B · oficial)
+> **Trecho usado:** "a lei pode nomear outra PJ como sujeito ativo (arrecadar/fiscalizar)"
+> **Como cobrou:** conceito — Anuidades de conselhos: parafiscalidade; a certa é "(B) consubstancia o fenômeno da parafiscalidade, admitido no ordenamento jurídico nacional."
+> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q27]]
+
+> [!tip]- Lupa de prova: Anuidades de conselhos: parafiscalidade
+> **O padrão:** a FGV cobrou por conceito (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 0 prova(s) de outras bancas e tem 3 entrada(s) suas no caderno de erros.
+> **A armadilha:** **(A)** ignora o teto; **(C)**, **(D)** e **(E)** negam a delegação.
+> **Como resolver:** volte ao trecho da nota: "a lei pode nomear outra PJ como sujeito ativo (arrecadar/fiscalizar)".
 
 **Classificação:** <mark>privativa</mark> (impostos + empréstimo compulsório + contribuições especiais; regra da União — exceções: regime próprio dos servidores, art. 149, §1º; COSIP, art. 149-A); <mark>comum</mark> (taxas e contribuição de melhoria, art. 145); <mark>cumulativa</mark> (DF e Estados não divididos em Municípios — art. 147, p.u., e art. 18, II, CTN); <mark>residual</mark> (art. 154, I e art. 195, §4º — só União); <mark>extraordinária</mark> (IEG, art. 154, II). ⚠️ a banca troca as cinco. *(Resumo Competência Tributária, p. 15–18)*
 
@@ -1301,7 +1326,7 @@ O art. 150, §5º ("a lei determinará medidas para que os consumidores sejam es
 > - [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]]: o art. 97 e a legalidade.
 
 ### VIGÊNCIA DA LEGISLAÇÃO TRIBUTÁRIA(arts. 101 a 106 do CTN);
-- [x] status [dom:: 3] [peso:: 3] [prova:: 2] ✅ 2026-09-18
+- [x] status [dom:: 3] [peso:: 3] [prova:: 3] ✅ 2026-09-18
 tec resumo:
 (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/590).
 ![[Pasted image 20260821145018.png|832]]
@@ -1317,6 +1342,16 @@ tec resumo:
 
 > Art. 144. O lançamento reporta-se à data da ocorrência do fato gerador da obrigação e rege-se pela lei então vigente, ainda que posteriormente modificada ou revogada.
 > Art. 106. A lei aplica-se a ato ou fato pretérito: [...] II - tratando-se de ato não definitivamente julgado: a) quando deixe de defini-lo como infração.
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q32 (gab. D · oficial)
+> **Trecho usado:** "II - tratando-se de ato não definitivamente julgado: a) quando deixe de defini-lo como infração."
+> **Como cobrou:** literalidade — Ação judicial e renúncia à via administrativa; retroatividade benigna; a certa é "(D) O ingresso com ação judicial anulatória deverá conduzir à extinção do processo na via administrativa."
+> **Lastro:** PDF p. 10 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q32]]
+
+> [!tip]- Lupa de prova: Ação judicial e renúncia à via administrativa; retroatividade benigna
+> **O padrão:** a FGV cobrou por literalidade (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 2 prova(s) de outras bancas.
+> **A armadilha:** **(A)** faz as vias correrem juntas; **(B)** nega que IN crie obrigação acessória (o art. 113, § 2º, fala em legislação); **(C)** e **(E)** ignoram o art. 106, II, a: a nova IN retroage, porque o ato não está definitivamente julgado.
+> **Como resolver:** volte ao trecho da nota: "II - tratando-se de ato não definitivamente julgado: a) quando deixe de defini-lo como infração.".
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q12 (gab. B · preliminar)
 > **Trecho usado:** "II - tratando-se de ato não definitivamente julgado: a) quando deixe de defini-lo como infração."
@@ -2104,6 +2139,16 @@ O **art. 144** (lei aplicável ao lançamento) está transcrito na seção de Vi
 > § 5º No caso de dolo, fraude ou simulação, o prazo previsto no § 4º deste artigo é contado na forma do inciso I do caput do art. 173 desta Lei.
 > § 6º No caso de pagamento parcial do tributo sujeito a lançamento por homologação, <mark style="background:rgba(255,0,0,0.25)">o prazo decadencial é contado da ocorrência do fato gerador</mark>.
 
+> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q30 (gab. E · oficial)
+> **Trecho usado:** "No caso de pagamento parcial do tributo sujeito a lançamento por homologação, o prazo decadencial é contado da ocorrência do fato gerador."
+> **Como cobrou:** prazo/número — Decadência no lançamento por homologação com pagamento parcial; a certa é "(E) prazo decadencial de 5 anos, contados da data do fato gerador da obrigação tributária."
+> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q30]]
+
+> [!tip]- Lupa de prova: Decadência no lançamento por homologação com pagamento parcial
+> **O padrão:** a FGV cobrou por prazo/número (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 0 prova(s) de outras bancas e tem 2 entrada(s) suas no caderno de erros.
+> **A armadilha:** **(A)**, **(B)** e **(C)** chamam de prescrição; **(D)** aplica o art. 173, I, que é para quem nada pagou.
+> **Como resolver:** volte ao trecho da nota: "No caso de pagamento parcial do tributo sujeito a lançamento por homologação, o prazo decadencial é contado da ocorrência do fato gerador.".
+
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Suspensão do Crédito tributário]]: o art. 151 (exigibilidade suspensa).
 > - [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]]: o art. 173, I.
@@ -2153,6 +2198,16 @@ O **art. 144** (lei aplicável ao lançamento) está transcrito na seção de Vi
 
 > [!quote]- Texto literal: CTN, art. 155-A, caput (Resumo Suspensão, p. 14)
 > Art. 155-A. O parcelamento será concedido na forma e condição estabelecidas em lei específica.
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q29 (gab. A · oficial)
+> **Trecho usado:** "salvo disposição de lei, não exclui juros e multas"
+> **Como cobrou:** literalidade — Parcelamento (art. 155-A do CTN); a certa é "(A) Lei específica pode excluir a incidência de juros em caso de parcelamento do crédito tributário."
+> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q29]]
+
+> [!tip]- Lupa de prova: Parcelamento (art. 155-A do CTN)
+> **O padrão:** a FGV cobrou por literalidade (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 0 prova(s) de outras bancas e tem 1 entrada(s) suas no caderno de erros.
+> **A armadilha:** **(B)** nega a aplicação subsidiária da moratória; **(C)** troca a lei geral do ente pela lei federal; **(D)** e **(E)** tiram o parcelamento da suspensão.
+> **Como resolver:** volte ao trecho da nota: "salvo disposição de lei, não exclui juros e multas".
 
 **Manifestação de inconformidade (art. 151, III):** instrumento da Lei 9.430/96, art. 74, §9º (não homologação de compensação). ⚠️ **SV 21** e **Súm. STJ 373:** é inconstitucional/ilegítimo exigir <mark>depósito prévio</mark> para recurso administrativo. *(Resumo Suspensão, p. 16–17)*
 
@@ -2704,7 +2759,7 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 
 
 ### Garantias e Privilégios do Crédito Tributário (arts. 183 a 193 do CTN)
-- [ ] status [dom:: 3] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3] [prova:: 1]
 
 *(CTN comentado, Guruja, p. 79–82)*
 
@@ -2723,6 +2778,11 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 | 6º | **multas** (inclusive tributárias) |
 | 7º | subordinados |
 | 8º | juros vencidos após a decretação da falência |
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q33 (gab. C · oficial)
+> **Trecho usado:** "gravados por garantia real (até o limite do bem)"
+> **Como cobrou:** rol/lista fechada — Ordem de pagamento na falência; a certa é "(C) II – III – I – IV"
+> **Lastro:** PDF p. 10 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q33]]
 
 > [!warning]- Pendência de leitura
 > Na extração, o 2º lugar da tabela (p. 80) aparece dividido entre "legislação do trabalho (até 150 s.m.)" e "acidente do trabalho" — confira o quadro na página.
@@ -2821,7 +2881,13 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 > - [[P2 - Direito Tributário#Processo Administrativo Fiscal (arts. 208-A a 208-J do CTN)]]: o art. 208-G (precedente vinculante) e o 211-B.
 
 ### Fiscalização Tributária (arts. 194 a 200 do CTN)
-- [x] status [dom:: 3.5] [peso:: 3] [prova:: 2] ✅ 2026-10-13
+- [x] status [dom:: 3.5] [peso:: 3] [prova:: 3] ✅ 2026-10-13
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q28 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — Fiscalização: requisição de força pública (art. 200 do CTN); a certa é "(D) Os auditores-fiscais da SERFB poderiam requisitar o auxílio da guarda municipal do local em que está situado o imóvel."
+> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q28]]
+
 (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/603?indice=1&materia=602)
 
 _Art. 197. Mediante intimação escrita, são obrigados a prestar à autoridade administrativa todas as informações de que disponham com relação aos bens, negócios ou atividades de terceiros
@@ -7524,7 +7590,7 @@ Quanto aos recursos cabíveis:
 > A simples manifestação da exceção de pré-executividade não tem o poder de suspender o processo de execução. (STJ, REsp 450.852/RS, Rel. Ministro Carlos Alberto Menezes Direito, Data de Julgamento: 28/06/2005)
 
 ## 5. Medida Cautelar Fiscal
-- [ ] status [dom:: 3] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3] [prova:: 1]
 
 A **medida cautelar fiscal** está prevista na **Lei 8.397/92** como ação judicial a ser interposta pela Fazenda Pública para **tornar indisponíveis os bens do devedor para garantia do crédito tributário**, quando há **risco no sucesso da cobrança.**
 
@@ -7580,6 +7646,16 @@ Para a concessão da medida cautelar fiscal, são essenciais **dois requisitos**
 A decretação da medida cautelar fiscal produz a **indisponibilidade imediata** dos bens do requerido, até o limite da satisfação da obrigação (art. 4º).
 
 Quando proposta contra pessoa jurídica, a indisponibilidade recai **<mark style="background:rgba(255,0,0,0.25)">somente sobre os bens do ativo permanente</mark>**, podendo **estender-se** aos bens:
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q34 (gab. B · oficial)
+> **Trecho usado:** "somente sobre os bens do ativo permanente"
+> **Como cobrou:** literalidade — Medida cautelar fiscal (Lei 8.397/92); a certa é "(B) V, V e F."
+> **Lastro:** PDF p. 10 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q34]]
+
+> [!tip]- Lupa de prova: Medida cautelar fiscal (Lei 8.397/92)
+> **O padrão:** a FGV cobrou por literalidade (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 0 prova(s) de outras bancas e tem 1 entrada(s) suas no caderno de erros.
+> **A armadilha:** A indisponibilidade de PJ recai somente sobre o ativo permanente; a cautelar pode ser substituída por seguro garantia, ouvida a Fazenda; e o indeferimento **não** impede a execução (art. 15), salvo se o juiz reconhecer decadência ou prescrição.
+> **Como resolver:** volte ao trecho da nota: "somente sobre os bens do ativo permanente".
 
 - Do acionista **controlador**
     

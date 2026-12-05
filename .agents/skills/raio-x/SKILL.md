@@ -1,11 +1,11 @@
 ---
 name: raio-x
-description: Disseca as alternativas A–E depois de responder uma questão no padrão FCC, mostrando exatamente a palavra ou detalhe trocado (prazo, verbo, competência, exceção) + Cofre (arquivo → heading).
+description: Disseca as alternativas A–E depois de responder uma questão no padrão da banca-alvo (FGV), mostrando exatamente a palavra ou detalhe trocado (prazo, verbo, competência, exceção) + Cofre (arquivo → heading).
 metadata:
   copilot-enabled-agents: opencode,gemini,claude,codex
 ---
 
-# Raio-X (depois de responder — padrão FCC)
+# Raio-X (depois de responder — padrão da banca-alvo, FGV)
 
 Paths relativos à raiz do cofre (`nexus/`). Somente leitura. Use **depois** que o Pedro já tiver respondido a questão (ou quando ele colar questão + gabarito pedindo `/raio-x`). Se ele ainda não respondeu e não deu gabarito, pergunte qual letra marcou ou sugira `/dica` antes.
 

@@ -4,10 +4,15 @@ bloco: Auditoria
 revisado:
 prova: I
 peso: 2
-pontos: 15
+pontos: 8
 origem: BA 2019 (Prova II) · CE 2026 (Prova I)
 prioridade: importante
 tags:
+pontos_rs: 15
+peso_rs: 2
+prioridade_rs: importante
+prova_rs: I
+foco: RFB 2023 (FGV) · desde 2026-12-05
 ---
 
 # Auditoria
@@ -128,7 +133,13 @@ h) as orientações e as expectativas externadas pela administração aos audito
 i) o conhecimento da missão e objetivos estratégicos da entidade.
 
 ## - Planejamento de Auditoria Independente;
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q61 (gab. E · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — NBC TA 300: direcionamento, supervisão e revisão; a certa é "(E) varia conforme a capacidade e a competência dos membros individuais da equipe que realiza o trabalho."
+> **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q61]]
+
 #revisar/7dias [cad:: 7d] [prox:: 2026-08-28]
 >Vejam que a definição de **trabalho de auditoria inicial** envolve duas **possibilidades alternativas**:
 - OU as **Demonstrações** do ano anterior **não foram auditadas**;
@@ -167,6 +178,11 @@ i) o conhecimento da missão e objetivos estratégicos da entidade.
 # Bloco B:
 
 ## - Materialidade, Relevância e Risco em Auditoria Independente;
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q62 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — NBC TA 315: risco de distorção relevante; a certa é "(C) inclui tanto aqueles causados por erro como aqueles causados por fraude."
+> **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q62]]
 
 #### 1. MATERIALIDADE E RELEVÂNCIA DE AUDITORIA
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
@@ -330,9 +346,15 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 
 
 ## - Evidência em Auditoria;
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q70 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Confiabilidade da evidência (asseguração); a certa é "(B) A evidência que é gerada internamente é mais confiável quando os controles relacionados são efetivos."
+> **Lastro:** PDF p. 16 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q70]]
+
 ## Tipos de evidências 
-- [ ] status [dom:: 1] [peso:: 2] [prova:: 3]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 4]
 ![[Pasted image 20260817090428.png|751]]
 
 - Questão cobrou a literalidade da NBC TA 500 que trata da Evidência de auditoria:
@@ -361,6 +383,16 @@ Item 6. _O auditor deve definir e executar procedimentos de auditoria que sejam
 - Conferência de cálculos → <mark style="background:rgba(240, 200, 0, 0.2)">Recálculo</mark>
 - Averiguação (Inquérito) → <mark style="background:rgba(240, 200, 0, 0.2)">Indagação</mark>
 - Exame e contagem física + Inspeção de documentos → <mark style="background:rgba(240, 200, 0, 0.2)">Inspeção</mark> (conceito único: exame de registros/documentos em papel ou mídia eletrônica e exame físico de ativo tangível)
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q57 (gab. E · oficial)
+> **Trecho usado:** "Circularização (Confirmação) → Confirmação Externa"
+> **Como cobrou:** conceito — Existência de contas a receber: confirmação positiva; a certa é "(E) solicitar confirmação positiva para obter evidência de melhor qualidade."
+> **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q57]]
+
+> [!tip]- Lupa de prova: Existência de contas a receber: confirmação positiva
+> **O padrão:** a FGV cobrou por conceito (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 3 prova(s) de outras bancas e tem 1 entrada(s) suas no caderno de erros.
+> **A armadilha:** A confirmação positiva com o devedor dá evidência externa e direta da existência do saldo. As demais usam evidência interna ou procedimento analítico, mais fracos.
+> **Como resolver:** volte ao trecho da nota: "Circularização (Confirmação) → Confirmação Externa".
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q23 (gab. C · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q60 (gab. D · preliminar)
 > **Trecho usado:** "Circularização (Confirmação) → Confirmação Externa"
@@ -395,7 +427,13 @@ _Representação_:
 # Bloco C:
 
 ## - Amostragem em Auditoria;
-- [ ] status [dom:: 1] [peso:: 2] [prova:: 2]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 3]
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q55 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — NBC TA 530: fatores que aumentam a amostra; a certa é "(B) I e III, apenas."
+> **Lastro:** PDF p. 13 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q55]]
+
 Resumo tec:
 (https://www.tecconcursos.com.br/aulas/materias/29/assuntos/2737)  
 
@@ -805,6 +843,16 @@ Em regra, <mark style="background:rgba(240, 200, 0, 0.2)">todas as contas são t
 
 **Testes secundários** (dependem de todo o contexto; são o inverso dos principais): Ativo subavaliado · Passivo superavaliado · Despesa subavaliada · Receita superavaliada.
 
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q56 (gab. B · oficial)
+> **Trecho usado:** "Testes secundários (dependem de todo o contexto; são o inverso dos principais)"
+> **Como cobrou:** conceito — Testes principal e secundário: despesa; a certa é "(B) um teste principal de despesa para superavaliação e um teste secundário de ativo para subavaliação."
+> **Lastro:** PDF p. 13 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q56]]
+
+> [!tip]- Lupa de prova: Testes principal e secundário: despesa
+> **O padrão:** a FGV cobrou por conceito (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 2 prova(s) de outras bancas e tem 1 entrada(s) suas no caderno de erros.
+> **A armadilha:** Para despesa, o teste principal é de superavaliação; o secundário, de subavaliação do ativo que deixou de ser registrado. As demais invertem principal e secundário ou a direção.
+> **Como resolver:** volte ao trecho da nota: "Testes secundários (dependem de todo o contexto; são o inverso dos principais)".
+
 **Por que alguém distorce nessa direção:**
 - superavaliar Ativo e subavaliar Passivo **aumenta o PL**, o que ajuda a atrair investidores;
 - superavaliar Despesa e subavaliar Receita **reduz o lucro**, e com ele o tributo a pagar.
@@ -894,6 +942,11 @@ O PDF segue Crepaldi: cada conta recebe o teste cabível, e as do **Ativo** entr
 
 ### Testes de corte (cut-off)
 
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q60 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Estoque de produtos acabados: integridade do custo; a certa é "(A) I e IV."
+> **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q60]]
+
 O corte serve principalmente para verificar a observância do **princípio da competência**: <mark style="background:rgba(255,0,0,0.25)">receitas e despesas devem estar no período a que pertencem</mark> *(TEC, p. 12)*. Também se aplica a elementos patrimoniais, como **estoques de mercadorias** e **duplicatas a receber**. Para assegurar que não há valores de um exercício registrados no anterior ou no posterior, o teste pode incluir *(p. 13)*:
 
 1. determinar o momento em que os registros auxiliares e os documentos relacionados refletem o levantamento do inventário (mercadorias adquiridas no ano 2 não podem constar do inventário do ano 1);
@@ -910,7 +963,7 @@ O corte serve principalmente para verificar a observância do **princípio da co
 - 💣 **Ativos ocultos ou fictícios:**
   - **oculto:** não registrado, mas existe. Pode ser consequência do saldo credor de caixa: sem saldo, a empresa não consegue escriturar a compra de novas mercadorias;
   - **fictício:** registrado, mas não existe. Ex.: máquina mantida no Imobilizado para aproveitar créditos, mas o bem não existe ou já foi alienado.
-- 💣 **Passivos ocultos ou fictícios:**
+- 💣 **<mark class="prova" style="background:rgba(0,170,170,0.28)">Passivos ocultos ou fictícios</mark>:**
   - **oculto:** não registrado, mas existe. Ex.: dívidas não registradas ou registradas a menor;
   - **fictício:** <mark style="background:rgba(255,0,0,0.25)">registrado, mas não existe</mark>. Pode ser consequência do saldo credor de caixa: sem escriturar a entrada de dinheiro, a empresa não contabiliza o pagamento de fornecedores e empréstimos, cumpre as obrigações e as mantém nos registros.
 - **Suprimentos não comprovados.**
@@ -920,6 +973,16 @@ O corte serve principalmente para verificar a observância do **princípio da co
   - **não encobertos:** sem lançamento contábil na contrapartida;
   - **lapping:** em geral na cobrança de contas a receber; atribui-se o pagamento de um cliente a outro, e os recebimentos mais novos quitam as dívidas mais antigas;
   - **kiting:** aproveita o tempo de compensação dos cheques para encobrir faltas decorrentes de apropriação indébita.
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q58 (gab. C · oficial)
+> **Trecho usado:** "Passivos ocultos ou fictícios"
+> **Como cobrou:** conceito — Passivo fictício e omissão de receitas; a certa é "(C) comparar o saldo da conta fornecedores, existente na data do balanço, com as duplicatas representativas deste saldo."
+> **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q58]]
+
+> [!tip]- Lupa de prova: Passivo fictício e omissão de receitas
+> **O padrão:** a FGV cobrou por conceito (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 1 prova(s) de outras bancas e tem 4 entrada(s) suas no caderno de erros.
+> **A armadilha:** Comparar o saldo de fornecedores com as duplicatas em aberto revela as já pagas que continuam no passivo. As demais são procedimentos genéricos que não miram o artifício.
+> **Como resolver:** volte ao trecho da nota: "Passivos ocultos ou fictícios".
 
 **Casos do PDF para ativo fictício e passivo oculto** *(TEC, pp. 3–4)*:
 - **fictício** (registrado, mas sem existência): empresário paga compromissos pessoais com recursos da empresa e manda o contador registrar como "Despesas Diversas" de determinado cliente, `D – Despesas Diversas / C – Caixa`. O gasto não tem respaldo e foi lançado só para "fechar" a contabilidade (o lançamento do exemplo é uma despesa sem lastro, usada pelo PDF para ilustrar o registro de algo que não existe);
@@ -1005,6 +1068,11 @@ O PDF resume: um é contabilizado, mas não existe; o outro existe, mas não é 
 > - [[ERRO AUDITORIA]] — quadro de 27/09 (FCC SEFAZ SP) sobre efeitos de fraudes e erros em disponibilidades, o mesmo mecanismo de partidas dobradas.
 
 ### Auditoria do imobilizado
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q59 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Depreciação: teste preditivo; a certa é "(D) realizar testes preditivos da despesa de depreciação no período de referência."
+> **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q59]]
 
 **Objetivos:**
 - determinar sua existência física e a permanência em uso;

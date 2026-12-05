@@ -1,13 +1,14 @@
 # Regras para o Antigravity (Gemini) no Valt-Nexus
 
 Leia este arquivo inteiro antes de qualquer ação. Ele vale mais que qualquer suposição sua.
-O objetivo é evitar alucinação e edição errada no estudo para Auditor Fiscal (banca FCC).
+O objetivo é evitar alucinação e edição errada no estudo para Auditor-Fiscal da Receita Federal (banca FGV).
 
 ## 1. Contexto
 
 - Nexus é o sistema de estudo: skills (`/aula`, `/revisao`, `/slot`, `/caderno`, `/simulado`) e scripts Python em `PY/`.
 - Valt é o cofre de notas que serve de base (RAG) para questões, planos do dia e métricas.
-- Banca-alvo: FCC, cargo de auditor fiscal.
+- Banca-alvo: FGV, Auditor-Fiscal da Receita Federal (desde 05/12/2026; antes, FCC para o SEFAZ-RS). Painel em `RFB/RFB.md`.
+- Régua de estilo: `.agents/skills/_shared/banca-alvo.md` (FGV), que vence as seções 5 e 7 abaixo onde elas falam em FCC. Questão real da FCC continua valendo como conteúdo, reescrita em estilo FGV e rotulada `[FCC, reescrita em estilo FGV]`. Cotas detalhadas: `.agents/skills/_shared/busca-questoes.md`.
 - Idioma de tudo: português do Brasil.
 
 ## 2. Mapa do Valt (não invente outros caminhos)

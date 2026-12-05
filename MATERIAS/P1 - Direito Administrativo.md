@@ -2,11 +2,16 @@
 disciplina: Direito Administrativo
 bloco: Const./Adm./Civil/Penal
 revisado:
-prova: I
+prova: II
 peso: 2
-pontos: 30
+pontos: 8
 origem: BA 2019 · CE 2026 · SP 2026
 prioridade: importante
+pontos_rs: 30
+peso_rs: 2
+prioridade_rs: importante
+prova_rs: I
+foco: RFB 2023 (FGV) · desde 2026-12-05
 ---
 
 # Direito Administrativo
@@ -63,7 +68,7 @@ Duas matérias grandes disputando quinze questões — o retorno marginal cai r�
 # Bloco A:
 
 ## - Conceito de administração pública sob os aspectos orgânico, formal e material.
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
 - **Conceito de Administração Pública**: a expressão comporta dois sentidos fundamentais na doutrina clássica:
   - <mark style="background:rgba(240, 200, 0, 0.2)">Sentido formal, subjetivo ou orgânico</mark>: conjunto de órgãos, pessoas jurídicas e agentes públicos incumbidos da função administrativa. No Brasil, o critério adotado é o **formal** — somente é Administração Pública quem a lei e a Constituição definem expressamente como tal (pessoas jurídicas de direito público e privado da Administração Direta e Indireta). Concessionários e delegatários de serviços privados exercem atividade material administrativa, mas **não integram** a Administração Pública em sentido formal.
@@ -75,12 +80,17 @@ Duas matérias grandes disputando quinze questões — o retorno marginal cai r�
   - **Legalidade**: para a Administração, só é permitido fazer o que a lei expressamente autoriza ou determina (*legalidade estrita*), diferentemente do particular, que pode fazer tudo o que a lei não proíbe (CF, art. 5º, II).
   - **Impessoalidade**: finalidade pública obrigatória; vedação à perseguição ou favoritismo; vedação absoluta à promoção pessoal de agentes ou autoridades em publicidade estatal (CF, art. 37, § 1º).
   - **Moralidade**: probidade, boa-fé e lealdade administrativa. A imoralidade não se confunde necessariamente com improbidade: a improbidade administrativa requer violação dolosa qualificada dos deveres legais (Lei 8.429/92 alterada pela Lei 14.230/2021).
-  - **Publicidade**: transparência como regra; sigilo é exceção estrita, reservado apenas à segurança da sociedade/Estado ou intimidade/vida privada.
+  - **Publicidade**: <mark class="prova" style="background:rgba(0,170,170,0.28)">transparência como regra; sigilo é exceção estrita</mark>, reservado apenas à segurança da sociedade/Estado ou intimidade/vida privada.
   - **Eficiência** (EC 19/98): rendimento funcional, economicidade, presteza e qualidade na prestação dos serviços públicos; avaliação periódica de desempenho (CF, art. 41, § 1º, III).
 - **Princípios Implícitos Relevantes**:
   - **Autotutela**: poder-dever da Administração de rever seus próprios atos, revogando os inoportunos/inconvenientes e anulando os ilegais (Súmulas 346 e 473 do STF).
   - **Segurança Jurídica / Proteção à Confiança Legítima**: vedação à aplicação retroativa de nova interpretação jurídica da norma pela Administração Pública (Lei 9.784/99, art. 2º, parágrafo único, XIII; LINDB, art. 24).
   - **Proporcionalidade e Razoabilidade**: adequação dos meios aos fins, necessidade da medida adotada e proporcionalidade em sentido estrito (vedação ao excesso de poder).
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q3 (gab. C · oficial)
+> **Trecho usado:** "transparência como regra; sigilo é exceção estrita"
+> **Como cobrou:** jurisprudência — Publicidade e sigilo: informação sobre pessoal de autarquia; a certa é "(C) incorreta, pois se aplica o princípio da publicidade da Administração Pública, de maneira que, no regime de transparência brasileiro, vige o princípio da máxima divulgação sendo que a publicidade é regra, e o sigilo, …"
+> **Lastro:** PDF p. 2 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q3]]
 
 > [!tip]- Lupa: Critério Formal vs. Material no Brasil
 > - **A ideia em uma frase**: No Brasil adota-se o critério **formal** para definir Administração Pública: é Administração quem a Constituição diz que é (órgãos e entidades diretas e indiretas), mesmo que exerça atividade privada; e não é Administração o particular que presta serviço público.
@@ -2970,7 +2980,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > II - se a diferença entre a economia contratada e a efetivamente obtida for superior ao limite máximo estabelecido no contrato, o contratado sujeitar-se-á, ainda, a outras sanções cabíveis.
 
 ### Disposições setoriais (arts. 40 a 52)
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
 - **Art. 40, caput — planejamento de compras:** considera a expectativa de consumo anual e observa: (I) condições de aquisição e pagamento semelhantes às do setor privado; (II) <mark style="background:#fff88f">registro de preços</mark>, quando pertinente; (III) unidades e quantidades por consumo e utilização prováveis, com técnicas quantitativas adequadas, admitido o fornecimento contínuo; (IV) guarda e armazenamento que não deixem o material se deteriorar; (V) os princípios (a) da **padronização** (compatibilidade de especificações estéticas, técnicas ou de desempenho), (b) do **parcelamento**, quando for <span class="g-cond">tecnicamente viável e economicamente vantajoso</span>, e (c) da **responsabilidade fiscal** (despesa estimada comparada à prevista no orçamento). *(Lei 14.133/2021, PDF p.2)*
 - **Art. 40, §§ 1º a 4º:** § 1º: o termo de referência traz os elementos do art. 6º, XXIII, mais (I) especificação do produto, preferencialmente conforme catálogo eletrônico, (II) locais de entrega e regras de recebimento provisório e definitivo, (III) garantia, manutenção e assistência técnica. § 2º: no parcelamento, consideram-se a viabilidade de dividir em **lotes**, o aproveitamento do mercado local (economicidade, atendidos os parâmetros de qualidade) e o dever de ampliar a competição e evitar a concentração de mercado. § 3º: <mark style="background:#fff88f">o parcelamento não é adotado</mark> quando (I) a economia de escala, a redução de custos de gestão ou a maior vantagem recomendar comprar o item do mesmo fornecedor; (II) o objeto for sistema único e integrado, com risco ao conjunto; (III) a padronização ou a escolha de marca levar a fornecedor exclusivo. § 4º: fundamentada no ETP, a Administração pode exigir que a manutenção e a assistência técnica sejam prestadas com deslocamento de técnico ou em unidade a distância compatível. *(PDF p.2)*
@@ -2983,7 +2993,12 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 - **Art. 47 — serviços:** as licitações de serviços atendem aos princípios (I) da padronização e (II) do parcelamento, quando tecnicamente viável e economicamente vantajoso. § 1º: no parcelamento, consideram-se a responsabilidade técnica, o custo de vários contratos frente à redução de custos com a divisão em itens e o dever de ampliar a competição e evitar a concentração de mercado. § 2º: na manutenção e na assistência técnica, o edital define o local de realização, admitida a exigência de deslocamento de técnico ou de unidade do contratado a distância compatível. *(PDF p.2)*
 - **Art. 48 — terceirização:** podem ser executadas por terceiros as atividades **materiais acessórias, instrumentais ou complementares** aos assuntos de competência legal do órgão, e é vedado à Administração ou a seus agentes: (I) indicar pessoas nominadas para executar o objeto; (II) fixar salário inferior ao definido em lei ou ato normativo; (III) estabelecer vínculo de subordinação com funcionário da prestadora; (IV) definir pagamento por exclusivo reembolso dos salários; (V) demandar tarefas fora do escopo do objeto; (VI) prever exigências que sejam intervenção indevida na gestão interna do contratado. Parágrafo único: durante o contrato, <span class="g-cond">é vedado ao contratado contratar cônjuge, companheiro ou parente até o 3º grau</span> de dirigente do órgão ou de agente que atue na licitação, na fiscalização ou na gestão, e a proibição consta do edital. *(PDF p.2)*
 - **Arts. 49 e 50:** art. 49: com justificativa expressa, a Administração pode contratar mais de uma empresa para o mesmo serviço, sem perda de economia de escala, quando (I) o objeto puder ser executado de forma <mark style="background:#fff88f">concorrente e simultânea</mark> e (II) a múltipla execução for conveniente; mantém controle individualizado de cada contratado (parágrafo único). Art. 50: na **dedicação exclusiva de mão de obra**, o contratado comprova, quando solicitado e <span class="g-cond">sob pena de multa</span>, o cumprimento das obrigações trabalhistas e do FGTS dos empregados envolvidos, em especial: registro de ponto; recibos de pagamento (salários, adicionais, horas extras, repouso semanal, 13º); comprovante de depósito do FGTS; recibo de férias e adicional; quitação das obrigações dos dispensados até a extinção do contrato; vale-transporte e vale-alimentação, conforme norma coletiva. *(PDF p.2)*
-- **Arts. 51 e 52:** art. 51: a **locação de imóveis** é precedida de licitação e de avaliação prévia do bem, do estado de conservação, dos custos de adaptações e do prazo de amortização, <span class="g-cond">ressalvado o art. 74, V</span>. Art. 52 (licitações internacionais): o edital se ajusta à política monetária e ao comércio exterior e atende aos órgãos competentes. § 1º: se o estrangeiro puder cotar em moeda estrangeira, o brasileiro também poderá. § 2º: o pagamento ao brasileiro é em <mark style="background:#fff88f">moeda corrente nacional</mark>. § 3º: as garantias de pagamento ao brasileiro são equivalentes às do estrangeiro. § 4º: os gravames sobre os preços constam do edital, por estimativas ou médias dos tributos. § 5º: as propostas de todos seguem as mesmas regras. § 6º: o edital não pode criar barreiras de acesso ao estrangeiro, admitida a margem de preferência do art. 26. *(PDF p.2)*
+- **Arts. 51 e 52:** art. 51: a **locação de imóveis** é precedida de licitação e de avaliação prévia do bem, do estado de conservação, dos custos de adaptações e do prazo de amortização, <span class="g-cond">ressalvado o art. 74, V</span>. Art. 52 (licitações internacionais): o edital se ajusta à política monetária e ao comércio exterior e atende aos órgãos competentes. § 1º: se o estrangeiro puder cotar em moeda estrangeira, o brasileiro também poderá. § 2º: o pagamento ao brasileiro é em <mark style="background:#fff88f">moeda corrente nacional</mark>. § 3º: as garantias de pagamento ao brasileiro são equivalentes às do estrangeiro. <mark class="prova" style="background:rgba(0,170,170,0.28)">§ 4º: os gravames sobre os preços constam do edital, por estimativas ou médias dos tributos</mark>. § 5º: as propostas de todos seguem as mesmas regras. § 6º: o edital não pode criar barreiras de acesso ao estrangeiro, admitida a margem de preferência do art. 26. *(PDF p.2)*
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q5 (gab. A · oficial)
+> **Trecho usado:** "§ 4º: os gravames sobre os preços constam do edital, por estimativas ou médias dos tributos"
+> **Como cobrou:** literalidade — Licitação internacional (art. 52 da Lei 14.133/21); a certa é "(A) os gravames incidentes sobre os preços constarão do edital e serão definidos a partir de estimativas ou médias dos tributos."
+> **Lastro:** PDF p. 3 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q5]]
 
 > [!tip]- Lupa: parcelamento: quando adotar e quando não
 > **A ideia em uma frase:** parcelar é o princípio quando for tecnicamente viável e economicamente vantajoso, e a lei lista três casos em que não se parcela.
@@ -4129,7 +4144,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > II - caso a seguradora não assuma a execução do contrato, pagará a integralidade da importância segurada indicada na apólice.
 
 ### Alocação de riscos e prerrogativas (arts. 103 e 104)
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
 
 - **Art. 103 — matriz de alocação de riscos:** o contrato <span class="g-cond">pode</span> identificar os riscos previstos e presumíveis e prever matriz que os aloque entre contratante e contratado (assumidos pelo setor público, pelo privado ou compartilhados). § 1º: a alocação considera a natureza do risco, o beneficiário das prestações e a capacidade de cada setor para melhor gerenciá-lo. § 2º: os riscos com cobertura de seguradoras são <mark style="background:#fff88f">preferencialmente transferidos ao contratado</mark>. § 3º: a alocação é quantificada para projetar os custos no valor estimado. § 4º: a matriz define o <mark style="background:#fff88f">equilíbrio econômico-financeiro inicial</mark> diante de eventos supervenientes e é observada na solução de pleitos. § 5º: atendidas as condições do contrato e da matriz, o equilíbrio é mantido e as partes renunciam aos pedidos de restabelecimento ligados aos riscos assumidos, <span class="g-cond">exceto</span> (I) alterações unilaterais da Administração (art. 124, I) e (II) aumento ou redução, por lei superveniente, dos tributos diretamente pagos pelo contratado em razão do contrato. § 6º: podem ser usados métodos e padrões de entidades públicas e privadas, e os ministérios e secretarias supervisores podem definir parâmetros. *(PDF p.3)*
 - **Art. 104 — prerrogativas da Administração:** (I) <mark style="background:#fff88f">modificar unilateralmente</mark> o contrato, para adequá-lo ao interesse público, respeitados os direitos do contratado; (II) <mark style="background:#fff88f">extingui-lo unilateralmente</mark>, nos casos da lei; (III) fiscalizar a execução; (IV) aplicar sanções motivadas pela inexecução total ou parcial; (V) ocupar provisoriamente bens móveis e imóveis e utilizar pessoal e serviços vinculados ao objeto, em (a) risco à prestação de serviços essenciais e (b) necessidade de acautelar apuração administrativa de faltas contratuais, inclusive após a extinção. § 1º: <span class="g-cond">as cláusulas econômico-financeiras e monetárias não podem ser alteradas sem prévia concordância do contratado</span>. § 2º: na modificação unilateral do inciso I, as cláusulas econômico-financeiras são revistas para manter o equilíbrio. *(PDF p.3)*
@@ -4140,6 +4155,16 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > **Passo a passo:** (1) o art. 103 diz que o contrato **pode** prever a matriz (a obrigatoriedade vem do art. 22, § 3º: grande vulto, contratação integrada e semi-integrada); (2) a alocação considera a natureza do risco, o beneficiário e a capacidade de gerenciá-lo (§ 1º); (3) o risco segurado vai preferencialmente ao contratado (§ 2º); (4) a alocação é quantificada no valor estimado (§ 3º); (5) a matriz é o equilíbrio inicial (§ 4º); (6) cumpridas as condições, as partes renunciam a pedidos de restabelecimento sobre os riscos assumidos, **exceto** alteração unilateral da Administração (art. 124, I) e tributos diretos alterados por lei superveniente (§ 5º).
 >
 > **O erro clássico:** dizer que a renúncia alcança a alteração unilateral, esquecer a exceção dos tributos, transferir ao contratado todo risco por "preferência" (a preferência é só para os que têm cobertura de seguradora) ou tratar a matriz como sempre obrigatória (o caput diz "poderá").
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q8 (gab. D · oficial)
+> **Trecho usado:** "a matriz diz quem suporta cada risco e fecha a porta aos pedidos de reequilíbrio sobre os riscos assumidos, com duas exceções"
+> **Como cobrou:** literalidade — Matriz de alocação de riscos (art. 103 da Lei 14.133/21); a certa é "(D) renunciando as partes aos pedidos de restabelecimento do equilíbrio relacionados aos riscos assumidos, exceto no que se refere às alterações unilaterais determinadas pela Administração, nas hipóteses indicadas na lei,…"
+> **Lastro:** PDF p. 4 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q8]]
+
+> [!tip]- Lupa de prova: Matriz de alocação de riscos (art. 103 da Lei 14.133/21)
+> **O padrão:** a FGV cobrou por literalidade (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 1 prova(s) de outras bancas.
+> **A armadilha:** **(A)** o § 2º diz que os riscos seguráveis são **preferencialmente** transferidos ao contratado; **(B)** inventa a manifestação prévia da Receita; **(C)** exclui o beneficiário e a capacidade de gerenciar, que o § 1º manda considerar.
+> **Como resolver:** volte ao trecho da nota: "a matriz diz quem suporta cada risco e fecha a porta aos pedidos de reequilíbrio sobre os riscos assumidos, com duas exceções".
 
 > [!tip]- Lupa: prerrogativas e seus limites (art. 104)
 > **A ideia em uma frase:** a Administração pode modificar, extinguir, fiscalizar, sancionar e ocupar, mas as cláusulas econômico-financeiras pertencem também ao contratado.
@@ -5522,7 +5547,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - [[ERRO DIREITO ADMINISTRATIVO#09/11]]: a ilusão de saber da Q12.
 
 ### Regime disciplinar (arts. 116 a 142 e 172)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Independência das Instâncias e Incomunicabilidade (Lei nº 8.112/1990, art. 126)**:
   - As sanções civis, penais e administrativas cumulam-se e são independentes entre si;
@@ -5587,6 +5612,16 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > § 4o Interrompido o curso da prescrição, o prazo começará a correr a partir do dia em que cessar a interrupção.
 >
 > Art. 172. O servidor que responder a processo disciplinar só poderá ser exonerado a pedido, ou aposentado voluntariamente, após a conclusão do processo e o cumprimento da penalidade, acaso aplicada.
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q1 (gab. C · oficial)
+> **Trecho usado:** "quem responde a processo disciplinar só pode ser exonerado a pedido, ou aposentado voluntariamente, após a conclusão do processo"
+> **Como cobrou:** jurisprudência — PAD e aposentadoria voluntária (art. 172 da Lei 8.112/90); a certa é "(C) não assiste razão a ambos os servidores: a João, pois a Lei nº 8.112/90 indica que só pode ser aposentado após a conclusão do processo e o cumprimento da penalidade acaso aplicada; a Maria, pois é possível que a lacun…"
+> **Lastro:** PDF p. 2 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q1]]
+
+> [!tip]- Lupa de prova: PAD e aposentadoria voluntária (art. 172 da Lei 8.112/90)
+> **O padrão:** a FGV cobrou por jurisprudência (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 0 prova(s) de outras bancas e tem 2 entrada(s) suas no caderno de erros.
+> **A armadilha:** **(A)** e **(B)** restringem a vedação à pena de demissão; **(D)** condiciona ao arquivamento sem sanção; **(E)** dispensa o cumprimento da pena.
+> **Como resolver:** volte ao trecho da nota: "quem responde a processo disciplinar só pode ser exonerado a pedido, ou aposentado voluntariamente, após a conclusão do processo".
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#Independência das instâncias e declaração de bens]]: Súmula 651 do STJ, demissão por improbidade em PAD sem condenação judicial.
@@ -5875,13 +5910,13 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - [[P1 - Direito Constitucional#Perda e Suspensão dos Direitos Políticos]]: a improbidade (art. 37, § 4º) como causa de suspensão dos direitos políticos.
 
 ### Independência das instâncias e declaração de bens
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
 - **Regra:** as instâncias penal, civil e administrativa são independentes (art. 12, caput), com exceções na própria LIA (Estratégia, Improbidade, p. 80).
 - **PJ (art. 12, § 7º):** LIA e Lei Anticorrupção observam o non bis in idem; se o ato é punível pelas duas, aplica-se a Lei Anticorrupção à PJ (Estratégia, Improbidade, p. 80). Uma só ação fundada nas duas leis não viola o non bis in idem: a vedação é na condenação (Estratégia, Improbidade, p. 117).
 - **Art. 21, § 3º:** as sentenças <span class="g-cond">civis e penais</span> produzem efeitos na ação de improbidade quando concluírem pela inexistência da conduta ou pela negativa da autoria; a reforma somou as civis (Estratégia, Improbidade, p. 80).
 - **Art. 21, § 4º, com o STF (ADI 7236):** a absolvição criminal só trava a ação de improbidade se ⚠️ <mark style="background:#fff88f">transitada em julgado</mark> (não basta a decisão colegiada do texto) e fundada no art. 65 do CPP (estado de necessidade, legítima defesa, estrito cumprimento de dever legal, exercício regular de direito) ou no art. 386, I (inexistência do fato) ou IV (réu não concorreu). Vale também para a rejeição da denúncia e a preclusão do arquivamento, ressalvado o art. 18 do CPP (novas provas) (Estratégia, Improbidade, p. 80–81).
-- **Compensação:** o ressarcimento já feito em outra instância pelos mesmos fatos é deduzido (art. 12, § 6º), e as sanções de outras esferas são compensadas com as da LIA (art. 21, § 5º) (Estratégia, Improbidade, p. 82).
+- **Compensação:** o ressarcimento já feito em outra instância pelos mesmos fatos é deduzido (art. 12, § 6º), e <mark class="prova" style="background:rgba(0,170,170,0.28)">as sanções de outras esferas são compensadas com as da LIA (art. 21, § 5º)</mark> (Estratégia, Improbidade, p. 82).
 - **Perda da função × demissão:** a perda é sanção judicial e só vale com o trânsito em julgado; a demissão é pena administrativa aplicada em PAD (Lei 8.112, art. 132, IV) e produz efeitos mesmo pendente recurso. Súmula 651 do STJ: a autoridade administrativa demite por improbidade <mark style="background:#fff88f">independentemente de prévia condenação judicial</mark> (Estratégia, Improbidade, p. 82–83).
 - **Caixa dois (Tema 1260, 9/2/2026):** cabe dupla responsabilização (crime eleitoral do art. 350 do Código Eleitoral e LIA); a inexistência do fato ou a negativa de autoria reconhecidas na esfera eleitoral repercutem; a ação de improbidade é da Justiça Comum (Estratégia, Improbidade, p. 115).
 - **Partidos políticos (art. 23-C):** o STF deu interpretação conforme: a Lei 9.096/1995 não afasta a LIA dos recursos públicos dos partidos (Estratégia, Improbidade, p. 83).
@@ -5892,6 +5927,11 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > § 4º A absolvição criminal em ação que discuta os mesmos fatos, confirmada por decisão colegiada, impede o trâmite da ação da qual trata esta Lei, havendo comunicação com todos os fundamentos de absolvição previstos no art. 386 do Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal).
 > Súmula 651 – Compete à autoridade administrativa aplicar a servidor público a pena de demissão em razão da prática de improbidade administrativa, independentemente de prévia condenação, por autoridade judiciária, à perda da função pública.
 > (I) É possível a dupla responsabilização por crime eleitoral caixa dois (art. 350 do Código Eleitoral) e ato de improbidade administrativa (Lei 8.429/1992), pois a independência de instâncias exige tratamentos sancionatórios diferenciados entre os atos ilícitos em geral (civis, penais e político-administrativos) e os atos de improbidade administrativa; (II) Reconhecida, na instância eleitoral, a inexistência do fato ou negativa de autoria do réu, a decisão repercute na seara administrativa; (III) Compete à Justiça Comum processar e julgar ação de improbidade administrativa por ato que também configure crime eleitoral. ARE 1428742, Tema 1260 (j. 9/2/2026)
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q2 (gab. B · oficial)
+> **Trecho usado:** "as sanções de outras esferas são compensadas com as da LIA (art. 21, § 5º)"
+> **Como cobrou:** literalidade — Improbidade: sanções de outras esferas (art. 21, § 5º, LIA); a certa é "(B) as sanções eventualmente aplicadas em outras esferas deverão ser compensadas com as sanções aplicadas nos termos da LIA."
+> **Lastro:** PDF p. 2 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q2]]
 
 > [!tip]- Lupa: quando outra esfera trava a ação de improbidade
 > **A ideia em uma frase:** a LIA corre ao lado das outras esferas; só a decisão que nega o fato, a autoria ou a ilicitude, e já transitada, impede a ação.

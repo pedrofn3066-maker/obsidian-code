@@ -4,9 +4,14 @@ bloco: Mat. Fin./Estat./RLM
 revisado:
 prova: I
 peso: 2
-pontos: 14
+pontos: 8
 origem: BA 2019 · CE 2026 (com Mat. Financeira e RL)
 prioridade: importante
+pontos_rs: 14
+peso_rs: 2
+prioridade_rs: importante
+prova_rs: I
+foco: RFB 2023 (FGV) · desde 2026-12-05
 ---
 
 # RACLOG
@@ -592,7 +597,17 @@ Ex. (quantificador + disjunção exclusiva): "Todas as empresas têm filiais no 
 > **Passo a passo:** ① desenhe as premissas; ② teste se a conclusão é obrigatória em todo desenho; ③ procure um desenho alternativo que mantenha as premissas e quebre a conclusão — achou, o argumento cai.
 > **O erro clássico:** inverter "Todo A é B" em "Todo B é A" (o círculo grande não cabe no pequeno), e negar "todo" por "nenhum".
 ### Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)
-- [ ] status [dom:: 3] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 3] [peso:: 2] [prova:: 2]
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q23 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Anagramas com vogais e consoantes juntas; a certa é "(C) 7200."
+> **Lastro:** PDF p. 7 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q23]]
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q20 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Combinação: Mega-Sena com 3 bolas já sorteadas; a certa é "(A) 29.260."
+> **Lastro:** PDF p. 7 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q20]]
 
 Primeiro passo em toda questão: perguntar **a ordem importa?** (trocar a ordem gera outro resultado?) e **pode repetir?**. Os dois erros do caderno de 01/10 foram decidir isso errado.
 
@@ -650,7 +665,12 @@ Probabilidade com contagem: P = casos favoráveis / casos possíveis, e os dois 
 > **Lastro:** Estratégia Concursos LDI Estatística, Aula 7 (Análise Combinatória), p. 16–22, 58–60 e 93–101.
 
 ### - Porcentagem;
-- [ ] status [dom:: 3] [peso:: 2]
+- [ ] status [dom:: 3] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q24 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Percentual de votos válidos; a certa é "(A) 50,0%."
+> **Lastro:** PDF p. 7 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q24]]
 
 **Conceito e cálculo** (Estratégia LDI — Raciocínio Matemático, p. 277–293)
 
@@ -717,7 +737,13 @@ Probabilidade com contagem: P = casos favoráveis / casos possíveis, e os dois 
 ### - Equações e Sistemas Lineares;
 - [ ] status [dom:: 3] [peso:: 2]
 ### - Geometria Plana e Espacial;
-- [ ] status [dom:: 3] [peso:: 2]
+- [ ] status [dom:: 3] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q26 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Área de triângulos com mesma altura; a certa é "(C) 18."
+> **Lastro:** PDF p. 8 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q26]]
+
 ### - Matrizes;
 - [ ] status [dom:: 3] [peso:: 2]
 ### - Plano Cartesiano.

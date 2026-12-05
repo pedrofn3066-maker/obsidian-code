@@ -4,9 +4,14 @@ bloco: Adm. e Governança
 revisado:
 prova: I
 peso: 2
-pontos: 0
+pontos: 8
 origem: CE 2026
-prioridade: complementar
+prioridade: importante
+pontos_rs: 0
+peso_rs: 2
+prioridade_rs: complementar
+prova_rs: I
+foco: RFB 2023 (FGV) · desde 2026-12-05
 ---
 
 # Administração Geral
@@ -69,7 +74,13 @@ resumo de administrador
 ![[Pasted image 20260821095739.png|571]]
 ![[Pasted image 20260821095453.png|383]]
 ### - Processo organizacional e função administrativa
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q40 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Funções administrativas (PODC); a certa é "(A) 2 – 3 – 4 – 1."
+> **Lastro:** PDF p. 10 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q40]]
+
 - #tec/resumo 
 (https://www.tecconcursos.com.br/aulas/materias/14/assuntos/3032).
 

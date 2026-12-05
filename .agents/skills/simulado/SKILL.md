@@ -1,16 +1,16 @@
 ---
 name: simulado
-description: 'Simulado FCC no chat com questões reais do cofre (provas FCC resolvidas e cadernos do TEC), curtas, médias e grandes, na proporção do edital, em partes de 10 corrigidas uma a uma: treino de conteúdo, não de resistência. Digite /simulado.'
+description: 'Simulado no chat com questões reais do cofre (provas fiscais resolvidas da FGV e da FCC e cadernos do TEC), reescritas em estilo FGV, curtas, médias e grandes, na proporção do edital, em partes de 10 corrigidas uma a uma: treino de conteúdo, não de resistência. Digite /simulado.'
 disable-model-invocation: true
 ---
 
-# Simulado (uma prova FCC emulada, com foco no conteúdo)
+# Simulado (uma prova emulada no estilo da banca-alvo, FGV, com foco no conteúdo)
 
-Paths relativos à raiz do cofre (`nexus/`). **Palavra-guia: prova.** O simulado imita o **caderno de prova** da FCC: questões reais do banco, matérias na proporção do edital (formato CE 2026), tamanhos misturados (curta, média e grande), aplicado em **partes de 10** com correção ao fim de cada parte. O que ele treina é **conteúdo**: não há cronômetro, pausa proibida nem maratona de horas. O Pedro responde no tempo dele e a correção ensina.
+Paths relativos à raiz do cofre (`nexus/`). **Palavra-guia: prova.** O simulado imita o **caderno de prova** da banca-alvo (FGV, `_shared/banca-alvo.md`): questões reais do banco, matérias na proporção do edital (até o edital da RFB sair, o script ainda reparte pelo formato CE 2026 da FCC; confira o recorte), tamanhos misturados (curta, média e grande), aplicado em **partes de 10** com correção ao fim de cada parte. O que ele treina é **conteúdo**: não há cronômetro, pausa proibida nem maratona de horas. O Pedro responde no tempo dele e a correção ensina.
 
 Vizinhos: a `/slot` cumpre o Plano do dia em baterias; a `/caderno` cobre um bloco de uma matéria; a `/revisao` puxa as filas; a `/aula` ensina o ponto fraco, e é para lá que vai o que o simulado mostrar que ele não entende.
 
-Reaproveita em vez de repetir. Antes de montar a primeira prova, e só uma vez na sessão: `grep -n '^## Passo' .agents/skills/aula/SKILL.md` e leia só os Passos 4 e 5 (estilo FCC, regra do endereço, gabarito embaralhado, confiança, correção) e o `.agents/skills/aula/registro.md`. **Registro** é **um comando por parte**, `PY/aula-registrar.py`, com `Lote` = `SM1`, `SM2`… pelo dia todo (uma parte, um lote) e `origem` = `/simulado`.
+Reaproveita em vez de repetir. Antes de montar a primeira prova, e só uma vez na sessão: `grep -n '^## Passo' .agents/skills/aula/SKILL.md` e leia só os Passos 4 e 5 (estilo da banca-alvo, regra do endereço, gabarito embaralhado, confiança, correção) e o `.agents/skills/aula/registro.md`. **Registro** é **um comando por parte**, `PY/aula-registrar.py`, com `Lote` = `SM1`, `SM2`… pelo dia todo (uma parte, um lote) e `origem` = `/simulado`.
 
 ## Passo 0 — formato da prova
 
@@ -22,7 +22,7 @@ Pergunte numa linha, com opção clicável:
 
 ## Passo 1 — sortear a prova
 
-Rode `python3 PY/simulado-banco.py --sortear <N>` (mais `--especifico` ou `--materias "<parte do nome>,…"` no recorte). Ele lê as provas FCC de `Questoes/Provas/` e os cadernos do TEC de `Questoes/Cadernos/`, tira o que já foi usado em algum log (`questao` no registro), reparte as vagas na proporção do **formato CE 2026** (Legislação Tributária, Direito Tributário e Cont. Avançada com 20 de 160 cada; o `FORMATO` do script, tirado de `SEFAZ RS/SEFAZ RS.md`, que muda quando o edital do RS sair) e mistura os tamanhos (30% curtas, 45% médias, 25% grandes). Matéria com banco menor que a cota fica abaixo dela. Cada linha traz chave, fonte, tamanho, gabarito, `[[Nota#Heading]]` e o endereço `arquivo:linha`. O sorteio é **ponderado pela prioridade** de `_shared/busca-questoes.md` (seção 4: ano, incidência FCC, ponto errado); `--sem-pesos` volta ao sorteio uniforme. Siga o protocolo (ordem de fontes, filtros, anti-repetição, checklist FCC); só gabarito oficial ou confiável. Índice: `python3 PY/banco-questoes.py --buscar --fiscal`. Se não gostar do sorteio, rode outro com `--semente 1`, `2`…
+Rode `python3 PY/simulado-banco.py --sortear <N>` (mais `--especifico` ou `--materias "<parte do nome>,…"` no recorte). Ele lê as provas da banca-alvo e da FCC de `Questoes/Provas/` (`PY/banca_alvo.py`) e os cadernos do TEC de `Questoes/Cadernos/`, tira o que já foi usado em algum log (`questao` no registro), reparte as vagas na proporção do **formato CE 2026** (Legislação Tributária, Direito Tributário e Cont. Avançada com 20 de 160 cada; o `FORMATO` do script, tirado de `SEFAZ RS/SEFAZ RS.md`, que muda quando o edital do RS sair) e mistura os tamanhos (30% curtas, 45% médias, 25% grandes). Matéria com banco menor que a cota fica abaixo dela. Cada linha traz chave, fonte, tamanho, gabarito, `[[Nota#Heading]]` e o endereço `arquivo:linha`. O sorteio é **ponderado pela prioridade** de `_shared/busca-questoes.md` (seção 4: ano, incidência FCC, ponto errado); `--sem-pesos` volta ao sorteio uniforme. Siga o protocolo (ordem de fontes, filtros, anti-repetição, checklist FCC); só gabarito oficial ou confiável. Índice: `python3 PY/banco-questoes.py --buscar --fiscal`. Se não gostar do sorteio, rode outro com `--semente 1`, `2`…
 
 Para cada questão sorteada:
 1. leia a questão no endereço (o bloco `### Q<n>` inteiro);
@@ -33,7 +33,7 @@ Para cada questão sorteada:
 
 ## Passo 2 — aplicar a prova
 
-**Questão real, redação nova.** Cada questão mantém o que a FCC cobrou (o ponto, o comando, os distratores reais e o **tamanho**), mas é reescrita: troque nomes, valores, datas e a ordem das alternativas, sem mudar a resposta pela lei. Nunca cole o texto do TEC ou da prova.
+**Questão real, redação nova.** Cada questão mantém o que a banca cobrou (o ponto, os distratores reais e o **tamanho**), mas é reescrita no estilo FGV (questão FCC: o comando também vira FGV): troque nomes, valores, datas e a ordem das alternativas, sem mudar a resposta pela lei. Nunca cole o texto do TEC ou da prova.
 - **curta:** enunciado de 1 a 3 linhas, alternativas de uma linha;
 - **média:** enunciado de até ~6 linhas, alternativas completas, às vezes I, II e III;
 - **grande:** o caso inteiro (situação, valores, cálculo em cadeia, tabela pequena) e alternativas completas. Não encurte para virar média: o caso grande é o treino de interpretar.
@@ -72,5 +72,5 @@ Depois da última parte, ficha curta com a linha **Ficha da bateria** (seção 9
 
 - Só registra: nunca edita `MATERIAS/` além do grifo vermelho de erro, nem `Agenda.md`, nem as provas resolvidas e os cadernos.
 - Sem questão sem lastro. Nunca invente artigo, número, prazo ou exceção.
-- Só FCC, só RS: legislação de outro estado e prova IBAM ficam fora (o script já filtra).
+- Banca-alvo FGV, com FCC como conteúdo; foco RFB: legislação estadual e prova IBAM ficam fora (o script já filtra).
 - Português do Brasil, direto. Nunca commita nem apaga arquivo.

@@ -886,6 +886,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Administrativo#- Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112/1990).]] · heading ainda vazio: não está na nota, sem grifo · ponte: [[P1 - Direito Constitucional#Dos Servidores Públicos (arts. 39 a 41 da CF/1988)]] (art. 38, IV, mesma exceção)
 > > > **Fonte:** Lei 8.112/1990, arts. 94, § 2º, e 102, VIII, c (planalto.gov.br/ccivil_03/leis/l8112cons.htm)
+> >
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Específicos) Q11 (gab. E, oficial), servidor efetivo eleito para cargo municipal (art. 38 da CF) · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q11]]
 >
 > > [!question]- 09/11 13:57 · Direito Administrativo · Caderno C04 DADM, Q15 (FCC TRT-15 2025, questão leve da /caderno) — Lei 8.112: exoneração só após o PAD; prescrição disciplinar conta do conhecimento do fato
 > > Pela Lei 8.112, é correto:
@@ -916,6 +918,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Administrativo#Regime disciplinar (arts. 116 a 142 e 172)]] (`MATERIAS/P1 - Direito Administrativo.md:5028`) · grifei em vermelho "da data em que o fato se tornou conhecido" (`:5028` e `:5063`) · ponte: [[P1 - Direito Administrativo#Prescrição e ressarcimento (art. 23)]]
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:5028` e `:5063` (Lei 8.112/1990, arts. 142, § 1º, e 172)
+> >
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Específicos) Q1 (gab. C, oficial), pAD e aposentadoria voluntária (art. 172 da Lei 8.112/90) · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q1]]
 >
 > > [!question]- 09/11 15:11 · Direito Administrativo · Caderno C04 DADM, volta da Q15 (questão leve da /caderno) — termo inicial da prescrição: 8.112 do conhecimento, improbidade do fato (2ª vez no dia, invertido)
 > > Sobre o termo inicial da prescrição, é correto:
@@ -946,6 +950,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Administrativo#Regime disciplinar (arts. 116 a 142 e 172)]] (`:5028`) · [[P1 - Direito Administrativo#Prescrição e ressarcimento (art. 23)]] · grifos vermelhos já existentes nos dois (P5/CD2 e CD6), não dupliquei
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md` (Lei 8.112, art. 142, § 1º; Lei 8.429, art. 23)
+> >
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Específicos) Q1 (gab. C, oficial), pAD e aposentadoria voluntária (art. 172 da Lei 8.112/90) · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q1]]
 
 ### 06/11
 
@@ -1077,7 +1083,7 @@ tags:
 > > >
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:343` · `MATERIAS/P1 - Direito Constitucional.md:2402-2403` · CF (pdf-md, linhas 2031 a 2033). O lastro é o dispositivo, não o item.
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (Controle da administração pública no direito brasileiro), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q29 (gab. A, preliminar), controle jurisdicional: o que não cabe · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q29]].
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (Controle da administração pública no direito brasileiro), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q29 (gab. A, preliminar), controle jurisdicional: o que não cabe · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q29]]. · Também 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Específicos) Q10 (gab. B, oficial), controle externo estadual: limites da Assembleia sobre o Executivo · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q10]]
 
 ### 24/10
 
@@ -1247,7 +1253,7 @@ tags:
 > > > [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]] — **já estava**: a nota traz que o Tribunal de Contas não susta contrato diretamente (linha 351), com os 90 dias. Falta só o "não anula" explícito.
 > > > **Fonte:** comentário do TEC (Meirelles, p. 798; Mazza, p. 901; CF art. 71) · cofre `MATERIAS/P1 - Direito Administrativo.md:341-353`
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (Controle da administração pública no direito brasileiro), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q29 (gab. A, preliminar), controle jurisdicional: o que não cabe · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q29]].
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (Controle da administração pública no direito brasileiro), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q29 (gab. A, preliminar), controle jurisdicional: o que não cabe · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q29]].
 >
 > > [!question]- 24/10 (mesma captura, sem hora registrada) · Direito Administrativo · FCC (Técnico Judiciário, TRF 4ª Região, 2025, #3544438) — Decisão coordenada: ouvintes (Lei 9.784, art. 49-B)
 > > Sao legitimadas como interessadas no processo administrativo, dentre outros, as organizações e associações representativas, no tocante a direitos e interesses coletivos. Nos termos da Lei nº 9.784/1999, tais entidades interessadas poderão habilitar-se a participar da decisão coordenada, na qualidade de ouvintes. A participação na reunião, que
@@ -1388,7 +1394,7 @@ tags:
 >
 > > [!question]- 24/10 19:25 · Direito Administrativo · Treino de controle externo, TCU (estilo FCC, item ilustrativo, sem lastro de prova) — contrato ilegal: quem susta é o Congresso
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (Controle da administração pública no direito brasileiro), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q29 (gab. A, preliminar), controle jurisdicional: o que não cabe · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q29]].
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (Controle da administração pública no direito brasileiro), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q29 (gab. A, preliminar), controle jurisdicional: o que não cabe · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q29]].
 > >
 > > Em auditoria, o Tribunal de Contas da União identifica ilegalidade em contrato de uma autarquia federal, e o prazo que ele assinou para a correção não é cumprido. Nessa situação:
 > >
@@ -1430,7 +1436,7 @@ tags:
 >
 > > [!question]- 24/10 19:14 · Direito Administrativo · Treino de controle externo, TCU (estilo FCC, item ilustrativo, sem lastro de prova) — TCU susta ato direto; contrato é do Congresso
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (Controle da administração pública no direito brasileiro), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q29 (gab. A, preliminar), controle jurisdicional: o que não cabe · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q29]].
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (Controle da administração pública no direito brasileiro), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q29 (gab. A, preliminar), controle jurisdicional: o que não cabe · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q29]].
 > >
 > > Sobre a atuação do Tribunal de Contas da União diante de uma ilegalidade apurada, é correto afirmar:
 > >
@@ -1995,7 +2001,7 @@ tags:
 > > > [[P1 - Direito Administrativo#Contratação direta (arts. 72 a 75)]] — grifado agora: o inciso X do art. 75 (texto literal). Os incisos I e II e a vedação de publicidade no art. 74, III já estavam grifados. O limite de R$ 50.000,00 é o valor original da lei; o cofre traz o atualizado (R$ 65.492,11, Decreto 12.807/2025).
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:1863` e `:1766` · comentário do TEC
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo tópico (licitar ou contratar direto), outro ângulo — FCC 2026 SEFAZ-GO (Básicos) Q31 (gab. C, preliminar): materiais de restauro são bens comuns e vão a pregão; a (D), de contratação direta, e a (A), de credenciamento, são as erradas · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q31]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo tópico (licitar ou contratar direto), outro ângulo — FCC 2026 SEFAZ-GO (Básicos) Q31 (gab. C, preliminar): materiais de restauro são bens comuns e vão a pregão; a (D), de contratação direta, e a (A), de credenciamento, são as erradas · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q31]]
 >
 > > [!question]- 01/10 (mesma captura, sem hora registrada) · Direito Administrativo · IBAM (Analista Legislativo, CM Paracatu 2024, #3160711) — Alienação de bens públicos (arts. 76 e 77)
 > > Com relação à alienação de bens públicos, é correto afirmar que:
@@ -2065,7 +2071,7 @@ tags:
 > > > [[P1 - Direito Administrativo#Alteração dos contratos e dos preços (arts. 124 a 136)]] — absorvido do PDF em 01/10 (texto literal dos arts. 124 a 136 e lupa dos limites e do equilíbrio); os números da entrada (25%, 50%, 1 mês) batem com o texto da lei.
 > > > **Fonte:** Lei 14.133/2021, arts. 125, 126, 130 e 132, conferidos no PDF `MATERIAL/L14133.pdf` · cofre `MATERIAS/P1 - Direito Administrativo.md`, seção Alteração dos contratos e dos preços
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (Alteração dos contratos e dos preços (arts. 124 a 136)), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q27 (gab. C, preliminar), tributo superveniente e equilíbrio do contrato · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q27]].
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (Alteração dos contratos e dos preços (arts. 124 a 136)), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q27 (gab. C, preliminar), tributo superveniente e equilíbrio do contrato · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q27]].
 >
 > > [!question]- 01/10 (mesma captura, sem hora registrada) · Direito Administrativo · IBAM (Analista de Compras, Licitações e Contratos, CM Bebedouro 2025, #3335972) — Extinção do contrato: direitos do contratado (art. 137, § 2º)
 > > Uma das modalidades de extinção do contrato celebrado com a Administração é quando o contratado tiver direito de requerer a rescisão da avença. Sobre o tema, assinale a alternativa que, de acordo com a Lei nº 14.133/21, prevê uma hipótese em que o contratado terá direito à extinção do contrato.
@@ -2132,7 +2138,7 @@ tags:
 > > > [[P1 - Direito Administrativo#Nulidade dos contratos (arts. 147 a 150)]] — absorvido do PDF em 01/10 (texto literal e lupa da nulidade, da indenização e da eficácia futura); o art. 149 ("não exonerará") bate com o texto da lei.
 > > > **Fonte:** Lei 14.133/2021, arts. 147, parágrafo único, 149 e 150, conferidos no PDF `MATERIAL/L14133.pdf` · cofre `MATERIAS/P1 - Direito Administrativo.md`, seção Nulidade dos contratos
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo tópico (indenização na nulidade), outro dispositivo — FCC 2026 SEFAZ-GO (Básicos) Q37 (gab. B, preliminar) cobrou a anulação de ato administrativo (não de contrato) com possível responsabilização do Estado perante o particular de boa-fé · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q37]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo tópico (indenização na nulidade), outro dispositivo — FCC 2026 SEFAZ-GO (Básicos) Q37 (gab. B, preliminar) cobrou a anulação de ato administrativo (não de contrato) com possível responsabilização do Estado perante o particular de boa-fé · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q37]]
 >
 > > [!question]- 01/10 (mesma captura, sem hora registrada) · Direito Administrativo · IBAM (Procurador Municipal, Pref. Ilha Solteira 2025, #3360901) — Linhas de defesa do controle das contratações (art. 169)
 > > As contratações públicas deverão submeter-se a práticas contínuas e permanentes de gestão de riscos e de controle preventivo, inclusive mediante adoção de recursos de tecnologia da informação, e, além de estarem subordinadas ao controle social, sujeitar-se-ão as linhas de defesa prevista em Lei. A terceira linha de defesa é integrada pelo (a) ou pelos (as):
@@ -2190,7 +2196,7 @@ tags:
 > > > [[P1 - Direito Administrativo#Administração pública na CF/88 e princípios]] — não está no cofre: os princípios do art. 37, caput, não têm nota própria (a subseção existe, mas está vazia). Entrou por doutrina.
 > > > **Fonte:** doutrina padrão (CF, art. 37, caput; art. 5º, II), sem comentário do TEC e sem lastro no cofre · (sem fonte confirmada)
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🟰 É a própria questão desta prova — IBAM 2026 Guarulhos Q50 (mesmo concurso, ano e enunciado): registro confere; você marcou C e o gabarito preliminar é A (não é o oficial) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q50]] · ✅ a mesma regra voltou na IBAM 2026 Guarulhos Agente de Fiscalização Q23 (gab. D, oficial): a Administração só faz o que a norma autoriza (legalidade, art. 37, caput) · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q23]] Além disso: 🔶 Mesmo heading (Dos Direitos e Deveres Individuais e Coletivos (art. 5º CF/8), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q32 (gab. E, preliminar), razoável duração do processo · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q32]].
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🟰 É a própria questão desta prova — IBAM 2026 Guarulhos Q50 (mesmo concurso, ano e enunciado): registro confere; você marcou C e o gabarito preliminar é A (não é o oficial) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q50]] · ✅ a mesma regra voltou na IBAM 2026 Guarulhos Agente de Fiscalização Q23 (gab. D, oficial): a Administração só faz o que a norma autoriza (legalidade, art. 37, caput) · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q23]] Além disso: 🔶 Mesmo heading (Dos Direitos e Deveres Individuais e Coletivos (art. 5º CF/8), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q32 (gab. E, preliminar), razoável duração do processo · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q32]]. · Também 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Específicos) Q12 (gab. C, oficial), tratados de direitos humanos: quórum e hierarquia · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q12]]
 >
 > > [!question]- 29/09 (mesma captura, sem hora registrada) · Direito Administrativo · IBAM (Agente de Fiscalização, Pref. Guarulhos 2026, #4099196) — Lei 9.784/1999: motivação (art. 2º) e ciência da tramitação (art. 3º, II)
 > > O processo administrativo observa princípios próprios, entre eles o dever de motivação dos atos da Administração. Acerca do assunto, registre (**V**), para as afirmativas **verdadeiras**, e (**F**), para as **falsas**.
@@ -2225,7 +2231,7 @@ tags:
 > > > [[P1 - Direito Administrativo#- Processo Administrativo Federal (Lei nº 9.784/1999).]] — não está no cofre: o heading só traz a jurisprudência do art. 54 (decadência de 5 anos); os arts. 2º e 3º entraram pelo comentário do TEC.
 > > > **Fonte:** Lei 9.784/1999, arts. 2º e 3º (fora do cofre, citados do comentário do TEC)
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🟰 É a própria questão desta prova — IBAM 2026 Guarulhos Agente de Fiscalização Q25 (mesmo concurso, ano e enunciado; gab. E, oficial): registro e gabarito batem; você marcou B (F, V, F, V) e errou o item I · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q25]] · a IBAM 2026 Guarulhos Q156 (gab. C, preliminar) cobrou a motivação do ato por outro ângulo (autotutela, com competência legal e procedimento) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q156]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🟰 É a própria questão desta prova — IBAM 2026 Guarulhos Agente de Fiscalização Q25 (mesmo concurso, ano e enunciado; gab. E, oficial): registro e gabarito batem; você marcou B (F, V, F, V) e errou o item I · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q25]] · a IBAM 2026 Guarulhos Q156 (gab. C, preliminar) cobrou a motivação do ato por outro ângulo (autotutela, com competência legal e procedimento) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q156]]
 >
 > > [!question]- 29/09 (mesma captura, sem hora registrada) · Direito Administrativo · IBAM (Arquiteto e Urbanista, CAU RJ 2023, #2502984) — Lei 9.784/1999: direitos do administrado (art. 3º), recebimento de documentos (art. 6º) e legitimados (art. 9º)
 > > Com relação às disposições da Lei Federal do Processo Administrativo (Lei nº 9.784/1999), é **correta** a seguinte afirmativa:
@@ -2319,7 +2325,7 @@ tags:
 > > > [[P1 - Direito Administrativo#- Direito de acesso à informação: normas constitucionais, Lei nº 12.527/2011.]] — não está no cofre: o heading cobre pedidos e recursos (20 + 10 dias, recurso em 10 dias), mas não a classificação do art. 24; entrou pelo comentário do TEC.
 > > > **Fonte:** Lei 12.527/2011, art. 24 (fora do cofre, citado do comentário do TEC)
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — mesmo diploma, sem o art. 24: IBAM 2026 Guarulhos Q43 (gab. E, preliminar) cobrou o art. 1º, parágrafo único (quem se submete à LAI) e Q44 (gab. C, preliminar) o art. 6º, III; nenhuma das 9 provas cobrou graus de sigilo e prazos máximos, e a IBAM 2026 Guarulhos Agente de Fiscalização Q29 (gab. C, oficial) cobrou o art. 3º, I (acesso como regra, sigilo como exceção) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q43]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q44]] · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q29]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — mesmo diploma, sem o art. 24: IBAM 2026 Guarulhos Q43 (gab. E, preliminar) cobrou o art. 1º, parágrafo único (quem se submete à LAI) e Q44 (gab. C, preliminar) o art. 6º, III; nenhuma das 9 provas cobrou graus de sigilo e prazos máximos, e a IBAM 2026 Guarulhos Agente de Fiscalização Q29 (gab. C, oficial) cobrou o art. 3º, I (acesso como regra, sigilo como exceção) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q43]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q44]] · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q29]]
 >
 > > [!question]- 29/09 (mesma captura, sem hora registrada) · Direito Administrativo · IBAM (Auditor de Controle Interno, Pref. Balneário Piçarras 2024, #3267586) — LGPD: finalidade x adequação (art. 6º), fundamentos (art. 2º) e exceção jornalística (art. 4º, II)
 > > Correspondem às diretrizes dispostas na Lei Federal nº 13.709/2018, (Lei Geral de Proteção de Dados), pertinente proteção da privacidade e direitos fundamentais de liberdade, aplicáveis aos municípios, o que se descreve nos itens:
@@ -2352,7 +2358,7 @@ tags:
 > > > [[P1 - Direito Administrativo#- Tratamento de dados pessoais pelo Poder Público: Lei nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais - LGPD).]] — já estava no cofre; grifado agora: art. 4º, II (fins jornalísticos e artísticos), art. 2º, III e V, art. 6º, II (adequação).
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:403, 424-426, 445`
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — IBAM 2026 Guarulhos Q34 (gab. E, preliminar) trouxe o art. 6º, III (necessidade) só como alternativa errada (A); a IBAM 2026 Guarulhos Agente de Fiscalização Q54 (gab. E, oficial) cobrou o princípio da finalidade (art. 6º, I) na consulta a cadastros pela fiscalização, sem distingui-lo da adequação; nenhuma das 9 provas cobrou finalidade x adequação, os fundamentos do art. 2º ou a exceção jornalística do art. 4º, II · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q34]] · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q54]] · **Também (23/10):** 🔶 Mesmo tópico, outro ângulo — a FCC 2026 SEFAZ-MT (FTE, Específicos) Q45 (gab. E, preliminar) cobrou a LGPD no incidente de segurança (art. 48: phishing, comunicação à ANPD e aos titulares), e a Q43 (gab. A) as bases do tratamento pelo Poder Público (art. 23) · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q45]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — IBAM 2026 Guarulhos Q34 (gab. E, preliminar) trouxe o art. 6º, III (necessidade) só como alternativa errada (A); a IBAM 2026 Guarulhos Agente de Fiscalização Q54 (gab. E, oficial) cobrou o princípio da finalidade (art. 6º, I) na consulta a cadastros pela fiscalização, sem distingui-lo da adequação; nenhuma das 9 provas cobrou finalidade x adequação, os fundamentos do art. 2º ou a exceção jornalística do art. 4º, II · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q34]] · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q54]] · **Também (23/10):** 🔶 Mesmo tópico, outro ângulo — a FCC 2026 SEFAZ-MT (FTE, Específicos) Q45 (gab. E, preliminar) cobrou a LGPD no incidente de segurança (art. 48: phishing, comunicação à ANPD e aos titulares), e a Q43 (gab. A) as bases do tratamento pelo Poder Público (art. 23) · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q45]]
 >
 > > [!question]- 29/09 (mesma captura, sem hora registrada) · Direito Administrativo · FCC (Auditor Municipal de Controle Interno, CGM SP 2025, #1077464) — LINDB: invalidação (art. 21), compromisso (art. 26) e compensação (art. 27)
 > > A decisão de invalidação de uma licença expedida para determinado empreendimento habitacional deve, de acordo com as disposições do Decreto-Lei nº 4.657/1942
@@ -2389,7 +2395,7 @@ tags:
 > > > [[P1 - Direito Administrativo#- Lei de Introdução às Normas do Direito Brasileiro (arts. 20 a 30 do Decreto-Lei nº 4.657/1942). Decreto nº 9.830/2019.]] — não está no cofre: o heading só traz o comentário de uma questão sobre o art. 12 do Decreto 9.830/2019 (erro grosseiro); os arts. 21, 26 e 27 da LINDB entraram pelo comentário do TEC.
 > > > **Fonte:** LINDB, arts. 21, 26 e 27 (fora do cofre, citados do comentário do TEC)
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FCC 2026 SEFAZ-CE (Gerais) Q49 (gab. D, preliminar) cobrou outros dispositivos da LINDB (art. 2º, §3º, sem repristinação; art. 1º, §§1º, 3º e 4º, vigência); este cobra a invalidação (art. 21) e o compromisso · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q49]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FCC 2026 SEFAZ-CE (Gerais) Q49 (gab. D, preliminar) cobrou outros dispositivos da LINDB (art. 2º, §3º, sem repristinação; art. 1º, §§1º, 3º e 4º, vigência); este cobra a invalidação (art. 21) e o compromisso · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q49]]
 
 ### 24/09
 
@@ -2415,7 +2421,7 @@ tags:
 > > > [[P1 - Direito Administrativo#- Centralização e descentralização da atividade administrativa do Estado. Administração pública direta e indireta.]] — a tabela comparada já registra que o capital da empresa pública é "100% público (admite capital de mais de um ente/entidade pública, nunca privado)", batendo com esta questão; os artigos literais da Lei 13.303/2016 (3º, 4º, 6º, 11, 12) não estão no cofre — o heading [[P1 - Direito Administrativo#- Empresas estatais: normas constitucionais, Lei nº 13.303/2016 e Decreto nº 8.945/2016.|Empresas estatais]] ainda está vazio.
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:123-140` (tabela) · Lei 13.303/2016, arts. 3º e 11 (fora do cofre, citados do comentário do TEC)
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo tópico (estatais), outro ângulo — FCC 2026 SEFAZ-GO (Básicos) Q34 (gab. C, preliminar) cobrou a delegação do poder de polícia a sociedade de economia mista; a (D) trata a empresa pública como delegatária · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q34]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo tópico (estatais), outro ângulo — FCC 2026 SEFAZ-GO (Básicos) Q34 (gab. C, preliminar) cobrou a delegação do poder de polícia a sociedade de economia mista; a (D) trata a empresa pública como delegatária · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q34]]
 >
 > > [!question]- 24/09 (mesma captura, sem hora registrada) · Direito Administrativo · IBAM (Procurador, Pref. Itatiaia, 2019) — TCU: assinar prazo e sustar ato/contrato (CF, art. 71, IX e X)
 > > O Tribunal de Contas de determinado Estado, exercendo função típica de controle, após auditoria técnica em contrato administrativo e obra pública com execução em curso, observou grave vício de legalidade que provoca prejuízo ao erário público. Com base nestas informações, é possível afirmar que:
@@ -2435,7 +2441,7 @@ tags:
 > > > [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]] — grifado agora o trecho "sustar, se não atendido, a execução do ato impugnado"; o art. 75 (simetria TCU → TCE/TCM) não está no cofre.
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:232` (art. 71, IX e X) · CF, art. 75 (fora do cofre, citado do comentário do TEC)
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo tópico (controle externo do Tribunal de Contas), outro ângulo — FCC 2026 SEFAZ-GO (Básicos) Q39 (gab. E, preliminar): a certa é a do controle interno; a (B) erra ao dizer que o controle do Tribunal de Contas é "estritamente de legalidade" · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q39]] · 🔶 Mesmo heading (Controle da administração pública no direito brasileiro), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q29 (gab. A, preliminar), controle jurisdicional: o que não cabe · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q29]].
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo tópico (controle externo do Tribunal de Contas), outro ângulo — FCC 2026 SEFAZ-GO (Básicos) Q39 (gab. E, preliminar): a certa é a do controle interno; a (B) erra ao dizer que o controle do Tribunal de Contas é "estritamente de legalidade" · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q39]] · 🔶 Mesmo heading (Controle da administração pública no direito brasileiro), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q29 (gab. A, preliminar), controle jurisdicional: o que não cabe · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q29]].
 >
 > > [!question]- 24/09 (mesma captura, sem hora registrada) · Direito Administrativo · IBAM (Auditor Fiscal de Tributos Municipais, Pref. Jundiaí, 2017) — TC pode apreciar constitucionalidade (Súmula 347) e a definitividade absoluta é só da função jurisdicional
 > > No âmbito do Estado Democrático de Direito, avalie: (I) de acordo com o STF, o Tribunal de Contas, no exercício de suas atribuições, pode apreciar a constitucionalidade das leis e dos atos do Poder Público; (II) o mandado de segurança é cabível para impugnar atos de gestão; (III) o STJ é competente para aplicar sanções de caráter político tanto em relação aos Ministros do TCU quanto dos Tribunais de Contas dos Estados e Municípios; (IV) a definitividade da função jurisdicional e da decisão administrativa são absolutas.
@@ -2458,7 +2464,7 @@ tags:
 > > > [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]] — a definitividade absoluta (Judiciário) x relativa (Administração) já está na Lupa "sistema de jurisdição una x dualidade de jurisdição"; a Súmula 347, a vedação de MS contra ato de gestão e a competência STF (TCU) x STJ (TCE/TCM) para crime de responsabilidade não estão no cofre.
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:256-264` (Lupa) · Súmula 347/STF, Lei 12.016/2009 art. 1º § 2º, CF arts. 102, I, "c" e 105, I, "a" (fora do cofre, citados do comentário do TEC)
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo tópico (controle externo do Tribunal de Contas), outro ângulo — FCC 2026 SEFAZ-GO (Básicos) Q39 (gab. E, preliminar): a certa é a do controle interno; a (B) erra ao dizer que o controle do Tribunal de Contas é "estritamente de legalidade" · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q39]] · 🔶 Mesmo heading (Controle da administração pública no direito brasileiro), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q29 (gab. A, preliminar), controle jurisdicional: o que não cabe · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q29]].
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo tópico (controle externo do Tribunal de Contas), outro ângulo — FCC 2026 SEFAZ-GO (Básicos) Q39 (gab. E, preliminar): a certa é a do controle interno; a (B) erra ao dizer que o controle do Tribunal de Contas é "estritamente de legalidade" · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q39]] · 🔶 Mesmo heading (Controle da administração pública no direito brasileiro), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q29 (gab. A, preliminar), controle jurisdicional: o que não cabe · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q29]].
 >
 > > [!question]- 24/09 (mesma captura, sem hora registrada) · Direito Administrativo · IBAM (Controlador Interno, CM Bebedouro, 2025) — Domínio público eminente x domínio público patrimonial
 > > O gerenciamento administrativo estatal implica no exercício do domínio sobre os bens existentes em seu território. Avalie: (I) o domínio público abrange apenas os bens das pessoas jurídicas de Direito Público Interno, excluindo bens de utilidade coletiva como águas, jazidas e florestas; (II) o domínio público eminente é exercido exclusivamente sobre os bens particulares e não possui relação com a soberania interna do Estado; (III) o domínio público inclui bens de utilidade coletiva que merecem proteção do Direito Público, como águas, jazidas e florestas.
@@ -2494,7 +2500,7 @@ tags:
 > > > [[P1 - Direito Administrativo#- Bens Públicos.]] — grifado agora o trecho sobre permissão de uso.
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:797`
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo tópico (uso privativo de bem público), outro ângulo — FCC 2026 SEFAZ-GO (Básicos) Q33 (gab. D, preliminar): a regra decisiva é o interesse público demonstrado e a licitação quando há mais de um interessado; o instrumento precário só aparece na (B), como errada · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q33]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo tópico (uso privativo de bem público), outro ângulo — FCC 2026 SEFAZ-GO (Básicos) Q33 (gab. D, preliminar): a regra decisiva é o interesse público demonstrado e a licitação quando há mais de um interessado; o instrumento precário só aparece na (B), como errada · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q33]]
 
 ### 21/09
 
@@ -2510,7 +2516,7 @@ tags:
 > > >
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:431-438` (arts. 39 e 42-43)
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — IBAM 2026 Guarulhos Q30 (gab. D, preliminar) cobrou as definições do art. 5º, V, VI e VII (titular, controlador, operador), a noção que a sua Obs. diz ter fixado, sem a responsabilidade solidária do operador (art. 42, § 1º, I) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q30]] · **Também (23/10):** ✅ Condiz — a FCC 2026 SEFAZ-MT (FTE, Gerais e Básicos) Q69 (gab. D, preliminar) cobrou a responsabilidade solidária do controlador e do operador (art. 42, § 1º) · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q69]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — IBAM 2026 Guarulhos Q30 (gab. D, preliminar) cobrou as definições do art. 5º, V, VI e VII (titular, controlador, operador), a noção que a sua Obs. diz ter fixado, sem a responsabilidade solidária do operador (art. 42, § 1º, I) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q30]] · **Também (23/10):** ✅ Condiz — a FCC 2026 SEFAZ-MT (FTE, Gerais e Básicos) Q69 (gab. D, preliminar) cobrou a responsabilidade solidária do controlador e do operador (art. 42, § 1º) · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q69]]
 >
 > > [!question]- 21/09 19:14 · Direito Administrativo (LGPD) · FCC (Auditor SEFAZ AP) — Aplicação da lei (art. 3º)
 > > #2163505 FCC - 2022 - Auditor da Receita Estadual (SEFAZ AP)
@@ -2543,7 +2549,7 @@ tags:
 > > >
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:292-298` (art. 8º)
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — IBAM 2026 Guarulhos Q34 (gab. E, preliminar) não cobrou a nulidade da autorização genérica (art. 8º, § 4º); a alternativa B dava o consentimento como irrevogável, distrator contra o art. 8º, § 5º (revogável a qualquer momento), e a regra decisiva foi o art. 7º (rol de bases legais, sem hierarquia) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q34]] · a IBAM 2026 Guarulhos Agente de Fiscalização Q30 (gab. A, oficial, item II) tratou o consentimento como uma das hipóteses legais do art. 7º · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q30]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — IBAM 2026 Guarulhos Q34 (gab. E, preliminar) não cobrou a nulidade da autorização genérica (art. 8º, § 4º); a alternativa B dava o consentimento como irrevogável, distrator contra o art. 8º, § 5º (revogável a qualquer momento), e a regra decisiva foi o art. 7º (rol de bases legais, sem hierarquia) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q34]] · a IBAM 2026 Guarulhos Agente de Fiscalização Q30 (gab. A, oficial, item II) tratou o consentimento como uma das hipóteses legais do art. 7º · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q30]]
 >
 > > [!question]- 21/09 19:16 · Direito Administrativo (LGPD) · CEBRASPE — Transferência de dados pelo Poder Público a entidade privada
 > > #4144827 CEBRASPE (CESPE) - 2026 - Assistente em Arrecadação (Pref Porto Velho)
@@ -2576,7 +2582,7 @@ tags:
 > > >
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:355-361` (art. 23) · a parte de acesso parcial da LAI é da lei, sem trecho no cofre (conferir em planalto.gov.br, Lei 12.527/2011)
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — IBAM 2026 Guarulhos Q44 (gab. C, preliminar) cobrou a LAI, art. 6º, III (órgãos assegurarem a proteção da informação sigilosa e da informação pessoal); a IBAM 2026 Guarulhos Agente de Fiscalização Q30 (gab. A, oficial) cobrou o art. 23 da LGPD (tratamento pelo poder público: finalidade pública e encarregado); a FCC 2026 SEFAZ-CE (Gerais) Q23 (gab. D, preliminar) cobrou a LAI no pedido anônimo sobre relatórios de empresa contratada (identificação do requerente e informação produzida por particular em razão de vínculo); nenhuma das 9 provas cobrou o acesso parcial da LAI · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q44]] · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q30]] · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q23]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — IBAM 2026 Guarulhos Q44 (gab. C, preliminar) cobrou a LAI, art. 6º, III (órgãos assegurarem a proteção da informação sigilosa e da informação pessoal); a IBAM 2026 Guarulhos Agente de Fiscalização Q30 (gab. A, oficial) cobrou o art. 23 da LGPD (tratamento pelo poder público: finalidade pública e encarregado); a FCC 2026 SEFAZ-CE (Gerais) Q23 (gab. D, preliminar) cobrou a LAI no pedido anônimo sobre relatórios de empresa contratada (identificação do requerente e informação produzida por particular em razão de vínculo); nenhuma das 9 provas cobrou o acesso parcial da LAI · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q44]] · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q30]] · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q23]]
 >
 > > [!question]- 21/09 19:18 · Direito Administrativo (LGPD) · FCC (Fiscal MT) — Responsabilidade por dano
 > > #3863311 FCC - 2026 - Fiscal de Tributos Estaduais (MT)
@@ -2595,7 +2601,7 @@ tags:
 > > >
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:435-438` (arts. 42 e 43) e lupa logo abaixo
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🟰 É a própria questão da prova — a FCC 2026 SEFAZ-MT (FTE, Gerais e Básicos) Q69 (gab. D, preliminar) é este registro (TEC #3863311): você marcou C (operador solidário «lícitas ou ilícitas»), o gabarito é D (controladores diretamente envolvidos, solidariedade), como aqui · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q69]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🟰 É a própria questão da prova — a FCC 2026 SEFAZ-MT (FTE, Gerais e Básicos) Q69 (gab. D, preliminar) é este registro (TEC #3863311): você marcou C (operador solidário «lícitas ou ilícitas»), o gabarito é D (controladores diretamente envolvidos, solidariedade), como aqui · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q69]]
 >
 > > [!question]- 21/09 19:19 · Direito Administrativo (LGPD) — Controlador × operador: quando o operador responde
 > > Na LGPD:
@@ -2610,7 +2616,7 @@ tags:
 > > >
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:435-438`
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — IBAM 2026 Guarulhos Q30 (gab. D, preliminar) cobrou só as definições do art. 5º, V, VI e VII (titular, controlador, operador), não quando o operador responde solidariamente (art. 42, § 1º, I) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q30]] · **Também (23/10):** ✅ Condiz — a FCC 2026 SEFAZ-MT (FTE, Gerais e Básicos) Q69 (gab. D, preliminar) cobrou o mesmo art. 42, § 1º; a alternativa (C) troca «instruções lícitas» por «lícitas ou ilícitas» do controlador, a armadilha desta regra · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q69]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — IBAM 2026 Guarulhos Q30 (gab. D, preliminar) cobrou só as definições do art. 5º, V, VI e VII (titular, controlador, operador), não quando o operador responde solidariamente (art. 42, § 1º, I) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q30]] · **Também (23/10):** ✅ Condiz — a FCC 2026 SEFAZ-MT (FTE, Gerais e Básicos) Q69 (gab. D, preliminar) cobrou o mesmo art. 42, § 1º; a alternativa (C) troca «instruções lícitas» por «lícitas ou ilícitas» do controlador, a armadilha desta regra · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q69]]
 
 ## 📎 Anotações antigas (por banca)
 

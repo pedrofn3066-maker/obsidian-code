@@ -2,11 +2,16 @@
 disciplina: Finanças Públicas
 bloco: Finanças Públicas
 revisado:
-prova: II
-peso: 3
+prova: I
+peso: 2
 pontos: 0
 origem: CE 2026 · SP 2026
 prioridade: importante
+pontos_rs: 0
+peso_rs: 3
+prioridade_rs: importante
+prova_rs: II
+foco: RFB 2023 (FGV) · desde 2026-12-05
 ---
 
 # Finanças Públicas
@@ -213,7 +218,7 @@ Estuda como desenhar um sistema tributário que arrecade minimizando distorçõe
 - [ ] status [dom:: 2] [peso:: 3]
 
 ### Receita pública: classificação e estágios
-- [ ] status [dom:: 2] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
 ### Despesa pública: classificação e estágios
 - [ ] status [dom:: 2] [peso:: 3]

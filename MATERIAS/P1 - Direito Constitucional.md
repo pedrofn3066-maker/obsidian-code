@@ -2,11 +2,16 @@
 disciplina: Direito Constitucional
 bloco: Const./Adm./Civil/Penal
 revisado:
-prova: I
+prova: II
 peso: 2
-pontos: 30
+pontos: 8
 origem: BA 2019 · CE 2026 · SP 2026
 prioridade: importante
+pontos_rs: 30
+peso_rs: 2
+prioridade_rs: importante
+prova_rs: I
+foco: RFB 2023 (FGV) · desde 2026-12-05
 ---
  
 # Direito Constitucional 
@@ -730,7 +735,7 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 > 3. No parágrafo único do art. 4º, trocar *"povos da América Latina"* por *"povos da América do Sul"* ou *"Mercosul"*, ou dizer que o Brasil buscará a formação de um *"Estado soberano único latino-americano"* (o texto fala em **comunidade latino-americana de nações**).
 
 ## Dos Direitos e Deveres Individuais e Coletivos (art. 5º CF/88)
-- [x] status [dom:: 1] [peso:: 2] [prova:: 3] ✅ 2026-10-05
+- [x] status [dom:: 1] [peso:: 2] [prova:: 4] ✅ 2026-10-05
 
 **Isonomia** (art. 5º, caput): tem como fundamento a dignidade da pessoa humana — busca tratamento igualitário para os iguais e diferenciado para os desiguais, tanto na feitura quanto na aplicação do sistema normativo, até se alcançar a igualdade material.
 
@@ -1104,6 +1109,16 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 > § 4º O Brasil se submete à jurisdição de Tribunal Penal Internacional a cuja criação tenha manifestado adesão.
 >
 > (* NE do Senado, rodapé da p. 17: ver Atos Internacionais Equivalentes a Emenda Constitucional.)
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q12 (gab. C · oficial)
+> **Trecho usado:** "Tratados e convenções sobre direitos humanos aprovados em cada Casa do Congresso, em dois turnos, por três quintos"
+> **Como cobrou:** conceito — Tratados de direitos humanos: quórum e hierarquia; a certa é "(C) apenas o primeiro tratado revogou o Art. X da Constituição da República, mas não recepcionou o Art. Y da Lei nº 123."
+> **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q12]]
+
+> [!tip]- Lupa de prova: Tratados de direitos humanos: quórum e hierarquia
+> **O padrão:** a FGV cobrou por conceito (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 3 prova(s) de outras bancas e tem 1 entrada(s) suas no caderno de erros.
+> **A armadilha:** **(A)** e **(B)** dão força de emenda a todos; **(D)** nega aplicação a todos; **(E)** trata os três como supralegais.
+> **Como resolver:** volte ao trecho da nota: "Tratados e convenções sobre direitos humanos aprovados em cada Casa do Congresso, em dois turnos, por três quintos".
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]]: sigilo fiscal e intercâmbio de informações, que convivem com a intimidade e o sigilo de dados (X e XII).
@@ -2742,7 +2757,7 @@ No caso de **desobediência a ordem ou decisão judiciária** (art. 34, VI), g
 > **Tema 899 (RE 636.886):** "É prescritível a pretensão de ressarcimento ao erário fundada em decisão de Tribunal de Contas."
 
 ### Dos Servidores Públicos (arts. 39 a 41 da CF/1988)
-- [ ] status [dom:: 1] [peso:: 2] [prova:: 3]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 4]
 Resumo tec:
 - #tec/resumo 
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/2981).
@@ -2764,6 +2779,16 @@ Resumo tec:
 - Art. 39, § 9º (EC 103/2019): proíbe a incorporação de vantagens de caráter temporário ou vinculadas ao exercício de cargo em comissão ou de função de confiança à remuneração do cargo efetivo.
 - **Reintegração** (art. 41, § 2º): forma de provimento derivado pela qual o servidor estável, invalidada por sentença judicial sua demissão, retorna ao cargo. O eventual ocupante da vaga, se estável, é reconduzido ao cargo de origem sem direito a indenização, aproveitado em outro cargo ou posto em disponibilidade com remuneração proporcional ao tempo de serviço.
 - <mark class="prova" style="background:rgba(0,170,170,0.28)">**Mandato eletivo do servidor** (art. 38)</mark>: mandato eletivo federal, estadual ou distrital afasta o servidor do cargo, que passa a receber a remuneração do mandato. Mandato municipal: Prefeito é afastado e opta pela remuneração (cargo ou mandato); <mark class="prova" style="background:rgba(0,170,170,0.28)">Vereador acumula cargo e mandato se houver compatibilidade de horários (recebendo as duas remunerações) ou opta por uma, afastando-se do cargo, se não houver</mark>. Em qualquer caso de afastamento para mandato eletivo, o tempo de serviço conta para todos os efeitos legais, exceto para promoção por merecimento (art. 38, IV).
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q11 (gab. E · oficial)
+> **Trecho usado:** "Mandato eletivo do servidor (art. 38)"
+> **Como cobrou:** literalidade — Servidor efetivo eleito para cargo municipal (art. 38 da CF); a certa é "(E) Poder Executivo ou do Poder Legislativo municipal, neste último caso se não houver compatibilidade de horários, será afastada do cargo efetivo, mas pode optar pela remuneração."
+> **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q11]]
+
+> [!tip]- Lupa de prova: Servidor efetivo eleito para cargo municipal (art. 38 da CF)
+> **O padrão:** a FGV cobrou por literalidade (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 3 prova(s) de outras bancas e tem 2 entrada(s) suas no caderno de erros.
+> **A armadilha:** **(A)** dispensa o afastamento no Executivo; **(B)** e **(C)** negam a opção; **(D)** diz que o Vereador é **sempre** afastado.
+> **Como resolver:** volte ao trecho da nota: "Mandato eletivo do servidor (art. 38)".
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q27 (gab. C · preliminar)
 > **Trecho usado:** "Mandato eletivo do servidor (art. 38): mandato eletivo federal, estadual ou distrital afasta o servidor do cargo, que passa a receber a remuneração do mandato.…"
@@ -2983,7 +3008,7 @@ O RPPS dos servidores titulares de cargos efetivos tem caráter <mark>contributi
 - Administração Indireta: entidades administrativas, com personalidade jurídica — descentralização. Autarquias e fundações públicas de direito público, criadas por lei, pessoas jurídicas de direito público; fundações públicas também podem ter personalidade de direito privado, quando autorizadas por lei. Empresas públicas: pessoas jurídicas de direito privado, autorizadas por lei, capital 100% público, exercem atividade econômica (algumas prestam serviço público). Sociedades de economia mista: pessoas jurídicas de direito privado, autorizadas por lei, capital majoritariamente público, exercem atividade econômica.
 
 ### Agentes Públicos e Concurso Público (art. 37)
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 - Art. 37, I: cargos, empregos e funções públicas acessíveis a brasileiros que preencham os requisitos legais, e a estrangeiros na forma da lei.
 - Súmula Vinculante 44/STF: só por lei pode-se sujeitar a exame psicotécnico a habilitação de candidato a cargo público. Súmula 14/STF: inadmissível restringir por idade, via ato administrativo, inscrição em concurso.
 - Requisitos para o cargo verificam-se na data da posse; limite de idade, na data da inscrição.
@@ -2991,9 +3016,14 @@ O RPPS dos servidores titulares de cargos efetivos tem caráter <mark>contributi
 - STF: é constitucional remarcar teste de aptidão física para candidata grávida à época da prova, independentemente de previsão no edital; cabem provas em horário diferente por escusa de consciência religiosa.
 - Edital só pode ser alterado para corrigir erro material ou por ordem legal; controle judicial do certame se limita a retificar conteúdo não previsto no edital, sem alcançar critérios de correção/avaliação da banca.
 - Deve haver concurso de remoção dos servidores antes de nomear novos candidatos. Cláusula de barreira e cláusulas eliminatórias em concurso são constitucionais.
-- Súmula Vinculante 43/STF: é inconstitucional toda modalidade de provimento que dispense prévia aprovação em concurso para cargo que não integra a carreira em que o servidor foi originalmente investido.
+- <mark class="prova" style="background:rgba(0,170,170,0.28)">Súmula Vinculante 43/STF: é inconstitucional toda modalidade de provimento que dispense prévia aprovação em concurso</mark> para cargo que não integra a carreira em que o servidor foi originalmente investido.
 - Súmula 15/STF: dentro do prazo de validade do concurso, candidato aprovado tem direito à nomeação se o cargo for preenchido sem observância da classificação.
 - STJ: candidato nomeado após longo período não tem direito a indenização pelo tempo em que não trabalhou.
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q9 (gab. B · oficial)
+> **Trecho usado:** "Súmula Vinculante 43/STF: é inconstitucional toda modalidade de provimento que dispense prévia aprovação em concurso"
+> **Como cobrou:** jurisprudência — Reestruturação de carreiras e provimento derivado (SV 43); a certa é "(B) apenas as propostas 1 e 3 são inconstitucionais."
+> **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q9]]
 
 ### Acumulação Remunerada de Cargos, Empregos e Funções (art. 37, XVI e XVII)
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
@@ -3271,7 +3301,7 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > - [[P1 - Direito Constitucional#- Poder Executivo (arts. 76 a 91);]]: a convocação extraordinária do § 6º, II, e a MP que entra automaticamente na pauta (§ 8º) se conectam com o regime de Medidas Provisórias tratado no Poder Executivo.
 
 ## Da Fiscalização Contábil, Financeira e Orçamentária (arts. 70 a 75 da CF/1988)
-- [x] status [dom:: 1] [peso:: 2] [prova:: 1] ✅ 2026-10-02
+- [x] status [dom:: 1] [peso:: 2] [prova:: 2] ✅ 2026-10-02
 
 > [!quote]- Texto literal: art. 70, caput e parágrafo único (Planalto)
 > Art. 70. A fiscalização contábil, financeira, orçamentária, operacional e patrimonial da União e das entidades da administração direta e indireta, quanto à legalidade, legitimidade, economicidade, aplicação das subvenções e renúncia de receitas, será exercida pelo Congresso Nacional, mediante controle externo, e pelo sistema de controle interno de cada Poder.
@@ -3290,7 +3320,17 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > **Como cobrou:** conceito — a certa (E): "O controle externo é exercido pelo Poder Legislativo com auxílio do Tribunal de Contas competente"; as erradas o atribuem a entidade privada contratada (A), organização internacional (B), ao próprio órgão controlado (C) e ao chefe do Executivo, sem auxílio técnico (D).
 > **Lastro:** PDF p. 19 · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q36]]
 
-**Congresso Nacional (art. 49, V, CF)** — susta os atos normativos do Poder Executivo que exorbitem do poder regulamentar ou dos limites de delegação legislativa; em matéria de **contratos administrativos**, só age se o TCU apontar irregularidade e o Executivo não sanar no prazo.
+**Congresso Nacional (art. 49, V, CF)** — <mark class="prova" style="background:rgba(0,170,170,0.28)">susta os atos normativos do Poder Executivo que exorbitem do poder regulamentar</mark> ou dos limites de delegação legislativa; em matéria de **contratos administrativos**, só age se o TCU apontar irregularidade e o Executivo não sanar no prazo.
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q10 (gab. B · oficial)
+> **Trecho usado:** "susta os atos normativos do Poder Executivo que exorbitem do poder regulamentar"
+> **Como cobrou:** jurisprudência — Controle externo estadual: limites da Assembleia sobre o Executivo; a certa é "(B) apenas as situações 1 e 2 são inconstitucionais."
+> **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q10]]
+
+> [!tip]- Lupa de prova: Controle externo estadual: limites da Assembleia sobre o Executivo
+> **O padrão:** a FGV cobrou por jurisprudência (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 1 prova(s) de outras bancas e tem 1 entrada(s) suas no caderno de erros.
+> **A armadilha:** Exigir autorização da Assembleia para cada convênio (1) e criar recurso hierárquico do Executivo para o Legislativo (2) violam a separação de Poderes. Já a situação 3 reproduz, por simetria, o art. 49, V, da CF: o Legislativo pode sustar os atos normativos do Executivo que exorbitem do poder regulamentar. As demais alternativas incluem a 3 ou deixam de fora a 1 ou a 2.
+> **Como resolver:** volte ao trecho da nota: "susta os atos normativos do Poder Executivo que exorbitem do poder regulamentar".
 
 <mark style="background:rgba(240, 200, 0, 0.2)">TCU susta atos administrativos</mark>
 <mark style="background:rgba(240, 200, 0, 0.2)">Congresso susta contratos (via comunicação do TCU)</mark>

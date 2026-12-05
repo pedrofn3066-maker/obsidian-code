@@ -4,9 +4,14 @@ bloco: Língua Portuguesa
 revisado:
 prova: I
 peso: 2
-pontos: 20
+pontos: 10
 origem: BA 2019 · CE 2026 · SP 2026
-prioridade: complementar
+prioridade: importante
+pontos_rs: 20
+peso_rs: 2
+prioridade_rs: complementar
+prova_rs: I
+foco: RFB 2023 (FGV) · desde 2026-12-05
 ---
 
 # Língua Portuguesa
@@ -51,7 +56,22 @@ Manutenção, não construção. Só questões. É também critério de desempat
 > o painel te cobrar. Escreva o conteúdo logo abaixo do cabeçalho do tópico, no formato que quiser.
 
 ## Interpretação e compreensão de texto
-- [ ] status [dom:: 1] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q4 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Estrutura do parágrafo (inadequada); a certa é "(D) As expressões citadas no parágrafo estão organizadas em confrontação, documentando a tese exposta."
+> **Lastro:** PDF p. 4 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q4]]
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q2 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Opinião travestida de informação geral; a certa é "(B) O autor do texto apresenta sua própria opinião travestida de uma aparência de opinião geral."
+> **Lastro:** PDF p. 3 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q2]]
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q1 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Progressão do texto histórico; a certa é "(C) O parágrafo final do texto mostra um ponto de chegada do sistema de impostos, caracterizado pela multiplicidade e pela ligação mais próxima ao sistema atual de cobrança."
+> **Lastro:** PDF p. 3 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q1]]
 
 > [!tip]- Bizu do Guruja: como ler para interpretar
 > A interpretação começa antes das alternativas: leitura atenta, com calma, para captar o sentido global. Identifique **o tema central**, **a ideia principal** (o que o autor quer defender ou comunicar) e **o posicionamento do autor** (crítico, informativo, opinativo). Fique atento às **palavras-chave**: conectivos (mas, porém, portanto, além disso), advérbios e expressões de intensidade ou negação podem mudar a interpretação. **Não leia "com base no que você acha":** a interpretação se baseia no texto, não em opinião pessoal ou conhecimento externo.
@@ -76,7 +96,17 @@ Manutenção, não construção. Só questões. É também critério de desempat
 
 
 ## Coesão, coerência
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q5 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Relação lógica entre períodos; a certa é "(A) o primeiro período mostra uma consequência do segundo."
+> **Lastro:** PDF p. 4 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q5]]
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q3 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** troca de termo — Redundância: 'respectivamente nessa ordem'; a certa é "(B) O segmento “respectivamente nessa ordem” é redundante, pois o advérbio “respectivamente” já indica a mesma ordem de termos anteriores."
+> **Lastro:** PDF p. 4 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q3]]
 
 **a)**  Comprei um casaco de veludo em São Paulo cujo preço foi alto.
 
@@ -128,6 +158,16 @@ Português e Informática são disciplinas importantes; esta exige prática cons
 > - **Coesão lexical** (repetição, sinonímia, hiperonímia, termos genéricos): por **reiteração** (mesmo item ou sinônimo: "O Presidente… O Presidente…", "A menina… A garota…") e por **colocação ou contiguidade** (termos do mesmo campo semântico: acidente, ambulâncias, feridos, hospitais).
 > **Lastro:** bizu Guruja, atividade PORT.3827.109089 · `inbox/guruja-meta-20261020-1648.md`
 
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q10 (gab. E · oficial)
+> **Trecho usado:** "Coesão lexical (repetição, sinonímia, hiperonímia, termos genéricos)"
+> **Como cobrou:** conceito — Repetição intencional (quiasmo); a certa é "(E) O que a Câmara faz, faz a Câmara."
+> **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q10]]
+
+> [!tip]- Lupa de prova: Repetição intencional (quiasmo)
+> **O padrão:** a FGV cobrou por conceito (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 1 prova(s) de outras bancas e tem 3 entrada(s) suas no caderno de erros.
+> **A armadilha:** A repetição é recurso expressivo (quiasmo): o sentido depende dela. Em (A), (B), (C) e (D), a repetição pode ser trocada por pronome ou elipse.
+> **Como resolver:** volte ao trecho da nota: "Coesão lexical (repetição, sinonímia, hiperonímia, termos genéricos)".
+
 > [!tip]- Bizu do Guruja: coesão sequencial e formas remissivas
 > - **Coesão sequencial:** procedimentos que estabelecem relações semânticas à medida que o texto progride. Inclui a recorrência de termos ("E o trem corria, corria, corria…"), de estruturas (versos que repetem a mesma construção) e de conteúdos semânticos, as **paráfrases** (mesmo conteúdo em formas estruturais distintas).
 > - **Formas remissivas não referenciais:** só dão instruções de contexto (concordância de gênero e número). Podem ser **presas** (acompanham um nome e o antecedem: artigos, pronomes adjetivos, numerais, pronomes pessoais de 1ª e 2ª pessoas) ou **livres** (pronomes pessoais de 3ª pessoa, pronomes substantivos e advérbios pronominais como lá, aí, ali, acima).
@@ -161,7 +201,7 @@ Português e Informática são disciplinas importantes; esta exige prática cons
 > [[P1 - Língua Portuguesa#Coesão, coerência]] (L88).
 
 ## Tipologia e gênero textual
-- [ ] status [dom:: 3] [peso:: 2]
+- [ ] status [dom:: 3] [peso:: 2] [prova:: 1]
 resumo tec: (https://www.tecconcursos.com.br/aulas/materias/3/assuntos/3818)
 
 
@@ -186,6 +226,11 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/3/assuntos/3818)
 >
 > Ressalva: o bizu lista "expositivo" e "dissertativo-informativo" com descrições quase iguais (explicar sem opinar); deixo como ele traz.
 > **Lastro:** bizu Guruja, atividade PORT.3827.108160 · `inbox/guruja-meta-20261020-1648.md`
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q7 (gab. C · oficial)
+> **Trecho usado:** "Dissertativo-informativo | Informar de forma clara e objetiva"
+> **Como cobrou:** conceito — Tipologia: texto expositivo-informativo; a certa é "(C) Tipo dissertativo, de caráter expositivo-informativo, da responsabilidade de uma autoridade, com predominância de expor fatos."
+> **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q7]]
 
 > [!tip]- Bizu do Guruja: tipo × gênero textual
 > - **Tipo** é a estrutura interna do texto. **Gênero** é um conceito mais amplo e prático, ligado à função social e ao uso no dia a dia, levando em conta contexto, público e objetivo. Saber diferenciá-los facilita a interpretação.
@@ -393,7 +438,13 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/3/assuntos/3818)
 | **Dica 1:** substitua "bastante" por "muito" e observe se você precisará empregar o plural. Se sim, o "bastante" também deverá ser flexionado. <br><br>**Dica 2:** se o termo “bastante” puder ser substituído por “suficiente”, será adjetivo e deverá concordar com o termo a que se refere. |                                                                                                                                                                                                                                            |
 
 ## Regência e crase
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q8 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Preposição 'a': objeto direto preposicionado; a certa é "(A) Introduzir um objeto direto preposicionado: Amar a Deus sobre todas as coisas."
+> **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q8]]
+
 ![[Pasted image 20260823122647.png]]
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q10 (gab. A · preliminar)
@@ -440,7 +491,12 @@ Em "de afastar usuários das complexidades", há oração subordinada reduzida d
 ⚠️ **Pegadinha CEBRASPE:** sugerir que o verbo, por estar em forma nominal, deixaria de ter complementos verbais. A subordinação entre verbo e objeto permanece.
 
 ## Sintaxe
-- [ ] status [dom:: 3] [peso:: 2]
+- [ ] status [dom:: 3] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q9 (gab. E · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Sujeito: indeterminado, passiva sintética, sujeito simples; a certa é "(E) As duas últimas frases mostram sujeito claro."
+> **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q9]]
 
 ![[Pasted image 20260907104824.png|809]]
 
@@ -520,7 +576,12 @@ I) "Começava a cair uma aragenzinha leve, **tão** leve **que** apenas aten
 II) "A segunda é que varria com os olhos uma linha **tão** vasta de cousas**, que** mal poderia fixar-se em qualquer delas." (MACHADO DE ASSIS) [com vírgula separando a oração subordinada adverbial consecutiva "que mal poderia fixar-se em qualquer delas"]  
 Em resumo: a inserção da vírgula após "modificados" é absolutamente correta e coerente, ficando ao gosto do escritor fazê-lo ou não.
 ## Reescrita de frases e equivalência de sentido
-- [ ] status [dom:: 3] [peso:: 2]
+- [ ] status [dom:: 3] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q6 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Reescrita para restabelecer o paralelismo; a certa é "(D) O arquiteto deseja sempre realizar o projeto e o pagamento do serviço / O arquiteto deseja sempre realizar o projeto e receber o pagamento = modificar um termo para restabelecer o paralelismo na frase."
+> **Lastro:** PDF p. 4 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q6]]
 
 ****Para transformar uma oração desenvolvida em reduzida, devemos:
 - passar o verbo flexionado para uma das formas nominais (infinitivo, gerúndio ou particípio);

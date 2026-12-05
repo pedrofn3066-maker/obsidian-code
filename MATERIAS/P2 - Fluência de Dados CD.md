@@ -2,11 +2,16 @@
 disciplina: Fluência de Dados CD
 bloco: Fluência de Dados
 revisado:
-prova: II
-peso: 3
+prova: I
+peso: 2
 pontos: 0
 origem: CE 2026 (novidade FCC)
 prioridade: importante
+pontos_rs: 0
+peso_rs: 3
+prioridade_rs: importante
+prova_rs: II
+foco: RFB 2023 (FGV) · desde 2026-12-05
 ---
 
 # Fluência de Dados
@@ -592,7 +597,7 @@ Mnemônico do bizu: <mark style="background:#fff88f">TEM RÓTULO → supervision
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q79]]
 
 ## Algoritmos de classificação: KNN, SVM, Naive Bayes e redes neurais
-- [ ] status [dom:: 1] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
 
 | Algoritmo | Ideia |
 | --- | --- |
@@ -600,6 +605,16 @@ Mnemônico do bizu: <mark style="background:#fff88f">TEM RÓTULO → supervision
 | **SVM** (Support Vector Machine) | Busca um **hiperplano** de separação entre classes, procurando **maximizar a margem** entre elas. |
 | **Naive Bayes** | Classificador **probabilístico**, baseado no Teorema de Bayes, que assume **independência condicional** entre atributos dada a classe. |
 | **Redes neurais** | Multicamadas, com camadas de **entrada, ocultas e saída**; em arquiteturas densamente conectadas, os neurônios de uma camada podem se conectar aos da seguinte (Bizu Guruja, Fluência de Dados, 07/10/2026, pp. 4-5). |
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q71 (gab. B · oficial)
+> **Trecho usado:** "Classificador probabilístico, baseado no Teorema de Bayes"
+> **Como cobrou:** conceito — Naive Bayes: passos; a certa é "(B) Naive Bayes."
+> **Lastro:** PDF p. 17 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q71]]
+
+> [!tip]- Lupa de prova: Naive Bayes: passos
+> **O padrão:** a FGV cobrou por conceito (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 0 prova(s) de outras bancas e tem 5 entrada(s) suas no caderno de erros.
+> **A armadilha:** Prioris por classe, probabilidade de cada atributo dada a classe e escolha da classe mais provável: Naive Bayes. K-Means é agrupamento; as regressões e o Random Forest não calculam essas probabilidades.
+> **Como resolver:** volte ao trecho da nota: "Classificador probabilístico, baseado no Teorema de Bayes".
 
 **Naive Bayes, em passos (p. 5):**
 - *Treinamento:* <mark style="background:#fff88f">(1) estima as probabilidades das classes; (2) estima as probabilidades condicionais dos atributos</mark>.
@@ -789,7 +804,12 @@ Gráfico do material (valores × tempo), três ajustes sobre os mesmos pontos:
 > - [[P2 - Fluência de Dados CD#Conceitos Iniciais e Gerais de IA]] — base de IA, com cadernos marcados como erro.
 
 ## Avaliação de modelos: holdout, K-Fold, acurácia, matriz de confusão e MSE
-- [ ] status [dom:: 1] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q72 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Métricas: recall quando o falso negativo é crítico; a certa é "(A) I e III, apenas."
+> **Lastro:** PDF p. 17 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q72]]
 
 A avaliação deve usar dados **distintos** dos usados para ajustar o modelo, para evitar estimativas excessivamente otimistas (Bizu Guruja, Fluência de Dados, 07/10/2026, p. 7).
 
@@ -884,7 +904,12 @@ Modelos generativos profundos: adicionam ruído gaussiano aos dados de treinamen
 > A captura original termina cortada em "É um processo mais complexo, portanto" — sem concluir a frase.
 
 ## Processamento de Linguagem Natural e LLMs
-- [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-12
+- [x] status [dom:: 2] [peso:: 3] [prova:: 1] ✅ 2026-09-12
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q75 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Processamento de linguagem natural; a certa é "(A) I e IV, apenas."
+> **Lastro:** PDF p. 17 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q75]]
 
 LLMs avançaram o PLN e se tornaram acessíveis via interfaces como ChatGPT (GPT-3/GPT-4). Outros exemplos: <u><mark style="background:rgba(255,0,0,0.25)">Llama, e os codificadores bidirecionais BERT e RoBERTa</mark></u>.
 GPT-3 (OpenAI, 2020): 175 bilhões de parâmetros — ficou famoso por gerar texto preciso a partir de entradas no ChatGPT.

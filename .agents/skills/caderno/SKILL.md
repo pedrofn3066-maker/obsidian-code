@@ -16,7 +16,7 @@ Paths relativos à raiz do cofre (`nexus/`). Um caderno do Guruja é um **bloco*
 
 Vizinhos: a `/aula` ensina e aprofunda um heading (é para lá que vai o que travar); a `/slot` cumpre o Plano do dia; a `/revisao` puxa as filas de todas as matérias. A `/caderno` treina um bloco inteiro, misturado.
 
-Reaproveita, sem repetir aqui: **níveis, estilo FCC, regra do endereço e resposta com confiança** são o Passo 4 de `.agents/skills/aula/SKILL.md`; **correção** é o Passo 5 de lá; **registro** é o `.agents/skills/aula/registro.md`, um comando por bateria (`PY/aula-registrar.py`), com `Lote` = `CD1`, `CD2`… (numerados pelo dia), `origem` = `/caderno` e o campo `questao`. Antes da primeira bateria, e só uma vez na sessão: `grep -n '^## Passo' .agents/skills/aula/SKILL.md` e leia com `offset`/`limit` só os Passos 4 e 5, mais o `registro.md`.
+Reaproveita, sem repetir aqui: **níveis, estilo da banca-alvo (FGV), regra do endereço e resposta com confiança** são o Passo 4 de `.agents/skills/aula/SKILL.md`; **correção** é o Passo 5 de lá; **registro** é o `.agents/skills/aula/registro.md`, um comando por bateria (`PY/aula-registrar.py`), com `Lote` = `CD1`, `CD2`… (numerados pelo dia), `origem` = `/caderno` e o campo `questao`. Antes da primeira bateria, e só uma vez na sessão: `grep -n '^## Passo' .agents/skills/aula/SKILL.md` e leia com `offset`/`limit` só os Passos 4 e 5, mais o `registro.md`.
 
 ## Passo 0 — escolher o bloco
 
@@ -41,10 +41,10 @@ Rode `python3 PY/bloco-banco.py "<nota>" "<bloco>"` uma vez na sessão (`--pende
 
 **Tamanho:** a primeira tem 20 questões; as próximas, o que a 📍 Leitura do Passo 3 decidir, entre 15 e 25. Pedro pediu outro número: vale o dele, dentro da faixa.
 
-**Fontes**, preenchendo a cota de cada tópico nesta ordem. Siga `_shared/busca-questoes.md` (ordem de fontes, filtros, cotas, diversificação, anti-repetição, dificuldade, checklist FCC); índice: `python3 PY/banco-questoes.py --bateria <N> --materias "<matéria>"`. **Provas FCC fiscais antes do TEC**; IBAM e outras bancas só como conteúdo reescrito em estilo FCC (item gerado sem questão pronta: rode antes `python3 PY/insumos-questao.py --heading "<Nota#Heading>" --n <N>`, siga a seção 10 de `_shared/busca-questoes.md` e cite na ficha o que veio de caderno, prova, nota e externa):
+**Fontes**, preenchendo a cota de cada tópico nesta ordem. Siga `_shared/busca-questoes.md` (ordem de fontes, filtros, cotas, diversificação, anti-repetição, dificuldade, checklists); índice: `python3 PY/banco-questoes.py --bateria <N> --materias "<matéria>"`. **Provas fiscais (FGV, depois FCC reescrita) antes do TEC**; IBAM e outras bancas só como conteúdo reescrito em estilo FCC (item gerado sem questão pronta: rode antes `python3 PY/insumos-questao.py --heading "<Nota#Heading>" --n <N>`, siga a seção 10 de `_shared/busca-questoes.md` e cite na ficha o que veio de caderno, prova, nota e externa):
 1. **Fila de revisão:** conceito que volta hoje ou ilusão de saber, com ângulo novo e a redação exata do conceito. Erro do caderno de erros volta no **mesmo ponto com outro ângulo**, sem repetir o enunciado.
 2. **TEC:** questão não coberta do tópico, nesta ordem: errou, sem resposta, acertou. Vira **questão leve** (layout abaixo).
-3. **Provas antigas:** questão não coberta marcada no tópico, lida no endereço `### Q<n>`, também em questão leve. Prova IBAM entra só como conteúdo, reescrita em estilo FCC.
+3. **Provas antigas:** questão não coberta marcada no tópico, lida no endereço `### Q<n>`, também em questão leve. Prova FCC e prova IBAM entram como conteúdo, reescritas em estilo FGV.
 4. **Nota:** sub-heading sem nenhuma questão de banco recebe uma questão lida da nota (iniciante se nunca treinado). É a única fonte sem banco, e serve para o rodízio não pular sub-heading.
 
 Questão de banco já coberta só volta como fila (fonte 1). Nunca invente questão sem linha lida para fechar número: o tópico sem material fica abaixo da cota, e a falta é dita na tabela.
@@ -57,7 +57,7 @@ Questão de banco já coberta só volta como fila (fonte 1). Nunca invente quest
 **Gabarito:** questão `gab sem` (sem gabarito confiável) tem o gabarito tirado da nota e da lei, lidas agora; se não dá para apontar a linha, ela não entra (`sem lastro no cofre`). Gabarito do TEC ou da prova que contradiz o cofre: diga e tire a questão; a lei oficial manda.
 
 **Layout da questão leve** (a mesma cobrança, menos leitura; nunca cópia):
-- **Cabeçalho numa linha:** `**7** · Espécies · taxa de polícia *(FCC · SEFAZ-SP 2025)*`. Questão de nota, sem a fonte entre parênteses. Sem ID da questão nem nome completo do cargo.
+- **Cabeçalho numa linha:** `**7** · Espécies · taxa de polícia *(FCC · SEFAZ-SP 2025, reescrita)*`. Questão de nota, sem a fonte entre parênteses. Sem ID da questão nem nome completo do cargo.
 - **Enunciado:** até 3 linhas, sem texto-base, sem "De acordo com a Constituição Federal" quando o tema já diz.
 - **Alternativas:** A–E, uma por linha, cortadas até o detalhe que a banca troca. Mantenha os distratores reais, só encurtados.
 - **I, II, III:** vira julgamento das afirmações (`I certo/errado`), cada uma cortada até o ponto.
@@ -106,7 +106,7 @@ Quando a cobertura fecha ou o Pedro para: rode `python3 PY/bloco-banco.py "<nota
 - cobertura (`x de N`), as questões pendentes por tópico e os tópicos sem item certo;
 - tabela por bateria (lote, questões, placar) e placar por tópico;
 - ilusões de saber e chutes certos da sessão;
-- **padrão da FCC** neste bloco em 1 ou 2 linhas (o que ela troca, que comando usa, em que anos), tirado das provas FCC que cobraram os tópicos (`python3 PY/provas-recorrencia.py --heading "<Nota#Heading>"` nos tópicos com mais provas) e não só desta bateria, registrado onde a regra 8 do `CLAUDE.md` manda;
+- **padrão da banca** neste bloco (FGV quando houver prova FGV; senão, o que a FCC cobrou, como conteúdo) em 1 ou 2 linhas (o que ela troca, que comando usa, em que anos), tirado das provas FCC que cobraram os tópicos (`python3 PY/provas-recorrencia.py --heading "<Nota#Heading>"` nos tópicos com mais provas) e não só desta bateria, registrado onde a regra 8 do `CLAUDE.md` manda;
 - as `sem lastro no cofre`, para o `/triar-inbox`, e os assuntos do TEC que ficaram sem heading;
 - a lista *→ /aula* e **uma ação**: outra bateria, `/aula` no ponto mais fraco, ou o próximo bloco.
 
@@ -122,5 +122,5 @@ Quando o Pedro nomeia um caderno (Passo 0, item 3). `python3 PY/caderno-mapa.py 
 
 - Só registra, como a `/aula`: nunca edita `MATERIAS/` além do grifo vermelho de erro, nem as notas de `Questoes/Cadernos/`, `Questoes/Provas/` ou `Questoes/Diario/`.
 - Texto do TEC e da prova não sai da nota deles: a questão leve é reescrita, e o lastro é a nota da matéria e a lei, nunca o comentário do TEC.
-- Só FCC, só RS. Nunca invente artigo, número, prazo ou exceção.
+- Estilo FGV, foco RFB (legislação estadual só como noção). Nunca invente artigo, número, prazo ou exceção.
 - Português do Brasil, direto. Nunca commita nem apaga arquivo.

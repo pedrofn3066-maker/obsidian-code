@@ -2,11 +2,16 @@
 disciplina: Estatística Aplicada
 bloco: Mat. Fin./Estat./RLM
 revisado:
-prova: II
-peso: 3
-pontos: 15
+prova: I
+peso: 2
+pontos: 0
 origem: BA 2019
 prioridade: importante
+pontos_rs: 15
+peso_rs: 3
+prioridade_rs: importante
+prova_rs: II
+foco: RFB 2023 (FGV) · desde 2026-12-05
 ---
 
 # Estatística Aplicada
@@ -126,7 +131,12 @@ Some com os 14 pontos de Estatística na Prova I: **29 pontos** para o mesmo cor
 - [ ] status [dom:: 2] [peso:: 3]
 
 ### Testes de hipóteses
-- [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-18
+- [x] status [dom:: 2] [peso:: 3] [prova:: 1] ✅ 2026-09-18
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q31 (gab. E · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Teste de hipótese pelo intervalo de confiança; a certa é "(E) F, F e F."
+> **Lastro:** PDF p. 8 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q31]]
 
 ### Correlação e regressão
 - [ ] status [dom:: 2] [peso:: 3]

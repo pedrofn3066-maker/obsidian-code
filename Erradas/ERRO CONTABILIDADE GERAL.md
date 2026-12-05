@@ -532,6 +532,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#- Empréstimos;]] — o roteiro de cálculo completo com estes exatos números já estava no cofre. Ver também [[P2 - Contabilidade Avançada e de Custos#- Debêntures]] para o lançamento contábil com conta retificadora.
 > > > **Fonte:** TEC #3847031 · CPC 08 (R1) · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1366-1380` e `:1419-1431`
+> >
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q64 (gab. A, oficial), prêmio na emissão de debêntures · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q64]]
 >
 > > [!question]- 26/10 (mesma captura, sem hora registrada) · Contabilidade Geral · FCC (AFRE, SEFAZ-SP, 2026) — Destinação do resultado: Reserva Legal, Reserva de Incentivos Fiscais e Dividendo Obrigatório
 > > TEC #3846744. O Patrimônio Líquido de uma empresa, em 31/12/2024, era composto das contas a seguir, com os valores expressos em reais:
@@ -843,7 +845,7 @@ tags:
 > > > [[P2 - Contabilidade Avançada e de Custos#Estrutura conceitual, princípios e regimes (CPC 00);]] — **já estava grifado**: "comparabilidade é o objetivo, já a consistência é um instrumento" e a verificabilidade (auditoria, documentação comprobatória). Não conferi se a lista QC19 (as 4 de melhoria) está grifada.
 > > > **Fonte:** TEC #272917 · comentário do TEC (QC6, QC19, QC22, QC26) · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:141`
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** ✅ Condiz — a FCC 2026 SEFAZ-MT (FTE, Específicos) Q67 (gab. D, preliminar) cobrou a mesma regra: relevância e representação fidedigna são as fundamentais; comparabilidade, verificabilidade, tempestividade e compreensibilidade melhoram a utilidade · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q67]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** ✅ Condiz — a FCC 2026 SEFAZ-MT (FTE, Específicos) Q67 (gab. D, preliminar) cobrou a mesma regra: relevância e representação fidedigna são as fundamentais; comparabilidade, verificabilidade, tempestividade e compreensibilidade melhoram a utilidade · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q67]]
 >
 > > [!question]- 21/10 (mesma captura, sem hora registrada) · Contabilidade Geral · FCC (Auditor Municipal de Controle Interno, CGM-SP, 2025) — Escrituração: PECLD, equivalência, pesquisa, adiantamento e juros
 > > Uma empresa, ao realizar o encerramento de seu exercício social, observou que as seguintes transações não haviam sido registradas:
@@ -1023,7 +1025,7 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Contabilidade Geral#DRA]] (ponte para [[P2 - Contabilidade Avançada e de Custos#- Demonstração de Mudança do Patrimônio Líquido (DMPL);]]). Fonte: nota P1:198 e P2:2782; só a nota, não conferi o PDF-fonte. Item do /aula, inventado: o lastro é a nota, não a questão.
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo tópico (Demonstração do Resultado Abrangente), outro ângulo — FCC 2025 SEFAZ-SP (Básicos) Q68 (gab. C, oficial) cobrou o cálculo do resultado abrangente total (lucro mais perdas na conversão, perdas atuariais e ganhos de VJORA; dividendos, aumento de capital e ágio na emissão ficam de fora), não a vedação de apresentar a DRA só na DMPL · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q68]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo tópico (Demonstração do Resultado Abrangente), outro ângulo — FCC 2025 SEFAZ-SP (Básicos) Q68 (gab. C, oficial) cobrou o cálculo do resultado abrangente total (lucro mais perdas na conversão, perdas atuariais e ganhos de VJORA; dividendos, aumento de capital e ágio na emissão ficam de fora), não a vedação de apresentar a DRA só na DMPL · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q68]]
 >
 > > [!question]- 12/10 · Contabilidade Geral · Treino de demonstrações (item ilustrativo, sem lastro de prova) — DVA × DMPL: item literal marcado como Errado
 > > (C/E) A DVA mostra como a riqueza gerada é repartida entre pessoal, governo, terceiros e sócios, enquanto a DMPL mostra a destinação do lucro.
@@ -1162,7 +1164,7 @@ tags:
 > > > [[P2 - Contabilidade Avançada e de Custos#- Instrumentos Financeiros (CPC 48);]] — o heading já traz as três categorias, que a variação do VJORA vai para o PL e a "armadilha clássica da FCC" de mandar o ajuste à DRE (linhas 737-761). A **reclassificação do ORA para o resultado na baixa** e o cálculo dos juros pela taxa efetiva ao longo de três anos **não estão no cofre**. Não acrescentei.
 > > > **Fonte:** comentário do TEC (#3847013) · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:737-761`.
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🟰 É a própria questão da prova FCC 2025 SEFAZ-SP (Específicos) Q51 (gab. C, oficial): registro e gabarito batem com o que você anotou; esta não conta como recorrência · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q51]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🟰 É a própria questão da prova FCC 2025 SEFAZ-SP (Específicos) Q51 (gab. C, oficial): registro e gabarito batem com o que você anotou; esta não conta como recorrência · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q51]]
 >
 > > [!question]- 09/10 (mesma captura, sem hora registrada) · Contabilidade Geral · FCC (AFFE SEFAZ-CE, 2026, #4122772) — MEP: mais-valia, goodwill e ORA da controlada (CPC 18 e CPC 15)
 > > O Balanço Patrimonial de 31/12/2023 da empresa Todos na Copa S.A. apresentava o Patrimônio Líquido registrado pelo valor de R$ 200.000.000. O valor justo líquido dos ativos e passivos identificáveis da empresa era, nessa data, R$ 250.000.000 e foi obtido por laudo de avaliação de empresa externa, sendo que a diferença entre o valor contabilizado e o valor justo se refere a um terreno que havia sido adquirido pela empresa em 2018.
@@ -1245,6 +1247,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#- Ativo Não Circulante Mantido para Venda]] — o heading agora traz o capítulo do TEC sobre o CPC 31 (absorvido em 09/10): item 32 com texto literal, os sete critérios de classificação, mensuração, sem depreciação, apresentação, alteração do plano e notas, além desta questão como prova anterior. A DRE traz a linha única de operações descontinuadas (`:2619`, `:2633`).
 > > > **Fonte:** gabarito do TEC (#3869497, sem comentário) · CPC 31, item 32 (texto colado pelo Pedro) · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1675-1892`, `:2619`.
+> >
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q63 (gab. D, oficial), ativo mantido para venda: mensuração e ganho · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q63]]
 >
 > > [!question]- 09/10 (mesma captura, sem hora registrada) · Contabilidade Geral · CEBRASPE (AFRE SEFAZ-RS, 2019, #776103) — Capital permanente líquido: o que o aumenta
 > > Os eventos que provocam aumento no capital permanente líquido de uma empresa incluem o(a)
@@ -1281,7 +1285,7 @@ tags:
 > > > [[P1 - Contabilidade Geral#Capital de Giro e Necessidade de Capital de Giro (NCG)]] — traz o CCL = AC − PC (`:392`). O **capital permanente líquido** e seus eventos **não estão no cofre**; a ponte é o CCL, que tem o mesmo valor. A variação do CCL já tinha dado erro em [[ERRO CONTABILIDADE GERAL#04/10]] (#1117772). Não acrescentei.
 > > > **Fonte:** comentário do TEC (#776103, gabarito da banca D) · cofre `MATERIAS/P1 - Contabilidade Geral.md:321`, `:392`.
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (Capital de Giro e Necessidade de Capital de Giro (NCG)), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q81 (gab. C, preliminar), índices de liquidez, CCL e NCG · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q81]] e FCC 2026 ISS Manaus (Específicos) Q56 (gab. B, preliminar), alongar dívida: CCL e custo · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q56]].
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (Capital de Giro e Necessidade de Capital de Giro (NCG)), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q81 (gab. C, preliminar), índices de liquidez, CCL e NCG · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q81]] e FCC 2026 ISS Manaus (Específicos) Q56 (gab. B, preliminar), alongar dívida: CCL e custo · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q56]].
 
 ### 04/10
 
@@ -1413,7 +1417,7 @@ tags:
 > > > [[P2 - Contabilidade Avançada e de Custos#- Depreciação, Amortização e Exaustão;|Depreciação, Amortização e Exaustão]] — já traz o início (disponível para uso), o término (mantido para venda) e que a ociosidade não cessa a depreciação (itens 52 e 55, em `:886`). O item 53 (residual "não significativo, imaterial") e a revisão do item 51 **não aparecem** na busca; nada foi grifado.
 > > > **Fonte:** comentário do TEC (CPC 27, itens 51 a 53 e 55) · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:874`, `:886` · TEC #2131203
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — a FCC 2026 SEFAZ-MT (FTE, Específicos) Q66 (gab. A, preliminar) cobrou a depreciação do CPC 27 com revisão de vida útil (mudança de estimativa, prospectiva) e a perda na venda, não o valor residual · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q66]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — a FCC 2026 SEFAZ-MT (FTE, Específicos) Q66 (gab. A, preliminar) cobrou a depreciação do CPC 27 com revisão de vida útil (mudança de estimativa, prospectiva) e a perda na venda, não o valor residual · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q66]]
 >
 > > [!question]- 04/10 (mesma captura, sem hora registrada) · Contabilidade Geral · IBAM (Contador, IPC Arraial do Cabo, 2025) — CPC 26: informação que deve ser divulgada de forma destacada (item 51)
 > > As demonstrações contábeis devem ser identificadas claramente e distinguidas de qualquer outra informação que porventura conste no mesmo documento divulgado. Cada componente das demonstrações contábeis também deverá ser identificado claramente. Algumas informações devem ser divulgadas de forma destacada para a devida compreensão da informação apresentada. Um exemplo está apresentado na seguinte alternativa:
@@ -1452,7 +1456,7 @@ tags:
 > > > [[P2 - Contabilidade Avançada e de Custos#- Apresentação das Demonstrações Contábeis (CPC 26);|Apresentação das Demonstrações Contábeis (CPC 26)]] — o cofre traz a continuidade (item 25, em `:2005`); a lista de destaque do item 51 e o período diferente de um ano (item 36) **não apareceram** na busca (entraram pelo comentário do TEC). Nada foi grifado.
 > > > **Fonte:** comentário do TEC (CPC 26 (R1), itens 25, 36 e 51) · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1974` · TEC #3692333
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (Apresentação das Demonstrações Contábeis (CPC 26)), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q60 (gab. E, preliminar), classificação de adiantamento de cliente · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q60]].
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (Apresentação das Demonstrações Contábeis (CPC 26)), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q60 (gab. E, preliminar), classificação de adiantamento de cliente · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q60]].
 >
 > > [!question]- 04/10 (mesma captura, sem hora registrada) · Contabilidade Geral · FCC (Gestor Governamental, SCGE-PE, 2026) — DVA: tributos, receita bruta e utilidade da demonstração
 > > Em relação à Demonstração do Valor Adicionado (DVA) e seus componentes, considere:
@@ -1742,7 +1746,7 @@ tags:
 > > > [[P1 - Contabilidade Geral#Análise Vertical e Horizontal|P1 — Análise Vertical e Horizontal]] — bloco escrito nesta mesma sessão (não havia fonte no cofre antes). O trecho do CPC 00 sobre comparabilidade **não está no cofre** — entrou só pela internet, sem grifar em `MATERIAS/` (o bloco de Análise Vertical/Horizontal não cita esse CPC).
 > > > **Fonte:** TEC (comentário da questão) · CPC 00 (R2), item 2.25 (Estrutura Conceitual)
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (Análise Vertical e Horizontal), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q53 (gab. A, preliminar), análise horizontal · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q53]] e FCC 2026 ISS Manaus (Específicos) Q54 (gab. C, preliminar), análise vertical da DRE · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q54]] e FCC 2026 ISS Manaus (Específicos) Q58 (gab. E, preliminar), análise horizontal e vertical conjuntas · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q58]].
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (Análise Vertical e Horizontal), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q53 (gab. A, preliminar), análise horizontal · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q53]] e FCC 2026 ISS Manaus (Específicos) Q54 (gab. C, preliminar), análise vertical da DRE · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q54]] e FCC 2026 ISS Manaus (Específicos) Q58 (gab. E, preliminar), análise horizontal e vertical conjuntas · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q58]].
 >
 > > [!question]- 24/09 (mesma captura, sem hora registrada) · Contabilidade Geral · CEBRASPE (TCE-MG 2018) — A característica principal da Análise Horizontal
 > > TEC #725425. A principal característica da análise horizontal das demonstrações financeiras de uma empresa é
@@ -1772,7 +1776,7 @@ tags:
 > > > [[P1 - Contabilidade Geral#Análise Vertical e Horizontal|P1 — Análise Vertical e Horizontal]] — mesmo bloco da questão anterior.
 > > > **Fonte:** TEC (comentário da questão)
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (Análise Vertical e Horizontal), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q53 (gab. A, preliminar), análise horizontal · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q53]] e FCC 2026 ISS Manaus (Específicos) Q54 (gab. C, preliminar), análise vertical da DRE · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q54]] e FCC 2026 ISS Manaus (Específicos) Q58 (gab. E, preliminar), análise horizontal e vertical conjuntas · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q58]].
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (Análise Vertical e Horizontal), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q53 (gab. A, preliminar), análise horizontal · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q53]] e FCC 2026 ISS Manaus (Específicos) Q54 (gab. C, preliminar), análise vertical da DRE · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q54]] e FCC 2026 ISS Manaus (Específicos) Q58 (gab. E, preliminar), análise horizontal e vertical conjuntas · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q58]].
 >
 > > [!question]- 24/09 (mesma captura, sem hora registrada) · Contabilidade Geral · IBAM (Auditor Fiscal Tributos Municipais — Pref Santos 2016) — Qual análise mede a participação de cada elemento no Ativo Total
 > > TEC #1105238. No tocante à análise de demonstrações contábeis, a análise de balanço objetiva uma avaliação da situação da empresa em seus aspectos econômicos, financeiros e patrimoniais. Nesse contexto, a análise que procura evidenciar a participação de cada elemento patrimonial do Ativo e do Passivo em relação ao Ativo Total, é denominada de Análise:
@@ -1798,7 +1802,7 @@ tags:
 > > > [[P1 - Contabilidade Geral#Análise Vertical e Horizontal|P1 — Análise Vertical e Horizontal]] — mesmo bloco.
 > > > **Fonte:** TEC (comentário da questão, cita Renata Freitas de Camargo)
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (Análise Vertical e Horizontal), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q53 (gab. A, preliminar), análise horizontal · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q53]] e FCC 2026 ISS Manaus (Específicos) Q54 (gab. C, preliminar), análise vertical da DRE · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q54]] e FCC 2026 ISS Manaus (Específicos) Q58 (gab. E, preliminar), análise horizontal e vertical conjuntas · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q58]].
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (Análise Vertical e Horizontal), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q53 (gab. A, preliminar), análise horizontal · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q53]] e FCC 2026 ISS Manaus (Específicos) Q54 (gab. C, preliminar), análise vertical da DRE · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q54]] e FCC 2026 ISS Manaus (Específicos) Q58 (gab. E, preliminar), análise horizontal e vertical conjuntas · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q58]].
 >
 > > [!question]- 24/09 (mesma captura, sem hora registrada) · Contabilidade Geral · CEBRASPE (SEFAZ RS 2018) — Descobrir o valor do Estoque a partir dos quatro índices de liquidez
 > > TEC #731820. Na fiscalização dos estoques de uma empresa, o técnico tributário responsável recebeu apenas as seguintes informações: a empresa possui R$ 100 de passivo não circulante; a empresa possui R$ 100 de ativo não circulante (realizável a longo prazo); a empresa não possui despesas pagas antecipadamente. Os índices de liquidez calculados foram: geral 2,0 · corrente 4,0 · seca 2,8 · imediata 2,8. Nesse caso, o valor dos estoques da empresa é igual a
@@ -1917,6 +1921,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Contabilidade Geral#Índices de Endividamento (Estrutura de Capital)|Endividamento]] · [[P1 - Contabilidade Geral#Índices de Liquidez|Liquidez]] · [[P1 - Contabilidade Geral#Índices de Rentabilidade e Lucratividade (margens)|Rentabilidade]] — os três blocos que a questão combina.
 > > > **Fonte:** TEC (comentário da questão)
+> >
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q39 (gab. C, oficial), indicadores de solvência de longo prazo · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q39]]
 >
 > > [!question]- 24/09 (mesma captura, sem hora registrada) · Contabilidade Geral · CEBRASPE (Pref Maringá 2022) — ROE, ROI e Margem Operacional Líquida: julgamento de itens com cálculo
 > > TEC #2270071. Balanço patrimonial comparativo X1 × X0 (Circulante, Não circulante, PL) + receita operacional líquida, lucro operacional líquido e **ativo total médio** de cada ano. Julgue: I) o ROE cresceu mais de 25%; II) o ROI (margem de lucro × giro dos ativos) teve evolução favorável superior a 10%; III) a margem operacional líquida (MOL) variou menos de 1%.
@@ -1976,7 +1982,7 @@ tags:
 > > > [[P1 - Contabilidade Geral#Capital de Giro e Necessidade de Capital de Giro (NCG)|P1 — Capital de Giro]] · [[P1 - Contabilidade Geral#Índices de Endividamento (Estrutura de Capital)|Estrutura de Capital]] — os dois polos da questão.
 > > > **Fonte:** internet — teoria padrão de finanças corporativas (Insper, artigos ABEPRO/CBC sobre decisões de investimento × estrutura de capital); TEC não publicou comentário para esta questão.
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (Capital de Giro e Necessidade de Capital de Giro (NCG)), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q81 (gab. C, preliminar), índices de liquidez, CCL e NCG · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q81]] e FCC 2026 ISS Manaus (Específicos) Q56 (gab. B, preliminar), alongar dívida: CCL e custo · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q56]].
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (Capital de Giro e Necessidade de Capital de Giro (NCG)), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q81 (gab. C, preliminar), índices de liquidez, CCL e NCG · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q81]] e FCC 2026 ISS Manaus (Específicos) Q56 (gab. B, preliminar), alongar dívida: CCL e custo · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q56]]. · Também 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q39 (gab. C, oficial), indicadores de solvência de longo prazo · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q39]]
 >
 > > [!question]- 24/09 (mesma captura, sem hora registrada) · Contabilidade Geral · CEBRASPE (MPC TCE-PA 2019) — Economia ao alongar o prazo de pagamento (ciclo de caixa)
 > > TEC #972199. Uma empresa quita suas contas a pagar no décimo dia após a compra (PMPC = 10). O prazo médio de recebimento é de 30 dias (PMRV = 30) e a idade média do estoque é de 40 dias (PMRE = 40). Atualmente, a empresa investe R$ 36 milhões em seu ciclo operacional e analisa um plano que estenda o PMPC em 20 dias. A empresa obtém 10% a.a. em suas aplicações. Considerando que não há desconto por pagamento antecipado e que o ano tem 360 dias, o resultado final da economia obtida com o plano será igual a
@@ -2013,7 +2019,7 @@ tags:
 > > > [[P1 - Contabilidade Geral#Ciclo Operacional e Ciclo Financeiro|P1 — Ciclo Operacional e Ciclo Financeiro]] — grifado agora: nenhum trecho a marcar (fórmula pura, sem lei seca). Boa questão para revisar: liga ciclo financeiro a investimento em capital de giro, algo que o bloco do cofre menciona só conceitualmente ("mais Necessidade de Capital de Giro") sem o passo numérico de regra de três — vale completar na próxima revisão.
 > > > **Fonte:** TEC (comentário da questão)
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** ✅ Condiz — FCC 2026 ISS Manaus (Específicos) Q55 (gab. B, preliminar), ciclo operacional e ciclo de caixa · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q55]], cobrou a mesma regra.
+> > **Prova anterior (05/12 · 20 provas absorvidas):** ✅ Condiz — FCC 2026 ISS Manaus (Específicos) Q55 (gab. B, preliminar), ciclo operacional e ciclo de caixa · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q55]], cobrou a mesma regra.
 >
 > > [!question]- 24/09 (mesma captura, sem hora registrada) · Contabilidade Geral · FGV (CGM Cuiabá 2025) — Mudança de recebimento à vista para a prazo: qual índice é impactado de verdade
 > > TEC #3231483. Em 2023, uma loja de roupas vendia mediante recebimento à vista, apenas. Em 2024, a loja começou a realizar vendas com recebimento a prazo, em até 60 dias. Em relação ao impacto direto no cálculo dos indicadores da loja, analise: I. Liquidez imediata; II. Liquidez seca; III. Margem bruta; IV. Margem líquida; V. Endividamento geral. A mudança no modo de recebimento das vendas impacta diretamente o que se afirma em:
@@ -2040,6 +2046,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Contabilidade Geral#Índices de Liquidez|Liquidez]] · [[P1 - Contabilidade Geral#Índices de Rentabilidade e Lucratividade (margens)|Margens]] · [[P1 - Contabilidade Geral#Índices de Endividamento (Estrutura de Capital)|Endividamento]] — os três blocos testados juntos.
 > > > **Fonte:** TEC (comentário da questão)
+> >
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q39 (gab. C, oficial), indicadores de solvência de longo prazo · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q39]]
 >
 > > [!question]- 24/09 (mesma captura, sem hora registrada) · Contabilidade Geral · CEBRASPE (SEFAZ RJ 2025) — Qual fórmula de índice está correta
 > > TEC #3385424. No que diz respeito à análise do balanço patrimonial, assinale a opção correta.
@@ -2072,6 +2080,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Contabilidade Geral#Índices de Endividamento (Estrutura de Capital)|P1 — Índices de Endividamento]] — **corrigido agora**: a fórmula da Imobilização do PL/IRNC estava simplificada como "ANC / PL" na primeira versão do bloco (escrita nesta mesma sessão, antes de eu ver esta questão); ajustada para "(Investimentos + Imobilizado + Intangível) / PL", confirmada também na internet.
 > > > **Fonte:** TEC (comentário da questão) · confirmação internet (Suno/Mais Retorno — grau de imobilização do PL exclui Realizável a Longo Prazo)
+> >
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q39 (gab. C, oficial), indicadores de solvência de longo prazo · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q39]]
 >
 > > [!question]- 24/09 (mesma captura, sem hora registrada) · Contabilidade Geral · CEBRASPE (CAGE RS 2018) — Interpretar um Grau de Alavancagem Financeira de 1,35
 > > TEC #594195. Se o grau de alavancagem financeira de determinada sociedade anônima for igual a 1,35, isso significa que
@@ -2105,7 +2115,7 @@ tags:
 > > > [[P1 - Contabilidade Geral#Alavancagem Operacional × Alavancagem Financeira|P1 — Alavancagem Financeira]] — grifado agora: nenhum trecho a marcar (fórmula pura). A nota já tinha a fórmula GAF = ROE/ROA; esta questão confirma a fórmula alternativa (LAJIR/(LAJIR−Desp. Financeiras)), equivalente.
 > > > **Fonte:** TEC (comentário da questão, cita Natália Diniz e Assaf Neto)
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** ✅ Condiz — FCC 2026 ISS Manaus (Específicos) Q59 (gab. A, preliminar), alavancagem financeira · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q59]], cobrou a mesma regra.
+> > **Prova anterior (05/12 · 20 provas absorvidas):** ✅ Condiz — FCC 2026 ISS Manaus (Específicos) Q59 (gab. A, preliminar), alavancagem financeira · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q59]], cobrou a mesma regra.
 >
 > > [!question]- 24/09 (mesma captura, sem hora registrada) · Contabilidade Geral · FGV (Sefaz AM 2022) — Interpretar um Grau de Alavancagem Operacional de 5,00
 > > TEC #1990637. Uma sociedade empresária que fabricava e vendia bonecas apresenta em determinado ano alavancagem operacional de 5,00. Isso significa que
@@ -2137,4 +2147,4 @@ tags:
 > > > [[P1 - Contabilidade Geral#Alavancagem Operacional × Alavancagem Financeira|P1 — Alavancagem Operacional × Financeira]] · [[P2 - Contabilidade Avançada e de Custos#- Alavancagem Operacional (GAO)|Avançada — Bloco C (GAO)]] — mesmo índice, duas notas ligadas.
 > > > **Fonte:** TEC (comentário da questão, cita material próprio de MBA em Controladoria e Finanças)
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (Alavancagem Operacional × Alavancagem Financeira), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q59 (gab. A, preliminar), alavancagem financeira · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q59]].
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (Alavancagem Operacional × Alavancagem Financeira), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q59 (gab. A, preliminar), alavancagem financeira · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q59]].

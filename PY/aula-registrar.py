@@ -36,7 +36,7 @@ Causa depois do registro (o Pedro responde na mensagem seguinte à correção):
   errada: d = não sabia, a = desatenção, e = exceção, ! = tinha certeza); depois roda aula-diario.py e
   erros-banco.py.
   itens[]   heading, conceito, resultado ("certa" | "errada" | "certa-motivo-errado"), angulo, marcou, gab,
-            estilo (padrão "FCC"), conf ("!" | "?" | ""), nivel, questao (questão leve de caderno: /caderno e /slot)
+            estilo (padrão: BANCA_ALVO de PY/banca_alvo.py, hoje "FGV"), conf ("!" | "?" | ""), nivel, questao (questão leve de caderno: /caderno e /slot)
             item combinado: em vez de heading/conceito/resultado, "pontos": [{heading, conceito, resultado}, …]
   itens[].erro (obrigatório em errada e certa-motivo-errado):
             caderno ("ERRO DIREITO TRIBUTÁRIO"), materia (rótulo do título), tema, resumo,
@@ -52,6 +52,10 @@ import subprocess
 import sys
 from datetime import datetime
 from pathlib import Path
+import sys as _sys
+from pathlib import Path as _Path
+_sys.path.insert(0, str(_Path(__file__).resolve().parent))
+from banca_alvo import BANCA_ALVO, BANCAS_BANCO  # noqa: E402
 
 VAULT = Path(__file__).resolve().parent.parent
 PY = Path(__file__).resolve().parent
@@ -160,7 +164,7 @@ def bloco(tipo_titulo, texto):
 
 def entrada_erro(item, e, pts, dia, hora, origem):
     marcou, gab = str(item.get("marcou", "")).strip(), str(item.get("gab", "")).strip()
-    estilo = item.get("estilo", "FCC")
+    estilo = item.get("estilo", BANCA_ALVO)
     rot = "drill" if estilo == "drill" else f"estilo {estilo}"
     titulo = (f"> [!question]- {dia} {hora} · {e['materia']} · Treino de {e['tema']} pela {origem} "
               f"({rot}, item ilustrativo, sem lastro de prova) — {e['resumo']}")
@@ -463,7 +467,7 @@ def main():
         for p in pts:
             h, nota, heading = link(p["heading"])
             conferir_heading(nota, heading)
-            linhas_log.append([lote, h, celula(p["conceito"]), celula(item.get("estilo", "FCC")),
+            linhas_log.append([lote, h, celula(p["conceito"]), celula(item.get("estilo", BANCA_ALVO)),
                                celula(item.get("angulo")), celula(item.get("marcou")), celula(item.get("gab")),
                                p["resultado"], cad_link if p["resultado"] != "certa" else "—",
                                celula(item.get("conf")), celula(item.get("nivel")), celula(item.get("questao")), "",

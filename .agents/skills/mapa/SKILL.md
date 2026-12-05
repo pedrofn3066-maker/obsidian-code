@@ -34,7 +34,7 @@ Se não der para saber o ramo ou o alvo, pergunte numa linha com opção clicáv
 
 Regras da árvore:
 
-- **Raiz** = o tema em até 5 palavras. **Ramos** = sub-headings ou os eixos que a FCC cobra (quem, prazo, marco inicial, exceção, consequência). **Folhas** = a regra, curta.
+- **Raiz** = o tema em até 5 palavras. **Ramos** = sub-headings ou os eixos que a banca cobra (quem, prazo, marco inicial, exceção, consequência). **Folhas** = a regra, curta.
 - Caixa com **até 12 palavras**: palavra-chave, número, prazo. Nada de frase de lei inteira nem texto de questão (enunciado e alternativas não entram).
 - **Lastro**: toda caixa sai do material do Passo 1. Fato que não está no cofre não entra; não complete de cabeça artigo, prazo ou alíquota.
 - **Tipos** (cor): `regra` (verde, o certo), `erro` (vermelho, o que ele marcou), `pegadinha` (laranja, o detalhe que a banca troca), `lei` (azul, artigo), `ponte` (cinza, outra nota). No ramo **erros**, cada erro vira o par `erro` → `regra` sob o heading onde mora, e reincidência (mesmo ponto errado 2+ vezes) ganha "(2×)" no texto.

@@ -81,6 +81,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Língua Portuguesa#Coesão, coerência]]
 > > > **Fonte:** MATERIAS/P1 - Língua Portuguesa.md:90
+> >
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q3 (gab. B, oficial), redundância: 'respectivamente nessa ordem' · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q3]]; FGV 2023 RFB (Gerais) Q5 (gab. A, oficial), relação lógica entre períodos · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q5]]; FGV 2023 RFB (Gerais) Q10 (gab. E, oficial), repetição intencional (quiasmo) · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q10]]
 
 ### 08/10
 
@@ -190,7 +192,7 @@ tags:
 > > > [[P1 - Língua Portuguesa#Regência e crase]] — a seção só tem o quadro de crase (proibida antes de infinitivo) e [[P1 - Língua Portuguesa#Forma nominal não perde transitividade]]. A regência de "retornar" e "servir" e a distinção direto × indireto × ligação **não estão no cofre**.
 > > > **Fonte:** comentário do TEC (#1104993).
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — a FCC 2026 SEFAZ-MT (FTE, Gerais e Básicos) Q5 (gab. C, preliminar) cobrou a regência de «carecer de» na substituição de elementos, outro verbo da mesma lista de regência · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q5]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — a FCC 2026 SEFAZ-MT (FTE, Gerais e Básicos) Q5 (gab. C, preliminar) cobrou a regência de «carecer de» na substituição de elementos, outro verbo da mesma lista de regência · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q5]] · Também 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q8 (gab. A, oficial), preposição 'a': objeto direto preposicionado · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q8]]
 >
 > > [!question]- 08/10 (mesma captura, sem hora registrada) · Português · IBAM (AFTM, Pref. Santos, 2016, #1105160) — Classificar o desvio: concordância nominal e ortografia (ç)
 > > Em cada um dos parágrafos do texto foi realizada uma alteração, de modo que, em cada um deles passou a constar um desajustamento no que tange ao padrão culto de nossa língua. Tais desvios foram corretamente apontados em qual alternativa?
@@ -251,6 +253,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Língua Portuguesa#Coesão, coerência]] — a nota cobre pronome ("cujo", "este/esse") e anáfora, não as relações lógicas entre trechos (causa, conclusão, exemplo): **não estão no cofre**. Interpretação de Textos pesa 32,8% da prova (dom 4 no VINTEUM), mas a seção [[P1 - Língua Portuguesa#Interpretação e compreensão de texto]] está vazia.
 > > > **Fonte:** comentário do TEC (#2575549).
+> >
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q1 (gab. C, oficial), progressão do texto histórico · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q1]]; FGV 2023 RFB (Gerais) Q2 (gab. B, oficial), opinião travestida de informação geral · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q2]]; FGV 2023 RFB (Gerais) Q4 (gab. D, oficial), estrutura do parágrafo (inadequada) · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q4]]; FGV 2023 RFB (Gerais) Q3 (gab. B, oficial), redundância: 'respectivamente nessa ordem' · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q3]]; FGV 2023 RFB (Gerais) Q5 (gab. A, oficial), relação lógica entre períodos · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q5]]; FGV 2023 RFB (Gerais) Q10 (gab. E, oficial), repetição intencional (quiasmo) · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q10]]
 
 ### 03/10
 
@@ -359,6 +363,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Língua Portuguesa#Interpretação e compreensão de texto]] — heading existe mas está vazio; inferência e comando negativo **não estão no cofre**.
 > > > **Fonte:** TEC #2833006 (sem comentário publicado) · gabarito do TEC e leitura do texto-base · (sem fonte no cofre)
+> >
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q1 (gab. C, oficial), progressão do texto histórico · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q1]]; FGV 2023 RFB (Gerais) Q2 (gab. B, oficial), opinião travestida de informação geral · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q2]]; FGV 2023 RFB (Gerais) Q4 (gab. D, oficial), estrutura do parágrafo (inadequada) · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q4]]
 >
 > > [!question]- 03/10 (mesma captura, sem hora registrada) · Português · IBAM (Auditor, Pref. Guarujá, 2023) — Interpretação: crítica inferida de uma charge
 > > *(a charge não veio no export do TEC.)* A charge a seguir será utilizada na resolução da questão. Da charge apresentada podemos inferir uma crítica:
@@ -376,6 +382,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Língua Portuguesa#Interpretação e compreensão de texto]] — heading existe mas está vazio.
 > > > **Fonte:** TEC #2832981 (sem comentário publicado) · gabarito do TEC · (sem fonte confirmada)
+> >
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q1 (gab. C, oficial), progressão do texto histórico · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q1]]; FGV 2023 RFB (Gerais) Q2 (gab. B, oficial), opinião travestida de informação geral · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q2]]; FGV 2023 RFB (Gerais) Q4 (gab. D, oficial), estrutura do parágrafo (inadequada) · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q4]]
 >
 > > [!question]- 03/10 (mesma captura, sem hora registrada) · Português · IBAM (Controlador Interno, Pref. Piracaia, 2019) — Vocativo, "obrigado", "para" de finalidade e imperativo
 > > Analise as proposições a seguir.
@@ -456,6 +464,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Língua Portuguesa#Interpretação e compreensão de texto]] — heading existe mas está vazio; argumentativo x expositivo e progressão dedutiva não estão no cofre.
 > > > **Fonte:** TEC #4172034 (sem comentário publicado) · gabarito do TEC · (sem fonte no cofre)
+> >
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q1 (gab. C, oficial), progressão do texto histórico · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q1]]; FGV 2023 RFB (Gerais) Q2 (gab. B, oficial), opinião travestida de informação geral · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q2]]; FGV 2023 RFB (Gerais) Q4 (gab. D, oficial), estrutura do parágrafo (inadequada) · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q4]]
 
 ### 26/09
 
@@ -522,7 +532,7 @@ tags:
 > > > [[P1 - Língua Portuguesa#Coesão, coerência]] — cobre pronomes demonstrativos catafóricos/anafóricos, mas não a classificação de Koch (referencial gramatical/lexical x sequencial) cobrada aqui; parcial.
 > > > **Fonte:** cofre (parcial) `MATERIAS/P1 - Língua Portuguesa.md:56` · comentário do TEC (classificação de Koch, fora do cofre)
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — IBAM 2026 Guarulhos Q8 (gab. B, preliminar) cobrou coesão referencial pela anáfora (tal, essa, por isso não abrem o parágrafo; ordem problema, causa, consequência, proposta), não a classificação de Koch · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q8]]; IBAM 2026 São Vicente Q5 também cobrou coesão, como causa e consequência entre períodos; nenhuma das 9 provas cobrou a classificação referencial gramatical x lexical x sequencial por inteiro; a IBAM 2026 Guarulhos Agente de Fiscalização Q3 (gab. B, oficial) cobrou 'esse/essa' como coesão referencial anafórica (D e E) e 'um dos' como coesão sequencial (B, a incorreta) · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q3]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — IBAM 2026 Guarulhos Q8 (gab. B, preliminar) cobrou coesão referencial pela anáfora (tal, essa, por isso não abrem o parágrafo; ordem problema, causa, consequência, proposta), não a classificação de Koch · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q8]]; IBAM 2026 São Vicente Q5 também cobrou coesão, como causa e consequência entre períodos; nenhuma das 9 provas cobrou a classificação referencial gramatical x lexical x sequencial por inteiro; a IBAM 2026 Guarulhos Agente de Fiscalização Q3 (gab. B, oficial) cobrou 'esse/essa' como coesão referencial anafórica (D e E) e 'um dos' como coesão sequencial (B, a incorreta) · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q3]] · Também 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q3 (gab. B, oficial), redundância: 'respectivamente nessa ordem' · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q3]]; FGV 2023 RFB (Gerais) Q5 (gab. A, oficial), relação lógica entre períodos · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q5]]; FGV 2023 RFB (Gerais) Q10 (gab. E, oficial), repetição intencional (quiasmo) · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q10]]
 >
 > > [!question]- 26/09 (mesma captura, sem hora registrada) · Português · IBAM (Analista de Controle Interno, Pref. Caruaru, 2025) — Objetivo principal do texto: ideia que permeia todo o texto
 > > Notícia (resumida): reportagem anuncia que o Rio de Janeiro sediará, em novembro de 2025, o Prêmio Earthshot (premiação ambiental britânica), no mesmo mês em que o Brasil recebe a COP30 em Belém; o texto detalha o funcionamento do prêmio, números de edições anteriores e a iluminação de pontos turísticos do Rio para celebrar o anúncio.
@@ -546,7 +556,7 @@ tags:
 > > > [[P1 - Língua Portuguesa#Interpretação e compreensão de texto]] — heading existe mas está vazio; não está no cofre.
 > > > **Fonte:** comentário do TEC · (sem fonte no cofre)
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — IBAM 2026 Guarulhos cobrou a ideia central por outros ângulos: Q5 (gab. A, preliminar: tese do texto, com B a E elegendo um plano isolado do texto) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q5]] e Q14 (gab. C, preliminar: percurso argumentativo concessão-restrição, com as demais atribuindo ao autor posição que o texto não sustenta) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q14]]; o distrator que você marcou aqui (elogio que o texto não faz) é do mesmo tipo: extrapola o texto. Ver também IBAM 2026 São Vicente Q6 (tese central) e IBAM 2025 Mauá Q4 e Q8 (tema central)
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — IBAM 2026 Guarulhos cobrou a ideia central por outros ângulos: Q5 (gab. A, preliminar: tese do texto, com B a E elegendo um plano isolado do texto) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q5]] e Q14 (gab. C, preliminar: percurso argumentativo concessão-restrição, com as demais atribuindo ao autor posição que o texto não sustenta) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q14]]; o distrator que você marcou aqui (elogio que o texto não faz) é do mesmo tipo: extrapola o texto. Ver também IBAM 2026 São Vicente Q6 (tese central) e IBAM 2025 Mauá Q4 e Q8 (tema central) · Também 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q1 (gab. C, oficial), progressão do texto histórico · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q1]]; FGV 2023 RFB (Gerais) Q2 (gab. B, oficial), opinião travestida de informação geral · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q2]]; FGV 2023 RFB (Gerais) Q4 (gab. D, oficial), estrutura do parágrafo (inadequada) · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q4]]
 
 ## 📎 Anotações antigas (por banca)
 

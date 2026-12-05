@@ -32,6 +32,24 @@ Grade padrão: 6h/dia, 42h/semana.
 
 Domingo: S1+S2+S3 viram um simulado de 80 questões em prova FCC já absorvida (CE, GO; SP e MT quando entrarem), alternando bloco específico e geral.
 
+## Grade semanal (matéria por dia × slot) — RFB (FGV)
+
+> [!info] Grade ativa desde 05/12/2026
+> Grade do foco atual, **Auditor-Fiscal da Receita Federal (FGV)**. O `PY/plano-dia.py` e o bloco "Hoje" do [[00 INÍCIO]] leem esta tabela pela data (`RFB_DESDE`); a do SEFAZ-RS acima vale só para datas anteriores. Mantenha o formato (cabeçalho `Dia`, colunas `S2`…`S5`) e o "RFB" no título da seção.
+> As matérias em esqueleto (Legislação Tributária Federal, Legislação Aduaneira, Comércio Internacional, Direito Previdenciário e Inglês) somam 42 de 140 questões da prova de 2023 e ficam com o S2, que é o slot de leitura nova. Quantidades por matéria em [[RFB#2. Matriz de cobertura]].
+
+| Dia     | S2 · 90min                    | S3 · 90min                   | S4 · 60min                       | S5 · 90min                       |
+| ------- | ----------------------------- | ---------------------------- | -------------------------------- | -------------------------------- |
+| Segunda | Legislação Tributária Federal | Direito Tributário           | Constitucional e Administrativo  | Fluência de Dados e TI           |
+| Terça   | Legislação Aduaneira          | Contabilidade Geral e Pública | Direito Previdenciário          | Português e Inglês               |
+| Quarta  | Legislação Tributária Federal | Comércio Internacional       | Auditoria                        | Estatística e RLM                |
+| Quinta  | Legislação Aduaneira          | Direito Tributário           | Economia e Finanças Públicas     | Administração Geral e Pública    |
+| Sexta   | Direito Previdenciário        | Comércio Internacional       | Constitucional e Administrativo  | Fluência de Dados e TI           |
+| Sábado  | Legislação Tributária Federal | Contabilidade Geral e Pública | Inglês                          | Discursiva jurídica              |
+| Domingo | Simulado FGV                  | Simulado FGV                 | Correção com caderno de erros — 2h | Fechamento da semana — 1h      |
+
+Domingo: simulado com a prova da FGV de 2023 (manhã ou tarde, alternando) e, depois, com outras provas fiscais da FGV quando entrarem em `Questoes/Provas/`.
+
 ## Datas do protocolo
 
 - **Início do ciclo do SEFAZ-RS**: 19/10/2026 (segunda-feira).

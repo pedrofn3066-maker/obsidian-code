@@ -4,9 +4,14 @@ bloco: Finanças Públicas
 revisado:
 prova: I
 peso: 2
-pontos: 0
+pontos: 6
 origem: CE 2026
-prioridade: complementar
+prioridade: importante
+pontos_rs: 0
+peso_rs: 2
+prioridade_rs: complementar
+prova_rs: I
+foco: RFB 2023 (FGV) · desde 2026-12-05
 ---
 
 # Micro e Finanças Públicas
@@ -354,7 +359,7 @@ Exemplos do PDF: com p₁ de R$ 3 para R$ 5, o máximo do bem 1 cai de 100 para 
 > [[#Custos]] — a linha de isocusto da firma (inclinação −w/r) é o análogo da restrição orçamentária.
     
 ### Preferências e Curvas de Indiferença
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1618?indice=1&materia=1605)
 
 *Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 3 "Teoria do Consumidor" (Prof. Celso Natale). As páginas citadas são as do PDF. Incidência em prova: ALTA (preferências, p. 19).*
@@ -387,6 +392,16 @@ Funções de utilidade típicas (p. 32–33):
 | Complementares perfeitos (1 para 1) | U = min(q₁, q₂) | utilidade = menor quantidade (número de pares que se forma) |
 | Complementares em outra proporção | U = min(q₁, a·q₂) | "a" é a proporção em que os bens são consumidos juntos |
 | Cobb-Douglas | U = q₁ᵃ · q₂ᵇ | gera curvas bem-comportadas: convexas e decrescentes, TMS decrescente (p. 36) |
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q33 (gab. B · oficial)
+> **Trecho usado:** "Substitutos perfeitos | U = q₁ + q₂"
+> **Como cobrou:** conceito — Substitutos perfeitos; a certa é "(B) podem ser representados por uma função utilidade linear."
+> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q33]]
+
+> [!tip]- Lupa de prova: Substitutos perfeitos
+> **O padrão:** a FGV cobrou por conceito (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 1 prova(s) de outras bancas.
+> **A armadilha:** **(A)** a TMS é constante, mas só vale −1 se a troca for 1 por 1; **(C)** e **(D)** descrevem complementares perfeitos; **(E)** TMS nula ou infinita também é de complementares.
+> **Como resolver:** volte ao trecho da nota: "Substitutos perfeitos | U = q₁ + q₂".
 
 Exemplo do PDF (p. 33): U = min(q₁, ½·q₂) com 6 saquinhos e 8 litros → min(6, 4) = 4 sucos.
 
@@ -779,7 +794,7 @@ O <mark>CVMe mínimo é o preço de encerramento</mark>, e a firma só produz no
 > [[#Custos]] — o CMg corta o CVMe e o CMe nos mínimos, e o lucro econômico inclui o custo de oportunidade. [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Gerais)#Q94]] — lucro econômico zero no longo prazo considerando o custo de oportunidade. [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q58]] — receita e custo marginais na concorrência perfeita. [[#- Demanda e Oferta;]] — a oferta de mercado como soma horizontal.
 
 ### Monopólio e monopsônio
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 *Fonte: cap. 7 "Poder de mercado: monopólio, monopsônio" (Prof. Celso Natale). As páginas citadas são as do PDF.*
 
@@ -815,6 +830,11 @@ Enquanto a RMg é positiva a RT cresce; negativa, a RT cai. Relação com a elas
 **Maximização e preço (p. 13–22).** Produz onde <mark>RMg = CMg</mark> e cobra o preço da curva de demanda nessa quantidade (CEBRASPE/FUNPRESP, Certo, p. 14). Regra de determinação do preço (p. 17): <mark>p = CMg ÷ (1 − 1/|EPD|)</mark>. Quanto mais elástica a demanda, mais o preço se aproxima do CMg; com EPD infinita (concorrência perfeita), p = CMg. Exemplo do PDF (p. 18), CMg = 5: com EPD = 100, p = 5,05; com EPD = 1,1, p = 55,55. A margem sobre o CMg é o <mark>mark-up</mark>: p/CMg = 1 ÷ (1 − 1/|EPD|).
 
 **Índice de Lerner (p. 19).** <mark>L = (p − CMg) ÷ p</mark>, entre 0 e 1. Zero quando p = CMg (sem poder de monopólio, mercado competitivo); perto de 1, grande poder de monopólio.
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q34 (gab. C · oficial)
+> **Trecho usado:** "L = (p − CMg) ÷ p"
+> **Como cobrou:** conceito — Monopólio: mark-up e elasticidade; a certa é "(C) o preço será cada vez maior do que o custo marginal, quanto mais inelástica for a demanda."
+> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q34]]
 
 > [!tip]- Lupa: receita marginal, mark-up e Lerner
 > **A ideia em uma frase.** O poder do monopolista depende de quão pouco o consumidor reage ao preço: demanda menos elástica, preço mais acima do custo marginal.

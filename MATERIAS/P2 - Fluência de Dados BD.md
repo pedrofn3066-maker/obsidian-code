@@ -2,11 +2,16 @@
 disciplina: Fluência de Dados BD
 bloco: Fluência de Dados
 revisado:
-prova: II
-peso: 3
+prova: I
+peso: 2
 pontos: 0
 origem: CE 2026 (novidade FCC)
 prioridade: importante
+pontos_rs: 0
+peso_rs: 3
+prioridade_rs: importante
+prova_rs: II
+foco: RFB 2023 (FGV) · desde 2026-12-05
 ---
 
 # Fluência de Dados
@@ -1305,6 +1310,11 @@ Isso significa que não oferecem consultas complexas. Essas consultas simples n�
 
 
 ## Python
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q78 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Python: iterador com __iter__/__next__; a certa é "(C) 16"
+> **Lastro:** PDF p. 19 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q78]]
 
 
 

@@ -334,6 +334,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Características e classificação da competência]]
 > > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:1088` · LC 101/2000, art. 11
+> >
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Específicos) Q27 (gab. B, oficial), anuidades de conselhos: parafiscalidade · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q27]]
 >
 > > [!question]- 20/11 15:03 · Direito Tributário · Treino de ITBI pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — fato gerador só no registro no RGI
 > > Ana assina promessa de compra e venda de um imóvel, quita o preço e registra o contrato em títulos e documentos. A escritura só é registrada no Registro de Imóveis um ano depois. O fato gerador do ITBI ocorre:
@@ -380,6 +382,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Características e classificação da competência]]
 > > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:1104` · CF, art. 154, II; CTN, art. 76
+> >
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Específicos) Q27 (gab. B, oficial), anuidades de conselhos: parafiscalidade · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q27]]
 >
 > > [!question]- 20/11 15:03 · Direito Tributário · Treino de ITBI pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — imunidade só até o capital subscrito; excedente paga
 > > O sócio subscreve R$ 200 mil de capital e o integraliza com um imóvel de R$ 500 mil. Os R$ 300 mil restantes vão para reserva de capital. A sociedade não tem atividade imobiliária preponderante. O ITBI:
@@ -422,6 +426,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Características e classificação da competência]]
 > > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:1106`
+> >
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Específicos) Q27 (gab. B, oficial), anuidades de conselhos: parafiscalidade · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q27]]
 >
 > > [!question]- 20/11 15:03 · Direito Tributário · Treino de ISS pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — SV 31: locação de bem móvel fora; serviço junto entra
 > > Sobre o ISS e a locação de bens móveis, é **correto**:
@@ -491,6 +497,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Constituição do crédito e lançamento (LC 236/2026)]]
 > > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:2091` e `:2094` · Resumo Crédito Tributário, p. 25
+> >
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Específicos) Q30 (gab. E, oficial), decadência no lançamento por homologação com pagamento parcial · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q30]]
 >
 > > [!question]- 18/11 14:13 · Direito Tributário · Treino de lançamento (LC 236/2026) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — pagamento parcial: decadência do fato gerador
 > > Num tributo sujeito a lançamento por homologação, houve pagamento parcial, sem dolo, fraude ou simulação. O prazo decadencial para lançar a diferença conta-se:
@@ -523,6 +531,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Constituição do crédito e lançamento (LC 236/2026)]]
 > > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:2101` e `:2105` · Resumo Crédito Tributário, p. 36
+> >
+> > **Prova anterior (05/12 · 20 provas absorvidas):** ✅ Condiz — FGV 2023 RFB (Específicos) Q30 (gab. E, oficial), decadência no lançamento por homologação com pagamento parcial · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q30]], cobrou a mesma regra
 >
 > > [!question]- 18/11 14:38 · Direito Tributário · Treino de suspensão: depósito do montante integral pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — sem mérito, depósito converte-se em renda
 > > Sobre o depósito do montante integral, é **correto** afirmar:
@@ -544,6 +554,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Art. 151 atualizado (LC 236/2026), parcelamento e depósito]]
 > > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:2159` · Resumo Suspensão, p. 19–23
+> >
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Específicos) Q29 (gab. A, oficial), parcelamento (art. 155-A do CTN) · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q29]]
 
 ### 17/11
 
@@ -1339,6 +1351,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#5.4. Efeitos da Medida Cautelar Fiscal]] (`MATERIAS/P2 - Direito Tributário.md:6672`) · grifei em vermelho "somente sobre os bens do ativo permanente" · a substituição (art. 10) e o art. 15 não estão na nota ([[P2 - Direito Tributário#5. Medida Cautelar Fiscal]]), candidatos ao /triar-inbox
 > > > **Fonte:** `.vault-meta/pdf-md/L8397.md:58, 88-89, 104` (Lei 8.397/1992, arts. 4º, § 1º, 10 e 15)
+> >
+> > **Prova anterior (05/12 · 20 provas absorvidas):** ✅ Condiz — FGV 2023 RFB (Específicos) Q34 (gab. B, oficial), medida cautelar fiscal (Lei 8.397/92) · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q34]], cobrou a mesma regra
 
 ### 08/11
 
@@ -2647,7 +2661,7 @@ tags:
 > > > [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]] (`MATERIAS/P2 - Direito Tributário.md:2408` e `:2447`) · grifei em vermelho "administrações direta e indireta" no resumo e no texto literal do § 3º.
 > > > **Fonte:** treino /aula de 27/10/2026, lote 2, item 2.
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (Sigilo bancário e acesso do Fisco (LC 105/2001)), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q24 (gab. C, preliminar), LC 105/2001, art. 6º · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q24]].
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (Sigilo bancário e acesso do Fisco (LC 105/2001)), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q24 (gab. C, preliminar), LC 105/2001, art. 6º · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q24]].
 
 ### 26/10
 
@@ -2822,7 +2836,7 @@ tags:
 > > > [[P2 - Direito Tributário#Lançamento]] — a tabela de modalidades (linha 1488) já diz "retificação pelo contribuinte (para reduzir/excluir tributo): antes da notificação e com prova do erro; ou de ofício"; **grifei agora** "(para reduzir/excluir tributo)" (`g-cond`). O texto literal do art. 147 (caput e §§ 1º e 2º) **não está no cofre**, só o resumo da tabela.
 > > > **Fonte:** TEC #3565373 · comentário do TEC (cita CTN, art. 147, §§ 1º e 2º) · caderno C03 DTRIB (Ninja - FCC) - Guruja · cofre `MATERIAS/P2 - Direito Tributário.md:1488`
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (Lançamento), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q33 (gab. B, preliminar), lançamento no CTN · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q33]].
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (Lançamento), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q33 (gab. B, preliminar), lançamento no CTN · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q33]].
 >
 > > [!question]- 22/10 (mesma captura, sem hora registrada) · Direito Tributário · FCC (AFRE, SEFAZ-PI, 2025) — CTN, art. 147: retificação da declaração (mesma questão, alternativas embaralhadas)
 > > Em conformidade com o que estabelecia a legislação de determinado imposto, o contribuinte, na época devida, prestou à autoridade administrativa informações sobre matéria de fato, indispensáveis à efetivação do lançamento pela referida autoridade.
@@ -2857,7 +2871,7 @@ tags:
 > > > [[P2 - Direito Tributário#Lançamento]] — tabela "Por declaração" na linha 1488; ver a entrada anterior (#3565373) para o grifo e a lacuna do texto literal do art. 147.
 > > > **Fonte:** TEC #3561388 · comentário do TEC (cita CTN, art. 147, §§ 1º e 2º) · caderno C03 DTRIB (Ninja - FCC) - Guruja · cofre `MATERIAS/P2 - Direito Tributário.md:1488`
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (Lançamento), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q33 (gab. B, preliminar), lançamento no CTN · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q33]].
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (Lançamento), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q33 (gab. B, preliminar), lançamento no CTN · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q33]].
 
 ### 14/10
 
@@ -2883,7 +2897,7 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]]. Fonte: nota P2 Direito Tributário:1812 e 1862; CTN (PDF, p. 73-74). Item do /aula, inventado: o lastro é o dispositivo, não a questão.
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** ✅ Condiz — FCC 2025 SEFAZ-SP (Específicos) Q7 (gab. E, oficial) cobrou que o parcelamento com confissão do débito interrompe a prescrição, e as alternativas (A) e (D) aplicam à decadência a interrupção ou o início de prazo da prescrição, o mesmo tipo de troca do seu erro · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q7]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** ✅ Condiz — FCC 2025 SEFAZ-SP (Específicos) Q7 (gab. E, oficial) cobrou que o parcelamento com confissão do débito interrompe a prescrição, e as alternativas (A) e (D) aplicam à decadência a interrupção ou o início de prazo da prescrição, o mesmo tipo de troca do seu erro · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q7]]
 >
 > > [!question]- 14/10 · Direito Tributário · Treino de decadência e prescrição (estilo IBAM, item ilustrativo, sem lastro de prova) — data final da decadência: 31/12, não 1º/01
 > > (Assinale a correta) ISS de serviços prestados em 10/11/2018, nunca declarado nem pago, sem dolo. Em que data se completou o prazo decadencial?
@@ -2906,7 +2920,7 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]]. Fonte: nota P2 Direito Tributário:1811 e 1860; CTN (PDF, p. 73). Item do /aula, inventado: o lastro é o dispositivo, não a questão.
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** ✅ Condiz — FCC 2025 SEFAZ-SP (Específicos) Q3 (gab. D, oficial) cobrou a contagem do prazo decadencial do lançamento de ofício em caso de dolo, fraude ou simulação: a regra especial do primeiro dia do exercício seguinte, sem a contagem do fato gerador; as alternativas trocam a data-limite · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q3]] · **Também (23/10):** 🔶 Mesmo tópico, outro ângulo — a FCC 2026 SEFAZ-MT (FTE, Gerais e Básicos) Q43 (gab. A, preliminar) cobrou o **início** da contagem (1º dia do exercício seguinte), não a data final · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q43]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** ✅ Condiz — FCC 2025 SEFAZ-SP (Específicos) Q3 (gab. D, oficial) cobrou a contagem do prazo decadencial do lançamento de ofício em caso de dolo, fraude ou simulação: a regra especial do primeiro dia do exercício seguinte, sem a contagem do fato gerador; as alternativas trocam a data-limite · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q3]] · **Também (23/10):** 🔶 Mesmo tópico, outro ângulo — a FCC 2026 SEFAZ-MT (FTE, Gerais e Básicos) Q43 (gab. A, preliminar) cobrou o **início** da contagem (1º dia do exercício seguinte), não a data final · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q43]]
 >
 > > [!question]- 14/10 · Direito Tributário · Treino de decadência e prescrição (item ilustrativo, sem lastro de prova) — decadência: contar do exercício seguinte, não do fato gerador
 > > (Assinale a correta) Fato gerador em 15/08/2019; sem declaração, sem pagamento e sem dolo; lançamento notificado em 20/03/2025.
@@ -2930,7 +2944,7 @@ tags:
 > > > [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]]. Fonte: nota P2 Direito Tributário:1811 e 1860; CTN (PDF, p. 73, pdf-md linha 1834). Item do /aula, inventado: o lastro é o dispositivo, não a questão.
 > >
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** ✅ Condiz — FCC 2025 SEFAZ-SP (Específicos) Q3 (gab. D, oficial) cobrou a contagem do prazo decadencial do lançamento de ofício em caso de dolo, fraude ou simulação: a regra especial do primeiro dia do exercício seguinte, sem a contagem do fato gerador; as alternativas trocam a data-limite · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q3]] · **Também (23/10):** ✅ Condiz — a FCC 2026 SEFAZ-MT (FTE, Gerais e Básicos) Q43 (gab. A, preliminar) cobrou a mesma regra: sem pagamento antecipado, a decadência conta do 1º dia do exercício seguinte (art. 173, I): crédito indevido de 16/05/2023, início em 02/01/2024 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q43]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** ✅ Condiz — FCC 2025 SEFAZ-SP (Específicos) Q3 (gab. D, oficial) cobrou a contagem do prazo decadencial do lançamento de ofício em caso de dolo, fraude ou simulação: a regra especial do primeiro dia do exercício seguinte, sem a contagem do fato gerador; as alternativas trocam a data-limite · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q3]] · **Também (23/10):** ✅ Condiz — a FCC 2026 SEFAZ-MT (FTE, Gerais e Básicos) Q43 (gab. A, preliminar) cobrou a mesma regra: sem pagamento antecipado, a decadência conta do 1º dia do exercício seguinte (art. 173, I): crédito indevido de 16/05/2023, início em 02/01/2024 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q43]]
 > > [!question]- 14/10 · Direito Tributário · Treino de decadência e prescrição (item ilustrativo, sem lastro de prova) — prescrição: conta da constituição definitiva, não do ajuizamento
 > > (Assinale a incorreta) Sobre a prescrição do crédito tributário:
 > > <mark style="background:rgba(255,0,0,0.25)">A) O prazo é de cinco anos, contados da data da constituição definitiva do crédito.</mark>
@@ -2953,7 +2967,7 @@ tags:
 > > > [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]]. Fonte: nota P2 Direito Tributário:1809 a 1812 e 1844 a 1850; CTN (PDF, p. 73-74, pdf-md linha 1822). Item do /aula, inventado: o lastro é o dispositivo, não a questão.
 > >
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (decadência e prescrição), outro ângulo — FCC 2025 SEFAZ-SP (Específicos) Q7 (gab. E, oficial) cobrou a interrupção da prescrição pelo reconhecimento do débito; a regra de que a prescrição só começa com a constituição definitiva aparece apenas nos distratores (B) e (C), que fazem o prazo correr do pedido de parcelamento ou da lavratura do auto de infração · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q7]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (decadência e prescrição), outro ângulo — FCC 2025 SEFAZ-SP (Específicos) Q7 (gab. E, oficial) cobrou a interrupção da prescrição pelo reconhecimento do débito; a regra de que a prescrição só começa com a constituição definitiva aparece apenas nos distratores (B) e (C), que fazem o prazo correr do pedido de parcelamento ou da lavratura do auto de infração · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q7]]
 > > [!question]- 14/10 · Direito Tributário · Treino de decadência e prescrição (item ilustrativo, sem lastro de prova) — decadência: nova contagem só para vício formal
 > > (Certo/Errado) Anulado o lançamento anterior por vício material, a Fazenda dispõe de novo prazo de cinco anos, contado da data em que se tornar definitiva a decisão que o anulou.
 > >
@@ -2971,7 +2985,7 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]]. Fonte: nota P2 Direito Tributário:1811 e 1817; CTN (PDF, p. 73, pdf-md linha 1834). Item do /aula, inventado: o lastro é o dispositivo, não a questão.
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (decadência), outro dispositivo — FCC 2025 SEFAZ-SP (Específicos) Q3 (gab. D, oficial) cobrou a regra especial do primeiro dia do exercício seguinte com dolo, fraude ou simulação; não cobrou a nova contagem do prazo por vício formal · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q3]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (decadência), outro dispositivo — FCC 2025 SEFAZ-SP (Específicos) Q3 (gab. D, oficial) cobrou a regra especial do primeiro dia do exercício seguinte com dolo, fraude ou simulação; não cobrou a nova contagem do prazo por vício formal · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q3]]
 
 ### 13/10
 
@@ -2994,7 +3008,7 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Extinção do Crédito tributário]]. Fonte: nota P2 Direito Tributário:1632 a 1634 e quadro da linha 1636; CTN (PDF, pdf-md linha 1684). Item do /aula, inventado: o lastro é o dispositivo, não a questão.
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** ✅ Condiz — FCC 2025 SEFAZ-SP (Específicos) Q1 (gab. B, oficial) cobrou exatamente esta regra: na pendência de consulta formulada dentro do prazo de pagamento, não incidem juros de mora nem penalidade, nem medidas de garantia; os distratores mantêm a atualização monetária ou as garantias, ou deslocam o marco da consulta para antes do auto de infração ou do fato gerador · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q1]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** ✅ Condiz — FCC 2025 SEFAZ-SP (Específicos) Q1 (gab. B, oficial) cobrou exatamente esta regra: na pendência de consulta formulada dentro do prazo de pagamento, não incidem juros de mora nem penalidade, nem medidas de garantia; os distratores mantêm a atualização monetária ou as garantias, ou deslocam o marco da consulta para antes do auto de infração ou do fato gerador · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q1]]
 >
 > > [!question]- 13/10 · Direito Tributário · Treino de extinção do crédito (estilo IBAM, item ilustrativo, sem lastro de prova) — consulta pendente (art. 161, §2º): juros, penalidades e garantias
 > > Um contribuinte protocola consulta formal sobre a incidência de um tributo dentro do prazo legal de pagamento. Enquanto ela estiver pendente, assinale a correta:
@@ -3017,7 +3031,7 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Extinção do Crédito tributário]] (e a tabela de Pagamento em [[P2 - Direito Tributário#Pagamento (arts. 158 a 164)]]). Fonte: nota P2 Direito Tributário:1632 a 1634 e 1655 (a nota resume só os juros); CTN (PDF, pdf-md linha 1684). Item do /aula, inventado: o lastro é o dispositivo, não a questão.
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** ✅ Condiz — FCC 2025 SEFAZ-SP (Específicos) Q1 (gab. B, oficial) cobrou exatamente esta regra: na pendência de consulta formulada dentro do prazo de pagamento, não incidem juros de mora nem penalidade, nem medidas de garantia; os distratores mantêm a atualização monetária ou as garantias, ou deslocam o marco da consulta para antes do auto de infração ou do fato gerador · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q1]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** ✅ Condiz — FCC 2025 SEFAZ-SP (Específicos) Q1 (gab. B, oficial) cobrou exatamente esta regra: na pendência de consulta formulada dentro do prazo de pagamento, não incidem juros de mora nem penalidade, nem medidas de garantia; os distratores mantêm a atualização monetária ou as garantias, ou deslocam o marco da consulta para antes do auto de infração ou do fato gerador · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q1]]
 >
 > > [!question]- 13/10 · Direito Tributário · Treino de extinção do crédito (estilo IBAM, item ilustrativo, sem lastro de prova) — compensação: só depois do trânsito em julgado
 > > (Assinale a incorreta) Sobre a compensação tributária:
@@ -3056,6 +3070,8 @@ tags:
 > >
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]]. Fonte: CTN (pdf-md, linhas 2062 a 2068). Item do /aula, inventado: o lastro é o dispositivo, não a questão.
+> >
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Específicos) Q28 (gab. D, oficial), fiscalização: requisição de força pública (art. 200 do CTN) · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q28]]
 >
 > > [!question]- 13/10 · Direito Tributário · Treino de fiscalização (item ilustrativo, sem lastro de prova) — art. 198, §4º × §5º: requisitar × compartilhar
 > > (Certo/Errado) A administração tributária poderá requisitar informações cadastrais e patrimoniais de sujeito passivo a órgãos ou entidades, públicos ou privados, que operem cadastros e registros. Para o compartilhamento de bases de dados cadastrais e patrimoniais pela administração pública, exige-se requisição prévia.
@@ -3073,6 +3089,8 @@ tags:
 > >
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]]. Fonte: CTN (pdf-md, linhas 2103 a 2118, p.85); nota P2 Direito Tributário:2053 e 2063. Item do /aula, inventado: o lastro é o dispositivo, não a questão.
+> >
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Específicos) Q28 (gab. D, oficial), fiscalização: requisição de força pública (art. 200 do CTN) · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q28]]
 >
 > > [!question]- 13/10 · Direito Tributário · Treino de fiscalização (item ilustrativo, sem lastro de prova) — art. 198, §4º e §5º: múltipla escolha, requisito inventado
 > > (A–E) Sobre os §§4º e 5º do art. 198 do CTN, assinale a **correta**. (A) O §4º alcança só órgãos públicos. (B) O §5º depende de convênio prévio. (C) O §4º é "sem prejuízo do disposto no art. 197". (D) O §5º trata de sigilo divulgável a terceiros. (E) O §4º dispensa que a informação seja de sujeito passivo de crédito tributário.
@@ -3090,6 +3108,8 @@ tags:
 > >
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]]. Fonte: CTN (pdf-md, linhas 2103 a 2118, p.85). Item do /aula, inventado: o lastro é o dispositivo, não a questão.
+> >
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Específicos) Q28 (gab. D, oficial), fiscalização: requisição de força pública (art. 200 do CTN) · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q28]]
 >
 > > [!question]- 13/10 · Direito Tributário · Treino de ISS (estilo IBAM, item ilustrativo, sem lastro de prova) — trabalho temporário: intermediação × fornecimento de mão de obra (base de cálculo)
 > > Assinale a alternativa **incorreta**.
@@ -3110,7 +3130,7 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#2. Imposto sobre Serviços - ISS]]. Fonte: caderno de erros (entrada de 22/09, ISS nas súmulas do STF e do STJ) e nota 5027. Sem PDF da súmula no cofre. Item do /aula, inventado: o lastro é o dispositivo, não a questão.
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (2. Imposto sobre Serviços - ISS), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q34 (gab. D, preliminar), ISS na dragagem: mar × rio · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q34]].
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (2. Imposto sobre Serviços - ISS), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q34 (gab. D, preliminar), ISS na dragagem: mar × rio · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q34]].
 >
 > > [!question]- 13/10 · Direito Tributário · Treino de ISS (drill, item ilustrativo, sem lastro de prova) — fornecimento de mão de obra: salários e encargos entram na base
 > > (Certo/Errado) Quando a sociedade de trabalho temporário fornece mão de obra, a base de cálculo do ISS inclui os salários e encargos sociais dos trabalhadores por ela contratados.
@@ -3126,7 +3146,7 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#2. Imposto sobre Serviços - ISS]]. Fonte: caderno de erros (entrada de 22/09, ISS nas súmulas do STF e do STJ, linha 1946). Sem PDF da súmula no cofre. Item do /aula, inventado: o lastro é o dispositivo, não a questão.
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (2. Imposto sobre Serviços - ISS), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q34 (gab. D, preliminar), ISS na dragagem: mar × rio · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q34]].
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (2. Imposto sobre Serviços - ISS), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q34 (gab. D, preliminar), ISS na dragagem: mar × rio · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q34]].
 >
 > > [!question]- 13/10 07:45 · Direito Tributário · Treino de Simples Nacional (estilo IBAM, item ilustrativo, sem lastro de prova) — CGSN, Fórum Permanente e CGSIM: quem trata de qual assunto
 > > Associe cada instância de gestão do tratamento favorecido às ME e EPP ao assunto: (1) CGSN; (2) Fórum Permanente das ME e EPP; (3) CGSIM. ( ) demais aspectos do tratamento favorecido, que não são tributários nem cadastrais; ( ) atos cadastrais tributários e processo de registro e legalização de empresas; ( ) aspectos tributários, como opção, exclusão, cobrança e dívida ativa do Simples. A) 1, 2, 3 · B) 2, 3, 1 · C) 3, 1, 2 · D) 2, 1, 3
@@ -3162,7 +3182,7 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]]. Fonte: nota linhas 3564 a 3589; PDF (Resolucao_CGSN_1col.docx_588c13.md, art. 27, inciso IV). Item do /aula, inventado: o lastro é o dispositivo, não a questão.
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (Simples Nacional: tributos e contribuições), outro dispositivo — FCC 2025 SEFAZ-SP (Básicos) Q43 (gab. E, oficial) cobrou que o optante continua pagando o ICMS pelas regras próprias do imposto na importação e quando atua como substituto tributário; não cobrou ISS, retenção na fonte nem as vedações à opção · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q43]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (Simples Nacional: tributos e contribuições), outro dispositivo — FCC 2025 SEFAZ-SP (Básicos) Q43 (gab. E, oficial) cobrou que o optante continua pagando o ICMS pelas regras próprias do imposto na importação e quando atua como substituto tributário; não cobrou ISS, retenção na fonte nem as vedações à opção · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q43]]
 >
 > > [!question]- 13/10 08:10 · Direito Tributário · Treino de Simples Nacional (estilo IBAM, item ilustrativo, sem lastro de prova) — vedações: débito com exigibilidade não suspensa e capital com entidade pública
 > > Sobre as vedações ao recolhimento pelo Simples Nacional, assinale a **incorreta**: A) O débito com INSS ou Fazendas só impede quando a exigibilidade não estiver suspensa · B) Transporte intermunicipal e interestadual de passageiros é vedado, salvo fluvial, entre outras exceções · C) Não pode recolher pelo regime a empresa de cujo capital participe entidade da administração pública, direta ou indireta · D) O débito com a Fazenda Municipal só impede quando já inscrito em dívida ativa
@@ -3181,7 +3201,7 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]]. Fonte: nota linhas 3827 a 3848; PDF (Lcp 123.md, art. 17, incisos III e V). Item do /aula, inventado: o lastro é o dispositivo, não a questão.
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (Simples Nacional: tributos e contribuições), outro dispositivo — FCC 2025 SEFAZ-SP (Básicos) Q43 (gab. E, oficial) cobrou que o optante continua pagando o ICMS pelas regras próprias do imposto na importação e quando atua como substituto tributário; não cobrou ISS, retenção na fonte nem as vedações à opção · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q43]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (Simples Nacional: tributos e contribuições), outro dispositivo — FCC 2025 SEFAZ-SP (Básicos) Q43 (gab. E, oficial) cobrou que o optante continua pagando o ICMS pelas regras próprias do imposto na importação e quando atua como substituto tributário; não cobrou ISS, retenção na fonte nem as vedações à opção · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q43]]
 >
 > > [!question]- 13/10 08:40 · Direito Tributário · Treino de Simples Nacional (estilo IBAM, item ilustrativo, sem lastro de prova) — retenção de ISS: alíquota informada menor não exime o prestador
 > > Sobre a retenção na fonte do ISS das ME e EPP optantes pelo Simples Nacional, assinale a **incorreta**: A) No mês de início de atividade a alíquota é de 2%, e a diferença é recolhida pela prestadora no mês subsequente, em guia própria do Município · B) Alíquota não informada no documento fiscal: 5% · C) Se a alíquota informada for inferior à devida, o prestador fica eximido de recolher a diferença · D) O valor retido e recolhido é definitivo e não é partilhado com os Municípios
@@ -3200,7 +3220,7 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]]. Fonte: nota linhas 3568 e 3570; PDF (Resolucao_CGSN_1col.docx_588c13.md, art. 27, incisos VI e VII). Item do /aula, inventado: o lastro é o dispositivo, não a questão.
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (Simples Nacional: tributos e contribuições), outro dispositivo — FCC 2025 SEFAZ-SP (Básicos) Q43 (gab. E, oficial) cobrou que o optante continua pagando o ICMS pelas regras próprias do imposto na importação e quando atua como substituto tributário; não cobrou ISS, retenção na fonte nem as vedações à opção · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q43]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (Simples Nacional: tributos e contribuições), outro dispositivo — FCC 2025 SEFAZ-SP (Básicos) Q43 (gab. E, oficial) cobrou que o optante continua pagando o ICMS pelas regras próprias do imposto na importação e quando atua como substituto tributário; não cobrou ISS, retenção na fonte nem as vedações à opção · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q43]]
 
 ### 12/10
 
@@ -3221,6 +3241,8 @@ tags:
 > >
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]]. Fonte: nota P2 Direito Tributário:2053 e 2063 (art. 198, § 5º, LC 208/2024); a nota de Santos (Bases de Dados Fiscais, linha 6100) repete a regra. Item do /aula, inventado: o lastro é o dispositivo, não a questão.
+> >
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Específicos) Q28 (gab. D, oficial), fiscalização: requisição de força pública (art. 200 do CTN) · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q28]]
 
 ### 11/10
 
@@ -3257,7 +3279,7 @@ tags:
 > >
 > > - Revisar arts. 7º, 13, 14 e 16 da LC 123 (ressalvas: exceto, salvo, irretratável, mensal) #tec/erro [cad:: 3d] [prox:: 2026-10-14]
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (Simples Nacional: tributos e contribuições), outro dispositivo — FCC 2025 SEFAZ-SP (Básicos) Q43 (gab. E, oficial) cobrou que o optante continua pagando o ICMS pelas regras próprias do imposto na importação e quando atua como substituto tributário; não cobrou ISS, retenção na fonte nem as vedações à opção · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q43]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (Simples Nacional: tributos e contribuições), outro dispositivo — FCC 2025 SEFAZ-SP (Básicos) Q43 (gab. E, oficial) cobrou que o optante continua pagando o ICMS pelas regras próprias do imposto na importação e quando atua como substituto tributário; não cobrou ISS, retenção na fonte nem as vedações à opção · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q43]]
 >
 > > [!question]- 11/10 (mesma captura, sem hora registrada) · Direito Tributário · RBO (Auditor Fiscal Pref. Navegantes, 2022, #1910702) — Isenção do IR sobre lucros distribuídos no Simples (art. 14, LC 123)
 > > De acordo com a Lei Complementar nº 123/2006 e alterações, consideram-se isentos do imposto de renda, na fonte e na declaração de ajuste do beneficiário:
@@ -3368,7 +3390,7 @@ tags:
 > > > [[P2 - Direito Tributário#Fontes da legislação tributária (arts. 96 a 100 do CTN)]] — grifado agora: o caput do art. 100 (linha 837) e o resumo do inciso I (linha 818).
 > > > **Fonte:** comentário do TEC (#3359113) · cofre `MATERIAS/P2 - Direito Tributário.md:817-818`, `:837-841`.
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** ✅ Condiz — FCC 2025 SEFAZ-SP (Básicos) Q36 (gab. A, oficial) cobrou que os convênios são normas complementares das leis, dos tratados e dos decretos e, salvo disposição em contrário, entram em vigor na data neles prevista; os distratores atribuem aos convênios efeitos que a norma complementar não tem, como limitar o poder de tributar ou alterar decadência e prescrição · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q36]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** ✅ Condiz — FCC 2025 SEFAZ-SP (Básicos) Q36 (gab. A, oficial) cobrou que os convênios são normas complementares das leis, dos tratados e dos decretos e, salvo disposição em contrário, entram em vigor na data neles prevista; os distratores atribuem aos convênios efeitos que a norma complementar não tem, como limitar o poder de tributar ou alterar decadência e prescrição · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q36]]
 >
 > > [!question]- 08/10 (mesma captura, sem hora registrada) · Direito Tributário · FGV (Auditor Fiscal SEFAZ-PR, 2025, #3401169) — Lei complementar em matéria tributária: forma × matéria (arts. 146 e 154, I)
 > > Em relação à competência tributária e ao papel da lei complementar no Sistema Tributário Nacional, avalie as afirmativas a seguir.
@@ -3459,7 +3481,7 @@ tags:
 > > > [[P2 - Direito Tributário#Fato Gerador (arts. 114 a 118 do CTN)]] — o art. 118 já estava grifado, e esta mesma questão (IBAM 2026 São Vicente Q27) já está lá como "Prova anterior", com o aviso "Gabarito × nota" sobre o item II (linha 1059-1067).
 > > > **Fonte:** comentário do TEC (#3962558) · cofre `MATERIAS/P2 - Direito Tributário.md:1053-1067`, `:1083`.
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (Fato Gerador (arts. 114 a 118 do CTN)), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q39 (gab. C, preliminar), fato gerador com condição suspensiva e resolutória · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q39]].
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (Fato Gerador (arts. 114 a 118 do CTN)), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q39 (gab. C, preliminar), fato gerador com condição suspensiva e resolutória · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q39]].
 >
 > > [!question]- 08/10 (mesma captura, sem hora registrada) · Direito Tributário · CEBRASPE (AFRM Pref. Porto Velho, 2026, #4147343) — Responsabilidade dos sucessores: espólio, meeiro, arrematante e fusão (arts. 129 a 132)
 > > Assinale a opção correta acerca da responsabilidade tributária dos sucessores, conforme o disposto no Código Tributário Nacional.
@@ -3525,7 +3547,7 @@ tags:
 > > > [[P2 - Direito Tributário#Lançamento]] — art. 150 já está no heading, com o texto literal recolhido.
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1455`, `:1463` · PDF (CTN comentado, p. 59, pdf-md:1464). Item do /aula: o lastro é o dispositivo, não uma questão de prova.
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (lançamento), outro dispositivo — FCC 2025 SEFAZ-SP (Básicos) Q33 (gab. B, oficial) cobrou o lançamento de ofício do valor integral quando o pagamento antecipado foi feito com alíquota menor que a devida, computando o que já foi recolhido; não cobrou o que você registrou aqui · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q33]] · 🔶 Mesmo heading (Lançamento), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q33 (gab. B, preliminar), lançamento no CTN · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q33]].
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (lançamento), outro dispositivo — FCC 2025 SEFAZ-SP (Básicos) Q33 (gab. B, oficial) cobrou o lançamento de ofício do valor integral quando o pagamento antecipado foi feito com alíquota menor que a devida, computando o que já foi recolhido; não cobrou o que você registrou aqui · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q33]] · 🔶 Mesmo heading (Lançamento), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q33 (gab. B, preliminar), lançamento no CTN · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q33]].
 
 ### 06/10
 
@@ -3602,7 +3624,7 @@ tags:
 > > > [[P2 - Direito Tributário#Conceito de Tributo;]] — art. 3º **grifado agora** (literal, linha 80). [[P2 - Direito Tributário#Obrigação Tributária.]] — art. 113, § 3º **grifado agora**; o §1º já estava grifado. [[P2 - Direito Tributário#Lançamento]] — art. 142 **grifado agora** no texto literal; o resumo VDCIP já trazia "Propor a penalidade cabível".
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:80`, `:1070`, `:1389`, `:1444` · TEC #3552030 (comentário, com base em Hugo de Brito Machado, Curso de Direito Tributário)
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (lançamento), outro dispositivo — FCC 2025 SEFAZ-SP (Básicos) Q33 (gab. B, oficial) cobrou o lançamento de ofício do valor integral quando o pagamento antecipado foi feito com alíquota menor que a devida, computando o que já foi recolhido; não cobrou o que você registrou aqui · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q33]] · 🔶 Mesmo heading (Lançamento), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q33 (gab. B, preliminar), lançamento no CTN · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q33]].
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (lançamento), outro dispositivo — FCC 2025 SEFAZ-SP (Básicos) Q33 (gab. B, oficial) cobrou o lançamento de ofício do valor integral quando o pagamento antecipado foi feito com alíquota menor que a devida, computando o que já foi recolhido; não cobrou o que você registrou aqui · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q33]] · 🔶 Mesmo heading (Lançamento), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q33 (gab. B, preliminar), lançamento no CTN · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q33]].
 >
 > > [!question]- 06/10 (mesma captura, sem hora registrada) · Direito Tributário · IBAM (Fiscal de Tributos, Pref. Cachoeiras de Macacu, 2024) — Parcelamento do crédito tributário (art. 155-A)
 > > No que se refere ao parcelamento do crédito tributário é correto afirmar que:
@@ -3635,7 +3657,7 @@ tags:
 > > > [[P2 - Direito Tributário#Suspensão do Crédito tributário]] — o art. 151, VI (parcelamento suspende a exigibilidade) já está grifado e tem lupa de prova; o **art. 155-A não está no cofre** (falta absorver; não acrescentei).
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1494` e `:1553` · TEC #3178350 (comentário), CTN art. 155-A
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (Suspensão do Crédito tributário), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q47 (gab. D, preliminar), ação anulatória e suspensão da exigibilidade · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q47]].
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (Suspensão do Crédito tributário), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q47 (gab. D, preliminar), ação anulatória e suspensão da exigibilidade · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q47]].
 >
 > > [!question]- 06/10 (mesma captura, sem hora registrada) · Direito Tributário · IBAM (Técnico Fazendário, Pref. Caruaru, 2023) — Sigilo fiscal: o que o fiscal deve guardar (art. 198)
 > > Como agente fiscalizador, o técnico fazendário terá que guardar sigilo das informações de que tenha ciência relativas a:
@@ -3671,7 +3693,7 @@ tags:
 > > > [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]] — o resumo (linha 2006) já trazia o caput e o § 3º com "não é vedada" grifado; no texto literal o **§ 3º, caput** ficou **grifado agora**.
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:2006` e `:2015-2018` · TEC #3093999 (comentário), CTN art. 198, caput e § 3º
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — a FCC 2026 SEFAZ-MT (FTE, Gerais e Básicos) Q45 (gab. B, preliminar) cobrou o sigilo bancário (LC 105), não o sigilo fiscal do CTN (art. 198) · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q45]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — a FCC 2026 SEFAZ-MT (FTE, Gerais e Básicos) Q45 (gab. B, preliminar) cobrou o sigilo bancário (LC 105), não o sigilo fiscal do CTN (art. 198) · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q45]] · Também 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Específicos) Q28 (gab. D, oficial), fiscalização: requisição de força pública (art. 200 do CTN) · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q28]]
 
 ### 05/10
 
@@ -3712,7 +3734,7 @@ tags:
 > > > [[P2 - Direito Tributário#2. Imposto sobre Serviços - ISS]] — a regra geral do art. 3º, caput já estava no cofre e já estava grifada; **não estão no cofre** o inciso XVI (11.02) nem o subitem 11.03 (a nota traz só alguns incisos, como I, III, XV, XVIII e XX), e não os acrescentei aqui (isso é `/triar-inbox`).
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:5053` · TEC (comentário da questão), LC nº 116/2003, art. 3º, XVI e lista anexa (11.02 e 11.03)
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (2. Imposto sobre Serviços - ISS), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q34 (gab. D, preliminar), ISS na dragagem: mar × rio · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q34]].
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (2. Imposto sobre Serviços - ISS), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q34 (gab. D, preliminar), ISS na dragagem: mar × rio · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q34]].
 >
 > > [!question]- 05/10 (mesma captura, sem hora registrada) · Direito Tributário · VUNESP (Agente Fiscal Pref Piracicaba, 2022, #2173344) — Preço público: uso de espaço da rua por restaurante
 > > Trata-se de exemplo de preço público:
@@ -3751,7 +3773,7 @@ tags:
 > > > [[P2 - Direito Tributário#Espécies de Tributos;]] — o cofre já trazia a regra "o regime jurídico é o parâmetro que diferencia taxa de tarifa" (direito público × direito privado), **grifada agora**; entraram agora, pela internet, o parágrafo **Preço público (tarifa) × taxa** (uso facultativo de bem público) e a **Súmula 356 do STJ** (telefonia fixa), com fonte. Em [[P2 - Direito Tributário#Taxas (arts. 77 a 80)]] entrou a **ADI 948/GO** (custas judiciais são taxa), com a ressalva de que o portal do STF não abriu (a ementa veio do comentário do TEC). Em [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]], a Súmula STF 545 e "preço público/tarifa é facultativo; taxa é compulsória" já estavam e foram **grifadas agora**.
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:140`, `:142` (preço público e Súm. 356), `:259` (ADI 948), `:523`, `:527` · TEC (comentário da questão), [STJ, Súmula 356](https://arquivocidadao.stj.jus.br/index.php/sumula-355-3), CTN, art. 78
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (taxas), outro dispositivo — FCC 2025 SEFAZ-SP (Básicos) Q35 (gab. C, oficial) cobrou as três afirmações sobre taxas: vedada a cobrança fora das atribuições, base de cálculo que pode repetir elemento de imposto sem identidade integral (Súmula Vinculante) e fato gerador em poder de polícia regular; preço público não aparece · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q35]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (taxas), outro dispositivo — FCC 2025 SEFAZ-SP (Básicos) Q35 (gab. C, oficial) cobrou as três afirmações sobre taxas: vedada a cobrança fora das atribuições, base de cálculo que pode repetir elemento de imposto sem identidade integral (Súmula Vinculante) e fato gerador em poder de polícia regular; preço público não aparece · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q35]]
 >
 > > [!question]- 05/10 (mesma captura, sem hora registrada) · Direito Tributário · IBAM (AFT Pref Bragança Paulista, 2026, #4172053) — 🔁 já resolvida em [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q20|Q20 da prova (Taxas, ITBI, COSIP e imunidade: a sentença incorreta)]]
 > > **Marquei:** 🟥 B · **Gabarito:** 🟩 C (a incorreta é a taxa de lixo com "vedada a mesma base do IPTU"; a SV 29 só veda a **integral identidade**)
@@ -3760,7 +3782,7 @@ tags:
 > >
 > > **Repetição:** a SV 29 e a base de cálculo da taxa já pegaram em 27/09 (IBAM, São Vicente). Resolução completa e Lupa da prova: [[P2 - Direito Tributário#Taxas (arts. 77 a 80)]].
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (taxas), outro dispositivo — FCC 2025 SEFAZ-SP (Básicos) Q35 (gab. C, oficial) cobrou as três afirmações sobre taxas: vedada a cobrança fora das atribuições, base de cálculo que pode repetir elemento de imposto sem identidade integral (Súmula Vinculante) e fato gerador em poder de polícia regular; preço público não aparece · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q35]] · 🔶 Mesmo heading (7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q21 (gab. A, preliminar), ITBI: valor venal · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q21]] e FCC 2026 ISS Manaus (Específicos) Q38 (gab. B, preliminar), ITBI sobre usufruto · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q38]].
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (taxas), outro dispositivo — FCC 2025 SEFAZ-SP (Básicos) Q35 (gab. C, oficial) cobrou as três afirmações sobre taxas: vedada a cobrança fora das atribuições, base de cálculo que pode repetir elemento de imposto sem identidade integral (Súmula Vinculante) e fato gerador em poder de polícia regular; preço público não aparece · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q35]] · 🔶 Mesmo heading (7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q21 (gab. A, preliminar), ITBI: valor venal · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q21]] e FCC 2026 ISS Manaus (Específicos) Q38 (gab. B, preliminar), ITBI sobre usufruto · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q38]].
 
 ### 04/10
 
@@ -3934,7 +3956,7 @@ tags:
 > > > [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]] — a retenção está pela Resolução CGSN 140, art. 27 (linhas 3219-3222 e literal em 3226-3236), com o mesmo conteúdo do art. 21, § 4º da LC; o item "definitivo" (linha 3223) já estava grifado. **Grifado agora:** "mês anterior", "não há retenção" (valor fixo) e "não se exime", mais "não caberá a retenção" e "não será eximida" no literal.
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:3219-3236` · comentário do TEC (LC 123/2006, art. 21, § 4º) · TEC #2336241
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (Simples Nacional: tributos e contribuições), outro dispositivo — FCC 2025 SEFAZ-SP (Básicos) Q43 (gab. E, oficial) cobrou que o optante continua pagando o ICMS pelas regras próprias do imposto na importação e quando atua como substituto tributário; não cobrou ISS, retenção na fonte nem as vedações à opção · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q43]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (Simples Nacional: tributos e contribuições), outro dispositivo — FCC 2025 SEFAZ-SP (Básicos) Q43 (gab. E, oficial) cobrou que o optante continua pagando o ICMS pelas regras próprias do imposto na importação e quando atua como substituto tributário; não cobrou ISS, retenção na fonte nem as vedações à opção · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q43]]
 >
 > > [!question]- 04/10 (mesma captura, sem hora registrada) · Direito Tributário · FGV (Fiscal de Rendas, Pref. Rio de Janeiro, 2023) — MEI: IPTU favorecido, empregado, startup e irretratabilidade
 > > Acerca do microempreendedor individual (MEI) e sua sistemática prevista na Lei Complementar nº 123/2006, é **correto** afirmar que:
@@ -4015,7 +4037,7 @@ tags:
 > > > [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]] — o rol aparece pela Resolução CGSN 140, art. 15 (a LC é art. 17, a numeração dos incisos muda): XV (débito, linha 2900) e XVI (transporte e fluvial, linhas 2921 e 2941-2942) **já estavam grifados**; munição e cervejas sem álcool no literal (linhas 2950-2951).
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:2900`, `:2921` e `:2950` · comentário do TEC (LC 123/2006, art. 17) · TEC #2590863
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (Simples Nacional: tributos e contribuições), outro dispositivo — FCC 2025 SEFAZ-SP (Básicos) Q43 (gab. E, oficial) cobrou que o optante continua pagando o ICMS pelas regras próprias do imposto na importação e quando atua como substituto tributário; não cobrou ISS, retenção na fonte nem as vedações à opção · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q43]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (Simples Nacional: tributos e contribuições), outro dispositivo — FCC 2025 SEFAZ-SP (Básicos) Q43 (gab. E, oficial) cobrou que o optante continua pagando o ICMS pelas regras próprias do imposto na importação e quando atua como substituto tributário; não cobrou ISS, retenção na fonte nem as vedações à opção · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q43]]
 >
 > > [!question]- 04/10 (mesma captura, sem hora registrada) · Direito Tributário · FGV (Auditor Fiscal da Receita Estadual, SEF MG, 2023) — LC 123, art. 70: quórum nas sociedades ME/EPP
 > > A sociedade empresária Santa Luzia Antiguidades Ltda., enquadrada como empresa de pequeno porte, é composta pelos sócios Fabriciano, Lafaiete, Timóteo e Carmelo.
@@ -4108,7 +4130,7 @@ tags:
 > > > [[P2 - Direito Tributário#Lançamento]] — art. 142 (VDCIP), art. 150 e o ISS por homologação (Q34 IBAM) já estavam, com art. 150 grifado desde 30/09; o art. 113, §1º está no cofre (linha 1043) e **foi grifado agora**. Ponte: [[P2 - Direito Tributário#2. Imposto sobre Serviços - ISS]] e [[P1 - Direito Constitucional#Dos Impostos dos Municípios (art. 156 da CF/1988)]].
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1043` e `:1397` · comentário do TEC, com CTN arts. 113, 142, 144 e 150 · TEC #3912061
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (lançamento), outro dispositivo — FCC 2025 SEFAZ-SP (Básicos) Q33 (gab. B, oficial) cobrou o lançamento de ofício do valor integral quando o pagamento antecipado foi feito com alíquota menor que a devida, computando o que já foi recolhido; não cobrou o que você registrou aqui · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q33]] · 🔶 Mesmo heading (Lançamento), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q33 (gab. B, preliminar), lançamento no CTN · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q33]] e FCC 2026 ISS Manaus (Específicos) Q32 (gab. D, preliminar), IPTU: alíquotas e base · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q32]] e FCC 2026 ISS Manaus (Específicos) Q34 (gab. D, preliminar), ISS na dragagem: mar × rio · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q34]].
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (lançamento), outro dispositivo — FCC 2025 SEFAZ-SP (Básicos) Q33 (gab. B, oficial) cobrou o lançamento de ofício do valor integral quando o pagamento antecipado foi feito com alíquota menor que a devida, computando o que já foi recolhido; não cobrou o que você registrou aqui · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q33]] · 🔶 Mesmo heading (Lançamento), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q33 (gab. B, preliminar), lançamento no CTN · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q33]] e FCC 2026 ISS Manaus (Específicos) Q32 (gab. D, preliminar), IPTU: alíquotas e base · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q32]] e FCC 2026 ISS Manaus (Específicos) Q34 (gab. D, preliminar), ISS na dragagem: mar × rio · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q34]].
 >
 > > [!question]- 02/10 (mesma captura, sem hora registrada) · Direito Tributário · FGV (OAB Exame Nacional Unificado, 2026) — ITBI: imunidade na integralização de capital com imóvel
 > > Marcelo foi convidado a integrar os quadros sociais da sociedade empresária XYZ S.A., uma sociedade anônima brasileira de capital fechado, que atua no ramo de comércio de roupas e tem como atuais sócios, Eduardo e Marcos. O capital social foi aumentado, gerando novas ações que serão subscritas por Marcelo, para que assuma a condição de sócio.
@@ -4154,7 +4176,7 @@ tags:
 > > > [[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)]] — art. 156, §2º (linha 4693, já grifado em "não incide" e "salvo"), art. 37 (linha 4670) e art. 41, situação do bem (linha 4682) já estavam; já estava grifado.
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:4693` e `:4670` · comentário do TEC, com CF arts. 153, V, 155, I e 156 e CTN arts. 36 e 37 · TEC #4189317 · internet [STF, Tema 796](https://portal.stf.jus.br/jurisprudenciaRepercussao/verPronunciamento.asp?pronunciamento=11457068) (Tema 796 **não está no cofre**)
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q21 (gab. A, preliminar), ITBI: valor venal · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q21]] e FCC 2026 ISS Manaus (Específicos) Q38 (gab. B, preliminar), ITBI sobre usufruto · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q38]].
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q21 (gab. A, preliminar), ITBI: valor venal · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q21]] e FCC 2026 ISS Manaus (Específicos) Q38 (gab. B, preliminar), ITBI sobre usufruto · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q38]].
 >
 > > [!question]- 02/10 (mesma captura, sem hora registrada) · Direito Tributário · CEBRASPE (Procurador do Município, Pref. Porto Velho, 2026) — ITBI sem progressividade (Súm. 656) e IPTU com alíquotas diferenciadas (Tema 523)
 > > Acerca da disciplina constitucional relativa aos tributos em espécie, assinale a opção correta, observada a jurisprudência dos tribunais superiores.
@@ -4237,7 +4259,7 @@ tags:
 > > > [[P2 - Direito Tributário#2. Imposto sobre Serviços - ISS]] — o ponto "ISS × ICMS: serviço previsto na lei, sem ou com ressalva" (linhas 4343-4350) **já estava, com esta mesma questão** (FCC 2026 SEFAZ-CE, Q14, linha 4353) e já estava grifado. Esta é a mesma questão que o cofre já absorvera da prova: vale rever o bloco ali.
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:4353` · comentário do TEC, com LC 116/2003, art. 1º, §2º e lista anexa · TEC #4122705
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (2. Imposto sobre Serviços - ISS), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q34 (gab. D, preliminar), ISS na dragagem: mar × rio · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q34]].
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (2. Imposto sobre Serviços - ISS), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q34 (gab. D, preliminar), ISS na dragagem: mar × rio · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q34]].
 >
 > > [!question]- 02/10 (mesma captura, sem hora registrada) · Direito Tributário · IBAM (Auditor de Controle Interno, Pref. Mogi Mirim, 2026) — ISS (LC 116): local da prestação, alíquotas e benefícios, exportação, substituição tributária
 > > O ISSQN é um imposto municipal que incide sobre a prestação de serviços definidos em lista anexa à lei complementar nacional. Acerca do assunto, registre (V) para as afirmativas verdadeiras e (F) para as falsas.
@@ -4286,7 +4308,7 @@ tags:
 > > > [[P2 - Direito Tributário#2. Imposto sobre Serviços - ISS]] — art. 3º (linha 4398), art. 6º (linha 4453) e as alíquotas com a vedação do art. 8º-A, §1º (linhas 4505-4512) já estavam; **grifado agora** o "não será objeto de concessão de isenções" e o "exceto". O **art. 2º, I (exportação de serviços) não está no cofre** (só o art. 2º, III).
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:4512` e `:4453` · comentário do TEC, com LC 116/2003 arts. 2º, 3º, 6º, 8º e 8º-A · TEC #4163873
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (2. Imposto sobre Serviços - ISS), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q34 (gab. D, preliminar), ISS na dragagem: mar × rio · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q34]].
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (2. Imposto sobre Serviços - ISS), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q34 (gab. D, preliminar), ISS na dragagem: mar × rio · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q34]].
 
 ### 30/09
 
@@ -4319,7 +4341,7 @@ tags:
 > > > [[P2 - Direito Tributário#Lançamento]] — art. 150 na linha 1397, grifado agora ("tributos cuja legislação atribua… o dever de antecipar o pagamento").
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1397` · comentário do TEC, com CTN arts. 3º e 150 · TEC #3846262
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (lançamento por homologação), outro dispositivo — FCC 2026 SEFAZ-GO (Específicos) Q40 (gab. D, preliminar) cobrou o art. 150, §4º (cinco anos do fato gerador, com ressalva de dolo, fraude ou simulação) × art. 173, I · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q40]] · E a FCC 2025 SEFAZ-SP (Básicos) Q33 (gab. B, oficial) cobrou o mesmo heading por outro dispositivo: o lançamento de ofício quando o pagamento antecipado, feito por homologação, saiu com alíquota menor que a devida (🔶) · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q33]] · **Também (23/10):** 🔶 Mesmo tópico, outro ângulo — a FCC 2026 SEFAZ-MT (FTE, Gerais e Básicos) Q34 (gab. B, preliminar) cobrou o lançamento de ofício do art. 149, IV (falsidade, erro ou omissão), e a Q43 (gab. A), a decadência do crédito indevido · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q34]] · 🔶 Mesmo heading (Lançamento), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q33 (gab. B, preliminar), lançamento no CTN · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q33]].
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (lançamento por homologação), outro dispositivo — FCC 2026 SEFAZ-GO (Específicos) Q40 (gab. D, preliminar) cobrou o art. 150, §4º (cinco anos do fato gerador, com ressalva de dolo, fraude ou simulação) × art. 173, I · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q40]] · E a FCC 2025 SEFAZ-SP (Básicos) Q33 (gab. B, oficial) cobrou o mesmo heading por outro dispositivo: o lançamento de ofício quando o pagamento antecipado, feito por homologação, saiu com alíquota menor que a devida (🔶) · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q33]] · **Também (23/10):** 🔶 Mesmo tópico, outro ângulo — a FCC 2026 SEFAZ-MT (FTE, Gerais e Básicos) Q34 (gab. B, preliminar) cobrou o lançamento de ofício do art. 149, IV (falsidade, erro ou omissão), e a Q43 (gab. A), a decadência do crédito indevido · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q34]] · 🔶 Mesmo heading (Lançamento), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q33 (gab. B, preliminar), lançamento no CTN · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q33]].
 >
 > > [!question]- 30/09 (mesma captura, sem hora registrada) · Direito Tributário · FCC (Auditor Fiscal e Tributário, Pref. Barueri, 2026) — Extinção × suspensão do crédito: parcelamento, depósito, dação em pagamento
 > > De acordo com o Código Tributário Nacional, o pagamento é uma das formas de extinção do crédito tributário, mas não a única. Conforme o disposto no referido Código, também extingue o crédito tributário:
@@ -4368,7 +4390,7 @@ tags:
 > > > [[P2 - Direito Tributário#Extinção do Crédito tributário]] e [[P2 - Direito Tributário#Suspensão do Crédito tributário]] — art. 156 (linhas 1645–1656: VI, IX, X e XI) e art. 151 (II e VI, linhas 1476 e 1480), grifados agora. A Súmula 653/STJ (pedido de parcelamento interrompe a prescrição) e a ADI 2.405/STF (dação em bens móveis por lei local) **não estão no cofre**.
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1645` e `:1475` · comentário do TEC, com CTN arts. 151 e 156, Súmula 653/STJ e ADI 2.405/STF · TEC #3906968
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** ✅ Condiz — FCC 2025 SEFAZ-SP (Específicos) Q17 (gab. C, oficial) cobrou a mesma distinção entre suspender e extinguir: defesa administrativa, depósito parcial, liminar em ação judicial e parcelamento não extinguem o crédito tributário · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q17]] · ✅ Condiz — FCC 2026 ISS Manaus (Gerais) Q47 (gab. D, preliminar), ação anulatória e suspensão da exigibilidade · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q47]], cobrou a mesma regra. A alternativa (A) usa o mesmo distrator (depósito parcial suspende).
+> > **Prova anterior (05/12 · 20 provas absorvidas):** ✅ Condiz — FCC 2025 SEFAZ-SP (Específicos) Q17 (gab. C, oficial) cobrou a mesma distinção entre suspender e extinguir: defesa administrativa, depósito parcial, liminar em ação judicial e parcelamento não extinguem o crédito tributário · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q17]] · ✅ Condiz — FCC 2026 ISS Manaus (Gerais) Q47 (gab. D, preliminar), ação anulatória e suspensão da exigibilidade · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q47]], cobrou a mesma regra. A alternativa (A) usa o mesmo distrator (depósito parcial suspende).
 >
 > > [!question]- 30/09 (mesma captura, sem hora registrada) · Direito Tributário · FGV (Auditor Tributário Municipal, Pref. São José dos Campos, 2024) — Intimação à administradora de imóveis: dever de informar (art. 197, III)
 > > A Administradora de imóveis PDQA foi intimada pela Receita Federal a prestar informações dos imóveis e valor dos aluguéis em nome do seu cliente, Sr. Alexandre Batista, para apuração de possível sonegação de Imposto de Renda nos últimos anos. Em relação a tal intimação, a Administradora deve
@@ -4396,6 +4418,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]] — o art. 197 aparece só com os incisos II (bancos) e IV (corretores, leiloeiros e despachantes), na linha 1898; o **inciso III (administração de bens) não está no cofre**, então não grifei nada.
 > > > **Fonte:** cofre (parcial) `MATERIAS/P2 - Direito Tributário.md:1898` · comentário do TEC, com CTN art. 197 · TEC #2771924
+> >
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Específicos) Q28 (gab. D, oficial), fiscalização: requisição de força pública (art. 200 do CTN) · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q28]]
 >
 > > [!question]- 30/09 (mesma captura, sem hora registrada) · Direito Tributário · FGV (Fiscal de Tributos, Pref. Caraguatatuba, 2024) — Primeira formalidade da fiscalização: termo de início (art. 196)
 > > A primeira formalidade que deve ser seguida quando do início de um procedimento de Fiscalização Tributária é a
@@ -4420,6 +4444,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]] — o heading cobre os arts. 197 e 198, mas o **art. 196 (termo de início) não está no cofre**; não grifei nada.
 > > > **Fonte:** comentário do TEC, com CTN art. 196 · (sem fonte no cofre) · TEC #2917873
+> >
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Específicos) Q28 (gab. D, oficial), fiscalização: requisição de força pública (art. 200 do CTN) · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q28]]
 >
 > > [!question]- 30/09 (mesma captura, sem hora registrada) · Direito Tributário · IBAM (Fiscal de Tributos, Pref. Cachoeiras de Macacu, 2024) — Requisitos obrigatórios do termo de inscrição em dívida ativa (art. 202)
 > > Dentre outros elementos, indique entre as alternativas abaixo os dados que devem constar obrigatoriamente no termo de inscrição em dívida ativa.
@@ -4470,7 +4496,7 @@ tags:
 > > > [[P2 - Direito Tributário#Planejamento Tributário: Elisão, Evasão e Elusão Fiscal]] — o heading traz o art. 116, parágrafo único (desconsideração de negócio dissimulado), mas não a noção de sonegação, fraude e conluio nem o dolo; **não está no cofre**. A multa qualificada por sonegação aparece na linha 508 (100%, até 150% na reincidência).
 > > > **Fonte:** comentário do TEC, com CF art. 5º, LV · (sem fonte no cofre) · TEC #3054076
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo tópico (dolo, fraude e simulação), outro ângulo — FCC 2026 SEFAZ-GO (Específicos) Q40 (gab. D, preliminar): o subfaturamento comprovado (item II) é simulação e afasta o prazo do art. 150, §4º · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q40]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo tópico (dolo, fraude e simulação), outro ângulo — FCC 2026 SEFAZ-GO (Específicos) Q40 (gab. D, preliminar): o subfaturamento comprovado (item II) é simulação e afasta o prazo do art. 150, §4º · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q40]]
 
 ### 29/09
 
@@ -4505,7 +4531,7 @@ tags:
 > > > [[P2 - Direito Tributário#Fontes da legislação tributária (arts. 96 a 100 do CTN)|Fontes da legislação tributária (arts. 96 a 100)]] — o art. 100 já está no cofre em texto literal, mas a questão testa o conceito (norma complementar × lei complementar), não uma palavra do artigo, então não grifei. A SV 50 está em [[Sumulas Vinculantes - Direito Tributario]] (wiki), não em `MATERIAS/`.
 > > > **Fonte:** comentário do TEC, com CTN arts. 96, 97 e 100, CF art. 146, III, e SV 50/STF · cofre `MATERIAS/P2 - Direito Tributário.md:696`
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (Fontes da legislação), outro dispositivo — a IBAM 2026 São Vicente Q51 (gab. B) cobrou o art. 97 (reserva legal e atualização monetária da base); este cobra o art. 100 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q51]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (Fontes da legislação), outro dispositivo — a IBAM 2026 São Vicente Q51 (gab. B) cobrou o art. 97 (reserva legal e atualização monetária da base); este cobra o art. 100 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q51]]
 >
 > > [!question]- 29/09 (mesma captura, sem hora registrada) · Direito Tributário · IBAM (Assistente Econômico Financeiro, CM Santo André 2015, #816699) — Interpretação literal (art. 111) × infrações (art. 112)
 > > A propósito das normas sobre vigência, aplicação e interpretação da legislação tributária, assinale a alternativa **incorreta**.
@@ -4540,7 +4566,7 @@ tags:
 > > > [[P2 - Direito Tributário#Interpretação e Integração da Legislação Tributária (arts. 107 a 112 do CTN);|Interpretação e Integração (arts. 107 a 112)]] — grifado agora: o rol do art. 111 e "mais favorável ao acusado" do art. 112.
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:805` e `:830` · comentário do TEC, com CTN arts. 100, 103, 108, 110, 111 e 112
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (Interpretação e Integração), outro dispositivo — a IBAM 2026 São Vicente Q22 (gab. C) cobrou os arts. 108 a 110 (equidade, analogia e institutos de direito privado); a FCC 2026 SEFAZ-CE Q12 (gab. B, preliminar) trouxe o art. 112 só no item I, como afirmação falsa ("sempre" no lugar de "em caso de dúvida"); este cobra o art. 111 × art. 112 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q22]] · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q12]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (Interpretação e Integração), outro dispositivo — a IBAM 2026 São Vicente Q22 (gab. C) cobrou os arts. 108 a 110 (equidade, analogia e institutos de direito privado); a FCC 2026 SEFAZ-CE Q12 (gab. B, preliminar) trouxe o art. 112 só no item I, como afirmação falsa ("sempre" no lugar de "em caso de dúvida"); este cobra o art. 111 × art. 112 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q22]] · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q12]]
 >
 > > [!question]- 29/09 (mesma captura, sem hora registrada) · Direito Tributário · IBAM (Auditor Fiscal de Tributos Municipais, Pref. Santos 2020, #1550812) — Solidariedade (arts. 124 e 125, CTN)
 > > De acordo com as normas gerais de direito tributário a respeito da solidariedade tributária, não é correto afirmar que salvo disposição de lei em contrário:
@@ -4577,7 +4603,7 @@ tags:
 > > > [[P2 - Direito Tributário#Sujeito Passivo|Sujeito Passivo]] — grifado agora: "não comporta benefício de ordem" (art. 124, par. único) e "Salvo disposição de lei em contrário" (art. 125).
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:981` e `:983` · comentário do TEC
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** ✅ Condiz — a IBAM 2026 Guarulhos Q94 (gab. E, preliminar) cobrou a mesma regra do art. 124, parágrafo único (solidariedade sem benefício de ordem), pela lei do ISS de Guarulhos (o tomador que não exige nota fiscal é solidário com o prestador); a alternativa (D), com benefício de ordem, é o distrator · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q94]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** ✅ Condiz — a IBAM 2026 Guarulhos Q94 (gab. E, preliminar) cobrou a mesma regra do art. 124, parágrafo único (solidariedade sem benefício de ordem), pela lei do ISS de Guarulhos (o tomador que não exige nota fiscal é solidário com o prestador); a alternativa (D), com benefício de ordem, é o distrator · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q94]]
 >
 > > [!question]- 29/09 (mesma captura, sem hora registrada) · Direito Tributário · IBAM (Fiscal de Tributos, Pref. Franca 2019, #1122232) — Capacidade tributária passiva (art. 126), domicílio (art. 127) e responsabilidade (arts. 132 e 136)
 > > Segundo o Código Tributário Nacional, assinale a alternativa correta.
@@ -4608,7 +4634,7 @@ tags:
 > > > [[P2 - Direito Tributário#Domicílio tributário (art. 127)|Domicílio tributário (art. 127)]] — grifado agora: "o lugar da sua sede" (II) e "qualquer de suas repartições" (III). [[P2 - Direito Tributário#Responsabilidade Tributária|Responsabilidade Tributária]] — art. 136 grifado agora ("independe da intenção" e "Salvo disposição de lei em contrário"). O **rol do art. 126** não está no cofre: a linha 966 traz só o resumo e avisa que o PDF cortou o rol (entrou pelo comentário do TEC).
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1007`, `:1008` e `:1047` · comentário do TEC, com CTN arts. 126, 127, 132 e 136
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (Responsabilidade Tributária), outro dispositivo — a IBAM 2026 Guarulhos Q64 (gab. E, preliminar) e a Q102 (gab. C, preliminar) cobraram o art. 135, III, e as Súmulas 430 e 435; a Q102 traz o art. 132 (fusão) só na alternativa (B); o art. 136 (responsabilidade por infração independe da intenção) e o art. 126 (capacidade passiva) só aparece na FCC 2026 SEFAZ-CE Q26 (gab. A, preliminar), pela regra equivalente do Decreto CE 33.327 (art. 22, IV: a inexistência de estabelecimento fixo é irrelevante) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q64]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q102]] · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q26]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (Responsabilidade Tributária), outro dispositivo — a IBAM 2026 Guarulhos Q64 (gab. E, preliminar) e a Q102 (gab. C, preliminar) cobraram o art. 135, III, e as Súmulas 430 e 435; a Q102 traz o art. 132 (fusão) só na alternativa (B); o art. 136 (responsabilidade por infração independe da intenção) e o art. 126 (capacidade passiva) só aparece na FCC 2026 SEFAZ-CE Q26 (gab. A, preliminar), pela regra equivalente do Decreto CE 33.327 (art. 22, IV: a inexistência de estabelecimento fixo é irrelevante) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q64]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q102]] · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q26]]
 >
 > > [!question]- 29/09 (mesma captura, sem hora registrada) · Direito Tributário · IBAM (Analista Tributário, Pref. Saquarema 2023, #2703718) — Incorporação de empresa (art. 132) × aquisição de estabelecimento (art. 133)
 > > Uma escola localizada no distrito de Bacaxá encontrava-se em verdadeira crise financeira, devendo só de imposto sobre serviços de qualquer natureza mais de R$ 30.000,00. Em razão os vislumbrar uma considerável oportunidade local, um poderoso grupo econômico do setor decidiu adquirir e incorporar esta escola. Contudo, ao ser cobrado administrativamente pelo tributo devido pela pequena escola, informou que não era o contribuinte na época e que, portanto, seriam os antigos sócios que deveriam responder. Este argumento está incorreto pelo seguinte motivo:
@@ -4643,7 +4669,7 @@ tags:
 > > > [[P2 - Direito Tributário#Responsabilidade Tributária|Responsabilidade Tributária]] — o **art. 132 não está no cofre**: o texto literal pula do art. 131 (linha 1091) para o 133 (linha 1096). O art. 133 já tem tabela e lupa (linhas 1069 e 1132). Fica como candidato a `/triar-inbox`. Relaciona-se ao lembrete de 24/09 em `Questoes/Duvidas.md` ("reler responsabilidade tributária de fundos de comércio").
 > > > **Fonte:** comentário do TEC, com CTN arts. 132 e 133 · cofre `MATERIAS/P2 - Direito Tributário.md:1069` e `:1096`
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (Responsabilidade Tributária), outro dispositivo — a IBAM 2026 Guarulhos Q102 (gab. C, preliminar) cobrou o art. 135, III (e a Súmula 430) e trouxe o art. 132 (fusão) como alternativa (B), verdadeira; a Guarulhos Manhã Q64 (gab. E) cobrou o mesmo art. 135, III; a IBAM 2025 Arraial do Cabo Q3 usa o art. 133 só na alternativa (C); nenhuma das 9 provas cobrou a incorporação (art. 132) ou o art. 133 como regra decisiva · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q102]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q64]] · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q3]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (Responsabilidade Tributária), outro dispositivo — a IBAM 2026 Guarulhos Q102 (gab. C, preliminar) cobrou o art. 135, III (e a Súmula 430) e trouxe o art. 132 (fusão) como alternativa (B), verdadeira; a Guarulhos Manhã Q64 (gab. E) cobrou o mesmo art. 135, III; a IBAM 2025 Arraial do Cabo Q3 usa o art. 133 só na alternativa (C); nenhuma das 9 provas cobrou a incorporação (art. 132) ou o art. 133 como regra decisiva · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q102]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q64]] · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q3]]
 >
 > > [!question]- 29/09 (mesma captura, sem hora registrada) · Direito Tributário · IBAM (Procurador, Pref. Paty do Alferes 2020, #1804932) — Compensação e jurisprudência do STJ (Súmulas 460 e 461, art. 170-A)
 > > A compensação é medida que resolve o crédito tributário entre os sujeitos da relação jurídica. Sobre este instituto, tendo em consideração a jurisprudência do Superior Tribunal de Justiça, a alternativa correta é a seguinte:
@@ -4680,7 +4706,7 @@ tags:
 > > > [[P2 - Direito Tributário#Extinção do Crédito tributário|Extinção do Crédito tributário]] — as Súmulas 460 e 461 estão na linha 1316; grifadas agora. O art. 170-A aparece só no resumo da tabela de [[P2 - Direito Tributário#Outras modalidades (arts. 156, 170 a 172)|Outras modalidades]] (linha 1409), sem texto literal para grifar. A tese da compensação × denúncia espontânea (REsp 1.461.757/RS) **não está no cofre**; o art. 138 já estava grifado (linha 1084).
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1316` e `:1409` · comentário do TEC, com CTN arts. 138 e 170-A, Súmulas 460/461/STJ e REsp 1.461.757/RS
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (Outras modalidades), outro ângulo — a IBAM 2026 Guarulhos Q110 (gab. D, preliminar) cobrou a compensação como causa de extinção do crédito (art. 156, II), sem tratar do art. 170-A nem das Súmulas 460 e 461; a Guarulhos Manhã Q49 (gab. A, preliminar) cobrou o mandado de segurança em geral (CF, art. 5º, LXIX; Lei 12.016/2009, art. 5º, II; Súmula 267/STF), o mesmo remédio da Súmula 460, mas não a convalidação de compensação · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q110]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q49]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (Outras modalidades), outro ângulo — a IBAM 2026 Guarulhos Q110 (gab. D, preliminar) cobrou a compensação como causa de extinção do crédito (art. 156, II), sem tratar do art. 170-A nem das Súmulas 460 e 461; a Guarulhos Manhã Q49 (gab. A, preliminar) cobrou o mandado de segurança em geral (CF, art. 5º, LXIX; Lei 12.016/2009, art. 5º, II; Súmula 267/STF), o mesmo remédio da Súmula 460, mas não a convalidação de compensação · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q110]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q49]]
 
 ### 27/09
 
@@ -4739,7 +4765,7 @@ tags:
 > > > [[P2 - Reforma Tributária#Princípios gerais do Sistema Tributário e LC (arts. 145 e 146)]] — já estava grifado (simplicidade/transparência/justiça tributária/cooperação/defesa do meio ambiente e "regressivos", em amarelo).
 > > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:197` · comentário do TEC, com CF art. 153, VIII.
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** ✅ Condiz — a IBAM 2025 Arraial do Cabo Q2 (gab. C), a IBAM 2026 Guarulhos Q93 (gab. C, preliminar) e a Q121 (gab. D, preliminar) cobraram a mesma regra, o art. 145, §3º, da CF (simplicidade, transparência, justiça tributária, cooperação e defesa do meio ambiente); a própria questão desta prova é a IBAM 2026 São Vicente Q59 (gab. D): registro e gabarito batem com o que você anotou · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q2]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q93]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q121]] · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q59]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** ✅ Condiz — a IBAM 2025 Arraial do Cabo Q2 (gab. C), a IBAM 2026 Guarulhos Q93 (gab. C, preliminar) e a Q121 (gab. D, preliminar) cobraram a mesma regra, o art. 145, §3º, da CF (simplicidade, transparência, justiça tributária, cooperação e defesa do meio ambiente); a própria questão desta prova é a IBAM 2026 São Vicente Q59 (gab. D): registro e gabarito batem com o que você anotou · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q2]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q93]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q121]] · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q59]]
 >
 > > [!question]- 27/09 (mesma captura, sem hora registrada) · Direito Tributário · VUNESP (Controlador Geral, Pref. Itatiba 2025, #3585817) — Imunidade religiosa: IPTU e Imposto de Importação
 > > Determinada entidade religiosa está localizada no município de São Paulo e ocupa uma grande área onde realiza semanalmente seus cultos e promove sua atividade assistencial, que consiste na capacitação de pessoas com deficiência e doação de equipamentos não fabricados no Brasil para auxiliá-las. Em vista disso, a entidade religiosa
@@ -4766,7 +4792,7 @@ tags:
 > > > [[P2 - Direito Tributário#Arts. 9º a 15 do CTN diante da CF/88|Direito Tributário › Imunidades do art. 9º, CTN, diante da CF]] — grifado agora ("inclusive suas organizações assistenciais e beneficentes").
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:350` · comentário do TEC, com STF RE 325822.
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo assunto (imunidades), outro ângulo — a IBAM 2026 São Vicente Q30 (item 2) e Q44 (item IV) usaram a imunidade como distrator (a das instituições sem fins lucrativos depende do art. 14 do CTN; a recíproca não alcança atividade econômica); este cobra a imunidade religiosa, o IPTU e o imposto de importação · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q30]] · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q44]] · 🔶 Mesmo heading (Arts. 9º a 15 do CTN diante da CF/88), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q37 (gab. E, preliminar), diferença de alíquota pela procedência do serviço · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q37]].
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo assunto (imunidades), outro ângulo — a IBAM 2026 São Vicente Q30 (item 2) e Q44 (item IV) usaram a imunidade como distrator (a das instituições sem fins lucrativos depende do art. 14 do CTN; a recíproca não alcança atividade econômica); este cobra a imunidade religiosa, o IPTU e o imposto de importação · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q30]] · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q44]] · 🔶 Mesmo heading (Arts. 9º a 15 do CTN diante da CF/88), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q37 (gab. E, preliminar), diferença de alíquota pela procedência do serviço · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q37]].
 >
 > > [!question]- 27/09 (mesma captura, sem hora registrada) · Direito Tributário · FGV (Auditor de Controle Externo, TCE-PA 2024, #3043737) — Não afetação de receita de impostos (art. 167, IV, CF)
 > > Com base na jurisprudência do Supremo Tribunal Federal, não ofende o princípio orçamentário da não afetação ou da não vinculação das receitas
@@ -4794,7 +4820,7 @@ tags:
 > > > [[P1 - Direito Financeiro#- Vedações orçamentárias na CF 88|Direito Financeiro › Não afetação de imposto (art. 167, IV)]] — grifado agora ("ressalvadas a repartição... arts. 158 e 159"). Ver também [[P2 - Direito Tributário#Repartição Constitucional de Receitas Tributárias.|Direito Tributário › Repartição de Receitas]] (jurisprudência do FPM/ICMS).
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Financeiro.md:396` · comentário do TEC, com ADI 2529, RE 411044 AgR, RE 218874, ADI 820.
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** ✅ Condiz — a IBAM 2026 Bragança Q19 (gab. D) cobrou o mesmo dispositivo, o art. 167, IV, CF, e suas exceções à não afetação de imposto · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q19]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** ✅ Condiz — a IBAM 2026 Bragança Q19 (gab. D) cobrou o mesmo dispositivo, o art. 167, IV, CF, e suas exceções à não afetação de imposto · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q19]]
 >
 > > [!question]- 27/09 (mesma captura, sem hora registrada) · Direito Tributário · CEBRASPE (Auditor de Controle Externo, TCE-PR 2024, #3048791) — Repartição de receitas: IBS e indicadores ambientais
 > > No que concerne à repartição de receitas tributárias, assinale a opção correta, de acordo com a Constituição Federal de 1988 (CF), as alterações implementadas pela Emenda Constitucional n.º 132/2023 (Reforma Tributária) e a jurisprudência do STF.
@@ -4816,7 +4842,7 @@ tags:
 > > > [[P1 - Direito Constitucional#Da Repartição das Receitas Tributárias (arts. 157 a 162 da CF/1988)]] — o cofre já tem o dado ("Art. 158, IV: 25% do ICMS e do IBS dos Estados. IBS: 80% população, 10% educação, 5% meio ambiente, 5% iguais"), num resumo — não é texto literal, não há trecho pra grifar.
 > > > **Fonte:** comentário do TEC, com CF art. 158, § 2º, art. 156-A, § 1º, VII, e art. 160, § 1º.
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** ✅ Condiz — a FCC 2026 SEFAZ-CE Q4 (gab. D, preliminar) cobrou o mesmo dispositivo (art. 158, §2º, III: 5% do IBS por indicadores de preservação ambiental), com os demais percentuais trocados nas erradas; a IBAM 2025 Arraial do Cabo Q6 (gab. D) cobrou o art. 158, IV (percentual do ICMS; o do IPVA é 50%) · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q4]] · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q6]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** ✅ Condiz — a FCC 2026 SEFAZ-CE Q4 (gab. D, preliminar) cobrou o mesmo dispositivo (art. 158, §2º, III: 5% do IBS por indicadores de preservação ambiental), com os demais percentuais trocados nas erradas; a IBAM 2025 Arraial do Cabo Q6 (gab. D) cobrou o art. 158, IV (percentual do ICMS; o do IPVA é 50%) · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q4]] · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q6]]
 >
 > > [!question]- 27/09 (mesma captura, sem hora registrada) · Direito Tributário · CEBRASPE (Especialista da Fazenda Estadual, SEFAZ-AC 2024, #2924837) — Contribuição confederativa × contribuição sindical
 > > De acordo com a Constituição Federal de 1988, a contribuição fixada pela assembleia-geral para custeio do sistema confederativo do respectivo sindicato
@@ -4883,7 +4909,7 @@ tags:
 > > > [[P2 - Direito Tributário#Taxas (arts. 77 a 80)|Direito Tributário › Taxas]] — **grifado agora:** art. 79, I, "b" (núcleo da utilização potencial), II ("destacados em unidades autônomas") e III ("utilização, separadamente, por parte de cada um").
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:216`
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** ✅ Condiz — a IBAM 2026 Bragança Q32 (gab. A) cobrou o serviço "específico e divisível" nos itens (2) e (16), e a IBAM 2026 Guarulhos Q86 (gab. D, preliminar) cobrou o mesmo par (CTN, arts. 77 e 79) ao afastar a taxa de pavimentação, obra de benefício geral e indivisível; a Guarulhos Manhã Q61 (gab. A, preliminar) cobrou a taxa estadual de bombeiros (STF, Tema 1.282), com a utilização efetiva ou potencial só no texto da alternativa (A) · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q32]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q86]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q61]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** ✅ Condiz — a IBAM 2026 Bragança Q32 (gab. A) cobrou o serviço "específico e divisível" nos itens (2) e (16), e a IBAM 2026 Guarulhos Q86 (gab. D, preliminar) cobrou o mesmo par (CTN, arts. 77 e 79) ao afastar a taxa de pavimentação, obra de benefício geral e indivisível; a Guarulhos Manhã Q61 (gab. A, preliminar) cobrou a taxa estadual de bombeiros (STF, Tema 1.282), com a utilização efetiva ou potencial só no texto da alternativa (A) · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q32]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q86]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q61]]
 >
 > > [!question]- 22/09 13:48 · Direito Tributário · VUNESP (ISS São Paulo 2023) — Contribuições sociais e CIDE: art. 149, §2º, CF
 > > TEC #2635863. Segundo o regramento constitucional, no que se refere às contribuições sociais e de intervenção no domínio econômico, é correto afirmar que
@@ -4942,7 +4968,7 @@ tags:
 > > > [[P2 - Direito Tributário#Espécies de Tributos;|Direito Tributário › Espécies de Tributos]] — o cofre só tem o caput do art. 149; o §2º e o §3º **não estão no cofre** (nada a grifar).
 > > > **Fonte:** internet CF, art. 149, §§ 2º e 3º — https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm · resposta do professor colada na captura
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** ⚪ Não é regra decisiva nas 18 provas absorvidas; o art. 149, §2º, I (exportação) só aparece como distrator: a alternativa (E) da IBAM 2026 Guarulhos Q93 (gab. C, preliminar) inverte o inciso ("incidem sobre as receitas decorrentes de exportação"), o mesmo erro da sua (A); as 3 provas de SP 2025 (FCC) também não cobram esta regra · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q93]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** ⚪ Não é regra decisiva nas 20 provas absorvidas; o art. 149, §2º, I (exportação) só aparece como distrator: a alternativa (E) da IBAM 2026 Guarulhos Q93 (gab. C, preliminar) inverte o inciso ("incidem sobre as receitas decorrentes de exportação"), o mesmo erro da sua (A); as 3 provas de SP 2025 (FCC) também não cobram esta regra · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q93]]
 >
 > > [!question]- 22/09 13:51 · Direito Tributário · IBAM (Pref. Mogi Mirim 2026) — IPTU: zona urbana, base de cálculo e progressividade
 > > TEC #4163857. O IPTU incide sobre a propriedade, o domínio útil ou a posse de bem imóvel localizado na zona urbana do município. Analise as afirmativas a seguir.
@@ -4985,7 +5011,7 @@ tags:
 > > > [[P2 - Direito Tributário#1. Introdução ao Imposto Predial e Territorial Urbano - IPTU|Direito Tributário › IPTU]] — **grifado agora:** Súmula 626. O art. 32, §2º, está no cofre só como resumo (linha da tabela "Flexibilização"); o art. 33, parágrafo único, **não está no cofre**.
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:3268` e `:3247` · internet CTN — https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** ✅ Condiz — a IBAM 2026 Guarulhos Q101 (gab. B, preliminar) cobrou a mesma regra do item III, o IPTU progressivo pelo valor do imóvel (CF, art. 156, §1º, I), junto com a base atualizada pelo Executivo e a competência do Município da situação do bem; a Q91 (gab. A, preliminar) cobrou a zona urbana e o loteamento aprovado pela lei de Guarulhos (outro ângulo do item I); a IBAM 2025 Arraial do Cabo Q12 (gab. A) cobrou o valor venal como base de cálculo (item II), sem tratar dos bens móveis · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q101]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q91]] · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q12]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** ✅ Condiz — a IBAM 2026 Guarulhos Q101 (gab. B, preliminar) cobrou a mesma regra do item III, o IPTU progressivo pelo valor do imóvel (CF, art. 156, §1º, I), junto com a base atualizada pelo Executivo e a competência do Município da situação do bem; a Q91 (gab. A, preliminar) cobrou a zona urbana e o loteamento aprovado pela lei de Guarulhos (outro ângulo do item I); a IBAM 2025 Arraial do Cabo Q12 (gab. A) cobrou o valor venal como base de cálculo (item II), sem tratar dos bens móveis · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q101]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q91]] · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q12]]
 >
 > > [!question]- 22/09 13:53 · Direito Tributário · (continuação da IBAM Mogi Mirim) — Súmula 626 STJ: zona urbana × área de expansão urbana
 > > Sempre importante relembrar a Súmula 626 do STJ: "A incidência do IPTU sobre imóvel situado em área considerada pela lei local como urbanizável ou de expansão urbana <mark style="background:#fff88f">não está condicionada à existência dos melhoramentos</mark> elencados no art. 32, § 1º, do CTN."
@@ -5014,7 +5040,7 @@ tags:
 > > > [[P2 - Direito Tributário#1. Introdução ao Imposto Predial e Territorial Urbano - IPTU|Direito Tributário › IPTU]] — **grifado agora:** Súmula STJ 626 ("não está condicionada à existência dos melhoramentos").
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:3257` e `:3269` · internet CTN art. 32, §2º — https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (IPTU), outro ângulo — a IBAM 2025 Arraial do Cabo Q12 (gab. A) cobrou a base de cálculo (valor venal); a IBAM 2026 Guarulhos Q91 (gab. A, preliminar) cobrou a zona urbana pela lei municipal, com o loteamento aprovado fora dos melhoramentos equiparado a urbano (Lei 6.793/2010, art. 1º, §2º), mesma ideia do art. 32, §2º, do CTN; este cobra a zona urbana e a área de expansão (art. 32, §§ 1º e 2º, e Súmula 626) · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q12]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q91]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (IPTU), outro ângulo — a IBAM 2025 Arraial do Cabo Q12 (gab. A) cobrou a base de cálculo (valor venal); a IBAM 2026 Guarulhos Q91 (gab. A, preliminar) cobrou a zona urbana pela lei municipal, com o loteamento aprovado fora dos melhoramentos equiparado a urbano (Lei 6.793/2010, art. 1º, §2º), mesma ideia do art. 32, §2º, do CTN; este cobra a zona urbana e a área de expansão (art. 32, §§ 1º e 2º, e Súmula 626) · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q12]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q91]]
 >
 > > [!question]- 22/09 13:55 · Direito Tributário · VUNESP (ISS São Paulo 2023) — ISS nas súmulas do STF e do STJ
 > > TEC #2635915. Tendo por base os enunciados das Cortes Superiores, no que concerne ao Imposto Sobre Serviços de Qualquer Natureza (ISS), assinale a alternativa correta.
@@ -5052,7 +5078,7 @@ tags:
 > > > [[P2 - Direito Tributário#2. Imposto sobre Serviços - ISS|Direito Tributário › ISS]] — o cofre tem agenciamento × fornecimento (linha 3366) e o leasing no STF (linha 3277), mas **nenhuma das cinco súmulas** (nada a grifar).
 > > > **Fonte:** internet súmulas 588 STF e 138, 167, 274, 524 STJ — https://scon.stj.jus.br/SCON/sumstj/ · https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (ISS), outro ângulo — a IBAM 2026 Bragança Q34 (gab. D) cobrou a responsabilidade do tomador e o lançamento por homologação; a IBAM 2026 Guarulhos Q97 (gab. E, preliminar) cobrou a incidência do ISS em relação ao ICMS (CTM, art. 140, §6º); este cobra incidência e base de cálculo pelas súmulas · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q34]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q97]] · E a FCC 2026 SEFAZ-GO (Específicos) Q37 (gab. D, preliminar) cobrou outro ângulo do ISS pelas súmulas: a SV 31 (locação de bens móveis não sofre ISS) e o transporte intramunicipal · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q37]] · 🔶 Mesmo heading (2. Imposto sobre Serviços - ISS), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q34 (gab. D, preliminar), ISS na dragagem: mar × rio · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q34]].
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (ISS), outro ângulo — a IBAM 2026 Bragança Q34 (gab. D) cobrou a responsabilidade do tomador e o lançamento por homologação; a IBAM 2026 Guarulhos Q97 (gab. E, preliminar) cobrou a incidência do ISS em relação ao ICMS (CTM, art. 140, §6º); este cobra incidência e base de cálculo pelas súmulas · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q34]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q97]] · E a FCC 2026 SEFAZ-GO (Específicos) Q37 (gab. D, preliminar) cobrou outro ângulo do ISS pelas súmulas: a SV 31 (locação de bens móveis não sofre ISS) e o transporte intramunicipal · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q37]] · 🔶 Mesmo heading (2. Imposto sobre Serviços - ISS), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q34 (gab. D, preliminar), ISS na dragagem: mar × rio · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q34]].
 >
 > > [!question]- 22/09 13:56 · Direito Tributário · VUNESP (ISS São Paulo 2023) — ITBI na consolidação da propriedade fiduciária
 > > TEC #2635884. Acerca do imposto sobre a transmissão onerosa de bens imóveis (ITBI), ocorrendo a consolidação da propriedade em razão do inadimplemento do devedor fiduciante, é correto afirmar, com base na jurisprudência do STJ, que
@@ -5099,7 +5125,7 @@ tags:
 > > > [[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)|Direito Tributário › ITBI]] — o cofre tem o fato gerador em resumo ("exceto os de garantia", linha 3520), sem texto literal para grifar; o caso da alienação fiduciária **não está no cofre**.
 > > > **Fonte:** ementa do STJ colada na captura · internet CTN art. 35 — https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (ITBI), outro ângulo — a IBAM 2026 Guarulhos Q104 (gab. A, preliminar) cobrou o fato gerador do ITBI (transmissão inter vivos onerosa de imóvel, CF, art. 156, II) e a não incidência na integralização de capital e na incorporação (art. 156, §2º, I); a Bragança Q20 traz a base de cálculo só na alternativa (B); este cobra a consolidação da propriedade fiduciária como novo fato gerador (REsp 1.837.704/DF) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q104]] · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q20]] · 🔶 Mesmo heading (7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q21 (gab. A, preliminar), ITBI: valor venal · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q21]] e FCC 2026 ISS Manaus (Específicos) Q38 (gab. B, preliminar), ITBI sobre usufruto · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q38]].
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (ITBI), outro ângulo — a IBAM 2026 Guarulhos Q104 (gab. A, preliminar) cobrou o fato gerador do ITBI (transmissão inter vivos onerosa de imóvel, CF, art. 156, II) e a não incidência na integralização de capital e na incorporação (art. 156, §2º, I); a Bragança Q20 traz a base de cálculo só na alternativa (B); este cobra a consolidação da propriedade fiduciária como novo fato gerador (REsp 1.837.704/DF) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q104]] · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q20]] · 🔶 Mesmo heading (7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q21 (gab. A, preliminar), ITBI: valor venal · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q21]] e FCC 2026 ISS Manaus (Específicos) Q38 (gab. B, preliminar), ITBI sobre usufruto · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q38]].
 
 ### 21/09
 
@@ -5126,7 +5152,7 @@ tags:
 > > >
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:2961` (tese) e `:2964` (súmula, anexada hoje) · (sem conferência no site do STJ; texto da súmula conforme colado)
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (IPTU), outro ângulo — a IBAM 2026 Bragança Q28 (gab. A) cobrou o proprietário como sujeito passivo do IPTU, independentemente de habite-se ou de uso; a IBAM 2026 Guarulhos Q101 (gab. B, preliminar) cobrou a competência do Município da situação do bem; nenhuma das 9 provas cobrou a Súmula 399 (a lei municipal elege o sujeito passivo) · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q28]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q101]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (IPTU), outro ângulo — a IBAM 2026 Bragança Q28 (gab. A) cobrou o proprietário como sujeito passivo do IPTU, independentemente de habite-se ou de uso; a IBAM 2026 Guarulhos Q101 (gab. B, preliminar) cobrou a competência do Município da situação do bem; nenhuma das 9 provas cobrou a Súmula 399 (a lei municipal elege o sujeito passivo) · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q28]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q101]]
 >
 > > [!question]- 21/09 15:56 · Direito Tributário · CEBRASPE (SEFAZ RS 2019, #776454) — Cooperativa, ICMS-ST e DAS
 > > Cooperativa criada para industrializar produtos rurais insurgiu-se contra lançamento de ICMS por substituição tributária, alegando já ter pago o tributo no DAS do Simples Nacional. De acordo com a LC 123/2006, o argumento:
@@ -5151,7 +5177,7 @@ tags:
 > > >
 > > > **Fonte:** LC 123/2006 (PDF do Planalto que você enviou), art. 3º §4º VI e art. 13 §1º XIII "a" · cofre `MATERIAS/P2 - Direito Tributário.md:1907` (vedações por forma jurídica)
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (Vedações da LC 123), outro inciso — a IBAM 2026 Guarulhos Q107 (gab. A, preliminar) cobrou a opção pelo Portal do Simples (Res. CGSN 140, art. 6º) e trouxe duas vedações do art. 3º, §4º, só como distratores: a filial de pessoa jurídica com sede no exterior (C) e a sociedade por ações (E); a cooperativa (inciso VI) e o ICMS-ST fora do DAS (art. 13, §1º, XIII, a) nenhuma das 9 provas cobrou · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q107]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (Vedações da LC 123), outro inciso — a IBAM 2026 Guarulhos Q107 (gab. A, preliminar) cobrou a opção pelo Portal do Simples (Res. CGSN 140, art. 6º) e trouxe duas vedações do art. 3º, §4º, só como distratores: a filial de pessoa jurídica com sede no exterior (C) e a sociedade por ações (E); a cooperativa (inciso VI) e o ICMS-ST fora do DAS (art. 13, §1º, XIII, a) nenhuma das 9 provas cobrou · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q107]]
 >
 > > [!question]- 21/09 15:56 · Direito Tributário · VUNESP (Pref GRU 2019, #879962) — Vedações: S/A e fretamento contínuo
 > > "Transportando Pessoas XPTO S/A" presta transporte coletivo municipal de trabalhadores, na modalidade fretamento contínuo. De acordo com a legislação, essa empresa:
@@ -5173,7 +5199,7 @@ tags:
 > > >
 > > > **Fonte:** LC 123/2006 (PDF do Planalto que você enviou), art. 3º §4º X · cofre `MATERIAS/P2 - Direito Tributário.md:1907` e `:1915` (vedações e transporte)
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesma norma, outro dispositivo — a IBAM 2025 Arraial do Cabo Q18 (gab. D) cobrou a vedação do art. 17, XII, da LC 123 (assessoria creditícia e gestão de crédito); a IBAM 2026 Guarulhos Q107 (gab. A, preliminar) cobrou a opção pelo Portal do Simples (Res. CGSN 140, art. 6º) e repetiu a vedação da S/A (art. 3º, §4º, X) como distrator na alternativa (E); este cobra a vedação por forma de constituição (S/A) e a exceção do fretamento contínuo · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q18]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q107]] · E a FCC 2026 SEFAZ-GO (Específicos) Q39 (gab. C, preliminar) cobrou outro ângulo das vedações: sócio domiciliado no exterior e transporte intermunicipal e interestadual de passageiros (salvo fluvial) · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q39]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesma norma, outro dispositivo — a IBAM 2025 Arraial do Cabo Q18 (gab. D) cobrou a vedação do art. 17, XII, da LC 123 (assessoria creditícia e gestão de crédito); a IBAM 2026 Guarulhos Q107 (gab. A, preliminar) cobrou a opção pelo Portal do Simples (Res. CGSN 140, art. 6º) e repetiu a vedação da S/A (art. 3º, §4º, X) como distrator na alternativa (E); este cobra a vedação por forma de constituição (S/A) e a exceção do fretamento contínuo · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q18]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q107]] · E a FCC 2026 SEFAZ-GO (Específicos) Q39 (gab. C, preliminar) cobrou outro ângulo das vedações: sócio domiciliado no exterior e transporte intermunicipal e interestadual de passageiros (salvo fluvial) · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q39]]
 >
 > > [!question]- 21/09 15:57 · Direito Tributário · FCC (Pref Barueri 2026, #3906950) — O que o DAS não exclui
 > > O recolhimento por documento único não exclui a incidência de outros impostos e contribuições devidos como contribuinte ou responsável, aplicando-se a legislação das demais pessoas jurídicas. Observar-se-á a legislação aplicável às demais PJ em relação a:
@@ -5246,7 +5272,7 @@ tags:
 > > >
 > > > **Fonte:** LC 123/2006 (PDF do Planalto que você enviou), art. 34, caput, §1º e §3º
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo tema (presunções de omissão de receita), outro dispositivo — a IBAM 2026 Guarulhos Tarde cobrou as presunções do art. 335 da LC 214/2025 (RIR, art. 293) em quatro questões: Q141 (gab. C, passivo fictício, inciso III), Q144 (gab. E, suprimento de caixa por sócio, inciso VIII), Q150 (gab. A, diferença de estoques, inciso IX) e Q153 (gab. C, saldo credor de caixa, inciso II); este cobra o art. 34 da LC 123 (presunções da legislação de cada tributo do Simples) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q141]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q144]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q150]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q153]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo tema (presunções de omissão de receita), outro dispositivo — a IBAM 2026 Guarulhos Tarde cobrou as presunções do art. 335 da LC 214/2025 (RIR, art. 293) em quatro questões: Q141 (gab. C, passivo fictício, inciso III), Q144 (gab. E, suprimento de caixa por sócio, inciso VIII), Q150 (gab. A, diferença de estoques, inciso IX) e Q153 (gab. C, saldo credor de caixa, inciso II); este cobra o art. 34 da LC 123 (presunções da legislação de cada tributo do Simples) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q141]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q144]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q150]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q153]]
 >
 > > [!question]- 21/09 15:58 · Direito Tributário · VUNESP (Pref SP 2023, #2635932) — Regras gerais do Estatuto (MEI e cooperativa)
 > > De acordo com a LC 123/2006, é correto afirmar que:
@@ -5270,7 +5296,7 @@ tags:
 > > >
 > > > **Fonte:** LC 123/2006 (PDF do Planalto que você enviou), art. 18-A §4º-A, art. 3º §3º e §4º VI, art. 18-E
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (Vedações da LC 123), outro inciso — a IBAM 2026 Guarulhos Q107 (gab. A, preliminar) cobrou a opção pelo Portal do Simples (Res. CGSN 140, art. 6º) e trouxe a filial de pessoa jurídica com sede no exterior (C) e a sociedade por ações (E) só como distratores; a cooperativa, salvo as de consumo (art. 3º, §4º, VI), e o MEI (art. 18-A) nenhuma das 9 provas cobrou · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q107]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (Vedações da LC 123), outro inciso — a IBAM 2026 Guarulhos Q107 (gab. A, preliminar) cobrou a opção pelo Portal do Simples (Res. CGSN 140, art. 6º) e trouxe a filial de pessoa jurídica com sede no exterior (C) e a sociedade por ações (E) só como distratores; a cooperativa, salvo as de consumo (art. 3º, §4º, VI), e o MEI (art. 18-A) nenhuma das 9 provas cobrou · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q107]]
 >
 > > [!question]- 21/09 15:58 · Direito Tributário · CEBRASPE (MPC TCE-PA 2019, #974730) — ME/EPP em licitações
 > > Julgue os itens, sobre o tratamento das ME e EPP em licitações:
@@ -5341,7 +5367,7 @@ tags:
 > > >
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:204-212` (arts. 77 e 78 do CTN). Os quatro ciclos do poder de polícia não têm trecho no cofre, vêm do comentário do professor.
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo tópico (taxa de licença), outro ângulo — a IBAM 2026 Guarulhos Tarde cobrou a taxa de licença do Código Tributário Municipal (Lei 7.966/2021): Q83 (gab. B, taxa anual do feirante, art. 163), Q92 (gab. E, contribuinte na ocupação do solo, arts. 176 e 177) e Q98 (gab. B, incidência na outorga e na renovação, art. 178); a Guarulhos Manhã Q61 (gab. A) trouxe o poder de polícia só como distrator na alternativa (B), sobre a taxa por postes; nenhuma das 9 provas cobrou os ciclos do poder de polícia (ordem, consentimento, fiscalização e sanção) que este cobra · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q83]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q92]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q98]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q61]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo tópico (taxa de licença), outro ângulo — a IBAM 2026 Guarulhos Tarde cobrou a taxa de licença do Código Tributário Municipal (Lei 7.966/2021): Q83 (gab. B, taxa anual do feirante, art. 163), Q92 (gab. E, contribuinte na ocupação do solo, arts. 176 e 177) e Q98 (gab. B, incidência na outorga e na renovação, art. 178); a Guarulhos Manhã Q61 (gab. A) trouxe o poder de polícia só como distrator na alternativa (B), sobre a taxa por postes; nenhuma das 9 provas cobrou os ciclos do poder de polícia (ordem, consentimento, fiscalização e sanção) que este cobra · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q83]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q92]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q98]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q61]]
 >
 > > [!question]- 21/09 20:45 · Direito Tributário · IBAM (Procurador Autárquico IBASS) — COSIP e progressividade
 > > #2360047 IBAM - 2023 - Procurador Autárquico (IBASS)
@@ -5365,7 +5391,7 @@ tags:
 > > >
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:190` e `:252` (COSIP) · cofre `MATERIAS/P2 - Reforma Tributária.md:240` (art. 149-A) · cofre `wiki/concepts/Sumulas Vinculantes - Direito Tributario.md:42` (SV 41). O RE 573.675 vem do comentário do professor, sem trecho no cofre (conferir em stf.jus.br).
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** ⚪ Não é regra decisiva nas 18 provas absorvidas; a COSIP só aparece como alternativa (A) da Q20, com natureza tributária e cobrança na fatura de energia; as 3 provas de SP 2025 (FCC) também não cobram esta regra · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q20]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** ⚪ Não é regra decisiva nas 20 provas absorvidas; a COSIP só aparece como alternativa (A) da Q20, com natureza tributária e cobrança na fatura de energia; as 3 provas de SP 2025 (FCC) também não cobram esta regra · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q20]]
 
 ### 20/09
 
@@ -5380,7 +5406,7 @@ tags:
 > > >
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1382`
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** ✅ Condiz — a IBAM 2026 Bragança Q40 (gab. D) cobrou que crédito com exigibilidade suspensa não impede a certidão (art. 206, CPEN), na alternativa (A), que é a errada; a IBAM 2026 Guarulhos Q95 (gab. C, preliminar) cobrou a mesma regra do art. 206 na alternativa correta (crédito não vencido, com penhora efetivada ou com exigibilidade suspensa tem efeito de negativa). Esta assertiva é a alternativa (B) da própria Guarulhos Q62 (gab. E, preliminar, Súmula 446 STJ): falsa, como você respondeu, então registro e gabarito batem · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q40]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q95]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q62]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** ✅ Condiz — a IBAM 2026 Bragança Q40 (gab. D) cobrou que crédito com exigibilidade suspensa não impede a certidão (art. 206, CPEN), na alternativa (A), que é a errada; a IBAM 2026 Guarulhos Q95 (gab. C, preliminar) cobrou a mesma regra do art. 206 na alternativa correta (crédito não vencido, com penhora efetivada ou com exigibilidade suspensa tem efeito de negativa). Esta assertiva é a alternativa (B) da própria Guarulhos Q62 (gab. E, preliminar, Súmula 446 STJ): falsa, como você respondeu, então registro e gabarito batem · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q40]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q95]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q62]]
 >
 > > [!question]- 20/09 15:52 · Direito Tributário · IBAM (ISS Guarulhos) — Responsabilidade tributária
 > > O CTN define responsável tributário como aquele que, sem revestir a condição de contribuinte, tenha sua obrigação decorrente de disposição expressa de lei. Analise as afirmações e assinale a alternativa correta.
@@ -5403,7 +5429,7 @@ tags:
 > > >
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:759` (só cobre o art. 128) · classificação substituição × transferência e item II (adquirente de boa-fé): sem fonte confirmada
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🟰 É a própria questão da prova (IBAM 2026 Guarulhos Q65, gab. A, preliminar): você marcou B e o gabarito é A (só a IV é falsa: a substituição não entra na responsabilidade por transferência); não conta como recorrência. Fora ela, nenhuma das 9 provas cobrou a classificação substituição × transferência: a Guarulhos Q64 e a Q102 (gab. E e C, preliminar) cobraram o art. 135, III, e as Súmulas 430 e 435 no mesmo heading, outro dispositivo; a Bragança Q34 cobra a responsabilidade do tomador no ISS (art. 6º da LC 116), como a Guarulhos Q94 (tomador solidário, sem benefício de ordem) e a Q96 (retenção na fonte pelo tomador), outro dispositivo; a Arraial Q3 usa os arts. 133 e 135 só nas alternativas (C) e (D) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q65]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q64]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q102]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q94]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q96]] · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q34]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🟰 É a própria questão da prova (IBAM 2026 Guarulhos Q65, gab. A, preliminar): você marcou B e o gabarito é A (só a IV é falsa: a substituição não entra na responsabilidade por transferência); não conta como recorrência. Fora ela, nenhuma das 9 provas cobrou a classificação substituição × transferência: a Guarulhos Q64 e a Q102 (gab. E e C, preliminar) cobraram o art. 135, III, e as Súmulas 430 e 435 no mesmo heading, outro dispositivo; a Bragança Q34 cobra a responsabilidade do tomador no ISS (art. 6º da LC 116), como a Guarulhos Q94 (tomador solidário, sem benefício de ordem) e a Q96 (retenção na fonte pelo tomador), outro dispositivo; a Arraial Q3 usa os arts. 133 e 135 só nas alternativas (C) e (D) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q65]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q64]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q102]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q94]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q96]] · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q34]]
 >
 > > [!question]- 20/09 15:53 · Direito Tributário · IBAM (ISS Guarulhos) — Crédito tributário
 > > De acordo com a legislação tributária, o crédito tributário é constituído mediante lançamento, ressalvadas as hipóteses reconhecidas pela jurisprudência. Analise as afirmativas e assinale a alternativa correta.
@@ -5425,7 +5451,7 @@ tags:
 > > >
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:863` e `MATERIAS/P2 - Direito Tributário.md:869` · art. 140: sem fonte confirmada
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🟰 É a própria questão da prova (IBAM 2026 Guarulhos Q68, gab. B, preliminar): você marcou C e o gabarito é B (os três itens corretos: arts. 140 e 141 e Súmula 436); não conta como recorrência. O item II (art. 141, taxatividade) também foi cobrado pela IBAM 2025 Arraial do Cabo Q7 (gab. B); no mesmo heading (Lançamento), a Guarulhos Q67 (art. 150, homologação expressa ou tácita), a Q100 (arts. 146, 147, §1º, e 150, §4º) e a Q109 (art. 145, rol fechado de alteração do lançamento) cobraram outros dispositivos · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q68]] · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q7]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q67]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q100]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q109]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🟰 É a própria questão da prova (IBAM 2026 Guarulhos Q68, gab. B, preliminar): você marcou C e o gabarito é B (os três itens corretos: arts. 140 e 141 e Súmula 436); não conta como recorrência. O item II (art. 141, taxatividade) também foi cobrado pela IBAM 2025 Arraial do Cabo Q7 (gab. B); no mesmo heading (Lançamento), a Guarulhos Q67 (art. 150, homologação expressa ou tácita), a Q100 (arts. 146, 147, §1º, e 150, §4º) e a Q109 (art. 145, rol fechado de alteração do lançamento) cobraram outros dispositivos · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q68]] · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q7]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q67]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q100]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q109]]
 >
 > > [!question]- 20/09 15:54 · Direito Tributário · IBAM (ISS Guarulhos) — Dívida ativa e CDA
 > > Acerca da dívida ativa tributária e da Certidão de Dívida Ativa, assinale a alternativa correta.
@@ -5444,7 +5470,7 @@ tags:
 > > >
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1971`, `:2001`, `:2138`, `:2140`
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🟰 É a própria questão da prova (IBAM 2026 Guarulhos Q69, gab. D, preliminar): você marcou C e o gabarito é D (Súmula 392 STJ; a C erra pela Súmula 559); não conta como recorrência. Mesmo heading (Substituição da CDA), outro dispositivo — a IBAM 2026 São Vicente Q49 (gab. B) cobrou o art. 203 (nulidade sanável até a 1ª instância; defesa só sobre a parte modificada) e o art. 204 (presunção relativa); a "presunção absoluta" é o distrator do item IV da Q49 e da alternativa (B) deste item; a Guarulhos Q108 (gab. A, preliminar) cobrou o art. 204, caput (presunção de certeza e liquidez e prova pré-constituída); este cobra a Súmula 392 do STJ. A Bragança Q37 e a Mauá Q22 só citam a CDA como alternativa · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q69]] · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q49]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q108]] · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q37]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🟰 É a própria questão da prova (IBAM 2026 Guarulhos Q69, gab. D, preliminar): você marcou C e o gabarito é D (Súmula 392 STJ; a C erra pela Súmula 559); não conta como recorrência. Mesmo heading (Substituição da CDA), outro dispositivo — a IBAM 2026 São Vicente Q49 (gab. B) cobrou o art. 203 (nulidade sanável até a 1ª instância; defesa só sobre a parte modificada) e o art. 204 (presunção relativa); a "presunção absoluta" é o distrator do item IV da Q49 e da alternativa (B) deste item; a Guarulhos Q108 (gab. A, preliminar) cobrou o art. 204, caput (presunção de certeza e liquidez e prova pré-constituída); este cobra a Súmula 392 do STJ. A Bragança Q37 e a Mauá Q22 só citam a CDA como alternativa · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q69]] · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q49]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q108]] · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q37]]
 >
 > > [!question]- 20/09 20:45 · Direito Tributário · FCC (SEFAZ SP 2026) — Moratória e isenção heterônomas
 > > É prerrogativa das pessoas jurídicas de direito público interno conceder isenções e moratória. À luz do CTN e da CF, a União:
@@ -5464,7 +5490,7 @@ tags:
 > > >
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:961-966`, `:322`
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🟰 É a própria questão da prova FCC 2025 SEFAZ-SP (Básicos) Q30 (gab. E, oficial): registro e gabarito batem com o que você anotou; esta não conta como recorrência · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q30]] · E nas outras provas: 🔶 Mesmo heading (exclusão do crédito), outro ângulo — a IBAM 2025 Arraial do Cabo Q8 (gab. B) cobrou a isenção como causa de exclusão do crédito, entre suspensão e extinção; a IBAM 2026 Guarulhos Q70 (gab. C, preliminar) cobrou o conceito de isenção e de anistia (arts. 175 e 180), a Q88 (gab. B) a moratória individual (arts. 152 e 155: sem direito adquirido e revogável de ofício) e a Q110 (gab. D) a isenção como exclusão e a moratória como suspensão; este cobra a heteronomia da isenção e da moratória, que nenhuma das 9 provas cobrou · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q8]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q70]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q88]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q110]] · E a FCC 2026 SEFAZ-GO (Específicos) Q38 (gab. E, preliminar) cobrou outro dispositivo da moratória: o art. 154 (créditos abrangidos e vedação em caso de dolo, fraude ou simulação) · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q38]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🟰 É a própria questão da prova FCC 2025 SEFAZ-SP (Básicos) Q30 (gab. E, oficial): registro e gabarito batem com o que você anotou; esta não conta como recorrência · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q30]] · E nas outras provas: 🔶 Mesmo heading (exclusão do crédito), outro ângulo — a IBAM 2025 Arraial do Cabo Q8 (gab. B) cobrou a isenção como causa de exclusão do crédito, entre suspensão e extinção; a IBAM 2026 Guarulhos Q70 (gab. C, preliminar) cobrou o conceito de isenção e de anistia (arts. 175 e 180), a Q88 (gab. B) a moratória individual (arts. 152 e 155: sem direito adquirido e revogável de ofício) e a Q110 (gab. D) a isenção como exclusão e a moratória como suspensão; este cobra a heteronomia da isenção e da moratória, que nenhuma das 9 provas cobrou · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q8]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q70]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q88]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q110]] · E a FCC 2026 SEFAZ-GO (Específicos) Q38 (gab. E, preliminar) cobrou outro dispositivo da moratória: o art. 154 (créditos abrangidos e vedação em caso de dolo, fraude ou simulação) · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q38]]
 >
 > > [!question]- 20/09 20:48 · Direito Tributário · IBAM (Fiscal de Tributos, Pref. C. de Macacu 2024) — Parcelamento
 > > No que se refere ao parcelamento do crédito tributário é correto afirmar que:
@@ -5485,7 +5511,7 @@ tags:
 > > >
 > > > **Fonte:** (sem fonte confirmada): o art. 155-A do CTN não está no cofre (só o parcelamento do Simples, `MATERIAS/P2 - Direito Tributário.md:2415-2432`) e o Planalto não abriu na checagem. A leitura do art. 155-A vem da anotação do Pedro e da memória do CTN.
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo assunto, outro ângulo — a IBAM 2026 Bragança Q35 (gab. C) cobrou o parcelamento como causa de suspensão da exigibilidade (item 4); a IBAM 2026 Guarulhos Q110 (gab. D, preliminar) também, na alternativa correta (parcelamento, isenção e compensação), e a Q87 usou parcelamento e moratória como distrator de exclusão na alternativa (E); este cobra o requerimento e o reconhecimento da dívida · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q35]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q110]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q87]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo assunto, outro ângulo — a IBAM 2026 Bragança Q35 (gab. C) cobrou o parcelamento como causa de suspensão da exigibilidade (item 4); a IBAM 2026 Guarulhos Q110 (gab. D, preliminar) também, na alternativa correta (parcelamento, isenção e compensação), e a Q87 usou parcelamento e moratória como distrator de exclusão na alternativa (E); este cobra o requerimento e o reconhecimento da dívida · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q35]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q110]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q87]]
 >
 > > [!question]- 20/09 20:50 · Direito Tributário · FCC (AFRE SEFAZ SP 2026, #3846928) — Consulta e art. 161, §2º: juros de mora, garantia e atualização monetária
 > > Independentemente das regras adotadas a respeito de consulta em matéria tributária, por cada uma das pessoas jurídicas de direito público interno brasileiras, o CTN estabelece que, na pendência de consulta sobre o crédito tributário, NÃO:
@@ -5540,7 +5566,7 @@ tags:
 > > > [[P2 - Direito Tributário#Extinção do Crédito tributário|Extinção do Crédito Tributário › Pagamento (arts. 158 a 164)]] — já estava grifado (o §2º já vinha em amarelo em `MATERIAS/P2 - Direito Tributário.md:1020`, e a tabela de Pagamento na linha 1041 já resume "não incidem enquanto pendente consulta formal feita dentro do prazo de pagamento"). **Correção:** a fonte anterior (`:997-1000`) apontava para o trecho errado (moratória, art. 155) por engano — a referência certa é `:1016-1020`.
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1016-1020` e `:1041` · CTN, art. 161, §2º
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🟰 É a própria questão da prova FCC 2025 SEFAZ-SP (Específicos) Q1 (gab. B, oficial): registro e gabarito batem com o que você anotou; esta não conta como recorrência · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q1]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🟰 É a própria questão da prova FCC 2025 SEFAZ-SP (Específicos) Q1 (gab. B, oficial): registro e gabarito batem com o que você anotou; esta não conta como recorrência · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q1]]
 >
 > > [!question]- 20/09 20:51 · Direito Tributário · IBAM (Técnico Fazendário Pref. Caruaru 2023, #3093908) — Interrupção da prescrição
 > > A prescrição se interrompe pelo:
@@ -5563,7 +5589,7 @@ tags:
 > > >
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1144-1149`, `:929` · (sem fonte confirmada) a parte do STJ e a redação vigente do inciso II, por falta de acesso ao Planalto.
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo dispositivo, outro ângulo — a IBAM 2026 São Vicente Q60 (gab. A, incorreta) cobrou o art. 174 do CTN pelo lado inverso: a inscrição em dívida ativa não interrompe a prescrição tributária (a suspensão de 180 dias da LEF vale só para a não tributária); a IBAM 2026 Guarulhos Q87 (gab. C, preliminar) cobrou o art. 174 pela prescrição da ação de cobrança como causa de extinção do crédito (art. 156, V), sem tratar das causas de interrupção; este cobra o protesto como causa de interrupção · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q60]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q87]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo dispositivo, outro ângulo — a IBAM 2026 São Vicente Q60 (gab. A, incorreta) cobrou o art. 174 do CTN pelo lado inverso: a inscrição em dívida ativa não interrompe a prescrição tributária (a suspensão de 180 dias da LEF vale só para a não tributária); a IBAM 2026 Guarulhos Q87 (gab. C, preliminar) cobrou o art. 174 pela prescrição da ação de cobrança como causa de extinção do crédito (art. 156, V), sem tratar das causas de interrupção; este cobra o protesto como causa de interrupção · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q60]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q87]]
 
 ## 📎 Anotações antigas (por banca)
 
@@ -5619,4 +5645,4 @@ tags:
 > > **Revisão Ativa:** certidão negativa: prazo para fornecer e termos do pedido :: 10 dias, nos termos em que requerida (art. 205, p.u.)
 > > **Por que a D erra:** art. 208 do CTN — a certidão negativa com dolo ou fraude responsabiliza pessoalmente <mark>o funcionário que a expedir</mark>, não a pessoa física que a solicitou. A alternativa (C) veio cortada na captura.
 > >
-> > **Prova anterior (04/11 · 18 provas absorvidas):** 🟰 É a própria questão da prova (IBAM 2026 Guarulhos Q106, gab. B, preliminar): você marcou D e o gabarito é B, registro e gabarito batem; não conta como recorrência. Mesmo heading (Certidão Negativa), outro dispositivo — a IBAM 2026 Bragança Q40 (gab. D), a Guarulhos Q62 (gab. E) e a Guarulhos Q95 (gab. C) cobraram a CPEN do art. 206; a Q95 traz o art. 205, parágrafo único, só na alternativa (B), com 30 dias no lugar de 10, e o art. 208 na (E); este cobra o art. 205, parágrafo único (10 dias) · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q40]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q62]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q95]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q106]]
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🟰 É a própria questão da prova (IBAM 2026 Guarulhos Q106, gab. B, preliminar): você marcou D e o gabarito é B, registro e gabarito batem; não conta como recorrência. Mesmo heading (Certidão Negativa), outro dispositivo — a IBAM 2026 Bragança Q40 (gab. D), a Guarulhos Q62 (gab. E) e a Guarulhos Q95 (gab. C) cobraram a CPEN do art. 206; a Q95 traz o art. 205, parágrafo único, só na alternativa (B), com 30 dias no lugar de 10, e o art. 208 na (E); este cobra o art. 205, parágrafo único (10 dias) · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q40]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q62]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q95]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q106]]

@@ -50,7 +50,7 @@ Pare quando tiver base suficiente; em tema cobrado por literalidade, confira 2 f
 
 ## Formato da resposta
 
-Direta, do jeito que cai na prova (FCC):
+Direta, do jeito que cai na prova (banca-alvo FGV, `_shared/banca-alvo.md`):
 
 1. **Resposta curta** (1 a 3 linhas).
 2. **Explicação:** regra, exceção, prazo ou número, artigo.

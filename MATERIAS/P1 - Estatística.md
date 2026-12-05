@@ -4,9 +4,14 @@ bloco: Mat. Fin./Estat./RLM
 revisado:
 prova: I
 peso: 2
-pontos: 14
+pontos: 6
 origem: BA 2019 · CE 2026 (com Mat. Financeira e RL)
 prioridade: importante
+pontos_rs: 14
+peso_rs: 2
+prioridade_rs: importante
+prova_rs: I
+foco: RFB 2023 (FGV) · desde 2026-12-05
 ---
 
 # Estatística
@@ -372,7 +377,12 @@ Vale notar duas outras importantes relações:
 > 2. **$DIQ \times D_q$:** a cerca de *outliers* usa $1{,}5 \times \mathbf{DIQ}$ ($Q_3 - Q_1$), e **não** $D_q$ ($rac{Q_3 - Q_1}{2}$)!
 
 ## Medidas de Dispersão
-- [x] status [dom:: 1] [peso:: 0] [prova:: 1] ✅ 2026-09-26
+- [x] status [dom:: 1] [peso:: 0] [prova:: 2] ✅ 2026-09-26
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q27 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Desvio padrão: comparação sem conta; a certa é "(C) 3."
+> **Lastro:** PDF p. 8 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q27]]
 
 *Fonte: Estratégia Concursos, "Resumo das Medidas de Dispersão" (ISS-BH) + LDI Estatística, Aula 5 (Medidas de Variabilidade ou Dispersão).*
 
@@ -604,7 +614,12 @@ Medida **não paramétrica** de associação entre duas variáveis baseada nos *
 > Se o enunciado trouxer **ranking de auditores/contribuintes**, escala **ordinal** (baixo/médio/alto), presença de ***outliers* fortes** ou uma curva sempre crescente (ex.: exponencial) sem linearidade, a resposta da banca é **Spearman** (e não Pearson). Na prática, $r_s$ nada mais é do que o próprio Pearson aplicado aos postos.
 
 ### Regressão Linear Simples
-- [ ] status [dom:: 2] [peso:: 14.0] [prova:: 2]
+- [ ] status [dom:: 2] [peso:: 14.0] [prova:: 3]
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q32 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Coeficiente de determinação; a certa é "(D) 0,57."
+> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q32]]
 
 *Fonte: Estratégia Concursos, "Resumo sobre Correlação Linear e Regressão" (ISS-BH) — tópico "Regressão" do VINTEUM (14,0%, o maior peso individual da matéria) não tinha conteúdo no cofre até agora.*
 
@@ -934,6 +949,18 @@ $$P(A^c \cup B^c) = P((A \cap B)^c) = 1 - P(A \cap B) \quad \text{("não ocorrem
 > Figura ilustrativa (sem lastro). Compare os quadros (3) e (4) para não trocar "nem A nem B" por "não ocorrem ambos".
 > ![[Grafico - de morgan venn.svg]]
 ## Teorema da Probabilidade Total
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q25 (gab. E · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Probabilidade total; a certa é "(E) 52%."
+> **Lastro:** PDF p. 8 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q25]]
+
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q19 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Probabilidade total (tabela); a certa é "(D) 0,5 e 0,6."
+> **Lastro:** PDF p. 7 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q19]]
+
 (https://www.tecconcursos.com.br/aulas/materias/61/assuntos/892?indice=1&materia=882)
 
 Serve para achar a probabilidade de um evento A <mark class="prova" style="background:rgba(0,170,170,0.28)">quando ele pode acontecer por **caminhos diferentes**</mark>, cada um com a sua probabilidade.
@@ -983,6 +1010,12 @@ $$P(A_i \mid B) = \frac{P(B \mid A_i) \cdot P(A_i)}{\sum_{j=1}^{n} P(B \mid A_j)
 > Exemplo ilustrativo (sem lastro). Mostra a diferença visual entre avançar e somar os ramos (Probabilidade Total) e voltar dividindo o ramo específico pela soma total (Bayes).
 > ![[Grafico - arvore probabilidade total e bayes.svg]]
 ## Cálculo de Probabilidades Usando Análise Combinatória
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q28 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Probabilidade com combinação; a certa é "(B) 0,5."
+> **Lastro:** PDF p. 8 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q28]]
+
 (https://www.tecconcursos.com.br/aulas/materias/61/assuntos/893?indice=1&materia=882)
 
 **<mark class="prova" style="background:rgba(0,170,170,0.28)">P = casos favoráveis / casos possíveis</mark>**, <mark style="background:rgba(255,0,0,0.25)">contando os dois por combinação quando a ordem não importa</mark>. As fórmulas de contagem estão em [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]].
@@ -1012,6 +1045,11 @@ $$P(A) = \frac{\text{Comprimento / Área / Volume de } A}{\text{Comprimento / Á
 *Fonte: Estratégia Concursos, "Resumo das Distribuições Discretas" (ISS-BH) — seção nova; o cofre não tinha nada sobre distribuições de probabilidade além do que está em Probabilidade (acima).*
 
 ## Variáveis Aleatórias Discretas: Esperança, Variância e Covariância
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q29 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Binomial: mais de um sucesso; a certa é "(D) 0,6875."
+> **Lastro:** PDF p. 8 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q29]]
 
 - **Função de Distribuição Acumulada (FDA):** $F(x) = P(X \le x)$ (monótona não decrescente, de $0$ a $1$; mediana é o valor com $F(\text{Med}) \ge 0{,}5$ e $P(X \ge \text{Med}) \ge 0{,}5$).
 - **Esperança Matemática ($\mu = E(X) = \sum x \cdot P(X = x)$) e Variância ($\sigma^2 = \text{Var}(X) = E(X^2) - [E(X)]^2$):**
@@ -1115,7 +1153,7 @@ Variável aleatória **discreta** assume valores **enumeráveis** (contagem: 0, 
 ---
 
 # Distribuições Contínuas
-- [ ] status [dom:: 2] [peso:: 9.9] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 9.9] [prova:: 2]
 
 *Fonte: Estratégia Concursos, "Resumo das Variáveis Aleatórias Contínuas" (ISS-BH).*
 
@@ -1180,6 +1218,16 @@ Variável aleatória **contínua** assume qualquer valor dentro de um intervalo 
 >
 > - **Lupa (Cebraspe/FGV):** Se $X, Y \sim N(0, 1)$ independentes, então $\frac{X}{Y} \sim t_1 \equiv \text{Cauchy}$ (não confundir com Normal!). E se a questão pedir a média de $F_{k_1, k_2}$, ignore $k_1$ — ela depende exclusivamente do grau de liberdade do **denominador** ($k_2$).
 > **Lastro:** Estratégia Concursos LDI Estatística, Aula 12 (Distribuições Contínuas), p. 121–125, 134–141 e 145–147.
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q30 (gab. C · oficial)
+> **Trecho usado:** "Qui-Quadrado"
+> **Como cobrou:** conceito — Distribuição da média e da variância amostral (normal); a certa é "(C) I e III, apenas."
+> **Lastro:** PDF p. 8 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q30]]
+
+> [!tip]- Lupa de prova: Distribuição da média e da variância amostral (normal)
+> **O padrão:** a FGV cobrou por conceito (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 1 prova(s) de outras bancas e tem 6 entrada(s) suas no caderno de erros.
+> **A armadilha:** I e III: X̄ é normal com variância σ²/n e Q/σ² é qui-quadrado com n − 1 g.l. II erra: na população normal, X̄ e Q são independentes.
+> **Como resolver:** volte ao trecho da nota: "Qui-Quadrado".
 
 > [!info]- Ponte do cofre: TCL, Binomial e Inferência
 > - A aproximação da Binomial pela Normal e o uso da tabela $t_{n-1}$ em amostras pequenas ($n < 30$, $\sigma$ desconhecido) conectam-se diretamente a [[MATERIAS/P1 - Estatística#Amostragem e Intervalos de Confiança]].

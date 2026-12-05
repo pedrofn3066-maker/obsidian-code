@@ -2,11 +2,16 @@
 disciplina: Contabilidade Aplicada ao Setor Público
 bloco: Cont. Geral e Pública
 revisado: 2026-09-24
-prova: II
-peso: 3
+prova: I
+peso: 2
 pontos: 0
 origem: CE 2026 (20 q) · SP 2026
-prioridade: crítico
+prioridade: importante
+pontos_rs: 0
+peso_rs: 3
+prioridade_rs: crítico
+prova_rs: II
+foco: RFB 2023 (FGV) · desde 2026-12-05
 ---
 
 ## Percentual de cobrança (VINTEUM Fiscal 4.0)
@@ -737,7 +742,13 @@ Critérios de avaliação dos elementos patrimoniais:
 **Critérios de saída:** itens **não intercambiáveis** e bens/serviços de projetos específicos → **identificação específica**. Regra geral: **PEPS** ou **custo médio ponderado** (base periódica ou a cada lote recebido). ⚠️ **UEPS não é aceito.** Custo-padrão e método de varejo podem ser usados por conveniência **se o resultado se aproximar do custo**. Estoque recebido sem contraprestação (ex.: medicamentos doados após desastre) = **valor justo** na data do recebimento.
 
 ## - Investimento
-- [ ] status [dom:: 1] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q65 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — CASP: investimento avaliado pelo custo; a certa é "(A) receber as distribuições de lucros, apenas."
+> **Lastro:** PDF p. 15 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q65]]
+
 ## - Imobilizado
 - [ ] status [dom:: 1] [peso:: 3]
 
@@ -2661,7 +2672,12 @@ Todos os itens de receita e despesa reconhecidos no período entram no resultado
 Como alocação do resultado, divulga-se o resultado atribuível a **não controladores** e a **controladores**. ⚠️ "Receitas" e "despesas" da norma equivalem a **VPA** e **VPD** — a nomenclatura brasileira não existe nas normas internacionais.
 
 ## - DFC
-- [ ] status [dom:: 1] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q66 (gab. E · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — DFC: efeito da variação cambial no caixa; a certa é "(E) separadamente dos fluxos de caixa das três atividades."
+> **Lastro:** PDF p. 15 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q66]]
 
 **Fonte:** NBC TSP 12 — Demonstração dos Fluxos de Caixa, via [NBC TSP Resumidas e Esquematizadas](https://www.estrategiaconcursos.com.br) (Possati, 2018).
 

@@ -29,6 +29,10 @@ import re
 import unicodedata
 from datetime import date
 from pathlib import Path
+import sys as _sys
+from pathlib import Path as _Path
+_sys.path.insert(0, str(_Path(__file__).resolve().parent))
+from banca_alvo import BANCA_ALVO, BANCAS_BANCO  # noqa: E402
 
 VAULT = Path(__file__).resolve().parent.parent
 PROVAS = VAULT / "Questoes" / "Provas"
@@ -85,7 +89,7 @@ def cobertas():
 
 def ler_provas():
     out = []
-    for f in sorted(PROVAS.glob("FCC*.md")):
+    for f in sorted(p for b in BANCAS_BANCO for p in PROVAS.glob(f"{b}*.md")):
         prova = f.stem
         linhas = nfc(f.read_text(encoding="utf-8")).split("\n")
         ini = [i for i, l in enumerate(linhas) if re.match(r"^### Q\d+\s*$", l)] + [len(linhas)]
@@ -164,7 +168,7 @@ def incidencia_fcc():
         spec.loader.exec_module(pr)
         inc = {}
         for r in pr.linhas_registro(PROVAS):
-            if r["prova"].startswith("FCC") and pr.valida(r):
+            if r["prova"].startswith(BANCAS_BANCO) and pr.valida(r):
                 inc.setdefault(norm(f"{r['nota']}#{r['heading']}"), set()).add(r["prova"])
         return {k: len(v) for k, v in inc.items()}
     except Exception:       # sem a incidência, o fator fica 1,0
@@ -237,7 +241,7 @@ def ler_tec():
         ini = [i for i, l in enumerate(linhas) if l.startswith("### Q")] + [len(linhas)]
         for a, b in zip(ini, ini[1:]):
             m = re.match(r"^### Q(\d+) · #(\d+) · (.*?) · ", linhas[a])
-            if not m or not m.group(3).startswith("FCC") or m.group(2) not in mapa:
+            if not m or not m.group(3).startswith(BANCAS_BANCO) or m.group(2) not in mapa:
                 continue
             bloco = linhas[a + 1:b]
             gl = next((l for l in bloco if l.startswith("Gabarito:")), "")

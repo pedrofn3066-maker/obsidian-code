@@ -74,6 +74,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Penal#Crimes dos particulares (arts. 1º e 2º da Lei 8.137 de 1990)]]
 > > > **Fonte:** `MATERIAS/P1 - Penal.md:2522-2523` · adaptado de FCC 2026 · ISS Manaus · Q50
+> >
+> > **Prova anterior (05/12 · 20 provas absorvidas):** ✅ Condiz — FGV 2023 RFB (Específicos) Q31 (gab. C, oficial), crimes contra a ordem tributária (incorreta) · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q31]], cobrou a mesma regra
 
 ### 30/11
 
@@ -108,6 +110,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Penal#Crimes dos particulares (arts. 1º e 2º da Lei 8.137 de 1990)]]
 > > > **Fonte:** `MATERIAS/P1 - Penal.md:2522-2523, 2587, 2595`
+> >
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Específicos) Q31 (gab. C, oficial), crimes contra a ordem tributária (incorreta) · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q31]]
 
 ### 29/11
 
@@ -142,6 +146,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Penal#Crimes dos particulares (arts. 1º e 2º da Lei 8.137 de 1990)]]
 > > > **Fonte:** MATERIAS/P1 - Penal.md:2521-2522
+> >
+> > **Prova anterior (05/12 · 20 provas absorvidas):** ✅ Condiz — FGV 2023 RFB (Específicos) Q31 (gab. C, oficial), crimes contra a ordem tributária (incorreta) · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q31]], cobrou a mesma regra
 >
 > > [!question]- 29/11 19:36 · Penal · Treino de Lei 8.137/90, art. 2º, II pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — não recolher tributo descontado ou cobrado é crime formal do art. 2º, II
 > > O sujeito passivo deixa de recolher, no prazo legal, o tributo que descontou ou cobrou nessa qualidade. A conduta é:
@@ -173,6 +179,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Penal#Crimes dos particulares (arts. 1º e 2º da Lei 8.137 de 1990)]]
 > > > **Fonte:** MATERIAS/P1 - Penal.md:2523
+> >
+> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Específicos) Q31 (gab. C, oficial), crimes contra a ordem tributária (incorreta) · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q31]]
 
 ### 27/11
 
@@ -288,6 +296,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Penal#Crimes dos particulares (arts. 1º e 2º da Lei 8.137 de 1990)]]
 > > > **Fonte:** P1 - Penal:2521-2524
+> >
+> > **Prova anterior (05/12 · 20 provas absorvidas):** ✅ Condiz — FGV 2023 RFB (Específicos) Q31 (gab. C, oficial), crimes contra a ordem tributária (incorreta) · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q31]], cobrou a mesma regra
 >
 > > [!question]- 24/11 15:05 · Penal · Treino de teoria do crime pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — arrependimento eficaz × tentativa (quem impediu o resultado)
 > > Caio põe veneno no café de Davi, que bebe tudo. Arrependido, Caio leva Davi ao hospital, que aplica o antídoto, e Davi sobrevive. Caio

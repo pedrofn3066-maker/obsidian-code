@@ -2,11 +2,16 @@
 disciplina: Direito Penal
 bloco: Const./Adm./Civil/Penal
 revisado:
-prova: I
+prova:
 peso: 2
 pontos: 0
 origem: CE 2026 · SP 2026
 prioridade: complementar
+pontos_rs: 0
+peso_rs: 2
+prioridade_rs: complementar
+prova_rs: I
+foco: RFB 2023 (FGV) · desde 2026-12-05
 ---
 
 # Direito Civil e Penal
@@ -2516,13 +2521,23 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 - [ ] status [dom:: 1] [peso:: 2]
 
 ### Crimes dos particulares (arts. 1º e 2º da Lei 8.137 de 1990)
-- [ ] status [dom:: 1] [peso:: 2] [prova:: 2]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 3]
 
 - **Art. 1º (crimes materiais, salvo inciso V):** <mark style="background:#fff88f">suprimir ou reduzir tributo, ou contribuição social e qualquer acessório</mark>, mediante conduta prevista nos incisos I a V → reclusão de 2 a 5 anos, e multa. Parágrafo único: a falta de atendimento de exigência da autoridade, no prazo de 10 dias (conversível em horas pela complexidade), caracteriza a infração do inciso V.
-- ⚠️ <mark style="background:#fff88f">Súmula Vinculante 24 do STF</mark>: "Não se tipifica crime material contra a ordem tributária, previsto no art. 1º, incisos I a IV, da Lei nº 8.137/90, <mark style="background:rgba(255,0,0,0.25)">antes do lançamento definitivo do tributo</mark>." A tipificação depende do encerramento do processo administrativo fiscal com decisão definitiva. É a mesma lógica da SV 24 que o Tema 1166 estendeu ao art. 168-A. O inciso V (negar nota fiscal) e <mark style="background:rgba(255,0,0,0.25)">todos os incisos do art. 2º são crimes formais</mark> e <mark style="background:rgba(255,0,0,0.25)">independem de lançamento definitivo</mark>.
+- ⚠️ <mark style="background:#fff88f">Súmula Vinculante 24 do STF</mark>: "<mark class="prova" style="background:rgba(0,170,170,0.28)">Não se tipifica crime material contra a ordem tributária</mark>, previsto no art. 1º, incisos I a IV, da Lei nº 8.137/90, <mark style="background:rgba(255,0,0,0.25)">antes do lançamento definitivo do tributo</mark>." A tipificação depende do encerramento do processo administrativo fiscal com decisão definitiva. É a mesma lógica da SV 24 que o Tema 1166 estendeu ao art. 168-A. O inciso V (negar nota fiscal) e <mark style="background:rgba(255,0,0,0.25)">todos os incisos do art. 2º são crimes formais</mark> e <mark style="background:rgba(255,0,0,0.25)">independem de lançamento definitivo</mark>.
 - **Art. 2º (crimes formais):** condutas da mesma natureza com pena de detenção de 6 meses a 2 anos, e multa: I - prestar declaração falsa ou omitir rendas/bens para eximir-se de tributo; <mark style="background:rgba(255,0,0,0.25)">II - deixar de recolher tributo descontado ou cobrado</mark> na qualidade de sujeito passivo; III - exigir/receber percentagem sobre incentivo fiscal; IV - aplicar incentivo fiscal em desacordo; V - utilizar/divulgar programa com contabilidade paralela ("caixa dois").
 - **Causas de aumento de pena (art. 12):** as penas dos arts. 1º e 2º podem ser aumentadas de **1/3 (um terço) até a metade** se o crime: I - ocasionar grave dano à coletividade; II - for cometido por servidor público no exercício de suas funções; III - for praticado em serviços ou comércio de bens essenciais à vida ou à saúde; IV - envolver bens alcançados pelas imunidades do art. 150, VI, da CF (inciso IV incluído pela LC 224/2025). Embora a rubrica da lei use o termo "agravar", a doutrina o trata como causa especial de aumento em razão da fração prevista (doutrina, sem lastro em lei).
 - Classificação (doutrina, sem lastro em lei): os crimes do art. 1º, I a IV, são materiais (exigem o resultado naturalístico supressão/redução) e admitem tentativa; o art. 1º, V, e os do art. 2º são formais (consumam-se com a própria conduta).
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q31 (gab. C · oficial)
+> **Trecho usado:** "Não se tipifica crime material contra a ordem tributária"
+> **Como cobrou:** jurisprudência — Crimes contra a ordem tributária (incorreta); a certa é "(C) O delito de apropriação indébita tributária consiste em o contribuinte deixar de recolher, no prazo legal, valor de tributo ou de contribuição social, descontado ou cobrado, na qualidade de sujeito passivo de obrigaçã…"
+> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q31]]
+
+> [!tip]- Lupa de prova: Crimes contra a ordem tributária (incorreta)
+> **O padrão:** a FGV cobrou por jurisprudência (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 2 prova(s) de outras bancas e tem 5 entrada(s) suas no caderno de erros.
+> **A armadilha:** **(A)** traz o limite de R$ 20 mil do STJ; **(B)** o art. 1º, III, é material; **(D)** é o crime funcional do art. 3º, III; **(E)** é a SV 24.
+> **Como resolver:** volte ao trecho da nota: "Não se tipifica crime material contra a ordem tributária".
 
 > [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q50 (gab. B · preliminar)
 > **Trecho usado:** "⚠️ Súmula Vinculante 24 do STF: "Não se tipifica crime material contra a ordem tributária, previsto no art. 1º, incisos I a IV, da Lei…"

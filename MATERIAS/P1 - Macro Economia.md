@@ -6,7 +6,12 @@ prova: I
 peso: 2
 pontos: 0
 origem: CE 2026
-prioridade: complementar
+prioridade: importante
+pontos_rs: 0
+peso_rs: 2
+prioridade_rs: complementar
+prova_rs: I
+foco: RFB 2023 (FGV) · desde 2026-12-05
 ---
 
 # Macro Economia
@@ -79,7 +84,7 @@ Cobertura preventiva. Priorize o recorte que sustenta Finanças Públicas e a an
 > [[#- Balanço de Pagamentos;]] — o BP é o instrumento do Banco Central (BPM/FMI) da tabela acima; o conteúdo do heading ainda será absorvido.
 ## - Contas Nacionais;
 ### Conceitos e Identidades Macroeconômicos
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
 > [!example]- 🗺️ Mapa mental: Investimento
 > ![[Mapa de erros - Reincidentes da revisão (27-11).excalidraw#^frame=frfacf1f94aa|700]]
@@ -158,6 +163,16 @@ Fluxo circular da riqueza (p. 22–24): as famílias são donas dos fatores; fam
 - **T − G** = poupança do governo (T = impostos líquidos de subsídios, que coincide com a Renda Líquida do Governo, RLG).
 - **M − X + RLEE − TUR** = poupança externa (poupança do resto do mundo).
 - **S** = poupança privada (famílias).
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q36 (gab. E · oficial)
+> **Trecho usado:** "M − X + RLEE − TUR = poupança externa"
+> **Como cobrou:** literalidade — Identidades das contas nacionais; a certa é "(E) I, II e III."
+> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q36]]
+
+> [!tip]- Lupa de prova: Identidades das contas nacionais
+> **O padrão:** a FGV cobrou por literalidade (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 0 prova(s) de outras bancas e tem 9 entrada(s) suas no caderno de erros.
+> **A armadilha:** As três estão certas; a III é a poupança externa = M − X + RLEE.
+> **Como resolver:** volte ao trecho da nota: "M − X + RLEE − TUR = poupança externa".
 
 Portanto <mark>I = Sp + Sg + Sext</mark>. Governo que gasta mais do que arrecada tem poupança negativa: ou o investimento diminui, ou a poupança externa aumenta (governo financiado pelo resto do mundo, com mais dívida externa). Juntando privada e governo em poupança interna, <mark>I = Sint + Sext</mark>: com poupança interna negativa, o investimento é financiado por <mark style="background:rgba(255,0,0,0.25)">poupança externa positiva, isto é</mark>, importações > exportações, o que é um **déficit em transações correntes**.
 
@@ -1236,7 +1251,12 @@ A Phillips espelha a OA: movimentos **na** curva vêm da demanda; movimentos **d
 
 
 ## - Dívida Pública, NFSP e Tipos de Déficit Público no Brasil
-- [ ] status [dom:: 3] [peso:: 12.7]
+- [ ] status [dom:: 3] [peso:: 12.7] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q37 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — NFSP: conceitos (incorreta); a certa é "(C) NFSP nominal = Variação de B – Emissão Monetária."
+> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q37]]
 
 *Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 19 "Déficit orçamentário e dívida pública, teto de gastos" (prof. Celso Natale). As páginas citadas são as do PDF.*
 

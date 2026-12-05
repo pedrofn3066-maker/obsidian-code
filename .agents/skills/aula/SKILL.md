@@ -14,7 +14,7 @@ Paths relativos à raiz do cofre (`nexus/`). O Pedro indica um **heading** ou **
 Cinco ideias guiam o treino:
 - **Território, não heading:** o heading pedido é a porta; o treino cobre os sub-headings, e cada item é registrado no heading mais específico que testou.
 - **Reincidente primeiro:** o conceito que o Pedro erra de novo vem antes de tudo.
-- **Estilo FCC:** o item copia a forma como a FCC cobra.
+- **Estilo da banca-alvo:** o item copia a forma como a FGV cobra (`_shared/banca-alvo.md`).
 - **Nível sobe com o acerto:** iniciante → intermediário → avançado.
 - **Número é endereço, o item cobra o conceito.**
 
@@ -73,13 +73,13 @@ Três levantamentos:
 
 - **Fila:** `python3 PY/aula-fila.py "<nota>" "<heading>"`. Diz o que **volta hoje**, os **reincidentes do caderno sem treino**, o que volta depois, os conceitos com **só acertos** (confirmar com outro ângulo, depois dos errados) e os **dominados** (2 últimas certas, em lotes e ângulos diferentes: saem do alvo, só voltam na `/vespera`). Conceito que volta usa a **redação exata** do log e o **ângulo sugerido**.
 - **Reincidentes:** `python3 PY/erros-recentes.py "<caderno de erros>" --dias 60` (LTM ou Direito Financeiro: leia também `.agents/skills/treino/PERFIL-DE-ERRO.md`). Reincidente = o mesmo conceito em 2 ou mais erros (ou 1 erro mais 1 prova). Anote o que ele troca (os distratores que escolheu) e a direção LITERAL × TROCADO.
-- **Provas:** `python3 PY/risco-heading.py "<nota>" "<heading>"`: provas que marcaram o heading (por banca), erros do Pedro ali e tabela por sub-heading. É evidência, não nota: `dom:: 0` é neutro e erro sem wikilink não aparece (o número é piso). Mostre no alvo a **faixa de ano das provas FCC** que cobraram o heading (`python3 PY/banco-questoes.py --buscar --heading "<heading>" --banca FCC --fonte prova`), para saber se a cobrança é recente.
+- **Provas:** `python3 PY/risco-heading.py "<nota>" "<heading>"`: provas que marcaram o heading (por banca), erros do Pedro ali e tabela por sub-heading. É evidência, não nota: `dom:: 0` é neutro e erro sem wikilink não aparece (o número é piso). Mostre no alvo a **faixa de ano das provas fiscais (FGV e FCC)** que cobraram o heading (`python3 PY/banco-questoes.py --buscar --heading "<heading>" --banca FCC --fonte prova`), para saber se a cobrança é recente.
 
 Ordem do alvo:
 1. **Voltam hoje**, 🎯certeza primeiro; dominados fora.
 2. **Território:** comece pelo sub-heading com mais provas e erros e, entre iguais, pelo de `dom` mais baixo sem item no log; entre lotes, avance de sub-heading em vez de esgotar um só.
-3. **Reincidentes**, depois o ponto com mais provas FCC, por último o sem evidência (rótulo "sem sinal", na ordem de tipos do Passo 4).
-4. **Mostre o alvo:** 3 a 5 pontos, cada um com conceito em uma linha, sub-heading e motivo ("3 provas FCC; você errou 2x, sempre trocando o sujeito"). Prova de outra banca é sinal de conteúdo, não de estilo. Amostra pequena: é sinal, não regra.
+3. **Reincidentes**, depois o ponto com mais provas fiscais (FGV pesa mais), por último o sem evidência (rótulo "sem sinal", na ordem de tipos do Passo 4).
+4. **Mostre o alvo:** 3 a 5 pontos, cada um com conceito em uma linha, sub-heading e motivo ("3 provas fiscais; você errou 2x, sempre trocando o sujeito"). Prova de banca que não é a alvo (FCC inclusive) é sinal de conteúdo, não de estilo. Amostra pequena: é sinal, não regra.
 
 **Concluído** quando a fila rodou, cada ponto do alvo cita a evidência (ou "sem sinal") e os reincidentes e o que volta hoje estão marcados.
 
@@ -103,7 +103,7 @@ Sem Palácio da Memória, a menos que ele peça (isso é do `/tutor`).
 
 **O que entra.** Siga o alvo: pelo menos **2 dos 3 itens** são de conceito **reincidente**, quando há. Reincidente que volta usa **outro ângulo** (definição, caso prático, exceção, comparação, sequência) e outra redação; o erro dele vira o distrator mais tentador, e a direção LITERAL × TROCADO decide se o item é cópia fiel ou detalhe trocado. Cada lote cobre pontos diferentes dos anteriores. Alvo esgotado: conceitos, números e prazos, listas e sujeitos, exceções, comparações, sequência. Pelo menos **1 item por lote** sobre algo que a nota omitiu ou resumiu, quando houver. A partir do intermediário, pelo menos 1 item usa ponto de caderno, quando o território tem.
 
-**Banco de questões.** Siga `_shared/busca-questoes.md` (ordem de fontes, filtros, cotas, diversificação, anti-repetição, dificuldade, checklist FCC). Estilo de referência: `Questoes/Provas/FCC*.md`, preferindo SEFAZ/ISS e ano recente; passe o checklist FCC (seção 8) antes de enviar. Índice: `python3 PY/banco-questoes.py --buscar --heading "<heading>" --banca FCC --fiscal`. Item **gerado** (inédito ou combinado): rode antes `python3 PY/insumos-questao.py --heading "<Nota#Heading>" --n <N>` e siga a seção 10 de `_shared/busca-questoes.md`; cite na ficha o que veio de caderno, prova, nota e externa.
+**Banco de questões.** Siga `_shared/busca-questoes.md` (ordem de fontes, filtros, cotas, diversificação, anti-repetição, dificuldade, checklist). Estilo de referência: `_shared/banca-alvo.md` e `Questoes/Provas/FGV*.md`; prova FCC (`Questoes/Provas/FCC*.md`) é fonte de conteúdo, reescrita em estilo FGV; passe os dois checklists antes de enviar. Índice: `python3 PY/banco-questoes.py --buscar --heading "<heading>" --banca FCC --fiscal`. Item **gerado** (inédito ou combinado): rode antes `python3 PY/insumos-questao.py --heading "<Nota#Heading>" --n <N>` e siga a seção 10 de `_shared/busca-questoes.md`; cite na ficha o que veio de caderno, prova, nota e externa.
 
 **Níveis.** Fonte única; `/revisao`, `/slot`, `/vespera` e `/caderno` apontam para cá.
 
@@ -117,13 +117,13 @@ Sem Palácio da Memória, a menos que ele peça (isso é do `/tutor`).
 - **Combinado:** cada alternativa vem de um ponto e cobra só ele; o enunciado diz o tema comum em uma linha. Na correção, diga a origem (`A ← Responsabilidade Tributária; C ← Sociedade limitada`). Caso adaptado nunca reproduz a questão do TEC: troca nomes, valores e ordem, e corta o que não testa ponto.
 - Prova inteira (texto-base longo, cálculo em cadeia, tabela grande) fica fora: é do TEC e dos simulados.
 
-**Estilo FCC.** O formato vem das provas FCC do cofre: leia 1 ou 2 questões de `Questoes/Provas/FCC*.md` que caíram no heading (`grep -l "Nota#Heading" Questoes/Provas/FCC*.md`; o `risco-heading.py` já diz quais; prefira SEFAZ/ISS e ano mais recente) ou do caderno (`pontos-heading.py`, FCC de cargo fiscal primeiro), e copie **o comando** e o tipo de distrator. Prova de outra banca (IBAM etc.) só como sinal de conteúdo, nunca como molde; o tamanho segue o nível. 5 alternativas (A–E), cada uma uma afirmação completa; a errada costuma trocar a abrangência, a exceção ou a periodicidade. Misture "assinale a correta", "a incorreta" e, às vezes, "I, II, III". Cada distrator é um dado real trocado (de preferência um erro que o Pedro já cometeu), **um eixo por distrator**. Rotule `(estilo FCC)`. Jeito novo de a FCC cobrar: registre (regra 8 do `CLAUDE.md`).
+**Estilo da banca-alvo (FGV).** O formato vem de `_shared/banca-alvo.md` e das provas FGV do cofre (`Questoes/Provas/FGV*.md`): caso concreto com personagem ou ente fictício nas matérias jurídicas, comando no fim ("Diante desse cenário, assinale a afirmativa correta"), jurisprudência junto com a lei, afirmativas I/II/III e sequência V/F; em Aduaneira e Comércio Internacional, enunciado curto e direto. O **conteúdo** pode vir de prova FCC do heading (`grep -l "Nota#Heading" Questoes/Provas/FCC*.md`; o `risco-heading.py` diz quais) ou do caderno (`pontos-heading.py`): o ponto e o gabarito ficam, a forma vira FGV. Prova de outra banca (IBAM etc.) só como sinal de conteúdo, nunca como molde; o tamanho segue o nível. 5 alternativas (A–E), cada uma uma afirmação completa; a errada costuma trocar a abrangência, a exceção ou a periodicidade. Misture caso concreto, "é correto afirmar" e "Está correto apenas o que se afirma em"; "incorreta" no máximo 1 por lote. Cada distrator é um dado real trocado (de preferência um erro que o Pedro já cometeu), **um eixo por distrator**. Rotule `(estilo FGV)`. Jeito novo de a FGV cobrar: registre em `Detalhes/RFB/Inteligência FGV.md` (regra 8 do `CLAUDE.md`).
 
 **Gabarito embaralhado** (pedido de 24/11/2026; vale para todas as skills que geram questão A–E: `/aula`, `/revisao`, `/slot`, `/vespera`, `/caderno`, `/treino`). Antes de enviar o lote, liste a letra certa de cada item e redistribua: nunca a mesma letra em 3 itens seguidos, no máximo 2 itens com a mesma letra numa rodada de até 6 e, de uma rodada para a outra, não repita a mesma sequência. A alternativa certa não fica sempre na mais longa nem na mais completa.
 
 **Outros formatos** (no máximo 1 por lote, rotulado `drill`): Certo/Errado em **par gêmeo** (um item literal e um trocado, separados por pelo menos um item; o valor trocado existe em outro dispositivo da mesma nota), **lacuna** para número e prazo, **ordene** para sequência.
 
-**Layout no chat.** Cabeçalho `**1.** *(estilo FCC)*` e enunciado; **linha em branco**; alternativas em lista (`- **A)** texto`); termo-chave do comando em negrito (**correta**, **incorreta**, **exceto**); `---` entre itens.
+**Layout no chat.** Cabeçalho `**1.** *(estilo FGV)*` e enunciado; **linha em branco**; alternativas em lista (`- **A)** texto`); termo-chave do comando em negrito (**correta**, **incorreta**, **exceto**); `---` entre itens.
 
 **Resposta com confiança.** Termine o lote com: `Responda numa linha, com ! se tiver certeza e ? se não tiver: 1 X!, 2 X?, 3 X?`. **O exemplo nunca traz letras reais**, só `X`. Aceite variações (`1b! 2d? 3 errado?`). **Desde 04/12/2026 toda resposta leva marca**: `!` = sei, `?` = não tenho certeza (dúvida ou chute). Resposta sem marca é corrigida normalmente (não trave a correção) e vai com `conf` vazio; na correção, uma linha lembra quais itens ficaram sem marca. O fechamento da semana mostra a calibração (acerto com `!`, com `?` e o quanto ficou sem marca). Drill responde-se `certo`/`errado`. Certeza errada é **ilusão de saber**, o erro mais caro da prova; a marca vai para a coluna `Conf`.
 
@@ -135,7 +135,7 @@ Sem Palácio da Memória, a menos que ele peça (isso é do `/tutor`).
 - na correção, o **conceito** abre a resposta; o número vem depois, na Fonte;
 - **teste antes de enviar:** tire mentalmente todos os números de dispositivo; o item ainda tem resposta defensável? Se não, reescreva.
 
-**Concluído** quando cada item tem nível, cada ponto aponta para uma linha lida, os reincidentes estão no lote, o estilo é FCC, o teste do endereço passou e o lote termina com a linha de resposta.
+**Concluído** quando cada item tem nível, cada ponto aponta para uma linha lida, os reincidentes estão no lote, o estilo é o da banca-alvo (FGV), o teste do endereço passou e o lote termina com a linha de resposta.
 
 ## Passo 5 — registrar e corrigir (a vez inteira depois da resposta)
 

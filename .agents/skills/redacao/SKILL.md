@@ -38,7 +38,7 @@ Leia a nota da discursiva até `## Correção` e o espelho (só você). Monte:
 | **avançado** | o **enunciado inteiro** da nota, copiado sem cortes, tabelas incluídas | todos | o limite do formato: discursiva até 20 linhas, estudo de caso até 45, peça na estrutura de `00 Estrutura das peças` |
 
 - Iniciante e intermediário derivam do espelho e da nota de `MATERIAS/` da ponte; caso inventado leva `exemplo ilustrativo (sem lastro)`. Nada de fato que não esteja no espelho, na questão modelo ou na nota.
-- Diga o limite de linhas e os critérios da FCC uma vez: **domínio técnico, fundamentação, correção gramatical, adequação vocabular, coesão**.
+- Diga o limite de linhas e os critérios do espelho uma vez (o banco é de simulados FCC; a discursiva da AFRFB 2023 foi jurídica, em itens curtos com "Justifique", ver `_shared/banca-alvo.md`): **domínio técnico, fundamentação, correção gramatical, adequação vocabular, coesão**.
 - Termine com: `Responda tudo numa mensagem, A1, A2… e Q. Escreva como na prova: texto corrido, sem tópicos, salvo se o comando pedir itens.`
 
 **Concluído** quando a pergunta tem nível, limite de linhas e lista (só sua) dos itens do espelho que ela cobra.
@@ -79,4 +79,4 @@ Depois de gravar, rode `python3 PY/checar-markdown.py "Questoes/Discursivas/Pont
 
 - Lastro: o gabarito é o espelho; a nota de `MATERIAS/` só confirma. Divergência entre os dois: aponte na correção e não registre ponto fraco sobre o trecho divergente.
 - Lei de Manaus (Leis 1.628/2011, 459/1998 e 3.008/2023) não é cobrada: na Disc. 01, o item IV fica fora da nota.
-- Só FCC. Não grava em `MATERIAS/` nem no caderno de erros. Não faz commit.
+- Banco FCC, foco RFB. Não grava em `MATERIAS/` nem no caderno de erros. Não faz commit.

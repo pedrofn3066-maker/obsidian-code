@@ -8,9 +8,9 @@ disable-model-invocation: true
 
 Paths relativos à raiz do cofre (`nexus/`). Duas notas por caderno: a **nota do caderno** (`Questoes/Cadernos/`, texto do TEC inteiro, gravada só por script, decisão do Pedro de 06/11/2026) é a **base** dos itens; a **nota de pontos** (`Questoes/Pontos/`) é o que a skill escreve de cabeça própria: o conceito e o detalhe que a banca explora, ligado ao heading da matéria. Dos dois sai o treino da `/caderno` (Passo 4).
 
-**Palavra-guia: ponto cobrado.** Uma questão grande vira uma linha: *o que a banca testou* + *o detalhe que ela troca*. Cinco questões que testam o mesmo ponto são **um** ponto com contagem, e é essa repetição que mostra o que a FCC gosta de cobrar.
+**Palavra-guia: ponto cobrado.** Uma questão grande vira uma linha: *o que a banca testou* + *o detalhe que ela troca*. Cinco questões que testam o mesmo ponto são **um** ponto com contagem, e é essa repetição que mostra o que a banca gosta de cobrar.
 
-Só FCC (regra 8 do `CLAUDE.md`): questão de outra banca também rende ponto. Lotes `T1`, `T2`… nos logs antigos são o treino que esta skill fazia até 09/11/2026.
+Banca-alvo FGV (regra 8 do `CLAUDE.md`); caderno FCC e de outra banca também rende ponto, com a banca na tabela. Lotes `T1`, `T2`… nos logs antigos são o treino que esta skill fazia até 09/11/2026.
 
 ## Passo 0 — fonte
 
@@ -58,7 +58,7 @@ Mostre no chat a tabela por heading, mais repetido primeiro:
 | Heading | Ponto cobrado | Detalhe trocado | Vezes | Pedro | Ref. TEC |
 | --- | --- | --- | --- | --- | --- |
 
-Mais 2 linhas de **padrão da FCC** neste caderno (ex.: "troca abrangência", "troca periodicidade"). Grave `Questoes/Pontos/AAAA-MM-DD <Caderno>.md` (frontmatter `tipo: pontos-tec`, `data`, `idCaderno`, `materia`, `nota_caderno: "[[Questoes/Cadernos/<mesmo nome>]]"`, a mesma tabela, `Ref. TEC` = `#idQuestao` sem texto da questão) **só depois do "sim"**. Padrão novo de cobrança da FCC vai onde a regra 8 do `CLAUDE.md` manda registrar.
+Mais 2 linhas de **padrão da banca do caderno** (FGV ou FCC) (ex.: "troca abrangência", "troca periodicidade"). Grave `Questoes/Pontos/AAAA-MM-DD <Caderno>.md` (frontmatter `tipo: pontos-tec`, `data`, `idCaderno`, `materia`, `nota_caderno: "[[Questoes/Cadernos/<mesmo nome>]]"`, a mesma tabela, `Ref. TEC` = `#idQuestao` sem texto da questão) **só depois do "sim"**. Padrão novo de cobrança da FCC vai onde a regra 8 do `CLAUDE.md` manda registrar.
 
 **Concluído** quando o Pedro aprovou (ou recusou) e a nota foi gravada com a tabela aprovada.
 

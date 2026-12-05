@@ -26,5 +26,5 @@ Paths relativos à raiz do cofre (`nexus/`). Somente leitura. Use quando o Pedro
    | ... | ... | ... |
 
    Foque só nos critérios que a banca usa para confundir os dois (natureza, prazo, competência, efeito, exceção).
-2. **Pegadinha da banca (1 linha):** onde a FCC costuma trocar A por B.
+2. **Pegadinha da banca (1 linha):** onde a banca-alvo (FGV) costuma trocar A por B, ou a FCC, se o cofre só tiver prova dela no tema.
 3. **Cofre (1 linha):** `<arquivo> → <heading>` de A e de B.

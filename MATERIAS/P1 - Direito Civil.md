@@ -2,11 +2,16 @@
 disciplina: Direito Civil
 bloco: Const./Adm./Civil/Penal
 revisado:
-prova: I
+prova:
 peso: 2
 pontos: 0
 origem: CE 2026 · SP 2026
 prioridade: complementar
+pontos_rs: 0
+peso_rs: 2
+prioridade_rs: complementar
+prova_rs: I
+foco: RFB 2023 (FGV) · desde 2026-12-05
 ---
 
 # Direito Civil 

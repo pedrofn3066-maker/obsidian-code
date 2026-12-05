@@ -4,9 +4,14 @@ bloco: Adm. e Governança
 revisado:
 prova: I
 peso: 2
-pontos: 0
+pontos: 8
 origem: CE 2026
-prioridade: complementar
+prioridade: importante
+pontos_rs: 0
+peso_rs: 2
+prioridade_rs: complementar
+prova_rs: I
+foco: RFB 2023 (FGV) · desde 2026-12-05
 ---
 
 # Administração e Governança Pública

@@ -7,7 +7,7 @@ atualizado: 2026-11-14
 
 # 00 INÍCIO
 
-Foco: **SEFAZ-RS (FCC)**, edital pendente. Sentar, abrir esta nota e seguir a ordem. Nada além do que está aqui precisa ser aberto durante o estudo.
+Foco: **RFB (FGV)**, edital pendente; painel em [[RFB]]. Os slots abaixo vêm da grade RFB (desde 05/12/2026). Sentar, abrir esta nota e seguir a ordem. Nada além do que está aqui precisa ser aberto durante o estudo.
 
 <div class="botoes-painel"><a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=planodia01">📅 Plano do dia</a> <a class="botao" href="obsidian://open?vault=nexus&amp;file=Revisar%20hoje">🔁 Revisar hoje</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=s1ontem01">🧠 Revisão de ontem</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=fechasemana01">📊 Fechamento da semana</a> <a class="botao" href="https://claude.ai/artifact/6Gf6nFPVSjm5NCjZu71nfA">📈 Progresso: leitura e tempo</a></div>
 
@@ -145,7 +145,7 @@ if (!ms) {
 // Lê a grade da semana (Painel/Slots) e mostra só a linha de hoje.
 const txt = await dv.io.load("Painel/Slots (Grade Semanal).md");
 const linhas = txt.split("\n");
-const i0 = linhas.findIndex((l) => /^## Grade semanal.*SEFAZ-RS/.test(l));
+const i0 = linhas.findIndex((l) => /^## Grade semanal.*RFB/.test(l));
 const tab = [];
 for (let i = i0 + 1; i0 >= 0 && i < linhas.length; i++) {
   const l = linhas[i];
@@ -187,21 +187,21 @@ Uma ferramenta por momento (desde 03/11/2026):
 
 [[Agenda]] traz a tabela viva, uma linha por matéria que já treinei.
 
-> [!abstract]- Semana inteira (grade SEFAZ-RS)
+> [!abstract]- Semana inteira (grade RFB)
 > Fonte: [[Slots (Grade Semanal)]]. Cada dia tem no máximo 4 matérias; nada fica esquecido, só não é hoje.
 >
 > | Dia | S2 · 90 min | S3 · 90 min | S4 · 60 min | S5 · 90 min |
 > | --- | --- | --- | --- | --- |
-> | Segunda | LTE gaúcha (RS) | Contabilidade Avançada | Constitucional e Administrativo | Direito Tributário |
-> | Terça | LTE nacional | Contabilidade Avançada e Custos | Rodízio: Empresarial, Civil, Penal | Fluência de Dados |
-> | Quarta | LTE gaúcha (RS) | Direito Tributário | Economia e Finanças Públicas | Reforma Tributária |
-> | Quinta | Contabilidade Avançada | LTE (RS): ITCD, IPVA, PAT | Mat. Financeira, Estatística, RLM | Auditoria fiscal (EFD/NF-e) |
-> | Sexta | LTE gaúcha (RS) | Direito Tributário | Português, Inglês e Administração | Fluência de Dados e TI |
-> | Sábado | Contabilidade de Custos | LTE: questões FCC | Direito Financeiro e CASP | Discursiva |
-> | Domingo | Simulado FCC | Simulado FCC | Correção com caderno de erros (2 h) | Fechamento da semana (1 h) |
+> | Segunda | Legislação Tributária Federal | Direito Tributário | Constitucional e Administrativo | Fluência de Dados e TI |
+> | Terça | Legislação Aduaneira | Contabilidade Geral e Pública | Direito Previdenciário | Português e Inglês |
+> | Quarta | Legislação Tributária Federal | Comércio Internacional | Auditoria | Estatística e RLM |
+> | Quinta | Legislação Aduaneira | Direito Tributário | Economia e Finanças Públicas | Administração Geral e Pública |
+> | Sexta | Direito Previdenciário | Comércio Internacional | Constitucional e Administrativo | Fluência de Dados e TI |
+> | Sábado | Legislação Tributária Federal | Contabilidade Geral e Pública | Inglês | Discursiva jurídica |
+> | Domingo | Simulado FGV | Simulado FGV | Correção com caderno de erros (2 h) | Fechamento da semana (1 h) |
 
 > [!pilulas] Quando o plano mandar
-> [[Revisar hoje|🔁 Revisar hoje]] [[Agenda|🗓️ Agenda]] [[Flashcards|🃏 Flashcards]] [[SEFAZ RS|🏛️ SEFAZ RS]] [[Plano de ação SEFAZ RS|🗺️ Plano de ação]] [[Capturas|📥 Capturas]] [[Duvidas|❓ Dúvidas]]
+> [[Revisar hoje|🔁 Revisar hoje]] [[Agenda|🗓️ Agenda]] [[Flashcards|🃏 Flashcards]] [[RFB|🏛️ RFB]] [[Plano de ação RFB|🗺️ Plano de ação]] [[Capturas|📥 Capturas]] [[Duvidas|❓ Dúvidas]]
 
 > [!note]- Consultar (não é para estudar agora)
 > Abrir só para **procurar uma coisa específica**, nunca para "dar uma olhada".

@@ -14,6 +14,9 @@ Até SANTOS_ATE (18/10/2026), os slots de Santos só sugerem tópicos do edital 
 com o roteiro da reta final (ROTEIRO_RETA_FINAL) dando ×1,5 ao assunto da fase do dia.
 A partir de RS_DESDE (19/10/2026), vale o foco SEFAZ-RS (FCC): ciclo, fases e a tabela "SEFAZ-RS" da
 Grade Semanal (Painel/Slots (Grade Semanal).md). Modo normal, sem checklist de edital, até o edital sair.
+A partir de RFB_DESDE (05/12/2026), vale o foco RFB (FGV): ciclo, fases e a tabela "RFB" da Grade Semanal.
+BANCA_ALVO decide de que banca vêm a incidência (provas `Questoes/Provas/<BANCA>*.md` e pontos do banco)
+e os cadernos VINTEUM reconhecidos (`<MATÉRIA> - Bloco <romano> - <BANCA>`).
 
 Meta do Guruja: SEFAZ RS/Meta Guruja.md (captura, janela, feitas, agenda) põe cada atividade pendente no topo
 do slot (bloco "Meta Guruja", com caderno e link do TEC); o roteiro do cofre usa o tempo que sobra.
@@ -41,6 +44,10 @@ import webbrowser
 from datetime import date, datetime, timedelta
 from html import escape
 from pathlib import Path
+import sys as _sys
+from pathlib import Path as _Path
+_sys.path.insert(0, str(_Path(__file__).resolve().parent))
+from banca_alvo import BANCA_ALVO, BANCAS_BANCO  # noqa: E402
 from urllib.parse import quote
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -75,12 +82,28 @@ INICIO_CICLO_RS = RS_DESDE
 FASES_RS = [(3, "núcleo"), (6, "amplitude"), (10**6, "contínuo")]
 
 
+# FOCO RFB (FGV), a partir de RFB_DESDE (migração de 05/12/2026). Edital ainda fora: mesmas fases do RS,
+# com o núcleo voltado às matérias em esqueleto (Legislação Tributária Federal, Aduaneira, Comércio
+# Internacional, Previdenciário, Inglês). Ver RFB/Plano de ação RFB.md. SEFAZ-RS: tag arquivo-sefaz-rs.
+RFB_DESDE = date(2026, 12, 5)
+INICIO_CICLO_RFB = RFB_DESDE
+FASES_RFB = [(3, "núcleo"), (6, "amplitude"), (10**6, "contínuo")]
+# Banca da incidência e dos cadernos VINTEUM: vem de PY/banca_alvo.py (fonte única dos scripts).
+
+
+def foco(hoje):
+    """'rfb', 'rs' ou 'santos', pela data."""
+    if hoje >= RFB_DESDE:
+        return "rfb"
+    return "rs" if hoje >= RS_DESDE else "santos"
+
+
 def inicio_ciclo(hoje):
-    return INICIO_CICLO_RS if hoje >= RS_DESDE else INICIO_CICLO_SANTOS
+    return {"rfb": INICIO_CICLO_RFB, "rs": INICIO_CICLO_RS}.get(foco(hoje), INICIO_CICLO_SANTOS)
 
 
 def fases(hoje):
-    return FASES_RS if hoje >= RS_DESDE else FASES_SANTOS
+    return {"rfb": FASES_RFB, "rs": FASES_RS}.get(foco(hoje), FASES_SANTOS)
 
 
 # Compatibilidade com quem importa as constantes antigas (o valor vale para o ciclo de Santos).
@@ -223,6 +246,18 @@ GRADE_PARA_NOTAS = {
     "adm. publica e governanca": [
         ("P1 - Administração e Governança Pública", None), ("P1 - Administração Geral", None)],
     "seguranca da informacao": TI,
+    # RFB (FGV), a partir de 05/12/2026: rótulos da tabela "RFB" da Grade Semanal.
+    "legislacao tributaria federal": [("P2 - Legislação Tributária Federal", None)],
+    "legislacao aduaneira": [("P2 - Legislação Aduaneira", None)],
+    "comercio internacional": [("P2 - Comércio Internacional", None)],
+    "direito previdenciario": [("P2 - Direito Previdenciário", None)],
+    "ingles": [("P1 - Língua Inglesa", None)],
+    "portugues e ingles": [("P1 - Língua Portuguesa", None), ("P1 - Língua Inglesa", None)],
+    "contabilidade geral e publica": [("P1 - Contabilidade Geral", None), ("P2 - CASP", None)],
+    "estatistica e rlm": [("P1 - Raciocínio Lógico", None), ("P1 - Estatística", None),
+                          ("P2 - Estatística Aplicada", None)],
+    "administracao geral e publica": [("P1 - Administração Geral", None),
+                                      ("P1 - Administração e Governança Pública", None)],
     # ISS Santos (slots S6-S8) — "direito tributario" acima já cobre Simples Nacional (dentro de
     # P2 - Direito Tributário) para o bloco "Fiscalização, Simples e Tecnologia" do edital.
     "legislacao municipal santos": LEGISLACAO_MUNICIPAL_SANTOS,
@@ -1451,25 +1486,32 @@ def cobertura_aula(stem, hoje):
 
 
 _INCID = None
+_INCID_BANCA = None
 
 
 def incidencia_fcc():
-    """{(nota, chave_heading): quantas vezes a FCC cobrou}: questões de prova FCC resolvida
-    (Questoes/Provas/FCC*.md) que marcam o heading, mais o `vezes` dos pontos FCC de
-    Questoes/Pontos/Banco/. Serve só para ordenar os headings nunca treinados."""
-    global _INCID
-    if _INCID is not None:
+    """Nome antigo; hoje devolve a incidência da BANCA_ALVO."""
+    return incidencia_banca()
+
+
+def incidencia_banca(banca=None):
+    """{(nota, chave_heading): quantas vezes a banca cobrou}: questões de prova resolvida da banca
+    (Questoes/Provas/<BANCA>*.md) que marcam o heading, mais o `vezes` dos pontos da banca em
+    Questoes/Pontos/Banco/. Serve só para ordenar os headings nunca treinados. Padrão: BANCA_ALVO."""
+    banca = banca or BANCA_ALVO
+    global _INCID, _INCID_BANCA
+    if _INCID is not None and _INCID_BANCA == banca:
         return _INCID
-    _INCID = {}
+    _INCID, _INCID_BANCA = {}, banca
     marc = re.compile(r"(?m)^> > \[\[([^\]#|]+)#([^\]|]+)\]\] — (?:marcado|mapeado|aviso)")
-    for arq in sorted((VAULT / "Questoes" / "Provas").glob("FCC*.md")):
+    for arq in sorted((VAULT / "Questoes" / "Provas").glob(f"{banca}*.md")):
         for nota, head in marc.findall(arq.read_text(encoding="utf-8")):
             k = (nfc(nota.strip()), chave_heading(head))
             _INCID[k] = _INCID.get(k, 0) + 1
     for arq in (VAULT / "Questoes" / "Pontos" / "Banco").glob("*.md"):
         txt = arq.read_text(encoding="utf-8")[:2000]
         b = re.search(r"(?m)^banca: (.*)$", txt)
-        if not b or "FCC" not in b.group(1):
+        if not b or banca not in b.group(1):
             continue
         nota = re.search(r'(?m)^nota: "?([^"\n]+)"?$', txt)
         sec = re.search(r'(?m)^secao: "?([^"\n]+)"?$', txt)
@@ -1521,13 +1563,13 @@ def completar(pares, secoes, sobra, hoje, cota_nunca=1):
                        "exemplos": [c["texto"] for c in cs[:2]], "min": min(max(len(cs) * MIN_CONCEITO, 6), 20),
                        "feito": kh in {b for a, b in hoje_feitos if a == stem},
                        "ordem": (0, -ilusao, -len(cs))})
-    incid = incidencia_fcc()
+    incid = incidencia_banca()
     for stem, (n, cands) in notas.items():
         for i, nv, txt, proprio in folhas_com_texto(n, cands):
             kh = chave_heading(txt)
             if (stem, kh) in treinados or (stem, kh) in no_plano:
                 continue
-            # nunca treinado: primeiro o que a FCC mais cobrou (provas FCC + pontos dos cadernos FCC),
+            # nunca treinado: primeiro o que a BANCA_ALVO mais cobrou (provas + pontos dos cadernos dela),
             # depois a ordem da nota
             fcc = incid.get((stem, kh), 0)
             linhas.append({"nota": n, "heading": (i, nv, txt), "tipo": "nunca", "n": proprio, "ilusao": 0,
@@ -1569,7 +1611,7 @@ def completar_txt(l):
     else:
         motivo = f"tem texto ({l['n']} linhas) e nunca foi treinado na /aula: leia o trecho e faça um lote iniciante"
         if l.get("fcc"):
-            motivo += f" (a FCC cobrou {l['fcc']}x)"
+            motivo += f" (a {BANCA_ALVO} cobrou {l['fcc']}x)"
     return titulo, motivo
 
 
@@ -1599,11 +1641,11 @@ def celulas(l):
 
 
 def ler_grade(hoje=None):
-    """Grade do dia. O arquivo guarda uma tabela por concurso; a do SEFAZ-RS é a que tem 'SEFAZ-RS' no
-    título da seção e vale a partir de RS_DESDE. Antes disso (e se não houver tabela RS), vale a primeira
-    tabela que não é do RS, como sempre foi."""
+    """Grade do dia. O arquivo guarda uma tabela por concurso, marcada no título da seção: 'RFB' vale a
+    partir de RFB_DESDE, 'SEFAZ-RS' de RS_DESDE até lá; antes, a primeira tabela sem marca. Sem `hoje`,
+    vale a data de hoje. Se a tabela do foco não existir, vale a primeira do arquivo."""
     linhas = nfc(GRADE.read_text(encoding="utf-8")).split("\n")
-    quer_rs = hoje is not None and hoje >= RS_DESDE
+    quer = foco(hoje or date.today())
     tabelas, titulo = [], ""
     for i, l in enumerate(linhas):
         if l.startswith("#"):
@@ -1622,9 +1664,10 @@ def ler_grade(hoje=None):
                 break
             grade[chave(c2[0])] = [(colunas[k][0], colunas[k][1], c2[k])
                                    for k in range(1, min(len(c2), len(colunas))) if colunas[k][0]]
-        tabelas.append(("SEFAZ-RS" in titulo, grade))
-    for eh_rs, grade in tabelas:
-        if eh_rs == quer_rs:
+        marca = "rfb" if "RFB" in titulo else "rs" if "SEFAZ-RS" in titulo else "santos"
+        tabelas.append((marca, grade))
+    for marca, grade in tabelas:
+        if marca == quer:
             return grade
     return tabelas[0][1] if tabelas else {}
 
@@ -1975,8 +2018,8 @@ def detalhe_guruja(a):
         partes.append(f"{a['q']} q")
     partes.append(f"{a['ideal']} min" + (f" (máx {a['max']})" if a["max"] else ""))
     if a["banca"]:
-        partes.append(f"banca {a['banca']}" + (" (não é FCC: conta para a meta, não para o estilo)"
-                                               if chave(a["banca"]) != "fcc" else ""))
+        partes.append(f"banca {a['banca']}" + (f" (não é {BANCA_ALVO}: conta para a meta, não para o estilo)"
+                                               if chave(a["banca"]) != chave(BANCA_ALVO) else ""))
     return " · ".join(partes)
 
 
@@ -2125,8 +2168,8 @@ def _parecido(a, b):
 
 
 def cadernos_absorvidos(discs):
-    """{(disciplina, ROMANO): idCaderno} dos cadernos VINTEUM da FCC já em Questoes/Cadernos (nome
-    `<MATÉRIA> - Bloco <romano> - FCC ...`), para o link do TEC, que não expira. CEBRASPE fica de fora."""
+    """{(disciplina, ROMANO): idCaderno} dos cadernos VINTEUM da BANCA_ALVO já em Questoes/Cadernos (nome
+    `<MATÉRIA> - Bloco <romano> - <BANCA> ...`), para o link do TEC, que não expira. Outras bancas ficam de fora."""
     global _cadernos_qf
     if _cadernos_qf is None:
         _cadernos_qf = {}
@@ -2134,7 +2177,7 @@ def cadernos_absorvidos(discs):
             cab = f.read_text(encoding="utf-8")[:800]
             nome = re.search(r'^caderno:\s*"?(.+?)"?\s*$', cab, re.M)
             idc = re.search(r"^idCaderno:\s*(\d+)", cab, re.M)
-            m = nome and re.match(r"^(.+?)\s+-\s+Bloco\s+([IVXLC]+)\s+-\s+FCC\b", nome.group(1), re.I)
+            m = nome and re.match(r"^(.+?)\s+-\s+Bloco\s+([IVXLC]+)\s+-\s+" + BANCA_ALVO + r"\b", nome.group(1), re.I)
             if not (m and idc and discs):
                 continue
             d = max(discs, key=lambda d: _parecido(m.group(1), d["nome"]))

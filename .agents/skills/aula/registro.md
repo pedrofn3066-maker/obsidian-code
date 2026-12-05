@@ -29,7 +29,7 @@ Se sair `ERRO: …`, nada foi gravado: corrija o JSON e rode de novo. Lote repet
 | `resultado` | `certa`, `errada` ou `certa-motivo-errado`. Lacuna com duas partes: `errada` se uma falhou. |
 | `angulo` | `definição`, `caso prático`, `exceção`, `comparação` ou `sequência` (conta para o dominado: 2 certas seguidas em lotes e ângulos diferentes). |
 | `marcou`, `gab` | letra, ou `Certo`/`Errado` no drill. |
-| `estilo` | `FCC` (padrão) ou `drill`. |
+| `estilo` | `FGV` (padrão desde 05/12/2026, a banca-alvo de `PY/banca_alvo.py`), `FCC` nos logs antigos, ou `drill`. |
 | `conf` | `!` certeza, `?` sem certeza (dúvida ou chute), vazio se ele não marcou (o relato avisa: lembre-o numa linha). |
 | `nivel` | `iniciante`, `intermediário` ou `avançado`. |
 | `questao` | só em questão leve de banco (`/caderno` e `/slot`): `<idCaderno>:Q<n>` (caderno do TEC) ou `<prova>#Q<n>` (prova resolvida, nome do arquivo sem `.md`), várias separadas por vírgula. |

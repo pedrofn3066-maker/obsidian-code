@@ -4,9 +4,14 @@ bloco: Cont. Geral e Pública
 revisado:
 prova: I
 peso: 2
-pontos: 20
+pontos: 8
 origem: BA 2019 · CE 2026 (Geral e Pública)
 prioridade: importante
+pontos_rs: 20
+peso_rs: 2
+prioridade_rs: importante
+prova_rs: I
+foco: RFB 2023 (FGV) · desde 2026-12-05
 ---
 
 # Contabilidade Geral
@@ -369,6 +374,11 @@ A ordem é sempre LI ≤ LS ≤ LC, porque cada um tira itens do numerador da se
 Prova da primeira linha: LC = 200/100 = 2,0; paga 50 com caixa → 150/50 = 3,0 (subiu). Com LC = 50/100 = 0,5; paga 20 → 30/80 = 0,375 (caiu). O CCL não mexe porque AC e PC caem juntos. A última linha foi a questão da loja que passou a vender a prazo (TEC #3231483): só a Liquidez Imediata é afetada, porque Clientes entra na LC, LS e LG.
 
 ### Índices de Endividamento (Estrutura de Capital)
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q39 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** rol/lista fechada — Indicadores de solvência de longo prazo; a certa é "(C) Índice de Endividamento Total e Cobertura de Caixa."
+> **Lastro:** PDF p. 10 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q39]]
 
 Medem de onde vem o capital (próprio × terceiros) e o perfil da dívida.
 
