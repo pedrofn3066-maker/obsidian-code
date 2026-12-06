@@ -1665,7 +1665,384 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 
 ## Valoração aduaneira (Artigo VII do GATT) e incentivos à exportação
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
-- Ficha RFB/FGV (`nao-lido`): [[10 - Valoração Aduaneira (Art. VII do GATT)]]
+- Ficha RFB/FGV (`fichado` em 06/12/2026, lotes A–C): [[10 - Valoração Aduaneira (Art. VII do GATT)]]
+
+> [!info] Fonte e data do texto
+> **Lastro:** Profs. Celso Natale, Ricardo Campanario, Ricardo Vale e Felipe Luccas, *Comércio Internacional para Receita Federal (Auditor Fiscal)*, aula 12 (Estratégia, PDF de 86 págs: `inbox/RFB/Comercio-Internacional/12. Acordo sobre a Implementação do.pdf`). **Lotes A–C (06/12/2026):** `12.1` Histórico (p. 3–7), `12.2` Princípios (p. 8–10), `12.3` Métodos de Valoração Aduaneira e Arbitramento (p. 14–31), `12.4` Legislação Aduaneira Aplicável ao Mercosul (p. 63–69), `12.5` Valoração Aduaneira no Brasil (p. 78–80) e 76 questões comentadas (8 na teoria + 68 em `12.1.1`–`12.5.1`; 21 ESAF, 22 Adaptadas, 33 Inéditas).
+> **Fontes oficiais conferidas em `.vault-meta/leis/`:** `GATT 1947`, art. VII, §§ 1º e 2º (Siscomex gov.br, baixado 06/12/2026); `Decreto 6.759/2009` — Regulamento Aduaneiro (`RA`), arts. 75 a 86 (com `Decreto 11.090/2022` no art. 77, II), art. 89 (`Decreto 8.010/2013`), art. 689, VI e § 3º-A (`Decreto 10.550/2020`) e art. 703 (`Decreto 7.213/2010`) (Planalto, baixado 05/12/2026); `Lei 10.833/2003`, art. 70 (Planalto, baixado 05/12/2026).
+> **Fontes oficiais pendentes:** textos integrais do Acordo de Valoração Aduaneira — AVA (`Decreto 1.355/1994`), Código Aduaneiro do Mercosul (CAM), `Decisão CMC 13/2007`, `Decisão CMC 16/2010`, `IN RFB 2.090/2022`, `IN RFB 1.986/2020` e `MP 2.158-35/2001` (arts. 87 e 88 — espelhados nos arts. 85 e 86 do `RA`) não estão em arquivos próprios em `.vault-meta/leis/`; dispositivos sem espelho no `RA` constam **só pelo PDF** até conferência nas fontes oficiais.
+
+> [!example]- Cobrado em prova
+> - **Cobertura no PDF (76 questões: 8 na teoria + 68 em `12.1.1`–`12.5.1`; 21 ESAF, 22 Adaptadas, 33 Inéditas; 0 FGV):** na AFRFB 2023 (FGV), o art. VII / valoração aduaneira apareceu como distrator da Q48 (AFC) e a Q50 cobrou Câmbio/IOF (Nota 08); ainda assim, a matéria tem peso clássico em provas fiscais pela interface direta com a base de cálculo do II no Regulamento Aduaneiro.
+> - **Histórico e princípios (`12.1` + `12.1.1` + `12.2` + `12.2.1` — 10 questões):** base do II = valor aduaneiro apenas na alíquota *ad valorem* (AFRFB 2012, errada na específica); GATT-47 proibiu valor nacional, arbitrário ou fictício; AVA nasceu **plurilateral** na Rodada Tóquio e virou **multilateral** na OMC (Rodada Uruguai); **preço normal** da DVB/DL 37/66 está revogado; **neutralidade no dumping** (ESAF 2002 AFRFB: mercadorias sob dumping têm o mesmo tratamento de valoração, usando-se o valor declarado sem prejuízo de ulterior confirmação); **uniformidade** (mesmos critérios em qualquer local/tempo) × **não discriminação entre fontes de suprimento** (origem/procedência); **confidencialidade** não impede uso para estatísticas, análise de risco ou combate à fraude (`Decisão CMC 16/2010`) → [[#Valoração aduaneira: histórico (GATT art. VII, DVB/preço normal, Rodada Tóquio e AVA) e princípios (Decisão CMC 16/2010)]].
+> - **1º método, requisitos, vinculadas e inaplicabilidade (`12.3` + `12.3.1` — 45 questões no bloco de métodos):** exige **venda para exportação** (exclui doação — Despachante 2012); restrições impostas por **lei**, pela **Administração Pública**, de **área geográfica** ou que **não afetem substancialmente o valor** não afastam o 1º método (Despachante 2012; ESAF 2018); **vinculação** só afasta o 1º método se afetar o preço; reversão de parcela da revenda ao vendedor exige ajuste pelo art. 8º (se impossível ajustar, afasta o 1º método); guarda de documentos comerciais/contábeis (`Lei 10.833/2003`, art. 70, I, `a`) → **método substitutivo**, enquanto documentos obrigatórios de instrução da DI (`art. 70, II, a`) → **arbitramento** → [[#1º Método — Valor de Transação: requisitos de aplicabilidade, pessoas vinculadas (art. 15, § 4º) e inaplicabilidade (RA, art. 82)]], [[#Arbitramento do valor aduaneiro: fraude, sonegação ou conluio, guarda de documentos e critérios preferenciais (MP 2.158-35/2001, art. 88; Lei 10.833/2003, art. 70)]].
+> - **Ajustes do art. 8º, cálculos CIF e capatazia (`12.3.1` — ESAF 2002 ×3, ESAF 2018, Despachante 2012, Inéditas de cálculo):** somam-se comissões de **venda**, embalagens/estufagem no embarque, insumos fornecidos gratuitamente pelo comprador, *royalties*/licenças como condição de venda, frete e seguro até a entrada no território aduaneiro (ESAF 2002/2018); ficam fora (desde que **destacados**) frete e seguro internos após a entrada, construção/instalação/montagem/manutenção/assistência técnica pós-importação e tributos do país de importação; **armadilha de cálculo CIF (Inédita `#32`):** quando o enunciado já informa o **valor total da fatura CIF** com frete/seguro/comissão/desconto embutidos, não se somam essas parcelas uma segunda vez! **Corte temporal da capatazia (`#51`):** operação em **15/05/2022** ainda incluía descarga no porto nacional (`IN SRF 327/2003`); a exclusão (quando destacada do frete) vale apenas a partir de **07/06/2022** (`Decreto 11.090/2022`) → [[#Valor aduaneiro: ajustes do art. 8º do AVA, parcelas integrantes e excluídas, capatazia (Decreto 11.090/2022), descontos e juros (RA, arts. 77 a 81)]].
+> - **Métodos substitutivos (`12.3` + `12.3.1` — ESAF 2002/2005/2009/2018, ACE 2008, Despachante 2012):** são **6 métodos** aplicados em **ordem sucessiva e rígida** (jamais aplicar todos para escolher o menor); inversão do 4º e 5º no Brasil exige **aquiescência da autoridade aduaneira** (`RA`, art. 83, I); 2º (idênticas) e 3º (similares) exigem mercadorias produzidas no **mesmo país** e exportadas ao mesmo tempo ou tempo aproximado (ESAF 2018: Kia Sportage da Coreia do Sul no mês anterior); no 4º método (dedutivo), **embalagens não se deduzem** porque integram o valor aduaneiro (ACE 2008) → [[#Métodos substitutivos (2º ao 6º): idênticas, similares, valor dedutivo (maior quantidade agregada), valor computado e critérios razoáveis]].
+> - **Mercosul (`12.4` + `12.4.1` — 15 questões: AFRFB 2012, ESAF 2009/2012, Inéditas):** STF exige incorporação interna dos tratados do Mercosul (AFRFB 2012); CAM inclui frete só até entrada no território aduaneiro (não estabelecimento do importador), define mercadoria (art. 3º) e lista 4 destinos na entrada (art. 35 — "admissão em regime especial" não é destino autônomo); `Decisão CMC 13/2007` aplica-se a operações **intrabloco e extrabloco** e a mercadorias a qualquer título, sem vedar inversão 4º/5º; câmbio = fechamento do dia anterior à numeração; controle seletivo ou aleatório, durante ou após o despacho; prazo **60 + 60 dias** no despacho; prescrição pela **lei interna** (5 anos no Brasil — não 90 dias); recurso **sem penalização** (art. 19) → [[#Valoração aduaneira no Mercosul: Código Aduaneiro do Mercosul (arts. 163 e 164) e Decisão CMC 13/2007]].
+> - **Brasil (`12.5` + `12.5.1` — 6 questões: ESAF 2002/2014/2018, TRF 2005, Despachante 2012, Inédita):** valoração abrange regimes aduaneiros especiais (não só importação definitiva); software em suporte físico valora só o suporte (`RA`, art. 81); base de cálculo do II é o **valor aduaneiro** (e não "valor CIF", pois há ajustes do art. 8º — ESAF 2002 TRF); importador não escolhe o método e **avaria** reduz proporcionalmente o valor aduaneiro (TRF 2005) → [[#Valoração aduaneira no Brasil: IN RFB 2.090/2022, transporte gratuito, regimes especiais, avaria (RA, art. 89) e subfaturamento × perdimento (RA, art. 689, § 3º-A e art. 703)]].
+>
+> ⚠️ **Imprecisões e alertas nas questões do PDF (corrigidos aqui):**
+> - **`12.3.1` Q#28 (ESAF 2012, ACE/MDIC, p. 39–40):** o cabeçalho do PDF imprime `Gabarito: D`, mas o próprio texto do comentário do professor demonstra que a **correta é B** (adições do art. 8º) e a **D é errada** (há 6 métodos; o 1º não é exclusivo).
+> - **`12.4.1` Q#66 (ESAF 2012, ACE/MDIC, p. 74–75):** o cabeçalho do PDF imprime `Gabarito: D`, mas o comentário conclui **Gabarito: anulada** (todas as alternativas erradas — a `Decisão CMC 13/2007`, art. 3º vale para comércio intrabloco e extrabloco, invalidando a D).
+> - **`12.5.1` Q#73 (ESAF 2014, AFRFB, p. 81–82):** a banca deu `E` como incorreta (assistência técnica pós-importação destacada não entra), mas considerou certa a `B` mesmo omitindo "incorridos no território aduaneiro a partir da entrada" (falha da banca apontada no PDF).
+> - **`12.3.1` Q#45 (ESAF 2005) e `12.5.1` Q#76 (ESAF 2018):** tratam da redação pré-`Decreto 11.090/2022` do `RA`, art. 77, II (capatazia/descarga no porto de chegada); desde **07/06/2022**, gastos de carga/descarga/manuseio incorridos no território nacional e **destacados** do frete ficam **fora** do valor aduaneiro.
+
+### Valoração aduaneira: histórico (GATT art. VII, DVB/preço normal, Rodada Tóquio e AVA) e princípios (Decisão CMC 16/2010)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito e função:** valoração aduaneira é o conjunto de regras para determinar o **valor aduaneiro**, que serve de <mark>base de cálculo do Imposto de Importação (II) quando a alíquota é *ad valorem*</mark> (`RA`, art. 75, I) — quando a alíquota é específica, a base é a quantidade expressa na unidade de medida (`RA`, art. 75, II). Sobre o valor aduaneiro também incidem tarifas, quotas e medidas de defesa comercial (antidumping/compensatórias) (p. 3, 9).
+- **Linha do tempo (p. 4–5):**
+  1. **GATT 1947 (art. VII):** proibiu bases de cálculo **arbitrárias ou fictícias** ou baseadas no **valor do produto de origem nacional**, exigindo o **valor real** da mercadoria importada ou similar; porém o texto amplo ainda permitiu interpretações divergentes.
+  2. **Declaração de Valor de Bruxelas — DVB (1950, Conselho de Cooperação Aduaneira — CCA):** adotou o conceito teórico de <mark>preço normal</mark> (preço que a mercadoria alcançaria em condições de livre concorrência no mercado internacional). No Brasil, a redação original do `Decreto-Lei 37/1966` adotou o preço normal até **1988** (`Decreto-Lei 2.472/1988`). Na prática, os países mantinham listas de valores teóricos, perpetuando arbitrariedades.
+  3. **Rodada Tóquio (1973–1979):** celebrou o primeiro Acordo de Valoração Aduaneira sob noção positiva (valor de transação), mas com natureza **plurilateral** (só vinculava as Partes Contratantes que a ele aderissem).
+  4. **Rodada Uruguai (1986–1994):** com a criação da OMC, o **AVA** (*Acordo sobre a Implementação do Artigo VII do GATT 1994*, internalizado pelo `Decreto 1.355/1994`) passou a ser **acordo multilateral** (Anexo 1A), vinculando **todos os Membros da OMC**, inclusive o Brasil.
+- **Princípios no Preâmbulo do AVA (p. 8–9, só pelo PDF):** sistema **equitativo, uniforme e neutro**; exclusão de valores arbitrários ou fictícios; **valor de transação** como base tanto quanto possível; critérios **simples e equitativos** condizentes com as práticas comerciais; aplicação geral **sem distinção entre fontes de suprimento** (derivação da Cláusula da Nação Mais Favorecida); <mark>vedação ao uso da valoração aduaneira para combater o dumping</mark> (o dumping se combate com medidas antidumping em processo próprio; mercadoria sob dumping recebe o mesmo tratamento de valoração que qualquer outra).
+- **Os 9 princípios sistematizados pela `Decisão CMC 16/2010` (Manual de Procedimentos Mercosul de Controle do Valor Aduaneiro — p. 9–10, só pelo PDF):**
+
+| Princípio | Núcleo da regra |
+|---|---|
+| **1. Neutralidade** | Usar a valoração só para apurar a base dos direitos aduaneiros (nunca para fins protecionistas ou combate ao dumping). |
+| **2. Equidade** | Tratamento justo e equilibrado entre as partes envolvidas. |
+| **3. Uniformidade** | Mesmos critérios em qualquer local e a qualquer tempo (junto com neutralidade e equidade, garante imparcialidade). |
+| **4. Não discriminação entre fontes de suprimento** | Proibida discriminação pela origem ou procedência (ex.: mesmos critérios para produtos da China e dos EUA). |
+| **5. Simplicidade** | Critérios simples e de fácil assimilação. |
+| **6. Harmonia com a realidade comercial** | O preço é negociado livremente entre exportador e importador; o AVA não deve interferir nas práticas comerciais. |
+| **7. Primado do valor da transação** | Junto com a neutralidade, forma a base fundamental do AVA: o valor de transação tem precedência sobre os demais métodos. |
+| **8. Confidencialidade** | Informações prestadas à Aduana são sigilosas — **não impede** uso para estatísticas, análise de riscos ou combate à fraude. |
+| **9. Publicidade (transparência)** | Leis, regulamentos e decisões judiciais e administrativas devem ter publicidade adequada. |
+
+- ⚠️ **Pegadinha de vigência da `Decisão CMC 16/2010` (p. 10, só pelo PDF):** a `Decisão CMC 16/2010` **ainda não entrou em vigor** no Mercosul porque não foi internalizada por todos os Estados Partes (Argentina, Paraguai e Uruguai internalizaram; o Brasil ainda não).
+
+> [!quote]- Texto literal — GATT 1947, art. VII, §§ 1º e 2º (Siscomex gov.br) e RA (Decreto 6.759/2009), arts. 75 e 76 (Planalto)
+> **GATT 1947 (Siscomex gov.br):**
+> ARTIGO VII
+> VALOR PARA FINS ALFANDEGÁRIOS
+> 1. As Partes Contratantes reconhecem, ao que diz respeito à determinação do valor para fins alfandegários. a validade dos princípios gerais que figuram nos seguintes parágrafos do presente artigo e se comprometem a aplicá-los em relação a todos os produtos submetidos a direitos alfandegários ou a outras taxas ou restrições de importação e exportação, baseadas no valor ou pelo mesmo reguladas dentro de qualquer modalidade.
+> Além disso, cada vez que uma Parte Contratante o solicitar, as Partes Contratantes examinarão a aplicação de qualquer lei ou qualquer regulamento relativo ao valor para fins alfandegários, na base dos referidos princípios.
+> Qualquer Parte Contratante poderá pedir às demais que lhe forneçam relatórios sobre as medidas que tenham tomado de acordo com as disposições do presente artigo.
+> 2.
+> (a) O valor para fins alfandegários das mercadorias importadas deverá ser estabelecido sobre o valor real da mercadoria importada à qual se aplica o direito ou de uma mercadoria similar, e não sobre o valor do produto de origem nacional ou sobre valores arbitrários ou fictícios.
+> (b) O "valor real" deverá ser o preço ao qual, em tempo e lugar determinados pela legislação do país importador, as mercadorias importadas ou as mercadorias similares são vendidas ou oferecidas à venda por ocasião das operações comerciais normais efetuadas nas condições de plena concorrência. Essas mercadorias ou mercadorias similares são vendidas ou oferecidas à venda em condições de plena concorrência e através de operações comerciais normais, na medida em que o preço dessas mercadorias ou de mercadorias similares dependa da quantidade sobre a qual recai uma transação determinada, o preço considerado deverá guardar relação na conformidade da escolha efetuada em definitivo pelo país importador, quer com quantidades comparáveis, quer com quantidades fixadas de forma não menos favorável ao importador do que se fosse tomado o maior volume dessas mercadorias que efetivamente tenha dado ensejo a transações comerciais entre o país exportador e o país importador.
+> (c) No caso em que for impossível determinar o valor real em conformidade com os termos da alínea (b), do presente parágrafo, o valor para fins alfandegários deverá ser baseado na equivalência comprovável, mais próxima desse valor.
+>
+> **Decreto 6.759/2009 — Regulamento Aduaneiro (Planalto):**
+> Art. 75. A base de cálculo do imposto é (Decreto-Lei nº 37, de 1966, art. 2º, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 1º, e Acordo sobre a Implementação do Artigo VII do Acordo Geral sobre Tarifas e Comércio - GATT 1994 - Acordo de Valoração Aduaneira, Artigo 1, aprovado pelo Decreto Legislativo no 30, de 15 de dezembro de 1994, e promulgado pelo Decreto no 1.355, de 30 de dezembro de 1994):
+> I - quando a alíquota for ad valorem, o valor aduaneiro apurado segundo as normas do Artigo VII do Acordo Geral sobre Tarifas e Comércio - GATT 1994; e
+> II - quando a alíquota for específica, a quantidade de mercadoria expressa na unidade de medida estabelecida.
+> Seção II Do Valor Aduaneiro
+> Art. 76. Toda mercadoria submetida a despacho de importação está sujeita ao controle do correspondente valor aduaneiro.
+> Parágrafo único. O controle a que se refere o caput consiste na verificação da conformidade do valor aduaneiro declarado pelo importador com as regras estabelecidas no Acordo de Valoração Aduaneira.
+
+> [!abstract] Pontes
+> - [[#GATT e OMC]]: o AVA integra o Anexo 1A (acordos multilaterais de bens, vínculo automático via *single undertaking*).
+> - [[#Defesa comercial: antidumping, subsídios e salvaguardas (Artigo VI do GATT)]]: a valoração aduaneira **não** serve para combater dumping — o instrumento próprio é o processo antidumping.
+> - [[P2 - Legislação Aduaneira#II: natureza, lançamento, base de cálculo e pagamento]]: base de cálculo do II (*ad valorem* = valor aduaneiro; específica = unidade de medida).
+
+### 1º Método — Valor de Transação: requisitos de aplicabilidade, pessoas vinculadas (art. 15, § 4º) e inaplicabilidade (RA, art. 82)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Regra geral (art. 1º do AVA — p. 14, só pelo PDF):** o valor aduaneiro é o **valor de transação** — <mark>preço efetivamente pago ou a pagar pelas mercadorias, em uma venda para exportação para o país de importação</mark>, ajustado pelo art. 8º.
+  - ⚠️ **Pressuposto indispensável:** tem de haver **venda** de mercadorias. Se a importação decorrer de **doação** ou de outra espécie contratual sem venda, **não cabe o 1º método** (p. 14).
+- **Os 4 requisitos negativos para usar o 1º método (art. 1º, § 1º, alíneas `a`–`d` do AVA — p. 14–16, só pelo PDF):**
+  1. **Sem restrições à cessão ou utilização pelo comprador** (`a`), **ressalvadas 3 restrições legítimas** que **não** afastam o 1º método:
+     - *(i)* impostas ou exigidas por **lei ou Administração Pública** do país de importação;
+     - *(ii)* que limitem a **área geográfica** de revenda (prática comercial natural);
+     - *(iii)* que **não afetem substancialmente o valor** das mercadorias.
+  2. **Sem condição ou contraprestação indeterminável** (`b`): venda ou preço não podem depender de condição/contraprestação cujo valor não possa ser determinado (ex.: "vendo camisas por US$ 5, desde que você compre depois 2.000 sapatos").
+  3. **Sem reversão de revenda sem ajuste possível** (`c`): nenhuma parcela do resultado de revenda, cessão ou utilização subsequente beneficia direta ou indiretamente o vendedor, **salvo** se for conhecida e permitir **ajuste adequado** pelo art. 8º.
+  4. **Sem vinculação que influencie o preço** (`d`): se houver vinculação entre comprador e vendedor, o 1º método **ainda pode ser aplicado** desde que o valor de transação seja aceitável (isto é, <mark>a vinculação não tenha influenciado o preço</mark>).
+- **Rol taxativo de pessoas vinculadas (`AVA`, art. 15, § 4º — p. 16, só pelo PDF):** as pessoas só são consideradas vinculadas se:
+  - `(a)` uma ocupar cargo de responsabilidade ou direção em empresa da outra;
+  - `(b)` forem legalmente reconhecidas como associadas em negócios;
+  - `(c)` forem empregador e empregado;
+  - `(d)` qualquer pessoa, direta ou indiretamente, possuir, controlar ou detiver <mark>5% ou mais</mark> das ações ou títulos emitidos com direito a voto de **ambas**;
+  - `(e)` uma, direta ou indiretamente, controlar a outra;
+  - `(f)` forem ambas, direta ou indiretamente, controladas por uma terceira pessoa;
+  - `(g)` juntas, controlarem direta ou indiretamente uma terceira pessoa;
+  - `(h)` forem membros da mesma família.
+- **Presunção legal de vinculação no Brasil (`RA`, art. 85 / `MP 2.158-35/2001`, art. 87):** presume-se vinculação quando, por legislação do país do vendedor ou artifício para ocultar informações, não for possível conhecer/confirmar a composição societária/dirigentes do vendedor ou verificar sua existência de fato.
+- **Inaplicabilidade do 1º método por dúvida fundamentada (`RA`, art. 82 / `AVA`, art. 17 — p. 23–24):** a autoridade aduaneira pode afastar o 1º método, mediante **parecer fundamentado**, quando **cumulativamente**:
+  1. houver **motivos para duvidar** da veracidade ou exatidão dos dados/documentos da declaração de valor; **e**
+  2. as explicações, documentos ou provas complementares do importador **não forem suficientes** para esclarecer a dúvida.
+  - A autoridade **pode solicitar informações** à administração aduaneira do país exportador (inclusive o valor declarado na exportação), mas o outro país não é obrigado a atender (`RA`, art. 82, parágrafo único; p. 24).
+  - Também se passa a método substitutivo quando há descumprimento da guarda/apresentação de **documentos comprobatórios da transação comercial ou registros contábeis** havendo dúvida sobre o valor declarado (`RA`, art. 84 / `Lei 10.833/2003`, art. 70, I, `a`).
+
+> [!tip] Lupa — Por que "pessoas vinculadas" e "dúvida da RFB" são duas pegadinhas campeãs
+> - **Ideia em uma frase:** nem a vinculação entre comprador e vendedor nem a simples suspeita do Auditor derrubam automaticamente o 1º método.
+> - **Passo a passo:**
+>   1. **Vinculação:** confira o rol taxativo do art. 15, § 4º (guarde o número **5% ou mais** com direito a voto de *ambas*). Mesmo vinculadas, se o preço não foi influenciado pela vinculação, **mantém-se o 1º método**.
+>   2. **Restrições ao comprador:** só derrubam o 1º método se impostas pelo vendedor *fora* das 3 exceções (lei/Administração, área geográfica, ou sem efeito substancial no valor).
+>   3. **Dúvida da autoridade (`RA`, art. 82):** primeiro a RFB aponta motivos objetivos de dúvida → abre espaço para o importador apresentar explicações e provas complementares → só se persistir a dúvida é que afasta o 1º método em **parecer fundamentado**.
+> - **Erro clássico:** marcar que "havendo vinculação entre importador e exportador, afasta-se obrigatoriamente o 1º método" ou que "restrição de área geográfica de revenda impede o valor de transação". Ambos estão **errados**.
+
+> [!quote]- Texto literal — RA (Decreto 6.759/2009), art. 82 (Planalto)
+> Art. 82. A autoridade aduaneira poderá decidir, com base em parecer fundamentado, pela impossibilidade da aplicação do método do valor de transação quando (Acordo de Valoração Aduaneira, Artigo 17, aprovado pelo Decreto Legislativo no 30, de 1994, e promulgado pelo Decreto nº 1.355, de 1994):
+> I - houver motivos para duvidar da veracidade ou exatidão dos dados ou documentos apresentados como prova de uma declaração de valor; e
+> II - as explicações, documentos ou provas complementares apresentados pelo importador, para justificar o valor declarado, não forem suficientes para esclarecer a dúvida existente.
+> Parágrafo único. Nos casos previstos no caput, a autoridade aduaneira poderá solicitar informações à administração aduaneira do país exportador, inclusive o fornecimento do valor declarado na exportação da mercadoria.
+
+> [!abstract] Pontes
+> - [[#Acordo sobre Inspeção Pré-Embarque (PSI): conceito, obrigações dos Membros usuários e verificação de preços (arts. 1º e 2º)]]: verificação de preços no PSI também confronta práticas de subfaturamento e vinculação.
+> - [[P2 - Legislação Aduaneira#Interrupção do despacho e exigência fiscal (RA, art. 570; Tema 1.042 do STF)]]: exigência de provas complementares durante a conferência aduaneira.
+
+### Valor aduaneiro: ajustes do art. 8º do AVA, parcelas integrantes e excluídas, capatazia (Decreto 11.090/2022), descontos e juros (RA, arts. 77 a 81)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Regra de ouro (p. 17–21):** em regra, o valor aduaneiro compreende o preço da mercadoria **+** os custos necessários para trazê-la **até o porto/aeroporto alfandegado de descarga ou ponto de fronteira alfandegado** (base **CIF** adotada pelo Brasil). Gastos **posteriores** à entrada no território aduaneiro ficam **fora**, <mark>desde que destacados na documentação comprobatória</mark>.
+- **Acréscimos obrigatórios ao preço efetivamente pago ou a pagar (`AVA`, art. 8º, § 1º — p. 16–18, só pelo PDF) — somente quando suportados pelo comprador e ainda não incluídos no preço:**
+  - `(a)` **Comissões e corretagens**, <mark>excetuadas as comissões de compra</mark> (**comissão de venda ENTRA** — paga ao agente do exportador; **comissão de compra NÃO ENTRA** — paga pelo importador ao seu agente no exterior); custo de **embalagens e recipientes** que formem um todo com a mercadoria; custo de **embalar** (mão de obra + materiais).
+  - `(b)` **Bens e serviços fornecidos direta ou indiretamente pelo comprador**, gratuitamente ou a preços reduzidos, para uso na produção/venda para exportação: *(i)* materiais, componentes e partes incorporados; *(ii)* ferramentas, matrizes e moldes; *(iii)* materiais consumidos na produção; *(iv)* projetos de engenharia, P&D, arte, *design*, planos e esboços **realizados fora do país de importação**.
+  - `(c)` ***Royalties* e direitos de licença** relacionados às mercadorias e devidos como **condição de venda**.
+  - `(d)` **Parcela de revenda, cessão ou utilização subsequente** que reverta direta ou indiretamente ao vendedor.
+- **Acréscimos facultativos do `AVA`, art. 8º, § 2º — adotados pelo Brasil independentemente do método (`RA`, art. 77):**
+  - **I — Transporte (frete)** até o porto/aeroporto alfandegado de descarga ou ponto de fronteira alfandegado (frete interno no país exportador + frete internacional);
+  - **II — Carga, descarga e manuseio** associados ao transporte até a chegada aos locais do inciso I, <mark>excluídos os gastos incorridos no território nacional e destacados do custo de transporte</mark> (redação do `Decreto 11.090/2022`);
+  - **III — Seguro** da mercadoria durante as operações dos incisos I e II.
+- **Evolução da capatazia (p. 19–20; `RA`, art. 77, II):**
+  - Em **2020**, o STJ (**Tema 1.014**, repetitivo) decidiu que a **capatazia** (descarga/manuseio no porto de destino) **integrava** o valor aduaneiro e a base do II (STF recusou mérito por matéria infraconstitucional).
+  - Em **07/06/2022**, o **`Decreto 11.090/2022`** alterou o `RA`, art. 77, II (seguido pela `IN RFB 2.090/2022`, art. 9º, II e § 2º — só pelo PDF): passaram a ser **excluídos** os gastos de carga/descarga/manuseio **incorridos no território nacional**, <mark>desde que destacados do custo de transporte</mark> (no conhecimento de carga/equivalente, fatura comercial ou NF do prestador).
+  - **Eficácia prospectiva:** a exclusão vale apenas a partir de **07/06/2022**, não alterando operações anteriores (p. 20, só pelo PDF).
+  - ⚠️ **Erro de digitação do PDF (p. 20):** na segunda citação ao decreto que alterou a capatazia, o PDF escreve "`Decreto nº 11.909/22`", mas o número correto — confirmado no Planalto (`RA`, art. 77, II) e na primeira citação da própria p. 20 — é **`Decreto nº 11.090/2022`**.
+- **Rateio de frete e seguro em DI com mais de um código NCM (`RA`, art. 78):**
+  - **Transporte (frete):** proporcionalmente aos **pesos líquidos** das mercadorias (`art. 78, I`);
+  - **Seguro:** proporcionalmente aos **valores das mercadorias**, carregadas, no local de embarque (`art. 78, II`).
+- **Parcelas excluídas do valor aduaneiro no 1º método — desde que destacadas (`RA`, art. 79; Nota ao art. 1º do AVA — p. 21):**
+  - Encargos de **construção, instalação, montagem, manutenção ou assistência técnica** executados **após a importação**;
+  - Custos de **transporte, seguro e gastos associados** incorridos no território aduaneiro **a partir** do porto/aeroporto/ponto de fronteira de entrada;
+  - **Direitos aduaneiros e tributos nacionais** incidentes no país de importação (Nota ao art. 1º, § 3º, `c`, só pelo PDF).
+- **Descontos concedidos (p. 22, só pelo PDF):**
+  - **Descontos na própria operação (incondicionais):** **reduzem** o valor aduaneiro (ex.: compra de R$ 50 mil com desconto de R$ 3 mil → valor aduaneiro = R$ 47 mil).
+  - **Descontos relativos a operações anteriores** (descontos-fidelidade ou condicionais): <mark>NÃO são abatidos</mark> do valor aduaneiro.
+- **Juros de financiamento (`RA`, art. 80 — Decisão 3.1 do CVA; p. 23):** **não integram** o valor aduaneiro (tanto no 1º método quanto em outros métodos, e seja o financiamento dado pelo vendedor, banco ou terceiro — `RA`, art. 80, parágrafo único), **desde que cumulativamente**:
+  1. estejam **destacados** do preço efetivamente pago ou a pagar;
+  2. o contrato de financiamento tenha sido firmado **por escrito**; e
+  3. o importador comprove que as mercadorias são vendidas ao preço declarado **e** que a taxa de juros **não excede o nível usualmente praticado** nesse tipo de transação, no momento e no país de concessão. *(Não cumpridos os requisitos, os juros entram no valor aduaneiro.)*
+- **Software / suporte físico (`RA`, art. 81 — Decisão 4.1 do CVA):** suporte físico contendo dados/instruções para processamento de dados é valorado **apenas pelo custo do suporte físico**, se destacado do valor dos dados/instruções (`§ 1º`); **não** abrange circuitos integrados/semicondutores (`§ 2º`) nem gravações de som, cinema ou vídeo (`§ 3º`).
+
+> [!tip] Lupa — Checklist rápido: entra ou fica fora do valor aduaneiro?
+> - **Ideia em uma frase:** tudo o que custa trazer e colocar a mercadoria na porta do Brasil (CIF) **entra**; o que acontece **depois** de entrar no território nacional (ou remunera agente do comprador / financiamento regular) **fica fora — mas só se vier destacado**.
+> - **Passo a passo na questão:**
+>   1. **Comissão:** de **venda** (agente do exportador) → **ENTRA**; de **compra** (agente do importador) → **FORA**.
+>   2. **Capatazia (descarga/manuseio no porto brasileiro):** pós-**07/06/2022** (`Decreto 11.090/2022`) → **FORA**, desde que **destacada** do frete. Se não destacada, entra!
+>   3. **Montagem, instalação, manutenção, assistência técnica e frete/seguro internos:** **FORA**, desde que **destacados**.
+>   4. **Descontos:** da própria operação → **ABATE**; de operações anteriores (fidelidade/condicional) → **NÃO ABATE**.
+>   5. **Juros de financiamento:** **FORA** se atender aos **3 requisitos** (`destacado` + `contrato escrito` + `preço real e taxa usual`); faltou um → **ENTRA**.
+> - **Erro clássico:** confundir comissão de compra com comissão de venda, esquecer a exigência de **destaque documental** para excluir capatazia/montagem/juros, ou trocar o critério de rateio do art. 78 (**frete = peso líquido**; **seguro = valor no embarque**).
+
+> [!quote]- Texto literal — RA (Decreto 6.759/2009), arts. 77 a 81 (Planalto, com redação do Decreto 11.090/2022)
+> Art. 77. Integram o valor aduaneiro, independentemente do método de valoração utilizado (Acordo de Valoração Aduaneira, Artigo 8, parágrafos 1 e 2, aprovado pelo Decreto Legislativo no 30, de 1994, e promulgado pelo Decreto no 1.355, de 1994; e Norma de Aplicação sobre a Valoração Aduaneira de Mercadorias, Artigo 7o, aprovado pela Decisão CMC no 13, de 2007, internalizada pelo Decreto no 6.870, de 4 de junho de 2009): (Redação dada pelo Decreto nº 7.213, de 2010).
+> I - o custo de transporte da mercadoria importada até o porto ou o aeroporto alfandegado de descarga ou o ponto de fronteira alfandegado onde devam ser cumpridas as formalidades de entrada no território aduaneiro;
+> II - os gastos relativos à carga, à descarga e ao manuseio, associados ao transporte da mercadoria importada, até a chegada aos locais referidos no inciso I, excluídos os gastos incorridos no território nacional e destacados do custo de transporte; e (Redação dada pelo Decreto nº 11.090, de 2022)
+> III - o custo do seguro da mercadoria durante as operações referidas nos incisos I e II.
+> Art. 78. Quando a declaração de importação se referir a mercadorias classificadas em mais de um código da Nomenclatura Comum do Mercosul:
+> I - o custo do transporte de cada mercadoria será obtido mediante a divisão do valor total do transporte proporcionalmente aos pesos líquidos das mercadorias; e
+> II - o custo do seguro de cada mercadoria será obtido mediante a divisão do valor total do seguro proporcionalmente aos valores das mercadorias, carregadas, no local de embarque.
+> Art. 79. Não integram o valor aduaneiro, segundo o método do valor de transação, desde que estejam destacados do preço efetivamente pago ou a pagar pela mercadoria importada, na respectiva documentação comprobatória (Acordo de Valoração Aduaneira, Artigo 8, parágrafo 2, aprovado pelo Decreto Legislativo no 30, de 1994, e promulgado pelo Decreto nº 1.355, de 1994):
+> I - os encargos relativos à construção, à instalação, à montagem, à manutenção ou à assistência técnica, relacionados com a mercadoria importada, executados após a importação; e
+> II - os custos de transporte e seguro, bem como os gastos associados ao transporte, incorridos no território aduaneiro, a partir dos locais referidos no inciso I do art. 77.
+> Art. 80. Os juros devidos em razão de contrato de financiamento firmado pelo importador e relativos à compra de mercadorias importadas não serão considerados como parte do valor aduaneiro, desde que (Acordo de Valoração Aduaneira, Artigo 18, parágrafo 1, aprovado pelo Decreto Legislativo no 30, de 1994, e promulgado pelo Decreto nº
+> 1.355, de 1994; e Decisão 3.1 do Comitê de Valoração Aduaneira, aprovada em 12 de maio de 1995):
+> I - sejam destacados do preço efetivamente pago ou a pagar pelas mercadorias;
+> II - o contrato de financiamento tenha sido firmado por escrito; e
+> III - o importador possa comprovar que:
+> a) as mercadorias sejam vendidas ao preço declarado como o efetivamente pago ou por pagar; e
+> b) a taxa de juros negociada não exceda o nível usualmente praticado nesse tipo de transação no momento e no país em que tenha sido concedido o financiamento.
+> Parágrafo único. O disposto no caput aplica-se:
+> I - independentemente de o financiamento ter sido concedido pelo vendedor, por uma instituição bancária ou por outra pessoa física ou jurídica; e
+> II - ainda que a mercadoria seja valorada segundo um método diverso daquele baseado no valor de transação.
+> Art. 81. O valor aduaneiro de suporte físico que contenha dados ou instruções para equipamento de processamento de dados será determinado considerando unicamente o custo ou valor do suporte propriamente dito (Acordo de Valoração Aduaneira, Artigo 18, parágrafo 1, aprovado pelo Decreto Legislativo no 30, de 1994, e promulgado pelo Decreto nº 1.355, de 1994; e Decisão 4.1 do Comitê de Valoração Aduaneira, aprovada em 12 de maio de 1995).
+> § 1o Para efeitos do disposto no caput, o custo ou valor do suporte físico será obrigatoriamente destacado, no documento de sua aquisição, do custo ou valor dos dados ou instruções nele contidos.
+> § 2o O suporte físico referido no caput não compreende circuitos integrados, semicondutores e dispositivos similares, ou bens que contenham esses circuitos ou dispositivos.
+> § 3o Os dados ou instruções referidos no caput não compreendem as gravações de som, de cinema ou de vídeo.
+
+> [!abstract] Pontes
+> - [[#Termos comerciais internacionais (Incoterms)]]: a base do valor aduaneiro no Brasil equivale ao **CIF** até o local de entrada (sem a capatazia nacional destacada).
+> - [[P2 - Legislação Aduaneira#II: natureza, lançamento, base de cálculo e pagamento]]: reflexo direto do art. 77 do RA na base de cálculo do II.
+
+### Métodos substitutivos (2º ao 6º): idênticas, similares, valor dedutivo (maior quantidade agregada), valor computado e critérios razoáveis
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Regra de aplicação sucessiva e obrigatória (p. 24–29, 33):** os 6 métodos são aplicados **na ordem exata (1º → 2º → 3º → 4º → 5º → 6º)**, passando ao seguinte apenas quando o anterior for inaplicável. <mark>Jamais se aplicam todos para escolher o menor valor</mark> — usa-se o primeiro método viável na ordem.
+  - **Única exceção à ordem (`RA`, art. 83, I):** os **4º e 5º métodos** podem ter sua ordem **invertida** a pedido do importador; no Brasil, por força de reserva ao Protocolo Adicional, essa inversão **somente se aplica com a aquiescência (concordância) da autoridade aduaneira**.
+  - **Reserva brasileira ao art. 5º, § 2º do AVA (`RA`, art. 83, II):** o método superdedutivo (mercadorias submetidas a processamento ulterior) aplica-se conforme sua nota interpretativa, **independentemente de solicitação do importador**.
+
+| Método | Base de cálculo | Regras-chave de prova |
+|---|---|---|
+| **1º — Valor de Transação** (`AVA`, art. 1º) | Preço efetivamente pago ou a pagar + ajustes do art. 8º | Regra geral; exige venda e ausência das causas impeditivas. |
+| **2º — Mercadorias Idênticas** (`AVA`, art. 2º) | Valor de transação (já valorado pelo **1º método**) de mercadorias **idênticas** exportadas para o mesmo país ao mesmo tempo ou tempo aproximado (prática usual: **3 meses** anteriores, sem previsão legal expressa — p. 25) | Iguais em tudo (características físicas, qualidade e reputação; pequenas diferenças de aparência não descaracterizam); produzidas no **mesmo país** e preferencialmente pela mesma pessoa (podem ser importações de terceiros). Havendo mais de um valor → <mark>usa-se o mais baixo</mark>. |
+| **3º — Mercadorias Similares** (`AVA`, art. 3º) | Valor de transação (já valorado pelo **1º método**) de mercadorias **similares** exportadas para o mesmo país ao mesmo tempo ou aproximado (prática: 3 meses) | Não são iguais em tudo, mas têm características e composição material semelhantes, cumprem as **mesmas funções** e são **permutáveis comercialmente** (qualidade, reputação e marca); produzidas no **mesmo país** e preferencialmente pela mesma pessoa. Havendo mais de um valor → <mark>usa-se o mais baixo</mark>. |
+| **4º — Valor de Revenda / Dedutivo** (`AVA`, art. 5º) | Preço unitário da revenda no país de importação (no estado em que importadas), **na maior quantidade total/agregada** (*greatest aggregate quantity*), a **pessoas não vinculadas**, menos deduções | Deduções: comissões usuais no país de importação; lucros e despesas gerais; frete e seguro internos; tributos nacionais de importação/venda (e frete/seguro internacionais *apenas* se o país não adotar CIF). Se não houver revenda da própria mercadoria, usa-se revenda de **idênticas ou similares** (nessa ordem, inclusive por outros importadores — Comitê Técnico, p. 28). |
+| **5º — Valor Computado** (`AVA`, art. 6º) | Construção de baixo para cima: custo de materiais e fabricação/processamento **+** lucros e despesas gerais **+** frete, seguro e carga/descarga internacionais (nos países CIF, como o Brasil) | Pouco usado na prática porque depende de dados de custo do exportador estrangeiro (sobre quem a RFB não tem jurisdição → exige cooperação entre Aduanas, p. 29). |
+| **6º — Critérios Razoáveis** (`AVA`, art. 7º) | **Flexibilização razoável** dos 5 métodos anteriores (Nota Interpretativa ao art. 7º — lista não exaustiva, p. 29) | Exemplos admitidos: aceitar prazo mais longo para idênticas/similares (2º/3º); aceitar mercadorias idênticas/similares produzidas em **terceiro país** distinto do país de exportação. |
+
+> [!tip] Lupa — Como acertar cálculo de "maior quantidade agregada" (4º método) e as trocas clássicas entre os 6 métodos
+> - **Ideia em uma frase:** no 2º e 3º métodos, entre vários valores vence o **mais baixo**; no 4º método, vence o preço do **maior volume somado** (não o maior preço, nem o menor preço, nem a maior venda isolada!).
+> - **Passo a passo (exemplo do PDF, p. 28):**
+>   1. Agrupe as vendas feitas a **pessoas não vinculadas** que tenham o **mesmo preço unitário**:
+>      - Empresa A: 1.700 un. a R$ 50 → soma a R$ 50 = **1.700**;
+>      - Empresa B: 1.500 un. a R$ 60 → soma a R$ 60 = **1.500**;
+>      - Empresa C (1.000 un.) + Empresa D (800 un.) a R$ 70 → soma a R$ 70 = **1.800**.
+>   2. Escolha o preço cuja **quantidade agregada** é maior: **1.800 > 1.700 > 1.500** → base = **R$ 70,00** (e depois abatem-se comissões/lucro/frete interno/tributos).
+>   3. Confira a inversão 4º ↔ 5º: no AVA geral basta pedido do importador; **no Brasil** (`RA`, art. 83, I), exige **aquiescência da autoridade aduaneira**.
+> - **Erro clássico:** achar que o 2º/3º método usa o *maior* valor ou a *média* (é o **mais baixo**); achar que se escolhe o menor entre os 6 métodos (a ordem é **sucessiva e rígida**); ou achar que o 4º método pega a maior venda isolada (1.700 a R$ 50) em vez da soma agregada por preço (1.000 + 800 = 1.800 a R$ 70).
+
+> [!quote]- Texto literal — RA (Decreto 6.759/2009), art. 83 (Planalto)
+> Art. 83. Na apuração do valor aduaneiro, serão observadas as seguintes reservas, feitas aos parágrafos 4 e 5 do Protocolo Adicional ao Acordo sobre a Implementação do Artigo VII do Acordo Geral sobre Tarifas Aduaneiras e Comércio, de 12 de abril de 1979 (Acordo sobre a Implementação do Artigo VII do Acordo Geral sobre Tarifas Aduaneiras e Comércio, aprovado pelo Decreto Legislativo no 9, de 8 de maio de 1981, e promulgado pelo Decreto no 92.930, de 16 de julho de 1986):
+> I - a inversão da ordem de aplicação dos métodos previstos nos Artigos 5 e 6 do Acordo de Valoração Aduaneira somente será aplicada com a aquiescência da autoridade aduaneira; e
+> II - as disposições do Artigo 5, parágrafo 2, do Acordo de Valoração Aduaneira, serão aplicadas de conformidade com a respectiva nota interpretativa, independentemente de solicitação do importador.
+
+> [!abstract] Pontes
+> - [[#Acordo sobre Inspeção Pré-Embarque (PSI): conceito, obrigações dos Membros usuários e verificação de preços (arts. 1º e 2º)]]: as vedações na verificação de preços do PSI espelham a lógica de critérios objetivos do AVA.
+
+### Arbitramento do valor aduaneiro: fraude, sonegação ou conluio, guarda de documentos e critérios preferenciais (MP 2.158-35/2001, art. 88; Lei 10.833/2003, art. 70)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Por que existe o arbitramento (p. 30–31):** o AVA não trata de transações ilícitas; a legislação brasileira (`MP 2.158-35/2001`, art. 88, espelhado no `RA`, art. 86) instituiu o **arbitramento do preço da mercadoria** pela autoridade aduaneira (hipótese de afastamento do AVA, admitida pela jurisprudência pátria). <mark>Arbitramento não se confunde com arbitrariedade</mark>: deve seguir critérios legais em **ordem sequencial**.
+- **Distinção cirúrgica — Método substitutivo × Arbitramento (`RA`, arts. 84 e 86; `Lei 10.833/2003`, art. 70):**
+
+| Hipótese | Consequência na apuração do valor | Base legal |
+|---|---|---|
+| Descumprimento de guarda/apresentação de **documentos comprobatórios da transação comercial ou registros contábeis** + dúvida sobre o valor declarado | **Método substitutivo** ao valor de transação (2º ao 6º do AVA) + não reconhecimento retroativo de tratamento mais benéfico se não comprovadas as condições | `RA`, art. 84; `Lei 10.833/2003`, art. 70, I, `a` e `b` |
+| **Fraude, sonegação ou conluio**, quando não for possível apurar o preço efetivamente praticado | **Arbitramento** do preço da mercadoria | `RA`, art. 86, I; `MP 2.158-35/2001`, art. 88, caput |
+| Descumprimento de guarda/apresentação de **documentos obrigatórios de instrução das declarações aduaneiras** + dúvida sobre o preço efetivamente praticado | **Arbitramento** do preço da mercadoria **+** multas cumulativas de **5%** do valor aduaneiro **e 100%** sobre a diferença entre o preço declarado e o efetivamente praticado/arbitrado | `RA`, art. 86, II; `Lei 10.833/2003`, art. 70, II, `a` e `b` |
+
+- **Critérios do arbitramento em ordem sequencial (`RA`, art. 86, parágrafo único):**
+  1. **Preço de exportação para o País**, de mercadoria idêntica ou similar (`inc. I`); ou
+  2. **Preço no mercado internacional**, apurado (`inc. II`):
+     - `a)` em **cotação de bolsa de mercadoria** ou em **publicação especializada**;
+     - `b)` mediante **método substitutivo ao do valor de transação**, observado ainda o princípio da razoabilidade *(⚠️ o PDF, p. 31, resume essa alínea como "método previsto no art. VII do AVA", mas o texto legal vigente do `RA`, art. 86, parágrafo único, II, `b` fala em "método substitutivo ao do valor de transação, observado ainda o princípio da razoabilidade")*; ou
+     - `c)` mediante **laudo expedido por entidade ou técnico especializado**.
+- **Sinistro com documentos (`Lei 10.833/2003`, art. 70, § 2º):** em caso de incêndio, furto, roubo, extravio ou outro sinistro que destrua/deteriore os documentos, exige-se comunicação **por escrito** no prazo de <mark>48 horas</mark> do sinistro à unidade de fiscalização aduaneira da RFB que jurisdicione o domicílio matriz do sujeito passivo.
+
+> [!quote]- Texto literal — RA (Decreto 6.759/2009), arts. 84 a 86 e Lei 10.833/2003, art. 70 (Planalto)
+> **Decreto 6.759/2009 — Regulamento Aduaneiro (Planalto):**
+> Art. 84. O valor aduaneiro será apurado com base em método substitutivo ao valor de transação, no caso de descumprimento de obrigação referida no caput do art. 18, se relativo aos documentos comprobatórios da relação comercial ou aos respectivos registros contábeis, quando houver dúvida sobre o valor aduaneiro declarado (Lei nº
+> 10.833, de 2003, art. 70, inciso I, alínea a).
+> Art. 85. Na apuração do valor aduaneiro, presume-se a vinculação entre as partes na transação comercial quando, em razão de legislação do país do vendedor ou da prática de artifício tendente a ocultar informações, não for possível (Medida Provisória nº 2.158-35, de 2001, art. 87):
+> I - conhecer ou confirmar a composição societária do vendedor, de seus responsáveis ou dirigentes; ou
+> II - verificar a existência, de fato, do vendedor.
+> Art. 86. A base de cálculo dos tributos e demais direitos incidentes será determinada mediante arbitramento do preço da mercadoria nas seguintes hipóteses:
+> I - fraude, sonegação ou conluio, quando não for possível a apuração do preço efetivamente praticado na importação (Medida Provisória nº 2.158-35, de 2001, art. 88, caput); e
+> II - descumprimento de obrigação referida no caput do art. 18, se relativo aos documentos obrigatórios de instrução das declarações aduaneiras, quando existir dúvida sobre o preço efetivamente praticado (Lei nº
+> 10.833, de 2003, art. 70, inciso II, alínea a).
+> Parágrafo único. O arbitramento de que trata o caput será realizado com base em um dos seguintes critérios, observada a ordem seqüencial (Medida Provisória nº 2.158-35, de 2001, art. 88, caput; e Lei nº 10.833, de 2003, art. 70, inciso II, alínea a):
+> I - preço de exportação para o País, de mercadoria idêntica ou similar; ou
+> II - preço no mercado internacional, apurado:
+> a) em cotação de bolsa de mercadoria ou em publicação especializada;
+> b) mediante método substitutivo ao do valor de transação, observado ainda o princípio da razoabilidade; ou
+> c) mediante laudo expedido por entidade ou técnico especializado.
+>
+> **Lei 10.833/2003 (Planalto):**
+> Art. 70. O descumprimento pelo importador, exportador ou adquirente de mercadoria importada por sua conta e ordem, da obrigação de manter, em boa guarda e ordem, os documentos relativos às transações que realizarem, pelo prazo decadencial estabelecido na legislação tributária a que estão submetidos, ou da obrigação de os apresentar à fiscalização aduaneira quando exigidos, implicará: (Vide)
+> I - se relativo aos documentos comprobatórios da transação comercial ou os respectivos registros contábeis:
+> a) a apuração do valor aduaneiro com base em método substitutivo ao valor de transação, caso exista dúvida quanto ao valor aduaneiro declarado; e
+> b) o não-reconhecimento de tratamento mais benéfico de natureza tarifária, tributária ou aduaneira eventualmente concedido, com efeito retroativos à data do fato gerador, caso não sejam apresentadas provas do regular cumprimento das condições previstas na legislação específica para obtê-lo;
+> II - se relativo aos documentos obrigatórios de instrução das declarações aduaneiras:
+> a) o arbitramento do preço da mercadoria para fins de determinação da base de cálculo, conforme os critérios definidos no art. 88 da Medida Provisória no
+> 2.158-35, de 24 de agosto de 2001, se existir dúvida quanto ao preço efetivamente praticado; e
+> b) a aplicação cumulativa das multas de:
+> 1. 5% (cinco por cento) do valor aduaneiro das mercadorias importadas; e
+> 2. 100% (cem por cento) sobre a diferença entre o preço declarado e o preço efetivamente praticado na importação ou entre o preço declarado e o preço arbitrado.
+> § 1o Os documentos de que trata o caput compreendem os documentos de instrução das declarações aduaneiras, a correspondência comercial, incluídos os documentos de negociação e cotação de preços, os instrumentos de contrato comercial, financeiro e cambial, de transporte e seguro das mercadorias, os registros contábeis e os correspondentes documentos fiscais, bem como outros que a Secretaria da Receita Federal venha a exigir em ato normativo.
+> § 2o Nas hipóteses de incêndio, furto, roubo, extravio ou qualquer outro sinistro que provoque a perda ou deterioração dos documentos a que se refere o § 1o, deverá ser feita comunicação, por escrito, no prazo de 48 (quarenta e oito) horas do sinistro, à unidade de fiscalização aduaneira da Secretaria da Receita Federal que jurisdicione o domicílio matriz do sujeito passivo.
+
+> [!abstract] Pontes
+> - [[P2 - Legislação Aduaneira#Prerrogativas da fiscalização: documentos, acesso e informações de terceiros (RA, arts. 18 a 22 e 24)]]: obrigação de manter em boa guarda e ordem os documentos pelo prazo decadencial (`RA`, art. 18).
+> - [[P2 - Legislação Aduaneira#Admissão temporária, guarda de documentos e papel imune (RA, arts. 709, 710 e 710-A)]]: penalidades aduaneiras ligadas à guarda de documentos.
+
+### Valoração aduaneira no Mercosul: Código Aduaneiro do Mercosul (arts. 163 e 164) e Decisão CMC 13/2007
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Três normas do Mercosul sobre valoração aduaneira — atenção máxima à vigência (p. 10, 63, 67, só pelo PDF):**
+
+| Norma | Objeto | Status de vigência (PDF) |
+|---|---|---|
+| **Código Aduaneiro do Mercosul (CAM)** — Cúpula de San Juan, ago/2010 (181 artigos) | Legislação aduaneira comum para consolidar a união aduaneira (arts. 163–164 sobre valoração) | <mark>NÃO está em vigor</mark> (internalizado apenas por **Brasil e Argentina**) |
+| **`Decisão CMC 13/2007`** (*Norma de Aplicação sobre a Valoração Aduaneira de Mercadorias*) | Regras comuns de valoração aduaneira no bloco | <mark>EM VIGOR desde junho/2012</mark> (após internalização pelo Paraguai, último Estado Parte) |
+| **`Decisão CMC 16/2010`** (*Manual de Procedimentos Mercosul de Controle do Valor Aduaneiro*) | Princípios e procedimentos de controle do valor aduaneiro | <mark>NÃO está em vigor</mark> (Argentina, Paraguai e Uruguai internalizaram; **falta o Brasil**) |
+
+- **Generalidades do Código Aduaneiro do Mercosul — CAM (p. 63–67, só pelo PDF):**
+  - **Território aduaneiro do Mercosul:** totalidade do território dos Estados Partes **+** **enclaves** concedidos a seu favor (*enclave aduaneiro* = parte do território de Estado não integrante do Mercosul na qual se permite aplicar a legislação aduaneira do Mercosul). As legislações aduaneiras nacionais aplicam-se **supletivamente** nos aspectos não regulados pelo CAM.
+  - **Mercadoria:** todo bem suscetível de um destino aduaneiro.
+  - **Destinos aduaneiros na entrada (art. 35):** *(I)* inclusão em regime aduaneiro de importação; *(II)* retorno ao exterior; *(III)* abandono; ou *(IV)* destruição. **Na saída (art. 78):** inclusão em regime aduaneiro de exportação.
+  - **Regimes aduaneiros no CAM:**
+    - *Importação:* importação definitiva; admissão temporária para reexportação no mesmo estado; admissão temporária para aperfeiçoamento ativo; transformação sob controle aduaneiro (lógica semelhante ao *drawback*); depósito aduaneiro (lógica semelhante ao entreposto aduaneiro); trânsito aduaneiro.
+    - *Exportação:* exportação definitiva; exportação temporária para reimportação no mesmo estado; exportação temporária para aperfeiçoamento passivo; trânsito aduaneiro.
+    - *Regimes aduaneiros especiais (art. 101 — conceito diferente do Brasil!):* bagagem, pertences de tripulantes, provisões de bordo, franquias diplomáticas, remessas postais internacionais, amostras, remessas de assistência e salvamento, comércio fronteiriço, contêineres, meios de transporte comerciais, retorno de mercadoria, remessas em consignação e substituição de mercadoria.
+  - **Valoração no CAM (arts. 163–164):** aplica integralmente os **6 métodos e ajustes do AVA/OMC** como base da **TEC** (alíquota *ad valorem*) ou valor fixo por unidade (alíquota específica); adota **base CIF** (transporte, carga/descarga/manuseio e seguro **até o local de entrada no território aduaneiro** — não até o estabelecimento do importador); pagamento do II **antes ou no momento do registro** da declaração (no Brasil, no registro da DI).
+- **`Decisão CMC 13/2007` — Norma de Aplicação sobre a Valoração Aduaneira de Mercadorias (p. 67–69, só pelo PDF):**
+  - **Abrangência (art. 1º):** base do II/TEC = valor aduaneiro segundo o AVA; aplica-se a **todas as mercadorias importadas a qualquer título**, inclusive em **regimes aduaneiros especiais**, tanto em operações **intrabloco** quanto **extrabloco**.
+  - **Elementos incluídos (art. 5º):** base **CIF** até o porto ou lugar de importação (= ponto de introdução no território aduaneiro do Mercosul): transporte, carga/descarga/manuseio e seguro.
+  - **Juros de financiamento:** estende a todo o Mercosul a Decisão 3.1 do CVA/OMC (excluídos apenas se destacados, contrato escrito e prova de preço declarado + taxa usual).
+  - **Taxa de câmbio:** taxa diária estabelecida pelo banco central / autoridade monetária de cada Estado Parte vigente no <mark>fechamento do dia anterior ao da data da numeração do despacho de importação</mark> (no AVA, cada país escolhe entre o momento da importação ou da exportação).
+  - **Controle do valor aduaneiro:**
+    - Pode ser **seletivo** (indício de irregularidade) ou **aleatório** (amostragem); realizado **no curso do despacho** ou **após o despacho**.
+    - **Prazo no curso do despacho:** <mark>60 dias, prorrogável por igual período</mark>, contados da apresentação da documentação comprobatória pelo importador (suspenso se o importador não responder à intimação). Se retardar a determinação definitiva, o importador pode **retirar a mercadoria mediante garantia** suficiente para cobrir os direitos aduaneiros.
+    - **Controle pós-despacho e prescrição (arts. 20 e 17):** seguem os prazos da **legislação interna** de cada Estado Parte (no Brasil: **5 anos** para revisão aduaneira/decadência e **5 anos** para prescrição contados da constituição definitiva). ⚠️ A Decisão **não** fixa prazo único de prescrição nem prazo de 90 dias!
+    - **Recurso:** o importador tem direito de recorrer **sem penalização** das decisões de controle do valor.
+  - **DVA (Declaração de Valor Aduaneiro — art. 23):** modelo comum que cada Estado Parte decide se torna obrigatório no despacho.
+  - **5 hipóteses sujeitas a normas específicas:** *(a)* bagagem de viajantes; *(b)* missões diplomáticas/repartições consulares permanentes e integrantes; *(c)* representações de organismos internacionais permanentes de que o Estado Parte seja membro e seus funcionários/peritos/técnicos/consultores; *(d)* remessas postais internacionais e encomendas aéreas fora do regime geral; *(e)* importações sem caráter comercial.
+  - **Supletividade:** legislação interna de cada Estado Parte aplica-se supletivamente no que a Decisão não disciplinar.
+
+> [!quote]- Dispositivos reproduzidos só pelo PDF — CAM (arts. 163 e 164) e Decisão CMC 13/2007 (art. 5º) *(fontes oficiais pendentes em `.vault-meta/leis/`)*
+> **Código Aduaneiro do Mercosul (p. 66, só pelo PDF):**
+> Artigo 163 - Elementos de base: 1. O imposto de importação ad valorem será determinado aplicando-se as alíquotas previstas na Tarifa Externa Comum, estruturada com base na Nomenclatura Comum do MERCOSUL, sobre o valor aduaneiro da mercadoria, determinado em conformidade com as normas do Acordo Relativo à Aplicação de Artigo VII do Acordo Geral de Tarifas e Comércio de 1994 (GATT). 2. A aplicação das alíquotas previstas na Tarifa Externa Comum referidas no numeral 1 será efetuada sem prejuízo das exceções que se estabelecerem. 3. O imposto de importação específico se determinará aplicando um valor fixo por unidade de medida.
+> Artigo 164 - Elementos de valoração: No valor aduaneiro da mercadoria serão incluídos os seguintes elementos: a) os gastos de transporte da mercadoria importada até o local de sua entrada no território aduaneiro; b) os gastos de carga, descarga e manuseio, relativos ao transporte da mercadoria importada até o local de sua entrada no território aduaneiro; e c) o custo do seguro da mercadoria.
+>
+> **Decisão CMC nº 13/2007 (p. 67, só pelo PDF):**
+> Artigo 5º: Ao valor aduaneiro serão incluídos os seguintes elementos: a) os gastos de transporte das mercadorias importadas até o porto ou lugar de importação; b) os gastos com carga, descarga e manuseio, ocasionados pelo transporte das mercadorias importadas até o porto ou lugar de importação; c) o custo do seguro das mercadorias.
+
+> [!abstract] Pontes
+> - [[#Mercosul]]: regra da internalização simultânea por todos os Estados Partes (Protocolo de Ouro Preto) explica por que a `Decisão CMC 13/2007` vigora e o CAM e a `Decisão CMC 16/2010` ainda não vigoram.
+> - [[#Integração comercial: zona de preferência, área de livre comércio, união aduaneira]]: união aduaneira perfeita demanda TEC + código aduaneiro comum.
+> - [[P2 - Legislação Aduaneira#Regimes aduaneiros especiais: conceito, despacho para admissão e prazos (RA, arts. 307 a 309)]]: contraste entre os regimes aduaneiros especiais do Brasil e a lista do art. 101 do CAM.
+
+### Valoração aduaneira no Brasil: IN RFB 2.090/2022, transporte gratuito, regimes especiais, avaria (RA, art. 89) e subfaturamento × perdimento (RA, art. 689, § 3º-A e art. 703)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Regulamentação infralegal (`IN RFB 2.090/2022` — p. 78–79, só pelo PDF):** detalha o AVA no Brasil (revogando a antiga `IN SRF 327/2003`). Toda mercadoria submetida a despacho de importação sujeita-se ao controle do valor aduaneiro (`RA`, art. 76).
+- **Software em suporte físico (`IN RFB 2.090/2022`, art. 21; `RA`, art. 81 — p. 78):** valora-se **unicamente pelo custo/valor do suporte físico** (ex.: CD), desde que destacado o valor dos dados/instruções no documento de aquisição (pois o software em si é bem imaterial).
+- **Virada normativa no transporte gratuito ou executado pelo próprio importador (p. 78, só pelo PDF):**
+  - *Regra revogada (`IN SRF 327/2003`):* incluía no valor aduaneiro os custos *normalmente incorridos* na modalidade de transporte para o mesmo percurso.
+  - *Regra atual (`IN RFB 2.090/2022`):* inclui o transporte até o porto/aeroporto/ponto de fronteira tomando por base os <mark>custos efetivamente incorridos</mark>, inclusive no caso de transporte gratuito ou executado pelo próprio importador.
+- **Regimes aduaneiros especiais (p. 78–79, só pelo PDF):** a valoração aduaneira aplica-se **tanto ao regime comum (definitivo) quanto aos regimes aduaneiros especiais**. O exame pela RFB pode ocorrer em **dois momentos**:
+  1. **Na admissão no regime:** se a RFB rejeitar o valor declarado, na extinção já cobra com base no valor total dos tributos suspensos, se for o caso.
+  2. **Na extinção do regime:** se a RFB rejeitar o valor então declarado, exige os tributos suspensos acrescidos da eventual diferença apurada pela determinação do valor aduaneiro.
+- **Avaria (`RA`, art. 89 — redação do `Decreto 8.010/2013`):** no caso de **avaria**, o valor aduaneiro é <mark>reduzido proporcionalmente ao prejuízo</mark>, para efeito de cálculo do imposto, **a pedido do interessado**.
+- **Subfaturamento × pena de perdimento (p. 79–80; `RA`, art. 689, § 3º-A e art. 703):**
+  - **Antes:** a RFB aplicava pena de perdimento (`RA`, art. 689, VI — documento falsificado/adulterado) alegando falsidade ideológica pelo preço falso.
+  - **Jurisprudência do STJ (`REsp 1.218.798/PR`, 1ª Turma, 2015) e `Decreto 10.550/2020` (`RA`, art. 689, § 3º-A):** <mark>a falsidade ideológica referente exclusivamente ao preço (subfaturamento na importação) NÃO autoriza a pena de perdimento</mark>, ensejando apenas a imposição de **multa**.
+  - **Consequências atuais do subfaturamento:**
+    1. **Arbitramento** do valor aduaneiro (`RA`, art. 86, I — fraude, sonegação ou conluio), se impossível apurar o preço efetivamente praticado;
+    2. **Multa de 100% sobre a diferença** entre o preço declarado e o arbitrado ou efetivamente praticado (`RA`, art. 703, caput — aplicável inclusive na ausência de apresentação da fatura comercial, `§ 1º`), **sem prejuízo** dos tributos, da multa de ofício (`RA`, art. 725) e dos acréscimos legais;
+    3. **Sem retenção da mercadoria:** como não há pena de perdimento, a mercadoria **não fica retida** no Procedimento de Fiscalização de Combate às Fraudes Aduaneiras (`IN RFB 1.986/2020`, art. 6º — só pelo PDF).
+
+> [!tip] Lupa — Subfaturamento na importação: por que NÃO dá perdimento (mas dá multa pesada!)
+> - **Ideia em uma frase:** mentir **só no preço** (subfaturamento) gera **arbitramento + multa de 100% sobre a diferença**, mas **nunca perdimento nem retenção** da mercadoria.
+> - **Passo a passo na questão:**
+>   1. **Falsidade material** (documento forjado/adulterado) ou **falsidade ideológica sobre outro elemento** (ex.: quantidade, natureza da mercadoria, interposição fraudulenta) → incide o `RA`, art. 689, VI → **PERDIMENTO**.
+>   2. **Falsidade ideológica exclusivamente quanto ao preço (subfaturamento)** → exceção expressa do `RA`, art. 689, § 3º-A (`Decreto 10.550/2020`) → **SEM perdimento** e **SEM retenção** (`IN RFB 1.986/2020`, art. 6º) → aplica-se **arbitramento** (`RA`, art. 86, I) + **multa de 100%** sobre a diferença (`RA`, art. 703) + tributos + multa de ofício + juros.
+> - **Erro clássico:** marcar que o subfaturamento na fatura comercial acarreta pena de perdimento com base no art. 689, VI do RA (era a tese antiga da RFB, superada pelo STJ e pela redação de 2020 do `§ 3º-A`).
+
+> [!quote]- Texto literal — RA (Decreto 6.759/2009), arts. 89, 689 (caput, VI e § 3º-A) e 703 (Planalto)
+> **Art. 89 (avaria):**
+> Art. 89. No caso de avaria, o valor aduaneiro da mercadoria será reduzido proporcionalmente ao prejuízo, para efeito de cálculo do imposto, a pedido do interessado (Decreto-Lei nº 37, de 1966, art. 25, caput, com a redação dada pela Lei nº 12.350, de 2010, art. 40). (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> **Art. 689 (perdimento e exceção do subfaturamento):**
+> Art. 689. Aplica-se a pena de perdimento da mercadoria nas seguintes hipóteses, por configurarem dano ao Erário (Decreto-Lei nº 37, de 1966, art. 105; e Decreto-Lei nº
+> (...)
+> VI - estrangeira ou nacional, na importação ou na exportação, se qualquer documento necessário ao seu embarque ou desembaraço tiver sido falsificado ou adulterado;
+> (...)
+> § 3º-A. O disposto no inciso VI do caput inclui os casos de falsidade material ou ideológica, exceto o caso de falsidade ideológica referente exclusivamente ao preço, que implique subfaturamento na importação, sem prejuízo da aplicação da pena de multa nesta hipótese. (Redação dada pelo Decreto nº 10.550, de 2020)
+>
+> **Art. 703 (multa de 100% sobre a diferença de preço):**
+> Art. 703. Nas hipóteses em que o preço declarado for diferente do arbitrado na forma do art. 86 ou do efetivamente praticado, aplica-se a multa de cem por cento sobre a diferença, sem prejuízo da exigência dos tributos, da multa de ofício referida no art. 725 e dos acréscimos legais cabíveis (Medida Provisória no 2.158-35, de 2001, art. 88, parágrafo único). (Redação dada pelo Decreto nº 7.213, de 2010).
+> § 1o A multa de cem por cento referida no caput aplica-se inclusive na hipótese de ausência de apresentação da fatura comercial, sem prejuízo da aplicação de outras penalidades cabíveis (Lei no 10.833, de 2003, art. 70, inciso II, alínea b, item 2, e § 6o). (Redação dada pelo Decreto nº 7.213, de 2010).
+
+> [!abstract] Pontes
+> - [[P2 - Legislação Aduaneira#Perdimento da mercadoria: as 22 hipóteses de dano ao Erário (RA, art. 689)]]: rol do art. 689 (inc. VI) e limite imposto pelo § 3º-A ao subfaturamento.
+> - [[P2 - Legislação Aduaneira#Perdimento da mercadoria: outras hipóteses e conversão em multa (RA, arts. 689, §§ 1º a 3º, e 690 a 699)]]: detalhamento dos parágrafos do art. 689.
+> - [[P2 - Legislação Aduaneira#Multas proporcionais ao imposto na importação (RA, art. 702)]]: diálogo com a multa de 100% sobre a diferença de preço do art. 703.
 
 ## Barreiras técnicas ao comércio
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
