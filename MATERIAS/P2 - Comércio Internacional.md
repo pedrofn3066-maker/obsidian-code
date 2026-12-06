@@ -1877,4 +1877,159 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 
 ## Logística internacional
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-- Ficha RFB/FGV (`nao-lido`): [[12 - Logística Internacional, Supply Chain e Multimodalidade]]
+- Ficha RFB/FGV (`fichado` em 06/12/2026, lotes A–C): [[12 - Logística Internacional, Supply Chain e Multimodalidade]]
+
+> [!info] Fonte e data do texto
+> **Lastro:** Profs. Celso Natale, Ricardo Campanario, Ricardo Vale e Felipe Luccas, *Comércio Internacional para Receita Federal (Auditor Fiscal)*, aula 14 (Estratégia, PDF de 141 págs: `inbox/RFB/Comercio-Internacional/14. Logística Internacional. Integra.pdf`). **Lotes A–C (06/12/2026):** logística integrada, SCM, tipos de carga, 5 modais, custos logísticos, multimodalidade (`Lei 9.611/1998` pelo Planalto), operadores logísticos e 81 questões comentadas (seções 14.8–14.10 + Q44 FGV 2023).
+> **Texto literal conferido:** `Lei 9.611/1998` (`.vault-meta/leis/Lei 9.611-1998.html`, Planalto). **Pendente:** `Lei 12.305/2010` (art. 3º, XII — só pelo PDF).
+
+> [!example]- Cobrado em prova
+> - **FGV 2023, RFB (Q44):** **transporte multimodal** = ≥ 2 meios distintos de transporte, podendo atribuir ao **OTM** responsabilidade por **unitização/desunitização E consolidação/desconsolidação** da carga (certa, C — `Lei 9.611/1998`, arts. 2º e 3º; distratores: excluir um dos dois pares, admitir "qualquer modalidade" ou limitar a responsabilidade do OTM à entrega a cada transportador) → [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q44]], lupa em [[#Multimodalidade × intermodalidade e o Operador de Transporte Multimodal — OTM (Lei 9.611/1998, arts. 2º, 3º, 5º a 8º, 11, 12, 16 e 17)]].
+> - **FGV em Logística e SCM (15 questões no PDF 14 — 2 na teoria + 13 na seção 14.8):**
+>   - **Atividades primárias × apoio (Ballou):** FUNSAÚDE-CE 2021 (transporte e manutenção de estoques são primárias; processamento de pedidos NÃO é apoio; armazenagem e informações não apoiam a mesma primária: A, p. 8–9); SUDENE 2013 (3 primárias = processamento de pedidos, transporte e manutenção de estoques: E, p. 92); ALE-RO 2018 (visão ampliada com padrões de serviço e fluxo de informações, excluindo armazenagem/compras/embalagem: C, p. 86–87) → [[#Logística integrada: conceito, atividades primárias × de apoio (Ballou) e três dimensões logísticas (Martins e Alt)]].
+>   - **Conceito, ciclos e estratégia:** ALE-RO 2018 (logística planeja/implementa/controla fluxo e estocagem; desenvolvimento/transformação ficam fora; logística integrada une 3 fluxos — suprimentos, informações e capital: B, p. 85–86); CODEBA 2015 (**3 ciclos de Moura**: aprovisionamento, apoio à produção e distribuição física: D, p. 93–94); PRODEPA 2014 (análise logística tem caráter **estratégico**, não mero suporte tático: C, p. 94–95); DPE-RJ 2018 (ambiente **estável e previsível** → baixos estoques e redução de custos de produção: A, p. 64); ALE-RO 2018 (**TGE** de 12 → 24 com vendas constantes = reduzir estoque médio à **metade**: B, p. 88); COMPESA 2014 (SCM satisfaz cliente no **curto**, médio e longo prazos, reduz custos financeiros/capital de giro e **minimiza** desperdício: C, p. 96–97); Paulínia 2016 e SUDENE 2013 (benefícios da gestão de materiais e coordenação com fornecedores/clientes); INEA 2013 (gestão de contratos: garantia, qualidade, informação e redução de custos: D, p. 97–98) → [[#Logística integrada: conceito, atividades primárias × de apoio (Ballou) e três dimensões logísticas (Martins e Alt)]], [[#Supply Chain Management (SCM): visão integrada, objetivos e cadeias direta, reversa e de ciclo fechado]].
+>   - **Logística reversa, modais e operadores:** IBGE 2017 (logística reversa prevê retorno dos produtos à cadeia produtiva, não torna necessariamente mais caro nem se limita a reuso: A, p. 89–90); FUNSAÚDE-CE 2021 (grande volume + sem urgência + baixo custo = **aquaviário**: A, p. 35) e FGV (vantagem do **rodoviário** = agilidade na entrega: C, p. 31–32); IBGE 2017 (**operadores logísticos** oferecem serviços **sob medida** com análise e planejamento: C, p. 60) → [[#Sistema de transporte internacional: frota própria × terceirizada e os 5 modais básicos (rodoviário, ferroviário, aquaviário, aéreo e dutoviário)]], [[#Operadores logísticos internacionais, manufatura ágil e empresas estendidas]].
+> - **Outras bancas (68 questões na 14.8–14.10 + teoria):** CESGRANRIO 2018 Petrobras e FEPESE 2017 UFS (intermodal = integração física/documentos por modal × multimodal = **contrato único**, p. 38–39 e 49); CESPE FUB 2013 (**cabotagem** = portos nacionais × longo curso = internacional, p. 43); CESPE EBSERH 2018 (infraestrutura da malha **é relevante** porque determina custos, p. 46); QUADRIX 2018 (ferroviário = baixa flexibilidade; hidroviário = baixo custo de implantação; dutoviário = baixa flexibilidade, competitivo para fluidos); AOCP IBGE 2019 (4 áreas-problema de Ballou; *trade-off* logístico; *sourcing*; SCM); NEC UFMA 2019 (*cross-docking* = sem estocagem); VUNESP 2014/2018 (4 estágios da cadeia; efeito chicote; Lei 12.305/2010, art. 3º, XII) → [[#Multimodalidade × intermodalidade e o Operador de Transporte Multimodal — OTM (Lei 9.611/1998, arts. 2º, 3º, 5º a 8º, 11, 12, 16 e 17)]].
+>
+> ⚠️ **Falhas e lapsos do PDF 14 (corrigidos aqui):**
+> - **VUNESP 2018 TJ-SP (`219765094`, p. 22–23):** gabarito oficial é **A (logística reversa)**, mas o comentário trocou as letras (chamou A de "incorreta" e C de "correta — logística reversa").
+> - **FUNDEP 2018 Pref. Lagoa Santa (`354158413`, p. 62):** cabeçalho marca `Gabarito: D)`, porém o próprio comentário aponta **C (característica do veículo)** como a exceção correta e D como incorreta.
+> - **Sigla tributária (p. 46):** o PDF escreveu "Imposto de Importação (IPI)"; o correto é **II** (Imposto de Importação) e **IPI** (Imposto sobre Produtos Industrializados).
+
+### Logística integrada: conceito, atividades primárias × de apoio (Ballou) e três dimensões logísticas (Martins e Alt)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito e cadeia de valor (PDF 14, p. 3–4 e 15):** visão sistêmica de toda a cadeia (suprimento físico + distribuição física + fluxo de informações) para otimizar custos, prazos, qualidade e **nível de serviço** ao cliente. Para **Martin Christopher**, gestão estratégica de aquisição, movimentação e armazenagem (e fluxos de informação) para maximizar rentabilidade via execução de pedidos; para **Chiavenato**, fluxo ininterrupto na *value chain* (eliminar tudo o que não agrega valor); para **Ballou**, agrupar e administrar coletivamente as atividades ligadas ao fluxo de produtos/serviços.
+- **Classificação de Ronald Ballou — Atividades Primárias (3) × de Apoio (6) (p. 5–11):**
+
+| Atividade Primária (3) | Atividades de Apoio associadas (6) | Definição das atividades de apoio |
+| --- | --- | --- |
+| <mark>Processamento de Pedidos</mark> (gestão de compras) | **Obtenção** e **Armazenagem** | Obtenção = seleção das fontes e aquisição de suprimentos; Armazenagem = administração do espaço para manutenção de estoques |
+| <mark>Manutenção de Estoques</mark> (gestão de estoques) | **Manutenção de Informações** e **Programação do Produto** | Manutenção de Informações = base de dados que suporta o fluxo; Programação do Produto = volumes a produzir para atender à demanda |
+| <mark>Transporte</mark> (distribuição/CDs) | **Manuseio de Materiais** e **Embalagem de Proteção** | Manuseio = movimentação interna (associada à armazenagem); Embalagem = proteção dos bens ao longo do deslocamento |
+
+- **Sistema de logística integrada e 3 Dimensões Logísticas — Martins e Alt (p. 11–14):** o ciclo envolve 8 elementos (cliente → área comercial → fábrica → administração → mercado → fornecedor → transportadora → cliente novamente retroalimentando). As **3 dimensões logísticas** são:
+  1. **Dimensão de fluxo:** suprimentos, transformação, distribuição e serviço ao cliente (o percurso do produto/serviço).
+  2. **Dimensão de atividade:** processos operacional, administrativo, de gerenciamento e de engenharia.
+  3. **Dimensão de domínios:** gestão de fluxos, tomada de decisão, gestão de recursos e modelo organizacional.
+- **Conceitos recorrentes em questões FGV e multibancas (p. 62–97):**
+  - **3 ciclos do sistema logístico (Moura — FGV CODEBA 2015, p. 93–94):** (1) **ciclo de aprovisionamento** (abastecimento); (2) **ciclo de apoio à produção**; (3) **ciclo de distribuição física**.
+  - **4 áreas-problema do planejamento logístico (Ballou — AOCP IBGE 2019, p. 62–63):** níveis de serviço ao cliente, localização das instalações, decisões sobre estoques e decisões sobre transportes.
+  - **3 fluxos da logística integrada (FGV ALE-RO 2018, p. 86):** integração de **suprimentos, informações e capital** (desenvolvimento e transformação de produtos não integram a logística).
+  - **Taxa de Giro do Estoque (TGE — FGV ALE-RO 2018, p. 88):** `TGE = Consumido no período ÷ Estoque médio` (com vendas constantes, dobrar a TGE exige **reduzir à metade** o estoque médio).
+  - ***Trade-off* logístico (AOCP 2019, p. 63–64):** princípio das compensações (aceitar perda localizada num componente para otimizar o sistema como um todo). ***Cross-docking* (p. 71):** operação de depósito sem estocagem (recebe e redistribui imediatamente). **Efeito chicote (p. 138):** falta de integração na cadeia provoca amplificação das oscilações de estoque entre elos.
+
+> [!tip]- Lupa: pegadinhas da FGV nas atividades de Ballou (FUNSAÚDE-CE 2021)
+> **A ideia em uma frase:** só há **3 atividades primárias** (T-M-P: **Transporte**, **Manutenção de Estoques**, **Processamento de Pedidos**); todo o resto (**armazenagem**, obtenção, informação, programação, manuseio, embalagem) é **de apoio**.
+> **O passo a passo:** (1) Na hora da prova, separe **Manutenção de Estoques** (primária) de **Armazenagem** (apoio — administração do espaço físico); (2) Separe **Processamento de Pedidos** (primária) de **Obtenção** (apoio); (3) Memorize os 3 pares do quadro de Ballou — na FGV/FUNSAÚDE 2021, a banca tentou jogar *Processamento de Pedidos* para apoio e juntar *Armazenagem* + *Manutenção de Informações* na mesma atividade primária (errado: Armazenagem apoia Processamento de Pedido e Manutenção de Informações apoia Manutenção de Estoque).
+> **O erro clássico:** achar que **Armazenagem** é atividade primária (primária é **Manutenção de Estoques**; armazenagem é de apoio).
+
+### Supply Chain Management (SCM): visão integrada, objetivos e cadeias direta, reversa e de ciclo fechado
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito de SCM (p. 14–17):** integração dos processos de negócio desde os **fornecedores originais até o usuário final** (rede de organizações dispersas geograficamente, substituindo a verticalização e a visão linear/conflitante onde cada elo só olha o parceiro imediato). Corresponde à **4ª fase** da evolução da logística segundo **Novaes (2015)**: integração plena, estratégica e flexível com ênfase absoluta na satisfação do consumidor final.
+- **Objetivos do SCM (p. 16–18):**
+  - **5 objetivos específicos:** (1) formação de **parcerias**; (2) **compartilhamento de riscos**; (3) **distribuição dos resultados** (ganhos da racionalização); (4) **tráfego irrestrito de informações**; (5) **eliminação de diferenças** (evitar que um elo acumule perdas).
+  - **Objetivos gerais:** reduzir custos de fornecimento e tempo total, aumentar eficiência/produção, elevar margens e retorno sobre investimento (ROI) atendendo ao cliente final.
+- **Três modelos de cadeia de suprimentos (p. 4 e 19–23):**
+  - **Cadeia direta (*a jusante*):** fluxo do fornecedor/produtor até o cliente final.
+  - **Cadeia reversa / logística reversa (*a montante*):** fluxo contrário, do cliente de volta ao produtor/ponto adequado (reciclagem, descarte ambientalmente adequado, remanufatura, devoluções, *recalls*, consignação). Segundo **Leite (2009)**, divide-se em duas categorias: <mark>pós-venda</mark> e <mark>pós-consumo</mark> (motivações: consciência ecológica + diferenciação estratégica/redução de custos — **não** o aumento do tempo de vida útil do produto).
+  - **Cadeia de ciclo fechado (*closed-loop supply chain* / economia circular):** integra continuamente logística direta e reversa num *loop* sem início nem fim (produto consumido retorna como resíduo/componente e volta ao processo produtivo).
+
+> [!quote]- Texto literal: Lei 12.305/2010 (PNRS), art. 3º, XII (PDF 14, p. 20 — só pelo PDF)
+> **Art. 3º** Para os efeitos desta Lei, entende-se por: (...) **XII - logística reversa:** instrumento de desenvolvimento econômico e social caracterizado por um conjunto de ações, procedimentos e meios destinados a viabilizar a coleta e a restituição dos resíduos sólidos ao setor empresarial, para reaproveitamento, em seu ciclo ou em outros ciclos produtivos, ou outra destinação final ambientalmente adequada;
+
+> [!info]- Ponte
+> - [[#Logística integrada: conceito, atividades primárias × de apoio (Ballou) e três dimensões logísticas (Martins e Alt)]]: a espinha dorsal das atividades que o SCM integra entre empresas distintas.
+
+### Tipos de carga no transporte nacional e internacional (e ponte com Incoterms)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Classificação genérica de cargas (p. 27):** (1) **carga geral** (deve ser consolidada para materiais com peso individual de até **4 toneladas**); (2) **carga a granel líquida e sólida** (sem embalagem, em grandes quantidades); (3) **carga semi-especial** (dimensões/peso exigem licença especial, mas com tráfego permitido em qualquer estrada); (4) **carga especial** (exige estudo de rota: largura e capacidade de avenidas, pontes e viadutos); (5) **carga perigosa** (~3 mil itens codificados em <mark>9 classes</mark>).
+- **Classificação específica do comércio internacional (p. 27–29):**
+  - **Frigoríficas:** subdividem-se em **perecíveis** (frutas/legumes — refrigeração que reduz temperatura **sem formar gelo**) e **congeladas** (carnes e industrializados — já resfriados antes, equipamento mantém o congelamento).
+  - **A granel (sem embalagem):** subdividem-se em **sólidas** (grãos) e **líquidas** (leite, sucos, água potável — exige controle de temperatura, mas não é carga perigosa). ⚠️ **Pegadinha (p. 28–29):** nessa classificação de cargas a granel, divide-se em **sólidas e líquidas** — **não** em "gasosas".
+  - **Vivas:** animais sob fiscalização rigorosa (segurança, sem sofrimento, baixas perdas).
+  - **Indivisíveis, excepcionais e de grande porte:** máquinas, vagões — dividem-se em **especiais** (estudo de rota) e **semi-especiais** (licença com trânsito livre).
+  - **Secas:** industrializados não perecíveis (sem cuidados térmicos especiais; qualquer clima/temperatura).
+  - **Perigosas:** oferecem risco à saúde, ambiente ou segurança (explosivos, gases inflamáveis/tóxicos etc.).
+- **Conexão com Incoterms 2020 (p. 23–26):** regulam apenas a alocação de riscos, custos e obrigações entre **comprador e vendedor** (podem ser usados também no mercado interno; não alteram contratos de transporte, seguro ou carta de crédito). Na prática brasileira (Siscomex): **DDP** não pode ser usado na importação brasileira (vendedor estrangeiro não pode desembaraçar entrada no Brasil → usar DAP/DPU); no **EXW** de exportação brasileira, subentende-se que o vendedor providencia o desembaraço de saída. Os 11 Incoterms detalhados ficam em [[#Termos comerciais internacionais (Incoterms)]].
+
+> [!info]- Ponte
+> - [[#Termos comerciais internacionais (Incoterms)]]: estudo completo dos 11 Incoterms 2020 (Ficha 06).
+
+### Sistema de transporte internacional: frota própria × terceirizada e os 5 modais básicos (rodoviário, ferroviário, aquaviário, aéreo e dutoviário)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Frota própria × terceirizada e os 3 pilares críticos (PDF 14, p. 29–30):** no transporte internacional, o uso de **frota própria** é quase sempre inviável (complexidade, custos de aquisição/manutenção, roteirização). O gestor de transportes busca equilibrar **3 pilares competitivos**: (1) **custos** (frete + adicionais), (2) **prazos** (críticos para perecíveis/fármacos/periódicos) e (3) **qualidade** (embalagem protegendo contra avarias em carga/descarga, transbordos e balanço marítimo). A função transporte pode representar até **dois terços** dos custos operacionais logísticos (p. 41).
+- **Os 5 modais básicos de transporte (p. 31–43):**
+
+| Modal | Flexibilidade | Custos | Velocidade / Prazo | Carga típica e observações |
+| --- | --- | --- | --- | --- |
+| **Rodoviário** | <mark>Mais flexível</mark> (*door-to-door* / porta a porta) | Operacional/frete **elevado** (pouca carga por veículo, pedágio, combustível, roubo) | **Ágil** em trajetos curtos (FGV) | Volumes menores, entregas fracionadas e prazos curtos; dependente da malha viária |
+| **Ferroviário** | <mark>Baixa</mark> (preso a trilhos e estações) | Implantação **alta**, operacional **reduzido** (muitos vagões por composição) | Velocidade homogênea e **mais baixa** | Grandes volumes e grande peso com prazos dilatados |
+| **Aquaviário** (marítimo, fluvial e lacustre) | Limitada a portos/vias naturais perenes; dependente de **clima** | Implantação **baixa** (via natural) e **menor custo unitário** (FGV FUNSAÚDE 2021) | **Muito lento** (tempo secundário) | Grandes volumes e longas distâncias (mais usado no comércio internacional). **Marítimo:** <mark>cabotagem</mark> (portos nacionais) × <mark>longo curso</mark> (internacional: importação/exportação) |
+| **Aéreo** | Dependente de aeroportos; vence **difícil acesso terrestre** | <mark>Mais caro</mark> | <mark>Maior agilidade</mark> | Pequeno volume/peso, **alto valor** (cargas nobres) e **urgência**; seguro contra perdas/danos |
+| **Dutoviário** | **Baixíssima** (dutos fixos) | Investimento inicial e custo de capital **altos**; operação simples e **baixo custo operacional** | Contínuo | Apenas **materiais específicos / fluidos** (petróleo, derivados, gás) |
+
+### Custos logísticos: aquisição, estoque (armazenagem e pedido), embalagem, transporte, tributação, tecnologia e pessoas
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Os 7 subgrupos do custo logístico total (p. 43–47):**
+  1. **Aquisição:** compra de matérias-primas e insumos.
+  2. **Estoque** — divide-se tradicionalmente em dois componentes:
+     - **Custos de armazenagem (*carrying costs* / carregamento):** proporcionais à quantidade e ao tempo em estoque; têm **parte fixa** (estrutura de galpões/equipamentos, independe do volume) e **parte variável** (depende do volume armazenado). Agrupam-se em 4 grupos: **capital** (juros e depreciação), **pessoal**, **edificação** (aluguel, impostos, luz, conservação) e **manutenção** (deterioração, obsolescência, equipamento).
+     - **Custos de pedido:** ligados à transação de compra (**mão de obra**, **material** de confecção e **custos indiretos**). Quanto **maior** o pedido, mais o custo unitário é **diluído**.
+  3. **Embalagem:** proteger o produto conforme o modal ao menor custo possível (equilíbrio proteção × custo; engenharia de embalagem atua junto à de produto — às vezes compensa alterar o produto a fazer embalagem cara).
+  4. **Transporte:** combustível, pedágio, manutenção, terceiros e, no internacional, **fretes e seguros** (variam por distância, carga, veículo e rota). **Distribuição física (Marco Aurélio Dias, p. 46):** uso de canais existentes e facilidades operacionais para maximizar a lucratividade equilibrando atendimento ao cliente e custo incorrido.
+  5. **Tributação:** impacto direto de tributos como **II**, **IPI** e **ICMS** (⚠️ lapso tipográfico no PDF, p. 46: escreveu "Imposto de Importação (IPI)").
+  6. **Investimento em novas tecnologias:** pesquisa e emprego de tecnologia na gestão logística (menos visível, mas gera ganhos no médio/longo prazo).
+  7. **Pessoas:** salários, encargos, férias, afastamentos e benefícios.
+- ⚠️ **Pegadinha de classificação (p. 47):** em questão inédita sobre os 7 subgrupos, o PDF excluiu **"custo financeiro"** da lista de custos logísticos principais (apesar de juros constarem como item de custo de capital dentro da armazenagem).
+
+> [!info]- Ponte
+> - [[#Logística integrada: conceito, atividades primárias × de apoio (Ballou) e três dimensões logísticas (Martins e Alt)]]: a integração das atividades que gera e otimiza o custo logístico total.
+
+### Multimodalidade × intermodalidade e o Operador de Transporte Multimodal — OTM (Lei 9.611/1998, arts. 2º, 3º, 5º a 8º, 11, 12, 16 e 17)
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+- **Seleção da modalidade (p. 48):** depende da diferença de preço origem × destino e do custo de transporte (características da **carga** + características do **modal**, incluindo infraestrutura, tempo, manuseio e roteirização — infraestrutura **não** é irrelevante, pois determina o custo, CESPE EBSERH 2018).
+- **Intermodalidade × Multimodalidade (p. 38–39 e 48–50):** ambas conjugam **2 ou mais modais** da origem ao destino, mas diferem em contrato e responsabilidade:
+
+| Critério | Transporte Intermodal | Transporte Multimodal (`Lei 9.611/1998`) |
+| --- | --- | --- |
+| **Integração** | Apenas **física e operacional** | Física, operacional, **documental e de responsabilidade** |
+| **Contrato / documento** | Documento individual emitido para **cada modal** | <mark>Um único contrato</mark> — **CTMC** (Conhecimento de Transporte Multimodal de Cargas, arts. 7º e 8º; negociável ou não negociável, a critério do expedidor) |
+| **Responsabilidade** | **Dividida** entre cada transportador | <mark>Responsabilidade única</mark> do **OTM** (da origem ao destino, por meios próprios ou de terceiros) |
+
+- **Regras legais do Transporte Multimodal e do OTM (`Lei 9.611/1998`, Planalto):**
+  - **Nacional × Internacional (art. 2º, p. u.):** **nacional** = embarque e destino no território nacional; **internacional** = embarque **ou** destino fora do território nacional.
+  - **Serviços compreendidos (art. 3º):** além do transporte em si, compreende coleta, <mark>unitização e desunitização</mark>, movimentação, armazenagem, entrega ao destinatário e serviços correlatos contratados, inclusive <mark>consolidação e desconsolidação documental de cargas</mark>.
+  - **Quem é o OTM e habilitação (arts. 5º e 6º):** **pessoa jurídica** contratada como principal (pode ser **transportadora ou não transportadora**), dependente de **prévia habilitação e registro** (ANTT — Decretos 3.411/2000, 5.276/2004 e Res. ANTT 794/2004, p. 50).
+  - **Responsabilidade e direito de regresso (arts. 11 e 12):** com a emissão do CTMC, o OTM responde pela execução dos serviços (próprios ou de terceiros), por perda, dano/avaria (lavra-se **Termo de Avaria** com direito de vistoria) e atraso com prazo acordado; responde por empregados, prepostos e subcontratados como se fossem atos próprios, com **ação regressiva** contra terceiros.
+  - **5 excludentes de responsabilidade (art. 16):** (I) ato/fato do expedidor ou destinatário; (II) inadequação de embalagem imputável ao expedidor; (III) vício próprio ou oculto da carga; (IV) manuseio/embarque/estiva/descarga feitos diretamente pelo expedidor, destinatário, consignatário ou seus prepostos; (V) força maior ou caso fortuito — **mas** OTM e subcontratados respondem pela **agravação** das perdas/danos a que derem causa (p. u.).
+  - **Limites e solidariedade (art. 17):** perda/dano limitado ao **valor declarado no CTMC + frete + seguro** (atraso ou dano indireto limitado ao **equivalente ao frete**, § 2º). Se a perda/dano/atraso ocorrer em segmento claramente identificado, o operador desse segmento é **solidariamente responsável** com o OTM, cabendo regresso (§ 5º).
+
+> [!quote]- Texto literal: Lei 9.611/1998, arts. 2º, 3º e 5º (Planalto, `.vault-meta/leis/Lei 9.611-1998.html`)
+> Art. 2º Transporte Multimodal de Cargas é aquele que, regido por um único contrato, utiliza duas ou mais modalidades de transporte, desde a origem até o destino, e é executado sob a responsabilidade única de um Operador de Transporte Multimodal. Parágrafo único. O Transporte Multimodal de Cargas é: I - nacional, quando os pontos de embarque e de destino estiverem situados no território nacional; II - internacional, quando o ponto de embarque ou de destino estiver situado fora do território nacional.
+> Art. 3º O Transporte Multimodal de Cargas compreende, além do transporte em si, os serviços de coleta, unitização desunitização, movimentação, armazenagem e entrega de carga ao destinatário, bem como a realização dos serviços correlatos que forem contratados entre a origem e o destino, inclusive os de consolidação e desconsolidação documental de cargas.
+> Art. 5º O Operador de Transporte Multimodal é a pessoa jurídica contratada como principal para a realização do Transporte Multimodal de Cargas da origem até o destino, por meios próprios ou por intermédio de terceiros. Parágrafo único. O Operador de Transporte Multimodal poderá ser transportador ou não transportador
+
+> [!tip]- Lupa: Intermodal × Multimodal e as pegadinhas da Q44 (AFRFB 2023)
+> **A ideia em uma frase:** **Multimodal** = ≥ 2 modais + **1 contrato único (CTMC)** + **1 responsável único (OTM)**, que pode assumir **tanto unitização/desunitização quanto consolidação/desconsolidação**.
+> **O passo a passo:** (1) Se o enunciado diz "documento para cada modal" ou "simples integração física" → **Intermodal**; (2) Se diz "único contrato", "responsabilidade única" ou cita o **OTM** → **Multimodal**; (3) Na Q44 da AFRFB 2023, a FGV testou a letra seca do **art. 3º** da Lei 9.611/1998: incluiu **os dois pares** (unitização/desunitização **E** consolidação/desconsolidação) na correta (C) e excluiu um dos pares nas erradas (A e B).
+> **O erro clássico:** achar que o OTM precisa obrigatoriamente ser transportador (o art. 5º, p. u., admite **não transportador**), que o OTM só responde até entregar a carga ao próximo transportador (responde **ponta a ponta**, art. 11), ou excluir a consolidação documental do art. 3º.
+
+> [!info]- Ponte
+> - [[P2 - Legislação Aduaneira#Operador de transporte multimodal, unitização e perícia (RA, arts. 811 a 814; Lei 9.611/1998)]]: os aspectos aduaneiros do OTM e da unitização no Regulamento Aduaneiro.
+
+### Operadores logísticos internacionais, manufatura ágil e empresas estendidas
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Operador logístico (p. 50–52):** fornecedor especializado em gerenciar e executar todas ou parte das atividades da cadeia de abastecimento de clientes, agregando valor, com competência para prestar simultaneamente **no mínimo 3 atividades básicas**: <mark>controle de estoques, armazenagem e gestão de transportes</mark>. No âmbito internacional, realiza recebimento, expedição, distribuição, armazenamento e **rastreamento das rotas de entrega** (⚠️ **não** lhe compete elaborar/melhorar instrumentos internos de governança corporativa do contratante — inédita p. 52).
+  - **Tendência cobrada pela FGV (IBGE 2017, p. 60):** operadores logísticos modernos oferecem serviços <mark>sob medida</mark>, com capacidade de análise e planejamento logístico, em **contratos de longo prazo** (não serviços genéricos/padronizados nem de curto prazo).
+- **Manufatura ágil — 4 pilares (p. 50–51):** foco contínuo no consumidor (em vez da produção em massa olhando só para dentro), sustentada em: (1) entrega de valor ao cliente; (2) prontidão para a mudança; (3) valorização de conhecimentos e habilidades; (4) formação de parcerias/integração virtual.
+- **Empresas virtuais ou estendidas (p. 51–52):** redes globais de empresas distintas interligadas virtualmente com objetivo comum de atender ao consumidor final — deslocando a lógica do **processo para o consumidor** e da **tarefa para a geração de valor** (logística como vantagem competitiva, não mera atividade-meio geradora de custos).
+
+> [!info]- Ponte
+> - [[#Supply Chain Management (SCM): visão integrada, objetivos e cadeias direta, reversa e de ciclo fechado]]: as redes virtuais que materializam o SCM.

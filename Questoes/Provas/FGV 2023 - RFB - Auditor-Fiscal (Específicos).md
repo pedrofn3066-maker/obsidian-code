@@ -898,8 +898,8 @@
 > > **(C)** O OTM responde por <mark style="background:#fff88f">unitização e desunitização e também por consolidação e desconsolidação</mark> (art. 3º da Lei 9.611/98). **(A)** e **(B)** tiram uma das duas; **(D)** fala em qualquer modalidade; **(E)** limita a responsabilidade a cada transportador.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Comércio Internacional#Logística internacional]] — marcado (tracker `[prova:: N]`; nota em esqueleto)
-> > **Fonte:** resolução própria (Lei 9.611/98, arts. 2º e 3º); nota em esqueleto
+> > [[P2 - Comércio Internacional#Multimodalidade × intermodalidade e o Operador de Transporte Multimodal — OTM (Lei 9.611/1998, arts. 2º, 3º, 5º a 8º, 11, 12, 16 e 17)]] — marcado (`[prova:: 1]`)
+> > **Fonte:** [[P2 - Comércio Internacional#Logística internacional]] (`Lei 9.611/1998`, arts. 2º e 3º — texto literal do Planalto)
 
 ### Q45
 
