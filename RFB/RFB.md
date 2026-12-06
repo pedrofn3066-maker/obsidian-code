@@ -5,14 +5,14 @@ cargo: Auditor-Fiscal da Receita Federal do Brasil (AFRFB)
 banca: FGV
 status: pré-edital
 foco-desde: 2026-12-05
-atualizado: 2026-12-05
+atualizado: 2026-12-06
 ---
 
 # RFB — Painel
 
 Painel de entrada para o concurso de **Auditor-Fiscal da Receita Federal (banca FGV)**. O foco anterior, SEFAZ-RS (FCC), está guardado na tag `arquivo-sefaz-rs` do git. A base de trabalho é a prova da FGV de 2023, até o edital de 2026 sair.
 
-Siga o [[Plano de ação RFB]] na ordem.
+Siga o [[Plano de ação RFB]] na ordem. Decisões estruturais em [[Registro de Decisões]].
 
 > [!todo] Próximas ações do plano
 > ```tasks
@@ -42,30 +42,31 @@ Questões da prova de 2023 por disciplina e a nota do cofre que cobre cada uma. 
 
 | Disciplina | Questões | Nota principal | Situação |
 | --- | ---: | --- | --- |
-| Língua Portuguesa | 10 | [[P1 - Língua Portuguesa]] | existe |
-| Língua Inglesa | 8 | [[P1 - Língua Inglesa]] | **esqueleto** |
+| Língua Portuguesa | 10 | [[P1 - Língua Portuguesa]] (+ `RFB/Língua Portuguesa/`) | existe (677 linhas, base FCC); 10 fichas temáticas RFB/FGV criadas (`nao-lido`, destacando 7 prioridades: interpretação, semântica/reescrita, coesão/conectivos, morfologia/vozes/pronomes, pontuação, regência/variação e classes nominais) |
+| Língua Inglesa | 8 | [[P1 - Língua Inglesa]] (+ `RFB/Língua Inglesa/`) | **esqueleto**; 7 fichas (0 fichadas, prioridade alta) |
 | Raciocínio Lógico-Matemático | 8 | [[P1 - Raciocínio Lógico]] | existe |
 | Estatística | 6 | [[P1 - Estatística]] (+ [[P2 - Estatística Aplicada]]) | existe |
-| Economia e Finanças Públicas | 6 | [[P1 - Micro e Finanças Públicas]] (+ [[P1 - Macro Economia]], [[P2 - Finanças Públicas]]) | existe |
-| Administração Geral | 8 | [[P1 - Administração Geral]] | existe, curta |
-| Administração Pública | 8 | [[P1 - Administração e Governança Pública]] | existe, curta |
-| Auditoria | 8 | [[P1 - Auditoria]] | existe |
-| Contabilidade Geral e Pública | 8 | [[P1 - Contabilidade Geral]] (+ [[P2 - CASP]], [[P2 - Contabilidade Avançada e de Custos]]) | existe |
+| Economia e Finanças Públicas | 6 | [[P1 - Micro e Finanças Públicas]] (+ [[P1 - Macro Economia]], [[P2 - Finanças Públicas]] e `RFB/Economia e Finanças Públicas/`) | existe; 10 fichas temáticas RFB/FGV criadas (`nao-lido`, destacando 6 prioridades de lacunas e foco RFB 2026) |
+| Administração Geral | 8 | [[P1 - Administração Geral]] (+ `RFB/Administração Geral/`) | existe, curta (Blocos C a E vazios); 10 fichas temáticas RFB/FGV criadas (`nao-lido`, destacando 8 prioridades de lacuna real; sem aula dedicada para PMBOK, Gestão do Conhecimento e Processo Decisório) |
+| Administração Pública | 8 | [[P1 - Administração e Governança Pública]] (+ `RFB/Administração Pública/`) | existe, curta (Blocos B e C vazios); 7 fichas temáticas RFB/FGV criadas (`nao-lido`, destacando 5 prioridades); lacuna de pacote confirmada em Políticas Públicas/Kingdon e Estado-rede |
+| Auditoria | 8 | [[P1 - Auditoria]] (+ `RFB/Auditoria/`) | existe; 12 fichas temáticas RFB/FGV criadas (`nao-lido`, destacando 5 prioridades de lacuna real na P1) |
+| Contabilidade Geral e Pública | 8 | [[P1 - Contabilidade Geral]] (+ [[P2 - CASP]], [[P2 - Contabilidade Avançada e de Custos]], `RFB/Contabilidade Geral/` e `RFB/Contabilidade Pública/`) | existe; 12 fichas em `RFB/Contabilidade Geral/` e 10 fichas em `RFB/Contabilidade Pública/` (`nao-lido`, destacando lacunas do MOC, NBC TSP 30–33, DVP/DMPL/Notas e PCO/LRF) |
 | Fluência de Dados | 10 | [[P2 - Tecnologia da Informação]] (+ notas de Fluência de Dados) | existe |
 
 ### Módulo II, tarde (60 questões + 2 discursivas)
 
 | Disciplina | Questões | Nota principal | Situação |
 | --- | ---: | --- | --- |
-| Direito Administrativo | 8 | [[P1 - Direito Administrativo]] | existe |
-| Direito Constitucional | 8 | [[P1 - Direito Constitucional]] | existe; ordem econômica, ordem social e defesa do Estado com pouco texto |
-| Direito Previdenciário | 8 | [[P2 - Direito Previdenciário]] | **esqueleto** |
-| Direito Tributário | 10 | [[P2 - Direito Tributário]] (+ [[P2 - Reforma Tributária]]) | existe; crimes contra a ordem tributária estão em [[P1 - Penal]] |
-| Legislação Tributária | 8 | [[P2 - Legislação Tributária Federal]] | **esqueleto** |
-| Comércio Internacional | 8 | [[P2 - Comércio Internacional]] | **esqueleto** |
-| Legislação Aduaneira | 10 | [[P2 - Legislação Aduaneira]] | **esqueleto** |
+| Direito Administrativo | 8 | [[P1 - Direito Administrativo]] (+ `RFB/Direito Administrativo/`) | existe; 12 fichas temáticas RFB/FGV criadas (`nao-lido`, destacando 5 prioridades: LIA pós-14.230, Ato/Poderes, Estatais/Terceiro Setor, Agentes/8.112 e Intervenção/Serviços; sem aula dedicada para PPP e LINDB) |
+| Direito Constitucional | 8 | [[P1 - Direito Constitucional]] (+ `RFB/Direito Constitucional/`) | existe; 12 fichas temáticas RFB/FGV criadas (`nao-lido`, destacando 6 prioridades que fecham lacunas absolutas em Executivo, Defesa do Estado, Ordem Econômica, Ordem Social/ADCT e reforçam Controle e Finanças/STN com EC 132) |
+| Direito Previdenciário | 8 | [[P2 - Direito Previdenciário]] (+ `RFB/Direito Previdenciário/`) | **em andamento**: 3/8 fichas fichadas (01, 05 e 07; nota com 22 `###`); faltam 04, 06, 02, 03 e 08 |
+| Direito Tributário | 10 | [[P2 - Direito Tributário]] (+ [[P2 - Reforma Tributária]], `RFB/Direito Tributário/` e `RFB/Reforma Tributária/`) | existe; crimes contra a ordem tributária em [[P1 - Penal]]; 12 fichas em `RFB/Direito Tributário/` (1 `fichado`: Decreto 70.235/72; 11 `nao-lido`) e 5 fichas em `RFB/Reforma Tributária/` (`nao-lido`, cobrindo lacunas de Regimes Aduaneiros Especiais/ZPE e Imposto Seletivo) |
+| Legislação Tributária | 8 | [[P2 - Legislação Tributária Federal]] (+ `RFB/Legislação Tributária Federal/`) | ✅ **escrita**: 10/10 fichas fichadas (188 `###`); restam pendências de fonte oficial |
+| Comércio Internacional | 8 | [[P2 - Comércio Internacional]] (+ `RFB/Comércio Internacional/`) | ✅ **escrita**: 12/12 fichas fichadas (95 `###`; cap. 5 ausente na origem) |
+| Legislação Aduaneira | 10 | [[P2 - Legislação Aduaneira]] (+ `RFB/Legislação Aduaneira/`) | ✅ **escrita**: 7/7 fichas fichadas (128 `###`); restam pendências de fonte oficial |
+| Discursivas (2 questões) | 2 | `RFB/Discursivas/` (+ `Questoes/Discursivas/` histórico) | 5 fichas temáticas RFB/FGV criadas (`nao-lido`, prioridade alta; inclui 7 rodadas atualizadas para 2026) |
 
-As 5 notas em esqueleto somam **42 de 140 questões (30%)**.
+Das 5 notas que nasceram em esqueleto (42 de 140 questões, 30%), em 06/12/2026 três estão escritas (Legislação Tributária Federal, Aduaneira e Comércio Internacional, 26 questões), o Previdenciário está em andamento e a Língua Inglesa continua em esqueleto. O que falta, na ordem, está em [[Plano de ação RFB#O que falta (situação em 06/12/2026)]].
 
 **Fora da RFB** (`prioridade: complementar`, nada apagado): [[P1 - Direito Civil]], [[P1 - Direito Empresarial]], [[P1 - Penal]] (exceto crimes tributários), [[P1 - Direito Financeiro]] e [[P2 - Matemática Financeira]] (juros compostos apareceram em RLM). Os valores antigos do RS ficaram no frontmatter como `pontos_rs`, `peso_rs` e `prioridade_rs`.
 
