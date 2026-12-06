@@ -918,8 +918,8 @@
 > > **(E)** A reclamação do particular passa pela <mark style="background:#fff88f">Seção Nacional do GMC</mark> e, se admitida, pelo grupo de especialistas. **(A)** e **(B)** levam o particular a tribunal arbitral; **(C)** nega que haja via para particulares; **(D)** exige unanimidade.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Comércio Internacional#Mercosul]] — marcado (tracker `[prova:: N]`; nota em esqueleto)
-> > **Fonte:** resolução própria (Protocolo de Olivos, arts. 39 a 44); nota em esqueleto
+> > [[P2 - Comércio Internacional#Mercosul: Tribunal Permanente de Revisão (TPR), opiniões consultivas e reclamações de particulares (Protocolo de Olivos)]] — marcado (`[prova:: 1]`)
+> > **Fonte:** [[P2 - Comércio Internacional#Mercosul]] (Protocolo de Olivos, arts. 39 a 44; PDF 4, p. 82 e 85–86 — só pelo PDF)
 
 ### Q46
 

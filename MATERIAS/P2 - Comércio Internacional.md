@@ -525,7 +525,280 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 
 ## Mercosul
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-- Ficha RFB/FGV (`nao-lido`): [[04 - Mercosul - Estrutura Institucional e Solução de Controvérsias (Protocolo de Olivos)]]
+- Ficha RFB/FGV (`fichado` em 06/12/2026, lotes A, B e C): [[04 - Mercosul - Estrutura Institucional e Solução de Controvérsias (Protocolo de Olivos)]]
+
+> [!info] Fonte e data do texto
+> **Lastro:** Profs. Celso Natale, Ricardo Campanario, Ricardo Vale e Felipe Luccas, *Comércio Internacional para Receita Federal (Auditor Fiscal)*, aula 4 (Estratégia, PDF de 94 págs: `inbox/RFB/Comercio-Internacional/4. Mercosul. Estrutura Institucional.pdf`). **Lotes A, B e C (06/12/2026):** formação (p. 3–8), estrutura institucional (p. 15–27), integração regional / TEC (p. 41–60), solução de controvérsias / Protocolo de Olivos (p. 79–84) e 63 questões comentadas (blocos 4.1.1, 4.3, 4.4.1 e 4.5.1 + Q45 FGV 2023).
+> **Fontes oficiais pendentes:** `Decreto 350/1991` (Tratado de Assunção), `Decreto 1.901/1996` (Protocolo de Ouro Preto), `Decreto 4.982/2004` (Protocolo de Olivos), `Decreto 6.105/2007` (Parlasul), `Decreto 12.058/2024` (Regime de Origem) e Decisões CMC citadas não estão em `.vault-meta/leis/`; todos os dispositivos abaixo constam **só pelo PDF** até conferência nos textos oficiais.
+
+> [!example]- Cobrado em prova
+> - **FGV 2023, RFB (Q45):** no Protocolo de Olivos, **reclamações de particulares** são analisadas pela **Seção Nacional do GMC** e encaminhadas ao **Grupo de Especialistas** designado pelo GMC (certa, E; distratores: acesso direto de particular ao TAH ou TPR, negar reclamações de particulares, ou exigir "unanimidade" nas decisões entre Estados — são por **maioria** com votos confidenciais) → [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q45]], lupa em [[#Mercosul: Tribunal Permanente de Revisão (TPR), opiniões consultivas e reclamações de particulares (Protocolo de Olivos)]] (p. 85–86).
+> - **FGV 2023, TRF-1 (Juiz):** o **FCES** tem função **consultiva** e expede **recomendação ao GMC**, que pode propor projeto de decisão ao **CMC** (certa, A; Protocolo de Ouro Preto, arts. 29 e 14, II) → [[#Mercosul: Parlamento do Mercosul (Parlasul), Foro Consultivo Econômico-Social (FCES) e Secretaria do Mercosul]] (p. 31–32).
+> - **FGV 2022, Senado:** eleições para o **Parlasul** seguem legislações nacionais buscando representação por **gênero, etnia e região** (certa, E; distratores: decisões mandatórias no Parlasul, Venezuela com 33 deputados apesar de suspensa, TSE marcando eleição em 2024) → [[#Mercosul: Parlamento do Mercosul (Parlasul), Foro Consultivo Econômico-Social (FCES) e Secretaria do Mercosul]] (p. 32–33).
+> - **FGV 2023, Pref. SJC:** Mercosul não se limitou a ZLC (visa mercado comum com livre circulação de pessoas — I certa); **não** é modelo supranacional (II errada) e o acordo Mercosul–UE **não** extingue a TEC para terceiros (III errada) → [[#Mercosul: objetivos, instrumentos de ação e estágio atual de integração (Tratado de Assunção, arts. 1º e 5º)]] (p. 63–64).
+> - **Formação e membros (bloco 4.1.1 — 11 questões, p. 9–15):** CESPE 2025 IRBR (Bolívia é membro pleno desde 2024 e Venezuela está suspensa: "Venezuela plena e Bolívia em adesão" errada; Declaração de Iguaçu de 1985 deu base à reaproximação BR–AR: certa); CESPE SEDUC-AL (Chile é **associado** via ACE 35, não membro pleno: errada); Pref. N. S. Nazaré (adesão da Venezuela foi em **2012**, não 1999: errada); CESPE 2014 Câmara (suspensão do Paraguai foi pelo **Protocolo de Ushuaia**, não Olivos, e sem voto da Venezuela: errada) → [[#Mercosul: formação histórica, Tratado de Assunção (ACE 18), membros, denúncia e acordos externos]].
+> - **Estrutura institucional e incorporação (bloco 4.3 — 17 questões, p. 28–41):** CESPE 2025 EMBRAPA (Ouro Preto deu personalidade jurídica internacional, arts. 34–35: certa); CESPE 2025 IRBR (normas têm aplicação imediata: errada, art. 42 exige internalização); CESPE 2024 IRBR (Parlasul vela pela preservação democrática, art. 4º, 2: certa); CESPE 2024 Itaipu (consenso com presença de todos no art. 37: certa, E; distratores: "propostas obrigatórias" da CCM, "decisões do GMC", obrigação absoluta de incorporar ignorando Decisão CMC 23/2000, celebrar tratados só com blocos); ESAF 2015 PGFN (órgãos decisórios = CMC, GMC e **CCM**, não "Comissão Social Parlamentar": incorreta, B); MDIC 2009 (CMC = superior, GMC = executivo com MRE/Economia/BC, CCM = política comercial comum); TRF-1 2009 (Parlasul sucedeu a CPC com rol **mais extenso** de competências: errada) → [[#Mercosul: estrutura institucional, personalidade jurídica, intergovernamentalidade e fontes jurídicas (Protocolo de Ouro Preto)]], [[#Mercosul: órgãos decisórios — CMC (Decisões), GMC (Resoluções) e CCM (Diretrizes e Propostas) (Protocolo de Ouro Preto, arts. 5º, 8º e 14)]], [[#Mercosul: incorporação e entrada em vigor simultânea das normas (Protocolo de Ouro Preto, arts. 40 e 42; Decisão CMC 23/2000, art. 5º)]].
+> - **Integração, TEC e defesa comercial (bloco 4.4.1 — 26 questões, p. 61–79):** CESPE 2008 IRBR e SELECON 2021 (Mercosul é **união aduaneira imperfeita** por causa das exceções à TEC; países **não** negociam acordos extrarregionais isoladamente); ESAF 2014 AFRFB (ex-tarifário tem vigência na portaria de concessão — não "5 anos por autoridades do Mercosul": incorreta, A; desabastecimento vale mesmo havendo outra matéria-prima regional em linha alternativa); ESAF 2012 MDIC (Mercosul é exceção à NMF; controvérsias sobre Acordos AD e SMC da OMC **podem** ir ao sistema do Mercosul por força das Decisões CMC 13/2002 e 14/2002: certa, B; salvaguarda intrabloco só bilateral BR–AR); ESAF 2005 AFRF/TRF (Decisão 17/1996 prevê regulamento comum de salvaguardas extrabloco; cabe AD intrabloco; Mercosul **não** visa moeda única nem unificação de leis, mas **harmonização**); FEC 2003 (zonas francas sofrem TEC pela Decisão 08/1994: certa, E); ACE 2002 (não há hierarquia OMC > Mercosul no TRIMS: errada); ESAF 2000 AFRFB (margem de preferência **ALADI**: 30% sobre TEC de 10% = 3% → II de **7%**: certa) → [[#Mercosul: livre circulação de mercadorias, serviços e fatores de produção (margem de preferência, zonas francas, defesa comercial intrabloco e MAC)]], [[#Mercosul: Tarifa Externa Comum (TEC) e suas exceções (LETEC, desabastecimento, ex-tarifários, desequilíbrios, automotivo, OMC e perfurações)]], [[#Mercosul: território aduaneiro único — dupla cobrança da TEC, CCPTC, defesa comercial extrabloco e Código Aduaneiro do Mercosul]].
+> - **Solução de controvérsias e Protocolo de Olivos (bloco 4.5.1 — 9 questões, p. 84–91):** MPT 2024 (recurso de revisão do TAH ao TPR, art. 17, § 1º: certa, B; particular não aciona TPR diretamente); IADES 2022 IRBR (não cabe recurso de decisão do Mercosul ao **Órgão de Apelação da OMC** — cláusula de escolha definitiva de foro: errada); TRF-3 2018 (não existe "Conselho de Segurança" no Mercosul: II incorreta, B); CESGRANRIO 2014/2018 (no Tratado de Assunção, após negociações diretas ia ao **GMC**); CESGRANRIO 2012 Petrobras (empresas privadas **não** têm acesso direto ao TPR: E); TRF-4 2012 (laudo do TAH revisável pelo TPR só em questões de direito, **exceto se *ex aequo et bono***: certa, A; GMC tem BC, não "Casa Civil") → [[#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]], [[#Mercosul: Tribunal Permanente de Revisão (TPR), opiniões consultivas e reclamações de particulares (Protocolo de Olivos)]].
+>
+> ⚠️ **Desatualizações e divergências do PDF nas questões:**
+> - **Bolívia como "em processo de adesão"** nos comentários das p. 14 (`4001369117`) e p. 37 (`4000490985`, FCC 2011): superado — a Bolívia tornou-se **Estado Parte pleno em agosto/2024** (como o próprio PDF traz nas p. 5 e 9).
+> - **Brinquedos (p. 65, CESPE 2021 APEX):** o próprio comentário marca como **desatualizada** (Brasil voltou aos 20% da TEC em dez/2021; Argentina em out/2025).
+> - **Prazos da LETEC (p. 75, `4001369177`):** cita prazos antigos da Decisão CMC 58/2010 (2021/2022/2023); os vigentes são os da **Decisão CMC 11/2021** (BR/AR até 31/12/2028; UY até 31/12/2029; PY até 31/12/2030).
+> - **CESPE 2024 Pref. Camaçari (p. 61–62):** deu como gabarito D ("possui livre circulação de pessoas e serviços") em prova de geografia escolar; para prova fiscal (RFB/FGV), vale a regra técnica: é **objetivo** do Mercado Comum, ainda **não alcançado** plenamente.
+> - **Eleições diretas no Parlasul:** p. 21 afirma que só o Paraguai elege diretamente hoje; o comentário da FGV 2022 (p. 33) ressalva que **Argentina e Paraguai** já realizaram eleições diretas.
+
+### Mercosul: formação histórica, Tratado de Assunção (ACE 18), membros, denúncia e acordos externos
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Antecedentes (PDF 4, p. 3–4):** rivalidade Brasil × Argentina na década de 1970 (questão de Itaipu) superada pelo **Acordo Itaipu-Corpus (1979)** → redemocratização → **Declaração de Iguaçu (1985)** → **PICE (1986)** (Sarney e Alfonsín) → **Tratado de Integração, Cooperação e Desenvolvimento (1988)** (base para área de livre comércio). Diferente da UE (foco inicial em estabilidade política), o motor principal do Mercosul foi **econômico-comercial**.
+- **Constituição (p. 4):** **Tratado de Assunção (1991)** (internalizado no Brasil pelo **Decreto 350/1991**), firmado por **Brasil, Argentina, Paraguai e Uruguai**. No âmbito da **ALADI**, o Mercosul nasceu como um **Acordo de Alcance Parcial** — especificamente o <mark>ACE nº 18</mark> (os membros do Mercosul continuam membros da ALADI).
+- **Membros plenos, suspensos e associados (p. 4–6):**
+
+| Categoria | Países | Regras-chave |
+| --- | --- | --- |
+| **Estados Partes (plenos)** | Brasil, Argentina, Paraguai, Uruguai e **Bolívia** (Protocolo de 2015, pleno em <mark>agosto/2024</mark>) | Aplicam a TEC (Bolívia em incorporação gradual em até 4 anos) e participam das decisões por consenso |
+| **Estado Parte suspenso** | **Venezuela** (Protocolo de 2006; adesão em jul/2012 durante suspensão do Paraguai pelo Protocolo de Ushuaia) | Suspensa em **dez/2016** (descumprimento de obrigações) e em **ago/2017** pelo **Protocolo de Ushuaia** (ruptura democrática — vigente) |
+| **Estados Associados** | Chile, Colômbia, Equador, Guiana, Panamá, Peru e Suriname | Participam de reuniões **sem direito a voto**; <mark>não aplicam a TEC</mark> nem se vinculam às normas dos órgãos decisórios |
+
+- **Adesão e denúncia (Tratado de Assunção, p. 6):** aberto à adesão de qualquer membro da **ALADI**, mediante aprovação <mark>unânime</mark> dos Estados Partes. A **denúncia** é comunicada formalmente ao **Ministério das Relações Exteriores do Paraguai** (depositário), extinguindo direitos/obrigações salvo o **Programa de Liberalização Comercial** e aspectos negociados, que continuam em vigor por mais <mark>2 anos</mark> contados da denúncia.
+- **Acordos externos (p. 6–7):** regra de negociação **em bloco** para preferências tarifárias (em 2026 houve debate após acordo bilateral Argentina–EUA). Acordos celebrados: Índia, SACU, Israel, Egito, Palestina, Chile, Colômbia, Cuba, México, Peru; observador na **Aliança do Pacífico** (México, Chile, Colômbia, Peru); **Singapura** (assinado dez/2023); **União Europeia** (concluído dez/2024, assinado jan/2026, parte comercial em vigor provisório desde **1º/5/2026**); **EFTA** (Islândia, Liechtenstein, Noruega e Suíça — anunciado set/2025, ainda não vigente).
+
+> [!info]- Ponte
+> - [[#Integração regional e Cláusula de Habilitação: as exceções à nação mais favorecida (GATT, art. XXIV; Decisão de 1979)]]: o encaixe jurídico do Mercosul e da ALADI na Cláusula de Habilitação do GATT.
+
+### Mercosul: estrutura institucional, personalidade jurídica, intergovernamentalidade e fontes jurídicas (Protocolo de Ouro Preto)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Assunção (1991) × Ouro Preto (1994) (p. 15–16):** o Tratado de Assunção criou apenas dois órgãos provisórios (**CMC** e **GMC**). O **Protocolo de Ouro Preto** (1994; **Decreto 1.901/1996**) aperfeiçoou a estrutura institucional e conferiu <mark>personalidade jurídica de Direito Internacional</mark> ao Mercosul (arts. 34 e 35: contratar, adquirir/alienar bens, comparecer em juízo, conservar fundos e transferir).
+- **Órgãos previstos em Ouro Preto (6) e evolução (p. 16):** (1) **CMC**; (2) **GMC**; (3) **CCM**; (4) Comissão Parlamentar Conjunta → substituída pelo **Parlamento do Mercosul (Parlasul)**; (5) **FCES**; (6) Secretaria Administrativa → renomeada **Secretaria do Mercosul**. O CMC pode criar, modificar ou extinguir órgãos (art. 1º, p. u.), originando também: **TPR** (sede em **Assunção**, Protocolo de Olivos), **ISM** (Instituto Social, sede em **Assunção**, Decisão CMC 03/2007) e **IPPDH** (Direitos Humanos, sede em **Buenos Aires**, Decisão CMC 14/2009).
+- **Natureza intergovernamental e consenso (p. 17):** todos os órgãos têm natureza <mark>intergovernamental</mark> (não há supranacionalidade). Apenas **3 órgãos têm poder decisório** — **CMC, GMC e CCM** — e suas normas são tomadas por <mark>consenso</mark>, exigindo internalização nacional (em regra).
+- **Fontes jurídicas (Protocolo de Ouro Preto, art. 41, p. 17):** (I) Tratado de Assunção, protocolos e instrumentos adicionais/complementares; (II) acordos celebrados no âmbito do Tratado e protocolos; (III) **Decisões do CMC**, **Resoluções do GMC** e **Diretrizes da CCM**.
+
+> [!quote]- Texto literal: Protocolo de Ouro Preto, arts. 34, 35 e 41 (PDF 4, p. 17 e 28 — síntese/trecho só pelo PDF)
+> **Art. 34 (PDF, p. 28):** atribui expressamente personalidade jurídica de Direito Internacional ao MERCOSUL.
+> **Art. 35 (PDF, p. 28):** o MERCOSUL poderá, no uso de suas atribuições, praticar todos os atos necessários à realização de seus objetivos, em especial contratar, adquirir ou alienar bens móveis e imóveis, comparecer em juízo, conservar fundos e fazer transferências.
+> **Art. 41 (PDF, p. 17):** são fontes jurídicas do MERCOSUL o Tratado de Assunção, seus protocolos e instrumentos adicionais ou complementares; os acordos celebrados no âmbito do Tratado de Assunção e seus protocolos; e as decisões do CMC, as resoluções do GMC e as diretrizes da CCM, adotadas desde a entrada em vigor do Tratado de Assunção.
+
+> [!info]- Ponte
+> - [[#Mercosul: formação histórica, Tratado de Assunção (ACE 18), membros, denúncia e acordos externos]]: o Tratado de Assunção que criou CMC e GMC antes do Protocolo de Ouro Preto.
+
+### Mercosul: órgãos decisórios — CMC (Decisões), GMC (Resoluções) e CCM (Diretrizes e Propostas) (Protocolo de Ouro Preto, arts. 5º, 8º e 14)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Quadro de confronto dos 3 órgãos decisórios (p. 17–20):**
+
+| Órgão | Papel | Composição / coordenação | Atos (obrigatórios?) | Atribuições-chave |
+| --- | --- | --- | --- | --- |
+| **CMC** (Conselho do Mercado Comum) | Órgão **superior** (condução política) | **Ministros das Relações Exteriores** + **Ministros da Economia** (ou equivalentes); presidência rotativa de **6 meses** em ordem alfabética (art. 5º); reunião ao menos **1× por semestre** com os **Presidentes** (Cúpulas) | <mark>Decisões</mark> (obrigatórias) | Exerce a **titularidade da personalidade jurídica**; negocia/firma acordos (pode delegar ao GMC por mandato expresso); cria/extingue órgãos e reuniões de ministros; **designa** o Diretor da SM; homologa RI do GMC |
+| **GMC** (Grupo Mercado Comum) | Órgão **executivo** | **4 titulares + 4 alternos** por país (incluindo obrigatoriamente **MRE, Economia e Banco Central**) | <mark>Resoluções</mark> (obrigatórias) | Executa Decisões do CMC; propõe projetos de Decisão; cria/extingue **subgrupos de trabalho** e reuniões especializadas; negocia/assina acordos por delegação do CMC (pode subdelegar à CCM se autorizado); aprova orçamento da SM; **elege** o Diretor da SM e supervisiona a SM; homologa RIs da CCM e do FCES |
+| **CCM** (Comissão de Comércio do Mercosul) | Órgão **técnico** (assiste o GMC) | Coordenado pelos **Ministérios das Relações Exteriores**; cria **comitês técnicos** | <mark>Diretrizes</mark> (obrigatórias) e **Propostas** (não obrigatórias) | Vela pela aplicação da **política comercial comum** e da **TEC**; aprecia solicitações sobre TEC; propõe ao GMC normas comerciais e aduaneiras |
+
+> [!quote]- Texto literal: Protocolo de Ouro Preto, arts. 8º e 14 (PDF 4, p. 18–20 — só pelo PDF)
+> **Art. 8º** São funções e atribuições do Conselho do Mercado Comum:
+> I. Velar pelo cumprimento do Tratado de Assunção, de seus Protocolos e dos acordos firmados em seu âmbito;
+> II. Formular políticas e promover as ações necessárias à conformação do mercado comum;
+> III. Exercer a titularidade da personalidade jurídica do Mercosul.
+> IV. Negociar e firmar acordos em nome do Mercosul com terceiros países, grupos de países e organizações internacionais. Estas funções podem ser delegadas ao Grupo Mercado Comum por mandato expresso, nas condições estipuladas no inciso VII do artigo 14;
+> V. Manifestar-se sobre as propostas que lhe sejam elevadas pelo Grupo Mercado Comum;
+> VI. Criar reuniões de ministros e pronunciar-se sobre os acordos que lhe sejam remetidos pelas mesmas;
+> VII. Criar os órgãos que estime pertinentes, assim como modificá-los ou extingui-los;
+> VIII. Esclarecer, quando estime necessário, o conteúdo e o alcance de suas Decisões;
+> IX. Designar o Diretor da Secretaria Administrativa do Mercosul.
+> X. Adotar Decisões em matéria financeira e orçamentária;
+> XI. Homologar o Regimento Interno do Grupo Mercado Comum;
+>
+> **Art. 14** São funções e atribuições do Grupo Mercado Comum:
+> I. Velar, nos limites de suas competências, pelo cumprimento do Tratado de Assunção, de seus Protocolos e dos acordos firmados em seu âmbito;
+> II. Propor projetos de Decisão ao Conselho do Mercado Comum;
+> III. Tomar as medidas necessárias ao cumprimento das Decisões adotadas pelo Conselho do Mercado Comum;
+> IV. Fixar programas de trabalho que assegurem avanços para o estabelecimento do mercado comum;
+> V. Criar, modificar ou extinguir órgãos tais como subgrupos de trabalho e reuniões especializadas, para o cumprimento de seus objetivos;
+> VI. Manifestar-se sobre as propostas ou recomendações que lhe forem submetidas pelos demais órgãos do Mercosul no âmbito de suas competências;
+> VII. Negociar, com a participação de representantes de todos os Estados Partes, por delegação expressa do Conselho do Mercado Comum e dentro dos limites estabelecidos em mandatos específicos concedidos para esse fim, acordos em nome do Mercosul com terceiros países, grupos de países e organismos internacionais. O Grupo Mercado Comum, quando dispuser de mandato para tal fim, procederá à assinatura dos mencionados acordos. O Grupo Mercado Comum, quando autorizado pelo Conselho do Mercado Comum, poderá delegar os referidos poderes à Comissão de Comércio do Mercosul;
+> VIII. Aprovar o orçamento e a prestação de contas anual apresentada pela Secretaria Administrativa do Mercosul;
+> IX. Adotar Resoluções em matéria financeira e orçamentária, com base nas orientações emanadas do Conselho do Mercado Comum;
+> X. Submeter ao Conselho do Mercado Comum seu Regimento Interno;
+> XI. Organizar as reuniões do Conselho do Mercado Comum e preparar os relatórios e estudos que este lhe solicitar.
+> XII. Eleger o Diretor da Secretaria Administrativa do Mercosul;
+> XIII. Supervisionar as atividades da Secretaria Administrativa do Mercosul;
+> XIV. Homologar os Regimentos Internos da Comissão de Comércio e do Foro Consultivo Econômico-Social;
+
+> [!tip]- Lupa: quem cria, quem elege, quem homologa e qual ato vincula
+> **A ideia em uma frase:** escada hierárquica **CMC (político → Decisões) > GMC (executivo → Resoluções) > CCM (técnico/TEC → Diretrizes)**.
+> **O passo a passo:** (1) Diretor da Secretaria: o **GMC elege** (art. 14, XII) e o **CMC designa** (art. 8º, IX); (2) Regimentos Internos: o CMC homologa o do **GMC**; o GMC homologa os da **CCM** e do **FCES**; (3) órgãos auxiliares: CMC cria órgãos/reuniões de ministros; GMC cria **subgrupos de trabalho** e reuniões especializadas; CCM cria **comitês técnicos**; (4) na CCM, só as **Diretrizes** são obrigatórias (**Propostas** não vinculam).
+> **O erro clássico:** dizer que a CCM emite "propostas obrigatórias", dizer que o Protocolo de Ouro Preto criou CMC e GMC (foram criados em Assunção), ou inverter quem elege e quem designa o Diretor da SM.
+
+> [!info]- Ponte
+> - [[#Mercosul: estrutura institucional, personalidade jurídica, intergovernamentalidade e fontes jurídicas (Protocolo de Ouro Preto)]]: as fontes jurídicas do art. 41.
+
+### Mercosul: Parlamento do Mercosul (Parlasul), Foro Consultivo Econômico-Social (FCES) e Secretaria do Mercosul
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Parlamento do Mercosul — Parlasul (Decisão CMC 23/2005; Decreto 6.105/2007, p. 20–23):** substituiu a Comissão Parlamentar Conjunta (que representava os Parlamentos nacionais). É órgão **unicameral**, **intergovernamental** e representativo dos <mark>povos dos Estados Partes</mark>; <mark>não cria leis regionais</mark>. Eleições diretas prorrogadas até **31/12/2030** (Decisão CMC 09/2020; só o Paraguai elege diretamente hoje). Composição atual: Brasil **37** (seriam 75 em eleição direta), Argentina **43**, Paraguai **18**, Uruguai **18**, Bolívia **18** (com voz e sem voto durante incorporação de até 4 anos).
+  - **Competências-chave (art. 4º):** velar pela observância das normas e pela **preservação democrática** (Protocolo de Ushuaia); relatório anual de direitos humanos; pedidos de informação aos órgãos (resposta em até **180 dias**); receber petições de particulares (PF/PJ) sobre atos ou omissões de órgãos do Mercosul; e **procedimento preferencial de internalização** (parecer do Parlasul em **90 dias** → se aprovado de acordo com o parecer, Executivo nacional envia ao Parlamento nacional em **45 dias** → trâmite preferencial de até **180 dias corridos**).
+  - **Regras eleitorais (art. 6º, item 2, p. 32–33 — FGV 2022 Senado):** eleições regidas pela legislação de cada Estado Parte, procurando assegurar representação adequada por <mark>gênero, etnias e regiões</mark>. ⚠️ Na p. 21 o PDF afirma que "só o Paraguai" elege diretamente hoje; no comentário da FGV 2022 (p. 33) ressalva que **Argentina e Paraguai** já realizaram eleições diretas.
+- **Foro Consultivo Econômico-Social — FCES (p. 25):** representa os **setores econômicos e sociais** dos Estados Partes; função **consultiva**; manifesta-se mediante <mark>recomendações ao GMC</mark> (por iniciativa própria ou consulta).
+- **Secretaria do Mercosul — SM (p. 25–26):** sede em <mark>Montevidéu (Uruguai)</mark>; órgão permanente de apoio operacional, administrativo e (desde a **Decisão CMC 30/2002**) **técnico** (estudos, relatórios semestrais e controle de consistência jurídica). Administrada por um **Diretor**, eleito pelo GMC e designado pelo CMC, para mandato de <mark>2 anos, vedada a reeleição</mark>. Funções: arquivo oficial, Boletim Oficial, publicações/comunicações, logística e registro das listas de árbitros/especialistas do Protocolo de Olivos.
+
+> [!quote]- Texto literal: Protocolo Constitutivo do Parlamento do Mercosul, art. 4º, itens 1, 2, 4, 10 e 12 (PDF 4, p. 22–23 — só pelo PDF)
+> **Artigo 4 - Competências.** O Parlamento terá as seguintes competências:
+> 1. Velar, no âmbito de sua competência, pela observância das normas do MERCOSUL.
+> 2. Velar pela preservação do regime democrático nos Estados Partes, de acordo com as normas do MERCOSUL, e em particular com o Protocolo de Ushuaia sobre Compromisso Democrático no MERCOSUL, na República da Bolívia e República do Chile.
+> 4. Efetuar pedidos de informações ou opiniões por escrito aos órgãos decisórios e consultivos do MERCOSUL estabelecidos no Protocolo de Ouro Preto sobre questões vinculadas ao desenvolvimento do processo de integração. Os pedidos de informações deverão ser respondidos no prazo máximo de 180 dias.
+> 10. Receber, examinar e se for o caso encaminhar aos órgãos decisórios petições de qualquer particular, sejam pessoas físicas ou jurídicas, dos Estados Partes, relacionadas com atos ou omissões dos órgãos do MERCOSUL.
+> 12. Com o objetivo de acelerar os correspondentes procedimentos internos para a entrada em vigor das normas nos Estados Partes, o Parlamento elaborará pareceres sobre todos os projetos de normas do MERCOSUL que requeiram aprovação legislativa em um ou vários Estados Partes, em um prazo de noventa dias (90) a contar da data da consulta. (...) Se o projeto de norma do MERCOSUL for aprovado pelo órgão decisório, de acordo com os termos do parecer do Parlamento, a norma deverá ser enviada pelo Poder Executivo nacional ao seu respectivo Parlamento, dentro do prazo de quarenta e cinco (45) dias, contados a partir da sua aprovação. (...) O prazo máximo de duração do procedimento previsto no parágrafo precedente, não excederá cento e oitenta (180) dias corridos, contados a partir do ingresso da norma no respectivo Parlamento nacional.
+
+> [!info]- Ponte
+> - [[#Mercosul: órgãos decisórios — CMC (Decisões), GMC (Resoluções) e CCM (Diretrizes e Propostas) (Protocolo de Ouro Preto, arts. 5º, 8º e 14)]]: quem elege e designa o Diretor da SM e quem recebe as recomendações do FCES.
+
+### Mercosul: incorporação e entrada em vigor simultânea das normas (Protocolo de Ouro Preto, arts. 40 e 42; Decisão CMC 23/2000, art. 5º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Regra geral — vigência simultânea após internalização por todos (Protocolo de Ouro Preto, arts. 40 e 42, p. 17 e 24):** as normas dos órgãos decisórios **não** têm aplicação direta/imediata. O rito é em 4 passos: (1) cada Estado-parte incorpora a norma segundo seu Direito interno (no Brasil: aprovação do Congresso + decreto presidencial); (2) cada país comunica a internalização à **Secretaria do Mercosul**; (3) quando **todos** os Estados Partes tiverem comunicado, a Secretaria notifica o fato a todos; (4) a norma entra em vigor simultaneamente em todos eles <mark>30 dias após a comunicação da Secretaria do Mercosul</mark>.
+- **Exceção — normas de funcionamento interno (Decisão CMC 23/2000, art. 5º, p. 24–25):** quando os Estados Partes entenderem conjuntamente que a norma trata de **organização ou funcionamento interno do Mercosul** (com cláusula expressa no texto), ela <mark>dispensa incorporação</mark> e entra em vigor **a partir de sua aprovação**.
+- **Segunda exceção à incorporação (Decisão CMC 23/2000, art. 5º, p. 30–31):** também dispensa novas medidas internas quando <mark>já existe norma nacional que contemple em termos idênticos</mark> a norma do Mercosul aprovada.
+
+> [!quote]- Texto literal: Decisão CMC 23/2000, art. 5º, a (PDF 4, p. 24–25 — só pelo PDF)
+> Art. 5º - As normas emanadas dos órgãos do MERCOSUL não necessitarão de medidas internas para a sua incorporação, nos termos do artigo 42 do Protocolo de Ouro Preto, quando:
+> a) os Estados Partes entendam, conjuntamente, que o conteúdo da norma trata de assuntos relacionados ao funcionamento interno do MERCOSUL. Este entendimento será explicitado no texto da norma com a seguinte frase: "Esta norma (Diretrizes, Resolução ou Decisão) não necessita ser incorporada ao ordenamento jurídico dos Estados Partes, por regulamentar aspectos da organização ou do funcionamento do MERCOSUL". Estas normas entrarão em vigor a partir de sua aprovação.
+
+> [!tip]- Lupa: os prazos de internalização (90 / 45 / 180 dias × 30 dias)
+> **A ideia em uma frase:** no Mercosul, a regra é **internalização nacional + 30 dias** após o último país avisar a Secretaria; só norma de **funcionamento interno** vigora na aprovação.
+> **O passo a passo:** (1) antes da aprovação (se exigir lei nacional), o Parlasul tem **90 dias** para dar parecer; (2) aprovada de acordo com o parecer, o Executivo tem **45 dias** para mandar ao Parlamento nacional, que tem **180 dias corridos** no rito preferencial; (3) internalizada em **todos** os Estados Partes, cada um avisa a SM; (4) a SM notifica todos e, **30 dias depois**, a norma vigora simultaneamente.
+> **O erro clássico:** dizer que as normas do Mercosul têm **aplicação direta e imediata** (como regulamentos da UE), ou dizer que entram em vigor 30 dias após a **aprovação** no CMC (são 30 dias após a **comunicação da Secretaria** de que o último país internalizou).
+
+> [!info]- Ponte
+> - [[#Mercosul: Parlamento do Mercosul (Parlasul), Foro Consultivo Econômico-Social (FCES) e Secretaria do Mercosul]]: o rito preferencial do art. 4º, item 12, do Parlasul e o papel de comunicação da SM.
+
+### Mercosul: objetivos, instrumentos de ação e estágio atual de integração (Tratado de Assunção, arts. 1º e 5º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Objetivo (Tratado de Assunção, art. 1º, p. 41–42):** constituir um <mark>Mercado Comum</mark> até **31/12/1994**, implicando: (1) livre circulação de bens, serviços e fatores produtivos (as "quatro liberdades": bens, serviços, pessoas e capitais); (2) estabelecimento de **TEC** e política comercial comum + coordenação em foros regionais/internacionais; (3) coordenação de políticas macroeconômicas e setoriais (para condições adequadas de concorrência — instrumental, não unificação); e (4) harmonização das legislações nas áreas pertinentes. Ao contrário da UE, o Mercosul <mark>não tem por objetivo moeda comum nem unificação de políticas econômicas</mark>.
+- **4 instrumentos de ação (art. 5º, p. 42–43):** (I) **Programa de Liberalização Comercial** (reduções tarifárias progressivas + fim de barreiras não tarifárias — exige **Regime de Origem**, atualmente na **Decisão CMC 05/2023 / Decreto 12.058/2024**); (II) **Coordenação de Políticas Macroeconômicas** gradual (**Grupo de Monitoramento Macroeconômico — GMM**, criado pela **Decisão CMC 20/2000**, reúne-se **2× por semestre**; **Decisão CMC 03/2011** criou 5 comissões: Finanças Públicas, Monetária e Financeira, Balanço de Pagamentos, Diálogo Macroeconômico e Divulgação, p. 57); (III) **TEC** (competitividade externa); (IV) **Acordos setoriais** (mobilidade de fatores e escalas operativas).
+- **Harmonização legislativa (p. 58):** atuação do **Parlasul** em estudos, anteprojetos e aceleração da internalização de normas.
+- **Estágio atual — Mercosul × ALADI (p. 58–60):** ambos têm por **objetivo** um mercado comum; na prática, a **ALADI** é uma <mark>zona de preferências tarifárias</mark> e o **Mercosul** é uma <mark>união aduaneira imperfeita</mark> (principalmente pelas exceções à TEC). Para concluir a união aduaneira são necessários **3 passos** (p. 57): (I) eliminar exceções à TEC; (II) eliminar a dupla/múltipla cobrança da TEC; (III) pôr em vigor o **Código Aduaneiro do Mercosul**. **Ganhos econômicos já obtidos (p. 59):** aumento da corrente de comércio, maior eficiência econômica pela concorrência e aproveitamento de economias de escala (⚠️ ainda **não** há livre mobilidade de fatores).
+
+> [!quote]- Texto literal: Tratado de Assunção, art. 1º (PDF 4, p. 41–42 — só pelo PDF)
+> **Artigo 1º** - Os Estados Partes decidem constituir um Mercado Comum, que deverá estar estabelecido a 31 de dezembro de 1994, e que se denominará "Mercado Comum do Sul" (MERCOSUL).
+> Este Mercado Comum implica:
+> A livre circulação de bens, serviços e fatores produtivos entre os países, através, entre outros, da eliminação dos direitos alfandegários restrições não tarifárias à circulação de mercadorias e de qualquer outra medida de efeito equivalente;
+> O estabelecimento de uma tarifa externa comum e a adoção de uma política comercial comum em relação a terceiros Estados ou agrupamentos de Estados e a coordenação de posições em foros econômico-comerciais regionais e internacionais;
+> A coordenação de políticas macroeconômicas e setoriais entre os Estados Partes - de comércio exterior, agrícola, industrial, fiscal, monetária, cambial e de capitais, de serviços, alfandegária, de transportes e comunicações e outras que se acordem -, a fim de assegurar condições adequadas de concorrência entre os Estados Partes; e
+> O compromisso dos Estados Partes de harmonizar suas legislações, nas áreas pertinentes, para lograr o fortalecimento do processo de integração.
+
+> [!info]- Ponte
+> - [[#Integração comercial: zona de preferência, área de livre comércio, união aduaneira]]: os estágios teóricos de integração econômica.
+> - [[#Mercosul: formação histórica, Tratado de Assunção (ACE 18), membros, denúncia e acordos externos]]: o nascimento do Mercosul como ACE nº 18 na ALADI.
+
+### Mercosul: livre circulação de mercadorias, serviços e fatores de produção (margem de preferência, zonas francas, defesa comercial intrabloco e MAC)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Livre circulação de mercadorias — regra e exceções (p. 44–47):** existe para parte substancial do comércio (margem de preferência de 100%), com **3 grandes blocos de exceção**:
+  - **Setores automotivo e açucareiro (p. 44–45):** **automotivo** regido por acordos bilaterais; **açúcar** é sensível e não tem sequer acordos bilaterais.
+  - **Zonas francas, ZPEs e áreas aduaneiras especiais (p. 45–46):** pela **Decisão CMC 08/1994**, mercadorias delas provenientes sofrem incidência da <mark>TEC</mark> (e podem sofrer salvaguardas em caso de aumento substancial com dano/ameaça). Pela **Decisão CMC 33/2015**, mercadorias já originárias do Mercosul (ou de país com acordo) **não perdem a condição de originárias** só por transitarem ou ficarem armazenadas nessas zonas.
+  - **Defesa comercial intrabloco e barreiras não tarifárias (p. 46–47):** embora o art. XXIV do GATT vede teoricamente defesa comercial dentro de ALC/UA, no Mercosul **é admitido** aplicar **antidumping** e **medidas compensatórias** intrabloco (**Decisões CMC 13/2002 e 14/2002** incorporaram os acordos da OMC). **Salvaguardas** só existem no plano bilateral Brasil × Argentina via **MAC (Mecanismo de Adaptação Competitiva)** — nunca invocado; a Comissão de Monitoramento convoca os **setores privados** dos dois países para acordo setorial antes da investigação (não é barreira "do Mercosul" propriamente, pois é bilateral). Para barreiras não tarifárias (técnicas, sanitárias, compras públicas), o Brasil criou o **Sistema SEM Barreiras** (**Decreto 10.098/2019**).
+- **Cálculo da margem de preferência — OMC × ALADI (p. 45):**
+  - **OMC:** subtração direta de pontos percentuais (ex.: II 30% com preferência de 10% → `30% - 10% = 20%`).
+  - **ALADI:** percentual **sobre** a alíquota do II (ex.: II 30% com preferência de 10% → desconto de `10% × 30% = 3%` → `30% - 3% = 27%`).
+- **Livre circulação de serviços (p. 47):** envolve os 4 modos do GATS (transfronteiriço, consumo no exterior, presença comercial, movimento temporário de pessoas físicas). **Protocolo de Montevidéu** (**Decreto 6.480/2008**) previa liberalização em até **10 anos**, mas ainda **não foi efetivada**.
+- **Livre circulação de fatores de produção (p. 47–48):**
+  - **Pessoas / trabalhadores (avanços, mas não plena):** Declaração Sociolaboral, **Acordo Multilateral de Seguridade Social** (**Decreto 5.722/2006**), **Acordo sobre Residência** (**Decreto 6.975/2009**) e **Estatuto da Cidadania** (2021).
+  - **Capitais (incipiente):** **Decisão CMC 08/1993** (regulação mínima do mercado de capitais) e **Protocolo de Cooperação e Facilitação de Investimentos Intra-Mercosul** (2017; **Decreto 10.027/2019** — promove investimentos, mas não cria livre circulação de capitais).
+
+> [!tip]- Lupa: margem de preferência (OMC × ALADI) e defesa comercial intrabloco × extrabloco
+> **A ideia em uma frase:** na **ALADI** a preferência é **relativa** (multiplica a alíquota), na **OMC** é **absoluta** (subtrai direto); no Mercosul, **AD e MC cabem intrabloco**, mas **salvaguarda intrabloco só existe bilateralmente (MAC Brasil–Argentina)**.
+> **O passo a passo:** (1) Margem de preferência: se a alíquota é `t` e a preferência é `p`, na OMC paga-se `t - p`; na ALADI paga-se `t × (1 - p)` (assim, 100% na ALADI zera qualquer alíquota); (2) Defesa comercial: intrabloco há AD e MC (Decisões 13/2002 e 14/2002) e MAC bilateral (BR–AR); extrabloco, cada país aplica AD e MC isoladamente (salvaguarda unificada da Decisão 17/1996 não vigora).
+> **O erro clássico:** achar que o art. XXIV do GATT impede na prática a aplicação de antidumping entre Brasil e Argentina, ou chamar o **MAC** de salvaguarda multilateral de todo o Mercosul.
+
+> [!info]- Ponte
+> - [[#Práticas desleais × medidas de defesa comercial: seletividade, facultatividade e vedação de dupla neutralização (GATT, art. VI; Decreto 10.839/2021, art. 2º, § 2º)]]: conceitos de antidumping, medidas compensatórias e salvaguardas.
+> - [[#Salvaguarda no GATT: surto de importações, evolução imprevista, prejuízo grave e investigação (GATT, art. XIX; Decreto 1.488/1995, arts. 1º, 3º, 6º e 7º)]]: requisitos clássicos das salvaguardas (aumento substancial, dano/prejuízo e nexo causal).
+
+### Mercosul: Tarifa Externa Comum (TEC) e suas exceções (LETEC, desabastecimento, ex-tarifários, desequilíbrios, automotivo, OMC e perfurações)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito (p. 48–49):** tabela de alíquotas do Imposto de Importação aplicável pelos Estados Partes às importações **extrabloco** (pressuposto da união aduaneira). A existência de múltiplas **exceções à TEC** é o principal motivo de o Mercosul ser uma **união aduaneira imperfeita**.
+- **Quadro das exceções à TEC (p. 49–54):**
+
+| Exceção | Ato (PDF 4) | Direção em relação à TEC | Limites, prazos e regras-chave |
+| --- | --- | --- | --- |
+| **LETEC** (Lista de Exceções à TEC) | Decisão CMC **11/2021** + lista adicional **Decisão CMC 01/2025** | **Superior ou inferior** | **BR e AR:** 100 (+50 temporária) até **31/12/2028**; **UY:** 225 (+50) até **31/12/2029**; **PY:** 649 (+50) até **31/12/2030**; Bolívia tem até 2028 para adotar a TEC. Cada país pode alterar até <mark>20% dos códigos a cada 6 meses</mark>, valorizando a oferta exportável regional |
+| **Desabastecimento interno** | Resolução GMC **49/2019** | **Inferior** (2% ou 0%; PY = 0%) | Aprovada pela **CCM**, por quantidade e prazo determinados; teto de <mark>100 códigos NCM</mark> simultâneos por Estado. 3 hipóteses: inexistência temporária de produção regional; oferta regional insuficiente; similar regional sem as características exigidas pelo processo produtivo |
+| **Ex-tarifários (BK e BIT)** | Decisão CMC **08/2021** | **Distinta** (inclusive 0%) | Bens de capital (BK) e informática/telecom (BIT) **sem produção nacional**. Prazos: BR/AR até **31/12/2028**; PY até **31/12/2030**; UY até **31/12/2029 (BIT)** e **31/12/2030 (BK)**. No Brasil: competência do **GECEX/CAMEX**; benefício de natureza **objetiva** (vale para qualquer importador de bem idêntico) |
+| **Desequilíbrios comerciais** | Decisão CMC **27/2015** (prorrogada pela **09/2021**) | <mark>Necessariamente superior</mark> (respeitando consolidada OMC) | Até **+100 itens** além da LETEC por conjuntura econômica internacional, até **31/12/2028** |
+| **Setor automotivo** | PAC Brasil–Argentina (**46º Protocolo Adicional, 2025**) | Regime próprio (fora da TEC) | Não sujeito à TEC nem ao livre comércio pleno intrabloco |
+| **Brinquedos** (NCM 9503) | Decisão CMC **60/2010** | **Esvaziada** | BR e AR já cobraram 35% (TEC = 20%); BR voltou a 20% em dez/2021 e AR em out/2025 (Decreto 781/2025) → hoje todos aplicam 20% |
+| **Suspensão de concessões na OMC** | Decisão CMC **18/2009** (⚠️ **não vigora**) | **Superior** (fora da cota LETEC) | Retaliação autorizada pelo OSC ou retirada equivalente pelo art. XXVIII do GATT; não entrou em vigor (não incorporada por **BR e PY**) |
+| **Perfurações da TEC** | Decisão CMC **17/2009** (⚠️ **não vigora formalmente**) | **Inferior** (tarifa consolidada na OMC) | Quando a TEC supera o teto consolidado de um país na OMC, prevalece a consolidada da OMC (sem relação hierárquica OMC > Mercosul). Falta incorporação do **Paraguai**, mas o Brasil (CAMEX) aplica **de fato** |
+
+- ⚠️ **Vigência da LETEC — rodapés 12 e 13 do PDF (p. 92–93):** a **Decisão CMC 01/2025** (lista adicional temporária de +50 itens) **ainda não entrou em vigor** (apenas o Brasil comunicou internalização, via Resolução GECEX 752/2025); a norma vigente continua sendo a **Decisão CMC 11/2021**. Também **não vigora** a **Decisão CMC 12/2023** (que suspenderia o limite de troca de 20% a cada 6 meses até 31/12/2025; só Brasil e Paraguai internalizaram).
+
+> [!tip]- Lupa: direção da alíquota, tetos e vigência nas exceções à TEC
+> **A ideia em uma frase:** só a **LETEC** pode subir **ou** descer; **Desequilíbrios** e **Suspensão OMC** só **sobem**; **Desabastecimento**, **Ex-tarifários** (na prática) e **Perfurações** **reduzem**.
+> **O passo a passo:** (1) Lembre o tripé de tetos de 100 itens para o Brasil: **100** na LETEC (+50 temporária pela Decisão 01/2025), **100** simultâneos em Desabastecimento, **100** extras em Desequilíbrios; (2) Troca semestral na LETEC é de **20%** (e não 40%); (3) Decisões **17/2009** (perfurações) e **18/2009** (suspensão OMC) não entraram em vigor formalmente por falta de internalização de todos, embora a 17/2009 seja aplicada na prática.
+> **O erro clássico:** confundir **LETEC** (sobe ou desce) com **Desequilíbrios comerciais** (só pode ser **acima** da TEC), ou afirmar que as **perfurações da TEC** provam hierarquia jurídica da OMC sobre o Mercosul.
+
+> [!info]- Ponte
+> - [[#Listas de concessões: tarifa consolidada × tarifa aplicada (GATT, art. II)]]: a tarifa consolidada na OMC que gera a perfuração da TEC.
+> - [[P2 - Legislação Aduaneira#II: isenções, reduções e ex-tarifários]]: o regime dos ex-tarifários no Imposto de Importação.
+
+### Mercosul: território aduaneiro único — dupla cobrança da TEC, CCPTC, defesa comercial extrabloco e Código Aduaneiro do Mercosul
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Defesa comercial extrabloco (p. 54):** idealmente unificada numa união aduaneira, mas hoje cada membro aplica **individualmente** antidumping e medidas compensatórias contra terceiros países. Há previsão de **salvaguarda unificada** na **Decisão CMC 17/1996**, que **ainda não vigora** (falta incorporação por todos os membros).
+- **Dupla / múltipla cobrança da TEC (p. 54–56):** ocorre quando uma mercadoria extrazona é importada por um Estado Parte (pagando a TEC) e depois reexportada a outro Estado Parte, pagando a TEC **novamente** — porque, embora procedente de um membro, continua **não originária** do Mercosul.
+  - **Exceção vigente — CCPTC (Decisão CMC 37/2005 + art. 21 da Decisão CMC 05/2023):** recebem tratamento de bens originários do Mercosul (com o **Certificado de Cumprimento da Política Tarifária Comum — CCPTC**), podendo circular livremente sem nova TEC, apenas os bens extrazona com: (I) <mark>TEC de 0%</mark>; ou (II) <mark>margem de preferência de 100%</mark> sobre a TEC em acordos celebrados pelo Mercosul (ou seja, operações que não geram recolhimento tributário).
+  - **Principal entrave:** ausência de mecanismo de <mark>distribuição da renda aduaneira</mark> arrecadada na primeira entrada no bloco.
+- **Código Aduaneiro do Mercosul (p. 56):** aprovado pela **Decisão CMC 27/2010** para harmonizar a legislação aduaneira e viabilizar o fim da dupla cobrança da TEC. ⚠️ **Ainda não entrou em vigor**, pois apenas **Brasil** (Decreto Legislativo 149/2018) e **Argentina** comunicaram a incorporação.
+
+> [!info]- Ponte
+> - [[#Mercosul: incorporação e entrada em vigor simultânea das normas (Protocolo de Ouro Preto, arts. 40 e 42; Decisão CMC 23/2000, art. 5º)]]: por que Decisões já aprovadas (17/1996, 17/2009, 18/2009 e 27/2010) ainda não vigoram sem a internalização de todos.
+> - [[P2 - Legislação Aduaneira#Território aduaneiro, zona primária e zona secundária (RA, arts. 2º e 3º)]]: conceito de território aduaneiro no direito brasileiro.
+
+### Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Evolução histórica (p. 79):** (1) **Tratado de Assunção** (sistema provisório: negociações diretas → GMC → CMC); (2) **Protocolo de Brasília** (**Decreto 922/1993**: negociações diretas → GMC → arbitragem *ad hoc*); (3) **Protocolo de Olivos** (assinado em 18/02/2002; **Decreto 4.982/2004** — vigente, criou o **TPR**).
+- **Âmbito e escolha de foro (art. 1º, § 1º, p. 79–80):** controvérsias entre Estados Partes sobre interpretação, aplicação ou descumprimento das fontes jurídicas do Mercosul. Se o caso puder ir também à **OMC** ou a outro esquema preferencial, a **parte demandante** escolhe o foro; porém, <mark>uma vez iniciado o processo, nenhuma das partes pode recorrer a outro foro pelo mesmo objeto</mark> (cláusula de escolha definitiva / *fork in the road*).
+- **As 4 etapas e prazos do Protocolo de Olivos (p. 80–81):**
+  1. **Negociações diretas (obrigatória):** prazo máximo de <mark>15 dias</mark> da comunicação de início da controvérsia, salvo acordo diverso (art. 5º, § 1º).
+  2. **Intervenção do GMC (facultativa):** só ocorre por **comum acordo** dos Estados envolvidos — ou por pedido justificado de **terceiro Estado Parte** ao fim das negociações diretas (nesse caso, não interrompe arbitragem já iniciada salvo acordo). O GMC emite recomendações em <mark>30 dias</mark>.
+  3. **Tribunal Arbitral Ad Hoc — TAH (unilateral):** não resolvida a controvérsia (com ou sem GMC), **qualquer Estado envolvido** pode acionar o TAH. Composto por **3 árbitros** (1 de cada parte da lista registrada na SM + 3º de comum acordo; sem acordo, a **SM sorteia**, excluídos nacionais das partes). Prazo para o laudo: <mark>60 dias, prorrogáveis por mais 30</mark>.
+  4. **Tribunal Permanente de Revisão — TPR:** (a) via **recurso de revisão** de qualquer parte contra laudo do TAH, limitado a <mark>questões de direito e interpretações jurídicas</mark> (laudo do TPR prevalece e é definitivo); ou (b) **acesso direto em instância única** após as negociações diretas, mediante <mark>acordo expresso</mark> das partes (sem limitação a questões de direito).
+- **Direito aplicável, *ex aequo et bono*, votação e sanções (p. 81):** julgam pelas fontes jurídicas do Mercosul + princípios/disposições de Direito Internacional aplicáveis. Por **acordo das partes**, podem julgar ***ex aequo et bono*** (equidade) — nesse caso, <mark>não cabe recurso de revisão ao TPR</mark> (pois não há questão de direito). Decisões tomadas por **maioria**, em **votos confidenciais**, com laudos **obrigatórios**. Descumprido o laudo (**art. 31**), a outra parte pode aplicar **medidas compensatórias temporárias** (ex.: suspensão de concessões ou obrigações equivalentes).
+
+> [!tip]- Lupa: o que é obrigatório, o que pede consenso e o bloqueio do *ex aequo et bono*
+> **A ideia em uma frase:** só as **negociações diretas (15d)** são obrigatórias; **GMC** e **acesso direto ao TPR** pedem **acordo**; **TAH** e **recurso ao TPR** bastam por pedido **unilateral**.
+> **O passo a passo:** (1) Negociações diretas (15d) → (2) GMC facultativo por acordo ou 3º Estado (30d) → (3) TAH unilateral (3 árbitros; 60+30d) → (4) Recurso ao TPR unilateral (só direito) OU atalho direto ao TPR em instância única por acordo expresso (fatos + direito); (5) Se o TAH julgou *ex aequo et bono*, a porta do recurso ao TPR fecha.
+> **O erro clássico:** dizer que a intervenção do GMC é etapa **obrigatória** no Protocolo de Olivos (era no Protocolo de Brasília), dizer que o TPR só atua em grau recursal (pode atuar em instância única por acordo), ou admitir recurso ao TPR de laudo *ex aequo et bono*.
+
+> [!info]- Ponte
+> - [[#Mercosul: estrutura institucional, personalidade jurídica, intergovernamentalidade e fontes jurídicas (Protocolo de Ouro Preto)]]: as fontes jurídicas do Mercosul que fundamentam os laudos do TAH e do TPR.
+
+### Mercosul: Tribunal Permanente de Revisão (TPR), opiniões consultivas e reclamações de particulares (Protocolo de Olivos)
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+- **Composição, mandatos e quórum do TPR (p. 81–82):** integrado por <mark>5 árbitros</mark>:
+  - **4 árbitros (1 titular + 1 suplente por Estado Parte — AR, BR, PY, UY):** mandato de <mark>2 anos</mark>, renovável por até **2 períodos consecutivos** (máximo de **6 anos**).
+  - **5º árbitro:** escolhido por <mark>unanimidade</mark> pelos Estados Partes para mandato de <mark>3 anos, não renovável</mark> (salvo acordo em contrário).
+  - **Quórum de julgamento:** controvérsia entre **2 Estados** → julgada por **3 árbitros** (os 2 nacionais dos envolvidos + 1 presidente escolhido por sorteio); controvérsia com **mais de 2 Estados** → julgada pelos **5 árbitros**.
+  - **Sede (art. 38):** **Assunção (Paraguai)** (pode reunir-se noutra cidade do Mercosul por razões fundamentadas). Já os **TAHs** podem reunir-se em **qualquer cidade** dos Estados Partes.
+- **Opiniões consultivas (Protocolo de Olivos, art. 3º; Decisão CMC 05/2022, p. 82):** manifestações fundamentadas emitidas pelo TPR sobre interpretação e aplicação das normas do Mercosul, <mark>sem caráter vinculante</mark>.
+- **Reclamações de particulares — PF ou PJ (p. 82):**
+  1. O particular formaliza a reclamação perante a <mark>Seção Nacional do GMC</mark> do Estado Parte onde tenha residência habitual ou sede de negócios.
+  2. Aceita a petição pelo GMC, convoca-se um <mark>Grupo de Especialistas</mark>, que emite parecer no prazo de <mark>30 dias</mark>.
+  3. **Parecer unânime pela procedência** contra um Estado Parte → qualquer outro Estado Parte pode requerer-lhe medidas corretivas ou anulação das medidas; se não prosperar em <mark>15 dias</mark>, o Estado requerente pode recorrer **diretamente ao procedimento arbitral** (pulando negociações diretas).
+  4. **Parecer unânime pela improcedência** ou **sem unanimidade** → o GMC dá por concluída a reclamação (o Estado reclamante ainda pode iniciar o procedimento ordinário desde negociações diretas).
+
+> [!tip]- Lupa: particular no Parlasul × particular no Protocolo de Olivos
+> **A ideia em uma frase:** no **Olivos**, o particular **não vai direto ao TAH nem ao TPR** — entra pela **Seção Nacional do GMC**, passa por um **Grupo de Especialistas (30d)** e só um **Estado** pode levar à arbitragem.
+> **O passo a passo:** (1) Reclamação no Olivos (contra medida de Estado Parte) → **Seção Nacional do GMC** → **Grupo de Especialistas** (30d) → parecer **unânime procedente** + 15d sem correção = Estado pula negociações diretas e vai à arbitragem; se **não houver unanimidade**, o GMC encerra a reclamação; (2) Petição no **Parlasul** (art. 4º, 10) → contra atos ou omissões de **órgãos do Mercosul** (o Parlasul recebe, examina e encaminha aos órgãos decisórios).
+> **O erro clássico:** afirmar que o particular apresenta sua reclamação diretamente ao **TPR**, ao **TAH** ou à **CCM**, ou que basta **maioria** do Grupo de Especialistas para habilitar o Estado a ir direto à arbitragem (exige **unanimidade**).
+
+> [!info]- Ponte
+> - [[#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]]: o rito arbitral completo que o Estado aciona se a reclamação não for corrigida em 15 dias.
+> - [[#Mercosul: Parlamento do Mercosul (Parlasul), Foro Consultivo Econômico-Social (FCES) e Secretaria do Mercosul]]: petições de particulares ao Parlasul (contra órgãos do Mercosul) e guarda das listas de árbitros/especialistas pela SM.
 
 ## Defesa comercial: antidumping, subsídios e salvaguardas (Artigo VI do GATT)
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
