@@ -419,6 +419,129 @@ status: esqueleto
 - **Ponte:** o empregado e o avulso com registro no eSocial e no OGMO voltam em [[P2 - Direito Previdenciário#Arrecadação e recolhimento: trabalhador avulso (OGMO × tomadora), inadimplente × sonegador e mapa de cobrança (Q22 FGV 2023 + 64 questões do PDF 7)]].
 
 
+### Segurado empregado: conceito e hipóteses típicas (Lei 8.212/1991, art. 12, I; RPS, art. 9º, I e § 2º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **São 5 espécies de segurado obrigatório:** empregado, empregado doméstico, contribuinte individual, trabalhador avulso e segurado especial (`Lei 8.212, art. 12, I a VII`).
+- **Conceito (`Lei 8.212, art. 12, I, "a"`; `RPS, art. 9º, I, "a"`):** quem presta serviço de natureza **urbana ou rural** a **empresa**, em caráter <mark>não eventual</mark>, sob sua **subordinação** e mediante **remuneração**, inclusive como **diretor empregado**. Desde a CF/88 não há diferença entre empregado urbano e rural.
+  - **Não eventual:** serviço ligado, direta ou indiretamente, às **atividades normais da empresa**. *Exemplo do PDF:* o padeiro e o caixa da padaria são não eventuais; o eletricista chamado para uma instalação é eventual.
+  - **Subordinação** (o empregador dirige e fiscaliza), **onerosidade** (não é trabalho voluntário) e **pessoalidade** (não se faz substituir por vontade própria).
+- **Hipóteses do art. 9º, I do RPS (e da Lei 8.212, art. 12, I):**
+
+| Hipótese | Requisito que a banca troca | Base |
+| --- | --- | --- |
+| **Trabalhador temporário** | contratado por **empresa de trabalho temporário** (é empregado dela, não da tomadora); substituição de pessoal ou acréscimo extraordinário; até <mark>180 dias, prorrogáveis por até 90</mark> | Lei, "b"; RPS, "b" |
+| **Sucursal ou agência no exterior** | brasileiro **ou estrangeiro**, **domiciliado e contratado no Brasil**; empresa constituída sob as leis brasileiras, com sede e administração no País | Lei, "c"; RPS, "c" |
+| **Empresa domiciliada no exterior** | maioria do **capital votante** de empresa brasileira; o RPS exige também **controle efetivo** permanente de pessoas físicas residentes no País ou de ente de direito público interno | Lei, "f" ("empresa brasileira de capital nacional"); RPS, "d" |
+| **Missão diplomática ou repartição consular** | serviço **no Brasil**; **excluídos** o não brasileiro **sem residência permanente** e o brasileiro amparado pela previdência do país da missão | Lei, "d"; RPS, "e" |
+| **Brasileiro civil para a União no exterior** | em **organismo internacional** de que o Brasil é membro efetivo, ainda que lá domiciliado e contratado, salvo se amparado por RPPS; ou em **repartição governamental brasileira**, inclusive o **auxiliar local**, se proibido por lei de filiar-se ao sistema local | Lei, "e"; RPS, "f" e "g" |
+| **Empregado de organismo internacional ou estrangeiro no Brasil** | salvo quando coberto por regime próprio | Lei, "i"; RPS, "q" |
+| **Bolsista e estagiário** | só **em desacordo** com a Lei 11.788/2008; estágio regular **não** filia (pode ser facultativo) | RPS, "h" |
+| **Rural temporário** | contratado por **produtor rural pessoa física** (inclusive segurado especial), até <mark>2 meses no período de 1 ano</mark>; passou disso, vira contrato por prazo indeterminado | RPS, "r" (Lei 5.889, art. 14-A) |
+| **Intermitente** | subordinação, prestação **não contínua**, com alternância de períodos de serviço e inatividade (CLT, art. 443, § 3º) | RPS, "s" |
+| **Diretor empregado** | contratado ou promovido para cargo de direção de **S.A.**, participando ou não do risco, **mantendo** as características do emprego (o diretor **não** empregado é contribuinte individual) | RPS, art. 9º, § 2º |
+
+- **Também empregados, segundo o PDF (`só pelo PDF`, p. 37–41; base em instrução normativa do INSS, não conferida):** o **aprendiz** (maior de 14 e menor de 24 anos, sem limite máximo para a pessoa com deficiência; é o **único** segurado que se filia antes dos 16); o **médico ou profissional da saúde plantonista**, qualquer que seja a área, o local ou a forma de remuneração (fora do plantão, em regra, é contribuinte individual); e o **treinador profissional de futebol** (Lei 8.650/1993), qualquer que seja o acordo firmado com o clube.
+
+> [!quote]- Texto literal: Lei 8.212/1991, art. 12, I, "a" a "f"; RPS, art. 9º, I, "b", "d" e "r" e § 2º (Planalto, vigente)
+> **Lei 8.212/1991**
+> Art. 12. São segurados obrigatórios da Previdência Social as seguintes pessoas físicas:
+> I - como empregado:
+> a) aquele que presta serviço de natureza urbana ou rural à empresa, em caráter não eventual, sob sua subordinação e mediante remuneração, inclusive como diretor empregado;
+> b) aquele que, contratado por empresa de trabalho temporário, definida em legislação específica, presta serviço para atender a necessidade transitória de substituição de pessoal regular e permanente ou a acréscimo extraordinário de serviços de outras empresas;
+> c) o brasileiro ou estrangeiro domiciliado e contratado no Brasil para trabalhar como empregado em sucursal ou agência de empresa nacional no exterior;
+> d) aquele que presta serviço no Brasil a missão diplomática ou a repartição consular de carreira estrangeira e a órgãos a ela subordinados, ou a membros dessas missões e repartições, excluídos o não-brasileiro sem residência permanente no Brasil e o brasileiro amparado pela legislação previdenciária do país da respectiva missão diplomática ou repartição consular;
+> e) o brasileiro civil que trabalha para a União, no exterior, em organismos oficiais brasileiros ou internacionais dos quais o Brasil seja membro efetivo, ainda que lá domiciliado e contratado, salvo se segurado na forma da legislação vigente do país do domicílio;
+> f) o brasileiro ou estrangeiro domiciliado e contratado no Brasil para trabalhar como empregado em empresa domiciliada no exterior, cuja maioria do capital votante pertença a empresa brasileira de capital nacional;
+>
+> **Decreto 3.048/1999 (RPS), art. 9º, I**
+> b) aquele que, contratado por empresa de trabalho temporário, na forma prevista em legislação específica, por prazo não superior a cento e oitenta dias, consecutivos ou não, prorrogável por até noventa dias, presta serviço para atender a necessidade transitória de substituição de pessoal regular e permanente ou a acréscimo extraordinário de serviço de outras empresas;
+> d) o brasileiro ou o estrangeiro domiciliado e contratado no Brasil para trabalhar como empregado em empresa domiciliada no exterior com maioria do capital votante pertencente a empresa constituída sob as leis brasileiras, que tenha sede e administração no País e cujo controle efetivo esteja em caráter permanente sob a titularidade direta ou indireta de pessoas físicas domiciliadas e residentes no País ou de entidade de direito público interno;
+> r) o trabalhador rural contratado por produtor rural pessoa física, na forma do art. 14-A da Lei nº 5.889, de 8 de junho de 1973, para o exercício de atividades de natureza temporária por prazo não superior a dois meses dentro do período de um ano; (Incluído pelo Decreto nº 6.722, de 2008).
+>
+> **RPS, art. 9º, § 2º** Considera-se diretor empregado aquele que, participando ou não do risco econômico do empreendimento, seja contratado ou promovido para cargo de direção das sociedades anônimas, mantendo as características inerentes à relação de emprego.
+
+### Empregado no serviço público e no mandato eletivo: cargo em comissão, efetivo sem RPPS, temporário, emprego público, cartórios e vereador (Lei 8.212/1991, art. 12, I, "g" e "j", e § 6º; RPS, art. 9º, I, "i" a "p"; CF, art. 40, § 13)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Regra-mãe (`CF, art. 40, § 13`, redação da EC 103/2019):** ao agente público ocupante **exclusivamente** de cargo em comissão de livre nomeação e exoneração, de outro cargo temporário (**inclusive mandato eletivo**) ou de **emprego público** aplica-se o **RGPS**. O RPPS é só do **titular de cargo efetivo**.
+
+| Situação | Regime | Base |
+| --- | --- | --- |
+| Ocupante **exclusivamente** de cargo em comissão (qualquer ente) | **RGPS**, como empregado | RPS, "i"; Lei, "g" |
+| Servidor **efetivo** com RPPS nomeado para cargo em comissão (mesma ou outra esfera) | continua no **RPPS de origem** | PDF, p. 24–25 (CESPE INSS 2022) |
+| **Ministro de Estado** e **Secretário** estadual, distrital ou municipal **sem vínculo efetivo** | **RGPS**, como empregado | Lei, art. 12, § 6º |
+| Efetivo de Estado, DF ou Município **sem RPPS** | **RGPS**, como empregado. Hoje a União, todos os Estados e o DF têm RPPS; a regra alcança os **municípios** que não o instituíram (PDF, p. 29). O efetivo da **União** sempre tem RPPS | RPS, "j" |
+| Contratado **por tempo determinado** (CF, art. 37, IX; Lei 8.745/1993) | **sempre RGPS**, em qualquer esfera | RPS, "l" |
+| Ocupante de **emprego público** (celetista) | **sempre RGPS** | RPS, "m" |
+| **Escrevente e auxiliar** de cartório contratados a partir de <mark>21/11/1994</mark>, ou que optaram pelo RGPS (Lei 8.935/1994) | **RGPS**, como empregado; o **notário/tabelião e o oficial de registro** (titulares da delegação) são **contribuintes individuais** | RPS, "o" |
+| **Mandato eletivo** federal, estadual, distrital ou municipal | **RGPS**, como empregado, **salvo** se vinculado a RPPS (o efetivo eleito fica no RPPS de origem) | Lei, "j"; RPS, "p" |
+
+- **Vereador (PDF, p. 32):** pode acumular o mandato com o cargo efetivo se houver **compatibilidade de horários**.
+  - Sem vínculo efetivo → só **RGPS** (pela vereança).
+  - Com cargo efetivo **com RPPS** e horários compatíveis → **RGPS** (vereança) **e RPPS** (cargo).
+  - Com cargo efetivo **sem RPPS** e horários compatíveis → **RGPS** pelas **duas** atividades.
+  - Sem compatibilidade → afasta-se do cargo e escolhe a remuneração; fica **num só** regime (mantém o RPPS se o tinha; se não, só RGPS).
+- ⚠️ **Alínea "h" do art. 12, I da Lei 8.212:** incluía o mandato eletivo antes da Lei 10.887/2004 e está com a **execução suspensa** (`Resolução do Senado Federal nº 26/2005`). A regra vigente é a **alínea "j"**, incluída pela Lei 10.887/2004.
+
+> [!quote]- Texto literal: CF, art. 40, § 13; Lei 8.212/1991, art. 12, I, "g" e "j", e § 6º (Planalto, vigente)
+> **Constituição Federal, art. 40**
+> § 13. Aplica-se ao agente público ocupante, exclusivamente, de cargo em comissão declarado em lei de livre nomeação e exoneração, de outro cargo temporário, inclusive mandato eletivo, ou de emprego público, o Regime Geral de Previdência Social. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+>
+> **Lei 8.212/1991, art. 12, I**
+> g) o servidor público ocupante de cargo em comissão, sem vínculo efetivo com a União, Autarquias, inclusive em regime especial, e Fundações Públicas Federais; (Incluída pela Lei nº 8.647, de 13.4.93)
+> j) o exercente de mandato eletivo federal, estadual ou municipal, desde que não vinculado a regime próprio de previdência social; (Incluído pela Lei nº 10.887, de 2004).
+>
+> **Lei 8.212/1991, art. 12**
+> § 6º Aplica-se o disposto na alínea g do inciso I do caput ao ocupante de cargo de Ministro de Estado, de Secretário Estadual, Distrital ou Municipal, sem vínculo efetivo com a União, Estados, Distrito Federal e Municípios, suas autarquias, ainda que em regime especial, e fundações. (Incluído pela Lei nº 9.876, de 1999).
+
+> [!tip]- Lupa didática — servidor: RGPS ou RPPS?
+> **Ideia em uma frase:** o RPPS é do **cargo efetivo**; tudo que é **precário** (comissão pura, temporário, mandato, emprego público) vai para o **RGPS**, **a menos que** a pessoa já carregue um cargo efetivo com RPPS.
+>
+> **Teste em 2 perguntas:**
+> 1. A pessoa tem **cargo efetivo com RPPS**? → fica no **RPPS de origem**, ainda que nomeada para comissão em outra esfera (erro da CESPE INSS 2022: servidor do Judiciário em comissão numa fundação federal **não** vira segurado do RGPS).
+> 2. Não tem? → **RGPS**, como **empregado** (comissionado puro, secretário sem vínculo, temporário, celetista, eleito).
+>
+> **Erro clássico (CESPE SEEDF 2016):** dizer que o professor de escola particular nomeado **secretário de educação** passa ao RPPS do Estado. Sem cargo efetivo, continua no **RGPS**.
+
+### Empregado doméstico: requisitos, mais de 2 dias por semana e diarista (LC 150/2015, art. 1º; Lei 8.212/1991, art. 12, II; RPS, art. 9º, II e § 15, VI)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito (`LC 150/2015, art. 1º`; `RPS, art. 9º, II`):** quem presta serviço de forma **contínua, subordinada, onerosa e pessoal**, de **finalidade não lucrativa**, à **pessoa ou família**, no **âmbito residencial** destas, por <mark>mais de 2 dias por semana</mark>. É **vedada** a contratação de **menor de 18 anos** para trabalho doméstico (`LC 150, art. 1º, parágrafo único`).
+- **Requisitos que a banca troca:**
+  - **Continuidade ≠ não eventualidade:** continuidade é **ausência de interrupção** (requisito do doméstico, medido pelos **mais de 2 dias**); não eventualidade é a ligação com a **atividade normal da empresa** (requisito do empregado).
+  - **Âmbito residencial em sentido amplo:** vale pelo **interesse pessoal ou familiar** atendido, não pelo local; inclui a **casa de campo ou de praia** e o **motorista, enfermeiro ou babá** que saem da casa no exercício da função (PDF, p. 44–45).
+  - **Sem fins lucrativos:** a restrição é sobre a **atividade** (não pode gerar lucro ao empregador), não sobre o salário. Se o doméstico passa a trabalhar em atividade lucrativa, vira **segurado empregado** (PDF, p. 45; ver o caseiro de fazenda comercial em [[P2 - Direito Previdenciário#Conceito previdenciário de Empresa, Equiparados a Empresa e Empregador Doméstico (Lei 8.212/1991, art. 15; RPS, art. 12)]]).
+- **Diarista (`RPS, art. 9º, § 15, VI`):** quem presta serviço de natureza **não contínua**, por conta própria, a pessoa ou família, no âmbito residencial, sem fins lucrativos, <mark>até 2 dias por semana</mark>, é **contribuinte individual**, não doméstico.
+- ⚠️ **Lei × LC 150 × RPS:** o art. 12, II da **Lei 8.212** ainda fala só em "natureza contínua" (sem os "mais de 2 dias"). O critério numérico veio da **LC 150/2015** e entrou no RPS pelo Decreto 10.410/2020. Antes da LC 150 não havia número exato de dias (PDF, p. 43).
+
+> [!quote]- Texto literal: LC 150/2015, art. 1º; Lei 8.212/1991, art. 12, II; RPS, art. 9º, II e § 15, VI (Planalto, vigente)
+> **LC 150/2015**
+> Art. 1º Ao empregado doméstico, assim considerado aquele que presta serviços de forma contínua, subordinada, onerosa e pessoal e de finalidade não lucrativa à pessoa ou à família, no âmbito residencial destas, por mais de 2 (dois) dias por semana, aplica-se o disposto nesta Lei.
+> Parágrafo único. É vedada a contratação de menor de 18 (dezoito) anos para desempenho de trabalho doméstico, de acordo com a Convenção nº 182, de 1999, da Organização Internacional do Trabalho (OIT) e com o Decreto nº 6.481, de 12 de junho de 2008.
+>
+> **Lei 8.212/1991, art. 12**
+> II - como empregado doméstico: aquele que presta serviço de natureza contínua a pessoa ou família, no âmbito residencial desta, em atividades sem fins lucrativos;
+>
+> **Decreto 3.048/1999 (RPS), art. 9º**
+> II - como empregado doméstico - aquele que presta serviço de forma contínua, subordinada, onerosa e pessoal a pessoa ou família, no âmbito residencial desta, em atividade sem fins lucrativos, por mais de dois dias por semana; (Redação dada pelo Decreto nº 10.410, de 2020).
+> (...)
+> § 15, VI - aquele que presta serviço de natureza não contínua, por conta própria, a pessoa ou família, no âmbito residencial desta, em atividade sem fins lucrativos, até dois dias por semana;
+
+> [!tip]- Lupa didática — empregado × doméstico × diarista
+> **Ideia em uma frase:** olhe **para quem** e **quantos dias**: empresa (ou atividade com lucro) → **empregado**; pessoa ou família, sem lucro, **3 dias ou mais** → **doméstico**; pessoa ou família, sem lucro, **até 2 dias** → **diarista = contribuinte individual**.
+>
+> | | Tomador | Lucro na atividade | Frequência | Categoria |
+> | --- | --- | --- | --- | --- |
+> | Cozinheira de restaurante | empresa | sim | qualquer | empregado |
+> | Cozinheira da família | pessoa/família | não | mais de 2 dias/semana | **doméstico** |
+> | Faxineira 2 vezes por semana | pessoa/família | não | até 2 dias | **contribuinte individual** |
+> | Caseiro de fazenda que vende leite e gado | produtor | sim | qualquer | empregado (não doméstico) |
+>
+> **Erro clássico (CESPE, PDF p. 46):** chamar de contribuinte individual quem presta serviço **contínuo** à família. Contínuo é **doméstico**; o CI é o **não contínuo**.
+
+- **Ponte:** o empregador doméstico **não** é segurado obrigatório por contratar (Q23, distrator B) em [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q23]] · a alíquota de 8,8% do empregador doméstico em [[P2 - Direito Previdenciário#MEI, Simples Nacional (CPP e Anexo IV), Entidades Beneficentes (EBAS) e Empregador Doméstico (LC 123/2006; LC 150/2015; Lei 8.212/1991, art. 24)]].
+
 ## Empresa e empregador doméstico
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 3]
 - Ficha RFB/FGV (`parcial`): [[05 - Empresa, Empregador Doméstico e Financiamento da Seguridade Social (GILRAT, FAP, CPRB, EBAS)]]

@@ -13,7 +13,7 @@ atualizado: 2026-12-06
 
 # 04 - Segurados Obrigatórios, Facultativos, Filiação e Inscrição
 
-Nota temática criada para cobrir lacuna absoluta da nota em esqueleto [[P2 - Direito Previdenciário]]. Status `parcial` desde 06/12/2026 (lote A gravado).
+Nota temática criada para cobrir lacuna absoluta da nota em esqueleto [[P2 - Direito Previdenciário]]. Status `parcial` desde 06/12/2026 (lotes A e B gravados).
 
 ## Pontes no cofre
 
@@ -40,13 +40,14 @@ Nota temática criada para cobrir lacuna absoluta da nota em esqueleto [[P2 - Di
 | Lote | Conteúdo | PDF | Situação |
 | --- | --- | --- | --- |
 | A | Filiação e inscrição (2 `###`) | p. 3–12 | ✅ gravado em 06/12/2026, literal do RPS e da Lei 8.213 pelo Planalto |
-| B | Empregado e empregado doméstico | p. 13–94 | pendente |
+| B | Empregado (hipóteses, serviço público e mandato) e empregado doméstico (3 `###`) | p. 13–47 | ✅ gravado em 06/12/2026, literal da Lei 8.212, do RPS, da LC 150 e da CF pelo Planalto |
 | C | Contribuinte individual, MEI e avulso (Q17 FGV 2023) | p. 13–94 | pendente |
 | D | Segurado especial | p. 13–94 | pendente |
 | E | Facultativo, situações especiais, excluídos e dependentes | p. 95–117 | pendente |
 | F | Mapa de cobrança | p. 118–209 | pendente |
 
 - ⚠️ Divergência marcada no lote A: o PDF (p. 11) cita "art. 5º-B do Decreto 3.048"; o certo é o art. 18, § 5º-B do RPS (e Lei 8.213, art. 17, § 7º).
+- Lote B: aprendiz, médico plantonista e treinador de futebol como empregados ficaram `só pelo PDF` (base em instrução normativa do INSS, não baixada). Marcados também a alínea "h" suspensa (Res. Senado 26/2005) e a diferença entre a Lei 8.212, art. 12, II e a LC 150 (mais de 2 dias por semana).
 
 ## Pendências de leitura
 
