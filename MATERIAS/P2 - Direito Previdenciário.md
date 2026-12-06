@@ -320,7 +320,7 @@ status: esqueleto
 
 ## Segurados obrigatórios, filiação e inscrição
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-- Ficha RFB/FGV (`parcial`): [[04 - Segurados Obrigatórios, Facultativos, Filiação e Inscrição]]
+- Ficha RFB/FGV (`fichado`): [[04 - Segurados Obrigatórios, Facultativos, Filiação e Inscrição]]
 ### Filiação ao RGPS: automática × volitiva, idade mínima e atividade gratuita (RPS, arts. 11 e 20; Lei 8.212/1991, art. 14; Lei 8.213/1991, art. 13)
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -875,6 +875,29 @@ status: esqueleto
 > § 7º Será excluído definitivamente da condição de dependente quem tiver sido condenado criminalmente por sentença com trânsito em julgado, como autor, coautor ou partícipe de homicídio doloso, ou de tentativa desse crime, cometido contra a pessoa do segurado, ressalvados os absolutamente incapazes e os inimputáveis. (Incluído pela Lei nº 13.846, de 2019)
 
 - **Ponte:** a inscrição do dependente em [[P2 - Direito Previdenciário#Inscrição no RGPS: quem inscreve cada segurado, CNIS, inscrição post mortem e dependente (RPS, arts. 18, 19 e 22; Lei 8.213/1991, art. 17)]] · os benefícios aos dependentes (pensão e auxílio-reclusão) no Tripé, em [[P2 - Direito Previdenciário#Tripé da Seguridade: Saúde, Assistência Social e Previdência Social (CF, arts. 196 a 204)]].
+
+### Segurados, filiação e inscrição: mapa de cobrança (Q17 FGV 2023 + 99 questões do PDF 4)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Resumo `4.6` (PDF 4, p. 115–118):** repete o que já está nos `###` acima (filiação automática × volitiva, idade mínima com a divergência 14 × 16 do facultativo, inscrição no CNIS, as cinco espécies de obrigatórios, segurado especial e os limites de 120, facultativo, dirigente sindical, aposentado que volta, várias atividades e excluídos). Não traz fato novo.
+
+> [!example]- Cobrado em prova — FGV 2023 (AFRFB, Q17) + 99 questões distintas do PDF 4
+> - **FGV 2023 — RFB (AFRFB, Q17, gab. D):** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q17]] — Humberto, **empresário**, exerce atividade remunerada, logo é <mark>segurado obrigatório</mark> (contribuinte individual), e, conforme a forma de atuação, a contribuição pode ficar a cargo da **fonte pagadora** (`Lei 10.666/2003, art. 4º`). Distratoras: recolher **necessariamente sobre o teto** (A); **facultativo** por não ter vínculo de emprego (B); recolhimento **opcional** salvo se MEI (C); **avulso** (E). A FGV cobrou a **classificação** do segurado e **quem recolhe**, não a lista de alíneas. Regra em [[P2 - Direito Previdenciário#MEI e quem recolhe pelo contribuinte individual: Q17 FGV 2023 (LC 123/2006, arts. 18-A e 18-C; LC 238/2026; Lei 10.666/2003, arts. 4º e 4º-A)]].
+> - **Inventário do `4.7` (`4. Segurados obrigatórios. Filiação.md`, L4.635 até o fim, p. 118–209; 99 distintos; 0 FGV):** 53 **inéditas do LDI (2026)**, 30 **Cespe/Cebraspe** (2013–2019), 14 **FCC** (2013–2018) e 2 adaptadas.
+> - **Temas por frequência:** facultativo (22) · excluídos do RGPS, servidor e RPPS (20) · segurado especial (14) · dependentes (11) · empregado (10) · contribuinte individual (10) · filiação e inscrição (5) · avulso (2) · doméstico (1) · beneficiários em geral (4).
+> - **Pegadinhas que se repetem:**
+>   - **Turismo rural** no imóvel do segurado especial: até **120 dias** por ano, não 180 (inédita LDI 3442, gab. errado; SEGEP-MA 4963).
+>   - **Outorga** por parceria, meação ou comodato: até **50%** do imóvel, não três quartos (inédita LDI 3467). Programa assistencial oficial **não** descaracteriza o segurado especial, nem o membro da família com atividade urbana, por si só (Cespe 8024 e 6627; FCC 4174).
+>   - **Pescador artesanal** é quem faz da pesca profissão habitual ou meio principal de vida; "de forma excepcional" é errado (inédita LDI 3428).
+>   - **Facultativo** pressupõe não exercer atividade que obrigue: o **preso** que trabalha para empresa é facultativo, não obrigatório (inédita LDI 3432), assim como o preso em atividade artesanal por conta própria e o bolsista em tempo integral (Cespe 6811); o **garimpeiro** é contribuinte individual, não facultativo (inédita LDI 3106).
+>   - **Síndico:** remunerado, inclusive pela **isenção da taxa condominial**, é **contribuinte individual**, não facultativo e não "fora do RGPS" (Cespe 8491, 7020 e 5431).
+>   - **Cartórios:** escrevente e auxiliar contratados pelo titular a partir de **21/11/1994** são empregados; o **titular** (oficial de registro) é **contribuinte individual**, e pô-lo no rol dos empregados torna o item errado (inédita LDI 3424; Cespe 8714 e 8732).
+>   - **Exterior:** é empregado o brasileiro ou estrangeiro **domiciliado e contratado no Brasil** para sucursal ou agência de empresa brasileira no exterior; dizer que "em caso algum" é empregado é errado (inédita LDI 3023). Empregado de **organismo internacional** amparado por regime próprio fica **fora** do RGPS (inédita LDI 3460).
+>   - **Aprendiz** é **empregado**: nem excluído (inédita LDI 3042) nem facultativo (Cespe 4345).
+>   - **Avulso:** ensacador de cacau é avulso e segurado obrigatório (FCC 3955).
+>   - **Servidor efetivo e militar** só ficam fora do RGPS **se amparados por RPPS** (FCC 1860, Matias e Catarina); o **aposentado** que volta a trabalhar contribui pela nova atividade (Cespe 1394); o **dirigente sindical** mantém o enquadramento anterior.
+
+- **Ponte:** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q17]] · [[P2 - Direito Previdenciário#Contribuinte individual: rural, garimpeiro, religioso, empresários e sócios, eventual, autônomo, cooperados e lista exemplificativa (Lei 8.212/1991, art. 12, V; RPS, art. 9º, V e § 15)]] · [[P2 - Direito Previdenciário#Empresa e empregador doméstico: mapa de cobrança (Q18, Q23 e Q24 FGV 2023 + 102 questões do PDF 5)]] (o mapa da Nota 05)
 
 ## Empresa e empregador doméstico
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 3]
