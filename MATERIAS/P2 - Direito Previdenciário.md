@@ -323,7 +323,7 @@ status: esqueleto
 - Ficha RFB/FGV (`nao-lido`): [[04 - Segurados Obrigatórios, Facultativos, Filiação e Inscrição]]
 
 ## Empresa e empregador doméstico
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 3]
 - Ficha RFB/FGV (`parcial`): [[05 - Empresa, Empregador Doméstico e Financiamento da Seguridade Social (GILRAT, FAP, CPRB, EBAS)]]
 
 ### Financiamento constitucional da Seguridade Social: proibições, contribuições residuais, imunidade EBAS, diferenciações, tempo mínimo e CBS (CF, art. 195)
@@ -657,6 +657,21 @@ status: esqueleto
 > **CF, art. 243, parágrafo único.** Todo e qualquer bem de valor econômico apreendido em decorrência do tráfico ilícito de entorpecentes e drogas afins e da exploração de trabalho escravo será confiscado e reverterá a fundo especial com destinação específica, na forma da lei. (Redação dada pela Emenda Constitucional nº 81, de 2014)
 
 - **Ponte:** [[P2 - Direito Previdenciário#Receitas da Seguridade Social, cobertura de déficit pela União, espécies de contribuições e bases de cálculo (Lei 8.212/1991, arts. 11 e 16; RPS, art. 214)]] (o art. 11, que lista as receitas) · [[P2 - Legislação Tributária Federal#PIS e COFINS]] · [[P2 - Legislação Tributária Federal#CSLL: base constitucional, princípios, contribuintes e imunidades (CF, art. 195, I, c, §§ 6º e 7º; Lei 7.689/1988, arts. 1º, 4º e 6º)]]
+
+### Empresa e empregador doméstico: mapa de cobrança (Q18, Q23 e Q24 FGV 2023 + 102 questões do PDF 5)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Resumo `5.14` (PDF 5, p. 167–172):** repete o que já está nos `###` acima (financiamento do art. 195, conceito de empresa e equiparados, bases e alíquotas dos segurados, contribuinte individual a 11% ou 20%, cooperativas, patronal, substitutivas, MEI, Simples, EBAS e doméstico). Não traz fato novo.
+
+> [!example]- Cobrado em prova — FGV 2023 (AFRFB, Q18, Q23 e Q24) + 102 questões distintas do PDF 5
+> - **FGV 2023 — RFB (AFRFB, Q18, gab. C):** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q18]] — autuação de empresa têxtil por enquadramento errado no RAT: o **enquadramento na CNAE** é o ponto relevante. Distratoras: falta competência ao Auditor-Fiscal e depende da Fiscalização do Trabalho (A); exige sempre diligência física no local (B); só vale para atividade insalubre (D); o lançamento é do INSS (E). Regra em [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]].
+> - **FGV 2023 — RFB (AFRFB, Q23, gab. E):** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q23]] — **pessoas físicas podem equiparar-se a empresa** (Lei 8.212, art. 15, p. u.). Distratoras: contribuições de empresa e de doméstico "idênticas" (A) ou de todas as empresas "análogas" (C), ignorando o 8,8% sobre o salário de contribuição e os regimes substitutivos; empregador doméstico como segurado obrigatório (B); prazo "dia 30" (D; o prazo é o **dia 20**, Lei 8.212, art. 30, V). Regra em [[P2 - Direito Previdenciário#Conceito previdenciário de Empresa, Equiparados a Empresa e Empregador Doméstico (Lei 8.212/1991, art. 15; RPS, art. 12)]].
+> - **FGV 2023 — RFB (AFRFB, Q24, gab. A):** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q24]] — o RAT incide sobre o **total da remuneração de empregados e avulsos**. Distratoras: risco preponderante somando todos os estabelecimentos (B; Súm. 351/STJ manda apurar por estabelecimento); regulamento dos graus de risco viola a legalidade (C; o STF afastou no RE 343.446); RAT não existe no meio rural e na agroindústria (D; lá ele vem como 0,1% sobre a receita); benefício acidentário condicionado ao recolhimento patronal (E). Regra no mesmo `###` da Q18.
+> - **Inventário do `5.15` (`5. Empresa e empregador doméstico- c.md`, L6.275–9.990; 103 blocos = 102 distintos; 0 FGV):** 26 **Cespe/Cebraspe** (INSS, PGE-PE, DPU, TRFs), 11 **FCC**, 14 **inéditas do LDI (2026)** e cerca de 50 itens **adaptados** para certo/errado (Cespe e Esaf).
+> - **Temas por frequência:** empregador doméstico (22) · contribuição dos segurados (20) · financiamento do art. 195 (20) · faturamento, lucro, prognósticos e importação (17) · patronal, RAT e FAP (14) · conceito de empresa e equiparados (14) · rural, agroindústria, futebol e CPRB (10) · MEI e Simples (4) · outras receitas do art. 27 (4).
+> - **Pegadinhas que se repetem:** base do doméstico = **salário de contribuição** (com teto), não "totalidade dos rendimentos" (inédita LDI, gab. errado); **40%** dos leilões da Receita Federal, não 50% nem 60% (Cespe e adaptadas); MEI com empregado paga **3%** patronal; empregador rural PF **1,3%** e segurado especial **1,2% + 0,1%**, não 2,1% (inédita LDI, gab. errado); instituição financeira paga patronal mais alta (22,5%); **sociedade de economia mista** paga os 20% comuns (inédita LDI, gab. D); associação com futebol profissional paga 5% da renda de **qualquer** espetáculo desportivo de que participe.
+
+- **Ponte:** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q18]] · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q23]] · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q24]] · [[P2 - Direito Previdenciário#Arrecadação e recolhimento: trabalhador avulso (OGMO × tomadora), inadimplente × sonegador e mapa de cobrança (Q22 FGV 2023 + 64 questões do PDF 7)]] (o mapa da Nota 07, com a Q22)
 
 ## Salário de contribuição
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]

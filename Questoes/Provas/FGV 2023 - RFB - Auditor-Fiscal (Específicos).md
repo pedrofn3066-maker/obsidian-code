@@ -362,8 +362,8 @@
 > > **(C)** A alíquota do RAT depende do grau de risco da atividade preponderante, que se apura pelo <mark style="background:#fff88f">enquadramento na CNAE</mark>. **(A)** e **(E)** tiram a competência da RFB; **(B)** exige diligência física sempre; **(D)** restringe a atividades insalubres.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Direito Previdenciário#Arrecadação e recolhimento das contribuições]] — marcado (tracker `[prova:: N]`; nota em esqueleto)
-> > **Fonte:** resolução própria (Lei 8.212/91, art. 22, II; Decreto 3.048/99); nota em esqueleto
+> > [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] — regra e distratoras; mapa de cobrança no `###` *Empresa e empregador doméstico: mapa de cobrança*
+> > **Fonte:** resolução própria (Lei 8.212/91, art. 22, II; Decreto 3.048/99); nota fichada (Nota 05, PDF 5)
 
 ### Q19
 
@@ -459,11 +459,11 @@
 > **Gabarito:** 🟩 E (oficial, definitivo) · **Minha resolução:** 🟩 E (concorda)
 >
 > > [!success] ✅ Resposta — E
-> > **(E)** O parágrafo único do art. 15 <mark style="background:#fff88f">equipara pessoas físicas a empresa</mark> para os encargos previdenciários. **(A)** e **(C)** dizem que as contribuições são iguais; **(B)** faz do empregador doméstico segurado obrigatório por essa condição; **(D)** troca o prazo (dia 7 do mês seguinte, pela LC 150/2015).
+> > **(E)** O parágrafo único do art. 15 <mark style="background:#fff88f">equipara pessoas físicas a empresa</mark> para os encargos previdenciários. **(A)** e **(C)** dizem que as contribuições são iguais; **(B)** faz do empregador doméstico segurado obrigatório por essa condição; **(D)** troca o prazo: as contribuições do empregador doméstico vencem no **dia 20** do mês seguinte (Lei 8.212/91, art. 30, V, redação da Lei 14.438/2022; o art. 35 da LC 150/2015 ainda diz dia 7 no Planalto).
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Direito Previdenciário#Empresa e empregador doméstico]] — marcado (tracker `[prova:: N]`; nota em esqueleto)
-> > **Fonte:** resolução própria (Lei 8.212/91, arts. 15, 24 e 30, V); nota em esqueleto
+> > [[P2 - Direito Previdenciário#Conceito previdenciário de Empresa, Equiparados a Empresa e Empregador Doméstico (Lei 8.212/1991, art. 15; RPS, art. 12)]] — regra e distratoras; mapa de cobrança no `###` *Empresa e empregador doméstico: mapa de cobrança*
+> > **Fonte:** resolução própria (Lei 8.212/91, arts. 15, 24 e 30, V); nota fichada (Nota 05, PDF 5)
 
 ### Q24
 
@@ -482,8 +482,8 @@
 > > **(A)** O RAT incide sobre <mark style="background:#fff88f">o total das remunerações de empregados e avulsos</mark>. **(B)** soma os estabelecimentos (o STJ apura por estabelecimento); **(C)** vê ofensa à legalidade que o STF afastou; **(D)** exclui o meio rural; **(E)** condiciona o benefício ao recolhimento.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Direito Previdenciário#Arrecadação e recolhimento das contribuições]] — marcado (tracker `[prova:: N]`; nota em esqueleto)
-> > **Fonte:** resolução própria (Lei 8.212/91, art. 22, II; Súm. 351/STJ; RE 343.446); nota em esqueleto
+> > [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] — regra e distratoras; mapa de cobrança no `###` *Empresa e empregador doméstico: mapa de cobrança*
+> > **Fonte:** resolução própria (Lei 8.212/91, art. 22, II; Súm. 351/STJ; RE 343.446); nota fichada (Nota 05, PDF 5)
 
 ### Q25
 

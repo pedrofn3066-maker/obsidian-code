@@ -4,7 +4,7 @@ concurso: RFB
 banca: FGV
 disciplina: Direito Previdenciário
 prioridade: alta
-status: parcial
+status: fichado
 fontes:
   - inbox/RFB/Direito-Previdenciario/5. Empresa e empregador doméstico- c.pdf
   - inbox/RFB/Direito-Previdenciario/md/5. Empresa e empregador doméstico- c.md
@@ -13,7 +13,7 @@ atualizado: 2026-12-06
 
 # 05 - Empresa, Empregador Doméstico e Financiamento da Seguridade Social (GILRAT, FAP, CPRB, EBAS)
 
-Nota temática em absorção para [[P2 - Direito Previdenciário]] (**Lotes A, B e C gravados em 06/12/2026** — `5.1` a `5.13`, L70–5.990 [cobrindo Q18, Q23 e Q24]; falta o Lote D `5.14`–`5.15` + vínculo de Q18, Q23 e Q24).
+Nota temática em absorção para [[P2 - Direito Previdenciário]] (**fichada em 06/12/2026, Lotes A a D** — `5.1` a `5.15`, L70–9.990; Q18, Q23 e Q24 vinculadas na nota e na prova resolvida).
 
 ## Pontes no cofre
 
@@ -31,7 +31,7 @@ Nota temática em absorção para [[P2 - Direito Previdenciário]] (**Lotes A, B
 - Disposições constitucionais de financiamento (`5.1`), conceito de empresa/equiparados/empregador doméstico (`5.2` — **Q23 AFRFB 2023**) e receitas/bases de cálculo (`5.3`) — **gravados no Lote A**
 - Contribuição dos segurados (`5.4`) e das empresas + **GILRAT/SAT, FAP e adicional aposentadoria especial** (`5.5` — **Q18 e Q24 AFRFB 2023**) — **gravados no Lote B**
 - Diferenciadas, CPRB, MEI, Simples Nacional, EBAS, empregador doméstico, não previdenciárias e outras fontes (`5.6`–`5.13`) — **gravados no Lote C** (3 `###`, conferidos no Planalto em 06/12/2026)
-- Resumo (`5.14`), questões comentadas (`5.15`) e vínculo de Q18, Q23 e Q24 — pendentes no Lote D
+- Resumo (`5.14`), questões comentadas (`5.15`) e vínculo de Q18, Q23 e Q24 — **gravados no Lote D** (`###` *Empresa e empregador doméstico: mapa de cobrança*; `[prova:: 3]` no `##`; na prova resolvida, os links das três questões foram repontados e a resolução da Q23 (D) corrigida para o prazo do dia 20)
 
 ## Trechos literais conferidos
 
@@ -45,7 +45,7 @@ Nota temática em absorção para [[P2 - Direito Previdenciário]] (**Lotes A, B
 
 ## Pendências de leitura
 
-- Concluir o **Lote D** (`5.14`–`5.15` + vínculo de Q18, Q23 e Q24) antes de alterar para `fichado`.
+- Conferir na fonte oficial: `LC 187/2021` (EBAS), `LC 211/2024` (SPVAT), `LC 238/2026` (MEI, art. 18-C, § 2º) e `Lei 11.457/2007`, art. 3º (3,5% ao FUNDAF).
 
 ## Atualizações posteriores ao PDF (Lote C)
 
