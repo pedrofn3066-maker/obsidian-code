@@ -1323,16 +1323,3311 @@ status: esqueleto
 
 ## IRPF
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-- Ficha RFB/FGV (`nao-lido`): [[03 - IRPF - Contribuintes, Rendimentos, Regimes, Altas Rendas e Dividendos]]
+- Ficha RFB/FGV (`fichado`, PDFs 6 a 8 gravados em 06/12/2026): [[03 - IRPF - Contribuintes, Rendimentos, Regimes, Altas Rendas e Dividendos]]
+
+> [!info]- Fonte do bloco
+> **Lastro:** *IRPF – Parte 1* (`6. IRPF – Parte 1.pdf`, 43 págs.), *IRPF – Parte 2* (`7. IRPF – Parte 2.pdf`, 89 págs.) e *IRPF – Parte 3* (`8. IRPF – Parte 3.pdf`, 103 págs., lotes A e B em 06/12/2026), Estratégia, Prof. Fábio Dutra, páginas citadas. Nos headings do PDF 8, as páginas citadas são as dele.
+> **Texto literal:** **RIR/2018 (Decreto 9.580/2018)** (arts. 1º a 63, 684, 702 a 705 e 918), **Lei 9.249/1995** (arts. 10, na redação da **Lei 15.270/2025**, e 22), **Lei 11.033/2004** (art. 3º, c/ Leis 14.130/2021 e 14.754/2023) e **Lei 11.053/2004** (art. 1º, c/ **Lei 14.803/2024**), conferidos na redação vigente do Planalto em 06/12/2026 (cópias em `.vault-meta/leis/`). Do PDF 8: **Lei 9.250/1995** (arts. 3º-A, 4º, 6º-A, 8º, 9º, 10, 11-A, 12 a 14, 16-A e 16-B) e **RIR/2018** (arts. 66 a 80, 115, 118 a 121, 153, 902, 909, 910 e 917), também do Planalto.
+> **Só pelo PDF (sem conferência direta na fonte oficial):** do PDF 8, **tabelas progressivas de 2026** (Lei 11.482/2007, art. 1º, não baixada), **IN RFB 1.500/2014** (arts. 22, 53, 62, 65, 72, 80, 92, 104 e 105, inclusive os limites de 6%/7%/3% das INs 2.141/2023 e 2.299/2025), **IN RFB 1.585/2015**, **INs RFB 2.043/2021, 2.181/2024 e 2.060/2021** (fim da DIRF), **PN Cosit 1/2002**, **IN SRF 208/2002** (arts. 35 e 36) e a IN anual da **obrigatoriedade da DIRPF** (exercício de 2025); dos PDFs 6 e 7, **IN SRF 208/2002** (PDF 6, p. 5, 7 e 9–11), **IN SRF 81/2001** (PDF 6, p. 17–19), **IN SRF 599/2005** (PDF 7, p. 22 e 24), **IN RFB 1.500/2014** e **IN RFB 1.645/2016** (PDF 7, p. 10, 13, 28–30 e 34–35), **MP 2.158-35/2001** (arts. 63, § 2º, e 65, PDF 7, p. 38–39), *Perguntas e Respostas* da RFB sobre dividendos no Simples (PDF 7, p. 19), pareceres PGFN/Cosit e ementas/súmulas do STJ citados.
+
+> [!example]- Cobrado em prova
+> - **FGV 2023, RFB — Auditor-Fiscal (Q35):** alienação de criptomoedas por R$ 30.000,00 no mês, abaixo do limite mensal de R$ 35.000,00 para bens e direitos de pequeno valor → ganho de capital **isento** (certa, A; erradas somam errado o limite ou negam o FG) → [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q35]], lupa em [[#IRPF: isenções no mercado financeiro e na alienação de bens e imóveis (RIR/2018, art. 35, IV a VI; Lei 11.033/2004, art. 3º)]].
+> - **FGV 2023, RFB — Analista-Tributário (p. 69–70):** único rendimento **não** qualificado como isento/NT entre as opções → **pensão paga à viúva acometida por moléstia profissional** após a concessão (certa, C: o art. 35, II, "c", exclui expressamente a moléstia profissional na pensão; isentos: previdência privada e assistência médica pagas pelo empregador, créditos PIS/PASEP e ganho líquido em ações até R$ 20.000,00/mês) → [[#IRPF: isenções previdenciárias — maiores de 65 anos e doenças graves (RIR/2018, art. 35, II e §§ 3º e 4º; Súmula STJ 627)]].
+> - **FGV 2023, RFB — Analista-Tributário (p. 70–71):** tabelião e leiloeiro público não remunerados pelo erário → ambos têm suas rendas tributadas obrigatoriamente pelo **IRPF** (trabalho não assalariado, RIR/2018, art. 38, IV e V), sem opção pelo IRPJ (certa, E) → [[#IRPF: trabalho não assalariado, transporte de carga/passageiros e garimpeiros (RIR/2018, arts. 38 a 40)]].
+> - **FGV 2024, Câmara dos Deputados — Analista Tributação (p. 65–66):** cidadã italiana residente no Ceará com apartamento alugado em Roma → aluguéis na Itália são tributados pelo IRPF no Brasil pela condição de **residente** e pelo princípio da **universalidade** (certa, A; errada D ao atribuir à generalidade; errada C pois o Brasil admite compensar imposto pago no exterior na forma da lei; errada E por exigir naturalização) → [[#IRPF: contribuintes, residentes × não residentes e regimes de apuração (RIR/2018, arts. 1º e 2º; IN SRF 208/2002)]].
+> - **FGV 2023 e 2024, Câmara dos Deputados e Pref. Macaé (3 questões, p. 64–65 e 76–79):** rol taxativo de doenças graves da Lei 7.713/1988 (art. 6º, XIV; RIR, art. 35, II, "b") inclui **esclerose múltipla**, **doença de Paget**, **tuberculose ativa** e **fibrose cística**, mas **não** inclui perda auditiva bilateral, amputação de mão, hemiparesia, doença de Chagas nem **AVC** (nem Alzheimer, CESPE INSS 2024, p. 61); a isenção vale **mesmo para doença contraída depois da aposentadoria**, exige laudo de **serviço médico oficial** e tem prazo de validade fixado nas moléstias passíveis de controle (art. 35, § 3º) → [[#IRPF: isenções previdenciárias — maiores de 65 anos e doenças graves (RIR/2018, art. 35, II e §§ 3º e 4º; Súmula STJ 627)]].
+> - **FGV 2023, OAB (p. 71–72):** convenção coletiva rebatizando remuneração de plantão de fim de semana como "indenização de plantões" → incide IRPF na fonte normalmente, pois a incidência independe da denominação (CTN, art. 43, § 1º; RIR, art. 34) e CCT não cria isenção → [[#IRPF: rendimentos tributáveis do trabalho, férias, *fringe benefits* e avulso portuário (RIR/2018, art. 36; Súmulas STJ 125, 136 e 386)]].
+> - **FGV 2022, Senado Federal — Direito Tributário (PDF 6, p. 32–33):** menor de 14 anos com renda de YouTube e pais divorciados com guarda judicial da mãe → pode declarar **em conjunto com a mãe**, como dependente dela, **mesmo recebendo remuneração mensal maior** (certa, D) → [[#IRPF: menores, outros incapazes e alimentos (RIR/2018, arts. 3º e 4º; STF, ADI 5.422)]].
+> - **Outras bancas e inéditas dos PDFs 6 e 7:**
+>   - **CESPE 2025 (PF e STM), 2023 (TJ-SC) e 2021 (Funpresp):** auxílio-alimentação em pecúnia de servidor federal civil ativo é **isento** (art. 35, I, "b", p. 59); férias proporcionais indenizadas e 1/3 são isentos (Súm. 386, p. 60); complementação temporária de aposentadoria é, em regra, **tributável** (p. 60–61); venda de veículo por valor **inferior** ao de aquisição é caso de **não incidência** (ausência de ganho de capital), não de isenção (p. 67); imóvel recebido por herança não exige atualização a valor de mercado (p. 76).
+>   - **Inéditas (PDF 6, p. 5–42; PDF 7, p. 30–31, 57–59 e 79–87):** parcela isenta dos ≥ 65 anos aplica-se **sem prejuízo** da 1ª faixa da tabela e **não** alcança salário do trabalho ativo (p. 31 e 85–86); remessa ao exterior para gastos pessoais de viagem **não é isenta** — tem alíquota reduzida (p. 31); 10% no transporte de carga é **percentual da base tributável**, não alíquota (p. 57–58, e deixou de ser 40%, p. 84); salário-educação é tributável (p. 58); multa por rescisão de locação **entra** como aluguel tributável, ao contrário de IPTU, sublocação, cobrança e condomínio (p. 81); mera intermediação de animais/produtos agrícolas não é atividade rural (p. 82); isenção de valor locativo cedido gratuitamente vai só até cônjuge e parentes de **1º grau**, não 2º grau (p. 84–85); VGBL (seguro de vida com cobertura por sobrevivência) tributa no resgate apenas a **diferença positiva** sobre os prêmios pagos, não o total (p. 87).
+>   - **PDF 8 (CESPE PF e Embrapa 2025, VUNESP TJ-SP 2024, AOCP SEAD-GO 2022 e inéditas, p. 22–23, 42–44, 73–74 e 82–103):** 1ª quota do parcelamento no mês da entrega (p. 82); alíquotas da tabela são 0, 7,5, 15, 22,5 e 27,5% (p. 82–83); exames laboratoriais dedutíveis sem limite (p. 84); desconto simplificado dispensa comprovação e vale para qualquer renda, 20% de R$ 33.936,00 = R$ 6.787,20 (p. 84 e 90–91); vários pagamentos da mesma fonte no mês somam-se para a alíquota (p. 86); notário e registrador são tributados na PF, com carnê-leão e livro-caixa, **sem** opção por lucro real ou presumido (p. 86–87); aluguel de PF vai ao carnê-leão no regime anual e aluguel pago por PJ é retenção por antecipação, não exclusiva (p. 22–23); exclusivo na fonte não é antecipação (p. 43–44); empregador doméstico não deduz mais contribuição e instrução é dedução da base, não do imposto (p. 42–43); parcela isenta dos 65+ não é dedução, não compõe a soma (Lei 9.250, art. 8º, § 1º, p. 99); PLR e 13º são exclusivos na fonte, JCP não é definitivo, prêmios em bens também são exclusivos (p. 97–98); dividendos acima de R$ 50 mil retêm 10% sobre o **total**, com recálculo no mês, e a tributação mínima só chega a 10% a partir de R$ 1,2 milhão (p. 73–74) → headings do PDF 8 (regimes, carnê-leão, deduções, exclusiva, definitiva e altas rendas).
+>
+> ⚠️ **Falhas das questões comentadas nos PDFs 6 a 8 (corrigidas aqui):**
+> - **PDF 6, Questão 4001357269 (p. 41–42):** dá como corretos dispositivos do **RIR/1999 revogado** (como o prazo fixo de "30 dias" para comunicar mudança de residência; no art. 28 do RIR/2018 o prazo é fixado pela RFB).
+> - **PDF 7, Questão 4002567683 (IDIB 2024, p. 63–64):** o gabarito e o comentário afirmam que o aposentado "curado do câncer volta a pagar IRPF conforme a Súmula 627 do STJ", **invertendo** a jurisprudência consolidada do STJ na própria **Súmula 627** (que assegura a concessão **e a manutenção** da isenção sem exigir contemporaneidade dos sintomas nem recidiva).
+> - **PDF 7, Questão 4001357343 (p. 88):** o comentário diz que o prazo de opção pelo regime regressivo da previdência privada é "o último dia do mês subsequente ao ingresso", regra **revogada pela Lei 14.803/2024** (como a própria p. 41 do PDF expõe: hoje a opção vai **até a obtenção do benefício ou a requisição do 1º resgate**).
+> - **PDF 8, Questão 4002567714 (CENTEC 2022, p. 92–93):** o comentário calcula a base em R$ 37.349,66 (R$ 52.000,00 − R$ 14.650,34), que não está entre as alternativas, e escolhe a E (R$ 38.349,66) dizendo que os remédios seriam dedutíveis. O raciocínio não fecha: deduzir remédios **diminuiria** a base, e medicamento de farmácia não é dedutível (RIR, art. 73). Não use o gabarito dessa questão.
+
+### IRPF: contribuintes, residentes × não residentes e regimes de apuração (RIR/2018, arts. 1º e 2º; IN SRF 208/2002)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- São contribuintes do IRPF tanto os **residentes** quanto os **não residentes** no Brasil, <mark>sem distinção de nacionalidade, sexo, idade, estado civil ou profissão</mark>, bem como as pessoas físicas que perceberem rendimentos de bens de que <mark>tenham a posse como se lhes pertencessem</mark> (RIR/2018, art. 1º, caput e §§ 1º e 2º) (p. 3–4 e 6–7).
+- O que muda entre residente e não residente é a **extensão territorial da base** e o **regime de cobrança** (p. 4, 6–7 e 11):
+
+Alcance territorial e regime por condição do contribuinte:
+
+| Condição da PF | Fontes alcançadas pelo IRPF | Regime de tributação e DIRPF |
+| --- | --- | --- |
+| **Residente no Brasil** | Situadas **no País** e **no exterior** (universalidade) | Ajuste anual (antecipação mensal + DAA), exclusiva na fonte ou definitiva; **entrega DIRPF** se enquadrado |
+| **Não residente** | **Apenas** fontes situadas **no País** | Tributação **exclusiva na fonte** ou **definitiva**; **não entrega DIRPF** (DAA) |
+
+- **Três regimes de apuração no IRPF (p. 4):** **(1) ajuste anual** (imposto devido à medida que os rendimentos são percebidos, a título de antecipação mensal, com ajuste na DAA/DIRPF — RIR/2018, art. 2º); **(2) tributação exclusiva na fonte**; e **(3) tributação definitiva** (ex.: ganho de capital). ⚠️ Rendimentos sujeitos à tributação exclusiva ou definitiva **são informados** na DAA do residente, mas <mark>não integram a base do ajuste</mark> (p. 4).
+- **Quem é residente no Brasil (IN SRF 208/2002, art. 2º, citado no PDF, p. 5):**
+  - **(I)** reside no Brasil em caráter permanente;
+  - **(II)** ausenta-se para prestar serviços como **assalariada a autarquias ou repartições do Governo brasileiro** no exterior;
+  - **(III)** ingressa no Brasil: **(a)** com **visto permanente**, na data da chegada; **(b)** com **visto temporário**: **(1)** para trabalhar **com vínculo empregatício** (na chegada); **(2)** na data em que complete <mark>184 dias, consecutivos ou não</mark>, de permanência no Brasil, dentro de um período de **até 12 meses**; **(3)** na data da obtenção de visto permanente ou de vínculo empregatício, se anterior aos 184 dias;
+  - **(IV)** brasileira que adquiriu condição de não residente e retorna ao País com **ânimo definitivo**, na data da chegada;
+  - **(V)** ausenta-se em caráter temporário, ou retira-se em caráter permanente **sem entregar a Comunicação de Saída Definitiva do País (CSDP)**, <mark>durante os primeiros 12 meses consecutivos de ausência</mark> (p. 5).
+- **Quem é não residente no Brasil (IN SRF 208/2002, art. 3º, citado no PDF, p. 7):** **(I)** não reside em caráter permanente nem se enquadra nas hipóteses de residente; **(II)** retira-se em caráter permanente, **na data da saída**, com entrega da CSDP ou da DSDP; **(III)** na condição de não residente, ingressa para prestar serviços como **funcionária de órgão de governo estrangeiro** situado no País; **(IV)** ingressa com visto temporário (sem vínculo) e permanece **até 183 dias**, consecutivos ou não, em até 12 meses (ou até a véspera do visto permanente / vínculo empregatício, se anterior); **(V)** ausenta-se em caráter temporário, <mark>a partir do dia seguinte àquele em que complete 12 meses consecutivos de ausência</mark> (13º mês) (p. 7 e 11).
+
+> [!quote]- Texto literal: RIR/2018 (Decreto 9.580/2018), arts. 1º e 2º (Planalto, vigente)
+> Art. 1º As pessoas físicas que perceberem renda ou proventos de qualquer natureza, inclusive rendimentos e ganhos de capital, são contribuintes do imposto sobre a renda, sem distinção de nacionalidade, sexo, idade, estado civil ou profissão (Lei nº 4.506, de 30 de novembro de 1964, art. 1º; Lei nº 5.172, de 25 de outubro de 1966 - Código Tributário Nacional, art. 43 e art. 45; Lei nº 7.713, de 22 de dezembro de 1988, art. 2º; Lei nº 8.383, de 30 de dezembro de 1991, art. 4º; e Lei nº 9.250, de 26 de dezembro de 1995, art. 3º, parágrafo único).
+> § 1º São também contribuintes as pessoas físicas que perceberem rendimentos de bens de que tenham a posse como se lhes pertencessem, de acordo com a legislação em vigor (Lei nº 5.172, de 1966 - Código Tributário Nacional, art. 43 e art. 45).
+> § 2º As pessoas físicas residentes no exterior terão suas rendas e seus proventos de qualquer natureza, inclusive os ganhos de capital, percebidos no País tributados de acordo com as disposições contidas nos Capítulos V e VI do Título I do Livro III.
+>
+> Art. 2º O imposto sobre a renda será devido à medida que os rendimentos e os ganhos de capital forem percebidos, observado o disposto no art. 78 (Lei nº 8.134, de 27 de dezembro de 1990, art. 2º).
+
+> [!quote]- Texto literal: IN SRF 208/2002 — conceitos de residente e não residente (PDF, p. 5 e 7)
+> Considera-se residente no Brasil a pessoa física:
+> I - que resida no Brasil em caráter permanente;
+> II - que se ausente para prestar serviços como assalariada a autarquias ou repartições do Governo brasileiro situadas no exterior;
+> III - que ingresse no Brasil: a) com visto permanente, na data da chegada; b) com visto temporário: 1. para trabalhar com vínculo empregatício; 2. na data em que complete 184 dias, consecutivos ou não, de permanência no Brasil, dentro de um período de até doze meses; 3. na data da obtenção de visto permanente ou de vínculo empregatício, se ocorrida antes de completar 184 dias, consecutivos ou não, de permanência no Brasil, dentro de um período de até doze meses;
+> IV - brasileira que adquiriu a condição de não residente no Brasil e retorne ao País com ânimo definitivo, na data da chegada;
+> V - que se ausente do Brasil em caráter temporário, ou se retire em caráter permanente do território nacional sem entregar a Comunicação de Saída Definitiva do País, durante os primeiros doze meses consecutivos de ausência.
+>
+> Considera-se não residente no Brasil a pessoa física:
+> I - que não resida no Brasil em caráter permanente e não se enquadre nas hipóteses estudadas que caracterizam a pessoa como residente;
+> II - que se retire em caráter permanente do território nacional, na data da saída, com a entrega da Declaração de Saída Definitiva do País ou da Comunicação de Saída Definitiva do País;
+> III - que, na condição de não residente, ingresse no Brasil para prestar serviços como funcionária de órgão de governo estrangeiro situado no País;
+> IV - que ingresse no Brasil com visto temporário: a) e permaneça até 183 dias, consecutivos ou não, em um período de até doze meses; b) até o dia anterior ao da obtenção de visto permanente ou de vínculo empregatício, se ocorrida antes de completar 184 dias, consecutivos ou não, de permanência no Brasil, dentro de um período de até doze meses;
+> V - que se ausente do Brasil em caráter temporário, a partir do dia seguinte àquele em que complete doze meses consecutivos de ausência.
+
+> [!tip]- Lupa: residente × não residente nos casos de fronteira
+> **A ideia em uma frase:** a nacionalidade nunca decide; decide a **residência fiscal**, que puxa toda a renda mundial para o IRPF.
+> **Passo a passo:** (1) ignore o passaporte (japonês residente no Brasil tributa aqui até a aposentadoria do Japão; alemão residente nos EUA só tributa o aluguel do imóvel no Rio, p. 4 e 6). (2) Entrou no Brasil? Visto permanente ou visto temporário **com vínculo empregatício** → residente **na chegada**; visto temporário **sem vínculo** → não residente até 183 dias, virando residente no **184º dia** (consecutivos ou não, em 12 meses). (3) Saiu do Brasil? Com CSDP em saída permanente → não residente **na saída**; sem CSDP (ou saída temporária) → continua residente por **12 meses consecutivos**, virando não residente só no **13º mês**.
+> **O erro clássico:** exigir dias **consecutivos** na entrada (na entrada os 183/184 dias são **consecutivos ou não** em 12 meses; já os 12 meses de ausência na saída são **consecutivos**); dizer que não residente "não é contribuinte do IRPF" quando aufere renda de fonte brasileira.
+
+> [!info]- Ponte
+> - [[P2 - Legislação Tributária Federal#IR: capacidade contributiva, pessoalidade, generalidade, universalidade e progressividade (CF, arts. 145, § 1º, e 153, § 2º, I)]]: a universalidade (*worldwide income*) dos residentes e a generalidade do art. 1º do RIR/2018.
+> - [[P2 - Legislação Tributária Federal#IR: base de cálculo e contribuintes (CTN, arts. 44 e 45)]]: o possuidor dos bens produtores de renda como contribuinte (CTN, art. 45, caput).
+
+### IRPF: transferência de residência — chegada ao País, saída definitiva ou temporária e ausentes a serviço do Brasil (RIR/2018, arts. 14 a 19, 37, 684 e 918)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Transferência de residência para o Brasil (RIR/2018, arts. 16 a 18, p. 8–9):**
+  - **Visto permanente (art. 16):** tributado como residente sobre os fatos geradores **a partir da data da chegada** (declara os rendimentos entre a chegada e 31/12).
+  - **Visto temporário com vínculo empregatício (art. 17, I):** tributado como residente **a partir da data da chegada**.
+  - **Visto temporário por qualquer outro motivo (art. 17, II e p. u.):** se permanecer por **mais de 183 dias** (consecutivos ou não, em 12 meses contados de qualquer chegada), tributado como residente sobre os fatos geradores **a partir do dia subsequente** ao que completar os 183 dias (**184º dia**), ou na data em que obtiver visto permanente ou vínculo empregatício, o que ocorrer primeiro; antes disso, os rendimentos no País são tributados como de não residente.
+  - **Chegada e saída definitiva no mesmo ano-calendário (art. 18):** aplicam-se as regras da saída definitiva (art. 14) (p. 8).
+- **Transferência de residência para o exterior (RIR/2018, arts. 14 e 918; IN SRF 208/2002, p. 9–11):** o retirante cumpre **duas obrigações acessórias inconfundíveis** (entregar a CSDP <mark>não dispensa</mark> a DSDP, p. 10):
+
+Obrigações na saída do País:
+
+| Obrigação | Prazo na saída permanente | Prazo na saída temporária que vira não residência (após 12 meses consecutivos) | Pagamento do imposto e demais créditos |
+| --- | --- | --- | --- |
+| **Comunicação de Saída Definitiva (CSDP)** | Da data da saída até o <mark>último dia de fevereiro</mark> do ano-calendário subsequente | Da data da caracterização (fim dos 12 meses) até o <mark>último dia de fevereiro</mark> do ano-calendário subsequente | — |
+| **Declaração de Saída Definitiva (DSDP)** | Até o <mark>último dia útil de abril</mark> do ano-calendário subsequente ao da saída (período de 1º/1 até a véspera da saída + anos anteriores pendentes) | Até o <mark>último dia útil de abril</mark> do ano-calendário subsequente ao da caracterização | Em <mark>quota única</mark> até o prazo da DSDP; demais créditos não quitados reputam-se **vencidos nessa data**, salvo prazo menor (art. 918) |
+
+- **Cálculo e efeitos pós-saída (RIR/2018, art. 14, §§ 1º a 3º):** na DSDP o imposto usa a **soma das tabelas progressivas mensais** dos meses abrangidos no ano-calendário; após a saída definitiva, rendimentos no País sofrem tributação exclusiva na fonte ou definitiva; **sem entregar a declaração/comunicação**, o contribuinte segue tributado como **residente nos primeiros 12 meses** (alcançando renda no exterior) e como não residente só **a partir do 13º mês** (p. 10–11).
+- **Ausentes no exterior a serviço do País (RIR/2018, arts. 15, 37 e 684; IN RFB 1.500/2014, art. 5º, XVI, p. 5 e 11):** PF assalariada em moeda estrangeira por **autarquias ou repartições do Governo brasileiro** no exterior **mantém a condição de residente** (entrega DAA normal), mas <mark>apenas 25% dos rendimentos do trabalho assalariado são tributáveis</mark> (**75% isentos**), convertidos pelo dólar de **compra** do Bacen do **último dia útil da 1ª quinzena do mês anterior** ao pagamento.
+  - ⚠️ <mark style="background:rgba(255,0,0,0.25)">Ficam fora desse regime</mark>: o empregado de **empresa pública ou sociedade de economia mista** a serviço específico da empresa no exterior e o **contratado local** de representações diplomáticas (p. 11).
+
+> [!quote]- Texto literal: RIR/2018, arts. 14 a 19, 37, 684 e 918 (Planalto, vigente)
+> Art. 14. Os residentes no País que se retirarem em caráter definitivo do território nacional no curso de um ano-calendário, além da declaração correspondente aos rendimentos do ano-calendário anterior, ficam sujeitos à apresentação da Declaração de Saída Definitiva do País correspondente aos rendimentos e aos ganhos de capital percebidos no período de 1º de janeiro até o dia anterior à data da saída do País, observado o disposto no art. 918 (Lei nº 3.470, de 28 de novembro de 1958, art. 17, caput e § 2º).
+> § 1º O imposto sobre a renda devido será calculado por meio da utilização dos valores correspondentes à soma das tabelas progressivas mensais relativas aos meses do período abrangido pela tributação no ano-calendário (Lei nº 9.250, de 1995, art. 15).
+> § 2º Os rendimentos e os ganhos de capital percebidos após a data da saída definitiva do País ficarão sujeitos à tributação exclusiva na fonte ou definitiva, na forma estabelecida no Capítulo V do Título I do Livro III, e, quando couber, na forma estabelecida neste Livro (Lei nº 3.470, de 1958, art. 17, § 3º; e Lei nº 9.249, de 26 de dezembro de 1995, art. 18).
+> § 3º As pessoas físicas que se ausentarem do território nacional sem apresentar a Declaração de Saída Definitiva do País terão seus rendimentos tributados como residentes no País, durante os primeiros doze meses de ausência, observado o disposto no § 1º, e, a partir do décimo terceiro mês, na forma estabelecida no Capítulo V do Título I do Livro III (Decreto-Lei nº 5.844, de 1943, art. 97, caput, alínea “b”, e Lei nº 3.470, de 1958, art. 17).
+>
+> Art. 15. As pessoas físicas residentes no território nacional, ausentes no exterior a serviço do País, que recebam rendimentos do trabalho assalariado, em moeda estrangeira, de autarquias ou de repartições do Governo brasileiro situadas no exterior, ficam sujeitas à tributação na forma estabelecida no parágrafo único do art. 37 e no art. 684 (Lei nº 9.250, de 1995, art. 5º, caput).
+>
+> Art. 16. As pessoas físicas que ingressarem no País com visto permanente ficam sujeitas ao imposto sobre a renda como residentes no País em relação aos fatos geradores ocorridos a partir da data de sua chegada (Lei nº 9.718, de 27 de novembro de 1998, art. 12, caput, inciso II).
+> Parágrafo único. Serão declarados os rendimentos e os ganhos de capital percebidos entre a data da chegada e o último dia do ano-calendário (Decreto-Lei nº 5.844, de 1943, art. 61, parágrafo único).
+>
+> Art. 17. Fica sujeita à tributação do imposto sobre a renda, como residente, a pessoa física proveniente do exterior que ingressar no País com visto temporário (Lei nº 9.718, de 1998, art. 12, caput, inciso I):
+> I - para trabalhar, com vínculo empregatício, em relação aos fatos geradores ocorridos a partir da data de sua chegada; ou
+> II - por qualquer outro motivo, e permanecer por período superior a cento e oitenta e três dias, consecutivos ou não, contados, no intervalo de doze meses, da data de qualquer chegada, em relação aos fatos geradores ocorridos a partir do dia subsequente àquele em que se completar o referido período de permanência.
+> Parágrafo único. Os rendimentos percebidos no território nacional pelas pessoas de que trata o inciso II do caput serão tributados como aqueles de não residentes, nos termos estabelecidos no art. 741, durante o período anterior àquele em que se completar o período de permanência no País, apurado de acordo com o disposto no referido artigo, ou até a data da obtenção de visto permanente ou de vínculo empregatício, o que ocorrer primeiro.
+>
+> Art. 18. As pessoas que, no curso de um ano-calendário, passarem à condição de residente no País e, nesse mesmo ano-calendário, deixarem o território nacional, em caráter definitivo, ficarão sujeitas à tributação nos termos estabelecidos no art. 14.
+>
+> Art. 19. A Secretaria da Receita Federal do Brasil do Ministério da Fazenda editará as normas quanto às obrigações acessórias decorrentes da aplicação do disposto nesta Seção (Lei nº 9.718, de 1998, art. 12, parágrafo único).
+>
+> Art. 37. Na hipótese de rendimentos do trabalho assalariado recebidos em moeda estrangeira por servidores ausentes no exterior a serviço do País de autarquias ou de repartições do Governo brasileiro situadas no exterior, consideram-se tributáveis vinte e cinco por cento do total recebido (Lei nº 9.250, de 1995, art. 5º, caput, e § 3º).
+> Parágrafo único. Os rendimentos serão convertidos em reais por meio da utilização do valor do dólar dos Estados Unidos da América divulgado para compra pelo Banco Central do Brasil para o último dia útil da primeira quinzena do mês anterior ao do pagamento do rendimento (Lei nº 9.250, de 1995, art. 5º, § 1º).
+>
+> Art. 684. As pessoas físicas residentes no País que recebam rendimentos de trabalho assalariado, em moeda estrangeira, de autarquias ou de repartições do Governo brasileiro, situadas no exterior, ficam sujeitas ao imposto sobre a renda na fonte, calculado de acordo com as tabelas progressivas constantes do art. 677 (Lei nº 9.250, de 1995, art. 5º, caput).
+> § 1º Os rendimentos em moeda estrangeira serão convertidos em reais, por meio da utilização do valor do dólar dos Estados Unidos da América estabelecido para compra pelo Banco Central do Brasil para o último dia útil da primeira quinzena do mês anterior ao do pagamento do rendimento (Lei nº 9.250, de 1995, art. 5º, § 1º).
+> § 2º A base de cálculo do imposto sobre a renda corresponde a vinte e cinco por cento do total dos rendimentos do trabalho assalariado recebidos nas condições estabelecidas neste artigo (Lei nº 9.250, de 1995, art. 5º, § 3º).
+>
+> Art. 918. O pagamento do imposto sobre a renda nas hipóteses de saída definitiva do País e de encerramento de espólio deverá ser efetuado na data prevista para a entrega da respectiva declaração de rendimentos (Lei nº 8.218, de 1991, art. 29).
+> Parágrafo único. São considerados vencidos, na data a que se refere o caput, os prazos para pagamento dos débitos existentes.
+
+> [!tip]- Lupa: CSDP × DSDP e quem entra na regra dos 25%
+> **A ideia em uma frase:** a Comunicação (fevereiro) avisa que saiu para cortar a residência já na saída; a Declaração (abril) fecha a conta em quota única.
+> **Passo a passo:** (1) saiu em definitivo e entregou CSDP até o último dia de fevereiro seguinte → não residente desde a data da saída; entrega DSDP e paga tudo em **quota única** até o último dia útil de abril seguinte (sem parcelamento em quotas!). (2) Saiu sem comunicar (ou saiu temporariamente e não voltou) → fica **12 meses consecutivos** tributando renda mundial como residente; completados os 12 meses, caracteriza-se não residente e abre os prazos de CSDP (fevereiro seguinte) e DSDP (abril seguinte). (3) Está no exterior a serviço oficial? Confira o empregador: União/autarquia → residente com base reduzida a **25%**; Petrobras/Banco do Brasil (SEM/EP) ou contratado local → **fora** do benefício (p. 5 e 9–11).
+> **O erro clássico:** achar que a CSDP dispensa a DSDP; admitir parcelamento do imposto da DSDP (é **quota única**, vencendo todos os créditos pendentes); estender a isenção de 75% a empregado de estatal empresarial.
+
+> [!info]- Ponte
+> - [[P2 - Legislação Tributária Federal#IR: fato gerador (CTN, art. 43), renda × proventos e *pecunia non olet*]]: o § 2º do art. 43 do CTN (rendimentos oriundos do exterior).
+
+### IRPF: menores, outros incapazes e alimentos (RIR/2018, arts. 3º e 4º; STF, ADI 5.422)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Capacidade tributária passiva independe da capacidade civil** (CTN, art. 126, I): menores e demais incapazes são contribuintes normais do IRPF (p. 12).
+- **Regra geral (RIR/2018, art. 3º, caput e § 1º):** rendimentos e ganhos de capital são tributados **em nome próprio do menor/incapaz**, com **CPF próprio**; o recolhimento e a declaração cabem a **qualquer um dos pais, ao tutor, ao curador ou ao responsável pela guarda** (p. 12).
+- **Opção pela declaração em conjunto (art. 3º, §§ 2º e 3º):** opcionalmente, os rendimentos e ganhos de capital (ainda que inferiores ao limite da 1ª faixa anual) podem ser tributados **em conjunto** com os de qualquer um dos pais, tutor ou curador, passando o menor/incapaz a figurar como **dependente** (somam-se os rendimentos, sem teto máximo de renda do menor — caso da FGV Senado 2022) (p. 12 e 32–33).
+  - ⚠️ **Pais separados / guarda judicial (§ 3º):** quando o menor ou filho incapaz estiver sob responsabilidade de um dos pais por **sentença judicial**, a opção pela declaração em conjunto <mark>somente pode ser exercida por quem detiver a guarda</mark> (e o § 2º lista pais, tutor ou curador — não o mero guardião fora dos pais) (p. 12).
+- **Alimentos e pensões alimentícias (RIR/2018, art. 4º × STF, ADI 5.422/2022, p. 12):**
+  - Pela letra histórica do RIR, alimentos/pensões em dinheiro (acordo homologado ou decisão judicial, inclusive provisionais/provisórios) eram tributados em nome do alimentado (ou em conjunto como dependente do responsável por sua manutenção).
+  - **Jurisprudência vinculante (STF, ADI 5.422, 2022):** <mark>não incide IRPF sobre valores decorrentes do direito de família percebidos pelos alimentados a título de alimentos ou pensões alimentícias</mark> (p. 12).
+
+> [!warning]- O PDF cita "RIR, art. 5º" para alimentos (numeração do RIR/1999)
+> Na p. 12 o PDF referencia `(RIR, art. 5º)` ao tratar da tributação em nome do alimentado. No **RIR/2018 vigente**, alimentos e pensões estão no **art. 4º** (que já traz no Planalto a remissão oficial `(Vide ADIN 5422)`), enquanto o **art. 5º** cuida da sociedade conjugal e da união estável.
+
+> [!quote]- Texto literal: RIR/2018, arts. 3º e 4º (Planalto, vigente)
+> Art. 3º Os rendimentos e os ganhos de capital percebidos por menores e outros incapazes serão tributados em seus respectivos nomes, com o número de inscrição próprio no Cadastro de Pessoas Físicas - CPF (Lei nº 4.506, de 1964, art. 1º; Decreto-Lei nº 401, de 30 de dezembro de 1968, art. 2º; Decreto-Lei nº 1.301, de 31 de dezembro de 1973, art. 3º; e Lei nº 7.713, de 1988, art. 2º).
+> § 1º O cumprimento das obrigações que incumbirem aos menores e aos incapazes será de responsabilidade (Decreto-Lei nº 5.844, de 23 de setembro de 1943, art. 192, parágrafo único; e Lei nº 5.172, de 1966 - Código Tributário Nacional, art. 134, caput, incisos I e II):
+> I - de qualquer um dos pais;
+> II - do seu tutor;
+> III - do seu curador; ou
+> IV - do responsável por sua guarda.
+> § 2º Opcionalmente, os rendimentos e os ganhos de capital percebidos por menores e outros incapazes, ainda que em valores inferiores ao limite da primeira faixa da tabela progressiva anual, poderão ser tributados em conjunto com os de qualquer um dos pais, do tutor ou do curador, hipótese em que aqueles serão considerados dependentes.
+> § 3º Na hipótese de menores ou de filhos incapazes que estejam sob a responsabilidade de um dos pais em decorrência de sentença judicial, a opção de declaração em conjunto somente poderá ser exercida por aquele que detiver a guarda.
+>
+> Art. 4º Na hipótese de rendimentos percebidos em dinheiro a título de alimentos ou pensões em cumprimento de acordo homologado judicialmente ou de decisão judicial, inclusive alimentos provisionais ou provisórios, verificada a incapacidade civil do alimentado, a tributação será feita em seu nome pelo tutor, pelo curador ou pelo responsável por sua guarda (Decreto-Lei nº 1.301, de 1973, art. 3º, § 1º, e art. 4º). (Vide ADIN 5422)
+> Parágrafo único. Opcionalmente, o responsável pela manutenção do alimentado poderá considerá-lo seu dependente e incluir os rendimentos deste em sua declaração, ainda que em valores inferiores ao limite da primeira faixa da tabela progressiva anual (Lei nº 9.250, de 1995, art. 35, caput, incisos III ao V e VII).
+
+> [!tip]- Lupa: menor que ganha bem e pais divorciados (FGV Senado 2022)
+> **A ideia em uma frase:** o menor tributa no próprio CPF como regra, mas quem tem a **guarda judicial** pode trazê-lo como dependente na declaração conjunta, ganhe ele pouco ou muito.
+> **Passo a passo:** (1) descarte qualquer "isenção por incapacidade civil" (CTN, art. 126, I). (2) Veja se há guarda judicial: só o genitor guardião pode optar pela declaração em conjunto (art. 3º, § 3º). (3) Se declarar separado → CPF do menor, obrigação cumprida pelo guardião. Se declarar em conjunto → entra como dependente do guardião e **soma toda a renda**, mesmo que supere a do titular (FGV 2022, p. 32–33). (4) Se a renda for pensão alimentícia de direito de família → **não incide IRPF** (ADI 5.422).
+> **O erro clássico:** dizer que a declaração em conjunto é obrigatória; permitir ao pai sem guarda judicial incluir o menor em conjunto; impor limite de renda para o filho menor ser dependente; aplicar a letra antiga do RIR para tributar pensão alimentícia familiar.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Obrigação principal e acessória: multas, fato gerador e capacidade]]: capacidade tributária passiva independente da capacidade civil (CTN, art. 126, I).
+
+### IRPF: sociedade conjugal, união estável, separação de fato e dissolução (RIR/2018, arts. 5º a 8º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Alcance (RIR/2018, art. 5º, § 2º; Parecer PGFN/CAT 1.503/2010, p. 13 e 15):** as regras da sociedade conjugal aplicam-se também à **união estável** (inclusive **homoafetiva**), salvo disposição contratual em contrário quanto às relações patrimoniais, e à <mark>separação de fato</mark> (a legislação fiscal **não reconhece** a separação de fato para afastar as regras conjugais, p. 13 e 17).
+- **Regra geral — declaração em separado × opção em conjunto (arts. 5º a 7º, p. 13–16):**
+
+Comparativo entre declaração em separado e em conjunto:
+
+| Aspecto | Declaração em separado (regra — arts. 5º e 6º) | Declaração em conjunto (opção — art. 7º) |
+| --- | --- | --- |
+| **Rendimentos próprios** | **100%** na declaração de cada cônjuge | Somados todos na declaração única (inclusive de bens incomunicáveis/inalienáveis, atividade rural e pensões de gozo privativo) |
+| **Rendimentos dos bens comuns** | **50%** em cada cônjuge **ou**, opcionalmente, **100%** em apenas um deles (compensando o IR retido/pago na mesma proporção: 50%/50% ou 100%) | **100%** na declaração única; declarante compensa o IR retido/pago do outro (§ 1º) |
+| **Relação dos bens comuns** | Declarados por **apenas um** dos cônjuges (se um estiver desobrigado, **obrigatoriamente** pelo que declarar — art. 6º, § 3º) | Todos os bens (inclusive incomunicáveis/inalienáveis) vão na declaração do titular (§ 2º) |
+| **Dependentes** | Dependentes comuns em **qualquer um**, vedada inclusão **simultânea** em ambos (p. 14) | Cônjuge não declarante entra como **dependente** (§ 3º), **ainda que tenha renda maior** que a do declarante (p. 14 e 16) |
+
+- ⚠️ **Regime de bens do casamento (p. 15):** <mark style="background:rgba(255,0,0,0.25)">o regime de separação total de bens não impede a declaração em conjunto</mark>; o regime matrimonial só influencia a definição de quais bens são "bens comuns" na declaração em separado.
+- **Dissolução da sociedade conjugal (art. 8º, p. 16–17):**
+  - **Em vida (separação judicial, divórcio ou anulação):** passa a ser **em separado** a partir da declaração relativa ao **ano-calendário da dissolução** (ex. do PDF, p. 17: divórcio no início de 2014 → no exercício 2014, referente ao ano-calendário 2013, ainda pode declarar em conjunto; só no exercício 2015, referente a 2014, é obrigatoriamente separada).
+  - **Por morte de um dos cônjuges (art. 8º, caput):** enquanto não ultimada a partilha, tributam-se em nome do **sobrevivente** o trabalho próprio, pensões de gozo privativo, bens fora do monte a partilhar e **50% dos rendimentos dos bens comuns** (ou **0%**, se o **espólio** optar por tributar **100%** dos rendimentos dos bens comuns; <mark>nunca 100% no sobrevivente</mark>, p. 16, 19 e 35). Todos os **bens** do monte a partilhar (comuns ou não) são declarados **obrigatoriamente pelo espólio** (p. 16).
+
+> [!quote]- Texto literal: RIR/2018, arts. 5º a 8º (Planalto, vigente)
+> Art. 5º Na constância da sociedade conjugal, cada cônjuge terá seus rendimentos tributados na proporção de (Lei nº 10.406, de 10 de janeiro de 2002 - Código Civil, art. 1.511 e art. 1.639 ao art. 1.641):
+> I - cem por cento dos que lhes forem próprios; e
+> II - cinquenta por cento daqueles produzidos pelos bens comuns.
+> § 1º Opcionalmente, os rendimentos produzidos pelos bens comuns poderão ser tributados, em sua totalidade, em nome de um dos cônjuges.
+> § 2º O disposto neste artigo aplica-se, inclusive:
+> I - à união estável, reconhecida como entidade familiar, exceto se houver disposição contratual em contrário quanto às relações patrimoniais (Lei nº 10.406, de 2002 - Código Civil, art. 1.723 e art. 1.725); e
+> II - à separação de fato.
+>
+> Art. 6º Cada cônjuge deverá incluir, em sua declaração, a totalidade dos rendimentos próprios e a metade dos rendimentos produzidos pelos bens comuns.
+> § 1º O imposto sobre a renda pago ou retido na fonte sobre os rendimentos produzidos pelos bens comuns deverá ser compensado na declaração, na proporção de cinquenta por cento para cada um dos cônjuges, independentemente de qual deles tenha sofrido a retenção ou efetuado o recolhimento.
+> § 2º Na hipótese prevista no § 1º do art. 5º, o imposto sobre a renda pago ou retido na fonte será compensado na declaração, em sua totalidade, pelo cônjuge que declarar os rendimentos, independentemente de qual deles tenha sofrido a retenção ou efetuado o recolhimento.
+> § 3º Os bens comuns deverão ser relacionados somente por um dos cônjuges, se ambos estiverem obrigados à apresentação da declaração, ou, obrigatoriamente, pelo cônjuge que houver apresentado a declaração, quando o outro estiver desobrigado de apresentá-la.
+>
+> Art. 7º Os cônjuges poderão optar pela tributação em conjunto de seus rendimentos, inclusive quando provenientes de bens gravados com cláusula de incomunicabilidade ou inalienabilidade, da atividade rural e das pensões de que tiverem gozo privativo.
+> § 1º O imposto sobre a renda pago ou retido na fonte sobre os rendimentos do outro cônjuge, incluídos na declaração, poderá ser compensado pelo declarante.
+> § 2º Os bens, inclusive aqueles gravados com cláusula de incomunicabilidade ou inalienabilidade, deverão ser relacionados na declaração de bens do cônjuge declarante.
+> § 3º O cônjuge declarante poderá pleitear a dedução do valor a título de dependente relativo ao outro cônjuge.
+>
+> Art. 8º Na hipótese de dissolução da sociedade conjugal por morte de um dos cônjuges, serão tributadas, em nome do sobrevivente, as importâncias que este perceber de seu trabalho próprio, das pensões de que tiver gozo privativo, de quaisquer bens que não se incluam no monte a partilhar e cinquenta por cento dos rendimentos produzidos pelos bens comuns enquanto não ultimada a partilha (Decreto-Lei nº 5.844, de 1943, art. 68).
+> Parágrafo único. Na hipótese de separação judicial, divórcio ou anulação de casamento, cada um dos contribuintes terá o tratamento tributário previsto no art. 2º.
+
+> [!tip]- Lupa: três armadilhas de prova na sociedade conjugal
+> **A ideia em uma frase:** separe **bens comuns** (vão num cônjuge só) de **rendimentos dos bens comuns** (50%/50% ou 100% num deles, mas no óbito o 100% só pode ir para o espólio).
+> **Passo a passo:** (1) casal declara separado e tem imóvel comum alugado → o **imóvel** entra na ficha de bens de **um só** (art. 6º, § 3º); o **aluguel** entra 50% em cada (ou 100% em um, levando junto 100% do IRRF). (2) Casados em separação total ou onde a esposa ganha o dobro do marido → **podem** declarar em conjunto com o marido como titular e a esposa como dependente (p. 15–16). (3) Um cônjuge morreu → o imóvel vai 100% para a declaração do **espólio**; o aluguel vai 50%/50% ou 100% no **espólio** (jamais 100% no viúvo, p. 35).
+> **O erro clássico:** dividir os próprios *bens* comuns meio a meio na ficha de bens; permitir dependente comum nas duas declarações; achar que separação de fato já obriga declaração individual ou que divórcio em janeiro de 2014 proíbe declaração conjunta do ano-calendário 2013.
+
+> [!info]- Ponte
+> - [[P2 - Legislação Tributária Federal#IR: capacidade contributiva, pessoalidade, generalidade, universalidade e progressividade (CF, arts. 145, § 1º, e 153, § 2º, I)]]: a pessoalidade do IRPF materializada nas deduções familiares e na escolha entre declaração conjunta e separada.
+
+### IRPF: espólio e suas declarações — inicial, intermediárias e final (RIR/2018, arts. 9º a 12; IN SRF 81/2001)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Natureza e administração (RIR/2018, arts. 9º e 10; IN SRF 81/2001, art. 2º, p. 17):** o espólio (conjunto de bens, direitos e obrigações do *de cujus*) **não tem personalidade jurídica**, mas é equiparado às pessoas físicas como **contribuinte do IRPF** desde a abertura da sucessão até a partilha/sobrepartilha, adjudicação ou escritura pública, cabendo as obrigações ao **inventariante** (ou, enquanto não nomeado, ao cônjuge meeiro, companheiro ou sucessor a qualquer título — art. 10, caput).
+- **Declarações do falecido × declarações do espólio (RIR/2018, art. 10, caput e § 1º; IN SRF 81/2001, art. 3º, §§ 1º e 2º, p. 17–19):**
+  - **Anos-calendário anteriores ao óbito** ainda não entregues → **declarações do falecido** (apresentadas pelo inventariante em nome do espólio como se vivo estivesse; ex. do PDF, p. 19: morte em 20/01/2014 → a DIRPF entregue em 2014 referente a 2013 ainda é do falecido).
+  - **A partir do ano-calendário do óbito** → **declarações do espólio**: **(I) inicial** (ano-calendário do falecimento); **(II) intermediárias** (anos seguintes até o anterior ao trânsito em julgado / escritura); **(III) final** (correspondente ao ano-calendário **em que** ocorrer a decisão judicial transitada em julgado ou a escritura pública, cobrindo de 1º/1 até essa data — art. 11) (p. 18 e 37).
+- **Prazo de entrega da Declaração Final de Espólio (IN SRF 81/2001, p. 18–19):** sempre até o <mark>último dia útil de abril</mark>, mas o ano de entrega depende da data do **trânsito em julgado**:
+
+Prazo da Declaração Final de Espólio conforme o marco de encerramento:
+
+| Forma / data do encerramento | Prazo de entrega da Declaração Final | Exemplo do PDF (decisão judicial em set/2014 — p. 19) |
+| --- | --- | --- |
+| **Escritura pública** de inventário e partilha (sem incapazes nem testamento, todos capazes e concordes) | Último dia útil de abril do ano-calendário **subsequente ao da lavratura** | Escritura em 2014 → entrega até abril/2015 |
+| Decisão judicial com **trânsito em julgado até o último dia de fevereiro** do ano seguinte ao da decisão | Último dia útil de abril do ano-calendário **subsequente ao da decisão** (= **mesmo ano** do trânsito) | Trânsito em fev/2015 → entrega já até **abril/2015** |
+| Decisão judicial com **trânsito em julgado a partir de 1º de março** do ano seguinte ao da decisão | Último dia útil de abril do ano-calendário **subsequente ao do trânsito** | Trânsito em mar/2015 → entrega fica para **abril/2016** |
+
+- **Conteúdo, cálculo e lançamento (RIR/2018, arts. 10, §§ 2º a 6º, e 12, p. 19):** entram obrigatoriamente os rendimentos próprios do falecido, **50% dos rendimentos dos bens comuns** (ou **100%** por opção do espólio, compensando todo o IR retido e podendo deduzir o sobrevivente/dependentes sem renda própria ou com renda incluída — § 4º) e **todos os bens do monte a partilhar** (§ 5º). Na **morte conjunta** dos cônjuges (ou datas que permitam unificar o inventário), os rendimentos comuns podem ser declarados em nome de **um dos falecidos** (§ 6º). Na declaração final, calcula-se pela **soma das tabelas mensais** dos meses abrangidos no ano, paga-se no prazo da entrega (art. 918) e o lançamento até a partilha é feito **em nome do espólio** (art. 12, § 2º).
+
+> [!quote]- Texto literal: RIR/2018, arts. 9º a 12 (Planalto, vigente)
+> Art. 9º Ao espólio serão aplicadas as mesmas normas a que ficam sujeitas as pessoas físicas, observado o disposto nesta Seção e, no que se refere à responsabilidade tributária, no art. 21 ao art. 23 (Decreto-Lei nº 5.844, de 1943, art. 45, § 3º; e Lei nº 154, de 25 de novembro de 1947, art. 1º).
+> § 1º A partir da abertura da sucessão, as obrigações estabelecidas neste Regulamento ficam a cargo do inventariante (Decreto-Lei nº 5.844, de 1943, art. 46).
+> § 2º As infrações cometidas pelo inventariante serão punidas em seu nome com as penalidades previstas no art. 989 ao art. 1.013 (Decreto-Lei nº 5.844, de 1943, art. 49, parágrafo único).
+>
+> Art. 10. A declaração de ajuste anual, a partir do exercício correspondente ao ano-calendário do falecimento e até a data em que for homologada a partilha ou, se for o caso, a sobrepartilha, feita a adjudicação dos bens ou lavrada em cartório a escritura pública, será apresentada em nome do espólio pelo inventariante ou, se este ainda não houver sido nomeado, pelo cônjuge meeiro, pelo companheiro ou pelo sucessor a qualquer título (Decreto-Lei nº 5.844, de 1943, art. 45; Lei nº 154, de 1947, art. 1º; e Lei nº 13.105, de 16 de março de 2015).
+> § 1º Devem ser apresentadas também, em nome do espólio, as declarações não entregues relativas aos anos anteriores ao do falecimento às quais estivesse obrigado.
+> § 2º Os rendimentos próprios do falecido e cinquenta por cento daqueles produzidos pelos bens comuns no curso do inventário deverão ser, obrigatoriamente, incluídos na declaração do espólio.
+> § 3º Opcionalmente, os rendimentos produzidos pelos bens comuns poderão ser tributados, em sua totalidade, em nome do espólio.
+> § 4º Na hipótese prevista no § 3º, o espólio poderá:
+> I - compensar o total do imposto sobre a renda pago ou retido na fonte sobre os rendimentos produzidos pelos bens comuns; e
+> II - deduzir o valor a título de dependente em relação aos seus próprios dependentes, ao cônjuge sobrevivente e aos seus dependentes, se estes não tiverem auferido rendimentos, ou, se os perceberem, desde que estes sejam incluídos na declaração do espólio.
+> § 5º Os bens incluídos no monte a partilhar deverão ser, obrigatoriamente, declarados pelo espólio.
+> § 6º Na hipótese de morte conjunta dos cônjuges, ou em datas que permitam a unificação do inventário, os rendimentos comuns do casal poderão ser tributados e declarados em nome de um dos falecidos.
+>
+> Art. 11. Homologada a partilha, a sobrepartilha, feita a adjudicação dos bens ou registrada em cartório a escritura pública, deverá ser apresentada, pelo inventariante, no prazo, na forma e nas condições estabelecidos pela Secretaria da Receita Federal do Brasil do Ministério da Fazenda, a declaração dos rendimentos correspondentes ao período de 1º de janeiro até a data da homologação, da adjudicação ou do registro em cartório (Lei nº 9.250, de 1995, art. 7º, § 4º; Lei nº 9.779, de 19 de janeiro de 1999, art. 16; e Lei nº 13.105, de 2015, art. 610).
+>
+> Art. 12. Para fins do disposto no art. 11, o imposto sobre a renda devido será calculado mediante a utilização dos valores correspondentes à soma das tabelas progressivas mensais relativas aos meses do período abrangido pela tributação no ano-calendário (Lei nº 9.250, de 1995, art. 15).
+> § 1º O pagamento do imposto sobre a renda apurado na declaração de que trata o art. 11 deverá ser efetuado no prazo previsto no art. 918 (Lei nº 8.218, de 29 de agosto de 1991, art. 29).
+> § 2º O lançamento do imposto sobre a renda referente aos rendimentos do espólio até a data da partilha, da sobrepartilha, da adjudicação dos bens ou do registro em cartório será feito em nome do espólio (Decreto-Lei nº 5.844, de 1943, art. 45, § 2º; e Lei nº 154, de 1947, art. 1º).
+
+> [!quote]- Texto literal: IN SRF 81/2001 — classificação e prazos das declarações do espólio (PDF, p. 18)
+> Classificação (art. 3º, § 2º):
+> I - inicial, a que corresponder ao ano-calendário do falecimento;
+> II - intermediárias, as referentes aos anos-calendário seguintes ao do falecimento e até o anterior ao da decisão judicial transitada em julgado da partilha, sobrepartilha ou adjudicação dos bens;
+> III - final, a que corresponder ao ano-calendário em que for proferida a decisão judicial transitada em julgado da partilha, sobrepartilha ou adjudicação dos bens.
+>
+> Prazo da declaração final — até o último dia útil do mês de abril do ano-calendário subsequente ao:
+> I - da decisão judicial da partilha, sobrepartilha ou adjudicação dos bens inventariados, que tenha transitado em julgado até o último dia do mês de fevereiro do ano-calendário subsequente ao da decisão judicial;
+> II - da lavratura da escritura pública de inventário e partilha;
+> III - do trânsito em julgado, quando este ocorrer a partir de 1º de março do ano-calendário subsequente ao da decisão judicial da partilha, sobrepartilha ou adjudicação dos bens inventariados.
+
+> [!tip]- Lupa: o corte de fevereiro × 1º de março na declaração final de espólio
+> **A ideia em uma frase:** se a sentença do ano passado transitou até **fevereiro**, ainda dá tempo de entregar em **abril deste ano**; se transitou de **1º de março** em diante, joga para **abril do ano que vem**.
+> **Passo a passo:** (1) olhe primeiro o óbito: morreu em janeiro de 2014? A DIRPF entregue em abril de 2014 é do ano-calendário 2013 (**declaração do falecido**, não inicial do espólio, p. 19). (2) Olhe o encerramento: escritura pública em cartório → abril do ano seguinte à escritura. (3) Sentença judicial em 2014 → transitou até 28/29 de fevereiro de 2015? Entrega em abril de 2015. Transitou em 1º/03/2015 ou depois? Entrega em abril de 2016.
+> **O erro clássico:** dizer que a declaração final "corresponde ao ano-calendário subsequente" ao da decisão/trânsito (ela **corresponde** ao ano do encerramento e é **entregue** no subsequente, p. 37); entregar no mesmo ano da lavratura da escritura pública (p. 36).
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Responsabilidade Tributária]]: o espólio na fronteira entre contribuinte (fatos pós-óbito) e responsável por sucessão (fatos pré-óbito, CTN, art. 131, III).
+
+### IRPF: bens em condomínio e servidores de representações estrangeiras e organismos internacionais (RIR/2018, arts. 13 e 20; STJ, PNUD/ONU)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Proprietários de bens em condomínio (RIR/2018, art. 13, p. 19–20):** tanto os **rendimentos** (ex.: aluguéis) quanto os **próprios bens** na declaração de bens são declarados **proporcionalmente à fração de cada condômino** — ⚠️ ao contrário da sociedade conjugal em separado, em que os bens comuns entram na declaração de **um só** cônjuge (p. 20).
+- **Servidores de representações estrangeiras e organismos internacionais (RIR/2018, art. 20, p. 20–21):** a isenção alcança <mark>apenas os rendimentos do trabalho</mark>; quanto aos **demais rendimentos e ganhos de capital produzidos no País**, são tributados como **contribuintes não residentes** (art. 20, § 1º):
+
+Quadro de incidência sobre rendimentos do trabalho em missões e organismos (p. 20–21):
+
+| Categoria | Tratamento no IRPF | Condição / fundamento |
+| --- | --- | --- |
+| **Servidores diplomáticos** de governos estrangeiros | **Isentos** | Desde que **não** tenham passado à condição de **residente no País** (art. 20, I e § 2º; Convenção de Viena) |
+| **Servidor não brasileiro** de embaixada, consulado e repartições oficiais estrangeiras | **Isento** | **Reciprocidade** a brasileiros em funções idênticas no país da nacionalidade **e** não ter passado a residente no País (art. 20, III e § 2º) |
+| **Servidores de organismos internacionais** | **Isentos** | O Brasil deve fazer parte do organismo **e** ter se obrigado por **tratado ou convênio** a conceder isenção (art. 20, II) |
+| **Consultores/peritos técnicos do PNUD/ONU** contratados no Brasil | **Isentos** | **STJ (1ª Seção, REsp 1.159.379/DF e REsp 1.306.393)** e **SC Cosit 64/2014** (vinculante na RFB): Acordo Básico de Assistência Técnica / Decreto 27.784/1950 equipara peritos aos funcionários da ONU (p. 21) |
+| **Residentes no Brasil** que prestam serviços a embaixadas, consulados, missões ou organismos internacionais (fora da exceção de tratado/PNUD) | **Tributados** | Não há isenção (RIR/2018, arts. 47, V, e 118, III, citados na p. 20) |
+
+> [!quote]- Texto literal: RIR/2018, arts. 13 e 20 (Planalto, vigente)
+> Art. 13. Os rendimentos decorrentes de bens possuídos em condomínio serão tributados proporcionalmente à parcela que cada condômino detiver.
+> Parágrafo único. Os bens em condomínio deverão ser mencionados nas respectivas declarações de bens, relativamente à parte que couber a cada condômino (Decreto-Lei nº 5.844, de 1943, art. 66).
+>
+> Art. 20. Ficam isentos do imposto sobre a renda os rendimentos do trabalho percebidos por (Lei nº 4.506, de 1964, art. 5º; e Lei nº 7.713, de 1988, art. 30):
+> I - servidores diplomáticos de governos estrangeiros;
+> II - servidores de organismos internacionais de que o País faça parte e aos quais se tenha obrigado, por tratado ou convênio, a conceder isenção; ou
+> III - servidor não brasileiro de embaixada, consulado e repartições oficiais de outros países no País, desde que no país de sua nacionalidade seja assegurado tratamento igual a brasileiros que ali exerçam funções idênticas.
+> § 1º As pessoas a que se refere este artigo serão consideradas como contribuintes não residentes em relação a outros rendimentos e ganhos de capital produzidos no País (Lei nº 4.506, de 1964, art. 5º, parágrafo único; Convenção de Viena sobre Relações Diplomáticas, art. 34, promulgada pelo Decreto nº 56.435, de 8 de junho de 1965; e Lei nº 5.172, de 1966 - Código Tributário Nacional, art. 98).
+> § 2º A isenção de que tratam os incisos I e III do caput não se aplica aos rendimentos e aos ganhos de capital percebidos por servidores estrangeiros que tenham passado à condição de residente no País (Convenção de Viena sobre Relações Diplomáticas, art. 1º e art. 37, § 2º a § 4º, promulgada pelo Decreto nº 56.435, de 1965; e Lei nº 5.172, de 1966 - Código Tributário Nacional, art. 98).
+> § 3º Os rendimentos e os ganhos de capital de que trata o § 2º serão tributados como aqueles de residentes, na forma prevista neste Regulamento.
+
+> [!quote]- Texto literal: STJ, Primeira Seção, REsp 1.306.393 (PDF, p. 21)
+> A Primeira Seção do STJ, ao julgar o REsp 1.159.379/DF, sob a relatoria do Ministro Teori Albino Zavascki, firmou o posicionamento majoritário no sentido de que são isentos do imposto de renda os rendimentos do trabalho recebidos por técnicos a serviço das Nações Unidas, contratados no Brasil para atuar como consultores no âmbito do Programa das Nações Unidas para o Desenvolvimento - PNUD. (...) Conforme decidido pela Primeira Seção, o Acordo Básico de Assistência Técnica atribuiu os benefícios fiscais decorrentes da Convenção sobre Privilégios e Imunidades das Nações Unidas, promulgada pelo Decreto 27.784/50, não só aos funcionários da ONU em sentido estrito, mas também aos que a ela prestam serviços na condição de "peritos de assistência técnica", no que se refere a essas atividades específicas. (STJ, Primeira Seção, REsp 1.306.393, Rel. Min. Mauro Campbell Marques, Julgamento em 24/10/2012)
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Isenção (arts. 175 a 179)]]: interpretação literal da isenção (CTN, art. 111, II) — por isso o art. 20 só cobre rendimentos do **trabalho**, não aluguéis ou ganhos de capital no País.
+> - [[P2 - Direito Tributário#Fontes: primárias × secundárias e os tratados]]: tratados internacionais em matéria tributária (CTN, art. 98) como base da Convenção de Viena e do Acordo da ONU.
+
+### IRPF: responsabilidade dos sucessores, espólio e meeiro (RIR/2018, art. 21; CTN, art. 131, II e III)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- O responsável tributário não tem relação pessoal e direta com o fato gerador, mas está a ele vinculado por disposição expressa de lei (CTN, arts. 121, II, e 128) (p. 21–22). No IRPF, a sucessão *causa mortis* divide-se em **três marcos temporais** (p. 22–24):
+
+Sujeição passiva *causa mortis* por marco do fato gerador (p. 23–24):
+
+| Momento do fato gerador | Contribuinte | Responsável pessoal (art. 21) | Limite da responsabilidade |
+| --- | --- | --- | --- |
+| **Até a abertura da sucessão (morte)** | *De cujus* | **Espólio** (art. 21, II) — ou **sucessores e meeiro**, se não quitado até a partilha (art. 21, § 3º) | Espólio responde integralmente; sucessores/meeiro respondem **até o limite do quinhão, legado, herança ou meação** |
+| **Entre a abertura da sucessão e a partilha / adjudicação** | **Espólio** | **Sucessor a qualquer título e cônjuge meeiro** (art. 21, I) | Limitada ao montante do **quinhão, legado, herança ou meação** |
+| **Após a partilha ou adjudicação** | **Sucessores / meeiro** | — (relação pessoal e direta própria) | Integral sobre os próprios fatos geradores |
+
+- **Juros e multas sobre fatos anteriores ao óbito (RIR/2018, art. 21, §§ 1º a 3º, p. 24):** o espólio responde não só pelo imposto, mas também pelos **juros moratórios e multas** decorrentes de declarações não entregues ou com omissão de rendimentos (§ 1º), falta de pagamento pelo *de cujus* (§ 2º) e créditos já notificados ao *de cujus* antes da morte, inclusive encargos e penalidades (§ 3º, exigíveis do espólio ou dos sucessores até as forças da herança/meação).
+
+> [!warning]- Duas divergências do PDF no art. 21 (resquícios do RIR/1999)
+> 1. Na p. 22, o PDF transcreve no art. 21, I *"pelo tributo devido pelo de cujus"* (redação do CTN, art. 131, II / RIR/1999, art. 23, I). No **RIR/2018 vigente no Planalto**, o art. 21, I diz *"pelo imposto sobre a renda devido pelo **espólio** até a data da partilha ou da adjudicação"*, enquanto os débitos deixados pelo *de cujus* chegam aos sucessores pelo **§ 3º** (e pelo próprio CTN, art. 131, II).
+> 2. Na p. 24, o PDF cita `(RIR, art. 23, §§ 1º, 2º e 3º)`: no RIR/2018 são os **§§ 1º, 2º e 3º do art. 21** (o art. 23 do RIR/2018 trata de excesso de poderes).
+
+> [!quote]- Texto literal: RIR/2018, art. 21 (Planalto, vigente)
+> Art. 21. São pessoalmente responsáveis (Decreto-Lei nº 5.844, de 1943, art. 50; e Lei nº 5.172, de 1966 - Código Tributário Nacional, art. 131, caput, incisos II e III):
+> I - o sucessor a qualquer título e o cônjuge meeiro, pelo imposto sobre a renda devido pelo espólio até a data da partilha ou da adjudicação, limitada essa responsabilidade ao montante do quinhão, do legado, da herança ou da meação; e
+> II - o espólio, pelo imposto sobre a renda devido pelo de cujus até a data da abertura da sucessão.
+> § 1º Quando for apurado, pela abertura da sucessão, que o de cujus não apresentou declaração de exercícios anteriores, ou o fez com omissão de rendimentos, será cobrado do espólio o imposto sobre a renda correspondente, acrescido de juros moratórios e da multa de mora prevista na alínea “b” do inciso I do caput do art. 1.003 (Decreto-Lei nº 5.844, de 1943, art. 49; e Lei nº 5.172, de 1966 - Código Tributário Nacional, art. 161).
+> § 2º Apurada a falta de pagamento de imposto sobre a renda devido pelo de cujus até a data da abertura da sucessão, este será exigido do espólio acrescido de juros moratórios e da multa prevista no art. 994.
+> § 3º Os créditos tributários notificados ao de cujus antes da abertura da sucessão, ainda que neles incluídos encargos e penalidades, serão exigidos do espólio ou dos sucessores, observado o disposto no inciso I do caput.
+
+> [!tip]- Lupa: espólio contribuinte × espólio responsável × meeiro
+> **A ideia em uma frase:** a morte fecha a conta do *de cujus* e a partilha fecha a do espólio; quem vem depois assume como **responsável** a conta anterior, travada no tamanho do que recebeu na partilha.
+> **Passo a passo:** (1) FG ocorreu com a pessoa viva? Contribuinte = *de cujus*; responsável = espólio (e, após a partilha, sucessores/meeiro pelo § 3º e CTN, art. 131, II). (2) FG ocorreu durante o inventário? Contribuinte = **espólio**; responsável após a partilha = sucessores e **cônjuge meeiro** (mesmo que meação não seja herança no Direito Civil, a lei tributária inclui expressamente o meeiro até o limite da meação!). (3) FG ocorreu depois da partilha? Contribuinte = o próprio herdeiro/meeiro.
+> **O erro clássico:** excluir o cônjuge meeiro da responsabilidade; esquecer o teto do quinhão/legado/meação; pôr os herdeiros no rol de terceiros do art. 22/CTN 134 (questão da p. 39).
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Responsabilidade Tributária]]: responsabilidade dos sucessores (CTN, arts. 129 a 133) e discussão sobre multas na sucessão.
+> - [[P2 - Direito Tributário#Responsabilidade Tributária (arts. 128 a 138 do CTN);]]: sujeição passiva indireta e art. 128 do CTN.
+
+### IRPF: responsabilidade de terceiros e proporcionalidade dos menores (RIR/2018, arts. 22 a 25; CTN, arts. 134 e 135)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Atuação regular / omissão no dever de administração (RIR/2018, art. 22 = CTN, art. 134, I a IV, p. 25):** na <mark>impossibilidade de exigência do cumprimento da obrigação principal pelo contribuinte</mark>, respondem **"solidariamente"** nos atos em que intervierem ou pelas omissões de que forem responsáveis: **(I)** pais (pelos filhos menores); **(II)** tutores, curadores e responsáveis pela guarda judicial; **(III)** administradores de bens de terceiros; **(IV)** inventariante (pelo espólio).
+  - ⚠️ Apesar do termo legal **"solidariamente"** (cobrado na literalidade), a exigência de prévia impossibilidade contra o contribuinte lhe dá natureza **subsidiária**; e, em matéria de penalidades, <mark>só alcança as de caráter moratório</mark> (parágrafo único) (p. 25).
+- **Atuação irregular — excesso de poderes ou infração de lei (RIR/2018, art. 23 = CTN, art. 135, I, p. 25–26):** as mesmas pessoas do art. 22 tornam-se <mark>pessoalmente responsáveis</mark> pelo imposto **e pelas multas** (inclusive de ofício) resultantes de atos praticados com excesso de poderes ou infração de lei.
+- **Empregadores quanto a empregados que deixam o País (RIR/2018, art. 24, p. 26):** firmas/sociedades nacionais e filiais/sucursais/agências no País de sociedades estrangeiras respondem pelos débitos de IR correspondentes a rendimentos pagos a **diretores, gerentes e empregados** de que **não tenham dado informação à repartição**, quando estes se ausentarem do País sem quitá-los (regra histórica de 1943 mantida no RIR/2018).
+- **Responsabilidade proporcional dos menores na declaração conjunta (RIR/2018, art. 25, p. 26):** quando declarados em conjunto com o genitor guardião (art. 3º, § 3º), os rendimentos e bens dos menores <mark>só respondem pela parcela proporcional</mark> entre seus rendimentos tributáveis e o total da base de cálculo (ex. do PDF, p. 26: base total de R$ 100 mil, sendo R$ 20 mil do menor e R$ 80 mil do guardião → o menor só responde por **20%** da autuação).
+
+> [!quote]- Texto literal: RIR/2018, arts. 22 a 25 (Planalto, vigente)
+> Art. 22. Na hipótese de impossibilidade de exigência do cumprimento da obrigação principal pelo contribuinte, respondem solidariamente com este nos atos em que intervierem ou pelas omissões de que forem responsáveis (Lei nº 5.172, de 1966 - Código Tributário Nacional, art. 134, caput, incisos I ao IV):
+> I - os pais, pelo imposto sobre a renda devido por seus filhos menores;
+> II - os tutores, os curadores e os responsáveis, pelo imposto sobre a renda devido por seus tutelados, seus curatelados ou menores dos quais detenham a guarda judicial;
+> III - os administradores de bens de terceiros, pelo imposto sobre a renda devido por estes; e
+> IV - o inventariante, pelo imposto sobre a renda devido pelo espólio.
+> Parágrafo único. O disposto neste artigo somente se aplica, em matéria de penalidades, àquelas de caráter moratório (Lei nº 5.172, de 1966 - Código Tributário Nacional, art. 134, parágrafo único).
+>
+> Art. 23. As pessoas a que se refere o art. 22 são pessoalmente responsáveis pelos créditos correspondentes a obrigações tributárias resultantes de atos praticados com excesso de poderes ou infração de lei (Lei nº 5.172, de 1966 - Código Tributário Nacional, art. 135, caput, inciso I).
+>
+> Art. 24. As firmas ou sociedades nacionais e as filiais, as sucursais ou as agências, no País, de firmas ou de sociedades com sede no exterior, são responsáveis pelos débitos do imposto sobre a renda correspondentes aos rendimentos que houverem pago a seus diretores, seus gerentes e seus empregados e de que não tenham dado informação à repartição, quando estes se ausentarem do País sem os terem solvido (Decreto-Lei nº 5.844, de 1943, art. 182).
+>
+> Art. 25. Os rendimentos e os bens de menores somente responderão pela parcela do imposto sobre a renda proporcional à relação entre seus rendimentos tributáveis e o total da base de cálculo do imposto sobre a renda quando declarados conjuntamente com o de seus pais, nos termos do § 3º do art. 3º (Lei nº 4.506, de 1964, art. 4º, § 3º).
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Responsabilidade Tributária]]: distinção entre CTN art. 134 ("solidária" com benefício de ordem e só multa moratória) e art. 135 (pessoal por ato ilícito, abrangendo multa punitiva).
+
+### IRPF: domicílio tributário da pessoa física, recusa e intimação eletrônica (RIR/2018, arts. 26 e 27)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- Domicílio tributário é a **sede jurídica** para cumprimento das obrigações perante o Fisco (distinto da mera residência de fato, p. 26–27).
+- **Ordem legal do domicílio da pessoa física (RIR/2018, art. 26; CTN, art. 127, p. 27):**
+  1. **Regra — eleição pela própria PF** (art. 26, caput).
+  2. **Falta de eleição (omissão — §§ 1º e 2º):** **residência habitual** (habitação em condições que permitam presumir intenção de mantê-la) → se incerta ou desconhecida, o **centro habitual de sua atividade**.
+  3. **Inaplicabilidade do caput e do § 1º (§ 3º):** o **lugar da situação dos bens** ou da **ocorrência dos atos ou fatos** que deram origem à obrigação.
+  4. **Recusa do domicílio eleito (§§ 4º e 5º):** a autoridade administrativa pode recusar quando **impossibilite ou dificulte** a arrecadação ou fiscalização (inclusive quando residência, profissão e atividades efetivas estiverem em local diferente do eleito — § 5º), hipótese em que <mark>se aplica direto o § 3º</mark> (situação dos bens ou local dos atos/fatos).
+  5. **Pluralidade de residências no País (§ 6º):** se inaplicáveis os §§ 1º a 3º, cabe à **autoridade competente fixá-lo**.
+- **Domicílio para fins de intimação e DTE (RIR/2018, art. 27 = Decreto 70.235/1972, art. 23, §§ 4º e 5º, p. 27–28):** considera-se domicílio **(I)** o endereço postal fornecido para fins cadastrais e **(II)** o **endereço eletrônico** atribuído pela administração tributária, <mark>somente implementado com autorização / consentimento expresso da pessoa física</mark> (parágrafo único).
+
+> [!warning]- Erro do PDF na ordem após a recusa do domicílio (p. 27)
+> Na p. 27, o PDF afirma que, recusado o domicílio eleito, aplica-se primeiro a residência habitual / centro de atividade (item 1) e depois o lugar dos bens/fatos (item 2), além de omitir o § 5º. No **RIR/2018 vigente (art. 26, § 4º)** — assim como no **CTN, art. 127, § 2º** — a recusa remete **diretamente ao § 3º** (lugar da situação dos bens ou da ocorrência dos atos/fatos), sem passar pelo § 1º.
+
+> [!quote]- Texto literal: RIR/2018, arts. 26 e 27 (Planalto, vigente)
+> Art. 26. Considera-se como domicílio tributário da pessoa física aquele eleito por ela, nos termos da legislação aplicável (Lei nº 5.172, de 1966 – Código Tributário Nacional, art. 127).
+> § 1º Na falta de eleição, considera-se como domicílio a sua residência habitual, ou, sendo esta incerta ou desconhecida, o centro habitual de sua atividade (Lei nº 5.172, de 1966 – Código Tributário Nacional, art. 127, caput, inciso I).
+> § 2º Considera-se como residência habitual o lugar em que a pessoa física tiver uma habitação em condições que permitam presumir intenção de mantê-la (Decreto-Lei nº 5.844, de 1943, art. 171).
+> § 3º Na hipótese em que não couber a aplicação das regras estabelecidas no caput e no § 1º, será considerado como domicílio tributário o lugar da situação dos bens ou da ocorrência dos atos ou dos fatos que deram origem à obrigação (Lei nº 5.172, de 1966 - Código Tributário Nacional, art. 127, § 1º).
+> § 4º A autoridade administrativa pode recusar o domicílio eleito, quando impossibilite ou dificulte a arrecadação ou a fiscalização do imposto sobre a renda, hipótese em que será aplicado o disposto no § 3º (Lei nº 5.172, de 1966 - Código Tributário Nacional, art. 127, § 2º).
+> § 5º O disposto no § 4º aplica-se, inclusive, nas hipóteses em que a residência, a profissão e as atividades efetivas estiverem localizadas em local diferente daquele eleito como domicílio.
+> § 6º Na hipótese de pluralidade de residência no País, desde que não seja aplicável a esta hipótese o disposto no § 1º ao §3º, caberá à autoridade competente fixá-la (Decreto-Lei nº 5.844, de 1943, art. 171, § 2º e § 3º; e Lei nº 5.172, de 1966 - Código Tributário Nacional, art. 127, caput, inciso I).
+>
+> Art. 27. Para fins de intimação, considera-se domicílio (Decreto nº 70.235, de 6 de março de 1972, art. 23, § 4º):
+> I - o endereço postal por ele fornecido, para fins cadastrais, à administração tributária; e
+> II - o endereço eletrônico a ele atribuído pela administração tributária, desde que autorizado pelo sujeito passivo.
+> Parágrafo único. O endereço eletrônico de que trata o inciso II do caput somente será implementado com consentimento expresso do sujeito passivo e a administração tributária informará ao sujeito passivo as normas e as condições de sua utilização e de sua manutenção (Decreto nº 70.235, de 1972, art. 23, § 5º).
+
+> [!tip]- Lupa: omissão × recusa no domicílio da pessoa física
+> **A ideia em uma frase:** se o contribuinte **esqueceu** de escolher, o Fisco vai primeiro à casa/trabalho dele (§ 1º); se escolheu mal para **atrapalhar** a fiscalização, o Fisco recusa e vai **direto aos bens ou fatos** (§ 3º).
+> **Passo a passo:** (1) PF elegeu domicílio válido? Vale a eleição (caput). (2) PF **omitiu** a escolha? Aplique o § 1º: residência habitual → centro habitual de atividade (a questão da p. 29 tentou pular direto para o local dos fatos na omissão: errada!). Só se nem o § 1º resolver é que vai ao § 3º. (3) PF elegeu local que dificulta/impossibilita a fiscalização (ex.: todas as atividades, profissão e residência ficam noutro lugar, § 5º)? Autoridade **recusa** (§ 4º) e aplica **direto o § 3º** (situação dos bens ou ocorrência dos fatos). (4) Intimação eletrônica de PF? Exige **consentimento expresso** (art. 27, p. u.).
+> **O erro clássico:** inverter os caminhos da omissão (§ 1º) e da recusa (§ 3º); achar que o DTE da PF pode ser imposto de ofício sem autorização expressa.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Domicílio tributário (art. 127)]]: a matriz do CTN (art. 127, caput, I e §§ 1º e 2º) de onde sai o art. 26 do RIR/2018.
+> - [[01 - Processo Administrativo Fiscal Federal (Decreto 70.235-1972)]]: intimação postal e eletrônica (art. 23, §§ 2º a 5º) sem ordem de preferência entre os meios.
+
+### IRPF: transferência de domicílio, paraíso fiscal e domicílio de residentes no exterior (RIR/2018, arts. 28 a 32)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Mudança de residência no País e inscrição no CPF (RIR/2018, arts. 28 e 32, p. 28):** quem transfere residência de um Município para outro — ou **dentro do mesmo Município** — deve comunicar a mudança **na forma, no prazo e nas condições estabelecidos pela RFB** (mesma delegação à RFB vale para a inscrição obrigatória no CPF, art. 32).
+- **Saída temporária do território nacional (RIR/2018, art. 30, p. 28–29):** a PF deve <mark>nomear pessoa habilitada no País</mark> para cumprir as obrigações do RIR e representá-la perante as autoridades fiscais.
+- **Transferência de domicílio para país com tributação favorecida ou regime fiscal privilegiado (RIR/2018, art. 29, p. 29):** só tem efeitos reconhecidos **a partir da data em que o contribuinte comprovar** uma de duas condições alternativas:
+  - **(I) ser residente de fato** naquele país ou dependência — isto é, permanência efetiva por <mark>mais de 183 dias, consecutivos ou não, em até 12 meses</mark>, **ou** localização ali da **residência habitual da família e da maior parte do patrimônio** (parágrafo único); **ou**
+  - **(II)** sujeitar-se a imposto sobre a **totalidade dos rendimentos do trabalho e do capital** e demonstrar o **pagamento efetivo** desse imposto.
+- **Domicílio fiscal de residentes no exterior (RIR/2018, art. 31, p. 29–30):**
+  - **Com procurador/representante no País (caput):** o lugar da **residência habitual do procurador** ou da **sede da representação** no País.
+  - **Permanece no País sem procurador, representante ou empresário (parágrafo único):** o <mark>lugar onde estiver exercendo sua atividade</mark> no Brasil (⚠️ não fica sem domicílio nem a critério discricionário da autoridade, p. 41–42).
+
+> [!quote]- Texto literal: RIR/2018, arts. 28 a 32 (Planalto, vigente)
+> Art. 28. O contribuinte que transferir sua residência de um Município para outro ou de um ponto para outro do mesmo Município fica obrigado a comunicar essa mudança na forma, no prazo e nas condições estabelecidos pela Secretaria da Receita Federal do Brasil do Ministério da Fazenda (Decreto-Lei nº 5.844, de 1943, art. 195; e Lei nº 9.779, de 1999, art. 16).
+>
+> Art. 29. A transferência do domicílio fiscal da pessoa física residente e domiciliada no País para país ou dependência com tributação favorecida ou regime fiscal privilegiado, nos termos estabelecidos nos art. 254 e art. 255, somente terá seus efeitos reconhecidos a partir da data em que o contribuinte comprovar (Lei nº 12.249, de 11 de junho de 2010, art. 27):
+> I - ser residente, de fato, naquele país ou dependência; ou
+> II - sujeitar-se a imposto sobre a totalidade dos rendimentos do trabalho e do capital e demonstrar o pagamento efetivo desse imposto.
+> Parágrafo único. Consideram-se residentes de fato, para fins do disposto no inciso I do caput, as pessoas físicas que tenham efetivamente permanecido no país ou na dependência por mais de cento e oitenta e três dias, consecutivos ou não, no período de até doze meses, ou que comprovem ali se localizarem a residência habitual de sua família e a maior parte de seu patrimônio.
+>
+> Art. 30. A pessoa física que se retirar do território nacional temporariamente deverá nomear pessoa habilitada no País a cumprir, em seu nome, as obrigações previstas neste Regulamento e representá-la perante as autoridades fiscais (Decreto-Lei nº 5.844, de 1943, art. 195, parágrafo único).
+>
+> Art. 31. O domicílio fiscal do procurador ou do representante de residentes ou domiciliados no exterior será o lugar onde se achar a sua residência habitual ou a sede da representação no País, observado, no que couber, o disposto no art. 26 (Decreto-Lei nº 5.844, de 1943, art. 174).
+> Parágrafo único. Se o residente no exterior permanecer no território nacional e não tiver procurador, representante ou empresário no País, o domicílio fiscal será o lugar onde estiver exercendo a sua atividade (Decreto-Lei nº 5.844, de 1943, art. 174, parágrafo único).
+>
+> Art. 32. As pessoas físicas ficam obrigadas a se inscrever no CPF, na forma, no prazo e nas condições estabelecidos pela Secretaria da Receita Federal do Brasil do Ministério da Fazenda (Lei nº 4.862, de 29 de novembro de 1965, art. 11; Decreto-Lei nº 401, de 1968, art. 1º e art. 2º; e Lei nº 9.779, de 1999, art. 16).
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Domicílio tributário (art. 127)]]: confronto das regras especiais de transferência e não residentes com a norma geral do CTN.
+
+
+### IRPF: rendimento bruto e isenções do trabalho e assemelhados (RIR/2018, arts. 33 e 35, I)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Rendimento bruto (RIR/2018, art. 33; Lei 7.713/1988, art. 3º, caput, p. 4–5):** compreende todo o produto do capital, do trabalho ou da combinação de ambos, os alimentos e pensões em dinheiro (observada a ADI 5.422 para alimentos familiares), os proventos de qualquer natureza e os **acréscimos patrimoniais não correspondentes aos rendimentos declarados**, abrangendo tanto **rendimentos** (frutos periódicos, ex.: R$ 6 mil de aluguéis) quanto **ganhos de capital** (diferença positiva na alienação do bem, ex.: compra por R$ 100 mil e venda por R$ 150 mil → R$ 50 mil) (p. 5).
+- No **art. 35**, o RIR reúne em lista única os rendimentos que **não entram no cômputo do rendimento bruto**, tratando em conjunto a **não incidência** (ausência de acréscimo patrimonial) e a **isenção** (dispensa legal de tributo sobre acréscimo ocorrido) (p. 6).
+- **Rendimentos isentos/NT originários do trabalho e assemelhados (RIR/2018, art. 35, I, p. 7–10):**
+  - **Alimentação, transporte e vestimentas:** fornecidos gratuitamente pelo empregador (ou a diferença entre o preço cobrado e o valor de mercado — `a`, observado o PAT no § 1º); **auxílio-alimentação em pecúnia** pago aos servidores federais civis ativos da administração direta, autárquica e fundacional (`b`); **auxílio-transporte em pecúnia** pago pela União a militares, servidores e empregados públicos federais nos deslocamentos residência–trabalho (`d`); **indenização de transporte** a servidor da União pelo uso de meio próprio em serviços externos do cargo (`e`) (p. 7).
+  - **Moradia, diárias e remoção:** **auxílio-moradia** pago por PJ de direito público, não integrante da remuneração, em substituição a imóvel funcional (`c`); **diárias** destinadas **exclusivamente** a alimentação e pousada por serviço eventual em **Município diferente** da sede, inclusive no exterior (`f`); **ajuda de custo** para transporte, frete e locomoção na **remoção de um Município para outro**, sujeita a comprovação posterior (`h`) (p. 7–8).
+  - **Benefícios sociais, previdenciários patronais e saúde:** **salário-família** (`g`); contribuições **pagas pelos empregadores** ao **PAIT** (`i`), a programas de **previdência privada** (`j`) e ao **FAPI** (`k`) em favor de empregados/dirigentes; depósitos, juros, correção e quotas-partes creditados em contas individuais do **PIS/PASEP** (`m`); **vale-cultura** (`n`); **serviços médicos, hospitalares e dentários** mantidos, ressarcidos ou pagos pelo empregador (`p`) (p. 8–10).
+  - **Indenização de fronteira (`o`, Lei 12.855/2013):** paga a servidor federal efetivo (Lei 8.112/1990) da **PF, PRF, RFB, MAPA e Trabalho** em localidades estratégicas vinculadas ao controle e repressão de delitos transfronteiriços (p. 9).
+  - **Parcelas isentas percentuais (IN RFB 1.500/2014, art. 5º, XVI a XIX, p. 10):** **75%** no serviço assalariado oficial no exterior (tributa 25%); **até 90%** no transporte de carga e máquinas agrícolas/terraplenagem (tributa no mínimo 10%); **até 40%** no transporte de passageiros (tributa no mínimo 60%); **até 90%** nos garimpeiros (tributa 10%).
+
+> [!quote]- Texto literal: RIR/2018, arts. 33 e 35, caput, I e § 1º (Planalto, vigente)
+> Art. 33. Constituem rendimento bruto todo o produto do capital, do trabalho ou da combinação de ambos, os alimentos e as pensões percebidos em dinheiro, os proventos de qualquer natureza e os acréscimos patrimoniais não correspondentes aos rendimentos declarados (Lei nº 5.172, de 1966 - Código Tributário Nacional, art. 43, caput, incisos I e II; e Lei nº 7.713, de 1988, art. 3º, § 1º).
+>
+> Art. 35. São isentos ou não tributáveis:
+> I - os seguintes rendimentos originários do trabalho e assemelhados:
+> a) a alimentação, o transporte e os uniformes ou as vestimentas especiais de trabalho, fornecidos gratuitamente pelo empregador a seus empregados, ou a diferença entre o preço cobrado e o valor de mercado (Lei nº 7.713, de 1988, art. 6º, caput, inciso I);
+> b) o auxílio-alimentação pago em pecúnia aos servidores públicos federais civis ativos da administração pública federal direta, autárquica e fundacional (Lei nº 8.460, de 17 de setembro de 1992, art. 22, § 1º e § 3º, alínea “b”);
+> c) o valor recebido de pessoa jurídica de direito público a título de auxílio-moradia, não integrante da remuneração dos beneficiários, em substituição ao direito de uso de imóvel funcional (Medida Provisória nº 2.158-35, de 24 de agosto de 2001, art. 25);
+> d) o auxílio-transporte em pecúnia, pago pela União, destinado ao custeio parcial das despesas realizadas com transporte coletivo municipal, intermunicipal ou interestadual pelos militares, pelos servidores e pelos empregados públicos da administração pública federal direta, autárquica e fundacional da União, nos deslocamentos de suas residências para os locais de trabalho e vice-versa (Medida Provisória nº 2.165-36, de 23 de agosto de 2001, art. 1º, § 2º);
+> e) a indenização de transporte a servidor público da União que realizar despesas com a utilização de meio próprio de locomoção para a execução de serviços externos por força das atribuições do cargo (Lei nº 8.112, de 11 de dezembro de 1990, art. 60; Lei nº 8.852, de 4 de fevereiro de 1994, art. 1º, caput, inciso III, alínea “b ”; e Lei nº 9.003, de 16 de março de 1995, art. 7º);
+> f) as diárias destinadas exclusivamente ao pagamento de despesas de alimentação e pousada, por serviço eventual realizado em Município diferente ao da sede de trabalho, inclusive no exterior (Lei nº 7.713, de 1988, art. 6º, caput, inciso II);
+> g) o valor do salário-família (Lei nº 8.112, de 1990, art. 200; e Lei nº 8.218, de 1991, art. 25);
+> h) a ajuda de custo destinada a atender às despesas com transporte, frete e locomoção do beneficiado e de seus familiares, na hipótese de remoção de um Município para outro, sujeita à comprovação posterior pelo contribuinte (Lei nº 7.713, de 1988, art. 6º, caput, inciso XX);
+> i) as contribuições empresariais para o Plano de Poupança e Investimento - PAIT (Decreto-Lei nº 2.292, de 21 de novembro de 1986, art. 12, caput, inciso III; e Lei nº 7.713, de 1988, art. 6º, caput, inciso X);
+> j) as contribuições pagas pelos empregadores relativas a programas de previdência privada em favor de seus empregados e de seus dirigentes (Lei Complementar nº 109, de 29 de maio de 2001, art. 68, caput; e Lei nº 7.713, de 1988, art. 6º, caput, inciso VIII);
+> k) as contribuições pagas pelos empregadores relativas ao Fundo de Aposentadoria Programada Individual - FAPI, destinadas a seus empregados e seus administradores (Lei nº 9.477, de 24 de julho de 1997);
+> l) o incentivo pago em pecúnia ao servidor licenciado, nos termos do art. 18 da Medida Provisória nº 2.174-28, 24 de agosto de 2001, observado o disposto no art. 25 da Lei nº 12.998, de 18 de junho de 2014 (Medida Provisória nº 2.174-28, de 2001, art. 22; e Lei nº 12.998, de 18 de junho de 2014, art. 25);
+> m) o montante dos depósitos, dos juros, da correção monetária e das quotas-partes creditados em contas individuais pelo Programa de Integração Social - PIS e pelo Programa de Formação do Patrimônio do Servidor Público - Pasep (Lei nº 7.713, de 1988, art. 6º, caput, inciso VI);
+> n) o valor recebido a título de vale-cultura (Lei nº 7.713 de 1988, art. 6º, caput, inciso XXIII);
+> o) o valor recebido a título de indenização pelo servidor público federal regido pela Lei nº 8.112, de 1990, ocupante de cargo efetivo das carreiras ou dos planos especiais de cargos de que trata o § 1º do art. 1º da Lei nº 12.855, de 2 de setembro de 2013, em exercício de atividade nas delegacias e nos postos do Departamento de Polícia Federal e do Departamento de Polícia Rodoviária Federal e em unidades da Secretaria da Receita Federal do Brasil do Ministério da Fazenda, do Ministério da Agricultura, Pecuária e Abastecimento e do Ministério do Trabalho situadas em localidades estratégicas, vinculadas à prevenção, ao controle, à fiscalização e à repressão dos delitos transfronteiriços (Lei nº 12.855, de 2013, art. 1º e art. 4º); e
+> p) o valor dos serviços médicos, hospitalares e dentários mantidos, ressarcidos ou pagos pelo empregador em benefício de seus empregados;
+> § 1º Nos Programas de Alimentação do Trabalhador - PAT, previamente aprovados pelo Ministério do Trabalho, a parcela paga in natura pela empresa não se configura como rendimento tributável do trabalhador (Lei nº 7.713, de 1988, art. 6º, caput, inciso I).
+
+> [!info]- Ponte
+> - [[P2 - Legislação Tributária Federal#IR: fato gerador (CTN, art. 43), renda × proventos e *pecunia non olet*]]: o conceito de acréscimo patrimonial que separa não incidência de isenção.
+> - [[P2 - Legislação Tributária Federal#IRPF: transferência de residência — chegada ao País, saída definitiva ou temporária e ausentes a serviço do Brasil (RIR/2018, arts. 14 a 19, 37, 684 e 918)]]: os 25% tributáveis (75% isentos) dos servidores do Governo brasileiro no exterior.
+
+### IRPF: isenções previdenciárias — maiores de 65 anos e doenças graves (RIR/2018, art. 35, II e §§ 3º e 4º; Súmula STJ 627)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Parcela isenta dos maiores de 65 anos (RIR/2018, art. 35, II, "a", e § 2º, p. 11–12):** a partir do **mês em que completar 65 anos**, são isentos — até o limite mensal da 1ª faixa da tabela progressiva — os rendimentos de **aposentadoria, pensão, reserva remunerada ou reforma** pagos pela previdência oficial, por PJ de direito público interno ou por entidade de previdência privada, <mark>sem prejuízo da parcela isenta da tabela mensal</mark> (o excedente vai à tabela progressiva, art. 36, XII). ⚠️ Recebendo de duas ou mais fontes, a soma isenta fica travada no limite único (§ 2º); e a isenção <mark style="background:rgba(255,0,0,0.25)">não alcança salários do trabalho nem aluguéis</mark> (p. 11 e 85–86).
+- **Acidente em serviço e rol taxativo de 16 doenças graves (RIR/2018, art. 35, II, "b" e "c", e §§ 3º e 4º; Lei 7.713/1988, art. 6º, XIV e XXI, p. 12–13 e 61–79):**
+  - **Aposentadoria ou reforma (`b`):** motivada por **acidente em serviço** ou percebida por portador de: **(1) moléstia profissional**, **(2) tuberculose ativa**, **(3) alienação mental**, **(4) esclerose múltipla**, **(5) neoplasia maligna**, **(6) cegueira**, **(7) hanseníase**, **(8) paralisia irreversível e incapacitante**, **(9) cardiopatia grave**, **(10) doença de Parkinson**, **(11) espondiloartrose anquilosante**, **(12) nefropatia grave**, **(13) hepatopatia grave**, **(14) estados avançados de doença de Paget (osteíte deformante)**, **(15) contaminação por radiação** e **(16) síndrome de imunodeficiência adquirida (HIV)** + **fibrose cística (mucoviscidose)** (Lei 9.250/1995, art. 30, § 2º), <mark>mesmo que contraída depois da aposentadoria, reforma ou concessão da pensão</mark>.
+  - **Pensão (`c` — pegadinha da FGV ATRFB 2023, p. 12–13 e 69):** isenta para portador das mesmas doenças graves, <mark style="background:rgba(255,0,0,0.25)">EXCETO a decorrente de moléstia profissional</mark>.
+  - **Comprovação e extensão (§§ 3º e 4º; Súmula STJ 627, p. 13, 61 e 76–77):** exige **laudo pericial emitido por serviço médico oficial** da União, Estados, DF ou Municípios, com **prazo de validade fixado** nas moléstias passíveis de controle (§ 3º); aplica-se também aos rendimentos recebidos acumuladamente e à **complementação de aposentadoria, reforma ou pensão** (§ 4º, II e III), mas **não** a aluguéis ou trabalho na ativa. Pela **Súmula STJ 627** (e IN RFB 1.500/2014, art. 62, § 7º), a concessão ou manutenção <mark>independe de contemporaneidade dos sintomas ou recidiva</mark> (p. 13).
+- **Demais isenções previdenciárias (art. 35, II, "d" a "l", p. 12 e 14–15):** ex-combatente da FEB (`d`); pensão, pecúlio, montepio e auxílio pagos pela previdência oficial ou privada a **deficiente mental** (`e`, sem estender a rendimentos do trabalho/capital próprios, § 6º); pensão especial da **Síndrome da Talidomida** (`f`); pecúlio do INSS de aposentados que voltaram a trabalhar até 15/04/1994 (`g`); portabilidade/transferência de reservas entre planos de previdência complementar do **mesmo participante** (`h`) e no **FAPI** (`j`); <mark>resgate de contribuições de previdência privada pagas pela PF entre 1º/01/1989 e 31/12/1995</mark> no desligamento do plano (`i` — cobrado na AFRFB 2014, p. 14); **seguro-desemprego, auxílio-natalidade, auxílio-doença, auxílio-funeral e auxílio-acidente** pagos por previdência oficial ou privada (`k`); seguros de previdência privada por **morte ou invalidez permanente** (`l`).
+
+> [!warning]- O PDF omite 2 doenças graves na lista teórica da p. 12
+> Na p. 12 o texto corrido do PDF saltou de *moléstia profissional* direto para *esclerose múltipla*, omitindo **tuberculose ativa** e **alienação mental** (que constam na redação vigente do RIR/2018, art. 35, II, "b", e da Lei 7.713/1988, art. 6º, XIV, além de terem caído na FGV Câmara 2023 na p. 78).
+
+> [!quote]- Texto literal: RIR/2018, art. 35, II e §§ 2º a 7º (Planalto, vigente)
+> Art. 35. São isentos ou não tributáveis:
+> II - os seguintes rendimentos pagos pelas previdências públicas e privadas:
+> a) os rendimentos provenientes de aposentadoria e pensão, de transferência para a reserva remunerada ou de reforma, pagos pela previdência social da União, dos Estados, do Distrito Federal e dos Municípios, por qualquer pessoa jurídica de direito público interno, ou por entidade de previdência privada, a partir do mês em que o contribuinte completar sessenta e cinco anos de idade, sem prejuízo da parcela isenta prevista na tabela de incidência mensal do imposto, até o valor de (Lei nº 7.713, de 1988, art. 6º, caput, inciso XV; Lei nº 11.482, de 31 de maio de 2007, art. 2º; e Lei nº 12.469, de 26 de agosto de 2011, art. 2º e art. 10, caput, inciso III):
+> 1. R$ 1.499,15 (um mil, quatrocentos e noventa e nove reais e quinze centavos), por mês, para o ano-calendário de 2010 e para os meses de janeiro a março do ano-calendário de 2011;
+> 2. R$ 1.566,61 (um mil, quinhentos e sessenta e seis reais e sessenta e um centavos), por mês, para os meses de abril a dezembro do ano-calendário de 2011;
+> 3. R$ 1.637,11 (um mil, seiscentos e trinta e sete reais e onze centavos), por mês, para o ano-calendário de 2012;
+> 4. R$ 1.710,78 (um mil, setecentos e dez reais e setenta e oito centavos), por mês, para o ano-calendário de 2013;
+> 5. R$ 1.787,77 (um mil, setecentos e oitenta e sete reais e setenta e sete centavos), por mês, para o ano-calendário de 2014 e nos meses de janeiro a março do ano-calendário de 2015; e
+> 6. R$ 1.903,98 (um mil, novecentos e três reais e noventa e oito centavos), por mês, a partir do mês de abril do ano-calendário de 2015;
+> b) os proventos de aposentadoria ou reforma motivadas por acidente em serviço e aqueles percebidos pelos portadores de moléstia profissional, tuberculose ativa, alienação mental, esclerose múltipla, neoplasia maligna, cegueira, hanseníase, paralisia irreversível e incapacitante, cardiopatia grave, doença de Parkinson, espondiloartrose anquilosante, nefropatia grave, hepatopatia grave, estados avançados de doença de Paget (osteíte deformante), contaminação por radiação, síndrome de imunodeficiência adquirida e fibrose cística (mucoviscidose), com base em conclusão da medicina especializada, mesmo que a doença tenha sido contraída depois da aposentadoria ou da reforma (Lei nº 7.713, de 1988, art. 6º, caput, inciso XIV; e Lei nº 9.250, de 1995, art. 30, § 2º);
+> c) os valores recebidos a título de pensão, quando o beneficiário desse rendimento for portador de doença relacionada na alínea “b”, exceto aquela decorrente de moléstia profissional, com base em conclusão da medicina especializada, mesmo que a doença tenha sido contraída após a concessão da pensão (Lei nº 7.713, de 1988, art. 6º, caput, inciso XXI);
+> d) as pensões e os proventos concedidos na forma estabelecida no Decreto-Lei nº 8.794, de 23 de janeiro de 1946, no Decreto-Lei nº 8.795, de 23 de janeiro de 1946, e na Lei nº 2.579, de 23 de agosto de 1955, em decorrência de reforma ou de falecimento de ex-combatente da Força Expedicionária Brasileira (Lei nº 7.713, de 1988, art. 6º, caput, inciso XII);
+> e) as importâncias recebidas por pessoa com deficiência mental a título de pensão, pecúlio, montepio e auxílio, quando decorrentes de prestações do regime de previdência social ou de entidades de previdência privada (Lei nº 8.687, de 20 de julho de 1993, art. 1º);
+> f) a pensão especial recebida em decorrência da deficiência física conhecida como Síndrome da Talidomida, quando paga a seu portador (Lei nº 7.070, de 20 de dezembro de 1982, art. 1º e art. 4º-A);
+> g) o pecúlio recebido pelos aposentados que tenham voltado a trabalhar até 15 de abril de 1994, em atividade sujeita ao regime previdenciário, pago pelo Instituto Nacional do Seguro Social - INSS ao segurado ou a seus dependentes, após a sua morte, nos termos do art. 1º da Lei nº 6.243, de 24 de setembro de 1975 (Lei nº 7.713, de 1988, art. 6º, caput, inciso XI);
+> h) a transferência de recursos das reservas técnicas, dos fundos e das provisões entre os planos de benefícios de entidades de previdência complementar, titulada pelo mesmo participante (Lei Complementar nº 109, de 2001, art. 69, § 2º);
+> i) o valor de resgate de contribuições de previdência privada, cujo ônus tenha sido da pessoa física, recebido por ocasião de seu desligamento do plano de benefício da entidade, que corresponder às parcelas de contribuições efetuadas no período de 1º de janeiro de 1989 a 31 de dezembro de 1995 (Medida Provisória nº 2.159-70, de 24 de agosto de 2001, art. 7º);
+> j) os valores dos resgates na carteira dos FAPI, para mudança das aplicações entre os Fundos instituídos pela Lei nº 9.477, de 1997, ou para aquisição de renda junto às instituições privadas de previdência e às seguradoras que operam com esse produto (Lei nº 9.477, de 1997, art. 12);
+> k) os rendimentos percebidos pelas pessoas físicas decorrentes de seguro-desemprego, auxílio-natalidade, auxílio-doença, auxílio-funeral e auxílio-acidente, pagos pela previdência oficial da União, dos Estados, do Distrito Federal e dos Municípios e pelas entidades de previdência privada (Lei nº 8.541, de 23 de dezembro de 1992, art. 48); e
+> l) os seguros recebidos de entidades de previdência privada decorrentes de morte ou de invalidez permanente do participante (Lei nº 7.713, de 1988, art. 6º, caput, inciso VII);
+> § 2º Na hipótese prevista na alínea “a” do inciso II do caput, o contribuinte que auferir rendimentos de mais de uma fonte terá o limite de isenção anual único e será considerado em relação à soma desses rendimentos, para fins de apuração do imposto sobre a renda na declaração (Lei nº 7.713, de 1988, art. 6º, capu t, inciso XV; e Lei nº 9.250, de 1995, art. 8º, § 1º).
+> § 3º Para o reconhecimento das isenções de que tratam as alíneas “b” e “c” do inciso II do caput, a moléstia será comprovada mediante laudo pericial emitido por serviço médico oficial da União, dos Estados, do Distrito Federal e dos Municípios, que fixará o prazo de validade do laudo pericial, na hipótese de moléstias passíveis de controle (Lei nº 9.250, de 1995, art. 30, caput, e § 1º).
+> § 4º As isenções a que se referem as alíneas “b” e “c” do inciso II do caput aplicam-se:
+> I - aos rendimentos recebidos a partir:
+> a) do mês da concessão da aposentadoria, da reforma ou da pensão, quando a doença for preexistente;
+> b) do mês da emissão do laudo pericial, emitido por serviço médico oficial da União, dos Estados, do Distrito Federal ou dos Municípios, que reconhecer a moléstia, se esta for contraída após a concessão da aposentadoria, da reforma ou da pensão; ou
+> c) da data em que a doença foi contraída, quando identificada no laudo pericial;
+> II - aos rendimentos recebidos acumuladamente por portador de moléstia grave atestada por laudo médico oficial, desde que correspondam a proventos de aposentadoria, reforma ou pensão, ainda que se refiram a período anterior à data em que foi contraída a moléstia grave; e
+> III - à complementação de aposentadoria, reforma ou pensão.
+> § 5º Para efeitos da isenção de que trata a alínea “e” do inciso II do caput, considera-se pessoa com deficiência mental aquela que, independentemente da idade, apresente funcionamento intelectual subnormal com origem durante o período de desenvolvimento e associado à deterioração do comportamento adaptativo (Lei nº 8.687, de 1993, art. 1º, parágrafo único).
+> § 6º A isenção a que se refere a alínea “e” do inciso II do caput não se estende aos rendimentos de pessoas com deficiência mental originários de outras fontes de receita, ainda que sob a mesma denominação dos benefícios mencionados na alínea “e” (Lei nº 8.687, de 1993, art. 2º).
+> § 7º Para efeitos da isenção de que trata a alínea “f” do inciso II do caput:
+> I - as condições de pessoas com deficiência física conhecida como Síndrome da Talidomida serão comprovadas por atestado médico emitido por junta médica oficial constituída para esse fim pelo INSS (Lei nº 7.070, de 1982, art. 2º e art. 4º-A);
+> II - ressalvado o direito de opção, não será acumulável com rendimento ou indenização que, a qualquer título, venha a ser pago pela União a seus beneficiários, exceto a indenização por dano moral concedida por lei específica (Lei nº 7.070, de 1982, art. 3º); e
+> III - a documentação comprobatória da natureza da pensão especial e de outros valores quando recebidos de fonte situada no exterior deve ser traduzido por tradutor juramentado (Lei nº 7.070, de 1982, art. 4º-A, parágrafo único).
+
+> [!quote]- Texto literal: Súmula STJ 627 (PDF, p. 13)
+> Súmula 627 STJ - O contribuinte faz jus à concessão ou à manutenção da isenção do imposto de renda, não se lhe exigindo a demonstração da contemporaneidade dos sintomas da doença nem da recidiva da enfermidade.
+
+> [!tip]- Lupa: as quatro travas de prova nas doenças graves e nos 65 anos
+> **A ideia em uma frase:** a isenção previdenciária olha **qual provento**, **qual beneficiário** e **qual doença do rol fechado**.
+> **Passo a passo:** (1) é salário da ativa ou aluguel? → **Tributa** (tanto nos ≥ 65 anos quanto na moléstia grave). (2) A doença está no rol taxativo de 16 + fibrose cística? Alzheimer, AVC, Chagas, perda auditiva e hemiparesia **ficam de fora** (FGV 2023–2024, p. 61, 64 e 78). (3) Contraiu a doença **depois** de aposentar ou não tem mais sintomas atuais? Continua **isento** (art. 35, II, "b", e Súm. 627). (4) É **pensão** e a doença da pensionista é **moléstia profissional**? **Tributa!** A moléstia profissional isenta o aposentado (`b`), mas está expressamente excluída na pensão (`c` — FGV ATRFB 2023, p. 69).
+> **O erro clássico:** cair na pegadinha da FGV sobre viúva pensionista com moléstia profissional; dizer que a parcela isenta dos ≥ 65 anos substitui (em vez de somar-se a) a 1ª faixa da tabela; esquecer o recorte temporal de **1989 a 1995** no resgate de previdência privada (`i`).
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Impostos da União: II/IE, IPI, IOF, IR e ITR (jurisprudência)]]: jurisprudência dos tribunais superiores sobre IR e rol taxativo da Lei 7.713/1988 (CTN, art. 111, II).
+> - [[P2 - Direito Tributário#Isenção (arts. 175 a 179)]]: interpretação literal das normas de isenção.
+
+### IRPF: isenções indenizatórias e lucros e dividendos pós-Lei 15.270/2025 (RIR/2018, art. 35, III e § 8º; Lei 9.249/1995, art. 10)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Indenizações e assemelhados isentos/NT (RIR/2018, art. 35, III, e §§ 8º e 9º; Súmula STJ 215, p. 15–17):**
+  - **Acidente de trabalho** (`a`); adesão a **PDV/PIDV** pago por PJ de direito público (`b`) **ou privado** (§ 8º e **Súmula STJ 215**); **indenização e aviso prévio** por despedida/rescisão trabalhista (até o limite legal ou de dissídio/convenção homologados) e depósitos/juros/correção do **FGTS** (`c`); reparação de **danos patrimoniais em rescisão contratual** (`d`).
+  - Desapropriação <mark>exclusivamente para fins de reforma agrária</mark> (`e` — ⚠️ não abrange qualquer desapropriação urbana por utilidade pública, p. 16 e 87); reparação a beneficiários diretos de **desaparecidos políticos** (`f`) e a **anistiados políticos** (`g`); reparação por **danos físicos, invalidez, morte ou bem material** danificado/destruído em acidente, até o limite da condenação judicial, <mark>exceto prestações continuadas</mark> (`h`); valores e indenização por dano moral da **Síndrome da Talidomida** (`i` e `j`).
+- **Lucros e dividendos pós-Lei 15.270/2025 (nova redação do art. 10 da Lei 9.249/1995, p. 17–19):** a isenção irrestrita vigente desde janeiro/1996 foi remodelada em três frentes:
+
+Regime dos lucros e dividendos a partir da Lei 15.270/2025 (p. 17–19):
+
+| Beneficiário / origem | Regra vigente | Alíquota e regime |
+| --- | --- | --- |
+| **PF ou PJ domiciliada no País** (lucro real, presumido ou arbitrado) | Não incidência na fonte e na base **observados os arts. 6º-A e 16-A da Lei 9.250/1995** (art. 10, caput) | Se pagos por **uma mesma PJ a uma mesma PF residente > R$ 50.000,00 no mês** → **IRRF de 10%** (art. 6º-A, antecipação compensável) + cômputo na **tributação mínima anual de altas rendas** (art. 16-A, alíquota até **10%**) |
+| **Domiciliado no exterior** (PF ou PJ) | Tributado na fonte (o caput restringiu a não incidência a "domiciliado no País" e o **§ 4º** gravou a remessa) | <mark>IRRF de 10%</mark> sobre lucros/dividendos pagos, creditados, entregues, empregados ou remetidos ao exterior (com exceções legais no PDF 8) |
+| **Sócios de ME/EPP optantes pelo Simples Nacional** (LC 123/2006, art. 14) | Segundo o *Perguntas e Respostas* da RFB citado no PDF (p. 19), a isenção do art. 14 da LC 123 **deixou de afastar** a Lei 15.270/2025 (tributação do sócio não é matéria reservada a LC) | Sujeitos à mesma retenção de **10% na fonte** quando superarem **R$ 50.000,00 no mesmo mês** de uma mesma PJ a uma mesma PF residente |
+
+> [!quote]- Texto literal: RIR/2018, art. 35, III e §§ 8º e 9º; Lei 9.249/1995, art. 10 (redação da Lei 15.270/2025) (Planalto, vigente)
+> Art. 35. São isentos ou não tributáveis:
+> III - os seguintes rendimentos de indenizações e assemelhados:
+> a) a indenização por acidente de trabalho (Lei nº 7.713, de 1988, art. 6º, caput, inciso IV);
+> b) o pagamento efetuado por pessoas jurídicas de direito público a servidores públicos civis, a título de incentivo à adesão a programas de desligamento voluntário (Lei nº 9.468, de 10 de julho de 1997, art. 14; e Medida Provisória nº 2.174-28, de 24 de agosto de 2001, art. 12 e art. 22);
+> c) a indenização e o aviso prévio pagos por despedida ou por rescisão de contrato de trabalho, até o limite garantido pela lei trabalhista ou pelo dissídio coletivo e pelas convenções trabalhistas homologados pela Justiça do Trabalho, e o montante recebido pelos empregados e pelos diretores e pelos seus dependentes ou sucessores, referente aos depósitos, aos juros e à correção monetária creditados em contas vinculadas, nos termos da legislação do Fundo de Garantia do Tempo de Serviço - FGTS (Lei nº 7.713, de 1988, art. 6º, caput, inciso V; e Lei nº 8.036, de 11 de maio de 1990, art. 28);
+> d) a indenização destinada a reparar danos patrimoniais em decorrência de rescisão de contrato (Lei nº 9.430, de 27 de dezembro de 1996, art. 70, § 5º);
+> e) a indenização em decorrência de desapropriação para fins de reforma agrária, quando auferida pelo desapropriado (Lei nº 7.713, de 1988, art. 22, parágrafo único);
+> f) a indenização a título reparatório paga a beneficiários diretos de desaparecidos políticos (Lei nº 9.140, de 4 de dezembro de 1995, art. 11);
+> g) a indenização reparatória paga a anistiados políticos, nos termos do inciso II do caput do art. 1º da Lei nº 10.559, de 13 de novembro de 2002 (Lei nº 10.559, de 2002, art. 9º, parágrafo único);
+> h) a indenização reparatória por danos físicos, invalidez ou morte, ou por bem material danificado ou destruído, em decorrência de acidente, até o limite estabelecido em condenação judicial, exceto na hipótese de pagamento de prestações continuadas;
+> i) valores recebidos, exceto na hipótese de pensão especial de que trata a alínea “f” do inciso II do caput, quando pagos ao seu portador (Lei nº 7.070, de 1982, art. 1º e art. 4º-A,); e
+> j) a indenização por dano moral concedida às pessoas com deficiência física decorrente do uso da talidomida, que consistirá no pagamento de valor único de R$ 50.000,00 (cinquenta mil reais), multiplicado pelo número dos pontos indicadores da natureza e do grau da dependência resultante da deformidade física, nos termos do § 1º do art. 1º da Lei nº 7.070, de 1982 (Lei nº 12.190, de 13 de janeiro de 2010, art. 1º e art. 2º);
+> § 8º O disposto na alínea “b” do inciso III do caput se estende às verbas indenizatórias pagas por pessoas jurídicas referentes a programas de demissão voluntária.
+> § 9º A indenização por danos morais de que trata a alínea “i” do inciso III do caput, ressalvado o direito de opção, não será acumulável com qualquer outra da mesma natureza concedida por decisão judicial (Lei nº 12.190, de 2010, art. 5º).
+>
+> Art. 10. Os lucros ou dividendos calculados com base nos resultados apurados a partir do mês de janeiro de 1996, pagos ou creditados pelas pessoas jurídicas tributadas com base no lucro real, presumido ou arbitrado, não ficarão sujeitos à incidência do imposto de renda na fonte, nem integrarão a base de cálculo do imposto de renda do beneficiário, pessoa física ou jurídica, domiciliado no País, observado o disposto nos arts. 6º-A e 16-A da Lei nº 9.250, de 26 de dezembro de 1995. (Redação dada pela Lei nº 15.270, de 2025) Produção de efeitos
+> § 1 o No caso de quotas ou ações distribuídas em decorrência de aumento de capital por incorporação de lucros apurados, a partir do mês de janeiro de 1996, ou de reservas constituídas com esses lucros, o custo de aquisição será igual à parcela do lucro ou reserva capitalizado, que corresponder ao sócio ou acionista. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+> § 2 o A não incidência prevista no caput inclui os lucros ou dividendos pagos ou creditados a beneficiários de todas as espécies de ações previstas no art. 15 da Lei nº 6.404, de 15 de dezembro de 1976, ainda que a ação seja classificada em conta de passivo ou que a remuneração seja classificada como despesa financeira na escrituração comercial. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+> § 3 o Não são dedutíveis na apuração do lucro real e da base de cálculo da CSLL os lucros ou dividendos pagos ou creditados a beneficiários de qualquer espécie de ação prevista no art. 15 da Lei nº 6.404, de 15 de dezembro de 1976, ainda que classificados como despesa financeira na escrituração comercial. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+> § 4º Os lucros ou dividendos pagos, creditados, entregues, empregados ou remetidos ao exterior ficarão sujeitos à incidência do imposto de renda na fonte à alíquota de 10% (dez por cento). (Incluído pela Lei nº 15.270, de 2025) Produção de efeitos
+> § 5º Não ficarão sujeitos à incidência do imposto de renda na fonte, nos termos do caput deste artigo, os lucros e dividendos: (Incluído pela Lei nº 15.270, de 2025) Produção de efeitos
+> I - relativos a resultados apurados até o ano-calendário de 2025: (Incluído pela Lei nº 15.270, de 2025) Produção de efeitos
+> a) cuja distribuição tenha sido aprovada até 31 de dezembro de 2025; e (Incluída pela Lei nº 15.270, de 2025) Produção de efeitos
+> b) sejam exigíveis nos termos da legislação civil ou empresarial, desde que seu pagamento, crédito, emprego ou entrega ocorra nos termos originalmente previstos no ato de aprovação; (Incluída pela Lei nº 15.270, de 2025) Produção de efeitos
+> II - pagos, creditados, empregados, entregues ou remetidos a: (Incluído pela Lei nº 15.270, de 2025) Produção de efeitos
+> a) governos estrangeiros, desde que haja reciprocidade de tratamento em relação aos rendimentos auferidos em seus países pelo governo brasileiro; (Incluída pela Lei nº 15.270, de 2025) Produção de efeitos
+> b) fundos soberanos, conforme definidos no § 5º do art. 3º da Lei nº 11.312, de 27 de junho de 2006; e (Incluída pela Lei nº 15.270, de 2025) Produção de efeitos
+> c) entidades no exterior que tenham como principal atividade a administração de benefícios previdenciários, tais como aposentadorias e pensões, conforme definidas em regulamento. (Incluída pela Lei nº 15.270, de 2025) Produção de efeitos
+>
+> Art. 10-A. Caso se verifique que a soma da alíquota efetiva de tributação dos lucros da pessoa jurídica domiciliada no Brasil distribuidora dos lucros e dividendos com a alíquota prevista no § 4º do art. 10 desta Lei ultrapassa a soma das alíquotas nominais do imposto sobre a renda das pessoas jurídicas e da Contribuição Social sobre o Lucro Líquido (CSLL), será concedido, por opção do beneficiário residente ou domiciliado no exterior, crédito calculado sobre o montante de lucros e dividendos pagos, creditados, entregues, empregados ou remetidos que tenham sido tributados com fundamento no § 4º do art. 10 desta Lei. (Incluído pela Lei nº 15.270, de 2025) Produção de efeitos
+> § 1º O valor do crédito de que trata este artigo corresponderá ao resultado obtido por meio da multiplicação do montante dos lucros e dividendos pagos, creditados, entregues, empregados ou remetidos pela pessoa jurídica pela diferença entre: (Incluído pela Lei nº 15.270, de 2025) Produção de efeitos
+> I - a alíquota efetiva de tributação dos lucros da pessoa jurídica, apurada nos termos do art. 16-B da Lei nº 9.250, de 26 de dezembro de 1995, acrescida de 10 (dez) pontos percentuais; e (Incluído pela Lei nº 15.270, de 2025) Produção de efeitos
+> II - o percentual previsto nos incisos I, II e III do § 1º do art. 16-B da Lei nº 9.250, de 26 de dezembro de 1995. (Incluído pela Lei nº 15.270, de 2025) Produção de efeitos
+> § 2º O Poder Executivo regulamentará o modo pelo qual será formalizada a opção referida no caput deste artigo, bem como a maneira pela qual o residente ou o domiciliado no exterior pleiteará, em até 360 (trezentos e sessenta) dias, contados de cada exercício, o crédito de que trata este artigo. (Incluído pela Lei nº 15.270, de 2025) Produção de efeitos
+
+> [!quote]- Texto literal: Súmula STJ 215 (PDF, p. 15)
+> Súmula STJ 215 – A indenização recebida pela adesão a programa de incentivo à demissão voluntária não está sujeita à incidência do imposto de renda.
+
+> [!tip]- Lupa: o que mudou nos dividendos com a Lei 15.270/2025
+> **A ideia em uma frase:** dividendo para o **exterior** agora paga **10% na fonte**; dividendo para **PF no Brasil** continua isento para o pequeno/médio, mas sofre trava de **10% na fonte acima de R$ 50 mil/mês por PJ** e entra no piso anual das altas rendas (inclusive vindo do Simples, segundo a RFB).
+> **Passo a passo:** (1) beneficiário mora no exterior? → IRRF de **10%** (Lei 9.249, art. 10, § 4º). (2) Beneficiário é PJ no Brasil? Continua sem IRRF e fora da base. (3) Beneficiário é PF residente no Brasil? Some quanto recebeu **daquela mesma PJ naquele mês** (inclusive ME/EPP do Simples, p. 19): passou de **R$ 50.000,00**? Retém **10%** (art. 6º-A), que funciona como **antecipação** do ajuste anual de altas rendas (art. 16-A, detalhado no PDF 8).
+> **O erro clássico:** responder com a regra antiga de 1996 ("dividendos remetidos ao exterior são isentos"); achar que os 10% acima de R$ 50 mil/mês são tributação definitiva isolada (entram no ajuste anual do art. 16-A); presumir que o Simples Nacional escapou da retenção mensal acima de R$ 50 mil.
+
+> [!info]- Ponte
+> - [[P2 - Legislação Tributária Federal#IR: indenizações (Súmulas STJ 463 e 498; Lei 10.522/2002, arts. 19 e 19-A)]]: a regra matriz das indenizações (dano moral não incide; horas extras e lucros cessantes incidem).
+> - [[P2 - Direito Tributário#Da Isenção do Imposto de Renda sobre Lucros Distribuídos (art. 14 da LC nº 123/2006)]]: o texto original do art. 14 da LC 123/2006 tensionado pela Lei 15.270/2025.
+
+### IRPF: isenções no mercado financeiro e na alienação de bens e imóveis (RIR/2018, art. 35, IV a VI; Lei 11.033/2004, art. 3º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Mercado financeiro e agronegócio isentos na PF (RIR/2018, art. 35, V; Lei 11.033/2004, art. 3º, p. 19–21):**
+  - Caderneta de **poupança** (`a`); resgate de **PAIT** na parcela das contribuições do próprio participante (`b`); remuneração de **LH, CRI e LCI** (`c`), de **CDA, WA, CDCA, LCA e CRA** (`f`) e de **CPR com liquidação financeira** negociada no mercado financeiro (`g`); variação cambial de **depósitos não remunerados em instituições financeiras no exterior** convertidos pelo câmbio de compra de 31/12 (`i`).
+  - **FII e Fiagro (`d`; Lei 11.033/2004, art. 3º, III e § 1º):** rendimentos distribuídos por FII (e Fiagro) cujas cotas sejam admitidas à negociação **exclusivamente em bolsa ou balcão organizado** (os ganhos na **alienação** das cotas continuam tributados!).
+  - **Mercado à vista de ações em bolsa e ouro ativo financeiro (`e`):** ganhos líquidos isentos quando o **valor das alienações no mês** for <mark>igual ou inferior a R$ 20.000,00</mark> para o conjunto de ações e para o ouro, **respectivamente** (p. 20).
+- **Isenções de ganho de capital na alienação de bens e imóveis (RIR/2018, art. 35, VI; IN SRF 599/2005, p. 21–25):**
+
+Três isenções clássicas na alienação de bens/direitos e imóveis (p. 21–25):
+
+| Hipótese (art. 35, VI) | Limite sobre o **valor de alienação** (não sobre o ganho!) | Requisitos e regras de contagem |
+| --- | --- | --- |
+| **Bens e direitos de pequeno valor (`a`)** | **≤ R$ 20.000,00/mês** (ações em **mercado de balcão**) · **≤ R$ 35.000,00/mês** (**demais casos**, inclusive criptomoedas — **Q35 AFRFB 2023**) | Soma no mês os bens/direitos de **mesma natureza** (ex.: carros + motos; quadros + esculturas, p. 22). **Condomínio e união estável:** limite por condômino/companheiro (ex.: R$ 35 mil cada = bem de até R$ 70 mil). **Sociedade conjugal:** limite **único** para o casal (R$ 35 mil no total, IN SRF 599/2005, art. 1º, §§ 1º e 2º, p. 22–23) |
+| **Único imóvel do titular (`b`)** | **≤ R$ 440.000,00** | Titular deve possuir **apenas aquele imóvel** (qualquer tipo, urbano/rural, residencial/comercial) **e** não ter realizado **outra alienação de imóvel nos últimos 5 anos** (p. 23) |
+| **Imóveis residenciais com reinvestimento (`c`)** | Sem teto de valor (proporcional ao produto reaplicado) | Alienante **residente no País** vende imóvel **residencial** e aplica o produto, em **180 dias** da celebração do contrato, na aquisição de **imóveis residenciais no País**; utilizável **1 vez a cada 5 anos** (IN SRF 599/2005, art. 2º, § 5º, p. 23–24) |
+
+- Também é isento o valor de redução do ganho de capital resultante dos **fatores de redução FR1 e FR2** na alienação de imóveis por PF residente (`e`, p. 24–25). ⚠️ Se o bem for vendido por valor **inferior** ao custo de aquisição, não há ganho de capital → hipótese de **não incidência**, não de isenção (CESPE 2023, p. 67).
+
+> [!warning]- Numeração trocada na p. 20 do PDF e atualização dos FII/Fiagro pela Lei 14.754/2023
+> 1. Na p. 20–21 o PDF cita `(RIR, art. 35, IV, d)` até `(IV, m)` para FII, ações/ouro, títulos do agro, variação cambial e bolsas: no RIR/2018 vigente, essas alíneas pertencem ao **inciso V** (o inciso IV é o de participações societárias). Além disso, a isenção da alínea `m` (ações de PME da Lei 13.043/2014) valia para alienações até **31/12/2023** (embora a Lei 13.043 tenha sido prorrogada fora do RIR, atenha-se ao enunciado).
+> 2. O RIR/2018 (§ 13 do art. 35) ainda fala em "50 quotistas" para FII. Pela **Lei 11.033/2004, art. 3º, III e §§ 1º e 2º (Leis 14.130/2021 e 14.754/2023)**, a isenção abrange **FII e Fiagro** e exige: **(I)** mínimo de **100 cotistas** (prazo de 180 dias da 1ª integralização); **(II)** cotista PF com **menos de 10%** das cotas e dos rendimentos; e **(III)** conjunto de PFs **ligadas** com **menos de 30%** das cotas e dos rendimentos.
+
+> [!quote]- Texto literal: RIR/2018, art. 35, V e VI; Lei 11.033/2004, art. 3º (c/ Leis 14.130/2021 e 14.754/2023) (Planalto, vigente)
+> Art. 35. São isentos ou não tributáveis:
+> V - os seguintes rendimentos obtidos no mercado financeiro e assemelhados:
+> a) os rendimentos auferidos em contas de depósitos de poupança (Lei nº 8.981, de 20 de janeiro de 1995, art. 68, caput, inciso III);
+> b) os valores resgatados dos PAIT relativos à parcela correspondente às contribuições efetuadas pelo participante (Lei nº 7.713, de 1988, art. 6º, caput, inciso IX);
+> c) a remuneração produzida pelas letras hipotecárias, pelos certificados de recebíveis imobiliários e pelas letras de crédito imobiliário (Lei nº 8.981, de 1995, art. 68, caput, inciso III; e Lei nº 11.033, de 21 de dezembro de 2004, art. 3º, caput, inciso II);
+> d) os rendimentos distribuídos pelos fundos de investimento imobiliários cujas quotas sejam admitidas à negociação exclusiva em bolsas de valores ou em mercado de balcão organizado (Lei nº 11.033, de 2004, art. 3º, caput, inciso II I);
+> e) os ganhos líquidos auferidos por pessoa física em operações no mercado à vista de ações nas bolsas de valores e em operações com ouro, ativo financeiro, cujo valor das alienações realizadas em cada mês seja igual ou inferior a R$ 20.000,00 (vinte mil reais) para o conjunto de ações e para o ouro, ativo financeiro, respectivamente (Lei nº 8.981, de 1995, art. 72, § 8º; e Lei nº 11.033, de 2004, art. 3º, caput, inciso I);
+> f) a remuneração produzida pelo Certificado de Depósito Agropecuário - CDA, pelo Warrant Agropecuário - WA, pelo Certificado de Direitos Creditórios do Agronegócio - CDCA, pela Letra de Crédito do Agronegócio - LCA e pelo Certificado de Recebíveis do Agronegócio - CRA, instituídos pelos art. 1º e art. 23 da Lei nº 11.076, de 30 de dezembro de 2004 (Lei nº 11.033, de 2004, art. 3º, caput, inciso IV; e Lei nº 11.311, de 13 de junho de 2006, art. 7º);
+> g) a remuneração produzida pela Cédula de Produto Rural - CPR, com liquidação financeira, instituída pela Lei nº 8.929, de 22 de agosto de 1994, desde que negociada no mercado financeiro (Lei nº 11.033, de 2004, art. 3º, caput, inciso V);
+> h) o dividendo anual mínimo decorrente de quotas do Fundo Nacional de Desenvolvimento - FND (Decreto-Lei nº 2.288, de 23 de julho de 1986, art. 5º);
+> i) o acréscimo patrimonial decorrente da variação cambial de depósitos mantidos em instituições financeiras no exterior, pelo valor do saldo desses depósitos em moeda estrangeira convertido em reais pela cotação cambial de compra em 31 de dezembro (Lei nº 9.250, de 1995, art. 25, § 4º);
+> j) os rendimentos distribuídos à pessoa física, nos termos estabelecidos no caput e no § 2º do art. 2º da Lei nº 11.478, de 29 de maio de 2007 (Lei nº 11.478, de 2007, art. 2º, § 3º);
+> k) os valores percebidos a título de bolsa, no âmbito do Programa Mais Médicos, estabelecidos pela Lei nº 12.871, de 22 de outubro de 2013 (Lei nº 9.250, de 1995, art. 26; e Lei nº 12.871, de 2013, art. 29);
+> l) os valores percebidos a título de bolsa, no âmbito do Programa de Bolsas para Educação pelo Trabalho, estabelecidos pela Lei nº 11.129, de 30 de junho de 2005 (Lei nº 9.250, de 1995, art. 26; e Lei nº 12.871, de 2013, art. 29); e
+> m) o ganho de capital auferido por pessoa física na alienação, até 31 de dezembro de 2023, realizada no mercado à vista de bolsas de valores, de ações que tenham sido emitidas pelas companhias que atendam às condições estabelecidas pelos art. 16 e art. 17 da Lei nº 13.043, de 13 de novembro de 2014 (Lei nº 13.043, de 2014, art. 16 e art. 17);
+> VI - os seguintes rendimentos obtidos na alienação de bens e direitos:
+> a) o ganho de capital auferido na alienação de bens e direitos de pequeno valor, nos termos e nas condições estabelecidos nos § 2º e § 3º do art. 133, cujo preço unitário de alienação, no mês em que esta for realizada, seja igual ou inferior a (Lei nº 9.250, de 1995, art. 22):
+> 1. R$ 20.000,00 (vinte mil reais), na hipótese de alienação de ações negociadas no mercado de balcão; e
+> 2. R$ 35.000,00 (trinta e cinco mil reais), nas demais hipóteses;
+> b) o ganho de capital auferido na alienação do único imóvel que o titular possua, cujo valor de alienação seja de até R$ 440.000,00 (quatrocentos e quarenta mil reais), desde que não tenha sido realizada qualquer outra alienação nos últimos cinco anos, nos termos e nas condições estabelecidos no § 4º do art. 13 3 (Lei nº 9.250, de 1995, art. 23);
+> c) o ganho auferido por pessoa física residente no País na venda de imóveis residenciais, desde que o alienante, no prazo de cento e oitenta dias, contado da data de celebração do contrato, aplique o produto da venda na aquisição de imóveis residenciais localizados no País, nos termos e nas condições estabelecidos no § 4º do art. 133 (Lei nº 11.196, de 21 de novembro de 2005, art. 39);
+> d) o valor correspondente ao percentual anual fixo de redução do ganho de capital na alienação de bem imóvel adquirido até 31 de dezembro de 1988, a que se refere o art. 149 (Lei nº 7.713, de 1988, art. 18); e
+> e) o valor da redução do ganho de capital na alienação, a qualquer título, de bens imóveis realizada por pessoa física residente no País, resultante da aplicação dos fatores de redução FR1 e FR2, a que se refere o art. 150 (Lei nº 11.196, de 2005, art. 40); e
+> I - os ganhos líquidos auferidos por pessoa física em operações no mercado à vista de ações nas bolsas de valores e em operações com ouro ativo financeiro cujo valor das alienações, realizadas em cada mês, seja igual ou inferior a R$ 20.000,00 (vinte mil reais), para o conjunto de ações e para o ouro ativo financeiro respectivamente;
+> II - na fonte e na declaração de ajuste anual das pessoas físicas, a remuneração produzida por letras hipotecárias, certificados de recebíveis imobiliários e letras de crédito imobiliário.
+> III - na fonte e na declaração de ajuste anual das pessoas físicas, os rendimentos distribuídos pelos Fundos de Investimento Imobiliário e pelos Fundos de Investimento nas Cadeias Produtivas Agroindustriais (Fiagro) cujas cotas sejam admitidas à negociação exclusivamente em bolsas de valores ou no mercado de balcão organizado; (Redação dada pela Lei nº 14.130, de 2021)
+> IV - na fonte e na declaração de ajuste anual das pessoas físicas, a remuneração produzida por Certificado de Depósito Agropecuário - CDA, Warrant Agropecuário - WA, Certificado de Direitos Creditórios do Agronegócio - CDCA, Letra de Crédito do Agronegócio - LCA e Certificado de Recebíveis do Agronegócio - CRA, instituídos pelos arts. 1º e 23 da Lei nº 11.076, de 30 de dezembro de 2004; (Incluído pela Lei nº 11.311, de 2006)
+> V - na fonte e na declaração de ajuste anual das pessoas físicas, a remuneração produzida pela Cédula de Produto Rural - CPR, com liquidação financeira, instituída pela Lei nº 8.929, de 22 de agosto de 1994, alterada pela Lei nº 10.200, de 14 de fevereiro de 2001, desde que negociada no mercado financeiro. (Incluído pela Lei nº 11.311, de 2006)
+> § 1º O benefício disposto no inciso III do caput deste artigo: (Renumerado pela Lei nº 14.754, de 2023) Produção de efeito
+> I - será concedido somente nos casos em que os Fundos de Investimento Imobiliário ou os Fiagro possuam, no mínimo, 100 (cem) cotistas; (Redação dada pela Lei nº 14.754, de 2023) Produção de efeito
+> II - não será concedido ao cotista pessoa física titular de cotas que representem 10% (dez por cento) ou mais da totalidade das cotas emitidas pelo Fundo de Investimento Imobiliário ou pelos Fiagro, ou ainda cujas cotas lhe derem direito ao recebimento de rendimento superior a 10% (dez por cento) do total de rendimentos auferidos pelo fundo. (Redação dada pela Lei nº 14.130, de 2021)
+> III - não será concedido ao conjunto de cotistas pessoas físicas ligadas, definidas na forma da alínea a do inciso I do parágrafo único do art. 2º da Lei nº 9.779, de 19 de janeiro de 1999, titulares de cotas que representem 30% (trinta por cento) ou mais da totalidade das cotas emitidas pelos Fundos de Investimento Imobiliário ou pelos Fiagro, ou ainda cujas cotas lhes derem direito ao recebimento de rendimento superior a 30% (trinta por cento) do total de rendimentos auferidos pelo fundo. (Incluído pela Lei nº 14.754, de 2023) Produção de efeito
+> § 2º O fundo de investimento terá prazo de até 180 (cento e oitenta) dias, contado da data da primeira integralização de cotas, para se enquadrar no disposto no inciso I do § 1º deste artigo. (Incluído pela Lei nº 14.754, de 2023) Produção de efeito
+> § 3º O fundo de investimento já constituído em 31 de dezembro de 2023 terá prazo até o dia 30 de junho de 2024 para se enquadrar no disposto no inciso I do § 1º deste artigo. (Incluído pela Lei nº 14.754, de 2023) Produção de efeito
+> § 4º Caso o fundo deixe de se enquadrar no disposto no inciso I do § 1º deste artigo, o fundo poderá manter o tratamento tributário deste artigo desde que retome a quantidade mínima de cotistas dentro de 30 (trinta) dias. (Incluído pela Lei nº 14.754, de 2023) Produção de efeito
+
+> [!quote]- Texto literal: IN SRF 599/2005, art. 1º, §§ 1º e 2º — pequeno valor (PDF, p. 22)
+> § 1º Os limites a que se refere o caput deste artigo são considerados em relação:
+> I - ao bem ou direito ou ao valor do conjunto dos bens ou direitos da mesma natureza, alienados em um mesmo mês;
+> II - à parte de cada condômino ou co-proprietário, no caso de bens possuídos em condomínio, inclusive na união estável;
+> III - a cada um dos bens ou direitos possuídos em comunhão e ao valor do conjunto dos bens ou direitos da mesma natureza, alienados em um mesmo mês, no caso de sociedade conjugal.
+> § 2º Para efeito do disposto nos incisos I e III do § 1º, consideram-se bens ou direitos da mesma natureza aqueles que guardam as mesmas características entre si, tais como automóveis e motocicletas; imóvel urbano e terra nua; quadros e esculturas.
+
+> [!tip]- Lupa: R$ 20 mil × R$ 35 mil (Q35 AFRFB 2023) e R$ 440 mil × 180 dias
+> **A ideia em uma frase:** olhe **o ativo**, **o valor total da venda no mês** (nunca o lucro!) e se os coproprietários são **casados** ou **companheiros/condôminos**.
+> **Passo a passo:** (1) ações em **bolsa** (mercado à vista), **ouro** financeiro ou ações em **balcão** → teto mensal de alienação = **R$ 20.000,00**. Qualquer outro bem/direito (carro, quadro, **criptomoeda** na Q35 da AFRFB 2023) → teto mensal = **R$ 35.000,00** por conjunto de bens de mesma natureza (vender R$ 30 mil em cripto no mês = isento; vender R$ 35 mil em quadros + R$ 35 mil num carro no mesmo mês = ambos isentos, porque têm naturezas distintas, p. 22). (2) Bem comum de R$ 70 mil vendido: se for **união estável** ou condomínio (50%/50%), cada um alienou R$ 35 mil → **isentos**; se for **casamento**, o casal tem teto único de R$ 35 mil → **tributa**! (3) Imóvel: único imóvel até **R$ 440 mil** (preço de venda, ex.: comprou por R$ 100 mil e vendeu por R$ 350 mil → isento sobre os R$ 250 mil de ganho, p. 23) × venda de imóvel **residencial** aplicada em outro **residencial no País em 180 dias** (pode ter vários imóveis e passar de R$ 440 mil, mas exige residência no Brasil e trava de 1 vez a cada 5 anos).
+> **O erro clássico:** aplicar os R$ 20 mil / R$ 35 mil / R$ 440 mil sobre o *ganho de capital* em vez do **preço de alienação**; dar R$ 35 mil para cada cônjuge no casamento; aceitar reinvestimento de imóvel comercial ou compra de terreno sem construção nos 180 dias.
+
+> [!info]- Ponte
+> - [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q35]]: questão oficial da AFRFB 2023 resolvida diretamente pelo limite de R$ 35.000,00 mensais.
+> - [[P2 - Legislação Tributária Federal#IRPF: sociedade conjugal, união estável, separação de fato e dissolução (RIR/2018, arts. 5º a 8º)]]: aqui surge uma rara diferença prática entre casamento (teto único de R$ 35 mil) e união estável (teto por companheiro na IN 599/2005).
+
+### IRPF: demais rendimentos isentos e remessas ao exterior (RIR/2018, art. 35, VII; Lei 9.249/1995, art. 22)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Demais rendimentos isentos ou não tributáveis (RIR/2018, art. 35, VII, e §§ 14 e 15, p. 25–28 e 30):**
+  - **Bolsas de estudo e pesquisa (`a` e § 15; art. 35, V, `k` e `l`):** isentas quando caracterizadas como **doação**, recebidas exclusivamente para estudo/pesquisa, **sem vantagem para o doador nem contraprestação de serviços**. Por lei expressa, **não configuram contraprestação** (sendo **isentas**): **(1) Programa Mais Médicos**; **(2) Educação pelo Trabalho**; **(3) médicos-residentes**; e **(4) servidores das redes públicas no Pronatec** (p. 21, 25–26 e 33).
+  - **Imóvel próprio / cedido, herança/doação, seguros e pedágio:** **valor locativo** do prédio ocupado pelo proprietário ou cedido gratuitamente a <mark>cônjuge ou parentes de 1º grau</mark> (`b` — 2º grau já tributa!, p. 26 e 84–85); bens recebidos por **doação ou herança** (`c` — ⚠️ se transferidos por valor de mercado superior ao da declaração do doador/*de cujus*, a diferença a maior sofre IR ganho de capital, p. 26 e 76); **capital de apólice de seguro ou pecúlio por morte** do segurado e prêmios restituídos (`d`); indenização de **sinistro, furto ou roubo** de bem segurado (`e`); **vale-pedágio obrigatório** destacado do frete (`f`) (p. 26).
+  - **Devolução de capital social a valor de mercado (`g` c/c Lei 9.249/1995, art. 22, § 1º, p. 27):** a diferença a maior entre o valor de mercado do bem devolvido ao sócio PF e o constante em sua declaração de bens é **isenta para a PF**, porque o ganho de capital correspondente é **tributado na PJ** que devolveu a valor de mercado.
+  - **Programas de nota fiscal, loterias e condomínio residencial:** créditos em espécie de **ICMS/ISS** de estímulo à nota fiscal (`h`, salvo sorteios em dinheiro, § 14); **prêmios em dinheiro em loterias** até o valor da **1ª faixa mensal** do IRPF (`i`); rendimentos de **condomínios residenciais até R$ 24.000,00/ano** (uso/locação de partes comuns, multas convencionais ou venda de ativos), desde que autorizados na convenção, revertidos ao custeio/extraordinárias e **não distribuídos** aos condôminos (`k`) (p. 27 e 30).
+- **Remessas ao exterior por pessoas físicas (IN RFB 1.500/2014, art. 11, X; IN RFB 1.645/2016, p. 28–31):**
+  - **Fins educacionais, científicos ou culturais** (taxas escolares, congressos, exames de proficiência) e **tratamento médico-hospitalar no exterior** do remetente ou dependentes → **isentas** (p. 28).
+  - **Gastos pessoais em viagens** (turismo, negócios, serviço, treinamento ou missões oficiais — hotéis, passagens, cruzeiros, aluguel de carro, seguro-viagem; extensível a PJ que custeie empregados/dirigentes CLT): <mark>não são mais isentas</mark>; sujeitam-se a **alíquotas reduzidas de IRRF** até o limite de **R$ 20.000,00/mês** (**2024: 6% · 2025: 7% · 2026: 8% · 2027: 9%**). O teto de R$ 20 mil/mês **não se aplica** a operadoras/agências de viagem; para beneficiário em **paraíso fiscal / regime privilegiado**, a redução é vedada, salvo cumprimento cumulativo dos 3 requisitos (identificação do efetivo beneficiário + capacidade operacional + documentação do preço/serviço; para agências nesse caso, alíquota de 6% até R$ 10 mil/mês por viajante) (p. 28–31).
+
+> [!quote]- Texto literal: RIR/2018, art. 35, VII e §§ 14 e 15; Lei 9.249/1995, art. 22, caput e § 1º (Planalto, vigente)
+> Art. 35. São isentos ou não tributáveis:
+> VII - os seguintes rendimentos diversos:
+> a) as bolsas de estudo e de pesquisa caracterizadas como doação, quando recebidas exclusivamente para proceder a estudos ou pesquisas e desde que os resultados dessas atividades não representem vantagem para o doador nem importem contraprestação de serviços (Lei nº 9.250, de 1995, art. 26);
+> b) o valor locativo do prédio construído, quando ocupado por seu proprietário ou cedido gratuitamente para uso do cônjuge ou de parentes de primeiro grau (Lei nº 7.713, de 1988, art. 6º, caput, inciso III);
+> c) o valor dos bens adquiridos por doação ou herança, de acordo com o disposto no art. 130 (Lei nº 7.713, de 1988, art. 6º, caput, inciso XVI);
+> d) o capital das apólices de seguro ou de pecúlio pago por morte do segurado, e os prêmios de seguro restituídos em qualquer hipótese, inclusive de renúncia do contrato (Lei nº 7.713, de 1988, art. 6º, caput, inciso XIII);
+> e) o valor decorrente de liquidação de sinistro, furto ou roubo relativo ao objeto segurado (Lei nº 7.713, de 1988, art. 22, parágrafo único);
+> f) o valor do vale-pedágio obrigatório, que não integra o valor do frete (Lei nº 10.209, de 23 de março de 2001, art. 2º);
+> g) a diferença maior entre o valor de mercado de bens e direitos recebidos em devolução do capital social e o valor deste constante da declaração de bens do titular, do sócio ou do acionista, quando a devolução for realizada pelo valor de mercado (Lei nº 9.249, de 1995, art. 22, § 4º);
+> h) os valores pagos em espécie pelos Estados, pelo Distrito Federal e pelos Municípios, relativos ao Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestação de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS e ao Imposto sobre Serviços de Qualquer Natureza - ISS, no âmbito de programas de concessão de crédito destinados ao estímulo à solicitação de documento fiscal na aquisição de mercadorias e serviços (Lei nº 7.713, de 1988, art. 6º, caput, inciso XXII);
+> i) o prêmio em dinheiro obtido em loterias até o limite do valor da primeira faixa da tabela de incidência mensal do imposto sobre a renda da pessoa física (Lei nº 11.941, de 27 de maio de 2009, art. 56);
+> j) o prêmio em dinheiro, pago uma única vez, no valor fixo de R$ 100.000,00 (cem mil reais) ao jogador, ao titular ou ao reserva das seleções brasileiras campeãs das copas mundiais masculinas da Fédération Internationale de Football Association - Fifa, nos anos de 1958, de 1962 e de 1970, ou aos seus sucessores estabelecidos na lei civil (Lei nº 12.663, de 5 de junho de 2012, art. 37, caput, inciso I, art. 38, art. 39, art. 41 e art. 71, parágrafo único); e
+> k) os rendimentos recebidos pelos condomínios residenciais constituídos nos termos estabelecidos na Lei nº 4.591, de 16 de dezembro de 196 4, limitados a R$ 24.000,00 (vinte e quatro mil reais) por ano-calendário, e desde que: (Lei nº 12.973, de 13 de maio de 2014, art. 3º, caput, incisos I ao III)
+> 1. sejam revertidos em benefício do condomínio para cobertura de despesas de custeio e de despesas extraordinárias;
+> 2. estejam previstos e autorizados na convenção condominial;
+> 3. não sejam distribuídos aos condôminos; e
+> 4. decorram de uso, aluguel ou locação de partes comuns do condomínio, de multas e penalidades aplicadas em decorrência de inobservância às regras previstas na convenção condominial, ou de alienação de ativos detidos pelo condomínio.
+> § 14. O disposto na alínea “h” do inciso VII do caput não se aplica aos prêmios recebidos por meio de sorteios, em espécie, bens ou serviços, no âmbito dos programas de concessão de crédito destinados ao estímulo à solicitação de documento fiscal na aquisição de mercadorias e serviços (Lei nº 7.713, de 1988, art. 6º, caput, inciso XXII e parágrafo único).
+> § 15. Para fins do disposto na alínea “a” do inciso VII do caput, não caracterizam contraprestação de serviços nem vantagem para o doador, as bolsas de estudo recebidas pelos médicos-residentes nem as bolsas recebidas pelos servidores das redes públicas de educação profissional, científica e tecnológica que participem das atividades do Programa Nacional de Acesso ao Ensino Técnico e Emprego - Pronatec, nos termos do § 1º do art. 9º da Lei 12.513, de 26 de outubro de 2011 (Lei nº 9.250, de 1995, art. 26, parágrafo único).
+>
+> Art. 22. Os bens e direitos do ativo da pessoa jurídica, que forem entregues ao titular ou a sócio ou acionista. a título de devolução de sua participação no capital social, poderão ser avaliados pelo valor contábil ou de mercado.
+> § 1º No caso de a devolução realizar-se pelo valor de mercado, a diferença entre este e o valor contábil dos bens ou direitos entregues será considerada ganho de capital, que será computado nos resultados da pessoa jurídica tributada com base no lucro real ou na base de cálculo do imposto de renda e da contribuição social sobre o lucro líquido devidos pela pessoa jurídica tributada com base no lucro presumido ou arbitrado.
+
+> [!quote]- Texto literal: IN RFB 1.500/2014, art. 11, X — remessas educacionais e de saúde (PDF, p. 28)
+> São isentos ou não tributáveis: as remessas destinadas ao exterior para fins educacionais, científicos ou culturais, inclusive para pagamento de taxas escolares, de taxas de inscrição em congressos, conclaves, seminários ou assemelhados e de taxas de exame de proficiência, bem como as remessas efetuadas por pessoas físicas residentes no País para cobertura de despesas médico-hospitalares com tratamento de saúde, no exterior, do remetente ou de seus dependentes; (IN RFB 1.500/2014, art. 11, X)
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#10. ITCMD e IPVA (art. 155, I e III, CF)]]: herança e doação sujeitam-se ao ITCMD estadual, sendo isentas de IRPF para quem recebe (salvo ganho de capital na transferência acima do valor declarado).
+
+### IRPF: rendimentos tributáveis do trabalho, férias, *fringe benefits* e avulso portuário (RIR/2018, art. 36; Súmulas STJ 125, 136 e 386)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Regra ampla do trabalho assalariado e equiparados (RIR/2018, art. 36, p. 32–37 e 42):** são tributáveis salários, vencimentos, soldos, subsídios, **diárias de comparecimento** (distintas das diárias de viagem!), **remuneração de estagiários** (mesmo que caia na 1ª faixa, é rendimento tributável!), **bolsas de estudo e pesquisa** (quando não enquadradas na doação sem contraprestação do art. 35, VII, "a" — ex.: orientador/pesquisador com vantagem ao concedente, p. 32–33 e 80), gratificações, comissões, corretagens, pensões, **abono de permanência** (inc. XX, p. 42) e remunerações de conselheiros fiscais/administrativos, diretores/administradores e titulares/sócios (*pró-labore*, inclusive no Simples, inc. XIII).
+- **Férias e licença-prêmio: texto legal × jurisprudência vinculante na RFB (Súmulas STJ 125, 136 e 386; Lei 10.522/2002, arts. 19 e 19-A; IN RFB 1.500/2014, p. 33–35 e 80–81):**
+  - **Tributáveis:** **férias efetivamente gozadas** e o respectivo **adicional constitucional de 1/3** (p. 35).
+  - **Dispensadas de retenção e de tributação na DAA (natureza indenizatória):** **(1)** férias e licença-prêmio **não gozadas por necessidade do serviço** pagas em pecúnia (servidor ou CLT — Súmulas STJ **125** e **136**); **(2)** **férias proporcionais** convertidas em pecúnia na rescisão e respectivo **1/3** (**Súmula STJ 386**); **(3)** **abono pecuniário** de férias ("venda" de 1/3 das férias); **(4)** **férias em dobro** na rescisão; **(5)** adicional de 1/3 agregado a férias vencidas (simples ou proporcionais) indenizadas na rescisão (p. 34–35).
+- **Salário indireto (*fringe benefits* — art. 36, VI a X e XVI a XVIII, p. 35–36 e 42):** são tributáveis o aluguel de imóvel ocupado pelo empregado pago pelo empregador (ou diferença na sublocação), valor locativo de bens cedidos, pagamento/reembolso de tributos de encargo do assalariado, leasing/aluguel/depreciação/manutenção de veículos e imóveis cedidos a administradores/diretores/gerentes/assessores, clubes e salários de empregados cedidos, e o <mark>prêmio de seguro individual de vida pago pelo empregador</mark> quando o empregado é beneficiário ou indica o beneficiário (⚠️ o **prêmio** mensal pago pela empresa é **tributável**; já o **capital/indenização** pago pela seguradora na morte é **isento** pelo art. 35, VII, "d", p. 36!).
+  - *Verbas de representação/gabinete (inc. X):* tributáveis pela letra do RIR, mas o STJ (REsp 842.931/MG) afasta o IR quando comprovada natureza estritamente indenizatória de ressarcimento de gabinete parlamentar (p. 36).
+- **Trabalhador portuário avulso (art. 36, XIII, "d", c/c MP 2.158-35/2001, art. 65, p. 37–38):** como presta serviço a várias empresas no mês, quem retém e recolhe o IRRF é o **OGMO (Órgão Gestor de Mão de Obra)**, aplicando a tabela progressiva mensal sobre o <mark>total pago ao trabalhador no mês, independentemente do número de empresas tomadoras</mark> (cobrado na AFRFB 2012).
+
+> [!quote]- Texto literal: RIR/2018, art. 36 (Planalto, vigente)
+> Art. 36. São tributáveis os rendimentos provenientes do trabalho assalariado, as remunerações por trabalho prestado no exercício de empregos, cargos e funções, e quaisquer proventos ou vantagens percebidos, tais como (Lei Complementar nº 109, de 2001, art. 68; Lei Complementar nº 123, de 2006, art. 14; Lei nº 4.506, de 1964, art. 16; Lei nº 7.713, de 1988, art. 3º, § 4º; Lei nº 8.383, de 1991, art. 74; Lei nº 9.250, de 1995, art. 33; Lei nº 9.532, de 10 dezembro de 1997, art. 11, § 1º; e Lei nº 12.663, de 2012, art. 46):
+> I - salários, ordenados, vencimentos, soldos, soldadas, vantagens, subsídios, honorários, diárias de comparecimento, bolsas de estudo e de pesquisa e remuneração de estagiários;
+> II - férias;
+> III - licença especial ou licença-prêmio;
+> IV - gratificações, participações, interesses, percentagens, prêmios e quotas-partes de multas ou receitas;
+> V - comissões e corretagens;
+> VI - aluguel do imóvel ocupado pelo empregado e pago pelo empregador a terceiros ou a diferença entre o aluguel que o empregador paga pela locação do imóvel e o que cobra a menos do empregado pela sublocação;
+> VII - valor locativo de cessão do uso de bens de propriedade do empregador;
+> VIII - pagamento ou reembolso do imposto ou das contribuições que a lei prevê como encargo do assalariado;
+> IX - prêmio de seguro individual de vida do empregado pago pelo empregador, quando o empregado é o beneficiário do seguro, ou indica o beneficiário deste;
+> X - verbas, dotações ou auxílios para representações ou custeio de despesas necessárias para o exercício de cargo, função ou emprego;
+> XI - pensões, civis ou militares, de qualquer natureza, meios-soldos e quaisquer outros proventos recebidos de antigo empregador, de institutos, de caixas de aposentadoria ou de entidades governamentais, em decorrência de empregos, cargos ou funções exercidos no passado;
+> XII - a parcela que exceder ao valor previsto na alínea “a” do inciso II do caput do art. 35;
+> XIII - as remunerações relativas à prestação de serviço por:
+> a) conselheiros fiscais e de administração, quando decorrentes de obrigação contratual ou estatutária;
+> b) diretores ou administradores de sociedades anônimas, civis ou de qualquer espécie, quando decorrentes de obrigação contratual ou estatutária;
+> c) titular de empresa individual ou sócios de qualquer espécie de sociedade, inclusive aquelas optantes pelo Simples Nacional, de que trata a Lei Complementar nº 123, de 2006; e
+> d) trabalhadores que prestem serviços a diversas empresas, agrupados ou não em sindicato, inclusive estivadores, conferentes e assemelhados;
+> XIV - os benefícios recebidos de entidades de previdência privada e as importâncias correspondentes ao resgate de contribuições, observado o disposto na alínea “i” do inciso II do caput do art. 35;
+> XV - os resgates efetuados pelo quotista de FAPI, ressalvado o disposto na alínea “j” do inciso II do caput do art. 35 (Lei nº 9.532, de 1997, art. 11, § 1º);
+> XVI - outras despesas ou encargos pagos pelos empregadores em favor do empregado;
+> XVII - benefícios e vantagens concedidos a administradores, diretores, gerentes e seus assessores, ou a terceiros em relação à pessoa jurídica, decorrentes da contraprestação de arrendamento mercantil ou aluguel ou, quando for o caso, dos encargos de depreciação, relativos a veículos utilizados no transporte dessas pessoas e a imóveis cedidos para o seu uso (Lei nº 8.383, de 1991, art. 74);
+> XVIII - as despesas pagas, diretamente ou por meio da contratação de terceiros, às pessoas a que se refere o inciso XVII, tais como a aquisição de alimentos ou de outros bens para utilização pelo beneficiário fora do estabelecimento da empresa, os pagamentos relativos a clubes e assemelhados, os salários e os encargos sociais de empregados postos à disposição ou cedidos pela empresa, a conservação, o custeio e a manutenção dos bens a que se refere o inciso XVII;
+> XIX - a vantagem pecuniária individual paga aos servidores públicos federais dos Poderes Executivo, Legislativo e Judiciário da União, das autarquias e das fundações públicas federais, no valor de R$ 59,87 (cinquenta e nove reais e oitenta e sete centavos) (Lei nº 10.698, de 2 de julho de 2003, art. 1º);
+> XX - o abono de permanência a que se referem:
+> a) o art. 40, § 19, da Constituição;
+> b) o art. 2º, § 5º, e o art. 3º, § 1º, da Emenda Constitucional nº 41, de 19 de dezembro de 2003; e
+> c) o art. 7º da Lei nº 10.887, de 18 de junho de 2004; e
+> XXI - o auxílio especial mensal concedido para jogadores, sem recursos ou com recursos limitados, titulares ou reservas das seleções brasileiras campeãs das copas mundiais masculinas da Fifa nos anos de 1958, 1962 e 1970 (Lei nº 12.663, de 2012, art. 37, caput, inciso II).
+> § 1º Para os efeitos de tributação, equipara-se a diretor de sociedade anônima o representante, no País, de firmas ou de sociedades estrangeiras autorizadas a funcionar no território nacional (Lei nº 3.470, de 1958, art. 45).
+> § 2º Os rendimentos de que tratam os incisos XVII e XVIII do caput, quando tributados nos termos estabelecidos no § 1º do art. 731, não serão adicionados à remuneração (Lei nº 8.383, de 1991, art. 74, § 2º).
+> § 3º Serão também considerados rendimentos tributáveis a atualização monetária, os juros de mora e quaisquer outras indenizações pelo atraso no pagamento das remunerações previstas neste artigo (Lei nº 4.506, de 1964, art. 16, parágrafo único; Lei nº 5.172, de 1966 - Código Tributário Nacional, art. 43, § 1º; e Lei nº 7.713, de 1988, art. 3º, § 4º).
+
+> [!quote]- Texto literal: Súmulas STJ 125, 136 e 386 e MP 2.158-35/2001, art. 65, caput e § 1º (PDF, p. 34 e 38)
+> Súmula STJ 125 – O pagamento de férias não gozadas por necessidade do serviço não está sujeito a incidência do imposto de renda.
+>
+> Súmula STJ 136 – O pagamento de licença-prêmio não gozada por necessidade do serviço não está sujeito ao imposto de renda.
+>
+> Súmula STJ 386 – São isentas de imposto de renda as indenizações de férias proporcionais e o respectivo adicional.
+>
+> MP 2.158-35/2001, Art. 65. A responsabilidade pela retenção e recolhimento do imposto de renda devido pelos trabalhadores portuários avulsos, inclusive os pertencentes à categoria dos "arrumadores", é do órgão gestor de mão-de-obra do trabalho portuário.
+> § 1º O imposto deve ser apurado utilizando a tabela progressiva mensal, tendo como base de cálculo o total do valor pago ao trabalhador, independentemente da quantidade de empresas às quais o beneficiário prestou serviço.
+
+> [!tip]- Lupa: bolsa, férias, seguro de vida e avulso — os 4 pares que a banca inverte
+> **A ideia em uma frase:** separe o que remunera trabalho/benefício indireto (tributa) do que apenas indeniza descanso perdido ou sinistro (não tributa).
+> **Passo a passo:** (1) **Bolsa de estudo:** enunciado seco ("bolsas de estudo e pesquisa", art. 36, I) ou com contraprestação → **tributável** (p. 33 e 80); enunciado diz "doação sem vantagem ao doador nem contraprestação" ou cita Mais Médicos/residência/Pronatec → **isenta**. (2) **Férias:** gozou as férias? Salário + 1/3 **tributáveis**. Não gozou (rescisão, necessidade do serviço, abono pecuniário, férias em dobro)? **Não incide** (vinculante na RFB). (3) **Seguro de vida empresarial:** **prêmio** pago pelo empregador → **tributável** (salário indireto); **capital** pago na morte → **isento**. (4) **Portuário avulso:** retenção centralizada no **OGMO** somando todas as tomadoras do mês.
+> **O erro clássico:** dizer que remuneração de estagiário ou abono de permanência são isentos; deixar cada tomadora calcular isoladamente a retenção do avulso portuário.
+
+> [!info]- Ponte
+> - [[P2 - Legislação Tributária Federal#IR: indenizações (Súmulas STJ 463 e 498; Lei 10.522/2002, arts. 19 e 19-A)]]: fundamento legal (arts. 19 e 19-A da Lei 10.522/2002; o PDF na p. 34 ainda menciona o antigo § 4º do art. 19) pelo qual o Auditor-Fiscal não lança IR sobre férias indenizadas.
+
+### IRPF: previdência complementar — PGBL × VGBL e regime regressivo (Lei 11.053/2004, art. 1º; Lei 14.803/2024)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- Durante a **fase de acumulação** não incide IRPF; a incidência ocorre no **recebimento do benefício ou resgate** (RIR/2018, art. 36, XIV e XV), variando a base conforme o plano e a alíquota conforme o regime escolhido (p. 38–41):
+
+Comparativo PGBL / Previdência Fechada / FAPI × VGBL (p. 39–41):
+
+| Plano | Natureza | Dedução das contribuições na DAA | Base de cálculo no benefício ou resgate |
+| --- | --- | --- | --- |
+| **PGBL** (e previdência fechada / FAPI) | Plano previdenciário complementar | **Dedutível** (no PGBL/fechada, até **12%** do rendimento tributável) | **Valor total** recebido ou resgatado (**principal + rendimentos**) |
+| **VGBL** (*Vida Gerador de Benefício Livre*) | **Seguro de vida com cobertura por sobrevivência** | **Indedutível** na DAA | **Apenas os rendimentos** = diferença positiva entre o valor resgatado e o somatório dos prêmios pagos (MP 2.158-35/2001, art. 63, § 2º) |
+
+- **Tabela progressiva × Regime regressivo (Lei 11.053/2004, art. 1º, p. 39–41):**
+  - **Regime progressivo (regra na falta de opção):** retenção na fonte como **antecipação do ajuste anual** — nos **benefícios** periódicos, pela tabela progressiva mensal; nos **resgates** (totais ou parciais), pela alíquota fixa de <mark>15% na fonte como antecipação</mark> (p. 40).
+  - **Regime regressivo (por opção — exclusivo/definitivo na fonte, § 2º):** alíquotas decrescentes em degraus de 2 anos conforme o prazo de acumulação de cada aporte: **≤ 2 anos: 35% · > 2 a 4 anos: 30% · > 4 a 6 anos: 25% · > 6 a 8 anos: 20% · > 8 a 10 anos: 15% · > 10 anos: 10%** (p. 40).
+  - **Momento da opção (Lei 11.053/2004, art. 1º, §§ 6º e 8º, redação da Lei 14.803/2024, p. 41):** pode ser exercida <mark>até o momento da obtenção do benefício ou da requisição do primeiro resgate</mark> (inclusive pelos assistidos, beneficiários ou representantes legais, § 8º), sendo **irretratável** após exercida.
+
+> [!quote]- Texto literal: Lei 11.053/2004, art. 1º (c/ Lei 14.803/2024) (Planalto, vigente)
+> Art. 1º É facultada aos participantes que ingressarem a partir de 1º de janeiro de 2005 em planos de benefícios de caráter previdenciário, estruturados nas modalidades de contribuição definida ou contribuição variável, das entidades de previdência complementar e das sociedades seguradoras, a opção por regime de tributação no qual os valores pagos aos próprios participantes ou aos assistidos, a título de benefícios ou resgates de valores acumulados, sujeitam-se à incidência de imposto de renda na fonte às seguintes alíquotas:
+> I - 35% (trinta e cinco por cento), para recursos com prazo de acumulação inferior ou igual a 2 (dois) anos;
+> II - 30% (trinta por cento), para recursos com prazo de acumulação superior a 2 (dois) anos e inferior ou igual a 4 (quatro) anos;
+> III - 25% (vinte e cinco por cento), para recursos com prazo de acumulação superior a 4 (quatro) anos e inferior ou igual a 6 (seis) anos;
+> IV - 20% (vinte por cento), para recursos com prazo de acumulação superior a 6 (seis) anos e inferior ou igual a 8 (oito) anos;
+> V - 15% (quinze por cento), para recursos com prazo de acumulação superior a 8 (oito) anos e inferior ou igual a 10 (dez) anos; e
+> VI - 10% (dez por cento), para recursos com prazo de acumulação superior a 10 (dez) anos.
+> § 1º O disposto neste artigo aplica-se:
+> I - aos quotistas que ingressarem em Fundo de Aposentadoria Programada Individual - FAPI a partir de 1º de janeiro de 2005;
+> II - aos segurados que ingressarem a partir de 1º de janeiro de 2005 em planos de seguro de vida com cláusula de cobertura por sobrevivência em relação aos rendimentos recebidos a qualquer título pelo beneficiário.
+> § 2º O imposto de renda retido na fonte de que trata o caput deste artigo será definitivo.
+> § 3º Para fins do disposto neste artigo, prazo de acumulação é o tempo decorrido entre o aporte de recursos no plano de benefícios mantido por entidade de previdência complementar, por sociedade seguradora ou em FAPI e o pagamento relativo ao resgate ou ao benefício, calculado na forma a ser disciplinada em ato conjunto da Secretaria da Receita Federal e do respectivo órgão fiscalizador das entidades de previdência complementar, sociedades seguradoras e FAPI, considerando-se o tempo de permanência, a forma e o prazo de recebimento e os valores aportados.
+> § 4º Nos casos de portabilidade de recursos e de transferência de participantes e respectivas reservas entre planos de benefícios de que trata o caput deste artigo, o prazo de acumulação do participante que, no plano originário, tenha optado pelo regime de tributação previsto neste artigo será computado no plano receptor.
+> § 5º As opções de que tratam o caput e o § 1º deste artigo serão exercidas pelos participantes e comunicadas pelas entidades de previdência complementar, sociedades seguradoras e pelos administradores de FAPI à Secretaria da Receita Federal na forma por ela disciplinada.
+> § 6º A opção de que trata o caput deste artigo poderá ser exercida até o momento da obtenção do benefício ou da requisição do primeiro resgate referente aos valores acumulados em planos de benefícios operados por entidade de previdência complementar ou por sociedade seguradora ou em Fapi e será irretratável. (Redação dada pela Lei nº 14.803, de 2024)
+> § 7º (Revogado). (Redação dada pela Lei nº 14.803, de 2024)
+> § 8º Caso os participantes não tenham exercido a opção pelo novo regime tributário de que trata este artigo, poderão os assistidos, os beneficiários ou seus representantes legais fazê-lo, desde que atendidos os requisitos necessários para a obtenção do benefício ou do resgate. (Incluído pela Lei nº 14.803, de 2024)
+
+> [!tip]- Lupa: "V" de Vida (VGBL) e a virada da Lei 14.803/2024
+> **A ideia em uma frase:** quem deduz na entrada (**PGBL**) paga sobre **tudo** na saída; quem não deduz na entrada (**VGBL**, seguro de vida por sobrevivência) paga **só sobre o lucro** na saída — e hoje escolhe entre progressivo e regressivo na hora de sacar.
+> **Passo a passo:** (1) viu na prova *"seguro de vida com cobertura por sobrevivência"*? É o **VGBL** → base = só os rendimentos (questão da p. 87). (2) Optou pelo **regressivo**? Escada de **35% até 10%** (-5 p.p. a cada 2 anos, chegando a 10% acima de **10 anos**), tributação **definitiva/exclusiva na fonte**. (3) Ficou no **progressivo** e pediu **resgate**? Retém **15%** na fonte como **antecipação** do ajuste anual. (4) Até quando pode optar pelo regressivo? **Até pedir o benefício ou o 1º resgate** (Lei 14.803/2024 — ignore comentários antigos que falam em "último dia útil do mês seguinte à adesão", p. 88).
+> **O erro clássico:** tributar o principal no VGBL; tratar os 15% de resgate no progressivo como definitivos; usar o prazo revogado de opção na entrada do plano.
+
+> [!info]- Ponte
+> - [[P2 - Legislação Tributária Federal#IRPF: rendimento bruto e isenções do trabalho e assemelhados (RIR/2018, arts. 33 e 35, I)]]: na entrada, a contribuição paga pelo **empregador** ao PGBL/previdência privada ou FAPI é isenta para o empregado (art. 35, I, "j" e "k"); na saída, o resgate/benefício entra aqui.
+
+### IRPF: trabalho não assalariado, transporte de carga/passageiros e garimpeiros (RIR/2018, arts. 38 a 40)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Trabalho não assalariado — tributado na PF (RIR/2018, art. 38, p. 43–44 e 70–71):** honorários de profissionais liberais (`I`); ocupações não comerciais (`II`); agentes e **representantes comerciais** sem vínculo que **não pratiquem atos de comércio por conta própria** (`III` — ⚠️ tributados no **IRPF mesmo que tenham firma individual com CNPJ e registro na Junta**; se praticarem comércio por conta própria, equiparam-se a PJ, p. 44); **emolumentos e custas de tabeliães, notários e serventuários** não remunerados exclusivamente pelos cofres públicos (`IV`) e **corretagens/comissões de corretores, leiloeiros e despachantes** (`V` — ambos obrigatoriamente no **IRPF**, FGV ATRFB 2023, p. 70–71); empreitada **unicamente de lavor** (`VI`); **direitos autorais explorados diretamente pelo autor/criador** (`VII` — se explorados por terceiros, viram *royalties*, art. 44, IV); serviços em processo judicial (`VIII`, peritos, síndicos etc.).
+- **Bases reduzidas para transporte e garimpagem (RIR/2018, arts. 39 e 40; Lei 7.713/1988, arts. 9º e 10, p. 44–47):**
+
+Percentuais tributáveis mínimos no transporte e na garimpagem (p. 45–47):
+
+| Atividade (PF autônoma) | Parcela tributável (**base de cálculo**) | Parcela isenta/NT | Condições obrigatórias |
+| --- | --- | --- | --- |
+| **Transporte de carga** e serviços com **trator, máquina de terraplenagem, colheitadeira** e assemelhados (art. 39, I e § 1º) | **No mínimo 10%** do rendimento bruto (era 40% antes da Lei 12.794/2013) | Até **90%** | Veículo **próprio, locado, em arrendamento mercantil (*leasing*)** ou adquirido com **reserva de domínio / alienação fiduciária** (no transporte de carga, o veículo deve pertencer ou ser locado/arrendado pelo próprio condutor/prestador; ⚠️ veículo **emprestado gratuitamente / comodato** perde o benefício e tributa **100%**, p. 46!) |
+| **Transporte de passageiros** (art. 39, II) | **No mínimo 60%** do rendimento bruto | Até **40%** | Mesma exigência de veículo próprio, locado, *leasing*, reserva de domínio ou alienação fiduciária |
+| **Garimpeiros** na venda de metais e pedras preciosas/semipreciosas extraídos (art. 40) | **10%** do rendimento bruto | Até **90%** | Trabalho **individual por conta própria** e venda a **empresas legalmente habilitadas** (se contratado por terceiros/explorar com empregados, equipara-se a empresa individual/PJ — PN Cosit 23/1984, p. 46–47) |
+
+- ⚠️ **Justificativa de acréscimo patrimonial (art. 39, § 2º, p. 45–46):** para lastrear evolução patrimonial na DIRPF, **só vale a parcela efetivamente oferecida à tributação** (ex.: declarou o mínimo de 10% no frete, mas comprou bens usando 50% da receita → os 40% excedentes viram acréscimo patrimonial a descoberto, salvo se oferecidos espontaneamente ao IRPF, § 3º).
+
+> [!quote]- Texto literal: RIR/2018, arts. 38, 39 e 40 (Planalto, vigente)
+> Art. 38. São tributáveis os rendimentos do trabalho não assalariado, tais como (Lei nº 5.172, de 1966 - Código Tributário Nacional, art. 43, § 1º; e Lei nº 7.713, de 1988, art. 3º, § 4º):
+> I - honorários do livre exercício das profissões de médico, engenheiro, advogado, dentista, veterinário, professor, economista, contador, jornalista, pintor, escritor, escultor e de outras que lhes possam ser assemelhadas;
+> II - remuneração proveniente de profissões, ocupações e prestação de serviços não comerciais;
+> III - remuneração dos agentes, dos representantes e outras pessoas sem vínculo empregatício que, ao tomar parte em atos de comércio, não os pratiquem por conta própria;
+> IV - emolumentos e custas dos serventuários da Justiça, como tabeliães, notários, oficiais públicos e outros, quando não forem remunerados exclusivamente pelo erário;
+> V - corretagens e comissões de corretores, leiloeiros e despachantes, e de seus prepostos e seus adjuntos;
+> VI - lucros da exploração individual de contratos de empreitada unicamente de lavor, de qualquer natureza;
+> VII - direitos autorais de obras artísticas, didáticas, científicas, urbanísticas, projetos técnicos de construção, instalações ou equipamentos, quando explorados diretamente pelo autor ou pelo criador do bem ou da obra; e
+> VIII - remuneração pela prestação de serviços no curso de processo judicial.
+> § 1º Na hipótese de serviços prestados a pessoa física ou jurídica residente ou domiciliada em país ou dependência com tributação favorecida e nas operações realizadas em regime fiscal privilegiado, o rendimento tributável será apurado em conformidade com o disposto nos art. 238, art. 254 e art. 255, respectivamente (Lei nº 9.430, de 1996, art. 19, art. 24 e art. 24-A).
+> § 2º Na hipótese de prestação de serviços, a emissão do recibo ou do documento equivalente será efetuada, para efeito da legislação do imposto sobre a renda, no momento da efetivação da operação (Lei nº 8.846, de 21 de janeiro de 1994, art. 1º, caput).
+> § 3º A Secretaria da Receita Federal do Brasil do Ministério da Fazenda instituirá modelo de documento fiscal a ser emitido por profissionais liberais (Lei nº 9.250, de 1995, art. 37, caput, inciso I).
+>
+> Art. 39. São tributáveis os rendimentos provenientes da prestação de serviços de transporte, em veículo próprio ou locado, inclusive por meio de arrendamento mercantil, ou adquirido com reserva de domínio ou alienação fiduciária, nos seguintes percentuais (Lei nº 5.172, de 1966 - Código Tributário Nacional, art. 43, § 1º; e Lei nº 7.713, de 1988, art. 3º, § 4º, e art. 9º):
+> I - dez por cento do rendimento total, decorrente do transporte de carga; e
+> II - sessenta por cento do rendimento total, decorrente do transporte de passageiros.
+> § 1º O vale-pedágio obrigatório não integra o rendimento total previsto no inciso I do caput (Lei nº 10.209, de 2001, art. 2º).
+> § 2º O percentual a que se refere o inciso I do caput aplica-se também sobre o rendimento total da prestação de serviços com trator, máquina de terraplenagem, colheitadeira e assemelhados (Lei nº 7.713, de 1988, art. 9º, parágrafo único).
+> § 3º O percentual a que se referem os incisos I e II do caput constitui o mínimo a ser considerado como rendimento tributável.
+> § 4º Será considerado, para efeito de justificar o acréscimo patrimonial, somente o valor correspondente à parcela sobre a qual houver incidido o imposto sobre a renda (Lei nº 8.134, de 1990, art. 20).
+>
+> Art. 40. São tributáveis dez por cento do rendimento bruto percebido por garimpeiros na venda a empresas legalmente habilitadas, de metais preciosos e de pedras preciosas e semipreciosas por eles extraídos (Lei nº 7.713, de 1988, art. 10; e Lei nº 7.805, de 18 de julho de 1989, art. 22).
+> § 1º O percentual a que se refere o caput constitui o mínimo a ser considerado rendimento tributável.
+> § 2º A prova de origem dos rendimentos será feita com base na via da nota de aquisição destinada ao garimpeiro pela empresa compradora, na hipótese de ouro, ativo financeiro, ou em outro documento fiscal emitido pela empresa compradora, nas demais hipóteses (Lei nº 7.713, de 1988, art. 10, parágrafo único; e Lei nº 7.766, de 11 de maio de 1989, art. 3º).
+> § 3º Será considerado, para efeito de justificar o acréscimo patrimonial, somente o valor correspondente à parcela sobre a qual houver incidido o imposto (Lei nº 8.134, de 1990, art. 20).
+
+> [!tip]- Lupa: 10% e 60% são base, não alíquota — e cuidado com o caminhão emprestado
+> **A ideia em uma frase:** a lei presume que 90% do frete de carga (ou 40% no passageiro) foram gastos com diesel e manutenção, levando só **10%** (ou **60%**) à tabela progressiva.
+> **Passo a passo:** (1) a questão falou em *"alíquota fixa de 10% no transporte de carga"*? **Errada!** 10% é o percentual do rendimento bruto que vira **rendimento tributável** (p. 57–58). (2) Confira o título do veículo: próprio, alugado, *leasing*, reserva de domínio ou alienação fiduciária → **entra** (a questão da p. 75 tentou excluir o *leasing*: errada!); caminhão **emprestado pelo irmão** (comodato) → **tributa 100%** (p. 46). (3) Tabelião, leiloeiro e representante comercial com firma individual sem comércio próprio → todos **IRPF** (FGV ATRFB 2023, p. 70–71).
+> **O erro clássico:** confundir base reduzida (10%/60%) com alíquota; usar o percentual antigo de 40% para carga; achar que os 90% isentos justificam compra de imóveis/carros sem tributação complementar.
+
+> [!info]- Ponte
+> - [[P2 - Legislação Tributária Federal#IRPF: contribuintes, residentes × não residentes e regimes de apuração (RIR/2018, arts. 1º e 2º; IN SRF 208/2002)]]: rendimentos do trabalho não assalariado de residente integram o regime de ajuste anual (sujeitos a carnê-leão / retenção conforme a fonte).
+
+### IRPF: aluguéis e *royalties* (RIR/2018, arts. 41 a 45)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Rendimentos de aluguéis (RIR/2018, arts. 41 a 43 e 45, p. 47–48):** rol exemplificativo (*"tais como"*) de rendimentos da ocupação, uso ou exploração de **bens corpóreos** (locação/sublocação, aforamento, arrendamento de terrenos ou pastos, uso de águas privadas, películas, bens móveis e conjuntos industriais).
+  - **O que SOMA ao aluguel tributável (arts. 41, § 2º, e 45):** **juros de mora**, <mark>multas por rescisão de contrato de locação</mark>, luvas/prêmios e quaisquer compensações por atraso, inclusive atualização monetária (p. 47 e 81).
+  - **Cessão gratuita de imóvel (art. 41, VI / Lei 4.506/1964, p. 47–48):** salvo quando cedido a **cônjuge ou parentes de 1º grau** (isento pelo art. 35, VII, "b"), tributa-se anualmente <mark>10% do valor venal</mark> do imóvel (ex.: guia do IPTU).
+  - **O que EXCLUI do rendimento bruto no aluguel de imóveis (art. 42, I a IV, p. 48):** **(I)** impostos, taxas e emolumentos incidentes sobre o imóvel (ex.: IPTU pago pelo inquilino ou repassado); **(II)** **aluguel pago pela locação de imóvel sublocado**; **(III)** despesas pagas para cobrança ou recebimento (ex.: comissão da imobiliária); **(IV)** despesas de **condomínio**.
+  - **Recibo obrigatório (art. 43):** locador ou administrador é obrigado a emitir recibo ou documento equivalente na locação de móveis ou imóveis (salvo dispensa em ato do Ministro da Fazenda) (p. 48 e 75).
+- **Rendimentos de *royalties* (RIR/2018, arts. 44 e 45, p. 49):** uso, fruição ou exploração de **direitos**, tais como extração de recursos vegetais/florestais (`I`) e minerais (`II`), invenções, fórmulas e marcas (`III`) e <mark>direitos autorais, EXCETO quando percebidos pelo próprio autor ou criador</mark> (`IV` — pelo autor é trabalho não assalariado do art. 38, VII). Juros de mora, atualização e compensações por atraso também são tributados como *royalties* (art. 45).
+
+> [!quote]- Texto literal: RIR/2018, arts. 41 a 45 (Planalto, vigente)
+> Art. 41. São tributáveis os rendimentos decorrentes da ocupação, do uso ou da exploração de bens corpóreos, tais como (Lei nº 4.506, de 1964, art. 21; Lei nº 5.172, de 1966 - Código Tributário Nacional, art. 43, § 1º; e Lei nº 7.713, de 1988, art. 3º, § 4º):
+> I - aforamento, locação ou sublocação, arrendamento ou subarrendamento, direito de uso ou passagem de terrenos, seus acrescidos e suas benfeitorias, inclusive construções de qualquer natureza;
+> II - locação ou sublocação, arrendamento ou subarrendamento de pastos naturais ou artificiais, ou campos de invernada;
+> III - direito de uso ou aproveitamento de águas privadas ou de força hidráulica;
+> IV - direito de uso ou exploração de películas cinematográficas ou de videoteipe;
+> V - direito de uso ou exploração de outros bens móveis de qualquer natureza; e
+> VI - direito de exploração de conjuntos industriais.
+> § 1º Na hipótese de imóvel cedido gratuitamente, constitui rendimento tributável na declaração de ajuste anual o equivalente a dez por cento do seu valor venal, ou do valor constante da guia do Imposto Predial e Territorial Urbano - IPTU correspondente ao ano-calendário da declaração, ressalvado o disposto na alínea “b” do inciso VII do caput do art. 35 (Lei nº 4.506, de 1964, art. 23, caput, inciso VI).
+> § 2º Serão incluídos no valor recebido a título de aluguel os juros de mora, as multas por rescisão de contrato de locação e quaisquer outras compensações pelo atraso no pagamento, inclusive a atualização monetária.
+>
+> Art. 42. Não serão computados no rendimento bruto, na hipótese de aluguéis de imóveis (Lei nº 7.739, de 16 de março de 1989, art. 14):
+> I - o valor dos impostos, das taxas e dos emolumentos incidentes sobre o bem que produzir o rendimento;
+> II - o aluguel pago pela locação de imóvel sublocado;
+> III - as despesas pagas para cobrança ou recebimento do rendimento; e
+> IV - as despesas de condomínio.
+>
+> Art. 43. Será obrigatória a emissão de recibo ou de documento equivalente pelo locador ou pelo administrador do bem, quando do recebimento de rendimentos da locação de bens móveis ou imóveis (Lei nº 8.846, de 1994, art. 1º, caput, e § 1º).
+> Parágrafo único. Ato do Ministro de Estado da Fazenda estabelecerá, para os efeitos do disposto neste artigo, os documentos que serão considerados equivalentes ao recibo e poderá dispensá-los quando os considerar desnecessários (Lei nº 8.846, de 1994, art. 1º, § 2º).
+>
+> Art. 44. São tributáveis os rendimentos decorrentes de uso, fruição ou exploração de direitos, tais como (Lei nº 4.506, de 1964, art. 22; Lei nº 5.172, de 1966 - Código Tributário Nacional, art. 43, § 1º; e Lei nº 7.713, de 1988, art. 3º, § 4º):
+> I - de colher ou extrair recursos vegetais, inclusive florestais;
+> II - de pesquisar e extrair recursos minerais;
+> III - de usar ou explorar invenções, processos e fórmulas de fabricação e de marcas de indústria e comércio; e
+> IV - autorais, exceto quando percebidos pelo autor ou pelo criador do bem ou da obra.
+> Parágrafo único. Serão também considerados royalties os juros de mora e quaisquer outras compensações pelo atraso no seu pagamento, inclusive a atualização monetária (Lei nº 4.506, de 1964, art. 22, parágrafo único; Lei nº 5.172, de 1966 - Código Tributário Nacional, art. 43, § 1º; e Lei nº 7.713, de 1988, art. 3º, § 4º).
+>
+> Art. 45. Serão também consideradas como aluguéis ou royalties todas as espécies de rendimentos percebidos pela ocupação, pelo uso, pela fruição ou pela exploração de bens e direitos, além daqueles a que se referem os art. 41 e art. 44, tais como (Lei nº 4.506, de 1964, art. 23; Lei nº 5.172, de 1966 - Código Tributário Nacional, art. 43, § 1º; e Lei nº 7.713, de 1988, art. 3º, § 4º):
+> I - as importâncias recebidas, periodicamente ou não, fixas ou variáveis, e as percentagens, as participações ou os interesses;
+> II - os juros, as comissões, as corretagens, os impostos, as taxas e as remunerações do trabalho assalariado e do autônomo ou do profissional, pagos a terceiros por conta do locador do bem ou do cedente dos direitos, observado o disposto no inciso I do caput do art. 42;
+> III - as luvas, os prêmios, as gratificações ou quaisquer outras importâncias pagas ao locador ou ao cedente do direito, pelo contrato celebrado;
+> IV - as benfeitorias e os melhoramentos realizados no bem locado e as despesas para preservação dos direitos cedidos, se, de acordo com o contrato, fizerem parte da compensação pelo uso do bem ou do direito; e
+> V - a indenização pela rescisão ou pelo término antecipado do contrato.
+> § 1º O preço de compra de móveis ou benfeitorias, ou de qualquer outro bem do locador ou do cedente, integrará o aluguel ou o royalty, quando constituir compensação pela anuência do locador ou do cedente à celebração do contrato (Lei nº 4.506, de 1964, art. 23, § 1º).
+> § 2º Não constitui royalty o pagamento do custo de máquina, equipamento ou instrumento patenteado (Lei nº 4.506, de 1964, art. 23, § 2º).
+> § 3º Ressalvada a hipótese prevista no inciso IV do caput, o custo das benfeitorias ou das melhorias feitas pelo locatário não constitui aluguel para o locador (Lei nº 4.506, de 1964, art. 23, § 3º).
+> § 4º Na hipótese de o contrato de locação assegurar opção de compra ao locatário e prever a compensação de aluguéis com o preço de aquisição do bem, não serão considerados como aluguéis os pagamentos, ou a parte deles, que constituírem prestação do preço de aquisição (Lei nº 4.506, de 1964, art. 23, § 4º).
+
+> [!tip]- Lupa: conta líquida do aluguel e a fronteira direito autoral × *royalty*
+> **A ideia em uma frase:** no aluguel de imóvel só se tributa o que fica limpo no bolso do locador/sublocador, mas multa contratual e mora entram na base; no direito autoral, quem recebe decide o rótulo.
+> **Passo a passo:** (1) **Sublocação e encargos (exemplo da p. 48):** proprietário aluga a B por R$ 1.000, e B subloca a C por R$ 1.500 → proprietário tributa R$ 1.000; B deduz o aluguel pago e tributa só **R$ 500**; se o inquilino reembolsa R$ 100 de IPTU e condomínio, esses valores saem da base (art. 42, I e IV; nota: na p. 48 o PDF citou por lapso "art. 50, I", numeração do RIR/1999). Já a **multa rescisória** paga pelo inquilino **é tributável** (p. 81). (2) **Emprestou imóvel de graça:** para filho/pai/cônjuge → **isento**; para irmão/sobrinho (2º/3º grau) ou amigo → tributa **10% do valor venal** (p. 47–48 e 84). (3) **Direito autoral:** recebido pelo escritor/compositor → trabalho não assalariado (art. 38, VII); recebido pelos herdeiros ou cessionários → ***royalties*** (art. 44, IV).
+> **O erro clássico:** excluir da base a multa por rescisão da locação; estender a isenção da cessão gratuita a irmãos (2º grau); classificar direito autoral recebido pelo próprio autor como *royalty*.
+
+> [!info]- Ponte
+> - [[P2 - Legislação Tributária Federal#IRPF: demais rendimentos isentos e remessas ao exterior (RIR/2018, art. 35, VII; Lei 9.249/1995, art. 22)]]: o espelho da isenção do valor locativo para uso próprio, cônjuge e parentes de 1º grau (art. 35, VII, "b").
+
+### IRPF: rendimentos recebidos acumuladamente — RRA (RIR/2018, arts. 49 e 702 a 705)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- O regime dos **Rendimentos Recebidos Acumuladamente (RRA)** (Lei 7.713/1988, arts. 12-A e 12-B, na redação da Lei 13.149/2015) separa estritamente os valores de **anos-calendário anteriores** dos do **próprio ano-calendário em curso** (p. 50–53):
+
+Comparativo entre RRA de anos anteriores e RRA do ano em curso (p. 50–53):
+
+| Critério | RRA de **anos-calendário anteriores** (arts. 48 e 702 a 705) | RRA do **ano-calendário em curso** (art. 49) |
+| --- | --- | --- |
+| **Regime padrão** | <mark>Tributação exclusiva na fonte</mark>, no mês do recebimento/crédito, **separadamente** dos demais rendimentos do mês (vale desde 11/03/2015 para qualquer RRA sujeito à tabela progressiva, paga por fonte PF ou PJ) | Retenção na fonte como **antecipação** no mês do recebimento/crédito + **ajuste anual (DAA)** (exceto 13º salário, que é exclusivo na fonte) |
+| **Tabela aplicada** | Tabela progressiva mensal do mês do recebimento <mark>multiplicada pela quantidade de meses</mark> a que se referem os rendimentos (incluindo parcela de 13º como mês adicional) | Tabela progressiva normal sobre o total recebido no mês |
+| **Exclusões e deduções admitidas** | Exclui **despesas com ação judicial** necessárias ao recebimento (**inclusive advogados**), pagas pelo contribuinte sem indenização (§ 2º), **e** deduz apenas **previdência oficial** e **pensão alimentícia** (art. 703) | Exclui **despesas com ação judicial** necessárias ao recebimento (**inclusive advogados**), pagas sem indenização; demais deduções entram na DAA |
+| **Opção pelo ajuste anual** | **Facultativa e irretratável** na própria DAA (art. 704), convertendo o IRRF em antecipação | Já integra obrigatoriamente o ajuste anual |
+
+- Somam-se ao montante do RRA o 13º salário correspondente e quaisquer acréscimos/juros deles decorrentes (observada a jurisprudência sobre juros moratórios remuneratórios) (p. 52).
+
+> [!quote]- Texto literal: RIR/2018, arts. 48, 49 e 702 a 705 (Planalto, vigente)
+> Art. 48. Os rendimentos recebidos acumuladamente e submetidos à incidência do imposto sobre a renda com base na tabela progressiva, quando correspondentes a anos-calendário anteriores ao do recebimento, serão tributados exclusivamente na fonte, no mês do recebimento ou do crédito, separadamente dos demais rendimentos recebidos no mês, observado o disposto no art. 702 ao art. 706. (Lei nº 7.713, de 1988, art. 12-A).
+>
+> Art. 49. Os rendimentos recebidos acumuladamente, quando correspondentes ao ano-calendário em curso, serão tributados, no mês do recebimento ou do crédito, sobre o total dos rendimentos, subtraídos do valor das despesas com ação judicial necessárias ao seu recebimento, inclusive de advogados, se houverem sido pagas pelo contribuinte, sem indenização (Lei nº 7.713, de 1988, art. 12-B).
+>
+> Art. 702. A partir de 11 de março de 2015, os rendimentos recebidos acumuladamente e submetidos à incidência do imposto sobre a renda com base na tabela progressiva, quando correspondentes a anos-calendário anteriores ao do recebimento, serão tributados exclusivamente na fonte, no mês do recebimento ou do crédito, separadamente dos demais rendimentos recebidos no mês (Lei nº 7.713, de 1988, art. 12-A, caput).
+> § 1º O imposto sobre a renda será retido pela pessoa física ou jurídica obrigada ao pagamento ou pela instituição financeira depositária do crédito e calculado sobre o montante dos rendimentos pagos, por meio da utilização de tabela progressiva resultante da multiplicação da quantidade de meses a que se refiram os rendimentos pelos valores constantes da tabela progressiva mensal correspondente ao mês do recebimento ou do crédito (Lei nº 7.713, de 1988, art. 12-A, §1º).
+> § 2º Poderão ser excluídas as despesas relativas ao montante dos rendimentos tributáveis, com ação judicial necessárias ao seu recebimento, inclusive de advogados, se tiverem sido pagas pelo contribuinte, sem indenização (Lei nº 7.713, de 1988, art. 12-A, §2º).
+> § 3º A base de cálculo será determinada por meio da dedução das seguintes despesas relativas ao montante dos rendimentos tributáveis (Lei nº 7.713, de 1988, art. 12-A, § 3º):
+> I - importâncias pagas em dinheiro a título de pensão alimentícia em decorrência das normas do Direito de Família, quando em cumprimento de decisão judicial, de acordo homologado judicialmente ou de separação ou de divórcio consensual realizado por escritura pública (Lei nº 7.713, de 1988, art. 12-A, § 3º, inciso I); e
+> II - contribuições para a previdência social da União, dos Estados, do Distrito Federal e dos Municípios (Lei nº 7.713, de 1988, art. 12-A, § 3º, inciso II).
+>
+> Art. 703. O disposto no art. 702 não se aplica ao cumprimento de decisão da Justiça Federal, por meio de precatório ou de requisição de pequeno valor, exceto quanto às disposições do art. 27, § 1º e § 3º, da Lei nº 10.833, de 2003 (Lei nº 7.713, de 1988, art. 12-A, § 4º).
+>
+> Art. 704. O total dos rendimentos de que trata o art. 702, observado o disposto em seu § 2º, poderá integrar a base de cálculo do imposto sobre a renda, na declaração de ajuste anual do ano-calendário do recebimento, à opção irretratável do contribuinte (Lei nº 7.713, de 1988, art. 12-A, § 5º).
+> Parágrafo único. Na hipótese prevista no caput, o imposto sobre a renda retido na fonte será considerado antecipação do imposto sobre a renda devido apurado na declaração de ajuste anual (Lei nº 7.713, de 1988, art. 12-A, § 6º).
+>
+> Art. 705. Os rendimentos de que trata o art. 702 recebidos entre 1º de janeiro de 2010 e 26 de julho de 2010 poderão ser tributados na forma prevista naquele artigo, hipótese em que deverão ser informados na declaração de ajuste anual referente ao ano-calendário de 2010 (Lei nº 7.713, de 1988, art. 12-A, § 7º).
+
+> [!tip]- Lupa: quando multiplica a tabela no RRA e o que pode deduzir
+> **A ideia em uma frase:** atrasados de **outros anos** ganham uma tabela "esticada" pelo número de meses e morrem na fonte (salvo opção irretratável na DAA); atrasados **deste mesmo ano** entram no bolo normal do ajuste anual.
+> **Passo a passo:** (1) olhe a competência dos salários/aposentadorias atrasados: são de anos passados (ex.: 2022–2024 pagos em 2026)? → **Exclusiva na fonte** com faixas e parcelas a deduzir multiplicadas pelo nº de meses (ex.: 6 meses atrasados = multiplica os limites da tabela mensal por 6, p. 50–51). São meses atrasados de 2026 pagos em dezembro de 2026? → **Ajuste anual** normal (art. 49). (2) Em **ambos**, abate antes os **honorários advocatícios e custas judiciais** pagos sem reembolso. (3) Na exclusiva na fonte do art. 702, **só** se deduzem **previdência oficial** e **pensão alimentícia** (não entram dependentes, saúde ou instrução na fonte — para usar essas deduções, o contribuinte teria de exercer a opção irretratável pelo ajuste anual no art. 704!).
+> **O erro clássico:** aplicar a tabela multiplicada e a tributação exclusiva na fonte para RRA do próprio ano-calendário em curso; dizer que a tributação exclusiva do RRA de anos anteriores não admite opção pelo ajuste anual.
+
+> [!info]- Ponte
+> - [[P2 - Legislação Tributária Federal#IRPF: contribuintes, residentes × não residentes e regimes de apuração (RIR/2018, arts. 1º e 2º; IN SRF 208/2002)]]: o RRA de anos anteriores como exceção que migra do ajuste anual para a tributação exclusiva na fonte (com porta de retorno opcional no art. 704).
+
+### IRPF: atividade rural da pessoa física (RIR/2018, arts. 50 a 56)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito de atividade rural (RIR/2018, art. 51, p. 53):** **(I)** agricultura; **(II)** pecuária; **(III)** extração e exploração vegetal e animal; **(IV)** apicultura, avicultura, cunicultura, suinocultura, sericicultura, piscicultura e outras culturas animais; **(V)** **transformação** de produtos rurais <mark>sem alterar a composição e as características do produto *in natura*</mark>, feita pelo próprio agricultor/criador, com equipamentos rurais usuais e **exclusivamente matéria-prima da área explorada** (ex.: pasteurização/acondicionamento de leite, mel e suco de laranja em embalagem de apresentação); **(VI)** cultivo de florestas para corte.
+  - ⚠️ **Não são atividade rural (art. 51, § 1º, p. 53 e 82):** a **mera intermediação** (compra e revenda) de animais e produtos agrícolas e a **hospedagem de animais em haras** (tributada como aluguel/arrendamento).
+- **Apuração pelo Livro Caixa × Opção pelos 20% (RIR/2018, arts. 50, 53 a 56, 58, 59, 61 e 63, p. 53–54):**
+  - **Regra (Livro Caixa — regime de caixa):** resultado = **receita bruta recebida** menos **despesas de custeio e investimentos pagos** no ano-calendário em todos os imóveis rurais da PF (os <mark>investimentos são deduzidos integralmente como despesa no mês do pagamento</mark>, art. 55!). Resultado positivo integra a base anual (art. 61); resultado negativo vira **prejuízo compensável** com resultados positivos de anos seguintes (art. 58).
+  - **Opção pelo limite de 20% da receita bruta (arts. 59 e 63):** o contribuinte pode limitar o resultado tributável a <mark>20% da receita bruta</mark> do ano-calendário, mas **perde o direito à compensação dos prejuízos de anos-calendário anteriores** (art. 59) e <mark style="background:rgba(255,0,0,0.25)">não fica dispensado de comprovar receitas e despesas</mark> (p. 54).
+
+> [!quote]- Texto literal: RIR/2018, arts. 50, 51, 53 a 56, 58, 59, 61 e 63 (Planalto, vigente)
+> Art. 50. São tributáveis os resultados positivos provenientes da atividade rural exercida pelas pessoas físicas, apurados conforme o disposto nesta Seção (Lei nº 9.250, de 1995, art. 9º).
+>
+> Art. 51. Para fins do disposto neste Regulamento, considera-se atividade rural (Lei nº 8.023, de 12 de abril de 1990, art. 2º; e Lei nº 9.430, de 1996, art. 59):
+> I - a agricultura;
+> II - a pecuária;
+> III - a extração e a exploração vegetal e animal;
+> IV - a exploração:
+> a) da apicultura;
+> b) da avicultura;
+> c) da cunicultura;
+> d) da suinocultura;
+> e) da sericicultura;
+> f) da piscicultura; e
+> g) de outras culturas animais;
+> V - a transformação de produtos decorrentes da atividade rural, desde que não sejam alteradas a composição e as características do produto in natura, feita pelo próprio agricultor ou pelo criador, com equipamentos e utensílios usualmente empregados nas atividades rurais, com uso exclusivo de matéria-prima produzida na área rural explorada, tais como a pasteurização e o acondicionamento do leite e o acondicionamento do mel e do suco de laranja em embalagem de apresentação; e
+> VI - o cultivo de florestas que se destinem ao corte para comercialização, consumo ou industrialização.
+> § 1º O disposto neste artigo não se aplica à mera intermediação de animais e de produtos agrícolas (Lei nº 8.023, de 1990, art. 2º, parágrafo único).
+> § 2º As atividades a que se refere o inciso III do caput abrangem a captura de pescado in natura, desde que a exploração se faça com apetrechos semelhantes aos da pesca artesanal, tais como arrastões de praia e rede de cerca, inclusive a exploração em regime de parceria.
+>
+> Art. 53. O resultado da exploração da atividade rural será apurado mediante escrituração do livro-caixa, que deverá abranger as receitas, as despesas de custeio, os investimentos e os demais valores que integrem a atividade (Lei nº 9.250, de 1995, art. 18, caput).
+> § 1º O contribuinte comprovará a veracidade das receitas e das despesas escrituradas no livro-caixa, por meio de documentação idônea que identifique o adquirente ou o beneficiário, o valor e a data da operação, a qual será mantida em seu poder à disposição da fiscalização, enquanto não ocorrer a decadência ou a prescrição (Lei nº 9.250, de 1995, art. 18, § 1º).
+> § 2º A falta da escrituração prevista neste artigo implicará arbitramento da base de cálculo à razão de vinte por cento da receita bruta do ano-calendário (Lei nº 9.250, de 1995, art. 18, § 2º).
+> § 3º Aos contribuintes que tenham auferido receitas anuais até o valor de R$ 56.000,00 (cinquenta e seis mil reais) fica facultada a apuração do resultado da exploração da atividade rural por meio de prova documental, dispensado o livro-caixa (Lei nº 9.250, de 1995, art. 18, § 3º).
+> § 4º É permitida a escrituração do livro-caixa pelo sistema de processamento eletrônico, com subdivisões numeradas, em ordem sequencial ou tipográfica.
+> § 5º O livro-caixa deverá ser numerado sequencialmente e conter, no início e no encerramento, anotações em forma de “termo” que identifique o contribuinte e a finalidade do livro-caixa.
+> § 6º A escrituração do livro-caixa deverá ser realizada até a data prevista para a entrega tempestiva da declaração de ajuste anual do ano-calendário correspondente.
+> § 7º O livro-caixa de que trata este artigo independerá de registro.
+>
+> Art. 54. A receita bruta da atividade rural será constituída pelo montante das vendas dos produtos oriundos das atividades definidas no art. 51, exploradas pelo próprio produtor-vendedor.
+> § 1º Integram também a receita bruta da atividade rural:
+> I - os valores recebidos de órgãos públicos, tais como auxílios, subvenções, subsídios, aquisições do Governo federal e as indenizações recebidas do Programa de Garantia da Atividade Agropecuária - Proagro;
+> II - o montante ressarcido ao produtor pela implantação e pela manutenção da cultura fumageira;
+> III - o valor da alienação de bens utilizados exclusivamente na exploração da atividade rural, exceto o valor da terra nua, ainda que adquiridos pelas modalidades de arrendamento mercantil e de consórcio;
+> IV - o valor dos produtos rurais entregues em permuta com outros bens ou pela dação em pagamento;
+> V - o valor pelo qual o subscritor transferir, a título da integralização do capital, os bens utilizados na atividade rural, os produtos e os animais dela decorrentes; e
+> VI - as sobras líquidas decorrentes da comercialização de produtos agropecuários, apuradas na demonstração de resultado do exercício e distribuídas pelas sociedades cooperativas de produção aos associados produtores rurais.
+> § 2º Os adiantamentos de recursos financeiros, recebidos em decorrência de contrato de compra e venda de produtos rurais para entrega futura, serão computados como receita no mês da entrega efetiva do produto.
+> § 3º Nas vendas de produtos com preço final sujeito à cotação da bolsa de mercadorias ou à cotação internacional do produto, a diferença apurada por ocasião do fechamento da operação compõe a receita da atividade rural no mês do seu recebimento.
+> § 4º Nas alienações a prazo, deverão ser computadas como receitas as parcelas recebidas, na data do seu recebimento, inclusive a atualização monetária.
+> § 5º A receita bruta decorrente da comercialização dos produtos rurais deverá ser comprovada por documentos usualmente utilizados nessa atividade, tais como:
+> I - nota fiscal do produtor;
+> II - nota fiscal de entrada;
+> III - nota promissória rural vinculada à nota fiscal do produtor; e
+> IV - demais documentos reconhecidos pelas fiscalizações estaduais.
+> § 6º A receita bruta decorrente da alienação de bens utilizados na exploração da atividade rural deverá ser comprovada com documentação hábil e idônea, da qual necessariamente conste:
+> I - o nome do adquirente ou do beneficiário;
+> II - o número do CPF ou do Cadastro Nacional da Pessoa Jurídica - CNPJ;
+> III - o endereço do adquirente ou do beneficiário; e
+> IV - a data e o valor da operação em moeda corrente nacional.
+> § 7º Na alienação de bens utilizados na produção, o valor da terra nua não constituirá receita da atividade rural e ficará sujeito à apuração do ganho de capital (Lei nº 8.023, de 1990, art. 4º, § 3º).
+>
+> Art. 55. Os investimentos serão considerados despesas no mês do pagamento (Lei nº 8.023, de 1990, art. 4º, § 2º).
+> § 1º As despesas de custeio e os investimentos são aqueles necessários à percepção dos rendimentos e à manutenção da fonte produtora relacionados com a natureza da atividade exercida.
+> § 2º Considera-se investimento na atividade rural a aplicação de recursos financeiros, durante o ano-calendário, exceto a parcela que corresponder ao valor da terra nua, com vistas ao desenvolvimento da atividade para expansão da produção ou à melhoria da produtividade e seja realizada com (Lei nº 8.023, de 1990, art. 6º):
+> I - benfeitorias resultantes de construção, instalações, melhoramentos e reparos;
+> II - culturas permanentes, essências florestais e pastagens artificiais;
+> III - aquisição de utensílios e bens, tratores, implementos e equipamentos, máquinas, motores, veículos de carga ou utilitários de emprego exclusivo na exploração da atividade rural;
+> IV - animais de trabalho, de produção e de engorda;
+> V - serviços técnicos especializados, devidamente contratados, com vistas a elevar a eficiência do uso dos recursos da propriedade ou da exploração rural;
+> VI - insumos que contribuam destacadamente para a elevação da produtividade, tais como reprodutores e matrizes, girinos e alevinos, sementes e mudas selecionadas, corretivos do solo, fertilizantes, vacinas e defensivos vegetais e animais;
+> VII - atividades que visem especificamente à elevação socioeconômica do trabalhador rural, tais como casas de trabalhadores, prédios e galpões para atividades recreativas, educacionais e de saúde;
+> VIII - estradas que facilitem o acesso ou a circulação na propriedade;
+> IX - instalação de aparelhagem de comunicação e de energia elétrica; e
+> X - bolsas para formação de técnicos em atividades rurais, inclusive gerentes de estabelecimentos e contabilistas.
+> § 3º As despesas relativas às aquisições a prazo somente serão consideradas no mês do pagamento de cada parcela.
+> § 4º O bem adquirido por meio de financiamento rural será considerado despesa no mês da aquisição do bem e não no mês do pagamento do empréstimo.
+> § 5º Os bens adquiridos por meio de consórcio ou de arrendamento mercantil serão considerados despesas no momento do pagamento de cada parcela, ressalvado o disposto no § 6º.
+> § 6º Na hipótese de consórcio ainda não contemplado, as parcelas pagas somente serão dedutíveis quando do recebimento do bem.
+> § 7º Os bens adquiridos por meio de permuta com produtos rurais, que caracterize pagamento parcelado, serão considerados despesas no mês do pagamento de cada parcela.
+> § 8º Nos contratos de compra e venda de produtos rurais, o valor devolvido após a entrega do produto, relativo ao adiantamento computado como receita na forma estabelecida no § 2º do art. 54, constitui despesa no mês da devolução.
+> § 9º Nos contratos de compra e venda de produtos agrícolas, o valor devolvido anteriormente à entrega do produto, relativo ao adiantamento de que trata o § 2º do art. 54, não constitui despesa e deve ser subtraído da importância recebida em decorrência de venda para entrega futura.
+> § 10. O disposto no § 8º aplica-se somente às devoluções decorrentes de variação de preços de produtos sujeitos à cotação em bolsas de mercadorias ou à cotação internacional.
+> § 11. Os encargos financeiros, exceto quanto à atualização monetária, pagos em decorrência de empréstimos contraídos para financiamento da atividade rural poderão ser deduzidos no mês do pagamento (Lei nº 8.023, de 1990, art. 4º, § 1º).
+> § 12. Os empréstimos destinados ao financiamento da atividade rural comprovadamente utilizados nessa atividade não poderão ser utilizados para justificar o acréscimo patrimonial.
+>
+> Art. 56. Considera-se resultado da atividade rural a diferença entre o valor da receita bruta recebida e o das despesas de custeio e de investimentos pagos no ano-calendário, correspondentes a todos os imóveis da pessoa física, independentemente de localização (Lei nº 8.023, de 1990, art. 4º).
+>
+> Art. 58. O resultado positivo obtido na exploração da atividade rural pela pessoa física poderá ser compensado com prejuízos apurados em anos-calendário anteriores (Lei nº 9.250, de 1995, art. 19, caput).
+> § 1º A pessoa física fica obrigada à conservação e à guarda do livro-caixa e dos documentos fiscais que demonstram a apuração do prejuízo a compensar (Lei nº 9.250, de 1995, art. 19, parágrafo único).
+> § 2º Para compensação de prejuízo acumulado, a pessoa física deverá manter escrituração do livro-caixa.
+> § 3º O saldo do prejuízo apurado não deduzido pelo de cujus, nem pelo espólio, poderá ser utilizado pelo meeiro e pelos sucessores legítimos, após o encerramento do inventário, proporcionalmente à parcela da unidade rural a que corresponder o prejuízo que couber a cada beneficiário, observado o disposto no art. 59.
+> § 4º É vedada a compensação de resultado positivo obtido no País, com resultado negativo obtido no exterior.
+> § 5º Na atividade rural exercida no País por não residente, é vedada a compensação de prejuízos apurados (Lei nº 9.250, de 1995, art. 20, § 1º).
+> § 6º A compensação de prejuízos de que trata esta Subseção não se aplica à forma de apuração a que se refere o § 3º do art. 53.
+>
+> Art. 59. A pessoa física que, na apuração do resultado da atividade rural, decidir-se pela opção de que trata o art. 63, perderá o direito à compensação do total dos prejuízos correspondentes a anos-calendário anteriores ao da opção (Lei nº 8.023, de 1990, art. 16, parágrafo único).
+>
+> Art. 61. O resultado da atividade rural, quando positivo, integrará a base de cálculo do imposto sobre a renda, na declaração de ajuste anual e, quando negativo, constituirá prejuízo compensável na forma prevista no art. 58 (Lei nº 9.250, de 1995, art. 9º).
+>
+> Art. 63. À opção do contribuinte, o resultado da atividade rural ficará limitada a vinte por cento da receita bruta do ano-calendário, observado o disposto no art. 59 (Lei nº 8.023, de 1990, art. 5º).
+> § 1º A opção de que trata o caput não dispensa o contribuinte da comprovação das receitas e das despesas, independentemente da forma de apuração do resultado.
+> § 2º O disposto neste artigo não se aplica à atividade rural exercida no País por residente no exterior (Lei nº 9.250, de 1995, art. 20, § 1º).
+
+> [!tip]- Lupa: investimento à vista no campo e o preço da opção pelos 20%
+> **A ideia em uma frase:** na atividade rural da PF tudo segue o **caixa** (até um trator comprado à vista vira despesa integral no mês do pagamento), e limitar o lucro a **20% da receita** custa os prejuízos acumulados.
+> **Passo a passo:** (1) verifique se a atividade é rural: pasteurizar o próprio leite → **sim**; comprar gado para revender logo (intermediação) ou hospedar cavalos em haras → **não** (p. 53 e 82). (2) No Livro Caixa, comprou colheitadeira ou construiu galpão? Deduz **100% no mês do pagamento** (diferente da contabilidade societária, não deprecia em anos!). (3) Teve margem altíssima no ano e quer travar a base em **20% da receita bruta** (art. 63)? Pode, mas **zera o estoque de prejuízos rurais anteriores** (art. 59) e continua obrigado a guardar os comprovantes de receitas e despesas (p. 54).
+> **O erro clássico:** achar que a opção pelos 20% dispensa escrituração/comprovação de receitas e despesas; tentar compensar prejuízo anterior no mesmo ano em que opta pelos 20% (ou depois dele quanto aos anteriores à opção).
+
+> [!info]- Ponte
+> - [[P2 - Legislação Tributária Federal#IRPF: sociedade conjugal, união estável, separação de fato e dissolução (RIR/2018, arts. 5º a 8º)]]: rendimentos da atividade rural podem integrar a opção pela declaração em conjunto do casal (art. 7º).
+
+### IRPF: outros rendimentos tributáveis, acréscimo a descoberto e auxílio-creche (RIR/2018, art. 47)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Hipóteses especiais tributáveis do art. 47 do RIR/2018 (p. 54–58):**
+  - **Perdão ou cancelamento de dívida em troca de serviços prestados** (`I`, p. 54–55 — se fosse perdão gracioso sem contraprestação, seria doação!).
+  - **Lucros do comércio e da indústria eventuais** (`III`), auferidos por quem **não** exerce habitualmente a profissão de comerciante/industrial (se exercer com habitualidade e fim especulativo, equipara-se a PJ pelo art. 162/RIR, p. 55).
+  - **Rendimentos em bens ou direitos** (`IV`), avaliados em dinheiro pelo **valor na data da percepção** (p. 55–56 e 79).
+  - **Governo estrangeiro e organismos internacionais** (`V`), por atividade exercida no território nacional por residentes no País (fora das isenções diplomáticas/tratados/PNUD, p. 55).
+  - **Juros e indenizações por lucros cessantes** (`VI`), **juros compensatórios ou moratórios** (`XV`, salvo os correspondentes a rendimentos isentos/NT — e observada na jurisprudência a não incidência sobre juros de mora em verbas remuneratórias atrasadas, p. 56–57) e **juros de capital aplicado**, <mark>ainda que o capital venha de rendimentos isentos ou não tributáveis</mark> (`XVII`, p. 57).
+  - **Atividades ou transações ilícitas** (`X`, *pecunia non olet*, CTN, art. 118, p. 56 e 58).
+  - **Acréscimo patrimonial a descoberto (`XIII`, p. 56):** quantias correspondentes ao acréscimo patrimonial da PF, **apurado mensalmente**, não justificado por rendimentos tributáveis, isentos/NT, exclusivos na fonte ou de tributação definitiva.
+  - **Salário-educação, auxílio-creche e laudêmio (`XVI` e `XVIII`, p. 57–58):** o **salário-educação** e o **laudêmio** são **tributáveis**; já o <mark>auxílio-creche e o auxílio pré-escolar</mark> (embora listados na literalidade do inc. XVI) têm **dispensa de retenção e de tributação na DAA** até o limite de **5 anos de idade** dos filhos dos trabalhadores (Lei 10.522/2002, arts. 19 e 19-A, p. 57).
+
+> [!quote]- Texto literal: RIR/2018, art. 47 (Planalto, vigente)
+> Art. 47. São também tributáveis (Decreto-Lei nº 5.844, de 1943, art. 6º, caput, e alínea “c”, art. 8º, caput, e alínea “e”, e art. 10, § 1º, alíneas “a” e “c”; Lei nº 4.506, de 1964, art. 26; Lei nº 5.172, de 1966 - Código Tributário Nacional, art. 43, § 1º; Lei nº 7.713, de 1988, art. 3º, § 4º; e Lei nº 9.430, de 1996, art. 24, § 2º, inciso IV, e art. 70, § 3º, inciso I):
+> I - as importâncias com que o devedor for beneficiado, nas hipóteses de perdão ou de cancelamento de dívida em troca de serviços prestados;
+> II - as importâncias originadas dos títulos que tocarem ao meeiro, ao herdeiro ou ao legatário, ainda que correspondam a período anterior à data da partilha ou da adjudicação dos bens, excluída a parte já tributada em poder do espólio;
+> III - os lucros do comércio e da indústria, auferidos por todo aquele que não exercer, habitualmente, a profissão de comerciante ou de industrial;
+> IV - os rendimentos recebidos na forma de bens ou direitos, avaliados em dinheiro, pelo valor que tiverem na data da percepção;
+> V - os rendimentos recebidos de governo estrangeiro e de organismos internacionais, quando correspondam à atividade exercida no território nacional, observado o disposto no art. 20;
+> VI - as importâncias recebidas a título de juros e de indenizações por lucros cessantes;
+> VII - os rendimentos recebidos no exterior, transferidos ou não para o País, decorrentes de atividade desenvolvida ou de capital situado no exterior;
+> VIII - as importâncias relativas a multas ou vantagens recebidas de pessoa física na hipótese de rescisão de contrato, ressalvado o disposto na alínea “c” do inciso III do caput do art. 35;
+> IX - as multas ou quaisquer outras vantagens recebidas de pessoa jurídica, ainda que a título de indenização, em decorrência de rescisão de contrato, ressalvado o disposto na alínea “c” do inciso III do caput do art. 35;
+> X - os rendimentos derivados de atividades ou de transações ilícitas ou percebidos com infração à lei, independentemente das sanções cabíveis;
+> XI - os interesses e quaisquer outros rendimentos de partes beneficiárias ou de fundador e de outros títulos semelhantes;
+> XII - o valor do resgate dos títulos a que se refere o inciso XI, quando recebidos gratuitamente;
+> XIII - as quantias correspondentes ao acréscimo patrimonial da pessoa física, apurado mensalmente, quando esse acréscimo não for justificado pelos rendimentos tributáveis, não tributáveis, tributados exclusivamente na fonte ou objeto de tributação definitiva;
+> XIV - os valores creditados em conta de depósito ou de investimento mantida junto a instituição financeira, em relação aos quais o titular, pessoa física ou jurídica, regularmente intimado, não comprove, por meio de documentação hábil e idônea, a origem dos recursos utilizados nessas operações;
+> XV - os juros compensatórios ou moratórios de qualquer natureza, inclusive aqueles que resultarem de sentença, e quaisquer outras indenizações por atraso de pagamento, exceto aqueles correspondentes a rendimentos isentos ou não tributáveis;
+> XVI - o salário-educação;
+> XVII - os juros e quaisquer interesses produzidos pelo capital aplicado, ainda que resultante de rendimentos não tributáveis ou isentos;
+> XVIII - o valor do laudêmio recebido;
+> XIX - os juros determinados de acordo com o disposto no art. 22 da Lei nº 9.430, de 1996, na forma estabelecida no art. 249;
+> XX - a parcela dos rendimentos correspondentes a dividendos e lucros apurados a partir de 1º de janeiro de 1996 distribuídos a sócio ou acionista ou a titular de pessoa jurídica submetida ao regime de tributação com base no lucro presumido ou arbitrado que exceder ao valor calculado de acordo com o regime de tributação e para o qual não haja demonstração, por meio de escrituração contábil feita com observância à lei comercial, de que o lucro efetivo é maior do que o calculado de acordo com o regime de tributação (Lei nº 7.713, de 1988, art. 3º, § 4º; e Lei nº 9.249, de 1995, art. 10);
+> XXI - os rendimentos recebidos em decorrência de cobertura por sobrevivência em apólices de seguros de vida (Medida Provisória nº 2.158-35, de 2001, art. 63, caput); e
+> XXII - os rendimentos auferidos no resgate de valores acumulados em provisões técnicas referentes a coberturas por sobrevivência de seguros de vida (Medida Provisória nº 2.158-35, de 2001, art. 63, § 1º).
+> § 1º Na hipótese prevista no inciso XIII do caput, o valor apurado será acrescido ao valor dos rendimentos tributáveis na declaração de ajuste anual e será submetido à aplicação das alíquotas constantes da tabela progressiva anual de que trata o art. 79.
+> § 2º Os prêmios pagos poderão ser deduzidos dos rendimentos e dos valores recebidos na forma estabelecida nos incisos XXI e XXII do caput (Medida Provisória nº 2.158-35, de 2001, art. 63, caput, e § 2º).
+> § 3º Na hipótese de recebimento parcelado dos valores e dos rendimentos a que se referem os incisos XXI e XXII do caput, sob a forma de renda ou de resgate parcial, a dedução do prêmio será proporcional ao valor recebido (Medida Provisória nº 2.158-35, de 2001, art. 63, § 3º).
+
+> [!info]- Ponte
+> - [[P2 - Legislação Tributária Federal#IR: fato gerador (CTN, art. 43), renda × proventos e *pecunia non olet*]]: incidência sobre ilícitos (CTN, art. 118) e sobre pagamentos em bens (CTN, art. 43, § 1º).
+> - [[P2 - Direito Tributário#Impostos da União: II/IE, IPI, IOF, IR e ITR (jurisprudência)]]: jurisprudência dos tribunais superiores sobre auxílio-creche e juros de mora.
+
+### IRPF: regimes de tributação × regimes de retenção e falta de retenção (CTN, arts. 45, p. u., e 128; PN Cosit 1/2002)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Três regimes de tributação (p. 4–6):** o **anual** é a regra geral (o imposto incide sobre os rendimentos do ano, com **antecipações mensais** e **Declaração de Ajuste Anual**); o de **tributação exclusiva na fonte** (a fonte apura, retém e recolhe, e o contribuinte fica totalmente fora da obrigação de pagar; ex.: **13º salário**); o de **tributação definitiva** (o **próprio contribuinte** recolhe; ex.: **ganho de capital** na alienação de bens e direitos).
+  - Exclusiva e definitiva se parecem: os rendimentos <mark>não integram a base anual e o imposto pago não é antecipação</mark> do imposto anual. A diferença está em **quem recolhe**: a fonte, na exclusiva; o contribuinte, na definitiva (p. 6).
+  - ⚠️ Mesmo fora da base anual, **todos** os rendimentos e ganhos, de qualquer regime, vão para a DIRPF, porque explicam a variação patrimonial (p. 6 e 52).
+- **Dois regimes de retenção (CTN, art. 45, p. u., p. 6–8):** ⚠️ regime de tributação não se confunde com regime de retenção.
+
+Regime de tributação × regime de retenção (p. 7–8):
+
+| Regime de tributação | Há retenção na fonte? | Natureza da retenção |
+| --- | --- | --- |
+| **Anual** | Sim (rendimentos do trabalho assalariado e demais pagos por PJ a PF) | **Por antecipação** do imposto anual; no ajuste, paga-se o saldo ou restitui-se o excesso |
+| **Definitiva** | Excepcionalmente (ex.: **day-trade**, IRRF retido pela instituição intermediadora, IN RFB 1.585/2015) | **Por antecipação** do imposto **mensal** do próprio regime definitivo, não do anual |
+| **Exclusiva na fonte** | Sim, sempre | **Exclusiva**: é o próprio imposto devido, sem ajuste, dedução ou compensação posterior |
+
+- **Identificação dos beneficiários (p. 8–9 e 17):** para fatos a partir de **1º/1/2025**, a **DIRF** foi substituída pelos eventos do **eSocial** e da **EFD-Reinf** (IN RFB 2.043/2021, art. 3º, § 1º, na redação da IN RFB 2.181/2024); a última DIRF, entregue em 2025, referiu-se a 2024. Aluguel pago a PF residente vai no evento **R-4010**. Esses dados alimentam a **declaração pré-preenchida**; a DAA continua do contribuinte. A fonte segue obrigada ao **comprovante de rendimentos** até o último dia útil de **fevereiro** do ano seguinte, ou até a rescisão, se antes (IN RFB 2.060/2021, art. 3º, p. 17).
+- **Falta de retenção e responsabilidade (CTN, art. 128; PN Cosit 1/2002, p. 9–10):**
+  - **Retenção exclusiva** não feita → responde **só a fonte**; o contribuinte não fica obrigado (ex.: 13º sem retenção).
+  - **Retenção por antecipação** não feita → o contribuinte responde **supletivamente**: declara o rendimento **sem deduzir** imposto nenhum, e a fonte é **multada** pela RFB.
+  - **Retido e não recolhido** → a fonte comete <mark>apropriação indébita</mark> (Lei 4.357/1964, art. 11); o contribuinte **não** responde e **deduz o imposto retido** no ajuste.
+
+> [!quote]- Texto literal: CTN, arts. 45, parágrafo único, e 128 (PDF, p. 6 e 9)
+> Parágrafo único. A lei pode atribuir à fonte pagadora da renda ou dos proventos tributáveis a condição de responsável pelo imposto cuja retenção e recolhimento lhe caibam.
+>
+> Art. 128. Sem prejuízo do disposto neste capítulo, a lei pode atribuir de modo expresso a responsabilidade pelo crédito tributário a terceira pessoa, vinculada ao fato gerador da respectiva obrigação, excluindo a responsabilidade do contribuinte ou atribuindo-a a este em caráter supletivo do cumprimento total ou parcial da referida obrigação.
+
+> [!tip]- Lupa: os três casos do Sr. Tributino (quem paga quando a fonte falha)
+> **A ideia em uma frase:** a fonte é a responsável, mas só na retenção por antecipação o contribuinte fica de reserva; se a fonte reteve, o problema é dela.
+> **Passo a passo (situações da p. 10):** (1) salário do ano inteiro **sem retenção** → na DIRPF, declara tudo e **não deduz nada** como imposto pago (antecipação: responsabilidade supletiva). (2) **13º sem retenção** → nada a fazer: a retenção era exclusiva, a responsabilidade é só da fonte. (3) fonte **reteve e não recolheu** → declara tudo e **deduz o imposto retido**; a fonte responde, inclusive por apropriação indébita.
+> **O erro clássico:** dizer que o imposto da exclusiva na fonte é "antecipação" (não é: é o próprio imposto); chamar o regime definitivo de "sem retenção" (há antecipação no day-trade); mandar o empregado recolher o imposto que a fonte reteve e não repassou.
+
+> [!info]- Ponte
+> - [[P2 - Legislação Tributária Federal#IRPF: contribuintes, residentes × não residentes e regimes de apuração (RIR/2018, arts. 1º e 2º; IN SRF 208/2002)]]: os três regimes já aparecem na apresentação do contribuinte; aqui vem a mecânica de cada um.
+> - [[P2 - Direito Tributário#Responsabilidade Tributária]]: a regra geral do art. 128 do CTN, que a fonte pagadora do IR aplica.
+
+### IRPF: tabelas progressivas de 2026, retenção por antecipação e deduções da base mensal (Lei 9.250/1995, art. 4º; RIR/2018, art. 67)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Tabelas progressivas do ano-calendário de 2026 (p. 3–4 e 38):**
+
+Tabela mensal (p. 3):
+
+| Base de cálculo mensal (R$) | Alíquota | Parcela a deduzir (R$) |
+| --- | --- | --- |
+| até 2.428,80 | — | — |
+| 2.428,81 a 2.826,65 | 7,5% | 182,16 |
+| 2.826,66 a 3.751,05 | 15% | 394,16 |
+| 3.751,06 a 4.664,68 | 22,5% | 675,49 |
+| acima de 4.664,68 | 27,5% | 908,73 |
+
+Tabela anual (p. 4 e 38):
+
+| Base de cálculo anual (R$) | Alíquota | Parcela a deduzir (R$) |
+| --- | --- | --- |
+| até 29.145,60 | — | — |
+| 29.145,61 a 33.919,80 | 7,5% | 2.185,92 |
+| 33.919,81 a 45.012,60 | 15% | 4.729,91 |
+| 45.012,61 a 55.976,16 | 22,5% | 8.105,85 |
+| acima de 55.976,16 | 27,5% | 10.904,66 |
+
+> [!warning]- Pendência: tabelas só pelo PDF
+> As faixas acima são as do PDF (p. 3–4). A tabela vigente fica na Lei 11.482/2007, art. 1º (o RIR/2018, art. 122, só traz as tabelas até 2015 e a Lei 9.250, art. 3º, a original de 1996). A Lei 11.482 não foi baixada do Planalto: conferir antes de usar os números como lastro. O próprio PDF avisa que não é preciso decorar os valores (p. 4).
+
+- **O que sofre retenção por antecipação (p. 12–14):** em síntese, os rendimentos do **trabalho assalariado pagos por PF ou PJ** e os **demais rendimentos pagos por PJ a PF** (rol do art. 22 da IN RFB 1.500/2014: trabalho sem vínculo, aposentadorias, aluguéis e *royalties* pagos por PJ, pró-labore, multas por rescisão, salário-educação, 10% do transporte de carga e 60% do de passageiros, 10% dos garimpeiros etc.). A fonte pagadora é a PF ou PJ que paga ou credita. O imposto mensal é calculado sobre os rendimentos **efetivamente recebidos no mês** (IN 1.500, art. 65, § 1º). ⚠️ Auxílio-creche e pré-escolar até **5 anos** e reembolso-babá: retenção dispensada (IN 1.500, art. 62, p. 15).
+- **Deduções da base mensal (Lei 9.250, art. 4º, p. 15–17):** pensão alimentícia judicial ou por escritura; **R$ 189,59 por dependente** (desde abril/2015); previdência oficial; previdência privada e FAPI de quem tem vínculo empregatício ou é administrador; previdência complementar do servidor (CF, art. 40, § 15, ex.: Funpresp); **parcela isenta de R$ 1.903,98** dos aposentados e pensionistas a partir do mês em que completam **65 anos**.
+  - ⚠️ <mark>Despesas médicas e com instrução não se deduzem na base mensal</mark>: só no ajuste anual (p. 17).
+  - **Desconto simplificado mensal (art. 4º, § 2º, Lei 14.663/2023, p. 18 e 45):** no lugar das deduções, **25% do teto da faixa isenta** da tabela mensal, se for mais vantajoso, sem comprovar despesa. Em 2026, **25% × R$ 2.428,80 = R$ 607,20**. Não precisa coincidir com 1/12 do desconto simplificado anual.
+- **Prazo da fonte (IN 1.500, art. 105, I, p. 17):** recolher até o último dia útil do **2º decêndio** do mês seguinte ao fato gerador.
+
+> [!quote]- Texto literal: Lei 9.250/1995, art. 4º, caput, incisos e §§ 1º e 2º (Planalto, vigente; alíneas de anos anteriores omitidas)
+> Art. 4º. Na determinação da base de cálculo sujeita à incidência mensal do imposto de renda poderão ser deduzidas:
+> I - a soma dos valores referidos no art. 6º da Lei nº 8.134, de 27 de dezembro de 1990;
+> II – as importâncias pagas a título de pensão alimentícia em face das normas do Direito de Família, quando em cumprimento de decisão judicial, inclusive a prestação de alimentos provisionais, de acordo homologado judicialmente, ou de escritura pública a que se refere o art. 1.124-A da Lei no 5.869, de 11 de janeiro de 1973 - Código de Processo Civil;
+> III - a quantia, por dependente, de: (...)
+> i) R$ 189,59 (cento e oitenta e nove reais e cinquenta e nove centavos), a partir do mês de abril do ano-calendário de 2015;
+> IV - as contribuições para a Previdência Social da União, dos Estados, do Distrito Federal e dos Municípios;
+> V - as contribuições para as entidades de previdência privada domiciliadas no País, cujo ônus tenha sido do contribuinte, destinadas a custear benefícios complementares assemelhados aos da Previdência Social;
+> VI - a quantia, correspondente à parcela isenta dos rendimentos provenientes de aposentadoria e pensão, transferência para a reserva remunerada ou reforma, pagos pela Previdência Social da União, dos Estados, do Distrito Federal e dos Municípios, por qualquer pessoa jurídica de direito público interno ou por entidade de previdência privada, a partir do mês em que o contribuinte completar 65 (sessenta e cinco) anos de idade, de: (...)
+> i) R$ 1.903,98 (mil, novecentos e três reais e noventa e oito centavos), por mês, a partir do mês de abril do ano-calendário de 2015;
+> VII - as contribuições para as entidades fechadas de previdência complementar de que trata o § 15 do art. 40 da Constituição Federal, cujo ônus tenha sido do contribuinte, destinadas a custear benefícios complementares assemelhados aos da Previdência Social.
+> § 1º A dedução permitida pelo inciso V aplica-se exclusivamente à base de cálculo relativa aos seguintes rendimentos, assegurada, nos demais casos, a dedução dos valores pagos a esse título, por ocasião da apuração da base de cálculo do imposto devido no ano-calendário, conforme disposto na alínea e do inciso II do art. 8o desta Lei:
+> I - do trabalho com vínculo empregatício ou de administradores; e
+> II - proventos de aposentados e pensionistas, quando a fonte pagadora for responsável pelo desconto e respectivo pagamento das contribuições previdenciárias.
+> § 2º Alternativamente às deduções de que trata o caput deste artigo, poderá ser utilizado desconto simplificado mensal, correspondente a 25% (vinte e cinco por cento) do valor máximo da faixa com alíquota zero da tabela progressiva mensal, caso seja mais benéfico ao contribuinte, dispensadas a comprovação da despesa e a indicação de sua espécie.
+
+> [!info]- Ponte
+> - [[P2 - Legislação Tributária Federal#IRPF: isenções previdenciárias — maiores de 65 anos e doenças graves (RIR/2018, art. 35, II e §§ 3º e 4º; Súmula STJ 627)]]: a isenção dos 65+ que vira a dedução mensal de R$ 1.903,98.
+> - [[P2 - Legislação Tributária Federal#IRPF: outros rendimentos tributáveis, acréscimo a descoberto e auxílio-creche (RIR/2018, art. 47)]]: o auxílio-creche que saiu da retenção.
+> - [[P2 - Legislação Tributária Federal#IRPF: trabalho não assalariado, transporte de carga/passageiros e garimpeiros (RIR/2018, arts. 38 a 40)]]: os percentuais de 10% e 60% do transporte que entram na base retida.
+
+### IRPF: carnê-leão e livro-caixa (RIR/2018, arts. 68, 69 e 118 a 121)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Recolhimento mensal obrigatório, o "carnê-leão" (IN RFB 1.500/2014, art. 53, p. 18–19):** antecipação do imposto **anual** feita pelo **próprio beneficiário**, quando não há fonte retentora no País. Hipóteses:
+  - rendimentos recebidos de **outras PF** sem retenção (aluguel, arrendamento, trabalho não assalariado, inclusive transporte de carga/passageiros e serviços com trator e máquinas);
+  - rendimentos de **fontes do exterior** (trabalho, aluguel, lucros e dividendos), transferidos ou não ao Brasil;
+  - **emolumentos e custas** de tabeliães, notários e oficiais, salvo se pagos **exclusivamente pelo erário**;
+  - serviços a **embaixadas, consulados, missões e organismos internacionais**.
+  - ⚠️ A pensão alimentícia saiu do rol da IN (p. 19: não é tributável, pela jurisprudência do STF), embora o RIR/2018, art. 118, II, ainda a liste.
+- **Deduções do carnê-leão (p. 19–21):** as mesmas da retenção mensal (pensão, dependente, previdência oficial, complementar e do servidor), **menos a parcela isenta dos 65+** e **mais o livro-caixa**. Alternativa: o mesmo desconto simplificado mensal de 25% (Lei 14.663/2023, p. 21).
+  - ⚠️ Previdência oficial, dependentes e pensão só se deduzem no carnê-leão se **não** tiverem sido deduzidos de rendimentos com retenção (RIR, art. 121, § 1º).
+- **Livro-caixa (RIR, arts. 68 e 69; IN 1.500, art. 104, p. 20):** só para quem recebe **trabalho não assalariado**, inclusive titulares de cartório e **leiloeiros**. Deduz: remuneração paga a terceiros **com vínculo empregatício** e encargos; emolumentos pagos a terceiros; despesas de **custeio** necessárias à receita e à manutenção da fonte produtora.
+  - **Não deduz:** depreciação de instalações, máquinas e equipamentos e arrendamento (*leasing*); **locomoção e transporte**, salvo **representante comercial autônomo**; rendimentos do transporte em veículo próprio e dos garimpeiros (arts. 39 e 40).
+  - Dedução limitada à **receita mensal**; o excesso passa aos meses seguintes **até dezembro**, <mark>sem transposição para o ano seguinte</mark> (art. 69).
+- **Prazo e multa (p. 22):** pagar até o último dia útil do **mês seguinte** ao do recebimento; quem não recolhe sofre **multa de 50%** do valor não pago (Lei 9.430/1996), **ainda que** a DIRPF não apure imposto a pagar. Os rendimentos do carnê-leão integram o ajuste anual, e o imposto pago é deduzido (art. 120).
+
+> [!quote]- Texto literal: RIR/2018, arts. 68, 69, 118, 120 e 121 (Planalto, vigente)
+> Art. 68. O contribuinte que perceber rendimentos do trabalho não assalariado, inclusive os titulares dos serviços notariais e de registro, a que se refere o art. 236 da Constituição, e os leiloeiros, poderão deduzir da receita decorrente do exercício da atividade (Lei nº 8.134, de 1990, art. 6º; e Lei nº 9.250, de 1995, art. 4º, caput, inciso I):
+> I - a remuneração paga a terceiros, desde que haja vínculo empregatício, e os encargos trabalhistas e previdenciários correspondentes;
+> II - os emolumentos pagos a terceiros; e
+> III - as despesas de custeio pagas, necessárias à percepção da receita e à manutenção da fonte produtora.
+> Parágrafo único. O disposto neste artigo não se aplica (Lei nº 8.134, de 1990, art. 6º, § 1º):
+> I - a quotas de depreciação de instalações, máquinas e equipamentos e a despesas de arrendamento;
+> II - a despesas com locomoção e transporte, exceto na hipótese de representante comercial autônomo; e
+> III - em relação aos rendimentos a que se referem os art. 39 e art. 40.
+>
+> Art. 69. As deduções de que trata o art. 68 não poderão exceder à receita mensal da atividade, permitido o cômputo do excesso de deduções nos meses seguintes, até dezembro do mesmo ano-calendário (Lei nº 8.134, de 1990, art. 6º, § 3º).
+> § 1º O excesso de deduções porventura existente no final do ano-calendário não será transposto para o ano seguinte (Lei nº 8.134, de 1990, art. 6º, § 3º).
+> § 2º O contribuinte deverá escriturar as receitas e as despesas em livro-caixa e comprovar a sua veracidade por meio de documentação idônea, mantida em seu poder, à disposição da fiscalização, enquanto não ocorrer a prescrição ou a decadência (Lei nº 8.134, de 1990, art. 6º, § 2º).
+> § 3º O livro-caixa de que trata o § 2º independerá de registro.
+>
+> Art. 118. Fica sujeita ao pagamento mensal do imposto sobre a renda a pessoa física que receber de outra pessoa física, ou de fontes situadas no exterior, rendimentos que não tenham sido tributados na fonte, no País, tais como (Lei nº 7.713, de 1988, art. 2º, art. 3º, § 1º, art. 8º e art. 9º; e Lei nº 9.430, de 1996, art. 24, § 2º, inciso IV):
+> I - os emolumentos e as custas dos serventuários da Justiça, como tabeliães, notários, oficiais públicos, entre outros, quando não forem remunerados exclusivamente pelo erário;
+> II - os rendimentos recebidos em dinheiro, a título de alimentos ou de pensões inclusive alimentos provisionais;
+> III - os rendimentos recebidos por residentes no País que prestem serviços a embaixadas, repartições consulares, missões diplomáticas ou técnicas, ou a organismos internacionais de que o País faça parte;
+> IV - os rendimentos de aluguéis recebidos de pessoas físicas;
+> V - os juros determinados de acordo com o disposto no art. 22 da Lei nº 9.430, de 1996, na forma estabelecida no art. 249;
+> VI - os rendimentos de prestação a pessoas físicas de serviços de transporte de carga ou de passageiros, observado o disposto no art. 39; e
+> VII - os rendimentos de prestação a pessoas físicas de serviços com trator, máquina de terraplenagem, colheitadeira e assemelhados, observado o disposto no § 1º do art. 39.
+>
+> Art. 120. Os rendimentos sujeitos à incidência mensal do imposto sobre a renda também integrarão a base de cálculo do referido imposto na declaração de ajuste anual e o imposto sobre a renda pago será deduzido do apurado nessa declaração (Lei nº 9.250, de 1995, art. 8º, caput, inciso I, e art. 12, caput, inciso V).
+>
+> Art. 121. Constitui base de cálculo sujeita à incidência mensal do imposto sobre a renda a diferença entre os rendimentos de que trata o art. 118 e as deduções previstas no inciso I do caput do art. 67, no art. 68, e no art. 70 ao art. 72, observado o disposto nos art. 39, art. 40 e art. 42 (Lei nº 7.713, de 1988, art. 2º, art. 3º, § 1º, e art. 8º; e Lei nº 9.250, de 1995, art. 4º).
+> § 1º As deduções a que se referem o inciso I do caput do art. 67 e os art. 71 e art. 72 somente poderão ser efetuadas quando não tiverem sido deduzidas de outros rendimentos sujeitos à tributação na fonte.
+> § 2º As deduções a que se refere o art. 68 aplicam-se somente aos rendimentos do trabalho não assalariado de que trata o art. 38 (Lei nº 8.134, de 1990, art. 6º).
+> § 3º Na hipótese de rendimentos recebidos em moeda estrangeira, as deduções serão convertidas para reais, por meio da utilização do valor do dólar dos Estados Unidos da América estabelecido para venda pelo Banco Central do Brasil para o último dia útil da primeira quinzena do mês anterior ao do pagamento do rendimento (Lei nº 9.250, de 1995, art. 5º, §2º).
+
+> [!tip]- Lupa: retenção na fonte × carnê-leão (quem paga a antecipação)
+> **A ideia em uma frase:** se quem paga é PJ (ou é PF empregadora), a fonte retém; se quem paga é PF sem vínculo ou alguém no exterior, o beneficiário recolhe sozinho.
+> **Passo a passo (inéditas das p. 22–23):** (1) **empregado doméstico** de PF → **retenção na fonte** pelo empregador PF, não carnê-leão (o trabalho assalariado é retido mesmo quando pago por PF). (2) **aluguel pago por PF** → carnê-leão; continua sendo regime **anual** (é antecipação), não definitivo. (3) **aluguel pago por PJ** → retenção na fonte **por antecipação**, também regime anual, não exclusiva.
+> **O erro clássico:** mandar o empregado doméstico ao carnê-leão; dizer que aluguel de PF é tributação definitiva ou que aluguel pago por PJ é exclusivo na fonte; deduzir a parcela isenta dos 65+ no carnê-leão.
+
+> [!info]- Ponte
+> - [[P2 - Legislação Tributária Federal#IRPF: aluguéis e *royalties* (RIR/2018, arts. 41 a 45)]]: o aluguel de PF é o caso típico de carnê-leão.
+> - [[P2 - Legislação Tributária Federal#IRPF: trabalho não assalariado, transporte de carga/passageiros e garimpeiros (RIR/2018, arts. 38 a 40)]]: os rendimentos que usam livro-caixa e os de transporte e garimpo, que não usam.
+> - [[P2 - Legislação Tributária Federal#IRPF: menores, outros incapazes e alimentos (RIR/2018, arts. 3º e 4º; STF, ADI 5.422)]]: a ADI 5.422, que tirou a pensão alimentícia do carnê-leão.
+
+### IRPF: recolhimento complementar, imposto pago no exterior e outras antecipações (RIR/2018, arts. 80, VII e VIII, e 115)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Cinco antecipações do imposto anual (p. 12):** retenções na fonte; carnê-leão; recolhimento complementar facultativo; imposto pago no exterior; outras antecipações. ⚠️ O imposto **exclusivo na fonte** **não** é antecipação (questão das p. 43–44). A Lei 15.270/2025 criou mais uma antecipação, só para altas rendas (p. 12).
+- **Recolhimento complementar, o "mensalão" (p. 23–24):** **facultativo**, até o último dia útil de **dezembro**. Serve a quem tem **várias fontes**: cada uma retém pouco ou nada, mas no ajuste a soma cai em faixa alta (exemplo da p. 24: R$ 1.500,00 de cada uma de duas empresas, sem retenção, somam R$ 36.000,00 no ano). Calcula-se com as **deduções do ajuste** e a **tabela anual**, menos as antecipações já feitas. Pode ser **retido por uma das fontes PJ** com **concordância escrita** do beneficiário; só se compensa com comprovante de retenção em nome dele.
+- **Imposto pago no exterior (RIR, art. 115, p. 24–25):** deduz-se do imposto anual o cobrado pelo país de origem, desde que haja **acordo ou convenção** (e o imposto **não** tenha sido restituído ou compensado lá) **ou reciprocidade**. Conversão: moeda → dólar pela autoridade do país de origem → reais pelo dólar de **compra** do Bacen do último dia útil da **1ª quinzena do mês anterior** ao recebimento.
+  - <mark>Teto da dedução: a diferença entre o imposto calculado com e sem os rendimentos do exterior</mark> (art. 115, § 1º).
+- **Outras antecipações (IN 1.500, art. 80, XI e XII, p. 25–26):**
+  - **IRRF de 0,005% sobre ganhos líquidos** em bolsa (regime definitivo): o saldo retido que sobra, depois de deduzido do imposto do mês, compensado nos meses seguintes e com o ganho de capital na alienação de ações, pode ser compensado no ajuste anual.
+  - **RRA de anos anteriores:** tributação **exclusiva na fonte** em separado, mas o contribuinte pode optar, de forma **irretratável**, por levá-los ao ajuste anual; aí o imposto retido vira antecipação.
+
+> [!quote]- Texto literal: RIR/2018, arts. 80, VII e VIII, e § 3º, e 115 (Planalto, vigente)
+> Art. 80. Do imposto sobre a renda apurado na forma estabelecida no art. 79, poderão ser deduzidos (...):
+> VII - o imposto sobre a renda retido na fonte ou o pago, inclusive a título de recolhimento complementar, correspondente aos rendimentos incluídos na base de cálculo;
+> VIII - o imposto sobre a renda pago no exterior, observado o disposto no art. 115; e
+> § 3º O imposto sobre a renda retido na fonte somente poderá ser deduzido na declaração de ajuste anual se o contribuinte possuir comprovante de retenção emitido em seu nome pela fonte pagadora dos rendimentos, ressalvado o disposto nos § 1º e § 2º do art. 6º e no § 1º do art. 7º (Lei nº 7.450, de 23 de dezembro de 1985, art. 55).
+>
+> Art. 115. As pessoas físicas que declararem rendimentos provenientes de fontes situadas no exterior poderão deduzir, do imposto apurado na forma estabelecida no art. 79, o cobrado pela nação de origem daqueles rendimentos, desde que (Lei nº 4.862, de 1965, art. 5º; Lei nº 5.172, de 1966 - Código Tributário Nacional, art. 98; e Lei nº 9.250, de 1995, art. 12, caput, inciso VI):
+> I - em conformidade com o previsto em acordo ou convenção internacional firmado com o país de origem dos rendimentos, quando não houver sido restituído ou compensado naquele país; ou
+> II - haja reciprocidade de tratamento em relação aos rendimentos produzidos no País.
+> § 1º A dedução não poderá exceder a diferença entre o imposto sobre a renda calculado com a inclusão daqueles rendimentos e o imposto sobre a renda devido sem a inclusão dos mesmos rendimentos.
+> § 2º O imposto pago no exterior será convertido em reais por meio da utilização do valor do dólar dos Estados Unidos da América estabelecido para compra pelo Banco Central do Brasil para o último dia útil da primeira quinzena do mês anterior ao do recebimento do rendimento (Lei nº 9.250, de 1995, art. 6º).
+
+> [!tip]- Lupa: o teto da compensação do imposto pago lá fora
+> **A ideia em uma frase:** o Brasil devolve, no máximo, o imposto que ele próprio cobraria sobre aquela renda estrangeira.
+> **Passo a passo (exemplo da p. 25):** pagou R$ 1.000,00 de imposto no exterior. (1) calcule o IR só com a renda do Brasil; (2) calcule de novo somando a renda do exterior; (3) a diferença é o teto. Se a inclusão aumenta o imposto em **R$ 1.200,00**, deduz os R$ 1.000,00 inteiros; se aumenta em **R$ 800,00**, deduz só R$ 800,00.
+> **O erro clássico:** deduzir todo o imposto estrangeiro sempre; aceitar a dedução sem acordo nem reciprocidade; esquecer que imposto restituído ou compensado lá fora não se deduz aqui.
+
+> [!info]- Ponte
+> - [[P2 - Legislação Tributária Federal#IRPF: rendimentos recebidos acumuladamente — RRA (RIR/2018, arts. 49 e 702 a 705)]]: a opção irretratável pelo ajuste anual que transforma o IRRF do RRA em antecipação.
+> - [[P2 - Legislação Tributária Federal#IRPF: contribuintes, residentes × não residentes e regimes de apuração (RIR/2018, arts. 1º e 2º; IN SRF 208/2002)]]: a universalidade, que faz o residente declarar a renda do exterior (questão FGV 2024 da italiana com apartamento em Roma).
+
+### IRPF: base de cálculo anual, pensão, dependentes e contribuições previdenciárias (Lei 9.250/1995, arts. 8º e 35; RIR/2018, arts. 66, 71, 75 e 76)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Base anual (Lei 9.250, art. 8º; RIR, art. 76, p. 11 e 27–30):** <mark>soma dos rendimentos do ano, exceto isentos, não tributáveis, exclusivos na fonte e definitivos, menos as deduções legais</mark>. O resultado **positivo da atividade rural** entra na base (Lei 9.250, art. 9º). No regime anual, o fato gerador se aperfeiçoa em **31/12**; a DIRPF vai até o último dia útil de **abril** (p. 11 e 27).
+- **Oito deduções da base anual (p. 27 e 30):** pensão alimentícia; valor fixo por dependente; previdência oficial; previdência complementar (inclusive PGBL) e FAPI; previdência complementar do servidor; livro-caixa; instrução; médicas.
+  - ⚠️ **Parcela isenta dos 65+:** a Lei 9.250 (art. 8º, § 1º) a tira da **soma dos rendimentos**; a IN RFB 1.500/2014 (art. 72) a lista como **dedução**. A banca pode cobrar de um jeito ou de outro (p. 27–28).
+- **Comprovação e glosa (RIR, art. 66, p. 30–31):** toda dedução depende de comprovação ou justificação a juízo da autoridade; o contribuinte é intimado, salvo se o Fisco já tiver elementos para lançar. <mark>Dedução glosada não se restabelece depois que o ato se torna irrecorrível na esfera administrativa.</mark>
+- **Pensão alimentícia (p. 31):** só em **dinheiro**, por decisão judicial, acordo homologado ou **escritura pública**, inclusive provisionais. ⚠️ É vedado deduzir pensão e dependente da **mesma pessoa**, salvo mudança da dependência no ano (p. 32).
+- **Dependentes (Lei 9.250, art. 35; R$ 2.275,08 por dependente no ano, p. 31–32):** sem limite de quantidade.
+
+Quem pode ser dependente (Lei 9.250, art. 35; p. 31–32):
+
+| Quem | Condição |
+| --- | --- |
+| Cônjuge | — |
+| Companheiro(a), inclusive homoafetivo | vida em comum **> 5 anos**, ou menos se houver filho |
+| Filho(a) ou enteado(a) | até **21 anos**, até **24** se cursa superior ou escola técnica de 2º grau, ou qualquer idade se incapacitado para o trabalho |
+| Menor pobre | até **21 anos**, criado e educado com **guarda judicial** |
+| Irmão, neto ou bisneto sem arrimo dos pais | até **21 anos** com **guarda judicial** (até 24 se estudante), ou qualquer idade se incapacitado |
+| Pais, avós ou bisavós | sem rendimentos, tributáveis ou não, acima do **limite de isenção mensal** |
+| Absolutamente incapaz | do qual o contribuinte seja **tutor ou curador** |
+
+  - Dependente comum do casal: um **ou** outro cônjuge, nunca os dois. Filhos de pais separados: quem tem a guarda judicial ou por acordo homologado.
+- **Contribuições previdenciárias (RIR, art. 75, p. 33–34):**
+  - **Oficial (RGPS/RPPS):** <mark>sem limite</mark>.
+  - **Complementar e FAPI (inclusive PGBL):** limite de **12%** dos rendimentos tributáveis do ajuste, **condicionado** a contribuir também para o RGPS ou RPPS. Ficam fora dessa condição, mas não do limite de 12%, os **aposentados e pensionistas** (p. 33).
+  - **Complementar do servidor (CF, art. 40, § 15):** os 12% **não** se aplicam enquanto a contribuição se limitar à **alíquota do ente patrocinador** (ex.: patrocinador com 15% → o servidor deduz os 15%); o excedente entra no limite conjunto de 12% (art. 75, §§ 3º e 4º).
+  - O limite de 12% vale **só no ajuste anual**; na base mensal a dedução é ilimitada (p. 34).
+- **Livro-caixa no ajuste (p. 34):** as despesas deduzidas mês a mês no carnê-leão também vão ao ajuste anual.
+
+> [!quote]- Texto literal: Lei 9.250/1995, arts. 8º, caput, I, e § 1º, 9º e 35; RIR/2018, arts. 66 e 75 (Planalto, vigente)
+> Lei 9.250/1995, Art. 8º A base de cálculo do imposto devido no ano-calendário será a diferença entre as somas: I - de todos os rendimentos percebidos durante o ano-calendário, exceto os isentos, os não-tributáveis, os tributáveis exclusivamente na fonte e os sujeitos à tributação definitiva; II - das deduções relativas: (...)
+> c) à quantia, por dependente, de: (...) 9. R$ 2.275,08 (dois mil, duzentos e setenta e cinco reais e oito centavos) a partir do ano-calendário de 2015;
+> d) às contribuições para a Previdência Social da União, dos Estados, do Distrito Federal e dos Municípios;
+> e) às contribuições para as entidades de previdência privada domiciliadas no País, cujo ônus tenha sido do contribuinte, destinadas a custear benefícios complementares assemelhados aos da Previdência Social;
+> f) às importâncias pagas a título de pensão alimentícia em face das normas do Direito de Família, quando em cumprimento de decisão judicial, inclusive a prestação de alimentos provisionais, de acordo homologado judicialmente, ou de escritura pública a que se refere o art. 1.124-A da Lei no 5.869, de 11 de janeiro de 1973 - Código de Processo Civil;
+> g) às despesas escrituradas no Livro Caixa, previstas nos incisos I a III do art. 6º da Lei nº 8.134, de 27 de dezembro de 1990, no caso de trabalho não-assalariado, inclusive dos leiloeiros e dos titulares de serviços notariais e de registro.
+> i) às contribuições para as entidades fechadas de previdência complementar de que trata o § 15 do art. 40 da Constituição Federal, cujo ônus tenha sido do contribuinte, destinadas a custear benefícios complementares assemelhados aos da Previdência Social.
+> § 1º A quantia correspondente à parcela isenta dos rendimentos provenientes de aposentadoria e pensão, transferência para a reserva remunerada ou reforma, pagos pela Previdência Social da União, dos Estados, do Distrito Federal e dos Municípios, por qualquer pessoa jurídica de direito público interno, ou por entidade de previdência privada, representada pela soma dos valores mensais computados a partir do mês em que o contribuinte completar sessenta e cinco anos de idade, não integrará a soma de que trata o inciso I.
+>
+> Art. 9º O resultado da atividade rural, apurado na forma da Lei nº 8.023, de 12 de abril de 1990, com as alterações posteriores, quando positivo, integrará a base de cálculo do imposto definida no artigo anterior.
+>
+> RIR/2018, Art. 71, § 1º Poderão ser considerados como dependentes, observado o disposto no § 3º do art. 3º e no parágrafo único do art. 4º (Lei nº 9.250, de 1995, art. 35):
+> I - o cônjuge;
+> II - o companheiro ou a companheira, desde que haja vida em comum por mais de cinco anos ou por período menor se da união resultou filho;
+> III - a filha, o filho, a enteada ou o enteado, até vinte e um anos, ou de qualquer idade quando incapacitado física ou mentalmente para o trabalho;
+> IV - o menor pobre, até vinte e um anos, que o contribuinte crie e eduque e do qual detenha a guarda judicial;
+> V - o irmão, o neto ou o bisneto, sem arrimo dos pais, até vinte e um anos, desde que o contribuinte detenha a guarda judicial, ou de qualquer idade quando incapacitado física ou mentalmente para o trabalho;
+> VI - os pais, os avós ou os bisavós, desde que não aufiram rendimentos, tributáveis ou não, superiores ao limite de isenção mensal; e
+> VII - o absolutamente incapaz, do qual o contribuinte seja tutor ou curador.
+> § 2º Os dependentes a que referem os incisos III e V do § 1º poderão ser assim considerados quando maiores até vinte e quatro anos de idade, se ainda estiverem cursando ensino superior ou escola técnica de segundo grau (Lei nº 9.250, de 1995, art. 35, § 1º).
+> § 3º Os dependentes comuns poderão, opcionalmente, ser considerados por qualquer um dos cônjuges (Lei nº 9.250, de 1995, art. 35, § 2º).
+> § 4º Na hipótese de filhos de pais separados, poderão ser considerados dependentes aqueles que ficarem sob a guarda do contribuinte, em cumprimento de decisão judicial ou de acordo homologado judicialmente (Lei nº 9.250, de 1995, art. 35, § 3º).
+> § 5º É vedada a dedução concomitante do montante referente ao mesmo dependente, na determinação da base de cálculo do imposto sobre a renda, por mais de um contribuinte (Lei nº 9.250, de 1995, art. 35, § 4º).
+>
+> RIR/2018, Art. 66. As deduções ficam sujeitas à comprovação ou à justificação, a juízo da autoridade lançadora (Decreto-Lei nº 5.844, de 1943, art. 11, § 3º).
+> § 1º O sujeito passivo será intimado a apresentar, no prazo estabelecido na intimação, esclarecimentos ou documentos sobre inconsistências ou indícios de irregularidade fiscal detectados nas revisões de declarações, exceto quando a autoridade fiscal dispuser de elementos suficientes para a constituição do crédito tributário.
+> § 2º As deduções glosadas por falta de comprovação ou de justificação não poderão ser restabelecidas depois que o ato se tornar irrecorrível na esfera administrativa (Decreto-Lei nº 5.844, de 1943, art. 11, § 5º).
+>
+> RIR/2018, Art. 75. Na determinação da base de cálculo do imposto sobre a renda devido na declaração de ajuste anual poderão ser deduzidas as contribuições para (...):
+> I - a previdência social da União, dos Estados, do Distrito Federal e dos Municípios;
+> II - as entidades de previdência privada domiciliadas no País, cujo ônus tenha sido do contribuinte, destinadas a custear benefícios complementares assemelhados aos da previdência social e para o FAPI, cujo ônus seja da pessoa física e o titular ou o quotista seja o próprio declarante ou o seu dependente; e
+> III - as contribuições para as entidades fechadas de previdência complementar de natureza pública de que trata o § 15 do art. 40 da Constituição, cujo ônus tenha sido do contribuinte, destinadas a custear benefícios complementares assemelhados aos da previdência social.
+> § 1º As deduções previstas no inciso II do caput ficam condicionadas ao recolhimento, também, de contribuições para o Regime Geral de Previdência Social ou, quando for o caso, para Regime Próprio de Previdência Social dos servidores titulares de cargo efetivo da União, dos Estados, do Distrito Federal ou dos Municípios, observada a contribuição mínima, e limitadas a doze por cento do total dos rendimentos computados na determinação da base de cálculo do imposto sobre a renda devido na declaração de ajuste anual (Lei Complementar nº 109, de 2001, art. 69, caput; Lei nº 9.532, de 1997, art. 11; e Medida Provisória nº 2.158-35, de 2001, art. 61).
+> § 2º É vedada a utilização da dedução das contribuições para o FAPI na hipótese de resgates na carteira de Fundos para mudança das aplicações entre Fundos instituídos pela Lei nº 9.477, de 1997, ou para aquisição de renda junto às instituições privadas de previdência e seguradoras que operam com esse produto (Lei nº 9.477, de 1997, art. 12, caput e parágrafo único).
+> § 3º As deduções relativas às contribuições para entidades de previdência complementar a que se refere o inciso III do caput, desde que limitadas à alíquota de contribuição do ente público patrocinador, não se sujeitam ao limite previsto no § 1º (Lei nº 9.532, de 1997, art. 11, § 6º).
+> § 4º Os valores de contribuição excedentes àqueles a que se refere o § 3º poderão ser deduzidos, desde que seja observado o limite conjunto de dedução estabelecido no § 1º (Lei nº 9.532, de 1997, art. 11, § 7º).
+
+> [!tip]- Lupa: os 12% da previdência complementar
+> **A ideia em uma frase:** o INSS ou o RPPS se deduz inteiro; a previdência privada só até 12% da renda tributável e só para quem também contribui ao regime oficial.
+> **Passo a passo:** (1) previdência **oficial** → dedução integral (servidor com 11%, 13% ou 15% sobre R$ 25.000,00 deduz tudo, p. 33). (2) **PGBL/FAPI** → some até **12%** dos rendimentos tributáveis do ajuste, e só se houver contribuição ao RGPS/RPPS (o aposentado está dispensado dessa condição, não do teto). (3) **Funpresp e similares** → até a alíquota do patrocinador não há teto de 12%; o que passar disso disputa o teto conjunto de 12%.
+> **O erro clássico:** limitar a previdência oficial a 12%; aplicar o teto de 12% na retenção mensal; estender os 12% ao VGBL (que não se deduz).
+
+> [!info]- Ponte
+> - [[P2 - Legislação Tributária Federal#IRPF: previdência complementar — PGBL × VGBL e regime regressivo (Lei 11.053/2004, art. 1º; Lei 14.803/2024)]]: por que só o PGBL entra nos 12%.
+> - [[P2 - Legislação Tributária Federal#IRPF: menores, outros incapazes e alimentos (RIR/2018, arts. 3º e 4º; STF, ADI 5.422)]]: pensão dedutível para quem paga, não tributável para quem recebe; e o menor como dependente (questão FGV Senado 2022).
+> - [[P2 - Legislação Tributária Federal#IRPF: sociedade conjugal, união estável, separação de fato e dissolução (RIR/2018, arts. 5º a 8º)]]: dependentes comuns e declaração em separado.
+
+### IRPF: despesas com instrução × despesas médicas (Lei 9.250/1995, art. 8º, II, "a" e "b", e §§ 2º e 3º; RIR/2018, arts. 73 e 74)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Instrução (RIR, art. 74, p. 34–36):** pagamentos a **estabelecimentos de ensino**, do contribuinte e dos dependentes, até o **limite anual individual de R$ 3.561,50** (desde 2015): educação infantil (creche e pré-escola), fundamental, médio, superior (graduação e pós: especialização, mestrado, doutorado) e profissional (técnico e tecnológico).
+  - **Não é instrução (IN RFB 1.500/2014, art. 92, p. 35):** uniforme, material e transporte escolar; dissertação e tese; livros, enciclopédias e revistas; aulas de **música, dança, natação, ginástica, tênis, pilotagem, informática**; **cursinho** para concurso ou vestibular; **idiomas**; entidades de menores desvalidos; APM; crédito educativo.
+  - Especialização só se for **inerente à formação profissional** de quem a cursa (p. 35).
+  - <mark>O excesso de um dependente não passa para outro</mark>, nem na mesma declaração (art. 74, § 1º).
+  - Menor pobre que o contribuinte **apenas eduque** (sem guarda): despesa não dedutível (art. 74, § 2º).
+- **Médicas (RIR, art. 73, p. 36–37):** médicos, dentistas, psicólogos, fisioterapeutas, fonoaudiólogos, terapeutas ocupacionais, hospitais, exames, radiologia, aparelhos e próteses ortopédicas e dentárias, e **planos de saúde**. <mark>Sem limite de valor.</mark> Só o tratamento do contribuinte e dos dependentes.
+  - **Não dedutíveis (orientações da RFB citadas, p. 36):** exame de **DNA**; **medicamentos**, salvo na conta do hospital; internação domiciliar, salvo na fatura de estabelecimento hospitalar; plano de saúde de cônjuge ou filho que declaram em separado; despesa **ressarcida** ou coberta por seguro (no ressarcimento parcial, deduz só o não ressarcido).
+  - Instrução de **pessoa com deficiência** em entidade própria, com laudo, conta como despesa **médica** (art. 73, § 3º).
+- **Alimentandos (Lei 9.250, art. 8º, § 3º, p. 35–37):** despesas médicas e de educação pagas pelo alimentante por decisão judicial, acordo homologado ou escritura **deduzem-se no ajuste** (educação dentro do limite), não como pensão na base mensal (RIR, art. 72, §§ 4º e 5º).
+- ⚠️ Instrução e médicas <mark>só se deduzem no ajuste anual</mark>, nunca na retenção mensal nem no carnê-leão (p. 36–37).
+
+> [!quote]- Texto literal: RIR/2018, arts. 73 e 74 (Planalto, vigente; incisos de anos anteriores omitidos)
+> Art. 73. Na determinação da base de cálculo do imposto sobre a renda devido na declaração de ajuste anual, poderão ser deduzidos os pagamentos efetuados, no ano-calendário, a médicos, dentistas, psicólogos, fisioterapeutas, fonoaudiólogos, terapeutas ocupacionais e hospitais, e as despesas com exames laboratoriais, serviços radiológicos, aparelhos ortopédicos e próteses ortopédicas e dentárias (Lei nº 9.250, de 1995, art. 8º, caput, inciso II, alínea “a”).
+> § 1º Para fins do disposto neste artigo (Lei nº 9.250, de 1995, art. 8º, § 2º):
+> I - aplica-se, também, aos pagamentos efetuados a empresas domiciliadas no País destinados à cobertura de despesas com hospitalização, médicas e odontológicas, e a entidades que assegurem direito de atendimento ou ressarcimento de despesas da mesma natureza;
+> II - restringe-se aos pagamentos efetuados pelo contribuinte relativos ao próprio tratamento e ao de seus dependentes;
+> III - limita-se aos pagamentos especificados e comprovados, com indicação do nome, do endereço e do número de inscrição no CPF ou no CNPJ de quem os recebeu, e, na falta de documentação, ser feita indicação do cheque nominativo pelo qual foi efetuado o pagamento;
+> IV - não se aplica às despesas ressarcidas por entidade de qualquer espécie ou cobertas por contrato de seguro; e
+> V - na hipótese de despesas com aparelhos ortopédicos e próteses ortopédicas e dentárias, exige-se a comprovação com receituário médico e nota fiscal em nome do beneficiário.
+> § 2º Na hipótese de pagamentos realizados no exterior, a conversão em moeda nacional será feita por meio da utilização do valor do dólar dos Estados Unidos da América, estabelecido para venda pelo Banco Central do Brasil para o último dia útil da primeira quinzena do mês anterior ao do pagamento.
+> § 3º Consideram-se dedutíveis como despesas médicas os pagamentos relativos à instrução de pessoa com deficiência física ou mental, desde que a deficiência seja atestada em laudo médico e que o pagamento seja efetuado a entidades destinadas a pessoas com deficiência física ou mental.
+> § 4º As despesas de internação em estabelecimento para tratamento geriátrico somente poderão ser deduzidas se o estabelecimento for qualificado como hospital, nos termos da legislação específica.
+> § 5º As despesas médicas dos alimentandos, quando realizadas pelo alimentante em decorrência de cumprimento de decisão judicial ou de acordo homologado judicialmente, ou de escritura pública a que se refere o art. 733 da Lei nº 13.105, de 2015 - Código de Processo Civil, poderão ser deduzidas pelo alimentante na determinação da base de cálculo da declaração de ajuste anual (Lei nº 9.250, de 1995, art. 8º, § 3º).
+>
+> Art. 74. Na determinação da base de cálculo do imposto sobre a renda devido na declaração de ajuste anual, poderão ser deduzidos os pagamentos de despesas com instrução do contribuinte e de seus dependentes, efetuados a estabelecimentos de ensino, relativamente à educação infantil, ao ensino fundamental, ao ensino médio, à educação superior, e à educação profissional, até o limite anual individual de (Lei nº 9.250, de 1995, art. 8º, caput, inciso II, alínea “b”): (...)
+> VI - R$ 3.561,50 (três mil, quinhentos e sessenta e um reais e cinquenta centavos), a partir do ano-calendário de 2015.
+> § 1º É vedada a transferência de valor de despesas superior ao limite individual de uma pessoa física para outra (Lei nº 9.250, de 1995, art. 8º, caput, inciso II, alínea “b”).
+> § 2º Não serão dedutíveis as despesas com educação do menor considerado pobre que o contribuinte apenas eduque (Lei nº 9.250, de 1995, art. 35, caput, inciso IV).
+> § 3º As despesas de educação dos alimentandos, quando realizadas pelo alimentante em decorrência de cumprimento de decisão judicial ou de acordo homologado judicialmente, ou de escritura pública a que se refere o art. 733 da Lei nº 13.105, de 2015 - Código de Processo Civil, poderão ser deduzidas pelo alimentante na determinação da base de cálculo, observados os limites previstos neste artigo (Lei nº 9.250, de 1995, art. 8º, § 3º).
+> § 4º Para fins do disposto neste artigo, também são considerados estabelecimentos:
+> I - de educação infantil - as creches e as pré-escolas;
+> II - de educação superior - os cursos de graduação e de pós-graduação; e
+> III - de educação profissional - os cursos de ensino técnico e de ensino tecnológico.
+> § 5º Para fins do disposto no § 4º, são considerados cursos de pós-graduação:
+> I - a especialização;
+> II - o mestrado; e
+> III - o doutorado.
+
+> [!tip]- Lupa: instrução × médica (onde a banca troca as categorias)
+> **A ideia em uma frase:** instrução tem teto por pessoa e lista fechada de níveis de ensino; médica não tem teto, mas exige pagamento a profissional ou hospital e não cobre remédio de farmácia.
+> **Passo a passo:** (1) é curso? Veja se é um dos níveis formais (infantil a pós, técnico): inglês, natação, música e cursinho estão **fora**. (2) é saúde? Profissional da lista, hospital, exame, prótese ou plano → **dentro**, sem limite; farmácia e DNA → **fora**. (3) houve reembolso? Deduz só o que não voltou.
+> **O erro clássico:** pôr limite nas despesas médicas; aceitar curso de idiomas ou cursinho como instrução; somar a sobra do limite de um filho ao do outro; deduzir instrução ou médica na base mensal; tratar instrução como dedução **do imposto** (é da base de cálculo, questão das p. 42–43).
+
+> [!info]- Ponte
+> - [[P2 - Legislação Tributária Federal#IRPF: menores, outros incapazes e alimentos (RIR/2018, arts. 3º e 4º; STF, ADI 5.422)]]: os alimentandos, cujas despesas médicas e de educação o alimentante deduz.
+
+### IRPF: desconto simplificado anual e cálculo pela tabela progressiva (Lei 9.250/1995, art. 10; RIR/2018, art. 79)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Desconto simplificado (Lei 9.250, art. 10, p. 28 e 37):** opção por reduzir a base em **20%** dos rendimentos tributáveis, <mark>limitado a R$ 17.640,00 a partir do ano-calendário de 2026</mark> (R$ 16.754,34 de 2015 a 2025), sem comprovar despesa.
+  - **Substitui todas as deduções** da base e **impede as deduções do imposto** (incentivos), que só valem no modelo completo (p. 37 e 39).
+  - Pode ser usado **qualquer que seja a renda** (até quem ganha R$ 1.000.000,00 no ano, p. 37).
+  - <mark>Não justifica acréscimo patrimonial</mark>: o valor deduzido é considerado **rendimento consumido** (art. 10, p. u.).
+  - ⚠️ O RIR/2018, art. 77, ainda traz o teto de R$ 16.754,34: o valor de 2026 está na Lei 9.250, art. 10, X, incluído pela Lei 15.270/2025.
+- **Cálculo do imposto anual (p. 38–39):** (1) enquadrar a base na faixa da tabela anual; (2) multiplicar pela alíquota; (3) subtrair a **parcela a deduzir**, que escalona a progressividade. A tabela anual é a **soma das tabelas mensais** do ano (RIR, art. 79).
+- **Sequência do ajuste (p. 28):** rendimentos tributáveis − deduções legais **ou** desconto simplificado = base → tabela anual → − deduções do imposto (incentivos) → − antecipações = **a pagar ou a restituir**. A redução da Lei 15.270/2025 entra depois da tabela (ver o heading da redução).
+
+> [!quote]- Texto literal: Lei 9.250/1995, art. 10 (Planalto, vigente; incisos de 2007 a 2014 omitidos); RIR/2018, art. 79
+> Art. 10. O contribuinte poderá optar por desconto simplificado, que substituirá todas as deduções admitidas na legislação, correspondente à dedução de 20% (vinte por cento) do valor dos rendimentos tributáveis na Declaração de Ajuste Anual, independentemente do montante desses rendimentos, dispensadas a comprovação da despesa e a indicação de sua espécie, limitada a: (...)
+> IX - R$ 16.754,34 (dezesseis mil, setecentos e cinquenta e quatro reais e trinta e quatro centavos) a partir do ano-calendário de 2015 até o ano-calendário de 2025; e (Redação dada pela Lei nº 15.270, de 2025)
+> X - R$ 17.640,00 (dezessete mil, seiscentos e quarenta reais) a partir do ano-calendário de 2026. (Redação dada pela Lei nº 15.270, de 2025)
+> Parágrafo único. O valor deduzido não poderá ser utilizado para comprovação de acréscimo patrimonial, sendo considerado rendimento consumido.
+>
+> RIR/2018, Art. 79. O imposto sobre a renda devido na declaração de ajuste anual incidente sobre os rendimentos de pessoas físicas será calculado de acordo com a tabela progressiva anual correspondente à soma das tabelas progressivas mensais vigentes nos meses de cada ano-calendário (Lei nº 11.482, de 2007, art. 1º, parágrafo único).
+
+> [!tip]- Lupa: a conta do ajuste com desconto simplificado
+> **A ideia em uma frase:** tira 20% (até o teto), acha a faixa, multiplica e subtrai a parcela fixa.
+> **Passo a passo (exemplo da p. 39, sem incentivos nem antecipações):** rendimentos de R$ 317.740,00. (1) 20% daria R$ 63.548,00, mas o teto é **R$ 17.640,00** → base = **R$ 300.100,00**. (2) faixa de 27,5%: 300.100,00 × 27,5% = 82.527,50. (3) − 10.904,66 = **R$ 71.622,84** de imposto.
+> **O erro clássico:** aplicar 20% sem o teto; usar a tabela mensal no ajuste; usar o desconto simplificado e ainda deduzir doações ao Fundo da Criança; usar o desconto para justificar aumento de patrimônio.
+
+> [!info]- Ponte
+> - [[P2 - Legislação Tributária Federal#IRPF: outros rendimentos tributáveis, acréscimo a descoberto e auxílio-creche (RIR/2018, art. 47)]]: o acréscimo patrimonial a descoberto, que o desconto simplificado não ajuda a justificar.
+
+### IRPF: deduções do imposto a título de incentivo, saldo e quotas (Lei 9.250/1995, arts. 12 a 14; RIR/2018, arts. 80 e 917)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Deduções do imposto, não da base (p. 39–41):** só no **modelo completo**. ⚠️ Instrução é dedução da **base**, não do imposto (questão das p. 42–43). A contribuição patronal do **empregador doméstico** só se deduziu até o ano-calendário de **2018** (Lei 9.250, art. 12, VII; questão das p. 42–43).
+
+Incentivos e vigência para o ano-calendário de 2026 (p. 39–41):
+
+| # | Incentivo | Vigência |
+| --- | --- | --- |
+| 1 | Fundos dos Direitos da **Criança e do Adolescente** | sem prazo final |
+| 2 | Fundos da **Pessoa Idosa** | sem prazo final |
+| 3 | Projetos culturais (**Pronac**) | sem prazo final |
+| 4 | **Audiovisual** (quotas, patrocínio, Funcines) | até o exercício de 2030, ano-calendário de 2029 |
+| 5 | **Desporto e paradesporto** | sem prazo final na redação vigente |
+| 6 | **Pronon** | expirado para 2026 (valeu até o ano-calendário de 2025), salvo prorrogação |
+| 7 | **Pronas/PCD** | expirado para 2026 (valeu até o ano-calendário de 2025), salvo prorrogação |
+| 8 | **Reciclagem e resíduos sólidos** | do ano-calendário de 2023 ao de 2027 |
+
+- **Fundos da Criança (p. 41):** só doação feita **diretamente ao fundo** controlado pelo conselho; doação a orfanato não se deduz.
+- **Limites (p. 41–42):** itens 1 a 4 → até **6%** do imposto; itens 1 a 5 → até **7%** (o desporto ocupa o espaço de 6% a 7%); item 1 feito **direto na DAA** → até **3%**, dentro dos 6%; itens 6 e 7 → **1% cada**, fora dos limites globais; item 8 → sem limite global expresso na redação atual (IN RFB 2.299/2025).
+- **Saldo e quotas (Lei 9.250, arts. 13 e 14; RIR, art. 917, p. 42):** saldo positivo pago até o último dia útil do mês da entrega (abril); ou em até **8 quotas** iguais, mensais e sucessivas: nenhuma quota abaixo de **R$ 50,00**, imposto abaixo de **R$ 100,00** pago de uma vez, **1ª quota (ou quota única) no mês da entrega**, as demais com **Selic** acumulada mais **1%** no mês do pagamento (questão CESPE PF 2025, p. 82).
+
+> [!warning]- Divergência: limite de 6% × 7%
+> O PDF (p. 41–42) põe o desporto num degrau de 6% a 7%, citando a IN RFB 1.500/2014, art. 80, nas redações das INs 2.141/2023 e 2.299/2025 (não conferidas na fonte oficial). O RIR/2018, art. 80, § 1º, ainda soma os incisos I a V, **com** o desporto, no limite de 6%. A Lei 9.250, art. 12, § 1º, no Planalto, ainda fala em 12%, valor reduzido depois por leis posteriores (Lei 9.532/1997, art. 22, citada no próprio RIR). Antes de usar os 7% como lastro, conferir a IN RFB 1.500 atualizada e a Lei 11.438/2006.
+
+> [!quote]- Texto literal: Lei 9.250/1995, arts. 12, 13 e 14; RIR/2018, art. 80, §§ 1º e 4º (Planalto, vigente)
+> Lei 9.250/1995, Art. 12. Do imposto apurado conforme a tabela progressiva anual, poderão ser deduzidos: (Redação dada pela Lei nº 15.270, de 2025)
+> I - as contribuições feitas aos Fundos controlados pelos Conselhos Municipais, Estaduais e Nacional dos Direitos da Criança e do Adolescente e pelos Conselhos Municipais, Estaduais e Nacional do Idoso;
+> II - as contribuições efetivamente realizadas em favor de projetos culturais, aprovados na forma da regulamentação do Programa Nacional de Apoio à Cultura - PRONAC, instituído pelo art. 1º da Lei nº 8.313, de 23 de dezembro de 1991;
+> III - os investimentos feitos a título de incentivo às atividades audiovisuais, na forma e condições previstas nos arts. 1º e 4º da Lei nº 8.685, de 20 de julho de 1993;
+> IV - (VETADO)
+> V - o imposto retido na fonte ou o pago, inclusive a título de recolhimento complementar, correspondente aos rendimentos incluídos na base de cálculo;
+> VI - o imposto pago no exterior de acordo com o previsto no art. 5º da Lei nº 4.862, de 29 de novembro de 1965.
+> VII - até o exercício de 2019, ano-calendário de 2018, a contribuição patronal paga à Previdência Social pelo empregador doméstico incidente sobre o valor da remuneração do empregado; e
+> VIII - doações e patrocínios diretamente efetuados por pessoas físicas no âmbito do Programa Nacional de Apoio à Atenção Oncológica - PRONON e do Programa Nacional de Apoio à Atenção da Saúde da Pessoa com Deficiência - PRONAS/PCD, previamente aprovados pelo Ministério da Saúde.
+> § 1º A soma das deduções a que se referem os incisos I a IV não poderá reduzir o imposto devido em mais de doze por cento.
+>
+> Art. 13. A soma dos montantes determinados na forma prevista nos arts. 12 e 16-A desta Lei constituirá, na declaração de ajuste anual, se positiva, saldo do imposto a pagar e, se negativa, valor a ser restituído. (Redação dada pela Lei nº 15.270, de 2025)
+> Parágrafo único. Quando positivo, o saldo do imposto deverá ser pago até o último dia útil do mês fixado para a entrega da declaração de rendimentos.
+>
+> Art. 14. À opção do contribuinte, o saldo do imposto a pagar poderá ser parcelado em até 8 (oito) quotas iguais, mensais e sucessivas, observado o seguinte: I - nenhuma quota será inferior a R$ 50,00 (cinqüenta reais), e o imposto de valor inferior a R$ 100,00 (cem reais) será pago de uma só vez; II - a primeira quota deverá ser paga no mês fixado para a entrega da declaração de rendimentos;
+> III - as demais quotas, acrescidas de juros equivalentes à taxa referencial do Sistema Especial de Liquidação e de Custódia - SELIC para títulos federais, acumulada mensalmente, calculados a partir da data prevista para a entrega da declaração de rendimentos até o mês anterior ao do pagamento e de 1% no mês do pagamento, vencerão no último dia útil de cada mês. IV - é facultado ao contribuinte antecipar, total ou parcialmente, o pagamento do imposto ou das quotas.
+>
+> RIR/2018, Art. 80, § 1º A soma das deduções a que se referem o inciso I ao inciso V do caput fica limitada a seis por cento do valor do imposto sobre a renda devido, para as quais não serão aplicados limites específicos, exceto em relação ao disposto no inciso III do caput, para o qual deve ser observado também o limite previsto no art. 99 (Lei nº 8.069, de 13 de julho de 1990, art. 260-A; Lei nº 9.250, de 1995, art. 12, § 1º; Lei nº 9.532, de 1997, art. 22; e Lei nº 11.438, de 2006, art. 1º, § 1º, inciso II).
+> § 4º As deduções de que trata o inciso IX do caput ficam limitadas, cada uma, a um por cento do imposto sobre a renda devido (Lei nº 12.715, de 2012, art. 4º, § 6º, inciso I, alínea “e”).
+
+> [!tip]- Lupa: os limites dos incentivos em escada
+> **A ideia em uma frase:** há um teto comum para os incentivos clássicos e tetos próprios para alguns, que ou cabem dentro dele ou correm por fora.
+> **Passo a passo (pela régua do PDF):** (1) some Criança, Idoso, Pronac e audiovisual: no máximo **6%** do imposto. (2) a doação ao Fundo da Criança feita na própria DAA não passa de **3%** e **consome** os 6%. (3) o desporto pode subir o total até **7%**. (4) Pronon e Pronas: **1% cada**, por fora (sem vigência em 2026).
+> **O erro clássico:** somar os 3% da Criança por fora dos 6%; tratar Pronon e Pronas como vigentes em 2026; aceitar incentivo com desconto simplificado; deduzir hoje a contribuição do empregador doméstico.
+
+### IRPF: redução do imposto mensal e anual da Lei 15.270/2025 (Lei 9.250/1995, arts. 3º-A e 11-A)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Redução mensal (art. 3º-A, desde janeiro de 2026, p. 44–45):** sobre os rendimentos tributáveis sujeitos à incidência mensal.
+
+Tabelas de redução (Lei 9.250, arts. 3º-A e 11-A; p. 44 e 46):
+
+| Rendimentos tributáveis | Redução mensal | Rendimentos do ajuste anual | Redução anual |
+| --- | --- | --- | --- |
+| até R$ 5.000,00 | até R$ 312,89 (imposto zera) | até R$ 60.000,00 | até R$ 2.694,15 (imposto zera) |
+| R$ 5.000,01 a R$ 7.350,00 | R$ 978,62 − (0,133145 × rendimentos) | R$ 60.000,01 a R$ 88.200,00 | R$ 8.429,73 − (0,095575 × rendimentos) |
+| acima de R$ 7.350,00 | **sem redução** | acima de R$ 88.200,00 | **sem redução** |
+
+  - <mark>A redução tem teto: não passa do imposto calculado</mark>; o excesso **não acumula** nem vira restituição (§ 1º dos dois artigos, p. 45–46).
+  - ⚠️ A faixa olha os **rendimentos tributáveis**, não a base depois das deduções (a fórmula multiplica os rendimentos).
+  - **13º salário (art. 3º-A, § 3º):** a redução também vale no imposto **exclusivo na fonte** do 13º (p. 45).
+  - **Anual (art. 11-A):** a partir do exercício de **2027**, ano-calendário de **2026**; R$ 88.200,00 = 12 × R$ 7.350,00 (p. 46).
+- **Ordem do cálculo (p. 49):** somar os rendimentos tributáveis → deduções **ou** desconto simplificado = base → tabela progressiva → **aplicar a redução** sobre o imposto → imposto final.
+
+> [!quote]- Texto literal: Lei 9.250/1995, arts. 3º-A e 11-A (incluídos pela Lei 15.270/2025; Planalto, vigente)
+> Art. 3º-A. A partir do mês de janeiro do ano-calendário de 2026, será concedida redução do imposto sobre os rendimentos tributáveis sujeitos à incidência mensal do Imposto sobre a Renda das Pessoas Físicas, de acordo com a seguinte tabela:
+> Tabela de redução do imposto mensal — RENDIMENTOS TRIBUTÁVEIS SUJEITOS AO AJUSTE MENSAL / REDUÇÃO DO IMPOSTO DE RENDA: até R$ 5.000,00 — até R$ 312,89 (de modo que o imposto devido seja zero); de R$ 5.000,01 até R$ 7.350,00 — R$ 978,62 - (0,133145 x rendimentos tributáveis sujeitos à incidência mensal) (de modo que a redução do imposto seja decrescente linearmente até zerar para rendimentos a partir de R$ 7.350,00)
+> § 1º O valor da redução de que trata o caput deste artigo fica limitado ao valor do imposto determinado de acordo com a tabela progressiva mensal e com o disposto no art. 4º desta Lei.
+> § 2º Os contribuintes que tiverem rendimentos tributáveis sujeitos à incidência mensal superior a R$ 7.350,00 (sete mil, trezentos e cinquenta reais) não terão redução no imposto devido.
+> § 3º A redução do imposto de que trata este artigo também será aplicada no cálculo do imposto cobrado exclusivamente na fonte no pagamento do décimo terceiro salário a que se refere o inciso VIII do caput do art. 7º da Constituição Federal.
+>
+> Art. 11-A. A partir do exercício de 2027, ano-calendário de 2026, será concedida redução do Imposto sobre a Renda das Pessoas Físicas anual, apurado sobre os rendimentos tributáveis sujeitos ao ajuste anual, de acordo com a seguinte tabela:
+> Tabela de redução do ajuste anual — RENDIMENTOS TRIBUTÁVEIS SUJEITOS AO AJUSTE ANUAL / REDUÇÃO DO IMPOSTO DE RENDA: até R$ 60.000,00 — até R$ 2.694,15 (de modo que o imposto devido seja zero); de R$ 60.000,01 até R$ 88.200,00 — R$ 8.429,73 - (0,095575 x rendimentos tributáveis sujeitos ao ajuste anual) (de modo que a redução do imposto seja decrescente linearmente até zerar para rendimentos a partir de R$ 88.200,00)
+> § 1º O valor da redução de que trata o caput deste artigo fica limitado ao valor do imposto de renda anual calculado de acordo com a tabela progressiva anual vigente no ano-calendário.
+> § 2º Os contribuintes que tiverem rendimentos tributáveis sujeitos ao ajuste anual superiores a R$ 88.200,00 (oitenta e oito mil e duzentos reais) não terão redução no imposto devido.
+
+> [!tip]- Lupa: a redução em três salários (exemplos das p. 47–48)
+> **A ideia em uma frase:** até R$ 5 mil o imposto zera; de R$ 5 mil a R$ 7.350 a redução cai em linha reta; acima disso, nada muda.
+> **Passo a passo (com o desconto simplificado mensal de R$ 607,20):**
+> - **R$ 5.000,00:** (5.000 − 607,20) × 22,5% − 675,49 = **R$ 312,89**; a redução de até R$ 312,89 zera o imposto.
+> - **R$ 6.000,00:** (6.000 − 607,20) × 27,5% − 908,73 = R$ 574,29; redução = 978,62 − 0,133145 × 6.000 = 978,62 − 798,87 = **R$ 179,75**; imposto final = R$ 394,54 (essa última subtração é conta feita aqui; o PDF para na redução).
+> - **R$ 7.350,00:** (7.350 − 607,20) × 27,5% − 908,73 = R$ 945,54; redução = 978,62 − 978,62 ≈ **zero**.
+> **O erro clássico:** aplicar a fórmula sobre a base de cálculo, e não sobre os rendimentos; achar que a redução pode gerar crédito; negar a redução no 13º por ser exclusivo na fonte; aplicar a redução anual a quem passou de R$ 88.200,00.
+
+> [!warning]- Falhas do PDF nos exemplos (p. 48)
+> No exemplo de R$ 6.000,00, a linha da fórmula traz "R$ 574,29 − (0,133145 × rendimentos)" em vez de "R$ 978,62 − (...)"; a conta seguinte usa o 978,62 certo. No exemplo de R$ 7.350,00, a segunda linha escreve "× 22,5%", mas o resultado (R$ 945,54) só sai com 27,5%.
+
+> [!info]- Ponte
+> - [[P2 - Legislação Tributária Federal#IRPF: isenções indenizatórias e lucros e dividendos pós-Lei 15.270/2025 (RIR/2018, art. 35, III e § 8º; Lei 9.249/1995, art. 10)]]: a outra metade da Lei 15.270/2025, que compensa esta redução tributando dividendos e altas rendas.
+
+### IRPF: tributação exclusiva na fonte — 13º, PLR, aplicações, prêmios, JCP e não residentes (Lei 9.250/1995, art. 3º-A, § 3º; IN SRF 208/2002, arts. 35 e 36)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **O regime (p. 49):** o contribuinte fica totalmente fora da obrigação de pagar; a fonte apura, retém e recolhe, como **responsável**, mas o ônus é do contribuinte. Os rendimentos não entram no ajuste anual, mas <mark>vão para a DIRPF</mark> para justificar a variação patrimonial (p. 52).
+- **13º salário (p. 49–50):** tributado **integralmente**, pela **tabela mensal** do mês da quitação (**dezembro**), **exclusivamente na fonte** e **separado** dos demais rendimentos do mês. <mark>Não há retenção sobre a antecipação</mark>; a base considera o valor total, inclusive o antecipado, com as deduções mensais que lhe correspondam (ou o desconto simplificado mensal). A **redução da Lei 15.270/2025** também se aplica ao 13º (Lei 9.250, art. 3º-A, § 3º, p. 45).
+- **Principais rendimentos do regime (rol da p. 50–52):**
+  - **PLR** dos trabalhadores (⚠️ não é regime anual, questão da p. 98);
+  - aplicações financeiras de **renda fixa e variável**, inclusive *swap*, e **fundos de investimento**; FII não isentos negociados em bolsa ou balcão; **Ficart**; mútuo e compra vinculada à revenda com **ouro** ativo financeiro; operações **conjugadas** com rendimento predeterminado; títulos de investimento coletivo; mútuo entre **PJ e PF**;
+  - **juros** pagos por PJ sem tributação específica e juros das **cooperativas** sobre o capital;
+  - **prêmios** de concursos e sorteios <mark>em dinheiro ou em bens e serviços</mark>, salvo vale-brinde; prêmios a proprietários e criadores de **cavalos de corrida**; títulos de **capitalização**;
+  - **JCP** (juros sobre o capital próprio) a titular, sócio ou acionista (⚠️ não é tributação definitiva, questão da p. 97);
+  - pagamentos a **beneficiário não identificado** ou sem causa comprovada e remuneração indireta a beneficiário não identificado;
+  - transportador autônomo **paraguaio** contratado por PJ brasileira de transporte rodoviário internacional de carga;
+  - **RRA** de anos anteriores (com a opção pelo ajuste anual);
+  - previdência complementar no **regime regressivo** (Lei 11.053/2004).
+- **Não residentes (IN SRF 208/2002, arts. 35 e 36, p. 51–52):** rendimentos recebidos no Brasil por não residente são tributados **exclusivamente na fonte**, salvo os ganhos sujeitos a outro regime; trabalho, com ou sem vínculo, e prestação de serviços pagam **25%**. A razão: o não residente **não entrega DAA** e a retenção previne a inadimplência. Já caiu na AFRFB 2014 (p. 51).
+
+> [!quote]- Texto literal: Lei 9.250/1995, art. 3º-A, § 3º (incluído pela Lei 15.270/2025; Planalto, vigente)
+> § 3º A redução do imposto de que trata este artigo também será aplicada no cálculo do imposto cobrado exclusivamente na fonte no pagamento do décimo terceiro salário a que se refere o inciso VIII do caput do art. 7º da Constituição Federal.
+
+> [!tip]- Lupa: o 13º salário em quatro regras
+> **A ideia em uma frase:** o 13º é renda do trabalho, mas vive num regime à parte, calculado uma vez só, em dezembro.
+> **Passo a passo:** (1) a primeira parcela, paga antes, **não sofre retenção**; (2) em dezembro, some o 13º **inteiro**, inclusive o antecipado; (3) deduza o que for dele (dependentes, previdência, pensão) ou use o desconto simplificado mensal, e aplique a **tabela mensal**, sem somar ao salário de dezembro; (4) aplique a redução da Lei 15.270, que também alcança o 13º.
+> **O erro clássico:** somar o 13º ao salário de dezembro; reter na antecipação; levar o 13º ao ajuste anual; restringir os prêmios exclusivos na fonte aos pagos em dinheiro; pôr a PLR ou o JCP no regime anual ou no definitivo.
+
+> [!info]- Ponte
+> - [[P2 - Legislação Tributária Federal#IRPF: regimes de tributação × regimes de retenção e falta de retenção (CTN, arts. 45, p. u., e 128; PN Cosit 1/2002)]]: o 13º sem retenção, que não passa a responsabilidade ao contribuinte.
+> - [[P2 - Legislação Tributária Federal#IRPF: previdência complementar — PGBL × VGBL e regime regressivo (Lei 11.053/2004, art. 1º; Lei 14.803/2024)]]: o regime regressivo, que é exclusivo na fonte.
+> - [[P2 - Legislação Tributária Federal#IRPF: contribuintes, residentes × não residentes e regimes de apuração (RIR/2018, arts. 1º e 2º; IN SRF 208/2002)]]: quem é não residente.
+
+### IRPF: tributação definitiva — ganhos de capital e ganhos líquidos (RIR/2018, art. 153)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **O regime (IN RFB 1.500/2014, art. 20, p. 52–54):** rendimentos não sujeitos à antecipação do ajuste anual, recolhidos pelo **próprio contribuinte**. Apurados **no mês**, em separado; não entram na base anual e <mark>o imposto pago não se deduz na DIRPF</mark>. Pode haver antecipação dentro do regime (IRRF em bolsa e day-trade). Prazo: último dia útil do **mês seguinte** ao da percepção. Os ganhos também vão para a DIRPF (p. 54).
+- **O que é definitivo (IN 1.500, art. 21, p. 53):** em síntese, **ganhos de capital** e **ganhos líquidos**:
+  - ganhos de capital na **alienação de bens e direitos**, inclusive os adquiridos em moeda estrangeira e na alienação de **moeda estrangeira em espécie**;
+  - diferença a maior na **integralização de capital** de PJ com bens da PF;
+  - diferença a maior quando herdeiro, legatário, donatário em adiantamento da legítima ou ex-cônjuge recebe o bem por **valor superior** ao da declaração de origem;
+  - ganhos líquidos em **bolsas** de valores, mercadorias e futuros, na alienação de **ouro** ativo financeiro e nos mercados de **liquidação futura fora de bolsa**.
+  - Os itens de ganho de capital na alienação e de ganhos líquidos também são definitivos para **não residentes** (art. 21, p. u.).
+- **Alíquotas do ganho de capital (Lei 13.259/2016; RIR, art. 153, p. 54):** progressivas por **parcela** do ganho, desde o ano-calendário de **2017**.
+
+Alíquotas do ganho de capital da pessoa física (RIR/2018, art. 153; p. 54):
+
+| Parcela do ganho | Alíquota |
+| --- | --- |
+| até R$ 5 milhões | 15% |
+| de R$ 5 milhões a R$ 10 milhões | 17,5% |
+| de R$ 10 milhões a R$ 30 milhões | 20% |
+| acima de R$ 30 milhões | 22,5% |
+
+> [!quote]- Texto literal: RIR/2018, art. 153, caput e § 1º, I (Planalto, vigente)
+> Art. 153. O ganho de capital apurado na forma estabelecida nos art. 130 e art. 148, observado o disposto nos art. 149 e art. 150, fica sujeito ao pagamento do imposto sobre a renda, com as seguintes alíquotas (Lei nº 8.981, de 1995, art. 21; e Lei nº 9.532, de 1997, art. 23, § 1º):
+> I - até o ano-calendário de 2016: quinze por cento; e
+> II - a partir do ano-calendário de 2017:
+> a) quinze por cento sobre a parcela dos ganhos que não ultrapassar R$ 5.000.000,00 (cinco milhões de reais);
+> b) dezessete inteiros e cinco décimos por cento sobre a parcela dos ganhos que exceder R$ 5.000.000,00 (cinco milhões de reais) e não ultrapassar R$ 10.000.000,00 (dez milhões de reais);
+> c) vinte por cento sobre a parcela dos ganhos que exceder R$ 10.000.000,00 (dez milhões de reais) e não ultrapassar R$ 30.000.000,00 (trinta milhões de reais); e
+> d) vinte e dois inteiros e cinco décimos por cento sobre a parcela dos ganhos que ultrapassar R$ 30.000.000,00 (trinta milhões de reais).
+> § 1º O imposto sobre a renda apurado na forma estabelecida neste Capítulo deverá ser pago (...):
+> I - até o último dia útil do mês subsequente àquele em que os ganhos forem percebidos;
+
+> [!info]- Ponte
+> - [[P2 - Legislação Tributária Federal#IRPF: isenções no mercado financeiro e na alienação de bens e imóveis (RIR/2018, art. 35, IV a VI; Lei 11.033/2004, art. 3º)]]: as isenções do ganho de capital (pequeno valor de R$ 35.000,00 no mês, a Q35 da FGV 2023 com criptomoedas).
+> - [[P2 - Legislação Tributária Federal#IRPF: recolhimento complementar, imposto pago no exterior e outras antecipações (RIR/2018, arts. 80, VII e VIII, e 115)]]: o IRRF de 0,005% dos ganhos líquidos que pode sobrar para o ajuste anual.
+
+### IRPF: altas rendas — retenção mensal de 10% sobre lucros e dividendos (Lei 9.250/1995, art. 6º-A)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Gatilho (art. 6º-A, desde janeiro de 2026, p. 55–56):** lucros e dividendos pagos por **uma mesma PJ** a **uma mesma PF residente no Brasil** acima de **R$ 50.000,00 no mesmo mês** → IRRF de **10%** <mark>sobre o total do mês, e não só sobre o excedente</mark>.
+  - Exemplo da p. 55: R$ 50.000,00 no mês → fora da regra; R$ 50.000,01 → 10% sobre tudo. Na questão das p. 73: R$ 60.000,00 → retenção de **R$ 6.000,00**, não R$ 1.000,00.
+  - **Sem deduções** da base: vale o valor bruto (§ 1º).
+  - **Vários pagamentos no mês (§ 2º):** a fonte **soma** e **recalcula** a retenção. Ex. da p. 56–57: R$ 30.000,00 em 10/01 e R$ 25.000,00 em 20/01 → total de R$ 55.000,00 → retenção de **R$ 5.500,00** no mês, ajustada na segunda parcela.
+  - É **antecipação** da tributação mínima anual (art. 16-A, § 5º), não tributação definitiva (p. 56).
+- **Transição (§ 3º, p. 57):** fora da retenção os lucros e dividendos de resultados **até 2025**, com distribuição **aprovada até 31/12/2025** e **exigíveis**, pagos nos termos originais do ato de aprovação (os três requisitos juntos).
+- **Informação (p. 75):** a PJ pagadora informa os dividendos à RFB na **EFD-Reinf**, evento **R-4010** quando o beneficiário é PF: valor bruto e, se houver retenção, o rendimento tributável e o IRRF; os valores isentos também são informados.
+
+> [!quote]- Texto literal: Lei 9.250/1995, art. 6º-A (incluído pela Lei 15.270/2025; Planalto, vigente)
+> Art. 6º-A. A partir do mês de janeiro do ano-calendário de 2026, o pagamento, o creditamento, o emprego ou a entrega de lucros e dividendos por uma mesma pessoa jurídica a uma mesma pessoa física residente no Brasil em montante superior a R$ 50.000,00 (cinquenta mil reais) em um mesmo mês fica sujeito à retenção na fonte do Imposto sobre a Renda das Pessoas Físicas à alíquota de 10% (dez por cento) sobre o total do valor pago, creditado, empregado ou entregue.
+> § 1º São vedadas quaisquer deduções da base de cálculo.
+> § 2º Caso haja mais de 1 (um) pagamento, crédito, emprego ou entrega de lucros e dividendos no mesmo mês, realizado por uma mesma pessoa jurídica a uma mesma pessoa física residente no Brasil, o valor retido na fonte referente ao Imposto sobre a Renda das Pessoas Físicas deve ser recalculado de modo a considerar o total dos valores pagos, creditados, empregados ou entregues no mês.
+> § 3º Não se sujeitam ao Imposto sobre a Renda das Pessoas Físicas de que trata este artigo os lucros e dividendos:
+> I - relativos a resultados apurados até o ano-calendário de 2025;
+> II - cuja distribuição tenha sido aprovada até 31 de dezembro de 2025; e
+> III - exigíveis nos termos da legislação civil ou empresarial, desde que seu pagamento, crédito, emprego ou entrega ocorra nos termos originalmente previstos no ato de aprovação.
+
+> [!tip]- Lupa: a retenção mensal dos dividendos, mês a mês
+> **A ideia em uma frase:** olhe cada par "mesma PJ → mesma PF" dentro de cada mês; passou de R$ 50 mil, 10% sobre tudo.
+> **Passo a passo (exemplo do Sr. Tributado, p. 57–58):** recebe R$ 40.000,00 por mês de janeiro a outubro e R$ 250.000,00 em novembro e em dezembro. (1) janeiro a outubro: R$ 40.000,00 ≤ R$ 50.000,00 → **sem retenção**. (2) novembro: 10% × 250.000,00 = **R$ 25.000,00**. (3) dezembro: mais **R$ 25.000,00**. Total retido no ano: R$ 50.000,00, que vira antecipação da tributação mínima.
+> **O erro clássico:** aplicar os 10% só sobre o que excede R$ 50 mil; somar dividendos de PJ diferentes para atingir o gatilho; deixar escapar o fracionamento dentro do mês; tratar a retenção como tributação definitiva.
+
+> [!info]- Ponte
+> - [[P2 - Legislação Tributária Federal#IRPF: isenções indenizatórias e lucros e dividendos pós-Lei 15.270/2025 (RIR/2018, art. 35, III e § 8º; Lei 9.249/1995, art. 10)]]: o art. 10 da Lei 9.249, que remete ao art. 6º-A, e o IRRF de 10% dos dividendos para o exterior.
+> - [[P2 - Direito Tributário#Da Isenção do Imposto de Renda sobre Lucros Distribuídos (art. 14 da LC nº 123/2006)]]: os dividendos do Simples Nacional diante da nova retenção.
+
+### IRPF: tributação mínima anual das altas rendas (Lei 9.250/1995, arts. 13 e 16-A)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Quem entra (art. 16-A, caput, p. 58–59):** a partir do exercício de **2027**, ano-calendário de **2026**, a PF cuja <mark>soma de todos os rendimentos recebidos no ano passe de R$ 600.000,00</mark> (R$ 50 mil × 12). "Todos os rendimentos" é mais amplo do que "rendimentos tributáveis".
+- **Base de cálculo (§ 1º, p. 59–62):** **resultado da atividade rural** + rendimentos do ano, **inclusive** os exclusivos na fonte, os definitivos, os **isentos** e os de alíquota zero ou reduzida, deduzindo **exclusivamente**:
+
+Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61–62):
+
+| Inciso | O que sai da base |
+| --- | --- |
+| I | ganhos de capital, **salvo** os de bolsa ou balcão organizado tributados pelo ganho líquido |
+| II | RRA exclusivo na fonte, se não houve opção pelo ajuste anual |
+| III | **doação** em adiantamento da legítima ou herança |
+| IV | **poupança** |
+| V | LH, **LCI**, **CRI**, LIG, LCD, debêntures de infraestrutura e seus fundos (mín. 85%), fundos da Lei 11.478, rendimentos de **FII** e **Fiagro** negociados em bolsa ou balcão com **100 cotistas** ou mais |
+| VI | CDA, WA, CDCA, **LCA**, **CRA** |
+| VII | **CPR** com liquidação financeira negociada no mercado financeiro |
+| VIII | parcela isenta da atividade rural |
+| IX | indenização por **acidente de trabalho**, danos materiais, corporais ou **morais**, salvo lucros cessantes |
+| X | isenções da Lei 7.713/1988, art. 6º, XIV e XXI (moléstia grave) |
+| XI | títulos isentos ou de alíquota zero, **salvo ações e participações societárias** |
+| XII | lucros e dividendos "antigos": resultados até 2025, aprovados até 31/12/2025, pagos em **2026, 2027 ou 2028** nos termos do ato |
+
+  - ⚠️ **Dividendos novos ficam na base** (o inciso XI exclui os títulos isentos, menos ações e participações).
+  - Cartórios: saem da base os **repasses obrigatórios** sobre os emolumentos (§ 7º).
+- **Alíquota (§ 2º, p. 62–63):** REND ≥ **R$ 1.200.000,00** → **10%**; entre R$ 600.000,00 e R$ 1.200.000,00 → cresce **linearmente** de 0 a 10%: <mark>Alíquota % = (REND / 60.000) − 10</mark>. Ex.: R$ 900.000,00 → 15 − 10 = **5%** (p. 63).
+- **Imposto devido (§§ 3º e 4º, p. 64–66):** alíquota × base, **menos**: (I) o IR do ajuste anual (art. 12); (II) o IR **exclusivo na fonte** dos rendimentos que estão na base; (III) o IR da **Lei 14.754/2023** (aplicações e entidades no exterior); (IV) o IR **definitivo** dos rendimentos da base não abatido antes; (V) o **redutor do art. 16-B**. Se der negativo, a tributação mínima é **zero**: é piso, não gera crédito.
+- **Fechamento (§§ 5º e 6º; art. 13, p. 66–67):** do valor apurado deduz-se a **retenção mensal de 10%** do art. 6º-A; o resultado, positivo ou negativo, **soma-se ao saldo** do ajuste anual. Pelo art. 13, a soma dos dois apura o **saldo a pagar** ou o **valor a restituir**.
+
+> [!quote]- Texto literal: Lei 9.250/1995, arts. 13 e 16-A (redação da Lei 15.270/2025; Planalto, vigente)
+> Art. 13. A soma dos montantes determinados na forma prevista nos arts. 12 e 16-A desta Lei constituirá, na declaração de ajuste anual, se positiva, saldo do imposto a pagar e, se negativa, valor a ser restituído.
+>
+> Art. 16-A. A partir do exercício de 2027, ano-calendário de 2026, a pessoa física cuja soma de todos os rendimentos recebidos no ano-calendário seja superior a R$ 600.000,00 (seiscentos mil reais) fica sujeita à tributação mínima do Imposto sobre a Renda das Pessoas Físicas, nos termos deste artigo.
+> § 1º Para fins do disposto no caput deste artigo, serão considerados, na definição da base de cálculo da tributação mínima, o resultado da atividade rural, apurado na forma dos arts. 4º, 5º e 14 da Lei nº 8.023, de 12 de abril de 1990, e os rendimentos recebidos no ano-calendário, inclusive os tributados de forma exclusiva ou definitiva e os isentos ou sujeitos à alíquota zero ou reduzida, deduzindo-se, exclusivamente:
+> I - os ganhos de capital, exceto os decorrentes de operações realizadas em bolsa ou no mercado de balcão organizado sujeitas à tributação com base no ganho líquido no Brasil;
+> II - os rendimentos recebidos acumuladamente tributados exclusivamente na fonte, de que trata o art. 12-A da Lei nº 7.713, de 22 de dezembro de 1988, desde que o contribuinte não tenha optado pelo ajuste anual de que trata o § 5º do referido artigo;
+> III - os valores recebidos por doação em adiantamento da legítima ou da herança;
+> IV - os rendimentos auferidos em contas de depósitos de poupança;
+> V - a remuneração produzida pelos seguintes títulos e valores mobiliários:
+> a) Letra Hipotecária, de que trata a Lei nº 7.684, de 2 de dezembro de 1988;
+> b) Letra de Crédito Imobiliário (LCI), de que tratam os arts. 12 a 17 da Lei nº 10.931, de 2 de agosto de 2004;
+> c) Certificado de Recebíveis Imobiliários (CRI), de que trata o art. 6º da Lei nº 9.514, de 20 de novembro de 1997;
+> d) Letra Imobiliária Garantida (LIG), de que trata o art. 63 da Lei nº 13.097, de 19 de janeiro de 2015;
+> e) Letra de Crédito do Desenvolvimento (LCD), de que trata a Lei nº 14.937, de 26 de julho de 2024;
+> f) títulos e valores mobiliários relacionados a projetos de investimento e infraestrutura, de que trata o art. 2º da Lei nº 12.431, de 24 de junho de 2011;
+> g) fundos de investimento de que trata o art. 3º da Lei nº 12.431, de 24 de junho de 2011, que estabeleçam em seu regulamento a aplicação de seus recursos nos ativos de que trata a alínea “f” deste inciso em montante não inferior a 85% (oitenta e cinco por cento) do valor de referência do fundo;
+> h) fundos de investimento de que trata o art. 1º da Lei nº 11.478, de 29 de maio de 2007;
+> i) os rendimentos distribuídos pelos Fundos de Investimento Imobiliário (FIIs) cujas cotas sejam admitidas à negociação exclusivamente em bolsas de valores ou no mercado de balcão organizado e que possuam, no mínimo, 100 (cem) cotistas;
+> j) os rendimentos distribuídos pelos Fundos de Investimento nas Cadeias Produtivas Agroindustriais (Fiagro) cujas cotas sejam admitidas à negociação exclusivamente em bolsas de valores ou no mercado de balcão organizado e que possuam, no mínimo, 100 (cem) cotistas;
+> VI - a remuneração produzida pelos seguintes títulos e valores mobiliários, de que tratam os arts. 1º e 23 da Lei nº 11.076, de 30 de dezembro de 2004:
+> a) Certificado de Depósito Agropecuário (CDA);
+> b) Warrant Agropecuário (WA);
+> c) Certificado de Direitos Creditórios do Agronegócio (CDCA);
+> d) Letra de Crédito do Agronegócio (LCA);
+> e) Certificado de Recebíveis do Agronegócio (CRA);
+> VII - a remuneração produzida por Cédula de Produto Rural (CPR), com liquidação financeira, de que trata a Lei nº 8.929, de 22 de agosto de 1994, desde que negociada no mercado financeiro;
+> VIII - a parcela do Imposto sobre a Renda das Pessoas Físicas isenta relativa à atividade rural;
+> IX - os valores recebidos a título de indenização por acidente de trabalho, por danos materiais, inclusive corporais, ou morais, ressalvados os lucros cessantes;
+> X - os rendimentos isentos de que tratam os incisos XIV e XXI do caput do art. 6º da Lei nº 7.713, de 22 de dezembro de 1988;
+> XI - os rendimentos de títulos e valores mobiliários isentos ou sujeitos à alíquota zero do Imposto sobre a Renda, exceto os rendimentos de ações e demais participações societárias;
+> XII - os lucros e dividendos:
+> a) relativos a resultados apurados até o ano-calendário de 2025;
+> b) cuja distribuição tenha sido aprovada até 31 de dezembro de 2025 pelo órgão societário competente para tal deliberação;
+> c) desde que o pagamento, o crédito, o emprego ou a entrega: 1. ocorra nos anos-calendário de 2026, 2027 e 2028; e 2. observe os termos previstos no ato de aprovação realizado até 31 de dezembro de 2025.
+> § 2º A alíquota da tributação mínima do Imposto sobre a Renda das Pessoas Físicas será fixada com base nos rendimentos apurados nos termos do § 1º deste artigo, observado o seguinte:
+> I - para rendimentos iguais ou superiores a R$ 1.200.000,00 (um milhão e duzentos mil reais), a alíquota será de 10% (dez por cento); e
+> II - para rendimentos superiores a R$ 600.000,00 (seiscentos mil reais) e inferiores a R$ 1.200.000,00 (um milhão e duzentos mil reais), a alíquota crescerá linearmente de 0 (zero) a 10% (dez por cento), conforme a seguinte fórmula: Alíquota % = (REND/60.000) - 10, em que: REND = rendimentos apurados na forma prevista no § 1º deste artigo.
+> § 3º O valor devido da tributação mínima do Imposto sobre a Renda das Pessoas Físicas será apurado a partir da multiplicação da alíquota pela base de cálculo, com a dedução:
+> I - do Imposto sobre a Renda das Pessoas Físicas devido na declaração de ajuste anual, calculado nos termos do art. 12 desta Lei;
+> II - do Imposto sobre a Renda das Pessoas Físicas retido exclusivamente na fonte incidente sobre os rendimentos incluídos na base de cálculo da tributação mínima do imposto;
+> III - do Imposto sobre a Renda das Pessoas Físicas apurado com fundamento nos arts. 1º a 13 da Lei nº 14.754, de 12 de dezembro de 2023;
+> IV - do Imposto sobre a Renda das Pessoas Físicas pago definitivamente referente aos rendimentos computados na base de cálculo da tributação mínima do imposto e não considerado nos incisos I, II e III deste parágrafo; e
+> V - do redutor apurado nos termos do art. 16-B desta Lei.
+> § 4º Caso o valor apurado nos termos do § 3º deste artigo seja negativo, o valor devido a título de tributação mínima do Imposto sobre a Renda das Pessoas Físicas será 0 (zero).
+> § 5º Do valor apurado na forma prevista nos §§ 3º e 4º deste artigo será deduzido o montante do Imposto sobre a Renda das Pessoas Físicas na fonte antecipado nos termos do art. 6º-A desta Lei.
+> § 6º O resultado obtido nos termos do § 5º deste artigo será adicionado ao saldo do Imposto sobre a Renda das Pessoas Físicas, a pagar ou a restituir, apurado na declaração de ajuste anual, nos termos do art. 12 desta Lei.
+> § 7º No caso da atividade exercida pelos titulares dos serviços notariais e de registro de que trata o art. 236 da Constituição Federal, serão excluídos da base de cálculo da tributação mínima do Imposto sobre a Renda das Pessoas Físicas os repasses obrigatórios efetuados previstos em lei, incidentes sobre os emolumentos.
+
+> [!tip]- Lupa: a tributação mínima em cinco passos
+> **A ideia em uma frase:** quem recebe mais de R$ 600 mil no ano paga pelo menos uma alíquota mínima sobre quase tudo o que recebeu, abatido o que já pagou.
+> **Passo a passo (p. 67, com o Sr. Tributado das p. 63–64):**
+> 1. **Base (§ 1º):** some quase todos os rendimentos e tire só as 12 exclusões. Sr. Tributado: 10 × R$ 40.000,00 + 2 × R$ 250.000,00 = **R$ 900.000,00** em dividendos novos.
+> 2. **Alíquota (§ 2º):** 900.000 / 60.000 − 10 = **5%**.
+> 3. **Bruto:** base × alíquota (R$ 900.000,00 × 5% = R$ 45.000,00; conta feita aqui, o PDF para na alíquota).
+> 4. **Abatimentos (§ 3º):** IR do ajuste, exclusivo na fonte da base, Lei 14.754, definitivo e redutor do 16-B; negativo vira **zero** (§ 4º).
+> 5. **Retenção mensal (§ 5º) e ajuste (§ 6º; art. 13):** desconte a retenção do art. 6º-A (os R$ 50.000,00 de novembro e dezembro) e leve o saldo, que pode ser negativo, ao ajuste anual.
+> **O erro clássico:** aplicar sempre 10% acima de R$ 600 mil (só a partir de R$ 1,2 milhão, questão das p. 74); deixar os isentos fora da base; tirar os dividendos novos da base; achar que a tributação mínima negativa gera restituição própria (o piso é zero; o que pode ficar negativo é o saldo depois da retenção mensal).
+
+> [!info]- Ponte
+> - [[P2 - Legislação Tributária Federal#IRPF: deduções do imposto a título de incentivo, saldo e quotas (Lei 9.250/1995, arts. 12 a 14; RIR/2018, arts. 80 e 917)]]: o art. 13, onde o saldo do ajuste e o da tributação mínima se somam.
+> - [[P2 - Legislação Tributária Federal#IRPF: isenções previdenciárias — maiores de 65 anos e doenças graves (RIR/2018, art. 35, II e §§ 3º e 4º; Súmula STJ 627)]]: a isenção por moléstia grave, que sai da base (inciso X).
+> - [[P2 - Legislação Tributária Federal#IRPF: isenções no mercado financeiro e na alienação de bens e imóveis (RIR/2018, art. 35, IV a VI; Lei 11.033/2004, art. 3º)]]: poupança, LCI/LCA e FII isentos, que também saem da base.
+
+### IRPF: redutor da tributação mínima e crédito do beneficiário no exterior (Lei 9.250/1995, art. 16-B; Lei 9.249/1995, art. 10-A)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Para que serve (art. 16-B, p. 68–69):** evitar que a carga somada de **PJ + PF** sobre o lucro distribuído passe do teto nominal de **IRPJ + CSLL**. Se a soma da alíquota efetiva da PJ com a alíquota efetiva da tributação mínima da PF ultrapassar o teto, concede-se **redutor**, calculado sobre os dividendos de **cada PJ**.
+- **Teto nominal (§ 1º):** **34%** em regra; **40%** para seguradoras, capitalização e as instituições dos incisos II a VII, IX e X do § 1º do art. 1º da LC 105/2001; **45%** para os **bancos de qualquer espécie** (inciso I). <mark>O teto não é sempre 34%</mark> (p. 69).
+- **Fórmula (§§ 2º e 3º, p. 69–71):** **Redutor = dividendos da PJ × [(AE-PJ + AE-PF) − teto]**, só se a diferença for positiva.
+  - **AE-PJ** = (IRPJ + CSLL devidos) ÷ **lucro contábil** (resultado antes dos tributos sobre a renda e das provisões).
+  - **AE-PF** = acréscimo da tributação mínima causado pelos dividendos ÷ dividendos recebidos no ano.
+- **Condições e ajustes (§§ 4º a 8º, p. 71–72):** exige **demonstrações financeiras** pela lei societária e normas contábeis; admite as **consolidadas**; empresas **fora do lucro real** podem usar lucro contábil **simplificado** (faturamento − folha, mercadorias, matéria-prima e embalagem, aluguéis com IRRF, juros de financiamento de instituição autorizada e depreciação industrial); a RFB pode calcular o redutor na **pré-preenchida**; bolsas do **Prouni** contam como imposto pago na AE-PJ.
+- **Beneficiário no exterior (Lei 9.249, art. 10-A, p. 76–77):** mesma lógica para o IRRF de 10% da remessa: se AE-PJ **+ 10 pontos** passar do teto (34%, 40% ou 45%), o beneficiário pode **optar** por um **crédito** sobre o excesso, pleiteado em até **360 dias** de cada exercício, na forma do regulamento.
+
+> [!quote]- Texto literal: Lei 9.250/1995, art. 16-B (incluído pela Lei 15.270/2025; Planalto, vigente)
+> Art. 16-B. Caso se verifique que a soma da alíquota efetiva de tributação dos lucros da pessoa jurídica com a alíquota efetiva da tributação mínima do imposto de renda aplicável à pessoa física beneficiária ultrapassa a soma das alíquotas nominais do imposto sobre a renda das pessoas jurídicas e da Contribuição Social sobre o Lucro Líquido (CSLL), será concedido redutor da tributação mínima do Imposto sobre a Renda das Pessoas Físicas calculado sobre os referidos lucros e dividendos pagos, creditados, empregados ou entregues por cada pessoa jurídica à pessoa física sujeita ao pagamento da tributação mínima do imposto de que trata o art. 16-A desta Lei.
+> § 1º A soma das alíquotas nominais a serem consideradas para fins do limite previsto no caput deste artigo correspondem a:
+> I - 34% (trinta e quatro por cento), no caso de pagamento de lucros ou dividendos pelas pessoas jurídicas não alcançadas pelo disposto nos incisos II e III deste parágrafo;
+> II - 40% (quarenta por cento), no caso de pagamento de lucros ou dividendos pelas pessoas jurídicas de seguros privados e de capitalização e por aquelas referidas nos incisos II, III, IV, V, VI, VII, IX e X do § 1º do art. 1º da Lei Complementar nº 105, de 10 de janeiro de 2001; e
+> III - 45% (quarenta e cinco por cento), no caso de pagamento de lucros ou dividendos pelas pessoas jurídicas referidas no inciso I do § 1º do art. 1º da Lei Complementar nº 105, de 10 de janeiro de 2001.
+> § 2º O valor do redutor de que trata este artigo corresponderá ao resultado obtido por meio da multiplicação do montante dos lucros e dividendos pagos, creditados, empregados ou entregues à pessoa física pela pessoa jurídica pela diferença entre:
+> I - a soma da alíquota efetiva de tributação dos lucros da pessoa jurídica com a alíquota efetiva da tributação mínima do imposto de renda aplicável à pessoa física beneficiária; e
+> II - o percentual previsto nos incisos I, II e III do § 1º deste artigo.
+> § 3º Para fins do disposto neste artigo, considera-se:
+> I - alíquota efetiva de tributação dos lucros da pessoa jurídica, a razão observada, no exercício a que se referem os lucros e dividendos distribuídos, entre:
+> a) o valor devido do imposto de renda e da CSLL da pessoa jurídica; e
+> b) o lucro contábil da pessoa jurídica;
+> II - alíquota efetiva da tributação mínima do Imposto sobre a Renda das Pessoas Físicas, a razão entre:
+> a) o acréscimo do valor devido da tributação mínima do Imposto sobre a Renda das Pessoas Físicas, antes da redução de que trata este artigo, resultante da inclusão dos lucros e dividendos na base de cálculo da tributação mínima do imposto; e
+> b) o montante dos lucros e dividendos recebidos pela pessoa física no ano-calendário; e
+> III - lucro contábil da pessoa jurídica: o resultado do exercício antes dos tributos sobre a renda e das respectivas provisões.
+> § 4º A concessão do redutor de que trata este artigo fica condicionada à apresentação de demonstrações financeiras da pessoa jurídica, elaboradas de acordo com a legislação societária e com as normas contábeis em vigor, na forma de regulamento.
+> § 5º O cálculo da alíquota efetiva e do imposto devido pela pessoa jurídica poderá ser realizado com base nas demonstrações financeiras consolidadas da fonte pagadora, na forma de regulamento.
+> § 6º As empresas não sujeitas ao regime de tributação pelo lucro real poderão optar por cálculo simplificado do lucro contábil, o qual corresponderá ao valor do faturamento com a dedução das seguintes despesas:
+> I - folha de salários, remuneração de administradores e gerentes e respectivos encargos legais;
+> II - preço de aquisição das mercadorias destinadas à venda, no caso de atividade comercial;
+> III - matéria-prima agregada ao produto industrializado e material de embalagem, no caso de atividade industrial;
+> IV - aluguéis de imóveis necessários à operação da empresa, desde que tenha havido retenção e recolhimento de imposto de renda pela fonte pagadora quando a legislação o exigir;
+> V - juros sobre financiamentos necessários à operação da empresa, desde que concedidos por instituição financeira ou outra entidade autorizada a operar pelo Banco Central do Brasil; e
+> VI - depreciação de equipamentos necessários à operação da empresa, no caso de atividade industrial, observada a regulamentação sobre depreciação a que se sujeitam as pessoas jurídicas submetidas ao regime do lucro real.
+> § 7º A Secretaria Especial da Receita Federal do Brasil do Ministério da Fazenda poderá fornecer os dados a que se refere este artigo e calcular o valor do redutor na declaração pré-preenchida do Imposto sobre a Renda das Pessoas Físicas, a partir das informações prestadas pelas pessoas jurídicas pagadoras dos lucros e dividendos.
+> § 8º O valor das bolsas concedidas no âmbito do Programa Universidade para Todos (Prouni), instituído pela Lei nº 11.096, de 13 de janeiro de 2005, será considerado como imposto pago no cálculo da alíquota efetiva das pessoas jurídicas que aderiram ao programa, nos termos de regulamento.
+
+> [!tip]- Lupa: o redutor numa conta só
+> **A ideia em uma frase:** se a empresa já pagou muito imposto sobre o lucro, a tributação mínima da PF recua até a carga total caber no teto do setor.
+> **Passo a passo:** (1) AE-PJ = (IRPJ + CSLL devidos) ÷ lucro contábil; (2) AE-PF = quanto a tributação mínima subiu por causa dos dividendos ÷ dividendos; (3) some e compare com o teto (34%, 40% ou 45%); (4) excedeu? Redutor = dividendos × excesso. Exemplo ilustrativo (sem lastro): AE-PJ de 30% + AE-PF de 8% = 38% → excesso de 4 pontos sobre 34% → redutor = 4% dos dividendos daquela PJ.
+> **O erro clássico:** usar 34% para banco (é 45%) ou para seguradora (é 40%); calcular o redutor sobre a renda total da PF, e não sobre os dividendos de cada PJ; confundir o redutor do residente (16-B) com o **crédito optativo** do beneficiário no exterior (10-A, AE-PJ + 10 pontos).
+
+> [!info]- Ponte
+> - [[P2 - Legislação Tributária Federal#IRPF: isenções indenizatórias e lucros e dividendos pós-Lei 15.270/2025 (RIR/2018, art. 35, III e § 8º; Lei 9.249/1995, art. 10)]]: o texto literal do art. 10-A e do IRRF de 10% sobre a remessa ao exterior.
+> - [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]]: o rol de instituições financeiras do art. 1º, § 1º, da LC 105, que separa os tetos de 40% e 45%.
+
+### IRPF: lançamento por homologação, lançamento de ofício e sinais exteriores de riqueza (CTN, art. 150; RIR/2018, arts. 902, 909 e 910)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Sistema de bases correntes (Lei 7.713/1988 → Lei 8.134/1990, p. 78–79):** de 1º/1/**1989**, o IRPF passou a ser devido **mensalmente**, sobre o rendimento bruto e sem deduções (*pay as you earn*), com ajuste mensal; a tabela caiu para duas alíquotas (**10% e 25%**). A complexidade dos cálculos fez a **Lei 8.134/1990** restabelecer as antecipações mensais com **ajuste anual**: o sistema durou cerca de **um ano**. É história, mas consta do edital (p. 78).
+- **Modalidade de lançamento (CTN, art. 150, p. 79):** apesar da DIRPF, o IRPF é lançado <mark>por homologação, não por declaração</mark>: o contribuinte apura e paga sem exame prévio da autoridade.
+- **Lançamento de ofício (RIR, art. 902, p. 79–80):** quando o sujeito passivo não entrega a declaração obrigatória; não atende, recusa ou presta mal os esclarecimentos; faz declaração **inexata** (inclusive quanto a incentivos); não paga ou paga com inexatidão, inclusive na fonte; sujeita-se a penalidade pecuniária; **omite receitas ou rendimentos**; apresenta compensação considerada **não declarada** sem confessar o débito.
+  - **Omissão de receitas (p. 79–80):** deixar de emitir documento fiscal obrigatório e **depósitos bancários** de origem não comprovada após intimação.
+- **Como se lança (RIR, art. 909, p. 80):** arbitrando os rendimentos, na falta de declaração; abandonando as parcelas não esclarecidas, quando os esclarecimentos faltam ou não satisfazem; computando o não declarado ou arbitrando, na declaração inexata.
+- **Sinais exteriores de riqueza (RIR, art. 910, p. 80):** arbitramento pela **renda presumida** quando há <mark>gastos incompatíveis com a renda disponível</mark>. **Renda disponível** = receita − deduções admitidas − IR pago.
+
+> [!warning]- Divergência: artigo do RIR citado no PDF
+> O PDF (p. 80) atribui ao "art. 845 do RIR" as três formas de lançamento de ofício. No RIR/2018 do Planalto, o art. 845 trata de isenção de ações em bolsa; as três formas estão no **art. 909**.
+
+> [!quote]- Texto literal: CTN, art. 150, caput (PDF, p. 79); RIR/2018, arts. 902, 909, caput, e 910, §§ 1º e 2º (Planalto, vigente)
+> CTN, Art. 150. O lançamento por homologação, que ocorre quanto aos tributos cuja legislação atribua ao sujeito passivo o dever de antecipar o pagamento sem prévio exame da autoridade administrativa, opera-se pelo ato em que a referida autoridade, tomando conhecimento da atividade assim exercida pelo obrigado, expressamente a homologa.
+>
+> RIR/2018, Art. 902. O lançamento será efetuado, de ofício, quando o sujeito passivo (...):
+> I - não apresentar declaração a que esteja obrigado;
+> II - deixar de atender ao pedido de esclarecimentos que lhe for dirigido, recusar-se a prestá-los ou não os prestar satisfatoriamente;
+> III - fizer declaração inexata, assim entendida como a que contiver ou omitir, inclusive em relação a incentivos fiscais, qualquer elemento que implique redução do imposto a pagar ou restituição indevida;
+> IV - não efetuar ou efetuar com inexatidão o pagamento ou o recolhimento do imposto sobre a renda devido, inclusive na fonte;
+> V - estiver sujeito, por ação ou omissão, a aplicação de penalidade pecuniária;
+> VI - omitir receitas ou rendimentos; e
+> VII - tenha apresentado declaração de compensação considerada não declarada e o débito não tenha sido confessado.
+> Parágrafo único. O lançamento de ofício, além das hipóteses previstas neste artigo, será aplicado àqueles em que o sujeito passivo, beneficiado com isenções ou reduções do imposto sobre a renda, deixar de cumprir os requisitos a que se subordinar o favor fiscal.
+>
+> Art. 909. Será feito o lançamento de ofício, inclusive (Decreto-Lei nº 5.844, de 1943, art. 79, caput e alíneas “a” ao “c”):
+> I - arbitrando-se os rendimentos a partir dos elementos de que dispuser, nas hipóteses de falta de declaração;
+> II - abandonando-se as parcelas que não tiverem sido esclarecidas e fixando os rendimentos tributáveis de acordo com as informações de que dispuser, quando os esclarecimentos deixarem de ser prestados, forem recusados ou não forem satisfatórios; e
+> III - computando-se as importâncias não declaradas, ou arbitrando o rendimento tributável de acordo com os elementos de que dispuser, nos casos de declaração inexata.
+>
+> Art. 910. O lançamento de ofício, além das hipóteses previstas neste Capítulo, será feito arbitrando-se os rendimentos com base na renda presumida, por meio da utilização dos sinais exteriores de riqueza (Lei nº 8.021, de 1990, art. 6º, caput).
+> § 1º Considera-se sinal exterior de riqueza a realização de gastos incompatíveis com a renda disponível do contribuinte (Lei nº 8.021, de 1990, art. 6º, § 1º).
+> § 2º Para fins do disposto no § 1º, constitui renda disponível a receita auferida pelo contribuinte, subtraída das deduções previstas neste Regulamento, e do imposto sobre a renda pago pelo contribuinte (Lei nº 8.021, de 1990, art. 6º, § 2º).
+
+> [!info]- Ponte
+> - [[P2 - Legislação Tributária Federal#IRPF: outros rendimentos tributáveis, acréscimo a descoberto e auxílio-creche (RIR/2018, art. 47)]]: acréscimo patrimonial a descoberto e depósitos de origem não comprovada (art. 47, XIII e XIV), base material do lançamento de ofício.
+> - [[P2 - Legislação Tributária Federal#IRPF: base de cálculo anual, pensão, dependentes e contribuições previdenciárias (Lei 9.250/1995, arts. 8º e 35; RIR/2018, arts. 66, 71, 75 e 76)]]: a glosa de deduções não comprovadas.
+
+### IRPF: obrigatoriedade de entrega da DIRPF (exercício de 2025)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Quem entrega (exercício de 2025, ano-calendário de 2024; norma da RFB só pelo PDF, p. 80–81):** a PF **residente** que, no ano:
+  - recebeu rendimentos **tributáveis** acima de **R$ 33.888,00**;
+  - recebeu rendimentos **isentos, não tributáveis ou exclusivos na fonte** acima de **R$ 200.000,00**;
+  - teve **ganho de capital** tributável em qualquer mês;
+  - fez operações em **bolsa** com soma acima de **R$ 40.000,00** ou com ganhos líquidos tributáveis;
+  - na **atividade rural**, teve receita bruta acima de **R$ 169.440,00** ou quer compensar prejuízos;
+  - tinha em 31/12 bens e direitos, inclusive terra nua, acima de **R$ 800.000,00**;
+  - passou à condição de **residente** e assim estava em 31/12;
+  - optou pela isenção do ganho na venda de **imóvel residencial** com reaplicação em **180 dias** (Lei 11.196/2005, art. 39);
+  - optou pela **transparência fiscal** de controlada no exterior, tinha **trust** em 31/12 ou rendimentos de aplicações e controladas no exterior (Lei 14.754/2023);
+  - optou pela **atualização a valor de mercado** de imóveis (Lei 14.973/2024, art. 6º).
+- **Dispensas (§ 1º, p. 81):** quem se enquadra **só** nos bens acima de R$ 800.000,00, se os bens comuns foram declarados pelo cônjuge ou companheiro e os privativos não passam do limite; quem consta como **dependente** em declaração de outra pessoa que informou seus rendimentos e bens.
+- **Prazo (p. 27; Lei 9.250, art. 7º):** até o último dia útil de **abril** do ano seguinte.
+
+> [!warning]- Pendência: valores do exercício de 2025 e norma só pelo PDF
+> Os limites acima são do exercício de 2025 (ano-calendário de 2024), na instrução normativa anual da RFB, que o PDF não identifica e que não foi conferida na fonte oficial. Para o exercício de 2027 (ano-calendário de 2026), conferir a IN do ano e o efeito da Lei 15.270/2025 (tributação mínima acima de R$ 600.000,00).
+
+> [!info]- Ponte
+> - [[P2 - Legislação Tributária Federal#IRPF: transferência de residência — chegada ao País, saída definitiva ou temporária e ausentes a serviço do Brasil (RIR/2018, arts. 14 a 19, 37, 684 e 918)]]: quem passa a ser residente no ano.
+> - [[P2 - Legislação Tributária Federal#IRPF: isenções no mercado financeiro e na alienação de bens e imóveis (RIR/2018, art. 35, IV a VI; Lei 11.033/2004, art. 3º)]]: a isenção do imóvel residencial com reaplicação em 180 dias.
 
 ## IRPJ
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-- Fichas RFB/FGV (`nao-lido`): [[04 - IRPJ - Contribuintes, Lucro Real, Presumido e Arbitrado]] · [[05 - IRPJ - Preço de Transferência, MEP, Lucros no Exterior, Ganho de Capital e Reorganizações]]
+- Fichas RFB/FGV: [[04 - IRPJ - Contribuintes, Lucro Real, Presumido e Arbitrado]] (`em-andamento`, PDF 9 gravado em 06/12/2026) · [[05 - IRPJ - Preço de Transferência, MEP, Lucros no Exterior, Ganho de Capital e Reorganizações]] (`nao-lido`)
+
+> [!info]- Fonte do bloco
+> **Lastro:** *IRPJ – Parte 1* (`9. IRPJ – Parte 1.pdf`, 56 págs., gravado em 06/12/2026) e *IRPJ – Parte 2* (`10. IRPJ – Parte 2.pdf`, 124 págs., lotes A, p. 3–42, e B, p. 42–98, gravados em 06/12/2026), Estratégia, Prof. Fábio Dutra, páginas citadas (nos headings do PDF 10, as páginas são as dele). PDF 11 ainda não absorvido.
+> **Texto literal:** **RIR/2018 (Decreto 9.580/2018)** (arts. 158 a 162, 167, 174, 178 a 203, 505, 831 e 861) e **LC 214/2025** (art. 59, § 5º, na redação da LC 227/2026); do PDF 10, **RIR/2018** (arts. 209, 210, 217, 232, 257 a 261, 285, 311 a 324, 330 a 332, 336, 337, 480, 484, 499, 503, 579 a 585, 623, 624, 730, 901 e 902; do lote B, 208, 218 a 222, 227, 262, 264, 265, 271, 274, 275, 277, 278, 284, 286, 287, 301 a 310, 339 a 344, 347, 352 a 355, 357, 361, 362, 368 a 376, 380, 382 a 387, 397 a 410, 412, 413, 415, 416, 526 a 532, 566, 567 e 1.025) e **Lei 9.249/1995** (arts. 21 e 9º, §§ 2º e 8º, nas redações da LC 224/2025 e da Lei 14.789/2023), conferidos na redação vigente do Planalto em 06/12/2026 (cópias em `.vault-meta/leis/`).
+> **Só pelo PDF (sem conferência direta na fonte oficial):** IN RFB 2.119/2022 (SCP no CNPJ), Lei 11.196/2005 (art. 129), Lei 11.128/2005 na redação da Lei 14.350/2022 (Prouni), Lei 14.286/2021 (art. 189, II), IN SRF 588/2005 (art. 17), IN SRF 333/2003, ADN Cosit 4/1999 e o entendimento do STF sobre estatal prestadora de serviço público; do PDF 10, ADI SRF 5/2001 (exportação × lucro do exterior) e IN RFB 1.700/2017 (art. 205, § 5º, separação do prejuízo não operacional); do lote B, IN RFB 1.700/2017 (art. 47, balancetes), IN RFB 2.004/2021 (ECF), a revogação da base legal dos arts. 363 a 365 do RIR pela Lei 14.596/2023 e as faixas de 2014 da Lei 9.430/1996, art. 9º (conferidas só no RIR, art. 347).
+
+> [!example]- Cobrado em prova (PDFs 9 e 10)
+> - **CESPE 2022, PGE-RJ — Analista Contábil (p. 39–40):** "todos os empresários individuais são contribuintes do IRPF" → errado: o empresário constituído como empresa individual é equiparado a PJ e paga IRPJ (RIR, arts. 158 e 162) → [[#IRPJ: contribuintes, pessoas jurídicas e equiparadas (RIR/2018, arts. 158 a 167)]].
+> - **IBADE 2021, CRM-AC — Contador (p. 40–41):** certa a D (empresas individuais equiparadas a PJ); erradas: excluir as subsidiárias das estatais (art. 158, § 3º), computar aluguéis do titular no lucro da empresa individual (art. 174, I), tratar condomínio de imóveis como sociedade em comum (art. 167) e estender a imunidade a quem recebe rendimentos da PJ imune (art. 178, p. u.).
+> - **Inéditas do PDF 9 (p. 8–9, 19–20, 23 e 38–39):** PJ de direito público não é contribuinte; PJ resultante da transformação é **contribuinte** quanto aos fatos posteriores; responde pelo excesso de poderes o diretor, não o sócio-quotista; responsabilidade do sócio da sociedade de pessoas por excesso de poderes é **pessoal**; domicílio com vários estabelecimentos é **à opção** (centralizador ou sede); filantrópica é **isenta**, não imune; FGC é isento.
+> - **FGV 2023, RFB — Analista-Tributário (PDF 10, p. 103–104):** V/F sobre o regime de apuração; a 1ª afirmativa é **falsa** porque o período é **trimestral**, não quadrimestral (art. 217); as outras duas, sobre a opção pela estimativa e a base estimada, são verdadeiras (gab. D: F, V, V) → [[#IRPJ: fato gerador, período de apuração e eventos especiais (RIR/2018, arts. 209, 210, 217 e 232)]].
+> - **Legalle 2025, SAMAE Caxias do Sul; CESGRANRIO 2023, Transpetro (2 questões) e 2022, Eletronuclear (PDF 10, p. 98–106):** regimes real, presumido e arbitrado; apuração **trimestral** (não semestral); 15% com adicional de 10% sobre o que passar de R$ 20 mil/mês; tributo dedutível por competência, menos a CSLL; estimativa **mensal** → [[#IRPJ: alíquota, adicional e lançamento (RIR/2018, arts. 623, 624, 901 e 902)]].
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q36 (gab. D · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Trecho usado:** [[#IRPJ: provisões, perdas no recebimento de créditos, tributos e multas (RIR/2018, arts. 339 a 352)]] (RIR/2018, art. 352, § 6º: a CSLL não é dedutível do lucro real)
 > **Como cobrou:** jurisprudência — Indedutibilidade da CSLL na base do IRPJ (STF); a certa é "(D) é devida, pois o valor pago a título de CSLL, pela circunstância de ser utilizado para solver obrigação tributária, não perde a característica de corresponder à parte dos lucros ou da renda do contribuinte."
 > **Lastro:** PDF p. 11 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q36]]
+
+### IRPJ: contribuintes, pessoas jurídicas e equiparadas (RIR/2018, arts. 158 a 167)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Quem é contribuinte (RIR/2018, art. 158, p. 3–4):** **(I)** as pessoas jurídicas e **(II)** as empresas individuais. Vale <mark>independentemente de a PJ estar regularmente constituída</mark>, bastando que configure unidade econômica ou profissional (§ 1º). Salvo disposição em contrário, "pessoa jurídica" no RIR abrange todos os contribuintes do artigo (§ 6º).
+  - **Liquidação extrajudicial e falência (§ 2º):** seguem as normas das PJ quanto às operações do período de realização do ativo e pagamento do passivo.
+  - **Empresas públicas, sociedades de economia mista <mark>e suas subsidiárias</mark> (§ 3º):** contribuintes nas mesmas condições das demais PJ.
+  - **Cooperativas de consumo (§ 4º e art. 195):** tributadas como as demais PJ. **FII (§ 5º e art. 831):** tributado como PJ se aplicar em empreendimento que tenha como incorporador, construtor ou sócio cotista com **mais de 25%** das quotas (sozinho ou com pessoa ligada).
+- **Pessoas jurídicas (art. 159, p. 4–5):** **(I)** PJ de **direito privado** domiciliadas no País, sejam quais forem fins, nacionalidade ou participantes do capital; **(II)** filiais, sucursais, agências ou representações no País de PJ com sede no exterior; **(III)** <mark>comitentes domiciliados no exterior</mark>, quanto aos resultados das operações de seus mandatários ou comissários no País (o único contribuinte domiciliado fora). PJ de direito público **não** está no rol.
+- **Equiparadas (arts. 160 a 162, p. 5–8):** **sociedade em conta de participação** (arts. 160 e 161: normas das PJ em geral na apuração e na tributação dos lucros) e **empresas individuais** (art. 162): **(I)** empresários do CC, arts. 966 a 969; **(II)** PF que explore, em nome individual, habitual e profissionalmente, atividade econômica com fim especulativo de lucro, vendendo bens ou serviços a terceiros; **(III)** PF que promova **incorporação de prédios em condomínio ou loteamento** de terrenos.
+  - **Não viram empresa individual (art. 162, § 2º)** quando exercidas **individualmente**: profissões como médico, engenheiro, advogado, dentista, veterinário, professor, economista, contador, jornalista, pintor, escritor, escultor e assemelhadas; serviços não comerciais; agentes e representantes que não operam por conta própria; serventuários da Justiça; corretores, leiloeiros e despachantes; empreitada só de lavor; exploração de obra pelo próprio autor. Essas rendas vão para o **IRPF** (carnê-leão e livro-caixa, p. 7).
+- **Condomínio na propriedade de imóveis (art. 167):** <mark>não é sociedade em comum</mark>, ainda que tenha PJ entre os condôminos; cada condômino PF é analisado como se fosse o único titular, na proporção de sua parte. O condomínio do incorporador, mesmo inscrito no CNPJ, não é contribuinte (p. 7).
+- **Rendimentos fora do lucro da empresa individual (art. 174):** aluguéis, sublocação, arrendamento de imóveis e exploração de imóvel rural do titular, e outros rendimentos dele, **não** entram no lucro da empresa individual (ficam na PF) (cobrado na IBADE 2021, PDF p. 40).
+
+> [!warning]- Pontos que vêm só do PDF ou divergem do RIR
+> - **"Firmas individuais" × "empresários":** o PDF (p. 6) transcreve o art. 162, § 1º, I, como "as firmas individuais" (redação do RIR/1999). No **RIR/2018 vigente** o inciso diz "os empresários constituídos na forma estabelecida no art. 966 ao art. 969 da Lei nº 10.406, de 2002 - Código Civil". A prova pode usar as duas expressões.
+> - **Imunidade de estatal prestadora de serviço público** (p. 4): o PDF cita o entendimento do STF sem precedente identificado; use só se a questão pedir a jurisprudência.
+> - **SCP no CNPJ (IN RFB 2.119/2022, Anexo I)** e **sociedade de serviços intelectuais (Lei 11.196/2005, art. 129)** (p. 7–8): só pelo PDF, sem conferência no Planalto.
+
+> [!quote]- Texto literal: RIR/2018, arts. 158 a 162, 167 e 174 (Planalto, vigente)
+> Art. 158. São contribuintes do imposto sobre a renda e terão seus lucros apurados de acordo com este Regulamento (Decreto-Lei nº 5.844, de 1943, art. 27):
+> I - as pessoas jurídicas, a que se refere o Capítulo I deste Título; e
+> II - as empresas individuais, a que se refere o Capítulo II deste Título.
+> § 1º O disposto neste artigo aplica-se independentemente de a pessoa jurídica estar regularmente constituída, bastando que configure uma unidade econômica ou profissional (Decreto-Lei nº 5.844, de 1943, art. 27, § 2º; e Lei nº 5.172, de 1966 - Código Tributário Nacional, art. 126, caput, inciso III).
+> § 2º As entidades submetidas aos regimes de liquidação extrajudicial e de falência ficam sujeitas às normas de incidência do imposto aplicáveis às pessoas jurídicas, em relação às operações praticadas durante o período em que perdurarem os procedimentos para a realização de seu ativo e o pagamento do passivo (Lei nº 9.430, de 1996, art. 60).
+> § 3º As empresas públicas e as sociedades de economia mista, e as suas subsidiárias, são contribuintes nas mesmas condições das demais pessoas jurídicas (Constituição, art. 173, § 2º; e Lei nº 6.264, de 18 de novembro de 1975, art. 1º e art. 2º).
+> § 4º As sociedades cooperativas de consumo que tenham por objeto a compra e o fornecimento de bens aos consumidores ficam sujeitas às mesmas normas de incidência do imposto sobre a renda aplicáveis às demais pessoas jurídicas (Lei nº 9.532, de 1997, art. 69).
+> § 5º Fica sujeito à tributação aplicável às pessoas jurídicas o fundo de investimento imobiliário nas condições previstas no art. 831 (Lei nº 9.779, de 1999, art. 2º).
+> § 6º Exceto se houver disposição em contrário, a expressão pessoa jurídica, quando empregada neste Regulamento, compreende todos os contribuintes a que se refere este artigo.
+> Art. 159. Consideram-se pessoas jurídicas, para fins do disposto no inciso I do caput do art. 158 :
+> I - as pessoas jurídicas de direito privado domiciliadas no País, sejam quais forem os seus fins, a sua nacionalidade ou os participantes em seu capital (Decreto-Lei nº 5.844, de 1943, art. 27; Lei nº 4.131, de 3 de setembro de 1962, art. 42; e Lei nº 6.264, de 1975, art. 1º);
+> II - as filiais, as sucursais, as agências ou as representações no País das pessoas jurídicas com sede no exterior (Lei nº 3.470, de 1958, art. 76; Lei nº 4.131, de 1962, art. 42; e Lei nº 6.264, de 1975, art. 1º); e
+> III - os comitentes domiciliados no exterior, quanto aos resultados das operações realizadas por seus mandatários ou seus comissários no País (Lei nº 3.470, de 1958, art. 76).
+> Art. 160. As sociedades em conta de participação são equiparadas às pessoas jurídicas (Decreto-Lei nº 2.303, de 21 de novembro de 1986, art. 7º; e Decreto-Lei nº 2.308, de 19 de dezembro de 1986, art. 3º).
+> Art. 161. Na apuração dos resultados das sociedades em conta de participação, assim como na tributação dos lucros apurados e dos distribuídos, serão observadas as normas aplicáveis às pessoas jurídicas em geral e o disposto no art. 269 (Decreto-Lei nº 2.303, de 1986, art. 7º, parágrafo único).
+> Art. 162. As empresas individuais são equiparadas às pessoas jurídicas (Decreto-Lei nº 1.706, de 23 de outubro de 1979, art. 2º).
+> § 1º São empresas individuais:
+> I - os empresários constituídos na forma estabelecida no art. 966 ao art. 969 da Lei nº 10.406, de 2002 - Código Civil;
+> II - as pessoas físicas que, em nome individual, explorem, habitual e profissionalmente, qualquer atividade econômica de natureza civil ou comercial, com o fim especulativo de lucro, por meio da venda a terceiros de bens ou serviços (Lei nº 4.506, de 1964, art. 41, § 1º, alínea “b”; e Decreto-Lei nº 5.844, de 1943, art. 27, § 1º); e
+> III - as pessoas físicas que promovam a incorporação de prédios em condomínio ou loteamento de terrenos, nos termos estabelecidos na Seção II deste Capítulo (Decreto-Lei nº 1.381, de 23 de dezembro de 1974, art. 1º e art. 3º, caput, inciso III).
+> § 2º O disposto no inciso II do § 1º não se aplica às pessoas físicas que, individualmente, exerçam as profissões ou explorem as atividades de:
+> I - médico, engenheiro, advogado, dentista, veterinário, professor, economista, contador, jornalista, pintor, escritor, escultor e de outras que lhes possam ser assemelhadas (Decreto-Lei nº 5.844, de 1943, art. 6º, caput, alínea “a”; Lei nº 4.480, de 14 de novembro de 1964, art. 3 º; e Lei nº 10.406, de 2002 - Código Civil, art. 966, parágrafo único);
+> II - profissões, ocupações e prestação de serviços não comerciais (Decreto-Lei nº 5.844, de 1943, art. 6º, caput, alínea “b”);
+> III - agentes, representantes e outras pessoas sem vínculo empregatício que, ao tomar parte em atos de comércio, não os pratiquem, todavia, por conta própria (Decreto-Lei nº 5.844, de 1943, art. 6º, caput, alínea “c”);
+> IV - serventuários da Justiça, como tabeliães, notários, oficiais públicos, entre outros (Decreto-Lei nº 5.844, de 1943, art. 6º, caput, alínea “d”);
+> V - corretores, leiloeiros e despachantes, seus prepostos e seus adjuntos (Decreto-Lei nº 5.844, de 1943, art. 6º, caput, alínea “e”);
+> VI - exploração individual de contratos de empreitada unicamente de lavor, de qualquer natureza, quer se trate de trabalhos arquitetônicos, topográficos, terraplenagem, construções de alvenaria e outras congêneres, quer de serviços de utilidade pública, tanto de estudos como de construções (Decreto-Lei nº 5.844, de 1943, art. 6º, caput, alínea “f”); e
+> VII - exploração de obras artísticas, didáticas, científicas, urbanísticas, projetos técnicos de construção, instalações ou equipamentos, exceto quando não explorados diretamente pelo autor ou pelo criador do bem ou da obra (Decreto-Lei nº 5.844, de 1943, art. 6º, caput, alínea “g”; e Lei nº 10.406, de 2002 - Código Civil, art. 966, parágrafo único).
+>
+> Art. 167. Os condomínios na propriedade de imóveis não são considerados sociedades em comum, ainda que pessoas jurídicas também façam parte deles (Decreto-Lei nº 1.381, de 1974, art. 7º).
+> Parágrafo único. A cada condômino, pessoa física, serão aplicados os critérios de caracterização da empresa individual e os demais dispositivos legais, como se ele fosse o único titular da operação imobiliária, nos limites de sua participação (Decreto-Lei nº 1.381, de 1974, art. 7º, parágrafo único).
+>
+> Art. 174. Não serão computados, para fins de apuração do lucro da empresa individual (Decreto-Lei nº 1.381, de 1974, art. 9º, § 4º):
+> I - os rendimentos de locação, sublocação ou arrendamento de imóveis, percebidos pelo titular da empresa individual, e aqueles decorrentes da exploração econômica de imóveis rurais, ainda que sejam imóveis cuja alienação acarrete a inclusão do resultado correspondente no lucro da empresa individual; e
+> II - outros rendimentos percebidos pelo titular da empresa individual.
+
+> [!quote]- Texto literal: RIR/2018, art. 831 (FII tributado como PJ)
+> Art. 831. Fica sujeito à tributação aplicável às pessoas jurídicas o fundo de investimento imobiliário que aplicar recursos em empreendimento imobiliário que tenha como incorporador, construtor ou sócio, cotista que possua, isoladamente ou em conjunto com pessoa a ele ligada, mais de vinte e cinco por cento das quotas do fundo (Lei nº 9.779, de 1999, art. 2º, caput).
+> Parágrafo único. Para fins do disposto no caput, considera-se pessoa ligada ao cotista (Lei nº 9.779, de 1999, art. 2º, parágrafo único) :
+> I - pessoa física:
+> a) os seus parentes até o segundo grau; e
+> b) a empresa sob o seu controle ou de quaisquer de seus parentes até o segundo grau; e
+> II - pessoa jurídica, a pessoa que seja controladora, controlada ou coligada, conforme definido nos § 1º e § 2º do art. 243 da Lei nº 6.404, de 1976.
+
+> [!tip]- Lupa: equiparada × profissional liberal
+> **A ideia em uma frase:** a pessoa física só vira "empresa" para o IR quando vende bens ou serviços com fim especulativo de lucro, ou quando incorpora e loteia; o profissional que trabalha **sozinho** na sua profissão continua PF.
+> **Passo a passo:** (1) É PJ de direito privado no País, filial de estrangeira ou comitente no exterior? Contribuinte (art. 159). (2) É SCP? Equiparada (art. 160). (3) É PF? Veja se é empresário do CC, se explora atividade com fim especulativo vendendo a terceiros, ou se incorpora ou loteia (art. 162, § 1º). (4) A atividade está no § 2º e é exercida **individualmente** (ter uma secretária não muda isso; contratar outros profissionais para a mesma atividade muda, p. 7)? Então é **IRPF** com carnê-leão.
+> **O erro clássico:** incluir PJ de direito público entre os contribuintes (inédita da p. 8); excluir as **subsidiárias** das estatais (IBADE 2021, p. 40); dizer que **todo** empresário individual paga IRPF (CESPE PGE-RJ 2022, p. 39–40); tratar o condomínio de imóveis como sociedade em comum (art. 167).
+
+> [!info]- Ponte
+> - [[#IRPF: carnê-leão e livro-caixa (RIR/2018, arts. 68, 69 e 118 a 121)]]: onde vai a renda do profissional liberal que trabalha sozinho (art. 162, § 2º).
+
+### IRPJ: responsabilidade dos sucessores (RIR/2018, arts. 196 a 199)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Reorganizações societárias (art. 196, I a III, p. 10–11):** respondem pelo IRPJ da sucedida a PJ resultante da **transformação**, a constituída pela **fusão** ou pela **cisão** e a que **incorporar** outra ou parcela de sociedade cindida. Para fatos geradores **posteriores** à operação, a PJ resultante é **contribuinte**, não responsável (inédita da p. 19–20).
+- **Solidariedade na cisão (art. 196, p. u., I e II, p. 11):** **cisão total** → solidárias as sociedades que receberam parcelas do patrimônio da extinta; **cisão parcial** → solidárias <mark>a cindida e a que absorveu a parcela</mark>.
+- **Extinção da PJ (art. 196, IV e V, p. 12–13):** responde a **PF sócia** da PJ extinta por liquidação (ou seu espólio) que **continuar a atividade**, sob qualquer razão social ou firma individual; e respondem os **sócios com poderes de administração** da PJ que deixar de funcionar **sem liquidação** ou sem entregar a declaração do encerramento da liquidação (dissolução irregular), <mark>solidariamente entre si</mark> (p. u., III).
+- **Aquisição de fundo de comércio ou estabelecimento (art. 197, p. 13–16):** quem adquire e **continua a exploração** responde pelo IR relativo ao fundo ou estabelecimento, devido até a data do ato:
+  - **integralmente**, se o alienante **cessar** a atividade;
+  - **subsidiariamente** com o alienante, se este prosseguir na exploração ou iniciar **em até seis meses** nova atividade, no mesmo ou em outro ramo.
+  - **Não se aplica (§ 1º)** à alienação judicial **em falência** ou de **filial ou unidade produtiva isolada em recuperação judicial**, salvo se o adquirente for sócio da falida/recuperanda ou de sociedade controlada por ela, parente até o 4º grau do devedor ou de seus sócios, ou agente do devedor para fraudar a sucessão (§ 2º).
+- **Carteira de plano de saúde (art. 198, p. 16–17):** a aquisição <mark>não transmite responsabilidade</mark> se mantidas as condições de cobertura e as carências, e se a alienação for determinada pelo órgão federal competente e não transferir direitos a receber anteriores.
+- **Alcance (art. 199, p. 17):** créditos constituídos, em constituição ou constituídos depois, desde que relativos a obrigações surgidas **até a data do ato**.
+
+> [!warning]- Numeração antiga no PDF
+> Na p. 13 o PDF diz que "o art. 208 do RIR" trata do adquirente de fundo de comércio; no **RIR/2018** o dispositivo é o **art. 197** (o próprio PDF transcreve o art. 197 logo em seguida). O 208 é a numeração do RIR/1999.
+
+> [!quote]- Texto literal: RIR/2018, arts. 196 a 199 (Planalto, vigente)
+> Art. 196. Respondem pelo imposto sobre a renda devido pelas pessoas jurídicas transformadas, extintas ou cindidas (Lei nº 5.172, de 1966 - Código Tributário Nacional, art. 132; e Decreto-Lei nº 1.598, de 1977, art. 5º, caput):
+> I - a pessoa jurídica resultante da transformação de outra;
+> II - a pessoa jurídica constituída pela fusão de outras ou em decorrência de cisão de sociedade;
+> III - a pessoa jurídica que incorporar outra ou parcela do patrimônio de sociedade cindida;
+> IV - a pessoa física sócia da pessoa jurídica extinta por meio de liquidação, ou o seu espólio, que continuar a exploração da atividade social, sob a mesma ou outra razão social, ou sob firma individual; e
+> V - os sócios, com poderes de administração, da pessoa jurídica que deixar de funcionar sem proceder à liquidação, ou sem apresentar a declaração de rendimentos no encerramento da liquidação.
+> Parágrafo único. Respondem solidariamente pelo imposto sobre a renda devido pela pessoa jurídica (Decreto-Lei nº 1.598, de 1977, art. 5º, § 1º):
+> I - as sociedades que receberem parcelas do patrimônio da pessoa jurídica extinta por cisão;
+> II - a sociedade cindida e a sociedade que absorver parcela do seu patrimônio, na hipótese de cisão parcial; e
+> III - os sócios com poderes de administração da pessoa jurídica extinta, na hipótese prevista no inciso V do caput.
+> Art. 197. A pessoa física ou jurídica que adquirir de outra, por qualquer título, fundo de comércio ou estabelecimento comercial, industrial ou profissional, e continuar a sua exploração, sob a mesma ou outra razão social, ou sob firma ou nome individual, responde pelo imposto sobre a renda, relativo ao fundo ou ao estabelecimento adquirido, devido até a data do ato (Lei nº 5.172, de 1966 - Código Tributário Nacional, art. 133):
+> I - integralmente, se o alienante cessar a exploração do comércio, da indústria ou da atividade; e
+> II - subsidiariamente com o alienante, se este prosseguir na exploração ou iniciar dentro de seis meses, contados da data da alienação, nova atividade no mesmo ou em outro ramo de comércio, indústria ou profissão.
+> § 1º O disposto no caput não se aplica à hipótese de alienação judicial (Lei nº 5.172, de 1966 - Código Tributário Nacional, art. 133):
+> I - em processo de falência; e
+> II - de filial ou de unidade produtiva isolada, em processo de recuperação judicial.
+> § 2º O disposto no § 1º não se aplica quando o adquirente for (Lei nº 5.172, de 1966 - Código Tributário Nacional, art. 133):
+> I - sócio:
+> a) da sociedade falida ou em recuperação judicial, ou
+> b) da sociedade controlada pelo devedor falido ou em recuperação judicial;
+> II - parente, em linha reta ou colateral até o quarto grau, consanguíneo ou afim, do devedor falido ou em recuperação judicial ou de qualquer de seus sócios; ou
+> III - identificado como agente do falido ou do devedor em recuperação judicial com o objetivo de fraudar a sucessão tributária.
+> § 3º Em processo de falência, o produto da alienação judicial de empresa, filial ou unidade produtiva isolada permanecerá em conta de depósito à disposição do juízo de falência pelo prazo de um ano, contado da data da alienação, e somente poderá ser utilizado para o pagamento de créditos extraconcursais ou de créditos que preferem ao tributário (Lei nº 5.172, de 1966 - Código Tributário Nacional, art. 133).
+> Art. 198. A aquisição de carteira de planos privados de assistência à saúde não caracteriza transmissão de responsabilidade tributária, observado o disposto no art. 197, desde que sejam asseguradas a todos os participantes da referida carteira as mesmas condições de cobertura assistencial, além da contagem de prazos de carência e de aquisição de benefícios já transcorridos, e a alienação, ainda que a preço simbólico ou a título gratuito (Medida Provisória nº 2.189-49, de 23 de agosto de 2001, art. 15):
+> I - seja efetuada por determinação do órgão competente do Poder Executivo federal, com a finalidade de evitar danos ao consumidor ou ao usuário; e
+> II - não implique transferência à adquirente de direitos a receber relativos a operações realizadas ou serviços prestados anteriormente à alienação, ou de qualquer outra parcela do patrimônio da alienante.
+> Art. 199. O disposto neste Capítulo aplica-se por igual aos créditos tributários definitivamente constituídos ou em curso de constituição à data dos atos nele referidos, e aos constituídos posteriormente aos mesmos atos, desde que relativos a obrigações tributárias surgidas até a referida data (Lei nº 5.172, de 1966 - Código Tributário Nacional, art. 129).
+
+> [!tip]- Lupa: integral × subsidiária × solidária na sucessão empresarial
+> **A ideia em uma frase:** a intensidade da responsabilidade depende de o Fisco ainda conseguir achar o devedor original.
+> **Passo a passo:** (1) Houve transformação, fusão, incorporação ou cisão? A sucessora responde (art. 196); na cisão, olhe se é total (as receptoras, solidárias) ou parcial (a cindida **e** as receptoras, solidárias). (2) Houve compra de fundo ou estabelecimento? O adquirente só responde se **continuar a mesma exploração**. (3) O alienante parou de vez? Adquirente responde **integralmente**. Continuou ou voltou em até 6 meses, em qualquer ramo? Adquirente responde **subsidiariamente** (benefício de ordem). (4) Foi alienação judicial na falência ou de UPI na recuperação? Sem sucessão, salvo adquirente ligado ao devedor.
+> **O erro clássico:** chamar de "responsável" a PJ resultante quanto a fatos geradores posteriores (ela é contribuinte); achar que, na cisão parcial, só a receptora responde; esquecer que o prazo de seis meses vale para nova atividade **em qualquer ramo**.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Sucessão empresarial, denúncia espontânea e responsabilidade do sócio]]: CTN, arts. 132 e 133, de onde saem os arts. 196 e 197 do RIR.
+> - [[P2 - Direito Tributário#Responsabilidade Tributária]]: Súmula STJ 435 (empresa que deixa de funcionar no domicílio fiscal sem comunicar presume-se dissolvida irregularmente, redirecionando a execução ao sócio-gerente), ligada ao art. 196, V.
+> - [[#IRPF: responsabilidade dos sucessores, espólio e meeiro (RIR/2018, art. 21; CTN, art. 131, II e III)]]: o lado da pessoa física.
+
+### IRPJ: responsabilidade de terceiros — solidária × pessoal (RIR/2018, arts. 200 e 201)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Atuação regular ou omissão (art. 201, p. 17–18):** na **impossibilidade de exigir** do contribuinte, respondem "solidariamente" nos atos em que intervierem ou pelas omissões: administradores de bens de terceiros, síndico e comissário (hoje, **administrador judicial**), tabeliães, escrivães e serventuários, e **sócios na liquidação de sociedade de pessoas**.
+  - Apesar do "solidariamente", a exigência de impossibilidade prévia dá natureza **subsidiária**; na literalidade, a banca pode dar como certo o termo legal (p. 18).
+  - Em penalidades, <mark>só as de caráter moratório</mark> (§ 1º). A extinção de firma ou sociedade de pessoas **não exime** o titular ou os sócios da responsabilidade solidária (§ 2º).
+- **Excesso de poderes ou infração de lei, contrato ou estatuto (art. 200, p. 18–19):** <mark>pessoalmente responsáveis</mark> as mesmas pessoas do art. 201 e mais **mandatários, prepostos e empregados** e **diretores, gerentes ou representantes** de PJ de direito privado. Responde o **sócio-gerente** pela gestão, não o sócio-quotista pela simples condição de sócio (inédita da p. 20).
+  - **Comissários, mandatários, agentes ou representantes de PJ domiciliada no exterior** respondem pessoalmente pelo imposto das operações feitas no Brasil (art. 200, p. u.).
+
+> [!warning]- Numeração antiga no PDF
+> Na p. 18 o PDF diz que "o art. 210 do RIR" trata da responsabilidade pessoal por excesso de poderes; no **RIR/2018** é o **art. 200** (transcrito logo depois no próprio PDF). O 210 é do RIR/1999.
+
+> [!quote]- Texto literal: RIR/2018, arts. 200 e 201 (Planalto, vigente)
+> Art. 200. São pessoalmente responsáveis pelos créditos correspondentes a obrigações tributárias resultantes de atos praticados com excesso de poderes ou infração a lei, contrato social ou estatutos (Lei nº 5.172, de 1966 - Código Tributário Nacional, art. 134, caput, inciso III e incisos V ao VII, e art. 135):
+> I - os administradores de bens de terceiros, pelo imposto sobre a renda devido por estes;
+> II - o síndico e o comissário, pelo imposto sobre a renda devido pela massa falida ou pelo concordatário;
+> III - os tabeliães, os escrivães e os demais serventuários de ofício, pelo imposto sobre a renda devido sobre os atos praticados por eles, ou perante eles, em razão do seu ofício;
+> IV - os sócios, na hipótese de liquidação de sociedade de pessoas;
+> V - os mandatários, os prepostos e os empregados; e
+> VI - os diretores, os gerentes ou os representantes de pessoas jurídicas de direito privado.
+> Parágrafo único. Os comissários, os mandatários, os agentes ou os representantes de pessoas jurídicas domiciliadas no exterior respondem, pessoalmente, pelos créditos correspondentes às obrigações tributárias resultantes das operações mencionadas nos art. 411 e art. 412 (Decreto-Lei nº 5.844, de 1943, art. 192, parágrafo único; e Lei nº 3.470, de 1958, art. 76).
+> Art. 201. Na hipótese de impossibilidade de exigência do cumprimento da obrigação principal pelo contribuinte, respondem solidariamente com este nos atos em que intervierem ou pelas omissões de que forem responsáveis (Lei nº 5.172, de 1966 - Código Tributário Nacional, art. 134, caput, inciso III e incisos V ao VII):
+> I - os administradores de bens de terceiros, pelo imposto sobre a renda devido por estes;
+> II - o síndico e o comissário, pelo imposto sobre a renda devido pela massa falida ou pelo concordatário;
+> III - os tabeliães, os escrivães e os demais serventuários de ofício, pelo imposto sobre a renda devido sobre os atos praticados por eles, ou perante eles, em razão do seu ofício; e
+> IV - os sócios, na hipótese de liquidação de sociedade de pessoas.
+> § 1º O disposto neste artigo somente se aplica, em matéria de penalidades, às de caráter moratório (Lei nº 5.172, de 1966 - Código Tributário Nacional, art. 134, parágrafo único).
+> § 2º A extinção de firma ou sociedade de pessoas não exime o titular ou os sócios da responsabilidade solidária do débito fiscal (Decreto-Lei nº 5.844, de 1943, art. 53).
+
+> [!tip]- Lupa: art. 201 (subsidiária, só multa moratória) × art. 200 (pessoal, ato ilícito)
+> **A ideia em uma frase:** quem só se omitiu responde se o contribuinte não pagar; quem agiu com excesso de poderes ou infração responde **no lugar** dele.
+> **Passo a passo:** (1) O enunciado fala em ato **regular** ou omissão e em impossibilidade de cobrar do contribuinte? Art. 201: "solidária" (de fato subsidiária) e só multa moratória. (2) Fala em **excesso de poderes ou infração de lei, contrato social ou estatuto**? Art. 200: responsabilidade **pessoal**. (3) Aparecem diretor, gerente, mandatário, preposto ou empregado? Esses só estão no art. 200. (4) Sócio de sociedade de pessoas na liquidação aparece nos dois: regular → art. 201; com excesso → art. 200.
+> **O erro clássico:** dizer que a responsabilidade do sócio da sociedade de pessoas por excesso de poderes é subsidiária (é pessoal, inédita da p. 20); responsabilizar o sócio-quotista pelos atos dos diretores.
+
+> [!info]- Ponte
+> - [[#IRPF: responsabilidade de terceiros e proporcionalidade dos menores (RIR/2018, arts. 22 a 25; CTN, arts. 134 e 135)]]: a mesma lógica dos arts. 134 e 135 do CTN aplicada à pessoa física.
+> - [[P2 - Direito Tributário#Responsabilidade Tributária]]: CTN, arts. 134 e 135, e Súmula STJ 430 (inadimplemento, sozinho, não responsabiliza o sócio-gerente).
+
+### IRPJ: domicílio fiscal e intimação (RIR/2018, arts. 202 e 203; LC 214/2025, art. 59, § 5º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Para o IRPJ (art. 202, I, p. 21–22):** um único estabelecimento → o lugar onde ele está; mais de um → <mark>à opção da PJ</mark>, o estabelecimento **centralizador** das operações **ou** a **sede** no País (não é "necessariamente a sede", inédita da p. 23).
+- **Como fonte pagadora (art. 202, II):** o lugar do <mark>estabelecimento matriz</mark> da PJ que pagar, creditar, entregar, remeter ou empregar rendimento sujeito à retenção.
+- **PJ procuradora ou representante de residente no exterior (§ 1º):** o lugar do seu estabelecimento ou da sede da representação no País.
+- **Regra residual e recusa (§§ 2º e 3º):** não cabendo as regras anteriores, vale o lugar dos **bens** ou dos **atos ou fatos** que originaram a obrigação; a autoridade pode **recusar** o domicílio eleito que impossibilite ou dificulte a arrecadação ou a fiscalização, aplicando-se essa regra residual.
+- **Intimação (art. 203 = Decreto 70.235/1972, art. 23, §§ 4º e 5º, p. 22):** endereço postal cadastral e endereço eletrônico atribuído pelo Fisco, este **com autorização expressa** do sujeito passivo.
+- **DTE obrigatório para PJ (LC 214/2025, art. 59, § 5º, p. 23):** o Domicílio Tributário Eletrônico do art. 332 da LC 214 é unificado, no âmbito do IBS, e <mark>obrigatório para todas as entidades e PJ sujeitas ao CNPJ</mark>, o que contrasta com a exigência de autorização do art. 203 do RIR.
+
+> [!warning]- O PDF tira o "matriz" do inciso II (p. 21)
+> No texto da p. 21 o PDF diz que o domicílio da fonte pagadora é "o lugar do estabelecimento que pagar, creditar…". O **RIR/2018, art. 202, II**, diz "o lugar do **estabelecimento matriz** da pessoa jurídica que pagar…" (Lei 9.779/1999, art. 15), e o quadro da p. 22 do próprio PDF traz a palavra. Fique com "matriz".
+
+> [!quote]- Texto literal: RIR/2018, arts. 202 e 203 (Planalto, vigente)
+> Art. 202. O domicílio fiscal da pessoa jurídica é (Lei nº 4.154, de 28 de novembro de 1962, art. 34; e Lei nº 5.172, de 1966 - Código Tributário Nacional, art. 127, caput):
+> I - em relação ao imposto sobre a renda de que trata este Livro:
+> a) quando existir um único estabelecimento, o lugar onde este esteja situado; e
+> b) quando existir mais de um estabelecimento, à opção da pessoa jurídica, o lugar onde esteja situado o estabelecimento centralizador das suas operações ou a sede da empresa no País; e
+> II - em relação às obrigações em que incorra como fonte pagadora, o lugar do estabelecimento matriz da pessoa jurídica que pagar, creditar, entregar, remeter ou empregar rendimento sujeito ao imposto sobre a renda no regime de tributação na fonte (Lei nº 9.779, de 1999, art. 15).
+> § 1º O domicílio fiscal da pessoa jurídica procuradora ou representante de residentes ou domiciliados no exterior é o lugar onde se situar o seu estabelecimento ou a sede de sua representação no País (Decreto-Lei nº 5.844, de 1943, art. 174, caput).
+> § 2º Quando não couber a aplicação das regras estabelecidas neste artigo, será considerado como domicílio fiscal do contribuinte o lugar onde se situarem os bens ou onde ocorram os atos ou os fatos que deram origem à obrigação tributária (Lei nº 5.172, de 1966 - Código Tributário Nacional, art. 127, § 1º).
+> § 3º A autoridade administrativa pode recusar o domicílio eleito, quando impossibilitar ou dificultar a arrecadação ou a fiscalização do tributo, aplicando-se, neste caso, o disposto no § 2º (Lei nº 5.172, de 1966 - Código Tributário Nacional -, art. 127, § 2º).
+> Art. 203. Para fins de intimação, considera-se domicílio tributário do sujeito passivo (Decreto nº 70.235, de 1972, art. 23, § 4º) :
+> I - o endereço postal por ele fornecido, para fins cadastrais, à administração tributária; e
+> II - o endereço eletrônico a ele atribuído pela administração tributária, desde que autorizado pelo sujeito passivo.
+> Parágrafo único. O endereço eletrônico somente será implementado com consentimento expresso do sujeito passivo e a administração tributária lhe informará as normas e as condições de sua utilização e sua manutenção (Decreto nº 70.235, de 1972, art. 23, § 5º).
+
+> [!quote]- Texto literal: LC 214/2025, art. 59, § 5º (Planalto, vigente)
+> Art. 59. As pessoas físicas e jurídicas e as entidades sem personalidade jurídica sujeitas ao IBS e à CBS são obrigadas a se registrar em cadastro com identificação única, observado o disposto nas alíneas “a” e “b” do inciso I do § 3º do art. 11 desta Lei Complementar.
+> (...)
+> § 5º O Domicílio Tributário Eletrônico (DTE) previsto no art. 332 desta Lei Complementar será unificado, no âmbito do IBS, e obrigatório para todas as entidades e demais pessoas jurídicas sujeitas à inscrição no CNPJ. (Redação dada pela Lei Complementar nº 227, de 2026)
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Domicílio tributário (art. 127)]]: CTN, art. 127, II (PJ: sede ou cada estabelecimento) e §§ 1º e 2º (regra residual e recusa).
+> - [[#IRPF: domicílio tributário da pessoa física, recusa e intimação eletrônica (RIR/2018, arts. 26 e 27)]]: o domicílio da PF, em que a recusa também remete direto à regra residual.
+
+### IRPJ: imunidades (RIR/2018, arts. 178 a 182 e 505)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Regras comuns a imunidade, isenção e não incidência (art. 178, p. 24):** não dispensam a PJ de **reter e recolher** o imposto sobre rendimentos que pagar, nem de **prestar informações**; e <mark>não aproveitam a quem recebe rendimentos da PJ beneficiada</mark> (p. u.) (cobrado na IBADE 2021, p. 41).
+- **Templos de qualquer culto (art. 179, p. 25):** imunidade **incondicionada**.
+- **Partidos políticos, inclusive suas fundações, e entidades sindicais dos trabalhadores, sem fins lucrativos (art. 180, p. 25–26):** desde que **não distribuam** patrimônio ou renda a qualquer título, **apliquem integralmente no País** e **mantenham escrituração** formal (os requisitos do CTN, art. 14). Descumprimento → suspensão (art. 183).
+- **Instituições de educação e de assistência social, sem fins lucrativos (art. 181, p. 26–29):** a que presta os serviços e os coloca à disposição da população em geral, em caráter complementar às atividades do Estado. **Sem fins lucrativos** = sem superávit ou com superávit integralmente aplicado nos objetivos sociais (§ 2º). Requisitos do § 3º: não remunerar dirigentes, aplicar integralmente os recursos, escrituração completa, guardar documentos por **cinco anos**, declaração anual, destinar o patrimônio a outra entidade imune ou a órgão público e outros requisitos de lei específica.
+  - **Remuneração de dirigentes (§§ 4º a 7º):** admitida em associações, fundações e OSC que cumpram a Lei 9.790/1999 (Lei 13.204/2015), dentro dos valores de mercado; e, nos casos do § 5º, para diretores não estatutários empregados e estatutários com remuneração bruta inferior a **70%** do teto do Executivo federal (total inferior a **cinco vezes** esse limite, sem parentes até o 3º grau).
+  - **Lei ordinária × lei complementar (p. 26–28):** cabe à lei ordinária regular **constituição e funcionamento** das entidades; os **limites da imunidade** são reservados a lei complementar (CF, art. 146, II), hoje o **CTN, art. 14**. Na ADI 1.802 (2018) o STF declarou inconstitucionais dispositivos da Lei 9.532/1997 que invadiam esse campo (entre eles a alínea "f" do § 2º do art. 12, que exigia recolher tributos retidos).
+- **Alcance (art. 182):** só os resultados ligados às **finalidades essenciais**; não afasta a condição de **responsável pela retenção na fonte**; não permite pagar a associados ou dirigentes (ou a sócios de PJ associada) despesas que seriam **indedutíveis** no IRPJ ou na CSLL.
+- **Autarquias e fundações instituídas e mantidas pelo Poder Público (art. 182, p. u., p. 29–30):** imunes nos resultados vinculados às finalidades essenciais; não nos de atividade econômica regida pelas normas do setor privado ou com contraprestação, preço ou tarifa pagos pelo usuário (CF, art. 150, §§ 2º e 3º).
+- **Desapropriação para reforma agrária (CF, art. 184, § 5º; RIR, art. 505, p. 30):** o ganho na transferência do imóvel desapropriado é "isento", mas a natureza é de **imunidade** (limitação constitucional).
+
+> [!warning]- Redação do art. 180, I, no PDF
+> Na p. 25 o PDF escreve "a título de lucro ou de participação no resultado". O **RIR/2018, art. 180, I**, diz "não distribuam qualquer parcela de seu patrimônio ou de suas rendas, **a qualquer título**" (igual ao CTN, art. 14, I). A literalidade cobrada é "a qualquer título".
+
+> [!quote]- Texto literal: RIR/2018, arts. 178 a 182 e 505 (Planalto, vigente)
+> Art. 178. As imunidades, as isenções e as não incidências de que trata este Capítulo não eximem as pessoas jurídicas das demais obrigações previstas neste Regulamento, especialmente aquelas relativas à retenção e ao recolhimento de impostos sobre rendimentos pagos ou creditados e à prestação de informações (Lei nº 4.506, de 1964, art. 33).
+> Parágrafo único. A imunidade, a isenção ou a não incidência que beneficia a pessoa jurídica não aproveita aos que dela percebam rendimentos sob qualquer título e forma (Decreto-Lei nº 5.844, de 1943, art. 31; e Lei nº 5.172, de 1966 - Código Tributário Nacional, art. 9º, § 1º).
+> Art. 179. Não ficam sujeitos ao imposto sobre a renda os templos de qualquer culto (Constituição, art. 150, caput, inciso VI, alínea “b”; e Lei nº 5.172, de 1966 - Código Tributário Nacional, art. 9º, caput, inciso IV, alínea “b”).
+> Art. 180. Não ficam sujeitos ao imposto sobre a renda os partidos políticos, incluídas as suas fundações, e as entidades sindicais dos trabalhadores, sem fins lucrativos, desde que (Constituição, art. 150, caput, inciso VI, alínea “c”; e Lei nº 5.172, de 1966 - Código Tributário Nacional, art. 9º, caput, inciso IV, alínea “c”, e art. 14):
+> I - não distribuam qualquer parcela de seu patrimônio ou de suas rendas, a qualquer título;
+> II - apliquem seus recursos integralmente no País, na manutenção de seus objetivos institucionais; e
+> III - mantenham escrituração de suas receitas e suas despesas em livros revestidos de formalidades capazes de assegurar sua exatidão.
+> Parágrafo único. Na hipótese de não cumprimento ao disposto neste artigo ou no inciso II do caput do art. 182, a autoridade competente poderá suspender o benefício na forma prevista no art. 183 (Lei nº 5.172, de 1966 - Código Tributário Nacional, art. 14, § 1º).
+> Art. 181. Não ficam sujeitas ao imposto sobre a renda as instituições de educação e de assistência social, sem fins lucrativos (Constituição, art. 150, caput, inciso VI, alínea “c”; e Lei nº 5.172, de 1966 - Código Tributário Nacional, art. 9º, caput, inciso IV, alínea “c”).
+> § 1º Para fins do disposto neste artigo, considera-se imune a instituição de educação ou de assistência social que preste os serviços para os quais houver sido instituída e os coloque à disposição da população em geral, em caráter complementar às atividades do Estado, sem fins lucrativos (Lei nº 9.532, de 1997, art. 12, caput).
+> § 2º Considera-se entidade sem fins lucrativos aquela que não apresente superávit em suas contas ou, caso o apresente em determinado exercício, destine o referido resultado, integralmente, à manutenção e ao desenvolvimento dos seus objetivos sociais (Lei nº 9.532, de 1997, art. 12, § 3º).
+> § 3º Para o gozo da imunidade de que trata o caput, as instituições a que se refere este artigo ficam obrigadas a atender aos seguintes requisitos (Lei nº 9.532, de 1997, art. 12, § 2º):
+> I - não remunerar, por qualquer forma, seus dirigentes pelos serviços prestados;
+> II - aplicar integralmente seus recursos na manutenção e no desenvolvimento dos seus objetivos sociais;
+> III - manter escrituração completa de suas receitas e suas despesas em livros revestidos das formalidades capazes de assegurar sua exatidão;
+> IV - conservar em boa ordem, pelo prazo de cinco anos, contado da data de sua emissão, os documentos que comprovem a origem de suas receitas e a efetivação de suas despesas, além da realização de outros atos ou operações que venham a modificar sua situação patrimonial;
+> V - apresentar, anualmente, declaração de rendimentos, em conformidade com o disposto pela Secretaria da Receita Federal do Brasil do Ministério da Fazenda;
+> VI - assegurar a destinação de seu patrimônio a outra instituição que atenda às condições para gozo da imunidade, na hipótese de incorporação, fusão, cisão ou de encerramento de suas atividades, ou a órgão público; e
+> VII - outros requisitos, estabelecidos em lei específica, relacionados com o funcionamento das entidades a que se refere este artigo.
+> § 4º A vedação de que trata o inciso I do § 3º não se aplica à hipótese de remuneração de dirigente de associações, fundações ou organizações da sociedade civil, sem fins lucrativos, cujos dirigentes poderão ser remunerados, desde que atuem efetivamente na gestão executiva e desde que cumpridos os requisitos previstos nos art. 3º e art. 16 da Lei nº 9.790, de 23 de março de 1999, respeitados como limites máximos os valores praticados pelo mercado na região correspondente à sua área de atuação, e o seu valor deverá ser fixado pelo órgão de deliberação superior da entidade, registrado em ata, com comunicação ao Ministério Público, quando se tratar de fundações (Lei nº 9.532, de 1997, art. 12, § 2º)
+> § 5º A exigência a que se refere § 4º não impede (Lei nº 9.532, de 1997, art. 12, § 4º):
+> I - a remuneração aos diretores não estatutários que tenham vínculo empregatício; e
+> II - a remuneração aos dirigentes estatutários, desde que recebam remuneração inferior, em seu valor bruto, a setenta por cento do limite estabelecido para a remuneração de servidores do Poder Executivo federal.
+> § 6º A remuneração dos dirigentes estatutários referidos no inciso II do § 5º deverá obedecer às seguintes condições (Lei nº 9.532, de 1997, art. 12, § 5º):
+> I - nenhum dirigente remunerado poderá ser cônjuge ou parente até terceiro grau, inclusive afim, de instituidores, sócios, diretores, conselheiros, benfeitores ou equivalentes da instituição de que trata o caput deste artigo; e
+> II - o total pago a título de remuneração para dirigentes, pelo exercício das atribuições estatutárias, deverá ser inferior a cinco vezes o valor correspondente ao limite individual estabelecido neste parágrafo.
+> § 7º O disposto nos § 5º e § 6º não impede a remuneração da pessoa do dirigente estatutário ou diretor que, cumulativamente, tenha vínculo estatutário e empregatício, exceto se houver incompatibilidade de jornadas de trabalho (Lei nº 9.532, de 1997, art. 12, § 6º).
+> Art. 182. A imunidade de que trata esta Seção:
+> I - é restrita aos resultados relacionados com as finalidades essenciais das entidades nela mencionadas (Constituição, art. 150, caput, inciso II, e § 4º, art. 170, caput, inciso IV, e art. 173, § 4º; e Lei nº 5.172, de 1966 - Código Tributário Nacional, art. 9º, § 2º);
+> II - não exclui a atribuição, por lei, às entidades nela referidas, da condição de responsáveis pelo imposto que lhes caiba reter na fonte e não as dispensa da prática de atos, previstos em lei, assecuratórios do cumprimento de obrigações tributárias por terceiros (Lei nº 5.172, de 1966 - Código Tributário Nacional, art. 9º, § 1º); e
+> III - não permite pagamento, pela instituição imune, em favor de seus associados ou dirigentes, ou, ainda, em favor de sócios, acionistas ou dirigentes de pessoa jurídica a ela associada por qualquer forma, de despesas consideradas indedutíveis na determinação da base de cálculo do imposto sobre a renda ou da CSLL (Lei nº 9.532, de 1997, art. 13, parágrafo único).
+> Parágrafo único. O disposto nos art. 180 e art. 181 se aplica às autarquias e às fundações instituídas e mantidas pelo Poder Público, no que se refere aos resultados vinculados às suas finalidades essenciais ou às delas decorrentes, e não se aplica aos resultados relacionados com exploração de atividades econômicas regidas pelas normas aplicáveis a empreendimentos privados, ou em que haja contraprestação ou pagamento de preços ou tarifas pelo usuário (Constituição, art. 150, § 2º e § 3º; e Lei nº 5.172, de 1966 - Código Tributário Nacional, art. 12 e art. 13).
+>
+> Art. 505. Fica isento do imposto sobre a renda o ganho obtido nas operações de transferência de imóveis desapropriados para fins de reforma agrária (Constituição, art. 184, § 5º).
+
+> [!tip]- Lupa: os dois níveis de regra da imunidade das entidades de educação e assistência
+> **A ideia em uma frase:** a lei complementar diz **quem tem direito** à imunidade; a lei ordinária diz **como a entidade deve funcionar** para provar que tem.
+> **Passo a passo:** (1) Requisito sobre o **alcance** da imunidade (não distribuir, aplicar no País, escriturar)? Matéria de LC: CTN, art. 14. (2) Requisito sobre **constituição e funcionamento** (guardar documentos por 5 anos, declaração anual, destino do patrimônio)? Pode vir de lei ordinária (Lei 9.532/1997, art. 12, § 2º). (3) A lei ordinária foi além e criou condição de fruição? Inconstitucional (ADI 1.802). (4) Ter superávit não tira a imunidade, desde que ele seja aplicado nos objetivos sociais.
+> **O erro clássico:** confundir "sem fins lucrativos" com "sem superávit"; achar que imune não precisa reter IR na fonte nem prestar informações (art. 178); estender a imunidade a quem recebe pagamentos da entidade.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]]: CF, art. 150, VI, "b" e "c", e §§ 2º a 4º, e a Súmula STF 730 (previdência fechada só é imune se não houver contribuição dos beneficiários).
+
+### IRPJ: suspensão da imunidade e da isenção (RIR/2018, art. 183; Lei 9.430/1996, art. 32)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Rito (art. 183, p. 30–31):**
+  1. A fiscalização constata o descumprimento e expede **notificação fiscal** com os fatos e a **data da infração** (§ 1º).
+  2. A entidade tem <mark>30 dias</mark> da ciência para apresentar alegações e provas (§ 2º).
+  3. O **delegado ou inspetor da RFB** decide; se improcedentes as alegações, ou se a entidade ficou em silêncio no prazo, expede o **ato declaratório suspensivo** (§§ 3º e 4º).
+  4. A suspensão retroage: <mark>termo inicial na data da prática da infração</mark> (§ 5º).
+  5. Efetivada a suspensão: **30 dias** para impugnar o ato declaratório na **DRJ**, e a fiscalização lavra auto de infração, se for o caso (§ 6º).
+  6. Impugnação e recurso **não têm efeito suspensivo** quanto ao ato declaratório (§ 8º); havendo auto de infração, as impugnações vão a **processo único**, decididas juntas (§ 9º).
+- **Isenções:** a entidade isenta que deixa de cumprir os requisitos perde o direito pelo mesmo rito (art. 184, § 4º).
+
+> [!quote]- Texto literal: RIR/2018, art. 183 (Planalto, vigente)
+> Art. 183. A suspensão da imunidade tributária em decorrência do não cumprimento dos requisitos legais observará o disposto neste artigo. (Lei nº 9.430, de 1996, art. 32, caput).
+> § 1º Constatado que entidade beneficiária da imunidade de que trata o art. 180 não está observando condição ou requisito nele previsto, a fiscalização tributária expedirá notificação fiscal, na qual relatará os fatos que determinam a suspensão do benefício, e indicará, inclusive, a data da ocorrência da infração (Lei nº 9.430, de 1996, art. 32, § 1º).
+> § 2º A entidade poderá, no prazo de trinta dias, contado da data de ciência da notificação, apresentar as alegações e as provas que considerar necessárias (Lei nº 9.430, de 1996, art. 32, § 2º).
+> § 3º O delegado ou o inspetor da Secretaria da Receita Federal do Brasil do Ministério da Fazenda decidirá sobre a procedência das alegações e expedirá o ato declaratório suspensivo do benefício, na hipótese de improcedência, além de dar ciência à entidade quanto à sua decisão (Lei nº 9.430, de 1996, art. 32, § 3º).
+> § 4º Será igualmente expedido o ato suspensivo se decorrido o prazo previsto no § 2º sem qualquer manifestação da parte interessada (Lei nº 9.430, de 1996, art. 32, § 4º).
+> § 5º A suspensão da imunidade terá como termo inicial a data da prática da infração (Lei nº 9.430, de 1996, art. 32, § 5º).
+> § 6º Efetivada a suspensão da imunidade (Lei nº 9.430, de 1996, art. 32, § 6º):
+> I - a entidade interessada poderá, no prazo de trinta dias, contado da data de ciência da suspensão da imunidade, apresentar impugnação ao ato declaratório, a qual será objeto de decisão pela Delegacia da Receita Federal do Brasil de Julgamento competente; e
+> II - a fiscalização de tributos federais lavrará auto de infração, se for o caso.
+> § 7º A impugnação relativa à suspensão da imunidade obedecerá às demais normas reguladoras do processo administrativo fiscal (Lei nº 9.430, de 1996, art. 32, § 7º).
+> § 8º A impugnação e o recurso apresentados pela entidade não terão efeito suspensivo em relação ao ato declaratório contestado (Lei nº 9.430, de 1996, art. 32, § 8º).
+> § 9º Na hipótese de ser lavrado auto de infração, as impugnações contra o ato declaratório e contra a exigência de crédito tributário serão reunidas em processo único, para serem decididas simultaneamente (Lei nº 9.430, de 1996, art. 32, § 9º).
+> § 10. A entidade interessada disporá de todos os meios legais para impugnar os fatos que determinam a suspensão do benefício (Lei nº 9.430, de 1996, art. 32, § 12).
+
+> [!tip]- Lupa: a linha do tempo da suspensão
+> **A ideia em uma frase:** são dois prazos de 30 dias, um antes e outro depois do ato declaratório, e a suspensão vale desde a infração.
+> **Passo a passo:** (1) Notificação fiscal → 30 dias para alegar. (2) Delegado ou inspetor decide (ou o prazo passa em branco) → ato declaratório suspensivo. (3) Ciência da suspensão → 30 dias para impugnar na DRJ; o ato continua valendo durante o processo. (4) O auto de infração cobra o imposto desde a data da infração e corre no mesmo processo da impugnação do ato.
+> **O erro clássico:** dar efeito suspensivo à impugnação do ato declaratório; contar a suspensão da data do ato, e não da infração.
+
+### IRPJ: isenções (RIR/2018, arts. 184 a 192 e 861)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Instituições filantrópicas, recreativas, culturais e científicas e associações civis sem fins lucrativos (art. 184, p. 32–33):** <mark>isentas</mark> (não imunes; inédita da p. 38) quando prestam os serviços para os quais foram instituídas ao **grupo de pessoas** a que se destinam.
+  - **Aplicações financeiras de renda fixa ou variável ficam fora da isenção (§ 1º)**, salvo para a <mark>Academia Brasileira de Letras, a Associação Brasileira de Imprensa e o Instituto Histórico e Geográfico Brasileiro</mark> (§ 5º).
+  - Aplicam-se os requisitos do art. 181, §§ 2º e 3º, I a V, ressalvada a remuneração de dirigentes do § 4º (§ 2º); quem deixa de cumpri-los perde a isenção pelo rito do art. 183 (§ 4º).
+- **Prouni (art. 185, p. 33–34):** instituição privada de ensino superior, com fins lucrativos ou sem fins lucrativos não beneficente, que aderir ao programa é isenta durante a vigência do termo de adesão, sobre o lucro da exploração de **graduação e cursos sequenciais** de formação específica, na proporção da **ocupação efetiva** das bolsas.
+- **Previdência complementar (art. 186, p. 34–35):** isentas as entidades **fechadas** e as **abertas sem fins lucrativos** (LC 109/2001).
+- **Transporte internacional (art. 187, p. 35):** companhias estrangeiras de navegação **marítima e aérea**, e as de transporte **terrestre** no tráfego internacional, se houver **reciprocidade** para as brasileiras no país de origem.
+- **Associações de poupança e empréstimo (arts. 188 e 861, p. 35–36):** isentas, mas as aplicações financeiras pagam **15% sobre 28%** dos rendimentos e ganhos líquidos, como tributação definitiva.
+- **Sociedades de investimento com capital estrangeiro (arts. 189 e 190, p. 36):** isentas se cumprirem as normas do CMN (prazo mínimo de permanência e registro do capital) e mantiverem lucros e reservas em contas específicas; descumprindo, perdem a isenção.
+- **Isenções específicas (art. 191, p. 36):** **Itaipu Binacional** e **Fundo Garantidor de Crédito (FGC)**.
+- **Reconhecimento (art. 192, p. 37):** todas <mark>independem de reconhecimento prévio</mark>, **exceto** a do transporte internacional, reconhecida pela RFB a partir da reciprocidade e sem direito a restituição do passado.
+
+> [!warning]- Pontos que vêm só do PDF ou divergem do RIR
+> - **Prouni depois da Lei 14.350/2022** (p. 34): adesão pela mantenedora, isenção pelas bolsas ofertadas e ocupadas, e comprovação semestral de quitação de tributos federais (Lei 11.128/2005, art. 1º). Só pelo PDF; o RIR/2018 traz a redação anterior.
+> - **Sociedades de investimento** (p. 36): o PDF diz que a base legal do inciso II do art. 189 (registro do capital estrangeiro) foi revogada pela Lei 14.286/2021; o RIR/2018 ainda traz o inciso. Não conferido no Planalto.
+> - **Previdência complementar** (p. 34): a IN SRF 588/2005, art. 17 (fechadas isentas também da CSLL), vem só pelo PDF.
+> - **Numeração antiga:** na p. 36 o PDF diz que as isenções específicas estão "no art. 180 do RIR"; no RIR/2018 são do **art. 191**.
+
+> [!quote]- Texto literal: RIR/2018, arts. 184 a 192 e 861 (Planalto, vigente)
+> Art. 184. Ficam isentas do imposto sobre a renda as instituições de caráter filantrópico, recreativo, cultural e científico e as associações civis que prestem os serviços para os quais houverem sido instituídas e os coloquem à disposição do grupo de pessoas a que se destinam, sem fins lucrativos (Lei nº 9.532, de 1997, art. 15 e art. 18).
+> § 1º Não estão abrangidos pela isenção do imposto sobre a renda os rendimentos e os ganhos de capital auferidos em aplicações financeiras de renda fixa ou de renda variável (Lei nº 9.532, de 1997, art. 15, § 2º).
+> § 2º Às instituições isentas aplica-se o disposto nos § 2º e § 3º, inciso I ao inciso V, do art. 181, ressalvado o disposto no § 4º do referido artigo (Lei nº 9.532, de 1997, art. 15, § 3º).
+> § 3º A transferência de bens e direitos do patrimônio das entidades isentas para o patrimônio de outra pessoa jurídica, em decorrência de incorporação, fusão ou cisão, deverá ser efetuada pelo valor de sua aquisição ou pelo valor atribuído, na hipótese de doação (Lei nº 9.532, de 1997, art. 16, parágrafo único).
+> § 4º As instituições que deixarem de satisfazer as condições previstas neste artigo perderão o direito à isenção, observado o disposto no art. 183 (Lei nº 9.430, de 1996, art. 32, § 10).
+> § 5º O disposto no § 1º não se aplica aos rendimentos e aos ganhos de capital auferidos (Lei nº 9.532, de 1997, art. 15, § 5º):
+> I - pela Academia Brasileira de Letras;
+> II - pela Associação Brasileira de Imprensa; e
+> III - pelo Instituto Histórico e Geográfico Brasileiro.
+> Art. 185. A instituição privada de ensino superior, com fins lucrativos ou sem fins lucrativos não beneficente, que aderir ao Programa Universidade para Todos - Prouni, nos termos do disposto na Lei nº 11.096, de 13 de janeiro de 2005, ficará isenta do imposto sobre a renda no período de vigência do termo de adesão (Lei nº 11.096, de 2005, art. 8º; e Lei nº 11.128, de 28 de junho de 2005, art. 1º).
+> § 1º A isenção recairá sobre o lucro decorrente da realização de atividades de ensino superior proveniente de cursos de graduação ou de cursos sequenciais de formação específica (Lei nº 11.096, de 2005, art. 8º, § 1º).
+> § 2º Para fins do disposto no § 1º, a instituição de ensino deverá apurar o lucro da exploração referente às atividades sobre as quais recaia a isenção, observado o disposto na legislação do imposto sobre a renda.
+> § 3º A isenção de que trata este artigo será calculada na proporção da ocupação efetiva das bolsas devidas (Lei nº 11.096, de 2005, art. 8º, § 3º).
+> Art. 186. Ficam isentas do imposto sobre a renda as entidades fechadas de previdência complementar e as entidades abertas de previdência complementar sem fins lucrativos regidas pela Lei Complementar nº 109, de 2001 (Decreto-Lei nº 2.065, de 26 de outubro de 1983, art. 6º; e Lei nº 11.053, de 29 de dezembro de 2004, art. 7º).
+> Art. 187. Ficam isentas do imposto sobre a renda as companhias estrangeiras de navegação marítima e aérea se, no país de sua nacionalidade, as companhias brasileiras de igual objetivo gozarem da mesma prerrogativa (Decreto-Lei nº 5.844, de 1943, art. 30).
+> Parágrafo único. A isenção de que trata este artigo alcança os rendimentos auferidos no tráfego internacional por empresas estrangeiras de transporte terrestre, desde que, no país de sua nacionalidade, tratamento idêntico seja dispensado às empresas brasileiras que tenham o mesmo objeto, observado o disposto no parágrafo único do art. 192 (Decreto-Lei nº 1.228, de 3 de julho de 1972, art. 1º).
+> Art. 188. Ficam isentas do imposto sobre a renda as associações de poupança e empréstimo autorizadas a funcionar de acordo com o Decreto-Lei nº 70, de 21 de novembro de 1966, que tenham por objetivo propiciar ou facilitar a aquisição de casa própria aos associados, captar, incentivar e disseminar a poupança, e que atendam às normas estabelecidas pelo Conselho Monetário Nacional (Decreto-Lei nº 70, de 1966, art. 1º e art. 7º).
+> Parágrafo único. As associações de que trata o caput pagarão o imposto sobre a renda correspondente aos rendimentos e aos ganhos líquidos auferidos em aplicações financeiras, na forma estabelecida no art. 861.
+> Art. 189. As sociedades de investimento a que se refere o art. 49 da Lei nº 4.728, de 14 de julho de 1965, de cujo capital social participem pessoas físicas ou jurídicas, residentes ou domiciliadas no exterior, farão jus à isenção do imposto sobre a renda, se atenderem às normas e às condições estabelecidas pelo Conselho Monetário Nacional para regular o ingresso de recursos externos no País destinados à subscrição ou à aquisição das ações de emissão das referidas sociedades, relativas a (Decreto-Lei nº 1.986, de 28 de dezembro de 1982, art. 1º, caput):
+> I - prazo mínimo de permanência do capital estrangeiro no País; e
+> II - regime de registro do capital estrangeiro e de seus rendimentos.
+> Art. 190. As sociedades de investimento que se enquadrarem nas disposições de que trata o art. 189 deverão manter seus lucros ou suas reservas em contas específicas de acordo com as normas estabelecidas pelo Conselho Monetário Nacional, aplicando-se-lhes o disposto no art. 63 do Decreto-Lei nº 1.598, de 26 de dezembro de 1977 (Decreto-Lei nº 1.986, de 1982, art. 1º, parágrafo único).
+> § 1º A sociedade de investimento que descumprir as disposições regulamentares estabelecidas pelo Conselho Monetário Nacional perderá o direito à isenção e os seus rendimentos ficarão sujeitos à tributação de acordo com as normas aplicáveis às demais pessoas jurídicas (Decreto-Lei nº 1.986, de 1982, art. 6º, caput).
+> § 2º Na hipótese prevista no § 1º, o Banco Central do Brasil proporá à Secretaria da Receita Federal do Brasil do Ministério da Fazenda a constituição do crédito tributário (Decreto-Lei nº 1.986, de 1982, art. 6º, parágrafo único).
+> Art. 191. Não ficam sujeitos ao imposto sobre a renda:
+> I - a entidade binacional Itaipu (Tratado entre a República Federativa do Brasil e a República do Paraguai, promulgado pelo Decreto nº 72.707, de 28 de agosto de 1973, art. XII); e
+> II - o Fundo Garantidor de Crédito - FGC, observado o disposto no inciso XII do caput do art. 862 (Lei nº 9.710, de 19 de novembro de 1998, art. 4º).
+> Art. 192. As isenções de que trata esta Seção independem de reconhecimento prévio.
+> Parágrafo único. Na hipótese prevista no art. 187, a isenção será reconhecida pela Secretaria da Receita Federal do Brasil do Ministério da Fazenda e alcançará os rendimentos obtidos a partir da existência da reciprocidade de tratamento e não poderá originar, em qualquer hipótese, direito à restituição de receita (Decreto-Lei nº 1.228, de 1972, art. 2º, caput e parágrafo único).
+>
+> Art. 861. As associações de poupança e empréstimo pagarão o imposto sobre a renda correspondente aos rendimentos e aos ganhos líquidos, auferidos em aplicações financeiras, à alíquota de quinze por cento, calculado sobre vinte e oito por cento do valor dos referidos rendimentos e ganhos líquidos (Lei nº 9.430, de 1996, art. 57, caput).
+> Parágrafo único. O imposto sobre a renda incidente na forma prevista neste artigo será considerado tributação definitiva (Lei nº 9.430, de 1996, art. 57, parágrafo único).
+
+> [!tip]- Lupa: imune ou isenta?
+> **A ideia em uma frase:** se a dispensa vem da Constituição, é imunidade; se vem de lei, é isenção, e o RIR separa as duas em seções diferentes.
+> **Passo a passo:** (1) Templo, partido, sindicato de trabalhadores, educação e assistência social, autarquia e fundação pública? Imunidade (arts. 179 a 182). (2) Filantrópica, recreativa, cultural, científica ou associação civil? **Isenção** (art. 184), que não cobre aplicação financeira, salvo ABL, ABI e IHGB. (3) Prouni, previdência complementar, transporte estrangeiro, APE, sociedade de investimento, Itaipu, FGC? Isenções (arts. 185 a 191). (4) Precisa de reconhecimento prévio? Só o transporte internacional.
+> **O erro clássico:** chamar a filantrópica de imune (inédita da p. 38); estender a isenção às aplicações financeiras de qualquer associação; exigir reconhecimento prévio para todas.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Isenção (arts. 175 a 179)]]: isenção como exclusão do crédito tributário (CTN, art. 175, I), o enquadramento das isenções do RIR.
+> - [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]]: Súmula STF 730, a leitura jurisprudencial (imunidade) da previdência fechada sem contribuição dos beneficiários.
+
+### IRPJ: cooperativas (RIR/2018, arts. 193 a 195)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Não incidência (art. 193, p. 37):** cooperativas que obedecem à legislação específica (Lei 5.764/1971) não pagam IRPJ sobre as atividades econômicas **de proveito comum, sem objetivo de lucro** (atos cooperativos).
+  - É vedado distribuir benefícios às quotas-partes, salvo **juros de até 12% ao ano** sobre o capital integralizado (§ 1º); nas **cooperativas de crédito**, o limite é a **Selic** (§ 2º). A inobservância leva à tributação dos resultados (§ 3º).
+- **Incidência sobre atividades estranhas (art. 194, rol exemplificativo, p. 37):** resultados positivos de comprar de **não associados** para completar lotes ou ocupar capacidade ociosa (agropecuárias e de pesca), de **fornecer bens ou serviços a não associados** e de **participar de sociedades não cooperativas**.
+- **Aplicações financeiras (Súmula STJ 262, p. 38):** incide IR sobre o resultado das aplicações financeiras das cooperativas. A IN SRF 333/2003 diz que a aplicação da cooperativa de crédito em instituição **não cooperativa** não é ato cooperativo.
+- **Cooperativas de consumo (art. 195, p. 38):** as que compram e fornecem bens a consumidores são tributadas como as demais PJ. O ADN Cosit 4/1999 limita a regra às que têm **só** essa finalidade, deixando de fora as **mistas**.
+
+> [!warning]- Numeração antiga e fontes só do PDF
+> - Na p. 37 o PDF cita "RIR, art. 182, §§ 1º e 2º" para os juros de 12% e a Selic; no **RIR/2018** são os **§§ 1º a 3º do art. 193**.
+> - **IN SRF 333/2003** e **ADN Cosit 4/1999** vêm só pelo PDF.
+
+> [!quote]- Texto literal: RIR/2018, arts. 193 a 195 (Planalto, vigente)
+> Art. 193. As sociedades cooperativas que obedecerem ao disposto na legislação específica não terão incidência do imposto sobre suas atividades econômicas, de proveito comum, sem objetivo de lucro (Lei nº 5.764, de 16 de dezembro de 1971, art. 3º e art. 4º).
+> § 1º É vedado às cooperativas distribuir qualquer espécie de benefício às quotas-partes do capital ou estabelecer outras vantagens ou privilégios, financeiros ou não, em favor de associados ou terceiros, excetuados os juros até o máximo de doze por cento ao ano, que incidirão sobre a parte integralizada (Lei nº 5.764, de 1971, art. 24, § 3º).
+> § 2º Na hipótese de cooperativas de crédito, a remuneração a que se refere o § 1º é limitada ao valor da taxa Selic para títulos federais (Lei Complementar nº 130, de 17 de abril de 2009, art. 7º).
+> § 3º A inobservância ao disposto nos § 1º e § 2º importará tributação dos resultados, na forma prevista neste Regulamento.
+> Art. 194. As sociedades cooperativas que obedecerem ao disposto em legislação específica pagarão o imposto sobre a renda calculado sobre os resultados positivos das operações e das atividades estranhas à sua finalidade, tais como (Lei nº 5.764, de 1971, art. 85 ao art. 88 e art. 111; e Lei nº 9.430, de 1996, art. 1º e art. 2º):
+> I - de comercialização ou de industrialização, pelas cooperativas agropecuárias ou de pesca, de produtos adquiridos de não associados, agricultores, pecuaristas ou pescadores, para completar lotes destinados ao cumprimento de contratos ou para suprir capacidade ociosa de suas instalações industriais;
+> II - de fornecimento de bens ou serviços a não associados, para atender aos objetivos sociais; ou
+> III - de participação em sociedades não cooperativas, para atendimento aos próprios objetivos e de outros, de caráter acessório ou complementar.
+> Art. 195. As sociedades cooperativas de consumo que tenham por objeto a compra e o fornecimento de bens aos consumidores ficam sujeitas às mesmas normas de incidência do imposto sobre a renda aplicáveis às demais pessoas jurídicas (Lei nº 9.532, de 1997, art. 69).
+
+> [!info]- Ponte
+> - [[#IRPJ: contribuintes, pessoas jurídicas e equiparadas (RIR/2018, arts. 158 a 167)]]: o art. 158, § 4º, que coloca a cooperativa de consumo entre os contribuintes.
+
+### IRPJ: fato gerador, período de apuração e eventos especiais (RIR/2018, arts. 209, 210, 217 e 232)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Fato gerador (CTN, art. 43; PDF 10, p. 3–4):** no IRPJ, o acréscimo patrimonial é o **lucro** (receitas menos custos e despesas), não a receita nem o faturamento. Há três regimes de tributação: **real, presumido e arbitrado** (o Simples Nacional fica fora do edital, p. 3). O lucro contábil não se confunde com o tributável: é possível ter lucro fiscal com prejuízo contábil, e o contrário também (p. 4 e 27).
+  - O art. 209 diz que o imposto é devido "à medida que" os rendimentos, ganhos e lucros forem sendo auferidos; mesmo assim, o fato gerador se considera ocorrido no **fim do período de apuração** (p. 4).
+  - **Receita × rendimento (p. 4):** rendimento é espécie de receita, o ingresso periódico que vem do capital aplicado (juros de aplicação, por exemplo).
+- **Base de cálculo (art. 210, p. 13):** o lucro real, presumido ou arbitrado do período, segundo a **lei vigente na data do fato gerador**. Entram todos os ganhos e rendimentos de capital, qualquer que seja o nome, a natureza ou a existência de contrato escrito (§ 1º); a incidência <mark>independe da denominação, da localização, da condição jurídica ou da nacionalidade da fonte, da origem e da forma de percepção</mark> (§ 2º = CTN, art. 43, § 1º).
+- **Período de apuração (art. 217, p. 5–6):** <mark>trimestral</mark>, com encerramento em **31/3, 30/6, 30/9 e 31/12**, em qualquer dos três regimes. Só o lucro real admite a opção **anual**, com estimativas mensais.
+- **Eventos que mexem no período (p. 7–8):**
+  - **Início de atividade:** o primeiro período tem só os meses a partir do início (quem começa em agosto tem um 3º trimestre de 2 meses, ou um ano de 5 meses no real anual).
+  - **Incorporação, fusão ou cisão:** a sucedida apura base e imposto **na data do evento** (art. 217, § 1º), que é a data da deliberação que aprova a operação (art. 232, § 2º), com balanço específico (art. 232).
+  - **Extinção pelo encerramento da liquidação:** apuração na data desse evento (art. 217, § 2º).
+  - **Transformação e continuação** da atividade por sócio remanescente ou espólio: **não** alteram o período.
+
+> [!warning]- Balanço específico: "na data do evento" × "até 30 dias antes"
+> O PDF (p. 8) diz que o balanço da incorporada, fusionada ou cindida pode ser levantado na data do evento "ou em até 30 dias antes", com base na Lei 9.249/1995, art. 21, § 1º. Os dois textos convivem: a **Lei 9.249, art. 21, § 1º** (Planalto, vigente) diz "até trinta dias antes do evento", e o **RIR/2018, art. 232, § 1º**, seguindo a Lei 9.430/1996, art. 1º, § 1º, diz "na data do evento". Se a questão citar o RIR, fique com a data do evento; se citar a Lei 9.249, com os 30 dias.
+
+> [!quote]- Texto literal: RIR/2018, arts. 209, 210, 217 e 232 (Planalto, vigente)
+> Art. 209. O imposto sobre a renda das pessoas jurídicas, inclusive das equiparadas e das sociedades cooperativas em relação aos resultados obtidos nas operações ou nas atividades estranhas à sua finalidade, será devido à medida que os rendimentos, os ganhos e os lucros forem sendo auferidos (Lei nº 5.764, de 1971, art. 85, art. 86, art. 88 e art. 111; Lei nº 8.981, de 1995, art. 25; e Lei nº 9.430, de 1996, art. 55).
+>
+> Art. 210. A base de cálculo do imposto sobre a renda, determinada segundo a lei vigente à data de ocorrência do fato gerador, é o lucro real, presumido ou arbitrado, correspondente ao período de apuração (Lei nº 5.172, de 1966 - Código Tributário Nacional, art. 44 e art. 144; Lei nº 8.981, de 1995, art. 26; e Lei nº 9.430, de 1996, art. 1º).
+> § 1º Integram a base de cálculo todos os ganhos e os rendimentos de capital, independentemente da denominação que lhes seja dada, da natureza, da espécie ou da existência de título ou contrato escrito, bastando que decorram de ato ou negócio que, pela sua finalidade, tenha os mesmos efeitos daquele previsto na norma específica de incidência do imposto sobre a renda (Lei nº 7.450, de 1985, art. 51; Lei nº 8.981, de 1995, art. 76, § 2º; e Lei nº 9.430, de 1996, art. 25, caput, inciso II, e art. 27, caput, inciso II).
+> § 2º A incidência do imposto sobre a renda independe da denominação da receita ou do rendimento, da localização, da condição jurídica ou da nacionalidade da fonte, da sua origem e da sua forma de percepção. (Lei nº 5.172, de 1966 - Código Tributário Nacional, art. 43, § 1º)
+>
+> Art. 217. O imposto sobre a renda das pessoas jurídicas será determinado com base no lucro real, presumido ou arbitrado, por períodos de apuração trimestrais, encerrados nos dias 31 de março, 30 de junho, 30 de setembro e 31 de dezembro de cada ano-calendário (Lei nº 9.430, de 1996, art. 1º, caput).
+> § 1º Nas hipóteses de incorporação, fusão ou cisão, a apuração da base de cálculo e do imposto sobre a renda devido será efetuada na data do evento, observado o disposto no art. 232 (Lei nº 9.430, de 1996, art. 1º, § 1º).
+> § 2º Na extinção da pessoa jurídica, pelo encerramento da liquidação, a apuração da base de cálculo e do imposto sobre a renda devido será efetuada na data desse evento (Lei nº 9.430, de 1996, art. 1º, § 2º).
+>
+> Art. 232. A pessoa jurídica que tiver parte ou todo o seu patrimônio absorvido em decorrência de incorporação, fusão ou cisão deverá levantar balanço específico para esse fim, observada a legislação comercial (Lei nº 9.249, de 1995, art. 21).
+> § 1º O balanço específico a que se refere o caput deverá ser levantado na data do evento (Lei nº 9.430, de 1996, art. 1º, § 1º).
+> § 2º Considera-se data do evento a data da deliberação que aprovar a incorporação, a fusão ou a cisão.
+> § 3º O imposto sobre a renda devido deverá ser pago no prazo estabelecido no art. 924 (Lei nº 9.430, de 1996, art. 5º, § 4º).
+> § 4º A pessoa jurídica incorporada, incorporadora, fusionada ou cindida deverá apresentar declaração de rendimentos correspondente ao período transcorrido durante o ano-calendário, em seu próprio nome, na forma, no prazo e nas condições estabelecidos pela Secretaria da Receita Federal do Brasil do Ministério da Fazenda (Lei nº 9.249, de 1995, art. 21, § 4º; Lei nº 9.430, de 1996, art. 1º, § 1º; Lei nº 9.779, de 1999, art. 16; e Lei nº 9.959, de 27 de janeiro de 2000, art. 5º).
+> § 5º O disposto no § 4º não se aplica à pessoa jurídica incorporadora, nas hipóteses em que as pessoas jurídicas, incorporadora e incorporada, estivessem sob o mesmo controle societário desde o ano-calendário anterior ao do evento (Lei nº 9.959, de 2000, art. 5º).
+
+> [!quote]- Texto literal: Lei 9.249/1995, art. 21, caput e § 1º (Planalto, vigente)
+> Art. 21. A pessoa jurídica que tiver parte ou todo o seu patrimônio absorvido em virtude de incorporação, fusão ou cisão deverá levantar balanço específico para esse fim, observada a legislação comercial. (Redação dada pela Lei nº 12.973, de 2014) (Vigência)
+> § 1º O balanço a que se refere este artigo deverá ser levantado até trinta dias antes do evento.
+
+> [!tip]- Lupa: quantos meses tem o período?
+> **A ideia em uma frase:** o calendário do IRPJ é fixo (trimestres que fecham em 31/3, 30/6, 30/9 e 31/12), e são os eventos da empresa que encurtam o período, nunca o alongam.
+> **Passo a passo:** (1) A empresa começou no meio do trimestre ou do ano? Conte só os meses a partir do início. (2) Houve incorporação, fusão ou cisão? A **sucedida** fecha o período na data da deliberação. (3) Extinção por liquidação? Fecha na data do encerramento. (4) Transformação (Ltda. → S.A.) ou continuação por sócio ou espólio? Nada muda. (5) O número de meses do período vai direto para o limite do adicional (R$ 20 mil × meses).
+> **O erro clássico:** dizer que o período é semestral ou quadrimestral (pegadinha da FGV de 2023 e da Legalle de 2025); achar que a transformação encerra o período.
+
+> [!info]- Ponte
+> - [[#IR: fato gerador (CTN, art. 43), renda × proventos e *pecunia non olet*]]: a matriz do fato gerador comum ao IRPF e ao IRPJ, que o art. 210, § 2º, repete.
+
+### IRPJ: regime de competência, exceções e inexatidão (RIR/2018, arts. 258, § 1º, 285, 407, 480, 484, 499 e 503)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Regra (art. 258, § 1º, p. 9):** o lucro real parte do lucro líquido apurado pelas **leis comerciais**, que adotam o <mark>regime de competência</mark> (receita e despesa reconhecidas no fato gerador, não no recebimento ou no pagamento).
+- **Exceções, em que se tributa pelo recebimento (p. 9–10):**
+  1. **Empreitada ou fornecimento** a preço predeterminado com PJ de direito público, empresa sob seu controle, empresa pública, sociedade de economia mista ou subsidiária: o lucro pode ser **diferido até a realização** (art. 480), excluído no Lalur e adicionado quando a receita entrar.
+  2. **Venda imobiliária a prazo** (quem compra imóvel para revender, loteia, incorpora ou constrói para vender): o lucro bruto pode ser reconhecido na proporção da receita recebida (art. 484).
+  3. **Venda a prazo de ativo não circulante** (investimento, imobilizado ou intangível) com recebimento **após o fim do ano-calendário seguinte** ao da contratação: lucro na proporção do preço recebido (art. 503).
+  4. **Concessão de serviço público:** o lucro da receita de construção ou melhoria da infraestrutura com contrapartida em ativo financeiro pode ser tributado no **efetivo recebimento** (art. 499).
+  5. **Variação cambial:** a regra é o **caixa** (reconhecida na liquidação), com a competência como opção (art. 407).
+  6. **Lucro presumido:** receita por competência **ou** caixa, conforme o critério adotado (art. 587, § 2º).
+- **Inexatidão quanto ao período (art. 285, p. 11 e 92):** erro de competência <mark>só gera lançamento se causar postergação do pagamento ou redução indevida do lucro real</mark>. O lançamento da diferença é feito pelo **valor líquido**, compensando o imposto a menor lançado em outro período (§ 1º), e cabem multa e juros de mora pelo tempo da postergação (§ 2º). Mesmo a postergação pode virar redução se a empresa passar a ter prejuízo fiscal depois (p. 11).
+
+> [!warning]- Prazo da venda imobiliária a prazo (p. 9)
+> O PDF diz que a regra do art. 484 vale para pagamento "após o término do **ano-calendário** da venda". O **RIR/2018, art. 484**, fala em pagamento "após o término do **período de apuração** da venda". A expressão do ano-calendário seguinte é a do art. 503 (ativo não circulante), não a do 484.
+
+> [!quote]- Texto literal: RIR/2018, arts. 285, 480 (caput e incisos), 484 (caput), 499 e 503 (Planalto, vigente)
+> Art. 285. A inexatidão quanto ao período de apuração de escrituração de receita, rendimento, custo ou dedução, ou de reconhecimento de lucro, somente constitui fundamento para lançamento de imposto, diferença de imposto ou multa, se dela resultar (Decreto-Lei nº 1.598, de 1977, art. 6º, § 5º):
+> I - a postergação do pagamento do imposto sobre a renda para período de apuração posterior àquele em que seria devido; ou
+> II - a redução indevida do lucro real em qualquer período de apuração.
+> § 1º O lançamento de diferença de imposto com fundamento em inexatidão quanto ao período de apuração de competência de receitas, rendimentos ou deduções será feito pelo valor líquido, depois de compensada a diminuição do imposto lançado em outro período de apuração a que o contribuinte tiver direito em decorrência da aplicação do disposto no § 2º do art. 258 (Decreto-Lei nº 1.598, de 1977, art. 6º, § 6º).
+> § 2º O disposto nos § 1º e § 2º do art. 258 não exclui a cobrança de multa de mora e de juros de mora pelo prazo em que tiver ocorrido postergação de pagamento do imposto sobre a renda em decorrência de inexatidão quanto ao período de competência (Decreto-Lei nº 1.598, de 1977, art. 6º, § 7º).
+>
+> Art. 480. Na hipótese de empreitada ou fornecimento contratado, nas condições estabelecidas no art. 478 ou no art. 479, com pessoa jurídica de direito público, ou empresa sob seu controle, empresa pública, sociedade de economia mista ou sua subsidiária, o contribuinte poderá diferir a tributação do lucro até sua realização, observadas as seguintes normas (Decreto-Lei nº 1.598, de 1977, art. 10, § 3º):
+> I - poderá ser excluída do lucro líquido do período de apuração, para fins de determinar o lucro real, a parcela do lucro da empreitada ou do fornecimento computado no resultado do período de apuração, proporcional à receita dessas operações consideradas nesse resultado e não recebida até a data do balanço de encerramento do mesmo período de apuração; e
+> II - deverá ser computada a parcela excluída nos termos estabelecidos no inciso I para fins de determinação do lucro real do período de apuração em que a receita for recebida.
+> § 1º Se o contribuinte subcontratar parte da empreitada ou do fornecimento, o direito ao diferimento de que trata este artigo caberá a ambos, na proporção da sua participação na receita a receber (Decreto-Lei nº 1.598, de 1977, art. 10, § 4º).
+> § 2º Considera-se como subsidiária da sociedade de economia mista a empresa cujo capital com direito a voto pertença, em sua maioria, direta ou indiretamente, a sociedade de economia mista única e com esta tenha atividade integrada ou complementar.
+> § 3º A pessoa jurídica cujos créditos com pessoa jurídica de direito público ou com empresa sob seu controle, empresa pública, sociedade de economia mista ou sua subsidiária, decorrentes de construção por empreitada, de fornecimento de bens ou de prestação de serviços, forem quitados pelo Poder Público com títulos de sua emissão, inclusive com certificados de securitização, emitidos especificamente para essa finalidade, poderá computar a parcela do lucro correspondente a esses créditos que houver sido diferida na forma estabelecida neste artigo, para fins de determinação do lucro real do período de apuração do resgate dos títulos ou de sua alienação sob qualquer forma (Medida Provisória nº 2.159-70, de 2001, art. 1º).
+>
+> Art. 484. Na venda a prazo, ou em prestações, com pagamento após o término do período de apuração da venda, o lucro bruto de que trata o art. 482 poderá, para fins de determinação do lucro real, ser reconhecido proporcionalmente à receita de venda recebida, observadas as seguintes normas (Decreto-Lei nº 1.598, de 1977, art. 29, caput):
+> I - por ocasião da venda, será determinada a relação entre o lucro bruto e a receita bruta de venda e, em cada período, será computada, para fins de determinação do lucro real, parte do lucro bruto proporcional à receita recebida no mesmo período;
+> II - a relação entre o lucro bruto e a receita bruta de venda, de que trata o inciso I, deverá ser reajustada sempre que for alterado o valor do orçamento, em decorrência de modificações no projeto ou nas especificações do empreendimento, e apurada a diferença entre custo orçado e efetivo, e deverá ser computada para fins de determinação do lucro real, do período de apuração desse reajustamento, a diferença de custo correspondente à parte da receita de venda já recebida;
+> III - se o custo efetivo foi inferior em mais de quinze por cento ao custo orçado, será aplicado o disposto no § 2º do art. 483; e
+> IV - os ajustes pertinentes ao reconhecimento do lucro bruto, na forma prevista no inciso I, e da diferença de que trata o inciso II deverão ser realizados no Lalur.
+> § 1º Se a venda for contratada com juros, estes deverão ser apropriados nos resultados dos períodos de apuração a que competirem (Decreto-Lei nº 1.598, de 1977, art. 29, § 1º).
+> § 2º A pessoa jurídica poderá registrar como variação monetária passiva as atualizações monetárias do custo contratado e do custo orçado, desde que o critério seja aplicado uniformemente (Decreto-Lei nº 1.598, de 1977, art. 29, § 3º).
+>
+> Art. 499. Na hipótese de contrato de concessão de serviços públicos, o lucro decorrente da receita reconhecida pela construção, pela recuperação, pela reforma, pela ampliação ou pelo melhoramento da infraestrutura, cuja contrapartida seja ativo financeiro representativo de direito contratual incondicional de receber caixa ou outro ativo financeiro, poderá ser tributado à medida do efetivo recebimento (Lei nº 12.973, de 2014, art. 36, caput).
+> Parágrafo único. Para fins dos pagamentos mensais determinados sobre a base de cálculo estimada a que se refere o art. 213, a concessionária poderá considerar como receita o montante efetivamente recebido (Lei nº 12.973, de 2014, art. 36, parágrafo único).
+>
+> Art. 503. Nas vendas de bens do ativo não circulante classificados como investimentos, imobilizado ou intangível, para recebimento do preço, no todo ou em parte, após o término do ano-calendário seguinte ao da contratação, o contribuinte poderá, para fins de determinar o lucro real, reconhecer o lucro na proporção da parcela do preço recebida em cada período de apuração (Decreto-Lei nº 1.598, de 1977, art. 31, § 2º).
+> Parágrafo único. Caso o contribuinte tenha reconhecido o lucro na escrituração comercial no período de apuração em que ocorreu a venda, os ajustes e o controle decorrentes da aplicação do disposto neste artigo serão efetuados no Lalur (Decreto-Lei nº 1.598, de 1977, art. 6º, §2º e §3º, e art. 8º, caput, inciso I).
+
+> [!tip]- Lupa: quando o Fisco aceita o caixa no lucro real
+> **A ideia em uma frase:** a competência é a regra; o caixa só entra quando a lei deixa diferir o lucro de operações em que o dinheiro demora a chegar.
+> **Passo a passo:** (1) Veja quem é a contraparte e qual é o bem: poder público em empreitada ou fornecimento (480), imóvel vendido por quem atua no ramo imobiliário (484), ativo não circulante com recebimento depois do ano seguinte (503), infraestrutura de concessão (499) ou câmbio (407). (2) Se for um desses, o lucro sai do Lalur no período da venda (exclusão) e volta quando o dinheiro entra (adição) (art. 258, § 2º). (3) Se a empresa errou o período, pergunte: o imposto foi pago depois do devido, ou o lucro real ficou menor? Se não, não há lançamento (art. 285).
+> **O erro clássico:** dizer que não há exceções à competência (inédita da p. 11); tratar toda inexatidão de período como infração, sem o teste da postergação ou da redução.
+
+### IRPJ: alíquota, adicional e lançamento (RIR/2018, arts. 623, 624, 901 e 902)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Alíquota (art. 623, p. 14):** <mark>15%</mark> sobre o lucro real, presumido ou arbitrado; o cálculo é o mesmo nos três regimes, o que muda é a base. Vale também para a PJ rural (Lei 8.023/1990).
+- **Adicional (art. 624, p. 14):** <mark>10% sobre a parcela que exceder R$ 20.000,00 × número de meses do período</mark>. Aplica-se também:
+  - na incorporação, fusão, cisão e extinção por liquidação (§ 1º);
+  - à PJ que explora atividade rural (§ 2º);
+  - sobre a base mensal da **estimativa** que exceder R$ 20 mil (§ 3º).
+  - O adicional é receita integral da União, **sem deduções** (p. 14).
+- **Cálculo (p. 15):** IRPJ = (base × 15%) + [base − (meses × R$ 20.000,00)] × 10%. No exemplo do PDF, uma empresa que começou em novembro e teve lucro real de R$ 50.000,00 em 31/12 paga R$ 7.500,00 + R$ 1.000,00 = **R$ 8.500,00**, porque o limite do adicional é de só 2 meses (R$ 40 mil).
+- **Lançamento (p. 16–17):** o IR é lançado **por homologação** (CTN, art. 150). Em nome da **matriz**, pelo movimento próprio e pelo das filiais (art. 901); se a matriz estiver no exterior, em nome de cada filial ou da que centralizar a escrita (§ 1º), regra que vale também para mandatários e comissários de empresa estrangeira (§ 3º); coligadas, controladoras e controladas, cada uma em seu nome (§ 2º).
+- **Lançamento de ofício (art. 902):** falta de declaração, falta ou insuficiência de esclarecimentos, declaração inexata, pagamento ou retenção não feitos ou inexatos, sujeição a penalidade, **omissão de receitas** e DCOMP considerada não declarada sem confissão do débito; e também quando o beneficiário de isenção ou redução deixa de cumprir os requisitos (p. u.).
+
+> [!quote]- Texto literal: RIR/2018, arts. 623, 624, 901 e 902 (Planalto, vigente)
+> Art. 623. A pessoa jurídica pagará o imposto sobre a renda à alíquota de quinze por cento sobre o lucro real, presumido ou arbitrado, apurado de conformidade com o disposto neste Regulamento (Lei nº 9.249, de 1995, art. 3º).
+> Parágrafo único. O disposto neste artigo aplica-se, inclusive, à pessoa jurídica que explorar atividade rural de que trata a Lei nº 8.023, de 1990 (Lei nº 9.249, de 1995, art. 3º, § 3º).
+>
+> Art. 624. A parcela do lucro real, presumido ou arbitrado que exceder o valor resultante da multiplicação de vinte mil reais pelo número de meses do período de apuração fica sujeita à incidência de adicional de imposto sobre a renda à alíquota de dez por cento (Lei nº 9.249, de 1995, art. 3º, § 1º).
+> § 1º O disposto neste artigo aplica-se, inclusive, às hipóteses de incorporação, fusão ou cisão e de extinção da pessoa jurídica pelo encerramento da liquidação (Lei nº 9.249, de 1995, art. 3º, § 2º).
+> § 2º O disposto neste artigo aplica-se, igualmente, à pessoa jurídica que explorar a atividade rural de que trata a Lei nº 8.023, de 1990 (Lei nº 9.249, de 1995, art. 3º, § 3º).
+> § 3º Na hipótese prevista no art. 219, a parcela da base de cálculo, apurada mensalmente, que exceder a vinte mil reais fica sujeita à incidência do adicional de que trata este artigo (Lei nº 9.430, de 1996, art. 2º, § 2º).
+>
+> Art. 901. As pessoas jurídicas serão lançadas em nome da matriz, tanto por seu movimento próprio como pelo de suas filiais, sucursais, agências ou representações (Decreto-Lei nº 5.844, de 1943, art. 81, caput).
+> § 1º Se a matriz funcionar no exterior, o lançamento será feito em nome de cada uma das filiais, das sucursais, das agências ou das representações no País, ou no nome daquela que centralizar a escrituração de todas (Decreto-Lei nº 5.844, de 1943, art. 81, § 1º).
+> § 2º Na hipótese das coligadas, das controladoras ou das controladas, o lançamento será feito em nome de cada uma delas (Decreto-Lei nº 5.844, de 1943, art. 81, § 2º).
+> § 3º O disposto no § 1º se aplica igualmente aos mandatários ou aos comissários, no País, das firmas ou das sociedades domiciliadas no exterior (Lei nº 3.470, de 1958, art. 76).
+>
+> Art. 902. O lançamento será efetuado, de ofício, quando o sujeito passivo (Decreto-Lei nº 5.844, de 1943, art. 77; Lei nº 2.862, de 4 de setembro de 1956, art. 28; Lei nº 5.172, de 1966 - Código Tributário Nacional, art. 149; Lei nº 8.541, de 1992, art. 40; Lei nº 9.249, de 1995, art. 24; e Lei nº 9.430, de 1996, art. 74, § 12):
+> I - não apresentar declaração a que esteja obrigado;
+> II - deixar de atender ao pedido de esclarecimentos que lhe for dirigido, recusar-se a prestá-los ou não os prestar satisfatoriamente;
+> III - fizer declaração inexata, assim entendida como a que contiver ou omitir, inclusive em relação a incentivos fiscais, qualquer elemento que implique redução do imposto a pagar ou restituição indevida;
+> IV - não efetuar ou efetuar com inexatidão o pagamento ou o recolhimento do imposto sobre a renda devido, inclusive na fonte;
+> V - estiver sujeito, por ação ou omissão, a aplicação de penalidade pecuniária;
+> VI - omitir receitas ou rendimentos; e
+> VII - tenha apresentado declaração de compensação considerada não declarada e o débito não tenha sido confessado.
+> Parágrafo único. O lançamento de ofício, além das hipóteses previstas neste artigo, será aplicado àqueles em que o sujeito passivo, beneficiado com isenções ou reduções do imposto sobre a renda, deixar de cumprir os requisitos a que se subordinar o favor fiscal.
+
+> [!tip]- Lupa: o adicional depende do número de meses
+> **A ideia em uma frase:** a faixa isenta do adicional é de R$ 20 mil por mês do período, então trimestre normal = R$ 60 mil, ano = R$ 240 mil, e período encurtado = menos.
+> **Passo a passo:** (1) Ache a base do regime (real, presumido ou arbitrado). (2) Conte os meses do período, lembrando do início de atividade e dos eventos. (3) 15% sobre toda a base. (4) 10% só sobre o que passar de R$ 20 mil × meses. (5) Na estimativa mensal do real anual, o limite é R$ 20 mil por mês.
+> **O erro clássico:** usar 25% ou 34% "cheios" sobre todo o lucro (são 15% sobre tudo e 10% só sobre o excesso); usar limite mensal de R$ 200 mil ou R$ 2 milhões (alternativas da CESGRANRIO de 2023, p. 101).
+
+> [!info]- Ponte
+> - [[#IRPF: lançamento por homologação, lançamento de ofício e sinais exteriores de riqueza (CTN, art. 150; RIR/2018, arts. 902, 909 e 910)]]: o mesmo art. 902 aplicado à pessoa física.
+
+### IRPJ: lucro real — obrigados e opção (RIR/2018, art. 257)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **"Alguns devem, todos podem" (art. 257, p. 17–19).** Estão **obrigadas** ao lucro real as PJ:
+  1. com **receita total** no ano anterior acima de <mark>R$ 78.000.000,00</mark> (ou proporcional aos meses, se o período foi menor que 12);
+  2. de **atividade financeira**: bancos de todo tipo, agências de fomento, caixas econômicas, sociedades de crédito, financiamento e investimento, crédito imobiliário, corretoras e distribuidoras, arrendamento mercantil, **cooperativas de crédito**, seguros privados e capitalização e **previdência complementar aberta**;
+  3. com **lucros, rendimentos ou ganhos de capital do exterior**;
+  4. que usufruam **benefício fiscal** de isenção ou redução do IR;
+  5. que, no ano, tenham pago o imposto mensal por **estimativa** (só o real tem estimativa, então quem paga estimativa está no real);
+  6. de **factoring** (assessoria creditícia e mercadológica, gestão de crédito, seleção de riscos, contas a pagar e receber, compra de direitos creditórios);
+  7. de **securitização** de créditos imobiliários, financeiros e do agronegócio;
+  8. constituídas como **SPE de ME e EPP** (LC 123/2006, art. 56);
+  9. que **emitam ações** nos termos da Lei 13.043/2014, art. 16.
+- **As demais podem optar** pelo lucro real (§ 1º).
+- **Exportação** não é lucro do exterior: sozinha, não obriga ao lucro real (ADI SRF 5/2001, p. 19).
+
+> [!warning]- Pontos que vêm só do PDF
+> - Na p. 18 o PDF diz que o limite de R$ 78 milhões "está desatualizado", sem dar o valor novo. O **RIR/2018, art. 257, I**, traz R$ 78.000.000,00 com base na Lei 9.718/1998, art. 14, I. Confira a lei antes de cair na prova.
+> - **ADI SRF 5/2001** (exportação) vem só pelo PDF.
+
+> [!quote]- Texto literal: RIR/2018, art. 257 (Planalto, vigente)
+> Art. 257. Ficam obrigadas à apuração do lucro real as pessoas jurídicas (Lei nº 9.718, de 1998, art. 14, caput) :
+> I - cuja receita total no ano-calendário anterior seja superior ao limite de R$ 78.000.000,00 (setenta e oito milhões de reais) ou proporcional ao número de meses do período, quando inferior a doze meses (Lei nº 9.718, de 1998, art. 14, caput, inciso I);
+> II - cujas atividades sejam de bancos comerciais, bancos de investimentos, bancos de desenvolvimento, agências de fomento, caixas econômicas, sociedades de crédito, financiamento e investimento, sociedades de crédito imobiliário, sociedades corretoras de títulos, valores mobiliários e câmbio, sociedades de crédito ao microempreendedor e à empresa de pequeno porte, distribuidoras de títulos e valores mobiliários, empresas de arrendamento mercantil, cooperativas de crédito, empresas de seguros privados e de capitalização e entidades abertas de previdência complementar (Lei nº 9.718, de 1998, art. 14, caput, inciso II; Lei nº 10.194, de 2001, art. 1º, caput, inciso I; Lei Complementar nº 109, de 2001, art. 4º; e Lei nº 12.715, de 2012, art. 70);
+> III - que tiverem lucros, rendimentos ou ganhos de capital oriundos do exterior (Lei nº 9.718, de 1998, art. 14, caput, inciso III);
+> IV - que, autorizadas pela legislação tributária, usufruam de benefícios fiscais relativos à isenção ou à redução do imposto sobre a renda (Lei nº 9.718, de 1998, art. 14, caput, inciso IV);
+> V - que, no decorrer do ano-calendário, tenham efetuado pagamento mensal pelo regime de estimativa, na forma estabelecida no art. 219 (Lei nº 9.718, de 1998, art. 14, caput, inciso V);
+> VI - que explorem as atividades de prestação cumulativa e contínua de serviços de assessoria creditícia, mercadológica, gestão de crédito, seleção e riscos, administração de contas a pagar e a receber, compras de direitos creditórios resultante de vendas mercantis a prazo ou de prestação de serviços (factoring) (Lei nº 9.718, de 1998, art. 14, caput, inciso VI);
+> VII - que explorem as atividades de securitização de créditos imobiliários, financeiros e do agronegócio (Lei nº 9.718, de 1998, art. 14, caput, inciso VII);
+> VIII - que tenham sido constituídas como sociedades de propósito específico, formadas por microempresas e empresas de pequeno porte, observado o disposto no art. 56 da Lei Complementar nº 123, de 2006 (Lei Complementar nº 123, de 2006, art. 56, § 2º, inciso IV); e
+> IX - que emitam ações nos termos estabelecidos no art. 16 da nº Lei 13.043, de 2014 (Lei nº 13.043, de 2014, art. 16, § 2º)
+> § 1º As pessoas jurídicas não enquadradas no disposto no caput poderão apurar os seus resultados tributáveis com base nas disposições deste Título.
+> § 2º As pessoas jurídicas de que tratam os incisos I, III, IV e V do caput poderão optar, durante o período em que submetidas ao Programa de Recuperação Fiscal - Refis, pelo regime de tributação com base no lucro presumido, observado o disposto no art. 523 (Lei nº 9.964, de 10 de abril de 2000, art. 4º).
+
+> [!tip]- Lupa: como lembrar a lista dos obrigados
+> **A ideia em uma frase:** é obrigado quem é grande, quem mexe com dinheiro dos outros, quem tem renda lá fora, quem ganha benefício ou quem já escolheu o real anual.
+> **Passo a passo:** (1) **Tamanho:** receita do ano anterior acima de R$ 78 milhões. (2) **Dinheiro alheio:** financeiras, seguradoras, previdência aberta, factoring e securitizadoras. (3) **Exterior:** lucro, rendimento ou ganho de capital vindo de fora (exportar não conta). (4) **Benefício:** isenção ou redução do IR. (5) **Escolha anterior:** pagou estimativa no ano. (6) **Casos especiais:** SPE de ME/EPP e emissoras de ações da Lei 13.043.
+> **O erro clássico:** colocar a previdência **fechada** na lista (é só a aberta, inciso II); achar que a exportadora é obrigada ao real.
+
+### IRPJ: lucro real — lucro líquido, adições e exclusões (RIR/2018, arts. 258 a 261)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito (art. 258, p. 19):** <mark>lucro real é o lucro líquido do período ajustado pelas adições, exclusões ou compensações</mark> prescritas ou autorizadas pelo RIR.
+- **Lucro líquido fiscal (art. 259, p. 20–21):** soma algébrica do **lucro operacional**, das **demais receitas e despesas** (antigo resultado não operacional) e das **participações**, apurado pela lei comercial. Diferença para a DRE contábil: na lei tributária, as participações entram **antes** do IR, para a própria base.
+  - Participações estatutárias: **debêntures, empregados, administradores e partes beneficiárias** (as de administradores e partes beneficiárias são indedutíveis e voltam por adição).
+- **Adições aumentam o lucro real (art. 260, p. 22–24):** (I) despesas, provisões, participações e perdas deduzidas na contabilidade mas **indedutíveis**; (II) receitas e resultados **não contabilizados** que devem ser tributados. O parágrafo único lista, entre outras: lucros não tributados levados a capital ou reservas, pagamentos a sociedade simples controlada por dirigentes ou parentes de 1º grau, **perdas em day-trade**, **alimentação de sócios e administradores**, contribuições não compulsórias (exceto saúde e previdência complementar de empregados e dirigentes), **doações** (salvo as dos arts. 377 e 385), **brindes**, a **CSLL** registrada como despesa, perdas em renda variável e swap acima dos ganhos, resultado negativo de cooperativa com associados, depreciação contábil depois de esgotado o custo, e saldo da depreciação acelerada incentivada na baixa do bem.
+- **Exclusões diminuem o lucro real (art. 261, p. 24–26):** (I) deduções autorizadas que não passaram pela contabilidade; (II) receitas contabilizadas que **não** são tributáveis. Entre elas: ganho do desapropriado na **reforma agrária**, dividendos mínimos do FND, juros reais de NTN do PND, perdas de renda variável e swap adicionadas antes (até o limite dos ganhos), **reversão de provisões indedutíveis**, compensação fiscal pelo horário eleitoral gratuito, prêmios de programas estaduais e municipais de nota fiscal, redução de multas e juros do parcelamento da Lei 11.941/2009, fundo de seguro rural e crédito presumido de IPI do Inovar-Auto.
+- **Diferimentos (art. 258, § 2º, p. 22 e 25):** valores que competem a outro período são excluídos (ou adicionados) agora e adicionados (ou excluídos) no período competente, como na venda de longo prazo.
+
+> [!quote]- Texto literal: RIR/2018, arts. 258 a 261 (Planalto, vigente)
+> Art. 258. O lucro real é o lucro líquido do período de apuração ajustado pelas adições, exclusões ou compensações prescritas ou autorizadas por este Regulamento (Decreto-Lei nº 1.598, de 1977, art. 6º, caput).
+> § 1º A determinação do lucro real será precedida da apuração do lucro líquido de cada período de apuração em observância às disposições das leis comerciais (Lei nº 8.981, de 1995, art. 37, § 1º).
+> § 2º Os valores que, por competirem a outro período de apuração, forem, para efeito de determinação do lucro real, adicionados ao lucro líquido do período de apuração, ou dele excluídos, serão, na determinação do lucro real do período de apuração competente, excluídos do lucro líquido ou a ele adicionados, respectivamente (Decreto-Lei nº 1.598, de 1977, art. 6º, § 4º).
+> Art. 259. O lucro líquido do período de apuração é a soma algébrica do lucro operacional, das demais receitas e despesas, e das participações, e deverá ser determinado em observância aos preceitos da lei comercial (Decreto-Lei nº 1.598, de 1977, art. 6º, § 1º, e art. 67, caput, inciso XI; Lei nº 7.450, de 1985, art. 18; e Lei nº 9.249, de 1995, art. 4º).
+> Art. 260. Na determinação do lucro real, serão adicionados ao lucro líquido do período de apuração (Decreto-Lei nº 1.598, de 1977, art. 6º, § 2º):
+> I - os custos, as despesas, os encargos, as perdas, as provisões, as participações e quaisquer outros valores deduzidos na apuração do lucro líquido que, de acordo com o disposto neste Regulamento, não sejam dedutíveis na determinação do lucro real; e
+> II - os resultados, os rendimentos, as receitas e quaisquer outros valores não incluídos na apuração do lucro líquido que, de acordo com o disposto neste Regulamento, devam ser computados na determinação do lucro real.
+> Parágrafo único. Incluem-se nas adições de que trata este artigo:
+> I - ressalvadas as disposições especiais deste Regulamento, as quantias retiradas dos lucros ou de fundos ainda não tributados para aumento do capital, para distribuição de interesses ou destinadas a reservas, quaisquer que sejam as designações que tiverem, inclusive lucros suspensos e lucros acumulados (Decreto-Lei nº 5.844, de 1943, art. 43, § 1º, alíneas “f”, “g” e “i”);
+> II - os pagamentos efetuados à sociedade simples quando esta for controlada, direta ou indiretamente (Decreto-Lei nº 2.397, de 21 de dezembro de 1987, art. 4º):
+> a) por pessoas físicas que sejam diretores, gerentes, controladores da pessoa jurídica que pagar ou creditar os rendimentos; e
+> b) por cônjuge ou parente de primeiro grau de diretores, gerentes, controladores da pessoa jurídica que pagar ou creditar os rendimentos;
+> III - as perdas incorridas em operações iniciadas e encerradas no mesmo dia (day-trade), realizadas em mercado de renda fixa ou variável (Lei nº 8.981, de 1995, art. 76, § 3º);
+> IV - as despesas com alimentação de sócios, acionistas e administradores, ressalvado o disposto na alínea “a” do inciso II do caput do art. 679 (Lei nº 9.249, de 1995, art. 13, caput, inciso IV);
+> V - as contribuições não compulsórias, exceto aquelas destinadas a custear seguros e planos de saúde, e benefícios complementares assemelhados aos da previdência social, instituídos em favor dos empregados e dos dirigentes da pessoa jurídica (Lei nº 9.249, de 1995, art. 13, caput, inciso V);
+> VI - as doações, exceto aquelas a que se referem o art. 377 e o caput do art. 385 (Lei nº 9.249, de 1995, art. 13, caput, inciso VI);
+> VII - as despesas com brindes (Lei nº 9.249, de 1995, art. 13, caput, inciso VI I);
+> VIII - o valor da CSLL, registrado como custo ou despesa operacional (Lei nº 9.316, de 22 de novembro de 1996, art. 1º, caput e parágrafo único);
+> IX - as perdas apuradas nas operações realizadas nos mercados de renda variável e de swap que excederem os ganhos auferidos nas mesmas operações (Lei nº 8.981, de 1995, art. 76, § 4º);
+> X - o valor correspondente ao reconhecimento da realização das receitas originárias de planos de benefícios administrados por entidades fechadas de previdência complementar (pessoa jurídica patrocinadora), que foram registradas contabilmente pelo regime de competência, na forma estabelecida pela CVM ou por outro órgão regulador (Lei nº 11.948, de 16 de junho de 2009, art. 5º);
+> XI - os resultados negativos das operações realizadas com os seus associados, na hipótese de sociedades cooperativas que obedecerem ao disposto na legislação específica que não tenham por objeto a compra e o fornecimento de bens aos consumidores (Lei nº 5.764, de 1971, art. 3º e art. 4º; e Lei nº 9.532, de 1997, art. 69);
+> XII - o valor correspondente à depreciação ou à amortização constante da escrituração comercial, a partir do período de apuração em que o total da depreciação ou da amortização acumulada, incluídas a contábil e a acelerada incentivada, atingir o custo de aquisição do bem (Decreto-Lei nº 1.598, de 1977, art. 6º, § 2º, alínea “a”); e
+> XIII - o saldo da depreciação e da amortização acelerada incentivada existente na parte “B” do Lalur, na hipótese de alienação ou de baixa a qualquer título do bem (Decreto-Lei nº 1.598, de 1977, art. 6º, § 2º, alínea “a”).
+> Art. 261. Na determinação do lucro real, poderão ser excluídos do lucro líquido do período de apuração (Decreto-Lei nº 1.598, de 1977, art. 6º, § 3º):
+> I - os valores cuja dedução seja autorizada por este Regulamento e que não tenham sido computados na apuração do lucro líquido do período de apuração;
+> II - os resultados, os rendimentos, as receitas e outros valores incluídos na apuração do lucro líquido que, de acordo com o disposto neste Regulamento, não sejam computados no lucro real; e
+> III - o prejuízo fiscal apurado em períodos de apuração anteriores, limitada a compensação a trinta por cento do lucro líquido ajustado pelas adições e exclusões previstas neste Regulamento, desde que a pessoa jurídica mantenha os livros e os documentos exigidos pela legislação fiscal, comprobatórios do prejuízo fiscal utilizado para compensação, observado o disposto no art. 514 ao art. 521 (Lei nº 9.065, de 20 de junho de 1995, art. 15, caput e parágrafo único).
+> Parágrafo único. Também poderão ser excluídos:
+> I - os rendimentos e os ganhos de capital nas transferências de imóveis desapropriados para fins de reforma agrária, quando auferidos pelo desapropriado (Constituição, art. 184, § 5º);
+> II - os dividendos anuais mínimos distribuídos pelo FND (Decreto-Lei nº 2.288, de 1986, art. 5º);
+> III - os juros reais produzidos por Notas do Tesouro Nacional, emitidas para troca compulsória no âmbito do PND, controlados na parte “B” do Lalur, os quais deverão ser computados na determinação do lucro real no período do seu recebimento (Lei nº 8.981, de 1995, art. 100);
+> IV - a parcela das perdas adicionadas conforme o disposto no inciso IX do parágrafo único do art. 260, a qual poderá, nos períodos de apuração subsequentes, ser excluída do lucro real até o limite correspondente à diferença positiva entre os ganhos e as perdas decorrentes das operações realizadas nos mercados de renda variável e operações de swap (Lei nº 8.981, de 1995, art. 76, § 5º);
+> V - as reversões dos saldos das provisões não dedutíveis (Decreto-Lei nº 1.598, de 1977, art. 6º, § 3º, alínea “b”);
+> VI - o valor correspondente às receitas originárias de planos de benefícios administrados por entidades fechadas de previdência complementar (pessoa jurídica patrocinadora), registradas contabilmente pelo regime de competência, na forma estabelecida pela CVM ou por outro órgão regulador, para reconhecimento na data de sua realização (Lei nº 11.948, de 2009, art. 5º);
+> VII - a compensação fiscal efetuada pelas emissoras de rádio e televisão e pelas empresas concessionárias de serviços públicos de telecomunicações obrigadas ao tráfego gratuito de sinais de televisão e rádio, pela cedência do horário gratuito, na forma estabelecida na legislação específica (Lei nº 9.096, de 19 de setembro de 1995, art. 52, parágrafo único; Lei nº 9.504, de 30 de setembro de 1997, art. 99, caput e § 1º; e Decreto nº 7.791, de 17 de agosto de 2012);
+> VIII - as receitas decorrentes de valores em espécie pagos ou creditados pelos Estados, pelo Distrito Federal e pelos Municípios, relativos ao ICMS e ao ISS, no âmbito de programas de concessão de crédito destinados ao estímulo à solicitação de documento fiscal na aquisição de mercadorias e serviços (Lei nº 11.945, de 4 de junho de 2009, art. 4º);
+> IX - a parcela equivalente à redução do valor das multas, dos juros e do encargo legal em decorrência do disposto nos art. 1º ao art. 3º da Lei nº 11.941, de 2009 (Lei nº 11.941, de 2009, art. 4º, parágrafo único);
+> X - o valor das quotas de fundo que tenha por único objetivo a cobertura suplementar dos riscos do seguro rural nas modalidades agrícola, pecuária, agrícola e florestal, as quais sejam adquiridas por seguradoras, resseguradoras e empresas agroindustriais (Lei Complementar nº 137, de 26 de agosto de 2010, art. 1º e art. 8º, caput, inciso I); e
+> XI - o crédito presumido de IPI de que trata o Inovar-Auto (Lei nº 12.715, de 2012, art. 41, § 7º, inciso II).
+
+> [!tip]- Lupa: adição ou exclusão?
+> **A ideia em uma frase:** a adição corrige o que a contabilidade deixou o lucro **menor** do que o Fisco aceita; a exclusão corrige o que deixou o lucro **maior**.
+> **Passo a passo:** (1) É despesa que a contabilidade lançou mas o Fisco não aceita (provisão, brinde, CSLL, multa punitiva, alimentação de sócio)? **Adiciona**. (2) É receita que o Fisco tributa mas a contabilidade não lançou? **Adiciona**. (3) É receita contabilizada que o Fisco não tributa (reversão de provisão indedutível, dividendos de PJ do País, ganho da reforma agrária)? **Exclui**. (4) É dedução que a lei permite mas não está na contabilidade (depreciação acelerada incentivada, exclusões da Lei do Bem)? **Exclui**. (5) Depois das duas, vem a compensação de prejuízo, limitada a 30%.
+> **O erro clássico:** decorar a lista sem a lógica; tratar a reversão de uma provisão que foi adicionada como receita tributável (ela é excluída, p. 43–44).
+
+### IRPJ: compensação de prejuízos fiscais — trava de 30%, não operacionais e atividade rural (RIR/2018, arts. 579 a 585)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Trava de 30% (arts. 261, III, e 580, p. 26–28):** o prejuízo fiscal de períodos anteriores compensa até <mark>30% do lucro líquido ajustado pelas adições e exclusões</mark> do período (não 30% do saldo de prejuízo), desde que a PJ mantenha os livros e documentos que o comprovem. <mark>Não há prazo</mark> para compensar.
+- **O que se compensa (art. 579, p. 28):** o prejuízo apurado na demonstração do lucro real e **registrado no Lalur**; a compensação pode ser total ou parcial, em um ou mais períodos (§ 1º). Absorver o prejuízo contábil contra lucros, reservas ou capital **não tira** o direito à compensação fiscal (§ 2º).
+- **Perde o direito (p. 29):**
+  - a PJ que, entre a apuração e a compensação, tiver mudado <mark>cumulativamente</mark> o **controle societário e o ramo de atividade** (art. 584);
+  - a **sucessora** por incorporação, fusão ou cisão, quanto ao prejuízo da **sucedida** (art. 585); na cisão parcial, a cindida compensa os próprios prejuízos na proporção do PL que ficou (p. u.).
+- **Prejuízo não operacional (arts. 581 e 582, p. 29–31):** o prejuízo na alienação de imobilizado, investimento ou intangível só compensa com **lucros da mesma natureza**, dentro dos 30%; a exceção é a baixa de bens **imprestáveis, obsoletos ou em desuso**, ainda que vendidos como sucata (p. u.). A separação entre prejuízo não operacional e prejuízo das demais atividades só é exigida quando o período tem, ao mesmo tempo, **resultado não operacional negativo e prejuízo fiscal**: se o prejuízo fiscal for maior, a parte não operacional é todo o resultado não operacional negativo e o excesso é das demais atividades; se for menor ou igual, todo ele é não operacional (IN RFB 1.700/2017, art. 205, § 5º, p. 30–31). O controle é feito na parte B do e-Lalur.
+- **Atividade rural (art. 583, p. 32):** o prejuízo rural compensa com o resultado positivo da **mesma atividade** <mark>sem a trava de 30%</mark>.
+
+> [!quote]- Texto literal: RIR/2018, arts. 579 a 585 (Planalto, vigente)
+> Art. 579. O prejuízo compensável é o apurado na demonstração do lucro real e registrado no Lalur (Decreto-Lei nº 1.598, de 1977, art. 64, § 1º; e Lei nº 9.249, de 1995, art. 6º, caput e parágrafo único).
+> § 1º A compensação poderá ser total ou parcial, em um ou mais períodos de apuração, à opção do contribuinte, observado o limite estabelecido no art. 580 (Decreto-Lei nº 1.598, de 1977, art. 64, § 2º).
+> § 2º A absorção, por meio de débito à conta de lucros acumulados, de reservas de lucros ou capital, ao capital social, ou à conta de sócios, matriz ou titular de empresa individual, de prejuízos apurados na escrituração comercial do contribuinte não prejudica o seu direito à compensação nos termos estabelecidos neste artigo (Decreto-Lei nº 1.598, de 1977, art. 64, § 3º).
+> Art. 580. O prejuízo fiscal poderá ser compensado com o lucro líquido ajustado pelas adições e pelas exclusões previstas neste Regulamento, observado o limite máximo, para compensação, de trinta por cento do referido lucro líquido ajustado (Lei nº 9.065, de 1995, art. 15, caput).
+> Parágrafo único. O disposto neste artigo somente se aplica às pessoas jurídicas que mantiverem os livros e os documentos exigidos pela legislação fiscal comprobatórios do montante do prejuízo fiscal utilizado para compensação (Lei nº 9.065, de 1995, art. 15, parágrafo único).
+> Art. 581. Os prejuízos decorrentes da alienação de bens e direitos do ativo imobilizado, investimento e intangível, ainda que reclassificados para o ativo circulante com intenção de venda, poderão ser compensados, nos períodos de apuração subsequentes ao de sua apuração, somente com lucros de mesma natureza, observado o limite estabelecido no art. 580 (Lei nº 12.973, de 2014, art. 43, caput).
+> Parágrafo único. O disposto no caput não se aplica em relação às perdas provenientes de baixa de bens ou direitos em decorrência de terem se tornado imprestáveis ou obsoletos ou terem caído em desuso, ainda que posteriormente venham a ser alienados como sucata (Lei nº 12.973, de 2014, art. 43, parágrafo único).
+> Art. 582. O saldo de prejuízos não operacionais formado durante a vigência do art. 31 da Lei nº 9.249, de 1995, e não utilizado até a data a que se refere o caput ou o § 1º do art. 211 somente poderá ser compensado com os lucros a que se refere o art. 581, observado o limite previsto no art. 580 (Lei nº 12.973, de 2014, art. 70).
+> Art. 583. O prejuízo apurado pela pessoa jurídica na exploração de atividade rural poderá ser compensado com o resultado positivo obtido na mesma atividade em períodos de apuração posteriores, desconsiderado o limite previsto no caput do art. 580 (Lei nº 8.023, de 1990, art. 14).
+> Art. 584. A pessoa jurídica não poderá compensar os seus próprios prejuízos fiscais se, entre a data da apuração e da compensação, houver ocorrido, cumulativamente, modificação do seu controle societário e do ramo de atividade (Decreto-Lei nº 2.341, de 29 de junho de 1987, art. 32).
+> Art. 585. A pessoa jurídica sucessora por incorporação, fusão ou cisão não poderá compensar prejuízos fiscais da sucedida (Decreto-Lei nº 2.341, de 1987, art. 33, caput).
+> Parágrafo único. Na hipótese de cisão parcial, a pessoa jurídica cindida poderá compensar os seus próprios prejuízos, proporcionalmente à parcela remanescente do patrimônio líquido (Decreto-Lei nº 2.341, de 1987, art. 33, parágrafo único).
+
+> [!tip]- Lupa: os três testes da compensação
+> **A ideia em uma frase:** antes de compensar, pergunte de quem é o prejuízo, de que natureza ele é e quanto o período aguenta.
+> **Passo a passo:** (1) **De quem?** Só o da própria PJ; a sucessora não aproveita o da sucedida, e a própria PJ perde o seu se tiver mudado o controle **e** o ramo. (2) **De que natureza?** Prejuízo não operacional só abate lucro não operacional (salvo bens obsoletos); prejuízo rural só abate lucro rural. (3) **Quanto?** Até 30% do lucro ajustado, salvo o rural, que não tem trava. (4) **Até quando?** Sem prazo; o saldo fica na parte B do Lalur.
+> **O erro clássico:** calcular os 30% sobre o saldo de prejuízo, e não sobre o lucro ajustado (inédita da p. 33); achar que basta trocar o controle (ou só o ramo) para perder o direito.
+
+### IRPJ: custos e despesas operacionais — regra geral, bens de pequeno valor e pagamentos sem causa (RIR/2018, arts. 311 a 316 e 730)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Despesa operacional (art. 311, p. 35–36):** a não computada nos custos, **necessária** à atividade e à manutenção da fonte produtora; necessária é a paga ou incorrida para as operações exigidas pela atividade; e só se admitem as **usuais ou normais** no tipo de negócio. A regra vale também para as gratificações de empregados (§ 3º).
+- **Mesma régua para custo e despesa (art. 312, p. 36 e 67):** as condições de dedutibilidade de rendimentos pagos a terceiros valem tanto para custos quanto para despesas; reclassificar o lançamento não contorna a restrição.
+- **Aplicação de capital (art. 313, p. 36):** o custo de bem do imobilizado ou intangível **não** é despesa, salvo bem de <mark>valor unitário até R$ 1.200,00</mark> ou de <mark>vida útil até 1 ano</mark>. A exceção não vale quando a atividade exige um **conjunto** desses bens (§ 2º).
+- **Pagamentos a titular, sócio, dirigente ou parentes (art. 314, p. 36–37):** podem ser impugnados se a PJ não provar a prestação efetiva do serviço ou a origem e a efetividade da operação; incluem viagens ao exterior (gerentes equiparados a dirigentes).
+- **Gratificações e participações de dirigentes e administradores (art. 315):** <mark>indedutíveis</mark>.
+- **Pagamento sem causa ou a beneficiário não individualizado (art. 316):** comissões, bonificações e gratificações são indedutíveis se não indicarem a operação ou a causa, ou se o comprovante não individualizar o beneficiário.
+- **IRRF de 35% (art. 730, p. 37):** pagamento a **beneficiário não identificado**, ou recursos entregues a terceiros ou sócios sem comprovar a operação ou a causa, sofre IR **exclusivamente na fonte** a <mark>35%</mark>, vencido **no dia do pagamento**, com o valor pago tratado como **líquido** e **reajuste** do rendimento bruto.
+
+> [!quote]- Texto literal: RIR/2018, arts. 311 a 316 e 730 (Planalto, vigente)
+> Art. 311. São operacionais as despesas não computadas nos custos, necessárias à atividade da empresa e à manutenção da fonte produtora (Lei nº 4.506, de 1964, art. 47, caput).
+> § 1º São necessárias as despesas pagas ou incorridas para a realização das transações ou operações exigidas pela atividade da empresa (Lei nº 4.506, de 1964, art. 47, § 1º)
+> § 2º As despesas operacionais admitidas são as usuais ou normais no tipo de transações, operações ou atividades da empresa (Lei nº 4.506, de 1964, art. 47, § 2º).
+> § 3º O disposto neste artigo aplica-se também às gratificações pagas aos empregados, independentemente da designação que tiverem.
+> Art. 312. As disposições sobre dedutibilidade de rendimentos pagos a terceiros aplicam-se aos custos e às despesas operacionais (Lei nº 4.506, de 1964, art. 45, § 2º).
+> Art. 313. O custo de aquisição de bens do ativo não circulante imobilizado e intangível não poderá ser deduzido como despesa operacional (Decreto-Lei nº 1.598, de 1977, art. 15, caput).
+> § 1º O disposto no caput não se aplica nas seguintes hipóteses (Decreto-Lei nº 1.598, de 1977, art. 15, caput):
+> I - se o bem adquirido tiver valor unitário não superior a R$ 1.200,00 (mil e duzentos reais); ou
+> II - se o prazo de vida útil do bem adquirido não for superior a um ano.
+> § 2º Nas aquisições de bens cujo valor unitário esteja dentro do limite a que se refere este artigo, o disposto no § 1º não contempla a hipótese em que a atividade exercida exija a utilização de um conjunto desses bens.
+> § 3º Exceto disposições especiais, o custo dos bens adquiridos ou das melhorias realizadas, cuja vida útil ultrapasse o período de um ano, deverá ser ativado para ser depreciado ou amortizado (Lei nº 4.506, de 1964, art. 45, § 1º).
+> Art. 314. Os pagamentos, de qualquer natureza, a titular, sócio ou dirigente da pessoa jurídica, ou a quaisquer de seus parentes, poderão ser impugnados pela autoridade lançadora, se o contribuinte não provar (Lei nº 4.506, de 1964, art. 47, § 5º):
+> I - na hipótese de compensação por trabalho assalariado, autônomo ou profissional, a prestação efetiva dos serviços; e
+> II - na hipótese de outros rendimentos ou pagamentos, a origem e a efetividade da operação ou da transação.
+> § 1º Estão incluídas entre os pagamentos de que trata este artigo as despesas feitas, direta ou indiretamente, pelas empresas, com viagens ao exterior, hipótese em que os gerentes ficam equiparados aos dirigentes de pessoa jurídica (Lei nº 4.506, de 1964, art. 47, § 7º).
+> § 2º Na hipótese de empresa individual, a autoridade lançadora poderá impugnar as despesas pessoais do titular da empresa que não forem expressamente previstas na lei como deduções admitidas, se ele não puder provar a relação da despesa com a atividade da empresa (Lei nº 4.506, de 1964, art. 47, § 4º).
+> Art. 315. Não serão dedutíveis como custos ou despesas operacionais as gratificações ou as participações no resultado, atribuídas aos dirigentes ou aos administradores da pessoa jurídica (Lei nº 4.506, de 1964, art. 45, § 3º; e Decreto-Lei nº 1.598, de 1977, art. 58, parágrafo único).
+> Art. 316. Não são dedutíveis as importâncias declaradas como pagas ou creditadas a título de comissões, bonificações, gratificações ou semelhantes (Lei nº 3.470, de 1958, art. 2º) :
+> I - quando não for indicada a operação ou a causa que deu origem ao rendimento; e
+> II - quando o comprovante do pagamento não individualizar o beneficiário do rendimento.
+>
+> Art. 730. Fica sujeito à incidência do imposto sobre a renda exclusivamente na fonte, à alíquota de trinta e cinco por cento, todo pagamento efetuado pelas pessoas jurídicas a beneficiário não identificado, ressalvado o disposto em normas especiais (Lei nº 8.981, de 1995, art. 61, caput).
+> § 1º A incidência de que trata o caput aplica-se, também, aos pagamentos efetuados ou aos recursos entregues a terceiros ou sócios, acionistas ou titulares, contabilizados ou não, quando não for comprovada a operação ou a sua causa (Lei nº 8.981, de 1995, art. 61, § 1º).
+> § 2º Considera-se vencido o imposto sobre a renda na fonte no dia do pagamento da referida importância (Lei nº 8.981, de 1995, art. 61, § 2º).
+> § 3º O rendimento será considerado líquido e caberá o reajustamento do rendimento bruto sobre o qual recairá o imposto sobre a renda (Lei nº 8.981, de 1995, art. 61, § 3º).
+
+> [!info]- Ponte
+> - [[#IRRF: retenções na fonte]]: o art. 730 é uma retenção exclusiva na fonte, que volta no bloco do IRRF.
+
+### IRPJ: depreciação, amortização e exaustão (RIR/2018, arts. 317 a 337)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Depreciação (arts. 317 a 320, p. 37–38):** custo ou encargo pela perda de valor por **uso, ação da natureza ou obsolescência normal**, deduzida por quem suporta o encargo econômico, a partir de quando o bem é instalado, posto em serviço ou em condições de produzir. Quota = **taxa anual × custo de aquisição**; a taxa vem do prazo de vida útil (a RFB publica os prazos, e o contribuinte pode usar outro se provar a adequação). Só se deprecia bem ligado à produção ou à comercialização (p. 38).
+  - **Pode depreciar (art. 318):** edifícios e construções (a partir da conclusão e do uso, com o valor destacado do terreno, admitido laudo) e projetos florestais destinados à exploração de frutos.
+  - **Não pode (art. 318, p. u.):** <mark>terrenos</mark> (salvo melhoramentos e construções), prédios não alugados nem usados na produção ou destinados à revenda, bens que **valorizam** com o tempo (obras de arte, antiguidades) e bens sujeitos a **exaustão**.
+  - O total acumulado nunca passa do custo de aquisição (art. 317, § 3º).
+  - **Bem usado (art. 322):** taxa pelo **maior** prazo entre metade da vida útil do bem novo e o restante da vida útil.
+  - **Turnos (art. 323):** coeficientes de <mark>1,0 (um turno de 8 h), 1,5 (dois) e 2,0 (três)</mark>; uma taxa de 20% vira 40% com três turnos (p. 39).
+  - **Acelerada incentivada (art. 324, p. 39–40):** benefício fiscal, não desgaste. A quota extra é **excluída** no Lalur; quando a soma da normal com a acelerada atinge o custo, a depreciação contábil que continua sendo lançada passa a ser **adicionada** (§ 3º).
+- **Amortização (arts. 330 a 333, p. 40–41):** recuperação do capital aplicado em direitos de **duração limitada** (patentes, direitos autorais, licenças, concessões, contratos, benfeitorias em bem de terceiro sem direito a indenização, exploração de florestas e demais intangíveis); a quota é a taxa anual sobre o valor original, e o saldo não amortizado vira encargo quando o direito se extingue. Não se amortiza bem sujeito a exaustão (art. 331, p. u.).
+- **Exaustão (arts. 336 e 337, p. 41–42):** perda de valor de **recursos minerais ou florestais** pela exploração, calculada pelo volume produzido em relação à possança da mina (ou pelo prazo da concessão) e, nas florestas, pela proporção extraída sobre o valor contábil. Jazida inesgotável (água mineral) não admite exaustão (p. 42).
+
+> [!quote]- Texto literal: RIR/2018, arts. 317 a 320, 322 a 324, 330 a 332, 336 e 337 (Planalto, vigente)
+> Art. 317. Poderá ser computada, como custo ou encargo, em cada período de apuração, a importância correspondente à diminuição do valor dos bens do ativo resultante do desgaste pelo uso, da ação da natureza e da obsolescência normal (Lei nº 4.506, de 1964, art. 57, caput).
+> § 1º A depreciação será deduzida pelo contribuinte que suportar o encargo econômico do desgaste ou da obsolescência, de acordo com as condições de propriedade, posse ou uso do bem (Lei nº 4.506, de 1964, art. 57, § 7º). 4.506,
+> § 2º A quota de depreciação é dedutível a partir da época em que o bem é instalado, posto em serviço ou em condições de produzir (Lei nº 4.506, de 1964, art. 57, § 8º).
+> § 3º Em qualquer hipótese, o montante acumulado das quotas de depreciação não poderá ultrapassar o custo de aquisição do bem (Lei nº 4.506, de 1964, art. 57, § 6º).
+> § 4º O valor não depreciado dos bens sujeitos à depreciação, que se tornarem imprestáveis ou caírem em desuso, importará redução do ativo imobilizado (Lei nº 4.506, de 1964, art. 57, § 11).
+> § 5º Somente será permitida depreciação de bens móveis e imóveis intrinsecamente relacionados com a produção ou a comercialização dos bens e dos serviços (Lei nº 9.249, de 1995, art. 13, caput, inciso III).
+> § 6º São vedadas as deduções de despesas de depreciação geradas por bem objeto de arrendamento mercantil pela arrendatária, na hipótese em que esta reconhecer contabilmente o encargo (Lei nº 9.249, de 1995, art. 13, caput, inciso VIII).
+> § 7º O disposto no § 6º também se aplica aos contratos não tipificados como arrendamento mercantil que contenham elementos contabilizados como arrendamento mercantil por força de normas contábeis e da legislação comercial, observado o disposto no § 6º do art. 366 (Lei nº 12.973, de 2014, art. 49, caput, inciso I).
+> Art. 318. Podem ser objeto de depreciação todos os bens sujeitos a desgaste por uso, causas naturais ou obsolescência normal, inclusive:
+> I - edifícios e construções, observado o seguinte (Lei nº 4.506, de 196, art. 57, § 9º):
+> a) a quota de depreciação é dedutível a partir da época da conclusão e do início da utilização; e
+> b) o valor das edificações deve estar destacado do valor do custo de aquisição do terreno, admitido o destaque com base em laudo pericial; e
+> II - projetos florestais destinados à exploração de frutos (Decreto-Lei nº 1.483, de 6 de outubro de 1976, art. 6º, parágrafo único).
+> Parágrafo único. Não será admitida quota de depreciação referente a (Lei nº 4.506, de 1964, art. 57, § 10 e § 13):
+> I - terrenos, exceto em relação aos melhoramentos ou às construções;
+> II - prédios ou construções não alugados nem utilizados pelo proprietário na produção dos seus rendimentos ou destinados à revenda;
+> III - bens que normalmente aumentam de valor com o tempo, como obras de arte ou antiguidades; e
+> IV - bens para os quais seja registrada quota de exaustão.
+> Art. 319. A quota de depreciação dedutível na apuração do imposto sobre a renda será determinada por meio da aplicação da taxa anual de depreciação sobre o custo de aquisição do ativo (Lei nº 4.506, de 1964, art. 57, § 1º).
+> § 1º A quota anual de depreciação será ajustada proporcionalmente na hipótese de período de apuração com prazo de duração inferior a doze meses e de bem acrescido ao ativo, ou dele baixado, no curso do período de apuração.
+> § 2º A depreciação poderá ser apropriada em quotas mensais, dispensado o ajuste da taxa para os bens postos em funcionamento ou baixados no curso do mês.
+> § 3º A quota de depreciação, registrável em cada período de apuração, dos bens aplicados exclusivamente na exploração de minas, jazidas e florestas, cujo período de exploração total seja inferior ao tempo de vida útil desses bens, poderá ser determinada, opcionalmente, em função do prazo da concessão ou do contrato de exploração ou, ainda, do volume da produção de cada período de apuração e a sua relação com a possança conhecida da mina ou com a dimensão da floresta explorada (Lei nº 4.506, de 1964, art. 57, § 14, e art. 59, § 2º).
+> Art. 320. A taxa anual de depreciação será fixada em função do prazo durante o qual se possa esperar utilização econômica do bem pelo contribuinte na produção de seus rendimentos (Lei nº 4.506, de 1964, art. 57, § 2º).
+> § 1º A Secretaria da Receita Federal do Brasil do Ministério da Fazenda publicará periodicamente o prazo de vida útil admissível, em condições normais ou médias, para cada espécie de bem, assegurado ao contribuinte o direito de computar a quota efetivamente adequada às condições de depreciação de seus bens, desde que faça a prova dessa adequação, quando adotar taxa diferente (Lei nº 4.506, de 1964, art. 57, § 3º).
+> § 2º Em caso de dúvida, o contribuinte ou a autoridade lançadora do imposto sobre a renda poderá solicitar perícia do Instituto Nacional de Tecnologia, ou de outra entidade oficial de pesquisa científica ou tecnológica, hipótese em que prevalecerão os prazos de vida útil recomendados por essas instituições, enquanto estes não forem alterados por decisão administrativa superior ou por sentença judicial, fundamentadas, igualmente, em laudo técnico idôneo (Lei nº 4.506, de 1964, art. 57, § 4º).
+> § 3º Quando o registro do imobilizado for feito por conjunto de instalação ou equipamentos, sem especificação suficiente para permitir aplicar as diferentes taxas de depreciação de acordo com a natureza do bem, e o contribuinte não tiver elementos para justificar as taxas médias adotadas para o conjunto, ficará obrigado a utilizar as taxas aplicáveis aos bens de maior vida útil que integrem o conjunto (Lei nº 4.506, de 1964, art. 57, § 12).
+>
+> Art. 322. A taxa anual de depreciação de bens adquiridos usados será fixada tendo em vista o maior dos seguintes prazos:
+> I - a metade da vida útil admissível para o bem adquirido novo; ou
+> II - o restante da vida útil, considerada esta em relação à primeira instalação para utilização do bem.
+> Art. 323. Em relação aos bens móveis, poderão ser adotados, em função do número de horas diárias de operação, os seguintes coeficientes de depreciação acelerada (Lei nº 3.470, de 1958, art. 69) :
+> I - um turno de oito horas - um inteiro;
+> II - dois turnos de oito horas - um inteiro e cinco décimos; e
+> III - três turnos de oito horas - dois inteiros.
+> Art. 324. Com a finalidade de incentivar a implantação, a renovação ou a modernização de instalações e equipamentos, poderão ser adotados coeficientes de depreciação acelerada, que vigorarão durante prazo certo para determinadas indústrias ou atividades (Lei nº 4.506, de 1964, art. 57, § 5º).
+> § 1º A quota de depreciação acelerada, correspondente ao benefício, constituirá exclusão do lucro líquido e deverá ser escriturada no Lalur (Decreto-Lei nº 1.598, de 1977, art. 8º, caput, inciso I, alínea “c”).
+> § 2º O total da depreciação acumulada, incluídas a normal e a acelerada, não poderá ultrapassar o custo de aquisição do bem (Lei nº 4.506, de 1964, art. 57, § 6º).
+> § 3º A partir do período de apuração em que for atingido o limite de que trata o § 2º, o valor da depreciação normal, registrado na escrituração comercial, deverá ser adicionado ao lucro líquido para efeito de determinar o lucro real (Decreto-Lei nº 1.598, de 1977, art. 6º, § 2º, alínea “a”).
+> § 4º As empresas que exerçam, simultaneamente, atividades comerciais e industriais poderão utilizar o benefício em relação aos bens destinados exclusivamente à atividade industrial.
+> § 5º Exceto se houver autorização expressa em lei, o benefício fiscal de que trata este artigo não poderá ser usufruído cumulativamente com outros idênticos, excetuada a depreciação acelerada em função dos turnos de trabalho.
+>
+> Art. 330. Poderá ser computada como custo ou encargo, em cada período de apuração, a importância correspondente à recuperação do capital aplicado na aquisição de direitos cuja existência ou cujo exercício tenha duração limitada, ou de bens cuja utilização pelo contribuinte tenha o prazo legal ou contratualmente limitado (Lei nº 4.506, de 1964, art. 58, caput).
+> § 1º O montante acumulado das quotas de amortização não poderá ultrapassar o custo de aquisição do bem ou do direito (Lei nº 4.506, de 1964, art. 58, § 2 º).
+> § 2º Somente serão admitidas as amortizações de custos ou despesas que observem as condições estabelecidas neste Regulamento (Lei nº 4.506, de 1964, art. 58, § 5º).
+> § 3º Se a existência ou o exercício do direito, ou a utilização do bem, terminar antes da amortização integral de seu custo, o saldo não amortizado constituirá encargo no período de apuração em que se extinguir o direito ou terminar a utilização do bem (Lei nº 4.506, de 1964, art. 58, § 4º).
+> § 4º Somente será permitida a amortização de bens e direitos intrinsecamente relacionados com a produção ou a comercialização dos bens e dos serviços (Lei nº 9.249, de 1995, art. 13, caput, inciso III).
+> § 5º São vedadas as deduções de despesas de amortização geradas por bem objeto de arrendamento mercantil pela arrendatária, na hipótese em que esta reconhecer contabilmente o encargo (Lei nº 9.249, de 1995, art. 13, caput, inciso VIII).
+> § 6º O disposto no § 5º também se aplica aos contratos não tipificados como arrendamento mercantil que contenham elementos contabilizados como arrendamento mercantil por força de normas contábeis e da legislação comercial (Lei nº 12.973, de 2014, art. 49, caput, inciso I).
+> Art. 331. Poderão ser amortizados os capitais aplicados na aquisição de direitos cuja existência ou exercício tenha duração limitada ou de bens cuja utilização pelo contribuinte tenha o prazo legal ou contratualmente limitado, tais como (Lei nº 4.506, de 1964, art. 58; e Decreto-Lei nº 1.483, de 1976, art. 5º):
+> I - patentes de invenção, fórmulas e processos de fabricação, direitos autorais, licenças, autorizações ou concessões;
+> II - custo de aquisição, prorrogação ou modificação de contratos e direitos de qualquer natureza, inclusive de exploração de fundos de comércio;
+> III - custos de construções ou benfeitorias em bens locados ou arrendados, ou em bens de terceiros, quando não houver direito ao recebimento de seu valor;
+> IV - o valor de direitos contratuais de exploração de florestas de que trata o art. 334; e
+> V - os demais direitos classificados no ativo não circulante intangível.
+> Parágrafo único. Não será admitida amortização de bens, custos ou despesas para os quais seja registrada quota de exaustão (Lei nº 4.506, de 1964, art. 58, § 6º).
+> Art. 332. A quota de amortização dedutível em cada período de apuração será determinada pela aplicação da taxa anual de amortização sobre o valor original do capital aplicado (Lei nº 4.506, de 1964, art. 58, § 1º).
+> § 1º Se a amortização tiver início ou terminar no curso do período de apuração, ou se este tiver duração inferior a doze meses, a taxa anual será ajustada proporcionalmente ao período de amortização.
+> § 2º A amortização poderá ser apropriada em quotas mensais, dispensado o ajuste da taxa para o capital aplicado ou baixado no curso do mês.
+>
+> Art. 336. Poderá ser computada como custo ou encargo, em cada período de apuração, a importância correspondente à diminuição do valor de recursos minerais, resultante da sua exploração (Lei nº 4.506, de 1964, art. 59, caput).
+> § 1º A quota de exaustão será determinada de acordo com os princípios de depreciação definidos na Subseção II, com base no custo de aquisição ou prospecção, dos recursos minerais explorados (Lei nº 4.506, de 1964, art. 59, § 1º).
+> § 2º O montante da quota de exaustão será determinado tendo em vista o volume da produção no período e a sua relação com a possança conhecida da mina ou em função do prazo de concessão (Lei nº 4.506, de 1964, art. 59, § 2º).
+> § 3º O disposto neste artigo não se aplica à exploração de jazidas minerais inesgotáveis ou de exaurimento indeterminável, como as de água mineral.
+> § 4º São vedadas as deduções de despesas de exaustão geradas por bem objeto de arrendamento mercantil pela arrendatária, na hipótese em que esta reconhecer contabilmente o encargo (Lei nº 9.249, de 1995, art. 13, caput, inciso VIII).
+> § 5º O disposto no § 4º também se aplica aos contratos não tipificados como arrendamento mercantil que contenham elementos contabilizados como arrendamento mercantil por força de normas contábeis e da legislação comercial (Lei nº 12.973, de 2014, art. 49, caput, inciso I).
+> Art. 337. Poderá ser computada como custo ou encargo, em cada período de apuração, a importância correspondente à diminuição do valor de recursos florestais, resultante de sua exploração (Lei nº 4.506, de 1964, art. 59; e Decreto-Lei nº 1.483, de 1976, art. 4º, caput).
+> § 1º A quota de exaustão dos recursos florestais destinados a corte terá como base de cálculo o valor das florestas (Decreto-Lei nº 1.483, de 1976, art. 4º, § 1º).
+> § 2º Para o cálculo do valor da quota de exaustão, serão observados os seguintes critérios (Decreto-Lei nº 1.483, de 1976, art. 4º, § 2º):
+> I - será apurado, inicialmente, o percentual que o volume dos recursos florestais utilizados ou a quantidade de árvores extraídas durante o período de apuração representa em relação ao volume ou à quantidade de árvores que, no início do período de apuração, compunham a floresta; e
+> II - será aplicado o percentual encontrado sobre o valor contábil da floresta, registrado no ativo, e o resultado será considerado como custo dos recursos florestais extraídos.
+> § 3º O disposto neste artigo aplica-se também às florestas objeto de direitos contratuais de exploração por prazo indeterminado e as quotas de exaustão deverão ser contabilizadas pelo adquirente desses direitos, que tomará como valor da floresta o do contrato (Decreto-Lei nº 1.483, de 1976, art. 4º, § 3º).
+> § 4º São vedadas as deduções de despesas de exaustão geradas por bem objeto de arrendamento mercantil pela arrendatária, na hipótese em que esta reconhecer contabilmente o encargo(Lei nº 9.249, de 1995, art. 13, caput, inciso VIII).
+> § 5º O disposto no § 4º também se aplica aos contratos não tipificados como arrendamento mercantil que contenham elementos contabilizados como arrendamento mercantil por força de normas contábeis e da legislação comercial (Lei nº 12.973, de 2014, art. 49, caput, inciso I).
+
+> [!tip]- Lupa: depreciação acelerada contábil × incentivada
+> **A ideia em uma frase:** a dos turnos é desgaste real e entra na contabilidade; a incentivada é presente do legislador e só existe no Lalur.
+> **Passo a passo:** (1) A máquina roda dois ou três turnos? Multiplique a taxa por 1,5 ou 2,0, direto na contabilidade. (2) Há lei de incentivo para o setor? A quota extra é **exclusão** no Lalur (parte B controla o saldo). (3) Quando normal + acelerada chegar ao custo, o Fisco já deduziu tudo; a depreciação que a contabilidade segue lançando é **adicionada**. (4) Na venda ou baixa do bem, o saldo da parte B também volta por adição (art. 260, p. u., XIII).
+> **O erro clássico:** deixar a depreciação acumulada passar do custo; depreciar terreno ou obra de arte; aplicar a regra de turnos a bem imóvel (só vale para bens **móveis**).
+
+> [!info]- Ponte
+> - [[P1 - Contabilidade Geral#Imobilizado, depreciação e intangível]]: a depreciação pelo lado contábil (CPC 27), que o RIR ajusta no Lalur.
+
+### IRPJ: provisões, perdas no recebimento de créditos, tributos e multas (RIR/2018, arts. 339 a 352)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Provisões (art. 339, p. 42–44):** regra da <mark>indedutibilidade</mark>: só se deduzem as provisões **expressamente autorizadas** no RIR, inclusive as perdas estimadas no valor de ativos (impairment). A **PDD é indedutível** (desde 1997, p. 43–44).
+  - **Dedutíveis:** provisões **técnicas** compulsórias de seguradoras, capitalização, previdência privada e planos de saúde (art. 340); provisão para perda de **estoque de livros** de editor, distribuidor ou livreiro, de **1/3** do estoque no fim do período (art. 341); e, pelo RIR, as provisões de **férias** e de **13º salário** dos empregados, com encargos (arts. 342 e 343).
+  - **Provisão para o próprio IR:** obrigatória, mas <mark>não dedutível</mark> (art. 344).
+  - **Lógica do ajuste:** a provisão indedutível lançada é **adicionada**; quando revertida, a receita da reversão é **excluída** (p. 43–44).
+- **Perdas no recebimento de créditos (art. 347 = Lei 9.430/1996, art. 9º, p. 44–46):** dedução pela perda **efetiva**, não por estimativa. Podem ser registrados como perda os créditos:
+  - com **insolvência** do devedor declarada em sentença;
+  - **sem garantia**: até **R$ 15 mil** por operação, vencidos há mais de **6 meses**, sem precisar de ação judicial; de R$ 15 mil a **R$ 100 mil**, vencidos há mais de **1 ano**, com cobrança administrativa mantida; acima de R$ 100 mil, vencidos há mais de 1 ano, **com** procedimento judicial iniciado e mantido;
+  - **com garantia**, vencidos há mais de **2 anos**: até **R$ 50 mil**, sem ação judicial; acima disso, com ação ou arresto das garantias;
+  - contra devedor **falido ou em recuperação judicial**, na parte que exceder o que ele se comprometeu a pagar.
+  - Para contratos inadimplidos **antes de 8/10/2014**, valem as faixas antigas (R$ 5 mil e R$ 30 mil; com garantia, sempre com ação) (§ 2º).
+  - **Vedado** deduzir perda com controladora, controlada, coligada ou interligada, nem com acionista controlador, sócio, titular, administrador ou parente até o 3º grau deles (§ 7º).
+- **Tributos (art. 352, p. 46):** dedutíveis pelo <mark>regime de competência</mark>, **exceto** os de exigibilidade suspensa pelos incisos II a V do art. 151 do CTN, haja ou não depósito (§ 1º).
+  - **O próprio IR** de que a PJ seja contribuinte ou substituta **não** se deduz (§ 2º); o IR que ela retém como fonte, ainda que assuma o ônus, segue a dedutibilidade do rendimento pago (§ 3º).
+  - <mark>A CSLL não é dedutível</mark> do lucro real (§ 6º) e volta por adição (art. 260, p. u., VIII).
+  - **Multas por infração fiscal** são indedutíveis, salvo as de natureza **compensatória** e as de infração que **não** gere falta ou insuficiência de tributo (§ 5º).
+
+> [!quote]- Texto literal: RIR/2018, arts. 339 a 344, 347 e 352 (Planalto, vigente)
+> Art. 339. Na determinação do lucro real, somente serão dedutíveis as provisões expressamente autorizadas neste Regulamento (Decreto-Lei nº 1.730, de 17 de dezembro de 1979, art. 3º; e Lei nº 9.249, de 1995, art. 13, caput, inciso I).
+> Parágrafo único. Para fins do disposto neste Regulamento, as referências a provisões alcançam as perdas estimadas no valor de ativos, inclusive aquelas decorrentes de redução ao valor recuperável (Lei nº 12.973, de 2014, art. 59).
+> Art. 340. São dedutíveis as provisões técnicas das companhias de seguro e de capitalização, das entidades de previdência privada e das operadoras de planos de assistência à saúde, cuja constituição é exigida pela legislação especial a elas aplicável (Lei nº 9.249, de 1995, art. 13, caput, inciso I; e Medida Provisória nº 2.158-35, de 2001, art. 83).
+> Art. 341. As pessoas jurídicas que exerçam as atividades de editor, distribuidor ou livreiro poderão constituir provisão para perda de estoques, calculada no último dia de cada período de apuração, correspondente a um terço do valor do estoque existente naquela data (Lei nº 10.753, de 30 de outubro de 2003, art. 8º).
+> § 1º Para fins do disposto neste artigo, considera-se:
+> I - editor - pessoa física ou jurídica que adquire o direito de reprodução de livros e lhes confere tratamento adequado à leitura;
+> II - distribuidor -a pessoa jurídica que opera no ramo de compra e venda de livros por atacado; e
+> III - livreiro - pessoa jurídica ou o representante comercial autônomo que se dedica à venda de livros.
+> § 2º A provisão a que se refere o caput será dedutível para fins de determinação do lucro real (Lei nº 10.753, de 2003, art. 9º).
+> Art. 342. O contribuinte poderá deduzir como custo ou despesa operacional, em cada período de apuração, importância destinada a constituir provisão para pagamento de remuneração correspondente a férias de seus empregados (Decreto-Lei nº 1.730, de 1979, art. 4º, caput; e Lei nº 9.249, de 1995, art. 13, caput, inciso I).
+> § 1º O limite do saldo da provisão será determinado com base na remuneração mensal do empregado e no número de dias de férias a que já tiver direito na época do encerramento do período de apuração (Decreto-Lei nº 1.730, de 1979, art. 4º, § 1º).
+> § 2º As importâncias pagas serão debitadas à provisão até o limite do valor provisionado (Decreto-Lei nº 1.730, de 1979, art. 4º, § 2º).
+> § 3º A provisão a que se refere este artigo contempla a inclusão dos gastos incorridos com a remuneração de férias proporcionais e dos encargos sociais, cujo ônus cabe pessoa jurídica.
+> Art. 343. O contribuinte poderá deduzir como custo ou despesa operacional, em cada período de apuração, importância destinada a constituir provisão para pagamento de remuneração correspondente ao décimo terceiro salário de seus empregados (Lei nº 9.249, de 1995, art. 13, caput, inciso I).
+> Parágrafo único. O valor provisionado corresponderá ao valor resultante da multiplicação de um doze avos da remuneração, acrescido dos encargos sociais, cujo ônus cabe à pessoa jurídica, pelo número de meses relativos ao período de apuração.
+> Art. 344. É obrigatória, em cada período de apuração, a constituição de provisão para imposto sobre a renda, relativa ao imposto devido sobre o lucro real e sobre os lucros cuja tributação tenha sido diferida, referentes ao mesmo período de apuração (Lei nº 6.404, de 1976, art. 189).
+> Parágrafo único. A provisão a que se refere este artigo não é dedutível para fins de apuração do lucro real (Lei nº 8.981, de 1995, art. 41, § 2º).
+>
+> Art. 347. As perdas no recebimento de créditos decorrentes das atividades da pessoa jurídica poderão ser deduzidas como despesas, para fins de determinação do lucro real, observado o disposto neste artigo (Lei nº 9.430, de 1996, art. 9º, caput).
+> § 1º Poderão ser registrados como perda os créditos (L ei nº 9.430, de 1996, art. 9º, § 1 º):
+> I - em relação aos quais tenha havido a declaração de insolvência do devedor, em sentença emanada do Poder Judiciário;
+> II - sem garantia, de valor:
+> a) até R$ 15.000,00 (quinze mil reais), por operação, vencidos há mais de seis meses, independentemente de iniciados os procedimentos judiciais para o seu recebimento;
+> b) acima de R$ 15.000,00 (quinze mil reais) até R$ 100.000,00 (cem mil reais), por operação, vencidos há mais de um ano, independentemente de iniciados os procedimentos judiciais para o seu recebimento, mantida a cobrança administrativa; e
+> c) superior a R$ 100.000,00 (cem mil reais), vencidos há mais de um ano, desde que iniciados e mantidos os procedimentos judiciais para o seu recebimento;
+> III - com garantia, vencidos há mais de dois anos, de valor:
+> a) até R$ 50.000,00 (cinquenta mil reais), independentemente de iniciados os procedimentos judiciais para o seu recebimento ou o arresto das garantias; e
+> b) superior a R$ 50.000,00 (cinquenta mil reais), desde que iniciados e mantidos os procedimentos judiciais para o seu recebimento ou o arresto das garantias; e
+> IV - contra devedor declarado falido ou pessoa jurídica em concordata ou recuperação judicial, relativamente à parcela que exceder o valor que esta tenha se comprometido a pagar, observado o disposto no § 6º.
+> § 2º Para os contratos inadimplidos anteriormente a 8 de outubro de 2014 poderão ser registrados como perda os créditos (Lei nº 9.430, de 1996, art. 9º, § 1º):
+> I - em relação aos quais tenha havido a declaração de insolvência do devedor, em sentença emanada do Poder Judiciário;
+> II - sem garantia, de valor:
+> a) até R$ 5.000,00 (cinco mil reais), por operação, vencidos há mais de seis meses, independentemente de iniciados os procedimentos judiciais para o seu recebimento;
+> b) acima de R$ 5.000,00 (cinco mil reais) até 30.000,00 (trinta mil reais), por operação, vencidos há mais de um ano, independentemente de iniciados os procedimentos judiciais para o seu recebimento, porém, mantida a cobrança administrativa; e
+> c) superior a R$ 30.000,00 (trinta mil reais), vencidos há mais de um ano, desde que iniciados e mantidos os procedimentos judiciais para o seu recebimento;
+> III - com garantia, vencidos há mais de dois anos, desde que iniciados e mantidos os procedimentos judiciais para o seu recebimento ou o arresto das garantias; e
+> IV - contra devedor declarado falido ou pessoa jurídica em concordata ou recuperação judicial, relativamente à parcela que exceder o valor que esta tenha se comprometido a pagar, observado o disposto no § 6º. (Lei nº 9.430, de 1996, art. 9º, § 1º, inciso IV)
+> § 3º Na hipótese de contrato de crédito em que o não pagamento de uma ou mais parcelas implicar o vencimento automático de todas as demais parcelas vincendas, os limites a que se referem as alíneas “a” e “b” do inciso II do § 1º e as alíneas “a” e “b” do inciso II do § 2º serão considerados em relação ao total dos créditos, por operação, com o mesmo devedor. (Lei nº 9.430, de 1996, art. 9º, § 2º)
+> § 4º Para os fins do disposto nesta Subseção, considera-se crédito garantido aquele proveniente de (Lei nº 9.430, de 1996, art. 9º, § 3º):
+> I - vendas com reserva de domínio;
+> II - alienação fiduciária em garantia; ou
+> III - operações com outras garantias reais.
+> § 5º Na hipótese de crédito com pessoa jurídica em processo falimentar, em concordata ou em recuperação judicial, a dedução da perda será admitida a partir da data da decretação da falência ou do deferimento do processamento da concordata ou da recuperação judicial, desde que a credora tenha adotado os procedimentos judiciais necessários para o recebimento do crédito (Lei nº 9.430, de 1996, art. 9º, § 4º).
+> § 6º A parcela do crédito cujo compromisso de pagar não houver sido honrado pela pessoa jurídica em concordata ou recuperação judicial poderá, também, ser deduzida como perda, observadas as condições previstas neste artigo (Lei nº 9.430, de 1996, art. 9º, § 5º).
+> § 7º Não será admitida a dedução de perda no recebimento de créditos com pessoa jurídica que seja controladora, controlada, coligada ou interligada, e com pessoa física que seja acionista controlador, sócio, titular ou administrador da pessoa jurídica credora, ou parente até o terceiro grau dessas pessoas físicas (Lei nº 9.430, de 1996, art. 9º, § 6º).
+>
+> Art. 352. Os impostos e as contribuições são dedutíveis, para fins de determinação do lucro real, segundo o regime de competência (Lei nº 8.981, de 1995, art. 41, caput).
+> § 1º O disposto neste artigo não se aplica aos impostos e às contribuições cuja exigibilidade esteja suspensa nos termos estabelecidos no inciso II ao inciso V do art. 151 da Lei nº 5.172, de 1966 - Código Tributário Nacional, independentemente de haver ou não depósito judicial (Lei nº 8.981, de 1995, art. 41, § 1º).
+> § 2º Na determinação do lucro real, a pessoa jurídica não poderá deduzir como custo ou despesa o imposto sobre a renda de que for sujeito passivo como contribuinte ou como responsável em substituição ao contribuinte (Lei nº 8.981, de 1995, art. 41, § 2º).
+> § 3º A dedutibilidade, como custo ou despesa, de rendimentos pagos ou creditados a terceiros abrange o imposto sobre os rendimentos que o contribuinte, como fonte pagadora, tiver o dever legal de reter e recolher, ainda que assuma o ônus do imposto (Lei nº 8.981, de 1995, art. 41, § 3º).
+> § 4º Os impostos pagos pela pessoa jurídica na aquisição de bens do ativo não circulante investimentos, imobilizado e intangível, poderão, a seu critério, ser registrados como custo de aquisição ou deduzidos como despesas operacionais, exceto aqueles pagos na importação de bens que serão acrescidos ao custo de aquisição (Lei nº 8.981, de 1995, art. 41, § 4º; e Lei nº 6.404, de 1976, art. 178, § 1º).
+> § 5º Não são dedutíveis como custo ou despesas operacionais as multas por infrações fiscais, exceto as de natureza compensatória e as impostas por infrações de que não resultem falta ou insuficiência de pagamento de tributo (Lei nº 8.981, de 1995, art. 41, § 5º).
+> § 6º O valor da CSLL não poderá ser deduzido para fins de determinação do lucro real (Lei nº 9.316, de 1996, art. 1º).
+> § 7º As contribuições sociais incidentes sobre o faturamento ou a receita bruta e sobre o valor das importações, pagas pela pessoa jurídica na aquisição de bens destinados ao ativo não circulante investimentos, imobilizado e intangível, serão acrescidas ao custo de aquisição (Lei nº 8.981, de 1995, art. 41, § 6º; e Lei nº 6.404, de 1976, art. 178, § 1º).
+
+> [!tip]- Lupa: o que o Fisco deixa deduzir entre provisões, perdas e tributos
+> **A ideia em uma frase:** o Fisco aceita o que é certo (perda efetiva, tributo devido por competência) e recusa o que é estimativa ou punição.
+> **Passo a passo:** (1) É provisão? Indedutível, salvo técnica, estoque de livros, férias e 13º. (2) É perda de crédito? Veja garantia, valor, tempo vencido e se há ação judicial; se o devedor é ligado, nada se deduz. (3) É tributo? Deduz por competência, salvo exigibilidade suspensa, o próprio IR e a **CSLL**. (4) É multa? Só a compensatória ou a meramente formal sem falta de tributo.
+> **O erro clássico:** deduzir a PDD; deduzir a CSLL (o STF considerou constitucional essa vedação, Q36 da FGV de 2023); deduzir tributo com depósito judicial ou liminar.
+
+> [!info]- Ponte
+> - [[#CSLL]]: a contribuição cuja dedução do IRPJ o art. 352, § 6º, proíbe.
+> - [[P2 - Direito Tributário#Suspensão do Crédito tributário]]: as hipóteses do art. 151, II a V, do CTN que tiram a dedutibilidade do tributo.
+
+### IRPJ: aluguéis, administradores, gratificações e participações (RIR/2018, arts. 361, 368 a 371, 526 e 527)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Aluguéis (art. 361, p. 46–47):** dedutíveis quando **necessários** para manter a posse, o uso ou a fruição do bem que produz o rendimento e quando não forem aplicação de capital nem distribuição disfarçada de lucros. **Não** se deduz o que exceder o valor de mercado nos aluguéis pagos a **sócios, dirigentes e parentes ou dependentes**, nem o que se paga para adquirir o direito de uso ou estender o contrato (aplicação de capital, amortizável). Só o aluguel de bem ligado à produção ou à comercialização.
+- **Remuneração de administradores (art. 368, p. 47):** dedutível a remuneração de sócios, diretores, administradores, titular de empresa individual e conselheiros fiscais e consultivos; **não** se deduzem as retiradas fora de custo ou despesa, ou que não sejam **remuneração mensal fixa** por serviço, nem percentagens e ordenados de diretores de S.A. **não residentes** no País.
+- **Remuneração indireta (art. 369, p. 47–48):** veículo e imóvel cedidos a administradores, diretores, gerentes, assessores ou terceiros, e despesas com alimentos e bens usados fora da empresa, clubes, empregados cedidos e manutenção desses bens, integram a remuneração do beneficiário. São dedutíveis se o beneficiário for **identificado e individualizado**; senão, são indedutíveis (p. 48).
+- **Gratificações e participações no lucro (p. 48–49):** <mark>dedutíveis para empregados</mark> (art. 371, na forma da Lei 10.101/2000; pagamento no máximo duas vezes por ano) e <mark>indedutíveis para dirigentes e administradores</mark> (art. 315).
+- **Participações estatutárias (arts. 526 e 527, p. 48):** **dedutíveis** as de **debêntures** e de **empregados**; **adicionadas** as de **administradores** e de **partes beneficiárias**, e as de técnicos estrangeiros residentes no exterior em serviço provisório.
+
+> [!quote]- Texto literal: RIR/2018, arts. 361, 368 a 371, 526 e 527 (Planalto, vigente)
+> Art. 361. A dedução de despesas com aluguéis será admitida (Lei nº 4.506, de 1964, art. 71, caput):
+> I - quando necessárias para que o contribuinte mantenha a posse, o uso ou a fruição do bem ou do direito que produz o rendimento; e
+> II - se o aluguel não constituir aplicação de capital na aquisição do bem ou do direito, nem distribuição disfarçada de lucros.
+> § 1º Não são dedutíveis (Lei nº 4.506, de 1964, art. 71, parágrafo único):
+> I - os aluguéis pagos a sócios ou dirigentes de empresas, e a seus parentes ou dependentes, em relação à parcela que exceder o preço ou o valor de mercado; e
+> II - as importâncias pagas a terceiros para adquirir os direitos de uso de bem ou direito e os pagamentos para extensão ou modificação de contrato, que constituirão aplicação de capital amortizável durante o prazo do contrato.
+> § 2º As despesas de aluguel de bens móveis ou imóveis somente serão dedutíveis quando relacionados intrinsecamente com a produção ou com a comercialização dos bens e dos serviços (Lei nº 9.249, de 1995, art. 13, caput, inciso I I).
+>
+> Art. 368. Serão dedutíveis, para fins de determinação do lucro real, as remunerações de sócios, diretores ou administradores, titulares de empresa individual e conselheiros fiscais e consultivos (Lei nº 4.506, de 1964, art. 47, caput e § 5º).
+> Parágrafo único. Não serão dedutíveis, para fins de determinação do lucro real (Decreto-Lei nº 5.844, de 1943, art. 43, § 1º, alíneas “b” e “d”):
+> I - as retiradas não debitadas em custos ou despesas operacionais, ou contas subsidiárias, e aquelas que, mesmo escrituradas nessas contas, não correspondam à remuneração mensal fixa por prestação de serviços; e
+> II - as percentagens e os ordenados pagos a membros das diretorias das sociedades por ações que não residam no País.
+> Art. 369. Integrarão a remuneração dos beneficiários (Lei nº 8.383, de 1991, art. 74, caput, incisos I e II):
+> I - a contraprestação de arrendamento mercantil ou o aluguel ou, quando for o caso, os encargos de depreciação:
+> a) de veículo utilizado no transporte de administradores, diretores, gerentes e seus assessores ou de terceiros em relação à pessoa jurídica; e
+> b) de imóvel cedido para uso de pessoa a que se refere a alínea “a”; e
+> II - as despesas com benefícios e vantagens concedidos pela empresa a administradores, diretores, gerentes e seus assessores, pagas diretamente ou por meio da contratação de terceiros, tais como:
+> a) a aquisição de alimentos ou outros bens para utilização pelo beneficiário fora do estabelecimento da empresa;
+> b) os pagamentos relativos a clubes e assemelhados;
+> c) o salário e os encargos sociais de empregados postos à disposição ou cedidos, pela empresa, a administradores, diretores, gerentes e seus assessores ou de terceiros; e
+> d) a conservação, o custeio e a manutenção dos bens a que se refere o inciso I do caput.
+> § 1º A empresa identificará os beneficiários das despesas e adicionará aos salários os valores a elas correspondentes, observado o disposto no art. 679 (Lei nº 8.383, de 1991, art. 74, § 1º).
+> § 2º A inobservância ao disposto neste artigo implicará a tributação dos valores, exclusivamente na fonte, observado o disposto no art. 731 (Lei nº 8.383, de 1991, art. 74, § 2º; e Lei nº 8.981, de 1995, art. 61, § 1º).
+> § 3º Os dispêndios de que trata este artigo terão o seguinte tratamento tributário na pessoa jurídica:
+> I - quando pagos a beneficiários identificados e individualizados, poderão ser dedutíveis na apuração do lucro real; e
+> II - quando pagos a beneficiários não identificados ou beneficiários identificados e não individualizados de que trata o art. 316, serão indedutíveis na apuração do lucro real, inclusive quanto ao imposto sobre a renda incidente na fonte de que trata o § 2º.
+> Art. 370. O valor da remuneração dos serviços prestados por empregados ou similares, efetuada por meio de acordo com pagamento baseado em ações, deverá ser adicionado ao lucro líquido, para fins de apuração do lucro real, no período de apuração em que o custo ou a despesa forem apropriados (Lei nº 12.973, de 2014, art. 33, caput).
+> § 1º A remuneração de que trata o caput será dedutível somente depois do pagamento, quando liquidados em caixa ou em outro ativo, ou depois da transferência da propriedade definitiva das ações ou das opções, quando liquidados com instrumentos patrimoniais (Lei nº 12.973, de 2014, art. 33, § 1º).
+> § 2º Para fins do disposto no § 1º, o valor a ser excluído será (Lei nº 12.973, de 2014, art. 33, § 2º):
+> I - o efetivamente pago, quando a liquidação baseada em ação for efetuada em caixa ou em outro ativo financeiro; ou
+> II - o reconhecido no patrimônio líquido nos termos da legislação comercial, quando a liquidação for efetuada em instrumentos patrimoniais.
+> Art. 371. Para fins de apuração do lucro real, a pessoa jurídica poderá deduzir como despesa operacional as participações atribuídas aos empregados nos lucros ou nos resultados, observado o disposto na Lei nº 10.101, de 19 de dezembro de 2000, no próprio exercício de sua constituição (Lei nº 10.101, de 2000, art. 3º, § 1º).
+> Parágrafo único. É vedado o pagamento de qualquer antecipação ou distribuição de valores a título de participação nos lucros ou nos resultados da empresa em mais de duas vezes no mesmo ano civil e em periodicidade inferior a um trimestre civil (Lei nº 10.101, de 2000, art. 3º, § 2º).
+>
+> Art. 526. Podem ser deduzidas do lucro líquido do período de apuração as participações nos lucros da pessoa jurídica (Decreto-Lei nº 1.598, de 1977, art. 58, caput):
+> I - asseguradas as debêntures de sua emissão; e
+> II - atribuídas aos seus empregados, sem discriminações, a todos que se encontrem na mesma situação, por dispositivo do estatuto ou do contrato social, ou por deliberação da assembleia de acionistas ou sócios quotistas, observado o disposto na Lei nº 10.101, de 2000, e no art. 371.
+> Art. 527. Serão adicionadas ao lucro líquido do período de apuração, para fins de determinação do lucro real, as participações nos lucros da pessoa jurídica atribuídas a partes beneficiárias de sua emissão e a seus administradores (Decreto-Lei nº 1.598, de 1977, art. 58, parágrafo único).
+> Parágrafo único. Não são dedutíveis as participações no lucro atribuídas a técnicos estrangeiros, domiciliados ou residentes no exterior, para execução de serviços especializados, em caráter provisório (Decreto-Lei nº 691, de 18 de julho de 1969, art. 2º, parágrafo único).
+
+> [!tip]- Lupa: o mnemônico DEAP
+> **A ideia em uma frase:** nas participações estatutárias, as duas primeiras letras deduzem e as duas últimas não.
+> **Passo a passo:** (1) **D**ebêntures → dedutível. (2) **E**mpregados → dedutível. (3) **A**dministradores → indedutível (volta por adição). (4) **P**artes beneficiárias → indedutível. (5) Gratificação ou PLR segue a mesma linha: empregado deduz, dirigente não.
+> **O erro clássico:** deduzir a participação dos administradores por estar "no estatuto"; deduzir remuneração indireta paga a beneficiário não identificado.
+
+### IRPJ: custo dos bens e serviços e avaliação de estoques (RIR/2018, arts. 301 a 310)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Por que importa (p. 49–50):** CMV = estoque inicial + compras − estoque final; quanto **menor** o estoque final, **maior** o custo e **menor** o lucro. As regras dos arts. 301 a 310 impedem reduzir o estoque final artificialmente.
+- **Custo de aquisição (art. 301, p. 50–51):** inclui **transporte e seguro** até o estabelecimento, **tributos** da aquisição ou importação e os gastos com **desembaraço aduaneiro**; <mark>não</mark> inclui os **impostos recuperáveis** como crédito na escrita fiscal.
+- **Custo de produção (art. 302, p. 51–52):** matéria-prima, pessoal da produção (inclusive supervisão, manutenção e guarda), locação, manutenção, reparo e depreciação dos bens da produção, amortização e exaustão ligadas a ela. Bens de consumo eventual de até **5% do custo dos produtos vendidos do período anterior** podem ir direto ao custo; a depreciação de bem arrendado não entra no custo da arrendatária, e, se entrar, volta por adição.
+- **Quebras e perdas (art. 303, p. 52):** as **razoáveis** de fabricação, transporte e manuseio entram sem prova; as de deterioração, obsolescência ou risco não segurado exigem **laudo** sanitário ou de segurança, certificado de autoridade (incêndio, inundação) ou laudo fiscal de destruição.
+- **Avaliação (arts. 304 a 307, p. 52–54):** levantamento ao fim de cada período; mercadorias, matérias-primas e almoxarifado pelo **custo de aquisição**; produtos em fabricação e acabados pelo **custo de produção**, apurado por contabilidade de custos **integrada e coordenada**. Critérios admitidos: <mark>custo médio, PEPS (os mais recentes ficam no estoque) e preço de venda menos a margem de lucro</mark>.
+- **Sem custo integrado (art. 308, p. 54–55):** materiais em processamento a **1,5 vez o maior custo** da matéria-prima ou a **80% do valor** dos acabados; acabados a <mark>70% do maior preço de venda</mark> no período, sem excluir o ICMS.
+- **Atividade rural (art. 309):** pode (não precisa) avaliar pelo **preço corrente de mercado** (inédita da p. 56).
+- **Vedações (art. 310, p. 55):** reduções globais, reservas ou provisões por desvalorização, depreciações estimadas, provisões para oscilação de preços, estoques básicos a preço constante e provisão de ajuste ao valor de mercado abaixo do custo.
+
+> [!quote]- Texto literal: RIR/2018, arts. 301 a 310 (Planalto, vigente)
+> Art. 301. O custo das mercadorias revendidas e das matérias-primas utilizadas será determinado com base em registro permanente de estoques ou no valor dos estoques existentes, de acordo com o livro de inventário, no fim do período de apuração (Decreto-Lei nº 1.598, de 1977, art. 14).
+> § 1º O custo de aquisição de mercadorias destinadas à revenda compreenderá os de transporte e seguro até o estabelecimento do contribuinte e os tributos devidos na aquisição ou na importação (Decreto-Lei nº 1.598, de 1977, art. 13).
+> § 2º Os gastos com desembaraço aduaneiro integram o custo de aquisição.
+> § 3º Os impostos recuperáveis por meio de créditos na escrita fiscal não integram o custo de aquisição.
+> Art. 302. O custo de produção dos bens ou dos serviços vendidos compreenderá, obrigatoriamente (Decreto-Lei nº 1.598, de 1977, art. 13, § 1º):
+> I - o custo de aquisição de matérias-primas e de outros bens ou serviços aplicados ou consumidos na produção, observado o disposto no art. 301;
+> II - o custo do pessoal aplicado na produção, inclusive de supervisão direta, na manutenção e na guarda das instalações de produção;
+> III - os custos de locação, manutenção e reparo e os encargos de depreciação dos bens aplicados na produção;
+> IV - os encargos de amortização diretamente relacionados com a produção; e
+> V - os encargos de exaustão dos recursos naturais utilizados na produção.
+> § 1º A aquisição de bens de consumo eventual, cujo valor não exceda a cinco por cento do custo total dos produtos vendidos no período de apuração anterior, poderá ser registrada diretamente como custo (Decreto-Lei nº 1.598, de 1977, art. 13, § 2º).
+> § 2º O disposto no inciso III ao inciso V do caput não alcança os encargos de depreciação, amortização e exaustão gerados por bem objeto de arrendamento mercantil na pessoa jurídica arrendatária (Decreto-Lei nº 1.598, de 1977, art. 13, § 3º).
+> § 3º Na hipótese prevista no § 2º, a pessoa jurídica deverá proceder ao ajuste no lucro líquido para fins de apuração do lucro real, no período de apuração em que o encargo de depreciação, amortização ou exaustão for apropriado como custo de produção (Decreto-Lei nº 1.598, de 1977, art. 13, § 4º).
+> § 4º O disposto nos § 2º e § 3º também se aplica aos contratos não tipificados como arrendamento mercantil que contenham elementos contabilizados como arrendamento mercantil por força de normas contábeis e da legislação comercial (Lei nº 12.973, de 2014, art. 49, caput, inciso II).
+> Art. 303. O custo será integrado pelo valor (Lei nº 4.506, de 1964, art. 46, caput, incisos V e VI):
+> I - das quebras e das perdas razoáveis, de acordo com a natureza do bem e da atividade, ocorridas na fabricação, no transporte e no manuseio; e
+> II - das quebras ou das perdas de estoque por deterioração, obsolescência ou ocorrência de riscos não cobertos por seguros, desde que comprovadas:
+> a) por laudo ou certificado de autoridade sanitária ou de segurança, que especifique e identifique as quantidades destruídas ou inutilizadas e as razões da providência;
+> b) por certificado de autoridade competente, nas hipóteses de incêndios, inundações ou outros eventos semelhantes; e
+> c) por meio de laudo de autoridade fiscal chamada a certificar a destruição de bens obsoletos, invendáveis ou danificados, quando não houver valor residual apurável.
+> Art. 304. Ao final de cada período de apuração do imposto sobre a renda, a pessoa jurídica deverá promover o levantamento e a avaliação dos seus estoques.
+> Art. 305. As mercadorias, as matérias-primas e os bens em almoxarifado serão avaliados pelo custo de aquisição (Lei nº 154, de 1947, art. 2º, § 3º e § 4º, e Lei nº 6.404, de 1976, art. 183, caput, inciso II).
+> Art. 306. Os produtos em fabricação e os produtos acabados serão avaliados pelo custo de produção (Lei nº 154, de 1947, art. 2º, § 4º; e Lei nº 6.404, de 1976, art. 183, caput, inciso II).
+> § 1º O contribuinte que mantiver sistema de contabilidade de custo integrado e coordenado com o restante da escrituração poderá utilizar os custos apurados para avaliação dos estoques de produtos em fabricação e acabados (Decreto-Lei nº 1.598, de 1977, art. 14, § 1º).
+> § 2º Considera-se sistema de contabilidade de custo integrado e coordenado com o restante da escrituração aquele:
+> I - apoiado em valores originados da escrituração (matéria-prima, mão de obra direta, custos gerais de fabricação);
+> II - que permita a determinação contábil, ao fim de cada mês, do valor dos estoques de matérias-primas e outros materiais, produtos em elaboração e produtos acabados;
+> III - apoiado em livros auxiliares, fichas, folhas contínuas ou mapas de apropriação ou rateio, tidos em boa guarda e de registros coincidentes com aqueles constantes da escrituração principal; e
+> IV - que permita avaliar os estoques existentes na data de encerramento do período de apropriação de resultados de acordo com os custos efetivamente incorridos.
+> Art. 307. O valor dos bens existentes no encerramento do período de apuração poderá ser o custo médio ou o custo dos bens adquiridos ou produzidos mais recentemente, admitida, ainda, a avaliação com base no preço de venda, subtraída a margem de lucro (Decreto-Lei nº 1.598, de 1977, art. 14, § 2º).
+> Art. 308. Se a escrituração do contribuinte não satisfizer às condições previstas nos § 1º e § 2º do art. 306, os estoques deverão ser avaliados (Decreto-Lei nº 1.598, de 1977, art. 14, § 3º):
+> I - os de materiais em processamento, por uma vez e meia o maior custo das matérias-primas adquiridas no período de apuração, ou em oitenta por cento do valor dos produtos acabados, determinado de acordo com o disposto no inciso II; e
+> II - os de produtos acabados, em setenta por cento do maior preço de venda no período de apuração.
+> § 1º Para aplicação do disposto no inciso II do caput, o valor dos produtos acabados deverá ser determinado com base no preço de venda, sem exclusão de qualquer parcela a título de ICMS.
+> § 2º O disposto neste artigo deverá ser reconhecido na escrituração comercial.
+> Art. 309. Os estoques de produtos agrícolas, animais e extrativos poderão ser avaliados aos preços correntes de mercado, conforme as práticas usuais em cada tipo de atividade (Decreto-Lei nº 1.598, de 1977, art. 14, § 4º).
+> Art. 310. Não serão permitidas (Lei nº 154, de 1947, art. 2º, § 5º; Decreto-Lei nº 1.598, de 1977, art. 14, § 5º; e Lei nº 9.249, de 1995, art. 13, caput, inciso I):
+> I - reduções globais de valores inventariados, nem formação de reservas ou provisões em decorrência de sua desvalorização;
+> II - deduções de valor por depreciações estimadas ou por meio de provisões para oscilação de preços;
+> III - manutenção de estoques básicos ou normais a preços constantes ou nominais; e
+> IV - despesa com provisão, por meio de ajuste ao valor de mercado, se este for menor, do custo de aquisição ou produção dos bens existentes na data do balanço.
+
+> [!tip]- Lupa: os três critérios e o critério substitutivo
+> **A ideia em uma frase:** a empresa com contabilidade de custos escolhe entre médio, PEPS e preço menos margem; a que não tem leva a nota mais alta possível, para não subavaliar o estoque.
+> **Passo a passo:** (1) A contabilidade de custos é integrada e coordenada com a escrituração? Use custo médio, PEPS ou preço de venda menos margem (no exemplo da p. 53–54, CMV de R$ 1.800, R$ 1.700 e R$ 2.250). (2) Não é? Produto acabado = 70% do maior preço de venda; em processo = 1,5 × maior custo da matéria-prima ou 80% do acabado. (3) Em qualquer caso, nada de provisão para desvalorizar o estoque.
+> **O erro clássico:** admitir UEPS (não está na lista); incluir ICMS recuperável no custo; achar que a empresa rural é obrigada a usar o preço de mercado.
+
+> [!info]- Ponte
+> - [[P1 - Contabilidade Geral#Estoques e custo das mercadorias vendidas]]: os critérios pelo lado contábil (CPC 16), que o RIR limita.
+
+### IRPJ: resultado financeiro, variações monetárias, debêntures, AVP e dividendos (RIR/2018, arts. 397 a 416)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Receitas financeiras (art. 397, p. 57):** juros, descontos, lucro em operações de reporte e rendimentos de aplicações integram o **lucro operacional**, rateados pelos períodos quando o título vence depois.
+- **Despesas financeiras (arts. 398 a 403, p. 57–59):** juros pagos ou incorridos são dedutíveis; juros antecipados, descontos de títulos, correção prefixada e deságio de debêntures são apropriados **pro rata tempore** (art. 399). **Indedutíveis:**
+  - juros pagos a controlada ou coligada sobre valor equivalente a **lucros não disponibilizados** por controlada no exterior (art. 400);
+  - despesas financeiras da **arrendatária** em arrendamento mercantil (art. 401), porque o que se deduz é a **contraprestação** inteira (art. 366);
+  - **lucros e dividendos** pagos a acionistas, ainda que contabilizados como despesa financeira (art. 403).
+  - Juros de empréstimo para **ativo de longa maturação** (estoque de longa maturação, propriedade para investimento, imobilizado e intangível) podem ser **capitalizados** no custo do ativo (art. 402).
+- **Variações monetárias (arts. 404 a 409, p. 60–62):** são receitas ou despesas financeiras. Por **índice ou coeficiente**, regime de **competência** (arts. 405 e 406). Por **taxa de câmbio**, <mark>regime de caixa, na liquidação</mark>, com opção pela competência (art. 407), feita em **janeiro** e só alterável no ano se houver elevada oscilação do câmbio definida pelo Executivo (§§ 4º e 5º, inédita da p. 63). A variação cambial sobre saldos de AVP não entra no lucro real (art. 408).
+- **Prêmio na emissão de debêntures (art. 410, p. 63–64):** fica fora do lucro real se o debenturista **não** for sócio ou titular da emitente (sócio com **10% ou mais** do capital, § 4º) **e** o prêmio for para **reserva de lucros específica**, usada só para absorver prejuízos (depois das demais reservas, menos a legal) ou aumentar o capital. Desvio de destinação leva à tributação.
+- **Ajuste a valor presente (arts. 412 e 413, p. 64–66):** o AVP de ativo entra no lucro real **no mesmo período** da receita ou do resultado da operação; o de passivo, quando o bem for revendido, usado como insumo, realizado por depreciação, amortização, exaustão, alienação ou baixa, ou quando a despesa ou o custo forem incorridos. Exige-se **subconta** vinculada ao ativo, e o AVP de passivo não entra se a despesa ou a realização forem indedutíveis.
+- **Dividendos recebidos (arts. 415 e 416, p. 66–67):** integram o lucro operacional, mas os de PJ **do País** podem ser **excluídos**; e os de participação avaliada pelo **custo**, adquirida **até seis meses** antes, reduzem o custo do investimento em vez de virar receita.
+
+> [!quote]- Texto literal: RIR/2018, arts. 397 a 410, 412, 413, 415 e 416 (Planalto, vigente)
+> Art. 397. Os juros, o desconto, o lucro na operação de reporte e os rendimentos ou os lucros de aplicações financeiras de renda fixa ou variável, que tenham sido ganhos pelo contribuinte, serão incluídos no lucro operacional e, quando derivados de operações ou títulos de renda fixa com vencimento posterior ao encerramento do período de apuração, poderão ser rateados pelos períodos a que competirem (Decreto-Lei nº 1.598, de 1977, art. 17, caput; Lei nº 8.981, de 1995, art. 76, § 2º; e Lei nº 9.249, de 1995, art. 11, § 3º).
+> Art. 398. Sem prejuízo do disposto no art. 13 da Lei nº 9.249, de 1995, os juros pagos ou incorridos pelo contribuinte são dedutíveis como custo ou despesa operacional, observado o disposto nesta Subseção (Decreto-Lei nº 1.598, de 1977, art. 17, § 1º).
+> Art. 399. Os juros pagos antecipadamente, os descontos de títulos de crédito, a correção monetária prefixada e o deságio concedido na colocação de debêntures ou títulos de crédito deverão ser apropriados, pro rata tempore, nos exercícios sociais a que competirem (Decreto-Lei nº 1.598, de 1977, art. 17, § 1º, alínea “a”).
+> Art. 400. Não serão dedutíveis, para fins de determinação do lucro real, os juros relativos a empréstimos, pagos ou creditados a empresa controlada ou coligada, independentemente do local de seu domicílio, incidentes sobre o valor equivalente aos lucros não disponibilizados por empresas controladas, domiciliadas no exterior (Lei nº 9.532, de 1997, art. 1º, § 3º).
+> Art. 401. São indedutíveis, para fins de determinação do lucro real, as despesas financeiras incorridas pela arrendatária em contratos de arrendamento mercantil, nos termos estabelecidos no art. 366 (Lei nº 12.973, de 2014, art. 48).
+> Art. 402. Os juros e outros encargos, associados a empréstimos contraídos, especificamente ou não, para financiar a aquisição, a construção ou a produção de bens classificados como estoques de longa maturação, propriedade para investimentos, ativo imobilizado ou ativo intangível, podem ser registrados como custo do ativo, desde que incorridos até o momento em que os referidos bens estejam prontos para uso ou venda (Decreto-Lei nº 1.598, de 1977, art. 17, § 1º, alínea “b”).
+> § 1º Considera-se como encargo associado a empréstimo aquele em que o tomador deve necessariamente incorrer para fins de obtenção dos recursos (Decreto-Lei nº 1.598, de 1977, art. 17, § 2º).
+> § 2º Alternativamente, nas hipóteses previstas no caput, os juros e outros encargos poderão ser excluídos na apuração do lucro real quando incorridos e deverão ser adicionados quando o ativo for realizado, inclusive por meio de depreciação, amortização, exaustão, alienação ou baixa (Decreto-Lei nº 1.598, de 1977, art. 17, § 3º).
+> Art. 403. Não são dedutíveis, para fins de determinação do lucro real, os lucros ou os dividendos pagos ou creditados a beneficiários de qualquer espécie de ação prevista no art. 15 da Lei nº 6.404, de 1976, ainda que classificados como despesa financeira na escrituração comercial (Lei nº 9.249, de 1995, art. 10, § 3º).
+> Art. 404. As variações monetárias de que trata esta Subseção serão consideradas, para fins da legislação do imposto sobre a renda, como receitas ou despesas financeiras, conforme o caso (Lei nº 9.718, de 1998, art. 9º).
+> Art. 405. Na determinação do lucro operacional, deverão ser incluídas, de acordo com o regime de competência, as contrapartidas das variações monetárias, em função de índices ou coeficientes aplicáveis, por disposição legal ou contratual, dos direitos de crédito do contribuinte, assim como os ganhos monetários realizados no pagamento de obrigações (Decreto-Lei nº 1.598, de 1977, art. 18, caput; e Lei nº 9.718, de 1998, art. 9º).
+> Art. 406. Na determinação do lucro operacional, poderão ser deduzidas as contrapartidas de variações monetárias de obrigações e perdas monetárias na realização de créditos (Decreto-Lei nº 1.598, de 1977, art. 18, parágrafo único; e Lei nº 9.718, de 1998, art. 9º).
+> Art. 407. As variações monetárias dos direitos de crédito e das obrigações do contribuinte, em função da taxa de câmbio, serão consideradas, para efeito de determinação da base de cálculo do imposto sobre a renda e da determinação do lucro da exploração, quando da liquidação da correspondente operação (Medida Provisória nº 2.158-35, de 2001, art. 30, caput).
+> § 1º À opção da pessoa jurídica, as variações monetárias poderão ser consideradas na determinação da base de cálculo de acordo com o regime de competência (Medida Provisória nº 2.158-35, de 2001, art. 30, § 1º).
+> § 2º A opção pelo regime de competência de que trata o § 1º será aplicada a todo o ano-calendário (Medida Provisória nº 2.158-35, de 2001, art. 30, § 2º).
+> § 3º Na hipótese de alteração do critério de reconhecimento das variações monetárias, em anos-calendário subsequentes, para fins de determinação da base de cálculo do imposto sobre a renda, devem ser observadas as normas da Secretaria da Receita Federal do Brasil do Ministério da Fazenda (Medida Provisória nº 2.158-35, de 2001, art. 30, § 3º).
+> § 4º A partir do ano-calendário de 2011 (Medida Provisória nº 2.158-35, de 2001, art. 30, § 4º):
+> I - o direito de efetuar a opção pelo regime de competência de que trata o § 1º somente poderá ser exercido no mês de janeiro; e
+> II - o direito de alterar o regime adotado na forma prevista no inciso I, no decorrer do ano-calendário, é restrito às hipóteses em que ocorra elevada oscilação da taxa de câmbio.
+> § 5º Considera-se elevada oscilação da taxa de câmbio, para a aplicação do disposto no inciso II do § 4º, aquela superior a percentual determinado pelo Poder Executivo federal (Medida Provisória nº 2.158-35, de 2001, art. 30, § 5º).
+> § 6º A opção ou a sua alteração, efetuada na forma estabelecida no § 4º, deverá ser comunicada à Secretaria da Receita Federal do Brasil do Ministério da Fazenda (Medida Provisória nº 2.158-35, de 2001, art. 30, § 6º):
+> I - no mês de janeiro de cada ano-calendário, na hipótese prevista no inciso I do § 4º; ou
+> II - no mês posterior ao de sua ocorrência, na hipótese prevista no inciso II do § 4º.
+> Art. 408. As variações monetárias em razão da taxa de câmbio referentes aos saldos de valores a apropriar decorrentes de ajuste a valor presente de que tratam os art. 412 e art. 413 não serão computadas para fins de determinação do lucro real (Lei nº 12.973, de 2014, art. 12).
+> Art. 409. Compreendem-se nas disposições do art. 407 as variações monetárias apuradas mediante:
+> I - compra ou venda de moeda ou valores expressos em moeda estrangeira, desde que efetuada de acordo com a legislação sobre câmbio;
+> II - conversão do crédito ou da obrigação para moeda nacional, ou novação dessa obrigação, ou sua extinção, total ou parcial, em decorrência de capitalização, dação em pagamento, compensação, ou qualquer outro modo, desde que observadas as condições estabelecidas pelo Banco Central do Brasil; e
+> III - atualização dos créditos ou das obrigações em moeda estrangeira, registrada em qualquer data e determinada no encerramento do período de apuração em função da taxa vigente.
+> Art. 410. O prêmio na emissão de debêntures não será computado na determinação do lucro real, desde que (Lei nº 12.973, de 2014, art. 31, caput) :
+> I - a titularidade da debênture não seja de sócio ou titular da pessoa jurídica emitente; e
+> II - seja registrado em reserva de lucros específica, que somente poderá ser utilizada para:
+> a) absorção de prejuízos, desde que anteriormente já tenham sido totalmente absorvidas as demais reservas de lucros, à exceção da reserva legal; ou
+> b) aumento do capital social.
+> § 1º Na hipótese prevista na alínea “a” do inciso II do caput, a pessoa jurídica deverá recompor a reserva à medida que forem apurados lucros nos períodos subsequentes (Lei nº 12.973, de 2014, art. 31, § 1º).
+> § 2º O prêmio na emissão de debêntures de que trata o caput será tributado caso não seja observado o disposto no § 1º, ou seja, dada destinação diversa daquela prevista no caput, inclusive nas hipóteses de (Lei nº 12.973, de 2014, art. 31, § 2º) :
+> I - capitalização do valor e posterior restituição de capital aos sócios ou ao titular, por meio de redução do capital social, hipótese em que a base para a incidência será o valor restituído, limitado ao valor total das exclusões decorrentes do prêmio na emissão de debêntures;
+> II - restituição de capital aos sócios ou ao titular, por meio de redução do capital social, nos cinco anos anteriores à data da emissão das debêntures, com posterior capitalização do valor do prêmio na emissão de debêntures, hipótese em que a base para a incidência será o valor restituído, limitada ao valor total das exclusões decorrentes de prêmio na emissão de debêntures; ou
+> III - integração à base de cálculo dos dividendos obrigatórios.
+> § 3º Se, no período de apuração, a pessoa jurídica apurar prejuízo contábil ou lucro líquido contábil inferior à parcela decorrente de prêmio na emissão de debêntures e, nesse caso, não puder ser constituída como parcela de lucros nos termos estabelecidos no caput, esta deverá ocorrer à medida que forem apurados lucros nos períodos subsequentes (Lei nº 12.973, de 2014, art. 31, § 3º).
+> § 4º Para fins do disposto no inciso I do caput, serão considerados os sócios com participação igual ou superior a dez por cento do capital social da pessoa jurídica emitente (Lei nº 12.973, de 2014, art. 31, § 5º).
+>
+> Art. 412. Os valores decorrentes do ajuste a valor presente de que trata o inciso VIII do caput do art. 183 da Lei nº 6.404, de 1976, relativos a cada operação, somente serão considerados para fins de determinação do lucro real no mesmo período de apuração em que a receita ou o resultado da operação deva ser oferecido à tributação (Lei nº 12.973, de 2014, art. 4º).
+> Art. 413. Os valores decorrentes do ajuste a valor presente de que trata o inciso III do caput do art. 184 da Lei nº 6.404, de 1976, relativos a cada operação, somente serão considerados para fins de determinação do lucro real no período de apuração em que (Lei nº 12.973, de 2014, art. 5º, caput):
+> I - o bem for revendido, na hipótese de aquisição a prazo de bem para revenda;
+> II - o bem for utilizado como insumo na produção de bens ou serviços, na hipótese de aquisição a prazo de bem a ser utilizado como insumo na produção de bens ou serviços;
+> III - o ativo for realizado, inclusive por meio de depreciação, amortização, exaustão, alienação ou baixa, na hipótese de aquisição a prazo de ativo não classificável nos incisos I e II do caput;
+> IV - a despesa for incorrida, na hipótese de aquisição a prazo de bem ou serviço contabilizado diretamente como despesa; e
+> V - o custo for incorrido, na hipótese de aquisição a prazo de bem ou serviço contabilizado diretamente como custo de produção de bens ou serviços.
+> § 1º Nas hipóteses previstas nos incisos I, II e III do caput, os valores decorrentes do ajuste a valor presente deverão ser evidenciados contabilmente em subconta vinculada ao ativo (Lei nº 12.973, de 2014, art. 5º, § 1º).
+> § 2º Os valores decorrentes de ajuste a valor presente de que trata o caput não poderão ser considerados para fins de determinação do lucro real (Lei nº 12.973, de 2014, art. 5º, § 2º) :
+> I - na hipótese prevista no inciso III do caput, caso o valor realizado, inclusive por meio de depreciação, amortização, exaustão, alienação ou baixa, não seja dedutível;
+> II - na hipótese prevista no inciso IV do caput, caso a despesa não seja dedutível; e
+> III - nas hipóteses previstas nos incisos I, II e III do caput, caso os valores decorrentes do ajuste a valor presente não tenham sido evidenciados conforme disposto no § 1º.
+>
+> Art. 415. Ressalvado o disposto no art. 416 e no § 1º do art. 425, os lucros e os dividendos recebidos de outra pessoa jurídica integrarão o lucro operacional (Decreto-Lei nº 1.598, de 1977, art. 11, caput).
+> § 1º Os lucros e os dividendos recebidos de pessoas jurídicas domiciliadas no País poderão ser excluídos do lucro líquido, para fins de determinação do o lucro real (Lei nº 9.249, de 1995, art. 10).
+> § 2º O disposto no § 1º não se aplica aos lucros ou aos dividendos auferidos após a alienação ou a liquidação de investimento avaliado pelo valor de patrimônio líquido, quando não tenham sido computados na determinação do ganho ou da perda de capital.
+> Art. 416. Os lucros ou os dividendos recebidos pela pessoa jurídica, em decorrência de participação societária avaliada pelo custo de aquisição, adquirida até seis meses antes da data da sua percepção, serão registrados pelo contribuinte como diminuição do valor do custo e não influenciarão as contas de resultado (Decreto-Lei nº 2.072, de 20 de dezembro de 1983, art. 2º).
+
+> [!tip]- Lupa: competência ou caixa nas variações monetárias
+> **A ideia em uma frase:** índice segue a competência, câmbio segue o caixa, a não ser que a empresa escolha a competência em janeiro.
+> **Passo a passo:** (1) A correção vem de índice contratual ou legal? Competência (reconhece mês a mês). (2) Vem do câmbio? Reconhece na liquidação, salvo opção pela competência. (3) A opção é anual, feita em janeiro; só muda no meio do ano se o Executivo declarar elevada oscilação. (4) Se a variação cambial recai sobre saldo de AVP, fica fora do lucro real.
+> **O erro clássico:** dizer que a variação cambial segue sempre a competência; deixar trocar de regime a qualquer mês.
+
+> [!info]- Ponte
+> - [[P2 - Contabilidade Avançada e de Custos#- Ajuste a Valor Presente (CPC 12); e]]: como a contabilidade separa o componente financeiro que os arts. 412 e 413 neutralizam.
+
+### IRPJ: demais despesas dedutíveis, JCP e incentivos (RIR/2018, arts. 353 a 387, 566 e 567; Lei 9.249/1995, art. 9º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Encargos com pessoal (p. 67–68):** FGTS, inclusive de diretores não empregados (art. 353); reparos e conservação (capitalizados se aumentarem a vida útil em mais de um ano, art. 354); saúde e assistência **a todos** os empregados e dirigentes, indistintamente (art. 372); previdência complementar e FAPI até <mark>20% dos salários e remunerações</mark> dos participantes, com o excesso adicionado (art. 373); PAIT e FAPI só se alcançarem pelo menos <mark>50% dos empregados</mark> (arts. 374 e 375); formação profissional (art. 382), alimentação a todos os empregados (art. 383) e vale-transporte (art. 384).
+- **Desfalque, apropriação indébita e furto (art. 376):** dedutíveis com inquérito trabalhista ou queixa na polícia.
+- **Juros sobre o capital próprio (art. 355 e Lei 9.249/1995, art. 9º, p. 68–69):** dedutíveis os juros pagos ou creditados **individualizadamente** a titular, sócios ou acionistas, calculados sobre contas do PL e limitados à variação, pro rata die, da **TJLP**. O pagamento exige lucros do período (antes dos juros) **ou** lucros acumulados e reservas de lucros de pelo menos <mark>o dobro</mark> dos juros. Os juros podem ser imputados ao dividendo mínimo obrigatório.
+  - **IRRF sobre o JCP:** **antecipação** para PJ do lucro real, presumido ou arbitrado; **definitivo** para PF e PJ isenta; JCP recebido por fundo de investimento é isento (RIR, art. 726).
+  - **Juros de cooperativas** aos associados, até 12% ao ano sobre o capital integralizado (art. 357).
+- **Royalties (art. 362, p. 70):** dedutíveis quando necessários para manter a posse, o uso ou a fruição do bem ou direito que produz o rendimento.
+- **Propaganda (art. 380, p. 70–71):** ligada à atividade e por competência, paga a empresa inscrita no CNPJ com escrita regular e escriturada em conta própria; **amostras grátis** até <mark>5% da receita</mark> de venda dos produtos, com nota fiscal e contabilizadas pelo custo. Gastos de promoção no **exterior** de fabricantes e exportadores vão ao custo (art. 381).
+- **Lei do Bem (art. 359 e arts. 566 e 567, p. 71–73):** P&D é despesa operacional e, além disso, gera **exclusão adicional** de até **60%** dos dispêndios, até **80%** conforme o número de pesquisadores contratados, e mais **20%** por patente concedida ou cultivar registrado, limitada ao lucro real antes da exclusão. Projeto executado por **ICT**: exclusão de **50% a 250%** do dispêndio, no período em que o dinheiro é gasto.
+- **Cultura (p. 73):** doações e patrocínios a projetos do Pronac (Lei Rouanet) dedutíveis como despesa (art. 385); investimentos audiovisuais abatidos no Lalur (art. 386).
+- **Prospecção e cubagem de jazidas** por concessionário de pesquisa ou lavra, com engenheiro de minas (art. 358).
+
+> [!warning]- JCP e royalties: o RIR está atrás da lei
+> - **IRRF do JCP:** o **RIR/2018, art. 726**, ainda diz **15%**. A **Lei 9.249/1995, art. 9º, § 2º**, na redação da **LC 224/2025** (Planalto, vigente), passou para <mark>17,5%</mark>. O PDF (p. 69) já traz os 17,5%.
+> - **Contas do PL para o JCP:** o RIR (art. 355, § 4º) traz a lista de 2014; a **Lei 14.789/2023** mudou o § 8º do art. 9º da Lei 9.249 (capital **integralizado**, só certas reservas de capital, reservas de lucros **sem** a de incentivo fiscal, e **lucros ou** prejuízos acumulados) e criou o § 8º-A. Fique com a lei.
+> - **Royalties e assistência técnica:** segundo o PDF (p. 70), a Lei 14.596/2023 (preços de transferência) revogou a base legal dos limites dos arts. 363 a 365 do RIR. Só pelo PDF; não conferido no Planalto.
+
+> [!quote]- Texto literal: RIR/2018, arts. 353 a 355, 357, 362, 372 a 376, 380 e 382 a 387 (Planalto, vigente)
+> Art. 353. Os depósitos em conta vinculada efetuados nos termos estabelecidos na Lei nº 8.036, de 1990, serão considerados como despesa operacional, observado o disposto no inciso III do caput do art. 441 (Lei nº 8.036, de 1990, art. 29).
+> Parágrafo único. A dedutibilidade prevista neste artigo abrange os depósitos efetuados pela pessoa jurídica, para garantia do tempo de serviço de seus diretores não empregados, na forma estabelecida na Lei nº 6.919, de 2 de junho de 1981.
+> Art. 354. Serão admitidas como custo ou despesa operacional as despesas com reparos e conservação de bens e instalações destinadas a mantê-los em condições eficientes de operação (Lei nº 4.506, de 1964, art. 48, caput).
+> § 1º Se dos reparos, da conservação ou da substituição de partes e peças resultar aumento da vida útil do bem, as despesas correspondentes, quando aquele aumento for superior a um ano, deverão ser capitalizadas, a fim de servirem de base a depreciações futuras (Lei nº 4.506, de 1964, art. 48, parágrafo único; e Lei nº 6.404, de 1976, art. 183, § 3º, inciso II).
+> § 2º O valor não depreciado de partes e peças substituídas poderá ser deduzido como custo ou despesa operacional, desde que devidamente comprovado, ou, alternativamente, a pessoa jurídica poderá:
+> I - aplicar o percentual de depreciação correspondente à parte não depreciada do bem sobre os custos de substituição das partes ou das peças;
+> II - apurar a diferença entre o total dos custos de substituição e o valor determinado no inciso I;
+> III - escriturar o valor apurado no inciso I a débito das contas de resultado; e
+> IV - escriturar o valor apurado no inciso II a débito da conta do ativo imobilizado que registra o bem, o qual terá seu novo valor contábil depreciado no novo prazo de vida útil previsto.
+> § 3º Somente serão permitidas despesas com reparos e conservação de bens móveis e imóveis se intrinsecamente relacionados com a produção ou com a comercialização dos bens e dos serviços (Lei nº 9.249, de 1995, art. 13, caput, inciso III).
+> Art. 355. A pessoa jurídica poderá deduzir, para fins de apuração do lucro real, os juros pagos ou creditados de forma individualizada a titular, sócios ou acionistas, a título de remuneração do capital próprio, calculados sobre as contas do patrimônio líquido e limitados à variação, pro rata die, da Taxa de Juros de Longo Prazo - TJLP (Lei nº 9.249, de 1995, art. 9º, caput).
+> § 1º O efetivo pagamento ou crédito dos juros fica condicionado à existência de lucros, computados antes da dedução dos juros, ou de lucros acumulados e reservas de lucros, em montante igual ou superior ao valor de duas vezes os juros a serem pagos ou creditados (Lei nº 9.249, de 1995, art. 9º, § 1º).
+> § 2º Os juros ficarão sujeitos à incidência do imposto sobre a renda na forma prevista no art. 726 (Lei nº 9.249, de 1995, art. 9º, § 2º).
+> § 3º O valor dos juros pagos ou creditados pela pessoa jurídica, a título de remuneração do capital próprio, poderá ser imputado ao valor dos dividendos de que trata o art. 202 da Lei nº 6.404, de 1976, sem prejuízo do disposto no § 2º (Lei nº 9.249, de 1995, art. 9º, § 7º).
+> § 4º Para fins de cálculo da remuneração prevista neste artigo, serão consideradas exclusivamente as seguintes contas do patrimônio líquido (Lei nº 9.249, de 1995, art. 9º, § 8º):
+> I - capital social;
+> II - reservas de capital;
+> III - reservas de lucros;
+> IV - ações em tesouraria; e
+> V - prejuízos acumulados.
+> § 5º Para fins de cálculo da remuneração prevista neste artigo (Lei nº 9.249, de 1995, art. 9º, § 12; e Lei nº 12.973, de 2014, art. 34) :
+> I - a conta capital social, prevista no inciso I do § 4º, inclui todas as espécies de ações previstas no art. 15 da Lei nº 6.404, de 1976, ainda que classificadas em contas de passivo na escrituração comercial; e
+> II - os instrumentos patrimoniais referentes às aquisições de serviços nos termos estabelecidos no art. 370 somente serão considerados depois da transferência definitiva da sua propriedade.
+> § 6º Caso a pessoa jurídica opte por adicionar, para fins de determinação do lucro real, o valor do excesso apurado na forma estabelecida no art. 242 em cada período de apuração somente por ocasião da realização por alienação ou baixa a qualquer título do bem, do direito ou do serviço adquirido, o valor total do excesso apurado no período de aquisição deverá ser excluído do patrimônio líquido, para fins de determinação da base de cálculo dos juros sobre o capital próprio (Lei nº 10.637, de 2002, art. 45, caput e § 2º).
+> § 7º O valor correspondente aos juros sobre o capital próprio reembolsado ao emprestador, nas condições de que trata o art. 7º da Lei nº 13.043, de 2014, poderá ser dedutível para fins de apuração do imposto (Lei nº 13.043, de 2014, art. 7º, § 6º).
+>
+> Art. 357. São dedutíveis os juros pagos pelas cooperativas a seus associados, de até doze por cento ao ano sobre o capital integralizado (Lei nº 4.506, de 1964, art. 49, parágrafo único; e Lei nº 5.764, de 1971, art. 24, § 3º).
+>
+> Art. 362. A dedução de despesas com royalties será admitida quando necessárias para que o contribuinte mantenha a posse, o uso ou a fruição do bem ou do direito que produz o rendimento (Lei nº 4.506, de 1964, art. 71, caput, alínea “a”).
+>
+> Art. 372. Consideram-se despesas operacionais os gastos realizados pelas empresas com seguros e planos de saúde, destinados indistintamente a todos os seus empregados e dirigentes (Lei nº 9.249, de 1995, art. 13, caput, inciso V).
+> § 1º O disposto neste artigo se aplica aos serviços de assistência médica, odontológica, farmacêutica e social que sejam prestados diretamente pela empresa, por entidades afiliadas para esse fim constituídas com personalidade jurídica própria e sem fins lucrativos, ou, ainda, por terceiros especializados, como na hipótese da assistência médico-hospitalar.
+> § 2º Os recursos despendidos pelas empresas na manutenção dos programas assistenciais somente serão considerados como despesas operacionais quando devidamente comprovados, por meio da manutenção de sistema de registros contábeis específicos capazes de demonstrar os custos pertinentes a cada modalidade de assistência e quando as entidades prestadoras também mantenham sistema contábil que especifique as parcelas de receita e de custos dos serviços prestados.
+> Art. 373. São dedutíveis as contribuições não compulsórias destinadas a custear planos de benefícios complementares assemelhados aos da previdência social, instituídos em favor dos empregados e dos dirigentes da pessoa jurídica (Lei nº 9.249, de 1995, art. 13, caput, inciso V).
+> § 1º Para fins de determinação do lucro real, a dedução de que trata este artigo, somada às de que trata o art. 375, cujo ônus seja da pessoa jurídica, não poderá exceder, em cada período de apuração, a vinte por cento do total dos salários dos empregados e da remuneração dos dirigentes da empresa, vinculados ao referido plano (Lei nº 9.532, de 1997, art. 11, § 2º).
+> § 2º O somatório das contribuições que exceder o valor a que se refere o § 1º deverá ser adicionado ao lucro líquido para fins de determinação do lucro real (Lei nº 9.532, de 1997, art. 11, § 3º).
+> § 3º A dedução das contribuições da pessoa jurídica para os seguros de vida com cláusulas de cobertura por sobrevivência fica condicionada, cumulativamente (Lei nº 11.053, de 2004, art. 4º) :
+> I - ao limite estabelecido no § 1º; e
+> II - a que o seguro seja oferecido indistintamente aos empregados e aos dirigentes.
+> Art. 374. Poderão ser deduzidas como despesa operacional as contribuições pagas pela pessoa jurídica aos Planos de Poupança e Investimento - PAIT por ela instituído, na forma estabelecida no Decreto-Lei nº 2.292, de 1986, desde que obedeçam a critérios gerais e beneficiem, no mínimo, cinquenta por cento de seus empregados (Decreto-Lei nº 2.292, de 1986, art. 5º, § 2º).
+> Art. 375. A pessoa jurídica poderá deduzir como despesa operacional o valor das quotas adquiridas, em favor de seus empregados ou administradores, do FAPI, instituído pela Lei nº 9.477, de 1997, desde que o plano atinja, no mínimo, cinquenta por cento dos seus empregados, observado o disposto nos § 1º e § 2º do art. 373 (Lei nº 9.477, de 1997, art. 7º; e Lei nº 9.532, de 1997, art. 11, § 2º ao § 4º).
+> Art. 376. Somente serão dedutíveis como despesas os prejuízos por desfalque, apropriação indébita e furto, por empregados ou terceiros, quando houver inquérito instaurado nos termos da legislação trabalhista ou quando apresentada queixa perante a autoridade policial (Lei nº 4.506, de 1964, art. 47, § 3º).
+>
+> Art. 380. São admitidos como despesas de propaganda, desde que diretamente relacionados com a atividade explorada pela empresa e respeitado o regime de competência, observado, ainda, o disposto no inciso VII do parágrafo único do art. 260 (Lei nº 4.506, de 1964, art. 54, caput; e Lei nº 7.450, de 1985, art. 54):
+> I - os rendimentos específicos de trabalho assalariado, autônomo ou profissional, pagos ou creditados a terceiros, e a aquisição de direitos autorais de obra artística;
+> II - as importâncias pagas ou creditadas a empresas jornalísticas, correspondentes a anúncios ou publicações;
+> III - as importâncias pagas ou creditadas a empresas de radiodifusão ou televisão, correspondentes a anúncios, horas locadas ou programas;
+> IV - as despesas pagas ou creditadas a quaisquer empresas, inclusive de propaganda; e
+> V - o valor das amostras, tributáveis ou não pelo IPI, distribuídas gratuitamente por laboratórios químicos ou farmacêuticos e por outras empresas que utilizem esse sistema de promoção de venda de seus produtos, sendo indispensável:
+> a) que a distribuição das amostras seja contabilizada nos livros de escrituração da empresa pelo preço de custo real;
+> b) que a saída das amostras esteja documentada com a emissão das notas fiscais correspondentes; e
+> c) que o valor das amostras distribuídas em cada ano-calendário não ultrapasse os limites estabelecidos pela Secretaria da Receita Federal do Brasil do Ministério da Fazenda, tendo em vista a natureza do negócio, até o máximo de cinco por cento da receita obtida na venda dos produtos.
+> § 1º Poderá ser admitido, a critério da Secretaria da Receita Federal do Brasil do Ministério da Fazenda, que as despesas de que trata o inciso V do caput ultrapassem, excepcionalmente, os limites previstos em sua alínea “c”, nas hipóteses de planos especiais de divulgação destinados a produzir efeito além de um ano-calendário, situação em que a importância excedente daqueles limites deverá ser amortizada no prazo mínimo de três anos, contado do ano-calendário seguinte ao da realização das despesas (Lei nº 4.506, de 1964, art. 54, parágrafo único).
+> § 2º As despesas de propaganda pagas ou creditadas a empresas somente serão admitidas como despesa operacional quando a empresa beneficiada for registrada no CNPJ e mantiver escrituração regular (Lei nº 4.506, de 1964, art. 54, caput, inciso IV).
+> § 3º As despesas de que trata este artigo deverão ser escrituradas destacadamente em conta própria.
+>
+> Art. 382. Poderão ser deduzidos como despesa operacional os gastos realizados com a formação profissional de empregados.
+> Art. 383. Será admitida a dedução de despesa de alimentação fornecida pela pessoa jurídica, indistintamente, a todos os seus empregados, observado o disposto no inciso IV do parágrafo único do art. 260 (Lei nº 9.249, de 1995, art. 13, § 1º).
+> Parágrafo único. Quando a pessoa jurídica tiver programa aprovado pelo Ministério do Trabalho, além da dedução como despesa de que trata este artigo, fará também jus ao benefício previsto no art. 641.
+> Art. 384. Poderão ser deduzidos como despesa operacional os gastos comprovadamente realizados, no período de apuração, na concessão do vale-transporte a que se refere a Lei nº 7.418, de 16 de dezembro de 1985 (Lei nº 7.418, de 1985, art. 4º; e Medida Provisória nº 2.189-49, de 2001, art. 10, parágrafo único).
+> Art. 385. Sem prejuízo da dedução do imposto sobre a renda devido e observado o disposto no art. 539, a pessoa jurídica tributada com base no lucro real poderá deduzir integralmente como despesa operacional os valores efetivamente contribuídos em favor de projetos culturais ou artísticos, na forma estabelecida pelo Pronac (Lei nº 8.313, de 1991, art. 26, § 1º; e Lei nº 9.249, de 1995, art. 13, § 2º, inciso I).
+> Parágrafo único. O disposto neste artigo não se aplica aos dispêndios com doações e patrocínios na produção cultural dos segmentos de que trata o art. 475 (Lei nº 8.313, de 1991, art. 18, § 2º).
+> Art. 386. Sem prejuízo da dedução do imposto sobre a renda devido, a pessoa jurídica tributada com base no lucro real poderá, também, abater o total dos investimentos efetuados nos termos estabelecidos no art. 546 como despesa operacional (Lei nº 8.685, de 1993, art. 1º, § 4º).
+> Parágrafo único. O abatimento de que trata este artigo será efetuado por meio de ajuste ao lucro líquido para fins de determinação do lucro real.
+> Art. 387. Até o exercício de 2017, ano-calendário de 2016, sem prejuízo da dedução do imposto sobre a renda devido, a pessoa jurídica inscrita no Programa de Cultura do Trabalhador como beneficiária, observado o disposto na Lei nº 12.761, de 27 de dezembro de 2012, poderá deduzir como despesa operacional o valor despendido a título de aquisição do vale-cultura, desde que tributada com base no lucro real (Lei nº 12.761, de 2012, art. 10, § 2º).
+> Parágrafo único. A dedução de que trata o caput somente se aplica em relação ao valor do vale-cultura distribuído ao trabalhador com vínculo empregatício com a pessoa jurídica (Lei nº 12.761, de 2012, art. 5º, caput, inciso III, e art. 10, § 4º).
+
+> [!quote]- Texto literal: Lei 9.249/1995, art. 9º, §§ 2º e 8º (Planalto, vigente, redações da LC 224/2025 e da Lei 14.789/2023)
+> Art. 9º A pessoa jurídica poderá deduzir, para efeitos da apuração do lucro real, os juros pagos ou creditados individualizadamente a titular, sócios ou acionistas, a título de remuneração do capital próprio, calculados sobre as contas do patrimônio líquido e limitados à variação, pro rata dia, da Taxa de Juros de Longo Prazo - TJLP.
+> (...)
+> § 2º Os juros ficarão sujeitos à incidência do imposto sobre a renda na fonte à alíquota de 17,5% (dezessete inteiros e cinco décimos por cento) na data do pagamento ou do crédito ao beneficiário. (Redação dada pela Lei Complementar nº 224, de 2025) Produção de efeitos
+> (...)
+> § 8o Para fins de cálculo da remuneração prevista neste artigo, serão consideradas exclusivamente as seguintes contas do patrimônio líquido: (Redação dada pela Lei nº 12.973, de 2014) (Vigência)
+> I - capital social integralizado; (Redação dada pela Lei nº 14.789, de 2023) Produção de efeitos
+> II - reservas de capital de que tratam o § 2º do art. 13 e o parágrafo único do art. 14 da Lei nº 6.404, de 15 de dezembro de 1976; (Redação dada pela Lei nº 14.789, de 2023) Produção de efeitos
+> III - reservas de lucros, exceto a reserva de incentivo fiscal de que trata o art. 195-A da Lei nº 6.404, de 15 de dezembro de 1976; (Redação dada pela Lei nº 14.789, de 2023) Produção de efeitos
+> IV - ações em tesouraria; e (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+> V - lucros ou prejuízos acumulados. (Redação dada pela Lei nº 14.789, de 2023) Produção de efeitos
+
+> [!quote]- Texto literal: RIR/2018, arts. 566 e 567 (Lei do Bem, Planalto, vigente)
+> Art. 566. Sem prejuízo do disposto no art. 564, a pessoa jurídica poderá excluir do lucro líquido, para fins de determinação do lucro real, o valor correspondente a até sessenta por cento da soma dos dispêndios realizados no período de apuração com pesquisa tecnológica e desenvolvimento de inovação tecnológica, classificáveis como despesa pela legislação do imposto sobre a renda, de acordo com o disposto no inciso I do caput do art. 564 (Lei nº 11.196, de 2005, art. 19, caput).
+> § 1º A exclusão a que se refere o caput poderá chegar a até oitenta por cento dos dispêndios em função do número de empregados pesquisadores contratados pela pessoa jurídica, na forma estabelecida em regulamento (Lei nº 11.196, de 2005, art. 19, § 1º).
+> § 2º Na hipótese de pessoa jurídica que se dedica exclusivamente a pesquisa e desenvolvimento tecnológico, poderão também ser considerados, na forma do regulamento, os sócios que exerçam atividade de pesquisa (Lei nº 11.196, de 2005, art. 19, § 2º).
+> § 3º Sem prejuízo do disposto no caput e no § 1º, a pessoa jurídica poderá excluir do lucro líquido, para fins de determinação do lucro real, o valor correspondente a até vinte por cento da soma dos dispêndios ou dos pagamentos vinculados à pesquisa tecnológica e ao desenvolvimento de inovação tecnológica objeto de patente concedida ou cultivar registrado (Lei nº 11.196, de 2005, art. 19, § 3º).
+> § 4º Para fins do disposto no § 3º, os dispêndios e os pagamentos serão registrados no Lalur e excluídos no período de apuração da concessão da patente ou do registro do cultivar (Lei nº 11.196, de 2005, art. 19, § 4º).
+> § 5º A exclusão de que trata este artigo fica limitada ao valor do lucro real antes da própria exclusão, vedado o aproveitamento de eventual excesso em período de apuração posterior (Lei nº 11.196, de 2005, art. 19, § 5º).
+> § 6º O disposto no § 5º não se aplica à pessoa jurídica a que se refere o § 2º (Lei nº 11.196, de 2005, art. 19, § 6º).
+> Art. 567. A pessoa jurídica poderá excluir do lucro líquido, para fins de apuração do lucro real, os dispêndios efetivados em projeto de pesquisa científica e tecnológica e de inovação tecnológica a ser executado por Instituição Científica, Tecnológica e de Inovação a que se refere o inciso V do caput do art. 2º da Lei nº 10.973, de 2004, ou por entidades científicas e tecnológicas privadas, sem fins lucrativos, conforme regulamento específico (Lei nº 11.196, de 2005, art. 19-A, caput).
+> § 1º A exclusão de que trata o caput (Lei nº 11.196, de 2005, art. 19-A, § 1º) :
+> I - corresponderá, à opção da pessoa jurídica, no mínimo, à metade e, no máximo, a duas vezes e meia o valor dos dispêndios efetuados, observado o disposto nos § 5º e § 6º;
+> II - deverá ser realizada no período de apuração em que os recursos forem efetivamente despendidos; e
+> III - ficará limitada ao valor do lucro real antes da própria exclusão, vedado o aproveitamento de eventual excesso em período de apuração posterior.
+> § 2º Deverão ser adicionados, para fins de apuração do lucro real, os dispêndios de que trata o caput registrados como despesa ou custo operacional (Lei nº 11.196, de 2005, art. 19-A, § 3º).
+> § 3º As adições de que trata o § 2º serão proporcionais ao valor das exclusões a que se refere o § 1º, quando estas forem inferiores a cem por cento (Lei nº 11.196, de 2005, art. 19-A, § 4º).
+> § 4º Os valores dos dispêndios serão creditados em conta corrente bancária mantida em instituição financeira oficial federal, aberta diretamente em nome da Instituição Científica, Tecnológica e de Inovação ou das entidades científicas e tecnológicas privadas, sem fins lucrativos, vinculada à execução do projeto e movimentada para esse único fim (Lei nº 11.196, de 2005, art. 19-A, § 5º).
+> § 5º A participação da pessoa jurídica na titularidade dos direitos sobre a criação e a propriedade industrial e intelectual gerada por um projeto corresponderá à razão entre a diferença do valor despendido pela pessoa jurídica e do valor do efetivo benefício fiscal utilizado, de um lado, e o valor total do projeto, de outro, e caberá à Instituição Científica, Tecnológica e de Inovação ou à entidade científica e tecnológica privada, sem fins lucrativos, a parte remanescente (Lei nº 11.196, de 2005, art. 19-A, § 6º).
+> § 6º Somente poderão receber recursos na forma prevista no caput os projetos apresentados pela Instituição Científica, Tecnológica e de Inovação ou pela entidade científica e tecnológica privada, sem fins lucrativos, previamente aprovados por comitê permanente de acompanhamento de ações de pesquisa científica e tecnológica e de inovação tecnológica, constituído por representantes do Ministério da Ciência, Tecnologia, Inovações e Comunicações, do Ministério da Indústria, Comércio Exterior e Serviços e do Ministério da Educação, na forma prevista em regulamento (Lei nº 11.196, de 2005, art. 19-A, § 8º).
+> § 7º O recurso recebido na forma estabelecida no caput constitui receita própria da Instituição Científica, Tecnológica e de Inovação beneficiária, para todos os efeitos legais, conforme disposto no art. 18 da Lei nº 10.973, de 2004 (Lei nº 11.196, de 2005, art. 19-A, § 9º).
+> § 8º Aplica-se ao disposto neste artigo, no que couber, a Lei nº 10.973, de 2004, especialmente o disposto no art. 6º ao art. 18 (Lei nº 11.196, de 2005, art. 19-A, § 10).
+> § 9º O incentivo fiscal de que trata este artigo não pode ser acumulado com o regime de incentivos fiscais à pesquisa tecnológica e à inovação tecnológica, previstos nos art. 564 e art. 566, nem com a dedução a que se refere o inciso II do § 2º do art. 13 da Lei nº 9.249, de 1995, relativamente a projetos desenvolvidos pela Instituição Científica, Tecnológica e de Inovação ou pela entidade científica e tecnológica privada, sem fins lucrativos, com recursos despendidos na forma prevista no caput (Lei nº 11.196, de 2005, art. 19-A, § 11).
+
+> [!tip]- Lupa: JCP, quem deduz e quem tributa
+> **A ideia em uma frase:** o JCP é juro para quem paga (deduz) e rendimento para quem recebe (tributa), com IRRF no meio.
+> **Passo a passo:** (1) A pagadora está no lucro real? Pode deduzir, dentro da TJLP sobre as contas do PL admitidas. (2) Tem lucro do período ou lucros acumulados e reservas de lucros de pelo menos o dobro dos juros? Se não, não paga. (3) Retém o IRRF na data do pagamento ou crédito. (4) Quem recebe: PJ do real, presumido ou arbitrado usa o IRRF como antecipação; PF e PJ isenta, como definitivo; fundo de investimento é isento.
+> **O erro clássico:** tratar o IRRF do JCP como definitivo para a PJ do lucro real; exigir o dobro dos juros só em reservas, esquecendo o lucro do período.
+
+### IRPJ: distribuição disfarçada de lucros (RIR/2018, arts. 528 a 532)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Presunções (art. 528, p. 73–74):** presume-se distribuição disfarçada quando a PJ:
+  1. **aliena** bem a pessoa ligada por valor **notoriamente inferior** ao de mercado;
+  2. **adquire** bem de pessoa ligada por valor **notoriamente superior**;
+  3. **perde sinal**, depósito ou preço de opção em benefício de pessoa ligada;
+  4. **transfere** a pessoa ligada, de graça ou abaixo do mercado, **direito de preferência** à subscrição;
+  5. **paga** a pessoa ligada aluguéis, royalties ou assistência técnica **notoriamente acima** do mercado;
+  6. faz com pessoa ligada **qualquer outro negócio** em condições de favorecimento (cláusula geral).
+  - Não se aplicam os incisos I e IV à devolução de capital a valor contábil ou de mercado, nem o inciso II à integralização de capital por PF pelo valor da declaração de bens (§§ 1º e 2º, Lei 9.249/1995, arts. 22 e 23).
+  - A presunção cai se o contribuinte provar que o negócio foi feito **no interesse da PJ** e em **condições estritamente comutativas** (§ 3º).
+- **Pessoa ligada (art. 529, p. 75):** sócio ou acionista (mesmo PJ), administrador ou titular, e <mark>cônjuge e parentes até o 3º grau, inclusive afins</mark>. Valor de mercado sem cotação: negociações anteriores do mesmo bem ou contemporâneas de bens semelhantes; se o preço se basear em **laudo** de perito, cabe à **autoridade** provar a distribuição disfarçada (§ 4º).
+- **Por intermédio de outrem (art. 530):** se a pessoa ligada for **controlador**, a presunção vale mesmo que o negócio passe por terceiro ou por sociedade em que ele tenha interesse (inédita da p. 77).
+- **Efeitos (art. 531, p. 75–76):** alienação abaixo do mercado e cessão de preferência → **adiciona** a diferença para o valor de mercado; aquisição acima → a diferença **não** é custo dedutível na venda, baixa, depreciação, amortização ou exaustão; perda de sinal → indedutível; aluguel, royalty ou assistência acima do mercado → o excesso é indedutível; outros favorecimentos → indedutíveis. Essas consequências se **somam** às demais regras de indedutibilidade (art. 532).
+
+> [!quote]- Texto literal: RIR/2018, arts. 528 a 532 (Planalto, vigente)
+> Art. 528. Presume-se distribuição disfarçada de lucros no negócio pelo qual a pessoa jurídica (Decreto-Lei nº 1.598, de 1977, art. 60, caput, incisos I ao IV, VI e VII):
+> I - aliena, por valor notoriamente inferior ao de mercado, bem do seu ativo a pessoa ligada;
+> II - adquire, por valor notoriamente superior ao de mercado, bem de pessoa ligada;
+> III - perde, em decorrência do não exercício de direito à aquisição de bem e em benefício de pessoa ligada, sinal, depósito em garantia ou importância paga para obter opção de aquisição;
+> IV - transfere a pessoa ligada, sem pagamento ou por valor inferior ao de mercado, direito de preferência à subscrição de valores mobiliários de emissão de companhia;
+> V - paga a pessoa ligada aluguéis, royalties ou assistência técnica em montante que excede notoriamente ao valor de mercado; e
+> VI - realiza com pessoa ligada qualquer outro negócio em condições de favorecimento, assim entendidas condições mais vantajosas para a pessoa ligada do que as que prevaleçam no mercado ou em que a pessoa jurídica contrataria com terceiros.
+> § 1º O disposto nos incisos I e IV do caput não se aplica nas hipóteses de devolução de participação no capital social de titular, sócio ou acionista de pessoa jurídica em bens ou direitos avaliados a valor contábil ou de mercado (Lei nº 9.249, de 1995, art. 22).
+> § 2º A hipótese prevista no inciso II do caput não se aplica quando a pessoa física transferir a pessoa jurídica, a título de integralização de capital, bens e direitos pelo valor constante na declaração de bens (Lei nº 9.249, de 1995, art. 23, § 1º).
+> § 3º A prova de que o negócio foi realizado no interesse da pessoa jurídica e em condições estritamente comutativas ou em que a pessoa jurídica contrataria com terceiros exclui a presunção de distribuição disfarçada de lucros (Decreto-Lei nº 1.598, de 1977, art. 60, § 2º).
+> Art. 529. Considera-se pessoa ligada à pessoa jurídica (Decreto-Lei nº 1.598, de 1977, art. 60, § 3º):
+> I - o sócio ou o acionista desta, mesmo quando for outra pessoa jurídica;
+> II - o administrador ou o titular da pessoa jurídica; e
+> III - o cônjuge e os parentes até o terceiro grau, inclusive os afins, do sócio pessoa física de que trata o inciso I e das demais pessoas a que se refere o inciso II.
+> § 1º O valor de mercado é a importância em dinheiro que o vendedor pode obter por meio de negociação do bem no mercado (Decreto-Lei nº 1.598, de 1977, art. 60, § 4º).
+> § 2º O valor do bem negociado frequentemente no mercado, ou em bolsa, é o preço das vendas efetuadas em condições normais de mercado, que tenham por objeto bens em quantidade e em qualidade semelhantes (Decreto-Lei nº 1.598, de 1977, art. 60, § 5º).
+> § 3º O valor dos bens para os quais não haja mercado ativo poderá ser determinado com base em negociações anteriores e recentes do mesmo bem, ou em negociações contemporâneas de bens semelhantes, entre pessoas não compelidas a comprar ou vender e que tenham conhecimento das circunstâncias que influenciem, de modo relevante, na determinação do preço (Decreto-Lei nº 1.598, de 1977, art. 60, § 6º).
+> § 4º Se o valor do bem não puder ser determinado nos termos estabelecidos nos § 2º e § 3º e o valor negociado pela pessoa jurídica basear-se em laudo de avaliação de perito ou empresa especializada, caberá à autoridade tributária a prova de que o negócio serviu de instrumento à distribuição disfarçada de lucros (Decreto-Lei nº 1.598, de 1977, art. 60, § 7º).
+> Art. 530. Se a pessoa ligada for sócio ou acionista controlador da pessoa jurídica, será presumida a distribuição disfarçada de lucros, ainda que os negócios de que tratam o inciso I ao inciso VI do caput do art. 528 sejam realizados com a pessoa ligada por intermédio de outrem, ou com sociedade na qual a pessoa ligada tenha, direta ou indiretamente, interesse (Decreto-Lei nº 1.598, de 1977, art. 61, caput).
+> Parágrafo único. Para fins do disposto neste artigo, sócio ou acionista controlador é a pessoa física ou jurídica que, diretamente ou por meio de sociedade ou sociedades sob seu controle, seja titular de direitos de sócio ou acionista que lhe assegurem, de modo permanente, a maioria de votos nas deliberações da sociedade (Decreto-Lei nº 1.598, de 1977, art. 61, parágrafo único).
+> Art. 531. Para fins de determinação do lucro real da pessoa jurídica, na hipótese prevista (Decreto-Lei nº 1.598, de 1977, art. 62, caput, incisos I ao III, V e VI):
+> I - nos incisos I e IV do caput do art. 528, a diferença entre o valor de mercado e o de alienação será adicionada ao lucro líquido do período de apuração;
+> II - no inciso II do caput do art. 528, a diferença entre o custo de aquisição do bem pela pessoa jurídica e o valor de mercado não constituirá custo ou prejuízo dedutível na posterior alienação ou baixa, inclusive por depreciação, amortização ou exaustão;
+> III - no inciso III do caput do art. 528, a importância perdida não será dedutível;
+> IV - no inciso V do caput do art. 528, o montante dos rendimentos que exceder ao valor de mercado não será dedutível; e
+> V - no inciso VI do caput do art. 528, as importâncias pagas ou creditadas à pessoa ligada, que caracterizarem as condições de favorecimento, não serão dedutíveis.
+> Art. 532. O disposto no art. 531 aplica-se aos lucros disfarçadamente distribuídos e não prejudica as normas de indedutibilidade estabelecidas neste Regulamento.
+
+> [!tip]- Lupa: o teste da distribuição disfarçada
+> **A ideia em uma frase:** a lei não proíbe negociar com o sócio; proíbe negociar com ele em condições que não daria a um estranho.
+> **Passo a passo:** (1) A contraparte é pessoa ligada (sócio, administrador, cônjuge ou parente até o 3º grau, ou intermediário do controlador)? (2) O negócio se encaixa num dos seis incisos (preço notoriamente fora do mercado ou favorecimento)? (3) Se sim, presume-se a distribuição e aplica-se o efeito do art. 531 no lucro real. (4) A empresa consegue provar interesse próprio e comutatividade? A presunção cai. Se o preço veio de laudo, o ônus é do Fisco.
+> **O erro clássico:** limitar "pessoa ligada" ao 2º grau; achar que usar uma empresa intermediária afasta a presunção quando o envolvido é o controlador.
+
+### IRPJ: lucro real anual — estimativas mensais e balancetes de suspensão ou redução (RIR/2018, arts. 208, 218 a 222 e 227)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Opção (arts. 218 e 219, p. 78–79):** a PJ do lucro real pode optar por pagar IRPJ e adicional **mensalmente** sobre base **estimada** e apurar o lucro real em **31 de dezembro**; a opção se manifesta com o pagamento de **janeiro** (ou do mês de início). Quem paga estimativa fica obrigado ao lucro real (art. 257, V). No fim do ano, se as estimativas superarem o imposto anual, há saldo a restituir ou compensar; se forem menores, paga-se a diferença (p. 78).
+- **Base estimada (arts. 208 e 220, p. 79–81):** <mark>percentual sobre a receita bruta mensal, deduzida de devoluções, vendas canceladas e descontos incondicionais</mark>, mais os acréscimos. Receita bruta é a venda de bens por conta própria, o preço dos serviços, o resultado em conta alheia e as receitas da atividade principal; inclui os tributos sobre ela e o AVP, e exclui os não cumulativos cobrados do comprador como depositário (IPI e ICMS-ST).
+  - **1,6%:** revenda de combustíveis para consumo.
+  - **8%** (regra): comércio e indústria, serviços hospitalares e de diagnóstico de sociedade empresária que cumpra as normas da Anvisa, transporte de carga, atividades imobiliárias e construção por empreitada com todos os materiais.
+  - **16%:** demais transportes e instituições financeiras.
+  - **32%:** serviços em geral, intermediação, administração, locação ou cessão de bens e direitos, factoring e construção de infraestrutura em concessão.
+  - Atividades diversificadas: percentual de cada uma (§ 3º). Prestadora de serviços em geral com receita anual até **R$ 120 mil** usa **16%**, salvo serviços hospitalares, transporte e profissões regulamentadas (§§ 4º e 5º).
+- **Acréscimos (art. 222, p. 82):** ganhos de capital, demais receitas e resultados positivos fora da receita bruta, com o AVP; o ganho de capital é o valor de alienação menos o valor contábil.
+- **Suspensão ou redução (art. 227, p. 82–83):** a PJ pode suspender ou reduzir a estimativa do mês se mostrar, por **balanço ou balancete** desde 1º de janeiro até o mês, que o imposto já pago supera o devido pelo lucro real do período em curso. Os balancetes seguem as leis comerciais e fiscais, são transcritos no **Diário** e só valem para o imposto do próprio ano. Pode ser usado já em **janeiro**. No exemplo do PDF, quem pagou R$ 20 mil até maio e deveria R$ 23 mil pelo real paga só R$ 3 mil em junho, em vez da estimativa de R$ 5 mil.
+
+> [!quote]- Texto literal: RIR/2018, arts. 208, 218 a 222 e 227 (Planalto, vigente)
+> Art. 208. A receita bruta compreende (Decreto-Lei nº 1.598, de 1977, art. 12, caput):
+> I - o produto da venda de bens nas operações de conta própria;
+> II - o preço da prestação de serviços em geral;
+> III - o resultado auferido nas operações de conta alheia; e
+> IV - as receitas da atividade ou do objeto principal da pessoa jurídica não compreendidas no inciso I ao inciso III do caput.
+> § 1º A receita líquida será a receita bruta diminuída de (Decreto-Lei nº 1.598, de 1977, art. 12, § 1º):
+> I - devoluções e vendas canceladas;
+> II - descontos concedidos incondicionalmente;
+> III - tributos sobre ela incidentes; e
+> IV - valores decorrentes do ajuste a valor presente, de que trata o inciso VIII do caput do art. 183 da Lei nº 6.404, de 1976, das operações vinculadas à receita bruta.
+> § 2º Na receita bruta não se incluem os tributos não cumulativos cobrados, destacadamente, do comprador ou do contratante pelo vendedor dos bens ou pelo prestador dos serviços na condição de mero depositário (Decreto-Lei nº 1.598, de 1977, art. 12, § 4º).
+> § 3º Na receita bruta incluem-se os tributos sobre ela incidentes e os valores decorrentes do ajuste a valor presente, de que trata o inciso VIII do caput do art. 183 da Lei nº 6.404, de 1976, das operações previstas no caput, observado o disposto no § 2º (Decreto-Lei nº 1.598, de 1977, art. 12, § 5º).
+>
+> Art. 218. A pessoa jurídica que optar pelo pagamento do imposto sobre a renda na forma estabelecida nesta Seção deverá apurar o lucro real em 31 de dezembro de cada ano (Lei nº 9.430, de 1996, art. 2º, § 3º).
+> Parágrafo único. Nas hipóteses de que tratam os § 1º e § 2º do art. 217, o lucro real deverá ser apurado na data daquele evento (Lei nº 9.430, de 1996, art. 1º, § 1º e § 2º).
+> Art. 219. A pessoa jurídica sujeita à tributação com base no lucro real poderá optar pelo pagamento do imposto sobre a renda e do adicional, em cada mês, determinados sobre a base de cálculo estimada (Lei nº 9.430, de 1996, art. 2º).
+> Parágrafo único. A opção será manifestada com o pagamento do imposto sobre a renda correspondente ao mês de janeiro ou de início de atividade, observado o disposto no art. 229 (Lei nº 9.430, de 1996, art. 3º, parágrafo único).
+> Art. 220. A base de cálculo estimada do imposto sobre a renda, em cada mês, será determinada por meio da aplicação do percentual de oito por cento sobre a receita bruta definida pelo art. 208 auferida mensalmente, deduzida das devoluções, das vendas canceladas e dos descontos incondicionais concedidos, observadas as disposições desta Subseção (Lei nº 9.249, de 1995, art. 15, caput; e Lei nº 9.430, de 1996, art. 2º).
+> § 1º Nas seguintes atividades, o percentual de que trata este artigo será de (Lei nº 9.249, de 1995, art. 15, § 1º; e Lei nº 10.194, de 14 de fevereiro de 2001, art. 1º, caput, inciso I):
+> I - um inteiro e seis décimos por cento, para a atividade de revenda, para consumo, de combustível derivado de petróleo, álcool etílico carburante e gás natural;
+> II - dezesseis por cento:
+> a) para a atividade de prestação de serviços de transporte, exceto o de carga, para o qual se aplicará o percentual previsto no caput; e
+> b) para as pessoas jurídicas cujas atividades sejam de bancos comerciais, bancos de investimentos, bancos de desenvolvimento, caixas econômicas, sociedades de crédito, financiamento e investimento, sociedades de crédito imobiliário, sociedades corretoras de títulos, valores mobiliários e câmbio, sociedades de crédito ao microempreendedor e à empresa de pequeno porte, distribuidoras de títulos e valores mobiliários, empresas de arrendamento mercantil, cooperativas de crédito, empresas de seguros privados e de capitalização e entidades abertas de previdência complementar, observado o disposto no art. 223; e
+> III - trinta e dois por cento, para as atividades de:
+> a) prestação de serviços em geral, exceto a de serviços hospitalares e de auxílio diagnóstico e terapia, patologia clínica, imagenologia, anatomia patológica e citopatologia, medicina nuclear e análises e patologias clínicas, desde que a prestadora desses serviços seja organizada sob a forma de sociedade empresária e atenda às normas da Agência Nacional de Vigilância Sanitária - Anvisa;
+> b) intermediação de negócios;
+> c) administração, locação ou cessão de bens imóveis, móveis e direitos de qualquer natureza;
+> d) prestação cumulativa e contínua de serviços de assessoria creditícia, mercadológica, gestão e crédito, seleção de riscos, administração de contas a pagar e a receber, compra de direitos creditórios resultantes de vendas mercantis a prazo ou de prestação de serviços (factoring); e
+> e) prestação de serviços de construção, recuperação, reforma, ampliação ou melhoramento de infraestrutura vinculados a contrato de concessão de serviço público.
+> § 2º Na hipótese dos serviços excetuados na alínea “a” do inciso III do § 1º aplica-se o percentual previsto no caput (Lei nº 9. 249, de 1995, art. 15, § 1º, inciso III, alínea “a”).
+> § 3º Na hipótese de atividades diversificadas, será aplicado o percentual correspondente a cada atividade (Lei nº 9.249, de 1995, art. 15, § 2º).
+> § 4º A base de cálculo mensal do imposto das pessoas jurídicas prestadoras de serviços em geral, cuja receita bruta anual seja de até R$ 120.000,00 (cento e vinte mil reais), será determinada por meio da aplicação do percentual de dezesseis por cento sobre a receita bruta auferida mensalmente, observado o disposto nos art. 208, art. 222 e art. 224 (Lei nº 9.250, de 1995, art. 40, caput).
+> § 5º O disposto no § 4º não se aplica (Lei nº 9.250, de 1995, art. 40, parágrafo único):
+> I - às pessoas jurídicas que prestam os serviços excetuados na alínea “a” do inciso III do § 1º e de transporte; e
+> II - às sociedades prestadoras de serviços de profissões legalmente regulamentadas.
+> § 6º As receitas provenientes de atividade incentivada não comporão a base de cálculo do imposto sobre a renda, na proporção do benefício a que a pessoa jurídica, submetida ao regime de tributação com base no lucro real, fizer jus (Lei nº 9.249, de 1995, art. 15, § 3º).
+> § 7º O percentual de que trata o caput também será aplicado sobre a receita financeira da pessoa jurídica que explore atividades imobiliárias relativas a loteamento de terrenos, incorporação imobiliária, construção de prédios destinados a venda, e venda de imóveis construídos ou adquiridos para revenda, quando decorrente da comercialização de imóveis e for apurada por meio de índices ou coeficientes previstos em contrato (Lei nº 9.249, de 1995, art. 15, § 4º).
+> Art. 221. As pessoas jurídicas que tenham como objeto social, declarado em seus atos constitutivos, a compra e venda de veículos automotores poderão equiparar, para efeitos tributários, como operação de consignação, as operações de venda de veículos usados, adquiridos para revenda, e dos recebidos como parte do preço de venda de veículos novos ou usados (Lei nº 9.716, de 26 de novembro de 1998, art. 5º, caput).
+> Parágrafo único. Os veículos usados a que se refere o caput serão objeto de nota fiscal de entrada e, quando da venda, de nota fiscal de saída, e ficam sujeitos ao regime fiscal aplicável às operações de consignação (Lei nº 9.716, de 1998, art. 5º, parágrafo único).
+> Art. 222. Os ganhos de capital, as demais receitas e os resultados positivos decorrentes de receitas não abrangidas pelo art. 208 serão acrescidos à base de cálculo de que trata esta Subseção, para efeito de incidência do imposto sobre a renda (Lei nº 8.981, de 1995, art. 32, caput; e Lei nº 9.430, de 1996, art. 2º).
+> § 1º Na apuração dos valores de que trata o caput, deverão ser considerados os respectivos valores decorrentes do ajuste a valor presente de que trata o inciso VIII do caput do art. 183 da Lei nº 6.404, de 1976 (Lei nº 8.981, de 1995, art. 32, § 3º).
+> § 2º O ganho de capital nas alienações de bens ou direitos classificados como investimento, imobilizado ou intangível e de aplicações em ouro, não tributadas como renda variável, corresponderá à diferença positiva verificada entre o valor da alienação e o respectivo valor contábil (Lei nº 8.981, de 1995, art. 32, § 2º; e Lei nº 9.430, de 1996, art. 2º).
+> § 3º Para fins do disposto no § 2º, poderão ser considerados no valor contábil, e na proporção deste, os respectivos valores decorrentes dos efeitos do ajuste a valor presente de que trata o inciso III do caput do art. 184 da Lei nº 6.404, de 1976 (Lei nº 8.981, de 1995, art. 32, § 4º).
+> § 4º Os ganhos decorrentes de avaliação de ativo ou passivo com base no valor justo não integrarão a base de cálculo do imposto sobre a renda no momento em que forem apurados (Lei nº 8.981, de 1995, art. 32, § 5º).
+> § 5º Para fins do disposto no caput, os ganhos e as perdas decorrentes de avaliação do ativo com base em valor justo não serão considerados como parte integrante do valor contábil (Lei nº 8.981, de 1995, art. 32, § 6º).
+> § 6º O disposto no § 5º não se aplica aos ganhos que tenham sido anteriormente computados na base de cálculo do imposto sobre a renda (Lei nº 8.981, de 1995, art. 32, § 7º).
+> § 7º O disposto neste artigo não se aplica (Lei nº 8.981, de 1995, art. 32, § 1º; e Lei nº 9.430, de 1996, art. 2º):
+> I - aos rendimentos tributados provenientes de aplicações financeiras de renda fixa e renda variável; e
+> II - aos lucros, aos dividendos ou ao resultado positivo decorrente da avaliação de investimento pela equivalência patrimonial.
+> § 8º Não serão computados na apuração da base de cálculo do imposto sobre a renda:
+> I - a parcela equivalente à redução do valor das multas, dos juros e do encargo legal em decorrência do disposto nos art. 1º ao art. 3º da Lei nº 11.941, de 2009 (Lei nº 11.941, de 2009, art. 4º, parágrafo único);
+> II - os créditos presumidos de Imposto sobre Produtos Industrializados - IPI de que trata o Programa de Incentivo à Inovação Tecnológica e Adensamento da Cadeia Produtiva de Veículos Automotores - Inovar-Auto (Lei nº 12.715, de 2012, art. 41, § 7º, inciso II); e
+> III - os créditos apurados no âmbito do Regime Especial de Reintegração de Valores Tributários para as Empresas Exportadoras - Reintegra (Lei nº 13.043, de 13 de novembro de 2014, art. 22, § 6º).
+>
+> Art. 227. A pessoa jurídica poderá suspender ou reduzir o pagamento do imposto sobre a renda devido em cada mês, desde que demonstre, por meio de balanços ou balancetes mensais, que o valor acumulado já pago excede o valor do imposto, inclusive adicional, calculado com base no lucro real do período em curso (Lei nº 8.981, de 1995, art. 35, caput; e Lei nº 9.430, de 1996, art. 2º).
+> § 1º Os balanços ou os balancetes de que trata este artigo (Lei nº 8.981, de 1995, art. 35, § 1º) :
+> I - deverão ser levantados em observância às leis comerciais e fiscais e transcritos no livro diário; e
+> II - somente produzirão efeitos para determinação da parcela do imposto sobre a renda devido no decorrer do ano-calendário.
+> § 2º Ficam dispensadas do pagamento mensal as pessoas jurídicas que, por meio de balanços ou balancetes mensais, demonstrem a existência de prejuízos fiscais apurados a partir do mês de janeiro do ano-calendário (Lei nº 8.981, de 1995, art. 35, § 2º).
+> § 3º O pagamento mensal, relativo ao mês de janeiro do ano-calendário, poderá ser efetuado com base em balanço ou balancete mensal, desde que fique demonstrado que o imposto sobre a renda devido no período é inferior ao calculado com base nas disposições das Subseções II, III e IV deste Capítulo (Lei nº 8.981, de 1995, art. 35, § 3º).
+> § 4º Ato do Poder Executivo federal poderá dispor sobre as instruções para aplicação do disposto neste artigo (Lei nº 8.981, de 1995, art. 35, § 4º).
+
+> [!tip]- Lupa: estimativa e balancete
+> **A ideia em uma frase:** a estimativa é um palpite sobre a receita; o balancete é a conta de verdade sobre o lucro, e a empresa paga o menor dos dois.
+> **Passo a passo:** (1) Receita bruta do mês, menos devoluções, cancelamentos e descontos incondicionais. (2) Aplique o percentual da atividade (1,6, 8, 16 ou 32%). (3) Some ganhos de capital e demais receitas. (4) 15% sobre a base, mais 10% sobre o que passar de R$ 20 mil. (5) Se o balancete de 1º de janeiro até o mês mostrar que já se pagou o bastante, suspenda; se faltar menos que a estimativa, reduza.
+> **O erro clássico:** aplicar o percentual sobre o lucro, não sobre a receita; esquecer de deduzir as devoluções e os descontos incondicionais; achar que o balancete vale só a partir de fevereiro.
+
+### IRPJ: escrituração, livros, Lalur e ECF (RIR/2018, arts. 262 a 288 e 1.025)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Forma (arts. 262 e 263, p. 84):** língua portuguesa, moeda nacional, forma contábil, ordem cronológica, sem espaços em branco, entrelinhas, borrões, rasuras, emendas ou transportes para as margens; códigos e abreviaturas em livro próprio autenticado; erro se corrige por **estorno, transferência ou complementação**. Registros só fiscais vão a livros auxiliares ou ao **Lalur**.
+- **Responsável (art. 264, p. 85):** **contabilista habilitado**; onde não houver, o próprio contribuinte ou pessoa designada, sem tirar a responsabilidade do contribuinte. Titular, sócio, acionista ou diretor pode assinar se for contabilista habilitado (§ 2º).
+- **Dever de escriturar (arts. 265 a 270, p. 85–86):** a PJ do lucro real escritura por leis comerciais e fiscais **todas** as operações, inclusive lucros do exterior, entregues ao **SPED**; filiais podem ter contabilidade descentralizada, com incorporação **mensal** na matriz; filial de empresa estrangeira segue as mesmas regras; SCP em livros próprios; instituições financeiras seguem a Lei 4.595/1964. Atos contábeis posteriores a 12/11/2013 que mudem métodos e critérios não afetam os tributos federais sem lei tributária (neutralidade, art. 270, § 2º).
+- **Falsificação (art. 271 e art. 1.025, p. 86–87):** falsificação **material ou ideológica** da escrituração para eliminar, reduzir ou diferir o IR sujeita a multa, <mark>independentemente da ação penal</mark>. Se o Fisco descobre a omissão ou a dedução indevida **antes** de terminar o período, a multa é de **metade** da receita omitida ou da dedução indevida, exigível na hora (art. 1.025).
+- **Livros comerciais (arts. 272 a 274, p. 87–88):** o **Diário** é indispensável (lançamentos dia a dia, com individuação; resumo de até 30 dias com livros auxiliares), com termos de abertura e encerramento e autenticação. O **livro-razão** é obrigatório para o lucro real, e <mark>sua falta leva ao arbitramento do lucro</mark> (art. 274, § 2º).
+- **Livros fiscais (art. 275, p. 88):** registro de inventário, de entradas, **Lalur**, registro permanente de estoque (atividade imobiliária) e movimentação de combustíveis (posto, diário). Inventário (art. 276) com avaliação pelos arts. 304 a 310.
+- **Lalur (art. 277, p. 94):** livro **digital** em que se lançam os ajustes (adições, exclusões e compensações), se transcreve a demonstração do lucro real e a apuração do imposto, e se controlam os valores de períodos futuros. **Parte A**: apuração do período; **parte B**: controle de prejuízos a compensar, depreciação acelerada incentivada e outros ajustes temporários.
+- **Guarda (art. 278, p. 89 e 95–96):** a escrituração e os papéis se guardam enquanto não houver **prescrição ou decadência**; em extravio, publica-se aviso em jornal, informa-se o Registro do Comércio em **48 horas** e manda-se cópia à RFB, e só depois se legalizam livros novos; comprovantes de fatos com efeito em exercícios futuros (como a nota de compra de um bem depreciado por anos) são guardados até a decadência desses exercícios.
+- **Sistemas eletrônicos (arts. 279 a 283, p. 89–90):** arquivos e sistemas à disposição da RFB pelo prazo decadencial, com multas do art. 1.024 (0,5% da receita bruta pela forma; 5% da operação, limitada a 1% da receita, por omissão ou erro; 0,02% por dia de atraso, limitada a 1%); emissor de cupom fiscal no varejo e em serviços, com identificação do comprador para valer como prova de custo ou despesa.
+- **IRRF sofrido (art. 284, p. 90–92):** a receita se escritura pelo **valor bruto**; o IRRF vira despesa **indedutível** se for retenção **exclusiva**, ou **ativo circulante** a compensar se for antecipação.
+- **Demonstrações (arts. 286 a 288, p. 92–93):** balanço, DRE e DLPA ao fim de cada período, transcritos no Diário ou no Lalur; a **demonstração do lucro real** (lucro líquido, ajustes por conta analítica e lucro real) é transcrita no Lalur; o lucro real fica sujeito a verificação pela autoridade (arts. 967 a 969: presunção de veracidade da escrita regular).
+- **ECF (IN RFB 2.004/2021, p. 94–95):** substituiu a DIPJ e o Lalur em papel desde 2014; entregue ao SPED até o <mark>último dia útil de julho</mark> do ano seguinte, com certificado ICP-Brasil. Em extinção, cisão, fusão ou incorporação: evento de janeiro a abril, até o último dia útil de julho do mesmo ano; de maio a dezembro, até o último dia útil do **3º mês** seguinte ao evento.
+
+> [!warning]- Numeração e fontes só do PDF
+> - Na p. 94 o PDF diz que a lista de livros fiscais está no "art. 260 do RIR"; é o **art. 275** (como o próprio PDF diz na p. 88). O art. 260 trata das adições.
+> - **IN RFB 2.004/2021** (ECF) vem só pelo PDF.
+
+> [!quote]- Texto literal: RIR/2018, arts. 262, 264, 265, 271, 274, 275, 277, 278, 284, 286, 287 e 1.025 (Planalto, vigente)
+> Art. 262. A escrituração comercial será feita em língua portuguesa, em moeda corrente nacional e em forma contábil, por ordem cronológica de dia, mês e ano, sem intervalos em branco, nem entrelinhas, borrões, rasuras, emendas ou transportes para as margens (Lei nº 10.406, de 2002 - Código Civil, art. 1.183, caput).
+> § 1º É permitido o uso de código de números ou de abreviaturas, que constem de livro próprio, regularmente autenticado (Lei nº 10.406, de 2002 - Código Civil, art. 1.183, parágrafo único).
+> § 2º Os erros cometidos na escrituração comercial serão corrigidos por meio de lançamento de estorno, transferência ou complementação (Decreto-Lei nº 486, de 3 de março de 1969, art. 2º, § 2º).
+>
+> Art. 264. A escrituração comercial ficará sob a responsabilidade de contabilista legalmente habilitado, exceto se houver nenhum na localidade, quando, então, ficará a cargo do contribuinte ou de pessoa por ele designada (Decreto-Lei nº 486, de 1969, art. 3º; Decreto nº 64.567, de 22 de maio de 1969, art. 3º; e Lei nº 10.406, de 2002 - Código Civil, art. 1.182).
+> § 1º A designação de pessoa não habilitada profissionalmente não eximirá o contribuinte da responsabilidade pela escrituração.
+> § 2º Desde que legalmente habilitado para o exercício profissional referido neste artigo, o titular da empresa individual, o sócio, o acionista ou o diretor da sociedade poderá assinar as demonstrações financeiras da empresa e assumir a responsabilidade pela escrituração.
+> Art. 265. A pessoa jurídica sujeita à tributação com base no lucro real deverá manter escrituração em observância às leis comerciais e fiscais (Decreto-Lei nº 1.598, de 1977, art. 7º, caput).
+> § 1º A escrituração deverá abranger todas as operações do contribuinte, os resultados apurados em suas atividades no território nacional, os lucros, os rendimentos e os ganhos de capital auferidos no exterior (Lei nº 9.249, de 1995, art. 25).
+> § 2º A escrituração prevista neste artigo deverá ser entregue em meio digital ao Sistema Público de Escrituração Digital - SPED, instituído pelo Decreto nº 6.022, de 22 de janeiro de 2007 (Decreto-Lei nº 1.598, de 1977, art. 7º, § 6º).
+>
+> Art. 271. A falsificação, material ou ideológica, da escrituração e dos seus comprovantes, ou da demonstração financeira, que tenha por objeto eliminar ou reduzir o montante de imposto sobre a renda devido, ou diferir o seu pagamento, submeterá o sujeito passivo a multa, independentemente da ação penal que couber (Decreto-Lei nº 1.598, de 1977, art. 7º, § 1º).
+>
+> Art. 274. A pessoa jurídica tributada com base no lucro real deverá manter, em boa ordem e de acordo com as normas contábeis recomendadas, livro-razão para resumir e totalizar, por conta ou subconta, os lançamentos efetuados no livro diário, mantidas as demais exigências e condições previstas na legislação (Lei nº 8.218, de 1991, art. 14, caput).
+> § 1º A escrituração deverá ser individualizada e obedecer à ordem cronológica das operações.
+> § 2º A não manutenção do livro-razão, nas condições determinadas, implicará o arbitramento do lucro da pessoa jurídica (Lei nº 8.218, de 1991, art. 14, parágrafo único).
+> § 3º O livro-razão deverá ser entregue em meio digital ao SPED (Decreto-Lei nº 1.598, de 1977, art. 7º, § 6º).
+> Art. 275. A pessoa jurídica, além dos livros de contabilidade previstos em leis e regulamentos, deverá possuir os seguintes livros (Lei nº 154, de 1947, art. 2º; e Decreto-Lei nº 1.598, de 1977, art. 8º e art. 27):
+> I - de registro de inventário;
+> II - de registro de entradas (compras);
+> III - de Apuração do Lucro Real - Lalur;
+> IV - de registro permanente de estoque, para as pessoas jurídicas que exercerem atividades de compra, venda, incorporação e construção de imóveis, loteamento ou desmembramento de terrenos para venda; e
+> V - de movimentação de combustíveis, a ser escriturado diariamente pelo posto revendedor.
+> § 1º Relativamente aos livros a que se referem os incisos I, II e IV do caput, as pessoas jurídicas poderão criar modelos próprios que satisfaçam às necessidades de seu negócio ou utilizar os livros porventura exigidos por outras leis fiscais, ou, ainda, substituí-los por séries de fichas numeradas (Lei nº 154, de 1947, art. 2º, § 1º e § 7º).
+> § 2º Os livros de que tratam os incisos I e II do caput, ou as fichas que os substituírem, serão registrados e autenticados pelo Departamento de Registro Empresarial e Integração - DREI, ou pelas juntas comerciais ou pelas repartições encarregadas do registro de comércio (Lei nº 154, de 1947, art. 2º, § 7º, e art. 3º).
+> § 3º A obrigatoriedade de que trata o § 2º poderá ser suprida, conforme o caso, por meio do envio dos livros ao SPED, em observância ao disposto no Decreto nº 6.022, de 2007.
+>
+> Art. 277. No Lalur, o qual será entregue em meio digital, a pessoa jurídica deverá (Decreto-Lei nº 1.598, de 1977, art. 8º, caput, inciso I):
+> I - lançar os ajustes do lucro líquido, de adição, exclusão e compensação nos termos estabelecidos nos art. 248 e art. 249;
+> II - transcrever a demonstração do lucro real, de que trata o art. 287, e a apuração do imposto sobre a renda;
+> III - manter os registros de controle de prejuízos fiscais a compensar em períodos de apuração subsequentes, da depreciação acelerada incentivada, e dos demais valores que devam influenciar a determinação do lucro real de períodos de apuração futuros e não constem da escrituração comercial; e
+> IV - manter os registros de controle dos valores excedentes a serem utilizados no cálculo das deduções nos períodos de apuração subsequentes, dos dispêndios com programa de alimentação ao trabalhador e outros previstos neste Regulamento.
+> § 1º O Lalur será elaborado de forma integrada às escriturações comercial e fiscal e será entregue em meio digital (Decreto-Lei nº 1.598, de 1977, art. 8º, caput, inciso I e § 1º).
+> § 2º A transcrição da apuração do imposto sobre a renda a que se refere o inciso II do caput será feita com a discriminação das deduções, quando aplicáveis (Decreto-Lei nº 1.598, de 1977, art. 8º, § 1º, alínea “d”).
+> § 3º As demais informações econômico-fiscais da pessoa jurídica serão discriminadas no Lalur (Decreto-Lei nº 1.598, de 1977, art. 8º, § 1º, alínea “e”).
+> § 4º O disposto neste artigo será disciplinado em ato normativo da Secretaria da Receita Federal do Brasil do Ministério da Fazenda (Decreto-Lei nº 1.598, de 1977, art. 8º, § 3º).
+> Art. 278. A pessoa jurídica fica obrigada a conservar, em boa guarda, a escrituração, a correspondência e os demais papéis concernentes à sua atividade, enquanto não ocorrer prescrição ou decadência no tocante aos atos neles consignados (Decreto-Lei nº 486, de 1969, art. 4º; e Lei nº 10.406, de 2002 - Código Civil, art. 1.194).
+> § 1º Na hipótese de extravio, deterioração ou destruição de livros, fichas, documentos ou papéis de interesse da escrituração, a pessoa jurídica fará publicar, em jornal de grande circulação do local de seu estabelecimento, aviso concernente ao fato e deste dará minuciosa informação, no prazo de quarenta e oito horas, ao órgão competente do Registro do Comércio, e remeter cópia da comunicação ao órgão da Secretaria da Receita Federal do Brasil do Ministério da Fazenda de sua jurisdição (Decreto-Lei nº 486, de 1969, art. 10, caput).
+> § 2º A legalização de novos livros ou fichas somente será providenciada depois de cumprido o disposto no § 1º (Decreto-Lei nº 486, de 1969, art. 10, parágrafo único).
+> § 3º Os comprovantes da escrituração da pessoa jurídica, relativos a fatos que repercutam em lançamentos contábeis de exercícios futuros, serão conservados até que se opere a decadência do direito de a Fazenda Pública constituir os créditos tributários relativos a esses exercícios (Lei nº 9.430, de 1996, art. 37).
+>
+> Art. 284. Na escrituração dos rendimentos auferidos com desconto do imposto sobre a renda retido pelas fontes pagadoras, serão observadas, nas empresas beneficiadas, as seguintes normas:
+> I - o rendimento percebido será escriturado como receita pela importância bruta, verificada antes de sofrer o desconto do imposto sobre a renda na fonte; e
+> II - o imposto descontado na fonte pagadora será escriturado, na empresa beneficiária do rendimento:
+> a) como despesa ou encargo não dedutível na determinação do lucro real, na hipótese de incidência exclusiva na fonte; e
+> b) como parcela do ativo circulante, nas demais hipóteses.
+>
+> Art. 286. Ao fim de cada período de apuração, o contribuinte deverá apurar o lucro líquido por meio da elaboração, em observância às disposições da lei comercial, do balanço patrimonial, da demonstração do resultado do período de apuração e da demonstração de lucros ou prejuízos acumulados (Decreto-Lei nº 1.598, de 1977, art. 7º, § 4º; e Lei nº 7.450, de 1985, art. 18).
+> § 1º O lucro líquido do período deverá ser apurado em observância às disposições da Lei nº 6.404, de 1976 (Decreto-Lei nº 1.598, de 1977, art. 67, caput, inciso XI; e Lei nº 7.450, de 1985, art. 18).
+> § 2º Os balanços ou os balancetes deverão ser transcritos no livro diário ou no Lalur (Lei nº 8.383, de 1991, art. 51; e Lei nº 9.430, de 1996, art. 1º e art. 2º, § 3º).
+> Art. 287. O contribuinte deverá elaborar demonstração do lucro real, em que discriminará (Decreto-Lei nº 1.598, de 1977, art. 8º, § 1º; e Lei nº 9.430, de 1996, art. 1º e art. 2º):
+> I - o lucro líquido do período de apuração de que trata o art. 259;
+> II - os registros de ajuste do lucro líquido, com identificação das contas analíticas do plano de contas e indicação discriminada por lançamento correspondente na escrituração comercial, quando presentes; e
+> III - o lucro real.
+> § 1º A demonstração do lucro real deverá ser transcrita no Lalur (Decreto-Lei nº 1.598, de 1977, art. 8º, caput, inciso I, alínea “b”).
+> § 2º Para fins do disposto no inciso II do caput considera-se conta analítica aquela que registra, em último nível, os lançamentos contábeis (Decreto-Lei nº 1.598, de 1977, art. 8º, § 4º).
+>
+> Art. 1.025. Verificado pela autoridade fiscal, anteriormente ao encerramento do período de apuração, que o contribuinte omitiu registro contábil total ou parcial de receita, ou registrou custos ou despesas cuja realização não possa comprovar, ou que tenha praticado qualquer ato tendente a reduzir o imposto sobre a renda correspondente, inclusive na hipótese prevista no art. 271 , ficará sujeito à multa em valor igual à metade da receita omitida ou da dedução indevida, lançada e exigível ainda que não tenha terminado o período de apuração de incidência do imposto sobre a renda (Decreto-Lei nº 1.598, de 1977, art. 7º, § 3º).
+
+> [!tip]- Lupa: Diário, Razão e Lalur
+> **A ideia em uma frase:** o Diário conta a história do dia, o Razão soma conta por conta, e o Lalur traduz o lucro contábil em lucro fiscal.
+> **Passo a passo:** (1) Toda PJ escritura o **Diário** (dia a dia, individuado). (2) A do lucro real também precisa do **Razão**, e sem ele o lucro é arbitrado. (3) No **Lalur**, parte A ajusta o lucro do período; parte B guarda o que afeta períodos futuros (prejuízo a compensar, depreciação incentivada). (4) Tudo isso vai na **ECF**, até o último dia útil de julho do ano seguinte.
+> **O erro clássico:** dizer que a falta do Razão gera só multa (gera arbitramento); achar que a multa por falsificação depende do resultado da ação penal; registrar a receita pelo valor líquido do IRRF.
 
 ## ITR
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]

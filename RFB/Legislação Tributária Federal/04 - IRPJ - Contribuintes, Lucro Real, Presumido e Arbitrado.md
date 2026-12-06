@@ -4,7 +4,7 @@ concurso: RFB
 banca: FGV
 disciplina: Legislação Tributária Federal
 prioridade: alta
-status: nao-lido
+status: em-andamento
 fontes:
   - inbox/RFB/Legislacao-Tributaria-Federal/9. IRPJ – Parte 1.pdf
   - inbox/RFB/Legislacao-Tributaria-Federal/10. IRPJ – Parte 2.pdf
@@ -12,12 +12,12 @@ fontes:
   - inbox/RFB/Legislacao-Tributaria-Federal/md/9. IRPJ – Parte 1.md
   - inbox/RFB/Legislacao-Tributaria-Federal/md/10. IRPJ – Parte 2.md
   - inbox/RFB/Legislacao-Tributaria-Federal/md/11. IRPJ – Parte 3.md
-atualizado: 2026-12-05
+atualizado: 2026-12-06
 ---
 
 # 04 - IRPJ - Contribuintes, Lucro Real, Presumido e Arbitrado
 
-Nota temática criada para cobrir lacuna da nota em esqueleto [[P2 - Legislação Tributária Federal]]. Status das fontes mantido como `nao-lido` até leitura integral.
+Nota temática criada para cobrir lacuna da nota em esqueleto [[P2 - Legislação Tributária Federal]]. Status `em-andamento` desde 06/12/2026: PDF 9 e PDF 10 (lotes A e B) gravados; PDF 11 pendente.
 
 ## Pontes no cofre
 
@@ -51,4 +51,9 @@ Nota temática criada para cobrir lacuna da nota em esqueleto [[P2 - Legislaçã
 
 ## Pendências de leitura
 
-- Leitura integral dos PDFs 9 (56 p.), 10 (124 p.) e 11 (64 p.) antes de alterar o status para `fichado`.
+- **06/12/2026, PDF 9 (Parte 1) gravado:** 8 `###` sob `## IRPJ` (contribuintes e equiparadas; sucessores; terceiros; domicílio; imunidades; suspensão; isenções; cooperativas), texto literal do RIR/2018 (arts. 158 a 203, 505, 831 e 861) e da LC 214/2025 (art. 59, § 5º). Divergências marcadas: numeração do RIR/1999 citada no PDF (arts. 208, 210, 182 e 180), "matriz" omitido no art. 202, II, "firmas individuais" × "empresários" no art. 162, § 1º, I, e redação do art. 180, I.
+- Só pelo PDF (conferir se cair): Prouni depois da Lei 14.350/2022, revogação da base do art. 189, II (Lei 14.286/2021), IN SRF 588/2005, IN SRF 333/2003, ADN Cosit 4/1999, IN RFB 2.119/2022 e Lei 11.196/2005, art. 129.
+- **06/12/2026, PDF 10 (Parte 2), lote A (p. 3–42) gravado:** 8 `###` (fato gerador e período; competência e exceções; alíquota, adicional e lançamento; obrigados ao lucro real; lucro líquido, adições e exclusões; compensação de prejuízos; despesas operacionais e IRRF de 35%; depreciação, amortização e exaustão), texto literal do RIR/2018 e da Lei 9.249/1995 (art. 21). Divergências marcadas: balanço do evento "na data" (RIR, art. 232) × "até 30 dias antes" (Lei 9.249, art. 21, § 1º); prazo do art. 484 ("período de apuração", não "ano-calendário"); limite de R$ 78 mi dado como "desatualizado" pelo PDF sem valor novo.
+- **06/12/2026, PDF 10 (Parte 2), lote B (p. 42–98) gravado:** 8 `###` (provisões, perdas de crédito, tributos e multas, com a CSLL indedutível da Q36 da FGV; aluguéis, administradores e participações (DEAP); custo e estoques; resultado financeiro, variações monetárias, debêntures, AVP e dividendos; demais despesas, JCP (IRRF de 17,5% pela LC 224/2025, contra os 15% do RIR) e Lei do Bem; distribuição disfarçada de lucros; estimativas mensais e balancetes; escrituração, livros, Lalur e ECF). Ficaram só pelo PDF a IN RFB 1.700/2017 (art. 47), a IN RFB 2.004/2021 e a revogação da base dos arts. 363 a 365 pela Lei 14.596/2023.
+- **Próximo: PDF 11 (Parte 3, 64 p.):** lucro presumido e arbitrado.
+- Falta ainda o PDF 11 (64 p.) antes de passar a ficha para `fichado`.
