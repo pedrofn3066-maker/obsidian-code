@@ -422,7 +422,7 @@
 > > **(B)** O art. 28, § 9º, lista <mark style="background:#fff88f">parcelas que não integram</mark> o salário de contribuição, como prêmios e abonos. **(A)** inclui renda do capital; **(C)** troca a exceção (o benefício que integra é o salário-maternidade); **(D)** deixa ao empregador o nome da rubrica; **(E)** nega a exclusão da PLR.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Direito Previdenciário#Salário de contribuição]] — marcado (tracker `[prova:: N]`; nota em esqueleto)
+> > [[P2 - Direito Previdenciário#Salário de contribuição]] · [[P2 - Direito Previdenciário#Salário de contribuição: conceito, diferença para a remuneração e base de cada segurado (Lei 8.212/1991, art. 28, I a IV e § 10; RPS, art. 214, I a VI)]] — marcado (tracker `[prova:: N]`)
 > > **Fonte:** resolução própria (Lei 8.212/91, art. 28, § 9º); nota em esqueleto
 
 ### Q22

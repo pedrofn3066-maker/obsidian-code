@@ -1252,7 +1252,112 @@ status: esqueleto
 
 ## Salário de contribuição
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-- Ficha RFB/FGV (`nao-lido`): [[06 - Salário de Contribuição (Parcelas Integrantes, Não Integrantes e Limites)]]
+- Ficha RFB/FGV (`parcial`): [[06 - Salário de Contribuição (Parcelas Integrantes, Não Integrantes e Limites)]]
+
+### Salário de contribuição: conceito, diferença para a remuneração e base de cada segurado (Lei 8.212/1991, art. 28, I a IV e § 10; RPS, art. 214, I a VI)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **O que é:** a **base de cálculo** da contribuição do **segurado** (e da contribuição do **empregador doméstico**). Não é o valor da contribuição nem o salário de benefício.
+- **Salário de contribuição × remuneração (`só pelo PDF`, p. 3–4):**
+  - A contribuição da **empresa** incide sobre a **remuneração** paga, devida ou creditada, <mark>sem piso nem teto</mark>.
+  - O **salário de contribuição** tem <mark>limite mínimo e máximo</mark> e serve só para o **segurado** e o **empregador doméstico** (que paga 8,8% sobre o salário de contribuição do doméstico, não sobre a remuneração inteira).
+  - **Exceção:** o **segurado especial** contribui sobre a **receita bruta da comercialização** da produção; só tem salário de contribuição se optar pela contribuição facultativa de 20%, sobre o valor que declarar.
+- **Base por segurado (`Lei 8.212/1991, art. 28`):**
+
+| Segurado | Salário de contribuição | Inciso |
+| --- | --- | --- |
+| Empregado e avulso | <mark>remuneração auferida em uma ou mais empresas</mark>: totalidade dos rendimentos **pagos, devidos ou creditados** no **mês**, destinados a **retribuir o trabalho**, inclusive gorjetas, **ganhos habituais** em utilidades e adiantamentos de reajuste, pelo serviço prestado **ou pelo tempo à disposição** | I |
+| Doméstico | remuneração **registrada na CTPS** | II |
+| Contribuinte individual | remuneração auferida em uma ou mais empresas **ou** por conta própria, no mês | III |
+| Facultativo | o **valor por ele declarado** | IV |
+| Dirigente sindical (empregado ou avulso licenciado) | remuneração **efetivamente auferida** na entidade sindical **ou** na empresa de origem | § 10 |
+
+- **Mais de um vínculo:** quem trabalha em **duas empresas** contribui sobre a **soma** das remunerações, até o teto; o que passa do teto é desprezado (Cespe INSS 2015, caso Zilda, `só pelo PDF`).
+- **Critério para separar o que integra (`só pelo PDF`, p. 14–15):**
+  - **Pelo trabalho** (retribui o serviço e aumenta o patrimônio do trabalhador): **integra**.
+  - **Para o trabalho** (dá condições de trabalhar ou devolve gasto feito no interesse do empregador): **não integra**. Entram aqui a **indenização** (repara um dano) e o **ressarcimento** (reembolsa despesa).
+- ⚠️ **Divergência com o PDF:** o PDF atribui à lei o piso de um salário mínimo do contribuinte individual e do facultativo. Na **lei**, os incisos III e IV só falam do **limite máximo**; o piso desses dois está no **RPS** (`art. 214, § 3º, I`).
+
+> [!quote]- Texto literal: Lei 8.212/1991, art. 28, I a IV e § 10; RPS (Decreto 3.048/1999), art. 214, IV a VI (Planalto, vigente)
+> **Lei 8.212/1991**
+> Art. 28. Entende-se por salário-de-contribuição:
+> I - para o empregado e trabalhador avulso: a remuneração auferida em uma ou mais empresas, assim entendida a totalidade dos rendimentos pagos, devidos ou creditados a qualquer título, durante o mês, destinados a retribuir o trabalho, qualquer que seja a sua forma, inclusive as gorjetas, os ganhos habituais sob a forma de utilidades e os adiantamentos decorrentes de reajuste salarial, quer pelos serviços efetivamente prestados, quer pelo tempo à disposição do empregador ou tomador de serviços nos termos da lei ou do contrato ou, ainda, de convenção ou acordo coletivo de trabalho ou sentença normativa; (Redação dada pela Lei nº 9.528, de 10.12.97)
+> II - para o empregado doméstico: a remuneração registrada na Carteira de Trabalho e Previdência Social, observadas as normas a serem estabelecidas em regulamento para comprovação do vínculo empregatício e do valor da remuneração;
+> III - para o contribuinte individual: a remuneração auferida em uma ou mais empresas ou pelo exercício de sua atividade por conta própria, durante o mês, observado o limite máximo a que se refere o § 5o; (Redação dada pela Lei nº 9.876, de 1999).
+> IV - para o segurado facultativo: o valor por ele declarado, observado o limite máximo a que se refere o § 5o. (Incluído pela Lei nº 9.876, de 1999).
+> (...)
+> § 10. Considera-se salário-de-contribuição, para o segurado empregado e trabalhador avulso, na condição prevista no § 5º do art. 12, a remuneração efetivamente auferida na entidade sindical ou empresa de origem. (Parágrafo acrescentado pela Lei nº 9.528, de 10.12.97)
+>
+> **Decreto 3.048/1999 (RPS)**
+> Art. 214. Entende-se por salário-de-contribuição:
+> (...)
+> IV - para o dirigente sindical na qualidade de empregado: a remuneração paga, devida ou creditada pela entidade sindical, pela empresa ou por ambas; e
+> V - para o dirigente sindical na qualidade de trabalhador avulso: a remuneração paga, devida ou creditada pela entidade sindical.
+> VI - para o segurado facultativo: o valor por ele declarado, observados os limites a que se referem os §§ 3 e 5; (Incluído pelo Decreto nº 3.265, de 1999)
+
+> [!tip]- Lupa didática — as palavras que a banca troca no inciso I
+> **Ideia em uma frase:** o inciso I é cobrado pela literalidade, e a banca troca uma palavra por vez.
+>
+> | Texto da lei | Troca que torna o item errado |
+> | --- | --- |
+> | **uma ou mais** empresas | "uma empresa" |
+> | pagos, **devidos** ou creditados | some o "devidos" |
+> | durante o **mês** | "quinzena" |
+> | retribuir **o trabalho** | "o trabalho e o capital investido"; "só o trabalho com vínculo" |
+> | ganhos **habituais** em utilidades | "ganhos eventuais" |
+> | serviço prestado **ou tempo à disposição** | só o serviço efetivamente prestado |
+>
+> Todas essas trocas aparecem numa mesma questão (FCC, Juiz do Trabalho TRT-6 2013, `só pelo PDF`, p. 4–6). A Q21 da AFRFB 2023 usou a mesma lógica no conceito: "rendimentos do trabalho **ou do capital**, como no imposto de renda" é errado.
+
+- **Ponte:** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q21]] · alíquotas que incidem sobre essa base em [[P2 - Direito Previdenciário#Contribuição previdenciária dos segurados: tabela progressiva, contribuinte individual (11% × 20% × 5%), facultativo, segurado especial e cláusula de arrependimento (Lei 8.212/1991, arts. 20, 21 e 25; EC 103/2019)]] · o enquadramento do dirigente sindical em [[P2 - Direito Previdenciário#Situações especiais e trabalhadores excluídos do RGPS: dirigente sindical, aposentado que volta, várias atividades, reenquadramento pela fiscalização, cônjuges e servidor com RPPS (Lei 8.212/1991, art. 12, §§ 2º, 4º e 5º; Lei 8.213/1991, art. 12; RPS, arts. 9º, § 27, 10 e 229, § 2º)]].
+
+### Limites mínimo e máximo, teto de 2026, reajustamento, proporcionalidade e salário-base extinto (Lei 8.212/1991, art. 28, §§ 1º, 3º a 5º, e art. 29; RPS, art. 214, §§ 1º, 3º e 5º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Limite mínimo (`Lei 8.212, art. 28, §§ 3º e 4º`; `RPS, art. 214, § 3º`):**
+  - **Empregado, doméstico e avulso:** o <mark>piso salarial, legal ou normativo, da categoria</mark>; só **se não houver piso**, o **salário mínimo**, tomado no valor **mensal, diário ou horário**, conforme o ajustado e o tempo de trabalho efetivo no mês.
+  - **Contribuinte individual e facultativo:** o <mark>salário mínimo mensal</mark>, quantos dias tenham trabalhado.
+  - **Aprendiz:** a remuneração mínima definida em lei.
+- **Limite máximo (teto) e reajuste (`Lei 8.212, art. 28, § 5º`; `RPS, art. 214, § 5º`):** reajustado **na mesma época e com os mesmos índices** dos benefícios de prestação continuada; o valor sai por **portaria** sempre que os benefícios mudam.
+  - **2026:** teto de <mark>R$ 8.475,55</mark> e piso de **R$ 1.621,00** (salário mínimo), pela **Portaria Interministerial MPS/MF nº 13, de 9/1/2026**, com reajuste de **3,9%** pelo INPC desde 1º/1/2026 (conferido no portal do INSS, gov.br).
+  - ⚠️ **Divergência com o PDF:** o PDF traz o teto de **2025**, R$ 8.157,41 (Portaria Interministerial MPS/MF nº 6/2025, reajuste de 4,77%), e diz que a portaria "é publicada pelo Ministério da Economia". Hoje ela é **interministerial** (Previdência e Fazenda).
+- **Proporcionalidade (`Lei 8.212, art. 28, § 1º`; `RPS, art. 214, § 1º`):** se a **admissão, dispensa, afastamento ou falta** do empregado (o RPS inclui o **doméstico**) ocorrer no curso do mês, o salário de contribuição é **proporcional aos dias de trabalho efetivo**. Pode ficar abaixo do salário mínimo mensal sem violar o piso, porque o piso do empregado se mede também pelo valor **diário** (exemplo do PDF, p. 71: admitido em 16/4 com salário de R$ 2.000 contribui sobre R$ 1.000 naquele mês).
+- **Salário-base (`Lei 8.212, art. 29`):** a escala de salários-base, com classes, interstícios, progressão e regressão, valia para o antigo autônomo, empresário e facultativo. O art. 29 foi <mark>revogado pela Lei 9.876/1999</mark>; hoje o contribuinte individual contribui sobre a remuneração auferida e o facultativo sobre o valor declarado. O tópico ainda aparece no edital, mas o PDF não trata dele.
+
+> [!quote]- Texto literal: Lei 8.212/1991, art. 28, §§ 1º, 3º a 5º, e art. 29; RPS (Decreto 3.048/1999), art. 214, §§ 1º, 3º e 5º (Planalto, vigente)
+> **Lei 8.212/1991**
+> Art. 28. (...)
+> § 1º Quando a admissão, a dispensa, o afastamento ou a falta do empregado ocorrer no curso do mês, o salário-de-contribuição será proporcional ao número de dias de trabalho efetivo, na forma estabelecida em regulamento.
+> (...)
+> § 3º O limite mínimo do salário-de-contribuição corresponde ao piso salarial, legal ou normativo, da categoria ou, inexistindo este, ao salário mínimo, tomado no seu valor mensal, diário ou horário, conforme o ajustado e o tempo de trabalho efetivo durante o mês. (Redação dada pela Lei nº 9.528, de 10.12.97)
+> § 4º O limite mínimo do salário-de-contribuição do menor aprendiz corresponde à sua remuneração mínima definida em lei.
+> § 5º O limite máximo do salário-de-contribuição é de Cr$ 170.000,00 (cento e setenta mil cruzeiros), reajustado a partir da data da entrada em vigor desta Lei, na mesma época e com os mesmos índices que os do reajustamento dos benefícios de prestação continuada da Previdência Social.
+> (...)
+> Art. 29. O salário-base de que trata o inciso III do art. 28 é determinado conforme a seguinte tabela: (Revogado pela Lei nº 9.876, de 1999).
+>
+> **Decreto 3.048/1999 (RPS)**
+> Art. 214. (...)
+> § 1 Quando a admissão, a dispensa, o afastamento ou a falta do empregado, inclusive o doméstico, ocorrer no curso do mês, o salário-de-contribuição será proporcional ao número de dias efetivamente trabalhados, observadas as normas estabelecidas pelo Instituto Nacional do Seguro Social.
+> (...)
+> § 3º O limite mínimo do salário de contribuição corresponde: (Redação dada pelo Decreto nº 10.491, de 2020)
+> I - para os segurados contribuinte individual e facultativo, ao salário-mínimo, tomado no seu valor mensal; e (Redação dada pelo Decreto nº 10.491, de 2020)
+> II - para os segurados empregado, inclusive o doméstico, e trabalhador avulso, ao piso salarial legal ou normativo da categoria ou, inexistindo este, ao salário mínimo, tomado no seu valor mensal, diário ou horário, conforme o ajustado e o tempo de trabalho efetivo durante o mês. (Incluído pelo Decreto nº 3.265, de 1999)
+> (...)
+> § 5 O valor do limite máximo do salário-de-contribuição será publicado mediante portaria do Ministério da Previdência e Assistência Social, sempre que ocorrer alteração do valor dos benefícios.
+
+> [!tip]- Lupa didática — piso de quem tem patrão × piso de quem não tem
+> **Ideia em uma frase:** quem tem **patrão** (empregado, doméstico, avulso) tem piso **flexível** (piso da categoria, ou salário mínimo mensal, diário ou horário); quem **não tem** (contribuinte individual e facultativo) tem piso **rígido**: um salário mínimo mensal.
+>
+> | | Empregado, doméstico e avulso | Contribuinte individual e facultativo |
+> | --- | --- | --- |
+> | Piso | piso da categoria; sem ele, salário mínimo | salário mínimo |
+> | Medida do salário mínimo | mensal, diário ou horário | só mensal |
+> | Proporcional aos dias? | sim (admissão, dispensa, afastamento, falta) | não |
+> | Teto | o mesmo para todos (R$ 8.475,55 em 2026) | o mesmo |
+>
+> **Erro clássico (adaptada de Cespe PGE-PI 2014, `só pelo PDF`):** categoria com piso de R$ 1.800 fixado em acordo coletivo tem salário de contribuição mínimo de **R$ 1.800**, não de um salário mínimo.
+
+- **Ponte:** a tabela progressiva de 2026 (7,5% a 14%) já está em [[P2 - Direito Previdenciário#Contribuição previdenciária dos segurados: tabela progressiva, contribuinte individual (11% × 20% × 5%), facultativo, segurado especial e cláusula de arrependimento (Lei 8.212/1991, arts. 20, 21 e 25; EC 103/2019)]] · o 8,8% do empregador doméstico sobre o salário de contribuição, com piso e teto, em [[P2 - Direito Previdenciário#MEI, Simples Nacional (CPP e Anexo IV), Entidades Beneficentes (EBAS) e Empregador Doméstico (LC 123/2006; LC 150/2015; Lei 8.212/1991, art. 24)]].
 
 ## Arrecadação e recolhimento das contribuições
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
