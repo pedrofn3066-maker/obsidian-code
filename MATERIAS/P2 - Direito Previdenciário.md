@@ -324,7 +324,339 @@ status: esqueleto
 
 ## Empresa e empregador doméstico
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-- Ficha RFB/FGV (`nao-lido`): [[05 - Empresa, Empregador Doméstico e Financiamento da Seguridade Social (GILRAT, FAP, CPRB, EBAS)]]
+- Ficha RFB/FGV (`parcial`): [[05 - Empresa, Empregador Doméstico e Financiamento da Seguridade Social (GILRAT, FAP, CPRB, EBAS)]]
+
+### Financiamento constitucional da Seguridade Social: proibições, contribuições residuais, imunidade EBAS, diferenciações, tempo mínimo e CBS (CF, art. 195)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Financiamento por toda a sociedade (`CF, art. 195, caput` — literal recolhido na Nota 01):**
+  - **Forma direta:** arrecadação de **contribuições sociais** (incisos I a V e § 4º).
+  - **Forma indireta:** recursos provenientes dos **orçamentos da União, Estados, DF e Municípios** (receitas de Estados/DF/Municípios constam de seus próprios orçamentos e não integram o orçamento da União — § 1º).
+- **Proibição à PJ em débito (`CF, art. 195, § 3º`):** a pessoa jurídica em débito com o sistema da seguridade social **não pode contratar com o Poder Público** nem dele receber **benefícios ou incentivos fiscais ou creditícios**.
+- **Contribuições sociais residuais (`CF, art. 195, § 4º` c/c `art. 154, I`) — 5 requisitos cumulativos:**
+  1. Competência exclusiva da **União**;
+  2. Instituição por **lei complementar**;
+  3. **Não cumulativas**;
+  4. **Fato gerador novo** (distinto das demais contribuições sociais já discriminadas na CF);
+  5. **Base de cálculo nova** (distinta das demais contribuições sociais já discriminadas na CF).
+  - ⚠️ **Pegadinha clássica:** a vedação de bis in idem é em face de **outras contribuições sociais** — **não** há impedimento de a contribuição social residual ter o mesmo fato gerador ou base de cálculo de **impostos** (ex.: IPTU, IR), pois são espécies tributárias distintas!
+- **Preexistência de custeio / regra da contrapartida (`§ 5º`) e noventena (`§ 6º`):**
+  - Fonte de custeio **total** (nunca parcial) para criar, majorar ou estender benefício ou serviço.
+  - **Anterioridade nonagesimal (mitigada):** 90 dias contados da **publicação da lei** (prazo mínimo, sem anterioridade anual); segundo o **STF**, aplica-se apenas na **instituição ou majoração** (redução de alíquota pode valer de imediato).
+- **Imunidade das Entidades Beneficentes de Assistência Social — EBAS (`CF, art. 195, § 7º`):**
+  - Apesar de o texto constitucional usar a palavra *"isentas"*, trata-se de verdadeira **imunidade constitucional** (requisitos em lei complementar — `CTN, art. 14`: não distribuir patrimônio/rendas, aplicar integralmente os recursos no País nos objetivos institucionais e manter escrituração regular; hoje regulada pela `LC 187/2021`).
+- **Contribuições diferenciadas (`CF, art. 195, § 9º` — EC 103/2019):**
+  - **Alíquotas diferenciadas** permitidas nas contribuições do empregador/empresa (folha, receita/faturamento e lucro) em razão de: (a) atividade econômica; (b) utilização intensiva de mão de obra; (c) porte da empresa; ou (d) condição estrutural do mercado de trabalho.
+  - **Bases de cálculo diferenciadas** permitidas <mark>apenas sobre receita/faturamento e lucro</mark> (alíneas "b" e "c" do inciso I) — **nunca** sobre a folha de salários!
+- **Vedações de moratória, parcelamento, remissão e anistia (`CF, art. 195, § 11` — EC 103/2019):**
+  - Aplicam-se às contribuições sobre a **folha de salários** (`I, "a"`) e do **trabalhador/segurados** (`II`): **vedados** moratória e parcelamento em prazo **superior a 60 meses**, e (na forma de lei complementar) **remissão e anistia** de qualquer valor (EC 103/2019 retirou a fixação de montante mínimo).
+- **Não cumulatividade (`§ 12`):** lei definirá os setores em que as contribuições sobre receita/faturamento (`I, "b"`) e do importador (`IV`) serão não cumulativas.
+- **Competência reconhecida como tempo de contribuição (`CF, art. 195, § 14` — EC 103/2019):**
+  - Somente conta como tempo de contribuição ao RGPS a competência cuja contribuição seja **igual ou superior à mínima mensal** da categoria. Se ficar abaixo do mínimo no mês, o segurado pode: (1) **complementar**; (2) **utilizar excedente** de outra competência; ou (3) **agrupar** competências abaixo do mínimo — ⚠️ **todos esses ajustes só podem ser feitos dentro do mesmo ano civil** (não pode agrupar dezembro com janeiro do ano seguinte!).
+- **CBS — Contribuição sobre Bens e Serviços (`CF, art. 195, V e §§ 15–19` — EC 132/2023):**
+  - Instituída por **lei complementar**, mas pode ter **alíquota fixada em lei ordinária** (`§ 15`); segue o princípio da **neutralidade**, incide sobre bens materiais/imateriais/direitos/serviços e importações, com imunidade/crédito nas exportações (`§ 16`); **não integra sua própria base** nem a do IS, IBS, COFINS/PIS (`§ 17`); admite devolução (*cashback*) a pessoas físicas para reduzir desigualdades (`§ 18`), fora do cômputo da RCL (`§ 19`).
+
+> [!tip] Lupa didática — Contribuições Residuais (§ 4º) × Diferenciadas (§ 9º) × Tempo Mínimo (§ 14)
+> **Ideia em uma frase:** **residuais** não podem copiar outra *contribuição social* (mas podem copiar *imposto*); **base de cálculo diferenciada** só vale em *receita/faturamento e lucro* (nunca folha); **agrupamento/complementação** só vale dentro do *mesmo ano civil*.
+>
+> **Passo a passo para não cair em pegadinha:**
+> 1. Contribuição residual (`§ 4º`) com mesmo fato gerador do IPTU/IR? → **PODE** (imposto ≠ contribuição social).
+> 2. Base de cálculo diferenciada (`§ 9º`) sobre a **folha de salários**? → **ERRADO** (na folha só cabe alíquota diferenciada; BC diferenciada só em receita/faturamento e lucro).
+> 3. Agrupar competência de **dezembro/2025** com **janeiro/2026** (`§ 14`)? → **ERRADO** (só dentro do **mesmo ano civil**).
+>
+> **Erro clássico:** dizer que a contribuição residual não pode repetir fato gerador de imposto, ou que a EC 103/2019 liberou base de cálculo diferenciada sobre a folha.
+
+- **Ponte:** [[P2 - Direito Tributário#Contribuições especiais: seguridade, gerais, CIDE, corporativas e CPPS]] · [[P2 - Direito Previdenciário#Princípios constitucionais da Seguridade Social (V a VII) e solidariedade: equidade, diversidade da base de financiamento e gestão quadripartite (CF, arts. 194, parágrafo único, V a VII, 195 e 3º, I)]]
+
+> [!quote]- Texto literal — CF/1988, art. 195, §§ 3º, 7º, 8º, 12 e 15 a 19 (Planalto local, 2026-12-05)
+> § 3º A pessoa jurídica em débito com o sistema da seguridade social, como estabelecido em lei, não poderá contratar com o Poder Público nem dele receber benefícios ou incentivos fiscais ou creditícios. (Vide Medida Provisória nº 526, de 2011) (Vide Lei nº 12.453, de 2011) (Vide Emenda constitucional nº 106, de 2020)
+> § 7º São isentas de contribuição para a seguridade social as entidades beneficentes de assistência social que atendam às exigências estabelecidas em lei.
+> § 8º O produtor, o parceiro, o meeiro e o arrendatário rurais e o pescador artesanal, bem como os respectivos cônjuges, que exerçam suas atividades em regime de economia familiar, sem empregados permanentes, contribuirão para a seguridade social mediante a aplicação de uma alíquota sobre o resultado da comercialização da produção e farão jus aos benefícios nos termos da lei. (Redação dada pela Emenda Constitucional nº 20, de 1998)
+> § 12. A lei definirá os setores de atividade econômica para os quais as contribuições incidentes na forma dos incisos I, b; e IV do capu t, serão não-cumulativas. (Incluído pela Emenda Constitucional nº 42, de 19.12.2003) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+> § 15. A contribuição prevista no inciso V do caput poderá ter sua alíquota fixada em lei ordinária. (Incluído pela Emenda Constitucional nº 132, de 2023)
+> § 16. Aplica-se à contribuição prevista no inciso V do caput o disposto no art. 156-A, § 1º, I a VI, VIII, X a XIII, § 3º, § 5º, II a VI e IX, e §§ 6º a 11 e 13. (Incluído pela Emenda Constitucional nº 132, de 2023)
+> § 17. A contribuição prevista no inciso V do caput não integrará sua própria base de cálculo nem a dos tributos previstos nos arts. 153, VIII, 156-A e 195, I, "b", e IV, e da contribuição para o Programa de Integração Social de que trata o art. 239. (Incluído pela Emenda Constitucional nº 132, de 2023)
+> § 18. Lei estabelecerá as hipóteses de devolução da contribuição prevista no inciso V do caput a pessoas físicas, inclusive em relação a limites e beneficiários, com o objetivo de reduzir as desigualdades de renda. (Incluído pela Emenda Constitucional nº 132, de 2023)
+> § 19. A devolução de que trata o § 18 não será computada na receita corrente líquida da União para os fins do disposto nos arts. 100, § 15, 166, §§ 9º, 12 e 17, e 198, § 2º. (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+### Conceito previdenciário de Empresa, Equiparados a Empresa e Empregador Doméstico (Lei 8.212/1991, art. 15; RPS, art. 12)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Eixo da Q23 (AFRFB 2023 FGV, gab. E):** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q23]] — **pessoas físicas podem equiparar-se a empresa** na forma da `Lei 8.212/1991`, submetendo-se a encargos previdenciários análogos (ex.: contribuinte individual que contrata segurado e PF proprietária/dona de obra de construção civil).
+- **Conceito de Empresa (`Lei 8.212/1991, art. 15, I`; `RPS, art. 12, I` `só pelo PDF`):**
+  - A **firma individual** (empresário individual) ou **sociedade** (inclusive sociedade temporária ou EIRELI/SLU) que assume o risco de atividade econômica **urbana ou rural**, **com fins lucrativos ou não**, bem como os **órgãos e entidades da administração pública direta, indireta e fundacional**.
+  - ⚠️ **Pegadinha clássica (CESPE INSS 2022):** os órgãos e entidades da Administração Pública **não são "equiparados"** — são considerados **EMPRESAS** para fins previdenciários! E **não** é exigida finalidade lucrativa.
+- **Equiparados a Empresa (`Lei 8.212/1991, art. 15, parágrafo único`; `RPS, art. 12, parágrafo único` `só pelo PDF`):**
+  1. **Contribuinte individual**, em relação a segurado que lhe presta serviço (ex.: advogado autônomo com secretária e *office-boy* recolhe tanto como CI quanto como equiparado a empresa).
+  2. **Proprietário ou dono de obra de construção civil, quando pessoa física**, em relação a segurado que lhe presta serviço (ex.: PF que contrata mestre de obras e ajudante para reformar a própria casa — CESPE INSS 2015).
+  3. **Cooperativa, associação ou entidade de qualquer natureza ou finalidade**, inclusive a **missão diplomática** e a **repartição consular de carreiras estrangeiras**.
+  4. **Operador portuário e Órgão Gestor de Mão de Obra — OGMO** (`RPS, art. 12, parágrafo único, III`).
+- **Empregador Doméstico (`Lei 8.212/1991, art. 15, II`; `RPS, art. 12, II` `só pelo PDF`):**
+  - Exclusivamente **pessoa física ou família** (nunca PJ!) que admite a seu serviço, mediante remuneração, **sem finalidade lucrativa**, no **âmbito residencial**, **empregado doméstico** (trabalho contínuo **> 2 dias por semana**, subordinado, oneroso e pessoal).
+  - **Não é empresa nem equiparado a empresa** (inclusive se o contratante for diretor de empresa, desde que o trabalho seja no âmbito residencial sem fins lucrativos). Também **não** se torna segurado obrigatório do RGPS apenas por ser empregador doméstico (Q23 AFRFB 2023, distrator B).
+  - ⚠️ **Pegadinha clássica (CESPE INSS 2022):** caseiro/gestor contratado para fazenda de produção de leite e gado de corte para comércio local **NÃO** caracteriza empregador doméstico (há finalidade lucrativa!).
+
+> [!tip] Lupa didática — Empresa × Equiparado a Empresa × Empregador Doméstico (Q23 RFB 2023)
+> **Ideia em uma frase:** **Órgão público** é **Empresa** (nunca equiparado); **PF que contrata segurado como CI ou dono de obra** + **cooperativa/associação/missão diplomática/OGMO** são **Equiparados**; **PF/família sem fim lucrativo no lar (> 2 dias/sem)** é **Empregador Doméstico**.
+>
+> **Passo a passo (4 testes rápidos):**
+> 1. É órgão da União/Estado/Município, autarquia ou fundação? → **Empresa** (art. 15, I).
+> 2. É PF reformando a própria casa com pedreiros ou médico/advogado contratando secretária? → **Equiparado a empresa** (art. 15, parágrafo único — eixo da **Q23 FGV 2023**).
+> 3. É cooperativa, associação, sindicato, missão diplomática ou OGMO? → **Equiparado a empresa**.
+> 4. É PF/família contratando trabalho residencial **sem lucro** por > 2 dias/semana? → **Empregador doméstico** (contribuições distintas da empresa e **não** é segurado obrigatório por isso).
+>
+> **Erro clássico:** classificar órgão público como *equiparado*, exigir *finalidade lucrativa* no conceito de empresa, ou enquadrar caseiro de sítio/fazenda comercial como empregado doméstico.
+
+- **Ponte:** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q23]] · [[P2 - Direito Previdenciário#Arrecadação e recolhimento: obrigações das empresas, sub-rogação rural e demais contribuintes (Lei 8.212/1991, art. 30; RPS, art. 216)]]
+
+### Receitas da Seguridade Social, cobertura de déficit pela União, espécies de contribuições e bases de cálculo (Lei 8.212/1991, arts. 11 e 16; RPS, art. 214)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Composição do orçamento federal da Seguridade Social (`Lei 8.212/1991, art. 11` `só pelo PDF`):** (I) **Receitas da União**; (II) **Receitas das Contribuições Sociais**; (III) **Receitas de Outras Fontes**.
+- **Receitas da União e cobertura de déficit (`Lei 8.212/1991, art. 16` `só pelo PDF`):**
+  - A contribuição da União constitui-se de **recursos adicionais do Orçamento Fiscal**, fixados **obrigatoriamente na LOA**.
+  - **Cobertura de insuficiências financeiras (`art. 16, parágrafo único`):** a **União** é responsável pela cobertura de eventuais insuficiências financeiras da Seguridade Social decorrentes do pagamento de **benefícios de prestação continuada da Previdência Social**, na forma da LOA.
+  - ⚠️ **Pegadinhas clássicas (CESPE DPU 2016 / INSS 2015):** diante de déficit, o INSS **não** pode suspender benefícios temporariamente nem elevar alíquotas de contribuições — quem cobre o déficit é a **União**.
+- **Classificação das contribuições sociais:**
+  - **Divisão doutrinária:** (1) de **Seguridade Social** (saúde, assistência e previdência — `CF, art. 195`); (2) **Outras / Residuais** (`art. 195, § 4º`, via LC da União); (3) **Sociais Gerais** (outras áreas sociais, ex.: salário-educação e contribuições ao Sistema S).
+  - **Previdenciárias × Não Previdenciárias (`CF, art. 167, XI`):**
+    - **Previdenciárias (destinação exclusiva ao pagamento de benefícios do RGPS):** folha de salários das empresas (`art. 195, I, "a"`), contribuição dos **trabalhadores/segurados** (`art. 195, II`) e contribuição do **empregador doméstico** (FCC 2015).
+    - **Não Previdenciárias (financiam qualquer área — Saúde, Assistência ou Previdência):** faturamento/receita (COFINS/PIS), lucro (CSLL), concursos de prognósticos e importador de bens/serviços.
+- **Comparação das bases de cálculo e incidência do teto do RGPS (`RPS, arts. 200 e 214` `só pelo PDF`):**
+
+| Sujeito passivo | Base de cálculo (regra geral) | Sujeita a limite mínimo e teto do RGPS? |
+|---|---|---|
+| **Empregado, doméstico e avulso** | Remuneração mensal / registrada na CTPS (salário de contribuição) | **SIM** — mínimo: piso legal/normativo da categoria ou SM; máximo: teto publicado por Portaria Interministerial |
+| **Contribuinte individual e facultativo** | Remuneração auferida (CI) ou valor declarado (facultativo) | **SIM** — mínimo: salário mínimo; máximo: teto do RGPS |
+| **Segurado especial** | **Receita bruta da comercialização da produção rural** (`CF, art. 195, § 8º`) | **Diferenciada** (não usa salário de contribuição) |
+| **Empresa (patronal — regra geral)** | Total das remunerações pagas, devidas ou creditadas aos segurados a seu serviço | <mark>NÃO — sem limite mínimo nem máximo!</mark> |
+| **Empregador doméstico (patronal)** | **Salário de contribuição** do empregado doméstico a seu serviço | <mark>SIM — respeita limite mínimo e teto do RGPS!</mark> |
+
+- **Ponte:** [[P2 - Direito Previdenciário#Salário de contribuição]] · [[P1 - Direito Financeiro#- Dos orçamentos na CF 88 (Art. 163 ao Art. 169 da CF 88)]]
+
+> [!quote]- Texto literal — CF/1988, art. 167, XI (Planalto local, 2026-12-05)
+> Art. 167. São vedados:
+> XI - a utilização dos recursos provenientes das contribuições sociais de que trata o art. 195, I, a, e II, para a realização de despesas distintas do pagamento de benefícios do regime geral de previdência social de que trata o art. 201. (Incluído pela Emenda Constitucional nº 20, de 1998)
+
+### Contribuição previdenciária dos segurados: tabela progressiva, contribuinte individual (11% × 20% × 5%), facultativo, segurado especial e cláusula de arrependimento (Lei 8.212/1991, arts. 20, 21 e 25; EC 103/2019)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Empregado, empregado doméstico e trabalhador avulso (`Lei 8.212/1991, art. 20`; `EC 103/2019` `só pelo PDF`):**
+  - A partir de **março/2020** (respeitada a noventena da EC 103/2019), as alíquotas passaram a incidir de forma **progressiva por faixas** (antes eram não cumulativas de 8%/9%/11% sobre todo o SC): **7,5%**, **9%**, **12%** e **14%**, respeitados os limites mínimo e máximo (teto).
+  - *Faixas de referência citadas no PDF (`Portaria Interministerial MPS/MF 13/2026` — valores reajustados anualmente):* 7,5% até R$ 1.621,00 · 9% de R$ 1.621,01 a R$ 2.902,84 · 12% de R$ 2.902,85 a R$ 4.354,27 · 14% de R$ 4.354,28 até o teto de **R$ 8.475,55**. Valores acima do teto não sofrem desconto do segurado.
+- **Contribuinte Individual — CI (`Lei 8.212/1991, art. 21` `só pelo PDF`):**
+
+| Situação do Contribuinte Individual | Alíquota | Base de cálculo | Observação / pegadinha |
+|---|---|---|---|
+| **Regra geral** (por conta própria / PF / missão diplomática) | **20%** | Salário de contribuição (mín. SM a teto) | Dá direito a todas as aposentadorias (inclusive contagem recíproca) |
+| **Plano simplificado** (por conta própria, sem relação com empresa) | **11%** | **Salário mínimo** (fixo) | Exclui aposentadoria por tempo de contribuição / contagem recíproca (`art. 21, § 2º, I`) |
+| **MEI** (plano simplificado) | **5%** | **Salário mínimo** (fixo) | Exclusivo para o CI enquadrado como MEI |
+| **Presta serviço a empresa NÃO imune** | <mark>11%</mark> | Salário de contribuição (até teto) | Resultado da dedução de **45%** da patronal (20%), limitada a **9%** do SC (`20% − 9% = 11%`), descontada pela empresa |
+| **Presta serviço a empresa IMUNE (EBAS)** | <mark>20%</mark> | Salário de contribuição (até teto) | Sem dedução (a empresa imune não recolhe patronal), mas continua obrigada a descontar e recolher! |
+| **Via cooperativa de trabalho** (`ADI RFB 5/2015`) | **20%** | SC (ou 20% do frete bruto para condutor autônomo) | Intermediação de mão de obra |
+| **Associado a cooperativa de produção** | **11%** | Remuneração paga/creditada (mín. a teto) | Cooperativa detém meios de produção e desconta 11% |
+| **Condutor autônomo rodoviário / operador de máquinas** (`art. 28, § 11`) | **20%** | **20% do valor bruto do frete/serviço** (até teto) | Efetivo = 4% sobre o frete bruto (20% de 20%); quando atua por conta própria, ele mesmo recolhe até dia 15 |
+
+- **Segurado Facultativo (`Lei 8.212/1991, art. 21` `só pelo PDF`):** maior de **16 anos** sem atividade obrigatória (ato volitivo):
+  1. **20%** sobre o salário de contribuição declarado (mín. SM a teto).
+  2. **11%** sobre o **salário mínimo** (plano simplificado — exclui aposentadoria por tempo de contribuição).
+  3. **5%** sobre o **salário mínimo** — exclusivo para segurado facultativo **sem renda própria**, dedicado **exclusivamente ao trabalho doméstico no âmbito de sua residência**, pertencente a **família de baixa renda** (**CadÚnico** + renda mensal familiar de **até 2 salários mínimos**).
+- **Segurado Especial (`Lei 8.212/1991, art. 25` `só pelo PDF`):**
+  - **Não é isento** (CESPE CD 2014): contribui obrigatoriamente com **1,3%** sobre a **receita bruta da comercialização da produção rural** (`1,2%` + `0,1%` RAT — STF Pet. 8.140 excluiu referência à suspensão da RSF 15/2017).
+  - **Contribuição facultativa adicional:** pode recolher **20%** sobre SC declarado (SM a teto) para ter benefícios acima de 1 SM — ⚠️ **não o dispensa** da contribuição obrigatória de **1,3%** sobre a comercialização!
+  - **Atualização cadastral anual:** se não atualizar o cadastro até **30 de junho do ano subsequente**, só computa aquele ano se houver recolhimento previdenciário.
+  - **Súmula 5/TNU (`citada no PDF`):** trabalho rural por menor de **12 a 14 anos** até **24/07/1991** (Lei 8.213/91), comprovado, pode ser reconhecido para fins previdenciários.
+- **Cláusula de arrependimento (`Lei 8.212/1991, art. 21, § 3º` `só pelo PDF` — CESPE INSS 2015):** CI ou facultativo que optou por 11% ou 5% e deseja contar o tempo para aposentadoria por tempo de contribuição ou **contagem recíproca** deve complementar a diferença até **20%** sobre o **salário mínimo** da competência, **acrescida de juros moratórios (Selic)**.
+- **Contribuições abaixo do mínimo (`EC 103/2019`):** complementação, utilização de excedente de outra competência ou agrupamento de competências inferiores ao mínimo — **somente dentro do mesmo ano civil**.
+
+> [!tip] Lupa didática — Alíquotas do Contribuinte Individual (11% × 20% × 5% × 20% de 20%)
+> **Ideia em uma frase:** o CI paga **20%** quando ninguém paga patronal por ele (conta própria, **empresa imune**, cooperativa de trabalho) e **11%** quando há empresa/cooperativa de produção recolhendo patronal (ou no plano simplificado sobre 1 SM).
+>
+> **Passo a passo:**
+> 1. Prestou serviço a **empresa comum**? → empresa desconta **11%** (dedução de 45% da patronal, limite 9%).
+> 2. Prestou serviço a **empresa IMUNE (EBAS)**? → empresa imune desconta **20%** (sem dedução porque não há patronal!).
+> 3. **MEI**? → **5%** sobre 1 SM.
+> 4. **Freteiro autônomo** (`art. 28, § 11`)? → remuneração presumida = **20% do frete bruto**, e sobre ela incide a alíquota (por conta própria: 20% de 20%).
+>
+> **Erro clássico:** aplicar 11% quando o CI presta serviço a **entidade beneficente imune**, ou achar que o segurado especial que paga 20% facultativo fica dispensado do 1,3% sobre a produção.
+
+- **Ponte:** [[P2 - Direito Previdenciário#Salário de contribuição]] · [[P2 - Direito Previdenciário#Receitas da Seguridade Social, cobertura de déficit pela União, espécies de contribuições e bases de cálculo (Lei 8.212/1991, arts. 11 e 16; RPS, art. 214)]]
+
+### Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Eixo de Q18 e Q24 (AFRFB 2023 FGV):** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q18]] · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q24]]
+- **Contribuições patronais básicas sobre a folha (`Lei 8.212/1991, art. 22, I e III` `só pelo PDF` — SEM limite máximo/teto!):**
+  - **20%** sobre o total das remunerações **pagas, devidas ou creditadas** a **segurados empregados e trabalhadores avulsos** (incl. gorjetas, ganhos habituais em utilidades e adiantamentos de reajuste salarial — `paga` = entregue; `devida` = direito já adquirido ainda não pago; `creditada` = depositada/lançada).
+  - **20%** sobre o total das remunerações **pagas ou creditadas** a **contribuintes individuais** a seu serviço.
+  - **Adicional de +2,5% (= 22,5%) para instituições financeiras e equiparadas (`art. 22, § 1º`):** bancos (comerciais, investimento, desenvolvimento), caixas econômicas, financeiras, crédito imobiliário, corretoras/DTVMs, arrendamento mercantil, cooperativas de crédito, seguradoras, capitalização, agentes autônomos de seguros/crédito e entidades de previdência privada abertas/fechadas — incide sobre **empregados, avulsos e contribuintes individuais**.
+- **GILRAT / SAT — Riscos Ambientais do Trabalho (`Lei 8.212/1991, art. 22, II` `só pelo PDF` — Q18 e Q24 AFRFB 2023):**
+  - Financia aposentadoria especial e benefícios por incapacidade decorrentes de riscos ambientais do trabalho.
+  - **Alíquotas conforme grau de risco da atividade preponderante:** **1% (leve)** · **2% (médio)** · **3% (grave)**.
+  - **Base de incidência (`Q24, gab. A`):** incide <mark>APENAS sobre o total das remunerações de empregados e trabalhadores avulsos</mark> (⚠️ **NÃO** incide sobre **contribuintes individuais**!).
+  - **Atividade preponderante e apuração por estabelecimento (`Q24, distrator B`):** é a atividade que ocupa o **maior número de empregados e trabalhadores avulsos**; havendo empate no número de segurados, prevalece a de **maior grau de risco**. Em empresa com vários estabelecimentos e atividades, apura-se **em cada estabelecimento, individualmente** (`Súmula 351/STJ` — nunca somando todos os estabelecimentos!).
+  - **Autoenquadramento pela CNAE e competência da RFB (`Q18, gab. C`):** feito **mensalmente** pela empresa segundo a tabela da **CNAE (Anexo V do RPS)**. Se houver erro no autoenquadramento, a **RFB** corrige e lança de ofício o crédito — **sem** depender da Fiscalização do Trabalho nem do INSS, e **sem** exigir diligência física obrigatória no local de trabalho. O **STF (`RE 343.446`)** firmou que a definição dos graus de risco por regulamento **não** viola a legalidade tributária (`Q24, distrator C`). Também existe no meio rural/agroindústria (`Q24, distrator D`) e a concessão de benefício acidentário pelo INSS **não** se condiciona ao recolhimento patronal (`Q24, distrator E`).
+- **FAP — Fator Acidentário de Prevenção (`RPS, art. 202-A` `só pelo PDF`):**
+  - Multiplicador contínuo de <mark>0,5000 a 2,0000</mark> (4 casas decimais, critério de arredondamento na 4ª casa): pode **reduzir o RAT em até 50%** ou **aumentá-lo em até 100%** → **`RAT ajustado = RAT × FAP`** (faixa efetiva de **0,5% a 6%**).
+  - **Índice composto (metodologia aprovada pelo CNPS):**
+    - **Gravidade — peso 50%:** subdividida em pensão por morte / morte acidentária (**50%**), aposentadoria por incapacidade permanente (**30%**), auxílio por incapacidade temporária (**10%**) e auxílio-acidente (**10%**).
+    - **Frequência — peso 35%:** registros de acidentes ou benefícios acidentários.
+    - **Custo — peso 15%:** valores dos benefícios acidentários pagos ou devidos pela Previdência.
+- **Adicional GILRAT para custeio da Aposentadoria Especial (`Anexo IV do RPS` `só pelo PDF`):**
+  - Acréscimo de **+12%** (aposentadoria especial em **15 anos**), **+9%** (**20 anos**) ou **+6%** (**25 anos**) sobre o RAT ajustado — incide <mark>exclusivamente sobre a remuneração do segurado exposto às condições especiais</mark> (empregado ou avulso).
+  - **Cooperativa de produção:** o mesmo adicional de **12%, 9% ou 6%** acresce à contribuição patronal de 20% recolhida pela cooperativa sobre a remuneração do cooperado exposto.
+
+| Contribuição patronal (`Lei 8.212/91, art. 22`) | Alíquota | Empregados | Avulsos | Contribuintes Individuais |
+|---|---|---|---|---|
+| **Patronal básica** (empresas em geral) | **20%** (sem teto) | Sim | Sim | Sim |
+| **Adicional instituições financeiras** | **+2,5%** (= 22,5%) | Sim | Sim | Sim |
+| **GILRAT / SAT** (× FAP `0,5000`–`2,0000`) | **1% / 2% / 3%** | **Sim** | **Sim** | **NÃO** |
+| **Adicional aposentadoria especial** (15/20/25 anos) | **+12% / +9% / +6%** | **Só exposto** | **Só exposto** | Só cooperado de coop. produção |
+
+> [!tip] Lupa didática — GILRAT/SAT × FAP × Adicional Especial (Q18 e Q24 AFRFB 2023 FGV)
+> **Ideia em uma frase:** **GILRAT (1/2/3%)** olha a **CNAE preponderante por estabelecimento** só sobre **empregados e avulsos**; **FAP (0,5–2,0)** calibra o RAT pelo desempenho da empresa; **Adicional (12/9/6%)** incide **só** sobre a remuneração do trabalhador exposto.
+>
+> **Passo a passo (blindagem total contra Q18 e Q24 FGV 2023):**
+> 1. **Quem entra na base do GILRAT?** **Empregados e avulsos** — nunca contribuinte individual!
+> 2. **Como apura o grau de risco?** Pela atividade com mais empregados/avulsos **em cada estabelecimento** (`Súmula 351/STJ` — empate → maior risco), conforme **CNAE (Anexo V do RPS)**.
+> 3. **Quem autua e lança erro de enquadramento?** **RFB** (não INSS, não Fiscalização do Trabalho), sem exigir vistoria física prévia nem restringir a atividades insalubres.
+> 4. **Pesos do FAP:** **G-F-C = 50% – 35% – 15%** (e dentro de Gravidade: morte 50%, permanente 30%, temporária 10%, auxílio-acidente 10%).
+>
+> **Erro clássico:** somar todos os estabelecimentos da empresa para apurar risco preponderante, incluir contribuinte individual na base do RAT, ou dizer que o regulamento do RAT viola a legalidade tributária.
+
+- **Ponte:** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q18]] · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q24]] · [[P2 - Direito Previdenciário#Retenção de 11% (e 3,5% CPRB) na cessão de mão de obra e empreitada (Lei 8.212/1991, art. 31; RPS, art. 219; Súmula 425/STJ)]]
+
+### Contribuições patronais substitutivas e diferenciadas: Produtor Rural (PF e PJ), Agroindústria, Futebol Profissional e CPRB (Lei 8.212/1991, arts. 22, § 6º, 22-A e 25; Lei 8.870/1994; Lei 12.546/2011)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Ideia comum (PDF 5, p. 111–119):** quatro contribuintes trocam a patronal sobre a **folha de empregados e avulsos** (art. 22, **I** = 20% e **II** = RAT) por uma alíquota sobre a **receita bruta**. <mark>Nenhum deles substitui o inciso III</mark> (20% sobre **contribuintes individuais**) nem a contribuição sobre cooperados de cooperativa de trabalho.
+
+| Contribuinte | Base | Alíquota | Substitui (art. 22) | Fonte (Planalto) |
+| --- | --- | --- | --- | --- |
+| **Empregador rural PF** | receita bruta da comercialização da produção | **1,2% + 0,1% (RAT) = 1,3%** | I e II | Lei 8.212, art. 25 (redação da Lei 13.606/2018) |
+| **Produtor rural PJ** | receita bruta da comercialização da produção | **1,7% + 0,1% = 1,8%** | I e II | Lei 8.870/1994, art. 25 (redação da Lei 13.606/2018) |
+| **Agroindústria** | receita bruta da comercialização da produção | **2,5% + 0,1% = 2,6%** | I e II | Lei 8.212, art. 22-A |
+| **Associação com futebol profissional** | receita bruta de espetáculos, patrocínio, licenciamento de marcas, publicidade, propaganda e transmissão | **5%** | I e II | Lei 8.212, art. 22, §§ 6º a 11 |
+| **CPRB** (desoneração da folha) | receita bruta (menos vendas canceladas e descontos incondicionais) | 4,5% / 3% / 2% (art. 7º-A) e 2,5% / 1,5% / 1% (art. 8º-A) | **I e III** (não o II) | Lei 12.546/2011, arts. 7º a 9º-A |
+
+- **Empregador rural PF (art. 25):** é **equiparado a empresa** (art. 15) quando contrata. Integram a receita bruta parceria e meação, artesanato, turismo rural, produção dada em pagamento ou trocada e atividade artística (§ 10). <mark>Não</mark> integram: produção para **plantio ou reflorestamento** e animal para **reprodução, criação ou cobaia** (§ 12). **Opção pela folha** (§ 13): paga-se a contribuição sobre a folha de **janeiro** (ou a 1ª competência da atividade) e ela é <mark>irretratável no ano-calendário</mark>. STF: constitucional (RE 718.874). O 0,1% do RAT foi suspenso pela Resolução do Senado 15/2017, mas o STF (Pet 8.140) mandou excluir a referência à suspensão (p. 114).
+- **Consórcio simplificado de produtores rurais (art. 25-A):** equipara-se ao empregador rural PF; os integrantes são **solidários**.
+- **Produtor rural PJ (Lei 8.870, art. 25):** mesma lógica, mesma opção irretratável pela folha (§ 7º, desde 1º/1/2019, p. 116). Não alcança serviços prestados a terceiros (§ 5º).
+- **Agroindústria (art. 22-A):** produtor rural PJ que **industrializa** produção própria (ou própria e de terceiros). <mark>Não se aplica</mark> às **cooperativas** nem às agroindústrias de **piscicultura, carcinicultura, suinocultura e avicultura** (§ 4º), nem à de **florestamento e reflorestamento** para celulose ou transformação química da madeira (§ 6º). Serviços a terceiros seguem o art. 22 (§§ 2º e 3º).
+- **Exportação:** as três contribuições rurais **não incidem** sobre receita de exportação (CF, art. 149, § 2º, I; IN RFB 971/2009, art. 170, só pelo PDF).
+- **Futebol profissional (art. 22, §§ 6º a 11-A):** a **entidade promotora** desconta os 5% da renda do espetáculo e recolhe em <mark>até 2 dias úteis</mark> após o evento (§ 7º); a **patrocinadora** retém e recolhe os 5% do patrocínio, marcas, publicidade e transmissão, **sem dedução**, até o **dia 20** do mês seguinte (§ 9º, remetendo ao art. 30, I, "b"). Associação **sem** futebol profissional paga como empresa comum (§ 10). O regime vale só para as atividades ligadas à equipe de futebol (§ 11-A).
+- **CPRB (Lei 12.546):** <mark>facultativa</mark>; a opção se faz pelo pagamento da CPRB de **janeiro** (ou da 1ª competência com receita) e é **irretratável no ano** (art. 9º, § 13). Substitui os **20% de empregados, avulsos e contribuintes individuais** (art. 22, I e III), mas **não** o RAT nem as contribuições a terceiros (p. 124). Na cessão de mão de obra, a contratante retém <mark>3,5%</mark> (não 11%) da nota fiscal (art. 7º, § 6º).
+- ⚠️ **Divergência do PDF (p. 124–125):** o PDF diz que a CPRB vale "até 31 de dezembro de 2027" com as alíquotas cheias. Na lei vigente (Lei 14.973/2024), a **substituição total** acabou em **31/12/2024** (art. 7º, caput) e há uma **reoneração gradual** (art. 9º-A): <mark>2025</mark> = 80% da alíquota da CPRB + 25% dos 20% da folha; <mark>2026</mark> = **60% da CPRB + 50% da folha**; <mark>2027</mark> = 40% da CPRB + 75% da folha; o 13º salário fica fora da parcela da folha nesses anos (§ 1º). A partir de **1º/1/2028** volta a folha integral (as obras de construção civil ainda não encerradas também, art. 9º-B).
+
+> [!quote]- Texto literal: Lei 8.212/1991, arts. 22-A, caput e § 4º, e 25, caput, I, II e § 13; Lei 12.546/2011, art. 9º-A, II (Planalto, vigente)
+> **Lei 8.212, art. 22-A.** A contribuição devida pela agroindústria, definida, para os efeitos desta Lei, como sendo o produtor rural pessoa jurídica cuja atividade econômica seja a industrialização de produção própria ou de produção própria e adquirida de terceiros, incidente sobre o valor da receita bruta proveniente da comercialização da produção, em substituição às previstas nos incisos I e II do art. 22 desta Lei, é de: I - dois vírgula cinco por cento destinados à Seguridade Social; II - zero vírgula um por cento para o financiamento do benefício previsto nos arts. 57 e 58 da Lei nº 8.213, de 24 de julho de 1991, e daqueles concedidos em razão do grau de incidência de incapacidade para o trabalho decorrente dos riscos ambientais da atividade. (Incluído pela Lei nº 10.256, de 2001)
+> (...) § 4º O disposto neste artigo não se aplica às sociedades cooperativas e às agroindústrias de piscicultura, carcinicultura, suinocultura e avicultura.
+>
+> **Art. 25.** A contribuição do empregador rural pessoa física, em substituição à contribuição de que tratam os incisos I e II do art. 22, e a do segurado especial, referidos, respectivamente, na alínea a do inciso V e no inciso VII do art. 12 desta Lei, destinada à Seguridade Social, é de: (Redação dada pela Lei nº 10.256, de 2001)
+> I - 1,2% (um inteiro e dois décimos por cento) da receita bruta proveniente da comercialização da sua produção; (Redação dada pela Lei nº 13.606, de 2018)
+> II - 0,1% da receita bruta proveniente da comercialização da sua produção para financiamento das prestações por acidente do trabalho.
+> (...) § 13. O produtor rural pessoa física poderá optar por contribuir na forma prevista no caput deste artigo ou na forma dos incisos I e II do caput do art. 22 desta Lei, manifestando sua opção mediante o pagamento da contribuição incidente sobre a folha de salários relativa a janeiro de cada ano, ou à primeira competência subsequente ao início da atividade rural, e será irretratável para todo o ano-calendário.
+>
+> **Lei 12.546, art. 9º-A.** Nos exercícios de 2025 a 2027, as empresas referidas nos arts. 7º e 8º desta Lei poderão contribuir sobre o valor da receita bruta, excluídos as vendas canceladas e os descontos incondicionais concedidos, em substituição parcial às contribuições previstas nos incisos I e III do caput do art. 22 da Lei nº 8.212, de 24 de julho de 1991, sendo tributadas de acordo com as seguintes proporções: (Incluído pela Lei nº 14.973, de 2024)
+> (...) II – de 1º de janeiro até 31 de dezembro de 2026: a) 60% (sessenta por cento) das alíquotas previstas nos arts. 7º-A e 8º-A desta Lei; e b) 50% (cinquenta por cento) das alíquotas previstas nos incisos I e III do caput do art. 22 da Lei nº 8.212, de 24 de julho de 1991;
+
+> [!tip]- Lupa didática — o que cada regime substitui (e o que sobra)
+> **Ideia em uma frase:** rural, agroindústria e futebol trocam **I + II** (folha de empregados e o RAT); a CPRB troca **I + III** (folha de empregados e de contribuintes individuais) e deixa o RAT.
+>
+> **Passo a passo:**
+> 1. O contribuinte é rural PF, rural PJ, agroindústria ou clube com futebol profissional? Então paga sobre a receita e **ainda deve os 20% sobre CI** (inciso III).
+> 2. É empresa na CPRB? Então os 20% de empregados e de CI viram receita, mas o **RAT (1/2/3% × FAP)** e os **terceiros** continuam sobre a folha.
+> 3. Quem contrata cessão de mão de obra de empresa na CPRB retém **3,5%**, não 11%.
+> 4. Em 2026 a CPRB é **híbrida**: 60% da alíquota sobre a receita + metade dos 20% sobre a folha.
+>
+> **Erro clássico:** dizer que a CPRB substitui o RAT, ou que o clube de futebol não paga nada sobre os autônomos que contrata. *Exemplo ilustrativo (sem lastro):* um clube com futebol profissional que paga R$ 10 mil a um fisioterapeuta autônomo deve R$ 2 mil (20%) sobre essa remuneração, além dos 5% sobre a renda dos jogos.
+
+- **Ponte:** [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] (os incisos I, II e III substituídos) · [[P2 - Direito Previdenciário#Retenção de 11% (e 3,5% CPRB) na cessão de mão de obra e empreitada (Lei 8.212/1991, art. 31; RPS, art. 219; Súmula 425/STJ)]] (a retenção de 3,5%) · [[P2 - Direito Previdenciário#Arrecadação e recolhimento: obrigações das empresas, sub-rogação rural e demais contribuintes (Lei 8.212/1991, art. 30; RPS, art. 216)]] (quem recolhe a contribuição rural: sub-rogação do adquirente)
+
+### MEI, Simples Nacional (CPP e Anexo IV), Entidades Beneficentes (EBAS) e Empregador Doméstico (LC 123/2006; LC 150/2015; Lei 8.212/1991, art. 24)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **MEI (LC 123, arts. 18-A e 18-C; PDF 5, p. 126–130):**
+  - **Quem é:** empresário individual optante pelo Simples com receita bruta de até <mark>R$ 81.000,00</mark> no ano anterior (no início de atividade, R$ 6.750,00 por mês, art. 18-A, §§ 1º e 2º), sem participar de outra empresa e com no máximo **um empregado**.
+  - **O empregado (art. 18-C):** **um só**, ganhando **1 salário mínimo ou o piso da categoria**. No afastamento legal dele, pode contratar **outro** até cessar o afastamento (§ 2º; o Planalto remete à LC 238/2026, não conferida). Não pode contratar o **cônjuge ou companheiro** (IN INSS 77/2015, só pelo PDF).
+  - **Contribuições:** patronal única de <mark>3% sobre o salário de contribuição do empregado</mark> (art. 18-C, § 1º, III) + **retém e recolhe** a do empregado (§ 1º, I) + a **própria**, como contribuinte individual: **5% do salário mínimo** (plano simplificado, sem aposentadoria por tempo de contribuição) ou complementação até **20%** (p. 129–130).
+  - **Isenções (art. 18-A, § 3º, VI):** IRPJ, IPI, CSLL, Cofins, PIS e CPP (ressalvado o art. 18-C).
+  - **Benefício em curso:** auxílio por incapacidade temporária ou salário-maternidade que cobre o **mês inteiro** dispensa a contribuição do MEI naquele mês (p. 128). Formalizar-se como MEI **suspende** a aposentadoria por incapacidade permanente e pode suspender o seguro-desemprego; não corta de imediato o BPC nem o Bolsa Família (p. 127).
+- **Empregador doméstico × MEI (Lei 8.212, art. 24, p. u.):** havendo relação de emprego doméstico, o empregador <mark>não pode contratar MEI</mark>; se contratar, responde por todas as obrigações trabalhistas, tributárias e previdenciárias.
+- **Simples Nacional (CF, art. 179; LC 123, arts. 3º, 13 e 18, § 5º-C; p. 130–133):**
+  - **Limites:** ME até **R$ 360.000,00**; EPP acima disso até **R$ 4.800.000,00** de receita bruta anual.
+  - **CPP no DAS:** a regra é a **CPP** (20% + RAT + 20% sobre CI) ir dentro do documento único (art. 13, VI), com <mark>dispensa das contribuições a terceiros</mark> (Sistema S, salário-educação).
+  - **Exceção — Anexo IV (art. 18, § 5º-C):** recolhem a CPP **fora do DAS, sobre a folha**: (I) **construção** de imóveis e obras de engenharia, inclusive subempreitada, projetos, **paisagismo** e **decoração de interiores**; (VI) **vigilância, limpeza ou conservação**; (VII) <mark>serviços advocatícios</mark>.
+  - Optante pelo Simples **continua obrigada a reter e recolher** a contribuição dos segurados a seu serviço (p. 132).
+- **EBAS (CF, art. 195, § 7º; p. 133–134):** a CF fala em "isenção", mas é <mark>imunidade</mark>. Pelo STF (RE 566.622, Tema 32), os requisitos têm de estar em **lei complementar**; o PDF aplica o **CTN, art. 14** (não distribuir patrimônio ou renda; aplicar tudo no País; escrituração regular). A entidade imune **continua obrigada a reter e recolher** a contribuição dos segurados.
+- ⚠️ **Divergência do PDF (p. 133):** o PDF cita o "art. 29 da Lei 12.101/2009". Essa lei foi **revogada** pela **LC 187/2021**, que hoje disciplina a certificação e os requisitos das beneficentes (a LC 187 não foi conferida aqui; ver a nota do Lote A).
+- **Empregador doméstico (Lei 8.212, art. 24; LC 150, arts. 34 e 35; p. 135–143):**
+  - **Previdenciária:** <mark>8% + 0,8% (seguro de acidente) = 8,8%</mark> sobre o **salário de contribuição** do doméstico, ou seja, **com piso e teto** (no exemplo do PDF, teto de 2025: R$ 8.157,41). ⚠️ Assertiva que diga "sobre a **remuneração**" está errada (p. 135); a empresa, ao contrário, paga sobre a remuneração **sem teto**.
+  - **Simples Doméstico (LC 150, art. 34):** no mesmo documento vão a contribuição do empregado (retida), os 8,8% patronais, **8% de FGTS**, **3,2%** da indenização compensatória (art. 22 da LC 150) e o IRRF, se houver. FGTS e os 3,2% **não** são contribuição previdenciária.
+  - **Prazo:** <mark>até o dia 20</mark> do mês seguinte, antecipando-se se não houver expediente bancário (Lei 8.212, art. 30, V, redação da **Lei 14.438/2022**).
+- ⚠️ **Atenção ao texto da LC 150:** o art. 35 da LC 150, no Planalto, **ainda diz "até o dia 7"**. O dia 20 vem da Lei 8.212, art. 30, V (Lei 14.438/2022); o PDF (p. 136) registra que a mudança só produz efeitos a partir do início da arrecadação pelos novos serviços digitais de guia. Na prova, fique com **dia 20** para as contribuições previdenciárias.
+
+> [!quote]- Texto literal: LC 123/2006, arts. 18, § 5º-C, e 18-C, § 1º; Lei 8.212/1991, art. 24 (Planalto, vigente)
+> **LC 123, art. 18, § 5º-C.** Sem prejuízo do disposto no § 1º do art. 17 desta Lei Complementar, as atividades de prestação de serviços seguintes serão tributadas na forma do Anexo IV desta Lei Complementar, hipótese em que não estará incluída no Simples Nacional a contribuição prevista no inciso VI do caput do art. 13 desta Lei Complementar, devendo ela ser recolhida segundo a legislação prevista para os demais contribuintes ou responsáveis: I - construção de imóveis e obras de engenharia em geral, inclusive sob a forma de subempreitada, execução de projetos e serviços de paisagismo, bem como decoração de interiores; (...) VI - serviço de vigilância, limpeza ou conservação. VII - serviços advocatícios. (Incluído pela Lei Complementar nº 147, de 2014)
+>
+> **LC 123, art. 18-C, § 1º** Na hipótese referida no caput, o MEI: I - deverá reter e recolher a contribuição previdenciária relativa ao segurado a seu serviço na forma da lei, observados prazo e condições estabelecidos pelo CGSN; II - é obrigado a prestar informações relativas ao segurado a seu serviço, na forma estabelecida pelo CGSN; e III - está sujeito ao recolhimento da contribuição de que trata o inciso VI do caput do art. 13, calculada à alíquota de 3% (três por cento) sobre o salário de contribuição previsto no caput, na forma e prazos estabelecidos pelo CGSN.
+>
+> **Lei 8.212, art. 24.** A contribuição do empregador doméstico incidente sobre o salário de contribuição do empregado doméstico a seu serviço é de: (Redação dada pela Lei nº 13.202, de 2015) I - 8% (oito por cento); e II - 0,8% (oito décimos por cento) para o financiamento do seguro contra acidentes de trabalho.
+> Parágrafo único. Presentes os elementos da relação de emprego doméstico, o empregador doméstico não poderá contratar microempreendedor individual de que trata o art. 18-A da Lei Complementar nº 123, de 14 de dezembro de 2006, sob pena de ficar sujeito a todas as obrigações dela decorrentes, inclusive trabalhistas, tributárias e previdenciárias. (Incluído pela Lei nº 12.470, de 2011)
+>
+> **CF, art. 179.** A União, os Estados, o Distrito Federal e os Municípios dispensarão às microempresas e às empresas de pequeno porte, assim definidas em lei, tratamento jurídico diferenciado, visando a incentivá-las pela simplificação de suas obrigações administrativas, tributárias, previdenciárias e creditícias, ou pela eliminação ou redução destas por meio de lei.
+
+> [!tip]- Lupa didática — Anexo IV × Súmula 425/STJ e a base do doméstico
+> **Ideia em uma frase:** a lista do Anexo IV decide **onde** a CPP é paga (fora do DAS); ela não decide se há **retenção de 11%**.
+>
+> **Passo a passo:**
+> 1. Empresa do Simples em atividade do **Anexo IV** (obra, vigilância, limpeza, conservação, **advocacia**) → paga a CPP sobre a folha, fora do DAS.
+> 2. Retenção de 11% na cessão de mão de obra: pela Súmula 425/STJ, a optante do Simples **em regra não sofre** a retenção; a exceção são as atividades do Anexo IV prestadas por **cessão de mão de obra ou empreitada** (construção, vigilância, limpeza e conservação). A **advocacia** está no Anexo IV, mas não é cessão de mão de obra: paga a CPP pela folha e **não** sofre retenção.
+> 3. Doméstico: 8,8% sobre o **salário de contribuição** (com teto), nunca sobre a remuneração cheia.
+> 4. MEI com empregado: **3%** patronal, não 20%.
+>
+> **Erro clássico:** dizer que toda optante do Simples está livre da CPP, que o doméstico paga 8,8% sobre a remuneração total, ou que o prazo do doméstico ainda é o dia 7.
+
+- **Ponte:** [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]] (a CPP dentro do Simples) · [[P2 - Direito Tributário#Do MEI na LC 123 (arts. 18-A a 18-F da LC nº 123/2006)]] · [[P2 - Direito Previdenciário#Retenção de 11% (e 3,5% CPRB) na cessão de mão de obra e empreitada (Lei 8.212/1991, art. 31; RPS, art. 219; Súmula 425/STJ)]] · [[P2 - Direito Previdenciário#Financiamento constitucional da Seguridade Social: proibições, contribuições residuais, imunidade EBAS, diferenciações, tempo mínimo e CBS (CF, art. 195)]] (a imunidade das EBAS no art. 195, § 7º) · [[P2 - Direito Previdenciário#Prazos de recolhimento, antecipação × prorrogação, recolhimento trimestral e valor mínimo (Lei 8.212/1991, art. 30; Lei 14.438/2022)]] (o dia 20 do doméstico)
+
+### Contribuições sociais não previdenciárias (COFINS, CSLL, PIS/PASEP, Importação e Prognósticos) e Receitas de Outras Fontes (Lei 8.212/1991, art. 27; CF, art. 243, parágrafo único)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **O que são (PDF 5, p. 143):** contribuições que financiam **qualquer** área da seguridade (saúde, assistência e previdência), e não só benefícios: sobre **faturamento** (Cofins, PIS), sobre o **lucro** (CSLL), sobre **concursos de prognósticos** e do **importador** de bens e serviços (CF, art. 195, I, "b" e "c", III e IV). A teoria de cada tributo mora na Legislação Tributária Federal; aqui vai só o que o PDF de Previdenciário cobra.
+
+| Contribuição | Pontos do PDF 5 | Onde estudar |
+| --- | --- | --- |
+| **Cofins** | fato gerador = total das receitas; **7,6%** (não cumulativa, Lei 10.833) e **3%** (cumulativa, Lei 9.718); <mark>ICMS fora da base</mark> (RE 574.706); não incide sobre exportação, serviço a residente no exterior com ingresso de divisas e venda a comercial exportadora; MEI não paga (p. 144–147) | [[P2 - Legislação Tributária Federal#PIS e COFINS]] |
+| **CSLL** | base = resultado antes da provisão do IR; alíquotas (p. 148–149) | [[P2 - Legislação Tributária Federal#CSLL: alíquotas, adicional, apuração e deduções (Lei 7.689/1988, art. 3º; LC 105/2001, art. 1º, § 1º)]] |
+| **PIS/Pasep** | **0,65%** cumulativo; **1,65%** não cumulativo; <mark>1% da folha</mark> nas entidades sem fins lucrativos; **1%** das receitas correntes e transferências nas PJ de direito público; financia **seguro-desemprego e abono** (p. 149–151) | [[P2 - Legislação Tributária Federal#PIS e COFINS]] |
+| **PIS/Cofins-Importação** (Lei 10.865/2004; CF, art. 195, IV) | bens: base = **valor aduaneiro**, **2,1% + 9,65%**; serviços: base = valor remetido antes do IR, mais ISS e as próprias contribuições, **1,65% + 7,6%**; contribuintes e responsáveis solidários (p. 152–155) | [[P2 - Legislação Tributária Federal#PIS e COFINS]] |
+| **Prognósticos** (CF, art. 195, III; Lei 8.212, art. 26) | base = receita dos concursos de prognósticos, sorteios e loterias; alíquota = percentual vinculado à seguridade em cada modalidade lotérica, definido em lei (p. 156–157) | — |
+
+- **Súmula 659/STF:** é legítima a cobrança de **Cofins, PIS e Finsocial** sobre energia elétrica, telecomunicações, derivados de petróleo, combustíveis e minerais. A imunidade do art. 155, § 3º, da CF vale só para **impostos**.
+- ⚠️ **Divergência do PDF (p. 148–149):** as alíquotas da CSLL do PDF são de **2021–2022** (20%/15% e 25%/20%, com a MP 1.115/2022). As vigentes (LC 224/2025: 20% bancos; 15% seguros e afins; 12% e 17,5% até 2027) estão no `###` da CSLL linkado na tabela.
+- **Receitas de outras fontes (Lei 8.212, art. 27; p. 158–167):**
+
+| Inciso | Receita | Detalhe que a banca troca |
+| --- | --- | --- |
+| I | multas, atualização monetária e juros moratórios | a **atualização monetária** não é mais devida desde a competência **01/1995** (p. 158) |
+| II | remuneração por arrecadação, fiscalização e cobrança prestadas a **terceiros** | a RFB retém <mark>3,5%</mark> do arrecadado para terceiros (Sistema S, salário-educação), creditados ao **FUNDAF** (Lei 11.457/2007, art. 3º, só pelo PDF) |
+| III | prestação de outros serviços, fornecimento ou arrendamento de bens | ex.: locação de imóvel da seguridade |
+| IV | demais receitas patrimoniais, industriais e financeiras | ex.: venda de imóvel, aplicações |
+| V | doações, legados, subvenções e outras receitas eventuais | — |
+| VI | <mark>50%</mark> dos valores do **art. 243, p. u., da CF** | bens confiscados do **tráfico de drogas** e do **trabalho escravo** |
+| VII | <mark>40%</mark> do resultado dos **leilões de bens apreendidos pela Receita Federal** | (contrabando, descaminho); a FGV/Cespe troca por 50% |
+| VIII | outras receitas previstas em lei específica | rol **exemplificativo** |
+| p. u. | até **40%** do prêmio do **SPVAT** destinado ao SUS, por decreto | redação da **LC 207/2024** |
+
+- ⚠️ **Divergência do PDF (p. 166):** o PDF transcreve a redação antiga do parágrafo único (**DPVAT**, seguradoras repassam **50%**). No Planalto, a redação vigente é a da **LC 207/2024**: o agente operador do **SPVAT** "poderá repassar" **até 40%**, em percentual fixado por decreto. Não conferi se a LC 211/2024 (que mexeu no SPVAT) alterou esse parágrafo: conferir antes da prova.
+
+> [!quote]- Texto literal: Lei 8.212/1991, art. 27; CF, art. 243, parágrafo único (Planalto, vigente)
+> **Lei 8.212, art. 27.** Constituem outras receitas da Seguridade Social: I - as multas, a atualização monetária e os juros moratórios; II - a remuneração recebida por serviços de arrecadação, fiscalização e cobrança prestados a terceiros; III - as receitas provenientes de prestação de outros serviços e de fornecimento ou arrendamento de bens; IV - as demais receitas patrimoniais, industriais e financeiras; V - as doações, legados, subvenções e outras receitas eventuais; VI - 50% (cinqüenta por cento) dos valores obtidos e aplicados na forma do parágrafo único do art. 243 da Constituição Federal; VII - 40% (quarenta por cento) do resultado dos leilões dos bens apreendidos pelo Departamento da Receita Federal; VIII - outras receitas previstas em legislação específica.
+> Parágrafo único. O agente operador do Seguro Obrigatório para Proteção de Vítimas de Acidentes de Trânsito (SPVAT) poderá repassar à Seguridade Social percentual, a ser estabelecido em decreto do Presidente da República, de até 40% (quarenta por cento) do valor total do prêmio recolhido e destinado ao Sistema Único de Saúde (SUS), para custeio da assistência médico-hospitalar dos segurados vitimados em acidentes de trânsito. (Redação dada pela Lei Complementar nº 207, de 2024)
+>
+> **CF, art. 243, parágrafo único.** Todo e qualquer bem de valor econômico apreendido em decorrência do tráfico ilícito de entorpecentes e drogas afins e da exploração de trabalho escravo será confiscado e reverterá a fundo especial com destinação específica, na forma da lei. (Redação dada pela Emenda Constitucional nº 81, de 2014)
+
+- **Ponte:** [[P2 - Direito Previdenciário#Receitas da Seguridade Social, cobertura de déficit pela União, espécies de contribuições e bases de cálculo (Lei 8.212/1991, arts. 11 e 16; RPS, art. 214)]] (o art. 11, que lista as receitas) · [[P2 - Legislação Tributária Federal#PIS e COFINS]] · [[P2 - Legislação Tributária Federal#CSLL: base constitucional, princípios, contribuintes e imunidades (CF, art. 195, I, c, §§ 6º e 7º; Lei 7.689/1988, arts. 1º, 4º e 6º)]]
 
 ## Salário de contribuição
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
