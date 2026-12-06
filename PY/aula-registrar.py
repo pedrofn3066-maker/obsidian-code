@@ -119,7 +119,7 @@ def link(h):
 
 
 def achar_nota(nome):
-    for pasta in ("MATERIAS", "SEFAZ RS"):
+    for pasta in ("MATERIAS", "Detalhes/SEFAZ RS"):
         p = VAULT / pasta / f"{nome}.md"
         if p.exists():
             return p

@@ -11,7 +11,7 @@ Paths relativos à raiz do cofre (`nexus/`). Somente leitura. Use **depois** que
 
 ## Passo 1 — conferir o lastro no cofre
 
-1. Busque o dispositivo/conceito cobrado em `MATERIAS/`, `SEFAZ RS/` e `wiki/`:
+1. Busque o dispositivo/conceito cobrado em `MATERIAS/`, `Detalhes/SEFAZ RS/` e `wiki/`:
    ```bash
    grep -rniE --include='*.md' 'termo.{1,2}chave' MATERIAS "SEFAZ RS" wiki | cut -c1-160
    ```

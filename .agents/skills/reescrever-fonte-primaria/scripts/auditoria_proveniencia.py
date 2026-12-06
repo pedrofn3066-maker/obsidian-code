@@ -37,7 +37,7 @@ NOTAS_PADRAO = [
     "MATERIAS/P2 - Tecnologia da Informação.md",
     "MATERIAS/P2 - Fluência de Dados CD.md",
     "MATERIAS/P2 - Fluência de Dados BD.md",
-    "SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md",
+    "Detalhes/SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md",
 ]
 
 TERC = re.compile(

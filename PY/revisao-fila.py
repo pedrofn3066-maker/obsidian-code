@@ -40,11 +40,8 @@ af = carregar_modulo("aula_fila", "aula-fila.py")
 
 
 def pares_do_rs():
-    """Cada nota de MATERIAS/ uma vez, mais a LTE do RS (que mora em SEFAZ RS/)."""
-    stems = [s for s in pd.stems_materias() if s not in VAZIA and not s.endswith("(BA)")]
-    if LTE_RS not in stems:
-        stems.append(LTE_RS)
-    return stems
+    """Cada nota de MATERIAS/ uma vez. A LTE do RS saiu em 05/12/2026 (arquivada em Detalhes/SEFAZ RS/)."""
+    return [s for s in pd.stems_materias() if s not in VAZIA and not s.endswith("(BA)") and not s.endswith("(RS)")]
 
 
 def headings_de_revisar(hoje):
@@ -74,7 +71,7 @@ def headings_de_revisar(hoje):
 def conceitos_da_aula(hoje):
     """Conceitos do log da /aula: (voltam, dominados_vencem, ilusoes, reincidentes)."""
     linhas = af.rv.indexar_aula()
-    linhas = [r for r in linhas if r["nota"] not in af.NOTAS_SANTOS]
+    linhas = [r for r in linhas if r["nota"] not in af.NOTAS_SANTOS and not r["nota"].lower().endswith("(rs)")]
     conceitos = [af.avaliar(c, hoje) for c in af.agrupar(linhas)]
     venc = [c for c in conceitos if not c["dominado"] and c["venc"] <= hoje]
     voltam = [c for c in venc if c["errou_antes"]]
@@ -84,7 +81,7 @@ def conceitos_da_aula(hoje):
     com_aula = {(c["nota"], c["head"]) for c in conceitos}
     reinc = []
     for chave, g in af.erros_do_caderno(hoje).items():
-        if chave[0] in af.NOTAS_SANTOS or chave in com_aula or len(g["erros"]) < 2:
+        if chave[0] in af.NOTAS_SANTOS or str(chave[0]).lower().endswith("(rs)") or chave in com_aula or len(g["erros"]) < 2:
             continue
         reinc.append((len(g["erros"]), max(e["data"] for e in g["erros"]), g))
     reinc.sort(key=lambda x: (-x[0], -x[1].toordinal()))
@@ -141,7 +138,7 @@ def montar(hoje, maximo):
          "no começo e lê este painel. Cada linha é um heading ou um conceito, não a matéria inteira.", "",
          "Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda vencida, esquecimento pelo "
          "`dom`, com o remédio do `erro_tipo`) e a **fila da /aula** (`PY/aula-fila.py`: o que volta hoje, ilusão de "
-         "saber, dominados que vencem). Só RS; Santos e Bahia ficam de fora.", "",
+         "saber, dominados que vencem). Só as notas de MATERIAS/; RS, Santos e Bahia ficam de fora.", "",
          f"**Hoje ({hoje.strftime('%d/%m/%Y')}):** {len(ilusoes)} ilusão(ões) de saber · {len(reler)} tópico(s) para "
          f"reler · {len(refazer)} para refazer · {len(esquec)} por esquecimento · {len(voltam)} conceito(s) voltam "
          f"hoje · {len(dom_vencem)} dominado(s) vencem.", ""]

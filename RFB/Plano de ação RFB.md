@@ -48,3 +48,12 @@ Ordem de trabalho da migração SEFAZ-RS (FCC) → RFB (FGV). Painel em [[RFB]].
 - [x] Skills na régua FGV (`_shared/banca-alvo.md`, 14 skills) e scripts com `PY/banca_alvo.py` (plano-dia, aula-registrar, banco-questoes, simulado-banco) ✅ 2026-12-05
 - [ ] `/simulado`: repartição de matérias pelo formato RFB (hoje CE 2026), quando o edital sair
 - [ ] Provas FGV fiscais anteriores (SEFAZ-MG 2023, SEFAZ-AM 2022, SEFAZ-ES 2021 e outras) para o banco
+
+## Fase 3: arquivar o SEFAZ-RS (05/12/2026)
+
+- [x] Pasta `SEFAZ RS/` movida para `Detalhes/SEFAZ RS/` (nota da LTE do RS com a LTE nacional, Estatuto, painel, plano e `Meta Guruja`); tag `arquivo-sefaz-rs` continua ✅ 2026-12-05
+- [x] Grade do RS e suas datas tiradas de `Painel/Slots (Grade Semanal).md` para [[Grade semanal SEFAZ-RS]] (o plano só a lê para datas anteriores à RFB) ✅ 2026-12-05
+- [x] Seções do RS da `Agenda.md` levadas para [[Agenda do RS (arquivada)]] ✅ 2026-12-05
+- [x] Plano do dia, Fila de revisão, Agenda de releitura, insumos de questão, simulado, `Matérias.base`, `MATERIAS.md` e QuestFlow (id 193) sem o RS; Meta Guruja desligada no plano ✅ 2026-12-05
+- [x] Scripts de histórico e skills apontando para `Detalhes/SEFAZ RS/` ✅ 2026-12-05
+- [ ] Enviar a tag `arquivo-sefaz-rs` ao GitHub (só com o pedido do Pedro)

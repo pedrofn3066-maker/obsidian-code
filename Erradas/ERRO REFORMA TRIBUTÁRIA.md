@@ -953,7 +953,7 @@ tags:
 > >
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Reforma Tributária#Momento de ocorrência do fato gerador (art. 10)]]
-> > > **Fonte:** `MATERIAS/P2 - Reforma Tributária.md:1214` e `:1263-1264` · `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:970`
+> > > **Fonte:** `MATERIAS/P2 - Reforma Tributária.md:1214` e `:1263-1264` · `Detalhes/SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:970`
 >
 > > [!question]- 16/11 17:54 · Reforma Tributária · Treino de recolhimento pelo adquirente pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — excedente vai ao contribuinte em até 3 dias úteis
 > > O adquirente do regime regular paga o fornecedor por um instrumento que não permite a segregação e recolhe o IBS e a CBS da operação. O valor que ele recolheu
@@ -1113,7 +1113,7 @@ tags:
 > >
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Reforma Tributária#Local da operação (art. 11)]] · ponte: [[P2 - Legislação Tributária Estadual (RS)#- Lei Complementar nº 87/96]]
-> > > **Fonte:** `MATERIAS/P2 - Reforma Tributária.md:1178-1179` e `:1129`; `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:4747`.
+> > > **Fonte:** `MATERIAS/P2 - Reforma Tributária.md:1178-1179` e `:1129`; `Detalhes/SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:4747`.
 
 ### 13/11
 

@@ -11,7 +11,7 @@ nota_propria:
 # Disc. 16 · IPVA: alíquota por uso, veículo importado e EC 132
 
 > [!info]- Ponte
-> - [[SEFAZ RS/P2 - Legislação Tributária Estadual (RS)#- IPVA: jurisprudência e EC 132 (herdada da antiga nota da Bahia)]]: jurisprudência e EC 132
+> - [[Detalhes/SEFAZ RS/P2 - Legislação Tributária Estadual (RS)#- IPVA: jurisprudência e EC 132 (herdada da antiga nota da Bahia)]]: jurisprudência e EC 132
 > - [[P2 - Direito Tributário#10. ITCMD e IPVA (art. 155, I e III, CF)]]: IPVA na CF
 
 ## Enunciado

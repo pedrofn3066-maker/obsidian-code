@@ -14,7 +14,7 @@ O desenho é gerado por `PY/mapa-excalidraw.py` a partir de um JSON (formato no 
 Quatro ramos, pelo que o Pedro indicou:
 
 - **erros** — "mapa dos meus erros de X": a matéria inteira ou um tema dentro dela.
-- **tema** — um heading de `MATERIAS/` (ou da nota da LTE em `SEFAZ RS/`), com os sub-headings.
+- **tema** — um heading de `MATERIAS/` (ou da nota da LTE em `Detalhes/SEFAZ RS/`), com os sub-headings.
 - **trecho** — linhas ou texto que ele selecionou ou anexou.
 - **raciocínio** — "por que eu erro", "de onde vem a resposta errada", "minhas ilusões de saber": o **caminho do erro** (gatilho → origem → resposta → regra), agrupado por padrão de raciocínio, de uma matéria ou de todas. Neste ramo, os Passos 1 e 2 são os de [raciocinio.md](raciocinio.md): leia o arquivo antes de colher. Os Passos 3 e 4 são os daqui.
 

@@ -41,7 +41,7 @@ Nunca rode `PY/s1-ontem.py` (abre o HTML). Tudo sai no chat:
 
 1. `sh PY/s1-ontem.sh`: lista as notas de ontem com a hora. "Ontem" é o dia anterior ao calendário; se não houve estudo (segunda-feira, folga), use o último dia com log em `Questoes/Aula/` e diga qual.
 2. **Erros de ontem** (prioridade máxima): linhas `errada` e `certa-motivo-errado` de `Questoes/Aula/<ontem>.md`, e `## Erros a revisar` dos cadernos `Questoes/Diario/<ontem>*.md` (TEC). Cada um volta com **ângulo novo** e redação nova (`python3 PY/aula-fila.py "<nota>" "<heading>"` sugere o ângulo e a redação exata do conceito); 🎯certeza vem primeiro.
-3. **O que ele mexeu**: notas de `MATERIAS/` e `SEFAZ RS/` da lista. O texto que entrou está em `sh PY/s1-ontem.sh -p > "$TMPDIR/s1.txt"` (saída grande: leia só o bloco das notas escolhidas, nunca despeje). Cada trecho acrescentado ou corrigido vira 1 item de **recuperação**, perguntado antes de ele reabrir a nota.
+3. **O que ele mexeu**: notas de `MATERIAS/` e `Detalhes/SEFAZ RS/` da lista. O texto que entrou está em `sh PY/s1-ontem.sh -p > "$TMPDIR/s1.txt"` (saída grande: leia só o bloco das notas escolhidas, nunca despeje). Cada trecho acrescentado ou corrigido vira 1 item de **recuperação**, perguntado antes de ele reabrir a nota.
 4. Monte a rodada S1 (3 a 6 itens, matérias misturadas) no padrão do Passo 4 da `/aula`: estilo FGV, A–E, curto, endereço, linha lida da nota e do dispositivo; sem fonte lida, sem item. Feche com o **molde de resposta (Tab)**. Corrija e registre (Passo 3 abaixo) antes de seguir.
 
 **Concluído** quando todo erro de ontem tem item na rodada (ou foi adiado com motivo dito em uma linha), toda nota mexida ontem tem pelo menos 1 item de recuperação e o molde de resposta está nas últimas linhas.

@@ -56,9 +56,10 @@ import espacamento as esp  # noqa: E402  (escada única de intervalos)
 VAULT = Path(__file__).resolve().parent.parent
 MATERIAS = VAULT / "MATERIAS"
 LTM_SANTOS = VAULT / "LTM ISS SANTOS"  # notas específicas do ISS Santos, fora de MATERIAS/ (ver seu MOC)
-SEFAZ_RS = VAULT / "SEFAZ RS"  # notas específicas do SEFAZ-RS (ex.: LTE do RS), fora de MATERIAS/
+SEFAZ_RS = VAULT / "Detalhes" / "SEFAZ RS"  # notas específicas do SEFAZ-RS (ex.: LTE do RS), fora de MATERIAS/
 DIARIO = VAULT / "Questoes" / "Diario"
 GRADE = VAULT / "Painel" / "Slots (Grade Semanal).md"
+GRADE_RS = VAULT / "Detalhes" / "SEFAZ RS" / "Grade semanal SEFAZ-RS.md"
 FECHAMENTO = VAULT / "Painel" / "Fechamento da semana.md"
 AGENDA = VAULT / "Agenda.md"   # "Próxima sessão" por matéria, gravada pela /aula (Passo 8)
 AGENDA_VELHA = 14              # dias: seção mais antiga que isso aparece com "confira"
@@ -270,6 +271,8 @@ GRADE_PARA_NOTAS = {
 # Cada pendente vai para o topo do slot da agenda (ou, fora dela, do 1º slot da janela cuja matéria
 # bate com a disciplina) e o roteiro do cofre fica com o tempo que sobra.
 META_GURUJA = SEFAZ_RS / "Meta Guruja.md"
+# Desligada desde o arquivamento do RS (05/12/2026): o plano da RFB não lê a meta do Guruja.
+META_GURUJA_LIGADA = False
 DISCIPLINA_GURUJA = {
     "portugues": ["P1 - Língua Portuguesa"],
     "contabilidade geral e avancada": ["P1 - Contabilidade Geral", "P2 - Contabilidade Avançada e de Custos"],
@@ -1645,6 +1648,8 @@ def ler_grade(hoje=None):
     partir de RFB_DESDE, 'SEFAZ-RS' de RS_DESDE até lá; antes, a primeira tabela sem marca. Sem `hoje`,
     vale a data de hoje. Se a tabela do foco não existir, vale a primeira do arquivo."""
     linhas = nfc(GRADE.read_text(encoding="utf-8")).split("\n")
+    if GRADE_RS.exists():  # grade do RS arquivada em 05/12/2026: só vale para datas anteriores à RFB
+        linhas += [""] + nfc(GRADE_RS.read_text(encoding="utf-8")).split("\n")
     quer = foco(hoje or date.today())
     tabelas, titulo = [], ""
     for i, l in enumerate(linhas):
@@ -1895,7 +1900,7 @@ def ganho_do_slot(fech, pares):
 
 def ler_estado_guruja():
     """Frontmatter e agenda de SEFAZ RS/Meta Guruja.md, ou None se a nota não existe."""
-    if not META_GURUJA.exists():
+    if not META_GURUJA_LIGADA or not META_GURUJA.exists():
         return None
     texto = nfc(META_GURUJA.read_text(encoding="utf-8"))
     m = re.match(r"---\n(.*?)\n---\n", texto, re.S)
@@ -2917,7 +2922,7 @@ def render_html(p):
             extra = ('<br><span class="aviso">Sem slot na janela (adie no Guruja ou troque um slot na agenda): '
                      + escape("; ".join(f"{titulo_guruja(a)} ({a['ideal']} min)" for a in g["sem_slot"])) + "</span>")
         h.append(f'<div class="dica guruja"><strong>Meta Guruja</strong>{escape(g["resumo"])} · '
-                 f'<a href="{abrir("SEFAZ RS/Meta Guruja")}">atualizar feitas e agenda</a>{extra}</div>')
+                 f'<a href="{abrir("Detalhes/SEFAZ RS/Meta Guruja")}">atualizar feitas e agenda</a>{extra}</div>')
 
     tem_itens = any(s["secoes"] or s["tarefas"] or s["guruja"] for s in p["slots"])
     if tem_itens:

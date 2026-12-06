@@ -188,10 +188,10 @@ Só quando o Pedro avisar que terminou, ou quando você perceber que o estudo ac
 
 ## Regras
 
-- **Escreve só no registro e na Agenda.** O registro vai sem pedir "sim"; a `Agenda.md`, só com o "sim". Em `MATERIAS/` e `SEFAZ RS/`, só o **grifo vermelho de erro** (envolve texto que já existe). Em `Questoes/Diario/`, só as notas `(aula)`, e pelo script (nunca à mão, nunca nas notas do TEC).
+- **Escreve só no registro e na Agenda.** O registro vai sem pedir "sim"; a `Agenda.md`, só com o "sim". Em `MATERIAS/` e `Detalhes/SEFAZ RS/`, só o **grifo vermelho de erro** (envolve texto que já existe). Em `Questoes/Diario/`, só as notas `(aula)`, e pelo script (nunca à mão, nunca nas notas do TEC).
 - "Está no cofre" só depois de ler o trecho. Se não achou, diga.
 - **Nota × fonte:** em conflito, o PDF ou a lei oficial manda; avise e não corrija a nota.
-- Legislação estadual é só a do RS (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md`, que guarda também a parte nacional no `# LTE nacional`). Em dúvida, pergunte.
+- Legislação estadual é só a do RS (`Detalhes/SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md`, que guarda também a parte nacional no `# LTE nacional`). Em dúvida, pergunte.
 - Contabilidade pública: confira a NBC TSP na tabela de vigência de `MATERIAS/P2 - CASP.md` antes de virar item.
 - Português do Brasil, direto, **menos jargão**: se ele disser "não entendi", refaça mais simples antes de seguir.
 - Nunca commita nem apaga arquivo.

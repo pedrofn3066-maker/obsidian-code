@@ -16,7 +16,7 @@ Paths relativos à raiz do cofre (`nexus/`). Somente leitura. Use quando o Pedro
 ## Passo 1 — localizar o ponto no cofre
 
 1. Identifique o instituto/artigo central pelo enunciado (ou pelas 2 alternativas que o Pedro trouxe).
-2. Busque rápido no cofre (`MATERIAS/`, `SEFAZ RS/`, `wiki/`):
+2. Busque rápido no cofre (`MATERIAS/`, `Detalhes/SEFAZ RS/`, `wiki/`):
    ```bash
    grep -rniE --include='*.md' 'termo.{1,2}chave' MATERIAS "SEFAZ RS" wiki | cut -c1-160
    ```
@@ -27,4 +27,4 @@ Paths relativos à raiz do cofre (`nexus/`). Somente leitura. Use quando o Pedro
 
 - **Instituto / Regra-chave:** qual é o conceito central que a questão está cobrando.
 - **Exceção / Detalhe decisivo:** o critério (prazo, verbo, competência, ressalva) que separa as alternativas em dúvida — sem apontar qual letra vence.
-- **Cofre:** `MATERIAS/<arquivo>.md → <heading>` (ou `SEFAZ RS/...`).
+- **Cofre:** `MATERIAS/<arquivo>.md → <heading>` (ou `Detalhes/SEFAZ RS/...`).

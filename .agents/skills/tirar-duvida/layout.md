@@ -62,7 +62,7 @@ Não invente outras cores.
 - **⚠️ Pegadinha:** só se der para dizer o que foi trocado.
 - **💡 Macete:** só se for um gancho real e curto.
 - **📜 Texto literal:** quando a banca cobra literalidade. Norma pode ir literal; site e doutrina, não.
-- **🔗 Na matéria:** sempre que houver heading em `MATERIAS/` ou `SEFAZ RS/` (confira com `PY/achar-heading.py`).
+- **🔗 Na matéria:** sempre que houver heading em `MATERIAS/` ou `Detalhes/SEFAZ RS/` (confira com `PY/achar-heading.py`).
 
 **Grifos:** expressão mínima, nunca atravessando linha, nunca grifo dentro de grifo (dentro de `<mark>` pode). Se metade da resposta ficou colorida, corte.
 

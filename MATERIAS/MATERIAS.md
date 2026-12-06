@@ -10,12 +10,11 @@ Um botão por nota de matéria. Clique para abrir; Cmd+clique abre em outra aba.
 // Índice da pasta MATERIAS: botões em 3 colunas, agrupados por bloco.
 const porNome = (a, b) => a.file.name.localeCompare(b.file.name, "pt");
 const todas = dv.pages('"MATERIAS"').where((p) => p.file.name !== "MATERIAS").array();
-// A LTE do RS mora em SEFAZ RS/, mas é matéria do Bloco 2 e a mais importante do foco atual.
-const lteRS = dv.page("SEFAZ RS/P2 - Legislação Tributária Estadual (RS)");
+// A LTE do RS foi arquivada em Detalhes/SEFAZ RS/ em 05/12/2026 e não aparece mais aqui.
 
 const grupos = [
   ["Bloco 1 (P1)", "P1 - ", todas.filter((p) => p.file.name.startsWith("P1 - "))],
-  ["Bloco 2 (P2)", "P2 - ", todas.filter((p) => p.file.name.startsWith("P2 - ")).concat(lteRS ? [lteRS] : [])],
+  ["Bloco 2 (P2)", "P2 - ", todas.filter((p) => p.file.name.startsWith("P2 - "))],
   ["Mapas (MOC)", "MOC - ", todas.filter((p) => p.file.name.startsWith("MOC - "))],
 ];
 

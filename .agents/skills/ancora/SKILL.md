@@ -11,7 +11,7 @@ Paths relativos à raiz do cofre (`nexus/`). Somente leitura. Use quando o Pedro
 
 ## Passo 1 — conferir os itens/prazos exatos
 
-1. Se o Pedro não colou a lista/prazos no chat, busque no cofre (`MATERIAS/`, `SEFAZ RS/`, `wiki/`):
+1. Se o Pedro não colou a lista/prazos no chat, busque no cofre (`MATERIAS/`, `Detalhes/SEFAZ RS/`, `wiki/`):
    ```bash
    grep -rniE --include='*.md' 'termo.{1,2}chave' MATERIAS "SEFAZ RS" wiki | cut -c1-160
    ```

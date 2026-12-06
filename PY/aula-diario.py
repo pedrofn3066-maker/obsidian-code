@@ -38,7 +38,7 @@ from pathlib import Path
 VAULT = Path(__file__).resolve().parent.parent
 AULA = VAULT / "Questoes" / "Aula"
 DIARIO = VAULT / "Questoes" / "Diario"
-PASTAS_NOTAS = [VAULT / "MATERIAS", VAULT / "LTM ISS SANTOS", VAULT / "SEFAZ RS"]
+PASTAS_NOTAS = [VAULT / "MATERIAS", VAULT / "LTM ISS SANTOS", VAULT / "Detalhes" / "SEFAZ RS"]
 PRESERVAR = ("slot", "tempo_min", "erro_tipo", "tec")
 CAUSA_ERRO_TIPO = {"desconhecimento": "desconhecimento", "confianca": "desconhecimento",
                    "desatencao": "desatencao", "excecao": "excecao"}

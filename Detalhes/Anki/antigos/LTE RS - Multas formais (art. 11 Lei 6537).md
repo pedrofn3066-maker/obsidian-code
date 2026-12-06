@@ -5,7 +5,7 @@ fonte: Lei 6.537/73, art. 11
 
 # Flashcards: multas formais (art. 11 da Lei 6.537/73)
 
-Tirados da tabela "Infrações formais e multas" de [[SEFAZ RS/P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades|P2 - LTE (RS), Lei 6.537/73]] e conferidos com o texto literal do art. 11. Leia a pergunta, responda de cabeça e abra o callout para conferir.
+Tirados da tabela "Infrações formais e multas" de [[Detalhes/SEFAZ RS/P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades|P2 - LTE (RS), Lei 6.537/73]] e conferidos com o texto literal do art. 11. Leia a pergunta, responda de cabeça e abra o callout para conferir.
 
 ## Inciso I: cadastro (CGC/TE)
 

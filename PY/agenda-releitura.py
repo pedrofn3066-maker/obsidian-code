@@ -24,7 +24,7 @@ import espacamento as esp  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parent.parent
 NOTA = RAIZ / "Painel" / "Agenda de releitura.md"
-PASTAS = [RAIZ / "MATERIAS", RAIZ / "SEFAZ RS"]
+PASTAS = [RAIZ / "MATERIAS"]  # RS arquivado em Detalhes/ (05/12/2026)
 
 
 def _mod(nome, arq):

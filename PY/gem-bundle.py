@@ -48,7 +48,7 @@ def collect_glob(base: Path, pattern: str) -> list[Path]:
 
 def build_bundles() -> list[tuple[str, str, list[Path]]]:
     materias = ROOT / "MATERIAS"
-    sefaz_rs = ROOT / "SEFAZ RS"
+    sefaz_rs = ROOT / "Detalhes" / "SEFAZ RS"
     erradas = ROOT / "Erradas"
     claude = ROOT / "Claude"
     wiki = ROOT / "wiki"

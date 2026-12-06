@@ -11,7 +11,7 @@ Paths relativos à raiz do cofre (`nexus/`). Somente leitura. Use quando o Pedro
 
 ## Passo 1 — checar os dois lados no cofre
 
-1. Busque A e B em `MATERIAS/`, `SEFAZ RS/` e `wiki/`:
+1. Busque A e B em `MATERIAS/`, `Detalhes/SEFAZ RS/` e `wiki/`:
    ```bash
    grep -rniE --include='*.md' 'termoA|termoB' MATERIAS "SEFAZ RS" wiki | cut -c1-160
    ```

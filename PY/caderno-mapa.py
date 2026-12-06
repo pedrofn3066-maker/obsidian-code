@@ -18,7 +18,7 @@ from pathlib import Path
 
 CADERNOS = Path("Questoes/Cadernos")
 AULA = Path("Questoes/Aula")
-META = Path("SEFAZ RS/Meta Guruja.md")
+META = Path("Detalhes/SEFAZ RS/Meta Guruja.md")
 
 
 def frontmatter(texto):

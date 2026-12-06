@@ -211,7 +211,7 @@ Cada trecho abaixo de 90 foi alinhado com a fonte do cofre e conferido à mão.
 
 ## Reauditoria da LTE do RS sem o HTML (27/11)
 
-Em `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md`, os commits de 11/11 (`1384de6` e `b39a027`) **não reescreveram texto nenhum**. Pelo diff, eles fizeram duas coisas:
+Em `Detalhes/SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md`, os commits de 11/11 (`1384de6` e `b39a027`) **não reescreveram texto nenhum**. Pelo diff, eles fizeram duas coisas:
 - puseram **grifos vermelhos** (`<mark style="background:rgba(255,0,0,0.25)">`) em trechos que já existiam: CF, art. 155, § 2º, VI; Lei 13.036/08, art. 3º (no resumo e no literal); LC 87/96, art. 32-A, § 1º (citado numa Ponte); 2 bullets de jurisprudência (ADI 6.152 e isenção de veículos para PcD); Lei 6.537/73, art. 13 (no resumo e no literal);
 - embutiram o mapa mental da Lei 13.036/08.
 

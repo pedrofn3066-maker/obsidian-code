@@ -176,7 +176,7 @@ tags:
 > >
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Auditoria#2. AJUSTE SINIEF Nº 02/2009 — EFD]]
-> > > **Fonte:** MATERIAS/P1 - Auditoria.md:1476 (Ajuste SINIEF 2/2009); SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7899 (Lei 6.537/73, inciso IV, alínea h, da tabela de multas)
+> > > **Fonte:** MATERIAS/P1 - Auditoria.md:1476 (Ajuste SINIEF 2/2009); Detalhes/SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7899 (Lei 6.537/73, inciso IV, alínea h, da tabela de multas)
 
 ### 26/11
 

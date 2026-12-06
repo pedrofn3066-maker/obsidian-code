@@ -10,7 +10,7 @@ nota_caderno: "[[Questoes/Cadernos/Legislação Tributária Estadual (RS)/2026-1
 ---
 # Pontos cobrados — C01. LTE (Expert) - Guruja (26/10/2026)
 
-Extraídos do caderno 106969412 pela `/absorver-caderno` em 06/11/2026 (JSON `R10-LTE … (1).json`, a versão mais nova). Só as 4 erradas (16 acertadas). Todas já têm entrada em [[ERRO LTE]] (26/10). Lastro = linha do heading em `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md`, conferida hoje. Sem texto de questão do TEC.
+Extraídos do caderno 106969412 pela `/absorver-caderno` em 06/11/2026 (JSON `R10-LTE … (1).json`, a versão mais nova). Só as 4 erradas (16 acertadas). Todas já têm entrada em [[ERRO LTE]] (26/10). Lastro = linha do heading em `Detalhes/SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md`, conferida hoje. Sem texto de questão do TEC.
 
 | # | Heading | Ponto cobrado | Detalhe que a banca troca | Vezes | Pedro | Ref. TEC | Lastro |
 | --- | --- | --- | --- | --- | --- | --- | --- |

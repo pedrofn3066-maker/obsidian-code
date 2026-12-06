@@ -110,7 +110,7 @@ Quando a cobertura fecha ou o Pedro para: rode `python3 PY/bloco-banco.py "<nota
 - as `sem lastro no cofre`, para o `/triar-inbox`, e os assuntos do TEC que ficaram sem heading;
 - a lista *→ /aula* e **uma ação**: outra bateria, `/aula` no ponto mais fraco, ou o próximo bloco.
 
-Cobertura completa de um bloco da Meta Guruja: proponha acrescentar o número da atividade em `feitas:` de `SEFAZ RS/Meta Guruja.md` e só grave depois do "sim".
+Cobertura completa de um bloco da Meta Guruja: proponha acrescentar o número da atividade em `feitas:` de `Detalhes/SEFAZ RS/Meta Guruja.md` e só grave depois do "sim".
 
 ## Ramo: Caderno avulso (um caderno do TEC sozinho)
 

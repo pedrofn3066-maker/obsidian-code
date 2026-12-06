@@ -385,7 +385,7 @@ tags:
 > > | Local carga | onde tem início | entrega ao destinatário |
 >
 > > [!info]- 🔗 Na matéria
-> > [[P2 - Reforma Tributária#Momento de ocorrência do fato gerador (art. 10)]] — `MATERIAS/P2 - Reforma Tributária.md:1214` e `:1263-1264` · `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:970`
+> > [[P2 - Reforma Tributária#Momento de ocorrência do fato gerador (art. 10)]] — `MATERIAS/P2 - Reforma Tributária.md:1214` e `:1263-1264` · `Detalhes/SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:970`
 
 > [!question]- 16/11/2026 · P2 - Reforma Tributária · excedente vai ao contribuinte em até 3 dias úteis (análise enxuta do lote P4 da /slot S5)
 > **Explicação do Tutor:**

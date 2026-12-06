@@ -19,7 +19,7 @@ Estes passos substituem os Passos 1 e 2 do `SKILL.md`. Os Passos 3 e 4 continuam
 3. **Caderno**: abra a entrada que está na coluna `Caderno` e leia três coisas: a alternativa marcada (em vermelho), a certa (em verde) e a ⚠️ Pegadinha.
 4. **Origem**: é o coração do ramo.
    - Tire da alternativa marcada o **dado que a fez errada** (número, prazo, sujeito, coluna, instituto).
-   - Procure no cofre onde esse dado **é a regra**: primeiro na mesma nota (`grep -n`), depois em `MATERIAS/` e `SEFAZ RS/` (`grep -rn`), e por último nos `Erradas/`, onde estão os erros antigos do mesmo conceito.
+   - Procure no cofre onde esse dado **é a regra**: primeiro na mesma nota (`grep -n`), depois em `MATERIAS/` e `Detalhes/SEFAZ RS/` (`grep -rn`), e por último nos `Erradas/`, onde estão os erros antigos do mesmo conceito.
    - Classifique a origem:
      - **vizinha**: mesma nota, outro heading ou outra coluna da mesma regra (o 100% da multa isolada é o teto com agravantes);
      - **outra matéria**: o dado é regra noutra nota (despesa "executada é a paga", que vem do raciocínio de caixa, contra a regra do Balanço Orçamentário);

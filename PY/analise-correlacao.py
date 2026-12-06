@@ -19,7 +19,7 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 DIARIO_DIR = RAIZ / "Questoes" / "Diario"
-PASTAS_NOTAS = [RAIZ / "MATERIAS", RAIZ / "SEFAZ RS"]
+PASTAS_NOTAS = [RAIZ / "MATERIAS"]  # RS arquivado (05/12/2026)
 
 def _mod(nome, arq):
     spec = importlib.util.spec_from_file_location(nome, RAIZ / "PY" / arq)

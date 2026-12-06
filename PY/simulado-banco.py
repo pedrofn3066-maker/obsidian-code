@@ -38,7 +38,7 @@ VAULT = Path(__file__).resolve().parent.parent
 PROVAS = VAULT / "Questoes" / "Provas"
 CADERNOS = VAULT / "Questoes" / "Cadernos"
 AULA = VAULT / "Questoes" / "Aula"
-PASTAS_NOTA = (VAULT / "MATERIAS", VAULT / "SEFAZ RS")
+PASTAS_NOTA = (VAULT / "MATERIAS",)  # RS arquivado (05/12/2026)
 FORA = re.compile(r"Legisla[cç][aã]o Tribut[aá]ria Estadual|Goi[aá]s|\(GO\)|Mato Grosso|\(MT\)|Realidade|"
                   r"Geografia|Hist[oó]ria|Ingl[eê]s|Auditoria fiscal \(MT\)", re.I)
 RE_LINK = re.compile(r"\[\[([^\]|#]+)#([^\]|]+)(?:\|[^\]]*)?\]\]")

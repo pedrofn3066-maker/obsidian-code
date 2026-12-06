@@ -110,7 +110,7 @@ Não se calcula aqui: a revisão do dia mora em [[Revisar hoje]] (lê a [[Fila d
 
 - **Reforma Tributária (135):** títulos dos blocos não lidos; a disciplina entra sem blocos até a nova leitura.
 - **Divisões 1 para N (só afetam o caderno de erros e a nota de `MATERIAS/`, não este painel):** 136 Contabilidade Geral e Avançada, 138 Fluência de Dados, 286 Economia. Propostas no campo `pendente` de cada uma.
-- **Sem par no QuestFlow:** Administração e Governança Pública, Administração Geral (material sem blocos), Estatuto dos Servidores do RS e a parte gaúcha da LTE. Ficam só no Diario. A 194 (Legislação Tributária Municipal) ficou de fora: não há matéria equivalente no cofre.
+- **Sem par no QuestFlow:** Administração e Governança Pública, Administração Geral (material sem blocos). Ficam só no Diario. A 193 (Legislação Tributária Estadual) saiu em 05/12/2026, com o arquivamento do RS. A 194 (Legislação Tributária Municipal) ficou de fora: não há matéria equivalente no cofre.
 - **Finanças Públicas (P2):** o Diario tem cadernos com esse `materia`, mas o levantamento deixou em dúvida se vão para a 289 (AFO) ou a 286 (Economia). Até decidir, a nota precisa de `disciplina_qf`.
 
 ## Dados do QuestFlow
@@ -158,16 +158,6 @@ Levantamento de 01/12/2026 no QuestFlow (só banca FCC). Cada bloco é `[bloco, 
       ["IV", "Ponto de Equilíbrio e Margem de Segurança", "alta", 30],
       ["V", "Custeio ABC, RKW e Custos para Decisão", "media", 10],
       ["VI", "Alavancagem, Custo Padrão e Comparação entre Sistemas", "media", 10]
-    ]},
-    {"id": 193, "nome": "Legislação Tributária Estadual", "materias": ["Legislação Tributária Estadual (RS)"], "notas": ["P2 - Legislação Tributária Estadual (RS)"], "feitos_questflow": ["III"], "pendente": "só a parte nacional; Bloco VII sem título nem prioridade no site", "blocos": [
-      ["I", "IPVA", "media", 13],
-      ["II", "ITCMD", "alta", 12],
-      ["III", "ICMS", "alta", 25],
-      ["IV", "LC 87/1996 (Lei Kandir), parte 1", "alta", 25],
-      ["V", "LC 87/1996, parte 2", "alta", 20],
-      ["VI", "LC 87/1996, parte 3", "alta", 20],
-      ["VII", "(sem título no site)", "", 35],
-      ["VIII", "LC 123/2006 (Simples Nacional)", "alta", 40]
     ]},
     {"id": 131, "nome": "Português", "materias": ["Língua Portuguesa"], "notas": ["P1 - Língua Portuguesa"], "blocos": [
       ["I", "Ortografia, Classes de Palavras 1 e Colocação Pronominal", "media", 40],

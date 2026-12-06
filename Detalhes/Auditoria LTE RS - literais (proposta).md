@@ -13,7 +13,7 @@ status: aplicada em 27/11, sem commit
 > - **ADI 6.152:** saiu o grifo de dentro.
 > - `checar-markdown` e `checar-pontes` OK. Backup de antes: scratchpad da sessão (`backup/lte-antes.md`).
 
-Primeira auditoria dos callouts "Texto literal" de `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md`. Ela começou na reauditoria de 11/11 (seção "Reauditoria da LTE do RS sem o HTML" da [[Auditoria Contabilidade Avançada 11-11 (proposta)]]). Ali, **95 dos 139** callouts tinham trechos abaixo de 90.
+Primeira auditoria dos callouts "Texto literal" de `Detalhes/SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md`. Ela começou na reauditoria de 11/11 (seção "Reauditoria da LTE do RS sem o HTML" da [[Auditoria Contabilidade Avançada 11-11 (proposta)]]). Ali, **95 dos 139** callouts tinham trechos abaixo de 90.
 
 ## Método
 

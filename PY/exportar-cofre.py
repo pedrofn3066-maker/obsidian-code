@@ -132,7 +132,7 @@ def limpar_mapas(V):
         f.unlink()
     padrao = re.compile(r"Mapa de (erros|raciocínio)")
     tirados = 0
-    for f in list((V / "MATERIAS").glob("*.md")) + list((V / "SEFAZ RS").glob("*.md")) \
+    for f in list((V / "MATERIAS").glob("*.md")) + list((V / "Detalhes" / "SEFAZ RS").glob("*.md")) \
             + list((V / "Excalidraw").rglob("*.md")):
         linhas = f.read_text(encoding="utf-8").split("\n")
         out, k, mudou = [], 0, False
@@ -159,7 +159,7 @@ def limpar_mapas(V):
 def _resto(V):
 
     # Meta Guruja
-    g = V / "SEFAZ RS/Meta Guruja.md"
+    g = V / "Detalhes/SEFAZ RS/Meta Guruja.md"
     if g.exists():
         t = g.read_text(encoding="utf-8")
         t = re.sub(r"^(meta|captura|inicio|fim|feitas|atualizado):.*$", lambda m: m.group(1) + ":", t, flags=re.M)

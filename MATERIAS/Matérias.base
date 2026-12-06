@@ -1,12 +1,8 @@
 filters:
-  or:
-    - and:
-        - file.inFolder("MATERIAS")
-        - or:
-            - file.name.startsWith("P1 - ")
-            - file.name.startsWith("P2 - ")
-    - and:
-        - file.inFolder("SEFAZ RS")
+  and:
+    - file.inFolder("MATERIAS")
+    - or:
+        - file.name.startsWith("P1 - ")
         - file.name.startsWith("P2 - ")
 
 formulas:

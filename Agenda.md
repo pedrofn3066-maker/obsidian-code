@@ -178,16 +178,6 @@ dv.table(["Matéria", "Última", "Comece por"], linhas);
 > - **Funcionou:** MFA inteiro (3 fatores, senha + PIN, autorização, biometria), testes e exceções do PCN, backup contra ransomware; retreino em ângulo novo recuperou incremental × diferencial e cold × hot.
 > - Antes (13 e 14/10, `/aula`): 8 de 9 em 3 lotes.
 
-## Legislação Tributária Estadual do RS (ICMS: Lei 8.820/89 e RICMS, estrutura)
-
-**Treinado:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]] (21/10, Lei arts. 1º, 2º e 53; RICMS, Livro I, art. 1º) · **Caderno:** [[ERRO P2 - Legislação Tributária Estadual (RS)]] (bloco `21/10`)
-
-> [!todo] Próxima sessão
-> Abrir pela fila de **22/10**: interdependência por **locação de veículo** (erro do lote 1) e **NOTA 01 do mostruário** (peças idênticas com numeração diferente não formam mostruário; erro do lote 6). Em 23/10 voltam os 10 conceitos restantes, com outro ângulo. Treinar também **ler o comando** ("assinale o que **não**"). Ainda sem treino no heading: definições de transporte (remetente, tomador, subcontratação, redespacho), CONAB, garimpeiro, pescador, microprodutor rural, produtor que não perde a condição e controladora. Depois, passar para "Obrigação principal: incidência e não incidência".
-
-> [!info]- Desempenho (21/10, /aula)
-> **11 de 18** (61%) em 6 lotes, estilo FCC. Padrão dos 7 erros: **classe trocada** (considera × equipara, demonstração × mostruário, estado natural da carne), **detalhe fino** (filhos maiores, 360.00 no lugar de 3,6 milhões, par completo de calçado) e **leitura do comando** (1). Energia elétrica errada duas vezes. Funcionou: casos práticos curtos, art. 53 e a interdependência do RICMS, que a nota não detalha. Vários erros estavam em trechos que a nota traz só no texto literal. Nenhum conceito dominado ainda. Grifos vermelhos na nota (linhas 259 a 446).
-
 ## Direito Constitucional (Direitos Políticos e Jurisprudência)
 
 **Treinado:** [[P1 - Direito Constitucional#Inelegibilidades (Direitos Políticos)]], [[P1 - Direito Constitucional#Jurisprudência: remédios constitucionais]] e [[P1 - Direito Constitucional#Jurisprudência: direitos e garantias fundamentais]] (24/10) · **Caderno:** [[ERRO DIREITO CONSTITUCIONAL#💭 Dúvidas respondidas]] (bloco `24/10`, 4 entradas)
@@ -218,16 +208,6 @@ dv.table(["Matéria", "Última", "Comece por"], linhas);
 > [!info]- Desempenho (24/10, /aula)
 > **8 de 9** (89%) em 3 lotes, estilo FCC. Os três reincidentes do caderno de 25/09 (só a provisão é reconhecida, ativo contingente provável só divulga, melhor estimativa) saíram certos, mas ainda não dominados (1 acerto cada). O único erro foi de **alcance**: cortar a ressalva "a menos que sejam onerosos" e achar que o contrato a executar entra na norma; é o mesmo padrão dos "exceto" e "salvo". Funcionou: seguir a ordem das três perguntas da árvore (obrigação presente, saída provável, estimativa confiável). A R1 só vale a partir de 1º/1/2027: confira a tabela de vigência do CASP antes de usar o texto de 2016.
 
-## Legislação Tributária Estadual do RS (ITCD: Lei 8.821/89 e Decreto 33.156/89, incidência)
-
-**Treinado:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]] (24/10, Lei arts. 2º a 4º: doação, devido ao RS e momento do fato gerador; 27/11, `/slot S2` no app Nexus Estudos, P2, com o Decreto 33.156 e a ADI 6.825) · **Caderno:** [[ERRO P2 - Legislação Tributária Estadual (RS)#24/10]] (3 entradas) e [[ERRO P2 - Legislação Tributária Estadual (RS)#27/11]] (3 entradas)
-
-> [!todo] Próxima sessão
-> No S1 de **28/11** voltam os 3 erros de 27/11, todos de **momento do fato gerador residual**: doação residual na **formalização** do ato (não no registro; mesmo ponto errado em 24/10, reincidente), causa mortis residual na **data do fato jurídico** e a **alínea c** da causa mortis, que difere entre Lei e Regulamento (chute). Antes de responder, a pergunta "doação ou herança? caso nomeado ou residual?". Confirmar em outro ângulo os avançados certos (antecipação de legítima na partilha, nua-propriedade na transmissão, um fato gerador por donatário, doação de móveis por doador domiciliado no RS). O território do heading foi todo coberto. Depois, passar para "ITCD: imunidade, não incidência e isenção".
-
-> [!info]- Desempenho (27/11, `/slot S2` no app Nexus Estudos)
-> **14 de 17** (82%) no P2, 4 avançados todos certos. Os 2 erros de 24/10 voltaram: a morte do fiduciário como causa mortis saiu certa; a formalização na doação residual errou de novo. Erros: os 3 de momento residual (formalização, fato jurídico, alínea c). Calibração: certeza 1 de 1, chutes 1 de 2 (o errado: alínea c). Funcionou: usufruto (instituição, extinção e simultâneo com acrescer), garantia fora da incidência, ADI 6.825. Antes (24/10): 3 de 6.
-
 ## Direito Empresarial
 
 **Treinado:** [[P1 - Direito Empresarial#Sociedade em conta de participação]], [[P1 - Direito Empresarial#Sociedade em comum]], [[P1 - Direito Empresarial#Sociedade: disposições gerais e personalidade jurídica]], [[P1 - Direito Empresarial#Prepostos e gerente]] e [[P1 - Direito Empresarial#Escrituração: obrigatoriedade, livros e fichas]] (28/10); [[P1 - Direito Empresarial#Disposições comuns: o que suspende e o que não se exige]], [[P1 - Direito Empresarial#Âmbito e competência]] e [[P1 - Direito Empresarial#Recuperação judicial: quem pede, o que se sujeita e meios]] (17/11, /aula depois do /slot S4) · **Caderno:** [[ERRO DIREITO EMPRESARIAL]] (blocos `27/10`, `28/10`, `10/11` e `17/11`) · **Aula:** [[Claude - P1 - Direito Empresarial]]
@@ -238,16 +218,6 @@ dv.table(["Matéria", "Última", "Comece por"], linhas);
 > [!info]- Desempenho (17/11, /slot S4 + /aula)
 > **/slot S4:** P1 12/18 e P2 6/15 (18/33). Sociedades 10/11; Lei 11.101 8/21, quase tudo desconhecimento (primeiro contato) e 7 de 10 chutes errados na P2. **/aula:** **9 de 10** em 3 lotes: 2/3 (art. 6º), 4/4 (art. 6º e Âmbito) e 3/3 intermediário (juízo competente, requisitos da RJ 2/5 anos, créditos e meios). Padrão do dia: trocar **quem decide** (AJ × AGC, juiz × Fazenda) e o **verbo ou a exceção** do art. 6º (interrompe × suspende; salvo × inclusive). Funcionou: o par gêmeo Certo/Errado fixou o sócio solidário; sócio de serviço e parcelamento fiscal voltaram certos. Sem ilusões de saber.
 
-## Legislação Tributária Estadual do RS (ICMS na CF/88 e LC 192/2022: combustíveis)
-
-**Treinado:** [[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]] (27 e 28/10, LC 192 arts. 2º a 6º) e [[P1 - Direito Constitucional#Da Repartição das Receitas Tributárias (arts. 157 a 162 da CF/1988)]] (IPI-exportações) · **Caderno:** [[ERRO P2 - Legislação Tributária Estadual (RS)#28/10]] (3 entradas de combustíveis) e [[ERRO DIREITO CONSTITUCIONAL#27/10]] (1 entrada)
-
-> [!todo] Próxima sessão
-> Abrir pelas filas de **29/10** e **30/10**: monofásico em derivados de petróleo (**consumo**), venda a não contribuinte (**origem**), gás natural e imposto seletivo; depois *ad rem*, quórum 2/3 + 1/3 por região, fato gerador, lista do art. 2º e incentivos pela LC 24/75. Um lote curto de comparação do art. 3º (consumo × repartição × origem) com o quadro do Claude. **Ainda sem treino:** art. 3º, I, art. 6º, §§ 1º e 3º e os transitórios dos arts. 7º a 10. Reforçar o IPI-exportações (10% é a fatia, 20% é o teto por Estado), que ainda não está dominado.
-
-> [!info]- Desempenho (27 e 28/10, /aula)
-> **8 de 12** (67%) em 4 lotes, estilo FCC: 2/3 em cada um. Os 4 erros: **10% × 20%** no IPI-exportações (reincidente de 12/10), **DIFAL contaminando** a venda a não contribuinte (origem, não destino), **CF permite *ad valorem* mas a LC 192 fixa *ad rem*** e **organização das regras do art. 3º** (derivado de petróleo vai ao consumo). Calibração: certeza 3 de 3, sem marca 3 de 4, chute 2 de 5; nenhuma ilusão de saber. Funcionou: quórum, fato gerador, lista do art. 2º e incentivos saíram certos; o quadro geral da LC 192 está em [[Claude - P2 - Legislação Tributária Estadual (RS)]].
-
 ## Macroeconomia
 
 **Treinado:** [[P1 - Macro Economia#Conceitos e Identidades Macroeconômicos]], [[P1 - Macro Economia#Medidas do produto (PIB, PNB, PIL e PNLcf)]], [[P1 - Macro Economia#PRODUTO NOMINAL x PRODUTO REAL (DEFLATOR DO PIB)]] e [[P1 - Macro Economia#- Balanço de Pagamentos;]] (29/10); IS-LM ([[P1 - Macro Economia#Os 4 casos extremos]], [[P1 - Macro Economia#Eficácia das políticas monetária e fiscal pela inclinação das curvas]], [[P1 - Macro Economia#Curva LM: demanda por moeda, inclinação e deslocamentos]]), [[P1 - Macro Economia#- Oferta e Demanda Agregada.]] e [[P1 - Macro Economia#- Curva de Phillips.]] (11/11, /caderno C02 MACRO e /aula) · **Caderno:** [[ERRO MACRO]] (blocos `29/10` e `11/11`) · **Aula:** [[Claude - P1 - Macro Economia]]
@@ -257,26 +227,6 @@ dv.table(["Matéria", "Última", "Comece por"], linhas);
 
 > [!info]- Desempenho (11/11, /caderno C02 MACRO e /aula OA-DA)
 > **/caderno C02 MACRO:** 8 de 16 itens em 5 lotes (CD1 2/4, CD2 1/3, CD3 2/3, CD4 2/3, CD5 1/3); cobertura 13 de 19 (a Q1, regiões de desequilíbrio, ganhou lastro na /absorver-pdf de 11/11 e pode ser feita; seguem sem lastro Q4, Q14, Q16, Q17, Q19). **/aula OA-DA:** 7 de 12 em 4 lotes (L5 1/3, L6 2/3, L7 2/3, L8 2/3). Padrão do erro: **rótulo trocado com o efeito certo** (8 dos 13 erros: gasto na LM, OA horizontal no longo prazo, inflação esperada na OA para a direita, rigidez em Lucas, informação imperfeita nas expectativas racionais). Funcionou: armadilha da liquidez, hiato × sinal da política (acertou nos dois sentidos, com certeza), OA de Lucas (2 certas com certeza no L7). Calibração da aula: certeza 4/4, chute 0/2.
-
-## Legislação Tributária Estadual do RS (Lei 6.537/73: infrações e penalidades)
-
-**Treinado:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] (29/10, arts. 1º a 10 e art. 11, I–II e §§ 2º–3º; 11/11, arts. 7º a 11, 13 a 15 e 138; 12/11 (/slot S3, P11–P15), art. 11 II "b"/"d", §§ 2º–3º, art. 10 § 5º, art. 13, arts. 1º–6º e V "a"/"b"/"g"; 12/11 (/aula P27–P29), art. 11, III "b", "c", "f", "g" e IV "a", "c", "d", "e", "f", "h", "i") · **Caderno:** [[ERRO P2 - Legislação Tributária Estadual (RS)#12/11]] (7 entradas hoje) e [[ERRO P2 - Legislação Tributária Estadual (RS)#11/11]] · **Aula:** [[Claude - P2 - Legislação Tributária Estadual (RS)]]
-
-> [!todo] Próxima sessão
-> **04/12: `/aula` no quadro inteiro do art. 11** (multas formais, incisos II e III), não outra rodada solta: o erro da entrada × saída voltou 2 vezes em 03/12 (7 desde 19/11) e troca de alínea a cada tentativa. Abrir pelo verbo: **registrar no livro (III)**: entrada `5%, mín. 5 UPF-RS` (III, "b") × saída isenta, não tributada ou paga `10 UPF-RS` fixas (III, "c"); **emitir, transportar, MDF-e (II)**: `10%` (mín. 5 em "a"/"c"; mín. 30 no MDF-e, "j"). Crédito transferido sem pagamento e com conluio (III, "g": `120%, mín. 250`) saiu certo. Depois, os pares do P29: Simples declaração não anual (`2,5%, mín. 15`) × guia comum (`5%, mín. 30`) e EFD não entregue (`120`) × Simples não entregue (`60`). **Ainda sem item:** art. 11, III (`"a"`, `"d"`, `"e"`, `"h"`), IV (`"b"`, `"g"`, `"j"`), I e VI, e arts. 14–15.
-
-> [!info]- Desempenho (03/12, /revisao R2 e R5)
-> **0 de 2** no ponto, os dois sem certeza: R2 (chute) pôs o `5%, mín. 5` da entrada na saída isenta; R5 (lacuna) acertou a saída (`10 UPF-RS`) e deu à entrada `10%` e `30 UPF-RS`, números do inciso II ("a"/"c" e MDF-e "j"). Padrão: **contaminação entre alíneas vizinhas do art. 11**. Funcionou: `120%, mín. 250` do crédito com conluio. Entradas em [[ERRO P2 - Legislação Tributária Estadual (RS)#03/12]], com o quadro das quatro alíneas.
-
-## Legislação Tributária Estadual do RS (Lei 6.537/73: início do procedimento, lançamento, intimações e nulidades)
-
-**Treinado:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: início do procedimento, lançamento, intimações e nulidades]] (05/11, arts. 16 a 23, 136-C a 136-I, 137, 139 e 141: espontaneidade, Auto de Lançamento, intimação e edital, nulidades, comunicação eletrônica e disposições gerais; 27/11, `/slot S2` no app Nexus Estudos, P1 e P2) · **Caderno:** [[ERRO P2 - Legislação Tributária Estadual (RS)#05/11]] (6 entradas deste heading) e [[ERRO P2 - Legislação Tributária Estadual (RS)#27/11]] (3 entradas) · **Aula:** [[Claude - P2 - Legislação Tributária Estadual (RS)]]
-
-> [!todo] Próxima sessão
-> No S1 de **28/11** voltam os 3 erros do P1 de 27/11, já acertados no P2 do mesmo dia (falta confirmar em outro dia): **exclusão da espontaneidade** (90 dias, prorrogável **sucessivamente** por qualquer ato escrito; 3º erro no ponto, sempre por um lado), **comunicação do credenciado** (tempestiva até as **24 horas** do último dia do prazo) e **representação** (advogado inscrito na OAB, poderes comprovados, caução de rato). Confirmar em ângulo novo os chutes certos: convênio Estado–Município (só julgar), digitalização inviável (documentos em 5 dias da petição eletrônica) e valor em confissão ou guia informativa não impugnável. **Ainda sem treino:** depósito judicial integral (art. 17, § 7º), edital com endereço desatualizado e guia notificada na entrega (art. 21, §§ 5º e 6º) e o restante do processo eletrônico (arts. 136-J a 136-O, além da digitalização inviável).
-
-> [!info]- Desempenho (27/11, `/slot S2` no app Nexus Estudos)
-> **16 de 19** (84%): P1 13/16, P2 3/3 (os 3 erros do P1 refeitos e certos, 2 com certeza). Erros: exclusão da espontaneidade (chute), comunicação do credenciado em 24 horas e representação com caução de rato (chute); de novo o padrão de **detalhe de prazo ou de forma** que a lei fixa. Calibração: certeza 2 de 2, chutes 3 de 5 (os 2 errados: espontaneidade e representação); nenhuma ilusão de saber. Funcionou: Auto não lavrado para o declarado, intimação e edital, nulidades, comunicação eletrônica em 10 dias, IPVA lançado e prazos contínuos, todos certos. Antes (05/11): 9 de 12 na `/aula`.
 
 ## Direito Financeiro (Atividade financeira e peças do orçamento: PPA, LDO, LOA)
 
@@ -317,32 +267,6 @@ dv.table(["Matéria", "Última", "Comece por"], linhas);
 
 > [!info]- Desempenho (04/11, /aula e /revisao)
 > **11 de 19** (58%): prescrição na `/aula` 10 de 17 em 4 lotes (3/5, 1/4, 2/4 e 4/4), mais 1 de 2 na `/revisao`. Padrão do erro: tratar a **pena como se fosse o prazo** (a pena só escolhe a faixa da tabela), **fase trocada** (pena aplicada antes do trânsito), **fronteira do "até"** (12 exatos prescrevem em 16) e o **+1/3 somado à pena**; 4 dos 8 erros foram com certeza (ilusão de saber). Funcionou: o drill de faixa → prazo, que deixou o lote 4 em 4 de 4, com as duas mecânicas que falharam voltando certas. Nenhum conceito está dominado ainda (precisa de duas certas em lotes diferentes). Grifos vermelhos na nota (linhas 1293 a 1341).
-
-## Legislação Tributária Estadual do RS (ITCD: contribuinte, responsáveis, base de cálculo, alíquotas e pagamento)
-
-**Treinado:** [[P2 - Legislação Tributária Estadual (RS)#- ITCD: contribuinte e responsável]] e [[P2 - Legislação Tributária Estadual (RS)#- ITCD: base de cálculo, avaliação e alíquotas]] (06/11 e 13/11, Lei 8.821/89, arts. 8º a 19; Reg., arts. 14 a 18) e [[P2 - Legislação Tributária Estadual (RS)#- ITCD: pagamento, obrigações acessórias e de terceiros]] (13/11, Reg., arts. 30 a 38) · **Caderno:** [[ERRO P2 - Legislação Tributária Estadual (RS)#06/11]] (4 entradas) e [[ERRO P2 - Legislação Tributária Estadual (RS)#13/11]] (9 entradas do ITCD) · **Aula:** [[Claude - P2 - Legislação Tributária Estadual (RS)]] · **Mapa:** [[Mapa - ITCD, quem preenche a DIT (13-11).excalidraw]]
-
-> [!todo] Próxima sessão
-> Abrir pela fila de **14/11**, nesta ordem: 🎯 a **venda de bem no inventário**, com autorização judicial, **não altera o prazo** (errou 2× em 13/11, a 2ª com certeza: antecipar e suspender; qualquer verbo que mexa no prazo está errado); 🎯 o **diretor** com excesso de poderes (pessoal, **limitado ao período do cargo**; contaminou com o art. 11); **quem preenche a DIT** (tabelião na escritura, advogado no processo, registrador só **opcionalmente**, contribuinte **em papel** sem cartório nem processo; errou 3 em 2 lotes: rever o mapa antes); a **construção do adquirente** (fica fora **por inteiro**, se comprovada; contaminou com o 50% da meação). Confirmar em outro ângulo os chutes certos: cotação em bolsa (abertura, até 180 dias), restituição do indébito (a quem provar ter pago, com acréscimos) e arrolamento por petição (município do Foro; plano de partilha em 30 dias da ciência). Ainda sem treino no pagamento: forma (guia única ou fracionada, validade da avaliação), dia útil bancário, Certidão de Quitação e de Situação Fiscal, arts. 39, 40 e 43 do Reg., administração e fiscalização (arts. 45 a 51) e, na Lei, o arrolamento sumário (avaliação **antes do ajuizamento**, art. 22) e os arts. 25 a 27. Depois, "ITCD: jurisprudência do STF e EC 132".
-
-> [!info]- Desempenho (13/11, /aula)
-> **15 de 25** (60%) em 8 lotes (1/3, 3/3, 1/3, 3/4, 3/3, 2/3, 1/3, 1/3), estilo FCC; pré-teste do pagamento certo (não conta). Padrões dos 10 erros: **contaminação por regra vizinha** (art. 11 no diretor, 50% da meação na construção, escritura na venda do inventário; 3), **agente trocado na DIT** (registrador obrigatório, juiz, Junta Comercial; 3), **dedução por lógica** em prazo e base ("vendeu antes da partilha, sai da base"; "prazo menor favorece o Fisco"; 2), **pulo de degrau** na avaliação contraditória (direto ao Delegado; 1) e a venda que "suspende" o prazo (1). Funcionou: o erro refeito em outro ângulo no lote seguinte voltou certo (UPF-RS, diretor, avaliação contraditória, meação, reavaliação de 5 anos, venda no inventário no formato I/II/III). Calibração: certeza 0/2 (**2 ilusões de saber**), sem marca 12/14, chute 3/9. Grifos vermelhos novos na nota: avaliação contraditória, meação, reavaliação, construção, venda no inventário e DIT.
-
-## Legislação Tributária Estadual do RS (Simples estadual, LC 160/17 e benefícios fiscais)
-
-**Treinado:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 13.036/08: benefícios do Simples Nacional no ICMS]], [[P2 - Legislação Tributária Estadual (RS)#Simples Nacional na ótica estadual (LC 123/2006)]] (ADI 6.030), [[P2 - Legislação Tributária Estadual (RS)#Lei Complementar nº 160/17]], [[P2 - Legislação Tributária Estadual (RS)#- Lei Complementar nº 24/75]] (quóruns) e [[P2 - Legislação Tributária Estadual (RS)#Benefícios fiscais estaduais, LC 24/75, CONFAZ e guerra fiscal]] (Tema 817 e art. 31-A da LC 87) · **Caderno:** [[ERRO P2 - Legislação Tributária Estadual (RS)#07/11]] (ADI 6.030 e transição do IBS) · **Aula:** [[Claude - P2 - Legislação Tributária Estadual (RS)]]
-
-> [!todo] Próxima sessão
-> Abrir pela **Lei 13.036 no formato I, II, III**, com os três públicos lado a lado (é só aí que ele erra: 11/11 e 17/11, sempre dando à EPP as taxas e a Junta, que são **só** da ME); a fila devolve a isenção do ICMS em 19/11 e o diferido em 24/11. Depois, refazer o erro do slot S2 de 17/11 que ficou sem novo ângulo: **LC 160 × LRF** (o art. 4º afasta as restrições da renúncia de receita; o art. 5º veda restituição e compensação). Confirmar em outro ângulo os chutes certos: **§ 2º-A da LC 160** afastado pela transição do IBS e **Súmula STJ 649**. Ainda sem item: § 6º (Portal Nacional da Transparência Tributária) e arts. 7º e 8º da LC 160.
-
-> [!info]- Desempenho (17/11, /aula depois do slot S2)
-> **5 de 6** em 2 lotes na Lei 13.036 (L1 2/3, L2 3/3). O único erro: **desconfiança de item literal** ("12 meses anteriores ao do período de apuração" descartado por uma memória de "mês + 11"), que deixou passar a troca de "não cumulável" por "cumulável". As taxas e a Junta saíram certas nos dois lotes quando cobradas sozinhas. No slot S2 (P1 10/15, P2 15/15), os 3 erros de quórum, ADI 6.152 e LC 160 § 4º voltaram certos em ângulo novo na P2. Calibração da aula: certeza 1/1, chute 1/2; nenhuma ilusão de saber. Caderno: [[ERRO P2 - Legislação Tributária Estadual (RS)#17/11]].
-
-> [!info]- Desempenho (11/11, /aula S2)
-> **8 de 13** em 4 lotes (1/3, 1/3, 4/4, 2/3). Padrão dos erros: endurecer ou simplificar a regra (um sublimite só, lei estadual bastando, teto lido como piso, convênio "antes") e trocar o público do benefício (diferido × taxas). Calibração da sessão: certeza 3/3, chute 1/1; nenhuma ilusão de saber. Caderno: [[ERRO P2 - Legislação Tributária Estadual (RS)#11/11]] e [[ERRO DIREITO TRIBUTÁRIO#11/11]].
-
-> [!info]- Desempenho (07/11, /aula S3)
-> **11 de 13** nos lotes da parte estadual (Lei 13.036 4/4, ADI 6.030 1/2, LC 160 em 3 lotes: 3/3, 3/3, 2/3, do iniciante ao avançado). Os 2 erros: **tese dividida** (ADI 6.030 vale para ST **e** DIFAL) e **duas regras somadas** (o art. 31-A da LC 87 afasta o § 2º-A da LC 160). Calibração da sessão S3 inteira: certeza 8/8, sem marca 6/8, chute 3/6; nenhuma ilusão de saber. Funcionou: subir de nível a cada lote limpo, até o avançado com casos combinados (Tema 817 + art. 1º + art. 5º, todos certos).
 
 ## Direito Constitucional (Bloco D: Controle de Constitucionalidade)
 
@@ -445,16 +369,6 @@ dv.table(["Matéria", "Última", "Comece por"], linhas);
 > [!info]- Desempenho (15/11, /aula)
 > **8 de 12** (67%): lotes 1/3, 3/3, 2/3, 2/3. Padrões: **rótulo trocado, assunto certo** (3 erros: caminho do sub, nome do vouching, corte × liquidação subsequente); **lado do Caixa sem fazer a conta** (1); uma **contaminação** do lote 1 no lote 3. Sem ilusão de saber; certeza 1/1, chute 0/1. Funcionou: repetir o conceito errado em outro ângulo no lote seguinte (3/3).
 
-## Legislação Tributária Estadual do RS (IPVA, Taxas e CE-RS)
-
-**Treinado:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]], [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.109/85: isenções (art. 3º)]], [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.109/85: renovação, pagamento e mora (arts. 4º a 7º)]], [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.109/85: incidência, contribuinte, base de cálculo e destino da receita]], [[P2 - Legislação Tributária Estadual (RS)#- Lei 14.634/2014]], [[P2 - Legislação Tributária Estadual (RS)#- Lei 15.576/20: Código de Boas Práticas Tributárias (arts. 1º a 6º)]], [[P2 - Legislação Tributária Estadual (RS)#- Lei 15.576/20: Conselho de Boas Práticas Tributárias e acordos setoriais (arts. 7º a 19)]], [[P2 - Legislação Tributária Estadual (RS)#- Lei 15.576/20: Programa Nos Conformes RS (arts. 20 a 32)]], [[P2 - Legislação Tributária Estadual (RS)#- Lei 14.020/12: Cidadania Fiscal, Receita Certa e Devolve-ICMS]] e [[P2 - Legislação Tributária Estadual (RS)#- Constituição do Estado do RS: disposições gerais e impostos do Estado]] (30/11, /slot S2 P1–P2); IPVA e Lei 15.038 (25/11) · **Caderno:** [[ERRO P2 - Legislação Tributária Estadual (RS)]] (4 entradas em 30/11, 4 em 25/11) · **Aula:** [[Claude - P2 - Legislação Tributária Estadual (RS)]]
-
-> [!todo] Próxima sessão
-> **30/11 (S2):** voltar nos **4 erros de hoje (P1–P2)** — CE-RS convênios na Assembleia (30 dias, sem sanção) e adicional de até 5% do IR pago à União sobre lucros/ganhos/rendimentos; Lei 8.109 alvarás mensais (dia 5 do mês a que se referirem); Lei 15.576 DTE (10 dias para correção de erro material) e correção de informações só *antes* do procedimento fiscal. Cobrir **`ICMS na CF/88 e LC 192/2022: combustíveis`** (18 conceitos vencidos, adiado de S2). Do IPVA (`25/11`), seguem pendentes a perda proporcional da isenção × prova falsa e as obrigações (órgão de trânsito em 30 dias; Decreto permite apreensão de veículo).
-
-> [!info]- Desempenho (30/11, /slot S2 P1–P2; antes: 25/11 P1)
-> **30/11 (S2):** **15 de 20 (75%)** — P1 7/10 e P2 8/10. Por bloco: ITCD 8.821 6/6 (todos os residuais e usufrutos recuperados), Taxas 8.109/14.634 3/4, Conformidade 15.576/14.020 2/4, CE-RS 4/6. Nenhuma ilusão de saber (0 `!` errados); chutes certos na P1 (certificado de regularidade do ICMS, CBPT 2/3, 10º dia/1/5 CE-RS). **Antes (25/11):** 16 de 20 (80%).
-
 ## Direito Tributário (Bloco A: natureza jurídica e espécies)
 
 **Treinado:** [[P2 - Direito Tributário#Correntes sobre as espécies e o critério da base de cálculo]], [[P2 - Direito Tributário#Classificações doutrinárias (o que a banca troca)]] e [[P2 - Direito Tributário#Conceito de Tributo;]] (16/11, /aula), depois da bateria CD1 do `/caderno` nos 5 tópicos do Bloco A (Conceito, Classificação, Natureza Jurídica, Espécies e Limitações) · **Caderno:** [[ERRO DIREITO TRIBUTÁRIO]] (bloco `16/11`, 8 entradas) · **Aula:** [[Claude - P2 - Direito Tributário]]
@@ -505,16 +419,6 @@ dv.table(["Matéria", "Última", "Comece por"], linhas);
 > [!info]- Desempenho (25/11, /slot S3, lote P2)
 > **Direito Tributário: 15 de 15** na parte de crédito e municipais da P2 (LC 236 3/3 com uma avançada, suspensão e art. 151 4/4, moratória 1/1; IPTU, ISS e ITBI 8/8 com uma avançada ISS × IBS). Certeza 4 de 4, 1 chute certo. Slot S3 inteiro: **23 de 25**.
 
-## Legislação Tributária Estadual do RS (ICMS: diferimento, Lei 8.820/89, arts. 25 a 32)
-
-**Treinado:** [[P2 - Legislação Tributária Estadual (RS)#- Obrigação principal: diferimento]] (18/11 e 26/11, /slot S3 P2 e /aula, lotes 2 e 3; 27/11, revisão R8 no app Nexus Estudos; arts. 25 e 31, §§ 1º, 2º, 3º e 8º, RICMS Livro I art. 53) e [[P2 - Legislação Tributária Estadual (RS)#Diferimento e suspensão]] (ADI 2056) · **Caderno:** [[ERRO P2 - Legislação Tributária Estadual (RS)#26/11]] (5 entradas de diferimento) e [[ERRO P2 - Legislação Tributária Estadual (RS)#27/11]] (2 entradas) · **Mapa:** [[Mapa de erros - LTE, slot S3 e diferimento (26-11).excalidraw]] · **Aula:** [[Claude - P2 - Legislação Tributária Estadual (RS)]]
-
-> [!todo] Próxima sessão
-> Abrir pelos 2 erros da revisão de 27/11, que voltam no S1 de **28/11**: o **25 × 31** (4º erro: o art. 25 **não transfere**; o art. 31 transfere ao destinatário ou tomador; remessa entre estabelecimentos da mesma pessoa é sem transferência) e a **etapa posterior** (saída subsequente, **salvo novo diferimento**; entrada para ativo ou uso e consumo). Fazer em drill de par: primeiro "quem paga?", depois "quando?". Seguem pendentes o **"não ocorre"** em caso prático (ST, contribuinte eventual, sem documento idôneo) com o checklist (inscrito? tratamento especial ou eventual? ST? nota idônea?) e o parcial de 4%. Depois, `/aula` em [[P2 - Legislação Tributária Estadual (RS)#- IPVA: jurisprudência e EC 132 (herdada da antiga nota da Bahia)]] (2 de 5 no slot; credor fiduciário errado 2×). Ainda sem item: §§ 4º e 5º (exclusão da responsabilidade, transmissão da propriedade), § 6º (poderes do Executivo), cálculo do art. 32 e o art. 53-A do RICMS (parcela acima de 12%).
-
-> [!info]- Desempenho (27/11, revisão R8 no app Nexus Estudos)
-> **0 de 2** no diferimento (os dois iniciantes, sem marca de confiança): 25 × 31 e etapa posterior, os mesmos que estavam para 28/11. Padrão: **inverter quem paga** no 25 × 31 continua (4 erros no total). Antes (26/11): 4 de 6 na `/aula` e 4 de 6 no `/slot S3`.
-
 ## Finanças Públicas
 
 **Treinado:** [[P2 - Finanças Públicas#Bens públicos, externalidades e monopólio natural]] (18/11, /slot S4 P1 e P2 e /aula, lotes 3 a 6; instrumentos contra a poluição e Coase), mais [[P2 - Finanças Públicas#Funções do Estado e falhas de mercado]] e [[P2 - Finanças Públicas#Despesa pública: classificação e estágios]] no /slot S4 · **Caderno:** [[ERRO MICRO E FINANÇAS PÚBLICAS#18/11]] · **Aula:** [[Claude - P2 - Finanças Públicas]]
@@ -554,16 +458,6 @@ dv.table(["Matéria", "Última", "Comece por"], linhas);
 
 > [!info]- Desempenho (22/11, /aula)
 > **4 de 6**: L1 2/3, L2 2/3, ambos iniciante. Padrões: **troca entre bases** (2×, ambos chute): custo de transação no passivo (deduzido) e custo corrente lido como valor justo (entrada × saída). Funcionou: o quadro de duas perguntas (entrada ou saída? mercado ou entidade?) — o valor justo, errado 4× desde 19/11, saiu certo duas vezes, a segunda com certeza.
-
-## Legislação Tributária Estadual do RS (ICMS: substituição tributária)
-
-**Treinado:** [[P2 - Legislação Tributária Estadual (RS)#ST — base presumida, MVA, ressarcimento e restituição]] (24/11, /aula, depois da bateria P1 do /slot S2) · **Caderno:** [[ERRO P2 - Legislação Tributária Estadual (RS)#24/11]] · **Mapa:** [[Mapa de erros - Substituição tributária (24-11).excalidraw]] · **Aula:** [[Claude - P2 - Legislação Tributária Estadual (RS)]]
-
-> [!todo] Próxima sessão
-> **25 e 26/11 (/revisao):** volta a **restituição** em caso narrado, abrindo pelo **sujeito** (substituído, não substituto: errou 3×, firmou só no lote 4), mais as **bases alternativas** (preço fixado por órgão público é a base; sugerido pelo fabricante, a lei pode adotar; preço usual de mercado no lugar do somatório) e o RE 593.849. Cálculo do ICMS-ST dominado (volta em 01/12). Ainda sem item: momentos de pagamento da ST para trás (art. 8º, § 1º), fixação da MVA e os vizinhos (ST regras gerais; ST na Lei 8.820).
-
-> [!info]- Desempenho (24/11, /aula)
-> **10 de 12** (83%): lote 1 3/3, lote 2 2/3, lote 3 2/3, lote 4 3/3. Padrões: **sujeito trocado** substituto × substituído (1, reincidente) e **lacuna** das bases alternativas (1; a nota não traz os §§ 2º e 3º do art. 8º). Sem ilusão de saber; chute 2/3, sem marca 8/9. Funcionou: a fórmula escrita passo a passo virou o cálculo, errado em 17/11 e 24/11, em dominado.
 
 ## Contabilidade Avançada (PL na DMPL e dividendos)
 

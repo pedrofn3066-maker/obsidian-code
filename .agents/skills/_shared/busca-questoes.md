@@ -121,7 +121,7 @@ Vale para todo item que você **escreve** (inédito, combinado, leve sem questã
 
 - **A. Cadernos absorvidos** (`Questoes/Pontos/*.md`, `Questoes/Cadernos/`): ponto cobrado, "detalhe que a banca troca" e distratores reais.
 - **B. Provas antigas absorvidas** (`Questoes/Provas/*.md`): ponto, distratores e estilo do comando.
-- **C. Trecho literal de `MATERIAS/`** (ou `SEFAZ RS/` na LTE-RS): é o **lastro** do gabarito, lido agora.
+- **C. Trecho literal de `MATERIAS/`** (ou `Detalhes/SEFAZ RS/` na LTE-RS): é o **lastro** do gabarito, lido agora.
 - **D. Fonte externa** (lei no Planalto, site do tribunal): só em último caso, quando A a C não cobrem. Sempre marcada `[externa]` com a URL.
 
 Regras de diversificação:

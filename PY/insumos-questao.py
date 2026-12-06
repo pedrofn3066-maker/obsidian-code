@@ -86,7 +86,7 @@ def limpa(s):
 def achar_nota(nome):
     n = norm(nome)
     cand = []
-    for pasta in ("MATERIAS", "SEFAZ RS"):
+    for pasta in ("MATERIAS",):  # RS arquivado (05/12/2026)
         for f in (VAULT / pasta).rglob("*.md"):
             cand.append(f)
     for f in cand:

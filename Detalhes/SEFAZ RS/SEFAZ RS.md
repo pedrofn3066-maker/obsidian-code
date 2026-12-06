@@ -17,7 +17,7 @@ Painel de entrada para o concurso de **AFRE da SEFAZ-RS (banca FCC)**, que o edi
 > [!todo] Próximas ações do plano
 > ```tasks
 > not done
-> path includes SEFAZ RS/Plano de ação
+> path includes Detalhes/SEFAZ RS/Plano de ação
 > hide backlink
 > limit 6
 > ```
@@ -131,7 +131,7 @@ Decisões do Pedro em 16/10/2026: pasta própria versionada, Bahia em espera, e 
 
 Rodar, nesta ordem:
 
-1. Salvar o edital em `SEFAZ RS/Referências/` e criar o **edital verticalizado** (tópico por tópico, com a nota do cofre ao lado).
+1. Salvar o edital em `Detalhes/SEFAZ RS/Referências/` e criar o **edital verticalizado** (tópico por tópico, com a nota do cofre ao lado).
 2. Comparar com os cenários da [[#2. Três cenários de edital]]: qual formato saiu, quantas provas, se há discursiva, nota mínima e pesos.
 3. Refazer a coluna **Lacuna** da matriz com base no que saiu, e reordenar as prioridades do plano.
 4. Cortar o que o edital não pede (não gastar horas em Inglês ou Realidade do RS se não vierem) e promover o que veio mais pesado do que se supunha.
