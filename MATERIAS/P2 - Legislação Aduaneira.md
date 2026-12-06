@@ -24,21 +24,5759 @@ status: esqueleto
 
 ## Jurisdição aduaneira e controle aduaneiro de veículos
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- Ficha RFB/FGV (`parcial`): [[01 - Jurisdição Aduaneira e Controle Aduaneiro de Veículos]]
+
+> [!info] Fonte e data do texto
+> **Lastro:** Prof. Ricardo Vale, *Legislação Aduaneira para Receita Federal (Auditor Fiscal)*, aula 1 (Estratégia, PDF de 96 págs: `inbox/RFB/Legislacao-Aduaneira/1. Jurisdição Aduaneira (item 1). Co.pdf`). Entrou a teoria das p. 29–43, 62–66 e 72–77, mais comentários de questões citados pela página; as páginas desta seção são as desse PDF.
+> **Texto literal:** Regulamento Aduaneiro (**Decreto 6.759/2009**), página compilada do Planalto baixada em **05/12/2026** (cópia em `.vault-meta/leis/`), só a redação vigente (o que o Planalto mostra riscado ficou de fora; ordinais "1o" normalizados para "1º"). CF pelo Planalto na mesma data. O DL 37/66, art. 35, vem do comentário do PDF (p. 68), não do Planalto.
+> **Fora desta seção:** Siscomex, Portal Único e habilitação (p. 3–28), ainda sem destino decidido.
+
+> [!example]- Cobrado na RFB 2023 (FGV)
+> - **Q51**: precedência da autoridade aduaneira → [[#Precedência da autoridade aduaneira (CF, art. 37, XVIII; RA, art. 17)]]
+> - **Q60**: recintos alfandegados de zona secundária → [[#Recintos alfandegados e portos secos (RA, arts. 9º a 12)]]
+>
+> Prova resolvida: [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)]]
+
+### Direito aduaneiro e fontes (CF, art. 22, VIII)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito:** conjunto de princípios e normas que disciplinam a <mark>intervenção governamental sobre o comércio exterior</mark>. Para Rosaldo Trevisan, ramo **autônomo** do Direito, que <mark>não se confunde com o Direito Tributário</mark> (p. 29).
+- **Argumentos da autonomia** (p. 29-30): (I) princípios e institutos próprios: universalidade do controle aduaneiro (alcança todos os bens e veículos), defesa comercial, regimes aduaneiros especiais e aplicados em áreas especiais; (II) complexo de relações jurídicas do comércio internacional; (III) dinamismo próprio dessas relações; (IV) necessidade de controle governamental; (V) extrapola o tributário: protege segurança nacional, saúde e concorrência leal.
+  - ⚠️ Há infração aduaneira com **perdimento** <mark style="background:rgba(255,0,0,0.25)">sem prejuízo à arrecadação</mark>, como a interposição fraudulenta de terceiros (p. 30).
+- **Competência para legislar:** a CF não fala em "Direito Aduaneiro"; como compete <mark>privativamente à União</mark> legislar sobre comércio exterior (art. 22, VIII), a competência sobre Direito Aduaneiro é privativa da União (p. 30).
+- **Regulamento Aduaneiro (Decreto 6.759/2009):** norma **infralegal**; <mark style="background:rgba(255,0,0,0.25)">não traz norma jurídica primária</mark>, só reproduz e disciplina leis esparsas, consolidando-as. A legislação aduaneira não se esgota nele (há, por exemplo, as instruções normativas da RFB) (p. 30-31). ⚠️ Item inédito: dizer que o RA introduz as normas primárias do sistema está **errado** (p. 33).
+
+> [!quote]- Texto literal: CF, art. 22, caput e VIII (Planalto)
+> Art. 22. Compete privativamente à União legislar sobre:
+>
+> VIII - comércio exterior e interestadual;
+
+> [!quote]- Texto literal: RA, art. 1º
+> Art. 1º A administração das atividades aduaneiras, e a fiscalização, o controle e a tributação das operações de comércio exterior serão exercidos em conformidade com o disposto neste Decreto.
+
+### Território aduaneiro, zona primária e zona secundária (RA, arts. 2º e 3º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- <mark>O território aduaneiro compreende todo o território nacional</mark> (art. 2º), e a jurisdição dos serviços aduaneiros se estende por todo ele (art. 3º): não há local imune à fiscalização aduaneira (p. 34). Território aduaneiro = zona primária + zona secundária.
+- **Zona primária** (art. 3º, I): áreas <mark>demarcadas pela autoridade aduaneira local</mark>, por onde entram e saem mercadorias, pessoas e veículos (p. 34):
+  - portos alfandegados: área **terrestre ou aquática, contínua ou descontínua**;
+  - aeroportos alfandegados: área **terrestre**;
+  - pontos de fronteira alfandegados: área **terrestre**.
+  - Na demarcação, ouve-se o órgão ou empresa que administra o local (§ 2º); a autoridade pode exigir obstáculos contra o acesso indiscriminado de veículos, pessoas ou animais (§ 3º) e restringir a entrada de quem não trabalha ali e de veículos fora de serviço (§ 4º) (p. 35).
+- **Zona secundária** (art. 3º, II): o restante do território aduaneiro, <mark>incluídas as águas territoriais e o espaço aéreo</mark> (p. 35).
+- ⚠️ **ZPE:** <mark style="background:rgba(255,0,0,0.25)">para efeito de controle aduaneiro</mark>, as zonas de processamento de exportação constituem zona primária (§ 1º), mas integram a **zona secundária**. "Para fins de controle, ZPE é zona primária" = certo; "ZPE faz parte da zona primária" = errado (p. 34).
+- **Áreas de Controle Integrado** (§ 5º): a jurisdição se estende às áreas criadas em regiões limítrofes dos países do Mercosul com o Brasil, onde funcionários dos dois países fazem o controle, mesmo do outro lado da fronteira. Daí a **atuação extraterritorial** do Auditor-Fiscal, cobrada na discursiva AFRFB 2014 (ESAF) (p. 35-36).
+- **Enclave × exclave aduaneiro:** conceitos do Código Aduaneiro do Mercosul, <mark style="background:rgba(255,0,0,0.25)">ainda não em vigor</mark> (p. 35). O Mercosul é hoje **união aduaneira imperfeita**; o Código fala em "território aduaneiro do MERCOSUL" (p. 36).
+
+| Conceito | Onde fica | Que legislação se aplica |
+| --- | --- | --- |
+| Enclave | Território de Estado **não** integrante do Mercosul | Legislação aduaneira **do Mercosul** |
+| Exclave | Território de **Estado-Parte** do Mercosul | Legislação aduaneira **de terceiro Estado** |
+
+> [!quote]- Texto literal: RA, arts. 2º e 3º
+> Art. 2º O território aduaneiro compreende todo o território nacional.
+>
+> Art. 3º A jurisdição dos serviços aduaneiros estende-se por todo o território aduaneiro e abrange (Decreto-Lei nº 37, de 18 de novembro de 1966, art. 33, caput):
+>
+> I - a zona primária, constituída pelas seguintes áreas demarcadas pela autoridade aduaneira local:
+>
+> a) a área terrestre ou aquática, contínua ou descontínua, nos portos alfandegados;
+>
+> b) a área terrestre, nos aeroportos alfandegados; e
+>
+> c) a área terrestre, que compreende os pontos de fronteira alfandegados; e
+>
+> II - a zona secundária, que compreende a parte restante do território aduaneiro, nela incluídas as águas territoriais e o espaço aéreo.
+>
+> § 1º Para efeito de controle aduaneiro, as zonas de processamento de exportação, referidas no art. 534, constituem zona primária (Lei nº 11.508, de 20 de julho de 2007, art. 1º, parágrafo único).
+>
+> § 2º Para a demarcação da zona primária, deverá ser ouvido o órgão ou empresa a que esteja afeta a administração do local a ser alfandegado.
+>
+> § 3º A autoridade aduaneira poderá exigir que a zona primária, ou parte dela, seja protegida por obstáculos que impeçam o acesso indiscriminado de veículos, pessoas ou animais.
+>
+> § 4º A autoridade aduaneira poderá estabelecer, em locais e recintos alfandegados, restrições à entrada de pessoas que ali não exerçam atividades profissionais, e a veículos não utilizados em serviço.
+>
+> § 5º A jurisdição dos serviços aduaneiros estende-se ainda às Áreas de Controle Integrado criadas em regiões limítrofes dos países integrantes do Mercosul com o Brasil (Acordo de Alcance Parcial para a Facilitação do Comércio nº 5 - Acordo de Recife, aprovado pelo Decreto Legislativo nº 66, de 16 de novembro de 1981, e promulgado pelo Decreto nº 1.280, de 14 de outubro de 1994; e Segundo Protocolo Adicional ao Acordo de Recife, Anexo - Acordo de Alcance Parcial de Promoção do Comércio nº 5 para a Facilitação do Comércio, art. 3º, alínea “a”, internalizado pelo Decreto nº 3.761, de 5 de março de 2001).
+
+> [!quote]- Texto literal: Código Aduaneiro do Mercosul, enclave e exclave (citado no PDF, p. 35-36)
+> [enclave] a parte do território de um Estado não integrante do MERCOSUL na qual se permite a aplicação da legislação aduaneira do MERCOSUL, nos termos do acordo internacional que assim o estabeleça.
+>
+> [exclave] a parte do território de um Estado-Parte do MERCOSUL na qual se permite a aplicação da legislação aduaneira de um terceiro Estado, nos termos do acordo internacional que assim o estabeleça.
+
+> [!tip]- Lupa: zona primária, zona secundária e a ZPE
+> **A ideia em uma frase:** zona primária é a "porta" do país (onde o bem cruza a fronteira, sob alfandegamento); todo o resto, inclusive mar territorial e espaço aéreo, é zona secundária, e a jurisdição aduaneira vale nas duas.
+> **Passo a passo:** (1) o local é porto, aeroporto ou ponto de fronteira **alfandegado** e a área foi **demarcada** pela autoridade local? Então é zona primária. (2) Não é? Zona secundária, mesmo que lá exista recinto alfandegado (porto seco, por exemplo). (3) A pergunta é sobre **controle aduaneiro** de ZPE? Trate como zona primária (§ 1º); a pergunta é sobre **onde a ZPE está**? Zona secundária (p. 34).
+> **O erro clássico:** a banca tira o "para efeito de controle aduaneiro" do § 1º e afirma que a ZPE "integra" ou "faz parte" da zona primária. Outra troca: dizer que águas territoriais e espaço aéreo ficam fora do território aduaneiro, quando o art. 3º, II, os põe na zona secundária.
+
+> [!info]- Ponte
+> - [[P2 - Comércio Internacional#Mercosul]]: a "união aduaneira imperfeita" e as Áreas de Controle Integrado do Acordo de Recife pertencem ao Mercosul (nota ainda em esqueleto).
+> - [[P2 - Legislação Aduaneira#Regimes aduaneiros aplicados em áreas especiais]]: o regime da ZPE (art. 534 do RA, citado no § 1º).
+
+### Zonas de vigilância aduaneira (RA, art. 4º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- Demarcadas por <mark>ato do Ministro da Fazenda</mark>, **na orla marítima ou na faixa de fronteira**; nelas a permanência ou a circulação de mercadorias, veículos, pessoas ou animais fica sujeita a exigências fiscais, proibições e restrições especiais (art. 4º). Servem para um controle mais cerrado em áreas propícias a operações clandestinas, e são **zona secundária** (p. 37).
+- O ato pode ser geral ou específico para segmentos da orla ou da faixa, fixar medidas para determinado local e ter **vigência temporária** (§ 1º). Na orla, pesa a existência de portos ou ancoradouros naturais propícios a carga e descarga clandestinas (§ 2º) (p. 37).
+- ⚠️ <mark style="background:rgba(255,0,0,0.25)">A totalidade do Município atravessado pela linha de demarcação</mark> entra na zona de vigilância, ainda que parte dele fique fora da área demarcada (§ 3º) (p. 37).
+- A precedência da autoridade aduaneira também vale aqui (art. 17, § 2º; ver [[#Precedência da autoridade aduaneira (CF, art. 37, XVIII; RA, art. 17)]]) (p. 63).
+
+> [!quote]- Texto literal: RA, art. 4º
+> Art. 4º O Ministro de Estado da Fazenda poderá demarcar, na orla marítima ou na faixa de fronteira, zonas de vigilância aduaneira, nas quais a permanência de mercadorias ou a sua circulação e a de veículos, pessoas ou animais ficarão sujeitas às exigências fiscais, proibições e restrições que forem estabelecidas (Decreto-Lei nº 37, de 1966, art. 33, parágrafo único).
+>
+> § 1º O ato que demarcar a zona de vigilância aduaneira poderá:
+>
+> I - ser geral em relação à orla marítima ou à faixa de fronteira, ou específico em relação a determinados segmentos delas;
+>
+> II - estabelecer medidas específicas para determinado local; e
+>
+> III - ter vigência temporária.
+>
+> § 2º Na orla marítima, a demarcação da zona de vigilância aduaneira levará em conta, além de outras circunstâncias de interesse fiscal, a existência de portos ou ancoradouros naturais, propícios à realização de operações clandestinas de carga e descarga de mercadorias.
+>
+> § 3º Compreende-se na zona de vigilância aduaneira a totalidade do Município atravessado pela linha de demarcação, ainda que parte dele fique fora da área demarcada.
+
+### Portos, aeroportos e pontos de fronteira alfandegados; alfandegamento (RA, arts. 8º, 13, 13-A e 14)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- Portos, aeroportos e pontos de fronteira são alfandegados por **ato declaratório** da autoridade aduaneira, para que neles possam, sob controle aduaneiro, transitar veículos, mercadorias e viajantes do ou para o exterior. O alfandegamento é a própria autorização da RFB para a entrada e saída do país (p. 38-39).
+- <mark>Somente nos portos, aeroportos e pontos de fronteira alfandegados</mark> pode haver entrada ou saída de mercadorias do ou para o exterior (art. 8º). **Exceções** (parágrafo único): mercadorias conduzidas por **linhas de transmissão ou dutos** ligados ao exterior (gás natural, energia elétrica) e <mark style="background:rgba(255,0,0,0.25)">outros casos fixados em ato normativo da RFB</mark> (p. 39).
+- O alfandegamento é **precedido da habilitação ao tráfego internacional** pelas autoridades de transporte (p. 39). Requisitos (art. 13): (I) instalação do órgão de fiscalização e infraestrutura de segurança fiscal; (II) regularidade fiscal do interessado; (III) recursos humanos e materiais disponíveis; (IV) interessado como **fiel depositário** da mercadoria (p. 39-40).
+  - Aplica-se, no que couber, aos recintos de zona primária e secundária (§ 1º); em permissão ou concessão, só **após a licitação** e o cumprimento do contrato (§ 2º); pode abranger a **totalidade ou parte** do porto ou aeroporto (§ 3º) (p. 40).
+- A **RFB define os requisitos técnicos e operacionais** (art. 13-A): segregação física (inclusive entre áreas de exportação, importação e regime especial), instalações para a RFB e outros órgãos, balanças, **inspeção não invasiva** (raios X ou gama), equipamentos para cargas especiais e **sistemas com acesso remoto** de vigilância e de controle de acesso e de operações. Os sistemas são supervisionados por AFRFB e a RFB pode dispensar requisito conforme o recinto (§§ 2º e 3º) (p. 40-41).
+- **Cidades fronteiriças:** podem ser alfandegados pontos de fronteira para o **tráfego local e exclusivo** de veículos matriculados nessas cidades, e as autoridades locais podem manter **cadastros de pessoas** que cruzam a fronteira habitualmente (art. 14) (p. 41).
+
+> [!quote]- Texto literal: RA, arts. 8º, 13, 13-A e 14
+> Art. 8º Somente nos portos, aeroportos e pontos de fronteira alfandegados poderá efetuar-se a entrada ou a saída de mercadorias procedentes do exterior ou a ele destinadas (Decreto-Lei nº 37, de 1966, art. 34, incisos II e III).
+>
+> Parágrafo único. O disposto no caput não se aplica: (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> I - à importação e à exportação de mercadorias conduzidas por linhas de transmissão ou por dutos, ligados ao exterior, observadas as regras de controle estabelecidas pela Secretaria da Receita Federal do Brasil; e (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> II - a outros casos estabelecidos em ato normativo da Secretaria da Receita Federal do Brasil. (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> Art. 13. O alfandegamento de portos, aeroportos e pontos de fronteira somente poderá ser efetivado:
+>
+> I - depois de atendidas as condições de instalação do órgão de fiscalização aduaneira e de infra-estrutura indispensável à segurança fiscal;
+>
+> II - se atestada a regularidade fiscal do interessado;
+>
+> III - se houver disponibilidade de recursos humanos e materiais; e
+>
+> IV - se o interessado assumir a condição de fiel depositário da mercadoria sob sua guarda.
+>
+> § 1º O disposto no caput aplica-se, no que couber, ao alfandegamento de recintos de zona primária e de zona secundária.
+>
+> § 2º Em se tratando de permissão ou concessão de serviços públicos, o alfandegamento poderá ser efetivado somente após a conclusão do devido procedimento licitatório pelo órgão competente, e o cumprimento das condições fixadas em contrato.
+>
+> § 3º O alfandegamento poderá abranger a totalidade ou parte da área dos portos e dos aeroportos.
+>
+> § 4º Poderão, ainda, ser alfandegados silos ou tanques, para armazenamento de produtos a granel, localizados em áreas contíguas a porto organizado ou instalações portuárias, ligados a estes por tubulações, esteiras rolantes ou similares, instaladas em caráter permanente.
+>
+> § 5º O alfandegamento de que trata o § 4º é subordinado à comprovação do direito de construção e de uso das tubulações, esteiras rolantes ou similares, e ao cumprimento do disposto no caput.
+>
+> § 6º Compete à Secretaria da Receita Federal do Brasil declarar o alfandegamento a que se refere este artigo e editar, no âmbito de sua competência, atos normativos para a implementação do disposto neste Capítulo.
+>
+> Art. 13-A. Compete à Secretaria da Receita Federal do Brasil definir os requisitos técnicos e operacionais para o alfandegamento dos locais e recintos onde ocorram, sob controle aduaneiro, movimentação, armazenagem e despacho aduaneiro de mercadorias procedentes do exterior, ou a ele destinadas, inclusive sob regime aduaneiro especial, bagagem de viajantes procedentes do exterior, ou a ele destinados, e remessas postais internacionais (Lei nº 12.350, de 20 de dezembro de 2010, art. 34, caput). (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> § 1º Na definição dos requisitos técnicos e operacionais de que trata o caput, a Secretaria da Receita Federal do Brasil deverá estabelecer (Lei nº 12.350, de 2010, art. 34, § 1º): (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> I - segregação e proteção física da área do local ou recinto, inclusive entre as áreas de armazenagem de mercadorias ou bens para exportação, para importação ou para regime aduaneiro especial; (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> II - disponibilização de edifícios e instalações, aparelhos de informática, mobiliário e materiais para o exercício de suas atividades e, quando necessário, de outros órgãos ou agências da administração pública federal; (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> III - disponibilização e manutenção de balanças e outros instrumentos necessários à fiscalização e ao controle aduaneiros; (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> IV - disponibilização e manutenção de instrumentos e aparelhos de inspeção não invasiva de cargas e veículos, como os aparelhos de raios X ou gama; (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> V - disponibilização de edifícios e instalações, equipamentos, instrumentos e aparelhos especiais para a verificação de mercadorias frigorificadas, apresentadas em tanques ou recipientes que não devam ser abertos durante o transporte, produtos químicos, tóxicos e outras mercadorias que exijam cuidados especiais para seu transporte, manipulação ou armazenagem; e (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> VI - disponibilização de sistemas, com acesso remoto pela fiscalização aduaneira, para: (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> a) vigilância eletrônica do recinto; e (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> b) registro e controle: (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> 1. de acesso de pessoas e veículos; e (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> 2. das operações realizadas com mercadorias, inclusive seus estoques. (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> § 2º A utilização dos sistemas referidos no inciso VI do § 1º deverá ser supervisionada por Auditor-Fiscal da Receita Federal do Brasil e acompanhada por ele por ocasião da realização da conferência aduaneira (Lei nº 12.350, de 2010, art. 34, § 2º). (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> § 3º A Secretaria da Receita Federal do Brasil poderá dispensar a implementação de requisito previsto no § 1, considerando as características específicas do local ou recinto (Lei nº 12.350, de 2010, art. 34, § 3º). (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> Art. 14. Nas cidades fronteiriças, poderão ser alfandegados pontos de fronteira para o tráfego local e exclusivo de veículos matriculados nessas cidades.
+>
+> § 1º Os pontos de fronteira de que trata o caput serão alfandegados pela autoridade aduaneira regional, que poderá fixar as restrições que julgar convenientes.
+>
+> § 2º As autoridades aduaneiras locais com jurisdição sobre as cidades fronteiriças poderão instituir, no interesse do controle aduaneiro, cadastros de pessoas que habitualmente cruzam a fronteira (Decreto-Lei nº 37, de 1966, art. 34, inciso I).
+
+### Recintos alfandegados e portos secos (RA, arts. 9º a 12)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Recintos alfandegados** são declarados pela autoridade aduaneira **na zona primária ou na zona secundária** para movimentação, armazenagem e despacho de mercadorias (inclusive em regime especial), bagagem de viajantes e remessas postais internacionais (art. 9º). O alfandegamento é condição *sine qua non* para essas operações (p. 42).
+- Em zona primária podem ainda ser alfandegados recintos para **lojas francas** (*free shops*) (art. 9º, parágrafo único), e recintos de uso privativo podem ser alfandegados para expor mercadoria estrangeira em feiras e congressos no regime de entreposto aduaneiro (p. 42).
+- **Portos secos** (art. 11): recintos alfandegados <mark>de uso público</mark> para movimentação, armazenagem e despacho de mercadorias e bagagem. O nome cobre todos os terminais, **exceto os portuários e aeroportuários** (p. 42).
+  - ⚠️ <mark style="background:rgba(255,0,0,0.25)">Não podem ficar na zona primária de portos e aeroportos alfandegados</mark> (§ 1º), mas podem ficar em **ponto de fronteira alfandegado** (portos secos de fronteira) (p. 43).
+  - Operam com importação, exportação ou ambas (§ 2º) e despacham regime comum, especial ou aplicado em área especial; prestam serviços conexos (pesagem, amostras, lacres, etiquetagem), mas é **vedado armazenar mercadoria fora de controle aduaneiro** (p. 43).
+  - Regime: **permissão**, salvo porto seco em imóvel da União → **concessão precedida de obra pública** (art. 12, parágrafo único) (p. 43).
+
+> [!quote]- Texto literal: RA, arts. 9º a 12
+> Art. 9º Os recintos alfandegados serão assim declarados pela autoridade aduaneira competente, na zona primária ou na zona secundária, a fim de que neles possam ocorrer, sob controle aduaneiro, movimentação, armazenagem e despacho aduaneiro de:
+>
+> I - mercadorias procedentes do exterior, ou a ele destinadas, inclusive sob regime aduaneiro especial;
+>
+> II - bagagem de viajantes procedentes do exterior, ou a ele destinados; e
+>
+> III - remessas postais internacionais.
+>
+> Parágrafo único. Poderão ainda ser alfandegados, em zona primária, recintos destinados à instalação de lojas francas.
+>
+> Art. 10. A Secretaria da Receita Federal do Brasil poderá, no âmbito de sua competência, editar atos normativos para a implementação do disposto neste Capítulo.
+>
+> Art. 11. Portos secos são recintos alfandegados de uso público nos quais são executadas operações de movimentação, armazenagem e despacho aduaneiro de mercadorias e de bagagem, sob controle aduaneiro.
+>
+> § 1º Os portos secos não poderão ser instalados na zona primária de portos e aeroportos alfandegados.
+>
+> § 2º Os portos secos poderão ser autorizados a operar com carga de importação, de exportação ou ambas, tendo em vista as necessidades e condições locais.
+>
+> Art. 12. As operações de movimentação e armazenagem de mercadorias sob controle aduaneiro, bem como a prestação de serviços conexos, em porto seco, sujeitam-se ao regime de concessão ou de permissão (Lei nº 9.074, de 7 de julho de 1995, art. 1º, inciso VI).
+>
+> Parágrafo único. A execução das operações e a prestação dos serviços referidos no caput serão efetivadas mediante o regime de permissão, salvo quando os serviços devam ser prestados em porto seco instalado em imóvel pertencente à União, caso em que será adotado o regime de concessão precedida da execução de obra pública.
+
+> [!tip]- Lupa: recinto de zona secundária (Q60 da RFB 2023)
+> **A ideia em uma frase:** o recinto alfandegado de zona secundária existe para desafogar a zona primária, então funciona como uma **extensão dela**, mas sob o controle da unidade da RFB **do lugar onde está**, não da unidade por onde a mercadoria entrou (comentário do PDF, p. 45).
+> **Passo a passo:** a mercadoria entra pelo porto de Santos, segue em **trânsito aduaneiro** e fica depositada em entreposto num porto seco da cidade de São Paulo. Quem controla? A **Alfândega de São Paulo**, que jurisdiciona o porto seco, não a de Santos (exemplo do PDF, p. 45). O mesmo raciocínio no exemplo da p. 43: empresa em Feira de Santana importa pelo porto de Salvador e despacha no porto seco de Feira de Santana.
+> **O erro clássico:** na Q60, as alternativas A e C punham o recinto "sob o controle do órgão local de entrada da mercadoria" ou "da repartição de zona primária de entrada"; a D dava o controle ao beneficiário do regime; a E negava a equiparação à zona primária. Gabarito **B**: controle da repartição da jurisdição onde o recinto se encontra e extensão da zona primária.
+
+### Administração aduaneira (CF, art. 237; RA, arts. 15, 16 e 25)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- Duas acepções (p. 62): **objetiva ou funcional**, a fiscalização e o controle do comércio exterior em todo o território aduaneiro (CF, art. 237); **subjetiva ou orgânica**, os órgãos que exercem essa atividade. O <mark>art. 15 do RA adota a acepção objetiva</mark>.
+- A fiscalização dos tributos incidentes no comércio exterior é **supervisionada e executada por Auditor-Fiscal da RFB** (art. 15, parágrafo único) e alcança obrigações principais e acessórias. Estão sujeitas pessoas físicas e jurídicas, contribuintes ou não, <mark style="background:rgba(255,0,0,0.25)">inclusive imunes ou isentas</mark> (é válido examinar os livros de pessoa imune). A fiscalização aduaneira **não se esgota** na tributária (p. 62).
+- A fiscalização pode ser <mark>ininterrupta, em horários determinados, ou eventual</mark>, nos portos, aeroportos, pontos de fronteira e recintos alfandegados (art. 16); a administração aduaneira fixa horários e condições (§ 1º). Ininterrupta: bagagem em voos internacionais; em horários determinados: regra para mercadorias importadas e exportadas (p. 62-63).
+- Estrutura, competência e jurisdição das unidades aduaneiras da RFB: **ato do Ministro da Fazenda** (art. 25).
+
+> [!quote]- Texto literal: CF, art. 237 (Planalto)
+> Art. 237. A fiscalização e o controle sobre o comércio exterior, essenciais à defesa dos interesses fazendários nacionais, serão exercidos pelo Ministério da Fazenda.
+
+> [!quote]- Texto literal: RA, arts. 15, 16 e 25
+> Art. 15. O exercício da administração aduaneira compreende a fiscalização e o controle sobre o comércio exterior, essenciais à defesa dos interesses fazendários nacionais, em todo o território aduaneiro (Constituição, art. 237).
+>
+> Parágrafo único. As atividades de fiscalização de tributos incidentes sobre as operações de comércio exterior serão supervisionadas e executadas por Auditor-Fiscal da Receita Federal do Brasil (Lei nº 5.172, de 1966, arts. 142, 194 e 196; Lei nº 4.502, de 1964, art. 93; Lei nº 10.593, de 6 de dezembro de 2002, art. 6º, com a redação dada pela Lei nº 11.457, de 16 de março de 2007, art. 9º). (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> Art. 16. A fiscalização aduaneira poderá ser ininterrupta, em horários determinados, ou eventual, nos portos, aeroportos, pontos de fronteira e recintos alfandegados (Decreto-Lei nº 37, de 1966, art. 36, caput, com a redação dada pela Lei nº 10.833, de 29 de dezembro de 2003, art. 77).
+>
+> § 1º A administração aduaneira determinará os horários e as condições de realização dos serviços aduaneiros, nos locais referidos no caput (Decreto-Lei nº 37, de 1966, art. 36, § 1º, com a redação dada pela Lei nº 10.833, de 2003, art. 77).
+>
+> § 2º O atendimento em dias e horas fora do expediente normal da unidade aduaneira é considerado serviço extraordinário, devendo os interessados, na forma estabelecida em ato normativo da Secretaria da Receita Federal do Brasil, ressarcir a administração das despesas decorrentes dos serviços a eles efetivamente prestados (Decreto-Lei nº 37, de 1966, art. 36, § 2º, com a redação dada pelo Decreto-Lei nº 2.472, de 1º de setembro de 1988, art. 1º).
+>
+> Art. 25. A estrutura, competência, denominação, sede e jurisdição das unidades da Secretaria da Receita Federal do Brasil que desempenham as atividades aduaneiras serão reguladas em ato do Ministro de Estado da Fazenda.
+
+### Precedência da autoridade aduaneira (CF, art. 37, XVIII; RA, art. 17)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Base:** a administração fazendária e seus servidores fiscais têm, dentro de suas áreas de competência e jurisdição, **precedência sobre os demais setores administrativos, na forma da lei** (CF, art. 37, XVIII). A lei é o DL 37/66, art. 35: em tudo o que interessar à fiscalização aduaneira, **na zona primária**, a autoridade aduaneira tem precedência sobre as demais (p. 63).
+- **RA, art. 17:** a precedência vale nas áreas de <mark>portos, aeroportos, pontos de fronteira e recintos alfandegados</mark> e em outras áreas onde se autorize carga e descarga de mercadorias ou embarque e desembarque de viajantes do ou para o exterior (p. 63). É o "princípio da supremacia da autoridade aduaneira".
+- **O que ela implica** (§ 1º): (I) as demais autoridades prestam **auxílio imediato** quando requisitadas, com pessoas, equipamentos ou instalações; (II) a autoridade aduaneira **disciplina** a entrada, permanência, movimentação e saída de pessoas, veículos, unidades de carga e mercadorias, sem prejuízo das atribuições das outras autoridades (p. 63).
+- Vale também na **zona de vigilância aduaneira** (§ 2º) (p. 63).
+
+> [!quote]- Texto literal: CF, art. 37, XVIII (Planalto)
+> XVIII - a administração fazendária e seus servidores fiscais terão, dentro de suas áreas de competência e jurisdição, precedência sobre os demais setores administrativos, na forma da lei;
+
+> [!quote]- Texto literal: DL 37/66, art. 35 (como transcrito no PDF, p. 68)
+> Em tudo o que interessar à fiscalização aduaneira, na zona primária, a autoridade aduaneira tem precedência sobre as demais que ali exercem suas atribuições.
+
+> [!quote]- Texto literal: RA, art. 17
+> Art. 17. Nas áreas de portos, aeroportos, pontos de fronteira e recintos alfandegados, bem como em outras áreas nas quais se autorize carga e descarga de mercadorias, ou embarque e desembarque de viajante, procedentes do exterior ou a ele destinados, a autoridade aduaneira tem precedência sobre as demais que ali exerçam suas atribuições (Decreto-Lei nº 37, de 1966, art. 35). (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> § 1º A precedência de que trata o caput implica:
+>
+> I - a obrigação, por parte das demais autoridades, de prestar auxílio imediato, sempre que requisitado pela autoridade aduaneira, disponibilizando pessoas, equipamentos ou instalações necessários à ação fiscal; e (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> II - a competência da autoridade aduaneira, sem prejuízo das atribuições de outras autoridades, para disciplinar a entrada, a permanência, a movimentação e a saída de pessoas, veículos, unidades de carga e mercadorias nos locais referidos no caput, no que interessar à Fazenda Nacional. (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> § 2º O disposto neste artigo aplica-se igualmente à zona de vigilância aduaneira, devendo as demais autoridades prestar à autoridade aduaneira a colaboração que for solicitada. (Redação dada pelo Decreto nº 7.213, de 2010).
+
+> [!tip]- Lupa: como a FGV cobrou a precedência (Q51 da RFB 2023)
+> **A ideia em uma frase:** onde a mercadoria cruza a fronteira, a Aduana manda primeiro; as outras autoridades continuam com suas atribuições, mas cedem quando o interesse é fiscal e ajudam quando requisitadas.
+> **Passo a passo:** (1) o fundamento está na **CF** (art. 37, XVIII), mas ela remete "**na forma da lei**": o limite vem do DL 37/66 (lei) e do RA (art. 17, §§ 1º e 2º). (2) A precedência alcança qualquer autoridade, inclusive delegado da Polícia Federal, que não é subordinado ao Ministro da Fazenda. (3) A apreensão de mercadoria é competência da própria RFB, não exceção à precedência (comentários do PDF, p. 67-68).
+> **O erro clássico:** a Q51 ofereceu exceções inventadas (apreensão em flagrante pela PF; autoridades de saúde em produtos químicos e alimentícios), limites "estabelecidos pelo Ministro da Fazenda, conforme a Constituição" e "lei ordinária ou Medida Provisória". Gabarito **E**: a precedência existe "sempre que se manifestarem interesses conflitantes sobre fatos de natureza fiscal". O próprio comentário do PDF lembra que ela **não se limita** ao conflito: o dever de auxílio imediato (§ 1º, I) existe sem conflito nenhum (p. 68).
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Disposições Gerais (Administração Pública - arts. 37 e 38 da CF/1988)]]: o inciso XVIII já está transcrito no rol do art. 37.
+
+### Prerrogativas da fiscalização: documentos, acesso e informações de terceiros (RA, arts. 18 a 22 e 24)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Guarda de documentos** (art. 18): importador, exportador e adquirente por conta e ordem guardam os documentos das transações <mark>pelo prazo decadencial</mark> e os apresentam quando exigidos. Rol (§ 1º): instrução das declarações, correspondência comercial (inclusive negociação e cotação de preços), contratos comercial, financeiro, cambial, de transporte e de seguro, registros contábeis e documentos fiscais. A mesma obrigação vale para despachante, transportador, agente de carga, depositário e demais intervenientes (§ 5º) (p. 64).
+  - ⚠️ Incêndio, furto, roubo, extravio ou outro sinistro: comunicação **por escrito** à RFB em <mark style="background:rgba(255,0,0,0.25)">48 horas</mark> (§ 2º) (p. 64).
+- **Exibição e acesso** (art. 19): pessoas físicas e jurídicas exibem aos AFRFB mercadorias, livros e documentos e franqueiam estabelecimentos, depósitos, veículos, cofres e móveis <mark>a qualquer hora do dia, ou da noite se estiverem funcionando</mark> (p. 63).
+  - ⚠️ Se há **recusa** em franquear espaço privado fechado ao público, a jurisprudência entende ilegítimo forçar a entrada, pela inviolabilidade do domicílio (CF, art. 5º, XI) (p. 63).
+- **Sigilo comercial não se opõe ao Fisco** (art. 21, que reproduz o CTN, art. 195): não se aplicam disposições que excluam ou limitem o exame de mercadorias, livros e documentos; os livros obrigatórios são conservados **até a prescrição** dos créditos (p. 64).
+- **Livre acesso e força pública** (art. 24): a autoridade tem livre acesso às dependências do porto e às embarcações, atracadas ou não, e aos locais com mercadorias do ou para o exterior; pode **requisitar** o apoio de força pública federal, estadual ou municipal. Requisição é pedido de **efeito vinculante**: a força policial não pode recusar (p. 64; item inédito, p. 72).
+- **Informações de terceiros** (art. 22, que reproduz o CTN, art. 197): mediante **intimação escrita**, tabeliães e serventuários, instituições financeiras, administradoras de bens, corretores, leiloeiros e despachantes oficiais, inventariantes, síndicos, comissários e liquidatários, e outros que a lei designe, informam sobre bens, negócios ou atividades de terceiros. **Exceção:** fatos cobertos por segredo legal de cargo, ofício ou profissão (p. 64-65).
+- **Sigilo bancário:** a LC 105/2001, art. 6º, permite o exame de dados bancários com **processo administrativo instaurado ou procedimento fiscal em curso** e exame **indispensável**; o STF declarou a lei constitucional em 2016. Os dados passam a sigilo fiscal: "**transferência de sigilo**", não quebra (p. 65-66).
+
+> [!quote]- Texto literal: RA, arts. 18, 19, 21, 22 e 24
+> Art. 18. O importador, o exportador ou o adquirente de mercadoria importada por sua conta e ordem têm a obrigação de manter, em boa guarda e ordem, os documentos relativos às transações que realizarem, pelo prazo decadencial estabelecido na legislação tributária a que estão submetidos, e de apresentá-los à fiscalização aduaneira quando exigidos (Lei nº 10.833, de 2003, art. 70, caput):
+>
+> § 1º Os documentos de que trata o caput compreendem os documentos de instrução das declarações aduaneiras, a correspondência comercial, incluídos os documentos de negociação e cotação de preços, os instrumentos de contrato comercial, financeiro e cambial, de transporte e seguro das mercadorias, os registros contábeis e os correspondentes documentos fiscais, bem como outros que a Secretaria da Receita Federal do Brasil venha a exigir em ato normativo (Lei nº 10.833, de 2003, art. 70, § 1º).
+>
+> § 2º Nas hipóteses de incêndio, furto, roubo, extravio ou qualquer outro sinistro que provoque a perda ou deterioração dos documentos a que se refere o caput, deverá ser feita comunicação, por escrito, no prazo de quarenta e oito horas do sinistro, à unidade de fiscalização aduaneira da Secretaria da Receita Federal do Brasil que jurisdicione o domicílio matriz do sujeito passivo, instruída com os documentos que comprovem o registro da ocorrência junto à autoridade competente para apurar o fato (Lei nº 10.833, de 2003, art. 70, §§ 2º e 4º).
+>
+> § 3º No caso de encerramento das atividades da pessoa jurídica, a guarda dos documentos referidos no caput será atribuída à pessoa responsável pela guarda dos demais documentos fiscais, nos termos da legislação específica (Lei nº 10.833, de 2003, art. 70, § 5º).
+>
+> § 4º O descumprimento de obrigação referida no caput implicará o não-reconhecimento de tratamento mais benéfico de natureza tarifária, tributária ou aduaneira eventualmente concedido, com efeitos retroativos à data da ocorrência do fato gerador, caso não sejam apresentadas provas do regular cumprimento das condições previstas na legislação específica para obtê-lo (Lei nº 10.833, de 2003, art. 70, inciso I, alínea “b”).
+>
+> § 5º O disposto no caput aplica-se também ao despachante aduaneiro, ao transportador, ao agente de carga, ao depositário e aos demais intervenientes em operação de comércio exterior quanto aos documentos e registros relativos às transações em que intervierem, na forma e nos prazos estabelecidos pela Secretaria da Receita Federal do Brasil (Lei nº 10.833, de 2003, art. 71).
+>
+> Art. 19. As pessoas físicas ou jurídicas exibirão aos Auditores-Fiscais da Receita Federal do Brasil, sempre que exigidos, as mercadorias, livros das escritas fiscal e geral, documentos mantidos em arquivos magnéticos ou assemelhados, e todos os documentos, em uso ou já arquivados, que forem julgados necessários à fiscalização, e lhes franquearão os seus estabelecimentos, depósitos e dependências, bem assim veículos, cofres e outros móveis, a qualquer hora do dia, ou da noite, se à noite os estabelecimentos estiverem funcionando (Lei nº 4.502, de 30 de novembro de 1964, art. 94 e parágrafo único; e Lei nº 9.430, de 27 de dezembro de 1996, art. 34).
+>
+> § 1º As pessoas físicas ou jurídicas, usuárias de sistema de processamento de dados, deverão manter documentação técnica completa e atualizada do sistema, suficiente para possibilitar a sua auditoria, facultada a manutenção em meio magnético, sem prejuízo da sua emissão gráfica, quando solicitada (Lei nº 9.430, de 1996, art. 38).
+>
+> § 2º As pessoas jurídicas que utilizarem sistemas de processamento eletrônico de dados para registrar negócios e atividades econômicas ou financeiras, escriturar livros ou elaborar documentos de natureza contábil ou fiscal ficam obrigadas a manter, à disposição da Secretaria da Receita Federal do Brasil, os respectivos arquivos digitais e sistemas, pelo prazo decadencial previsto na legislação tributária (Lei nº 8.218, de 29 de agosto de 1991, art. 11, caput, com a redação dada pela Medida Provisória nº 2.158-35, de 24 de agosto de 2001, art. 72).
+>
+> § 3º Na hipótese a que se refere o § 2º, a Secretaria da Receita Federal do Brasil:
+>
+> I - poderá estabelecer prazo inferior ao ali previsto, que poderá ser diferenciado segundo o porte da pessoa jurídica (Lei nº 8.218, de 1991, art. 11, § 1º, com a redação dada pela Medida Provisória nº 2.158-35, de 2001, art. 72); e
+>
+> II - expedirá ou designará a autoridade competente para expedir os atos necessários ao estabelecimento da forma e do prazo em que os arquivos digitais e sistemas deverão ser apresentados (Lei nº 8.218, de 1991, art. 11, §§ 3º e 4º, com a redação dada pela Medida Provisória nº 2.158-35, de 2001, art. 72).
+>
+> Art. 21. Para os efeitos da legislação tributária, não têm aplicação quaisquer disposições legais excludentes ou limitativas do direito de examinar mercadorias, livros, arquivos, documentos, papéis de efeitos comerciais ou fiscais, dos comerciantes, industriais ou produtores, ou da obrigação destes de exibi-los (Lei nº 5.172, de 25 de outubro de 1966, art. 195, caput).
+>
+> Parágrafo único. Os livros obrigatórios de escrituração comercial e fiscal e os comprovantes dos lançamentos neles efetuados serão conservados até que ocorra a prescrição dos créditos tributários decorrentes das operações a que se refiram (Lei nº 5.172, de 1966, art. 195, parágrafo único).
+>
+> Art. 22. Mediante intimação escrita, são obrigados a prestar à autoridade fiscal todas as informações de que disponham com relação aos bens, negócios ou atividades de terceiros (Lei nº 5.172, de 1966, art. 197, caput):
+>
+> I - os tabeliães, os escrivães e demais serventuários de ofício;
+>
+> II - os bancos, as casas bancárias, as caixas econômicas e demais instituições financeiras;
+>
+> III - as empresas de administração de bens;
+>
+> IV - os corretores, os leiloeiros e os despachantes oficiais;
+>
+> V - os inventariantes;
+>
+> VI - os síndicos, os comissários e os liquidatários; e
+>
+> VII - quaisquer outras entidades ou pessoas que a lei designe, em razão de seu cargo, ofício, função, ministério, atividade ou profissão.
+>
+> Parágrafo único. A obrigação prevista no caput não abrange a prestação de informações quanto a fatos sobre os quais o informante esteja legalmente obrigado a observar segredo em razão de cargo, ofício, função, ministério, atividade ou profissão, nos termos da legislação específica (Lei nº 5.172, de 1966, art. 197, parágrafo único).
+>
+> Art. 24. No exercício de suas atribuições, a autoridade aduaneira terá livre acesso (Lei nº 8.630, de 25 de fevereiro de 1993, art. 36, § 2º):
+>
+> I - a quaisquer dependências do porto e às embarcações, atracadas ou não; e
+>
+> II - aos locais onde se encontrem mercadorias procedentes do exterior ou a ele destinadas.
+>
+> Parágrafo único. Para o desempenho das atribuições referidas no caput, a autoridade aduaneira poderá requisitar papéis, livros e outros documentos, bem como o apoio de força pública federal, estadual ou municipal, quando julgar necessário (Lei nº 8.630, de 1993, art. 36, § 2º).
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]]: os arts. 21 e 22 do RA reproduzem os arts. 195 e 197 do CTN.
+> - [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]]: o art. 6º da LC 105, com texto conferido no Planalto, e os Temas 225 e 990.
+
+### Termo de início e espontaneidade no despacho (RA, arts. 23 e 683)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- A autoridade que presidir procedimento fiscal **lavra os termos** que documentam o início, e a legislação fixa **prazo máximo** para a conclusão (art. 23); sempre que possível, no livro fiscal exibido; em separado, entrega-se cópia autenticada (§§ 1º e 2º) (p. 66).
+- O termo de início marca a data a partir da qual fica, em regra, **excluída a denúncia espontânea** do CTN, art. 138 (Hugo de Brito Machado, citado no PDF, p. 66).
+- ⚠️ <mark style="background:rgba(255,0,0,0.25)">Não é espontânea a denúncia apresentada no curso do despacho aduaneiro, até o desembaraço</mark> (art. 683, § 1º, I): registrada a DUIMP, o importador perde a espontaneidade até o desembaraço (p. 66). Item inédito: denúncia depois do registro da declaração e antes do desembaraço "é eficaz" = **errado** (p. 72).
+
+> [!quote]- Texto literal: RA, arts. 23 e 683
+> Art. 23. A autoridade aduaneira que proceder ou presidir a qualquer procedimento fiscal lavrará os termos necessários para que se documente o início do procedimento, na forma da legislação aplicável, que fixará prazo máximo para a sua conclusão (Lei nº 5.172, de 1966, art. 196, caput).
+>
+> § 1º Os termos a que se refere o caput serão lavrados, sempre que possível, em um dos livros fiscais exibidos pela pessoa sujeita à fiscalização (Lei nº 5.172, de 1966, art. 196, parágrafo único).
+>
+> § 2º Quando os termos forem lavrados em separado, deles se entregará, à pessoa sujeita à fiscalização, cópia autenticada pela autoridade aduaneira (Lei nº 5.172, de 1966, art. 196, parágrafo único).
+>
+> Art. 683. A denúncia espontânea da infração, acompanhada, se for o caso, do pagamento dos tributos dos acréscimos legais, excluirá a imposição da correspondente penalidade (Decreto-Lei nº 37, de 1966, art. 102, caput, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 1º; e Lei nº 5.172, de 1966, art. 138, caput).
+>
+> § 1º Não se considera espontânea a denúncia apresentada (Decreto-Lei nº 37, de 1966, art. 102, § 1º, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 1º):
+>
+> I - no curso do despacho aduaneiro, até o desembaraço da mercadoria; ou
+>
+> II - após o início de qualquer outro procedimento fiscal, mediante ato de ofício, escrito, praticado por servidor competente, tendente a apurar a infração.
+>
+> § 2º A denúncia espontânea exclui a aplicação de multas de natureza tributária ou administrativa, com exceção das aplicáveis na hipótese de mercadoria sujeita a pena de perdimento (Decreto-Lei nº 37, de 1966, art. 102, § 2º, com a redação dada pela Lei nº 12.350, de 2010, art. 40). (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> § 3º Depois de formalizada a entrada do veículo procedente do exterior não mais se tem por espontânea a denúncia de infração imputável ao transportador.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Sucessão empresarial, denúncia espontânea e responsabilidade do sócio]]: a regra geral do CTN, art. 138.
+> - [[01 - Processo Administrativo Fiscal Federal (Decreto 70.235-1972)]]: a ficha do PAF federal traz o início do procedimento e a exclusão da espontaneidade do art. 7º do Decreto 70.235.
+
+### Controle aduaneiro de veículos (RA, arts. 26 a 36 e 64)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- Entrada e saída de veículos do ou para o exterior <mark>só por porto, aeroporto ou ponto de fronteira alfandegado</mark> (art. 26). **Exceção:** o <mark style="background:rgba(255,0,0,0.25)">titular da unidade aduaneira jurisdicionante</mark> pode autorizar local não alfandegado **em casos justificados** (§ 2º), como o pouso de emergência (p. 73). ⚠️ "Não poderá ocorrer em local não alfandegado" = **errado** (ATRFB 2012, p. 77).
+- O controle vai do **ingresso à efetiva saída** e se estende às mercadorias e bens a bordo, inclusive bagagem (§ 1º); a autoridade pode determinar o **acompanhamento fiscal** do veículo (art. 30) (p. 73).
+- **Informações:** o transportador informa as cargas e a chegada ou saída (art. 31); o **agente de carga** (quem, em nome do importador ou exportador, contrata o transporte, consolida ou desconsolida cargas e presta serviços conexos) e o **operador portuário** também informam (§ 2º). Prestadas as informações e chegado o veículo, emite-se o **termo de entrada**, que formaliza o ingresso (art. 32); carga, descarga e transbordo **só depois** das informações (parágrafo único). Empresas de transporte internacional informam tripulantes e passageiros (art. 33) (p. 73).
+- **Buscas** em qualquer veículo, <mark>inclusive antes das informações</mark> do art. 31, precedidas de **comunicação verbal ou escrita** ao responsável (art. 34). Indício de falsa declaração de conteúdo → descarga do volume ou da unidade de carga, lavrando-se termo (art. 36) (p. 73).
+- **Proibições ao condutor** (art. 27): estacionar ou carregar e descarregar (inclusive transbordo) fora de local habilitado; trafegar em situação ilegal quanto ao transporte internacional; desviar da rota fixada sem motivo justificado. Também é proibido encostar veículo em outro, sendo um deles do ou para o exterior, de modo a permitir transbordo sem controle (art. 28). **Exceções:** veículos de guerra (salvo transporte comercial), de repartições públicas em serviço, autorizados em operações portuárias ou aeroportuárias, e os que prestam ou recebem socorro (p. 73-74).
+- O **veículo é garantia dos débitos fiscais**, inclusive multas aplicadas ao transportador ou ao condutor (art. 64) (p. 74).
+
+> [!quote]- Texto literal: RA, arts. 26 a 34, 36 e 64
+> Art. 26. A entrada ou a saída de veículos procedentes do exterior ou a ele destinados só poderá ocorrer em porto, aeroporto ou ponto de fronteira alfandegado.
+>
+> § 1º O controle aduaneiro do veículo será exercido desde o seu ingresso no território aduaneiro até a sua efetiva saída, e será estendido a mercadorias e a outros bens existentes a bordo, inclusive a bagagens de viajantes.
+>
+> § 2º O titular da unidade aduaneira jurisdicionante poderá autorizar a entrada ou a saída de veículos por porto, aeroporto ou ponto de fronteira não alfandegado, em casos justificados, e sem prejuízo do disposto no § 1º.
+>
+> Art. 27. É proibido ao condutor de veículo procedente do exterior ou a ele destinado:
+>
+> I - estacionar ou efetuar operações de carga ou descarga de mercadoria, inclusive transbordo, fora de local habilitado;
+>
+> II - trafegar no território aduaneiro em situação ilegal quanto às normas reguladoras do transporte internacional correspondente à sua espécie; e
+>
+> III - desviá-lo da rota estabelecida pela autoridade aduaneira, sem motivo justificado.
+>
+> Art. 28. É proibido ao condutor do veículo colocá-lo nas proximidades de outro, sendo um deles procedente do exterior ou a ele destinado, de modo a tornar possível o transbordo de pessoa ou mercadoria, sem observância das normas de controle aduaneiro.
+>
+> Parágrafo único. Excetuam-se da proibição prevista no caput, os veículos:
+>
+> I - de guerra, salvo se utilizados no transporte comercial;
+>
+> II - das repartições públicas, em serviço;
+>
+> III - autorizados para utilização em operações portuárias ou aeroportuárias, inclusive de transporte de passageiros e tripulantes; e
+>
+> IV - que estejam prestando ou recebendo socorro.
+>
+> Art. 29. O ingresso em veículo procedente do exterior ou a ele destinado será permitido somente aos tripulantes e passageiros, às pessoas em serviço, devidamente identificadas, e às pessoas expressamente autorizadas pela autoridade aduaneira (Decreto-Lei nº 37, de 1966, art. 38).
+>
+> Art. 30. Quando conveniente aos interesses da Fazenda Nacional, poderá ser determinado, pela autoridade aduaneira, o acompanhamento fiscal de veículo pelo território aduaneiro.
+>
+> Art. 31. O transportador deve prestar à Secretaria da Receita Federal do Brasil, na forma e no prazo por ela estabelecidos, as informações sobre as cargas transportadas, bem como sobre a chegada de veículo procedente do exterior ou a ele destinado (Decreto-Lei nº 37, de 1966, art. 37, caput, com a redação dada pela Lei nº 10.833, de 2003, art. 77).
+>
+> § 1º Ao prestar as informações, o transportador, se for o caso, comunicará a existência, no veículo, de mercadorias ou de pequenos volumes de fácil extravio.
+>
+> § 2º O agente de carga, assim considerada qualquer pessoa que, em nome do importador ou do exportador, contrate o transporte de mercadoria, consolide ou desconsolide cargas e preste serviços conexos, e o operador portuário também devem prestar as informações sobre as operações que executem e as respectivas cargas (Decreto-Lei nº 37, de 1966, art. 37, § 1º, com a redação dada pela Lei nº 10.833, de 2003, art. 77).
+>
+> Art. 32. Após a prestação das informações de que trata o art. 31, e a efetiva chegada do veículo ao País, será emitido o respectivo termo de entrada, na forma estabelecida pela Secretaria da Receita Federal do Brasil.
+>
+> Parágrafo único. As operações de carga, descarga ou transbordo em embarcações procedentes do exterior somente poderão ser executadas depois de prestadas as informações referidas no art. 31 (Decreto-Lei nº 37, de 1966, art. 37, § 2º, com a redação dada pela Lei nº 10.833, de 2003, art. 77).
+>
+> Art. 33. As empresas de transporte internacional que operem em linha regular, por via aérea ou marítima, deverão prestar informações sobre tripulantes e passageiros, na forma e no prazo estabelecidos pela Secretaria da Receita Federal do Brasil (Lei nº 10.637, de 30 de dezembro de 2002, art. 28, caput).
+>
+> Parágrafo único. O disposto no caput poderá ser estendido a outras vias de transporte, na forma e no prazo estabelecidos pela Secretaria da Receita Federal do Brasil. (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> Art. 34. A autoridade aduaneira poderá proceder a buscas em qualquer veículo para prevenir e reprimir a ocorrência de infração à legislação aduaneira, inclusive em momento anterior à prestação das informações referidas no art. 31 (Decreto-Lei nº 37, de 1966, art. 37, § 4º, com a redação dada pela Lei nº 10.833, de 2003, art. 77).
+>
+> § 1º A busca a que se refere o caput será precedida de comunicação, verbal ou por escrito, ao responsável pelo veículo.
+>
+> § 2º A Secretaria da Receita Federal do Brasil disporá sobre os casos excepcionais em que será realizada a visita a embarcações, prevista no art. 32 da Lei nº 5.025, de 10 de junho de 1966 (Decreto-Lei nº 37, de 1966, art. 37, § 3º, com a redação dada pela Lei nº 10.833, de 2003, art. 77).
+>
+> Art. 36. Havendo indícios de falsa declaração de conteúdo, a autoridade aduaneira poderá determinar a descarga de volume ou de unidade de carga, para a devida verificação, lavrando-se termo.
+>
+> Art. 64. O veículo será tomado como garantia dos débitos fiscais, inclusive os decorrentes de multas que sejam aplicadas ao transportador ou ao seu condutor (Decreto-Lei nº 37, de 1966, art. 39, § 2º).
+>
+> § 1º Enquanto não concluídos os procedimentos fiscais destinados a verificar a existência de eventuais débitos para com a Fazenda Nacional, a autoridade aduaneira poderá permitir a saída do veículo, mediante termo de responsabilidade firmado pelo representante do transportador, no País (Decreto-Lei nº 37, de 1966, art. 39, § 3º, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 1º).
+>
+> § 2º A exigência do crédito tributário constituído em termo de responsabilidade, na forma do § 1º, será feita de acordo com o disposto nos arts. 761 a 766.
+
+### Manifesto e conhecimento de carga; conferência final de manifesto (RA, arts. 41 a 49, 63, 554 e 658)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conhecimento de carga:** materializa o contrato de frete, um por contrato, emitido pelo transportador em nome do importador; traz descrição, propriedade, valor, origem e destino da mercadoria e as condições do transporte. O original é <mark>prova de posse ou de propriedade</mark> da mercadoria (art. 554) (p. 74; item inédito, p. 78).
+- **Manifesto de carga:** consolida os conhecimentos de um trajeto. <mark>Para cada ponto de descarga, tantos manifestos quantos forem os locais no exterior em que o veículo recebeu carga</mark> (art. 43). O manifesto lista **volumes**, não a especificação das mercadorias, que está no conhecimento (p. 74-75).
+- Na chegada, o responsável apresenta o manifesto, **cópia dos conhecimentos** e a lista de sobressalentes e provisões de bordo (art. 42). ⚠️ Não apresentar manifesto ou declaração equivalente = <mark style="background:rgba(255,0,0,0.25)">declaração negativa de carga</mark> (art. 43, parágrafo único) (p. 75). Conteúdo do manifesto: art. 44.
+- **Correções** (p. 77):
+  - carga embarcada após o encerramento → **manifesto complementar** (art. 45);
+  - ⚠️ divergência entre manifesto e conhecimento → <mark>prevalece o conhecimento</mark>, com correção de ofício do manifesto (art. 47);
+  - volume omitido no manifesto, mas com conhecimento regular → suprido com a apresentação da mercadoria e **declaração escrita** do responsável pelo veículo, <mark style="background:rgba(255,0,0,0.25)">antes de a autoridade conhecer a irregularidade</mark> (art. 48);
+  - conhecimento → **carta de correção** do emitente à autoridade do local de descarga, com o conhecimento, **antes do início do despacho** (art. 46).
+- **Descarga:** registrada pelo transportador e pelo depositário (art. 63); volume quebrado, com diferença de peso, violado ou avariado → conserto e pesagem, com anotação do depositário no registro de descarga (§ 1º); a autoridade pode impor cautelas e isolamento, inclusive em extravio ou avaria (§ 2º) (p. 75-76).
+- **Conferência final de manifesto** (art. 658): confronto do manifesto com os registros de descarga ou armazenamento para constatar **extravio ou acréscimo**; constatado, exigem-se do transportador os tributos e multas. ⚠️ Ressalvas no manifesto para excluir a responsabilidade do transportador <mark style="background:rgba(255,0,0,0.25)">não valem para efeitos fiscais</mark> (art. 49) (p. 76; ESAF, p. 78).
+- Controle de cargas: **MANTRA** (aéreas) e **Siscomex Carga** (portos) (p. 77).
+
+> [!quote]- Texto literal: RA, arts. 41 a 49, 63, 554 e 658
+> Art. 41. A mercadoria procedente do exterior, transportada por qualquer via, será registrada em manifesto de carga ou em outras declarações de efeito equivalente (Decreto-Lei nº 37, de 1966, art. 39, caput).
+>
+> Art. 42. O responsável pelo veículo apresentará à autoridade aduaneira, na forma e no momento estabelecidos em ato normativo da Secretaria da Receita Federal do Brasil, o manifesto de carga, com cópia dos conhecimentos correspondentes, e a lista de sobressalentes e provisões de bordo (Decreto-Lei nº 37, de 1966, art. 39, caput).
+>
+> § 1º Se for o caso, o responsável pelo veículo apresentará, em complemento aos documentos a que se refere o caput, relação das unidades de carga vazias existentes a bordo, declaração de acréscimo de volume ou mercadoria em relação ao manifesto e outras declarações ou documentos de seu interesse.
+>
+> § 2º O conhecimento de carga deverá identificar a unidade de carga em que a mercadoria por ele amparada esteja contida.
+>
+> Art. 43. Para cada ponto de descarga no território aduaneiro, o veículo deverá trazer tantos manifestos quantos forem os locais, no exterior, em que tiver recebido carga.
+>
+> Parágrafo único. A não-apresentação de manifesto ou declaração de efeito equivalente, em relação a qualquer ponto de escala no exterior, será considerada declaração negativa de carga.
+>
+> Art. 44. O manifesto de carga conterá:
+>
+> I - a identificação do veículo e sua nacionalidade;
+>
+> II - o local de embarque e o de destino das cargas;
+>
+> III - o número de cada conhecimento;
+>
+> IV - a quantidade, a espécie, as marcas, o número e o peso dos volumes;
+>
+> V - a natureza das mercadorias;
+>
+> VI - o consignatário de cada partida;
+>
+> VII - a data do seu encerramento; e
+>
+> VIII - o nome e a assinatura do responsável pelo veículo.
+>
+> Art. 45. A carga eventualmente embarcada após o encerramento do manifesto será incluída em manifesto complementar, que deverá conter as mesmas informações previstas no art. 44.
+>
+> Art. 46. Para efeitos fiscais, qualquer correção no conhecimento de carga deverá ser feita por carta de correção dirigida pelo emitente do conhecimento à autoridade aduaneira do local de descarga, a qual, se aceita, implicará correção do manifesto.
+>
+> § 1º A carta de correção deverá estar acompanhada do conhecimento objeto da correção e ser apresentada antes do início do despacho aduaneiro.
+>
+> § 2º A carta de correção apresentada após o início do despacho aduaneiro, até o desembaraço da mercadoria, poderá ainda ser apreciada, a critério da autoridade aduaneira, e não implica denúncia espontânea.
+>
+> § 3º O cumprimento do disposto nos §§ 1º e 2º não elide o exame de mérito do pleito, para fins de aceitação da carta de correção pela autoridade aduaneira.
+>
+> § 4º Os procedimentos para correção do conhecimento de carga de que trata este artigo poderão, ainda, ser efetuados de forma eletrônica, na forma estabelecida pela Secretaria Especial da Receita Federal do Brasil do Ministério da Economia. (Incluído pelo Decreto nº 10.550, de 2020)
+>
+> Art. 47. No caso de divergência entre o manifesto e o conhecimento, prevalecerá este, podendo a correção daquele ser feita de ofício.
+>
+> Art. 48. Se objeto de conhecimento regularmente emitido, a omissão de volume em manifesto de carga poderá ser suprida mediante a apresentação da mercadoria sob declaração escrita do responsável pelo veículo, anteriormente ao conhecimento da irregularidade pela autoridade aduaneira.
+>
+> Art. 49. Para efeitos fiscais, não serão consideradas, no manifesto, ressalvas que visem a excluir a responsabilidade do transportador por extravios ou acréscimos.
+>
+> Art. 63. A mercadoria descarregada de veículo procedente do exterior será registrada pelo transportador, ou seu representante, e pelo depositário, na forma e no prazo estabelecidos pela Secretaria da Receita Federal do Brasil.
+>
+> § 1º O volume que, ao ser descarregado, apresentar-se quebrado, com diferença de peso, com indícios de violação ou de qualquer modo avariado, deverá ser objeto de conserto e pesagem, fazendo-se, ato contínuo, a devida anotação no registro de descarga, pelo depositário. (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> § 2º A autoridade aduaneira poderá determinar a aplicação de cautelas fiscais e o isolamento dos volumes em local próprio do recinto alfandegado, inclusive nos casos de extravio ou avaria.(Incluído pelo Decreto nº 8.010, de 2013)
+>
+> Art. 554. O conhecimento de carga original, ou documento de efeito equivalente, constitui prova de posse ou de propriedade da mercadoria (Decreto-Lei nº 37, de 1966, art. 46, caput, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º).
+>
+> Parágrafo único. A Secretaria da Receita Federal do Brasil poderá dispor sobre hipóteses de não-exigência do conhecimento de carga para instrução da declaração de importação.
+>
+> Art. 658. A conferência final do manifesto de carga destina-se a constatar extravio ou acréscimo de volume ou de mercadoria entrada no território aduaneiro, mediante confronto do manifesto com os registros, informatizados ou não, de descarga ou armazenamento (Decreto-Lei nº 37, de 1966, art. 39, § 1º). (Redação dada pelo Decreto nº 8.010, de 2013)
+
+> [!tip]- Lupa: conferência final de manifesto
+> **A ideia em uma frase:** a RFB confere se o que o transportador **disse** que trazia (manifesto) é o que **chegou** (registro de descarga); a diferença vira tributo e multa contra ele.
+> **Passo a passo:** (1) o navio traz carga dos EUA, do Canadá e do México e descarrega em Santos e em Paranaguá: **6 manifestos**, um por origem e ponto de descarga (exemplo do PDF, p. 74-75). (2) Na descarga, transportador e depositário registram os volumes; avaria ou violação → pesagem e anotação (art. 63). (3) Na conferência final, manifesto × registros (art. 658): faltou volume = **extravio**; sobrou = **acréscimo**. (4) Antes disso, o transportador ainda pode suprir volume omitido que tenha conhecimento regular, se a autoridade ainda não sabia (art. 48).
+> **O erro clássico:** dizer que vale a ressalva do transportador no manifesto (art. 49 diz o contrário) ou que, na divergência, prevalece o manifesto (prevalece o **conhecimento**, art. 47). Outra troca: confundir a correção do **manifesto** (de ofício) com a do **conhecimento** (carta de correção do emitente, antes do despacho).
+
+> [!info]- Ponte
+> - [[#II: não ocorrência e não incidência]]: o extravio apurado aqui é o que torna o II devido (exigido do transportador) na Q57 da RFB 2023.
 
 ## Tributos incidentes sobre o comércio exterior
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- Ficha RFB/FGV (`parcial`): [[02 - Tributos Incidentes sobre o Comércio Exterior (II, IE, IPI, CIDE e Taxa Siscomex)]]
+
+> [!info] Fonte e data do texto
+> **Lastro:** Prof. Ricardo Vale, *Legislação Aduaneira para Receita Federal (Auditor Fiscal)*, aula 2 (Estratégia, PDF de 223 págs: `inbox/RFB/Legislacao-Aduaneira/2. Tributos Incidentes sobre as Merc.pdf`). Entrou a teoria das p. 4–73 (tributação, conceitos e Imposto de Importação) e 193–195 (Taxa Siscomex), depois as p. 144–188 (Imposto de Exportação, IPI-Importação e CIDE-Combustíveis) e 198–212 (incentivos à exportação), mais comentários de questões citados pela página; as páginas desta seção são as desse PDF.
+> **Texto literal:** Regulamento Aduaneiro (**Decreto 6.759/2009**), CF e Lei 10.833/2003, páginas compiladas do Planalto baixadas em **05/12/2026** (cópias em `.vault-meta/leis/`), só a redação vigente (ordinais "1o" normalizados para "1º"). A Res. Gecex 512/2023 e a IN SRF 680/2006 vêm transcritas do PDF (p. 62 e 195), não da fonte oficial.
+> **Só pelo PDF, sem conferência na fonte oficial:** valores do Remessa Conforme (MP 1.357/2026 e Portaria MF 1.342/2026), ADPF 400 (março de 2026), os efeitos da LC 214/2025 sobre os regimes do II, o IPI zero a partir de 2027 e a extinção do Reintegra. Tratar como "segundo o PDF" até conferir.
+> **AFRMM, Taxa do Mercante, CBS e Imposto Seletivo** (as seções 2.10 a 2.13 do PDF, p. 219, só têm o título): escritos direto da fonte oficial, **Lei 10.893/2004** e **LC 214/2025**, páginas compiladas do Planalto baixadas em **05/12/2026** (cópias em `.vault-meta/leis/`), já com as alterações da **LC 227/2026**.
+> **Sem lastro neste PDF:** PIS/COFINS-Importação (sem seção; ver [[P2 - Legislação Tributária Federal#PIS e COFINS]]).
+
+> [!example]- Cobrado na RFB 2023 (FGV)
+> - **Q52**: momento do fato gerador do II → [[#II: fato gerador e seu momento]]
+> - **Q53**: contribuinte do II → [[#II: sujeitos e mercadoria não identificada]]
+> - **Q54**: momento da Taxa Siscomex → [[#Taxa de Utilização do Siscomex]]
+> - **Q57**: não incidência do II × extravio em trânsito → [[#II: não ocorrência e não incidência]]
+>
+> Prova resolvida: [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)]]
+
+### Tributação do comércio exterior e princípios (CF)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Na importação** incidem, a princípio: II, IPI, ICMS, PIS/PASEP-Importação e COFINS-Importação e, desde 1º/1/2026, CBS e IBS. Há ainda as taxas de utilização do **Siscomex** e do **Mercante** e, conforme a operação, as CIDE (**CIDE-Combustíveis** e **AFRMM**). O **Imposto Seletivo** entra a partir de 2027 (p. 4).
+- **Transição** (EC 132/2023 e LC 214/2025, segundo o PDF, p. 4-5):
+  - **2026:** ano-teste: CBS 0,9% e IBS 0,1%, inclusive na importação; quem cumpre as obrigações acessórias fica <mark style="background:rgba(255,0,0,0.25)">dispensado do recolhimento</mark> (LC 214, art. 348): há incidência, mas, em regra, não há pagamento;
+  - **2027:** cobrança efetiva da CBS, extinção do PIS e da COFINS (inclusive Importação), entrada do IS; IPI com alíquota zero, <mark>salvo produtos com industrialização incentivada na ZFM</mark> (o IPI não é extinto);
+  - **2029 a 2032:** redução progressiva do ICMS e do ISS, com aumento escalonado do IBS;
+  - **2033:** sobre o consumo e a importação, só CBS, IBS e, quando cabível, IS.
+- **Competência:** II e IE são da União (CF, art. 153, I e II), como o IPI, o PIS/COFINS-Importação e as CIDE (art. 149, <mark>competência exclusiva da União</mark>); as taxas do Siscomex e do Mercante se apoiam no art. 145, II; o ICMS-Importação é estadual (art. 155, § 2º, IX, "a"); o **IBS** é de competência **compartilhada** entre Estados, DF e Municípios, gerido por Comitê Gestor (art. 156-A) (p. 5-6).
+- **Na exportação** só incide o **IE**. Tudo o mais é **imunidade**: IPI (art. 153, § 3º, III), ICMS (art. 155, § 2º, X, "a"), contribuições sociais e CIDE sobre receitas de exportação (art. 149, § 2º, I), IBS e CBS (art. 156-A, § 1º, III, com manutenção dos créditos) e IS (art. 153, § 6º, I) (p. 6-7).
+- **Extrafiscalidade** → exceções aos princípios (p. 8-10):
+
+| Tributo | Legalidade (alterar alíquota) | Anterioridade anual | Noventena |
+| --- | --- | --- | --- |
+| II e IE | **exceção** (Executivo; hoje, Resolução da **CAMEX**) | exceção | exceção |
+| IPI | exceção | exceção | <mark style="background:rgba(255,0,0,0.25)">obedece</mark> |
+| PIS/COFINS-Importação | obedece | exceção | obedece (art. 195, § 6º) |
+| CBS | obedece | exceção | obedece (art. 195, § 6º) |
+| IBS | obedece | obedece | obedece |
+| IS | obedece (lei ordinária) | obedece | obedece |
+
+- ⚠️ A CAMEX fixa a alíquota do **II e do IE**; dizer que ela fixa a alíquota "dos tributos incidentes sobre o comércio exterior" está <mark style="background:rgba(255,0,0,0.25)">errado</mark>, porque há outros tributos (p. 9).
+- ⚠️ O II **não** escapa da **irretroatividade** (art. 150, III, "a"): a exceção é só a legalidade quanto a alíquotas, a anterioridade e a noventena (item inédito, p. 14).
+- Valem também as demais limitações gerais: isonomia, não confisco, uniformidade, vedação de isenção heterônoma e vedação de diferença por procedência ou destino (p. 10-11).
+
+> [!quote]- Texto literal: CF, arts. 149, § 2º; 150, § 1º; 153, § 1º; e 195, § 6º (Planalto)
+> **Art. 149** (...)
+>
+> § 2º As contribuições sociais e de intervenção no domínio econômico de que trata o caput deste artigo:
+>
+> I - não incidirão sobre as receitas decorrentes de exportação;
+>
+> II - incidirão também sobre a importação de produtos estrangeiros ou serviços;
+>
+> III - poderão ter alíquotas:
+>
+> a) ad valorem, tendo por base o faturamento, a receita bruta ou o valor da operação e, no caso de importação, o valor aduaneiro;
+>
+> b) específica, tendo por base a unidade de medida adotada.
+>
+> **Art. 150** (...)
+>
+> § 1º A vedação do inciso III, b, não se aplica aos tributos previstos nos arts. 148, I, 153, I, II, IV e V; e 154, II; e a vedação do inciso III, c, não se aplica aos tributos previstos nos arts. 148, I, 153, I, II, III e V; e 154, II, nem à fixação da base de cálculo dos impostos previstos nos arts. 155, III, e 156, I.
+>
+> **Art. 153** (...)
+>
+> § 1º É facultado ao Poder Executivo, atendidas as condições e os limites estabelecidos em lei, alterar as alíquotas dos impostos enumerados nos incisos I, II, IV e V.
+>
+> **Art. 195** (...)
+>
+> § 6º As contribuições sociais de que trata este artigo só poderão ser exigidas após decorridos noventa dias da data da publicação da lei que as houver instituído ou modificado, não se lhes aplicando o disposto no art. 150, III, "b".
+
+> [!tip]- Lupa: quem escapa de qual princípio
+> **A ideia em uma frase:** quanto mais "regulatório" o tributo, mais exceções; II e IE escapam de tudo (salvo da irretroatividade), o IPI só não escapa da noventena, as contribuições só escapam da anterioridade anual, e o IBS e o IS não escapam de nada.
+> **Passo a passo:** (1) é II ou IE? alíquota por ato da CAMEX, efeito imediato. (2) É IPI? alíquota por decreto (TIPI), sem anterioridade anual, mas **espera 90 dias**. (3) É contribuição do art. 195 (PIS/COFINS-Importação, CBS)? Lei para a alíquota, **sem** anterioridade anual, **com** noventena. (4) É IBS ou IS? Regra cheia.
+> **Exemplo do PDF (p. 8-9):** lei que majora tributo em 1º/11/2026: pela anterioridade, cobra em 1º/1/2027; somando a noventena, só em **1º/2/2027**.
+> **O erro clássico:** tratar a CBS e o IBS como gêmeos na anterioridade (a CBS segue o art. 195, § 6º; o IBS, a regra geral) ou incluir a irretroatividade entre as exceções do II.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Legalidade: exceções e atualização monetária]]: as exceções à legalidade e à anterioridade no quadro geral dos tributos.
+> - [[P2 - Reforma Tributária#ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)]]: o cronograma de 2026 a 2033 pela fonte.
+
+### Conceitos: produto, bem e mercadoria
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Bem:** coisa corpórea ou incorpórea com utilidade econômica, avaliável em dinheiro. **Produto:** o que foi extraído de outra coisa; conceito <mark style="background:rgba(255,0,0,0.25)">mais amplo que o de bem</mark>. **Mercadoria:** bem móvel objeto de operação mercantil; toda mercadoria é bem, nem todo bem é mercadoria (a bagagem é bem, não mercadoria) (Liziane Angelotti, citada no PDF, p. 14).
+- A CF autoriza o II e o IE sobre **produtos** (art. 153, I e II); o RA fala em **mercadoria** (arts. 69 e 212). Pela interpretação sistemática, II e IE incidem sobre **bens**: há II sobre bagagem, sobre operações sem transferência de propriedade (aluguel, arrendamento operacional) e sobre doação (p. 15-16). Código Aduaneiro do Mercosul (não vigente): mercadoria é <mark>todo bem suscetível de um destino aduaneiro</mark> (p. 15).
+- **Na prova** (p. 16): literalidade do RA → "II incide sobre mercadoria estrangeira"; debate doutrinário → "bens estrangeiros"; literalidade da CF → "produtos estrangeiros". ⚠️ "A CF, art. 153, I, fala em bens estrangeiros" = <mark style="background:rgba(255,0,0,0.25)">errado</mark> (ATRFB 2012, p. 16-17).
+- **Nacional:** fabricado no Brasil ou com <mark>transformação substancial</mark> aqui (regras de origem). **Estrangeiro:** originário do exterior. **Nacionalizado:** estrangeiro importado com **ânimo de definitividade**. **Desnacionalizado:** nacional ou nacionalizado exportado em definitivo (p. 17-18).
+- ⚠️ A nacionalização ocorre com a importação **a título definitivo**, <mark style="background:rgba(255,0,0,0.25)">independentemente do despacho para consumo</mark> (art. 212, § 1º; ESAF, p. 19-21). Admissão temporária não nacionaliza (o retorno é **reexportação**); exportação temporária não desnacionaliza (o retorno é **reimportação**) (p. 18).
+- Revender ao exterior mercadoria já importada em definitivo é **exportação**, não reexportação nem devolução (ESAF, p. 19).
+
+> [!quote]- Texto literal: CF, art. 153, caput, I e II (Planalto)
+> Art. 153. Compete à União instituir impostos sobre:
+>
+> I - importação de produtos estrangeiros;
+>
+> II - exportação, para o exterior, de produtos nacionais ou nacionalizados;
+
+> [!quote]- Texto literal: RA, arts. 69 e 212
+> Art. 69. O imposto de importação incide sobre mercadoria estrangeira (Decreto-Lei nº 37, de 1966, art. 1º, caput, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 1º).
+>
+> Parágrafo único. O imposto de importação incide, inclusive, sobre bagagem de viajante e sobre bens enviados como presente ou amostra, ou a título gratuito (Decreto nº 1.789, de 12 de janeiro de 1996, art. 62).
+>
+> Art. 212. O imposto de exportação incide sobre mercadoria nacional ou nacionalizada destinada ao exterior (Decreto-Lei nº 1.578, de 11 de outubro de 1977, art. 1º, caput).
+>
+> § 1º Considera-se nacionalizada a mercadoria estrangeira importada a título definitivo.
+>
+> § 2º A Câmara de Comércio Exterior, observada a legislação específica, relacionará as mercadorias sujeitas ao imposto (Decreto-Lei nº 1.578, de 1977, art. 1º, § 3º, com a redação dada pela Lei nº 9.716, de 26 de novembro de 1998, art. 1º).
+
+### II: natureza, lançamento, base de cálculo e pagamento
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Natureza extrafiscal:** regula as importações (protege a indústria nacional ou estimula a entrada de bens); a arrecadação é efeito, não fim (cerca de 3% da arrecadação total) (p. 21). Por isso o Executivo altera as alíquotas (CF, art. 153, § 1º; hoje, a **CAMEX**, por Resolução), respeitando os tetos consolidados na **OMC** e a **TEC** do Mercosul, salvo as exceções à TEC (p. 22).
+- **Lançamento:** em regra, <mark>por homologação</mark>, e <mark style="background:rgba(255,0,0,0.25)">não por declaração</mark>, apesar da DI/DUIMP: o importador registra a declaração e os tributos são debitados na hora, sem exame prévio; a autoridade homologa depois. Há lançamento **de ofício** quando a autoridade acha incorreção (p. 22-23; item de 2026, p. 25).
+  - Homologação expressa ou tácita; sem prazo em lei, **5 anos do fato gerador** (CTN, art. 150, § 4º), salvo dolo, fraude ou simulação (p. 23).
+  - A **DUIMP** sucede a **DI**, desligada ao longo de 2026 no Novo Processo de Importação; a legislação ainda fala em DI (p. 23).
+- **Base de cálculo** (art. 75): alíquota **ad valorem** → <mark>valor aduaneiro</mark> (Acordo de Valoração do Artigo VII do GATT, com status de lei ordinária); alíquota **específica** → <mark>quantidade</mark> na unidade de medida (ex.: US$ 2,00/kg sobre 2.000 kg). O valor aduaneiro não é exatamente o CIF, mas suas parcelas principais são mercadoria, frete e seguro internacionais: "toma-se como base o valor CIF" é aceitável (p. 24).
+- **Alíquota:** a da **TEC**, vigente na data do fato gerador, salvo RTS, bagagem em tributação especial e RTU; em acordo internacional prevalece o tratamento do acordo, <mark>salvo se a TEC for mais favorável</mark> (art. 95) (p. 24-25).
+- **Câmbio:** taxa vigente na data do fato gerador (art. 97); desde 3/6/2012 (Decisão CMC 13/2007), a taxa do fechamento do **dia anterior** à numeração da declaração (p. 25).
+- **Pagamento:** <mark>na data do registro da declaração</mark>, por débito automático; o Ministro da Fazenda pode fixar outros momentos em casos especiais (art. 107). Depósito em garantia: na **Caixa Econômica Federal** (p. 26).
+
+> [!quote]- Texto literal: RA, arts. 75, 95, 97 e 107
+> Art. 75. A base de cálculo do imposto é (Decreto-Lei nº 37, de 1966, art. 2º, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 1º, e Acordo sobre a Implementação do Artigo VII do Acordo Geral sobre Tarifas e Comércio - GATT 1994 - Acordo de Valoração Aduaneira, Artigo 1, aprovado pelo Decreto Legislativo nº 30, de 15 de dezembro de 1994, e promulgado pelo Decreto nº 1.355, de 30 de dezembro de 1994):
+>
+> I - quando a alíquota for ad valorem, o valor aduaneiro apurado segundo as normas do Artigo VII do Acordo Geral sobre Tarifas e Comércio - GATT 1994; e
+>
+> II - quando a alíquota for específica, a quantidade de mercadoria expressa na unidade de medida estabelecida.
+>
+> Art. 95. Quando se tratar de mercadoria importada ao amparo de acordo internacional firmado pelo Brasil, prevalecerá o tratamento nele previsto, salvo se da aplicação das normas gerais resultar tributação mais favorável.
+>
+> Art. 97. Para efeito de cálculo do imposto, os valores expressos em moeda estrangeira deverão ser convertidos em moeda nacional à taxa de câmbio vigente na data em que se considerar ocorrido o fato gerador (Decreto-Lei nº 37, de 1966, art. 24, caput).
+>
+> Parágrafo único. Compete ao Ministro de Estado da Fazenda alterar a forma de fixação da taxa de câmbio a que se refere o caput (Lei nº 8.981, de 20 de janeiro de 1995, art. 106).
+>
+> Art. 107. O imposto será pago na data do registro da declaração de importação (Decreto-Lei nº 37, de 1966, art. 27).
+>
+> Parágrafo único. O Ministro de Estado da Fazenda poderá fixar, em casos especiais, outros momentos para o pagamento do imposto.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#3. Imposto de Importação e Imposto de Exportação (arts. 19 a 28)]]: o II no CTN (fato gerador, base de cálculo e contribuinte).
+> - [[P2 - Comércio Internacional#Valoração aduaneira (Artigo VII do GATT) e incentivos à exportação]]: os métodos do valor aduaneiro (nota ainda em esqueleto).
+
+### II: fato gerador e seu momento
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Fato gerador:** <mark>entrada de mercadoria estrangeira no território aduaneiro</mark> (art. 72): é o elemento **espacial**. Como é impossível saber o instante exato em que o navio ou o avião cruzou a fronteira, a lei fixa o **momento** (elemento temporal) para o cálculo (art. 73) (p. 26). Para o STJ, o fato gerador ocorre na entrada, mas <mark>se aperfeiçoa com o registro da DI</mark> no regime comum (REsp 362.910/PR) (p. 26-27).
+- **Momentos do art. 73:**
+  - **I** registro da declaração de mercadoria **despachada para consumo**, inclusive sob regime suspensivo e remessa postal ou bagagem no regime comum (parágrafo único);
+  - **II** dia do **lançamento**, quando não há declaração: (a) remessa postal fora do regime comum (RTS); (b) bagagem; (c) <mark>extravio verificado</mark> pela autoridade; (d) mercadoria sem declaração que foi **consumida, revendida ou não localizada**;
+  - **III** vencimento do prazo de permanência em recinto alfandegado, se o despacho de mercadoria **abandonada** começar antes do perdimento;
+  - **IV** registro da declaração de **admissão temporária para utilização econômica** (há pagamento parcial; a contrario sensu, os outros regimes suspensivos não geram fato gerador, posição do concurso AFRFB 2009, tema controverso) (p. 27-34).
+- ⚠️ A alíquota aplicada é a da data do **registro** da declaração, <mark style="background:rgba(255,0,0,0.25)">não a da entrada</mark> física da mercadoria (Despachante 2012, p. 35).
+- **Extravio:** fato gerador **presumido** (art. 72, § 1º; não vale para malas e remessas postais, § 2º). Quem paga é o **responsável** (transportador ou depositário), e o importador que já pagou tem **restituição**. Granel: diferença <mark style="background:rgba(255,0,0,0.25)">até 1%</mark> não é exigida; acima de 1%, exige-se sobre todo o extravio (§§ 3º e 4º). A vistoria aduaneira acabou (Lei 12.350/2010; Decreto 8.010/2013): hoje se **verifica** o extravio e lavra-se auto de infração, por isso o texto passou de "apurado" para "verificado" (p. 31-32).
+- **Avaria:** a mercadoria entrou; reduz-se a base de cálculo na proporção do prejuízo, com restituição do excesso (p. 31).
+- **Mercadoria sem declaração:** achada → **perdimento**, sem II; consumida, revendida ou não localizada → II, lançado de ofício (p. 32).
+- **Abandono** (art. 642): 90 dias da descarga (ou do aviso de chegada da remessa no regime comum); 45 dias após o prazo do entreposto, após o prazo em recinto de zona secundária ou da chegada da bagagem; 60 dias da notificação do art. 640; e as hipóteses do § 1º (30 dias da ciência da relevação ou do direito de retomar; despacho interrompido por 60 dias). Antes do perdimento, o importador pode iniciar o despacho pagando tributos, juros, multa de mora e despesas de armazenagem (art. 643) (p. 33-34).
+
+> [!quote]- Texto literal: RA, arts. 72, 73, 642 e 643
+> Art. 72. O fato gerador do imposto de importação é a entrada de mercadoria estrangeira no território aduaneiro (Decreto-Lei nº 37, de 1966, art. 1º, caput, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 1º).
+>
+> § 1º Para efeito de ocorrência do fato gerador, considera-se entrada no território aduaneiro a mercadoria que conste como importada e cujo extravio tenha sido verificado pela autoridade aduaneira (Decreto-Lei nº 37, de 1966, art. 1º, § 2º com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 1º). (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> § 2º O disposto no § 1º não se aplica às malas e às remessas postais internacionais.
+>
+> § 3º As diferenças percentuais de mercadoria a granel, apuradas na verificação da mercadoria, no curso do despacho aduaneiro, não serão consideradas para efeitos de exigência do imposto, até o limite de um por cento (Lei nº 10.833, de 2003, art. 66).
+>
+> § 4º O disposto no § 3º não se aplica à hipótese de diferença percentual superior a um por cento. (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> Art. 73. Para efeito de cálculo do imposto, considera-se ocorrido o fato gerador (Decreto-Lei nº 37, de 1966, art. 23, caput e parágrafo único, este com a redação dada pela Lei nº 12.350, de 2010, art. 40): (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> I - na data do registro da declaração de importação de mercadoria submetida a despacho para consumo;
+>
+> II - no dia do lançamento do correspondente crédito tributário, quando se tratar de:
+>
+> a) bens contidos em remessa postal internacional não sujeitos ao regime de importação comum;
+>
+> b) bens compreendidos no conceito de bagagem, acompanhada ou desacompanhada;
+>
+> c) mercadoria constante de manifesto ou de outras declarações de efeito equivalente, cujo extravio tenha sido verificado pela autoridade aduaneira; ou (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> d) mercadoria estrangeira que não haja sido objeto de declaração de importação, na hipótese em que tenha sido consumida ou revendida, ou não seja localizada; (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> III - na data do vencimento do prazo de permanência da mercadoria em recinto alfandegado, se iniciado o respectivo despacho aduaneiro antes de aplicada a pena de perdimento da mercadoria, na hipótese a que se refere o inciso XXI do art. 689 (Lei nº 9.779, de 19 de janeiro de 1999, art. 18, caput e parágrafo único); ou (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> IV - na data do registro da declaração de admissão temporária para utilização econômica (Lei nº 9.430, de 1996, art. 79, caput). (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> Parágrafo único. O disposto no inciso I aplica-se, inclusive, no caso de despacho para consumo de mercadoria sob regime suspensivo de tributação, e de mercadoria contida em remessa postal internacional ou conduzida por viajante, sujeita ao regime de importação comum.
+>
+> Art. 642. Considera-se abandonada a mercadoria que permanecer em recinto alfandegado sem que o seu despacho de importação seja iniciado no decurso dos seguintes prazos (Decreto-Lei nº 1.455, de 1976, art. 23, incisos II e III):
+>
+> I - noventa dias:
+>
+> a) da sua descarga; e
+>
+> b) do recebimento do aviso de chegada da remessa postal internacional sujeita ao regime de importação comum;
+>
+> II - quarenta e cinco dias:
+>
+> a) após esgotar-se o prazo de sua permanência em regime de entreposto aduaneiro;
+>
+> b) após esgotar-se o prazo de sua permanência em recinto alfandegado de zona secundária; e
+>
+> c) da sua chegada ao País, trazida do exterior como bagagem, acompanhada ou desacompanhada; e
+>
+> III - sessenta dias da notificação a que se refere o art. 640.
+>
+> § 1º Considera-se também abandonada a mercadoria que permaneça em recinto alfandegado, e cujo despacho de importação:
+>
+> I - não seja iniciado ou retomado no prazo de trinta dias da ciência (Decreto-Lei nº 1.455, de 1976, art. 23, inciso II; e Lei nº 9.779, de 1999, art. 18, caput):
+>
+> a) da relevação da pena de perdimento aplicada; ou
+>
+> b) do reconhecimento do direito de iniciar ou de retomar o despacho; ou
+>
+> II - tenha seu curso interrompido durante sessenta dias, por ação ou por omissão do importador (Decreto-Lei nº 1.455, de 1976, art. 23, inciso II, alínea “b”).
+>
+> § 2º O prazo a que se refere a alínea “b” do inciso II do caput é de setenta e cinco dias, contados da data de entrada da mercadoria no recinto.
+>
+> § 3º Na hipótese em que a mercadoria a que se refere a alínea “c” do inciso II do caput que não se enquadre no conceito de bagagem, aplicam-se os prazos referidos na alínea “a” do inciso I do caput ou na alínea “b” do inciso II do caput, conforme o caso.
+>
+> § 4º No caso de bagagem de viajante saindo da Zona Franca de Manaus para qualquer outro ponto do território aduaneiro, o prazo estabelecido na alínea “c” do inciso II do caput será contado da data de embarque do viajante.
+>
+> Art. 643. Nas hipóteses a que se refere o art. 642, o importador, antes de aplicada a pena de perdimento, poderá iniciar o respectivo despacho de importação, mediante o cumprimento das formalidades exigíveis e o pagamento dos tributos incidentes na importação, acrescidos de juros e de multa de mora, e das despesas decorrentes da permanência da mercadoria em recinto alfandegado (Lei nº 9.779, de 1999, art. 18, caput).
+>
+> Parágrafo único. A Secretaria da Receita Federal do Brasil expedirá os atos necessários à aplicação do disposto no caput (Lei nº 9.779, de 1999, art. 20).
+
+> [!tip]- Lupa: o momento do fato gerador (Q52)
+> **A ideia em uma frase:** o fato gerador é a entrada, mas, para calcular, o RA "congela" o fato num ato documentado: o registro da declaração ou, quando não há declaração, o lançamento.
+> **Passo a passo:** (1) houve declaração de importação para consumo? → **registro** (art. 73, I). (2) Não houve declaração (RTS, bagagem, extravio, mercadoria sumida)? → **lançamento** (art. 73, II). (3) Mercadoria abandonada cujo despacho começou antes do perdimento? → **fim do prazo** de permanência (III). (4) Admissão temporária para utilização econômica? → **registro** da declaração de admissão (IV).
+> **Na prova:** na **Q52** do AFRFB 2023 (FGV), "para fins de cálculo", a resposta foi a **data do registro da DI** no Siscomex; as erradas trocaram por descarga, extravio, licenciamento e **desembaraço**. A questão gêmea do Analista 2023 (FGV) deu a mesma resposta, contra licenciamento, desembarque, abandono, perdimento e retorno de exportação temporária (p. 74-77).
+> **O erro clássico:** cair no **desembaraço** (é o fim do despacho, não o fato gerador) ou na **descarga/entrada física** (é o elemento espacial, não o momento do cálculo).
+
+### II: não ocorrência e não incidência
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Não constitui fato gerador** (art. 74): (I) <mark>pescado capturado fora das águas territoriais por empresa localizada no País</mark>, cumpridas as regras da pesca; (II) retorno de mercadoria em **exportação temporária**, <mark style="background:rgba(255,0,0,0.25)">ainda que descumprido o regime</mark> (cabe a multa do art. 724) (p. 36). ⚠️ O critério do inciso I é a **empresa localizada no território**, e não "navio de bandeira brasileira" (item de 2026, p. 40-41).
+- **Mercadoria estrangeira** inclui a nacional ou nacionalizada exportada **em definitivo** que retorna (desnacionalizou-se): sobre ela incide II (art. 70, caput). Segundo o PDF, o STF julgou a regra **constitucional** na **ADPF 400** (março de 2026, unanimidade): importa de onde o produto vem, não onde nasceu (p. 36-37).
+- **Exceções do art. 70** (o retorno **não** é estrangeiro): consignação não vendida no prazo; <mark>defeito técnico, reparo ou substituição</mark>; mudança na sistemática de importação do país de destino; guerra ou calamidade pública; outros fatores alheios à vontade do exportador. ⚠️ Mas máquinas e equipamentos nacionais exportados por **empresa de engenharia** para obra no exterior **voltam como estrangeiros** (parágrafo único) (p. 37-39). "Toda mercadoria exportada que retorne é estrangeira" = <mark style="background:rgba(255,0,0,0.25)">errado</mark> (AFRFB 2012, p. 41).
+- **Não incidência sobre mercadoria estrangeira** (art. 71): (I) erro inequívoco ou comprovado de expedição, com redestinação ou devolução; (II) reposição de mercadoria idêntica, em igual quantidade e valor, que se revelou defeituosa após o desembaraço; (III) mercadoria com **perdimento**, <mark style="background:rgba(255,0,0,0.25)">salvo se não localizada, consumida ou revendida</mark>; (IV) devolvida ao exterior **antes do registro** da declaração; (V) embarcação construída no Brasil que volta ao registro brasileiro, de subsidiária integral para a mesma empresa; (VI) destruída sob controle aduaneiro, sem ônus para a Fazenda, antes do desembaraço (a autoridade pode indeferir, § 2º-A); (VII) em **trânsito de passagem**, <mark>acidentalmente destruída</mark> (p. 39-40).
+
+> [!quote]- Texto literal: RA, arts. 70, 71 e 74
+> Art. 70. Considera-se estrangeira, para fins de incidência do imposto, a mercadoria nacional ou nacionalizada exportada, que retorne ao País, salvo se (Decreto-Lei nº 37, de 1966, art. 1º, § 1º, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 1º):
+>
+> I - enviada em consignação e não vendida no prazo autorizado;
+>
+> II - devolvida por motivo de defeito técnico, para reparo ou para substituição;
+>
+> III - por motivo de modificações na sistemática de importação por parte do país importador;
+>
+> IV - por motivo de guerra ou de calamidade pública; ou
+>
+> V - por outros fatores alheios à vontade do exportador.
+>
+> Parágrafo único. Serão ainda considerados estrangeiros, para os fins previstos no caput, os equipamentos, as máquinas, os veículos, os aparelhos e os instrumentos, bem como as partes, as peças, os acessórios e os componentes, de fabricação nacional, adquiridos no mercado interno pelas empresas nacionais de engenharia, e exportados para a execução de obras contratadas no exterior, na hipótese de retornarem ao País (Decreto-Lei nº 1.418, de 3 de setembro de 1975, art. 2º, caput e § 2º).
+>
+> Art. 71. O imposto não incide sobre:
+>
+> I - mercadoria estrangeira que, corretamente descrita nos documentos de transporte, chegar ao País por erro inequívoco ou comprovado de expedição, e que for redestinada ou devolvida para o exterior;
+>
+> II - mercadoria estrangeira idêntica, em igual quantidade e valor, e que se destine a reposição de outra anteriormente importada que se tenha revelado, após o desembaraço aduaneiro, defeituosa ou imprestável para o fim a que se destinava, desde que observada a regulamentação editada pelo Ministério da Fazenda;
+>
+> III - mercadoria estrangeira que tenha sido objeto da pena de perdimento, exceto na hipótese em que não seja localizada, tenha sido consumida ou revendida (Decreto-Lei nº 37, de 1966, art. 1º, § 4º, inciso III, com a redação dada pela Lei nº 10.833, de 2003, art. 77);
+>
+> IV - mercadoria estrangeira devolvida para o exterior antes do registro da declaração de importação, observada a regulamentação editada pelo Ministério da Fazenda;
+>
+> V - embarcações construídas no Brasil e transferidas por matriz de empresa brasileira de navegação para subsidiária integral no exterior, que retornem ao registro brasileiro, como propriedade da mesma empresa nacional de origem (Lei nº 9.432, de 8 de janeiro de 1997, art. 11, § 10);
+>
+> VI - mercadoria estrangeira destruída, sob controle aduaneiro, sem ônus para a Fazenda Nacional, antes de desembaraçada (Decreto-Lei nº 37, de 1966, art. 1º, § 4º, inciso I, com a redação dada pela Lei n 12.350, de 2010, art. 40); e (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> VII - mercadoria estrangeira em trânsito aduaneiro de passagem, acidentalmente destruída (Decreto-Lei nº 37, de 1966, art. 1º, § 4º, inciso II, com a redação dada pela Lei nº 10.833, de 2003, art. 77).
+>
+> § 1º Na hipótese do inciso I do caput:
+>
+> I - será dispensada a verificação da correta descrição, quando se tratar de remessa postal internacional destinada indevidamente por erro do correio de procedência; e
+>
+> II - considera-se erro inequívoco de expedição, aquele que, por sua evidência, demonstre destinação incorreta da mercadoria.
+>
+> § 2º A mercadoria a que se refere o inciso I do caput poderá ser redestinada ou devolvida ao exterior, inclusive após o respectivo desembaraço aduaneiro, observada a regulamentação editada pelo Ministério da Fazenda.
+>
+> § 2-A. A autoridade aduaneira poderá indeferir a solicitação da destruição a que se refere o inciso VI do caput, com base em legislação específica. (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> § 3º Será cancelado o eventual lançamento de crédito tributário relativo a remessa postal internacional:
+>
+> I - destruída por decisão da autoridade aduaneira;
+>
+> II - liberada para devolução ao correio de procedência; ou
+>
+> III - liberada para redestinação para o exterior.
+>
+> Art. 74. Não constitui fato gerador do imposto a entrada no território aduaneiro:
+>
+> I - do pescado capturado fora das águas territoriais do País, por empresa localizada no seu território, desde que satisfeitas as exigências que regulam a atividade pesqueira; e
+>
+> II - de mercadoria à qual tenha sido aplicado o regime de exportação temporária, ainda que descumprido o regime (Decreto-Lei nº 37, de 1966, art. 92, § 4º, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art.1º).
+>
+> Parágrafo único. Na hipótese de descumprimento de que trata o inciso II, aplica-se a multa referida no art. 724.
+
+> [!tip]- Lupa: quando o II é devido mesmo sem nacionalizar (Q57)
+> **A ideia em uma frase:** o art. 71 só afasta o II na **destruição acidental** em trânsito de passagem; o **extravio** é outra coisa, porque a lei presume que a mercadoria extraviada entrou (art. 72, § 1º) e cobra do transportador.
+> **Passo a passo:** (1) a mercadoria é nacional exportada que voltou? Veja se cabe uma exceção do art. 70 (defeito, erro, guerra, calamidade, consignação, fator alheio). (2) É estrangeira? Veja o art. 71. (3) Em trânsito para outro país: **destruída por acidente** → não incide (VII); **extraviada** → incide, exigido do transportador (art. 660, § 1º, I, citado no PDF).
+> **Na prova:** na **Q57** do AFRFB 2023 (FGV), o II era devido na **(D)**, mercadoria em trânsito terrestre para o Paraguai **extraviada**. As outras eram não incidência: (A) retorno por defeito técnico, art. 70, II; (B) erro de expedição, art. 71, I; (C) guerra ou calamidade, art. 70, IV; (E) amostra, isenção do art. 136, II, "b" (p. 81-82).
+> **O erro clássico:** equiparar "extravio" a "destruição acidental", ou achar que todo bem exportado em definitivo volta sem II.
+
+> [!info]- Ponte
+> - [[#Manifesto e conhecimento de carga; conferência final de manifesto (RA, arts. 41 a 49, 63, 554 e 658)]]: é na conferência final de manifesto que o extravio aparece e vira exigência contra o transportador.
+
+### II: sujeitos e mercadoria não identificada
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Sujeito ativo:** a **União** (CF, art. 153, I; CTN, art. 119). ⚠️ "A RFB é o sujeito ativo" = <mark style="background:rgba(255,0,0,0.25)">errado</mark>: a Receita é órgão, sem personalidade jurídica (item de 2026, p. 46).
+- **Contribuintes** (art. 104): (I) o **importador**, <mark>qualquer pessoa que promova a entrada</mark> de mercadoria estrangeira no território aduaneiro (aquele em nome de quem se registra a declaração); (II) o **destinatário de remessa postal** indicado pelo remetente; (III) o **adquirente de mercadoria entrepostada** (p. 42-43).
+  - O CTN (art. 22) cita ainda o **arrematante** de produtos apreendidos ou abandonados, mas o leilão de mercadoria com perdimento não tem II, por isso ele não aparece no art. 104 (p. 43).
+- **Responsáveis** (art. 105): **transportador** (inclusive em percurso interno) e **depositário** (quem guarda mercadoria sob controle aduaneiro): respondem sozinhos, por exemplo, pelo extravio (p. 43-44).
+- **Responsáveis solidários** (art. 106): adquirente ou cessionário de mercadoria com isenção ou redução; representante no País do transportador estrangeiro; adquirente na importação **por conta e ordem**; **encomendante predeterminado**; expedidor, operador de transporte multimodal ou subcontratado; beneficiário de regime suspensivo de industrialização para exportação (admissão por outro beneficiário). Solidariedade <mark style="background:rgba(255,0,0,0.25)">sem benefício de ordem</mark> (p. 43-44).
+- **Mercadoria não identificada:** extraviada ou consumida **e** com descrição genérica nos documentos. O art. 98 do RA está desatualizado (ver aviso abaixo): hoje vale a **alíquota única de 80%**, em "regime de tributação simplificada", sobre II, IPI, PIS/PASEP, COFINS e AFRMM, com base arbitrada pela <mark>mediana</mark> dos valores por quilo das importações definitivas pela mesma via no semestre anterior, **incluídos** frete e seguro (Lei 10.833/2003, art. 67) (p. 45-46). Não confundir com o RTS das remessas postais (p. 46).
+
+> [!warning] RA, art. 98, desatualizado
+> O art. 98 do RA ainda fala em 50% de II + 50% de IPI e em **média** acrescida de dois desvios padrão. A Lei 13.043/2014 deu nova redação ao art. 67 da Lei 10.833/2003 (Planalto, 05/12/2026): **80%** e **mediana**. Segundo o PDF (p. 46), a LC 214/2025 já mudou de novo o art. 67, com efeitos no início de 2027: **70%** (35% de II + 35% de IPI), saindo as contribuições extintas; e a base de cálculo do IBS e da CBS também será arbitrada. Guarde: 80% hoje, 70% a partir de 2027 (redação futura não conferida no Planalto).
+
+> [!quote]- Texto literal: RA, arts. 104 a 106
+> Art. 104. É contribuinte do imposto (Decreto-Lei nº 37, de 1966, art. 31, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 1º):
+>
+> I - o importador, assim considerada qualquer pessoa que promova a entrada de mercadoria estrangeira no território aduaneiro;
+>
+> II - o destinatário de remessa postal internacional indicado pelo respectivo remetente; e
+>
+> III - o adquirente de mercadoria entrepostada.
+>
+> Art. 105. É responsável pelo imposto:
+>
+> I - o transportador, quando transportar mercadoria procedente do exterior ou sob controle aduaneiro, inclusive em percurso interno (Decreto-Lei nº 37, de 1966, art. 32, caput, inciso I, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 1º);
+>
+> II - o depositário, assim considerada qualquer pessoa incumbida da custódia de mercadoria sob controle aduaneiro (Decreto-Lei nº 37, de 1966, art. 32, caput, inciso II, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 1º); ou
+>
+> III - qualquer outra pessoa que a lei assim designar.
+>
+> Art. 106. É responsável solidário:
+>
+> I - o adquirente ou o cessionário de mercadoria beneficiada com isenção ou redução do imposto (Decreto-Lei nº 37, de 1966, art. 32, parágrafo único, inciso I, com a redação dada pela Medida Provisória nº 2.158-35, de 2001, art. 77);
+>
+> II - o representante, no País, do transportador estrangeiro (Decreto-Lei nº 37, de 1966, art. 32, parágrafo único, inciso II, com a redação dada pela Medida Provisória nº 2.158-35, de 2001, art. 77);
+>
+> III - o adquirente de mercadoria de procedência estrangeira, no caso de importação realizada por sua conta e ordem, por intermédio de pessoa jurídica importadora (Decreto-Lei nº 37, de 1966, art. 32, parágrafo único, alínea “c”, com a redação dada pela Lei nº 11.281, de 20 de fevereiro de 2006, art. 12);
+>
+> IV - o encomendante predeterminado que adquire mercadoria de procedência estrangeira de pessoa jurídica importadora (Decreto-Lei nº 37, de 1966, art. 32, parágrafo único, alínea “d”, com a redação dada pela Lei nº 11.281, de 2006, art. 12);
+>
+> V - o expedidor, o operador de transporte multimodal ou qualquer subcontratado para a realização do transporte multimodal (Lei nº 9.611, de 1998, art. 28, caput);
+>
+> VI - o beneficiário de regime aduaneiro suspensivo destinado à industrialização para exportação, no caso de admissão de mercadoria no regime por outro beneficiário, mediante sua anuência, com vistas à execução de etapa da cadeia industrial do produto a ser exportado (Lei nº 10.833, de 2003, art. 59, caput); e
+>
+> VII - qualquer outra pessoa que a lei assim designar.
+>
+> § 1º A Secretaria da Receita Federal do Brasil poderá (Medida Provisória nº 2.158-35, de 2001, art. 80; e Lei nº 11.281, de 2006, art. 11, § 1º):
+>
+> I - estabelecer requisitos e condições para a atuação de pessoa jurídica importadora:
+>
+> a) por conta e ordem de terceiro; ou
+>
+> b) que adquira mercadorias no exterior para revenda a encomendante predeterminado; e
+>
+> II - exigir prestação de garantia como condição para a entrega de mercadorias, quando o valor das importações for incompatível com o capital social ou o patrimônio líquido do importador, do adquirente ou do encomendante.
+>
+> § 2º A operação de comércio exterior realizada mediante utilização de recursos de terceiro presume-se por conta e ordem deste, para fins de aplicação do disposto no inciso III do caput e no § 1º (Lei nº 10.637, de 2002, art. 27).
+>
+> § 3º A importação promovida por pessoa jurídica importadora que adquire mercadorias no exterior para revenda a encomendante predeterminado não configura importação por conta e ordem de terceiros (Lei nº 11.281, de 2006, art. 11, caput).
+>
+> § 4º Considera-se promovida na forma do § 3º a importação realizada com recursos próprios da pessoa jurídica importadora, participando ou não o encomendante das operações comerciais relativas à aquisição dos produtos no exterior (Lei nº 11.281, de 2006, art. 11, § 3º, com a redação dada pela Lei nº 11.452, de 2007, art. 18).
+>
+> § 5º A operação de comércio exterior realizada em desacordo com os requisitos e condições estabelecidos na forma da alínea “b” do inciso I do § 1º presume-se por conta e ordem de terceiros (Lei nº 11.281, de 2006, art. 11, § 2º).
+>
+> § 6º A Secretaria da Receita Federal do Brasil disciplinará a aplicação dos regimes aduaneiros suspensivos de que trata o inciso VI do caput e estabelecerá os requisitos, as condições e a forma de admissão das mercadorias, nacionais ou importadas, no regime (Lei nº 10.833, de 2003, art. 59, § 2º).
+
+> [!quote]- Texto literal: Lei 10.833/2003, art. 67 (Planalto, redação vigente)
+> Art. 67. Na impossibilidade de identificação da mercadoria importada, em razão de seu extravio ou consumo, e de descrição genérica nos documentos comerciais e de transporte disponíveis, será aplicada, para fins de determinação dos impostos e dos direitos incidentes na importação, alíquota única de 80% (oitenta por cento) em regime de tributação simplificada relativa ao Imposto de Importação - II, ao Imposto sobre Produtos Industrializados - IPI, à Contribuição para os Programas de Integração Social e de Formação do Patrimônio do Servidor Público - PIS/Pasep, à Contribuição Social para o Financiamento da Seguridade Social - COFINS e ao Adicional ao Frete para a Renovação da Marinha Mercante - AFRMM. (Redação dada pela Lei nº 13.043, de 2014)
+>
+> § 1º A base de cálculo da tributação simplificada prevista neste artigo será arbitrada em valor equivalente à mediana dos valores por quilograma de todas as mercadorias importadas a título definitivo, pela mesma via de transporte internacional, constantes de declarações registradas no semestre anterior, incluídas as despesas de frete e seguro internacionais. (Redação dada pela Lei nº 13.043, de 2014)
+>
+> § 2º Na falta de informação sobre o peso da mercadoria, adotar-se-á o peso líquido admitido na unidade de carga utilizada no seu transporte.
+
+> [!tip]- Lupa: quem é contribuinte (Q53)
+> **A ideia em uma frase:** contribuinte é quem tem relação pessoal e direta com a entrada; transportador e depositário só respondem por fato próprio (extravio), e os do art. 106 dividem a conta com o contribuinte.
+> **Passo a passo:** (1) quem promoveu a entrada? → **importador** (contribuinte), mesmo que a entrada seja irregular. (2) É remessa postal? → o **destinatário** indicado pelo remetente (contribuinte), nunca os Correios. (3) É mercadoria entrepostada vendida? → o **adquirente** (contribuinte). (4) Sumiu sob guarda de alguém? → transportador ou depositário (**responsáveis**). (5) Conta e ordem, encomenda, isenção transferida? → **solidários**.
+> **Na prova:** na **Q53** do AFRFB 2023 (FGV), o gabarito foi a **(B)**, "toda pessoa, física ou jurídica, que ingresse no país com mercadoria ou produto sujeito a tributos". O PDF anota que a entrada irregular não tira a condição de contribuinte (art. 104, I) e que o viajante só é contribuinte quanto à bagagem; os Correios não são contribuintes (p. 78-80). No Analista 2023 (FGV), o contribuinte era o **destinatário de remessa postal** (A); entrepostário, transportador no extravio e encomendante eram as trocas (p. 75-76).
+> **O erro clássico:** pôr o transportador ou o encomendante como **contribuinte** (são responsável e responsável solidário, arts. 105 e 106, IV).
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#3. Imposto de Importação e Imposto de Exportação (arts. 19 a 28)]]: o contribuinte do II no CTN (art. 22: importador ou equiparado e arrematante).
+
+### II: regimes de tributação simplificada, especial e unificada
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Regime de Tributação Simplificada (RTS)** (art. 99): <mark>remessa postal internacional</mark> (e encomenda aérea, art. 100), com **classificação genérica**, alíquota diferenciada de II e **isenção de IPI, PIS e COFINS**. O RA não fixa alíquota nem requisitos: cabem ao Ministério da Fazenda (Portaria MF 156/1999: até **US$ 3.000**, destinatário PF ou PJ). Alíquota: **60%**, em regra, qualquer que seja a classificação (p. 48-49).
+  - **Remessa Conforme** (segundo o PDF, desde 12/5/2026, MP 1.357/2026 e Portaria MF 1.342/2026): compra de **pessoa física** em empresa do programa → até US$ 50, alíquota **zero**; acima de US$ 50 até US$ 3.000, 60% com **dedução de US$ 30**. Ex.: remessa de US$ 200 → 60% = US$ 120 − 30 = **US$ 90**. Fora do programa: 60% desde o primeiro dólar (p. 28, 49).
+  - Acima de US$ 3.000, **bebida alcoólica** ou **tabacaria** → regime **comum**, com DUIMP (p. 29, 49).
+  - Reforma (segundo o PDF, p. 49): a isenção de IBS e CBS em remessa só alcança remessas **entre pessoas físicas**, sem plataforma digital e isentas de II (LC 214, art. 94); fornecedor estrangeiro e plataformas são responsáveis (art. 95).
+- **Regime de Tributação Especial** (art. 101): <mark>bagagem</mark>, só II, **50%**, sobre o que exceder a isenção. Isenção da bagagem acompanhada: livros e periódicos, bens de uso pessoal e outros bens até **US$ 1.000** (via aérea ou marítima) ou **US$ 500** (terrestre, fluvial ou lacustre), com limites por quantidade (IN RFB 1.059/2010). Ex.: notebook de US$ 3.000 por via aérea → 50% de US$ 2.000. Aplica-se também ao excedente das **lojas francas de chegada** (US$ 1.000 em portos e aeroportos; US$ 500 na fronteira terrestre) (art. 102) (p. 29-30, 50). Segundo o PDF, a LC 214 (art. 94) isenta a bagagem de IBS e CBS (p. 50-51).
+  - Fora do conceito de bagagem (veículos, motos, embarcações, aeronaves etc.) → regime **comum** (p. 30).
+- **Regime de Tributação Unificada (RTU)** (art. 102-A; Lei 11.898/2009): importação <mark>por via terrestre de mercadoria do Paraguai</mark>, com pagamento unificado de II, IPI, PIS e COFINS. Só **microimportadoras** habilitadas (MEI, ME do Simples, empresário individual); limites de R$ 18 mil (1º e 2º trimestres), R$ 37 mil (3º e 4º) e R$ 110 mil por ano (Decreto 6.956/2009); **alíquota única de 25%** sobre o preço de aquisição (7,88% II + 7,87% IPI + 7,60% COFINS + 1,65% PIS). Lista **positiva** de mercadorias; só para **consumidor final**; vedados armas, fogos, explosivos, bebidas, cigarros, veículos e embarcações, medicamentos, pneus, usados e bens proibidos; <mark style="background:rgba(255,0,0,0.25)">sem qualquer benefício de isenção ou redução</mark> (§ 3º). Pode incluir o ICMS se o Estado aderir por convênio (p. 51-52). Segundo o PDF, as parcelas de PIS e COFINS saem em 2027 (p. 52).
+- ⚠️ Trocas de prova (AFRFB 2012, p. 53): "classificação genérica com alíquotas diferenciadas" é o **RTS** (remessa), não o especial; "só II a 50%" é o **especial** (bagagem), não o simplificado.
+
+> [!quote]- Texto literal: RA, arts. 99 a 102-A
+> Art. 99. O regime de tributação simplificada é o que permite a classificação genérica, para fins de despacho de importação, de bens integrantes de remessa postal internacional, mediante a aplicação de alíquotas diferenciadas do imposto de importação, e isenção do imposto sobre produtos industrializados, da contribuição para o PIS/PASEP-Importação e da COFINS-Importação (Decreto-Lei nº 1.804, de 1980, art. 1º, caput e § 2º; e Lei nº 10.865, de 30 de abril de 2004, art. 9º, inciso II, alínea “c”).
+>
+> Parágrafo único. Compete ao Ministério da Fazenda:
+>
+> I - estabelecer os requisitos e as condições a serem observados na aplicação do regime de tributação simplificada (Decreto-Lei nº 1.804, de 1980, art. 1º, § 4º); e
+>
+> II - definir a classificação genérica dos bens e as alíquotas correspondentes (Decreto-Lei nº 1.804, de 1980, art. 1º, § 2º).
+>
+> Art. 100. O disposto nesta Seção poderá ser estendido às encomendas aéreas internacionais transportadas ao amparo de conhecimento de carga, observada a regulamentação editada pelo Ministério da Fazenda (Decreto-Lei nº 1.804, de 1980, art. 2º, parágrafo único; e Lei nº 10.865, de 2004, art. 9º, inciso II, alínea “c”).
+>
+> Parágrafo único. Na hipótese de encomendas aéreas internacionais destinadas a pessoa física, haverá isenção da contribuição para o PIS/PASEP-Importação e da COFINS-Importação (Lei nº 10.865, de 2004, art. 9º, inciso II, alínea “b”).
+>
+> Art. 101. O regime de tributação especial é o que permite o despacho de bens integrantes de bagagem mediante a exigência tão somente do imposto de importação, calculado pela aplicação da alíquota de cinquenta por cento sobre o valor do bem, apurado em conformidade com o disposto no art. 87 (Decreto-Lei nº 2.120, de 1984, art. 2º, caput; Lei nº 10.865, de 2004, art. 9º, inciso II, alínea “c”; e Regime Aduaneiro de Bagagem no Mercosul, Artigos 12, inciso 1, e 13, aprovado pela Decisão CMC nº 53, de 2008, internalizada pelo Decreto nº 6.870, de 2009). (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> Art. 102. Aplica-se o regime de tributação especial aos bens:
+>
+> I - compreendidos no conceito de bagagem, no montante que exceder o limite de valor global a que se refere o inciso III do art. 157 (Decreto-Lei nº 2.120, de 1984, art. 2º, caput; e Regime Aduaneiro de Bagagem no Mercosul, Artigo 13, aprovado pela Decisão CMC nº 53, de 2008, internalizada pelo Decreto nº 6.870, de 2009); e (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> II - adquiridos em lojas francas de chegada, no montante que exceder o limite de isenção a que se refere o art. 169 (Regime Aduaneiro de Bagagem no Mercosul, Artigo 14, aprovado pela Decisão CMC nº 53, de 2008, internalizada pelo Decreto nº 6.870, de 2009). (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> Art. 102-A. O regime de tributação unificada é o que permite a importação, por via terrestre, de mercadorias procedentes do Paraguai, mediante o pagamento unificado do imposto de importação, do imposto sobre produtos industrializados, da contribuição para o PIS/PASEP-Importação e da COFINS-Importação, observado o limite máximo de valor por habilitado, conforme estabelecido em ato normativo específico (Lei nº 11.898, de 8 de janeiro de 2009, arts. 1º, 2º e 9º). (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> § 1º Poderão ser importadas ao amparo do regime de que trata o caput somente as mercadorias relacionadas em ato normativo específico (Lei nº 11.898, de 2009, art. 3º, caput). (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> § 2º É vedada a inclusão no regime de que trata o caput de quaisquer mercadorias que não sejam destinadas ao consumidor final, bem como de armas e munições, fogos de artifícios, explosivos, bebidas, inclusive alcoólicas, cigarros, veículos automotores em geral e embarcações de todo tipo, inclusive suas partes e peças, medicamentos, pneus, bens usados e bens com importação suspensa ou proibida no Brasil (Lei nº 11.898, de 2009, art. 3º, parágrafo único). (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> § 3º O habilitado não fará jus a qualquer benefício fiscal de isenção ou de redução dos impostos e contribuições referidos no caput, bem como de redução de alíquotas ou bases de cálculo (Lei nº 11.898, de 2009, art. 9º, § 2º). (Incluído pelo Decreto nº 7.213, de 2010).
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Importação de bens materiais (arts. 65 a 78)]]: como o IBS e a CBS incidem na importação, inclusive nas remessas.
+
+### II: isenções, reduções e ex-tarifários
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Fonte:** isenção ou redução do II <mark>só decorre de lei ou de ato internacional</mark> (art. 115); o RA apenas compila. Interpretação **literal** (art. 114). Benefício de acordo internacional só vale para mercadoria **originária** do país beneficiário (p. 54).
+- **Condições gerais:** (a) mercadoria **sem similar nacional** (art. 118); (b) transporte em navio de bandeira brasileira, exigência que caiu (ver aviso abaixo); (c) **quitação de tributos federais** (art. 119), salvo entes públicos e suas autarquias e fundações (p. 54-55).
+- **Reconhecimento:** pela autoridade aduaneira, a requerimento, podendo ser pedido na própria declaração; <mark style="background:rgba(255,0,0,0.25)">não gera direito adquirido</mark>: pode ser revogado de ofício se o beneficiário não cumpria ou deixou de cumprir as condições (p. 55).
+- **Isenções subjetivas** (qualidade do importador; art. 136, I): entes federativos e autarquias; partidos políticos e instituições de educação ou assistência social; missões diplomáticas e consulares; organismos internacionais; instituições científicas e tecnológicas, cientistas e pesquisadores (p. 57-59).
+  - Transferir ou ceder o bem <mark>obriga ao prévio pagamento</mark> do imposto (art. 124), salvo: (I) para quem goze de igual tratamento, com decisão prévia da autoridade; (II) após **3 anos** do registro, no caso de **missões diplomáticas e organismos internacionais** (art. 136, I, "c" e "d"); (III) após **5 anos**, nos demais casos (p. 57-58).
+  - Quando devido, o imposto é **reduzido pela depreciação** do bem (art. 126) (p. 58).
+- **Isenções objetivas** (destinação dos bens; art. 136, II): amostras e remessas sem valor comercial, remessas a pessoa física, bagagem, loja franca, comércio de fronteira, drawback isenção, partes para aeronaves e embarcações, ZFM e áreas de livre comércio, eventos esportivos, museus etc. (p. 60-61). Há isenções **objetivas e subjetivas ao mesmo tempo** (objetos de arte doados a **museus**) (p. 57).
+  - Ficam condicionadas à <mark>comprovação posterior do emprego</mark> na finalidade (art. 132): desviou, paga o II retroativo à data do registro; sinistro reduz o imposto na proporção do prejuízo (p. 59-60).
+  - Podem ser transferidas **sem pagamento**, se mantida a finalidade e com decisão prévia da autoridade (p. 60).
+- **Ex-tarifários** (Res. Gecex 512/2023): redução **temporária e objetiva** do II para **BK e BIT** e suas partes, <mark>sem produção nacional equivalente</mark>. Vedados bens de consumo e **usados**. Pleito à **SDIC/MDIC** com projeto de investimento; consulta pública de **30 dias**; análise pela função essencial do bem; quem **decide é a CAMEX**. Concedido, qualquer importador de bem idêntico usa a alíquota reduzida no prazo da resolução. Renovação até **180 dias** antes do vencimento; pleito indeferido só volta após **1 ano**, salvo fato novo. É exceção à TEC do Mercosul (p. 62-63).
+
+> [!warning] RA, art. 118, desatualizado
+> O texto do art. 118 ainda exige transporte em **navio de bandeira brasileira**. Segundo o PDF (p. 55), essa exigência foi revogada pela **Lei 14.195/2021**: hoje só vale a condição de **mercadoria sem similar nacional** (não conferido na fonte oficial).
+
+> [!quote]- Texto literal: RA, arts. 115, 118, 119, 124, 126, 132 e 136
+> Art. 115. A isenção ou a redução do imposto somente será reconhecida quando decorrente de lei ou de ato internacional.
+>
+> Art. 118. Observadas as exceções previstas em lei ou neste Decreto, a isenção ou a redução do imposto somente beneficiará mercadoria sem similar nacional e transportada em navio de bandeira brasileira (Decreto-Lei nº 37, de 1966, art. 17; e Decreto-Lei nº 666, de 2 de julho de 1969, art. 2º, caput). (Vide Decreto nº 8.463, de 2015)
+>
+> Art. 119. A concessão e o reconhecimento de qualquer incentivo ou benefício fiscal relativo ao imposto ficam condicionados à comprovação pelo contribuinte, pessoa física ou jurídica, da quitação de tributos e contribuições federais (Lei nº 9.069, de 29 de junho de 1995, art. 60).
+>
+> Parágrafo único. O disposto no caput não se aplica: (Redação dada pelo Decreto nº 7.315, de 2010)
+>
+> I - às importações efetuadas pela União, pelos Estados, pelo Distrito Federal, pelos Territórios e pelos Municípios; e (Incluído pelo Decreto nº 7.315, de 2010)
+>
+> II - às autarquias e às fundações instituídas e mantidas pelo poder público, relativamente às importações vinculadas a suas finalidades essenciais ou às delas decorrentes. (Incluído pelo Decreto nº 7.315, de 2010)
+>
+> Art. 124. Quando a isenção ou a redução for vinculada à qualidade do importador, a transferência de propriedade ou a cessão de uso dos bens, a qualquer título, obriga ao prévio pagamento do imposto (Decreto-Lei nº 37, de 1966, art. 11, caput).
+>
+> Parágrafo único. O disposto no caput não se aplica aos bens transferidos ou cedidos:
+>
+> I - a pessoa ou a entidade que goze de igual tratamento tributário, mediante prévia decisão da autoridade aduaneira (Decreto-Lei nº 37, de 1966, art. 11, parágrafo único, inciso I);
+>
+> II - após o decurso do prazo de três anos, contados da data do registro da declaração de importação, no caso de bens objeto da isenção a que se referem as alíneas “c” e “d” do inciso I do art. 136 (Decreto-Lei nº 1.559, de 29 de junho de 1977, art. 1º); e
+>
+> III - após o decurso do prazo de cinco anos, contados da data do registro da declaração de importação, nos demais casos (Decreto-Lei nº 37, de 1966, art. 11, parágrafo único, inciso II).
+>
+> Art. 126. Na transferência de propriedade ou na cessão de uso de bens objeto de isenção ou de redução, o imposto será reduzido proporcionalmente à depreciação do valor dos bens em função do tempo decorrido, contado da data do registro da declaração de importação (Decreto-Lei nº 37, de 1966, art. 26).
+>
+> § 1º A depreciação do valor dos bens objeto da isenção a que se referem as alíneas “c” e “d” do inciso I do art. 136, quando exigível o pagamento do imposto, obedecerá aos seguintes percentuais (Decreto-Lei nº 1.559, de 1977, art. 1º):
+>
+> I - de mais de doze e até vinte e quatro meses, trinta por cento; e
+>
+> II - de mais de vinte e quatro e até trinta e seis meses, setenta por cento.
+>
+> § 2º A depreciação para os demais bens, inclusive os automóveis de que trata o art. 187, obedecerá aos seguintes percentuais (Decreto-Lei nº 37, de 1966, art. 26; e Decreto-Lei nº 1.455, de 7 de abril de 1976, art. 2º, §§ 1º e 3º):
+>
+> I - de mais de doze e até vinte e quatro meses, vinte e cinco por cento;
+>
+> II - de mais de vinte e quatro e até trinta e seis meses, cinqüenta por cento;
+>
+> III - de mais de trinta e seis e até quarenta e oito meses, setenta e cinco por cento; e
+>
+> IV - de mais de quarenta e oito e até sessenta meses, noventa por cento.
+>
+> § 3º Não serão depreciados os bens que normalmente aumentam de valor com o tempo.
+>
+> Art. 132. A isenção ou a redução do imposto, quando vinculada à destinação dos bens, ficará condicionada à comprovação posterior do seu efetivo emprego nas finalidades que motivaram a concessão (Decreto-Lei nº 37, de 1966, art. 12).
+>
+> Art. 136. São concedidas isenções ou reduções do imposto de importação:
+>
+> I - às importações realizadas:
+>
+> a) pela União, pelos Estados, pelo Distrito Federal, pelos Territórios, pelos Municípios e pelas respectivas autarquias (Lei nº 8.032, de 1990, art. 2º, inciso I, alínea “a”; e Lei nº 8.402, de 8 de janeiro de 1992, art. 1º, inciso IV);
+>
+> b) pelos partidos políticos e pelas instituições de educação ou de assistência social (Lei nº 8.032, de 1990, art. 2º, inciso I, alínea “b”; e Lei nº 8.402, de 1992, art. 1º, inciso IV);
+>
+> c) pelas missões diplomáticas e repartições consulares de caráter permanente e pelos respectivos integrantes (Lei nº 8.032, de 1990, art. 2º, inciso I, alínea “c”; e Lei nº 8.402, de 1992, art. 1º, inciso IV);
+>
+> d) pelas representações de organismos internacionais de caráter permanente, inclusive os de âmbito regional, dos quais o Brasil seja membro, e pelos respectivos integrantes (Lei nº 8.032, de 1990, art. 2º, inciso I, alínea “d”; e Lei nº 8.402, de 1992, art. 1º, inciso IV);
+>
+> e) pelas instituições científicas e tecnológicas e por cientistas e pesquisadores (Lei nº 8.010, de 29 de março de 1990, art. 1º, com a redação dada pela Lei nº 10.964, de 28 de outubro de 2004, art. 1º; Lei nº 8.032, de 1990, art. 2º, inciso I, alíneas “e” e “f”, esta com a redação dada pela Lei nº 10.964, de 2004, art. 3º; e Lei nº 8.402, de 1992, art. 1º, inciso IV); (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> II - aos casos de:
+>
+> a) (revogada pelo Decreto nº 7.213, de 2010)
+>
+> b) amostras e remessas postais internacionais, sem valor comercial (Lei nº 8.032, de 1990, art. 2º, inciso II, alínea “b”; e Lei nº 8.402, de 1992, art. 1º, inciso IV);
+>
+> c) remessas postais e encomendas aéreas internacionais, destinadas a pessoa física (Lei nº 8.032, de 1990, art. 2º, inciso II, alínea “c”; e Lei nº 8.402, de 1992, art. 1º, inciso IV);
+>
+> d) bagagem de viajantes procedentes do exterior ou da Zona Franca de Manaus (Lei nº 8.032, de 1990, art. 2º, inciso II, alínea “d”; e Lei nº 8.402, de 1992, art. 1º, inciso IV);
+>
+> e) bens adquiridos em loja franca, no País (Lei nº 8.032, de 1990, art. 2º, inciso II, alínea “e”; e Lei nº 8.402, de 1992, art. 1º, inciso IV);
+>
+> f) bens trazidos do exterior, no comércio característico das cidades situadas nas fronteiras terrestres (Decreto-Lei nº 2.120, de 1984, art. 1º, § 2º, alínea “b”; Lei nº 8.032, de 1990, art. 2º, inciso II, alínea “f”; e Lei nº 8.402, de 1992, art. 1º, inciso IV);
+>
+> g) bens importados sob o regime aduaneiro especial de drawback, na modalidade de isenção (Decreto-Lei nº 37, de 1966, art. 78, inciso III; Lei nº 8.032, de 1990, art. 2º, inciso II, alínea “g”; e Lei nº 8.402, de 1992, art. 1º, inciso I);
+>
+> h) gêneros alimentícios de primeira necessidade, fertilizantes e defensivos para aplicação na agricultura ou na pecuária, bem como matérias-primas para sua produção no País, importados ao amparo do art. 4º da Lei nº 3.244, de 1957, com a redação dada pelo art. 7º do Decreto-Lei nº 63, de 21 de novembro de 1966 (Lei nº 8.032, de 1990, art. 2º, inciso II, alínea “h”; e Lei nº 8.402, de 1992, art. 1º, inciso IV);
+>
+> i) partes, peças e componentes, destinados ao reparo, revisão e manutenção de aeronaves e de embarcações (Lei nº 8.032, de 1990, art. 2º, inciso II, alínea “j”; e Lei nº 8.402, de 1992, art. 1º, inciso IV);
+>
+> j) medicamentos destinados ao tratamento de aidéticos, e instrumental científico destinado à pesquisa da síndrome da deficiência imunológica adquirida (Lei nº 8.032, de 1990, art. 2º, inciso II, alínea “l”);
+>
+> l) bens importados pelas áreas de livre comércio (Lei nº 8.032, de 1990, art. 2º, inciso II, alínea “m”);
+>
+> m) importações efetuadas para a Zona Franca de Manaus e para a Amazônia Ocidental (Lei nº 8.032, de 1990, art. 4º);
+>
+> n) mercadorias estrangeiras vendidas por entidades beneficentes em feiras, bazares e eventos semelhantes, desde que recebidas em doação de representações diplomáticas estrangeiras sediadas no País (Lei nº 8.218, de 1991, art. 34, caput);
+>
+> o) mercadorias destinadas a consumo no recinto de congressos, de feiras, de exposições internacionais e de outros eventos internacionais assemelhados (Lei nº 8.383, de 30 de dezembro de 1991, art. 70, caput);
+>
+> p) objetos de arte recebidos em doação, por museus (Lei nº 8.961, de 23 de dezembro de 1994, art. 1º);
+>
+> q) partes, peças e componentes, importados, destinados ao emprego na conservação, modernização e conversão de embarcações registradas no Registro Especial Brasileiro (Lei nº 9.493, de 10 de setembro de 1997, art. 11);
+>
+> r) bens destinados a coletores eletrônicos de votos (Lei nº 9.643, de 26 de maio de 1998, art. 1º);
+>
+> s) bens recebidos como premiação em evento cultural, científico ou esportivo oficial, realizado no exterior, ou para serem consumidos, distribuídos ou utilizados em evento esportivo oficial realizado no País (Lei nº 11.488, de 15 de junho de 2007, art. 38, caput); (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> t) bens importados por desportistas, desde que tenham sido utilizados por estes em evento esportivo oficial e recebidos em doação de entidade de prática desportiva estrangeira ou da promotora ou patrocinadora do evento (Lei nº 11.488, de 2007, art. 38, parágrafo único); e (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> u) equipamentos e materiais destinados, exclusivamente, a treinamento e preparação de atletas e equipes brasileiras para competições desportivas em jogos olímpicos, paraolímpicos, pan-americanos, parapan-americanos e mundiais (Lei nº 10.451, de 10 de maio de 2002, art. 8º, caput, com a redação dada pela Lei nº 11.827, de 20 de novembro de 2008, art. 5º). (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> § 1º É concedida isenção do imposto de importação aos bens importados por empresas, na execução de projetos de pesquisa, desenvolvimento e inovação (Lei nº 8.032, de 1990, art. 2º, caput, inciso I, alínea “g”). (Incluído pelo Decreto nº 9.283, de 2018)
+>
+> § 2º As isenções ou as reduções de que trata o caput serão concedidas com observância aos termos, aos limites e às condições estabelecidos na Seção VI. (Renumerado do parágrafo único e redação dada pelo Decreto nº 9.283, de 2018)
+
+> [!quote]- Texto literal: Res. Gecex 512/2023, art. 1º (transcrito no PDF, p. 62)
+> Art. 1º A redução temporária da alíquota do Imposto de Importação de Bens de Capital - BK e de Bens de Informática e de Telecomunicações - BIT, bem como de suas partes, peças e componentes, sem capacidade de produção nacional equivalente, assinalados na Tarifa Externa Comum - TEC como BK ou BIT, poderá ser concedida na condição de Ex-tarifário, em conformidade com os requisitos e procedimentos estabelecidos nesta Resolução.
+
+> [!tip]- Lupa: isenção subjetiva × objetiva (3 e 5 anos)
+> **A ideia em uma frase:** a isenção subjetiva "gruda" na pessoa (mudou o dono, paga), e a objetiva "gruda" no uso (mudou o uso, paga).
+> **Passo a passo:** (1) a isenção veio por **quem** importou (art. 136, I)? Transferir obriga a pagar antes, salvo para quem tem o mesmo benefício, ou depois de **3 anos** (missão diplomática, organismo internacional) ou **5 anos** (os demais). (2) Veio pelo **destino** do bem (art. 136, II)? Pode transferir sem pagar, mantida a finalidade e com decisão prévia; desviar a finalidade cobra o II desde o registro (art. 132).
+> **Exemplo do PDF (p. 58, 60):** instituição científica que cede equipamento isento a escola privada paga antes da cessão; equipamento de treino olímpico revendido paga o II retroativo.
+> **O erro clássico:** trocar os prazos (3 anos é só para diplomatas e organismos internacionais) ou aplicar à isenção objetiva o "paga antes de transferir".
+
+> [!info]- Ponte
+> - [[P2 - Comércio Internacional#Políticas de comércio exterior do Brasil e financiamento às exportações]]: ex-tarifário como instrumento de política industrial (nota ainda em esqueleto).
+
+### II: imunidades e exame de similaridade
+- [ ] status [dom:: 0] [peso:: 2]
+
+- O RA traz **uma só** imunidade do II: <mark>livros, jornais, periódicos e o papel destinado a sua impressão</mark> (art. 211-A; CF, art. 150, VI, "d"). Controle: **registro especial** na RFB de quem comercializa, importa ou adquire esse papel; desviar a finalidade gera responsabilidade pelos tributos (art. 211-B) (p. 63-64).
+- **Literalidade × STF** (p. 64-66): as importações por entes federativos e autarquias, partidos políticos e instituições de educação ou assistência social aparecem no RA como **isenção** (art. 136, I, "a" e "b"). Para o STF, a imunidade alcança os impostos em geral, inclusive o II: imunidade recíproca de Município importador (AI 518.405 AgR) e de entidade assistencial sem fins lucrativos que incorpora o bem ao patrimônio e o usa nas finalidades (RE 626.293; AI 481.586 AgR). Na prova: literalidade → **isenção**; jurisprudência → **imunidade**.
+- No **Analista 2023** (FGV), a imunidade do livro alcançava os <mark>componentes eletrônicos que integram unidade didática com fascículos impressos</mark> (C); a imunidade cobre livros eletrônicos (SV 57) e não depende de discricionariedade da RFB (p. 76-77).
+- **Exame de similaridade:** condição para fruir isenção ou redução do II (art. 118); protege a indústria nacional (as beneficiadas devem preferir material nacional, art. 205). Feito pela **SECEX**, antes da importação, no controle administrativo (módulo **LPCO** do Portal Único). Critérios: <mark>qualidade, preço e prazo de entrega</mark> (art. 190); o preço compara com o custo CIF mais tributos (p. 66-67).
+- **Dispensados da similaridade** (art. 201): bagagem; missões diplomáticas e organismos internacionais; amostras e remessas sem valor comercial; partes para aeronaves ou embarcações **estrangeiras**; gêneros de primeira necessidade sujeitos a contingenciamento; partes e ferramentas que acompanham equipamento isento ou para seu reparo; doações a entidades sem fins lucrativos; loja franca; urnas eletrônicas; pesquisa científica até o limite anual (p. 67).
+
+> [!quote]- Texto literal: CF, art. 150, VI, "d" (Planalto)
+> VI - instituir impostos sobre:
+>
+> d) livros, jornais, periódicos e o papel destinado a sua impressão.
+
+> [!quote]- Texto literal: RA, arts. 190, 201, 211-A e 211-B
+> Art. 190. Considera-se similar ao estrangeiro o produto nacional em condições de substituir o importado, observadas as seguintes normas básicas (Decreto-Lei nº 37, de 1966, art. 18, caput):
+>
+> I - qualidade equivalente e especificações adequadas ao fim a que se destine;
+>
+> II - preço não superior ao custo de importação, em moeda nacional, da mercadoria estrangeira, calculado o custo com base no preço Cost, Insurance and Freight - CIF, acrescido dos tributos que incidem sobre a importação e de outros encargos de efeito equivalente; e
+>
+> III - prazo de entrega normal ou corrente para o mesmo tipo de mercadoria.
+>
+> Parágrafo único. Não será aplicável o conceito de similaridade conforme o disposto no caput, quando importar em fracionamento da peça ou máquina, com prejuízo da garantia de seu bom funcionamento ou com retardamento substancial no prazo de entrega ou montagem (Decreto-Lei nº 37, de 1966, art. 18, § 3º).
+>
+> Art. 201. São dispensados da apuração de similaridade:
+>
+> I - bagagem de viajantes (Decreto-Lei nº 37, de 1966, art. 17, parágrafo único, inciso I);
+>
+> II - importações efetuadas por missões diplomáticas e repartições consulares de caráter permanente e por seus integrantes (Decreto-Lei nº 37, de 1966, art. 17, parágrafo único, inciso I);
+>
+> III - importações efetuadas por representações de organismos internacionais de caráter permanente de que o Brasil seja membro, e por seus funcionários, peritos, técnicos e consultores, estrangeiros (Decreto-Lei nº 37, de 1966, art. 17, parágrafo único, inciso I);
+>
+> IV - amostras e bens contidos em remessas postais internacionais, sem valor comercial (Decreto-Lei nº 37, de 1966, art. 17, parágrafo único, inciso I);
+>
+> V - partes, peças e componentes destinados a reparo, revisão e manutenção de aeronaves ou embarcações, estrangeiras (Decreto-Lei nº 37, de 1966, art. 17, parágrafo único, inciso I);
+>
+> VI - gêneros alimentícios de primeira necessidade, fertilizantes e defensivos para aplicação na agricultura ou pecuária, e matérias-primas para sua produção no País, quando sujeitos a contingenciamento (Decreto-Lei nº 37, de 1966, art. 17, parágrafo único, inciso I; Lei nº 8.032, de 1990, art. 2º, inciso II, alínea “h”; e Lei nº 8.402, de 1992, art. 1º, inciso IV);
+>
+> VII - partes, peças, acessórios, ferramentas e utensílios (Decreto-Lei nº 37, de 1966, art. 17, parágrafo único, inciso II):
+>
+> a) que, em quantidade normal, acompanham o aparelho, instrumento, máquina ou equipamento, importado com isenção do imposto; e
+>
+> b) importados pelo usuário, na quantidade necessária e destinados, exclusivamente, ao reparo ou manutenção do aparelho, instrumento, máquina ou equipamento de procedência estrangeira, instalado ou em funcionamento no País;
+>
+> VIII - bens doados a entidades sem fins lucrativos, destinados a fins culturais, científicos e assistenciais (Decreto-Lei nº 37, de 1966, art. 17, parágrafo único, inciso V, com a redação dada pela Lei nº 10.833, de 2003, art. 77 );
+>
+> IX - bens adquiridos em loja franca (Decreto-Lei nº 37, de 1966, art. 17, parágrafo único, inciso I; e Decreto-Lei nº 2.120, de 1984, art. 1º, § 2º, alínea “a”);
+>
+> X - bens destinados a coletores eletrônicos de votos (Lei nº 9.359, de 12 de dezembro de 1996, art. 5º);
+>
+> XI - bens destinados a pesquisa científica e tecnológica, até o limite global anual a que se refere o art. 148 (Lei nº 8.010, de 1990, art. 1º, § 1º); e
+>
+> Art. 211-A. É concedida imunidade do imposto de importação às importações de livros, jornais e periódicos e do papel destinado a sua impressão (Constituição, art. 150, inciso VI, alínea “d”). (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> Art. 211-B. Deve manter registro especial na Secretaria da Receita Federal do Brasil a pessoa jurídica que (Lei nº 11.945, de 2009, art. 1º, caput): (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> I - exercer as atividades de comercialização e importação de papel destinado à impressão de livros, jornais e periódicos, a que se refere o art. 211-A; e (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> II - adquirir o papel a que se refere o art. 211-A para a utilização na impressão de livros, jornais e periódicos. (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> § 1º A transferência do papel a detentores do registro especial de que trata o caput faz prova da regularidade da sua destinação, sem prejuízo da responsabilidade, pelos tributos devidos, da pessoa jurídica que, tendo adquirido o papel beneficiado com imunidade, desviar sua finalidade constitucional (Lei nº 11.945, de 2009, art. 1º, § 1º). (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> § 2º Compete à Secretaria da Receita Federal do Brasil (Lei nº 11.945, de 2009, art. 1º, § 3º): (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> I - expedir normas complementares relativas ao registro especial e ao cumprimento das exigências a que estão sujeitas as pessoas jurídicas para sua concessão; e (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> II - estabelecer a periodicidade e a forma de comprovação da correta destinação do papel beneficiado com imunidade, inclusive mediante a instituição de obrigação acessória destinada ao controle da sua comercialização e importação. (Incluído pelo Decreto nº 7.213, de 2010).
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Imunidades: recíproca, religiosa, assistencial, cultural e musical (jurisprudência)]]: a imunidade recíproca e a das entidades assistenciais na jurisprudência do STF, incluindo a SV 57 (livro eletrônico).
+
+### II: restituição e compensação
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Restituição** do II pago indevidamente, total ou parcial (art. 110): (I) diferença em fiscalização por erro de cálculo, de alíquota ou de valor aduaneiro ou quantidade; (II) **extravio ou avaria**; (III) contribuinte que, na data do fato gerador, já era beneficiário de isenção geral ou já preenchia os requisitos da especial; (IV) reforma, anulação, revogação ou rescisão de decisão condenatória (p. 69-71).
+  - Extravio → restituição **total**; avaria → **parcial**, na proporção do prejuízo. ⚠️ Independe de o responsável ter indenizado a Fazenda (§ 1º) (p. 70-71).
+  - Admissão temporária para **utilização econômica** com retorno antecipado → restitui o período concedido e não gozado (§ 2º) (p. 71-72).
+- **Forma:** de ofício, a requerimento ou por compensação (art. 112). Protesto por erro de quantidade, qualidade ou avaria: <mark>antes da saída do recinto alfandegado</mark>, salvo inequívoca demonstração (parágrafo único) (p. 69, 71).
+- **Acessórios:** a restituição leva, na mesma proporção, **juros de mora e penalidades** calculados sobre o imposto (art. 111); ⚠️ <mark style="background:rgba(255,0,0,0.25)">não alcança multa por infração aduaneira</mark>, só as ligadas ao recolhimento (como a de mora) (p. 72).
+- **Compensação** (art. 113): crédito próprio de II compensa débitos próprios de **quaisquer tributos administrados pela RFB**; ⚠️ <mark style="background:rgba(255,0,0,0.25)">não</mark> compensa o que é devido **no registro da declaração** (§ 1º), nem crédito de terceiro (p. 72-73). "Compensa só tributos do comércio exterior" = errado (item de 2026, p. 73).
+
+> [!quote]- Texto literal: RA, arts. 110 a 113
+> Art. 110. Caberá restituição total ou parcial do imposto pago indevidamente, nos seguintes casos:
+>
+> I - diferença, verificada em ato de fiscalização aduaneira, decorrente de erro (Decreto-Lei nº 37, de 1966, art. 28, inciso I):
+>
+> a) de cálculo;
+>
+> b) na aplicação de alíquota; e
+>
+> c) nas declarações quanto ao valor aduaneiro ou à quantidade de mercadoria;
+>
+> II - verificação de extravio ou de avaria (Decreto-Lei nº 37, de 1966, art. 28, caput, inciso II); (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> III - verificação de que o contribuinte, à época do fato gerador, era beneficiário de isenção ou de redução concedida em caráter geral, ou já havia preenchido as condições e os requisitos exigíveis para concessão de isenção ou de redução de caráter especial (Lei nº 5.172, de 1966, art. 144, caput); e
+>
+> IV - reforma, anulação, revogação ou rescisão de decisão condenatória (Lei nº 5.172, de 1966, art. 165, inciso III).
+>
+> § 1º Na hipótese de que trata o inciso II, a restituição independerá de prévia indenização, por parte do responsável, da importância devida à Fazenda Nacional.
+>
+> § 2º Caberá, ainda, restituição do imposto pago, relativamente ao período em que o regime de admissão temporária para utilização econômica, referido no art. 373, houver sido concedido e não gozado, em razão do retorno antecipado dos bens (Lei nº 5.172, de 1966, art. 165, inciso I; e Lei nº 9.430, de 1996, art. 79, caput).
+>
+> Art. 111. A restituição total ou parcial do imposto acarreta a restituição, na mesma proporção, dos juros de mora e das penalidades pecuniárias, desde que estas tenham sido calculadas com base no imposto anteriormente pago (Lei nº 5.172, de 1966, art. 167, caput).
+>
+> Art. 112. A restituição do imposto pago indevidamente poderá ser feita de ofício, a requerimento, ou mediante utilização do crédito na compensação de débitos do importador, observado o disposto no art. 113, e atendidas as normas estabelecidas pela Secretaria da Receita Federal do Brasil (Decreto-Lei nº 37, de 1966, art. 28, § 1º; e Lei nº 9.430, de 1996, art. 74, com a redação dada pela Lei nº 10.637, de 2002, art. 49).
+>
+> Parágrafo único. O protesto do importador, quanto a erro sobre quantidade ou qualidade de mercadoria, ou quando ocorrer avaria, deverá ser apresentado antes da saída desta do recinto alfandegado, salvo quando, a critério da autoridade aduaneira, houver inequívoca demonstração do alegado (Decreto-Lei nº 37, de 1966, art. 28, § 2º).
+>
+> Art. 113. O importador que apurar crédito relativo ao imposto, passível de restituição ou de ressarcimento, poderá utilizá-lo na compensação de débitos próprios relativos a quaisquer tributos e contribuições administrados pela Secretaria da Receita Federal do Brasil (Lei nº 9.430, de 1996, art. 74, caput, com a redação dada pela Lei nº 10.637, de 2002, art. 49).
+>
+> § 1º O crédito apurado pelo importador, nos termos do caput, não poderá ser utilizado para compensar crédito tributário, relativo a tributos ou contribuições, devido no momento do registro da declaração de importação (Lei nº 9.430, de 1996, art. 74, § 3º, inciso II, com a redação dada pela Lei nº 10.637, de 2002, art. 49).
+>
+> § 2º A Secretaria da Receita Federal do Brasil disciplinará o disposto neste artigo (Lei nº 9.430, de 1996, art. 74, § 14, com a redação dada pela Lei nº 11.051, de 29 de dezembro de 2004, art. 4º).
+
+> [!tip]- Lupa: a restituição na admissão temporária
+> **A ideia em uma frase:** na admissão temporária para utilização econômica paga-se 1% ao mês do imposto cheio; se o bem sai antes, devolve-se a parte dos meses não usados.
+> **Exemplo do PDF (p. 71-72):** guindaste com valor aduaneiro de R$ 100.000 e II de 20% → imposto cheio de R$ 20.000. Previsto para 10 meses → paga 10% de R$ 20.000 = **R$ 2.000**; os outros R$ 18.000 ficam suspensos. Voltou ao exterior em **5 meses** → restitui **metade**, R$ 1.000.
+> **O erro clássico:** achar que a restituição do art. 110 depende de o transportador indenizar antes (§ 1º diz que não) ou que o crédito pode quitar os tributos do próprio registro da DUIMP (§ 1º do art. 113 veda).
+
+> [!info]- Ponte
+> - [[P2 - Legislação Aduaneira#Regimes aduaneiros especiais]]: a admissão temporária para utilização econômica e a suspensão parcial (nota ainda em esqueleto).
+
+### Taxa de Utilização do Siscomex
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Instituição:** Lei 9.716/1998, art. 3º, com fundamento no art. 145, II, da CF. Devida <mark>no registro da declaração de importação</mark> (DI ou DUIMP); <mark style="background:rgba(255,0,0,0.25)">não incide no registro de exportação</mark> (p. 193; item, p. 195).
+- **Sujeito ativo:** a União; **administração e arrecadação:** RFB. **Sujeito passivo:** a lei não diz; entende-se que é o **importador**, que registra a declaração. Pagamento por débito automático no registro (p. 193).
+- **Base de cálculo:** número de declarações e de **adições**; alíquota **específica**: na lei, R$ 30 por declaração e R$ 10 por adição, com limites da RFB (p. 194).
+- **Reajuste:** a IN RFB 1.158/2011 subiu para R$ 185 e R$ 29,50; o STF afastou o reajuste no **RE 1.258.934/SC** (repercussão geral), porque a delegação do art. 3º, § 2º, não tinha parâmetros (legalidade), mas manteve a taxa e permitiu atualizar <mark>até os índices oficiais de inflação</mark>. Daí a IN RFB 2.024/2021: hoje **R$ 115,67** por declaração e **R$ 38,56** por adição, com valores decrescentes por faixa de adições (p. 194-195).
+- Receita vinculada ao **FUNDAF** (art. 3º, § 4º); aplicam-se à taxa as **normas do II** (art. 3º, § 3º; RA, art. 306, § 2º) (p. 195).
+
+> [!quote]- Texto literal: RA, art. 306
+> Art. 306. A taxa de utilização do SISCOMEX, administrada pela Secretaria da Receita Federal do Brasil, será devida no registro da declaração de importação, à razão de (Lei nº 9.716, de 1998, art. 3º, caput e § 1º):
+>
+> I - R$ 30,00 (trinta reais) por declaração de importação; e
+>
+> II - R$ 10,00 (dez reais) por adição da declaração de importação, observado o limite fixado pela Secretaria da Receita Federal do Brasil.
+>
+> § 1º Os valores referidos no caput poderão ser reajustados, anualmente, mediante ato do Ministro de Estado da Fazenda, conforme a variação dos custos de operação e dos investimentos no SISCOMEX (Lei nº 9.716, de 1998, art. 3º, § 2º).
+>
+> § 2º Aplicam-se à cobrança da taxa de que trata este artigo as normas referentes ao imposto de importação (Lei nº 9.716, de 1998, art. 3º, § 3º).
+
+> [!quote]- Texto literal: IN SRF 680/2006, art. 13, na redação da IN RFB 2.024/2021 (transcrito no PDF, p. 195)
+> Art. 13. A taxa de utilização do Siscomex será devida no ato do registro da DI ou da Duimp à razão de:
+>
+> I - R$ 115,67 (cento e quinze reais e sessenta e sete centavos) por DI ou Duimp;
+>
+> II - R$ 38,56 (trinta e oito reais e cinquenta e seis centavos) para cada adição de mercadoria à DI ou Duimp, observados os seguintes limites:
+>
+> a) até a 2ª adição - R$ 38,56 (trinta e oito reais e cinquenta e seis centavos);
+>
+> b) da 3ª à 5ª - R$ 30,85 (trinta reais e oitenta e cinco centavos);
+>
+> c) da 6ª à 10ª - R$ 23,14 (vinte e três reais e quatorze centavos);
+>
+> d) da 11ª à 20ª - R$ 15,42 (quinze reais e quarenta e dois centavos);
+>
+> e) da 21ª à 50ª - R$ 7,71 (sete reais e setenta e um centavos); e
+>
+> f) a partir da 51ª - R$ 3,86 (três reais e oitenta e seis centavos).
+
+> [!tip]- Lupa: o momento da Taxa Siscomex (Q54)
+> **A ideia em uma frase:** a taxa paga o uso do sistema, e o uso que a lei tributa é **registrar a declaração de importação**.
+> **Passo a passo:** (1) houve registro de DI/DUIMP? → taxa devida (R$ 115,67 + adições). (2) É exportação? → não há taxa. (3) Valores reajustados acima da inflação? → afastados no RE 1.258.934; atualização pela inflação, permitida.
+> **Na prova:** na **Q54** do AFRFB 2023 (FGV), "nos termos da legislação e de decisões dos Tribunais Superiores", a taxa incide **no registro da DI no Siscomex** (B); as erradas trocaram por emissão da fatura, atracação (com base no conhecimento de carga), chegada ao porto e transporte só marítimo.
+> **O erro clássico:** estender a taxa à exportação ou ligar o fato gerador a um evento físico (chegada, atracação) em vez do registro.
+
+### Imposto de Exportação (RA, arts. 212 a 217)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Extrafiscal:** a política é desonerar a exportação, então o IE tem <mark>alíquota zero para quase toda a pauta</mark>; serve, por exemplo, para segurar a venda externa e evitar desabastecimento (o exemplo do arroz) (p. 144).
+- **Alíquota:** a CAMEX relaciona as mercadorias sujeitas ao imposto (art. 212, § 2º) e fixa a alíquota; o STF julgou constitucional essa atribuição, que <mark style="background:rgba(255,0,0,0.25)">não é privativa do Presidente da República</mark> (RE 570.680/RS). A alíquota é de **30%**, podendo ser reduzida ou aumentada, com <mark>teto de 150%</mark> (art. 215) (p. 144-145, 147).
+- **Exceções:** anterioridade e noventena (efeito imediato); lançamento **por homologação** (p. 145).
+- **Fato gerador:** <mark>saída da mercadoria do território aduaneiro</mark> (art. 213), sobre mercadoria nacional ou nacionalizada (art. 212). Para o cálculo, o RA fala na data do **registro de exportação** no Siscomex; desde julho de 2018 o RE e a DE deram lugar à **DU-E**, e o PDF entende que vale o registro da DU-E. A alíquota é a da data do registro, mesmo que outra vigore na saída (p. 145-146). ⚠️ "Na data da saída" = <mark style="background:rgba(255,0,0,0.25)">errado</mark> para efeito de cálculo (Despachante 2012, p. 147).
+- **Base de cálculo** (art. 214): <mark>preço normal</mark> que a mercadoria ou sua similar alcançaria, ao tempo da exportação, em venda em livre concorrência no mercado internacional; o preço à vista **FOB** ou posto na fronteira é indicativo. Preço de difícil apuração ou com oscilações bruscas → a CAMEX fixa critérios ou **pauta de valor mínimo**. O preço não pode ser inferior ao custo de aquisição ou produção, mais tributos e **margem de 15%** (§ 2º), para evitar subfaturamento. ⚠️ O **valor aduaneiro** é base só do II, não do IE (p. 146).
+- **Pagamento:** na forma e prazo do Ministro da Fazenda, que pode exigi-lo antes da saída; hoje, **15 dias** do registro da DU-E. A CAMEX pode dispensar a cobrança conforme o **destino** (p. 147).
+- **Sujeitos:** ativo, a União (CF, art. 153, II); contribuinte, o **exportador**, <mark>qualquer pessoa que promova a saída</mark> (art. 217) (p. 147).
+
+> [!quote]- Texto literal: RA, arts. 213 a 217
+> Art. 213. O imposto de exportação tem como fato gerador a saída da mercadoria do território aduaneiro (Decreto-Lei nº 1.578, de 1977, art. 1º, caput).
+>
+> Parágrafo único. Para efeito de cálculo do imposto, considera-se ocorrido o fato gerador na data de registro do registro de exportação no Sistema Integrado de Comércio Exterior (SISCOMEX) (Decreto-Lei nº 1.578, de 1977, art. 1º, § 1º).
+>
+> Art. 214. A base de cálculo do imposto é o preço normal que a mercadoria, ou sua similar, alcançaria, ao tempo da exportação, em uma venda em condições de livre concorrência no mercado internacional, observadas as normas expedidas pela Câmara de Comércio Exterior (Decreto-Lei nº 1.578, de 1977, art. 2º, caput, com a redação dada pela Medida Provisória nº 2.158-35, de 2001, art. 51).
+>
+> § 1º Quando o preço da mercadoria for de difícil apuração ou for suscetível de oscilações bruscas no mercado internacional, a Câmara de Comércio Exterior fixará critérios específicos ou estabelecerá pauta de valor mínimo, para apuração da base de cálculo (Decreto-Lei nº 1.578, de 1977, art. 2º, § 2º, com a redação dada pela Medida Provisória nº 2.158-35, de 2001, art. 51).
+>
+> § 2º Para efeito de determinação da base de cálculo do imposto, o preço de venda das mercadorias exportadas não poderá ser inferior ao seu custo de aquisição ou de produção, acrescido dos impostos e das contribuições incidentes e da margem de lucro de quinze por cento sobre a soma dos custos, mais impostos e contribuições (Decreto-Lei nº 1.578, de 1977, art. 2º, § 3º, com a redação dada pela Lei nº 9.716, de 1998, art. 1º).
+>
+> Art. 215. O imposto será calculado pela aplicação da alíquota de trinta por cento sobre a base de cálculo (Decreto-Lei nº 1.578, de 1977, art. 3º, caput, com a redação dada pela Lei nº 9.716, de 1998, art. 1º).
+>
+> § 1º Para atender aos objetivos da política cambial e do comércio exterior, a Câmara de Comércio Exterior poderá reduzir ou aumentar a alíquota do imposto (Decreto-Lei nº 1.578, de 1977, art. 3º, caput, com a redação dada pela Lei nº 9.716, de 1998, art. 1º).
+>
+> § 2º Em caso de elevação, a alíquota do imposto não poderá ser superior a cento e cinqüenta por cento (Decreto-Lei nº 1.578, de 1977, art. 3º, parágrafo único, com a redação dada pela Lei nº 9.716, de 1998, art. 1º).
+>
+> Art. 216. O pagamento do imposto será realizado na forma e no prazo fixados pelo Ministro de Estado da Fazenda, que poderá determinar sua exigibilidade antes da efetiva saída do território aduaneiro da mercadoria a ser exportada (Decreto-Lei nº 1.578, de 1977, art. 4º, caput).
+>
+> § 1º Não efetivada a exportação da mercadoria ou ocorrendo o seu retorno nas condições dos incisos I a V do art. 70, o imposto pago será compensado, na forma do art. 113, ou restituído, mediante requerimento do interessado, acompanhado da respectiva documentação comprobatória (Decreto-Lei nº 1.578, de 1977, art. 6º).
+>
+> § 2º Poderá ser dispensada a cobrança do imposto em função do destino da mercadoria a ser exportada, observadas as normas editadas pelo Ministro de Estado da Fazenda (Decreto-Lei nº 1.578, de 1977, art. 4º, parágrafo único, com a redação dada pela Lei nº 9.716, de 1998, art. 1º).
+>
+> Art. 217. É contribuinte do imposto o exportador, assim considerada qualquer pessoa que promova a saída de mercadoria do território aduaneiro (Decreto-Lei nº 1.578, de 1977, art. 5º).
+
+> [!tip]- Lupa: a base de cálculo do IE
+> **A ideia em uma frase:** o IE olha para o mercado internacional (preço normal, FOB), e não para o preço interno nem para o valor aduaneiro (CIF) do II.
+> **Passo a passo:** (1) qual o preço normal em livre concorrência lá fora? O FOB indica. (2) É difícil apurar ou oscila muito? CAMEX: critérios ou pauta mínima. (3) O preço declarado ficou abaixo de custo + tributos + 15%? Vale o piso.
+> **Exemplo do PDF (p. 146):** custo de produção R$ 850 + tributos R$ 150 = R$ 1.000; com 15% de margem, a base não pode ficar abaixo de **R$ 1.150**.
+> **Na prova:** no **Analista 2023** (FGV), a base do IE era o **preço normal em livre concorrência, considerado o FOB** (C); as erradas falavam em CIF declarado, preço pago pelo importador com frete e seguro, preço interno com IPI e ICMS e preço de aquisição interno (p. 149-150).
+> **O erro clássico:** trocar FOB por CIF (o CIF, com frete e seguro, é a lógica do valor aduaneiro do II).
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#3. Imposto de Importação e Imposto de Exportação (arts. 19 a 28)]]: o IE no CTN.
+
+### IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Princípios:** extrafiscal; <mark style="background:rgba(255,0,0,0.25)">não</mark> respeita legalidade (alíquota) nem anterioridade, mas <mark>respeita a noventena</mark>. Alíquotas por **decreto do Presidente** (TIPI, Decreto 11.158/2022), e não pela CAMEX (p. 162-163).
+- **Reforma** (segundo o PDF, p. 163): tudo vale para fatos geradores até 31/12/2026; a partir de 2027 o IPI tem <mark>alíquota zero, salvo produtos com industrialização incentivada na ZFM</mark> (ADCT, art. 126, III, "a"; LC 214, arts. 439 a 457); o IPI não é extinto, e é vedado IPI e IS sobre o mesmo produto.
+- **Incidência:** produtos industrializados de <mark>procedência</mark> estrangeira (art. 237), isto é, que vêm do exterior, não necessariamente produzidos lá (p. 166-167). Campo de incidência: produtos da TIPI com alíquota, <mark style="background:rgba(255,0,0,0.25)">ainda que zero</mark>; os marcados **NT** ficam fora (RIPI, art. 2º) (p. 167, 180, 185). Industrialização: transformação, beneficiamento, montagem, acondicionamento e renovação (RIPI, art. 4º) (p. 164-165).
+- **Fato gerador:** o <mark>desembaraço aduaneiro</mark> (art. 238), ato que registra a conclusão da conferência (art. 571). ⚠️ O imposto é **recolhido no registro** da declaração (art. 242), antes do fato gerador: fato gerador presumido, com amparo na CF, art. 150, § 7º. Mudou a alíquota entre registro e desembaraço → vale a do **desembaraço**: restituição ou cobrança complementar (p. 163-164, 185).
+- **Extravio** verificado pela autoridade = desembaraço ocorrido (art. 238, § 1º), inclusive em regime suspensivo; quem paga é o responsável, e o importador é restituído. **Granel:** diferença até 1% não se exige; acima, <mark style="background:rgba(255,0,0,0.25)">só o que exceder 1%</mark> (p. 164). Compare com o II, em que acima de 1% se exige tudo ([[#II: fato gerador e seu momento]]).
+- **Não constitui fato gerador** o desembaraço de produto nacional ou nacionalizado que retorne nas hipóteses do art. 70, I a V, ou da **exportação temporária**, ainda que descumprida (art. 238, § 2º). Para o II o art. 70 diz "não estrangeira"; para o IPI diz "não fato gerador", porque o IPI olha a procedência (p. 165-167).
+- **Não incidência** (art. 237, § 1º): só as hipóteses do art. 71, **I, II e V** (erro de expedição, reposição, embarcação que volta ao registro). Nas demais, pelo PDF (p. 168-169): perdimento impede o desembaraço, logo não há fato gerador, salvo mercadoria não localizada, consumida ou revendida; devolução antes do registro e destruição antes do desembaraço também não geram; mas a mercadoria em trânsito de passagem <mark>acidentalmente destruída sofre IPI</mark>, pois não há norma afastando.
+- **Pessoa física:** <mark>incide IPI</mark> na importação de veículo por pessoa natural para uso próprio (STF, RE 723.651): incide uma só vez, a não cumulatividade não serve de isenção, e a isonomia com o fabricante nacional exige a cobrança (p. 169-170).
+- **Base de cálculo** (art. 239): o valor que serve ou serviria de base do II, <mark>mais o II e os encargos cambiais</mark>; ⚠️ o IPI <mark style="background:rgba(255,0,0,0.25)">não integra a própria base</mark> (p. 170, 176, 180). **Contribuinte:** o importador (art. 241). Alíquota do II zero não implica IPI zero (p. 178).
+
+> [!quote]- Texto literal: RA, arts. 237 a 242
+> Art. 237. O imposto de que trata este Título, na importação, incide sobre produtos industrializados de procedência estrangeira (Lei nº 4.502, de 1964, art. 1º; e Decreto-Lei nº 34, de 18 de novembro de 1966, art. 1º).
+>
+> § 1º O imposto não incide sobre:
+>
+> I - os produtos chegados ao País nas hipóteses previstas nos incisos I e II do art. 71, que tenham sido desembaraçados; e
+>
+> II - as embarcações referidas no inciso V do art. 71 (Lei nº 9.432, de 1997, art. 11, § 10).
+>
+> § 2º Na determinação da base de cálculo do imposto de que trata o caput, será excluído o valor depreciado decorrente de avaria ocorrida em produto.
+>
+> Art. 238. O fato gerador do imposto, na importação, é o desembaraço aduaneiro de produto de procedência estrangeira (Lei nº 4.502, de 1964, art. 2º, inciso I).
+>
+> § 1º Para efeito do disposto no caput, considera-se ocorrido o desembaraço aduaneiro da mercadoria que constar como importada e cujo extravio tenha sido verificado pela autoridade aduaneira, inclusive na hipótese de mercadoria sob regime suspensivo de tributação (Lei nº 4.502, de 1964, art. 2º, § 3º com a redação dada pela Lei n 10.833, de 2003, art. 80; e Decreto-Lei nº 37, de 1966, arts. 1º, § 4º, inciso I, e 25, caput, ambos com a redação dada pela Lei nº 12.350, de 2010, art. 40). (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> § 2º Não constitui fato gerador do imposto o desembaraço aduaneiro de produtos nacionais, ou nacionalizados nos termos do disposto no § 1º do art. 212, que retornem ao País: (Redação dada pelo Decreto nº 10.550, de 2020)
+>
+> I - nas hipóteses previstas nos incisos I a V do art. 70 (Decreto-Lei nº 491, de 5 de março de 1969, art. 11, caput); e
+>
+> II - aos quais tenha sido aplicado o regime aduaneiro especial de exportação temporária, ainda que descumprido o regime.
+>
+> § 3º As diferenças percentuais de mercadoria a granel, apuradas na verificação da mercadoria, no curso do despacho aduaneiro, não serão consideradas para efeitos de exigência do imposto, até o limite de um por cento (Lei nº 10.833, de 2003, art. 66).
+>
+> § 4º Na hipótese de diferença percentual superior à fixada no § 3º, será exigido o imposto somente em relação ao que exceder a um por cento.
+>
+> Art. 239. A base de cálculo do imposto, na importação, é o valor que servir ou que serviria de base para cálculo do imposto de importação, por ocasião do despacho aduaneiro, acrescido do montante desse imposto e dos encargos cambiais efetivamente pagos pelo importador ou dele exigíveis (Lei nº 4.502, de 1964, art. 14, inciso I, alínea “b”).
+>
+> § 1º O disposto no caput não se aplica para o cálculo do imposto incidente na importação de:
+>
+> I - produtos sujeitos ao regime de tributação especial previsto na Lei nº 7.798, de 10 de julho de 1989, cuja base de cálculo será apurada em conformidade com as regras estabelecidas para o produto nacional; e
+>
+> II - cigarros classificados no código 2402.20.00 da Nomenclatura Comum do Mercosul, cuja base de cálculo será apurada em conformidade com as regras estabelecidas para o produto nacional (Lei nº 9.532, de 1997, art. 52, caput, com a redação dada pela Lei nº 10.637, de 2002, art. 51).
+>
+> § 2º Os produtos referidos nos incisos I e II do § 1º estão sujeitos ao pagamento do imposto somente por ocasião do registro da declaração de importação (Lei nº 7.798, de 1989, art. 4º, alínea “b”; e Lei nº 9.532, de 1997, art. 52, parágrafo único ).
+>
+> Art. 240. O imposto será calculado mediante aplicação das alíquotas, constantes da Tabela de Incidência do Imposto sobre Produtos Industrializados, sobre a base de cálculo de que trata o art. 239 (Lei nº 4.502, de 1964, art. 13).
+>
+> Parágrafo único. Na hipótese do art. 98, a alíquota para o cálculo do imposto será de cinqüenta por cento (Lei nº 10.833, de 2003, art. 67, caput).
+>
+> Art. 241. É contribuinte do imposto, na importação, o importador, em relação ao fato gerador decorrente do desembaraço aduaneiro (Lei nº 4.502, de 1964, art. 35, inciso I, alínea “b”).
+>
+> Art. 242. O imposto será recolhido por ocasião do registro da declaração de importação (Lei nº 4.502, de 1964, art. 26, inciso I).
+
+> [!tip]- Lupa: desembaraço × registro (geladeiras)
+> **A ideia em uma frase:** no IPI-Importação o dinheiro sai no **registro**, mas o fato gerador é o **desembaraço**; quando a alíquota muda no meio, acerta-se a conta pela data do desembaraço.
+> **Exemplo do PDF (p. 163-164):** DUIMP de geladeiras registrada em 15/04/2026 com IPI de 30%; desembaraço em 30/04/2026, quando a alíquota já era 10%. Pagou-se 30% no registro, mas a alíquota aplicável é **10%**: o importador tem direito à restituição. Se a alíquota tivesse subido, o Fisco cobraria a diferença.
+> **Na prova:** no **Analista 2023** (FGV), a correta era **(E)**, fato gerador no desembaraço, "etapa final do despacho". As erradas puseram o fato gerador na entrada com incidência no registro, negaram a vedação ao confisco, fizeram o IPI incidir sobre petróleo bruto e igualaram o fato gerador ao do II (p. 177-178).
+> **O erro clássico:** dizer que a alíquota do desembaraço "não gera efeito" porque o recolhimento já foi feito no registro (p. 185).
+
+> [!info]- Ponte
+> - [[P2 - Legislação Tributária Federal#IPI]]: o IPI no mercado interno (RIPI), inclusive o que não é industrialização (Q40 da RFB 2023).
+
+### IPI na importação: isenções, imunidade e suspensão (RA, arts. 243 a 247)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Natureza das isenções:** salvo lei expressa, <mark>referem-se ao produto, e não ao contribuinte ou adquirente</mark> (art. 243): em regra, **objetivas**, embora a lista tenha várias subjetivas (p. 172). Destino diverso do previsto → imposto, juros de mora e multa, <mark style="background:rgba(255,0,0,0.25)">como se a isenção não existisse</mark> (art. 244) (p. 172).
+- **Isenções** (art. 245): as importações do art. 136, **I**, e do inciso II, alíneas "b" a "o" e "q" a "u", cumpridos os requisitos do benefício do II; e os bens em **RTS** (remessa) e em **tributação especial** (bagagem) (p. 170-172, 176-177).
+- **Imunidade:** o RA traz só a dos <mark>livros, jornais, periódicos e papel</mark> (art. 245-A, com o registro especial do art. 211-B); ⚠️ "são **isentos**" = errado. Pela jurisprudência também as imunidades recíproca e das entidades (CF, art. 150, VI, "a" e "c"); na literalidade do RA, essas aparecem como isenção (p. 172-174, 181). As imunidades gerais do IPI (exportação, ouro ativo financeiro, energia e minerais) estão no RIPI, art. 18 (p. 172-173).
+- **Suspensão** (p. 174-175):
+  - art. 246: componentes, chassis, carroçarias, partes e peças de **autopropulsados** (tratores, máquinas agrícolas, veículos), importados diretamente por **estabelecimento industrial**, para emprego na produção ou montagem desses produtos;
+  - art. 247: <mark>matérias-primas, produtos intermediários e embalagens</mark> importados por pessoa jurídica **preponderantemente exportadora** ou por fabricante preponderante de produtos agropecuários e alimentícios listados, dos bens do art. 246 e de partes para o **Capítulo 88** (aeronaves) (AFRFB 2012, p. 182-183); o inciso IV do RA acrescenta os bens de informática e automação do art. 816.
+  - Destino diverso → imposto, juros e multa (p. 175).
+
+> [!quote]- Texto literal: RA, arts. 243 a 247
+> Art. 243. As isenções do imposto, salvo expressa disposição de lei, referem-se ao produto e não ao contribuinte ou ao adquirente (Lei nº 4.502, de 1964, art. 9º, caput).
+>
+> Art. 244. Se a isenção estiver condicionada à destinação do produto e a este for dado destino diverso do previsto, estará o responsável pelo fato sujeito ao pagamento do imposto, dos juros de mora e da penalidade cabível, como se a isenção não existisse (Lei nº 4.502, de 1964, art. 9º, § 1º, com a redação dada pela Lei nº 9.532, de 1997, art. 37, inciso II).
+>
+> Parágrafo único. Salvo comprovado intuito de fraude, o imposto será devido, sem multa de ofício, se recolhido espontaneamente, antes do fato modificador da destinação, se esta se der após um ano da ocorrência do fato gerador, não sendo exigível após o decurso de três anos (Lei nº 4.502, de 1964, art. 9º, § 2º).
+>
+> Art. 245. São isentas do imposto as importações (Lei nº 8.032, de 1990, art. 3º; e Lei nº 8.402, de 1992, art. 1º, caput, inciso IV): (Redação dada pelo Decreto nº 9.283, de 2018)
+>
+> I - a que se refere o inciso I e as alíneas “b” a “o” e “q” a “u” do inciso II do art. 136, desde que satisfeitos os requisitos e condições exigidos para a concessão do beneficio análogo relativo ao imposto de importação; e (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> II - de bens a que se apliquem os regimes de tributação:
+>
+> a) simplificada, a que se refere o art. 99; e
+>
+> b) especial, a que se refere o art. 101.
+>
+> Parágrafo único. As importações a que se refere o § 1º do art. 136 são isentas do imposto. (Incluído pelo Decreto nº 9.283, de 2018)
+>
+> Art. 245-A. São imunes do imposto as importações de livros, jornais e periódicos e do papel destinado a sua impressão, observado o disposto no art. 211-B (Constituição, art. 150, inciso VI, alínea “d”; e Lei nº 11.945, de 2009, art. 1º). (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> Art. 246. Serão desembaraçados com suspensão do pagamento do imposto os componentes, chassis, carroçarias, acessórios, partes e peças dos produtos autopropulsados classificados nas posições 84.29, 84.32, 84.33, 87.01 a 87.06 e 87.11, da Nomenclatura Comum do Mercosul, quando importados diretamente por estabelecimento industrial (Lei nº 9.826, de 1999, art. 5º, caput e § 1º, com a redação dada pela Lei nº 10.485, de 3 de julho de 2002, art. 4º, caput).
+>
+> § 1º A suspensão de que trata o caput é condicionada a que o produto seja destinado a emprego pelo estabelecimento industrial adquirente (Lei nº 9.826, de 1999, art. 5º, § 2º, com a redação dada pela Lei nº 10.485, de 2002, art. 4º):
+>
+> I - na produção de componentes, chassis, carroçarias, acessórios, partes ou peças dos produtos autopropulsados relacionados nos Anexos I e II da Lei nº 10.485, de 2002 (Lei nº 10.485, de 2002, art. 4º, parágrafo único); ou
+>
+> II - na montagem dos produtos autopropulsados classificados nas posições 84.29, 84.32, 84.33, 87.01, 87.02, 87.03, 87.05, 87.06 e 87.11, e nos códigos 8704.10.00, 8704.2 e 8704.3, da Nomenclatura Comum do Mercosul.
+>
+> § 2º O disposto neste artigo aplica-se, também, à empresa comercial atacadista adquirente dos produtos resultantes da industrialização por encomenda a que se refere o art. 427 (Lei nº 9.826, de 1999, art. 5º, § 6º, com a redação dada pela Lei nº 10.865, de 2004, art. 33). (Redação dada pelo Decreto nº 7.044, de 2009).
+>
+> Art. 247. Serão desembaraçados com suspensão do pagamento do imposto, ainda, as matérias-primas, os produtos intermediários e os materiais de embalagem, importados diretamente por pessoas jurídicas preponderantemente exportadoras ou por estabelecimento industrial fabricante preponderantemente (Lei nº 10.637, de 2002, art. 29, caput e §§ 1º e 4º, com a redação dada pela Lei nº 10.684, de 30 de maio de 2003, art. 25, e pela Lei nº 11.908, de 3 de março de 2009, art. 9º): (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> I - dos produtos classificados nos Capítulos 2, 3, 4, 7, 8, 9, 10, 11, 12, 15, 16, 17, 18, 19, 20, 23 (exceto códigos 2309.10.00 e 2309.90.30 e Ex-01 no código 2309.90.90), 28, 29, 30, 31 e 64, e nas posições 21.01 a 2105.00, 2209.00.00 e 2501.00 da Nomenclatura Comum do Mercosul, inclusive daqueles a que corresponde a notação NT (não-tributados); (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> II - dos bens referidos no art. 246; (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> III - das partes e peças destinadas a estabelecimento industrial fabricante de produto classificado no Capítulo 88 da Nomenclatura Comum do Mercosul; e (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> IV - dos bens de informática e automação que gozem do benefício referido no art. 816. (Incluído pelo Decreto nº 7.213, de 2010).
+
+> [!info]- Ponte
+> - [[#II: isenções, reduções e ex-tarifários]]: a lista do art. 136, que o art. 245 estende ao IPI.
+> - [[P2 - Direito Tributário#Imunidades: recíproca, religiosa, assistencial, cultural e musical (jurisprudência)]]: a extensão das imunidades ao IPI e ao II pelo STF.
+
+### CIDE-Combustíveis na importação (CF, art. 177, § 4º; RA, arts. 299 a 304)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Competência e base constitucional:** CIDE da União (CF, art. 149) sobre importação e comercialização de petróleo, gás natural, seus derivados e álcool combustível (art. 177, § 4º) (p. 186-187).
+- **Alíquota:** pode ser <mark>diferenciada por produto ou uso</mark> e <mark>reduzida e restabelecida</mark> por ato do Executivo, sem anterioridade. ⚠️ "**Aumentada** por ato do Executivo" = <mark style="background:rgba(255,0,0,0.25)">errado</mark>: acima do patamar fixado em lei, só **lei**, e com anterioridade (exemplo do PDF: lei fixa 20%, decreto baixa a 10% e volta a 20%; acima de 20%, só lei) (p. 186, 188). A redução e o restabelecimento por decreto são **constitucionais** (item, p. 193).
+- **Destinação:** subsídios a preços ou transporte de combustíveis; projetos ambientais da indústria do petróleo e do gás; infraestrutura de transportes; e, desde a **EC 132/2023**, <mark>subsídio a tarifas de transporte público coletivo</mark>, a única novidade da Reforma, que não mexeu no fato gerador, na base nem nos contribuintes (p. 186-187).
+- **Fato gerador** (art. 299): importação de gasolinas e suas correntes, diesel e suas correntes, querosenes (inclusive de aviação), óleos combustíveis, GLP (inclusive de gás natural e nafta) e **álcool etílico combustível** (p. 187).
+- **Cálculo:** alíquota **específica** (ex.: R$ 100 por m³ de gasolina, Decreto 5.060/2004); base = <mark>unidade de medida</mark> (art. 302); pagamento <mark>no registro da declaração</mark> (art. 304) (p. 187).
+- **Sujeitos:** ativo, a União; contribuinte na importação, o **importador**, pessoa física ou jurídica (art. 300); no mercado interno, produtor e formulador; responsável solidário, o adquirente na importação **por conta e ordem** (art. 301) (p. 187-188).
+
+> [!quote]- Texto literal: CF, art. 177, § 4º (Planalto)
+> § 4º A lei que instituir contribuição de intervenção no domínio econômico relativa às atividades de importação ou comercialização de petróleo e seus derivados, gás natural e seus derivados e álcool combustível deverá atender aos seguintes requisitos:
+>
+> I - a alíquota da contribuição poderá ser:
+>
+> a) diferenciada por produto ou uso;
+>
+> b) reduzida e restabelecida por ato do Poder Executivo, não se lhe aplicando o disposto no art. 150, III, b;
+>
+> II - os recursos arrecadados serão destinados:
+>
+> a) ao pagamento de subsídios a preços ou transporte de álcool combustível, gás natural e seus derivados e derivados de petróleo;
+>
+> b) ao financiamento de projetos ambientais relacionados com a indústria do petróleo e do gás;
+>
+> c) ao financiamento de programas de infra-estrutura de transportes.
+>
+> d) ao pagamento de subsídios a tarifas de transporte público coletivo de passageiros.
+
+> [!quote]- Texto literal: RA, arts. 299 a 304
+> Art. 299. A CIDE-Combustíveis tem como fato gerador as operações de importação de (Lei nº 10.336, de 2001, art. 3º, caput):
+>
+> I - gasolinas e suas correntes;
+>
+> II - diesel e suas correntes;
+>
+> III - querosene de aviação e outros querosenes;
+>
+> IV - óleos combustíveis (fuel-oil);
+>
+> V - gás liqüefeito de petróleo, inclusive o derivado de gás natural e de nafta; e
+>
+> VI - álcool etílico combustível.
+>
+> Parágrafo único. Para os efeitos dos incisos I e II, consideram-se correntes os hidrocarbonetos líquidos derivados de petróleo e os hidrocarbonetos líquidos derivados de gás natural utilizados em mistura mecânica para a produção de gasolinas ou de diesel, de conformidade com as normas estabelecidas pela Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (Lei nº 10.336, de 2001, art. 3º, § 1º).
+>
+> Art. 300. É contribuinte da CIDE-Combustíveis o importador, pessoa física ou jurídica, dos combustíveis líquidos relacionados no art. 299 (Lei nº 10.336, de 2001, art. 2º, caput).
+>
+> Art. 301. É responsável solidário pela CIDE-Combustíveis o adquirente de mercadoria de procedência estrangeira, no caso de importação realizada por sua conta e ordem, por intermédio de pessoa jurídica importadora (Lei nº 10.336, de 2001, art. 11).
+>
+> Art. 302. A base de cálculo da CIDE-Combustíveis é a unidade de medida estabelecida para os produtos de que trata o art. 299 (Lei nº 10.336, de 2001, art. 4º).
+>
+> Art. 303. A CIDE-Combustíveis será calculada pela aplicação de alíquotas específicas, conforme estabelecido em ato normativo específico (Lei nº 10.336, de 2001, art. 5º, caput, com a redação dada pela Lei nº 10.636, de 30 de dezembro de 2002, art. 14).
+>
+> Art. 304. O pagamento da CIDE-Combustíveis será efetuado na data do registro da declaração de importação (Lei nº 10.336, de 2001, art. 6º, caput).
+
+> [!info]- Ponte
+> - [[P2 - Legislação Tributária Federal#CIDE]]: a Lei 10.336/2001 inteira (Q41 da RFB 2023).
+
+### AFRMM: natureza, fato gerador, alíquotas e contribuinte (Lei 10.893/2004, arts. 3º a 11)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Natureza:** o Adicional ao Frete para a Renovação da Marinha Mercante foi instituído pelo DL 2.404/1987 e é regido hoje pela **Lei 10.893/2004**. É **CIDE** da União (intervenção no apoio à marinha mercante e à indústria naval), <mark>fonte básica do FMM</mark> (art. 3º). Sobre ser CIDE, ver a ponte para o Direito Tributário abaixo.
+- **Administração:** a **RFB** cobra, fiscaliza, arrecada, restitui e concede incentivos (art. 3º, § 1º); aplica-se o **PAF do Decreto 70.235/1972** e a consulta da Lei 9.430/1996 (§ 2º).
+- **Fato gerador:** <mark>início efetivo da operação de descarregamento</mark> da embarcação em porto brasileiro (art. 4º). ⚠️ **LC 227/2026** incluiu o § 3º: na **navegação de longo curso**, o fato gerador ocorre na <mark>data de registro da declaração de importação</mark> dos bens do conhecimento de transporte. A literatura anterior a 2026 fala só no descarregamento.
+- **Base:** o **frete**, remuneração do transporte aquaviário **porto a porto**, <mark>incluídas as despesas portuárias</mark> de manipulação de carga constantes do conhecimento e outras despesas pertinentes (art. 5º). Conhecimentos desmembrados não podem somar frete menor que o original (§ 2º). Transbordo ou baldeação em porto nacional não gera novo AFRMM se já calculado da origem ao destino final (art. 6º, § 3º).
+- **Alíquotas** (art. 6º, redação da Lei 14.301/2022): <mark>8%</mark> no **longo curso** e na **cabotagem**; na navegação **fluvial e lacustre** do Norte e do Nordeste, <mark>40%</mark> para **granéis líquidos** e 8% para granéis sólidos e outras cargas. O Executivo pode dar **descontos**, mas <mark style="background:rgba(255,0,0,0.25)">não diferenciados por tipo de carga ou de navegação</mark>, olhando só o fluxo de caixa do FMM (§ 4º).
+- **Prova do frete:** o **conhecimento de embarque**; sem ele, **declaração do contribuinte** (art. 6º, §§ 1º e 2º). Frete incompatível com o mercado é **retificado** (art. 8º).
+- **Câmbio:** a taxa usada no cálculo do **Imposto de Importação**, <mark>sem ajuste posterior</mark> por variação cambial (art. 9º, redação da LC 227/2026), a mesma regra da CBS e do IBS (LC 214, art. 70).
+- **Contribuinte:** o <mark>consignatário</mark> constante do conhecimento de embarque; o **proprietário da carga** é **solidário** (CTN, art. 124, II); sem conhecimento, o contribuinte é o proprietário (art. 10).
+- **Pagamento:** com a **Taxa de Utilização do Mercante**, <mark>antes da autorização de entrega</mark> da mercadoria pela RFB (art. 11). Documentos guardados por **5 anos** do descarregamento (art. 13).
+
+> [!quote]- Texto literal: Lei 10.893/2004, arts. 3º a 6º
+> Art. 3º O AFRMM, instituído pelo art. 1º do Decreto-Lei nº 2.404, de 23 de dezembro de 1987, destina-se a atender aos encargos da intervenção da União no apoio ao desenvolvimento da marinha mercante e da indústria de construção e reparação naval brasileiras, e constitui fonte básica do FMM.
+>
+> § 1º Compete à Secretaria da Receita Federal do Brasil a administração das atividades relativas a cobrança, fiscalização, arrecadação, restituição e concessão de incentivos do AFRMM previstos em lei. (Redação dada pela Lei nº 12.788, de 2013)
+>
+> § 2º O AFRMM sujeita-se às normas relativas ao processo administrativo fiscal de determinação e exigência do crédito tributário e de consulta, de que tratam o Decreto nº 70.235, de 6 de março de 1972, e os arts. 48 a 50 da Lei nº 9.430, de 27 de dezembro de 1996. (Incluído pela Lei nº 12.599, de 2012)
+>
+> (...)
+>
+> Art. 4º O fato gerador do AFRMM é o início efetivo da operação de descarregamento da embarcação em porto brasileiro.
+>
+> Parágrafo único. (Revogado). (Redação dada pela Lei nº 14.301, de 2022)
+>
+> § 1º O AFRMM não incide sobre o frete relativo ao transporte de mercadoria submetida à pena de perdimento. (Incluído pela Lei nº 14.301, de 2022)
+>
+> § 2º No caso da navegação fluvial e lacustre, o AFRMM incidirá somente sobre as cargas transportadas no âmbito das Regiões Norte e Nordeste, observado o disposto no art. 11 da Lei nº 11.482, de 31 de maio de 2007, para os seguintes tipos de carga: (Incluído pela Lei nº 14.301, de 2022)
+>
+> I - granéis líquidos; e (Incluído pela Lei nº 14.301, de 2022)
+>
+> II - granéis sólidos e outras cargas. (Incluído pela Lei nº 14.301, de 2022)
+>
+> § 3º Na navegação de longo curso, considera-se ocorrido o fato gerador na data de registro da declaração de importação dos bens amparados pelo correspondente conhecimento de transporte. (Incluído pela Lei Complementar nº 227, de 2026)
+>
+> Art. 5º O AFRMM incide sobre o frete, que é a remuneração do transporte aquaviário da carga de qualquer natureza descarregada em porto brasileiro.
+>
+> § 1º Para os fins desta Lei, entende-se por remuneração do transporte aquaviário a remuneração para o transporte da carga porto a porto, incluídas todas as despesas portuárias com a manipulação de carga, constantes do conhecimento de embarque ou da declaração de que trata o § 2º do art. 6º desta Lei, anteriores e posteriores a esse transporte, e outras despesas de qualquer natureza a ele pertinentes.
+>
+> § 2º O somatório dos fretes dos conhecimentos de embarque desmembrados não pode ser menor que o frete do conhecimento de embarque que os originou.
+>
+> Art. 6º O AFRMM será calculado sobre a remuneração do transporte aquaviário, aplicando-se as alíquotas de: (Redação dada pela Lei nº 14.301, de 2022)
+>
+> I - 8% (oito por cento) na navegação de longo curso; (Redação dada pela Lei nº 14.301, de 2022)
+>
+> II - 8% (oito por cento) na navegação de cabotagem; (Redação dada pela Lei nº 14.301, de 2022)
+>
+> III - 40% (quarenta por cento) na navegação fluvial e lacustre, por ocasião do transporte de granéis líquidos nas Regiões Norte e Nordeste; (Redação dada pela Lei nº 14.301, de 2022)
+>
+> IV - 8% (oito por cento) na navegação fluvial e lacustre, por ocasião do transporte de granéis sólidos e outras cargas nas Regiões Norte e Nordeste. (Incluído pela Lei nº 14.301, de 2022)
+>
+> § 1º O conhecimento de embarque é o documento hábil para comprovação do valor da remuneração do transporte aquaviário.
+>
+> § 2º Nos casos em que não houver a obrigação de emissão do conhecimento de embarque, o valor da remuneração do transporte aquaviário, para fins de cálculo do AFRMM, será apurado por declaração do contribuinte.
+>
+> § 3º Sobre as mercadorias destinadas a porto brasileiro que efetuarem transbordo ou baldeação em um ou mais portos nacionais não incidirá novo AFRMM referente ao transporte entre os citados portos, se este já tiver sido calculado desde a sua origem até seu destino final.
+>
+> § 4º O Poder Executivo poderá estabelecer descontos nas alíquotas de que trata o caput deste artigo, desde que não diferenciados de acordo com o tipo de carga e com os tipos de navegação, levando em consideração apenas o fluxo de caixa do FMM. (Incluído pela Lei nº 14.301, de 2022)
+
+> [!quote]- Texto literal: Lei 10.893/2004, arts. 9º a 11
+> Art. 9º Para efeitos de pagamento do AFRMM, os valores de frete expressos em moeda estrangeira deverão ser convertidos em moeda nacional pela taxa de câmbio utilizada para cálculo do Imposto de Importação, sem qualquer ajuste posterior decorrente de eventual variação cambial. (Redação dada pela Lei Complementar nº 227, de 2026)
+>
+> Art. 10. O contribuinte do AFRMM é o consignatário constante do conhecimento de embarque.
+>
+> § 1º O proprietário da carga transportada é solidariamente responsável pelo pagamento do AFRMM, nos termos do art. 124, inciso II, da Lei nº 5.172, de 25 de outubro de 1966 - Código Tributário Nacional.
+>
+> § 2º Nos casos em que não houver obrigação de emissão do conhecimento de embarque, o contribuinte será o proprietário da carga transportada.
+>
+> Art. 11. O pagamento do AFRMM, acrescido da Taxa de Utilização do Sistema de Controle de Arrecadação do Adicional ao Frete para Renovação da Marinha Mercante - MERCANTE, será efetuado pelo contribuinte antes da autorização de entrega da mercadoria correspondente pela Secretaria da Receita Federal do Brasil. (Redação dada pela Lei nº 12.599, de 2012)
+
+> [!tip]- Lupa: o AFRMM em três perguntas
+> **A ideia em uma frase:** é uma CIDE sobre o **frete marítimo** de quem recebe a carga, paga antes de a RFB liberar a entrega.
+> **Passo a passo:** (1) qual navegação? Longo curso e cabotagem: 8%; fluvial e lacustre: só Norte e Nordeste (40% granel líquido, 8% o resto). (2) Quem paga? O **consignatário** do conhecimento; o dono da carga é solidário. (3) Quando? FG no início do descarregamento, mas no longo curso, desde a LC 227/2026, no **registro da DI**; pagamento antes da autorização de entrega.
+> **Exemplo ilustrativo (sem lastro):** frete de longo curso de US$ 10.000 mais US$ 500 de despesas portuárias no conhecimento, câmbio do II a R$ 5,00 → base R$ 52.500 × 8% = **R$ 4.200**.
+> **O erro clássico:** pôr o **armador** ou o transportador como contribuinte, calcular sobre o **valor da mercadoria** (é sobre o frete) ou dizer que o AFRMM incide em toda navegação interior do País.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário]] (seção *CIDE*, conceito de tributo): AFRMM, SEBRAE e INCRA são CIDE.
+> - [[#Empresa comercial exportadora, exportação ficta, Simples Nacional e Reintegra (RA, arts. 228 a 233)]]: o Simples Nacional é isento do AFRMM na importação.
+> - [[#II: sujeitos e mercadoria não identificada]]: a alíquota única de 80% da mercadoria não identificada abrange o AFRMM.
+
+### AFRMM: não incidência, isenções e suspensão (Lei 10.893/2004, arts. 4º, 14 a 16 e 52-B; RA, art. 309)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Não incidência** (art. 4º, §§ 1º e 2º): frete de mercadoria sob <mark>pena de perdimento</mark>; navegação fluvial e lacustre **fora do Norte e do Nordeste**.
+- **Isenções** (art. 14), por grupo:
+  - **Natureza da carga** (I e II): bagagem, mala postal, amostra sem valor comercial, unidades de carga (inclusive reposicionamento); <mark>livros, jornais e periódicos e o papel</mark> para sua impressão.
+  - **Transporte** (III): embarcação em viagem **não comercial**; apoio à explotação de hidrocarbonetos na **zona econômica exclusiva**.
+  - **Finalidade** (IV): doação sem interesse comercial a filantrópicas; eventos culturais ou artísticos sem fim comercial; **exportação temporária** com reimportação; material militar (com declaração do Ministro ou do Comando); pesquisa científica e tecnológica.
+  - **Mercadorias** (V): missões diplomáticas, consulados e organismos internacionais; atos internacionais ratificados com cláusula de isenção; **regime aduaneiro especial** que retorna ao exterior no mesmo estado ou industrializado (desde 2023, inclui o **drawback integrado isenção**, § 2º); importação pela <mark>União, Estados, DF e Municípios</mark> e sua administração direta, autárquica e fundacional; **retorno** ao País (consignação não vendida, defeito, mudança na sistemática do importador, guerra ou calamidade, fator alheio ao exportador); **reposição** de idênticas defeituosas; consumo ou industrialização na **Amazônia Ocidental** (<mark style="background:rgba(255,0,0,0.25)">exceto armas, munições, fumo, bebidas alcoólicas, perfumes, veículos de carga, automóveis de passageiros e granéis líquidos</mark>); **loja franca**; transbordo ou baldeação para exportação ou entre países; **depósito franco**; outras isenções expressas em lei.
+  - Trigo e farinha de trigo (VI e VII): só até 31/12/2008 (§ 1º).
+- **Suspensão** (art. 15): mercadoria em **regime aduaneiro especial** tem o pagamento <mark>suspenso até o registro da DI para consumo</mark>; descumprido o regime, cobra-se com multa e juros **desde o registro da DI de admissão** (§ 2º). A aplicação dos regimes depende da informação da suspensão ou isenção pelo Ministério dos Transportes (RA, art. 309; ver [[#Regimes aduaneiros especiais: conceito, despacho para admissão e prazos (RA, arts. 307 a 309)]]).
+- **Atraso:** multa de mora ou de ofício e juros, como nos tributos federais (art. 16; Lei 9.430/1996, arts. 43, 44 e 61).
+- ⚠️ **Compensação:** o art. 74 da Lei 9.430/1996 (compensação por PER/DCOMP) <mark style="background:rgba(255,0,0,0.25)">não se aplica</mark> ao AFRMM nem à Taxa do Mercante (art. 52-B).
+
+> [!quote]- Texto literal: Lei 10.893/2004, art. 14
+> Art. 14. Ficam isentas do pagamento do AFRMM as cargas:
+>
+> I - definidas como bagagem, mala postal, amostra sem valor comercial e unidades de carga, inclusive quando do reposicionamento para reutilização, nos termos e condições da legislação específica;
+>
+> II - de livros, jornais e periódicos, bem como o papel destinado a sua impressão;
+>
+> III - transportadas:
+>
+> a) por embarcações, nacionais ou estrangeiras, quando não empregadas em viagem de caráter comercial; ou
+>
+> b) nas atividades de explotação e de apoio à explotação de hidrocarbonetos e outros minerais sob a água, desde que na zona econômica exclusiva brasileira;
+>
+> IV - que consistam em:
+>
+> a) bens sem interesse comercial, doados a entidades filantrópicas, desde que o donatário os destine, total e exclusivamente, a obras sociais e assistenciais gratuitamente prestadas;
+>
+> b) bens que ingressem no País especificamente para participar de eventos culturais ou artísticos, promovidos por entidades que se dediquem com exclusividade ao desenvolvimento da cultura e da arte, sem objetivo comercial;
+>
+> c) bens exportados temporariamente para outro país e condicionados à reimportação em prazo determinado;
+>
+> d) armamentos, produtos, materiais e equipamentos importados pelo Ministério da Defesa e pelas Forças Armadas, ficando condicionada a isenção, em cada caso, à declaração do titular da Pasta ou do respectivo Comando de que a importação destina-se a fins exclusivamente militares e é de interesse para a segurança nacional; ou
+>
+> e) bens destinados à pesquisa científica e tecnológica, conforme disposto em lei; (Redação dada pela Lei nº 12.599, de 2012)
+>
+> V - que consistam em mercadorias:
+>
+> a) importadas para uso próprio das missões diplomáticas e das repartições consulares de caráter permanente e de seus membros, bem como pelas representações de organismos internacionais, de caráter permanente, de que o Brasil seja membro, e de seus integrantes;
+>
+> b) importadas em decorrência de atos firmados entre pessoas jurídicas de direito público externo celebrados e aprovados pelo Presidente da República e ratificados pelo Congresso Nacional, que contenham cláusula expressa de isenção de pagamento do AFRMM; (Redação dada pela Lei nº 12.599, de 2012)
+>
+> c) submetidas a regime aduaneiro especial que retornem ao exterior no mesmo estado ou após processo de industrialização, excetuando-se do atendimento da condição de efetiva exportação as operações realizadas a partir de 5 de outubro de 1990, nos termos do § 2º do art. 1º da Lei nº 8.402, de 8 de janeiro de 1992;
+>
+> d) importadas pela União, Distrito Federal, Estados e Municípios, ou por intermédio de órgãos da administração direta, autárquica e fundacional;
+>
+> e) que retornem ao País nas seguintes condições:
+>
+> 1. enviadas em consignação e não vendidas nos prazos autorizados;
+>
+> 2. por defeito técnico que exija sua devolução, para reparo ou substituição;
+>
+> 3. por motivo de modificações na sistemática do país importador;
+>
+> 4. por motivo de guerra ou calamidade pública; ou
+>
+> 5. por quaisquer outros fatores comprovadamente alheios à vontade do exportador brasileiro;
+>
+> f) importadas em substituição a outras idênticas, em igual quantidade e valor, que tenham sido devolvidas ao exterior após a importação por terem se revelado defeituosas ou imprestáveis para os fins a que se destinavam;
+>
+> g) que sejam destinadas ao consumo ou industrialização na Amazônia Ocidental, excluídas armas, munições, fumo, bebidas alcoólicas, perfumes, veículos de carga, automóveis de passageiros e granéis líquidos;
+>
+> h) importadas por permissionários autorizados pelo Ministério da Fazenda para venda, exclusivamente em lojas francas, a passageiros de viagens internacionais;
+>
+> i) submetidas a transbordo ou baldeação em portos brasileiros, quando destinadas à exportação e provenientes de outros portos nacionais, ou, quando originárias do exterior, tenham como destino outros países;
+>
+> j) submetidas ao regime aduaneiro especial de depósito franco; ou
+>
+> l) que estejam expressamente definidas em lei como isentas do AFRMM.
+>
+> VI - de trigo classificado na posição 10.01 da Tipi; e (Incluído pela Lei nº 11.787, de 2008)
+>
+> VII - de farinha de trigo classificada no código 1101.00.10 da Tipi. (Incluído pela Lei nº 11.787, de 2008)
+>
+> § 1º No caso dos incisos VI e VII, o disposto no caput deste artigo aplica-se até 31 de dezembro de 2008. (Incluído pela Lei nº 14.366, de 2022)
+>
+> § 2º A partir de 1º de janeiro de 2023, a alínea "c" do inciso V do caput deste artigo passa a compreender também as mercadorias submetidas ao regime aduaneiro de drawback integrado isenção, de que trata o art. 31 da Lei nº 12.350, de 20 de dezembro de 2010. (Incluído pela Lei nº 14.366, de 2022)
+
+> [!quote]- Texto literal: Lei 10.893/2004, arts. 15, 16 e 52-B
+> Art. 15. O pagamento do AFRMM incidente sobre o frete relativo ao transporte de mercadoria submetida a regime aduaneiro especial fica suspenso até a data do registro da declaração de importação que inicie o despacho para consumo correspondente. (Redação dada pela Lei nº 12.599, de 2012)
+>
+> § 1º (Revogado). (Redação dada pela Lei nº 12.599, de 2012)
+>
+> § 2º Na hipótese de descumprimento do regime, o AFRMM será exigido com os acréscimos mencionados no art. 16, calculados a partir da data do registro da declaração de importação para admissão da mercadoria no respectivo regime. (Redação dada pela Lei nº 12.599, de 2012)
+>
+> Art. 16. Sobre o valor do AFRMM pago em atraso ou não pago, bem como sobre a diferença decorrente do pagamento do AFRMM a menor que o devido, incidirão multa de mora ou de ofício e juros de mora, na forma prevista no § 3º do art. 5º e nos arts. 43, 44 e 61 da Lei nº 9.430, de 27 de dezembro de 1996. (Redação dada pela Lei nº 12.599, de 2012)
+>
+> (...)
+>
+> Art. 52-B. O disposto no art. 74 da Lei nº 9.430, de 27 de dezembro de 1996, não se aplica ao AFRMM e à Taxa de Utilização do Mercante. (Incluído pela Lei nº 12.788, de 2013)
+
+> [!tip]- Lupa: isenção × suspensão × não incidência no AFRMM
+> **A ideia em uma frase:** perdimento e navegação interior fora do N/NE **não incidem**; o art. 14 **isenta** pela carga, pelo importador ou pelo destino; regime especial só **suspende**, e a conta volta no despacho para consumo.
+> **Passo a passo:** (1) a carga vai a perdimento? Não incide. (2) Está no rol do art. 14 (livro, ente público, Amazônia Ocidental com exceções, loja franca, depósito franco, retorno)? Isenta. (3) Entrou em regime especial? Suspenso até a DI para consumo; se o regime falhar, juros e multa desde a admissão.
+> **O erro clássico:** tratar a importação de **automóvel** ou **bebida** para a Amazônia Ocidental como isenta (está na lista de exclusões) ou achar que o importador pode compensar AFRMM via PER/DCOMP (art. 52-B veda).
+
+### Taxa de Utilização do Mercante (Lei 10.893/2004, art. 37)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Instituição e fato gerador:** taxa (CF, art. 145, II) pelo uso do sistema **Mercante**, devida <mark>na emissão do número do CE-Mercante</mark> (conhecimento de embarque eletrônico), à razão de <mark>R$ 50,00 por unidade</mark> (art. 37, § 1º).
+- **Valor:** o Executivo pode **reduzir** e voltar a aumentar, <mark style="background:rgba(255,0,0,0.25)">até o limite de R$ 50,00</mark> da lei (§ 2º); acima disso, só lei.
+- **Não incide** (§ 3º): cargas **destinadas ao exterior**; cargas **isentas do AFRMM** (art. 14) ou transportadas em cabotagem e navegação interior com origem ou destino em porto do **Norte ou Nordeste** (Lei 9.432/1997, art. 17); cargas sob **pena de perdimento**.
+- **Receita:** vinculada ao <mark>FUNDAF</mark> (§ 4º), como a Taxa Siscomex; a do AFRMM vai ao FMM.
+- **Pagamento:** junto com o AFRMM, antes da autorização de entrega (art. 11); sem compensação pelo art. 74 da Lei 9.430 (art. 52-B).
+
+> [!quote]- Texto literal: Lei 10.893/2004, art. 37
+> Art. 37. Fica instituída a Taxa de Utilização do MERCANTE.
+>
+> § 1º A taxa a que se refere este artigo será devida na emissão do número "conhecimento de embarque do MERCANTE - CE-MERCANTE", à razão de R$ 50,00 (cinqüenta reais) por unidade, e cobrada a partir de 1º de janeiro de 2005.
+>
+> § 2º Fica o Poder Executivo autorizado a reduzir o valor da Taxa de Utilização do MERCANTE fixado no § 1º deste artigo e a aumentá-lo, até o limite definido no referido parágrafo.
+>
+> § 3º A taxa de que trata o caput não incide sobre: (Incluído pela Lei nº 12.599, de 2012)
+>
+> I - as cargas destinadas ao exterior; e (Incluído pela Lei nº 12.599, de 2012)
+>
+> II – as cargas isentas do pagamento do AFRMM, conforme previsto no art. 14 desta Lei, ou aquelas transportadas nas navegações de cabotagem, interior fluvial e lacustre, cuja origem ou cujo destino final seja porto localizado na Região Norte ou Nordeste, nos termos do art. 17 da Lei nº 9.432, de 8 de janeiro de 1997; e (Redação dada pela Lei nº 14.301, de 2022)
+>
+> III - as cargas submetidas à pena de perdimento, nos termos do inciso II do parágrafo único do art. 4º. (Incluído pela Lei nº 12.788, de 2013)
+>
+> § 4º O produto da arrecadação da taxa de que trata o caput fica vinculado ao Fundo Especial de Desenvolvimento e Aperfeiçoamento das Atividades de Fiscalização - FUNDAF, instituído pelo art. 6º do Decreto-Lei nº 1.437, de 17 de dezembro de 1975. (Incluído pela Lei nº 12.599, de 2012)
+
+> [!tip]- Lupa: AFRMM × Taxa do Mercante × Taxa Siscomex
+> **A ideia em uma frase:** o AFRMM é CIDE sobre o frete; as duas taxas pagam o uso de um sistema e financiam o FUNDAF.
+>
+> | | AFRMM | Taxa do Mercante | Taxa Siscomex |
+> |---|---|---|---|
+> | Espécie | CIDE | taxa | taxa |
+> | Fato gerador | início do descarregamento (longo curso: registro da DI) | emissão do CE-Mercante | registro da DI/DUIMP |
+> | Valor | 8% / 40% sobre o frete | R$ 50 por CE (teto) | R$ 115,67 + adições |
+> | Contribuinte | consignatário | (pago com o AFRMM) | importador |
+> | Receita | FMM | FUNDAF | FUNDAF |
+> | Exportação | fora do campo (incide na carga descarregada em porto brasileiro, art. 5º) | não incide | não incide |
+>
+> **O erro clássico:** trocar o destino das receitas (AFRMM no FUNDAF) ou ligar a Taxa do Mercante ao registro da DI (essa é a Siscomex). ⚠️ A linha "Contribuinte" da Taxa do Mercante é leitura do art. 11 (paga pelo contribuinte do AFRMM, com ele); o art. 37 não nomeia sujeito passivo.
+
+### CBS e IBS na importação de bens materiais (LC 214/2025, arts. 63 e 65 a 78)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Incidência:** IBS e CBS incidem na importação de bens ou serviços por PF, PJ ou entidade sem personalidade, <mark>ainda que não inscrita no regime regular</mark> e <mark>qualquer que seja a finalidade</mark> (art. 63). Em **2026**, CBS a <mark>0,9%</mark> e IBS a 0,1% (arts. 343 e 346). Bens imateriais e serviços (art. 64) estão em [[P2 - Reforma Tributária#Importações: incidência e bens imateriais e serviços (arts. 63 e 64)]].
+- **Fato gerador:** <mark>entrada de bens de procedência estrangeira</mark> no território nacional; presume-se entrado o bem extraviado apurado pela aduana, <mark style="background:rgba(255,0,0,0.25)">exceto malas e remessas postais</mark> (art. 65). O rol de **não ocorrência** (art. 66) repete o do II (retorno, erro de expedição, reposição, perdimento, devolução antes da DI, pescado, exportação temporária, trânsito destruído, destruição sob controle): ver [[#II: não ocorrência e não incidência]].
+- **Momento** (art. 67): na <mark>liberação</mark> dos bens em despacho para consumo (inclusive saindo de regime suspensivo e em remessa ou bagagem na tributação comum) e na admissão temporária para utilização econômica; no **lançamento**, para bagagem, extravio de manifesto e importação sem DI. ⚠️ Não é o registro da DI (momento do II).
+- **Local** (art. 68): entrega ao destinatário final; domicílio do adquirente de mercadoria **entrepostada**; local do **extravio**.
+- **Base de cálculo** (art. 69): <mark>valor aduaneiro + II + IS + Taxa Siscomex + AFRMM + CIDE-Combustíveis + antidumping, compensatórios e salvaguardas</mark> + outros tributos até a liberação; <mark style="background:rgba(255,0,0,0.25)">fora IPI, ICMS e ISS</mark> (§ 2º). Câmbio: o do II, sem ajuste (art. 70).
+- **Alíquota** (art. 71): a mesma da aquisição do bem no País; bem não identificado (extravio ou consumo, descrição genérica) → **alíquotas-padrão** do destino.
+- **Sujeição passiva:** **contribuintes** o importador e o adquirente de mercadoria entrepostada; na conta e ordem, o importador é o **adquirente no exterior** (art. 72). **Responsáveis por substituição:** transportador (extravio até o fim da descarga) e depositário (depois), excluídos por **caso fortuito ou força maior** (LC 227/2026), e beneficiários de regime especial (art. 73). **Solidários:** quem registra a DI por outrem, encomendante predeterminado, representante do transportador estrangeiro, expedidor e operador multimodal, afretador (art. 74).
+- **Pagamento** (art. 76): <mark>até a entrega</mark> dos bens, mesmo antes da liberação; pode ser **antecipado** para o registro da DI; o pagamento é <mark>condição para a entrega</mark>; regulamento pode adiar para **OEA** e **RTS**; extinção <mark style="background:rgba(255,0,0,0.25)">só por recolhimento</mark>.
+- **Crédito** (art. 78): o importador do regime regular credita o valor **efetivamente pago**.
+
+> [!quote]- Texto literal: LC 214/2025, arts. 63, 65 e 67 (Planalto)
+> Art. 63. O IBS e a CBS incidem sobre a importação de bens ou de serviços do exterior realizada por pessoa física ou jurídica ou entidade sem personalidade jurídica, ainda que não inscrita ou obrigada a se inscrever no regime regular do IBS e da CBS, qualquer que seja a sua finalidade.
+>
+> Parágrafo único. Salvo disposição específica prevista neste Capítulo, aplicam-se à importação de que trata o caput deste artigo as regras relativas às operações onerosas de que trata o Capítulo II deste Título.
+>
+> Art. 65. Para fins do disposto no art. 63 desta Lei Complementar, o fato gerador da importação de bens materiais é a entrada de bens de procedência estrangeira no território nacional.
+>
+> Parágrafo único. Para efeitos do disposto no caput deste artigo, presumem-se entrados no território nacional os bens que constem como tendo sido importados e cujo extravio venha a ser apurado pela autoridade aduaneira, exceto quanto às malas e às remessas postais internacionais.
+>
+> Art. 67. Para efeitos de cálculo do IBS e da CBS, considera-se ocorrido o fato gerador do IBS e da CBS na importação de bens materiais:
+>
+> I - na liberação dos bens submetidos a despacho para consumo;
+>
+> II - na liberação dos bens submetidos ao regime aduaneiro especial de admissão temporária para utilização econômica;
+>
+> III - no lançamento do correspondente crédito tributário, quando se tratar de:
+>
+> a) bens compreendidos no conceito de bagagem, acompanhada ou desacompanhada;
+>
+> b) bens constantes de manifesto ou de outras declarações de efeito equivalente, cujo extravio tenha sido verificado pela autoridade aduaneira; ou
+>
+> c) bens importados que não tenham sido objeto de declaração de importação.
+>
+> § 1º Para efeitos do inciso I do caput deste artigo, entende-se por despacho para consumo na importação o despacho aduaneiro a que são submetidos os bens importados a título definitivo.
+>
+> § 2º O disposto no inciso I do caput deste artigo aplica-se, inclusive, no caso de despacho para consumo de bens sob regime suspensivo de tributação e de bens contidos em remessa internacional ou conduzidos por viajante, sujeitos ao regime de tributação comum.
+
+> [!quote]- Texto literal: LC 214/2025, arts. 69 e 72 (Planalto)
+> Art. 69. A base de cálculo do IBS e da CBS na importação de bens materiais é o valor aduaneiro acrescido de:
+>
+> I - Imposto sobre a Importação;
+>
+> II - Imposto Seletivo (IS);
+>
+> III - taxa de utilização do Sistema Integrado do Comércio Exterior (Siscomex);
+>
+> IV - Adicional ao Frete para a Renovação da Marinha Mercante (AFRMM);
+>
+> V - Contribuição de Intervenção no Domínio Econômico incidente sobre a importação e a comercialização de petróleo e seus derivados, gás natural e seus derivados, e álcool etílico combustível (Cide-Combustíveis);
+>
+> VI - direitos antidumping;
+>
+> VII - direitos compensatórios;
+>
+> VIII - medidas de salvaguarda; e
+>
+> IX - quaisquer outros impostos, taxas, contribuições ou direitos incidentes sobre os bens importados até a sua liberação.
+>
+> § 1º A base de cálculo do IBS e da CBS na hipótese de que trata o § 2º do art. 71 desta Lei Complementar será o valor que servir ou que serviria de base para o cálculo do Imposto de Importação acrescido dos valores de que tratam o caput, ressalvado o disposto no § 2º deste artigo.
+>
+> § 2º Não compõem a base de cálculo do IBS e da CBS:
+>
+> I - O Imposto sobre Produtos Industrializados (IPI), previsto no inciso IV do caput do art. 153 da Constituição Federal;
+>
+> II - o Imposto sobre operações relativas à Circulação de Mercadorias e sobre prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação (ICMS), previsto no inciso II do caput do art. 155 da Constituição Federal; e
+>
+> III - o Imposto sobre Serviços de Qualquer Natureza (ISS), previsto no inciso III do caput do art. 156 da Constituição Federal.
+>
+> Art. 72. É contribuinte do IBS e da CBS na importação de bens materiais:
+>
+> I - o importador, assim considerado qualquer pessoa ou entidade sem personalidade jurídica que promova a entrada de bens materiais de procedência estrangeira no território nacional; e
+>
+> II - o adquirente de mercadoria entrepostada.
+>
+> Parágrafo único. Na importação por conta e ordem de terceiro, quem promove a entrada de bens materiais de procedência estrangeira no território nacional é o adquirente dos bens no exterior.
+
+> [!quote]- Texto literal: LC 214/2025, arts. 76 e 346 (Planalto)
+> Art. 76. O IBS e a CBS devidos na importação de bens materiais deverão ser pagos até a entrega dos bens submetidos a despacho para consumo, ainda que esta ocorra antes da liberação dos bens pela autoridade aduaneira.
+>
+> § 1º O sujeito passivo poderá optar por antecipar o pagamento do IBS e da CBS para o momento do registro da declaração de importação.
+>
+> § 2º Eventual diferença de tributos gerada pela antecipação do pagamento será cobrada do sujeito passivo na data de ocorrência do fato gerador para efeitos de cálculo do IBS e da CBS, sem a incidência de acréscimos moratórios.
+>
+> § 3º O regulamento poderá estabelecer hipóteses em que o pagamento do IBS e da CBS possa ocorrer em momento posterior ao definido no caput deste artigo, para os sujeitos passivos certificados no Programa Brasileiro de Operador Econômico Autorizado (Programa OEA) estabelecido na forma da legislação específica e para bens de remessas internacionais em que se tenha aplicado o Regime de Tributação Simplificada (RTS). (Redação dada pela Lei Complementar nº 227, de 2026)
+>
+> § 4º O pagamento do IBS e da CBS é condição para a entrega dos bens, observado o disposto no § 3º deste artigo.
+>
+> § 5º O IBS e a CBS devidos na importação serão extintos exclusivamente mediante recolhimento pelo sujeito passivo.
+>
+> (...)
+>
+> Art. 346. Em relação aos fatos geradores ocorridos de 1º de janeiro a 31 de dezembro de 2026, a CBS será cobrada mediante aplicação da alíquota de 0,9% (nove décimos por cento).
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Importação de bens materiais (arts. 65 a 78)]]: o mesmo capítulo, com as provas FCC que o cobraram.
+> - [[#II: fato gerador e seu momento]]: o II é calculado no **registro da DI**; a CBS, na **liberação**.
+
+### Imposto Seletivo na importação (LC 214/2025, arts. 409, 412, 424, 434 e 435)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Incidência:** o IS (CF, art. 153, VIII) incide sobre produção, extração, comercialização ou <mark>importação</mark> de bens e serviços prejudiciais à saúde ou ao meio ambiente do Anexo XVII: veículos, embarcações e aeronaves, fumígenos, bebidas alcoólicas, bebidas açucaradas, bens minerais, prognósticos e *fantasy sport* (art. 409). Incide **uma única vez**, sem crédito (art. 410). Administração e fiscalização da **RFB**, contencioso pelo Decreto 70.235 (art. 411). Começa em **2027**.
+- **Na importação de bens materiais** (art. 434), o IS **copia a CBS** em: fato gerador (art. 65), não ocorrência (art. 66 e art. 413, III), momento (art. 67) e sujeição passiva (arts. 72 a 74). Contribuinte: o <mark>importador na entrada do bem</mark> (art. 424, II).
+- **O que muda em relação à CBS:**
+  - **Alíquotas** fixadas em **lei ordinária** (§ 1º).
+  - **Base *ad valorem*:** <mark>valor aduaneiro + II</mark>, só (§ 2º); para **fumígenos**, a maior entre essa e o valor de referência (§ 2º-A, LC 227/2026).
+  - **Pagamento:** <mark>no registro da declaração de importação</mark> (§ 3º), e não até a entrega.
+- **Suspensão** nos regimes aduaneiros especiais e de áreas especiais (§ 4º); em **loja franca**, alcança também o bem comprado no mercado interno (§ 5º); na **admissão temporária para utilização econômica**, suspensão **parcial**, paga <mark>proporcionalmente ao tempo de permanência</mark> (§ 6º).
+- **Isenções** (art. 435): **bagagem** em regime de tributação especial e **remessa internacional** em regime de tributação simplificada.
+- **Exportação:** o IS não incide no fornecimento a **comercial exportadora** com fim específico de exportação (art. 426), que responde pelo imposto se a exportação falhar (art. 427).
+
+> [!quote]- Texto literal: LC 214/2025, arts. 434 e 435 (Planalto)
+> Art. 434. Aplica-se ao Imposto Seletivo, na importação de bens materiais, o disposto:
+>
+> I - no art. 65 desta Lei Complementar, em relação ao fato gerador;
+>
+> II - no art. 66 e no inciso III do art. 413 desta Lei Complementar, em relação à não incidência;
+>
+> III - no art. 67 desta Lei Complementar, em relação ao momento da ocorrência do fato gerador; e
+>
+> IV - nos arts. 72, 73 e 74 desta Lei Complementar, em relação à sujeição passiva.
+>
+> § 1º As alíquotas do Imposto Seletivo incidentes na importação serão fixadas em lei ordinária.
+>
+> § 2º Caso a alíquota do Imposto Seletivo seja ad valorem, a sua base de cálculo, na importação, será o valor aduaneiro acrescido do montante do Imposto sobre a Importação.
+>
+> § 2º-A. No caso de importação de produtos fumígenos sujeitos à alíquota ad valorem do Imposto Seletivo, a base de cálculo será a maior entre a prevista na alínea "c" do inciso III do art. 414 e a prevista no § 2º deste artigo. (Incluído pela Lei Complementar nº 227, de 2026)
+>
+> § 3º O Imposto Seletivo, na importação, deverá ser pago no registro da declaração de importação.
+>
+> § 4º Fica suspenso o pagamento do Imposto Seletivo incidente na importação de bens materiais quando admitidos nos regimes a que se referem os Capítulos I e II do Título II do Livro I, observada a disciplina estabelecida na legislação aduaneira.
+>
+> § 5º No caso de lojas francas, a suspensão de que trata o § 4º deste artigo alcança os bens importados e os bens adquiridos no mercado interno.
+>
+> § 6º No caso de bens admitidos temporariamente no País para utilização econômica, a suspensão do pagamento do Imposto Seletivo será parcial, devendo ser pago proporcionalmente ao tempo de permanência dos bens no País, nos termos do art. 89 desta Lei Complementar.
+>
+> Art. 435. São isentas do pagamento do Imposto Seletivo na importação de bens materiais:
+>
+> I - as bagagens de viajantes e de tripulantes, acompanhadas ou desacompanhadas, quando submetidas ao regime de tributação especial; e
+>
+> II - as remessas internacionais, quando submetidas ao regime de tributação simplificada.
+
+> [!tip]- Lupa: base e momento do pagamento na importação (CBS × IS × AFRMM × Siscomex)
+> **A ideia em uma frase:** a base da CBS **engorda** com quase tudo (inclusive IS e AFRMM); a do IS leva só o II; e cada tributo tem seu momento de pagar.
+>
+> | Tributo | Base na importação | Quando se paga |
+> |---|---|---|
+> | II | valor aduaneiro | registro da DI |
+> | IS (*ad valorem*) | valor aduaneiro + II | registro da DI |
+> | CBS e IBS | valor aduaneiro + II + IS + Siscomex + AFRMM + CIDE + direitos de defesa comercial (sem IPI, ICMS, ISS) | até a entrega (pode antecipar à DI) |
+> | AFRMM | frete porto a porto | antes da autorização de entrega |
+> | Taxa Siscomex | por DI e adição | registro da DI |
+>
+> **Exemplo ilustrativo (sem lastro, alíquotas inventadas):** valor aduaneiro R$ 100.000, II 10% (R$ 10.000), IS 20% sobre R$ 110.000 (R$ 22.000), Taxa Siscomex R$ 154,23 (1 DI e 1 adição), AFRMM R$ 4.200. Base da CBS = 100.000 + 10.000 + 22.000 + 154,23 + 4.200 = **R$ 136.354,23**.
+> **Na prova:** a RFB 2023 não cobrou CBS nem IS (vieram depois). Padrão a vigiar: a FGV troca o momento (liberação × registro × entrega) e põe IPI ou ICMS na base da CBS.
+> **O erro clássico:** incluir IPI na base da CBS-Importação, somar a CBS na base do IS ou dizer que o IS se paga na entrega, como a CBS.
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Imposto Seletivo: incidência única, fato gerador e base de cálculo]]: o IS no mercado interno.
+> - [[#Admissão temporária para utilização econômica (RA, arts. 373 a 378)]]: a mesma lógica proporcional do II e do IPI.
+
+### Incentivos fiscais à exportação: imunidades e créditos
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **ICMS** (CF, art. 155, § 2º, X, "a"): duplo benefício: **imunidade** na exportação de mercadorias e serviços e <mark>manutenção e aproveitamento do imposto das operações anteriores</mark>. O saldo credor acumulado pode ser imputado a outro estabelecimento do mesmo titular no Estado e, sobrando, transferido a outros contribuintes do mesmo Estado, com documento do Fisco (LC 87/96, art. 25, § 1º); ⚠️ <mark style="background:rgba(255,0,0,0.25)">não há devolução em dinheiro</mark> (p. 198-200).
+- **IPI** (CF, art. 153, § 3º, III): imunidade; a manutenção do crédito dos insumos vem da **lei** (Lei 8.402/1992, art. 1º, II), e não da CF, ao contrário do ICMS (p. 200-201).
+- **Contribuições sociais e CIDE** (CF, art. 149, § 2º, I): não incidem sobre as <mark>receitas decorrentes de exportação</mark>; PIS e COFINS não cumulativos mantêm o crédito (p. 201).
+  - Imunidade **objetiva** (sobre a receita, não sobre a empresa): a **CSLL incide** sobre o lucro das exportadoras (RE 564.413/SC) (p. 201).
+  - **Cessão de crédito de ICMS** de exportação a terceiros não é receita tributável por PIS e COFINS: pela via legislativa (Lei 11.945/2009) e pela judicial (RE 606.107/RS) (p. 201-202).
+  - **Variação cambial ativa** entre o fechamento e a liquidação do câmbio é receita de exportação: <mark>imune a PIS e COFINS</mark> (RE 627.815/PR). Ex.: US$ 100 mil fechados a R$ 4,30 e liquidados a R$ 4,80 → R$ 50 mil de variação imune (p. 202-204).
+- **Crédito presumido de IPI** (Lei 9.363/1996): ressarce o **PIS e a COFINS** pagos na compra interna de insumos pela produtora exportadora, também na venda a comercial exportadora com fim específico. Base = aquisições × (receita de exportação ÷ receita operacional bruta); alíquota <mark>5,37%</mark>. Serve sobretudo a quem está no regime cumulativo, sem crédito próprio (p. 204-205). Segundo o PDF, perde sentido com a Reforma (fim do PIS e da COFINS e IPI zero) (p. 205).
+- **IBS e CBS:** tributos "gêmeos" (mesmo fato gerador, base, não cumulatividade e imunidades). O IBS <mark>não incide sobre exportações, com manutenção dos créditos</mark> (art. 156-A, § 1º, III); a CBS segue a mesma regra por remissão (art. 195, § 16). ⚠️ No IBS/CBS a regra geral é **anular** o crédito em operação imune ou isenta; a exportação é a exceção, o mesmo duplo benefício do ICMS (p. 211-212).
+
+> [!quote]- Texto literal: CF, imunidades na exportação (Planalto)
+> **Art. 149** (...)
+>
+> § 2º As contribuições sociais e de intervenção no domínio econômico de que trata o caput deste artigo:
+>
+> I - não incidirão sobre as receitas decorrentes de exportação;
+>
+> **Art. 153** (...)
+>
+> § 3º O imposto previsto no inciso IV:
+>
+> (...)
+>
+> III - não incidirá sobre produtos industrializados destinados ao exterior.
+>
+> **Art. 155** (...) § 2º (...)
+>
+> X - não incidirá:
+>
+> a) sobre operações que destinem mercadorias para o exterior, nem sobre serviços prestados a destinatários no exterior, assegurada a manutenção e o aproveitamento do montante do imposto cobrado nas operações e prestações anteriores;
+>
+> **Art. 156-A** (...) § 1º (...)
+>
+> III - não incidirá sobre as exportações, assegurados ao exportador a manutenção e o aproveitamento dos créditos relativos às operações nas quais seja adquirente de bem material ou imaterial, inclusive direitos, ou serviço, observado o disposto no § 5º, III;
+>
+> **Art. 195** (...)
+>
+> § 16. Aplica-se à contribuição prevista no inciso V do caput o disposto no art. 156-A, § 1º, I a VI, VIII, X a XIII, § 3º, § 5º, II a VI e IX, e §§ 6º a 11 e 13.
+
+> [!tip]- Lupa: o crédito presumido de IPI
+> **A ideia em uma frase:** é calculado e usado no IPI, mas devolve o PIS e a COFINS embutidos nos insumos de quem exporta sem ter crédito dessas contribuições.
+> **Exemplo do PDF (p. 205):** receita de exportação R$ 200 mil ÷ receita operacional bruta R$ 400 mil = **50%**; aquisições de insumos R$ 300 mil × 50% = base de **R$ 150 mil**; × 5,37% = crédito de **R$ 8.055**.
+> **E o ICMS (p. 199-200):** A vende a B por R$ 1.000 (ICMS 10% = R$ 100); B vende a C por R$ 1.500 (débito R$ 150, crédito R$ 100, paga R$ 50); C exporta com imunidade e **mantém o crédito de R$ 150**, que vira saldo credor a imputar ou transferir dentro do Estado.
+> **O erro clássico:** dizer que a manutenção de crédito do IPI tem sede constitucional (é da Lei 8.402), que a imunidade alcança a CSLL ou que o crédito acumulado de ICMS é restituído em dinheiro.
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Exportações (arts. 79 a 83)]]: a imunidade de IBS e CBS na exportação pela LC 214.
+> - [[P2 - Legislação Tributária Estadual (RS)#Crédito acumulado: formação, utilização e transferência]]: a mecânica do saldo credor do ICMS da exportação.
+
+### Empresa comercial exportadora, exportação ficta, Simples Nacional e Reintegra (RA, arts. 228 a 233)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Drawback:** desoneração de insumos importados usados em produto exportado ou a exportar (ex.: montadora que importa pneus e motor com suspensão para fazer carro exportado) (p. 205-206). Detalhe em [[#Regimes aduaneiros especiais]].
+- **Empresa comercial exportadora** (trading): registro especial na **SECEX e na RFB**, <mark>sociedade por ações com ações votantes nominativas</mark> e capital mínimo do CMN (art. 229) (p. 206). A compra no mercado interno para **fim específico de exportação** (remessa direta do produtor para embarque, por conta e ordem da trading, ou para entreposto aduaneiro extraordinário na exportação) é <mark>equiparada à exportação</mark>: o produtor-vendedor recebe os benefícios fiscais da exportação (arts. 228 e 230), e a venda pode cumprir o compromisso do drawback (p. 206-207).
+- **Exportação ficta** (art. 233): produto considerado exportado <mark>sem sair do território aduaneiro</mark>, com efeitos **fiscais e cambiais**, pago em moeda nacional ou estrangeira conversível. Hipóteses: incorporado a bem do comprador estrangeiro no País (inclusive em admissão temporária); entregue a órgão público por licitação internacional; em consignação a loja franca; a subsidiária ou coligada para brindes; em substituição de produto exportado defeituoso; a missão diplomática ou organismo internacional; incorporado a plataforma de petróleo e gás contratada por empresa do exterior; usado na pesquisa ou lavra de petróleo e gás vendido a empresa do exterior (p. 207-208). ⚠️ No **DAC** (Depósito Alfandegado Certificado) os efeitos são "fiscais, <mark style="background:rgba(255,0,0,0.25)">creditícios</mark> e cambiais" (p. 208).
+- **Simples Nacional** (LC 123/2006; ME até R$ 360 mil, EPP até R$ 4,8 milhões): na **importação** os tributos são cobrados normalmente, com <mark>isenção só de AFRMM e CIDE-Combustíveis</mark> (art. 13, § 3º); na **exportação**, as receitas são segregadas para reduzir o Simples, e o **IE incide normalmente** (p. 208-209).
+- **Reintegra** (Lei 13.043/2014; Decreto 8.415/2015): devolve o **resíduo tributário federal** da cadeia ao produtor exportador de manufaturados, por percentual de **0,1% a 3%** da receita de exportação. Hoje **0,1%** para as empresas em geral e <mark>3% para MEI, ME e EPP</mark>, pelo **porte**, optantes ou não do Simples. Do valor, 17,84% é crédito de PIS e 82,16% de COFINS; uso por **compensação** com tributos da RFB ou **ressarcimento em espécie**. Requisitos cumulativos: bem industrializado no País, listado no anexo do decreto e com insumo importado até o limite do anexo. ⚠️ <mark style="background:rgba(255,0,0,0.25)">Não se aplica à comercial exportadora</mark>: o benefício é de quem vende a ela (p. 209-211). Segundo o PDF, a LC 214 extingue o Reintegra em **1º/1/2027** (p. 211).
+
+> [!quote]- Texto literal: RA, arts. 228 a 230 e 233
+> Art. 228. As operações decorrentes de compra de mercadorias no mercado interno, quando realizadas por empresa comercial exportadora, para o fim específico de exportação, terão o tratamento previsto nesta Seção (Decreto-Lei nº 1.248, de 29 de novembro de 1972, art. 1º, caput; e Lei nº 8.402, de 1992, art. 1º, § 1º).
+>
+> Parágrafo único. Consideram-se destinadas ao fim específico de exportação as mercadorias que forem diretamente remetidas do estabelecimento do produtor-vendedor para (Decreto-Lei nº 1.248, de 1972, art. 1º, parágrafo único):
+>
+> I - embarque de exportação, por conta e ordem da empresa comercial exportadora; ou
+>
+> II - depósito sob o regime extraordinário de entreposto aduaneiro na exportação.
+>
+> Art. 229. O tratamento previsto nesta Seção aplica-se às empresas comerciais exportadoras que satisfizerem os seguintes requisitos (Decreto-Lei nº 1.248, de 1972, art. 2º, caput):
+>
+> I - estar registrada no registro especial na Secretaria de Comércio Exterior e na Secretaria da Receita Federal do Brasil, de acordo com as normas aprovadas pelos Ministros de Estado do Desenvolvimento, Indústria e Comércio Exterior e da Fazenda, respectivamente;
+>
+> II - estar constituída sob a forma de sociedade por ações, devendo ser nominativas as ações com direito a voto; e
+>
+> III - possuir capital mínimo fixado pelo Conselho Monetário Nacional.
+>
+> Art. 230. São assegurados ao produtor-vendedor, nas operações de que trata o art. 228, os benefícios fiscais concedidos por lei para incentivo à exportação (Decreto-Lei nº 1.248, de 1972, art. 3º, com a redação dada pelo Decreto-Lei nº 1.894, de 16 de dezembro de 1981, art. 2º).
+>
+> Art. 233. A exportação de produtos nacionais sem que tenha ocorrido sua saída do território aduaneiro somente será admitida, produzindo todos os efeitos fiscais e cambiais, quando o pagamento for efetivado em moeda nacional ou estrangeira de livre conversibilidade e o produto exportado seja (Lei nº 9.826, de 23 de agosto de 1999, art. 6º, caput, com a redação dada pela Lei nº 12.024, de 27 de agosto de 2009, art. 8º; e Lei nº 10.833, de 2003, art. 61, parágrafo único, com a redação dada pela Lei nº 12.024, de 2009, art. 7º): (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> I - totalmente incorporado a bem que se encontre no País, de propriedade do comprador estrangeiro, inclusive em regime de admissão temporária sob a responsabilidade de terceiro;
+>
+> II - entregue a órgão da administração direta, autárquica ou fundacional da União, dos Estados, do Distrito Federal ou dos Municípios, em cumprimento de contrato decorrente de licitação internacional;
+>
+> III - entregue, em consignação, a empresa nacional autorizada a operar o regime de loja franca;
+>
+> IV - entregue, no País, a subsidiária ou coligada, para distribuição sob a forma de brinde a fornecedores e clientes;
+>
+> V - entregue a terceiro, no País, em substituição de produto anteriormente exportado e que tenha se mostrado, após o despacho aduaneiro de importação, defeituoso ou imprestável para o fim a que se destinava;
+>
+> VI - entregue, no País, a missão diplomática, repartição consular de caráter permanente ou organismo internacional de que o Brasil seja membro, ou a seu integrante, estrangeiro;
+>
+> VII - entregue, no País, para ser incorporado a plataforma destinada à pesquisa e lavra de jazidas de petróleo e gás natural em construção ou conversão contratada por empresa sediada no exterior, ou a seus módulos; ou
+>
+> VIII - utilizado exclusivamente nas atividades de pesquisa ou lavra de jazidas de petróleo e gás natural, quando vendida a empresa sediada no exterior e conforme definido em legislação específica, ainda que se faça por terceiro sediado no País.
+>
+> § 1º Nas operações de exportação sem saída do produto do território nacional, com pagamento a prazo, os efeitos fiscais e cambiais, quando reconhecidos pela legislação vigente, serão produzidos no momento da contratação, sob condição resolutória, aperfeiçoando-se pelo recebimento integral em moeda nacional ou estrangeira de livre conversibilidade (Lei nº 10.833, de 2003, art. 61, caput, com a redação dada pela Lei nº 12.024, de 2009, art. 7º). (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> § 2º As operações previstas no caput estarão sujeitas ao cumprimento de obrigações e formalidades de natureza administrativa e fiscal, conforme estabelecido em ato normativo da Secretaria da Receita Federal do Brasil (Lei nº 9.826, de 1999, art. 6º, parágrafo único; e Lei nº 10.833, de 2003, art. 92).
+
+> [!tip]- Lupa: Reintegra em números
+> **A ideia em uma frase:** é uma devolução em percentual fixo sobre a receita de exportação, maior para os pequenos, para compensar os tributos federais que ficam presos na cadeia.
+> **Exemplo do PDF (p. 210):** EPP com R$ 1.000.000 de receita de exportação apura **R$ 30.000** (3%); empresa grande, **R$ 1.000** (0,1%). Desse valor, 17,84% é PIS e 82,16% é COFINS.
+> **O erro clássico:** atrelar os 3% à opção pelo Simples (o critério é o **porte**), dar o Reintegra à trading (é de quem vende a ela) ou negar o ressarcimento em dinheiro (ele existe, ao lado da compensação).
 
 ## Controle aduaneiro de mercadorias, decadência e prescrição
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
+- Ficha RFB/FGV (`fichado`): [[03 - Controle Aduaneiro de Mercadorias, Revisão Aduaneira, Decadência e Prescrição]]
+
+> [!info] Fonte e data do texto
+> **Lastro:** Prof. Ricardo Vale, *Legislação Aduaneira para Receita Federal (Auditor Fiscal)*, aula 3 (Estratégia, PDF de 122 págs: `inbox/RFB/Legislacao-Aduaneira/3. Controle Aduaneiro de Mercadorias.pdf`); as páginas desta seção são as desse PDF. Lote A: controle aduaneiro e despacho de importação (p. 3-29). Lote B: lançamento, acréscimos, decadência e prescrição, conta e ordem × encomenda (p. 29-38) e despacho de exportação (p. 73-83). Lote C: casos especiais (p. 95-101), revisão aduaneira (p. 102-104) e atividades relacionadas aos serviços aduaneiros (p. 104-122).
+> **Texto literal:** Regulamento Aduaneiro (**Decreto 6.759/2009**), **Lei 9.430/1996** (multa de ofício) e **Lei 9.611/1998** (transporte multimodal), páginas compiladas do Planalto baixadas em **05/12/2026** (cópias em `.vault-meta/leis/`), só a redação vigente (ordinais "1o" normalizados para "1º").
+> ⚠️ **RA desatualizado:** o art. 725 ainda traz 150% para a multa qualificada (a Lei 14.689/2023 baixou para 100%) e os arts. 584 e 585 tratam do Registro de Exportação, substituído pela **DU-E** (IN RFB 1.702/2017). Órgãos com nome antigo no RA: DNPM (hoje ANM, art. 635), Ministério dos Transportes no registro do OTM (hoje ANTT, art. 811) e Ministério de Minas e Energia no gás natural (o PDF fala em ANP, art. 618-A).
+> ⚠️ **DI × DUIMP:** o RA ainda fala em **declaração de importação (DI)**, registrada no SISCOMEX. O Novo Processo de Importação troca a DI pela **DUIMP**, registrada no Portal Único; os dois fluxos convivem enquanto a DI é desligada. As regras gerais do RA valem para os dois; o fluxo da DI está na IN SRF 680/2006 e o da DUIMP na Portaria COANA 165/2024 (segundo o PDF, p. 5).
+> **Só pelo PDF, sem conferência na fonte oficial:** regras de IN e portaria (licenciamento pela Portaria SECEX 249/2023, canais da DUIMP, prazo de 16 dias para apurar fraude, entrega antes da conclusão da conferência, desembaraço que só depende de laudo, hipóteses da DSI da IN SRF 611/2006, NTS, OEA da IN RFB 2.318/2026) e a tese do Tema 1.042 do STF; no lote B, Tema 863, IN RFB 1.861/2018 (conta e ordem e encomenda) e IN RFB 1.702/2017 (DU-E, canais, RUC/CCT, despacho fracionado, cancelamento automático); no lote C, o perdimento de produto com marca falsificada na prática, a ANTT no registro do OTM (Decreto 3.411/2000) e a responsabilidade fiscal do OTM durante o trânsito.
+
+> [!example]- Cobrado em prova
+> - **RFB 2023 (FGV):** nenhuma questão de despacho de importação na prova de AFRFB (Q51 a Q60 de Aduaneira).
+> - **RFB 2023, Q44 (AFRFB, FGV, Comércio Internacional):** transporte multimodal; o OTM responde por unitização/desunitização **e** consolidação/desconsolidação (Lei 9.611, art. 3º) → [[#Operador de transporte multimodal, unitização e perícia (RA, arts. 811 a 814; Lei 9.611/1998)]] (p. 113)
+> - **RFB 2023, Analista Tributário (FGV):** gabarito (A), "toda mercadoria procedente do exterior, importada a título definitivo ou não, sujeita ou não ao II" passa por despacho (art. 543). Erradas: despacho só em zona primária; declarações sem efeito fiscal no abandono (art. 549 diz o contrário); conhecimento de carga sem documento equivalente (art. 553, I) → [[#Despacho de importação: conceito, universalidade, início e prazos (RA, arts. 542 a 549, 642 e 643)]] (p. 42-43)
+> - **AFRFB 2014 (ESAF), adaptadas pelo PDF:** canal cinza = exame documental + verificação + apuração de indícios de fraude → [[#Conferência aduaneira: finalidade, canais, locais e verificação (RA, arts. 564 a 569)]]; o cancelamento da declaração **não** exime o importador das infrações → [[#Desembaraço, entrega da mercadoria e cancelamento da declaração (RA, arts. 571 a 577)]] (p. 40-41)
+> - **AFRFB 2010 (curso de formação):** conta e ordem, importador como mero mandatário → [[#Importação por conta e ordem × por encomenda]] (p. 50)
+> - **AFRFB 2000 (ESAF):** ato final = desembaraço (importação) e averbação (exportação); **Ajudante de despachante 2018 (ESAF):** DU-E, despacho domiciliar e RUC → [[#Exportação: canais, conferência, desembaraço, averbação e cancelamento (RA, arts. 589 a 596)]] (p. 84, 88)
+> - **AFRFB 2000 (ESAF):** responsabilidade do OTM perante o contratante e o fisco → [[#Operador de transporte multimodal, unitização e perícia (RA, arts. 811 a 814; Lei 9.611/1998)]] (p. 114)
+> - **TTN 1998:** atividades do art. 808 (acompanhar a verificação e receber a mercadoria desembaraçada) → [[#Atividades relacionadas ao despacho, representação e despachante aduaneiro (RA, arts. 808 a 810)]] (p. 113)
+> - **Inéditas do PDF:** cigarro de exportação, marca falsificada, couros em bruto, Kimberley, revisão contada do registro (p. 100-103); irregularidade cadastral do importador impede o registro da DUIMP (p. 40); desembaraço = registro da conclusão da conferência (p. 40)
+>
+> Prova resolvida: [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)]]
+
+### Despacho de importação: conceito, universalidade, início e prazos (RA, arts. 542 a 549, 642 e 643)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Controle aduaneiro:** competência da RFB sobre tudo o que entra e sai do território aduaneiro. Tem finalidade <mark>extrafiscal</mark> (segurança, saúde, combate a contrabando, descaminho, fraude e **concorrência desleal**); a arrecadação é finalidade <mark style="background:rgba(255,0,0,0.25)">subsidiária</mark> (p. 3-5).
+- **Despacho de importação:** procedimento que verifica a <mark>exatidão dos dados declarados</mark> pelo importador em relação à mercadoria, aos documentos e à legislação (art. 542).
+- **Universalidade:** <mark>toda mercadoria</mark> procedente do exterior, a título definitivo ou não, **sujeita ou não ao II**, passa por despacho, com base em declaração à unidade sob cujo controle ela estiver (art. 543), inclusive a **reimportada** (§ único). Pode ser feito em zona primária ou secundária (art. 544).
+  - ⚠️ <mark style="background:rgba(255,0,0,0.25)">Mala diplomática (e consular) é dispensada de despacho</mark> (art. 547): só documentos diplomáticos e objetos de uso oficial, com sinais exteriores visíveis, entregue a pessoa credenciada. A **bagagem** do diplomata passa por despacho; só a verificação física é que, em regra, não ocorre (art. 567) (p. 7, 22).
+  - **Urna funerária:** despacho **prioritário** e em **rito sumário**, logo após a descarga, com base no conhecimento de carga; o desembaraço espera a autoridade **sanitária** (art. 548). Vale para a urna com restos mortais; urna como simples mercadoria segue o trâmite normal (p. 27).
+- **Modalidades** (p. 8-9): **consumo** (importação definitiva; também o **drawback**, o único regime especial despachado para consumo, a entrada em área especial **sem** isenção e a nacionalização de mercadoria admitida em regime especial), **admissão** (regimes especiais e áreas especiais **com** isenção) e **internação** (saída da ZFM ou de ALC para o resto do país). Pela IN SRF 680/2006 são só duas (consumo e admissão); a internação tem norma própria (IN SRF 242/2002).
+- **Início:** <mark>na data do registro da declaração</mark>, que é a sua numeração pela RFB no SISCOMEX (art. 545). O registro é o momento do **fato gerador do II**, do débito dos tributos e da **perda da espontaneidade** (p. 14). As declarações do importador **subsistem** mesmo se o despacho for interrompido e a mercadoria abandonada (art. 549).
+  - Na **DUIMP**, o registro **antecipado** (antes da chegada da carga) virou a **regra**; na DI era exceção. Com registro antecipado, o desembaraço só vem depois de complementar os dados após a descarga e pagar eventual diferença, mas os tributos seguem a legislação da **data do registro** (segundo o PDF, p. 15).
+- **Prazos para iniciar o despacho** (art. 546; abandono pelo art. 642):
+
+| Situação | Prazo |
+| --- | --- |
+| Recinto alfandegado de **zona primária** | <mark>90 dias da descarga</mark> |
+| Remessa postal (importação comum) | 90 dias do aviso de chegada |
+| Recinto alfandegado de **zona secundária** | 45 dias depois de esgotada a permanência, que é de **75 dias** da entrada (art. 642, § 2º) |
+| Entreposto aduaneiro | 45 dias depois de esgotado o prazo do regime |
+| **Bagagem** (acompanhada ou desacompanhada) | 45 dias da chegada ao país |
+| Naufrágio e outros acidentes | 60 dias da notificação (art. 640) |
+| Relevação do perdimento ou reconhecimento do direito de despachar | 30 dias da ciência |
+| Despacho **interrompido** por ação ou omissão do importador | abandono após **60 dias** |
+
+- Passado o prazo, a mercadoria é **abandonada** e abre-se o processo de perdimento. Mas, <mark>antes de aplicada a pena de perdimento</mark>, o importador ainda pode iniciar o despacho pagando os tributos com **juros e multa de mora** e as despesas de armazenagem (art. 643).
+
+> [!quote]- Texto literal: RA, arts. 542 a 549, 642 e 643 (Planalto)
+> Art. 542. Despacho de importação é o procedimento mediante o qual é verificada a exatidão dos dados declarados pelo importador em relação à mercadoria importada, aos documentos apresentados e à legislação específica.
+>
+> Art. 543. Toda mercadoria procedente do exterior, importada a título definitivo ou não, sujeita ou não ao pagamento do imposto de importação, deverá ser submetida a despacho de importação, que será realizado com base em declaração apresentada à unidade aduaneira sob cujo controle estiver a mercadoria (Decreto-Lei nº 37, de 1966, art. 44, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º).
+>
+> Parágrafo único. O disposto no caput aplica-se inclusive às mercadorias reimportadas e às referidas nos incisos I a V do art. 70.
+>
+> Art. 544. O despacho de importação poderá ser efetuado em zona primária ou em zona secundária (Decreto-Lei nº 37, de 1966, art. 49, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º).
+>
+> Art. 545. Tem-se por iniciado o despacho de importação na data do registro da declaração de importação.
+>
+> § 1º O registro da declaração de importação consiste em sua numeração pela Secretaria da Receita Federal do Brasil, por meio do SISCOMEX.
+>
+> § 2º A Secretaria da Receita Federal do Brasil disporá sobre as condições necessárias ao registro da declaração de importação e sobre a dispensa de seu registro no SISCOMEX.
+>
+> Art. 546. O despacho de importação deverá ser iniciado em (Decreto-Lei nº 37, de 1966, art. 44, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º):
+>
+> I - até noventa dias da descarga, se a mercadoria estiver em recinto alfandegado de zona primária;
+>
+> II - até quarenta e cinco dias após esgotar-se o prazo de permanência da mercadoria em recinto alfandegado de zona secundária; e
+>
+> III - até noventa dias, contados do recebimento do aviso de chegada da remessa postal.
+>
+> Art. 547. Está dispensada de despacho de importação a entrada, no País, de mala diplomática, assim considerada a que contenha tão-somente documentos diplomáticos e objetos destinados a uso oficial (Convenção de Viena sobre Relações Diplomáticas, Artigo 27, promulgada pelo Decreto nº 56.435, de 1965).
+>
+> § 1º A mala diplomática deverá conter sinais exteriores visíveis que indiquem seu caráter e ser entregue a pessoa formalmente credenciada pela Missão Diplomática.
+>
+> § 2º Aplica-se o disposto neste artigo à mala consular (Convenção de Viena sobre Relações Consulares, Artigo 35, promulgada pelo Decreto nº 61.078, de 1967).
+>
+> Art. 548. O despacho de importação de urna funerária será realizado em caráter prioritário e mediante rito sumário, logo após a sua descarga, com base no respectivo conhecimento de carga ou em documento de efeito equivalente.
+>
+> Parágrafo único. O desembaraço aduaneiro da urna somente será efetuado após a manifestação da autoridade sanitária competente.
+>
+> Art. 549. As declarações do importador subsistem para quaisquer efeitos fiscais, ainda que o despacho de importação seja interrompido e a mercadoria abandonada (Decreto-Lei nº 37, de 1966, art. 45, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º).
+>
+> (...)
+>
+> Art. 642. Considera-se abandonada a mercadoria que permanecer em recinto alfandegado sem que o seu despacho de importação seja iniciado no decurso dos seguintes prazos (Decreto-Lei nº 1.455, de 1976, art. 23, incisos II e III):
+>
+> I - noventa dias:
+>
+> a) da sua descarga; e
+>
+> b) do recebimento do aviso de chegada da remessa postal internacional sujeita ao regime de importação comum;
+>
+> II - quarenta e cinco dias:
+>
+> a) após esgotar-se o prazo de sua permanência em regime de entreposto aduaneiro;
+>
+> b) após esgotar-se o prazo de sua permanência em recinto alfandegado de zona secundária; e
+>
+> c) da sua chegada ao País, trazida do exterior como bagagem, acompanhada ou desacompanhada; e
+>
+> III - sessenta dias da notificação a que se refere o art. 640.
+>
+> § 1º Considera-se também abandonada a mercadoria que permaneça em recinto alfandegado, e cujo despacho de importação:
+>
+> I - não seja iniciado ou retomado no prazo de trinta dias da ciência (Decreto-Lei nº 1.455, de 1976, art. 23, inciso II; e Lei nº 9.779, de 1999, art. 18, caput):
+>
+> a) da relevação da pena de perdimento aplicada; ou
+>
+> b) do reconhecimento do direito de iniciar ou de retomar o despacho; ou
+>
+> II - tenha seu curso interrompido durante sessenta dias, por ação ou por omissão do importador (Decreto-Lei nº 1.455, de 1976, art. 23, inciso II, alínea “b”).
+>
+> § 2º O prazo a que se refere a alínea “b” do inciso II do caput é de setenta e cinco dias, contados da data de entrada da mercadoria no recinto.
+>
+> Art. 643. Nas hipóteses a que se refere o art. 642, o importador, antes de aplicada a pena de perdimento, poderá iniciar o respectivo despacho de importação, mediante o cumprimento das formalidades exigíveis e o pagamento dos tributos incidentes na importação, acrescidos de juros e de multa de mora, e das despesas decorrentes da permanência da mercadoria em recinto alfandegado (Lei nº 9.779, de 1999, art. 18, caput).
+
+> [!tip]- Lupa: quando começa, até quando dá e o que está fora
+> **A ideia em uma frase:** o despacho começa no **registro** da declaração; se ninguém registrar no prazo, a mercadoria vira **abandonada**, e o importador só se salva enquanto o perdimento não for aplicado.
+> **Passo a passo:** (1) onde a mercadoria está? Zona primária → 90 dias da descarga; zona secundária → 75 de permanência + 45; bagagem → 45 da chegada. (2) Venceu? Abandono (art. 642). (3) Perdimento ainda não aplicado? Pode despachar pagando tributos + juros + multa de mora + armazenagem (art. 643).
+> **Na prova:** "toda mercadoria, **sujeita ou não ao II**, passa por despacho"; "mala diplomática é dispensada"; "o despacho se inicia na data do registro".
+> **O erro clássico:** dizer que a bagagem do diplomata é dispensada de despacho (é a **mala** que é); que o despacho sempre se processa com DI ou DUIMP (há a **DSI**, p. 8); ou que o drawback é despachado para admissão (é para **consumo**).
+> **Exemplo ilustrativo (sem lastro):** contêiner descarregado em Santos em 1º/3 → a DUIMP precisa ser registrada até 30/5; sem registro, abandono e processo de perdimento.
+
+> [!info]- Ponte
+> - [[#II: fato gerador e seu momento]]: o registro da declaração como fato gerador do II.
+> - [[#Termo de início e espontaneidade no despacho (RA, arts. 23 e 683)]]: o registro tira a espontaneidade até o desembaraço.
+> - [[#Recintos alfandegados e portos secos (RA, arts. 9º a 12)]]: os recintos de zona primária e secundária dos prazos.
+
+### Licenciamento, declaração de importação e documentos instrutivos (RA, arts. 550 a 563)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Licenciamento** pelo SISCOMEX, na forma da legislação específica; os órgãos anuentes também se manifestam por ele (art. 550). É **controle administrativo**, anterior ao despacho (p. 12).
+  - Segundo o PDF (Portaria SECEX 249/2023, arts. 20 e 21): a <mark>regra é a importação dispensada de licenciamento</mark>; há licenciamento **automático** (ex.: drawback) e **não automático** (cotas, exame de similaridade, material usado, restrições do Conselho de Segurança da ONU). Na DI o licenciamento é a **LI**; na DUIMP, o **LPCO** (p. 12-13).
+- **Declaração de importação:** <mark>documento base do despacho</mark> (art. 551). Contém a identificação do **importador** e a identificação, **classificação, valor aduaneiro e origem** da mercadoria (§ 1º); a RFB pode exigir outras informações e criar tipos de declaração (§ 2º). A **retificação** é feita pelo importador ou pela autoridade (art. 552).
+- **Instrução** (art. 553): (I) via original do **conhecimento de carga**; (II) via original da **fatura comercial, assinada pelo exportador**; (III) comprovante de pagamento dos tributos, **se exigível**; outros documentos por acordo internacional, lei, regulamento ou ato normativo (§ único), como o certificado de origem do Mercosul (p. 12).
+- **Conhecimento de carga:** prova de <mark>posse ou propriedade</mark> da mercadoria (art. 554); <mark>a cada conhecimento, uma única declaração</mark>, salvo exceções da RFB (art. 555).
+- **Fatura comercial** (art. 557), com a tríade que a banca troca:
+  - **país de origem**: onde foi produzida ou onde houve a **última transformação substancial**;
+  - **país de aquisição**: de onde foi **comprada** para vir ao Brasil, qualquer que seja a origem;
+  - **país de procedência**: onde a mercadoria **estava** no momento da aquisição.
+  - Emendas, ressalvas ou entrelinhas valem se <mark>autenticadas pelo exportador</mark> (§ único). A primeira via é sempre a original, por qualquer processo (art. 559).
+  - ⚠️ <mark style="background:rgba(255,0,0,0.25)">O conhecimento de carga aéreo equipara-se à fatura</mark> se trouxer quantidade, espécie e valor (art. 560). O **visto consular** só é exigido por ato da RFB a pedido da CAMEX (art. 561).
+- **Origem favorecida:** comprovada por qualquer meio idôneo, conforme o acordo internacional (art. 563).
+
+> [!quote]- Texto literal: RA, arts. 550, 551, 553 a 555, 557, 560, 561 e 563 (Planalto)
+> Art. 550. A importação de mercadoria está sujeita, na forma da legislação específica, a licenciamento, por meio do SISCOMEX.
+>
+> § 1º A manifestação de outros órgãos, a cujo controle a mercadoria importada estiver sujeita, também ocorrerá por meio do SISCOMEX.
+>
+> (...)
+>
+> Art. 551. A declaração de importação é o documento base do despacho de importação (Decreto-Lei nº 37, de 1966, art. 44, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º).
+>
+> § 1º A declaração de importação deverá conter:
+>
+> I - a identificação do importador; e
+>
+> II - a identificação, a classificação, o valor aduaneiro e a origem da mercadoria.
+>
+> § 2º A Secretaria da Receita Federal do Brasil poderá:
+>
+> I - exigir, na declaração de importação, outras informações, inclusive as destinadas a estatísticas de comércio exterior; e
+>
+> II - estabelecer diferentes tipos de apresentação da declaração de importação, apropriados à natureza dos despachos, ou a situações específicas em relação à mercadoria ou a seu tratamento tributário.
+>
+> (...)
+>
+> Art. 553. A declaração de importação será obrigatoriamente instruída com (Decreto-Lei nº 37, de 1966, art. 46, caput, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º): (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> I - a via original do conhecimento de carga ou documento de efeito equivalente;
+>
+> II - a via original da fatura comercial, assinada pelo exportador; e (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> III - o comprovante de pagamento dos tributos, se exigível. (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> Parágrafo único. Poderão ser exigidos outros documentos instrutivos da declaração aduaneira em decorrência de acordos internacionais ou por força de lei, de regulamento ou de outro ato normativo. (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> Art. 554. O conhecimento de carga original, ou documento de efeito equivalente, constitui prova de posse ou de propriedade da mercadoria (Decreto-Lei nº 37, de 1966, art. 46, caput, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º).
+>
+> Parágrafo único. A Secretaria da Receita Federal do Brasil poderá dispor sobre hipóteses de não-exigência do conhecimento de carga para instrução da declaração de importação.
+>
+> Art. 555. A cada conhecimento de carga deverá corresponder uma única declaração de importação, salvo exceções estabelecidas pela Secretaria da Receita Federal do Brasil.
+>
+> (...)
+>
+> Art. 557. A fatura comercial deverá conter as seguintes indicações:
+>
+> VIII - país de origem, como tal entendido aquele onde houver sido produzida a mercadoria ou onde tiver ocorrido a última transformação substancial;
+>
+> IX - país de aquisição, assim considerado aquele do qual a mercadoria foi adquirida para ser exportada para o Brasil, independentemente do país de origem da mercadoria ou de seus insumos;
+>
+> X - país de procedência, assim considerado aquele onde se encontrava a mercadoria no momento de sua aquisição;
+>
+> Parágrafo único. As emendas, ressalvas ou entrelinhas feitas na fatura deverão ser autenticadas pelo exportador.
+>
+> (...)
+>
+> Art. 560. Equipara-se à fatura comercial, para todos os efeitos, o conhecimento de carga aéreo, desde que nele constem as indicações de quantidade, espécie e valor das mercadorias que lhe correspondam (Decreto-Lei nº 37, de 1966, art. 46, § 1º, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º).
+>
+> Art. 561. Poderá ser estabelecida, por ato normativo da Secretaria da Receita Federal do Brasil, à vista de solicitação da Câmara de Comércio Exterior, a exigência de visto consular em fatura comercial (Decreto-Lei nº 37, de 1966, art. 46, § 2º, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º).
+>
+> Parágrafo único. O visto a que se refere o caput poderá ser substituído por declaração de órgão público ou de entidade representativa de exportadores, no país de procedência ou na comunidade econômica a que pertencerem.
+>
+> (...)
+>
+> Art. 563. No caso de mercadoria que goze de tratamento tributário favorecido em razão de sua origem, a comprovação desta será feita por qualquer meio julgado idôneo, em conformidade com o estabelecido no correspondente acordo internacional, atendido o disposto no art. 117.
+
+> [!info]- Ponte
+> - [[#Manifesto e conhecimento de carga; conferência final de manifesto (RA, arts. 41 a 49, 63, 554 e 658)]]: o conhecimento de carga no controle do veículo.
+> - [[#II: imunidades e exame de similaridade]]: o exame de similaridade que leva ao licenciamento não automático.
+
+### Conferência aduaneira: finalidade, canais, locais e verificação (RA, arts. 564 a 569)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Finalidade:** <mark>identificar o importador</mark>, verificar a mercadoria e a correção das informações sobre **natureza, classificação fiscal, quantificação e valor**, e confirmar o cumprimento das obrigações fiscais e outras (art. 564). A conferência é **uma etapa** do despacho, não o despacho inteiro (p. 18).
+- **Canais de seleção** definem o tipo e a amplitude do controle (art. 564, § único). Segundo o PDF (p. 16-17):
+
+| Canal | O que se faz |
+| --- | --- |
+| **Verde** | desembaraço automático, sem exame documental nem físico |
+| **Amarelo** | só exame **documental** |
+| **Vermelho** | exame documental + **verificação física** |
+| **Cinza** | documental + física + <mark>apuração de elementos indiciários de fraude</mark> |
+
+  - A seleção sai do **gerenciamento de riscos** (regularidade fiscal, habitualidade, natureza, volume e valor, origem, procedência, capacidade do importador, histórico), não é aleatória nem discricionária. Na **DUIMP** há **duas** parametrizações (riscos aduaneiros, com 4 canais, e riscos administrativos dos anuentes, com 3) e vale o canal de <mark>maior amplitude</mark>. Mesmo no verde, o chefe da unidade pode mandar conferir se souber de indício (segundo o PDF, p. 17).
+  - O prazo para apurar indícios de fraude no curso da conferência, em qualquer canal, é de **16 dias** da distribuição da declaração ao AFRFB (segundo o PDF, p. 20).
+- **Onde:** zona primária ou secundária (art. 565). Na secundária: recinto alfandegado; **estabelecimento do importador** (em ato de fiscalização ou para completar a conferência iniciada na primária); ou, excepcionalmente, outro local com anuência prévia (§ 1º).
+- **Verificação física:** feita pelo <mark>Auditor-Fiscal</mark> ou, **sob a supervisão dele, pelo Analista-Tributário**, na presença do viajante, do importador ou de representantes (art. 566). Em recinto alfandegado basta a presença do **depositário**; com mercadoria sob responsabilidade do transportador, a do **transportador**, que passam a representar o importador (§§ 1º a 3º). Admite **seleção e amostragem** (art. 568) e **perícia** (art. 569). É agendada, e o importador pode acompanhar de forma remota (segundo o PDF, p. 19).
+- **Bagagem diplomática e consular** (missões permanentes): <mark style="background:rgba(255,0,0,0.25)">não está sujeita a verificação, salvo fundadas razões</mark> de que contenha bens para uso diverso das Convenções de Viena ou de importação proibida; aí a verificação é feita na presença do interessado ou de representante autorizado (art. 567) (p. 22-23).
+
+> [!quote]- Texto literal: RA, arts. 564 a 569 (Planalto)
+> Art. 564. A conferência aduaneira na importação tem por finalidade identificar o importador, verificar a mercadoria e a correção das informações relativas a sua natureza, classificação fiscal, quantificação e valor, e confirmar o cumprimento de todas as obrigações, fiscais e outras, exigíveis em razão da importação.
+>
+> Parágrafo único. A fim de determinar o tipo e a amplitude do controle a ser efetuado na conferência aduaneira, serão adotados canais de seleção (Norma Relativa ao Despacho Aduaneiro de Mercadorias, Artigos 64 e 65, aprovada pela Decisão do Conselho do Mercado Comum - CMC n 50, aprovada no âmbito do Mercosul, de 2004, e internalizada pelo Decreto nº 6.870, de 2009). (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> Art. 565. A conferência aduaneira poderá ser realizada na zona primária ou na zona secundária (Decreto-Lei nº 37, de 1966, art. 49, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º).
+>
+> § 1º A conferência aduaneira, quando realizada na zona secundária, poderá ser feita:
+>
+> I - em recintos alfandegados;
+>
+> II - no estabelecimento do importador:
+>
+> a) em ato de fiscalização; ou
+>
+> b) como complementação da iniciada na zona primária; ou
+>
+> III - excepcionalmente, em outros locais, mediante prévia anuência da autoridade aduaneira.
+>
+> § 2º A Secretaria da Receita Federal do Brasil estabelecerá termos e condições para a realização da conferência aduaneira em recinto não-alfandegado de zona secundária, na forma do inciso III do § 1º.
+>
+> Art. 566. A verificação da mercadoria, no curso da conferência aduaneira ou em outra ocasião, será realizada por Auditor-Fiscal da Receita Federal do Brasil, ou sob a sua supervisão, por Analista-Tributário, na presença do viajante, do importador ou de seus representantes (Decreto-Lei nº 37, de 1966, art. 50, caput, com a redação dada pela Lei nº 12.350, de 2010, art. 40). (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> § 1º Na hipótese de mercadoria depositada em recinto alfandegado, a verificação poderá ser realizada na presença do depositário ou de seus prepostos, dispensada a exigência da presença do importador (Decreto-Lei nº 37, de 1966, art. 50, § 1º, com a redação dada pela Lei nº 10.833, de 2003, art. 77).
+>
+> § 2º A verificação de bagagem ou de outra mercadoria que esteja sob a responsabilidade do transportador poderá ser realizada na presença deste ou de seus prepostos, dispensada a exigência da presença do viajante ou do importador (Decreto-Lei nº 37, de 1966, art. 50, § 2º, com a redação dada pela Lei nº 10.833, de 2003, art. 77).
+>
+> § 3º Nas hipóteses dos §§ 1º e 2o, o depositário e o transportador, ou seus prepostos, representam o viajante ou o importador, para efeitos de identificação, quantificação e descrição da mercadoria verificada (Decreto-Lei nº 37, de 1966, art. 50, § 3º, com a redação dada pela Lei nº 10.833, de 2003, art. 77).
+>
+> Art. 567. A bagagem dos integrantes de missões diplomáticas e de repartições consulares de caráter permanente não está sujeita a verificação, salvo se existirem fundadas razões para se supor que contenha bens (Convenção de Viena sobre Relações Diplomáticas, Artigo 36, parágrafo 2, promulgada pelo Decreto nº 56.435, de 1965, e Convenção de Viena sobre Relações Consulares, Artigo 50, parágrafo 3, promulgada pelo Decreto nº 61.078, de 1967):
+>
+> I - destinados a uso diverso do previsto nas respectivas Convenções de Viena sobre Relações Diplomáticas e Consulares; ou
+>
+> II - de importação proibida.
+>
+> Parágrafo único. A verificação da bagagem, havendo as fundadas razões a que se refere o caput, deverá ser realizada na presença do interessado ou de seu representante formalmente autorizado.
+>
+> Art. 568. Na verificação da mercadoria, poderão ser adotados critérios de seleção e amostragem, conforme o estabelecido em ato normativo da Secretaria da Receita Federal do Brasil (Decreto-Lei nº 37, de 1966, art. 50, caput, com a redação dada pela Lei nº 12.350, de 2010, art. 40). (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> Art. 569. Na quantificação ou identificação da mercadoria, a fiscalização aduaneira poderá solicitar perícia, observado o disposto no art. 813 e na legislação específica.
+
+> [!tip]- Lupa: os quatro canais e quem verifica
+> **A ideia em uma frase:** cada canal acrescenta uma camada: verde nada, amarelo papel, vermelho papel + mercadoria, cinza papel + mercadoria + investigação de fraude.
+> **Passo a passo:** (1) a banca descreveu só exame de documentos? amarelo. (2) Falou em verificação física sem fraude? vermelho. (3) Falou em indícios de fraude (subfaturamento, falsa origem)? cinza. (4) Quem verifica? AFRFB, ou ATRFB **sob supervisão** do AFRFB; o depositário pode substituir o importador na presença.
+> **Na prova:** item do AFRFB 2014 adaptado: "no canal cinza, será realizado o exame documental, a verificação da mercadoria e a apuração de elementos indiciários de fraude" = **certo** (p. 40).
+> **O erro clássico:** dizer que o canal verde impede qualquer conferência (o chefe pode mandar conferir), que o Analista verifica sozinho, ou que a mala diplomática pode ser verificada com fundadas razões (isso é a **bagagem**; a mala é inviolável).
+
+> [!info]- Ponte
+> - [[#Prerrogativas da fiscalização: documentos, acesso e informações de terceiros (RA, arts. 18 a 22 e 24)]]: os poderes da fiscalização que apoiam a conferência.
+
+### Interrupção do despacho e exigência fiscal (RA, art. 570; Tema 1.042 do STF)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Interrupção:** constatada na conferência ocorrência que impeça o prosseguimento, o despacho é <mark>interrompido depois do registro da exigência</mark> pelo AFRFB responsável (art. 570), formalizada no SISCOMEX (p. 20).
+  - Exemplos do § 1º: não apresentar documento **indispensável**; o importador **não comparecer** à verificação quando sua presença for obrigatória.
+  - **Extravio ou avaria:** a autoridade pode deixar o despacho seguir, se não houver inconveniente (§ 1º-A).
+  - Depósito, ônus financeiro ou cambial: o despacho fica interrompido até a satisfação (§ 4º).
+- **Exigência de crédito tributário** (ou de direito antidumping ou compensatório): o importador pode <mark>pagar independentemente de processo</mark> (§ 2º). Se manifestar **inconformidade**, o AFRFB faz o **lançamento** pelo Decreto 70.235/1972 (§ 3º), e o importador discute no PAF.
+- ⚠️ **Súmula 323 do STF × despacho:** a súmula proíbe apreender mercadoria como meio de cobrar tributo, mas o STF entendeu que ela <mark style="background:rgba(255,0,0,0.25)">não se aplica à retenção no despacho aduaneiro</mark> (RE 1.005.563/PR). Tese do **Tema 1.042** (RE 1.090.591/SC): "É constitucional vincular o despacho aduaneiro ao recolhimento de diferença tributária apurada mediante arbitramento da autoridade fiscal" (segundo o PDF, p. 21-22). A SV 48 vai na mesma linha: o ICMS é cobrado no desembaraço.
+- Interrupção por **60 dias** por ação ou omissão do importador = mercadoria **abandonada** (art. 642, § 1º, II).
+
+> [!quote]- Texto literal: RA, art. 570 (Planalto)
+> Art. 570. Constatada, durante a conferência aduaneira, ocorrência que impeça o prosseguimento do despacho, este terá seu curso interrompido após o registro da exigência correspondente, pelo Auditor-Fiscal da Receita Federal do Brasil responsável.
+>
+> § 1º Caracterizam a interrupção do curso do despacho, entre outras ocorrências:
+>
+> I - a não-apresentação de documentos exigidos pela autoridade aduaneira, desde que indispensáveis ao prosseguimento do despacho; e
+>
+> II - o não-comparecimento do importador para assistir à verificação da mercadoria, quando sua presença for obrigatória.
+>
+> § 1-A. Quando for constatado extravio ou avaria, a autoridade aduaneira poderá, não havendo inconveniente, permitir o prosseguimento do despacho da mercadoria avariada ou da partida com extravio, observado o disposto nos arts. 89 e 660. (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> § 2º Na hipótese de a exigência referir-se a crédito tributário ou a direito antidumping ou compensatório, o importador poderá efetuar o pagamento correspondente, independente de processo. (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> § 3º Havendo manifestação de inconformidade, por parte do importador, em relação à exigência de que trata o § 2º, o Auditor-Fiscal da Receita Federal do Brasil deverá efetuar o respectivo lançamento, na forma prevista no Decreto nº 70.235, de 6 de março de 1972.
+>
+> § 4º Quando exigível o depósito ou o pagamento de quaisquer ônus financeiros ou cambiais ou o cumprimento de obrigações semelhantes, o despacho será interrompido até a satisfação da exigência.
+
+> [!tip]- Lupa: a mercadoria fica presa até pagar?
+> **A ideia em uma frase:** no despacho, sim: a mercadoria só é desembaraçada depois de atendida a exigência de crédito (ou com garantia, se o Ministro autorizar), e o STF diz que isso não é a apreensão coercitiva da Súmula 323.
+> **Passo a passo:** (1) a fiscalização registra a exigência → despacho interrompido. (2) O importador concorda → paga sem processo e o despacho segue. (3) Discorda → o AFRFB lança (auto de infração, Decreto 70.235) e a mercadoria só sai com garantia nas hipóteses autorizadas (art. 571, § 1º, I). (4) Fica parado 60 dias por culpa do importador → abandono.
+> **Na prova:** a FGV gosta de testar súmula × tese. "A retenção da mercadoria até o pagamento da diferença arbitrada viola a Súmula 323" = **errado** (Tema 1.042).
+> **O erro clássico:** achar que a inconformidade do importador obriga a liberar a mercadoria, ou que o pagamento da diferença depende de processo administrativo.
+
+> [!info]- Ponte
+> - [[01 - Processo Administrativo Fiscal Federal (Decreto 70.235-1972)]]: o lançamento e a impugnação depois da inconformidade.
+
+### Desembaraço, entrega da mercadoria e cancelamento da declaração (RA, arts. 571 a 577)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Desembaraço aduaneiro na importação:** o <mark>ato pelo qual é registrada a conclusão da conferência</mark> (art. 571); é o ato final do despacho, depois do qual sai eletronicamente o comprovante de importação (§ 2º) (p. 23). É o **fato gerador do IPI** na importação.
+- **Não será desembaraçada** a mercadoria (art. 571, § 1º):
+  - com **exigência de crédito tributário pendente**, salvo hipóteses autorizadas pelo **Ministro da Fazenda**, mediante **garantia**;
+  - sem os documentos do art. 553 (conhecimento, fatura, comprovante dos tributos).
+- **Outros condicionantes do desembaraço:**
+  - **controle especial, depósito ou ônus financeiro ou cambial**: cumprir antes (art. 572);
+  - **apreensão anulada** por decisão judicial **não transitada em julgado**: garantia (depósito ou fiança) das multas e despesas cambiais, além do pagamento dos tributos (art. 573);
+  - **AFRMM:** informação do pagamento ou da isenção (art. 575).
+- **Mercadoria nociva** à saúde, ao meio ambiente ou à segurança, ou que descumpra controle sanitário, fito ou zoossanitário (mesmo por avaria): <mark>não é desembaraçada</mark>; tem de ser **devolvida ao exterior** ou, se a lei permitir, **destruída**, às expensas do obrigado (art. 574), mesmo sem declaração registrada (§ 2º). Quem é obrigado, nesta ordem (§ 3º):
+  1. o **importador**;
+  2. o **transportador**, se o importador não for identificado;
+  3. o **depositário**, se os dois não cumprirem em **30 dias** da determinação.
+- **Entrega ao importador:** depois do desembaraço, <mark>mediante comprovação do pagamento do ICMS</mark>, salvo disposição em contrário; vale também na entrega antes do desembaraço (art. 576).
+- Segundo o PDF (IN, p. 23-24):
+  - **entrega antes de concluída a conferência**, a pedido do importador e com autorização do responsável pelo despacho, quando manter a carga no recinto for inviável (falta de estrutura, montagem complexa etc.); pode ser condicionada a documentos, verificação, amostras e ao compromisso de não usar a mercadoria até o desembaraço, e é **negada ao inadimplente**;
+  - quando a conferência depende **só de análise laboratorial**, pode haver desembaraço com Termo de Entrega e revisão interna, salvo indício de mercadoria proibida ou de licenciamento novo.
+- **Cancelamento** da declaração registrada: de ofício ou a pedido, nas condições da RFB (art. 577). ⚠️ <mark style="background:rgba(255,0,0,0.25)">Não exime o importador da responsabilidade por infrações</mark> (§ único).
+
+> [!quote]- Texto literal: RA, arts. 571 a 577 (Planalto)
+> Art. 571. Desembaraço aduaneiro na importação é o ato pelo qual é registrada a conclusão da conferência aduaneira (Decreto-Lei nº 37, de 1966, art. 51, caput, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º).
+>
+> § 1º Não será desembaraçada a mercadoria: (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> I - cuja exigência de crédito tributário no curso da conferência aduaneira esteja pendente de atendimento, salvo nas hipóteses autorizadas pelo Ministro de Estado da Fazenda, mediante a prestação de garantia (Decreto-Lei nº 37, de 1966, art. 51, § 1º, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º; e Decreto-Lei nº 1.455, de 1976, art. 39); e (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> II - enquanto não apresentados os documentos referidos nos incisos I a III do caput do art. 553. (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> § 2º Após o desembaraço aduaneiro de mercadoria cuja declaração tenha sido registrada no SISCOMEX, será emitido eletronicamente o documento comprobatório da importação.
+>
+> Art. 572. Quando se tratar de mercadoria sujeita a controle especial, a depósito ou a pagamento de qualquer ônus financeiro ou cambial, o desembaraço aduaneiro dependerá do prévio cumprimento dessas exigências (Decreto-Lei nº 37, de 1966, arts. 47 e 48, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º).
+>
+> Art. 573. O eventual desembaraço de mercadoria objeto de apreensão anulada por decisão judicial não transitada em julgado dependerá, sempre, da prestação prévia de garantia, na forma de depósito ou fiança idônea, do valor das multas e das despesas de regularização cambial emitidas pela autoridade aduaneira, além do pagamento dos tributos devidos (Decreto-Lei nº 37, de 1966, art. 165, caput).
+>
+> Art. 574. Não serão desembaraçadas mercadorias que sejam consideradas, pelos órgãos competentes, nocivas à saúde, ao meio ambiente ou à segurança pública, ou que descumpram controles sanitários, fitossanitários ou zoossanitários, ainda que em decorrência de avaria, devendo tais mercadorias ser obrigatoriamente devolvidas ao exterior ou, caso a legislação permita, destruídas, sob controle aduaneiro, às expensas do obrigado. (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> § 1º O descumprimento da obrigação de que trata o caput será punido com a sanção administrativa de suspensão que trata a alínea “f” do inciso II do caput do art. 735. (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> § 2º A obrigação de devolver ou destruir, nos termos deste artigo, aplica-se também a mercadorias para as quais não tenha havido registro de declaração de importação. (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> § 3º A obrigação a que se refere o caput é do: (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> I - importador; (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> II - transportador, se não identificado o importador; ou (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> III - depositário, se o transportador ou o importador não cumprir a obrigação no prazo de trinta dias da determinação efetuada pela autoridade aduaneira. (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> § 4º Os procedimentos referidos neste artigo não prejudicam a aplicação do disposto no art. 636-A. (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> (...)
+>
+> Art. 575. O desembaraço aduaneiro fica condicionado ainda à informação do pagamento do adicional ao frete para renovação da marinha mercante, ou de sua isenção, pelo Ministério dos Transportes (Lei nº 10.893, de 2004, art. 12, caput, com a redação dada pela Lei nº 11.434, de 2006, art. 3º).
+>
+> (...)
+>
+> Art. 576. Após o desembaraço aduaneiro, será autorizada a entrega da mercadoria ao importador, mediante a comprovação do pagamento do ICMS, salvo disposição em contrário (Decreto-Lei nº 37, de 1966, art. 51, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º; e Lei Complementar nº 87, de 1996, art. 12, inciso IX, com a redação dada pela Lei Complementar nº 114, de 16 de dezembro de 2002, art. 1º, e § 2º).
+>
+> § 1º Deverá ainda ser comprovado o pagamento a que se refere o caput, na hipótese de entrega de mercadoria antes do desembaraço aduaneiro, salvo disposição em contrário (Lei Complementar nº 87, de 1996, art. 12, § 3º, com a redação dada pela Lei Complementar nº 114, de 2002, art. 1º).
+>
+> § 2º A comprovação referida neste artigo poderá ser efetuada eletronicamente.
+>
+> Art. 577. A autoridade aduaneira poderá cancelar declaração de importação já registrada, de ofício ou a pedido do importador, observadas as condições estabelecidas em ato normativo da Secretaria da Receita Federal do Brasil (Norma Relativa ao Despacho Aduaneiro de Mercadorias, Artigo 32, item 1, aprovada pela Decisão CMC nº 50, de 2004, e internalizada pelo Decreto nº 6.870, de 2009). (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> Parágrafo único. O cancelamento da declaração não exime o importador da responsabilidade por eventuais infrações (Norma Relativa ao Despacho Aduaneiro de Mercadorias, Artigo 32, item 2, aprovada pela Decisão CMC nº 50, de 2004, e internalizada pelo Decreto nº 6.870, de 2009). (Redação dada pelo Decreto nº 7.213, de 2010).
+
+> [!tip]- Lupa: desembaraço × entrega
+> **A ideia em uma frase:** desembaraçar é **registrar o fim da conferência**; entregar é **soltar a mercadoria** ao importador, o que ainda depende do ICMS (e do AFRMM).
+> **Passo a passo:** (1) conferência terminou sem pendência? → desembaraço. (2) Há crédito exigido sem pagamento? → só com garantia, se o Ministro autorizar. (3) Desembaraçou → entrega com prova do ICMS. (4) Mercadoria nociva → nunca desembaraça: devolve ou destrói (importador → transportador → depositário).
+> **Na prova:** itens inéditos e da ESAF: "desembaraço aduaneiro na importação é o ato pelo qual é registrada a conclusão da conferência aduaneira" = **certo**; "o cancelamento da declaração exime o importador da responsabilidade por infrações" = **errado** (p. 40-41).
+> **O erro clássico:** confundir o desembaraço (fato gerador do IPI) com o registro da declaração (fato gerador do II), ou pôr o depositário como primeiro obrigado a devolver a mercadoria nociva.
+
+> [!info]- Ponte
+> - [[#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]]: o desembaraço como fato gerador do IPI.
+> - [[#AFRMM: natureza, fato gerador, alíquotas e contribuinte (Lei 10.893/2004, arts. 3º a 11)]]: a informação do pagamento do AFRMM exigida para desembaraçar.
+> - [[P2 - Legislação Tributária Estadual (RS)]]: o ICMS na importação (SV 48) e a entrega condicionada ao pagamento.
+
+### Simplificação do despacho: DSI, faixas, OEA e priorização (RA, arts. 578, 579 e 579-A)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- A RFB pode criar <mark>procedimentos simplificados</mark> de despacho, que podem ser **suspensos ou extintos por conveniência administrativa** (art. 578, § 1º); quem descumpre as regras sofre as sanções administrativas do art. 735 (§ 2º).
+- **Por ato normativo, a RFB pode autorizar** (art. 579):
+  - o **início do despacho antes da chegada** da mercadoria;
+  - a **entrega antes de iniciado o despacho**;
+  - **faixas** de procedimento, com entrega antes da conferência, com conferência parcial ou só depois de conferida toda a carga.
+  - ⚠️ <mark style="background:rgba(255,0,0,0.25)">As facilidades dos incisos I e II não são concedidas a inadimplente</mark> em casos anteriores (§ único).
+- **Pesquisa científica e inovação:** importação e desembaraço com tratamento **prioritário** e procedimento simplificado, <mark>equivalente ao das mercadorias perecíveis</mark> (art. 579-A, § 1º); a fiscalização da isenção é feita de preferência **pós-despacho** (§ 3º).
+- **Espécies de declaração** (segundo o PDF, p. 24-27):
+  - **DSI eletrônica** (IN SRF 611/2006, art. 3º): pessoa física sem destinação comercial ou pessoa jurídica até <mark>US$ 3.000</mark>; doação de governo ou organismo estrangeiro a órgão público ou instituição de assistência social; admissão temporária; retorno de mercadoria exportada (consignação não vendida, defeito, mudança de norma no país importador, guerra ou calamidade); remessa postal e encomenda aérea expressa até US$ 3.000; bagagem desacompanhada; internação da ZFM até US$ 3.000 ou por pessoa física sem fim comercial; **CNPq** e pesquisadores credenciados até <mark>US$ 10.000</mark>; doação para calamidade pública.
+  - **DSI formulário** (fora do SISCOMEX, art. 4º da IN 611): amostras sem valor comercial; pessoa física sem fim comercial até US$ 500; órgãos e tecidos para transplante; animais domésticos; medicamentos com receita.
+  - **DIR** (Sistema REMESSA, remessa expressa) e **NTS** (remessa postal até US$ 500).
+- **Operador Econômico Autorizado (OEA)** (segundo o PDF, IN RFB 2.318/2026, p. 27-29):
+  - É o interveniente certificado pela RFB. A adesão é <mark>voluntária</mark> e podem aderir importador, exportador, transportador, agente de carga, agência marítima, depositário e outros.
+  - **Modalidades:** **OEA-Segurança** (segurança da cadeia de suprimentos) e **OEA-Conformidade** (obrigações tributárias e aduaneiras), esta com três níveis (Essencial, Qualificado e Referência).
+  - **Benefícios do OEA-S**, por exemplo: menos seleção da exportação para conferência; trânsito aduaneiro **sem garantia** para o transportador OEA; fruição dos ARM (acordos de reconhecimento mútuo entre aduanas).
+  - **Certificação:** <mark>em caráter precário</mark> (revogável a qualquer tempo), por prazo **indeterminado**, por Ato Declaratório Executivo do AFRFB.
+
+> [!quote]- Texto literal: RA, arts. 578, 579 e 579-A (Planalto)
+> Art. 578. A Secretaria da Receita Federal do Brasil poderá estabelecer procedimentos para simplificação do despacho de importação (Decreto-Lei nº 37, de 1966, art. 52, caput, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º).
+>
+> § 1º Os procedimentos de que trata o caput poderão ser suspensos ou extintos, por conveniência administrativa (Decreto-Lei nº 37, de 1966, art. 52, parágrafo único, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º):
+>
+> § 2º Na hipótese de inobservância das regras estabelecidas para os procedimentos de que trata o caput, aplica-se o disposto no art. 735 (Decreto-Lei nº 37, de 1966, art. 52, parágrafo único, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º; e Lei nº 10.833, de 2003, art. 76).
+>
+> Art. 579. A Secretaria da Receita Federal do Brasil poderá, em ato normativo, autorizar:
+>
+> I - o início do despacho aduaneiro antes da chegada da mercadoria;
+>
+> II - a entrega da mercadoria antes de iniciado o despacho; e
+>
+> III - a adoção de faixas diferenciadas de procedimentos, em que a mercadoria possa ser entregue (Decreto-Lei nº 37, de 1966, art. 51, § 2º, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º):
+>
+> a) antes da conferência aduaneira;
+>
+> b) mediante conferência aduaneira feita parcialmente; ou
+>
+> c) somente depois de concluída a conferência aduaneira de toda a carga.
+>
+> Parágrafo único. As facilidades previstas nos incisos I e II não serão concedidas a pessoa inadimplente em relação a casos anteriores.
+>
+> Art. 579-A Os processos de importação e de desembaraço aduaneiro de bens, insumos, reagentes, peças e componentes utilizados em pesquisa científica e tecnológica ou em projetos de inovação terão tratamento prioritário e procedimentos simplificados, conforme disciplinado em ato da Secretaria da Receita Federal do Brasil do Ministério da Fazenda e observado o disposto no art. 1º da Lei nº 8.010, de 29 de março de 1990, e nas alíneas “e” a “g” do inciso I do caput do art. 2º da Lei nº 8.032, de 12 de abril de 1990. (Incluído pelo Decreto nº 9.283, de 2018)
+>
+> § 1º Os processos de importação e desembaraço aduaneiro de que trata o caput terão tratamento equivalente àquele previsto para mercadorias perecíveis. (Incluído pelo Decreto nº 9.283, de 2018)
+>
+> § 2º Os órgãos da administração pública federal intervenientes na importação adotarão procedimentos de gestão de riscos com a participação das instituições de pesquisa científica e tecnológica, de modo a minimizar os controles durante os processos de importação e despacho aduaneiro, inclusive para os importadores pessoas físicas. (Incluído pelo Decreto nº 9.283, de 2018)
+>
+> § 3º A fiscalização de condição de isenção tributária reconhecida na forma estabelecida no § 2º do art. 1º da Lei nº 8.010, de 1990, será efetuada prioritariamente em controle pós-despacho aduaneiro. (Incluído pelo Decreto nº 9.283, de 2018)
+
+> [!tip]- Lupa: qual declaração usar
+> **A ideia em uma frase:** a DI ou a DUIMP é a regra; a DSI é a via simplificada para operações pequenas ou especiais, e algumas remessas nem passam pelo SISCOMEX.
+> **Passo a passo:** (1) valor até US$ 3.000 ou caso da lista do art. 3º da IN 611? → DSI eletrônica. (2) Amostra sem valor, até US$ 500 de pessoa física, órgão para transplante, animal doméstico, remédio com receita? → DSI formulário. (3) Remessa expressa → DIR; remessa postal até US$ 500 → NTS. (4) CNPq e pesquisador credenciado: o teto sobe a US$ 10.000.
+> **Na prova:** "o despacho de importação sempre se processa com DI ou DUIMP" = **errado** (p. 8). "A certificação OEA tem prazo de validade determinado" = **errado** (é indeterminado e precária).
+> **O erro clássico:** dar a entrega antes do despacho a quem está inadimplente, ou achar que o OEA é obrigatório para operar no comércio exterior.
+
+> [!info]- Ponte
+> - [[#II: regimes de tributação simplificada, especial e unificada]]: os regimes de tributação de remessa e bagagem que andam com a DSI e a NTS.
+> - [[#Trânsito aduaneiro: despacho, garantia, responsabilidade e conclusão (RA, arts. 325 a 345)]]: a dispensa de garantia do transportador OEA.
+
+### Lançamento dos tributos na importação (RA, arts. 744 e 745)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Tributos que podem incidir na importação:** II, IPI, ICMS, PIS/COFINS-Importação, Taxa Siscomex, Taxa do Mercante, CIDE-Combustíveis e AFRMM; a partir de 2027, CBS e IBS (e o IS) no lugar de PIS/COFINS e, aos poucos, do ICMS. Só o ICMS (estados e DF) e o IBS (competência compartilhada) não são da União (p. 29-30).
+- **Modalidade:** os tributos federais da importação são lançados, <mark>em regra, por homologação</mark>, com base na declaração e no seu registro. ⚠️ <mark style="background:rgba(255,0,0,0.25)">Não é lançamento por declaração</mark>, apesar de existir uma DI ou DUIMP (p. 30).
+- **Lançamento de ofício** (art. 744): sempre que houver infração que implique exigência de tributo ou penalidade pecuniária, o **AFRFB deve lançar**. Exemplos do PDF (p. 30): **extravio** apurado (cobrança do depositário ou do transportador, por auto de infração); **diferença** de tributo apurada no despacho ou, depois do desembaraço, na **revisão aduaneira**.
+- Pode haver exigência <mark>só de multa ou só de juros de mora</mark>, isolada ou conjuntamente, mesmo sem diferença de principal; o que não for pago no vencimento também rende juros (art. 745).
+- **Matéria pacificada:** o AFRFB não constitui crédito sobre matéria objeto de ato declaratório do PGFN baseado em jurisprudência pacífica do STF ou do STJ (art. 744, § único). O PDF cita a regra atual da Lei 10.522/2002, art. 19-A (p. 31).
+
+> [!quote]- Texto literal: RA, arts. 744 e 745 (Planalto)
+> Art. 744. Sempre que for apurada infração às disposições deste Decreto, que implique exigência de tributo ou aplicação de penalidade pecuniária, o Auditor-Fiscal da Receita Federal do Brasil deverá efetuar o correspondente lançamento para fins de constituição do crédito tributário (Lei nº 5.172, de 1966, art. 142, caput; e Lei nº 10.593, de 2002, art. 6º, inciso I, alínea “a”, com a redação dada pela Lei nº 11.457, de 2007, art. 9º). (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> Parágrafo único. O Auditor-Fiscal da Receita Federal do Brasil não constituirá os créditos tributários relativos a matérias que, em virtude de jurisprudência pacífica do Supremo Tribunal Federal, ou do Superior Tribunal de Justiça, sejam objeto de ato declaratório do Procurador-Geral da Fazenda Nacional, aprovado pelo Ministro de Estado da Fazenda (Lei nº 10.522, de 19 de julho de 2002, art. 19, caput, inciso II e § 4º, com a redação dada pela Lei nº 11.033, de 2004, art. 21). (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> Art. 745. Poderá ser formalizada exigência de crédito tributário correspondente exclusivamente a multa ou a juros de mora, isolada ou conjuntamente (Lei nº 9.430, de 1996, art. 43, caput).
+>
+> Parágrafo único. Sobre o crédito constituído na forma do caput, não pago no respectivo vencimento, incidirão juros de mora (Lei nº 9.430, de 1996, art. 43, parágrafo único).
+
+> [!info]- Ponte
+> - [[#II: natureza, lançamento, base de cálculo e pagamento]]: o lançamento por homologação do II.
+> - [[P2 - Direito Tributário#Lançamento]]: as modalidades de lançamento do CTN.
+
+### Acréscimos legais: multa de mora, multa de ofício e juros (RA, arts. 746 a 750; Lei 9.430/1996, arts. 44, 61 e 63)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Multa de mora:** <mark>0,33% por dia de atraso, limitada a 20%</mark>, contada do dia seguinte ao vencimento até o pagamento (RA, art. 746; Lei 9.430, art. 61).
+  - ⚠️ <mark style="background:rgba(255,0,0,0.25)">Não incide sobre multa de ofício</mark>, nem quando o imposto já serviu de base para a multa de ofício: **multa de mora e multa de ofício não se cumulam** (art. 746, § 2º, II e III).
+  - **Liminar em ação judicial** interrompe a multa de mora desde a concessão até **30 dias** depois da publicação da decisão que considerar o tributo devido (art. 747; Lei 9.430, art. 63, § 2º).
+- **Juros de mora:** inclusive sobre multas de ofício, pela <mark>SELIC do mês seguinte ao vencimento até o mês anterior ao pagamento, mais 1% no mês do pagamento</mark> (art. 748). Correm qualquer que seja o motivo da falta (art. 750), **salvo** durante consulta feita no prazo de pagamento (§ único).
+  - Exemplo do PDF (p. 33): débito vencido em 15/6/2022 e pago em 15/12/2022 → SELIC de julho a novembro (6,31% com o 1% de dezembro).
+- **Multa de ofício** (Lei 9.430, art. 44):
+
+| Situação | Multa | Sem atender intimação (+ metade, § 2º) |
+| --- | --- | --- |
+| Falta de pagamento, de declaração ou declaração inexata (I) | <mark>75%</mark> | 112,5% |
+| Sonegação, fraude ou conluio (Lei 4.502, arts. 71 a 73) (§ 1º, VI) | <mark>100%</mark> | 150% |
+| **Reincidência** em 2 anos do lançamento anterior (§ 1º, VII e § 1º-A) | 150% | 225% |
+
+  - ⚠️ <mark style="background:rgba(255,0,0,0.25)">O RA, art. 725, ainda diz 150% para a qualificada</mark>: a redação é da Lei 11.488/2007. A **Lei 14.689/2023** baixou para 100% e reservou os 150% para a reincidência; prevalece a lei.
+  - A qualificação <mark>não se aplica</mark> sem conduta dolosa configurada, individualizada e comprovada, ou quando houver **sentença penal absolutória de mérito** (§ 1º-C).
+  - Segundo o PDF, no **Tema 863** (RE 736.090) o STF limitou a multa qualificada a 100%, ou 150% na reincidência, até que venha lei complementar (p. 32).
+- **Lançamento para prevenir a decadência**, com exigibilidade suspensa por liminar ou tutela (CTN, art. 151, IV e V) antes de qualquer procedimento de ofício: <mark>sem multa de ofício</mark> (Lei 9.430, art. 63).
+
+> [!quote]- Texto literal: RA, arts. 746 a 748 e 750; Lei 9.430/1996, arts. 44 e 63 (Planalto)
+> Art. 746. Os débitos decorrentes dos tributos e contribuições de que trata este Decreto, não pagos nos prazos previstos na legislação específica, serão acrescidos de multa de mora, calculada à taxa de trinta e três centésimos por cento, por dia de atraso (Lei nº 9.430, de 1996, art. 61, caput).
+>
+> § 1º O percentual de multa a ser aplicado é limitado a vinte por cento (Lei nº 9.430, de 1996, art. 61, § 2º).
+>
+> § 2º A multa de mora:
+>
+> I - será calculada a partir do primeiro dia subseqüente ao do vencimento do prazo previsto para o pagamento do tributo ou contribuição até o dia em que ocorrer o seu pagamento (Lei nº 9.430, de 1996, art. 61, § 1º);
+>
+> II - não incide sobre o débito oriundo de multa de ofício(Lei nº 8.218, de 1991, art. 3º, § 2º); e
+>
+> III - não será aplicada quando o valor do imposto já tenha servido de base para a aplicação da multa decorrente de lançamento de ofício (Decreto-Lei nº 1.736, de 20 de dezembro de 1979, art. 11).
+>
+> Art. 747. A interposição de ação judicial favorecida com medida liminar interrompe a incidência da multa de mora, desde a concessão da medida, até trinta dias após a data da publicação da decisão judicial que considerar devido o tributo ou contribuição (Lei nº 9.430, de 1996, art. 63, § 2º).
+>
+> Art. 748. Os débitos, inclusive as multas de ofício, decorrentes dos tributos e contribuições de que trata este Decreto, cujos fatos geradores tenham ocorrido a partir de 1º de janeiro de 1997, não pagos nos prazos previstos na legislação específica, serão acrescidos de juros de mora, calculados à taxa referencial do Sistema Especial de Liquidação e de Custódia, a partir do primeiro dia do mês subseqüente ao vencimento do prazo até o mês anterior ao do pagamento, e de um por cento no mês de pagamento (Lei nº 9.430, de 1996, arts. 5º, § 3º, e 61, § 3º).
+>
+> (...)
+>
+> Art. 750. O crédito não integralmente pago no vencimento será acrescido de juros de mora, seja qual for o motivo determinante da falta, sem prejuízo da imposição das penalidades cabíveis e da aplicação de quaisquer medidas de garantia previstas na lei tributária (Lei nº 5.172, de 1966, art. 161, caput).
+>
+> Parágrafo único. O disposto no caput não se aplica na pendência de consulta formulada pelo devedor dentro do prazo legal para pagamento do crédito (Lei nº 5.172, de 1966, art. 161, § 2º).
+>
+> (...)
+>
+> Art. 44. Nos casos de lançamento de ofício, serão aplicadas as seguintes multas: (Redação dada pela Lei nº 11.488, de 2007)
+>
+> I - de 75% (setenta e cinco por cento) sobre a totalidade ou diferença de imposto ou contribuição nos casos de falta de pagamento ou recolhimento, de falta de declaração e nos de declaração inexata; (Redação dada pela Lei nº 11.488, de 2007)
+>
+> § 1º O percentual de multa de que trata o inciso I do caput deste artigo será majorado nos casos previstos nos arts. 71, 72 e 73 da Lei nº 4.502, de 30 de novembro de 1964, independentemente de outras penalidades administrativas ou criminais cabíveis, e passará a ser de: (Redação dada pela Lei nº 14.689, de 2023)
+>
+> VI – 100% (cem por cento) sobre a totalidade ou a diferença de imposto ou de contribuição objeto do lançamento de ofício; (Incluído pela Lei nº 14.689, de 2023)
+>
+> VII – 150% (cento e cinquenta por cento) sobre a totalidade ou a diferença de imposto ou de contribuição objeto do lançamento de ofício, nos casos em que verificada a reincidência do sujeito passivo. (Incluído pela Lei nº 14.689, de 2023)
+>
+> § 1º-A. Verifica-se a reincidência prevista no inciso VII do § 1º deste artigo quando, no prazo de 2 (dois) anos, contado do ato de lançamento em que tiver sido imputada a ação ou omissão tipificada nos arts. 71, 72 e 73 da Lei nº 4.502, de 30 de novembro de 1964, ficar comprovado que o sujeito passivo incorreu novamente em qualquer uma dessas ações ou omissões. (Incluído pela Lei nº 14.689, de 2023)
+>
+> § 1º-C. A qualificação da multa prevista no § 1º deste artigo não se aplica quando: (Incluído pela Lei nº 14.689, de 2023)
+>
+> I – não restar configurada, individualizada e comprovada a conduta dolosa a que se referem os arts. 71, 72 e 73 da Lei nº 4.502, de 30 de novembro de 1964; (Incluído pela Lei nº 14.689, de 2023)
+>
+> II – houver sentença penal de absolvição com apreciação de mérito em processo do qual decorra imputação criminal do sujeito passivo; e (Incluído pela Lei nº 14.689, de 2023)
+>
+> § 2º Os percentuais de multa a que se referem o inciso I do caput e o § 1º deste artigo serão aumentados de metade, nos casos de não atendimento pela sujeito passivo, no prazo marcado, de intimação para: (Redação dada pela Lei nº 11.488, de 2007)
+>
+> I - prestar esclarecimentos; (Redação dada pela Lei nº 11.488, de 2007)
+>
+> II - apresentar os arquivos ou sistemas de que tratam os arts. 11 a 13 da Lei nº 8.218, de 29 de agosto de 1991; (Redação dada pela Lei nº 11.488, de 2007)
+>
+> III - apresentar a documentação técnica de que trata o art. 38 desta Lei. (Redação dada pela Lei nº 11.488, de 2007)
+>
+> (...)
+>
+> Art. 63. Na constituição de crédito tributário destinada a prevenir a decadência, relativo a tributo de competência da União, cuja exigibilidade houver sido suspensa na forma dos incisos IV e V do art. 151 da Lei n 5.172, de 25 de outubro de 1966, não caberá lançamento de multa de ofício. (Redação dada pela Medida Provisória nº 2.158-35, de 2001)
+>
+> § 1º O disposto neste artigo aplica-se, exclusivamente, aos casos em que a suspensão da exigibilidade do débito tenha ocorrido antes do início de qualquer procedimento de ofício a ele relativo.
+
+> [!tip]- Lupa: qual multa, quanto e quando
+> **A ideia em uma frase:** pagou atrasado por conta própria → multa de **mora** (até 20%); o fisco teve de lançar → multa de **ofício** (75%, 100% com dolo, 150% na reincidência), e as duas nunca se somam; os juros SELIC correm nos dois casos.
+> **Passo a passo:** (1) houve lançamento de ofício? Não → mora, 0,33% ao dia até 20%. (2) Sim → 75%. (3) Houve sonegação, fraude ou conluio provados e individualizados? → 100%. (4) Repetiu em 2 anos? → 150%. (5) Ignorou a intimação? → + metade. (6) Lançamento só para prevenir decadência, com exigibilidade já suspensa? → sem multa de ofício.
+> **Na prova:** cuidado com item que copie o RA, art. 725 (150% para a qualificada): pela Lei 14.689/2023, a qualificada é **100%**.
+> **O erro clássico:** cumular multa de mora com multa de ofício; aplicar 150% à primeira fraude; esquecer que a consulta no prazo suspende os juros (CTN, art. 161, § 2º).
+
+> [!info]- Ponte
+> - [[#AFRMM: não incidência, isenções e suspensão (Lei 10.893/2004, arts. 4º, 14 a 16 e 52-B; RA, art. 309)]]: o AFRMM em atraso segue a mesma Lei 9.430.
+> - [[#Fato gerador no regime suspensivo, descumprimento e transferência (RA, arts. 310 a 314)]]: juros e multa contados do registro da declaração de admissão.
+
+### Decadência, prescrição e restituição (RA, arts. 752 a 757)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Decadência:** o direito de exigir o tributo acaba em <mark>5 anos</mark>, contados (art. 752):
+  - do **1º dia do exercício seguinte** àquele em que poderia ter sido lançado (I; CTN, art. 173, I);
+  - da data em que ficar definitiva a decisão que **anulou por vício formal** o lançamento anterior (II);
+  - da **notificação de medida preparatória** indispensável ao lançamento, se anterior (§ 1º);
+  - ⚠️ na exigência de <mark style="background:rgba(255,0,0,0.25)">diferença de tributo, da data do pagamento</mark> (§ 2º).
+  - **Drawback** (§ 3º): suspensão → 1º dia do exercício seguinte ao dia posterior ao **30º dia da data-limite para exportar**; isenção → 1º dia do exercício seguinte ao **registro da DI** em que se pediu a isenção.
+- **Diferença × CTN, art. 150, § 4º:** o CTN conta a homologação do **fato gerador**; o RA, do **pagamento**. No II (e no PIS/COFINS-Importação), fato gerador e pagamento acontecem no **registro** da declaração, então o termo coincide. **No IPI** vale o CTN: o fato gerador é o **desembaraço** (segundo o PDF, p. 34).
+- **Penalidade:** direito de impor extingue-se em 5 anos <mark>da data da infração</mark> (art. 753).
+- **Restituição:** 5 anos do **pagamento indevido** ou da decisão administrativa definitiva ou judicial transitada que reformou, anulou ou rescindiu a condenação (art. 754). Negada administrativamente → <mark>2 anos</mark> para a ação anulatória (art. 757).
+- **Prescrição:** a ação de cobrança prescreve em <mark>5 anos da constituição definitiva</mark> do crédito, e a prescrição pode ser <mark>reconhecida de ofício</mark> (art. 755). **Não corre** enquanto a cobrança depender de exigência a cargo do contribuinte, nem até a autoridade ser informada diretamente da revogação de ordem judicial que suspendeu a exigência (art. 756).
+- **Lançamento para prevenir a decadência:** com tutela judicial impedindo a cobrança, o AFRFB **continua obrigado a lançar** para o prazo não correr contra a Fazenda (p. 35); sem multa de ofício (Lei 9.430, art. 63).
+
+> [!quote]- Texto literal: RA, arts. 752 a 757 (Planalto)
+> Art. 752. O direito de exigir o tributo extingue-se em cinco anos, contados (Decreto-Lei nº 37, de 1966, art. 138, caput, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 4º; e Lei nº 5.172, de 1966, art. 173, caput):
+>
+> I - do primeiro dia do exercício seguinte àquele em que poderia ter sido lançado; ou
+>
+> II - da data em que se tornar definitiva a decisão que houver anulado, por vício formal, o lançamento anteriormente efetuado.
+>
+> § 1º O direito a que se refere o caput extingue-se definitivamente com o decurso do prazo nele previsto, contado da data em que tenha sido iniciada a constituição do crédito tributário pela notificação, ao sujeito passivo, de qualquer medida preparatória indispensável ao lançamento (Lei nº 5.172, de 1966, art. 173, parágrafo único).
+>
+> § 2º Tratando-se de exigência de diferença de tributo, o prazo a que se refere o caput será contado da data do pagamento efetuado (Decreto-Lei nº 37, de 1966, art. 138, parágrafo único, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 4º).
+>
+> § 3º No regime de drawback, o termo inicial para contagem a que se refere o caput é, na modalidade de:
+>
+> I - suspensão, o primeiro dia do exercício seguinte ao dia imediatamente posterior ao trigésimo dia da data limite para exportação; e
+>
+> II - isenção, o primeiro dia do exercício seguinte à data do registro da declaração de importação na qual se solicitou a isenção.
+>
+> Art. 753. O direito de impor penalidade extingue-se em cinco anos, contados da data da infração (Decreto-Lei nº 37, de 1966, art. 139).
+>
+> Art. 754. O direito de pleitear a restituição do imposto extingue-se com o decurso do prazo de cinco anos, contados da data (Lei nº 5.172, de 1966, art. 168):
+>
+> I - do pagamento indevido; ou
+>
+> II - em que se tornar definitiva a decisão administrativa ou passar em julgado a decisão judicial que tenha reformado, anulado, revogado ou rescindido a decisão condenatória.
+>
+> Art. 755. O direito de ação para cobrança do crédito tributário prescreve em cinco anos, contados da data de sua constituição definitiva (Decreto-Lei nº 37, de 1966, art. 140, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 4º; e Lei nº 5.172, de 1966, art. 174, caput).
+>
+> Parágrafo único. A prescrição dos créditos tributários pode ser reconhecida de ofício pela autoridade aduaneira (Lei nº 11.941, de 2009, art. 53). (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> Art. 756. O prazo a que se refere o art. 755 não corre (Decreto-Lei nº 37, de 1966, art. 141, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 4º):
+>
+> I - enquanto o processo de cobrança depender de exigência a ser satisfeita pelo contribuinte; ou
+>
+> II - até que a autoridade aduaneira seja diretamente informada pela autoridade judiciária ou órgão do Ministério Público, da revogação de ordem ou decisão judicial que haja suspendido, anulado ou modificado a exigência, inclusive no caso de sobrestamento do processo.
+>
+> Art. 757. Prescreve em dois anos a ação anulatória da decisão administrativa que denegar a restituição de tributo (Lei nº 5.172, de 1966, art. 169, caput).
+
+> [!tip]- Lupa: de onde conta cada prazo de 5 anos
+> **A ideia em uma frase:** todos os prazos são de 5 anos (menos a anulatória da restituição, de 2); o que muda é o termo inicial.
+>
+> | Direito | Termo inicial |
+> | --- | --- |
+> | Lançar o tributo (regra) | 1º dia do exercício seguinte |
+> | Lançar de novo após anulação por vício formal | decisão anulatória definitiva |
+> | Lançar diferença | data do pagamento |
+> | Impor penalidade | data da infração |
+> | Pedir restituição | pagamento indevido (ou decisão que reformou a condenação) |
+> | Cobrar o crédito (prescrição) | constituição definitiva |
+> | Anular decisão que negou restituição | 2 anos da decisão |
+>
+> **Exemplo ilustrativo (sem lastro):** "o direito de impor penalidade extingue-se em cinco anos contados do primeiro dia do exercício seguinte" = **errado** (é da infração).
+> **O erro clássico:** contar a diferença do fato gerador (o RA diz pagamento) ou achar que a prescrição precisa ser alegada pelo devedor (é reconhecível de ofício).
+
+> [!info]- Ponte
+> - [[#II: restituição e compensação]]: os casos de restituição do II.
+> - [[#Drawback: prazo, fungibilidade, extinção e ICMS (RA, arts. 388 a 390 e 402-A)]]: a data-limite para exportar no drawback suspensão.
+> - [[P2 - Direito Tributário#Lançamento]]: decadência e prescrição no CTN.
+
+### Importação por conta e ordem × por encomenda
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Traço comum:** quem registra a declaração (o **importador**, pessoa jurídica) não é o destinatário final da mercadoria. Importador, **adquirente** e **encomendante** precisam de habilitação no SISCOMEX (segundo o PDF, IN RFB 1.861/2018, p. 36).
+- **Por conta e ordem:** a importadora é contratada para fazer, em seu nome, o despacho de mercadoria **comprada no exterior por outra pessoa** (o adquirente, o "importador de fato", física ou jurídica). O importador é <mark>mero mandatário, prestador de serviço</mark>; quem negocia a compra e precisa ter **capacidade econômica** é o <mark>adquirente</mark> (p. 37).
+  - Conhecimento de carga **consignado ao importador**; **fatura** identifica o **adquirente**.
+  - O importador emite nota de **entrada**, registra que a mercadoria é de terceiro e, na saída para o adquirente (destinatário obrigatório), nota de **saída** (que não é venda) e nota de **serviço** (p. 37-38).
+- **Por encomenda:** a importadora compra no exterior <mark>com recursos próprios</mark> para **revender** a encomendante predeterminado, por contrato prévio. É **revendedora**, e tanto ela quanto o encomendante precisam de capacidade econômica. O pagamento ao fornecedor é feito **só pelo importador**; adiantamentos do encomendante contam como recursos próprios (p. 38).
+- **Sujeição passiva do II:** contribuinte = **importador** (RA, art. 104, I); responsáveis solidários = adquirente (art. 106, III) e encomendante (art. 106, IV). ⚠️ <mark style="background:rgba(255,0,0,0.25)">Na CBS e no IBS a regra muda</mark>: na conta e ordem, quem promove a entrada é o **adquirente** (LC 214, art. 72, § único).
+
+
+> [!tip]- Lupa: quem compra e com que dinheiro
+> **A ideia em uma frase:** na conta e ordem, o dinheiro e a compra são do **adquirente** e o importador só presta o serviço do despacho; na encomenda, a importadora compra com **o próprio dinheiro** e depois revende.
+> **Na prova:** AFRFB 2010 (curso de formação): gabarito (E), "importador atua como mero mandatário do adquirente, sendo que este último pactua a compra internacional e dispõe de capacidade econômica". Erradas: adquirente dispensado de habilitação; adquirente tem de controlar o importador; importador é "laranja" (isso pressupõe fraude); adquirente é contribuinte do II (p. 50).
+> **O erro clássico:** chamar o adquirente ou o encomendante de **contribuinte** do II (são responsáveis solidários) ou dizer que, na encomenda, o encomendante paga o fornecedor estrangeiro.
+
+> [!info]- Ponte
+> - [[#II: sujeitos e mercadoria não identificada]]: o literal do RA, arts. 104 a 106, e as presunções de conta e ordem por uso de recursos de terceiro.
+> - [[#CBS e IBS na importação de bens materiais (LC 214/2025, arts. 63 e 65 a 78)]]: o adquirente como contribuinte na conta e ordem.
+> - [[#Prerrogativas da fiscalização: documentos, acesso e informações de terceiros (RA, arts. 18 a 22 e 24)]]: a guarda de documentos pelo adquirente por conta e ordem.
+
+### Despacho de exportação: conceito, DU-E, documentos e locais (RA, arts. 580 a 588)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Despacho de exportação:** verifica a exatidão dos dados declarados pelo exportador quanto à mercadoria, aos documentos e à legislação, <mark>com vistas ao desembaraço e à saída para o exterior</mark> (art. 580).
+- **Universalidade:** <mark>toda mercadoria destinada ao exterior, inclusive a reexportada</mark>, passa por despacho, salvo exceções da legislação (art. 581). Mercadoria nacional ou nacionalizada, a título definitivo ou não (p. 73).
+  - Pode ser **dispensada** a mercadoria **devolvida ao exterior antes do despacho de importação** (§ único).
+  - **Mala diplomática ou consular:** dispensada (art. 582). **Urna funerária:** prioritário e rito sumário, antes da saída (art. 583).
+- **DU-E** (segundo o PDF, IN RFB 1.702/2017, p. 73-75): obrigatória desde **outubro de 2018**, no **Portal Único** (PUCOMEX), no lugar da DE, da DSE e do **RE**. Documento eletrônico com informações de natureza <mark>aduaneira, administrativa, comercial, financeira, tributária, fiscal e logística</mark>.
+  - ⚠️ <mark style="background:rgba(255,0,0,0.25)">Os arts. 584 e 585 do RA (Registro de Exportação, de natureza "comercial, financeira, cambial e fiscal") estão superados</mark> pela DU-E. Item adaptado do despachante aduaneiro de 2012: "DU-E de natureza exclusivamente cambial" = **errado** (p. 83).
+  - **Declarante:** o próprio exportador (**exportação própria** ou direta) ou pessoa jurídica contratada (**por conta e ordem**, indireta, como a trading).
+- **Documento base:** a declaração de exportação (art. 586); retificação de ofício ou a pedido do exportador (art. 587).
+- **Instrução** (art. 588): <mark>1ª via da nota fiscal</mark>; via original do conhecimento e do manifesto internacional de carga <mark>só nas vias terrestre, fluvial ou lacustre</mark>; outros documentos da legislação.
+- **Locais** (segundo o PDF, p. 76): recinto alfandegado de zona primária ou secundária (porto seco); local de zona primária sob responsabilidade de operador portuário, transportador ou RFB; qualquer local autorizado, sob responsabilidade do exportador: o **despacho domiciliar**, fora de recinto aduaneiro, seguido de **trânsito aduaneiro** até a saída.
+- **Apresentação da carga** (segundo o PDF, p. 77): o registro da DU-E vincula os bens a uma **RUC** (Referência Única de Carga, <mark>única e irrepetível</mark>), controlada no módulo **CCT**. Só com a recepção da carga registrada a DU-E é apresentada para despacho. A apresentação marca o **início do procedimento fiscal** e o <mark>fim da espontaneidade</mark>: depois dela, retificar ou cancelar exige autorização da fiscalização.
+
+> [!quote]- Texto literal: RA, arts. 580 a 583 e 586 a 588 (Planalto)
+> Art. 580. Despacho de exportação é o procedimento mediante o qual é verificada a exatidão dos dados declarados pelo exportador em relação à mercadoria, aos documentos apresentados e à legislação específica, com vistas a seu desembaraço aduaneiro e a sua saída para o exterior.
+>
+> Art. 581. Toda mercadoria destinada ao exterior, inclusive a reexportada, está sujeita a despacho de exportação, com as exceções estabelecidas na legislação específica.
+>
+> Parágrafo único. A mercadoria a ser devolvida ao exterior antes de submetida a despacho de importação poderá ser dispensada do despacho de exportação, conforme disposto em ato editado pela Secretaria da Receita Federal do Brasil.
+>
+> Art. 582. Será dispensada de despacho de exportação a saída, do País, de mala diplomática ou consular, observado o disposto no art. 547 (Convenção de Viena sobre Relações Diplomáticas, Artigo 27, promulgada pelo Decreto nº 56.435, de 1965, e Convenção de Viena sobre Relações Consulares, Artigo 35, promulgada pelo Decreto nº 61.078, de 1967).
+>
+> Art. 583. O despacho de exportação de urna funerária será realizado em caráter prioritário e mediante rito sumário, antes de sua saída para o exterior, com base no respectivo conhecimento de carga ou em documento de efeito equivalente, observado, ainda, o disposto no parágrafo único do art. 548.
+>
+> (...)
+>
+> Art. 586. O documento base do despacho de exportação é a declaração de exportação.
+>
+> Parágrafo único. A Secretaria da Receita Federal do Brasil poderá estabelecer diferentes tipos e formas de apresentação da declaração de exportação, apropriados à natureza dos despachos, ou a situações específicas em relação à mercadoria ou a seu tratamento tributário.
+>
+> Art. 587. A retificação da declaração de exportação, mediante alteração das informações prestadas, ou a inclusão de outras, será feita pela autoridade aduaneira, de ofício ou a requerimento do exportador, na forma estabelecida pela Secretaria da Receita Federal do Brasil.
+>
+> Art. 588. A declaração de exportação será instruída com:
+>
+> I - a primeira via da nota fiscal;
+>
+> II - a via original do conhecimento e do manifesto internacional de carga, nas exportações por via terrestre, fluvial ou lacustre; e
+>
+> III - outros documentos exigidos na legislação específica.
+>
+> Parágrafo único. Os documentos instrutivos da declaração de exportação serão entregues à autoridade aduaneira, na forma, no prazo e nas condições estabelecidos pela Secretaria da Receita Federal do Brasil.
+
+> [!info]- Ponte
+> - [[#Empresa comercial exportadora, exportação ficta, Simples Nacional e Reintegra (RA, arts. 228 a 233)]]: a trading que exporta por conta e ordem.
+> - [[#Imposto de Exportação (RA, arts. 212 a 217)]]: o IE pago em 15 dias do registro da DU-E.
+> - [[#Trânsito aduaneiro: conceito, modalidades e beneficiários (RA, arts. 315 a 324)]]: o trânsito depois do despacho domiciliar.
+
+### Exportação: canais, conferência, desembaraço, averbação e cancelamento (RA, arts. 589 a 596)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conferência na exportação:** identificar o **exportador**, verificar a mercadoria e a correção das informações sobre natureza, classificação fiscal, quantificação e <mark>preço</mark>, e confirmar as obrigações (art. 589). Na importação, o RA fala em **valor** (art. 564). Item inédito: dar esse conceito como "despacho de exportação" = **errado**: é a **conferência** (p. 82-83).
+- **Canais da DU-E** (segundo o PDF, p. 77-78):
+
+| Canal | O que se faz |
+| --- | --- |
+| **Verde** | desembaraço automático; nenhum documento é recebido |
+| **Laranja** | exame **documental** |
+| **Vermelho** | exame documental + **verificação física** |
+
+  - ⚠️ <mark style="background:rgba(255,0,0,0.25)">Na exportação não há canal cinza nem amarelo</mark>. Com indício de irregularidade, o AFRFB pode **bloquear** a DU-E para verificação ou análise documental em qualquer fase e qualquer canal (IN 1.702, art. 58, § 2º).
+- **Verificação:** AFRFB, ou ATRFB sob supervisão dele; depositário ou transportador podem substituir o exportador (art. 590), e o acompanhamento pode ser remoto (p. 79).
+- **Desembaraço na exportação:** registro da conclusão da conferência <mark>e autorização do embarque ou da transposição de fronteira</mark> (art. 591). Divergência ou infração que **não impeça a saída** não impede o desembaraço, desde que asseguradas as provas (§ único). **Reexportação:** só depois de pagas as multas (art. 592).
+- **Averbação do embarque:** <mark>confirmação da saída</mark> da mercadoria do País (art. 593). É o **ato final** do despacho de exportação; o desembaraço é só a autorização para embarcar (p. 80).
+- **Cancelamento:** de ofício ou a pedido; <mark style="background:rgba(255,0,0,0.25)">não exime o exportador das infrações</mark> (art. 594). Pela IN 1.702, art. 69 (segundo o PDF, p. 81-82): **automático** se passarem **15 dias** do registro sem apresentação da carga; pelo declarante ou exportador, na desistência ou em erro insanável; pela fiscalização, de ofício ou a pedido.
+- **Simplificação:** a RFB pode autorizar procedimentos simplificados e o **embarque antes do registro** da declaração (art. 595). As normas da importação aplicam-se, no que couber, à exportação (art. 596).
+- **Situações especiais** (segundo o PDF, IN 1.702, arts. 83 e 95 a 106, p. 80-81):
+  - **despacho fracionado:** carga grande dividida em lotes, com <mark>uma única DU-E</mark>, desembaraço ao final e um registro no CCT por embarque. "Tantas DU-E quanto os embarques" = **errado** (p. 83-84);
+  - **embarque antecipado** (embarque parcelado de longa duração; granel aquaviário fora de contêiner);
+  - **despacho posterior à saída** (ex.: combustível para embarcação);
+  - **exportação de bem que fica no País** (exportação ficta e depósito alfandegado certificado).
+
+> [!quote]- Texto literal: RA, arts. 589 a 596 (Planalto)
+> Art.589. A conferência aduaneira na exportação tem por finalidade identificar o exportador, verificar a mercadoria e a correção das informações relativas a sua natureza, classificação fiscal, quantificação e preço, e confirmar o cumprimento de todas as obrigações, fiscais e outras, exigíveis em razão da exportação.
+>
+> Parágrafo único. A fim de determinar o tipo e a amplitude do controle a ser efetuado na conferência aduaneira, serão adotados canais de seleção (Norma Relativa ao Despacho Aduaneiro de Mercadorias, Artigos 64 e 65, aprovada pela Decisão CMC n 50, de 2004, e internalizada pelo Decreto n 6.870, de 2009). (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> Art. 590. A verificação da mercadoria, no curso da conferência aduaneira ou em outra ocasião, será realizada por Auditor-Fiscal da Receita Federal do Brasil, ou sob a sua supervisão, por Analista-Tributário, na presença do viajante, do exportador ou de seus representantes (Decreto-Lei nº 37, de 1966, art. 50, caput, com a redação dada pela Lei n 12.350, de 2010, art. 40).
+>
+> § 1º Na hipótese de mercadoria depositada em recinto alfandegado, a verificação poderá ser realizada na presença do depositário ou de seus prepostos, dispensada a exigência da presença do exportador (Decreto-Lei nº 37, de 1966, art. 50, § 1º, com a redação dada pela Lei nº 10.833, de 2003, art. 77).
+>
+> § 2º A verificação de bagagem ou de outra mercadoria que esteja sob a responsabilidade do transportador poderá ser realizada na presença deste ou de seus prepostos, dispensada a exigência da presença do viajante ou do exportador (Decreto-Lei nº 37, de 1966, art. 50, § 2º, com a redação dada pela Lei nº 10.833, de 2003, art. 77).
+>
+> § 3º Nas hipóteses dos §§ 1º e 2o, o depositário e o transportador, ou seus prepostos, representam o viajante ou o exportador, para efeitos de identificação, quantificação e descrição da mercadoria verificada (Decreto-Lei nº 37, de 1966, art. 50, § 3º, com a redação dada pela Lei nº 10.833, de 2003, art. 77).
+>
+> Art. 591. Desembaraço aduaneiro na exportação é o ato pelo qual é registrada a conclusão da conferência aduaneira, e autorizado o embarque ou a transposição de fronteira da mercadoria.
+>
+> Parágrafo único. Constatada divergência ou infração que não impeça a saída da mercadoria do País, o desembaraço será realizado, sem prejuízo da formalização de exigências, desde que assegurados os meios de prova necessários.
+>
+> Art. 592. A mercadoria a ser reexportada somente será desembaraçada após o pagamento das multas a que estiver sujeita (Decreto-Lei nº 37, de 1966, art. 71, § 6º, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 1º).
+>
+> Art. 593. A averbação do embarque consiste na confirmação da saída da mercadoria do País.
+>
+> Art. 594. A autoridade aduaneira poderá cancelar declaração de exportação já registrada, de ofício ou a pedido do exportador, observadas as condições estabelecidas em ato normativo da Secretaria da Receita Federal do Brasil (Norma Relativa ao Despacho Aduaneiro de Mercadorias, Artigo 54, item 1, aprovada pela Decisão CMC nº 50, de 2004, e internalizada pelo Decreto nº 6.870, de 2009). (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> Parágrafo único. O cancelamento da declaração não exime o exportador da responsabilidade por eventuais infrações (Norma Relativa ao Despacho Aduaneiro de Mercadorias, Artigo 54, item 2, aprovada pela Decisão CMC nº 50, de 2004, e internalizada pelo Decreto nº 6.870, de 2009). (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> Art. 595. Poderá ser autorizado, em ato normativo da Secretaria da Receita Federal do Brasil (Decreto-Lei nº 37, de 1966, art. 52, caput, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º):
+>
+> I - a adoção de procedimentos para simplificação do despacho de exportação; e
+>
+> II - o embarque da mercadoria ou a sua saída do território aduaneiro antes do registro da declaração de exportação.
+>
+> Art. 596. Aplicam-se ao despacho de exportação, no que couber, as normas estabelecidas para o despacho de importação (Decreto-Lei nº 1.578, de 1977, art. 8º).
+
+> [!tip]- Lupa: importação × exportação no despacho
+>
+> | | Importação | Exportação |
+> | --- | --- | --- |
+> | Declaração | DI / DUIMP | DU-E |
+> | Início | registro da declaração | registro da DU-E; procedimento fiscal com a apresentação da carga |
+> | Canais | verde, amarelo, vermelho, cinza | verde, laranja, vermelho |
+> | Conferência verifica | ... valor | ... **preço** |
+> | Desembaraço | registra a conclusão da conferência | idem **+ autoriza o embarque** |
+> | Ato final | **desembaraço** | **averbação** (confirmação da saída) |
+>
+> **Na prova:** AFRFB 2000 (ESAF): ato final da importação e da exportação = "desembaraço aduaneiro (1) e averbação de embarque ou de transposição de fronteira (2)" (p. 84). Ajudante de despachante 2018: declarante, despacho domiciliar e averbação certos; "RUC **reutilizável**" errado (é única e irrepetível) (p. 88).
+> **O erro clássico:** dizer que a mercadoria está exportada com o desembaraço, trazer o canal cinza (ou o amarelo) para a DU-E, ou registrar uma DU-E por lote no despacho fracionado.
+
+> [!info]- Ponte
+> - [[#Conferência aduaneira: finalidade, canais, locais e verificação (RA, arts. 564 a 569)]]: os quatro canais da importação.
+> - [[#Depósito alfandegado certificado (RA, arts. 493 a 498)]]: mercadoria considerada exportada sem sair do País.
+
+### Casos especiais I: entorpecentes, fumo, marcas, direito autoral e simulacros de armas (RA, arts. 597 a 611 e 637)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Ideia geral:** os arts. 597 a 636-A do RA trazem controles **extrafiscais** sobre mercadorias específicas, quase sempre com **anuência de outro órgão** (p. 95). Não precisa decorar todos; a banca cobra o detalhe proibido e o órgão.
+- **Entorpecentes:** importação, exportação, reexportação, transporte e cessão de **produtos químicos** que sirvam de insumo para drogas ficam sob controle; as partes precisam de **licença de funcionamento** e, nos casos da portaria, de <mark>autorização prévia da Polícia Federal</mark> (art. 597). Drogas sob controle do Ministério da Saúde dependem de licença (art. 598).
+- **Cigarros** (NCM 2402.20.00):
+  - importação <mark>só por empresa com registro especial na RFB</mark> (art. 599, § único); a RFB pode exigir o mesmo registro para outros produtos (art. 637);
+  - ⚠️ <mark style="background:rgba(255,0,0,0.25)">vedada a importação de marca que não seja comercializada no país de origem</mark> (art. 600);
+  - no desembaraço, confere-se marca, selo com CNPJ e preço de varejo, quantidade autorizada e informações em português (art. 601);
+  - os destinados à **exportação** <mark>não podem ser vendidos nem expostos à venda no País</mark> e levam o CNPJ do fabricante na embalagem; para a América do Sul e a América Central (inclusive Caribe), a expressão "Somente para exportação - proibida a venda no Brasil" (art. 603).
+- **Marcas falsificadas** (Lei 9.279/1996): produtos com marca **falsificada, alterada ou imitada**, ou com **falsa indicação de procedência**, podem ser <mark>retidos de ofício ou a requerimento</mark> na conferência (art. 605). O titular é notificado e tem <mark>10 dias úteis</mark> para apresentar queixa e pedir a **apreensão judicial** (art. 606).
+  - ⚠️ Sem notícia de medida judicial nesse prazo, o <mark style="background:rgba(255,0,0,0.25)">despacho pode prosseguir</mark>, cumpridas as demais condições (art. 607).
+  - O titular que suspeitar de importação ou exportação de contrafeito pode pedir a retenção (art. 608).
+  - Segundo o PDF, na prática a RFB costuma aplicar o **perdimento** por característica essencial falsificada (RA, art. 689, VIII e XIX) (p. 96).
+- **Direito autoral:** fonogramas, livros e obras audiovisuais, importados ou a exportar, devem ter <mark>selos ou sinais de identificação</mark> (art. 609); havendo indício de violação, aplica-se o rito dos arts. 606 a 608 (art. 610).
+- **Brinquedos, réplicas e simulacros de armas de fogo** que com elas se possam confundir: <mark>importação vedada</mark>, salvo para instrução, adestramento ou coleção de usuário autorizado, nas condições do Comando do Exército (art. 611).
+
+> [!quote]- Texto literal: RA, arts. 597, 599, 600, 603, 605 a 607 e 611 (Planalto)
+> Art. 597. Estão sujeitos a controle e fiscalização, na forma prevista neste artigo, observado o disposto na legislação específica, a importação, a exportação, a reexportação, o transporte, a distribuição, a transferência e a cessão de produtos químicos que possam ser utilizados como insumo na elaboração de substâncias entorpecentes, psicotrópicas ou que determinem dependência física ou psíquica (Lei nº 10.357, de 27 de dezembro de 2001, art. 1º, caput).
+>
+> (...)
+>
+> Art. 599. A importação de cigarros classificados no código 2402.20.00 da Nomenclatura Comum do Mercosul será efetuada com observância do disposto nesta Seção, sem prejuízo de outras exigências, inclusive quanto à comercialização do produto, previstas em legislação específica (Lei nº 9.532, de 1997, art. 45).
+>
+> Parágrafo único. A importação a que se refere o caput será efetuada exclusivamente por empresas que mantiverem registro especial na Secretaria da Receita Federal do Brasil (Decreto-Lei nº 1.593, de 21 de dezembro de 1977, art. 1º, caput e § 3º, com a redação dada pela Medida Provisória nº 2.158-35, de 2001, art. 32).
+>
+> Art. 600. É vedada a importação de cigarros de marca que não seja comercializada no país de origem (Lei nº 9.532, de 1997, art. 46).
+>
+> (...)
+>
+> Art. 603. Os cigarros destinados à exportação não poderão ser vendidos nem expostos à venda no País, sendo o fabricante obrigado a imprimir, tipograficamente ou por meio de etiqueta, nas embalagens de cada maço ou carteira de vinte unidades, bem como nos pacotes e em outros envoltórios que as contenham, em caracteres visíveis, o número do Cadastro Nacional da Pessoa Jurídica (Decreto-Lei nº 1.593, de 1977, art. 12, caput, com a redação dada pela Medida Provisória nº 2.158-35, de 2001, art. 32).
+>
+> § 1º As embalagens de apresentação dos cigarros destinados a países da América do Sul e da América Central, inclusive Caribe, deverão conter, sem prejuízo da exigência de que trata o caput, a expressão “Somente para exportação - proibida a venda no Brasil”, admitida sua substituição por dizeres com exata correspondência em outro idioma (Decreto-Lei nº 1.593, de 1977, art. 12, § 1º, com a redação dada pela Medida Provisória nº 2.158-35, de 2001, art. 32).
+>
+> § 2º O disposto no § 1º também se aplica às embalagens destinadas a venda, para consumo ou revenda, em embarcações ou aeronaves em tráfego internacional, inclusive por meio de ship´s chandler (Decreto-Lei nº 1.593, de 1977, art. 12, § 2º, com a redação dada pela Medida Provisória nº 2.158-35, de 2001, art. 32).
+>
+> § 3º As disposições relativas à rotulagem ou marcação de produtos previstas na legislação específica não se aplicam aos cigarros destinados à exportação (Decreto-Lei nº 1.593, de 1977, art. 12, § 3º, com a redação dada pela Medida Provisória nº 2.158-35, de 2001, art. 32).
+>
+> § 4º O disposto neste artigo não exclui as exigências referentes a selo de controle (Decreto-Lei nº 1.593, de 1977, art. 12, § 4º, com a redação dada pela Medida Provisória nº 2.158-35, de 2001, art. 32).
+>
+> (...)
+>
+> Art. 605. Poderão ser retidos, de ofício ou a requerimento do interessado, pela autoridade aduaneira, no curso da conferência aduaneira, os produtos assinalados com marcas falsificadas, alteradas ou imitadas, ou que apresentem falsa indicação de procedência (Lei nº 9.279, de 14 de maio de 1996, art. 198).
+>
+> Art. 606. Após a retenção de que trata o art. 605, a autoridade aduaneira notificará o titular dos direitos da marca para que, no prazo de dez dias úteis da ciência, promova, se for o caso, a correspondente queixa e solicite a apreensão judicial das mercadorias (Lei nº 9.279, de 1996, art. 199, e Acordo sobre Aspectos dos Direitos de Propriedade Intelectual Relacionados ao Comércio, Artigo 55, aprovado pelo Decreto Legislativo nº 30, de 1994, e promulgado pelo Decreto nº 1.355, de 1994).
+>
+> § 1º O titular dos direitos da marca poderá, em casos justificados, solicitar que seja prorrogado o prazo estabelecido no caput uma única vez, por igual período (Acordo sobre Aspectos dos Direitos de Propriedade Intelectual Relacionados ao Comércio, Artigo 55, aprovado pelo Decreto Legislativo nº 30, de 1994, e promulgado pelo Decreto nº 1.355, de 1994).
+>
+> § 2º No caso de falsificação, alteração ou imitação de armas, brasões ou distintivos oficiais nacionais, estrangeiros ou internacionais, sem a necessária autorização, a autoridade aduaneira promoverá a devida representação fiscal para fins penais, conforme modelo estabelecido pela Secretaria da Receita Federal do Brasil (Lei nº 9.279, de 1996, art. 191).
+>
+> Art. 607. Se a autoridade aduaneira não tiver sido informada, no prazo a que se refere o art. 606, de que foram tomadas pelo titular da marca as medidas cabíveis para apreensão judicial das mercadorias, o despacho aduaneiro destas poderá ter prosseguimento, desde que cumpridas as demais condições para a importação ou exportação (Acordo sobre Aspectos dos Direitos de Propriedade Intelectual Relacionados ao Comércio, Artigo 55, aprovado pelo Decreto Legislativo nº 30, de 1994, e promulgado pelo Decreto nº 1.355, de 1994).
+>
+> (...)
+>
+> Art. 611. É vedada a importação de brinquedos, réplicas e simulacros de armas de fogo, que com estas se possam confundir (Lei nº 10.826, de 22 de dezembro de 2003, art. 26, caput).
+>
+> Parágrafo único. Excetuam-se da proibição referida no caput as réplicas e os simulacros destinados à instrução, ao adestramento, ou à coleção de usuário autorizado, nas condições fixadas pelo Comando do Exército (Lei nº 10.826, de 2003, art. 26, parágrafo único).
+
+> [!info]- Ponte
+> - [[#Conferência aduaneira: finalidade, canais, locais e verificação (RA, arts. 564 a 569)]]: a retenção acontece no curso da conferência.
+> - [[#Desembaraço, entrega da mercadoria e cancelamento da declaração (RA, arts. 571 a 577)]]: mercadoria sob controle especial só é desembaraçada depois de cumprida a exigência (art. 572).
+
+### Casos especiais II: bens sensíveis, saúde, energia, fauna, patrimônio cultural, diamantes e resíduos (RA, arts. 612 a 636-A)
+- [ ] status [dom:: 0] [peso:: 2]
+
+| Mercadoria | Regra | Órgão / consequência |
+| --- | --- | --- |
+| **Bens sensíveis** (uso duplo; área nuclear, química e biológica) | **exportação** depende de autorização prévia (art. 612) | Ministério da Ciência e Tecnologia |
+| **Materiais nucleares** | importação e exportação dependem de autorização (art. 613); idem a exportação de produto com elemento nuclear junto de substância de maior valor (art. 614) | **CNEN** |
+| **Medicamentos, insumos farmacêuticos, cosméticos, saneantes** | só empresas autorizadas pelo Ministério da Saúde e licenciadas pelo órgão sanitário (art. 615) | Ministério da Saúde |
+| **OGM** | importação e exportação após autorização ou nas normas (art. 616) | **CTNBio** |
+| **Biodiesel** | importação só por sociedade brasileira autorizada pela ANP **e** com **registro especial** na RFB (art. 617), cancelável (art. 618) | ANP + RFB |
+| **Gás natural** | empresa ou consórcio brasileiro com sede no País, com autorização (art. 618-A) | RA: Ministério de Minas e Energia; PDF: ANP |
+| **Agrotóxicos** | só com registro prévio em órgão federal (art. 619); <mark style="background:rgba(255,0,0,0.25)">DDT: importação, exportação e armazenamento proibidos</mark> (art. 619-A) | saúde, meio ambiente e agricultura |
+| **Fauna silvestre** | introdução no País só com parecer técnico e licença (art. 620); <mark style="background:rgba(255,0,0,0.25)">exportação de peles e couros de anfíbios e répteis em bruto proibida</mark> (art. 621); transporte de animais silvestres para o exterior com guia de trânsito (art. 622) | Ministério do Meio Ambiente |
+| **Espécies aquáticas** (ornamentais e aquicultura) | importação depende de permissão (art. 623); segundo o PDF, do IBAMA no licenciamento | órgão competente |
+| **Cavalos reprodutores importados** | exportação proibida, <mark>salvo 3 anos consecutivos</mark> no País como reprodutores (art. 624) | — |
+| **Equídeos temporários** (turfe, hipismo, polo, feiras, circo) | saem em até <mark>60 dias</mark> do fim do evento; podem ficar por importação regular (art. 625) | — |
+| **Objetos arqueológicos, pré-históricos, numismáticos ou artísticos** | saída só com licença expressa (art. 626); sem ela, **apreensão sumária** (art. 627) | **IPHAN** |
+| **Obras de arte e ofícios até o fim da monarquia** (e as de Portugal incorporadas no período colonial e imperial; e as estrangeiras que retratem o Brasil) | saída proibida, salvo autorização excepcional (art. 628); tentativa → **apreensão** em nome da União (art. 629) | Ministério da Cultura |
+| **Livros e acervos dos séculos XVI a XIX** sobre o Brasil; periódicos com mais de **10 anos**; partituras antigas | saída proibida, salvo autorização (art. 631); infração → apreensão (art. 632) | Ministério da Cultura |
+| **Diamantes brutos** (SH 7102.10, 7102.21 e 7102.31, segundo o PDF) | importação e exportação dependem do <mark>Certificado do Processo de Kimberley</mark> (art. 633); proibidas com país não participante (art. 634); a RFB examina e manuseia os lotes (art. 636) | certificado: RA diz **DNPM**, hoje **ANM** (segundo o PDF) |
+| **Resíduos sólidos perigosos e rejeitos** | <mark style="background:rgba(255,0,0,0.25)">importação proibida</mark>, ainda que para tratamento, reforma, reúso ou recuperação (art. 636-A) | — |
+
+- O controle sobre diamantes brutos visa impedir o financiamento de grupos rebeldes em países africanos (Serra Leoa, Angola, Libéria, segundo o PDF, p. 99).
+
+> [!quote]- Texto literal: RA, arts. 612 a 614, 619-A, 621, 624 a 627, 633, 634 e 636-A (Planalto)
+> Art. 612. Dependerá de prévia autorização do Ministério da Ciência e Tecnologia a exportação de bem constante das listas de bens sensíveis (Lei nº 9.112, de 10 de outubro de 1995, art. 3º, inciso I; Lei nº 9.649, de 27 de maio de 1998, art. 14, inciso II, alínea “g”, com a redação dada pela Medida Provisória nº 2.216-37, de 31 de agosto de 2001, art. 1º; e Lei nº 10.683, de 28 de maio de 2003, art. 27, inciso IV, alínea “g”).
+>
+> Art. 613. A importação e a exportação de materiais nucleares dependerá de autorização da Comissão Nacional de Energia Nuclear (Lei nº 6.189, de 16 de dezembro de 1974, art. 11).
+>
+> Art. 614. A exportação de produtos que contenham elementos nucleares em coexistência com outros elementos ou substâncias de maior valor econômico dependerá de autorização da Comissão Nacional de Energia Nuclear (Lei nº 6.189, de 1974, art. 17).
+>
+> (...)
+>
+> Art. 619-A. É proibida a importação, a exportação e o armazenamento de diclorodifeniltricloretano (DDT) (Lei nº 11.936, de 14 de maio de 2009, art. 1º). (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> (...)
+>
+> Art. 621. É proibida a exportação de peles e couros de anfíbios e répteis, em bruto (Lei nº 5.197, de 1967, art. 18).
+>
+> (...)
+>
+> Art. 624. É proibida a exportação de cavalos importados para fins de reprodução, salvo quando tiverem permanecido no País, como reprodutores, durante o prazo mínimo de três anos consecutivos (Lei nº 7.291, de 19 de dezembro de 1984, art. 20, § 1º).
+>
+> Art. 625. Os eqüídeos importados, em caráter temporário, para participação em competições turfísticas, de hipismo e pólo, exposições e feiras, e espetáculos circenses, deixarão o País no prazo máximo de sessenta dias, contados do término do respectivo evento, sendo facultada sua permanência definitiva, mediante processo regular de importação (Lei nº 7.291, de 1984, art. 20, § 2º).
+>
+> (...)
+>
+> Art. 626. Nenhum objeto que apresente interesse arqueológico ou pré-histórico, numismático ou artístico poderá ser transferido para o exterior, sem licença expressa do Instituto do Patrimônio Histórico e Artístico Nacional (Lei nº 3.924, de 26 de julho de 1961, art. 20).
+>
+> Art. 627. A inobservância do previsto no art. 626 implicará apreensão sumária do objeto a ser transferido, sem prejuízo das demais penalidades a que estiver sujeito o responsável (Lei nº 3.924, de 1961, art. 21, caput).
+>
+> (...)
+>
+> Art. 633. A importação e a exportação de diamantes brutos dependem de apresentação do Certificado do Processo de Kimberley, em conformidade com as exigências estabelecidas no Processo de Kimberley (Lei nº 10.743, de 9 de outubro de 2003, arts. 1o, caput, 6º, caput, e 7º).
+>
+> Art. 634. São proibidas as atividades de importação e exportação de diamantes brutos originários de países não-participantes do Processo de Kimberley (Lei nº 10.743, de 2003, art. 3º, caput).
+>
+> (...)
+>
+> Art. 636-A. É proibida a importação de resíduos sólidos perigosos e rejeitos, bem como de resíduos sólidos cujas características causem dano ao meio ambiente, à saúde pública e animal ou à sanidade vegetal, ainda que para tratamento, reforma, reuso, reutilização ou recuperação (Lei nº 12.305, de 2 de agosto de 2010, art. 49). (Incluído pelo Decreto nº 8.010, de 2013)
+
+> [!tip]- Lupa: o que a banca troca nos casos especiais
+> **A ideia em uma frase:** cada caso tem um **verbo** (importar, exportar, sair) e um **órgão**; a pegadinha troca um deles ou inverte a exceção.
+> **Passo a passo:** (1) o controle é na entrada, na saída ou nas duas? Bens sensíveis: só **exportação**; fauna silvestre: **introdução**; patrimônio cultural: **saída**; diamantes e nucleares: as duas. (2) Quem autoriza? MCT, CNEN, CTNBio, IPHAN, Ministério da Cultura, PF. (3) Qual a exceção? Cavalos: 3 anos; equídeos de evento: 60 dias; couros: proibido **em bruto**.
+> **Na prova:** inéditas do PDF: "é proibida a exportação de peles e couros de anfíbios e répteis, **exceto** em bruto" = **errado**; "importação e exportação de diamantes brutos dependem do Certificado de Kimberley" = **certo** (p. 101).
+> **O erro clássico:** pôr o IPHAN no lugar do Ministério da Cultura (obras até a monarquia e livros antigos) ou vice-versa; achar que o DDT só não pode ser importado (também não pode ser exportado nem armazenado).
+
+> [!info]- Ponte
+> - [[#Desembaraço, entrega da mercadoria e cancelamento da declaração (RA, arts. 571 a 577)]]: devolução ou destruição de mercadoria nociva (art. 574), ao lado da proibição de resíduos (art. 636-A).
+
+### Revisão aduaneira (RA, art. 638)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito:** ato pelo qual se apura, <mark>após o desembaraço aduaneiro</mark>, a regularidade do pagamento dos impostos e demais gravames, da aplicação de **benefício fiscal** e da exatidão das informações do importador (declaração de importação) ou do exportador (declaração de exportação) (art. 638).
+- **Por que existe:** o II e o IE são lançados **por homologação**; o fisco tem 5 anos para revisar e, se for o caso, lançar a diferença (p. 102-103).
+- **Prazos:**
+  - o crédito apurado na revisão segue os prazos de decadência (art. 752) e de penalidade (art. 753) (§ 1º);
+  - a revisão deve estar concluída em <mark>5 anos contados do registro da declaração</mark> de importação ou do registro de exportação (hoje, da DU-E) (§ 2º);
+  - considera-se concluída na data da <mark>ciência ao interessado</mark> da exigência do crédito (§ 3º).
+- ⚠️ <mark style="background:rgba(255,0,0,0.25)">O prazo conta do registro, não do desembaraço</mark>. A penalidade apurada na revisão segue os 5 anos **da infração** (art. 753) (p. 103).
+
+> [!quote]- Texto literal: RA, art. 638 (Planalto)
+> Art. 638. Revisão aduaneira é o ato pelo qual é apurada, após o desembaraço aduaneiro, a regularidade do pagamento dos impostos e dos demais gravames devidos à Fazenda Nacional, da aplicação de benefício fiscal e da exatidão das informações prestadas pelo importador na declaração de importação, ou pelo exportador na declaração de exportação (Decreto-Lei nº 37, de 1966, art. 54, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º; e Decreto-Lei nº 1.578, de 1977, art. 8º).
+>
+> § 1º Para a constituição do crédito tributário, apurado na revisão, a autoridade aduaneira deverá observar os prazos referidos nos arts. 752 e 753.
+>
+> § 2º A revisão aduaneira deverá estar concluída no prazo de cinco anos, contados da data:
+>
+> I - do registro da declaração de importação correspondente (Decreto-Lei nº 37, de 1966, art. 54, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º); e
+>
+> II - do registro de exportação.
+>
+> § 3º Considera-se concluída a revisão aduaneira na data da ciência, ao interessado, da exigência do crédito tributário apurado.
+
+> [!tip]- Lupa: revisão × conferência
+> **A ideia em uma frase:** a conferência acontece **durante** o despacho e termina no desembaraço; a revisão acontece **depois** do desembaraço, dentro dos 5 anos.
+> **Passo a passo:** (1) a mercadoria já foi desembaraçada? Sim → revisão. (2) Achou diferença de tributo? → lançamento de ofício, com multa de ofício. (3) Prazo: 5 anos do registro da declaração; a revisão termina quando o interessado toma ciência da exigência.
+> **Na prova:** inédita do PDF: "a revisão aduaneira deve estar concluída no prazo de cinco anos contados do **desembaraço** da DUIMP" = **errado** (conta do **registro**) (p. 103).
+> **O erro clássico:** contar do desembaraço, ou achar que a revisão só alcança tributos (alcança também benefício fiscal e exatidão das informações).
+
+> [!info]- Ponte
+> - [[#Decadência, prescrição e restituição (RA, arts. 752 a 757)]]: os prazos que o § 1º manda observar.
+> - [[#Lançamento dos tributos na importação (RA, arts. 744 e 745)]]: a diferença apurada na revisão é lançada de ofício.
+
+### Atividades relacionadas ao despacho, representação e despachante aduaneiro (RA, arts. 808 a 810)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Atividades relacionadas ao despacho** (art. 808), na importação, na exportação ou na internação, inclusive bagagem, por qualquer via:
+  - I. preparar, dar entrada, acompanhar e apresentar documentos;
+  - II. **subscrever** documentos, inclusive termos de responsabilidade;
+  - III. tomar ciência e receber intimações, autos de infração, decisões e outros atos;
+  - IV. <mark>acompanhar a verificação</mark> na conferência, inclusive a retirada de amostras;
+  - V. <mark>receber mercadorias desembaraçadas</mark>.
+  - O mandatário só assina **termo de responsabilidade** em garantia de obrigação tributária ou pedido de **restituição ou compensação** com <mark>cláusula expressa específica</mark> do mandato (§ 1º).
+- **Quem pode representar** o importador, o exportador ou outro interessado (art. 809):
+  - **pessoa jurídica de direito privado:** dirigente ou empregado com **vínculo exclusivo**, <mark>munido de mandato com plenos poderes</mark>, sem cláusula que exclua a responsabilidade do outorgante;
+  - **órgão público, missão diplomática, repartição consular ou organismo internacional:** funcionário ou servidor especialmente designado;
+  - **Regime de Tributação Unificada:** empresário, sócio ou pessoa física nomeada pelo habilitado;
+  - **pessoa física:** o próprio interessado; na remessa postal ou bens de viajante, mandatário de pessoa física residente;
+  - **despachante aduaneiro:** <mark>em qualquer caso</mark>.
+  - No trânsito aduaneiro, o transportador ou o operador de transporte beneficiário equipara-se a interessado (§ 1º). Importar e exportar exige **habilitação** prévia do responsável legal da PJ e **credenciamento** das pessoas físicas que atuam em nome dela (§ 2º).
+- **Despachante aduaneiro** (art. 810): só a **pessoa física** inscrita no Registro de Despachantes Aduaneiros da RFB. Requisitos (§ 1º):
+  - <mark>2 anos de inscrição no Registro de Ajudantes</mark>;
+  - nenhuma condenação transitada em julgado a pena privativa de liberdade;
+  - quitação eleitoral e, se for o caso, militar;
+  - maioridade civil e **nacionalidade brasileira**;
+  - nível médio;
+  - aprovação em exame de qualificação técnica.
+  - O **ajudante** cumpre os mesmos requisitos, menos os 2 anos e o exame (§ 4º).
+- **Outras regras do art. 810:**
+  - **honorários:** contratados livremente (§ 2º);
+  - **inscrição:** pelo chefe da unidade da RFB com jurisdição aduaneira sobre o **domicílio do requerente** (§ 3º);
+  - **sem vínculo funcional** com a administração (§ 9º);
+  - ⚠️ <mark style="background:rgba(255,0,0,0.25)">vedado a quem exerce cargo, emprego ou função pública</mark> (§ 10).
+- **Ajudante de despachante:** pode estar tecnicamente subordinado a um despachante. O RA lista os incisos **I, IV, V e VI** do art. 808 (§ 5º), mas o VI foi revogado; o PDF fala em **I, IV e V** (p. 106). Não pode subscrever documentos (II) nem receber intimações (III).
+
+> [!quote]- Texto literal: RA, arts. 808 a 810 (Planalto)
+> Art. 808. São atividades relacionadas ao despacho aduaneiro de mercadorias, inclusive bagagem de viajante, na importação, na exportação ou na internação, transportadas por qualquer via, as referentes a:
+>
+> I - preparação, entrada e acompanhamento da tramitação e apresentação de documentos relativos ao despacho aduaneiro;
+>
+> II - subscrição de documentos relativos ao despacho aduaneiro, inclusive termos de responsabilidade;
+>
+> III - ciência e recebimento de intimações, de notificações, de autos de infração, de despachos, de decisões e de outros atos e termos processuais relacionados com o procedimento de despacho aduaneiro;
+>
+> IV - acompanhamento da verificação da mercadoria na conferência aduaneira, inclusive da retirada de amostras para assistência técnica e perícia;
+>
+> V - recebimento de mercadorias desembaraçadas;
+>
+> § 1º Somente mediante cláusula expressa específica do mandato poderá o mandatário subscrever termo de responsabilidade em garantia do cumprimento de obrigação tributária, ou pedidos de restituição de indébito ou de compensação. (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> § 2º A Secretaria da Receita Federal do Brasil poderá dispor sobre outras atividades relacionadas ao despacho aduaneiro de mercadorias.
+>
+> Art. 809. Poderá representar o importador, o exportador ou outro interessado, no exercício das atividades referidas no art. 808, bem assim em outras operações de comércio exterior (Decreto-Lei nº 2.472, de 1988, art. 5º, caput e § 1º):
+>
+> I - o dirigente ou empregado com vínculo empregatício exclusivo com o interessado, munido de mandato que lhe outorgue plenos poderes para o mister, sem cláusulas excludentes da responsabilidade do outorgante mediante ato ou omissão do outorgado, no caso de operações efetuadas por pessoas jurídicas de direito privado;
+>
+> II - o funcionário ou servidor, especialmente designado, no caso de operações efetuadas por órgão da administração pública direta ou autárquica, federal, estadual ou municipal, missão diplomática ou repartição consular de país estrangeiro ou representação de órgãos internacionais;
+>
+> II-A - o empresário, o sócio da sociedade empresária ou pessoa física nomeada pelo habilitado, nos casos de importações ao amparo do regime de que trata o art. 102-A (Lei nº 11.898, de 2009, art. 7º, § 2º); (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> III - o próprio interessado, no caso de operações efetuadas por pessoas físicas; (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> III-A - o mandatário de pessoa física residente no País, nos casos de remessa postal internacional, ou bens de viajante; e (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> IV - o despachante aduaneiro, em qualquer caso.
+>
+> § 1º Nos despachos relativos ao regime de trânsito aduaneiro, o transportador ou o operador de transporte, quando forem beneficiários, equiparam-se a interessado. (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> § 2º As operações de importação e exportação dependem de prévia habilitação do responsável legal da pessoa jurídica interessada, bem como do credenciamento das pessoas físicas que atuarão em seu nome no exercício dessas atividades, de conformidade com o estabelecido pela Secretaria da Receita Federal do Brasil. (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> Art. 810. O exercício da profissão de despachante aduaneiro somente será permitido à pessoa física inscrita no Registro de Despachantes Aduaneiros, mantido pela Secretaria da Receita Federal do Brasil (Decreto-Lei nº 2.472, de 1988, art. 5º, § 3º).
+>
+> § 1º A inscrição no registro a que se refere o caput será feita, a pedido do interessado, atendidos os seguintes requisitos:
+>
+> I - comprovação de inscrição há pelo menos dois anos no Registro de Ajudantes de Despachantes Aduaneiros, mantido pela Secretaria da Receita Federal do Brasil;
+>
+> II - ausência de condenação, por decisão transitada em julgado, à pena privativa de liberdade;
+>
+> III - inexistência de pendências em relação a obrigações eleitorais e, se for o caso, militares;
+>
+> IV - maioridade civil;
+>
+> IV-A - nacionalidade brasileira; (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> V - formação de nível médio; e
+>
+> VI - aprovação em exame de qualificação técnica.
+>
+> § 2º Na execução das atividades referidas no art. 809, o despachante aduaneiro poderá contratar livremente seus honorários profissionais (Decreto-Lei nº 2.472, de 1988, art. 5º, § 2º).
+>
+> § 3º A competência para a inscrição nos registros a que se referem o caput e o inciso I do § 1º será do chefe da unidade da Secretaria da Receita Federal do Brasil com jurisdição aduaneira sobre o domicílio do requerente. (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> § 4º Para inscrição no Registro de Ajudante de Despachantes Aduaneiros, o interessado deverá atender somente os requisitos estabelecidos nos incisos II a V do § 1º.
+>
+> § 5º Os ajudantes de despachantes aduaneiros poderão estar tecnicamente subordinados a um despachante aduaneiro e exercer as atividades relacionadas nos incisos I, IV, V e VI do art. 808.
+>
+> § 6º Compete à Secretaria da Receita Federal do Brasil: (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> I - editar as normas necessárias à implementação do disposto neste artigo; e (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> II - dar publicidade, em relação aos despachantes aduaneiros e ajudantes inscritos, das seguintes informações: (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> § 9º A aplicação do disposto neste artigo não caracterizará, em nenhuma hipótese, qualquer vinculação funcional entre os despachantes aduaneiros, ajudantes de despachante aduaneiro e a administração pública. (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> § 10. É vedado, a quem exerce cargo, emprego ou função pública, o exercício da atividade de despachante ou ajudante de despachante aduaneiro. (Incluído pelo Decreto nº 7.213, de 2010).
+
+> [!tip]- Lupa: quem pode o quê
+> **A ideia em uma frase:** o despachante representa qualquer um e faz tudo do art. 808; o empregado só representa a PJ com **mandato de plenos poderes**; o ajudante só prepara documentos, acompanha a verificação e recebe a mercadoria.
+> **Passo a passo:** (1) quem é o interessado? PJ privada → dirigente/empregado com mandato; órgão público ou missão → servidor designado; pessoa física → ela mesma. (2) Despachante cabe sempre. (3) A atividade envolve assinar termo de responsabilidade, restituição ou compensação? → mandato com cláusula expressa.
+> **Na prova:** TTN 1998: atividade relacionada ao despacho = "assistir à verificação de mercadorias nos recintos alfandegados e seu recebimento após desembaraçadas" (B; art. 808, IV e V). Inédita do PDF: "o empregado com vínculo exclusivo pode representar o importador **independentemente de mandato**" = **errado** (p. 111-113).
+> **O erro clássico:** pedir nacionalidade brasileira só ao despachante (o § 4º manda o ajudante cumprir os incisos II a V, que incluem o IV-A) ou achar que servidor público pode ser despachante.
+
+> [!info]- Ponte
+> - [[#II: regimes de tributação simplificada, especial e unificada]]: o Regime de Tributação Unificada do inciso II-A.
+> - [[#Prerrogativas da fiscalização: documentos, acesso e informações de terceiros (RA, arts. 18 a 22 e 24)]]: o despachante também guarda e exibe documentos (art. 18, § 5º).
+
+### Operador de transporte multimodal, unitização e perícia (RA, arts. 811 a 814; Lei 9.611/1998)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Transporte multimodal de cargas:** <mark>um único contrato</mark>, **duas ou mais modalidades** de transporte, da origem ao destino, sob **responsabilidade única** do OTM. É nacional, se embarque e destino estão no País, ou internacional, se um deles está fora (Lei 9.611, art. 2º).
+  - Compreende, além do transporte, <mark>coleta, unitização e desunitização, movimentação, armazenagem e entrega</mark>, e os serviços correlatos contratados, <mark>inclusive consolidação e desconsolidação documental</mark> (art. 3º).
+- **OTM:** a **pessoa jurídica** contratada como principal, por meios próprios ou de terceiros; pode ser transportador ou não (art. 5º). Emite o **Conhecimento de Transporte Multimodal de Cargas** (art. 7º).
+- **Responsabilidade do OTM:**
+
+| Perante | Período |
+| --- | --- |
+| o **contratante** | do <mark>recebimento da carga até a entrega ao destinatário</mark> (Lei 9.611, art. 13); cessa com o recebimento sem protestos ou ressalvas |
+| os **órgãos fazendários** | da <mark>concessão do trânsito aduaneiro até a entrega no recinto alfandegado de destino</mark> (segundo o PDF, p. 108) |
+
+  - Responde pelos atos de empregados, prepostos e subcontratados como se fossem seus, com direito de regresso (art. 12).
+  - **Tributos:** expedidor, OTM e subcontratados são <mark>responsáveis solidários</mark>; o OTM é **solidário preferencial**, com direito de regresso (art. 28; RA, art. 106, V). No **dano ao erário** provado contra o OTM, o perdimento converte-se em multa equivalente ao valor do bem (art. 29). Cláusula que exclua ou restrinja a responsabilidade tributária é **nula** (art. 30).
+  - No transporte multimodal internacional com desembaraço fora do ponto de entrada ou saída, um só **trânsito aduaneiro** vale para todos os percursos, e o **beneficiário é o OTM** (art. 27).
+- **Habilitação na RFB** (RA, art. 811): exigida para fins de controle aduaneiro; concedida por <mark>10 anos, prorrogável por igual período</mark>. Requisitos:
+  - registro no órgão de transportes;
+  - compromisso de **garantia** igual ao crédito suspenso, <mark>dispensada se o patrimônio líquido passar de R$ 2.000.000</mark> (para representante de empresa estrangeira, pode ser carta de crédito);
+  - acesso ao SISCOMEX.
+  - ⚠️ <mark style="background:rgba(255,0,0,0.25)">O RA fala em registro na Secretaria-Executiva do Ministério dos Transportes</mark>; o PDF e o Decreto 3.411/2000 falam em registro na **ANTT**, com duas abrangências: nacional e internacional, ou Mercosul (p. 107). Inédita do PDF: a habilitação na RFB depende de comprovar a inscrição na ANTT = **certo** (p. 112).
+- **Unitização e desunitização** (ova/estufagem e desova de contêiner) em local ou recinto alfandegado: <mark>só por agentes credenciados pela RFB</mark> (RA, art. 812).
+- **Perícia** (RA, art. 813): identificação e quantificação de mercadoria, avaliação de equipamentos de segurança e sistemas informatizados, laudos sobre estado e **valor residual**. Quem faz:
+  - os **laboratórios da RFB**;
+  - órgãos ou entidades da administração pública;
+  - entidades privadas e técnicos especializados <mark>previamente credenciados</mark>.
+  - Quem comprovar **legítimo interesse** pode indicar **assistente técnico** para acompanhar (art. 814), escolhido livremente e pago por contrato (segundo o PDF, p. 111).
+
+> [!quote]- Texto literal: Lei 9.611/1998, arts. 2º, 3º, 5º, 13, 27 (caput e § 1º) e 28; RA, arts. 811 a 814 (Planalto)
+> Art. 2º Transporte Multimodal de Cargas é aquele que, regido por um único contrato, utiliza duas ou mais modalidades de transporte, desde a origem até o destino, e é executado sob a responsabilidade única de um Operador de Transporte Multimodal.
+>
+> Parágrafo único. O Transporte Multimodal de Cargas é:
+>
+> I - nacional, quando os pontos de embarque e de destino estiverem situados no território nacional;
+>
+> II - internacional, quando o ponto de embarque ou de destino estiver situado fora do território nacional.
+>
+> Art. 3º O Transporte Multimodal de Cargas compreende, além do transporte em si, os serviços de coleta, unitização desunitização, movimentação, armazenagem e entrega de carga ao destinatário, bem como a realização dos serviços correlatos que forem contratados entre a origem e o destino, inclusive os de consolidação e desconsolidação documental de cargas.
+>
+> (...)
+>
+> Art. 5º O Operador de Transporte Multimodal é a pessoa jurídica contratada como principal para a realização do Transporte Multimodal de Cargas da origem até o destino, por meios próprios ou por intermédio de terceiros.
+>
+> Parágrafo único. O Operador de Transporte Multimodal poderá ser transportador ou não transportador
+>
+> (...)
+>
+> Art. 13. A responsabilidade do Operador de Transporte Multimodal cobre o período compreendido entre o instante do recebimento da carga e a ocasião da sua entrega ao destinatário.
+>
+> Parágrafo único. A responsabilidade do Operador de Transporte Multimodal cessa quando do recebimento da carga pelo destinatário, sem protestos ou ressalvas.
+>
+> (...)
+>
+> Art. 27. No caso de transporte multimodal de carga internacional, na importação ou na exportação, quando o desembaraço não for realizado nos pontos de entrada ou saída do País, a concessão do regime especial de trânsito aduaneiro será considerada válida para todos os percursos no território nacional, independentemente de novas concessões.
+>
+> § 1º O beneficiário do regime será o Operador de Transporte Multimodal.
+>
+> Art 28. O expedidor, o operador de transporte multimodal a qualquer subcontratado para a realização do transporte multimodal são responsáveis solidários, perante a Fazenda Nacional, pelo crédito tributário exigível.
+>
+> Parágrafo único. O Operador de Transporte Multimodal será responsável solidário preferencial, cabendo-lhe direito de regresso.
+>
+> (...)
+>
+> Art. 811. O exercício da atividade de operador de transporte multimodal, no transporte multimodal internacional de cargas, depende de habilitação pela Secretaria da Receita Federal do Brasil, para fins de controle aduaneiro (Lei nº 9.611, de 1998, art. 6º, caput, regulamentado pelo Decreto nº 3.411, de 12 de abril de 2000, art. 5º).
+>
+> § 1º Para a habilitação, que será concedida pelo prazo de dez anos, prorrogável por igual período, será exigido do interessado o cumprimento dos seguintes requisitos, sem prejuízo de outros que venham a ser estabelecidos pela Secretaria da Receita Federal do Brasil:
+>
+> I - comprovação de registro na Secretaria-Executiva do Ministério dos Transportes;
+>
+> II - compromisso da prestação de garantia em valor equivalente ao do crédito tributário suspenso, conforme determinação da Secretaria da Receita Federal do Brasil, mediante depósito em moeda, fiança idônea, inclusive bancária, ou seguro aduaneiro em favor da União, a ser efetivada quando da solicitação de operação de trânsito aduaneiro; e
+>
+> III - acesso ao SISCOMEX e a outros sistemas informatizados de controle de carga ou de despacho aduaneiro.
+>
+> § 2º Está dispensada de apresentar a garantia a que se refere o inciso II do § 1º a empresa cujo patrimônio líquido, comprovado anualmente, por ocasião do balanço, exceder R$ 2.000.000,00 (dois milhões de reais).
+>
+> § 3º Na hipótese de representação legal de empresa estrangeira, o patrimônio líquido do representante, para efeito do disposto no § 2º, poderá ser substituído por carta de crédito de valor equivalente.
+>
+> Art. 812. A unitização e a desunitização de cargas, quando realizadas em locais e recintos alfandegados, serão feitas somente por agentes previamente credenciados pela Secretaria da Receita Federal do Brasil.
+>
+> Parágrafo único. A Secretaria da Receita Federal do Brasil estabelecerá os termos, requisitos e condições para o credenciamento dos agentes referidos no caput.
+>
+> Art. 813. A perícia para identificação e quantificação de mercadoria importada ou a exportar, bem como a avaliação de equipamentos de segurança e sistemas informatizados, e a emissão de laudos periciais sobre o estado e o valor residual de bens, será proporcionada:
+>
+> I - pelos laboratórios da Secretaria da Receita Federal do Brasil;
+>
+> II - por órgãos ou entidades da administração pública; ou
+>
+> III - por entidades privadas e técnicos, especializados, previamente credenciados.
+>
+> Parágrafo único. A Secretaria da Receita Federal do Brasil expedirá ato normativo em que:
+>
+> I - regulará o processo de credenciamento dos órgãos, das entidades e dos técnicos a que se referem os incisos II e III do caput; e
+>
+> II - estabelecerá o responsável, o valor e a forma de retribuição pelos serviços prestados.
+>
+> Art. 814. Para fins de acompanhamento da perícia referida no art. 813, a pessoa que comprove legítimo interesse no caso poderá utilizar assistência técnica.
+>
+> Parágrafo único. O assistente técnico será indicado livremente, sendo sua remuneração estabelecida em contrato.
+>
+> (Incluído pelo Decreto nº 10.550, de 2020).
+>
+> Art. 814-A. Os intervenientes nas operações de comércio exterior que satisfaçam critérios relacionados à segurança da cadeia logística ou ao histórico de cumprimento da legislação aduaneira, dentre outros, poderão requerer a certificação do Programa Brasileiro de Operador Econômico Autorizado - Programa OEA. (Incluído pelo Decreto nº 10.550, de 2020).
+>
+> § 1º O Programa OEA consiste na concessão de medidas de facilitação de comércio exterior específicas para os intervenientes nele certificados. (Incluído pelo Decreto nº 10.550, de 2020).
+>
+> § 2º A certificação a que se refere o caput será concedida em caráter precário e a sua manutenção estará vinculada ao cumprimento dos requisitos e critérios estabelecidos em legislação específica. (Incluído pelo Decreto nº 10.550, de 2020).
+>
+> § 3º A Secretaria Especial da Receita Federal do Brasil do Ministério da Economia poderá, no âmbito de suas competências, editar atos normativos para disciplinar o disposto neste artigo e estender as medidas a que se refere o § 1º a procedimentos disciplinados por órgãos ou entidades anuentes, por meio de ato normativo conjunto. (Incluído pelo Decreto nº 10.550, de 2020).
+>
+> APERFEIÇOAMENTO DAS ATIVIDADES DE FISCALIZAÇÃO
+
+> [!tip]- Lupa: o que o OTM faz e por quanto tempo responde (Q44)
+> **A ideia em uma frase:** o OTM faz o caminho inteiro com um só contrato, incluindo unitizar e consolidar; responde ao cliente do recebimento à entrega, e ao fisco durante o trânsito aduaneiro.
+> **Passo a passo:** (1) há um contrato e duas ou mais modalidades? → multimodal. (2) Que serviços entram? Transporte + coleta, unitização/desunitização, movimentação, armazenagem, entrega + consolidação/desconsolidação documental. (3) Responsabilidade: contratante, do recebimento à entrega; fisco, da concessão do trânsito à entrega no recinto de destino.
+> **Na prova:** **Q44 do AFRFB 2023 (FGV)**, de Comércio Internacional: gabarito (C), dois ou mais meios de transporte, com o OTM responsável pela unitização e desunitização **e também** pela consolidação e desconsolidação (Lei 9.611, art. 3º). (A) e (B) tiram uma das duas; (D) fala em "qualquer modalidade"; (E) limita a responsabilidade a cada transportador. No **AFRFB 2000 (ESAF)**, o gabarito (A) foi o par contratante (recebimento → entrega) e fisco (concessão do trânsito → recinto de destino) (p. 113-114).
+> **O erro clássico:** tirar a consolidação documental do OTM, dizer que ele responde só pelo trecho que ele mesmo transporta, ou trocar o prazo da habilitação (10 anos prorrogáveis por igual período).
+
+> [!info]- Ponte
+> - [[#II: sujeitos e mercadoria não identificada]]: OTM e expedidor como responsáveis solidários (RA, art. 106, V).
+> - [[#Trânsito aduaneiro: conceito, modalidades e beneficiários (RA, arts. 315 a 324)]]: o OTM e o agente de unitização como beneficiários do trânsito.
+> - [[#Conferência aduaneira: finalidade, canais, locais e verificação (RA, arts. 564 a 569)]]: a perícia pedida na conferência (art. 569).
+> - [[P2 - Comércio Internacional#Logística internacional]]: onde a prova resolvida pendura a Q44.
 
 ## Regimes aduaneiros especiais
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- Ficha RFB/FGV (`parcial`): [[04 - Regimes Aduaneiros Especiais (Trânsito, Admissão, Drawback, Entreposto, RECOF, Loja Franca)]]
+
+> [!info] Fonte e data do texto
+> **Lastro:** Prof. Ricardo Vale, *Legislação Aduaneira para Receita Federal (Auditor Fiscal)*, aula 4 (Estratégia, PDF de 204 págs: `inbox/RFB/Legislacao-Aduaneira/4. Regimes Aduaneiros Especiais (ite.pdf`). Entrou a teoria das p. 4–15 (introdução e REPEX), 26–34 (trânsito aduaneiro), 49–62 (admissão temporária), 89–98 (drawback), 119–127 (entreposto aduaneiro) 140–144 (RECOF) e 148–201 (exportação temporária, aperfeiçoamento passivo, REPETRO, loja franca, depósitos especial, afiançado e franco, e DAC), mais os comentários das questões FGV de 2023 (p. 16–18, 88–89, 102–103 e 154–155) e de outras questões citados pela página; as páginas desta seção são as desse PDF.
+> **Texto literal:** Regulamento Aduaneiro (**Decreto 6.759/2009**), página compilada do Planalto baixada em **05/12/2026** (cópia em `.vault-meta/leis/`), só a redação vigente (ordinais "1o" normalizados para "1º").
+> **Só pelo PDF, sem conferência na fonte oficial:** Portaria MF 320/2006 (prorrogação acima de 5 anos), IN RFB 1.978/2020 (transferência entre regimes), IN SRF 248/2002 (DTA, TRTA e dispensas de garantia no trânsito), IN RFB 1.600/2015 (lista de bens e garantia na admissão temporária), IN RFB 2.036/2021 (Carnê ATA), Portarias SECEX 44/2020 e Conjunta SECINT/RFB 76/2022 (drawback), IN SRF 241/2002 (entreposto), IN RFB 2.126/2022 (RECOF), Convênio ICMS 27/90, o IBS e a CBS no drawback e no RECOF e o percentual diário de IBS e CBS na admissão temporária para utilização econômica (LC 214/2025, art. 89, § 1º). Tratar como "segundo o PDF" até conferir.
+> **Lote C (05/12/2026), também só pelo PDF:** IN RFB 1.600/2015 (bens da exportação temporária), DL 1.455/1976 (arts. 15 e 15-A), IN RFB 2.075/2022 (loja franca), IN RFB 1.059/2010 (bagagem), IN SRF 386/2004, 409/2004 e 38/2001 (depósitos), Lei 13.586/2017, Decreto 9.537/2018 e IN RFB 1.901/2019 (REPETRO), LC 214/2025 (arts. 85, 86, 87 e 93), Decreto 12.955/2026 e Resolução CGIBS 6/2026. No art. 436, § 2º, o Planalto mantém sem risco os incisos I e II da redação anterior ao Decreto 7.213/2010; ficaram fora do literal.
+
+> [!example]- Cobrado na RFB 2023 (FGV)
+> - **Q55**: característica dos regimes aduaneiros especiais → [[#Regimes aduaneiros especiais: conceito, despacho para admissão e prazos (RA, arts. 307 a 309)]]
+> - **Q58**: REPEX → [[#REPEX (RA, arts. 463 a 470)]]
+> - **Q59**: admissão temporária para utilização econômica → [[#Admissão temporária para utilização econômica (RA, arts. 373 a 378)]]
+> - **Q56** (anulada): regimes especiais × regimes em áreas especiais → [[#Regimes aduaneiros aplicados em áreas especiais]]
+>
+> Prova resolvida: [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)]]
+
+### Regimes aduaneiros especiais: conceito, despacho para admissão e prazos (RA, arts. 307 a 309)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Três caminhos na entrada:** regime **comum** (entrada definitiva, nacionalização, recolhimento integral; isenção e imunidade também são regime comum, porque a entrada é definitiva), **regimes aduaneiros especiais** e **regimes aplicados em áreas especiais** (p. 4).
+- **Regime especial:** exceção à regra do recolhimento por razões políticas, econômicas, logísticas ou de facilitação do comércio; a mercadoria entra com a <mark>exigibilidade do crédito suspensa</mark>. Exceção: o **drawback isenção**, em que há isenção (p. 4). Exemplo: obras de arte para exposição entram em admissão temporária, com suspensão condicionada ao **regresso ao exterior** (p. 5).
+- **Áreas especiais:** existem em áreas delimitadas do território para promover o **desenvolvimento regional** (ZFM, ZPE, ALC) (p. 5).
+- **Modalidades de despacho** (p. 5-7):
+  - **consumo:** regime comum (inclusive com isenção ou imunidade) e o <mark style="background:rgba(255,0,0,0.25)">drawback</mark>, que é regime especial mas sai em despacho para consumo;
+  - **admissão:** regimes aduaneiros especiais e entrada na ZFM **com** isenção (sem isenção, é consumo);
+  - **internação:** saída de bens da ZFM para o resto do País, com recolhimento.
+- **Prazo de suspensão** (art. 307): <mark>até 1 ano</mark>, prorrogável a juízo da autoridade (ato discricionário) até <mark>5 anos no total</mark>; acima de 5 anos só em caso excepcional justificado, pela regulamentação do Ministério da Fazenda (segundo o PDF, a Portaria MF 320/2006 admite protótipos e unidades pré-série adaptados em ensaios e motivo alheio à vontade do beneficiário) (p. 7-8).
+- **Contrato de serviço por prazo certo, de relevante interesse nacional:** o prazo do regime é o do contrato, prorrogável na mesma medida, e ele <mark>prevalece</mark> sobre o de 1 + 5 anos e sobre os prazos específicos (art. 307, §§ 2º e 3º). Exemplo do PDF: máquinas alugadas para obra com contrato de 3 anos (p. 8).
+- **Termo de responsabilidade:** as obrigações suspensas são constituídas nele, salvo no Capítulo VII (RECOF) (art. 308); detalhe em [[#Termo de responsabilidade e garantia (RA, arts. 758 a 766)]].
+- **AFRMM:** a aplicação do regime depende da informação da suspensão ou isenção do adicional ao frete pelo Ministério dos Transportes (art. 309).
+
+> [!quote]- Texto literal: RA, arts. 307 a 309
+> Art. 307. O prazo de suspensão do pagamento das obrigações fiscais pela aplicação dos regimes aduaneiros especiais, na importação, será de até um ano, prorrogável, a juízo da autoridade aduaneira, por período não superior, no total, a cinco anos (Decreto-Lei nº 37, de 1966, art. 71, caput e § 1º, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 1º).
+>
+> § 1º A título excepcional, em casos devidamente justificados, o prazo de que trata este artigo poderá ser prorrogado por período superior a cinco anos, observada a regulamentação editada pelo Ministério da Fazenda (Decreto-Lei nº 37, de 1966, art. 71, § 2º, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 1º).
+>
+> § 2º Quando o regime aduaneiro especial for aplicado a mercadoria vinculada a contrato de prestação de serviço por prazo certo, de relevante interesse nacional, o prazo de que trata este artigo será o previsto no contrato, prorrogável na mesma medida deste (Decreto-Lei nº 37, de 1966, art. 71, § 3º, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 1º).
+>
+> § 3º Nas hipóteses de que trata o § 2º, o prazo contratual prevalece sobre aqueles referidos no caput, no § 1º, e em dispositivos específicos deste Título.
+>
+> Art. 308. Ressalvado o disposto no Capítulo VII, as obrigações fiscais suspensas pela aplicação dos regimes aduaneiros especiais serão constituídas em termo de responsabilidade firmado pelo beneficiário do regime, conforme disposto nos arts. 758 e 760 (Decreto-Lei nº 37, de 1966, art. 72, caput, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 1º).
+>
+> Art. 309. A aplicação dos regimes aduaneiros especiais fica condicionada à informação da suspensão ou isenção do pagamento do adicional ao frete para renovação da marinha mercante, pelo Ministério dos Transportes (Lei nº 10.893, de 13 de julho de 2004, art. 12, caput, com a redação dada pela Lei nº 11.434, de 28 de dezembro de 2006, art. 3º). (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> § 1º A informação a que se refere o caput poderá ser prestada eletronicamente.
+>
+> § 2º O disposto neste artigo não se aplica aos casos de não incidência previstos no art. 18 da Lei nº 11.033, de 21 de dezembro de 2004, e no art. 11 da Lei nº 11.482, de 2007 (Lei nº 11.033, de 2004, art. 18; e Lei nº 11.482, de 2007, art. 11).
+
+> [!tip]- Lupa: o que caracteriza um regime especial (Q55)
+> **A ideia em uma frase:** em regra é **suspensão** (não isenção nem dispensa) dos tributos **federais**, por **prazo** fixado, ligada à **finalidade** da operação.
+> **Passo a passo:** (1) a entrada é definitiva? Então é regime comum, mesmo com isenção. (2) Não é definitiva ou tem finalidade própria (exposição, trânsito, industrialização para exportar)? Regime especial, com despacho para admissão (salvo drawback). (3) A suspensão tem prazo e se resolve pelo cumprimento ou pelo descumprimento.
+> **Na prova:** na **Q55** do AFRFB 2023 (FGV), a correta era **(C)**: "em regra, pela suspensão dos tributos, pelo prazo previsto em lei e pela finalidade econômica do bem". A (A) punha o **ICMS** no pacote (a extensão ao ICMS depende de convênio do CONFAZ); a (B) e a (E) falavam em dispensa ou isenção total; a (D) dizia que a suspensão **se converte em isenção**, o que não acontece, por exemplo, no entreposto extinto por despacho para consumo (p. 16).
+> **O erro clássico:** tratar todo regime especial como isenção.
+
+> [!info]- Ponte
+> - [[#Regimes aduaneiros aplicados em áreas especiais]]: a Q56 (anulada) pedia a distinção entre os dois grupos.
+
+### Fato gerador no regime suspensivo, descumprimento e transferência (RA, arts. 310 a 314)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Há fato gerador do II na admissão?** Tema controverso. A posição dominante, pelo art. 311, é que <mark>ocorre o fato gerador na admissão</mark>, com a exigibilidade suspensa sob **condição resolutória** (o descumprimento do regime desfaz a suspensão). Mas no AFRFB 2009 (Direito Tributário) a banca considerou certo que a entrada de quadro para exposição ou de máquina para feira, destinados a voltar, **não** constitui fato gerador (p. 8-9).
+- **Descumprimento** (art. 311): tributos com juros de mora e multa de mora ou de ofício <mark>calculados da data do registro da declaração de admissão</mark> (ou do registro de exportação), sem prejuízo das penalidades específicas. A cobrança retroage à admissão (p. 8-9, 13). ⚠️ "Da data do descumprimento" = <mark style="background:rgba(255,0,0,0.25)">errado</mark> (inédita, p. 14). O RA ainda fala em "registro de exportação"; o PDF atualiza para registro da **DU-E**.
+- **Destruição como extinção** (art. 312): o **resíduo** economicamente utilizável vai a despacho para consumo, como se importado no estado em que está (paga tributo), ou é reexportado. O art. 313 estende a regra a aparas e resíduos do processo produtivo na admissão temporária para aperfeiçoamento ativo, entreposto, RECOF e depósito afiançado (p. 56).
+- **Transferência** (art. 310): pode ser autorizada de um regime especial ou de área especial para outro, cumpridas as condições do **novo** regime. Exemplo do PDF: máquina em entreposto alugada por construtora passa à admissão temporária, desde que importada sem cobertura cambial (p. 12-13). Segundo o PDF (IN RFB 1.978/2020), em regra só se transfere importação não definitiva e sem cobertura cambial, salvo: drawback suspensão → RECOF; loja franca de fronteira terrestre → outro regime; e entre ZFM e ALC. Pode ser total ou parcial, com ou sem mudança de beneficiário (p. 13).
+- **Mudança de beneficiário** (art. 314): a RFB pode fixar hipóteses em que juros e multa de mora passam a contar da <mark>data da transferência</mark> (p. 13).
+
+> [!quote]- Texto literal: RA, arts. 310 a 314
+> Art. 310. Poderá ser autorizada a transferência de mercadoria admitida em um regime aduaneiro especial ou aplicado em área especial para outro, observadas as condições e os requisitos próprios do novo regime e as restrições estabelecidas em ato normativo da Secretaria da Receita Federal do Brasil.
+>
+> Art. 311. No caso de descumprimento dos regimes aduaneiros especiais de que trata este Título, o beneficiário ficará sujeito ao pagamento dos tributos incidentes, com acréscimo de juros de mora e de multa, de mora ou de ofício, calculados da data do registro da declaração de admissão no regime ou do registro de exportação, sem prejuízo da aplicação de penalidades específicas.
+>
+> Art. 312. Nos regimes aduaneiros especiais em que a destruição do bem configurar extinção da aplicação do regime, o resíduo da destruição, se economicamente utilizável, deverá ser despachado para consumo, como se tivesse sido importado no estado em que se encontra, sujeitando-se ao pagamento dos tributos correspondentes, ou reexportado.
+>
+> § 1º A autoridade aduaneira poderá solicitar laudo pericial que ateste o valor do resíduo.
+>
+> § 2º Não integram o valor do resíduo os custos e gastos especificados no art. 77.
+>
+> Art. 313. Aplica-se o tratamento previsto no art. 312 em relação a aparas, resíduos, fragmentos e semelhantes que resultem do processo produtivo, nos regimes de admissão temporária para aperfeiçoamento ativo, entreposto aduaneiro, entreposto industrial sob controle informatizado e depósito afiançado.
+>
+> Parágrafo único. A Secretaria da Receita Federal do Brasil poderá estender a aplicação das disposições do caput a outros regimes aduaneiros especiais e aplicados em áreas especiais. (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> Art. 314. A Secretaria da Receita Federal do Brasil fica autorizada a estabelecer hipóteses em que, na substituição de beneficiário de regime aduaneiro suspensivo, o termo inicial para o cálculo de juros e multa de mora relativos aos tributos suspensos passe a ser a data da transferência da mercadoria (Lei nº 10.833, de 2003, art. 63, inciso I).
+
+> [!tip]- Lupa: condição resolutória
+> **A ideia em uma frase:** a suspensão nasce valendo e cai se o regime for descumprido; por isso juros e multa voltam à data da admissão.
+> **Exemplo do PDF (p. 9):** máquina em admissão temporária. Na admissão ocorre o fato gerador, mas o crédito fica suspenso enquanto se cumpre o regime (retorno ao exterior no prazo). Se não volta, a condição resolutória se implementa e os tributos ficam exigíveis desde o registro da admissão.
+> **O erro clássico:** dizer que o termo de responsabilidade guarda obrigação "sob condição **suspensiva**" (inédita do PDF, p. 14: errado, é **resolutória**).
+
+> [!info]- Ponte
+> - [[#II: fato gerador e seu momento]]: o art. 73, IV, fixa o momento só na admissão temporária para utilização econômica (pagamento parcial).
+
+### Termo de responsabilidade e garantia (RA, arts. 758 a 766)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **O que é:** documento em que se constituem as obrigações fiscais suspensas pelos regimes especiais (art. 758), firmado pelo beneficiário (art. 308). É <mark>título representativo de direito líquido e certo</mark> da Fazenda Nacional (art. 760): não precisa de processo para apurar o valor (p. 10).
+- ⚠️ Segundo o PDF, o termo **não** é exigido no **entreposto aduaneiro** e no **RECOF** (p. 10). O art. 308 do RA só ressalva o Capítulo VII, que é o **RECOF**; a dispensa no entreposto não está no texto do RA.
+- **Garantia** (art. 759): a autoridade <mark>pode</mark> exigir garantia real ou pessoal, em **depósito em dinheiro, fiança idônea ou seguro aduaneiro** em favor da União; em regra, ato discricionário (p. 10).
+- **Exigência no descumprimento** (arts. 761 a 763) (p. 10-11):
+  1. intimação para, em <mark>10 dias</mark>, **manifestar-se** sobre o descumprimento; sem manifestação, exige-se direto (art. 762);
+  2. revisão do processo para ratificar ou liquidar o crédito;
+  3. **depósito** → conversão em renda; **sem garantia, fiança ou seguro** → intimação para pagar em <mark>30 dias</mark> (com o fiador ou a seguradora);
+  4. sem pagamento → **Procuradoria da Fazenda Nacional**, para cobrança.
+- ⚠️ Os 10 dias são para **se manifestar**, <mark style="background:rgba(255,0,0,0.25)">não para pagar</mark> (inédita, p. 18).
+- **Multas fora do termo:** as multas pelo descumprimento <mark>não integram</mark> o crédito do termo (art. 758, § 2º); penalidade e ajuste de cálculo posteriores saem por **auto de infração** de AFRFB (art. 766) (p. 11).
+- **Termo sem quantia certa** (art. 765): liquidado pelos elementos do despacho, com intimação para informar em 10 dias.
+
+> [!quote]- Texto literal: RA, arts. 758 a 766
+> Art. 758. O termo de responsabilidade é o documento no qual são constituídas obrigações fiscais cujo adimplemento fica suspenso pela aplicação dos regimes aduaneiros especiais (Decreto-Lei nº 37, de 1966, art. 72, caput, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 1º).
+>
+> § 1º Serão ainda constituídas em termo de responsabilidade as obrigações tributárias relativas a mercadorias desembaraçadas na forma do § 4º do art. 121.
+>
+> § 2º As multas por eventual descumprimento do compromisso assumido no termo de responsabilidade não integram o crédito tributário nele constituído.
+>
+> Art. 759. Poderá ser exigida garantia real ou pessoal do crédito tributário constituído em termo de responsabilidade (Decreto-Lei nº 37, de 1966, art. 72, § 1º, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 1º).
+>
+> Parágrafo único. A garantia a que se refere o caput poderá ser prestada sob a forma de depósito em dinheiro, fiança idônea ou seguro aduaneiro em favor da União.
+>
+> Art. 760. O termo de responsabilidade é título representativo de direito líquido e certo da Fazenda Nacional com relação às obrigações fiscais nele constituídas (Decreto-Lei nº 37, de 1966, art. 72, § 2º, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 1º).
+>
+> Parágrafo único. Não cumprido o compromisso assumido no termo de responsabilidade, o crédito nele constituído será objeto de exigência, com os acréscimos legais cabíveis.
+>
+> Art. 761. A exigência do crédito tributário constituído em termo de responsabilidade deve ser precedida de:
+>
+> I - intimação do responsável para, no prazo de dez dias, manifestar-se sobre o descumprimento, total ou parcial, do compromisso assumido; e
+>
+> II - revisão do processo vinculado ao termo de responsabilidade, à vista da manifestação do interessado, para fins de ratificação ou liquidação do crédito.
+>
+> § 1º A exigência do crédito, depois de notificada a sua ratificação ou liquidação ao responsável, deverá ser efetuada mediante:
+>
+> I - conversão do depósito em renda da União, na hipótese de prestação de garantia sob a forma de depósito em dinheiro; ou
+>
+> II - intimação do responsável para efetuar o pagamento, no prazo de trinta dias, na hipótese de dispensa de garantia, ou da prestação de garantia sob a forma de fiança idônea ou de seguro aduaneiro.
+>
+> § 2º Quando a exigência for efetuada na forma prevista no inciso II do § 1º, será intimado também o fiador ou a seguradora.
+>
+> Art. 762. Decorrido o prazo fixado no inciso I do caput do art. 761, sem que o interessado apresente a manifestação solicitada, será efetivada a exigência do crédito na forma prevista nos §§ 1º e 2º desse artigo.
+>
+> Art. 763. Não efetuado o pagamento do crédito tributário exigido, o termo será encaminhado à Procuradoria da Fazenda Nacional, para cobrança.
+>
+> Art. 764. A Secretaria da Receita Federal do Brasil poderá, no âmbito de sua competência, editar atos normativos para o disciplinamento da exigência do crédito tributário constituído em termo de responsabilidade.
+>
+> Art. 765. O termo não formalizado por quantia certa será liquidado à vista dos elementos constantes do despacho aduaneiro a que estiver vinculado (Decreto-Lei nº 37, de 1966, art. 72, § 3º, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 1º).
+>
+> § 1º Na hipótese do caput, o interessado deverá ser intimado a apresentar, no prazo de dez dias, as informações complementares necessárias à liquidação do crédito.
+>
+> § 2º O crédito liquidado será exigido na forma prevista nos §§ 1º e 2º do art. 761.
+>
+> Art. 766. A exigência de crédito tributário apurado em procedimento posterior à apresentação do termo de responsabilidade, em decorrência de aplicação de penalidade ou de ajuste no cálculo de tributo devido, será formalizada em auto de infração, lavrado por Auditor-Fiscal da Receita Federal do Brasil, observado o disposto no Decreto nº 70.235, de 1972.
+
+> [!tip]- Lupa: o fluxo do descumprimento
+> **A ideia em uma frase:** primeiro se ouve o beneficiário (10 dias), depois se cobra o que já está no termo (depósito ou 30 dias), e o que não está no termo (multas, ajustes) vai por auto de infração.
+> **Passo a passo:** (1) descumpriu? Intimação: 10 dias para alegar. (2) Alegou? Revisão; não alegou? Exigência direta. (3) Tinha depósito? Converte em renda. Fiança, seguro ou nada? 30 dias para pagar, intimando também fiador ou seguradora. (4) Não pagou? PFN, dívida ativa.
+> **O erro clássico:** pôr a multa dentro do crédito do termo.
+
+> [!info]- Ponte
+> - [[#Infrações e penalidades aduaneiras]]: as multas que o auto de infração cobra fora do termo.
+
+### Trânsito aduaneiro: conceito, modalidades e beneficiários (RA, arts. 315 a 324)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito** (art. 315): transporte de mercadoria, <mark>sob controle aduaneiro</mark>, de um ponto a outro do território aduaneiro, <mark>com suspensão do pagamento de tributos</mark>. Exemplo do PDF: eletrodomésticos descarregados em Santos seguem para despacho num porto seco de São Paulo, mais perto do importador e com armazenagem mais barata; os tributos só são pagos no despacho para consumo lá (p. 26).
+- **Vocabulário** (art. 317): **local** de origem e de destino (pontos inicial e final do itinerário); **unidade** de origem (jurisdiciona a origem e processa o despacho para trânsito) e de destino (conclui o trânsito). O regime subsiste do <mark>desembaraço para trânsito pela unidade de origem</mark> até a <mark>conclusão pela unidade de destino</mark> (art. 316) (p. 26-27).
+- **Modalidades** (art. 318) (p. 27-28):
+  - **importação:** I (do ponto de descarga até onde ocorra outro despacho) e VI (veículo em viagem internacional até o ponto de descarga);
+  - **exportação:** II (nacional ou nacionalizada despachada para exportação, até o embarque ou armazenagem), III (estrangeira despachada para **reexportação**) e VII (conduzida em veículo com destino ao exterior);
+  - **interno:** IV (estrangeira, de recinto alfandegado de zona secundária a outro);
+  - **passagem ou internacional:** V (procedente do exterior e a ele destinada), só se declarada para trânsito no próprio conhecimento de carga ou manifesto (art. 326).
+- **Sem procedimento** (art. 320): provisões, sobressalentes e bagagem mantidos a bordo, e mercadoria em embarcação ou aeronave com escala intermediária. O art. 319 manda simplificar, dentro da passagem, materiais para veículos estrangeiros, bagagem de viajante em trânsito e peças de embarcações em viagem internacional.
+- **Beneficiários** (art. 321): importador (I e VI); exportador (II, III e VII); depositante (IV); representante no País de importador ou exportador estrangeiro (V); depositário de recinto alfandegado, <mark style="background:rgba(255,0,0,0.25)">exceto na passagem</mark>; e, **em qualquer caso**, o OTM, o transportador habilitado e o agente de unitização ou desunitização. Para o PDF, são quem pode **registrar a DTA** (p. 28). ⚠️ O OTM pode ser beneficiário em qualquer modalidade (Despachante 2012, p. 36).
+- **Habilitação** (art. 322): prévia, outorgada pela RFB em <mark>caráter precário</mark>, considerando aspectos fiscais, conveniência administrativa, situação econômico-financeira e tradição da transportadora. **Dispensadas** (art. 323): empresas públicas e sociedades de economia mista de transporte e os demais beneficiários que, não sendo transportadoras, usem **veículo próprio** (p. 28-29). Nas modalidades V a VII, só empresa autorizada ao transporte internacional (art. 324).
+
+> [!quote]- Texto literal: RA, arts. 315 a 318 e 321 a 323
+> Art. 315. O regime especial de trânsito aduaneiro é o que permite o transporte de mercadoria, sob controle aduaneiro, de um ponto a outro do território aduaneiro, com suspensão do pagamento de tributos (Decreto-Lei nº 37, de 1966, art. 73, caput).
+>
+> Art. 316. O regime subsiste do local de origem ao local de destino e desde o momento do desembaraço para trânsito aduaneiro pela unidade de origem até o momento em que a unidade de destino conclui o trânsito aduaneiro.
+>
+> Art. 317. Para os efeitos deste Capítulo, considera-se:
+>
+> I - local de origem, aquele que, sob controle aduaneiro, constitua o ponto inicial do itinerário de trânsito;
+>
+> II - local de destino, aquele que, sob controle aduaneiro, constitua o ponto final do itinerário de trânsito;
+>
+> III - unidade de origem, aquela que tenha jurisdição sobre o local de origem e na qual se processe o despacho para trânsito aduaneiro; e
+>
+> IV - unidade de destino, aquela que tenha jurisdição sobre o local de destino e na qual se processe a conclusão do trânsito aduaneiro.
+>
+> Art. 318. São modalidades do regime de trânsito aduaneiro:
+>
+> I - o transporte de mercadoria procedente do exterior, do ponto de descarga no território aduaneiro até o ponto onde deva ocorrer outro despacho;
+>
+> II - o transporte de mercadoria nacional ou nacionalizada, verificada ou despachada para exportação, do local de origem ao local de destino, para embarque ou para armazenamento em área alfandegada para posterior embarque;
+>
+> III - o transporte de mercadoria estrangeira despachada para reexportação, do local de origem ao local de destino, para embarque ou armazenamento em área alfandegada para posterior embarque;
+>
+> IV - o transporte de mercadoria estrangeira de um recinto alfandegado situado na zona secundária a outro;
+>
+> V - a passagem, pelo território aduaneiro, de mercadoria procedente do exterior e a ele destinada;
+>
+> VI - o transporte, pelo território aduaneiro, de mercadoria procedente do exterior, conduzida em veículo em viagem internacional até o ponto em que se verificar a descarga; e
+>
+> VII - o transporte, pelo território aduaneiro, de mercadoria estrangeira, nacional ou nacionalizada, verificada ou despachada para reexportação ou para exportação e conduzida em veículo com destino ao exterior.
+>
+> Art. 321. Poderá ser beneficiário do regime:
+>
+> I - o importador, nas modalidades referidas nos incisos I e VI do art. 318;
+>
+> II - o exportador, nas modalidades referidas nos incisos II, III e VII do art. 318;
+>
+> III - o depositante, na modalidade referida no inciso IV do art. 318;
+>
+> IV - o representante, no País, de importador ou exportador domiciliado no exterior, na modalidade referida no inciso V do art. 318;
+>
+> V - o depositário de recinto alfandegado, exceto na modalidade referida no inciso V do caput do art. 318; e (Redação dada pelo Decreto nº 10.550, de 2020)
+>
+> VI - em qualquer caso:
+>
+> a) o operador de transporte multimodal;
+>
+> b) o transportador, habilitado nos termos da Seção III; e
+>
+> c) o agente credenciado a efetuar operações de unitização ou desunitização da carga em recinto alfandegado.
+>
+> Art. 322. A habilitação das empresas transportadoras será feita previamente ao transporte de mercadorias em regime de trânsito aduaneiro e será outorgada, em caráter precário, pela Secretaria da Receita Federal do Brasil (Decreto-Lei nº 37, de 1966, art. 71, caput, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 1º).
+>
+> § 1º Para concessão ou renovação da habilitação, serão levados em conta fatores direta ou indiretamente relacionados com os aspectos fiscais, a conveniência administrativa, a situação econômico-financeira e a tradição da empresa transportadora, respeitadas as atribuições dos órgãos competentes em matéria de transporte.
+>
+> § 2º A Secretaria da Receita Federal do Brasil poderá promover convênios com os órgãos mencionados no § 1º, com a finalidade de efetuar a habilitação, o cadastramento e o controle das empresas transportadoras autorizadas a efetuar transporte de mercadoria em regime de trânsito aduaneiro.
+>
+> Art. 323. Estão dispensadas da habilitação prévia a que se refere o art. 322 as empresas públicas e as sociedades de economia mista que explorem serviços de transporte, e os demais beneficiários do regime, quando, não sendo empresas transportadoras, utilizarem veículo próprio.
+>
+> Parágrafo único. A Secretaria da Receita Federal do Brasil poderá estabelecer outros casos de dispensa da habilitação prévia.
+
+> [!tip]- Lupa: modalidade → beneficiário
+> **A ideia em uma frase:** cada modalidade tem o "dono" natural da carga como beneficiário, e três figuras logísticas valem para todas.
+> **Quadro:**
+>
+> | Modalidade (art. 318) | Beneficiário (art. 321) |
+> | --- | --- |
+> | I e VI (importação) | importador |
+> | II, III e VII (exportação e reexportação) | exportador |
+> | IV (interno, entre recintos da zona secundária) | depositante |
+> | V (passagem) | representante no País do estrangeiro |
+> | qualquer uma | OTM, transportador habilitado, agente de unitização |
+> | todas, menos a V | depositário de recinto alfandegado |
+>
+> **O erro clássico:** incluir o depositário na passagem.
+
+> [!info]- Ponte
+> - [[#Recintos alfandegados e portos secos (RA, arts. 9º a 12)]]: o porto seco de zona secundária, destino típico do trânsito de importação.
+
+### Trânsito aduaneiro: despacho, garantia, responsabilidade e conclusão (RA, arts. 325 a 345)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Pedido** (art. 325): à autoridade da <mark>unidade de origem</mark>. Segundo o PDF (IN SRF 248/2002), o despacho corre por declaração de trânsito (DTA e outras); o **registro** inicia o despacho e encerra a espontaneidade, e só é aceito com chegada e disponibilidade da carga no Siscomex, dados completos, saldo de garantia e transportador regular (p. 29-30).
+- **Sem despacho para trânsito:** remoção entre áreas ou recintos da <mark>mesma zona primária</mark>, sem prejuízo de controles especiais (art. 325, § 2º). **Multimodal:** desembaraço fora dos pontos de entrada ou saída → a concessão vale para todos os percursos (§ 3º) (p. 30-32).
+- **Canais:** verde (desembaraço automático; a unidade de destino ainda pode conferir na conclusão) ou vermelho (conferência por AFRFB designado pelo titular da unidade de origem). A conferência identifica o beneficiário, verifica a mercadoria e as informações e a liberação por outros órgãos (art. 331); a verificação física é feita na presença do beneficiário e do transportador (art. 332) (p. 30-31).
+- **Concessão** (art. 329): a autoridade fixa a **rota**, os **prazos** e as **cautelas**; pode aceitar rota alternativa proposta pelo beneficiário. Cautelas (art. 333): lacração e outros dispositivos de segurança e o **acompanhamento fiscal**, só em casos especiais; os dispositivos só se rompem na presença da fiscalização. **Indeferimento** fundamentado cabe recurso (art. 330); segundo o PDF, ao titular da unidade de origem em **10 dias** (p. 31). O despacho completa-se com o **desembaraço**, que inicia o regime (art. 334).
+- **Termo e garantia** (art. 337): termo firmado <mark>na data do registro</mark> da declaração; garantia exigida, salvo dispensa em ato da RFB. Segundo o PDF, o TRTA vale **3 anos** e é firmado pelo transportador; dispensa de garantia, por exemplo, para PL acima de **R$ 2 milhões** ou OEA (p. 32).
+- **Responsabilidade:** o transportador responde pelo conteúdo dos volumes nos casos do art. 661 (art. 338): substituição após o embarque, extravio em volume com indícios de violação, volume com peso ou dimensão menor (p. 32-33). Não apresentou a mercadoria no destino no prazo → cumpre o termo, com os tributos <mark>vigentes na data da assinatura do termo</mark> (art. 339) (p. 33).
+- **Interrupção:** pelo transportador, nos 6 motivos do art. 340, comunicando de imediato a unidade do local; pela autoridade, por denúncia, suspeita ou conveniência da fiscalização (art. 341), inclusive na passagem (art. 342) (p. 33).
+- **Conclusão** (arts. 343 e 344): a unidade de destino examina documentos, veículo, dispositivos de segurança e carga e conclui; a baixa do termo na origem vem com a conclusão (p. 34).
+- **Extravio e avaria** (art. 345): a **vistoria aduaneira** acabou com o Decreto 8.010/2013; o extravio gera <mark>lançamento de ofício</mark> contra o responsável. Constatado na origem, a autoridade **pode** permitir o trânsito depois de apurar a quantidade extraviada; no percurso, pode autorizar o prosseguimento. O lançamento é dispensado se o beneficiário **assumir espontaneamente** o pagamento (p. 34). ⚠️ "Não poderá permitir o trânsito" da mercadoria avariada = <mark style="background:rgba(255,0,0,0.25)">errado</mark> (AFRFB 2014, p. 35).
+
+> [!quote]- Texto literal: RA, arts. 325, 326, 329, 333 e 337 a 345
+> Art. 325. A concessão e a aplicação do regime de trânsito aduaneiro serão requeridas à autoridade aduaneira competente da unidade de origem.
+>
+> § 1º O despacho aduaneiro para trânsito será processado de acordo com as normas estabelecidas pela Secretaria da Receita Federal do Brasil.
+>
+> § 2º Sem prejuízo de controles especiais determinados pela Secretaria da Receita Federal do Brasil, independe de despacho para trânsito a remoção de mercadorias de uma área ou recinto para outro, situado na mesma zona primária.
+>
+> § 3º No caso de transporte multimodal de carga, na importação ou na exportação, quando o desembaraço não for realizado nos pontos de entrada ou de saída do País, a concessão do regime de trânsito aduaneiro será considerada válida para todos os percursos no território aduaneiro, independentemente de novas concessões (Lei nº 9.611, de 1998, art. 27, caput).
+>
+> § 4º A Secretaria da Receita Federal do Brasil poderá dispor sobre as hipóteses em que o despacho para trânsito deva ser efetuado com os requisitos previstos para o despacho para consumo (Decreto-Lei nº 37, de 1966, art. 74, § 3º).
+>
+> Art. 326. O trânsito na modalidade de passagem só poderá ser aplicado à mercadoria declarada para trânsito no conhecimento de carga correspondente, ou no manifesto ou declaração de efeito equivalente do veículo que a transportou até o local de origem.
+>
+> Art. 329. Ao conceder o regime, a autoridade aduaneira sob cuja jurisdição se encontrar a mercadoria a ser transportada:
+>
+> I - estabelecerá a rota a ser cumprida;
+>
+> II - fixará os prazos para execução da operação e para comprovação da chegada da mercadoria ao destino; e
+>
+> III - adotará as cautelas julgadas necessárias à segurança fiscal.
+>
+> § 1º Mesmo havendo rota legal preestabelecida, poderá ser aceita rota alternativa proposta por beneficiário.
+>
+> § 2º O trânsito por via rodoviária será feito preferencialmente pelas vias principais, onde houver melhores condições de segurança e policiamento, utilizando-se, sempre que possível, o percurso mais direto.
+>
+> Art. 333. Ultimada a conferência, poderão ser adotadas cautelas fiscais visando a impedir a violação dos volumes, recipientes e, se for o caso, do veículo transportador, na forma estabelecida pela Secretaria da Receita Federal do Brasil (Decreto-Lei nº 37, de 1966, art. 74, § 2º).
+>
+> § 1º São cautelas fiscais:
+>
+> I - a lacração e a aplicação de outros dispositivos de segurança; e
+>
+> II - o acompanhamento fiscal, que somente será determinado em casos especiais.
+>
+> § 2º Os dispositivos de segurança somente poderão ser rompidos ou suprimidos na presença da fiscalização, salvo disposição normativa em contrário.
+>
+> § 3º As despesas realizadas pelas unidades aduaneiras da Secretaria da Receita Federal do Brasil, com a aplicação de dispositivos de segurança em volumes, veículos e unidades de carga, deverão ser ressarcidas pelos interessados, na forma estabelecida em ato da Secretaria da Receita Federal do Brasil (Decreto-Lei nº 2.472, de 1988, art. 9º).
+>
+> Art. 337. As obrigações fiscais relativas à mercadoria, no regime de trânsito aduaneiro, serão constituídas em termo de responsabilidade firmado na data do registro da declaração de admissão no regime, que assegure sua eventual liquidação e cobrança (Decreto-Lei nº 37, de 1966, arts. 72, caput, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 1º, e 74).
+>
+> Parágrafo único. Ressalvados os casos de expressa dispensa, estabelecidos em ato normativo da Secretaria da Receita Federal do Brasil, será exigida garantia das obrigações fiscais constituídas no termo de responsabilidade, na forma do art. 759 (Decreto-Lei nº 37, de 1966, art. 72, § 1º, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 1º).
+>
+> Art. 338. O transportador de mercadoria submetida ao regime de trânsito aduaneiro responde pelo conteúdo dos volumes, nos casos previstos no art. 661.
+>
+> Art. 339. O transportador deverá apresentar a mercadoria submetida ao regime de trânsito aduaneiro na unidade de destino, dentro do prazo fixado, na forma estabelecida na Subseção II da Seção VI.
+>
+> § 1º O transportador que não apresentar a mercadoria no local de destino, na forma e no prazo referidos no caput, ficará sujeito ao cumprimento das obrigações assumidas no termo de responsabilidade, sem prejuízo das penalidades cabíveis (Decreto-Lei nº 37, de 1966, art. 74, § 1º).
+>
+> § 2º Na hipótese do § 1º, os tributos serão os vigentes à data da assinatura do termo de responsabilidade, com os acréscimos legais (Decreto-Lei nº 37, de 1966, art. 74, § 1º).
+>
+> Art. 340. O trânsito poderá ser interrompido pelos seguintes motivos:
+>
+> I - ocorrência de eventos extraordinários que comprometam ou possam comprometer a segurança do veículo ou equipamento de transporte;
+>
+> II - ocorrência de eventos que resultem ou possam resultar em avaria ou extravio da mercadoria;
+>
+> III - ocorrência de eventos que impeçam ou possam impedir o prosseguimento do trânsito;
+>
+> IV - embargo ou impedimento oferecido por autoridade competente;
+>
+> V - rompimento ou supressão de dispositivo de segurança; e
+>
+> VI - outras circunstâncias alheias à vontade do transportador, que justifiquem a medida.
+>
+> Parágrafo único. Ocorrida a interrupção, o transportador deverá imediatamente comunicar o fato à unidade aduaneira jurisdicionante do local onde se encontrar o veículo, para a adoção das providências cabíveis.
+>
+> Art. 343. Para fins de conclusão do trânsito aduaneiro, a unidade de destino procederá ao exame dos documentos e à verificação do veículo, dos dispositivos de segurança, e da integridade da carga.
+>
+> § 1º Constatando o cumprimento das obrigações do transportador, a unidade de destino efetuará a conclusão do trânsito aduaneiro.
+>
+> § 2º No caso de chegada do veículo fora do prazo determinado, sem motivo justificado:
+>
+> I - o fato deverá ser comunicado à unidade de origem pela unidade de destino; e
+>
+> II - poderão ser adotadas cautelas especiais para com o transportador, especialmente o acompanhamento fiscal sistemático, sem prejuízo das penalidades cabíveis.
+>
+> § 3º Se ocorrida violação, adulteração ou troca de dispositivos de segurança, ou manipulação indevida de volumes ou mercadorias, o fato deverá ser apurado mediante procedimento administrativo, sem prejuízo da correspondente representação fiscal para efeito de apuração do ilícito penal (Decreto-Lei nº 2.848, de 7 de dezembro de 1940, art. 336).
+>
+> § 4º A Secretaria da Receita Federal do Brasil poderá estabelecer casos em que a conclusão do trânsito aduaneiro será automática.
+>
+> § 5º Na modalidade referida no inciso V do art. 318, a autoridade aduaneira da unidade de destino, após a conclusão do trânsito aduaneiro, poderá, por motivo justificado e a pedido do beneficiário, permitir que a mercadoria seja:
+>
+> I - armazenada em recinto alfandegado de zona primária, para posterior embarque, inclusive com destino diverso do constante nos documentos originais; ou
+>
+> II - submetida a novo trânsito aduaneiro, para devolução à origem ou embarque em outro local.
+>
+> Art. 344. A baixa do termo de responsabilidade, junto à unidade de origem, será efetuada mediante a conclusão do trânsito pela unidade de destino.
+>
+> Art. 345. Quando a constatação de extravio ou avaria ocorrer no local de origem, a autoridade aduaneira poderá, não havendo inconveniente, permitir o trânsito aduaneiro da mercadoria avariada ou da partida com extravio, após a determinação da quantidade extraviada, observado o disposto no art. 660. (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> § 1º Caso o extravio ou avaria ocorram no percurso do trânsito, a autoridade aduaneira poderá, após comunicada na forma do parágrafo único do art. 340, autorizar o prosseguimento do trânsito até o local de destino, adotadas as cautelas fiscais cabíveis. (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> § 2º Em qualquer caso, poderá ser autorizado o início ou prosseguimento do trânsito, dispensado o lançamento a que se refere o art. 660, na hipótese de o beneficiário do regime assumir espontaneamente o pagamento dos créditos decorrentes do extravio. (Incluído pelo Decreto nº 8.010, de 2013)
+
+> [!quote]- Texto literal: RA, art. 661
+> Art. 661. Para efeitos fiscais, é responsável o transportador quando (Decreto-Lei nº 37, de 1966, art. 41): (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> I - constatado que houve, após o embarque, substituição de mercadoria; (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> II - houver extravio de mercadoria em volume descarregado com indícios de violação; ou (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> III - o volume for descarregado com peso ou dimensão inferior ao constante no conhecimento de carga, no manifesto ou em documento de efeito equivalente. (Redação dada pelo Decreto nº 8.010, de 2013)
+
+> [!tip]- Lupa: extravio no trânsito
+> **A ideia em uma frase:** extravio em trânsito não tira o tributo do caminho; ele vira lançamento de ofício contra o responsável (em regra o transportador), salvo se o beneficiário pagar espontaneamente.
+> **Passo a passo:** (1) onde se viu o extravio? Na origem, no percurso ou depois. (2) Dá para seguir? A autoridade pode deixar, apurada a quantidade. (3) Quem paga? O responsável, por lançamento de ofício; sem vistoria. (4) Na passagem, só a **destruição acidental** afasta o II; o **extravio**, não.
+> **Na prova:** na **Q57** do AFRFB 2023 (FGV), o II era devido na mercadoria em trânsito terrestre para o Paraguai **extraviada**.
+
+> [!info]- Ponte
+> - [[#II: não ocorrência e não incidência]]: a Q57 e a destruição acidental em trânsito de passagem (art. 71, VII).
+> - [[#II: sujeitos e mercadoria não identificada]]: o transportador como responsável pelo II no extravio.
+> - [[#Manifesto e conhecimento de carga; conferência final de manifesto (RA, arts. 41 a 49, 63, 554 e 658)]]: o conhecimento de carga, que define se cabe trânsito de passagem.
+
+### Admissão temporária: conceito, requisitos, prazo e garantia (RA, arts. 353 a 366)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito** (art. 353): importação de bens que devam ficar no País por <mark>prazo fixado</mark>, com suspensão **total** ou, na **utilização econômica**, **parcial**. Exemplos do PDF: material de delegações olímpicas e de shows (p. 49-50). Não há nacionalização, porque falta o ânimo de definitividade (p. 50).
+- **Quais bens** (art. 355): os listados em ato da RFB (IN RFB 1.600/2015: eventos científicos, esportivos, comerciais etc., testes e ensaios, reposição em garantia) e os de acordos internacionais (p. 51-52). **Veículos** de transporte internacional de empresa estrangeira autorizada: admissão temporária <mark>independente de procedimento</mark> (art. 357) (p. 52).
+- **Requisitos para conceder** (art. 358, cumulativos) (p. 51-53):
+  1. **caráter temporário**, comprovado por qualquer meio idôneo;
+  2. <mark>sem cobertura cambial</mark>: não há pagamento pela aquisição; aluguel ou arrendamento operacional podem ser pagos. ⚠️ **Doação** é sem cobertura cambial, mas <mark style="background:rgba(255,0,0,0.25)">não</mark> serve, porque é definitiva; ⚠️ "com cobertura cambial" = <mark style="background:rgba(255,0,0,0.25)">errado</mark> (AFRFB 2014, p. 63);
+  3. **adequação** dos bens à finalidade.
+- **Leasing:** o **operacional** (sem opção de compra, sem instituição financeira) cabe na admissão temporária; o **financeiro** é entrada definitiva, importação comum (p. 52). O art. 379 exclui do regime o <mark>arrendamento mercantil financeiro</mark> com arrendadora no exterior.
+- **Condições de aplicação** (art. 363, desde o Decreto 8.010/2013): uso no **prazo** e **só nos fins** previstos; obrigações em **termo de responsabilidade**; **identificação** dos bens (o bem que sai tem de ser o mesmo que entrou, por exemplo pelo número de série). O art. 358 é o que a autoridade verifica; o art. 363, o que o beneficiário cumpre (p. 53-54).
+- **Garantia** (art. 364): exigida, com dispensa pela RFB; segundo o PDF, a IN 1.600/2015 (art. 12) dispensa na <mark>suspensão total</mark>. Sinistro sem culpa reduz a garantia proporcionalmente, a pedido (art. 365) (p. 54).
+- **Indeferimento:** segundo o PDF, o importador é intimado a se manifestar em 10 dias para dar novo tratamento ao bem ou recorrer (p. 54). Na utilização econômica, o tratamento administrativo é o da importação definitiva, salvo ato da SECEX (p. 54).
+- **Prazo** (arts. 360 e 361): fixado na concessão, <mark>contado do desembaraço</mark>, pelo provável período de permanência; segue o art. 307 (1 ano, até 5). Segundo o PDF, pode ser fixado logo entre 1 e 5 anos conforme o contrato. O pedido de prorrogação tem de vir **antes** do fim do prazo: depois, não é conhecido e cabe a multa do art. 709 (art. 361, § 1º) (p. 54-55).
+
+> [!quote]- Texto literal: RA, arts. 353, 355, 357, 358, 360, 361 (caput e § 1º), 363, 364 e 379
+> Art. 353. O regime aduaneiro especial de admissão temporária é o que permite a importação de bens que devam permanecer no País durante prazo fixado, com suspensão total do pagamento de tributos, ou com suspensão parcial, no caso de utilização econômica, na forma e nas condições deste Capítulo (Decreto-Lei nº 37, de 1966, art. 75; e Lei nº 9.430, de 1996, art. 79, caput).
+>
+> Art. 355. O regime poderá ser aplicado aos bens relacionados em ato normativo da Secretaria da Receita Federal do Brasil e aos admitidos temporariamente ao amparo de acordos internacionais.
+>
+> § 1º Os bens admitidos no regime ao amparo de acordos internacionais firmados pelo País estarão sujeitos aos termos e prazos neles previstos.
+>
+> § 2º A autoridade competente poderá indeferir pedido de concessão do regime, em decisão fundamentada, da qual caberá recurso, na forma estabelecida pela Secretaria da Receita Federal do Brasil.
+>
+> Art. 357. Considera-se em admissão temporária, independentemente de qualquer procedimento administrativo, o veículo que ingressar no território aduaneiro a serviço de empresa estrangeira autorizada a operar, no Brasil, nas atividades de transporte internacional de carga ou passageiro. (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> Art. 358. Para a concessão do regime, a autoridade aduaneira deverá observar o cumprimento cumulativo das seguintes condições (Decreto-Lei nº 37, de 1966, art. 75, § 1º, incisos I e III):
+>
+> I - importação em caráter temporário, comprovada esta condição por qualquer meio julgado idôneo;
+>
+> II - importação sem cobertura cambial; e (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> III - adequação dos bens à finalidade para a qual foram importados. (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> Art. 360. No ato da concessão, a autoridade aduaneira fixará o prazo de vigência do regime, que será contado do desembaraço aduaneiro.
+>
+> § 1º Entende-se por vigência do regime o período compreendido entre a data do desembaraço aduaneiro e o termo final do prazo fixado pela autoridade aduaneira para permanência da mercadoria no País, considerado, inclusive, o prazo de prorrogação, quando for o caso.
+>
+> § 2º Na fixação do prazo ter-se-á em conta o provável período de permanência dos bens, indicado pelo beneficiário.
+>
+> Art. 361. O prazo de vigência do regime será fixado observando-se o disposto no art. 307 e no § 1º do art. 355.
+>
+> § 1º Não será conhecido pedido de prorrogação apresentado após o termo final do prazo fixado para permanência dos bens no País, hipótese em que será aplicada a multa referida no art. 709.
+>
+> Art. 363. A aplicação do regime de admissão temporária ficará condicionada à (Decreto-Lei nº 37, de 1966, art. 75, § 1º): (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> I - utilização dos bens dentro do prazo fixado e exclusivamente nos fins previstos; (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> II - constituição das obrigações fiscais em termo de responsabilidade; e (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> III - identificação dos bens. (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> Parágrafo único. A Secretaria da Receita Federal do Brasil disporá sobre a forma de identificação referida no inciso III do caput. (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> Art. 364. Será exigida garantia das obrigações fiscais constituídas no termo de responsabilidade, na forma do art. 759. (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> Parágrafo único. A Secretaria da Receita Federal do Brasil disporá sobre os casos em que poderá ser dispensada a garantia a que se refere o caput (Decreto-Lei nº 37, de 1966, art. 75, § 4º, com a redação dada pela Lei n 12.350, de 2010, art. 40). (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> Art. 379. O regime de admissão temporária de que trata este Capítulo não se aplica à entrada no território aduaneiro de bens objeto de arrendamento mercantil financeiro, contratado com entidades arrendadoras domiciliadas no exterior (Lei nº 6.099, de 12 de setembro de 1974, art. 17, com a redação dada pela Lei nº 7.132, de 26 de outubro de 1983, art. 1º, inciso III).
+
+> [!tip]- Lupa: art. 358 × art. 363
+> **A ideia em uma frase:** o 358 é o checklist da autoridade **para conceder**; o 363 é o compromisso do beneficiário **durante** o regime.
+> **Quadro:**
+>
+> | Art. 358 (conceder) | Art. 363 (aplicar) |
+> | --- | --- |
+> | caráter temporário | uso no prazo e só nos fins previstos |
+> | sem cobertura cambial | termo de responsabilidade |
+> | adequação à finalidade | identificação dos bens |
+>
+> **O erro clássico:** pôr "termo de responsabilidade" e "identificação" entre os requisitos de concessão (era assim antes do Decreto 8.010/2013).
+
+### Admissão temporária: extinção, descumprimento e multa (RA, arts. 367 a 372 e 709)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Extinção** (art. 367), na vigência do regime, para liberar a garantia e baixar o termo (p. 55-57):
+  1. **reexportação** (a forma natural; pode ser parcelada);
+  2. **entrega à Fazenda Nacional**, livre de despesas, se a autoridade aceitar;
+  3. **destruição**, às expensas do interessado (com o resíduo do art. 312);
+  4. **transferência** para outro regime especial;
+  5. **despacho para consumo**, se nacionalizados (inclusive por terceiro autorizado), com o controle administrativo; vedado se a licença de importação estiver vedada ou suspensa.
+- ⚠️ Entrega e destruição <mark>não obrigam ao pagamento</mark> dos tributos suspensos (§ 3º).
+- **Produto equivalente** (art. 368): extingue o regime aplicado a peça recebida para substituição em garantia ou reparo a **exportação de produto equivalente**, só para partes de aeronave e para produtos nacionais exportados que voltam por defeito técnico. Exemplo do PDF: peça de máquina vendida à Itália volta para conserto; sem conserto possível, a exportação de peça nova extingue o regime (p. 57).
+- **Descumprimento** (art. 369): crédito do termo exigido quando (p. 57-58):
+  - I vence o prazo sem prorrogação pedida nem providência do art. 367;
+  - II indeferida a prorrogação ou a providência, não se inicia a reexportação em <mark>30 dias</mark> da ciência (salvo prazo restante maior, art. 367, § 9º);
+  - III os bens apresentados não correspondem aos que entraram;
+  - IV uso em **finalidade diversa**;
+  - V destruição por culpa ou dolo do beneficiário.
+- **Multa** (art. 709): <mark>10% do valor aduaneiro</mark>, mínimo de R$ 500, por descumprimento de condições, requisitos ou prazos da admissão temporária ou do aperfeiçoamento ativo; não se aplica se a reexportação começar nos 30 dias do art. 367, § 9º (p. 58).
+- **Depois da exigência** (art. 370): 30 dias para reexportar (pagando a multa) ou registrar a declaração de importação e pagar.
+- **Substituição do beneficiário** (art. 371): permitida, <mark>sem reiniciar</mark> a contagem do prazo.
+
+> [!quote]- Texto literal: RA, arts. 367 a 369, 371 e 709
+> Art. 367. Na vigência do regime, deverá ser adotada, com relação aos bens, uma das seguintes providências, para liberação da garantia e baixa do termo de responsabilidade:
+>
+> I - reexportação;
+>
+> II - entrega à Fazenda Nacional, livres de quaisquer despesas, desde que a autoridade aduaneira concorde em recebê-los;
+>
+> III - destruição, às expensas do interessado;
+>
+> IV - transferência para outro regime especial; ou
+>
+> V - despacho para consumo, se nacionalizados.
+>
+> § 1º A reexportação de bens poderá ser efetuada parceladamente.
+>
+> § 2º Os bens entregues à Fazenda Nacional terão a destinação prevista nas normas específicas.
+>
+> § 3º A aplicação do disposto nos incisos II e III não obriga ao pagamento dos tributos suspensos.
+>
+> § 4º Se, na vigência do regime, for autorizada a nacionalização dos bens por terceiro, a este caberá promover o despacho para consumo.
+>
+> § 5º A nacionalização dos bens e o seu despacho para consumo serão realizados com observância das exigências legais e regulamentares, inclusive as relativas ao controle administrativo das importações (Decreto-Lei nº 37, de 1966, art. 77).
+>
+> § 6º A nacionalização e o despacho para consumo não serão permitidos quando a licença de importação, para os bens admitidos no regime, estiver vedada ou suspensa.
+>
+> § 7º No caso do inciso V, tem-se por tempestiva a providência para extinção do regime, na data do pedido da licença de importação, desde que este seja formalizado dentro do prazo de vigência do regime, e a licença seja deferida.
+>
+> § 8º A unidade aduaneira onde for processada a extinção deverá comunicar o fato à que concedeu o regime.
+>
+> § 9º Na hipótese de indeferimento do pedido de prorrogação de prazo ou dos requerimentos a que se referem os incisos II a V, o beneficiário deverá iniciar o despacho de reexportação dos bens no prazo de trinta dias, contados da data da ciência da decisão, salvo se superior o período restante fixado para a sua permanência no País.
+>
+> § 10. Quando exigível multa, o despacho de reexportação deverá ser interrompido, formalizando-se a correspondente exigência (Decreto-Lei nº 37, de 1966, art. 71, § 6º, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 1º).
+>
+> Art. 368. Extingue ainda a aplicação do regime de admissão temporária a produto, parte, peça ou componente recebido do exterior, para substituição em decorrência de garantia ou para reparo, revisão, manutenção, renovação ou recondicionamento a exportação de produto equivalente àquele submetido ao regime (Lei nº 10.833, de 2003, art. 60, caput).
+>
+> § 1º O disposto no caput aplica-se exclusivamente aos seguintes bens (Lei nº 10.833, de 2003, art. 60, § 1º, incisos I e II):
+>
+> I - partes, peças e componentes de aeronave, objeto da isenção prevista na alínea “i” do inciso II do art. 136; e
+>
+> II - produtos nacionais exportados definitivamente, ou suas partes e peças, que retornem ao País, mediante admissão temporária, para reparo ou substituição em virtude de defeito técnico que exija sua devolução.
+>
+> § 2º A Secretaria da Receita Federal do Brasil disciplinará os procedimentos para a aplicação do disposto neste artigo e os requisitos para reconhecimento da equivalência entre os bens (Lei nº 10.833, de 2003, art. 60, § 2º).
+>
+> Art. 369. O crédito tributário constituído em termo de responsabilidade será exigido com observância do disposto nos arts. 761 a 766, nas seguintes hipóteses:
+>
+> I - vencimento do prazo de permanência dos bens no País, sem que haja sido requerida a sua prorrogação ou uma das providências previstas no art. 367;
+>
+> II - vencimento de prazo, na situação a que se refere o § 9º do art. 367, sem que seja iniciado o despacho de reexportação do bem;
+>
+> III - apresentação para as providências a que se refere o art. 367, de bens que não correspondam aos ingressados no País;
+>
+> IV - utilização dos bens em finalidade diversa da que justificou a concessão do regime; ou
+>
+> V - destruição dos bens, por culpa ou dolo do beneficiário.
+>
+> § 1º O disposto no caput não se aplica:
+>
+> I - se, à época da exigência do crédito tributário, a emissão da licença de importação para os bens estiver vedada ou suspensa; e
+>
+> II - no caso de bens sujeitos a controles de outros órgãos, cuja permanência definitiva no País não seja autorizada.
+>
+> § 2º Nos casos referidos no § 1º, deverá a autoridade aduaneira providenciar a apreensão dos bens, para fins de aplicação da pena de perdimento.
+>
+> Art. 371. Poderá ser autorizada a substituição do beneficiário do regime.
+>
+> Parágrafo único. A autorização de que trata o caput não implica reinício da contagem do prazo de permanência dos bens no País.
+>
+> Art. 709. Aplica-se a multa de dez por cento sobre o valor aduaneiro, no caso de descumprimento de condições, requisitos ou prazos estabelecidos para aplicação do regime aduaneiro especial de admissão temporária ou de admissão temporária para aperfeiçoamento ativo (Lei nº 10.833, de 2003, art. 72, inciso I).
+>
+> § 1º O valor da multa referida no caput será de R$ 500,00 (quinhentos reais), quando do seu cálculo resultar valor inferior (Lei nº 10.833, de 2003, art. 72, § 1º).
+>
+> § 2º A multa referida no caput não se aplica na hipótese de ser iniciado o despacho de reexportação no prazo fixado no § 9º do art. 367.
+>
+> § 3º A aplicação da multa a que se refere o caput não prejudica a exigência dos tributos incidentes, a aplicação de outras penalidades cabíveis e a representação fiscal para fins penais, quando for o caso (Lei nº 10.833, de 2003, art. 72, § 2º).
+
+> [!tip]- Lupa: as cinco saídas
+> **A ideia em uma frase:** só o despacho para consumo cobra os tributos suspensos; reexportar, entregar e destruir encerram sem cobrança, e transferir empurra a suspensão para outro regime.
+> **Exemplo do PDF (p. 56):** frete mais caro que o bem → entregar à Fazenda; a RFB não aceita e nacionalizar sai caro → destruir sob controle aduaneiro; guindaste alugado que a empresa quer manter → despacho para consumo.
+> **O erro clássico:** achar que destruir ou entregar obriga a pagar os tributos.
+
+> [!info]- Ponte
+> - [[#Infrações e penalidades aduaneiras]]: a multa de 10% do art. 709 entre as multas aduaneiras.
+
+### Admissão temporária para utilização econômica (RA, arts. 373 a 378)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Utilização econômica** (art. 373, § 1º): emprego dos bens na <mark>prestação de serviços a terceiros</mark> ou na <mark>produção de bens destinados a venda</mark>; não serve para proveito próprio do beneficiário (p. 50). Exemplo: máquinas para obra de construção civil.
+- **Pagamento proporcional** (art. 373): impostos federais, PIS/PASEP-Importação e COFINS-Importação, a <mark>1% por mês</mark> do prazo de concessão sobre os tributos originalmente devidos; o restante fica suspenso no termo, com garantia (§§ 3º e 4º) (p. 50, 63).
+- **IBS e CBS:** segundo o PDF, a LC 214 (art. 89, § 1º) manda pagar proporcionalmente, a **0,033% por dia** do prazo de concessão (p. 51). ⚠️ O PDF cita "LC 214/2026"; a lei é a LC 214/2025. Conferir na lei oficial.
+- **Prazo** (art. 374): o do contrato de arrendamento operacional, aluguel ou empréstimo, prorrogável com ele; máximo de <mark>100 meses</mark> (aos 100 meses, a 1% ao mês, os tributos já foram pagos por inteiro). Antes disso, extinção pelo art. 367, inclusive nova admissão temporária sem saída física (p. 55).
+- **Nacionalização** (art. 375): recolhem-se os tributos originalmente devidos, <mark>deduzido o já pago</mark>; segundo o PDF, com juros desde a admissão (p. 50-51).
+- **Exceções** (art. 376): não se aplica o pagamento proporcional, até 31/12/2040, a bens de exploração e produção de petróleo e gás (REPETRO) e de gás natural liquefeito; o inciso da ZFM valia até 04/10/2023.
+- **Momento do II:** registro da declaração de admissão temporária para utilização econômica (art. 73, IV).
+
+> [!quote]- Texto literal: RA, arts. 373 a 376 e 378
+> Art. 373. Os bens admitidos temporariamente no País para utilização econômica ficam sujeitos ao pagamento dos impostos federais, da contribuição para o PIS/PASEP-Importação e da COFINS-Importação, proporcionalmente ao seu tempo de permanência no território aduaneiro, nos termos e condições estabelecidos nesta Seção (Lei nº 9.430, de 1996, art. 79; e Lei nº 10.865, de 2004, art. 14).
+>
+> § 1º Para os efeitos do disposto nesta Seção, considera-se utilização econômica o emprego dos bens na prestação de serviços a terceiros ou na produção de outros bens destinados a venda. (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> § 2º A proporcionalidade a que se refere o caput será obtida pela aplicação do percentual de um por cento, relativamente a cada mês compreendido no prazo de concessão do regime, sobre o montante dos tributos originalmente devidos.
+>
+> § 3º O crédito tributário correspondente à parcela dos tributos com suspensão do pagamento deverá ser constituído em termo de responsabilidade.
+>
+> § 4º Na hipótese do § 3º, será exigida garantia correspondente ao crédito constituído no termo de responsabilidade, na forma do art. 759, ressalvados os casos de expressa dispensa, estabelecidos em ato normativo da Secretaria da Receita Federal do Brasil.
+>
+> Art. 374. O regime será concedido pelo prazo previsto no contrato de arrendamento operacional, de aluguel ou de empréstimo, celebrado entre o importador e a pessoa estrangeira, prorrogável na medida da extensão do prazo estabelecido no contrato, observado o disposto no art. 373. (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> § 1º O prazo máximo de vigência do regime de que trata o art. 373 será de cem meses. (Redação dada pelo Decreto nº 8.187, de 2014)
+>
+> § 2º Antes do término do prazo estipulado no § 1, o beneficiário deverá providenciar a extinção do regime, conforme previsto no art. 367, sendo facultada a transferência para outro regime aduaneiro especial, inclusive a concessão de nova admissão temporária, que poderá ocorrer sem a necessidade de saída física dos bens do território nacional. (Incluído pelo Decreto nº 8.187, de 2014)
+>
+> § 3º O prazo estipulado no § 1º não se aplica ao regime aduaneiro de que trata o art. 458. (Incluído pelo Decreto nº 8.187, de 2014)
+>
+> Art. 375. No caso de extinção da aplicação do regime mediante despacho para consumo, os tributos originalmente devidos deverão ser recolhidos deduzido o montante já pago.
+>
+> Art. 376. O disposto no art. 373 não se aplica (Lei nº 9.430, de 1996, art. 79, parágrafo único, com a redação dada pela Medida Provisória nº 2.189-49, de 23 de agosto de 2001, art. 13):
+>
+> I - até 31 de dezembro de 2040: (Redação dada pelo Decreto nº 9.128, de 2017) (Produção de efeito)
+>
+> a) aos bens destinados às atividades de exploração, desenvolvimento e produção de petróleo e de gás natural, cuja permanência no País seja de natureza temporária, constantes da relação a que se refere o § 1º do art. 458; e (Redação dada pelo Decreto nº 9.128, de 2017) (Produção de efeito)
+>
+> b) aos bens destinados às atividades de transporte, movimentação, transferência, armazenamento ou regaseificação de gás natural liquefeito, constantes de relação a ser estabelecida pela Secretaria da Receita Federal do Brasil; e
+>
+> II - até 4 de outubro de 2023, aos bens importados temporariamente e para utilização econômica por empresas que se enquadrem nas disposições do Decreto-Lei nº 288, de 28 de fevereiro de 1967, durante o período de sua permanência na Zona Franca de Manaus, os quais serão submetidos ao regime de admissão temporária com suspensão total do pagamento de tributos.
+>
+> Art. 378. Na administração do regime de admissão temporária para utilização econômica, aplica-se subsidiariamente o disposto na Seção I.
+
+> [!tip]- Lupa: a conta do 1% ao mês
+> **A ideia em uma frase:** paga-se 1% do tributo cheio por mês de regime; o resto fica suspenso e só vira pagamento se o bem for nacionalizado.
+> **Exemplo do PDF (p. 50-51):** guindaste com valor aduaneiro de R$ 500.000 e II de 30% → II cheio de R$ 150.000. Em 10 meses de uso econômico, paga **R$ 15.000** (10%) e ficam suspensos R$ 135.000 no termo. Se nacionalizar, paga os R$ 135.000 restantes, com juros desde a admissão.
+> **Na prova:** na **Q59** do AFRFB 2023 (FGV), filial de estrangeira que traz máquinas para obra de infraestrutura e as devolve depois → **(E)** admissão temporária para **utilização econômica**; a (B) era aperfeiçoamento ativo (os bens não seriam industrializados nem consertados) e a (C), "aperfeiçoamento **passivo**", não existe na admissão temporária (p. 89). No **Analista 2023** (FGV), a draga holandesa para desobstruir o canal de Paranaguá → **(D)**, II proporcional a **1% ao mês**; as erradas falavam em depreciação, isenção e proibição de transferir o regime (p. 88).
+> **O erro clássico:** pôr a depreciação do bem na conta, ou chamar de isenção.
+
+> [!info]- Ponte
+> - [[#II: fato gerador e seu momento]]: o art. 73, IV.
+> - [[P2 - Reforma Tributária#Importação de bens materiais (arts. 65 a 78)]]: o momento do IBS e da CBS na liberação em admissão temporária para utilização econômica (LC 214, art. 67, II).
+
+### Admissão temporária para aperfeiçoamento ativo e Carnê ATA (RA, arts. 380 a 382)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito** (art. 380): ingresso temporário, com suspensão, de mercadoria estrangeira ou desnacionalizada destinada a **aperfeiçoamento ativo** e posterior reexportação (p. 59).
+- **Operações** (§ 1º): industrialização por <mark>beneficiamento, montagem, renovação, recondicionamento, acondicionamento ou reacondicionamento</mark> aplicada ao próprio bem; e conserto, reparo ou restauração de bens estrangeiros. ⚠️ Fica de fora a <mark style="background:rgba(255,0,0,0.25)">transformação</mark>, que gera produto novo (muda os 4 primeiros dígitos da NCM) e é incompatível com sair o mesmo bem que entrou (p. 59). ⚠️ O PDF transcreve o inciso II com "que devam retornar, modificados, ao país de origem"; a redação vigente (Decreto 7.213/2010) termina em "bens estrangeiros".
+- **Condições** (§ 2º): mercadoria de <mark>pessoa sediada no exterior</mark>, sem cobertura cambial; beneficiário **pessoa jurídica sediada no País**; operação prevista em **contrato de prestação de serviço** (p. 59-60). Aplicam-se, no que couber, as normas da admissão temporária (art. 382), inclusive a multa do art. 709.
+- **Carnê ATA** (Convenção de Istambul, Decreto 7.545/2011; segundo o PDF, IN RFB 2.036/2021): documento internacional que vale como declaração, identifica os bens e traz **garantia internacional**; serve para exposições e feiras, material profissional, fins educacionais, científicos ou culturais, uso pessoal e esportes; validade máxima de 1 ano. Segundo o PDF, no Brasil a CNI emitia e garantia, mas <mark>desde 2021 não se admitem novas operações</mark>, por falta de associação garantidora; a Convenção segue vigente (p. 60-62).
+
+> [!quote]- Texto literal: RA, arts. 380 a 382
+> Art. 380. O regime aduaneiro especial de admissão temporária para aperfeiçoamento ativo é o que permite o ingresso, para permanência temporária no País, com suspensão do pagamento de tributos, de mercadorias estrangeiras ou desnacionalizadas, destinadas a operações de aperfeiçoamento ativo e posterior reexportação.
+>
+> § 1º Consideram-se operações de aperfeiçoamento ativo, para os efeitos deste Capítulo:
+>
+> I - as operações de industrialização relativas ao beneficiamento, à montagem, à renovação, ao recondicionamento, ao acondicionamento ou ao reacondicionamento aplicadas ao próprio bem; e
+>
+> II - o conserto, o reparo, ou a restauração de bens estrangeiros. (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> § 2º São condições básicas para a aplicação do regime:
+>
+> I - que as mercadorias sejam de propriedade de pessoa sediada no exterior e admitidas sem cobertura cambial;
+>
+> II - que o beneficiário seja pessoa jurídica sediada no País; e
+>
+> III - que a operação esteja prevista em contrato de prestação de serviço.
+>
+> Art. 381. A Secretaria da Receita Federal do Brasil poderá, no âmbito de sua competência, editar atos normativos para a implementação do disposto neste Capítulo.
+>
+> Art. 382. Aplicam-se ao regime, no que couber, as normas previstas para o regime de admissão temporária.
+
+> [!tip]- Lupa: aperfeiçoamento ativo × passivo
+> **A ideia em uma frase:** **ativo** é bem estrangeiro que **entra** para ser trabalhado aqui (admissão temporária); **passivo** é bem nacional que **sai** para ser trabalhado lá fora (exportação temporária).
+> **Exemplo do PDF (p. 60):** máquina estrangeira que entra para conserto e volta ao exterior → aperfeiçoamento ativo.
+> **Na prova:** a Q59 do AFRFB 2023 usou "admissão temporária para aperfeiçoamento passivo" como distrator (C): não existe (p. 89).
+> **O erro clássico:** aceitar transformação no aperfeiçoamento ativo.
+
+### Drawback: modalidades e competência (RA, arts. 383 e 397 a 399)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Natureza:** <mark>incentivo à exportação</mark> (art. 383): desonera os insumos empregados ou consumidos na produção de bens exportados ou a exportar; por isso a importação no regime é <mark>dispensada do exame de similaridade</mark> (art. 118) (p. 90).
+- **Modalidades** (art. 383) (p. 90-92):
+  - **suspensão:** suspende II, IPI, PIS/COFINS e PIS/COFINS-Importação na importação, combinada ou não com compra no mercado interno, de insumo para produto **a ser exportado**;
+  - **isenção:** isenção do II e alíquota zero dos demais na reposição de mercadoria **equivalente** à usada em produto **já exportado** (reposição de estoque);
+  - **restituição:** restitui, total ou parcialmente, os tributos **pagos** na importação de insumo de produto já exportado; pode ser por **crédito fiscal** em qualquer importação posterior (art. 398); o PDF diz que é pouco usada.
+- **Competência:** suspensão e isenção, <mark>SECEX</mark> (arts. 386 e 393), só para pessoa jurídica habilitada por ela (art. 383, § 3º); restituição, <mark>RFB</mark> (art. 397), pela unidade que jurisdiciona o produtor (art. 399) (p. 90).
+- **Equivalente** (art. 383, § 1º): nacional ou estrangeira, da mesma espécie, qualidade e quantidade da adquirida ou importada sem o benefício; segundo o PDF, a regulamentação admite modelo de **tecnologia similar** (evolução tecnológica: a peça "Y" no lugar da "X") (p. 91-92).
+- **Reforma** (segundo o PDF, p. 91, 93): a LC 214/2025 prevê suspensão do **IBS e da CBS** só no **drawback suspensão**; isenção e restituição não alcançam esses tributos.
+
+> [!quote]- Texto literal: RA, arts. 383 e 397 a 399
+> Art. 383. O regime de drawback é considerado incentivo à exportação, e pode ser aplicado nas seguintes modalidades: (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> I - suspensão - permite a suspensão do pagamento do Imposto de Importação, do Imposto sobre Produtos Industrializados, da Contribuição para o PIS/PASEP, da COFINS, da Contribuição para o PIS/PASEP-Importação e da COFINS-Importação, na importação, de forma combinada ou não com a aquisição no mercado interno, de mercadoria para emprego ou consumo na industrialização de produto a ser exportado (Lei n 11.945, de 4 de junho de 2009, art. 12, caput); (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> II - isenção - permite a isenção do Imposto de Importação e a redução a zero do Imposto sobre Produtos Industrializados, da Contribuição para o PIS/PASEP, da COFINS, da Contribuição para o PIS/PASEP-Importação e da COFINS-Importação, na importação, de forma combinada ou não com a aquisição no mercado interno, de mercadoria equivalente à empregada ou consumida na industrialização de produto exportado (Lei n 12.350, de 2010, art. 31, caput); e (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> III - restituição - permite a restituição, total ou parcial, dos tributos pagos na importação de mercadoria exportada após beneficiamento, ou utilizada na fabricação, complementação ou acondicionamento de outra exportada (Decreto-Lei nº 37, de 1966, art. 78, caput, inciso I). (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> § 1º Para os efeitos do disposto no inciso II do caput, considera-se como equivalente a mercadoria nacional ou estrangeira da mesma espécie, qualidade e quantidade, daquela anteriormente adquirida no mercado interno ou importada sem fruição dos benefícios referidos no caput (Lei nº 12.350, de 2010, art. 31, § 4º). (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> § 2º Os tratamentos referidos nos incisos I e II do caput não alcançam as hipóteses previstas nos incisos IV a IX do caput do art. 3 da Lei n 10.637, de 2002, nos incisos III a IX do caput do art. 3 da Lei n 10.833, de 29 de dezembro de 2003, e nos incisos III a V do caput do art. 15 da Lei n 10.865, de 2004 (Lei nº 11.945, de 2009, art. 12, § 1º, inciso II; e Lei nº 12.350, de 2010, art. 31, § 2º). (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> § 3º Apenas a pessoa jurídica habilitada pela Secretaria de Comércio Exterior poderá efetuar operações com os tratamentos indicados nos incisos I e II do caput (Lei nº 11.945, de 2009, art. 12, § 2º, com a redação dada pela Lei n 12.058, de 13 de outubro de 2009, art. 17). (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> § 4º A Secretaria da Receita Federal do Brasil e a Secretaria de Comércio Exterior disciplinarão em ato conjunto o disposto nos incisos I e II do caput (Lei nº 11.945, de 2009, art. 12, § 3º; e Lei nº 12.350, de 2010, art. 33). (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> Art. 397. A concessão do regime, na modalidade de restituição, é de competência da Secretaria da Receita Federal do Brasil, e poderá abranger, total ou parcialmente, os tributos pagos na importação de mercadoria exportada após beneficiamento, ou utilizada na fabricação, complementação ou acondicionamento de outra exportada.
+>
+> Parágrafo único. Para usufruir do regime, o interessado deverá comprovar a exportação de produto em cujo beneficiamento, fabricação, complementação ou acondicionamento tenham sido utilizadas as mercadorias importadas referidas no caput.
+>
+> Art. 398. A restituição do valor correspondente aos tributos poderá ser feita mediante crédito fiscal, a ser utilizado em qualquer importação posterior (Decreto-Lei nº 37, de 1966, art. 78, § 1º).
+>
+> Art. 399. Na modalidade de restituição, o regime será aplicado pela unidade aduaneira que jurisdiciona o estabelecimento produtor, atendidas as normas estabelecidas pela Secretaria da Receita Federal do Brasil, para reconhecimento do direito creditório.
+
+> [!tip]- Lupa: as três modalidades
+> **A ideia em uma frase:** a pergunta é quando a exportação acontece em relação ao benefício.
+>
+> | Modalidade | Exportação | Benefício | Quem concede |
+> | --- | --- | --- | --- |
+> | Suspensão | depois | tributo suspenso na compra do insumo | SECEX |
+> | Isenção | antes | repõe o estoque sem tributo | SECEX |
+> | Restituição | antes | devolve o tributo pago (crédito fiscal) | RFB |
+>
+> **Exemplo do PDF (p. 91-92):** montadora importa pneus e motores com suspensão para carro a exportar (suspensão); se pagou tudo e já exportou, a próxima compra equivalente sai isenta (isenção); se não quer comprar mais, pede a devolução do que pagou (restituição).
+> **Na prova:** no **Analista 2023** (FGV), a correta era **(B)**: suspensão e isenção autorizadas pela **SECEX** por ato concessório. A (A) dava a suspensão à RFB; a (C) e a (D) chamavam de "reposição de estoque" a restituição e a suspensão (é a **isenção**); a (E) dava tudo à RFB (p. 102-103).
+> **O erro clássico:** trocar a reposição de estoque (isenção) por outra modalidade.
+
+> [!info]- Ponte
+> - [[#II: imunidades e exame de similaridade]]: a dispensa do exame de similaridade no drawback.
+
+### Drawback: alcance, ato concessório e regimes atípicos (RA, arts. 384-B, 386 a 387, 393 a 395 e 400 a 402)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Industrialização,** para o drawback, é qualquer operação que modifique natureza, funcionamento, acabamento, apresentação ou finalidade do produto, ou o aperfeiçoe para consumo (p. 93). Também cabe em **reparo, criação, cultivo ou atividade extrativista** e para **fabricante-intermediário** que fornece a industrial-exportadora (arts. 386-A e 393-B).
+- **Mercado interno:** desde as Leis 11.945/2009 e 12.350/2010, suspensão e isenção alcançam também as **compras no mercado interno**, para não deixar o fornecedor nacional em desvantagem (p. 93); na isenção, o beneficiário escolhe importar ou comprar aqui a equivalente (art. 393-A).
+- **Fora do regime** (art. 383, § 2º): segundo o PDF, os principais casos são <mark style="background:rgba(255,0,0,0.25)">energia elétrica e térmica</mark> e <mark style="background:rgba(255,0,0,0.25)">bens do ativo imobilizado</mark> usados na produção; pela Portaria SECEX 44/2020, também insumo de produto para consumo na ZFM ou em ALC (p. 93).
+- **Simples Nacional:** pode usar suspensão e isenção na importação, mas não na compra de fornecedor também optante (p. 93).
+- **Ato concessório:** pelo Siscomex; o registro informatizado vale como ato concessório (art. 386, § 2º); traz produto exportado, insumos com NCM, quantidades e valores (art. 394). Segundo o PDF, a SECEX analisa em até **30 dias** (p. 94). Pode ser concedido e comprovado pelo **fluxo físico** ou pelos **fluxos financeiros** (arts. 384-B e 387).
+- **Garantias:** no drawback suspensão, o desembaraço exige **termo de responsabilidade** (art. 386, § 3º); a garantia, se exigida, só cobre os tributos suspensos e cai conforme se comprovam as exportações (§ 4º).
+- **Regimes atípicos** (p. 94-95): **embarcação** (Lei 8.402/1992; suspensão ou isenção; a embarcação vendida no mercado interno conta como exportada; só insumo importado) e **licitação internacional** (art. 386-B; <mark>só suspensão</mark>; máquinas e equipamentos para o mercado interno, pagos com financiamento de instituição internacional de que o Brasil participe, de entidade governamental estrangeira ou do BNDES com recursos do exterior; sem compromisso de exportar).
+- **Detalhes:** subprodutos e resíduos não exportados de até <mark>5%</mark> do valor importado são desprezados (art. 401); mercadoria com II isento ou zero pode ter o regime para os demais tributos (art. 402).
+
+> [!quote]- Texto literal: RA, arts. 384-B, 386, 386-A, 386-B (caput), 387, 393-A, 393-B, 394, 401 e 402
+> Art. 384-B. Os atos concessórios de drawback poderão ser deferidos, a critério da Secretaria de Comércio Exterior, levando-se em conta a agregação de valor e o resultado da operação (Lei nº 11.945, de 2009, art. 14). (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> § 1º A comprovação do regime poderá ser realizada com base no fluxo físico, por meio de comparação entre os volumes de importação e de aquisição no mercado interno em relação ao volume exportado, considerada, ainda, a variação cambial das moedas de negociação (Lei nº 11.945, de 2009, art. 14, § 1º). (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> § 2º A Secretaria da Receita Federal do Brasil e a Secretaria de Comércio Exterior disciplinarão em ato conjunto o disposto neste artigo (Lei nº 11.945, de 2009, art. 14, § 2º). (Incluído pelo Decreto nº 7.213, de 2010)
+>
+> Art. 386. A concessão do regime, na modalidade de suspensão, é de competência da Secretaria de Comércio Exterior, devendo ser efetivada, em cada caso, por meio do SISCOMEX.
+>
+> § 1º A concessão do regime será feita com base nos registros e nas informações prestadas, no SISCOMEX, pelo interessado, conforme estabelecido pela Secretaria de Comércio Exterior.
+>
+> § 2º O registro informatizado da concessão do regime equivale, para todos os efeitos legais, ao ato concessório de drawback.
+>
+> § 3º Para o desembaraço aduaneiro da mercadoria a ser admitida no regime, será exigido termo de responsabilidade na forma disciplinada em ato normativo da Secretaria da Receita Federal do Brasil.
+>
+> § 4º Quando constar do ato concessório do regime a exigência de prestação de garantia, esta só alcançará o valor dos tributos suspensos e será reduzida à medida que forem comprovadas as exportações.
+>
+> Art. 386-A. O tratamento referido no inciso I do caput do art. 383 aplica-se também à importação, de forma combinada ou não com a aquisição no mercado interno: (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> I - de mercadorias para emprego em reparo, criação, cultivo ou atividade extrativista de produto a ser exportado (Lei nº 11.945, de 2009, art. 12, § 1º, inciso I); e (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> II - por empresas denominadas fabricantes-intermediários, para industrialização de produto intermediário a ser diretamente fornecido a empresas industriais-exportadoras, para emprego ou consumo na industrialização de produto final destinado à exportação (Lei nº 11.945, de 2009, art. 12, § 1º, inciso III, com a redação dada pela Lei nº 12.058, de 13 de outubro de 2009, art. 17). (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> Art. 386-B. O regime de drawback, na modalidade de suspensão, poderá ainda ser concedido à importação de matérias-primas, produtos intermediários e componentes destinados à fabricação, no País, de máquinas e equipamentos a serem fornecidos no mercado interno, em decorrência de licitação internacional, contra pagamento em moeda conversível proveniente de financiamento concedido por instituição financeira internacional da qual o Brasil participe, ou por entidade governamental estrangeira ou, ainda, pelo Banco Nacional de Desenvolvimento Econômico e Social com recursos captados no exterior (Lei nº 8.032, de 1990, art. 5º, com a redação dada pela Lei nº 10.184, de 12 de fevereiro de 2001, art. 5º). (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> Art. 387. O regime de drawback, na modalidade de suspensão, poderá ser concedido e comprovado, a critério da Secretaria de Comércio Exterior, com base unicamente na análise dos fluxos financeiros das importações e exportações, bem como da compatibilidade entre as mercadorias a serem importadas e aquelas a exportar.
+>
+> Parágrafo único. O disposto no caput não dispensa a observância das demais disposições desta Seção. (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> Art. 393-A. O beneficiário do drawback, na modalidade de isenção, poderá optar pela importação ou pela aquisição no mercado interno da mercadoria equivalente, de forma combinada ou não, considerada a quantidade total adquirida ou importada com pagamento de tributos (Lei nº 12.350, de 2010, art. 31, § 3º). (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> Art. 393-B. O drawback, na modalidade de isenção, aplica-se também à importação, de forma combinada ou não com a aquisição no mercado interno, de mercadoria equivalente (Lei nº 12.350, de 2010, art. 31, § 1º): (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> I - à empregada em reparo, criação, cultivo ou atividade extrativista de produto já exportado; e (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> II - para industrialização de produto intermediário fornecido diretamente a empresa industrial-exportadora e empregado ou consumido na industrialização de produto final já exportado. (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> Art. 394. O regime será concedido mediante ato concessório do qual constarão:
+>
+> I - valor e especificação da mercadoria exportada;
+>
+> II - especificação e classificação fiscal na Nomenclatura Comum do Mercosul das mercadorias a serem importadas ou adquiridas no mercado interno, com as quantidades e os valores respectivos, estabelecidos com base na mercadoria exportada; e (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> III - valor unitário da mercadoria importada ou adquirida no mercado interno, empregada ou consumida na industrialização de produto exportado, ou nas outras atividades permitidas ao amparo do regime. (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> Parágrafo único. A Secretaria de Comércio Exterior poderá estabelecer outros requisitos que devam constar no ato concessório.
+>
+> Art. 401. Na concessão do regime serão desprezados os subprodutos e os resíduos não exportados, quando seu montante não exceder de cinco por cento do valor do produto importado.
+>
+> Art. 402. Na hipótese de mercadoria isenta do imposto de importação ou cuja alíquota seja zero, poderá ser concedido o regime relativamente aos demais tributos devidos na importação.
+
+> [!info]- Ponte
+> - [[#Incentivos fiscais à exportação: imunidades e créditos]]: o drawback entre os incentivos à exportação.
+> - [[#Termo de responsabilidade e garantia (RA, arts. 758 a 766)]]: o termo exigido no drawback suspensão.
+
+### Drawback: prazo, fungibilidade, extinção e ICMS (RA, arts. 388 a 390 e 402-A)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Compromisso de exportação:** na suspensão, o beneficiário se obriga a exportar o produto do ato concessório, nos valores, quantidades e prazos fixados (p. 95). Os insumos devem ser **integralmente** usados na produção ou na embalagem do exportado; o excedente só vai ao mercado interno pagando os tributos suspensos (art. 389).
+- **Prazo** (art. 388): <mark>1 ano, com uma única prorrogação por igual período</mark>; para bens de capital de **longo ciclo de fabricação**, até <mark>5 anos</mark>; o termo final é o prazo do compromisso de exportação (p. 95). Segundo o PDF, documentos guardados por **5 anos**; na isenção de bens de longo ciclo, aceitam-se operações dos 5 anos anteriores ao pedido (p. 94-95).
+- **Fungibilidade** (art. 402-A): para cumprir o compromisso, o insumo com suspensão pode ser <mark>substituído por equivalente</mark> comprado sem suspensão; vale também na isenção; depende de ato conjunto RFB/SECEX (hoje, segundo o PDF, a Portaria Conjunta SECINT/RFB 76/2022). Acabou com a exigência de **vinculação física** (p. 95-96).
+- **Inadimplemento** (art. 390): em até <mark>30 dias</mark> do prazo para exportar (ou na renúncia), o beneficiário escolhe: **devolução ao exterior**; **destruição** sob controle aduaneiro; **destinação para consumo** dos remanescentes, com tributos e acréscimos; ou **entrega à Fazenda**, se aceita. Outras condições descumpridas: pedido de regularização ao órgão concedente (p. 96-98). Sem nenhuma dessas providências, declara-se inadimplemento **total** (nenhuma exportação) ou **parcial** (p. 98).
+- ⚠️ O Decreto 8.010/2013 trocou "devolução ao exterior **ou reexportação**" por só "devolução": o insumo do drawback entra **em definitivo**, então <mark style="background:rgba(255,0,0,0.25)">não se fala em reexportação</mark> (p. 97).
+- ⚠️ A destinação para consumo é a <mark>única saída com recolhimento</mark> (p. 98).
+- **ICMS** (segundo o PDF, p. 98): o Convênio ICMS 27/90 isenta a importação no <mark>drawback suspensão</mark>; ficam fora o drawback isenção e as compras no mercado interno. Até 2033 o ICMS convive com o IBS.
+
+> [!quote]- Texto literal: RA, arts. 388 a 390 e 402-A
+> Art. 388. O prazo de vigência do regime será de um ano, admitida uma única prorrogação, por igual período, salvo nos casos de importação de mercadorias destinadas à produção de bens de capital de longo ciclo de fabricação, quando o prazo máximo será de cinco anos (Decreto-Lei nº 1.722, de 3 de dezembro de 1979, art. 4º, caput e parágrafo único).
+>
+> Parágrafo único. Os prazos de que trata o caput terão como termo final o fixado para o cumprimento do compromisso de exportação assumido na concessão do regime.
+>
+> Art. 389. As mercadorias admitidas no regime, na modalidade de suspensão, deverão ser integralmente utilizadas no processo produtivo ou na embalagem, acondicionamento ou apresentação das mercadorias a serem exportadas.
+>
+> Parágrafo único. O excedente de mercadorias produzidas ao amparo do regime, em relação ao compromisso de exportação estabelecido no respectivo ato concessório, poderá ser consumido no mercado interno somente após o pagamento dos tributos suspensos dos correspondentes insumos ou produtos importados, com os acréscimos legais devidos.
+>
+> Art. 390. As mercadorias admitidas no regime que, no todo ou em parte, deixarem de ser empregadas no processo produtivo de bens, conforme estabelecido no ato concessório, ou que sejam empregadas em desacordo com este, ficam sujeitas aos seguintes procedimentos:
+>
+> I - no caso de inadimplemento do compromisso de exportar, em até trinta dias do prazo fixado para exportação:
+>
+> a) devolução ao exterior; (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> b) destruição, sob controle aduaneiro, às expensas do interessado; (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> c) destinação para consumo das mercadorias remanescentes, com o pagamento dos tributos suspensos e dos acréscimos legais devidos; ou (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> d) entrega à Fazenda Nacional, livres de quaisquer despesas e ônus, desde que a autoridade aduaneira concorde em recebê-las; (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> II - no caso de renúncia à aplicação do regime, adoção, no momento da renúncia, de um dos procedimentos previstos no inciso I; e
+>
+> III - no caso de descumprimento de outras condições previstas no ato concessório, requerimento de regularização junto ao órgão concedente, a critério deste.
+>
+> Art. 402-A. Para efeitos de adimplemento do compromisso de exportação no regime de drawback, na modalidade de suspensão, as mercadorias importadas ou adquiridas no mercado interno com suspensão do pagamento dos tributos incidentes podem ser substituídas por outras mercadorias equivalentes, conforme definição constante do § 1º do art. 383, importadas ou adquiridas sem suspensão do pagamento dos tributos incidentes (Lei nº 11.774, de 2008, art. 17, caput, com a redação dada pela Lei nº 12.350, de 2010, art. 32). (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> § 1º O disposto no caput aplica-se também ao regime de drawback na modalidade de isenção (Lei nº 11.774, de 2008, art. 17, § 1º, com a redação dada pela Lei nº 12.350, de 2010, art. 32). (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> § 2º A aplicação do disposto neste artigo fica condicionada à edição de ato normativo específico conjunto da Secretaria da Receita Federal do Brasil e da Secretaria de Comércio Exterior (Lei nº 11.774, de 2008, art. 17, § 2º, com a redação dada pela Lei nº 12.350, de 2010, art. 32). (Incluído pelo Decreto nº 8.010, de 2013)
+
+> [!tip]- Lupa: não exportou, e agora?
+> **A ideia em uma frase:** são 30 dias para dar destino ao insumo, e só o consumo interno paga tributo.
+> **Passo a passo:** (1) o prazo do compromisso venceu sem exportação? (2) Em 30 dias: devolver ao exterior, destruir, despachar para consumo (paga) ou entregar à Fazenda. (3) Não fez nada? Inadimplemento total ou parcial.
+> **Exemplo do PDF (p. 97):** peças importadas para carros que não foram fabricados podem ser **devolvidas** ao exterior, sem tributo.
+> **O erro clássico:** chamar a devolução de "reexportação" ou exigir que a peça exportada seja fisicamente a mesma que entrou (a fungibilidade dispensa).
+
+### Entreposto aduaneiro na importação (RA, arts. 404 a 409)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito** (art. 404): armazenagem de mercadoria estrangeira em <mark>recinto alfandegado de uso público</mark>, com suspensão dos impostos federais, do PIS/PASEP-Importação e da COFINS-Importação. Serve muito para **importação em consignação**: exemplo do PDF, estoque de peças de reposição de montadora estrangeira esperando comprador (p. 119-120). ⚠️ "Com incidência de PIS/COFINS-Importação" = <mark style="background:rgba(255,0,0,0.25)">errado</mark> (AFRFB 2014, p. 127-128).
+- **Outros locais** (art. 405): feira, congresso, mostra ou evento em recinto **privativo** alfandegado para isso; instalação portuária de uso privativo misto; **plataformas** de petróleo e gás em construção ou conversão contratadas por empresa do exterior; **estaleiros** e instalações à beira-mar para estruturas marítimas. Nos três últimos, depende de autorização da RFB (§ 3º) (p. 120-121).
+- **Alfandegamento do evento** (§ 1º): até <mark>30 dias antes e 30 depois</mark> do evento; mais **60 dias**, excepcionalmente, para **congresso, mostra ou evento semelhante**, <mark style="background:rgba(255,0,0,0.25)">não para feira</mark> (p. 121).
+- **Beneficiário** (art. 406): o **promotor do evento**; o **contratado** pela empresa do exterior (plataformas e estaleiros); o **consignatário** nos demais casos. Segundo o PDF (IN SRF 241/2002), o permissionário ou concessionário do recinto também pode ser, quando consignatário (p. 121).
+- **Cobertura cambial** (art. 407): <mark>com ou sem</mark>. Segundo o PDF, evento e administrador do recinto como beneficiário, só **sem** (p. 122).
+- **Prazo** (art. 408): até <mark>1 ano</mark>, prorrogável até **2 anos** no total, do desembaraço de admissão; excepcionalmente até **3 anos**. Evento: o prazo do alfandegamento; plataformas e estaleiros: o do contrato (p. 121-122).
+- **Destinação** (art. 409), em até <mark>45 dias</mark> do fim do prazo, sob pena de **abandono**: despacho para consumo, reexportação, exportação ou transferência. O adquirente só despacha para consumo se comprou **direto do proprietário no exterior**; mercadoria sem cobertura cambial é **nacionalizada antes** de ir a consumo ou exportação; mercadoria de evento não pode ser exportada (p. 122-124).
+- **Leitura do PDF** (p. 123-124): o despacho para consumo é a saída mais comum (a venda), e o **adquirente** é contribuinte do II (art. 104, III); exportação = **entreposto vinculado** (a mercadoria já tem o exterior como destino); com cobertura cambial, <mark style="background:rgba(255,0,0,0.25)">não há reexportação</mark> e só o próprio beneficiário despacha para consumo.
+
+> [!quote]- Texto literal: RA, arts. 404 a 409
+> Art. 404. O regime especial de entreposto aduaneiro na importação é o que permite a armazenagem de mercadoria estrangeira em recinto alfandegado de uso público, com suspensão do pagamento dos impostos federais, da contribuição para o PIS/PASEP-Importação e da COFINS-Importação incidentes na importação (Decreto-Lei nº 1.455, de 1976, art. 9º, com a redação dada pela Medida Provisória nº 2.158-35, de 2001, art. 69; e Lei nº 10.865, de 2004, art. 14).
+>
+> Art. 405. O regime permite, ainda, a permanência de mercadoria estrangeira em:
+>
+> I - feira, congresso, mostra ou evento semelhante, realizado em recinto de uso privativo, previamente alfandegado para esse fim (Decreto-Lei nº 1.455, de 1976, art. 16, com a redação dada pela Medida Provisória nº 2.158-35, de 2001, art. 69);
+>
+> II - instalações portuárias de uso privativo misto, previstas na alínea “b” do inciso II do § 2º do art. 4º da Lei nº 8.630, de 1993 (Lei nº 10.833, de 2003, art. 62, inciso I);
+>
+> III - plataformas destinadas à pesquisa e lavra de jazidas de petróleo e gás natural em construção ou conversão no País, contratadas por empresas sediadas no exterior (Lei nº 10.833, de 2003, art. 62, inciso II); e
+>
+> IV - estaleiros navais ou em outras instalações industriais localizadas à beira-mar, destinadas à construção de estruturas marítimas, plataformas de petróleo e módulos para plataformas (Lei nº 10.833, de 2003, art. 62, parágrafo único).
+>
+> § 1º Na hipótese do inciso I do caput, o alfandegamento do recinto será declarado por período que alcance não mais que os trinta dias anteriores e os trinta dias posteriores aos fixados para início e término do evento, prazos estes que poderão, excepcionalmente, ser acrescidos de até sessenta dias, nos casos de congresso, mostra ou evento semelhante, mediante justificativa. (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> § 2º Dentro do período a que se refere o § 1º, a mercadoria poderá ser admitida no regime de entreposto aduaneiro em recinto alfandegado de uso público, sem reinício da contagem do prazo.
+>
+> § 3º Na hipótese dos incisos II a IV, a operação no regime depende de autorização da Secretaria da Receita Federal do Brasil (Lei nº 10.833, de 2003, art. 62, caput).
+>
+> Art. 406. É beneficiário do regime de entreposto aduaneiro na importação:
+>
+> I - o promotor do evento, no caso a que se refere o inciso I do art. 405;
+>
+> II - o contratado pela empresa sediada no exterior, no caso a que se referem os incisos III e IV do art. 405 (Lei nº 10.833, de 2003, art. 62, parágrafo único); ou
+>
+> III - o consignatário da mercadoria entrepostada, nos demais casos.
+>
+> Art. 407. É permitida a admissão no regime de mercadoria importada com ou sem cobertura cambial.
+>
+> Art. 408. A mercadoria poderá permanecer no regime de entreposto aduaneiro na importação pelo prazo de até um ano, prorrogável por período não superior, no total, a dois anos, contados da data do desembaraço aduaneiro de admissão.
+>
+> § 1º Em situações especiais, poderá ser concedida nova prorrogação, respeitado o limite máximo de três anos.
+>
+> § 2º Na hipótese de a mercadoria permanecer em feira, congresso, mostra ou evento semelhante, o prazo de vigência será equivalente àquele estabelecido para o alfandegamento do recinto.
+>
+> § 3º Nas hipóteses referidas nos incisos III e IV do art. 405, o regime será concedido pelo prazo previsto no contrato.
+>
+> § 4º Nas hipóteses previstas nos incisos III e IV do caput do art. 405, quando ocorrer rescisão de contrato ou sua não prorrogação por motivos alheios à vontade do beneficiário, a Secretaria da Receita Federal do Brasil poderá autorizar a permanência das mercadorias no regime até que haja formalização de novo contrato com empresa sediada no exterior, limitado ao prazo de até dois anos, contado da data de rescisão ou do termo final do prazo de vigência não prorrogado. (Incluído pelo Decreto nº 8.266, de 2014)
+>
+> § 5º Nas hipóteses a que se refere o § 4, a Secretaria da Receita Federal do Brasil poderá estabelecer restrições à operação do regime enquanto não formalizado novo contrato, com o mesmo ou com novo contratante. (Incluído pelo Decreto nº 8.266, de 2014)
+>
+> Art. 409. A mercadoria deverá ter uma das seguintes destinações, em até quarenta e cinco dias do término do prazo de vigência do regime, sob pena de ser considerada abandonada (Decreto-Lei nº 1.455, de 1976, art. 23, inciso II, alínea “d”):
+>
+> I - despacho para consumo;
+>
+> II - reexportação;
+>
+> III - exportação; ou
+>
+> IV - transferência para outro regime aduaneiro especial ou aplicado em áreas especiais.
+>
+> § 1º A destinação prevista no inciso I somente poderá ser efetuada pelo adquirente quando este adquirir as mercadorias entrepostadas diretamente do proprietário dos bens no exterior.
+>
+> § 2º Nas hipóteses referidas nos incisos I e III, as mercadorias admitidas no regime, importadas sem cobertura cambial, deverão ser nacionalizadas antes de efetuada a destinação.
+>
+> § 3º A destinação prevista no inciso III não se aplica a mercadorias admitidas no regime para permanência em feira, congresso, mostra ou evento semelhante.
+
+> [!tip]- Lupa: com ou sem cobertura cambial
+> **A ideia em uma frase:** se a compra já foi paga lá fora (com cobertura), a mercadoria já tem dono aqui e não volta; se não foi (sem cobertura), ela ainda pode ser vendida a qualquer um ou voltar.
+>
+> | | Com cobertura cambial | Sem cobertura cambial |
+> | --- | --- | --- |
+> | Despacho para consumo | só o próprio beneficiário | terceiro que compre direto do proprietário no exterior |
+> | Reexportação | não cabe | cabe |
+> | Exportação | cabe (DI para efeitos cambiais na admissão) | cabe, depois de nacionalizar |
+> | Admissão temporária depois | não cabe (exige sem cobertura) | cabe |
+>
+> **Fonte:** arts. 409 e 358, II, e p. 123-124, 140.
+> **O erro clássico:** deixar terceiro despachar para consumo mercadoria admitida **com** cobertura cambial (questão do PDF, p. 140: errado).
+
+> [!info]- Ponte
+> - [[#Recintos alfandegados e portos secos (RA, arts. 9º a 12)]]: o entreposto em recinto de zona secundária (Q60 do AFRFB 2023).
+> - [[#II: sujeitos e mercadoria não identificada]]: o adquirente de mercadoria entrepostada como contribuinte do II.
+> - [[#II: fato gerador e seu momento]]: o abandono 45 dias depois do prazo do entreposto (art. 642).
+
+### Entreposto aduaneiro na exportação (RA, arts. 410 a 415)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito** (art. 410): armazenagem de mercadoria **destinada à exportação**; facilita a logística, deixando o produto perto do porto ou aeroporto (p. 124-125).
+- **Duas modalidades** (art. 411) (p. 125-126):
+  - **regime comum:** recinto de **uso público**, com suspensão dos **impostos federais**; ⚠️ o Decreto 8.010/2013 tirou a menção a PIS/COFINS-**Importação**, que não cabe em mercadoria que vai sair;
+  - **regime extraordinário:** recinto de **uso privativo**, com os <mark>benefícios fiscais da exportação antes do embarque</mark>; <mark style="background:rgba(255,0,0,0.25)">só para empresa comercial exportadora</mark> (art. 229), com autorização da RFB; mercadoria para embarque direto pode ficar em local não alfandegado.
+- **Também** nos locais dos incisos II a IV do art. 405, com autorização da RFB (art. 412).
+- **Início** (art. 413): comum, na **entrada na unidade de armazenagem**; extraordinário, na **saída do estabelecimento do produtor-vendedor**.
+- **Prazo** (art. 414): comum, <mark>1 ano, até 2</mark> (excepcionalmente 3); extraordinário, <mark>180 dias</mark>, podendo passar ao comum dentro desse prazo.
+- **Beneficiário** (pelo PDF, p. 126): no comum, a pessoa jurídica que deposita a mercadoria para o mercado externo; no extraordinário, a comercial exportadora.
+- **Extinção** (art. 415), no prazo do regime mais os 45 dias do art. 642, II: **iniciar o despacho de exportação** (a forma típica); no comum, **reintegrar ao estoque** (a mercadoria não mudou de dono); nos demais casos, **pagar os tributos suspensos e ressarcir os benefícios** (o extraordinário: a venda à trading foi feita com suspensão) (p. 126-127).
+
+> [!quote]- Texto literal: RA, arts. 410 a 415
+> Art. 410. O regime especial de entreposto aduaneiro na exportação é o que permite a armazenagem de mercadoria destinada a exportação (Decreto-Lei nº 1.455, de 1976, art. 10, caput, com a redação dada pela Medida Provisória nº 2.158-35, de 2001, art. 69).
+>
+> Art. 411. O entreposto aduaneiro na exportação compreende as modalidades de regime comum e extraordinário (Decreto-Lei nº 1.455, de 1976, art. 10, caput, com a redação dada pela Medida Provisória nº 2.158-35, de 2001, art. 69).
+>
+> § 1º Na modalidade de regime comum, permite-se a armazenagem de mercadorias em recinto de uso público, com suspensão do pagamento dos impostos federais (Decreto-Lei n 1.455, de 1976, art. 10, caput, inciso I, com a redação dada pela Medida Provisória n 2.158-35, de 2001, art. 69). (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> § 2º Na modalidade de regime extraordinário, permite-se a armazenagem de mercadorias em recinto de uso privativo, com direito a utilização dos benefícios fiscais previstos para incentivo à exportação, antes do seu efetivo embarque para o exterior (Decreto-Lei nº 1.455, de 1976, art. 10, inciso II, com a redação dada pela Medida Provisória nº 2.158-35, de 2001, art. 69).
+>
+> § 3º O regime de entreposto aduaneiro na exportação, na modalidade extraordinário, somente poderá ser outorgado a empresa comercial exportadora constituída na forma prevista no art. 229, mediante autorização da Secretaria da Receita Federal do Brasil (Decreto-Lei nº 1.455, de 1976, art. 10, § 1º, com a redação dada pela Medida Provisória nº 2.158-35, de 2001, art. 69).
+>
+> § 4º Na hipótese de que trata o § 3º, as mercadorias que forem destinadas a embarque direto para o exterior, no prazo estabelecido pela autoridade aduaneira, poderão ficar armazenadas em local não alfandegado (Decreto-Lei nº 1.455, de 1976, art. 10, § 2º, com a redação dada pela Medida Provisória nº 2.158-35, de 2001, art. 69).
+>
+> Art. 412. O entreposto aduaneiro na exportação compreende ainda, mediante autorização da Secretaria da Receita Federal do Brasil, a operação nos locais referidos nos incisos II a IV do art. 405 (Lei nº 10.833, de 2003, art. 62, caput).
+>
+> Art. 413. O entreposto aduaneiro na exportação subsiste:
+>
+> I - na modalidade de regime comum, a partir da data da entrada da mercadoria na unidade de armazenagem; e
+>
+> II - na modalidade de regime extraordinário, a partir da data da saída da mercadoria do estabelecimento do produtor-vendedor.
+>
+> Art. 414. A mercadoria poderá permanecer no regime de entreposto aduaneiro na exportação pelo prazo de:
+>
+> I - um ano, prorrogável por período não superior, no total, a dois anos, na modalidade de regime comum; e
+>
+> II - cento e oitenta dias, na modalidade de regime extraordinário.
+>
+> § 1º Em situações especiais, na hipótese a que se refere o inciso I, poderá ser concedida nova prorrogação, respeitado o limite máximo de três anos.
+>
+> § 2º Na hipótese a que se refere o inciso II, a mercadoria poderá, dentro do prazo nele previsto, ser admitida no regime de entreposto aduaneiro, na modalidade de regime comum, caso em que prevalecerá o prazo previsto no inciso I.
+>
+> Art. 415. Observado o prazo de permanência da mercadoria no regime, acrescido daquele a que se refere o inciso II do art. 642, deverá o beneficiário adotar uma das seguintes providências:
+>
+> I - iniciar o despacho de exportação;
+>
+> II - no caso de regime comum, reintegrá-la ao estoque do seu estabelecimento; ou
+>
+> III - em qualquer outro caso, pagar os tributos suspensos e ressarcir os benefícios fiscais acaso fruídos em razão da admissão da mercadoria no regime.
+
+> [!tip]- Lupa: comum × extraordinário
+>
+> | | Regime comum | Regime extraordinário |
+> | --- | --- | --- |
+> | Recinto | uso público | uso privativo |
+> | Quem | quem deposita a mercadoria | só comercial exportadora |
+> | Vantagem | suspensão dos impostos federais | benefícios da exportação antes do embarque |
+> | Começa | entrada na armazenagem | saída do produtor-vendedor |
+> | Prazo | 1 ano, até 2 (excepcionalmente 3) | 180 dias |
+> | Sem exportar | volta ao estoque | paga e ressarce |
+>
+> **O erro clássico:** dar o extraordinário a qualquer exportador ou pôr nele o prazo de 1 ano.
+
+> [!info]- Ponte
+> - [[#Empresa comercial exportadora, exportação ficta, Simples Nacional e Reintegra (RA, arts. 228 a 233)]]: a venda a comercial exportadora com remessa para entreposto extraordinário equiparada à exportação.
+
+### Entreposto aduaneiro: disposições comuns (RA, arts. 416 a 419)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Sem termo de responsabilidade:** segundo o PDF, a admissão no entreposto (importação e exportação) dispensa o termo, porque a mercadoria fica sob controle aduaneiro (p. 127). O RA não traz essa dispensa expressa (o art. 308 ressalva só o RECOF).
+- **Controle** (art. 416): a autoridade pode exigir a apresentação da mercadoria e fazer inventários a qualquer tempo.
+- **Extravio ou avaria** (art. 417): responde o <mark>depositário</mark>, pelos tributos suspensos (ou que deixaram de ser pagos e benefícios fruídos, no extraordinário), com multa e acréscimos (p. 127).
+- **Operações permitidas** (segundo o PDF, IN SRF 241/2002, p. 127): industrialização por acondicionamento, montagem, beneficiamento e recondicionamento, e **transformação** só no preparo de alimentos para bordo e no esmagamento de grãos para exportação; exposição, demonstração e teste; etiquetagem e marcação para o comprador estrangeiro; manutenção ou reparo.
+- **Vedações:** segundo o PDF, mercadoria de importação ou exportação **proibida** e <mark>bens usados</mark> (p. 127); o Ministro da Fazenda pode vedar mercadorias por ato normativo (art. 419). A RFB disciplina requisitos, operações e formas de extinção (art. 418).
+
+> [!quote]- Texto literal: RA, arts. 416 a 419
+> Art. 416. A autoridade aduaneira poderá exigir, a qualquer tempo, a apresentação da mercadoria submetida ao regime de entreposto aduaneiro, bem como proceder aos inventários que entender necessários (Decreto-Lei nº 1.455, de 1976, art. 18, caput, com a redação dada pela Medida Provisória nº 2.158-35, de 2001, art. 69).
+>
+> Art. 417. Ocorrendo extravio ou avaria de mercadoria submetida ao regime, o depositário responde pelo pagamento (Decreto-Lei nº 1.455, de 1976, art. 18, parágrafo único, com a redação dada pela Medida Provisória nº 2.158-35, de 2001, art. 69; e Lei nº 10.865, de 2004, art. 14):
+>
+> I - dos tributos suspensos, da multa, de mora ou de ofício, e dos demais acréscimos legais cabíveis, quando se tratar de mercadoria submetida ao regime de entreposto aduaneiro na importação, ou na modalidade de regime comum, na exportação; e
+>
+> II - dos tributos que deixaram de ser pagos e dos benefícios fiscais de qualquer natureza acaso auferidos, da multa, de mora ou de ofício, e dos demais acréscimos legais cabíveis, no caso de mercadoria submetida ao regime de entreposto aduaneiro, na modalidade de regime extraordinário, na exportação.
+>
+> Art. 418. A Secretaria da Receita Federal do Brasil estabelecerá, relativamente ao regime de entreposto aduaneiro, na importação e na exportação, em caráter complementar (Decreto-Lei nº 1.455, de 1976, art. 19, caput, com a redação dada pela Medida Provisória nº 2.158-35, de 2001, art. 69; e Lei nº 10.833, de 2003, art. 63, inciso II):
+>
+> I - requisitos e condições para sua aplicação;
+>
+> II - operações comerciais, industrializações e serviços admitidos; e
+>
+> III - formas de extinção de sua aplicação.
+>
+> Art. 419. O Ministro de Estado da Fazenda poderá vedar a aplicação do regime de entreposto aduaneiro às mercadorias que relacionar em ato normativo (Decreto-Lei nº 1.455, de 1976, art. 19, parágrafo único).
+
+> [!info]- Ponte
+> - [[#Termo de responsabilidade e garantia (RA, arts. 758 a 766)]]: a regra geral do termo e a ressalva do art. 308.
+
+### RECOF (RA, arts. 420 a 426)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito** (art. 420): a empresa importa, <mark>com ou sem cobertura cambial</mark>, com suspensão, sob **controle aduaneiro informatizado**, mercadorias que, industrializadas, vão à exportação. Segundo o PDF, a IN RFB 2.126/2022 estende a suspensão às **compras no mercado interno** e admite destino no **mercado interno** (p. 140-141).
+- **Mercado interno:** parte da mercadoria, como entrou ou industrializada, pode ir a despacho para consumo (art. 420, § 1º), <mark>pagando os tributos suspensos</mark> (p. 141). ⚠️ "Sem pagamento dos tributos suspensos em quaisquer dos dois casos" = <mark style="background:rgba(255,0,0,0.25)">errado</mark> (Despachante 2012, p. 144). No estado em que entrou, também pode ser exportada, reexportada ou destruída (§ 2º).
+- **Quem administra:** a <mark>RFB</mark> autoriza (art. 421) e fixa em ato normativo as mercadorias admitidas, as operações, a tolerância de perda, o percentual mínimo exportado e o máximo vendido aqui no estado em que entrou (art. 422). Segundo o PDF, hoje pode qualquer empresa industrial e quem faz só manutenção e reparo de aeronaves; operações: montagem, transformação, beneficiamento, acondicionamento e renovação (p. 142). ⚠️ O PDF ainda lista o inciso VI do art. 422 ("valor mínimo de exportações anuais"), <mark style="background:rgba(255,0,0,0.25)">revogado pelo Decreto 10.550/2020</mark> (confirmado no Planalto, onde o inciso aparece riscado).
+- **Compromissos** (segundo o PDF, IN RFB 2.126/2022, p. 142-143): exportar por ano ao menos <mark>50%</mark> do valor admitido no período e aplicar na produção ao menos <mark>70%</mark> das mercadorias admitidas. Habilitação com regularidade fiscal, sem Cadin, FGTS em dia, DTE, entre outros (p. 143-144).
+- **Prazo** (art. 423): suspensão por até <mark>1 ano, prorrogável por até mais 1</mark>; em casos justificados, até **5 anos** no total. A empresa é **fiel depositária** desde o desembaraço. ⚠️ O PDF fala em prorrogação **automática** (regra da IN, não do RA). Fim do prazo → tributos sobre o **estoque**, com acréscimos (art. 425) (p. 143). ⚠️ "Até 2 anos, prorrogável por igual período" = <mark style="background:rgba(255,0,0,0.25)">errado</mark> (inédita, p. 145).
+- **Sem termo de responsabilidade:** o art. 308 ressalva o Capítulo VII, que é o RECOF.
+- **Reforma** (segundo o PDF, p. 141): a LC 214/2025 (art. 90, § 6º) trata o RECOF como **regime de aperfeiçoamento**, com suspensão de IBS e CBS.
+
+> [!quote]- Texto literal: RA, arts. 420 a 426
+> Art. 420. O regime de entreposto industrial sob controle aduaneiro informatizado - RECOF é o que permite a empresa importar, com ou sem cobertura cambial, e com suspensão do pagamento de tributos, sob controle aduaneiro informatizado, mercadorias que, depois de submetidas a operação de industrialização, sejam destinadas a exportação (Decreto-Lei nº 37, de 1966, art. 89).
+>
+> § 1º Parte da mercadoria admitida no regime, no estado em que foi importada ou depois de submetida a processo de industrialização, poderá ser despachada para consumo (Decreto-Lei nº 37, de 1966, art. 89).
+>
+> § 2º A mercadoria, no estado em que foi importada, poderá ter ainda uma das seguintes destinações:
+>
+> I - exportação;
+>
+> II - reexportação; ou
+>
+> III - destruição.
+>
+> Art. 421. A autorização para operar no regime é de competência da Secretaria da Receita Federal do Brasil (Decreto-Lei nº 37, de 1966, art. 90, § 1º).
+>
+> Art. 422. Poderão habilitar-se a operar no regime as empresas que atendam aos termos, limites e condições estabelecidos pela Secretaria da Receita Federal do Brasil, em ato normativo, do qual constarão (Decreto-Lei nº 37, de 1966, art. 90, caput):
+>
+> I - as mercadorias que poderão ser admitidas no regime;
+>
+> II - as operações de industrialização autorizadas;
+>
+> III - o percentual de tolerância, para efeito de exclusão da responsabilidade tributária do beneficiário, no caso de perda inevitável no processo produtivo;
+>
+> IV - o percentual mínimo da produção destinada ao mercado externo;
+>
+> V - o percentual máximo de mercadorias importadas destinadas ao mercado interno no estado em que foram importadas; e
+>
+> Parágrafo único. A aplicação do regime poderá ser estendida a mercadorias a serem empregadas em desenvolvimento de produtos, em testes de funcionamento e resistência e em operações de renovação, recondicionamento, manutenção e reparo.
+>
+> Art. 423. O prazo de suspensão do pagamento dos tributos incidentes na importação será de até um ano, prorrogável por período não superior a um ano.
+>
+> § 1º Em casos justificados, o prazo de que trata o caput poderá ser prorrogado por período não superior, no total, a cinco anos, observada a regulamentação editada pela Secretaria da Receita Federal do Brasil.
+>
+> § 2º A partir do desembaraço aduaneiro para admissão no regime, a empresa beneficiária responderá pela custódia e guarda das mercadorias na condição de fiel depositária.
+>
+> Art. 424. A normatização da aplicação do regime é de competência da Secretaria da Receita Federal do Brasil, que disporá quanto aos controles a serem exercidos (Decreto-Lei nº 37, de 1966, art. 90, § 3º).
+>
+> Art. 425. Findo o prazo fixado para a permanência da mercadoria no regime, serão exigidos, em relação ao estoque, os tributos suspensos, com os acréscimos legais cabíveis (Decreto-Lei nº 37, de 1966, art. 90, § 2º).
+>
+> Parágrafo único. O disposto no caput não dispensa o cumprimento das exigências legais e regulamentares para a permanência definitiva da mercadoria no País.
+>
+> Art. 426. A Secretaria da Receita Federal do Brasil estabelecerá a forma e o momento para o cálculo e para o pagamento dos tributos.
+
+> [!tip]- Lupa: RECOF × drawback
+> **A ideia em uma frase:** os dois desoneram insumo de produto exportado, mas o drawback amarra a operação a um compromisso de exportação concedido pela SECEX, e o RECOF habilita a empresa na RFB, com metas anuais e parte da produção livre para o mercado interno.
+> **Exemplo do PDF (p. 143):** empresa que admite US$ 30 milhões no RECOF em 2027 tem de exportar ao menos **US$ 15 milhões** (50%).
+> **O erro clássico:** achar que a venda no mercado interno dentro do RECOF sai sem tributo.
+
+### Exportação temporária: conceito, bens e concessão (RA, arts. 431 a 441)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito** (art. 431): saída do País, <mark>com suspensão do imposto de exportação</mark>, de mercadoria **nacional ou nacionalizada**, condicionada à **reimportação** em prazo determinado, <mark>no mesmo estado</mark> em que foi exportada. É o espelho da admissão temporária. Exemplos do PDF: obras de arte para exposição no exterior; máquinas para obra de construção civil lá fora (p. 148).
+- **Onde está a vantagem:** como o IE tem alíquota zero para quase toda a pauta, suspendê-lo pouco importa; o ganho é <mark>não haver tributação na volta</mark>. Sem ânimo de definitividade, o bem não se desnacionaliza, e o retorno é **reimportação**, que não é fato gerador do II (art. 74, II). Se tivesse saído em exportação definitiva, a volta seria **importação** (p. 148).
+- **Bens admitidos** (art. 432): os da lista da RFB e os exportados ao amparo de acordos internacionais (estes nos termos e prazos dos acordos). Segundo o PDF, a lista está no art. 91 da IN RFB 1.600/2015: eventos científicos, culturais, esportivos, comerciais etc.; pesquisa aprovada pelo CNPq ou pela Finep; animais para pastoreio, adestramento e cobertura; promoção comercial, inclusive **amostras** e mostruários; operações militares; salvamento em calamidade; assistência técnica em garantia; substituição de bem exportado em definitivo que volta para reparo; testes e protótipos; **arrendamento operacional, aluguel, empréstimo ou prestação de serviço** no exterior; peças e ferramentas para aeronaves (*exchange*, *recovery kit*), entre outros (p. 148-149). O PDF aconselha não decorar a lista (p. 150).
+- **Sem procedimento** (art. 440): <mark>bagagem acompanhada</mark>, veículo do proprietário que sai por meios próprios e veículo de transporte comercial brasileiro com carga ou passageiros. Na bagagem, o viajante pode pedir um simples registro de saída (art. 441). Segundo o PDF, a IN 1.600 (art. 92) acrescenta, **sem DU-E**, veículos oficiais ou militares, unidades de carga nacionais e <mark>bens reutilizáveis de acondicionamento e transporte</mark> de outros bens exportados (p. 150). ⚠️ "Bens reutilizáveis de transporte não se submetem ao regime" = <mark style="background:rgba(255,0,0,0.25)">errado</mark> (questão anulada da ESAF 2018, p. 162-163).
+- **Condições** (segundo o PDF, p. 150): saída em caráter temporário, <mark>sem cobertura cambial</mark>, bens e prazo adequados à finalidade, bens identificados.
+- **Vedação** (art. 433): não cabe exportação temporária de mercadoria cuja **exportação definitiva é proibida**, salvo autorização do órgão competente. Se a exportação depende de anuência de outro órgão, a concessão depende dela (segundo o PDF, IN 1.600, art. 94, parágrafo único, p. 150).
+- **Concessão** (arts. 434, 435 e 438): requerida e aplicada pela unidade que jurisdiciona o exportador, pelo porto seco de armazenagem ou pelo porto, aeroporto ou ponto de fronteira de saída. O registro de exportação no Siscomex é requisito (dispensado na bagagem e nos veículos do art. 440, II e III); segundo o PDF, quem concede e fixa o prazo é o **Auditor-Fiscal** do despacho (p. 150), e o RE foi substituído pela **DU-E** desde 2018 (p. 202).
+- **Indeferimento** (art. 436): decisão fundamentada, com <mark>recurso hierárquico</mark>. ⚠️ O indeferimento <mark>não impede a saída</mark> da mercadoria (salvo a de exportação proibida, art. 433). Se já saiu e o indeferimento fica definitivo, a volta paga os tributos da importação. Em outras palavras, o problema não é sair, é voltar (p. 151).
+
+> [!warning]- Lista de bens só pelo PDF
+> A lista do art. 91 e as hipóteses automáticas do art. 92 da IN RFB 1.600/2015 vêm transcritas do PDF (p. 148-150), sem conferência na IN vigente.
+
+> [!quote]- Texto literal: RA, arts. 431 a 436 e 438 a 441
+> Art. 431. O regime de exportação temporária é o que permite a saída, do País, com suspensão do pagamento do imposto de exportação, de mercadoria nacional ou nacionalizada, condicionada à reimportação em prazo determinado, no mesmo estado em que foi exportada (Decreto-Lei nº 37, de 1966, art. 92, caput, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 1º).
+>
+> Art. 432. O regime será aplicado aos bens relacionados em ato normativo da Secretaria da Receita Federal do Brasil e aos exportados temporariamente ao amparo de acordos internacionais.
+>
+> Parágrafo único. Os bens admitidos no regime ao amparo de acordos internacionais firmados pelo País estarão sujeitos aos termos e prazos neles previstos.
+>
+> Art. 433. Não será permitida a exportação temporária de mercadorias cuja exportação definitiva esteja proibida, exceto nos casos em que haja autorização do órgão competente.
+>
+> Art. 434. A concessão do regime poderá ser requerida à unidade que jurisdiciona o exportador, o porto seco de armazenagem, ou o porto, aeroporto ou ponto de fronteira de saída das mercadorias.
+>
+> Parágrafo único. A verificação da mercadoria poderá ser feita no estabelecimento do exportador ou em outros locais permitidos pela autoridade aduaneira.
+>
+> Art. 435. O registro de exportação, no SISCOMEX, constitui requisito para concessão do regime.
+>
+> § 1º O registro de exportação não será exigido para bagagem e para os veículos referidos nos incisos II e III do art. 440.
+>
+> § 2º A Secretaria da Receita Federal do Brasil, ouvida a Secretaria de Comércio Exterior, poderá estabelecer outros casos de não-exigência do registro de exportação para a concessão do regime.
+>
+> Art. 436. A autoridade competente poderá indeferir pedido de concessão do regime em decisão fundamentada, da qual caberá recurso hierárquico, na forma estabelecida pela Secretaria da Receita Federal do Brasil.
+>
+> § 1º O indeferimento do pedido não impede a saída da mercadoria do território aduaneiro, exceto no caso das mercadorias a que se refere o art. 433.
+>
+> § 2º No caso de indeferimento do pedido, em decisão administrativa final, para mercadoria que já tenha saído do território aduaneiro, será exigido o pagamento dos tributos correspondentes, na hipótese de sua importação (Decreto-Lei no 37, de 1966, art. 92, § 4º, com a redação dada pelo Decreto-Lei no 2.472, de 1988, art. 1º). (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> Art. 438. O regime será aplicado pela autoridade aduaneira da unidade que jurisdicione o exportador, o porto seco de armazenagem, ou o porto, aeroporto ou ponto de fronteira de saída dos bens do País, de acordo com as normas estabelecidas pela Secretaria da Receita Federal do Brasil.
+>
+> Art. 439. Na aplicação do regime, deverão ser atendidos os controles especiais, se for o caso.
+>
+> Art. 440. Reputam-se em exportação temporária, independentemente de qualquer procedimento administrativo:
+>
+> I - a bagagem acompanhada;
+>
+> II - os veículos para uso de seu proprietário ou possuidor, quando saírem por seus próprios meios; e
+>
+> III - os veículos de transporte comercial brasileiros, conduzindo carga ou passageiros.
+>
+> Art. 441. No caso de bagagem acompanhada, será feito, a pedido do viajante, simples registro de saída dos bens para efeito de comprovação no seu retorno.
+
+> [!tip]- Lupa: temporária × definitiva × em consignação
+> **A ideia em uma frase:** o que decide o tributo na volta é o ânimo da saída: quem saiu para voltar não deixou de ser nacional.
+> **O passo a passo (p. 151):**
+>
+> | Saída | Quem concede | Objetivo | Na volta |
+> | --- | --- | --- | --- |
+> | Exportação temporária | RFB (regime aduaneiro especial) | voltar no prazo | **reimportação**: não é fato gerador do II (art. 74, II) |
+> | Exportação em consignação | SECEX (tratamento administrativo, não é regime especial) | ser **vendida** lá fora | se não vendida, volta como mercadoria **não estrangeira** (art. 70, I) |
+> | Exportação definitiva | — | ficar lá fora | **importação** comum, com todos os tributos |
+>
+> **O erro clássico:** chamar a exportação em consignação de regime aduaneiro especial, ou dar a ela um prazo de 180 dias (CESPE 2008, p. 158: errado).
+
+> [!info]- Ponte
+> - [[#II: não ocorrência e não incidência]]: o art. 74, II (exportação temporária, ainda que descumprida) e o art. 70, I (volta da consignação) já estão lá.
+> - [[#Admissão temporária: conceito, requisitos, prazo e garantia (RA, arts. 353 a 366)]]: o regime espelho, para bem estrangeiro que entra.
+
+### Exportação temporária: prazo, extinção e descumprimento (RA, arts. 437, 443 a 446 e 724)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Prazo** (art. 437): <mark>até 1 ano</mark>, prorrogável a juízo da autoridade aduaneira até <mark>2 anos no total</mark>; acima de 2 anos, só excepcionalmente, a critério do **Ministro da Fazenda**. Segundo o PDF, o prazo conta do desembaraço, e a IN 1.600 (art. 103, § 1º, II) admite prorrogação até acima de 5 anos (p. 150-151). Contrato de prestação de serviço por prazo certo, arrendamento operacional, aluguel ou empréstimo → <mark>prazo do contrato</mark>, prorrogável na mesma medida (§§ 2º e 3º). Bagagem não tem prazo (§ 5º). ⚠️ "12 meses em todos os casos, prorrogável automaticamente por mais 12" = <mark style="background:rgba(255,0,0,0.25)">errado</mark> (ESAF 2018, p. 162-163).
+- **Extinção** (arts. 443 e 444): **reimportação** (a forma natural), **exportação definitiva** (ex. do PDF: guindaste alugado para obra no exterior que o locatário decide comprar) ou <mark>importação de produto equivalente</mark>, só para peça de aeronave isenta e para produto nacional que substitui outro exportado em definitivo e devolvido por defeito (ex. do PDF: peça de ultrassom mandada ao México em garantia, sem conserto, substituída por peça nova) (p. 152). ⚠️ Entregar à Fazenda Nacional <mark style="background:rgba(255,0,0,0.25)">não</mark> extingue a exportação temporária: o bem está fora do País (inédita, p. 156). ⚠️ A reimportação **fora do prazo** também extingue o regime (inédita, p. 158).
+- **Mérito** (art. 445): <mark>o exame do mérito se esgota com a concessão</mark>; não se rediscute na reimportação. Se o regime foi concedido, o fiscal da volta não pode descaracterizá-lo dizendo que não cabia (TTN 1998, p. 158-159). Segundo o PDF, a revisão ainda cabe por legalidade, não por conveniência (ESAF 2000, p. 160).
+- **IE suspenso** (art. 446): mercadoria sujeita a IE → obrigação constituída em **termo de responsabilidade**, <mark>sem garantia</mark>; o termo é baixado com a reimportação no prazo ou com o pagamento do IE. ⚠️ "Sendo exigida garantia" = <mark style="background:rgba(255,0,0,0.25)">errado</mark> (inédita, p. 157-158).
+- **Descumprimento** (art. 724): multa de <mark>5% do preço normal</mark> da mercadoria (mínimo de R$ 500), sem prejuízo dos impostos incidentes e da representação fiscal para fins penais. Na volta fora do prazo **não há II**: a mercadoria não se desnacionalizou (art. 74, II). Também não há apreensão nem perdimento (p. 155).
+- **Veículo de turismo** (art. 447): veículo matriculado no País em viagem de turismo sai livremente, nas condições da Res. GMC 35/2002, sem formalidades aduaneiras.
+
+> [!quote]- Texto literal: RA, arts. 437, 443 a 447 e 724
+> Art. 437. O prazo de vigência do regime será de até um ano, prorrogável, a juízo da autoridade aduaneira, por período não superior, no total, a dois anos (Decreto-Lei nº 37, de 1966, art. 92, § 1º, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 1º).
+>
+> § 1º A título excepcional, em casos devidamente justificados, a critério do Ministro de Estado da Fazenda, o prazo de vigência do regime poderá ser prorrogado por período superior a dois anos (Decreto-Lei nº 37, de 1966, art. 92, § 2º, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 1º).
+>
+> § 2º Quando o regime for aplicado a mercadoria vinculada a contrato de prestação de serviços por prazo certo, o prazo de vigência do regime será o previsto no contrato, prorrogável na mesma medida deste (Decreto-Lei nº 37, de 1966, art. 92, § 3º, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 1º).
+>
+> § 3º O disposto no § 2º se aplica ainda no caso de contratos de arrendamento operacional, aluguel ou empréstimo.
+>
+> § 4º Nas hipóteses a que se referem os §§ 2º e 3º, o prazo de vigência do regime poderá ser prorrogado com base em novo contrato, desde que o pleito seja formulado dentro do prazo de vigência do regime.
+>
+> § 5º Não estão sujeitos a prazo os bens compreendidos no conceito de bagagem que, nessa condição, saiam do País.
+>
+> Art. 443. Na vigência do regime, deverá ser adotada uma das seguintes providências, para extinção de sua aplicação:
+>
+> I - reimportação; ou
+>
+> II - exportação definitiva da mercadoria admitida no regime.
+>
+> Parágrafo único. Tem-se por tempestiva a providência para a extinção da aplicação do regime:
+>
+> I - na data do embarque da mercadoria, no exterior, desde que efetivado seu ingresso no território aduaneiro, no caso do inciso I do caput; e
+>
+> II - na data do pedido do registro de exportação da mercadoria, desde que haja o desembaraço e a averbação de embarque, no caso do inciso II do caput.
+>
+> Art. 444. Extingue ainda a aplicação do regime de exportação temporária de produto, parte, peça ou componente enviado ao exterior para substituição em decorrência de garantia ou para reparo, revisão, manutenção, renovação ou recondicionamento a importação de produto equivalente àquele submetido ao regime (Lei nº 10.833, de 2003, art. 60, caput).
+>
+> § 1º O disposto no caput aplica-se exclusivamente aos seguintes bens (Lei nº 10.833, de 2003, art. 60, § 1º, incisos I e III):
+>
+> I - partes, peças e componentes de aeronave, objeto da isenção prevista na alínea “i” do inciso II do art. 136; e
+>
+> II - produtos nacionais, ou suas partes e peças, remetidos ao exterior mediante exportação temporária, para substituição de outro anteriormente exportado definitivamente, que deva retornar ao País para reparo ou substituição, em virtude de defeito técnico que exija sua devolução.
+>
+> § 2º A Secretaria da Receita Federal do Brasil disciplinará os procedimentos para a aplicação do disposto neste artigo e os requisitos para reconhecimento da equivalência entre os bens (Lei nº 10.833, de 2003, art. 60, § 2º).
+>
+> § 3º Tem-se por tempestiva a providência para a extinção da aplicação do regime, na data do embarque da mercadoria, no exterior, desde que efetivado seu ingresso no território aduaneiro.
+>
+> Art. 445. O exame do mérito de aplicação do regime exaure-se com a sua concessão, não cabendo mais discuti-lo quando da reimportação da mercadoria.
+>
+> Art. 446. Quando se tratar de exportação temporária de mercadoria sujeita ao imposto de exportação, a obrigação tributária será constituída em termo de responsabilidade, não se exigindo garantia.
+>
+> Parágrafo único. O termo de responsabilidade será baixado quando comprovada uma das seguintes providências:
+>
+> I - reimportação da mercadoria no prazo fixado; ou
+>
+> II - pagamento do imposto de exportação suspenso.
+>
+> Art. 447. Os veículos matriculados no País, de propriedade de pessoas físicas ou de pessoas jurídicas, utilizados em viagens de turismo, poderão sair livremente do território aduaneiro, com observância das condições previstas na Resolução do Grupo do Mercado Comum - GMC no 35, de 2002, internalizada pelo Decreto nº 5.637, de 2005, dispensado o cumprimento de formalidades aduaneiras.
+>
+> Art. 724. Aplica-se a multa de cinco por cento do preço normal da mercadoria submetida ao regime aduaneiro especial de exportação temporária, ou de exportação temporária para aperfeiçoamento passivo, pelo descumprimento de condições, requisitos ou prazos estabelecidos para aplicação do regime (Lei nº 10.833, de 2003, art. 72, inciso II).
+>
+> § 1º O valor da multa referida no caput será de R$ 500,00 (quinhentos reais), quando do seu cálculo resultar valor inferior (Lei nº 10.833, de 2003, art. 72, § 1º).
+>
+> § 2º A aplicação da multa a que se refere o caput não prejudica a exigência dos impostos incidentes, a aplicação de outras penalidades cabíveis e a representação fiscal para fins penais, quando for o caso (Lei nº 10.833, de 2003, art. 72, § 2º).
+
+> [!tip]- Lupa: a volta fora do prazo (FGV, Analista 2023)
+> **A ideia em uma frase:** descumprir o prazo é infração com multa, não é tributo, porque o bem nunca deixou de ser nacional.
+> **Na prova:** na questão do **Analista Tributário RFB 2023 (FGV)**, o retorno fora do prazo ensejava **(A)** "a cobrança apenas de multa, tendo em vista que a mercadoria não se torna estrangeira". As erradas cobravam tributos e multa (B), II por "desnacionalização" (C), apreensão (D) e reexportação (E), que é instituto da admissão temporária (p. 154-155).
+> **O passo a passo:** volta fora do prazo → não é fato gerador do II (art. 74, II, "ainda que descumprido o regime") → multa de 5% do preço normal (art. 724), mínimo R$ 500.
+> **O erro clássico:** importar para a exportação temporária a lógica da admissão temporária, em que o bem estrangeiro que fica além do prazo paga os tributos suspensos.
+
+> [!info]- Ponte
+> - [[#II: não ocorrência e não incidência]]: o art. 74, II, com o "ainda que descumprido o regime".
+> - [[#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]]: a mesma regra no IPI (art. 238, § 2º).
+> - [[#Termo de responsabilidade e garantia (RA, arts. 758 a 766)]]: a regra geral do termo; aqui o termo vem sem garantia.
+> - [[#Infrações e penalidades aduaneiras]]: onde a multa do art. 724 vai morar quando a ficha 06 for absorvida.
+
+### Exportação temporária para aperfeiçoamento passivo (RA, arts. 449 a 457)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito** (art. 449): saída por tempo determinado de mercadoria **nacional ou nacionalizada** para <mark>transformação, elaboração, beneficiamento ou montagem</mark> no exterior e reimportação sob a forma do **produto resultante**, <mark>pagando tributos só sobre o valor agregado</mark>. Vale também para **conserto, reparo ou restauração** (§ 1º); o Ministro da Fazenda pode admitir outras operações (§ 2º). Exemplo do PDF: equipamento de raio X mandado ao exterior para conserto (p. 152-153).
+- ⚠️ Diferença para a exportação temporária comum: aqui o retorno <mark>é fato gerador do II</mark>, só que sobre o valor agregado (p. 153 e 159-160). E aqui o bem **pode ser transformado**; no aperfeiçoamento **ativo** (admissão temporária), não (p. 153).
+- **Termo** (art. 449, § 3º): os tributos da exportação ficam suspensos em termo de responsabilidade.
+- **Prazo** (art. 451): o necessário à operação e ao transporte, respeitado o art. 437 (até 2 anos, salvo exceção).
+- **Bem com isenção vinculada** (art. 452): enquanto duram as condições do benefício, só entra no regime para **conserto, reparo ou restauração**.
+- **Sem efeitos de exportação** (art. 453): o regime não gera os direitos da exportação definitiva.
+- **Extinção** (art. 454): reimportação (inclusive como produto resultante), importação de produto equivalente (art. 444) ou exportação definitiva.
+- **Cálculo** (art. 455): tributos sobre o produto resultante <mark>menos</mark> os tributos que incidiriam, na mesma data, sobre a mercadoria exportada se fosse importada do mesmo país. No **conserto** (art. 456), paga-se o tributo dos **materiais empregados**, pelo valor aduaneiro deles e pela alíquota da TEC.
+- **Descumprimento:** a mesma multa de 5% do art. 724.
+
+> [!quote]- Texto literal: RA, arts. 449 a 457
+> Art. 449. O regime de exportação temporária para aperfeiçoamento passivo é o que permite a saída, do País, por tempo determinado, de mercadoria nacional ou nacionalizada, para ser submetida a operação de transformação, elaboração, beneficiamento ou montagem, no exterior, e a posterior reimportação, sob a forma do produto resultante, com pagamento dos tributos sobre o valor agregado (Decreto-Lei nº 37, de 1966, art. 93, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 3º).
+>
+> § 1º O regime de que trata este artigo aplica-se, também, na saída do País de mercadoria nacional ou nacionalizada para ser submetida a processo de conserto, reparo ou restauração.
+>
+> § 2º O Ministro de Estado da Fazenda poderá permitir outras operações de industrialização, no regime.
+>
+> § 3º O crédito correspondente aos tributos incidentes na exportação será constituído em termo de responsabilidade, ficando seu pagamento suspenso pela aplicação do regime.
+>
+> Art. 450. O Ministério da Fazenda regulamentará a concessão e a aplicação do regime, respeitado o disposto nesta Seção.
+>
+> Art. 451. O prazo para importação dos produtos resultantes da operação de aperfeiçoamento será fixado tendo em conta o período necessário à realização da respectiva operação e ao transporte das mercadorias, observado o disposto no art. 437. (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> Art. 452. A mercadoria importada com isenção ou com redução de tributos vinculada a sua destinação, enquanto perdurarem as condições fixadas para fruição do benefício, somente poderá ser admitida no regime para ser submetida a processo de conserto, reparo ou restauração.
+>
+> Art. 453. A aplicação do regime não gera direitos decorrentes de operação de exportação a título definitivo.
+>
+> Art. 454. Na vigência do regime, deverá ser adotada uma das seguintes providências, para extinção de sua aplicação:
+>
+> I - reimportação da mercadoria, inclusive sob a forma de produto resultante da operação autorizada;
+>
+> II - importação de produto equivalente nos termos do art. 444 (Lei nº 10.833, de 2003, art. 60, caput); ou
+>
+> III - exportação definitiva da mercadoria admitida no regime.
+>
+> Parágrafo único. Tem-se por tempestiva a providência para a extinção da aplicação do regime:
+>
+> I - na data do embarque da mercadoria, no exterior, desde que efetivado seu ingresso no território aduaneiro, no caso dos incisos I e II do caput; e
+>
+> II - na data do pedido do registro de exportação da mercadoria, desde que haja o desembaraço e a averbação de embarque, no caso do inciso III do caput.
+>
+> Art. 455. O valor dos tributos devidos na importação do produto resultante da operação de aperfeiçoamento será calculado, deduzindo-se, do montante dos tributos incidentes sobre este produto, o valor dos tributos que incidiriam, na mesma data, sobre a mercadoria objeto da exportação temporária, se esta estivesse sendo importada do mesmo país em que se deu a operação de aperfeiçoamento.
+>
+> Art. 456. Na reimportação de mercadoria exportada temporariamente, nos termos previstos no § 1º do art. 449, são exigíveis os tributos incidentes na importação dos materiais acaso empregados.
+>
+> Parágrafo único. O despacho aduaneiro da mercadoria deverá compreender:
+>
+> I - a reimportação da mercadoria exportada temporariamente; e
+>
+> II - a importação do material acaso empregado, apurando-se o valor aduaneiro desse material e aplicando-se a alíquota que lhe corresponda, fixada na Tarifa Externa Comum.
+>
+> Art. 457. Aplicam-se ao regime, no que couber, as normas previstas para o regime de exportação temporária.
+
+> [!tip]- Lupa: o que se paga na volta do aperfeiçoamento passivo
+> **A ideia em uma frase:** o País só tributa o que foi acrescentado lá fora, porque o resto já era nacional.
+> **O passo a passo:** (1) calcule os tributos de importação do produto que voltou; (2) calcule os tributos que a mercadoria que saiu pagaria se fosse importada naquela data, do mesmo país; (3) pague a diferença (art. 455). No conserto, em vez disso, tributam-se só os materiais aplicados (art. 456).
+> **Exemplo ilustrativo (sem lastro):** um motor sai valendo 100 e volta montado num conjunto que vale 160; se a carga for de 20% sobre os dois, paga-se 32 − 20 = 12.
+> **O erro clássico:** dizer que a reimportação do passivo não é fato gerador do II (vale para a exportação temporária comum, não para o passivo), ou que o passivo dispensa tributação "porque a industrialização foi no exterior" (ESAF 2000, anulada, p. 159-160).
+
+> [!info]- Ponte
+> - [[#Admissão temporária para aperfeiçoamento ativo e Carnê ATA (RA, arts. 380 a 382)]]: a lupa ativo × passivo e a Q59 do AFRFB 2023, que usou "admissão temporária para aperfeiçoamento passivo" como distrator.
+> - [[#Exportação temporária: prazo, extinção e descumprimento (RA, arts. 437, 443 a 446 e 724)]]: prazo, produto equivalente e multa, que valem aqui (art. 457).
+
+### REPETRO (RA, arts. 458 a 461-A)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Para que serve:** incentivar a produção nacional de bens para **pesquisa e lavra de petróleo e gás natural** (Lei 9.478/1997); desde 2013 também para a cessão onerosa (Lei 12.276/2010) e a partilha de produção do pré-sal (Lei 12.351/2010) (art. 458, § 6º) (p. 195-196).
+- **Quem usa** (art. 461-A): <mark>só pessoa jurídica habilitada pela RFB</mark>: detentora de concessão ou autorização (Lei 9.478), de cessão (Lei 12.276), contratada sob partilha (Lei 12.351), e as contratadas por elas em afretamento por tempo ou prestação de serviço, e suas subcontratadas. A habilitação vale pelo prazo do contrato, prorrogável com ele (§ 7º) (p. 196).
+- **Tratamentos do RA** (art. 458): (I) <mark>exportação sem saída do território aduaneiro</mark> de bem nacional vendido a pessoa no exterior, seguida de **admissão temporária**; (II) o mesmo para partes e peças de reposição de bens já em admissão temporária; (III) importação em **drawback suspensão** dos insumos desses bens, com o compromisso cumprido pela exportação dos incisos I ou II; (IV) desde 2017, importação para **permanência definitiva** com suspensão dos tributos federais. Bem que vem do exterior entra em admissão temporária (§ 3º). Alcança também aparelhos, partes e peças que garantem a operacionalidade e as ferramentas de manutenção (§ 2º). ⚠️ "Não se aplica a peças e sobressalentes" = <mark style="background:rgba(255,0,0,0.25)">errado</mark> (CESPE 2007, p. 202).
+- **Requisitos da exportação ficta** (art. 459): bem **produzido no País**, comprado por **pessoa sediada no exterior**, pago <mark>em moeda nacional ou estrangeira de livre conversibilidade</mark>, com cláusula de entrega sob controle aduaneiro no território aduaneiro; compra **direto do fabricante ou de empresa comercial exportadora** (§ 1º), não de atacadista. O fabricante mantém os benefícios fiscais da exportação (§ 2º) (p. 197-198, 201-202).
+- **Admissão temporária sem pagamento proporcional** (art. 460): o REPETRO usa o inciso I do art. 376.
+- **Transferência para o definitivo** (art. 458, § 9º, Decreto 10.550/2020): bens em admissão temporária podem migrar para o inciso IV; o tempo desde a admissão conta para converter a suspensão em isenção ou alíquota zero (p. 198).
+- **Sistemática atual** (segundo o PDF, p. 196 e 198): o texto do RA é o **desenho original**. A Lei 13.586/2017 criou o <mark>REPETRO-SPED</mark>, utilizável <mark>até 2040</mark>; o REPETRO originário acabou em **31/12/2020**. O drawback do inciso III **não é mais usado** em operações novas: em seu lugar veio o **REPETRO-Industrialização** (Decreto 9.537/2018; IN RFB 1.901/2019), com suspensão na compra interna e na importação de insumos para industrializar bens finais do setor. O eixo passou ao inciso IV: importação definitiva com suspensão que vira isenção.
+- **Reforma** (segundo o PDF, LC 214/2025, art. 93, p. 198-199): suspensão de IBS e CBS na importação e na compra interna de bens do setor, <mark>convertida em alíquota zero</mark> (não em isenção) cumprida a destinação, até **31/12/2040**. ⚠️ "A LC 214 concedeu isenção de IBS e CBS" = <mark style="background:rgba(255,0,0,0.25)">errado</mark> (inédita, p. 200-201).
+
+> [!warning]- Só pelo PDF
+> REPETRO-SPED (Lei 13.586/2017), REPETRO-Industrialização (Decreto 9.537/2018 e IN RFB 1.901/2019), o fim do regime originário em 31/12/2020 e o art. 93 da LC 214/2025 não foram conferidos na fonte oficial.
+
+> [!quote]- Texto literal: RA, arts. 458 a 461-A
+> Art. 458. O regime aduaneiro especial de exportação e de importação de bens destinados às atividades de pesquisa e de lavra das jazidas de petróleo e de gás natural - REPETRO, previstas na Lei nº 9.478, de 6 de agosto de 1997, é o que permite, conforme o caso, a aplicação dos seguintes tratamentos aduaneiros (Decreto-Lei nº 37, de 1966, art. 93, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 3º):
+>
+> I - exportação, sem que tenha ocorrido sua saída do território aduaneiro e posterior aplicação do regime de admissão temporária, no caso de bens a que se referem os §§ 1º e 2º, de fabricação nacional, vendido a pessoa sediada no exterior;
+>
+> II - exportação, sem que tenha ocorrido sua saída do território aduaneiro, de partes e peças de reposição destinadas aos bens referidos nos § 1º e § 2º, já admitidos no regime aduaneiro especial de admissão temporária; (Redação dada pelo Decreto nº 9.128, de 2017)
+>
+> III - importação, sob o regime de drawback, na modalidade de suspensão, de matérias-primas, produtos semielaborados ou acabados e de partes ou peças, utilizados na fabricação dos bens referidos nos § 1º e § 2º, e posterior comprovação do adimplemento das obrigações decorrentes da aplicação desse regime mediante a exportação referida nos incisos I ou II; e (Redação dada pelo Decreto nº 9.128, de 2017)
+>
+> IV - importação de bens para permanência definitiva no País com suspensão do pagamento dos tributos federais incidentes na importação. (Incluído pelo Decreto nº 9.128, de 2017)
+>
+> § 1º Os bens aos quais se pode aplicar o regime de admissão temporária previsto no inciso I do caput são aqueles constantes de relação elaborada pela Secretaria da Receita Federal do Brasil. (Redação dada pelo Decreto nº 9.128, de 2017)
+>
+> § 2º O tratamento aduaneiro poderá ser aplicado, ainda, aos aparelhos e a outras partes e peças a serem incorporadas aos bens referidos no § 1º para garantir sua operacionalidade, e às ferramentas utilizadas na manutenção desses bens, nos termos estabelecidos pela Secretaria da Receita Federal do Brasil. (Redação dada pelo Decreto nº 9.128, de 2017)
+>
+> § 3º Quando se tratar de bem referido nos §§ 1º e 2º, procedente do exterior, será aplicado, também, o regime de admissão temporária.
+>
+> § 4º As partes e peças de reposição referidas no inciso II e os bens referidos no § 2º serão admitidos no regime de admissão temporária, pelo mesmo prazo concedido aos bens a que se destinem.
+>
+> § 5º Os bens referidos no § 2º, quando forem utilizados para garantir a operacionalidade de mais de um dos bens a que se refere o § 1º, terão o prazo de permanência fixado nos termos estabelecidos em ato normativo da Secretaria da Receita Federal do Brasil.
+>
+> § 6º O regime também se aplica às atividades de pesquisa e lavra de que trata a Lei nº 12.276, de 2010, e às atividades de exploração, avaliação, desenvolvimento e produção de que trata a Lei nº 12.351, de 2010 (Lei nº 12.276, de 2010, art. 6º; e Lei nº 12.351, de 2010, art. 61). (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> § 7º O regime de admissão temporária poderá ser aplicado aos bens referidos no § 1º ainda que o local de destino não esteja definido, desde que: (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> I - permaneçam sem uso até seu efetivo emprego nas atividades de pesquisa e de lavra das jazidas de petróleo e de gás natural; e (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> II - sejam importados pelas pessoas jurídicas a que se referem os incisos I, I-A e I-B do § 1º do art. 461-A. (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> § 8º O disposto no inciso IV do caput aplica-se aos bens: (Incluído pelo Decreto nº 9.128, de 2017)
+>
+> I - constantes de relação específica elaborada pela Secretaria da Receita Federal do Brasil; e (Incluído pelo Decreto nº 9.128, de 2017)
+>
+> II - referidos nos § 1º e § 2º, alternativamente ao regime de admissão temporária para utilização econômica de que trata o art. 376. (Incluído pelo Decreto nº 9.128, de 2017)
+>
+> § 9º Os bens aos quais tenha sido aplicado o regime de admissão temporária poderão ser transferidos para o tratamento aduaneiro a que se refere o inciso IV do caput, hipótese em que: (Incluído pelo Decreto nº 10.550, de 2020)
+>
+> I - deverão ser observados os termos e as condições do novo regime; e (Incluído pelo Decreto nº 10.550, de 2020)
+>
+> II - o tempo decorrido entre a data de registro da declaração de admissão temporária e a data da migração para o regime de que trata a Lei nº 13.586, de 28 de dezembro de 2017, será aproveitado para fins de contagem do prazo para conversão da suspensão do pagamento de tributos federais em isenção ou em alíquota de zero por cento, nos termos do disposto no § 8º do art. 5º da referida Lei, desde que contado exclusivamente a partir de 1º de janeiro de 2018, conforme o disposto na alínea “b” do inciso I do caput do art. 10 da referida Lei. (Incluído pelo Decreto nº 10.550, de 2020)
+>
+> Art. 459. Os tratamentos aduaneiros a que se refere o art. 458 serão aplicados mediante o atendimento dos seguintes requisitos:
+>
+> I - no caso dos seus incisos I e II, os bens deverão ser produzidos no País e adquiridos por pessoa sediada no exterior, contra pagamento em moeda nacional ou estrangeira de livre conversibilidade, mediante cláusula de entrega, sob controle aduaneiro, no território aduaneiro; e (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> II - na hipótese do seu § 3º, os bens deverão ser de propriedade de pessoa sediada no exterior, e importados sem cobertura cambial pelo contratante dos serviços de pesquisa e produção de petróleo e de gás natural, ou por terceiro subcontratado.
+>
+> § 1º A aquisição dos bens de que trata o inciso I do caput deverá ser realizada diretamente do respectivo fabricante ou das empresas comerciais exportadoras a que se refere o art. 229.
+>
+> § 2º Na hipótese dos incisos I e II do art. 458, os benefícios fiscais concedidos por lei para incentivo às exportações ficam assegurados ao fabricante nacional, após:
+>
+> I - a conclusão da operação de compra dos produtos de sua fabricação, pela empresa comercial exportadora, na forma do art. 228; ou
+>
+> II - o desembaraço aduaneiro de exportação, no caso de venda direta a pessoa sediada no exterior.
+>
+> § 3º A responsabilidade tributária atribuída a empresa comercial exportadora, relativamente a compras efetuadas de produtor nacional, nos termos do art. 231, será resolvida com a conclusão do despacho aduaneiro de exportação, na forma estabelecida pela Secretaria da Receita Federal do Brasil.
+>
+> Art. 460. Para fins de aplicação do disposto neste Capítulo, o regime de admissão temporária será concedido observando-se o disposto no inciso I do art. 376 (Lei nº 9.430, de 1996, art. 79, parágrafo único, com a redação dada pela Medida Provisória nº 2.189-49, de 2001, art. 13).
+>
+> Art. 461. Aplica-se ao regime, no que couber, o disposto no art. 233, bem como as normas previstas para os regimes de admissão temporária e de drawback.
+>
+> Art. 461-A. O REPETRO será utilizado exclusivamente por pessoa jurídica habilitada pela Secretaria da Receita Federal do Brasil. (Incluído pelo Decreto nº 7.296, de 2010).
+>
+> § 1º Poderá ser habilitada ao REPETRO a pessoa jurídica: (Incluído pelo Decreto nº 7.296, de 2010).
+>
+> I - detentora de concessão ou autorização, nos termos da Lei nº 9.478, de 6 de agosto de 1997, para exercer, no País, as atividades de que trata o art. 458; (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> I-A - detentora de cessão, nos termos da Lei nº 12.276, de 2010; (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> I-B - contratada sob o regime de partilha de produção, nos termos da Lei nº 12.351, de 2010; e (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> II - contratada pela pessoa jurídica referida nos incisos I, I-A ou I-B, em afretamento por tempo ou para a prestação de serviços destinados à execução das atividades objeto da concessão ou autorização, ou por suas subcontratadas. (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> § 2º A pessoa jurídica contratada de que trata o inciso II do § 1º, ou sua subcontratada, também poderá ser habilitada ao REPETRO para promover a importação de bens objeto de contrato de afretamento, em que seja parte ou não, firmado entre pessoa jurídica sediada no exterior e a detentora de concessão ou autorização, desde que a importação dos bens esteja prevista no contrato de prestação de serviço ou de afretamento por tempo. (Incluído pelo Decreto nº 7.296, de 2010).
+>
+> § 5º A habilitação de pessoa jurídica para a prestação de serviço relacionado à operação de embarcação de apoio marítimo ficará condicionada à comprovação de que está qualificada pela Agência Nacional de Transportes Aquaviários - ANTAQ como empresa brasileira de navegação. (Incluído pelo Decreto nº 7.296, de 2010).
+>
+> § 6º Não será objeto do processo de habilitação ao REPETRO a análise das condições regulatórias para autorização de afretamento de embarcações de apoio marítimo, cuja competência é da ANTAQ, nos termos da legislação específica. (Incluído pelo Decreto nº 7.296, de 2010).
+>
+> § 7º A habilitação será outorgada pelo prazo de duração do contrato de concessão, autorização, cessão, partilha de produção ou relacionado à prestação de serviços, conforme o caso, prorrogável na mesma medida do contrato. (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> § 8º A comprovação do atendimento de exigências relativas à importação e à exportação de bens, a cargo de outros órgãos ou entidades da administração pública, quando for o caso, somente será solicitada por ocasião da utilização dos tratamentos aduaneiros referidos nos incisos I a III do caput e no § 3º, todos do art. 458. (Incluído pelo Decreto nº 7.296, de 2010).
+
+> [!tip]- Lupa: REPETRO de antes e de hoje
+> **A ideia em uma frase:** o REPETRO nasceu como uma engenharia de exportação de mentira (sem saída) para pôr o bem nacional em admissão temporária sem tributo; hoje é, na maior parte, importação definitiva com suspensão.
+> **O passo a passo do desenho original (p. 197-198):** (1) o fabricante habilitado importa insumos em **drawback suspensão**; (2) fabrica o bem e o vende a pessoa no exterior, com entrega aqui: **exportação ficta**, que cumpre o compromisso do drawback; (3) o bem entra em **admissão temporária** para a petroleira operar. Em nenhum passo se paga tributo.
+> **Hoje:** REPETRO-SPED (definitivo com suspensão → isenção, até 2040) + REPETRO-Industrialização (no lugar do drawback). Na reforma: suspensão → **alíquota zero** de IBS e CBS.
+> **O erro clássico:** trocar as técnicas (isenção × alíquota zero) ou as datas (2020 é o fim do originário; 2040 é o limite do SPED e da LC 214).
+
+> [!info]- Ponte
+> - [[#Admissão temporária para utilização econômica (RA, arts. 373 a 378)]]: a exceção do art. 376 (sem pagamento proporcional até 31/12/2040) é a que o art. 460 aplica ao REPETRO.
+> - [[#Drawback: modalidades e competência (RA, arts. 383 e 397 a 399)]]: a modalidade suspensão do inciso III.
+> - [[#Empresa comercial exportadora, exportação ficta, Simples Nacional e Reintegra (RA, arts. 228 a 233)]]: a trading do art. 229 e a exportação ficta do art. 233, que o art. 461 manda aplicar.
+
+### REPEX (RA, arts. 463 a 470)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito** (art. 463): importação de **petróleo bruto e derivados** com suspensão dos impostos federais, do PIS/PASEP-Importação e da COFINS-Importação, <mark>para posterior exportação, no mesmo estado em que foram importados</mark> (p. 15).
+- **Quem:** empresa **previamente habilitada pela RFB** e com **autorização da ANP** para importar e exportar os produtos; a RFB lista os produtos admitidos (arts. 464 e 465) (p. 15).
+- **Para que serve:** segundo o PDF, funciona como um entreposto de petróleo, usando a infraestrutura brasileira para abastecer mercados estrangeiros, em regra países limítrofes, e também dá fluxo aos estoques, pois permite vender no mercado interno desde que se exporte depois produto equivalente (art. 467) (p. 15).
+- **Prazo** (art. 466): <mark>90 dias, prorrogável uma única vez por igual período</mark>, contado do desembaraço de admissão (p. 15).
+- **Extinção** (art. 468): exportar o produto importado ou exportar produto nacional **em igual quantidade e idêntica classificação fiscal**, em moeda nacional ou estrangeira conversível. ⚠️ Abastecer aeronaves ou embarcações estrangeiras ou em viagem internacional <mark style="background:rgba(255,0,0,0.25)">não conta</mark> como exportação (§ 2º). Prazo descumprido → tributos com acréscimos, contados do registro da admissão (§ 3º). Controle por processo informatizado (art. 469) (p. 15).
+
+> [!quote]- Texto literal: RA, arts. 463 a 470
+> Art. 463. O regime aduaneiro especial de importação de petróleo bruto e seus derivados - REPEX é o que permite a importação desses produtos, com suspensão do pagamento dos impostos federais, da contribuição para o PIS/PASEP-Importação e da COFINS-Importação, para posterior exportação, no mesmo estado em que foram importados (Decreto-Lei nº 37, de 1966, art. 93, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 3º; e Lei nº 10.865, de 2004, art. 14).
+>
+> Art. 464. O regime será concedido somente a empresa previamente habilitada pela Secretaria da Receita Federal do Brasil, e que possua autorização da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis para exercer as atividades de importação e de exportação dos produtos a serem admitidos no regime.
+>
+> Art. 465. A Secretaria da Receita Federal do Brasil especificará os produtos que poderão ser admitidos no regime.
+>
+> Art. 466. O prazo de vigência do regime será de noventa dias, prorrogável uma única vez, por igual período, tendo como termo inicial a data do desembaraço aduaneiro de admissão das mercadorias.
+>
+> Art. 467. Será permitido o abastecimento interno, com o produto importado admitido no REPEX, no prazo de vigência do regime, desde que cumprido o compromisso de exportação, mediante a exportação de produto nacional em substituição àquele importado.
+>
+> Art. 468. Na vigência do regime, deverá ser adotada uma das seguintes providências, para extinção de sua aplicação:
+>
+> I - exportação do produto importado; ou
+>
+> II - exportação de produto nacional, em substituição ao importado, em igual quantidade e idêntica classificação fiscal, na hipótese do art. 467.
+>
+> § 1º A exportação dos produtos admitidos no regime será efetuada em moeda nacional ou estrangeira de livre conversibilidade. (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> § 2º O fornecimento de combustíveis e lubrificantes a aeronaves ou embarcações estrangeiras ou em viagem internacional não será considerado para fins de comprovação das exportações de que trata este artigo.
+>
+> § 3º Serão exigidos os tributos suspensos, com os acréscimos legais e penalidades cabíveis, quando ocorrer o descumprimento do prazo de vigência estabelecido, devendo ser considerada, na determinação da exigência, a data de registro da declaração de admissão das mercadorias no regime.
+>
+> Art. 469. O controle aduaneiro da entrada e da saída do País de produto admitido no regime será efetuado mediante processo informatizado.
+>
+> Art. 470. A Secretaria da Receita Federal do Brasil poderá, no âmbito de sua competência, editar atos normativos para a implementação do disposto neste Capítulo.
+
+> [!tip]- Lupa: REPEX não é estoque estratégico (Q58)
+> **A ideia em uma frase:** o REPEX existe para **reexportar** petróleo e derivados; vender aqui só vale se a exportação equivalente vier depois.
+> **Na prova:** na **Q58** do AFRFB 2023 (FGV), a correta era **(D)**: importação de petróleo "basicamente para fornecimento a mercados estrangeiros, em regra, para países limítrofes" (p. 15). As erradas falavam em estoque estratégico (A), monopólio da Petrobras (B), atender necessidade interna (C) e uso só em crise energética, sem exportação (E).
+> **O erro clássico:** contar abastecimento de navio ou avião estrangeiro como exportação do REPEX.
+
+### Loja franca: conceito, habilitação e tributação (RA, arts. 476 a 479)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito** (art. 476): estabelecimento em <mark>zona primária de porto ou aeroporto alfandegado</mark> vende mercadoria **nacional ou estrangeira** a passageiro em viagem internacional, contra pagamento em <mark>moeda nacional ou estrangeira</mark>. São os *free shops* (p. 163). ⚠️ "Só mercadoria estrangeira" = <mark style="background:rgba(255,0,0,0.25)">errado</mark> (inédita, p. 176). ⚠️ "Pagamento em moeda estrangeira conversível" = <mark style="background:rgba(255,0,0,0.25)">errado</mark>: era a regra do RA de 2002 (TRF 2003, p. 165 e 174). Segundo o PDF, aceita-se espécie, cheque de viagem, cartão de débito ou de crédito (IN RFB 2.075/2022, art. 22), e as divisas vão ao banco em até **5 dias úteis** (p. 165).
+- **Loja franca de fronteira** (segundo o PDF, DL 1.455/1976, art. 15-A, p. 164): também pode ser autorizada nas sedes de municípios que são <mark>cidades gêmeas</mark> de cidades estrangeiras na linha de fronteira (ex.: Santana do Livramento e Rivera; Tabatinga e Letícia), <mark>só para pessoa física</mark>. ⚠️ Por isso, "loja franca só em zona primária" hoje está <mark style="background:rgba(255,0,0,0.25)">errado</mark> (Despachante 2012, p. 171-172).
+- **Habilitação** (segundo o PDF, p. 164): só empresa habilitada pela RFB em **pré-qualificação** (DL 1.455, art. 15, § 1º). Requisitos da IN RFB 2.075/2022 (art. 5º): sistema informatizado de estoque e créditos tributários, vigilância por câmeras e <mark>patrimônio líquido de R$ 2 milhões</mark>. A concorrência pública saiu do RA em 2013 (Decreto 8.010) e da IN só com a IN 2.075/2022. ⚠️ "Independe de habilitação" = <mark style="background:rgba(255,0,0,0.25)">errado</mark> (inédita, p. 173).
+- **Tributação:** mercadoria **estrangeira** importada pela loja → <mark>suspensão</mark>, que se converte em **isenção** na venda (art. 476, §§ 2º e 3º), com admissão por declaração de importação. Mercadoria **nacional** → sai do fabricante <mark>já com isenção</mark> (§ 4º), com admissão por nota fiscal (p. 165). ⚠️ "A estrangeira importada pela loja é isenta" = <mark style="background:rgba(255,0,0,0.25)">errado</mark>: é suspensa até a venda (inédita, p. 193-194).
+- **Consignação** (art. 477, § 1º): a importação para a loja, inclusive de mercadoria vinda do DAC, é feita <mark>em consignação</mark>, e o consignante no exterior só recebe depois da venda; segundo o PDF, com DI para fins cambiais (p. 165).
+- **Mercadoria do DAC** (art. 477): mercadoria nacional em depósito alfandegado certificado pode passar à loja franca.
+- **Restrições de entrada** (segundo o PDF, IN 2.075, art. 13, p. 165): só entra o que caberia no conceito de **bagagem**; vedadas mercadorias com direito antidumping ou compensatório e, em porto ou aeroporto, pérolas, pedras e metais preciosos (Cap. 71 da NCM).
+- **Prazo** (segundo o PDF, p. 165): **1 ano** da entrada (nacional) ou do desembaraço (importada), <mark>prorrogado automaticamente por mais 1</mark>.
+- **Reforma** (segundo o PDF, LC 214/2025, art. 87, p. 165-166): regime mantido; IBS e CBS **suspensos** enquanto o bem está no regime. Venda a viajante que **sai** do País → exportação; venda a viajante que **entra**, inclusive pela fronteira terrestre → <mark>incidem IBS e CBS</mark>.
+- **Normas** (art. 479): o Ministro da Fazenda disciplina o regime.
+
+> [!warning]- Só pelo PDF
+> DL 1.455/1976, arts. 15 e 15-A, IN RFB 2.075/2022 (habilitação, meios de pagamento, restrições e prazo) e LC 214/2025, art. 87, vêm do PDF, sem conferência na fonte oficial.
+
+> [!quote]- Texto literal: RA, arts. 476 a 479
+> Art. 476. O regime aduaneiro especial de loja franca é o que permite a estabelecimento instalado em zona primária de porto ou de aeroporto alfandegado vender mercadoria nacional ou estrangeira a passageiro em viagem internacional, contra pagamento em moeda nacional ou estrangeira (Decreto-Lei nº 1.455, de 1976, art. 15, caput, com a redação dada pela Lei nº 11.371, de 28 de novembro de 2006, art. 13).
+>
+> § 2º A mercadoria estrangeira importada diretamente pelos concessionários das lojas francas permanecerá com suspensão do pagamento de tributos até a sua venda nas condições deste Capítulo (Decreto-Lei nº 1.455, de 1976, art. 15, § 2º).
+>
+> § 3º A venda da mercadoria estrangeira converterá automaticamente a suspensão de que trata o § 2º na isenção a que se refere a alínea “e” do inciso II do art. 136, observado o disposto no inciso II do art. 102 (Lei nº 8.032, de 1990, art. 2º, II, “e”; e Lei nº 8.402, de 1992, art. 1º, inciso IV).
+>
+> § 4º Quando se tratar de aquisição de produtos nacionais, estes sairão do estabelecimento industrial ou equiparado com isenção de tributos (Decreto-Lei nº 1.455, de 1976, art. 15, § 3º; e Lei nº 8.402, de 1992, art. 1º, inciso VI).
+>
+> Art. 477. Poderão ser admitidas no regime de loja franca as mercadorias nacionais submetidas ao regime de depósito alfandegado certificado, conforme previsto na alínea “c” do inciso III do art. 497.
+>
+> § 1º A importação para admissão no regime, inclusive da mercadoria que se encontra em depósito alfandegado certificado, será feita em consignação, permitido o pagamento ao consignante no exterior somente após a efetiva venda da mercadoria na loja franca.
+>
+> § 2º A Secretaria da Receita Federal do Brasil poderá, no âmbito de sua competência, editar atos normativos para a implementação do disposto neste artigo.
+>
+> Art. 478. As vendas referidas no § 3º do art. 476 e no § 1º do art. 477 poderão ser realizadas, com observância da regulamentação editada pelo Ministério da Fazenda, a:
+>
+> I - tripulantes e passageiros em viagem internacional;
+>
+> II - missões diplomáticas, repartições consulares, representações de organismos internacionais de caráter permanente e a seus integrantes e assemelhados; e
+>
+> III - empresas de navegação aérea ou marítima, para uso ou consumo de bordo de embarcações ou aeronaves, de bandeira estrangeira, aportadas no País (Decreto-Lei nº 1.455, de 1976, art. 15, § 4º).
+>
+> Art. 479. O Ministro de Estado da Fazenda expedirá as normas necessárias ao disciplinamento do regime (Decreto-Lei nº 1.455, de 1976, art. 15, caput, com a redação dada pela Lei nº 11.371, de 2006, art. 13).
+
+> [!info]- Ponte
+> - [[#II: isenções, reduções e ex-tarifários]]: a isenção do art. 136, II, "e" (bens comprados em loja franca no País), para a qual a suspensão se converte.
+> - [[#Empresa comercial exportadora, exportação ficta, Simples Nacional e Reintegra (RA, arts. 228 a 233)]]: produto entregue em consignação a loja franca é exportação ficta (art. 233).
+
+### Loja franca: adquirentes, limites e extinção
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Quem compra** (art. 478): tripulantes e passageiros em viagem internacional; missões diplomáticas, repartições consulares e organismos internacionais permanentes, e seus integrantes; e <mark>empresas de navegação aérea ou marítima</mark>, para uso ou consumo de bordo de embarcações ou aeronaves de bandeira estrangeira aportadas no País. Segundo o PDF, em zona primária "passageiro" tem sentido **amplo**; na fronteira terrestre, só o **viajante pessoa física** que ingressa no País (IN 2.075, art. 21, p. 166-167). ⚠️ "Só passageiros em viagem internacional podem comprar" = <mark style="background:rgba(255,0,0,0.25)">errado</mark> (inédita, p. 173).
+- **Finalidade comercial** (segundo o PDF, p. 167): vedada, salvo a empresa de navegação, para consumo a bordo ou venda a passageiros em águas ou espaço aéreo internacionais.
+- **Limites por quantidade** (segundo o PDF, IN 2.075, art. 23, p. 167), para quem chega do exterior e na fronteira: 12 litros de bebida alcoólica, 20 maços de cigarro, 25 charutos ou cigarrilhas e 250 g de fumo para cachimbo. Em porto ou aeroporto, bebida passa a <mark>24 unidades, até 12 por tipo</mark>; na fronteira, os limites valem a cada **30 dias**.
+- **Cota de isenção** (segundo o PDF, IN 2.075, art. 26, p. 169): <mark>US$ 1.000</mark> por passageiro que chega no 1º porto ou aeroporto de desembarque; <mark>US$ 500</mark> por viajante a cada 30 dias na loja de fronteira. Essa cota é **separada** da cota da bagagem (US$ 1.000 por via aérea ou marítima). O que passar dos US$ 1.000 na loja de chegada pode ser comprado, mas paga o **regime de tributação especial** (II a 50% sobre o excesso) (p. 169).
+- **Compra na saída** (segundo o PDF, IN 2.075, art. 32, p. 169): venda a passageiro que **sai** do País é <mark>exportação</mark>; na volta, o bem entra na conta da **bagagem**, como o comprado em *free shop* no exterior.
+- **Extinção** (segundo o PDF, IN 2.075, art. 44, p. 169-171): venda nas hipóteses do art. 21; exportação ou reexportação; devolução ao fabricante (nacional com NF-e); despacho para consumo (importada); transferência para outro regime especial ou de área especial (sem volta à loja franca); transferência para outra beneficiária de loja franca (<mark>sem reiniciar o prazo</mark>); entrega à Fazenda Nacional, se o Auditor-Fiscal aceitar; destruição sob controle aduaneiro, às custas da beneficiária. A venda a passageiro converte a suspensão em isenção (inédita, p. 172).
+
+> [!quote]- Texto literal: IN RFB 2.075/2022, arts. 21, 23 e 44 (transcrito do PDF, p. 166-170)
+> Art. 21. Poderá adquirir mercadoria admitida no regime aduaneiro especial de loja franca:
+>
+> I - em porto ou aeroporto:
+>
+> a) o tripulante de aeronave ou embarcação em viagem internacional de partida;
+>
+> b) o passageiro que sai do País, portador de cartão de embarque ou de trânsito internacional;
+>
+> c) o passageiro que chega do exterior, identificado por documento hábil, no 1º (primeiro) porto ou aeroporto de desembarque no País;
+>
+> d) o passageiro a bordo de aeronave ou embarcação em viagem internacional;
+>
+> e) a missão diplomática, repartição consular e representação de organismo internacional de caráter permanente, e os seus integrantes e assemelhados, conforme previsto no inciso IV do art. 15 do Decreto-Lei nº 37, de 1966; e
+>
+> f) a empresa de navegação aérea ou marítima para consumo a bordo ou venda a passageiros, isenta de tributos, quando em águas ou espaço aéreo internacional; e
+>
+> II - em fronteira terrestre, o viajante que ingressar no País e estiver identificado por documento hábil para esse ingresso.
+>
+> Art. 23. A aquisição de mercadoria em loja franca, efetuada nos termos da alínea "c" do inciso I ou do inciso II do caput do art. 21, fica sujeita aos seguintes limites quantitativos:
+>
+> I - 12 litros de bebidas alcoólicas;
+>
+> II - 20 (vinte) maços de cigarros;
+>
+> III - 25 (vinte e cinco) unidades de charutos ou cigarrilhas; e
+>
+> IV - 250 g (duzentos e cinquenta gramas) de fumo preparado para cachimbo.
+>
+> § 1º Para a loja franca em fronteira terrestre, os limites a que se refere o caput serão aplicados a cada intervalo de 30 (trinta) dias.
+>
+> § 2º Quando a aquisição ocorrer em loja franca de porto ou aeroporto, o limite quantitativo será de 24 (vinte e quatro) unidades de bebidas alcoólicas, observado quantitativo máximo de 12 (doze) unidades por tipo de bebida, não se aplicando disposto no inciso I do caput.
+>
+> Art. 44. A extinção da aplicação do regime aduaneiro especial de loja franca dar-se-á mediante uma das seguintes destinações da mercadoria:
+>
+> I - venda, nas hipóteses previstas no art. 21;
+>
+> II - exportação ou reexportação para qualquer país de destino;
+>
+> III - devolução ao estabelecimento industrial ou equiparado, no caso de mercadoria nacional admitida no regime mediante NF-e;
+>
+> IV - despacho para consumo, mediante o cumprimento das exigências legais e administrativas pertinentes, no caso de mercadoria importada;
+>
+> V - transferência para outro regime aduaneiro especial ou para regime aduaneiro aplicado em área especial, no caso de mercadoria importada;
+>
+> VI - transferência para outra beneficiária do regime aduaneiro especial de loja franca, no caso de mercadoria importada;
+>
+> VII - entrega à Fazenda Nacional, livre de quaisquer despesas, desde que Auditor-Fiscal da Receita Federal do Brasil responsável concorde em recebê-la; ou
+>
+> VIII - destruição sob controle aduaneiro, às expensas da beneficiária.
+
+> [!warning]- Transcrição do PDF
+> Os arts. 21, 23 e 44 da IN RFB 2.075/2022 e os arts. 26 e 32 (cotas e venda na saída) vêm do PDF, não da IN publicada. Conferir antes de tratar como literal oficial.
+
+> [!tip]- Lupa: as duas cotas de quem chega de avião
+> **A ideia em uma frase:** quem desembarca do exterior tem duas isenções que não se somam nem se confundem: a da bagagem e a do *free shop* de chegada.
+> **O passo a passo (p. 168-169):** (1) bagagem acompanhada: livros, uso pessoal e outros bens até **US$ 1.000** (aéreo ou marítimo); (2) loja franca **depois do desembarque**: mais **US$ 1.000**; (3) o que passar de cada cota paga o **regime especial**, II a 50% sobre o excesso. O que foi comprado no *free shop* da **ida** é exportação e, na volta, entra na conta da bagagem.
+> **Exemplo do PDF (p. 168):** laptop de US$ 1.400 na bagagem → US$ 400 tributáveis a 50%.
+> **O erro clássico:** juntar as duas cotas em US$ 2.000 para qualquer compra, ou pôr a compra da ida na cota do *free shop* de chegada.
+
+> [!info]- Ponte
+> - [[#II: regimes de tributação simplificada, especial e unificada]]: o regime especial da bagagem (art. 101, II a 50%) e as cotas da IN 1.059/2010.
+
+### Depósito especial (RA, arts. 480 a 487)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito** (art. 480): estocagem de <mark>partes, peças, componentes e materiais de reposição ou manutenção</mark>, com suspensão dos impostos federais, do PIS/PASEP-Importação e da COFINS-Importação, para veículos, máquinas, equipamentos, aparelhos e instrumentos **estrangeiros** (nacionalizados ou não) e **nacionais com partes estrangeiras**, nos casos definidos pelo Ministro da Fazenda. Não entra o equipamento em si, só as peças, e não para produto 100% nacional (p. 177).
+- **Por que existe:** é um entreposto mais flexível, porque a mercadoria pode ficar em <mark>local não alfandegado</mark>, até o estabelecimento da empresa (p. 177 e 194). ⚠️ "Só em recinto alfandegado de uso privativo" = <mark style="background:rgba(255,0,0,0.25)">errado</mark> (inédita, p. 193-194).
+- **Habilitação** (arts. 481 e 482): autorização da **RFB**. Segundo o PDF (p. 178-179): regularidade fiscal, sistema informatizado integrado com livre acesso da RFB e atuar numa das atividades do art. 2º da IN SRF 386/2004 (transporte, apoio agrícola, obras de infraestrutura, mineração, rádio e TV, saúde, energia, pesquisa científica, defesa) ou ser subsidiária ou representante do fabricante estrangeiro que importa peças em consignação.
+- **Só sem cobertura cambial** (art. 483), salvo autorização do Ministro da Fazenda. ⚠️ "Com ou sem cobertura cambial" = <mark style="background:rgba(255,0,0,0.25)">errado</mark> (inédita, p. 181).
+- **Prazo** (art. 484): <mark>até 5 anos</mark> do desembaraço para admissão; mais, por interesse econômico relevante, a critério do Ministro da Fazenda.
+- **Extinção** (art. 485): reexportação; exportação (inclusive peças aplicadas em reparo de veículos e máquinas estrangeiros de passagem pelo País); transferência para outro regime; despacho para consumo; destruição autorizada pelo consignante, às custas do beneficiário, <mark>sem pagar os tributos suspensos</mark> (§ 2º). Segundo o PDF, parecido com o entreposto na importação (p. 180).
+- **Consumo depois** (art. 486): o despacho para consumo é feito <mark>até o dia 10 do mês seguinte</mark> ao da saída do estoque. A empresa usa a peça antes e nacionaliza depois (p. 180).
+- **Controle** (art. 487): processo informatizado, com **software do beneficiário** no padrão da RFB e livre acesso da RFB.
+- **Reforma** (segundo o PDF, LC 214/2025, art. 85, p. 177-178): IBS e CBS na importação ficam **suspensos** nos regimes de depósito; o Decreto 12.955/2026 (CBS) e a Resolução CGIBS 6/2026 (IBS) listam como tais o entreposto aduaneiro (importação e exportação), o **depósito especial**, o **afiançado**, o **franco**, a **loja franca** e o entreposto internacional da ZFM na importação. O DAC fica fora.
+
+> [!warning]- Só pelo PDF
+> IN SRF 386/2004 (requisitos de habilitação), LC 214/2025, art. 85, Decreto 12.955/2026 e Resolução CGIBS 6/2026 vêm do PDF, sem conferência na fonte oficial.
+
+> [!quote]- Texto literal: RA, arts. 480 a 487
+> Art. 480. O regime aduaneiro de depósito especial é o que permite a estocagem de partes, peças, componentes e materiais de reposição ou manutenção, com suspensão do pagamento dos impostos federais, da contribuição para o PIS/PASEP-Importação e da COFINS-Importação, para veículos, máquinas, equipamentos, aparelhos e instrumentos, estrangeiros, nacionalizados ou não, e nacionais em que tenham sido empregados partes, peças e componentes estrangeiros, nos casos definidos pelo Ministro de Estado da Fazenda (Decreto-Lei nº 37, de 1966, art. 93, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 3º; e Lei nº 10.865, de 2004, art. 14).
+>
+> Parágrafo único. O Ministro de Estado da Fazenda poderá ainda estabelecer a aplicação do regime a outros bens.
+>
+> Art. 481. A autorização para operar no regime é de competência da Secretaria da Receita Federal do Brasil.
+>
+> Art. 482. Poderão habilitar-se a operar no regime as empresas que atendam aos termos, limites e condições estabelecidos em ato normativo pela Secretaria da Receita Federal do Brasil.
+>
+> Art. 483. Serão admitidas no regime somente mercadorias importadas sem cobertura cambial, ressalvados os casos autorizados pelo Ministro de Estado da Fazenda.
+>
+> Art. 484. O prazo de permanência da mercadoria no regime será de até cinco anos, contados da data do seu desembaraço para admissão.
+>
+> Parágrafo único. O Ministro de Estado da Fazenda, em casos de interesse econômico relevante, poderá autorizar a permanência da mercadoria no regime por prazo superior ao estabelecido no caput.
+>
+> Art. 485. Na vigência do regime, deverá ser adotada uma das seguintes providências, para extinção de sua aplicação:
+>
+> I - reexportação;
+>
+> II - exportação, inclusive quando as mercadorias forem aplicadas em serviços de reparo ou manutenção de veículos, máquinas, aparelhos e equipamentos estrangeiros, de passagem pelo País;
+>
+> III - transferência para outro regime aduaneiro especial ou aplicado em áreas especiais;
+>
+> IV - despacho para consumo; ou
+>
+> V - destruição, mediante autorização do consignante, às expensas do beneficiário do regime.
+>
+> § 1º A exportação de mercadorias admitidas no regime prescinde de despacho para consumo.
+>
+> § 2º A aplicação do disposto no inciso V não obriga ao pagamento dos tributos suspensos.
+>
+> Art. 486. O despacho para consumo de mercadoria admitida no regime será efetuado pelo beneficiário até o dia dez do mês seguinte ao da saída das mercadorias do estoque, com observância das exigências legais e regulamentares, inclusive as relativas ao controle administrativo das importações.
+>
+> § 1º O despacho para consumo poderá ser feito pelo adquirente de mercadoria admitida no regime, nos casos em que ele seja beneficiário de isenção ou de redução de tributos vinculada à qualidade do importador ou à destinação das mercadorias.
+>
+> § 2º A Secretaria da Receita Federal do Brasil poderá dispor sobre hipóteses de adoção de prazo diverso do previsto no caput.
+>
+> Art. 487. O controle aduaneiro da entrada, da permanência e da saída de mercadorias será efetuado mediante processo informatizado, com base em software desenvolvido pelo beneficiário, que atenda ao estabelecido em ato normativo da Secretaria da Receita Federal do Brasil.
+>
+> Parágrafo único. O beneficiário do regime deverá assegurar o livre acesso da Secretaria da Receita Federal do Brasil à base informatizada de que trata o caput.
+
+> [!info]- Ponte
+> - [[#Entreposto aduaneiro na importação (RA, arts. 404 a 409)]]: o regime de importação em consignação que o depósito especial flexibiliza.
+
+### Depósito afiançado (RA, arts. 488 a 492)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito** (art. 488): estocagem, com suspensão dos impostos federais, do PIS/PASEP-Importação e da COFINS-Importação, de materiais <mark>importados sem cobertura cambial</mark> para **manutenção e reparo de embarcação ou aeronave** de empresa autorizada a operar no <mark>transporte comercial internacional</mark>. Pode ser concedido também a empresa estrangeira de **transporte rodoviário** (§ 1º); os depósitos de empresas estrangeiras de transporte **marítimo ou aéreo** servem também para **provisões de bordo** (§ 2º). Exemplo do PDF: estoque de peças de reposição de companhia aérea, para o avião não ficar parado (p. 182-183).
+- ⚠️ O RA não limita o modal, mas a norma da RFB só contemplou o **transporte aéreo**: hoje só existem depósitos afiançados de companhias aéreas (p. 182 e 185). ⚠️ "Pelo RA, só empresas estrangeiras de transporte aéreo e marítimo" = <mark style="background:rgba(255,0,0,0.25)">errado</mark> (inédita, p. 185-186).
+- **Empresa estrangeira** (art. 489): depende de <mark>ato internacional firmado pelo Brasil ou de reciprocidade comprovada</mark>.
+- **Habilitação** (segundo o PDF, p. 183): manter transporte aéreo internacional regular e sistema informatizado integrado com livre acesso da RFB. Bens admitidos (IN SRF 409/2004): equipamentos e peças das aeronaves, de reparo e manutenção, de passageiros, de carregamento, de segurança, documentos e material da empresa, material de treinamento (p. 183-184).
+- **Admissão** (segundo o PDF, p. 184): por DI; desde o desembaraço, o beneficiário responde pelos tributos, inclusive por extravio, avaria ou acréscimo.
+- **Prazo** (art. 490): <mark>até 5 anos</mark> do desembaraço para admissão. **Controle** informatizado (art. 491).
+- **Extinção** (segundo o PDF, IN SRF 409/2004, art. 17, p. 184-185): reexportação (inclusive peças empregadas nas aeronaves e provisões consumidas em voo internacional); destruição autorizada pelo consignante, sob controle aduaneiro (resíduo aproveitável vai a consumo, pagando tributos); entrega à Fazenda Nacional, se o chefe da unidade aceitar. Transferir para outro estabelecimento **não extingue** o regime, e só vale entre filiais da mesma empresa.
+- **Reforma** (segundo o PDF, p. 183): é regime de depósito, com suspensão de IBS e CBS.
+
+> [!warning]- Só pelo PDF
+> IN SRF 409/2004 (habilitação, bens admitidos e extinção) vem do PDF, sem conferência na fonte oficial.
+
+> [!quote]- Texto literal: RA, arts. 488 a 492
+> Art. 488. O regime aduaneiro especial de depósito afiançado é o que permite a estocagem, com suspensão do pagamento dos impostos federais, da contribuição para o PIS/PASEP-Importação e da COFINS-Importação, de materiais importados sem cobertura cambial, destinados à manutenção e ao reparo de embarcação ou de aeronave pertencentes a empresa autorizada a operar no transporte comercial internacional, e utilizadas nessa atividade (Decreto-Lei nº 37, de 1966, art. 93, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 3º; e Lei nº 10.865, de 2004, art. 14).
+>
+> § 1º O regime poderá ser concedido, ainda, a empresa estrangeira que opere no transporte rodoviário.
+>
+> § 2º Os depósitos afiançados das empresas estrangeiras de transporte marítimo ou aéreo poderão ser utilizados inclusive para provisões de bordo.
+>
+> Art. 489. A autorização para empresa estrangeira operar no regime, pela autoridade aduaneira, é condicionada a previsão em ato internacional firmado pelo Brasil, ou a que seja comprovada a existência de reciprocidade de tratamento.
+>
+> Art. 490. O prazo de permanência dos materiais no regime será de até cinco anos, contados da data do desembaraço aduaneiro para admissão.
+>
+> Art. 491. O controle aduaneiro da entrada, da permanência e da saída de mercadorias será efetuado mediante processo informatizado, na forma do art. 487.
+>
+> Art. 492. A Secretaria da Receita Federal do Brasil poderá, no âmbito de sua competência, editar atos normativos para a implementação do disposto nesta Seção.
+
+> [!info]- Ponte
+> - [[#Depósito especial (RA, arts. 480 a 487)]]: o outro depósito de peças; a diferença está em quem pode usar.
+
+### Depósito alfandegado certificado (RA, arts. 493 a 498)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito** (art. 493): <mark>considera exportada, para todos os efeitos fiscais, creditícios e cambiais</mark>, a mercadoria **nacional** depositada em recinto alfandegado, vendida a pessoa no exterior, com contrato de entrega no território nacional e à ordem do comprador. É **exportação ficta**: exportada sem sair do País (p. 190-191).
+- **Para que serve:** facilidade logística. Exemplo do PDF: empresa brasileira vende a uma alemã que revende a uma americana; a mercadoria vai do DAC direto aos EUA, sem passar pela Alemanha (p. 190).
+- **Como funciona** (segundo o PDF, p. 191): a mercadoria sai do estabelecimento para o recinto; os despachos de **exportação** e de **admissão** correm juntos; depois vai a área especial do recinto.
+- **Onde** (art. 494): com autorização da RFB, em <mark>recinto alfandegado de uso público</mark>, ou também em <mark>instalação portuária de uso privativo misto</mark>. ⚠️ "Somente em recinto de uso público" = <mark style="background:rgba(255,0,0,0.25)">errado</mark> (inédita, p. 192-193).
+- **Admissão** (art. 495): com a emissão do <mark>conhecimento de depósito alfandegado (CDA)</mark> pelo depositário, que prova depósito, tradição e propriedade. A data do CDA <mark>equivale à data de embarque</mark> ou de transposição de fronteira, para efeitos fiscais, creditícios e cambiais.
+- **Prazo** (art. 496): <mark>não mais de 1 ano</mark> da emissão do CDA.
+- **Extinção** (art. 497): comprovação do embarque ou da transposição da fronteira; despacho para consumo; ou transferência para **drawback, admissão temporária (inclusive REPETRO), loja franca, entreposto aduaneiro ou RECOF**. A ida para o drawback extingue o DAC (inédita, p. 193-194).
+- **Reforma** (segundo o PDF, p. 191-192): o DAC continua regime especial, mas a LC 214/2025 (art. 86) o tirou da suspensão dos regimes de depósito. Para **IBS e CBS**, a exportação só vale com a <mark>saída física</mark>: embarque ou transposição de fronteira (Decreto 12.955/2026 e Resolução CGIBS 6/2026). Para os demais fins, a mercadoria continua exportada desde o CDA.
+
+> [!warning]- Só pelo PDF
+> LC 214/2025, art. 86, Decreto 12.955/2026 e Resolução CGIBS 6/2026 vêm do PDF, sem conferência na fonte oficial.
+
+> [!quote]- Texto literal: RA, arts. 493 a 498
+> Art. 493. O regime de depósito alfandegado certificado é o que permite considerar exportada, para todos os efeitos fiscais, creditícios e cambiais, a mercadoria nacional depositada em recinto alfandegado, vendida a pessoa sediada no exterior, mediante contrato de entrega no território nacional e à ordem do adquirente (Decreto-Lei nº 2.472, de 1988, art. 6º).
+>
+> Art. 494. O regime será operado, mediante autorização da Secretaria da Receita Federal do Brasil, em recinto alfandegado de uso público.
+>
+> Parágrafo único. O regime poderá ainda ser operado em instalação portuária de uso privativo misto, atendidas as condições estabelecidas pela Secretaria da Receita Federal do Brasil.
+>
+> Art. 495. A admissão no regime ocorrerá com a emissão, pelo depositário, de conhecimento de depósito alfandegado, que comprova o depósito, a tradição e a propriedade da mercadoria.
+>
+> Parágrafo único. Para efeitos fiscais, creditícios e cambiais, a data de emissão do conhecimento referido no caput equivale à data de embarque ou de transposição de fronteira da mercadoria.
+>
+> Art. 496. O prazo de permanência da mercadoria no regime não poderá ser superior a um ano, contado da emissão do conhecimento de depósito alfandegado.
+>
+> Art. 497. A extinção da aplicação do regime será feita mediante:
+>
+> I - a comprovação do efetivo embarque, ou da transposição da fronteira, da mercadoria destinada ao exterior;
+>
+> II - o despacho para consumo; ou
+>
+> III - a transferência para um dos seguintes regimes aduaneiros:
+>
+> a) drawback;
+>
+> b) admissão temporária, inclusive para as atividades de pesquisa e exploração de petróleo e seus derivados (REPETRO);
+>
+> c) loja franca;
+>
+> d) entreposto aduaneiro; ou
+>
+> e) RECOF.
+>
+> Art. 498. A Secretaria da Receita Federal do Brasil poderá, no âmbito de sua competência, editar atos normativos para a implementação do disposto nesta Seção.
+
+> [!info]- Ponte
+> - [[#Empresa comercial exportadora, exportação ficta, Simples Nacional e Reintegra (RA, arts. 228 a 233)]]: as outras hipóteses de exportação ficta (art. 233).
+> - [[#Loja franca: conceito, habilitação e tributação (RA, arts. 476 a 479)]]: mercadoria do DAC pode ir para a loja franca (art. 477).
+> - [[#RECOF (RA, arts. 420 a 426)]] e [[#REPETRO (RA, arts. 458 a 461-A)]]: dois dos destinos do art. 497, III.
+
+### Depósito franco (RA, arts. 499 a 503)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito** (art. 499): armazenagem, <mark>em recinto alfandegado</mark>, de mercadoria **estrangeira** para atender ao <mark>fluxo comercial de países limítrofes com terceiros países</mark>. Exemplo do PDF: depósito franco Brasil–Uruguai num porto brasileiro; a mercadoria destinada ao Uruguai fica suspensa e segue em **trânsito aduaneiro de passagem** até lá; o depósito pode servir também às exportações uruguaias (p. 186-187). ⚠️ "Fluxo comercial do Brasil com terceiros países" = <mark style="background:rgba(255,0,0,0.25)">errado</mark> (inédita, p. 188).
+- **Só por acordo** (art. 500): concedido <mark>somente quando autorizado em acordo ou convênio internacional</mark> firmado pelo Brasil. ⚠️ "Por acordo ou promessa de reciprocidade" = <mark style="background:rgba(255,0,0,0.25)">errado</mark>: reciprocidade é do depósito **afiançado** (inédita, p. 187-188).
+- **Verificação obrigatória** (art. 501): mercadoria que passa do prazo fixado pela RFB (segundo o PDF, **90 dias**, IN SRF 38/2001, art. 2º, p. 187) ou com fundada suspeita de falsa declaração de conteúdo.
+- **Vedações** (art. 502): as que a RFB fixar para o trânsito aduaneiro (art. 327).
+- **Reforma** (segundo o PDF, p. 187): é regime de depósito, com suspensão de IBS e CBS.
+
+> [!quote]- Texto literal: RA, arts. 499 a 503
+> Art. 499. O regime aduaneiro especial de depósito franco é o que permite, em recinto alfandegado, a armazenagem de mercadoria estrangeira para atender ao fluxo comercial de países limítrofes com terceiros países.
+>
+> Art. 500. O regime de depósito franco será concedido somente quando autorizado em acordo ou convênio internacional firmado pelo Brasil.
+>
+> Art. 501. Será obrigatória a verificação da mercadoria admitida no regime:
+>
+> I - cuja permanência no recinto ultrapasse o prazo estabelecido pela Secretaria da Receita Federal do Brasil; ou
+>
+> II - quando houver fundada suspeita de falsa declaração de conteúdo.
+>
+> Art. 502. Aplicam-se às mercadorias admitidas no regime de depósito franco as vedações estabelecidas no art. 327.
+>
+> Art. 503. A Secretaria da Receita Federal do Brasil poderá, no âmbito de sua competência, editar atos normativos para a implementação do disposto nesta Seção.
+
+> [!tip]- Lupa: os quatro depósitos
+> **A ideia em uma frase:** cada depósito tem um dono e uma finalidade; a banca troca a definição de um pelo nome do outro.
+>
+> | Regime | O que guarda | Para quem | Onde | Prazo | Marca |
+> | --- | --- | --- | --- | --- | --- |
+> | Depósito especial | peças de reposição e manutenção, sem cobertura cambial | empresas das atividades da IN 386 ou representante do fabricante | **local não alfandegado** possível | até 5 anos | consumo até o dia 10 do mês seguinte |
+> | Depósito afiançado | materiais de manutenção de avião ou navio, sem cobertura cambial | empresa de **transporte comercial internacional** | — | até 5 anos | estrangeira: acordo **ou reciprocidade** |
+> | Depósito franco | mercadoria estrangeira | fluxo de **países limítrofes** com terceiros | recinto alfandegado | fixado pela RFB | **só acordo**, sem reciprocidade |
+> | DAC | mercadoria **nacional** vendida ao exterior | exportador | recinto de uso público ou porto privativo misto | até 1 ano | **exportação ficta** pelo CDA |
+>
+> **Na prova (inédita, p. 193-194):** "afiançado é o que armazena para o fluxo de países limítrofes" (é o **franco**); "depósito especial só para empresas de transporte internacional" (é o **afiançado**); "depósito especial só em recinto alfandegado" (pode ser não alfandegado).
+> **O erro clássico:** dar reciprocidade ao depósito franco, ou fluxo do **Brasil** com terceiros países.
+
+> [!info]- Ponte
+> - [[#Trânsito aduaneiro: conceito, modalidades e beneficiários (RA, arts. 315 a 324)]]: a modalidade de passagem que leva a mercadoria do depósito franco ao país vizinho.
 
 ## Regimes aduaneiros aplicados em áreas especiais
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
+- Ficha RFB/FGV (`parcial`): [[05 - Regimes Aduaneiros Aplicados em Áreas Especiais (ZFM, ZPE, ALC e Amazônia Ocidental)]]
+
+> [!info] Fonte e data do texto
+> **Lastro:** Prof. Ricardo Vale, *Legislação Aduaneira para Receita Federal (Auditor Fiscal)*, aula 5 (Estratégia, PDF de 35 págs: `inbox/RFB/Legislacao-Aduaneira/5. Regimes aduaneiros aplicados em á.pdf`), lido inteiro (teoria e questões comentadas); as páginas desta seção são as desse PDF.
+> **Texto literal:** Regulamento Aduaneiro (**Decreto 6.759/2009**), **DL 288/1967**, **ADCT**, **Lei 11.508/2007** (ZPE) e **LC 214/2025**, páginas compiladas do Planalto baixadas em **05/12/2026** (cópias em `.vault-meta/leis/`), só a redação vigente (ordinais "1o" normalizados para "1º").
+> ⚠️ **RA desatualizado na ZPE:** os arts. 535 a 537 do RA ainda trazem a redação da Lei 11.732/2008; a **Lei 14.184/2021** reescreveu a Lei 11.508 e revogou o compromisso de exportar 80% da receita (art. 18, caput). O literal da ZPE vem da **lei**.
+> **Só pelo PDF, sem conferência na fonte oficial:** limites da bagagem da ZFM (US$ 2.000, 3 unidades de até US$ 200, 50% sobre o excedente, teto de US$ 4.800), composição do CZPE e prazos de 90 e 30 dias para constituir a empresa e pedir a instalação em ZPE (decreto regulamentar), DL 356/1968 (Amazônia Ocidental) e a Declaração de Saída Temporária (DST).
+> **IBS e CBS (lote B):** ZPE, ZFM e ALC pela **LC 214/2025** (Planalto, 05/12/2026, já com a LC 227/2026), arts. 99 a 104 e 439 a 470; o PDF só resume o mecanismo (p. 4-6, 8-9, 23 e 28). Ponte em [[01 - Regimes Aduaneiros Especiais, ZPE e Bens de Capital (LC 214-25)]].
+
+> [!example]- Cobrado em prova FGV
+> - **RFB 2023, Q56** (AFRFB, anulada): regimes aduaneiros especiais × regimes aplicados em áreas especiais → [[#Regimes aplicados em áreas especiais e ZFM: conceito e prazo (RA, art. 504; ADCT, arts. 40, 92, 92-A e 92-B)]]
+> - **RFB 2023, Analista Tributário**: benefícios da ZFM (isenção de II e IPI; PIS/COFINS-Importação suspensos; ICMS não isento) → [[#ZFM: entrada de mercadoria estrangeira e nacional (RA, arts. 505 a 507; DL 288, art. 4º)]] (p. 12-13)
+> - **SEFAZ-AM 2022, Técnico**: produtos de pesca isentos na entrada (as exclusões são armas, fumo, bebidas, automóveis e perfumaria) → mesmo heading (p. 10)
+>
+> Prova resolvida: [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)]]
+
+### Regimes aplicados em áreas especiais e ZFM: conceito e prazo (RA, art. 504; ADCT, arts. 40, 92, 92-A e 92-B)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **O que são:** os regimes do Título II do Livro IV do RA (**ZFM**, **Áreas de Livre Comércio** e **ZPE**; a Amazônia Ocidental vem como extensão da ZFM) dão tratamento favorecido a uma <mark>área delimitada em lei</mark>, para desenvolver uma região. Os **regimes aduaneiros especiais** (trânsito, admissão temporária, drawback etc.) atendem a uma **operação** com mercadoria e valem em qualquer ponto do território (p. 18-19; ver [[#Regimes aduaneiros especiais: conceito, despacho para admissão e prazos (RA, arts. 307 a 309)]]).
+- **ZFM:** <mark>área de livre comércio de importação e de exportação e de incentivos fiscais especiais</mark>, para criar no interior da Amazônia um centro **industrial, comercial e agropecuário**, compensando a distância dos centros consumidores (RA, art. 504; DL 288/1967, art. 1º). Criada pela Lei 3.173/1957, ganhou o modelo atual com o **DL 288/1967** (p. 3).
+- **Prazo constitucional:** o ADCT manteve a ZFM por **25 anos** da promulgação (art. 40); a **EC 42/2003** somou **10** (art. 92) e a **EC 83/2014**, **50** (art. 92-A): incentivos garantidos <mark>até 2073</mark> (p. 3).
+- **Reforma Tributária:** o art. 92-B (EC 132/2023) manda as leis do IBS e da CBS manterem o **diferencial competitivo** da ZFM e das ALC existentes em 31/5/2023. Segundo o PDF, a partir de 2027 o IPI vai a zero, **salvo** para produtos com industrialização incentivada na ZFM, e fica como tributo extrafiscal de proteção à ZFM (p. 3-4).
+
+> [!quote]- Texto literal: RA, art. 504; ADCT, arts. 40, 92, 92-A e 92-B (Planalto)
+> Art. 504. A Zona Franca de Manaus é uma área de livre comércio de importação e de exportação e de incentivos fiscais especiais, estabelecida com a finalidade de criar no interior da Amazônia um centro industrial, comercial e agropecuário, dotado de condições econômicas que permitam seu desenvolvimento, em face dos fatores locais e da grande distância a que se encontram os centros consumidores de seus produtos (Decreto-Lei nº 288, de 1967, art. 1º).
+>
+> (...)
+>
+> Art. 40. É mantida a Zona Franca de Manaus, com suas características de área livre de comércio, de exportação e importação, e de incentivos fiscais, pelo prazo de vinte e cinco anos, a partir da promulgação da Constituição.
+>
+> Art. 92. São acrescidos dez anos ao prazo fixado no art. 40 deste Ato das Disposições Constitucionais Transitórias. (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
+>
+> Art. 92-A. São acrescidos 50 (cinquenta) anos ao prazo fixado pelo art. 92 deste Ato das Disposições Constitucionais Transitórias. (Incluído pela Emenda Constitucional nº 83, de 2014)
+>
+> Art. 92-B. As leis instituidoras dos tributos previstos nos arts. 156-A e 195, V, da Constituição Federal estabelecerão os mecanismos necessários, com ou sem contrapartidas, para manter, em caráter geral, o diferencial competitivo assegurado à Zona Franca de Manaus pelos arts. 40 e 92-A e às áreas de livre comércio existentes em 31 de maio de 2023, nos níveis estabelecidos pela legislação relativa aos tributos extintos a que se referem os arts. 126 a 129, todos deste Ato das Disposições Constitucionais Transitórias. (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+> [!tip]- Lupa: regime especial × regime de área (Q56, anulada)
+> **A ideia em uma frase:** o regime especial segue a **mercadoria** numa operação (admitir, transitar, industrializar para exportar) e vale em qualquer lugar; o regime de área segue o **lugar**: entrar, ficar e sair de uma área definida em lei.
+> **Passo a passo:** (1) o benefício depende de onde a mercadoria está (Manaus, Tabatinga, uma ZPE)? → área especial. (2) Depende de a mercadoria cumprir uma finalidade com prazo e depois sair do regime (reexportar, exportar o produto)? → regime especial. (3) Os dois se combinam: a ZPE admite regimes suspensivos (Lei 11.508, art. 18-B, I).
+> **Na prova:** na **Q56** do AFRFB 2023 (FGV, **anulada**), a alternativa mais próxima dizia que no primeiro caso os benefícios vão para **mercadorias** e no segundo para **cidades ou áreas delimitadas por lei** (C). Foi anulada porque os regimes de área também beneficiam mercadorias. As erradas falavam em dispensa de tributos estaduais, em beneficiar só pessoas jurídicas e em incentivo × benefício fiscal.
+> **Na ESAF (p. 18):** a ZFM foi chamada de "regime aduaneiro especial **atípico**", nome antigo para os regimes de área.
+> **O erro clássico:** contar errado o prazo da ZFM (EC 42 somou **10** anos, não 15) ou achar que a Reforma acabou com a ZFM (o art. 92-B manda preservar o diferencial).
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#ADCT: Zona Franca de Manaus (art. 92-B)]]: o art. 92-B na Reforma.
+
+### ZFM: entrada de mercadoria estrangeira e nacional (RA, arts. 505 a 507; DL 288, art. 4º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Mercadoria estrangeira:** a entrada é <mark>isenta de II e IPI</mark> quando a mercadoria se destina a **consumo interno, industrialização** em qualquer grau (inclusive beneficiamento), **agropecuária, pesca**, instalação e operação de indústrias e serviços ou **estocagem para reexportação** (art. 505). Não basta entrar: a isenção depende da **efetiva aplicação** na finalidade (§ 2º) (p. 4).
+- **Exclusões** (§ 1º): <mark style="background:rgba(255,0,0,0.25)">armas e munições, fumo, bebidas alcoólicas, automóveis de passageiros e perfumaria/cosméticos</mark>. Nos cosméticos, as posições 3303 a 3307 voltam à isenção se forem só para consumo interno na ZFM ou feitas com matéria-prima regional, conforme PPB. O que entra sem isenção vai a despacho para consumo (p. 4).
+- **Produto nacional exportado e reimportado** pela ZFM: <mark style="background:rgba(255,0,0,0.25)">sem isenção</mark> (§ 3º) (p. 11-12).
+- **Reexportação:** o que entrou isento pode ir ao exterior, **ainda que usado**, mantida a isenção (§ 4º). A entrada só se faz por porto, aeroporto ou recinto alfandegado **em Manaus** (§ 5º).
+- **Licenciamento:** <mark>não automático</mark>, antes do despacho, com anuência da **Suframa** (art. 507).
+- **Mercadoria nacional:** a remessa para consumo ou industrialização na ZFM é <mark>equivalente a uma exportação</mark> para efeitos fiscais (art. 506; DL 288, art. 4º), <mark style="background:rgba(255,0,0,0.25)">exceto petróleo, lubrificantes e combustíveis</mark>. A mercadoria não sai do País: é equiparação legal, e não imunidade constitucional. Exige comprovar o **ingresso efetivo** na ZFM (p. 5-6).
+- **PIS/COFINS-Importação:** até o fim de 2026 seguem as regras próprias, com **suspensão** para insumos e bens de indústria da ZFM. Na Reforma, a importação por indústria incentivada terá suspensão de IBS e CBS, convertida em isenção (p. 4-5; detalhes no lote B).
+
+> [!quote]- Texto literal: RA, arts. 505 a 507; DL 288/1967, art. 4º (Planalto)
+> Art. 505. A entrada de mercadorias estrangeiras na Zona Franca de Manaus, destinadas a seu consumo interno, industrialização em qualquer grau, inclusive beneficiamento, agropecuária, pesca, instalação e operação de indústrias e serviços de qualquer natureza, bem como a estocagem para reexportação, será isenta dos impostos de importação e sobre produtos industrializados (Decreto-Lei nº 288, de 1967, art. 3º; e Lei nº 8.032, de 1990, art. 4º).
+>
+> § 1º Excetuam-se da isenção de que trata este artigo as seguintes mercadorias (Decreto-Lei nº 288, de 1967, art. 3º, § 1º, com a redação dada pela Lei nº 8.387, de 30 de dezembro de 1991, art. 1º):
+>
+> I - armas e munições;
+>
+> II - fumo;
+>
+> III - bebidas alcoólicas;
+>
+> IV - automóveis de passageiros; e
+>
+> V - produtos de perfumaria ou de toucador, e preparados e preparações cosméticas, salvo os classificados nas posições 3303 a 3307 da Nomenclatura Comum do Mercosul, se destinados, exclusivamente, a consumo interno na Zona Franca de Manaus ou quando produzidos com utilização de matérias-primas da fauna e da flora regionais, em conformidade com processo produtivo básico.
+>
+> § 2º A isenção de que trata este artigo fica condicionada à efetiva aplicação das mercadorias nas finalidades indicadas e ao cumprimento das demais condições e requisitos estabelecidos pelo Decreto-Lei nº 288, de 1967, e pela legislação complementar.
+>
+> § 3º Os produtos nacionais exportados para o exterior e, posteriormente, importados pela Zona Franca de Manaus, não gozarão dos benefícios referidos neste artigo (Decreto-Lei nº 1.435, de 16 de dezembro de 1975, art. 5º).
+>
+> § 4º As mercadorias entradas na Zona Franca de Manaus nos termos do caput poderão ser posteriormente destinadas à exportação para o exterior, ainda que usadas, com a manutenção da isenção dos tributos incidentes na importação (Decreto-Lei nº 288, de 1967, art. 3º, § 3º, com a redação dada pela Lei nº 11.196, de 2005, art. 127).
+>
+> § 5º A entrada das mercadorias a que se refere o caput será permitida somente em porto, aeroporto ou recinto alfandegados, na cidade de Manaus.
+>
+> Art. 506. A remessa de mercadorias de origem nacional para consumo ou industrialização na Zona Franca de Manaus, ou posterior exportação, será, para efeitos fiscais, equivalente a uma exportação brasileira para o exterior (Decreto-Lei nº 288, de 1967, art. 4º).
+>
+> Art. 507. As importações no regime de que trata este Capítulo estão sujeitas a licenciamento não-automático, previamente ao despacho aduaneiro, com a expressa anuência da Superintendência da Zona Franca de Manaus.
+>
+> (...)
+>
+> Art. 4º A exportação de mercadorias de origem nacional para consumo ou industrialização na Zona Franca de Manaus, ou reexportação para o estrangeiro, será, para todos os efeitos fiscais constantes da legislação em vigor, equivalente a uma exportação brasileira para o estrangeiro, exceto a exportação ou reexportação de petróleo, lubrificantes e combustíveis líquidos e gasosos derivados de petróleo para a Zona Franca de Manaus. (Redação dada pela Lei nº 14.183, de 2021)
+
+> [!tip]- Lupa: o que a ZFM isenta na entrada (Analista 2023 e SEFAZ-AM 2022)
+> **A ideia em uma frase:** na entrada, a ZFM isenta só os **impostos federais aduaneiros**, II e IPI, e com cinco exclusões.
+> **Passo a passo:** (1) é estrangeira e tem destinação do art. 505? → isenta de II e IPI. (2) Está nas exclusões (armas, fumo, bebidas alcoólicas, automóvel de passageiro, perfumaria)? → paga. (3) PIS/COFINS-Importação? → **suspensão**, não isenção. (4) ICMS? → nada de isenção federal; o Amazonas tem benefícios próprios (diferimento, redução de base).
+> **Na prova:** no **Analista Tributário RFB 2023** (FGV), o gabarito foi a **isenção de II e IPI** (A), com "convênio com o Amazonas em estudo para o ICMS" (o comentário do PDF aponta que esse convênio não existe). As erradas estendiam a isenção a ICMS e PIS/COFINS, falavam em suspensão que vira isenção (é a lógica das **ALC**), limitavam aos Estados do Norte e vedavam a venda para outros Estados (a internação é permitida) (p. 12-13). Na **SEFAZ-AM 2022** (FGV), entre automóveis, perfumaria, bebidas, armas e **pesca**, só a pesca era isenta (p. 10).
+> **O erro clássico:** dizer que a remessa nacional para a ZFM é **imune** como exportação (é **equiparada** por lei) ou isentar o produto nacional que foi exportado e voltou pela ZFM.
+
+### ZFM: internação, PPB e IPI (RA, arts. 508 a 514)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Internação:** é a entrada, no resto do território aduaneiro, de mercadoria vinda da ZFM (art. 508). Na regra, a mercadoria estrangeira internada paga <mark>todos os impostos exigíveis sobre importações</mark> (art. 509) (p. 6-7).
+- **Exceções** (parágrafo único): (I) **bagagem** de viajante; (II) produto **industrializado na ZFM** com insumo estrangeiro; (III) saída para a **Amazônia Ocidental** de produto da pauta do art. 516; (IV) saída para **ALC** da Amazônia Ocidental.
+- **Bagagem:** o Ministro da Fazenda pode aplicar o tratamento de bagagem do exterior (art. 511). Segundo o PDF, a isenção vai **até US$ 2.000**; até 3 unidades semelhantes de até US$ 200 cada; II de **50%** sobre o excedente; teto global de US$ 4.800 (p. 7).
+- **Produto industrializado com insumo estrangeiro** (art. 512): paga **II só sobre os insumos estrangeiros**, com <mark>coeficiente de redução</mark> da alíquota, se cumprir o **PPB** (conjunto mínimo de operações que caracteriza a industrialização efetiva, § 8º, II) e tiver projeto aprovado pela **Suframa** (§ 7º). Coeficiente = (insumos nacionais + mão de obra) ÷ (insumos nacionais + estrangeiros + mão de obra) (§ 1º). Para **veículos**, o coeficiente ganha **+5 pontos**, até 100 (§ 2º). Para projetos aprovados até 31/3/1991 e congêneres, redução de **88%** (§ 5º).
+- **IPI:** <mark>isentas</mark> as mercadorias **produzidas na ZFM** para consumo interno ou para comercialização **em qualquer ponto** do território, cumprido o PPB (art. 513); não vale para as exclusões do art. 505, § 1º.
+- **Bens obsoletos, sucata e aparas** com aproveitamento econômico: a internação autorizada pela Suframa paga os impostos dispensados na entrada; sem utilidade econômica, podem ser **destruídos** sem cobrança (art. 510).
+- A RFB define os locais de saída e disciplina o despacho de internação (art. 514). Na ZFM se faz **despacho de internação**, e não DI comum (p. 10).
+
+> [!quote]- Texto literal: RA, arts. 508, 509, 512 (caput, §§ 1º, 7º e 8º) e 513 (Planalto)
+> Art. 508. Denomina-se internação, para os efeitos deste Capítulo, a entrada, em outros pontos do território aduaneiro, de mercadoria procedente da Zona Franca de Manaus, nos termos dos arts. 509 e 512.
+>
+> Art. 509. As mercadorias estrangeiras importadas para a Zona Franca de Manaus, quando desta saírem para outros pontos do território aduaneiro, ficam sujeitas ao pagamento de todos os impostos exigíveis sobre importações do exterior (Decreto-Lei nº 1.455, de 1976, art. 37, caput, com a redação dada pela Lei nº 8.387, de 1991, art. 3º).
+>
+> Parágrafo único. Excetuam-se do disposto no caput, relativamente ao pagamento dos impostos, as seguintes hipóteses, observado o disposto nos arts. 511, 512 e 516 (Decreto-Lei nº 1.455, de 1976, art. 37, parágrafo único):
+>
+> I - bagagem de viajante;
+>
+> II - internação de produtos industrializados na Zona Franca de Manaus com insumos estrangeiros;
+>
+> III - saída, para a Amazônia Ocidental, de produtos compreendidos na pauta a que se refere o art. 516; e
+>
+> IV - saída de mercadorias para as áreas de livre comércio localizadas na Amazônia Ocidental.
+>
+> (...)
+>
+> Art. 512. Os produtos industrializados na Zona Franca de Manaus, quando dela saírem para qualquer ponto do território aduaneiro, estarão sujeitos ao pagamento do imposto de importação relativo a matérias-primas, produtos intermediários, materiais secundários e de embalagem, componentes e outros insumos de origem estrangeira neles empregados, calculado o tributo mediante coeficiente de redução de sua alíquota ad valorem, desde que atendam a nível de industrialização local compatível com processo produtivo básico para produtos compreendidos na mesma posição e subposição da Nomenclatura Comum do Mercosul (Decreto-Lei nº 288, de 1967, art. 7º, caput, com a redação dada pela Lei nº 8.387, de 1991, art. 1º).
+>
+> § 1º O coeficiente de redução do imposto de importação será obtido mediante a aplicação de fórmula que tenha (Decreto-Lei nº 288, de 1967, art. 7º, § 1º, com a redação dada pela Lei nº 8.387, de 1991, art. 1º):
+>
+> I - no dividendo, a soma dos valores de matérias-primas, produtos intermediários, materiais secundários e de embalagem, componentes e outros insumos de produção nacional, e da mão-de-obra empregada no processo produtivo; e
+>
+> II - no divisor, a soma dos valores de matérias-primas, produtos intermediários, materiais secundários e de embalagem, componentes e outros insumos de produção nacional e de origem estrangeira, e da mão-de-obra empregada no processo produtivo.
+>
+> (...)
+>
+> § 7º A redução do imposto de importação, de que trata este artigo, somente será deferida a produtos industrializados previstos em projeto aprovado pelo Conselho de Administração da Superintendência da Zona Franca de Manaus, na forma da legislação específica (Decreto-Lei nº 288, de 1967, art. 7º, § 7º, com a redação dada pela Lei nº 8.387, de 1991, art. 1º).
+>
+> § 8º Para os efeitos deste artigo, consideram-se (Decreto-Lei nº 288, de 1967, art. 7º, § 8º, com a redação dada pela Lei nº 8.387, de 1991, art. 1º):
+>
+> I - produtos industrializados, os resultantes das operações de transformação, beneficiamento, montagem e recondicionamento, como definidas na legislação de regência do imposto sobre produtos industrializados; e
+>
+> II - processo produtivo básico, o conjunto mínimo de operações, no estabelecimento fabril, que caracteriza a efetiva industrialização de determinado produto.
+>
+> Art. 513. Estão isentas do imposto sobre produtos industrializados todas as mercadorias produzidas na Zona Franca de Manaus que se destinem (Decreto-Lei nº 288, de 1967, art. 9º, § 1º, com a redação dada pela Lei nº 8.387, de 1991, art. 1º):
+>
+> I - ao seu consumo interno; ou
+>
+> II - à comercialização em qualquer ponto do território aduaneiro, observados os requisitos estabelecidos para o processo produtivo básico de que trata o art. 512.
+>
+> Parágrafo único. A isenção de que trata o caput não se aplica às mercadorias referidas no § 1º do art. 505 (Decreto-Lei nº 288, de 1967, art. 9º, § 2º, com a redação dada pela Lei nº 8.387, de 1991, art. 1º).
+
+> [!tip]- Lupa: o que se paga ao sair da ZFM
+> **A ideia em uma frase:** o que entrou isento e sai **como entrou** paga tudo; o que foi **industrializado** lá paga só o II dos insumos estrangeiros, reduzido, e nada de IPI.
+> **Passo a passo:** (1) mercadoria estrangeira revendida sem industrializar → todos os tributos da importação. (2) Produto industrializado na ZFM com PPB → II sobre os insumos estrangeiros × (1 − coeficiente de redução); IPI isento. (3) Destino Amazônia Ocidental (pauta) ou ALC → sem pagamento. (4) Bagagem → regras de bagagem.
+> **Exemplo ilustrativo (sem lastro):** produto feito na ZFM com R$ 600 de insumos nacionais, R$ 200 de mão de obra e R$ 200 de insumos estrangeiros. Coeficiente = (600 + 200) ÷ (600 + 200 + 200) = **80%**. Se o II normal sobre os R$ 200 de insumos estrangeiros for de 10% (R$ 20), paga-se só **R$ 4** (20% de R$ 20).
+> **Na ESAF (AFRF 1997, p. 13-14):** a mercadoria estrangeira que sai da ZFM sem industrialização (fora bagagem e Amazônia Ocidental) "fica sujeita ao pagamento de todos os impostos exigíveis sobre importações do exterior" (C).
+> **O erro clássico:** cobrar IPI na internação do produto industrializado na ZFM, ou achar que a internação é proibida.
+
+### ZFM: exportação, saída temporária, remessas postais e entreposto internacional (RA, arts. 515, 517 a 523; DL 288, art. 39)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Exportação:** a exportação da ZFM para o exterior, <mark>qualquer que seja a origem</mark> da mercadoria, é **isenta do IE** (art. 515; DL 288, art. 5º). ⚠️ Fora da ZFM a regra é **alíquota zero** do IE; na ZFM é **isenção** (p. 6, 11). Na Reforma, a exportação é imune a IBS e CBS, com manutenção dos créditos (p. 6).
+- **Saída temporária:** a mercadoria (inclusive veículo) que entrou com benefício pode sair temporariamente para outro ponto do território com <mark>suspensão</mark> dos tributos da internação, nos termos e prazos da RFB (art. 517). Funciona como uma "exportação temporária" interna (p. 9). Segundo o PDF, documentada pela **Declaração de Saída Temporária (DST)**, que vale também para as ALC e a Amazônia Ocidental (ESAF 2003, p. 17-18).
+- **Contrabando:** a saída de mercadoria da ZFM <mark>sem autorização legal</mark> das autoridades competentes é **contrabando** (DL 288, art. 39), punido com **perdimento** (p. 9, 19).
+- **Remessas postais:** malas e remessas postais internacionais e as nacionais destinadas a outros pontos do território ficam sob controle aduaneiro na ZFM; as com indício de irregularidade na internação são **retidas** (arts. 518 e 519).
+- **Entreposto internacional da ZFM** (arts. 520 a 523; não tratado no PDF): armazenagem com **suspensão** de tributos de mercadoria estrangeira para venda por atacado ou comercialização na ZFM, na Amazônia Ocidental e nas ALC; de insumos para a indústria da ZFM; de mercadoria nacional para a ZFM, a Amazônia Ocidental, as ALC ou o exterior; e de produtos da ZFM para os mercados interno ou externo. Admite só mercadoria **sem cobertura cambial** (salvo a que pode entrar pelo DL 288 e a destinada à exportação); <mark style="background:rgba(255,0,0,0.25)">vedados fumo e derivados</mark> e importação proibida. Prazo de <mark>até 1 ano, prorrogável até 5 no total</mark>; aplica-se no que couber o entreposto aduaneiro.
+
+> [!quote]- Texto literal: RA, arts. 515, 517, 520 e 521; DL 288/1967, art. 39 (Planalto)
+> Art. 515. A exportação de mercadorias da Zona Franca de Manaus para o exterior, qualquer que seja sua origem, está isenta do imposto de exportação (Decreto-Lei nº 288, de 1967, art. 5º).
+>
+> Art. 517. Poderá ser autorizada a saída temporária de mercadoria, inclusive de veículo, ingressados na Zona Franca de Manaus com os benefícios fiscais previstos na legislação específica, para outros pontos do território aduaneiro, com suspensão do pagamento dos tributos incidentes na internação, observados os termos, prazos e condições estabelecidos em ato normativo da Secretaria da Receita Federal do Brasil.
+>
+> (...)
+>
+> Art. 520. O regime de entreposto internacional da Zona Franca de Manaus é o que permite a armazenagem, com suspensão do pagamento de tributos, de (Decreto-Lei nº 37, de 1966, art. 93, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 3º):
+>
+> I - mercadorias estrangeiras importadas e destinadas:
+>
+> a) a venda por atacado, para a Zona Franca de Manaus e para outras regiões do território nacional;
+>
+> b) a comercialização na Zona Franca de Manaus, na Amazônia Ocidental ou nas áreas de livre comércio;
+>
+> II - matérias-primas, produtos intermediários, materiais secundários e de embalagem, partes e peças e demais insumos, importados e destinados à industrialização de produtos na Zona Franca de Manaus;
+>
+> III - mercadorias nacionais destinadas à Zona Franca de Manaus, à Amazônia Ocidental, às áreas de livre comércio ou ao mercado externo; e
+>
+> IV - mercadorias produzidas na Zona Franca de Manaus e destinadas aos mercados interno ou externo.
+>
+> § 1º Serão admitidas no regime somente mercadorias importadas sem cobertura cambial, excetuadas as que possam ingressar na Zona Franca de Manaus no regime estabelecido no Decreto-Lei nº 288, de 1967, bem como aquelas destinadas a exportação.
+>
+> § 2º É vedada a admissão, no regime, das mercadorias de importação proibida e de fumo e seus derivados.
+>
+> Art. 521. As mercadorias poderão permanecer no regime pelo prazo de até um ano, prorrogável por período não superior, no total, a cinco anos, contados da data do desembaraço aduaneiro de admissão.
+>
+> (...)
+>
+> Art 39. Será considerado contrabando a saída de mercadorias da Zona Franca sem a autorização legal expedida pelas autoridades competentes.
+
+> [!info]- Ponte
+> - [[#Imposto de Exportação (RA, arts. 212 a 217)]]: a alíquota zero do IE fora da ZFM.
+> - [[#Entreposto aduaneiro na importação (RA, arts. 404 a 409)]]: o regime geral que se aplica no que couber.
+
+### Amazônia Ocidental (RA, art. 516)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Área:** Estados do <mark>Amazonas, Acre, Rondônia e Roraima</mark> (art. 516, § 1º). O DL 356/1968 estendeu a ela parte dos benefícios do DL 288 (p. 33).
+- **Pauta** (art. 516, fixada pelos Ministros da Fazenda e do MDIC), só para produtos **estrangeiros**: (I) **motores marítimos** de centro e de popa e utensílios de pesca, salvo explosivos; (II) máquinas, implementos e insumos da **agricultura e pecuária**; (III) máquinas para **construção rodoviária**; (IV) máquinas, motores e acessórios para **instalação industrial**; (V) **materiais de construção**; (VI) **produtos alimentares**; (VII) **medicamentos**.
+- **O que o benefício é:** segundo o PDF, lendo o art. 516 junto com o DL 356/1968, <mark>não é isenção na entrada</mark> da Amazônia Ocidental: é a **saída sem pagamento** dos tributos, da ZFM ou de uma ALC para a Amazônia Ocidental, dos produtos da pauta (p. 33-34; RA, arts. 509, parágrafo único, III, e 528, parágrafo único, II).
+- **Despacho:** pode ser feito em **Manaus, Porto Velho, Boa Vista e Rio Branco** ou em outro local que a RFB autorizar (§ 2º).
+- **AFRMM:** é isenta a carga destinada a consumo ou industrialização na Amazônia Ocidental, **salvo** armas, munições, fumo, bebidas alcoólicas, perfumes, veículos de carga, automóveis de passageiros e granéis líquidos (ver [[#AFRMM: não incidência, isenções e suspensão (Lei 10.893/2004, arts. 4º, 14 a 16 e 52-B; RA, art. 309)]]).
+
+> [!quote]- Texto literal: RA, art. 516 (Planalto)
+> Art. 516. Os benefícios fiscais concedidos pelo Decreto-Lei nº 288, de 1967, estendem-se às áreas pioneiras, zonas de fronteira e outras localidades da Amazônia Ocidental, quanto aos seguintes produtos de origem estrangeira, segundo pauta fixada pelos Ministros de Estado da Fazenda e do Desenvolvimento, Indústria e Comércio Exterior (Decreto-Lei nº 356, de 15 de agosto de 1968, arts. 1o e 2º, este com a redação dada pelo Decreto-Lei nº 1.435, de 1975, art. 3º):
+>
+> I - motores marítimos de centro e de popa, seus acessórios e pertences, bem como outros utensílios empregados na atividade pesqueira, exceto explosivos e produtos utilizados em sua fabricação;
+>
+> II - máquinas, implementos e insumos utilizados na agricultura, na pecuária e nas atividades afins;
+>
+> III - máquinas para construção rodoviária;
+>
+> IV - máquinas, motores e acessórios para instalação industrial;
+>
+> V - materiais de construção;
+>
+> VI - produtos alimentares; e
+>
+> VII - medicamentos.
+>
+> § 1º A Amazônia Ocidental é constituída pelos Estados do Amazonas, do Acre, de Rondônia e de Roraima (Decreto-Lei nº 291, de 28 de fevereiro de 1967, art. 1º, § 4º).
+>
+> § 2º O despacho de importação dos bens relacionados no caput poderá ser processado nas unidades aduaneiras de Manaus (AM), Porto Velho (RO), Boa Vista (RR) e Rio Branco (AC), ou em outros locais autorizados em ato normativo da Secretaria da Receita Federal do Brasil.
+
+> [!tip]- Lupa: Amazônia Ocidental não é "ZFM ampliada"
+> **A ideia em uma frase:** a Amazônia Ocidental só recebe sem pagar o que está na **pauta** e vem da ZFM ou de uma ALC.
+> **Passo a passo:** (1) qual Estado? Só AM, AC, RO e RR (Pará e Amapá ficam fora). (2) O produto está na pauta dos 7 grupos? (3) Sai da ZFM ou de uma ALC? → sem pagamento. Fora disso, internação comum.
+> **Na prova:** item inédito do PDF (p. 34): produtos **alimentares** importados pela ZFM e destinados à Amazônia Ocidental podem sair sem pagar os impostos da importação (**certo**, art. 516, VI, e art. 509, III). No **Analista 2023**, a alternativa que estendia os benefícios ao Pará e ao Amapá estava errada (p. 13).
+> **O erro clássico:** incluir o **Pará** ou o **Amapá** na Amazônia Ocidental, ou tratar o art. 516 como isenção ampla na entrada.
+
+### Áreas de Livre Comércio (RA, arts. 524 a 533)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito:** áreas de livre comércio de importação e de exportação, sob **regime fiscal especial**, para <mark>desenvolver áreas fronteiriças específicas da Região Norte</mark> e incrementar as **relações bilaterais com os países vizinhos**, segundo a política de **integração latino-americana** (art. 524) (p. 26).
+- **Onde ficam** (parágrafo único): **Tabatinga** (AM), **Guajará-Mirim** (RO), **Boa Vista e Bonfim** (RR), **Macapá e Santana** (AP), **Brasiléia** (com extensão para Epitaciolândia) e **Cruzeiro do Sul** (AC). O PDF inclui também **Pacaraima** (RR) (p. 26-27). Administração da <mark>Suframa</mark> (art. 530); controle aduaneiro e fiscalização da **RFB** (art. 531).
+- **Entrada:** de produto estrangeiro, com <mark>suspensão</mark> de II e IPI, **convertida em isenção** conforme a destinação (art. 525): consumo e venda internos; beneficiamento de pescado, minérios e matérias-primas agrícolas ou florestais; pecuária, piscicultura, agropecuária e agricultura (cada uma com suas áreas); turismo e serviços; estocagem para o mercado externo; estocagem para outros pontos do País (**só Tabatinga**); construção e reparo naval (**Guajará-Mirim e Tabatinga**); industrialização (**Tabatinga, Brasiléia e Cruzeiro do Sul**); bagagem acompanhada (p. 27). ⚠️ Na **ZFM** a entrada já é **isenta**; nas **ALC** é **suspensa** (p. 29).
+- **Excluídos** (art. 526): armas e munições, perfumes, fumo e derivados, bebidas alcoólicas, automóveis de passageiros e, em **Tabatinga e Guajará-Mirim**, bens finais de **informática**.
+- **Mercadoria nacional:** a venda para as ALC <mark style="background:rgba(255,0,0,0.25)">em regra não equivale a exportação</mark>; a exceção é a venda para empresas de **Boa Vista e Bonfim** (art. 527; o PDF inclui Pacaraima) (p. 27, 31).
+- **Internação:** a mercadoria estrangeira que sai para outro ponto do território recebe o **tratamento fiscal e administrativo da importação** (art. 528), salvo quando vai para a **ZFM**, para a **Amazônia Ocidental** (na pauta do art. 516) ou para **outra ALC**. Saída temporária como na ZFM (art. 529). Aplica-se às ALC, no que couber, a legislação da ZFM (art. 533).
+
+> [!quote]- Texto literal: RA, arts. 524 a 528 e 530 (Planalto)
+> Art. 524. Constituem áreas de livre comércio de importação e de exportação as que, sob regime fiscal especial, são estabelecidas com a finalidade de promover o desenvolvimento de áreas fronteiriças específicas da Região Norte do País e de incrementar as relações bilaterais com os países vizinhos, segundo a política de integração latino-americana (Lei nº 7.965, de 22 de dezembro de 1989, art. 1º; Lei nº 8.210, de 19 de julho de 1991, art. 1º; Lei nº 8.256, de 25 de novembro de 1991, art. 1º, com a redação dada pela Lei nº 11.732, de 2008, art. 5º; Lei nº 8.387, de 1991, art. 11, caput; e Lei nº 8.857, de 8 de março de 1994, art. 1º).
+>
+> Parágrafo único. As áreas de livre comércio são configuradas por limites que envolvem, inclusive, os perímetros urbanos dos municípios de Tabatinga (AM), Guajará-Mirim (RO), Boa Vista e Bonfim (RR), Macapá e Santana (AP) e Brasiléia, com extensão para o município de Epitaciolândia, e Cruzeiro do Sul (AC) (Lei nº 7.965, de 1989, art. 2º, caput; Lei nº 8.210, de 1991, art. 2º, caput; Lei nº 8.256, de 1991, art. 2º, caput e parágrafo único, com a redação dada pela Lei nº 11.732, de 2008, art. 5º; Lei nº 8.387, de 1991, art. 11, § 1º; e Lei nº 8.857, de 1994, art. 2º, caput).
+>
+> Art. 525. A entrada de produtos estrangeiros nas áreas de livre comércio será feita com suspensão do pagamento dos impostos de importação e sobre produtos industrializados, que será convertida em isenção quando os produtos forem destinados a (Lei nº 7.965, de 1989, art. 3º, caput; Lei nº 8.210, de 1991, art. 4º, caput; Lei nº 8.256, de 1991, art. 4º, caput, com a redação dada pela Lei nº 11.732, de 2008, art. 5º; Lei nº 8.387, de 1991, art. 11, § 2º; e Lei nº 8.857, de 1994, art. 4º, caput):
+>
+> I - consumo e venda internos;
+>
+> II - beneficiamento, em seu território, de pescado, recursos minerais e matérias-primas de origem agrícola ou florestal;
+>
+> III - beneficiamento de pecuária, restrito às áreas de Boa Vista, Bonfim, Macapá, Santana, Brasiléia e Cruzeiro do Sul;
+>
+> IV - piscicultura;
+>
+> V - agropecuária, salvo em relação à área de Guajará-Mirim;
+>
+> VI - agricultura, restrito à área de Guajará-Mirim;
+>
+> VII - instalação e operação de atividades de turismo e serviços de qualquer natureza;
+>
+> VIII - estocagem para comercialização no mercado externo;
+>
+> IX - estocagem para comercialização ou emprego em outros pontos do País, restrito à área de Tabatinga;
+>
+> X - atividades de construção e reparos navais, restritas às áreas de Guajará-Mirim e Tabatinga;
+>
+> XI - industrialização de produtos em seus territórios, restritas às áreas de Tabatinga, Brasiléia e Cruzeiro do Sul; e
+>
+> XII - internação como bagagem acompanhada, observado o mesmo tratamento previsto na legislação aplicável à Zona Franca de Manaus.
+>
+> Art. 526. Excetuam-se do regime previsto neste Capítulo:
+>
+> I - as armas e munições, perfumes, fumo e seus derivados, bebidas alcoólicas e automóveis de passageiros (Lei nº 7.965, de 1989, art. 3º, § 1º; Lei nº 8.210, de 1991, art. 4º, § 2º; Lei nº 8.256, de 1991, art. 4º, § 2º; Lei nº 8.387, de 1991, art. 11, § 2º; e Lei nº 8.857, de 1994, art. 4º, § 2º); e
+>
+> II - os bens finais de informática, para as áreas de Tabatinga e Guajará-Mirim (Lei nº 7.965, de 1989, art. 3º, § 1º, e Lei nº 8.210, de 1991, art. 4º, § 2º).
+>
+> Art. 527. A venda de mercadorias nacionais ou nacionalizadas, efetuada por empresas estabelecidas fora das áreas de livre comércio de Boa Vista e de Bonfim para empresas ali sediadas, será, para os efeitos fiscais, equiparada a uma exportação (Lei nº 11.732, de 2008, art. 7º).
+>
+> Art. 528. As mercadorias estrangeiras importadas para as áreas de livre comércio, quando destas saírem para outros pontos do território aduaneiro, ficam sujeitas ao tratamento fiscal e administrativo dado às importações do exterior (Lei nº 7.965, de 1989, art. 8º; Lei nº 8.210, de 1991, art. 5º; Lei nº 8.256, de 1991, art. 6º, com a redação dada pela Lei nº 11.732, de 2008, art. 5º; Lei nº 8.387, de 1991, art. 11, § 2º; e Lei nº 8.857, de 1994, art. 6º).
+>
+> Parágrafo único. Excetuam-se do disposto no caput, relativamente ao pagamento dos impostos, as mercadorias transferidas para:
+>
+> I - a Zona Franca de Manaus;
+>
+> II - a Amazônia Ocidental, observada a pauta de que trata o art. 516; e
+>
+> III - outras áreas de livre comércio.
+>
+> (...)
+>
+> Art. 530. As áreas de livre comércio serão administradas pela Superintendência da Zona Franca de Manaus.
+
+> [!tip]- Lupa: ALC aduaneira × área de livre comércio da integração (Q43)
+> **A ideia em uma frase:** o mesmo nome tem dois sentidos. Na **Legislação Aduaneira**, ALC é um **município de fronteira do Norte** com regime fiscal especial; no **Comércio Internacional**, é a **etapa de integração** em que os países-membros eliminam as barreiras ao comércio de bens entre si.
+> **Passo a passo:** (1) o enunciado fala em Tabatinga, Suframa ou suspensão de II e IPI? → ALC aduaneira (RA, art. 524). (2) Fala em países-membros, tarifa externa comum, mercado comum? → integração econômica.
+> **Na prova:** a **Q43** do AFRFB 2023 (FGV, Comércio Internacional) pediu a etapa definida pela eliminação dos obstáculos à circulação de bens entre os membros: **área de livre comércio** (B). Na **CESPE/MDIC 2008** (p. 31-32), o item que tratava a ALC aduaneira como espaço transfronteiriço de integração econômica entre países estava **errado**.
+> **O erro clássico:** dar à ALC a isenção direta da ZFM (é **suspensão** que vira isenção) ou equiparar a exportação a venda para qualquer ALC (só Boa Vista e Bonfim).
+
+> [!info]- Ponte
+> - [[P2 - Comércio Internacional#Integração comercial: zona de preferência, área de livre comércio, união aduaneira]]: a ALC como etapa de integração (Q43).
+
+### ZPE: conceito, criação, CZPE e funcionamento (Lei 11.508/2007, arts. 1º a 5º, 8º, 9º e 12)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Finalidade:** criadas nas <mark>regiões menos desenvolvidas</mark>, para desenvolver a **cultura exportadora**, fortalecer o balanço de pagamentos, promover a difusão tecnológica, reduzir os desequilíbrios regionais e promover o desenvolvimento econômico e social (art. 1º) (p. 19).
+- **Natureza:** <mark>áreas de livre comércio com o exterior</mark> para empresas que **produzem bens para o exterior**, prestam **serviços vinculados à industrialização** das mercadorias exportadas ou prestam serviços **exclusivamente para o exterior**; são <mark>zonas primárias</mark> para efeito de controle aduaneiro (art. 1º, parágrafo único) (p. 19).
+- **Criação:** por **decreto**, que delimita a área (pode ser **descontínua**, até **30 km** das áreas segregadas), por proposta de **Estados, Municípios ou ente privado** (art. 2º e § 6º). A **administradora** é pessoa jurídica de direito privado (art. 2º-A). O ato de criação é **cassado** se as obras não começarem em **24 meses** ou não terminarem em **12 meses** da data prevista (art. 2º, § 4º-A).
+- **CZPE** (art. 3º): analisa as propostas de criação, **aprova os projetos** das empresas, traça a política das ZPE e decide prorrogações. Segundo o PDF, é presidido pelo Ministro do Desenvolvimento, Indústria, Comércio e Serviços (p. 20).
+- **Funcionamento:** depende do <mark>prévio alfandegamento</mark> do conjunto das **áreas segregadas** de movimentação, armazenagem e despacho, e não da ZPE inteira (art. 4º) (p. 20, 26).
+- **Vedações:** a <mark style="background:rgba(255,0,0,0.25)">simples transferência de planta industrial já instalada no País</mark> (art. 5º); produzir, importar ou exportar **armas ou explosivos** (salvo com autorização do Exército) e **material radioativo** (salvo com autorização da CNEN).
+- **Prazo do regime:** **20 anos**, que o CZPE pode prorrogar por períodos de **até 20** (art. 8º). Filial fora da ZPE só administrativa ou de apoio (art. 9º).
+- **Tratamento administrativo:** importações e exportações <mark>dispensadas de licença</mark> de órgãos federais, **salvo** os controles **sanitários, de segurança nacional e ambientais** (art. 12). A dispensa não vale na exportação para países com convênio de pagamento, com cota ou sujeita a IE (§ 1º). Bens importados no regime ficam sem exame de similaridade e sem obrigação de navio de bandeira brasileira (§ 3º).
+- **Projeto:** segundo o PDF, pode ser apresentado antes de constituir a empresa, que terá **90 dias** para se constituir e mais **30 dias** para pedir a instalação (p. 22-23).
+
+> [!quote]- Texto literal: Lei 11.508/2007, arts. 1º, 2º (caput e § 6º), 4º, 5º, 8º e 12 (Planalto)
+> Art. 1º Fica o Poder Executivo autorizado a criar, nas regiões menos desenvolvidas, Zonas de Processamento de Exportação (ZPE), sujeitas ao regime jurídico instituído por esta Lei, com a finalidade de desenvolver a cultura exportadora, de fortalecer o balanço de pagamentos e de promover a difusão tecnológica, a redução de desequilíbrios regionais e o desenvolvimento econômico e social do País. (Redação dada pela Lei nº 14.184, de 2021)
+>
+> Parágrafo único. As ZPE caracterizam-se como áreas de livre comércio com o exterior, destinadas à instalação de empresas direcionadas para a produção de bens a serem comercializados no exterior, a prestação de serviços vinculados à industrialização das mercadorias a serem exportadas ou a prestação de serviços a serem comercializados ou destinados exclusivamente para o exterior, consideradas zonas primárias para efeito de controle aduaneiro. (Redação dada pela Lei nº 14.184, de 2021)
+>
+> Art. 2º A criação de ZPE far-se-á por decreto, que delimitará sua área, a qual poderá ser descontínua observado o disposto no § 6º deste artigo, à vista de proposta dos Estados ou dos Municípios, em conjunto ou isoladamente, ou de ente privado. (Redação dada pela Lei nº 14.184, de 2021)
+>
+> (...)
+>
+> § 6º A necessidade de área descontínua para instalação de ZPE deve ser devidamente justificada no projeto apresentado na forma do § 5º deste artigo e limitada à distância de 30 km (trinta quilômetros) do conjunto das áreas segregadas destinadas à movimentação, à armazenagem e à submissão a despacho aduaneiro de mercadorias procedentes do exterior ou a ele destinadas. (Incluído pela Lei nº 14.184, de 2021)
+>
+> (...)
+>
+> Art. 4º O início do funcionamento de ZPE dependerá do prévio alfandegamento do conjunto das áreas segregadas na ZPE e destinadas à movimentação, à armazenagem e à submissão a despacho aduaneiro de mercadorias procedentes do exterior ou a ele destinadas. (Redação dada pela Lei nº 14.184, de 2021)
+>
+> (...)
+>
+> Art. 5o É vedada a instalação em ZPE de empresas cujos projetos evidenciem a simples transferência de plantas industriais já instaladas no País.
+>
+> Parágrafo único. Não serão autorizadas, em ZPE, a produção, a importação ou exportação de:
+>
+> I - armas ou explosivos de qualquer natureza, salvo com prévia autorização do Comando do Exército;
+>
+> II - material radioativo, salvo com prévia autorização da Comissão Nacional de Energia Nuclear - CNEN; e
+>
+> III - outros indicados em regulamento, produzindo efeitos a partir da data de sua publicação. (Redação dada pela Lei nº 14.184, de 2021)
+>
+> Art. 8º O ato que autorizar a instalação de empresa em ZPE relacionará os produtos a serem fabricados, com a sua classificação na Nomenclatura Comum do Mercosul (NCM), e os serviços vinculados à industrialização a serem prestados, com a sua classificação na Nomenclatura Brasileira de Serviços, Intangíveis e outras Operações que Produzam Variações no Patrimônio (NBS), e assegurará o tratamento instituído por esta Lei pelo prazo de 20 (vinte) anos. (Redação dada pela Lei nº 14.184, de 2021)
+>
+> § 1º A empresa poderá solicitar alteração dos produtos a serem fabricados e dos serviços a serem prestados, na forma estabelecida pelo Poder Executivo. (Redação dada pela Lei nº 14.184, de 2021)
+>
+> § 2º O CZPE poderá prorrogar o prazo de que trata o caput deste artigo por períodos adicionais de até 20 (vinte) anos. (Redação dada pela Lei nº 14.184, de 2021)
+>
+> § 3º Esgotado o prazo para a utilização do regime, a empresa poderá optar por permanecer dentro da área da ZPE mesmo se não for mais beneficiária do regime jurídico de que trata esta Lei. (Redação dada pela Lei nº 14.184, de 2021)
+>
+> Art. 12. As importações e as exportações de empresa autorizada a operar em ZPE ficam dispensadas de licença ou de autorização de órgãos federais, com exceção dos controles de ordem sanitária, de interesse da segurança nacional e de proteção do meio ambiente. (Redação dada pela Lei nº 14.184, de 2021)
+>
+> § 1º A dispensa de licenças ou de autorizações a que se refere o caput deste artigo não se aplicará à exportação de produtos: (Redação dada pela Lei nº 14.184, de 2021)
+>
+> I - destinados a países com os quais o Brasil mantenha convênios de pagamento, as quais se submeterão às disposições e controles estabelecidos na forma da legislação em vigor;
+>
+> II - sujeitos a regime de cotas aplicáveis às exportações do País, vigentes na data de aprovação do projeto, ou que venha a ser instituído posteriormente; e
+>
+> III - sujeitos ao Imposto de Exportação.
+
+> [!tip]- Lupa: a ZPE depois da Lei 14.184/2021
+> **A ideia em uma frase:** a ZPE ficou mais aberta: pode vender no mercado interno, aceitar prestadora de serviços e ser proposta por ente privado, e acabou o compromisso de exportar 80%.
+> **Passo a passo:** (1) quem propõe? Estado, Município ou **ente privado**. (2) Quem aprova o projeto? **CZPE**. (3) Quem cria? **Decreto**. (4) Quando funciona? Depois do alfandegamento das **áreas segregadas**. (5) Por quanto tempo? 20 anos + prorrogações de até 20.
+> **Na prova:** item do PDF (p. 26) copia o art. 4º: o funcionamento depende do prévio alfandegamento do conjunto das áreas segregadas (**certo**). Na ESAF 1996 (p. 25), ZPE = "regime de livre comércio com o exterior destinado à instalação de empresas industriais voltadas para a exportação" (E).
+> **O erro clássico:** cobrar o **compromisso de 80%** de receita de exportação (art. 536 do RA, **desatualizado**), exigir o alfandegamento de toda a ZPE ou admitir a mudança de uma fábrica já instalada no País.
+
+### ZPE: suspensões, venda no mercado interno e perdimento (Lei 11.508/2007, arts. 6º-A a 6º-F, 18-B e 23)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Bens de capital** (art. 6º-A): importação ou compra interna de máquinas, aparelhos, instrumentos e equipamentos, **novos ou usados** (usados só como **conjunto industrial** que integralize o capital), para o **ativo imobilizado**, com **suspensão** de <mark>II, IPI, PIS/COFINS (internos e importação) e AFRMM</mark>. A suspensão vira <mark>alíquota zero em 2 anos</mark> (IPI, PIS e COFINS) e <mark>isenção em 5 anos</mark> (**II e AFRMM**), contados do fato gerador (§ 7º). Usar em desacordo ou revender antes disso = recolher com juros e multa de mora desde o fato gerador (§ 4º) (p. 21).
+- **Insumos** (art. 6º-B): matérias-primas, produtos intermediários e embalagens com a mesma suspensão, a serem usados **integralmente** no produto exportado. Com a **exportação do produto final**, viram alíquota zero (IPI, PIS, COFINS) ou isenção (II, AFRMM) (§ 2º). Os que sobrarem podem ser exportados, mantidos em depósito, destruídos, entregues à Fazenda ou ir ao mercado interno **com autorização do CZPE** e pagamento (§ 3º).
+- **Venda no mercado interno** (art. 6º-C): <mark>permitida</mark>, pagando os tributos suspensos dos insumos empregados (como contribuinte na importação, como responsável na compra interna), com juros e multa de mora, **mais** os tributos normais da venda (p. 21-22, 23-24). O CZPE pode propor **vedar ou limitar** essa venda se houver impacto negativo em empresas de fora (art. 3º, § 4º).
+- **Serviços:** alíquota zero de PIS e COFINS na contratação de serviços (art. 6º-D). A exportação pode passar por **comercial exportadora** (art. 6º-E). As compras entre empresas de ZPE têm o mesmo tratamento (art. 6º-F).
+- **Outros benefícios** (art. 18-B): <mark>regimes aduaneiros suspensivos</mark> (p. ex., entreposto), incentivos da Sudam, Sudene e Sudeco, Lei de Informática e Lei do Bem (p. 22, 24). Fora isso, nenhum incentivo não previsto na lei (art. 17).
+- **Perdimento** (art. 23): é **dano ao erário** introduzir no **mercado interno** mercadoria de ZPE fora dos casos autorizados, ou introduzir na **ZPE** mercadoria estrangeira não permitida (p. 23).
+- ⚠️ **RA desatualizado:** o art. 536 do RA (compromisso de **80%** da receita bruta vinda de exportação) reproduz o caput do art. 18 da Lei 11.508, **revogado** pela Lei 14.184/2021 (p. 22). Na Reforma, os arts. 99 a 104 da LC 214 trazem suspensão de IBS e CBS na ZPE (lote B).
+
+> [!quote]- Texto literal: Lei 11.508/2007, arts. 6º-A a 6º-C, 18-B e 23 (Planalto)
+> Art. 6º-A As importações ou as aquisições no mercado interno de máquinas, de aparelhos, de instrumentos e de equipamentos por empresa autorizada a operar em ZPE terão suspensão da exigência dos seguintes impostos e contribuições: (Redação dada pela Lei nº 14.184, de 2021)
+>
+> I - Imposto de Importação; (Incluído pela Lei nº 11.732, de 2008)
+>
+> II - Imposto sobre Produtos Industrializados - IPI; (Incluído pela Lei nº 11.732, de 2008)
+>
+> III - Contribuição para o Financiamento da Seguridade Social - Cofins; (Incluído pela Lei nº 11.732, de 2008)
+>
+> IV - Contribuição Social para o Financiamento da Seguridade Social devida pelo Importador de Bens Estrangeiros ou Serviços do Exterior - Cofins-Importação; (Incluído pela Lei nº 11.732, de 2008)
+>
+> V - Contribuição para os Programas de Integração Social e de Formação do Patrimônio do Servidor Público - Contribuição para o PIS/Pasep; (Redação dada pela Lei nº 14.184, de 2021)
+>
+> VI - Contribuição para os Programas de Integração Social e de Formação do Patrimônio do Servidor Público incidente na Importação de Produtos Estrangeiros ou Serviços - Contribuição para o PIS/Pasep-Importação; e (Redação dada pela Lei nº 14.184, de 2021)
+>
+> VII - Adicional de Frete para Renovação da Marinha Mercante - AFRMM. (Incluído pela Lei nº 11.732, de 2008)
+>
+> § 2º A suspensão de que trata o caput deste artigo aplica-se apenas às máquinas, aos aparelhos, aos instrumentos e aos equipamentos, novos ou usados, necessários às atividades da empresa, para incorporação ao ativo imobilizado da empresa autorizada a operar em ZPE. (Redação dada pela Lei nº 14.184, de 2021)
+>
+> § 3º Na hipótese de importação de bens usados, a suspensão de que trata o caput deste artigo será aplicada quando se tratar de conjunto industrial e que seja elemento constitutivo da integralização do capital social da empresa. (Incluído pela Lei nº 11.732, de 2008)
+>
+> § 4º A pessoa jurídica que utilizar as máquinas, os aparelhos, os instrumentos e os equipamentos em desacordo com os §§ 2º e 3º deste artigo ou revendê-los antes da conversão em alíquota 0 (zero) ou em isenção, na forma do § 7º deste artigo, fica obrigada a recolher os impostos e as contribuições com a exigibilidade suspensa acrescidos de juros e multa de mora, na forma da lei, contados a partir da data da ocorrência dos fatos geradores dos tributos suspensos, na condição de: (Redação dada pela Lei nº 14.184, de 2021)
+>
+> I - contribuinte, nas operações de importação, em relação à Contribuição para o PIS/Pasep-Importação, à Cofins-Importação, ao IPI e ao Imposto de Importação; (Incluído pela Lei nº 14.184, de 2021)
+>
+> II - responsável, nas aquisições no mercado interno, em relação à Contribuição para o PIS/Pasep, à Cofins e ao IPI. (Incluído pela Lei nº 14.184, de 2021)
+>
+> § 7º Se não ocorrer as hipóteses previstas no § 4º deste artigo, a suspensão de que trata este artigo converter-se-á em: (Redação dada pela Lei nº 14.184, de 2021)
+>
+> I - alíquota 0% (zero por cento), decorrido o prazo de 2 (dois) anos, contado da data de ocorrência do fato gerador, na hipótese da Contribuição para o PIS/Pasep, da Cofins, da Contribuição para o PIS/Pasep-Importação, da Cofins-Importação, do IPI; e (Incluído pela Lei nº 14.184, de 2021)
+>
+> II - isenção, decorrido o prazo de 5 (cinco) anos, contado da data de ocorrência do fato gerador, na hipótese do Imposto de Importação e do AFRMM. (Incluído pela Lei nº 14.184, de 2021)
+>
+> § 9º Se não for efetuado o recolhimento dos impostos e das contribuições na forma do § 4º deste artigo, caberá lançamento de ofício, com aplicação de juros e da multa a contar do fato gerador, nos termos do art. 44 da Lei nº 9.430, de 27 de dezembro de 1996. (Redação dada pela Lei nº 14.184, de 2021)
+>
+> Art. 6º-B As matérias-primas, os produtos intermediários e os materiais de embalagem serão importados ou adquiridos no mercado interno por empresa autorizada a operar em ZPE, com a suspensão da exigência dos seguintes impostos e contribuições: (Incluído pela Lei nº 14.184, de 2021)
+>
+> I - Imposto de Importação; (Incluído pela Lei nº 14.184, de 2021)
+>
+> II - IPI; (Incluído pela Lei nº 14.184, de 2021)
+>
+> III - Cofins; (Incluído pela Lei nº 14.184, de 2021)
+>
+> IV - Cofins-Importação; (Incluído pela Lei nº 14.184, de 2021)
+>
+> V - Contribuição para o PIS/Pasep; (Incluído pela Lei nº 14.184, de 2021)
+>
+> VI - Contribuição para o PIS/Pasep-Importação; e (Incluído pela Lei nº 14.184, de 2021)
+>
+> VII - AFRMM. (Incluído pela Lei nº 14.184, de 2021)
+>
+> § 1º As matérias-primas, os produtos intermediários e os materiais de embalagem de que trata o caput deste artigo deverão ser utilizados integralmente no processo produtivo do produto final a ser exportado, sem prejuízo do disposto no art. 6º-C desta Lei. (Incluído pela Lei nº 14.184, de 2021)
+>
+> § 2º Com a exportação do produto final, a suspensão de que trata o caput deste artigo converter-se-á em: (Incluído pela Lei nº 14.184, de 2021)
+>
+> I - alíquota 0% (zero por cento), na hipótese da Contribuição para o PIS/Pasep, da Cofins, da Contribuição para o PIS/Pasep-Importação, da Cofins-Importação e do IPI; e (Incluído pela Lei nº 14.184, de 2021)
+>
+> II - isenção, na hipótese do Imposto de Importação e do AFRMM. (Incluído pela Lei nº 14.184, de 2021)
+>
+> § 3º As matérias-primas, os produtos intermediários e os materiais de embalagem que, no todo ou em parte, deixarem de ser empregados no processo produtivo de bens ficam sujeitos aos seguintes procedimentos: (Incluído pela Lei nº 14.184, de 2021)
+>
+> I - exportação ou reexportação; (Incluído pela Lei nº 14.184, de 2021)
+>
+> II - manutenção em depósito; (Incluído pela Lei nº 14.184, de 2021)
+>
+> III - destruição, sob controle aduaneiro, a expensas do interessado; (Incluído pela Lei nº 14.184, de 2021)
+>
+> IV - destinação para o mercado interno, com o pagamento dos tributos suspensos e dos acréscimos legais devidos, contados desde a data da ocorrência do fato gerador, na forma do art. 6º-C desta Lei, desde que previamente autorizado pelo CZPE; ou (Incluído pela Lei nº 14.184, de 2021)
+>
+> V - entrega à Fazenda Nacional, livres de quaisquer despesas e ônus, desde que a autoridade aduaneira concorde em recebê-los. (Incluído pela Lei nº 14.184, de 2021)
+>
+> Art. 6º-C Os produtos industrializados por empresa beneficiária do regime jurídico instituído por esta Lei poderão ser vendidos para o mercado interno, desde que a pessoa jurídica efetue o pagamento: (Incluído pela Lei nº 14.184, de 2021)
+>
+> I - na condição de contribuinte dos impostos e das contribuições suspensos de que tratam os incisos I, II, IV, VI e VII do caput do art. 6º-B desta Lei, relativos às matérias-primas, aos produtos intermediários e aos materiais de embalagem de procedência estrangeira neles empregados, com acréscimo de juros e multa de mora, na forma da lei, contados a partir da data da ocorrência dos fatos geradores dos tributos suspensos; (Incluído pela Lei nº 14.184, de 2021)
+>
+> II - na condição de responsável dos impostos e das contribuições suspensos de que tratam os incisos II, III, V e VII do caput do art. 6º-B desta Lei, relativos às matérias-primas, aos produtos intermediários e aos materiais de embalagem adquiridos no mercado interno e neles empregados, com acréscimo de juros e multa de mora, na forma da lei, contados a partir da data da ocorrência dos fatos geradores dos tributos suspensos; e (Incluído pela Lei nº 14.184, de 2021)
+>
+> III - de todos os impostos e contribuições normalmente incidentes na operação de venda. (Incluído pela Lei nº 14.184, de 2021)
+>
+> § 1º Na hipótese de não ser efetuado o recolhimento dos impostos e das contribuições na forma dos incisos I, II e III do caput deste artigo, caberá lançamento de ofício, com aplicação de juros e da multa de que trata o art. 44 da Lei nº 9.430, de 27 de dezembro de 1996. (Incluído pela Lei nº 14.184, de 2021)
+>
+> § 2º O beneficiário do regime poderá optar pelo pagamento dos tributos incidentes nas operações de importação ou de aquisição no mercado interno de matérias-primas, de produtos intermediários e de materiais de embalagem, o que não implicará renúncia ao regime. (Incluído pela Lei nº 14.184, de 2021)
+>
+> (...)
+>
+> Art. 18-B. Será permitida, sob as condições previstas na legislação específica, a aplicação dos seguintes incentivos ou benefícios fiscais: (Redação dada pela Lei nº 14.184, de 2021)
+>
+> I - regimes aduaneiros suspensivos previstos em regulamento; (Incluído pela Lei nº 14.184, de 2021)
+>
+> II - previstos para as áreas da Sudam, instituída pela Lei Complementar nº 124, de 3 de janeiro de 2007, da Sudene, instituída pela Lei Complementar nº 125, de 3 de janeiro de 2007 e da Superintendência do Desenvolvimento do Centro-Oeste (Sudeco), instituída pela Lei Complementar nº 129, de 8 de janeiro de 2009; (Incluído pela Lei nº 14.184, de 2021)
+>
+> III - previstos no art. 9º da Medida Provisória nº 2.159-70, de 24 de agosto de 2001; (Incluído pela Lei nº 14.184, de 2021)
+>
+> IV - previstos na Lei nº 8.248, de 23 de outubro de 1991; e (Incluído pela Lei nº 14.184, de 2021)
+>
+> V - previstos nos arts. 17 a 26 da Lei nº 11.196, de 21 de novembro de 2005. (Incluído pela Lei nº 14.184, de 2021)
+>
+> (...)
+>
+> Art. 23. Considera-se dano ao erário, para efeito de aplicação da pena de perdimento, na forma da legislação específica, a introdução: (Redação dada pela Lei nº 11.732, de 2008)
+>
+> I - no mercado interno, de mercadoria procedente de ZPE que tenha sido importada, adquirida no mercado interno ou produzida em ZPE fora dos casos autorizados nesta Lei; e (Redação dada pela Lei nº 11.732, de 2008)
+>
+> II - em ZPE, de mercadoria estrangeira não permitida; (Redação dada pela Lei nº 11.732, de 2008)
+>
+> Parágrafo único. Aplica-se o disposto no Decreto-Lei nº 1.455, de 7 de abril de 1976, para efeitos de aplicação e julgamento da pena de perdimento estabelecida neste artigo. (Redação dada pela Lei nº 11.732, de 2008)
+
+> [!tip]- Lupa: isenção × suspensão nas três áreas
+> **A ideia em uma frase:** a **ZFM** isenta na entrada; a **ALC** suspende e converte pela destinação; a **ZPE** suspende e converte pelo **tempo** (bens de capital) ou pela **exportação** (insumos).
+>
+> | | Entrada de estrangeira | Vira benefício definitivo quando | Venda ao resto do País |
+> |---|---|---|---|
+> | ZFM | isenção de II e IPI | na entrada, com destinação | internação: paga tudo; industrializado com PPB paga II reduzido dos insumos |
+> | ALC | suspensão de II e IPI | destinação do art. 525 | internação: tratamento de importação |
+> | ZPE | suspensão de II, IPI, PIS/COFINS e AFRMM | 2 anos (alíquota zero) / 5 anos (isenção de II e AFRMM) ou exportação do produto | permitida, pagando os suspensos com acréscimos |
+>
+> **Na prova:** item do PDF (p. 23-24): "as empresas instaladas em ZPE não podem vender para o mercado interno" (**errado**); "não é permitida a aplicação de regimes suspensivos em ZPE" (**errado**, art. 18-B, I).
+> **O erro clássico:** trocar os prazos (2 anos para II e AFRMM) ou dizer que a ZPE só pode exportar.
+
+> [!info]- Ponte
+> - [[01 - Regimes Aduaneiros Especiais, ZPE e Bens de Capital (LC 214-25)]]: IBS e CBS na ZPE (LC 214, arts. 99 a 104).
+> - [[#AFRMM: natureza, fato gerador, alíquotas e contribuinte (Lei 10.893/2004, arts. 3º a 11)]]: o AFRMM suspenso na ZPE.
+
+
+### IBS e CBS na ZPE (LC 214/2025, arts. 99 a 104)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Bens de capital** (art. 99): importação ou compra interna de máquinas, aparelhos, instrumentos e equipamentos, **novos ou usados** (usados só como conjunto industrial que integralize o capital), para o **ativo imobilizado**, com <mark>suspensão do IBS e da CBS</mark>. Sem desvio nem revenda, a suspensão vira <mark>alíquota zero em 2 anos</mark> do fato gerador (§ 4º). Desvio ou revenda antes disso = recolher com multa e juros de mora desde o fato gerador, como **contribuinte** (importação) ou **responsável** (mercado interno) (§ 3º).
+- **Insumos** (art. 100): matérias-primas, produtos intermediários e embalagens com suspensão, usados **integralmente** no produto a exportar; a suspensão vira **alíquota zero** com a <mark>exportação do produto final</mark> ou com o serviço prestado **exclusivamente para o exterior** (§ 2º). A **energia elétrica de fonte renovável** conta como matéria-prima (§§ 3º e 4º).
+- **Mercado interno** (art. 101): a venda é permitida, pagando o IBS e a CBS **suspensos** dos arts. 99 e 100, com multa de mora e **Selic** desde o fato gerador, **mais** o IBS e a CBS normais da venda.
+- **Entre empresas de ZPE**, o mesmo tratamento (art. 102). **Frete:** <mark>alíquota zero</mark> de IBS e CBS no transporte dos bens até a ZPE e dos bens exportados a partir dela (art. 103). Tudo observa a legislação aduaneira da ZPE (art. 104).
+- ⚠️ No **II e no AFRMM** (Lei 11.508), a suspensão dos bens de capital vira **isenção em 5 anos**; no **IBS e na CBS** (como no IPI e em PIS/COFINS), vira **alíquota zero em 2 anos** (PDF, p. 23).
+
+> [!quote]- Texto literal: LC 214/2025, arts. 99 a 101 e 103 (Planalto)
+> Art. 99. As importações ou as aquisições no mercado interno de máquinas, de aparelhos, de instrumentos e de equipamentos realizadas por empresa autorizada a operar em zonas de processamento de exportação serão efetuadas com suspensão do pagamento do IBS e da CBS.
+>
+> § 1º A suspensão de que trata o caput deste artigo aplica-se apenas aos bens, novos ou usados, necessários às atividades da empresa autorizada a operar em zonas de processamento de exportação, para incorporação ao seu ativo imobilizado.
+>
+> § 2º Na hipótese de importação de bens usados, a suspensão de que trata o caput deste artigo será aplicada quando se tratar de conjunto industrial que seja elemento constitutivo da integralização do capital social da empresa.
+>
+> § 3º Na hipótese de utilização dos bens importados ou adquiridos no mercado interno com suspensão do pagamento do IBS e da CBS em desacordo com o disposto nos §§ 1º e 2º, ou de revenda dos bens antes que ocorra a conversão da suspensão em alíquota zero, na forma estabelecida no § 4º deste artigo, a empresa autorizada a operar em zonas de processamento de exportação fica obrigada a recolher o IBS e a CBS que se encontrem com o pagamento suspenso, acrescidos de multa e juros de mora nos termos do § 2º do art. 29 desta Lei Complementar, calculados a partir da data de ocorrência dos respectivos fatos geradores, na condição de:
+>
+> I - contribuinte, em relação às operações de importação; ou
+>
+> II - responsável, em relação às aquisições no mercado interno.
+>
+> § 4º Se não ocorrer as hipóteses previstas no § 3º, a suspensão de que trata o caput deste artigo converter-se-á em alíquota zero, decorrido o prazo de 2 (dois) anos, contado da data de ocorrência do fato gerador.
+>
+> § 5º Se não for efetuado o pagamento do IBS e da CBS na forma do § 3º deste artigo, caberá a exigência dos valores em procedimento de ofício, corrigidos pela taxa Selic, e das penalidades aplicáveis.
+>
+> Art. 100. As importações ou as aquisições no mercado interno de matérias-primas, de produtos intermediários e de materiais de embalagem realizadas por empresa autorizada a operar em zonas de processamento de exportação serão efetuadas com suspensão do pagamento do IBS e da CBS.
+>
+> § 1º As matérias-primas, os produtos intermediários e os materiais de embalagem de que trata o caput deste artigo deverão ser utilizados integralmente no processo produtivo do produto final a ser exportado, sem prejuízo do disposto no art. 101 desta Lei Complementar.
+>
+> § 2º A suspensão de que trata o caput deste artigo converter-se-á em alíquota zero com a exportação do produto final ou da prestação de serviços fornecidos ou destinados exclusivamente para o exterior, observado o disposto no § 4º.
+>
+> § 3º Considera-se matéria-prima para fins do disposto no caput a energia elétrica proveniente de fontes renováveis de geração utilizada por empresas instaladas em Zonas de Processamento de Exportação.
+>
+> § 4º A energia elétrica proveniente de fontes renováveis de geração utilizada por empresas prestadoras de serviço instaladas em zonas de processamento de exportação terá tratamento equivalente ao estabelecido no caput para matérias-primas, produtos intermediários e materiais de embalagem.
+>
+> Art. 101. Os produtos industrializados ou adquiridos para industrialização por empresa autorizada a operar em zonas de processamento de exportação poderão ser vendidos para o mercado interno, desde que a pessoa jurídica efetue o pagamento:
+>
+> I - do IBS e da CBS, na condição de contribuinte, que se encontrem com o pagamento sobre as importações suspenso em razão do disposto nos arts. 99 e 100 desta Lei Complementar, acrescidos de multa de mora e corrigidos pela taxa Selic, calculados a partir da data de ocorrência dos respectivos fatos geradores;
+>
+> II - do IBS e da CBS, na condição de responsável, que se encontrem com o pagamento relativo a aquisições no mercado interno suspenso em razão do disposto nos arts. 99 e 100 desta Lei Complementar, acrescidos de multa de mora e corrigidos pela taxa Selic, calculados a partir da data de ocorrência dos respectivos fatos geradores;
+>
+> III - do IBS e da CBS normalmente incidentes na operação de venda.
+>
+> (...)
+>
+> Art. 103. Ficam reduzidas a zero as alíquotas do IBS e da CBS incidentes sobre os serviços de transporte:
+>
+> I - dos bens de que tratam os arts. 99 e 100 desta Lei Complementar, até as zonas de processamento de exportação; e
+>
+> II - dos bens exportados a partir das zonas de processamento de exportação.
+
+> [!tip]- Lupa: suspensão que vira isenção × alíquota zero
+> **A ideia em uma frase:** na ZPE, os tributos ligados ao comércio exterior (II e AFRMM) terminam em **isenção**; os tributos sobre consumo e receita (IPI, PIS/COFINS, IBS e CBS) terminam em **alíquota zero**.
+> **Passo a passo:** (1) bem de capital → 2 anos (IPI, PIS/COFINS, IBS, CBS: alíquota zero) ou 5 anos (II e AFRMM: isenção). (2) Insumo → exportou o produto, todos convertem (alíquota zero ou isenção, conforme o tributo). (3) Vendeu no mercado interno → paga o suspenso com acréscimos e o tributo da venda.
+> **O erro clássico:** pôr o IBS e a CBS no prazo de 5 anos, ou achar que a LC 214 proibiu a venda da ZPE no mercado interno.
+
+> [!info]- Ponte
+> - [[01 - Regimes Aduaneiros Especiais, ZPE e Bens de Capital (LC 214-25)]]: ficha do PDF de Reforma que cobre a ZPE.
+> - [[#ZPE: suspensões, venda no mercado interno e perdimento (Lei 11.508/2007, arts. 6º-A a 6º-F, 18-B e 23)]]: o mesmo desenho para II, IPI, PIS/COFINS e AFRMM.
+
+### IBS e CBS na ZFM: habilitação, importação e entrada de bens nacionais (LC 214/2025, arts. 439 a 449 e 451 a 453)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Prazo:** os benefícios valem até a data do art. 92-A do ADCT, isto é, <mark>2073</mark> (art. 439).
+- **Fora do regime** (art. 441): armas e munições, fumo e derivados, bebidas alcoólicas, automóveis de passageiros, perfumaria e cosméticos (com a ressalva das posições 3303 a 3307) e, como novidade em relação ao RA, <mark>petróleo, lubrificantes e combustíveis</mark> (salvo a refinaria da ZFM nas saídas internas, com PPB).
+- **Habilitação** (art. 442): inscrição na **Suframa**; para a **indústria incentivada**, também <mark>projeto técnico-econômico aprovado pelo Conselho de Administração da Suframa</mark> com base no PPB, ouvidos o Amazonas e Manaus.
+- **Importação pela indústria incentivada** (art. 443): <mark>suspensão</mark> do IBS e da CBS, que vira **isenção** quando o bem é consumido ou incorporado no processo produtivo na ZFM, ou após a **depreciação integral** ou **48 meses** no ativo imobilizado, o que vier primeiro. Não vale para os bens do art. 441 nem para bens de uso e consumo pessoal. Saiu da ZFM antes da conversão = recolhe com acréscimos e credita o valor pago (PDF, p. 4-5).
+- **Importação para revenda presencial** (art. 444): crédito presumido de IBS de <mark>50% da alíquota</mark> aplicável na importação, deduzido do IBS devido; o comprador do regime regular credita o valor integral. ⚠️ No § 4º, o texto oficial do Planalto traz **dois incisos "II"**.
+- **Bem nacional industrializado que entra na ZFM** (art. 445): <mark>alíquota zero</mark> de IBS e CBS na venda a contribuinte habilitado (regime regular ou Simples), e o vendedor **mantém os créditos**. Sem prova do ingresso no prazo, recolhe o que seria devido. É a versão da Reforma da antiga equiparação à exportação (PDF, p. 6).
+- **Mas o Amazonas cobra** (art. 446): IBS sobre a **entrada no Estado** desses bens, com alíquota de <mark>70%</mark> da que incidiria sem a redução a zero, pago pelo destinatário, que credita o valor. **Exceção:** bens destinados à indústria incentivada.
+- **Crédito presumido na compra** (art. 447): o comprador habilitado do regime regular tem crédito presumido de IBS de <mark>7,5%</mark> (bens do **Sul e Sudeste, exceto o ES**) ou <mark>13,5%</mark> (**Norte, Nordeste, Centro-Oeste e ES**) sobre o valor da operação.
+- **Entre indústrias incentivadas** (arts. 448 e 449): bem intermediário vendido a outra indústria incentivada dentro da ZFM tem alíquota zero, e quem o usa na produção de bem final tem crédito presumido de IBS de **7,5%**.
+- **Operações internas** (art. 451): **CBS zero** nas vendas de bem nacional ou serviço prestado fisicamente por empresa da ZFM a pessoa da própria ZFM.
+- **Resto:** o que não estiver nos arts. 443, 445, 446 e 448 segue as regras gerais do IBS e da CBS (art. 453).
+
+> [!quote]- Texto literal: LC 214/2025, arts. 439, 441, 443, 445, 446 e 447 (Planalto)
+> Art. 439. Os benefícios relativos à Zona Franca de Manaus estabelecidos neste Capítulo aplicam-se até a data estabelecida pelo art. 92-A do ADCT.
+>
+> (...)
+>
+> Art. 441. Não estão contemplados pelo regime favorecido da Zona Franca de Manaus:
+>
+> a) armas e munições;
+>
+> b) fumo e seus derivados;
+>
+> c) bebidas alcoólicas;
+>
+> d) automóveis de passageiros;
+>
+> e) petróleo, lubrificantes e combustíveis líquidos e gasosos derivados de petróleo, exceto para a indústria de refino de petróleo localizada na Zona Franca de Manaus, em relação exclusivamente às saídas internas para aquela área incentivada, desde que cumprido o processo produtivo básico, permanecendo a vedação para todas as demais etapas; e
+>
+> f) produtos de perfumaria ou de toucador, preparados e preparações cosméticas, salvo quanto a estes (posições 3303 a 3307 da Nomenclatura Comum do Mercosul), se destinados exclusivamente a consumo interno na Zona Franca de Manaus ou se produzidos com utilização de matérias-primas da fauna e da flora regionais, em conformidade com processo produtivo básico.
+>
+> (...)
+>
+> Art. 443. Fica suspensa a incidência do IBS e da CBS na importação de bem material realizada por indústria incentivada para utilização na Zona Franca de Manaus.
+>
+> § 1º Não se aplica a suspensão de que trata o caput às importações de:
+>
+> I - bens não contemplados pelo regime favorecido da Zona Franca de Manaus previstos no art. 441 desta Lei Complementar; e
+>
+> II - bens de uso e consumo pessoal de que trata o art. 57 desta Lei Complementar, salvo se demonstrado que são necessários ao desenvolvimento da atividade do contribuinte vinculada ao projeto técnico-econômico aprovado.
+>
+> § 2º A suspensão de que trata o caput converte-se em isenção:
+>
+> I - quando os bens importados forem consumidos ou incorporados em processo produtivo do importador na Zona Franca de Manaus;
+>
+> II - após a depreciação integral do bem ou a permanência por 48 (quarenta e oito) meses no ativo imobilizado do estabelecimento adquirente, o que ocorrer primeiro.
+>
+> § 3º Caso os bens importados com a suspensão de que trata o caput sejam remetidos para fora da Zona Franca de Manaus antes da conversão em isenção de que trata o § 2º deste artigo, o importador deverá recolher os tributos suspensos com os acréscimos legais cabíveis, na forma dos § 2º do art. 29 desta Lei Complementar, permitida a apropriação e a utilização de créditos na forma dos arts. 47 a 56 desta Lei Complementar em relação aos valores efetivamente pagos, exceto em relação aos acréscimos legais.
+>
+> (...)
+>
+> Art. 445. Ficam reduzidas a zero as alíquotas do IBS e da CBS incidentes sobre operação originada fora da Zona Franca de Manaus que destine bem material industrializado de origem nacional a contribuinte estabelecido na Zona Franca de Manaus que seja:
+>
+> I - habilitado nos termos do art. 442 desta Lei Complementar; e
+>
+> II - sujeito ao regime regular do IBS e da CBS ou optante pelo regime do Simples Nacional de que trata o art. 12 da Lei Complementar nº 123, de 14 de dezembro de 2006.
+>
+> § 1º O disposto no caput não se aplica a operações com bens de que trata o § 1º do art. 443.
+>
+> § 2º O contribuinte sujeito ao regime regular do IBS e da CBS que realiza as operações de que trata o caput poderá apropriar e utilizar os créditos relativos às operações antecedentes, observado o disposto nos arts. 47 a 56 desta Lei Complementar.
+>
+> § 3º Deverão ser instituídos controles específicos para verificação da entrada na Zona Franca de Manaus dos bens materiais de que trata o caput, nos termos do regulamento.
+>
+> § 4º Caso não haja comprovação de que os bens destinados à Zona Franca de Manaus ingressaram no destino, nos prazos estabelecidos em regulamento, o contribuinte deverá recolher o valor de IBS e de CBS que seria devido caso não houvesse a redução a zero de alíquotas, com os acréscimos legais cabíveis, na forma do § 2º do art. 29 desta Lei Complementar.
+>
+> § 5º O disposto no caput se aplica também à operação com bem material intermediário submetido a industrialização por encomenda.
+>
+> Art. 446. O IBS incidirá sobre a entrada, no estado do Amazonas, de bens materiais que tenham sido contemplados com a redução a zero de alíquotas nos termos do art. 445 desta Lei Complementar, exceto se destinados a indústria incentivada para utilização na Zona Franca de Manaus.
+>
+> § 1º Na hipótese de que trata o caput:
+>
+> I - o contribuinte do IBS será o destinatário da operação de que trata o caput do art. 445 desta Lei Complementar;
+>
+> II - a base de cálculo do imposto será o valor da operação de que trata o caput do art. 445 desta Lei Complementar;
+>
+> III - o IBS será cobrado mediante aplicação de alíquota correspondente a 70% (setenta por cento) da alíquota que incidiria na respectiva operação caso não houvesse a redução a zero estabelecida pelo art. 445 desta Lei Complementar.
+>
+> § 2º O valor do IBS pago na forma do inciso III do § 1º permitirá ao contribuinte a apropriação e a utilização do crédito do imposto, na forma dos arts. 47 a 56 desta Lei Complementar.
+>
+> Art. 447. Fica concedido ao contribuinte sujeito ao regime regular do IBS e habilitado nos termos do art. 442 desta Lei Complementar crédito presumido de IBS relativo à aquisição de bem material industrializado de origem nacional contemplado pela redução a zero da alíquota do IBS nos termos do art. 445 desta Lei Complementar.
+>
+> § 1º O crédito presumido de que trata o caput será calculado mediante aplicação dos seguintes percentuais sobre o valor da operação contemplada pela redução a zero da alíquota do IBS nos termos do art. 445 desta Lei Complementar:
+>
+> I - 7,5% (sete inteiros e cinco décimos por cento), no caso de bens provenientes das regiões Sul e Sudeste, exceto do Estado do Espírito Santo; e
+>
+> II - 13,5% (treze inteiros e cinco décimos por cento), no caso de bens provenientes das regiões Norte, Nordeste e Centro-Oeste e do Estado do Espírito Santo.
+>
+> § 2º O crédito presumido deverá ser estornado caso:
+>
+> I - não se comprove o ingresso do bem no estabelecimento de destino na Zona Franca de Manaus nos prazos estabelecidos em regulamento, exigindo-se os acréscimos legais cabíveis nos termos do§ 2º do art. 29 desta Lei Complementar;
+>
+> II - o bem seja revendido para fora da ZFM ou transferido para fora da ZFM, não se exigindo acréscimos legais caso o estorno seja efetuado tempestivamente.
+>
+> § 3º Quando do retorno ao encomendante, de bens submetidos a industrialização por encomenda, o crédito presumido de que trata o caput se aplica, tão somente, ao valor agregado neste processo de industrialização.
+
+> [!info]- Ponte
+> - [[#ZFM: entrada de mercadoria estrangeira e nacional (RA, arts. 505 a 507; DL 288, art. 4º)]]: o regime de II e IPI na entrada.
+> - [[P2 - Reforma Tributária#ADCT: Zona Franca de Manaus (art. 92-B)]]: a ordem constitucional de manter o diferencial.
+
+### IBS e CBS na ZFM: saída da indústria incentivada, IPI e contrapartida (LC 214/2025, arts. 450, 452 e 454 a 457)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **A lógica:** a saída do produto da indústria incentivada para o resto do País (ou para a própria ZFM) é <mark>tributada normalmente</mark> pelo IBS e pela CBS, mas a indústria recebe **créditos presumidos**, e o comprador do regime regular <mark>credita o valor integral</mark> destacado no documento fiscal (art. 450, caput e § 4º) (PDF, p. 8-9).
+- **Crédito presumido de IBS** (§ 1º), sobre o **saldo devedor** do IBS no período: <mark>55%</mark> para bens de **consumo final**, <mark>75%</mark> para bens de **capital**, <mark>90,25%</mark> para bens **intermediários** e <mark>100%</mark> para bens de **informática** e para os produtos que tinham crédito-estímulo integral de ICMS no Amazonas até 31/12/2023.
+- **Crédito presumido de CBS** (§ 2º), sobre o **valor da operação**: <mark>6%</mark> para os produtos do art. 454 e <mark>2%</mark> nos demais casos.
+- **Não alcança** (§ 3º) operações sem incidência ou com isenção, alíquota zero, suspensão ou diferimento, nem os bens do art. 441. A LC 227/2026 detalhou a forma de aplicar o crédito de IBS (§ 6º).
+- **Uso dos créditos presumidos** (art. 452): <mark style="background:rgba(255,0,0,0.25)">só para compensar o próprio IBS e a CBS</mark>; vedados a compensação com outros tributos e o **ressarcimento em dinheiro**. O direito **caduca em 5 anos** da apropriação.
+- **IPI** (art. 454): a partir de **1º/1/2027**, alíquota **zero** do IPI para os produtos com alíquota da TIPI **inferior a 6,5%** em 31/12/2023 que tenham sido industrializados na ZFM em 2024 ou tenham projeto aprovado pela Suframa entre 2022 e a publicação da LC. Esses produtos têm o crédito presumido de CBS de 6%. Não vale para bens de TIC. Segundo o PDF, o IPI fica zerado em geral em 2027, **salvo** os produtos com industrialização incentivada na ZFM, e sobrevive como tributo de proteção à ZFM (p. 3-4; ponte para a nota da Reforma, que trata do IPI no art. 126 do ADCT).
+- **Produção sem similar nacional** (art. 455): crédito presumido de CBS de 6% ou IPI de no mínimo 6,5%, com regras para aumentar (até 30 pontos) e reduzir (gradual, 5 pontos por ano, após 60 meses).
+- **Contrapartida** (art. 457): o Amazonas pode cobrar contrapartida de **1,5%** do faturamento das indústrias incentivadas a partir de **2033** (10% desse percentual em 2033, subindo 1/45 por ano até 2073), para ensino superior, pequenas empresas e interiorização.
+
+> [!quote]- Texto literal: LC 214/2025, arts. 450 (caput, §§ 1º a 4º), 452 e 454 (Planalto)
+> Art. 450. São concedidos à indústria incentivada na Zona Franca de Manaus créditos presumidos de IBS e de CBS relativos à operação que destine ao território nacional, inclusive para a própria Zona Franca de Manaus, bem material produzido pela própria indústria incentivada na referida área nos termos do projeto econômico aprovado, exceto em relação às operações previstas no art. 448 desta Lei Complementar. (Redação dada pela Lei Complementar nº 227, de 2026)
+>
+> § 1º O crédito presumido de IBS de que trata o caput será calculado mediante a aplicação dos seguintes percentuais sobre o saldo devedor do IBS no período de apuração:
+>
+> I - 55% (cinquenta e cinco por cento) para bens de consumo final;
+>
+> II - 75% (setenta e cinco por cento) para bens de capital;
+>
+> III - 90,25% (noventa inteiros e vinte e cinco centésimos por cento) para bens intermediários; e
+>
+> IV - 100% (cem por cento) para bens de informática e para os produtos que a legislação do Estado do Amazonas, até 31 de dezembro de 2023, estabeleceu crédito estímulo de ICMS neste percentual.
+>
+> § 2º O crédito presumido de CBS de que trata o caput será calculado mediante aplicação dos seguintes percentuais sobre o valor da operação registrado em documento fiscal idôneo:
+>
+> I - 6% (seis por cento) na venda de produtos, nos termos do art. 454 desta Lei Complementar; ou
+>
+> II - 2% (dois por cento) nos demais casos.
+>
+> § 3º O disposto no caput não se aplica a operações:
+>
+> I - não sujeitas à incidência ou contempladas por hipóteses de isenção, alíquota zero, suspensão ou diferimento do IBS e da CBS; e
+>
+> II - com bens não contemplados pelo regime favorecido da Zona Franca de Manaus, previstos no art. 441 desta Lei Complementar.
+>
+> § 4º Aos adquirentes dos bens de que trata o caput sujeitos ao regime regular do IBS e da CBS, é garantida a apropriação e a utilização integral dos créditos relativos ao IBS e à CBS pelo valor dos referidos tributos incidentes sobre a operação registrados em documento fiscal idôneo, observadas as regras previstas nos arts. 47 a 56 desta Lei Complementar.
+>
+> (...)
+>
+> Art. 452. Os créditos presumidos de IBS e de CBS estabelecidos pelos arts. 444, 447, 449 e 450 desta Lei Complementar somente poderão ser utilizados para compensação, respectivamente, com o valor do IBS e da CBS devidos pelo contribuinte, vedada a compensação com outros tributos e o ressarcimento em dinheiro.
+>
+> Parágrafo único. O direito à utilização dos créditos presumidos de que trata o caput extingue-se após 5 (cinco) anos, contados do primeiro dia do mês subsequente àquele em que ocorrer sua apropriação.
+>
+> (...)
+>
+> Art. 454. A partir de 1º de janeiro de 2027, as alíquotas do IPI ficam reduzidas a zero para produtos sujeitos a alíquota inferior a 6,5% (seis inteiros e cinco décimos por cento) prevista na Tabela de Incidência do Imposto sobre Produtos Industrializados - Tipi vigente em 31 de dezembro de 2023 e que tenham:
+>
+> I - sido industrializados na Zona Franca de Manaus no ano de 2024; ou
+>
+> II - projeto técnico-econômico aprovado pelo Conselho de Administração da Suframa (CAS) entre 1º de janeiro de 2022 e a data de publicação desta Lei.
+>
+> § 1º Serão beneficiados por crédito presumido de CBS, nos termos do inciso I do § 2º do art. 450 desta Lei Complementar os produtos:
+>
+> I - de que trata o caput deste artigo ou
+>
+> II - (VETADO).
+>
+> § 2º A redução a zero das alíquotas a que se refere o caput deste artigo não alcança os produtos enquadrados como bem de tecnologia da informação e comunicação, conforme regulamentação do art. 16-A da Lei nº 8.248, de 23 de outubro de 1991.
+>
+> § 3º O Poder Executivo da União divulgará a lista dos produtos cuja alíquota de IPI tenha sido reduzida a zero nos termos deste artigo e do art. 126, inciso III, alínea “a”, do ADCT.
+
+> [!tip]- Lupa: como a Reforma preserva a ZFM
+> **A ideia em uma frase:** no ICMS e no IPI a ZFM ganhava **isenção**; no IBS e na CBS ela é **tributada e devolvida por crédito presumido**, sem quebrar o crédito do comprador.
+> **Passo a passo:** (1) o bem entra na ZFM vindo do resto do País? → alíquota zero na venda, IBS de 70% na entrada no Amazonas (salvo para a indústria incentivada) e crédito presumido de 7,5% ou 13,5% ao comprador. (2) Importação pela indústria incentivada? → suspensão que vira isenção. (3) A indústria vende o produto? → débito normal; crédito presumido de IBS (55% a 100% do saldo devedor) e de CBS (6% ou 2% da venda); o comprador credita tudo.
+> **Exemplo ilustrativo (sem lastro, alíquotas inventadas):** indústria incentivada vende bem de consumo final por R$ 1.000 com IBS de 17,7% (R$ 177) e CBS de 8,8% (R$ 88). Créditos das compras de IBS: R$ 37 → saldo devedor de IBS de R$ 140 × 55% = **R$ 77** de crédito presumido (paga R$ 63). CBS: crédito presumido de 2% × R$ 1.000 = **R$ 20**. O comprador credita os **R$ 177 + R$ 88** cheios.
+> **O erro clássico:** dizer que a saída da ZFM é **isenta** de IBS e CBS (é tributada, com crédito presumido) ou que o comprador só credita o valor efetivamente pago pela indústria.
+
+### IBS e CBS nas Áreas de Livre Comércio (LC 214/2025, arts. 458 a 470)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Prazo e áreas:** até **2073** (art. 458), para **Tabatinga** (AM), **Guajará-Mirim** (RO), **Boa Vista e Bonfim** (RR), **Macapá e Santana** (AP) e **Brasiléia** (com Epitaciolândia) e **Cruzeiro do Sul** (AC) (art. 459). ⚠️ Pacaraima, citada no PDF, **não está** na lista da LC 214.
+- **Habilitação** (art. 460): inscrição na Suframa; a indústria incentivada precisa de projeto aprovado para produtos com <mark>preponderância de matéria-prima de origem regional</mark> (animal, vegetal, mineral, exceto os minérios do capítulo 26, ou agrossilvopastoril). Na ZFM o critério é o **PPB**; na ALC, a matéria-prima regional.
+- **Importação** (art. 461): suspensão do IBS e da CBS para a indústria habilitada **do regime regular**, para incorporar no processo produtivo; vira **isenção** no consumo ou incorporação na ALC, ou após depreciação integral ou 48 meses no ativo. Importação para **revenda presencial**: crédito presumido de IBS de **50%** da alíquota (art. 462; o § 4º também tem dois incisos "II" no texto oficial).
+- **Bem nacional que entra na ALC** (arts. 463 a 465): <mark>alíquota zero</mark> de IBS e CBS na venda a contribuinte habilitado, **IBS de 70%** na entrada no Estado (salvo para indústria incentivada) e crédito presumido de IBS de **7,5%** ou **13,5%** ao comprador, como na ZFM. ⚠️ O art. 464, § 3º, remete aos "arts. 47 a **57**", e não 47 a 56 como o resto da LC; está assim no Planalto.
+- **Operações internas** (art. 466): **CBS zero** nas vendas dentro da própria ALC.
+- **Saída da indústria para o resto do País** (art. 467): <mark>só crédito presumido de CBS, de 6%</mark> do valor da operação; o comprador credita a CBS integral. ⚠️ <mark style="background:rgba(255,0,0,0.25)">Não há o crédito presumido de IBS sobre o saldo devedor</mark> que a ZFM tem (55% a 100%).
+- **Créditos presumidos** (art. 468): só para compensar IBS e CBS, sem ressarcimento, caducando em **5 anos**. Segundo o PDF, os benefícios dependem da habilitação na Suframa, do ingresso efetivo e da destinação legal (p. 28).
+
+> [!quote]- Texto literal: LC 214/2025, arts. 459, 460, 461, 463, 464 e 467 (Planalto)
+> Art. 459. Para fins do disposto nesta Lei Complementar, as seguintes áreas de livre comércio ficam contempladas com regime favorecido:
+>
+> I - Tabatinga, no Amazonas, criada pela Lei nº 7.965, de 22 de dezembro de 1989;
+>
+> II - Guajará-Mirim, em Rondônia, criada pela Lei nº 8.210, de 19 de julho de 1991;
+>
+> III - Boa Vista e Bonfim, em Roraima, criadas pela Lei nº 8.256, de 25 de novembro de 1991;
+>
+> IV - Macapá e Santana, no Amapá, criada pelo art. 11 da Lei nº 8.387, de 30 de dezembro de 1991; e
+>
+> V - Brasiléia, com extensão a Epitaciolândia, e Cruzeiro do Sul, no Acre, criadas pela Lei nº 8.857, de 8 de março de 1994.
+>
+> Art. 460. Nos termos definidos em regulamento, é condição para habilitação aos incentivos fiscais das Áreas de Livre Comércio:
+>
+> I - a inscrição específica em cadastro da Superintendência da Zona Franca de Manaus (Suframa), para a pessoa jurídica que desenvolva atividade comercial ou de fornecimento de serviços ou industrial não alcançada pelo disposto no inciso II deste artigo; e (Redação dada pela Lei Complementar nº 227, de 2026)
+>
+> II - a inscrição específica e aprovação de projeto técnico-econômico pelo Conselho de Administração da Suframa para desenvolvimento de atividade de industrialização de produtos em cuja composição final haja preponderância de matérias-primas de origem regional, provenientes dos segmentos animal, vegetal, mineral, exceto os minérios do Capítulo 26 da NCM/SH, ou agrossilvopastoril, observada a legislação ambiental pertinente, para pessoa jurídica que desenvolva atividade industrial incentivada. (Redação dada pela Lei Complementar nº 227, de 2026)
+>
+> § 1º No processo de aprovação dos projetos de que trata este artigo, deverá ser ouvido o Poder Executivo do Estados em que localizada a Área de Livre Comércio.
+>
+> § 2º A Suframa disciplinará os critérios para caracterização da preponderância de matéria-prima de origem regional na composição final do produto de que que trata o inciso II do caput.
+>
+> Art. 461. Fica suspensa a incidência do IBS e da CBS na importação de bem material realizada por indústria habilitada na forma do inciso II do caput do art. 460 desta Lei Complementar e sujeita ao regime regular do IBS e da CBS para incorporação em seu processo produtivo.
+>
+> § 1º Não se aplica a suspensão de que trata o caput às importações de:
+>
+> I - bens de que trata o art. 441 desta Lei Complementar; e
+>
+> II - bens de uso e consumo pessoal de que trata o art. 57 desta Lei Complementar, salvo se demonstrado que são necessários ao desenvolvimento da atividade econômica do contribuinte vinculada ao projeto econômico aprovado.
+>
+> § 2º A suspensão de que trata o caput converte-se em isenção:
+>
+> I - quando os bens importados forem consumidos ou incorporados em processo produtivo do importador na respectiva Área de Livre Comércio;
+>
+> II - após a depreciação integral do bem ou a permanência por 48 (quarenta e oito) meses no ativo imobilizado do estabelecimento adquirente, o que ocorrer primeiro.
+>
+> § 3º Caso os bens importados com a suspensão de que trata o caput sejam remetidos para fora da Área de Livre Comércio antes da conversão em isenção de que trata o § 2º, o importador deverá recolher os tributos suspensos com os acréscimos legais cabíveis, na forma do§ 2º do art. 29 desta Lei Complementar, permitida a apropriação e utilização de créditos na forma dos arts. 47 a 56 desta Lei Complementar em relação aos valores efetivamente pagos, exceto em relação aos acréscimos legais cabíveis.
+>
+> (...)
+>
+> Art. 463. Ficam reduzidas a zero as alíquotas do IBS e da CBS incidentes sobre operação originada fora da área de livre comércio que destine bem material industrializado de origem nacional a contribuinte estabelecido na área de livre comércio que seja:
+>
+> I - habilitado nos termos do art. 460 desta Lei Complementar; e
+>
+> II - sujeito ao regime regular do IBS e da CBS ou optante pelo regime do Simples Nacional de que trata o art. 12 da Lei Complementar nº 123, de 14 de dezembro de 2006.
+>
+> § 1º O disposto no caput não se aplica às operações com bens de que trata o § 1º do art. 461 desta Lei Complementar.
+>
+> § 2º O contribuinte sujeito ao regime regular do IBS e da CBS que realiza as operações de que trata o caput poderá apropriar e utilizar créditos relativos às operações antecedentes, observado o disposto nos arts. 47 a 56 desta Lei Complementar.
+>
+> § 3º Deverão ser instituídos controles específicos para verificação da entrada nas Áreas de Livre Comércio dos bens de que trata o caput, nos termos do regulamento.
+>
+> § 4º Caso não haja comprovação de que os bens destinados às Áreas de Livre Comércio ingressaram no destino, nos prazos estabelecidos em regulamento, o contribuinte deverá recolher o valor de IBS e de CBS que seria devido caso não houvesse a redução a zero de alíquotas, com os acréscimos legais cabíveis nos termos do§ 2º do art. 29 desta Lei Complementar.
+>
+> Art. 464. O IBS incidirá sobre a entrada, no estado em que localizada a área de livre comércio, de bens materiais que tenham sido contemplados com a redução a zero de alíquotas nos termos do art. 463 desta Lei Complementar, exceto se destinados a indústria incentivada para utilização nas Áreas de Livre Comércio.
+>
+> § 1º Na hipótese de que trata o caput:
+>
+> I - o contribuinte do IBS será o destinatário da operação de que trata o caput do art. 463 desta Lei Complementar;
+>
+> II - a base de cálculo do imposto será o valor da operação de que trata o caput do art. 463 desta Lei Complementar;
+>
+> III - o IBS será cobrado mediante aplicação de alíquota correspondente a 70% (setenta por cento) da alíquota que incidiria na respectiva operação caso não houvesse a redução a zero estabelecida pelo art. 463 desta Lei Complementar.
+>
+> § 2º O valor do IBS pago na forma do inciso III do § 1º permitirá ao contribuinte a apropriação e a utilização do crédito do imposto, na forma dos arts. 47 a 56 desta Lei Complementar.
+>
+> § 3º O valor do IBS pago na forma do § 4º do art. 463 desta Lei Complementar permitirá ao contribuinte a apropriação e utilização do crédito do imposto na forma dos arts. 47 a 57 desta Lei Complementar, exceto em relação aos acréscimos legais.
+>
+> (...)
+>
+> Art. 467. Fica concedido à indústria sujeita ao regime regular de IBS e de CBS e habilitada na forma do inciso II do caput do art. 460 desta Lei Complementar créditos presumidos de CBS relativo à operação que destine ao território nacional bem material produzido pela própria indústria na referida área nos termos do projeto econômico aprovado.
+>
+> § 1º O crédito presumido de que trata o caput será calculado mediante aplicação do percentual de 6% (seis por cento) sobre o valor da operação registrado em documento fiscal idôneo.
+>
+> § 2º O disposto no caput não se aplica a operações:
+>
+> I - não sujeitas à incidência ou contempladas por hipóteses de isenção, alíquota zero, suspensão ou diferimento da CBS;
+>
+> II - com bens de que trata o art. 441 desta Lei Complementar.
+>
+> § 3º Aos adquirentes dos bens de que trata o caput, caso estejam sujeitos ao regime regular do IBS e da CBS, é garantida a apropriação integral dos créditos relativos à CBS pelo valor incidente na operação registrado em documento fiscal idôneo, observadas as regras previstas nos arts. 47 a 56 desta Lei Complementar.
+
+> [!tip]- Lupa: ZFM × ALC × ZPE no IBS e na CBS
+> **A ideia em uma frase:** ZFM e ALC usam a mesma engrenagem (suspensão na importação, alíquota zero na entrada de bem nacional, IBS de 70% no Estado, crédito presumido ao comprador); a ALC tem menos na saída; a ZPE só suspende e zera.
+>
+> | | ZFM | ALC | ZPE |
+> |---|---|---|---|
+> | Importação pela indústria | suspensão → isenção (consumo ou 48 meses) | suspensão → isenção (só regime regular) | suspensão → alíquota zero (2 anos ou exportação) |
+> | Entrada de bem nacional | alíquota zero + IBS de 70% no AM + crédito presumido de 7,5% ou 13,5% | igual, no Estado da ALC | suspensão → alíquota zero |
+> | Saída da indústria para o País | tributada; crédito presumido de IBS (55% a 100%) e CBS (6% ou 2%) | tributada; crédito presumido **só de CBS (6%)** | paga os suspensos + tributo da venda |
+> | Critério da indústria | projeto + PPB | matéria-prima regional preponderante | projeto aprovado pelo CZPE |
+>
+> **O erro clássico:** dar à ALC o crédito presumido de IBS da ZFM, ou contar Pacaraima entre as ALC da LC 214.
+
+> [!info]- Ponte
+> - [[#Áreas de Livre Comércio (RA, arts. 524 a 533)]]: II e IPI nas ALC.
 
 ## Infrações e penalidades aduaneiras
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
+- Ficha RFB/FGV (`nao-lido`): [[06 - Infrações e Penalidades Aduaneiras (Abandono, Perdimento, Multas e RFFP)]]
 
 ## Contencioso aduaneiro
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
+- Ficha RFB/FGV (`nao-lido`): [[07 - Contencioso Aduaneiro (Perdimento, Sanções, Consulta e Defesa Comercial)]]
