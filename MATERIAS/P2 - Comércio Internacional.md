@@ -2141,8 +2141,141 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 
 ## Políticas de comércio exterior do Brasil e financiamento às exportações
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
-- Ficha RFB/FGV (`nao-lido`): [[09 - Políticas de Comércio Exterior do Brasil e Financiamento às Exportações]]
+- Ficha RFB/FGV (`fichado` em 06/12/2026, lote único): [[09 - Políticas de Comércio Exterior do Brasil e Financiamento às Exportações]]
 - Controles do comércio exterior (SECEX, RFB, BACEN e a CAMEX), Siscomex, Portal Único e habilitação: fichados na Aduaneira (06/12/2026), em [[P2 - Legislação Aduaneira#Comércio exterior e os três controles: administrativo, aduaneiro e cambial]] e nos dois `###` seguintes.
+
+> [!info] Fonte e data do texto
+> **Lastro:** Prof. Celso Natale (*et al.*), *Comércio Internacional para Receita Federal (Auditor Fiscal)*, aula 11 (Estratégia, PDF de 73 págs: `inbox/RFB/Comercio-Internacional/11. Políticas de Comércio Exterior d.pdf`). **Lote único (06/12/2026):** `11.2` Políticas de Comércio Exterior / CAMEX (p. 4–6), `11.3` Contratação de Câmbio — complemento à Nota 08 (p. 7–31), `11.4` Financiamento às Exportações (p. 31–33), `11.5` Capitais Internacionais (p. 33–35), `11.6` Riscos e garantias em pagamentos (p. 35–39), `11.7` Seguros Internacionais (p. 39–40) e 37 questões comentadas (`11.10`, incluindo **2 FGV 2023**: RFB Q50 e Câmara dos Deputados).
+> **Fontes oficiais pendentes:** `Decreto 11.428/2023` (CAMEX), `Lei 4.595/1964`, `Resolução CMN 3.568/2008`, `Resolução CMN 3.854/2010`, `Decreto 6.761/2009` / `Lei 9.481/1997`, `Lei 10.184/2001` (PROEX), `Decreto 12.499/2025` e Novo Marco Legal do Câmbio (`Lei 14.286/2021` / `Resoluções BCB 277/2022` e `279/2022`) não constam em arquivos próprios em `.vault-meta/leis/`; dispositivos abaixo constam **só pelo PDF** (exceto o `RIOF`, já conferido na Nota 08 e em LTF).
+
+> [!example]- Cobrado em prova
+> - **FGV 2023, Câmara dos Deputados (Consultor Legislativo):** ao **GECEX (CAMEX)** compete formular orientações/regras para a política tarifária na importação e exportação (I) e estabelecer alíquotas do II nos limites da lei (III), mas **NÃO** formular a política de câmbio (II — intruso, pois câmbio é competência do **CMN e do BACEN**) (certa, D — I e III, apenas) → [[#Câmara de Comércio Exterior (CAMEX): estrutura atual (Decreto 11.428/2023), Conselho Estratégico e competências do GECEX]].
+> - **FGV 2023, RFB (Q50):** entrega de moeda estrangeira em pagamento de importação/exportação = operação de câmbio sujeita a **IOF** (certa, A — I, apenas; alíquota zero na exportação não se confunde com não incidência; IPI e ICMS incidem sobre a mercadoria, não sobre a moeda) → [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q50]], [[#Câmbio, pagamentos e seguros no comércio internacional]].
+> - **CAMEX e órgãos (`11.10` — CESGRANRIO 2009/2018, CEBRASPE 2008/2021, ESAF 2002/2005):** CAMEX/GECEX define alíquotas do II e IE (CESGRANRIO 2018) e fixa direitos antidumping, compensatórios e salvaguardas (ESAF 2002 MRE); **NÃO** gerencia política cambial (CESGRANRIO 2009; ESAF 2002 AFRFB: órgão executivo regulador/fiscalizador do câmbio é o **BACEN**); SISCOMEX é sistema de registro, não instância colegiada (ESAF 2005); CAMEX formula políticas/programas (propostas vêm dos comitês — CEBRASPE 2008) → [[#Câmara de Comércio Exterior (CAMEX): estrutura atual (Decreto 11.428/2023), Conselho Estratégico e competências do GECEX]].
+> - **Regulação cambial, posição e operações (`11.10` — EXATUS 2015, FCC 2006/2012, Makiyama 2015 ×3, CEBRASPE 2010, CESGRANRIO 2010/2018, INAZ 2014):** mercado inclui cartões internacionais e transferências postais internacionais, e operações ≤ US$ 10 mil dispensam contrato formal mas **exigem registro** no Sistema Câmbio (EXATUS 2015); autorização do BCB exige projeto antilavagem (`Lei 9.613/1998`) + diretor responsável (CEBRASPE 2010); **bancos múltiplos** podem operar câmbio (FCC 2012); aumento de demanda por exportações em câmbio flutuante **valoriza** a moeda doméstica (CESGRANRIO 2010); **posição vendida** = vendas > compras (Makiyama 2015 ×2); **PTAX** = média diária apurada pelo BCB (INAZ 2014); **arbitragem** busca lucro na diferença de preços entre mercados (FCC 2006, CESGRANRIO 2018) → [[#Contratação de câmbio (complemento): autorizações do BCB, limites por instituição, posição cambial, interbancárias, trava/deságio/desconto, VET e aspectos fiscais]].
+> - **Financiamento às exportações (`11.10` — IADES 2018, CEBRASPE 2003 ×2 / 2008 ×3 / 2022, ESAF 1998/2002, REAL CONCURSOS 2013):** **ACC** = antecipação parcial ou total (não unicamente total!) em reais **antes do embarque** para **capital de giro** (sem IOF, taxa não lastreada na Selic, prazo até **1.500 dias** — IADES 2018, CEBRASPE 2003/2008/2022, ESAF 2002); **ACE** = após o embarque; **BNDES-Exim** atua em **pré-embarque E pós-embarque** (CEBRASPE 2008 MDIC — erra quem o limita ao pré-embarque!); **PROEX** foca no **pós-embarque** (Financiamento ≤ R$ 600 mi e Equalização para qualquer porte — CEBRASPE 2008 MDIC), com taxa de referência atual **CIRR** (substituiu LIBOR — ESAF 1998 adaptada) → [[#Financiamento às exportações: Registro de Crédito (RC), ACC × ACE, BNDES-Exim e PROEX (Financiamento × Equalização)]].
+> - **Capitais internacionais, garantias e seguros (`11.10` — CEBRASPE 1997, Consulplan 2008 ×4, Inéditas ×2):** BACEN controla capitais estrangeiros (CEP = registro declaratório **individualizado**; CBE = declaração periódica: anual ≥ US$ 1 mi, trimestral + anual ≥ US$ 100 mi; guarda de documentos por **5 anos**); **garantia de reembolso / antecipação de pagamento** protege o importador no pagamento antecipado (Consulplan 2008); ranking decrescente de garantia para o exportador = **pagamento antecipado > carta de crédito > cobrança à vista > remessa sem saque** (Consulplan 2008); **SCE** indeniza o **exportador** (não o importador!), cobre riscos comerciais/políticos/extraordinários, tem lastro no **FGE** e análise pela **ABGF** → [[#Capitais internacionais (CEP e CBE), garantias nos pagamentos e seguros internacionais (Transporte e SCE / FGE / ABGF)]].
+>
+> ⚠️ **Alertas e atualizações do PDF 11 (registrados aqui):**
+> - **PROEX Financiamento (p. 33):** o PDF escreve *"Para os financiamentos com prazo de até 2 anos, o percentual financiado pode chegar a 100% (...). Nas operações com prazo **inferior**, a parcela financiada fica limitada a 85%"* — lapso redacional provável (sentido esperado: prazo **superior** a 2 anos; pendente conferência na norma oficial do PROEX).
+> - **Q#02 (`CEBRASPE 2021` APEX, p. 57):** cobra o antigo *Conselho de Estratégia Comercial* (presidido pelo Presidente da República, estrutura de 2019–2022), hoje substituído pelo **Conselho Estratégico** (presidido pelo **Vice-Presidente da República**, `Decreto 11.428/2023`, p. 5).
+> - **SCE/FGE (p. 40):** o texto menciona o antigo *"Ministério da Economia"* (extinto em 2023); pendente conferência na estrutura ministerial atual.
+
+### Câmara de Comércio Exterior (CAMEX): estrutura atual (Decreto 11.428/2023), Conselho Estratégico e competências do GECEX
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito e localização institucional (`11.2`, p. 4–5, `só pelo PDF`):** criada em **1995** e hoje organizada pelo **`Decreto 11.428/2023`**, a **CAMEX** voltou à **Presidência da República** com **Secretaria-Executiva exercida pelo MDIC** (depois de passar por Casa Civil, MRE, MDIC e Ministério da Economia).
+  - **Objetivo:** formular, adotar, implementar e coordenar políticas e atividades relativas a: *(i)* comércio exterior de bens e serviços; *(ii)* investimentos estrangeiros diretos (IED); *(iii)* investimentos brasileiros no exterior; e *(iv)* financiamento às exportações.
+  - ⚠️ **Exclusão campeã da FGV (`FGV 2023 Câmara dos Deputados`):** <mark>ficam FORA da competência da CAMEX as matérias do CMN e do BACEN — política cambial NÃO é assunto da CAMEX!</mark>
+- **Estrutura de colegiados da CAMEX (10 colegiados — foco nos 2 deliberativos principais, p. 5–6):**
+  - *Demais colegiados:* Conselho Consultivo do Setor Privado, Comitê de Financiamento e Garantia das Exportações, Comitê de Alterações Tarifárias, Comitê de Defesa Comercial e Interesse Público, Comitê Nacional de Facilitação de Comércio, Comitê Nacional de Investimentos, Ombudsman de Investimentos Diretos ("janela única" de apoio ao investidor estrangeiro) e Ponto de Contato Nacional para as Diretrizes da OCDE.
+
+| Colegiado principal | Presidência e composição | Competências-chave de prova |
+|---|---|---|
+| **Conselho Estratégico** *(antes: Conselho de Estratégia Comercial)* | **Vice-Presidente da República** + Ministros de Estado (Casa Civil, MDIC, MRE, Fazenda, Agricultura etc.) | Define estratégia e grandes orientações da política comercial; concede **mandato para negociação de acordos comerciais**; julga em **última instância** recursos em matéria de **defesa comercial**. |
+| **Comitê-Executivo de Gestão — GECEX** | **Ministro do MDIC** + secretários-executivos dos ministérios do Conselho Estratégico | Decisões do dia a dia (17 competências): orientar política aduaneira (respeitada competência da Fazenda); editar regras de **política tarifária**; fixar alíquotas do **II** e do **IE**; alterar a **NCM** (conforme atos do Mercosul); fixar **direitos antidumping, compensatórios e salvaguardas** (provisórios/definitivos), suspender exigibilidade de provisórios e homologar **compromissos de preços**; internalizar regras de origem preferenciais; estabelecer diretrizes de financiamento às exportações e **SCE**; orientar o Ombudsman de Investimentos Diretos; aprovar regimento interno da CAMEX. |
+
+> [!abstract] Pontes
+> - [[P2 - Legislação Aduaneira#Comércio exterior e os três controles: administrativo, aduaneiro e cambial]]: divisão dos três controles (SECEX, RFB e BACEN) e coordenação da CAMEX.
+> - [[#Defesa comercial: antidumping, subsídios e salvaguardas (Artigo VI do GATT)]]: atuação do GECEX na fixação de medidas e do Conselho Estratégico em grau recursal.
+
+### Contratação de câmbio (complemento): autorizações do BCB, limites por instituição, posição cambial, interbancárias, trava/deságio/desconto, VET e aspectos fiscais
+- [ ] status [dom:: 0] [peso:: 2]
+
+- ⚠️ **Complemento à Nota 08 (`11.3`, p. 7–31, `só pelo PDF`):** abaixo constam os tópicos exclusivos do PDF 11 que complementam [[#Câmbio, pagamentos e seguros no comércio internacional]] (pendente conferência no Novo Marco Legal `Lei 14.286/2021` / `Resolução BCB 277/2022`).
+- **CMN e autorização / desautorização pelo BCB (`Lei 4.595/1964`, art. 4º, V, VIII, XXXI; `Resolução CMN 3.568/2008`, arts. 5º e 7º — p. 7–9):**
+  - **Requisitos para autorização (art. 5º):** *(i)* apresentar projeto com objetivos operacionais e ações de prevenção à lavagem de dinheiro (`Lei 9.613/1998`); *(ii)* indicar **diretor responsável** pelas operações de câmbio. *(Exceção: **bancos de câmbio** já nascem autorizados com sua autorização de funcionamento; não existe "carteira de câmbio" em banco múltiplo!)*
+  - **Desautorização motivada pelo BCB (art. 7º):**
+    - **Revogação ou suspensão temporária:** por **conveniência e oportunidade**;
+    - **Cassação ou suspensão cautelar:** por **irregularidades apuradas em processo administrativo**;
+    - **Cancelamento:** por **não realização de operação de câmbio por período superior a 180 dias**.
+- **Limites de operação por tipo de instituição (p. 11–13, 24):**
+  - **Bancos (exceto de desenvolvimento) e Caixa Econômica Federal:** **todas** as operações previstas na legislação;
+  - **Bancos de desenvolvimento (públicos estaduais — BNDES é instituição única federal!), financeiras (SCFI) e agências de fomento:** apenas operações **específicas autorizadas pelo BCB**;
+  - **CTVMs, DTVMs e corretoras de câmbio:** apenas operações com clientes para **liquidação pronta de até US$ 300.000,00** (ou equivalente), operações no **interbancário**, arbitragem no País e, via banco autorizado, arbitragem com o exterior.
+- **Operações básicas complementares e Sistema Câmbio (p. 14–19):**
+  - Inclui **cartões de crédito/débito de uso internacional** e **transferências financeiras postais internacionais** (pelos **Correios**, cunho social, teto de **US$ 50.000,00**, apenas países conveniados).
+  - **Formalização × registro:** operações **> US$ 10.000,00** exigem contrato formal; operações **≤ US$ 10.000,00** dispensam contrato formal, mas **continuam obrigadas a registro no Sistema Câmbio** do BCB (na data da celebração).
+  - **Swap comum × swap reverso (p. 16–18):** **swap cambial comum** troca variação do **câmbio** por variação de **juros** (ex.: Selic — usado pelo BCB quando o dólar está muito alto, ofertando *hedge*); **swap cambial reverso** troca **juros** por **câmbio** (usado pelo BCB quando o dólar está muito baixo).
+- **Alteração, cancelamento e baixa — Não interbancárias × Interbancárias (p. 21–23):**
+  - **Não interbancárias:** podem alterar **prazo de liquidação** (prorrogação dentro do limite; liquidação antecipada dispensa alteração), forma de entrega, natureza e percentual de adiantamento; **inalteráveis** = comprador, vendedor, valor ME, valor MN, código ME e taxa. **Cancelamento** exige **consenso** via novo contrato; sem consenso, o banco pode fazer **baixa** na posição cambial (<mark>operação meramente contábil bancária — NÃO rescinde unilateralmente o contrato!</mark>).
+  - **Interbancárias:** <mark>são VEDADOS cancelamento, baixa, prorrogação, adiantamento e liquidação antecipada</mark> (além dos mesmos 6 campos inalteráveis).
+- **Posição cambial e taxas (p. 24–26):**
+  - **Posição cambial** = saldo líquido acumulado das operações (`compras` × `vendas`), apurado diariamente: **nivelada** (compras = vendas), **comprada** (compras > vendas) ou **vendida** (vendas > compras).
+  - **Posição do SFN:** soma todas as instituições autorizadas, **excluído o próprio BCB**. Operações entre dois bancos **não alteram** a posição do SFN (uma compensa a outra); apenas operações **com o BCB** alteram a posição do SFN (venda pelo BCB aumenta posição comprada / reduz vendida do sistema).
+  - **PTAX:** média diária de compra e venda do dólar no mercado interbancário, apurada pelo BCB junto aos ***dealers*** credenciados. **Dólar Cabo** (evasão via transferência direta) e **Dólar Paralelo** (doleiros) são mercados **ilegais**.
+- **Trava, deságio, desconto e VET (p. 26–31):**
+  - **Trava cambial:** exportador fecha câmbio futuro antes do embarque **sem receber adiantamento imediato** (diferente do ACC); trava a taxa futura e pode receber **prêmio** + correção por indexador (ex.: Selic).
+  - **Deságio × Desconto:** **deságio** = diferença abaixo do nominal (usado no mercado marginal/doleiros: compram com deságio e vendem com ágio); **desconto** = mercado **oficial**, cobrado pelos bancos em adiantamentos (ex.: carta de crédito, ACC, ACE).
+  - **VET (Valor Efetivo Total):** custo real da operação em R$/ME incluindo taxa + tarifas + tributos (`compra: soma IOF e tarifa`; `venda: subtrai IOF e tarifa`). Obrigatório informar **antes** da operação em liquidação pronta **≤ US$ 100.000,00** e constar no contrato/recibo. *(PDF cita `Decreto 12.499/2025` elevando IOF em espécie de 1,1% para 3,5%.)*
+- **Aspectos fiscais complementares (p. 27–30):**
+  - **IOF-Câmbio:** base de cálculo exclui despesas bancárias e comissões de agentes; instituição recolhe ao Tesouro em até **3 dias úteis** após a liquidação; **alíquota zero** (ex.: ingresso de receitas de exportação, interbancário, JCP/dividendos a investidor estrangeiro) **não equivale a não incidência**; isenções diplomáticas e Itaipu.
+  - **IRRF e comissão de agentes:** não incide IR sobre a operação de câmbio em si, mas incide IRRF sobre remessas para cobertura de gastos pessoais de residentes no exterior; porém há <mark>alíquota zero de IRRF sobre comissões pagas por exportadores a seus agentes no exterior</mark> (`Decreto 6.761/2009`, art. 1º, III / `Lei 9.481/1997`, art. 1º, II), mediante preenchimento de campo específico na **DU-E**.
+
+> [!tip] Lupa — 4 confusões clássicas de câmbio operacional (revogação/cassação/cancelamento/baixa + trava/deságio/desconto)
+> - **Ideia em uma frase:** separe o **motivo** do fim da autorização no BCB, o **efeito contábil** da baixa e o **mercado** (oficial × marginal) de desconto × deságio.
+> - **Passo a passo:**
+>   1. **Fim da autorização no BCB (`Resolução 3.568/2008`, art. 7º):** conveniência = **revogação**; irregularidade em PA = **cassação**; inatividade > **180 dias** = **cancelamento**.
+>   2. **Cancelamento × Baixa do contrato de câmbio:** **cancelamento** exige **consenso** (desfaz o contrato); **baixa** ocorre **sem consenso** e é **só contábil** (o vínculo contratual continua vivo!) — e **ambos são proibidos em operações interbancárias**.
+>   3. **ACC × Trava:** no **ACC** o exportador recebe dinheiro **agora** (empréstimo/capital de giro); na **trava** o exportador só trava a taxa futura **sem receber adiantamento**.
+>   4. **Desconto × Deságio:** **desconto** = cobrança bancária no mercado **oficial** por antecipação; **deságio** = compra abaixo do valor nominal no mercado **marginal** (doleiros).
+> - **Erro clássico:** achar que operação entre dois bancos altera a posição cambial do SFN (não altera — só operação com o BCB altera!), ou que operação ≤ US$ 10 mil dispensa registro no Sistema Câmbio (dispensa *contrato formal*, mas **exige registro**!).
+
+> [!abstract] Pontes
+> - [[#Câmbio, pagamentos e seguros no comércio internacional]]: fundamentos do mercado cambial, agentes, regimes, cotações e Q50 (FGV 2023).
+> - [[P2 - Legislação Tributária Federal#IOF-câmbio: alíquotas do art. 15-B e isenções do art. 16]]: tabela completa de alíquotas e isenções do RIOF.
+
+### Financiamento às exportações: Registro de Crédito (RC), ACC × ACE, BNDES-Exim e PROEX (Financiamento × Equalização)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Registro de Crédito — RC (`11.4`, p. 31, `só pelo PDF`):** exportações financiadas com **prazo > 360 dias** ou **incidência de juros** devem ser registradas no Siscomex via **RC**, com deferimento **antes do RE e do embarque** (exceções: vendas em **consignação** ou mercadorias para **feiras/eventos**).
+- **Quadro comparativo dos 5 mecanismos de financiamento às exportações (`11.4`, p. 19–20, 31–33, 54–55, `só pelo PDF`):**
+
+| Mecanismo | Momento | Quem opera / financia | Regras-chave e pegadinhas |
+|---|---|---|---|
+| **ACC** (*Adiantamento sobre Contrato de Câmbio*) | **Pré-embarque** (antes do embarque/serviço) | Bancos autorizados a operar câmbio | Antecipação **parcial ou total** em reais para **capital de giro** (produção); **sem IOF**; taxa não lastreada na Selic; prazo máximo ampliado de 750 para **1.500 dias**. |
+| **ACE** (*Adiantamento sobre Cambiais Entregues*) | **Pós-embarque** (após embarque/serviço) | Bancos autorizados a operar câmbio | Igual ao ACC, mas o banco só libera o adiantamento **depois do embarque** da mercadoria (ou prestação do serviço). |
+| **BNDES-Exim** | **Pré-embarque E Pós-embarque** | **BNDES**, via instituições credenciadas ("repasses", ex.: BB) | Recursos **sempre desembolsados em reais no Brasil** ao exportador (não há saída de recursos!). Pré-embarque: exportador paga; Pós-embarque: **importador/país estrangeiro** paga em moeda forte ao BNDES (ex.: aviões, engenharia). Na **importação**, BNDES só financia bens **sem similar nacional**. |
+| **PROEX Financiamento** (`Lei 10.184/2001`) | Foco no **pós-embarque** | **Banco do Brasil** (agente exclusivo) com recursos do **Tesouro Nacional** (condições pela **CAMEX**, observando CMN) | Financiamento direto ao exportador ou importador; empresas com faturamento bruto anual **≤ R$ 600 milhões**; prazo **60 dias a 10 anos**; taxa de referência = **CIRR** (substituiu LIBOR); até **100%** em prazos até 2 anos / **85%** nos demais *(⚠️ ver alerta de lapso redacional no PDF p. 33)*. |
+| **PROEX Equalização** (`Lei 10.184/2001`) | Foco no **pós-embarque** | Bancos no País/exterior + **Tesouro Nacional** via **BB** | Tesouro assume parte dos juros (diferença entre taxa interna e internacional); empresas de **qualquer porte**; prazo **60 dias a 15 anos**; até **100%** equalizável. |
+
+> [!tip] Lupa — ACC × ACE × BNDES-Exim × PROEX (as 3 trocas mais comuns em prova)
+> - **Ideia em uma frase:** **ACC** = antes do embarque; **ACE** = depois do embarque; **BNDES-Exim** = antes **e** depois; **PROEX** = depois (e só o **PROEX Equalização** aceita empresa de **qualquer porte**!).
+> - **Passo a passo:**
+>   1. Enunciado pede capital de giro para produzir **antes do embarque** → **ACC** (ou BNDES-Exim pré-embarque); nunca ACE nem PROEX!
+>   2. Enunciado diz que "o BNDES-Exim só atua no pré-embarque e o PROEX no pós-embarque" → **ERRADO** (`CEBRASPE 2008 MDIC`): BNDES-Exim atua nos **dois**!
+>   3. **PROEX Financiamento × Equalização:** Financiamento = dinheiro direto do Tesouro, faturamento **≤ R$ 600 mi**, **60d–10 anos**, taxa **CIRR**; Equalização = subsídio de juros de empréstimo bancário, **qualquer porte**, **60d–15 anos**. Em ambos, agente exclusivo = **Banco do Brasil** e condições = **CAMEX**.
+> - **Erro clássico:** achar que ACC só pode ser antecipação *total* (`CEBRASPE 2003` — pode ser **parcial ou total**!), ou que no BNDES-Exim pós-embarque o dinheiro sai do Brasil em dólares (o desembolso ao exportador é **em reais no Brasil**!).
+
+> [!abstract] Pontes
+> - [[#Operações cambiais: arbitragem (direta × indireta) e swap cambial (hedge, depósito, investimento e exportação)]]: o *swap* de exportação complementa os mecanismos privados de financiamento.
+
+### Capitais internacionais (CEP e CBE), garantias nos pagamentos e seguros internacionais (Transporte e SCE / FGE / ABGF)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Capitais Internacionais (`11.5`, p. 33–35, `só pelo PDF` — competência privativa do BACEN):**
+  - **CEP (Capitais Estrangeiros no País):** registrados no BCB de forma **declaratória e individualizada** (não agregada!), em moeda estrangeira ou nacional.
+  - **CBE (Capitais Brasileiros no Exterior / Disponibilidades no Exterior):** aplicações por residentes no Brasil são **livres** (observada legalidade/fundamentação econômica) e sujeitam-se a **declaração periódica** ao BCB (`Resolução CMN 3.854/2010`, pendente conferência na `Resolução BCB 279/2022`):
+    - Montante **≥ US$ 1.000.000,00** → declaração **anual**;
+    - Montante **≥ US$ 100.000.000,00** → declaração **trimestral** (**sem dispensar** a declaração anual!);
+    - Abrange **8 modalidades:** depósito, empréstimo em moeda, financiamento, arrendamento mercantil financeiro, investimento direto, investimento em portfólio, derivativos e outros investimentos (incl. imóveis);
+    - **Guarda de documentos:** **5 anos** contados da **data-base da declaração** (não 3 anos!).
+- **Riscos e garantias em pagamentos internacionais (`11.6`, p. 35–39, complemento à Nota 08):**
+  - Pagamentos ocorrem sem movimentação física de moeda, via **contas recíprocas** entre bancos correspondentes.
+  - **3 riscos específicos:** **financeiros** (atraso/não pagamento), **operacionais** (entrega da mercadoria) e **políticos** (instabilidades/mudanças cambiais ou conflitos).
+  - **Instrumentos atenuantes:** *inspeção pré-embarque*; **garantia de antecipação de pagamento (ou garantia de reembolso)** (garante devolução do valor pago pelo comprador no pagamento antecipado); e **garantia de desempenho** (paga quantia ao comprador em caso de falha do vendedor).
+  - **Saque / cambial:** na linguagem bancária, designa a **letra de câmbio** (ordem de pagamento à vista ou a prazo; sacador → sacado/aceitante → beneficiário).
+  - **Ranking decrescente de garantia financeira para o exportador (`Consulplan 2008`):** `1º Pagamento antecipado` > `2º Carta de crédito` > `3º Cobrança à vista` > `4º Remessa sem saque`.
+- **Seguros Internacionais (`11.7`, p. 39–40, `só pelo PDF`):**
+
+| Modalidade | O que cobre | Regulação / Operação |
+|---|---|---|
+| **Seguro Transporte Internacional** | Cobertura básica: perdas/danos por acidentes durante o transporte. Cobertura ampla: inclui operações de **carga e descarga**. | Oferecido por seguradoras privadas; regulado por **SUSEP** e **CNSP**. |
+| **SCE — Seguro de Crédito à Exportação** | Indeniza o <mark>exportador</mark> (nunca o importador!) por **perdas líquidas definitivas** pelo não recebimento de crédito concedido a cliente no exterior; cobre **riscos comerciais, políticos e extraordinários**. | **Menor custo** entre garantias às vendas externas; aceito por bancos para facilitar **ACE, BNDES-Exim e PROEX**; contratado pelo exportador ou pela instituição financeira; garantia concedida pela **União** com lastro no **FGE** (Fundo de Garantia à Exportação) e análise operacional pela **ABGF** (Agência Brasileira Gestora de Fundos Garantidores e Garantias S.A.). |
+
+> [!abstract] Pontes
+> - [[#Pagamentos internacionais e mercado de câmbio]]: fluxo completo das 4 modalidades (pagamento antecipado, remessa sem saque, cobrança documentária e carta de crédito / UCP 600).
+> - [[#Acordo sobre Inspeção Pré-Embarque (PSI): conceito, obrigações dos Membros usuários e verificação de preços (arts. 1º e 2º)]]: regramento OMC da inspeção pré-embarque.
 
 ## Valoração aduaneira (Artigo VII do GATT) e incentivos à exportação
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
