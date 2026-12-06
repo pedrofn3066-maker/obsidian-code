@@ -729,10 +729,10 @@
 > > **(D)** O STF manteve a vedação: o valor da CSLL, mesmo usado para pagar tributo, <mark style="background:#fff88f">não perde a característica de parte do lucro</mark>. **(A)**, **(B)** e **(C)** dão as teses que o STF rejeitou; **(E)** fala em lacuna, mas há vedação expressa na Lei 9.316/96.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Federal#IRPJ]] — marcado (callout `Prova anterior`)
+> > [[P2 - Legislação Tributária Federal#CSLL: indedutibilidade e regras comuns ao IRPJ (Lei 9.316/1996, art. 1º; RE 582.525; Lei 8.981/1995, art. 57; Lei 9.430/1996, art. 28)]] — marcado (callout `Prova anterior` no `## CSLL`)
+> > [[P2 - Legislação Tributária Federal#IRPJ: provisões, perdas no recebimento de créditos, tributos e multas (RIR/2018, arts. 339 a 352)]] — vizinho · RIR/2018, art. 352, § 6º (callout `Prova anterior` no `## IRPJ`)
 > > [[P2 - Direito Tributário#Ajustes do lucro líquido — adições e exclusões (arts. 260 e 261)]] — vizinho · CSLL é adição
-> > — parcial: o ponto que decide veio de fora do cofre (ver Fonte)
-> > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:6868` · cofre (a CSLL é adição) + resolução própria (RE 582.525)
+> > **Fonte:** cofre (Lei 9.316/96, art. 1º, literal do Planalto na nota; STF, RE 582.525, PDF 15, p. 12)
 
 ### Q37
 
@@ -792,8 +792,9 @@
 > > **(A)** Os três estão na lista do art. 13 da MP 2.158-35: <mark style="background:#fff88f">contribuem sobre a folha, não sobre a receita</mark>. As outras alternativas tratam um ou mais deles como contribuinte do PIS-faturamento.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Federal#PIS e COFINS]] — marcado (tracker `[prova:: N]`; nota em esqueleto)
-> > **Fonte:** resolução própria (MP 2.158-35/2001, arts. 13 e 14); nota em esqueleto
+> > [[P2 - Legislação Tributária Federal#PIS/PASEP sobre folha de salários: fato gerador, 10 entidades contribuintes, base (Lei 8.212), imunidade e prazo (MP 2.158-35/2001, art. 13; IN RFB 2.121/2022, arts. 8º e 300 a 305)]] — marcado (callout `Prova anterior` no `## PIS e COFINS`)
+> > [[P2 - Legislação Tributária Federal#PIS e COFINS: contribuintes, entidades sem fins lucrativos e confronto PIS-folha × COFINS sobre receitas não próprias (Lei 10.833, art. 10, IV; IN RFB 2.121/2022, arts. 7º, 125 e 146)]] — vizinho · confronto PIS-folha × COFINS (imunes × isentas)
+> > **Fonte:** cofre (MP 2.158-35/2001, art. 13; IN RFB 2.121/2022, arts. 8º e 301, via PDF 16, p. 21–22 e 74–76)
 
 ### Q40
 
@@ -832,10 +833,11 @@
 > > **(D)** A CIDE-Combustíveis <mark style="background:#fff88f">não incide sobre as receitas de exportação</mark> (Lei 10.336/2001; CF, art. 149, § 2º, I). **(A)** exclui o importador pessoa física; **(B)** dá a administração à ANP (é da RFB); **(C)** chama de ad valorem (são específicas); **(E)** nega o restabelecimento, que a CF permite.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Federal#CIDE]] — marcado (callout `Prova anterior`)
+> > [[P2 - Legislação Tributária Federal#CIDE-Combustíveis: contribuintes, fatos geradores e exportação (Lei 10.336, arts. 2º e 3º)]] — marcado (callout `Prova anterior` no `## CIDE`)
+> > [[P2 - Legislação Tributária Federal#CIDE-Combustíveis: base de cálculo, alíquotas específicas, redução e restabelecimento (Lei 10.336, arts. 4º, 5º e 9º; Decreto 5.060/2004)]] — vizinho · alíquotas específicas e restabelecimento (alternativas C e E)
+> > [[P2 - Legislação Tributária Federal#CIDE-Combustíveis: não cumulatividade, dedução de PIS/Cofins, pagamento e administração (Lei 10.336, arts. 5º, § 7º, 6º a 8º e 13)]] — vizinho · administração pela RFB (alternativa B)
 > > [[P2 - Direito Tributário#Legalidade: exceções e atualização monetária]] — vizinho · reduzir e restabelecer
-> > — parcial: o ponto que decide veio de fora do cofre (ver Fonte)
-> > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:912` · cofre (reduzir e restabelecer) + resolução própria (Lei 10.336/2001)
+> > **Fonte:** cofre (CF, arts. 149, § 2º, I, e 177, § 4º, I, "b"; Lei 10.336/2001, arts. 2º, 3º, § 2º, 5º, 9º e 13, literal do Planalto na nota)
 
 ### Q42
 

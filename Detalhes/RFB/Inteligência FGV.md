@@ -153,6 +153,8 @@ O que isso diz para o treino:
 5. **Negativa** ("incorreta") é rara: apareceu em poucos enunciados, como a 31 de Direito Tributário.
 6. Português e Inglês usaram textos de tema fiscal (origem dos tributos; ética nas finanças públicas).
 7. **Legislação Tributária cobra a sujeição passiva em caso, não a letra do CTN.** A 42 (IOF) pôs um hospital imune com cartão internacional e decidiu por quem é parte no câmbio (a emissora, RIOF, art. 15-B, VII); na TCE-ES 2023 a FGV cobrou a repartição do IOF-ouro (30% do Estado) trocando pelos 70% do Município. Treinar "quem é o contribuinte de direito" em cada imposto federal (registrado em 06/12/2026, ficha 07 do IOF).
+8. **Em CIDE, a FGV cobra CIDE-Remessas (Lei 10.168/2000) junto com CIDE-Combustíveis, mesmo quando o curso só traz a teoria dos combustíveis.** No Analista RFB 2023 (×2), na AFRFB 2023 (Q41) e no TCE-ES 2022, a banca testou PF × PJ (importador PF paga Combustíveis; formulador e contribuinte da Remessas são só PJ), software sem transferência de tecnologia, órgão fiscalizador (RFB × ANP/FINEP), legislação subsidiária (IR nas duas) e trânsito pela LOA (registrado em 06/12/2026, ficha 08 de CIDE e CSLL).
+9. **Em PIS/COFINS, a FGV testa o corte fino das entidades do art. 13 da MP 2.158-35 (PIS-folha × PIS-faturamento).** Na AFRFB 2023 (Q39), cobrou classificação S/N para Senac (Sistema S), sindicato patronal e condomínio comercial — todos ficam fora do PIS sobre receita/faturamento e recolhem 1% sobre a folha, mesmo sem imunidade constitucional a impostos (registrado em 06/12/2026, ficha 09 de PIS e COFINS).
 
 ## 5. Discursivas (tarde)
 

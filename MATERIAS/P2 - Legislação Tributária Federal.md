@@ -7048,7 +7048,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 
 ## CIDE
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-- Ficha RFB/FGV (`nao-lido`): [[08 - CIDE-Combustíveis e CSLL]]
+- Ficha RFB/FGV (`fichado`): [[08 - CIDE-Combustíveis e CSLL]]
 
 ### CIDE-Combustíveis: base constitucional, princípios e destinação (CF, arts. 149, §§ 2º a 4º, e 177, § 4º; Lei 10.336, art. 1º)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -7229,14 +7229,137 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > **O passo a passo:** (1) há pagamento a residente no exterior? (2) é tecnologia, marca, patente, assistência técnica, serviço técnico ou royalty? (3) se for software, houve transferência da tecnologia? (4) o contratante é ente público pagando curso para servidor? Se sim no (4), não incide.
 > **O erro clássico:** trocar a legislação subsidiária (as duas usam a do **IR**) ou achar que a Remessas é administrada por órgão de ciência e tecnologia (é a RFB; o FNDCT só recebe).
 
+### CIDE-Combustíveis: correntes de hidrocarbonetos, insumo, dispensa com marcação e nafta petroquímica (Lei 10.336, arts. 5º, §§ 1º a 4º, 8º-A e 14)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Correntes de hidrocarbonetos (art. 5º, §§ 1º e 2º — só pela lei):** as correntes que, pelas características físico-químicas, só possam ser usadas na formulação de **diesel** pagam a alíquota do <mark>diesel</mark> (§ 1º); as demais correntes pagam a alíquota de <mark>gasolinas</mark> (§ 2º).
+- **Dispensa e marcação (art. 5º, §§ 3º e 4º):** o Poder Executivo pode **dispensar** o pagamento da CIDE sobre correntes **não destinadas** à formulação de gasolina ou diesel, podendo exigir **registro especial** de produtor, formulador, importador e adquirente (§ 3º). Esses hidrocarbonetos dispensados são identificados por <mark>marcação</mark>, nos termos da **ANP** (§ 4º).
+- **Dedução como insumo (art. 8º-A, caput e §§ 1º e 2º):** a CIDE paga pelo vendedor — ou pela **PJ importadora** (§ 1º) — sobre hidrocarbonetos líquidos **não destinados** à formulação de gasolina ou diesel pode ser deduzida de **tributos ou contribuições administrados pela RFB** devidos pela PJ adquirente (em regulamento), <mark>somente quando usados como insumo</mark> (§ 2º).
+- **Nafta petroquímica (art. 14, I e II):** destinada à produção ou formulação de gasolina ou diesel segue as alíquotas específicas: **(I)** do **diesel**, se destinada <mark>exclusivamente</mark> a diesel; **(II)** da **gasolina**, se destinada a **diesel ou gasolina** (no Planalto, marcada *Vide LC 214/2025 — produção de efeitos*).
+- ⚠️ **Pegadinha de exclusividade:** tanto nas correntes (art. 5º, §§ 1º e 2º) quanto na nafta (art. 14, I e II), a alíquota menor (diesel) exige destinação **exclusiva** ao diesel; se servir para os dois, cai na alíquota da **gasolina**.
+
+> [!quote]- Texto literal: Lei 10.336/2001, arts. 5º, §§ 1º a 4º, 8º-A e 14 (Planalto, vigente)
+> **Art. 5º** (...)
+> § 1o Aplicam-se às correntes de hidrocarbonetos líquidos que, pelas suas características físico-químicas, possam ser utilizadas exclusivamente para a formulação de diesel, as mesmas alíquotas específicas fixadas para o produto.
+> § 2o Aplicam-se às correntes de hidrocarbonetos líquidos as mesmas alíquotas específicas fixadas para gasolinas. (Redação dada pela Lei nº 10.833, de 2003)
+> § 3o O Poder Executivo poderá dispensar o pagamento da Cide incidente sobre as correntes de hidrocarbonetos líquidos não destinados à formulação de gasolina ou diesel, nos termos e condições que estabelecer, inclusive de registro especial do produtor, formulador, importador e adquirente. (Redação dada pela Lei nº 10.833, de 2003)
+> § 4o Os hidrocarbonetos líquidos de que trata o § 3o serão identificados mediante marcação, nos termos e condições estabelecidos pela ANP. (Redação dada pela Lei nº 10.833, de 2003)
+> 
+> Art. 8o-A. O valor da Cide-Combustíveis pago pelo vendedor de hidrocarbonetos líquidos não destinados à formulação de gasolina ou diesel poderá ser deduzido dos valores devidos pela pessoa jurídica adquirente desses produtos, relativamente a tributos ou contribuições administrados pela Receita Federal do Brasil, nos termos, limites e condições estabelecidos em regulamento. (Redação dada pela Lei nº 11.196, de 2005)
+> § 1o A pessoa jurídica importadora dos produtos de que trata o caput deste artigo não destinados à formulação de gasolina ou diesel poderá deduzir dos valores dos tributos ou contribuições administrados pela Receita Federal do Brasil, nos termos, limites e condições estabelecidos em regulamento, o valor da Cide-Combustíveis pago na importação. (Incluído pela Lei nº 11.196, de 2005)
+> § 2o Aplica-se o disposto neste artigo somente aos hidrocarbonetos líquidos utilizados como insumo pela pessoa jurídica adquirente. (Incluído pela Lei nº 11.196, de 2005)
+> 
+> Art. 14. Aplicam-se à nafta petroquímica destinada à produção ou formulação de gasolina ou diesel as disposições do art. 4o da Lei no 9.718, de 27 de novembro de 1998, e dos arts. 22 e 23 da Lei no 10.865, de 30 de abril de 2004, incidindo as alíquotas específicas: (Redação dada pela Lei nº 11.196, de 2005) (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
+> I - fixadas para o óleo diesel, quando a nafta petroquímica for destinada à produção ou formulação exclusivamente de óleo diesel; ou (Incluído pela Lei nº 11.196, de 2005)
+> II - fixadas para a gasolina, quando a nafta petroquímica for destinada à produção ou formulação de óleo diesel ou gasolina. (Incluído pela Lei nº 11.196, de 2005)
+
+> [!info]- Ponte
+> - [[#CIDE-Combustíveis: base de cálculo, alíquotas específicas, redução e restabelecimento (Lei 10.336, arts. 4º, 5º e 9º; Decreto 5.060/2004)]]: as alíquotas de gasolina (R$ 860/m³, reduzida a R$ 100/m³) e diesel (R$ 390/m³, reduzida a zero) aplicadas aqui.
+
+### CIDE-Combustíveis: comercial exportadora (180 dias), desvio de finalidade e conta e ordem (Lei 10.336, arts. 10 a 12)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Isenção à comercial exportadora (art. 10, caput — só pela lei):** são <mark>isentos</mark> da CIDE os produtos do art. 3º vendidos a empresa comercial exportadora (definida pela **ANP**) com o **fim específico de exportação** para o exterior.
+- **Não exportação em 180 dias (art. 10, §§ 1º a 3º):** se a comercial exportadora não exportar em <mark>180 dias contados da aquisição</mark>, fica obrigada a pagar a CIDE sobre o não exportado até o **10º dia subsequente** ao vencimento do prazo, com **multa de mora** (Lei 9.430, art. 61, caput e § 2º) e **Selic** contadas desde o <mark>1º dia do mês subsequente ao da aquisição</mark> (+ 1% no mês do pagamento).
+- **Alteração de destinação / revenda no mercado interno (art. 10, §§ 4º e 5º):** se alterar a destinação, paga a CIDE objeto da isenção até o **último dia útil da primeira quinzena do mês subsequente ao da revenda no mercado interno**, com a mesma multa de mora e Selic calculadas desde o **1º dia do mês subsequente ao da aquisição**.
+- **Importação por conta e ordem (arts. 11 e 12):** o **adquirente** da mercadoria estrangeira é <mark>responsável solidário</mark> pela CIDE (art. 11) e responde pela infração **conjunta ou isoladamente** (art. 12).
+
+| Hipótese (art. 10) | Prazo de pagamento | Termo inicial da multa de mora e da Selic |
+| --- | --- | --- |
+| Não exportou em **180 dias** (§§ 1º–3º) | até o **10º dia subsequente** ao fim dos 180 dias | 1º dia do mês seguinte ao da **aquisição** |
+| **Alterou a destinação** / revendeu no mercado interno (§§ 4º–5º) | até o **último dia útil da 1ª quinzena** do mês seguinte à revenda | 1º dia do mês seguinte ao da **aquisição** |
+
+> [!quote]- Texto literal: Lei 10.336/2001, arts. 10 a 12 (Planalto, vigente)
+> Art. 10. São isentos da Cide os produtos, referidos no art. 3o, vendidos a empresa comercial exportadora, conforme definida pela ANP, com o fim específico de exportação para o exterior.
+> § 1o A empresa comercial exportadora que no prazo de 180 (cento e oitenta) dias, contado da data de aquisição, não houver efetuado a exportação dos produtos para o exterior, fica obrigada ao pagamento da Cide de que trata esta Lei, relativamente aos produtos adquiridos e não exportados.
+> § 2o Na hipótese do § 1o, o valor a ser pago será determinado mediante a aplicação das alíquotas específicas aos produtos adquiridos e não exportados.
+> § 3o O pagamento do valor referido no § 2o deverá ser efetuado até o décimo dia subseqüente ao do vencimento do prazo estabelecido para a empresa comercial exportadora efetivar a exportação, acrescido de:
+> I – multa de mora, apurada na forma do caput e do § 2o do art. 61 da Lei no 9.430, de 27 de dezembro de 1996, calculada a partir do primeiro dia do mês subseqüente ao de aquisição dos produtos; e
+> II – juros equivalentes à taxa referencial do Sistema Especial de Liquidação e Custódia - Selic, para títulos federais, acumulada mensalmente, calculados a partir do primeiro dia do mês subseqüente ao de aquisição dos produtos, até o último dia do mês anterior ao do pagamento, e de 1% (um por cento) no mês do pagamento.
+> § 4o A empresa comercial exportadora que alterar a destinação do produto adquirido com o fim específico de exportação, ficará sujeita ao pagamento da Cide objeto da isenção na aquisição.
+> § 5o O pagamento do valor referido no § 4o deverá ser efetuado até o último dia útil da primeira quinzena do mês subseqüente ao de ocorrência da revenda no mercado interno, acrescido de:
+> I – multa de mora, apurada na forma do caput e do § 2o do art. 61 da Lei no 9.430, de 1996, calculada a partir do primeiro dia do mês subseqüente ao de aquisição do produto pela empresa comercial exportadora; e
+> II – juros equivalentes à taxa referencial do Sistema Especial de Liquidação e Custódia - Selic, para títulos federais, acumulada mensalmente, calculados a partir do primeiro dia do mês subseqüente ao de aquisição dos produtos pela empresa comercial exportadora, até o último dia do mês anterior ao do pagamento, e de 1% (um por cento) no mês do pagamento.
+> Art. 11. É responsável solidário pela Cide o adquirente de mercadoria de procedência estrangeira, no caso de importação realizada por sua conta e ordem, por intermédio de pessoa jurídica importadora.
+> Art. 12. Respondem pela infração, conjunta ou isoladamente, relativamente à Cide, o adquirente de mercadoria de procedência estrangeira, no caso de importação realizada por sua conta e ordem, por intermédio de pessoa jurídica importadora.
+
+> [!tip]- Lupa: os dois prazos de pagamento e o termo inicial único do art. 10
+> **A ideia em uma frase:** o prazo para recolher muda conforme o motivo da perda da isenção, mas os acréscimos sempre retroagem ao mês seguinte ao da compra.
+> **O passo a passo:** (1) produtor vende com isenção à comercial exportadora em 10/01; (2) se passaram 180 dias sem exportar, ela tem até o **10º dia** após o vencimento dos 180 dias para recolher; (3) se ela revendeu no mercado interno em 20/03, recolhe até o **último dia útil da 1ª quinzena de abril**; (4) em ambos os casos, multa de mora e Selic correm desde **1º/02** (1º dia do mês seguinte à aquisição), com 1% no mês do pagamento (*exemplo ilustrativo (sem lastro)*).
+> **O erro clássico:** contar juros e multa só a partir do fim dos 180 dias ou da revenda, ou trocar os dois vencimentos entre si.
+
+> [!info]- Ponte
+> - [[P2 - Legislação Aduaneira#CIDE-Combustíveis na importação (CF, art. 177, § 4º; RA, arts. 299 a 304)]]: o RA, art. 301, reproduz a solidariedade do art. 11.
+> - [[P2 - Legislação Aduaneira#Importação por conta e ordem × por encomenda]]: o regime aduaneiro geral da conta e ordem.
+
+### CIDE-Combustíveis: repasse trimestral, cronograma do TCU, programa de trabalho e frota rodante (Lei 10.336, arts. 1º-A e 1º-B)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Repasse (art. 1º-A, § 1º — só pela lei):** entregue pela União aos Estados e DF <mark>trimestralmente</mark>, até o **8º dia útil** do mês subsequente ao encerramento de cada trimestre, em **conta vinculada** no Banco do Brasil (ou outra instituição indicada pelo Executivo federal).
+- **Cronograma do TCU (art. 1º-A, § 4º):** **(I)** até o último dia útil de **janeiro**, DNIT, ANP e IBGE enviam os dados ao TCU; **(II)** até **15 de fevereiro**, o TCU publica os percentuais individuais; **(III)** até o último dia útil de **março**, o TCU republica após recursos dos Estados/DF (§§ 5º–6º).
+- **Programa de trabalho e controle (art. 1º-A, §§ 7º a 15):** Estados/DF enviam programa de trabalho ao Ministério dos Transportes até o último dia útil de **outubro** (§ 7º); o Ministério publica no DOU até o último dia útil do ano (§ 8º, I) e alterações em até 15 dias (§ 8º, II). É <mark>vedada alteração para convalidar ato já praticado</mark> em desacordo (§ 9º). Saques exigem previsão na **LOA** estadual/distrital (§ 10); descumprimento permite ao Executivo federal **suspender saques** da conta vinculada até regularização (§ 13). Relatório de execução até o último dia útil de **fevereiro** (§ 11).
+- **Infraestrutura fixa ou rodante (art. 1º-A, § 16, redação Lei 14.440/2022):** os programas de infraestrutura de transportes abrangem projetos de <mark>infraestrutura fixa ou rodante, incluídos os de renovação de frota circulante</mark>.
+- **Municípios (art. 1º-B, §§ 1º a 5º):** percentuais calculados pelo **TCU** (§ 2º); saques condicionados à inclusão na **LOA municipal** (§ 4º); aplicam-se os §§ 14 e 15 do art. 1º-A (§ 5º). *(Todos os parágrafos do art. 1º-A estão marcados "Vide ADIN 5628" no Planalto.)*
+
+> [!quote]- Texto literal: Lei 10.336/2001, art. 1º-A, §§ 1º, 4º, 9º, 10, 13 e 16, e art. 1º-B, §§ 1º e 2º (Planalto, vigente)
+> **Art. 1º-A** (...)
+> § 1o Os recursos serão distribuídos pela União aos Estados e ao Distrito Federal, trimestralmente, até o 8o (oitavo) dia útil do mês subseqüente ao do encerramento de cada trimestre, mediante crédito em conta vinculada aberta para essa finalidade no Banco do Brasil S.A. ou em outra instituição financeira que venha a ser indicada pelo Poder Executivo federal. (Incluído pela Lei nº 10.866, de 2004) (Vide ADIN 5628)
+> § 4o A partir do exercício de 2005, os percentuais individuais de participação dos Estados e do Distrito Federal serão calculados pelo Tribunal de Contas da União na forma do § 2o deste artigo, com base nas estatísticas referentes ao ano imediatamente anterior, observado o seguinte cronograma: (Incluído pela Lei nº 10.866, de 2004) (Vide ADIN 5628)
+> I – até o último dia útil de janeiro, os órgãos indicados nos incisos I a III do § 2o deste artigo enviarão as informações necessárias ao Tribunal de Contas da União; (Incluído pela Lei nº 10.866, de 2004) (Vide ADIN 5628)
+> II – até 15 de fevereiro, o Tribunal de Contas da União publicará os percentuais individuais de que trata o caput deste parágrafo; (Incluído pela Lei nº 10.866, de 2004) (Vide ADIN 5628)
+> III – até o último dia útil de março, o Tribunal de Contas da União republicará os percentuais com as eventuais alterações decorrentes da aceitação do recurso a que se refere o § 5o deste artigo. (Incluído pela Lei nº 10.866, de 2004) (Vide ADIN 5628)
+> § 9o É vedada a alteração que implique convalidação de ato já praticado em desacordo com o programa de trabalho vigente. (Incluído pela Lei nº 10.866, de 2004) (Vide ADIN 5628)
+> § 10. Os saques das contas vinculadas referidas no § 1o deste artigo ficam condicionados à inclusão das receitas e à previsão das despesas na lei orçamentária estadual ou do Distrito Federal e limitados ao pagamento das despesas constantes dos programas de trabalho referidos no § 7o deste artigo. (Incluído pela Lei nº 10.866, de 2004) (Vide ADIN 5628)
+> § 13. No caso de descumprimento do programa de trabalho a que se refere o § 7o deste artigo, o Poder Executivo federal poderá determinar à instituição financeira referida no § 1o deste artigo a suspensão do saque dos valores da conta vinculada da respectiva unidade da federação até a regularização da pendência. (Incluído pela Lei nº 10.866, de 2004) (Vide ADIN 5628)
+> § 16. Os programas de infraestrutura de que tratam o caput deste artigo e o inciso III do § 1º do art. 1º desta Lei compreenderão projetos de infraestrutura fixa ou rodante, incluídos os de renovação de frota circulante. (Redação dada pela Lei nº 14.440, de 2022)
+> 
+> **Art. 1º-B** (...)
+> § 1o Enquanto não for sancionada a lei federal a que se refere o art. 159, § 4o, da Constituição Federal, a distribuição entre os Municípios observará os seguintes critérios: (Incluído pela Lei nº 10.866, de 2004)
+> I – 50% (cinqüenta por cento) proporcionalmente aos mesmos critérios previstos na regulamentação da distribuição dos recursos do Fundo de que tratam os arts. 159, I, b, e 161, II, da Constituição Federal; e (Incluído pela Lei nº 10.866, de 2004)
+> II – 50% (cinqüenta por cento) proporcionalmente à população, conforme apurada pela Fundação Instituto Brasileiro de Geografia e Estatística – IBGE. (Incluído pela Lei nº 10.866, de 2004)
+> § 2o Os percentuais individuais de participação dos Municípios serão calculados pelo Tribunal de Contas da União na forma do § 1o deste artigo, observado, no que couber, o disposto nos §§ 4o, 5o e 6o do art. 1o-A desta Lei. (Incluído pela Lei nº 10.866, de 2004)
+
+> [!info]- Ponte
+> - [[#CIDE-Combustíveis: repartição — 29% aos Estados e 7,25% aos Municípios (CF, art. 159, III e § 4º; Lei 10.336, arts. 1º-A e 1º-B)]]: os percentuais (29% / 7,25%) e os quatro critérios (40/30/20/10).
+
+### CIDE-Remessas: IRRF correlato, trânsito orçamentário e piso regional de 30% (Lei 10.168/2000, arts. 2º-A, 2º-B, 4º e 6º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **IRRF reduzido a 15% (art. 2º-A — só pela lei):** reduz para <mark>15%</mark> (desde 1º/1/2002) a alíquota do IRRF sobre remessas ao exterior por **serviços de assistência administrativa e semelhantes**.
+- **Não incidência do IRRF em cursos para servidores (art. 2º-B):** espelho da exceção da CIDE (art. 2º, § 6º) — o IRRF **não incide** sobre remessas ao exterior feitas por órgãos/entidades da administração direta, autárquica e fundacional (União, Estados, DF e Municípios) a instituições de ensino e pesquisa para cursos/treinamento de servidores civis ou militares.
+- **Transita pelo orçamento (art. 4º, caput e §§ 1º e 2º):** recolhida ao Tesouro Nacional e destinada ao **FNDCT** em programação específica; o Executivo <mark>inclui os recursos na proposta de LOA</mark> (CF, art. 165, § 5º — cobrado na FGV 2022, TCE-ES, distratora "não transita pelo orçamento").
+- **Piso regional (art. 6º):** no mínimo <mark>30%</mark> do total arrecadado com a CIDE-Remessas deve ser aplicado em fomento à capacitação tecnológica e pesquisa nas regiões **Norte, Nordeste e Centro-Oeste**.
+
+> [!quote]- Texto literal: Lei 10.168/2000, arts. 2º-A, 2º-B, 4º e 6º (Planalto, vigente)
+> Art. 2o-A. Fica reduzida para 15% (quinze por cento), a partir de 1o de janeiro de 2002, a alíquota do imposto de renda na fonte incidente sobre as importâncias pagas, creditadas, entregues, empregadas ou remetidas ao exterior a título de remuneração de serviços de assistência administrativa e semelhantes. (Incluído pela Lei nº 10.332, de 2001)
+> Art. 2o-B. O imposto sobre a renda na fonte não incidirá sobre as importâncias pagas, creditadas, entregues, empregadas ou remetidas ao exterior por órgãos ou entidades da administração direta, autárquica e fundacional da União, dos Estados, do Distrito Federal e dos Municípios, em razão de despesas contratuais com instituições de ensino e pesquisa relacionadas à participação em cursos ou atividades de treinamento ou qualificação profissional de servidores civis ou militares do respectivo ente estatal, órgão ou entidade. (Incluído pela Lei nº 12.402, de 2011) (Produção de efeito)
+> Art. 4o A contribuição de que trata o art. 2o será recolhida ao Tesouro Nacional e destinada ao Fundo Nacional de Desenvolvimento Científico e Tecnológico – FNDCT, criado pelo Decreto-Lei no 719, de 31 de julho de 1969, e restabelecido pela Lei no 8.172, de 18 de janeiro de 1991.
+> § 1o Os recursos destinados ao FNDCT serão alocados em categoria de programação específica e administrados conforme o disposto no regulamento.
+> § 2o Para fins do disposto no § 5o do art. 165 da Constituição Federal, o Poder Executivo incluirá na proposta de lei orçamentária anual os recursos de que trata o caput deste artigo.
+> Art. 6o Do total dos recursos a que se refere o art. 2o, trinta por cento, no mínimo, serão aplicados em programas de fomento à capacitação tecnológica e ao amparo à pesquisa científica e ao desenvolvimento tecnológico nas regiões Norte, Nordeste e Centro-Oeste.
+
+> [!info]- Ponte
+> - [[#CIDE-Remessas: royalties, tecnologia e serviços técnicos do exterior (Lei 10.168/2000, arts. 2º a 4º)]]: contribuinte, fatos geradores, software, alíquota de 10% e a exceção paralela do art. 2º, § 6º.
+
+> [!example]- Cobrado em prova (PDF 15, p. 16–27)
+> - **FGV 2023, RFB (Analista Tributário) (p. 16–17):** CIDE-Combustíveis tem alíquotas em **unidades de medida** (m³ e tonelada, gab. A); distratoras erram ao tirar o álcool do FG (art. 3º, VI), admitir **formulador PF** (art. 2º, p. u., só PJ), negar integração à **receita bruta** (art. 5º, § 7º) e pôr pagamento na **entrega** (é no registro da DI, art. 6º) → [[#CIDE-Combustíveis: contribuintes, fatos geradores e exportação (Lei 10.336, arts. 2º e 3º)]], [[#CIDE-Combustíveis: base de cálculo, alíquotas específicas, redução e restabelecimento (Lei 10.336, arts. 4º, 5º e 9º; Decreto 5.060/2004)]] e [[#CIDE-Combustíveis: não cumulatividade, dedução de PIS/Cofins, pagamento e administração (Lei 10.336, arts. 5º, § 7º, 6º a 8º e 13)]].
+> - **FGV 2023, RFB (Auditor-Fiscal, Q41) (p. 18–19):** não incide sobre receitas de **exportação de álcool** (gab. D); distratoras erram no importador PF, na ANP, em *ad valorem* e em negar restabelecimento → ver o callout da Q41 abaixo.
+> - **CESGRANRIO 2023, Transpetro (×2, p. 19–21):** (1) não incide sobre **exportação de álcool** (gab. C); (2) contribuintes = **importador, formulador e produtor** (gab. E) → [[#CIDE-Combustíveis: contribuintes, fatos geradores e exportação (Lei 10.336, arts. 2º e 3º)]].
+> - **VUNESP 2023, Câmara de Bady Bassit (p. 17–18):** parcela da CIDE-Combustíveis dos Municípios classifica-se como **receita de transferências** (gab. D) → [[#CIDE-Combustíveis: repartição — 29% aos Estados e 7,25% aos Municípios (CF, art. 159, III e § 4º; Lei 10.336, arts. 1º-A e 1º-B)]].
+> - **MP-TCDF 2021 (Procurador) (p. 24):** negar diferenciação de alíquotas por produto ou uso → **Errado** (CF, art. 177, § 4º, I, "a") → [[#CIDE-Combustíveis: base constitucional, princípios e destinação (CF, arts. 149, §§ 2º a 4º, e 177, § 4º; Lei 10.336, art. 1º)]].
+> - **FGV 2023, RFB (Analista Tributário) (p. 21–22):** **CIDE-Remessas** (Lei 10.168/2000) não incide sobre licença/comercialização de **software**, salvo transferência de tecnologia (gab. E, art. 2º, § 1º-A); distratoras trocam PJ por PF, cobram de autarquia municipal em curso no exterior (art. 2º, § 6º), entregam a fiscalização à **FINEP** (é RFB, art. 3º) e aplicam subsidiariamente a CIDE-Combustíveis (é a legislação do **IR**, art. 3º, p. u.) → [[#CIDE-Remessas: royalties, tecnologia e serviços técnicos do exterior (Lei 10.168/2000, arts. 2º a 4º)]].
+> - **FGV 2022, TCE-ES (Auditor de Controle Externo) (p. 23–24):** CIDE incide sobre exploração de **patentes e uso de marcas** (gab. A, Lei 10.168, art. 2º, § 1º); distratoras negam incidência na importação (CF, art. 149, § 2º, II), dizem que **não transita pelo orçamento** (Lei 10.168, art. 4º, § 2º), confundem com contribuição corporativa e dizem ser exclusivamente *ad valorem* → [[#CIDE-Remessas: royalties, tecnologia e serviços técnicos do exterior (Lei 10.168/2000, arts. 2º a 4º)]] e [[#CIDE-Remessas: IRRF correlato, trânsito orçamentário e piso regional de 30% (Lei 10.168/2000, arts. 2º-A, 2º-B, 4º e 6º)]].
+> - **Inéditas LDI 2026 (7 itens, p. 24–27):** CF não veda importação nem impõe seletividade (Errado); alíquotas da CIDE-Combustíveis são específicas (Certo); dedução de PIS/Cofins não cabe mais pelo Decreto 5.060, art. 2º (Errado); CIDE-Remessas só incide sobre software com transferência de tecnologia (Errado / Certo); alíquotas **podem** — não devem — ser diferenciadas (Errado); recursos não se vinculam **apenas** a projetos ambientais (Errado). ⚠️ *Erros de citação no PDF:* duas inéditas escrevem "Lei 10.226/2001" (o certo é **10.336/2001**) e duas escrevem "Lei 10.168/01" (o certo é **2000**). O PDF 15 não trouxe nenhuma questão comentada de **CSLL**.
+
 > [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q41 (gab. D · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Trecho usado:** [[#CIDE-Combustíveis: contribuintes, fatos geradores e exportação (Lei 10.336, arts. 2º e 3º)]] (art. 3º, § 2º, e CF, art. 149, § 2º, I: não incide sobre receitas de exportação, inclusive de álcool etílico combustível)
 > **Como cobrou:** literalidade — CIDE-Combustíveis (Lei 10.336/2001); a certa é "(D) Tal CIDE não incide sobre as receitas de exportação, para o exterior, de álcool etílico combustível."
-> **Lastro:** PDF p. 12 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q41]]
+> **A armadilha:** (A) exclui o importador PF (é contribuinte, art. 2º) → [[#CIDE-Combustíveis: contribuintes, fatos geradores e exportação (Lei 10.336, arts. 2º e 3º)]]; (B) dá a administração à ANP (é da RFB, art. 13) → [[#CIDE-Combustíveis: não cumulatividade, dedução de PIS/Cofins, pagamento e administração (Lei 10.336, arts. 5º, § 7º, 6º a 8º e 13)]]; (C) chama as alíquotas de *ad valorem* (são específicas, art. 5º) e (E) nega o restabelecimento por decreto (CF, art. 177, § 4º, I, "b"; Lei 10.336, art. 9º) → [[#CIDE-Combustíveis: base de cálculo, alíquotas específicas, redução e restabelecimento (Lei 10.336, arts. 4º, 5º e 9º; Decreto 5.060/2004)]].
+> **Lastro:** PDF 15, p. 18–19 · Lei 10.336/2001, arts. 2º, 3º, § 2º, 5º, 9º e 13 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q41]]
 
 ## CSLL
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
-- Ficha RFB/FGV (`nao-lido`): [[08 - CIDE-Combustíveis e CSLL]]
+- Ficha RFB/FGV (`fichado`): [[08 - CIDE-Combustíveis e CSLL]]
 
 ### CSLL: base constitucional, princípios, contribuintes e imunidades (CF, art. 195, I, c, §§ 6º e 7º; Lei 7.689/1988, arts. 1º, 4º e 6º)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -7368,10 +7491,880 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > - [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]]: a lista completa do art. 1º, § 1º, da LC 105 (incisos I a XIII), à qual o art. 3º remete.
 > - [[#IRPJ: lucro presumido — base de cálculo, percentuais e acréscimo da LC 224/2025 (RIR/2018, arts. 591, 592 e 595; LC 224/2025, art. 4º, §§ 4º e 5º)]]: a LC 224 também mexeu no presumido.
 
+### CSLL: ajustes legais do resultado, eventos societários e disciplina da Lei 9.430 (Lei 7.689/1988, arts. 2º, § 1º, e 5º, § 2º; Lei 9.430/1996, arts. 28 a 30)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Eventos societários e encerramento (Lei 7.689, art. 2º, § 1º, "b", e art. 5º, § 2º — só pela lei):** na **incorporação, fusão, cisão ou encerramento de atividades**, a base de cálculo é o resultado apurado no **respectivo balanço**, com pagamento até o <mark>último dia útil do mês subsequente</mark> ao evento.
+- **Ajustes expressos do resultado comercial (Lei 7.689, art. 2º, § 1º, "c"):**
+
+| Ajuste | Itens expressos no art. 2º, § 1º, "c" |
+| --- | --- |
+| **Adições (1 a 3)** | (1) resultado **negativo** do MEP; (2) baixa de **reserva de reavaliação** não computada no resultado; (3) **provisões não dedutíveis** do lucro real, <mark>exceto a provisão para o IR</mark> |
+| **Exclusões (4 a 6)** | (4) resultado **positivo** do MEP; (5) **lucros e dividendos** de participações em PJ domiciliadas no Brasil computados como receita (redação Lei 12.973/2014); (6) baixa de provisões anteriormente adicionadas pelo item 3 |
+
+- **Extensão das normas do IRPJ (Lei 9.430/1996, art. 28):** aplicam-se à apuração da base e ao pagamento da CSLL as normas vigentes e as correspondentes aos **arts. 1º a 3º, 5º a 14, 17 a 24-B, 26, 55 e 71** da Lei 9.430.
+- **Presumido, arbitrado e sem escrituração (Lei 9.430, art. 29):** base = **(I)** percentuais do art. 20 da Lei 9.249 + **(II)** ganhos de capital, rendimentos e ganhos líquidos de aplicações financeiras, demais receitas e resultados positivos fora do inciso I, com os respectivos valores do <mark>ajuste a valor presente</mark> (Lei 6.404, art. 183, VIII — redação Lei 12.973/2014).
+- **Pagamento mensal estimado (Lei 9.430, art. 30):** a PJ que opta pela estimativa mensal do IRPJ (art. 2º) fica **automaticamente** sujeita à estimativa mensal da CSLL, calculada pela alíquota sobre a base do art. 29.
+- **Contexto histórico da Lei 7.689:** os arts. 5º (caput, §§ 1º e 3º–5º, em OTN/cruzados) e 7º–11 contêm normas transitórias/históricas de 1988–1989; o **art. 8º** (que mandava cobrar já sobre o lucro encerrado em 31/12/1988) teve a execução suspensa pela **Resolução SF 11/1995** (ADI 15).
+
+> [!quote]- Texto literal: Lei 7.689/1988, arts. 2º, § 1º, e 5º, § 2º; Lei 9.430/1996, arts. 28 a 30 (Planalto, vigente)
+> **Lei 7.689, art. 2º** (...)
+> § 1º Para efeito do disposto neste artigo:
+> a) será considerado o resultado do período-base encerrado em 31 de dezembro de cada ano;
+> b) no caso de incorporação, fusão, cisão ou encerramento de atividades, a base de cálculo é o resultado apurado no respectivo balanço;
+> c ) o resultado do período-base, apurado com observância da legislação comercial, será ajustado pela: (Redação dada pela Lei nº 8.034, de 1990)
+> 1 - adição do resultado negativo da avaliação de investimentos pelo valor de patrimônio líquido; (Redação dada pela Lei nº 8.034, de 1990)
+> 2 - adição do valor de reserva de reavaliação, baixada durante o período-base, cuja contrapartida não tenha sido computada no resultado do período-base; (Redação dada pela Lei nº 8.034, de 1990)
+> 3 - adição do valor das provisões não dedutíveis da determinação do lucro real, exceto a provisão para o Imposto de Renda; (Redação dada pela Lei nº 8.034, de 1990)
+> 4 - exclusão do resultado positivo da avaliação de investimentos pelo valor de patrimônio líquido; (Redação dada pela Lei nº 8.034, de 1990)
+> 5 - exclusão dos lucros e dividendos derivados de participações societárias em pessoas jurídicas domiciliadas no Brasil que tenham sido computados como receita; (Redação dada pela Lei nº 12.973, de 2014) (Vigência)
+> 6 - exclusão do valor, corrigido monetariamente, das provisões adicionadas na forma do item 3, que tenham sido baixadas no curso de período-base. (Incluído pela Lei nº 8.034, de 1990)
+> **Art. 5º** (...)
+> § 2º No caso do art. 2º, § 1º, alínea b, a contribuição social deverá ser paga até o último dia útil do mês subseqüente ao da incorporação, fusão, cisão ou encerramento de atividades.
+> 
+> **Lei 9.430**
+> Art. 28. Aplicam-se à apuração da base de cálculo e ao pagamento da contribuição social sobre o lucro líquido as normas da legislação vigente e as correspondentes aos arts. 1o a 3o, 5o a 14, 17 a 24-B, 26, 55 e 71. (Redação dada pela Lei nº 12.715, de 2012)
+> Art. 29. A base de cálculo da contribuição social sobre o lucro líquido, devida pelas pessoas jurídicas tributadas com base no lucro presumido ou arbitrado e pelas demais empresas dispensadas de escrituração contábil, corresponderá à soma dos valores:
+> I - de que trata o art. 20 da Lei nº 9.249, de 26 de dezembro de 1995;
+> II - os ganhos de capital, os rendimentos e ganhos líquidos auferidos em aplicações financeiras, as demais receitas, os resultados positivos decorrentes de receitas não abrangidas pela inciso I do caput, com os respectivos valores decorrentes do ajuste a valor presente de que trata o inciso VIII do caput do art. 183 da Lei nº 6.404, de 15 de dezembro de 1976, e demais valores determinados nesta Lei, auferidos naquele mesmo período. (Redação dada pela Lei nº 12.973, de 2014) (Vigência)
+> Art. 30. A pessoa jurídica que houver optado pela pagamento do imposto de renda na forma do art. 2º fica, também, sujeita ao pagamento mensal da contribuição social sobre o lucro líquido, determinada mediante a aplicação da alíquota a que estiver sujeita sobre a base de cálculo apurada na forma dos incisos I e II do artigo anterior.
+
+> [!tip]- Lupa: por que a provisão do IR fica fora da adição do item 3
+> **A ideia em uma frase:** você só adiciona o que já reduziu o lucro de partida; a base da CSLL já começa **antes** da provisão do IR.
+> **O passo a passo:** (1) o caput do art. 2º parte do resultado **antes da provisão para o IR**; (2) outras provisões não dedutíveis do lucro real (que já baixaram o lucro contábil) precisam ser somadas de volta (item 3); (3) se você também adicionasse a provisão do IR, estaria somando algo que nunca foi subtraído (*exemplo ilustrativo (sem lastro):* LAIR de R$ 200 mil e provisão não dedutível de R$ 20 mil já lançada como despesa → parte de R$ 200 mil e soma só os R$ 20 mil = R$ 220 mil; a provisão de IR não entra na conta). (4) Quando a provisão adicionada é revertida/baixada depois, exclui-se pelo item 6.
+> **O erro clássico:** achar que o item 3 torna a provisão do IR "dedutível" da CSLL, ou confundir com a **própria CSLL** (que é indedutível do IRPJ e de si mesma pela Lei 9.316, art. 1º).
+
+> [!info]- Ponte
+> - [[#CSLL: base de cálculo — lucro real, base negativa, presumido e arbitrado (Lei 7.689/1988, art. 2º; Lei 9.065/1995, arts. 15 e 16; Lei 9.249/1995, art. 20; LC 224/2025; LC 239/2026)]]: o caput do art. 2º, os percentuais do art. 20 da Lei 9.249 e o acréscimo das LCs 224 e 239.
+> - [[#IRPJ: investimentos avaliados pelo MEP — desdobramento do custo, ajustes e baixa (RIR/2018, arts. 420 a 426 e 507 a 509)]]: o mesmo tratamento neutro do resultado de MEP no IRPJ.
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q36 (gab. D · oficial)
+> **Trecho usado:** [[#CSLL: indedutibilidade e regras comuns ao IRPJ (Lei 9.316/1996, art. 1º; RE 582.525; Lei 8.981/1995, art. 57; Lei 9.430/1996, art. 28)]] (Lei 9.316, art. 1º, e STF RE 582.525: a CSLL não perde a natureza de parcela do lucro por ser usada para pagar tributo)
+> **Como cobrou:** caso + jurisprudência — sociedade no lucro real questiona judicialmente a indedutibilidade da CSLL na base do IRPJ; a certa é "(D) é devida, pois o valor pago a título de CSLL, pela circunstância de ser utilizado para solver obrigação tributária, não perde a característica de corresponder à parte dos lucros ou da renda do contribuinte."
+> **A armadilha:** (A), (B) e (C) reproduzem as teses rejeitadas pelo STF no RE 582.525 (reserva de LC, capacidade contributiva e conceito constitucional de renda); (E) inventa lacuna legal, mas há vedação expressa na Lei 9.316/1996, art. 1º (e RIR/2018, art. 352, § 6º → [[#IRPJ: provisões, perdas no recebimento de créditos, tributos e multas (RIR/2018, arts. 339 a 352)]]).
+> **Lastro:** PDF 15, p. 12 e 14 · Lei 9.316/1996, art. 1º · RE 582.525 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q36]]
+
 ## PIS e COFINS
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-- Ficha RFB/FGV (`nao-lido`): [[09 - PIS e COFINS]]
+- Ficha RFB/FGV (`fichado`): [[09 - PIS e COFINS]]
+
+### PIS e COFINS: base constitucional, destino (art. 239), regimes, alíquotas e extinção pela CBS (CF, arts. 195 e 239; ADCT, art. 126)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Fontes da seguridade (CF, art. 195, p. 3–4):** (I) empregador/empresa (folha, **receita ou faturamento**, lucro); (II) trabalhador; (III) concursos de prognósticos; (IV) **importador** de bens ou serviços; (V) **CBS** (EC 132/2023). Novas fontes residuais (§ 4º) exigem **lei complementar**, não cumulatividade e fato gerador/base novos (art. 154, I).
+- **Lei ordinária (p. 4):** embora instituídas originalmente por LC (LC 7/1970, LC 8/1970 e LC 70/1991), PIS/PASEP e COFINS incidem sobre fontes previstas no próprio art. 195, podendo ser <mark>alteradas por lei ordinária</mark>.
+- **PIS/PASEP (CF, art. 239, p. 5–6):** PIS (LC 7/1970) e PASEP (LC 8/1970) foram unificados pela LC 26/1975. Financia o **seguro-desemprego**, outras ações da previdência social e o **abono anual de 1 salário mínimo** (§ 3º); no mínimo <mark>28%</mark> vão a programas de desenvolvimento econômico via **BNDES** (§ 1º, EC 103/2019).
+- ⚠️ **Divergência do PDF (p. 5) — EC 135/2024:** o PDF transcreve o texto antigo do art. 239, § 3º ("até dois salários mínimos"). Na CF vigente, o limite do abono é **2× o SM do ano-base para pagamento em 2025**, corrigido a partir de 2026 pelo **INPC**, com piso legal nunca inferior a <mark>1,5 salário mínimo</mark> (§ 3º-A).
+- **COFINS e tributo recuperado (p. 6):** instituída pela LC 70/1991 (substituiu o Finsocial). Pelo **ADI SRF 25/2003, art. 2º** (só pelo PDF), <mark>não incidem PIS/COFINS sobre valores recuperados a título de tributo pago indevidamente</mark>. Administração e fiscalização pela **RFB**.
+- **Regimes e alíquotas gerais (p. 4, 6 e 10):**
+
+| Regime | Regra geral de IRPJ | PIS/PASEP | COFINS | Crédito |
+| --- | --- | --- | --- | --- |
+| **Cumulativo** | Lucro Presumido ou Arbitrado | <mark>0,65%</mark> | <mark>3%</mark> | Não |
+| **Não cumulativo** | Lucro Real | <mark>1,65%</mark> | <mark>7,6%</mark> | Sim |
+| **PIS sobre folha** (MP 2.158-35, art. 13) | Entidades sem fins lucrativos listadas | <mark>1%</mark> (folha) | — (só receitas não próprias) | Não |
+
+- **Extinção pela Reforma Tributária (ADCT, art. 126, I e II, EC 132/2023, p. 4):** a partir de <mark>2027</mark>, entram a **CBS** (art. 195, V) e o **Imposto Seletivo** (art. 153, VIII), e são **extintas** as contribuições do art. 195, I, "b" e IV, e do art. 239 (PIS/PASEP, COFINS e importação), desde que instituída a CBS.
+
+> [!quote]- Texto literal: CF, arts. 195, caput, I, b, IV, V, §§ 4º e 12, e 239, caput, §§ 1º, 3º e 3º-A; ADCT, art. 126 (Planalto, vigente)
+> Art. 195. A seguridade social será financiada por toda a sociedade, de forma direta e indireta, nos termos da lei, mediante recursos provenientes dos orçamentos da União, dos Estados, do Distrito Federal e dos Municípios, e das seguintes contribuições sociais: (Vide Emenda Constitucional nº 20, de 1998)
+> I - do empregador, da empresa e da entidade a ela equiparada na forma da lei, incidentes sobre: (Redação dada pela Emenda Constitucional nº 20, de 1998)
+> b) a receita ou o faturamento; (Incluído pela Emenda Constitucional nº 20, de 1998) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+> IV - do importador de bens ou serviços do exterior, ou de quem a lei a ele equiparar. (Incluído pela Emenda Constitucional nº 42, de 19.12.2003) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+> V - sobre bens e serviços, nos termos de lei complementar. (Incluído pela Emenda Constitucional nº 132, de 2023) (Vide Lei Complementar nº 214, de 2026)
+> (...)
+> § 4º A lei poderá instituir outras fontes destinadas a garantir a manutenção ou expansão da seguridade social, obedecido o disposto no art. 154, I.
+> § 12. A lei definirá os setores de atividade econômica para os quais as contribuições incidentes na forma dos incisos I, b; e IV do capu t, serão não-cumulativas. (Incluído pela Emenda Constitucional nº 42, de 19.12.2003) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+> 
+> Art. 239. A arrecadação decorrente das contribuições para o Programa de Integração Social, criado pela Lei Complementar nº 7, de 7 de setembro de 1970, e para o Programa de Formação do Patrimônio do Servidor Público, criado pela Lei Complementar nº 8, de 3 de dezembro de 1970, passa, a partir da promulgação desta Constituição, a financiar, nos termos que a lei dispuser, o programa do seguro-desemprego, outras ações da previdência social e o abono de que trata o § 3º deste artigo. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+> § 1º Dos recursos mencionados no caput, no mínimo 28% (vinte e oito por cento) serão destinados para o financiamento de programas de desenvolvimento econômico, por meio do Banco Nacional de Desenvolvimento Econômico e Social, com critérios de remuneração que preservem o seu valor. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+> § 3º Aos empregados que percebam de empregadores que contribuem para o Programa de Integração Social ou para o Programa de Formação do Patrimônio do Servidor Público remuneração mensal de até 2 (duas) vezes o salário mínimo do ano-base para pagamento em 2025, corrigida, a partir de 2026, pela variação anual do Índice Nacional de Preços ao Consumidor (INPC), calculado e divulgado pela Fundação Instituto Brasileiro de Geografia e Estatística (IBGE), ou de outro índice que vier a substituí-lo, acumulada no segundo exercício anterior ao de pagamento do benefício, é assegurado o pagamento de 1 (um) salário mínimo anual, computado nesse valor o rendimento das contas individuais, no caso daqueles que já participavam dos referidos Programas, até a data de promulgação desta Constituição. (Redação dada pela Emenda Constitucional nº 135, de 2024)
+> § 3º-A. O limite para elegibilidade do benefício de que trata o § 3º deste artigo não será inferior ao valor equivalente ao salário mínimo do período trabalhado multiplicado pelo índice de 1,5 (um inteiro e cinco décimos). (Incluído pela Emenda Constitucional nº 135, de 2024)
+> 
+> **ADCT**
+> Art. 126. A partir de 2027: (Incluído pela Emenda Constitucional nº 132, de 2023)
+> I - serão cobrados:
+> a) a contribuição prevista no art. 195, V, da Constituição Federal; (Incluído pela Emenda Constitucional nº 132, de 2023)
+> b) o imposto previsto no art. 153, VIII, da Constituição Federal; (Incluído pela Emenda Constitucional nº 132, de 2023)
+> II - serão extintas as contribuições previstas no art. 195, I, "b", e IV, e a contribuição para o Programa de Integração Social de que trata o art. 239, todos da Constituição Federal, desde que instituída a contribuição referida na alínea "a" do inciso I; (Incluído pela Emenda Constitucional nº 132, de 2023)
+> III - o imposto previsto no art. 153, IV, da Constituição Federal: (Incluído pela Emenda Constitucional nº 132, de 2023)
+> a) terá suas alíquotas reduzidas a zero, exceto em relação aos produtos que tenham industrialização incentivada na Zona Franca de Manaus, conforme critérios estabelecidos em lei complementar; e (Incluído pela Emenda Constitucional nº 132, de 2023)
+> b) não incidirá de forma cumulativa com o imposto previsto no art. 153, VIII, da Constituição Federal. (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)]]: princípios constitucionais das contribuições sociais (noventena do § 6º, sem anterioridade anual).
+> - [[P2 - Reforma Tributária#CBS (art. 195, V e §§ 15 a 18)]]: a contribuição que substitui PIS e COFINS.
+> - [[P2 - Reforma Tributária#ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)]]: calendário da transição da EC 132/2023.
+
+### PIS e COFINS: fato gerador, base de cálculo (faturamento × total das receitas) e Tema 69 do STF (Lei 10.833, art. 1º; DL 1.598, art. 12)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Fato gerador (IN RFB 2.121/2022, art. 6º; Lei 10.833, art. 1º, p. 6–8):** no regime **não cumulativo**, auferir <mark>receita</mark> (total das receitas do mês, independentemente de denominação ou classificação contábil — alcança receitas financeiras e demais receitas); no regime **cumulativo**, auferir <mark>faturamento</mark> (receita bruta do art. 12 do DL 1.598/1977).
+- **Alargamento do conceito de receita bruta (DL 1.598/1977, art. 12, redação da Lei 12.973/2014, p. 10):** passou a abranger quatro parcelas: (I) venda de bens por conta própria; (II) prestação de serviços em geral; (III) resultado nas operações de conta alheia; e (IV) <mark>receitas da atividade ou objeto principal</mark> da PJ não compreendidas nos incisos I a III. ⚠️ *Erro de digitação no PDF (p. 10):* escreve "Lei 12.793/2014"; a lei correta é **12.973/2014**.
+- **EC 20/1998 (p. 8–9):** a redação original da CF previa só *faturamento*; a EC 20/1998 incluiu **receita ou faturamento** no art. 195, I, "b".
+- **Exclusão do ICMS da base — Tema 69 do STF (RE 574.706/PR, Pleno, 2017, p. 9):** <mark>o ICMS não compõe a base de cálculo para a incidência do PIS e da COFINS</mark> (o valor destacado no documento fiscal não constitui faturamento/receita da empresa; positivado na Lei 10.833, art. 1º, § 3º, XIII, pela Lei 14.592/2023).
+
+> [!quote]- Texto literal: Lei 10.833/2003, arts. 1º, caput e §§ 1º e 2º, e 2º, caput; DL 1.598/1977, art. 12 (redação da Lei 12.973/2014) (Planalto, vigente)
+> **Lei 10.833**
+> Art. 1o A Contribuição para o Financiamento da Seguridade Social - Cofins, com a incidência não cumulativa, incide sobre o total das receitas auferidas no mês pela pessoa jurídica, independentemente de sua denominação ou classificação contábil. (Redação dada pela Lei nº 12.973, de 2014) (Vigência) (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
+> § 1o Para efeito do disposto neste artigo, o total das receitas compreende a receita bruta de que trata o art. 12 do Decreto-Lei no 1.598, de 26 de dezembro de 1977, e todas as demais receitas auferidas pela pessoa jurídica com os seus respectivos valores decorrentes do ajuste a valor presente de que trata o inciso VIII do caput do art. 183 da Lei no 6.404, de 15 de dezembro de 1976. (Redação dada pela Lei nº 12.973, de 2014) (Vigência)
+> § 2o A base de cálculo da Cofins é o total das receitas auferidas pela pessoa jurídica, conforme definido no caput e no § 1o. (Redação dada pela Lei nº 12.973, de 2014) (Vigência)
+> Art. 2o Para determinação do valor da COFINS aplicar-se-á, sobre a base de cálculo apurada conforme o disposto no art. 1o, a alíquota de 7,6% (sete inteiros e seis décimos por cento). (Produção de efeito) (Vide Medida Provisória nº 497, de 2010) (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
+> 
+> **DL 1.598 (via Lei 12.973)**
+>  Art. 12. A receita bruta compreende:
+> I - o produto da venda de bens nas operações de conta própria;
+> II - o preço da prestação de serviços em geral;
+> III - o resultado auferido nas operações de conta alheia; e
+> IV - as receitas da atividade ou objeto principal da pessoa jurídica não compreendidas nos incisos I a III.
+
+> [!tip]- Lupa: faturamento (cumulativo) × total das receitas (não cumulativo)
+> **A ideia em uma frase:** no cumulativo a base se limita à **receita bruta da atividade** (art. 12 do DL 1.598); no não cumulativo a base abre para **todas as receitas** (inclusive financeiras e eventuais), ressalvadas as exclusões legais.
+> **O passo a passo:** (1) identifique o regime da PJ (presumido/exceção do art. 10 → cumulativo; lucro real fora do art. 10 → não cumulativo); (2) no cumulativo, tribute só as receitas do art. 12 do DL 1.598 (atividade/objeto principal); (3) no não cumulativo, parta do total de receitas do mês; (4) em ambos, tire o **ICMS destacado** (Tema 69 / art. 1º, § 3º, XIII) e as exclusões do art. 1º, § 3º.
+> **O erro clássico:** achar que o cumulativo ainda se restringe apenas à venda de bens e serviços (a Lei 12.973/2014 incluiu o inciso IV: demais receitas da atividade principal) ou incluir o ICMS na base.
+
+> [!info]- Ponte
+> - [[#PIS e COFINS: base constitucional, destino (art. 239), regimes, alíquotas e extinção pela CBS (CF, arts. 195 e 239; ADCT, art. 126)]]: alíquotas de 0,65%/3% e 1,65%/7,6% aplicadas sobre estas bases.
+
+### PIS e COFINS: exclusões gerais da base de cálculo — comuns e do regime não cumulativo (Lei 10.833, art. 1º, § 3º; IN RFB 2.121/2022, arts. 26 e 27)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Exclusões comuns aos dois regimes (IN RFB 2.121/2022, art. 26; Lei 10.833, art. 1º, § 3º, p. 10–12):**
+  - (I) vendas canceladas; (II) **devoluções de vendas** (no cumulativo — no não cumulativo geram crédito); (III) **descontos incondicionais** concedidos;
+  - (IV) reversões de provisões e (V) recuperações de créditos baixados como perda que **não representem ingresso de novas receitas**;
+  - (VI) receita da venda de bens do **ativo não circulante** classificado como investimento, imobilizado ou intangível;
+  - (VII) receita da PJ revendedora em mercadorias sujeitas à **substituição tributária** exigida da vendedora;
+  - (VIII) transferência onerosa de **créditos de ICMS de exportação** (LC 87/1996, art. 25, § 1º, II);
+  - (IX) receita de construção/ampliação de infraestrutura em **concessão de serviços públicos** com contrapartida em ativo intangível;
+  - (X) resultado positivo de **MEP** e **lucros/dividendos** de participações societárias computados como receita;
+  - (XI) receita financeira de **AVP** referente a receitas excluídas da base; e (XII) <mark>ICMS destacado no documento fiscal</mark> (Lei 10.833, art. 1º, § 3º, XIII, Lei 14.592/2023).
+- **Exclusões adicionais do regime não cumulativo (Lei 10.833, art. 1º, § 3º, VIII, XI e XII, p. 12):** (a) ganhos de avaliação a **valor justo**; (b) valor do IRPJ que deixar de ser pago por isenções/reduções do **lucro da exploração**; e (c) **prêmio na emissão de debêntures**.
+- ⚠️ **Divergência do PDF (p. 12) — subvenções para investimento revogadas:** o PDF ainda lista as *subvenções para investimento* como exclusão da base do regime não cumulativo (item II da redação original da IN 2.121). Na **Lei 10.833, art. 1º, § 3º, IX**, esse inciso foi <mark>revogado pela Lei 14.789/2023</mark> (novo regime de crédito fiscal de subvenções).
+
+> [!quote]- Texto literal: Lei 10.833/2003, art. 1º, § 3º (Planalto, vigente)
+> § 3o Não integram a base de cálculo a que se refere este artigo as receitas:
+> I - isentas ou não alcançadas pela incidência da contribuição ou sujeitas à alíquota 0 (zero);
+> II - de que trata o inciso IV do caput do art. 187 da Lei nº 6.404, de 15 de dezembro de 1976, decorrentes da venda de bens do ativo não circulante, classificado como investimento, imobilizado ou intangível; (Redação dada pela Lei nº 12.973, de 2014) (Vigência)
+> III - auferidas pela pessoa jurídica revendedora, na revenda de mercadorias em relação às quais a contribuição seja exigida da empresa vendedora, na condição de substituta tributária;
+> (Revogado pela Lei nº 11.727, de 2008)
+> V - referentes a:
+> a) vendas canceladas e aos descontos incondicionais concedidos;
+> b) reversões de provisões e recuperações de créditos baixados como perda que não representem ingresso de novas receitas, o resultado positivo da avaliação de investimentos pelo valor do patrimônio líquido e os lucros e dividendos derivados de participações societárias, que tenham sido computados como receita; (Redação dada pela Lei nº 12.973, de 2014) (Vigência)
+> VI - decorrentes de transferência onerosa a outros contribuintes do Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS de créditos de ICMS originados de operações de exportação, conforme o disposto no inciso II do § 1º do art. 25 da Lei Complementar no 87, de 13 de setembro de 1996. (Incluído pela Lei nº 11.945, de 2009). (Produção de efeito).
+> VII - financeiras decorrentes do ajuste a valor presente de que trata o inciso VIII do caput do art. 183 da Lei nº 6.404, de 15 de dezembro de 1976, referentes a receitas excluídas da base de cálculo da Cofins; (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+> VIII - relativas aos ganhos decorrentes de avaliação do ativo e passivo com base no valor justo; (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+> (Revogado Lei nº 14.789, de 2023) (Produção de efeitos)
+> X - reconhecidas pela construção, recuperação, reforma, ampliação ou melhoramento da infraestrutura, cuja contrapartida seja ativo intangível representativo de direito de exploração, no caso de contratos de concessão de serviços públicos; (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+> XI - relativas ao valor do imposto que deixar de ser pago em virtude das isenções e reduções de que tratam as alíneas “a”, “b”, “c” e “e” do § 1º do art. 19 do Decreto-Lei nº 1.598, de 26 de dezembro de 1977; (Redação dada pela Lei nº 14.592, de 2023)
+> XII - relativas ao prêmio na emissão de debêntures; e (Redação dada pela Lei nº 14.592, de 2023)
+> XIII - relativas ao valor do ICMS que tenha incidido sobre a operação. (Redação dada pela Lei nº 14.592, de 2023)
+
+> [!info]- Ponte
+> - [[#PIS e COFINS: fato gerador, base de cálculo (faturamento × total das receitas) e Tema 69 do STF (Lei 10.833, art. 1º; DL 1.598, art. 12)]]: a tese do Tema 69 (RE 574.706) positivada no inciso XIII.
+
+### PIS e COFINS: exclusões específicas por setor — cooperativas, saúde, publicidade, PPP, rede arrecadadora e contratos públicos (IN RFB 2.121/2022, arts. 28 a 37)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Quadro setorial (IN RFB 2.121/2022, arts. 28 a 37 — só pelo PDF, p. 13–20):**
+
+| Setor (IN 2.121) | O que pode excluir da base | Travas e pegadinhas |
+| --- | --- | --- |
+| **Transporte de carga** (art. 28) | **Vale-pedágio** (Lei 10.209/2001, art. 2º) | Exige destaque em campo específico no documento de transporte |
+| **Cooperativas — geral** (art. 29 / arts. 316–322) | Sobras destinadas ao **Fundo de Reserva** e ao **Fates** (excesso aproveitável nos meses seguintes) | <mark>Vedado excluir outros fundos</mark> (inclusive rotativos); **cooperativa de consumo** só usa exclusões gerais; usar a exclusão do Fates obriga ao **PIS-folha** concomitante |
+| **Cooperativas — modalidades** (p. 14–16) | Agropecuária (repasses/vendas/serviços a associados, sobras, custos agregados); eletrificação rural; crédito (ato cooperativo + exclusões de IF); transporte de cargas; médicos (mesmas de planos de saúde); radiotáxi e serviços culturais (música, cinema, letras, artes cênicas/plásticas) | Cada tipo tem rol próprio, sem prejuízo das exclusões gerais e do Fates |
+| **Agências de publicidade** (art. 30) | Valores pagos diretamente ou repassados a **rádio, TV, jornais e revistas** | Responsabilidade solidária pagadora + beneficiária pela comprovação; <mark>vedado crédito</mark> no não cumulativo sobre parcelas excluídas |
+| **Operadoras de planos de saúde** (art. 31) | Corresponsabilidades cedidas; provisões técnicas; indenizações pagas de eventos ocorridos (menos valores recebidos por transferência de responsabilidade) | Atendimento **eventual** a beneficiário de outra operadora **não** é evento (vedada exclusão e receita integra a base); bens para uso futuro só excluem quando destinados a uso/consumo |
+| **PPP** (art. 32) | Aporte de recursos do art. 6º, § 2º, da Lei 11.079/2004 (obras/bens reversíveis) | <mark>Diferimento</mark>: a parcela excluída é adicionada à base ao longo do prazo restante do contrato após o início do serviço |
+| **Rede arrecadadora de receitas federais (bancos)** (arts. 33–35) | Remuneração pelos serviços de arrecadação <mark>dividida por 0,04</mark>, **apenas da base da COFINS** | Substitui o pagamento de tarifas; excesso aproveita em meses seguintes; RFB informa até o **10º dia útil** via **DTE** |
+| **Alienação de participações societárias** (art. 36) | **Custo de aquisição** da participação (tributa só o ganho) | Desde que a receita já não tenha sido excluída pelo art. 26, VI (ANC) |
+| **Contratos com a Administração Pública** (art. 37) | Empreitada ou fornecimento a preço predeterminado a PJ de direito público/estatal: exclui a **parcela ainda não recebida** | Regime de caixa diferido para recebimentos públicos |
+
+> [!quote]- Texto literal: IN RFB 2.121/2022, arts. 28, 30, 31, caput, 32, caput, 33, caput, 36 e 37 (PDF 16, p. 13–20 — só pelo PDF)
+> Art. 28. Os valores recebidos a título de vale-pedágio pelas empresas transportadoras de carga podem ser excluídos da base de cálculo da Contribuição para o PIS/Pasep e da Cofins (Lei nº 10.209, de 2001, art. 2º).
+> Art. 30. As agências de publicidade e propaganda podem excluir da base de cálculo da Contribuição para o PIS/Pasep e da Cofins, as importâncias pagas diretamente ou repassadas a empresas de rádio, televisão, jornais e revistas, referentes aos serviços de propaganda e publicidade (...). § 2º É vedado à agência de publicidade e propaganda submetida ao regime de apuração não cumulativa (...) o aproveitamento de créditos em relação às parcelas excluídas (...).
+> Art. 31. As operadoras de planos de assistência à saúde podem excluir da base de cálculo da Contribuição para o PIS/Pasep e da Cofins os valores referentes: I - às corresponsabilidades cedidas; II - às parcelas das contraprestações pecuniárias destinadas à constituição de provisões técnicas; e III - às indenizações correspondentes aos eventos ocorridos, efetivamente pagos, subtraídas as importâncias recebidas a título de transferência de responsabilidades.
+> Art. 32. As pessoas jurídicas contratadas por meio de parceria público-privada no âmbito da Administração Pública poderão excluir da determinação da base de cálculo da Contribuição para o PIS/Pasep e da Cofins, o valor do aporte de recursos de que trata o § 2º do art. 6º, da Lei nº 11.079, de 30 de dezembro de 2004 (...).
+> Art. 33. As pessoas jurídicas que prestam serviços de arrecadação de receitas federais poderão excluir da base de cálculo da Cofins o valor a elas devido em cada período de apuração como remuneração por esses serviços dividido por 0,04 (quatro centésimos) (...).
+> Art. 36. A pessoa jurídica poderá excluir da base de cálculo da Contribuição para o PIS/Pasep e da Cofins incidentes sobre a receita decorrente da alienação de participação societária o valor despendido para aquisição dessa participação desde que a receita de alienação não tenha sido excluída da base de cálculo das mencionadas contribuições na forma prevista no inciso VI do art. 26 (...).
+> Art. 37. Na hipótese de construção por empreitada ou de fornecimento a preço predeterminado de bens ou serviços à pessoa jurídica de direito público, empresa pública, sociedade de economia mista ou suas subsidiárias, a pessoa jurídica contratada pode excluir da base de cálculo da Contribuição para o PIS/Pasep e da Cofins do mês do auferimento da receita o valor da parcela ainda não recebida nos termos do § 1º do art. 768.
+
+> [!info]- Ponte
+> - [[#PIS e COFINS: exclusões gerais da base de cálculo — comuns e do regime não cumulativo (Lei 10.833, art. 1º, § 3º; IN RFB 2.121/2022, arts. 26 e 27)]]: as exclusões gerais que convivem com estas exclusões setoriais.
+
+### PIS e COFINS: contribuintes, entidades sem fins lucrativos e confronto PIS-folha × COFINS sobre receitas não próprias (Lei 10.833, art. 10, IV; IN RFB 2.121/2022, arts. 7º, 125 e 146)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Regra geral (IN RFB 2.121/2022, art. 7º, p. 21):** são contribuintes sobre a receita/faturamento as **PJ de direito privado** e equiparadas pela legislação do IRPJ — incluindo empresas públicas, sociedades de economia mista e subsidiárias, sociedades civis de profissões regulamentadas, cooperativas, **(I)** comerciais exportadoras, **(II)** entidades em liquidação extrajudicial e falência (nas operações da fase de liquidação) e **(III)** **SCP**, recolhidas pelo <mark>sócio ostensivo</mark> (vedada a exclusão de valores devidos a sócios participantes). ⚠️ *Erro de remissão no PDF (p. 21):* cita "art. 6º" para contribuintes, mas art. 6º é fato gerador e **art. 7º** é contribuintes.
+- **Entidades que NÃO pagam PIS sobre receita/faturamento (pagam 1% sobre a folha — MP 2.158-35/2001, art. 13, p. 4, 21–22 e 27; ponto da Q39 da AFRFB 2023):**
+
+| Entidade (MP 2.158-35, art. 13) | PIS/PASEP | COFINS sobre receitas NÃO próprias (atividades próprias são isentas) |
+| --- | --- | --- |
+| **Imunes a impostos** (templos, partidos políticos, **sindicatos de trabalhadores**, instituições de educação/assistência social sem fins lucrativos do art. 12 da Lei 9.532) | <mark>1% sobre folha</mark> (não paga sobre receita) | **Regime cumulativo** (IN 2.121, art. 125, I; Lei 10.833, art. 10, IV) |
+| **Fundações públicas** instituídas/mantidas pelo Poder Público | <mark>1% sobre folha</mark> | **Regime cumulativo** (IN 2.121, art. 125, II) |
+| **Isentas / sem fins lucrativos**: filantrópicas, recreativas, culturais, científicas e associações (art. 15 da Lei 9.532); **sindicatos patronais** (exceto trabalhadores); **Serviços Sociais Autônomos (Sistema S — ex. Senac)**; **conselhos de fiscalização profissional**; **fundações privadas**; **OCB** e OECs | <mark>1% sobre folha</mark> (não paga sobre receita) | **Regime não cumulativo** (IN 2.121, art. 146; MP 2.158-35, art. 14, X) |
+| **Condomínios** de proprietários de imóveis residenciais ou comerciais | <mark>1% sobre folha</mark> (não paga sobre receita) | Fora dos arts. 125 e 146 (ver detalhe no Lote B — PIS-folha) |
+
+- ⚠️ **Erro de remissão no PDF (p. 27):** anuncia "art. 151, da IN RFB 2121/22" e transcreve o **art. 146**.
+
+> [!quote]- Texto literal: Lei 10.833/2003, art. 10, IV (Planalto, vigente) e IN RFB 2.121/2022, arts. 125 e 146 (PDF 16, p. 22 e 27 — só pelo PDF)
+> **Lei 10.833, art. 10.** Permanecem sujeitas às normas da legislação da COFINS, vigentes anteriormente a esta Lei (...): IV - as pessoas jurídicas imunes a impostos;
+> 
+> **IN RFB 2.121, art. 125.** São contribuintes da Cofins incidente sobre as receitas que não sejam decorrentes de atividades próprias, no regime de apuração cumulativa (...): I - as seguintes pessoas jurídicas imunes a impostos: a) templos de qualquer culto; b) partidos políticos; c) entidades sindicais dos trabalhadores, suas federações e confederações; e d) instituições de educação e de assistência social, sem fins lucrativos, a que se refere o art. 12 da Lei nº 9.532, de 1997; e II - fundações públicas instituídas ou mantidas pelo Poder Público. Parágrafo único. Nos termos do art. 8º, as pessoas jurídicas mencionadas neste artigo não são contribuintes da Contribuição para o PIS/Pasep incidente sobre a receita ou o faturamento (Medida Provisória nº 2.158-35, de 2001, art. 13).
+> **Art. 146.** São também contribuintes da Cofins incidente sobre as receitas que não sejam decorrentes de atividades próprias, no regime de apuração não cumulativa, sem prejuízo da isenção de Cofins de que trata os arts. 23 (...): I - instituições de caráter filantrópico, recreativo, cultural, científico e as associações, a que se refere o art. 15 da Lei nº 9.532, de 1997; II - sindicatos, federações e confederações, com exceção das entidades sindicais dos trabalhadores; III - serviços sociais autônomos, criados ou autorizados por lei; IV - conselhos de fiscalização de profissões regulamentadas; V - fundações de direito privado; e VI - OCB e as Organizações Estaduais de Cooperativas (...).
+
+> [!tip]- Lupa: o corte fino entre imunes (cumulativo) e isentas (não cumulativo) na COFINS
+> **A ideia em uma frase:** no **PIS**, os dez grupos do art. 13 da MP 2.158-35 ficam juntos na **folha (1%)**; na **COFINS sobre receitas não próprias**, eles se dividem pelo critério da **imunidade constitucional**.
+> **O passo a passo:** (1) pergunte primeiro: é PIS ou COFINS? Se for PIS sobre receita, **nenhum** dos dez grupos do art. 13 (incluindo Senac, sindicato patronal e condomínio — Q39 da AFRFB 2023) é contribuinte; (2) se for COFINS sobre receita **não própria**, cheque se a entidade é imune a impostos (art. 150, VI — templos, partidos, sindicato de **trabalhadores**, educação/assistência social) ou fundação pública → **cumulativo** (art. 125); (3) se for associação, sindicato **patronal**, Sistema S, conselho profissional, fundação privada ou OCB → **não cumulativo** (art. 146).
+> **O erro clássico:** colocar **sindicato de empregadores** junto com sindicato de trabalhadores na imunidade do art. 125, ou achar que Senac/condomínio pagam PIS sobre faturamento (Q39 da FGV 2023).
+
+> [!info]- Ponte
+> - [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q39]]: cobrou exatamente Senac, sindicato patronal e condomínio como **não** contribuintes do PIS-faturamento (gabarito A: N, N, N).
+
+### PIS e COFINS: sujeição ao regime cumulativo × não cumulativo, exceções por sujeito e por receita e regime de caixa (Lei 10.833, art. 10; IN RFB 2.121/2022, arts. 122 a 126 e 145 a 147)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Regra geral (Lei 10.833, art. 10, II; IN 2.121, arts. 122 e 145, p. 7, 22 e 26):** PJ no **lucro presumido ou arbitrado** → **cumulativo**; PJ no **lucro real** (inclusive **factoring**, obrigada ao lucro real — IN 2.121, art. 147, p. 27) → **não cumulativo** (salvo exceção legal). ⚠️ *Erro de remissão no PDF (p. 22):* anuncia "art. 118" e transcreve o **art. 122**.
+- **Exceções subjetivas (ficam no CUMULATIVO mesmo sendo Lucro Real — Lei 10.833, art. 10, I, III–VI; IN 2.121, art. 123, p. 7–8 e 23):**
+  - Bancos, caixas econômicas, agências de fomento, sociedades de crédito/financiamento/investimento, crédito imobiliário, corretoras e distribuidoras de TVM (<mark>exceto corretoras de seguro</mark>), *leasing*, cooperativas de crédito, seguradoras, capitalização, agentes autônomos, previdência complementar (aberta e fechada) e APE;
+  - Securitizadoras de créditos (imobiliários, financeiros e agrícolas), operadoras de **planos de saúde** e empresas de **vigilância e transporte de valores** (⚠️ o PDF cita a Lei 7.102/1983; a **Lei 10.833, art. 10, I**, na redação da **Lei 14.967/2024**, já remete ao *Estatuto da Segurança Privada e da Segurança das Instituições Financeiras*);
+  - **Sociedades cooperativas**, <mark>exceto as de produção agropecuária e as de consumo</mark>; optantes pelo Simples Nacional (art. 10, III); órgãos públicos e autarquias (art. 10, V).
+- **Exceções objetivas / por receita (ficam no CUMULATIVO quanto a essas receitas específicas — Lei 10.833, art. 10, VII–XXX; IN 2.121, art. 126, p. 24–25):** substituição tributária (contribuinte substituto); revenda de veículos usados; telecomunicações; jornais, periódicos e radiodifusão; CCEE; contratos anteriores a 31/10/2003 (consórcios/empreitadas/contratos públicos/imobiliário); transporte coletivo de passageiros (rodoviário, metroviário, ferroviário, aquaviário, aéreo doméstico e táxi aéreo); serviços hospitalares/clínicas/laboratórios; educação (infantil, fundamental, médio e superior); lojas francas; aviação agrícola; *call center*/telemarketing; **construção civil** (administração, empreitada ou subempreitada); parques temáticos, hotelaria e feiras/eventos; Correios; concessionárias de rodovias; agências de viagem; **serviços de informática / desenvolvimento e licenciamento de software**; pedra britada e areia; **alienação de participações societárias**.
+- ⚠️ **Fora do PDF (Lei 10.833, art. 10, § 2º):** a exceção cumulativa de software (inciso XXV) <mark>não alcança a comercialização, licenciamento ou cessão de direito de uso de software importado</mark>.
+- **Regime de caixa no cumulativo (p. 25–26):** a PJ optante pelo **lucro presumido** pode adotar o <mark>regime de caixa</mark> para PIS/COFINS cumulativos, **desde que** adote o mesmo critério para **IRPJ e CSLL**.
+
+> [!quote]- Texto literal: Lei 10.833/2003, art. 10, caput, I a VI, XX, XXV, XXX e § 2º (Planalto, vigente)
+> Art. 10. Permanecem sujeitas às normas da legislação da COFINS, vigentes anteriormente a esta Lei, não se lhes aplicando as disposições dos arts. 1o a 8o: (Produção de efeito) (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
+> I – as pessoas jurídicas referidas nos §§ 6º, 8º e 9º do art. 3º da Lei nº 9.718, de 27 de novembro de 1998, e na Lei que institui o Estatuto da Segurança Privada e da Segurança das Instituições Financeiras; (Redação dada pela Lei nº 14.967, de 2024)
+> II - as pessoas jurídicas tributadas pelo imposto de renda com base no lucro presumido ou arbitrado; (Vide Medida Provisória nº 497, de 2010)
+> III - as pessoas jurídicas optantes pelo SIMPLES;
+> IV - as pessoas jurídicas imunes a impostos;
+> V - os órgãos públicos, as autarquias e fundações públicas federais, estaduais e municipais, e as fundações cuja criação tenha sido autorizada por lei, referidas no art. 61 do Ato das Disposições Constitucionais Transitórias da Constituição;
+> VI - sociedades cooperativas, exceto as de produção agropecuária, sem prejuízo das deduções de que trata o art. 15 da Medida Provisória no 2.158-35, de 24 de agosto de 2001, e o art. 17 da Lei no 10.684, de 30 de maio de 2003, não lhes aplicando as disposições do § 7o do art. 3o das Leis nos 10.637, de 30 de dezembro de 2002, e 10.833, de 29 de dezembro de 2003, e as de consumo; (Redação dada pela Lei nº 10.865, de 2004)
+> (...)
+> XX - as receitas decorrentes da execução por administração, empreitada ou subempreitada, de obras de construção civil; (Redação dada pela Lei nº 13.043, de 2014) Vigência
+> (...)
+> XXV - as receitas auferidas por empresas de serviços de informática, decorrentes das atividades de desenvolvimento de software e o seu licenciamento ou cessão de direito de uso, bem como de análise, programação, instalação, configuração, assessoria, consultoria, suporte técnico e manutenção ou atualização de software, compreendidas ainda como softwares as páginas eletrônicas. (Incluído pela Lei nº 11.051, de 2004)
+> (...)
+> XXX - as receitas decorrentes da alienação de participações societárias. (Incluído pela Lei nº 13.043, de 2014) Vigência
+> (...)
+> § 2o O disposto no inciso XXV do caput deste artigo não alcança a comercialização, licenciamento ou cessão de direito de uso de software importado. (Incluído pela Lei nº 11.051, de 2004)
+
+> [!tip]- Lupa: exceção subjetiva × exceção objetiva (regime misto)
+> **A ideia em uma frase:** se a exceção é pelo **sujeito** (art. 10, I–VI), a PJ inteira fica no cumulativo; se é pela **receita** (art. 10, VII–XXX), uma PJ do lucro real pode ter **regime misto** (cumulativo nessa receita, não cumulativo nas outras).
+> **O passo a passo:** (1) cheque o IRPJ (presumido/arbitrado → tudo cumulativo); (2) se for lucro real, cheque se o **sujeito** está nos incisos I a VI (ex.: banco, plano de saúde, vigilância, cooperativa comum → tudo cumulativo; cuidado: **corretora de seguros**, **factoring**, **cooperativa de produção agropecuária** e **cooperativa de consumo** ficam no não cumulativo); (3) se o sujeito não saiu, cheque se a **receita** está nos incisos VII a XXX (ex.: hospital, escola, construção civil, software nacional → só essa receita vai ao cumulativo; **software importado** permanece no não cumulativo pelo § 2º).
+> **O erro clássico:** jogar **corretora de seguros**, **factoring** ou **software importado** no cumulativo, ou achar que cooperativa de consumo segue o regime cumulativo das cooperativas comuns.
+
+> [!info]- Ponte
+> - [[#IRPJ: lucro presumido — base de cálculo, percentuais e acréscimo da LC 224/2025 (RIR/2018, arts. 591, 592 e 595; LC 224/2025, art. 4º, §§ 4º e 5º)]]: a opção pelo lucro presumido (e pelo regime de caixa) puxa PIS/COFINS para o cumulativo.
+
+### PIS e COFINS: apuração mensal, prazo de recolhimento (25º dia) e dedução de retenções (Lei 10.833, art. 11; IN RFB 2.121/2022, arts. 113, 114 e 120)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Apuração (IN RFB 2.121/2022, art. 113, p. 27–28):** período <mark>mensal</mark>, considerando-se ocorrido o fato gerador no **último dia do mês** de referência (no não cumulativo, faz-se o encontro de débitos e créditos ao fim de cada mês).
+- **Prazo de pagamento (Lei 10.833, art. 11; IN 2.121, art. 114, p. 28–29):** até o <mark>25º dia do mês subsequente</mark> ao do fato gerador (ou ao da venda pelo substituto tributário). Se o dia 25 não for dia útil, o prazo é **antecipado** para o primeiro dia útil anterior (parágrafo único).
+- **Dedução de retenções na fonte (IN 2.121, art. 120, p. 28–29):** a PJ pode deduzir do valor a pagar as contribuições efetivamente retidas na fonte até o mês imediatamente anterior ao do vencimento.
+
+> [!quote]- Texto literal: Lei 10.833/2003, art. 11 (Planalto, vigente)
+> Art. 11. A contribuição de que trata o art. 1o desta Lei deverá ser paga até o 25o (vigésimo quinto) dia do mês subsequente ao de ocorrência do fato gerador. (Redação dada pela Lei nº 11.933, de 2007) (Produção de efeito) (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
+> Parágrafo único. Se o dia do vencimento de que trata o caput deste artigo não for dia útil, considerar-se-á antecipado o prazo para o primeiro dia útil que o anteceder. (Incluído pela Lei nº 11.933, de 2007)
+
+> [!info]- Ponte
+> - [[#IRRF: retenções na fonte]]: disciplina das retenções na fonte (ficha 10).
+
+### PIS e COFINS: créditos no regime não cumulativo — regras gerais, vedações, ICMS pós-Lei 14.592/2023 e manutenção (Lei 10.833, arts. 3º, §§ 1º a 3º e 10, e 13; Lei 11.033, art. 17)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Regras gerais (Lei 10.833, arts. 3º, §§ 3º e 10, e 13; IN RFB 2.121/2022, arts. 159 a 169, p. 29–33):**
+  - **Alíquotas do crédito:** <mark>1,65% (PIS)</mark> e <mark>7,6% (COFINS)</mark> sobre a base de aquisição/custo (método indireto subtrativo / base sobre base);
+  - **Aproveitamento:** crédito não usado no mês transfere-se aos meses seguintes; prescreve em **5 anos** (Decreto 20.910/1932, art. 1º); aproveitamento <mark>sem atualização monetária nem juros</mark> (Lei 10.833, art. 13); **não constitui receita** da PJ (art. 3º, § 10); exige escrituração **segregada** por natureza, origem e vinculação; regra geral serve só para desconto das próprias contribuições;
+  - **Origem no mercado interno (art. 3º, § 3º):** aplica-se exclusivamente a bens, serviços, custos e despesas adquiridos/pagos/creditados a <mark>PJ domiciliada no País</mark>. Versão de bens em **fusão, incorporação ou cisão** considera-se aquisição quando a sucedida teria direito ao crédito (Lei 10.865/2004, art. 30, p. 33).
+- **Vedações (Lei 10.833, art. 3º, § 2º; IN 2.121, arts. 160 e 170, p. 31–34):** não geram crédito: **(I)** <mark>mão de obra paga a pessoa física</mark>; **(II)** bens ou serviços **não sujeitos ao pagamento** das contribuições — *ressalva*: se adquiridos com **isenção** e posteriormente revendidos ou usados como insumo em saída **tributada**, geram crédito; **(III)** aquisições para revenda sujeitas à **substituição tributária**, à **tributação concentrada (monofásica)** (salvo entre fabricantes/importadores) ou de álcool por distribuidor/varejista/TRR; **(IV)** IPI incidente na venda pelo fornecedor, ICMS-ST e seguro/frete não sujeitos às contribuições. *(⚠️ Erro de digitação no PDF, p. 34: escreve "crédito de IPI" onde é PIS/COFINS.)*
+- ⚠️ **Divergência crítica do PDF (p. 34) — ICMS no crédito (Lei 14.592/2023):** o PDF (citando redação antiga do art. 171, II, da IN 2.121) afirma que o ICMS da venda pelo fornecedor entra na base do crédito. Na **Lei 10.833, art. 3º, § 2º, III** (incluído pela **Lei 14.592/2023**), <mark>não dará direito a crédito o valor do ICMS que tenha incidido sobre a operação de aquisição</mark>. Seguem incluídas as parcelas redutoras do **AVP** (Lei 10.833, art. 3º, § 25).
+- **Manutenção de créditos nas saídas desoneradas (Lei 11.033/2004, art. 17; IN 2.121, art. 172, p. 32):** vendas com **suspensão, isenção, alíquota zero ou não incidência** <mark>não impedem a manutenção</mark> pelo vendedor dos créditos regularmente apurados (oposto da regra geral do ICMS).
+
+> [!quote]- Texto literal: Lei 10.833/2003, arts. 3º, §§ 1º a 3º e 10, e 13 (Planalto, vigente)
+> **Art. 3º** (...)
+> § 1o Observado o disposto no § 15 deste artigo, o crédito será determinado mediante a aplicação da alíquota prevista no caput do art. 2o desta Lei sobre o valor: (Redação dada pela Lei nº 11.727, de 2008) (Produção de efeito)
+> I - dos itens mencionados nos incisos I e II do caput, adquiridos no mês;
+> II - dos itens mencionados nos incisos III a V e IX do caput, incorridos no mês;
+> III - dos encargos de depreciação e amortização dos bens mencionados nos incisos VI, VII e XI do caput, incorridos no mês; (Redação dada pela Lei nº 12.973, de 2014) (Vigência)
+> IV - dos bens mencionados no inciso VIII do caput, devolvidos no mês.
+> § 2o Não dará direito a crédito o valor: (Redação dada pela Lei nº 10.865, de 2004)
+> I - de mão de obra paga a pessoa física; (Redação dada pela Lei nº 14.592, de 2023)
+> II - da aquisição de bens ou serviços não sujeitos ao pagamento da contribuição, inclusive no caso de isenção, esse último quando revendidos ou utilizados como insumo em produtos ou serviços sujeitos à alíquota 0 (zero), isentos ou não alcançados pela contribuição; e (Redação dada pela Lei nº 14.592, de 2023)
+> III - do ICMS que tenha incidido sobre a operação de aquisição. (Incluído pela Lei nº 14.592, de 2023)
+> § 3o O direito ao crédito aplica-se, exclusivamente, em relação:
+> I - aos bens e serviços adquiridos de pessoa jurídica domiciliada no País;
+> II - aos custos e despesas incorridos, pagos ou creditados a pessoa jurídica domiciliada no País;
+> III - aos bens e serviços adquiridos e aos custos e despesas incorridos a partir do mês em que se iniciar a aplicação do disposto nesta Lei.
+> (...)
+> § 10. O valor dos créditos apurados de acordo com este artigo não constitui receita bruta da pessoa jurídica, servindo somente para dedução do valor devido da contribuição.
+> 
+> Art. 13. O aproveitamento de crédito na forma do § 4o do art. 3o, do art. 4o e dos §§ 1o e 2o do art. 6o, bem como do § 2o e inciso II do § 4o e § 5o do art. 12, não ensejará atualização monetária ou incidência de juros sobre os respectivos valores. (Produção de efeito) (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
+
+> [!tip]- Lupa: a matriz A → B → C da entrada e saída desonerada
+> **A ideia em uma frase:** no PIS/COFINS, saída desonerada **mantém** crédito; entrada não tributada **veda** crédito, salvo se houve **isenção** na entrada seguida de saída **tributada**.
+> **O passo a passo:** (1) A (não tributada) → B (não tributada) → C: **sem crédito** para B; (2) A (**isenta**) → B (**tributada**) → C: **há crédito** para B (art. 3º, § 2º, II); (3) A (**tributada**) → B (suspensão/isenção/alíquota zero/não incidência) → C: **mantém crédito** para B (Lei 11.033, art. 17).
+> **O erro clássico:** aplicar ao PIS/COFINS a lógica do ICMS (estornar crédito quando a saída é isenta), ou esquecer que a Lei 14.592/2023 tirou o **ICMS da aquisição** da base do crédito.
+
+> [!info]- Ponte
+> - [[#PIS e COFINS: exclusões gerais da base de cálculo — comuns e do regime não cumulativo (Lei 10.833, art. 1º, § 3º; IN RFB 2.121/2022, arts. 26 e 27)]]: a mesma Lei 14.592/2023 excluiu o ICMS do débito (art. 1º, § 3º, XIII) e do crédito (art. 3º, § 2º, III).
+
+### PIS e COFINS: créditos básicos — revenda, insumos (essencialidade e relevância) e estorno (Lei 10.833, art. 3º, I, II e § 13; IN RFB 2.121/2022, arts. 173 a 178)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Bens para revenda (Lei 10.833, art. 3º, I; IN 2.121, arts. 173–174, p. 35):** aquisições no mês; **seguro e frete na aquisição** suportados pelo comprador integram o valor de aquisição.
+- **Estorno obrigatório (art. 3º, § 13, p. 35–37):** devem ser estornados os créditos relativos a bens para revenda ou insumos que tenham sido <mark>furtados ou roubados, inutilizados ou deteriorados, destruídos em sinistro</mark>, ou empregados em produtos com a mesma destinação.
+- **Insumos — critério (art. 3º, II; IN 2.121, arts. 175–177, p. 35–41):** bens (inclusive **intangíveis**) e serviços considerados <mark>essenciais ou relevantes</mark> para a produção/fabricação de bens destinados à venda ou prestação de serviços, inclusive combustíveis e lubrificantes usados na produção de vapor ou geradores de energia elétrica produtiva (excluído o pagamento ao concessionário na intermediação/entrega de veículos 87.03 e 87.04).
+
+| **É insumo — gera crédito** (IN 2.121, art. 176, § 1º, e art. 177) | **NÃO é insumo — sem crédito** (IN 2.121, art. 176, § 2º, e art. 177, p. u.) |
+| --- | --- |
+| **Insumo do insumo** (etapa anterior) | Bens incluídos no **ativo imobilizado** (creditam via depreciação, não como insumo) |
+| **Embalagens de apresentação** (ex.: pacote do salgadinho) | **Embalagens de transporte** de produto acabado |
+| **Transporte de insumos e produtos em elaboração** em/entre estabelecimentos da PJ | **Transporte de produtos acabados** em/entre estabelecimentos da PJ |
+| **EPI** e bens/serviços exigidos por **norma legal ou infralegal** (mesmo após o processo produtivo) | Bens/serviços decorrentes de **acordo ou convenção coletiva** de trabalho |
+| **Vale-transporte** (parcela do empregador) e contratação de PJ para transporte da mão de obra produtiva (proporcional) | Alimentação, vestimenta, cursos, plano de saúde e seguro de vida da mão de obra (salvo regra específica de limpeza/conservação) |
+| **Moldes/modelos** não contabilizados no imobilizado; peças/manutenção que aumentem vida útil em **até 1 ano**; limpeza/dedetização de ativos produtivos; **testes de qualidade** antes da comercialização; subcontratação de parcela do serviço; frete/seguro na aquisição de insumos/imobilizado (mesmo desonerados) | Combustíveis/veículos administrativos, de vendas, cobrança ou entrega; inspeções regulares de imobilizado; auditoria/certificação; testes de qualidade no SAC/entrega; operações comerciais, administrativas, contábeis e jurídicas |
+
+- **Produtos monofásicos usados como insumo (IN 2.121, art. 178, p. 41):** a vedação do art. 160, I, não se aplica a produtos de tributação concentrada usados como insumo, desde que tenha havido pagamento das contribuições em etapa anterior.
+
+> [!quote]- Texto literal: Lei 10.833/2003, art. 3º, caput, I, II e § 13 (Planalto, vigente)
+> Art. 3o Do valor apurado na forma do art. 2o a pessoa jurídica poderá descontar créditos calculados em relação a: (Produção de efeito) (Vide Medida Provisória nº 497, de 2010) (Regulamento) (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
+> I - bens adquiridos para revenda, exceto em relação às mercadorias e aos produtos referidos: (Redação dada pela Lei nº 10.865, de 2004)
+> a) no inciso III do § 3o do art. 1o desta Lei; e (Redação dada pela Lei nº 11.727, de 2008) (Produção de efeitos)
+> b) nos §§ 1o e 1o-A do art. 2o desta Lei; (Redação dada pela lei nº 11.787, de 2008) (Vide Lei nº 9.718, de 1998)
+> II - bens e serviços, utilizados como insumo na prestação de serviços e na produção ou fabricação de bens ou produtos destinados à venda, inclusive combustíveis e lubrificantes, exceto em relação ao pagamento de que trata o art. 2o da Lei no 10.485, de 3 de julho de 2002, devido pelo fabricante ou importador, ao concessionário, pela intermediação ou entrega dos veículos classificados nas posições 87.03 e 87.04 da Tipi; (Redação dada pela Lei nº 10.865, de 2004)
+> (...)
+> § 13. Deverá ser estornado o crédito da COFINS relativo a bens adquiridos para revenda ou utilizados como insumos na prestação de serviços e na produção ou fabricação de bens ou produtos destinados à venda, que tenham sido furtados ou roubados, inutilizados ou deteriorados, destruídos em sinistro ou, ainda, empregados em outros produtos que tenham tido a mesma destinação. (Incluído pela Lei nº 10.865, de 2004)
+
+> [!tip]- Lupa: os quatro pares de confronto favoritos da banca em insumos
+> **A ideia em uma frase:** tudo o que toca o **processo produtivo** (ou decorre de **lei**) entra; o que é **pós-produção/comercial/administrativo** (ou decorre de **acordo coletivo**) sai.
+> **O passo a passo:** teste os 4 pares na prova: (1) embalagem de **apresentação** (sim) × **transporte** (não); (2) frete entre estabelecimentos de **insumo/em elaboração** (sim) × **produto acabado** (não); (3) exigência por **norma legal/infralegal** ou **EPI** (sim) × **acordo/convenção coletiva** (não); (4) **molde fora do imobilizado** (sim) × **no imobilizado** (não como insumo — vai para depreciação).
+> **O erro clássico:** trocar transporte de produto em elaboração por transporte de produto acabado, ou dar crédito para benefício previsto em convenção coletiva.
+
+> [!info]- Ponte
+> - [[#PIS e COFINS: créditos no regime não cumulativo — regras gerais, vedações, ICMS pós-Lei 14.592/2023 e manutenção (Lei 10.833, arts. 3º, §§ 1º a 3º e 10, e 13; Lei 11.033, art. 17)]]: regras gerais e alíquotas (1,65% / 7,6%) aplicadas a estas bases.
+
+### PIS e COFINS: créditos sobre ativo imobilizado, intangível, depreciação, arrendamento e demais despesas básicas (Lei 10.833, art. 3º, III a XI, §§ 14 e 16; IN RFB 2.121/2022, arts. 179 a 192)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Imobilizado e intangível (Lei 10.833, art. 3º, VI, VII e XI; IN 2.121, arts. 179–189, p. 41–47):** o crédito recai sobre os **encargos de depreciação ou amortização** incorridos no mês (taxas da RFB — IN 1.700/2017; seguro e frete na aquisição integram o custo; critério escolhido deve ser o mesmo para PIS e COFINS) de: **(I)** máquinas, equipamentos e bens do imobilizado para produção, prestação de serviços ou **locação a terceiros**; **(II)** edificações e benfeitorias em imóveis **próprios ou de terceiros** usados nas atividades; **(III)** **ativo intangível** adquirido para produção ou serviços.
+- **Opções aceleradas de crédito sobre imobilizado (irretratáveis no recolhimento):**
+
+| Bem do ativo imobilizado | Prazo opcional de apropriação | Restrições |
+| --- | --- | --- |
+| **Máquinas e equipamentos novos** (produção/serviços) | <mark>Imediato (integral)</mark> (Lei 11.774/2008) ou **48 meses (1/48)** (art. 3º, § 14) | A opção imediata exige bem **novo** e produção/serviços (não locação) |
+| **Edificações novas ou construídas** (produção/serviços) | <mark>24 meses (1/24)</mark> a partir da conclusão da obra (Lei 11.488/2007, art. 6º) | Exclui **terreno**, mão de obra PF e bens/serviços sem PIS/COFINS |
+| **Embalagens de vidro retornáveis** (TIPI 7010.90.21) | <mark>12 meses (1/12)</mark> (art. 3º, § 16) | Vedado para vasilhames usados ou reavaliação |
+
+- **Vedações no imobilizado (IN 2.121, arts. 180, 181 e 183, p. u., p. 42–44):** vedado crédito sobre **bens usados**, encargos de empréstimos capitalizados, custos de desmontagem/remoção/restauração, bem arrendado na **arrendatária** (e contratos assemelhados), ganhos/perdas de **valor justo**, **reavaliação** e **depreciação acelerada incentivada** do RIR/2018 (art. 324). Em **concessões de serviços públicos** (art. 189), o crédito sobre infraestrutura só é aproveitado à medida da amortização do intangível ou do recebimento do ativo financeiro.
+- **Arrendamento mercantil — arrendador × arrendatário (arts. 190 e 191, III, p. 47–48):** o **arrendador** pode creditar o custo de aquisição/construção proporcionalmente a cada contraprestação; o **arrendatário** não credita o bem no imobilizado, mas credita o valor das **contraprestações** pagas a PJ, <mark>exceto quando a arrendadora for optante pelo Simples Nacional</mark>.
+- **Demais créditos básicos (Lei 10.833, art. 3º, III, IV, V, VIII, IX e X; IN 2.121, arts. 191–192, p. 48–49):**
+  - (III) **energia elétrica e energia térmica** (inclusive vapor) consumida nos estabelecimentos da PJ;
+  - (IV) **aluguéis** de prédios, máquinas e equipamentos pagos a PJ, usados nas atividades da empresa;
+  - (V) contraprestações de **arrendamento mercantil** (exceto de optante pelo Simples); ⚠️ *Trava (art. 191, p. u.):* <mark>vedado crédito de aluguel ou leasing de bem que já tenha integrado o patrimônio da própria PJ</mark> (*sale-leaseback*);
+  - (VIII) **bens recebidos em devolução** cuja receita integrou a base não cumulativa do mês ou de mês anterior (apropriado no mês da devolução, sem o ICMS excluído na venda);
+  - (IX) **armazenagem** de mercadoria e **frete na operação de venda** (revenda/insumos), quando o <mark>ônus for suportado pelo vendedor</mark>;
+  - (X) vale-transporte, vale-refeição/alimentação, fardamento ou uniforme fornecidos aos empregados **apenas** por PJ de serviços de <mark>limpeza, conservação e manutenção</mark>.
+
+> [!quote]- Texto literal: Lei 10.833/2003, art. 3º, III a XI (Planalto, vigente)
+> **Art. 3º** (...)
+> III - energia elétrica e energia térmica, inclusive sob a forma de vapor, consumidas nos estabelecimentos da pessoa jurídica; (Redação dada pela Lei nº 11.488, de 2007)
+> IV - aluguéis de prédios, máquinas e equipamentos, pagos a pessoa jurídica, utilizados nas atividades da empresa;
+> V - valor das contraprestações de operações de arrendamento mercantil de pessoa jurídica, exceto de optante pelo Sistema Integrado de Pagamento de Impostos e Contribuições das Microempresas e das Empresas de Pequeno Porte - SIMPLES; (Redação dada pela Lei nº 10.865, de 2004)
+> VI - máquinas, equipamentos e outros bens incorporados ao ativo imobilizado, adquiridos ou fabricados para locação a terceiros, ou para utilização na produção de bens destinados à venda ou na prestação de serviços; (Redação dada pela Lei nº 11.196, de 2005)
+> VII - edificações e benfeitorias em imóveis próprios ou de terceiros, utilizados nas atividades da empresa;
+> VIII - bens recebidos em devolução cuja receita de venda tenha integrado faturamento do mês ou de mês anterior, e tributada conforme o disposto nesta Lei;
+> IX - armazenagem de mercadoria e frete na operação de venda, nos casos dos incisos I e II, quando o ônus for suportado pelo vendedor.
+> X - vale-transporte, vale-refeição ou vale-alimentação, fardamento ou uniforme fornecidos aos empregados por pessoa jurídica que explore as atividades de prestação de serviços de limpeza, conservação e manutenção. (Incluído pela Lei nº 11.898, de 2009)
+> XI - bens incorporados ao ativo intangível, adquiridos para utilização na produção de bens destinados a venda ou na prestação de serviços. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+> [!info]- Ponte
+> - [[#PIS e COFINS: créditos básicos — revenda, insumos (essencialidade e relevância) e estorno (Lei 10.833, art. 3º, I, II e § 13; IN RFB 2.121/2022, arts. 173 a 178)]]: por que o bem no imobilizado não é insumo — ele gera crédito aqui, pela depreciação.
+
+### PIS e COFINS: créditos diferenciados, vedações específicas e créditos presumidos — estoque de abertura, agro e transporte (Lei 10.833, arts. 3º, §§ 19–20, 4º, 7º e 12; IN RFB 2.121/2022, arts. 193 a 213)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Quadro de créditos diferenciados, vedações específicas e presumidos (p. 49–56):**
+
+| Categoria | Regra principal | Detalhe / alíquota |
+| --- | --- | --- |
+| **Diferenciados** (arts. 193–198) | **ZFM e ALC** (PJ fora da ZFM/ALC comprando produção industrial aprovada); **atividade imobiliária** (custo orçado em unidade não concluída); **papel imune** para impressão de periódicos; **tributação concentrada** (produtor/fabricante comprando de outro fabricante/importador) | Papel imune: **0,8% (PIS) / 3,2% (COFINS)**; tributação concentrada = valor devido pelo vendedor |
+| **Vedações específicas** (arts. 199–203) | **Publicidade** (vedado crédito sobre valores excluídos de rádio/TV/jornais/revistas); **contratos públicos com diferimento** (crédito só na proporção da receita reconhecida); **atividade imobiliária** (crédito só a partir da venda e à medida do recebimento); **concessionário de veículos 87.03/87.04** | Segue simetria com o diferimento/exclusão da receita |
+| **Estoque de abertura** (Lei 10.833, art. 12; IN 2.121, arts. 204–205) | PJ que migra do **lucro presumido ou Simples** para o lucro real (não cumulativo): crédito presumido sobre estoques de revenda, insumos, produtos acabados e em elaboração (adquiridos de PJ no País) | <mark>0,65% (PIS) e 3% (COFINS)</mark> em **12 parcelas mensais** iguais e sucessivas (sem ICMS e IPI) |
+| **Agropecuária, café, soja e leite** (arts. 206–209) | Créditos presumidos para produção de mercadorias de origem animal/vegetal, exportação de café, cadeia da soja e *Programa Mais Leite Saudável* (leite *in natura*, inclusive de PF) | Regras setoriais (Leis 10.925, 12.599 e 12.865 — só pelo PDF) |
+| **Transporte de carga (PF autônomo ou PJ Simples)** (Lei 10.833, art. 3º, §§ 19 e 20; IN 2.121, arts. 210–211) | Contratação de frete prestado por **PF transportador autônomo** (crédito presumido) ou **PJ transportadora do Simples** | <mark>75% da alíquota normal</mark>: **1,2375% (PIS)** e **5,7% (COFINS)** |
+| **Selos de controle e fármacos** (arts. 212–213) | Taxa de selos de controle/contadores de produção (Lei 12.995/2014, art. 13); regime especial de medicamentos tarja vermelha/preta (Lei 10.147/2000) | Só pelo PDF |
+
+- ⚠️ **Divergência do PDF (p. 55) — Lei 14.440/2022:** o PDF (arts. 210–211 da IN 2.121) restringe o crédito de 75% sobre transportador autônomo PF ou PJ Simples à *subcontratação por empresa de transporte rodoviário de carga*. Na **Lei 10.833, art. 3º, § 19** (redação da **Lei 14.440/2022**), o benefício foi ampliado para <mark>as pessoas jurídicas que contratem serviço de transporte de carga</mark> prestado por PF autônomo ou PJ Simples.
+
+> [!quote]- Texto literal: Lei 10.833/2003, arts. 3º, §§ 19 e 20, e 12, caput e §§ 1º a 5º (Planalto, vigente)
+> **Art. 3º** (...)
+> § 19. As pessoas jurídicas que contratem serviço de transporte de carga prestado por: (Redação dada pela Lei nº 14.440, de 2022)
+> I – pessoa física, transportador autônomo, poderá descontar, da Cofins devida em cada período de apuração, crédito presumido calculado sobre o valor dos pagamentos efetuados por esses serviços; (Incluído pela Lei nº 11.051, de 2004)
+> II - pessoa jurídica transportadora, optante pelo SIMPLES, poderá descontar, da Cofins devida em cada período de apuração, crédito calculado sobre o valor dos pagamentos efetuados por esses serviços. (Incluído pela Lei nº 11.051, de 2004) (Vigência)
+> § 20. Relativamente aos créditos referidos no § 19 deste artigo, seu montante será determinado mediante aplicação, sobre o valor dos mencionados pagamentos, de alíquota correspondente a 75% (setenta e cinco por cento) daquela constante do art. 2o desta Lei. (Incluído pela Lei nº 11.051, de 2004) (Vigência)
+> 
+> Art. 12. A pessoa jurídica contribuinte da COFINS, submetida à apuração do valor devido na forma do art. 3o, terá direito a desconto correspondente ao estoque de abertura dos bens de que tratam os incisos I e II daquele mesmo artigo, adquiridos de pessoa jurídica domiciliada no País, existentes na data de início da incidência desta contribuição de acordo com esta Lei. (Produção de efeito) (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
+> § 1o O montante de crédito presumido será igual ao resultado da aplicação do percentual de 3% (três por cento) sobre o valor do estoque.
+> § 2o O crédito presumido calculado segundo os §§ 1o, 9o e 10 deste artigo será utilizado em 12 (doze) parcelas mensais, iguais e sucessivas, a partir da data a que se refere o caput deste artigo. (Redação dada pela Lei nº 10.925, de 2004) (Vide Lei nº 10.925, de 2004)
+> § 3o O disposto no caput aplica-se também aos estoques de produtos acabados e em elaboração.
+> § 4o A pessoa jurídica referida no art. 4o que, antes da data de início da vigência da incidência não-cumulativa da COFINS, tenha incorrido em custos com unidade imobiliária construída ou em construção poderá calcular crédito presumido, naquela data, observado:
+> I - no cálculo do crédito será aplicado o percentual previsto no § 1o sobre o valor dos bens e dos serviços, inclusive combustíveis e lubrificantes, adquiridos de pessoas jurídicas domiciliadas no País, utilizados como insumo na construção;
+> II - o valor do crédito presumido apurado na forma deste parágrafo deverá ser utilizado na proporção da receita relativa à venda da unidade imobiliária, à medida do recebimento.
+> § 5o A pessoa jurídica que, tributada com base no lucro presumido ou optante pelo SIMPLES, passar a ser tributada com base no lucro real, na hipótese de sujeitar-se à incidência não-cumulativa da COFINS, terá direito ao aproveitamento do crédito presumido na forma prevista neste artigo, calculado sobre o estoque de abertura, devidamente comprovado, na data da mudança do regime de tributação adotado para fins do imposto de renda.
+
+> [!info]- Ponte
+> - [[#PIS e COFINS: exclusões específicas por setor — cooperativas, saúde, publicidade, PPP, rede arrecadadora e contratos públicos (IN RFB 2.121/2022, arts. 28 a 37)]]: a vedação de crédito das agências de publicidade e o diferimento nos contratos públicos espelham aquelas exclusões.
+
+### PIS/PASEP-Importação e COFINS-Importação: incidência e créditos na importação (CF, art. 195, IV; Lei 10.865/2004; IN RFB 2.121/2022, arts. 216 a 234)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Base constitucional e matriz (CF, art. 195, IV, EC 42/2003; Lei 10.865/2004 — só pelo PDF, p. 57–58):** instituídas pela MP 164/2004 (exemplo de MP instituindo tributo) e administradas pela RFB.
+
+| Elemento | Importação de BENS | Importação de SERVIÇOS |
+| --- | --- | --- |
+| **Fato gerador** | Entrada de bens estrangeiros no território nacional (momento: **registro da DI** para consumo) | Pagamento, crédito, entrega, emprego ou remessa a residente no exterior (momento: na prática do ato) |
+| **Contribuinte** | Importador (PF ou PJ) | Contratante (PF ou PJ) ou **beneficiário** do serviço (se o contratante também residir no exterior) |
+| **Base de cálculo** | <mark>Apenas o valor aduaneiro</mark> (excluídos ICMS e as próprias contribuições) | Valor pago/remetido antes da retenção do IR, **acrescido do ISS e das próprias contribuições** |
+
+- **Créditos na importação (IN 2.121, arts. 216 a 234 — só pelo PDF, p. 58–65):**
+  - Somente para PJ no **regime não cumulativo** (art. 216) e sobre valores **efetivamente pagos** na importação (art. 217);
+  - **Adicional da COFINS-Importação (art. 218; STF, RE 1.178.310/PR, 2020):** <mark>não gera direito a crédito</mark>;
+  - **Base do crédito (art. 219):** base da contribuição na importação acrescida do **IPI vinculado à importação** quando integrar o custo de aquisição; saídas desoneradas **mantêm** o crédito (Lei 11.033, art. 17 / art. 220);
+  - **Hipóteses:** bens para revenda; insumos (mesmo conceito do art. 176, incluindo **direitos autorais** pagos pela indústria fonográfica); depreciação de imobilizado (com opções de 1/48, imediata para máquinas novas e 1/12 para vasilhames); energia elétrica e aluguéis/leasing de prédios, máquinas, equipamentos, **embarcações e aeronaves** (art. 228);
+  - **Vedações (art. 229):** importações sujeitas à **ST**, vinculadas a receita **cumulativa** ou **não sujeitas ao pagamento** na importação. Créditos diferenciados (arts. 230–234): concentrados (veículos, autopeças, pneus, fármacos, perfumaria), papel imune e nafta/petroquímicos básicos.
+
+> [!quote]- Texto literal: IN RFB 2.121/2022, arts. 216 a 220, 228 e 229 (PDF 16, p. 58–63 — só pelo PDF)
+> Art. 216. O disposto neste Capítulo alcança somente as pessoas jurídicas sujeitas ao regime de apuração não cumulativa (Lei nº 10.865, de 2004, art. 15, caput; e Lei nº 11.116, de 2005, art. 8º, caput).
+> Art. 217. O direito ao crédito de que trata este Capítulo aplica-se em relação à Contribuição para o PIS/Pasep-Importação e à Cofins-Importação efetivamente pagas na importação de bens e serviços (Lei nº 10.865, de 2004, art. 15, § 1º).
+> Art. 218. O valor da Cofins-Importação pago em decorrência do adicional de alíquota de que trata o art. 279 não gera direito ao desconto do crédito de que trata este Capítulo (Lei nº 10.865, de 2004, art. 15, § 1º-A, e art. 17, § 2º-A (...); e Recurso Extraordinário (RE) STF nº 1.178.310/PR, de 16 de setembro de 2020).
+> Art. 219. Os créditos de que trata esta Seção serão determinados mediante a aplicação dos percentuais de que trata o art. 274 sobre o valor que serviu de base de cálculo da Contribuição para o PIS/Pasep-Importação e da Cofins-Importação (...), acrescido do IPI vinculado à importação quando integrante do custo de aquisição (Lei nº 10.865, de 2004, art. 15, § 3º).
+> Art. 228. Compõem a base de cálculo dos créditos (...): I - energia elétrica consumida nos estabelecimentos da pessoa jurídica; II - aluguéis de prédios, máquinas e equipamentos, embarcações e aeronaves, utilizados na atividade da empresa; e III - contraprestação de operações de arrendamento mercantil de prédios, máquinas e equipamentos, embarcações e aeronaves, utilizados na atividade da empresa.
+> Art. 229. Não darão direito a crédito da Contribuição para o PIS/Pasep e da Cofins, as importações de bens ou serviços: I - sujeitos à substituição tributária (...); II - cuja receita de venda esteja sujeita ao regime de apuração cumulativa (...); e III - não sujeitos ao pagamento da Contribuição para o PIS/Pasep-Importação e da Cofins-Importação.
+
+> [!info]- Ponte
+> - [[P2 - Legislação Aduaneira#Tributos incidentes sobre o comércio exterior]]: o quadro aduaneiro completo da importação e a substituição pela CBS na importação.
+
+### PIS e COFINS: Reintegra, regime misto (rateio), compensação e ressarcimento trimestral (Lei 10.833, arts. 3º, §§ 7º–9º, e 6º; Lei 13.043/2014; IN RFB 2.121/2022, arts. 235 a 250)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Reintegra (Lei 13.043/2014, arts. 22–29; IN 2.121, arts. 235–243 — só pelo PDF, p. 66–70):** crédito de <mark>0,1%</mark> sobre a receita de exportação (direta ou via comercial exportadora; **vendas nacionais à ZFM** equiparam-se à exportação) de bem cumulativamente: **(I)** industrializado no País (transformação, beneficiamento, montagem ou renovação/recondicionamento); **(II)** listado no Anexo VI da TIPI; e **(III)** custo de insumos importados dentro do limite do Anexo VI (insumos do **Mercosul** com origem contam como nacionais). Divisão: **17,84% PIS / 82,16% COFINS**. Uso após encerramento do trimestre e averbação: compensação com tributos RFB ou ressarcimento. **Não se aplica à comercial exportadora** (art. 243); se esta revender no mercado interno ou não exportar em **180 dias** da NF, recolhe o crédito com juros e multa de ofício até o **10º dia subsequente** (art. 242).
+- **Regime misto — parcialmente não cumulativo (Lei 10.833, art. 3º, §§ 7º–9º; IN 2.121, art. 244, p. 70–71):** o crédito calcula-se **exclusivamente** sobre custos/despesas vinculados às receitas não cumulativas, por opção entre dois métodos (consistente por todo o **ano-calendário** e **igual para PIS e COFINS**):
+  - **(I) Apropriação direta** (contabilidade de custos integrada e coordenada com a escrituração); ou
+  - **(II) Rateio proporcional** (relação entre receita bruta não cumulativa e receita bruta total do mês).
+- **Compensação e ressarcimento (Lei 10.833, art. 6º; Lei 11.116/2005, art. 16; IN 2.121, arts. 245–250, p. 71–74):**
+  - **Exportação (art. 6º):** não incide PIS/COFINS sobre exportação de mercadorias, serviços ao exterior com ingresso de divisas e vendas a comercial exportadora com fim específico. Créditos vinculados podem ser usados em: (1) desconto das demais operações internas; (2) **compensação** com débitos próprios de tributos administrados pela RFB; e (3) **ressarcimento em dinheiro** ao fim do trimestre-calendário. ⚠️ *Trava (§ 4º):* <mark>vedado à comercial exportadora</mark> apurar créditos vinculados à exportação das mercadorias compradas com fim específico.
+  - **Vendas com suspensão, isenção, alíquota zero ou não incidência (art. 247):** saldo acumulado ao final de cada **trimestre-calendário** pode ser objeto de **compensação** com tributos RFB ou **ressarcimento**.
+
+> [!quote]- Texto literal: Lei 10.833/2003, arts. 3º, §§ 7º a 9º, e 6º (Planalto, vigente)
+> **Art. 3º** (...)
+> § 7o Na hipótese de a pessoa jurídica sujeitar-se à incidência não-cumulativa da COFINS, em relação apenas à parte de suas receitas, o crédito será apurado, exclusivamente, em relação aos custos, despesas e encargos vinculados a essas receitas.
+> § 8o Observadas as normas a serem editadas pela Secretaria da Receita Federal, no caso de custos, despesas e encargos vinculados às receitas referidas no § 7o e àquelas submetidas ao regime de incidência cumulativa dessa contribuição, o crédito será determinado, a critério da pessoa jurídica, pelo método de:
+> I - apropriação direta, inclusive em relação aos custos, por meio de sistema de contabilidade de custos integrada e coordenada com a escrituração; ou
+> II - rateio proporcional, aplicando-se aos custos, despesas e encargos comuns a relação percentual existente entre a receita bruta sujeita à incidência não-cumulativa e a receita bruta total, auferidas em cada mês.
+> § 9o O método eleito pela pessoa jurídica para determinação do crédito, na forma do § 8o, será aplicado consistentemente por todo o ano-calendário e, igualmente, adotado na apuração do crédito relativo à contribuição para o PIS/PASEP não-cumulativa, observadas as normas a serem editadas pela Secretaria da Receita Federal.
+> 
+> Art. 6o A COFINS não incidirá sobre as receitas decorrentes das operações de: (Produção de efeito) (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
+> I - exportação de mercadorias para o exterior;
+> II - prestação de serviços para pessoa física ou jurídica residente ou domiciliada no exterior, cujo pagamento represente ingresso de divisas; (Redação dada pela Lei nº 10.865, de 2004)
+> III - vendas a empresa comercial exportadora com o fim específico de exportação.
+> § 1o Na hipótese deste artigo, a pessoa jurídica vendedora poderá utilizar o crédito apurado na forma do art. 3o, para fins de:
+> I - dedução do valor da contribuição a recolher, decorrente das demais operações no mercado interno;
+> II - compensação com débitos próprios, vencidos ou vincendos, relativos a tributos e contribuições administrados pela Secretaria da Receita Federal, observada a legislação específica aplicável à matéria.
+> § 2o A pessoa jurídica que, até o final de cada trimestre do ano civil, não conseguir utilizar o crédito por qualquer das formas previstas no § 1o poderá solicitar o seu ressarcimento em dinheiro, observada a legislação específica aplicável à matéria.
+> § 3o O disposto nos §§ 1o e 2o aplica-se somente aos créditos apurados em relação a custos, despesas e encargos vinculados à receita de exportação, observado o disposto nos §§ 8o e 9o do art. 3o.
+> § 4o O direito de utilizar o crédito de acordo com o § 1o não beneficia a empresa comercial exportadora que tenha adquirido mercadorias com o fim previsto no inciso III do caput, ficando vedada, nesta hipótese, a apuração de créditos vinculados à receita de exportação.
+
+> [!tip]- Lupa: quando o crédito sai de PIS/COFINS e vira dinheiro ou compensação com outros tributos
+> **A ideia em uma frase:** no dia a dia o crédito só abate PIS/COFINS (regra geral); só quando fica **preso** por exportação ou saída desonerada (alíquota zero, isenção, suspensão, não incidência) é que a lei libera compensar com outros tributos da RFB ou pedir ressarcimento trimestral.
+> **O passo a passo:** (1) empresa mista separa créditos por apropriação direta ou rateio proporcional (mesmo método no ano inteiro e para PIS e COFINS); (2) desconta de débitos de PIS/COFINS no mercado interno; (3) se sobrar crédito vinculado a **exportação** ou **saída desonerada** ao fim do **trimestre-calendário**, pode compensar com outros tributos RFB (PER/DCOMP) ou pedir ressarcimento; (4) **comercial exportadora** não gera crédito de exportação nem Reintegra.
+> **O erro clássico:** achar que qualquer saldo credor de PIS/COFINS pode ser ressarcido em dinheiro imediatamente, ou permitir que a comercial exportadora aproveite o crédito da exportação ou do Reintegra.
+
+> [!info]- Ponte
+> - [[#PIS e COFINS: sujeição ao regime cumulativo × não cumulativo, exceções por sujeito e por receita e regime de caixa (Lei 10.833, art. 10; IN RFB 2.121/2022, arts. 122 a 126 e 145 a 147)]]: quando uma PJ do lucro real cai no regime misto.
+> - [[P2 - Legislação Aduaneira#Empresa comercial exportadora, exportação ficta, Simples Nacional e Reintegra (RA, arts. 228 a 233)]]: o lado aduaneiro do Reintegra e da comercial exportadora.
+
+### PIS/PASEP sobre folha de salários: fato gerador, 10 entidades contribuintes, base (Lei 8.212), imunidade e prazo (MP 2.158-35/2001, art. 13; IN RFB 2.121/2022, arts. 8º e 300 a 305)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Regra central (MP 2.158-35/2001, art. 13; IN 2.121, arts. 8º e 300–305 — só pelo PDF, p. 4 e 74–78):** alíquota de <mark>1%</mark> sobre a folha de salários mensal; fato gerador é a **constituição da obrigação de pagar salários** (art. 300). Essas 10 entidades **não** são contribuintes do PIS sobre a receita ou faturamento (ponto cobrado na **Q39 da AFRFB 2023**):
+  - (I) templos de qualquer culto; (II) partidos políticos; (III) instituições de educação e assistência social (art. 12 da Lei 9.532); (IV) filantrópicas, recreativas, culturais, científicas e associações (art. 15 da Lei 9.532); (V) **sindicatos, federações e confederações**; (VI) **serviços sociais autônomos** (Sistema S — ex.: Senac); (VII) conselhos de fiscalização profissional; (VIII) fundações privadas e fundações públicas; (IX) **condomínios** residenciais ou comerciais; (X) **OCB** e Organizações Estaduais de Cooperativas.
+- **Cooperativas com exclusão do Fates (art. 301, § 1º):** nos meses em que usarem as exclusões dos arts. 316 a 322, pagam PIS sobre a receita **e também** PIS sobre a folha de salários.
+- **Imunidade das beneficentes (CF, art. 195, § 7º; art. 301, § 2º):** entidades beneficentes de assistência social certificadas **não sofrem incidência** do PIS-folha. ⚠️ *Divergência do PDF (p. 76):* o art. 301, § 2º, transcrito cita a antiga **Lei 12.101/2009**, já revogada e substituída pela **LC 187/2021**.
+- **Base de cálculo e prazo (arts. 303 e 305):** total das remunerações pagas ou creditadas a empregados (Lei 8.212, art. 22, I), **excluídas** as parcelas do **art. 28, § 9º, da Lei 8.212** (benefícios previdenciários exceto salário-maternidade, PAT *in natura*, férias indenizadas + dobra, vale-transporte, diárias, PLR legal, complementação de auxílio-doença extensiva a todos, vale-cultura, prêmios e abonos). Pagamento até o <mark>25º dia do mês subsequente</mark> (antecipa se não for dia útil).
+
+> [!quote]- Texto literal: IN RFB 2.121/2022, arts. 8º, 300, 301, 303 e 305 (PDF 16, p. 74–78 — só pelo PDF)
+> Art. 8º Não são contribuintes da Contribuição para o PIS/Pasep incidente sobre a receita ou o faturamento as seguintes entidades (Medida Provisória nº 2.158-35, de 24 de agosto de 2001, art. 13): I - templos de qualquer culto; II - partidos políticos; III - instituições de educação e de assistência social a que se refere o art. 12 da Lei nº 9.532, de 10 de dezembro de 1997; IV - instituições de caráter filantrópico, recreativo, cultural, científico e as associações, a que se refere o art. 15 da Lei nº 9.532, de 1997; V - sindicatos, federações e confederações; VI - serviços sociais autônomos, criados ou autorizados por lei; VII - conselhos de fiscalização de profissões regulamentadas; VIII - fundações de direito privado e fundações públicas instituídas ou mantidas pelo Poder Público; IX - condomínios de proprietários de imóveis residenciais ou comerciais; e X - a Organização das Cooperativas Brasileiras (OCB) e as Organizações Estaduais de Cooperativas (...).
+> Art. 300. A Contribuição para o PIS/Pasep de que trata esta Parte tem como fato gerador a constituição da obrigação de pagar salários (Medida Provisória nº 2.158-35, de 2001, art. 13, caput).
+> Art. 301. (...) § 1º As sociedades cooperativas, nos meses em que fizerem uso de quaisquer das exclusões previstas nos arts. 316 a 322, além da Contribuição para o PIS/Pasep incidente sobre a receita, deverão também efetuar o pagamento da Contribuição para o PIS/Pasep incidente sobre a folha de salários (...). § 2º As entidades beneficentes certificadas (...) não sofrem incidência da contribuição a que se refere o caput (Constituição Federal, art. 195, § 7º).
+> Art. 303. A base de cálculo da Contribuição para o PIS/Pasep incidente sobre a folha de salários mensal das entidades relacionadas no art. 301 corresponde ao total das remunerações pagas ou creditadas a empregados nos termos do inciso I do art. 22 da Lei nº 8.212, de 1991, excluídos os valores de que trata o § 9º do art. 28 dessa Lei (...).
+> Art. 305. O pagamento da Contribuição para o PIS/Pasep incidente sobre a folha de salários deverá ser efetuado até o 25º (vigésimo quinto) dia do mês subsequente ao de ocorrência do fato gerador (...). Parágrafo único. Se o dia do vencimento a que se refere o caput não for dia útil, o pagamento deverá ser antecipado para o primeiro dia útil que o anteceder.
+
+> [!info]- Ponte
+> - [[#PIS e COFINS: contribuintes, entidades sem fins lucrativos e confronto PIS-folha × COFINS sobre receitas não próprias (Lei 10.833, art. 10, IV; IN RFB 2.121/2022, arts. 7º, 125 e 146)]]: como essas mesmas entidades se dividem na COFINS sobre receitas não próprias.
+> - [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q39]]: cobrou Senac, sindicato patronal e condomínio como contribuintes do PIS-folha (e não do PIS-receita).
+
+### PIS/PASEP sobre receitas governamentais: PJ de direito público interno, base, transferências e prazo (Lei 9.715/1998, arts. 2º, III, e 7º; IN RFB 2.121/2022, arts. 307 a 313)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Contribuintes (Lei 9.715/1998, art. 2º, III; IN 2.121, arts. 308–309 — só pelo PDF, p. 78–79):** **PJ de direito público interno** (União, Estados, DF, Territórios, Municípios, autarquias — inclusive associações públicas — e demais entidades públicas criadas por lei), obrigadas <mark>independentemente de ato de adesão</mark>. **Empresas públicas, sociedades de economia mista e subsidiárias ficam de fora** (pagam PIS/COFINS sobre a receita como PJ de direito privado).
+- **Fato gerador, alíquota e base (arts. 307 e 311, p. 78–80 e 89):** alíquota de <mark>1%</mark> sobre o montante mensal de: **(I)** **receitas correntes arrecadadas** e **(II)** **transferências correntes e de capital recebidas** de outras PJ de direito público interno. Prazo: **25º dia do mês subsequente** (antecipa se não for dia útil, art. 313).
+- **Corte das transferências (para evitar bitributação entre entes — art. 311, §§ 1º a 3º):**
+
+| Tipo de transferência | Na base de quem TRANSFERE (inciso I) | Na base de quem RECEBE (inciso II) |
+| --- | --- | --- |
+| **Constitucionais ou legais** (ex.: FPE, FPM, fundos contábeis) | <mark>Excluída</mark> | <mark>Incluída</mark> |
+| **Voluntárias / convênios / contratos de repasse / consórcios públicos** | <mark>Incluída</mark> | <mark>Excluída</mark> |
+| **União → autarquias federais** (recursos do Tesouro nos Orçamentos Fiscal/Seguridade) | Excluída | Excluída (art. 311, § 3º, I) |
+| **Estados/DF/Municípios → suas autarquias** | Incluída | Incluída (art. 311, § 3º, II) |
+
+> [!quote]- Texto literal: IN RFB 2.121/2022, arts. 307 a 309, 311 e 313 (PDF 16, p. 78–81 — só pelo PDF)
+> Art. 307. A Contribuição para o PIS/Pasep de que trata esta Parte tem como fato gerador (Lei nº 9.715, de 1998, art. 2º, inciso III): I - a arrecadação mensal de receitas correntes; e II - o recebimento mensal de recursos, a título de transferências correntes e de capital, oriundos de outras pessoas jurídicas de direito público interno.
+> Art. 308. São contribuintes da Contribuição para o PIS/Pasep as pessoas jurídicas de direito público interno (...). Parágrafo único. As pessoas jurídicas de direito público interno são obrigadas a contribuir independentemente de ato de adesão ao Programa de Integração Social (PIS) ou ao Programa de Formação do Patrimônio do Servidor Público (Pasep).
+> Art. 309. (...) Parágrafo único. Nos termos do § 1º do art. 7º, as empresas públicas, as sociedades de economia mista e suas subsidiárias são contribuintes da Contribuição para o PIS/Pasep e da Cofins incidentes sobre a receita (...), não se lhes aplicando as disposições desta Parte IV.
+> Art. 311. A base de cálculo da Contribuição para o PIS/Pasep de que trata o art. 307 é o montante mensal: I - das receitas correntes (...); II - das transferências correntes e de capital, ambas recebidas de outras pessoas jurídicas de direito público interno (...).
+> Art. 313. O pagamento da Contribuição para o PIS/Pasep incidente sobre as receitas governamentais deverá ser efetuado até o 25º (vigésimo quinto) dia do mês subsequente ao de ocorrência do fato gerador (...).
+
+> [!tip]- Lupa: quem paga o PASEP na transferência — o dono da decisão
+> **A ideia em uma frase:** se a transferência é **obrigatória** (constitucional/legal), quem paga o PASEP é quem **recebe**; se é **voluntária** (convênio/repasse), quem paga é quem **transfere**.
+> **O passo a passo:** (1) FPM/FPE (constitucional): a União **exclui** das receitas correntes e o Estado/Município **inclui** nas transferências recebidas; (2) convênio voluntário com objeto definido: o ente transferidor **mantém** na sua base e o recebedor **exclui**; (3) note a assimetria das autarquias: repasse do Tesouro da **União** à autarquia federal fica fora dos dois lados; repasse de Estado/Município à sua autarquia entra.
+> **O erro clássico:** achar que empresas públicas ou sociedades de economia mista pagam PASEP sobre receitas governamentais (elas pagam PIS/COFINS sobre a receita como PJ privada), ou incluir convênios recebidos na base do ente beneficiário.
+
+> [!info]- Ponte
+> - [[#PIS e COFINS: apuração mensal, prazo de recolhimento (25º dia) e dedução de retenções (Lei 10.833, art. 11; IN RFB 2.121/2022, arts. 113, 114 e 120)]]: mesmo vencimento no 25º dia do mês seguinte (antecipa se não útil).
+
+> [!example]- Cobrado em prova (PDF 16, p. 81–100)
+> - **QUADRIX 2025, CRF-MS; Instituto Consulplan 2025, TJ-RO; CESPE 2025, Delegado PF e ANM (p. 81–84 e 85–87):** PIS/COFINS são deduções da receita bruta; COFINS financia toda a **Seguridade Social** (não só a Previdência) e admite regimes cumulativo e não cumulativo; ICMS não entra na base; não há opção livre entre regimes; lucro presumido não desconta créditos; contribuição patronal sobre folha (art. 195, I, "a") só custeia benefícios do RGPS (CF, art. 167, XI); método da não cumulatividade de PIS/COFINS é **base sobre base** (errado chamá-lo de imposto sobre imposto — ⚠️ o comentário da CESPE/ANM inverte os rótulos "crédito financeiro" × "crédito físico", e o da Consulplan/TJ-RO afirma erroneamente que o PIS não incide sobre folha) → [[#PIS e COFINS: base constitucional, destino (art. 239), regimes, alíquotas e extinção pela CBS (CF, arts. 195 e 239; ADCT, art. 126)]], [[#PIS e COFINS: fato gerador, base de cálculo (faturamento × total das receitas) e Tema 69 do STF (Lei 10.833, art. 1º; DL 1.598, art. 12)]] e [[#PIS e COFINS: créditos no regime não cumulativo — regras gerais, vedações, ICMS pós-Lei 14.592/2023 e manutenção (Lei 10.833, arts. 3º, §§ 1º a 3º e 10, e 13; Lei 11.033, art. 17)]].
+> - **CESPE 2025, FUNPRESP-EXE; CESPE 2024, STJ (p. 85 e 87):** vendas canceladas e descontos incondicionais são **excluídos** da base da COFINS; em regra, tributos incidentes sobre a receita bruta integram a base, com as exceções legais (ICMS destacado/Tema 69, ICMS-ST e IPI industrial) → [[#PIS e COFINS: exclusões gerais da base de cálculo — comuns e do regime não cumulativo (Lei 10.833, art. 1º, § 3º; IN RFB 2.121/2022, arts. 26 e 27)]].
+> - **FCC 2025, TRT-2; CESPE 2024, Pref. Mossoró (p. 89–90):** **cooperativas de crédito** ficam no regime **cumulativo** (gab. B, incorreta — mesmo no lucro real); lucro presumido = cumulativo e lucro real = não cumulativo (a CESPE inverteu); na importação de serviços, se o contratante reside no exterior, o contribuinte é o **beneficiário** no País → [[#PIS e COFINS: sujeição ao regime cumulativo × não cumulativo, exceções por sujeito e por receita e regime de caixa (Lei 10.833, art. 10; IN RFB 2.121/2022, arts. 122 a 126 e 145 a 147)]] e [[#PIS/PASEP-Importação e COFINS-Importação: incidência e créditos na importação (CF, art. 195, IV; Lei 10.865/2004; IN RFB 2.121/2022, arts. 216 a 234)]].
+> - **CESPE 2025, FUNPRESP-EXE (p. 88–89):** PJ de direito público interno apura PIS/PASEP mensalmente (1%) sobre receitas correntes arrecadadas e transferências correntes/capital recebidas (Certo — ⚠️ o comentário cita convênios como transferência recebida incluída, contrariando o art. 311, § 2º, II, da IN 2.121, que os exclui no recebedor) → [[#PIS/PASEP sobre receitas governamentais: PJ de direito público interno, base, transferências e prazo (Lei 9.715/1998, arts. 2º, III, e 7º; IN RFB 2.121/2022, arts. 307 a 313)]].
+> - **CESPE 2025, EMBRAPA; CESPE 2024, Pref. Mossoró (p. 84–85 e 87–88):** retenção CSRF na fonte = **4,65%** (1% CSLL + 3% COFINS + 0,65% PIS, Lei 10.833, art. 31); optantes do Simples Nacional não retêm e não sofrem retenção se apresentarem declaração assinada → [[#PIS e COFINS: apuração mensal, prazo de recolhimento (25º dia) e dedução de retenções (Lei 10.833, art. 11; IN RFB 2.121/2022, arts. 113, 114 e 120)]] e [[#IRRF: retenções na fonte]].
+> - **Inéditas LDI 2026 (19 itens, p. 91–100):** arbitrado e presumido = cumulativo; real = não cumulativo; apuração **mensal** (não anual com estimativas); cooperativas de crédito = cumulativo; **corretoras de seguro** = fora do cumulativo obrigatório; **templos** pagam PIS sobre folha (não faturamento); vendas canceladas e ICMS destacado excluem-se da base (⚠️ comentário da `4001357345` troca inciso para `26, I` e escreve o oposto do gabarito); sem crédito em mão de obra PF e em aquisições não tributadas; crédito não usado segue aos meses seguintes, **sem atualização monetária**; vale para **serviços** contratados de PJ no País; estorno em furto/roubo/sinistro; combustíveis/lubrificantes como insumos; PJ privada e estatais/subsidiárias são contribuintes. ⚠️ *Gabarito errado no PDF (`4001357379`, p. 99–100):* o enunciado afirma que a receita bruta "não compreende" operações de conta alheia e o PDF marcou Certo, mas pelo DL 1.598, art. 12, III, compreende (o correto é **Errado**). *(O PDF 16 não trouxe questões da FGV.)*
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q39 (gab. A · oficial)
+> **Trecho usado:** [[#PIS/PASEP sobre folha de salários: fato gerador, 10 entidades contribuintes, base (Lei 8.212), imunidade e prazo (MP 2.158-35/2001, art. 13; IN RFB 2.121/2022, arts. 8º e 300 a 305)]] e [[#PIS e COFINS: contribuintes, entidades sem fins lucrativos e confronto PIS-folha × COFINS sobre receitas não próprias (Lei 10.833, art. 10, IV; IN RFB 2.121/2022, arts. 7º, 125 e 146)]] (MP 2.158-35, art. 13, V, VI e IX: sindicatos, serviços sociais autônomos e condomínios pagam PIS sobre a folha, não sobre a receita)
+> **Como cobrou:** classificação S/N — avaliar se (1) Senac, (2) Sindicato dos Empregadores da Construção Civil e (3) Condomínio de imóveis comerciais são contribuintes do PIS/Pasep sobre receita/faturamento nas atividades típicas; a certa é "(A) 1 – N; 2 – N; 3 – N."
+> **A armadilha:** misturar a regra de **imunidade a impostos** (em que sindicato patronal, Sistema S e condomínio não são imunes — e que na COFINS sobre receitas não próprias separa o art. 125 do art. 146) com a sujeição ao **PIS-folha**, em que os três estão expressamente no rol do art. 13 da MP 2.158-35.
+> **Lastro:** PDF 16, p. 21–22 e 74–76 · MP 2.158-35/2001, art. 13 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q39]]
 
 ## IRRF: retenções na fonte
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
-- Ficha RFB/FGV (`nao-lido`): [[10 - IRRF - Retenções na Fonte]]
+- Ficha RFB/FGV (`fichado`): [[10 - IRRF - Retenções na Fonte]]
+
+### IRRF: tabela progressiva, regime de caixa, adiantamentos, deduções mensais e obrigações acessórias (RIR/2018, arts. 677, 678 e 685; Lei 15.270/2025)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Obrigações acessórias pós-2025 (p. 3):** a **DIRF** foi extinta para fatos geradores a partir de <mark>1º/1/2025</mark> (a entregue em 2025, referente a 2024, foi a última); as informações de pagamentos e retenções passam para **eSocial** e **EFD-Reinf**, e os débitos são confessados na **DCTFWeb**.
+- **Regime de caixa e soma mensal (RIR/2018, art. 677, §§ 1º e 2º, p. 3):** o IRRF calcula-se sobre rendimentos **efetivamente recebidos em cada mês** (antecipação do ajuste anual, em regra). Havendo mais de um pagamento no mês pela **mesma fonte pagadora**, a qualquer título, aplica-se a alíquota sobre a <mark>soma dos rendimentos pagos no mês</mark>, deduzido o imposto já retido.
+- **Adiantamentos (RIR/2018, art. 678, p. 4–5):** adiantamento de rendimentos de determinado mês **não sofre retenção** **desde que** os rendimentos sejam <mark>integralmente pagos no próprio mês</mark> a que se referirem (quando se calcula sobre o total). Se não forem integralmente pagos no mês, retém-se de imediato sobre o adiantamento (§ 1º). Empréstimos a PF sem cobrança cumulativa de encargos e prazo certo são tratados como adiantamentos (§ 2º).
+- **Hipóteses na tabela progressiva (p. 5–7):**
+  - **Trabalho assalariado:** há IRRF seja a fonte **PF ou PJ**; **trabalho não assalariado:** há IRRF **somente** se a fonte for **PJ** (inclusive cooperativas, PJ de direito público e OGMO, art. 685) — transporte de carga em veículo próprio/locado: **10%** do rendimento bruto; transporte de passageiros: **60%**; garimpeiros vendendo a empresas habilitadas: **10%**;
+  - Aluguéis e *royalties* pagos por PJ a PF; benefícios/resgates de previdência privada e FAPI; pró-labore, aluguéis e serviços a sócios de ME/EPP; cobertura por sobrevivência em seguro de vida; partes beneficiárias a PF; remuneração de administradores/conselheiros; **13º salário** (tributação **exclusiva** na fonte, mas alcançado pela redução da Lei 15.270/2025); **RRA** (exclusiva na fonte com tabela multiplicada pelos meses, ou opção irretratável pelo ajuste anual — Lei 7.713, art. 12-A, § 5º); demais rendimentos pagos por PJ a PF sem incidência específica.
+- **Base mensal e desconto simplificado (IN RFB 1.500/2014, art. 52, p. 8 e 12–13):** deduzem-se pensão alimentícia judicial/escritura pública, dependentes, previdência oficial, previdência complementar/FAPI (vínculo ou administradores), EFPC (art. 40, § 15, CF) e parcela isenta **65+**. Alternativamente (quando mais benéfico), aplica-se o <mark>desconto simplificado mensal = 25% da 1ª faixa</mark> (**R$ 607,20** sobre R$ 2.428,80 em 2026).
+- **Tabela progressiva mensal 2026 e redução da Lei 15.270/2025 (p. 4 e 7–12):** faixas de 7,5% (R$ 2.428,81 a 2.826,65), 15% (até 3.751,05), 22,5% (até 4.664,68) e 27,5% (acima de 4.664,68). A partir de jan/2026 (Lei 9.250, art. 3º-A): rendimentos tributáveis mensais **até R$ 5.000** têm redução de até R$ 312,89 (**IR zero**); de **R$ 5.000,01 a R$ 7.350**, redução linear `R$ 978,62 − (0,133145 × rendimentos)` (limitada ao IR apurado); acima de **R$ 7.350**, sem redução. Mesma lógica no ajuste anual (art. 11-A: até R$ 60.000 zero; até R$ 88.200 decrescente).
+
+> [!quote]- Texto literal: RIR/2018 (Decreto 9.580/2018), arts. 677, §§ 1º e 2º, 678 e 685 (Planalto, vigente)
+> **Art. 677** (...)
+> § 1º O imposto de que trata este artigo será calculado sobre os rendimentos efetivamente recebidos em cada mês, observado o disposto no parágrafo único do art. 34 ( Lei nº 9.250, de 1995, art. 3º, parágrafo único ).
+> § 2º O imposto sobre a renda será retido por ocasião de cada pagamento e se, no mês, houver mais de um pagamento, a qualquer título, pela mesma fonte pagadora, será aplicada a alíquota correspondente à soma dos rendimentos pagos à pessoa física, ressalvado o disposto no § 1º do art. 776 , deduzido o imposto anteriormente retido no próprio mês ( Lei nº 7.713, de 1988, art. 7º, § 1º ; e Lei nº 8.134, de 1990, art. 3º ).
+> 
+> Art. 678. O adiantamento de rendimentos correspondentes a determinado mês não ficará sujeito à retenção, desde que os rendimentos sejam integralmente pagos no mês a que se referirem, momento em que serão efetuados o cálculo e a retenção do imposto sobre o total dos rendimentos pagos no mês.
+> § 1º Se o adiantamento referir-se a rendimentos que não sejam integralmente pagos no mês a que se referirem, o imposto sobre a renda será calculado de imediato sobre esse adiantamento, ressalvado o rendimento de que trata o art. 700 .
+> § 2º Para fins de incidência do imposto sobre a renda, serão considerados adiantamentos os valores fornecidos ao beneficiário pessoa física, mesmo a título de empréstimo, quando não haja previsão cumulativa de cobrança de encargos financeiros, forma e prazo de pagamento.
+> 
+> Art. 685. Ficam sujeitos à incidência do imposto sobre a renda na fonte, calculado de acordo com as tabelas progressivas constantes do art. 677 , os rendimentos do trabalho não assalariado, pagos por pessoas jurídicas, inclusive por cooperativas e pessoas jurídicas de direito público, a pessoas físicas ( Lei nº 7.713, de 1988, art. 7º, caput, inciso II ).
+> Parágrafo único. O disposto neste artigo aplica-se ao órgão gestor de mão de obra do trabalho portuário que pagar rendimentos aos trabalhadores portuários avulsos, inclusive aos pertencentes à categoria de arrumadores ( Medida Provisória nº 2.158-35, de 2001, art. 65, caput e § 1º ).
+
+> [!info]- Ponte
+> - [[#IRPF: redução do imposto mensal e anual da Lei 15.270/2025 (Lei 9.250/1995, arts. 3º-A e 11-A)]]: o literal completo dos arts. 3º-A e 11-A da Lei 9.250.
+> - [[#IRPF: rendimentos recebidos acumuladamente — RRA (RIR/2018, arts. 49 e 702 a 705)]]: a fórmula e a opção irretratável do RRA.
+
+### IRRF de pessoas jurídicas: escrituração e alíquotas específicas (1%, 1,5% e órgãos federais) (RIR/2018, arts. 284, 714, 716, 718 a 720 e 723)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Escrituração na PJ beneficiária (RIR/2018, art. 284; IN RFB 1.700/2017, art. 233, § 1º, p. 13–14):** a receita entra pelo <mark>valor bruto</mark> (antes do desconto). O IRRF retido escritura-se como: **(a)** **despesa/encargo não dedutível** no lucro real, se **exclusivo na fonte**; **(b)** **ativo circulante** (antecipação dedutível do IRPJ apurado), nas demais hipóteses.
+- **Quadro das alíquotas específicas PJ → PJ (p. 14–16):**
+
+| Hipótese (RIR/2018) | Alíquota | Ponto de atenção |
+| --- | --- | --- |
+| **Serviços profissionais** (art. 714 — advocacia, medicina, engenharia, contabilidade etc.) | <mark>1,5%</mark> | Antecipação do IRPJ (art. 717) |
+| **Limpeza, conservação, segurança, vigilância e locação de mão de obra** (art. 716) | <mark>1%</mark> | Alíquota menor que a dos serviços profissionais — distratora clássica |
+| **Comissões, corretagens, representação comercial, mediação e propaganda/publicidade** (art. 718) | <mark>1,5%</mark> | Em propaganda, **excluem-se da base** repasses a rádio, TV, jornais e revistas (solidariedade pagadora + beneficiária pela comprovação, § 1º) |
+| **Cooperativas de trabalho e associações profissionais** (art. 719) | <mark>1,5%</mark> | Serviços pessoais prestados por associados ou colocados à disposição |
+| **Assessoria creditícia, mercadológica, gestão de crédito, seleção/riscos e contas a pagar/receber (*factoring*)** (art. 723) | <mark>1,5%</mark> | Antecipação; independe do regime tributário da prestadora |
+| **Órgãos, autarquias e fundações federais** (art. 720; Lei 9.430, art. 64) | <mark>15% × % de estimativa</mark> | Fornecimento de bens **ou** serviços; compensável só com IRPJ (§ 4º) |
+
+> [!quote]- Texto literal: RIR/2018, arts. 284, 714, caput, 716, 718, 720 e 723 (Planalto, vigente)
+> Art. 284. Na escrituração dos rendimentos auferidos com desconto do imposto sobre a renda retido pelas fontes pagadoras, serão observadas, nas empresas beneficiadas, as seguintes normas:
+> I - o rendimento percebido será escriturado como receita pela importância bruta, verificada antes de sofrer o desconto do imposto sobre a renda na fonte; e
+> II - o imposto descontado na fonte pagadora será escriturado, na empresa beneficiária do rendimento:
+> a) como despesa ou encargo não dedutível na determinação do lucro real, na hipótese de incidência exclusiva na fonte; e
+> b) como parcela do ativo circulante, nas demais hipóteses.
+> 
+> Art. 714. Ficam sujeitas à incidência do imposto sobre a renda na fonte, à alíquota de um e meio por cento, as importâncias pagas ou creditadas por pessoas jurídicas a outras pessoas jurídicas, civis ou mercantis, pela prestação de serviços caracterizadamente de natureza profissional (Decreto-Lei nº 2.030, de 9 de junho de 1983, art. 2º ; Decreto-Lei nº 2.065, de 1983, art. 1º, caput, inciso III ; Lei nº 7.450, de 1985, art. 52 ; e Lei nº 9.064, de 20 de junho de 1995, art. 6º) .
+> Art. 716. Ficam sujeitos à incidência do imposto sobre a renda na fonte à alíquota de um por cento as importâncias pagas ou creditadas por pessoas jurídicas a outras pessoas jurídicas pela prestação de serviços de limpeza, conservação, segurança, vigilância e pela locação de mão de obra (Decreto-Lei nº 2.462, de 30 de agosto de 1988, art. 3º ; e Lei nº 7.713, de 1988, art. 55 ).
+> 
+> Art. 718. Ficam sujeitas à incidência do imposto sobre a renda na fonte à alíquota de um e meio por cento, as importâncias pagas ou creditadas por pessoas jurídicas a outras pessoas jurídicas (Lei nº 7.450, de 1985, art. 53, caput , incisos I e II ; e Lei nº 9.064, de 1995, art. 6º) :
+> I - a título de comissões, corretagens ou outra remuneração pela representação comercial ou pela mediação na realização de negócios civis e comerciais; e
+> II - por serviços de propaganda e publicidade.
+> § 1º Na hipótese prevista no inciso II do caput , ficam excluídas da base de cálculo as importâncias pagas diretamente ou repassadas a empresas de rádio, televisão, jornais e revistas, atribuída à pessoa jurídica pagadora e à beneficiária responsabilidade solidária pela comprovação da realização efetiva dos serviços (Lei nº 7.450, de 1985, art. 53, parágrafo único) .
+> § 2º O imposto sobre a renda descontado na forma prevista nesta Seção será considerado antecipação do imposto sobre a renda devido pela pessoa jurídica (Lei nº 7.450, de 1985, art. 53, caput) .
+> 
+> Art. 720. Os pagamentos efetuados por órgãos, autarquias e fundações da administração pública federal a pessoas jurídicas, pelo fornecimento de bens ou pela prestação de serviços, ficam sujeitos à incidência do imposto sobre a renda na fonte, na forma prevista neste artigo ( Lei nº 9.430, de 1996, art. 64, caput ) .
+> § 1º O imposto sobre a renda retido será determinado por meio da aplicação da alíquota de quinze por cento sobre o resultado da multiplicação do valor pago pelo percentual de que trata o art. 220 , aplicável à espécie de receita correspondente ao tipo de bem fornecido ou de serviço prestado ( Lei nº 9.430, de 1996, art. 64, § 5º ).
+> § 2º A obrigação pela retenção do imposto sobre a renda será do órgão ou da entidade que efetuar o pagamento ( Lei nº 9.430, de 1996, art. 64, § 1º ).
+> § 3º O valor do imposto sobre a renda retido será considerado como antecipação do imposto sobre a renda devido pela pessoa jurídica ( Lei nº 9.430, de 1996, art. 64, § 3º ).
+> § 4º O valor retido correspondente ao imposto sobre a renda somente poderá ser compensado com o que for devido em relação a esse imposto ( Lei nº 9.430, de 1996, art. 64, § 4º ).
+> § 5º A retenção efetuada na forma prevista neste artigo dispensa, em relação à importância paga, as demais incidências na fonte previstas neste Livro.
+> § 6º Os pagamentos efetuados às pessoas jurídicas optantes pelo Simples Nacional não ficam sujeitos ao desconto do imposto sobre a renda de que trata este artigo ( Lei Complementar nº 123, de 2006, art. 13 ).
+> 
+> Art. 723. Ficam sujeitos ao desconto do imposto sobre a renda, à alíquota de um e meio por cento, deduzido do apurado no encerramento do período de apuração, as importâncias pagas ou creditadas por pessoas jurídicas a título de prestação de serviços a outras pessoas jurídicas que explorem as atividades de prestação de serviços de assessoria creditícia, mercadológica, gestão de crédito, seleção e riscos, administração de contas a pagar e a receber (Lei nº 10.833, de 2003, art. 29) .
+
+> [!tip]- Lupa: 1% × 1,5% × 4,65% nas retenções entre pessoas jurídicas
+> **A ideia em uma frase:** no IRRF entre PJs, quase tudo é **1,5%**, mas o bloco operacional (**limpeza, conservação, segurança, vigilância e locação de mão de obra**) cai para **1%**.
+> **O passo a passo:** (1) serviço profissional, mediação/corretagem, propaganda (sem repasses a veículos), cooperativa de trabalho ou *factoring* → **1,5%**; (2) limpeza, conservação, segurança, vigilância ou locação de MO → **1%** (art. 716); (3) órgão/autarquia/fundação federal → **15% × % de presunção** (art. 720); (4) **4,65%** não inclui IRRF — é só CSRF (CSLL 1% + COFINS 3% + PIS 0,65%, Lei 10.833, art. 31).
+> **O erro clássico:** aplicar 1,5% para segurança/limpeza, aplicar 1,5% fixo em pagamento de órgão federal, ou achar que 4,65% já engloba o IRRF.
+
+> [!info]- Ponte
+> - [[#IRPJ: lucro presumido — base de cálculo, percentuais e acréscimo da LC 224/2025 (RIR/2018, arts. 591, 592 e 595; LC 224/2025, art. 4º, §§ 4º e 5º)]]: os percentuais de estimativa usados na multiplicação do art. 720.
+
+### IRRF: dividendos pós-Lei 15.270/2025 (inclusive exterior e Simples), JCP e partes beneficiárias (Lei 9.249, art. 10; RIR/2018, arts. 726 a 729)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Lucros e dividendos pós-Lei 15.270/2025 (Lei 9.249, art. 10, caput, §§ 4º e 5º; Lei 9.250, arts. 6º-A e 16-A, p. 16–18):**
+  - **Beneficiário PF no País:** a não incidência do art. 10 fica condicionada aos arts. 6º-A e 16-A. Se os dividendos pagos por uma **mesma PJ a uma mesma PF** ultrapassarem <mark>R$ 50.000,00 no mês</mark>, incide IRRF de **10% sobre o total do mês** (não só sobre o excedente), a título de antecipação da tributação mínima anual;
+  - **Simples Nacional (P&R RFB, p. 17–18):** a RFB entende que a retenção de 10% acima de R$ 50.000/mês **também alcança** ME/EPP do Simples (a tributação do sócio não é matéria reservada à LC, afastando o art. 14 da LC 123/2006);
+  - **Remessas ao exterior (§ 4º):** IRRF de <mark>10%</mark>, salvo exceções (governos estrangeiros com reciprocidade, fundos soberanos qualificados e entidades previdenciárias equivalentes, além de tratados);
+  - **Regra de transição (§ 5º, I):** ficam fora do IRRF de 10% (mensal e exterior) e da tributação mínima os lucros apurados até **2025** cuja distribuição tenha sido aprovada até **31/12/2025** (desde que pagos nos termos originalmente aprovados; PDF cita 2026–2028).
+- **Juros sobre o Capital Próprio — JCP (RIR/2018, art. 726, p. 18):** IRRF de <mark>15%</mark> na data do pagamento ou crédito (antecipação para PJ no real/presumido/arbitrado; definitiva para PF e PJ isenta; isento para fundos de investimento).
+- **Partes beneficiárias ou de fundador (RIR/2018, arts. 727–729, p. 18–19):** tabela progressiva se pagos a **PF**; **15%** se pagos a **PJ**. Dispensa de retenção quando a beneficiária tem ações em bolsa/balcão (ou controlada por quem tem) ou é imune/isenta — <mark>exceto se a PJ isenta for entidade de previdência complementar</mark>.
+
+> [!quote]- Texto literal: Lei 9.249/1995, art. 10, caput, §§ 4º e 5º, I (redação da Lei 15.270/2025); RIR/2018, art. 726 (Planalto, vigente)
+> **Lei 9.249**
+> Art. 10. Os lucros ou dividendos calculados com base nos resultados apurados a partir do mês de janeiro de 1996, pagos ou creditados pelas pessoas jurídicas tributadas com base no lucro real, presumido ou arbitrado, não ficarão sujeitos à incidência do imposto de renda na fonte, nem integrarão a base de cálculo do imposto de renda do beneficiário, pessoa física ou jurídica, domiciliado no País, observado o disposto nos arts. 6º-A e 16-A da Lei nº 9.250, de 26 de dezembro de 1995. (Redação dada pela Lei nº 15.270, de 2025) Produção de efeitos
+> § 4º Os lucros ou dividendos pagos, creditados, entregues, empregados ou remetidos ao exterior ficarão sujeitos à incidência do imposto de renda na fonte à alíquota de 10% (dez por cento). (Incluído pela Lei nº 15.270, de 2025) Produção de efeitos
+> § 5º Não ficarão sujeitos à incidência do imposto de renda na fonte, nos termos do caput deste artigo, os lucros e dividendos: (Incluído pela Lei nº 15.270, de 2025) Produção de efeitos
+> I - relativos a resultados apurados até o ano-calendário de 2025: (Incluído pela Lei nº 15.270, de 2025) Produção de efeitos
+> a) cuja distribuição tenha sido aprovada até 31 de dezembro de 2025; e (Incluída pela Lei nº 15.270, de 2025) Produção de efeitos
+> b) sejam exigíveis nos termos da legislação civil ou empresarial, desde que seu pagamento, crédito, emprego ou entrega ocorra nos termos originalmente previstos no ato de aprovação; (Incluída pela Lei nº 15.270, de 2025) Produção de efeitos
+> 
+> **RIR/2018**
+> Art. 726. Ficam sujeitos ao imposto sobre a renda na fonte, à alíquota de quinze por cento, na data do pagamento ou do crédito, os juros sobre o capital próprio calculados sobre as contas do patrimônio líquido, na forma prevista no art. 355 ( Lei nº 9.249, de 1995, art. 9º, § 2º ).
+> § 1º O imposto sobre a renda retido na fonte será considerado ( Lei nº 9.249, de 1995, art. 9º, § 3º ; e Lei nº 9.430, de 1996, art. 51, parágrafo único ):
+> I - antecipação do imposto sobre a renda devido, na hipótese de beneficiário pessoa jurídica tributada com base no lucro real, presumido ou arbitrado; e
+> II - tributação definitiva, nas demais hipóteses, inclusive quando o beneficiário for pessoa jurídica isenta.
+> § 2º Na hipótese de beneficiária pessoa jurídica tributada com base no lucro real, o imposto previsto neste artigo poderá ainda ser compensado com o imposto retido por ocasião do pagamento ou do crédito de juros, a título de remuneração de capital próprio, ao seu titular, aos sócios ou aos acionistas ( Lei nº 9.249, de 1995, art. 9º, § 6º ).
+> § 3º Os juros de que trata este artigo recebidos pelos fundos de investimento ficam isentos de tributação ( Lei nº 9.532, de 1997, art. 28, § 10, alínea “b” ).
+
+> [!info]- Ponte
+> - [[#IRPF: altas rendas — retenção mensal de 10% sobre lucros e dividendos (Lei 9.250/1995, art. 6º-A)]]: a mecânica detalhada do art. 6º-A.
+> - [[#IRPJ: demais despesas dedutíveis, JCP e incentivos (RIR/2018, arts. 353 a 387, 566 e 567; Lei 9.249/1995, art. 9º)]]: limites de dedutibilidade do JCP na PJ pagadora.
+
+### IRRF: beneficiário não identificado (35%), prêmios, capitalização, decisões judiciais e rescisão contratual (RIR/2018, arts. 730 e 732 a 740)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Quadro de rendimentos diversos na fonte (p. 19–22):**
+
+| Rendimento (RIR/2018) | Alíquota | Natureza / observação-chave |
+| --- | --- | --- |
+| **Beneficiário não identificado** ou operação/causa não comprovada, inclusive remuneração indireta (art. 730) | <mark>35%</mark> | **Exclusiva na fonte**; despesa **indedutível** no lucro real (art. 316); valor pago é considerado **líquido** → **reajustamento da base** (`base = líquido / 0,65`) |
+| **Prêmios em dinheiro em loterias e concursos desportivos** (art. 732) | <mark>30%</mark> | **Exclusiva na fonte**; incide só sobre o que exceder a 1ª faixa da tabela mensal (§ 1º) |
+| **Apostas de quota fixa e *fantasy sport*** (Lei 14.790/2023, art. 31 — só pelo PDF) | <mark>15%</mark> | Prêmios líquidos; não confundir com os 30% das loterias tradicionais |
+| **Prêmios em bens e serviços** em concursos/sorteios (art. 733) | <mark>20%</mark> | **Exclusiva na fonte** sobre valor de mercado; <mark>não se aplica o reajustamento da base</mark> (§ 2º) |
+| **Títulos de capitalização** (art. 736) | <mark>25%</mark> (sorteio/lucros) · <mark>20%</mark> (resgate sem sorteio) | Antecipação para PJ (real/presumido/arbitrado); exclusiva para PF e PJ isenta |
+| **Prêmios a proprietários e criadores de cavalos de corrida** (art. 737) | <mark>15%</mark> | Antecipação apenas para PJ no **lucro real**; exclusiva nos demais casos |
+| **Juros e indenização por lucros cessantes por sentença judicial a PJ** (art. 738) | <mark>5%</mark> | Deduzido do IRPJ no encerramento do período |
+| **Decisão da Justiça Federal — precatório ou RPV** (art. 739) | <mark>3%</mark> | Retido pela instituição financeira **sem deduções** (antecipação PF / dedução PJ); dispensada se beneficiário declarar isenção/não incidência (§ 1º) |
+| **Multas e vantagens por rescisão de contrato** pagas por PJ a PF ou PJ, inclusive isenta (art. 740) | <mark>15%</mark> | Ressalvadas indenizações **trabalhistas** e de **danos patrimoniais** |
+| **Créditos de programas de estímulo à nota fiscal** (ICMS/ISS, ex.: NF Paulista — arts. 734–735) | **Não incide** (PJ e PF) | **Exceção (art. 735, p. u.):** prêmios recebidos por meio de **sorteios** sofrem incidência |
+
+> [!quote]- Texto literal: RIR/2018, arts. 730, 732, 733, 735, 738, 739 e 740, caput (Planalto, vigente)
+> Art. 730. Fica sujeito à incidência do imposto sobre a renda exclusivamente na fonte, à alíquota de trinta e cinco por cento, todo pagamento efetuado pelas pessoas jurídicas a beneficiário não identificado, ressalvado o disposto em normas especiais (Lei nº 8.981, de 1995, art. 61, caput ) .
+> § 1º A incidência de que trata o caput aplica-se, também, aos pagamentos efetuados ou aos recursos entregues a terceiros ou sócios, acionistas ou titulares, contabilizados ou não, quando não for comprovada a operação ou a sua causa (Lei nº 8.981, de 1995, art. 61, § 1º) .
+> § 2º Considera-se vencido o imposto sobre a renda na fonte no dia do pagamento da referida importância (Lei nº 8.981, de 1995, art. 61, § 2º).
+> § 3º O rendimento será considerado líquido e caberá o reajustamento do rendimento bruto sobre o qual recairá o imposto sobre a renda (Lei nº 8.981, de 1995, art. 61, § 3º) .
+> 
+> Art. 732. Ficam sujeitos à incidência do imposto sobre a renda exclusivamente na fonte, à alíquota de trinta por cento:
+> I - os lucros decorrentes de prêmios em dinheiro obtidos em loterias, inclusive as instantâneas, mesmo as de finalidade assistencial, ainda que exploradas diretamente pelo Estado, concursos desportivos em geral, compreendidos os de turfe e os sorteios de qualquer espécie, exclusive os de antecipação nos títulos de capitalização e os de amortização e resgate das ações das sociedades anônimas ( Lei nº 4.506, de 1964, art. 14 ); e
+> II - os prêmios em concursos de prognósticos desportivos, independentemente do valor do rateio atribuído a cada ganhador (Decreto-Lei nº 1.493, de 7 de dezembro de 1976, art. 10) .
+> § 1º O imposto sobre prêmios obtidos em loterias e sweepstake incidirá, a partir de 1º de janeiro de 2008, apenas sobre o valor do prêmio em dinheiro que exceder ao valor da primeira faixa da tabela de incidência mensal do imposto de renda da pessoa física (Decreto-Lei nº 204, de 27 de fevereiro de 1967, art. 5º, § 1º e § 2º ; e Lei nº 11.941, de 2009, art. 56) .
+> § 2º O imposto sobre a renda será retido na data do pagamento, do crédito, da entrega, do emprego ou da remessa, o que ocorrer primeiro.
+> 
+> Art. 733. Os prêmios distribuídos sob a forma de bens e serviços, por meio de concursos e sorteios de qualquer espécie, ficam sujeitos à incidência do imposto sobre a renda exclusivamente na fonte, à alíquota de vinte por cento (Lei nº 8.981, de 1995, art. 63, caput) .
+> § 1º O imposto de que trata este artigo incidirá sobre o valor de mercado do prêmio, na data da distribuição, e será pago até o terceiro dia útil subsequente ao decêndio da data da distribuição ( Lei nº 8.981, de 1995, art. 63, § 1º ; e Lei nº 11.196, de 2005, art. 70, caput, inciso I, alínea “b”, item 2) .
+> § 2º Compete à pessoa jurídica que proceder à distribuição de prêmios efetuar o pagamento do imposto correspondente, hipótese em que não se aplica o reajustamento da base de cálculo (Lei nº 8.981, de 1995, art. 63, § 2º) .
+> § 3º O disposto neste artigo não se aplica aos prêmios em dinheiro de que trata o art. 732 (Lei nº 8.981, de 1995, art. 63, § 3º).
+> 
+> Art. 735. Não ficam sujeitos à incidência do imposto sobre a renda na fonte os rendimentos pagos em espécie a pessoas físicas pelos Estados, pelo Distrito Federal e pelos Municípios, relativos ao ICMS e ao ISS, no âmbito de programas de concessão de crédito voltados ao estímulo à solicitação de documento fiscal na aquisição de mercadorias e serviços ( Lei nº 7.713, de 1988, art. 6º ).
+> Parágrafo único. O disposto neste artigo não se aplica aos prêmios recebidos por meio de sorteios, em espécie, bens ou serviços, no âmbito dos programas referidos no caput .
+> 
+> Art. 738. Ficam sujeitas ao desconto do imposto sobre a renda na fonte, à alíquota de cinco por cento, as importâncias pagas às pessoas jurídicas a título de juros e de indenizações por lucros cessantes, decorrentes de sentença judicial (Lei nº 8.981, de 1995, art. 60, caput, inciso I) .
+> Parágrafo único. O imposto sobre a renda descontado na forma prevista neste artigo será deduzido do imposto sobre a renda devido no encerramento do período de apuração (Lei nº 8.981, de 1995, art. 60, parágrafo único) .
+> 
+> Art. 739. O imposto sobre a renda sobre os rendimentos pagos, em cumprimento a decisão da Justiça Federal, por meio de precatório ou de requisição de pequeno valor, será retido na fonte pela instituição financeira responsável pelo pagamento e incidirá à alíquota de três por cento sobre o montante pago, sem deduções, no momento do pagamento ao beneficiário ou ao seu representante legal (Lei nº 10.833, de 2003, art. 27, caput ) .
+> § 1º Fica dispensada a retenção do imposto sobre a renda quando o beneficiário declarar à instituição financeira responsável pelo pagamento que os rendimentos recebidos são isentos ou não tributáveis, ou que, na hipótese de pessoa jurídica, esta seja optante pelo Simples Nacional (Lei nº 10.833, de 2003, art. 27, § 1º ; e Lei Complementar nº 123 de 2006, art. 13 ).
+> § 2º O imposto sobre a renda retido na fonte na forma prevista no caput será (Lei nº 10.833, de 2003, art. 27, § 2º) :
+> I - considerado antecipação do imposto apurado na declaração de ajuste anual das pessoas físicas; ou
+> II - deduzido do imposto apurado no encerramento do período de apuração ou na data da extinção, na hipótese de beneficiário pessoa jurídica.
+> § 3º A instituição financeira deverá, na forma, no prazo e nas condições estabelecidas pela Secretaria da Receita Federal do Brasil do Ministério da Fazenda, fornecer à pessoa física ou à jurídica beneficiária o comprovante de rendimentos pagos e de retenção do imposto sobre a renda na fonte e apresentar à referida Secretaria declaração da qual conste informações sobre (Lei nº 10.833, de 2003, art. 27, § 3º) :
+> I - os pagamentos efetuados à pessoa física ou à jurídica beneficiária e o imposto sobre a renda retido na fonte;
+> II - os honorários pagos a perito e o imposto sobre a renda retido na fonte; e
+> III - a indicação do advogado da pessoa física ou jurídica beneficiária.
+> § 4º O disposto neste artigo não se aplica aos:
+> I - depósitos efetuados pelos Tribunais Regionais Federais anteriormente a 1º de fevereiro de 2004 (Lei nº 10.833, de 2003, art. 27, § 4º) ; e
+> II - aos rendimentos recebidos acumuladamente e submetidos à incidência do imposto sobre a renda com base na tabela progressiva, quando correspondentes a anos-calendário anteriores ao do recebimento, que se submetam à incidência na fonte na forma prevista no art. 702 ao art. 706 ( Lei nº 7.713, de 1988, art. 12-A ).
+> 
+> Art. 740. Ficam sujeitas ao imposto sobre a renda na fonte, à alíquota de quinze por cento, as multas ou as demais vantagens pagas ou creditadas por pessoa jurídica, ainda que a título de indenização, a pessoa física ou jurídica beneficiária, inclusive isenta, em decorrência de rescisão de contrato ( Lei nº 9.430, de 1996, art. 70, caput ).
+
+> [!tip]- Lupa: reajustamento da base nos 35% (art. 730) × dispensa de reajuste nos 20% (art. 733)
+> **A ideia em uma frase:** no beneficiário não identificado, o valor entregue já é o **líquido** (65%), então a fonte paga 35% sobre o bruto reajustado (equivalente a ~53,85% do líquido); nos prêmios em bens/serviços (20%), a lei afasta expressamente o reajuste.
+> **O passo a passo:** (1) PJ paga R$ 65.000 sem identificar o beneficiário (exemplo do PDF, p. 19); (2) reajusta a base: `65.000 / (1 − 0,35) = R$ 100.000`; (3) IRRF = `35% × 100.000 = R$ 35.000`; (4) além disso, a despesa é **indedutível** no lucro real (art. 316). Já num carro sorteado de R$ 100.000 (art. 733, § 2º), o IRRF é direto `20% × 100.000 = R$ 20.000`, sem reajuste (*exemplo ilustrativo (sem lastro)*).
+> **O erro clássico:** calcular 35% direto sobre R$ 65.000 no beneficiário não identificado, ou confundir os 30% das loterias com os 15% das apostas de quota fixa e os 20% dos prêmios em bens.
+
+> [!info]- Ponte
+> - [[#IRPF: tributação exclusiva na fonte — 13º, PLR, aplicações, prêmios, JCP e não residentes (Lei 9.250/1995, art. 3º-A, § 3º; IN SRF 208/2002, arts. 35 e 36)]]: visão do lado da pessoa física beneficiária.
+
+### IRRF: residentes ou domiciliados no exterior — 15% × 25%, Tema 1174 do STF e ganho de capital (RIR/2018, arts. 741, 744 a 746 e 765)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Alcance (RIR/2018, art. 741, p. 23):** somente rendimentos de **fontes situadas no País**, percebidos por: (I) PF/PJ residentes ou domiciliados no exterior; (II) ausentes por mais de 12 meses (salvo a serviço do País por autarquias/repartições brasileiras no exterior); (III) PF com visto temporário; (IV) residente que passar a não residente (desde a caracterização).
+- **Mapa de alíquotas para não residentes (p. 23–25):**
+
+| Rendimento remetido ao exterior | Alíquota de IRRF | Regra / precedente |
+| --- | --- | --- |
+| **Regra geral** (sem tributação específica — art. 744) | <mark>15%</mark> | Inclui pecúlios, prêmios em concursos, *leasing* de bens de capital, colocação de ações/títulos, propriedade industrial |
+| **Serviços técnicos, assistência técnica, administrativa e semelhantes** (art. 765) | <mark>15%</mark> | Retenção obrigatória na data do pagamento, crédito, entrega, emprego ou remessa (ver também Lei 10.168, art. 2º-A) |
+| **Trabalho (com ou sem vínculo) e serviços em geral** (art. 746) | <mark>25%</mark> | Exclui os serviços técnicos/assistência do art. 765 |
+| **Beneficiário em país ou dependência com tributação favorecida** (art. 744, § 1º) | <mark>25%</mark> | Regra geral (salvo disciplina específica ou tratado) |
+| **Aposentadoria e pensão previdenciária** (STF, **Tema 1174** — p. 24) | <mark>Tabela progressiva mensal</mark> (com redução 2026) | STF declarou **inconstitucional** o IRRF de 25% do art. 7º da Lei 9.779; exclusiva na fonte, em regra sem deduções e **sem** parcela isenta 65+ |
+| **Pensão alimentícia** (direito de família — STF, **ADI 5.422**) | **Não incide** | Vale inclusive para beneficiário não residente (supera o art. 744, I, quanto a alimentos de família) |
+| **Ganho de capital** de bens no Brasil (art. 745) | <mark>15% a 22,5%</mark> (ou **25%** em paraíso fiscal) | Progressiva: 15% até R$ 5M; 17,5% de 5M a 10M; 20% de 10M a 30M; 22,5% acima de 30M; apurado em reais; retido pelo **adquirente** no Brasil ou pelo **procurador** se o adquirente também estiver no exterior |
+
+> [!quote]- Texto literal: RIR/2018, arts. 744, § 1º, 745, 746 e 765 (Planalto, vigente)
+> **Art. 744** (...)
+> § 1º Os rendimentos de residentes ou domiciliados em países ou dependências classificados, observado o disposto no art. 254 , como de tributação favorecida, ficam sujeitos à incidência do imposto sobre a renda, à alíquota de vinte e cinco por cento, exceto quanto às hipóteses previstas nos incisos III, VI e VII do caput . (Lei nº 9.779, de 1999, art. 8º) .
+> 
+> Art. 745. O ganho de capital auferido por residente ou domiciliado no exterior será apurado e tributado de acordo com as regras aplicáveis aos residentes no País, e ficará sujeito à incidência do imposto sobre a renda com a aplicação das alíquotas previstas no art. 153 (Lei nº 8.981, de 1995, art. 21 ; Lei nº 9.249, de 1995, art. 18 ; e Lei nº 13.259, de 2016, art. 2º) .
+> § 1º O ganho de capital, inclusive aquele relativo a investimento em moeda estrangeira, será apurado em reais ( Lei nº 9.249, de 1995, art. 18 ; e Medida Provisória nº 2.158-35, de 2001, art. 24, § 3º e § 4º ).
+> § 2º Na hipótese de bem localizado no País, o imposto sobre a renda incidirá inclusive quando o adquirente for residente ou domiciliado no exterior (Lei nº 10.833, de 2003, art. 26) .
+> § 3º O adquirente, pessoa física ou jurídica, residente ou domiciliada no País, ou o procurador, quando o adquirente for residente ou domiciliado no exterior, fica responsável pela retenção e pelo recolhimento do imposto sobre a renda incidente sobre o ganho de capital auferido por pessoa física ou jurídica residente ou domiciliada no exterior que alienar bens localizados no País (Lei nº 10.833, de 2003, art. 26) .
+> § 4º O ganho de capital decorrente de operação em que o beneficiário seja residente ou domiciliado em país ou dependência com tributação favorecida, a que se refere o art. 254 , ficará sujeito à incidência do imposto sobre a renda na fonte à alíquota de vinte e cinco por cento (Lei nº 10.833, de 2003, art. 47) .
+> 
+> Art. 746. Os rendimentos do trabalho, com ou sem vínculo empregatício, de aposentadoria, de pensão e os rendimentos da prestação de serviços, pagos, creditados, entregues, empregados ou remetidos a residentes ou domiciliados no exterior, ficam sujeitos à incidência do imposto sobre a renda na fonte, à alíquota de vinte e cinco por cento, excepcionado, no que se refere a serviços, o disposto no art. 765 (Lei nº 9.779, de 1999, art. 7º ).
+> 
+> Art. 765. Ficam sujeitos à incidência do imposto sobre a renda na fonte, à alíquota de quinze por cento, os rendimentos de serviços técnicos e de assistência técnica, administrativa e semelhantes derivados do País e recebidos por pessoa física ou jurídica residente ou domiciliada no exterior, independentemente da forma de pagamento e do local e da data em que a operação tenha sido contratada, os serviços executados ou a assistência prestada (Decreto-Lei nº 1.418, de 3 de setembro de 1975, art. 6º ; Lei nº 9.249, de 1995, art. 28 ; Lei nº 9.779, de 1999, art. 7º ; Lei nº 10.168, de 29 de dezembro de 2000, art. 2º-A ; e Medida Provisória nº 2.159-70, de 2001, art. 3º ).
+> Parágrafo único. A retenção do imposto sobre a renda será obrigatória na data do pagamento, do crédito, da entrega, do emprego ou da remessa dos rendimentos ( Decreto-Lei nº 5.844, de 1943, art. 100, caput ).
+
+> [!tip]- Lupa: 15% × 25% nas remessas ao exterior
+> **A ideia em uma frase:** para o exterior, **serviço comum / trabalho / paraíso fiscal = 25%**; **serviço técnico / assistência técnica ou administrativa / regra geral = 15%**; **aposentadoria = tabela progressiva** (Tema 1174).
+> **O passo a passo:** (1) é aposentadoria/pensão previdenciária? Tabela progressiva (Tema 1174); pensão alimentícia de família? Não incide (ADI 5.422); (2) o beneficiário está em paraíso fiscal? **25%** (inclusive no ganho de capital, art. 745, § 4º); (3) é serviço técnico, assistência técnica ou administrativa? **15%** (art. 765); (4) é trabalho ou outro serviço comum? **25%** (art. 746); (5) demais rendimentos sem regra própria? **15%** (art. 744).
+> **O erro clássico:** cobrar 25% sobre assistência técnica (é 15%, art. 765) ou sobre aposentadoria de não residente (inconstitucional pelo Tema 1174), ou cobrar 15% sobre trabalho sem vínculo (é 25%, art. 746 — FCC 2025 TRT-15).
+
+> [!info]- Ponte
+> - [[#IRPF: transferência de domicílio, paraíso fiscal e domicílio de residentes no exterior (RIR/2018, arts. 28 a 32)]]: critérios de caracterização de não residente.
+> - [[#CIDE-Remessas: IRRF correlato, trânsito orçamentário e piso regional de 30% (Lei 10.168/2000, arts. 2º-A, 2º-B, 4º e 6º)]]: o art. 2º-A da Lei 10.168 reduz o IRRF de assistência administrativa para 15% e o art. 2º-B afasta o IRRF em cursos para servidores públicos no exterior.
+
+### IRRF: responsabilidade da fonte pagadora, solidariedade de administradores e dispensa de R$ 10 (RIR/2018, arts. 775, 782, 783 e 785; PN Cosit 1/2002)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Dever de reter e recolher (RIR/2018, arts. 775 e 782, p. 25):** compete à **fonte pagadora** reter e recolher o IRRF, ficando obrigada ao recolhimento <mark>ainda que não o tenha retido</mark>.
+- **Falta de retenção — antecipação × exclusiva na fonte (RIR, art. 782, p. u.; PN Cosit 1/2002, p. 25):**
+
+| Natureza da retenção | Se a fonte NÃO reteve (após o ajuste / comprovação de declaração pelo beneficiário) | Quem arca com multa e juros pela omissão |
+| --- | --- | --- |
+| **Exclusiva na fonte** | A **fonte pagadora** continua responsável pelo imposto | **Fonte pagadora** |
+| **Antecipação** | Comprovada a inclusão na declaração (ou após o prazo de apuração definitiva), o imposto passa ao **beneficiário** — a fonte não paga o principal de novo | **Fonte pagadora** (penalidade e juros de mora) |
+
+- **Solidariedade dos administradores (RIR/2018, art. 783, p. 25):** se o imposto foi **efetivamente descontado** e **não recolhido**, respondem **solidariamente** os acionistas controladores, diretores, gerentes ou representantes da PJ privada, restritos ao período de sua administração/gestão.
+- **Dispensa de retenção ≤ R$ 10,00 (RIR/2018, art. 785; Lei 9.430, art. 67, p. 25–26):** dispensada a retenção de IRRF de valor **igual ou inferior a R$ 10,00** sobre rendimentos que integrem o ajuste anual da PF ou a base do IRPJ (real, presumido ou arbitrado). *Exemplo do PDF:* pagamento único de duas NFs de R$ 400 (R$ 800 × 1,5% = R$ 12) → **retém**; pagamento isolado de R$ 500 (R$ 7,50) → **dispensa**.
+
+> [!quote]- Texto literal: RIR/2018, arts. 775, 782, 783 e 785 (Planalto, vigente)
+> Art. 775. Compete à fonte reter o imposto sobre a renda de que trata este Título ( Decreto-Lei nº 5.844, de 1943, art. 99 e art. 100 ; e Lei nº 7.713, de 1988, art. 7º, § 1º ).
+> 
+> Art. 782. A fonte pagadora fica obrigada ao recolhimento do imposto sobre a renda, ainda que não o tenha retido ( Decreto-Lei nº 5.844, de 1943, art. 103 ).
+> Parágrafo único. Na hipótese prevista neste artigo, quando se tratar de imposto sobre a renda devido como antecipação e a fonte pagadora comprovar que o beneficiário já incluiu o rendimento em sua declaração, será aplicada a penalidade prevista no art. 1.019 , além dos juros de mora pelo atraso, calculados sobre o valor do imposto sobre a renda que deveria ter sido retido, sem obrigatoriedade do recolhimento deste (Lei nº 10.426, de 24 de abril de 2002, art. 9º).
+> 
+> Art. 783. São solidariamente responsáveis com o sujeito passivo os acionistas controladores, os diretores, os gerentes ou os representantes de pessoas jurídicas de direito privado pelos créditos decorrentes do não recolhimento do imposto sobre a renda descontado na fonte (Decreto-Lei nº 1.736, de 20 de dezembro de 1979, art. 8º, caput) .
+> Parágrafo único. A responsabilidade das pessoas a que se refere o caput restringe-se ao período da administração, da gestão ou da representação (Decreto-Lei nº 1.736, de 1979, art. 8º, parágrafo único) .
+> 
+> Art. 785. Fica dispensada a retenção de imposto sobre a renda, de valor igual ou inferior a dez reais, incidente na fonte sobre rendimentos que devam integrar ( Lei nº 9.430, de 1996, art. 67 ):
+> I - a base de cálculo do imposto sobre a renda devido na declaração de ajuste anual das pessoas físicas; e
+> II - a base de cálculo do imposto sobre a renda devido pelas pessoas jurídicas tributadas com base no lucro real, presumido ou arbitrado.
+
+> [!tip]- Lupa: fonte não reteve — quando paga o principal e quando paga só multa/juros
+> **A ideia em uma frase:** se o imposto era **definitivo na fonte**, só a fonte pode pagar; se era **antecipação**, depois que o beneficiário já acertou as contas na declaração, cobrar o principal da fonte seria bis in idem — sobram só multa e juros.
+> **O passo a passo:** (1) fonte reteve e não recolheu → principal + acréscimos + **solidariedade** dos administradores (art. 783); (2) fonte não reteve em tributação **exclusiva** → fonte paga principal + multa + juros; (3) fonte não reteve em **antecipação** e beneficiário incluiu na declaração → fonte fica livre do principal, mas paga **multa e juros** (art. 782, p. u.; PN Cosit 1/2002).
+> **O erro clássico:** afirmar que a falta de retenção exonera o beneficiário na antecipação (errado — VUNESP 2023 Unicamp) ou exime a fonte de multa e juros quando o beneficiário declara.
+
+> [!info]- Ponte
+> - [[#IRPF: regimes de tributação × regimes de retenção e falta de retenção (CTN, arts. 45, p. u., e 128; PN Cosit 1/2002)]]: a análise completa do PN Cosit 1/2002 no IRPF.
+
+### IRRF: retenção por estatais federais (Siafi) e reajustamento da base quando a fonte assume o ônus (RIR/2018, arts. 721, 722 e 786)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Estatais federais obrigadas à retenção do art. 720 (RIR/2018, arts. 721 e 722; Lei 10.833, arts. 34–36 — só pela lei):** empresas públicas, sociedades de economia mista e demais entidades com maioria do capital votante da União que recebam recursos do Tesouro e executem orçamento no **Siafi** retêm na forma do art. 720 (antecipação do IRPJ do beneficiário).
+- **Exceção do art. 721, § 1º (combustíveis e biocombustíveis):** a retenção **não se aplica** à aquisição de **(I)** petróleo, gasolina, gás natural, diesel, GLP, QAV e demais derivados; e **(II)** álcool, biodiesel e demais biocombustíveis. *(Não é uma exclusão geral de "aquisição de bens" — ver correção do comentário CESPE 2023 TBG no Cobrado em prova.)*
+- **Trava do Siafi na dispensa de R$ 10 (art. 721, § 3º):** a dispensa de retenção ≤ R$ 10,00 **não se aplica** ao <mark>DARF eletrônico efetuado por meio do Siafi</mark>. Recolhimento até o último dia útil do segundo decêndio do mês subsequente (art. 722).
+- **Reajustamento do rendimento bruto (RIR/2018, art. 786 — só pela lei):** regra geral — sempre que a **fonte pagadora assumir o ônus do imposto** devido pelo beneficiário, o valor pago/creditado/remetido é considerado **líquido**, exigindo reajustamento do rendimento bruto (`bruto = líquido / (1 − alíquota)`), ressalvadas exceções expressas em lei (como prêmios em bens do art. 733, § 2º).
+
+> [!quote]- Texto literal: RIR/2018, arts. 721, 722 e 786 (Planalto, vigente)
+> Art. 721. Ficam obrigadas a efetuar as retenções do imposto sobre a renda na fonte, na forma prevista no art. 720 , as seguintes entidades da administração pública federal (Lei nº 10.833, de 2003, art. 34, caput ) :
+> I - empresas públicas;
+> II - sociedades de economia mista; e
+> III - demais entidades em que a União, direta ou indiretamente, detenha a maioria do capital social com direito a voto e que dela recebam recursos do Tesouro Nacional e estejam obrigadas a registrar sua execução orçamentária e financeira na modalidade total no Sistema Integrado de Administração Financeira do Governo Federal - Siafi.
+> § 1º A retenção a que se refere o caput não se aplica à hipótese de pagamentos relativos à aquisição de (Lei nº 10.833, de 2003, art. 34, parágrafo único) :
+> I - petróleo, gasolina, gás natural, óleo diesel, gás liquefeito de petróleo, querosene de aviação e demais derivados de petróleo e gás natural; e
+> II - álcool, biodiesel e demais biocombustíveis.
+> § 2º Os valores retidos na forma prevista neste artigo serão considerados como antecipação do imposto sobre a renda devido pelo contribuinte que sofreu a retenção (Lei nº 10.833, de 2003, art. 36) .
+> § 3º Fica dispensada a retenção de valor igual ou inferior a R$ 10,00 (dez reais), exceto na hipótese de DARF eletrônico efetuado por meio do Siafi (Lei nº 10.833, de 2003, art. 31, § 3º) .
+> 
+> Art. 722. Os valores retidos no mês, na forma prevista no art. 721 , deverão ser recolhidos ao Tesouro Nacional pela entidade que efetuar a retenção ou, de forma centralizada, pelo estabelecimento matriz da pessoa jurídica, até o último dia útil do segundo decêndio do mês subsequente àquele mês em que tiver ocorrido o pagamento à pessoa jurídica fornecedora dos bens ou à prestadora do serviço (Lei nº 10.833, de 2003, art. 35) .
+> 
+> Art. 786. Quando a fonte pagadora assumir o ônus do imposto sobre a renda devido pelo beneficiário, a importância paga, creditada, empregada, remetida ou entregue será considerada líquida e caberá o reajustamento do rendimento bruto, sobre o qual recairá o imposto, ressalvadas as hipóteses a que se referem o art. 733 e o § 1º do art. 761 (Lei nº 4.154, de 1962, art. 5º ; e Lei nº 8.981, de 1995, art. 63, § 2º) .
+
+> [!info]- Ponte
+> - [[#IRRF de pessoas jurídicas: escrituração e alíquotas específicas (1%, 1,5% e órgãos federais) (RIR/2018, arts. 284, 714, 716, 718 a 720 e 723)]]: o art. 720 que o art. 721 estende às estatais federais.
+
+### Retenções na fonte de CSLL, COFINS e PIS (CSRF — 4,65%): serviços, dispensa e Simples Nacional (Lei 10.833/2003, arts. 30 a 32 e 35)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Serviços sujeitos (Lei 10.833/2003, art. 30 — só pela lei):** pagamentos de PJ a outra PJ de direito privado por **limpeza, conservação, manutenção, segurança, vigilância, transporte de valores, locação de mão de obra**, assessoria creditícia/mercadológica/gestão de crédito/seleção e riscos/contas a pagar e receber, e **serviços profissionais** — inclusive quando pagos por associações, sindicatos, Sistema S, cooperativas, fundações privadas e **condomínios edilícios** (§ 1º). Sem prejuízo do IRRF (§ 3º).
+- **Alíquota total de 4,65% (art. 31):** <mark>1% CSLL + 3% COFINS + 0,65% PIS/PASEP</mark>. As alíquotas de 0,65% e 3% aplicam-se **mesmo quando a prestadora está no regime não cumulativo** (§ 1º). Se a prestadora for isenta de alguma contribuição, retêm-se apenas as demais (§ 2º).
+- **Dispensa ≤ R$ 10,00 (art. 31, § 3º):** dispensada a retenção de valor igual ou inferior a **R$ 10,00**, <mark>exceto DARF eletrônico via Siafi</mark> (o antigo limite de R$ 5.000 por mês do § 4º foi **revogado** pela Lei 13.137/2015).
+- **Exclusões e Simples Nacional (arts. 30, § 2º, e 32):** optantes pelo **Simples Nacional** **não são obrigadas a reter** (art. 30, § 2º) e **não sofrem retenção** (art. 32, III). Também não se exige retenção de **CSLL** nos pagamentos a **cooperativas** (art. 32, I), nem de CSRF a empresas estrangeiras de transporte de valores (II); em transporte internacional de valores por empresa nacional e estaleiros navais do REB, retém-se **só CSLL** (parágrafo único). Recolhimento centralizado pela matriz até o último dia útil do segundo decêndio do mês seguinte (art. 35).
+
+> [!quote]- Texto literal: Lei 10.833/2003, arts. 30, 31, 32 e 35 (Planalto, vigente)
+> Art. 30. Os pagamentos efetuados pelas pessoas jurídicas a outras pessoas jurídicas de direito privado, pela prestação de serviços de limpeza, conservação, manutenção, segurança, vigilância, transporte de valores e locação de mão-de-obra, pela prestação de serviços de assessoria creditícia, mercadológica, gestão de crédito, seleção e riscos, administração de contas a pagar e a receber, bem como pela remuneração de serviços profissionais, estão sujeitos a retenção na fonte da Contribuição Social sobre o Lucro Líquido - CSLL, da COFINS e da contribuição para o PIS/PASEP. (Vide Medida Provisória nº 232, 2004)
+> § 1o O disposto neste artigo aplica-se inclusive aos pagamentos efetuados por:
+> I - associações, inclusive entidades sindicais, federações, confederações, centrais sindicais e serviços sociais autônomos;
+> II - sociedades simples, inclusive sociedades cooperativas;
+> III - fundações de direito privado; ou
+> IV - condomínios edilícios.
+> § 2o Não estão obrigadas a efetuar a retenção a que se refere o caput as pessoas jurídicas optantes pelo SIMPLES.
+> § 3o As retenções de que trata o caput serão efetuadas sem prejuízo da retenção do imposto de renda na fonte das pessoas jurídicas sujeitas a alíquotas específicas previstas na legislação do imposto de renda.
+> 
+> Art. 31. O valor da CSLL, da COFINS e da contribuição para o PIS/PASEP, de que trata o art. 30, será determinado mediante a aplicação, sobre o montante a ser pago, do percentual de 4,65% (quatro inteiros e sessenta e cinco centésimos por cento), correspondente à soma das alíquotas de 1% (um por cento), 3% (três por cento) e 0,65% (sessenta e cinco centésimos por cento), respectivamente.
+> § 1o As alíquotas de 0,65% (sessenta e cinco centésimos por cento) e 3% (três por cento) aplicam-se inclusive na hipótese de a prestadora do serviço enquadrar-se no regime de não-cumulatividade na cobrança da contribuição para o PIS/PASEP e da COFINS. (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
+> § 2o No caso de pessoa jurídica beneficiária de isenção, na forma da legislação específica, de uma ou mais das contribuições de que trata este artigo, a retenção dar-se-á mediante a aplicação da alíquota específica correspondente às contribuições não alcançadas pela isenção.
+> § 3o Fica dispensada a retenção de valor igual ou inferior a R$ 10,00 (dez reais), exceto na hipótese de Documento de Arrecadação de Receitas Federais - DARF eletrônico efetuado por meio do Siafi. (Redação dada pela Lei nº 13.137, de 2015)
+> 
+> Art. 32. A retenção de que trata o art. 30 não será exigida na hipótese de pagamentos efetuados a:
+> I – cooperativas, relativamente à CSLL; (Redação dada pela Lei nº 10.865, de 2004)
+> II – empresas estrangeiras de transporte de valores; (Redação dada pela Lei nº 10.865, de 2004) (Vide Medida Provisória nº 232, 2004)
+> III - pessoas jurídicas optantes pelo SIMPLES.
+> Parágrafo único. A retenção da COFINS e da contribuição para o PIS/PASEP não será exigida, cabendo, somente, a retenção da CSLL nos pagamentos:
+> I – a título de transporte internacional de valores efetuados por empresa nacional; (Redação dada pela Lei nº 10.865, de 2004) (Vide Medida Provisória nº 232, 2004)
+> II - aos estaleiros navais brasileiros nas atividades de conservação, modernização, conversão e reparo de embarcações pré-registradas ou registradas no Registro Especial Brasileiro - REB, instituído pela Lei no 9.432, de 8 de janeiro de 1997.
+> 
+> Art. 35. Os valores retidos no mês, na forma dos arts. 30, 33 e 34 desta Lei, deverão ser recolhidos ao Tesouro Nacional pelo órgão público que efetuar a retenção ou, de forma centralizada, pelo estabelecimento matriz da pessoa jurídica, até o último dia útil do segundo decêndio do mês subsequente àquele mês em que tiver ocorrido o pagamento à pessoa jurídica fornecedora dos bens ou prestadora do serviço. (Redação dada pela Lei nº 13.137, de 2015)
+
+> [!info]- Ponte
+> - [[#PIS e COFINS: apuração mensal, prazo de recolhimento (25º dia) e dedução de retenções (Lei 10.833, art. 11; IN RFB 2.121/2022, arts. 113, 114 e 120)]]: dedução das retenções na apuração mensal de PIS/COFINS (e as questões CESPE/EMBRAPA e CESPE/Mossoró no PDF 16).
+
+> [!example]- Cobrado em prova (PDF 17, p. 4–5, 22–23 e 26–41)
+> - **VUNESP 2024, TJ-SP (Cartórios); CESPE 2023, AGER-MT; SELECON 2022, AMAZUL (p. 27–28 e 33–35):** trabalho assalariado sofre IRRF pago por PF ou PJ; trabalho não assalariado e aluguéis só sofrem IRRF quando pagos por PJ (emolumentos de notários pagos por PF vão ao carnê-leão, não ao IRRF — gab. B, incorreta); responsabilidade pela retenção na folha é da **fonte pagadora**; alíquotas da tabela progressiva variam de **7,5% a 27,5%** → [[#IRRF: tabela progressiva, regime de caixa, adiantamentos, deduções mensais e obrigações acessórias (RIR/2018, arts. 677, 678 e 685; Lei 15.270/2025)]].
+> - **VUNESP 2023, UNICAMP; VUNESP 2023, EPC; CESPE 2023, TBG (p. 28–29 e 31–33):** assessoria creditícia/gestão de crédito entre PJs = **1,5%** (RIR, art. 723; falta de retenção não exonera a prestadora); limpeza e conservação = **1%** (RIR, art. 716 — independe do município, mesmo para tomadora do Simples; antecipação); órgãos federais não retêm à alíquota fixa de 1,5%, e sim **15% × % de estimativa** (Errado — ⚠️ o comentário da CESPE/TBG erra ao dizer que o art. 721, § 1º, afasta a retenção na aquisição de bens em geral; na lei, a exceção é só para combustíveis e biocombustíveis) → [[#IRRF de pessoas jurídicas: escrituração e alíquotas específicas (1%, 1,5% e órgãos federais) (RIR/2018, arts. 284, 714, 716, 718 a 720 e 723)]] e [[#IRRF: retenção por estatais federais (Siafi) e reajustamento da base quando a fonte assume o ônus (RIR/2018, arts. 721, 722 e 786)]].
+> - **FCC 2025, TRT-15 (p. 26–27):** trabalho sem vínculo prestado por residente no exterior (fora de serviço técnico/assistência) = **25%** (gab. E, RIR art. 746 — não 15% nem tabela progressiva) → [[#IRRF: residentes ou domiciliados no exterior — 15% × 25%, Tema 1174 do STF e ganho de capital (RIR/2018, arts. 741, 744 a 746 e 765)]].
+> - **CESGRANRIO 2023, Transpetro (p. 29–31):** encargo de apurar a incidência, calcular e recolher o IRRF é da **fonte pagadora** (gab. E, RIR arts. 775 e 782) → [[#IRRF: responsabilidade da fonte pagadora, solidariedade de administradores e dispensa de R$ 10 (RIR/2018, arts. 775, 782, 783 e 785; PN Cosit 1/2002)]].
+> - **Inéditas LDI 2026 (8 itens, p. 4–5, 22–23 e 35–41):** adiantamento só escapa da retenção se o pagamento integral ocorrer no próprio mês (Errado, art. 678); multas por rescisão contratual = **15%** (Certo, art. 740); cooperativa pagando médico PF sem vínculo retém pela tabela progressiva (gab. B, art. 685); representação comercial PJ–PJ = **1,5%** (gab. B, art. 718, I); vigilância/segurança = **1%** (gab. A, art. 716 — não 4,65%, que é só CSRF); propaganda = **1,5%** excluindo repasses a rádio/TV/jornais (gab. B, art. 718, § 1º); assistência técnica remetida ao exterior = **15%** (gab. A, art. 765 — ⚠️ comentário erra ao restringir o art. 744, § 1º, a royalties/aluguéis); múltiplos pagamentos no mesmo mês pela mesma fonte somam-se com dedução do já retido (Certo, art. 677, § 2º). *(O PDF 17 não trouxe questões da FGV.)*
