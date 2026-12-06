@@ -28,7 +28,496 @@ status: esqueleto
 
 ## GATT e OMC
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-- Ficha RFB/FGV (`nao-lido`): [[02 - GATT, OMC e Acordos da Rodada Uruguai]]
+- Ficha RFB/FGV (`fichado` em 06/12/2026, lotes A, B e C): [[02 - GATT, OMC e Acordos da Rodada Uruguai]]
+
+> [!info] Fonte e data do texto
+> **Lastro:** Profs. Celso Natale, Ricardo Campanario, Ricardo Vale e Felipe Luccas, *Comércio Internacional para Receita Federal (Auditor Fiscal)*, aula 2 (Estratégia, PDF de 83 págs: `inbox/RFB/Comercio-Internacional/2. Comércio Internacional. GATT. OMC.pdf`). **Lote A (06/12/2026):** teoria das p. 3–31 (OMC) e as questões dessas páginas.
+> **Texto literal:** **Acordo Constitutivo da OMC (Acordo de Marrakesh)** e **Anexo 3 (TPRM)**, promulgados pelo **Decreto 1.355/1994**. O anexo do Planalto é um PDF **escaneado** de 699 páginas (`ccivil_03/decreto/1990-1994/anexo/and1355-94.pdf`, baixado em 06/12/2026): o texto saiu por OCR (cópia bruta em `.vault-meta/leis/`) e cada trecho citado abaixo foi conferido na imagem da página. A tradução oficial diz "Organização Mundial **de** Comércio"; o uso corrente é "do".
+> **Só pelo PDF, sem conferência na fonte oficial:** a história de Bretton Woods e das rodadas do GATT, as Conferências Ministeriais (MC1 a MC14), o número de membros (166) e o Acordo de Facilitação no Anexo 1A (ele entrou em 2017, depois do decreto).
+> **Lote B (06/12/2026):** teoria das p. 31–50 (artigos do GATT) e as questões das p. 50–53. Literal do **GATT 1947** pelo texto consolidado em português publicado pelo Siscomex (gov.br), que segue a redação da **Lei 313/1948**, dos Decretos Legislativos 43/1950 e 30/1951, da Lei 4.138/1962 e do Decreto 76.032/1975 (o Planalto não tem a Lei 313; cópia em `.vault-meta/leis/`). Só pelo PDF: a **Cláusula de Habilitação** (Decisão de 1979), o SGP e o SGPC.
+> **Lote C (06/12/2026):** questões comentadas das p. 53–80, no callout *Cobrado em prova*.
+> Os arts. VI e XIX do GATT estão em [[#Defesa comercial: antidumping, subsídios e salvaguardas (Artigo VI do GATT)]], agora com o literal; o art. VII, em [[#Valoração aduaneira (Artigo VII do GATT) e incentivos à exportação]].
+
+> [!example]- Cobrado em prova
+> - **FGV 2023, RFB (Q47):** cotas, câmbio diferenciado, tarifas protecionistas, preferências discriminatórias e tributo interno maior para o importado são **barreiras vedadas pelo GATT** (certa, B) → [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q47]], lupa medida por medida em [[#Transparência, câmbio, subvenções e indústria nascente (GATT, arts. X, XV, XVI e XVIII)]].
+> - **AFRF 2002.1 adaptada:** equidade, gradualismo e flexibilidade como princípios do GATT (errada: **equidade** não é); **AFTN 1998 adaptada:** paridade não é base de tratado comercial (errada: é o tratamento nacional) → [[#Princípios do GATT: gradualismo, flexibilidade, reciprocidade, transparência e não discriminação (GATT 1947, preâmbulo)]] (p. 51–52).
+> - **AFTN 1996 adaptada:** vantagem dada a outro país estende-se imediata e incondicionalmente aos membros (certa) → [[#Cláusula da nação mais favorecida (GATT, art. I)]] (p. 51).
+> - **AFRF 2000 adaptada:** eliminar restrições quantitativas não é princípio da OMC (errada) → [[#Restrições quantitativas: a proibição do art. XI e as exceções, inclusive balanço de pagamentos (GATT, arts. XI e XII)]] (p. 52).
+> - **AFTN 1996 adaptada:** bloco regional que reduz tarifas é aceito e estimulado pelo GATT/OMC (certa) → [[#Integração regional e Cláusula de Habilitação: as exceções à nação mais favorecida (GATT, art. XXIV; Decisão de 1979)]] (p. 52–53).
+> - **Questões comentadas, p. 53–80 (lote C):**
+>   - **Não discriminação tem exceções:** CESPE, SEFAZ-CE e IRBr (NMF e tratamento nacional "não admitem exceções": erradas, por causa do art. XXIV e da Cláusula de Habilitação); **TRF2, juiz** (II e III certas: NMF no art. I e Cláusula de Habilitação como exceção; erradas: GATT "de 1955" e sede da OMC em "Zurique", que é **Genebra**; quem aplica medida compensatória é o **país**, não a OMC) → [[#Cláusula da nação mais favorecida (GATT, art. I)]], [[#Integração regional e Cláusula de Habilitação: as exceções à nação mais favorecida (GATT, art. XXIV; Decisão de 1979)]] (p. 54–56).
+>   - **NMF:** BASA (vantagem estendida sem discriminar parceiros: certa); AFRF 2005 (majorar o II só das brocas de Y viola a **NMF**, não o "compromisso tarifário": errada; NMF pressupõe igualdade econômica **de direito** e nasceu contra os acordos bilaterais de preferência: certa); AFRF 2002.1 (texto do art. I, § 1º: certa); IRBr 2011 (NMF "introduzida na transição para a OMC": errada, é de **1947**); AFTN 1996 (NMF obriga rever toda a estrutura tarifária: errada); INMETRO 2010 (NMF "banida" com a OMC: errada; NMF manda tratar o importado como o nacional: errada, isso é **tratamento nacional**); AFTN 1998 (nação favorecida é a que leva a redução sem abrir o mercado: errada); AFTN 1996 (não discriminação só sobre produtos, não países: errada) → [[#Cláusula da nação mais favorecida (GATT, art. I)]] (p. 56 e 59–64).
+>   - **Listas de concessões:** inéditas (não se pode aplicar alíquota **inferior** à consolidada: errada; as listas cobrem todo o SH: errada; art. II = obrigatoriedade do limite tarifário: certa; "aplicada" = teto e "consolidada" = a cobrada: errada, é o inverso) → [[#Listas de concessões: tarifa consolidada × tarifa aplicada (GATT, art. II)]] (p. 62–63).
+>   - **Tratamento nacional:** CESPE, ABIN (Inovar-Auto, IPI maior só para carro importado, fora do alcance do GATT por ser tributo interno: errada, viola o **art. III**); inédita do art. III, § 4º, e transporte diferenciado (certa) → [[#Tratamento nacional: produto similar, diretamente concorrente e regulamentos (GATT, art. III e nota interpretativa)]] (p. 54–55 e 64–65).
+>   - **GATT × OMC:** AFRF 2002.1 (GATT só elimina barreiras tarifárias: errada); inédita (GATT 47 firmado "no âmbito da OIC", que regeu o sistema até 1994: errada, a OIC nunca existiu); ESAF, MDIC (com a OMC, os princípios seguem os do GATT 1947: certa, C; o GATT 1947 não foi derrogado e a transparência existe desde 1947) → [[#Do Bretton Woods ao GATT 1947: a OIC que não nasceu, o GATT como acordo e as rodadas de negociação]], [[#Os anexos do Acordo de Marrakesh, single undertaking e GATT 1994 × GATT 1947 (Acordo Constitutivo, arts. II e XVI)]] (p. 57–58 e 77).
+>   - **Restrições quantitativas:** INMETRO 2010 (cota proibida "por equivaler a restrição voluntária às exportações": errada); AFRF 2003 (cotas como forma **contemporânea** de protecionismo: errada, as novas roupagens são outras); CESPE, MDIC (cota legítima quando condicional, excepcional e temporária, para desequilíbrio do mercado doméstico: certa, art. XI, § 2º, c, ii); inéditas (exceção do art. XI, § 2º, b: certa; balanço de pagamentos por volume: certa; "mas não por valor": errada, o art. XII admite **volume ou valor**) → [[#Restrições quantitativas: a proibição do art. XI e as exceções, inclusive balanço de pagamentos (GATT, arts. XI e XII)]] (p. 56–57 e 67–69).
+>   - **Outros artigos:** inéditas (art. VI só condena o dumping com prejuízo: "todo dumping" errada; art. VII contra base de cálculo fictícia: certa; art. X: certa; conceito de subsídio do art. XVI: certa; art. XVIII veda protecionismo de economia nascente: errada; salvaguarda contra prática desleal: errada; salvaguarda com só dois elementos, sem **nexo causal**: errada) → [[#Transparência, câmbio, subvenções e indústria nascente (GATT, arts. X, XV, XVI e XVIII)]], [[#Práticas desleais × medidas de defesa comercial: seletividade, facultatividade e vedação de dupla neutralização (GATT, art. VI; Decreto 10.839/2021, art. 2º, § 2º)]] (p. 65–71).
+>   - **Exceções gerais:** inédita (restrição para proteger vida e saúde, sem discriminação arbitrária nem restrição velada: certa) → [[#Exceções gerais e de segurança (GATT, arts. XX e XXI)]] (p. 71).
+>   - **Integração regional:** AFRF 2002.1 (OMC liberaliza **por meio** de acordos regionais: errada, o foco é multilateral); MDIC 2009 (Mercosul e UE saem da OMC por causa de um acordo entre os blocos: errada; GATT não tolerava blocos: errada); AFTN 1996 (escolher entre regras regionais ou gerais: errada; não há contradição porque todo Estado soberano pode formar bloco: errada, a autorização vem do art. XXIV, não da soberania); AFRF 2002.1 (GATT para aplicar o SGP: errada); ESAF, TRT7 (proliferação de acordos preferenciais com acesso mais flexível: certa); INMETRO 2010 (união aduaneira em desacordo com a OMC: errada); ESAF, AFRFB (novo membro deve denunciar os acordos regionais: **incorreta**, E; certas: art. XXIV, Cláusula de Habilitação na Rodada Tóquio, consenso inclusive com os PMDRs, Conferência Ministerial como órgão máximo); IRBr (dumping e subsídio são desleais, a salvaguarda não: certa, B; "defesa do consumidor" e "meio ambiente" não são pilares; serviços e PI estão na OMC; não se escolhe acordo multilateral); inédita 2022 (finalidade do art. XXIV, § 4º: certa, E; Cláusula de Habilitação para acordos entre **desenvolvidos**: errada; acordos regionais só a partir de 1994: errada; a OMC pode julgar controvérsia entre membros do mesmo bloco) → [[#Integração regional e Cláusula de Habilitação: as exceções à nação mais favorecida (GATT, art. XXIV; Decisão de 1979)]], [[#Estrutura institucional e processo decisório da OMC (Acordo Constitutivo, arts. IV, VI, VIII e IX)]], [[#Os anexos do Acordo de Marrakesh, single undertaking e GATT 1994 × GATT 1947 (Acordo Constitutivo, arts. II e XVI)]] (p. 72–80).
+>   - **Multilateral × bilateral:** AFTN 1996 (Rodada Uruguai multilateral e Banco Mundial fonte multilateral: certa; bilateralismo se define pelo objeto e primários são sempre bilaterais: errada, define-se pelo **número** de negociadores) → [[#Acordo de Marrakesh: criação da OMC, quem pode ser membro e o preâmbulo (Acordo Constitutivo, arts. I, XI, XII e XV)]] (p. 75–76).
+>
+> ⚠️ **Falhas do PDF nas questões (corrigidas aqui):**
+> - **ESAF, TRT7:** "o GATT, como a OMC, abrange bens, serviços e PI" aparece com "Gabarito: A) Certo", mas o comentário e a regra dizem **errada**: o GATT trata só de mercadorias (p. 57–58).
+> - **AFRF 2002.1, "GATT 1994 autêntico em inglês, francês e alemão":** o comentário é de outra questão. É **errada** porque o idioma é o **espanhol** (o Acordo de Marrakesh foi feito em inglês, francês e espanhol, Decreto 1.355/1994) (p. 57).
+> - **Inédita sobre tarifa aplicada × consolidada:** o comentário repete o enunciado errado. O certo é o inverso: consolidada = teto da lista; aplicada = a cobrada (p. 63).
+> - **"A OMC estimula acordos regionais?":** a AFTN 1996 deu "aceita e mesmo estimulada" como **certa** (p. 52–53), mas o comentário da inédita de 2022 diz que a OMC **não** incentiva (p. 80). O art. XXIV, § 4º, diz que é "recomendável aumentar a liberdade do comércio" por acordos de integração. Em prova, "admite" é seguro; "incentiva" depende da banca.
+> - **Pneus usados (inédita, p. 71):** o PDF diz que a proibição cabe na exceção **ambiental** do art. XX. Pelo que sei, o caso Brasil × CE (pneus reformados) foi analisado pela alínea **b** (vida e saúde), e a medida falhou no *caput* por discriminação. Não conferi; não use esse exemplo como regra.
+> - **Inédita "tratamento nacional e NMF nas negociações tarifárias" (errada no PDF, p. 64):** o raciocínio do PDF é que o tratamento nacional é matéria interna e não se negocia em rodada tarifária. Fique com a ideia de que a **NMF** é que se projeta nas concessões tarifárias.
+> - **AFRF 2002.1 adaptada:** o GATT foi "o organismo internacional que precedeu a OMC" (errada: é **acordo**, nunca foi organização) → [[#Do Bretton Woods ao GATT 1947: a OIC que não nasceu, o GATT como acordo e as rodadas de negociação]] (p. 9).
+> - **INMETRO 2010:** a Rodada Doha é a primeira rodada no âmbito da OMC, lançada em 2001 (certa) → [[#Conferências Ministeriais da OMC: de Singapura (1996) a Yaoundé (2026)]] (p. 10).
+> - **AFRF 2002.2 adaptada:** os acordos da OMC abrangem bens, serviços e propriedade intelectual (certa); os plurilaterais envolvem **todos** os membros (errada) → [[#Os anexos do Acordo de Marrakesh, single undertaking e GATT 1994 × GATT 1947 (Acordo Constitutivo, arts. II e XVI)]] (p. 30–31).
+> - **Inéditas do PDF:** a OMC é foro de negociação (certa, art. III, § 2º, p. 14); o órgão de cúpula é o Conselho Geral (errada: é a **Conferência Ministerial**, p. 26–27); a MC12 não negociou acordo novo (errada: **pesca**, p. 22–23); a MC14 prorrogou a moratória do comércio eletrônico (errada, p. 23); dos temas de Singapura só a facilitação sobrou depois do Pacote de Julho (certa, p. 23–24); Nairobi proibiu também o apoio interno (errada, p. 24).
+
+### Do Bretton Woods ao GATT 1947: a OIC que não nasceu, o GATT como acordo e as rodadas de negociação
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Bretton Woods (1944):** os aliados planejam três organizações para a nova ordem econômica: o **FMI** (estabilidade cambial e balanço de pagamentos, contra as "desvalorizações competitivas" que empobrecem o vizinho), o **BIRD** (reconstrução da Europa, que acabou feita sobretudo pelo Plano Marshall; o BIRD passou a financiar o desenvolvimento) e a **OIC** (regular o comércio) (p. 4–5).
+- **A OIC não nasceu:** a **Carta de Havana** não foi ratificada pelos **EUA** (nem chegou ao Congresso americano). No lugar dela ficou o <mark>GATT 1947</mark>, que regeu o comércio multilateral por quase 50 anos (p. 5).
+- **Pegadinha recorrente:** o GATT <mark>nunca foi organização internacional</mark>, só **acordo**. Há autores que o chamam de organização "de fato", porque funcionou como uma, mas não "de direito" (p. 5–6).
+- **Gradualismo:** a liberalização viria aos poucos, por **rodadas** sucessivas de negociação (p. 6).
+- **As rodadas:** as cinco primeiras (Genebra 1947, Annecy 1949, Torquay 1951, Genebra 1956, Dillon 1960–61) trataram só de **tarifas**. Depois:
+  - **Kennedy (1964–67):** tarifas e **antidumping**; entra a **Parte IV** do GATT (comércio e desenvolvimento) (p. 7–8).
+  - **Tóquio (1973–79):** barreiras não tarifárias, os **primeiros acordos plurilaterais** e a <mark>Cláusula de Habilitação</mark> (tratamento especial e diferenciado aos países em desenvolvimento) (p. 8).
+  - **Uruguai (1986–94):** a maior reforma: <mark>cria a OMC</mark>, traz **serviços**, **propriedade intelectual** e **solução de controvérsias**, e põe **têxteis e agricultura** sob as regras multilaterais, como contrapartida aos países em desenvolvimento (p. 8–9).
+- **Protecionismo "sob novas roupagens":** com as tarifas caindo, crescem as barreiras **não tarifárias** (regulamentos técnicos, medidas sanitárias, subsídios, antidumping abusivo), hoje a forma principal de protecionismo (p. 7).
+
+> [!tip]- Lupa: a linha do tempo em quatro marcos
+> **A ideia em uma frase:** em 1944 se planejou uma organização (OIC), em 1947 só saiu um acordo (GATT), e a organização só veio em 1994 (OMC).
+>
+> | Ano | Fato | O que a banca troca |
+> | --- | --- | --- |
+> | 1944 | Bretton Woods: FMI, BIRD e OIC planejados | dizer que os três foram criados |
+> | 1947 | GATT 1947 (acordo) | chamar o GATT de organização |
+> | 1979 | Rodada Tóquio: Cláusula de Habilitação | pôr a cláusula na Rodada Uruguai |
+> | 1994 | Rodada Uruguai: Acordo de Marrakesh cria a OMC | dizer que o GATT foi extinto |
+>
+> **O erro clássico:** "o GATT foi o organismo internacional que precedeu a OMC" (AFRF 2002.1, errada).
+
+### Acordo de Marrakesh: criação da OMC, quem pode ser membro e o preâmbulo (Acordo Constitutivo, arts. I, XI, XII e XV)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- A OMC foi criada em <mark>1994</mark> pelo **Acordo de Marrakesh** (Acordo Constitutivo da OMC), firmado em 15 de abril de 1994 (art. I e fecho). No Brasil, a Ata Final foi promulgada pelo **Decreto 1.355/1994**.
+- **Sistema multilateral de comércio** é o conjunto de princípios, regras e instituições do comércio internacional; a OMC é a organização que o administra. "Multilateral" porque vale para o mundo, não para uma região. Negociação **multilateral** tem mais de dois negociadores; **bilateral**, dois (p. 3–4).
+- **Quem pode ser membro** (art. XII, § 1º): <mark>qualquer Estado ou território aduaneiro separado</mark> com completa autonomia nas relações comerciais externas. Por isso "só Estados integram a OMC" está **errado**; o exemplo do PDF é **Taiwan** (p. 3). O PDF fala em **166** membros (p. 3).
+- **Acessão:** decidida pela Conferência Ministerial, por <mark>maioria de dois terços</mark> dos membros (art. XII, § 2º).
+- **Membros originários** (art. XI): as partes contratantes do GATT 1947 e as Comunidades Europeias que aceitaram o acordo. Dos **países de menor desenvolvimento relativo** só se exigem compromissos na medida das suas necessidades e capacidade (art. XI, § 2º).
+- **Retirada** (art. XV): qualquer membro pode sair; vale para o Acordo e os multilaterais e produz efeito <mark>seis meses</mark> depois de o Diretor-Geral receber a comunicação escrita.
+- **Preâmbulo**, lido pelo PDF como mapa dos objetivos (p. 10–13):
+  - **objetivos:** elevar os níveis de vida, pleno emprego, aumento da renda real e da demanda efetiva, aumento da produção e do comércio de **bens e serviços**, uso dos recursos mundiais com **desenvolvimento sustentável** e proteção do meio ambiente;
+  - **tratamento especial e diferenciado:** esforços para que os países em desenvolvimento, sobretudo os de menor desenvolvimento relativo, tenham parte do crescimento do comércio;
+  - **meio:** acordos com **reciprocidade** e vantagens mútuas para reduzir tarifas e outras barreiras e eliminar a discriminação. ⚠️ A liberalização é <mark>meio, não objetivo</mark> da OMC (p. 12);
+  - **sistema integrado**, que abrange o GATT, os resultados anteriores e a Rodada Uruguai, preservando os princípios do GATT (não discriminação, tratamento nacional, eliminação de restrições quantitativas, transparência) (p. 13).
+
+> [!quote]- Texto literal: Acordo Constitutivo da OMC, preâmbulo e arts. I, XI, XII e XV (Decreto 1.355/1994, conferido na imagem)
+> As Partes do presente Acordo,
+> Reconhecendo que suas relações na esfera da atividade comercial e econômica devem objetivar a elevação dos níveis de vida, o pleno emprego e um volume considerável e em constante elevação de receitas reais e demanda efetiva, o aumento da produção e do comércio de bens e de serviços, permitindo ao mesmo tempo a utilização ótima dos recursos mundiais em conformidade com o objetivo de um desenvolvimento sustentável e buscando proteger e preservar o meio ambiente e incrementar os meios para fazê-lo, de maneira compatível com suas respectivas necessidades e interesses segundo os diferentes níveis de desenvolvimento econômico,
+> Reconhecendo ademais que é necessário realizar esforços positivos para que os países em desenvolvimento, especialmente os de menor desenvolvimento relativo, obtenham uma parte do incremento do comércio internacional que corresponda às necessidades de seu desenvolvimento econômico,
+> Desejosas de contribuir para a consecução desses objetivos mediante a celebração de acordos destinados a obter, na base da reciprocidade e de vantagens mútuas, a redução substancial das tarifas aduaneiras e dos demais obstáculos ao comércio assim como a eliminação do tratamento discriminatório nas relações comerciais internacionais,
+> (...)
+> Artigo I — Estabelecimento da Organização
+> Constitui-se pelo presente Acordo a Organização Mundial de Comércio (a seguir denominada "OMC").
+> (...)
+> Artigo XI — Membro Originário
+> 1. Tornar-se-ão Membros originários da OMC as partes contratantes do GATT 1947 na data de entrada em vigor deste Acordo, e as Comunidades Européias, que aceitam este Acordo e os Acordos Comerciais Multilaterais, cujas Listas de Concessões e Compromissos estejam anexadas ao GATT 1994 e cujas Listas de Compromissos Específicos estejam anexadas ao GATS.
+> 2. Dos países de menor desenvolvimento relativo, assim reconhecidos pelas Nações Unidas, serão requeridos compromissos e concessões apenas na proporção adequada a suas necessidades de desenvolvimento, financeiras e comerciais ou a sua capacidade administrativa e institucional.
+>
+> Artigo XII — Acessão
+> 1. Poderá aceder a este Acordo, nos termos que convencionar com a OMC, qualquer Estado ou território aduaneiro separado que tenha completa autonomia na condução de suas relações comerciais externas e de outros assuntos contemplados neste Acordo e nos Acordos Comerciais Multilaterais. Essa acessão aplica-se a este Acordo e aos Acordos Comerciais Multilaterais a este anexados.
+> 2. A Conferência Ministerial tomará as decisões relativas à acessão. A aprovação pela Conferência Ministerial do acordo sobre os termos de acessão far-se-á por maioria de dois terços dos Membros da OMC.
+> (...)
+> Artigo XV — Retirada
+> 1. Qualquer Membro poderá retirar-se deste Acordo. Tal retirada aplicar-se-á tanto a este Acordo quanto aos Acordos Comerciais Multilaterais e terá efeito ao fim de seis meses contados da data em que for recebida pelo Diretor-Geral da OMC comunicação escrita da retirada.
+
+### Funções da OMC e o exame de políticas comerciais (Acordo Constitutivo, art. III; Anexo 3, TPRM)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- As **cinco funções** do art. III (p. 13–14):
+  1. **administrar os acordos:** facilitar a aplicação dos multilaterais e dar o quadro jurídico dos plurilaterais (§ 1º);
+  2. ser o <mark>foro de negociações</mark> entre os membros (§ 2º), com base na **reciprocidade**;
+  3. administrar a **solução de controvérsias** (ESC, Anexo 2) (§ 3º);
+  4. administrar o **exame de políticas comerciais** (TPRM, Anexo 3) (§ 4º);
+  5. buscar **coerência** das políticas econômicas mundiais, cooperando com o **FMI** e o **BIRD** (§ 5º).
+- O PDF acrescenta a **cooperação técnica** (capacitação de servidores de países em desenvolvimento), que não está no art. III (p. 14).
+- **Multilateral × plurilateral:** o multilateral obriga todos os membros; o plurilateral só quem o aceitou (art. II, §§ 2º e 3º; detalhe no último `###` deste lote) (p. 13).
+- **Exame de políticas (TPRM):** dá transparência às políticas comerciais dos membros; <mark>não serve de base</mark> para exigir obrigações específicas nem para solução de controvérsias (Anexo 3, A, i). A frequência depende da fatia no comércio mundial (Anexo 3, C, ii):
+  - as **4 maiores** entidades (as Comunidades Europeias contam como uma): a cada **2 anos**;
+  - as **16 seguintes**: a cada **4 anos**;
+  - os **demais**: a cada **6 anos**, com prazo maior possível para os de menor desenvolvimento relativo.
+- ⚠️ **Prazos possivelmente desatualizados:** o decreto e o PDF (p. 13–14) dão 2/4/6 anos. Pelo que sei, uma decisão do Conselho Geral da OMC de 2017 passou a periodicidade para **3/5/7 anos** a partir de 2019. Não conferi isso em fonte oficial. Em prova que cite o Anexo 3 ou o decreto, vale 2/4/6.
+
+> [!quote]- Texto literal: Acordo Constitutivo da OMC, art. III, e Anexo 3, A, i, e C, ii (Decreto 1.355/1994, conferido na imagem)
+> Artigo III — Funções da OMC
+> 1. A OMC facilitará a aplicação, administração e funcionamento do presente Acordo e dos Acordos Comerciais Multilaterais e promoverá a consecução de seus objetivos, e constituirá também o quadro jurídico para a aplicação, administração e funcionamento dos Acordos Comerciais Plurilaterais.
+> 2. A OMC será o foro para as negociações entre seus Membros acerca de suas relações comerciais multilaterais em assuntos tratados no quadro dos acordos incluídos nos Anexos ao presente Acordo. A OMC poderá também servir de foro para ulteriores negociações entre seus Membros acerca de suas relações comerciais multilaterais, e de quadro jurídico para a aplicação dos resultados dessas negociações, segundo decida a Conferência Ministerial.
+> 3. A OMC administrará o Entendimento relativo às normas e procedimentos que regem a solução de controvérsias (denominado a seguir "Entendimento sobre Solução de Controvérsias" ou "ESC") que figura no Anexo 2 do presente Acordo.
+> 4. A OMC administrará o Mecanismo de Exame das Políticas Comerciais (denominado a seguir "TPRM") estabelecido no Anexo 3 do presente Acordo.
+> 5. Com o objetivo de alcançar uma maior coerência na formulação das políticas econômicas em escala mundial, a OMC cooperará, no que couber, com o Fundo Monetário Internacional e com o Banco Internacional de Reconstrução e Desenvolvimento e com os órgãos a eles afiliados.
+>
+> Anexo 3 — Mecanismo de Exame de Políticas Comerciais
+> A. (i) (...) Não objetiva, contudo, servir de base para o cumprimento de obrigações específicas em virtude dos Acordos ou para procedimentos de solução de controvérsias, ou para a imposição de novas obrigações de política sobre os Membros.
+> C. (ii) As práticas e políticas comerciais de todos os Membros serão submetidas a exame periódico. O impacto de Membros considerados individualmente sobre o funcionamento do sistema multilateral de comércio, definido em termos de parcela do comércio mundial em período representativo recente, será o fator determinante para a decisão quanto à freqüência dos exames. As quatro maiores entidades comerciais assim identificadas (contando as Comunidades Européias como uma delas) serão submetidas a revisão a cada dois anos. As dezesseis entidades seguintes serão examinadas a cada quatro anos. Outros Membros serão examinados a cada seis anos, com a exceção de que período mais longo poderá ser fixado para os países de menor desenvolvimento relativo Membros. (...)
+
+### Estrutura institucional e processo decisório da OMC (Acordo Constitutivo, arts. IV, VI, VIII e IX)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Personalidade jurídica** própria e os privilégios e imunidades necessários às funções (art. VIII) (p. 24).
+- **Conferência Ministerial:** <mark>órgão máximo</mark>, com representantes de **todos** os membros, reúne-se <mark>ao menos uma vez a cada dois anos</mark> e decide sobre qualquer assunto dos acordos multilaterais (art. IV, § 1º).
+- **Conselho Geral:** também com **todos** os membros, reúne-se quando cabível e <mark>exerce as funções da Conferência nos intervalos</mark> (art. IV, § 2º). Funciona ainda como **Órgão de Solução de Controvérsias** e como **Órgão de Exame das Políticas Comerciais**, cada um podendo ter presidente próprio (art. IV, §§ 3º e 4º).
+- **Três Conselhos** sob o Conselho Geral (art. IV, § 5º): **Bens** (supervisiona o Anexo 1A), **Serviços** (GATS) e **TRIPS**. Cada um cria os **comitês** de que precisar (§ 6º); os comitês do Anexo 1A cuidam de acordos como agricultura, SPS, TBT e TRIMS (p. 25).
+- **Comitês da Conferência Ministerial** (art. IV, § 7º): Comércio e Desenvolvimento, Restrições por Balanço de Pagamentos e Assuntos Orçamentários, Financeiros e Administrativos (o PDF cita ainda Comércio e Meio Ambiente e Acordos Regionais, p. 25).
+- **Secretaria** (art. VI), em **Genebra**, chefiada pelo **Diretor-Geral**, <mark>indicado pela Conferência Ministerial</mark>. Funções **exclusivamente internacionais**: não recebe instruções de governo. O PDF lembra que a Secretaria <mark>não tem poder decisório</mark>, só apoio técnico (p. 26).
+- **Como se decide** (art. IX):
+  - regra: **consenso**, como no GATT 1947; há consenso quando **nenhum membro presente objeta formalmente** (nota 1);
+  - sem consenso, **votação**: <mark>um membro, um voto</mark>, por maioria de votos, salvo regra diferente (§ 1º);
+  - **interpretação** do Acordo e dos multilaterais: só Conferência Ministerial e Conselho Geral, por <mark>três quartos</mark> dos membros (§ 2º);
+  - **derrogação** (*waiver*) de obrigação, em circunstâncias excepcionais: Conferência Ministerial, por **três quartos** (§ 3º), revista todo ano se passar de um ano (§ 4º).
+- **Quóruns para guardar** (arts. IX, X e XII): consenso é a regra; acessão, **2/3**; interpretação e derrogação, **3/4**; emenda aos arts. I e II do GATT 1994 (nação mais favorecida e listas de concessões) e ao art. IX do Acordo, **todos** os membros (art. X, § 2º).
+
+> [!quote]- Texto literal: Acordo Constitutivo da OMC, arts. IV, §§ 1º a 5º, VI e IX, §§ 1º a 3º (Decreto 1.355/1994, conferido na imagem)
+> Artigo IV — Estrutura da OMC
+> 1. Estabelecer-se-á uma Conferência Ministerial, composta por representantes de todos os Membros, que se reunirá ao menos uma vez cada dois anos. A Conferência Ministerial desempenhará as funções da OMC e adotará as disposições necessárias para tais fins. A Conferência Ministerial terá a faculdade de adotar decisões sobre todos os assuntos compreendidos no âmbito de qualquer dos Acordos Comerciais Multilaterais, caso assim o solicite um Membro, em conformidade com o estipulado especificamente em matéria de adoção de decisões no presente Acordo e no Acordo Comercial Multilateral relevante.
+> 2. Estabelecer-se-á um Conselho Geral, composto por representantes de todos os Membros, que se reunirá quando cabível. Nos intervalos entre reuniões da Conferência Ministerial, o Conselho Geral desempenhará as funções da Conferência. O Conselho Geral cumprirá igualmente as funções que se lhe atribuam no presente Acordo. (...)
+> 3. O Conselho Geral se reunirá quando couber para desempenhar as funções do Órgão de Solução de Controvérsias estabelecido no Entendimento sobre Solução de Controvérsias. (...)
+> 4. O Conselho Geral se reunirá quando couber para desempenhar as funções do Órgão de Exame das Políticas Comerciais estabelecido no TPRM. (...)
+> 5. Estabelecer-se-ão um Conselho para o Comércio de Bens, um Conselho para o Comércio de Serviços e um Conselho para os Aspectos dos Direitos de Propriedade Intelectual relacionadas com o Comércio (denominado a seguir "Conselho de TRIPS"), que funcionará sob a orientação geral do Conselho Geral. (...)
+>
+> Artigo VI — A Secretaria
+> 1. Fica estabelecida uma Secretaria da OMC (doravante denominada Secretaria), chefiada por um Diretor-Geral.
+> 2. A Conferência Ministerial indicará o Diretor-Geral e adotará os regulamentos que estabelecem seus poderes, deveres, condições de trabalho e mandato.
+> (...)
+> 4. As competências do Diretor-Geral e do pessoal da Secretaria terão natureza exclusivamente internacional. No desempenho de suas funções, o Diretor-Geral e o pessoal da Secretaria não buscarão nem aceitarão instruções de qualquer governo ou de qualquer outra autoridade externa à OMC. (...)
+>
+> Artigo IX — Processo Decisório
+> 1. A OMC continuará a prática de processo decisório de consenso seguida pelo GATT 1947. Salvo disposição em contrário, quando não for possível adotar uma decisão por consenso, a matéria em questão será decidida por votação. Nas reuniões da Conferência Ministerial e do Conselho Geral, cada Membro da OMC terá um voto. (...) As Decisões da Conferência Ministerial e do Conselho Geral serão tomadas por maioria de votos, salvo disposição em contrário do presente Acordo ou do Acordo Multilateral de Comércio pertinente.
+> Nota 1: Entende-se que o órgão pertinente decidiu por consenso matéria submetida a sua consideração quando nenhum dos Membros presentes à reunião na qual uma decisão for adotada objetar formalmente à proposta de decisão.
+> 2. A Conferência Ministerial e o Conselho Geral terão autoridade exclusiva para adotar interpretações do presente Acordo e dos Acordos Multilaterais de Comércio. (...) A decisão de adotar uma interpretação será tomada por maioria de três-quartos dos Membros. (...)
+> 3. Em circunstâncias excepcionais, a Conferência Ministerial poderá decidir a derrogação de uma obrigação de um Membro em virtude do presente Acordo ou de quaisquer dos Acordos Multilaterais de Comércio, desde que tal decisão seja tomada por três-quartos dos Membros, salvo disposição em contrário no presente parágrafo.
+>
+> Artigo X — Alterações
+> 2. As alterações das disposições do presente Artigo e das disposições dos seguintes Artigos somente serão efetuadas com a aceitação de todos os Membros: Artigo IX do presente Acordo; Artigos I e II do GATT 1994; Artigo II:1 do GATS; Artigo 4 do Acordo sobre TRIPS.
+
+> [!tip]- Lupa: o organograma em três andares
+> **A ideia em uma frase:** a Conferência Ministerial manda, o Conselho Geral a substitui no intervalo (e veste outros dois chapéus), e os três Conselhos cuidam de bens, serviços e TRIPS.
+>
+> | Andar | Órgão | Composição | O que a banca troca |
+> | --- | --- | --- | --- |
+> | 1 | Conferência Ministerial | todos os membros | dizer que o órgão máximo é o Conselho Geral; trocar "a cada dois anos" |
+> | 2 | Conselho Geral (= OSC e = órgão de exame de políticas) | todos os membros | dizer que o OSC é órgão separado, com outros membros |
+> | 3 | Conselhos de Bens, Serviços e TRIPS | abertos a todos | pôr o TRIPS sob o Conselho de Bens |
+> | — | Secretaria e Diretor-Geral | funcionários internacionais | dar poder decisório à Secretaria |
+>
+> **O erro clássico:** "o órgão de cúpula da OMC é o Conselho Geral, com reuniões a cada dois anos" (inédita do PDF, errada, p. 26–27).
+
+### Conferências Ministeriais da OMC: de Singapura (1996) a Yaoundé (2026)
+- [ ] status [dom:: 0] [peso:: 2]
+
+Tudo neste `###` é só pelo PDF (p. 15–21).
+
+| MC | Ano | Onde | O que guardar |
+| --- | --- | --- | --- |
+| 1 | 1996 | Singapura | consolidar a OMC; **Acordo de Tecnologia da Informação** (plurilateral); os 4 <mark>temas de Singapura</mark> (investimento, concorrência, facilitação do comércio, transparência em compras governamentais), de interesse dos desenvolvidos |
+| 2 | 1998 | Genebra | 50 anos do GATT; Declaração sobre Comércio Eletrônico e a <mark>moratória</mark>: não cobrar direitos aduaneiros sobre transmissões eletrônicas |
+| 3 | 1999 | Seattle | tentativa frustrada da "Rodada do Milênio" (agricultura e cláusulas trabalhistas); protestos antiglobalização |
+| 4 | 2001 | Doha | lança a <mark>Rodada Doha</mark> ("Rodada do Desenvolvimento"), a primeira da OMC e ainda não concluída; adesão da **China** |
+| 5 | 2003 | Cancún | fracasso (agricultura e temas de Singapura); o Brasil articula o **G-20 comercial** e lidera os países em desenvolvimento |
+| — | 2004 | Conselho Geral | **Pacote de Julho**: tira 3 dos 4 temas de Singapura; fica só a **facilitação do comércio** |
+| 6 | 2005 | Hong Kong | compromisso de eliminar os subsídios à exportação agrícola até o fim de 2013 (não cumprido) |
+| 7 | 2009 | Genebra | crise de 2008 como pano de fundo; prorroga moratórias |
+| 8 | 2011 | Genebra | adesão de **Rússia**, Samoa e Montenegro; *waiver* para serviços de PMDRs |
+| 9 | 2013 | Bali | <mark>Acordo de Facilitação do Comércio</mark>, o primeiro acordo multilateral depois da criação da OMC; decisões para PMDRs; segurança alimentar (Índia) |
+| 10 | 2015 | Nairobi | **proíbe os subsídios à exportação agrícola** (desenvolvidos já; em desenvolvimento até o fim de 2018), <mark>sem alcançar o apoio interno</mark> |
+| 11 | 2017 | Buenos Aires | sem resultado relevante; moratória até 2019 |
+| 12 | 2022 | Genebra | <mark>Acordo sobre subsídios à pesca</mark> (o primeiro com a sustentabilidade ambiental no centro); *waiver* do TRIPS para vacinas da COVID-19 |
+| 13 | 2024 | Abu Dhabi | reforma da solução de controvérsias (apelação); adesão de Comores e Timor-Leste; prorroga as moratórias |
+| 14 | 2026 | Yaoundé | fracasso, sem declaração; <mark>não prorroga a moratória do comércio eletrônico</mark> (em tese já se pode tributar transmissões eletrônicas) nem a das controvérsias de "não violação" no TRIPS |
+
+- **Single undertaking** em Doha: os acordos multilaterais vinculam todos, então mudar um deles exige a aceitação de todos, o que trava a rodada (p. 16).
+- **Controvérsia de "não violação":** o membro cumpre os acordos e mesmo assim prejudica outro. No TRIPS ela ficou suspensa por moratória até a MC14 (p. 19–21).
+- **Algodão:** o Brasil venceu os EUA na OMC (subsídios ao algodão), e o caso terminou em 2014 com o compromisso americano de pagar cerca de US$ 300 milhões (p. 17).
+
+> [!tip]- Lupa: o que cada conferência "deu"
+> **A ideia em uma frase:** Singapura deu os temas, Doha deu a rodada, Bali deu o primeiro acordo (facilitação), Nairobi acabou com o subsídio à exportação agrícola, Genebra 2022 deu a pesca e Yaoundé derrubou a moratória digital.
+>
+> **O erro clássico:** dizer que Nairobi alcançou o **apoio interno** (inédita, errada, p. 24) ou que a MC12 não negociou nenhum acordo (inédita, errada, p. 22–23).
+
+### Os anexos do Acordo de Marrakesh, single undertaking e GATT 1994 × GATT 1947 (Acordo Constitutivo, arts. II e XVI)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Três vertentes da OMC:** **bens**, **serviços** e **propriedade intelectual** relacionada ao comércio (p. 29).
+- **Mapa dos anexos** (lista de anexos do decreto e p. 27–29):
+  - **1A**, bens: GATT 1994, Agricultura, SPS, Têxteis e Vestuário, TBT, TRIMS, Antidumping (art. VI), Valoração (art. VII), Inspeção Pré-Embarque, Regras de Origem, Licenciamento de Importações, Subsídios e Medidas Compensatórias, Salvaguardas. O PDF inclui o **Acordo de Facilitação do Comércio**, que não está na lista original do decreto (veio em 2013/2017);
+  - **1B**, **GATS** (serviços); **1C**, **TRIPS**;
+  - **2**, Entendimento sobre **Solução de Controvérsias**; **3**, **Exame de Políticas** Comerciais;
+  - **4**, **plurilaterais**: Aeronaves Civis, Compras Governamentais, Produtos Lácteos e Carne Bovina.
+- **Multilateral × plurilateral** (art. II, §§ 2º e 3º): os Anexos <mark>1, 2 e 3</mark> obrigam **todos** os membros; o Anexo **4** só quem o aceitou, e não cria direitos nem obrigações para os demais. Daí a **jurisdição compulsória** da solução de controvérsias e a sujeição de todos ao exame de políticas (p. 29).
+- **Single undertaking** (pacote único): quem entra na OMC fica <mark>automaticamente vinculado a toda a normativa multilateral</mark>, sem escolher acordos (p. 29). Reforço no texto: **não se admitem reservas** ao Acordo Constitutivo, e aos multilaterais só onde eles permitem (art. XVI, § 5º).
+- **GATT 1994 × GATT 1947:** são <mark>juridicamente distintos</mark> (art. II, § 4º). O GATT 1947 **não foi extinto**: o GATT 1994 é o texto de 1947 com as emendas e retificações, mais as listas de concessões, os protocolos de acessão, as decisões e os entendimentos interpretativos (o "GATT-47 *plus*" do PDF, p. 27 e 32). Os princípios fundamentais seguem os do GATT 1947 (p. 27).
+- **Conflitos de norma:**
+  - Acordo Constitutivo × acordo multilateral: <mark>prevalece o Acordo Constitutivo</mark> (art. XVI, § 3º);
+  - GATT 1994 × outro acordo do Anexo 1A: <mark>prevalece o outro acordo do 1A</mark> (Nota interpretativa geral ao Anexo 1A).
+- ⚠️ **Plurilaterais de lácteos e carne bovina:** o PDF os lista como vigentes (p. 28–29). Não conferi se ainda estão no Anexo 4.
+
+> [!quote]- Texto literal: Acordo Constitutivo da OMC, arts. II e XVI, §§ 3º e 5º, e Nota interpretativa geral ao Anexo 1A (Decreto 1.355/1994, conferido na imagem)
+> Artigo II — Escopo da OMC
+> 1. A OMC constituirá o quadro institucional comum para a condução das relações comerciais entre seus Membros nos assuntos relacionados com os acordos e instrumentos legais conexos incluídos nos Anexos ao presente Acordo.
+> 2. Os acordos e os instrumentos legais conexos incluídos nos Anexos 1, 2 e 3 (denominados a seguir "Acordos Comerciais Multilaterais") formam parte integrante do presente Acordo e obrigam a todos os Membros.
+> 3. Os acordos e os instrumentos legais conexos incluídos no Anexo 4 (denominados a seguir "Acordos Comerciais Plurilaterais") também formam parte do presente Acordo para os Membros que os tenham aceito e são obrigatórios para estes. Os Acordos Comerciais Plurilaterais não criam obrigações nem direitos para os Membros que não os tenham aceitado.
+> 4. O Acordo Geral sobre Tarifas Aduaneiras e Comércio de 1994, conforme se estipula no Anexo 1A (denominado a seguir "GATT 1994") é juridicamente distinto do Acordo Geral sobre Tarifas Aduaneiras e Comércio com data de 30 de outubro de 1947, anexo à Ata Final adotada por ocasião do encerramento do segundo período de sessões da Comissão Preparatória da Conferência das Nações Unidas sobre Comércio e Emprego, posteriormente retificado, emendado ou modificado (denominado a seguir "GATT 1947").
+>
+> Artigo XVI — Outras Disposições
+> 3. Na eventualidade de haver conflito entre uma disposição do presente Acordo e uma disposição de qualquer dos Acordos Multilaterais de Comércio, as disposições do presente Acordo prevalecerão no tocante ao conflito.
+> (...)
+> 5. Não serão feitas reservas em relação a qualquer disposição do presente Acordo. Reservas com relação a qualquer disposição dos Acordos Multilaterais de Comércio somente poderão ser feitas na medida em que admitidas nos referidos Acordos. (...)
+>
+> Nota interpretativa geral sobre o Anexo 1A
+> No caso de conflito entre uma disposição do GATT 1994 e uma disposição de qualquer acordo incluído no Anexo 1A ao Acordo Constitutivo da OMC (...), a disposição deste último acordo prevalecerá no tocante ao conflito.
+
+> [!tip]- Lupa: 1-2-3 obrigam, 4 é opcional
+> **A ideia em uma frase:** tudo que está nos Anexos 1, 2 e 3 vem no pacote de quem entra; só o Anexo 4 é à la carte.
+>
+> | Anexo | Conteúdo | Obriga |
+> | --- | --- | --- |
+> | 1A / 1B / 1C | bens / serviços (GATS) / TRIPS | todos |
+> | 2 | solução de controvérsias | todos (jurisdição compulsória) |
+> | 3 | exame de políticas | todos |
+> | 4 | plurilaterais | só quem aceitou |
+>
+> **O erro clássico:** "os acordos plurilaterais envolvem a totalidade dos membros" (AFRF 2002.2, errada) e "o GATT 1947 foi extinto com a OMC" (p. 27).
+
+### Princípios do GATT: gradualismo, flexibilidade, reciprocidade, transparência e não discriminação (GATT 1947, preâmbulo)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Objetivo do GATT:** combater o protecionismo, tarifário e não tarifário, com uma regra para cada prática protecionista (p. 31–32). O texto oficial é autêntico em inglês, francês e espanhol (p. 31).
+- **Princípios que a banca cobra** (p. 32 e 40):
+  - **gradualismo:** a liberalização vem aos poucos, rodada a rodada;
+  - **flexibilidade:** as regras têm exceções, para não ficarem rígidas demais;
+  - **reciprocidade:** cada país faz concessões esperando outras em troca, para que todos ganhem. O preâmbulo fala em <mark>acordos recíprocos e mutuamente vantajosos</mark>;
+  - **transparência:** publicar e notificar as medidas que afetam o comércio (art. X; detalhe no `###` dos limites ao protecionismo);
+  - **não discriminação**, que se divide em **nação mais favorecida** (art. I: entre origens) e **tratamento nacional** (art. III: entre nacional e importado).
+- ⚠️ **Equidade não é princípio do GATT.** "Equidade, gradualismo e flexibilidade" foi dado como errado (AFRF 2002.1, p. 51).
+- **Paridade** é outro nome do **tratamento nacional**, e é base corrente dos tratados comerciais (AFTN 1998, p. 52).
+
+> [!quote]- Texto literal: GATT 1947, preâmbulo (texto consolidado do Siscomex, redação da Lei 313/1948)
+> Reconhecendo que suas relações no domínio comercial e econômico devem ser orientadas no sentido de elevar os padrões de vida, de assegurar o emprego pleno e um alto e sempre crescente nível de rendimento real e de procura efetiva, para a mais ampla exploração dos recursos mundiais e a expansão da produção e das trocas de mercadorias;
+> Almejando contribuir para a consecução desses objetivos, mediante a conclusão de acordos recíprocos e mutuamente vantajosos, visando à redução substancial das tarifas aduaneiras e de outras barreiras às permutas comerciais e à eliminação do tratamento discriminatório, em matéria de comércio internacional;
+
+### Cláusula da nação mais favorecida (GATT, art. I)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Regra:** qualquer vantagem que um membro dê a um produto de **qualquer país** vale, <mark>imediata e incondicionalmente</mark>, para o **produto similar** de todos os outros membros (§ 1º). Exemplo do PDF: se o Brasil baixa o II de computadores japoneses para 5%, os computadores alemães, americanos e franceses também pagam 5% (p. 32–33).
+- **Alcance** (§ 1º): direitos e encargos de importação e exportação, transferências de pagamento, método de cobrança, formalidades e os tributos e regulamentos internos do art. III, §§ 2º e 4º.
+- **Três pegadinhas** (p. 33 e 51):
+  - vantagem dada a um país **não membro** <mark>tem de ser estendida</mark> a todos os membros ("qualquer outro país");
+  - vantagem dada a um membro **não precisa** ser estendida a quem não é membro (a Rússia, até 2011, não se beneficiava);
+  - só vale para o **produto similar**, e os acordos da OMC **não definem** similaridade, o que gera disputas.
+- **Incondicional = reciprocidade difusa:** um faz a concessão e todos se beneficiam. O efeito colateral é o **free-rider** (caroneiro), que aproveita as reduções alheias sem reduzir as próprias tarifas e viola a reciprocidade (p. 33–34).
+- A NMF é o <mark>valor-fonte</mark> do sistema: existe desde 1947 e vale também fora do comércio de bens (p. 33). Mudar o art. I exige a aceitação de **todos** os membros (Acordo Constitutivo, art. X, § 2º).
+- **Exceções** (p. 34): as **preferências históricas** do § 2º (Anexos A a F, como as do Império Britânico e as entre EUA e Cuba); a **integração regional** (art. XXIV) e a **Cláusula de Habilitação**, ambas no último `###` deste bloco.
+- ⚠️ A tradução oficial diz "estendido ao **produtor** similar"; o sentido, e o resto do artigo, é **produto** similar.
+
+> [!quote]- Texto literal: GATT 1947, art. I, § 1º (texto consolidado do Siscomex)
+> ARTIGO I — TRATAMENTO GERAL DE NAÇÃO MAIS FAVORECIDA
+> 1. Qualquer vantagem, favor, imunidade ou privilégio concedido por uma Parte Contratante em relação a um produto originário de ou destinado a qualquer outro país, será imediata e incondicionalmente estendido ao produtor similar, originário do território de cada uma das outras Partes Contratantes ou ao mesmo destinado. Este dispositivo se refere aos direitos aduaneiros e encargos de toda a natureza que gravem a importação ou a exportação, ou a elas se relacionem, aos que recaiam sobre as transferências internacionais de fundos para pagamento de importações e exportações, digam respeito ao método de arrecadação desses direitos e encargos ou ao conjunto de regulamentos ou formalidades estabelecidos em conexão com a importação e exportação bem como aos assuntos incluídos nos §§ 2 e 4 do art. III.
+> 2. As disposições do parágrafo primeiro do presente artigo não importarão na eliminação de quaisquer preferências com respeito a direitos aduaneiros ou encargos que não ultrapassem os limites fixados no § 4 deste artigo e que se enquadrem nas seguintes descrições: (...)
+
+> [!tip]- Lupa: NMF × tratamento nacional
+> **A ideia em uma frase:** a NMF compara **estrangeiro com estrangeiro**; o tratamento nacional compara **estrangeiro com nacional**.
+>
+> | | Nação mais favorecida (art. I) | Tratamento nacional (art. III) |
+> | --- | --- | --- |
+> | Proíbe discriminar | entre **origens** (Japão × Alemanha) | entre **nacional e importado** |
+> | Momento | na fronteira (tarifa) e dentro | depois que o produto **entrou** |
+> | Exemplo | II de 5% para o Japão vale para todos | ICMS de 15% no nacional vale no importado |
+> | Exceções | preferências históricas, art. XXIV, Cláusula de Habilitação | a tarifa de importação (única discriminação lícita) |
+>
+> **O erro clássico:** "uma preferência dada a país não membro não precisa ser estendida" (errado: precisa, p. 51).
+
+### Listas de concessões: tarifa consolidada × tarifa aplicada (GATT, art. II)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- Cada membro dá aos outros tratamento <mark>não menos favorável</mark> que o da **sua própria lista de concessões** (§ 1º, a). A lista fixa o **teto** do imposto de importação para cada produto consolidado (p. 34).
+- **Trava contra retrocesso:** é o mecanismo que impede desfazer a abertura das rodadas (p. 34). Os produtos não podem pagar direitos ordinários acima dos da lista (§ 1º, b).
+- **Não é obrigatório consolidar tudo:** o país consolida só os produtos que quiser; nos não consolidados, cobra a alíquota que quiser. Ampliar o universo consolidado é um dos objetivos das negociações (p. 34–35).
+- **Consolidada × aplicada:**
+  - **consolidada:** a que está na lista (o teto);
+  - **aplicada (efetiva):** a que se cobra de fato; pode ser <mark>menor, nunca maior</mark> que a consolidada.
+  - Exemplo do PDF: consolidada de 35% para automóveis; baixar para 20% pode, subir para 40% viola o art. II (p. 35).
+- A diferença entre as duas é a **margem de manobra** da política comercial do país (p. 35).
+- A tarifa de importação é a <mark>única forma lícita</mark> de diferenciar o produto importado do nacional (p. 35; ver o art. XI, que só admite direitos, impostos e taxas). Mudar o art. II exige a aceitação de **todos** (Acordo Constitutivo, art. X, § 2º).
+
+> [!quote]- Texto literal: GATT 1947, art. II, § 1º, a e b (texto consolidado do Siscomex)
+> ARTIGO II — LISTAS DE CONCESSÕES
+> 1. (a) Cada Parte Contratante concederá às outras Partes Contratantes, em matéria comercial, tratamento não menos favorável do que o previsto na parte apropriada da lista correspondente, anexa ao presente Acordo.
+> (b) Os produtos das Partes Contratantes, ao entrarem no território de outra Parte Contratante, ficarão isentos dos direitos aduaneiros ordinários que ultrapassarem os direitos fixados na Parte I da lista das concessões feitas por esta Parte Contratante, observados os termos, condições ou requisitos constantes da mesma lista. (...)
+
+### Tratamento nacional: produto similar, diretamente concorrente e regulamentos (GATT, art. III e nota interpretativa)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Regra:** depois que o produto estrangeiro <mark>foi importado</mark>, ele não pode ser tratado pior que o nacional. Também se chama **princípio da paridade** (p. 35–36). Exemplo do PDF: ICMS de 15% no nacional obriga 15% no importado.
+- **Três acepções** (p. 36–37):
+  1. **Produto similar** (§ 2º, 1ª frase): o tributo interno sobre o importado <mark>não pode ser em nada superior</mark>. Violação = similar + tributado em excesso (2 elementos).
+  2. **Diretamente concorrente ou substituto** (§ 2º, 2ª frase, com a nota interpretativa): o importado **pode** até pagar mais, desde que não seja <mark>para proteger a produção nacional</mark>. Violação = (1) diretamente concorrente + (2) tributação não similar + (3) diferença aplicada para proteger a indústria doméstica (3 elementos).
+  3. **Regulamentos** (§ 4º): leis e exigências sobre venda, transporte, distribuição e uso não podem ser mais gravosas para o importado. Exemplo do PDF: o INMETRO exigir norma técnica só do importado (p. 37). Exceção do próprio § 4º: tarifa de transporte diferenciada pela operação econômica do transporte, não pela nacionalidade do produto.
+- **Nota ao art. III:** tributo interno que alcança o importado e o nacional, mesmo cobrado do importado na fronteira, continua sendo **tributo interno** e se sujeita ao art. III.
+- O tratamento nacional é o cerne do sistema contra o protecionismo disfarçado (p. 37). Também veda exigir **conteúdo nacional mínimo** na mistura ou uso de produtos (§ 5º).
+
+> [!quote]- Texto literal: GATT 1947, art. III, §§ 1º, 2º e 4º, e nota ao art. III (texto consolidado do Siscomex)
+> ARTIGO III — TRATAMENTO NACIONAL NO TOCANTE A TRIBUTAÇÃO E REGULAMENTAÇÃO INTERNAS
+> 1. As Partes Contratantes reconhecem que os impostos e outros tributos internos, assim como leis, regulamentos e exigências relacionadas com a venda, oferta para venda, compra, transporte, distribuição ou utilização de produtos no mercado interno e as regulamentações sobre medidas quantitativas internas que exijam a mistura, a transformação ou utilização de produtos, em quantidade e proporções especificadas, não devem ser aplicados a produtos importados ou nacionais, de modo a proteger a produção nacional.
+> 2. Os produtos do território de qualquer Parte Contratante, importados por outra Parte Contratante, não estão sujeitos, direta ou indiretamente, a impostos ou outros tributos internos de qualquer espécie superiores aos que incidem, direta ou indiretamente, sobre produtos nacionais. Além disso nenhuma Parte Contratante aplicará de outro modo, impostos ou outros encargos internos a produtos nacionais ou importados, contrariamente aos princípios estabelecidos no parágrafo 1.
+> (...)
+> 4. Os produtos de território de uma Parte Contratante que entrem no território de outra Parte Contratante não usufruirão tratamento menos favorável que o concedido a produtos similares de origem nacional, no que diz respeito às leis, regulamento e exigências relacionadas com a venda, oferta para venda, compra, transporte, distribuição e utilização no mercado interno. Os dispositivos deste parágrafo não impedirão a aplicação de tarifas de transporte internas diferenciais, desde que se baseiem exclusivamente na operação econômica dos meios de transporte e não na nacionalidade do produto.
+>
+> Nota ao artigo III: Qualquer imposto ou outros tributos internos, bem como qualquer lei, regulamento ou prescrição mencionados no § 1º que se apliquem não só ao produto importado como também ao produto nacional similar e que sejam cobrados ou exigidos no caso do produto importado no momento e no local da importação, serão não obstante considerados como taxa interna ou um outro tributo interno ou como uma lei, regulamentação ou exigências regidas no § 1º e estão conseqüentemente sujeitas às disposições do art. III.
+> Parágrafo 2: Uma taxa que satisfaça às prescrições da primeira frase do parágrafo 2 somente deve ser considerada como incompatível com as prescrições da Segunda frase nos casos em que haja concorrência entre de um lado, o produto taxado e de outro, um produto diretamente competidor ou que possa ser substituto direto e que não seja taxado igualmente.
+
+> [!tip]- Lupa: similar (2 requisitos) × diretamente concorrente (3 requisitos)
+> **A ideia em uma frase:** com produto **similar**, qualquer centavo a mais já viola; com produto **concorrente**, só viola se a diferença for para proteger a indústria nacional.
+>
+> **Exemplo ilustrativo (sem lastro):** cachaça nacional e vodca importada. Se forem similares, a vodca não pode pagar nem um ponto a mais de imposto interno. Se forem só concorrentes, pode pagar mais, desde que a diferença não sirva para proteger a cachaça.
+>
+> **O erro clássico:** tratar as duas frases do § 2º como se tivessem o mesmo teste, ou dizer que o tratamento nacional proíbe a tarifa de importação (não proíbe: ele só vale depois da entrada).
+
+### Restrições quantitativas: a proibição do art. XI e as exceções, inclusive balanço de pagamentos (GATT, arts. XI e XII)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Por que proibir cotas:** de todas as barreiras, a cota é a que <mark>mais distorce</mark>. Diante de tarifa ou subsídio, o exportador eficiente ainda entra; diante da cota, esgotadas as licenças, não entra mais (p. 40).
+- **Regra** (art. XI, § 1º): na importação e na exportação, só se admitem <mark>direitos alfandegários, impostos ou outras taxas</mark>. Proibições e restrições por **contingentes** (cotas), **licenças** ou qualquer outro meio ficam vedadas. A eliminação das restrições quantitativas **é** princípio e prática da OMC (AFRF 2000, errada ao negar, p. 52).
+- **Exceções do próprio art. XI, § 2º** (p. 41):
+  - (a) restrição **temporária à exportação** para enfrentar penúria de alimentos ou de produtos essenciais;
+  - (b) restrições necessárias a normas de **classificação, controle de qualidade ou venda**;
+  - (c) restrições à importação de produto **agrícola ou de pescaria** ligadas a programas do governo de limitar a produção nacional, escoar excedente ou limitar a produção animal dependente do importado.
+- **Outras duas exceções** (p. 41):
+  - **balanço de pagamentos** (art. XII): restringir volume ou valor das importações para proteger as reservas, <mark>só no necessário</mark> para deter uma queda importante das reservas ou recompô-las quando muito baixas, atenuando aos poucos e eliminando quando a situação deixar de justificar (§ 2º, a e b);
+  - **salvaguarda** (art. XIX) em forma de cota, contra surto de importações (detalhe na Defesa comercial, pelo link do topo).
+- **Balanço de pagamentos em uma linha** (p. 42–43): déficits seguidos na balança comercial consomem as reservas internacionais; a restrição tem de ser **episódica e excepcional**.
+
+> [!quote]- Texto literal: GATT 1947, arts. XI, §§ 1º e 2º, a e b, e XII, §§ 1º e 2º, a e b (texto consolidado do Siscomex)
+> ARTIGO XI — ELIMINAÇÃO GERAL DAS RESTRIÇÕES QUANTITATIVAS
+> 1. Nenhuma Parte Contratante instituirá ou manterá, para a importação de um produto originário do território de outra Parte Contratante, ou para a exportação ou venda para exportação de um produto destinado ao território de outra Parte Contratante, proibições ou restrições a não ser direitos alfandegários, impostos ou outras taxas, quer a sua aplicação seja feita por meio de contingentes, de licenças de importação ou exportação, quer por outro qualquer processo.
+> 2. As disposições do parágrafo primeiro do presente artigo não se estenderão aos casos seguintes:
+> (a) proibições ou restrições aplicadas temporariamente à exportação para prevenir ou remediar uma situação crítica, devido a uma penúria de produtos alimentares ou de outros produtos essenciais para a Parte Contratante exportadora;
+> (b) proibições ou restrições à importação e à exportação necessárias à aplicação de normas ou regulamentações referentes à classificação, controle da qualidade ou venda de produtos destinados ao comércio internacional;
+> (c) (...)
+>
+> ARTIGO XII — RESTRIÇÕES DESTINADAS A PROTEGER O EQUILÍBRIO DA BALANÇA DE PAGAMENTOS
+> 1. Não obstante as disposições do parágrafo primeiro do artigo XI, toda Parte Contratante, a fim de salvaguardar sua posição financeira exterior e o equilíbrio de sua balança de pagamentos, pode restringir o volume ou o valor das mercadorias cuja importação ela autoriza, sob reserva das disposições dos parágrafos seguintes do presente artigo.
+> 2. (a) As restrições à importação instituídas, mantidas ou reforçadas por uma Parte Contratante em virtude do presente artigo, não ultrapassarão o que for necessário:
+> (i) Para opor-se à ameaça iminente de uma baixa importante de suas reservas monetárias ou para por fim a esta baixa;
+> (ii) Ou para aumentar suas reservas monetárias segundo uma taxa de crescimento razoável, no caso em que elas sejam muito baixas. (...)
+> (b) As Partes Contratantes que aplicam restrições em virtude da alínea (a) do presente parágrafo as atenuarão progressivamente à medida que a situação prevista na dita alínea melhorar; elas não os manterão senão na medida em que esta situação ainda justificar a sua aplicação. Elas as eliminarão assim que a situação não justificar mais a sua instituição ou manutenção em virtude da dita alínea.
+
+### Transparência, câmbio, subvenções e indústria nascente (GATT, arts. X, XV, XVI e XVIII)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Transparência** (art. X, § 1º): leis, regulamentos e decisões de aplicação geral sobre classificação, valoração, tarifas, restrições, pagamentos, venda, transporte e afins devem ser <mark>prontamente publicados</mark>. Na OMC, ela aparece como **obrigação de notificar** as medidas novas (p. 40).
+- **Câmbio** (art. XV): colaborar com o **FMI** (§ 1º) e <mark>não adotar medida cambial que frustre os objetivos do GATT</mark> (§ 4º). A prática vedada típica são as **taxas múltiplas de câmbio**, uma taxa por produto (p. 43). Exemplo do PDF: câmbio de R$ 10 por dólar só para importar carro, com o mercado a R$ 5, dobra o custo do importado. O Brasil usou isso na **Instrução SUMOC 70**, de 1953, com cinco grupos de mercadorias (p. 44).
+- **Subvenções** (art. XVI, § 1º): subsídio é qualquer proteção de renda ou sustentação de preço que, direta ou indiretamente, **aumente exportações ou reduza importações**. Quem o concede deve <mark>notificar por escrito</mark> e, se causar prejuízo sério a outro membro, discutir limitá-lo (p. 44).
+  - O subsídio distorce **menos** que cota e tarifa, mas é desestimulado porque é **pouco transparente** (muitos não notificam). A OMC prefere a **tarificação**: proteger, se for o caso, por tarifa (p. 44).
+- **Indústria nascente** (art. XVIII, §§ 1º e 2º): país nos primeiros estágios de desenvolvimento pode ter **flexibilidade tarifária** para criar um ramo de produção e **restrições quantitativas** por balanço de pagamentos. A ideia vem de **Friedrich List** (século XIX), para quem o livre comércio só convém a quem chegou ao último estágio de desenvolvimento (p. 44–45). A proteção é <mark>temporária</mark>.
+- **Valoração aduaneira** (art. VII): o valor aduaneiro tem de ser o valor real, não um valor arbitrário ou fictício (p. 39–40). Detalhe em [[#Valoração aduaneira (Artigo VII do GATT) e incentivos à exportação]].
+
+> [!quote]- Texto literal: GATT 1947, arts. X, § 1º, XV, § 4º, XVI, § 1º, e XVIII, §§ 1º e 2º (texto consolidado do Siscomex)
+> ARTIGO X — PUBLICAÇÃO E APLICAÇÃO DOS REGULAMENTOS RELATIVOS AO COMÉRCIO
+> 1. As leis, regulamentos, decisões judiciárias e administrativas de aplicação geral, adotados por qualquer Parte Contratante e que visem à classificação ou avaliação dos produtos para fins aduaneiros, às tarifas de Alfândegas, taxas e outras despesas, ou às prescrições, restrições ou interdições de importação ou de exportação, ou a transferência de pagamentos que lhes digam respeito, ou que se refiram à sua venda, sua distribuição, seu transporte ou seu seguro, ou à sua estadia em entreposto, sua inspeção, sua exposição, sua transformação, sua mistura ou outras utilizações, serão prontamente publicados de maneira a permitir aos Governos ou aos comerciantes deles tomar conhecimento. (...)
+>
+> ARTIGO XV — ACORDOS EM MATÉRIA DE CÂMBIO
+> 4. As Partes Contratantes abster-se-ão de qualquer medida cambial que possa frustrar os objetivos considerados no presente Acordo e de qualquer medida comercial que possa frustrar os objetivos visados pelos Estatutos do Fundo Monetário Internacional.
+>
+> ARTIGO XVI — SUBVENÇÕES
+> 1. Se uma Parte Contratante concede ou mantém uma subvenção qualquer, inclusive qualquer forma de proteção das rendas ou sustentação dos preços que tenha diretamente ou indiretamente por efeito elevar as exportações de um produto qualquer do território da referida Parte Contratante ou de reduzir as importações do mesmo no seu território, dará conhecimento, por escrito, às Partes Contratantes, não somente da importância e da natureza dessa subvenção, como dos resultados que possam ser esperados sobre as quantidades do ou dos produtos em questão por ele importados ou exportados e as circunstâncias que tornam a subvenção necessária. Em todos os casos em que fique estabelecido que uma tal subvenção causa ou ameaça causar um prejuízo sério aos interesses de outra Parte Contratante, a Parte Contratante que a concedeu examinará, quando solicitada, com a ou com as Partes Contratantes interessadas ou com as Partes Contratantes, a possibilidade de limitar a subvenção.
+>
+> ARTIGO XVIII — AJUDA DO ESTADO EM FAVOR DE DESENVOLVIMENTO ECONÔMICO
+> 1. As Partes Contratantes reconhecem que a realização dos objetivos do presente Acordo será facilitada pelo desenvolvimento progressivo de suas economias, em particular nos casos das Partes Contratantes cuja economia não asseguram à população senão um baixo nível de vida e que está nos primeiros estágios de seu desenvolvimento.
+> 2. As Partes Contratantes reconhecem além disso que pode ser necessário para as Partes Contratantes previstas no parágrafo primeiro, com o objetivo de executar seus programas e suas políticas de desenvolvimento econômico orientados para a elevação do nível geral de vida de suas populações, tomar medidas de proteção ou outras medidas que afetem as importações e que tais medidas são justificadas na medida em que elas facilitem a obtenção dos objetivos deste Acordo. Elas estimam, em conseqüência, que estas Partes Contratantes deveriam usufruir facilidades adicionais que as possibilitem: (a) conservar na estrutura de suas tarifas aduaneiras suficiente flexibilidade para que elas possam fornecer a proteção tarifária necessária à criação de um ramo de produção determinado, e (b) instituir restrições quantitativas destinadas a proteger o equilíbrio de suas balanças de pagamento de uma maneira que leve plenamente em conta o nível elevado e permanente da procura de importação suscetível de ser criada pela realização de seus programas de desenvolvimento econômico.
+
+> [!tip]- Lupa: a Q47 da FGV, medida por medida
+> **A ideia em uma frase:** a FGV juntou cinco barreiras e cada uma bate num artigo diferente do GATT; todas são **vedadas**, porque o objetivo do acordo é eliminar obstáculos ao comércio.
+>
+> | Medida da questão | Artigo que veda | Onde está no cofre |
+> | --- | --- | --- |
+> | cotas de importação | XI (só direitos, impostos e taxas) | [[#Restrições quantitativas: a proibição do art. XI e as exceções, inclusive balanço de pagamentos (GATT, arts. XI e XII)]] |
+> | câmbio diferenciado por operação | XV, § 4º (taxas múltiplas) | este `###` |
+> | tarifas protecionistas | II (teto da lista consolidada) | [[#Listas de concessões: tarifa consolidada × tarifa aplicada (GATT, art. II)]] |
+> | preferência a certos países | I (nação mais favorecida) | [[#Cláusula da nação mais favorecida (GATT, art. I)]] |
+> | tributo interno maior para o importado | III (tratamento nacional) | [[#Tratamento nacional: produto similar, diretamente concorrente e regulamentos (GATT, art. III e nota interpretativa)]] |
+>
+> **Por que as erradas erram:** (A) e (D) dizem que o GATT **admite** essas medidas; (C) diz "**sempre** admitidas" no lugar do antidumping; (E) inventa que elas substituem a apuração obrigatória de dumping. O antidumping é **facultativo** e não se troca por cota (ver a Defesa comercial). → [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q47]]
+
+### Exceções gerais e de segurança (GATT, arts. XX e XXI)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Exceções gerais** (art. XX): o GATT não impede medidas para dez finalidades (alíneas a a j). As que o PDF destaca (p. 47–48):
+  - (a) <mark>moralidade pública</mark>;
+  - (b) <mark>saúde e vida</mark> de pessoas, animais e vegetais (base das barreiras sanitárias e fitossanitárias e dos regulamentos técnicos);
+  - (g) <mark>conservação de recursos naturais esgotáveis</mark>, se aplicada **junto** com restrições à produção ou ao consumo nacionais (é a base ambiental).
+  - As demais: ouro e prata (c); cumprimento de leis compatíveis com o GATT, como as aduaneiras e as de propriedade intelectual (d); produtos de **prisões** (e); **tesouros nacionais** artísticos, históricos ou arqueológicos (f); acordos sobre produtos de base (h); exportação de matérias-primas em plano de estabilização (i); penúria geral ou local (j).
+- **Dois requisitos do *caput*:** a medida <mark>não pode ser discriminação arbitrária ou injustificada</mark> entre países em condições iguais, **nem restrição disfarçada** ao comércio (p. 48).
+- **Exceções de segurança** (art. XXI): o membro não é obrigado a dar informação contrária à sua segurança (a) e pode tomar as medidas que **ele próprio** julgar necessárias sobre material físsil, armas e abastecimento das Forças Armadas, ou em **guerra ou grave tensão internacional** (b), além de cumprir obrigações da Carta da ONU (c).
+- **Lógica do PDF:** certos setores (bélico, energético, materiais físseis, alimentos) são estratégicos; mesmo ineficiente, o país pode manter produção mínima (p. 48).
+
+> [!quote]- Texto literal: GATT 1947, arts. XX, caput e alíneas a, b e g, e XXI (texto consolidado do Siscomex)
+> ARTIGO XX — EXCEÇÕES GERAIS
+> Desde que essas medidas não sejam aplicadas de forma a constituir quer um meio de discriminação arbitrária, ou injustificada, entre os países onde existem as mesmas condições, quer uma restrição disfarçada ao comércio internacional, disposição alguma do presente capítulo será interpretada como impedindo a adoção ou aplicação, por qualquer Parte Contratante, das medidas:
+> (a) necessárias à proteção da moralidade pública;
+> (b) necessárias à proteção da saúde e da vida das pessoas e dos animais e à preservação dos vegetais;
+> (...)
+> (g) relativas à conservação dos recursos naturais esgotáveis, se tais medidas forem aplicadas conjuntamente com restrições à produção ou ao consumo nacionais;
+> (...)
+>
+> ARTIGO XXI — EXCEÇÕES RELATIVAS À SEGURANÇA
+> Nenhuma disposição do presente Acordo será interpretada:
+> (a) como impondo a uma Parte Contratante a obrigação de fornecer informações cuja divulgação seja, a seu critério, contrária aos interesses essenciais de sua segurança;
+> (b) ou como impedindo uma Parte Contratante de tomar todas as medidas que achar necessárias à proteção dos interesses essenciais de sua segurança:
+> (i) relacionando-se às matérias desintegráveis ou às matérias primas que servem à sua fabricação;
+> (ii) relacionando-se ao tráfico de armas, munições e material de guerra e a todo o comércio de outros artigos e materiais destinados direta ou indiretamente a assegurar o aprovisionamento das forças armadas;
+> (iii) aplicadas em tempo de guerra ou em caso de grave tensão internacional;
+> (c) ou como impedindo uma Parte Contratante de tomar medidas destinadas ao cumprimento de suas obrigações em virtude da Carta das Nações Unidas, a fim de manter a paz e a segurança internacionais.
+
+### Integração regional e Cláusula de Habilitação: as exceções à nação mais favorecida (GATT, art. XXIV; Decisão de 1979)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Art. XXIV:** membros de uma **união aduaneira** ou **zona de livre comércio** podem dar preferências entre si <mark>sem estendê-las aos demais</mark>. É exceção à NMF (p. 49).
+- **Por que se admite:** se a liberalização multilateral é difícil, que venha primeiro a regional, como passo rumo ao livre comércio (p. 49–50). Bloco que reduz tarifas internas é **aceito e estimulado** pela OMC (AFTN 1996, certa, p. 52–53).
+- **Finalidade** (§ 4º): <mark>facilitar o comércio entre os membros</mark>, não criar obstáculos a terceiros.
+- **Condições** (§ 5º):
+  - **união aduaneira:** a tarifa e os regulamentos com terceiros, <mark>no seu conjunto</mark>, não podem ficar mais altos ou rigorosos que antes (a);
+  - **zona de livre comércio:** os direitos que **cada território** mantém para terceiros não podem subir (b). O PDF só traz a condição da união aduaneira (p. 49);
+  - acordo provisório: precisa de **plano e programa** com **prazo razoável** (c) (p. 50).
+- **Definições** (§ 8º):
+  - **união aduaneira:** um só território aduaneiro no lugar de vários; barreiras eliminadas para o comércio interno **e** <mark>tarifa e regulamentos substancialmente idênticos para terceiros</mark> (a);
+  - **zona de livre comércio:** barreiras eliminadas entre os membros, **sem** tarifa comum externa (b).
+  - ⚠️ **Quanto do comércio:** o PDF diz "**parte substancial** do comércio" e que não há definição precisa (p. 49). A tradução oficial brasileira diz "**maioria** das trocas comerciais". Não conferi o original em inglês. Em prova, as duas expressões indicam a mesma ideia: não basta liberalizar poucos produtos.
+- **Cláusula de Habilitação** (*Enabling Clause*, **Rodada Tóquio, 1979**; só pelo PDF, p. 50): permite, apesar do art. I, <mark>tratamento diferenciado e mais favorável aos países em desenvolvimento</mark> sem estendê-lo aos demais. É a base de:
+  - **SGP** (Sistema Geral de Preferências), administrado pela **UNCTAD**: preferências **unilaterais** dos desenvolvidos aos países em desenvolvimento, exceção à NMF **e** à reciprocidade;
+  - **SGPC** (Sistema Global de Preferências Comerciais): preferências **entre países em desenvolvimento**;
+  - acordos regionais entre países em desenvolvimento com regras **mais flexíveis** que as do art. XXIV.
+- A aplicação aos blocos (ALADI, Mercosul) e as etapas da integração ficam em [[#Integração comercial: zona de preferência, área de livre comércio, união aduaneira]].
+
+> [!quote]- Texto literal: GATT 1947, art. XXIV, §§ 4º, 5º e 8º (texto consolidado do Siscomex)
+> 4. As Partes Contratantes reconhecem que é recomendável aumentar a liberdade do comércio desenvolvendo, através de acordos livremente concluídos, uma integração mais estreita das economias dos países participantes de tais acordos. Reconhecem igualmente que o estabelecimento de uma união aduaneira ou de uma zona de livre comércio deve ter por finalidade facilitar o comércio entre os territórios constitutivos e não opor obstáculos ao comércio de outras Partes Contratantes com esses territórios.
+> 5. Em conseqüência, as disposições do presente Acordo não se oporão à formação de uma união aduaneira entre os territórios das Partes Contratantes ou ao estabelecimento de uma zona de livre troca ou à adoção de Acordo provisório necessário para a formação de uma união aduaneira ou de uma zona de livre troca, com a condição de que:
+> (a) no caso de uma união aduaneira ou de um Acordo provisório concluído visando à formação de uma união aduaneira, os direitos aduaneiros, estabelecidos no momento da formação dessa união ou da conclusão desse Acordo provisório, não serão, no seu conjunto, no que respeita ao comércio com as Partes Contratantes estranhas a tais uniões ou acordos, de uma incidência geral mais elevada, nem os regulamentos de trocas comerciais mais rigorosos, que os direitos e as regulamentações aplicáveis às trocas comerciais nos territórios constitutivos dessa união, antes da formação de tal união ou da conclusão do acordo, segundo o caso;
+> (b) no caso de uma zona de livre troca ou de um Acordo provisório concluído visando a formação de uma zona de livre troca, os direitos aduaneiros mantidos em cada território constitutivo, no que respeita ao comércio das Partes Contratantes que não fazem parte de um tal território ou que não participam de tal acordo, no momento da formação da zona ou da conclusão do Acordo provisório, não serão mais elevados, nem as outras regulamentações de trocas comerciais mais rigorosas que os direitos e regulamentações correspondentes existentes nos mesmos territórios antes da formação dessa zona ou da conclusão do Acordo provisório, segundo o caso;
+> (c) e com a condição de que todo Acordo provisório, tendo em vista as alíneas (a) e (b), compreenda um plano e um programa para a formação de uma união aduaneira ou o estabelecimento de uma zona de livre troca num prazo razoável.
+> (...)
+> 8. Para fins de aplicação do presente Acordo:
+> (a) entende-se por união aduaneira, a substituição, por um só território aduaneiro, de dois ou mais territórios aduaneiros, de modo que:
+> (i) os direitos aduaneiros e outras regulamentações restritivas das trocas comerciais (com exceção, na medida necessária, das restrições autorizadas nos termos dos artigos XI, XII, XIII, XIV, XV e XX) sejam eliminados para a maioria das trocas comerciais entre os territórios constitutivos da união, ou ao menos para a maioria das trocas comerciais relativas aos produtos originários desses territórios;
+> (ii) e, à exceção das disposições do parágrafo 9 os direitos aduaneiros e outras regulamentações idênticas em substância sejam aplicadas, por qualquer membro da união, no comércio com os territórios não compreendidos naqueles;
+> (b) entende-se por zona de livre troca um grupo de dois ou mais territórios aduaneiros entre os quais os direitos aduaneiros e outras regulamentações restritivas das trocas comerciais (com exceção, na medida necessária, das restrições autorizadas nos termos dos artigos XI, XII, XIII, XIV, XV e XX) são eliminados para a maioria das trocas comerciais relativas aos produtos originários dos territórios constitutivos da zona de livre troca.
+
+> [!tip]- Lupa: as três portas para fugir da NMF
+> **A ideia em uma frase:** a NMF manda estender tudo a todos, mas há três portas legais: blocos regionais, preferências a países em desenvolvimento e as preferências históricas de 1947.
+>
+> | Porta | Base | Quem dá a quem | Reciprocidade? |
+> | --- | --- | --- | --- |
+> | união aduaneira / zona de livre comércio | art. XXIV | membros do bloco entre si | sim |
+> | SGP | Cláusula de Habilitação | desenvolvido → em desenvolvimento | **não** (unilateral) |
+> | SGPC e blocos entre PEDs | Cláusula de Habilitação | em desenvolvimento ↔ em desenvolvimento | sim, com regras flexíveis |
+> | preferências históricas | art. I, § 2º | as listadas nos Anexos A a F | — |
+>
+> **O erro clássico:** pôr a Cláusula de Habilitação na Rodada Uruguai (é de **Tóquio, 1979**) ou dizer que o SGP exige reciprocidade.
 
 ## Integração comercial: zona de preferência, área de livre comércio, união aduaneira
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
@@ -47,8 +536,9 @@ status: esqueleto
 > **Lastro:** Profs. Celso Natale, Ricardo Campanario, Ricardo Vale e Felipe Luccas, *Comércio Internacional para Receita Federal (Auditor Fiscal)*, aula 6 (Estratégia, PDF de 82 págs: `inbox/RFB/Comercio-Internacional/6. Acordo sobre a Implementação do A.pdf`). **Lote A (06/12/2026):** teoria das p. 3–10 e 16–33 e questões das p. 10–16 e 33–46.
 > **Texto literal:** **Decreto 8.058/2013** (antidumping), página compilada do Planalto baixada em **06/12/2026** (cópia em `.vault-meta/leis/`; já traz a redação do art. 3º, III, dada pelo **Decreto 12.866/2026**), e **Decreto 10.839/2021** (subsídios), baixado no mesmo dia. Só a redação vigente.
 > **Lote B (06/12/2026):** teoria das p. 47–58 e questões das p. 59–65 (subsídios). Literal do **Decreto 10.839/2021**, que revogou o Decreto 1.751/1995 (art. 193). Só pelo PDF: a classificação da OMC (proibido, recorrível, irrecorrível; Acordo SMC, arts. 8.2 e 25) e o RA, art. 784, III, nesta parte.
-> **Lote C (06/12/2026):** teoria das p. 65–71 e questões das p. 72–79 (salvaguardas). Literal do **Decreto 1.488/1995** (Planalto, baixado em 06/12/2026). Só pelo PDF: o **GATT, art. XIX**, e as salvaguardas transitórias contra a **China** (Protocolo de Acessão, até 2013). ⚠️ O PDF diz que a salvaguarda se prorroga "por um único período" (p. 69); o Decreto 1.488, art. 9º, não fala em "única" e fixa o teto de 10 anos.
-> **Só pelo PDF, sem conferência na fonte oficial:** o texto do **GATT, art. VI** (p. 3) e o *de minimis* de 2% do **Acordo Antidumping, art. 5.8** (p. 25; o Decreto 8.058, art. 31, § 1º, repete os 2%, então o número tem lastro nacional). A **Portaria SECEX 282/2023** (rito do interesse público, p. 9).
+> **Lote C (06/12/2026):** teoria das p. 65–71 e questões das p. 72–79 (salvaguardas). Literal do **Decreto 1.488/1995** (Planalto, baixado em 06/12/2026). Só pelo PDF: as salvaguardas transitórias contra a **China** (Protocolo de Acessão, até 2013). ⚠️ O PDF diz que a salvaguarda se prorroga "por um único período" (p. 69); o Decreto 1.488, art. 9º, não fala em "única" e fixa o teto de 10 anos.
+> **GATT, arts. VI e XIX:** literal conferido em 06/12/2026 no texto consolidado do Siscomex (ficha 02).
+> **Só pelo PDF, sem conferência na fonte oficial:** o *de minimis* de 2% do **Acordo Antidumping, art. 5.8** (p. 25; o Decreto 8.058, art. 31, § 1º, repete os 2%, então o número tem lastro nacional). A **Portaria SECEX 282/2023** (rito do interesse público, p. 9).
 > ⚠️ **Nome do colegiado:** o Decreto 8.058 diz "**Conselho de Ministros** da CAMEX" (arts. 2º, 3º, 66 e 67); o PDF fala em **GECEX** (p. 7). Não conferi o decreto atual de estrutura da CAMEX. Em prova, "a CAMEX decide" está certo nos dois casos.
 > A parte de **RA e Lei 9.019/1995** (natureza não tributária, cobrança pela RFB, garantia, decadência) está na Aduaneira: [[P2 - Legislação Aduaneira#Direitos antidumping e compensatórios: conceito, natureza e quem faz o quê (RA, arts. 784 e 785; Lei 9.019/1995, arts. 1º e 4º a 6º)]].
 
@@ -174,6 +664,18 @@ status: esqueleto
 > Art. 8º Considera-se "valor normal" o preço do produto similar, em operações comerciais normais, destinado ao consumo no mercado interno do país exportador.
 >
 > Art. 9º Para os fins deste Decreto, considera-se "produto similar" o produto idêntico, igual sob todos os aspectos ao produto objeto da investigação ou, na sua ausência, outro produto que, embora não exatamente igual sob todos os aspectos, apresente características muito próximas às do produto objeto da investigação.
+
+> [!quote]- Texto literal: GATT 1947, art. VI, §§ 1º e 2º (texto consolidado do Siscomex)
+> ARTIGO VI — DIREITOS "ANTI-DUMPING" E DE COMPENSAÇÃO
+> 1. As Partes Contratantes reconhecem que o "dumping" que introduz produtos de um país no comércio de outro país por valor abaixo do normal, é condenado se causa ou ameaça causar prejuízo material a uma indústria estabelecida no território de uma Parte Contratante ou retarda, sensivelmente o estabelecimento de uma indústria nacional. Para os efeitos deste Artigo, considera-se que um produto exportado de um país para outro se introduz no comércio de um país importador, a preço abaixo do normal, se o preço desse produto:
+> a) é inferior ao preço comparável que se pede, nas condições normais de comércio, pelo produto similar que se destina ao consumo no país exportador; ou
+> b) na ausência desse preço nacional, é inferior:
+> I) ao preço comparável mais alto do produto similar destinado à exportação para qualquer terceiro país, no curso normal de comércio; ou
+> II) ao custo de produção no país de origem, mais um acréscimo razoável para as despesas de venda e o lucro.
+> Em cada caso, levar-se-ão na devida conta as diferenças nas condições de venda, as diferenças de tributação e outras diferenças que influam na comparabilidade dos preços.
+> 2. Com o fim de neutralizar ou impedir "dumping" a Parte Contratante poderá cobrar sobre o produto, objeto de um "dumping" um direito "anti-dumping" que não exceda a margem de "dumping" relativa a esse produto. Para os efeitos deste Artigo, a margem de "dumping" é a diferença de preço determinada de acordo com os dispositivos do parágrafo 1.
+
+- **No GATT** (art. VI, § 1º), sem preço interno comparável, o valor normal sai do **maior preço de exportação a terceiro país** ou do **custo de produção mais despesas de venda e lucro**. O direito <mark>não pode passar da margem de dumping</mark> (§ 2º).
 
 > [!tip]- Lupa: dumping ≠ preço abaixo do custo
 > **A ideia em uma frase:** a régua do dumping é o **preço lá dentro** (valor normal), não o custo de produção.
@@ -601,7 +1103,7 @@ status: esqueleto
 - **O que a Aduaneira já tem** (conceito pelo RA, provisória de 200 dias, forma da definitiva, prazo de 4 anos com teto de 10, CAMEX × Ministros, natureza tributária): [[P2 - Legislação Aduaneira#Salvaguardas: conceito, provisória × definitiva, forma, prazo e natureza (RA, arts. 770 a 773; Decreto 1.488/1995, arts. 1º, 4º e 9º)]]. Aqui fica o lado do GATT e da investigação.
 - **Três elementos** (art. 1º; p. 66): <mark>surto de importações</mark> + <mark>prejuízo grave ou ameaça</mark> + <mark>nexo causal</mark>. Não há prática desleal a provar: é **proteção temporária** para a indústria se ajustar (ACE 2002 adaptada, certa, p. 79).
 - **Surto** (art. 1º): aumento das importações **em termos absolutos** (o volume sobe) **ou em relação à produção nacional** (o volume quase não sobe, mas a produção doméstica cai) (p. 66–67).
-- **GATT, art. XIX** (pelo PDF, p. 67): o surto tem de vir de <mark>evolução imprevista das circunstâncias</mark> **e** do <mark>efeito dos compromissos</mark> assumidos no GATT (as concessões tarifárias). Exemplo do PDF: a crise de 2008. Inédita do PDF com essa redação: certa (p. 78).
+- **GATT, art. XIX** (literal abaixo; p. 67): o surto tem de vir de <mark>evolução imprevista das circunstâncias</mark> **e** do <mark>efeito dos compromissos</mark> assumidos no GATT (as concessões tarifárias). Exemplo do PDF: a crise de 2008. Inédita do PDF com essa redação: certa (p. 78).
 - **Definições** (art. 6º):
   - **prejuízo grave:** <mark>deterioração geral significativa</mark> da situação de uma indústria doméstica (I);
   - **ameaça:** prejuízo grave <mark>claramente iminente</mark>, com base em fatos, não em alegações, conjecturas ou possibilidades remotas (II);
@@ -635,6 +1137,10 @@ status: esqueleto
 > V - outros fatores que, embora não relacionados com a evolução das importações, possuam relação de causalidade com o prejuízo ou ameaça de prejuízo à indústria doméstica em causa.
 > § 1º A determinação de prejuízo grave ou de ameaça de prejuízo grave será baseada em provas objetivas, que demonstrem a existência de nexo causal entre o aumento das importações do produto de que se trata e o alegado prejuízo grave ou ameaça de prejuízo grave.
 > § 2º Existindo outros fatores, distintos dos aumentos das importações que, concomitantemente, estejam causando ameaça de prejuízo ou prejuízo grave à indústria doméstica em questão, este prejuízo grave não será atribuído ao aumento das importações.
+
+> [!quote]- Texto literal: GATT 1947, art. XIX, § 1º, a (texto consolidado do Siscomex)
+> ARTIGO XIX — MEDIDAS DE EMERGÊNCIA PARA OS CASOS DE IMPORTAÇÃO DE PRODUTOS ESPECIAIS
+> 1. (a) Se, em conseqüência da evolução imprevista das circunstâncias e por efeito dos compromissos que uma Parte Contratante tenha contraído em virtude do presente Acordo, compreendidas as concessões tarifárias, um produto for importado no território da referida Parte Contratante em quantidade por tal forma acrescida e em tais condições que traga ou ameace trazer um prejuízo sério aos produtores nacionais de produtos similares ou diretamente concorrentes, será facultado a essa Parte Contratante, na medida e durante o tempo que forem necessários para prevenir ou reparar esse prejuízo, suspender, no todo ou em parte, o compromisso assumido em relação a esse produto, ou retirar ou modificar a concessão.
 
 > [!tip]- Lupa: surto absoluto × surto relativo
 > **A ideia em uma frase:** o surto pode ser "entrou muito mais" ou "entrou quase o mesmo, mas a indústria daqui encolheu".

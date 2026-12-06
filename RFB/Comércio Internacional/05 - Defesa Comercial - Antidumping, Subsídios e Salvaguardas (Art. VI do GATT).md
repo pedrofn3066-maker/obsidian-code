@@ -29,7 +29,7 @@ Correções do decreto ao PDF: ameaça de dano também devolve o provisório (ar
 ## Pendências
 
 - Conferir o decreto de estrutura da CAMEX: o Decreto 8.058 fala em "Conselho de Ministros"; o PDF, em GECEX.
-- GATT, arts. VI e XIX, Acordo Antidumping, art. 5.8, Acordo SMC (classificação da OMC) e Protocolo de Acessão da China: só pelo PDF.
+- GATT, arts. VI e XIX: literal conferido em 06/12/2026 pelo texto consolidado do Siscomex (ficha 02, lote B). Ainda só pelo PDF: Acordo Antidumping, art. 5.8, Acordo SMC (classificação da OMC) e Protocolo de Acessão da China: só pelo PDF.
 
 ## Pontes no cofre
 

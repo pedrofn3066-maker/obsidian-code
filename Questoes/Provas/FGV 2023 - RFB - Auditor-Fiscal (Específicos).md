@@ -955,8 +955,8 @@
 > > **(B)** Cotas, câmbio diferenciado, preferências discriminatórias e tributo interno maior para o importado são <mark style="background:#fff88f">barreiras vedadas pelo GATT</mark>, que busca a liberdade de comércio. As demais tratam essas medidas como admitidas ou como alternativa ao processo antidumping.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Comércio Internacional#GATT e OMC]] — marcado (tracker `[prova:: N]`; nota em esqueleto)
-> > **Fonte:** resolução própria (GATT, arts. I, III e XI); nota em esqueleto
+> > [[P2 - Comércio Internacional#Transparência, câmbio, subvenções e indústria nascente (GATT, arts. X, XV, XVI e XVIII)]] (lupa medida por medida) — marcado (tracker `[prova:: N]` em [[P2 - Comércio Internacional#GATT e OMC]])
+> > **Fonte:** GATT 1947, arts. I, II, III, XI e XV (texto consolidado do Siscomex)
 
 ### Q48
 
