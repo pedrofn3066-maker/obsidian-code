@@ -998,8 +998,8 @@
 > > A definição mais completa é a de **(E)** (transações correntes e movimento de capitais), mas **(A)** descreve as transações correntes e também é defensável; provável motivo da anulação. Sem marca na nota.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Comércio Internacional#Pagamentos internacionais e mercado de câmbio]] — mapeado (questão anulada, sem marca)
-> > **Fonte:** resolução própria; nota em esqueleto
+> > [[P2 - Comércio Internacional#Pagamentos internacionais e mercado de câmbio]] — mapeado (questão anulada, sem marca `[prova:: N]`, Ficha 08 concluída em 06/12/2026)
+> > **Fonte:** resolução própria; ponte complementar para [[P1 - Macro Economia#- Balanço de Pagamentos;]]
 
 ### Q50
 
@@ -1018,8 +1018,8 @@
 > > **(A)** A compra e venda de moeda estrangeira é <mark style="background:#fff88f">operação de câmbio</mark>: hipótese do IOF. IPI e ICMS incidem sobre o produto e a mercadoria, não sobre a moeda usada para pagá-los.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Comércio Internacional#Câmbio, pagamentos e seguros no comércio internacional]] — marcado (tracker `[prova:: N]`; nota em esqueleto)
-> > **Fonte:** resolução própria (CTN, art. 63, II; Decreto 6.306/2007); nota em esqueleto
+> > [[P2 - Comércio Internacional#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]] — marcado (`[prova:: 1]` em `## Câmbio, pagamentos e seguros no comércio internacional`, Lote A da Ficha 08 em 06/12/2026)
+> > **Fonte:** `Decreto 6.306/2007` (`RIOF`), arts. 11 e 12 (Planalto) + CTN, art. 63, II; ponte para [[P2 - Legislação Tributária Federal#IOF-câmbio: fato gerador na liquidação, contribuinte, responsável, base e cobrança (RIOF, arts. 11 a 14 e 17)]]
 
 ### Q51
 

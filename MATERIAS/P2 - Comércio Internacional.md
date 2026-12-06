@@ -1652,11 +1652,243 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 
 ## Câmbio, pagamentos e seguros no comércio internacional
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-- Ficha RFB/FGV (`nao-lido`): [[08 - Mercado de Câmbio e Pagamentos Internacionais]]
+- Ficha RFB/FGV (`fichado` em 06/12/2026, lotes A–B): [[08 - Mercado de Câmbio e Pagamentos Internacionais]]
+
+> [!info] Fonte e data do texto
+> **Lastro:** Profs. Celso Natale, Ricardo Campanario, Ricardo Vale e Felipe Luccas, *Comércio Internacional para Receita Federal (Auditor Fiscal)*, aula 9 (Estratégia, PDF de 31 págs: `inbox/RFB/Comercio-Internacional/9. Câmbio, Pagamento e Seguros no Co.pdf`). **Lote A (06/12/2026):** seções `9.1` a `9.5` (p. 3–25), 35 questões comentadas (`9.1.1`–`9.5.1`: 1 ESAF, 4 CESPE/CEBRASPE, 30 Adaptadas) e **Q50 (FGV 2023, RFB)**. *(Obs.: apesar do título da seção e do PDF, o PDF 9 trata apenas de câmbio — não traz capítulo específico sobre seguros.)*
+> **Fonte oficial conferida em `.vault-meta/leis/`:** `Decreto 6.306/2007` (`RIOF`, Planalto, baixado 06/12/2026), arts. 11 e 12 (lastro da Q50 FGV 2023).
+> **Fontes oficiais pendentes (`⚠️` atenção normativa):** o PDF 9 referencia `Resolução CMN 3.568/2008`, `Circular BACEN 3.691/2013` e `Circular BACEN 4.002/2020`, normas anteriores ao Novo Marco Legal do Câmbio (`Lei 14.286/2021` e `Resolução BCB 277/2022`, ausentes de `.vault-meta/leis/`). Todos os limites e dispositivos regulamentares abaixo constam **só pelo PDF** e pendem de conferência no Novo Marco Legal.
+
+> [!example]- Cobrado em prova
+> - **FGV 2023, RFB (Q50):** na entrega de moeda específica de um país como pagamento de importação ou exportação (negócio jurídico bilateral no mercado internacional), ocorre operação de câmbio sujeita à incidência de **IOF** (certa, A — I, apenas; IPI e ICMS incidem sobre produto/mercadoria, não sobre a moeda usada no pagamento) → [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q50]], [[#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]].
+> - **Funcionamento e taxas (`9.1.1` + `9.2.1` — 13 questões: 2 CEBRASPE, 11 Adaptadas):** exportadores integram o grupo **vendedor** de divisas e importadores o grupo **comprador** (TRF 2005); Brasil adota **flutuação suja** (*dirty floating*), não câmbio fixo nem taxa comercial determinada pelo BACEN (CODESP 2011; CEBRASPE 2011); desvalorização cambial estimula **exportações** (não importações — TRF 2005); operação **pronta** = liquidação em **até 2 dias úteis** (não D+3 — CODESP 2011; CEBRASPE 2011); taxa de câmbio é definida na **contratação**, tanto em operações prontas quanto futuras (ACE 1997); prazo máximo na exportação = **1.500 dias**, não 360 (CODESP 2011, `só pelo PDF`); **repasse** = BACEN compra divisas dos bancos; **taxas cruzadas** = comparação de duas moedas; **taxa estável** = taxa fixa com variação em pequenos limites; **taxas livres** admitem intervenção governamental contra oscilações exageradas; ***crawling peg*** = taxas flexíveis com reajustes periódicos em pequenos intervalos (AFTN 1998) → [[#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]].
+> - **Mercado cambial brasileiro (`9.3.1` — 6 questões: 2 CEBRASPE, 4 Adaptadas):** exportações **não** precisam obrigatoriamente estar vinculadas a contrato de câmbio — o exportador pode manter **100%** (não 30%) dos recursos no exterior (CEBRASPE 2011; CODESP 2011); Banco do Brasil **não** é o único autorizado (CEBRASPE 2011), mas a intervenção de instituição autorizada pelo BACEN é **obrigatória** (não facultativa — TRF 2005); **Ptax não é obrigatória** (taxa é livremente pactuada — CODESP 2011); no contrato de câmbio, o **prazo de liquidação PODE ser alterado** (são inalteráveis comprador, vendedor, valor em ME, valor em MN, código da ME e taxa — CODESP 2011) → [[#Mercado cambial brasileiro: CMN/BACEN, instituições autorizadas, contrato de câmbio e hipóteses sem contrato]].
+> - **Tipos de mercado (`9.4.1` — 7 questões Adaptadas):** bancos não são obrigados a vender espécie sem limite (no PDF, espécie só até R$ 10.000,00 — CODESP 2011); **prêmio ou bonificação** só cabe em operações **futuras**, não prontas (CODESP 2011); no mercado a termo/futuro (> 2 dias úteis), a taxa **não coincide necessariamente** com a taxa atual (AFTN 1998); **paralelo** = agentes não autorizados; **primário** = bancos × clientes não bancários; **à vista** = operações prontas ≤ 2 dias úteis; **manual** = moeda em espécie ou *traveller checks* (AFTN 1998) → [[#Tipos de mercado de câmbio: sacado × manual, paralelo, primário × interbancário e à vista × futuro (a termo)]].
+> - **Operações cambiais (`9.5.1` — 9 questões: 1 ESAF 2005 TRT-7, 8 Adaptadas de AFRF/TRF/ACE):** campeã de cobrança é separar **arbitragem** (remessa de moedas entre praças para lucrar com diferença temporária de taxas/preços — AFRF 2003 ×2, TRF 2005, ACE 2002, ACE 1997) de **swap** (dois contratos simultâneos — usualmente pronto + futuro — para **hedge cambial** contra oscilações e financiamento de exportações, não *spread* bancário nem regularização de créditos não remetidos — ESAF 2005, TRF 2005, AFRF 2002.2 ×2) → [[#Operações cambiais: arbitragem (direta × indireta) e swap cambial (hedge, depósito, investimento e exportação)]].
+
+### Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Operação cambial e incidência de IOF (**Q50 FGV 2023**):** o pagamento internacional entre moedas distintas realiza-se mediante operação cambial, formalizada por **contrato de câmbio** (compra e venda de moeda estrangeira — p. 3). A entrega de moeda nacional ou estrangeira (ou documento representativo) em troca de outra moeda é o <mark>fato gerador do IOF-Câmbio</mark>, devido no ato da **liquidação** (`RIOF`, art. 11) — **não** incidem IPI nem ICMS sobre a entrega de moeda para pagar importação ou exportação (`FGV 2023, RFB Q50`).
+- **Agentes do mercado de câmbio (p. 3–4):**
+  - **Grupo vendedor (oferta divisas):** **exportadores** de bens/serviços (recebem ME e vendem por reais), tomadores de empréstimos no exterior, investidores, turistas e especuladores.
+  - **Grupo comprador (demanda divisas):** **importadores** de bens/serviços (precisam de ME para pagar o exterior), devedores de empréstimos, investidores, turistas e especuladores. *(Investidores, turistas e especuladores atuam nos dois grupos conforme o momento.)*
+  - **Intermediários e controle:** bancos comerciais, bancos múltiplos, corretoras de câmbio etc., autorizados e controlados pelo **Banco Central (BACEN)**.
+- **Cotação do incerto × cotação do certo (p. 5–6, 30):**
+  - **Cotação do incerto (adotada no Brasil):** expressa 1 unidade de moeda estrangeira em termos de moeda nacional (`US$ 1,00 = R$ 5,00`). Nela, <mark>alta da taxa de câmbio = desvalorização do real</mark> (`US$ 1 = R$ 5 → R$ 6`) → exportações ficam **mais baratas em dólares** (mais competitivas, corrigindo déficits da balança comercial); queda da taxa = valorização do real → importações ficam mais baratas.
+  - **Cotação do certo:** expressa 1 unidade de moeda nacional em termos de moeda estrangeira (`R$ 1,00 = US$ 0,20`).
+- **6 classificações das taxas de câmbio (p. 6–8):**
+
+| Critério | Tipos | Conceito e pegadinhas |
+|---|---|---|
+| **I. Grau de variação** | **Fixa**, **Estável**, **Flexível** (*crawling peg*), **Flutuante** | **Fixa:** invariável por ato/intervenção do governo (se a taxa sobe/real desvaloriza, o governo **vende** dólares para derrubar a taxa). **Estável:** espécie de fixa que varia dentro de pequenos limites (banda). **Flexível (*crawling peg*):** reajustada periodicamente pelo governo em pequenos intervalos (é variável). **Flutuante:** oferta e procura (variável). **Brasil = flutuação suja (*dirty floating*)**: flutuante com intervenção do BACEN contra oscilações desordenadas. |
+| **II. Agentes negociadores** | **Primária** × **Interbancária** (secundária) | **Primária:** banco × clientes (PF/PJ). **Interbancária (secundária):** entre dois bancos. |
+| **III. Operação com o BACEN** | **Repasse** × **Cobertura** | **Repasse:** BACEN **compra** ME dos bancos. **Cobertura:** BACEN **vende** ME aos bancos. |
+| **IV. Determinação** | **Livre** × **Oficial** | **Livre:** definida pelo mercado (admite intervenção contra oscilações excessivas). **Oficial:** fixada pela autoridade monetária. |
+| **V. Prazo de liquidação** | **Pronta** × **Futura** | **Contratação** = fechamento do contrato (<mark>momento em que a taxa de câmbio é definida</mark>, tanto na pronta quanto na futura). **Liquidação** = entrega efetiva das moedas. **Pronta:** liquidação em **até 2 dias úteis** (≤ D+2). **Futura:** liquidação **após 2 dias úteis** (> D+2 — trava taxa para *hedge*). Na exportação, `Circular BACEN 4.002/2020` (`só pelo PDF`): até **1.500 dias** entre contratação e liquidação; na importação, **sem prazo máximo**. |
+| **VI. Comparação indireta** | **Taxas cruzadas** (*cross rates*) | Resultam da comparação das cotações de duas moedas em uma terceira moeda (ex.: R$/US$ e €/US$ → R$/€). |
+
+> [!tip] Lupa — Cotação do incerto, repasse × cobertura e contratação × liquidação
+> - **Ideia em uma frase:** no Brasil (cotação do incerto), **taxa maior = real mais fraco = exportador feliz**; e a taxa é sempre travada na **contratação**, nunca na liquidação.
+> - **Passo a passo nas 3 pegadinhas clássicas:**
+>   1. **Desvalorização cambial:** se o dólar vai de R$ 5 para R$ 6, um produto de R$ 2.000 cai de US$ 400 para US$ 333,33 → **aumenta exportações** (e encarece importações). Para conter a alta do dólar, o BACEN **vende** dólares.
+>   2. **Repasse × cobertura (olhando do lado do BACEN):** **RE**passe = BACEN **RE**cebe/compra moeda estrangeira; **CO**bertura = BACEN **CO**bre a falta / **vende** moeda estrangeira ao mercado.
+>   3. **Pronta × futura:** conta-se **2 dias úteis** da contratação — **≤ 2 dias úteis = pronta** (D+3 já é futura!); em ambas, a taxa é fixada na **contratação**, mas o **IOF-Câmbio** ocorre no ato da **liquidação** (`RIOF`, art. 11, parágrafo único).
+> - **Erro clássico:** achar que na operação futura a taxa só é definida na liquidação, ou confundir D+3 com operação pronta.
+
+> [!quote]- Texto literal — Decreto 6.306/2007 (RIOF), arts. 11 e 12 (Planalto — lastro da Q50 FGV 2023)
+> Art. 11. O fato gerador do IOF é a entrega de moeda nacional ou estrangeira, ou de documento que a represente, ou sua colocação à disposição do interessado, em montante equivalente à moeda estrangeira ou nacional entregue ou posta à disposição por este (Lei nº 5.172, de 1966, art. 63, inciso II).
+> Parágrafo único. Ocorre o fato gerador e torna-se devido o IOF no ato da liquidação da operação de câmbio.
+> Art. 12. São contribuintes do IOF os compradores ou vendedores de moeda estrangeira nas operações referentes às transferências financeiras para o ou do exterior, respectivamente (Lei no 8.894, de 1994, art. 6o).
+> Parágrafo único. As transferências financeiras compreendem os pagamentos e recebimentos em moeda estrangeira, independentemente da forma de entrega e da natureza das operações.
+
+> [!abstract] Pontes
+> - [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q50]]: operação de câmbio no pagamento de importação/exportação sofre IOF (não IPI/ICMS).
+> - [[P2 - Legislação Tributária Federal#IOF-câmbio: fato gerador na liquidação, contribuinte, responsável, base e cobrança (RIOF, arts. 11 a 14 e 17)]]: detalhamento tributário completo do IOF-Câmbio.
+> - [[P2 - Legislação Tributária Federal#IOF-câmbio: alíquotas do art. 15-B e isenções do art. 16]]: alíquotas e isenções (incl. exportação).
+> - [[P1 - Macro Economia#- Regimes Cambiais;]]: análise macroeconômica dos regimes cambiais.
+
+### Mercado cambial brasileiro: CMN/BACEN, instituições autorizadas, contrato de câmbio e hipóteses sem contrato
+- [ ] status [dom:: 0] [peso:: 2]
+
+- ⚠️ **Aviso de fonte (`só pelo PDF`):** os itens abaixo vêm de `9.3` (p. 13–15), que cita `Resolução CMN 3.568/2008` e `Circular BACEN 3.691/2013` — normas anteriores ao Novo Marco Legal do Câmbio (`Lei 14.286/2021` e `Resolução BCB 277/2022`), pendente conferência em `.vault-meta/leis/`.
+- **Governança (p. 13):** **CMN** define as diretrizes; **BACEN** executa a política cambial, regulamenta o mercado e autoriza as instituições financeiras.
+- **4 operações abrangidas pelo mercado de câmbio brasileiro (p. 14):**
+  1. compra e venda de moeda estrangeira e operações com **ouro-instrumento cambial**, via instituições autorizadas pelo BACEN;
+  2. operações em **moeda nacional** entre residentes/domiciliados/sediados no País e no exterior;
+  3. pagamentos e transferências internacionais por serviço de pagamento ou transferência internacional;
+  4. transferências postais internacionais.
+- **Liberdade de valor e responsabilidade (p. 14):** PF e PJ podem comprar/vender ME ou fazer transferências internacionais em reais de qualquer natureza, **sem limitação de valor**, observadas legalidade, fundamentação econômica e responsabilidades documentais (`Circular 3.691/2013`, art. 5º: formalização implica assunção pelo cliente da responsabilidade pela legitimidade da documentação).
+- **Intervenção obrigatória e instituições autorizadas (`Circular 3.691/2013`, art. 33 — p. 14):** compra e venda de ME exige instituição autorizada pelo BACEN (não é facultativa, nem monopólio do Banco do Brasil): bancos múltiplos, bancos comerciais, caixas econômicas, bancos de investimento, bancos de desenvolvimento, bancos de câmbio, agências de fomento, sociedades de crédito/financiamento/investimento, CTVM, DTVM e corretoras de câmbio.
+- **Contrato de câmbio — taxa, alteração e cancelamento (p. 14, 16–17):**
+  - **Taxa livremente pactuada** entre agentes autorizados ou entre estes e clientes (**Ptax** é taxa média de referência — **não é obrigatória**).
+  - **6 elementos INALTERÁVEIS** após formalizado o contrato: <mark>comprador, vendedor, valor em ME, valor em MN, código da ME e taxa de câmbio</mark>. **Atenção:** o **prazo de liquidação PODE ser alterado**!
+  - **Cancelamento:** mediante **consenso das partes**, formalizado por **novo contrato** declarando o desfazimento do anterior.
+- **Operações no mercado cambial SEM contrato de câmbio — 3 hipóteses clássicas (p. 15):**
+  1. **Manutenção de 100% da receita de exportação no exterior:** o exportador de mercadorias ou serviços pode manter a **integralidade** (não apenas 30%) dos recursos no exterior → exportação não exige vinculação obrigatória a contrato de câmbio;
+  2. **Pagamento com disponibilidades próprias no exterior:** PF e PJ podem pagar obrigações externas (ex.: importações) com recursos já mantidos fora do País;
+  3. **Recebimento de exportação em reais (`Circular 3.691/2013`, art. 95):** a receita de exportação pode ser recebida em qualquer moeda, **inclusive em reais**, independentemente da moeda constante da documentação de embarque/serviço (sem contrato de câmbio se paga em reais).
+
+> [!abstract] Pontes
+> - [[#Pagamentos internacionais e mercado de câmbio]]: contas de não residentes em reais e modalidades de pagamento internacional.
+> - [[P1 - Macro Economia#- Balanço de Pagamentos;]]: reflexo das operações cambiais e da balança comercial nas contas externas.
+
+### Tipos de mercado de câmbio: sacado × manual, paralelo, primário × interbancário e à vista × futuro (a termo)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- Embora o mercado cambial brasileiro seja **unificado**, a doutrina e as bancas classificam-no em **7 pares/tipos** (`9.4`, p. 18–19, `só pelo PDF`):
+
+| Tipo de mercado | Característica central | Pegadinha de prova |
+|---|---|---|
+| **Sacado** | Liquidação mediante movimentação de **contas bancárias**. | Regra geral do comércio exterior. |
+| **Manual** ("câmbio turismo") | Liquidação com **dinheiro em espécie** ou ***traveller checks***. | No PDF: espécie somente quando o contravalor em reais **≤ R$ 10.000,00** (bancos não são obrigados a vender espécie acima disso) e liquidação **pronta no mesmo dia** *(pendente conferência na `Lei 14.286/2021`)*. |
+| **Paralelo** | Operações por PF/PJ **sem autorização do BACEN**. | Mercado não oficial/irregular. |
+| **Primário** | Bancos × **clientes não bancários**. | Não confundir com interbancário. |
+| **Interbancário** | Entre **bancos**, ou entre bancos e o **BACEN**. | Onde se apura a Ptax. |
+| **À vista** | Operações **prontas** (liquidação em **≤ 2 dias úteis**). | Não comporta prêmio/bonificação. |
+| **Futuro (ou a termo)** | Operações **futuras** (liquidação **> 2 dias úteis**). | Taxa é fixada na contratação, mas **não coincide necessariamente com a taxa atual** — pode ter **prêmio** (taxa futura > pronta) ou **desconto** (taxa futura < pronta); **prêmio/bonificação só existe em operações futuras**. |
+
+> [!abstract] Pontes
+> - [[#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]]: prazos de liquidação pronta (≤ 2 dias úteis) e futura (> 2 dias úteis).
+
+### Operações cambiais: arbitragem (direta × indireta) e swap cambial (hedge, depósito, investimento e exportação)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Arbitragem cambial (`9.5`, p. 22–23, `só pelo PDF` — Bruno Ratti):** operação de <mark>remeter moedas de uma praça para outra com o objetivo de auferir lucro a partir de diferenças temporárias nas taxas cambiais</mark> (compra onde a moeda está mais barata e vende onde está mais cara).
+  - **Arbitragem direta (2 pontos / 2 praças):** duas praças em países distintos arbitrando **suas próprias moedas nacionais** (ex.: EUA e Alemanha arbitrando dólar e euro).
+  - **Arbitragem indireta (3 pontos / 3 praças):** duas praças em países distintos arbitrando uma **terceira moeda** (ex.: Brasil e Inglaterra arbitrando o **euro**, via cotação-base pelo dólar).
+- **Swap cambial (`9.5`, p. 23–25, `só pelo PDF` — Bruno Ratti):** <mark>celebração simultânea de dois contratos de câmbio em direções opostas</mark> — em regra, **um pronto** (compra ou venda) **contra um futuro** (venda ou compra), admitindo-se também **dois contratos futuros** com intervalo entre as datas de entrega.
+  - **Objetivo central:** promover ***hedge* cambial** (proteção contra risco de oscilações na taxa de câmbio).
+  - **3 custos do swap:** *(i)* eventual diferença entre taxa pronta e futura; *(ii)* juros pagos a terceiros para obter os recursos; *(iii)* custo de oportunidade da aplicação dos recursos.
+  - **3 modalidades clássicas de swap:**
+    1. **Swap e depósito:** banco brasileiro compra dólares pronto do banco americano e vende dólares futuro; o banco americano deixa os reais depositados no Brasil rendendo juros.
+    2. **Swap e investimento:** empresa compra dólares pronto (para aplicar financeiramente no exterior) e simultaneamente vende dólares futuro.
+    3. **Swap de exportação:** empresa compra dólares pronto para adquirir insumos externos de um bem a exportar e vende dólares futuro (liquidado após receber a receita da exportação) → funciona como **mecanismo de financiamento às exportações**.
+
+> [!tip] Lupa — Arbitragem × Swap × Spread (a confusão nº 1 das provas de câmbio)
+> - **Ideia em uma frase:** **arbitragem** busca **lucro** na diferença de cotação entre praças; **swap** busca **proteção (*hedge*)** combinando dois contratos (compra + venda em datas distintas).
+> - **Passo a passo na questão:**
+>   1. Enunciado fala em *"remeter moedas de uma praça para outra para lucrar com diferença temporária de taxas/preços"* → **ARBITRAGEM** (nunca *swap* nem *hedging*!).
+>   2. Enunciado fala em *"proteger-se do risco de variação cambial (*hedge*)"* ou *"compra/venda pronta simultânea à venda/compra futura"* (ou financiamento de exportação com dois contratos) → **SWAP** (nunca arbitragem!).
+>   3. Enunciado fala em *"diferença entre preço de compra e venda da moeda que representa o ganho do banco"* → isso é ***spread* bancário**, **NÃO** é swap (`TRF 2005`).
+> - **Erro clássico:** marcar que empresa que quer se proteger de oscilação cambial faz "arbitragem" (`ESAF 2005`, errada), ou que remessa entre praças para lucrar é "swap" (`AFRF 2003`, errada) ou "*hedging*" (`ACE 1997`, errada).
+
+> [!abstract] Pontes
+> - [[#Políticas de comércio exterior do Brasil e financiamento às exportações]]: o swap de exportação dialoga com os mecanismos de financiamento às exportações.
 
 ## Pagamentos internacionais e mercado de câmbio
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
-- Ficha RFB/FGV (`nao-lido`): [[08 - Mercado de Câmbio e Pagamentos Internacionais]]
+- Ficha RFB/FGV (`fichado` em 06/12/2026, lotes A–B): [[08 - Mercado de Câmbio e Pagamentos Internacionais]]
+
+> [!info] Fonte e data do texto
+> **Lastro:** Profs. Celso Natale, Ricardo Campanario, Ricardo Vale e Felipe Luccas, *Comércio Internacional para Receita Federal (Auditor Fiscal)*, aula 10 (Estratégia, PDF de 31 págs: `inbox/RFB/Comercio-Internacional/10. Pagamentos Internacionais e Merc.pdf`). **Lote B (06/12/2026):** seções `10.1` a `10.7` (p. 3–30) e 43 blocos / 42 questões únicas (`10.1.1`–`10.6.1`: 7 CESPE/CEBRASPE, 28 Adaptadas, 8 Inéditas [7 únicas]; `4001347899` duplicada).
+> **Fontes oficiais pendentes:** `UCP 600` (CCI — norma privada de uso facultativo) e normas cambiais sobre pagamento antecipado e contas de não residentes não constam em `.vault-meta/leis/` (pendente conferência no Novo Marco Legal do Câmbio — `Lei 14.286/2021` / `Resolução BCB 277/2022`); todos os dispositivos abaixo constam **só pelo PDF**.
+
+> [!example]- Cobrado em prova
+> - **FGV 2023, RFB (Q49 — anulada):** questão sobre definição de balanço de pagamentos (mapeada para esta seção sem marca de `[prova:: N]`, pois foi anulada pela banca) → [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q49]], [[P1 - Macro Economia#- Balanço de Pagamentos;]].
+> - **SWIFT e Pagamento antecipado (`10.1.1` + `10.2.1` — 4 questões: 1 CEBRASPE, 3 Adaptadas):** ordem de pagamento via **SWIFT** dispensa autenticação por chave (*test key*) e reduz erros/custos (AFRF 2002.2); remessa antecipada envia valor parcial ou total antes do embarque (AFRF 2005) e implica **maiores riscos para o importador** — não é coberta por seguro de crédito (AFTN 1998); em bem admitido em **entreposto aduaneiro** (regime especial fora de drawback/RECOF), considera-se antecipado o pagamento feito **antes do desembaraço aduaneiro** (CEBRASPE 2011) → [[#Modalidades de pagamento internacional: visão geral, SWIFT e pagamento antecipado (prazos e marcos)]].
+> - **Remessa sem saque e Cobrança documentária (`10.3.1` + `10.4.1` — 14 questões: 5 CEBRASPE, 8 Adaptadas, 1 Inédita):** remessa sem saque = documentos enviados **diretamente ao importador sem intermediação bancária** e sem título → **maior risco para o exportador** (CEBRASPE 2011 ×2, AFRF 2002.1, AFRF 2005 ×3); à vista = pago até o desembaraço aduaneiro, a prazo = após o desembaraço (CEBRASPE 2011); intervenção bancária não se limita a contratação/liquidação de câmbio — inclui cobrança e carta de crédito (CEBRASPE 2008 MDIC); cobrança documentária envolve **maiores riscos que carta de crédito** (CEBRASPE 2008 MDIC); **caso clássico AFRF 2003:** partes tradicionais que querem minimizar riscos **e** custos com urgência de caixa → escolha ideal é **cobrança à vista** (não crédito documentário, que é caro, nem cobrança a prazo, que exige desconto com deságio); na cobrança o cliente do banco é o **exportador**, na carta de crédito é o **importador** (AFTN 1996 ×2, AFTN 1998) → [[#Remessa sem saque e cobrança documentária: fluxo de documentos, risco e marco à vista × a prazo]].
+> - **Carta de crédito, Red Clause e Back-to-Back (`10.5.1` + `10.6.1` — 25 blocos / 24 questões únicas: 1 CEBRASPE, 17 Adaptadas, 6 Inéditas únicas):** mais segura para ambas as partes (AFTN 1998, AFRF 2002.2, ACE 2002); **autônoma** frente ao contrato de compra e venda — subsiste mesmo se o contrato for questionado judicialmente e exige **exame documental minucioso** (AFRF 2003 ×4); **UCP 600** só se aplica se expressamente indicada na carta, e sob ela as cartas são **irrevogáveis** (AFRF 2003, Inéditas); **Banco Emitente** é o responsável pela liquidação (não o importador — ACE 1997 ×2) e pode pagar direto ou designar banco (CEBRASPE 2011); **Banco Designado** verifica documentos, nunca mercadorias (Inédita); carta de crédito **não obriga** o exportador a contratar câmbio com o emitente nem envia crédito ao importador (ACE 1997 ×2); ***Red Clause*** = pagamento antecipado total ou parcial **antes do embarque** (sem documentos) para financiar produção, e não "50% no embarque" (AFRF 2002.1, AFTN 1996, Inédita); ***back-to-back*** = operação baseada em **duas cartas de crédito** (Inédita) → [[#Carta de crédito (crédito documentário): autonomia, UCP 600, 7 atores e Red Clause]], [[#Créditos back-to-back e contas de não residentes em reais (ex-CC5)]].
+>
+> ⚠️ **Alertas sobre o PDF 10 (corrigidos aqui):**
+> - **Contradição interna sobre o Banco Confirmador (`10.5` p. 17 × `10.5.1` Q#4001347911 p. 20–21):** na teoria (p. 17), o PDF afirma corretamente que o compromisso do Banco Confirmador **não é subsidiário** (é obrigação própria e independente); porém no comentário da questão `4001347911` (p. 20–21), escreve que ele paga *"caso o Banco Emitente não honre sua palavra"*. Prevalece a regra da `UCP 600` exposta na teoria (obrigação **própria e independente**, não subsidiária).
+> - **Questão duplicada no PDF 10:** a questão `4001347899` (créditos *back-to-back*) aparece repetida no final de `10.5.1` (p. 28–29) e em `10.6.1` (p. 29–30).
+
+### Modalidades de pagamento internacional: visão geral, SWIFT e pagamento antecipado (prazos e marcos)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **As 4 modalidades de pagamento internacional (`10.1`, p. 3, `só pelo PDF`):** *(i)* **pagamento antecipado** (ou remessa antecipada); *(ii)* **remessa sem saque**; *(iii)* **cobrança documentária** (ou cobrança); e *(iv)* **carta de crédito** (ou crédito documentário).
+- **Sistema SWIFT (p. 3–4):** sociedade criada em **1973** para telecomunicações financeiras interbancárias internacionais; sistema padronizado caracterizado por **velocidade, confidencialidade e autenticidade**, que dispensa autenticação por chave (*test key*) e reduz erros e custos (usado em ordens de pagamento, empréstimos, depósitos e créditos documentários).
+- **Pagamento antecipado / remessa antecipada (`10.2`, p. 4–5, `só pelo PDF`):**
+  - **Conceito e risco:** o importador remete o valor **total ou parcial antes do embarque** da mercadoria no exterior; somente após receber o pagamento o exportador embarca e envia os documentos. É a modalidade de <mark>maior risco para o importador</mark> (e não conta com seguro de crédito automático).
+  - **Marcos temporais e prazos no Brasil (`só pelo PDF` — pendente conferência no Novo Marco Legal):**
+
+| Operação | Marco temporal que define se é antecipado | Prazo máximo de antecipação |
+|---|---|---|
+| **Importação definitiva** | Data do **embarque** (= data de emissão do conhecimento de carga) | Até **360 dias** antes do embarque |
+| **Drawback, ZFM, ALC e Entreposto Industrial (RECOF)** | Data do **embarque** | Até **360 dias** antes do embarque |
+| **Demais regimes aduaneiros especiais** (ex.: entreposto aduaneiro) | Data da **nacionalização** (= **desembaraço aduaneiro**) | Até **360 dias** antes da nacionalização |
+| **Máquinas e equipamentos de longo ciclo de produção ou sob encomenda** | Compatível com o ciclo de produção/comercialização | Até **1.800 dias** |
+| **Recebimento antecipado de exportação brasileira** | — | Em até **360 dias**: embarcar a mercadoria, ou converter em investimento direto/empréstimo em moeda, ou devolver os recursos ao exterior |
+
+> [!abstract] Pontes
+> - [[#Câmbio, pagamentos e seguros no comércio internacional]]: contratação e liquidação do contrato de câmbio que viabiliza as remessas.
+> - [[P2 - Legislação Aduaneira#Regimes aduaneiros especiais: conceito, despacho para admissão e prazos (RA, arts. 307 a 309)]]: diferença entre drawback/RECOF e demais regimes especiais como entreposto aduaneiro.
+
+### Remessa sem saque e cobrança documentária: fluxo de documentos, risco e marco à vista × a prazo
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Remessa sem saque (`10.3`, p. 7–8, `só pelo PDF`):**
+  - **Fluxo:** após o acordo, o exportador embarca a mercadoria e envia os documentos originais **diretamente ao importador** (pelos correios), **sem intermediação bancária** e sem emissão de título de crédito. Com os documentos, o importador promove o desembaraço aduaneiro e depois remete o pagamento.
+  - **Risco × vantagem:** <mark>maior risco para o exportador</mark> (fica sem título de crédito nem retenção documental); em compensação, oferece **celeridade** e **menores despesas bancárias** (muito usada entre partes de alta confiança, como matriz e filial).
+  - **Marco à vista × a prazo** *(vale tanto para remessa sem saque quanto para cobrança documentária)*: pagamento efetuado **antes / até o desembaraço aduaneiro** = **à vista**; pagamento efetuado **após o desembaraço aduaneiro** = **a prazo**.
+- **Cobrança documentária ou cobrança (`10.4`, p. 10–11, `só pelo PDF`):**
+  - **Fluxo:** há intervenção bancária no **manuseio de documentos** (além do câmbio). O **exportador** (cliente do banco) embarca a mercadoria e entrega os documentos a um banco em sua praça, que os remete a um banco correspondente na praça do importador. O banco correspondente **só entrega os documentos ao importador** (indispensáveis ao desembaraço) após:
+    - **pagamento** (cobrança **à vista**); ou
+    - **aceite da cambial** (cobrança **a prazo**).
+  - Em seguida, o banco na praça do importador envia ordem de pagamento ao banco do exportador, que paga ao exportador.
+  - **Risco × custo:** mais segura para o exportador do que a remessa sem saque, porém **mais arriscada que a carta de crédito** (os bancos atuam como meros cobradores — não garantem o pagamento se o importador desistir/inadimplir); em contrapartida, é **mais barata** que a carta de crédito.
+
+> [!tip] Lupa — Quadro comparativo das 4 modalidades de pagamento (como nunca errar questão situacional)
+> - **Ideia em uma frase:** escolha a modalidade cruzando **quem corre o maior risco**, **quem é o cliente do banco** e o **equilíbrio custo × urgência de caixa**.
+> - **Passo a passo (tabela-resumo):**
+>   - **Pagamento antecipado:** maior risco do **importador** | paga antes do embarque | baixo custo.
+>   - **Remessa sem saque:** maior risco do **exportador** | documentos diretos sem banco | mais rápida e barata.
+>   - **Cobrança documentária:** cliente do banco = **exportador** (banco "cobra" e retém documentos até pagamento ou aceite) | risco intermediário, custo moderado.
+>   - **Carta de crédito (crédito documentário):** cliente do banco = **importador** (banco garante pagamento ao exportador contra documentos) | **mais segura para ambos**, **maior custo**.
+> - **Erro clássico (AFRF 2003):** partes tradicionais que querem **minimizar riscos E custos** com **urgência de caixa** do exportador → a resposta é **cobrança à vista** (descarta antecipado/sem saque pelo risco, carta de crédito pelo custo alto e cobrança a prazo pelo deságio ao descontar cambiais).
+
+> [!abstract] Pontes
+> - [[P2 - Legislação Aduaneira#Licenciamento, declaração de importação e documentos instrutivos (RA, arts. 550 a 563)]]: sem os documentos originais (retidos pelo banco na cobrança), o importador não consegue concluir o despacho/desembaraço.
+
+### Carta de crédito (crédito documentário): autonomia, UCP 600, 7 atores e Red Clause
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito, segurança e custo (`10.5`, p. 15–19, `só pelo PDF`):** é a modalidade **mais segura** tanto para o exportador quanto para o importador e a de **custos mais elevados** (pela forte intervenção bancária). O **importador** (cliente do banco) pede ao Banco Emitente que emita um compromisso de pagamento em favor do **exportador** (beneficiário), condicionado ao cumprimento rigoroso dos termos e apresentação de documentos conformes.
+- **Princípios estruturais da carta de crédito:**
+  1. **Autonomia:** é independente do contrato comercial de compra e venda subjacente — <mark>subsiste mesmo se o contrato comercial estiver sendo questionado judicialmente</mark>.
+  2. **Formalidade documental:** o pagamento é feito **contra documentos conformes** (nunca contra mercadorias/serviços); **os bancos não inspecionam mercadorias**, apenas examinam minuciosamente os documentos.
+  3. **Regime da `UCP 600` (Câmara de Comércio Internacional — CCI):** como a CCI é entidade privada, a `UCP 600` tem aplicação **facultativa** — só rege a carta de crédito se houver **menção expressa** no texto (uma vez mencionada, vincula as partes salvo modificação/exclusão expressa). Sob a `UCP 600`, as cartas de crédito são <mark>sempre compromissos irrevogáveis</mark>, mesmo sem indicação expressa.
+- **Os 7 atores da carta de crédito sob a `UCP 600` (p. 16–18):**
+
+| Ator | Papel na operação | Obrigação de pagar? |
+|---|---|---|
+| **Requerente** | Importador que solicita a emissão da carta. | Paga ao Banco Emitente ao receber os documentos (não liquida a carta perante o exportador). |
+| **Beneficiário** | Exportador em favor de quem o crédito é emitido. | Recebe contra apresentação conforme de documentos. |
+| **Banco Emitente** | Emite a carta a pedido do requerente. | **SIM — obrigado desde a emissão.** Assume o risco de inadimplência do importador e deve reembolsar o Banco Designado (ou pagar diretamente ao beneficiário). |
+| **Banco Avisador** | Verifica a autenticidade aparente do crédito e comunica/entrega ao beneficiário. | **NÃO** assume obrigação de pagamento (pode acumular com Designado). |
+| **Banco Designado** | Autorizado pelo Emitente a analisar documentos e efetuar o pagamento. | **NÃO é obrigado** (designação = autorização, não obrigação — salvo se também for Confirmador). |
+| **Banco Confirmador** *(opcional)* | Agrega sua confirmação ao crédito (usado quando há risco do Emitente ou do país do importador). | **SIM — obrigação própria e independente (NÃO subsidiária).** Diante de apresentação conforme, paga diretamente ao exportador (carta de crédito **confirmada**). |
+| **Banco Reembolsador** *(opcional)* | Por conveniência operacional, reembolsa o Designado em nome do Emitente. | Se falhar no reembolso, o **Banco Emitente continua responsável**. |
+
+- ***Red Clause* (cláusula vermelha — p. 18–19):** cláusula especial inserida na carta de crédito que permite <mark>pagamento antecipado total ou parcial ao exportador antes mesmo do embarque</mark> (sem apresentação de documentos), para fornecer capital/suporte financeiro à aquisição ou fabricação do produto a exportar. *(⚠️ Não é "50% no ato do embarque"!)*
+
+> [!tip] Lupa — Quem É obrigado a pagar na carta de crédito? (e a armadilha do Banco Confirmador)
+> - **Ideia em uma frase:** dos 5 bancos possíveis na `UCP 600`, apenas **Emitente** (sempre) e **Confirmador** (quando existe) têm **obrigação jurídica de pagar** — e ambos respondem de forma **própria e independente**.
+> - **Passo a passo:**
+>   1. **Emitente:** obrigado desde o nascimento da carta; o risco de calote do importador é **dele**.
+>   2. **Avisador:** só confere autenticidade aparente e entrega o aviso → **zero obrigação de pagar**.
+>   3. **Designado:** recebe **autorização** para conferir documentos e pagar → **não é obrigado** (a menos que confirme).
+>   4. **Confirmador (opcional):** adiciona garantia própria → obrigação **independente, NÃO subsidiária** (o exportador pode cobrar dele direto com apresentação conforme, sem esperar calote do Emitente!).
+>   5. **Reembolsador (opcional):** mero pagador operacional entre bancos; se falhar, o Emitente responde.
+> - **Erro clássico:** confundir carta de crédito (cliente = **importador**) com cobrança documentária (cliente = **exportador**), ou dizer que a liquidação da carta é responsabilidade do importador (`ACE 1997`, errada), ou que a `UCP 600` incide automaticamente sem menção expressa (`AFRF 2003`, errada).
+
+> [!abstract] Pontes
+> - [[#Remessa sem saque e cobrança documentária: fluxo de documentos, risco e marco à vista × a prazo]]: confronto direto entre cobrança documentária e crédito documentário.
+
+### Créditos back-to-back e contas de não residentes em reais (ex-CC5)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Créditos *back-to-back* (`10.6`, p. 29, `só pelo PDF`):**
+  - Não são uma modalidade autônoma de pagamento nem "um tipo de carta de crédito", mas sim uma <mark>forma de financiamento baseada em duas cartas de crédito</mark> em operação triangular.
+  - **Mecânica:** o importador obtém uma **1ª carta de crédito** em favor do exportador; este, precisando comprar a mercadoria de um produtor local, usa a 1ª carta como **garantia** junto a um banco em sua praça para emitir uma **2ª carta de crédito** em favor do produtor local.
+- **Contas de não residentes em reais (`10.7`, p. 30, `só pelo PDF` — pendente conferência na `Lei 14.286/2021`):**
+  - PF ou PJ residente, domiciliada ou sediada no exterior pode ser titular de **conta em reais** em banco autorizado a operar no mercado de câmbio brasileiro (até **1996** chamadas de **"contas CC5"**, nomenclatura em desuso).
+  - **Controles:** devem ter características que permitam pronta identificação frente às demais contas de depósito e **cadastro obrigatório no SISBACEN** concomitante à abertura.
+  - **Conversibilidade e vedação:** os recursos podem ser **livremente convertidos em moeda estrangeira** para remessa ao exterior; porém, como regra geral, <mark>é vedado usar conta de não residente para transferência internacional em reais de interesse de terceiros</mark> (devem ser apenas de interesse do titular).
+
+> [!abstract] Pontes
+> - [[#Mercado cambial brasileiro: CMN/BACEN, instituições autorizadas, contrato de câmbio e hipóteses sem contrato]]: operações em reais entre residentes e não residentes integram o mercado cambial brasileiro e dispensam contrato de câmbio.
 
 ## Políticas de comércio exterior do Brasil e financiamento às exportações
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
