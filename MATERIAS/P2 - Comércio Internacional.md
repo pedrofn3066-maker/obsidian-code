@@ -1546,8 +1546,334 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 - Ficha RFB/FGV (`nao-lido`): [[10 - Valoração Aduaneira (Art. VII do GATT)]]
 
 ## Barreiras técnicas ao comércio
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
-- Ficha RFB/FGV (`nao-lido`): [[11 - Acordos OMC - TBT, Inspeção Pré-Embarque, Licenciamento e Facilitação (AFC)]]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- Ficha RFB/FGV (`fichado` em 06/12/2026, lotes A–D): [[11 - Acordos OMC - TBT, Inspeção Pré-Embarque, Licenciamento e Facilitação (AFC)]]
+
+> [!info] Fonte e data do texto
+> **Lastro:** Profs. Celso Natale, Ricardo Campanario, Ricardo Vale e Felipe Luccas, *Comércio Internacional para Receita Federal (Auditor Fiscal)*, aula 13 (Estratégia, PDF de 131 págs: `inbox/RFB/Comercio-Internacional/13. Acordo sobre Barreiras Técnicas.pdf`). **Lotes A–D (06/12/2026):** panorama (p. 3–6), TBT (p. 5–37), Inspeção Pré-Embarque (p. 37–52), Licenciamento de Importações (p. 52–62), AFC (p. 63–101) e 33 questões comentadas (8 na teoria + 25 na seção 13.6 + Q48 FGV 2023).
+> **Fontes oficiais pendentes:** os textos integrais do TBT, Inspeção Pré-Embarque e Licenciamento (`Decreto 1.355/1994`) e do AFC (`Decreto 9.326/2018`) não estão em `.vault-meta/leis/` (o OCR local do Decreto 1.355 cobre só p. 1–30 e 467–474); todos os dispositivos abaixo constam **só pelo PDF** até conferência nas fontes oficiais.
+
+> [!example]- Cobrado em prova
+> - **FGV 2023, RFB (Q48):** reduzir procedimentos pouco eficientes, coordenar órgãos de governo, usar **gerenciamento de riscos** e empregar tecnologias e padrões internacionais são objetivos do **Acordo sobre Facilitação do Comércio (AFC)** (certa, A; distratores: TBT, GATT geral, Protocolo de Ouro Preto e art. VII/valoração aduaneira) → [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q48]], [[#Acordo sobre a Facilitação do Comércio (AFC): objetivos, transparência, soluções antecipadas, recursos, imparcialidade e taxas/penalidades (arts. 1º a 6º)]], lupa em [[#AFC: liberação e despacho aduaneiro — processamento antecipado, gestão de risco, pós-despacho, operadores autorizados (OEA), remessas expressas e perecíveis (art. 7º)]].
+> - **Panorama e TBT (questões da teoria p. 4–5, 35–37 + 13.6 Q1–Q4, Q16–Q19, Q25):** CODEVASF 2021 (OMC e acordos da Rodada Uruguai internalizados pelo `Decreto 1.355/1994`: certa); AFRFB 2014 (reunião ministerial de **Bali** alcançou o AFC: certa); CEBRASPE 2010 (ponto focal brasileiro do TBT = **INMETRO**, D); MDIC 2012 (TBT é multilateral obrigatório a todos da OMC, inclusive Mercosul: certa); FUNDEP 2018 e INMETRO 2010 (nem toda norma/certificado é barreira — só obstáculos **desnecessários**, não transparentes ou arbitrários); inéditas Q1–Q4 e Q16–Q19 (exceções a PEDs são **facultadas** ao Comitê e limitadas no tempo; compras governamentais e SPS ficam fora do TBT; equivalência é examinada favoravelmente, não obrigatória; urgência dispensa notificação prévia; regulamento não pode ser mantido se o objetivo cessou; Comitê TBT = representante de cada Membro, ≥ **1×/ano**; "preservação de direitos humanos" não está no rol expresso do art. 2.2; **Norma** = cumprimento **não obrigatório**; traduções de países desenvolvidos em **inglês, francês ou espanhol**) → [[#Acordos multilaterais da OMC sobre barreiras técnicas, inspeção, licenciamento e facilitação (panorama)]], [[#Acordo TBT: âmbito de aplicação, exclusões e definições-chave (art. 1º e Anexo 1)]], [[#Acordo TBT: regulamentos técnicos — não discriminação, objetivos legítimos, normas internacionais, transparência e urgência (arts. 2º e 3º)]], [[#Acordo TBT: centros de informação, assistência técnica, tratamento especial (PED), Comitê TBT, controvérsias e reservas (arts. 10 a 15 e Anexo 2)]].
+> - **Inspeção Pré-Embarque — PSI (13.6 Q5–Q10, Q20–Q23):** PSI abrange qualidade, quantidade, preço/câmbio, termos financeiros e classificação, tanto governamental quanto contratada; local = território exportador (ou fabricação em casos complexos/acordo); sigilo não protege info pública, mas **proíbe exigir níveis de lucro, custos de fabricação e processos patenteados** (Q6, Q20); conflitos de interesses excetuam a entidade governamental contratante (Q8); Relatório de Liberação ou nota escrita em **5 dias úteis** (enviado ao **exportador**, não ao importador; erro escritural corrigido "na maior brevidade", sem prazo fixo — Q7, Q21); verificação de preços **proíbe** custo de produção e preço interno de bens produzidos no país importador (Q9); exportador tem 3 obrigações (não discriminação, transparência e assistência técnica — Q22); Exame Independente acionável **2 dias** (corridos, não "úteis"!) após queixa por exportador ou entidade de inspeção (sem importadores na lista de peritos — Q10); Conferência Ministerial revisa a cada **3 anos** (Q23) → [[#Acordo sobre Inspeção Pré-Embarque (PSI): conceito, obrigações dos Membros usuários e verificação de preços (arts. 1º e 2º)]], [[#Acordo sobre Inspeção Pré-Embarque (PSI): obrigações dos exportadores, exame independente, notificação e revisão (arts. 3º a 9º)]].
+> - **Licenciamento de Importações (teoria p. 62–63 + 13.6 Q11–Q12, Q24):** publicação prévia de **21 dias** (não 30); não se recusa importação por variações insignificantes de valor, quantidade ou peso; **automático** = aprovado em **todos os casos** (não "boa parte") e não tem efeito restritivo (Q11, Q24); notificação ao Comitê: finalidade administrativa é informada nos procedimentos **automáticos**, enquanto nos **não automáticos** indica-se a medida implementada (Q12) → [[#Acordo sobre Procedimentos para o Licenciamento de Importações: conceito, regras gerais e prazos (art. 1º)]], [[#Acordo sobre Procedimentos para o Licenciamento de Importações: licenciamento automático × não automático, Comitê, notificações e exame (arts. 2º a 8º)]].
+> - **Facilitação do Comércio — AFC (13.6 Q13–Q15):** soluções antecipadas cobrem classificação e origem, podem ser recusadas se pendentes em órgão/tribunal (com notificação escrita fundamentada), e podem ser pedidas por exportador, importador, representantes ou qualquer pessoa com motivo justificável (Q13); auditoria é **posterior** ao despacho; comboios/acompanhamento fiscal são permitidos em **risco elevado**; trânsito não se condiciona a taxas salvo transporte/despesas administrativas/serviços (Q14); cooperação aduaneira exige sigilo e uso exclusivo para o fim declarado e **não obriga** o Membro solicitado a iniciar investigações (Q15) → [[#Acordo sobre a Facilitação do Comércio (AFC): objetivos, transparência, soluções antecipadas, recursos, imparcialidade e taxas/penalidades (arts. 1º a 6º)]], [[#AFC: cooperação de fronteira, guichê único, proibição de PSI/despachante obrigatório, regimes aduaneiros, trânsito e cooperação aduaneira (arts. 8º a 12)]].
+>
+> ⚠️ **Imprecisões do PDF nas questões (corrigidas aqui):**
+> - **13.6 Q2, c (p. 104):** o comentário resume o art. 2.5 do TBT mencionando apenas os objetivos legítimos, mas a presunção refutável exige **dois requisitos cumulativos** (p. 9): objetivo legítimo explícito do art. 2.2 **+** conformidade com **normas internacionais pertinentes**.
+> - **13.6 Q12 (p. 114):** o comentário cita "parágrafo 2º do art. 2º" do Licenciamento, mas a lista de informações da notificação ao Comitê está no **art. 5º, parágrafo 2º** (p. 60).
+> - **13.6 Q11, c (p. 114):** o comentário escreve "10 dias", mas o art. 2.2, a, iii (p. 56) especifica **10 dias úteis** para aprovação no licenciamento automático.
+> - **EMGEPRON 2021 (p. 62–63):** o comentário trata a DUIMP como facultativa (cenário de 2021); no Novo Processo de Importação (fichado em [[P2 - Legislação Aduaneira#Siscomex e Portal Único: conceito, gestão, anuentes e o Novo Processo de Importação (Decreto 660/1992, arts. 2º, 3º, 4º e 9º-A)]]), o cronograma prevê substituição progressiva da DI pela DUIMP.
+
+### Acordos multilaterais da OMC sobre barreiras técnicas, inspeção, licenciamento e facilitação (panorama)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Os 4 acordos da aula e seus decretos no Brasil (PDF 13, p. 3–5):**
+  - **Rodada Uruguai (Anexo 1A, adesão obrigatória — `Decreto 1.355/1994`, eficácia em 1º/01/1995):** (1) **Acordo sobre Barreiras Técnicas ao Comércio (TBT)**; (2) **Acordo sobre Inspeção Pré-Embarque (PSI)**; (3) **Acordo sobre Procedimentos para o Licenciamento de Importações**.
+  - **Pós-Rodada Uruguai:** (4) **Acordo sobre a Facilitação do Comércio (AFC / TFA)** — adotado na <mark>IX Conferência Ministerial de Bali (dezembro/2013)</mark> e promulgado no Brasil pelo <mark>Decreto 9.326/2018</mark> (objetivo: reformar, modernizar, simplificar e agilizar procedimentos aduaneiros).
+- **O que é barreira técnica (p. 5–6):** nem todo regulamento técnico ou norma é barreira ao comércio — para o Acordo TBT, só constituem barreiras as medidas que criam <mark>obstáculos desnecessários ao comércio</mark> (não transparentes, arbitrárias ou sem base em normas internacionais). Exemplos típicos de excesso: registros excessivamente custosos, avaliação de conformidade morosa/onerosa e exigências inúteis de rotulagem.
+- **Transparência e ponto focal no Brasil (p. 6):** Membros notificam regulamentos técnicos e projetos com impacto comercial (~1.000/ano); a OMC oferece a ferramenta **ePing**. No Brasil, o <mark>INMETRO</mark> é a **Autoridade Notificadora Nacional** e o **Ponto Focal** junto ao Acordo TBT (mantendo o portal *Alerta Exportador*).
+- **Estrutura do Acordo TBT (p. 6):** Preâmbulo + **15 artigos** + **3 Anexos** (**Anexo 1:** termos e definições; **Anexo 2:** grupos de especialistas técnicos; **Anexo 3:** Código de Boa Conduta para elaboração, adoção e aplicação de normas).
+
+> [!info]- Ponte
+> - [[#Os anexos do Acordo de Marrakesh, single undertaking e GATT 1994 × GATT 1947 (Acordo Constitutivo, arts. II e XVI)]]: o enquadramento dos acordos da Rodada Uruguai no Anexo 1A (multilaterais obrigatórios).
+> - [[#Conferências Ministeriais da OMC: de Singapura (1996) a Yaoundé (2026)]]: a IX Conferência Ministerial de Bali (2013), onde nasceu o AFC.
+
+### Acordo TBT: âmbito de aplicação, exclusões e definições-chave (art. 1º e Anexo 1)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Abrangência e exclusões expressas (art. 1º, p. 7–8 e 29):**
+  - **Aplica-se a:** <mark>todos os produtos, incluindo os industriais e agropecuários</mark> (art. 1.3), bem como emendas/adições (salvo as de natureza insignificante, art. 1.6).
+  - **NÃO se aplica a (pegadinhas clássicas):** (1) **serviços** (excluídos no caput do Anexo 1); (2) **especificações de compras governamentais** para produção/consumo de órgãos governamentais (art. 1.4 — cobertas pelo Acordo de Compras Governamentais); (3) **medidas sanitárias e fitossanitárias** (art. 1.5 — regidas pelo Acordo SPS).
+- **As 8 definições do Anexo 1 (p. 29–30):**
+
+| Termo (Anexo 1) | Definição essencial |
+| --- | --- |
+| **Regulamento Técnico** | Características de produto ou processos/métodos de produção relacionados (incluindo disposições administrativas, terminologia, símbolos, embalagem, marcação ou rotulagem), cujo cumprimento é <mark>obrigatório</mark> |
+| **Norma** | Documento aprovado por instituição reconhecida, de uso comum e repetido, com regras/diretrizes/características (inclusive terminologia, embalagem, rotulagem), cujo cumprimento <mark>não é obrigatório</mark> (voluntária) |
+| **Procedimento de Avaliação de Conformidade** | Qualquer procedimento usado direta ou indiretamente para determinar o cumprimento de regulamento técnico ou norma |
+| **Instituição/Sistema Internacional** | Aberto à participação das instituições pertinentes de **pelo menos todos os Membros** |
+| **Instituição/Sistema Regional** | Aberto à participação das instituições pertinentes de **apenas alguns** Membros |
+| **Instituição do Governo Central** | Governo central, ministérios/departamentos ou instituição sob controle do governo central |
+| **Instituição Pública Local** | Poderes públicos distintos do governo central (estados, províncias, *Länder*, cantões, municípios etc.) |
+| **Instituição Não Governamental** | Não é do governo central nem pública local — inclusive entidade privada legalmente habilitada para fazer cumprir regulamento técnico |
+
+> [!quote]- Texto literal: Acordo TBT, art. 1º (1.3 a 1.5) e Anexo 1 (itens 1 a 3) (PDF 13, p. 8 e 29–30 — só pelo PDF)
+> **1.3** - Todos os produtos, incluindo os industriais e agropecuários, estarão sujeitos às disposições deste Acordo.
+> **1.4** - As especificações de compra estabelecidas pelos órgãos governamentais para requisitos de produção e consumo de órgãos governamentais não estarão sujeitas às disposições deste Acordo, mas estarão cobertas pelo Acordo de Compras Governamentais, conforme a abrangência do mesmo.
+> **1.5** - As disposições deste Acordo não se aplicam a medidas sanitárias e fitossanitárias tal como definidas no Anexo A do Acordo sobre a Aplicação de Medidas Sanitárias e Fitossanitárias.
+>
+> **Anexo 1 — 1. Regulamento Técnico:** Documento que enuncia as características de um produto ou os processos e métodos de produção a ele relacionados, incluídas as disposições administrativas aplicáveis, cujo cumprimento é obrigatório. Poderá também tratar parcial ou exclusivamente de terminologia, símbolos e requisitos de embalagem, marcação ou rotulagem aplicáveis a um produto, processo ou método de produção.
+> **2. Norma:** Documento aprovado por uma instituição reconhecida, que fornece, para uso comum e repetido, regras, diretrizes ou características para produtos ou processos e métodos de produção conexos, cujo cumprimento não é obrigatório. Poderá também tratar parcial ou exclusivamente de terminologia, símbolos, requisitos de embalagem, marcação ou rotulagem aplicáveis a um produto, processo ou método de produção.
+> **3. Procedimentos de Avaliação de Conformidade:** Qualquer procedimento utilizado, direta ou indiretamente, para determinar que as prescrições pertinentes de regulamentos técnicos ou normas são cumpridos.
+
+> [!tip]- Lupa: Regulamento Técnico × Norma × SPS × Compras Governamentais
+> **A ideia em uma frase:** no TBT, **Regulamento Técnico é obrigatório** e **Norma é voluntária**; ambos cobrem **bens (industriais e agropecuários)**, mas deixam de fora **serviços, SPS e compras governamentais**.
+> **O passo a passo:** (1) Pergunte se o cumprimento é obrigatório (Regulamento Técnico → arts. 2º–3º) ou voluntário (Norma → art. 4º + Anexo 3); (2) Verifique se trata de pragas/doenças/aditivos alimentares (Acordo SPS → fora do TBT, art. 1.5) ou compras do governo para uso próprio (Compras Governamentais → fora do TBT, art. 1.4); (3) Lembre que ambos (regulamento e norma) podem tratar **exclusivamente** de embalagem, marcação ou rotulagem.
+> **O erro clássico:** achar que o TBT se aplica só a produtos industriais (abrange **agropecuários** também), confundir a obrigatoriedade de Regulamento Técnico com Norma, ou incluir medidas sanitárias/fitossanitárias dentro do TBT.
+
+> [!info]- Ponte
+> - [[#Exceções gerais e de segurança (GATT, arts. XX e XXI)]]: as exceções gerais de saúde, vida e segurança do GATT que dialogam com os objetivos legítimos do TBT.
+
+### Acordo TBT: regulamentos técnicos — não discriminação, objetivos legítimos, normas internacionais, transparência e urgência (arts. 2º e 3º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Não discriminação — TN + NMF (art. 2.1, p. 8 e 10–11):** produtos importados de qualquer Membro devem receber tratamento **não menos favorável** que o concedido a **produtos similares nacionais** (Tratamento Nacional) e a **produtos similares de qualquer outro país** (NMF). Os **4 critérios de similaridade** (*GATT Working Party on Border Tax Adjustments*, p. 11): (I) propriedades, natureza e qualidade; (II) usos finais; (III) preferências dos consumidores; (IV) classificação tarifária.
+- **Proibição de obstáculos desnecessários e objetivos legítimos (art. 2.2, p. 9 e 11):** regulamentos técnicos não podem ser mais restritivos ao comércio do que o necessário para atingir um **objetivo legítimo**, considerando os riscos da não realização. Lista **exemplificativa (*inter alia*)**: (1) segurança nacional; (2) prevenção de práticas enganosas; (3) proteção da saúde ou segurança humana; (4) proteção da saúde ou vida animal ou vegetal; (5) proteção do meio ambiente. O **ônus da prova** de violação ao art. 2.2 é do <mark>demandante</mark> (p. 11).
+- **Normas internacionais, equivalência e desempenho (arts. 2.3 a 2.8, p. 9):**
+  - **Revisão (art. 2.3):** não manter regulamento se as circunstâncias/objetivos deixaram de existir ou puderem ser atendidos de forma menos restritiva.
+  - **Base em normas internacionais (art. 2.4 e 2.5):** obrigatória quando existirem ou forem iminentes, salvo se inadequadas/ineficazes (ex.: fatores geográficos/climáticos ou tecnológicos fundamentais). Se o regulamento atende a um objetivo legítimo explícito do art. 2.2 **e** está conforme norma internacional, <mark>presume-se (salvo refutação) que não cria obstáculo desnecessário</mark> (art. 2.5).
+  - **Equivalência (art. 2.7):** examinar favoravelmente aceitar regulamentos técnicos de outros Membros como equivalentes, mesmo diferentes, se realizam adequadamente os mesmos objetivos.
+  - **Desempenho > desenho (art. 2.8):** sempre que apropriado, especificar requisitos em termos de <mark>desempenho</mark> em vez de desenho ou características descritivas.
+- **Transparência, urgência e entrada em vigor (arts. 2.9 a 2.12, p. 9–10):**
+  - **Regra (art. 2.9):** se não há norma internacional (ou o projeto difere dela) **e** pode ter efeito significativo no comércio → publicar aviso prévio, notificar via Secretariado com antecedência para emendas, fornecer cópias a pedido e dar **prazo razoável** para comentários escritos e discussão.
+  - **Exceção de urgência (art. 2.10):** problemas urgentes (ou ameaça) de segurança, saúde, meio ambiente ou segurança nacional permitem **omitir passos prévios**, mas obrigam a notificar **imediatamente na adoção**, fornecer cópias e aceitar/discutir comentários.
+  - **Publicação e *vacatio* (arts. 2.11 e 2.12):** publicar prontamente e deixar <mark>intervalo razoável</mark> entre publicação e entrada em vigor (salvo urgência do 2.10), especialmente para produtores de países em desenvolvimento se adaptarem.
+- **Instituições públicas locais e não governamentais (art. 3º, p. 12):** Membros tomam medidas razoáveis para que cumpram o art. 2º e são **inteiramente responsáveis** por sua observância (art. 3.5). A obrigação de notificar alcança governos locais de **nível imediatamente inferior ao governo central** (ex.: Estados), dispensada se o conteúdo técnico for substancialmente igual ao já notificado pelo governo central (art. 3.2).
+
+> [!quote]- Texto literal: Acordo TBT, arts. 2.1, 2.2 e 2.8 (PDF 13, p. 8–9 — só pelo PDF)
+> **2.1** - Os Membros assegurarão, a respeito de regulamentos técnicos, que os produtos importados do território de qualquer Membro recebam tratamento não menos favorável que aquele concedido aos produtos similares de origem nacional e a produtos similares originários de qualquer outro país.
+> **2.2** - Os Membros assegurarão que os regulamentos técnicos não sejam elaborados, adotados ou aplicados com a finalidade ou o efeito de criar obstáculos técnicos ao comércio internacional. Para este fim, os regulamentos técnicos não serão mais restritivos ao comércio do que o necessário para realizar um objetivo legítimo, tendo em conta os riscos que a não realização criaria. Tais objetivos legítimos são, inter alia: imperativos de segurança nacional; a prevenção de práticas enganosas; a proteção da saúde ou segurança humana, da saúde ou vida animal ou vegetal, ou do meio ambiente.
+> **2.8** - Sempre que apropriado, os Membros especificarão os regulamentos técnicos baseados em prescrições relativas a produtos antes em termos de desempenho do que em termos de desenho ou características descritivas.
+
+> [!info]- Ponte
+> - [[#Tratamento nacional: produto similar, diretamente concorrente e regulamentos (GATT, art. III e nota interpretativa)]]: os mesmos conceitos de produto similar e tratamento não menos favorável do art. III:4 do GATT.
+> - [[#Cláusula da nação mais favorecida (GATT, art. I)]]: o braço de não discriminação externa presente no art. 2.1 do TBT.
+
+### Acordo TBT: normas (Código de Boa Conduta) e avaliação de conformidade (arts. 4º a 9º e Anexo 3)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Normas — art. 4º e Anexo 3 (Código de Boa Conduta, p. 12–14 e 32–35):**
+  - Membros asseguram que instituições de normalização do governo central aceitem e cumpram o Código de Boa Conduta (e tomam medidas razoáveis para locais, não governamentais e regionais); a obrigação do Membro vale **mesmo que a instituição não tenha aceito o Código** (art. 4.1).
+  - **Regras substantivas do Anexo 3:** TN e NMF (D); sem obstáculos desnecessários (E); uso de normas internacionais como base (F); evitar duplicações e buscar consenso nacional (H); prescrições em termos de **desempenho** (I); notificar aceitação/denúncia e programa de trabalho ao **Centro de Informações da ISO/IEC em Genebra** (C, J); publicar programa de trabalho ao menos <mark>1× a cada 6 meses</mark> (J); conceder prazo mínimo de <mark>60 dias</mark> para comentários antes de adotar a norma (encurtável em urgência de segurança, saúde ou meio ambiente, L); publicar prontamente após adoção (O); cópias com taxas iguais para nacionais e estrangeiros, à parte o custo real do envio (M, P).
+- **Avaliação de conformidade — governo central (art. 5º, p. 14–18):** quando exigida declaração positiva de conformidade, valem: acesso em condições não menos favoráveis (5.1.1 — inclusive avaliação *in loco* e uso da marca do sistema); proporcionalidade sem obstáculos desnecessários (5.1.2); celeridade e ordem não menos favorável (5.2.1); informar prazo normal, deficiências e andamento, prosseguindo até onde possível mesmo com deficiências se o solicitante pedir (5.2.2); confidencialidade igual à de nacionais (5.2.4); <mark>taxas equitativas</mark> levando em conta custos de distância/comunicação/transporte (5.2.5); verificações razoáveis por **amostragem** permitidas (5.3); uso de guias/recomendações internacionais (5.4); transparência, urgência, publicação e intervalo razoável (5.6–5.9, espelho do art. 2º).
+- **Reconhecimento e demais instituições (arts. 6º a 9º, p. 18–21):**
+  - **Reconhecimento (art. 6º):** aceitar sempre que possível resultados de avaliação de outros Membros (mesmo com procedimentos diferentes) se garantirem conformidade equivalente (competência técnica comprovada, ex. acreditação); encorajamento a **acordos de reconhecimento mútuo** (6.3) e à participação de organismos de outros Membros em condições não menos favoráveis (6.4).
+  - **Instituições públicas locais (art. 7º):** espelho do art. 3º (notificação obrigatória para nível imediatamente inferior ao governo central, salvo conteúdo igual).
+  - **Instituições não governamentais (art. 8º):** cumprem arts. 5º e 6º, <mark>com exceção da obrigação de notificar projetos</mark>; governo central só pode confiar em organismos privados que cumpram arts. 5º e 6º (8.2).
+  - **Sistemas internacionais e regionais (art. 9º):** adotá-los/participar sempre que possível, exigindo observância dos arts. 5º e 6º.
+
+> [!tip]- Lupa: espelho de deveres e prazos no TBT (Regulamento × Norma × Avaliação de Conformidade)
+> **A ideia em uma frase:** os 3 pilares do TBT seguem a mesma coluna vertebral (**NMF + TN + sem obstáculos desnecessários + base internacional + transparência**), mas mudam os **prazos** e **quem notifica**.
+> **O passo a passo:** (1) **Regulamentos técnicos (arts. 2º–3º)** e **Avaliação de conformidade (arts. 5º–8º)**: notificação via Secretariado da OMC; exige "prazo razoável" para comentários e "intervalo razoável" antes de vigorar; governos locais de nível imediatamente inferior notificam, mas **ONGs não notificam projetos**; (2) **Normas (Anexo 3)**: notificação ao **Centro de Informações da ISO/IEC em Genebra**; prazos numéricos explícitos = programa de trabalho **a cada 6 meses** e comentários por **pelo menos 60 dias**.
+> **O erro clássico:** trocar o prazo de **60 dias** das **normas** (Anexo 3, L) para regulamentos técnicos (art. 2.9 fala apenas em "prazo razoável"), ou exigir que instituições **não governamentais** notifiquem projetos de avaliação de conformidade (art. 8º excepciona expressamente).
+
+> [!info]- Ponte
+> - [[#Acordo TBT: regulamentos técnicos — não discriminação, objetivos legítimos, normas internacionais, transparência e urgência (arts. 2º e 3º)]]: o regime espelho de transparência e urgência dos regulamentos técnicos.
+
+### Acordo TBT: centros de informação, assistência técnica, tratamento especial (PED), Comitê TBT, controvérsias e reservas (arts. 10 a 15 e Anexo 2)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Centros de informação e idiomas (art. 10, p. 21–24):** cada Membro deve manter **centro de informação** capaz de responder consultas razoáveis e fornecer documentos (se houver mais de um por razões legais/administrativas, esclarecer o escopo e redirecionar prontamente consultas enviadas ao centro errado, 10.2). Cópias a preço equitativo igual para nacionais e estrangeiros (exceto envio, 10.4). **Idiomas:** notificações ao Secretariado em <mark>inglês, francês ou espanhol</mark> (10.9); países desenvolvidos fornecem traduções (ou resumos, se volumosos) nesses 3 idiomas a pedido (10.5). **O que o Acordo NÃO obriga (art. 10.8):** publicar textos em língua diversa da do Membro; fornecer projetos noutra língua (salvo 10.5); revelar informação contrária a **imperativos essenciais de segurança**. Cada Membro designa **uma única autoridade do governo central** para notificações (10.10 — no Brasil, o INMETRO).
+- **Assistência técnica e Tratamento Especial e Diferenciado — PED (arts. 11 e 12, p. 24–27):**
+  - **Art. 11:** assistência técnica a pedido (em termos mutuamente acordados), dando prioridade aos <mark>países de menor desenvolvimento relativo (PMDRs)</mark> (11.8).
+  - **Art. 12:** PEDs não são obrigados a adotar normas internacionais inadequadas às suas necessidades e podem preservar **tecnologia autóctone** e métodos de produção compatíveis (12.4). O **Comitê TBT** pode conceder a PEDs, sob solicitação, <mark>exceções específicas limitadas no tempo, totais ou parciais</mark>, às obrigações do Acordo (12.8).
+- **Comitê TBT e revisões periódicas (arts. 13 e 15, p. 27–29):** composto por representantes de todos os Membros; reúne-se conforme necessário, mas <mark>não menos que 1× ao ano</mark> (13.1); evita duplicação com outros organismos técnicos (13.3). Faz **exame anual** de implementação/funcionamento (15.3) e **exame trienal** (a cada 3 anos) podendo propor emendas ao **Conselho para o Comércio de Bens** (15.4).
+- **Solução de controvérsias e grupos de especialistas técnicos (art. 14 e Anexo 2, p. 28 e 31):** sob o **Órgão de Solução de Controvérsias (OSC)** (arts. XXII e XXIII do GATT + ESC). O grupo especial (a pedido ou de ofício) pode criar **grupo de especialistas técnicos** (Anexo 2): sob autoridade do painel; cidadãos das partes só com **consentimento conjunto** (salvo necessidade científica excepcional); **agentes governamentais das partes são proibidos**; servem em **capacidade pessoal** (sem instruções de governos/organizações); informação confidencial exige autorização formal para revelação (senão fornece-se resumo não confidencial).
+- **Reservas e anexos (art. 15.1 e 15.5, p. 29):** <mark>não poderão ser feitas reservas</mark> a quaisquer disposições do Acordo **sem o consentimento dos demais Membros** (15.1). Os 3 Anexos são **parte integral** do Acordo (15.5).
+
+> [!info]- Ponte
+> - [[#Estrutura institucional e processo decisório da OMC (Acordo Constitutivo, arts. IV, VI, VIII e IX)]]: o Conselho para o Comércio de Bens (a quem o Comitê TBT propõe emendas) e o Órgão de Solução de Controvérsias (OSC).
+
+### Acordo sobre Inspeção Pré-Embarque (PSI): conceito, obrigações dos Membros usuários e verificação de preços (arts. 1º e 2º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Cobertura e definições (art. 1º, p. 37–39):** aplica-se a todas as atividades de inspeção pré-embarque desempenhadas no território dos Membros, **contratadas ou determinadas** por governo/órgão governamental. **Membro usuário** = o que contrata ou determina a inspeção (usada sobretudo por países em desenvolvimento). **Atividades de inspeção pré-embarque** = verificação de <mark>qualidade, quantidade, preço (incluindo taxa de câmbio e termos financeiros) e/ou classificação aduaneira</mark> de mercadorias a serem exportadas para o Membro usuário.
+- **Obrigações dos Membros usuários (art. 2º, p. 39–47):**
+  - **Não discriminação e exigências governamentais (2.1 e 2.2):** critérios objetivos em bases iguais a todos os exportadores, desempenho uniforme dos inspetores e observância do **art. III:4 do GATT** (tratamento nacional).
+  - **Local da inspeção (2.3):** via de regra no <mark>território aduaneiro exportador</mark> (incluindo emissão do Relatório de Liberação ou nota de não emissão); excepcionalmente no **território de fabricação**, se a natureza complexa dos produtos impedir ou se ambas as partes concordarem.
+  - **Normas (2.4):** quantidade e qualidade conforme padrões definidos no **contrato de compra** entre vendedor e comprador; na ausência, aplicam-se **normas internacionais pertinentes**.
+  - **Transparência (2.5–2.8):** fornecer lista de informações/leis/critérios no primeiro contato; vedado impor exigências processuais novas após acordada a data da inspeção (salvo emergência dos arts. XX e XXI do GATT); escritórios de inspeção atuam como centros de informação; publicação pronta de leis/regulamentos.
+  - **Sigilo comercial (2.9–2.13):** informações não públicas são confidenciais (só compartilháveis com o governo contratante nos limites necessários a cartas de crédito, aduana, licenças ou controle de divisas). **5 informações que a entidade NÃO pode exigir** (2.12, salvo fornecimento voluntário pelo exportador, 2.13): (a) dados de fabricação patenteados, licenciados, não públicos ou com patente pendente; (b) dados técnicos não publicados além do necessário; (c) **preços internos e custos de fabricação**; (d) **níveis de lucro**; (e) termos de contratos entre exportadores e fornecedores (salvo impossibilidade de inspecionar de outra forma).
+  - **Conflitos de interesses (2.14):** vedados com entidades vinculadas com interesse financeiro/comercial, outras entidades sujeitas à inspeção (exceto o governo contratante) e divisões próprias dedicadas a atividades distintas.
+  - **Atrasos e prazos (2.15–2.19):** respeitar a data acordada (salvo novo acordo, impedimento pelo exportador ou força maior). Após documentos finais e conclusão da inspeção, emitir **Relatório de Liberação (*Clean Report of Findings*)** ou explicação escrita da não emissão em <mark>5 dias úteis</mark> (2.16). A pedido do exportador, fazer **verificação preliminar** de preço/câmbio antes da inspeção física (se aceita, não pode ser rejeitada se a mercadoria bater com os documentos, 2.17).
+  - **Verificação de preços (2.20):** visa evitar superfaturamento, subfaturamento e fraudes, comparando com mercadorias idênticas ou similares do **mesmo país de exportação** na mesma época em condições competitivas e dando chance ao exportador de explicar seu preço. **4 fatores PROIBIDOS na verificação de preços (2.20, e):** (i) preço de venda no país de importação de bens ali produzidos; (ii) preço de mercadorias exportadas de país diverso; (iii) **custo de produção**; (iv) **preços ou valores arbitrários ou fictícios**.
+  - **Apelação interna e derrogação (2.21–2.22):** designar funcionários disponíveis em horário comercial em cada cidade/porto para receber queixas escritas e decidir rapidamente. **Derrogação (2.22):** embarques abaixo de um **valor mínimo** definido pelo Membro usuário **não são inspecionados**, salvo embarques de peças ou circunstâncias excepcionais.
+
+> [!quote]- Texto literal: Acordo PSI, arts. 1.3, 2.12 e 2.20, e (PDF 13, p. 38, 44 e 46–47 — só pelo PDF)
+> **Art. 1.3:** Atividades de inspeção pré-embarque são todas as atividades relacionadas à verificação da qualidade, quantidade, preço, incluindo a taxa de câmbio, e termos financeiros e/ou à classificação aduaneira de mercadorias a serem exportadas para o território do Membro usuário.
+> **Art. 2.12:** Os Membros usuários assegurarão que as entidades de inspeção pré-embarque não exigirão que os exportadores forneçam informações sobre: a. dados de fabricação relativos a processos patenteados, licenciados ou não revelados publicamente, ou a processos cuja patente esteja pendente; b. dados técnicos não publicados além daqueles necessários para demonstrar a observância de regulamentos ou normas técnicas; c. preços internos, incluindo custos de fabricação; d. níveis de lucro; e. os termos de contratos entre exportadores e seus fornecedores, a menos que a entidade não possa fazer a inspeção em questão de outra forma.
+> **Art. 2.20, e:** os seguintes fatores não serão levados em consideração para fins de verificação de preços: i. o preço de venda no país de importação das mercadorias produzidas nesse país; ii. o preço de mercadorias a serem exportadas de um país diferente do país de exportação; iii. o custo de produção; iv. preços ou valores arbitrários ou fictícios.
+
+> [!info]- Ponte
+> - [[#Tratamento nacional: produto similar, diretamente concorrente e regulamentos (GATT, art. III e nota interpretativa)]]: o art. III:4 do GATT expressamente invocado pelo art. 2.2 do PSI.
+> - [[#Valoração aduaneira (Artigo VII do GATT) e incentivos à exportação]]: os critérios proibidos na verificação de preços do PSI espelham as vedações clássicas do Acordo de Valoração Aduaneira.
+
+### Acordo sobre Inspeção Pré-Embarque (PSI): obrigações dos exportadores, exame independente, notificação e revisão (arts. 3º a 9º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Obrigações dos Membros exportadores (art. 3º, p. 47–48):** (1) **não discriminação** na aplicação de suas leis/regulamentos sobre PSI; (2) **transparência** (publicar sem demora todas as leis/regulamentos aplicáveis); (3) **assistência técnica** aos Membros usuários, mediante solicitação e em termos mutuamente acordados.
+- **Procedimentos independentes de exame — controvérsia exportador × entidade de inspeção (art. 4º, p. 48–50):**
+  - Passados <mark>2 dias</mark> da apresentação da queixa interna (art. 2.21), **qualquer das partes** pode submeter a controvérsia a exame independente.
+  - Administrado por uma **entidade independente** constituída conjuntamente por organização das entidades de inspeção + organização dos exportadores, que mantém **relação de peritos** (atualizada **anualmente**, notificada à Secretaria da OMC) em **3 seções**: (i) entidades de inspeção; (ii) exportadores; (iii) peritos comerciais independentes.
+  - **Grupo especial:** **3 membros** — 1 da seção (i) escolhido pela entidade de inspeção (não associado a ela), 1 da seção (ii) escolhido pelo exportador (não associado a ele) e 1 da seção (iii) designado pela entidade independente como **presidente** (sem objeções). Por acordo das partes, pode decidir **1 único perito** da seção (iii).
+  - **Decisão:** por <mark>voto majoritário</mark>, em <mark>8 dias úteis</mark> da solicitação (prorrogável por acordo), **obrigatória** para a entidade de inspeção e para o exportador (art. 4º, g–h).
+- **Notificação, revisão, OSC e disposições finais (arts. 5º a 9º, p. 50–52):**
+  - **Notificação (art. 5º):** enviar leis/regulamentos à Secretaria da OMC; mudanças **não vigoram antes da publicação oficial** e são comunicadas imediatamente após publicação.
+  - **Exame periódico (art. 6º):** a **Conferência Ministerial** examina ao fim do 2º ano e, depois, <mark>a cada 3 anos</mark> (podendo introduzir **emendas**).
+  - **Consultas e solução de controvérsias entre Membros (arts. 7º e 8º):** arts. XXII e XXIII do GATT 1994 + ESC (OSC).
+  - **Conformidade interna (art. 9º):** legislações e regulamentos internos não podem contrariar o Acordo.
+
+> [!tip]- Lupa: prazos e dois níveis de controvérsia no PSI
+> **A ideia em uma frase:** no PSI, conflito **privado** (exportador × empresa de inspeção) vai ao **Exame Independente (2 dias → 8 dias úteis)**; conflito **entre Estados** vai ao **OSC da OMC**.
+> **O passo a passo:** decore os 4 números do PSI em sequência cronológica: (1) **5 dias úteis** → emissão do Relatório de Liberação (ou nota escrita) após inspeção e documentos finais; (2) **2 dias** → espera após a queixa interna para acionar o Exame Independente; (3) **8 dias úteis** → prazo para o painel de 3 membros (voto majoritário, vinculante) decidir; (4) **3 anos** → periodicidade do exame pela Conferência Ministerial.
+> **O erro clássico:** achar que o **Exame Independente** do art. 4º é conduzido pelo OSC da OMC (é entidade conjunta privada de exportadores e entidades de inspeção) ou que a decisão do painel é meramente consultiva (é **obrigatória** para as partes).
+
+> [!info]- Ponte
+> - [[#Acordo sobre Inspeção Pré-Embarque (PSI): conceito, obrigações dos Membros usuários e verificação de preços (arts. 1º e 2º)]]: o procedimento de queixa interna do art. 2.21 que antecede o exame independente.
+
+### Acordo sobre Procedimentos para o Licenciamento de Importações: conceito, regras gerais e prazos (art. 1º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Definição (art. 1.1, p. 53–55):** procedimentos administrativos usados na operação de regimes de licenciamento que envolvem apresentar pedido ou documentação **diferente da necessária para fins aduaneiros** ao órgão administrativo competente, como <mark>condição prévia para a autorização de importações</mark> no território aduaneiro.
+- **Regras gerais de simplificação, transparência e prazos (art. 1º, p. 54–56):**
+  - **Neutralidade e equidade (1.3):** regras neutras na aplicação e administradas de forma justa e equitativa.
+  - **Publicação prévia (1.4.a — numerado 3.a no PDF):** publicar regras, qualificação de requerentes, órgãos e listas de produtos sempre que possível <mark>21 dias antes</mark> da data efetiva de vigência do requisito — e **nunca após** essa data (enviando cópias à Secretaria da OMC).
+  - **Formulários, prazo de pedido e limite de órgãos (1.4 e 1.5 — numerados 4 e 5 no PDF):** formulários e procedimentos os mais simples possíveis, exigindo só o estritamente necessário. Se houver prazo para apresentar pedidos, será de <mark>pelo menos 21 dias</mark> (prorrogável para pedidos incompletos recebidos no prazo). Requerente contata apenas **1 órgão** administrativo — se estritamente necessário mais de um, <mark>no máximo 3 órgãos</mark>.
+  - **Erros insignificantes e variações de embarque (1.6 e 1.7):** nenhum pedido será rejeitado por erros insignificantes que não alterem os dados básicos; sem fraude ou negligência patente, a penalidade não excederá o necessário para uma <mark>advertência</mark>. Importações licenciadas **não serão recusadas** por variações insignificantes de valor, quantidade ou peso inerentes ao embarque ou carga a granel.
+  - **Divisas, segurança e sigilo (1.8–1.10):** divisas disponíveis nas mesmas bases de mercadorias não licenciadas; exceções de segurança seguem o **art. XXI do GATT**; não obriga revelar informações confidenciais contrárias à lei, interesse público ou legítimos interesses comerciais.
+
+> [!quote]- Texto literal: Acordo sobre Licenciamento de Importações, arts. 1.1 e 1.6 (PDF 13, p. 54–55 — só pelo PDF)
+> **Art. 1.1:** Para os fins do presente Acordo, o licenciamento de importações será definido como os procedimentos administrativos utilizados na operação de regimes de licenciamento de importações que envolvem a apresentação de um pedido ou de outra documentação (diferente daquela necessária para fins aduaneiros) ao órgão administrativo competente, como condição prévia para a autorização de importações para o território aduaneiro do Membro importador.
+> **Art. 1.6:** Nenhum pedido será rejeitado por erros insignificantes na documentação que não alterem os dados básicos contidos no mesmo. Não será aplicada qualquer penalidade mais severa do que a necessária para conformar uma advertência no caso de serem detectadas omissões ou erros na documentação ou nos procedimentos que tenham sido obviamente cometidos sem intenção fraudulenta ou patente negligência.
+
+> [!info]- Ponte
+> - [[P2 - Legislação Aduaneira#Licenciamento, declaração de importação e documentos instrutivos (RA, arts. 550 a 563)]]: como o licenciamento de importações opera na prática no despacho aduaneiro brasileiro.
+> - [[P2 - Legislação Aduaneira#Controle administrativo das importações: licença de importação (RA, arts. 706 a 708)]]: infrações e multas brasileiras ligadas à licença de importação.
+
+### Acordo sobre Procedimentos para o Licenciamento de Importações: licenciamento automático × não automático, Comitê, notificações e exame (arts. 2º a 8º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Quadro comparativo — Automático (art. 2º) × Não Automático (art. 3º) (p. 56–59):**
+
+| Critério | Licenciamento Automático (art. 2º) | Licenciamento Não Automático (art. 3º) |
+| --- | --- | --- |
+| **Conceito** | Pedido de licença é <mark>aprovado em todos os casos</mark> (cumpridas as exigências legais) | Todo licenciamento que **não** se enquadra no automático (usado ex. para administrar quotas/restrições permitidas) |
+| **Efeito comercial** | **Não** pode ter efeitos restritivos sobre importações; mantido apenas enquanto durarem as circunstâncias e não houver outro meio | Não pode gerar efeitos restritivos/distorcivos **adicionais** à medida que implementa; carga administrativa estritamente necessária |
+| **Prazo de aprovação / tramitação** | Pedido em qualquer dia útil antes da liberação aduaneira; aprovação **imediata** ou em até <mark>10 dias úteis</mark> | Até <mark>30 dias</mark> (exame por **ordem de chegada**) ou até <mark>60 dias</mark> (exame **simultâneo**, contados do dia seguinte ao encerramento do prazo de pedidos) |
+| **Recusa e apelação** | Aprovação garantida se completo e regular | Se indeferido, informar **razões** mediante solicitação + direito de **apelação ou novo exame** (art. 3.5, e) |
+| **Quotas e alocação** | Não se destina a racionar quotas | Publicar volume/valor e datas de abertura/fechamento; considerar desempenho prévio, **novos importadores** e importadores de produtos de PEDs/PMDRs; permitir escolha livre da fonte se quota não for alocada por país |
+
+- **Instituições, notificações, controvérsias, exame e reservas (arts. 4º a 8º, p. 59–62):**
+  - **Comitê sobre Licenciamento de Importações (art. 4º):** representantes de todos os Membros, elege Presidente e Vice-Presidente, reúne-se sempre que necessário.
+  - **Notificação ao Comitê (art. 5º):** instituir ou alterar procedimentos → notificar o Comitê em até <mark>60 dias a contar da publicação</mark> (5.1). **Contranotificação (5.5):** se outro Membro não notificar mesmo após contato, qualquer Membro interessado pode **ele mesmo notificar** o procedimento ao Comitê.
+  - **Consultas e controvérsias (art. 6º):** arts. XXII e XXIII do GATT 1994 + ESC (OSC).
+  - **Exame periódico (art. 7º):** Comitê examina implementação/operação ao menos <mark>1× a cada 2 anos</mark> (com relatório factual da Secretaria baseado nas notificações e no **questionário anual** obrigatório dos Membros) e informa ao **Conselho para o Comércio de Bens**.
+  - **Reservas e legislação interna (art. 8º):** **vedadas reservas** sem consentimento dos demais Membros (8.1); harmonizar legislação interna até a entrada em vigor da OMC e informar mudanças ao Comitê (8.2).
+
+> [!tip]- Lupa: quadro-relâmpago de prazos dos 3 acordos da Rodada Uruguai (TBT × PSI × Licenciamento)
+> **A ideia em uma frase:** as bancas misturam os prazos de **exame periódico** e de **tramitação/notificação** entre os 3 acordos — decore os números em bloco.
+> **O passo a passo:**
+> - **Exames periódicos:** **TBT** = anual + **trienal (3 anos)** pelo Comitê TBT; **PSI** = **a cada 3 anos** pela **Conferência Ministerial**; **Licenciamento** = **a cada 2 anos** pelo Comitê (com questionário **anual**).
+> - **Prazos operacionais:** **TBT (Normas, Anexo 3)** = programa a cada **6 meses**, comentários por **≥ 60 dias**; **PSI** = **5 dias úteis** (Relatório de Liberação), **2 dias** (abrir exame independente), **8 dias úteis** (decisão vinculante); **Licenciamento** = **21 dias** (publicação prévia e prazo mínimo de pedido), **1 a 3 órgãos**, **10 dias úteis** (automático), **30 dias / 60 dias** (não automático: chegada / simultâneo), **60 dias** (notificação ao Comitê).
+> **O erro clássico:** trocar **10 dias úteis** (licenciamento automático) por **30/60 dias** (não automático), achar que o exame do PSI é feito por um Comitê (é pela **Conferência Ministerial**), ou confundir o teto de **3 órgãos** do licenciamento.
+
+> [!info]- Ponte
+> - [[#Restrições quantitativas: a proibição do art. XI e as exceções, inclusive balanço de pagamentos (GATT, arts. XI e XII)]]: o uso excepcional do licenciamento não automático para administrar quotas permitidas no GATT.
+> - [[#Acordo TBT: centros de informação, assistência técnica, tratamento especial (PED), Comitê TBT, controvérsias e reservas (arts. 10 a 15 e Anexo 2)]]: comparação direta entre os exames periódicos e a vedação de reservas sem consentimento dos demais Membros.
+
+### Acordo sobre a Facilitação do Comércio (AFC): objetivos, transparência, soluções antecipadas, recursos, imparcialidade e taxas/penalidades (arts. 1º a 6º)
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+- **Marco e propósito (p. 63–64):** **primeiro acordo multilateral celebrado pela OMC desde 1995**; adotado em Bali (dez/2013), entrou em vigor em <mark>22/02/2017</mark> (com 112 dos 164 membros); promulgado no Brasil pelo **Decreto 9.326/2018**. Visa esclarecer e aperfeiçoar os <mark>arts. V, VIII e X do GATT 1994</mark> (liberdade de trânsito, taxas/formalidades e publicação/administração) para agilizar a circulação, a liberação e o despacho aduaneiro de bens, inclusive em trânsito, e reduzir burocracia.
+- **Art. 1º — Publicação, internet e centros de informação (p. 64–66):** publicar imediatamente, de forma não discriminatória e acessível, 10 itens-chave (procedimentos e formulários; alíquotas aplicadas; taxas e encargos; classificação e valoração; regras de origem; restrições/proibições; penalidades; recursos/revisões; acordos comerciais; gestão de quotas tarifárias). Disponibilizar pela **internet** a descrição prática (sempre que viável em um dos idiomas oficiais da OMC), formulários e contatos dos **centros de informação** (inclusive regionais em uniões aduaneiras; incentivo à gratuidade — se cobrados, limitados ao custo aproximado). Não obriga publicar em outro idioma salvo o item 2.2.
+- **Art. 2º — Comentários prévios, publicação antecipada e consultas (p. 66–67):** dar oportunidade de comentários e publicar leis/regulamentos de aplicação geral antes da entrada em vigor — **excluídas** (2.1.3) alterações de alíquotas tarifárias, medidas mitigatórias, medidas cuja eficácia seria prejudicada, medidas urgentes e alterações menores. Estabelecer consultas regulares entre órgãos de fronteira e operadores.
+- **Art. 3º — Soluções antecipadas (p. 67–69):** decisão **escrita** emitida **antes da importação** em prazo pré-determinado:
+  - **Escopo obrigatório (3.9, a):** <mark>classificação tarifária</mark> e <mark>origem do bem</mark>. **Escopo incentivado (3.9, b):** métodos de valoração aduaneira, requisitos de isenção/redução, quotas e outras matérias.
+  - **Vinculação e revogação (3.4 e 3.5):** **vinculante para o Membro** em relação ao requerente (pode ser vinculante também para o requerente). Revogação/modificação/invalidação **com efeito retroativo** só é permitida se a decisão baseou-se em <mark>informações incompletas, incorretas, falsas ou que induzam a erro</mark>. Recusa permitida se a questão estiver pendente ou já decidida em órgão governamental ou tribunal (3.2). Requerente tem direito a **revisão** (3.7).
+- **Art. 4º — Procedimentos de recurso ou revisão (p. 69–70):** contra decisão administrativa da Aduana, direito a recurso/revisão **administrativo** (autoridade superior ou independente) **e/ou judicial** (a lei interna pode exigir iniciar a via administrativa antes da judicial, 4.2); informar razões da decisão; demora injustificada ou fora do prazo legal garante direito a novo recurso; incentivo a estender a outros órgãos de fronteira.
+- **Art. 5º — Imparcialidade, retenção e segundo teste (p. 70):** notificações de controles/inspeções reforçadas (alimentos, bebidas, rações) baseadas em risco, restritas aos pontos pertinentes e revogadas imediatamente quando cessar a causa. Informar imediatamente o transportador ou importador em caso de **retenção** para inspeção (5.2). Possibilidade de **segundo teste** de amostra quando o primeiro for desfavorável (5.3).
+- **Art. 6º — Taxas, encargos e penalidades (p. 71–72):**
+  - **Taxas de processamento aduaneiro (6.1 e 6.2):** não abrange direitos aduaneiros nem tributos internos do art. III do GATT; exige publicação prévia e intervalo adequado (salvo urgência); limitadas ao <mark>custo aproximado dos serviços prestados</mark> (não precisam vincular-se a operação específica se estreitamente relacionadas ao processamento aduaneiro); revisão periódica para reduzir número e diversidade.
+  - **Penalidades aduaneiras (6.3):** impostas **unicamente sobre os responsáveis** pela infração; proporcionais ao grau e gravidade; evitar conflitos de interesse ou incentivos à aplicação excessiva; explicação por escrito da infração e da base legal; **revelação espontânea** antes da descoberta incentivada como atenuante (6.3.6); aplica-se também ao trânsito de passagem.
+
+> [!quote]- Texto literal: AFC, arts. 3.4, 3.5 e 3.9, a (PDF 13, p. 67–68 — só pelo PDF)
+> **Art. 3.4:** Quando um Membro revogar, modificar ou invalidar uma solução antecipada, este Membro notificará por escrito o requerente, expondo os fatos pertinentes e o fundamento para sua decisão. Um Membro só poderá revogar, modificar ou invalidar soluções antecipadas, com efeitos retroativos, se a decisão houver sido baseada em informações incompletas, incorretas, falsas ou que induzam a erro.
+> **Art. 3.5:** Uma solução antecipada emitida por um Membro será vinculante para tal Membro no que diz respeito ao requerente que a solicitou. O Membro poderá determinar que a solução antecipada seja vinculante também para o requerente.
+> **Art. 3.9 (a):** uma solução antecipada é uma decisão por escrito fornecida por um Membro a um requerente antes da importação de um bem abrangido pelo requerimento, que estabelece o tratamento que tal Membro concederá ao bem no momento da sua importação, em relação: (i) à classificação tarifária do bem; (ii) à origem do bem.
+
+> [!info]- Ponte
+> - [[#Transparência, câmbio, subvenções e indústria nascente (GATT, arts. X, XV, XVI e XVIII)]]: o art. X do GATT que o AFC esclarece e aperfeiçoa.
+> - [[P2 - Legislação Aduaneira#Consulta: legitimados, forma, objeto e efeitos (Decreto 70.235, arts. 46 a 51; RA, art. 790, §§ 2º e 3º; Lei 9.430, arts. 49 e 50)]]: o paralelo nacional das soluções antecipadas (consulta de classificação fiscal e legislação aduaneira na RFB).
+
+### AFC: liberação e despacho aduaneiro — processamento antecipado, gestão de risco, pós-despacho, operadores autorizados (OEA), remessas expressas e perecíveis (art. 7º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Os 9 pilares operacionais do art. 7º do AFC (p. 73–78):**
+  1. **Processamento antecipado (7.1):** permitir entrega antecipada de documentos e manifestos (inclusive eletrônicos) antes da chegada da carga para agilizar a liberação.
+  2. **Pagamento eletrônico (7.2):** opção de pagamento eletrônico de direitos, tributos e encargos aduaneiros.
+  3. **Separação entre liberação e determinação final dos tributos (7.3):** liberar bens antes da determinação final mediante **garantia** (fiança, depósito etc.) limitada ao montante final devido (podendo cobrir multas se houver infração) e liberada quando não mais necessária.
+  4. **Gestão de risco (7.4):** concentrar controles em cargas de <mark>alto risco</mark>, agilizar <mark>baixo risco</mark> (+ seleção aleatória), sem discriminação arbitrária ou restrição disfarçada (critérios: SH, natureza, origem, procedência, valor, histórico, modal).
+  5. **Auditoria pós-despacho (7.5):** seleção baseada em risco, condução transparente, notificação de resultados/razões, uso em processos administrativos ou judiciais e retroalimentação da gestão de risco.
+  6. **Tempo médio de liberação (7.6):** incentivo a calcular e publicar periodicamente (ex.: *Estudo sobre o Tempo de Liberação* da **OMA**).
+  7. **Operadores autorizados — base do OEA (7.7):** qualificação por critérios publicados (histórico de cumprimento, gestão de registros, solvência financeira, segurança da cadeia — sem discriminar PMEs). Deve conceder <mark>pelo menos 3 das 7 medidas</mark>: (a) menor documentação; (b) menos inspeções físicas; (c) liberação agilizada; (d) pagamento diferido; (e) garantias globais ou reduzidas; (f) declaração aduaneira única periódica; (g) despacho nas instalações do operador. Facultar negociação de **reconhecimento mútuo** (7.7.5).
+  8. **Remessas expressas (7.8):** ao menos para carga aérea sob controle aduaneiro; documentação mínima, liberação rápida e esforço para fixar limite *de minimis* sem cobrança de direitos (⚠️ não alcança tributos internos do art. III do GATT, como IVA e seletivos, 7.8.2.d).
+  9. **Bens perecíveis (7.9):** liberação no menor tempo possível (inclusive **fora do expediente** em casos excepcionais), prioridade em exames, armazenamento adequado (inclusive do importador aprovado) e comunicação escrita dos motivos em atraso significativo.
+
+> [!tip]- Lupa: o art. 7º do AFC e o DNA da Q48 (AFRFB 2023)
+> **A ideia em uma frase:** o AFC moderniza o despacho em 3 movimentos — **antes** (antecipado + solução antecipada), **na fronteira** (gestão de risco + OEA + separação da garantia + perecíveis) e **depois** (auditoria pós-despacho).
+> **O passo a passo:** associe cada expressão que a FGV usa em enunciado ao artigo certo: (1) "gerenciamento de riscos" → art. 7.4; (2) "coordenação entre órgãos de governo" → art. 8º; (3) "tecnologias e padrões internacionais / guichê único" → art. 10.3 e 10.4; (4) "operador autorizado" → art. 7.7 (mínimo **3 de 7** benefícios).
+> **O erro clássico:** achar que o limite *de minimis* das remessas expressas (art. 7.8.2.d) isenta também tributos internos como IVA/ICMS/IBS (o texto exclui expressamente tributos internos compatíveis com o art. III do GATT), ou exigir todos os 7 benefícios para o operador autorizado (basta pelo menos **3**).
+
+> [!info]- Ponte
+> - [[P2 - Legislação Aduaneira#Conferência aduaneira: finalidade, canais, locais e verificação (RA, arts. 564 a 569)]]: parametrização (canais verde/amarelo/vermelho/cinza) como expressão da gestão de risco do art. 7.4.
+> - [[P2 - Legislação Aduaneira#Tráfego postal e remessas internacionais (RA, art. 668)]]: o tratamento das remessas expressas/internacionais no Brasil.
+
+### AFC: cooperação de fronteira, guichê único, proibição de PSI/despachante obrigatório, regimes aduaneiros, trânsito e cooperação aduaneira (arts. 8º a 12)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Art. 8º — Cooperação entre órgãos de fronteira (p. 78):** (1) **interna** (autoridades/órgãos do próprio país cooperam e coordenam controles); (2) **externa** (com países de fronteira comum: alinhamento de dias úteis/horários, procedimentos, instalações comuns, controles conjuntos e ponto único de controle).
+- **Art. 9º — Circulação sob controle aduaneiro (p. 79):** permitir circulação de bens destinados à importação de uma unidade aduaneira de entrada para outra no território para liberação/despacho.
+- **Art. 10 — Formalidades de importação, exportação e trânsito (p. 79–83):**
+  - **Simplificação e cópias (10.1–10.2):** revisar formalidades para reduzir tempo/custo; aceitar cópias (inclusive se outro órgão nacional já tem o original); <mark>vedado exigir original ou cópia de declarações de exportação</mark> apresentadas à aduana do país exportador como requisito para importação (10.2.3).
+  - **Normas internacionais e Guichê Único (10.3–10.4):** usar normas internacionais; buscar estabelecer **Guichê Único** (ponto único de entrada de documentos — o já entregue ao guichê único não deve ser pedido de novo por órgão participante, salvo exceções urgentes/limitadas públicas).
+  - **Proibição de PSI para classificação e valoração (10.5):** <mark>Membros NÃO exigirão inspeção pré-embarque em relação à classificação tarifária e valoração aduaneira</mark> (incentivados a não criar novas exigências de outros tipos de PSI).
+    - **Ressalva de rodapé (p. 129):** o art. 10.5 refere-se às inspeções abrangidas pelo Acordo PSI e **não impede inspeções pré-embarque para fins sanitários e fitossanitários (SPS)**.
+  - **Uso de despachantes aduaneiros (10.6):** a partir da entrada em vigor do AFC, <mark>vedado introduzir o uso obrigatório de despachantes aduaneiros</mark> (quem já exige pode manter, com notificação e regras transparentes/objetivas de licenciamento).
+  - **Uniformidade, bens rejeitados e regimes especiais (10.7–10.9):** procedimentos uniformes no território (admitida diferenciação por risco, tipo de bem, modal, isenção ou SPS); **bens rejeitados** por SPS/TBT podem ser reembarcados/devolvidos ao exportador ou terceiro indicado; previsão de **admissão temporária**, **aperfeiçoamento ativo** (entrada desonerada p/ industrialização/processamento/reparo e posterior exportação) e **aperfeiçoamento passivo** (exportação temporária p/ industrialização/reparo e reimportação desonerada).
+- **Art. 11 — Liberdade de trânsito (p. 83–85):** sem encargos exceto taxas de transporte ou proporcionais às despesas administrativas/custo do serviço; proibidas restrições voluntárias; tratamento não menos favorável; infraestrutura separada incentivada; <mark>vedado aplicar regulamentos técnicos ou avaliação de conformidade do Acordo TBT a bens em trânsito</mark> (11.8); processamento antecipado; garantias globais/renováveis; **comboios aduaneiros ou acompanhamento fiscal** só em **riscos elevados** ou quando garantia não assegurar cumprimento (11.15); incentivo a nomear **coordenador nacional de trânsito** (11.17).
+- **Art. 12 — Cooperação aduaneira / troca de informações (p. 85–89):** troca a pedido escrito em casos concretos com **dúvida razoável** sobre veracidade/exatidão de declaração, **após verificação prévia** pelo solicitante; estrito **sigilo** (mesmo nível do solicitado; uso exclusivo para a finalidade declarada; sem autorização escrita não se divulga nem se usa em processo criminal/judicial se exigido compromisso); resposta na medida do possível em <mark>90 dias</mark> (12.6.1, e), abrangendo declaração + fatura comercial, romaneio, certificado de origem e conhecimento de carga. Possibilidade de adiamento/recusa (12.7), reciprocidade (12.8) e limitações (não obriga iniciar investigações, traduzir, mudar formato ou período de guarda, 12.10); violação de sigilo permite suspender cooperação (12.11).
+
+> [!tip]- Lupa: as 4 proibições literais dos arts. 10 e 11 do AFC
+> **A ideia em uma frase:** o AFC não é só "boas intenções" — nos arts. 10 e 11 há **4 proibições duras** que caem como pegadinha literal.
+> **O passo a passo:** (1) **Não exigir declaração de exportação** entregue ao país exportador como requisito para importar (10.2.3); (2) **Não exigir PSI para classificação tarifária e valoração aduaneira** (10.5.1 — note que o Acordo PSI de 1994 permitia, mas o AFC de 2017 baniu essas duas finalidades!); (3) **Não introduzir obrigatoriedade nova de despachante aduaneiro** (10.6.1 — cláusula de *standstill*); (4) **Não aplicar regulamentos técnicos nem avaliação de conformidade do TBT a bens em trânsito** (11.8).
+> **O erro clássico:** dizer que o AFC **extinguiu** o uso obrigatório de despachantes aduaneiros em todos os países (ele proíbe **introduzir** nova obrigatoriedade), ou dizer que o AFC baniu **toda** inspeção pré-embarque (baniu para **classificação tarifária e valoração aduaneira**).
+
+> [!info]- Ponte
+> - [[P2 - Legislação Aduaneira#Siscomex e Portal Único: conceito, gestão, anuentes e o Novo Processo de Importação (Decreto 660/1992, arts. 2º, 3º, 4º e 9º-A)]]: o Portal Único Siscomex como concretização do Guichê Único (art. 10.4).
+> - [[#Acordo sobre Inspeção Pré-Embarque (PSI): conceito, obrigações dos Membros usuários e verificação de preços (arts. 1º e 2º)]]: contraste direto entre o PSI (1994) e a vedação do art. 10.5 do AFC.
+
+### AFC: Seção II — Tratamento Especial e Diferenciado (Categorias A, B e C, alerta antecipado, Grupo de Peritos e carência no OSC) (arts. 13 a 22)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Princípio (art. 13, p. 89):** a implementação da Seção I (arts. 1º–12) por **PEDs** e **PMDRs** vincula-se à sua **capacidade de implementação** — enquanto faltar capacidade, a implementação não será exigida. Cada PED e PMDR **autodesigna individualmente** suas disciplinas nas **3 Categorias** (art. 14, p. 90):
+
+| Categoria / Mecanismo | Regra geral | PED (País em Desenvolvimento) | PMDR (Menor Desenv. Relativo) |
+| --- | --- | --- | --- |
+| **Categoria A** (art. 14–15) | Implementação imediata (sem transição) | Na **entrada em vigor** do AFC | Em até **1 ano** após a entrada em vigor |
+| **Categoria B** (art. 14, 16) | Após **período de transição** (sem assistência externa) | Notifica lista/datas indicativas na vigência; datas definitivas em **1 ano** | Notifica lista em **1 ano**; confirma/datas definitivas em **+2 anos** |
+| **Categoria C** (art. 14, 16) | Após transição **+ assistência e capacitação** | Notifica lista/necessidades na vigência; arranjos em **1 ano**; datas definitivas em **+18 meses** | Lista em **1 ano**; necessidades em **+1 ano**; arranjos/indicativas em **+2 anos**; definitivas em **+18 meses** |
+| **Alerta antecipado** (art. 17.1) | Aviso ao Comitê antes do vencimento da data definitiva | Até <mark>120 dias</mark> antes | Até <mark>90 dias</mark> antes |
+| **Prorrogação automática** (art. 17.2) | Direito sem ação suplementar do Comitê | Até <mark>18 meses</mark> | Até <mark>3 anos</mark> |
+| **Carência no OSC** (art. 20) | Inaplicabilidade dos arts. XXII/XXIII GATT e ESC | Cat. A: <mark>2 anos</mark> da vigência | Cat. A: <mark>6 anos</mark> da vigência; Cat. B ou C: <mark>8 anos</mark> da implementação |
+
+- **Incapacidade persistente na Categoria C e Grupo de Peritos (art. 18, p. 94–95):** se o PED/PMDR continuar sem capacidade para Cat. C, notifica o Comitê → Comitê cria **Grupo de Peritos** em até **60 dias** (**5 indivíduos independentes** equilibrados entre PEDs e desenvolvidos; ao menos 1 de PMDR se o caso envolver PMDR; se não houver consenso em 20 dias, o Diretor-Geral decide) → recomendação em **120 dias**. Durante o rito, o ESC fica suspenso (para PED: até a 1ª reunião do Comitê após a recomendação; para PMDR: até decisão do Comitê ou **24 meses**, o que ocorrer primeiro).
+- **Transferência entre Categorias B e C (art. 19, p. 95–96):** permitida por notificação ao Comitê (de B → C exige informar assistência necessária; para PMDR, nova data > **4 anos** após a data original de B exige aprovação do Comitê).
+- **Assistência e relatórios de doadores (arts. 21 e 22, p. 97–99):** doadores facilitam assistência/capacitação em termos acordados (Comitê realiza ≥ **1 sessão específica/ano**); doadores reportam **anualmente** montantes desembolsados nos últimos 12 meses e empenhados para os próximos 12 meses.
+
+> [!info]- Ponte
+> - [[#Acordo TBT: centros de informação, assistência técnica, tratamento especial (PED), Comitê TBT, controvérsias e reservas (arts. 10 a 15 e Anexo 2)]]: enquanto o TBT prevê exceções pontuais pelo Comitê (art. 12.8), o AFC inovou com autodesignação em Categorias A/B/C e carência no OSC.
+
+### AFC: Seção III — Comitê de Facilitação, Comitê Nacional, disposições finais, OSC e reservas (arts. 23 e 24)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Comitê de Facilitação do Comércio (art. 23.1, p. 99–100):** aberto a todos os Membros, elege presidente, reúne-se ao menos <mark>1× ao ano</mark>; articulação estreita com a **OMA** e outras organizações; examina funcionamento e implementação <mark>4 anos após a entrada em vigor</mark> e periodicamente a partir de então (23.1.6).
+- **Comitê Nacional de Facilitação do Comércio (art. 23.2, p. 100):** cada Membro **estabelecerá e/ou manterá** um Comitê Nacional (ou designará mecanismo existente) para coordenação nacional e implementação do AFC.
+- **Disposições finais (art. 24, p. 100–101):** todas as disposições são **vinculantes** para todos os Membros (24.2); abordagens regionais em uniões aduaneiras admitidas (24.5); **não limita** o GATT 1994 nem menoscaba TBT ou SPS (24.6); exceções/isenções do GATT aplicam-se (24.7); consultas e controvérsias sob arts. XXII/XXIII do GATT e ESC, salvo regra expressa em contrário (como o art. 20) (24.8); <mark>vedadas reservas sem consentimento dos demais Membros</mark> (24.9); anexos das Categorias A, B e C são parte integrante do Acordo (24.10–24.11).
+
+> [!info]- Ponte
+> - [[#Acordo sobre Procedimentos para o Licenciamento de Importações: licenciamento automático × não automático, Comitê, notificações e exame (arts. 2º a 8º)]]: comparação dos prazos de revisão dos 4 acordos — TBT (anual + 3 anos), PSI (3 anos, Conferência Ministerial), Licenciamento (2 anos) e AFC (4 anos + periodicamente).
 
 ## Logística internacional
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]

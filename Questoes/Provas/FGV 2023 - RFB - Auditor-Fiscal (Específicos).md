@@ -978,8 +978,8 @@
 > > **(A)** Simplificar procedimentos, coordenar órgãos e usar <mark style="background:#fff88f">gestão de riscos</mark> são objetivos do Acordo sobre Facilitação do Comércio. **(B)** trata de normas técnicas; **(C)** é o acordo geral; **(D)** é a estrutura do Mercosul; **(E)** é a valoração aduaneira.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Comércio Internacional#GATT e OMC]] — marcado (tracker `[prova:: N]`; nota em esqueleto)
-> > **Fonte:** resolução própria (Acordo sobre Facilitação do Comércio, OMC); nota em esqueleto
+> > [[P2 - Comércio Internacional#Acordo sobre a Facilitação do Comércio (AFC): objetivos, transparência, soluções antecipadas, recursos, imparcialidade e taxas/penalidades (arts. 1º a 6º)]] e lupa em [[P2 - Comércio Internacional#AFC: liberação e despacho aduaneiro — processamento antecipado, gestão de risco, pós-despacho, operadores autorizados (OEA), remessas expressas e perecíveis (art. 7º)]] — marcado (`[prova:: 1]`)
+> > **Fonte:** [[P2 - Comércio Internacional#Barreiras técnicas ao comércio]] (AFC, Decreto 9.326/2018; PDF 13, p. 63–89 — só pelo PDF)
 
 ### Q49
 
