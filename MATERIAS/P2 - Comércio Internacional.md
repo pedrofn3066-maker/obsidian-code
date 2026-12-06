@@ -24,7 +24,115 @@ status: esqueleto
 
 ## Fundamentos econômicos do comércio internacional
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
-- Ficha RFB/FGV (`nao-lido`): [[01 - Fundamentos Econômicos e Teorias do Comércio Internacional]]
+- Ficha RFB/FGV (`fichado` em 06/12/2026, lote único): [[01 - Fundamentos Econômicos e Teorias do Comércio Internacional]]
+
+> [!info] Fonte e data do texto
+> **Lastro:** Profs. Celso Natale, Ricardo Campanario, Ricardo Vale e Felipe Luccas, *Comércio Internacional para Receita Federal (Auditor Fiscal)*, aula 1 (Estratégia, PDF de 52 págs: `inbox/RFB/Comercio-Internacional/1. Fundamentos Econômicos de Comérci.pdf`). **Lote único (06/12/2026):** `1.1` Introdução (p. 3–5), `1.2` Teorias Clássicas (p. 5–16), `1.3` Teorema de Heckscher-Ohlin (p. 30–32), `1.4` Novas Teorias do Comércio Internacional (p. 40–45) e 53 questões únicas comentadas (1 FGV, 4 ESAF, 10 CEBRASPE, 6 SELECON, 2 CESGRANRIO, 1 FCC, 1 COSEAC UFF, 1 IDHTEC, 14 Adaptadas, 13 Inéditas).
+> **Observação de fonte:** conteúdo estritamente econômico-doutrinário (Smith, Ricardo, Heckscher-Ohlin, Krugman e Linder — `só pelo PDF`, sem lei seca pendente).
+
+> [!example]- Cobrado em prova
+> - **FGV 2014, Prefeitura de Cuiabá (Auditor Fiscal Tributário):** indústria chinesa de calçados com **mão de obra mais produtiva** e **menor custo de oportunidade** possui, respectivamente, **vantagem absoluta** (por ter maior produtividade do trabalho / menor custo) e **vantagem comparativa** (por ter menor custo de oportunidade) (certa, D; distratores trocam os dois conceitos) → [[#Teoria das Vantagens Comparativas (David Ricardo): custo de oportunidade, produtividade relativa × salário relativo e limites]].
+> - **Introdução e Teorias Clássicas (`1.1` + `1.2` + `1.2.1` — 25 questões: FGV 2014, CNU/CESGRANRIO 2024, ESAF 2000/2012, CEBRASPE 2008/2013/2015/2016/2018, SELECON 2021 ×2, CESGRANRIO 2009, IDHTEC 2019, Adaptadas/Inéditas):** comércio internacional abrange **bens e serviços**; 2 motivos de Krugman = diferenças + ganhos de escala; **Adam Smith** (*Riqueza das Nações*, 1776) = **Vantagens Absolutas** (menor custo unitário de produção — não explica comércio se um país for mais eficiente em tudo — AFRF 2000 ×2, IDHTEC 2019, CEBRASPE 2015); **David Ricardo** (1817) = **Vantagens Comparativas** (modelo de **único fator — trabalho**, pressupõe **concorrência perfeita** [CNU 2024], ignora demanda e economias de escala [CEBRASPE 2008], demonstra ganhos mútuos **mesmo quando um país tem vantagem absoluta em todos os bens** — ESAF 2000/2012, CEBRASPE 2013/2018, SELECON 2021 ×2, CESGRANRIO 2009); vantagem comparativa é em **produtos** (não em fatores — CEBRASPE 2016 IRBR); vantagem de custo ocorre quando **produtividade relativa > salário relativo** → [[#Fundamentos do comércio internacional, Mercantilismo e Teoria das Vantagens Absolutas (Adam Smith)]], [[#Teoria das Vantagens Comparativas (David Ricardo): custo de oportunidade, produtividade relativa × salário relativo e limites]].
+> - **Teorema de Heckscher-Ohlin (`1.3` + `1.3.1` — 16 questões: ESAF 2000, FCC 2018, CEBRASPE 2013, SELECON 2021 ×3, COSEAC UFF 2018, Adaptadas/Inéditas):** também chamado **Teoria da Proporção dos Fatores** (FCC 2018) e **teoria neoclássica** (CEBRASPE 2013); especialização deriva da **abundância/oferta relativa dos fatores de produção** (não só produtividade do trabalho como Ricardo — ESAF 2000, AFRF 2002.2, ACE 2012 ×2, SELECON 2021: Brasil = trabalho/terra, Japão = capital); há comércio mesmo se um país tiver maior dotação absoluta em todos os fatores; assume **tecnologia constante** (não diferenças tecnológicas!) → [[#Teorema de Heckscher-Ohlin (Teoria Neoclássica / Proporção dos Fatores): abundância relativa e críticas]].
+> - **Novas Teorias (`1.4` + `1.4.1` — 12 questões: ESAF 2000, CEBRASPE 2008/2018, SELECON 2021, ACE 2012 ×5, Inéditas):** **economias de escala (Krugman)** explicam comércio entre países de estruturas produtivas semelhantes, gerando especialização em variedade limitada com **redução de preços** e **aumento** da oferta/comércio (SELECON 2021, ACE 2012 ×2) e predomínio expressivo do **comércio intraindústria** (não interindústria — CEBRASPE 2018 ABIN); **hipótese de Linder** explica **manufaturados** (primários ficam com H-O) pela semelhança de demanda / **renda *per capita*** (CEBRASPE 2008 MDIC); **concorrência monopolística** gera ganhos de escala, **maior diversidade** de bens e comércio intraindústria (país exporta e importa manufaturados, **não** produz todos os bens — ESAF 2000, ACE 2012 ×2) → [[#Novas teorias do comércio internacional: economias de escala (Krugman), comércio intraindústria/intrafirma, hipótese de Linder e concorrência monopolística]].
+
+### Fundamentos do comércio internacional, Mercantilismo e Teoria das Vantagens Absolutas (Adam Smith)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Escopo e fundamentos (`1.1`, p. 3–4, `só pelo PDF`):** o comércio internacional compreende toda circulação de **bens e serviços** entre fronteiras (compra e venda, aluguel, *leasing*, doação, financiamento, consignação).
+  - **2 motivos básicos (Paul Krugman):** *(1)* **diferenças entre países** (especialização no que fazem melhor); e *(2)* **economias de escala** (produção em maior escala e mais eficiente pela especialização).
+  - **Economia política da política comercial (Krugman):** governos enfrentam o dilema entre proteger a indústria nacional e beneficiar consumidores com produtos mais baratos; para Krugman, <mark>conflitos de interesses DENTRO das nações impactam mais a política comercial do que conflitos ENTRE nações</mark> (peso do *lobby* setorial).
+- **Mercantilismo × Livre-Cambismo (`1.2`, p. 6–7):**
+  - **Mercantilismo (séc. XV–XVIII):** Estado protecionista e intervencionista; riqueza medida pelo **acúmulo de metais preciosos (ouro e prata)** e por **superávits na balança comercial** (`X > M`).
+  - **Pensamento liberal / livre-cambismo:** inaugurado por **David Hume** (*Da Balança Comercial*, 1758) e **Adam Smith** (*A Riqueza das Nações*, **1776**) — mercados autorregulam-se ("mão invisível"), fonte da riqueza é o **trabalho** e o comércio livre promove divisão internacional do trabalho mais eficiente. Papel do Estado em Smith: preservar justiça, defesa nacional, impedir monopólios e realizar atividades essenciais sem interesse privado.
+- **Teoria das Vantagens Absolutas — Adam Smith (p. 7–9):**
+  - **Núcleo:** cada país deve se especializar e exportar os bens que produz com <mark>maior eficiência absoluta (menor custo unitário / menor quantidade de trabalho por unidade)</mark>, trocando o excedente e aumentando o bem-estar global.
+  - **2 limites críticos:** *(i)* **não explica** o comércio quando um país possui vantagem absoluta na produção de **todos** os bens; *(ii)* considera o **trabalho** como único fator determinante do custo (ignora capital, matéria-prima, terra).
+
+> [!abstract] Pontes
+> - [[04 - Livre Comércio, Vantagem Comparativa e Eficiência nas Trocas]]: abordagem de Economia e Finanças Públicas sobre ganhos do comércio e eficiência.
+> - [[#GATT e OMC]]: institucionalização multilateral do livre-cambismo no pós-guerra.
+
+### Teoria das Vantagens Comparativas (David Ricardo): custo de oportunidade, produtividade relativa × salário relativo e limites
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Teoria das Vantagens Comparativas / Custos Comparados — David Ricardo, 1817 (`1.2`, p. 10–15, `só pelo PDF`):**
+  - **Grande mérito:** demonstrou que o comércio internacional é **mutuamente vantajoso mesmo quando um país tem vantagem absoluta na produção de TODOS os bens**.
+  - **Critério:** cada país especializa-se e exporta os bens em que possui <mark>menor custo de oportunidade relativo</mark> (maior eficiência relativa) e importa aqueles em que é comparativamente menos eficiente. *(Obs.: vantagem comparativa refere-se a **produtos**, não a fatores de produção — CEBRASPE 2016.)*
+  - **Pressupostos do modelo ricardiano:** **modelo de único fator** (apenas a produtividade do **trabalho** — sem lucro, trabalhador recebe o valor de sua produção), **retornos constantes de escala** e **concorrência perfeita em todos os mercados** (`CNU 2024`).
+- **Salários relativos × Produtividade relativa (Krugman — p. 13–14):**
+  - **Salário relativo:** salário/hora do país A ÷ salário/hora do país B.
+  - **Produtividade relativa:** produção/hora do país A ÷ produção/hora do país B.
+  - **Regra de ouro:** <mark>um país tem vantagem de custo sempre que sua produtividade relativa for MAIOR que seu salário relativo</mark>. Mesmo com salário e produtividade menores, o país menos produtivo eleva o salário real de seus trabalhadores com a especialização e o comércio.
+- **5 limites / projeções equivocadas do modelo ricardiano (Krugman — p. 14):**
+  1. Prevê grau extremo de especialização (inexistente na prática);
+  2. Ignora efeitos distributivos internos (desigualdade entre setores);
+  3. Pressupõe concorrência perfeita em todos os mercados;
+  4. Ignora diferenças nas **dotações de recursos/fatores** entre países (só introduzidas por Heckscher-Ohlin);
+  5. Ignora **economias de escala** (retornos crescentes são causa independente tão fundamental quanto a vantagem comparativa).
+
+> [!tip] Lupa — Como resolver qualquer questão numérica de Vantagem Absoluta × Comparativa (padrão FGV/CESGRANRIO)
+> - **Ideia em uma frase:** **vantagem absoluta** olha quem gasta menos tempo/produz mais por hora (**produtividade**); **vantagem comparativa** olha de quanto do *outro bem* cada país abre mão (**menor custo de oportunidade**).
+> - **Passo a passo (exemplo clássico Brasil × Inglaterra, p. 10–14):**
+>   1. **Produtividade/hora:** Brasil = `1 sapato` ou `2 bolsas`; Inglaterra = `6 sapatos` ou `3 bolsas` → Inglaterra tem **vantagem absoluta em ambos**!
+>   2. **Calcule o custo de oportunidade de cada bem (quanto de Y você deixa de fazer para fazer 1 de X):**
+>      - **1 sapato:** Brasil abre mão de `2 bolsas` (`2/1`); Inglaterra abre mão de `0,5 bolsa` (`3/6`) → **menor custo = Inglaterra** → Inglaterra especializa em **sapatos**!
+>      - **1 bolsa:** Brasil abre mão de `0,5 sapato` (`1/2`); Inglaterra abre mão de `2 sapatos` (`6/3`) → **menor custo = Brasil** → Brasil especializa em **bolsas**!
+>   3. **Confira produtividade relativa × salário relativo (com preço = US$ 10):** salário Brasil = US$ 20/h, Inglaterra = US$ 60/h → salário relativo do Brasil = `1/3`; produtividade relativa do Brasil em bolsas = `2/3` (`2/3 > 1/3` → Brasil tem vantagem de custo em bolsas!).
+> - **Erro clássico (`FGV 2014`):** inverter os pares dizendo que vantagem absoluta vem do menor custo de oportunidade e comparativa da maior produtividade — é exatamente o **oposto**!
+
+> [!abstract] Pontes
+> - [[04 - Livre Comércio, Vantagem Comparativa e Eficiência nas Trocas]]: desenvolvimento formal em Economia.
+
+### Teorema de Heckscher-Ohlin (Teoria Neoclássica / Proporção dos Fatores): abundância relativa e críticas
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Teorema de Heckscher-Ohlin — Teoria Neoclássica / Teoria da Proporção dos Fatores (`1.3`, p. 30–31, `só pelo PDF`):**
+  - Elaborado pelos economistas suecos **Eli Heckscher** e **Bertil Ohlin** (*Comércio Inter-regional e Internacional*).
+  - **Relação com Ricardo:** <mark>complementa (NÃO nega!) a Teoria das Vantagens Comparativas</mark>, explicando **a origem** das diferenças de custos relativos.
+  - **Múltiplos fatores:** supera o modelo de fator único (trabalho) de Smith e Ricardo, incorporando **terra, capital, trabalho e recursos minerais**.
+  - **Tese central:** <mark>cada país especializa-se e exporta bens intensivos no fator de produção RELATIVAMENTE abundante em seu território</mark> (e importa bens intensivos no fator relativamente escasso) — ex.: Brasil exporta soja (intensivo em terra) ou bens intensivos em trabalho; Alemanha/Japão exportam bens de alta tecnologia (intensivos em capital). Ao trocar bens, os países trocam indiretamente fatores de produção.
+  - **Abundância relativa (oferta relativa):** existe comércio **mesmo quando um país tem maior dotação absoluta em TODOS os fatores de produção**!
+- **3 críticas ao modelo Heckscher-Ohlin (p. 31):**
+  1. Assume **tecnologia constante** (idêntica entre todos os países — não atribui comércio a diferenças tecnológicas!);
+  2. Não considera **economias de escala**;
+  3. Ignora a **mobilidade internacional** dos fatores capital e tecnologia (e, por exigir dotações diferentes, não explica o comércio intenso entre países de estruturas produtivas semelhantes).
+
+> [!abstract] Pontes
+> - [[#Integração comercial: zona de preferência, área de livre comércio, união aduaneira]]: criação e desvio de comércio em blocos regionais.
+
+### Novas teorias do comércio internacional: economias de escala (Krugman), comércio intraindústria/intrafirma, hipótese de Linder e concorrência monopolística
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Por que surgiram (`1.4`, p. 40–44, `só pelo PDF`):** explicam o intenso fluxo comercial observado na prática entre **países desenvolvidos / com estruturas produtivas e dotações de fatores semelhantes** (fenômeno inexplicável por Heckscher-Ohlin).
+- **1) Economias de escala via especialização (Paul Krugman — p. 40–41):**
+  - **Conceito:** ganhos de escala (retornos crescentes) ocorrem quando o aumento dos fatores gera aumento **mais que proporcional** da produção (custo marginal decrescente → **redução de preços**, aumento da oferta e das possibilidades de comércio).
+  - Permitem comércio **mesmo entre países com dotações idênticas de fatores**, pois cada país especializa-se numa **variedade limitada** de produtos para ganhar escala.
+  - Geram dois padrões típicos:
+    - **Comércio intraindústria:** troca de bens similares com diferenciação dentro do **mesmo setor industrial** (ex.: país A produz carros de luxo e importa populares de B; parcela expressiva do comércio mundial);
+    - **Comércio intrafirma:** multinacional fragmenta sua própria cadeia produtiva em diversos países (ex.: componentes da Apple produzidos em diferentes países).
+- **2) Teoria dos Gostos dos Consumidores / Hipótese de Linder (p. 41–42):**
+  - **Lógica ("a demanda cria a oferta"):** preferências dos consumidores — condicionadas pelo **nível de renda *per capita*** — induzem indústrias locais para atender o mercado interno; depois essas indústrias exportam para países com **demanda / renda semelhantes** → <mark>quanto mais semelhante o nível de renda e a estrutura de demanda, maior o volume de comércio</mark> (explica alto comércio entre países ricos e comércio intraindústria).
+  - ⚠️ **Limite de prova:** aplica-se **somente a bens manufaturados (industrializados)** — o comércio de **produtos agrícolas/primários** continua explicado pelo modelo de **Heckscher-Ohlin**.
+- **3) Modelo de Concorrência Monopolística (p. 42–44):**
+  - **Estrutura (concorrência imperfeita):** grande número de vendedores + **diferenciação do produto** (cada empresa detém o monopólio da sua marca/modelo — ex.: iPhone × Samsung, Civic × Accord).
+  - **Efeitos no comércio internacional:** combina diferenciação + especialização por modelos em países distintos para obter **economias de escala** → <mark>aumenta a diversidade de bens disponíveis e alimenta o comércio intraindústria</mark> (cada país exporta **e** importa manufaturados ao mesmo tempo; nenhum país produz todos os modelos).
+
+> [!tip] Lupa — Quadro comparativo das 4 escolas (como nunca confundir autores e pressupostos)
+> - **Ideia em uma frase:** cada escola resolve o "furo" deixado pela anterior — de 1 fator absoluto → 1 fator relativo → vários fatores → países iguais com escala/demanda/marca.
+> - **Passo a passo (confronto direto):**
+>
+> | Escola / Autor | Motor do comércio | Fatores / Mercado | O que NÃO explica |
+> |---|---|---|---|
+> | **Vantagens Absolutas** (Adam Smith, 1776) | Menor custo absoluto / maior produtividade do trabalho | 1 fator (trabalho); concorrência perfeita | Comércio quando 1 país é melhor em tudo |
+> | **Vantagens Comparativas** (David Ricardo, 1817) | Menor **custo de oportunidade** relativo | 1 fator (trabalho); retornos constantes; concorrência perfeita | Origem das vantagens, dotações múltiplas e ganhos de escala |
+> | **Heckscher-Ohlin** (Neoclássica / Proporção dos Fatores) | **Abundância relativa** de fatores (terra, capital, trabalho) | Múltiplos fatores; **tecnologia constante** | Comércio intenso entre países semelhantes e diferenças tecnológicas |
+> | **Novas Teorias** (Krugman, Linder, Concorrência Monopolística) | **Economias de escala**, semelhança de **renda/demanda** (Linder — só manufaturados) e **diferenciação de produto** | Retornos crescentes; **concorrência imperfeita**; comércio **intraindústria** e **intrafirma** | Linder não explica bens primários/agrícolas (ficam com H-O) |
+>
+> - **Erro clássico:** atribuir "diferenças tecnológicas" ou "economias de escala" a Heckscher-Ohlin (H-O assume tecnologia constante e ignora escala!), ou dizer que Linder explica produtos agrícolas (só manufaturados!), ou que concorrência monopolística *reduz* variedade/comércio (ela **aumenta** ambos!).
+
+> [!abstract] Pontes
+> - [[#Logística internacional]]: gestão global da cadeia de suprimentos (*supply chain*) viabilizando o comércio intrafirma.
 
 ## GATT e OMC
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
