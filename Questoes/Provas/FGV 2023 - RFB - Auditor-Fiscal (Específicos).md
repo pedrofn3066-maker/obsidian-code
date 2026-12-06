@@ -382,8 +382,8 @@
 > > **(B)** O equilíbrio financeiro e atuarial é <mark style="background:#fff88f">comando ao legislador</mark>, que direciona e limita mudanças no plano de benefícios. **(A)** majora por decreto; **(C)** exclui a assistência; **(D)** inventa majoração automática; **(E)** confunde equilíbrio com universalidade irrestrita.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Direito Previdenciário#Seguridade social: aspectos teóricos e conceituais]] — marcado (tracker `[prova:: N]`; nota em esqueleto)
-> > **Fonte:** resolução própria (CF, arts. 195, § 5º, e 201); nota em esqueleto
+> > [[P2 - Direito Previdenciário#Tripé da Seguridade: Saúde, Assistência Social e Previdência Social (CF, arts. 196 a 204)]] · [[P2 - Direito Previdenciário#Anterioridade nonagesimal, evolução histórica (Q20 RFB) e mapa de cobrança (FGV 2023 + 123 questões do PDF 1)]] — coberto na Nota 01 (`fichado` em 06/12/2026)
+> > **Fonte:** CF/1988, arts. 195, § 5º, e 201 (Planalto local) + Nota 01 de [[P2 - Direito Previdenciário]]
 
 ### Q20
 
@@ -402,8 +402,8 @@
 > > **(A)** Só I: a Lei Eloy Chaves é o marco, mas <mark style="background:#fff88f">não foi a primeira norma de amparo</mark>. II erra porque as CAPs foram absorvidas pelos IAPs décadas antes do INSS; III erra porque a lei era dos ferroviários, não da indústria têxtil.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Direito Previdenciário#Seguridade social: aspectos teóricos e conceituais]] — marcado (tracker `[prova:: N]`; nota em esqueleto)
-> > **Fonte:** resolução própria (histórico da previdência; material do curso em pdf-md); nota em esqueleto
+> > [[P2 - Direito Previdenciário#Anterioridade nonagesimal, evolução histórica (Q20 RFB) e mapa de cobrança (FGV 2023 + 123 questões do PDF 1)]] — registrado com lastro direto na prova (⚠️ nenhum dos 8 PDFs de Previdenciário aborda evolução histórica/Lei Eloy Chaves; Nota 01 `fichado` em 06/12/2026)
+> > **Fonte:** resolução própria + alerta de lacuna do pacote na Nota 01 de [[P2 - Direito Previdenciário]]
 
 ### Q21
 
