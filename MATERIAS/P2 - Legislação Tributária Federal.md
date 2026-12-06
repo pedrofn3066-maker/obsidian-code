@@ -3199,19 +3199,28 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 
 ## IRPJ
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-- Fichas RFB/FGV: [[04 - IRPJ - Contribuintes, Lucro Real, Presumido e Arbitrado]] (`em-andamento`, PDF 9 gravado em 06/12/2026) · [[05 - IRPJ - Preço de Transferência, MEP, Lucros no Exterior, Ganho de Capital e Reorganizações]] (`nao-lido`)
+- Fichas RFB/FGV: [[04 - IRPJ - Contribuintes, Lucro Real, Presumido e Arbitrado]] (`fichado` em 06/12/2026, PDFs 9 a 11) · [[05 - IRPJ - Preço de Transferência, MEP, Lucros no Exterior, Ganho de Capital e Reorganizações]] (`nao-lido`)
 
 > [!info]- Fonte do bloco
-> **Lastro:** *IRPJ – Parte 1* (`9. IRPJ – Parte 1.pdf`, 56 págs., gravado em 06/12/2026) e *IRPJ – Parte 2* (`10. IRPJ – Parte 2.pdf`, 124 págs., lotes A, p. 3–42, e B, p. 42–98, gravados em 06/12/2026), Estratégia, Prof. Fábio Dutra, páginas citadas (nos headings do PDF 10, as páginas são as dele). PDF 11 ainda não absorvido.
-> **Texto literal:** **RIR/2018 (Decreto 9.580/2018)** (arts. 158 a 162, 167, 174, 178 a 203, 505, 831 e 861) e **LC 214/2025** (art. 59, § 5º, na redação da LC 227/2026); do PDF 10, **RIR/2018** (arts. 209, 210, 217, 232, 257 a 261, 285, 311 a 324, 330 a 332, 336, 337, 480, 484, 499, 503, 579 a 585, 623, 624, 730, 901 e 902; do lote B, 208, 218 a 222, 227, 262, 264, 265, 271, 274, 275, 277, 278, 284, 286, 287, 301 a 310, 339 a 344, 347, 352 a 355, 357, 361, 362, 368 a 376, 380, 382 a 387, 397 a 410, 412, 413, 415, 416, 526 a 532, 566, 567 e 1.025) e **Lei 9.249/1995** (arts. 21 e 9º, §§ 2º e 8º, nas redações da LC 224/2025 e da Lei 14.789/2023), conferidos na redação vigente do Planalto em 06/12/2026 (cópias em `.vault-meta/leis/`).
-> **Só pelo PDF (sem conferência direta na fonte oficial):** IN RFB 2.119/2022 (SCP no CNPJ), Lei 11.196/2005 (art. 129), Lei 11.128/2005 na redação da Lei 14.350/2022 (Prouni), Lei 14.286/2021 (art. 189, II), IN SRF 588/2005 (art. 17), IN SRF 333/2003, ADN Cosit 4/1999 e o entendimento do STF sobre estatal prestadora de serviço público; do PDF 10, ADI SRF 5/2001 (exportação × lucro do exterior) e IN RFB 1.700/2017 (art. 205, § 5º, separação do prejuízo não operacional); do lote B, IN RFB 1.700/2017 (art. 47, balancetes), IN RFB 2.004/2021 (ECF), a revogação da base legal dos arts. 363 a 365 do RIR pela Lei 14.596/2023 e as faixas de 2014 da Lei 9.430/1996, art. 9º (conferidas só no RIR, art. 347).
+> **Lastro:** *IRPJ – Parte 1* (`9. IRPJ – Parte 1.pdf`, 56 págs., gravado em 06/12/2026) e *IRPJ – Parte 2* (`10. IRPJ – Parte 2.pdf`, 124 págs., lotes A, p. 3–42, e B, p. 42–98, gravados em 06/12/2026), Estratégia, Prof. Fábio Dutra, páginas citadas (nos headings do PDF 10, as páginas são as dele). *IRPJ – Parte 3* (`11. IRPJ – Parte 3.pdf`, 64 págs., lotes A, p. 3–20, B, p. 20–42, e C, questões das p. 42–64, gravados em 06/12/2026).
+> **Texto literal:** **RIR/2018 (Decreto 9.580/2018)** (arts. 158 a 162, 167, 174, 178 a 203, 505, 831 e 861) e **LC 214/2025** (art. 59, § 5º, na redação da LC 227/2026); do PDF 10, **RIR/2018** (arts. 209, 210, 217, 232, 257 a 261, 285, 311 a 324, 330 a 332, 336, 337, 480, 484, 499, 503, 579 a 585, 623, 624, 730, 901 e 902; do lote B, 208, 218 a 222, 227, 262, 264, 265, 271, 274, 275, 277, 278, 284, 286, 287, 301 a 310, 339 a 344, 347, 352 a 355, 357, 361, 362, 368 a 376, 380, 382 a 387, 397 a 410, 412, 413, 415, 416, 526 a 532, 566, 567 e 1.025) e **Lei 9.249/1995** (arts. 21 e 9º, §§ 2º e 8º, nas redações da LC 224/2025 e da Lei 14.789/2023), conferidos na redação vigente do Planalto em 06/12/2026 (cópias em `.vault-meta/leis/`). Do PDF 11: **RIR/2018** (arts. 228, 293 a 300, 465, 537 a 539, 546, 547, 556, 578, 587 a 595, 599, 600, 602 a 611, 613, 625, 626, 628, 630 a 632, 638, 640 a 642, 645 a 649, 651 e 670 a 676), **DL 1.598/1977** (art. 19), **Lei 9.532/1997** (art. 10), **LC 224/2025** (art. 4º, §§ 4º e 5º, e art. 14), **LC 239/2026** (art. 15) e **LC 222/2025** (arts. 9º e 23), lidos no Planalto em 06/12/2026.
+> **Só pelo PDF (sem conferência direta na fonte oficial):** IN RFB 2.119/2022 (SCP no CNPJ), Lei 11.196/2005 (art. 129), Lei 11.128/2005 na redação da Lei 14.350/2022 (Prouni), Lei 14.286/2021 (art. 189, II), IN SRF 588/2005 (art. 17), IN SRF 333/2003, ADN Cosit 4/1999 e o entendimento do STF sobre estatal prestadora de serviço público; do PDF 10, ADI SRF 5/2001 (exportação × lucro do exterior) e IN RFB 1.700/2017 (art. 205, § 5º, separação do prejuízo não operacional); do lote B, IN RFB 1.700/2017 (art. 47, balancetes), IN RFB 2.004/2021 (ECF), a revogação da base legal dos arts. 363 a 365 do RIR pela Lei 14.596/2023 e as faixas de 2014 da Lei 9.430/1996, art. 9º (conferidas só no RIR, art. 347). Do PDF 11: IN RFB 2.305/2025 (art. 15, limite trimestral da LC 224), IN RFB 1.700/2017 (art. 226, hipóteses de arbitramento com FCONT e ECF), Lei 9.069/1995 (arts. 59 e 60), Lei 14.753/2023 (prazo de 2028 da SUDENE e da SUDAM), Lei 15.132/2025 (audiovisual até 2029; limite de 1% no investimento), Leis 12.715/2012 e 14.564/2023 (Pronon e Pronas até 2026), Lei 11.770/2008 e Decreto 10.854/2021 (PAT).
 
-> [!example]- Cobrado em prova (PDFs 9 e 10)
+> [!example]- Cobrado em prova (PDFs 9, 10 e 11)
 > - **CESPE 2022, PGE-RJ — Analista Contábil (p. 39–40):** "todos os empresários individuais são contribuintes do IRPF" → errado: o empresário constituído como empresa individual é equiparado a PJ e paga IRPJ (RIR, arts. 158 e 162) → [[#IRPJ: contribuintes, pessoas jurídicas e equiparadas (RIR/2018, arts. 158 a 167)]].
 > - **IBADE 2021, CRM-AC — Contador (p. 40–41):** certa a D (empresas individuais equiparadas a PJ); erradas: excluir as subsidiárias das estatais (art. 158, § 3º), computar aluguéis do titular no lucro da empresa individual (art. 174, I), tratar condomínio de imóveis como sociedade em comum (art. 167) e estender a imunidade a quem recebe rendimentos da PJ imune (art. 178, p. u.).
 > - **Inéditas do PDF 9 (p. 8–9, 19–20, 23 e 38–39):** PJ de direito público não é contribuinte; PJ resultante da transformação é **contribuinte** quanto aos fatos posteriores; responde pelo excesso de poderes o diretor, não o sócio-quotista; responsabilidade do sócio da sociedade de pessoas por excesso de poderes é **pessoal**; domicílio com vários estabelecimentos é **à opção** (centralizador ou sede); filantrópica é **isenta**, não imune; FGC é isento.
 > - **FGV 2023, RFB — Analista-Tributário (PDF 10, p. 103–104):** V/F sobre o regime de apuração; a 1ª afirmativa é **falsa** porque o período é **trimestral**, não quadrimestral (art. 217); as outras duas, sobre a opção pela estimativa e a base estimada, são verdadeiras (gab. D: F, V, V) → [[#IRPJ: fato gerador, período de apuração e eventos especiais (RIR/2018, arts. 209, 210, 217 e 232)]].
 > - **Legalle 2025, SAMAE Caxias do Sul; CESGRANRIO 2023, Transpetro (2 questões) e 2022, Eletronuclear (PDF 10, p. 98–106):** regimes real, presumido e arbitrado; apuração **trimestral** (não semestral); 15% com adicional de 10% sobre o que passar de R$ 20 mil/mês; tributo dedutível por competência, menos a CSLL; estimativa **mensal** → [[#IRPJ: alíquota, adicional e lançamento (RIR/2018, arts. 623, 624, 901 e 902)]].
+> - **FGV 2024, DATAPREV — Analista de TI (Contabilidade) (PDF 11, p. 44–45):** o percentual predefinido de lucratividade aplicado à receita bruta é o **lucro presumido** (gab. D) → [[#IRPJ: lucro presumido — base de cálculo, percentuais e acréscimo da LC 224/2025 (RIR/2018, arts. 591, 592 e 595; LC 224/2025, art. 4º, §§ 4º e 5º)]].
+> - **IADES 2024, EMATER-DF; Instituto JK 2024, Icatu; IVIN 2022, Estreito (PDF 11, p. 43–44, 47 e 56–57):** as três bases do CTN, art. 44 (real, presumido, arbitrado); percentuais de 1,6% a 32% sobre a receita = presumido.
+> - **QUADRIX 2024, NOVACAP; AVANÇASP 2023, São Miguel Arcanjo; CESPE 2022, SEFAZ-SE (PDF 11, p. 46, 49–51 e 53):** ninguém é **obrigado** ao presumido nem a trocar pelo real porque o real ficaria mais caro (errado); o presumido **não** é facultado a todas as empresas (errado); usa as **mesmas alíquotas** do real (certo); nem toda receita financeira entra na base (errado; o comentário do PDF cita o art. 595, § 5º, que no RIR do Planalto trata do valor justo) → [[#IRPJ: lucro presumido — limite, opção e período de apuração (RIR/2018, arts. 587 a 590, 593 e 594)]].
+> - **CESPE 2022, PGE-RJ; Instituto MAIS 2023, Santana de Parnaíba (PDF 11, p. 48 e 50):** manter livro-caixa **ou** escrituração contábil é exigência do presumido (certo); é a forma simplificada que dispensa a escrituração contábil → [[#IRPJ: lucro presumido — dedução do imposto retido e escrituração (RIR/2018, arts. 599 e 600; Lei 9.532/1997, art. 10)]].
+> - **CESPE 2024, SEFAZ-AC — Auditor Fiscal (PDF 11, p. 46–47):** obrigações já pagas mantidas no passivo = **omissão no registro de receita** (gab. B) → [[#IRPJ: omissão de receitas — presunções e tratamento (RIR/2018, arts. 293 a 300)]].
+> - **CESPE 2022, PGE-RJ (PDF 11, p. 54):** com receita desconhecida, o arbitrado pode ser **0,8** dos valores devidos no mês a empregados (certo) → [[#IRPJ: lucro arbitrado — base com receita conhecida e desconhecida (RIR/2018, arts. 605 a 610 e 613)]].
+> - **CESPE 2023, AGER-MT (PDF 11, p. 55–56):** 15% sobre o lucro real, presumido ou arbitrado, mais 10% sobre o que exceder R$ 20 mil × meses (gab. C) → [[#IRPJ: alíquota, adicional e lançamento (RIR/2018, arts. 623, 624, 901 e 902)]].
+> - **Inéditas do PDF 11 (p. 11–12, 20, 35–38 e 57–61):** acima de R$ 78 mi não há presumido; JCP recebido entra na base do presumido; a alíquota do presumido **não** varia por atividade (varia o percentual); não há PJ obrigada ao presumido; cooperativa de crédito não opta; presumido não apura anualmente; tributo não cumulativo de mero depositário fica fora da receita bruta; opção indevida pelo **real** não gera arbitramento; PJ do real também pode ser arbitrada; passivo fictício é omissão; receita omitida sem origem vai para o percentual **mais alto**; crime contra a ordem tributária tira **todos** os incentivos do ano; patrocínio audiovisual não é despesa; lucro da exploração exclui receita financeira líquida e participações; SUDENE incide sobre o lucro da exploração e os 10 anos contam da fruição; Empresa Cidadã não é despesa; incorporadora só herda incentivo a pedido → [[#IRPJ: lucro arbitrado — hipóteses e quem pode arbitrar (RIR/2018, arts. 602 a 604 e 611)]] · [[#IRPJ: lucro da exploração e incentivos regionais — SUDENE, SUDAM e ZPE (RIR/2018, arts. 626 a 640 e 676; DL 1.598/1977, art. 19)]] · [[#IRPJ: deduções do imposto devido — adicional intocável, PAT, Empresa Cidadã e fundos (RIR/2018, arts. 625 e 641 a 651)]] · [[#IRPJ: deduções por cultura, audiovisual, desporto e saúde (RIR/2018, arts. 537 a 539, 546, 547, 556 e 578; LC 222/2025, arts. 9º e 23)]] · [[#IRPJ: incentivos — transferência na incorporação, perda e restrição (RIR/2018, arts. 670 a 675)]].
+> - **Caso LOGAN (inédita, PDF 11, p. 61–63):** cálculo completo do presumido trimestral e do IRPJ a pagar (o PDF dá R$ 292.000,00 de imposto).
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q36 (gab. D · oficial)
 > **Trecho usado:** [[#IRPJ: provisões, perdas no recebimento de créditos, tributos e multas (RIR/2018, arts. 339 a 352)]] (RIR/2018, art. 352, § 6º: a CSLL não é dedutível do lucro real)
@@ -4628,6 +4637,598 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > **A ideia em uma frase:** o Diário conta a história do dia, o Razão soma conta por conta, e o Lalur traduz o lucro contábil em lucro fiscal.
 > **Passo a passo:** (1) Toda PJ escritura o **Diário** (dia a dia, individuado). (2) A do lucro real também precisa do **Razão**, e sem ele o lucro é arbitrado. (3) No **Lalur**, parte A ajusta o lucro do período; parte B guarda o que afeta períodos futuros (prejuízo a compensar, depreciação incentivada). (4) Tudo isso vai na **ECF**, até o último dia útil de julho do ano seguinte.
 > **O erro clássico:** dizer que a falta do Razão gera só multa (gera arbitramento); achar que a multa por falsificação depende do resultado da ação penal; registrar a receita pelo valor líquido do IRRF.
+
+### IRPJ: lucro presumido — limite, opção e período de apuração (RIR/2018, arts. 587 a 590, 593 e 594)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Quem pode optar (art. 587, p. 4):** a PJ com <mark>receita bruta total no ano anterior de até R$ 78.000.000,00</mark>, ou R$ 6.500.000,00 vezes o número de meses de atividade, se foram menos de doze. ⚠️ Só pode optar quem **não** está obrigado ao lucro real (§ 3º); a lista dos obrigados é a do art. 257 (p. 4–5). Acima de R$ 78 milhões não há opção: é lucro real (inédita do PDF, p. 11).
+- **Como e quando optar (art. 587, §§ 1º e 4º; art. 590; p. 4):** pelo <mark>pagamento da primeira ou única quota</mark> do imposto do **primeiro período** do ano; quem começa a atividade a partir do 2º trimestre opta no pagamento do trimestre de início. A opção é <mark>definitiva para todo o ano-calendário</mark>.
+- **Período (art. 588, p. 4):** <mark>trimestral</mark>, encerrado em 31/3, 30/6, 30/9 e 31/12. Não existe presumido anual com estimativas: isso é do lucro real anual (inédita, p. 59).
+- **Receita por competência ou caixa (art. 587, § 2º, p. 3):** a PJ do presumido pode reconhecer a receita por um ou outro critério, e o limite do ano seguinte é medido pelo critério adotado.
+- **Mudança de regime (arts. 593 e 594):** quem sai do lucro real para o presumido adiciona, no **primeiro período** do presumido, os saldos dos valores com tributação diferida (p. 11); quem volta do presumido ao real segue o art. 396.
+- **Refis (art. 589):** as PJs dos incisos I, III, IV e V do art. 257 podem optar pelo presumido enquanto estiverem no Refis; a do inciso III soma ao presumido os lucros do exterior.
+
+> [!quote]- Texto literal: RIR/2018, arts. 587 a 590, 593 e 594 (Planalto, vigente)
+> Art. 587. A pessoa jurídica cuja receita bruta total no ano-calendário anterior tenha sido igual ou inferior a R$ 78.000.000,00 (setenta e oito milhões de reais) ou a R$ 6.500.000,00 (seis milhões e quinhentos mil reais) multiplicado pelo número de meses de atividade do ano-calendário anterior, quando inferior a doze meses, poderá optar pelo regime de tributação com base no lucro presumido (Lei nº 9.718, de 1998, art. 13, caput).
+> § 1º A opção pela tributação com base no lucro presumido será definitiva em relação a todo o ano-calendário (Lei nº 9.718, de 1998, art. 13, § 1º).
+> § 2º Relativamente aos limites de que trata este artigo, a receita bruta auferida no ano anterior será considerada de acordo com o regime de competência ou caixa, observado o critério adotado pela pessoa jurídica, caso tenha, naquele ano, optado pela tributação com base no lucro presumido (Lei nº 9.718, de 1998, art. 13, § 2º).
+> § 3º Somente a pessoa jurídica que não esteja obrigada à tributação pelo lucro real poderá optar pela tributação com base no lucro presumido.
+> § 4º A opção de que trata este artigo será manifestada com o pagamento da primeira ou da quota única do imposto sobre a renda devido correspondente ao primeiro período de apuração de cada ano-calendário (Lei nº 9.430, de 1996, art. 26, § 1º).
+>
+> Art. 588. O imposto sobre a renda com base no lucro presumido será determinado por períodos de apuração trimestrais, encerrados nos dias 31 de março, 30 de junho, 30 de setembro e 31 de dezembro de cada ano-calendário, observado o disposto neste Título e no Título XI (Lei nº 9.430, de 1996, art. 1º e art. 25).
+>
+> Art. 589. As pessoas jurídicas de que tratam os incisos I, III, IV e V do caput do art. 257 poderão optar, durante o período em que submetidas ao Refis, pelo regime de tributação com base no lucro presumido (Lei nº 9.964, de 2000, art. 4º, caput).
+> Parágrafo único. Na hipótese prevista no caput, as pessoas jurídicas a que se refere o inciso III do caput do art. 257 deverão adicionar os lucros, os rendimentos e os ganhos de capital oriundos do exterior ao lucro presumido (Lei nº 9.964, de 2000, art. 4º, parágrafo único).
+>
+> Art. 590. A pessoa jurídica que houver iniciado atividade a partir do segundo trimestre manifestará a opção com o pagamento da primeira ou da quota única do imposto sobre a renda devido relativa ao período de apuração correspondente ao início de atividade (Lei nº 9.430, de 1996, art. 26, § 2º).
+>
+> Art. 593. A pessoa jurídica que, até o ano-calendário anterior, houver sido tributada com base no lucro real deverá adicionar à base de cálculo do imposto sobre a renda, correspondente ao primeiro período de apuração no qual houver optado pela tributação com base no lucro presumido, os saldos dos valores cuja tributação havia diferido, independentemente da necessidade de controle na parte “B” do Lalur (Lei nº 9.430, de 1996, art. 54).
+>
+> Art. 594. A pessoa jurídica tributada pelo lucro presumido que, em período de apuração imediatamente posterior, passar a ser tributada pelo lucro real deverá observar o disposto no art. 396 (Lei nº 12.973, de 2014, art. 16).
+
+> [!info]- Ponte
+> - [[#IRPJ: lucro real — obrigados e opção (RIR/2018, art. 257)]]: a lista de quem não pode optar pelo presumido.
+> - [[#IRPJ: lucro real anual — estimativas mensais e balancetes de suspensão ou redução (RIR/2018, arts. 208, 218 a 222 e 227)]]: a opção do real anual também se faz pelo primeiro pagamento, mas lá o período é anual.
+> - [[P2 - Contabilidade Avançada e de Custos#Lucro Presumido (IRPJ, cap. XIII do Perguntas e Respostas da RFB)]]: o mesmo regime pelo *Perguntas e Respostas* da RFB.
+
+### IRPJ: lucro presumido — base de cálculo, percentuais e acréscimo da LC 224/2025 (RIR/2018, arts. 591, 592 e 595; LC 224/2025, art. 4º, §§ 4º e 5º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Fórmula (p. 5):** <mark>base = receita bruta do trimestre × percentual da atividade + acréscimos</mark>. Sobre a base, 15% e o adicional de 10% (art. 623 e 624), como nos outros regimes.
+- **Receita bruta (arts. 208 e 591, p. 5–7):** a do art. 208 (vendas, serviços, resultado de conta alheia, receitas do objeto principal), <mark>deduzida das devoluções, das vendas canceladas e dos descontos incondicionais</mark>. Ficam fora os tributos não cumulativos cobrados do comprador como mero depositário (IPI, ICMS-ST); entram os demais tributos sobre a receita (ICMS próprio) e o AVP. ⚠️ A base não é a receita **líquida** do art. 208, § 1º (p. 6).
+- **Percentuais (arts. 591 e 592, p. 7–9):**
+  - **1,6%:** revenda, para consumo, de combustível derivado de petróleo, álcool etílico carburante e gás natural.
+  - **8%** (regra): comércio e indústria; serviços hospitalares e de auxílio diagnóstico de **sociedade empresária** que cumpra as normas da Anvisa; transporte **de carga**; receita financeira da imobiliária quando vier de índices contratuais da venda de imóveis (§ 7º).
+  - **16%:** transporte, exceto o de carga; prestador de serviços em geral com receita anual de **até R$ 120 mil**, salvo serviços hospitalares, transporte e profissões regulamentadas (§§ 3º e 4º; quem passar do limite paga a diferença, §§ 5º e 6º).
+  - **32%:** serviços em geral (limpeza e locação de mão de obra, ainda que com material), intermediação de negócios, administração, locação ou cessão de bens e direitos, e construção de infraestrutura em concessão.
+  - Atividades diversificadas: <mark>percentual de cada atividade</mark> (§ 2º). Bancos, factoring e as demais do art. 257 não aparecem aqui porque são obrigadas ao lucro real (p. 8).
+- **Acréscimo da LC 224/2025 (p. 9):** desde 1º/1/2026, os percentuais de presunção do IRPJ sobem **10%** (fator 1,10; 8% vira 8,8%) só sobre a <mark>parcela da receita bruta que passar de R$ 5.000.000,00 no ano</mark>. O limite é proporcional por trimestre (R$ 1.250.000,00), com ajuste nos trimestres seguintes e conferência no último pela receita acumulada (IN RFB 2.305/2025, art. 15, só pelo PDF), e o excesso é repartido entre as atividades pela receita de cada uma. ⚠️ Não confundir os dois limites: **R$ 5 milhões** mede o acréscimo; **R$ 78 milhões** mede o direito de optar.
+
+> [!warning]- Atualização posterior ao PDF: LC 239/2026
+> A LC 239/2026 (24/11/2026) deu nova redação ao art. 4º, § 4º, VII, da LC 224/2025: o acréscimo passou a **20%**. Pelo art. 15 da LC 239, para os tributos que não se sujeitam à noventena (o IRPJ, CF, art. 150, § 1º), a nova redação vale **a partir de 1º/1/2027**. Logo: **2026 = 10%** (o que o PDF diz); **2027 em diante = 20%** (8% vira 9,6% sobre o excedente). O PDF não trata da LC 239. A IN RFB 2.305/2025 não foi conferida e pode ser alterada.
+
+- **Acréscimos à base (art. 595, p. 9–11):** entram pelo valor integral, fora da aferição do limite da LC 224:
+  - ganhos de capital, demais receitas e resultados positivos que não sejam receita bruta; ganho de capital = valor de alienação − valor contábil (§ 1º); a reavaliação só entra no custo se já tiver sido tributada (§ 10);
+  - rendimentos e ganhos líquidos de aplicações financeiras de renda fixa e variável;
+  - <mark>JCP recebido e multas por rescisão contratual</mark> (§ 8º);
+  - valores recuperados de custos e despesas, inclusive perdas no recebimento de créditos, **salvo** se a PJ provar que não os deduziu quando estava no lucro real, ou que se referem a período de presumido ou arbitrado (§ 9º);
+  - ajustes de preços de transferência (p. 11).
+- O IRRF sobre essas receitas é **antecipação** do devido (p. 11).
+
+> [!quote]- Texto literal: RIR/2018, arts. 591, 592 e 595 (Planalto, vigente)
+> Art. 591. A base de cálculo do imposto sobre a renda e do adicional, em cada trimestre, será determinada por meio da aplicação do percentual de oito por cento sobre a receita bruta definida pelo art. 208, auferida no período de apuração, deduzida das devoluções e das vendas canceladas e dos descontos incondicionais concedidos, e observado o disposto no § 7º do art. 238 e nas demais disposições deste Título e do Título XI (Lei nº 9.249, de 1995, art. 15; e Lei nº 9.430, de 1996, art. 1º e art. 25, caput, inciso I).
+> § 1º Poderá ser deduzida da base de cálculo a compensação fiscal de que trata o inciso VII do parágrafo único do art. 261 (Lei nº 9.504, de 1997, art. 99, caput e § 1º).
+>
+> Art. 592. Nas seguintes atividades, o percentual de que trata o caput do art. 591 será de (Lei nº 9.249, de 1995, art. 15, § 1º):
+> I - um inteiro e seis décimos por cento, para atividade de revenda para consumo de combustível derivado de petróleo, álcool etílico carburante e gás natural (Lei no 9.249, de 1995, art. 15, § 1º, inciso I);
+> II - dezesseis por cento, para a atividade de prestação de serviço de transporte, exceto o de carga, para o qual se aplicará o percentual previsto no caput do art. 591 (Lei no 9.249, de 1995, art. 15, § 1º, inciso II, alínea “a”); e
+> III - trinta e dois por cento, para as atividades de:
+> a) prestação de serviços em geral, exceto a de serviços hospitalares e de auxílio diagnóstico e terapia, patologia clínica, imagenologia, anatomia patológica e citopatologia, medicina nuclear e análises e patologias clínicas, desde que a prestadora desses serviços seja organizada sob a forma de sociedade empresária e atenda às normas estabelecidas pela Anvisa (Lei no 9.249, de 1995, art. 15, § 1º, inciso III, alínea “a”);
+> b) intermediação de negócios (Lei no 9.249, de 1995, art. 15, § 1º, inciso III, alínea “b”);
+> c) administração, locação ou cessão de bens, imóveis, móveis e direitos de qualquer natureza (Lei no 9.249, de 1995, art. 15, § 1º, inciso III, alínea “c”); e
+> d) prestação de serviços de construção, recuperação, reforma, ampliação ou melhoramento de infraestrutura vinculados a contrato de concessão de serviço público (Lei no 9.249, de 1995, art. 15, § 1º, inciso III, alínea “e”).
+> § 1º Na hipótese de serviços hospitalares e de auxílio diagnóstico e terapia, patologia clínica, imagenologia, anatomia patológica e citopatologia, medicina nuclear e análises e patologias clínicas, desde que a prestadora desses serviços seja organizada sob a forma de sociedade empresária e atenda às normas estabelecidas pela Anvisa, aplica-se ao percentual previsto no caput do art. 591 (Lei nº 9.249, de 1995, art. 15, caput e § 1º, inciso III, alínea “a”).
+> § 2º Na hipótese de atividades diversificadas, será aplicado o percentual correspondente a cada atividade (Lei nº 9.249, de 1995, art. 15, § 2º).
+> § 3º A base de cálculo trimestral das pessoas jurídicas prestadoras de serviços em geral cuja receita bruta anual seja de até R$ 120.000,00 (cento e vinte mil reais) será determinada por meio da aplicação do percentual de dezesseis por cento sobre a receita bruta auferida no período de apuração (Lei nº 9.250, de 1995, art. 40, caput; e Lei nº 9.430, de 1996, art. 1º).
+> § 4º O disposto no § 3º não se aplica às pessoas jurídicas que prestam serviços hospitalares e de transporte nem às sociedades prestadoras de serviços de profissões legalmente regulamentadas (Lei nº 9.250, de 1995, art. 40, parágrafo único).
+> § 5º A pessoa jurídica que houver utilizado o percentual de que trata o § 3º, para apuração da base de cálculo do imposto sobre a renda trimestral, cuja receita bruta acumulada até determinado mês do ano-calendário exceder o limite de R$ 120.000,00 (cento e vinte mil reais), ficará sujeita ao pagamento da diferença do imposto sobre a renda postergado, apurado em relação a cada trimestre transcorrido.
+> § 6º Para fins do disposto no § 5º, a diferença deverá ser paga até o último dia útil do mês subsequente ao do trimestre em que ocorreu o excesso.
+> § 7º O percentual de que trata o caput do art. 591 também será aplicado sobre a receita financeira da pessoa jurídica que explore atividades imobiliárias relativas a loteamento de terrenos, incorporação imobiliária, construção de prédios destinados à venda e a venda de imóveis construídos ou adquiridos para a revenda, quando decorrente da comercialização de imóveis e for apurada por meio de índices ou coeficientes previstos em contrato (Lei nº 9.249, de 1995, art. 15, § 4º).
+> § 8º Na hipótese de contratos de concessão de serviços públicos, a receita reconhecida pela construção, pela recuperação, pela reforma, pela ampliação ou pelo melhoramento da infraestrutura, cuja contrapartida seja ativo intangível representativo de direito de exploração, não integrará a base de cálculo do imposto sobre a renda (Lei nº 12.973, de 2014, art. 44).
+> § 9º A pessoa jurídica arrendadora que realize operações em que haja transferência substancial dos riscos e dos benefícios inerentes à propriedade do ativo e que não esteja sujeita ao tratamento tributário disciplinado pela Lei nº 6.099, de 1974, deverá computar o valor da contraprestação na determinação da base de cálculo de que trata este Título (Lei nº 12.973, de 2014, art. 46, caput e § 2º e § 4º).
+> § 10. O disposto no § 9º também se aplica aos contratos não tipificados como arrendamento mercantil que contenham elementos contabilizados como arrendamento mercantil por força de normas contábeis e da legislação comercial (Lei nº 12.973, de 2014, art. 49, caput, inciso III).
+>
+> Art. 595. Os ganhos de capital, os rendimentos e os ganhos líquidos auferidos em aplicações financeiras, as demais receitas, os resultados positivos decorrentes de receitas não abrangidas pelo disposto nos art. 591 e art. 592, os valores decorrentes do ajuste a valor presente de que trata o inciso VIII do caput do art. 183 da Lei nº 6.404, de 1976, e os demais valores determinados neste Regulamento serão acrescidos à base de cálculo de que trata este Título, para fins de incidência do imposto sobre a renda e do adicional, observado o disposto nos art. 238, art. 239 e no § 3º do art. 249, quando for o caso (Lei nº 9.430, de 1996, art. 25, caput, inciso II).
+> § 1º O ganho de capital nas alienações de investimentos, imobilizados e intangíveis corresponderá à diferença positiva entre o valor da alienação e o seu valor contábil (Lei nº 9.430, de 1996, art. 25, § 1º).
+> § 8º Os juros sobre o capital próprio e as multas por rescisão contratual de que tratam, respectivamente, os art. 355 e art. 740 serão adicionados à base de cálculo (Lei nº 9.430, de 1996, art. 51 e art. 70, § 3º, inciso III).
+> § 9º Os valores recuperados correspondentes a custos e despesas, inclusive com perdas no recebimento de créditos, deverão ser adicionados ao lucro presumido para fins de determinação do imposto sobre a renda, exceto se o contribuinte comprovar não os ter deduzido em período anterior no qual tenha se submetido ao regime de tributação com base no lucro real ou que se refiram a período no qual tenha se submetido ao regime de tributação com base no lucro presumido ou arbitrado (Lei nº 9.430, de 1996, art. 53).
+> § 10. Na apuração de ganho de capital, os valores acrescidos em decorrência de reavaliação somente poderão ser computados como parte integrante dos custos de aquisição dos bens e dos direitos se a empresa comprovar que os valores acrescidos foram computados para fins de determinação da base de cálculo do imposto sobre a renda (Lei nº 9.430, de 1996, art. 52).
+
+> [!quote]- Texto literal: LC 224/2025, art. 4º, § 4º, VII, e § 5º; LC 239/2026, art. 15 (Planalto, vigente)
+> **LC 224/2025, art. 4º:**
+> § 4º A redução dos incentivos e benefícios a que se refere este artigo será implementada cumulativamente, nos termos a seguir:
+> (...)
+> VII - regimes de tributação em que a base de cálculo seja presumida: acréscimo de 10% (dez por cento) nos percentuais de presunção.
+> VII – regimes de tributação em que a base de cálculo seja presumida: acréscimo de 20% (vinte por cento) nos percentuais de presunção. (Redação dada pela Lei Complementar nº 239, de 2026)
+> § 5º No caso do regime do lucro presumido, previsto nos arts. 25 e 26 da Lei nº 9.430, de 27 de dezembro de 1996, o acréscimo previsto no inciso VII do § 4º deste artigo somente se aplica aos percentuais de presunção incidentes sobre a parcela da receita bruta total que exceda o valor de R$ 5.000.000,00 (cinco milhões de reais) no ano-calendário, aplicando-se:
+> I - o limite proporcionalmente a cada período de apuração no ano, permitido o ajuste nos períodos seguintes; e
+> II - o acréscimo proporcionalmente às receitas de cada uma das atividades.
+>
+> **LC 224/2025, art. 14:** Esta Lei Complementar entra em vigor na data de sua publicação e produzirá efeitos:
+> I - a partir do primeiro dia do quarto mês subsequente ao de sua publicação, em relação:
+> a) ao disposto no art. 4º, para os tributos que estejam sujeitos ao disposto na alínea “c” do inciso III do caput do art. 150 da Constituição Federal; e
+> b) aos arts. 7º e 9º;
+> II - (VETADO); e
+> III - a partir de 1º de janeiro de 2026, em relação aos demais dispositivos.
+>
+> **LC 239/2026, art. 15:** Esta Lei Complementar entra em vigor na data de sua publicação e produzirá efeitos, em relação ao disposto nos arts. 4º:
+> I – a partir do primeiro dia do quarto mês subsequente ao de sua publicação, para os tributos que estejam sujeitos ao disposto na alínea “c” do inciso III do caput do art. 150 ou no § 6º do art. 195 da Constituição Federal; e
+> II – a partir de 1º de janeiro de 2027, em relação aos demais tributos.
+
+> [!tip]- Lupa: base do presumido com o acréscimo da LC 224
+> **A ideia em uma frase:** o presumido troca a conta do lucro por um percentual da receita, e desde 2026 o percentual fica mais alto na fatia da receita que passa de R$ 5 milhões no ano.
+> **Passo a passo** (exemplo ilustrativo (sem lastro)): comércio com receita bruta de R$ 1.500.000,00 no 1º trimestre de 2026, sem devoluções, e R$ 10.000,00 de ganho de capital. (1) Limite do trimestre: R$ 1.250.000,00. (2) Parcela dentro do limite × 8% = R$ 100.000,00. (3) Excedente de R$ 250.000,00 × 8,8% = R$ 22.000,00. (4) Some o ganho de capital, que não entra na aferição do limite: base = R$ 132.000,00. (5) IRPJ = 15% × 132.000 + 10% × (132.000 − 60.000). Em 2027 o excedente seria multiplicado por 9,6%.
+> **O erro clássico:** aplicar o percentual sobre a receita líquida ou sobre o lucro; esquecer de tirar devoluções, cancelamentos e descontos **incondicionais** (os condicionais não saem); aplicar o acréscimo sobre a receita inteira, e não só sobre o excedente; jogar o ganho de capital na receita bruta (ele entra inteiro, depois do percentual).
+
+> [!info]- Ponte
+> - [[#IRPJ: lucro real anual — estimativas mensais e balancetes de suspensão ou redução (RIR/2018, arts. 208, 218 a 222 e 227)]]: mesmos percentuais e mesmo conceito de receita bruta na estimativa mensal (o PDF diz que o cálculo é "bastante semelhante", p. 4).
+> - [[#IRPJ: demais despesas dedutíveis, JCP e incentivos (RIR/2018, arts. 353 a 387, 566 e 567; Lei 9.249/1995, art. 9º)]]: o JCP recebido pela PJ do presumido vai inteiro para a base, e o IRRF de 17,5% é antecipação.
+> - [[#IRPJ: alíquota, adicional e lançamento (RIR/2018, arts. 623, 624, 901 e 902)]]: 15% e adicional de 10% sobre o que passar de R$ 20 mil por mês, nos três regimes.
+
+### IRPJ: lucro presumido — dedução do imposto retido e escrituração (RIR/2018, arts. 599 e 600; Lei 9.532/1997, art. 10)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **O que se deduz (art. 599; Lei 9.532, art. 10; p. 21 e 39):** só o <mark>imposto pago ou retido na fonte sobre receitas que integraram a base</mark>. ⚠️ É <mark>vedada qualquer dedução a título de incentivo fiscal</mark> no presumido e no arbitrado. Se o retido passar do devido, a diferença compensa débitos próprios (parágrafo único).
+- **Escrituração (art. 600, p. 12–13):** a PJ do presumido mantém (I) escrituração contábil pela legislação comercial, (II) **Livro Registro de Inventário** com os estoques do fim do ano e (III) em boa guarda, até a decadência e a prescrição, os livros fiscais e os documentos. A escrituração do inciso I é dispensada se ela mantiver <mark>livro-caixa com toda a movimentação financeira, inclusive bancária</mark>.
+- ⚠️ Optar pelo presumido não dispensa controles fiscais (p. 13). Deixar de apresentar os livros, ou o livro-caixa, leva ao **arbitramento** (art. 603, IV).
+
+> [!quote]- Texto literal: RIR/2018, arts. 599 e 600 (Planalto, vigente); Lei 9.532/1997, art. 10 (Planalto, vigente)
+> Art. 599. Para fins de pagamento, a pessoa jurídica poderá deduzir do imposto sobre a renda devido no período de apuração, o imposto pago ou retido na fonte sobre as receitas que integraram a base de cálculo, vedada qualquer dedução a título de incentivo fiscal (Lei nº 8.981, de 1995, art. 34; Lei nº 9.430, de 1996, art. 51, parágrafo único; e Lei nº 9.532, de 1997, art. 10).
+> Parágrafo único. Na hipótese em que o imposto sobre a renda retido na fonte ou pago seja superior ao devido, a diferença poderá ser utilizada na compensação de débitos próprios, nos termos estabelecidos no art. 940 (Lei nº 9.430, de 1996, art. 74).
+>
+> Art. 600. A pessoa jurídica habilitada à opção pelo regime de tributação com base no lucro presumido deverá manter (Lei nº 8.981, de 1995, art. 45, caput):
+> I - escrituração contábil nos termos da legislação comercial;
+> II - Livro Registro de Inventário, do qual deverão constar registrados os estoques existentes no término do ano-calendário; e
+> III - em boa guarda e ordem, enquanto não decorrido o prazo decadencial e não prescritas eventuais ações que lhes sejam pertinentes, os livros de escrituração obrigatórios por legislação fiscal específica e os documentos e os demais papéis que serviram de base para escrituração comercial e fiscal.
+> Parágrafo único. O disposto no inciso I do caput não se aplica à pessoa jurídica que, no decorrer do ano-calendário, mantiver livro-caixa, no qual deverá estar escriturada toda a movimentação financeira, inclusive bancária (Lei nº 8.981, de 1995, art. 45, parágrafo único).
+>
+> **Lei 9.532/1997:** Art. 10. Do imposto apurado com base no lucro arbitrado ou no lucro presumido não será permitida qualquer dedução a título de incentivo fiscal.
+
+> [!info]- Ponte
+> - [[#IRPJ: escrituração, livros, Lalur e ECF (RIR/2018, arts. 262 a 288 e 1.025)]]: no lucro real, a falta do Razão leva ao arbitramento; aqui, a falta do livro-caixa.
+> - [[#IRPJ: lucro arbitrado — hipóteses e quem pode arbitrar (RIR/2018, arts. 602 a 604 e 611)]]: art. 603, IV.
+
+### IRPJ: lucro arbitrado — hipóteses e quem pode arbitrar (RIR/2018, arts. 602 a 604 e 611)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Natureza (p. 13–14):** regime **excepcional**, de períodos <mark>trimestrais</mark>, usado quando não dá para aceitar ou apurar o lucro real ou o presumido. Arbitrado não é arbitrário (o PDF cita Sabbag). O arbitramento **não exclui as penalidades** (art. 611).
+- **Hipóteses (art. 603, p. 14–15):**
+  - I: obrigado ao lucro real **sem escrituração** na forma das leis comerciais e fiscais, ou sem as demonstrações financeiras;
+  - II: não escriturar ou não apresentar os livros ou registros auxiliares do DL 1.598, art. 8º, § 2º;
+  - III: escrituração com <mark>evidentes indícios de fraude</mark> ou com vícios, erros ou deficiências que a tornem imprestável para identificar a movimentação financeira, inclusive bancária, ou determinar o lucro real;
+  - IV: não apresentar os livros e documentos, ou o livro-caixa, na hipótese do art. 600, parágrafo único;
+  - V: <mark>optar indevidamente pelo lucro presumido</mark>;
+  - VI: comissário ou representante da PJ estrangeira que não apure o seu lucro separado do comitente no exterior;
+  - VII: não manter, em boa ordem, o **livro-razão** ou as fichas que totalizam o Diário.
+- **Quem arbitra (art. 604, p. 14–15):** em regra a fiscalização, **de ofício**; o <mark>próprio contribuinte</mark> pode pagar pelo arbitrado se ocorrer uma das hipóteses e a **receita bruta for conhecida**. Nesse caso, o arbitrado vale para o ano todo, mas os trimestres não arbitrados podem ficar no lucro real se houver escrituração que o demonstre (I), e o imposto vence no último dia útil do mês seguinte ao trimestre (II). Com receita desconhecida, só de ofício (p. 17).
+
+> [!warning]- Divergências do PDF com o RIR/2018
+> - O PDF tira as hipóteses do art. 226 da **IN RFB 1.700/2017** (p. 14–15), não do RIR, art. 603. Por isso a lista dele traz duas hipóteses que o art. 603 não traz: (a) não apresentar as informações do **FCONT**, que o próprio PDF dá como superado (o RTT foi revogado pela Lei 12.973/2014, p. 15); (b) não escriturar ou não apresentar a **ECF**. A IN não foi conferida na fonte oficial.
+> - O inciso II do art. 603 (livros auxiliares do DL 1.598) não aparece no PDF.
+
+> [!quote]- Texto literal: RIR/2018, arts. 602 a 604 e 611 (Planalto, vigente)
+> Art. 602. A tributação com base no lucro arbitrado obedecerá às disposições previstas neste Título e no Título XI deste Livro.
+>
+> Art. 603. O imposto sobre a renda, devido trimestralmente, no decorrer do ano-calendário, será determinado com base nos critérios do lucro arbitrado, quando (Lei nº 8.981, de 1995, art. 47; e Lei nº 9.430, de 1996, art. 1º):
+> I - o contribuinte, obrigado à tributação com base no lucro real, não mantiver escrituração na forma das leis comerciais e fiscais ou deixar de elaborar as demonstrações financeiras exigidas pela legislação fiscal;
+> II - o contribuinte não escriturar ou deixar de apresentar à autoridade tributária os livros ou os registros auxiliares de que trata o § 2º do art. 8º do Decreto-Lei nº 1.598, de 1977;
+> III - a escrituração a que o contribuinte estiver obrigado revelar evidentes indícios de fraudes ou contiver vícios, erros ou deficiências que a tornem imprestável para:
+> a) identificar a efetiva movimentação financeira, inclusive bancária; ou
+> b) determinar o lucro real;
+> IV - o contribuinte deixar de apresentar à autoridade tributária os livros e os documentos da escrituração comercial e fiscal, ou o livro-caixa, na hipótese prevista no parágrafo único do art. 600;
+> V - o contribuinte optar indevidamente pela tributação com base no lucro presumido;
+> VI - o comissário ou o representante da pessoa jurídica estrangeira deixar de escriturar e apurar o lucro da sua atividade separadamente do lucro do comitente residente ou domiciliado no exterior, observado o disposto no art. 468; e
+> VII - o contribuinte não mantiver, em boa ordem e de acordo com as normas contábeis recomendadas, livro-razão ou fichas utilizados para resumir e totalizar, por conta ou subconta, os lançamentos efetuados no livro diário.
+>
+> Art. 604. Quando conhecida a receita bruta, de que trata o art. 208, e desde que ocorridas as hipóteses previstas no art. 603, o contribuinte poderá efetuar o pagamento do imposto sobre a renda correspondente com base no lucro arbitrado, observadas as seguintes regras (Lei nº 8.981, de 1995, art. 47, § 1º e § 2º; e Lei nº 9.430, de 1996, art. 1º):
+> I - a apuração com base no lucro arbitrado abrangerá todo o ano-calendário, assegurada, ainda, a tributação com base no lucro real relativa aos trimestres não submetidos ao arbitramento, se a pessoa jurídica dispuser de escrituração exigida pela legislação comercial e fiscal que demonstre o lucro real dos períodos não abrangidos por aquela modalidade de tributação; e
+> II - o imposto sobre a renda apurado na forma prevista no inciso I terá por vencimento o último dia útil do mês subsequente ao do encerramento de cada período de apuração.
+>
+> Art. 611. O arbitramento do lucro não exclui a aplicação das penalidades cabíveis.
+
+> [!tip]- Lupa: quem pode arbitrar e quando
+> **A ideia em uma frase:** o arbitramento é a saída quando a escrituração não serve para medir o lucro; por isso a causa é sempre uma falha do contribuinte, nunca uma escolha livre.
+> **Passo a passo:** (1) Houve uma das sete hipóteses do art. 603? Sem hipótese, não há arbitramento. (2) A receita bruta é conhecida? Se sim, o contribuinte pode arbitrar ele mesmo, com os percentuais do presumido acrescidos de 20%. (3) Se não, só o Fisco, de ofício, pelos coeficientes do art. 608.
+> **O erro clássico:** dizer que a opção indevida pelo **lucro real** leva ao arbitramento (todo mundo pode optar pelo real; a opção indevida é pelo **presumido**, inédita do PDF, p. 20); dizer que só a PJ do presumido pode ter o lucro arbitrado (a do real também, inédita, p. 59–60); achar que só o Fisco arbitra.
+
+> [!info]- Ponte
+> - [[#IRPJ: escrituração, livros, Lalur e ECF (RIR/2018, arts. 262 a 288 e 1.025)]]: Diário, Razão e Lalur; a falta do Razão é o inciso VII.
+> - [[P2 - Direito Tributário#Lançamento]]: o arbitramento de ofício é lançamento pela autoridade com base em outros elementos quando a escrituração do sujeito passivo não merece fé.
+
+### IRPJ: lucro arbitrado — base com receita conhecida e desconhecida (RIR/2018, arts. 605 a 610 e 613)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Receita bruta conhecida (art. 605, p. 15–16):** <mark>base = receita bruta do trimestre × (percentual do presumido × 1,2) + acréscimos</mark>. A receita bruta é a do art. 208, menos devoluções, vendas canceladas e descontos incondicionais (§ 1º).
+
+| Lucro presumido | Lucro arbitrado |
+| --- | --- |
+| 1,6% | 1,92% |
+| 8% | 9,6% |
+| 16% | 19,2% |
+| 32% | 38,4% |
+
+- **Casos especiais (p. 16):** <mark>instituições financeiras, seguradoras e previdência aberta: 45%</mark> fixo (art. 606); factoring arbitrado: 38,4% (32% × 1,2). Imobiliárias de venda, loteamento e incorporação deduzem da receita trimestral o custo comprovado do imóvel (art. 607).
+- **Acréscimos (art. 609, p. 16–17):** os mesmos do presumido: ganhos de capital, aplicações financeiras, JCP e multas por rescisão, valores recuperados (com a mesma ressalva) e, para quem vinha do lucro real, os saldos diferidos no primeiro período arbitrado (§ 13). Lucros do exterior também se somam (§ 14).
+- **Receita bruta desconhecida (art. 608, p. 17–18):** só <mark>de ofício</mark>, por uma das alternativas:
+
+| Inciso | Coeficiente | Parâmetro |
+| --- | --- | --- |
+| I | 1,5 | lucro real do último período com escrituração regular |
+| II | 0,04 | ativo circulante, realizável a longo prazo, investimento, imobilizado e intangível do último balanço |
+| III | 0,07 | capital, inclusive a correção contabilizada como reserva |
+| IV | 0,05 | patrimônio líquido do último balanço |
+| V | 0,4 | compras de mercadorias do mês |
+| VI | 0,4 | folha de pagamento + compras de matérias-primas, produtos intermediários e embalagens do mês |
+| VII | 0,8 | valores devidos no mês a empregados |
+| VIII | 0,9 | aluguel mensal |
+
+- Sem prejuízo dos acréscimos: <mark>base = coeficiente × parâmetro + acréscimos</mark> (p. 18). O PDF manda decorar os **parâmetros** mais que os coeficientes. Os coeficientes dos incisos II a IV se multiplicam pelos meses do período (§ 3º); nos incisos V a VIII soma-se o valor de cada mês (§ 4º).
+- **Omissão no arbitrado (art. 610):** o valor omitido entra na base do período; com atividades diversificadas e sem saber a origem, vai para a de <mark>percentual mais elevado</mark>.
+- **Dedução (art. 613, p. 39):** só o imposto pago ou retido sobre receitas da base; nenhum incentivo.
+
+> [!warning]- Divergências do PDF com o RIR/2018
+> - O PDF atribui as alternativas da receita desconhecida ao "art. 535 do RIR" (p. 17). No RIR/2018 o art. 535 trata de doação a pessoa vinculada (Rouanet); as alternativas estão no **art. 608**.
+> - O PDF fala em valores "atualizados monetariamente" e em "ativo permanente" (p. 17–18); o art. 608 vigente não fala em atualização e lista investimento, imobilizado e intangível.
+
+> [!quote]- Texto literal: RIR/2018, arts. 605 a 610 e 613 (Planalto, vigente)
+> Art. 605. O lucro arbitrado das pessoas jurídicas, quando conhecida a receita bruta, será determinado por meio da aplicação dos percentuais estabelecidos nos art. 591 e art. 592, acrescidos de vinte por cento, observado o disposto no § 7º do art. 238 (Lei nº 9.249, de 1995, art. 16; e Lei nº 9.430, de 1996, art. 27, caput, inciso I).
+> § 1º A receita bruta de que trata o caput é aquela definida pelo art. 208, auferida no período de apuração, deduzida das devoluções, das vendas canceladas e dos descontos incondicionais concedidos (Lei nº 9.430, de 1996, art. 27, caput, inciso I).
+>
+> Art. 606. Nas atividades desenvolvidas por bancos comerciais, bancos de investimentos, bancos de desenvolvimento, caixas econômicas, sociedades de crédito, financiamento e investimento, sociedades de crédito imobiliário, sociedades corretoras de títulos, valores mobiliários e câmbio, distribuidoras de títulos e valores mobiliários, empresas de arrendamento mercantil, cooperativas de crédito, empresas de seguros privados e de capitalização e entidades de previdência privada aberta, o percentual para fins de determinação do lucro arbitrado será de quarenta e cinco por cento (Lei nº 9.718, de 1998, art. 14, caput, inciso II; Lei nº 9.249, de 1995, art. 16, parágrafo único; e Lei nº 9.430, de 1996, art. 27, caput, inciso I).
+>
+> Art. 607. As pessoas jurídicas que se dedicarem à venda de imóveis construídos ou adquiridos para revenda, ao loteamento de terrenos e à incorporação de prédios em condomínio terão seus lucros arbitrados, deduzido da receita bruta trimestral o custo do imóvel devidamente comprovado (Lei nº 8.981, de 1995, art. 49, caput; e Lei nº 9.430, de 1996, art. 1º).
+> § 1º O lucro arbitrado será tributado na proporção da receita recebida ou cujo recebimento esteja previsto para o próprio trimestre (Lei nº 8.981, de 1995, art. 49, parágrafo único; e Lei nº 9.430, de 1996, art. 1º).
+> § 2º Não deverão ser computadas para fins de apuração da base de cálculo de que trata o caput as receitas a que se refere o § 3º do art. 605.
+>
+> Art. 608. O lucro arbitrado, quando não conhecida a receita bruta, será determinado por meio de procedimento de ofício, com a utilização de uma das seguintes alternativas de cálculo (Lei nº 8.981, de 1995, art. 51; e Lei nº 6.404, de 1976, art. 178, § 1º):
+> I - um inteiro e cinco décimos do lucro real referente ao último período em que a pessoa jurídica manteve escrituração de acordo com as leis comerciais e fiscais;
+> II - quatro centésimos da soma dos valores do ativo circulante, realizável a longo prazo, investimento, imobilizado e intangível, existentes no último balanço patrimonial conhecido;
+> III - sete centésimos do valor do capital, inclusive a sua correção monetária contabilizada como reserva de capital, constante do último balanço patrimonial conhecido ou registrado nos atos de constituição ou alteração da sociedade;
+> IV - cinco centésimos do valor do patrimônio líquido constante do último balanço patrimonial conhecido;
+> V - quatro décimos do valor das compras de mercadorias efetuadas no mês;
+> VI - quatro décimos da soma, em cada mês, dos valores da folha de pagamento dos empregados e das compras de matérias-primas, produtos intermediários e materiais de embalagem;
+> VII - oito décimos da soma dos valores devidos no mês a empregados; ou
+> VIII - nove décimos do valor mensal do aluguel devido.
+> § 1º As alternativas previstas no inciso V ao inciso VII do caput, a critério da autoridade lançadora, poderão ter a sua aplicação limitada, respectivamente, às atividades comerciais, industriais e de prestação de serviços e, na hipótese de empresas com atividade mista, ser adotados isoladamente em cada atividade (Lei nº 8.981, de 1995, art. 51, § 1º).
+> § 2º Para fins da aplicação do disposto no inciso I do caput, quando o lucro real for decorrente de período de apuração anual, o valor que servirá de base ao arbitramento será proporcional ao número de meses do período de apuração considerado (Lei nº 8.981, de 1995, art. 51, § 2º; e Lei nº 9.430, de 1996, art. 1º).
+> § 3º Na hipótese prevista neste artigo, os coeficientes de que tratam os incisos II ao IV do caput deverão ser multiplicados pelo número de meses do período de apuração (Lei nº 9.430, de 1996, art. 27, § 1º).
+> § 4º Na hipótese de utilização das alternativas de cálculo previstas nos incisos V ao VIII do caput, o lucro arbitrado será o valor resultante da soma dos valores apurados para cada mês do período de apuração (Lei nº 9.430, de 1996, art. 27, § 2º).
+> § 5º Nas alternativas previstas nos incisos V e VI do caput, as compras serão consideradas pelos valores totais das operações e os valores decorrentes do ajuste deverão ser incluídos ao valor presente de que trata o inciso III do caput do art. 184 da Lei nº 6.404, de 1976 (Lei nº 8.981, de 1995, art. 51, § 4º).
+>
+> Art. 609. Serão acrescidos à base de cálculo os ganhos de capital, os rendimentos e os ganhos líquidos auferidos em aplicações financeiras, as demais receitas, os resultados positivos decorrentes de receitas não abrangidas pelo disposto no art. 604, com os valores decorrentes do ajuste a valor presente de que trata o inciso VIII do caput do art. 183 da Lei nº 6.404, de 1976, e os demais valores determinados neste Regulamento, auferidos no período de apuração, observado o disposto nos art. 237, art. 238, art. 249, § 3º, art. 606 e art. 607 (Lei nº 9.430, de 1996, art. 27, caput, inciso II).
+> § 8º Os juros sobre o capital próprio e as multas por rescisão contratual de que tratam, respectivamente, os art. 355 e art. 740, serão adicionados à base de cálculo (Lei nº 9.430, de 1996, art. 51 e art. 70, § 3º, inciso III).
+> § 10. Os valores recuperados correspondentes a custos e despesas, inclusive com perdas no recebimento de créditos, deverão ser adicionados ao lucro arbitrado para fins de determinação do imposto sobre a renda devido, exceto se o contribuinte comprovar não os ter deduzido em período anterior no qual tenha se submetido ao regime de tributação com base no lucro real ou que se refiram a período ao qual tenha se submetido ao regime de tributação com base no lucro presumido ou arbitrado (Lei nº 9.430, de 1996, art. 53).
+> § 13. A pessoa jurídica que, até o ano-calendário anterior, houver sido tributada com base no lucro real, deverá adicionar à base de cálculo do imposto sobre a renda, correspondente ao primeiro período de apuração no qual for tributada com base no lucro arbitrado, os saldos dos valores cuja tributação havia diferido, independentemente da necessidade de controle na parte “B” do Lalur (Lei nº 9.430, de 1996, art. 54).
+> § 14. Na hipótese de arbitramento do lucro da pessoa jurídica domiciliada no País, os lucros, os rendimentos e os ganhos de capital oriundos do exterior serão adicionados ao lucro arbitrado para fins de determinação da base de cálculo do imposto sobre a renda (Lei nº 9.430, de 1996, art. 16, § 3º).
+>
+> Art. 610. Verificada omissão de receita, o montante omitido será computado para fins de determinação da base de cálculo do imposto sobre a renda devido e do adicional, se for o caso, no período de apuração correspondente, observado o disposto no art. 605 (Lei nº 9.249, de 1995, art. 24, caput).
+> Parágrafo único. Na hipótese de pessoa jurídica com atividades diversificadas, em que não seja possível a identificação da atividade a que se refere a receita omitida, esta será adicionada àquela que corresponder o percentual mais elevado (Lei nº 9.249, de 1995, art. 24, § 1º).
+>
+> Art. 613. Poderá ser deduzido do imposto sobre a renda apurado na forma estabelecida neste Título o imposto pago ou retido na fonte sobre as receitas que integraram a base de cálculo, vedada qualquer dedução a título de incentivo fiscal (Lei nº 8.981, de 1995, art. 34; Lei nº 9.430, de 1996, art. 51, parágrafo único; e Lei nº 9.532, de 1997, art. 10).
+> Parágrafo único. Na hipótese em que o imposto sobre a renda retido na fonte ou pago seja superior ao devido, a diferença poderá ser utilizada na compensação de débitos próprios, nos termos estabelecidos no art. 940 (Lei nº 9.430, de 1996, art. 74).
+
+> [!tip]- Lupa: as duas contas do arbitrado
+> **A ideia em uma frase:** se o Fisco sabe quanto a empresa vendeu, usa o presumido com 20% a mais; se não sabe, escolhe outro número da empresa (lucro antigo, ativo, capital, PL, compras, folha, aluguel) e aplica um coeficiente.
+> **Passo a passo** (exemplo ilustrativo (sem lastro)): (a) receita conhecida de R$ 1.000.000,00 no trimestre, comércio: 1.000.000 × 9,6% = R$ 96.000,00, mais acréscimos. (b) Receita desconhecida, aluguel de R$ 10.000,00 por mês: 0,9 × 10.000 × 3 meses = R$ 27.000,00, mais acréscimos.
+> **O erro clássico:** dizer que o contribuinte pode arbitrar com receita desconhecida; usar o percentual do presumido sem o acréscimo de 20%; esquecer que instituições financeiras têm 45% fixo; trocar o 1,5 (lucro real) pelo 0,15.
+
+> [!info]- Ponte
+> - [[#IRPJ: lucro presumido — base de cálculo, percentuais e acréscimo da LC 224/2025 (RIR/2018, arts. 591, 592 e 595; LC 224/2025, art. 4º, §§ 4º e 5º)]]: mesmos percentuais de partida e mesmos acréscimos.
+
+### IRPJ: omissão de receitas — presunções e tratamento (RIR/2018, arts. 293 a 300)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Por que importa (p. 19):** nos três regimes a base parte da receita; omitir receita reduz o imposto. Diante dos indícios que a lei lista, o Fisco <mark>presume a omissão</mark> e o **ônus da prova** passa à PJ.
+- **Presunções (p. 19):**
+  - **art. 293:** saldo credor de caixa; falta de escrituração de pagamentos; <mark>manutenção no passivo de obrigações já pagas ou sem exigibilidade comprovada</mark> (passivo fictício: o passivo registrado é maior que as obrigações reais);
+  - **art. 294:** suprimentos de caixa de administradores, sócios, titular ou acionista controlador sem prova da **entrega** e da **origem** dos recursos;
+  - **art. 298:** diferenças no levantamento quantitativo de matérias-primas e produtos intermediários (também para mercadorias de revenda, § 3º);
+  - **art. 299:** <mark>depósitos bancários de origem não comprovada</mark> pela PJ regularmente intimada.
+- **Arbitramento da receita (arts. 295 a 297):** a falta de nota fiscal ou a nota com valor menor também é omissão (art. 295); com indícios, o Fisco pode arbitrar a receita pelo movimento de três dias alternados do mês (art. 296).
+- **Tratamento (art. 300, p. 20):** o imposto e o adicional são lançados <mark>pelo regime a que a PJ estava submetida</mark> no período da omissão. No presumido ou no arbitrado com atividades diversificadas, sem saber a origem, a receita vai para a atividade de **percentual mais elevado** (art. 610, parágrafo único; inédita, p. 61).
+
+> [!quote]- Texto literal: RIR/2018, arts. 293 a 300 (Planalto, vigente)
+> Art. 293. Caracteriza-se como omissão no registro de receita, ressalvada ao contribuinte a prova da improcedência da presunção, a ocorrência das seguintes hipóteses (Decreto-Lei nº 1.598, de 1977, art. 12, § 2º; e Lei nº 9.430, de 1996, art. 40):
+> I - a indicação na escrituração de saldo credor de caixa;
+> II - a falta de escrituração de pagamentos efetuados; ou
+> III - a manutenção no passivo de obrigações já pagas ou cuja exigibilidade não seja comprovada.
+>
+> Art. 294. Provada a omissão de receita, por indícios na escrituração do contribuinte ou por outro elemento de prova, a autoridade tributária poderá arbitrá-la com base no valor dos recursos de caixa fornecidos à empresa por administradores, sócios da sociedade não anônima, titular da empresa individual, ou por acionista controlador da companhia, se a efetividade da entrega e a origem dos recursos não forem comprovadamente demonstradas (Decreto-Lei nº 1.598, de 1977, art. 12, § 3º).
+>
+> Art. 295. Caracteriza omissão de receita ou de rendimentos, incluídos os ganhos de capital, a falta de emissão de nota fiscal, recibo ou documento equivalente, no momento da efetivação das operações de venda de mercadorias, prestação de serviços, operações de alienação de bens móveis, locação de bens móveis e imóveis ou outras transações realizadas com bens ou serviços, e a sua emissão com valor inferior ao da operação (Lei nº 8.846, de 1994, art. 1º e art. 2º).
+>
+> Art. 296. Verificada a omissão de receita por meio de indícios, a autoridade tributária poderá, para fins de determinação da base de cálculo sujeita à incidência do imposto sobre a renda, arbitrar a receita do contribuinte, tomando por base as receitas, apuradas em procedimento fiscal, correspondentes ao movimento diário das vendas, da prestação de serviços e de outras operações (Lei nº 8.846, de 1994, art. 6º, caput).
+>
+> Art. 298. A omissão de receita poderá, também, ser determinada a partir de levantamento por espécie de quantidade de matérias-primas e produtos intermediários utilizados no processo produtivo da pessoa jurídica (Lei nº 9.430, de 1996, art. 41, caput).
+> § 3º Os critérios de apuração de receita omitida de que trata este artigo aplicam-se, também, às empresas comerciais, relativamente às mercadorias adquiridas para revenda (Lei nº 9.430, de 1996, art. 41, § 3º).
+>
+> Art. 299. Caracterizam-se também como omissão de receita os valores creditados em conta de depósito ou de investimento mantida junto a instituição financeira, em relação aos quais o titular, pessoa jurídica, regularmente intimado, não comprove, por meio de documentação hábil e idônea, a origem dos recursos utilizados nessas operações (Lei nº 9.430, de 1996, art. 42, caput).
+> § 1º O valor omitido das receitas será considerado auferido ou recebido no mês do crédito efetuado pela instituição financeira (Lei nº 9.430, de 1996, art. 42, § 1º).
+> § 3º Para fins de determinação da receita omitida, os créditos serão analisados de forma individualizada, hipótese em que não serão considerados os créditos decorrentes de transferência de outras contas da própria pessoa jurídica (Lei nº 9.430, de 1996, art. 42, § 3º, inciso I).
+>
+> Art. 300. Verificada a omissão de receita, a autoridade tributária determinará o valor do imposto sobre a renda e o valor do adicional a serem lançados de acordo com o regime de tributação a que estiver submetida a pessoa jurídica no período de apuração a que corresponder a omissão (Lei nº 9.249, de 1995, art. 24).
+
+> [!tip]- Lupa: as presunções de omissão
+> **A ideia em uma frase:** cada presunção é um rastro de dinheiro que entrou sem passar pela receita: caixa negativo, pagamento sem registro, dívida que já foi paga, sócio que "emprestou" sem provar, estoque que não fecha, depósito sem origem.
+> **Passo a passo:** (1) Ache o indício na escrituração. (2) A lei presume a omissão: o Fisco não precisa provar a venda. (3) A PJ pode provar o contrário. (4) Lance pelo regime do período: no real, pelo lucro; no presumido ou arbitrado, aplicando o percentual sobre a receita omitida.
+> **O erro clássico:** chamar a obrigação já paga mantida no passivo de "ativo fictício" ou de "devedores duvidosos" (é passivo fictício, omissão de receita: CESPE 2024, SEFAZ-AC, p. 46–47); jogar a receita omitida de origem incerta na atividade de percentual **menor**.
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Fiscalização: omissão de receita e presunções (art. 335)]]: as mesmas presunções na LC 214/2025 para IBS e CBS; a FGV cobrou quatro questões sobre elas.
+> - [[P2 - Contabilidade Avançada e de Custos#- Tributos sobre Lucro (CPC 32); e]]: o art. 293 do RIR do lado contábil.
+> - [[#IRPF: lançamento por homologação, lançamento de ofício e sinais exteriores de riqueza (CTN, art. 150; RIR/2018, arts. 902, 909 e 910)]]: depósitos bancários de origem não comprovada também na PF.
+
+### IRPJ: lucro da exploração e incentivos regionais — SUDENE, SUDAM e ZPE (RIR/2018, arts. 626 a 640 e 676; DL 1.598/1977, art. 19)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Dois mecanismos (p. 20–21):** (I) **isenção ou redução** do imposto calculado sobre o **lucro da exploração** (incentivos regionais, só para PJ do **lucro real**, que por isso é obrigada a esse regime, art. 257, IV); (II) **deduções** diretas do imposto apurado (doações, patrocínios, programas sociais). No presumido e no arbitrado não há nenhum dos dois (Lei 9.532, art. 10). A concessão de qualquer incentivo da RFB depende da quitação de tributos federais (Lei 9.069/1995, art. 60, só pelo PDF, p. 21).
+- **Lucro da exploração (DL 1.598, art. 19; RIR, art. 626; p. 21–22):** <mark>lucro líquido do período ajustado pela exclusão</mark> de: (a) receitas financeiras que excedem as despesas financeiras; (b) rendimentos e prejuízos de participações societárias; (c) outras receitas e despesas do art. 187, IV, da Lei 6.404; (d) ganhos ou perdas de avaliação a valor justo. Parte-se do lucro líquido **depois da CSLL** (art. 626, § 1º). ⚠️ Não é o lucro real: é a fatia do lucro que vem da atividade incentivada.
+- **SUDENE (arts. 627 a 632, p. 22–23):** Estados do Nordeste e municípios de MG e do ES da LC 125/2007. Projeto aprovado de instalação, ampliação, modernização ou diversificação em setor prioritário: <mark>redução de 75% do IRPJ e do adicional</mark> sobre o lucro da exploração. Fabricantes de bens de inclusão digital: **isenção** (§ 2º). Fruição por <mark>10 anos, contados do ano-calendário de início da fruição</mark> (§ 4º), com laudo da SUDENE (art. 632). Vários estabelecimentos: só os da área (art. 630); atividades não incentivadas exigem registros separados (art. 631).
+- **SUDAM (arts. 634 a 637, p. 23–24):** AC, AP, AM, MT, RO, RR, TO, PA e o Maranhão a oeste do meridiano 44º; mesmas regras (75%, 10 anos, laudo da SUDAM, isenção para inclusão digital).
+- **Prazo dos projetos (p. 23):** a Lei 14.753/2023 prorrogou até <mark>31/12/2028</mark> o prazo para protocolizar e aprovar os projetos na SUDENE e na SUDAM (só pelo PDF; o RIR ainda diz 31/12/2018).
+- **Não é modernização (art. 638, p. 24):** a simples alteração da razão social, transformação, incorporação ou fusão.
+- **ZPE (art. 640, p. 24):** os incentivos regionais também valem para a PJ instalada em ZPE; a Lei 11.508/2007 foi alterada pela Lei 14.184/2021, e a regra geral é que a empresa da ZPE só goza dos benefícios previstos nessa lei.
+- **Controle (art. 676, p. 24–25):** a beneficiária destaca, em cada período, o valor da isenção ou da redução na declaração (hoje, a ECF).
+
+> [!warning]- Divergências e atualizações
+> - O RIR/2018, art. 626, IV, ainda lista a exclusão das **subvenções para investimento e doações do Poder Público**; ela foi revogada no DL 1.598, art. 19, pela **Lei 14.789/2023**, com efeitos desde 1º/1/2024 (Planalto e PDF, p. 22).
+> - Os arts. 628, 629, 634 e 635 do RIR falam em projetos aprovados "até 31 de dezembro de 2018"; o PDF dá o prazo de **2028** pela Lei 14.753/2023, que não foi conferida.
+
+> [!quote]- Texto literal: DL 1.598/1977, art. 19, caput (Planalto, vigente)
+> Art. 19. Considera-se lucro da exploração o lucro líquido do período-base, ajustado pela exclusão dos seguintes valores: (Redação dada pela Lei nº 7.959, de 1989)
+> I - a parte das receitas financeiras que exceder das despesas financeiras, sendo que, no caso de operações prefixadas, considera-se receita ou despesa financeira a parcela que exceder, no mesmo período, à correção monetária dos valores aplicados; (Redação dada pela Lei nº 7.959, de 1989)
+> II - os rendimentos e prejuízos das participações societárias; e
+> III – outras receitas ou outras despesas de que trata o inciso IV do caput do art. 187 da Lei no 6.404, de 15 de dezembro de 1976; (Redação dada pela Lei nº 11.941, de 2009)
+> (...) (inciso IV revogado pela Lei nº 14.789, de 2023)
+> VI - ganhos ou perdas decorrentes de avaliação de ativo ou passivo com base no valor justo. (Incluído pela Lei nº 12.973, de 2014)
+
+> [!quote]- Texto literal: RIR/2018, arts. 626, 628, 630 a 632, 638, 640 e 676 (Planalto; o inciso IV do art. 626 está revogado na lei)
+> Art. 626. Considera-se lucro da exploração o lucro líquido do período de apuração, observado o disposto no art. 259, antes de deduzida a provisão para o imposto sobre a renda, ajustado pela exclusão dos seguintes valores (Decreto-Lei nº 1.598, de 1977, art. 19, caput):
+> I - a parte das receitas financeiras que exceder às despesas financeiras, observado o disposto no art. 404 (Decreto-Lei nº 1.598, de 1977, art. 19, caput, inciso I);
+> II - os rendimentos e os prejuízos das participações societárias (art);
+> III - as outras receitas ou despesas de que trata o inciso IV do caput do art. 187 da Lei nº 6.404, de 1976 (Decreto-Lei nº 1.598, de 1977, art. 19, caput, inciso III);
+> IV - as subvenções para investimento, inclusive por meio de isenção e redução de impostos, concedidas como estímulo à implantação ou à expansão de empreendimentos econômicos, e as doações feitas pelo Poder Público (Decreto-Lei nº 1.598, de 1977, art. 19, caput, inciso V); e
+> V - os ganhos ou as perdas decorrentes de avaliação de ativo ou passivo com base no valor justo (Decreto-Lei nº 1.598, de 1977, art. 19, caput, inciso VI).
+> § 1º No cálculo do lucro da exploração, a pessoa jurídica deverá tomar por base o lucro líquido apurado, depois de deduzida a CSLL.
+>
+> Art. 628. Sem prejuízo das demais normas em vigor aplicáveis à matéria, a partir do ano-calendário de 2000, as pessoas jurídicas que tenham projeto protocolizado e aprovado a partir de 25 de agosto de 2000 e até 31 de dezembro de 2018, para instalação de empreendimento enquadrado em setores da economia considerados, em ato do Poder Executivo federal, prioritários para o desenvolvimento regional nas áreas de atuação da Sudene terão direito à redução de setenta e cinco por cento do imposto sobre a renda e do adicional, calculados com base no lucro da exploração (Medida Provisória nº 2.199-14, de 24 de agosto de 2001, art. 1º, caput).
+> § 2º As pessoas jurídicas fabricantes de máquinas, equipamentos, instrumentos e dispositivos com base em tecnologia digital, destinados ao programa de inclusão digital com projeto aprovado nos termos estabelecidos no caput, terão direito à isenção do imposto sobre a renda e do adicional, calculados com base no lucro da exploração (Medida Provisória nº 2.199-14, de 2001, art. 1º, § 1º-A).
+> § 4º O prazo de fruição do benefício fiscal será de dez anos, contado do ano-calendário do início de sua fruição (Medida Provisória nº 2.199-14, de 2001, art. 1º, § 3º).
+>
+> Art. 630. Quando se verificar pluralidade de estabelecimentos, será reconhecido o direito à isenção e à redução de que trata esta Seção em relação aos rendimentos dos estabelecimentos instalados na área de atuação da Sudene (Lei nº 4.239, de 27 de junho de 1963, art. 16, § 1º).
+> Parágrafo único. Para fins do disposto neste artigo, as pessoas jurídicas interessadas deverão demonstrar em sua contabilidade, com clareza e exatidão, os elementos de que se compõem as operações e os resultados do período de apuração de cada um dos estabelecimentos que operem na área de atuação da Sudene (Lei nº 4.239, de 1963, art. 16, § 2º).
+>
+> Art. 631. Se a pessoa jurídica mantiver atividades não consideradas como prioritárias para o desenvolvimento regional, deverá efetuar, em relação às atividades beneficiadas, registros contábeis específicos, para destacar e demonstrar os elementos de que se compõem os seus custos, as suas receitas e os seus resultados (Lei nº 4.239, de 1963, art. 16, § 2º).
+> Parágrafo único. Na hipótese de o sistema de contabilidade adotado pela pessoa jurídica não oferecer condições para apuração do lucro por atividade, este poderá ser estabelecido com base na relação entre as receitas líquidas das atividades incentivadas e a receita líquida total, observado o disposto no art. 554.
+>
+> Art. 632. O pedido de redução ou isenção do imposto de que tratam o art. 628, caput e § 2º, e o art. 629, caput e § 2º, será apresentado na unidade da Secretaria da Receita Federal do Brasil do Ministério da Fazenda competente e será instruído com o laudo expedido pela Sudene (Lei nº 4.239, de 1963, art. 16; e Medida Provisória nº 2.199-14, de 2001, art. 2º).
+>
+> Art. 638. Para fins do benefício de que trata este Capítulo, não se considera como modernização, ampliação ou diversificação a simples alteração da razão ou da denominação social, a transformação, a incorporação ou a fusão de empresas existentes.
+>
+> Art. 640. Os incentivos de que trata este Capítulo também se aplicam às pessoas jurídicas instaladas em Zona de Processamento de Exportação (Lei nº 11.508, de 2007, art. 18, § 4º, inciso II).
+>
+> Art. 676. A pessoa jurídica beneficiária do incentivo de isenção ou de redução de que tratam os art. 628, art. 629, art. 634 e art. 635 destacará, em cada período de apuração, na sua declaração de rendimentos o valor da isenção ou da redução.
+
+> [!tip]- Lupa: lucro da exploração × lucro real
+> **A ideia em uma frase:** o incentivo regional premia a atividade instalada na região, não o ganho financeiro ou societário da empresa; por isso a base é o lucro líquido sem esses resultados.
+> **Passo a passo** (exemplo ilustrativo (sem lastro)): lucro líquido (depois da CSLL) de R$ 1.000.000,00, com R$ 100.000,00 de receita financeira líquida e R$ 50.000,00 de equivalência patrimonial. Lucro da exploração = 1.000.000 − 100.000 − 50.000 = R$ 850.000,00. Se o projeto é da SUDENE, a redução é de 75% do IRPJ e do adicional calculados sobre esses R$ 850.000,00.
+> **O erro clássico:** dizer que a redução de 75% incide sobre o **lucro real**; contar os 10 anos do início do **projeto** (contam do ano de início da **fruição**; inédita, p. 37); achar que a incorporação ou a fusão basta como modernização.
+
+> [!info]- Ponte
+> - [[#IRPJ: lucro real — obrigados e opção (RIR/2018, art. 257)]]: quem goza de isenção ou redução é obrigado ao lucro real.
+> - [[#IRPJ: isenções (RIR/2018, arts. 184 a 192 e 861)]]: o Prouni também usa o lucro da exploração.
+> - [[P2 - Legislação Aduaneira]]: ZPE e ZFM do lado aduaneiro (Nota 05).
+
+### IRPJ: deduções do imposto devido — adicional intocável, PAT, Empresa Cidadã e fundos (RIR/2018, arts. 625 e 641 a 651)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Regra de ouro (art. 625, p. 25):** as deduções de incentivo saem do imposto à alíquota de 15%; <mark>o adicional de 10% é recolhido integralmente, sem deduções</mark>. Os incentivos regionais (SUDENE, SUDAM) são outra coisa: reduzem também o adicional, porque a lei especial assim prevê.
+- **Corte da LC 224/2025 (p. 25–26):** desde 1º/1/2026, os incentivos federais alcançados pela lei sofrem redução de **10%**; nas deduções do IRPJ, em regra, aplica-se 90% sobre o limite ou a vantagem. Há exceções na própria lei, e o PDF manda estudar os percentuais originais. ⚠️ A LC 239/2026 elevou o corte para **20%** a partir de 2027 para o IRPJ (art. 4º, § 4º, V, e art. 15; ver o heading do presumido).
+- **PAT (arts. 641 a 647, p. 26–27):** dedução de <mark>15% sobre as despesas de custeio</mark> do programa, <mark>limitada a 4% do IRPJ</mark> do período; o excesso passa para os **dois anos-calendário seguintes**. Custeio = custo direto e exclusivo da alimentação. Em regra, trabalhadores de até **5 salários mínimos** (todos, no serviço próprio ou na distribuição por fornecedora), contando no máximo **1 salário mínimo** por trabalhador; a participação do trabalhador é limitada a **20%** do custo da refeição. Despesas destacadas em subtítulos (art. 646); execução inadequada = perda do incentivo (art. 647). Além da dedução do imposto, a despesa é dedutível como custo ou despesa operacional.
+- **Empresa Cidadã (art. 648, p. 27):** só no **lucro real**; deduz do imposto a remuneração integral paga nos dias de <mark>prorrogação</mark> da licença-maternidade e da licença-paternidade, <mark>vedada a dedução como despesa operacional</mark>.
+- **Fundos da Criança e do Adolescente (art. 649, p. 27–28) e do Idoso (art. 651, p. 28):** cada um até <mark>1% do IRPJ devido</mark>; doação no próprio período; em espécie ou em bens (pelo **valor contábil**); vedada a dedução como despesa operacional.
+
+> [!quote]- Texto literal: RIR/2018, arts. 625, 641, 642, 645 a 649 e 651 (Planalto, vigente)
+> Art. 625. O valor do adicional de que trata este Título será recolhido integralmente como receita da União, hipótese em que não serão permitidas deduções (Lei nº 9.249, de 1995, art. 3º, § 4º).
+>
+> Art. 641. A pessoa jurídica poderá deduzir do imposto sobre a renda devido o valor equivalente à aplicação da alíquota do imposto sobre a soma das despesas de custeio realizadas no período de apuração, no PAT, instituído pela Lei nº 6.321, de 14 de abril de 1976, nos termos estabelecidos nesta Seção (Lei nº 6.321, de 1976, art. 1º).
+> Parágrafo único. As despesas de custeio admitidas na base de cálculo do incentivo são aquelas que vierem a constituir o custo direto e exclusivo do serviço de alimentação, e poderão ser considerados, além da matéria-prima, da mão de obra, dos encargos decorrentes de salários, do asseio e dos gastos de energia diretamente relacionados ao preparo e à distribuição das refeições.
+>
+> Art. 642. A dedução de que trata o art. 641 fica limitada a quatro por cento do imposto sobre a renda devido em cada período de apuração e o excesso poderá ser transferido para dedução nos dois anos-calendário subsequentes (Lei nº 6.321, de 1976, art. 1º, § 1º e § 2º; e Lei nº 9.532, de 1997, art. 5º).
+>
+> Art. 645. Os programas de que trata esta Seção deverão conferir prioridade ao atendimento dos trabalhadores de baixa renda e ficarão limitados àqueles contratados pela pessoa jurídica beneficiária (Lei nº 6.321, de 1976, art. 2º).
+> § 1º A dedução de que trata o art. 641: (Redação dada pelo Decreto nº 10.854, de 2021) Vigência
+> I - será aplicável em relação aos valores despendidos para os trabalhadores que recebam até cinco salários mínimos e poderá englobar todos os trabalhadores da empresa beneficiária, nas hipóteses de serviço próprio de refeições ou de distribuição de alimentos por meio de entidades fornecedoras de alimentação coletiva; e (Incluído pelo Decreto nº 10.854, de 2021) Vigência
+> II - deverá abranger apenas a parcela do benefício que corresponder ao valor de, no máximo, um salário-mínimo. (Incluído pelo Decreto nº 10.854, de 2021) Vigência
+> § 2º A participação do trabalhador fica limitada a vinte por cento do custo direto da refeição.
+>
+> Art. 646. A pessoa jurídica deverá destacar contabilmente, com subtítulos por natureza de gastos, as despesas constantes do PAT.
+>
+> Art. 647. A execução inadequada do PAT ou o desvio ou o desvirtuamento de suas finalidades acarretará a perda do incentivo fiscal e a aplicação das penalidades previstas neste Regulamento.
+>
+> Art. 648. A pessoa jurídica tributada com base no lucro real poderá deduzir do imposto sobre a renda devido, em cada período de apuração, o total da remuneração integral da empregada e do empregado pago nos dias de prorrogação de sua licença-maternidade e de sua licença-paternidade, vedada a dedução como despesa operacional (Lei nº 11.770, de 9 de setembro de 2008, art. 5º).
+>
+> Art. 649. A pessoa jurídica poderá deduzir do imposto sobre a renda devido o total das doações efetuadas aos Fundos dos Direitos da Criança e do Adolescente nacional, distrital, estaduais e municipais, devidamente comprovadas, vedada a dedução como despesa operacional (Lei nº 8.069, de 1990, art. 260, caput).
+> § 1º A dedução de que trata o caput não poderá ultrapassar um por cento do imposto sobre a renda devido (Lei nº 8.069, de 1990, art. 260, caput, inciso I).
+> § 2º A doação de que trata este artigo deverá ser efetuada no período a que se refere a apuração do imposto sobre a renda e poderá ser deduzida (Lei nº 8.069, de 1990, art. 260-B):
+> I - do imposto sobre a renda devido no trimestre, para as pessoas jurídicas que apuram o imposto trimestralmente; e
+> II - do imposto sobre a renda devido mensalmente e no ajuste anual, para as pessoas jurídicas que apuram o imposto anualmente.
+> § 3º As doações de que trata o caput podem ser efetuadas em espécie ou em bens (Lei nº 8.069, de 1990, art. 260-C).
+> § 4º Na hipótese de doação em bens, a pessoa jurídica deverá considerar como valor dos bens doados o seu valor contábil (Lei nº 8.069, de 1990, art. 260-E, caput, inciso III, alínea “b”).
+>
+> Art. 651. A partir de 1º de janeiro de 2011, a pessoa jurídica poderá deduzir do imposto sobre a renda devido, em cada período de apuração, o total das doações feitas aos Fundos do Idoso nacional, distrital, estaduais e municipais, devidamente comprovadas, vedada a dedução como despesa operacional (Lei nº 12.213, de 2010, art. 3º, caput).
+> Parágrafo único. A dedução de que trata o caput não poderá ultrapassar um por cento do imposto sobre a renda devido (Lei nº 12.213, de 2010, art. 3º, parágrafo único).
+
+> [!tip]- Lupa: quadro das deduções do imposto
+> **A ideia em uma frase:** o incentivo sai do imposto, não do lucro; e quando sai do imposto, a lei quase sempre proíbe usar o mesmo valor como despesa (para não contar duas vezes).
+>
+> | Incentivo | Limite | Também é despesa? |
+> | --- | --- | --- |
+> | PAT | 4% (excesso: 2 anos) | sim |
+> | Empresa Cidadã | sem limite próprio | não |
+> | Fundos da criança e do idoso | 1% cada | não |
+> | Rouanet, art. 18 (segmentos) | 4% (somado) | não |
+> | Rouanet, art. 26 (demais) | 40% das doações, 30% dos patrocínios, até 4% | sim |
+> | Audiovisual, investimento | ver divergência | sim |
+> | Audiovisual, patrocínio | 4% | não |
+> | Desporto (LC 222/2025) | 2% até 2027; 3% depois; 4% inclusão social | não |
+> | Pronon e Pronas/PCD | 1% cada | não |
+>
+> **O erro clássico:** deduzir o incentivo do adicional; aceitar Empresa Cidadã ou fundo da criança como despesa; achar que o presumido pode usar qualquer um deles.
+
+> [!info]- Ponte
+> - [[#IRPJ: alíquota, adicional e lançamento (RIR/2018, arts. 623, 624, 901 e 902)]]: o adicional que nenhuma dedução de incentivo alcança.
+> - [[#IRPF: rendimento bruto e isenções do trabalho e assemelhados (RIR/2018, arts. 33 e 35, I)]]: a parcela *in natura* do PAT não é rendimento do empregado.
+
+### IRPJ: deduções por cultura, audiovisual, desporto e saúde (RIR/2018, arts. 537 a 539, 546, 547, 556 e 578; LC 222/2025, arts. 9º e 23)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Quem usa:** só a PJ do <mark>lucro real</mark>, em todos estes incentivos (p. 28–32).
+- **Rouanet, art. 18 — segmentos específicos (art. 538, p. 28–29):** artes cênicas, livros de valor artístico, literário ou humanístico, música erudita ou instrumental, exposições de artes visuais, acervos, curta e média metragem, patrimônio cultural, salas de cinema e teatro em municípios com menos de 100 mil habitantes. Deduz <mark>o valor integral</mark> do imposto, nos limites da lei, e <mark>não pode deduzir como despesa</mark> (§ 2º).
+- **Rouanet, art. 26 — demais projetos (art. 539, p. 29):** deduz <mark>40% das doações e 30% dos patrocínios</mark>, até **4%** do IRPJ, e ainda pode lançar o valor integral como **despesa operacional** (§ 2º). A soma de Rouanet e audiovisual não passa de 4% do imposto (art. 556).
+- **Audiovisual (arts. 546 e 547, p. 29–31):** (I) **investimento** em quotas de obras brasileiras independentes, aprovadas pela Ancine, pelo mercado de capitais: deduz do imposto **e** é despesa operacional; (II) **patrocínio**: deduz até <mark>4%</mark> do imposto, só o despendido no período, e <mark>não é despesa</mark> nem no lucro real nem na base da CSLL. A Lei 15.132/2025 prorrogou os dois até **2029** (só pelo PDF). Investimento compra direitos de comercialização; patrocínio é apoio institucional ou promocional.
+- **Desporto e paradesporto (LC 222/2025, p. 31):** a LC 222/2025 revogou a Lei 11.438/2006 (base do art. 557 do RIR). Doação ou patrocínio a projeto aprovado pelo Ministério do Esporte: limite permanente de <mark>3%</mark>, mas <mark>2% até 2027</mark> (art. 23); <mark>4%</mark> para projeto de inclusão social, somado à Rouanet (art. 26) e ao audiovisual (art. 1º). Não é despesa no lucro real nem na CSLL.
+- **Pronon e Pronas/PCD (art. 578, p. 31–32):** doações e patrocínios a ações aprovadas pelo Ministério da Saúde: até <mark>1% para cada programa</mark>; bens pelo valor contábil; não é despesa. Pelo PDF, vale até o ano-calendário de **2026** (Leis 12.715/2012 e 14.564/2023, só pelo PDF; o RIR diz 2021).
+- **Finor e Finam (arts. 653 a 660, p. 32):** aplicação de até 6% do imposto só até 31/12/2017; o Funres acabou em 2013. Hoje só interessa como história.
+
+> [!warning]- Divergências do PDF com o RIR/2018
+> - **Investimento audiovisual:** o PDF diz que a dedução da PJ é limitada a **1%** do IRPJ (p. 30); o RIR, art. 546, § 3º, diz **3%**. A redação nova da Lei 8.685/1993 (pela Lei 15.132/2025) não foi conferida.
+> - **Rouanet, art. 18:** o PDF acrescenta música **regional** e **jogos eletrônicos** independentes (p. 28–29), que o RIR, art. 538, não traz (alterações posteriores da Lei 8.313/1991, não conferidas).
+> - Os prazos do RIR (audiovisual "até 2017", Pronon "até 2021") estão vencidos; os do PDF (2029 e 2026) vêm de leis não conferidas.
+
+> [!quote]- Texto literal: RIR/2018, arts. 538, 539, 546, 547, 556 e 578 (Planalto; prazos do RIR desatualizados)
+> Art. 538. Na forma e nas condições previstas no caput do art. 537, a pessoa jurídica tributada com base no lucro real poderá deduzir do imposto sobre a renda devido as quantias efetivamente despendidas, a título de doações e patrocínios, com base no art. 18 da Lei nº 8.313, de 1991, na produção cultural dos seguintes segmentos (Lei nº 8.313, de 1991, art. 18, caput e § 1º e § 3º):
+> I - artes cênicas;
+> II - livros de valor artístico, literário ou humanístico;
+> III - música erudita ou instrumental;
+> IV - exposições de artes visuais;
+> V - doações de acervos para bibliotecas públicas, museus, arquivos públicos e cinematecas, e treinamento de pessoal e aquisição de equipamentos para a manutenção desses acervos;
+> VI - produção de obras cinematográficas e videofonográficas de curta e média montagem e preservação e difusão do acervo audiovisual;
+> VII - preservação do patrimônio cultural material e imaterial; e
+> VIII - construção e manutenção de salas de cinema e teatro, que poderão funcionar também como centros culturais comunitários, em Municípios com menos de cem mil habitantes.
+> § 1º A dedução não poderá exceder, em cada período de apuração, os limites e as condições estabelecidos na legislação do imposto sobre a renda (Lei nº 8.313, de 1991, art. 18, § 1º).
+> § 2º O valor das doações e dos patrocínios de que trata este artigo não poderá ser deduzido como despesa operacional (Lei nº 8.313, de 1991, art. 18, § 2º).
+>
+> Art. 539. As doações ou os patrocínios efetuados pela pessoa jurídica tributada com base no lucro real, em favor de projetos culturais amparados pelo art. 26 da Lei nº 8.313, de 1991, na forma e nas condições previstas no caput do art. 537, poderão ser deduzidos do imposto sobre a renda devido, a cada período de apuração, nos percentuais máximos de (Lei nº 8.313, de 1991, art. 26, caput, inciso II):
+> I - quarenta por cento das doações; e
+> II - trinta por cento dos patrocínios.
+> § 1º A dedução não poderá exceder, em cada período de apuração, a quatro por cento do imposto sobre a renda devido, observado o disposto no art. 556 (Lei nº 8.313, de 1991, art. 26, caput; e Lei nº 9.532, de 1997, art. 5º).
+> § 2º Sem prejuízo da dedução do imposto sobre a renda devido nos limites de que tratam o caput e o § 1º, a pessoa jurídica tributada com base no lucro real poderá deduzir integralmente o valor das doações e dos patrocínios como despesa operacional (Lei nº 8.313, de 1991, art. 26, § 1º; e Lei nº 9.249, de 1995, art. 13, § 2º, inciso I).
+>
+> Art. 546. Até o exercício financeiro de 2017, inclusive, as pessoas jurídicas poderão deduzir do imposto sobre a renda devido as quantias referentes a investimentos feitos na produção de obras audiovisuais cinematográficas brasileiras de produção independente, por meio da aquisição de quotas representativas de direitos de comercialização sobre as referidas obras, desde que esses investimentos sejam realizados no mercado de capitais, em ativos previstos em lei e autorizados pela CVM, e os projetos de produção tenham sido previamente aprovados pela Ancine, na forma de regulamento específico (Lei nº 8.685, de 1993, art. 1º, caput).
+> § 3º Os valores aplicados nos investimentos de que trata este artigo poderão ser deduzidos em até três por cento do imposto sobre a renda devido, observado o disposto no § 10 do art. 446 e no art. 493 (Lei nº 8.685, de 1993, art. 1º, § 2º e § 3º; e Lei nº 9.323, de 5 de dezembro de 1996, art. 1º).
+>
+> Art. 547. Até o ano-calendário de 2017, inclusive, as pessoas jurídicas tributadas com base no lucro real poderão deduzir do imposto sobre a renda devido as quantias referentes ao patrocínio à produção de obras cinematográficas brasileiras de produção independente cujos projetos tenham sido previamente aprovados pela Ancine (Lei nº 8.685, de 1993, art. 1º-A, caput).
+> § 1º A dedução prevista neste artigo fica limitada a quatro por cento do imposto sobre a renda devido, observado o disposto no § 10 do art. 446 e no art. 556 (Lei nº 8.685, de 1993, art. 1º-A, § 1º).
+> § 2º Somente são dedutíveis do imposto sobre a renda devido os valores despendidos a título de patrocínio no período de apuração do imposto, trimestral ou anual (Lei nº 8.685, de 1993, art. 1º-A, § 2º).
+> § 3º Os projetos específicos da área audiovisual, cinematográfica de difusão, preservação, exibição, distribuição e infraestrutura técnica apresentados por empresa brasileira poderão ser credenciados pela Ancine para fruição dos incentivos fiscais de que trata o caput, na forma do regulamento (Lei nº 8.685, de 1993, art. 1º-A, § 4º).
+> § 4º A Ancine poderá instituir programas especiais de fomento ao desenvolvimento da atividade audiovisual brasileira para fruição dos incentivos fiscais de que trata o caput (Lei nº 8.685, de 1993, art. 1º-A, § 5º).
+> § 5º As pessoas jurídicas não poderão deduzir o valor do patrocínio de que trata o caput para fins de determinação do lucro real (Lei nº 8.685, de 1993, art. 1º-A, § 3º).
+>
+> Art. 556. A soma das deduções previstas nos art. 537, art. 546, art. 547 e art. 553 não poderá reduzir o imposto sobre a renda devido pela pessoa jurídica em mais de quatro por cento, observado o disposto no art. 625 (Lei nº 8.849, de 28 de janeiro de 1994, art. 6º; Lei nº 9.323, de 1996, art. 1º; e Lei nº 9.532, de 1997, art. 6º, caput, inciso II).
+>
+> Art. 578. A partir do ano-calendário de 2013 e até o ano-calendário de 2021, inclusive, poderão ser deduzidos do imposto sobre a renda devido, em cada período de apuração, trimestral ou anual, pela pessoa jurídica tributada com base no lucro real, na qualidade de incentivadora, os valores correspondentes às doações e aos patrocínios diretamente efetuados em favor de ações e serviços desenvolvidos no âmbito do Pronon e do Pronas/PCD, previamente aprovados pelo Ministério da Saúde e desenvolvidos pelas instituições destinatárias a que se referem os art. 2º e art. 3º da Lei nº 12.715, de 2012. (Lei nº 12.715, de 2012, art. 4º, caput e § 4º).
+> § 3º A pessoa jurídica não poderá deduzir os valores de que trata o caput como despesa operacional (Lei nº 12.715, de 2012, art. 4º, § 4º).
+> § 4º As deduções de que trata este artigo (Lei nº 12.715, de 2012, art. 4º, § 6º, inciso II, alíneas “b” e “d”):
+> I - corresponderão às doações e aos patrocínios efetuados no período de apuração trimestral ou anual do imposto sobre a renda; e
+> II - ficarão limitadas a um por cento do imposto sobre a renda devido em cada período de apuração trimestral ou anual em relação ao Pronon e a um por cento do imposto sobre a renda devido em cada período de apuração trimestral ou anual em relação ao Pronas/PCD, observado, em ambas as hipóteses, o disposto no art. 625.
+> § 5º Na hipótese da doação em bens, a pessoa jurídica deverá considerar como valor dos bens doados o seu valor contábil (Lei nº 12.715, de 2012, art. 5º, caput, inciso II).
+
+> [!quote]- Texto literal: LC 222/2025, arts. 9º e 23 (Planalto, vigente)
+> Art. 9º Poderão ser deduzidos do imposto de renda devido, apurado na Declaração de Ajuste Anual pelas pessoas físicas ou em cada período de apuração, trimestral ou anual, pela pessoa jurídica tributada com base no lucro real, os valores despendidos a título de patrocínio ou de doação no apoio direto a projetos esportivos e paraesportivos previamente aprovados pelo Ministério do Esporte.
+> § 1º As deduções de que trata o caput deste artigo ficarão limitadas:
+> I – relativamente à pessoa jurídica, a 3% (três por cento) do imposto devido, observado o disposto no § 4º do art. 3º da Lei nº 9.249, de 26 de dezembro de 1995, em cada período de apuração; e
+> (...)
+> § 2º As pessoas jurídicas não poderão deduzir os valores de que trata o caput deste artigo para fins de determinação do lucro real e da base de cálculo da Contribuição Social sobre o Lucro Líquido (CSLL).
+> § 3º Os benefícios de que trata este artigo não excluirão ou reduzirão outros benefícios fiscais e deduções em vigor.
+> § 4º O limite previsto no inciso I do § 1º deste artigo será de 4% (quatro por cento) quando o projeto esportivo ou paraesportivo for destinado a promover a inclusão social por meio do esporte, preferencialmente em comunidades em situação de vulnerabilidade social, nos termos do § 1º do art. 6º desta Lei Complementar, conjuntamente com as deduções a que se referem o art. 26 da Lei nº 8.313, de 23 de dezembro de 1991 (Lei Rouanet), e o art. 1º da Lei nº 8.685, de 20 de julho de 1993 (Lei do Audiovisual).
+> (...)
+> Art. 23. Até o ano-calendário de 2027, inclusive:
+> I – o limite de que trata o inciso I do § 1º do art. 9º desta Lei Complementar será de 2% (dois por cento); e
+> II – o limite de 1% (um por cento) de que trata o inciso II do caput do art. 4º da Lei nº 14.260, de 8 de dezembro de 2021, será observado conjuntamente com o previsto no inciso I do § 1º do art. 9º desta Lei Complementar.
+
+> [!info]- Ponte
+> - [[#IRPF: deduções do imposto a título de incentivo, saldo e quotas (Lei 9.250/1995, arts. 12 a 14; RIR/2018, arts. 80 e 917)]]: os mesmos programas do lado da PF, com outros limites.
+
+### IRPJ: incentivos — transferência na incorporação, perda e restrição (RIR/2018, arts. 670 a 675)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Incorporação (art. 670, p. 33):** incentivos concedidos **por prazo certo** e sob condições podem passar à incorporadora <mark>por sucessão, mediante requerimento desta</mark> (não é automático), respeitando (I) tipo de atividade e produto, (II) localização, (III) período de fruição e (IV) condições de concessão. Pode ser pedida depois do prazo de habilitação, se ainda houver fruição (§ 1º); mudança posterior da lei não prejudica: valem as regras **da época da incorporação** (§ 2º); a incorporadora mantém os estabelecimentos nas mesmas UFs e os níveis de produção e emprego do ano anterior ou da data da incorporação, **o que for maior** (§ 3º).
+- **Perda ou restrição (p. 33–35):**
+
+| Causa | Artigo | Consequência |
+| --- | --- | --- |
+| Mora contumaz em salários (≥ 3 meses, sem motivo grave) | 671 | nenhum benefício fiscal, tributário ou financeiro de União, Estados, DF e Municípios |
+| Dano ambiental sem correção | 672 | perda ou restrição, declarada pela autoridade que concedeu (resolução do Conama) |
+| Transgressão à Lei 8.212/1991 | 673 | **revisão** dos incentivos de tratamento especial |
+| Crime contra a ordem tributária ou falta de nota fiscal | 674 | perda, no ano-calendário, de <mark>todos</mark> os incentivos de redução ou isenção |
+
+- ⚠️ No art. 674 a perda alcança **todos** os benefícios de redução ou isenção do ano, não só os ligados à infração (inédita, p. 35–36).
+- **Entidades desportivas (art. 675, p. 35):** só têm isenções e repasses federais se tiverem viabilidade e autonomia financeiras, regularidade fiscal e trabalhista e compatibilidade com o Plano Nacional do Desporto; o Ministério do Esporte verifica, e quem descumprir o art. 27-A da Lei 9.615/1998 fica inabilitado.
+
+> [!quote]- Texto literal: RIR/2018, arts. 670 a 675 (Planalto, vigente)
+> Art. 670. Os incentivos e os benefícios fiscais concedidos por prazo certo e em função de determinadas condições a pessoa jurídica que vier a ser incorporada poderão ser transferidos, por sucessão, à pessoa jurídica incorporadora, por meio de requerimento desta, desde que observados os limites e as condições estabelecidos na legislação que institui o incentivo ou o benefício, em especial quanto aos aspectos vinculados (Lei nº 11.434, de 2006, art. 8º, caput):
+> I - ao tipo de atividade e de produto;
+> II - à localização geográfica do empreendimento;
+> III - ao período de fruição; e
+> IV - às condições de concessão ou de habilitação.
+> § 1º A transferência dos incentivos ou dos benefícios a que se refere o caput poderá ser concedida após encerrado o prazo original para habilitação, desde que no período estabelecido para a sua fruição (Lei nº 11.434, de 2006, art. 8º, § 1º).
+> § 2º Na hipótese de alteração posterior dos limites e das condições estabelecidos na legislação a que se refere o caput, prevalecerão aqueles vigentes à época da incorporação (Lei nº 11.434, de 2006, art. 8º, § 2º).
+> § 3º A pessoa jurídica incorporadora fica obrigada, ainda, a manter, no mínimo, os estabelecimentos da empresa incorporada nas mesmas unidades da federação previstas nos atos de concessão dos referidos incentivos ou benefícios e os níveis de produção e emprego existentes no ano imediatamente anterior ao da incorporação ou na data desta, o que for maior (Lei nº 11.434, de 2006, art. 8º, § 3º).
+>
+> Art. 671. A empresa em mora contumaz relativamente a salários não poderá ser favorecida com qualquer benefício de natureza fiscal, tributária ou financeira, por parte de órgãos da União, dos Estados, do Distrito Federal e dos Municípios, ou de que estes participem (Decreto-Lei nº 368, de 19 de dezembro de 1968, art. 2º, caput).
+> § 1º Para fins do disposto neste artigo, considera-se mora contumaz o atraso ou a sonegação de salários devidos a seus empregados, por período igual ou superior a três meses, sem motivo grave e relevante, excluídas as causas pertinentes ao risco do empreendimento (Decreto-Lei nº 368, de 1968, art. 2º, § 1º).
+> § 2º A decisão que concluir pela mora contumaz, apurada na forma prevista na legislação específica, será comunicada às autoridades fazendárias locais e ao Ministro de Estado da Fazenda pelo Ministro de Estado do Trabalho (Decreto-Lei nº 368, de 1968, art. 3º, § 2º).
+>
+> Art. 672. Sem prejuízo das penalidades definidas pela legislação federal, estadual e municipal, o não cumprimento das medidas necessárias à preservação ou à correção dos inconvenientes e dos danos causados pela degradação da qualidade ambiental sujeitará os transgressores à perda ou à restrição de benefícios e incentivos fiscais (Lei nº 6.938, de 31 de agosto de 1981, art. 14, caput, inciso II).
+> Parágrafo único. O ato declaratório da perda ou da restrição é atribuição da autoridade administrativa que concedeu os benefícios ou os incentivos, em cumprimento a resolução do Conselho Nacional do Meio Ambiente - Conama (Lei nº 6.938, de 1981, art. 14, § 3º).
+>
+> Art. 673. A empresa que transgredir as normas estabelecidas na Lei nº 8.212, de 1991, além de outras sanções previstas, ficará sujeita à revisão de incentivos fiscais de tratamento tributário especial, observado o disposto em regulamento (Lei nº 8.212, de 1991, art. 95, § 2º, alínea “b”).
+>
+> Art. 674. A prática de atos que configurem crimes contra a ordem tributária, observado o disposto na Lei nº 8.137, de 27 de dezembro de 1990, e a falta de emissão de notas fiscais, nos termos estabelecidos na Lei nº 8.846, de 1994, acarretarão à pessoa jurídica infratora a perda, no ano-calendário correspondente, dos incentivos e dos benefícios de redução ou isenção previstos na legislação tributária (Lei nº 9.069, de 1995, art. 59).
+>
+> Art. 675. Serão beneficiadas com isenções fiscais e repasses de recursos públicos federais da administração pública direta e indireta, nos termos estabelecidos no inciso II do caput do art. 217 da Constituição, somente as entidades do Sistema Nacional do Desporto que (Lei nº 9.615, de 1998, art. 18, caput):
+> I - possuírem viabilidade e autonomia financeiras;
+> II - estiverem em situação regular com as suas obrigações fiscais e trabalhistas;
+> III - demonstrarem compatibilidade entre as ações desenvolvidas para a melhoria das modalidades desportivas e o Plano Nacional do Desporto; e
+> IV - atenderem aos demais requisitos estabelecidos em lei.
+> § 1º A verificação do cumprimento das exigências contidas no inciso I ao inciso IV do caput caberá ao Ministério do Esporte (Lei nº 9.615, de 1998, art. 18, parágrafo único).
+> § 2º O não cumprimento ao disposto no art. 27-A da Lei nº 9.615, de 1998, implicará a inabilitação da entidade de prática desportiva para a percepção dos benefícios de que trata este artigo (Lei nº 9.615, de 1998, art. 27-A, § 4º).
+
+> [!info]- Ponte
+> - [[#IRPJ: responsabilidade dos sucessores (RIR/2018, arts. 196 a 199)]]: a incorporadora sucede nos débitos; aqui, nos incentivos, mas só a pedido.
+
+### IRPJ: imposto a pagar — antecipações, estimativas e imposto pago no exterior (RIR/2018, arts. 228, 465, 599 e 613)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Natureza (p. 39):** não são incentivos; são devolução do que já foi pago ou compensação para evitar dupla tributação.
+- **IRRF como antecipação (arts. 228, III, 599 e 613, p. 39):** em todos os regimes deduz-se o imposto pago ou retido sobre receitas que <mark>entraram na base</mark>: no real trimestral, no trimestre; no real anual, no ajuste; no presumido e no arbitrado, no período. Só no lucro real: o IRRF retido no exterior sobre rendimentos de filial, sucursal, controlada ou coligada em país de tributação favorecida, não compensado lá, compensa-se com o IRPJ da matriz no Brasil (art. 228, § 1º).
+- **Estimativas (art. 228, IV, p. 40):** só no <mark>lucro real anual</mark>; no ajuste deduzem-se as estimativas pagas; o excesso é saldo negativo, compensável ou restituível.
+- **Imposto pago no exterior (art. 465, p. 40–41):** só no <mark>lucro real</mark>; limite = imposto brasileiro sobre as mesmas parcelas, proporcional ao total do imposto e do adicional (§ 1º); documento reconhecido pelo órgão arrecadador e pelo consulado brasileiro (§ 2º), dispensado se a lei do país prevê a incidência paga (§ 5º); conversão pela taxa de venda na data do pagamento, passando pelo dólar se a moeda não tem cotação (§ 3º).
+
+**Fluxo do IRPJ a pagar (p. 41)**
+
+| Lucro real | Presumido e arbitrado |
+| --- | --- |
+| 15% + adicional de 10% | 15% + adicional de 10%, se devido |
+| (−) redução ou isenção sobre o lucro da exploração (SUDENE, SUDAM) | — |
+| (−) deduções de incentivo, sem tocar no adicional | — (vedadas) |
+| (−) IRRF de antecipação; (−) estimativas (anual); (−) imposto pago no exterior | (−) só o IRRF sobre receitas da base |
+| = imposto a pagar ou saldo negativo | = imposto a pagar (o excesso de IRRF é restituível ou compensável) |
+
+> [!quote]- Texto literal: RIR/2018, arts. 228 e 465 (Planalto, vigente)
+> Art. 228. Para efeito de determinação do saldo de imposto a pagar ou a ser compensado, a pessoa jurídica poderá deduzir do imposto sobre a renda devido o valor (Lei nº 9.430, de 1996, art. 2º, § 4º):
+> I - dos incentivos fiscais de dedução do imposto sobre a renda, observados os limites e o disposto no art. 625;
+> II - dos incentivos fiscais de redução e de isenção do imposto sobre a renda, calculados com base no lucro da exploração;
+> III - do imposto sobre a renda pago ou retido na fonte, incidente sobre receitas computadas na determinação do lucro real, observado o disposto nos § 1º e § 2º; e
+> IV - do imposto pago na forma estabelecida no art. 219 ao art. 227.
+> § 1º O imposto retido na fonte sobre rendimentos pagos ou creditados a filial, a sucursal, a controlada ou a coligada de pessoa jurídica domiciliada no País, não compensado em decorrência de a beneficiária ser domiciliada em país enquadrado nas disposições previstas no art. 254, poderá ser compensado com o imposto sobre a renda devido sobre o lucro real da matriz, controladora ou coligada no País quando os resultados da filial, da sucursal, da controlada ou da coligada, que contenham os referidos rendimentos, forem computados na determinação do lucro real da pessoa jurídica no País (Medida Provisória nº 2.158-35, de 2001, art. 9º, caput).
+> § 2º O disposto no art. 465 aplica-se à compensação do imposto sobre a renda a que se refere o § 1º (Medida Provisória nº 2.158-35, de 2001, art. 9º, parágrafo único).
+>
+> Art. 465. A pessoa jurídica poderá compensar o imposto sobre a renda incidente, no exterior, sobre os lucros, os rendimentos, os ganhos de capital e as receitas decorrentes da prestação de serviços efetuada diretamente, computados no lucro real, até o limite do imposto sobre a renda incidente, no País, sobre os referidos rendimentos, ganhos de capital e receitas de prestação de serviços (Lei nº 9.249, de 1995, art. 26, caput; e Lei nº 9.430, de 1996, art. 15).
+> § 1º Para fins de determinação do limite estabelecido no caput, o imposto sobre a renda incidente, no País, correspondente aos lucros, aos rendimentos, aos ganhos de capital e às receitas de prestação de serviços auferidos no exterior, será proporcional ao total do imposto e do adicional devidos pela pessoa jurídica no País (Lei nº 9.249, de 1995, art. 26, § 1º).
+> § 2º Para fins de compensação, o documento relativo ao imposto sobre a renda incidente no exterior deverá ser reconhecido pelo respectivo órgão arrecadador e pelo Consulado da Embaixada brasileira no país em que for devido o imposto (Lei nº 9.249, de 1995, art. 26, § 2º).
+> § 3º O imposto sobre a renda a ser compensado será convertido em quantidade de reais, de acordo com a taxa de câmbio, para venda, na data em que o imposto foi pago, e caso a moeda em que o imposto tenha sido pago não tiver cotação no País, será ela convertida em dólares dos Estados Unidos da América e, em seguida, em reais (Lei nº 9.249, de 1995, art. 26, § 3º).
+> § 5º Fica dispensada da obrigação de que trata o § 2º a pessoa jurídica que comprovar que a legislação do país de origem do lucro, do rendimento ou do ganho de capital prevê a incidência do imposto sobre a renda que houver sido pago, por meio do documento de arrecadação apresentado (Lei nº 9.430, de 1996, art. 16, § 2º, inciso II).
+
+> [!tip]- Lupa: o que cada regime pode abater
+> **A ideia em uma frase:** quanto mais o regime confia na contabilidade da empresa, mais coisas ele deixa abater do imposto.
+> **Passo a passo:** (1) Calcule 15% e o adicional. (2) Real: tire a redução regional, depois os incentivos (só dos 15%), depois IRRF, estimativas e imposto do exterior. (3) Presumido ou arbitrado: tire só o IRRF sobre receitas que estão na base.
+> **O erro clássico:** deixar o presumido deduzir incentivo, estimativa ou imposto pago no exterior; deduzir o IRRF de uma receita que não entrou na base.
+
+> [!info]- Ponte
+> - [[#IRPJ: lucro real anual — estimativas mensais e balancetes de suspensão ou redução (RIR/2018, arts. 208, 218 a 222 e 227)]]: as estimativas que se abatem no ajuste.
+> - [[05 - IRPJ - Preço de Transferência, MEP, Lucros no Exterior, Ganho de Capital e Reorganizações]]: lucros do exterior (ficha 05, ainda não lida).
 
 ## ITR
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
