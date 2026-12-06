@@ -351,7 +351,7 @@ Os créditos adicionais têm vigência **restrita ao exercício** em que forem a
 Salvo determinação em contrário da lei instituidora, o **saldo positivo** do fundo especial, apurado em balanço, é **transferido para o exercício seguinte**, a crédito do mesmo fundo (art. 73) — ou seja, o fundo especial não perde seu saldo ao fim do exercício, ao contrário da regra geral orçamentária. A lei instituidora pode ainda determinar normas peculiares de controle e prestação/tomada de contas, **sem afastar** a competência do Tribunal de Contas (art. 74).
 
 > [!quote]- Texto literal: Arts. 71 e 73 (Lei 4.320, p. 25)
-> Artigo 71. Constitui fundo especial o produto de receitas especificadas que, por lei, se vinculam à realização de determinados objetivos ou serviços, facultada a adoção de normas peculiares de aplicação.
+> Artigo 71. Constitui fundo especial o produto de receitas especificadas que, <mark style="background:rgba(255,0,0,0.25)">por lei</mark>, se vinculam à realização de determinados objetivos ou serviços, facultada a adoção de normas peculiares de aplicação.
 >
 > Artigo 73. <span class="g-cond">Salvo determinação em contrário da lei que o instituiu</span>, o <mark style="background:#fff88f">saldo positivo do fundo especial apurado em balanço será transferido para o exercício seguinte, a crédito do mesmo fundo</mark>.
 

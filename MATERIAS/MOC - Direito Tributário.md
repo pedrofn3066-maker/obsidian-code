@@ -13,7 +13,7 @@ Fonte: [[MATERIAL/DIREITO TRIBUTÁRIO/Codigo_Tributario_Nacional_-_Lei_5172-1966
 
 - [[P2 - Direito Tributário#Legislação Tributária;|Legislação Tributária]] — vigência (arts. 101-106) e interpretação/integração (arts. 107-112)
 - [[P2 - Direito Tributário#Obrigação Tributária.|Obrigação Tributária]] — fato gerador (arts. 114-118) e responsabilidade tributária (arts. 128-138)
-- [[P2 - Direito Tributário#Crédito Tributário;|Crédito Tributário]] — lançamento, extinção, exclusão (**suspensão ainda sem conteúdo** — só o cabeçalho existe)
+- [[P2 - Direito Tributário#Crédito Tributário;|Crédito Tributário]] — lançamento, suspensão, extinção, exclusão (ver reforço FGV em [[08 - Crédito Tributário - Constituição, Suspensão e Exclusão]] e [[09 - Extinção, Garantias e Privilégios do Crédito Tributário]])
 - [[P2 - Direito Tributário#Administração Tributária;|Administração Tributária]] — fiscalização (arts. 194-200), dívida ativa (arts. 201-204), certidão negativa (arts. 205-208)
 - [[P2 - Direito Tributário#Planejamento Tributário: Elisão, Evasão e Elusão Fiscal|Planejamento Tributário (elisão/evasão/elusão)]] — art. 116, parágrafo único (ADI 2.446/STF)
 - [[P2 - Direito Tributário#Imersão Temática: Processo Tributário I|Execução Fiscal e Processo Tributário]] — CDA, prescrição (art. 174), penhora online (art. 185-A), concurso de preferência (art. 187/ADPF 357)
@@ -41,12 +41,12 @@ Fonte: [[MATERIAL/DIREITO TRIBUTÁRIO/Codigo_Tributario_Nacional_-_Lei_5172-1966
 | Responsabilidade Tributária | 6,5% | ver CTN acima |
 | Extinção do Crédito Tributário | 6,5% | ver CTN acima |
 | Lançamento e Constituição do Crédito Tributário | 5,8% | ver CTN acima |
-| Impostos Estaduais | 5,8% | **gap** — sem seção própria nesta nota; conteúdo de ICMS/IPVA/ITCMD vive em nota da Bahia (arquivada) |
-| Administração Tributária | 4,1% | ver CTN acima |
-| Competência Tributária | 3,7% | [[P2 - Direito Tributário#Competência Tributária;\|Competência Tributária]] |
+| Impostos Estaduais | 5,8% | [[P2 - Direito Tributário#Impostos Federais, Estaduais, Municipais\|Impostos Federais, Estaduais, Municipais]] (seções curtas de ICMS, ITCMD e IPVA) · [[12 - Impostos Estaduais, Municipais e Reforma Tributária (IBS-CBS)]] |
+| Administração Tributária | 4,1% | ver CTN acima · [[10 - Administração Tributária (CTN)]] · [[01 - Processo Administrativo Fiscal Federal (Decreto 70.235-1972)]] |
+| Competência Tributária | 3,7% | [[P2 - Direito Tributário#Competência Tributária;\|Competência Tributária]] · [[06 - Competência e Legislação Tributária]] |
 | Repartição Constitucional de Receitas Tributárias | 3,1% | [[P2 - Direito Tributário#Repartição Constitucional de Receitas Tributárias.\|Repartição Constitucional de Receitas]] · [[P2 - Direito Tributário#Ricardo Alexandre\|nota do Ricardo Alexandre]] |
-| Suspensão do Crédito Tributário | 3,1% | **gap** — cabeçalho existe em Crédito Tributário, sem conteúdo |
-| Impostos Municipais | 3,1% | [[P2 - Direito Tributário#1. Introdução ao Imposto Predial e Territorial Urbano - IPTU\|IPTU]] (só município coberto até agora) |
+| Suspensão do Crédito Tributário | 3,1% | [[P2 - Direito Tributário#Suspensão do Crédito tributário\|Suspensão do Crédito tributário]] · [[08 - Crédito Tributário - Constituição, Suspensão e Exclusão]] |
+| Impostos Municipais | 3,1% | [[P2 - Direito Tributário#Impostos Federais, Estaduais, Municipais\|IPTU, ISS e ITBI]] · [[12 - Impostos Estaduais, Municipais e Reforma Tributária (IBS-CBS)]] |
 | Introdução ao Direito Tributário | 2,0% | [[P2 - Direito Tributário#Conceito de Tributo;\|Conceito de Tributo]] |
 
 ## Notas relacionadas
@@ -55,3 +55,18 @@ Fonte: [[MATERIAL/DIREITO TRIBUTÁRIO/Codigo_Tributario_Nacional_-_Lei_5172-1966
 - nota da Bahia (arquivada) — "mesma matéria em outro nível de abstração", segundo a própria nota principal
 - [[ERRO DIREITO TRIBUTÁRIO]] — caderno de erros do TEC
 - `Questoes/Diario/2026-09-03 S2 Direito Tributário.md` — único caderno registrado com `bloco: Direito Tributário` até agora
+
+## Fichas temáticas RFB (banca FGV)
+
+- [[01 - Processo Administrativo Fiscal Federal (Decreto 70.235-1972)]] (`fichado`)
+- [[02 - Crimes contra a Ordem Tributária e Sonegação (Leis 8.137-1990 e 4.729-1965)]] (`nao-lido`)
+- [[03 - Impostos da União (CF e CTN)]] (`nao-lido`)
+- [[04 - Conceito, Espécies e Classificação dos Tributos]] (`nao-lido`)
+- [[05 - Limitações ao Poder de Tributar - Princípios e Imunidades]] (`nao-lido`)
+- [[06 - Competência e Legislação Tributária]] (`nao-lido`)
+- [[07 - Obrigação Tributária e Planejamento Tributário]] (`nao-lido`)
+- [[08 - Crédito Tributário - Constituição, Suspensão e Exclusão]] (`nao-lido`)
+- [[09 - Extinção, Garantias e Privilégios do Crédito Tributário]] (`nao-lido`)
+- [[10 - Administração Tributária (CTN)]] (`nao-lido`)
+- [[11 - Simples Nacional (LC 123-2006)]] (`nao-lido`)
+- [[12 - Impostos Estaduais, Municipais e Reforma Tributária (IBS-CBS)]] (`nao-lido`)

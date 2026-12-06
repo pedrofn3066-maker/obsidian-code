@@ -3728,6 +3728,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
   - à PJ que explora atividade rural (§ 2º);
   - sobre a base mensal da **estimativa** que exceder R$ 20 mil (§ 3º).
   - O adicional é receita integral da União, **sem deduções** (p. 14).
+  - ⚠️ **Fora do PDF — resseguradoras locais (Lei 15.525/2026, arts. 3º, 4º e 6º, II):** a partir de <mark>1º/1/2030</mark>, o adicional de 10% do IRPJ — inclusive sobre a base mensal de estimativa — **não se aplica** às sociedades resseguradoras locais (LC 126/2007, art. 4º, I; novos § 5º do art. 3º da Lei 9.249/1995 e § 5º do art. 2º da Lei 9.430/1996).
 - **Cálculo (p. 15):** IRPJ = (base × 15%) + [base − (meses × R$ 20.000,00)] × 10%. No exemplo do PDF, uma empresa que começou em novembro e teve lucro real de R$ 50.000,00 em 31/12 paga R$ 7.500,00 + R$ 1.000,00 = **R$ 8.500,00**, porque o limite do adicional é de só 2 meses (R$ 40 mil).
 - **Lançamento (p. 16–17):** o IR é lançado **por homologação** (CTN, art. 150). Em nome da **matriz**, pelo movimento próprio e pelo das filiais (art. 901); se a matriz estiver no exterior, em nome de cada filial ou da que centralizar a escrita (§ 1º), regra que vale também para mandatários e comissários de empresa estrangeira (§ 3º); coligadas, controladoras e controladas, cada uma em seu nome (§ 2º).
 - **Lançamento de ofício (art. 902):** falta de declaração, falta ou insuficiência de esclarecimentos, declaração inexata, pagamento ou retenção não feitos ou inexatos, sujeição a penalidade, **omissão de receitas** e DCOMP considerada não declarada sem confissão do débito; e também quando o beneficiário de isenção ou redução deixa de cumprir os requisitos (p. u.).
@@ -3869,6 +3870,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
   - a **sucessora** por incorporação, fusão ou cisão, quanto ao prejuízo da **sucedida** (art. 585); na cisão parcial, a cindida compensa os próprios prejuízos na proporção do PL que ficou (p. u.).
 - **Prejuízo não operacional (arts. 581 e 582, p. 29–31):** o prejuízo na alienação de imobilizado, investimento ou intangível só compensa com **lucros da mesma natureza**, dentro dos 30%; a exceção é a baixa de bens **imprestáveis, obsoletos ou em desuso**, ainda que vendidos como sucata (p. u.). A separação entre prejuízo não operacional e prejuízo das demais atividades só é exigida quando o período tem, ao mesmo tempo, **resultado não operacional negativo e prejuízo fiscal**: se o prejuízo fiscal for maior, a parte não operacional é todo o resultado não operacional negativo e o excesso é das demais atividades; se for menor ou igual, todo ele é não operacional (IN RFB 1.700/2017, art. 205, § 5º, p. 30–31). O controle é feito na parte B do e-Lalur.
 - **Atividade rural (art. 583, p. 32):** o prejuízo rural compensa com o resultado positivo da **mesma atividade** <mark>sem a trava de 30%</mark>.
+- ⚠️ **Fora do PDF — resseguradoras locais (Lei 15.525/2026, arts. 5º e 6º, I):** a partir de <mark>1º/1/2027</mark>, a trava de 30% (Lei 8.981, art. 42; Lei 9.065, art. 15) **não se aplica** aos prejuízos fiscais das sociedades resseguradoras locais (LC 126/2007, art. 4º, I) não integralmente compensados em **3 anos** da apuração (inclusive saldos apurados antes da lei e ainda não compensados).
 
 > [!quote]- Texto literal: RIR/2018, arts. 579 a 585 (Planalto, vigente)
 > Art. 579. O prejuízo compensável é o apurado na demonstração do lucro real e registrado no Lalur (Decreto-Lei nº 1.598, de 1977, art. 64, § 1º; e Lei nº 9.249, de 1995, art. 6º, caput e parágrafo único).
@@ -7174,9 +7176,9 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 
 - **Regra da CF (art. 159, III, redação da EC 44/2004, p. 9):** a União entrega <mark>29% aos Estados e ao DF</mark>, na forma da lei, para **infraestrutura de transportes** (art. 177, § 4º, II, "c").
 - **Municípios (CF, art. 159, § 4º; Lei 10.336, art. 1º-B):** <mark>25% da parcela de cada Estado</mark> vão aos seus Municípios, ou seja, **7,25%** do total. A repartição não é autoaplicável: depende de lei.
-- **Critérios entre os Estados (Lei 10.336, art. 1º-A, § 2º, incluído pela Lei 10.866/2004):** **40%** pela malha viária federal e estadual pavimentada (DNIT); **30%** pelo consumo dos combustíveis (ANP); **20%** pela população (IBGE); **10%** em partes iguais. O **TCU** calcula os percentuais. Os dispositivos estão marcados "Vide ADI 5628" no Planalto.
+- **Critérios entre os Estados (Lei 10.336, art. 1º-A, § 2º, incluído pela Lei 10.866/2004):** **40%** pela malha viária federal e estadual pavimentada (DNIT); **30%** pelo consumo dos combustíveis (ANP); **20%** pela população (IBGE); **10%** em partes iguais. O **TCU** calcula os percentuais.
 - **Entre os Municípios (art. 1º-B, § 1º):** 50% pelos critérios do FPM e 50% pela população, enquanto não vier a lei do art. 159, § 4º.
-- **Base da partilha (art. 1º-A, caput):** a arrecadação com adicionais, juros e multas, **deduzidos** os valores do art. 8º e a parcela da **DRU** (ADCT, art. 76).
+- **Base da partilha e DRU (art. 1º-A, caput; STF, ADI 5628):** a arrecadação com adicionais, juros e multas, deduzidos os valores do art. 8º. A parte final do caput mandava deduzir também a parcela da **DRU** (ADCT, art. 76), mas o **STF** julgou a **ADI 5628 parcialmente procedente** (Plenário, Sessão Virtual de 14–21/08/2020, Rel. Min. Alexandre de Moraes; DJe 26/11/2020; <mark>trânsito em julgado em 04/12/2020</mark>), declarando **inconstitucional a parte final do art. 1º-A**: a DRU **não alcança** a repartição federativa constitucional (CF, art. 159, III).
 - ⚠️ **Divergência do PDF:** a p. 9 atribui o "art. 1º-A, § 2º" à Lei 10.866/2004. O artigo é da **Lei 10.336**, com a redação **incluída** pela Lei 10.866.
 
 > [!quote]- Texto literal: CF, art. 159, III; Lei 10.336, arts. 1º-A, caput e § 2º, e 1º-B, caput (Planalto, vigente)
@@ -7299,7 +7301,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 - **Cronograma do TCU (art. 1º-A, § 4º):** **(I)** até o último dia útil de **janeiro**, DNIT, ANP e IBGE enviam os dados ao TCU; **(II)** até **15 de fevereiro**, o TCU publica os percentuais individuais; **(III)** até o último dia útil de **março**, o TCU republica após recursos dos Estados/DF (§§ 5º–6º).
 - **Programa de trabalho e controle (art. 1º-A, §§ 7º a 15):** Estados/DF enviam programa de trabalho ao Ministério dos Transportes até o último dia útil de **outubro** (§ 7º); o Ministério publica no DOU até o último dia útil do ano (§ 8º, I) e alterações em até 15 dias (§ 8º, II). É <mark>vedada alteração para convalidar ato já praticado</mark> em desacordo (§ 9º). Saques exigem previsão na **LOA** estadual/distrital (§ 10); descumprimento permite ao Executivo federal **suspender saques** da conta vinculada até regularização (§ 13). Relatório de execução até o último dia útil de **fevereiro** (§ 11).
 - **Infraestrutura fixa ou rodante (art. 1º-A, § 16, redação Lei 14.440/2022):** os programas de infraestrutura de transportes abrangem projetos de <mark>infraestrutura fixa ou rodante, incluídos os de renovação de frota circulante</mark>.
-- **Municípios (art. 1º-B, §§ 1º a 5º):** percentuais calculados pelo **TCU** (§ 2º); saques condicionados à inclusão na **LOA municipal** (§ 4º); aplicam-se os §§ 14 e 15 do art. 1º-A (§ 5º). *(Todos os parágrafos do art. 1º-A estão marcados "Vide ADIN 5628" no Planalto.)*
+- **Municípios (art. 1º-B, §§ 1º a 5º):** percentuais calculados pelo **TCU** (§ 2º); saques condicionados à inclusão na **LOA municipal** (§ 4º); aplicam-se os §§ 14 e 15 do art. 1º-A (§ 5º). *(Na ADI 5628, transitada em julgado em 04/12/2020, o STF declarou inconstitucional apenas a parte final do caput do art. 1º-A, quanto à dedução da DRU; os parágrafos do art. 1º-A permanecem válidos.)*
 
 > [!quote]- Texto literal: Lei 10.336/2001, art. 1º-A, §§ 1º, 4º, 9º, 10, 13 e 16, e art. 1º-B, §§ 1º e 2º (Planalto, vigente)
 > **Art. 1º-A** (...)
@@ -7377,15 +7379,19 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 - **Contribuintes (Lei 7.689, art. 4º):** as PJ **estabelecidas no País** e as **equiparadas** pela legislação tributária, <mark>ressalvados os templos de qualquer culto</mark> (CF, art. 150, VI, "b", na forma restritiva do § 4º; redação da Lei 14.057/2020). O parágrafo único declara **nulas** as autuações que descumprirem essa ressalva.
 - ⚠️ **Divergência do PDF (p. 11–12):** o PDF transcreve o art. 4º sem a ressalva dos templos e diz que as imunidades do art. 150, VI, "referem-se a impostos". Isso continua certo para a **imunidade**, mas a **Lei 7.689** exclui os templos da CSLL por **opção do legislador**, desde 2020.
 - **Imunidade própria (CF, art. 195, § 7º; LC 187/2021):** <mark>entidades beneficentes de assistência social</mark> que cumprem os requisitos da LC 187.
-- **Casos que a banca troca (p. 11):** a **APE** (associação de poupança e empréstimo) é **isenta do IR**, mas <mark>contribuinte da CSLL</mark>; a **EFPC** (entidade fechada de previdência complementar) é isenta da CSLL (e do IRPJ) desde **1º/1/2002** (Lei 10.426/2002, art. 5º, só pelo PDF).
+- **Casos que a banca troca (p. 11):** a **APE** (associação de poupança e empréstimo) é **isenta do IR**, mas <mark>contribuinte da CSLL</mark>; a **EFPC** (entidade fechada de previdência complementar) é isenta da CSLL (e do IRPJ) relativamente aos fatos geradores ocorridos a partir de **1º/1/2002** (Lei 10.426/2002, art. 5º).
 - **Administração (art. 6º):** a **Receita Federal**; aplica-se, no que couber, a legislação do IR (administração, lançamento, consulta, cobrança, penalidades, garantias e processo).
 
-> [!quote]- Texto literal: Lei 7.689/1988, arts. 1º, 4º e 6º (Planalto, vigente)
+> [!quote]- Texto literal: Lei 7.689/1988, arts. 1º, 4º e 6º; Lei 10.426/2002, art. 5º (Planalto, vigente)
+> **Lei 7.689**
 > Art. 1º Fica instituída contribuição social sobre o lucro das pessoas jurídicas, destinada ao financiamento da seguridade social.
 > Art. 4º São contribuintes as pessoas jurídicas estabelecidas no País e as que lhe são equiparadas pela legislação tributária, ressalvadas as vedadas na alínea 'b' do inciso VI do caput do art. 150 da Constituição Federal, na forma restritiva prevista no § 4º do mesmo artigo. (Redação dada pela Lei nº 14.057, de 2020)
 > Parágrafo único. Conforme previsto nos arts. 106 e 110 da Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional), passam a ser consideradas nulas as autuações feitas em descumprimento do previsto no caput deste artigo, em desrespeito ao disposto na alínea 'b' do inciso VI do caput do art. 150 da Constituição Federal, na forma restritiva prevista no § 4º do mesmo artigo. (Incluído pela Lei nº 14.057, de 2020)
 > Art. 6º A administração e fiscalização da contribuição social de que trata esta lei compete à Secretaria da Receita Federal.
 > Parágrafo único. Aplicam-se à contribuição social, no que couber, as disposições da legislação do imposto de renda referente à administração, ao lançamento, à consulta, à cobrança, às penalidades, às garantias e ao processo administrativo.
+>
+> **Lei 10.426/2002**
+> Art. 5º As entidades fechadas de previdência complementar ficam isentas da Contribuição Social sobre o Lucro Líquido (CSLL), relativamente aos fatos geradores ocorridos a partir de 1º de janeiro de 2002.
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Imunidades: recíproca, religiosa, assistencial, cultural e musical (jurisprudência)]]: a imunidade dos templos (art. 150, VI, "b") e a das beneficentes (art. 195, § 7º).
@@ -7396,12 +7402,16 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 
 - **Indedutibilidade (Lei 9.316, art. 1º, p. 12 e 14):** a CSLL <mark>não pode ser deduzida</mark> nem na apuração do **lucro real** nem na **sua própria base**. Se foi lançada como custo ou despesa, deve ser **adicionada** ao lucro líquido.
 - **STF (RE 582.525, Pleno, 2013, p. 12):** é <mark>constitucional</mark> a vedação: o valor pago de CSLL continua sendo parte do lucro, mesmo usado para pagar tributo. Não fere o conceito de renda, a reserva de lei complementar, a capacidade contributiva nem a anterioridade. (A Q36 da AFRFB 2023 cobrou esse ponto.)
-- **Regras comuns (Lei 8.981, art. 57; Lei 9.430, art. 28; p. 12–13, só pelo PDF):** à CSLL se aplicam as normas de **apuração e pagamento** do IRPJ, mantidas a **base e as alíquotas próprias**. Por isso: apuração trimestral ou anual com estimativas; **omissão de receita** apurada no lançamento entra nas duas bases (Lei 9.430, art. 24); **preço de transferência** (Lei 14.596/2023) e **lucros de controladas no exterior** (Lei 12.973/2014) alcançam as duas bases.
+- **Regras comuns (Lei 8.981/1995, art. 57; Lei 9.430/1996, art. 28; p. 12–13):** à CSLL se aplicam as normas de **apuração e pagamento** do IRPJ, mantidas a **base e as alíquotas próprias**. Por isso: apuração trimestral ou anual com estimativas; **omissão de receita** apurada no lançamento entra nas duas bases (Lei 9.430, art. 24); **preço de transferência** (Lei 14.596/2023) e **lucros de controladas no exterior** (Lei 12.973/2014) alcançam as duas bases.
 - ⚠️ **Prejuízo fiscal** é do IRPJ; **base negativa** é da CSLL. Cada saldo tem controle e compensação próprios.
 
-> [!quote]- Texto literal: Lei 9.316/1996, art. 1º (Planalto, vigente)
+> [!quote]- Texto literal: Lei 9.316/1996, art. 1º; Lei 8.981/1995, art. 57, caput (Planalto, vigente)
+> **Lei 9.316/1996**
 > Art. 1º O valor da contribuição social sobre o lucro líquido não poderá ser deduzido para efeito de determinação do lucro real, nem de sua própria base de cálculo.
 > Parágrafo único. Os valores da contribuição social a que se refere este artigo, registrados como custo ou despesa, deverão ser adicionados ao lucro líquido do respectivo período de apuração para efeito de determinação do lucro real e de sua própria base de cálculo.
+>
+> **Lei 8.981/1995**
+> Art. 57. Aplicam-se à Contribuição Social sobre o Lucro (Lei nº 7.689, de 1988) as mesmas normas de apuração e de pagamento estabelecidas para o imposto de renda das pessoas jurídicas, inclusive no que se refere ao disposto no art. 38, mantidas a base de cálculo e as alíquotas previstas na legislação em vigor, com as alterações introduzidas por esta Lei. (Redação dada pela Lei nº 9.065, de 1995)
 
 > [!info]- Ponte
 > - [[#IRPJ: lucro real — lucro líquido, adições e exclusões (RIR/2018, arts. 258 a 261)]]: a CSLL contabilizada como despesa é uma **adição** do lucro real.
@@ -7412,7 +7422,8 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 - [ ] status [dom:: 0] [peso:: 2]
 
 - **Base geral (Lei 7.689, art. 2º):** o <mark>resultado do exercício antes da provisão para o imposto de renda</mark>, ajustado por adições e exclusões. No regime do lucro real, a base é o lucro líquido antes da provisão do IR, ajustado e, se for o caso, reduzido pela compensação da base negativa (p. 13).
-- **Base negativa (Lei 9.065, arts. 15 e 16, só pelo PDF, p. 13):** compensável com os resultados seguintes, <mark>até 30% do resultado ajustado</mark>, desde que mantidos os livros e documentos. *Exemplo do PDF:* resultado ajustado de R$ 100.000 e base negativa de R$ 50.000 → compensa R$ 30.000 e paga sobre R$ 70.000.
+- **Base negativa (Lei 9.065/1995, arts. 15 e 16, p. 13):** compensável com os resultados seguintes, <mark>até 30% do resultado ajustado</mark> (art. 16; o art. 15 fixa a mesma trava para o prejuízo fiscal do IRPJ), desde que mantidos os livros e documentos comprobatórios (parágrafo único). *Exemplo do PDF:* resultado ajustado de R$ 100.000 e base negativa de R$ 50.000 → compensa R$ 30.000 e paga sobre R$ 70.000.
+  - ⚠️ **Fora do PDF — resseguradoras locais (Lei 15.525/2026, arts. 5º e 6º, I):** a partir de <mark>1º/1/2027</mark>, a trava de 30% (Lei 8.981, arts. 42 e 58; Lei 9.065, arts. 15 e 16) **não se aplica** aos prejuízos fiscais e bases negativas da CSLL das sociedades resseguradoras locais (LC 126/2007, art. 4º, I) não integralmente compensados no prazo de **3 anos** da apuração (inclusive saldos anteriores ainda não compensados).
 - **Resultado presumido (Lei 9.249, art. 20, p. 14):** percentual sobre a receita bruta (deduzidas devoluções, vendas canceladas e descontos incondicionais), mais ganhos de capital, rendimentos financeiros e demais receitas fora da presunção (Lei 9.430, art. 29):
   - **12%**: <mark>demais receitas</mark> (comércio, indústria);
   - **32%**: atividades do art. 15, § 1º, III, da Lei 9.249 (serviços em geral, com as exceções legais);
@@ -7423,10 +7434,13 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 - **Arbitramento (p. 14):** com receita conhecida, os mesmos percentuais do art. 20 mais os acréscimos legais. O acréscimo de 20% do arbitramento do IRPJ é **só do IRPJ** (Lei 9.249, art. 16).
 - **Sem escrituração (Lei 7.689, art. 2º, § 2º, fora do PDF):** a PJ desobrigada de escrituração contábil tem base de <mark>10% da receita bruta</mark> do ano.
 
-> [!quote]- Texto literal: Lei 7.689, art. 2º, caput e § 2º; Lei 9.249/1995, art. 20; LC 239/2026, art. 15 (Planalto, vigente)
+> [!quote]- Texto literal: Lei 7.689, art. 2º, caput e § 2º; Lei 9.065/1995, art. 16; Lei 9.249/1995, art. 20; LC 239/2026, art. 15 (Planalto, vigente)
 > **Lei 7.689, art. 2º** A base de cálculo da contribuição é o valor do resultado do exercício, antes da provisão para o imposto de renda.
 > (...)
 > § 2º No caso de pessoa jurídica desobrigada de escrituração contábil, a base de cálculo da contribuição corresponderá a dez por cento da receita bruta auferida no período de 1º janeiro a 31 de dezembro de cada ano, ressalvado o disposto na alínea b do parágrafo anterior.
+>
+> **Lei 9.065/1995, art. 16.** A base de cálculo da contribuição social sobre o lucro, quando negativa, apurada a partir do encerramento do ano-calendário de 1995, poderá ser compensada, cumulativamente com a base de cálculo negativa apurada até 31 de dezembro de 1994, com o resultado do período de apuração ajustado pelas adições e exclusões previstas na legislação da referida contribuição social, determinado em anos-calendário subseqüentes, observado o limite máximo de redução de trinta por cento, previsto no art. 58 da Lei nº 8.981, de 1995.
+> Parágrafo único. O disposto neste artigo somente se aplica às pessoas jurídicas que mantiverem os livros e documentos, exigidos pela legislação fiscal, comprobatórios da base de cálculo negativa utilizada para a compensação.
 >
 > **Lei 9.249, art. 20.** A base de cálculo da Contribuição Social sobre o Lucro Líquido (CSLL) devida pelas pessoas jurídicas que efetuarem o pagamento mensal ou trimestral a que se referem os arts. 2º, 25 e 27 da Lei nº 9.430, de 27 de dezembro de 1996, corresponderá aos seguintes percentuais aplicados sobre a receita bruta definida pelo art. 12 do Decreto-Lei nº 1.598, de 26 de dezembro de 1977, auferida no período, deduzida das devoluções, das vendas canceladas e dos descontos incondicionais concedidos: (Redação dada pela Lei Complementar nº 167, de 2019)
 > I - 32% (trinta e dois por cento) para a receita bruta decorrente das atividades previstas no inciso III do § 1º do art. 15 desta Lei;
@@ -7460,15 +7474,17 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 | **15%** (I) | **seguros privados**; distribuidoras de valores mobiliários (II); corretoras de câmbio e de valores mobiliários (III); crédito imobiliário (V); <mark>administradoras de cartão de crédito</mark> (VI); arrendamento mercantil (VII); cooperativas de crédito (IX); APE (X) |
 | **12% até 31/12/2027 → 15% a partir de 1º/1/2028** (II-B) | **instituições de pagamento**; mercado de balcão organizado (VIII); bolsas (XI); liquidação e compensação (XII); outras definidas pelo CMN (XIII) |
 | **17,5% até 31/12/2027 → 20% a partir de 1º/1/2028** (II-C) | **sociedades de crédito, financiamento e investimentos** (IV) e **capitalização** |
-| **9%** (V) | **resseguradoras locais** (LC 126/2007, art. 4º, I), incluído pela Lei 15.525/2026 |
+| **9%** (V) | **resseguradoras locais** (LC 126/2007, art. 4º, I), incluído pela Lei 15.525/2026 (<mark>efeitos a partir de 1º/1/2027</mark>) |
 | **9%** (III) | demais PJ |
 
-- ⚠️ **Fora do PDF:** o PDF (p. 14–15) traz as alíquotas "desde 1º/4/2026", mas **não** os degraus de **2028** (II-B e II-C) nem a **resseguradora local** a 9% (Lei 15.525/2026, com "produção de efeitos" própria, não conferida). O art. 3º está marcado "Vide ADI 5485".
-- **Adicional da CSLL (Lei 15.079/2024, p. 15, só pelo PDF):** não é o "adicional de 10%" do IRPJ. Faz parte da **tributação mínima global** de grupos multinacionais abrangidos pela lei.
+- ⚠️ **Fora do PDF:** o PDF (p. 14–15) traz as alíquotas "desde 1º/4/2026", mas **não** os degraus de **2028** (II-B e II-C) nem a **resseguradora local** a 9% (**Lei 15.525/2026**, DOU 29/09/2026, art. 6º: vigência na publicação; **efeitos em 1º/1/2027** para a CSLL de 9% [art. 2º] e flexibilização da trava de 30% após 3 anos [art. 5º]; **efeitos em 1º/1/2030** para o afastamento do adicional de IRPJ [arts. 3º e 4º]).
+- **STF — ADI 5485 (constitucionalidade das alíquotas diferenciadas):** julgada **improcedente por unanimidade** (Plenário, 16/06/2020, Rel. Min. Luiz Fux; DJe 06/07/2020; <mark>trânsito em julgado em 11/08/2020</mark>). As alíquotas diferenciadas de CSLL para seguros/resseguros/financeiras (Lei 13.169/2015, conversão da MP 675/2015) são constitucionais: o **art. 195, § 9º, da CF** autoriza graduação por **atividade econômica**, sem violação à isonomia, capacidade contributiva, livre concorrência, não confisco ou ao **art. 246 da CF** (alterar alíquota por MP não equivale a regulamentar o § 9º).
+- **Adicional da CSLL — Regras GloBE (Lei 15.079/2024, arts. 1º, 2º, 4º e 43):** não é o "adicional de 10%" do IRPJ. Institui <mark>tributação mínima efetiva de 15%</mark> (mantida a destinação da CSLL) em adaptação às **Regras GloBE** (OCDE/G20), aplicável a entidades constituintes de grupos multinacionais com receitas anuais de **€ 750.000.000,00 ou mais** nas demonstrações consolidadas da Entidade Investidora Final em pelo menos **2 dos 4 anos fiscais** imediatamente anteriores (art. 4º). Produz efeitos a partir de **1º/1/2025** para o Adicional da CSLL (art. 43, II; os arts. 38 a 40 e 42, que alteram as Leis 9.430/1996 e 12.973/2014, desde a publicação em 27/12/2024).
 - **Apuração (p. 15):** trimestral (31/3, 30/6, 30/9, 31/12) ou **anual com estimativas mensais** e ajuste em 31/12 (Lei 9.430, arts. 1º a 3º e 28); na estimativa, usam-se os percentuais do art. 20 da Lei 9.249.
-- **Deduções do saldo a pagar (p. 15, só pelo PDF):** a **CSLL retida na fonte** sobre receitas que entraram na base (Lei 10.833, arts. 30 a 36); na apuração anual, as **estimativas** pagas; e o **bônus de adimplência fiscal**, quando cumpridos os requisitos (o PDF cita Lei 10.833/2003, arts. 30 a 36, Lei 9.430/1996, arts. 6º e 28, e MP 2.158-35/2001, art. 38; base do bônus não conferida).
+- **Deduções do saldo a pagar (p. 15, só pelo PDF):** a **CSLL retida na fonte** sobre receitas que entraram na base (Lei 10.833, arts. 30 a 36); na apuração anual, as **estimativas** pagas; e o **bônus de adimplência fiscal**, quando cumpridos os requisitos. ⚠️ **Divergência do PDF:** o PDF cita a **MP 2.158-35/2001, art. 38**, como base do bônus, mas no Planalto esse dispositivo trata de **multas por descumprimento de equipamentos contadores de produção (arts. 36 e 37)**, não do bônus de adimplência fiscal da CSLL (base legal do bônus a conferir).
 
-> [!quote]- Texto literal: Lei 7.689/1988, art. 3º (Planalto, vigente)
+> [!quote]- Texto literal: Lei 7.689/1988, art. 3º; Lei 15.079/2024, arts. 2º e 4º (Planalto, vigente)
+> **Lei 7.689/1988**
 > Art. 3º A alíquota da contribuição é de: (Redação dada pela Lei nº 11.727, de 2008)
 > I – 15% (quinze por cento), no caso das pessoas jurídicas de seguros privados, ressalvado o disposto no inciso V deste artigo, e das referidas nos incisos II, III, V, VI, VII, IX e X do § 1º do art. 1º da Lei Complementar nº 105, de 10 de janeiro de 2001; (Redação dada pela Lei nº 15.525, de 2026)
 > II - (revogado);
@@ -7481,6 +7497,10 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > b) 20% (vinte por cento), a partir de 1º de janeiro de 2028;
 > III - 9% (nove por cento), no caso das demais pessoas jurídicas. (Incluído pela Lei nº 13.169, de 2015) (Vide ADIN 5485)
 > V – 9% (nove por cento), no caso das sociedades resseguradoras locais de que trata o inciso I do caput do art. 4º da Lei Complementar nº 126, de 15 de janeiro de 2007. (Incluído pela Lei nº 15.525, de 2026)
+>
+> **Lei 15.079/2024**
+> Art. 2º É instituído o Adicional da Contribuição Social sobre o Lucro Líquido (CSLL), mantida a destinação da CSLL, com a finalidade de estabelecer tributação mínima efetiva de 15% (quinze por cento) no processo de adaptação da legislação brasileira às Regras GloBE elaboradas pelo Quadro Inclusivo sobre a Erosão da Base e Transferência de Lucros (Inclusive Framework on Base Erosion and Profit Shifting) sob coordenação da Organização para a Cooperação e Desenvolvimento Econômico (OCDE) e do Grupo dos Vinte (G20).
+> Art. 4º Este Título será aplicado a entidades constituintes de um grupo de empresas multinacional que tiver auferido receitas anuais de € 750.000.000,00 (setecentos e cinquenta milhões de euros) ou mais nas Demonstrações Financeiras Consolidadas da Entidade Investidora Final em pelo menos 2 (dois) dos 4 (quatro) anos fiscais imediatamente anteriores ao analisado.
 
 > [!tip]- Lupa: a escada das alíquotas
 > **A ideia em uma frase:** quanto mais "banco" a instituição é, mais alta a alíquota.

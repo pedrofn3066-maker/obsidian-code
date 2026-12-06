@@ -515,6 +515,10 @@ O **MER** é um dos modelos conceituais mais usados em projeto de banco de dados
 | Participação **total** | linha **dupla** | <mark style="background:rgba(255,0,0,0.25)">a entidade precisa estar no relacionamento para existir</mark> |
 | Participação **parcial** | linha **simples** | não é necessário estar no relacionamento |
 
+> [!example]- 🖼️ Notação do MER (lupa visual)
+> Desenho da tabela acima (TEC · MER, p. 1–11); os nomes dentro das figuras são exemplo ilustrativo (sem lastro).
+> ![[mer-notacao.svg]]
+
 Outros tipos de atributo (p. 2–5): **simples** (atômico) = indivisível (CPF); de **valor único** = um só valor (data de nascimento); **armazenado** = salvo no banco; **domínio** = conjunto de valores válidos do atributo.
 
 ⚠️ **Composto × multivalorado** (p. 4): <mark style="background:rgba(255,0,0,0.25)">o composto se divide em vários atributos simples</mark> e **não contém mais de um valor**; o multivalorado **pode** assumir vários valores (não é obrigatório ter mais de um: a pessoa pode ter nenhum, um ou vários cursos de graduação).

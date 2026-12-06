@@ -115,6 +115,7 @@ Levantados em 2026-09-10. Este mapa é curado, não calculado — confira antes 
 - **CASP inteiro preenchido em 2026-09-10** — os 12 tópicos do checklist têm conteúdo, com quatro fontes trazidas especificamente para isso (ver seção CASP acima).
 - **Um arquivo, duas disciplinas:** [[P2 - Contabilidade Avançada e de Custos]] tem 1432 linhas e duas tabelas VINTEUM. Dividir facilitaria navegação e faria os painéis medirem Avançada e Custos separadamente — hoje ambas caem no mesmo `bloco`.
 - **Duas lacunas de lastro:** hierarquia de níveis do CPC 46 e atos e fatos administrativos não existem no guia VINTEUM; precisam vir do TEC ou do Estratégia.
+- **Fontes RFB/FGV mapeadas em 2026-12-05 (`RFB/Contabilidade Geral/`, 12 fichas `nao-lido`, e `RFB/Contabilidade Pública/`, 10 fichas `nao-lido`):** as lacunas acima (atos e fatos administrativos em [[01 - Atos e Fatos Contábeis, Escrituração e Contabilidade Básica]], hierarquia de níveis do CPC 46 em [[03 - Mensuração a Valor Justo (CPC 46) e Subvenção Governamental (CPC 07)]]) e a bateria de exercícios FGV de Análise das Demonstrações em [[02 - Análise das Demonstrações Contábeis (Horizontal, Vertical e Índices)]] já têm fonte convertida em `inbox/RFB/Contabilidade-Geral/md/`. Em Contabilidade Pública (`inbox/RFB/Contabilidade-Publica/md/`), foram mapeadas a lacuna de `NBC TSP 30–33` ([[01 - Instrumentos Financeiros no Setor Público (NBC TSP 30, 31, 32 e 33)]]), DVP/DMPL/Notas Explicativas ([[02 - DCASP - DVP, DFC, DMPL e Notas Explicativas]]) e PCO/LRF, com ressalva de conferir MCASP 9ª vs. 11ª edição nos PDFs 3, 6, 12 e 13 durante o fichamento.
 
 ## Notas relacionadas
 
@@ -122,3 +123,4 @@ Levantados em 2026-09-10. Este mapa é curado, não calculado — confira antes 
 - [[Cobertura VINTEUM]] — a versão calculada e ao vivo desta análise de gaps, para o vault inteiro
 - [[Leitura de provas anteriores]] — de onde vêm os resultados de prova acima
 - [[ERRO CONTABILIDADE AVANÇADA]] · cadernos no `Diario` com `bloco: Cont. Avançada e de Custos` e `Cont. Geral e Pública`
+- Fichas temáticas RFB/FGV (status `nao-lido`): `RFB/Contabilidade Geral/` (12 fichas), `RFB/Contabilidade Pública/` (10 fichas) e `RFB/Auditoria/` (12 fichas)

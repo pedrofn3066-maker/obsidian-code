@@ -603,7 +603,7 @@ Mnemônico do bizu: <mark style="background:#fff88f">TEM RÓTULO → supervision
 | --- | --- |
 | **KNN** (K-Nearest Neighbors) | Classifica a nova observação pelos **exemplos mais próximos**, segundo uma medida de distância. |
 | **SVM** (Support Vector Machine) | Busca um **hiperplano** de separação entre classes, procurando **maximizar a margem** entre elas. |
-| **Naive Bayes** | Classificador **probabilístico**, baseado no Teorema de Bayes, que assume **independência condicional** entre atributos dada a classe. |
+| **Naive Bayes** | Classificador **probabilístico**, baseado no Teorema de Bayes, que assume **<mark style="background:rgba(255,0,0,0.25)">independência condicional</mark>** entre atributos dada a classe. |
 | **Redes neurais** | Multicamadas, com camadas de **entrada, ocultas e saída**; em arquiteturas densamente conectadas, os neurônios de uma camada podem se conectar aos da seguinte (Bizu Guruja, Fluência de Dados, 07/10/2026, pp. 4-5). |
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q71 (gab. B · oficial)

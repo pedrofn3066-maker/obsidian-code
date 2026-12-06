@@ -55,3 +55,16 @@ Observações para o Claude Code:
 3. Edital de Cuiabá traz programa de Direito Processual Tributário (processo administrativo fiscal, ações ordinárias, liminares, rescisória, ADI, execução fiscal); usar como lista de temas para os cadernos.
 4. Produzir uma nota por prova (`Inteligencia-FGV-SMF-Cuiaba-2024.md`, `Inteligencia-FGV-SEFIN-RO-2018.md`) e atualizar `Inteligencia-FGV-Consolidado-Fiscais.md` com duas linhas novas. Prioridade: Cuiabá.
 5. Fora do escopo: Macaé, Nova Iguaçu e Paulínia (municipais) até o Pedro pedir.
+
+
+## Rodada 4 - PDFs de matéria do Estratégia (pré-edital RFB)
+
+Pastas novas em inbox/RFB/ (nº de PDFs): Administracao-Geral 18, Administracao-Publica 11, Administracao-Compras 8, Administracao-Financeira 3, Analise-Demonstracoes-Contabeis 3, Auditoria 22, Contabilidade-Geral 37, Contabilidade-Publica 21, Direito-Administrativo 23, Direito-Constitucional 23, Direito-Tributario 22, Direito-Tributario-Jurisprudencial 7, Discursivas 6, Economia-AFO-Topicos 2, Economia-Financas-Publicas 24, Estatistica 17, Fluencia-Dados 24, Lingua-Inglesa 8, LTC-Reforma-Consumo 7, Portugues-Luccas 16, Raciocinio-Logico-Matematico 25.
+
+Instruções ao Claude Code:
+1. Converter em lote com /absorver-pdf, por pasta, começando por: Direito-Tributario, LTC-Reforma-Consumo, Economia-Financas-Publicas, Fluencia-Dados, Contabilidade-Geral, Auditoria, Discursivas.
+2. Diagnosticar em modo somente leitura: cobertura por disciplina versus lacunas do cofre, duplicatas e PDFs ilegíveis.
+3. Propor o que entra no cofre e onde. Nada gravado sem aprovação; backup e diff antes de cada edição, com caminhos informados.
+4. Nenhuma fonte vira fichado sem leitura integral e conferência dos trechos literais.
+5. Observação: Fluencia-Dados tem arquivos grandes (zip de ~546 MB); converter por último.
+Fora desta rodada: Contabilidade Geral (Cardozo/Rosa/Sande), segundo Língua Inglesa, Português (Adriana Figueiredo, curso em vídeo), Previdenciário (Adriana Menezes) e LC 227/2026, já no cofre.

@@ -49,9 +49,9 @@ Cobertura preventiva. Disciplina de leitura rápida e alto rendimento em prova o
 ⚠️Modelo gerencial não promove um total rompimento com a burocracia. O modelo gerencial apropria-se de diversos princípios da burocracia.
 Na burocracia lembre-se sempre do FIP:
 
-- - - **F****ormalismo;**
-        - **I****mpessoalidade;**
-        - **P****rofissionalismo.**
+- - - **F**ormalismo;
+        - **I**mpessoalidade;
+        - **P**rofissionalismo.
 
 -  **Paradigma Pós-Burocrático**
     - Estado burocrático - **ineficiente**;
