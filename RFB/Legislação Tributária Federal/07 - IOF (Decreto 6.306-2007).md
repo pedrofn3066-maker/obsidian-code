@@ -4,21 +4,23 @@ concurso: RFB
 banca: FGV
 disciplina: Legislação Tributária Federal
 prioridade: alta
-status: nao-lido
+status: parcial
 fontes:
   - inbox/RFB/Legislacao-Tributaria-Federal/14. IOF.pdf
   - inbox/RFB/Legislacao-Tributaria-Federal/md/14. IOF.md
-atualizado: 2026-12-05
+atualizado: 2026-12-06
 ---
 
 # 07 - IOF (Decreto 6.306-2007)
 
-Nota temática criada para cobrir lacuna da nota em esqueleto [[P2 - Legislação Tributária Federal]]. Status da fonte mantido como `nao-lido` até leitura integral.
+Nota temática criada para cobrir lacuna da nota em esqueleto [[P2 - Legislação Tributária Federal]]. Status `parcial` em 06/12/2026: PDF 14 lido, lotes A e B gravados (14 `###` sob `## IOF`); falta o lote C (questões).
 
 ## Pontes no cofre
 
 - [[P2 - Legislação Tributária Federal#IOF]]
 - [[03 - Impostos da União (CF e CTN)]]
+- [[P2 - Legislação Tributária Federal#IOF: imunidades e o contribuinte de direito no cartão internacional (RIOF, art. 2º, § 3º, e art. 15-B, VIII)]]
+- [[P2 - Legislação Tributária Federal#IOF-títulos: fato gerador, contribuintes, responsáveis, base e regra dos 95% (RIOF, arts. 25 a 28 e 35)]]
 
 ## Tópicos centrais (sumário da fonte)
 
@@ -37,4 +39,9 @@ Nota temática criada para cobrir lacuna da nota em esqueleto [[P2 - Legislaçã
 
 ## Pendências de leitura
 
-- Leitura integral das 35 páginas de `14. IOF.md` antes de alterar o status para `fichado`.
+- **06/12/2026, PDF 14 (35 p.) lido; lote A gravado** (8 `###`: incidências e princípios; imunidades e o contribuinte de direito no cartão, com a Q42; crédito em dois; câmbio; seguro e VGBL; títulos e a regra dos 95%; ouro). Literal do RIOF pelo Planalto (`.vault-meta/leis/Decreto 6.306-2007 RIOF (Planalto, baixado 2026-12-06).htm`) e da CF, art. 153, § 5º.
+- Divergências do PDF marcadas: imunidade no "art. 1º, § 3º" (é o art. 2º, § 3º); "entidades equiparadas" no rol do art. 20, caput (só estão no § 1º); cobrança dos títulos "na data do fato gerador" (o art. 35 manda na liquidação financeira; a data do fato gerador é só na repactuação).
+- A conferir na fonte oficial: o estado da ADC 96 e do Decreto Legislativo 176/2025 sobre os Decretos 12.466 e 12.499/2025, em especial o risco sacado (art. 7º, § 23); qual redação do art. 7º, § 15 (alíquota adicional), está vigente.
+- **Lote B gravado em 06/12/2026** (6 `###`, só pela lei: alíquota zero, adicional de 0,38% e isenções do crédito; alíquotas do art. 15-B e isenções do câmbio; alíquotas e isenções do seguro; IOF regressivo com o Anexo, carência, FIDC e isenções dos títulos; obrigações acessórias, acréscimos, multas e apreensão do ouro; administração, compensação, erro formal e parcelamento vedado). Lei 8.218/1991, art. 6º, baixada do Planalto; Lei 9.430, art. 44, conferida.
+- Divergências do RIOF desatualizado marcadas: multa qualificada "duplicada" (art. 49, p. u.) × 100% e 150% na reincidência da Lei 14.689/2023; "Conselho de Contribuintes" (art. 62, § 8º) = CARF.
+- Lote C: questões das p. 16 a 34 no *Cobrado em prova* (a FGV é a do TCE-ES 2023, ouro) e a Q42 da FGV 2023 apontando para o heading das imunidades.

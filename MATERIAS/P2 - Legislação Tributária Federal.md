@@ -6467,12 +6467,571 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 
 ## IOF
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-- Ficha RFB/FGV (`nao-lido`): [[07 - IOF (Decreto 6.306-2007)]]
+- Ficha RFB/FGV (`parcial`): [[07 - IOF (Decreto 6.306-2007)]]
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q42 (gab. D · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
 > **Como cobrou:** jurisprudência — IOF-câmbio em cartão de crédito internacional e entidade imune; a certa é "(D) O IOF incide no caso, pois o contribuinte é a administradora do cartão de crédito, sendo a entidade imune aquela que meramente suporta o encargo financeiro do imposto na fatura do cartão de crédito."
 > **Lastro:** PDF p. 12 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q42]]
+
+### IOF: extrafiscalidade, princípios e incidências (CF, art. 153, V e § 1º; CTN, art. 63; RIOF, art. 2º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Perfil (PDF 14, p. 3):** imposto da União, <mark>eminentemente extrafiscal</mark>, usado como instrumento de **política monetária**. Além das quatro operações do art. 153, V, incide sobre o **ouro** definido em lei como ativo financeiro ou instrumento cambial (CF, art. 153, § 5º).
+- **Princípios (p. 5):**
+
+| Princípio | IOF |
+| --- | --- |
+| Legalidade | <mark>excepcionada</mark> só na **alíquota**, alterada pelo Executivo nos limites da lei (CF, art. 153, § 1º); a base de cálculo continua sob reserva de lei |
+| Anterioridade anual | excepcionada |
+| Noventena | excepcionada |
+| Irretroatividade | **aplica-se** |
+
+- **As cinco incidências (RIOF, art. 2º, p. 6):** (I) operações de **crédito** feitas por instituição financeira, por empresa de *factoring* e <mark>entre pessoas jurídicas ou entre PJ e PF</mark> (Lei 9.779/1999, art. 13); (II) **câmbio**; (III) **seguro** feito por seguradoras, entidades abertas de previdência complementar e equiparadas (redação do Decreto 12.499/2025); (IV) **títulos ou valores mobiliários**; (V) **ouro** ativo financeiro ou instrumento cambial. O CTN, art. 63, não fala do ouro: ele vem da CF e da Lei 7.766/1989.
+- **Crédito × título (art. 2º, § 1º; CTN, art. 63, p. u.; p. 6):** a incidência sobre o crédito <mark>exclui</mark> a incidência sobre o título representativo da **mesma** operação de crédito, e vice-versa: o IOF não se cobra duas vezes.
+- **Crédito externo (art. 2º, § 2º, fora do PDF):** a operação de crédito externo fica **fora do IOF-crédito**, *sem prejuízo* do **IOF-câmbio** sobre a entrada ou a saída dos recursos.
+- **Poupança (Súm. STF 664, p. 4 e 6):** é inconstitucional o IOF sobre **saques em caderneta de poupança** (Lei 8.033/1990, art. 1º, V).
+- ⚠️ Transferência entre contas do **mesmo titular** não é crédito, câmbio, seguro nem operação com título: **não há IOF** (questão da p. 16).
+
+> [!quote]- Texto literal: Decreto 6.306/2007 (RIOF), art. 2º (Planalto, vigente)
+> Art. 2º O IOF incide sobre:
+> I - operações de crédito realizadas:
+> a) por instituições financeiras (Lei nº 5.143, de 20 de outubro de 1966, art. 1º);
+> b) por empresas que exercem as atividades de prestação cumulativa e contínua de serviços de assessoria creditícia, mercadológica, gestão de crédito, seleção de riscos, administração de contas a pagar e a receber, compra de direitos creditórios resultantes de vendas mercantis a prazo ou de prestação de serviços (factoring) (Lei nº 9.249, de 26 de dezembro de 1995, art. 15, § 1º, inciso III, alínea "d", e Lei nº 9.532, de 10 de dezembro de 1997, art. 58);
+> c) entre pessoas jurídicas ou entre pessoa jurídica e pessoa física (Lei nº 9.779, de 19 de janeiro de 1999, art. 13);
+> II - operações de câmbio (Lei nº 8.894, de 21 de junho de 1994, art. 5º);
+> III - operações de seguro realizadas por seguradoras, entidades abertas de previdência complementar e outras entidades equiparadas a instituições financeiras; (Redação dada pelo Decreto nº 12.499, de 2025)
+> IV - operações relativas a títulos ou valores mobiliários (Lei nº 8.894, de 1994, art. 1º);
+> V - operações com ouro, ativo financeiro, ou instrumento cambial (Lei nº 7.766, de 11 de maio de 1989, art. 4º).
+> § 1º A incidência definida no inciso I exclui a definida no inciso IV, e reciprocamente, quanto à emissão, ao pagamento ou resgate do título representativo de uma mesma operação de crédito (Lei nº 5.172, de 25 de outubro de 1966, art. 63, parágrafo único).
+> § 2º Exclui-se da incidência do IOF referido no inciso I a operação de crédito externo, sem prejuízo da incidência definida no inciso II.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#5. Imposto sobre Operações Financeiras — IOF (arts. 63 a 67)]]: o CTN do IOF (fato gerador, base, contribuinte e o art. 67 não recepcionado).
+> - [[P2 - Direito Tributário#9. Impostos da União na CF (art. 153, §§ 1º a 5º)]]: o § 1º (alíquota pelo Executivo) e o § 5º (ouro).
+> - [[P2 - Direito Tributário#Impostos da União: II/IE, IPI, IOF, IR e ITR (jurisprudência)]]: Súm. 664, SV 32 e Tema 104.
+
+### IOF: imunidades e o contribuinte de direito no cartão internacional (RIOF, art. 2º, § 3º, e art. 15-B, VIII)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Não incidência (RIOF, art. 2º, § 3º, p. 8):** o IOF não alcança as operações dos **órgãos da administração direta** da União, dos Estados, do DF e dos Municípios. Para **autarquias e fundações públicas**, **templos**, **partidos** (e suas fundações), **sindicatos de trabalhadores** e **instituições de educação e de assistência social sem fins lucrativos**, só as operações <mark>vinculadas às finalidades essenciais</mark>, atendidos os requisitos da lei.
+- ⚠️ **Divergência do PDF:** a p. 8 cita "art. 1º, § 3º". No RIOF vigente o dispositivo é o **art. 2º, § 3º** (o art. 1º tem só o caput).
+- **Quem é o contribuinte no cartão de crédito internacional (fora do PDF, RIOF, art. 15-B, VII e VIII):** a operação de câmbio tributada é a que se destina a cumprir as obrigações da **emissora do cartão** (instituição de arranjo de pagamento transfronteiriço) com as compras feitas pelos usuários no exterior. A alíquota **zero** do inciso VIII vale só quando o usuário for a **União, os Estados, o DF, os Municípios, suas fundações e autarquias**. A entidade imune que usa o cartão **não** está nessa lista.
+- **A regra que decide (ponte com a Q42):** a imunidade protege o <mark>contribuinte de direito</mark>, não quem só suporta o encargo na fatura (contribuinte de fato). Hospital com CEBAS que paga gastos no exterior pelo cartão corporativo **paga** o IOF embutido na fatura.
+
+> [!quote]- Texto literal: RIOF, art. 2º, § 3º, e art. 15-B, VII e VIII (Planalto, vigente)
+> Art. 2º (...)
+> § 3º Não se submetem à incidência do imposto de que trata este Decreto as operações realizadas por órgãos da administração direta da União, dos Estados, do Distrito Federal e dos Municípios, e, desde que vinculadas às finalidades essenciais das respectivas entidades, as operações realizadas por:
+> I - autarquias e fundações instituídas e mantidas pelo Poder Público;
+> II - templos de qualquer culto;
+> III - partidos políticos, inclusive suas fundações, entidades sindicais de trabalhadores e instituições de educação e de assistência social, sem fins lucrativos, atendidos os requisitos da lei.
+>
+> Art. 15-B. A alíquota do IOF será de: (Redação dada pelo Decreto nº 12.499, de 2025)
+> (...)
+> VII - nas operações de câmbio destinadas ao cumprimento de obrigações das instituições que participem de arranjos de pagamento de abrangência transfronteiriça na qualidade de emissores destes, decorrentes de aquisição de bens e serviços do exterior efetuada por seus usuários, observado o disposto no inciso VIII: 3,5% (três inteiros e cinco décimos por cento); (Redação dada pelo Decreto nº 12.499, de 2025)
+> VIII - nas operações de câmbio destinadas ao cumprimento de obrigações das instituições que participem de arranjos de pagamento de abrangência transfronteiriça na qualidade de emissores destes, decorrentes de aquisição de bens e serviços do exterior quando forem usuários a União, os Estados, os Municípios, o Distrito Federal, suas fundações e autarquias: zero; (Redação dada pelo Decreto nº 11.153, de 2022)
+
+> [!tip]- Lupa: por que o hospital imune paga IOF no cartão
+> **A ideia em uma frase:** o IOF do cartão internacional recai sobre o câmbio que a emissora fecha para pagar a conta lá fora; o usuário só vê o imposto repassado na fatura.
+> **O passo a passo:** (1) identifique a operação tributada: é o **câmbio da emissora**, não a compra do usuário; (2) quem é parte nesse câmbio é a emissora, logo ela é o contribuinte de direito; (3) a imunidade do art. 150, VI, "c", da CF olha o contribuinte de direito (Tema 342); (4) a única alíquota zero ligada ao usuário é a dos entes públicos (art. 15-B, VIII), e entidade beneficente não é ente público. *Exemplo ilustrativo (sem lastro):* uma igreja que paga uma conferência no exterior com cartão corporativo recebe a fatura com IOF; se ela mesma comprasse a moeda num banco, como contratante do câmbio, aí sim discutiria a imunidade, desde que a operação se ligasse às finalidades essenciais.
+> **O erro clássico:** estender a imunidade ao encargo da fatura (alternativa A da Q42), chamar a operação de "crédito externo" (C) ou dizer que o IOF não é imposto sobre patrimônio, renda ou serviços e por isso escapa da imunidade (E).
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Imunidades: recíproca, religiosa, assistencial, cultural e musical (jurisprudência)]]: Tema 342 (só o contribuinte de direito) e Tema 328 (IOF das aplicações das entidades imunes).
+> - [[#IOF: extrafiscalidade, princípios e incidências (CF, art. 153, V e § 1º; CTN, art. 63; RIOF, art. 2º)]]: o § 2º do art. 2º, que tira o crédito externo do IOF-crédito.
+
+### IOF-crédito: fato gerador, mútuo, factoring, contribuinte e responsável (RIOF, arts. 3º a 5º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Fato gerador (art. 3º; CTN, art. 63, I; p. 7):** <mark>entrega</mark> do montante ou do valor que constitua o objeto da obrigação, ou sua **colocação à disposição** do interessado. Os momentos do § 1º: entrega total ou parcial; **cada parcela** liberada, no crédito com liberação parcelada; **adiantamento a depositante** (saldo a descoberto em conta de depósito); registro em conta devedora de crédito liquidado no exterior; **excesso de limite**; **novação, composição, consolidação, confissão de dívida** e negócios assemelhados; lançamento contábil de operações internas que, pela natureza, sejam crédito.
+- ⚠️ O **débito de encargos** não é entrega de recursos (art. 3º, § 2º), salvo quando a base for o somatório dos saldos devedores diários (art. 7º, § 12).
+- **O que é operação de crédito (art. 3º, § 3º):** empréstimo sob qualquer modalidade, inclusive **abertura de crédito** e **desconto de títulos**; **alienação de direitos creditórios** a empresa de *factoring*; <mark>mútuo de recursos financeiros entre PJ ou entre PJ e PF</mark>.
+- **Mútuo fora do sistema financeiro (p. 4):** o STJ (REsp 522.294) validou a Lei 9.779/1999, e o STF, no **Tema 104** (RE 590.186), confirmou a incidência no mútuo entre empresas, ou entre empresa e pessoa física, **ainda que sem instituição financeira**. Exemplo do PDF: a empresa que empresta dinheiro a outra do mesmo grupo paga IOF.
+- **Contribuinte (art. 4º, p. 9):** a pessoa física ou jurídica **tomadora** do crédito. ⚠️ No *factoring*, o contribuinte é o <mark>alienante</mark> dos direitos creditórios, não a empresa de *factoring* (art. 4º, p. u.).
+- **Responsáveis pela cobrança e pelo recolhimento (art. 5º, fora do PDF):** a **instituição financeira** que faz o crédito, a **empresa de *factoring*** adquirente do direito e, no mútuo, a **pessoa jurídica que concede** o crédito.
+
+> [!quote]- Texto literal: RIOF, arts. 3º a 5º (Planalto, vigente)
+> Art. 3º O fato gerador do IOF é a entrega do montante ou do valor que constitua o objeto da obrigação, ou sua colocação à disposição do interessado (Lei nº 5.172, de 1966, art. 63, inciso I).
+> § 1º Entende-se ocorrido o fato gerador e devido o IOF sobre operação de crédito:
+> I - na data da efetiva entrega, total ou parcial, do valor que constitua o objeto da obrigação ou sua colocação à disposição do interessado;
+> II - no momento da liberação de cada uma das parcelas, nas hipóteses de crédito sujeito, contratualmente, a liberação parcelada;
+> III - na data do adiantamento a depositante, assim considerado o saldo a descoberto em conta de depósito;
+> IV - na data do registro efetuado em conta devedora por crédito liquidado no exterior;
+> V - na data em que se verificar excesso de limite, assim entendido o saldo a descoberto ocorrido em operação de empréstimo ou financiamento, inclusive sob a forma de abertura de crédito;
+> VI - na data da novação, composição, consolidação, confissão de dívida e dos negócios assemelhados, observado o disposto nos §§ 7º e 10 do art. 7º;
+> VII - na data do lançamento contábil, em relação às operações e às transferências internas que não tenham classificação específica, mas que, pela sua natureza, se enquadrem como operações de crédito.
+> § 2º O débito de encargos, exceto na hipótese do § 12 do art. 7º, não configura entrega ou colocação de recursos à disposição do interessado.
+> § 3º A expressão "operações de crédito" compreende as operações de:
+> I - empréstimo sob qualquer modalidade, inclusive abertura de crédito e desconto de títulos (Decreto-Lei nº 1.783, de 18 de abril de 1980, art. 1º, inciso I);
+> II - alienação, à empresa que exercer as atividades de factoring, de direitos creditórios resultantes de vendas a prazo (Lei nº 9.532, de 1997, art. 58);
+> III - mútuo de recursos financeiros entre pessoas jurídicas ou entre pessoa jurídica e pessoa física (Lei nº 9.779, de 1999, art. 13).
+>
+> Art. 4º Contribuintes do IOF são as pessoas físicas ou jurídicas tomadoras de crédito (Lei nº 8.894, de 1994, art. 3º, inciso I, e Lei nº 9.532, de 1997, art. 58).
+> Parágrafo único. No caso de alienação de direitos creditórios resultantes de vendas a prazo a empresas de factoring, contribuinte é o alienante pessoa física ou jurídica.
+>
+> Art. 5º São responsáveis pela cobrança do IOF e pelo seu recolhimento ao Tesouro Nacional:
+> I - as instituições financeiras que efetuarem operações de crédito (Decreto-Lei nº 1.783, de 1980, art. 3º, inciso I);
+> II - as empresas de factoring adquirentes do direito creditório, nas hipóteses da alínea "b" do inciso I do art. 2º (Lei nº 9.532, de 1997, art. 58, § 1º);
+> III - a pessoa jurídica que conceder o crédito, nas operações de crédito correspondentes a mútuo de recursos financeiros (Lei nº 9.779, de 1999, art. 13, § 2º).
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Impostos da União: II/IE, IPI, IOF, IR e ITR (jurisprudência)]]: Tema 104 no resumo de jurisprudência.
+> - [[P2 - Direito Tributário#5. Imposto sobre Operações Financeiras — IOF (arts. 63 a 67)]]: o art. 66 do CTN (qualquer das partes, como a lei dispuser), que o art. 4º do RIOF concretiza.
+
+### IOF-crédito: base de cálculo, alíquotas e cobrança (RIOF, arts. 6º, 7º, I a IV, e 10)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Base no CTN (art. 64, I):** montante da obrigação, **principal e juros**. O RIOF detalha por modalidade (art. 7º, p. 11):
+
+| Modalidade | Base de cálculo |
+| --- | --- |
+| Empréstimo **com** principal definido | o **principal** entregue ou posto à disposição; com mais de um pagamento, o principal de **cada parcela** |
+| Empréstimo **sem** principal definido (inclusive com reutilização do crédito, como o mútuo em conta corrente) | <mark>somatório dos saldos devedores diários</mark>, apurado no **último dia de cada mês**; os encargos entram na base (§ 12) |
+| Desconto e alienação a *factoring* | o **valor líquido** obtido |
+| Adiantamento a depositante | somatório dos saldos devedores diários, no último dia do mês |
+| Empréstimo com liberação em parcelas | o principal de **cada liberação** |
+
+- **Exemplos do PDF (p. 11):** empréstimo de R$ 20.000 recebido de uma vez → base de R$ 20.000; loja que cede um crédito de R$ 10.000 e recebe R$ 9.500 → base de R$ 9.500.
+- **Alíquotas (fora do PDF):** máxima de <mark>1,5% ao dia</mark> (art. 6º; Lei 8.894/1994, art. 1º). Na regra do art. 7º, 0,0082% ao dia para o mutuário PF e, desde o Decreto 12.499/2025, também para o PJ. A alíquota **adicional** do § 15 (independente do prazo) tem duas redações no Planalto (0,38% para todos, Decreto 6.339/2008; 0,95% PJ e 0,38% PF/MEI, Decreto 12.466/2025): **conferir qual vale**.
+- **Risco sacado (art. 7º, § 23, Decreto 12.499/2025, fora do PDF):** a antecipação de pagamentos a fornecedores (*forfait* ou risco sacado) passou a ser considerada **operação de crédito**. O Planalto anota "Vide Decreto Legislativo nº 176/2025" e "Vide ADC nº 96": **conferir a decisão do STF** antes de usar em prova.
+- **Quando se cobra (art. 10, p. 13):** no 1º dia útil do mês seguinte, quando a base é apurada no último dia do mês; na data da prorrogação, renovação, consolidação ou composição; na data do desconto; na data do pagamento, se a operação não foi liquidada no vencimento; **até o 10º dia** depois do descumprimento das condições de operação isenta ou com alíquota zero, ou do desvio de finalidade; **até o 10º dia** depois da desclassificação de crédito rural ou de ACC; nos demais casos, na data da entrega dos recursos.
+- **Recolhimento (art. 10, p. u.):** até o <mark>3º dia útil subsequente ao decêndio</mark> da cobrança ou do registro contábil.
+
+> [!quote]- Texto literal: RIOF, arts. 6º, 7º, I e II (caput das alíneas), e 10 (Planalto, vigente)
+> Art. 6º O IOF será cobrado à alíquota máxima de um vírgula cinco por cento ao dia sobre o valor das operações de crédito (Lei nº 8.894, de 1994, art. 1º).
+>
+> Art. 7º A base de cálculo e respectiva alíquota reduzida do IOF são (Lei nº 8.894, de 1994, art. 1º, parágrafo único, e Lei nº 5.172, de 1966, art. 64, inciso I):
+> I - na operação de empréstimo, sob qualquer modalidade, inclusive abertura de crédito:
+> a) quando não ficar definido o valor do principal a ser utilizado pelo mutuário, inclusive por estar contratualmente prevista a reutilização do crédito, até o termo final da operação, a base de cálculo é o somatório dos saldos devedores diários apurado no último dia de cada mês, inclusive na prorrogação ou renovação:
+> (...)
+> b) quando ficar definido o valor do principal a ser utilizado pelo mutuário, a base de cálculo é o principal entregue ou colocado à sua disposição, ou quando previsto mais de um pagamento, o valor do principal de cada uma das parcelas:
+> (...)
+> II - na operação de desconto, inclusive na de alienação a empresas de factoring de direitos creditórios resultantes de vendas a prazo, a base de cálculo é o valor líquido obtido:
+> (...)
+> III - no adiantamento a depositante, a base de cálculo é o somatório dos saldos devedores diários, apurado no último dia de cada mês:
+> (...)
+> § 12. Os encargos integram a base de cálculo quando o IOF for apurado pelo somatório dos saldos devedores diários.
+>
+> Art. 10. O IOF será cobrado:
+> I - no primeiro dia útil do mês subseqüente ao de apuração, nas hipóteses em que a apuração da base de cálculo seja feita no último dia de cada mês;
+> II - na data da prorrogação, renovação, consolidação, composição e negócios assemelhados;
+> III - na data da operação de desconto;
+> IV - na data do pagamento, no caso de operação de crédito não liquidada no vencimento;
+> V - até o décimo dia subseqüente à data da caracterização do descumprimento ou da falta de comprovação do cumprimento de condições, total ou parcial, de operações isentas ou tributadas à alíquota zero ou da caracterização do desvirtuamento da finalidade dos recursos decorrentes das mesmas operações;
+> VI - até o décimo dia subseqüente à data da desclassificação ou descaracterização, total ou parcial, de operação de crédito rural ou de adiantamento de contrato de câmbio, quando feita pela própria instituição financeira, ou do recebimento da comunicação da desclassificação ou descaracterização;
+> VII - na data da entrega ou colocação dos recursos à disposição do interessado, nos demais casos.
+> Parágrafo único. O IOF deve ser recolhido ao Tesouro Nacional até o terceiro dia útil subseqüente ao decêndio da cobrança ou do registro contábil do imposto (Lei nº 11.196, de 21 de novembro de 2005, art. 70, inciso II, alínea "b").
+
+> [!tip]- Lupa: principal definido × saldos devedores diários
+> **A ideia em uma frase:** se o contrato já diz quanto vai ser emprestado, tributa-se o principal; se o valor usado oscila, tributa-se a soma dos saldos de cada dia.
+> **O passo a passo:** (1) o contrato fixa o principal? Base = principal entregue (ou de cada parcela). (2) o crédito é rotativo, reutilizável ou sem valor fixo (cheque especial, conta corrente garantida, mútuo em conta corrente entre empresas)? Base = soma dos saldos devedores diários, apurada no último dia do mês, com os encargos dentro (§ 12), e cobrança no 1º dia útil do mês seguinte (art. 10, I). (3) desconto ou *factoring*: base = valor líquido recebido. *Exemplo ilustrativo (sem lastro):* saldo devedor de R$ 1.000 em 10 dias do mês e zero nos demais dá somatório de R$ 10.000; a alíquota diária incide sobre esse somatório.
+> **O erro clássico:** usar o principal contratado no crédito rotativo, ou o valor de face do título no desconto.
+
+### IOF-câmbio: fato gerador na liquidação, contribuinte, responsável, base e cobrança (RIOF, arts. 11 a 14 e 17)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Fato gerador (art. 11; CTN, art. 63, II; p. 7):** entrega de moeda nacional ou estrangeira, ou de documento que a represente, ou sua colocação à disposição do interessado, em montante equivalente à moeda entregue ou posta à disposição por ele. ⚠️ O momento é o <mark>ato da liquidação</mark> da operação de câmbio (art. 11, p. u.). Na questão da p. 24, a empresa que recebe a moeda estrangeira já realiza o fato gerador, ainda que não tenha pago em reais naquele momento.
+- **Contribuinte (art. 12, p. 9):** o <mark>comprador</mark> da moeda estrangeira, nas transferências **para** o exterior (remessa); o <mark>vendedor</mark>, nas transferências **do** exterior (ingresso). Transferência financeira = pagamentos e recebimentos em moeda estrangeira, **qualquer que seja a forma de entrega e a natureza** da operação (p. u.).
+- **Responsável (art. 13):** a **instituição autorizada a operar em câmbio** cobra e recolhe.
+- **Base (art. 14; CTN, art. 64, II; p. 11):** o montante em **moeda nacional** recebido, entregue ou posto à disposição, correspondente ao valor da operação em moeda estrangeira. Exemplo do PDF: empresa que compra dólares para pagar um serviço no exterior numa operação de R$ 50.000 → base de R$ 50.000.
+- **Alíquota máxima (art. 15, fora do PDF):** <mark>25%</mark> (Lei 8.894/1994, art. 5º). As alíquotas reduzidas do art. 15-B vão para o lote B.
+- **Cobrança e recolhimento (art. 17):** cobra-se na data da **liquidação**; recolhe-se até o 3º dia útil subsequente ao decêndio da cobrança ou do registro contábil.
+
+> [!quote]- Texto literal: RIOF, arts. 11 a 15 e 17 (Planalto, vigente)
+> Art. 11. O fato gerador do IOF é a entrega de moeda nacional ou estrangeira, ou de documento que a represente, ou sua colocação à disposição do interessado, em montante equivalente à moeda estrangeira ou nacional entregue ou posta à disposição por este (Lei nº 5.172, de 1966, art. 63, inciso II).
+> Parágrafo único. Ocorre o fato gerador e torna-se devido o IOF no ato da liquidação da operação de câmbio.
+>
+> Art. 12. São contribuintes do IOF os compradores ou vendedores de moeda estrangeira nas operações referentes às transferências financeiras para o ou do exterior, respectivamente (Lei nº 8.894, de 1994, art. 6º).
+> Parágrafo único. As transferências financeiras compreendem os pagamentos e recebimentos em moeda estrangeira, independentemente da forma de entrega e da natureza das operações.
+>
+> Art. 13. São responsáveis pela cobrança do IOF e pelo seu recolhimento ao Tesouro Nacional as instituições autorizadas a operar em câmbio (Lei nº 8.894, de 1994, art. 6º, parágrafo único).
+>
+> Art. 14. A base de cálculo do IOF é o montante em moeda nacional, recebido, entregue ou posto à disposição, correspondente ao valor, em moeda estrangeira, da operação de câmbio (Lei nº 5.172, de 1966, art. 64, inciso II).
+>
+> Art. 15. A alíquota máxima do IOF é de vinte e cinco por cento (Lei nº 8.894, de 1994, art. 5º).
+>
+> Art. 17. O IOF será cobrado na data da liquidação da operação de câmbio.
+> Parágrafo único. O IOF deve ser recolhido ao Tesouro Nacional até o terceiro dia útil subseqüente ao decêndio da cobrança ou do registro contábil do imposto (Lei nº 11.196, de 2005, art. 70, inciso II, alínea "b").
+
+> [!info]- Ponte
+> - [[#IOF: imunidades e o contribuinte de direito no cartão internacional (RIOF, art. 2º, § 3º, e art. 15-B, VIII)]]: no cartão internacional, quem fecha o câmbio é a emissora.
+> - [[#IOF: extrafiscalidade, princípios e incidências (CF, art. 153, V e § 1º; CTN, art. 63; RIOF, art. 2º)]]: o crédito externo sofre o IOF-câmbio, não o IOF-crédito.
+
+### IOF-seguro: fato gerador, contribuinte, responsável, base e VGBL (RIOF, arts. 18 a 22 e 24)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Fato gerador (art. 18; p. 7):** o CTN (art. 63, III) admite a **emissão da apólice** ou o **recebimento do prêmio**, "na forma da lei aplicável"; o RIOF escolheu o <mark>recebimento total ou parcial do prêmio</mark> (art. 18, § 2º). "Operações de seguro" abrangem seguros de vida e congêneres, de acidentes pessoais e do trabalho e seguros de bens, valores e coisas (§ 1º).
+- **Contribuinte (art. 19, p. 9):** a pessoa física ou jurídica <mark>segurada</mark>.
+- **Responsáveis (art. 20, redação do Decreto 12.499/2025):** as **seguradoras**, as **entidades abertas de previdência complementar** ou as **instituições financeiras a quem estas encarregarem** da cobrança do prêmio. ⚠️ **Divergência do PDF (p. 9):** o PDF acrescenta "entidades equiparadas a instituições financeiras" ao rol de quem cobra; no caput do art. 20 elas não estão (aparecem só no § 1º, como responsáveis pelos dados da documentação de cobrança).
+- **VGBL e afins, seguro de vida com cobertura por sobrevivência (art. 20, §§ 2º e 3º; p. 10):** a seguradora **recalcula** o IOF pelo total aportado pela pessoa física e oferece canal para que o segurado informe os aportes em outras seguradoras; se a falta dessa informação impedir a cobrança, o **próprio segurado** calcula e recolhe.
+- **Base (art. 21; CTN, art. 64, III; p. 12):** o valor dos <mark>prêmios pagos</mark>.
+- **Alíquotas do VGBL (art. 22, § 1º, I, "e", e V; p. 12):** aportes de PF a partir de 1º/1/2026: **zero** até <mark>R$ 600.000 no ano</mark>, somados todos os planos do segurado, mesmo em seguradoras diferentes; **5%** sobre o que exceder. Exemplo do PDF: aportes de R$ 650.000 → 5% sobre R$ 50.000 = **R$ 2.500**. Aportes do empregador PJ em plano do empregado PF: zero (alínea "j"). A alíquota máxima do art. 22 é **25%**; as demais reduções vão para o lote B.
+- **Cobrança e recolhimento (art. 24):** cobra-se na data do recebimento total ou parcial do prêmio; recolhe-se até o 3º dia útil subsequente ao decêndio.
+
+> [!quote]- Texto literal: RIOF, arts. 18 a 21, art. 22, § 1º, I, "e", e V, e art. 24 (Planalto, vigente)
+> Art. 18. O fato gerador do IOF é o recebimento do prêmio (Lei nº 5.143, de 1966, art. 1º, inciso II).
+> § 1º A expressão "operações de seguro" compreende seguros de vida e congêneres, seguro de acidentes pessoais e do trabalho, seguros de bens, valores, coisas e outros não especificados (Decreto-Lei nº 1.783, de 1980, art. 1º, incisos II e III).
+> § 2º Ocorre o fato gerador e torna-se devido o IOF no ato do recebimento total ou parcial do prêmio.
+>
+> Art. 19. Contribuintes do IOF são as pessoas físicas ou jurídicas seguradas (Decreto-Lei nº 1.783, de 1980, art. 2º).
+>
+> Art. 20. São responsáveis pela cobrança do IOF e pelo seu recolhimento ao Tesouro Nacional as seguradoras, as entidades abertas de previdência complementar ou as instituições financeiras a quem estas encarregarem da cobrança do prêmio. (Redação dada pelo Decreto nº 12.499, de 2025)
+> § 1º A seguradora, a entidade aberta de previdência complementar e as entidades equiparadas a instituições financeiras são responsáveis pelos dados constantes da documentação remetida para cobrança. (Redação dada pelo Decreto nº 12.499, de 2025)
+> § 2º A responsabilidade da seguradora pela cobrança e pelo recolhimento do IOF no caso de plano de seguro de vida com cobertura por sobrevivência inclui a obrigação de recálculo e recolhimento do valor devido considerando-se o valor total aportado por pessoa física, devendo ser disponibilizado ao segurado canal para informar os aportes realizados em planos de sua titularidade em outras seguradoras. (Redação dada pelo Decreto nº 12.499, de 2025)
+> § 3º O segurado deverá calcular e recolher o IOF relativo aos aportes destinados ao custeio de plano de seguro de vida com cobertura por sobrevivência, em caso de impossibilidade de cobrança e recolhimento pela seguradora ou entidade, decorrente de falta de informação sobre o aporte realizado em planos de outras seguradoras ou entidades. (Redação dada pelo Decreto nº 12.499, de 2025)
+>
+> Art. 21. A base de cálculo do IOF é o valor dos prêmios pagos (Decreto-Lei nº 1.783, de 1980, art. 1º, incisos II e III).
+>
+> Art. 22. A alíquota do IOF é de vinte e cinco por cento (Lei nº 9.718, de 27 de novembro de 1998, art. 15).
+> § 1º A alíquota do IOF fica reduzida:
+> I - a zero, nas seguintes operações:
+> (...)
+> e) em que o valor dos prêmios pagos por pessoa física a partir de 1º de janeiro de 2026 seja destinado ao custeio de planos de seguro de vida com cobertura por sobrevivência desde que a somatória dos valores aportados em todos os planos de titularidade do segurado no ano, ainda que de seguradoras distintas, seja inferior ou igual a R$ 600.000,00 (seiscentos mil reais); (Redação dada pelo Decreto nº 12.499, de 2025)
+> (...)
+> V - nos aportes destinados ao custeio de plano de seguro de vida com cobertura por sobrevivência pagos por pessoa física a partir de 1º de janeiro de 2026, desde que a somatória dos valores aportados em todos os planos de titularidade do segurado no ano, ainda que de seguradoras distintas, seja superior a R$ 600.000,00 (seiscentos mil reais): 5% (cinco por cento) sobre o valor que exceder a R$ 600.000,00 (seiscentos mil reais) ao ano; e (Redação dada pelo Decreto nº 12.499, de 2025)
+>
+> Art. 24. O IOF será cobrado na data do recebimento total ou parcial do prêmio.
+> Parágrafo único. O IOF deve ser recolhido ao Tesouro Nacional até o terceiro dia útil subseqüente ao decêndio da cobrança ou do registro contábil do imposto (Lei nº 11.196, de 2005, art. 70, inciso II, alínea "b").
+
+> [!info]- Ponte
+> - [[#IRPF: previdência complementar — PGBL × VGBL e regime regressivo (Lei 11.053/2004, art. 1º; Lei 14.803/2024)]]: o VGBL no IR.
+> - [[P2 - Direito Tributário#Impostos da União: II/IE, IPI, IOF, IR e ITR (jurisprudência)]]: SV 32 (salvados de sinistro: IOF, não ICMS).
+
+### IOF-títulos: fato gerador, contribuintes, responsáveis, base e regra dos 95% (RIOF, arts. 25 a 28 e 35)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Fato gerador (art. 25; p. 7):** o CTN (art. 63, IV) fala em **emissão, transmissão, pagamento ou resgate**; o RIOF, em <mark>aquisição, cessão, resgate, repactuação ou pagamento para liquidação</mark> de títulos e valores mobiliários, no ato da operação. Vale para qualquer beneficiário, inclusive **fundos sem personalidade jurídica** e **entidades de previdência privada** (§ 2º).
+- **Contribuintes (art. 26, p. 10):** os **adquirentes**, na aquisição; os **titulares das aplicações**, no resgate, na cessão ou na repactuação. ⚠️ Exceção: na liquidação por **menos de 95%** do valor inicial (art. 28, IV), o contribuinte é a <mark>instituição financeira</mark> ou a autorizada pelo Banco Central.
+- **Responsáveis (art. 27, fora do PDF):** instituições autorizadas a operar com títulos; bolsas, quando aplicam em nome próprio por conta de terceiros; a instituição que liquida perante o beneficiário final, no SELIC ou na CETIP; o **administrador do fundo**; a instituição que intermedeia aplicações em fundo administrado por outra; a que recebe a subscrição de cotas de FII e de fundo de empresas emergentes.
+- **Base no CTN (art. 64, IV; p. 11):** na **emissão**, o valor nominal **mais o ágio**; na **transmissão**, o preço, o valor nominal ou a cotação em Bolsa, como a lei determinar; no **pagamento ou resgate**, o preço. ⚠️ A banca troca a base da emissão com a da transmissão (questão da p. 30).
+- **Base no RIOF (art. 28, p. 12):** valor de aquisição, resgate, cessão ou repactuação; valor do financiamento em bolsa; valor de aquisição ou resgate de cotas de fundos e clubes; e o **valor do pagamento** para liquidar a operação, quando **inferior a 95%** do valor inicial. Nesse último caso, o IOF fica <mark>limitado à diferença</mark> entre 95% do valor inicial e o valor do resgate (§ 1º). Exemplo do PDF: operação de R$ 100.000 liquidada por R$ 94.000 → base de R$ 94.000 e IOF de no máximo **R$ 1.000**.
+- **Alíquota máxima (art. 29, fora do PDF):** 1,5% ao dia.
+- **Cobrança (art. 35, fora do PDF):** na data da **liquidação financeira**; na repactuação, na data do fato gerador; recolhimento até o 3º dia útil subsequente ao decêndio. ⚠️ A p. 13 do PDF diz "cobrado na data da ocorrência do fato gerador" para todos os títulos; no RIOF essa é a regra só da repactuação.
+
+> [!quote]- Texto literal: RIOF, arts. 25, 26, 28 e 35, caput e § 1º (Planalto, vigente)
+> Art. 25. O fato gerador do IOF é a aquisição, cessão, resgate, repactuação ou pagamento para liquidação de títulos e valores mobiliários (Lei nº 5.172, de 1966, art. 63, inciso IV, e Lei nº 8.894, de 1994, art. 2º, inciso II, alíneas "a" e "b").
+> § 1º Ocorre o fato gerador e torna-se devido o IOF no ato da realização das operações de que trata este artigo.
+> § 2º Aplica-se o disposto neste artigo a qualquer operação, independentemente da qualidade ou da forma jurídica de constituição do beneficiário da operação ou do seu titular, estando abrangidos, entre outros, fundos de investimentos e carteiras de títulos e valores mobiliários, fundos ou programas, ainda que sem personalidade jurídica, e entidades de previdência privada. (Redação dada pelo Decreto nº 6.613, de 2008)
+>
+> Art. 26. Contribuintes do IOF são:
+> I - os adquirentes, no caso de aquisição de títulos ou valores mobiliários, e os titulares de aplicações financeiras, nos casos de resgate, cessão ou repactuação (Decreto-Lei nº 1.783, de 1980, art. 2º e Lei nº 8.894, de 1994, art. 2º, inciso II, alínea "a", e art. 3º, inciso II); (Redação dada pelo Decreto nº 7.412, de 2010)
+> II - as instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, na hipótese prevista no inciso IV do art. 28 (Lei nº 8.894, de 1994, art. 3º, inciso III).
+>
+> Art. 28. A base de cálculo do IOF é o valor (Lei nº 8.894, de 1994, art. 2º, II):
+> I - de aquisição, resgate, cessão ou repactuação de títulos e valores mobiliários;
+> II - da operação de financiamento realizada em bolsas de valores, de mercadorias, de futuros e assemelhadas;
+> III - de aquisição ou resgate de cotas de fundos de investimento e de clubes de investimento;
+> IV - do pagamento para a liquidação das operações referidas no inciso I, quando inferior a noventa e cinco por cento do valor inicial da operação.
+> § 1º Na hipótese do inciso IV, o valor do IOF está limitado à diferença positiva entre noventa e cinco por cento do valor inicial da operação e o correspondente valor de resgate ou cessão.
+> § 2º Serão acrescidos ao valor da cessão ou resgate de títulos e valores mobiliários os rendimentos periódicos recebidos, a qualquer título, pelo cedente ou aplicador, durante o período da operação.
+> § 3º O disposto nos incisos I e III abrange quaisquer operações consideradas como de renda fixa.
+>
+> Art. 35. O IOF será cobrado na data da liquidação financeira da operação.
+> § 1º No caso de repactuação, o IOF será cobrado na data da ocorrência do fato gerador.
+
+> [!tip]- Lupa: a regra dos 95%
+> **A ideia em uma frase:** se uma aplicação "volta" por bem menos do que entrou, o IOF entra para desestimular operações que simulam perda; quem paga é a instituição, e o imposto não passa do que faltou para 95%.
+> **O passo a passo:** (1) calcule 95% do valor inicial; (2) o pagamento de liquidação ficou abaixo disso? Então a base é o **valor pago** (art. 28, IV); (3) o contribuinte é a **instituição financeira** (art. 26, II); (4) o IOF devido tem um teto: 95% do inicial menos o valor do resgate (§ 1º). No exemplo do PDF, 95.000 − 94.000 = R$ 1.000.
+> **O erro clássico:** pôr o aplicador como contribuinte nessa hipótese ou tomar os R$ 94.000 como o próprio imposto.
+
+### IOF-ouro: ativo financeiro, operação de origem, contribuinte, base, alíquota e repartição (CF, art. 153, § 5º; RIOF, arts. 36 a 40; RE 190.363)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Exclusividade (CF, art. 153, § 5º; RIOF, art. 36; p. 3 e 7):** o ouro definido em lei como **ativo financeiro ou instrumento cambial** sujeita-se <mark>exclusivamente</mark> ao IOF, devido na **operação de origem**: não há ICMS (questão CESPE da p. 29). Como mercadoria, o ouro segue no ICMS.
+- **O que é ouro ativo financeiro (art. 36, §§ 1º e 2º, fora do PDF):** desde a **extração**, o ouro em qualquer estado de pureza destinado ao mercado financeiro ou à política cambial, com interveniência de instituição do Sistema Financeiro Nacional. Inclui o ouro em tratamento, refino, transporte ou custódia com compromisso de ir ao Banco Central ou a instituição autorizada, o comprado na **região de garimpo** que sai do Município com esse destino e o **importado** com a interveniência dessas instituições.
+- **Operação de origem (art. 36, §§ 3º e 4º; p. 3 e 8):** a <mark>primeira aquisição</mark> por instituição autorizada do SFN, com o IOF devido **na data da aquisição**; no ouro físico vindo do exterior, no **desembaraço aduaneiro**. O STF (RE 190.363) declarou inconstitucional a incidência sobre a "transmissão" do ouro ativo financeiro, porque o imposto só cabe na operação de origem.
+- **Contribuinte (art. 37, p. 10):** a **instituição autorizada pelo Banco Central** que faz a primeira aquisição.
+- **Base (art. 38, p. 12):** o **preço de aquisição**, dentro dos limites de variação da cotação do mercado doméstico no dia; no ouro importado, o valor de mercado doméstico na data do desembaraço.
+- **Alíquota (CF, art. 153, § 5º; RIOF, art. 39):** a CF fixa a **mínima** de <mark>1%</mark>; o RIOF aplica exatamente 1% sobre o preço de aquisição.
+- **Repartição (CF, art. 153, § 5º; p. 4):** <mark>30%</mark> para o **Estado, o DF ou o Território** de origem e <mark>70%</mark> para o **Município** de origem. ⚠️ CESPE (p. 31–32) deu como errada a frase "toda a arrecadação vai aos estados e municípios" por omitir o DF e os Territórios; a FGV (TCE-ES 2023, p. 27) cobrou os 30% do Estado.
+- **Recolhimento (art. 40, fora do PDF, salvo o § 1º, p. 14):** até o 3º dia útil subsequente ao **decêndio de ocorrência dos fatos geradores** (não da cobrança); no Município produtor ou no da matriz, indicando no documento de arrecadação o Estado e o Município de origem; no ouro importado, a origem é o Município e o Estado de **ingresso** no País.
+
+> [!quote]- Texto literal: CF, art. 153, § 5º, e RIOF, arts. 36 a 40 (Planalto, vigente)
+> CF, art. 153, § 5º O ouro, quando definido em lei como ativo financeiro ou instrumento cambial, sujeita-se exclusivamente à incidência do imposto de que trata o inciso V do "caput" deste artigo, devido na operação de origem; a alíquota mínima será de um por cento, assegurada a transferência do montante da arrecadação nos seguintes termos:
+> I - trinta por cento para o Estado, o Distrito Federal ou o Território, conforme a origem;
+> II - setenta por cento para o Município de origem.
+>
+> RIOF, art. 36. O ouro, ativo financeiro, ou instrumento cambial sujeita-se, exclusivamente, à incidência do IOF (Lei nº 7.766, de 1989, art. 4º).
+> § 1º Entende-se por ouro, ativo financeiro, ou instrumento cambial, desde sua extração, inclusive, o ouro que, em qualquer estado de pureza, em bruto ou refinado, for destinado ao mercado financeiro ou à execução da política cambial do País, em operação realizada com a interveniência de instituição integrante do Sistema Financeiro Nacional, na forma e condições autorizadas pelo Banco Central do Brasil.
+> § 2º Enquadra-se na definição do § 1º deste artigo o ouro:
+> I - envolvido em operações de tratamento, refino, transporte, depósito ou custódia, desde que formalizado compromisso de destiná-lo ao Banco Central do Brasil ou à instituição por ele autorizada;
+> II - adquirido na região de garimpo, onde o ouro é extraído, desde que, na saída do Município, tenha o mesmo destino a que se refere o inciso I;
+> III - importado, com interveniência das instituições mencionadas no inciso I.
+> § 3º O fato gerador do IOF é a primeira aquisição do ouro, ativo financeiro, ou instrumento cambial, efetuada por instituição autorizada integrante do Sistema Financeiro Nacional (Lei nº 7.766, de 1989, art. 8º).
+> § 4º Ocorre o fato gerador e torna-se devido o IOF:
+> I - na data da aquisição;
+> II - no desembaraço aduaneiro, quando se tratar de ouro físico oriundo do exterior.
+>
+> Art. 37. Contribuintes do IOF são as instituições autorizadas pelo Banco Central do Brasil que efetuarem a primeira aquisição do ouro, ativo financeiro, ou instrumento cambial (Lei nº 7.766, de 1989, art. 10).
+>
+> Art. 38. A base de cálculo do IOF é o preço de aquisição do ouro, desde que dentro dos limites de variação da cotação vigente no mercado doméstico, no dia da operação (Lei nº 7.766, de 1989, art. 9º).
+> Parágrafo único. Tratando-se de ouro físico, oriundo do exterior, o preço de aquisição, em moeda nacional, será determinado com base no valor de mercado doméstico na data do desembaraço aduaneiro.
+>
+> Art. 39. A alíquota do IOF é de um por cento sobre o preço de aquisição (Lei nº 7.766, de 1989, art. 4º, parágrafo único).
+>
+> Art. 40. O IOF será cobrado na data da primeira aquisição do ouro, ativo financeiro, efetuada por instituição financeira, integrante do Sistema Financeiro Nacional (Lei nº 7.766, de 1989, art. 8º).
+> § 1º O IOF deve ser recolhido ao Tesouro Nacional até o terceiro dia útil subseqüente ao decêndio de ocorrência dos fatos geradores (Lei nº 11.196, de 2005, art. 70, inciso II, alínea "a").
+> § 2º O recolhimento do IOF deve ser efetuado no Município produtor ou no Município em que estiver localizado o estabelecimento-matriz do contribuinte, devendo ser indicado, no documento de arrecadação, o Estado ou o Distrito Federal e o Município, conforme a origem do ouro (Lei nº 7.766, de 1989, art. 12).
+> § 3º Tratando-se de ouro oriundo do exterior, considera-se Município e Estado de origem o de ingresso do ouro no País (Lei nº 7.766, de 1989, art. 6º).
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#9. Impostos da União na CF (art. 153, §§ 1º a 5º)]]: o quadro do § 5º.
+> - [[P1 - Direito Constitucional#Da Repartição das Receitas Tributárias (arts. 157 a 162 da CF/1988)]]: o IOF-ouro no mapa da repartição.
+> - [[#IOF-crédito: base de cálculo, alíquotas e cobrança (RIOF, arts. 6º, 7º, I a IV, e 10)]]: o recolhimento do ouro conta do decêndio dos fatos geradores; o dos demais, do decêndio da cobrança.
+
+### IOF-crédito: alíquota zero, adicional de 0,38% e isenções (RIOF, arts. 8º e 9º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Alíquota zero (art. 8º, fora do PDF), os incisos que mais caem:** tomadora **cooperativa** com menos de <mark>R$ 100 milhões</mark> em operações de crédito no ano anterior, como credora e tomadora (inciso I, redação do Decreto 12.499/2025; o limite soma o grupo econômico, § 9º, e as centrais, federações e confederações ficam na regra do art. 7º, § 8º); crédito **à exportação** (III); **rural** de investimento, custeio e comercialização (IV); penhor de joias em caixa econômica (V); entre instituições financeiras (VII); **FIES** (VIII); **adiantamento de salário** pela PJ ao empregado (XIII); **ACC**, adiantamento de contrato de câmbio de exportação (XVII); devolução antecipada de IOF cobrado indevidamente (XX); **portabilidade** do saldo devedor para outra instituição, sem troca do devedor (XXV); motocicleta para PF (XXVI).
+- **Adicional de 0,38% (art. 8º, § 5º):** mesmo nas operações com alíquota zero, incide o adicional de 0,38% sobre os incisos I, IV, V, VI, X, XI, XIV, XVI, XVIII, XIX, XXI e XXVI. ⚠️ **Não** entram no adicional, entre outros, exportação (III), FIES (VIII), adiantamento de salário (XIII), ACC (XVII) e portabilidade (XXV).
+- **Perda da alíquota zero (art. 8º, §§ 3º e 4º):** desclassificado o crédito rural ou o ACC, ou descumprida a condição ou desviada a finalidade, o IOF é devido **desde o fato gerador**, pela alíquota do art. 7º; no desvio de finalidade, com **juros e multa de mora**. A cobrança segue o art. 10, V e VI: até o 10º dia.
+- **Isenções (art. 9º):** crédito **habitacional**, inclusive infraestrutura e saneamento do programa; *warrant* de mercadoria em entreposto para exportação; recursos do **FNO, FNE e FCO**; **cédula e nota de crédito à exportação**; tomadora **Itaipu**; **automóvel de passageiros nacional de até 127 HP** (Lei 8.383/1991, art. 72); **missões diplomáticas e repartições consulares de carreira** e seus **funcionários estrangeiros**. ⚠️ Não valem para **consulados e cônsules honorários** nem para o funcionário com **residência permanente** no Brasil; alcançam os familiares dependentes sem residência permanente e os organismos internacionais de que o Brasil seja membro (§§ 1º a 4º). O mesmo quadro diplomático se repete no câmbio (art. 16), no seguro (art. 23) e nos títulos (art. 34).
+- ⚠️ **Alíquota zero × isenção:** a alíquota zero é decreto do Executivo e pode ser restabelecida a qualquer tempo, sem anterioridade (CF, art. 153, § 1º); a isenção vem de lei (o RIOF só a reproduz, com a lei citada em cada inciso).
+
+> [!quote]- Texto literal: RIOF, art. 8º, I, III, IV, VIII, XIII, XVII e XXV, §§ 3º a 5º, e art. 9º (Planalto, vigente)
+> Art. 8º A alíquota do imposto é reduzida a zero na operação de crédito, sem prejuízo do disposto no § 5º: (Redação dada pelo Decreto nº 7.011, de 2009)
+> I - em que figure como tomadora cooperativa que tenha realizado, no ano-calendário imediatamente anterior, valor global de operações de crédito, como credora e tomadora, inferior a R$ 100.000.000,00 (cem milhões de reais), observado o disposto no art. 45, caput, inciso I; (Redação dada pelo Decreto nº 12.499, de 2025)
+> (...)
+> III - à exportação, bem como de amparo à produção ou estímulo à exportação;
+> IV - rural, destinada a investimento, custeio e comercialização, observado o disposto no § 1º;
+> (...)
+> VIII - em que o tomador seja estudante, realizada por meio do Fundo de Financiamento ao Estudante do Ensino Superior - FIES, de que trata a Lei nº 10.260, de 12 de julho de 2001;
+> (...)
+> XIII - relativa a adiantamento de salário concedido por pessoa jurídica aos seus empregados, para desconto em folha de pagamento ou qualquer outra forma de reembolso;
+> (...)
+> XVII - relativa a adiantamento de contrato de câmbio de exportação;
+> (...)
+> XXV - realizada por uma instituição financeira para cobertura de saldo devedor em outra instituição financeira, até o montante do valor portado e desde que não haja substituição do devedor.
+> (...)
+> § 3º Quando houver desclassificação ou descaracterização, total ou parcial, de operação de crédito rural ou de adiantamento de contrato de câmbio, tributada à alíquota zero, o IOF será devido a partir da ocorrência do fato gerador e calculado à alíquota correspondente à operação, conforme previsto no art. 7º, incidente sobre o valor desclassificado ou descaracterizado, sem prejuízo do disposto no art. 54.
+> § 4º Quando houver falta de comprovação ou descumprimento de condição, ou desvirtuamento da finalidade dos recursos, total ou parcial, de operação tributada à alíquota zero, o IOF será devido a partir da ocorrência do fato e gerador calculado à alíquota correspondente à operação, conforme previsto no art. 7º, acrescido de juros e multa de mora, sem prejuízo do disposto no art. 54, conforme o caso.
+> § 5º Fica instituída, independentemente do prazo da operação, alíquota adicional de trinta e oito centésimos por cento do IOF incidente sobre o valor das operações de crédito de que tratam os incisos I, IV, V, VI, X, XI, XIV, XVI, XVIII, XIX, XXI e XXVI do caput. (Redação dada pelo Decreto nº 9.017, de 2017)
+>
+> Art. 9º É isenta do IOF a operação de crédito:
+> I - para fins habitacionais, inclusive a destinada à infra-estrutura e saneamento básico relativos a programas ou projetos que tenham a mesma finalidade (Decreto-Lei nº 2.407, de 5 de janeiro de 1988);
+> II - realizada mediante conhecimento de depósito e warrant, representativos de mercadorias depositadas para exportação, em entreposto aduaneiro (Decreto-Lei nº 1.269, de 18 de abril de 1973, art. 1º, e Lei nº 8.402, de 8 de janeiro de 1992, art. 1º, inciso XI);
+> III - com recursos dos Fundos Constitucionais de Financiamento do Norte (FNO), do Nordeste (FNE) e do Centro-Oeste (FCO) (Lei nº 7.827, de 27 de setembro de 1989, art. 8º);
+> IV - efetuada por meio de cédula e nota de crédito à exportação (Lei nº 6.313, de 16 de dezembro de 1975, art. 2º, e Lei nº 8.402, de 1992, art. 1º, inciso XII);
+> V - em que o tomador de crédito seja a entidade binacional Itaipu (art. XII do Tratado promulgado pelo Decreto nº 72.707, de 28 de agosto de 1973);
+> VI - para a aquisição de automóvel de passageiros, de fabricação nacional, com até 127 HP de potência bruta (SAE), na forma do art. 72 da Lei nº 8.383, de 30 de dezembro de 1991;
+> (...)
+> VIII - em que os tomadores sejam missões diplomáticas e repartições consulares de carreira (Convenção de Viena sobre Relações Consulares promulgada pelo Decreto nº 61.078, de 26 de julho de 1967, art. 32, e Decreto nº 95.711, de 10 de fevereiro de 1988, art. 1º);
+> IX - contratada por funcionário estrangeiro de missão diplomática ou representação consular (Convenção de Viena sobre Relações Diplomáticas promulgada pelo Decreto nº 56.435, de 8 de junho de 1965, art. 34).
+> § 1º O disposto nos incisos VIII e IX não se aplica aos consulados e cônsules honorários (Convenção de Viena sobre Relações Consulares promulgada pelo Decreto nº 61.078, de 1967, art. 58).
+> § 2º O disposto no inciso IX não se aplica aos funcionários estrangeiros que tenham residência permanente no Brasil (Convenção de Viena sobre Relações Diplomáticas promulgada pelo Decreto nº 56.435, de 1965, art. 37, e Convenção de Viena sobre Relações Consulares promulgada pelo Decreto nº 61.078, de 1967, art. 71).
+
+> [!info]- Ponte
+> - [[#IOF-crédito: base de cálculo, alíquotas e cobrança (RIOF, arts. 6º, 7º, I a IV, e 10)]]: a alíquota do art. 7º que volta quando a alíquota zero se perde, e a cobrança até o 10º dia.
+> - [[P2 - Direito Tributário#Isenção (arts. 175 a 179)]]: isenção é dispensa legal; alíquota zero é escolha do Executivo nos limites do art. 153, § 1º.
+
+### IOF-câmbio: alíquotas do art. 15-B e isenções do art. 16
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Regra geral (art. 15-B, caput, fora do PDF):** o art. 15-B lista as alíquotas reduzidas sob o teto de 25% do art. 15. A redação do caput e de vários incisos é do **Decreto 12.499/2025**, com as notas "Vide Decreto Legislativo nº 176/2025" e "Vide ADC nº 96" (ver a pendência no `###` do crédito).
+- **Alíquota zero, os incisos que mais caem:** ingresso de **receita de exportação** de bens e serviços (I); câmbio **interbancário** (II); ingresso para cobrir gastos no País com **cartão emitido no exterior** (V); empréstimo e financiamento **externo** em geral (XI, salvo o XII); remessa de **JCP e dividendos** a investidor estrangeiro (XIII); ingresso e retorno de **investidor estrangeiro** nos mercados financeiro e de capitais (XVI e XVII) e, desde o Decreto 12.499/2025, retorno do investimento em **participações societárias** (XVII-A); uso de cartão no exterior pela **União, Estados, DF, Municípios, suas fundações e autarquias** (VIII).
+- **3,5% (redação do Decreto 12.499/2025):** obrigações da **emissora de cartão** por compras no exterior (VII) e por **saques** no exterior (IX); compra de **cheques de viagem** e carga de **cartão pré-pago** para gastos pessoais em viagem (X); ingresso de **empréstimo externo** com prazo médio mínimo de **até 364 dias** (XII). Antes, as quatro alíquotas eram de 6,38% (VII, IX e X) e 6% (XII, com prazo de até 180 dias).
+- **Isenções (art. 16):** câmbio para **pagamento de bens importados** (I); **Itaipu** compradora ou vendedora (II); **missões diplomáticas e repartições consulares de carreira** (V) e seus **funcionários estrangeiros** (VI), com as mesmas exceções do art. 9º (consulado honorário, residência permanente).
+- ⚠️ Importação de **bens** é isenta de IOF-câmbio; a de **serviços** não está no art. 16. E a isenção da importação convive com o II, o IPI e o ICMS na entrada.
+
+> [!quote]- Texto literal: RIOF, art. 15-B, I, V, VII a X, XII, XIII, XVI e XVII, e art. 16, I, II, V e VI (Planalto, vigente)
+> Art. 15-B. A alíquota do IOF será de: (Redação dada pelo Decreto nº 12.499, de 2025)
+> I - nas operações de câmbio relativas ao ingresso no País de receitas de exportação de bens e serviços: zero; (Incluído pelo Decreto nº 8.325, de 2014)
+> (...)
+> V - nas operações de câmbio relativas a ingresso de moeda estrangeira para cobertura de gastos efetuados no País com utilização de cartão de crédito emitido no exterior: zero; (Incluído pelo Decreto nº 8.325, de 2014)
+> (...)
+> VII - nas operações de câmbio destinadas ao cumprimento de obrigações das instituições que participem de arranjos de pagamento de abrangência transfronteiriça na qualidade de emissores destes, decorrentes de aquisição de bens e serviços do exterior efetuada por seus usuários, observado o disposto no inciso VIII: 3,5% (três inteiros e cinco décimos por cento); (Redação dada pelo Decreto nº 12.499, de 2025)
+> VIII - nas operações de câmbio destinadas ao cumprimento de obrigações das instituições que participem de arranjos de pagamento de abrangência transfronteiriça na qualidade de emissores destes, decorrentes de aquisição de bens e serviços do exterior quando forem usuários a União, os Estados, os Municípios, o Distrito Federal, suas fundações e autarquias: zero; (Redação dada pelo Decreto nº 11.153, de 2022)
+> IX - nas operações de câmbio destinadas ao cumprimento de obrigações das instituições que participem de arranjos de pagamento de abrangência transfronteiriça na qualidade de emissores destes, decorrentes de saques no exterior efetuados por seus usuários: 3,5% (três inteiros e cinco décimos por cento); (Redação dada pelo Decreto nº 12.499, de 2025)
+> X - nas liquidações de operações de câmbio para aquisição de moeda estrangeira em cheques de viagens e para carregamento de cartão internacional pré-pago, destinadas a atender gastos pessoais em viagens internacionais: 3,5% (três inteiros e cinco décimos por cento); (Redação dada pelo Decreto nº 12.499, de 2025)
+> (...)
+> XII - nas liquidações de operações de câmbio para ingresso de recursos no País, inclusive por meio de operações simultâneas, referente a empréstimo externo, sujeito a registro no Banco Central do Brasil, contratado de forma direta ou mediante emissão de títulos no mercado internacional com prazo médio mínimo de até trezentos e sessenta e quatro dias: 3,5% (três inteiros e cinco décimos por cento); (Redação dada pelo Decreto nº 12.499, de 2025)
+> XIII - nas liquidações de operações de câmbio para remessa de juros sobre o capital próprio e dividendos recebidos por investidor estrangeiro: zero; (Incluído pelo Decreto nº 8.325, de 2014)
+> (...)
+> XVI - nas liquidações de operações de câmbio contratadas por investidor estrangeiro para ingresso de recursos no País, inclusive por meio de operações simultâneas, para aplicação nos mercados financeiro e de capitais: zero; (Incluído pelo Decreto nº 8.325, de 2014)
+> XVII - nas liquidações de operações de câmbio para fins de retorno de recursos aplicados por investidor estrangeiro nos mercados financeiro e de capitais: zero; e (Incluído pelo Decreto nº 8.325, de 2014)
+>
+> Art. 16. É isenta do IOF a operação de câmbio:
+> I - realizada para pagamento de bens importados (Decreto-Lei nº 2.434, de 19 de maio de 1988, art. 6º, e Lei nº 8.402, de 1992, art. 1º, inciso XIII);
+> II - em que o comprador ou o vendedor da moeda estrangeira seja a entidade binacional Itaipu (art. XII do Tratado promulgado pelo Decreto nº 72.707, de 1973);
+> (...)
+> V - em que os compradores ou vendedores da moeda estrangeira sejam missões diplomáticas e repartições consulares de carreira (Convenção de Viena sobre Relações Consulares promulgada pelo Decreto nº 61.078, de 1967, art. 32, e Decreto nº 95.711, de 1988, art. 1º);
+> VI - contratada por funcionário estrangeiro de missão diplomática ou representação consular (Convenção de Viena sobre Relações Diplomáticas promulgada pelo Decreto nº 56.435, de 1965, art. 34).
+
+> [!info]- Ponte
+> - [[#IOF: imunidades e o contribuinte de direito no cartão internacional (RIOF, art. 2º, § 3º, e art. 15-B, VIII)]]: os incisos VII e VIII aplicados à Q42.
+> - [[#IOF-câmbio: fato gerador na liquidação, contribuinte, responsável, base e cobrança (RIOF, arts. 11 a 14 e 17)]]: a alíquota máxima de 25%.
+
+### IOF-seguro: alíquotas e isenções (RIOF, art. 22, § 1º, e art. 23)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Alíquotas (art. 22, fora do PDF, salvo o VGBL):** máxima de 25%, reduzida para:
+
+| Operação | Alíquota |
+| --- | --- |
+| **Resseguro**; seguro obrigatório do **SFH** vinculado a financiamento habitacional; **crédito à exportação** e **transporte internacional** de mercadorias; satélites Brasilsat; **aeronáutico** e de responsabilidade civil de transportador aéreo (só companhia de transporte remunerado de passageiros ou cargas, § 2º); **seguro garantia**; **SPVAT**; aportes do **empregador PJ** em plano de sobrevivência do empregado | **zero** |
+| VGBL e afins (PF, a partir de 1º/1/2026): até R$ 600.000 no ano | zero |
+| VGBL e afins: o que exceder R$ 600.000 no ano | **5%** sobre o excedente |
+| **Vida** e congêneres, acidentes pessoais e do trabalho, seguro obrigatório de danos por embarcações | <mark>0,38%</mark> |
+| **Assistência à saúde** (planos privados) | <mark>2,38%</mark> |
+| **Demais** seguros (automóvel, residencial, empresarial) | <mark>7,38%</mark> |
+
+- ⚠️ O **SPVAT** (o antigo DPVAT) tem alíquota **zero** desde o Decreto 12.132/2024 e por isso saiu do inciso II, que mantém só o seguro obrigatório de embarcações a 0,38%.
+- **Isenções (art. 23):** segurado **Itaipu**; seguro **rural** (DL 73/1966, art. 19); **missões diplomáticas e repartições consulares de carreira** e seus funcionários estrangeiros, com as exceções de sempre.
+
+> [!quote]- Texto literal: RIOF, art. 22, § 1º, I, "a" a "d", "f" a "h" e "j", II a IV, e art. 23, I e III (Planalto, vigente)
+> Art. 22. A alíquota do IOF é de vinte e cinco por cento (Lei nº 9.718, de 27 de novembro de 1998, art. 15).
+> § 1º A alíquota do IOF fica reduzida:
+> I - a zero, nas seguintes operações:
+> a) de resseguro;
+> b) de seguro obrigatório, vinculado a financiamento de imóvel habitacional, realizado por agente do Sistema Financeiro de Habitação;
+> c) de seguro de crédito à exportação e de transporte internacional de mercadorias;
+> d) de seguro contratado no Brasil, referente à cobertura de riscos relativos ao lançamento e à operação dos satélites Brasilsat I e II;
+> (...)
+> f) de seguro aeronáutico e de seguro de responsabilidade civil pagos por transportador aéreo;
+> g) de seguro garantia; e (Redação pelo Decreto nº 12.132, de 2024)
+> h) de Seguro Obrigatório para Proteção de Vítimas de Acidentes de Trânsito – SPVAT; (Incluído pelo Decreto nº 12.132, de 2024)
+> (...)
+> j) em que o valor dos prêmios pagos por empregador pessoa jurídica seja destinado ao custeio dos planos de seguro de vida com cobertura por sobrevivência de empregado pessoa física. (Incluído pelo Decreto nº 12.499, de 2025)
+> II - nas operações de seguro de vida e congêneres, de acidentes pessoais e de trabalho, incluído o seguro obrigatório de danos pessoais causados por embarcações, ou por sua carga, a pessoas transportadas ou não e excluídas aquelas de que tratam as alíneas "f" e "h" do inciso I: 0,38% (trinta e oito centésimos por cento); (Redação pelo Decreto nº 12.132, de 2024)
+> III - nas operações de seguros privados de assistência à saúde: dois inteiros e trinta e oito centésimos por cento; (Redação dada pelo Decreto nº 6.339, de 2008).
+> IV - nas demais operações de seguro: sete inteiros e trinta e oito centésimos por cento. (Incluído pelo Decreto nº 6.339, de 2008).
+>
+> Art. 23. É isenta do IOF a operação de seguro:
+> I - em que o segurado seja a entidade binacional Itaipu (art. XII do Tratado promulgado pelo Decreto nº 72.707, de 1973);
+> (...)
+> III - rural (Decreto-Lei nº 73, de 21 de novembro de 1966, art. 19);
+
+> [!info]- Ponte
+> - [[#IOF-seguro: fato gerador, contribuinte, responsável, base e VGBL (RIOF, arts. 18 a 22 e 24)]]: o VGBL e o literal do § 1º, I, "e", e V.
+
+### IOF-títulos: alíquotas, IOF regressivo e isenções (RIOF, arts. 29 a 34 e Anexo)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Máxima (art. 29):** 1,5% ao dia.
+- **IOF regressivo (art. 32 e Anexo, fora do PDF):** <mark>1% ao dia</mark> sobre o valor do resgate, da cessão ou da repactuação, **limitado a um percentual do rendimento** que cai com o prazo: 96% no 1º dia, 50% no 15º, 30% no 21º e <mark>zero a partir do 30º dia</mark>. Alcança a **renda fixa**, o resgate de cotas de fundos e clubes (salvo os de ações) e as compromissadas com debêntures do mesmo grupo (§ 1º).
+- **Fora do IOF regressivo, com alíquota zero (art. 32, § 2º):** operações de **instituições financeiras**; carteiras dos **fundos e clubes**; **renda variável**, inclusive em bolsa; resgate de fundos e clubes **de ações**; **CDCA, LCA e CRA**; **debêntures, CRI e Letras Financeiras**; cotas de **ETF de renda fixa** em bolsa; operações do **FGC** e do **FGCoop**.
+- **Carência (art. 31):** <mark>0,5% ao dia</mark> no resgate de cotas de fundo **antes de completar o prazo de carência** para crédito dos rendimentos, limitado ao que o cotista deixou de receber; nesse caso, não se cobra o IOF regressivo do art. 32 (art. 32, § 5º).
+- **FII e fundos de empresas emergentes com recursos de estrangeiros (art. 30):** 10% se o fundo não foi constituído ou não funciona regularmente; 5% até um ano do registro das cotas na CVM.
+- **FIDC (art. 32-D, Decreto 12.499/2025):** <mark>0,38%</mark> na **aquisição primária** de cotas, inclusive por instituição financeira (com as exceções de cotas subscritas até 13/6/2025 e do mercado secundário). Vale a mesma pendência da ADC 96.
+- **Demais operações (art. 33):** zero, inclusive o resgate de cotas do FAPI.
+- **Isenções (art. 34):** adquirente **Itaipu**; operações com recursos e em benefício do **FNO, FNE e FCO**; **Cédula de Produto Rural** em bolsa e balcão; **CDA e WA**; diplomatas, com as exceções de sempre.
+
+> [!quote]- Texto literal: RIOF, arts. 31 e 32, caput e §§ 1º, 2º e 5º, e Anexo (Planalto, vigente)
+> Art. 31. O IOF será cobrado à alíquota de zero vírgula cinco por cento ao dia sobre o valor de resgate de quotas de fundos de investimento, constituídos sob qualquer forma, na hipótese de o investidor resgatar cotas antes de completado o prazo de carência para crédito dos rendimentos.
+> Parágrafo único. O IOF de que trata este artigo fica limitado à diferença entre o valor da cota, no dia do resgate, multiplicado pelo número de cotas resgatadas, deduzido o valor do imposto de renda, se houver, e o valor pago ou creditado ao cotista.
+>
+> Art. 32. O IOF será cobrado à alíquota de um por cento ao dia sobre o valor do resgate, cessão ou repactuação, limitado ao rendimento da operação, em função do prazo, conforme tabela constante do Anexo.
+> § 1º O disposto neste artigo aplica-se:
+> I - às operações realizadas no mercado de renda fixa; (Redação dada pelo Decreto nº 7.487, de 2011)
+> II - ao resgate de cotas de fundos de investimento e de clubes de investimento, ressalvado o disposto no inciso IV do § 2º.
+> III - às operações compromissadas realizadas por instituições financeiras e por demais instituições autorizadas a funcionar pelo Banco Central do Brasil com debêntures de que trata o art. 52 da Lei nº 6.404, de 15 de dezembro de 1976, emitidas por instituições integrantes do mesmo grupo econômico. (Incluído pelo Decreto nº 8.731, de 2016)
+> § 2º Ficam sujeitas à alíquota zero as operações, sem prejuízo do disposto no inciso III do § 1º: (Redação dada pelo Decreto nº 8.731, de 2016)
+> I - de titularidade das instituições financeiras e das demais instituições autorizadas a funcionar pelo Banco Central do Brasil, excluída a administradora de consórcio de que trata a Lei nº 11.795, de 8 de outubro de 2008; (Redação dada pelo Decreto nº 7.487, de 2011)
+> II - das carteiras dos fundos de investimento e dos clubes de investimento;
+> III - do mercado de renda variável, inclusive as realizadas em bolsas de valores, de mercadorias, de futuros e entidades assemelhadas;
+> IV - de resgate de cotas dos fundos e clubes de investimento em ações, assim considerados pela legislação do imposto de renda.
+> V - com Certificado de Direitos Creditórios do Agronegócio - CDCA, com Letra de Crédito do Agronegócio - LCA, e com Certificado de Recebíveis do Agronegócio - CRA, criados pelo art. 23 da Lei nº 11.076, de 30 de dezembro de 2004; e (Incluído pelo Decreto nº 7.487, de 2011)
+> VI - com debêntures de que trata o art. 52 da Lei nº 6.404, de 15 de dezembro de 1976, com Certificados de Recebíveis Imobiliários de que trata o art. 6º da Lei nº 9.514, de 20 de novembro de 1997, e com Letras Financeiras de que trata o art. 37 da Lei nº 12.249, de 11 de junho de 2010. (Incluído pelo Decreto nº 7.487, de 2011)
+> VII - de negociação de cotas de Fundos de Índice de Renda Fixa em bolsas de valores ou mercado de balcão organizado; e (Redação dada pelo Decreto nº 11.840, de 2023)
+> VIII - de titularidade do Fundo Garantidor de Créditos - FGC e do Fundo Garantidor do Cooperativismo de Crédito - FGCoop. (Incluído pelo Decreto nº 11.840, de 2023)
+> (...)
+> § 5º A incidência de que trata o inciso II do § 4º exclui a cobrança do IOF prevista neste artigo.
+>
+> ANEXO — Nº de dias / % limite do rendimento: 01 – 96; 02 – 93; 03 – 90; 04 – 86; 05 – 83; 06 – 80; 07 – 76; 08 – 73; 09 – 70; 10 – 66; 11 – 63; 12 – 60; 13 – 56; 14 – 53; 15 – 50; 16 – 46; 17 – 43; 18 – 40; 19 – 36; 20 – 33; 21 – 30; 22 – 26; 23 – 23; 24 – 20; 25 – 16; 26 – 13; 27 – 10; 28 – 06; 29 – 03; 30 – 00.
+
+> [!tip]- Lupa: o IOF regressivo da renda fixa
+> **A ideia em uma frase:** quem tira o dinheiro da renda fixa antes de 30 dias entrega ao IOF uma fatia do **rendimento** (não do principal), e essa fatia diminui a cada dia até sumir no 30º.
+> **O passo a passo:** (1) a operação é de renda fixa, ou resgate de fundo que não seja de ações? (2) o titular não é instituição financeira e o papel não está no § 2º (LCA, CRA, CDCA, debêntures, CRI, LF, ETF de renda fixa)? (3) conte os dias e aplique o limite do Anexo sobre o **rendimento**. *Exemplo ilustrativo (sem lastro):* CDB resgatado no 10º dia com rendimento de R$ 100 → IOF de até R$ 66 (66%); no 30º dia → zero. Depois vem o IR sobre o que sobrou do rendimento.
+> **O erro clássico:** aplicar o percentual sobre o valor resgatado inteiro, achar que o IOF regressivo alcança ações ou LCA, ou confundi-lo com o 0,5% ao dia do resgate antes da carência do fundo (art. 31), que afasta o art. 32.
+
+> [!info]- Ponte
+> - [[#IOF-títulos: fato gerador, contribuintes, responsáveis, base e regra dos 95% (RIOF, arts. 25 a 28 e 35)]]: base e contribuintes.
+> - [[#IRPF: isenções no mercado financeiro e na alienação de bens e imóveis (RIR/2018, art. 35, IV a VI; Lei 11.033/2004, art. 3º)]]: a isenção de IR da LCA, do CRA e do CRI na pessoa física.
+
+### IOF: obrigações acessórias, acréscimos, multas e apreensão do ouro (RIOF, arts. 41 a 58; Lei 9.430/1996, art. 44; Lei 8.218/1991, art. 6º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Obrigações acessórias (arts. 41 a 46, fora do PDF):** a PJ que faz operação sujeita ao IOF guarda, **pelo prazo prescricional**, as relações diárias de operações tributadas e de operações isentas ou com alíquota zero e as relações mensais de empréstimos em conta, adiantamentos a depositantes e excessos de limite; a seguradora guarda também o que instruiu a cobrança bancária. O recolhimento é <mark>centralizado na matriz</mark> (art. 42), salvo o do ouro (no Município produtor ou no da matriz, art. 40, §§ 2º e 3º). Para aplicar isenção ou alíquota reduzida, o responsável exige da **cooperativa** e da optante pelo **Simples Nacional** declaração em duas vias (art. 45). O ouro ativo financeiro circula só com o documentário fiscal da RFB, e o **transporte** só com nota fiscal desse documentário (art. 46).
+- **Atraso (art. 47; Lei 9.430, art. 61):** juros pela **Selic** e multa de mora de <mark>0,33% ao dia, limitada a 20%</mark>, contada do dia seguinte ao vencimento.
+- **Denúncia em ação fiscal (art. 48):** até o **20º dia** depois do termo de início de fiscalização, o sujeito passivo ainda paga o IOF **já declarado** com os acréscimos do procedimento espontâneo.
+- **Multa de ofício (art. 49; Lei 9.430, art. 44, I):** <mark>75%</mark> sobre o imposto, na falta de pagamento ou de declaração e na declaração inexata.
+- ⚠️ **Multa qualificada, RIOF desatualizado:** o art. 49, p. u., manda **duplicar** os 75% (150%) nos casos de sonegação, fraude e conluio (Lei 4.502/1964, arts. 71 a 73). Desde a **Lei 14.689/2023**, a Lei 9.430, art. 44, § 1º, fixa <mark>100%</mark> e <mark>150% na reincidência</mark> em 2 anos, e afasta a qualificação sem dolo comprovado e individualizado ou com absolvição penal de mérito (§§ 1º-A e 1º-C). Em prova, vale a lei.
+- **Agravamento (art. 50; Lei 9.430, art. 44, § 2º):** as multas sobem **de metade** se o sujeito passivo não atende, no prazo, à intimação para prestar esclarecimentos ou apresentar arquivos e documentação técnica.
+- **Exigibilidade suspensa (art. 51):** não cabe **multa de ofício** no lançamento para prevenir a decadência quando a exigibilidade estava suspensa por liminar ou tutela (CTN, art. 151, IV e V) antes do início do procedimento de ofício; a liminar interrompe a multa de mora até 30 dias depois da decisão que considerar o imposto devido; o depósito integral afasta também os juros.
+- **Reduções da multa de ofício (art. 52; Lei 8.218/1991, art. 6º, redação da Lei 11.941/2009):**
+
+| O sujeito passivo, em 30 dias contados da ciência... | do lançamento | da decisão de 1ª instância |
+| --- | --- | --- |
+| paga (ou compensa, pela lei) | **50%** | **30%** |
+| pede parcelamento | **40%** | **20%** |
+
+- **Multas fixas (arts. 53 a 55):** informação da Lei 9.779/1999, art. 16, não prestada: **R$ 5.000 por mês-calendário**; informação omitida, inexata ou incompleta: **5%** do valor das operações, no mínimo **R$ 100**. Falsificar guia ou livro, embaraçar a fiscalização e a bolsa que atrasa informação têm multas em reais.
+- **Ouro com documentação irregular (arts. 56 a 58):** é **apreendido**; o dono, possuidor ou detentor é intimado a apresentar os documentos em <mark>24 horas</mark>, ou lavra-se auto de infração; pode ser restituído antes do julgamento, sanadas as irregularidades (sem contribuinte identificado, mediante depósito do IOF e da multa máxima ou fiança); não retirado em 30 dias depois da decisão definitiva, fica sob a guarda do **Banco Central** e, passado o quinquênio, vai ao Tesouro.
+
+> [!quote]- Texto literal: RIOF, arts. 47, 49 e 52; Lei 9.430/1996, art. 44, § 1º; Lei 8.218/1991, art. 6º (Planalto, vigentes)
+> RIOF, art. 47. O IOF não pago ou não recolhido no prazo previsto neste Decreto será acrescido de (Lei nº 9.430, de 27 de dezembro de 1996, art. 5º, § 3º, e art. 61):
+> I - juros de mora equivalentes à taxa referencial SELIC, para títulos federais, acumulada mensalmente, calculados a partir do primeiro dia do mês subseqüente ao do vencimento da obrigação até o último dia do mês anterior ao do pagamento e de um por cento no mês do pagamento;
+> II - multa de mora, calculada à taxa de 0,33%, por dia de atraso, limitada a vinte por cento.
+> Parágrafo único. A multa de que trata o inciso II será calculada a partir do primeiro dia subseqüente ao do vencimento do prazo previsto para o pagamento ou recolhimento do IOF.
+>
+> RIOF, art. 49. Nos casos de lançamento de ofício, será aplicada multa de setenta e cinco por cento sobre a totalidade ou diferença do imposto, nos casos de falta de pagamento ou recolhimento, de falta de declaração e nos de declaração inexata (Lei nº 9.430, de 1996, art. 44, inciso I).
+> Parágrafo único. O percentual de multa de que trata o caput será duplicado nos casos previstos nos arts. 71, 72 e 73 da Lei nº 4.502, de 30 de novembro de 1964, independentemente de outras penalidades administrativas ou criminais cabíveis (Lei nº 9.430, de 1996, art. 44, § 1º).
+>
+> RIOF, art. 52. Será concedida redução de cinqüenta por cento da multa de lançamento de ofício ao contribuinte que, notificado, efetuar o pagamento do débito no prazo legal de impugnação (Lei nº 8.218, de 1991, art. 6º, e Lei nº 9.430, de 1996, art. 44, § 3º).
+> § 1º Se houver impugnação tempestiva, a redução será de trinta por cento se o pagamento do débito for efetuado dentro de trinta dias da ciência da decisão de primeira instância (Lei nº 8.218, de 1991, art. 6º, parágrafo único).
+> § 2º Será concedida redução de quarenta por cento da multa de lançamento de ofício ao contribuinte que, notificado, requerer o parcelamento do débito no prazo legal de impugnação, observado que (Lei nº 8.383, de 1991, art. 60):
+> I - havendo impugnação tempestiva, a redução será de vinte por cento se o parcelamento for requerido dentro de trinta dias da ciência da decisão da primeira instância (Lei nº 8.383, de 1991, art. 60, § 1º);
+>
+> Lei 9.430/1996, art. 44, § 1º O percentual de multa de que trata o inciso I do caput deste artigo será majorado nos casos previstos nos arts. 71, 72 e 73 da Lei nº 4.502, de 30 de novembro de 1964, independentemente de outras penalidades administrativas ou criminais cabíveis, e passará a ser de: (Redação dada pela Lei nº 14.689, de 2023)
+> (...)
+> VI – 100% (cem por cento) sobre a totalidade ou a diferença de imposto ou de contribuição objeto do lançamento de ofício; (Incluído pela Lei nº 14.689, de 2023)
+> VII – 150% (cento e cinquenta por cento) sobre a totalidade ou a diferença de imposto ou de contribuição objeto do lançamento de ofício, nos casos em que verificada a reincidência do sujeito passivo. (Incluído pela Lei nº 14.689, de 2023)
+> § 1º-A. Verifica-se a reincidência prevista no inciso VII do § 1º deste artigo quando, no prazo de 2 (dois) anos, contado do ato de lançamento em que tiver sido imputada a ação ou omissão tipificada nos arts. 71, 72 e 73 da Lei nº 4.502, de 30 de novembro de 1964, ficar comprovado que o sujeito passivo incorreu novamente em qualquer uma dessas ações ou omissões. (Incluído pela Lei nº 14.689, de 2023)
+>
+> Lei 8.218/1991, art. 6º Ao sujeito passivo que, notificado, efetuar o pagamento, a compensação ou o parcelamento dos tributos administrados pela Secretaria da Receita Federal do Brasil, (...) será concedido redução da multa de lançamento de ofício nos seguintes percentuais: (Redação dada pela Lei nº 11.941, de 2009)
+> I – 50% (cinquenta por cento), se for efetuado o pagamento ou a compensação no prazo de 30 (trinta) dias, contado da data em que o sujeito passivo foi notificado do lançamento; (Incluído pela Lei nº 11.941, de 2009)
+> II – 40% (quarenta por cento), se o sujeito passivo requerer o parcelamento no prazo de 30 (trinta) dias, contado da data em que foi notificado do lançamento; (Incluído pela Lei nº 11.941, de 2009)
+> III – 30% (trinta por cento), se for efetuado o pagamento ou a compensação no prazo de 30 (trinta) dias, contado da data em que o sujeito passivo foi notificado da decisão administrativa de primeira instância; e (Incluído pela Lei nº 11.941, de 2009)
+> IV – 20% (vinte por cento), se o sujeito passivo requerer o parcelamento no prazo de 30 (trinta) dias, contado da data em que foi notificado da decisão administrativa de primeira instância. (Incluído pela Lei nº 11.941, de 2009)
+
+> [!tip]- Lupa: a multa qualificada que o RIOF ainda "duplica"
+> **A ideia em uma frase:** o decreto copiou a Lei 9.430 de 2007 e não foi atualizado; a lei hoje diz 100%, e só a reincidência leva a 150%.
+> **O passo a passo:** (1) falta de pagamento ou declaração inexata, sem dolo: **75%**; (2) sonegação, fraude ou conluio (Lei 4.502, arts. 71 a 73), com dolo comprovado e individualizado: **100%**; (3) repetição da conduta em 2 anos do lançamento anterior: **150%**; (4) não atendeu à intimação: some **metade** (75% → 112,5%); (5) pagou em 30 dias da ciência do lançamento: **reduz 50%** da multa.
+> **O erro clássico:** responder "150%" para a primeira fraude, porque o RIOF (e muito material antigo) ainda fala em "duplicar"; ou aplicar as reduções sobre o imposto, e não sobre a multa.
+
+> [!info]- Ponte
+> - [[#IOF-ouro: ativo financeiro, operação de origem, contribuinte, base, alíquota e repartição (CF, art. 153, § 5º; RIOF, arts. 36 a 40; RE 190.363)]]: onde se recolhe o IOF-ouro e o documentário fiscal.
+> - [[P2 - Direito Tributário#Sucessão empresarial, denúncia espontânea e responsabilidade do sócio]]: o prazo do art. 48 é exceção legal ao fim da espontaneidade com o início da fiscalização.
+
+### IOF: administração, processo, restituição, compensação, erro formal e parcelamento vedado (RIOF, arts. 59 a 65)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Administração (art. 59):** a **RFB** arrecada, tributa e fiscaliza o IOF e examina livros e registros dos contribuintes e responsáveis **independentemente de processo**. As **bolsas** prestam informações sobre operações próprias e de terceiros em até <mark>10 dias úteis</mark>, sob a multa diária do art. 55, e essas informações só servem para verificar obrigação tributária (§§ 2º a 5º).
+- **Processo (art. 60):** segue a legislação dos tributos federais (Decreto 70.235/1972).
+- **Restituição (art. 61):** o contribuinte pode pedir; o **responsável**, só quando **assumir o ônus** do imposto ou estiver **expressamente autorizado** (CTN, art. 166, na lógica do tributo indireto).
+- **Compensação (art. 62):** o crédito de IOF compensa débitos próprios de quaisquer tributos administrados pela RFB, por **declaração de compensação**, que **extingue o crédito sob condição resolutória** de homologação em <mark>5 anos</mark> da entrega e vale como **confissão de dívida**. Não homologada, o sujeito passivo é intimado a pagar em 30 dias ou apresentar **manifestação de inconformidade**, que suspende a exigibilidade (CTN, art. 151, III). ⚠️ O § 8º ainda fala em recurso ao "Conselho de Contribuintes": hoje é o **CARF**.
+- **Atualização (art. 63):** Selic do mês seguinte ao pagamento indevido até o mês anterior à restituição, mais 1% no mês dela.
+- **Erro formal (art. 64):** o registro decorrente de **erro formal ou contábil** <mark>não é fato gerador</mark>; guarda-se a documentação e regulariza-se o registro.
+- **Parcelamento vedado (art. 65):** <mark>não se parcela o IOF retido e não recolhido</mark> ao Tesouro, nem se concede novo parcelamento do IOF enquanto não pago o anterior (Lei 10.522/2002, art. 14).
+
+> [!quote]- Texto literal: RIOF, arts. 61, 62, caput e §§ 2º, 3º e 8º, 64 e 65 (Planalto, vigente)
+> Art. 61. Nos casos de pagamento indevido ou a maior do imposto, mesmo quando resultante de reforma, anulação, revogação ou rescisão de decisão condenatória, o contribuinte ou o responsável tributário, quando este assumir o ônus do imposto ou estiver expressamente autorizado, poderá requerer a restituição desse valor, observadas as instruções expedidas pela Secretaria da Receita Federal do Brasil (Lei nº 5.172, de 1966, art. 165).
+>
+> Art. 62. O sujeito passivo que apurar crédito de IOF, inclusive os judiciais com trânsito em julgado, passível de restituição, poderá utilizá-lo na compensação de débitos próprios relativos a quaisquer tributos e contribuições administrados pela Secretaria da Receita Federal do Brasil (Lei nº 9.430, de 1996, art. 74, Lei nº 10.637, de 30 de dezembro de 2002, art. 49, Lei nº 10.833, de 29 de dezembro de 2003, art 17, e Lei nº 11.051, de 29 de dezembro de 2004, art. 4º).
+> (...)
+> § 2º A compensação declarada à Secretaria da Receita Federal do Brasil extingue o crédito tributário, sob condição resolutória de sua ulterior homologação.
+> § 3º O prazo para homologação da compensação declarada pelo sujeito passivo será de cinco anos, contado da data da entrega da declaração de compensação.
+> (...)
+> § 8º Da decisão que julgar improcedente a manifestação de inconformidade caberá recurso ao Conselho de Contribuintes.
+>
+> Art. 64. Não configura fato gerador o registro decorrente de erro formal ou contábil, devendo, nesta hipótese, ser mantida à disposição da fiscalização a documentação comprobatória e ser promovida a regularização pertinente.
+>
+> Art. 65. É vedada a concessão de parcelamento de débitos relativos ao IOF, retido e não recolhido ao Tesouro Nacional (Lei nº 10.522, de 19 de julho de 2002, art. 14, e Lei nº 11.051, de 2004, art. 3º).
+> Parágrafo único. É vedada, igualmente, a concessão de parcelamento de débitos enquanto não integralmente pago parcelamento anterior, relativo ao mesmo tributo.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Restituição (arts. 165 a 169)]]: o art. 166 e a legitimidade do responsável.
+> - [[01 - Processo Administrativo Fiscal Federal (Decreto 70.235-1972)]]: o rito da manifestação de inconformidade e do recurso ao CARF.
 
 ## CIDE
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
