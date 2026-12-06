@@ -320,7 +320,104 @@ status: esqueleto
 
 ## Segurados obrigatórios, filiação e inscrição
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-- Ficha RFB/FGV (`nao-lido`): [[04 - Segurados Obrigatórios, Facultativos, Filiação e Inscrição]]
+- Ficha RFB/FGV (`parcial`): [[04 - Segurados Obrigatórios, Facultativos, Filiação e Inscrição]]
+### Filiação ao RGPS: automática × volitiva, idade mínima e atividade gratuita (RPS, arts. 11 e 20; Lei 8.212/1991, art. 14; Lei 8.213/1991, art. 13)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito (`RPS, art. 20, caput`):** filiação é o <mark>vínculo</mark> que se estabelece entre as pessoas que contribuem para a previdência social e esta, **do qual decorrem direitos e obrigações**. É com ela que a pessoa vira **segurado** e ganha proteção para si e para os dependentes.
+- **Como nasce a filiação (`RPS, art. 20, §§ 1º a 3º`):**
+  - **Segurado obrigatório:** <mark>automática</mark>, decorre do **exercício de atividade remunerada** (começa com o início da atividade; não depende de inscrição nem de pagamento).
+  - **Trabalhador rural** contratado por **produtor rural pessoa física** por até **2 meses no período de 1 ano**, para atividade temporária: filiação automática com a **inclusão em declaração** prevista em ato da Receita Federal, com identificação específica (§ 2º).
+  - **Segurado facultativo:** <mark>inscrição formalizada + pagamento da 1ª contribuição</mark>. É ato **volitivo** (de vontade), não compulsório.
+  - **Atividade gratuita e serviço voluntário** (`Lei 9.608/1998`) **não geram** filiação obrigatória (§ 3º).
+- **Idade mínima:**
+  - **Obrigatórios:** **16 anos**; **18** em atividade noturna, perigosa ou insalubre; **14** como **aprendiz** (`CF, art. 7º, XXXIII`, na redação da EC 20/1998). O aprendiz é segurado **empregado**.
+  - **Facultativo:** a **lei** diz <mark>14 anos</mark> (`Lei 8.212, art. 14`; `Lei 8.213, art. 13`); o **RPS** diz <mark>16 anos</mark> (`art. 11, caput`). Regra de prova do PDF (p. 5): vale **16**, salvo se o enunciado pedir a resposta "nos termos da lei" (aí, **14**).
+- **Facultativo não retroage (`RPS, art. 11, §§ 3º e 4º`):** a filiação gera efeito **só a partir da inscrição e do 1º recolhimento**; não se pagam competências **anteriores à inscrição** (ressalvado o § 3º do art. 28: o optante pelo recolhimento **trimestral** conta a carência do mês da inscrição, se pagar a 1ª contribuição no prazo). Depois de inscrito, só recolhe **em atraso** se **não** perdeu a qualidade de segurado (que o facultativo mantém até **6 meses** após cessar as contribuições, `RPS, art. 13, VI`).
+- **Obrigatória prevalece sobre a facultativa:** quem exerce atividade remunerada é segurado obrigatório e **não pode** se filiar como facultativo naquela condição.
+- **Participante de RPPS (`CF, art. 201, § 5º`; `RPS, art. 11, § 2º`):** **vedada** a filiação ao RGPS como **facultativo**, **salvo** no **afastamento sem vencimento**, quando não permitida a contribuição ao regime próprio. Pode filiar-se ao RGPS como **obrigatório** se exercer atividade abrangida por ele.
+
+> [!quote]- Texto literal: RPS (Decreto 3.048/1999), arts. 20 e 11; Lei 8.212/1991, art. 14; Lei 8.213/1991, art. 13 (Planalto, vigente)
+> **Decreto 3.048/1999 (RPS)**
+> Art. 20. Filiação é o vínculo que se estabelece entre pessoas que contribuem para a previdência social e esta, do qual decorrem direitos e obrigações.
+> § 1º A filiação à previdência social decorre automaticamente do exercício de atividade remunerada para os segurados obrigatórios, observado o disposto no § 2º, e da inscrição formalizada com o pagamento da primeira contribuição para o segurado facultativo. (Incluído pelo Decreto nº 6.722, de 2008).
+> § 2º A filiação do trabalhador rural contratado por produtor rural pessoa física por prazo de até dois meses no período de um ano, para o exercício de atividades de natureza temporária, decorre automaticamente de sua inclusão em declaração prevista em ato do Secretário Especial da Receita Federal do Brasil do Ministério da Economia por meio de identificação específica. (Redação dada pelo Decreto nº 10.410, de 2020).
+> § 3º O exercício de atividade prestada de forma gratuita e o serviço voluntário, nos termos do disposto na Lei nº 9.608, de 18 de fevereiro de 1998, não geram filiação obrigatória ao RGPS. (Incluído pelo Decreto nº 10.410, de 2020)
+>
+> Art. 11. É segurado facultativo o maior de dezesseis anos de idade que se filiar ao Regime Geral de Previdência Social, mediante contribuição, na forma do art. 199, desde que não esteja exercendo atividade remunerada que o enquadre como segurado obrigatório da previdência social.
+> (...)
+> § 2º É vedada a filiação ao Regime Geral de Previdência Social, na qualidade de segurado facultativo, de pessoa participante de regime próprio de previdência social, salvo na hipótese de afastamento sem vencimento e desde que não permitida, nesta condição, contribuição ao respectivo regime próprio.
+> § 3º A filiação na qualidade de segurado facultativo representa ato volitivo, gerando efeito somente a partir da inscrição e do primeiro recolhimento, não podendo retroagir e não permitindo o pagamento de contribuições relativas a competências anteriores à data da inscrição, ressalvado o § 3º do art. 28.
+> § 4º Após a inscrição, o segurado facultativo somente poderá recolher contribuições em atraso quando não tiver ocorrido perda da qualidade de segurado, conforme o disposto no inciso VI do art. 13.
+>
+> **Lei 8.212/1991**
+> Art. 14. É segurado facultativo o maior de 14 (quatorze) anos de idade que se filiar ao Regime Geral de Previdência Social, mediante contribuição, na forma do art. 21, desde que não incluído nas disposições do art. 12.
+>
+> **Lei 8.213/1991**
+> Art. 13. É segurado facultativo o maior de 14 (quatorze) anos que se filiar ao Regime Geral de Previdência Social, mediante contribuição, desde que não incluído nas disposições do art. 11.
+
+> [!tip]- Lupa didática — a ordem dos atos se inverte
+> **Ideia em uma frase:** no **obrigatório**, primeiro vem a **filiação** (trabalhou, filiou) e depois a **inscrição** (cadastro que a formaliza); no **facultativo**, primeiro a **inscrição** e só depois, com o **1º pagamento**, a **filiação**.
+>
+> | | Obrigatório | Facultativo |
+> | --- | --- | --- |
+> | Gatilho da filiação | exercício de atividade remunerada | inscrição + 1º recolhimento |
+> | Ordem | filiação → inscrição | inscrição → filiação |
+> | Retroage? | o vínculo existe desde o início da atividade | **não** (só a partir da inscrição) |
+> | Idade mínima | 16 (14 aprendiz; 18 noturno/perigoso/insalubre) | 16 pelo RPS × 14 pela lei |
+>
+> **Erro clássico (CESPE INSS 2022, PDF p. 5):** dizer que a filiação do **obrigatório** se concretiza com o pagamento da 1ª contribuição. Essa é a regra do **facultativo**.
+
+- **Ponte:** a vedação do facultativo participante de RPPS já está no Tripé, em [[P2 - Direito Previdenciário#Tripé da Seguridade: Saúde, Assistência Social e Previdência Social (CF, arts. 196 a 204)]] · as alíquotas do facultativo (11% × 20% × 5%) em [[P2 - Direito Previdenciário#Contribuição previdenciária dos segurados: tabela progressiva, contribuinte individual (11% × 20% × 5%), facultativo, segurado especial e cláusula de arrependimento (Lei 8.212/1991, arts. 20, 21 e 25; EC 103/2019)]].
+
+### Inscrição no RGPS: quem inscreve cada segurado, CNIS, inscrição post mortem e dependente (RPS, arts. 18, 19 e 22; Lei 8.213/1991, art. 17)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito (`RPS, art. 18, caput`):** inscrição é o ato pelo qual o segurado é **cadastrado no RGPS**, com a comprovação dos dados pessoais. Para o obrigatório, é o ato que **formaliza** a filiação; segundo a doutrina citada no PDF (p. 8), inscrição sem filiação prévia **não produz efeito** (`só pelo PDF`).
+- **Quem faz a inscrição de cada um (`RPS, art. 18, I a VI`, redação do Decreto 10.410/2020):**
+
+| Segurado | Quem inscreve e como |
+| --- | --- |
+| **Empregado** | o **empregador**: formalização do contrato e, com o eSocial, registro contratual eletrônico |
+| **Trabalhador avulso** | cadastro e registro no <mark>OGMO</mark> (portuário) ou no <mark>sindicato</mark> (não portuário); com o eSocial, registro eletrônico |
+| **Empregado doméstico** | o **empregador**, por registro contratual eletrônico no **eSocial** |
+| **Contribuinte individual** | (a) **ato próprio** (o INSS pode pedir prova da atividade); (b) a **cooperativa de trabalho** ou a **PJ** a quem presta serviço, se ainda não inscrito; (c) o **MEI**, pelo **Portal do Empreendedor** |
+| **Segurado especial** | **preferencialmente** o **titular do grupo familiar** (o INSS pode pedir prova da atividade) |
+| **Facultativo** | **ato próprio**, desde que não exerça atividade de segurado obrigatório |
+
+- **Regras gerais da inscrição (`RPS, art. 18, §§ 2º a 10`):**
+  - **Idade mínima:** **16 anos** para a inscrição em **qualquer** categoria (§ 2º). ⚠️ O PDF (p. 8) acrescenta que o **aprendiz** se filia e se inscreve a partir dos **14** (`CF, art. 7º, XXXIII`); a letra do § 2º do RPS não traz essa ressalva. Na prova, leia o que o enunciado pede (literal do RPS × regra constitucional do aprendiz).
+  - **Atividades concomitantes:** inscrição **obrigatória em relação a cada uma** (§ 3º).
+  - **Post mortem:** <mark>só do segurado especial</mark>, presentes os pressupostos da filiação (§ 5º); se a condição de segurado especial não for comprovada, pode ser atribuído **NIT** só para o requerimento do benefício (§ 5º-A). **Não** se admite a inscrição post mortem do **contribuinte individual** nem do **facultativo** (§ 5º-B; `Lei 8.213, art. 17, § 7º`, incluído pela `Lei 13.846/2019`).
+  - **Segurado especial:** inscrição **vinculada ao grupo familiar**, com a identificação da propriedade e a que título é ocupada, se reside nela (ou o município onde reside) e, se for o caso, o responsável pelo grupo (§ 7º; `Lei 8.213, art. 17, § 4º`). Quem não é dono do imóvel ou da embarcação informa nome e CPF do **parceiro, meeiro outorgante, arrendador ou comodante** (§ 8º).
+  - **Identificação no CNIS:** pelo **NIT** (único, pessoal e intransferível, mesmo mudando de categoria) **ou** pelo **CPF** (§ 9º); quem já tem PIS, Pasep ou NIS **não** se cadastra de novo (§ 10).
+- **CNIS como prova (`RPS, art. 19`; `Lei 8.213, art. 29-A`):** os dados de vínculos, remunerações e contribuições valem como prova de **filiação**, **tempo de contribuição** e **salários de contribuição**. O segurado pode pedir inclusão, exclusão ou retificação **a qualquer tempo**, com documentos. Dado inserido **extemporaneamente** só é aceito se comprovado; é extemporâneo o início de vínculo ou a remuneração de avulso/CI inseridos **após o último dia do 5º mês subsequente** (art. 19, § 3º).
+- **Dependente (`Lei 8.213, art. 17, § 1º`; `RPS, art. 22`):** <mark>inscreve-se quando requer o benefício</mark>; o segurado **não** inscreve mais o dependente previamente.
+
+> [!quote]- Texto literal: RPS, art. 18, §§ 2º, 3º e 5º a 5º-B; Lei 8.213/1991, art. 17, §§ 1º e 7º (Planalto, vigente)
+> **Decreto 3.048/1999 (RPS), art. 18**
+> § 2º A inscrição do segurado em qualquer categoria mencionada neste artigo exige a idade mínima de dezesseis anos.
+> § 3º Todo aquele que exercer, concomitantemente, mais de uma atividade remunerada sujeita ao Regime Geral de Previdência Social será obrigatoriamente inscrito em relação a cada uma delas.
+> § 5º Presentes os pressupostos da filiação, admite-se a inscrição post mortem do segurado especial. (Incluído pelo Decreto nº 3.265, de 1999)
+> § 5º-A Na hipótese prevista no § 5º, caso não seja comprovada a condição de segurado especial, poderá ser atribuído Número de Inscrição do Trabalhador - NIT especificamente para fins de requerimento do benefício previdenciário. (Incluído pelo Decreto nº 10.410, de 2020)
+> § 5º-B Não será admitida a inscrição post mortem de segurado contribuinte individual e nem de segurado facultativo. (Incluído pelo Decreto nº 10.410, de 2020)
+>
+> **Lei 8.213/1991, art. 17**
+> § 1º Incumbe ao dependente promover a sua inscrição quando do requerimento do benefício a que estiver habilitado. (Redação dada pela Lei nº 10.403, de 8.1.2002)
+> § 7º Não será admitida a inscrição post mortem de segurado contribuinte individual e de segurado facultativo. (Incluído pela Lei nº 13.846, de 2019)
+
+- ⚠️ **Divergência do PDF (p. 11):** o comentário da questão CESPE 4001711117 atribui a vedação da inscrição post mortem ao "art. 5º-B do Decreto 3.048/99". O dispositivo certo é o **art. 18, § 5º-B** do RPS, e a regra também está na lei (`Lei 8.213, art. 17, § 7º`).
+
+> [!tip]- Lupa didática — inscrição post mortem
+> **Ideia em uma frase:** depois da morte, só se inscreve quem **não dependia de recolher por conta própria** para estar filiado: o **segurado especial**, cuja filiação nasce do trabalho rural ou da pesca artesanal.
+>
+> - **Contribuinte individual** e **facultativo** recolhem por iniciativa própria; permitir a inscrição depois da morte abriria espaço para "comprar" pensão com recolhimentos feitos pela família. Por isso a vedação expressa (RPS e Lei 8.213).
+> - **Segurado especial:** inscrição post mortem **admitida**, desde que provados os pressupostos da filiação (atividade rural ou pesqueira, individual ou em economia familiar).
+>
+> **Erro clássico (CESPE INSS 2022, PDF p. 11):** inverter, admitindo a do contribuinte individual e do facultativo e negando a do segurado especial.
+
+- **Ponte:** o empregado e o avulso com registro no eSocial e no OGMO voltam em [[P2 - Direito Previdenciário#Arrecadação e recolhimento: trabalhador avulso (OGMO × tomadora), inadimplente × sonegador e mapa de cobrança (Q22 FGV 2023 + 64 questões do PDF 7)]].
+
 
 ## Empresa e empregador doméstico
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 3]
