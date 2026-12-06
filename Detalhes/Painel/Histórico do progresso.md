@@ -11,3 +11,4 @@ matéria no edital), em % do cofre inteiro.
 | Data | Notas | Tópicos | Em dia | A revisar | Sem teste | Não visto | Em dia (%) | Em dia (peso) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01/12/2026 | 25 | 411 | 129 | 74 | 123 | 85 | 31,4% | 47,8% |
+| 06/12/2026 | 30 | 904 | 127 | 63 | 622 | 92 | 14,0% | 35,4% |
