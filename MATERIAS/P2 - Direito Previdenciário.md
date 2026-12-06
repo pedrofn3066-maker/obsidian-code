@@ -756,6 +756,126 @@ status: esqueleto
 
 - **Ponte:** quem sai do segurado especial vira **contribuinte individual rural** em [[P2 - Direito Previdenciário#Contribuinte individual: rural, garimpeiro, religioso, empresários e sócios, eventual, autônomo, cooperados e lista exemplificativa (Lei 8.212/1991, art. 12, V; RPS, art. 9º, V e § 15)]] · a contribuição sobre a comercialização (1,2% + 0,1%) em [[P2 - Direito Previdenciário#Contribuições patronais substitutivas e diferenciadas: Produtor Rural (PF e PJ), Agroindústria, Futebol Profissional e CPRB (Lei 8.212/1991, arts. 22, § 6º, 22-A e 25; Lei 8.870/1994; Lei 12.546/2011)]] · a inscrição post mortem só do segurado especial em [[P2 - Direito Previdenciário#Inscrição no RGPS: quem inscreve cada segurado, CNIS, inscrição post mortem e dependente (RPS, arts. 18, 19 e 22; Lei 8.213/1991, art. 17)]].
 
+### Segurado facultativo: quem pode filiar-se, vedação do participante de RPPS e contribuição no afastamento (RPS, art. 11, §§ 1º, 2º e 5º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito (`RPS, art. 11, caput`):** maior de 16 anos que se filia **mediante contribuição**, desde que **não** exerça atividade que o enquadre como segurado obrigatório. A filiação depende **só da vontade** dele. Idade (14 na lei × 16 no RPS), filiação com a 1ª contribuição e não retroação estão no lote A, em [[P2 - Direito Previdenciário#Filiação ao RGPS: automática × volitiva, idade mínima e atividade gratuita (RPS, arts. 11 e 20; Lei 8.212/1991, art. 14; Lei 8.213/1991, art. 13)]].
+- **Podem filiar-se facultativamente, entre outros (`RPS, art. 11, § 1º`):**
+
+| # | Quem | O detalhe que a banca troca |
+| --- | --- | --- |
+| I | quem se dedica **exclusivamente ao trabalho doméstico** na própria residência (dona ou dono de casa) | é a própria casa; trabalho doméstico para **outra** família é empregado doméstico ou diarista |
+| II | **síndico** de condomínio **não remunerado** | remunerado (inclusive com isenção da cota) é **CI** |
+| III | **estudante** | — |
+| IV | brasileiro que **acompanha cônjuge** que presta serviço no exterior | — |
+| V | quem **deixou de ser segurado obrigatório** | — |
+| VI | membro de **conselho tutelar não remunerado** e sem outro regime | remunerado é **CI** |
+| VII | **estagiário** nos termos da Lei 11.788/2008 | estágio **irregular** é **empregado** |
+| VIII | **bolsista** em tempo integral de pesquisa, especialização, pós, mestrado ou doutorado, no Brasil ou no exterior, sem outro regime | — |
+| IX | **presidiário** que não exerce atividade remunerada nem tem outro regime | — |
+| X | **brasileiro residente ou domiciliado no exterior** | — |
+| XI | **preso** em regime **fechado ou semiaberto** que presta serviço, dentro ou fora da unidade, a empresas (com ou sem intermediação) ou faz artesanato por conta própria | trabalha e, ainda assim, é **facultativo** |
+| XII | atleta da **Bolsa-Atleta** sem RPPS e não enquadrado como obrigatório | — |
+
+- **Vedação (`CF, art. 201, § 5º`; `RPS, art. 11, § 2º`):** quem participa de **RPPS** não pode ser facultativo, <mark>salvo no afastamento sem vencimento</mark> em que o regime próprio **não permita** contribuir. Se puder manter o RPPS pagando a contribuição, continua vedado. O PDF (p. 97) acrescenta que o **servidor aposentado**, de qualquer regime, também não pode ser facultativo (`só pelo PDF`).
+- **Contribuição durante afastamento ou inatividade (`RPS, art. 11, § 5º`):** o segurado pode contribuir facultativamente nesses períodos, desde que **não receba remuneração** e **não exerça outra atividade** que o vincule ao RGPS ou a RPPS.
+
+> [!quote]- Texto literal: RPS (Decreto 3.048/1999), art. 11, § 1º e § 5º (Planalto, vigente)
+> § 1º Podem filiar-se facultativamente, entre outros:
+> I - aquele que se dedique exclusivamente ao trabalho doméstico no âmbito de sua residência; (Redação dada pelo Decreto nº 10.410, de 2020).
+> II - o síndico de condomínio, quando não remunerado;
+> III - o estudante;
+> IV - o brasileiro que acompanha cônjuge que presta serviço no exterior;
+> V - aquele que deixou de ser segurado obrigatório da previdência social;
+> VI - o membro de conselho tutelar de que trata o art. 132 da Lei nº 8.069, de 13 de julho de 1990, quando não esteja vinculado a qualquer regime de previdência social;
+> VII - o estagiário que preste serviços a empresa nos termos do disposto na Lei nº 11.788, de 2008; (Redação dada pelo Decreto nº 10.410, de 2020).
+> VIII - o bolsista que se dedique em tempo integral a pesquisa, curso de especialização, pós-graduação, mestrado ou doutorado, no Brasil ou no exterior, desde que não esteja vinculado a qualquer regime de previdência social;
+> IX - o presidiário que não exerce atividade remunerada nem esteja vinculado a qualquer regime de previdência social; (Redação dada pelo Decreto nº 7.054, de 2009)
+> X - o brasileiro residente ou domiciliado no exterior; (Redação dada pelo Decreto nº 10.410, de 2020).
+> XI - o segurado recolhido à prisão sob regime fechado ou semi-aberto, que, nesta condição, preste serviço, dentro ou fora da unidade penal, a uma ou mais empresas, com ou sem intermediação da organização carcerária ou entidade afim, ou que exerce atividade artesanal por conta própria. (Incluído pelo Decreto nº 7.054, de 2009)
+> XII - o atleta beneficiário da Bolsa-Atleta não filiado a regime próprio de previdência social ou não enquadrado em uma das hipóteses previstas no art. 9º. (Incluído pelo Decreto nº 10.410, de 2020)
+> (...)
+> § 5º O segurado poderá contribuir facultativamente durante os períodos de afastamento ou de inatividade, desde que não receba remuneração nesses períodos e não exerça outra atividade que o vincule ao RGPS ou a regime próprio de previdência social. (Incluído pelo Decreto nº 10.410, de 2020)
+
+### Situações especiais e trabalhadores excluídos do RGPS: dirigente sindical, aposentado que volta, várias atividades, reenquadramento pela fiscalização, cônjuges e servidor com RPPS (Lei 8.212/1991, art. 12, §§ 2º, 4º e 5º; Lei 8.213/1991, art. 12; RPS, arts. 9º, § 27, 10 e 229, § 2º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Situações especiais:**
+  - **Dirigente sindical (`Lei 8.212, art. 12, § 5º`):** mantém, durante o mandato, <mark>o mesmo enquadramento de antes da investidura</mark> (era empregado, continua empregado). Exceção a lembrar: o dirigente sindical de trabalhadores **rurais** continua segurado especial (`§ 10, IV`, lote D).
+  - **Aposentado que volta a trabalhar (`§ 4º`):** é **segurado obrigatório** em relação à nova atividade e **contribui** para o custeio.
+  - **Várias atividades (`§ 2º`; `RPS, art. 18, § 3º`):** filiação **obrigatória em relação a cada uma** (e inscrição em cada uma, lote A).
+  - **Reenquadramento pela fiscalização (`RPS, art. 229, § 2º`):** se o Auditor-Fiscal constatar que o contratado como **contribuinte individual, avulso ou sob qualquer outra denominação** preenche os requisitos do art. 9º, I, deve **desconsiderar o vínculo pactuado** e enquadrá-lo como **empregado**. (O texto do RPS ainda fala em "Auditor Fiscal da Previdência Social"; a fiscalização das contribuições é da Receita Federal desde a Lei 11.457/2007.)
+  - **Cônjuges ou companheiros (`RPS, art. 9º, § 27`):** o vínculo de emprego entre eles **não impede** a qualidade de segurado empregado, <mark>exceto como doméstico</mark>. Superou a restrição antiga do INSS (IN 77/2015, art. 8º, § 2º, `só pelo PDF`).
+- **Excluídos do RGPS (`Lei 8.213, art. 12`; `RPS, art. 10`):**
+  - **Servidor civil ocupante de cargo efetivo e militar** (de qualquer ente, autarquias e fundações), **desde que amparados por RPPS**.
+  - Se exercerem, **ao mesmo tempo**, atividade abrangida pelo RGPS, tornam-se **segurados obrigatórios** em relação a ela (§ 1º). *Exemplo cobrado (CESPE DPU 2016):* servidor federal com RPPS que passa a trabalhar em empresa privada é segurado obrigatório do RGPS por essa atividade.
+  - **Requisitado** (cedido) para órgão cujo regime não permita a filiação nessa condição: **continua no regime de origem** (§ 2º). *Exemplo do PDF (p. 111):* fiscal de rendas do Estado nomeado secretário municipal continua no RPPS estadual.
+  - **RPPS** é o que assegura **pelo menos** as aposentadorias e a pensão por morte do art. 40 da CF (`RPS, art. 10, § 3º`).
+  - **Lista do PDF (p. 111, `só pelo PDF`):** brasileiro em organismo internacional amparado pelo regime do organismo; quem serve a missão diplomática ou repartição consular amparado pela previdência do país estrangeiro; auxiliar local brasileiro quando **não** proibido de filiar-se à previdência local; **militares, magistrados, ministros e conselheiros de Tribunais de Contas e membros do Ministério Público** (todos com RPPS); servidor efetivo cedido a outro ente ou afastado para exercer mandato eletivo.
+
+> [!quote]- Texto literal: Lei 8.212/1991, art. 12, §§ 4º e 5º; Lei 8.213/1991, art. 12; RPS, arts. 9º, § 27, e 229, § 2º (Planalto, vigente)
+> **Lei 8.212/1991, art. 12**
+> § 4º O aposentado pelo Regime Geral de Previdência Social-RGPS que estiver exercendo ou que voltar a exercer atividade abrangida por este Regime é segurado obrigatório em relação a essa atividade, ficando sujeito às contribuições de que trata esta Lei, para fins de custeio da Seguridade Social. (Incluído pela Lei nº 9.032, de 28.4.95).
+> § 5º O dirigente sindical mantém, durante o exercício do mandato eletivo, o mesmo enquadramento no Regime Geral de Previdência Social-RGPS de antes da investidura. (Incluído pela Lei nº 9.528, de 10.12.97)
+>
+> **Lei 8.213/1991**
+> Art. 12. O servidor civil ocupante de cargo efetivo ou o militar da União, dos Estados, do Distrito Federal ou dos Municípios, bem como o das respectivas autarquias e fundações, são excluídos do Regime Geral de Previdência Social consubstanciado nesta Lei, desde que amparados por regime próprio de previdência social. (Redação dada pela Lei nº 9.876, de 26.11.99)
+> § 1º Caso o servidor ou o militar venham a exercer, concomitantemente, uma ou mais atividades abrangidas pelo Regime Geral de Previdência Social, tornar-se-ão segurados obrigatórios em relação a essas atividades. (Incluído pela Lei nº 9.876, de 26.11.99)
+> § 2º Caso o servidor ou o militar, amparados por regime próprio de previdência social, sejam requisitados para outro órgão ou entidade cujo regime previdenciário não permita a filiação, nessa condição, permanecerão vinculados ao regime de origem, obedecidas as regras que cada ente estabeleça acerca de sua contribuição. (Incluído pela Lei nº 9.876, de 26.11.99)
+>
+> **Decreto 3.048/1999 (RPS)**
+> Art. 9º, § 27. O vínculo empregatício mantido entre cônjuges ou companheiros não impede o reconhecimento da qualidade de segurado do empregado, excluído o doméstico, observado o disposto no art. 19-B. (Incluído pelo Decreto nº 10.410, de 2020)
+> Art. 229, § 2º Se o Auditor Fiscal da Previdência Social constatar que o segurado contratado como contribuinte individual, trabalhador avulso, ou sob qualquer outra denominação, preenche as condições referidas no inciso I do caput do art. 9º, deverá desconsiderar o vínculo pactuado e efetuar o enquadramento como segurado empregado. (Redação dada pelo Decreto nº 3.265, de 1999)
+
+> [!tip]- Lupa didática — obrigatório, facultativo ou excluído?
+> **Ideia em uma frase:** **trabalho remunerado** abrangido pelo RGPS → **obrigatório**; **sem trabalho** (ou com trabalho que a lei manda tratar assim, como o do preso) e sem outro regime → pode ser **facultativo**; **cargo efetivo ou militar com RPPS** → **excluído**, salvo na atividade extra.
+>
+> | Pessoa | Categoria |
+> | --- | --- |
+> | Estudante sem trabalho | facultativo |
+> | Estagiário regular × irregular | facultativo × **empregado** |
+> | Síndico sem remuneração × com remuneração (ou isenção da cota) | facultativo × **CI** |
+> | Preso que trabalha para empresa | **facultativo** (não é empregado) |
+> | Aposentado do RGPS que volta a trabalhar | **obrigatório**, e contribui |
+> | Servidor efetivo com RPPS que dá aula em faculdade privada | excluído pelo cargo; **obrigatório** pela aula |
+> | Servidor efetivo com RPPS sem outra atividade | **não pode** ser facultativo (salvo afastamento sem vencimento sem contribuição ao RPPS) |
+>
+> **Erro clássico:** achar que o servidor com RPPS **nunca** pode estar no RGPS. Pode, como **obrigatório**, pela atividade privada que exercer ao mesmo tempo.
+
+### Dependentes do RGPS: as três classes, equiparados a filho, dependência econômica e prova (Lei 8.213/1991, art. 16)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- ⚠️ **Fora do PDF:** o PDF 4 anuncia "Dos dependentes" no título, mas **não** trata o tema. Este `###` vem só da lei (`Lei 8.213, art. 16`, Planalto). A inscrição do dependente (só ao requerer o benefício) está no lote A.
+- **As três classes (`art. 16, I a III`):**
+
+| Classe | Quem | Dependência econômica |
+| --- | --- | --- |
+| **I** | **cônjuge**, **companheira ou companheiro** e **filho** não emancipado, de qualquer condição, **menor de 21 anos** ou **inválido** ou com **deficiência intelectual ou mental ou deficiência grave** | <mark>presumida</mark> (§ 4º) |
+| **II** | os **pais** | deve ser **comprovada** |
+| **III** | o **irmão** não emancipado, de qualquer condição, menor de 21 anos ou inválido ou com deficiência intelectual ou mental ou deficiência grave | deve ser **comprovada** |
+
+- **Concorrência entre classes (§ 1º):** a existência de dependente de **uma classe exclui** os das classes **seguintes** (havendo cônjuge ou filho, os pais nada recebem).
+- **Equiparados a filho (§ 2º, redação da Lei 15.108/2025):** o **enteado**, o **menor sob tutela** e o <mark>menor sob guarda judicial</mark>, mediante **declaração do segurado** e desde que **não tenham condições suficientes** para o próprio sustento e educação.
+  - ⚠️ **Mudança recente:** o **menor sob guarda judicial** voltou ao rol pela **Lei 15.108/2025**. Material anterior à lei ensina que ele estava fora do rol; confira a data da fonte antes de responder.
+- **Companheiro (§ 3º):** quem, **sem ser casado**, mantém **união estável** com o segurado (CF, art. 226, § 3º).
+- **Prova (§§ 5º e 6º):** união estável e dependência econômica exigem **início de prova material contemporânea**, produzido em até <mark>24 meses</mark> antes do óbito ou da prisão do segurado; **não** se admite prova **só testemunhal**, salvo força maior ou caso fortuito. Para a pensão de duração variável do art. 77, § 2º, V, "c", exige-se também prova material de **2 anos** de união estável antes do óbito.
+- **Exclusão definitiva (§ 7º):** quem for **condenado**, com trânsito em julgado, como autor, coautor ou partícipe de **homicídio doloso** (ou tentativa) contra o segurado, **ressalvados** os absolutamente incapazes e os inimputáveis.
+
+> [!quote]- Texto literal: Lei 8.213/1991, art. 16 (Planalto, vigente)
+> Art. 16. São beneficiários do Regime Geral de Previdência Social, na condição de dependentes do segurado:
+> I - o cônjuge, a companheira, o companheiro e o filho não emancipado, de qualquer condição, menor de 21 (vinte e um) anos ou inválido ou que tenha deficiência intelectual ou mental ou deficiência grave; (Redação dada pela Lei nº 13.146, de 2015)
+> II - os pais;
+> III - o irmão não emancipado, de qualquer condição, menor de 21 (vinte e um) anos ou inválido ou que tenha deficiência intelectual ou mental ou deficiência grave; (Redação dada pela Lei nº 13.146, de 2015)
+> § 1º A existência de dependente de qualquer das classes deste artigo exclui do direito às prestações os das classes seguintes.
+> § 2º O enteado, o menor sob tutela e o menor sob guarda judicial equiparam-se a filho, mediante declaração do segurado e desde que não possuam condições suficientes para o próprio sustento e educação. (Redação dada pela Lei nº 15.108, de 2025)
+> § 3º Considera-se companheira ou companheiro a pessoa que, sem ser casada, mantém união estável com o segurado ou com a segurada, de acordo com o § 3º do art. 226 da Constituição Federal.
+> § 4º A dependência econômica das pessoas indicadas no inciso I é presumida e a das demais deve ser comprovada
+> § 5º As provas de união estável e de dependência econômica exigem início de prova material contemporânea dos fatos, produzido em período não superior a 24 (vinte e quatro) meses anterior à data do óbito ou do recolhimento à prisão do segurado, não admitida a prova exclusivamente testemunhal, exceto na ocorrência de motivo de força maior ou caso fortuito, conforme disposto no regulamento. (Incluído pela Lei nº 13.846, de 2019)
+> § 6º Na hipótese da alínea c do inciso V do § 2º do art. 77 desta Lei, a par da exigência do § 5º deste artigo, deverá ser apresentado, ainda, início de prova material que comprove união estável por pelo menos 2 (dois) anos antes do óbito do segurado. (Incluído pela Lei nº 13.846, de 2019)
+> § 7º Será excluído definitivamente da condição de dependente quem tiver sido condenado criminalmente por sentença com trânsito em julgado, como autor, coautor ou partícipe de homicídio doloso, ou de tentativa desse crime, cometido contra a pessoa do segurado, ressalvados os absolutamente incapazes e os inimputáveis. (Incluído pela Lei nº 13.846, de 2019)
+
+- **Ponte:** a inscrição do dependente em [[P2 - Direito Previdenciário#Inscrição no RGPS: quem inscreve cada segurado, CNIS, inscrição post mortem e dependente (RPS, arts. 18, 19 e 22; Lei 8.213/1991, art. 17)]] · os benefícios aos dependentes (pensão e auxílio-reclusão) no Tripé, em [[P2 - Direito Previdenciário#Tripé da Seguridade: Saúde, Assistência Social e Previdência Social (CF, arts. 196 a 204)]].
+
 ## Empresa e empregador doméstico
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 3]
 - Ficha RFB/FGV (`parcial`): [[05 - Empresa, Empregador Doméstico e Financiamento da Seguridade Social (GILRAT, FAP, CPRB, EBAS)]]
