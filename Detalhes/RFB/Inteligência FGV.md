@@ -152,6 +152,7 @@ O que isso diz para o treino:
 4. **Assertivas e V/F** concentram-se em Administração Geral (6 de 8), Direito Tributário (7 de 10) e Legislação Tributária.
 5. **Negativa** ("incorreta") é rara: apareceu em poucos enunciados, como a 31 de Direito Tributário.
 6. Português e Inglês usaram textos de tema fiscal (origem dos tributos; ética nas finanças públicas).
+7. **Legislação Tributária cobra a sujeição passiva em caso, não a letra do CTN.** A 42 (IOF) pôs um hospital imune com cartão internacional e decidiu por quem é parte no câmbio (a emissora, RIOF, art. 15-B, VII); na TCE-ES 2023 a FGV cobrou a repartição do IOF-ouro (30% do Estado) trocando pelos 70% do Município. Treinar "quem é o contribuinte de direito" em cada imposto federal (registrado em 06/12/2026, ficha 07 do IOF).
 
 ## 5. Discursivas (tarde)
 

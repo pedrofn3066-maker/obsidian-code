@@ -4,7 +4,7 @@ concurso: RFB
 banca: FGV
 disciplina: Legislação Tributária Federal
 prioridade: alta
-status: parcial
+status: fichado
 fontes:
   - inbox/RFB/Legislacao-Tributaria-Federal/14. IOF.pdf
   - inbox/RFB/Legislacao-Tributaria-Federal/md/14. IOF.md
@@ -13,7 +13,7 @@ atualizado: 2026-12-06
 
 # 07 - IOF (Decreto 6.306-2007)
 
-Nota temática criada para cobrir lacuna da nota em esqueleto [[P2 - Legislação Tributária Federal]]. Status `parcial` em 06/12/2026: PDF 14 lido, lotes A e B gravados (14 `###` sob `## IOF`); falta o lote C (questões).
+Nota temática criada para cobrir lacuna da nota em esqueleto [[P2 - Legislação Tributária Federal]]. Status `fichado` em 06/12/2026: PDF 14 gravado (14 `###` sob `## IOF`, mais o *Cobrado em prova* e a Q42 da FGV 2023).
 
 ## Pontes no cofre
 
@@ -36,6 +36,8 @@ Nota temática criada para cobrir lacuna da nota em esqueleto [[P2 - Legislaçã
 ## Padrão de cobrança da FGV
 
 - Cobrado na AFRFB 2023 (Q42): IOF-câmbio em cartão de crédito internacional utilizado por entidade imune (contribuinte de direito é a administradora do cartão, não o portador imune).
+- FGV 2023, TCE-ES (Conselheiro Substituto), no PDF (p. 27–28): ouro ativo financeiro, IOF e 30% para o Estado; as distratoras trocam por ICMS e pelos 70% do Município.
+- O padrão: a FGV cobra o IOF pela **sujeição passiva** num caso concreto (quem é parte na operação tributada) e pela repartição do ouro; as outras bancas, pela letra do CTN, art. 63, com palavra trocada.
 
 ## Pendências de leitura
 
@@ -44,4 +46,4 @@ Nota temática criada para cobrir lacuna da nota em esqueleto [[P2 - Legislaçã
 - A conferir na fonte oficial: o estado da ADC 96 e do Decreto Legislativo 176/2025 sobre os Decretos 12.466 e 12.499/2025, em especial o risco sacado (art. 7º, § 23); qual redação do art. 7º, § 15 (alíquota adicional), está vigente.
 - **Lote B gravado em 06/12/2026** (6 `###`, só pela lei: alíquota zero, adicional de 0,38% e isenções do crédito; alíquotas do art. 15-B e isenções do câmbio; alíquotas e isenções do seguro; IOF regressivo com o Anexo, carência, FIDC e isenções dos títulos; obrigações acessórias, acréscimos, multas e apreensão do ouro; administração, compensação, erro formal e parcelamento vedado). Lei 8.218/1991, art. 6º, baixada do Planalto; Lei 9.430, art. 44, conferida.
 - Divergências do RIOF desatualizado marcadas: multa qualificada "duplicada" (art. 49, p. u.) × 100% e 150% na reincidência da Lei 14.689/2023; "Conselho de Contribuintes" (art. 62, § 8º) = CARF.
-- Lote C: questões das p. 16 a 34 no *Cobrado em prova* (a FGV é a do TCE-ES 2023, ouro) e a Q42 da FGV 2023 apontando para o heading das imunidades.
+- **Lote C gravado em 06/12/2026:** callout *Cobrado em prova (PDF 14)* com as 21 questões das p. 16 a 34, agrupadas por heading, e o callout da Q42 movido para o fim do `## IOF`, ligado ao heading das imunidades; a Q42 da prova resolvida aponta para ele.

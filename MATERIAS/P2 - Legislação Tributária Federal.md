@@ -6467,12 +6467,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 
 ## IOF
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-- Ficha RFB/FGV (`parcial`): [[07 - IOF (Decreto 6.306-2007)]]
-
-> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q42 (gab. D · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** jurisprudência — IOF-câmbio em cartão de crédito internacional e entidade imune; a certa é "(D) O IOF incide no caso, pois o contribuinte é a administradora do cartão de crédito, sendo a entidade imune aquela que meramente suporta o encargo financeiro do imposto na fatura do cartão de crédito."
-> **Lastro:** PDF p. 12 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q42]]
+- Ficha RFB/FGV (`fichado`): [[07 - IOF (Decreto 6.306-2007)]]
 
 ### IOF: extrafiscalidade, princípios e incidências (CF, art. 153, V e § 1º; CTN, art. 63; RIOF, art. 2º)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -7032,6 +7027,24 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Restituição (arts. 165 a 169)]]: o art. 166 e a legitimidade do responsável.
 > - [[01 - Processo Administrativo Fiscal Federal (Decreto 70.235-1972)]]: o rito da manifestação de inconformidade e do recurso ao CARF.
+
+> [!example]- Cobrado em prova (PDF 14)
+> - **Gama 2025, Cotriguaçu e Mauá da Serra; Fundação Aroeira 2023, Bela Vista de Goiás; FUNDATEC 2025, UFRGS (Técnico); AVANÇASP 2023, SANEBAVI; IBADE 2020, Santa Luzia D'Oeste (p. 16–21, 25–27 e 33–34):** a letra do CTN, art. 63, com palavra trocada: no seguro, "destruição", "suspensão" e "devolução do prêmio" (o certo é emissão da apólice ou **recebimento do prêmio**); no câmbio, "entrega de **bens**" (é de moeda); no crédito, "negativa" ou "retenção" (é **entrega** ou colocação à disposição); e incisos trocados entre si; as alternativas de IPVA, IPTU, ICMS, IR, ITBI, IE e ISS caem por exclusão → [[#IOF: extrafiscalidade, princípios e incidências (CF, art. 153, V e § 1º; CTN, art. 63; RIOF, art. 2º)]].
+> - **QUADRIX 2025, CRP-6 (p. 18):** IOF-crédito de competência do Estado → errado; as quatro operações são da **União** (CF, art. 153, V) → [[#IOF: extrafiscalidade, princípios e incidências (CF, art. 153, V e § 1º; CTN, art. 63; RIOF, art. 2º)]].
+> - **FUNDATEC 2025, UFRGS (Contador) (p. 21–22):** certa a (C), contribuinte é **qualquer das partes**, como a lei dispuser (CTN, art. 66); errado dizer que o Executivo não altera alíquotas (CF, art. 153, § 1º) e que a receita vai a programas sociais (o art. 67 fala em reservas monetárias, mas [[P2 - Direito Tributário#5. Imposto sobre Operações Financeiras — IOF (arts. 63 a 67)|não foi recepcionado]]); a liquidação final e a cotação do mercado paralelo também estão erradas → [[#IOF: extrafiscalidade, princípios e incidências (CF, art. 153, V e § 1º; CTN, art. 63; RIOF, art. 2º)]].
+> - **Objetiva 2025, Harmonia (p. 16):** empréstimo bancário sofre IOF; transferência entre contas do **mesmo titular** não → [[#IOF: extrafiscalidade, princípios e incidências (CF, art. 153, V e § 1º; CTN, art. 63; RIOF, art. 2º)]].
+> - **QUADRIX 2025, CRP-6; Funatec 2024, Abadiânia (p. 20 e 23–24):** fato gerador do IOF-crédito = entrega do montante ou colocação à disposição (certo) → [[#IOF-crédito: fato gerador, mútuo, factoring, contribuinte e responsável (RIOF, arts. 3º a 5º)]].
+> - **INCP 2021, Miguel Pereira; Legalle 2022, Hulha Negra (p. 31–33):** base do crédito = montante da obrigação, **principal e juros**; "montante do prêmio" é a base do **seguro**, e não do crédito → [[#IOF-crédito: base de cálculo, alíquotas e cobrança (RIOF, arts. 6º, 7º, I a IV, e 10)]].
+> - **ISBA 2023, Prado do Colégio (p. 24–25):** empresa que recebe a moeda estrangeira sem pagar os reais no ato → o IOF-câmbio incide com a **entrega** da moeda → [[#IOF-câmbio: fato gerador na liquidação, contribuinte, responsável, base e cobrança (RIOF, arts. 11 a 14 e 17)]].
+> - **Legalle 2022, BADESUL (p. 30):** na emissão, valor nominal **mais ágio**; na transmissão, preço, valor nominal ou cotação em Bolsa; no pagamento ou resgate, o preço; a banca inverte emissão e transmissão → [[#IOF-títulos: fato gerador, contribuintes, responsáveis, base e regra dos 95% (RIOF, arts. 25 a 28 e 35)]].
+> - **FGV 2023, TCE-ES (Conselheiro Substituto) (p. 27–28):** ouro ativo financeiro → **IOF**, com <mark>30% para o Estado</mark>; as distratoras trocam por ICMS ou por 70% (que é do Município) → [[#IOF-ouro: ativo financeiro, operação de origem, contribuinte, base, alíquota e repartição (CF, art. 153, § 5º; RIOF, arts. 36 a 40; RE 190.363)]].
+> - **VUNESP 2024, Marília; VUNESP 2023, Pref. SP; CESPE 2022, TCE-RJ; CESPE 2021, SEFAZ-AL; Miguel Pereira 2021 (p. 22–23, 28–32):** 70% para o Município de origem; sobre o ouro ativo financeiro **não incide ICMS**; "toda a arrecadação aos estados e municípios" foi dada como errada por omitir o **DF e os Territórios**; alíquota mínima de **1%** → [[#IOF-ouro: ativo financeiro, operação de origem, contribuinte, base, alíquota e repartição (CF, art. 153, § 5º; RIOF, arts. 36 a 40; RE 190.363)]].
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q42 (gab. D · oficial)
+> **Trecho usado:** [[#IOF: imunidades e o contribuinte de direito no cartão internacional (RIOF, art. 2º, § 3º, e art. 15-B, VIII)]] (art. 15-B, VII e VIII: o câmbio tributado é o da emissora do cartão; alíquota zero só para os entes públicos usuários)
+> **Como cobrou:** caso — hospital com CEBAS que dá cartão corporativo internacional a médicos em curso no exterior; a certa é "(D) O IOF incide no caso, pois o contribuinte é a administradora do cartão de crédito, sendo a entidade imune aquela que meramente suporta o encargo financeiro do imposto na fatura do cartão de crédito."
+> **A armadilha:** (A) estende a imunidade ao encargo da fatura e (E) tira o IOF da imunidade por ser "sobre produção e circulação" → [[#IOF: imunidades e o contribuinte de direito no cartão internacional (RIOF, art. 2º, § 3º, e art. 15-B, VIII)]] e [[P2 - Direito Tributário#Imunidades: recíproca, religiosa, assistencial, cultural e musical (jurisprudência)]] (Tema 342); (B) põe a entidade como contribuinte e discute finalidade essencial, que não decide; (C) chama de crédito externo, que só sai do IOF-crédito, não do câmbio → [[#IOF: extrafiscalidade, princípios e incidências (CF, art. 153, V e § 1º; CTN, art. 63; RIOF, art. 2º)]].
+> **Lastro:** PDF 14, p. 9 · RIOF, arts. 12 e 15-B · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q42]]
 
 ## CIDE
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]

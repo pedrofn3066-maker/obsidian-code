@@ -854,10 +854,10 @@
 > > **(D)** Pelo gabarito, o IOF incide porque a entidade imune <mark style="background:#fff88f">só suporta o encargo financeiro</mark>; a imunidade protege o contribuinte de direito, não o de fato. **(A)** estende a imunidade ao encargo; **(B)** discute finalidade, que não é o ponto; **(C)** chama a operação de crédito externo; **(E)** exclui o IOF da imunidade por natureza.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Federal#IOF]] — marcado (callout `Prova anterior`)
-> > [[P2 - Direito Tributário#Imunidades: recíproca, religiosa, assistencial, cultural e musical (jurisprudência)]] — vizinho · só o contribuinte de direito
-> > — parcial: o ponto que decide veio de fora do cofre (ver Fonte)
-> > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:875` · cofre (imunidade só do contribuinte de direito) + resolução própria (Decreto 6.306/2007)
+> > [[P2 - Legislação Tributária Federal#IOF: imunidades e o contribuinte de direito no cartão internacional (RIOF, art. 2º, § 3º, e art. 15-B, VIII)]] — marcado (callout `Prova anterior` no `## IOF`)
+> > [[P2 - Direito Tributário#Imunidades: recíproca, religiosa, assistencial, cultural e musical (jurisprudência)]] — vizinho · só o contribuinte de direito (Tema 342)
+> > [[P2 - Legislação Tributária Federal#IOF: extrafiscalidade, princípios e incidências (CF, art. 153, V e § 1º; CTN, art. 63; RIOF, art. 2º)]] — vizinho · crédito externo (alternativa C)
+> > **Fonte:** cofre (RIOF, arts. 2º, §§ 2º e 3º, 12 e 15-B, VII e VIII, literal do Planalto na nota)
 
 ### Q43
 
