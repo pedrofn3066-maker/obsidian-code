@@ -1770,7 +1770,134 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 
 ## Classificação fiscal de mercadorias
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
-- Ficha RFB/FGV (`nao-lido`): [[07 - Classificação Fiscal de Mercadorias (SH e NCM)]]
+- Ficha RFB/FGV (`fichado` em 06/12/2026, lote único): [[07 - Classificação Fiscal de Mercadorias (SH e NCM)]]
+
+> [!info] Fonte e data do texto
+> **Lastro:** Profs. Celso Natale, Ricardo Campanario, Ricardo Vale e Felipe Luccas, *Comércio Internacional para Receita Federal (Auditor Fiscal)*, aula 8 (Estratégia, PDF de 57 págs: `inbox/RFB/Comercio-Internacional/8. Classificação Fiscal de Mercadori.pdf`). **Lote único (06/12/2026):** `8.1` Sistema Harmonizado (`SH`, p. 3–25), `8.2` Nomenclatura Comum do Mercosul (`NCM`, p. 37–43) e 50 questões comentadas (`8.1` teoria: 3; `8.1.1`: 25; `8.2` teoria: 3; `8.2.1`: 19; 0 FGV).
+> **Fontes oficiais pendentes:** `Decreto 97.409/1988` (Convenção do SH), `Decreto 435/1992` (NESH), `IN RFB 2.169/2023` (NESH vigente), `IN RFB 2.171/2024` (Pareceres CSH), `Decreto 1.343/1994` (TEC) e `Decreto 1.767/1995` (NCM) não constam em `.vault-meta/leis/`; todos os dispositivos e regras abaixo constam **só pelo PDF** até conferência nas fontes oficiais.
+
+> [!example]- Cobrado em prova
+> - **Cobertura no PDF (50 questões: SH = 28, NCM = 22 — inclui ESAF/AFRFB/ADA, CEBRASPE 2024, CONSULPAN 2025, ACCESS 2024, FIOCRUZ 2024, UFPR 2023, Petrobras, CODESP, VUNESP e Inéditas; 0 FGV):** tema recorrente em provas fiscais/aduaneiras, com interface direta com a consulta de classificação fiscal (instância única na RFB — `Decreto 70.235/1972`, art. 54, III) e a multa de 1% por erro de classificação (`RA`, art. 711).
+> - **Sistema Harmonizado — estrutura, RGIs, NESH e CSH (`8.1` + `8.1.1` — 28 questões):** **OMA** administra o SH (ADA 2018); **21 seções e 96 capítulos** em ordem crescente do grau de elaboração humana (nunca alfabética — Despachante 2012, ADA 2018); **Cap. 77** reservado para uso futuro, **Caps. 98–99** para Partes Contratantes (Brasil usa Cap. 99 em consumo de bordo na exportação — AFRFB 2005); 6 dígitos (`2` capítulo, `4` posição, `5º` subposição simples, `6º` subposição composta; 6º = `0` indica ausência de desdobramento de 2º nível — UFPR 2023; 5º = `0` obriga 6º = `0`); SH admite adaptações regionais mantendo os 6 primeiros dígitos (AFRFB 2009); **RGI 1** (títulos = só indicativos; efeitos legais = textos das posições + Notas de Seção/Capítulo — ACCESS 2024, ADA 2015/2016, Despachante 2012, AFRFB 2005, VUNESP); **RGI 2-a** (incompleto exige **características essenciais**; desmontado segue o montado — ADA 2015/2016); **RGI 2-b** (matéria pura **ou** misturada/associada — ADA 2015/2016, CODESP 2011); **RGI 3** (3-a específica vence genérica, mas posições citando só parte das matérias/sortido são **igualmente específicas** mesmo que uma seja mais precisa; 3-b = **característica essencial**, não "maior valor" nem "sempre" em sortidos — Despachante 2012, CODESP 2011; 3-c = último lugar na ordem numérica); **RGI 4** (artigos mais semelhantes — ACCESS 2024); **RGI 5** (estojos de uso prolongado seguem o produto se apresentados juntos e sem conferir característica essencial — separados têm classificação própria, CODESP 2011; embalagens de uso repetido podem classificar-se separadamente no SH — ADA 2015/2016); **NESH** = interpretação oficial subsidiária do SH (não tratam de subitens da NCM nem são invariáveis/exaustivas); **Pareceres do CSH** = subsidiários fundamentais com **caráter vinculativo** (ADA 2018) → [[#Sistema Harmonizado (SH): Convenção de Bruxelas (OMA), funções e estrutura de 6 dígitos (21 seções e 96 capítulos)]], [[#Regras Gerais de Interpretação (RGI 1 a 6), Comitê do SH (CSH), NESH e Pareceres vinculantes]].
+> - **NCM, RGCs, contêineres e princípios (`8.2` + `8.2.1` — 22 questões):** NCM tem **8 dígitos** (`6` do SH + `7º` item + `8º` subitem — CEBRASPE 2024, FIOCRUZ 2024, Petrobras 2012/2018, AFRFB 2009); idiomas oficiais = **português e espanhol** (não inglês — ACCESS 2024); substituiu a **NBM** (não a NALADI — ACE 2008, AFRFB 2009 ×3); não serve para balanços contábeis/financiamento (CONSULPAN 2025); **vigência:** TEC desde 1995 (ACCESS 2024 aceitou "usada desde 1995") e NCM formalmente em 01/01/1996 (INB 2018 rejeitou "1991"); regra dos zeros (7º = `0` → 8º = `0`; mas 6º = `0` **não impede** 7º ≠ `0`); **RGC 2:** embalagens de uso repetido só têm classificação autônoma em **admissão temporária ou exportação temporária** (botijão em exportação temporária não segue o gás — CODESP 2011, AFRF 2003); **contêiner** não é embalagem e não entra na DI da carga (AFRF ESAF); classificação prática na tabela NCM (queijos `04.06` e botões `96.06` — ADA 2018 ×2: usar RGI 1 para posição, RGI 6 para subposição e RGC 1 apenas quando há desdobramento em item/subitem!); responsabilidade pela classificação é do importador/exportador, com direito a **consulta** à RFB (AFRF 2005) → [[#Nomenclatura Comum do Mercosul (NCM): 8 dígitos, TEC, RGC 1, RGC 2 (embalagens repetidas) e contêineres]], [[#Princípios doutrinários da classificação fiscal, responsabilidade do importador/exportador e consulta à RFB]].
+>
+> ⚠️ **Erros do PDF 8 (corrigidos aqui):**
+> - **p. 18 (teoria, sob `RGI nº 3-c`):** o PDF repetiu por lapso os dois parágrafos introdutórios da `RGI nº 3-b` antes de transcrever a alínea `c)` (na nota abaixo consta a regra correta da `RGI 3-c`).
+> - **p. 47 (`8.2.1` Q4, letra B):** o comentário escreve por lapso *"Sistema Harmonizado (SH) mantido pela **OMC**"* — o correto (e o que consta no próprio enunciado da questão) é **OMA** (Organização Mundial das Aduanas / Alfândegas).
+
+### Sistema Harmonizado (SH): Convenção de Bruxelas (OMA), funções e estrutura de 6 dígitos (21 seções e 96 capítulos)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Origem e governança (`8.1`, p. 3–6, `só pelo PDF`):**
+  - Instituído pela **Convenção Internacional sobre o SH** (Bruxelas, **1983**; internalizada pelo `Decreto 97.409/1988`), no âmbito da **Organização Mundial das Aduanas — OMA** (*World Customs Organization — WCO*, criada em 1952 como Conselho de Cooperação Aduaneira — CCA; 187 membros, incl. Brasil).
+  - **4 funções da padronização pelo SH:** *(i)* facilita o **comércio internacional** (classifica-se uma só vez na origem e no destino nos 6 dígitos); *(ii)* facilita **negociações comerciais** (elimina ambiguidades de idioma); *(iii)* facilita **estatísticas** comparáveis; *(iv)* facilita o **controle aduaneiro/administrativo** e a informatização tributária (alíquota do II, licenças, defesa comercial).
+  - **Sistema racional e completo (p. 11):** **racional** (critérios objetivos; <mark>apenas um código tarifário</mark> adequado para cada mercadoria — nunca mais de uma posição) e **completo** (abrange todas as mercadorias existentes e por existir, inclusive **energia elétrica**).
+  - **Base para nomenclaturas mais detalhadas (p. 5–6):** as Partes Contratantes devem manter obrigatoriamente os **6 dígitos do SH**, mas podem acrescentar dígitos para detalhamento regional/nacional: **NCM** (Mercosul/Brasil — 8 dígitos), **NALADI** (ALADI), **Nomenclatura Combinada — NC** (União Europeia) e a antiga **NBM** (Brasil até dez/1995 — 10 dígitos).
+- **Estrutura do SH (p. 6–10):**
+  - **21 Seções** e **96 Capítulos**, ordenados em <mark>ordem crescente da participação humana / grau de elaboração</mark> (do Cap. 01 Animais vivos ao Cap. 97 Objetos de arte — **nunca** em ordem alfabética!). Alguns capítulos grandes têm **subcapítulos** apenas para organização.
+  - **Capítulos especiais (pegadinha clássica!):**
+    - **Capítulo 77:** deixado em branco / reservado para **utilização futura** no SH (por isso são 96 capítulos indo até o 97!);
+    - **Capítulos 98 e 99:** reservados para **usos especiais pelas Partes Contratantes** (o Brasil usa o **Capítulo 99** na NCM para operações especiais na exportação, como **consumo de bordo de combustíveis**).
+  - **Anatomia do código de 6 dígitos (`XXXX.XX`):**
+    - **1º e 2º dígitos:** **Capítulo** (números de Seção e Subcapítulo **não** aparecem no código!);
+    - **1º ao 4º dígitos:** **Posição**;
+    - **5º dígito:** **Subposição de 1º nível** (simples / 1 travessão);
+    - **6º dígito:** **Subposição de 2º nível** (composta / 2 travessões).
+  - **Regra do zero no SH:** ausência de desdobramento é preenchida com `0` (ex.: `8902.00` = posição não desdobrada; `8703.10` = subposição simples não desdobrada em 2º nível). Consequentemente, <mark>se o 5º dígito = `0`, o 6º dígito é obrigatoriamente `0`</mark>.
+
+> [!abstract] Pontes
+> - [[#Mercosul]]: o SH serve de tronco obrigatório para os 6 primeiros dígitos da NCM.
+> - [[P2 - Legislação Aduaneira#Multa de 1%: classificação, unidade estatística e informação inexata (RA, art. 711)]]: penalidade por classificação incorreta na declaração aduaneira.
+
+### Regras Gerais de Interpretação (RGI 1 a 6), Comitê do SH (CSH), NESH e Pareceres vinculantes
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **As 6 Regras Gerais de Interpretação — RGIs (`8.1`, p. 11–22, `só pelo PDF`):** integram a Convenção do SH e aplicam-se **sequencialmente** (`RGI 1 → 2 → 3 → 4`, complementadas pela `RGI 5` para embalagens e pela `RGI 6` para subposições):
+  - **RGI 1 (regra-mãe):** <mark>os títulos das Seções, Capítulos e Subcapítulos têm apenas valor indicativo</mark>. Para efeitos legais, a classificação é determinada pelos **textos das posições** e pelas **Notas de Seção e de Capítulo** (e, desde que não contrárias a eles, pelas regras seguintes). *(Ex.: chapéu de malha vai para Cap. 65 e não Seção XI/Cap. 60, porque a Nota 1, `o`, da Seção XI exclui chapéus.)*
+  - **RGI 2-a (incompletos e desmontados):** referência a um artigo abrange o artigo **incompleto ou inacabado**, <mark>desde que apresente, no estado em que se encontra, as características essenciais do artigo completo ou acabado</mark> (ex.: carro sem rodas/vidros = carro; só rodas ≠ carro); abrange igualmente o artigo completo (ou assim considerado) **desmontado ou por montar** (ex.: ventiladores chineses importados desmontados continuam classificados como ventiladores, sujeitos a antidumping!).
+  - **RGI 2-b (matérias misturadas/associadas):** referência a uma matéria abrange-a **pura, misturada ou associada** a outras matérias; referência a obras de uma matéria abrange obras constituídas **inteira ou parcialmente** por ela → gera aparente conflito entre posições e **remete à RGI 3**.
+  - **RGI 3 (regra do desempate — aplicação sucessiva `3-a → 3-b → 3-c`):**
+    - **`3-a` (especificidade):** a posição **mais específica** prevalece sobre as mais genéricas. ⚠️ **Exceção de prova:** quando duas ou mais posições se referem cada uma a **apenas uma parte das matérias** de um produto misturado/composto ou a **um dos componentes de um sortido acondicionado para venda a retalho**, consideram-se **igualmente específicas**, <mark>ainda que uma delas apresente descrição mais precisa ou completa</mark> → passa-se à `3-b`!
+    - **`3-b` (característica essencial):** produtos misturados, obras compostas e sortidos para venda a retalho classificam-se pela **matéria ou artigo que lhes confira a característica essencial**, quando determinável *(ex.: sanduíche com batatas fritas → sanduíche; tecido 80% algodão / 20% poliéster → algodão; ⚠️ NÃO é o componente de "maior valor"!)*.
+    - **`3-c` (ordem numérica):** não resolvendo por `3-a` nem `3-b` (ex.: tecido 50% algodão / 50% poliéster), classifica-se na <mark>posição situada em último lugar na ordem numérica</mark> dentre as validamente consideráveis (`5515` vence `5212`).
+  - **RGI 4 (regra de fechamento):** mercadorias não classificáveis pelas Regras 1 a 3 classificam-se na posição dos **artigos mais semelhantes**.
+  - **RGI 5 (embalagens):**
+    - **`5-a` (uso prolongado — rol exemplificativo: estojos de câmeras, violinos, armas, joias):** classificam-se **com o produto** se apresentados **juntos** e do tipo normalmente vendido com ele, **salvo** se o estojo conferir ao conjunto a **característica essencial** (neste caso — ou se vendidos **separadamente** — têm classificação própria!).
+    - **`5-b` (uso único e uso repetido):** embalagens de **uso único** normalmente usadas para acondicionamento (ex.: lata de refrigerante) classificam-se **com o produto**; já para embalagens **claramente suscetíveis de utilização repetida** (ex.: cilindros/botijões retornáveis de gás), a regra de seguir o produto <mark>NÃO é obrigatória no SH</mark> (cada país ou bloco regional decide — no Mercosul, entra a **RGC 2**!).
+  - **RGI 6 (subposições — 5º e 6º dígitos):** classificação nas subposições de uma mesma posição é determinada pelos **textos das subposições e Notas de subposição** e, *mutatis mutandis*, pelas RGIs precedentes, <mark>comparando-se apenas subposições do mesmo nível</mark> (aplicando-se também Notas de Seção e Capítulo, salvo disposição em contrário).
+- **CSH, NESH e Pareceres do CSH (p. 22–24, `só pelo PDF`):**
+  - **Comitê do Sistema Harmonizado (CSH / OMA):** formado por representantes de cada signatário; reúne-se **pelo menos 2 vezes por ano**; propõe emendas ao SH e redige as **NESH** e os **pareceres de classificação**.
+  - **NESH (Notas Explicativas do SH):** compreendem a **interpretação oficial do SH** em nível internacional, mas têm caráter **subsidiário** (`Decreto 435/1992`, art. 1º, parágrafo único; última versão aprovada no Brasil pela `IN RFB 2.169/2023`). ⚠️ **Não** são invariáveis, **não** são exaustivas e **não** esclarecem itens/subitens (7º e 8º dígitos) da NCM.
+  - **Pareceres de Classificação do CSH (`IN RFB 2.171/2024`):** elemento subsidiário fundamental; após tradução e aprovação pela RFB, têm <mark>caráter vinculativo</mark> para a RFB e demais intervenientes no comércio exterior.
+
+> [!tip] Lupa — Árvore de decisão das 6 RGIs + tabela das 3 embalagens
+> - **Ideia em uma frase:** para a posição (4 dígitos), siga **`1 → 2 → 3a → 3b → 3c → 4`**; para embalagens use **`5`**; e para a subposição (5º/6º dígitos) reaplique tudo com a **`6`** (só comparando mesmo nível).
+> - **Passo a passo nas 3 pegadinhas mais cobradas:**
+>   1. **RGI 1 × Títulos:** título de seção/capítulo **nunca** fundamenta classificação legal (é só GPS/indicativo) — o que vincula são **textos das posições + Notas de Seção/Capítulo**.
+>   2. **RGI 3-a × 3-b × 3-c:** em mistura/sortido, se cada posição cita só **uma parte**, elas empatam na `3-a` (mesmo que uma seja mais detalhada!) → vai para `3-b` (**característica essencial**, nunca "maior valor") → empatou de novo (ex.: 50%/50%) → vai para `3-c` (**maior número** / último na ordem numérica).
+>   3. **Embalagens (RGI 5 × RGC 2):**
+>      - **Uso único** (lata): **com o produto** (`RGI 5-b`);
+>      - **Uso prolongado** (estojo): **com o produto** se apresentado junto, **salvo** se conferir característica essencial (`RGI 5-a`);
+>      - **Uso repetido** (botijão): facultativo no SH (`RGI 5-b`); no Mercosul (`RGC 2`), **autônoma SÓ em admissão/exportação temporária**, e **com o produto** nos demais casos!
+> - **Erro clássico:** dizer que a RGI 2 pode contrariar a RGI 1 (nunca pode!), ou que sortido se classifica *sempre* pela RGI 3-b (só se `3-a` não resolver e for possível achar característica essencial).
+
+> [!abstract] Pontes
+> - [[#Defesa comercial: antidumping, subsídios e salvaguardas (Artigo VI do GATT)]]: a RGI 2-a (artigo desmontado = montado) impede burla de direitos antidumping via importação em partes.
+
+### Nomenclatura Comum do Mercosul (NCM): 8 dígitos, TEC, RGC 1, RGC 2 (embalagens repetidas) e contêineres
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito, idiomas e vigência (`8.2`, p. 37–38, `só pelo PDF`):**
+  - Sistema regional baseado no SH que estrutura a **Tarifa Externa Comum (TEC)** (alíquotas do II no Mercosul) e a **TIPI** (IPI no Brasil).
+  - **Idiomas oficiais:** **português e espanhol** (`Protocolo de Ouro Preto`, art. 46 — `Decreto 1.901/1996`; **não** inclui inglês!).
+  - **Substituição no Brasil:** substituiu a **NBM** (Nomenclatura Brasileira de Mercadorias — **não** a NALADI!).
+  - **Vigência (atenção à pegadinha de datas):** adotada formalmente como nomenclatura única no Brasil em **01/01/1996** (`Decreto 1.767/1995`, arts. 5º e 8º), mas as alíquotas da **TEC** (baseada na NCM) vigoraram desde **01/01/1995** (`Decreto 1.343/1994`, art. 1º) — por isso bancas já aceitaram "utilizada desde 1995" (`ACCESS 2024`), mas rejeitam "1991" (`INB 2018`).
+- **Estrutura de 8 dígitos (`XXXX.XX.XX`) e a regra dos zeros (p. 38–39):**
+  - **1º ao 6º dígitos:** idênticos ao SH (`capítulo` + `posição` + `subposições 1º e 2º nível`);
+  - **7º dígito:** **Item** (desdobramento regional do Mercosul);
+  - **8º dígito:** **Subitem** (desdobramento regional do Mercosul).
+  - **Regra dos zeros (macete das 3 linhas):**
+    1. `5º` e `6º` andam juntos (`5º = 0` → `6º = 0` obrigatório);
+    2. `7º` e `8º` andam juntos (`7º = 0` → `8º = 0` obrigatório);
+    3. `5º/6º` **NÃO** prendem `7º/8º`: <mark>mesmo com `5º` e `6º` iguais a zero, o `7º` e o `8º` podem ser diferentes de zero</mark> (ex.: farinha de trigo = `1101.00.10`).
+- **As 2 Regras Gerais Complementares — RGCs da NCM (p. 39–41, `só pelo PDF`):**
+  - **RGC 1 (itens e subitens — 7º e 8º dígitos):** aplicam-se, *mutatis mutandis*, as **6 RGIs do SH** para determinar o **item** e o **subitem**, comparando-se apenas desdobramentos regionais do **mesmo nível** *(só se invoca RGC 1 quando há desdobramento regional em item/subitem!)*.
+  - **RGC 2 (embalagens de uso repetido no Mercosul):** resolve a abertura deixada pela `RGI 5-b`:
+    - Submetidas a **admissão temporária** ou **exportação temporária** → <mark>classificação autônoma</mark> (seu próprio regime de classificação — 2 códigos: um para a mercadoria, outro para a embalagem);
+    - **Nos demais casos** → seguem o regime de classificação das **mercadorias** que acondicionam (1 código só).
+- **Contêineres (pegadinha clássica — p. 41):**
+  - <mark>Contêiner NÃO é considerado embalagem!</mark>
+  - Quando entra no País contendo mercadorias, é submetido **automaticamente à admissão temporária** e **NÃO é objeto de classificação fiscal** na DI das mercadorias transportadas.
+  - **Exceção:** quando o próprio contêiner é a **mercadoria importada** (ex.: contêiner importado para instalação hospitalar) → classifica-se normalmente (`8609.00.00`).
+
+> [!tip] Lupa — Regra dos zeros (`1101.00.10`) + RGI 5-b × RGC 2 × Contêiner
+> - **Ideia em uma frase:** os pares `(5º, 6º)` e `(7º, 8º)` são blocos independentes; embalagem repetida só ganha código próprio em admissão/exportação temporária; e **contêiner nem embalagem é**.
+> - **Passo a passo:**
+>   1. **Zeros na NCM:** `XXXX.00.10` é **válido** (`5º/6º` sem desdobramento no SH, mas `7º` desdobrado no Mercosul); `XXXX.01.00` ou `XXXX.10.01` são **impossíveis** (não existe 2º nível sem 1º nível, nem subitem sem item!).
+>   2. **Qual regra citar na questão prática (`ADA 2018`):** posição = **RGI 1**; subposição (5º/6º) = **RGI 6**; item/subitem (7º/8º) = **RGC 1** (se termina em `.00`, **não** se aplica RGC 1!).
+>   3. **Botijão de gás × Contêiner:** botijão em **exportação temporária** → classificação **própria** (`RGC 2`); botijão em importação definitiva → segue o gás (`RGC 2`); **contêiner** trazendo tecidos → **não se classifica** na DI da carga!
+> - **Erro clássico:** inverter a RGC 2 (dizer que embalagem repetida tem classificação autônoma *exceto* em admissão/exportação temporária — é exatamente o **contrário**!).
+
+> [!abstract] Pontes
+> - [[P2 - Legislação Aduaneira#Admissão temporária: conceito, requisitos, prazo e garantia (RA, arts. 353 a 366)]] e [[P2 - Legislação Aduaneira#Exportação temporária: conceito, bens e concessão (RA, arts. 431 a 441)]]: regimes aduaneiros especiais que acionam a classificação autônoma da RGC 2 e o ingresso automático de contêineres.
+
+### Princípios doutrinários da classificação fiscal, responsabilidade do importador/exportador e consulta à RFB
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Aplicação prática e efeitos da NCM (`8.2`, p. 41–43, `só pelo PDF`):**
+  - Toda mercadoria apresentada à aduana brasileira (importação ou exportação) é classificada na **NCM**; na aduana estrangeira usa-se a nomenclatura local (ex.: NC na Alemanha/UE), mantendo-se os **6 primeiros dígitos do SH**.
+  - A classificação na NCM determina: alíquota do **II** (via **TEC**, na data do fato gerador), incidência do **IPI** (via **TIPI**), tratamento administrativo (**licenças**), **direitos de defesa comercial** (antidumping/compensatórios) e enquadramento em **regimes aduaneiros especiais** (ex.: RECOM para posições `8701` a `8705`). *(⚠️ Não serve para balanços financeiros ou informações contábeis de financiamento — CONSULPAN 2025.)*
+- **Os 5 princípios doutrinários da classificação fiscal (Cesar Dalston — p. 42, `só pelo PDF`):**
+  1. **Equivalência conceitual:** para classificação fiscal, não há distinção relevante entre *produto*, *mercadoria* e *bem*;
+  2. **Plena identificação da mercadoria:** exige conhecer previamente características, propriedades e funções relevantes;
+  3. **Hierarquia:** respeitar a estrutura normativa do sistema (textos das posições e notas > títulos indicativos; não existe "classificação ABC");
+  4. **Unicidade de classificação:** existe **apenas um** código adequado para cada mercadoria;
+  5. **Distinção das mercadorias:** discriminar apenas por critérios **objetivos e inerentes** (matéria constitutiva, grau de elaboração, função) — <mark>jamais por aspectos extrínsecos ou subjetivos</mark> (intenção comercial, preço, marca, fabricante).
+- **Responsabilidade e consulta à RFB (p. 43):** a responsabilidade pela classificação fiscal é do **importador ou exportador**, sujeita à verificação ulterior pela autoridade aduaneira. Em caso de dúvida, o interessado pode formular **consulta de classificação fiscal à RFB** (processo de consulta em instância única — `Decreto 70.235/1972`, art. 54, III).
+
+> [!abstract] Pontes
+> - [[01 - Processo Administrativo Fiscal Federal (Decreto 70.235-1972)]]: consulta de classificação fiscal (instância única, art. 54, III) e exclusão da classificação fiscal como aspecto técnico de laudos (art. 30, § 1º).
+> - [[P2 - Legislação Aduaneira#Multa de 1%: classificação, unidade estatística e informação inexata (RA, art. 711)]]: sanção aplicável à classificação incorreta na DI/DU-E.
 
 ## Câmbio, pagamentos e seguros no comércio internacional
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
