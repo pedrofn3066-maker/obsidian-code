@@ -878,8 +878,8 @@
 > > **(B)** A eliminação dos obstáculos à <mark style="background:#fff88f">circulação interna de bens</mark> entre os membros, e só isso, define a área de livre comércio. O mercado comum (A) acrescenta livre circulação de fatores; a união econômica (D) harmoniza políticas; (C) e (E) não são etapas técnicas.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Comércio Internacional#Integração comercial: zona de preferência, área de livre comércio, união aduaneira]] — marcado (tracker `[prova:: N]`; nota em esqueleto)
-> > **Fonte:** resolução própria (GATT, art. XXIV); nota em esqueleto
+> > [[P2 - Comércio Internacional#Estágios de integração regional: ZPT, ALC, União Aduaneira, Mercado Comum, União Econômica e Integração Total (Bela Balassa e GATT, art. XXIV)]] — marcado (`[prova:: 1]`)
+> > **Fonte:** [[P2 - Comércio Internacional#Integração comercial: zona de preferência, área de livre comércio, união aduaneira]] (GATT 1947, art. XXIV, § 8º, b — texto consolidado do Siscomex; PDF 3, p. 4–5 e 18–19)
 
 ### Q44
 
