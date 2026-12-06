@@ -7050,6 +7050,185 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 - Ficha RFB/FGV (`nao-lido`): [[08 - CIDE-Combustíveis e CSLL]]
 
+### CIDE-Combustíveis: base constitucional, princípios e destinação (CF, arts. 149, §§ 2º a 4º, e 177, § 4º; Lei 10.336, art. 1º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Perfil (PDF 15, p. 3):** contribuição da União, de finalidade **extrafiscal**, instituída pela **Lei 10.336/2001** com base na EC 33/2001. É a CIDE cujo fato gerador e cuja destinação estão <mark>escritos na própria CF</mark> (art. 177, § 4º).
+- **Regras do art. 149 que valem para ela (p. 3–4):** (§ 2º, I) <mark>não incide sobre receitas de exportação</mark>; (§ 2º, II) incide também na **importação** de produtos e serviços; (§ 2º, III) alíquota *ad valorem* **ou específica**; (§ 3º) a pessoa natural destinatária da importação pode ser **equiparada a PJ**; (§ 4º) a lei pode prever **incidência monofásica**.
+- **Alíquota (art. 177, § 4º, I):** pode ser <mark>diferenciada por produto ou uso</mark> e pode ser **reduzida e restabelecida por ato do Poder Executivo**, sem a anterioridade do exercício (art. 150, III, "b").
+- **Princípios (p. 4):**
+
+| Princípio | CIDE-Combustíveis |
+| --- | --- |
+| Legalidade | <mark>excepcionada</mark> só para **reduzir e restabelecer** (até o teto da lei); majorar acima do teto exige lei |
+| Anterioridade anual | excepcionada (redução e restabelecimento); a majoração por lei se sujeita a ela |
+| Noventena | **aplica-se** |
+| Irretroatividade | **aplica-se** |
+
+- **Destinação (CF, art. 177, § 4º, II; Lei 10.336, art. 1º, § 1º):** (I) **subsídios** a preços ou transporte de álcool combustível, gás natural e derivados e derivados de petróleo; (II) **projetos ambientais** da indústria do petróleo e do gás; (III) **programas de infraestrutura de transportes**; (IV) <mark>auxílio do gás (GLP) para famílias de baixa renda</mark> (Lei 14.237/2021).
+- ⚠️ **Fora do PDF:** o PDF cita só as três destinações da CF. A Lei 10.336 tem ainda o **inciso IV** (auxílio do GLP, Lei 14.237/2021). A **Lei 15.432/2026** (marco legal do transporte público coletivo, art. 41) acrescenta o **inciso V** (subsídios a **tarifas de transporte público coletivo**) e o § 3º (a CIDE da gasolina vai prioritariamente aos Municípios com programa de modicidade tarifária); a lei só produz efeitos **um ano após a publicação**, então em 06/12/2026 o inciso V ainda não vale.
+- ⚠️ "**Devem**" × "**podem**": a CF diz que a alíquota **poderá** ser diferenciada (faculdade), e que os recursos **serão** destinados (vinculação obrigatória).
+
+> [!quote]- Texto literal: CF, art. 177, § 4º, e Lei 10.336/2001, art. 1º, § 1º (Planalto, vigente)
+> **CF, art. 177, § 4º** A lei que instituir contribuição de intervenção no domínio econômico relativa às atividades de importação ou comercialização de petróleo e seus derivados, gás natural e seus derivados e álcool combustível deverá atender aos seguintes requisitos:
+> I - a alíquota da contribuição poderá ser:
+> a) diferenciada por produto ou uso;
+> b) reduzida e restabelecida por ato do Poder Executivo, não se lhe aplicando o disposto no art. 150, III, b;
+> II - os recursos arrecadados serão destinados:
+> a) ao pagamento de subsídios a preços ou transporte de álcool combustível, gás natural e seus derivados e derivados de petróleo;
+> b) ao financiamento de projetos ambientais relacionados com a indústria do petróleo e do gás;
+> c) ao financiamento de programas de infra-estrutura de transportes.
+>
+> **Lei 10.336, art. 1º, § 1º** O produto da arrecadação da Cide será destinada, na forma da lei orçamentária, ao:
+> I - pagamento de subsídios a preços ou transporte de álcool combustível, de gás natural e seus derivados e de derivados de petróleo;
+> II - financiamento de projetos ambientais relacionados com a indústria do petróleo e do gás; (Redação dada pela Lei nº 14.237, de 2021)
+> III - financiamento de programas de infraestrutura de transportes; e (Redação dada pela Lei nº 14.237, de 2021)
+> IV - financiamento do auxílio destinado a mitigar o efeito do preço do gás liquefeito de petróleo sobre o orçamento das famílias de baixa renda. (Incluído pela Lei nº 14.237, de 2021)
+
+> [!tip]- Lupa: reduzir e restabelecer não é aumentar
+> **A ideia em uma frase:** o Executivo mexe na alíquota só **entre zero e o teto da lei**; acima do teto é aumento, e aumento é com lei.
+> **O passo a passo:** (1) a lei fixa o teto (gasolina: R$ 860/m³, art. 5º); (2) o decreto pode baixar (hoje R$ 100/m³) e depois **voltar** até R$ 860 sem lei e sem esperar o exercício seguinte; (3) a noventena continua valendo; (4) passar de R$ 860 exige lei, e aí entram a anterioridade anual e a noventena. *Exemplo ilustrativo (sem lastro):* um decreto que levasse a gasolina de R$ 100 para R$ 900/m³ seria inválido no excesso de R$ 40.
+> **O erro clássico:** dizer que o Executivo pode "reduzir, mas não restabelecer" (distratora da Q41) ou que pode "majorar" por decreto.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)]]: o art. 149, §§ 2º a 4º, comum às contribuições sociais e às CIDEs.
+> - [[P2 - Direito Tributário#Contribuições especiais: seguridade, gerais, CIDE, corporativas e CPPS]]: o lugar da CIDE entre as espécies de contribuição.
+
+### CIDE-Combustíveis: contribuintes, fatos geradores e exportação (Lei 10.336, arts. 2º e 3º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Contribuintes (art. 2º, p. 5):** o <mark>produtor, o formulador e o importador, pessoa física ou jurídica</mark>, dos combustíveis líquidos do art. 3º.
+- **Formulador (art. 2º, p. u.):** é sempre <mark>pessoa jurídica</mark> autorizada pela **ANP** a operar Plantas de Formulação: adquire e mistura correntes de hidrocarbonetos para obter gasolinas e diesel, armazena e comercializa.
+- **Fatos geradores (art. 3º, p. 5):** **importação** e **comercialização no mercado interno** de (I) gasolinas e suas correntes; (II) diesel e suas correntes; (III) querosene de aviação e outros querosenes; (IV) óleos combustíveis (*fuel-oil*); (V) GLP, inclusive o derivado de gás natural e de nafta; (VI) <mark>álcool etílico combustível</mark>.
+- **Correntes (art. 3º, § 1º):** hidrocarbonetos líquidos derivados de petróleo ou de gás natural usados em mistura mecânica para produzir gasolina ou diesel.
+- **Exportação (art. 3º, § 2º):** a CIDE <mark>não incide sobre as receitas de exportação</mark> dos produtos do caput (o gabarito da Q41: inclusive o álcool).
+- **Aerossol (art. 3º, § 3º, fora do PDF):** propano, butano e a mistura deles usados como **propelente de aerossol** não sofrem a CIDE, até o limite autorizado pela ANP.
+- ⚠️ Três armadilhas: o **importador pessoa física** é contribuinte; o **formulador** é só PJ; o **álcool** é fato gerador (a alíquota dele está a zero, mas a incidência existe).
+
+> [!quote]- Texto literal: Lei 10.336/2001, arts. 2º e 3º (Planalto, vigente)
+> Art. 2º São contribuintes da Cide o produtor, o formulador e o importador, pessoa física ou jurídica, dos combustíveis líquidos relacionados no art. 3º.
+> Parágrafo único. Para efeitos deste artigo, considera-se formulador de combustível líquido, derivados de petróleo e derivados de gás natural, a pessoa jurídica, conforme definido pela Agência Nacional do Petróleo (ANP) autorizada a exercer, em Plantas de Formulação de Combustíveis, as seguintes atividades: (...)
+> Art. 3º A Cide tem como fatos geradores as operações, realizadas pelos contribuintes referidos no art. 2º, de importação e de comercialização no mercado interno de:
+> I – gasolinas e suas correntes;
+> II - diesel e suas correntes;
+> III – querosene de aviação e outros querosenes;
+> IV - óleos combustíveis (fuel-oil);
+> V - gás liqüefeito de petróleo, inclusive o derivado de gás natural e de nafta; e
+> VI - álcool etílico combustível.
+> (...)
+> § 2º A Cide não incidirá sobre as receitas de exportação, para o exterior, dos produtos relacionados no caput deste artigo.
+
+> [!info]- Ponte
+> - [[#CIDE-Combustíveis: base constitucional, princípios e destinação (CF, arts. 149, §§ 2º a 4º, e 177, § 4º; Lei 10.336, art. 1º)]]: a não incidência na exportação vem da CF (art. 149, § 2º, I) e se repete na lei.
+
+### CIDE-Combustíveis: base de cálculo, alíquotas específicas, redução e restabelecimento (Lei 10.336, arts. 4º, 5º e 9º; Decreto 5.060/2004)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Base de cálculo (art. 4º, p. 6):** a <mark>unidade de medida</mark> adotada na lei (m³ ou tonelada), na importação e na comercialização. Por isso as alíquotas são **específicas** (reais por unidade), não percentuais.
+- **Alíquotas da lei (art. 5º):** gasolina **R$ 860/m³**; diesel **R$ 390/m³**; querosene de aviação e outros querosenes **R$ 92,10/m³**; óleos combustíveis (alto e baixo teor de enxofre) **R$ 40,90/t**; GLP **R$ 250/t**; álcool **R$ 37,20/m³** (o inciso VIII aparece no Planalto marcado "sem eficácia"). O PDF (p. 6) diz que não é preciso decorar esses valores.
+- **Redução e restabelecimento (art. 9º):** o Executivo pode reduzir a alíquota de cada produto e <mark>restabelecê-la até o valor do art. 5º</mark>.
+- **Alíquotas em vigor (Decreto 5.060/2004, art. 1º, p. 8):** **gasolina R$ 100/m³** (redação do Decreto 13.134/2026); **zero** para querosenes, óleos combustíveis, GLP, álcool e diesel (Decretos 8.395/2015 e 9.391/2018).
+- ⚠️ **Fora do PDF:** o art. 1º-A do Decreto 5.060 (redação do Decreto 13.159/2026) zera a CIDE da gasolina <mark>de 10/10/2026 a 9/12/2026</mark>. Passado esse prazo, sem novo decreto, volta a R$ 100/m³. Conferir antes da prova.
+
+> [!quote]- Texto literal: Lei 10.336, arts. 4º, 5º, I e II, e 9º; Decreto 5.060/2004, arts. 1º e 1º-A (Planalto, vigente)
+> **Lei 10.336, art. 4º** A base de cálculo da Cide é a unidade de medida adotada nesta Lei para os produtos de que trata o art. 3º, na importação e na comercialização no mercado interno.
+> **Art. 5º** A Cide terá, na importação e na comercialização no mercado interno, as seguintes alíquotas específicas: (Redação dada pela Lei nº 10.636, de 2002)
+> I – gasolina, R$ 860,00 por m³;
+> II – diesel, R$ 390,00 por m³;
+> (...)
+> **Art. 9º** O Poder Executivo poderá reduzir as alíquotas específicas de cada produto, bem assim restabelecê-las até o valor fixado no art. 5º.
+>
+> **Decreto 5.060, art. 1º** As alíquotas específicas (...) previstas no art. 5º da Lei nº 10.336, de 19 de dezembro de 2001, ficam reduzidas para: (Redação dada pelo Decreto nº 8.395, de 2015)
+> I - R$ 100,00 (cem reais) por metro cúbico de gasolinas e suas correntes, observado o disposto no art. 1º-A; e (Redação dada pelo Decreto nº 13.134, de 2026)
+> Parágrafo único. Ficam reduzidas a zero as alíquotas de que trata o caput para os seguintes produtos: I - querosene de aviação; II - demais querosenes; III - óleos combustíveis com alto teor de enxofre; IV - óleos combustíveis com baixo teor de enxofre; V - gás liquefeito de petróleo, inclusive o derivado de gás natural e de nafta; VI - álcool etílico combustível; e VII - óleo diesel e suas correntes.
+> **Art. 1º-A** A partir de 10 de outubro de 2026 até 9 de dezembro de 2026, fica reduzida a zero a alíquota específica da Cide para as gasolinas e suas correntes. (Redação dada pelo Decreto nº 13.159, de 2026)
+
+> [!info]- Ponte
+> - [[#CIDE-Combustíveis: base constitucional, princípios e destinação (CF, arts. 149, §§ 2º a 4º, e 177, § 4º; Lei 10.336, art. 1º)]]: a Lupa "reduzir e restabelecer não é aumentar".
+
+### CIDE-Combustíveis: não cumulatividade, dedução de PIS/Cofins, pagamento e administração (Lei 10.336, arts. 5º, § 7º, 6º a 8º e 13)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Não cumulatividade (art. 7º, p. 6):** a CIDE é **plurifásica** (incide na importação e em cada comercialização). Da CIDE devida na venda no mercado interno se deduz a CIDE <mark>paga na importação</mark> ou **incidente na aquisição** de outro contribuinte, pelo valor global do mês, sem separar por produto.
+- **Dedução de PIS/Cofins (art. 8º, p. 6–7):** a lei permite abater a CIDE paga do PIS/Pasep e da Cofins devidos na comercialização, até limites por produto. O **Decreto 5.060, art. 2º**, <mark>zerou esses limites</mark>: na prática, **não cabe mais** a dedução.
+- ⚠️ **Fora do PDF:** a **LC 214/2025** (art. 542, XV, "a", e art. 544, III) **revoga o art. 8º** a partir de **1º/1/2027**, quando a CBS substitui o PIS e a Cofins.
+- **Receita bruta (art. 5º, § 7º):** a CIDE devida na comercialização <mark>integra a receita bruta do vendedor</mark> (distratora da FGV 2023, Analista: "não integra").
+- **Pagamento (art. 6º, p. 8):** na **importação**, <mark>na data do registro da Declaração de Importação</mark> (hoje a DUIMP); na **comercialização**, apuração **mensal** e pagamento até o **último dia útil da primeira quinzena** do mês seguinte ao fato gerador.
+- **Administração (art. 13):** compete à <mark>Receita Federal</mark> (não à ANP). Segue o PAF do **Decreto 70.235/1972** e, subsidiariamente, a **legislação do imposto de renda** (penalidades e acréscimos).
+
+> [!quote]- Texto literal: Lei 10.336, arts. 5º, § 7º, 6º, 7º e 13 (Planalto, vigente)
+> **Art. 5º, § 7º** A Cide devida na comercialização dos produtos referidos no caput integra a receita bruta do vendedor.
+> **Art. 6º** Na hipótese de importação, o pagamento da Cide deve ser efetuado na data do registro da Declaração de Importação.
+> Parágrafo único. No caso de comercialização, no mercado interno, a Cide devida será apurada mensalmente e será paga até o último dia útil da primeira quinzena do mês subseqüente ao de ocorrência do fato gerador.
+> **Art. 7º** Do valor da Cide incidente na comercialização, no mercado interno, dos produtos referidos no art. 5º poderá ser deduzido o valor da Cide:
+> I – pago na importação daqueles produtos;
+> II – incidente quando da aquisição daqueles produtos de outro contribuinte.
+> **Art. 13.** A administração e a fiscalização da Cide compete à Secretaria da Receita Federal.
+> Parágrafo único. A Cide sujeita-se às normas relativas ao processo administrativo fiscal de determinação e exigência de créditos tributários federais e de consulta, previstas no Decreto nº 70.235, de 6 de março de 1972, bem assim, subsidiariamente e no que couber, às disposições da legislação do imposto de renda, especialmente quanto às penalidades e aos demais acréscimos aplicáveis.
+
+> [!info]- Ponte
+> - [[#CIDE-Combustíveis: base de cálculo, alíquotas específicas, redução e restabelecimento (Lei 10.336, arts. 4º, 5º e 9º; Decreto 5.060/2004)]]: o mesmo Decreto 5.060 que reduz as alíquotas zera a dedução de PIS/Cofins (art. 2º).
+
+### CIDE-Combustíveis: repartição — 29% aos Estados e 7,25% aos Municípios (CF, art. 159, III e § 4º; Lei 10.336, arts. 1º-A e 1º-B)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Regra da CF (art. 159, III, redação da EC 44/2004, p. 9):** a União entrega <mark>29% aos Estados e ao DF</mark>, na forma da lei, para **infraestrutura de transportes** (art. 177, § 4º, II, "c").
+- **Municípios (CF, art. 159, § 4º; Lei 10.336, art. 1º-B):** <mark>25% da parcela de cada Estado</mark> vão aos seus Municípios, ou seja, **7,25%** do total. A repartição não é autoaplicável: depende de lei.
+- **Critérios entre os Estados (Lei 10.336, art. 1º-A, § 2º, incluído pela Lei 10.866/2004):** **40%** pela malha viária federal e estadual pavimentada (DNIT); **30%** pelo consumo dos combustíveis (ANP); **20%** pela população (IBGE); **10%** em partes iguais. O **TCU** calcula os percentuais. Os dispositivos estão marcados "Vide ADI 5628" no Planalto.
+- **Entre os Municípios (art. 1º-B, § 1º):** 50% pelos critérios do FPM e 50% pela população, enquanto não vier a lei do art. 159, § 4º.
+- **Base da partilha (art. 1º-A, caput):** a arrecadação com adicionais, juros e multas, **deduzidos** os valores do art. 8º e a parcela da **DRU** (ADCT, art. 76).
+- ⚠️ **Divergência do PDF:** a p. 9 atribui o "art. 1º-A, § 2º" à Lei 10.866/2004. O artigo é da **Lei 10.336**, com a redação **incluída** pela Lei 10.866.
+
+> [!quote]- Texto literal: CF, art. 159, III; Lei 10.336, arts. 1º-A, caput e § 2º, e 1º-B, caput (Planalto, vigente)
+> **CF, art. 159.** A União entregará: (...) III - do produto da arrecadação da contribuição de intervenção no domínio econômico prevista no art. 177, § 4º, 29% (vinte e nove por cento) para os Estados e o Distrito Federal, distribuídos na forma da lei, observada a destinação a que se refere o inciso II, c, do referido parágrafo. (Redação dada pela Emenda Constitucional nº 44, de 2004)
+>
+> **Lei 10.336, art. 1º-A** A União entregará aos Estados e ao Distrito Federal, para ser aplicado, obrigatoriamente, no financiamento de programas de infra-estrutura de transportes, o percentual a que se refere o art. 159, III, da Constituição Federal, calculado sobre a arrecadação da contribuição prevista no art. 1º desta Lei, inclusive os respectivos adicionais, juros e multas moratórias cobrados, administrativa ou judicialmente, deduzidos os valores previstos no art. 8º desta Lei e a parcela desvinculada nos termos do art. 76 do Ato das Disposições Constitucionais Transitórias. (Incluído pela Lei nº 10.866, de 2004) (Vide ADIN 5628)
+> (...)
+> § 2º A distribuição a que se refere o § 1º deste artigo observará os seguintes critérios:
+> I – 40% (quarenta por cento) proporcionalmente à extensão da malha viária federal e estadual pavimentada existente em cada Estado e no Distrito Federal, conforme estatísticas elaboradas pelo Departamento Nacional de Infra-Estrutura de Transportes - DNIT;
+> II – 30% (trinta por cento) proporcionalmente ao consumo, em cada Estado e no Distrito Federal, dos combustíveis a que a Cide se aplica, conforme estatísticas elaboradas pela Agência Nacional do Petróleo - ANP;
+> III – 20% (vinte por cento) proporcionalmente à população, conforme apurada pela Fundação Instituto Brasileiro de Geografia e Estatística - IBGE;
+> IV – 10% (dez por cento) distribuídos em parcelas iguais entre os Estados e o Distrito Federal.
+> **Art. 1º-B** Do montante dos recursos que cabe a cada Estado, com base no caput do art. 1º-A desta Lei, 25% (vinte e cinco por cento) serão destinados aos seus Municípios para serem aplicados no financiamento de programas de infra-estrutura de transportes. (Incluído pela Lei nº 10.866, de 2004)
+
+> [!tip]- Lupa: de onde sai o 7,25%
+> **A ideia em uma frase:** o Município recebe um quarto do que o Estado recebeu.
+> **O passo a passo:** (1) 100 de arrecadação; (2) 29 vão aos Estados e DF; (3) 25% de 29 = 7,25 vão aos Municípios; (4) o Estado fica com 21,75. Para o Município, o dinheiro é **receita de transferência**, não receita tributária própria (VUNESP 2023, Bady Bassit).
+> **O erro clássico:** dar 25% do total aos Municípios, ou esquecer que a CIDE-Combustíveis é a única contribuição cuja arrecadação a CF reparte (PDF, p. 9).
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Repartição: IRRF, ICMS (EC 108/2020), FPM e não repartidos]]: o quadro geral da repartição de receitas (arts. 157 a 159).
+
+### CIDE-Remessas: royalties, tecnologia e serviços técnicos do exterior (Lei 10.168/2000, arts. 2º a 4º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Por que está aqui:** o PDF 15 não tem teoria dela, mas a FGV a cobrou no Analista da RFB 2023 e no TCE-ES 2022 (questões das p. 16–27, ver o lote C).
+- **Contribuinte (art. 2º, caput):** a <mark>pessoa jurídica</mark> detentora de licença de uso ou adquirente de conhecimentos tecnológicos, e a signatária de contratos de **transferência de tecnologia** com residentes ou domiciliados no **exterior**.
+- **Transferência de tecnologia (§ 1º):** exploração de **patentes**, uso de **marcas**, fornecimento de tecnologia e assistência técnica.
+- **Software (§ 1º-A):** <mark>não incide</mark> sobre a licença de uso ou a comercialização de programa de computador, **salvo** quando houver transferência da tecnologia.
+- **Ampliação de 2002 (§ 2º):** também devem a contribuição a PJ que contrata **serviços técnicos e de assistência administrativa** de residente no exterior e a que paga, credita, entrega, emprega ou remete **royalties, a qualquer título**, ao exterior.
+- **Base, alíquota e prazo (§§ 3º a 5º):** os valores pagos, creditados, entregues, empregados ou remetidos **a cada mês**; alíquota de <mark>10%</mark>; pagamento até o **último dia útil da quinzena seguinte** ao mês do fato gerador.
+- **Exceção (§ 6º):** não se aplica quando o contratante é **órgão ou entidade pública** (administração direta, autárquica e fundacional) e o contratado é instituição de ensino ou pesquisa no exterior que oferece **curso ou treinamento a servidores**.
+- **Administração e destino (arts. 3º e 4º):** a **Receita Federal** administra; PAF do Decreto 70.235 e, subsidiariamente, a <mark>legislação do imposto de renda</mark>. O dinheiro vai para o **FNDCT**.
+- ⚠️ Distratoras da FGV: "pessoa física"; "autarquia municipal que paga curso no exterior" (fora, § 6º); "administrada pela FINEP"; "aplica-se subsidiariamente a legislação da CIDE-Combustíveis" (é a do IR).
+
+> [!quote]- Texto literal: Lei 10.168/2000, art. 2º, caput e §§ 1º a 6º, e art. 3º (Planalto, vigente)
+> Art. 2º Para fins de atendimento ao Programa de que trata o artigo anterior, fica instituída contribuição de intervenção no domínio econômico, devida pela pessoa jurídica detentora de licença de uso ou adquirente de conhecimentos tecnológicos, bem como aquela signatária de contratos que impliquem transferência de tecnologia, firmados com residentes ou domiciliados no exterior.
+> § 1º Consideram-se, para fins desta Lei, contratos de transferência de tecnologia os relativos à exploração de patentes ou de uso de marcas e os de fornecimento de tecnologia e prestação de assistência técnica.
+> § 1º-A. A contribuição de que trata este artigo não incide sobre a remuneração pela licença de uso ou de direitos de comercialização ou distribuição de programa de computador, salvo quando envolverem a transferência da correspondente tecnologia. (Incluído pela Lei nº 11.452, de 2007)
+> § 2º A partir de 1º de janeiro de 2002, a contribuição de que trata o caput deste artigo passa a ser devida também pelas pessoas jurídicas signatárias de contratos que tenham por objeto serviços técnicos e de assistência administrativa e semelhantes a serem prestados por residentes ou domiciliados no exterior, bem assim pelas pessoas jurídicas que pagarem, creditarem, entregarem, empregarem ou remeterem royalties, a qualquer título, a beneficiários residentes ou domiciliados no exterior. (Redação da pela Lei nº 10.332, de 2001)
+> § 3º A contribuição incidirá sobre os valores pagos, creditados, entregues, empregados ou remetidos, a cada mês, a residentes ou domiciliados no exterior, a título de remuneração decorrente das obrigações indicadas no caput e no § 2º deste artigo.
+> § 4º A alíquota da contribuição será de 10% (dez por cento).
+> § 5º O pagamento da contribuição será efetuado até o último dia útil da quinzena subseqüente ao mês de ocorrência do fato gerador.
+> § 6º Não se aplica a Contribuição de que trata o caput quando o contratante for órgão ou entidade da administração direta, autárquica e fundacional da União, dos Estados, do Distrito Federal e dos Municípios, e o contratado for instituição de ensino ou pesquisa situada no exterior, para o oferecimento de curso ou atividade de treinamento ou qualificação profissional a servidores civis ou militares do respectivo ente estatal, órgão ou entidade. (Incluído pela Lei nº 12.402, de 2011)
+> Art. 3º Compete à Secretaria da Receita Federal a administração e a fiscalização da contribuição de que trata esta Lei.
+> Parágrafo único. A contribuição de que trata esta Lei sujeita-se às normas relativas ao processo administrativo fiscal (...), previstas no Decreto nº 70.235, de 6 de março de 1972, e alterações posteriores, bem como, subsidiariamente e no que couber, às disposições da legislação do imposto de renda, especialmente quanto a penalidades e demais acréscimos aplicáveis.
+
+> [!tip]- Lupa: CIDE-Remessas × CIDE-Combustíveis
+> **A ideia em uma frase:** a Remessas é *ad valorem* (10% do que vai para fora) e só de PJ; a Combustíveis é específica (reais por m³ ou tonelada) e alcança também a PF importadora.
+> **O passo a passo:** (1) há pagamento a residente no exterior? (2) é tecnologia, marca, patente, assistência técnica, serviço técnico ou royalty? (3) se for software, houve transferência da tecnologia? (4) o contratante é ente público pagando curso para servidor? Se sim no (4), não incide.
+> **O erro clássico:** trocar a legislação subsidiária (as duas usam a do **IR**) ou achar que a Remessas é administrada por órgão de ciência e tecnologia (é a RFB; o FNDCT só recebe).
+
 > [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q41 (gab. D · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
 > **Como cobrou:** literalidade — CIDE-Combustíveis (Lei 10.336/2001); a certa é "(D) Tal CIDE não incide sobre as receitas de exportação, para o exterior, de álcool etílico combustível."
@@ -7058,6 +7237,136 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 ## CSLL
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
 - Ficha RFB/FGV (`nao-lido`): [[08 - CIDE-Combustíveis e CSLL]]
+
+### CSLL: base constitucional, princípios, contribuintes e imunidades (CF, art. 195, I, c, §§ 6º e 7º; Lei 7.689/1988, arts. 1º, 4º e 6º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Base constitucional (p. 10–11):** contribuição social **do empregador, da empresa e da entidade equiparada** sobre o <mark>lucro</mark> (CF, art. 195, I, "c"), destinada à **seguridade social** (Lei 7.689, art. 1º). Não é imposto: fato gerador, base e contribuintes vêm em **lei ordinária**.
+- **Princípios (p. 11):**
+
+| Princípio | CSLL |
+| --- | --- |
+| Legalidade | **aplica-se** |
+| Anterioridade anual | <mark>excepcionada</mark> (CF, art. 195, § 6º) |
+| Noventena | **aplica-se** (90 dias da lei que institui ou modifica) |
+| Irretroatividade | **aplica-se** |
+
+- **Contribuintes (Lei 7.689, art. 4º):** as PJ **estabelecidas no País** e as **equiparadas** pela legislação tributária, <mark>ressalvados os templos de qualquer culto</mark> (CF, art. 150, VI, "b", na forma restritiva do § 4º; redação da Lei 14.057/2020). O parágrafo único declara **nulas** as autuações que descumprirem essa ressalva.
+- ⚠️ **Divergência do PDF (p. 11–12):** o PDF transcreve o art. 4º sem a ressalva dos templos e diz que as imunidades do art. 150, VI, "referem-se a impostos". Isso continua certo para a **imunidade**, mas a **Lei 7.689** exclui os templos da CSLL por **opção do legislador**, desde 2020.
+- **Imunidade própria (CF, art. 195, § 7º; LC 187/2021):** <mark>entidades beneficentes de assistência social</mark> que cumprem os requisitos da LC 187.
+- **Casos que a banca troca (p. 11):** a **APE** (associação de poupança e empréstimo) é **isenta do IR**, mas <mark>contribuinte da CSLL</mark>; a **EFPC** (entidade fechada de previdência complementar) é isenta da CSLL (e do IRPJ) desde **1º/1/2002** (Lei 10.426/2002, art. 5º, só pelo PDF).
+- **Administração (art. 6º):** a **Receita Federal**; aplica-se, no que couber, a legislação do IR (administração, lançamento, consulta, cobrança, penalidades, garantias e processo).
+
+> [!quote]- Texto literal: Lei 7.689/1988, arts. 1º, 4º e 6º (Planalto, vigente)
+> Art. 1º Fica instituída contribuição social sobre o lucro das pessoas jurídicas, destinada ao financiamento da seguridade social.
+> Art. 4º São contribuintes as pessoas jurídicas estabelecidas no País e as que lhe são equiparadas pela legislação tributária, ressalvadas as vedadas na alínea 'b' do inciso VI do caput do art. 150 da Constituição Federal, na forma restritiva prevista no § 4º do mesmo artigo. (Redação dada pela Lei nº 14.057, de 2020)
+> Parágrafo único. Conforme previsto nos arts. 106 e 110 da Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional), passam a ser consideradas nulas as autuações feitas em descumprimento do previsto no caput deste artigo, em desrespeito ao disposto na alínea 'b' do inciso VI do caput do art. 150 da Constituição Federal, na forma restritiva prevista no § 4º do mesmo artigo. (Incluído pela Lei nº 14.057, de 2020)
+> Art. 6º A administração e fiscalização da contribuição social de que trata esta lei compete à Secretaria da Receita Federal.
+> Parágrafo único. Aplicam-se à contribuição social, no que couber, as disposições da legislação do imposto de renda referente à administração, ao lançamento, à consulta, à cobrança, às penalidades, às garantias e ao processo administrativo.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Imunidades: recíproca, religiosa, assistencial, cultural e musical (jurisprudência)]]: a imunidade dos templos (art. 150, VI, "b") e a das beneficentes (art. 195, § 7º).
+> - [[P2 - Direito Tributário#Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)]]: o art. 195, I, e a noventena do § 6º.
+
+### CSLL: indedutibilidade e regras comuns ao IRPJ (Lei 9.316/1996, art. 1º; RE 582.525; Lei 8.981/1995, art. 57; Lei 9.430/1996, art. 28)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Indedutibilidade (Lei 9.316, art. 1º, p. 12 e 14):** a CSLL <mark>não pode ser deduzida</mark> nem na apuração do **lucro real** nem na **sua própria base**. Se foi lançada como custo ou despesa, deve ser **adicionada** ao lucro líquido.
+- **STF (RE 582.525, Pleno, 2013, p. 12):** é <mark>constitucional</mark> a vedação: o valor pago de CSLL continua sendo parte do lucro, mesmo usado para pagar tributo. Não fere o conceito de renda, a reserva de lei complementar, a capacidade contributiva nem a anterioridade. (A Q36 da AFRFB 2023 cobrou esse ponto.)
+- **Regras comuns (Lei 8.981, art. 57; Lei 9.430, art. 28; p. 12–13, só pelo PDF):** à CSLL se aplicam as normas de **apuração e pagamento** do IRPJ, mantidas a **base e as alíquotas próprias**. Por isso: apuração trimestral ou anual com estimativas; **omissão de receita** apurada no lançamento entra nas duas bases (Lei 9.430, art. 24); **preço de transferência** (Lei 14.596/2023) e **lucros de controladas no exterior** (Lei 12.973/2014) alcançam as duas bases.
+- ⚠️ **Prejuízo fiscal** é do IRPJ; **base negativa** é da CSLL. Cada saldo tem controle e compensação próprios.
+
+> [!quote]- Texto literal: Lei 9.316/1996, art. 1º (Planalto, vigente)
+> Art. 1º O valor da contribuição social sobre o lucro líquido não poderá ser deduzido para efeito de determinação do lucro real, nem de sua própria base de cálculo.
+> Parágrafo único. Os valores da contribuição social a que se refere este artigo, registrados como custo ou despesa, deverão ser adicionados ao lucro líquido do respectivo período de apuração para efeito de determinação do lucro real e de sua própria base de cálculo.
+
+> [!info]- Ponte
+> - [[#IRPJ: lucro real — lucro líquido, adições e exclusões (RIR/2018, arts. 258 a 261)]]: a CSLL contabilizada como despesa é uma **adição** do lucro real.
+> - [[P2 - Direito Tributário#Ajustes do lucro líquido — adições e exclusões (arts. 260 e 261)]]: onde a Q36 está ligada hoje.
+> - [[#IRPJ: lucros de controladas no exterior — competência, consolidação, prejuízos e equiparação (Lei 12.973/2014, arts. 76 a 80 e 83; RIR/2018, arts. 447 a 451 e 454)]]: regra que vale para as duas bases.
+
+### CSLL: base de cálculo — lucro real, base negativa, presumido e arbitrado (Lei 7.689/1988, art. 2º; Lei 9.065/1995, arts. 15 e 16; Lei 9.249/1995, art. 20; LC 224/2025; LC 239/2026)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Base geral (Lei 7.689, art. 2º):** o <mark>resultado do exercício antes da provisão para o imposto de renda</mark>, ajustado por adições e exclusões. No regime do lucro real, a base é o lucro líquido antes da provisão do IR, ajustado e, se for o caso, reduzido pela compensação da base negativa (p. 13).
+- **Base negativa (Lei 9.065, arts. 15 e 16, só pelo PDF, p. 13):** compensável com os resultados seguintes, <mark>até 30% do resultado ajustado</mark>, desde que mantidos os livros e documentos. *Exemplo do PDF:* resultado ajustado de R$ 100.000 e base negativa de R$ 50.000 → compensa R$ 30.000 e paga sobre R$ 70.000.
+- **Resultado presumido (Lei 9.249, art. 20, p. 14):** percentual sobre a receita bruta (deduzidas devoluções, vendas canceladas e descontos incondicionais), mais ganhos de capital, rendimentos financeiros e demais receitas fora da presunção (Lei 9.430, art. 29):
+  - **12%**: <mark>demais receitas</mark> (comércio, indústria);
+  - **32%**: atividades do art. 15, § 1º, III, da Lei 9.249 (serviços em geral, com as exceções legais);
+  - **38,4%**: Empresa Simples de Crédito (art. 15, § 1º, IV).
+- ⚠️ No comércio, o IRPJ presume **8%** e a CSLL **12%**. *Exemplo do PDF:* receita de R$ 100.000 no trimestre → R$ 8.000 de base do IRPJ e R$ 12.000 da CSLL.
+- **Acréscimo da LC 224/2025 (art. 4º, §§ 4º, VII, e 5º, p. 14):** os percentuais sobem <mark>10%</mark> só sobre a **receita que passar de R$ 5 milhões no ano** (comércio: 12% vira 13,2% no excedente). Para a CSLL, **desde 1º/4/2026** (o PDF fala do 2º trimestre; o limite proporcional de 2026 é de R$ 3.750.000 para os três trimestres alcançados).
+- ⚠️ **Fora do PDF: LC 239/2026** (24/11/2026). O acréscimo passa a **20%** (12% vira 14,4% no excedente). Pelo art. 15, I, para os tributos sujeitos à noventena do **art. 195, § 6º**, vale a partir do 1º dia do 4º mês após a publicação: <mark>1º/3/2027 para a CSLL</mark> (no IRPJ, 1º/1/2027). Logo, a CSLL tem **10%** de 1º/4/2026 a 28/2/2027 e **20%** a partir de 1º/3/2027.
+- **Arbitramento (p. 14):** com receita conhecida, os mesmos percentuais do art. 20 mais os acréscimos legais. O acréscimo de 20% do arbitramento do IRPJ é **só do IRPJ** (Lei 9.249, art. 16).
+- **Sem escrituração (Lei 7.689, art. 2º, § 2º, fora do PDF):** a PJ desobrigada de escrituração contábil tem base de <mark>10% da receita bruta</mark> do ano.
+
+> [!quote]- Texto literal: Lei 7.689, art. 2º, caput e § 2º; Lei 9.249/1995, art. 20; LC 239/2026, art. 15 (Planalto, vigente)
+> **Lei 7.689, art. 2º** A base de cálculo da contribuição é o valor do resultado do exercício, antes da provisão para o imposto de renda.
+> (...)
+> § 2º No caso de pessoa jurídica desobrigada de escrituração contábil, a base de cálculo da contribuição corresponderá a dez por cento da receita bruta auferida no período de 1º janeiro a 31 de dezembro de cada ano, ressalvado o disposto na alínea b do parágrafo anterior.
+>
+> **Lei 9.249, art. 20.** A base de cálculo da Contribuição Social sobre o Lucro Líquido (CSLL) devida pelas pessoas jurídicas que efetuarem o pagamento mensal ou trimestral a que se referem os arts. 2º, 25 e 27 da Lei nº 9.430, de 27 de dezembro de 1996, corresponderá aos seguintes percentuais aplicados sobre a receita bruta definida pelo art. 12 do Decreto-Lei nº 1.598, de 26 de dezembro de 1977, auferida no período, deduzida das devoluções, das vendas canceladas e dos descontos incondicionais concedidos: (Redação dada pela Lei Complementar nº 167, de 2019)
+> I - 32% (trinta e dois por cento) para a receita bruta decorrente das atividades previstas no inciso III do § 1º do art. 15 desta Lei;
+> II - 38,4% (trinta e oito inteiros e quatro décimos por cento) para a receita bruta decorrente das atividades previstas no inciso IV do § 1º do art. 15 desta Lei; e
+> III - 12% (doze por cento) para as demais receitas brutas.
+> (...)
+> § 2º O percentual de que trata o caput deste artigo também será aplicado sobre a receita financeira de que trata o § 4º do art. 15 desta Lei.
+>
+> **LC 239/2026, art. 15.** Esta Lei Complementar entra em vigor na data de sua publicação e produzirá efeitos, em relação ao disposto nos arts. 4º:
+> I – a partir do primeiro dia do quarto mês subsequente ao de sua publicação, para os tributos que estejam sujeitos ao disposto na alínea "c" do inciso III do caput do art. 150 ou no § 6º do art. 195 da Constituição Federal; e
+> II – a partir de 1º de janeiro de 2027, em relação aos demais tributos.
+
+> [!tip]- Lupa: por que a LC 239 chega à CSLL dois meses depois do IRPJ
+> **A ideia em uma frase:** o IRPJ não respeita a noventena; a CSLL respeita.
+> **O passo a passo:** (1) a LC 239 saiu em 24/11/2026; (2) o IRPJ é exceção à noventena (CF, art. 150, § 1º), então vale a regra do inciso II: 1º/1/2027; (3) a CSLL segue a noventena do art. 195, § 6º, então vale o inciso I: 1º dia do 4º mês seguinte (dezembro, janeiro, fevereiro, **março**) = 1º/3/2027; (4) até lá, a CSLL fica com os 10% da LC 224.
+> **O erro clássico:** aplicar à CSLL a data do IRPJ, ou esquecer que o acréscimo pega só o **excedente** de R$ 5 milhões.
+
+> [!info]- Ponte
+> - [[#IRPJ: compensação de prejuízos fiscais — trava de 30%, não operacionais e atividade rural (RIR/2018, arts. 579 a 585)]]: a mesma trava de 30% no IRPJ.
+> - [[#IRPJ: lucro presumido — base de cálculo, percentuais e acréscimo da LC 224/2025 (RIR/2018, arts. 591, 592 e 595; LC 224/2025, art. 4º, §§ 4º e 5º)]]: os percentuais do IRPJ, o limite de R$ 5 milhões e o aviso da LC 239.
+
+### CSLL: alíquotas, adicional, apuração e deduções (Lei 7.689/1988, art. 3º; LC 105/2001, art. 1º, § 1º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Regra (art. 3º, III):** <mark>9%</mark> para as demais pessoas jurídicas.
+- **Instituições financeiras e seguradoras (art. 3º, redação da LC 224/2025, p. 14–15):** a lei se refere aos incisos do art. 1º, § 1º, da **LC 105/2001**:
+
+| Alíquota | Quem (art. 3º) |
+| --- | --- |
+| **20%** (II-A) | **bancos** de qualquer espécie (LC 105, inciso I) |
+| **15%** (I) | **seguros privados**; distribuidoras de valores mobiliários (II); corretoras de câmbio e de valores mobiliários (III); crédito imobiliário (V); <mark>administradoras de cartão de crédito</mark> (VI); arrendamento mercantil (VII); cooperativas de crédito (IX); APE (X) |
+| **12% até 31/12/2027 → 15% a partir de 1º/1/2028** (II-B) | **instituições de pagamento**; mercado de balcão organizado (VIII); bolsas (XI); liquidação e compensação (XII); outras definidas pelo CMN (XIII) |
+| **17,5% até 31/12/2027 → 20% a partir de 1º/1/2028** (II-C) | **sociedades de crédito, financiamento e investimentos** (IV) e **capitalização** |
+| **9%** (V) | **resseguradoras locais** (LC 126/2007, art. 4º, I), incluído pela Lei 15.525/2026 |
+| **9%** (III) | demais PJ |
+
+- ⚠️ **Fora do PDF:** o PDF (p. 14–15) traz as alíquotas "desde 1º/4/2026", mas **não** os degraus de **2028** (II-B e II-C) nem a **resseguradora local** a 9% (Lei 15.525/2026, com "produção de efeitos" própria, não conferida). O art. 3º está marcado "Vide ADI 5485".
+- **Adicional da CSLL (Lei 15.079/2024, p. 15, só pelo PDF):** não é o "adicional de 10%" do IRPJ. Faz parte da **tributação mínima global** de grupos multinacionais abrangidos pela lei.
+- **Apuração (p. 15):** trimestral (31/3, 30/6, 30/9, 31/12) ou **anual com estimativas mensais** e ajuste em 31/12 (Lei 9.430, arts. 1º a 3º e 28); na estimativa, usam-se os percentuais do art. 20 da Lei 9.249.
+- **Deduções do saldo a pagar (p. 15, só pelo PDF):** a **CSLL retida na fonte** sobre receitas que entraram na base (Lei 10.833, arts. 30 a 36); na apuração anual, as **estimativas** pagas; e o **bônus de adimplência fiscal**, quando cumpridos os requisitos (o PDF cita Lei 10.833/2003, arts. 30 a 36, Lei 9.430/1996, arts. 6º e 28, e MP 2.158-35/2001, art. 38; base do bônus não conferida).
+
+> [!quote]- Texto literal: Lei 7.689/1988, art. 3º (Planalto, vigente)
+> Art. 3º A alíquota da contribuição é de: (Redação dada pela Lei nº 11.727, de 2008)
+> I – 15% (quinze por cento), no caso das pessoas jurídicas de seguros privados, ressalvado o disposto no inciso V deste artigo, e das referidas nos incisos II, III, V, VI, VII, IX e X do § 1º do art. 1º da Lei Complementar nº 105, de 10 de janeiro de 2001; (Redação dada pela Lei nº 15.525, de 2026)
+> II - (revogado);
+> II-A - 20% (vinte por cento), no caso das pessoas jurídicas referidas no inciso I do § 1º do art. 1º da Lei Complementar nº 105, de 10 de janeiro de 2001; (Redação dada pela Lei Complementar nº 224, de 2025)
+> II-B - no caso das instituições de pagamento, nos termos da Lei nº 12.865, de 9 de outubro de 2013, e das pessoas jurídicas referidas nos incisos VIII, XI, XII e XIII do § 1º do art. 1º da Lei Complementar nº 105, de 10 de janeiro de 2001: (Incluído pela Lei Complementar nº 224, de 2025)
+> a) 12% (doze por cento), até 31 de dezembro de 2027; e
+> b) 15% (quinze por cento), a partir de 1º de janeiro de 2028;
+> II-C - no caso das pessoas jurídicas referidas no inciso IV do § 1º do art. 1º da Lei Complementar nº 105, de 10 de janeiro de 2001, e das pessoas jurídicas de capitalização: (Incluído pela Lei Complementar nº 224, de 2025)
+> a) 17,5% (dezessete inteiros e cinco décimos por cento), até 31 de dezembro de 2027; e
+> b) 20% (vinte por cento), a partir de 1º de janeiro de 2028;
+> III - 9% (nove por cento), no caso das demais pessoas jurídicas. (Incluído pela Lei nº 13.169, de 2015) (Vide ADIN 5485)
+> V – 9% (nove por cento), no caso das sociedades resseguradoras locais de que trata o inciso I do caput do art. 4º da Lei Complementar nº 126, de 15 de janeiro de 2007. (Incluído pela Lei nº 15.525, de 2026)
+
+> [!tip]- Lupa: a escada das alíquotas
+> **A ideia em uma frase:** quanto mais "banco" a instituição é, mais alta a alíquota.
+> **O passo a passo:** (1) banco → 20%; (2) crédito, financiamento e investimentos e capitalização → 17,5% (20% em 2028); (3) seguros e os "parentes" do sistema financeiro (corretoras, distribuidoras, cartão, *leasing*, crédito imobiliário, cooperativas de crédito, APE) → 15%; (4) instituições de pagamento e infraestrutura de mercado (bolsas, balcão, liquidação) → 12% (15% em 2028); (5) resseguradora local e o resto → 9%.
+> **O erro clássico:** pôr a cooperativa de crédito ou a administradora de cartão a 20% (são 15%), ou esquecer que capitalização foi para o grupo dos 17,5%.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]]: a lista completa do art. 1º, § 1º, da LC 105 (incisos I a XIII), à qual o art. 3º remete.
+> - [[#IRPJ: lucro presumido — base de cálculo, percentuais e acréscimo da LC 224/2025 (RIR/2018, arts. 591, 592 e 595; LC 224/2025, art. 4º, §§ 4º e 5º)]]: a LC 224 também mexeu no presumido.
 
 ## PIS e COFINS
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
