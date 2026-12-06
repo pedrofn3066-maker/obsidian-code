@@ -1644,7 +1644,129 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 
 ## Termos comerciais internacionais (Incoterms)
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
-- Ficha RFB/FGV (`nao-lido`): [[06 - Incoterms 2020]]
+- Ficha RFB/FGV (`fichado` em 06/12/2026, lotes A–B): [[06 - Incoterms 2020]]
+
+> [!info] Fonte e data do texto
+> **Lastro:** Profs. Celso Natale, Ricardo Campanario, Ricardo Vale e Felipe Luccas, *Comércio Internacional para Receita Federal (Auditor Fiscal)*, aula 7 (Estratégia, PDF de 56 págs: `inbox/RFB/Comercio-Internacional/7. Termos Comerciais Internacionais.pdf`). **Lotes A–B (06/12/2026):** `7.1` Aspectos Gerais (p. 3–6), `7.2` Incoterms 2020 (p. 18–26), `7.3` O Brasil e os Incoterms 2020 (p. 49–50) e 84 questões comentadas (`7.1.1`: 27, `7.2.1`: 47, `7.3`: 5, `7.3.1`: 5; 2 ESAF, 15 CEBRASPE, 5 SELECON, 1 IADES, 33 Adaptadas, 28 Inéditas).
+> **Fontes oficiais pendentes:** `Incoterms 2020` (CCI — norma privada) e `Resolução CAMEX 16/2020` não constam em `.vault-meta/leis/`; todas as regras abaixo constam **só pelo PDF** até conferência nas fontes oficiais.
+
+> [!example]- Cobrado em prova
+> - **Cobertura no PDF (84 questões únicas: `7.1.1`: 27, `7.2.1`: 47, `7.3`: 5, `7.3.1`: 5 — 2 ESAF, 15 CEBRASPE, 5 SELECON, 1 IADES, 33 Adaptadas, 28 Inéditas; 0 FGV):** tema clássico de provas fiscais e de comércio exterior; na AFRFB 2023 (FGV) não houve questão direta, mas dialoga diretamente com base CIF / valor aduaneiro e logística multimodal.
+> - **Aspectos gerais (`7.1.1` + `7.3` — 32 questões):** criados e administrados pela **CCI** desde 1936 (nunca pela OMC — AFRF 2000/2003); uso **facultativo**, mas vinculam as partes quando incorporados ao contrato (*pacta sunt servanda* e *lex inter partes* — CEBRASPE 2004/2008/2021, AFTN 1996); aplicam-se **apenas a mercadorias (bens tangíveis)**, nunca a serviços (AFRF 2000/2002.2); **não interferem** nos contratos com terceiros (transportadores, seguradoras, despachantes — CEBRASPE 2004/2021); **não regulam** forma de pagamento, operação cambial nem responsabilidade por violações contratuais (SELECON 2021, AFTN 1996/1998), mas definem os **documentos de transporte** a fornecer pelo vendedor (SELECON 2021) e a distribuição de custos de entrega (ESAF 2012 AFRFB); versão nova **não revoga** a anterior e as partes podem fazer aditamentos/exclusões respeitando a lei interna (AFRF 2003); estatísticas comerciais adotam **exportações em FOB** e **importações em CIF** (CEBRASPE 2011) → [[#Incoterms: natureza jurídica (CCI), escopo, força contratual, versões e estatísticas FOB × CIF]].
+> - **Incoterms 2020 — Grupos E, F, C e D (`7.2.1` — 47 questões):** **EXW** = compromisso mínimo do vendedor ("chão da fábrica", não estabelecimento do comprador — ESAF 2012 MDIC, CEBRASPE 2004/2007/2011) × **DDP** = máximo do vendedor (entregue **desembaraçada** na importação, mas **não descarregada** — CODEVASF 2003, AFRF 2000); **FAS** = ao lado do navio (carregamento é do comprador — CEBRASPE 2004/2007, CODEVASF 2003); **FOB** = a bordo do navio escolhido pelo **comprador** no porto de embarque (desembaraço de exportação = vendedor; frete = comprador — IADES 2018, SELECON 2021, CODESP 2011, CEBRASPE 2007, ACE 1997); **CFR** = a bordo + frete até destino, **sem seguro** (Petrobras 2018, CEBRASPE 2007, ACE 1997); **CIF** = a bordo + frete + seguro (cobertura restrita / Cláusulas C; risco transfere **a bordo** na origem, não no destino; desembaraço de importação continua do comprador — SELECON 2021 ×2, CEBRASPE 2007/2011, CODEVASF 2003); **novidades 2010/2020:** `DPU` substituiu `DAT`; `DAP` substituiu `DAF/DES/DDU` (não há `DDU` nem `DAT` em 2020); `FCA/DPU/DAP/DDP` dispensam transportador profissional (meios próprios); **4 aquaviários** (`FAS, FOB, CFR, CIF`) × **7 multimodais**; Grupo D = contratos de **chegada** (não partida — AFRF 2002.2) → [[#Incoterms 2020 — Grupos E, F e C: EXW, FCA, FAS, FOB, CPT, CIP, CFR e CIF (riscos × custos e seguro)]], [[#Incoterms 2020 — Grupo D e classificações dos 11 termos: DPU (ex-DAT), DAP, DDP, modais e seguro]].
+> - **Brasil (`7.3.1` — 5 questões):** pela `Resolução CAMEX 16/2020`, **DDP é vedado** nas importações brasileiras (CODESP 2011); **EXW na exportação** subentende desembaraço pelo vendedor brasileiro; Incoterms não alteram responsabilidades legais perante autoridades administrativas (art. 3º); Brasil reconhece **C+F**, **C+I** e **OCV** → [[#Aplicação dos Incoterms 2020 no Brasil (Resolução CAMEX 16/2020): vedação ao DDP, EXW adaptado e C+F / C+I / OCV]].
+>
+> ⚠️ **Alertas sobre as questões do PDF 7 (corrigidos aqui):**
+> - **`7.2.1` Q#43 (`SELECON 2021` EMGEPRON, p. 33–34):** a banca usou a redação antiga de 2000 (*"quando a mercadoria transpõe a amurada do navio"*) no FOB; desde os **Incoterms 2010/2020**, a entrega no FOB/CFR/CIF ocorre **a bordo do navio** no porto de embarque.
+> - **`7.3` Q#75 (`CEBRASPE 2008` MDIC, p. 50):** a banca deu como certa menção à "transferência de propriedade" da mercadoria; rigorosamente, os Incoterms regulam a transferência de **riscos e custos**, e não a transferência de propriedade jurídica.
+> - **`7.3.1` Q#83 (p. 54):** o comentário escreve por lapso *"INCOTERMS 2010"* ao mencionar a `Resolução CAMEX 16/2020` (que dispõe sobre **Incoterms 2020**).
+
+### Incoterms: natureza jurídica (CCI), escopo, força contratual, versões e estatísticas FOB × CIF
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Origem e administração (`7.1`, p. 3–5, `só pelo PDF`):** os **INCOTERMS** (*International Commercial Terms*) foram criados em **1936** pela **Câmara de Comércio Internacional (CCI)** — organização **não governamental (privada)**, e **não** pela OMC! Passaram por **9 versões**: `1936, 1953, 1967, 1976, 1980, 1990, 2000, 2010 e 2020`.
+- **Natureza jurídica e vinculação:**
+  - **Não são normas públicas nem tratados internacionais** (nem fonte de direito internacional privado); constituem usos e costumes padronizados de utilização **facultativa**.
+  - Uma vez **incorporados ao contrato internacional de compra e venda**, adquirem **força contratual e validade jurídica**, vinculando as partes pelos princípios ***pacta sunt servanda*** e ***lex inter partes***.
+  - **Versão nova NÃO revoga a anterior:** qualquer versão (inclusive antigas) pode ser adotada, desde que expressamente indicada no contrato.
+  - **Flexibilidade:** as partes podem pactuar **adições ou exclusões** de obrigações às fórmulas originais da CCI, sempre observando a **legislação interna** de seus países.
+- **O que os Incoterms regulam × o que NÃO regulam (p. 3–6, 9–17):**
+  - **Regulam:** exclusivamente a relação entre **vendedor (exportador) e comprador (importador)** em contratos de **compra e venda de mercadorias (bens tangíveis)** — distribuindo obrigações de **entrega**, **transferência de riscos**, **custos** (frete, seguro, carga/descarga, desembaraço aduaneiro) e **documentos** (inclusive de transporte) a fornecer pelo vendedor. Por indicarem os custos que compõem o preço, são conhecidos como **cláusulas de preço**.
+  - **NÃO regulam:** *(i)* **contratos de prestação de serviços** (bens intangíveis); *(ii)* contratos com **terceiros** (transportadores, seguradoras, despachantes); *(iii)* **formas/condições de pagamento** ou **contratação e liquidação de câmbio**; *(iv)* consequências jurídicas de **violações contratuais** (responsabilidade civil).
+- **Transferência de riscos × custos (p. 5):**
+  - **Riscos:** transferem-se no momento da **entrega** da mercadoria no local acordado.
+  - **Custos:** transferem-se quando cessam as obrigações de custeio do vendedor.
+  - ⚠️ Nem sempre coincidem! Nos termos do **Grupo C (`CPT`, `CIP`, `CFR`, `CIF`)**, o risco transfere-se na **origem**, mas os custos do vendedor vão até o **destino**.
+- **Estatísticas de comércio exterior (p. 4):** para evitar dupla contagem global de frete e seguro, as estatísticas padronizam <mark>exportações em base FOB</mark> (sem frete/seguro internacionais) e <mark>importações em base CIF</mark> (com frete e seguro internacionais).
+
+> [!abstract] Pontes
+> - [[#Valor aduaneiro: ajustes do art. 8º do AVA, parcelas integrantes e excluídas, capatazia (Decreto 11.090/2022), descontos e juros (RA, arts. 77 a 81)]]: no Brasil, o valor aduaneiro segue lógica CIF até a entrada no território aduaneiro (mas não se confunde com CIF puro por causa dos ajustes do art. 8º e da exclusão da capatazia nacional destacada).
+> - [[#Câmbio, pagamentos e seguros no comércio internacional]] e [[#Pagamentos internacionais e mercado de câmbio]]: Incoterms **não** definem forma de pagamento nem operação cambial.
+
+### Incoterms 2020 — Grupos E, F e C: EXW, FCA, FAS, FOB, CPT, CIP, CFR e CIF (riscos × custos e seguro)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Novidades gerais da versão 2020 (`7.2`, p. 19–25, `só pelo PDF`):**
+  1. Inclusão de **Notas Explicativas para os Usuários** (*Explanatory Notes for Users*) em cada termo;
+  2. **Flexibilização do transporte por meios próprios** (sem obrigar contratação de transportador profissional) nos termos **`FCA`, `DPU`, `DAP` e `DDP`**;
+  3. **Substituição do `DAT` pelo `DPU`** (*Delivered at Place Unloaded*);
+  4. **Diferenciação da cobertura mínima de seguro:** **`CIP`** passou a exigir **cobertura ampla (Cláusulas A)** das *Institute Cargo Clauses* (110%), enquanto **`CIF`** manteve **cobertura restrita (Cláusulas C)** (110%).
+- **Grupo E (contrato de partida — 1 termo):**
+  - **`EXW` (*Ex Works* — local de entrega na origem | qualquer modal):** <mark>mínimo de obrigações para o vendedor e máximo para o comprador</mark>. Entrega "no chão da fábrica" (acondicionada na embalagem de transporte); **comprador** paga até o carregamento do veículo e é o <mark>único Incoterm em que o comprador realiza o desembaraço aduaneiro de exportação</mark>.
+- **Grupo F (transporte principal NÃO pago pelo vendedor — 3 termos):**
+  - **`FCA` (*Free Carrier* — local de entrega | qualquer modal | meios próprios permitidos em 2020):** vendedor faz desembaraço de exportação e entrega ao transportador: *(a)* no **estabelecimento do vendedor** → vendedor carrega o veículo; *(b)* em **outro local designado** → vendedor leva e entrega pronta para descarga (comprador descarrega).
+  - **`FAS` (*Free Alongside Ship* — porto de embarque | só aquaviário):** vendedor faz desembaraço de exportação e entrega **ao lado do navio** no porto de embarque; carregamento no navio já é do comprador.
+  - **`FOB` (*Free on Board* — porto de embarque | só aquaviário):** desde 2010 (mantido em 2020), vendedor faz desembaraço de exportação e entrega <mark>a bordo do navio designado pelo comprador</mark>, no porto de embarque *(⚠️ nos Incoterms 2000 era "transpor a amurada do navio" — expressão superada!)*.
+- **Grupo C (transporte principal PAGO pelo vendedor — 4 termos; risco ≠ custo!):**
+  - **Regra do Grupo C:** **risco** transfere-se na **origem** (entrega ao transportador ou a bordo do navio); **custo** persiste com o vendedor até o **destino**; o **local nomeado é sempre o destino** (ex.: `CFR Porto de Santos` = **importação** brasileira × `FOB Porto de Santos` = **exportação** brasileira); desembaraço de exportação = vendedor; de importação = comprador.
+  - **`CPT` (*Carriage Paid To* — local de destino | qualquer modal):** entrega ao transportador na origem (transfere risco) + paga **frete** até o local de destino (sem obrigação de seguro).
+  - **`CIP` (*Carriage and Insurance Paid To* — local de destino | qualquer modal):** igual ao `CPT` + vendedor contrata **seguro internacional em favor do comprador** (prova de que o risco já é do comprador!) — em 2020, <mark>cobertura ampla (Cláusulas A, 110% do valor)</mark>, salvo negociação de cobertura mais restrita.
+  - **`CFR` (*Cost and Freight* — porto de destino | só aquaviário):** desde 2010, entrega **a bordo do navio** no porto de embarque (transfere risco) + paga **frete** até o porto de destino (sem obrigação de seguro).
+  - **`CIF` (*Cost, Insurance and Freight* — porto de destino | só aquaviário):** igual ao `CFR` + vendedor contrata **seguro internacional** — em 2020, <mark>cobertura restrita (Cláusulas C, 110% do valor)</mark>, podendo as partes pactuar cobertura mais ampla ou complementar.
+
+> [!tip] Lupa — As 3 pegadinhas mais cobradas do Grupo C (CPT, CIP, CFR, CIF)
+> - **Ideia em uma frase:** no Grupo C, o vendedor **paga** o caminho até o destino, mas o **risco** já passou para o comprador na **origem**!
+> - **Passo a passo:**
+>   1. **Risco × Custo:** em `CIF` e `CIP`, o fato de o vendedor pagar o seguro **não** mantém o risco com ele — ao contrário, o beneficiário da apólice é o **comprador** justamente porque o risco transferiu-se na origem (a bordo no `CIF`; ao transportador no `CIP`).
+>   2. **Cobertura do seguro nos Incoterms 2020:** **`CIP` = Ampla (Cláusulas A)** × **`CIF` = Restrita (Cláusulas C)** — ambos por **110%** do valor da operação. *(Macete: **CIP** tem **P** de **P**lena/Ampla; **CIF** tem **F** de **F**echada/Restrita, ou Cláusula **C** de **C**IF!)*
+>   3. **Local nomeado:** `FOB Santos` = Santos é o porto de **embarque** (exportação brasileira); `CFR Santos` ou `CIF Santos` = Santos é o porto de **destino** (importação brasileira).
+> - **Erro clássico:** marcar que no `CIF` o risco só se transfere no porto de destino, ou que no `FOB`/`CIF` 2020 a entrega ainda ocorre ao "cruzar a amurada do navio" (era da versão 2000!).
+
+> [!abstract] Pontes
+> - [[#Logística internacional]]: escolha dos termos aquaviários × multimodais conforme a cadeia logística.
+> - [[#Valor aduaneiro: ajustes do art. 8º do AVA, parcelas integrantes e excluídas, capatazia (Decreto 11.090/2022), descontos e juros (RA, arts. 77 a 81)]]: no cálculo do 1º método com fatura CIF, frete e seguro internacionais já estão embutidos.
+
+### Incoterms 2020 — Grupo D e classificações dos 11 termos: DPU (ex-DAT), DAP, DDP, modais e seguro
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Grupo D (contratos de chegada — 3 termos; todos servem a qualquer modal/multimodal e admitem meios próprios em 2020 — `7.2`, p. 24–25, `só pelo PDF`):**
+  - **`DPU` (*Delivered at Place Unloaded* — local de destino):** **novidade dos Incoterms 2020**, substituiu o antigo **`DAT`** (*Delivered at Terminal*) ampliando o destino para **qualquer local** (inclusive estabelecimento do comprador, não apenas terminal). Vendedor entrega no local de destino **já descarregada** do veículo transportador, **não desembaraçada** na importação.
+  - **`DAP` (*Delivered at Place* — local de destino):** criado em **2010** substituindo os antigos **`DAF`** (fronteira), **`DES`** (a bordo no porto de destino) e **`DDU`** (estabelecimento do comprador sem impostos). Vendedor entrega no local de destino **ainda embarcada** no veículo transportador e **não desembaraçada** na importação. *(Única diferença frente ao `DPU`: no `DPU` o vendedor descarrega; no `DAP` o comprador descarrega.)*
+  - **`DDP` (*Delivered Duty Paid* — local de destino):** <mark>máximo de obrigações para o vendedor e mínimo para o comprador</mark>. Vendedor entrega no local de destino (inclusive estabelecimento do comprador), embarcada no veículo transportador, **já desembaraçada na importação** e com direitos aduaneiros pagos (<mark>único Incoterm em que o vendedor faz o desembaraço de importação</mark>; único gasto restante do comprador = descarga).
+- **Tabela mestra e as 3 classificações oficiais dos 11 Incoterms 2020 (p. 25–26):**
+
+| Grupo | Termo | Modal | Risco transfere | Custo do vendedor vai até | Seguro obrigatório? | Desembaraço Exp / Imp |
+|---|---|---|---|---|---|---|
+| **E** (Partida) | **EXW** | Qualquer | Origem (estabelecimento vendedor) | Estabelecimento vendedor | Não | **Comprador** / Comprador |
+| **F** (Frete principal não pago) | **FCA** | Qualquer *(meios próprios)* | Origem (entrega ao transportador) | Entrega ao transportador | Não | Vendedor / Comprador |
+| **F** | **FAS** | **Só aquaviário** | Origem (ao lado do navio) | Ao lado do navio | Não | Vendedor / Comprador |
+| **F** | **FOB** | **Só aquaviário** | Origem (**a bordo** do navio) | A bordo do navio | Não | Vendedor / Comprador |
+| **C** (Frete principal pago) | **CPT** | Qualquer | Origem (ao transportador) | **Destino** (frete) | Não | Vendedor / Comprador |
+| **C** | **CIP** | Qualquer | Origem (ao transportador) | **Destino** (frete + seguro) | **Sim — Cláusula A (110%)** | Vendedor / Comprador |
+| **C** | **CFR** | **Só aquaviário** | Origem (**a bordo** do navio) | **Destino** (frete) | Não | Vendedor / Comprador |
+| **C** | **CIF** | **Só aquaviário** | Origem (**a bordo** do navio) | **Destino** (frete + seguro) | **Sim — Cláusula C (110%)** | Vendedor / Comprador |
+| **D** (Chegada) | **DPU** *(ex-DAT)* | Qualquer *(meios próprios)* | Destino (**descarregada**) | Destino (descarregada) | Não | Vendedor / Comprador |
+| **D** | **DAP** *(ex-DAF/DES/DDU)* | Qualquer *(meios próprios)* | Destino (**embarcada**) | Destino (embarcada) | Não | Vendedor / Comprador |
+| **D** | **DDP** | Qualquer *(meios próprios)* | Destino (embarcada + desembaraçada) | Destino (embarcada + impostos) | Não | Vendedor / **Vendedor** |
+
+> [!tip] Lupa — 4 números-âncora para matar qualquer questão de Incoterms 2020 em 10 segundos
+> - **Ideia em uma frase:** memorize as exceções (`4` aquaviários, `2` seguros obrigatórios, `1` EXW / `1` DDP no desembaraço e `4` termos com meios próprios) e você deduz todo o resto sem decorar 11 textos.
+> - **Passo a passo:**
+>   1. **Só aquaviários (4):** `FAS`, `FOB`, `CFR`, `CIF` — os outros **7** aceitam **qualquer modal (inclusive multimodal)**.
+>   2. **Seguro obrigatório (2):** apenas **`CIF`** (Cláusula **C** — restrita) e **`CIP`** (Cláusula **A** — ampla); nos outros **9**, seguro é facultativo.
+>   3. **Desembaraço (regra geral = Vendedor exporta / Comprador importa):** só **2 extremos** quebram a regra — **`EXW`** (comprador faz exportação) e **`DDP`** (vendedor faz importação).
+>   4. **Novidades 2020:** **`DAT → DPU`** (descarregada em qualquer local, não só terminal) e **meios próprios** liberados nos **4** termos `FCA`, `DPU`, `DAP` e `DDP`.
+> - **Erro clássico:** achar que `DAT` ou `DDU` ainda existem nos Incoterms 2020 (`DDU/DAF/DES` saíram em **2010** → `DAP`; `DAT` saiu em **2020** → `DPU`), ou dizer que no `DDP` o vendedor também descarrega no destino (quem descarrega no destino é só o **`DPU`**!).
+
+> [!abstract] Pontes
+> - [[#Logística internacional]]: interface entre transporte multimodal e os 7 Incoterms multimodais.
+
+### Aplicação dos Incoterms 2020 no Brasil (Resolução CAMEX 16/2020): vedação ao DDP, EXW adaptado e C+F / C+I / OCV
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Regra geral (`Resolução CAMEX 16/2020` — `7.3`, p. 49–50, `só pelo PDF`):** nas exportações e importações brasileiras, aceitam-se quaisquer condições de venda praticadas no comércio internacional, **desde que compatíveis com o ordenamento jurídico nacional**.
+- **2 especificidades obrigatórias no Brasil:**
+  1. **Vedação ao `DDP` nas importações brasileiras:** o **`DDP` NÃO pode ser utilizado** na importação para o Brasil, porque o vendedor estrangeiro **não dispõe de condições legais** para promover o desembaraço aduaneiro de importação no País.
+  2. **`EXW` nas exportações brasileiras:** como o comprador estrangeiro não tem condições legais para realizar o despacho de exportação no Brasil, fica **subentendido** que o **desembaraço aduaneiro de exportação será realizado pelo vendedor brasileiro** (sob suas expensas e riscos — aditamento ao termo original).
+- **Responsabilidades perante o Fisco (`Resolução CAMEX 16/2020`, art. 3º):** a adoção de qualquer condição de venda **não modifica as responsabilidades legais** das pessoas envolvidas nas operações de importação e exportação perante as autoridades administrativas.
+- **3 condições extras reconhecidas no Brasil (além dos 11 Incoterms 2020):**
+  - **`C+F` (*Cost Plus Freight* — Custo Mais Frete):** vendedor arca com custos/riscos no país de exportação + contrata e paga o transporte internacional convencional (qualquer modal);
+  - **`C+I` (*Cost Plus Insurance* — Custo Mais Seguro):** vendedor arca com custos/riscos no país de exportação + contrata e paga o seguro de transporte internacional convencional (qualquer modal);
+  - **`OCV` (*Outra Condição de Venda*):** operações que não se enquadrem nas demais hipóteses da Resolução.
+
+> [!abstract] Pontes
+> - [[P2 - Legislação Aduaneira#Despacho de importação: conceito, universalidade, início e prazos (RA, arts. 542 a 549, 642 e 643)]]: habilitação legal do importador brasileiro para promover o despacho (razão da vedação ao DDP na importação).
+> - [[P2 - Legislação Aduaneira#Despacho de exportação: conceito, DU-E, documentos e locais (RA, arts. 580 a 588)]]: responsabilidade legal do exportador brasileiro pelo despacho de exportação (razão da adaptação do EXW).
 
 ## Classificação fiscal de mercadorias
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
