@@ -18,8 +18,8 @@ conf: "?"
 causa: "não sabia"
 nivel: "avançado"
 lote: "P3"
-situacao: ainda errando
-volta_em: 2026-12-05
+situacao: acertou depois
+volta_em: 2026-12-08
 erros_heading: 1
 ---
 # plano detalhado de tarefas, recursos, prazos e responsáveis é operacional

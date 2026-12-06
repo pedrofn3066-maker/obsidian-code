@@ -19,7 +19,7 @@ causa: "chute"
 nivel: "avançado"
 lote: "2"
 situacao: ainda errando
-volta_em: 2026-11-30
+volta_em: 2026-12-07
 erros_heading: 8
 ---
 # diferença de conversão vai ao AAC no PL, não ao resultado

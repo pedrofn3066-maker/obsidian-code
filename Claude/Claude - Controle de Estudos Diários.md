@@ -17,6 +17,30 @@ tags:
 ### Dezembro 2026
 
 
+> [!calendar]- 📅 06/12/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P1 - Estatística|P1 - Estatística]]
+>   * **Assunto:** na Poisson, média e variância são ambas iguais a lambda (não 1/lambda) (lote R2 da /revisao).
+>   * **Ação:** Salvo em Claude - P1 - Estatística (análise enxuta, com quadro).
+>   * **Assunto:** reincidência: na Poisson, E(X) = V(X) = λ e DP = √λ (1/λ é da Exponencial) (lote R3 da /revisao).
+>   * **Ação:** Salvo em Claude - P1 - Estatística (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Fluência de Dados CD|P2 - Fluência de Dados CD]]
+>   * **Assunto:** Naive Bayes calcula P(atributo|classe) para cada atributo isoladamente (independência condicional) e escolhe a classe mais provável (lote R4 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Fluência de Dados CD (análise enxuta, com quadro).
+
+> [!calendar]- 📅 05/12/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P2 - CASP|P2 - CASP]]
+>   * **Assunto:** passivo financeiro = dívidas cujo pagamento independa de autorização orçamentária; B era o ativo financeiro (lote R2 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Civil|P1 - Direito Civil]]
+>   * **Assunto:** só a decadência pode ser convencional; a prescrição é sempre legal (3º erro no ponto) (lote R2 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P1 - Direito Civil (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Financeiro|P1 - Direito Financeiro]]
+>   * **Assunto:** fundo especial se institui só por lei, não por decreto; a certa era a dívida flutuante (lote R3 da /revisao).
+>   * **Ação:** Salvo em Claude - P1 - Direito Financeiro (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
+>   * **Assunto:** FPE é transferência livre e recebe 21,5% do IR e IPI; condicionada corrige spillover (lote R3 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+
 > [!calendar]- 📅 04/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
 >   * **Assunto:** cônjuges e filhos menores somam no capital; maiores não (lote R1 da /revisao S1).

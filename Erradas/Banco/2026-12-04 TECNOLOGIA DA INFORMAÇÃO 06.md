@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "iniciante"
 lote: "P7"
-situacao: ainda errando
-volta_em: 2026-12-05
+situacao: acertou depois
+volta_em: 2026-12-07
 erros_heading: 4
 ---
 # crise acabou, voltar como antes = Recuperação de Desastres (3º erro do par)

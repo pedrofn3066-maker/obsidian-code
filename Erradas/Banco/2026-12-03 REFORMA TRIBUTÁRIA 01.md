@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "intermediário"
 lote: "R2"
-situacao: ainda errando
-volta_em: 2026-12-05
+situacao: acertou depois
+volta_em: 2026-12-07
 erros_heading: 4
 ---
 # opção pelo regular é do autônomo de carga, não do de pessoas

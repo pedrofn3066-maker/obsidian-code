@@ -20,7 +20,7 @@ nivel: ""
 lote: "R2"
 situacao: acertou depois
 volta_em: 2026-11-06
-erros_heading: 11
+erros_heading: 12
 ---
 # decadência legal: o juiz conhece de ofício e a renúncia é nula
 

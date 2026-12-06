@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "intermediário"
 lote: "P1"
-situacao: ainda errando
-volta_em: 2026-12-05
+situacao: acertou depois
+volta_em: 2026-12-07
 erros_heading: 4
 ---
 # quebra em qualquer fase; cadastro só a proteção ao crédito

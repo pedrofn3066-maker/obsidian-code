@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "avançado"
 lote: "R3"
-situacao: ainda errando
-volta_em: 2026-12-05
+situacao: acertou depois
+volta_em: 2026-12-07
 erros_heading: 18
 ---
 # Lei 12.234/2010 veda prescrição retroativa entre a data do fato e o recebimento da denúncia

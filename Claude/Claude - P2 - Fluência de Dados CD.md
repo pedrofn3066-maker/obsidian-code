@@ -8,6 +8,23 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 06/12
+
+> [!question]- 06/12/2026 · P2 - Fluência de Dados CD · Naive Bayes calcula P(atributo|classe) para cada atributo isoladamente (independência condicional) e escolhe a classe mais provável (análise enxuta do lote R4 da /revisao)
+> **Explicação do Tutor:**
+> ==Naive Bayes== = Teorema de Bayes com ==independência condicional== entre os atributos dada a classe. É por ser "ingênuo" que o passo 3 calcula `P(atributo | categoria)` para **cada atributo separadamente**, sem interligar os atributos entre si. ==Random Forest== usa várias árvores de decisão votando — não calcula prioris nem probabilidades condicionais de atributos.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Algoritmo | Como decide |
+> > | --- | --- |
+> > | **Naive Bayes** | Probabilidade a priori da classe × P(cada atributo \| classe), assumindo independência condicional |
+> > | **Random Forest** | Conjunto de árvores de decisão (votação/média), sem Teorema de Bayes |
+> > | **Regressão Logística** | Função sigmoide (curva logística) sobre combinação linear dos atributos |
+> > | **K-Means** | Agrupamento não supervisionado por centróides (distância) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Fluência de Dados CD#Algoritmos de classificação: KNN, SVM, Naive Bayes e redes neurais]] — MATERIAS/P2 - Fluência de Dados CD.md:606, 619-623 · FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q71
+
 ### 04/12
 
 > [!question]- 04/12/2026 · P2 - Fluência de Dados CD · associação descobre relações frequentes, não prevê resultado (análise enxuta do lote P4 da /slot S5)

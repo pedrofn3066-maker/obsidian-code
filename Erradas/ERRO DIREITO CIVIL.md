@@ -23,6 +23,39 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 05/12
+
+> [!calendar]- 📅 05/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 05/12 05:13 · Direito Civil · Treino de prescrição × decadência (quem pode ser convencional) pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — só a decadência pode ser convencional; a prescrição é sempre legal (3º erro no ponto)
+> > Sobre prescrição e decadência no Código Civil, está correto:
+> >
+> > (A) a prescrição pode ter o prazo fixado pelas partes quando envolver direitos patrimoniais.
+> > (B) <mark style="background:#affad1">as partes podem fixar prazo decadencial em contrato, mas não podem alterar prazo prescricional.</mark>
+> > (C) o prazo decadencial começa com a violação do direito.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">a decadência é sempre legal e não pode ser convencionada.</mark>
+> > (E) o prazo prescricional começa com o surgimento do direito.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Quem é ==sempre legal== é a **prescrição**: as partes não podem alterar seus prazos (art. 192 do CC). A **decadência** pode ser legal ou <span class="g-cond">convencional</span>, quando nasce de cláusula do contrato. A (D) inverteu: deu à decadência a rigidez que é da prescrição. Os inícios também se cruzam: prescrição corre da ==violação== do direito; decadência, do ==surgimento== do direito (C e E trocaram).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Prescrição | Decadência |
+> > > | --- | --- | --- |
+> > > | Origem do prazo | sempre legal | legal ou convencional |
+> > > | Início | violação do direito | surgimento do direito |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência (01/11, 04/12 e 05/12): ora a prescrição vira convencional, ora a decadência vira só legal. A regra é uma só: só a decadência aceita contrato.
+> >
+> > > [!tip] 💡 Macete
+> > > Prescrição é da lei (art. 192); decadência pode nascer do contrato.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Civil#- Prescrição e decadência;]]
+> > > **Fonte:** MATERIAS/P1 - Direito Civil.md:1033-1037 · CC, art. 192
+
 ### 04/12
 
 > [!calendar]- 📅 04/12/2026 (1 dúvida · clique para expandir)

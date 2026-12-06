@@ -8,6 +8,34 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 06/12
+
+> [!question]- 06/12/2026 · P1 - Estatística · na Poisson, média e variância são ambas iguais a lambda (não 1/lambda) (análise enxuta do lote R2 da /revisao)
+> **Explicação do Tutor:**
+> Quando n é grande e p é pequeno (evento raro), a Binomial aproxima-se da ==Poisson com λ = n·p==. Na Poisson, ==média e variância são sempre iguais a λ== (aqui, 4 e 4; desvio padrão = √4 = 2). Não misture com a Exponencial, que usa 1/λ na média e 1/λ² na variância.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Distribuição | Média E(X) | Variância V(X) | Desvio padrão |
+> > | --- | --- | --- | --- |
+> > | **Poisson (λ)** | **λ** | **λ** | **√λ** |
+> > | **Exponencial (λ)** | 1/λ | 1/λ² | 1/λ |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Estatística#Distribuições Discretas]] — MATERIAS/P1 - Estatística.md:1081, 1098, 1114-1119
+
+> [!question]- 06/12/2026 · P1 - Estatística · reincidência: na Poisson, E(X) = V(X) = λ e DP = √λ (1/λ é da Exponencial) (análise enxuta do lote R3 da /revisao)
+> **Explicação do Tutor:**
+> Fique com uma imagem só: na ==Poisson==, ==E(X) = λ==, ==V(X) = λ== e ==DP = √λ== (nunca aparece fração 1/λ). Se vir 1/λ ou 1/λ², é ==Exponencial== (tempo entre chegadas), não Poisson (contagem de eventos).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Distribuição | Média E(X) | Variância V(X) | Desvio padrão |
+> > | --- | --- | --- | --- |
+> > | **Poisson (λ)** | **λ** | **λ** | **√λ** |
+> > | **Exponencial (λ)** | 1/λ | 1/λ² | 1/λ |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Estatística#Distribuições Discretas]] — MATERIAS/P1 - Estatística.md:1081, 1098, 1114-1119
+
 ### 03/12
 
 > [!question]- 03/12/2026 · P1 - Estatística · eventos mutuamente excludentes com P>0 nunca são independentes (análise enxuta do lote P6 da /slot S4)

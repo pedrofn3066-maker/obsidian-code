@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "intermediário"
 lote: "R3"
-situacao: ainda errando
-volta_em: 2026-12-04
+situacao: acertou depois
+volta_em: 2026-12-07
 erros_heading: 17
 ---
 # 30 × 60 dias: o que separa é o programa de conformidade; o art. 40 vale para os dois

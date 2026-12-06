@@ -28,6 +28,44 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 05/12
+
+> [!calendar]- 📅 05/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 05/12 05:27 · Direito Financeiro · Treino de Lei 4.320: fundo especial, dívida flutuante e DEA (FCC SEFAZ-CE 2026, Q61) pela /revisao (estilo FCC, item ilustrativo, sem lastro de prova) — fundo especial se institui só por lei, não por decreto; a certa era a dívida flutuante
+> > (FCC 2026 · SEFAZ-CE · Auditor Fiscal · Q61, letras reordenadas) Segundo a Lei de Finanças Públicas (Lei nº 4.320/1964):
+> >
+> > (A) <mark style="background:#affad1">A dívida flutuante compreende os restos a pagar, cujo registro deve ser feito por exercício e por credor, distinguindo-se as despesas processadas das não processadas.</mark>
+> > (B) As despesas de exercícios encerrados, para as quais o orçamento respectivo consignava crédito próprio, com saldo suficiente para atendê-las e que não se tenham processado na época própria, poderão ser pagas à conta de dotação específica separada do orçamento, obedecida, sempre que possível, a ordem crescente dos valores a serem pagos.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">Constitui fundo especial o produto de receitas especificadas que, por lei ou decreto, se vinculam à realização de determinados objetivos ou serviços, devendo sua norma instituidora determinar normas peculiares de controle, prestação e tomada de contas, sem, de qualquer modo, elidir a competência específica do Tribunal de Contas ou órgão equivalente.</mark>
+> > (D) Salvo determinação da lei que o instituiu, o saldo positivo do fundo especial apurado em balanço não será transferido para o exercício seguinte, como crédito do mesmo fundo.
+> > (E) Consideram-se restos a pagar as despesas empenhadas mas não pagas até o dia 31 de dezembro, bem como os empenhos que correm à conta de créditos com vigência plurianual, não liquidados, sendo estes computados como restos a pagar desde o primeiro ano de vigência do crédito.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O ==fundo especial nasce só de lei==: é o produto de receitas especificadas que, <span class="g-cond">por lei</span>, se vinculam a objetivos ou serviços (art. 71). A (C) incluiu o **decreto**, e é esse o detalhe que a FCC trocou. A certa era a (A): a ==dívida flutuante compreende os restos a pagar==, registrados por exercício e por credor, separando processadas e não processadas (art. 92). A (B) erra a DEA (dotação consignada no orçamento, ordem cronológica); a (D) inverte o art. 73 (o saldo do fundo passa ao exercício seguinte); a (E) inventa a regra dos créditos plurianuais.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Letra | Artigo | Troca |
+> > > | --- | --- | --- |
+> > > | B | 37 (DEA) | dotação consignada no orçamento, ordem cronológica → separada, ordem crescente |
+> > > | C | 71 (fundo especial) | por lei → por lei ou decreto |
+> > > | D | 73 (saldo do fundo) | é transferido → não é transferido |
+> > > | E | 36 (restos a pagar) | regra plurianual inexistente |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Alternativa longa e quase literal com uma palavra a mais ('ou decreto'). Cada errada mexe num artigo diferente da Lei 4.320.
+> >
+> > > [!tip] 💡 Macete
+> > > Fundo especial: só a LEI vincula a receita; o saldo fica no fundo.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 4.320/64, art. 71
+> > > Art. 71. Constitui fundo especial o produto de receitas especificadas que, por lei, se vinculam à realização de determinados objetivos ou serviços, facultada a adoção de normas peculiares de aplicação.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Financeiro#Dívida fundada e dívida flutuante (Lei 4.320)]]
+> > > **Fonte:** MATERIAS/P1 - Direito Financeiro.md:349 (art. 71), :351 (art. 73), :1146 (art. 37) · Questoes/Provas/FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais).md:1320
+
 ### 29/11
 
 > [!calendar]- 📅 29/11/2026 (4 dúvidas · clique para expandir)

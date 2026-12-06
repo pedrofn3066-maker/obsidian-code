@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: ""
 lote: "B8"
-situacao: ainda errando
-volta_em: 2026-12-04
+situacao: acertou depois
+volta_em: 2026-12-07
 erros_heading: 17
 ---
 # prazo de apreciação nos demais casos é 180 dias (não 60)

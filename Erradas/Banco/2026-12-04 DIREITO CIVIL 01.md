@@ -19,8 +19,8 @@ causa: "chute"
 nivel: "avançado"
 lote: "R3"
 situacao: ainda errando
-volta_em: 2026-12-05
-erros_heading: 11
+volta_em: 2026-12-06
+erros_heading: 12
 ---
 # prescrição é sempre legal (art. 192 CC); só a decadência pode ser convencional
 

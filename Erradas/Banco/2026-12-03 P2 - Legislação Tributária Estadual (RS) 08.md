@@ -18,8 +18,8 @@ conf: "!"
 causa: "ilusão de saber"
 nivel: "avançado"
 lote: "P3"
-situacao: ainda errando
-volta_em: 2026-12-05
+situacao: acertou depois
+volta_em: 2026-12-07
 erros_heading: 16
 ---
 # ilusão de saber: cônjuges e filhos menores somam para superar 50% do capital; filhos maiores não entram

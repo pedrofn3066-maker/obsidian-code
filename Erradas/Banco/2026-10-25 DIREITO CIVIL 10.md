@@ -20,7 +20,7 @@ nivel: ""
 lote: ""
 situacao: acertou o heading depois
 volta_em: 
-erros_heading: 11
+erros_heading: 12
 ---
 # Prescrição: renúncia tácita, alegação e sucessão (arts. 191, 192, 193 e 196)
 

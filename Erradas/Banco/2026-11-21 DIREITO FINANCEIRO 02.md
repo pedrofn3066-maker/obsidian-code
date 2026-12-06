@@ -19,7 +19,7 @@ causa: "chute"
 nivel: "intermediário"
 lote: "P5"
 situacao: acertou depois
-volta_em: 2026-11-24
+volta_em: 2026-12-07
 erros_heading: 2
 ---
 # DEA paga com dotação específica do orçamento atual

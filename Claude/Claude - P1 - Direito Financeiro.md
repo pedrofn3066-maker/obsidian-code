@@ -8,6 +8,23 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 05/12
+
+> [!question]- 05/12/2026 · P1 - Direito Financeiro · fundo especial se institui só por lei, não por decreto; a certa era a dívida flutuante (análise enxuta do lote R3 da /revisao)
+> **Explicação do Tutor:**
+> Fundo especial (art. 71 da Lei 4.320): receita vinculada ==só por lei==, nunca por decreto; o ==saldo positivo passa ao exercício seguinte== no mesmo fundo, salvo a lei dizer o contrário (art. 73). Na FCC, alternativa longa e quase literal costuma esconder uma palavra a mais.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Letra | Artigo | Troca |
+> > | --- | --- | --- |
+> > | B | 37 (DEA) | dotação consignada no orçamento, ordem cronológica → separada, ordem crescente |
+> > | C | 71 (fundo especial) | por lei → por lei ou decreto |
+> > | D | 73 (saldo do fundo) | é transferido → não é transferido |
+> > | E | 36 (restos a pagar) | regra plurianual inexistente |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Financeiro#Dívida fundada e dívida flutuante (Lei 4.320)]] — MATERIAS/P1 - Direito Financeiro.md:349 (art. 71), :351 (art. 73), :1146 (art. 37) · Questoes/Provas/FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais).md:1320
+
 ### 29/11
 
 > [!question]- 29/11/2026 · P1 - Direito Financeiro · valor conhecido e pago em parcelas = empenho global (análise enxuta do lote R1 da /revisao S1)

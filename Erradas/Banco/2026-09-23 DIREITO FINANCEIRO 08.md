@@ -20,7 +20,7 @@ nivel: ""
 lote: ""
 situacao: acertou o heading depois
 volta_em: 
-erros_heading: 1
+erros_heading: 2
 ---
 # Dívida flutuante x dívida fundada (art. 92 x art. 98)
 

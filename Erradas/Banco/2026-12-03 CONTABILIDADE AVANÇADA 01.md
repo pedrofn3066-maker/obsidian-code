@@ -18,8 +18,8 @@ conf: "!"
 causa: "ilusão de saber"
 nivel: "avançado"
 lote: "P1"
-situacao: acertou depois
-volta_em: 2026-12-06
+situacao: dominado
+volta_em: 2026-12-13
 erros_heading: 5
 ---
 # zona cinzenta entre política e estimativa resolve-se pela estimativa (prospectiva)

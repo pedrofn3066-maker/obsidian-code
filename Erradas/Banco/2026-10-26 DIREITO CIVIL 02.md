@@ -20,7 +20,7 @@ nivel: ""
 lote: "3"
 situacao: acertou depois
 volta_em: 2026-11-29
-erros_heading: 11
+erros_heading: 12
 ---
 # Prescrição × decadência: qual a lógica e onde está no CC
 

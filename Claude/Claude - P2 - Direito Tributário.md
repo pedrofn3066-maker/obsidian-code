@@ -8,6 +8,21 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 05/12
+
+> [!question]- 05/12/2026 · P2 - Direito Tributário · FPE é transferência livre e recebe 21,5% do IR e IPI; condicionada corrige spillover (análise enxuta do lote R3 da /revisao)
+> **Explicação do Tutor:**
+> FPE e FPM são ==transferências livres==: corrigem desequilíbrios ==verticais e horizontais== sem tirar autonomia. A condicionada corrige ==spillover==. Do IR e do IPI: ==FPE 21,5%==, ==FPM 22,5%== (mais os 1% de dezembro, julho e setembro).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Transferência | Corrige | Exemplo |
+> > | --- | --- | --- |
+> > | livre (incondicional) | desequilíbrio vertical e horizontal | FPE (21,5%), FPM (22,5%) |
+> > | condicionada (matching grant) | externalidade entre jurisdições (spillover) | saneamento, rodovia regional |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Repartição Constitucional de Receitas Tributárias.]] — MATERIAS/P2 - Finanças Públicas.md:146-148 · MATERIAS/P2 - Direito Tributário.md:3460 · CF/88, art. 159, I, a e b
+
 ### 04/12
 
 > [!question]- 04/12/2026 · P2 - Direito Tributário · quebra para qualquer ilícito; cadastro de inadimplentes só a proteção ao crédito (análise enxuta do lote P1 da /slot S3)

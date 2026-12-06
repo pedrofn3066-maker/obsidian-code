@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "intermediário"
 lote: "F1"
-situacao: ainda errando
-volta_em: 2026-12-04
+situacao: acertou depois
+volta_em: 2026-12-07
 erros_heading: 17
 ---
 # programa de conformidade fora do art. 40: 180 dias, não 30

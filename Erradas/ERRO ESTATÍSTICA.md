@@ -26,6 +26,73 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 06/12
+
+> [!calendar]- 📅 06/12/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 06/12 09:14 · Estatística · Treino de Aproximação da Binomial pela Poisson (média e variância) pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — na Poisson, média e variância são ambas iguais a lambda (não 1/lambda)
+> > Em uma malha fiscal, um lote independente de n = 400 declarações apresenta probabilidade constante p = 0,01 de conter certo erro raro de preenchimento. Para modelar a quantidade X de declarações com esse erro no lote, assinale a afirmativa correta.
+> >
+> > (A) <mark style="background:#affad1">A variável X segue distribuição Binomial e, por ser n grande e p pequeno, pode ser aproximada pela distribuição de Poisson com parâmetro λ = 4, cuja média e variância valem 4.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">A variável X segue distribuição Binomial e, ao ser aproximada pela distribuição de Poisson com λ = 4, apresenta média igual a 4 e variância igual a 1/4.</mark>
+> > (C) A variável X deve ser modelada obrigatoriamente pela distribuição Hipergeométrica, pois o lote de 400 declarações é finito, inviabilizando qualquer aproximação por Poisson.
+> > (D) A variável X segue distribuição Geométrica com parâmetro p = 0,01, pois conta o número total de declarações com erro em um lote fixo.
+> > (E) A variável X pode ser aproximada pela distribuição de Poisson com λ = 4, cujo desvio padrão é igual a 4 e cuja variância é igual a 16.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Na aproximação da Binomial pela ==Poisson== (n grande, p pequeno), o parâmetro é ==λ = n·p = 400 × 0,01 = 4==. Na distribuição de Poisson, ==média e variância são iguais a λ== (<span class="g-num">E(X) = V(X) = 4</span>), e o desvio padrão é √λ = 2. A (B) acertou a aproximação e a média, mas trocou a variância da Poisson (λ) por 1/λ — contaminação da distribuição Exponencial (cuja média é 1/λ e variância é 1/λ²).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Distribuição | Média E(X) | Variância V(X) | Desvio padrão |
+> > > | --- | --- | --- | --- |
+> > > | **Poisson (λ)** | **λ** | **λ** | **√λ** |
+> > > | **Exponencial (λ)** | 1/λ | 1/λ² | 1/λ |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência (12/11): dar à Poisson a fração 1/λ da distribuição Exponencial em vez de manter E(X) = V(X) = λ.
+> >
+> > > [!tip] 💡 Macete
+> > > Poisson é gêmea: média = variância = λ (sem fração). Quem tem 1/λ é a Exponencial.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Estatística#Distribuições Discretas]]
+> > > **Fonte:** MATERIAS/P1 - Estatística.md:1081, 1098, 1114-1119
+>
+> > [!question]- 06/12 09:37 · Estatística · Treino de Poisson (média, variância e desvio padrão) pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — reincidência: na Poisson, E(X) = V(X) = λ e DP = √λ (1/λ é da Exponencial)
+> > Sobre a aproximação da distribuição Binomial pela distribuição de Poisson e os parâmetros desta última, avalie como verdadeiras (V) ou falsas (F) as afirmativas a seguir:
+> > ( ) Quando uma variável Binomial tem número de ensaios n muito grande e probabilidade de sucesso p muito pequena, pode ser aproximada pela distribuição de Poisson com parâmetro λ = n·p.
+> > ( ) Na distribuição de Poisson com parâmetro λ, a esperança matemática é igual a λ, mas a variância é igual a 1/λ.
+> > ( ) O desvio padrão de uma variável com distribuição de Poisson de parâmetro λ é igual a √λ.
+> > As afirmativas são, respectivamente,
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">V – V – F.</mark>
+> > (B) F – V – F.
+> > (C) V – V – V.
+> > (D) F – F – V.
+> > (E) <mark style="background:#affad1">V – F – V.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Na distribuição de ==Poisson==, a média e a variância são **sempre iguais ao mesmo parâmetro λ**: <span class="g-num">E(X) = V(X) = λ</span>. Como o desvio padrão é a raiz quadrada da variância, <span class="g-num">DP = √λ</span> (logo a 2ª afirmativa é F e a 3ª é V). A (A) inverteu exatamente essas duas afirmativas, trazendo a fração 1/λ da distribuição Exponencial para dentro da Poisson.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Distribuição | Média E(X) | Variância V(X) | Desvio padrão |
+> > > | --- | --- | --- | --- |
+> > > | **Poisson (λ)** | **λ** | **λ** | **√λ** |
+> > > | **Exponencial (λ)** | 1/λ | 1/λ² | 1/λ |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência dupla hoje (R2 e R3, além de 12/11): atribuir 1/λ à variância da Poisson e negar DP = √λ.
+> >
+> > > [!tip] 💡 Macete
+> > > Poisson: tudo é λ (E = λ, V = λ, DP = √λ). Fração 1/λ só aparece na Exponencial.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Estatística#Distribuições Discretas]]
+> > > **Fonte:** MATERIAS/P1 - Estatística.md:1081, 1098, 1114-1119
+
 ### 03/12
 
 > [!calendar]- 📅 03/12/2026 (4 dúvidas · clique para expandir)

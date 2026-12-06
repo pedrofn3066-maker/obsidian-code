@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "CD17"
 situacao: acertou depois
 volta_em: 2026-11-19
-erros_heading: 4
+erros_heading: 5
 ---
 # Random Forest é ensemble de árvores; independência condicional é o Naive Bayes
 

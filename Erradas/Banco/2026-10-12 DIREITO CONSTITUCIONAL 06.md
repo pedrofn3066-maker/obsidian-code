@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: ""
 lote: "C3"
-situacao: acertou depois
-volta_em: 2026-10-16
+situacao: ainda errando
+volta_em: 2026-12-07
 erros_heading: 4
 ---
 # art. 150, § 4º: alíneas "b" e "c" (não "a")

@@ -37,6 +37,45 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 05/12
+
+> [!calendar]- 📅 05/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 05/12 05:13 · CASP · Treino de Passivo Financeiro (Lei 4.320/64, art. 105) pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — passivo financeiro = dívidas cujo pagamento independa de autorização orçamentária; B era o ativo financeiro
+> > Segundo a Lei nº 4.320/1964, o Passivo Financeiro compreende
+> >
+> > (A) as dívidas fundadas que dependam de autorização legislativa para amortização ou resgate.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">os créditos e valores realizáveis independentemente de autorização orçamentária.</mark>
+> > (C) <mark style="background:#affad1">as dívidas fundadas e outras cujo pagamento independa de autorização orçamentária.</mark>
+> > (D) os bens cuja mobilização ou alienação dependa de autorização legislativa.
+> > (E) somente as dívidas cujo pagamento dependa de autorização orçamentária.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O critério que separa financeiro de permanente é o mesmo dos dois lados: ==financeiro independe de autorização==, permanente depende. Mas o objeto muda: o **Passivo** Financeiro é de ==dívidas== (fundadas e outras) cujo pagamento <span class="g-cond">independa de autorização orçamentária</span>; o **Ativo** Financeiro é de ==créditos e valores== realizáveis sem autorização orçamentária, mais os numerários. A (B) acertou o critério e errou o lado do balanço: descreveu o Ativo Financeiro.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Grupo | Objeto | Critério |
+> > > | --- | --- | --- |
+> > > | Ativo Financeiro | créditos, valores realizáveis e numerário | independe de autorização orçamentária |
+> > > | Ativo Permanente | bens, créditos e valores | mobilização ou alienação depende de autorização legislativa |
+> > > | Passivo Financeiro | dívidas fundadas e outras | pagamento independe de autorização orçamentária |
+> > > | Passivo Permanente | dívidas fundadas e outras | amortização ou resgate depende de autorização legislativa |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC mantém o critério certo e troca o lado do balanço (crédito × dívida). Reincidente: ontem trocou financeiro × permanente.
+> >
+> > > [!tip] 💡 Macete
+> > > Ativo tem crédito e numerário; Passivo tem dívida. Financeiro = sem autorização; Permanente = com autorização legislativa.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 4.320/64, art. 105, §§ 1º e 3º
+> > > § 1º O Ativo Financeiro compreenderá os créditos e valores realizáveis independentemente de autorização orçamentária e os valores numerários.
+> > > § 3º O Passivo Financeiro compreenderá as dívidas fundadas e outras cujo pagamento independa de autorização orçamentária.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#- BP]]
+> > > **Fonte:** MATERIAS/P2 - CASP.md:2644-2647 · Lei 4.320/64, art. 105, §§ 1º a 4º
+
 ### 04/12
 
 > [!calendar]- 📅 04/12/2026 (1 dúvida · clique para expandir)

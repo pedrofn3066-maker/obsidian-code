@@ -8,6 +8,21 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 05/12
+
+> [!question]- 05/12/2026 · P1 - Direito Civil · só a decadência pode ser convencional; a prescrição é sempre legal (3º erro no ponto) (análise enxuta do lote R2 da /revisao S1)
+> **Explicação do Tutor:**
+> ==Só a decadência pode ser convencional==; a prescrição é sempre legal, e as partes não mexem nos prazos dela (art. 192 do CC). Início: prescrição na ==violação==, decadência no ==surgimento== do direito. Se a alternativa disser que 'a decadência é sempre legal', ela está errada.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Prescrição | Decadência |
+> > | --- | --- | --- |
+> > | Origem do prazo | sempre legal | legal ou convencional |
+> > | Início | violação do direito | surgimento do direito |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Civil#- Prescrição e decadência;]] — MATERIAS/P1 - Direito Civil.md:1033-1037 · CC, art. 192
+
 ### 04/12
 
 > [!question]- 04/12/2026 · P1 - Direito Civil · prescrição é sempre legal (art. 192 CC); só a decadência pode ser convencional (análise enxuta do lote R3 da /revisao)

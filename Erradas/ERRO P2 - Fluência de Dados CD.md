@@ -25,6 +25,41 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 06/12
+
+> [!calendar]- 📅 06/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 06/12 09:47 · Fluência de Dados CD · Treino de Naive Bayes — passos e significado de ingênuo (FGV 2023 RFB Q71) pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — Naive Bayes calcula P(atributo|classe) para cada atributo isoladamente (independência condicional) e escolhe a classe mais provável
+> > No contexto dos algoritmos utilizados em análise de dados, considere os passos a seguir: 1. recebe os dados de treinamento como entrada, que incluem atributos e categorias; 2. calcula a probabilidade de cada categoria ocorrer com base na quantidade de exemplos de cada categoria no conjunto de dados; 3. calcula a probabilidade condicional para cada atributo, ou seja, a probabilidade de um atributo dada uma categoria; 4. para uma nova entrada, calcula a probabilidade de cada categoria dada a entrada; 5. seleciona a categoria com a maior probabilidade condicional como a previsão para a nova entrada; 6. repete os passos 4 e 5 para todas as entradas desconhecidas. Assinale o algoritmo que é implementado nos passos acima.
+> >
+> > (A) Regressão Logística.
+> > (B) <mark style="background:#affad1">Naive Bayes.</mark>
+> > (C) K-Means.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">Random Forest.</mark>
+> > (E) Regressão Linear.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O algoritmo descrito é exatamente o ==Naive Bayes==: calcula a probabilidade a priori de cada categoria (passo 2) e a ==probabilidade condicional de cada atributo isoladamente dada a categoria== (passo 3), aplicando o Teorema de Bayes para escolher a classe mais provável. Ele é chamado de "ingênuo" (*naive*) justamente por assumir ==independência condicional== entre os atributos dada a classe — por isso calcula `P(atributo | categoria)` **um atributo de cada vez**, e não atributos interligados. A (D) erra porque **Random Forest** é um conjunto de árvores de decisão (voto majoritário), sem cálculo de prioris nem probabilidades condicionais por atributo.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Algoritmo | Como decide |
+> > > | --- | --- |
+> > > | **Naive Bayes** | Probabilidade a priori da classe × P(cada atributo \| classe), assumindo independência condicional |
+> > > | **Random Forest** | Conjunto de árvores de decisão (votação/média), sem Teorema de Bayes |
+> > > | **Regressão Logística** | Função sigmoide (curva logística) sobre combinação linear dos atributos |
+> > > | **K-Means** | Agrupamento não supervisionado por centróides (distância) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Ler "probabilidade condicional de um atributo dada uma categoria" como dependência entre atributos — na verdade é justamente o contrário: o Naive Bayes estima cada atributo isoladamente (por isso é ingênuo).
+> >
+> > > [!tip] 💡 Macete
+> > > Viu "probabilidade de cada categoria" + "probabilidade condicional de cada atributo dada a categoria" = Naive Bayes na hora.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados CD#Algoritmos de classificação: KNN, SVM, Naive Bayes e redes neurais]]
+> > > **Fonte:** MATERIAS/P2 - Fluência de Dados CD.md:606, 619-623 · FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q71
+
 ### 04/12
 
 > [!calendar]- 📅 04/12/2026 (2 dúvidas · clique para expandir)

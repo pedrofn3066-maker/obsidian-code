@@ -66,6 +66,39 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 05/12
+
+> [!calendar]- 📅 05/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 05/12 05:27 · Direito Tributário · Treino de FPE e transferências intergovernamentais (combinado com Finanças Públicas) pela /revisao (estilo FCC, item ilustrativo, sem lastro de prova) — FPE é transferência livre e recebe 21,5% do IR e IPI; condicionada corrige spillover
+> > Sobre as transferências intergovernamentais no federalismo fiscal brasileiro, está correto:
+> >
+> > (A) o FPE é transferência condicionada (matching grant), feita para corrigir externalidades entre jurisdições.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">as transferências condicionadas corrigem desequilíbrios verticais, e o FPE recebe 22,5% da arrecadação do IR e do IPI.</mark>
+> > (C) <mark style="background:#affad1">transferências livres, como o FPE e o FPM, corrigem desequilíbrios verticais e horizontais sem tirar a autonomia do ente; da arrecadação do IR e do IPI, a União entrega 21,5% ao FPE.</mark>
+> > (D) pelo teorema de Oates, a função distributiva ganha eficiência quando é descentralizada para os governos locais.
+> > (E) da arrecadação do IR e do IPI, o FPM recebe 21,5% e o FPE recebe 22,5%.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Dois pontos, cada um de uma matéria. **Finanças Públicas:** as ==transferências livres== (FPE, FPM) corrigem ==desequilíbrios verticais e horizontais== e preservam a autonomia; as ==condicionadas== (*matching grants*) corrigem ==externalidades entre jurisdições== (*spillovers*). **Tributário (art. 159, I, CF):** do IR e do IPI, <span class="g-num">21,5%</span> vão ao FPE e <span class="g-num">22,5%</span> ao FPM. A (B) trocou as duas coisas: deu às condicionadas a função das livres e deu ao FPE o percentual do FPM.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Transferência | Corrige | Exemplo |
+> > > | --- | --- | --- |
+> > > | livre (incondicional) | desequilíbrio vertical e horizontal | FPE (21,5%), FPM (22,5%) |
+> > > | condicionada (matching grant) | externalidade entre jurisdições (spillover) | saneamento, rodovia regional |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC cruza o tipo de transferência com a função e troca 21,5% × 22,5% entre FPE e FPM.
+> >
+> > > [!tip] 💡 Macete
+> > > Município é maior em número: FPM fica com o percentual maior (22,5%).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Repartição Constitucional de Receitas Tributárias.]]
+> > > **Fonte:** MATERIAS/P2 - Finanças Públicas.md:146-148 · MATERIAS/P2 - Direito Tributário.md:3460 · CF/88, art. 159, I, a e b
+
 ### 04/12
 
 > [!calendar]- 📅 04/12/2026 (1 dúvida · clique para expandir)

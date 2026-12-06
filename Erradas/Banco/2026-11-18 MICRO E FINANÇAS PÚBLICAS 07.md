@@ -19,7 +19,7 @@ causa: "chute"
 nivel: "iniciante"
 lote: "P2"
 situacao: acertou depois
-volta_em: 2026-11-29
+volta_em: 2026-12-08
 erros_heading: 6
 ---
 # teto de emissão ao menor custo total = licenças negociáveis

@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "iniciante"
 lote: "P7"
-situacao: acertou depois
-volta_em: 2026-12-01
+situacao: dominado
+volta_em: 2026-12-13
 erros_heading: 6
 ---
 # 4 temas de controles: organizacionais, pessoal, físicos e tecnológicos

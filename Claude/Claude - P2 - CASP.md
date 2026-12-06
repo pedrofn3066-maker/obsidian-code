@@ -8,6 +8,23 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 05/12
+
+> [!question]- 05/12/2026 · P2 - CASP · passivo financeiro = dívidas cujo pagamento independa de autorização orçamentária; B era o ativo financeiro (análise enxuta do lote R2 da /revisao S1)
+> **Explicação do Tutor:**
+> Na Lei 4.320, financeiro × permanente se decide pela ==autorização==: financeiro independe, permanente depende (legislativa). Antes de olhar o critério, confira o **objeto**: ==crédito e numerário é Ativo==, ==dívida é Passivo==. A FCC acerta o critério e troca o lado.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Grupo | Objeto | Critério |
+> > | --- | --- | --- |
+> > | Ativo Financeiro | créditos, valores realizáveis e numerário | independe de autorização orçamentária |
+> > | Ativo Permanente | bens, créditos e valores | mobilização ou alienação depende de autorização legislativa |
+> > | Passivo Financeiro | dívidas fundadas e outras | pagamento independe de autorização orçamentária |
+> > | Passivo Permanente | dívidas fundadas e outras | amortização ou resgate depende de autorização legislativa |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#- BP]] — MATERIAS/P2 - CASP.md:2644-2647 · Lei 4.320/64, art. 105, §§ 1º a 4º
+
 ### 04/12
 
 > [!question]- 04/12/2026 · P2 - CASP · Passivo Financeiro independe de autorização orçamentária; Permanente depende (análise enxuta do lote R2 da /revisao)

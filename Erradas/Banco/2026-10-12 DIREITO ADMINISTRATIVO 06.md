@@ -19,7 +19,7 @@ causa: ""
 nivel: ""
 lote: "D5"
 situacao: ainda errando
-volta_em: 2026-11-16
+volta_em: 2026-12-07
 erros_heading: 7
 ---
 # dispensa por valor: R$ 100.000 (inciso I) × R$ 50.000 (inciso II)

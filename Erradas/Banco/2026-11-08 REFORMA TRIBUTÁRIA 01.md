@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "intermediário"
 lote: "R4"
-situacao: acertou depois
-volta_em: 2026-11-15
+situacao: dominado
+volta_em: 2026-12-13
 erros_heading: 17
 ---
 # crédito do ativo imobilizado, sem programa de conformidade: 60 dias
