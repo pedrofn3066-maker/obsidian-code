@@ -646,6 +646,116 @@ status: esqueleto
 
 - **Ponte:** o valor fixo mensal do MEI (5% do salário mínimo) e o Anexo IV em [[P2 - Direito Previdenciário#MEI, Simples Nacional (CPP e Anexo IV), Entidades Beneficentes (EBAS) e Empregador Doméstico (LC 123/2006; LC 150/2015; Lei 8.212/1991, art. 24)]] · os prazos de recolhimento em [[P2 - Direito Previdenciário#Prazos de recolhimento, antecipação × prorrogação, recolhimento trimestral e valor mínimo (Lei 8.212/1991, art. 30; Lei 14.438/2022)]].
 
+### Segurado especial: quem é, regime de economia familiar e os limites de 120 (Lei 8.212/1991, art. 12, VII e §§ 1º, 7º, 8º e 12)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito (`Lei 8.212, art. 12, VII`):** pessoa física **residente no imóvel rural ou em aglomerado urbano ou rural próximo** que, **individualmente ou em regime de economia familiar**, ainda que com o **auxílio eventual de terceiros** a título de mútua colaboração, atua como:
+  - **(a) Produtor** — proprietário, usufrutuário, possuidor, assentado, parceiro ou meeiro **outorgados**, comodatário ou arrendatário rurais — que explore: (1) atividade **agropecuária** em área de <mark>até 4 módulos fiscais</mark> (contínua ou não); ou (2) atividade de **seringueiro ou extrativista vegetal** (Lei 9.985/2000), como principal meio de vida, <mark>sem limite de área</mark>.
+  - **(b) Pescador artesanal** ou assemelhado, que faça da pesca **profissão habitual ou principal meio de vida**. Pescador artesanal é o que **não usa embarcação** ou usa embarcação de **pequeno porte** (arqueação bruta até 20, Lei 11.959/2009, `só pelo PDF`, p. 56); acima disso, em parceria, é contribuinte individual (`RPS, art. 9º, § 15, XI`). **Assemelhados:** quem faz e conserta artes e petrechos de pesca, repara embarcação pequena ou processa o pescado, o mariscador, o caranguejeiro, o catador de algas (`RPS, art. 9º, § 14-A`; exemplos `só pelo PDF`).
+  - **(c) Cônjuge ou companheiro** e **filho maior de 16 anos** (ou equiparado) dos anteriores, que **comprovadamente trabalhem com o grupo familiar**, com **participação ativa** nas atividades rurais (§ 7º). O cônjuge do produtor rural que **não** é segurado especial (contribuinte individual) também é **contribuinte individual** (§ 12).
+- **Regime de economia familiar (§ 1º):** o trabalho dos membros é **indispensável à subsistência** e ao desenvolvimento do núcleo, em mútua dependência e colaboração, <mark>sem empregados permanentes</mark>.
+- **Contratação permitida (§ 8º):** **empregados por prazo determinado** ou **trabalhador eventual** (CI, art. 12, V, "g"), à razão de <mark>no máximo 120 pessoas/dia no ano civil</mark> (1º/1 a 31/12), corridos ou intercalados, ou tempo equivalente em horas; não conta o afastamento por auxílio-doença. *Exemplo do PDF (p. 53–54):* 3 trabalhadores por 40 dias, ou 6 por 20 dias, ou qualquer combinação que some **120 diárias** no ano. Passou do limite → vira **contribuinte individual** (a partir do 1º dia do mês seguinte, § 11, II, "a").
+- **Turismo:** explorar a propriedade com atividade turística, **inclusive hospedagem**, por <mark>até 120 dias ao ano</mark> não descaracteriza (§ 9º, II).
+- **Por que "especial" (`só pelo PDF`, p. 52):** contribui com alíquota reduzida sobre a **receita da comercialização** da produção; a **carência** se conta em **meses de atividade rural**, ainda que descontínua, e não em contribuições (`Lei 8.213, art. 39, I`); para ter benefício acima do mínimo ou aposentadoria por tempo, precisa contribuir **facultativamente**.
+
+> [!quote]- Texto literal: Lei 8.212/1991, art. 12, VII e §§ 1º, 7º e 8º (Planalto, vigente)
+> VII – como segurado especial: a pessoa física residente no imóvel rural ou em aglomerado urbano ou rural próximo a ele que, individualmente ou em regime de economia familiar, ainda que com o auxílio eventual de terceiros a título de mútua colaboração, na condição de: (Redação dada pela Lei nº 11.718, de 2008).
+> a) produtor, seja proprietário, usufrutuário, possuidor, assentado, parceiro ou meeiro outorgados, comodatário ou arrendatário rurais, que explore atividade: (Incluído pela Lei nº 11.718, de 2008).
+> 1. agropecuária em área de até 4 (quatro) módulos fiscais; ou (Incluído pela Lei nº 11.718, de 2008).
+> 2. de seringueiro ou extrativista vegetal que exerça suas atividades nos termos do inciso XII do caput do art. 2º da Lei nº 9.985, de 18 de julho de 2000, e faça dessas atividades o principal meio de vida; (Incluído pela Lei nº 11.718, de 2008).
+> b) pescador artesanal ou a este assemelhado, que faça da pesca profissão habitual ou principal meio de vida; e (Incluído pela Lei nº 11.718, de 2008).
+> c) cônjuge ou companheiro, bem como filho maior de 16 (dezesseis) anos de idade ou a este equiparado, do segurado de que tratam as alíneas a e b deste inciso, que, comprovadamente, trabalhem com o grupo familiar respectivo. (Incluído pela Lei nº 11.718, de 2008).
+> (...)
+> § 1º Entende-se como regime de economia familiar a atividade em que o trabalho dos membros da família é indispensável à própria subsistência e ao desenvolvimento socioeconômico do núcleo familiar e é exercido em condições de mútua dependência e colaboração, sem a utilização de empregados permanentes. (Redação dada pela Lei nº 11.718, de 2008).
+> (...)
+> § 7º Para serem considerados segurados especiais, o cônjuge ou companheiro e os filhos maiores de 16 (dezesseis) anos ou os a estes equiparados deverão ter participação ativa nas atividades rurais do grupo familiar. (Incluído pela Lei nº 11.718, de 2008).
+> § 8º O grupo familiar poderá utilizar-se de empregados contratados por prazo determinado ou trabalhador de que trata a alínea g do inciso V do caput deste artigo, à razão de no máximo 120 (cento e vinte) pessoas por dia no ano civil, em períodos corridos ou intercalados ou, ainda, por tempo equivalente em horas de trabalho, não sendo computado nesse prazo o período de afastamento em decorrência da percepção de auxílio-doença. (Redação dada pela Lei nº 12.873, de 2013)
+
+### Segurado especial: o que não descaracteriza, rendas permitidas, exclusão e comprovação pelo CNIS (Lei 8.212/1991, art. 12, §§ 9º a 11, 13 e 14; Lei 8.213/1991, arts. 38-A e 38-B)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Não descaracteriza a condição (`Lei 8.212, art. 12, § 9º`):**
+  1. **outorga**, por contrato **escrito** de parceria, meação ou comodato, de <mark>até 50%</mark> do imóvel de até 4 módulos, se outorgante e outorgado continuarem na atividade;
+  2. **turismo** rural, inclusive hospedagem, por até **120 dias ao ano**;
+  3. **previdência complementar** de entidade **classista**, em razão da condição de trabalhador ou produtor rural;
+  4. ser beneficiário (ou ter alguém no grupo beneficiário) de **programa assistencial oficial**;
+  5. **beneficiamento ou industrialização artesanal** pelo próprio grupo (art. 25, § 11);
+  6. **associação**, <mark>exceto em cooperativa de trabalho</mark>, a cooperativa com atuação ligada às atividades rurais (redação da **Lei 15.072/2024**);
+  7. a **incidência de IPI** sobre o produto, no caso da microempresa do § 14;
+  8. participação em programas de **pagamento por serviços ambientais** (Lei 14.119/2021).
+- **Outra fonte de renda exclui, salvo (`§ 10`):** (I) **pensão por morte, auxílio-acidente ou auxílio-reclusão** até o valor do **menor benefício** de prestação continuada; (II) benefício da **previdência complementar classista**; (III) **atividade remunerada** por até <mark>120 dias</mark>, corridos ou intercalados, no ano civil; (IV) **dirigente sindical** de trabalhadores **rurais**; (V) mandato de **vereador** do município onde desenvolve a atividade rural, ou atividade remunerada, **sem dedicação exclusiva**, derivada de mandato eletivo em **cooperativa** ligada à atividade rural (exceto de trabalho) (Lei 15.072/2024); (VI) a **parceria ou meação** do § 9º, I; (VII) **artesanato** com matéria-prima do grupo, com renda mensal até o **menor benefício**; (VIII) atividade **artística** abaixo do **menor benefício**.
+  - Nos casos dos incisos **III e V** e do **§ 14**, a contribuição sobre essas atividades **continua devida** (§ 13).
+- **Microempresa rural (`§ 14`):** participar de sociedade ou ser empresário individual ou titular de EIRELI de objeto **agrícola, agroindustrial ou agroturístico**, enquadrada como **microempresa**, **não exclui**, desde que mantida a atividade rural, a PJ tenha **só segurados de igual natureza** e fique no **mesmo município ou em município limítrofe**.
+- **Exclusão da categoria (`§ 11`):**
+
+| Fato | Exclusão a contar de |
+| --- | --- |
+| deixar de cumprir os requisitos do inciso VII ou passar dos limites da outorga (§ 9º, I) | **1º dia do mês** do fato |
+| enquadrar-se em outra categoria de segurado obrigatório (ressalvados os §§ 10, III, V, VII e VIII, e 14) | **1º dia do mês** do fato |
+| tornar-se segurado obrigatório de **outro regime** | **1º dia do mês** do fato |
+| participar de sociedade ou empresa **fora** das condições do § 14 | **1º dia do mês** do fato |
+| exceder **120 pessoas/dia** (§ 8º), **120 dias** de atividade remunerada (§ 10, III) ou **120 dias** de hospedagem (§ 9º, II) | **1º dia do mês seguinte** |
+
+- **Comprovação da atividade (`Lei 8.213, arts. 38-A e 38-B`, redação da Lei 13.846/2019):**
+  - Cadastro dos segurados especiais **no CNIS**, com **atualização anual até 30 de junho do ano seguinte** (art. 38-A, § 4º).
+  - **A partir de 1º/1/2023**, a condição e o exercício da atividade se provam <mark>exclusivamente pelo cadastro</mark> (art. 38-B, § 1º). **Antes** dessa data, por **autodeclaração ratificada** por entidades públicas credenciadas (§ 2º). Havendo divergência com outras bases, o INSS pode exigir os documentos do art. 106 (§ 4º).
+  - **Prazo de 5 anos:** é **vedada** a atualização depois de 5 anos contados de 30/6 (art. 38-A, § 5º); passado esse prazo, o período só conta se houve **comercialização e recolhimento em época própria** (§ 6º).
+  - O PDF (p. 70–71) acrescenta que a prova exclusiva pelo CNIS dependeria de cobertura mínima de **50%** dos segurados especiais no cadastro, apurada pela PNAD (`só pelo PDF`).
+- ⚠️ **Divergências do PDF:**
+  - **§ 9º, VI e § 10, V:** o PDF (p. 58) traz a redação antiga ("cooperativa agropecuária ou de crédito rural"; "dirigente de cooperativa rural constituída exclusivamente por segurados especiais"). A **Lei 15.072/2024** trocou por cooperativa ligada à atividade rural, **exceto de trabalho**, e pelo mandato **sem dedicação exclusiva**.
+  - **§ 9º, VIII:** a lista do PDF não traz o **pagamento por serviços ambientais** (Lei 14.119/2021).
+  - **Atualização do CNIS:** o PDF (p. 71) diz que, sem atualizar até 30 de junho, a atividade só conta com recolhimento em época própria. Pela lei, essa consequência vem **depois dos 5 anos** do § 5º do art. 38-A.
+
+> [!quote]- Texto literal: Lei 8.212/1991, art. 12, § 9º, VI e VIII, § 10, caput e III, § 11 e § 14; Lei 8.213/1991, arts. 38-A, §§ 4º a 6º, e 38-B, §§ 1º e 2º (Planalto, vigente)
+> **Lei 8.212/1991, art. 12**
+> § 9º Não descaracteriza a condição de segurado especial: (Incluído pela Lei nº 11.718, de 2008).
+> (...)
+> VI - a associação, exceto em cooperativa de trabalho, conforme regulamento: (Redação dada pela Lei nº 15.072, de 2024)
+> a) em cooperativa que tenha atuação vinculada às atividades previstas no inciso VII do caput deste artigo, conforme previsão em seu objeto social ou autorização da autoridade competente; (Incluído pela Lei nº 15.072, de 2024)
+> (...)
+> VIII - a participação em programas e ações de pagamento por serviços ambientais. (Incluído pela Lei nº 14.119, de 2021)
+> § 10. Não é segurado especial o membro de grupo familiar que possuir outra fonte de rendimento, exceto se decorrente de: (Incluído pela Lei nº 11.718, de 2008).
+> (...)
+> III - exercício de atividade remunerada em período não superior a 120 (cento e vinte) dias, corridos ou intercalados, no ano civil, observado o disposto no § 13 deste artigo; (Redação dada pela Lei nº 12.873, de 2013)
+> (...)
+> § 11. O segurado especial fica excluído dessa categoria: (Incluído pela Lei nº 11.718, de 2008).
+> I – a contar do primeiro dia do mês em que: (Incluído pela Lei nº 11.718, de 2008).
+> a) deixar de satisfazer as condições estabelecidas no inciso VII do caput deste artigo, sem prejuízo do disposto no art. 15 da Lei nº 8.213, de 24 de julho de 1991, ou exceder qualquer dos limites estabelecidos no inciso I do § 9º deste artigo; (Incluído pela Lei nº 11.718, de 2008).
+> b) enquadrar-se em qualquer outra categoria de segurado obrigatório do Regime Geral de Previdência Social, ressalvado o disposto nos incisos III, V, VII e VIII do § 10 e no § 14 deste artigo, sem prejuízo do disposto no art. 15 da Lei nº 8.213, de 24 de julho de 1991; (Redação dada pela Lei nº 12.873, de 2013)
+> c) tornar-se segurado obrigatório de outro regime previdenciário; e (Redação dada pela Lei nº 12.873, de 2013)
+> d) participar de sociedade empresária, de sociedade simples, como empresário individual ou como titular de empresa individual de responsabilidade limitada em desacordo com as limitações impostas pelo § 14 deste artigo; (Incluído pela Lei nº 12.873, de 2013)
+> II – a contar do primeiro dia do mês subseqüente ao da ocorrência, quando o grupo familiar a que pertence exceder o limite de: (Incluído pela Lei nº 11.718, de 2008).
+> a) utilização de trabalhadores nos termos do § 8º deste artigo; (Incluído pela Lei nº 11.718, de 2008).
+> b) dias em atividade remunerada estabelecidos no inciso III do § 10 deste artigo; e (Incluído pela Lei nº 11.718, de 2008).
+> c) dias de hospedagem a que se refere o inciso II do § 9º deste artigo. (Incluído pela Lei nº 11.718, de 2008).
+> (...)
+> § 14. A participação do segurado especial em sociedade empresária, em sociedade simples, como empresário individual ou como titular de empresa individual de responsabilidade limitada de objeto ou âmbito agrícola, agroindustrial ou agroturístico, considerada microempresa nos termos da Lei Complementar nº 123, de 14 de dezembro de 2006, não o exclui de tal categoria previdenciária, desde que, mantido o exercício da sua atividade rural na forma do inciso VII do caput e do § 1º, a pessoa jurídica componha-se apenas de segurados de igual natureza e sedie-se no mesmo Município ou em Município limítrofe àquele em que eles desenvolvam suas atividades. (Incluído pela Lei nº 12.873, de 2013)
+>
+> **Lei 8.213/1991**
+> Art. 38-A, § 4º A atualização anual de que trata o § 1º deste artigo será feita até 30 de junho do ano subsequente. (Incluído pela Lei nº 13.846, de 2019)
+> § 5º É vedada a atualização de que trata o § 1º deste artigo após o prazo de 5 (cinco) anos, contado da data estabelecida no § 4º deste artigo. (Incluído pela Lei nº 13.846, de 2019)
+> § 6º Decorrido o prazo de 5 (cinco) anos de que trata o § 5º deste artigo, o segurado especial só poderá computar o período de trabalho rural se efetuados em época própria a comercialização da produção e o recolhimento da contribuição prevista no art. 25 da Lei nº 8.212, de 24 de julho de 1991. (Incluído pela Lei nº 13.846, de 2019)
+> Art. 38-B, § 1º A partir de 1º de janeiro de 2023, a comprovação da condição e do exercício da atividade rural do segurado especial ocorrerá, exclusivamente, pelas informações constantes do cadastro a que se refere o art. 38-A desta Lei. (Incluído pela Lei nº 13.846, de 2019)
+> § 2º Para o período anterior a 1º de janeiro de 2023, o segurado especial comprovará o tempo de exercício da atividade rural por meio de autodeclaração ratificada por entidades públicas credenciadas, nos termos do art. 13 da Lei nº 12.188, de 11 de janeiro de 2010, e por outros órgãos públicos, na forma prevista no regulamento. (Incluído pela Lei nº 13.846, de 2019)
+
+> [!tip]- Lupa didática — os números do segurado especial
+> **Ideia em uma frase:** a família trabalha a terra (ou pesca) por conta própria, **pequena** e **sem empregados permanentes**; quase todo limite da lei é **4**, **16**, **50%** ou **120**.
+>
+> | Número | Regra |
+> | --- | --- |
+> | **4 módulos fiscais** | teto da área agropecuária (o extrativista não tem teto) |
+> | **16 anos** | idade mínima do filho ou equiparado que trabalha com o grupo |
+> | **50%** | parte do imóvel que pode ser cedida em parceria, meação ou comodato |
+> | **120 pessoas/dia** | contratação temporária no **ano civil** |
+> | **120 dias** | turismo com hospedagem, por ano |
+> | **120 dias** | atividade remunerada fora, no ano civil |
+> | **menor benefício** | teto da pensão/auxílio, do artesanato e da arte que não excluem |
+> | **1º dia do mês × mês seguinte** | perde os requisitos → mês do fato; passa de um dos **120** → mês **seguinte** |
+>
+> **Erros clássicos:** exigir limite de área do **seringueiro** ou extrativista; admitir **empregado permanente**; contar os 120 em ano **corrido** (é ano **civil**); achar que o **garimpeiro** pode ser segurado especial (nunca; é CI).
+
+- **Ponte:** quem sai do segurado especial vira **contribuinte individual rural** em [[P2 - Direito Previdenciário#Contribuinte individual: rural, garimpeiro, religioso, empresários e sócios, eventual, autônomo, cooperados e lista exemplificativa (Lei 8.212/1991, art. 12, V; RPS, art. 9º, V e § 15)]] · a contribuição sobre a comercialização (1,2% + 0,1%) em [[P2 - Direito Previdenciário#Contribuições patronais substitutivas e diferenciadas: Produtor Rural (PF e PJ), Agroindústria, Futebol Profissional e CPRB (Lei 8.212/1991, arts. 22, § 6º, 22-A e 25; Lei 8.870/1994; Lei 12.546/2011)]] · a inscrição post mortem só do segurado especial em [[P2 - Direito Previdenciário#Inscrição no RGPS: quem inscreve cada segurado, CNIS, inscrição post mortem e dependente (RPS, arts. 18, 19 e 22; Lei 8.213/1991, art. 17)]].
+
 ## Empresa e empregador doméstico
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 3]
 - Ficha RFB/FGV (`parcial`): [[05 - Empresa, Empregador Doméstico e Financiamento da Seguridade Social (GILRAT, FAP, CPRB, EBAS)]]

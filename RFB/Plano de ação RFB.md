@@ -18,7 +18,7 @@ Fichas por disciplina (`status: fichado` / total em `RFB/<disciplina>/`): **33 d
 | Legislação Tributária Federal | 8 | 10/10 | ✅ nota escrita (188 `###`); só pendências de fonte oficial |
 | Legislação Aduaneira | 10 | 7/7 | ✅ nota escrita (128 `###`); só pendências de fonte oficial |
 | Comércio Internacional | 8 | 12/12 | ✅ nota escrita (95 `###`); capítulo 5 ausente no pacote |
-| Direito Previdenciário | 8 | 3/8 | em andamento: 01, 05 e 07 fichadas; **04 `parcial`** (lotes A, B e C de 6 gravados em 06/12); faltam 06, 02, 03 e 08 |
+| Direito Previdenciário | 8 | 3/8 | em andamento: 01, 05 e 07 fichadas; **04 `parcial`** (lotes A a D de 6 gravados em 06/12); faltam 06, 02, 03 e 08 |
 | Direito Tributário | 10 | 1/12 | só a 01 (PAF); próximas 02 (crimes) e 03 (impostos da União) |
 | Língua Inglesa | 8 | 0/7 | **nota ainda em esqueleto** |
 | Reforma Tributária / LTC | (em Tributário) | 0/5 | lacunas: regimes aduaneiros especiais/ZPE e Imposto Seletivo |
