@@ -2012,6 +2012,15 @@ Três isenções clássicas na alienação de bens/direitos e imóveis (p. 21–
 > - [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q35]]: questão oficial da AFRFB 2023 resolvida diretamente pelo limite de R$ 35.000,00 mensais.
 > - [[P2 - Legislação Tributária Federal#IRPF: sociedade conjugal, união estável, separação de fato e dissolução (RIR/2018, arts. 5º a 8º)]]: aqui surge uma rara diferença prática entre casamento (teto único de R$ 35 mil) e união estável (teto por companheiro na IN 599/2005).
 
+
+> [!example]- Cobrado em prova: inéditas do PDF 12 (mercado financeiro, só pelo PDF)
+> - Come-cotas tributa pela **menor** alíquota de cada tipo de fundo, não pela maior (p. 70).
+> - Debêntures de SPE de infraestrutura: PF tem alíquota zero, mas a PJ, **inclusive a do Simples**, paga 15% (RIR, art. 792, II; p. 70–71).
+> - Letras hipotecárias, CRI e LCI: isentos na fonte e na declaração da PF (certo, p. 71).
+> - FIA: só no resgate, a 15% (IN RFB 1.585/2015, art. 18, certo); FMP-FGTS: também no retorno ao FGTS, não só no resgate (errado, p. 72–73).
+> - FII: 20% na alienação ou no resgate de cotas, **inclusive** para PJ isenta (IN RFB 1.585/2015, art. 37, certo, p. 73).
+> - CPR com liquidação financeira negociada no mercado: isenta na fonte **e** na declaração (errado dizer "unicamente na fonte", p. 73–74).
+> - Day-trade: o IRRF é **antecipação** para a PJ do real, presumido ou arbitrado; definitivo só para PF, PJ isenta e Simples (p. 74).
 ### IRPF: demais rendimentos isentos e remessas ao exterior (RIR/2018, art. 35, VII; Lei 9.249/1995, art. 22)
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -3199,14 +3208,14 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 
 ## IRPJ
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-- Fichas RFB/FGV: [[04 - IRPJ - Contribuintes, Lucro Real, Presumido e Arbitrado]] (`fichado` em 06/12/2026, PDFs 9 a 11) · [[05 - IRPJ - Preço de Transferência, MEP, Lucros no Exterior, Ganho de Capital e Reorganizações]] (`nao-lido`)
+- Fichas RFB/FGV: [[04 - IRPJ - Contribuintes, Lucro Real, Presumido e Arbitrado]] (`fichado` em 06/12/2026, PDFs 9 a 11) · [[05 - IRPJ - Preço de Transferência, MEP, Lucros no Exterior, Ganho de Capital e Reorganizações]] (`fichado` em 06/12/2026, PDF 12)
 
 > [!info]- Fonte do bloco
-> **Lastro:** *IRPJ – Parte 1* (`9. IRPJ – Parte 1.pdf`, 56 págs., gravado em 06/12/2026) e *IRPJ – Parte 2* (`10. IRPJ – Parte 2.pdf`, 124 págs., lotes A, p. 3–42, e B, p. 42–98, gravados em 06/12/2026), Estratégia, Prof. Fábio Dutra, páginas citadas (nos headings do PDF 10, as páginas são as dele). *IRPJ – Parte 3* (`11. IRPJ – Parte 3.pdf`, 64 págs., lotes A, p. 3–20, B, p. 20–42, e C, questões das p. 42–64, gravados em 06/12/2026).
-> **Texto literal:** **RIR/2018 (Decreto 9.580/2018)** (arts. 158 a 162, 167, 174, 178 a 203, 505, 831 e 861) e **LC 214/2025** (art. 59, § 5º, na redação da LC 227/2026); do PDF 10, **RIR/2018** (arts. 209, 210, 217, 232, 257 a 261, 285, 311 a 324, 330 a 332, 336, 337, 480, 484, 499, 503, 579 a 585, 623, 624, 730, 901 e 902; do lote B, 208, 218 a 222, 227, 262, 264, 265, 271, 274, 275, 277, 278, 284, 286, 287, 301 a 310, 339 a 344, 347, 352 a 355, 357, 361, 362, 368 a 376, 380, 382 a 387, 397 a 410, 412, 413, 415, 416, 526 a 532, 566, 567 e 1.025) e **Lei 9.249/1995** (arts. 21 e 9º, §§ 2º e 8º, nas redações da LC 224/2025 e da Lei 14.789/2023), conferidos na redação vigente do Planalto em 06/12/2026 (cópias em `.vault-meta/leis/`). Do PDF 11: **RIR/2018** (arts. 228, 293 a 300, 465, 537 a 539, 546, 547, 556, 578, 587 a 595, 599, 600, 602 a 611, 613, 625, 626, 628, 630 a 632, 638, 640 a 642, 645 a 649, 651 e 670 a 676), **DL 1.598/1977** (art. 19), **Lei 9.532/1997** (art. 10), **LC 224/2025** (art. 4º, §§ 4º e 5º, e art. 14), **LC 239/2026** (art. 15) e **LC 222/2025** (arts. 9º e 23), lidos no Planalto em 06/12/2026.
-> **Só pelo PDF (sem conferência direta na fonte oficial):** IN RFB 2.119/2022 (SCP no CNPJ), Lei 11.196/2005 (art. 129), Lei 11.128/2005 na redação da Lei 14.350/2022 (Prouni), Lei 14.286/2021 (art. 189, II), IN SRF 588/2005 (art. 17), IN SRF 333/2003, ADN Cosit 4/1999 e o entendimento do STF sobre estatal prestadora de serviço público; do PDF 10, ADI SRF 5/2001 (exportação × lucro do exterior) e IN RFB 1.700/2017 (art. 205, § 5º, separação do prejuízo não operacional); do lote B, IN RFB 1.700/2017 (art. 47, balancetes), IN RFB 2.004/2021 (ECF), a revogação da base legal dos arts. 363 a 365 do RIR pela Lei 14.596/2023 e as faixas de 2014 da Lei 9.430/1996, art. 9º (conferidas só no RIR, art. 347). Do PDF 11: IN RFB 2.305/2025 (art. 15, limite trimestral da LC 224), IN RFB 1.700/2017 (art. 226, hipóteses de arbitramento com FCONT e ECF), Lei 9.069/1995 (arts. 59 e 60), Lei 14.753/2023 (prazo de 2028 da SUDENE e da SUDAM), Lei 15.132/2025 (audiovisual até 2029; limite de 1% no investimento), Leis 12.715/2012 e 14.564/2023 (Pronon e Pronas até 2026), Lei 11.770/2008 e Decreto 10.854/2021 (PAT).
+> **Lastro:** *IRPJ – Parte 1* (`9. IRPJ – Parte 1.pdf`, 56 págs., gravado em 06/12/2026) e *IRPJ – Parte 2* (`10. IRPJ – Parte 2.pdf`, 124 págs., lotes A, p. 3–42, e B, p. 42–98, gravados em 06/12/2026), Estratégia, Prof. Fábio Dutra, páginas citadas (nos headings do PDF 10, as páginas são as dele). *IRPJ – Parte 3* (`11. IRPJ – Parte 3.pdf`, 64 págs., lotes A, p. 3–20, B, p. 20–42, e C, questões das p. 42–64, gravados em 06/12/2026). *IRPJ – Parte 4* (`12. IRPJ – Parte 4.pdf`, 79 págs., lotes A, preços de transferência, p. 3–32, B, MEP, exterior, ganho de capital, rural e reorganizações, p. 32–57, e C, questões das p. 57–77, gravados em 06/12/2026).
+> **Texto literal:** **RIR/2018 (Decreto 9.580/2018)** (arts. 158 a 162, 167, 174, 178 a 203, 505, 831 e 861) e **LC 214/2025** (art. 59, § 5º, na redação da LC 227/2026); do PDF 10, **RIR/2018** (arts. 209, 210, 217, 232, 257 a 261, 285, 311 a 324, 330 a 332, 336, 337, 480, 484, 499, 503, 579 a 585, 623, 624, 730, 901 e 902; do lote B, 208, 218 a 222, 227, 262, 264, 265, 271, 274, 275, 277, 278, 284, 286, 287, 301 a 310, 339 a 344, 347, 352 a 355, 357, 361, 362, 368 a 376, 380, 382 a 387, 397 a 410, 412, 413, 415, 416, 526 a 532, 566, 567 e 1.025) e **Lei 9.249/1995** (arts. 21 e 9º, §§ 2º e 8º, nas redações da LC 224/2025 e da Lei 14.789/2023), conferidos na redação vigente do Planalto em 06/12/2026 (cópias em `.vault-meta/leis/`). Do PDF 11: **RIR/2018** (arts. 228, 293 a 300, 465, 537 a 539, 546, 547, 556, 578, 587 a 595, 599, 600, 602 a 611, 613, 625, 626, 628, 630 a 632, 638, 640 a 642, 645 a 649, 651 e 670 a 676), **DL 1.598/1977** (art. 19), **Lei 9.532/1997** (art. 10), **LC 224/2025** (art. 4º, §§ 4º e 5º, e art. 14), **LC 239/2026** (art. 15) e **LC 222/2025** (arts. 9º e 23), lidos no Planalto em 06/12/2026. Do PDF 12: **Lei 14.596/2023** (arts. 1º a 19, 23, 25 a 28, 34, 35 e 45 a 47), **Lei 12.973/2014** (arts. 76 a 83, 87 e 90 a 92, na redação da Lei 15.079/2024; arts. 13, 14 e 22 consultados), **Lei 9.430/1996** (arts. 24 e 24-A, na redação da Lei 14.596) e **RIR/2018** (arts. 325, 420 a 422, 425, 426, 431 a 435, 446, 477, 501 a 503, 507 a 509 e 583), baixados do Planalto em 06/12/2026 (`.vault-meta/leis/`).
+> **Só pelo PDF (sem conferência direta na fonte oficial):** IN RFB 2.119/2022 (SCP no CNPJ), Lei 11.196/2005 (art. 129), Lei 11.128/2005 na redação da Lei 14.350/2022 (Prouni), Lei 14.286/2021 (art. 189, II), IN SRF 588/2005 (art. 17), IN SRF 333/2003, ADN Cosit 4/1999 e o entendimento do STF sobre estatal prestadora de serviço público; do PDF 10, ADI SRF 5/2001 (exportação × lucro do exterior) e IN RFB 1.700/2017 (art. 205, § 5º, separação do prejuízo não operacional); do lote B, IN RFB 1.700/2017 (art. 47, balancetes), IN RFB 2.004/2021 (ECF), a revogação da base legal dos arts. 363 a 365 do RIR pela Lei 14.596/2023 e as faixas de 2014 da Lei 9.430/1996, art. 9º (conferidas só no RIR, art. 347). Do PDF 11: IN RFB 2.305/2025 (art. 15, limite trimestral da LC 224), IN RFB 1.700/2017 (art. 226, hipóteses de arbitramento com FCONT e ECF), Lei 9.069/1995 (arts. 59 e 60), Lei 14.753/2023 (prazo de 2028 da SUDENE e da SUDAM), Lei 15.132/2025 (audiovisual até 2029; limite de 1% no investimento), Leis 12.715/2012 e 14.564/2023 (Pronon e Pronas até 2026), Lei 11.770/2008 e Decreto 10.854/2021 (PAT). Do PDF 12: IN RFB 2.161/2023 (exemplos de transação controlada, combinação de métodos, registro de *commodities* até o dia 10, parte testada menos complexa, condições do ajuste compensatório, Arquivo Global e Local e dispensa abaixo de R$ 15 mi), IN RFB 1.681/2016 (País a País), IN SRF 213/2002 (art. 4º, prejuízos no exterior), IN RFB 1.585/2015 e RIR, art. 792 (inéditas de mercado financeiro).
 
-> [!example]- Cobrado em prova (PDFs 9, 10 e 11)
+> [!example]- Cobrado em prova (PDFs 9 a 12)
 > - **CESPE 2022, PGE-RJ — Analista Contábil (p. 39–40):** "todos os empresários individuais são contribuintes do IRPF" → errado: o empresário constituído como empresa individual é equiparado a PJ e paga IRPJ (RIR, arts. 158 e 162) → [[#IRPJ: contribuintes, pessoas jurídicas e equiparadas (RIR/2018, arts. 158 a 167)]].
 > - **IBADE 2021, CRM-AC — Contador (p. 40–41):** certa a D (empresas individuais equiparadas a PJ); erradas: excluir as subsidiárias das estatais (art. 158, § 3º), computar aluguéis do titular no lucro da empresa individual (art. 174, I), tratar condomínio de imóveis como sociedade em comum (art. 167) e estender a imunidade a quem recebe rendimentos da PJ imune (art. 178, p. u.).
 > - **Inéditas do PDF 9 (p. 8–9, 19–20, 23 e 38–39):** PJ de direito público não é contribuinte; PJ resultante da transformação é **contribuinte** quanto aos fatos posteriores; responde pelo excesso de poderes o diretor, não o sócio-quotista; responsabilidade do sócio da sociedade de pessoas por excesso de poderes é **pessoal**; domicílio com vários estabelecimentos é **à opção** (centralizador ou sede); filantrópica é **isenta**, não imune; FGC é isento.
@@ -3221,6 +3230,11 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > - **CESPE 2023, AGER-MT (PDF 11, p. 55–56):** 15% sobre o lucro real, presumido ou arbitrado, mais 10% sobre o que exceder R$ 20 mil × meses (gab. C) → [[#IRPJ: alíquota, adicional e lançamento (RIR/2018, arts. 623, 624, 901 e 902)]].
 > - **Inéditas do PDF 11 (p. 11–12, 20, 35–38 e 57–61):** acima de R$ 78 mi não há presumido; JCP recebido entra na base do presumido; a alíquota do presumido **não** varia por atividade (varia o percentual); não há PJ obrigada ao presumido; cooperativa de crédito não opta; presumido não apura anualmente; tributo não cumulativo de mero depositário fica fora da receita bruta; opção indevida pelo **real** não gera arbitramento; PJ do real também pode ser arbitrada; passivo fictício é omissão; receita omitida sem origem vai para o percentual **mais alto**; crime contra a ordem tributária tira **todos** os incentivos do ano; patrocínio audiovisual não é despesa; lucro da exploração exclui receita financeira líquida e participações; SUDENE incide sobre o lucro da exploração e os 10 anos contam da fruição; Empresa Cidadã não é despesa; incorporadora só herda incentivo a pedido → [[#IRPJ: lucro arbitrado — hipóteses e quem pode arbitrar (RIR/2018, arts. 602 a 604 e 611)]] · [[#IRPJ: lucro da exploração e incentivos regionais — SUDENE, SUDAM e ZPE (RIR/2018, arts. 626 a 640 e 676; DL 1.598/1977, art. 19)]] · [[#IRPJ: deduções do imposto devido — adicional intocável, PAT, Empresa Cidadã e fundos (RIR/2018, arts. 625 e 641 a 651)]] · [[#IRPJ: deduções por cultura, audiovisual, desporto e saúde (RIR/2018, arts. 537 a 539, 546, 547, 556 e 578; LC 222/2025, arts. 9º e 23)]] · [[#IRPJ: incentivos — transferência na incorporação, perda e restrição (RIR/2018, arts. 670 a 675)]].
 > - **Caso LOGAN (inédita, PDF 11, p. 61–63):** cálculo completo do presumido trimestral e do IRPJ a pagar (o PDF dá R$ 292.000,00 de imposto).
+> - **FGV 2023, RFB — Analista-Tributário (PDF 12, p. 59–60):** filial de "100% Lucros Ltda." em paraíso fiscal → certa a D: o lucro da filial é **disponibilizado na data do balanço** em que foi apurado (RIR, art. 446, § 3º). Erradas: territorialidade (o Brasil tributa a renda mundial), disponibilidade quando a matriz decide ou só com a remessa (regime da coligada do art. 81) e lucro tributado só no exterior → [[#IRPJ: lucros no exterior — regra geral, filiais e sucursais (RIR/2018, art. 446; Lei 9.532/1997, art. 1º)]].
+> - **FGV 2024, Câmara dos Deputados — Analista Legislativo, Tributação (PDF 12, p. 58–59):** lucro da exploração; só a II é certa (SUDENE), gab. A. A I é falsa porque a base é o lucro líquido **depois** da CSLL (RIR, art. 626, § 1º); a III é falsa porque as subvenções para investimento **são excluídas** (art. 626, IV; o PDF cita "parágrafo único") → [[#IRPJ: lucro da exploração e incentivos regionais — SUDENE, SUDAM e ZPE (RIR/2018, arts. 626 a 640 e 676; DL 1.598/1977, art. 19)]].
+> - **Inéditas do PDF 12, preços de transferência (p. 30–32 e 62–69):** coligadas são partes relacionadas (certo); controle comum dispensa os 20% (certo); MCL compara margem **bruta sobre custos**, não líquida (errado); comparável sem diferenças materiais (certo); arm's length é o padrão de partes não relacionadas, vale para *commodities*, gera ajuste da base e vale na importação e na exportação; mesmos sócios com **20%**, não 10%; cônjuge de diretor é parte relacionada; o método mais apropriado é o mais confiável (há outros métodos além dos cinco); transação controlada inclui relação **financeira** e não exige contrato escrito; ajuste para reduzir a base não é permitido "em qualquer situação" → [[#IRPJ: preços de transferência — partes relacionadas e transação controlada (Lei 14.596/2023, arts. 3º e 4º)]], [[#IRPJ: preços de transferência — métodos, commodities, parte testada e intervalo (Lei 14.596/2023, arts. 11 a 16)]], [[#IRPJ: preços de transferência — ajustes espontâneo, compensatório e primário (Lei 14.596/2023, arts. 17 e 18)]].
+> - **Inéditas do PDF 12, MEP e exterior (p. 37–38 e 60–77):** a equivalência de investida no Brasil **não** entra no lucro real (art. 426); coligada com influência significativa presumida em 20% do votante (certo); compra vantajosa só na alienação ou baixa (errado dizer na aquisição); variação do percentual de participação não entra (certo); filial e sucursal na data do balanço e controlada pelo lucro **antes** do IR sem variação cambial (certo); prejuízo da controlada **não** se compensa com lucro da controladora; equiparação exige 50% do capital **votante**, em conjunto com vinculadas, parentes até o **3º** grau (gab. C: a controlada ou coligada é vinculada); quem tem resultado no exterior **não** pode optar pelo presumido; pagamento proporcional com 12,5% no 1º ano (certo) → [[#IRPJ: investimentos avaliados pelo MEP — desdobramento do custo, ajustes e baixa (RIR/2018, arts. 420 a 426 e 507 a 509)]], [[#IRPJ: lucros de controladas no exterior — competência, consolidação, prejuízos e equiparação (Lei 12.973/2014, arts. 76 a 80 e 83; RIR/2018, arts. 447 a 451 e 454)]].
+> - **Inéditas do PDF 12, atividade rural (p. 69–70 e 75–76):** a PJ rural **não** tem alíquota diferenciada (art. 477); depreciação integral no ano da aquisição, salvo a terra nua (art. 325) → [[#IRPJ: atividade rural da pessoa jurídica (RIR/2018, arts. 325, 477 e 583)]].
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q36 (gab. D · oficial)
 > **Trecho usado:** [[#IRPJ: provisões, perdas no recebimento de créditos, tributos e multas (RIR/2018, arts. 339 a 352)]] (RIR/2018, art. 352, § 6º: a CSLL não é dedutível do lucro real)
@@ -5228,7 +5242,798 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 
 > [!info]- Ponte
 > - [[#IRPJ: lucro real anual — estimativas mensais e balancetes de suspensão ou redução (RIR/2018, arts. 208, 218 a 222 e 227)]]: as estimativas que se abatem no ajuste.
-> - [[05 - IRPJ - Preço de Transferência, MEP, Lucros no Exterior, Ganho de Capital e Reorganizações]]: lucros do exterior (ficha 05, ainda não lida).
+> - [[#IRPJ: resultados no exterior — imposto pago lá fora e pagamento na proporção da distribuição (Lei 12.973/2014, arts. 87, 90 a 92)]]: o imposto pago pela controlada no exterior (ficha 05).
+
+### IRPJ: preços de transferência — arm's length, alcance e vigência (Lei 14.596/2023, arts. 1º, 2º, 45 a 47; Lei 9.430/1996, arts. 24 e 24-A)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **O que a lei faz (art. 1º, p. 3–4):** regras de preços de transferência para o **IRPJ e a CSLL** (não para PIS/COFINS) das PJ domiciliadas no Brasil que realizem **transações controladas com partes relacionadas <mark>no exterior</mark>** (parágrafo único).
+- **Princípio arm's length (art. 2º, p. 3–4):** os termos e as condições da transação controlada serão os que **partes não relacionadas** estabeleceriam em **transações comparáveis**. Não pressupõe fraude nem intenção de transferir lucro: basta a divergência (p. 3).
+- **Fim das margens fixas (art. 46, VI, "a", p. 3):** a lei revogou os **arts. 18 a 23 da Lei 9.430/1996** (métodos com margens predeterminadas) a partir de **1º/1/2024**.
+- **Vigência (arts. 45 e 47):** obrigatória desde **1º/1/2024**; quem optou (opção **irretratável**, art. 45, § 1º) aplicou desde **1º/1/2023**.
+- **Extensão a partes não relacionadas (Lei 9.430, arts. 24 e 24-A, na redação da Lei 14.596; p. 7):**
+
+| Hipótese | Foco | Critério |
+| --- | --- | --- |
+| Regra geral | parte relacionada no exterior | Lei 14.596, art. 1º, p. u. |
+| País ou dependência com tributação favorecida (art. 24) | a **jurisdição inteira** | não tributa a renda ou alíquota máxima **inferior a 17%**; ou não dá acesso à composição societária e ao beneficiário efetivo (§ 4º) |
+| Regime fiscal privilegiado (art. 24-A) | um **regime específico** dentro da jurisdição | alíquota máxima < 17%, vantagem sem atividade substantiva, renda de fora não tributada ou < 17%, ou sigilo |
+
+- Nos dois casos o regime se aplica **ainda que a parte não seja relacionada**, e alcança também a pessoa **física** residente no Brasil.
+- ⚠️ O percentual era **20%** antes da Lei 14.596 (redação da Lei 11.727/2008); hoje é **17%**, e o Poder Executivo pode reduzi-lo ou restabelecê-lo (art. 24-B). A Lei 15.079/2024 incluiu o art. 24-C: a qualificação que decorra **só** da alíquota de 17% pode ser afastada para país que invista significativamente no Brasil.
+
+> [!quote]- Texto literal: Lei 14.596/2023, arts. 1º, 2º, 45 a 47 (Planalto, vigente)
+> Art. 1º Esta Lei dispõe sobre regras de preços de transferência relativas ao Imposto sobre a Renda das Pessoas Jurídicas (IRPJ) e à Contribuição Social sobre o Lucro Líquido (CSLL).
+> Parágrafo único. O disposto nesta Lei aplica-se na determinação da base de cálculo do IRPJ e da CSLL das pessoas jurídicas domiciliadas no Brasil que realizem transações controladas com partes relacionadas no exterior.
+>
+> Art. 2º Para fins de determinação da base de cálculo dos tributos de que trata o parágrafo único do art. 1º desta Lei, os termos e as condições de uma transação controlada serão estabelecidos de acordo com aqueles que seriam estabelecidos entre partes não relacionadas em transações comparáveis.
+>
+> Art. 45. O contribuinte poderá optar pela aplicação do disposto nos arts. 1º a 44 desta Lei a partir de 1º de janeiro de 2023.
+> § 1º A opção de que trata o caput será irretratável e acarretará a observância das disposições previstas nos arts. 1º a 44 e os efeitos do disposto no art. 46 desta Lei a partir de 1º de janeiro de 2023.
+> § 2º A Secretaria Especial da Receita Federal do Brasil estabelecerá a forma, o prazo e as condições da opção de que trata o caput deste artigo.
+>
+> Art. 46. Ficam revogados, a partir de 1º de janeiro de 2024, os seguintes dispositivos:
+> I – art. 74 da Lei nº 3.470, de 28 de novembro de 1958;
+> II – da Lei nº 4.131, de 3 de setembro de 1962:
+> a) art. 12; e
+> b) art. 13;
+> III – da Lei nº 4.506, de 30 de novembro de 1964:
+> a) art. 52; e
+> b) alíneas “d”, “e”, “f” e “g” do parágrafo único do art. 71;
+> IV – art. 6º do Decreto-Lei nº 1.730, de 17 de dezembro de 1979;
+> V – art. 50 da Lei nº 8.383, de 30 de dezembro de 1991;
+> VI – da Lei nº 9.430, de 27 de dezembro de 1996:
+> a) arts. 18 a 23; e
+> b) § 2º do art. 24;
+> VII – art. 45 da Lei nº 10.637, de 30 de dezembro de 2002;
+> VIII – art. 45 da Lei nº 10.833, de 29 de dezembro de 2003;
+> IX – da Lei nº 12.715, de 17 de setembro de 2012:
+> a) art. 49, na parte em que altera o art. 20 da Lei nº 9.430, de 27 de dezembro de 1996; e
+> b) arts. 50 e 51;
+> X – art. 5º da Lei nº 12.766, de 27 de dezembro de 2012; e
+> XI – art. 24 da Lei nº 14.286, de 29 de dezembro de 2021, na parte em que altera o art. 50 da Lei nº 8.383, de 30 de dezembro de 1991.
+>
+> Art. 47. Esta Lei entra em vigor em 1º de janeiro de 2024, exceto o art. 45, que entra em vigor na data de sua publicação.
+> Parágrafo único. Aos contribuintes que fizerem a opção prevista no art. 45 desta Lei, aplicam-se, a partir de 1º de janeiro de 2023:
+> I - os arts. 1º a 44; e
+> II - as revogações previstas no art. 46.
+
+> [!quote]- Texto literal: Lei 9.430/1996, arts. 24, caput e § 4º, e 24-A, caput e parágrafo único (Planalto, redação vigente)
+> Art. 24. As disposições previstas nos arts. 1º a 37 da lei decorrente da conversão da Medida Provisória nº 1.152, de 28 de dezembro de 2022, aplicam-se também às transações efetuadas por pessoa física ou jurídica residente ou domiciliada no Brasil com qualquer entidade, ainda que parte não relacionada, residente ou domiciliada em país que não tribute a renda ou que a tribute a alíquota máxima inferior a 17% (dezessete por cento). (Redação dada pela Lei nº 14.596, de 2023)
+> (...)
+> § 4º Considera-se também país ou dependência com tributação favorecida aquele cuja legislação não permita o acesso a informações relativas à composição societária de pessoas jurídicas, à sua titularidade ou à identificação do beneficiário efetivo de rendimentos atribuídos a não residentes. (Incluído pela Lei nº 11.727, de 2008)
+>
+> Art. 24-A. As disposições previstas nos arts. 1º a 37 da lei decorrente da conversão da Medida Provisória nº 1.152, de 28 de dezembro de 2022, aplicam-se também às transações efetuadas por pessoa física ou jurídica residente ou domiciliada no Brasil com qualquer entidade residente ou domiciliada no exterior que seja beneficiária de regime fiscal privilegiado, inclusive na hipótese de parte não relacionada. (Redação dada pela Lei nº 14.596, de 2023)
+> Parágrafo único. Para fins do disposto neste artigo, considera-se regime fiscal privilegiado aquele que apresentar, no mínimo, uma das seguintes características: (Redação dada pela Lei nº 14.596, de 2023)
+> I – não tribute a renda ou que o faça a alíquota máxima inferior a 17% (dezessete por cento); (Redação dada pela Lei nº 14.596, de 2023)
+> II – conceda vantagem de natureza fiscal a pessoa física ou jurídica não residente: (Incluído pela Lei nº 11.727, de 2008)
+> a) sem exigência de realização de atividade econômica substantiva no país ou dependência; (Incluído pela Lei nº 11.727, de 2008)
+> b) condicionada ao não exercício de atividade econômica substantiva no país ou dependência; (Incluído pela Lei nº 11.727, de 2008)
+> III – não tribute os rendimentos auferidos fora de seu território ou o faça a alíquota máxima inferior a 17% (dezessete por cento); (Redação dada pela Lei nº 14.596, de 2023)
+> IV – não permita o acesso a informações relativas à composição societária, titularidade de bens ou direitos ou às operações econômicas realizadas. (Incluído pela Lei nº 11.727, de 2008)
+
+> [!tip]- Lupa: o que mudou em 2024
+> **A ideia em uma frase:** antes a lei dava a margem pronta; agora manda comparar com o que fariam partes independentes.
+> **Passo a passo:** (1) Há transação entre partes relacionadas, com uma delas no exterior? (2) Ou há transação com entidade em paraíso fiscal ou regime privilegiado, mesmo sem relação? (3) Se sim, delineie a transação, compare e ajuste a base do IRPJ e da CSLL.
+> **O erro clássico:** achar que arm's length exige fraude; dizer que vale só para exportação ou só para importação (vale para qualquer relação comercial ou financeira); usar o limite antigo de 20%.
+
+> [!info]- Ponte
+> - [[#IRPF: transferência de domicílio, paraíso fiscal e domicílio de residentes no exterior (RIR/2018, arts. 28 a 32)]]: o mesmo conceito de tributação favorecida, do lado da pessoa física.
+> - [[#IRPJ: demais despesas dedutíveis, JCP e incentivos (RIR/2018, arts. 353 a 387, 566 e 567; Lei 9.249/1995, art. 9º)]]: o PDF 10 já avisava que a Lei 14.596 revogou a base dos limites de *royalties* dos arts. 363 a 365.
+
+### IRPJ: preços de transferência — partes relacionadas e transação controlada (Lei 14.596/2023, arts. 3º e 4º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Transação controlada (art. 3º, p. 6):** <mark>qualquer relação comercial ou financeira</mark> entre duas ou mais partes relacionadas, direta ou indireta, incluídos contratos ou arranjos **sob qualquer forma** e **série de transações** (não exige contrato escrito). Exemplos da IN RFB 2.161/2023, art. 3º, só pelo PDF: bens tangíveis e *commodities*, intangíveis, serviços, compartilhamento de custos, reestruturação, operações financeiras, transferência de participações, cessão ou licenciamento (p. 6).
+- **Partes relacionadas: cláusula geral + rol exemplificativo (art. 4º, p. 4–5):** são relacionadas quando uma estiver sujeita à **influência** da outra capaz de levar a termos diferentes dos de mercado (caput); o § 1º lista hipóteses "sem prejuízo de outras":
+
+| Inciso | Hipótese | Número |
+| --- | --- | --- |
+| I | controlador e controladas | — |
+| II | entidade e sua unidade de negócios tratada como contribuinte separado (matriz e filiais) | — |
+| III | coligadas (influência significativa, Lei 6.404, art. 243, §§ 1º, 4º e 5º; § 4º) | — |
+| IV | entidades das demonstrações consolidadas (ou que seriam incluídas se o controlador final negociasse capital em bolsa) | — |
+| V | uma tem direito a receber lucros ou ativos na liquidação da outra | **≥ 25%** |
+| VI | controle comum, **ou** o mesmo sócio com 20% ou mais do capital de cada uma | **controle comum: sem percentual**; sócio: **≥ 20%** |
+| VII | mesmos sócios, ou cônjuges, companheiros e parentes até o **3º grau**, com no mínimo 20% de cada uma | **≥ 20%** |
+| VIII | entidade e pessoa natural cônjuge, companheira ou parente até o 3º grau de conselheiro, diretor ou controlador | 3º grau |
+
+- **Entidade (§ 2º):** qualquer pessoa natural ou jurídica e arranjos sem personalidade jurídica.
+- **Relação de controle (§ 3º, p. 5–6):** (I) preponderância nas deliberações ou poder de eleger ou destituir a maioria dos administradores, inclusive por acordo de votos; (II) **mais de 50%** do capital social; ou (III) poder de administrar ou gerenciar as atividades.
+
+> [!quote]- Texto literal: Lei 14.596/2023, arts. 3º e 4º (Planalto, vigente)
+> Art. 3º Para fins do disposto nesta Lei, transação controlada compreende qualquer relação comercial ou financeira entre 2 (duas) ou mais partes relacionadas, estabelecida ou realizada de forma direta ou indireta, incluídos contratos ou arranjos sob qualquer forma e série de transações.
+>
+> Art. 4º Considera-se que as partes são relacionadas quando no mínimo uma delas estiver sujeita à influência, exercida direta ou indiretamente por outra parte, que possa levar ao estabelecimento de termos e de condições em suas transações que divirjam daqueles que seriam estabelecidos entre partes não relacionadas em transações comparáveis.
+> § 1º São consideradas partes relacionadas, sem prejuízo de outras hipóteses que se enquadrem no disposto no caput deste artigo:
+> I – o controlador e as suas controladas;
+> II – a entidade e a sua unidade de negócios, quando esta for tratada como contribuinte separado para fins de apuração de tributação sobre a renda, incluídas a matriz e as suas filiais;
+> III – as coligadas;
+> IV – as entidades incluídas nas demonstrações financeiras consolidadas ou que seriam incluídas caso o controlador final do grupo multinacional de que façam parte preparasse tais demonstrações se o seu capital fosse negociado nos mercados de valores mobiliários de sua jurisdição de residência;
+> V – as entidades, quando uma delas possuir o direito de receber, direta ou indiretamente, no mínimo 25% (vinte e cinco por cento) dos lucros da outra ou de seus ativos em caso de liquidação;
+> VI – as entidades que estiverem, direta ou indiretamente, sob controle comum ou em que o mesmo sócio, acionista ou titular detiver 20% (vinte por cento) ou mais do capital social de cada uma;
+> VII – as entidades em que os mesmos sócios ou acionistas, ou os seus cônjuges, companheiros, parentes, consanguíneos ou afins, até o terceiro grau, detiverem no mínimo 20% (vinte por cento) do capital social de cada uma; e
+> VIII – a entidade e a pessoa natural que for cônjuge, companheiro ou parente, consanguíneo ou afim, até o terceiro grau, de conselheiro, de diretor ou de controlador daquela entidade.
+> § 2º Para fins do disposto neste artigo, o termo entidade compreende qualquer pessoa, natural ou jurídica, e quaisquer arranjos contratuais ou legais desprovidos de personalidade jurídica.
+> § 3º Para fins do disposto no § 1º deste artigo, fica caracterizada a relação de controle quando uma entidade:
+> I – detiver, de forma direta ou indireta, isoladamente ou em conjunto com outras entidades, inclusive em função da existência de acordos de votos, direitos que lhe assegurem preponderância nas deliberações sociais ou o poder de eleger ou destituir a maioria dos administradores de outra entidade;
+> II – participar, direta ou indiretamente, de mais de 50% (cinquenta por cento) do capital social de outra entidade; ou
+> III – detiver ou exercer o poder de administrar ou gerenciar, de forma direta ou indireta, as atividades de outra entidade.
+> § 4º Para fins do disposto no inciso III do § 1º deste artigo, considera-se coligada a entidade que detenha influência significativa sobre outra entidade, conforme previsto nos §§ 1º, 4º e 5º do art. 243 da Lei nº 6.404, de 15 de dezembro de 1976.
+
+> [!warning]- Divergência do PDF
+> No inciso IV do § 1º, o PDF (p. 5) diz "que seriam incluídas nas condições previstas no inciso IV", frase truncada. A lei diz: "que seriam incluídas caso o controlador final do grupo multinacional de que façam parte preparasse tais demonstrações se o seu capital fosse negociado nos mercados de valores mobiliários de sua jurisdição de residência".
+
+> [!tip]- Lupa: 25, 20, 50 e 10
+> **A ideia em uma frase:** cada número mora num lugar diferente, e a banca troca um pelo outro.
+> **Passo a passo:** **25%** = direito aos lucros (PT, inciso V). **20%** = mesmo sócio ou mesma família no capital de cada uma (PT, VI e VII). **Mais de 50%** = controle (PT, § 3º, II) e equiparação à controladora no exterior (capital **votante**, Lei 12.973, art. 83). **10%** = vinculação para a equiparação à controladora (Lei 12.973, art. 83, p. u., III).
+> **O erro clássico:** exigir percentual no controle comum (inciso VI não exige); trocar 3º por 4º grau; trocar 20% por 10%.
+
+> [!info]- Ponte
+> - [[#IRPJ: lucros de controladas no exterior — competência, consolidação, prejuízos e equiparação (Lei 12.973/2014, arts. 76 a 80 e 83; RIR/2018, arts. 447 a 451 e 454)]]: a lista de "vinculadas" do art. 83 é outra, com 10%.
+
+### IRPJ: preços de transferência — comparabilidade, delineamento e sinergia de grupo (Lei 14.596/2023, arts. 5º a 10)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Transação comparável (art. 5º, p. 8–9):** a não controlada é comparável quando (I) **não há diferenças** que afetem materialmente os indicadores do método mais apropriado, **ou** (II) é possível **ajustar** para eliminar os efeitos materiais. Indicadores: preços, margens, índices, divisão de lucros e outros (§ 2º). Não exige identidade formal, e sim equivalência econômica.
+- **Duas etapas (art. 6º, p. 9):** (I) **delineamento** da transação; (II) **análise de comparabilidade**.
+- **Delineamento (art. 7º, p. 10–11):** pelos fatos, circunstâncias e **conduta efetiva** das partes, considerando (I) termos contratuais, (II) funções, ativos e riscos, (III) características do bem, direito ou serviço, (IV) circunstâncias econômicas e de mercado, (V) estratégias de negócio.
+  - **Opções realisticamente disponíveis (§ 1º)**, inclusive **não fazer** a transação.
+  - **Conduta prevalece sobre o papel (§ 2º):** se o contrato diverge da conduta efetiva, delineia-se pela conduta.
+  - **Riscos (§§ 3º e 4º):** economicamente significativos são os que influenciam significativamente o resultado; são assumidos por quem **controla** o risco **e** tem **capacidade financeira** para suportá-lo.
+- **Desconsideração ou substituição (art. 8º, p. 11–12):** se partes independentes, agindo de forma comercialmente racional, **não teriam feito** a transação como delineada, ela pode ser desconsiderada ou substituída por uma alternativa. ⚠️ Não pode ser desconsiderada **só porque não há comparáveis** (parágrafo único).
+- **Checklist da comparabilidade (art. 9º, p. 12–13):** características relevantes; **data** das transações; disponibilidade de informação; método e indicador; incertezas na precificação na data da transação e como foram tratadas; sinergias de grupo.
+- **Sinergia de grupo (art. 10, p. 14–15):**
+
+| Tipo | Origem | Consequência |
+| --- | --- | --- |
+| Sinergia deliberada | ação deliberada (funções, ativos ou riscos) com vantagem ou desvantagem identificável | **alocada** entre as partes na proporção das contribuições e **sujeita a compensação** |
+| Benefício incidental | mera participação no grupo | **sem compensação** (p. u.) |
+
+> [!quote]- Texto literal: Lei 14.596/2023, arts. 5º a 10 (Planalto, vigente)
+> Art. 5º A transação entre partes não relacionadas será considerada comparável à transação controlada quando:
+> I – não houver diferenças que possam afetar materialmente os indicadores financeiros examinados pelo método mais apropriado de que trata o art. 11 desta Lei; ou
+> II – puderem ser efetuados ajustes para eliminar os efeitos materiais das diferenças, caso existentes.
+> § 1º Para fins do disposto no caput deste artigo, será considerada a existência de diferenças entre as características economicamente relevantes das transações, inclusive em seus termos e suas condições e em suas circunstâncias economicamente relevantes.
+> § 2º Os indicadores financeiros examinados sob o método mais apropriado de que trata o art. 11 desta Lei incluem preços, margens de lucro, índices, divisão de lucros entre as partes ou outros dados considerados relevantes.
+>
+> Art. 6º Para determinar se os termos e as condições estabelecidos na transação controlada estão de acordo com o princípio previsto no art. 2º desta Lei, deve-se efetuar:
+> I – o delineamento da transação controlada; e
+> II – a análise de comparabilidade da transação controlada.
+>
+> Art. 7º O delineamento da transação controlada a que se refere o inciso I do caput do art. 6º desta Lei será efetuado com fundamento na análise dos fatos e das circunstâncias da transação e das evidências da conduta efetiva das partes, com vistas a identificar as relações comerciais e financeiras entre as partes relacionadas e as características economicamente relevantes associadas a essas relações, considerados, ainda:
+> I – os termos contratuais da transação, que derivam tanto dos documentos e dos contratos formalizados como das evidências da conduta efetiva das partes;
+> II – as funções desempenhadas pelas partes da transação, considerados os ativos utilizados e os riscos economicamente significativos assumidos;
+> III – as características específicas dos bens, direitos ou serviços objeto da transação controlada;
+> IV – as circunstâncias econômicas das partes e do mercado em que operam; e
+> V – as estratégias de negócios e outras características consideradas economicamente relevantes.
+> § 1º No delineamento da transação controlada, serão consideradas as opções realisticamente disponíveis para cada uma das partes da transação controlada, de modo a avaliar a existência de outras opções que poderiam ter gerado condições mais vantajosas para qualquer uma das partes e que teriam sido adotadas caso a transação tivesse sido realizada entre partes não relacionadas, inclusive a não realização da transação.
+> § 2º Na hipótese em que as características economicamente relevantes da transação controlada identificadas nos contratos formalizados e nos documentos apresentados, inclusive na documentação de que trata o art. 34 desta Lei, divergirem daquelas verificadas a partir da análise dos fatos, das circunstâncias e das evidências da conduta efetiva das partes, a transação controlada será delineada, para fins do disposto nesta Lei, com fundamento nos fatos, nas circunstâncias e nas evidências da conduta efetiva das partes.
+> § 3º Os riscos economicamente significativos a que se refere o inciso II do caput deste artigo consistem nos riscos que influenciam significativamente os resultados econômicos da transação.
+> § 4º Os riscos economicamente significativos serão considerados assumidos pela parte da transação controlada que exerça as funções relativas ao seu controle e que possua a capacidade financeira para assumi-los.
+>
+> Art. 8º Para fins do disposto nesta Lei, quando se concluir que partes não relacionadas, agindo em circunstâncias comparáveis e comportando-se de maneira comercialmente racional, consideradas as opções realisticamente disponíveis para cada uma das partes, não teriam realizado a transação controlada conforme havia sido delineada, tendo em vista a operação em sua totalidade, a transação ou a série de transações controladas poderá ser desconsiderada ou substituída por uma transação alternativa, com o objetivo de determinar os termos e as condições que seriam estabelecidos por partes não relacionadas em circunstâncias comparáveis e agindo de maneira comercialmente racional.
+> Parágrafo único. A transação controlada de que trata o caput deste artigo não poderá ser desconsiderada ou substituída exclusivamente em razão de não serem identificadas transações comparáveis realizadas entre partes não relacionadas.
+>
+> Art. 9º A análise de comparabilidade será realizada com o objetivo de comparar os termos e as condições da transação controlada, delineada de acordo com o disposto no art. 7º desta Lei, com os termos e as condições que seriam estabelecidos entre partes não relacionadas em transações comparáveis, e considerará, ainda:
+> I – as características economicamente relevantes da transação controlada e das transações entre partes não relacionadas;
+> II – a data em que a transação controlada e as transações entre partes não relacionadas foram realizadas, de forma a assegurar que as circunstâncias econômicas das transações que se pretende comparar sejam comparáveis;
+> III – a disponibilidade de informações de transações entre partes não relacionadas, que permita a comparação de suas características economicamente relevantes, com vistas a identificar as transações comparáveis mais confiáveis realizadas entre partes não relacionadas;
+> IV – a seleção do método mais apropriado e do indicador financeiro a ser examinado;
+> V – a existência de incertezas na precificação ou na avaliação existentes no momento da realização da transação controlada e se tais incertezas foram endereçadas assim como partes não relacionadas teriam efetuado em circunstâncias comparáveis, considerada inclusive a adoção de mecanismos apropriados, de forma a assegurar o cumprimento do princípio previsto no art. 2º desta Lei; e
+> VI – a existência e a relevância dos efeitos de sinergia de grupo, nos termos do art. 10 desta Lei.
+>
+> Art. 10. Os benefícios ou prejuízos obtidos em decorrência dos efeitos de sinergia de grupo resultantes de uma ação deliberada na forma de funções desempenhadas, ativos utilizados ou riscos assumidos que produzam uma vantagem ou desvantagem identificável em relação aos demais participantes do mercado serão alocados entre as partes da transação controlada na proporção de suas contribuições para a criação do efeito de sinergia e ficarão sujeitos a compensação.
+> Parágrafo único. Os efeitos de sinergia de grupo que não decorram de uma ação deliberada nos termos do caput deste artigo e que sejam meramente resultantes da participação da entidade no grupo multinacional serão considerados benefícios incidentais e não ficarão sujeitos a compensação.
+
+> [!tip]- Lupa: delinear antes de comparar
+> **A ideia em uma frase:** primeiro descubra o que de fato aconteceu; só depois procure com quem comparar.
+> **Passo a passo:** (1) Leia o contrato, mas confira a conduta (art. 7º, § 2º). (2) Quem faz o quê, com que ativos e assumindo que riscos? (3) Compare com transações entre independentes, ajustando diferenças. (4) Se ninguém racional faria aquilo, desconsidere (art. 8º), mas nunca só por falta de comparável.
+> **O erro clássico:** dar prevalência ao contrato sobre a conduta; tratar benefício de simplesmente pertencer ao grupo como serviço remunerável.
+
+### IRPJ: preços de transferência — métodos, commodities, parte testada e intervalo (Lei 14.596/2023, arts. 11 a 16)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Os métodos (art. 11, p. 16–17):** seleciona-se o **método mais apropriado** entre:
+
+| Método | Compara | Indicador |
+| --- | --- | --- |
+| **PIC**: Preço Independente Comparável | o preço da transação controlada com preços entre independentes | **preço** |
+| **PRL**: Preço de Revenda menos Lucro | a margem **bruta** do adquirente na revenda a terceiros | margem bruta da revenda |
+| **MCL**: Custo mais Lucro | a margem de lucro **bruto sobre os custos** do fornecedor | *markup* bruto sobre custo |
+| **MLT**: Margem Líquida da Transação | a margem **líquida**, por indicador de rentabilidade apropriado | margem líquida |
+| **MDL**: Divisão do Lucro | a divisão dos lucros ou perdas conforme as contribuições (funções, ativos, riscos) | divisão do lucro |
+| **Outros métodos** | metodologia alternativa com resultado consistente com o arm's length | — |
+
+- **Método mais apropriado (§ 1º):** o que dá a determinação **mais confiável**, considerando (I) adequação à natureza da transação (funções, ativos e riscos), (II) disponibilidade de informação confiável e (III) grau de comparabilidade e confiabilidade dos ajustes.
+- **Preferência pelo PIC (§ 2º, p. 18):** havendo informação confiável de preços comparáveis, o PIC **será considerado o mais apropriado**, <mark>salvo</mark> se outro método for mais apropriado. Preferência, não exclusividade.
+- **Outros métodos fora das hipóteses da RFB (§ 3º):** a documentação do art. 34 tem de mostrar que os métodos I a V não se aplicam ou não são confiáveis e que o escolhido é mais apropriado. A RFB disciplina, inclusive a **combinação de métodos** (§ 4º); a IN RFB 2.161/2023, art. 34, § 3º, admite a combinação quando um só método for inconclusivo (só pelo PDF, p. 18–19).
+- **Commodities (arts. 12 a 14, p. 19–22):**
+  - *Commodity* é produto físico (em qualquer estágio) e derivados cujos **preços de cotação** servem de referência entre independentes; preço de cotação vem de bolsas, agências de pesquisa ou agências governamentais reconhecidas e confiáveis (art. 12).
+  - Com informação confiável (cotação ou comparável interno), o **PIC é o mais apropriado**, salvo prova de outro método melhor (art. 13). Diferenças relevantes pedem ajuste (§ 1º), mas o ajuste não é feito se tirar a confiabilidade do PIC (§ 2º).
+  - **Data da cotação (§§ 3º e 4º):** vale a data ou período **acordado pelas partes** se houver documentação tempestiva e confiável **e** registro (art. 14) **e** coerência com a conduta. Descumprido isso, o fisco usa a data consistente com os fatos ou, não sendo possível, a **média da cotação da data do embarque ou do registro da DI**.
+  - Em condições extraordinárias de mercado, o preço público não é apropriado se levar a resultado incompatível com o arm's length (§ 6º).
+  - **Registro (art. 14):** o contribuinte registra as transações controladas de exportação e importação de *commodities* na forma e no prazo da RFB. Pelo PDF (p. 21–22), a IN 2.161 manda registrar no e-CAC **até o 10º dia do mês seguinte** ao da celebração do contrato, com novo registro na repactuação.
+- **Parte testada (art. 15, p. 22–23):** quando o método exige testar uma das partes, escolhe-se aquela em que o método se aplica melhor e há **dados mais confiáveis**; o contribuinte documenta funções, ativos e riscos e justifica a escolha (§ 1º). Sem isso, as funções, ativos e riscos não comprovados da outra parte são alocados à parte relacionada (§ 2º). Pelo PDF (IN 2.161, art. 46, § 2º), em geral é a de perfil funcional **menos complexo**.
+- **Intervalo (art. 16):** havendo várias observações, usa-se o intervalo apropriado: **interquartil** quando há incertezas de comparabilidade não quantificáveis; **completo** quando a comparabilidade é equivalente e sem incertezas (§ 2º). Dentro do intervalo, não há ajuste (§ 3º); fora dele, atribui-se a **mediana** (§ 4º). O PDF não trata do art. 16.
+
+> [!quote]- Texto literal: Lei 14.596/2023, arts. 11 a 16 (Planalto, vigente)
+> Art. 11. Para fins do disposto nesta Lei, será selecionado o método mais apropriado dentre os seguintes:
+> I – Preço Independente Comparável (PIC), que consiste em comparar o preço ou o valor da contraprestação da transação controlada com os preços ou os valores das contraprestações de transações comparáveis realizadas entre partes não relacionadas;
+> II – Preço de Revenda menos Lucro (PRL), que consiste em comparar a margem bruta que um adquirente de uma transação controlada obtém na revenda subsequente realizada para partes não relacionadas com as margens brutas obtidas em transações comparáveis realizadas entre partes não relacionadas;
+> III – Custo mais Lucro (MCL), que consiste em comparar a margem de lucro bruto obtida sobre os custos do fornecedor em uma transação controlada com as margens de lucro bruto obtidas sobre os custos em transações comparáveis realizadas entre partes não relacionadas;
+> IV – Margem Líquida da Transação (MLT), que consiste em comparar a margem líquida da transação controlada com as margens líquidas de transações comparáveis realizadas entre partes não relacionadas, ambas calculadas com base em indicador de rentabilidade apropriado;
+> V – Divisão do Lucro (MDL), que consiste na divisão dos lucros ou das perdas, ou de parte deles, em uma transação controlada de acordo com o que seria estabelecido entre partes não relacionadas em uma transação comparável, consideradas as contribuições relevantes fornecidas na forma de funções desempenhadas, de ativos utilizados e de riscos assumidos pelas partes envolvidas na transação; e
+> VI – outros métodos, desde que a metodologia alternativa adotada produza resultado consistente com aquele que seria alcançado em transações comparáveis realizadas entre partes não relacionadas.
+> § 1º Considera-se método mais apropriado aquele que forneça a determinação mais confiável dos termos e das condições que seriam estabelecidos entre partes não relacionadas em uma transação comparável, considerados, ainda, os seguintes aspectos:
+> I – os fatos e as circunstâncias da transação controlada e a adequação do método em relação à natureza da transação, determinada especialmente a partir da análise das funções desempenhadas, dos ativos utilizados e dos riscos assumidos pelas partes envolvidas na transação controlada conforme previsto no inciso II do caput do art. 7º desta Lei;
+> II – a disponibilidade de informações confiáveis de transações comparáveis realizadas entre partes não relacionadas necessárias à aplicação consistente do método; e
+> III – o grau de comparabilidade entre a transação controlada e as transações realizadas entre partes não relacionadas, incluídas a necessidade e a confiabilidade de se efetuar ajustes para eliminar os efeitos de eventuais diferenças entre as transações comparadas.
+> § 2º O método PIC, previsto no inciso I do caput deste artigo, será considerado o mais apropriado quando houver informações confiáveis de preços ou valores de contraprestações decorrentes de transações comparáveis realizadas entre partes não relacionadas, a menos que se possa estabelecer que outro método previsto no caput deste artigo seja aplicável de forma mais apropriada, com vistas a se observar o princípio previsto no art. 2º desta Lei.
+> § 3º Quando o contribuinte selecionar outros métodos a que se refere o inciso VI do caput deste artigo, para aplicação em hipóteses distintas daquelas previstas pela Secretaria Especial da Receita Federal do Brasil do Ministério da Fazenda, deverá ser demonstrado pela documentação de preços de transferência a que se refere o art. 34 desta Lei que os métodos previstos nos incisos I, II, III, IV e V do caput deste artigo não são aplicáveis à transação controlada, ou que não produzem resultados confiáveis, e que o outro método selecionado é considerado mais apropriado, nos termos do § 1º deste artigo.
+> § 4º A Secretaria Especial da Receita Federal do Brasil disciplinará o disposto neste artigo, inclusive quanto à possibilidade de combinação de métodos, com vistas a assegurar a aplicação correta do princípio previsto no art. 2º desta Lei.
+>
+> Art. 12. Para fins do disposto no art. 13 desta Lei, considera-se:
+> I – commodity: o produto físico, independentemente de seu estágio de produção, e os produtos derivados, para os quais os preços de cotação sejam utilizados como referência por partes não relacionadas para se estabelecer os preços em transações comparáveis; e
+> II – preço de cotação: as cotações ou os índices obtidos em bolsas de mercadorias e futuros, em agências de pesquisa ou em agências governamentais, reconhecidas e confiáveis, que sejam utilizados como referência por partes não relacionadas para estabelecer os preços em transações comparáveis.
+>
+> Art. 13. Quando houver informações confiáveis de preços independentes comparáveis para a commodity transacionada, incluídos os preços de cotação ou preços praticados com partes não relacionadas (comparáveis internos), o método PIC será considerado o mais apropriado para determinar o valor da commodity transferida na transação controlada, a menos que se possa estabelecer, de acordo com os fatos e as circunstâncias da transação e com os demais elementos referidos no art. 11 desta Lei, incluídos as funções, os ativos e os riscos de cada entidade na cadeia de valor, que outro método seja aplicável de forma mais apropriada, com vistas a se observar o princípio previsto no art. 2º desta Lei.
+> § 1º Quando houver diferenças entre as condições da transação controlada e as condições das transações entre partes não relacionadas ou as condições que determinam o preço de cotação que afetem materialmente o preço da commodity, serão efetuados ajustes para assegurar que as características economicamente relevantes das transações sejam comparáveis.
+> § 2º Os ajustes previstos no § 1º deste artigo não serão efetuados se os ajustes de comparabilidade afetarem a confiabilidade do método PIC e justificarem a consideração de outros métodos de preços de transferência, na forma do art. 11 desta Lei.
+> § 3º Nas hipóteses em que o método PIC for aplicado com base no preço de cotação, o valor da commodity será determinado com base na data ou no período de datas acordado pelas partes para precificar a transação quando:
+> I – o contribuinte fornecer documentação tempestiva e confiável que comprove a data ou o período de datas acordado pelas partes da transação, incluídas as informações sobre a determinação da data ou do período de datas utilizado pelas partes relacionadas nas transações efetuadas com os clientes finais, partes não relacionadas, e efetuar o registro da transação, conforme estabelecido no art. 14 desta Lei; e
+> II – a data ou o período de datas especificado na documentação apresentada for consistente com a conduta efetiva das partes e com os fatos e as circunstâncias do caso, observados o disposto no art. 7º e o princípio previsto no art. 2º desta Lei.
+> § 4º Caso seja descumprido o disposto no § 3º deste artigo, a autoridade fiscal poderá determinar o valor da commodity com base no preço de cotação referente:
+> I – à data ou ao período de datas que seja consistente com os fatos e as circunstâncias do caso e com o que seria estabelecido entre partes não relacionadas em circunstâncias comparáveis; ou
+> II – à média do preço de cotação da data do embarque ou do registro da declaração de importação, quando não for possível aplicar o disposto no inciso I deste parágrafo.
+> § 5º As informações constantes de preços públicos devem ser utilizadas para o controle de preços de transferência da mesma forma que seriam utilizadas por partes não relacionadas em transações comparáveis.
+> § 6º Em condições extraordinárias de mercado, o uso de preços públicos não será apropriado para o controle de preços de transferência, se conduzir a resultado incompatível com o princípio previsto no art. 2º desta Lei.
+> § 7º A Secretaria Especial da Receita Federal do Brasil disciplinará o disposto neste artigo, inclusive quanto às orientações sobre a eleição das bolsas de mercadorias e futuros, agências de pesquisa ou agências governamentais de que trata o inciso II do caput do art. 12 desta Lei.
+> § 8º Para fins do disposto no § 7º deste artigo, a Secretaria Especial da Receita Federal do Brasil poderá prever a utilização de outras fontes de informações de preços, reconhecidas e confiáveis, quando suas cotações ou seus índices sejam utilizados como referência por partes não relacionadas para estabelecer os preços em transações comparáveis.
+>
+> Art. 14. O contribuinte efetuará o registro das transações controladas de exportação e importação de commodities declarando as suas informações na forma e no prazo estabelecidos pela Secretaria Especial da Receita Federal do Brasil.
+>
+> Art. 15. Nas hipóteses em que a aplicação do método exigir a seleção de uma das partes da transação controlada como parte testada, será selecionada aquela em relação à qual o método possa ser aplicado de forma mais apropriada e para a qual haja a disponibilidade de dados mais confiáveis de transações comparáveis realizadas entre partes não relacionadas.
+> § 1º O contribuinte deverá fornecer as informações necessárias para a determinação correta das funções desempenhadas, dos ativos utilizados e dos riscos assumidos pelas partes da transação controlada, de modo a demonstrar a seleção apropriada da parte testada, e documentará as razões e as justificativas para a seleção efetuada.
+> § 2º Caso haja descumprimento do disposto no § 1º deste artigo e as informações disponíveis a respeito das funções, dos ativos e dos riscos da outra parte da transação sejam limitadas, somente as funções, os ativos e os riscos que possam ser determinados de forma confiável como efetivamente desempenhadas, utilizados ou assumidos serão alocados a esta parte da transação, e demais funções, ativos e riscos identificados na transação controlada serão alocados à parte relacionada no Brasil.
+>
+> Art. 16. Quando a aplicação do método mais apropriado conduzir a um intervalo de observações de indicadores financeiros de transações comparáveis realizadas entre partes não relacionadas, o intervalo apropriado será utilizado para determinar se os termos e as condições da transação controlada estão de acordo com o princípio previsto no art. 2º desta Lei.
+> § 1º A determinação do intervalo apropriado será efetuada de modo a considerar os indicadores financeiros de transações entre partes não relacionadas que possuam o maior grau de comparabilidade em relação à transação controlada, excluídos aqueles provenientes de transações de grau inferior.
+> § 2º Se o intervalo obtido após a aplicação do disposto no § 1º deste artigo for constituído de observações de transações entre partes não relacionadas que preencham o critério de comparabilidade previsto no art. 5º desta Lei, será considerado como intervalo apropriado:
+> I – o intervalo interquartil, quando existirem incertezas em relação ao grau de comparabilidade entre as transações comparáveis que não possam ser precisamente identificadas ou quantificadas e ajustadas; ou
+> II – o intervalo completo, quando as transações entre partes não relacionadas possuírem um grau equivalente de comparabilidade em relação à transação controlada e quando não existirem incertezas de comparabilidade nos termos do inciso I do caput deste artigo.
+> § 3º Quando o indicador financeiro da transação controlada examinado sob o método mais apropriado estiver compreendido no intervalo apropriado, será considerado que os termos e as condições da transação controlada estão de acordo com o princípio previsto no art. 2º, hipótese em que não será exigida a realização dos ajustes de que trata o art. 17 desta Lei.
+> § 4º Para fins de determinação dos ajustes de que trata o art. 17 desta Lei, quando o indicador financeiro da transação controlada examinado sob o método mais apropriado não estiver compreendido no intervalo apropriado, será atribuído o valor da mediana à transação controlada.
+> § 5º Poderão ser utilizadas medidas estatísticas distintas das previstas neste artigo nas hipóteses de implementação de resultados acordados em soluções de disputas realizadas no âmbito dos acordos ou das convenções internacionais para eliminar a dupla tributação dos quais o Brasil seja signatário, bem como naquelas disciplinadas pela Secretaria Especial da Receita Federal do Brasil, com vistas a assegurar a aplicação correta do princípio previsto no art. 2º desta Lei.
+
+> [!tip]- Lupa: bruto, sobre custo, líquido
+> **A ideia em uma frase:** o nome do método diz o que ele mede.
+> **Passo a passo:** PIC mede **preço**. PRL olha quem **revende** (margem bruta da revenda). MCL olha quem **fornece** (lucro bruto sobre o custo). MLT mede margem **líquida**. MDL **divide** o lucro do conjunto.
+> **O erro clássico:** dizer que o MCL compara margem líquida (é bruta sobre custos; a líquida é do MLT); dizer que só o PIC é admitido ou que o PRL tem preferência.
+
+### IRPJ: preços de transferência — ajustes espontâneo, compensatório e primário (Lei 14.596/2023, arts. 17 e 18)
+- [ ] status [dom:: 0] [peso:: 2]
+
+| Ajuste | Quem faz | Quando | Como |
+| --- | --- | --- | --- |
+| **Espontâneo** (art. 17, I) | a PJ domiciliada no Brasil | na apuração | **direto na base** do IRPJ e da CSLL, adicionando o resultado arm's length |
+| **Compensatório** (art. 17, II) | **as partes** da transação | **até o encerramento do ano-calendário** da transação | no **valor da transação** |
+| **Primário** (art. 17, III) | a **autoridade fiscal** | de ofício | adicionando à base os resultados arm's length |
+
+- **Regra-matriz (art. 18, p. 24–25):** se a transação diverge do arm's length, ajusta-se a base. Quando a divergência reduzir a base, a PJ **faz** o ajuste espontâneo ou compensatório (§ 1º); se não fizer, o fisco faz o **primário** (§ 3º). A RFB fixa forma e condições do compensatório (§ 2º).
+- **Só para cima (§ 4º):** não se admite ajuste para (I) **reduzir** a base ou (II) **aumentar** o prejuízo fiscal ou a base negativa da CSLL. **Exceções (§ 5º):** ajuste compensatório na forma e no prazo da RFB e resultado acordado em solução de disputas de tratado contra a dupla tributação.
+- **Condições do compensatório (IN RFB 2.161/2023, art. 50, só pelo PDF, p. 25–26):** lançamento simétrico e definitivo na escrituração das partes, mesmo valor e natureza, notas de débito ou crédito e declaração do representante legal das outras partes.
+
+> [!quote]- Texto literal: Lei 14.596/2023, arts. 17 e 18 (Planalto, vigente)
+> Art. 17. Para fins do disposto nesta Lei, considera-se:
+> I – ajuste espontâneo: aquele efetuado pela pessoa jurídica domiciliada no Brasil diretamente na apuração da base de cálculo dos tributos a que se refere o parágrafo único do art. 1º, com vistas a adicionar o resultado que seria obtido caso os termos e as condições da transação controlada tivessem sido estabelecidos de acordo com o princípio previsto no art. 2º desta Lei;
+> II – ajuste compensatório: aquele efetuado pelas partes da transação controlada até o encerramento do ano-calendário em que for realizada a transação, com vistas a ajustar o seu valor de tal forma que o resultado obtido seja equivalente ao que seria obtido caso os termos e as condições da transação controlada tivessem sido estabelecidos de acordo com o princípio previsto no art. 2º desta Lei;
+> III – ajuste primário: aquele efetuado pela autoridade fiscal, com vistas a adicionar à base de cálculo dos tributos a que se refere o parágrafo único do art. 1º os resultados que seriam obtidos pela pessoa jurídica domiciliada no Brasil caso os termos e as condições da transação controlada tivessem sido estabelecidos de acordo com o princípio previsto no art. 2º desta Lei.
+>
+> Art. 18. Quando os termos e as condições estabelecidos na transação controlada divergirem daqueles que seriam estabelecidos entre partes não relacionadas em transações comparáveis, a base de cálculo dos tributos a que se refere o parágrafo único do art. 1º será ajustada de forma a computar os resultados que seriam obtidos caso os termos e as condições da transação controlada tivessem sido estabelecidos de acordo com o princípio previsto no art. 2º desta Lei.
+> § 1º A pessoa jurídica domiciliada no Brasil efetuará o ajuste espontâneo ou compensatório quando o descumprimento do disposto no art. 2º desta Lei resultar na apuração de base de cálculo inferior àquela que seria apurada caso os termos e as condições da transação controlada tivessem sido estabelecidos de acordo com aqueles que seriam estabelecidos entre partes não relacionadas em transações comparáveis.
+> § 2º A Secretaria Especial da Receita Federal do Brasil estabelecerá a forma e as condições para a realização dos ajustes compensatórios.
+> § 3º Na hipótese de descumprimento do disposto neste artigo, a autoridade fiscal efetuará o ajuste primário.
+> § 4º Não será admitida a realização de ajustes com vistas a:
+> I – reduzir a base de cálculo dos tributos a que se refere o parágrafo único do art. 1º desta Lei; ou
+> II – aumentar o valor do prejuízo fiscal do IRPJ ou a base de cálculo negativa da CSLL.
+> § 5º A vedação prevista no § 4º deste artigo não será aplicada nas hipóteses de ajustes compensatórios realizados na forma e no prazo estabelecidos pela Secretaria Especial da Receita Federal do Brasil ou de resultados acordados em mecanismo de solução de disputas previstos nos acordos ou nas convenções internacionais para eliminar a dupla tributação dos quais o Brasil seja signatário.
+
+> [!tip]- Lupa: quem mexe e onde
+> **A ideia em uma frase:** espontâneo mexe na base, compensatório mexe no preço, primário é o fisco.
+> **Passo a passo:** a empresa percebeu dentro do ano → as partes corrigem o preço (compensatório). Percebeu depois → adiciona na base (espontâneo). Não corrigiu → o auditor lança (primário).
+> **O erro clássico:** permitir ajuste que reduza a base "em qualquer situação" (só o compensatório regular e o acordo de tratado escapam da vedação).
+
+### IRPJ: preços de transferência — intangíveis, serviços, custos compartilhados, reestruturações e dívida × capital (Lei 14.596/2023, arts. 19 a 28)
+- [ ] status [dom:: 1] [peso:: 2]
+
+- **Intangível (art. 19, I, p. 26):** ativo que não é tangível nem financeiro, pode ser detido ou controlado e seria **remunerado entre independentes**, <mark>ainda que não registrável, sem proteção legal ou não reconhecido contabilmente</mark>. **De difícil valoração (II):** sem comparáveis confiáveis na transferência e com projeções altamente incertas. **Funções relevantes (III):** desenvolver, aprimorar, manter, proteger e explorar. A mera **titularidade legal** não dá direito a remuneração (art. 21, § 1º).
+- **Serviços intragrupo (art. 23, p. 27):** serviço é qualquer atividade que **resulte em benefício** (expectativa razoável de valor econômico). **Não há benefício** na **atividade de sócio** (estrutura societária, relatórios do sócio, captação para o sócio, obrigações fiscais do sócio) nem na **duplicação** de serviço já prestado, salvo benefício adicional (§§ 3º e 4º). Sem benefício, ajusta-se a base (§ 5º). Benefício incidental não é serviço (§ 6º).
+- **Compartilhamento de custos (art. 25, p. 27):** partes relacionadas repartem contribuições e riscos de aquisição, produção ou desenvolvimento conjunto, **na proporção dos benefícios esperados**. Participante é quem **controla** os riscos, tem **capacidade financeira** e **expectativa razoável de benefício** (§ 1º). Contribuição desproporcional ao benefício esperado gera **compensação** (§ 4º).
+- **Reestruturação de negócios (art. 26, p. 27):** mudança nas relações entre partes relacionadas que transfere **lucro potencial** (ou benefícios e prejuízos) e que **seria remunerada** entre independentes. Não é qualquer mudança societária.
+- **Dívida × capital (arts. 27 e 28, p. 27):** se a transação formalizada como dívida for delineada, total ou parcialmente, como **capital**, os **juros e despesas são indedutíveis** no IRPJ e na CSLL (art. 27, p. u.). Delineada como dívida, precifica-se pelo arm's length, considerando o **risco de crédito** do devedor (art. 28, § 1º); o **suporte implícito do grupo** é benefício incidental, sem remuneração (§ 4º).
+
+> [!quote]- Texto literal: Lei 14.596/2023, arts. 19, 23 e 25 a 28 (Planalto, vigente)
+> Art. 19. Para fins do disposto nesta Lei, considera-se:
+> I – intangível: o ativo que, não sendo tangível ou ativo financeiro, seja suscetível de ser detido ou controlado para uso nas atividades comerciais e que teria seu uso ou transferência remunerado caso a transação ocorresse entre partes não relacionadas, independentemente de ser passível de registro, de proteção legal ou de ser caracterizado e reconhecido como ativo ou ativo intangível para fins contábeis;
+> II – intangível de difícil valoração: o intangível para o qual não seja possível identificar comparáveis confiáveis no momento de sua transferência entre partes relacionadas, e as projeções de fluxos de renda ou de caixa futuros ou as premissas utilizadas para sua avaliação sejam altamente incertas; e
+> III – funções relevantes desempenhadas em relação ao intangível: as atividades relacionadas ao desenvolvimento, ao aprimoramento, à manutenção, à proteção e à exploração do intangível.
+>
+> Art. 23. Os termos e as condições de uma transação controlada que envolva prestação de serviços entre partes relacionadas serão estabelecidos de acordo com o princípio previsto no art. 2º desta Lei.
+> § 1º Para fins do disposto nesta Lei, considera-se prestação de serviço qualquer atividade desenvolvida por uma parte, incluídos o uso ou a disponibilização pelo prestador de ativos tangíveis ou intangíveis ou de outros recursos, que resulte em benefícios para uma ou mais partes.
+> § 2º A atividade desenvolvida resulta em benefícios quando proporcionar expectativa razoável de valor econômico ou comercial para a outra parte da transação controlada, de forma a melhorar ou a manter a sua posição comercial, de tal modo que partes não relacionadas em circunstâncias comparáveis estariam dispostas a pagar pela atividade ou a realizá-la por conta própria.
+> § 3º Sem prejuízo de outras hipóteses, será considerado que a atividade desenvolvida não resulta em benefícios nos termos do § 2º deste artigo quando:
+> I – a atividade for caracterizada como atividade de sócio; ou
+> II – a atividade representar a duplicação de um serviço já prestado ao contribuinte ou que ele tenha a capacidade de desempenhar, ressalvados os casos em que for demonstrado que a atividade duplicada resulta em benefícios adicionais para o tomador conforme previsto no § 2º deste artigo.
+> § 4º São caracterizadas como atividades de sócios aquelas desempenhadas na qualidade de sócio ou de acionista, direto ou indireto, em seu interesse próprio, incluídas aquelas cujo único objetivo ou efeito seja proteger o investimento de capital do prestador no tomador ou promover ou facilitar o cumprimento de obrigações legais, regulatórias ou de reporte do prestador, tais como:
+> I – atividades relacionadas à estrutura societária do sócio ou do acionista, incluídas aquelas relativas à realização de assembleia de seus investidores, de reuniões de conselho, de emissão de ações e de listagem em bolsas de valores;
+> II – elaboração de relatórios relacionados ao sócio ou ao acionista, incluídos os relatórios financeiros, as demonstrações consolidadas e os relatórios de auditoria;
+> III – captação de recursos para aquisição, pelo sócio ou acionista, de participações societárias e de atividades relativas ao desempenho de relação com investidores; e
+> IV – atividades desempenhadas para o cumprimento pelo sócio de obrigações impostas pela legislação tributária.
+> § 5º Quando a atividade desempenhada ao contribuinte por outra parte relacionada não resultar em benefício nos termos dos §§ 2º, 3º e 4º deste artigo, a base de cálculo do IRPJ e da CSLL será ajustada.
+> § 6º Para fins desta Lei, os benefícios incidentais obtidos pelo contribuinte na forma prevista no parágrafo único do art. 10 desta Lei não serão considerados serviços e não ensejarão qualquer compensação.
+>
+> Art. 25. São caracterizados como contratos de compartilhamento de custos aqueles em que duas ou mais partes relacionadas acordam em repartir as contribuições e os riscos relativos à aquisição, à produção ou ao desenvolvimento conjunto de serviços, de intangíveis ou de ativos tangíveis, com base na proporção dos benefícios que cada parte espera obter no contrato.
+> § 1º São considerados participantes do contrato de compartilhamento de custos aqueles que, relativamente a ele, exerçam o controle sobre os riscos economicamente significativos e possuam a capacidade financeira para assumi-los e que tenham a expectativa razoável de obter os benefícios:
+> I – dos serviços desenvolvidos ou obtidos, conforme disposto no art. 23 desta Lei, no caso de contratos que tenham por objeto o desenvolvimento ou a obtenção de serviços; ou
+> II – dos intangíveis ou dos ativos tangíveis, mediante a atribuição de participação ou de direito sobre tais ativos, no caso de contratos que tenham por objeto o desenvolvimento, a produção ou a obtenção de intangíveis ou de ativos tangíveis, e que sejam capazes de explorá-los em suas atividades.
+> § 2º As contribuições a que se refere o caput deste artigo compreendem qualquer espécie de contribuição fornecida pelo participante que tenha valor, incluídos o fornecimento de serviços, o desempenho de atividades relativas ao desenvolvimento de intangíveis ou de ativos tangíveis, e a disponibilização de intangíveis ou de ativos tangíveis existentes.
+> § 3º As contribuições dos participantes serão determinadas de acordo com o princípio previsto no art. 2º desta Lei e proporcionais às suas parcelas no benefício total esperado, as quais serão avaliadas por meio das estimativas do incremento de receitas, da redução de custos ou de qualquer outro benefício que se espera obter do contrato.
+> § 4º Nas hipóteses em que a contribuição do participante não for proporcional à sua parcela no benefício total esperado, serão efetuadas compensações adequadas entre os participantes do contrato, de modo a restabelecer o seu equilíbrio.
+> § 5º Nos casos em que houver qualquer alteração nos participantes do contrato, incluída a entrada ou a retirada de um participante, ou naqueles em que se der a transferência entre os participantes dos direitos nos benefícios do contrato, serão exigidas compensações em favor daqueles que cederem sua parte por aqueles que obtiverem ou majorarem sua participação nos resultados obtidos no contrato.
+> § 6º Na hipótese de rescisão do contrato, os resultados obtidos serão alocados entre os participantes de forma proporcional às contribuições realizadas.
+>
+> Art. 26. São consideradas reestruturações de negócios as modificações nas relações comerciais ou financeiras entre partes relacionadas que resultem na transferência de lucro potencial ou em benefícios ou prejuízos para qualquer uma das partes e que seriam remuneradas caso fossem efetuadas entre partes não relacionadas de acordo com o princípio previsto no art. 2º desta Lei.
+> § 1º O lucro potencial referido no caput deste artigo compreende os lucros ou perdas esperados associados à transferência de funções, de ativos, de riscos ou de oportunidades de negócios.
+> § 2º As reestruturações a que se refere o caput deste artigo incluem hipóteses em que o lucro potencial seja transferido a uma parte relacionada como resultado da renegociação ou do encerramento das relações comerciais ou financeiras com partes não relacionadas.
+> § 3º Para determinar a compensação pelo benefício obtido ou pelo prejuízo sofrido por qualquer uma das partes da transação, serão considerados:
+> I – os custos suportados pela entidade transferidora como consequência da reestruturação; e
+> II – a transferência do lucro potencial.
+> § 4º A compensação pela transferência do lucro potencial considerará o valor que os itens transferidos têm em conjunto.
+>
+> Art. 27. Quando a transação controlada envolver o fornecimento de recursos financeiros e estiver formalizada como operação de dívida, as disposições desta Lei serão aplicadas para determinar se a transação será delineada, total ou parcialmente, como operação de dívida ou de capital, consideradas as características economicamente relevantes da transação, as perspectivas das partes e as opções realisticamente disponíveis.
+> Parágrafo único. Os juros e outras despesas relativos à transação delineada como operação de capital não serão dedutíveis para fins de cálculo do IRPJ e da CSLL.
+>
+> Art. 28. Os termos e as condições de uma transação controlada delineada como operação de dívida, conforme disposto no art. 27, serão estabelecidos de acordo com o princípio previsto no art. 2º desta Lei.
+> § 1º Para fins do disposto no caput deste artigo, serão consideradas as características economicamente relevantes da transação controlada, conforme previsto no art. 7º desta Lei, inclusive o risco de crédito do devedor em relação à transação.
+> § 2º Para determinar o risco de crédito do devedor em relação à transação, serão considerados e ajustados os efeitos decorrentes de outras transações controladas quando não estiverem de acordo com o princípio previsto no art. 2º desta Lei.
+> § 3º A determinação do risco de crédito do devedor em relação à transação considerará, se existentes, os efeitos do suporte implícito do grupo.
+> § 4º Os benefícios auferidos pelo devedor que decorram do suporte implícito do grupo serão considerados benefícios incidentais, nos termos do parágrafo único do art. 10, e não ensejarão qualquer remuneração.
+
+> [!info]- Ponte
+> - [[#IRPJ: custos e despesas operacionais — regra geral, bens de pequeno valor e pagamentos sem causa (RIR/2018, arts. 311 a 316 e 730)]]: serviço sem benefício não é despesa necessária; aqui a consequência é o ajuste da base.
+
+### IRPJ: preços de transferência — documentação e multas (Lei 14.596/2023, arts. 34 e 35)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Dever de documentar (art. 34, p. 28–29):** o contribuinte demonstra a conformidade com informações em três camadas: **transação** (I), **partes** (II) e **grupo** (III, estrutura e atividades; IV, alocação global de receitas, ativos e IR pago).
+- **Se faltar informação (§ 1º):** o fisco pode **alocar à entidade brasileira** as funções, ativos e riscos sem evidência de que a outra parte os exerceu e adotar **estimativas e premissas razoáveis**.
+- **Instrumentos (IN RFB 2.161/2023, art. 55, só pelo PDF, p. 29–30):** Declaração País a País (alocação global, IN RFB 1.681/2016), **Arquivo Global** (estrutura do grupo) e **Arquivo Local** (transações e partes). Dispensa do Global e do Local se as transações controladas do ano anterior somarem **menos de R$ 15 milhões** (art. 57). Entregar não dispensa esclarecimentos adicionais.
+- **Multas (art. 35, p. 30):**
+
+| Conduta | Multa |
+| --- | --- |
+| Falta de apresentação tempestiva da obrigação acessória | **0,2% por mês-calendário ou fração** sobre a receita bruta do período |
+| Informação inexata, incompleta ou omitida (obrigação dos incisos III e IV do art. 34) | **5%** do valor da transação **ou 0,2%** da receita consolidada do grupo no ano anterior |
+| Apresentação sem os requisitos da obrigação | **3%** da receita bruta do período |
+| Não atender o fisco no procedimento ou embaraçar a fiscalização | **5%** do valor da transação |
+
+- **Piso e teto (§ 1º):** <mark>mínimo de R$ 20.000,00 e máximo de R$ 5.000.000,00</mark>. Sem informar ou comprovar a receita consolidada do grupo, usa-se o máximo (§ 2º). A multa por inexatidão não se aplica a erro formal comprovado ou informação imaterial (§ 4º).
+
+> [!quote]- Texto literal: Lei 14.596/2023, arts. 34 e 35 (Planalto, vigente)
+> Art. 34. O contribuinte apresentará a documentação e fornecerá as informações para demonstrar que a base de cálculo dos tributos a que se refere o parágrafo único do art. 1º relativas às suas transações controladas está em conformidade com o princípio previsto no art. 2º desta Lei, incluídas aquelas necessárias ao delineamento da transação e à análise de comparabilidade e aquelas relativas:
+> I – às transações controladas;
+> II – às partes relacionadas envolvidas nas transações controladas;
+> III – à estrutura e às atividades do grupo multinacional a que pertence o contribuinte e as demais entidades integrantes; e
+> IV – à alocação global das receitas e dos ativos e ao imposto sobre a renda pago pelo grupo a que pertence o contribuinte, juntamente com os indicadores relacionados à sua atividade econômica global.
+> § 1º Na hipótese de o sujeito passivo deixar de fornecer as informações necessárias ao delineamento preciso da transação controlada ou à realização da análise de comparabilidade, caberá a adoção das seguintes medidas pela autoridade fiscal:
+> I – alocar à entidade brasileira as funções, os ativos e os riscos atribuídos a outra parte da transação controlada que não possuam evidências confiáveis de terem sido efetivamente por ela desempenhadas, utilizados ou assumidos; e
+> II – adotar estimativas e premissas razoáveis para realizar o delineamento da transação e a análise de comparabilidade.
+> § 2º A Secretaria Especial da Receita Federal do Brasil disciplinará a forma pela qual serão prestadas as informações sobre a entrega ou a disponibilização dos documentos de que trata o caput deste artigo, sem prejuízo de comprovações adicionais a serem requeridas pela autoridade fiscal, inclusive quanto à apresentação da documentação prevista nesta Lei relativa ao primeiro ano-calendário de sua aplicação, de modo a conceder prazo adicional para o atendimento das obrigações acessórias decorrentes da alteração da legislação.
+>
+> Art. 35. A inobservância do disposto no art. 34 desta Lei acarretará a imposição das seguintes penalidades, sem prejuízo da aplicação de outras sanções previstas nesta Lei:
+> I – quanto à apresentação da declaração ou de outra obrigação acessória específica instituída pela Secretaria Especial da Receita Federal do Brasil para fins do disposto no art. 34 desta Lei, independentemente da forma de sua transmissão:
+> a) multa equivalente a 0,2% (dois décimos por cento), por mês-calendário ou fração, sobre o valor da receita bruta do período a que se refere a obrigação, na hipótese de falta de apresentação tempestiva;
+> b) multa equivalente a 5% (cinco por cento) sobre o valor da transação correspondente ou a 0,2% (dois décimos por cento) sobre o valor da receita consolidada do grupo multinacional do ano anterior ao que se referem as informações, no caso de obrigação acessória instituída para declarar as informações a que se referem os incisos III e IV do caput do art. 34 desta Lei, na hipótese de apresentação com informações inexatas, incompletas ou omitidas; ou
+> c) multa equivalente a 3% (três por cento) sobre o valor da receita bruta do período a que se refere a obrigação, na hipótese de apresentação sem atendimento aos requisitos para apresentação de obrigação acessória; e
+> II – quanto à falta de apresentação tempestiva de informação ou de documentação requerida pela autoridade fiscal durante procedimento fiscal ou outra medida prévia fiscalizatória, ou a outra conduta que implique embaraço à fiscalização durante o procedimento fiscal, multa equivalente a 5% (cinco por cento) sobre o valor da transação correspondente.
+> § 1º As multas a que se refere este artigo terão o valor mínimo de R$ 20.000,00 (vinte mil reais) e o valor máximo de R$ 5.000.000,00 (cinco milhões de reais).
+> § 2º Para estabelecer o valor da multa prevista na alínea “c” do inciso I do caput, será utilizado o valor máximo previsto no § 1º deste artigo:
+> I – caso o sujeito passivo não informe o valor da receita consolidada do grupo multinacional no ano anterior; ou
+> II – quando a informação prestada não houver sido devidamente comprovada.
+> § 3º Para fins de aplicação da multa prevista na alínea “a” do inciso I do caput deste artigo, será considerado como termo inicial o dia seguinte ao término do prazo originalmente estabelecido para o cumprimento da obrigação e como termo final a data do seu cumprimento ou, no caso de não cumprimento, da lavratura do auto de infração ou da notificação de lançamento.
+> § 4º A multa prevista na alínea “b” do inciso I do caput deste artigo não será aplicada nas hipóteses de erros formais devidamente comprovados ou de informações imateriais, nas condições estabelecidas em regulamentação editada pela Secretaria Especial da Receita Federal do Brasil.
+
+> [!warning]- Divergência do PDF
+> O PDF (p. 30) transcreve o § 1º do art. 35 e para aí. Os §§ 2º a 4º (máximo quando a receita do grupo não é comprovada, termo inicial da multa por atraso, erro formal) só estão na lei. No § 2º, a lei remete à alínea "c", embora a receita consolidada do grupo seja a base da alínea "b"; fica como está no Planalto.
+
+### IRPJ: investimentos avaliados pelo MEP — desdobramento do custo, ajustes e baixa (RIR/2018, arts. 420 a 426 e 507 a 509)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Quem vai ao MEP (art. 420, p. 33):** investimentos em (I) **controladas**, (II) **coligadas** e (III) sociedades do mesmo grupo ou sob controle comum. **Controlada:** a controladora tem, de modo permanente, preponderância nas deliberações e poder de eleger a maioria dos administradores (§ 1º). **Coligada:** a investidora tem **influência significativa** (§ 2º), **presumida** com <mark>20% ou mais do capital votante</mark> sem controle (§ 4º).
+- **Desdobramento do custo de aquisição (art. 421, p. 35–36), em subcontas distintas:**
+  1. **valor de PL** na época da aquisição;
+  2. **mais ou menos-valia**: valor justo dos ativos líquidos (na proporção adquirida) menos o PL; exige **laudo de perito independente** protocolado na RFB ou com sumário registrado em cartório **até o último dia útil do 13º mês** seguinte ao da aquisição (§ 2º);
+  3. **goodwill** (ágio por rentabilidade futura): custo de aquisição menos (1 + 2).
+- **Compra vantajosa (§ 4º):** excesso do valor justo dos ativos líquidos sobre o custo; entra no lucro real só <mark>na alienação ou baixa do investimento</mark>.
+- **Redução da mais-valia e do goodwill (art. 422):** não entra no lucro real; fica controlada no Lalur até a alienação ou liquidação.
+- **Ajuste anual (arts. 425 e 426, p. 34–36):** a contrapartida do ajuste ao valor de PL (o resultado de equivalência) **não é computada no lucro real** (art. 426). Os dividendos recebidos **reduzem o investimento** e não passam pelo resultado (art. 425, § 1º).
+- **Baixa (arts. 507 a 509):** o valor contábil para o ganho ou a perda na alienação soma o PL registrado com a mais ou menos-valia e o goodwill, **ainda que já realizados na contabilidade** (art. 507). A variação do PL por mudança no **percentual de participação** não entra no lucro real (art. 509).
+
+**Exemplo do PDF (p. 35–36):** X paga R$ 700.000 por 80% de Z, com PL contábil de R$ 500.000 e PL a valor justo de R$ 600.000 → PL R$ 400.000; mais-valia R$ 80.000; goodwill R$ 220.000. Se o PL a valor justo fosse R$ 1.000.000, haveria compra vantajosa de R$ 100.000 (800.000 − 700.000).
+
+> [!quote]- Texto literal: RIR/2018, arts. 420 a 422, 425, 426 e 507 a 509 (Planalto, vigente)
+> Art. 420. Serão avaliados pelo valor de patrimônio líquido os investimentos da pessoa jurídica (Lei nº 6.404, de 1976, art. 248, caput):
+> I - em sociedades controladas;
+> II - em sociedades coligadas; e
+> III - em sociedades que façam parte do mesmo grupo ou estejam sob controle comum.
+> § 1º Considera-se controlada a sociedade na qual a controladora, diretamente ou por meio de outras controladas, seja titular de direitos de sócio que lhe assegurem, de modo permanente, preponderância nas deliberações sociais e poder de eleger a maioria dos administradores (Lei nº 6.404, de 1976, art. 243, § 2º).
+> § 2º Consideram-se coligadas as sociedades nas quais a investidora tenha influência significativa (Lei nº 6.404, de 1976, art. 243, § 1º).
+> § 3º Considera-se que há influência significativa quando a investidora detenha ou exerça poder de participar nas decisões das políticas financeira ou operacional da investida, sem controlá-la (Lei nº 6.404, de 1976, art. 243, § 4º).
+> § 4º A influência significativa é presumida quando a investidora for titular de vinte por cento ou mais do capital votante da investida, sem controlá-la (Lei nº 6.404, de 1976, art. 243, § 5º).
+>
+> Art. 421. O contribuinte que avaliar investimento pelo valor de patrimônio líquido deverá, por ocasião da aquisição da participação, desdobrar o custo de aquisição em (Decreto-Lei nº 1.598, de 1977, art. 20, caput, incisos I ao III):
+> I - valor de patrimônio líquido na época da aquisição, observado o disposto no art. 423;
+> II - mais ou menos-valia, que corresponde à diferença entre o valor justo dos ativos líquidos da investida, na proporção da porcentagem da participação adquirida, e o valor de que trata o inciso I do caput; e
+> III - ágio por rentabilidade futura (goodwill), que corresponde à diferença entre o custo de aquisição do investimento e o somatório dos valores de que tratam os incisos I e II do caput.
+> § 1º Os valores de que tratam o inciso I ao inciso III do caput serão registrados em subcontas distintas (Decreto-Lei nº 1.598, de 1977, art. 20, § 1º).
+> § 2º O valor de que trata o inciso II do caput terá como base laudo elaborado por perito independente, que será protocolado na Secretaria da Receita Federal do Brasil do Ministério da Fazenda ou cujo sumário será registrado em Cartório de Registro de Títulos e Documentos até o último dia útil do décimo terceiro mês subsequente ao da aquisição da participação (Decreto-Lei nº 1.598, de 1977, art. 20, § 3º).
+> § 3º A aquisição de participação societária sujeita à avaliação pelo valor do patrimônio líquido exige o reconhecimento e a mensuração (Decreto-Lei nº 1.598, de 1977, art. 20, § 5º):
+> I - primeiramente, dos ativos identificáveis adquiridos e dos passivos assumidos a valor justo; e
+> II - posteriormente, do ágio por rentabilidade futura (goodwill) ou do ganho proveniente de compra vantajosa.
+> § 4º O ganho proveniente de compra vantajosa de que trata o § 3º, que corresponde ao excesso do valor justo dos ativos líquidos da investida, na proporção da participação adquirida em relação ao custo de aquisição do investimento, será computado para fins de determinação do lucro real no período de apuração da alienação ou da baixa do investimento (Decreto-Lei nº 1.598, de 1977, art. 20, § 6º).
+> § 5º A Secretaria da Receita Federal do Brasil do Ministério da Fazenda disciplinará o disposto neste artigo e poderá estabelecer alternativas de registro e de apresentação do laudo previsto no § 2º (Decreto-Lei nº 1.598, de 1977, art. 20, § 7º).
+>
+> Art. 422. A contrapartida da redução dos valores de que tratam os incisos II e III do caput do art. 421 não será computada para fins de determinação do lucro real, ressalvado o disposto no art. 507 (Decreto-Lei nº 1.598, de 1977, art. 25).
+> Parágrafo único. Concomitantemente à redução, na escrituração comercial, dos valores de que tratam os incisos II e III do caput do art. 421, será mantido controle no Lalur, para fins de determinação do ganho ou da perda de capital na alienação ou na liquidação do investimento, observado o disposto no art. 507.
+>
+> Art. 425. O valor do investimento na data do balanço de que trata o inciso I do caput do art. 421 deverá ser ajustado ao valor de patrimônio líquido de acordo com o disposto no art. 423, por meio do lançamento da diferença a débito ou a crédito da conta de investimento (Decreto-Lei nº 1.598, de 1977, art. 22, caput).
+> § 1º Os lucros ou os dividendos distribuídos pela investida deverão ser registrados pelo contribuinte como diminuição do valor do investimento e não influenciarão as contas de resultado (Decreto-Lei nº 1.598, de 1977, art. 22, parágrafo único).
+> § 2º Quando os rendimentos de que trata o § 1º forem apurados em balanço da investida levantado em data posterior à da última avaliação a que se refere o art. 423, deverão ser creditados à conta de resultados da investidora e, ressalvado o disposto no § 2º do art. 415, não serão computados para fins de determinação do lucro real.
+> § 3º Na hipótese prevista no § 2º, se a avaliação subsequente for baseada em balanço ou balancete de data anterior à da distribuição, o patrimônio líquido da investida deverá ser ajustado, com a exclusão do valor total distribuído.
+>
+> Art. 426. A contrapartida do ajuste de que trata o art. 425, por aumento ou redução no valor de patrimônio líquido do investimento, não será computada para fins de determinação do lucro real, observado o disposto no art. 446 (Decreto-Lei nº 1.598, de 1977, art. 23, caput).
+> § 1º Não serão computadas para fins de determinação do lucro real as contrapartidas de ajuste do valor do investimento ou da redução dos valores de que tratam os incisos II e III do caput do art. 421 derivados de investimentos em sociedades estrangeiras que não funcionem no País (Decreto-Lei nº 1.598, de 1977, art. 23, parágrafo único).
+> § 2º Os resultados da avaliação dos investimentos no exterior pelo método da equivalência patrimonial continuarão a ter o tratamento previsto nesta Subseção, sem prejuízo do disposto no art. 446 (Lei nº 9.249, de 1995, art. 25, § 6º).
+>
+> Art. 507. O valor contábil, para fins de determinar o ganho ou a perda de capital na alienação ou na liquidação do investimento avaliado pelo valor de patrimônio líquido de acordo com o disposto no art. 420, será a soma algébrica dos seguintes valores (Decreto-Lei nº 1.598, de 1977, art. 33, caput, incisos I e II):
+> I - valor de patrimônio líquido pelo qual o investimento estiver registrado na contabilidade do contribuinte; e
+> II - mais ou menos-valia e ágio por rentabilidade futura (goodwill), de que tratam os incisos II e III do caput do art. 421, ainda que tenham sido realizados na escrituração comercial do contribuinte, conforme previsto no art. 422.
+>
+> Art. 508. A baixa do investimento de que trata o art. 507 deverá ser precedida de avaliação pelo valor de patrimônio líquido, com base em balanço patrimonial ou balancete de verificação da investida levantado na data da alienação ou da liquidação ou em até trinta dias, no máximo, antes dessa data (Lei nº 7.799, de 10 de julho de 1989, art. 27; e Lei nº 9.249, de 1995, art. 4º).
+>
+> Art. 509. Não será computado, para fins de determinação do lucro real, o acréscimo ou a diminuição do valor de patrimônio líquido de investimento decorrente de ganho ou perda por variação na percentagem de participação do contribuinte no capital social da investida (Decreto-Lei nº 1.598, de 1977, art. 33, § 2º).
+
+> [!tip]- Lupa: o MEP não mexe no lucro real (no Brasil)
+> **A ideia em uma frase:** o lucro da investida já foi tributado lá; tributar de novo na investidora seria duplicar.
+> **Passo a passo:** (1) Resultado de equivalência de investida brasileira → exclui do lucro real. (2) Dividendo recebido → só baixa o investimento. (3) Mais-valia, goodwill e compra vantajosa → ficam no Lalur e só pesam na alienação ou na baixa (ou na incorporação, arts. 431 a 434).
+> **O erro clássico:** computar a equivalência no lucro real; tributar a compra vantajosa na aquisição. ⚠️ Investimento **no exterior** segue outra regra: o lucro da controlada lá fora entra no lucro real.
+
+> [!info]- Ponte
+> - [[P2 - Contabilidade Avançada e de Custos#5. Resultado da Equivalência Patrimonial (REP)]]: a contabilização que a lei tributária neutraliza.
+> - [[#IRPJ: resultado financeiro, variações monetárias, debêntures, AVP e dividendos (RIR/2018, arts. 397 a 416)]]: dividendos.
+
+### IRPJ: lucros no exterior — regra geral, filiais e sucursais (RIR/2018, art. 446; Lei 9.532/1997, art. 1º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Base constitucional (CTN, art. 43, § 2º, p. 39):** para receita ou rendimento do exterior, **a lei** fixa as condições e o momento da disponibilidade.
+- **Universalidade (RIR, art. 446, caput):** lucros, rendimentos e ganhos de capital do exterior entram no lucro real do balanço de **31 de dezembro**. Quem os tem está **obrigado ao lucro real** (art. 257, III).
+- **Rendimentos e ganhos (§ 1º):** convertidos pela taxa de **venda** da data em que forem contabilizados no País; moeda sem cotação passa pelo dólar.
+- **Lucros de filiais, sucursais, controladas e coligadas (§ 2º):** adicionados ao lucro líquido quando **disponibilizados**.
+- **Filial e sucursal (§ 3º, p. 40–41):** extensões da própria matriz → lucro disponibilizado **na data do balanço** em que foi apurado, sem precisar de remessa (competência).
+- **Outras regras do art. 446:** as filiais, sucursais e controladas apuram os lucros pelas normas brasileiras (§ 4º); os prejuízos e perdas do exterior **não se compensam com lucros do País** (§ 7º); cada filial, sucursal, controlada ou coligada é considerada **individualmente**, e o lucro é **arbitrado** quando não puder ser determinado (§ 9º); <mark>do IR sobre resultados do exterior não cabe dedução de incentivo fiscal</mark> (§ 10).
+- **Histórico (p. 40–41):** no RIR/1999 (art. 394), controlada e coligada só tributavam no pagamento ou crédito. A MP 2.158-35/2001, art. 74, levou-as à data do balanço (ADI 2.588); o art. 74 foi revogado pela Lei 12.973/2014 a partir de 1º/1/2015.
+
+> [!quote]- Texto literal: RIR/2018, art. 446 (Planalto, vigente)
+> Art. 446. Os lucros, os rendimentos e os ganhos de capital auferidos no exterior serão computados para fins de determinação do lucro real das pessoas jurídicas correspondentes ao balanço levantado em 31 de dezembro de cada ano (Lei nº 9.249, de 1995, art. 25, caput).
+> § 1º Os rendimentos e os ganhos de capital auferidos no exterior serão computados na apuração do lucro líquido das pessoas jurídicas em observância ao seguinte (Lei nº 9.249, de 1995, art. 25, § 1º):
+> I - os rendimentos e os ganhos de capital serão convertidos em reais de acordo com a taxa de câmbio, para venda, na data em que forem contabilizados no País; e
+> II - caso a moeda em que for auferido o rendimento ou o ganho de capital não tiver cotação no País, será convertida em dólares dos Estados Unidos da América e, em seguida, em reais.
+> § 2º Os lucros auferidos no exterior, por intermédio de filiais, sucursais, controladas ou coligadas, serão adicionados ao lucro líquido, para fins de determinação do lucro real, quando disponibilizados para a pessoa jurídica domiciliada no País (Lei nº 9.532, de 1997, art. 1º, caput).
+> § 3º Para fins do disposto no § 2º, os lucros auferidos no exterior, por intermédio de filiais ou sucursais, serão considerados disponibilizados para a empresa no País na data do balanço no qual tiverem sido apurados (Lei nº 9.532, de 1997, art. 1º, § 1º, alínea “a”).
+> § 4º Os lucros auferidos por filiais, sucursais ou controladas, no exterior, de pessoas jurídicas domiciliadas no País serão computados para fins de apuração do lucro real em observância ao seguinte (Lei nº 9.249, de 1995, art. 25, § 2º):
+> I - as filiais, as sucursais e as controladas deverão demonstrar a apuração dos lucros que auferirem em cada um de seus exercícios fiscais, de acordo com as normas da legislação brasileira;
+> II - os lucros a que se refere o inciso I serão adicionados ao lucro líquido da matriz ou da controladora, na proporção de sua participação acionária para apuração do lucro real;
+> III - se a pessoa jurídica se extinguir no curso do exercício, deverá adicionar ao lucro líquido os lucros auferidos por filiais, sucursais ou controladas, até a data do balanço de encerramento; e
+> IV - as demonstrações financeiras das filiais, das sucursais e das controladas que embasarem as demonstrações em reais deverão ser mantidas no País pelo prazo previsto nos incisos II e III do caput do art. 946.
+> § 5º Os lucros auferidos no exterior por coligadas de pessoas jurídicas domiciliadas no País serão computados para fins de apuração do lucro real em observância ao seguinte (Lei nº 9.249, de 1995, art. 25, § 3º):
+> I - os lucros realizados pela coligada serão adicionados ao lucro líquido, na proporção da participação da pessoa jurídica no capital da coligada;
+> II - os lucros computados na apuração do lucro real são aqueles apurados no balanço ou nos balanços levantados pela coligada no curso do período base de apuração da pessoa jurídica;
+> III - se a pessoa jurídica se extinguir no curso do exercício, deverá adicionar ao seu lucro líquido, para fins de apuração do lucro real, a sua participação nos lucros da coligada apurados por esta em balanços levantados até a data do balanço de encerramento da pessoa jurídica; e
+> IV - a pessoa jurídica deverá conservar em seu poder cópia das demonstrações financeiras da coligada.
+> § 6º Os lucros a que se referem os § 4º e § 5º serão convertidos em reais pela taxa de câmbio, para venda, do dia das demonstrações financeiras em que tenham sido apurados os lucros da filial, da sucursal, da controlada ou da coligada (Lei nº 9.249, de 1995, art. 25, § 4º).
+> § 7º Os prejuízos e as perdas decorrentes das operações referidas neste artigo não serão compensados com lucros auferidos no País (Lei nº 9.249, de 1995, art. 25, § 5º).
+> § 8º Os resultados da avaliação dos investimentos no exterior, pelo método da equivalência patrimonial, continuarão a ter o tratamento previsto na legislação vigente, sem prejuízo do disposto nos § 1º, § 4º e § 5º (Lei nº 9.249, de 1995, art. 25, § 6º).
+> § 9º Sem prejuízo do disposto nos § 4º e § 5º, os lucros auferidos no exterior serão (Lei nº 9.430, de 1996, art. 16, caput, incisos I e II):
+> I - considerados de forma individualizada, por filial, sucursal, controlada ou coligada; e
+> II - arbitrados, na hipótese das filiais, das sucursais e das controladas, quando não for possível a determinação de seus resultados, em observância às normas aplicáveis às pessoas jurídicas domiciliadas no País e computados para fins de determinação do lucro real.
+> § 10. Do imposto sobre a renda devido correspondente a lucros, rendimentos ou ganhos de capital oriundos do exterior não será admitida qualquer destinação ou dedução a título de incentivo fiscal (Lei nº 9.430, de 1996, art. 16, § 4º).
+> § 11. Os resultados decorrentes de aplicações financeiras de renda variável no exterior no mesmo país poderão ser consolidados para fins de cômputo do ganho, na determinação do lucro real (Lei nº 9.430, de 1996, art. 16, § 1º).
+> § 12. A parcela do ajuste do valor do investimento em controlada domiciliada no exterior equivalente aos lucros por ela auferidos deverão ser tributadas nos termos estabelecidos no art. 448 (Lei nº 12.973, de 2014, art. 76 e art. 77).
+
+> [!info]- Ponte
+> - [[#IRPJ: lucro real — obrigados e opção (RIR/2018, art. 257)]]: resultado do exterior obriga ao lucro real.
+> - [[#IRPJ: imposto a pagar — antecipações, estimativas e imposto pago no exterior (RIR/2018, arts. 228, 465, 599 e 613)]]: a compensação do imposto pago lá fora.
+
+### IRPJ: lucros de controladas no exterior — competência, consolidação, prejuízos e equiparação (Lei 12.973/2014, arts. 76 a 80 e 83; RIR/2018, arts. 447 a 451 e 454)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Subcontas (art. 76, p. 42):** a controladora (ou equiparada) registra em subcontas da conta de investimento, **individualmente**, o resultado de cada controlada direta e indireta; conversão pela taxa de **venda** do BACEN na data do balanço da controlada; moeda sem cotação passa pelo dólar.
+- **O que se tributa (art. 77, p. 43):** a parcela do ajuste do investimento equivalente aos <mark>lucros antes do imposto sobre a renda (LAIR)</mark>, **excetuada a variação cambial**, no IRPJ e na CSLL. Só os lucros do período, não as demais variações do PL da controlada (§ 1º).
+- **Momento (art. 79, p. 44):** sem consolidação, cada controlada é considerada individualmente: **positiva** → adicionada no balanço de **31/12 do ano em que a controlada apurou** (competência); **negativa** → compensável **só com lucros futuros da mesma controlada** (p. 45–46), com os estoques de prejuízo informados à RFB.
+- **Consolidação (art. 78):** <mark>até o ano-calendário de 2029</mark> (Lei 15.079/2024), os resultados podem ser consolidados, exceto as controladas (I) em país sem troca de informações, (II) em paraíso fiscal ou regime privilegiado, (III) controladas por PJ do inciso II, ou (IV) com **renda ativa própria inferior a 80%** da renda total. A opção é **irretratável** no ano (§ 6º).
+- **Filial e sucursal (art. 92):** as mesmas regras dos arts. 77 a 80 e 85 a 91 valem para o resultado da filial ou sucursal no exterior (p. 44).
+- **Coligada equiparada à controladora (arts. 80 e 83, p. 42–43):** a PJ brasileira que, **em conjunto com pessoas vinculadas**, tem **mais de 50% do capital votante** da coligada no exterior segue o regime das controladas. Vinculadas (p. u.): (I) a controladora; (II) a controlada ou coligada; (III) controle comum ou **10%** do capital de cada uma na mesma pessoa; (IV) associada em consórcio ou condomínio; (V) parente ou afim **até o 3º grau**, cônjuge ou companheiro de conselheiro, administrador, sócio ou controlador; (VI) PJ em paraíso fiscal ou regime privilegiado, **salvo prova** de que seus controladores não estão em I a V.
+- **Localização em paraíso fiscal (p. 45):** não impede a tributação; impede tratamentos específicos (consolidação, pagamento diferido do art. 90).
+
+> [!quote]- Texto literal: Lei 12.973/2014, arts. 76, 77 (caput e §§ 1º e 2º), 78 a 80 e 83 (Planalto, redação vigente)
+> Art. 76. A pessoa jurídica controladora domiciliada no Brasil ou a ela equiparada, nos termos do art. 83, deverá registrar em subcontas da conta de investimentos em controlada direta no exterior, de forma individualizada, o resultado contábil na variação do valor do investimento equivalente aos lucros ou prejuízos auferidos pela própria controlada direta e suas controladas, direta ou indiretamente, no Brasil ou no exterior, relativo ao ano-calendário em que foram apurados em balanço, observada a proporção de sua participação em cada controlada, direta ou indireta.
+> § 1º Dos resultados das controladas diretas ou indiretas não deverão constar os resultados auferidos por outra pessoa jurídica sobre a qual a pessoa jurídica controladora domiciliada no Brasil mantenha o controle direto ou indireto.
+> § 2º A variação do valor do investimento equivalente ao lucro ou prejuízo auferido no exterior será convertida em reais, para efeito da apuração da base de cálculo do imposto de renda e da CSLL, com base na taxa de câmbio da moeda do país de origem fixada para venda, pelo Banco Central do Brasil, correspondente à data do levantamento de balanço da controlada direta ou indireta.
+> § 3º Caso a moeda do país de origem do tributo não tenha cotação no Brasil, o seu valor será convertido em dólares dos Estados Unidos da América e, em seguida, em reais.
+>
+> Art. 77. A parcela do ajuste do valor do investimento em controlada, direta ou indireta, domiciliada no exterior equivalente aos lucros por ela auferidos antes do imposto sobre a renda, excetuando a variação cambial, deverá ser computada na determinação do lucro real e na base de cálculo da Contribuição Social sobre o Lucro Líquido - CSLL da pessoa jurídica controladora domiciliada no Brasil, observado o disposto no art. 76.
+> § 1º A parcela do ajuste de que trata o caput compreende apenas os lucros auferidos no período, não alcançando as demais parcelas que influenciaram o patrimônio líquido da controlada, direta ou indireta, domiciliada no exterior.
+> § 2º O prejuízo acumulado da controlada, direta ou indireta, domiciliada no exterior referente aos anos-calendário anteriores à produção de efeitos desta Lei poderá ser compensado com os lucros futuros da mesma pessoa jurídica no exterior que lhes deu origem, desde que os estoques de prejuízos sejam informados na forma e prazo estabelecidos pela RFB.
+>
+> Art. 78. Até o ano-calendário de 2029, as parcelas de que trata o art. 77 desta Lei poderão ser consideradas de forma consolidada na determinação do lucro real e da base de cálculo da CSLL da controladora no Brasil, excepcionadas as parcelas referentes às pessoas jurídicas investidas que se encontrem em, pelo menos, uma das seguintes situações: (Redação dada pela Lei nº 15.079, de 2024)
+> I - estejam situadas em país com o qual o Brasil não mantenha tratado ou ato com cláusula específica para troca de informações para fins tributários;
+> II - estejam localizadas em país ou dependência com tributação favorecida, ou sejam beneficiárias de regime fiscal privilegiado, de que tratam os arts. 24 e 24-A da Lei nº 9.430, de 27 de dezembro de 1996, ou estejam submetidas a regime de tributação definido no inciso III do caput do art. 84 da presente Lei;
+> III - sejam controladas, direta ou indiretamente, por pessoa jurídica submetida a tratamento tributário previsto no inciso II do caput; ou
+> IV - tenham renda ativa própria inferior a 80% (oitenta por cento) da renda total, nos termos definidos no art. 84.
+> § 1º A consolidação prevista neste artigo deverá conter a demonstração individualizada em subcontas prevista no art. 76 e a demonstração das rendas ativas e passivas na forma e prazo estabelecidos pela Secretaria da Receita Federal do Brasil - RFB.
+> § 2º O resultado positivo da consolidação prevista no caput deverá ser adicionado ao lucro líquido relativo ao balanço de 31 de dezembro do ano-calendário em que os lucros tenham sido apurados pelas empresas domiciliadas no exterior para fins de determinação do lucro real e da base de cálculo da CSLL da pessoa jurídica controladora domiciliada no Brasil.
+> § 3º No caso de resultado negativo da consolidação prevista no caput, a controladora domiciliada no Brasil deverá informar à RFB as parcelas negativas utilizadas na consolidação, no momento da apuração, na forma e prazo por ela estabelecidos.
+> § 4º Após os ajustes decorrentes das parcelas negativas de que trata o § 3º, nos prejuízos acumulados, o saldo remanescente de prejuízo de cada pessoa jurídica poderá ser utilizado na compensação com lucros futuros das mesmas pessoas jurídicas no exterior que lhes deram origem, desde que os estoques de prejuízos sejam informados na forma e prazo estabelecidos pela RFB.
+> § 5º O prejuízo auferido no exterior por controlada de que tratam os §§ 3º, 4º e 5º do art. 77 não poderá ser utilizado na consolidação a que se refere este artigo.
+> § 6º A opção pela consolidação de que trata este artigo é irretratável para o ano-calendário correspondente.
+> § 7º Na ausência da condição do inciso I do caput, a consolidação será admitida se a controladora no Brasil disponibilizar a contabilidade societária em meio digital e a documentação de suporte da escrituração, na forma e prazo a ser estabelecido pela RFB, mantidas as demais condições.
+>
+> Art. 79. Quando não houver consolidação, nos termos do art. 78, a parcela do ajuste do valor do investimento em controlada, direta ou indireta, domiciliada no exterior equivalente aos lucros ou prejuízos por ela auferidos deverá ser considerada de forma individualizada na determinação do lucro real e da base de cálculo da CSLL da pessoa jurídica controladora domiciliada no Brasil, nas seguintes formas:
+> I - se positiva, deverá ser adicionada ao lucro líquido relativo ao balanço de 31 de dezembro do ano-calendário em que os lucros tenham sido apurados pela empresa domiciliada no exterior; e
+> II - se negativa, poderá ser compensada com lucros futuros da mesma pessoa jurídica no exterior que lhes deu origem, desde que os estoques de prejuízos sejam informados na forma e prazo estabelecidos pela Secretaria da Receita Federal do Brasil - RFB.
+>
+> Art. 80. O disposto nesta Seção aplica-se à coligada equiparada à controladora nos termos do art. 83.
+>
+> Art. 83. Para fins do disposto nesta Lei, equipara-se à condição de controladora a pessoa jurídica domiciliada no Brasil que detenha participação em coligada no exterior e que, em conjunto com pessoas físicas ou jurídicas residentes ou domiciliadas no Brasil ou no exterior, consideradas a ela vinculadas, possua mais de 50% (cinquenta por cento) do capital votante da coligada no exterior.
+> Parágrafo único. Para efeitos do disposto no caput, será considerada vinculada à pessoa jurídica domiciliada no Brasil:
+> I - a pessoa física ou jurídica cuja participação societária no seu capital social a caracterize como sua controladora, direta ou indireta, na forma definida nos §§ 1º e 2º do art. 243 da Lei nº 6.404, de 15 de dezembro de 1976;
+> II - a pessoa jurídica que seja caracterizada como sua controlada, direta ou indireta, ou coligada, na forma definida nos §§ 1º e 2º do art. 243 da Lei nº 6.404, de 15 de dezembro de 1976;
+> III - a pessoa jurídica quando esta e a empresa domiciliada no Brasil estiverem sob controle societário ou administrativo comum ou quando pelo menos 10% (dez por cento) do capital social de cada uma pertencer a uma mesma pessoa física ou jurídica;
+> IV - a pessoa física ou jurídica que seja sua associada, na forma de consórcio ou condomínio, conforme definido na legislação brasileira, em qualquer empreendimento;
+> V - a pessoa física que for parente ou afim até o terceiro grau, cônjuge ou companheiro de qualquer de seus conselheiros, administradores, sócios ou acionista controlador em participação direta ou indireta; e
+> VI - a pessoa jurídica residente ou domiciliada em país com tributação favorecida ou beneficiária de regime fiscal privilegiado, conforme dispõem os arts. 24 e 24-A da Lei nº 9.430, de 27 de dezembro de 1996, desde que não comprove que seus controladores não estejam enquadrados nos incisos I a V.
+
+> [!warning]- RIR desatualizado (Lei 15.079/2024)
+> O RIR/2018, art. 449, ainda diz que a consolidação vale "até o ano-calendário de 2022". A Lei 12.973, art. 78, na redação da Lei 15.079/2024, estendeu o prazo **até 2029** (o PDF, p. 45, está certo). O inciso III do art. 84 (regime de subtributação, alíquota nominal inferior a 20%), citado no art. 78, II, foi **revogado** pela Lei 15.079/2024.
+
+> [!tip]- Lupa: controlada × coligada × filial
+> **A ideia em uma frase:** quem manda (controlada, filial) tributa ao apurar; quem só influencia (coligada) tributa ao receber, se cumprir as condições.
+> **Passo a passo:** filial ou sucursal → data do balanço. Controlada (ou coligada equiparada, > 50% do votante com vinculadas) → 31/12 do ano da apuração, pelo LAIR, sem variação cambial. Prejuízo → só com lucro futuro da mesma investida no exterior.
+> **O erro clássico:** usar o lucro **depois** do IR; compensar prejuízo da controlada com lucro da controladora brasileira; equiparar pela participação **isolada** ou pelo capital **total**.
+
+> [!info]- Ponte
+> - [[#IRPJ: preços de transferência — partes relacionadas e transação controlada (Lei 14.596/2023, arts. 3º e 4º)]]: percentuais parecidos (20%, 25%, 50%) com outra finalidade.
+
+### IRPJ: lucros de coligadas no exterior — disponibilização × competência (Lei 12.973/2014, arts. 81, 82 e 82-A; RIR/2018, arts. 452 e 453)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Regime de disponibilização (art. 81, p. 46–47):** o lucro da coligada no exterior entra no lucro real e na base da CSLL no balanço de **31/12 do ano em que for disponibilizado**, desde que a investida **não esteja em paraíso fiscal nem em regime fiscal privilegiado** (inciso II). O inciso I (subtributação) foi **revogado** pela Lei 15.079/2024; o inciso III continua no texto, mas remete ao inciso I revogado (p. 46).
+- **Quando há disponibilização (§ 1º):** (I) na data do **pagamento** ou do **crédito** em conta de obrigação da coligada; (II) no **mútuo**, se a coligada mutuante tiver lucros ou reservas de lucros; (III) no **adiantamento por venda futura** liquidada em prazo maior que o ciclo de produção.
+- **Crédito e pagamento (§ 2º):** creditado = transferência para conta de **passivo exigível** da coligada; pago = crédito em conta bancária, entrega a representante, remessa ao Brasil ou a outra praça, ou emprego do valor em favor da beneficiária (inclusive aumento de capital da coligada).
+- **Regime de competência (art. 82, p. 47):** se a coligada **não cumpre** as condições do art. 81 (está em paraíso fiscal ou regime privilegiado), o resultado é computado como o da controlada: **positivo** em 31/12 do ano da apuração; **negativo**, só com lucros futuros da mesma coligada.
+- **Opção (art. 82-A, Lei 13.259/2016, p. 48):** a PJ pode **optar** pela competência mesmo cumprindo as condições do art. 81.
+- **Equiparada à controladora (arts. 81, § 4º, 82, § 2º, e 82-A, § 1º):** nada disso se aplica; segue o regime das controladas.
+- **Empreendimento controlado em conjunto** com partes não vinculadas equipara-se a coligada (art. 81, § 5º).
+- **Prejuízos da coligada (IN SRF 213/2002, art. 4º, só pelo PDF, p. 48–49):** vedada a compensação com lucros da PJ no Brasil; só com lucros da **mesma** coligada.
+
+> [!quote]- Texto literal: Lei 12.973/2014, arts. 81, 82 e 82-A (Planalto, redação vigente)
+> Art. 81. Os lucros auferidos por intermédio de coligada domiciliada no exterior serão computados na determinação do lucro real e da base de cálculo da CSLL no balanço levantado no dia 31 de dezembro do ano-calendário em que tiverem sido disponibilizados para a pessoa jurídica domiciliada no Brasil, desde que se verifiquem as seguintes condições, cumulativamente, relativas à investida:
+> I - (Revogado pela Lei nº 15.079, de 2024)
+> II - não esteja localizada em país ou dependência com tributação favorecida, ou não seja beneficiária de regime fiscal privilegiado, de que tratam os arts. 24 e 24-A da Lei nº 9.430, de 27 de dezembro de 1996;
+> III - não seja controlada, direta ou indiretamente, por pessoa jurídica submetida a tratamento tributário previsto no inciso I.
+> § 1º Para efeitos do disposto neste artigo, os lucros serão considerados disponibilizados para a empresa coligada no Brasil:
+> I - na data do pagamento ou do crédito em conta representativa de obrigação da empresa no exterior;
+> II - na hipótese de contratação de operações de mútuo, se a mutuante, coligada, possuir lucros ou reservas de lucros; ou
+> III - na hipótese de adiantamento de recursos efetuado pela coligada, por conta de venda futura, cuja liquidação, pela remessa do bem ou serviço vendido, ocorra em prazo superior ao ciclo de produção do bem ou serviço.
+> § 2º Para efeitos do disposto no inciso I do § 1º, considera-se:
+> I - creditado o lucro, quando ocorrer a transferência do registro de seu valor para qualquer conta representativa de passivo exigível da coligada domiciliada no exterior; e
+> II - pago o lucro, quando ocorrer:
+> a) o crédito do valor em conta bancária, em favor da coligada no Brasil;
+> b) a entrega, a qualquer título, a representante da beneficiária;
+> c) a remessa, em favor da beneficiária, para o Brasil ou para qualquer outra praça; ou
+> d) o emprego do valor, em favor da beneficiária, em qualquer praça, inclusive no aumento de capital da coligada, domiciliada no exterior.
+> § 3º Os lucros auferidos por intermédio de coligada domiciliada no exterior que não atenda aos requisitos estabelecidos no caput serão tributados na forma do art. 82.
+> § 4º O disposto neste artigo não se aplica às hipóteses em que a pessoa jurídica coligada domiciliada no Brasil for equiparada à controladora nos termos do art. 83.
+> § 5º Para fins do disposto neste artigo, equiparam-se à condição de coligada os empreendimentos controlados em conjunto com partes não vinculadas.
+>
+> Art. 82. Na hipótese em que se verifique o descumprimento de pelo menos uma das condições previstas no caput do art. 81, o resultado na coligada domiciliada no exterior equivalente aos lucros ou prejuízos por ela apurados deverá ser computado na determinação do lucro real e na base de cálculo da CSLL da pessoa jurídica investidora domiciliada no Brasil, nas seguintes formas:
+> I - se positivo, deverá ser adicionado ao lucro líquido relativo ao balanço de 31 de dezembro do ano-calendário em que os lucros tenham sido apurados pela empresa domiciliada no exterior; e
+> II - se negativo, poderá ser compensado com lucros futuros da mesma pessoa jurídica no exterior que lhes deu origem, desde que os estoques de prejuízos sejam informados na forma e prazo estabelecidos pela Secretaria da Receita Federal do Brasil - RFB.
+> § 1º Os resultados auferidos por intermédio de outra pessoa jurídica, na qual a coligada no exterior mantiver qualquer tipo de participação societária, ainda que indiretamente, serão consolidados no seu balanço para efeito de determinação do lucro real e da base de cálculo da CSLL da coligada no Brasil.
+> § 2º O disposto neste artigo não se aplica às hipóteses em que a pessoa jurídica coligada domiciliada no Brasil é equiparada à controladora nos termos do art. 83.
+>
+> Art. 82-A. Opcionalmente, a pessoa jurídica domiciliada no Brasil poderá oferecer à tributação os lucros auferidos por intermédio de suas coligadas no exterior na forma prevista no art. 82, independentemente do descumprimento das condições previstas no caput do art. 81. (Incluído pela Lei nº 13.259, de 2016)
+> § 1º O disposto neste artigo não se aplica às hipóteses em que a pessoa jurídica coligada domiciliada no Brasil é equiparada à controladora, nos termos do art. 83. (Incluído pela Lei nº 13.259, de 2016)
+> § 2º A Secretaria da Receita Federal do Brasil estabelecerá a forma e as condições para a opção de que trata o caput. (Incluído pela Lei nº 13.259, de 2016)
+
+> [!warning]- RIR desatualizado (Lei 15.079/2024)
+> O RIR/2018, art. 452, I, ainda exige que a coligada "não esteja sujeita a regime de subtributação" (art. 455, III: alíquota nominal inferior a 20%). A Lei 15.079/2024 revogou o art. 81, I, e o art. 84, III, da Lei 12.973. Hoje a única condição efetiva é a do inciso II (não estar em paraíso fiscal nem em regime privilegiado). Na prova, cuidado com a literalidade do RIR.
+
+> [!tip]- Lupa: o que faz a coligada "virar" competência
+> **A ideia em uma frase:** coligada comum tributa no caixa; coligada em paraíso fiscal (ou por opção) tributa na apuração.
+> **Passo a passo:** (1) É equiparada à controladora? → regime das controladas. (2) Está em paraíso fiscal ou regime privilegiado? → competência (art. 82). (3) Não está? → disponibilização (art. 81), salvo opção pela competência (art. 82-A).
+> **O erro clássico:** exigir o pagamento em dinheiro (mútuo, adiantamento e crédito em passivo também disponibilizam); dizer que coligada em paraíso fiscal só tributa na remessa.
+
+### IRPJ: resultados no exterior — imposto pago lá fora e pagamento na proporção da distribuição (Lei 12.973/2014, arts. 87, 90 a 92)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Dedução do imposto pago pela controlada (art. 87):** na proporção da participação, até o limite do IR brasileiro sobre as parcelas positivas (§ 4º: IRPJ e adicional). O excesso pode ser deduzido da **CSLL** devida sobre as mesmas parcelas (§ 8º). Conta como imposto sobre a renda qualquer tributo sobre lucros, **inclusive tributação mínima** (Lei 15.079/2024), de unidade federada estrangeira, pago em dinheiro ou bens, com documento oficial (§ 1º). Documento reconhecido pelo órgão arrecadador e pelo consulado brasileiro (§ 9º).
+- **Crédito presumido de 9% (§ 10):** <mark>até o ano-calendário de 2029</mark>, sobre a parcela positiva de controladas em fabricação de bebidas, alimentos, construção de edifícios e infraestrutura e demais indústrias em geral.
+- **Pagamento na proporção dos lucros distribuídos (art. 90, p. 45):** por opção, o IRPJ e a CSLL sobre os resultados das controladas (arts. 77 a 80) e das coligadas em competência (art. 82) podem ser pagos conforme a distribuição nos anos seguintes, com:
+  - distribuição mínima de <mark>12,5% no 1º ano</mark> subsequente; e
+  - distribuição do saldo até o <mark>8º ano</mark> subsequente.
+  - A partir do 2º ano, juros pela Libor mais variação cambial (dedutíveis, § 4º); na fusão, cisão, incorporação ou extinção, paga-se até a data do evento (§ 3º); infração ao art. 91 dá **multa isolada de 75%** (§ 1º).
+- **Quem pode optar (art. 91):** só controlada **fora** de paraíso fiscal e de regime privilegiado (II), não controlada por PJ nessa situação (III) e com **renda ativa própria ≥ 80%** (IV). O inciso I (subtributação) foi revogado pela Lei 15.079/2024. Vale também para filial e sucursal (art. 92).
+
+> [!quote]- Texto literal: Lei 12.973/2014, arts. 87, 90, 91 e 92 (Planalto, redação vigente)
+> Art. 87. A pessoa jurídica poderá deduzir, na proporção de sua participação, o imposto sobre a renda pago no exterior pela controlada direta ou indireta, incidente sobre as parcelas positivas computadas na determinação do lucro real da controladora no Brasil, até o limite dos tributos sobre a renda incidentes no Brasil sobre as referidas parcelas.
+> § 1º Para efeitos do disposto no caput deste artigo, considera-se imposto sobre a renda o tributo que incida sobre lucros, independentemente da denominação oficial adotada, inclusive imposto a título de tributação mínima, bem como do fato de ser este de competência de unidade da federação do país de origem e de o pagamento ser exigido em dinheiro ou outros bens, desde que comprovado por documento oficial emitido pela administração tributária estrangeira, inclusive quanto ao imposto retido na fonte sobre o lucro distribuído para a controladora brasileira. (Redação dada pela Lei nº 15.079, de 2024)
+> § 1º-A. Para fins da dedução do imposto a título de tributação mínima a que se refere o § 1º deste artigo, a determinação do montante do imposto pago pela controlada direta ou indireta da pessoa jurídica deverá observar regulamentação a ser editada pela Secretaria Especial da Receita Federal do Brasil. (Incluído dada pela Lei nº 15.079, de 2024)
+> § 2º No caso de consolidação, deverá ser considerado para efeito da dedução prevista no caput o imposto sobre a renda pago pelas pessoas jurídicas cujos resultados positivos tiverem sido consolidados.
+> § 3º No caso de não haver consolidação, a dedução de que trata o caput será efetuada de forma individualizada por controlada, direta ou indireta.
+> § 4º O valor do tributo pago no exterior a ser deduzido não poderá exceder o montante do imposto sobre a renda e adicional, devidos no Brasil, sobre o valor das parcelas positivas dos resultados, incluído na apuração do lucro real.
+> § 5º O tributo pago no exterior a ser deduzido será convertido em reais, tomando-se por base a taxa de câmbio da moeda do país de origem fixada para venda pelo Banco Central do Brasil, correspondente à data do balanço apurado ou na data da disponibilização.
+> § 6º Caso a moeda do país de origem do tributo não tenha cotação no Brasil, o seu valor será convertido em dólares dos Estados Unidos da América e, em seguida, em reais.
+> § 7º Na hipótese de os lucros da controlada, direta ou indireta, virem a ser tributados no exterior em momento posterior àquele em que tiverem sido tributados pela controladora domiciliada no Brasil, a dedução de que trata este artigo deverá ser efetuada no balanço correspondente ao ano-calendário em que ocorrer a tributação, ou em ano-calendário posterior, e deverá respeitar os limites previstos nos §§ 4º e 8º deste artigo.
+> § 8º O saldo do tributo pago no exterior que exceder o valor passível de dedução do valor do imposto sobre a renda e adicional devidos no Brasil poderá ser deduzido do valor da CSLL, devida em virtude da adição à sua base de cálculo das parcelas positivas dos resultados oriundos do exterior, até o valor devido em decorrência dessa adição.
+> § 9º Para fins de dedução, o documento relativo ao imposto sobre a renda pago no exterior deverá ser reconhecido pelo respectivo órgão arrecadador e pelo Consulado da Embaixada Brasileira no país em que for devido o imposto.
+> § 10. Até o ano-calendário de 2029, a controladora no Brasil poderá deduzir até 9% (nove por cento), a título de crédito presumido, sobre a renda incidentes sobre a parcela positiva computada no lucro real, observados o disposto no § 2º deste artigo e as condições previstas nos incisos I e IV do caput do art. 91 desta Lei, relativos a investimento em pessoas jurídicas no exterior que realizem as atividades de fabricação de bebidas, de fabricação de produtos alimentícios e de construção de edifícios e de obras de infraestrutura, além das demais indústrias em geral. (Redação dada pela Lei nº 15.079, de 2024)
+> § 11. O Poder Executivo poderá, desde que não resulte em prejuízo aos investimentos no País, ampliar o rol de atividades com investimento em pessoas jurídicas no exterior de que trata o § 10.
+>
+> Art. 90. À opção da pessoa jurídica, o imposto sobre a renda e a CSLL devidos decorrentes do resultado considerado na apuração da pessoa jurídica domiciliada no Brasil, nos termos dos arts. 77 a 80 e 82, poderão ser pagos na proporção dos lucros distribuídos nos anos subsequentes ao encerramento do período de apuração a que corresponder, observado o 8º (oitavo) ano subsequente ao período de apuração para a distribuição do saldo remanescente dos lucros ainda não oferecidos a tributação, assim como a distribuição mínima de 12,50% (doze inteiros e cinquenta centésimos por cento) no 1º (primeiro) ano subsequente.
+> § 1º No caso de infração ao art. 91, será aplicada multa isolada de 75% (setenta e cinco por cento) sobre o valor do tributo declarado.
+> § 2º A opção, na forma prevista neste artigo, aplica-se, exclusivamente, ao valor informado pela pessoa jurídica domiciliada no Brasil em declaração que represente confissão de dívida e constituição do crédito tributário, relativa ao período de apuração dos resultados no exterior, na forma estabelecida pela Receita Federal do Brasil - RFB.
+> § 3º No caso de fusão, cisão, incorporação, encerramento de atividade ou liquidação da pessoa jurídica domiciliada no Brasil, o pagamento do tributo deverá ser feito até a data do evento ou da extinção da pessoa jurídica, conforme o caso.
+> § 4º O valor do pagamento, a partir do 2º (segundo) ano subsequente, será acrescido de juros calculados com base na taxa London Interbank Offered Rate - Libor, para depósitos em dólares dos Estados Unidos da América pelo prazo de 12 (doze) meses, referente ao último dia útil do mês civil imediatamente anterior ao vencimento, acrescida da variação cambial dessa moeda, definida pelo Banco Central do Brasil, pro rata tempore, acumulados anualmente, calculados na forma definida em ato do Poder Executivo, sendo os juros dedutíveis na apuração do lucro real e da base de cálculo da CSLL.
+>
+> Art. 91. A opção pelo pagamento do imposto sobre a renda e da CSLL, na forma do art. 90, poderá ser realizada somente em relação à parcela dos lucros decorrentes dos resultados considerados na apuração da pessoa jurídica domiciliada no Brasil de controlada, direta ou indireta, no exterior:
+> I - (Revogado pela Lei nº 15.079, de 2024)
+> II - não localizada em país ou dependência com tributação favorecida, ou não beneficiária de regime fiscal privilegiado, de que tratam os arts. 24 e 24-A da Lei nº 9.430, de 27 de dezembro de 1996;
+> III - não controlada, direta ou indiretamente, por pessoa jurídica submetida ao tratamento tributário previsto no inciso II do caput; e
+> IV - que tenha renda ativa própria igual ou superior a 80% (oitenta por cento) da sua renda total, conforme definido no art. 84.
+>
+> Art. 92. Aplica-se o disposto nos arts. 77 a 80 e nos arts. 85 a 91 ao resultado obtido por filial ou sucursal, no exterior.
+
+> [!warning]- RIR desatualizado (Lei 15.079/2024)
+> O RIR/2018, art. 458, § 9º, limita o crédito presumido de 9% a 2022, e o art. 926, I, ainda exige não estar em subtributação. Valem a Lei 12.973, art. 87, § 10 (até 2029), e o art. 91, I, revogado. O PDF trata só do art. 90 (12,5% e 8º ano).
+
+> [!info]- Ponte
+> - [[#IRPJ: imposto a pagar — antecipações, estimativas e imposto pago no exterior (RIR/2018, arts. 228, 465, 599 e 613)]]: o art. 465 do RIR (rendimentos e serviços diretos no exterior).
+
+### IRPJ: ganhos e perdas de capital e venda a longo prazo (RIR/2018, arts. 501 a 503)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **O que é (art. 501, p. 49):** resultado na **alienação** (inclusive desapropriação), **baixa** por perecimento, extinção, desgaste, obsolescência ou exaustão, ou **liquidação** de bens do **ativo não circulante** classificados como **investimentos, imobilizado ou intangível**. Positivo = ganho; negativo = perda. Entra no lucro real.
+- **Valor contábil (§ 1º):** o registrado, **menos** depreciação, amortização ou exaustão acumuladas e perdas estimadas. A depreciação acelerada antes excluída é **adicionada** na alienação ou baixa (§ 2º).
+- **Valor justo (p. 50):** segundo o PDF, ganhos e perdas de avaliação a valor justo não integram o valor contábil, salvo se o ganho já tiver sido tributado. O PDF cita o "RIR, art. 595, § 4º", que trata do presumido. A Lei 12.973/2014 (arts. 13 e 14, conferidos no Planalto) diz que o ganho ou a perda de valor justo evidenciado em **subconta** só pesa no lucro real **à medida que o ativo for realizado** (inclusive por alienação ou baixa) ou o passivo liquidado; sem subconta, o ganho é tributado e a perda é indedutível.
+- **Devolução de capital em bens (art. 502):** pode ser pelo valor contábil ou de mercado; pelo de mercado, a diferença é ganho de capital da PJ do lucro real.
+- **Venda a longo prazo (art. 503, p. 50):** recebimento do preço, no todo ou em parte, **após o término do ano-calendário seguinte** ao da contratação → o lucro pode ser reconhecido **na proporção da parcela recebida** em cada período (controle no Lalur).
+
+> [!quote]- Texto literal: RIR/2018, arts. 501 a 503 (Planalto, vigente)
+> Art. 501. Serão classificados como ganhos ou perdas de capital e computados, para fins de determinação do lucro real, os resultados na alienação, na desapropriação, na baixa por perecimento, na extinção, no desgaste, na obsolescência ou na exaustão, ou na liquidação de bens do ativo não circulante, classificados como investimentos, imobilizado ou intangível (Decreto-Lei nº 1.598, de 1977, art. 31, caput).
+> § 1º Ressalvadas as disposições especiais, a determinação do ganho ou da perda de capital terá por base o valor contábil do bem, assim entendido aquele que estiver registrado na escrituração do contribuinte, subtraído, se for o caso, da depreciação, da amortização ou da exaustão acumulada e das perdas estimadas no valor de ativos (Decreto-Lei nº 1.598, de 1977, art. 31, § 1º).
+> § 2º A parcela de depreciação anteriormente excluída do lucro líquido para fins de apuração do lucro real deverá ser adicionada na apuração do imposto sobre a renda no período de apuração em que ocorrer a alienação ou a baixa do ativo (Decreto-Lei nº 1.598, de 1977, art. 31, § 6º).
+>
+> Art. 502. Os bens e os direitos do ativo da pessoa jurídica, que forem entregues ao titular, ao sócio ou ao acionista, a título de devolução de sua participação no capital social, poderão ser avaliados pelo valor contábil ou pelo valor de mercado (Lei nº 9.249, de 1995, art. 22, caput).
+> Parágrafo único. Na hipótese de a devolução realizar-se pelo valor de mercado, a diferença entre este valor e o valor contábil dos bens ou dos direitos entregues será considerada ganho de capital, que será computado nos resultados da pessoa jurídica tributada com base no lucro real (Lei nº 9.249, de 1995, art. 22, § 1º).
+>
+> Art. 503. Nas vendas de bens do ativo não circulante classificados como investimentos, imobilizado ou intangível, para recebimento do preço, no todo ou em parte, após o término do ano-calendário seguinte ao da contratação, o contribuinte poderá, para fins de determinar o lucro real, reconhecer o lucro na proporção da parcela do preço recebida em cada período de apuração (Decreto-Lei nº 1.598, de 1977, art. 31, § 2º).
+> Parágrafo único. Caso o contribuinte tenha reconhecido o lucro na escrituração comercial no período de apuração em que ocorreu a venda, os ajustes e o controle decorrentes da aplicação do disposto neste artigo serão efetuados no Lalur (Decreto-Lei nº 1.598, de 1977, art. 6º, §2º e §3º, e art. 8º, caput, inciso I).
+
+> [!info]- Ponte
+> - [[#IRPJ: regime de competência, exceções e inexatidão (RIR/2018, arts. 258, § 1º, 285, 407, 480, 484, 499 e 503)]]: o art. 503 como exceção à competência.
+> - [[#IRPJ: isenções (RIR/2018, arts. 184 a 192 e 861)]]: desapropriação para reforma agrária (art. 505).
+
+### IRPJ: atividade rural da pessoa jurídica (RIR/2018, arts. 325, 477 e 583)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Atividades rurais (p. 51):** agricultura; pecuária; extração e exploração vegetal e animal; apicultura, avicultura, suinocultura, piscicultura e afins; **transformação** do produto pelo próprio produtor, com equipamentos usuais e **só matéria-prima da área explorada**, sem alterar a composição (leite pasteurizado, mel, suco de laranja embalado); cultivo de florestas para corte. **Não é rural** a mera intermediação de animais e produtos agrícolas.
+- **Mesma alíquota (art. 477):** IRPJ de 15% e adicional de 10% como as demais PJ.
+- **Depreciação integral (art. 325):** bens do imobilizado, **exceto a terra nua**, adquiridos para uso na atividade rural podem ser depreciados **integralmente no ano da aquisição** (exclusão no Lalur).
+- **Prejuízo rural (art. 583):** compensável com resultado positivo **da mesma atividade** em períodos posteriores, **sem a trava de 30%**.
+
+> [!quote]- Texto literal: RIR/2018, arts. 325, 477 e 583 (Planalto, vigente)
+> Art. 325. Os bens do ativo não circulante imobilizado, exceto a terra nua, adquiridos por pessoa jurídica que explore a atividade rural, de que trata o art. 51, para uso nessa atividade, poderão ser depreciados integralmente no próprio ano de aquisição (Medida Provisória nº 2.159-70, de 2001, art. 6º).
+>
+> Art. 477. A pessoa jurídica que tenha por objeto a exploração da atividade rural pagará o imposto sobre a renda e o adicional de acordo com as normas aplicáveis às demais pessoas jurídicas (Lei nº 9.249, de 1995, art. 2º e art. 3º).
+>
+> Art. 583. O prejuízo apurado pela pessoa jurídica na exploração de atividade rural poderá ser compensado com o resultado positivo obtido na mesma atividade em períodos de apuração posteriores, desconsiderado o limite previsto no caput do art. 580 (Lei nº 8.023, de 1990, art. 14).
+
+> [!info]- Ponte
+> - [[#IRPJ: compensação de prejuízos fiscais — trava de 30%, não operacionais e atividade rural (RIR/2018, arts. 579 a 585)]]: a trava geral.
+> - [[#IRPF: atividade rural da pessoa física (RIR/2018, arts. 50 a 56)]]: as mesmas atividades na pessoa física.
+
+### IRPJ: reorganizações societárias — mais-valia, goodwill e compra vantajosa na incorporação (RIR/2018, arts. 431 a 435)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **O que o PDF repete (p. 52–55):** sucessão e solidariedade na cisão (art. 196), apuração na data do evento e balanço específico (arts. 217, § 1º, e 232), transformação sem efeito no período (art. 231), prejuízo da sucedida (art. 585) e transferência de incentivos (art. 670) já estão nos headings da ponte abaixo.
+- **Regra geral (art. 422, p. 55):** a amortização da mais-valia e do goodwill **não é dedutível** enquanto a investidora só detém a participação.
+- **Na incorporação, fusão ou cisão (p. 56–57):**
+
+| Parcela | Artigo | Tratamento depois do evento |
+| --- | --- | --- |
+| **Mais-valia** | 431 | integra o custo do bem que lhe deu causa (depreciação, amortização, exaustão e ganho de capital); se o bem não foi para a sucessora na cisão, dedução em quotas mensais em **no mínimo 5 anos** |
+| **Menos-valia** | 432 | integra o custo do bem; se o bem não foi, tributação em quotas mensais em **no máximo 5 anos** |
+| **Goodwill** | 433 | **pode** ser excluído à razão de <mark>1/60, no máximo</mark>, por mês |
+| **Compra vantajosa** | 434 | **deve** ser computada à razão de <mark>1/60, no mínimo</mark>, por mês |
+
+- **Condições (arts. 431, § 3º, e 433, § 1º):** aquisição entre **partes não dependentes**; laudo elaborado e protocolado ou registrado **no prazo**; valores identificáveis em subcontas. O laudo com vícios relevantes é desconsiderado. A vedação por falta de laudo não alcança participações adquiridas até 31/12/2013 (optantes) ou 31/12/2014.
+- **Incorporação reversa (§ 4º do art. 433 e § 6º do art. 431):** vale também quando a incorporada, fusionada ou cindida é a **própria investidora** (a investida incorpora a investidora: o "ágio de si mesmo", p. 57).
+- **Partes dependentes (art. 435):** mesmo controlador; relação de controle entre adquirente e alienante; alienante sócio, titular, conselheiro ou administrador da adquirente; parente ou afim **até o 3º grau**, cônjuge ou companheiro dessas pessoas; outras relações com dependência comprovada. Nesses casos **não há** o aproveitamento dos arts. 431 e 433.
+
+> [!quote]- Texto literal: RIR/2018, arts. 431 a 435 (Planalto, vigente)
+> Art. 431. Nas hipóteses de incorporação, fusão ou cisão, o saldo existente na contabilidade, na data da aquisição da participação societária, referente à mais-valia de que trata o inciso II do caput do art. 421, decorrente da aquisição de participação societária entre partes não dependentes, poderá ser considerado como integrante do custo do bem ou do direito que lhe deu causa, para fins de determinação de ganho ou perda de capital e do cômputo da depreciação, da amortização ou da exaustão (Lei nº 12.973, de 2014, art. 20, caput).
+> § 1º Se o bem ou o direito que deu causa ao valor de que trata o caput não houver sido transferido, na hipótese de cisão, para o patrimônio da sucessora, esta poderá, para fins de apuração do lucro real, deduzir a referida importância em quotas fixas mensais e no prazo mínimo de cinco anos, contado da data do evento (Lei nº 12.973, de 2014, art. 20, § 1º).
+> § 2º A dedutibilidade da despesa de depreciação, amortização ou exaustão fica condicionada a que o bem ou o direito esteja intrinsecamente relacionado com a produção ou a comercialização dos bens e dos serviços (Lei nº 12.973, de 2014, art. 20, § 2º).
+> § 3º O contribuinte não poderá utilizar o disposto neste artigo quando (Lei nº 12.973, de 2014, art. 20, § 3º):
+> I - o laudo a que se refere o § 2º do art. 421 não for elaborado e protocolado ou registrado tempestivamente; ou
+> II - os valores que compõem o saldo da mais-valia não puderem ser identificados em decorrência da não observância ao disposto no § 3º do art. 427 ou no § 1º do art. 437.
+> § 4º O laudo de que trata o inciso I do § 3º será desconsiderado na hipótese em que os dados dele constantes apresentarem comprovadamente vícios ou incorreções de caráter relevante (Lei nº 12.973, de 2014, art. 20, § 4º).
+> § 5º A vedação prevista no inciso I do § 3º não se aplica às participações societárias adquiridas (Lei nº 12.973, de 2014, art. 20, § 5º):
+> I - até 31 de dezembro de 2013, para os optantes a que se refere o §1º do art. 211; ou
+> II - até 31 de dezembro de 2014, para os demais casos.
+> § 6º O disposto neste artigo aplica-se inclusive quando a empresa incorporada, fusionada ou cindida for aquela que detinha a propriedade da participação societária (Lei nº 12.973, de 2014, art. 24).
+>
+> Art. 432. Nas hipóteses de incorporação, fusão ou cisão, o saldo existente na contabilidade, na data da aquisição da participação societária, referente à menos-valia de que trata o inciso II do caput do art. 421 deverá ser considerado como integrante do custo do bem ou do direito que lhe deu causa para fins de determinação de ganho ou perda de capital e do cômputo da depreciação, da amortização ou da exaustão (Lei nº 12.973, de 2014, art. 21, caput).
+> § 1º Se o bem ou o direito que deu causa ao valor de que trata o caput não houver sido transferido, na hipótese de cisão, para o patrimônio da sucessora, esta poderá, para fins de apuração do lucro real, diferir o reconhecimento da referida importância e oferecer à tributação quotas fixas mensais no prazo máximo de cinco anos, contado da data do evento (Lei nº 12.973, de 2014, art. 21, § 1º).
+> § 2º A dedutibilidade da despesa de depreciação, amortização ou exaustão fica condicionada a que o bem ou o direito esteja intrinsecamente relacionado com a produção ou a comercialização dos bens e dos serviços (Lei nº 12.973, de 2014, art. 21, § 2º).
+> § 3º O valor de que trata o caput será considerado como integrante do custo dos bens ou dos direitos que forem realizados em menor prazo depois da data do evento quando (Lei nº 12.973, de 2014, art. 21, § 3º):
+> I - o laudo a que se refere o § 2º do art. 421 não for elaborado e tempestivamente protocolado ou registrado; ou
+> II - os valores que compõem o saldo da menos-valia não puderem ser identificados em decorrência da não observância ao disposto no § 3º do art. 427 ou no § 1º do art. 437.
+> § 4º O laudo de que trata o inciso I do § 3º será desconsiderado na hipótese em que os dados dele constantes apresentarem comprovadamente vícios ou incorreções de caráter relevante (Lei nº 12.973, de 2014, art. 21, § 4º).
+> § 5º A vedação prevista no inciso I do § 3º não se aplica às participações societárias adquiridas (Lei nº 12.973, de 2014, art. 20, § 5º):
+> I - até 31 de dezembro de 2013, para os optantes a que se refere o §1º do art. 211; ou
+> II - até 31 de dezembro de 2014, para os demais casos.
+> § 6º O disposto neste artigo aplica-se inclusive quando a empresa incorporada, fusionada ou cindida for aquela que detinha a propriedade da participação societária (Lei nº 12.973, de 2014, art. 24).
+>
+> Art. 433. A pessoa jurídica que absorver patrimônio de outra em decorrência de incorporação, fusão ou cisão, na qual detinha participação societária adquirida com ágio por rentabilidade futura (goodwill) decorrente da aquisição de participação societária entre partes não dependentes, apurado de acordo com o disposto no inciso III do caput do art. 421, poderá excluir, para fins de apuração do lucro real dos períodos de apuração subsequentes, o saldo do referido ágio existente na contabilidade na data da aquisição da participação societária à razão de um sessenta avos, no máximo, para cada mês do período de apuração (Lei nº 12.973, de 2014, art. 22, caput).
+> § 1º O contribuinte não poderá utilizar o disposto neste artigo quando (Lei nº 12.973, de 2014, art. 22, § 1º):
+> I - o laudo a que se refere o § 2º do art. 421 não for elaborado e tempestivamente protocolado ou registrado; e
+> II - os valores que compõem o saldo do ágio por rentabilidade futura (goodwill) não puderem ser identificados em decorrência da não observância ao disposto no § 3º do art. 427 ou no § 1º do art. 437.
+> § 2º O laudo de que trata o inciso I do § 1º será desconsiderado na hipótese em que os dados dele constantes apresentarem comprovadamente vícios ou incorreções de caráter relevante (Lei nº 12.973, de 2014, art. 22, § 2º).
+> § 3º A vedação prevista no inciso I do § 1º não se aplica às participações societárias adquiridas (Lei nº 12.973, de 2014, art. 20, § 5º):
+> I - até 31 de dezembro de 2013, para os optantes a que se refere o §1º do art. 211; ou
+> II - até 31 de dezembro de 2014, para os demais casos.
+> § 4º O disposto neste artigo aplica-se inclusive quando a empresa incorporada, fusionada ou cindida for aquela que detinha a propriedade da participação societária (Lei nº 12.973, de 2014, art. 24).
+>
+> Art. 434. A pessoa jurídica que absorver patrimônio de outra em decorrência de incorporação, fusão ou cisão, na qual detinha participação societária adquirida com ganho proveniente de compra vantajosa de acordo com o § 4º do art. 421, deverá computar o referido ganho para fins de determinação do lucro real dos períodos de apuração subsequentes à data do evento à razão de um sessenta avos, no mínimo, para cada mês do período de apuração (Lei nº 12.973, de 2014, art. 23, caput).
+> Parágrafo único. O disposto neste artigo aplica-se inclusive quando a empresa incorporada, fusionada ou cindida for aquela que detinha a propriedade da participação societária (Lei nº 12.973, de 2014, art. 24).
+>
+> Art. 435. Para fins do disposto nos art. 431 e art. 433, consideram-se partes dependentes quando (Lei nº 12.973, de 2014, art. 25, caput):
+> I - o adquirente e o alienante são controlados, direta ou indiretamente, pela mesma parte ou partes (Lei nº 12.973, de 2014, art. 25, caput, inciso I);
+> II - houver relação de controle entre o adquirente e o alienante (Lei nº 12.973, de 2014, art. 25, caput, inciso II);
+> III - o alienante for sócio, titular, conselheiro ou administrador da pessoa jurídica adquirente (Lei nº 12.973, de 2014, art. 25, caput, inciso III);
+> IV - o alienante for parente ou afim até o terceiro grau, cônjuge ou companheiro das pessoas relacionadas no inciso III (Lei nº 12.973, de 2014, art. 25, caput, inciso IV); ou
+> V - em decorrência de outras relações não descritas no inciso I ao inciso IV, em que fique comprovada a dependência societária (Lei nº 12.973, de 2014, art. 25, caput, inciso V).
+> Parágrafo único. Na hipótese de participação societária adquirida em estágios, a relação de dependência entre o alienante e o adquirente de que trata este artigo deverá ser verificada no ato da primeira aquisição, desde que as condições do negócio estejam previstas no instrumento negocial (Lei nº 12.973, de 2014, art. 25, parágrafo único).
+
+> [!warning]- Divergências do PDF
+> - O PDF (p. 57) atribui ao "§ 3º do art. 433" a incorporação reversa, mas transcreve o § 4º, que é o certo.
+> - O RIR, art. 433, § 1º, liga os incisos I e II por "e". A Lei 12.973, art. 22, § 1º (Planalto), fonte do dispositivo, não usa conjunção: são duas vedações autônomas (falta de laudo tempestivo **ou** goodwill não identificável em subconta), como no art. 431, § 3º, que usa "ou".
+> - Declaração da sucedida: o PDF (p. 54) diz "até o último dia útil do mês subsequente ao do evento"; o RIR, art. 232, § 4º, deixa forma e prazo para a RFB e dispensa a incorporadora sob o mesmo controle desde o ano anterior (§ 5º).
+
+> [!tip]- Lupa: no máximo × no mínimo
+> **A ideia em uma frase:** o que reduz imposto vai devagar; o que aumenta vai depressa.
+> **Passo a passo:** goodwill reduz o lucro real → **no máximo** 1/60 ao mês (não pode acelerar). Compra vantajosa aumenta o lucro real → **no mínimo** 1/60 ao mês (não pode adiar). Mais e menos-valia → viram custo do bem.
+> **O erro clássico:** trocar "máximo" e "mínimo"; aceitar o goodwill entre partes dependentes ou sem laudo tempestivo.
+
+> [!info]- Ponte
+> - [[#IRPJ: responsabilidade dos sucessores (RIR/2018, arts. 196 a 199)]]: sucessão e solidariedade na cisão.
+> - [[#IRPJ: fato gerador, período de apuração e eventos especiais (RIR/2018, arts. 209, 210, 217 e 232)]]: data do evento e balanço específico.
+> - [[#IRPJ: compensação de prejuízos fiscais — trava de 30%, não operacionais e atividade rural (RIR/2018, arts. 579 a 585)]]: a sucessora não compensa o prejuízo da sucedida.
+> - [[#IRPJ: incentivos — transferência na incorporação, perda e restrição (RIR/2018, arts. 670 a 675)]]: incentivos passam à incorporadora só a pedido.
+> - [[#IRPJ: investimentos avaliados pelo MEP — desdobramento do custo, ajustes e baixa (RIR/2018, arts. 420 a 426 e 507 a 509)]]: de onde vêm as três subcontas.
 
 ## ITR
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
