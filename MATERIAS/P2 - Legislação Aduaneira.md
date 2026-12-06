@@ -5775,8 +5775,2378 @@ status: esqueleto
 
 ## Infrações e penalidades aduaneiras
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
-- Ficha RFB/FGV (`nao-lido`): [[06 - Infrações e Penalidades Aduaneiras (Abandono, Perdimento, Multas e RFFP)]]
+- Ficha RFB/FGV (`fichado`): [[06 - Infrações e Penalidades Aduaneiras (Abandono, Perdimento, Multas e RFFP)]]
+
+> [!info] Fonte e data do texto
+> **Lastro:** Prof. Ricardo Vale, *Legislação Aduaneira para Receita Federal (Auditor Fiscal)*, aula 6 (Estratégia, PDF de 130 págs: `inbox/RFB/Legislacao-Aduaneira/6. Infrações e Penalidades Aduaneira.pdf`). Lote A (06/12/2026): teoria das p. 4–8, 14–18, 22–26 e 34–48; lote B (06/12/2026): multas, p. 57–73; lote C (06/12/2026): p. 82–123; mais as questões citadas pela página. PDF lido inteiro; as páginas desta seção são as desse PDF.
+> **Texto literal:** Regulamento Aduaneiro (**Decreto 6.759/2009**), página compilada do Planalto baixada em **05/12/2026** (cópia em `.vault-meta/leis/`), só a redação vigente (o riscado ficou de fora; ordinais "1o" normalizados para "1º"). Nas sanções aos intervenientes, a **Lei 10.833/2003, art. 76** (Planalto, mesma data), porque o RA, art. 735, não acompanhou a Lei 13.043/2014.
+> ⚠️ **Moeda:** o RA (art. 700) ainda fala em **R$ 10.000**; o PDF dá **US$ 10.000** pela **Lei 14.286/2021**, art. 14, que não consegui baixar do Planalto em 06/12/2026. Conferir antes de treinar esse ponto.
+> **Só pelo PDF, sem conferência na fonte oficial:** a jurisprudência do STJ sobre perdimento de veículo (AgRg no REsp 1.295.754, REsp 1.153.767, AgRg no Ag 1.091.208 e REsp 1.072.040) e a doutrina sobre a natureza da pena de perdimento (p. 34–35).
+> ⚠️ **RA desatualizado nas multas:** o art. 725 ainda traz 150% para a multa qualificada (prevalece a Lei 9.430, art. 44, na redação da Lei 14.689/2023: 100%, ou 150% na reincidência); no art. 718, o PDF dá 25% e o RA vigente, de 20 a 50% (entrou o RA).
+> **Só no RA, sem conferir a lei de origem:** as multas dos arts. 702 a 734 (DL 37/1966, Lei 10.833/2003, Lei 11.898/2009 e outras), salvo a Lei 9.430.
+> **Só pelo PDF (lote C):** IN RFB 1.737/2017 (remessas internacionais), Portaria RFB 1.750/2018 (RFFP), IN RFB 2.318/2026 (OEA), Portaria MF 282/2011 e SCI Cosit 18/2021 (destinação) e os valores do Remessa Conforme, que divergem do PDF da Nota 02.
+
+> [!example]- Cobrado em prova FGV
+> - **RFB 2023, Analista Tributário**: as cinco penalidades do art. 675 (perdimento de veículo, mercadoria e moeda, multa e sanção administrativa) → [[#Infração aduaneira: conceito, responsáveis, penalidades e aplicação (RA, arts. 673 a 685)]] (p. 27)
+> - **RFB 2023, Q57** (AFRFB): mercadoria em trânsito extraviada paga II → a responsabilidade pelo extravio está em [[#Avaria, extravio e acréscimo; responsável pelo extravio (RA, arts. 89, 110, 649 e 660 a 664)]]
+>
+> Prova resolvida: [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)]]
+
+### Abandono: bens declarados abandonados, comunicação do depositário e armazenagem (RA, arts. 644 a 648)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Dois regimes de abandono:**
+  - **art. 642** (prazos comuns de 90, 45 e 60 dias): mercadoria abandonada → <mark>dano ao Erário</mark> → processo de **perdimento** (art. 689, XXI). Os prazos e o direito de iniciar o despacho (art. 643) estão em [[#Despacho de importação: conceito, universalidade, início e prazos (RA, arts. 542 a 549, 642 e 643)]].
+  - **art. 644** (casos especiais): os bens são só **declarados abandonados**; <mark>não configuram dano ao Erário</mark> (§ 4º) e ficam disponíveis para destinação (p. 6–7).
+- **Hipóteses do art. 644:**
+  - **90 dias da descarga**: importação de órgão da **administração direta** ou autarquia, missão diplomática, repartição consular, organismo internacional ou seus funcionários, peritos, técnicos e consultores **estrangeiros** (I);
+  - **90 dias do aviso de chegada** da remessa postal do **regime de tributação simplificada** caída em refugo, com instrução do remetente de **não devolver** (II); sem instrução, a remessa volta à origem pelos Correios (§ 3º);
+  - **30 dias**: bens comprados em **licitação** e não retirados (§ 1º, I); bens do **RTU** (art. 102-A) parados no recinto ou com despacho interrompido pelo habilitado (§ 1º, II); multa da reexportação da admissão temporária (art. 367, § 10) não paga (§ 1º, III).
+- **Órgão público que não despacha:** a autoridade comunica o órgão; sem providência em **30 dias**, representa ao **Ministério Público** (§ 2º). Perecível pode ser destinado mesmo assim (§ 2º-A).
+- **Volta atrás no art. 644:** enquanto não consumada a destinação, a mercadoria pode ser despachada se a Fazenda for **indenizada das despesas**, <mark>salvo os bens do RTU</mark> (art. 645).
+- **Comunicação do depositário:** vencido o prazo dos arts. 642 ou 644, o depositário comunica a RFB em <mark>5 dias</mark> (art. 647). No prazo → a RFB paga a armazenagem **até retirar** a mercadoria (com recursos do FUNDAF); fora do prazo → paga só **até o fim do prazo**, mesmo que a mercadoria seja alienada depois (§§ 1º e 2º) (p. 7–8).
+- **Veículo abandonado:** multa do art. 731 não paga em <mark>45 dias</mark> da aplicação ou da ciência da decisão que julgou improcedente a impugnação (art. 648) → perdimento do veículo (art. 688, VII).
+
+> [!quote]- Texto literal: RA, arts. 644, 645, 647 e 648 (Planalto)
+> Art. 644. Serão declarados abandonados os bens que permanecerem em recinto alfandegado sem que o seu despacho de importação seja iniciado em noventa dias:
+>
+> I - da descarga, quando importados por órgãos da administração pública direta, de qualquer nível, ou suas autarquias, missões diplomáticas, repartições consulares ou representações de organismos internacionais, ou por seus funcionários, peritos, técnicos e consultores, estrangeiros; ou (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> II - do recebimento do aviso de chegada da remessa postal sujeita ao regime de tributação simplificada, quando caída em refugo e com instruções do remetente de não-devolução ao exterior.
+>
+> § 1º Serão também declarados abandonados os bens:
+>
+> I - adquiridos em licitação e que não forem retirados no prazo de trinta dias da data de sua aquisição; (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> II - ingressados no recinto alfandegado, ao amparo do regime de que trata o art. 102-A, decorrido o prazo de trinta dias (Lei nº 11.898, de 2009, art. 8º, § 3º): (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> a) de sua permanência no recinto, sem que tenha sido iniciado o respectivo despacho aduaneiro; ou (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> b) da interrupção do curso do despacho, por ação ou por omissão do habilitado; ou (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> III - na hipótese a que se refere o § 10º do art. 367, se não for efetuado o pagamento da multa exigida no prazo de trinta dias da interrupção do curso do despacho de reexportação. (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> § 2º Tratando-se de importação realizada por órgãos da administração pública direta, de qualquer nível, ou suas autarquias, se não for promovido o despacho de importação, nos termos do art. 546, ou se ocorrer a interrupção deste por mais de sessenta dias, a autoridade aduaneira (Decreto-Lei nº 1.455, de 1976, art. 34, § 3º): (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> I - comunicará o fato ao órgão importador, para início ou retomada do respectivo despacho aduaneiro; e
+>
+> II - encaminhará representação ao Ministério Público, se não for adotada a providência prevista no inciso I, no prazo de trinta dias, contados da ciência da comunicação.
+>
+> § 2º-A. O disposto no § 2º não impede a destinação de mercadorias perecíveis, em conformidade com o estabelecido em ato do Ministro de Estado da Fazenda. (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> § 3º A remessa postal sujeita ao regime de tributação simplificada, caída em refugo, na forma da legislação específica, e sem instruções do remetente, será devolvida à origem pela administração postal.
+>
+> § 4º As hipóteses de abandono referidas neste artigo não configuram dano ao Erário, e sujeitam-se tão-somente a declaração de abandono por parte da autoridade aduaneira.
+>
+> § 5º O Ministro de Estado da Fazenda regulará o processo de declaração de abandono dos bens a que se refere este artigo.
+>
+> Art. 645. Nas hipóteses do art. 644, enquanto não consumada a destinação, a mercadoria poderá ser despachada ou desembaraçada, desde que indenizada previamente a Fazenda Nacional pelas despesas realizadas. (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> Parágrafo único. O disposto no caput não se aplica na hipótese referida no inciso II do § 1º do art. 644 (Lei nº 11.898, de 2009, art. 16). (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> Art. 647. Decorridos os prazos previstos nos arts. 642 e 644, sem que tenha sido iniciado o despacho de importação, o depositário fará, em cinco dias, comunicação à unidade da Secretaria da Receita Federal do Brasil com jurisdição sobre o recinto alfandegado, relacionando as mercadorias e mencionando todos os elementos necessários à identificação dos volumes e do veículo transportador (Decreto-Lei nº 1.455, de 1976, art. 31, caput).
+>
+> § 1º Feita a comunicação dentro do prazo previsto, a Secretaria da Receita Federal do Brasil, com os recursos provenientes do Fundo Especial de Desenvolvimento e Aperfeiçoamento das Atividades de Fiscalização, efetuará o pagamento, ao depositário, da tarifa de armazenagem devida até a data em que retirar a mercadoria (Decreto-Lei nº 1.455, de 1976, art. 31, § 1º).
+>
+> § 2º Caso a comunicação não seja efetuada no prazo estipulado, somente será paga pela Secretaria da Receita Federal do Brasil a armazenagem devida até o término do referido prazo, ainda que a mercadoria venha a ser posteriormente alienada (Decreto-Lei nº 1.455, de 1976, art. 31, § 2º).
+>
+> Art. 648. Considera-se abandonado o veículo, de passageiro ou de carga, em viagem doméstica ou internacional, quando não houver sido recolhida a multa prevista no art. 731, decorrido o prazo de quarenta e cinco dias de sua aplicação ou da ciência da decisão que julgou improcedente a impugnação (Lei nº 10.833, de 2003, art. 75, § 4º).
+
+> [!tip]- Lupa: art. 642 × art. 644
+> **A ideia em uma frase:** no art. 642 o abandono é **infração** (dano ao Erário → perdimento); no art. 644 é só uma **declaração** de abandono, sem dano ao Erário.
+> **Passo a passo:** (1) quem importou? Órgão público, missão diplomática, organismo internacional, licitação, RTU → art. 644. (2) Importador comum → art. 642 (90/45/60 dias). (3) Venceu o prazo → o depositário avisa a RFB em 5 dias, ou paga a conta da armazenagem que passar disso.
+> **Na prova:** inédita do PDF: "considera-se abandonada a mercadoria [...] em 45 dias do aviso de chegada da remessa postal sujeita à importação comum" = **errado** (são **90**) (p. 9).
+> **O erro clássico:** achar que o abandono já é o perdimento. O abandono **abre** o processo; até a pena ser aplicada, o importador ainda pode despachar (art. 643).
+
+> [!info]- Ponte
+> - [[#Despacho de importação: conceito, universalidade, início e prazos (RA, arts. 542 a 549, 642 e 643)]]: os prazos do art. 642 e o direito de iniciar ou retomar o despacho.
+> - [[#Interrupção do despacho e exigência fiscal (RA, art. 570; Tema 1.042 do STF)]]: a exigência que, sem resposta em 60 dias, vira abandono.
+> - [[#Admissão temporária: extinção, descumprimento e multa (RA, arts. 367 a 372 e 709)]]: a multa do art. 367, § 10.
+
+### Avaria, extravio e acréscimo; responsável pelo extravio (RA, arts. 89, 110, 649 e 660 a 664)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceitos (art. 649):**
+  - **avaria**: qualquer prejuízo à mercadoria ou ao envoltório; é **total** a que descaracteriza a mercadoria;
+  - **extravio**: <mark>toda e qualquer falta de mercadoria</mark>, salvo erro inequívoco ou comprovado de expedição;
+  - **acréscimo**: excesso de volume ou de mercadoria em relação ao manifesto (p. 14–15).
+- **Avaria → base menor:** a pedido do interessado, o valor aduaneiro cai **proporcionalmente ao prejuízo** para o cálculo do II (art. 89). Exemplo do PDF: máquina de R$ 100 mil com avaria de R$ 30 mil paga II sobre R$ 70 mil (p. 15).
+- **Extravio → tributo do responsável:** o II e os demais tributos, **inclusive multas**, são exigidos do responsável por **lançamento de ofício em auto de infração**, no rito do Decreto 70.235/1972 (art. 660). A antiga **vistoria aduaneira** foi revogada (Decreto 8.010/2013) (p. 15–16).
+- **Quem responde:**
+
+| Momento / fato | Responsável |
+| --- | --- |
+| Extravio constatado **até a conclusão da descarga** | **transportador** (art. 660, § 1º, I) |
+| Substituição de mercadoria após o embarque; volume descarregado **com indícios de violação**; volume com **peso ou dimensão inferior** ao do conhecimento ou manifesto | **transportador** (art. 661) |
+| Extravio de mercadoria **sob custódia**, depois da descarga | **depositário** (arts. 660, § 1º, II, e 662) |
+| Volumes recebidos **sem ressalva ou protesto** | <mark>presume-se o depositário</mark> (art. 662, par. ún.) |
+| Entidade da administração indireta, concessionária ou permissionária que seja depositária ou transportadora | responde também (art. 663) |
+
+- **Exclusão:** <mark>caso fortuito ou força maior</mark> (art. 664); protesto formado a bordo só vale se **ratificado pelo juiz** (par. ún.). Segundo o PDF, roubo de carga pode ser força maior se houve as cautelas devidas (p. 17).
+- **Dispensa do lançamento:** se o importador ou o responsável **assumir espontaneamente** o pagamento (art. 660, § 2º).
+- **Restituição ao importador:** extravio ou avaria dão restituição do II (art. 110, II): na avaria, proporcional; no extravio, **integral**, e <mark>não depende de o responsável pagar antes</mark> (§ 1º) (p. 17–18).
+
+> [!quote]- Texto literal: RA, arts. 89, 110, 649 e 660 a 664 (Planalto)
+> Art. 89. No caso de avaria, o valor aduaneiro da mercadoria será reduzido proporcionalmente ao prejuízo, para efeito de cálculo do imposto, a pedido do interessado (Decreto-Lei nº 37, de 1966, art. 25, caput, com a redação dada pela Lei nº 12.350, de 2010, art. 40). (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> Art. 110. Caberá restituição total ou parcial do imposto pago indevidamente, nos seguintes casos:
+>
+> (...)
+>
+> II - verificação de extravio ou de avaria (Decreto-Lei nº 37, de 1966, art. 28, caput, inciso II); (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> (...)
+>
+> § 1º Na hipótese de que trata o inciso II, a restituição independerá de prévia indenização, por parte do responsável, da importância devida à Fazenda Nacional.
+>
+> Art. 649. Para os fins deste Decreto, considera-se (Decreto-Lei nº 37, de 1966, art. 60, caput, com a redação dada pela Lei nº 12.350, de 2010, art. 40): (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> I - avaria, qualquer prejuízo que sofrer a mercadoria ou o seu envoltório;
+>
+> II - extravio - toda e qualquer falta de mercadoria, ressalvados os casos de erro inequívoco ou comprovado de expedição; e (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> III - acréscimo, qualquer excesso de volume ou de mercadoria, em relação à quantidade registrada em manifesto ou em declaração de efeito equivalente.
+>
+> Parágrafo único. Será considerada total a avaria que acarrete a descaracterização da mercadoria.
+>
+> Art. 660. Os créditos relativos aos tributos e direitos correspondentes às mercadorias extraviadas na importação, inclusive multas, serão exigidos do responsável por meio de lançamento de ofício, formalizado em auto de infração, observado o disposto no Decreto nº 70.235, de 1972 (Decreto-Lei nº 37, de 1966, art. 60, § 1º, com a redação dada pela Lei nº 12.350, de 2010, art. 40). (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> § 1º Para os efeitos do disposto no caput, considera-se responsável (Decreto-Lei nº 37, de 1966, art. 60, § 2º, com a redação dada pela Lei nº 12.350, de 2010, art. 40): (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> I - o transportador, quando constatado o extravio até a conclusão da descarga da mercadoria no local ou recinto alfandegado, observado o disposto no art. 661; ou (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> II - o depositário, quando o extravio for constatado em mercadoria sob sua custódia, em momento posterior ao referido no inciso I. (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> § 2º Fica dispensado o lançamento de ofício de que trata o caput na hipótese de o importador ou de o responsável assumir espontaneamente o pagamento dos créditos (Decreto-Lei nº 37, de 1966, art. 60, § 3º, com a redação dada pela Lei nº 12.350, de 2010, art. 40). (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> Art. 661. Para efeitos fiscais, é responsável o transportador quando (Decreto-Lei nº 37, de 1966, art. 41): (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> I - constatado que houve, após o embarque, substituição de mercadoria; (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> II - houver extravio de mercadoria em volume descarregado com indícios de violação; ou (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> III - o volume for descarregado com peso ou dimensão inferior ao constante no conhecimento de carga, no manifesto ou em documento de efeito equivalente. (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> Art. 662. Para efeitos fiscais, o depositário responde por extravio de mercadoria sob sua custódia. (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> Parágrafo único. Presume-se a responsabilidade do depositário no caso de volumes recebidos sem ressalva ou sem protesto.
+>
+> Art. 663. Para efeitos fiscais, as entidades da administração pública indireta e as empresas concessionárias ou permissionárias de serviço público, quando depositárias ou transportadoras, respondem por extravio de mercadoria sob sua custódia. (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> Art. 664. A responsabilidade a que se refere o art. 660 pode ser excluída nas hipóteses de caso fortuito ou força maior. (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> Parágrafo único. Para os fins de que trata o caput, os protestos formados a bordo de navio ou de aeronave somente produzirão efeito se ratificados pela autoridade judiciária competente. (Incluído pelo Decreto nº 8.010, de 2013)
+
+> [!tip]- Lupa: transportador × depositário
+> **A ideia em uma frase:** a responsabilidade passa do transportador para o depositário no momento da **entrega sem ressalva**.
+> **Passo a passo:** (1) o volume chegou violado, mais leve, menor ou trocado? → transportador. (2) O depositário recebeu sem ressalva e depois sumiu? → depositário (presunção). (3) Força maior comprovada → ninguém responde pelo tributo do extravio. (4) O importador que já pagou pede restituição integral, sem esperar o responsável.
+> **Na prova:** inédita do PDF: "o **depositário** será responsável quando houver extravio em volume descarregado com indícios de violação" = **errado** (é o **transportador**) (p. 18). Na **Q57** do AFRFB 2023, a mercadoria em trânsito extraviada pagava II.
+> **O erro clássico:** pensar que extravio apaga o tributo. O tributo continua; só muda de devedor.
+
+> [!info]- Ponte
+> - [[#II: não ocorrência e não incidência]]: o extravio como fato gerador e a Q57.
+> - [[#II: restituição e compensação]]: o art. 110 inteiro.
+> - [[#Manifesto e conhecimento de carga; conferência final de manifesto (RA, arts. 41 a 49, 63, 554 e 658)]]: a conferência final do manifesto, onde a falta aparece.
+
+### Infração aduaneira: conceito, responsáveis, penalidades e aplicação (RA, arts. 673 a 685)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito (art. 673):** toda ação ou omissão, <mark>voluntária ou involuntária</mark>, de pessoa física ou jurídica, que descumpra norma do RA ou de ato normativo que o complete.
+- **Responsabilidade objetiva:** <mark>salvo disposição expressa em contrário</mark>, independe da intenção do agente e da efetividade, natureza e extensão dos efeitos (par. ún.). Exceção do PDF: o perdimento do art. 689, XI, exige **artifício doloso** (p. 34).
+- **Legalidade e irretroatividade**, com a retroatividade benigna do CTN, art. 106, II (p. 23).
+- **Quem responde (art. 674):** quem concorre ou se beneficia; dono e consignatário do veículo; comandante ou condutor, se o veículo vem sem consignatário no destino; quem promove o despacho; **importador e adquirente** na conta e ordem; **importador e encomendante** predeterminado. Presume-se **conta e ordem** quando a operação usa **recursos do terceiro** (par. ún.).
+- **Cinco penalidades (art. 675)**, separadas ou cumulativas: perdimento do **veículo**, da **mercadoria**, de **moeda**, **multa** e **sanção administrativa**.
+- **Quem aplica:** o AFRFB **propõe** (art. 676); a **autoridade julgadora** escolhe a pena e fixa a quantidade dentro dos limites (art. 677). Multa em faixa → **mínimo**, salvo artifício doloso ou agravante (art. 678).
+- **Concurso:** duas infrações da mesma pessoa no mesmo processo → penas **cumulativas** (art. 679); várias pessoas → cada uma pela sua (art. 680).
+- **Sem penalidade:** quem segue interpretação de decisão administrativa em processo em que foi parte, ou de ato da RFB (art. 681); sem multa de ofício no lançamento para prevenir decadência com exigibilidade suspensa por liminar, se a suspensão veio antes do procedimento (art. 682).
+- **Denúncia espontânea:** exclui multas tributárias **e administrativas**, <mark>exceto as de mercadoria sujeita a perdimento</mark> (art. 683, § 2º). Não é espontânea no curso do despacho, depois de outro procedimento fiscal ou, para o transportador, depois de formalizada a entrada do veículo (§§ 1º e 3º). Detalhe em [[#Termo de início e espontaneidade no despacho (RA, arts. 23 e 683)]].
+- **Independência:** a penalidade não impede a cobrança do tributo nem a pena criminal (art. 684).
+- **Remessa postal:** constar como destinatário não basta para responder; responde sem outra prova quem **postou para si mesmo** ou pediu o desembaraço **como bagagem desacompanhada** (art. 685).
+
+> [!quote]- Texto literal: RA, arts. 673 a 682, 684 e 685 (Planalto)
+> Art. 673. Constitui infração toda ação ou omissão, voluntária ou involuntária, que importe inobservância, por parte de pessoa física ou jurídica, de norma estabelecida ou disciplinada neste Decreto ou em ato administrativo de caráter normativo destinado a completá-lo (Decreto-Lei nº 37, de 1966, art. 94, caput).
+>
+> Parágrafo único. Salvo disposição expressa em contrário, a responsabilidade por infração independe da intenção do agente ou do responsável e da efetividade, da natureza e da extensão dos efeitos do ato (Decreto-Lei nº 37, de 1966, art. 94, § 2º).
+>
+> Art. 674. Respondem pela infração (Decreto-Lei nº 37, de 1966, art. 95):
+>
+> I - conjunta ou isoladamente, quem quer que, de qualquer forma, concorra para sua prática ou dela se beneficie;
+>
+> II - conjunta ou isoladamente, o proprietário e o consignatário do veículo, quanto à que decorra do exercício de atividade própria do veículo, ou de ação ou omissão de seus tripulantes;
+>
+> III - o comandante ou o condutor de veículo, nos casos do inciso II, quando o veículo proceder do exterior sem estar consignado a pessoa física ou jurídica estabelecida no ponto de destino;
+>
+> IV - a pessoa física ou jurídica, em razão do despacho que promova, de qualquer mercadoria;
+>
+> V - conjunta ou isoladamente, o importador e o adquirente de mercadoria de procedência estrangeira, no caso de importação realizada por conta e ordem deste, por intermédio de pessoa jurídica importadora (Decreto-Lei nº 37, de 1966, art. 95, inciso V, com a redação dada pela Medida Provisória nº 2.158-35, de 2001, art. 78); e
+>
+> VI - conjunta ou isoladamente, o importador e o encomendante predeterminado que adquire mercadoria de procedência estrangeira de pessoa jurídica importadora (Decreto-Lei nº 37, de 1966, art. 95, inciso VI, com a redação dada pela Lei nº 11.281, de 2006, art. 12).
+>
+> Parágrafo único. Para fins de aplicação do disposto no inciso V, presume-se por conta e ordem de terceiro a operação de comércio exterior realizada mediante utilização de recursos deste, ou em desacordo com os requisitos e condições estabelecidos na forma da alínea “b” do inciso I do § 1º do art. 106 (Lei nº 10.637, de 2002, art. 27; e Lei nº 11.281, de 2006, art. 11, § 2º).
+>
+> Art. 675. As infrações estão sujeitas às seguintes penalidades, aplicáveis separada ou cumulativamente (Decreto-Lei nº 37, de 1966, art. 96; Decreto-Lei nº 1.455, de 1976, arts. 23, § 1º, com a redação dada pela Lei nº 10.637, de 2002, art. 59, e 24; Lei nº 9.069, de 1995, art. 65, § 3º; e Lei nº 10.833, de 2003, art. 76):
+>
+> I - perdimento do veículo;
+>
+> II - perdimento da mercadoria;
+>
+> III - perdimento de moeda;
+>
+> IV - multa; e
+>
+> V - sanção administrativa.
+>
+> Art. 676. A aplicação das penalidades a que se refere o art. 675 será proposta por Auditor-Fiscal da Receita Federal do Brasil. (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> Art. 677. Compete à autoridade julgadora (Decreto-Lei nº 37, de 1966, art. 97):
+>
+> I - determinar a pena ou as penas aplicáveis ao infrator ou a quem deva responder pela infração; e
+>
+> II - fixar a quantidade da pena, respeitados os limites legais.
+>
+> Art. 678. Quando a multa for expressa em faixa variável de quantidade, a autoridade fixará a pena mínima prevista para a infração, só a majorando em razão de circunstância que demonstre a existência de artifício doloso na prática da infração, ou que importe agravar suas conseqüências ou retardar seu conhecimento pela autoridade aduaneira (Decreto-Lei nº 37, de 1966, art. 98).
+>
+> Art. 679. Apurando-se, no mesmo processo, a prática de duas ou mais infrações diferentes, pela mesma pessoa física ou jurídica, aplicam-se cumulativamente, no grau correspondente, quando for o caso, as penalidades a elas cominadas (Decreto-Lei nº 37, de 1966, art. 99, caput).
+>
+> Art. 680. Se do processo se apurar responsabilidade de duas ou mais pessoas, será imposta a cada uma delas a pena relativa à infração que houver cometido (Decreto-Lei nº 37, de 1966, art. 100).
+>
+> Art. 681. Não será aplicada penalidade enquanto prevalecer o entendimento, a quem cumprir as obrigações acessória e principal, de acordo com (Decreto-Lei nº 37, de 1966, art. 101):
+>
+> I - interpretação fiscal constante de decisão de qualquer instância administrativa, proferida em processo de determinação e exigência de créditos tributários ou de consulta, em que o interessado seja parte; ou
+>
+> II - interpretação fiscal constante de ato expedido pela Secretaria da Receita Federal do Brasil.
+>
+> Art. 682. Não caberá lançamento de multa de ofício na constituição do crédito tributário destinada a prevenir a decadência, relativo aos tributos de competência da União, cuja exigibilidade houver sido suspensa por concessão de medida liminar em mandado de segurança, ou por concessão de medida liminar ou de tutela antecipada, em outras espécies de ação judicial (Lei nº 5.172, de 1966, art. 151, incisos IV e V, este com a redação dada pela Lei Complementar nº 104, de 2001, art. 1º; e Lei nº 9.430, de 1996, art. 63, caput, com a redação dada pela Medida Provisória nº 2.158-35, de 2001, art. 70).
+>
+> Parágrafo único. O disposto no caput aplica-se, exclusivamente, aos casos em que a suspensão da exigibilidade do crédito tenha ocorrido antes do início de qualquer procedimento de ofício a ele relativo (Lei nº 9.430, de 1996, art. 63, § 1º).
+>
+> Art. 684. A aplicação da penalidade tributária, e seu cumprimento, não impedem a cobrança dos tributos devidos nem prejudicam a aplicação das penas cominadas para o mesmo fato pela legislação criminal e especial, salvo disposição de lei em contrário (Decreto-Lei nº 37, de 1966, art. 103).
+>
+> Art. 685. A circunstância de uma pessoa constar como destinatária de remessa postal internacional, com infração às normas estabelecidas neste Decreto, não configura, por si só, o concurso para a sua prática ou o intuito de beneficiar-se dela.
+>
+> Parágrafo único. A responsabilidade do destinatário independe de qualquer outra circunstância ou prova nos casos de remessa postal internacional:
+>
+> I - que tenha sido postada pela pessoa que conste como destinatária; ou
+>
+> II - cujo desembaraço tenha sido pleiteado, pelo destinatário, como bagagem desacompanhada.
+
+> [!tip]- Lupa: os cinco "P-M-S" do art. 675
+> **A ideia em uma frase:** três perdimentos (veículo, mercadoria, moeda) + multa + sanção administrativa.
+> **Passo a passo:** (1) a alternativa cita algo fora dessa lista (proibição de viajar, suspensão de cadastro, auto de infração)? → errada. (2) "Aplicáveis só isoladamente"? → errado: **separada ou cumulativamente**. (3) Quem aplica? Propõe o AFRFB; aplica a autoridade julgadora.
+> **Na prova:** **Analista RFB 2023 (FGV)**: gabarito "perdimento do veículo, da mercadoria e da moeda, multa e sanções administrativas"; as erradas traziam proibição de transacionar com a Fazenda, proibição de viajar e suspensão do cadastro (p. 27). Na ESAF 2018, "auto de infração" não é penalidade (p. 28).
+> **O erro clássico:** "a responsabilidade independe **sempre** da intenção" = errado (há o "salvo disposição expressa", p. 34).
+
+> [!info]- Ponte
+> - [[#Termo de início e espontaneidade no despacho (RA, arts. 23 e 683)]]: o art. 683 inteiro.
+> - [[#Importação por conta e ordem × por encomenda]]: os responsáveis dos incisos V e VI.
+> - [[P2 - Direito Tributário#Sucessão empresarial, denúncia espontânea e responsabilidade do sócio]]: o CTN, art. 138.
+
+### Perdimento do veículo (RA, arts. 686 a 688)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Natureza da pena de perdimento:** manifestação do **poder de polícia** pela qual o Estado expropria o bem; sanção **repressivo-compensatória** (mista). A CF/88 admite a perda de bens (art. 5º, XLVI, b) e remete as hipóteses à lei. O DL 1.455/1976 (arts. 23 e 24) <mark>presume de modo absoluto o dano ao Erário</mark>: não se exige provar nem quantificar o dano (p. 34–35).
+- **Alcance:** só o veículo que **vem do exterior ou vai para lá**, salvo os incisos V a VII do art. 688, que alcançam qualquer veículo (art. 686).
+- **Hipóteses (art. 688):**
+  1. veículo em situação ilegal quanto à habilitação para navegação ou transporte internacional;
+  2. **descarga** de estrangeira ou **carga** de nacional fora de porto, aeroporto ou local habilitado;
+  3. embarcação atracada a navio, ou veículo na zona primária encostado em outro de modo a permitir **transbordo** sem as normas;
+  4. embarcação navegando no porto **sem o nome** de registro visível no casco;
+  5. veículo que conduz **mercadoria sujeita a perdimento**, se for do **responsável pela infração**;
+  6. veículo terrestre em **trânsito** desviado da rota sem motivo justificado;
+  7. veículo **abandonado** (multa do art. 731 não paga em 45 dias, art. 648).
+- **Cumulação:** nos incisos **II, III e VI**, perde-se também a **mercadoria** (§ 1º).
+- **Inciso V:** a responsabilidade do **dono** tem de ser demonstrada em procedimento regular (§ 2º). Segundo o PDF, o STJ exige **responsabilidade e má-fé** do proprietário, admite o perdimento de veículo em **leasing financeiro** e afasta a pena quando o valor do veículo é **muito desproporcional** ao das mercadorias (p. 37–39 e 45–46).
+- **Não chegada ao destino** = desvio de rota e extravio (§ 3º); a unidade de destino comunica a polícia para apurar contrabando ou descaminho (§ 4º).
+
+> [!quote]- Texto literal: RA, arts. 686 a 688 (Planalto)
+> Art. 686. Somente quando proceder do exterior ou a ele se destinar, é alcançado pelas normas de que tratam o Título II e os Capítulos I e III do Título III, deste Livro, o veículo transportador assim designado e suas operações ali indicadas (Decreto-Lei nº 37, de 1966, art. 111).
+>
+> Parágrafo único. Excluem-se da regra do caput os casos dos incisos V a VII do art. 688 (Decreto-Lei nº 37, de 1966, art. 111, parágrafo único; e Lei nº 10.833, de 2003, art. 75).
+>
+> Art. 687. Aplicam-se, no que couber, as disposições deste Livro a qualquer meio de transporte vindo do exterior ou a ele destinado, bem como a seu proprietário, condutor ou responsável, e à documentação, à carga, aos tripulantes e aos passageiros (Decreto-Lei nº 37, de 1966, art. 113).
+>
+> Art. 688. Aplica-se a pena de perdimento do veículo nas seguintes hipóteses, por configurarem dano ao Erário (Decreto-Lei nº 37, de 1966, art. 104; Decreto-Lei nº 1.455, de 1976, art. 24; e Lei nº 10.833, de 2003, art. 75, § 4º):
+>
+> I - quando o veículo transportador estiver em situação ilegal, quanto às normas que o habilitem a exercer a navegação ou o transporte internacional correspondente à sua espécie;
+>
+> II - quando o veículo transportador efetuar operação de descarga de mercadoria estrangeira ou de carga de mercadoria nacional ou nacionalizada, fora do porto, do aeroporto ou de outro local para isso habilitado;
+>
+> III - quando a embarcação atracar a navio ou quando qualquer veículo, na zona primária, se colocar nas proximidades de outro, um deles procedente do exterior ou a ele destinado, de modo a tornar possível o transbordo de pessoa ou de carga, sem observância das normas legais e regulamentares;
+>
+> IV - quando a embarcação navegar dentro do porto, sem trazer escrito, em tipo destacado e em local visível do casco, seu nome de registro;
+>
+> V - quando o veículo conduzir mercadoria sujeita a perdimento, se pertencente ao responsável por infração punível com essa penalidade;
+>
+> VI - quando o veículo terrestre utilizado no trânsito de mercadoria estrangeira for desviado de sua rota legal sem motivo justificado; e
+>
+> VII - quando o veículo for considerado abandonado pelo decurso do prazo referido no art. 648.
+>
+> § 1º Aplica-se, cumulativamente ao perdimento do veículo, nos casos dos incisos II, III e VI, o perdimento da mercadoria (Decreto-Lei nº 37, de 1966, art. 104, parágrafo único, este com a redação dada pela Lei nº 10.833, de 2003, art. 77, e art. 105, inciso XVII; e Decreto-Lei nº 1.455, de 1976, art. 23, inciso IV e § 1º, este com a redação dada pela Lei nº 10.637, de 2002, art. 59).
+>
+> § 2º Para efeitos de aplicação do perdimento do veículo, na hipótese do inciso V, deverá ser demonstrada, em procedimento regular, a responsabilidade do proprietário do veículo na prática do ilícito.
+>
+> § 3º A não-chegada do veículo ao local de destino configura desvio de rota legal e extravio, para fins de aplicação das penalidades referidas no inciso VI deste artigo e no inciso XVII do art. 689.
+>
+> § 4º O titular da unidade de destino comunicará o fato referido no § 3º à autoridade policial competente, para efeito de apuração do crime de contrabando ou de descaminho.
+
+> [!tip]- Lupa: quando o veículo vai junto
+> **A ideia em uma frase:** o veículo perde-se pelo que **ele** fez (descarregar fora, transbordar, desviar, navegar sem nome, abandono) ou por carregar mercadoria ilícita **do próprio dono**.
+> **Passo a passo:** (1) a mercadoria transportada é de terceiro e o dono do veículo não participou? → sem perdimento do veículo (cabe multa e retenção; segundo o PDF, R$ 15 mil, art. 731, lote B). (2) Multa não paga em 45 dias → abandono → perdimento (VII). (3) Descarga fora do local, transbordo ou desvio → perde **veículo e mercadoria**.
+> **Exemplo do PDF:** Kombi com cigarros paraguaios em fundo falso: os cigarros vão a perdimento, e a Kombi também, se for do responsável (p. 37).
+> **O erro clássico:** aplicar a cumulação do § 1º ao inciso V. Ela vale só para **II, III e VI**.
+
+> [!info]- Ponte
+> - [[#Controle aduaneiro de veículos (RA, arts. 26 a 36 e 64)]]: as proibições do art. 27 (descarga fora de local habilitado, desvio de rota) e do art. 28 (transbordo).
+> - [[#Trânsito aduaneiro: despacho, garantia, responsabilidade e conclusão (RA, arts. 325 a 345)]]: a rota fixada no trânsito.
+> - [[P1 - Penal#Descaminho e contrabando (arts. 334 e 334-A do CP)]]: o crime que o § 4º manda apurar.
+
+### Perdimento da mercadoria: as 22 hipóteses de dano ao Erário (RA, art. 689)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Base:** o art. 689 lista os casos em que o DL 1.455/1976, art. 23, presume **dano ao Erário**. É "pura memorização" (p. 36); agrupando:
+
+| Grupo | Incisos |
+| --- | --- |
+| **Veículo e zona primária**: carga ou descarga sem ordem escrita da autoridade; provisões de bordo exageradas; mercadoria **oculta** a bordo ou na zona primária; a bordo **sem registro no manifesto** | I, II, III, IV |
+| **Exportação clandestina**: nacional, em grande quantidade ou vultoso valor, na **zona de vigilância** | V |
+| **Documento falso**: documento de embarque ou desembaraço **falsificado ou adulterado**; mercadoria nessas condições possuída a qualquer título | VI, VII |
+| **Mercadoria adulterada**: característica essencial falsificada que dificulte a identificação, **mesmo sem efeito tributário** | VIII |
+| **Sem prova de importação regular**: encontrada **ao abandono** sem prova do pagamento; **exposta à venda** ou em circulação sem prova | IX, X |
+| **Fraude no pagamento**: desembaraçada e paga só em parte **mediante artifício doloso** | XI |
+| **Falsa declaração de conteúdo**: na chegada; em **remessa postal** | XII, XV |
+| **Isenção subjetiva desviada**: transferida a terceiro sem pagar os tributos | XIII |
+| **Papel imune**: papel com linha ou marca d'água em poder de **não habilitado** | XIV |
+| **Remessas fracionadas** para iludir tributo, controle ou cair no regime simplificado | XVI |
+| **Trânsito desviado** da rota sem motivo | XVII |
+| **Fundo falso** ou ocultação | XVIII |
+| **Atentatória** à moral, aos bons costumes, à saúde ou à ordem públicas | XIX |
+| **Licença vedada ou suspensa** (ex. do PDF: pneus usados) | XX |
+| **Abandono** do art. 642 | XXI |
+| **Ocultação do sujeito passivo**, do real vendedor ou comprador, por fraude ou simulação, inclusive **interposição fraudulenta** | XXII |
+
+- **Detalhes que a banca troca:**
+  - documento falso (VI) inclui falsidade **material ou ideológica**, <mark>exceto a falsidade ideológica só no preço (subfaturamento)</mark>, que dá **multa** (§ 3º-A); documentos necessários ao desembaraço = conhecimento de carga, fatura comercial e comprovante de pagamento (art. 553, I a III; § 3º-B);
+  - **falsa declaração de conteúdo** é a do documento do **exportador estrangeiro ou do transportador**, antes do despacho (§ 4º);
+  - **transferência a terceiro** (XIII) = transferir propriedade ou ceder uso, depositar para comércio ou expor à venda (§ 5º);
+  - <mark>presume-se a interposição fraudulenta</mark> se não se comprovar **origem, disponibilidade e transferência dos recursos** (§ 6º); segundo o PDF, também gera a **inaptidão do CNPJ** (Lei 9.430/1996, art. 81, II) (p. 43);
+  - segundo o PDF, a hipótese XIX alcança remédio sem ANVISA, brinquedo sem INMETRO e falsificado quando a marca não é característica essencial (p. 42).
+
+> [!quote]- Texto literal: RA, art. 689 (caput e §§ 3º-A a 6º) (Planalto)
+> Art. 689. Aplica-se a pena de perdimento da mercadoria nas seguintes hipóteses, por configurarem dano ao Erário (Decreto-Lei nº 37, de 1966, art. 105; e Decreto-Lei nº 1.455, de 1976, art. 23, caput e § 1º, este com a redação dada pela Lei nº 10.637, de 2002, art. 59):
+>
+> I - em operação de carga ou já carregada em qualquer veículo, ou dele descarregada ou em descarga, sem ordem, despacho ou licença, por escrito, da autoridade aduaneira, ou sem o cumprimento de outra formalidade essencial estabelecida em texto normativo;
+>
+> II - incluída em listas de sobressalentes e de provisões de bordo quando em desacordo, quantitativo ou qualitativo, com as necessidades do serviço, do custeio do veículo e da manutenção de sua tripulação e de seus passageiros;
+>
+> III - oculta, a bordo do veículo ou na zona primária, qualquer que seja o processo utilizado;
+>
+> IV - existente a bordo do veículo, sem registro em manifesto, em documento de efeito equivalente ou em outras declarações;
+>
+> V - nacional ou nacionalizada, em grande quantidade ou de vultoso valor, encontrada na zona de vigilância aduaneira, em circunstâncias que tornem evidente destinar-se a exportação clandestina;
+>
+> VI - estrangeira ou nacional, na importação ou na exportação, se qualquer documento necessário ao seu embarque ou desembaraço tiver sido falsificado ou adulterado;
+>
+> VII - nas condições do inciso VI, possuída a qualquer título ou para qualquer fim;
+>
+> VIII - estrangeira, que apresente característica essencial falsificada ou adulterada, que impeça ou dificulte sua identificação, ainda que a falsificação ou a adulteração não influa no seu tratamento tributário ou cambial;
+>
+> IX - estrangeira, encontrada ao abandono, desacompanhada de prova do pagamento dos tributos aduaneiros;
+>
+> X - estrangeira, exposta à venda, depositada ou em circulação comercial no País, se não for feita prova de sua importação regular;
+>
+> XI - estrangeira, já desembaraçada e cujos tributos aduaneiros tenham sido pagos apenas em parte, mediante artifício doloso;
+>
+> XII - estrangeira, chegada ao País com falsa declaração de conteúdo;
+>
+> XIII - transferida a terceiro, sem o pagamento dos tributos aduaneiros e de outros gravames, quando desembaraçada com a isenção referida nos arts. 142, 143, 162, 163 e 187; (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> XIV - encontrada em poder de pessoa física ou jurídica não habilitada, tratando-se de papel com linha ou marca d'água, inclusive aparas;
+>
+> XV - constante de remessa postal internacional com falsa declaração de conteúdo;
+>
+> XVI - fracionada em duas ou mais remessas postais ou encomendas aéreas internacionais visando a iludir, no todo ou em parte, o pagamento dos tributos aduaneiros ou quaisquer normas estabelecidas para o controle das importações ou, ainda, a beneficiar-se de regime de tributação simplificada (Decreto-Lei nº 37, de 1966, art. 105, inciso XVI, com a redação dada pelo Decreto-Lei nº 1.804, de 1980, art. 3º);
+>
+> XVII - estrangeira, em trânsito no território aduaneiro, quando o veículo terrestre que a conduzir for desviado de sua rota legal, sem motivo justificado;
+>
+> XVIII - estrangeira, acondicionada sob fundo falso, ou de qualquer modo oculta;
+>
+> XIX - estrangeira, atentatória à moral, aos bons costumes, à saúde ou à ordem públicas;
+>
+> XX - importada ao desamparo de licença de importação ou documento de efeito equivalente, quando a sua emissão estiver vedada ou suspensa, na forma da legislação específica;
+>
+> XXI - importada e que for considerada abandonada pelo decurso do prazo de permanência em recinto alfandegado, nas hipóteses referidas no art. 642; e
+>
+> XXII - estrangeira ou nacional, na importação ou na exportação, na hipótese de ocultação do sujeito passivo, do real vendedor, comprador ou de responsável pela operação, mediante fraude ou simulação, inclusive a interposição fraudulenta de terceiros.
+>
+> (...)
+>
+> § 3º-A. O disposto no inciso VI do caput inclui os casos de falsidade material ou ideológica, exceto o caso de falsidade ideológica referente exclusivamente ao preço, que implique subfaturamento na importação, sem prejuízo da aplicação da pena de multa nesta hipótese. (Redação dada pelo Decreto nº 10.550, de 2020)
+>
+> § 3º-B. Para os efeitos do inciso VI do caput, são necessários ao desembaraço aduaneiro, na importação, os documentos relacionados nos incisos I a III do caput do art. 553. (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> § 4º Considera-se falsa declaração de conteúdo, nos termos do inciso XII, aquela constante de documento emitido pelo exportador estrangeiro, ou pelo transportador, anteriormente ao despacho aduaneiro.
+>
+> § 5º Consideram-se transferidos a terceiro, para os efeitos do inciso XIII, os bens, inclusive automóveis, objeto de:
+>
+> I - transferência de propriedade ou cessão de uso, a qualquer título;
+>
+> II - depósito para fins comerciais; ou
+>
+> III - exposição para venda ou para qualquer outra modalidade de oferta pública.
+>
+> § 6º Para os efeitos do inciso XXII, presume-se interposição fraudulenta na operação de comércio exterior a não-comprovação da origem, disponibilidade e transferência dos recursos empregados (Decreto-Lei nº 1.455, de 1976, art. 23, § 2º, com a redação dada pela Lei nº 10.637, de 2002, art. 59).
+
+> [!tip]- Lupa: VIII × XIX nos falsificados; VI × multa no subfaturamento
+> **A ideia em uma frase:** marca falsa que é **característica essencial** do produto → inciso VIII; quando a marca não é essencial → inciso XIX; preço falso sozinho → **multa**, não perdimento.
+> **Passo a passo:** (1) o documento é falso em quê? Origem, conteúdo, quantidade → perdimento (VI). Só o preço, subfaturado → multa (§ 3º-A, lote B). (2) Quem declarou falso o conteúdo? Exportador ou transportador, antes do despacho → XII. (3) O importador não prova de onde veio o dinheiro → presume-se a interposição (XXII).
+> **Exemplo do PDF:** ventiladores chineses (com antidumping) declarados como indianos numa fatura falsa → VI; prensa manual declarada como automática para pegar o ex-tarifário → XI (p. 40–41).
+> **O erro clássico:** exigir dolo em todas as hipóteses. Só a XI fala em **artifício doloso**; as demais seguem a responsabilidade objetiva.
+
+> [!info]- Ponte
+> - [[#Licenciamento, declaração de importação e documentos instrutivos (RA, arts. 550 a 563)]]: os documentos do art. 553.
+> - [[#Importação por conta e ordem × por encomenda]]: a interposição fraudulenta e a presunção de conta e ordem.
+> - [[#II: isenções, reduções e ex-tarifários]]: as isenções subjetivas do inciso XIII e o ex-tarifário do exemplo do inciso XI.
+
+### Perdimento da mercadoria: outras hipóteses e conversão em multa (RA, arts. 689, §§ 1º a 3º, e 690 a 699)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Mercadoria que sumiu:** se não for localizada, tiver sido **consumida ou revendida**, as infrações do art. 689 viram <mark>multa igual ao valor aduaneiro</mark> (importação) ou ao preço da nota fiscal (exportação), no rito do Decreto 70.235/1972 (§ 1º). A multa **não impede** apreender a mercadoria achada depois, se a licença estava vedada (XX) ou se a importação, o consumo ou a circulação são proibidos (§ 2º). Aberto o processo da multa, extingue-se o do dano ao Erário (§ 3º).
+- **Outras hipóteses:**
+  - estrangeira encontrada na **zona secundária**, introduzida clandestinamente ou importada irregular ou fraudulentamente, se não houver tipo mais específico (art. 690);
+  - exportação **tentada** de mercadoria proibida de sair, mais a multa do art. 718, II, b (art. 691);
+  - importação **proibida**: <mark>apreensão liminar</mark>, em nome do Ministro da Fazenda, e destinação mesmo com processo criminal em curso (art. 692);
+  - **cigarros, charutos e fumo estrangeiros** fora do controle fiscal: perdimento por configurar contrabando ou descaminho (art. 693);
+  - **cigarros nacionais para exportação** achados no País = estrangeiros introduzidos clandestinamente, salvo bordo, loja franca e comercial exportadora (art. 694);
+  - **diamantes brutos** sem o Certificado do **Processo de Kimberley** (art. 695);
+  - saída da **ZFM** sem autorização, quando exigida (contrabando) (art. 696);
+  - **ZPE**: mercadoria vendida no mercado interno fora dos casos da Lei 11.508 ou estrangeira não permitida na ZPE (art. 697).
+- **OTM:** provada a responsabilidade do **operador de transporte multimodal**, o perdimento vira multa equivalente ao valor do bem; no veículo, até **3 vezes** o valor da mercadoria transportada (art. 699).
+
+> [!quote]- Texto literal: RA, arts. 689, §§ 1º a 3º, e 690 a 697 e 699 (Planalto)
+> § 1º As infrações previstas no caput serão punidas com multa equivalente ao valor aduaneiro da mercadoria, na importação, ou ao preço constante da respectiva nota fiscal ou documento equivalente, na exportação, quando a mercadoria não for localizada, ou tiver sido consumida ou revendida, observados o rito e as competências estabelecidos no Decreto nº 70.235, de 1972 (Decreto-Lei nº 1.455, de 1976, art. 23, § 3º, com a redação dada pela Lei nº 12.350, de 2010, art. 41). (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> § 2º A aplicação da multa a que se refere o § 1º não impede a apreensão da mercadoria no caso referido no inciso XX, ou quando for proibida sua importação, consumo ou circulação no território aduaneiro (Decreto-Lei nº 1.455, de 1976, art. 23, § 4º, com a redação dada pela Lei nº 10.637, de 2002, art. 59).
+>
+> § 3º Na hipótese prevista no § 1º, após a instauração do processo administrativo para aplicação da multa, será extinto o processo administrativo para apuração da infração capitulada como dano ao Erário (Lei nº 10.833, de 2003, art. 73, caput e § 1º).
+>
+> Art. 690. Aplica-se ainda a pena de perdimento da mercadoria de procedência estrangeira encontrada na zona secundária, introduzida clandestinamente no País ou importada irregular ou fraudulentamente (Lei nº 4.502, de 1964, art. 87, inciso I).
+>
+> Parágrafo único. A pena a que se refere o caput não se aplica quando houver tipificação mais específica neste Decreto.
+>
+> Art. 691. Também será objeto da pena de perdimento, sem prejuízo de aplicação da multa referida na alínea “b” do inciso II do art. 718, a mercadoria que, nos termos de lei, tratado, acordo ou convenção internacional, firmado pelo Brasil, seja proibida de sair do território aduaneiro, e cuja exportação for tentada (Lei nº 5.025, de 1966, art. 68, caput).
+>
+> Art. 692. As mercadorias de importação proibida na forma da legislação específica serão apreendidas, liminarmente, em nome e ordem do Ministro de Estado da Fazenda, para fins de aplicação da pena de perdimento (Decreto-Lei nº 1.455, de 1976, art. 26, caput).
+>
+> Parágrafo único. Independentemente do curso do processo criminal, as mercadorias a que se refere o caput poderão ser alienadas ou destinadas na forma deste Decreto (Decreto-Lei nº 1.455, de 1976, art. 26, parágrafo único).
+>
+> Art. 693. A pena de perdimento da mercadoria será ainda aplicada aos que, em infração às medidas de controle fiscal estabelecidas pelo Ministro de Estado da Fazenda para o desembaraço aduaneiro, a circulação, a posse e o consumo de fumo, charuto, cigarrilha e cigarro de procedência estrangeira, adquirirem, transportarem, venderem, expuserem à venda, tiverem em depósito, possuírem ou consumirem tais produtos, por configurar crime de contrabando ou de descaminho (Decreto-Lei nº 399, de 1968, arts. 2º e 3º, caput e parágrafo único, este com a redação dada pela Lei nº 10.833, de 2003, art. 78). (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> Parágrafo único. A penalidade referida no caput aplica-se, inclusive, pela inobservância de qualquer das condições referidas no inciso I do art. 601, para o desembaraço aduaneiro de cigarros (Lei nº 9.532, de 1997, art. 50, parágrafo único).
+>
+> Art. 694. Consideram-se como produtos estrangeiros introduzidos clandestinamente no território aduaneiro, para efeito de aplicação da pena de perdimento, os cigarros nacionais destinados a exportação que forem encontrados no País (Decreto-Lei nº 1.593, de 1977, art. 18, caput, com a redação dada pela Lei nº 10.833, de 2003, art. 40).
+>
+> § 1º O disposto no caput, se observadas as formalidades previstas para cada operação, não se aplica à (Decreto-Lei nº 1.593, de 1977, arts. 8º, incisos I e II, com a redação dada pelo Decreto-Lei nº 1.988, de 28 de dezembro de 1982, art. 1º, e 18, caput, com a redação dada pela Lei nº 10.833, de 2003; e Lei nº 9.532, de 1997, art. 39, caput e § 2º):
+>
+> I - saída dos produtos, diretamente para uso ou consumo de bordo em embarcações ou aeronaves de tráfego internacional, quando o pagamento for efetuado em moeda conversível;
+>
+> II - venda, diretamente para lojas francas;
+>
+> III - venda a empresa comercial exportadora, com o fim específico de exportação, diretamente para embarque ou para recintos alfandegados, por conta e ordem da empresa comercial exportadora; e
+>
+> IV - venda em loja franca, na hipótese referida no § 1º do art. 477.
+>
+> § 2º A aplicação da penalidade referida no caput não prejudica a exigência de tributos e de penalidades pecuniárias, na forma da legislação específica.
+>
+> Art. 695. Aplica-se ainda a pena de perdimento da mercadoria classificada nas subposições 7102.10, 7102.21 ou 7102.31 do Sistema Harmonizado de Designação e de Codificação de Mercadorias quando (Lei nº 10.743, de 2003, arts. 2º, parágrafo único, e 9º):
+>
+> I - submetida a procedimento de despacho aduaneiro, sem amparo do Certificado do Processo de Kimberley, a que se refere o art. 633; e
+>
+> II - encontrada na posse de qualquer pessoa, em zona primária, sem amparo do Certificado do Processo de Kimberley, a que se refere o art. 633.
+>
+> Art. 696. Aplica-se a pena de perdimento da mercadoria saída da Zona Franca de Manaus sem autorização da autoridade aduaneira, quando necessária, por configurar crime de contrabando (Decreto-Lei nº 288, de 1967, art. 39; e Decreto-Lei nº 1.455, de 1976, art. 26). (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> Art. 697. Aplica-se a pena de perdimento (Lei nº 11.508, de 2007, art. 23, caput e parágrafo único, com a redação dada pela Lei nº 11.732, de 2008, art. 2º):
+>
+> I - da mercadoria introduzida no mercado interno, procedente de zona de processamento de exportação, que tenha sido importada, adquirida ou produzida fora dos casos autorizados pela Lei nº 11.508, de 2007; e
+>
+> II - de mercadoria estrangeira não permitida, introduzida em zona de processamento de exportação.
+>
+> Parágrafo único. A pena de perdimento referida no caput não prejudica a aplicação de outras penalidades, inclusive do disposto no art. 735 (Lei nº 11.508, de 2007, art. 22, com a redação dada pela Lei nº 11.732, de 2008, art. 2º).
+>
+> Art. 699. Nos casos de dano ao Erário, se ficar provada a responsabilidade do operador de transporte multimodal, sem prejuízo da responsabilidade que possa ser imputável ao transportador, as penas de perdimento referidas neste Decreto serão convertidas em multas, aplicáveis ao operador de transporte multimodal, de valor equivalente ao do bem passível de aplicação da pena de perdimento (Lei nº 9.611, de 1998, art. 29, caput).
+>
+> Parágrafo único. No caso de perdimento de veículo, a conversão em multa não poderá ultrapassar em três vezes o valor da mercadoria transportada, à qual se vincule a infração (Lei nº 9.611, de 1998, art. 29, parágrafo único).
+
+> [!tip]- Lupa: perdimento que vira multa
+> **A ideia em uma frase:** sem a mercadoria para perder, cobra-se o **valor** dela.
+> **Passo a passo:** (1) a mercadoria está disponível? → perdimento. (2) Foi consumida, revendida, não achada? → multa = valor aduaneiro (importação) ou preço da NF (exportação). (3) Era proibida ou com licença vedada? → multa **e** apreensão se aparecer.
+> **Item ilustrativo (sem lastro):** "a multa substitutiva impede a posterior apreensão da mercadoria" = **errado** nos casos do § 2º.
+> **O erro clássico:** confundir esta conversão (mercadoria sumida) com a **relevação** (mercadoria presente, pena trocada por multa a pedido).
+
+> [!info]- Ponte
+> - [[#ZPE: suspensões, venda no mercado interno e perdimento (Lei 11.508/2007, arts. 6º-A a 6º-F, 18-B e 23)]]: o perdimento da ZPE na lei.
+> - [[#Casos especiais II: bens sensíveis, saúde, energia, fauna, patrimônio cultural, diamantes e resíduos (RA, arts. 612 a 636-A)]]: o Processo de Kimberley no despacho.
+> - [[#Casos especiais I: entorpecentes, fumo, marcas, direito autoral e simulacros de armas (RA, arts. 597 a 611 e 637)]]: as condições do despacho de cigarros (art. 601).
+> - [[#Operador de transporte multimodal, unitização e perícia (RA, arts. 811 a 814; Lei 9.611/1998)]]: o OTM.
+
+### Perdimento de moeda (RA, art. 700)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Regra:** perde-se a moeda nacional ou estrangeira **em espécie** acima do limite que **entra ou sai** do território aduaneiro (art. 700).
+- ⚠️ **Limite:** o RA ainda diz <mark>R$ 10.000,00</mark> (Lei 9.069/1995, art. 65). Segundo o PDF, a **Lei 14.286/2021, art. 14**, exige que entrada e saída de moeda passem por instituição autorizada a operar câmbio, salvo o porte em espécie de até <mark>US$ 10.000</mark> ou o equivalente (p. 44). **Pendente:** conferir a Lei 14.286 no Planalto.
+- **Só papel-moeda:** não entram títulos de crédito, cheques nem cheques de viagem (§ 1º).
+- **Zona secundária:** só quando as circunstâncias tornarem **evidente** a tentativa de entrada ou saída irregular (§ 2º).
+- **Viajante × não viajante:** com viajante, perde-se o **excedente**; <mark>não portada por viajante, perde-se tudo</mark> (§ 3º).
+- Não vale se a lei específica autorizar a entrada ou saída (§ 4º); não exclui as sanções penais (§ 5º).
+- **Limites de toda pena de perdimento:** **devido processo legal** (CF, art. 5º, LIV), com contraditório e ampla defesa, e **razoabilidade e proporcionalidade** (p. 45).
+
+> [!quote]- Texto literal: RA, art. 700 (Planalto)
+> Art. 700. Aplica-se a pena de perdimento da moeda nacional ou estrangeira, em espécie, no valor excedente a R$ 10.000,00 (dez mil reais), ou o equivalente em moeda estrangeira, que ingresse no território aduaneiro ou dele saia (Lei nº 9.069, de 1995, art. 65, caput e § 1º, incisos I e II).
+>
+> § 1º Para fins de aplicação do disposto neste artigo, considera-se moeda nacional ou estrangeira, em espécie, somente o papel-moeda, não compreendidos os títulos de crédito, cheques ou cheques de viagem (Lei nº 9.069, de 1995, art. 65, § 2º).
+>
+> § 2º Na hipótese de moeda encontrada em zona secundária, o perdimento referido no caput somente se aplica quando as circunstâncias tornarem evidente a tentativa de saída do País ou o ingresso no País, da moeda, por qualquer forma não autorizada pela legislação específica.
+>
+> § 3º Aplica-se o perdimento à totalidade da moeda que ingressar no território aduaneiro ou dele sair não portada por viajante (Lei nº 9.069, de 1995, art. 65, caput, e §§ 2º e 3º).
+>
+> § 4º O disposto neste artigo não se aplica na hipótese em que o ingresso ou a saída de moeda esteja autorizado em legislação específica (Lei nº 9.069, de 1995, art. 65, § 1º, inciso III).
+>
+> § 5º O perdimento de moeda não exclui a aplicação das sanções penais previstas para a hipótese (Lei nº 9.069, de 1995, art. 65, § 3º).
+
+> [!tip]- Lupa: excedente × totalidade
+> **A ideia em uma frase:** o viajante perde só o que passou do limite; a moeda que viaja sozinha (sem viajante) perde-se inteira.
+> **Exemplo ilustrativo (sem lastro):** viajante com o equivalente a 15 mil no limite de 10 mil → perde 5 mil; a mesma quantia escondida numa carga → perde os 15 mil.
+> **O erro clássico:** contar cheque de viagem como moeda em espécie (§ 1º exclui).
+
+> [!info]- Ponte
+> - [[#Perdimento do veículo (RA, arts. 686 a 688)]]: a natureza da pena de perdimento.
+
+### Relevação da pena de perdimento (RA, arts. 698, 712 e 736 a 739)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Três saídas** (p. 46–48):
+
+| Caso | Requisito | O que se paga | Quem decide |
+| --- | --- | --- | --- |
+| **Abandono** (art. 689, XXI) | depois do perdimento, <mark>antes da destinação</mark> | multa = **valor aduaneiro** (conversão, art. 698) | pedido do importador |
+| **Infração sem falta de tributo** (art. 737) | **erro ou ignorância escusável** quanto ao fato, ou **equidade** (art. 736) | multa de <mark>1% do valor aduaneiro</mark> (art. 712) | Ministro da Fazenda, que pode delegar (art. 736, § 2º) |
+| **Veículo abandonado** (art. 688, VII) | antes da destinação do veículo | <mark>2 vezes a multa</mark> inicialmente aplicada (art. 739) | **titular da unidade** da RFB que apurou |
+
+- **Limites da relevação do art. 737:** <mark>uma vez só</mark> por mercadoria e nunca depois da destinação (§ 1º); não dispensa tributos, outras penalidades e acréscimos, nem a multa do art. 709 na reexportação da admissão temporária (§ 2º). A entrega da mercadoria depende do pagamento da multa e do despacho (art. 698, par. ún., e art. 737, § 3º). A relevação pode exigir a correção prévia da irregularidade (art. 736, § 1º).
+- **Bagagem:** o Ministro pode dispor sobre relevar o perdimento de bens de viajante mediante tributos mais **multa de 100%** (art. 738).
+
+> [!quote]- Texto literal: RA, arts. 698, 712 e 736 a 739 (Planalto)
+> Art. 698. O importador, depois de aplicado o perdimento da mercadoria considerada abandonada na hipótese a que se refere o inciso XXI do art. 689, mas antes de efetuada a sua destinação, poderá requerer a conversão dessa penalidade em multa equivalente ao valor aduaneiro da mercadoria (Lei nº 9.779, de 1999, art. 19, caput).
+>
+> Parágrafo único. A entrega da mercadoria ao importador, na hipótese do caput, está condicionada à comprovação do pagamento da multa e ao cumprimento das formalidades exigidas para o respectivo despacho de importação, sem prejuízo do atendimento das normas de controle administrativo (Lei nº 9.779, de 1999, art. 19, parágrafo único).
+>
+> Art. 712. Aplica-se ao importador a multa correspondente a um por cento do valor aduaneiro da mercadoria, na hipótese de relevação da pena de perdimento de que trata o art. 737 (Medida Provisória nº 2.158-35, de 2001, art. 67, caput e parágrafo único).
+>
+> Art. 736. O Ministro de Estado da Fazenda, em despacho fundamentado, poderá relevar penalidades relativas a infrações de que não tenha resultado falta ou insuficiência de recolhimento de tributos federais, atendendo (Decreto-Lei nº 1.042, de 21 de outubro de 1969, art. 4º, caput):
+>
+> I - a erro ou a ignorância escusável do infrator, quanto à matéria de fato; ou
+>
+> II - a eqüidade, em relação às características pessoais ou materiais do caso, inclusive ausência de intuito doloso.
+>
+> § 1º A relevação da penalidade poderá ser condicionada à correção prévia das irregularidades que tenham dado origem ao processo fiscal (Decreto-Lei nº 1.042, de 1969, art. 4º, § 1º).
+>
+> § 2º O Ministro de Estado da Fazenda poderá delegar a competência que este artigo lhe atribui (Decreto-Lei nº 1.042, de 1969, art. 4º, § 2º).
+>
+> Art. 737. A pena de perdimento decorrente de infração de que não tenha resultado falta ou insuficiência de recolhimento de tributos federais poderá ser relevada com base no disposto no art. 736, mediante a aplicação da multa referida no art. 712 (Medida Provisória nº 2.158-35, de 2001, art. 67).
+>
+> § 1º A relevação não poderá ser deferida:
+>
+> I - mais de uma vez para a mesma mercadoria; e
+>
+> II - depois da destinação da respectiva mercadoria.
+>
+> § 2º A aplicação da multa a que se refere este artigo não prejudica:
+>
+> I - a exigência dos tributos, de outras penalidades e dos acréscimos legais cabíveis para a regularização da mercadoria no País; ou
+>
+> II - a exigência da multa a que se refere o art. 709, para a reexportação de mercadoria submetida ao regime de admissão temporária, quando sujeita a licença de importação vedada ou suspensa.
+>
+> § 3º A entrega da mercadoria ao importador, na hipótese deste artigo, está condicionada à comprovação do pagamento da multa e ao cumprimento das formalidades exigidas para o respectivo despacho de importação, sem prejuízo do atendimento das normas de controle administrativo.
+>
+> Art. 738. O Ministro de Estado da Fazenda poderá, em ato normativo, dispor sobre relevação da pena de perdimento de bens de viajantes, mediante o pagamento dos tributos, acrescidos da multa de cem por cento do valor destes (Decreto-Lei nº 2.120, de 1984, art. 6º, inciso I).
+>
+> Art. 739. A pena de perdimento a que se refere o inciso VII do art. 688, enquanto não efetuada a destinação do veículo, poderá ser relevada à vista de requerimento do interessado, desde que recolhido o montante correspondente a duas vezes o valor da multa inicialmente aplicada (Lei nº 10.833, de 2003, art. 75, § 7º).
+>
+> Parágrafo único. A relevação a que se refere o caput compete ao titular da unidade da Secretaria da Receita Federal do Brasil responsável pela apuração da infração.
+
+> [!tip]- Lupa: valor aduaneiro, 1% ou o dobro
+> **A ideia em uma frase:** abandono → paga o **valor inteiro**; infração sem prejuízo de tributo → **1%**; veículo abandonado → o **dobro** da multa.
+> **Passo a passo:** (1) houve falta de tributo? Sim → o art. 737 não serve. (2) A mercadoria já foi destinada? Sim → nenhuma relevação. (3) Já houve relevação para essa mercadoria? Sim → não cabe outra.
+> **Item ilustrativo (sem lastro):** "a relevação do art. 737 pode ser deferida mais de uma vez, desde que antes da destinação" = **errado** (§ 1º, I).
+> **O erro clássico:** trocar os valores: 1% é a do art. 737, não a conversão do abandono (que é o valor aduaneiro inteiro).
+
+> [!info]- Ponte
+> - [[#Abandono: bens declarados abandonados, comunicação do depositário e armazenagem (RA, arts. 644 a 648)]]: o veículo abandonado do art. 648.
+> - [[#Admissão temporária: extinção, descumprimento e multa (RA, arts. 367 a 372 e 709)]]: a multa do art. 709 que a relevação não afasta.
+
+### Multas proporcionais ao imposto na importação (RA, art. 702)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Base:** o valor do **II incidente**, ou do que <mark>incidiria se não houvesse isenção ou redução</mark> (caput). O RA separa as multas em três grupos: na importação, na exportação e comuns às duas (p. 58).
+- **A escada:**
+
+| % do II | Hipóteses |
+| --- | --- |
+| **100%** | não empregar bem isento na finalidade da importação; **desviar** bem com isenção ou redução; **falsidade** nas provas para obter benefício do DL 37/1966; **não apresentar** mercadoria do **entreposto aduaneiro** (I) |
+| **75%** | venda **não faturada** de sobra de papel não impresso (mantas, aparas e restos de bobinas) (II) |
+| **50%** | transferir a terceiro bem isento **sem autorização** da unidade (salvo o perdimento do art. 689, XIII); importar como **bagagem** mercadoria com **finalidade comercial**; **extravio** (III) |
+| **20%** | bagagem e bens de passageiro chegados **fora do prazo**, quando tributados; venda de sobra de papel, salvo a editoras ou a fábricas como matéria-prima (IV) |
+| **10%** | fatura comercial **sem visto consular**, quando exigido; comprovar **fora do prazo** a chegada ao destino no **trânsito aduaneiro** (V) |
+
+- **Papel com linha ou marca d'água:** as multas de 100% e 50% sobem para <mark>150% e 75%</mark> (§ 1º).
+- **Bagagem comercial:** não há multa se o viajante manifestar, <mark>antes de qualquer procedimento fiscal</mark>, que quer o despacho no regime comum (§ 3º).
+- **Extravio:** <mark>tolerância de 5%</mark> na perda inevitável de transporte, carga, descarga ou armazenagem (§ 4º); a base é o II calculado na forma do art. 665 (§ 5º).
+- **Trânsito:** a multa de 10% só vale quando a legislação manda o beneficiário comprovar a chegada perante a unidade de origem (§ 6º).
+
+> [!quote]- Texto literal: RA, art. 702 (Planalto)
+> Art. 702. Aplicam-se as seguintes multas, proporcionais ao valor do imposto incidente sobre a importação da mercadoria ou o que incidiria se não houvesse isenção ou redução (Decreto-Lei nº 37, de 1966, art. 106, caput):
+>
+> I - de cem por cento:
+>
+> a) pelo não-emprego dos bens de qualquer natureza nos fins ou atividades para que foram importados com isenção do imposto;
+>
+> b) pelo desvio, por qualquer forma, de bens importados com isenção ou com redução do imposto;
+>
+> c) pelo uso de falsidade nas provas exigidas para obtenção dos benefícios e incentivos previstos no Decreto-Lei nº 37, de 1966; e
+>
+> d) pela não-apresentação de mercadoria submetida ao regime de entreposto aduaneiro;
+>
+> II - de setenta e cinco por cento, nos casos de venda não-faturada de sobra de papel não-impresso (mantas, aparas de bobinas e restos de bobinas) (Decreto-Lei nº 37, de 1966, art. 106, § 2º, alínea “a”, com a redação dada pelo Decreto-Lei nº 751, de 1969, art. 4º);
+>
+> III - de cinqüenta por cento:
+>
+> a) pela transferência a terceiro, a qualquer título, de bens importados com isenção do imposto, sem prévia autorização da unidade aduaneira, ressalvada a hipótese referida no inciso XIII do art. 689;
+>
+> b) pela importação, como bagagem, de mercadoria que, por sua quantidade e qualidade, revele finalidade comercial; e
+>
+> c) pelo extravio de mercadoria; (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> IV - de vinte por cento:
+>
+> a) pela chegada ao País de bagagem e bens de passageiro fora dos prazos regulamentares, quando sujeitos a tributação; e
+>
+> b) nos casos de venda de sobra de papel não-impresso (mantas, aparas de bobinas e restos de bobinas), salvo a editoras ou, como matéria-prima, a fábricas (Decreto-Lei nº 37, de 1966, art. 106, § 2º, alínea “b”, com a redação dada pelo Decreto-Lei nº 751, de 1969, art. 4º);
+>
+> V - de dez por cento:
+>
+> a) pela apresentação da fatura comercial sem o visto consular, quando exigida essa formalidade; e
+>
+> b) pela comprovação, fora do prazo, da chegada da mercadoria ao local de destino, no caso de trânsito aduaneiro.
+>
+> § 1º No caso de papel com linhas ou marcas d'água, as multas a que se referem os incisos I e III serão de cento e cinqüenta por cento e de setenta e cinco por cento, respectivamente (Decreto-Lei nº 37, de 1966, art. 106, § 1º, com a redação dada pelo Decreto-Lei nº 751, de 1969, art. 3º).
+>
+> § 2º No cálculo das multas a que se referem o inciso II e a alínea “b” do inciso IV, e o § 1º, será adotada a maior alíquota do imposto fixada para papel similar destinado à impressão, sem linhas ou marcas d'água (Decreto-Lei nº 37, de 1966, art. 106, §§ 1º e 2º, com a redação dada pelo Decreto-Lei nº 751, de 1969, arts. 3º e 4º).
+>
+> § 3º A multa de que trata a alínea “b” do inciso III do caput não se aplica no caso de o viajante manifestar à fiscalização, de forma inequívoca, antes de qualquer procedimento fiscal, a pretensão de submeter os bens a despacho aduaneiro no regime de importação comum, inclusive na hipótese a que se refere o § 2º do art. 161. (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> § 4º Para efeito da aplicação do disposto na alínea “c” do inciso III, fica fixado o limite de tolerância de cinco por cento para exclusão da responsabilidade tributária em casos de perda inevitável de mercadoria em operação, sob controle aduaneiro, de transporte, carga, descarga ou armazenagem (Decreto-Lei nº 2.472, de 1988, art. 10).
+>
+> § 5º A multa referida na alínea “c” do inciso III terá como base o valor do imposto de importação, calculado nos termos do art. 665 (Decreto-Lei nº 37, de 1966, art. 112).
+>
+> § 6º A multa referida na alínea “b” do inciso V aplica-se somente aos casos em que a legislação específica atribua ao beneficiário do regime a obrigação de comprovar, perante a unidade aduaneira de origem, a entrega da mercadoria na unidade aduaneira de destino.
+
+> [!tip]- Lupa: bem isento desviado (100%) × transferido sem autorização (50%) × perdimento
+> **A ideia em uma frase:** a multa do art. 702 é sobre o **imposto** que a isenção poupou; o perdimento do art. 689, XIII, é para a isenção **subjetiva** transferida sem pagar os tributos.
+> **Passo a passo:** (1) o bem isento foi usado fora da finalidade ou desviado → 100% do II. (2) Foi transferido a terceiro sem autorização da unidade → 50% do II, mais o tributo. (3) A isenção era das listadas no art. 689, XIII (arts. 142, 143, 162, 163 e 187) → perdimento.
+> **Exemplo do PDF:** hospital beneficente importa ecógrafo com isenção e o transfere a hospital privado, sem pagar e sem autorização → multa de **50%** do II que incidiria, mais o próprio II (p. 59).
+> **O erro clássico:** calcular a multa sobre o **valor aduaneiro**. No art. 702, a base é o **imposto**.
+
+> [!info]- Ponte
+> - [[#II: isenções, reduções e ex-tarifários]]: as isenções cujo desvio o art. 702 pune.
+> - [[#Avaria, extravio e acréscimo; responsável pelo extravio (RA, arts. 89, 110, 649 e 660 a 664)]]: a responsabilidade pelo extravio.
+> - [[#Perdimento da mercadoria: as 22 hipóteses de dano ao Erário (RA, art. 689)]]: o inciso XIII.
+
+### Subfaturamento, mercadoria clandestina consumida, RTU e REPORTO (RA, arts. 703 a 705)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Subfaturamento (art. 703):** preço declarado diferente do **arbitrado** (art. 86) ou do **efetivamente praticado** → <mark>multa de 100% sobre a diferença</mark>, sem prejuízo dos tributos, da multa de ofício (art. 725) e dos acréscimos.
+  - vale também quando **não se apresenta a fatura comercial** (§ 1º);
+  - se a conduta dá multa **e** perdimento, <mark>aplica-se só o perdimento</mark> (§ 1º-A);
+  - achada depois a fatura **falsificada ou adulterada**, cabe o perdimento do art. 689, VI (§ 2º) (p. 59–60).
+- **Consumo de mercadoria clandestina (art. 704):** quem entrega a consumo ou consome mercadoria estrangeira introduzida clandestinamente, importada irregularmente ou sem DI, nota fiscal ou guia → multa igual ao <mark>valor comercial</mark> da mercadoria, salvo tipo mais específico.
+- **RTU (arts. 703-A e 704-A):** no Regime de Tributação Unificada (art. 102-A):
+  - mercadoria **não idêntica** à declarada ou **quantidade maior** → 100% sobre a diferença de preço (art. 703-A), salvo se couber o perdimento por falsa declaração de conteúdo (§ 1º);
+  - **excesso** sobre o limite de valor ou quantidade do trimestre, semestre ou ano: <mark>50% (até 20%), 75% (de 20 a 50%) e 100% (acima de 50%)</mark> (art. 704-A);
+  - várias condutas → só a **maior** multa (arts. 703-A, § 2º, e 704-A, § 3º) (p. 60–61).
+- **REPORTO (art. 705):** bem usado fora da finalidade, não incorporado ao **ativo imobilizado** ou veículo sem a identificação externa → <mark>50% do valor aduaneiro</mark>, mais os tributos suspensos (p. 61).
+
+> [!quote]- Texto literal: RA, arts. 703 a 705 (Planalto)
+> Art. 703. Nas hipóteses em que o preço declarado for diferente do arbitrado na forma do art. 86 ou do efetivamente praticado, aplica-se a multa de cem por cento sobre a diferença, sem prejuízo da exigência dos tributos, da multa de ofício referida no art. 725 e dos acréscimos legais cabíveis (Medida Provisória nº 2.158-35, de 2001, art. 88, parágrafo único). (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> § 1º A multa de cem por cento referida no caput aplica-se inclusive na hipótese de ausência de apresentação da fatura comercial, sem prejuízo da aplicação de outras penalidades cabíveis (Lei nº 10.833, de 2003, art. 70, inciso II, alínea “b”, item 2, e § 6º). (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> § 1º-A Verificando-se que a conduta praticada enseja a aplicação tanto de multa referida neste artigo quanto da pena de perdimento da mercadoria, aplica-se somente a pena de perdimento. (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> § 2º O disposto neste artigo não prejudica a aplicação da penalidade referida no inciso VI do art. 689, na hipótese de ser encontrada, em momento posterior à aplicação da multa, a correspondente fatura comercial falsificada ou adulterada. (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> Art. 703-A. Aplica-se a multa de cem por cento sobre a diferença de preço das mercadorias submetidas a despacho ou desembaraçadas ao amparo do regime de que trata o art. 102-A quando (Lei nº 11.898, de 2009, art. 14, caput): (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> I - a mercadoria declarada não for idêntica à mercadoria efetivamente importada; ou (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> II - a quantidade de mercadorias efetivamente importadas for maior que a quantidade declarada. (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> § 1º A multa prevista no inciso I do caput não se aplica quando a mercadoria estiver sujeita à pena de perdimento prevista no inciso XII do caput do art. 689 (Lei nº 11.898, de 2009, art. 14, parágrafo único). (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> § 2º Na ocorrência de mais de uma das condutas infracionais passíveis de enquadramento no mesmo inciso ou em diferentes incisos deste artigo e do art. 704-A, aplica-se somente a multa de maior valor (Lei nº 11.898, de 2009, art. 15). (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> § 3º A aplicação das penalidades previstas neste artigo não elide a exigência dos tributos incidentes, a aplicação de outras penalidades cabíveis e a representação fiscal para fins penais, quando for o caso (Lei nº 11.898, de 2009, art. 17). (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> Art. 704. Sem prejuízo de outras sanções administrativas ou penais cabíveis, incorrerão na multa igual ao valor comercial da mercadoria os que entregarem a consumo, ou consumirem mercadoria de procedência estrangeira introduzida clandestinamente no País ou importada irregular ou fraudulentamente ou que tenha entrado no estabelecimento, dele saído ou nele permanecido sem que tenha havido registro da declaração da importação, ou desacompanhada de Guia de Licitação ou nota fiscal, conforme o caso (Lei nº 4.502, de 1964, art. 83, inciso I; e Decreto-Lei nº 400, de 30 de dezembro de 1968, art. 1º, alteração 2ª).
+>
+> Parágrafo único. A pena a que se refere o caput não se aplica quando houver tipificação mais específica neste Decreto.
+>
+> Art. 704-A. Aplica-se, relativamente às mercadorias submetidas a despacho ou desembaraçadas ao amparo do regime de que trata o art. 102-A, a multa de (Lei nº 11.898, de 2009, art. 13, caput): (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> I - cinquenta por cento, na hipótese de o excesso, em valor ou em quantidade, ser igual ou inferior a vinte por cento do limite máximo, em valor ou em quantidade, permitido; (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> II - setenta e cinco por cento, na hipótese de o excesso, em valor ou em quantidade, ser superior a vinte por cento e igual ou inferior a cinquenta por cento do limite máximo, em valor ou em quantidade, permitido; e (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> III - cem por cento, na hipótese de o excesso, em valor ou em quantidade, ser superior a cinquenta por cento do limite máximo, em valor ou em quantidade, permitido. (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> § 1º As multas de que trata o caput aplicam-se por inobservância do limite de valor ou de quantidade no trimestre-calendário, no semestre-calendário ou no ano-calendário correspondente (Lei nº 11.898, de 2009, art. 13, § 1º). (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> § 2º As multas de que trata o caput incidem sobre (Lei nº 11.898, de 2009, art. 13, § 2º): (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> I - a diferença entre o preço total das mercadorias importadas e o limite máximo de valor fixado; ou (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> II - o preço das mercadorias importadas que excederem o limite de quantidade fixado. (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> § 3º Na ocorrência de mais de uma das condutas infracionais passíveis de enquadramento no mesmo inciso ou em diferentes incisos deste artigo e do art. 703-A, aplica-se somente a multa de maior valor (Lei nº 11.898, de 2009, art. 15). (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> § 4º A aplicação das penalidades previstas neste artigo não elide a exigência dos tributos incidentes, a aplicação de outras penalidades cabíveis e a representação fiscal para fins penais, quando for o caso (Lei nº 11.898, de 2009, art. 17). (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> Art. 705. Aplica-se a multa de cinqüenta por cento do valor aduaneiro no caso de utilização de bem admitido no REPORTO em finalidade diversa da que motivou a concessão do regime, de sua não incorporação ao ativo imobilizado ou de ausência da identificação a que se refere o § 6º do art. 471 (Lei nº 11.033, de 2004, art. 14, § 11, com a redação dada pela Lei nº 11.726, de 2008, art. 3º).
+>
+> Parágrafo único. A aplicação da multa referida no caput não prejudica a exigência dos tributos suspensos e de acréscimos legais, nem a aplicação de outras penalidades cabíveis (Lei nº 11.033, de 2004, art. 14, § 12, com a redação dada pela Lei nº 11.726, de 2008, art. 3º).
+
+> [!tip]- Lupa: preço falso dá multa, não perdimento
+> **A ideia em uma frase:** a falsidade **só no preço** (subfaturamento) é punida com 100% da diferença (art. 703); a falsidade em qualquer outro dado do documento leva ao perdimento (art. 689, VI e § 3º-A).
+> **Passo a passo:** (1) o documento mente só no preço? → multa do art. 703. (2) Não apresentou fatura? → a mesma multa. (3) A fatura aparece depois e é falsa ou adulterada → perdimento. (4) Couberam multa e perdimento ao mesmo tempo → só o perdimento.
+> **Na prova:** inédita do PDF: "preço declarado diferente do arbitrado ou do efetivamente praticado → multa de 100% sobre a diferença, sem prejuízo dos tributos, da multa de ofício e dos acréscimos" = **certo** (p. 73).
+> **O erro clássico:** pôr a multa sobre o **valor aduaneiro** inteiro. É sobre a **diferença** de preço.
+
+> [!info]- Ponte
+> - [[#Perdimento da mercadoria: as 22 hipóteses de dano ao Erário (RA, art. 689)]]: o § 3º-A (subfaturamento).
+> - [[#II: regimes de tributação simplificada, especial e unificada]]: o RTU.
+
+### Controle administrativo das importações: licença de importação (RA, arts. 706 a 708)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Natureza:** infrações **administrativas** ao controle das importações; base = <mark>valor aduaneiro</mark> (art. 706).
+- **A escada:**
+
+| Conduta | Multa |
+| --- | --- |
+| Importar **sem LI** (inclusive remessa postal e bens de viajante no regime comum) | **30%** |
+| **Embarcar antes** de emitida a LI | **30%** |
+| Embarcar com a LI vencida **há mais de 20 até 40 dias** | **20%** |
+| Embarcar com a LI vencida **há até 20 dias** | **10%** |
+
+- **Mais de 40 dias** depois do vencimento = <mark>importação sem LI</mark> (§ 1º). Segundo o PDF, a LI deferida vale **90 dias** para o embarque (p. 61).
+- **Limites:** mínimo de <mark>R$ 500</mark>; máximo de <mark>R$ 5.000</mark> no embarque antes da LI e nos embarques com LI vencida (§ 2º). A importação **sem LI** (I, a) não tem teto.
+- **Concurso:** várias infrações ao mesmo tempo → só a **mais grave** (§ 3º). Não exclui tributos nem penas criminais e não tira a isenção (§ 4º).
+- **Não é infração** (§ 5º): diferença por embarque de até <mark>10% no preço e 5% na quantidade ou no peso</mark>, se não ocorrerem juntas; dados da LI alterados pelo órgão competente; máquina que forma um todo integrado com partes de outros países.
+- **Com o perdimento:** a multa administrativa não exclui o dano ao Erário, mas só pode ser lançada <mark>antes</mark> da aplicação do perdimento (art. 707). O **embarque** conta da data de emissão do **conhecimento de carga** (art. 708).
+
+> [!quote]- Texto literal: RA, arts. 706 a 708 (Planalto)
+> Art. 706. Aplicam-se, na ocorrência das hipóteses abaixo tipificadas, por constituírem infrações administrativas ao controle das importações, as seguintes multas (Decreto-Lei nº 37, de 1966, art. 169, caput e § 6º, com a redação dada pela Lei nº 6.562, de 1978, art. 2º):
+>
+> I - de trinta por cento sobre o valor aduaneiro:
+>
+> a) pela importação de mercadoria sem licença de importação ou documento de efeito equivalente, inclusive no caso de remessa postal internacional e de bens conduzidos por viajante, desembaraçados no regime comum de importação (Decreto-Lei nº 37, de 1966, art. 169, inciso I, alínea “b”, e § 6º, com a redação dada pela Lei nº 6.562, de 1978, art. 2º); e
+>
+> b) pelo embarque de mercadoria antes de emitida a licença de importação ou documento de efeito equivalente (Decreto-Lei nº 37, de 1966, art. 169, inciso III, alínea “b”, e § 6º, com a redação dada pela Lei nº 6.562, de 1978, art. 2º);
+>
+> II - de vinte por cento sobre o valor aduaneiro pelo embarque da mercadoria depois de vencido o prazo de validade da licença de importação respectiva ou documento de efeito equivalente, de mais de vinte até quarenta dias (Decreto-Lei nº 37, de 1966, art. 169, inciso III, alínea “a”, item 2, e § 6º, com a redação dada pela Lei nº 6.562, de 1978, art. 2º); e
+>
+> III - de dez por cento sobre o valor aduaneiro, pelo embarque da mercadoria, depois de vencido o prazo de validade da licença de importação respectiva ou documento de efeito equivalente, até vinte dias (Decreto-Lei nº 37, de 1966, art. 169, inciso III, alínea “a”, item 1, e § 6º, com a redação dada pela Lei nº 6.562, de 1978, art. 2º).
+>
+> § 1º Considera-se importada sem licença de importação ou documento de efeito equivalente, a mercadoria cujo embarque tenha se efetivado depois de decorridos mais de quarenta dias do respectivo prazo de validade (Decreto-Lei nº 37, de 1966, art. 169, § 1º, com a redação dada pela Lei nº 6.562, de 1978, art. 2º).
+>
+> § 2º As multas referidas neste artigo não poderão ser (Decreto-Lei nº 37, de 1966, art. 169, § 2º, com a redação dada pela Lei nº 10.833, de 2003, art. 77):
+>
+> I - inferiores a R$ 500,00 (quinhentos reais); e
+>
+> II - superiores a R$ 5.000,00 (cinco mil reais) nos casos referidos na alínea “b” do inciso I e nos incisos II e III do caput.
+>
+> § 3º Na ocorrência simultânea de mais de uma infração, será punida apenas aquela a que for cominada a penalidade mais grave (Decreto-Lei nº 37, de 1966, art. 169, § 4º, com a redação dada pela Lei nº 6.562, de 1978, art. 2º).
+>
+> § 4º A aplicação das penas referidas neste artigo (Decreto-Lei nº 37, de 1966, art. 169, § 5º, com a redação dada pela Lei nº 6.562, de 1978, art. 2º):
+>
+> I - não exclui o pagamento dos tributos devidos, nem a imposição de outras penas, inclusive criminais, previstas em legislação específica; e
+>
+> II - não prejudica a isenção de tributos de que goze a importação, salvo disposição expressa em contrário.
+>
+> § 5º Não constituem infrações, para os efeitos deste artigo (Decreto-Lei nº 37, de 1966, art. 169, § 7º, com a redação dada pela Lei nº 6.562, de 1978, art. 2º):
+>
+> I - a diferença, para mais ou para menos, por embarque, não superior a dez por cento quanto ao preço, e a cinco por cento quanto à quantidade ou ao peso, desde que não ocorram concomitantemente;
+>
+> II - os casos referidos na alínea “b” do inciso I, e nos incisos II e III do caput, se alterados pelo órgão competente os dados constantes da licença de importação ou documento de efeito equivalente; e
+>
+> III - a importação de máquinas e de equipamentos declarados como originários de determinado país, que constituam um todo integrado, embora contenham partes ou componentes produzidos em outros países que não o indicado na licença de importação ou documento de efeito equivalente.
+>
+> Art. 707. As infrações de que trata o art. 706 (Lei nº 6.562, de 1978, art. 3º):
+>
+> I - não excluem aquelas definidas como dano ao Erário, sujeitas à pena de perdimento; e
+>
+> II - serão apuradas mediante processo administrativo fiscal, em conformidade com o disposto no art. 768.
+>
+> Parágrafo único. Para os efeitos do inciso I, as multas relativas às infrações administrativas ao controle das importações somente poderão ser lançadas antes da aplicação da pena de perdimento da mercadoria.
+>
+> Art. 708. Para fins do art. 706 e para efeitos tributários, o embarque da mercadoria a ser importada ou exportada considera-se ocorrido na data da emissão do conhecimento de carga (Lei nº 6.562, de 1978, art. 5º).
+
+> [!tip]- Lupa: 30, 20 ou 10%, e o teto de R$ 5.000
+> **A ideia em uma frase:** quanto mais tarde o embarque em relação à LI, maior a multa; passados 40 dias, é como se a LI não existisse.
+> **Passo a passo:** (1) havia LI quando embarcou? Não → 30%. (2) Havia, mas vencida: até 20 dias → 10%; de 20 a 40 → 20%; mais de 40 → sem LI, 30%. (3) Calcule sobre o valor aduaneiro, respeite o mínimo de R$ 500 e, salvo na importação sem LI, o teto de R$ 5.000.
+> **Exemplo do PDF:** dois guindastes do REPORTO (R$ 900 mil) embarcados antes da LI → 30% daria R$ 270 mil, mas a multa fica no **teto de R$ 5.000** (p. 62–63).
+> **O erro clássico:** somar as multas de LI. Na ocorrência simultânea, só a mais grave.
+
+> [!info]- Ponte
+> - [[#Licenciamento, declaração de importação e documentos instrutivos (RA, arts. 550 a 563)]]: o licenciamento.
+> - [[#Perdimento da mercadoria: as 22 hipóteses de dano ao Erário (RA, art. 689)]]: o inciso XX (licença vedada ou suspensa) dá perdimento, não esta multa.
+
+### Admissão temporária, guarda de documentos e papel imune (RA, arts. 709, 710 e 710-A)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Admissão temporária (art. 709):** descumprir condição, requisito ou prazo da admissão temporária ou do aperfeiçoamento ativo → <mark>10% do valor aduaneiro</mark>, mínimo de **R$ 500**. Não se aplica se o despacho de **reexportação** começar no prazo do art. 367, § 9º (§ 2º). Segundo o PDF, esse prazo é de **30 dias** do indeferimento da prorrogação ou da extinção do regime, ou outro fixado na decisão (p. 63).
+- **Exportação temporária:** o paralelo é a multa de **5% do preço normal**, também com mínimo de R$ 500 (art. 724; heading das multas na exportação) (p. 68).
+- **Guarda de documentos (art. 710):** não guardar, em boa ordem, os documentos obrigatórios de instrução das declarações → <mark>5% do valor aduaneiro</mark>. Não se aplica se houve comunicação regular do evento do art. 18, § 2º, nem <mark>no curso do despacho, até o desembaraço</mark> (§§ 1º e 1º-A).
+- **Papel imune (art. 710-A):** não prestar as informações sobre operações com papel imune → 5% do valor das operações (de R$ 100 a R$ 5.000) e, fora do prazo, R$ 2.500 (ME e EPP) ou R$ 5.000 (demais); metade se entregar antes do procedimento de ofício.
+
+> [!quote]- Texto literal: RA, arts. 710 e 710-A (Planalto)
+> Art. 710. Aplica-se a multa de cinco por cento do valor aduaneiro das mercadorias importadas, no caso de descumprimento de obrigação referida no caput do art. 18, se relativo aos documentos obrigatórios de instrução das declarações aduaneiras (Lei nº 10.833, de 2003, art. 70, inciso II, alínea “b”, item 1).
+>
+> § 1º A multa referida no caput não se aplica no caso de regular comunicação da ocorrência de um dos eventos previstos no § 2º do art. 18 (Lei nº 10.833, de 2003, art. 70, § 3º).
+>
+> § 1º-A A multa referida no caput não se aplica no curso do despacho aduaneiro, até o desembaraço da mercadoria. (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> § 2º O disposto no caput não prejudica a aplicação das multas previstas nos arts. 714, 715 e 728, nem a de outras penalidades cabíveis (Lei nº 10.833, de 2003, art. 70, inciso II, alínea “b”, e § 6º).
+>
+> Art. 710-A. O não cumprimento da obrigação referida no inciso II do § 2º do art. 211-B sujeitará a pessoa jurídica às seguintes penalidades (Lei nº 11.945, de 2009, art. 1º, § 4º): (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> I - cinco por cento, não inferior a R$ 100,00 (cem reais) e não superior a R$ 5.000,00 (cinco mil reais), do valor das operações com papel imune omitidas ou apresentadas de forma inexata ou incompleta; e (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> II - de R$ 2.500,00 (dois mil e quinhentos reais) para micro e pequenas empresas e de R$ 5.000,00 (cinco mil reais) para as demais, independentemente da sanção prevista no inciso I, se as informações não forem apresentadas no prazo estabelecido. (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> Parágrafo único. Apresentada a informação fora do prazo, mas antes de qualquer procedimento de ofício, a multa de que trata o inciso II do caput será de R$ 1.250,00 (mil duzentos e cinquenta reais) para micro e pequenas empresas e de R$ 2.500,00 (dois mil e quinhentos reais) para as demais (Lei nº 11.945, de 2009, art. 1º, § 5º). (Incluído pelo Decreto nº 7.213, de 2010).
+
+> O literal do art. 709 está em [[#Admissão temporária: extinção, descumprimento e multa (RA, arts. 367 a 372 e 709)]].
+
+> [!tip]- Lupa: a fatura que sumiu
+> **A ideia em uma frase:** perdeu os documentos de instrução depois do desembaraço → arbitramento do valor aduaneiro **e** multa de 5%.
+> **Exemplo do PDF:** a empresa não acha a fatura das prensas importadas no semestre anterior → o auditor arbitra o valor aduaneiro e aplica 5% do valor aduaneiro (p. 63). Se a fatura não foi apresentada no despacho, a multa é a de 100% do art. 703, § 1º.
+> **O erro clássico:** trocar 10% (admissão temporária, sobre o valor aduaneiro) por 5% (exportação temporária, sobre o preço normal).
+
+> [!info]- Ponte
+> - [[#Admissão temporária: extinção, descumprimento e multa (RA, arts. 367 a 372 e 709)]]: o art. 367, § 9º.
+> - [[#Prerrogativas da fiscalização: documentos, acesso e informações de terceiros (RA, arts. 18 a 22 e 24)]]: o dever de guarda do art. 18.
+
+### Multa de 1%: classificação, unidade estatística e informação inexata (RA, art. 711)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Hipóteses:** <mark>1% do valor aduaneiro</mark> da mercadoria (art. 711):
+  - **classificada incorretamente** na NCM, nas nomenclaturas complementares ou em outros detalhamentos (I);
+  - **quantificada incorretamente** na unidade de medida estatística (II);
+  - **informação omitida, inexata ou incompleta** de natureza administrativo-tributária, cambial ou comercial necessária ao controle aduaneiro (III): pessoas envolvidas, destinação, descrição completa, países de origem, procedência e aquisição, portos de embarque e desembarque (§ 1º).
+- **Mínimo:** <mark>R$ 500</mark> (§ 2º).
+- **Uma vez por mercadoria:** várias condutas na mesma mercadoria → a multa vale **uma vez** (§ 3º).
+- **Mesma NCM:** mercadorias distintas com a mesma classificação correta → uma multa só, de 1% sobre a **soma** dos valores aduaneiros, ou R$ 500 (§ 4º).
+- **Teto:** a soma das multas do art. 711 não passa de <mark>10% do valor total da DI</mark> (§ 5º).
+- Não prejudica os tributos, a multa de ofício por declaração inexata (art. 725) nem outras penalidades (§ 6º). Segundo o PDF, é a multa **mais provável** em prova (p. 64).
+
+> [!quote]- Texto literal: RA, art. 711 (Planalto)
+> Art. 711. Aplica-se a multa de um por cento sobre o valor aduaneiro da mercadoria (Medida Provisória nº 2.158-35, de 2001, art. 84, caput; e Lei nº 10.833, de 2003, art. 69, § 1º):
+>
+> I - classificada incorretamente na Nomenclatura Comum do Mercosul, nas nomenclaturas complementares ou em outros detalhamentos instituídos para a identificação da mercadoria;
+>
+> II - quantificada incorretamente na unidade de medida estatística estabelecida pela Secretaria da Receita Federal do Brasil; ou
+>
+> III - quando o importador ou beneficiário de regime aduaneiro omitir ou prestar de forma inexata ou incompleta informação de natureza administrativo-tributária, cambial ou comercial necessária à determinação do procedimento de controle aduaneiro apropriado.
+>
+> § 1º As informações referidas no inciso III do caput, sem prejuízo de outras que venham a ser estabelecidas em ato normativo da Secretaria da Receita Federal do Brasil, compreendem a descrição detalhada da operação, incluindo (Lei nº 10.833, de 2003, art. 69, § 2º):
+>
+> I - identificação completa e endereço das pessoas envolvidas na transação: importador ou exportador; adquirente (comprador) ou fornecedor (vendedor), fabricante, agente de compra ou de venda e representante comercial;
+>
+> II - destinação da mercadoria importada: industrialização ou consumo, incorporação ao ativo, revenda ou outra finalidade;
+>
+> III - descrição completa da mercadoria: todas as características necessárias à classificação fiscal, espécie, marca comercial, modelo, nome comercial ou científico e outros atributos estabelecidos pela Secretaria da Receita Federal do Brasil que confiram sua identidade comercial;
+>
+> IV - países de origem, de procedência e de aquisição; e
+>
+> V - portos de embarque e de desembarque.
+>
+> § 2º O valor da multa referida no caput será de R$ 500,00 (quinhentos reais), quando do seu cálculo resultar valor inferior, observado o disposto nos §§ 3º a 5º (Medida Provisória nº 2.158-35, de 2001, art. 84, § 1º; e Lei nº 10.833, de 2003, art. 69, caput).
+>
+> § 3º Na ocorrência de mais de uma das condutas descritas nos incisos do caput, para a mesma mercadoria, aplica-se a multa somente uma vez.
+>
+> § 4º Na ocorrência de uma ou mais das condutas descritas nos incisos do caput, em relação a mercadorias distintas, para as quais a correta classificação na Nomenclatura Comum do Mercosul seja idêntica, a multa referida neste artigo será aplicada somente uma vez, e corresponderá a:
+>
+> I - um por cento, aplicado sobre o somatório do valor aduaneiro de tais mercadorias, quando resultar em valor superior a R$ 500,00 (quinhentos reais); ou
+>
+> II - R$ 500,00 (quinhentos reais), quando da aplicação de um por cento sobre o somatório do valor aduaneiro de tais mercadorias resultar valor igual ou inferior a R$ 500,00 (quinhentos reais).
+>
+> § 5º O somatório do valor das multas aplicadas com fundamento neste artigo não poderá ser superior a dez por cento do valor total das mercadorias constantes da declaração de importação (Lei nº 10.833, de 2003, art. 69, caput).
+>
+> § 6º A aplicação da multa referida no caput não prejudica a exigência dos tributos, da multa por declaração inexata de que trata o art. 725, e de outras penalidades administrativas, bem como dos acréscimos legais cabíveis (Medida Provisória nº 2.158-35, de 2001, art. 84, § 2º).
+
+> [!tip]- Lupa: a conta da multa de 1%
+> **A ideia em uma frase:** conte **por mercadoria** (não por conduta), aplique o piso de R$ 500 em cada uma e confira o teto de 10% da DI.
+> **Exemplo do PDF (com correção):** camisas de R$ 40 mil (NCM errada e unidade estatística errada) e sapatos de R$ 80 mil (NCM errada e informação omitida). Camisas: 1% = R$ 400 → piso de **R$ 500**. Sapatos: 1% = **R$ 800**. Total **R$ 1.300** (p. 64). ⚠️ O PDF escreve "1% de R$ 50.000 = R$ 400"; o valor do enunciado é R$ 40 mil, e o resultado bate com ele.
+> **O erro clássico:** aplicar a multa duas vezes à mesma mercadoria porque houve duas condutas.
+
+> [!info]- Ponte
+> - [[#Acréscimos legais: multa de mora, multa de ofício e juros (RA, arts. 746 a 750; Lei 9.430/1996, arts. 44, 61 e 63)]]: a multa de ofício por declaração inexata, que se soma a esta.
+> - [[#Relevação da pena de perdimento (RA, arts. 698, 712 e 736 a 739)]]: a outra multa de 1% (art. 712), que é a da relevação.
+
+### Bagagem, mercadoria atentatória, fatura comercial, cigarros e antidumping (RA, arts. 713 a 717)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Bagagem (art. 713):**
+  - bens trazidos como bagagem e **postos em comércio** → <mark>200% do valor dos bens</mark>;
+  - **declaração falsa ou inexata** → <mark>50% do valor excedente à cota de isenção</mark>, além do II do regime de tributação especial (art. 101);
+  - vale também para bagagem que sai da **ZFM** ou das **ALC** (§ 2º).
+- **Mercadoria atentatória** à moral, aos bons costumes, à saúde ou à ordem pública → <mark>R$ 1.000</mark>, além do perdimento do art. 689, XIX; o auto só depois do processo de perdimento, salvo para prevenir a decadência (art. 714).
+- **Fatura comercial** em desacordo com o art. 557 → <mark>R$ 200</mark>; enganos corrigidos ou supridos na DI não geram multa (art. 715).
+- **Cigarros, charutos e fumo** (art. 693) → <mark>R$ 2 por maço, unidade ou quilo</mark>, cumulativa com o perdimento (art. 716). Segundo o PDF, é "muito aplicada na prática" (p. 66).
+- **Antidumping e compensatórios** não pagos no registro da DI (art. 717):
+  - pagos **espontaneamente** depois do desembaraço → multa de mora de **0,33% ao dia, até 20%**, e juros SELIC;
+  - exigidos **de ofício** → <mark>75%</mark> e juros; a multa vai isolada se o direito foi pago sem os acréscimos (§ 1º).
+
+> [!quote]- Texto literal: RA, arts. 713 a 717 (Planalto)
+> Art. 713. As infrações relativas à bagagem de viajante serão punidas com as seguintes multas:
+>
+> I - de duzentos por cento do valor dos bens trazidos como bagagem, quando forem objeto de comércio (Decreto-Lei nº 1.123, de 1970, art. 3º); e
+>
+> II - de cinqüenta por cento do valor excedente ao limite de isenção, sem prejuízo do imposto de importação devido, calculado na forma do art. 101, pela apresentação de declaração falsa ou inexata de bagagem (Lei nº 9.532, de 1997, art. 57).
+>
+> § 1º A multa referida no inciso I aplica-se aos bens vendidos ou colocados em comércio sob qualquer forma.
+>
+> § 2º O disposto neste artigo aplica-se também à bagagem de viajante procedente da Zona Franca de Manaus ou das áreas de livre comércio.
+>
+> Art. 714. Aplica-se a multa de R$ 1.000,00 (mil reais), pela importação de mercadoria estrangeira atentatória à moral, aos bons costumes, à saúde ou à ordem pública, sem prejuízo da aplicação da pena prevista no inciso XIX do art. 689, de outras penalidades cabíveis e da representação fiscal para fins penais, quando for o caso (Decreto-Lei nº 37, de 1966, art. 107, inciso VII, alínea “b”, e § 2º, com a redação dada pela Lei nº 10.833, de 2003, art. 77).
+>
+> Parágrafo único. A lavratura do auto de infração para exigência da multa será efetuada após a conclusão do processo relativo à aplicação da pena de perdimento a que se refere o inciso XIX do art. 689, salvo para prevenir a decadência.
+>
+> Art. 715. Aplica-se a multa de R$ 200,00 (duzentos reais), pela apresentação de fatura comercial em desacordo com uma ou mais de uma das indicações estabelecidas no art. 557 (Decreto-Lei nº 37, de 1966, art. 107, inciso X, alínea “c”, com a redação dada pela Lei nº 10.833, de 2003, art. 77).
+>
+> § 1º Simples enganos ou omissões na emissão da fatura comercial, corrigidos ou corretamente supridos na declaração de importação, não acarretarão a aplicação da penalidade referida no caput.
+>
+> § 2º A multa referida no caput não prejudica a exigência dos tributos incidentes, a aplicação de outras penalidades cabíveis e a representação fiscal para fins penais, quando for o caso (Decreto-Lei nº 37, de 1966, art. 107, § 2º, com a redação dada pela Lei nº 10.833, de 2003, art. 77).
+>
+> Art. 716. Aplica-se a multa de R$ 2,00 (dois reais) por maço de cigarro, unidade de charuto ou de cigarrilha, ou quilograma líquido de qualquer outro produto apreendido, na hipótese do art. 693, cumulativamente com o perdimento da respectiva mercadoria (Decreto-Lei nº 399, de 1968, arts. 1º e 3º, parágrafo único, este com a redação dada pela Lei nº 10.833, de 2003, art. 78).
+>
+> Parágrafo único. A lavratura do auto de infração para exigência da multa será efetuada após a conclusão do processo relativo à aplicação da pena de perdimento a que se refere o art. 693, salvo para prevenir a decadência.
+>
+> Art. 717. A falta de recolhimento de direitos antidumping ou de direitos compensatórios na data do registro da declaração de importação acarretará, sobre o valor não recolhido (Lei nº 9.019, de 30 de março de 1995, art. 7º, § 3º, com a redação dada pela Lei nº 10.833, de 2003, art. 79):
+>
+> I - no caso de pagamento espontâneo, após o desembaraço aduaneiro:
+>
+> a) a incidência de multa de mora, calculada à taxa de trinta e três centésimos por cento , por dia de atraso, a partir do primeiro dia subseqüente ao do registro da declaração de importação até o dia em que ocorrer o seu pagamento, limitada a vinte por cento; e
+>
+> b) a incidência de juros de mora calculados à taxa referencial do Sistema Especial de Liquidação e de Custódia, para títulos federais, acumulada mensalmente, a partir do primeiro dia do mês subseqüente ao do registro da declaração de importação até o último dia do mês anterior ao do pagamento e de um por cento no mês do pagamento; e
+>
+> II - no caso de exigência de ofício, de multa de setenta e cinco por cento e dos juros de mora referidos na alínea “b” do inciso I.
+>
+> § 1º A multa referida no inciso II será exigida isoladamente quando os direitos antidumping ou os direitos compensatórios houverem sido pagos após o registro da declaração de importação, mas sem os acréscimos moratórios (Lei nº 9.019, de 1995, art. 7º, § 4º, com a redação dada pela Lei nº 10.833, de 2003, art. 79).
+>
+> § 2º Vencido o prazo a que se refere o parágrafo único do art. 789 sem que tenha havido o pagamento dos direitos, a Secretaria da Receita Federal do Brasil deverá exigi-los de ofício, mediante a lavratura de auto de infração, aplicando-se a multa e os juros de mora referidos no inciso II do caput, a partir do término de tal prazo (Lei nº 9.019, de 1995, art. 8º, § 2º, com a redação dada pela Lei nº 10.833, de 2003, art. 79).
+
+> [!tip]- Lupa: o viajante no "nada a declarar"
+> **A ideia em uma frase:** quem passa pelo "nada a declarar" com bens acima da cota paga o II do regime especial **e** a multa de 50% sobre o excedente.
+> **Exemplo do PDF:** dois notebooks de US$ 2.000 no "nada a declarar", com cota de US$ 1.000 → II de 50% sobre US$ 3.000 e multa de 50% sobre os mesmos US$ 3.000 (p. 65).
+> **O erro clássico:** aplicar 200% à declaração falsa. Os 200% são para bagagem **vendida ou posta em comércio**.
+
+> [!info]- Ponte
+> - [[#II: regimes de tributação simplificada, especial e unificada]]: o regime de tributação especial da bagagem.
+> - [[#Perdimento da mercadoria: outras hipóteses e conversão em multa (RA, arts. 689, §§ 1º a 3º, e 690 a 699)]]: o perdimento dos cigarros (art. 693).
+> - [[P2 - Comércio Internacional]]: antidumping e medidas compensatórias.
+
+### Multas na exportação (RA, arts. 718 a 724)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Exportador (art. 718)**, sobre o valor da mercadoria:
+  - **fraude** inequívoca em preço, peso, medida, classificação ou qualidade, e exportação (ou tentativa) de mercadoria **proibida** de sair → <mark>de 20 a 50%</mark>; na proibida, sem prejuízo do perdimento (II);
+  - **reincidência** genérica ou específica na fraude → <mark>de 60 a 100%</mark> (I).
+  - ⚠️ O PDF dá **25%** para a fraude e a exportação proibida (p. 67). O RA vigente traz a faixa de **20 a 50%**; prevalece o RA.
+- **Tolerância:** variação de até <mark>10% no preço e 5% na quantidade</mark>, se não ocorrerem juntas (§ 1º). Apurada no curso do despacho, a infração não impede o embarque, salvo a mercadoria proibida (§ 2º).
+- As multas fiscais ou cambiais não impedem sanções da SECEX (art. 719); o procedimento pode usar provas colhidas no exterior (art. 720); não excluem a apuração criminal (art. 721).
+- **Erro sem intenção de fraude**, corrigível de imediato → a autoridade **alerta e orienta** o exportador (art. 723).
+- **Exportação temporária e aperfeiçoamento passivo** descumpridos → <mark>5% do preço normal</mark>, mínimo de R$ 500 (art. 724).
+
+> [!quote]- Texto literal: RA, arts. 718 a 723 (Planalto)
+> Art. 718. Aplicam-se ao exportador as seguintes multas, calculadas em função do valor das mercadorias:
+>
+> I - de sessenta a cem por cento no caso de reincidência, genérica ou específica, de fraude compreendida no inciso II (Lei nº 5.025, de 1966, art. 67, alínea “a”); e
+>
+> II - de vinte a cinqüenta por cento:
+>
+> a) no caso de fraude, caracterizada de forma inequívoca, relativamente a preço, peso, medida, classificação ou qualidade (Lei nº 5.025, de 1966, art. 66, alínea “a”); e
+>
+> b) no caso de exportação ou tentativa de exportação de mercadoria cuja saída do território aduaneiro seja proibida, considerando-se como tal aquela que assim for prevista em lei, ou em tratados, acordos ou convenções internacionais firmados pelo Brasil, sem prejuízo da aplicação da pena de perdimento da mercadoria (Lei nº 5.025, de 1966, art. 68, caput).
+>
+> § 1º Não constituirá infração a variação, para mais ou para menos, não superior a dez por cento quanto ao preço e a cinco por cento quanto à quantidade da mercadoria, desde que não ocorram concomitantemente (Lei nº 5.025, de 1966, art. 75).
+>
+> § 2º Ressalvada a hipótese referida na alínea “b” do inciso II, a apuração das infrações de que trata este artigo, quando constatadas no curso do despacho aduaneiro, não prejudicará o embarque ou a transposição de fronteira das mercadorias, desde que assegurados os meios de prova necessários.
+>
+> Art. 719. A aplicação de penalidade decorrente de infrações de natureza fiscal ou cambial não prejudica a imposição de sanções administrativas pela Secretaria de Comércio Exterior (Lei nº 5.025, de 1966, art. 74, caput).
+>
+> Art. 720. Consumando-se a exportação das mercadorias com qualquer das infrações a que se refere o art. 718, o procedimento fiscal instaurado poderá ser instruído, também, com elementos colhidos no exterior (Lei nº 5.025, de 1966, art. 76).
+>
+> Art. 721. A imposição das penalidades de que trata o art. 718 não excluirá, quando verificada a ocorrência de ilícito penal, a apuração da responsabilidade criminal dos que intervierem na operação considerada irregular ou fraudulenta (Lei nº 5.025, de 1966, art. 72).
+>
+> Art. 723. Quando ocorrerem, na exportação, erros ou omissões que não caracterizem intenção de fraude e que possam ser de imediato corrigidos, a autoridade aduaneira alertará o exportador e o orientará sobre a maneira correta de proceder (Lei nº 5.025, de 1966, art. 65).
+
+> O literal do art. 724 está em [[#Exportação temporária: prazo, extinção e descumprimento (RA, arts. 437, 443 a 446 e 724)]].
+
+> [!tip]- Lupa: as duas tolerâncias de "10% e 5%"
+> **A ideia em uma frase:** na LI de importação (art. 706, § 5º) e na exportação (art. 718, § 1º) a regra é a mesma: até 10% no preço e 5% na quantidade não é infração, desde que não ocorram **juntas**.
+> **Passo a passo:** (1) só o preço variou, até 10% → sem infração. (2) Só a quantidade, até 5% → sem infração. (3) As duas variaram ao mesmo tempo → a tolerância cai.
+> **O erro clássico:** decorar os 25% do PDF. O RA vigente dá uma **faixa**, de 20 a 50%.
+
+> [!info]- Ponte
+> - [[#Exportação temporária: prazo, extinção e descumprimento (RA, arts. 437, 443 a 446 e 724)]]: a multa do art. 724 no regime.
+> - [[#Perdimento da mercadoria: outras hipóteses e conversão em multa (RA, arts. 689, §§ 1º a 3º, e 690 a 699)]]: o perdimento da exportação proibida (art. 691).
+
+### Multas comuns: de ofício, Kimberley e cessão de nome (RA, arts. 725 a 727)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Multa de ofício (art. 725):** sobre a totalidade ou a diferença dos tributos lançados de ofício na importação ou na exportação.
+  - ⚠️ <mark style="background:rgba(255,0,0,0.25)">O RA ainda diz 75% e 150% (112,5% e 225% sem atender intimação)</mark>, na redação da Lei 11.488/2007. A **Lei 9.430/1996, art. 44**, na redação da **Lei 14.689/2023**, dá **75%**, **100%** para fraude, sonegação ou conluio e **150%** na reincidência; prevalece a lei. A tabela atual está em [[#Acréscimos legais: multa de mora, multa de ofício e juros (RA, arts. 746 a 750; Lei 9.430/1996, arts. 44, 61 e 63)]]. O PDF segue o RA (75% e 150%, p. 68).
+- **Diamantes brutos (art. 726):** comércio sem o **Certificado do Processo de Kimberley**, apurado na zona secundária pelos livros, ou artifício para obter o certificado → <mark>100% do valor da mercadoria</mark>, aplicada pela RFB.
+- **Cessão de nome (art. 727):** pessoa jurídica que **cede o nome** (ou os documentos) para operações de terceiros, acobertando os reais intervenientes → <mark>10% do valor da operação</mark>, mínimo de **R$ 5.000**, sem prejuízo do **perdimento** das mercadorias (§§ 1º e 3º). O valor da operação é a base de cálculo do II ou do IE (§ 2º).
+
+> [!quote]- Texto literal: RA, arts. 725 a 727 (Planalto)
+> Art. 725. Nos casos de lançamentos de ofício, relativos a operações de importação ou de exportação, serão aplicadas as seguintes multas, calculadas sobre a totalidade ou a diferença dos impostos ou contribuições de que trata este Decreto (Lei nº 9.430, de 1996, art. 44, inciso I, e § 1º, com a redação dada pela Lei nº 11.488, de 2007, art. 14):
+>
+> I - de setenta e cinco por cento, nos casos de falta de pagamento, de falta de declaração e nos de declaração inexata, excetuada a hipótese do inciso II; e
+>
+> II - de cento e cinqüenta por cento, independentemente de outras penalidades administrativas ou criminais cabíveis, nos casos previstos nos arts. 71, 72 e 73 da Lei nº 4.502, de 1964.
+>
+> Parágrafo único. As multas a que se referem os incisos I e II passarão a ser de cento e doze inteiros e cinco décimos por cento e de duzentos e vinte e cinco por cento, respectivamente, nos casos de não atendimento pelo sujeito passivo, no prazo marcado, de intimação para (Lei nº 9.430, de 1996, art. 44, § 2º, com a redação dada pela Lei nº 11.488, de 2007, art. 14):
+>
+> I - prestar esclarecimentos;
+>
+> II - apresentar a documentação técnica referida no § 1º do art. 19; ou
+>
+> III - apresentar os arquivos ou sistemas de que trata o § 2º do art. 19.
+>
+> Art. 726. Aplica-se a multa de cem por cento do valor da mercadoria (Lei nº 10.743, de 2003, art. 10):
+>
+> I - ao comércio internacional de diamantes brutos, sem amparo do Certificado do Processo de Kimberley, de que trata o art. 633, verificado em ação fiscal aduaneira de zona secundária, com base em registros assentados em livros fiscais ou comerciais; e
+>
+> II - à prática de artifício para a obtenção do certificado de que trata o inciso I.
+>
+> Parágrafo único. Compete à Secretaria da Receita Federal do Brasil a aplicação da penalidade referida no caput (Lei nº 10.743, de 2003, art. 11). (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> Art. 727. Aplica-se a multa de dez por cento do valor da operação à pessoa jurídica que ceder seu nome, inclusive mediante a disponibilização de documentos próprios, para a realização de operações de comércio exterior de terceiros com vistas ao acobertamento de seus reais intervenientes ou beneficiários (Lei nº 11.488, de 2007, art. 33, caput).
+>
+> § 1º A multa de que trata o caput não poderá ser inferior a R$ 5.000,00 (cinco mil reais) (Lei nº 11.488, de 2007, art. 33, caput).
+>
+> § 2º Entende-se por valor da operação aquele utilizado como base de cálculo do imposto de importação ou do imposto de exportação, de acordo com a legislação específica, para a operação em que tenha ocorrido o acobertamento.
+>
+> § 3º A multa de que trata o caput não prejudica a aplicação da pena de perdimento às mercadorias na importação ou na exportação. (Redação dada pelo Decreto nº 7.213, de 2010).
+
+> [!tip]- Lupa: interposição fraudulenta, dos dois lados
+> **A ideia em uma frase:** na interposição, a **mercadoria** vai a perdimento (art. 689, XXII) e quem **emprestou o nome** paga 10% do valor da operação (art. 727).
+> **Passo a passo:** (1) há um importador de fachada e um real adquirente oculto? → perdimento da mercadoria. (2) A empresa de fachada cedeu nome ou documentos → multa de 10%, no mínimo R$ 5.000. (3) Mercadoria já revendida → o perdimento vira multa do valor aduaneiro (art. 689, § 1º).
+> **O erro clássico:** responder 150% para a multa qualificada pelo RA. A lei vigente dá 100% (150% só na reincidência).
+
+> [!info]- Ponte
+> - [[#Perdimento da mercadoria: as 22 hipóteses de dano ao Erário (RA, art. 689)]]: o inciso XXII (interposição fraudulenta).
+> - [[#Casos especiais II: bens sensíveis, saúde, energia, fauna, patrimônio cultural, diamantes e resíduos (RA, arts. 612 a 636-A)]]: o Processo de Kimberley no despacho.
+
+### Multas de valor fixo e do transportador (RA, arts. 728 a 731)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Art. 728**, valores fixos (os mais cobrados, segundo o PDF, p. 69–71):
+
+| Valor | Hipóteses principais |
+| --- | --- |
+| **R$ 50.000** | por **contêiner ou veículo** com mercadoria, em recinto sob controle aduaneiro, **não localizado** |
+| **R$ 15.000** | por contêiner ou veículo **em trânsito aduaneiro** não localizado |
+| **R$ 10.000** | **desacato** à autoridade aduaneira; **por dia**, requisitos do alfandegamento (art. 13-A) descumpridos |
+| **R$ 5.000** | por ponto percentual acima de 5% na diferença de peso do granel (transporte **aquaviário**); por **mês**, não apresentar ou não guardar documentos; **embaraçar** a fiscalização (inclusive não responder intimação no prazo); tirar veículo do recinto sem autorização; não prestar informação sobre veículo, carga ou carga armazenada |
+| **R$ 3.000** | transportador que descumpre exigência na **zona de vigilância** aduaneira |
+| **R$ 2.000** | **violação** de volume, unidade de carga ou dispositivo de segurança |
+| **R$ 1.000** | por **volume** não localizado no recinto; substituir o veículo no trânsito sem autorização; **por dia**, descumprir condições de serviços do despacho, de regime especial, de armazenagem ou de procedimento simplificado |
+| **R$ 500** | ingresso de pessoa sem autorização (ao administrador do recinto); por tonelada de granel não localizada no recinto; **por dia de atraso** no trânsito; erro em declaração de papel imune; falta do **packing-list** |
+| **R$ 300** | por volume em trânsito não localizado no veículo (até R$ 15.000) |
+| **R$ 200** | por tonelada de granel em trânsito não localizada (até R$ 15.000); pessoa que entra no recinto sem autorização |
+| **R$ 100** | por volume **não manifestado** (além do perdimento do art. 689, IV); por ponto percentual acima de 5% no peso do granel (transporte **rodoviário ou ferroviário**) |
+
+- **Não localização:** o responsável é intimado a informar onde está a carga, em <mark>5 dias</mark> (contêiner ou veículo no recinto, volume e granel no recinto) ou <mark>1 dia</mark> (demais); sem resposta, multa da não localização **mais** a de embaraço (§§ 5º a 7º).
+- **Tripulantes e passageiros (art. 729):** empresa aérea ou marítima de linha regular que não informa → **R$ 5.000** por veículo, ou **R$ 200** por informação omitida (até R$ 5.000).
+- **Transbordo (art. 730):** **R$ 200** por passageiro ou tripulante, cumulada com o perdimento do veículo e da mercadoria (art. 688, III).
+- **Transportador de mercadoria sujeita a perdimento (art. 731):** <mark>R$ 15.000</mark> se não identificar o dono, ou se a carga evidenciar a infração; <mark>R$ 30.000</mark> na **reincidência** com o mesmo veículo ou se o veículo foi **modificado** para ocultar. Na viagem doméstica, só se o transportador tiver de identificar os volumes ou emitir conhecimento (§ 2º). Não se aplica se couber o perdimento do veículo do art. 688, V (§ 3º).
+
+> [!quote]- Texto literal: RA, arts. 728 a 731 (Planalto)
+> Art. 728. Aplicam-se ainda as seguintes multas (Decreto-Lei nº 37, de 1966, art. 107, incisos I a VI, VII, alínea “a” e “c” a “g”, VIII, IX, X, alíneas “a” e “b”, e XI, com a redação dada pela Lei nº 10.833, de 2003, art. 77):
+>
+> I - de R$ 50.000,00 (cinqüenta mil reais), por contêiner ou qualquer veículo contendo mercadoria, inclusive a granel, ingressado em local ou recinto sob controle aduaneiro, que não seja localizado;
+>
+> II - de R$ 15.000,00 (quinze mil reais), por contêiner ou veículo contendo mercadoria, inclusive a granel, no regime de trânsito aduaneiro, que não seja localizado;
+>
+> III - de R$ 10.000,00 (dez mil reais): (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> a) por desacato à autoridade aduaneira; ou (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> b) por dia, pelo descumprimento de requisito estabelecido no art. 13-A ou pelo seu cumprimento fora do prazo fixado com base no art. 13-C; (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> IV - de R$ 5.000,00 (cinco mil reais):
+>
+> a) por ponto percentual que ultrapasse a margem de cinco por cento, na diferença de peso apurada em relação ao manifesto de carga a granel apresentado pelo transportador marítimo, fluvial ou lacustre;
+>
+> b) por mês-calendário, a quem não apresentar à fiscalização os documentos relativos à operação que realizar ou em que intervier, bem como outros documentos exigidos pela Secretaria da Receita Federal do Brasil, ou não mantiver os correspondentes arquivos em boa guarda e ordem;
+>
+> c) a quem, por qualquer meio ou forma, omissiva ou comissiva, embaraçar, dificultar ou impedir ação de fiscalização aduaneira, inclusive no caso de não-apresentação de resposta, no prazo estipulado, a intimação em procedimento fiscal;
+>
+> d) a quem promover a saída de veículo de local ou recinto sob controle aduaneiro, sem autorização prévia da autoridade aduaneira;
+>
+> e) por deixar de prestar informação sobre veículo ou carga nele transportada, ou sobre as operações que execute, na forma e no prazo estabelecidos pela Secretaria da Receita Federal do Brasil, aplicada à empresa de transporte internacional, inclusive a prestadora de serviços de transporte internacional expresso porta-a-porta, ou ao agente de carga; e
+>
+> f) por deixar de prestar informação sobre carga armazenada, ou sob sua responsabilidade, ou sobre as operações que execute, na forma e no prazo estabelecidos pela Secretaria da Receita Federal do Brasil, aplicada ao depositário ou ao operador portuário;
+>
+> V - de R$ 3.000,00 (três mil reais), ao transportador de carga ou de passageiro, pelo descumprimento de exigência estabelecida para a circulação de veículos e mercadorias em zona de vigilância aduaneira;
+>
+> VI - de R$ 2.000,00 (dois mil reais), no caso de violação de volume ou unidade de carga que contenha mercadoria sob controle aduaneiro, ou de dispositivo de segurança;
+>
+> VII - de R$ 1.000,00 (mil reais):
+>
+> a) por volume depositado em local ou recinto sob controle aduaneiro, que não seja localizado;
+>
+> b) pela substituição do veículo transportador, em operação de trânsito aduaneiro, sem autorização prévia da autoridade aduaneira;
+>
+> c) por dia, pelo descumprimento de condição estabelecida pela administração aduaneira para a prestação de serviços relacionados com o despacho aduaneiro;
+>
+> d) por dia, pelo descumprimento de requisito, condição ou norma operacional para habilitar-se ou utilizar regime aduaneiro especial ou aplicado em áreas especiais, ou para habilitar-se ou manter recintos nos quais tais regimes sejam aplicados, exceto os requisitos técnicos e operacionais referidos no art. 13-A; (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> e) por dia, pelo descumprimento de requisito, condição ou norma operacional para executar atividades de movimentação e armazenagem de mercadorias sob controle aduaneiro, e serviços conexos, exceto os requisitos técnicos e operacionais referidos no art. 13-A; e (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> f) por dia, pelo descumprimento de condição estabelecida para utilização de procedimento aduaneiro simplificado;
+>
+> VIII - de R$ 500,00 (quinhentos reais):
+>
+> a) por ingresso de pessoa em local ou recinto sob controle aduaneiro sem a regular autorização, aplicada ao administrador do local ou recinto;
+>
+> b) por tonelada de carga a granel depositada em local ou recinto sob controle aduaneiro, que não seja localizada;
+>
+> c) por dia de atraso ou fração, no caso de veículo que, em operação de trânsito aduaneiro, chegar ao destino fora do prazo estabelecido, sem motivo justificado;
+>
+> d) por erro ou omissão de informação em declaração relativa ao controle de papel imune; e
+>
+> e) pela não-apresentação do romaneio de carga (packing-list) nos documentos de instrução da declaração aduaneira;
+>
+> IX - de R$ 300,00 (trezentos reais), por volume de mercadoria, em regime de trânsito aduaneiro, que não seja localizado no veículo transportador, limitada ao valor de R$ 15.000,00 (quinze mil reais);
+>
+> X - de R$ 200,00 (duzentos reais):
+>
+> a) por tonelada de carga a granel em regime de trânsito aduaneiro que não seja localizada no veículo transportador, limitada ao valor de R$ 15.000,00 (quinze mil reais);
+>
+> b) para a pessoa que ingressar em local ou recinto sob controle aduaneiro sem a regular autorização; e
+>
+> XI - de R$ 100,00 (cem reais):
+>
+> a) por volume de carga não manifestada pelo transportador, sem prejuízo da aplicação da pena prevista no inciso IV do art. 689; e
+>
+> b) por ponto percentual que ultrapasse a margem de cinco por cento, na diferença de peso apurada em relação ao manifesto de carga a granel apresentado pelo transportador rodoviário ou ferroviário.
+>
+> § 1º A multa a que se refere o inciso V não se aplica nos casos em que seja aplicável a penalidade de que trata o art. 731.
+>
+> § 1º-A. A multa de que trata a alínea “d” do inciso VIII não se aplica a infração punível com penalidade referida no art. 710-A. (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> § 2º O recolhimento das multas previstas na alínea “b” do inciso III do caput e nas alíneas “d”, “e” e “f” do inciso VII do caput não garante o direito a regular operação do regime ou do recinto, nem a execução da atividade, do serviço ou do procedimento concedidos a título precário (Decreto-Lei nº 37, de 1966, art. 107, § 1º, com a redação dada pela Lei nº 10.833, de 2003, art. 77; e Lei nº 12.350, de 2010, art. 38, parágrafo único). (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> § 3º Na hipótese referida na alínea “a” do inciso XI, a lavratura do auto de infração para exigência da multa será efetuada após a conclusão do processo relativo à aplicação da pena de perdimento, salvo para prevenir a decadência.
+>
+> § 4º Nas hipóteses em que a conduta tipificada neste artigo ensejar também a imposição de sanção administrativa referida no art. 735 ou 735-C, a lavratura do auto de infração para exigência da multa será efetuada após a conclusão do processo relativo à aplicação da sanção administrativa, salvo para prevenir a decadência. (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> § 5º Nas hipóteses referidas nos incisos I e II, na alínea “a” do inciso VII, na alínea “b” do inciso VIII, no inciso IX e na alínea “a” do inciso X, do caput, o responsável será intimado a informar a localização do contêiner, veículo, volume ou mercadoria.
+>
+> § 6º A informação a que se refere o § 5º deverá ser prestada:
+>
+> I - no prazo de cinco dias da ciência da intimação, nas hipóteses referidas no inciso I, na alínea “a” do inciso VII e na alínea “b” do inciso VIII, do caput; e
+>
+> II - no prazo de um dia, nos demais casos.
+>
+> § 7º Não prestada a informação de que trata o § 5º nos prazos fixados no § 6, aplica-se a multa pela não localização, prevista neste artigo, e a multa constante da alínea “c” do inciso III do caput do art. 702. (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> § 8º As multas previstas neste artigo não prejudicam a exigência dos tributos incidentes, a aplicação de outras penalidades cabíveis e a representação fiscal para fins penais, quando for o caso (Decreto-Lei nº 37, de 1966, art. 107, § 2º com a redação dada pela Lei nº 10.833, de 2003, art. 77; e Lei nº 12.350, de 2010, art. 38, parágrafo único). (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> Art. 729. Aplica-se à empresa de transporte internacional que opere em linha regular, por via aérea ou marítima, a multa de (Lei nº 10.637, de 2002, art. 28, caput e parágrafo único):
+>
+> I - R$ 5.000,00 (cinco mil reais) por veículo cujas informações sobre tripulantes e passageiros não sejam prestadas na forma e no prazo estabelecidos pela Secretaria da Receita Federal do Brasil; ou
+>
+> II - R$ 200,00 (duzentos reais) por informação omitida, limitada ao valor de R$ 5.000,00 (cinco mil reais) por veículo.
+>
+> Art. 730. Aplica-se, cumulativamente ao perdimento do veículo e da mercadoria, a multa de R$ 200,00 (duzentos reais), por passageiro ou tripulante conduzido pelo veículo que efetuar a operação proibida, no caso do inciso III do art. 688 (Decreto-Lei nº 37, de 1966, art. 104, parágrafo único, inciso II, este com a redação dada pela Lei nº 10.833, de 2003, art. 77).
+>
+> Parágrafo único. A lavratura do auto de infração para exigência da multa será efetuada após a conclusão do processo relativo à aplicação da pena de perdimento a que se refere o inciso III do art. 688, salvo para prevenir a decadência.
+>
+> Art. 731. Aplica-se a multa de R$ 15.000,00 (quinze mil reais) ao transportador, de passageiros ou de carga, em viagem doméstica ou internacional que transportar mercadoria sujeita a pena de perdimento (Lei nº 10.833, de 2003, art. 75, caput):
+>
+> I - sem identificação do proprietário ou possuidor; ou
+>
+> II - ainda que identificado o proprietário ou possuidor, as características ou a quantidade dos volumes transportados evidenciarem tratar-se de mercadoria sujeita à referida pena.
+>
+> § 1º A multa a ser aplicada será de R$ 30.000,00 (trinta mil reais) na hipótese de (Lei nº 10.833, de 2003, art. 75, § 5º):
+>
+> I - reincidência da infração prevista no caput, envolvendo o mesmo veículo transportador; ou
+>
+> II - modificações da estrutura ou das características do veículo, com a finalidade de efetuar o transporte de mercadorias ou permitir a sua ocultação.
+>
+> § 2º Na hipótese de viagem doméstica, o disposto no caput e no § 1º aplica-se somente quando o transportador estiver obrigado a identificar os volumes transportados, ou a emitir conhecimento de carga ou documento equivalente.
+>
+> § 3º O disposto neste artigo não se aplica nas hipóteses em que o veículo estiver sujeito à pena de perdimento prevista no inciso V do art. 688, nem prejudica a aplicação de outras penalidades cabíveis (Lei nº 10.833, de 2003, art. 75, § 6º).
+
+> [!tip]- Lupa: do art. 731 ao perdimento do veículo
+> **A ideia em uma frase:** o transportador que não é o dono da mercadoria ilícita paga **multa** (R$ 15 mil ou R$ 30 mil); se não pagar, o veículo vira **abandonado** e vai a perdimento.
+> **Passo a passo:** (1) o veículo é do responsável pela infração? → perdimento do veículo (art. 688, V), sem a multa do art. 731. (2) Não é → multa do art. 731 e retenção do veículo. (3) Multa não paga em 45 dias → abandono (art. 648) → perdimento (art. 688, VII). (4) Ainda dá para relevar pagando o **dobro** da multa (art. 739).
+> **O erro clássico:** confundir os R$ 15.000 do art. 731 (transportador de mercadoria sujeita a perdimento) com os R$ 15.000 do art. 728, II (contêiner em trânsito não localizado).
+
+> [!info]- Ponte
+> - [[#Perdimento do veículo (RA, arts. 686 a 688)]]: os incisos III, V e VII do art. 688.
+> - [[#Relevação da pena de perdimento (RA, arts. 698, 712 e 736 a 739)]]: a relevação pelo dobro da multa (art. 739).
+> - [[#Portos, aeroportos e pontos de fronteira alfandegados; alfandegamento (RA, arts. 8º, 13, 13-A e 14)]]: os requisitos do art. 13-A.
+> - [[#Manifesto e conhecimento de carga; conferência final de manifesto (RA, arts. 41 a 49, 63, 554 e 658)]]: a carga não manifestada.
+
+### Redução das multas de ofício (RA, arts. 732 a 734)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **A escada (art. 732)**, sobre a multa de lançamento de ofício, para quem foi notificado:
+
+| Momento | Pagamento ou compensação em 30 dias | Pedido de parcelamento em 30 dias |
+| --- | --- | --- |
+| Da notificação do **lançamento** | <mark>50%</mark> | <mark>40%</mark> |
+| Da notificação da **decisão de 1ª instância** | <mark>30%</mark> | <mark>20%</mark> |
+
+- **Recurso de ofício provido:** aplicam-se as reduções de 30% (pagamento) e 20% (parcelamento) (§ 1º).
+- **Parcelamento rescindido:** a multa volta na proporção da receita não paga que exceder a garantia (§ 2º).
+- **Sem redução (art. 734):** as multas dos arts. 689, § 1º, 698, 703, 703-A, 704, 709, 710, 711, 712, 714, 715, 717, II, 724, 728 e 731; outras conversões do perdimento em multa; outras relevações do perdimento; o lançamento de ofício da **multa de mora**; outros casos previstos em lei.
+- Segundo o PDF, não compensa decorar a lista do art. 734; basta saber que a redução <mark>nem sempre se aplica</mark> (p. 73).
+
+> [!quote]- Texto literal: RA, arts. 732 e 734 (Planalto)
+> Art. 732. Ao sujeito passivo que, notificado, efetuar o pagamento, a compensação ou o parcelamento dos tributos administrados pela Secretaria da Receita Federal do Brasil, será concedida redução da multa de lançamento de ofício nos seguintes percentuais (Lei nº 8.218, de 1991, art. 6º, caput, com a redação dada pela Lei nº 11.941, de 27 de maio de 2009, art. 28; e Lei nº 9.430, de 1996, art. 44, § 3º): (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> I - cinquenta por cento, se for efetuado o pagamento ou a compensação no prazo de trinta dias, contados da data em que o sujeito passivo foi notificado do lançamento; (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> II - quarenta por cento, se o sujeito passivo requerer o parcelamento no prazo de trinta dias, contados da data em que foi notificado do lançamento; (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> III - trinta por cento, se for efetuado o pagamento ou a compensação no prazo de trinta dias, contados da data em que o sujeito passivo foi notificado da decisão administrativa de primeira instância; e (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> IV - vinte por cento, se o sujeito passivo requerer o parcelamento no prazo de trinta dias, contados da data em que foi notificado da decisão administrativa de primeira instância. (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> § 1º No caso de provimento a recurso de ofício interposto por autoridade julgadora de primeira instância, aplica-se a redução prevista no inciso III do caput, para o caso de pagamento ou compensação, e no inciso IV do caput, para o caso de parcelamento (Lei nº 8.218, de 1991, art. 6º, § 1º, com a redação dada pela Lei nº 11.941, de 2009, art. 28). (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> § 2º A rescisão do parcelamento, motivada pelo descumprimento das normas que o regulam, implicará restabelecimento do montante da multa proporcionalmente ao valor da receita não satisfeita e que exceder o valor obtido com a garantia apresentada (Lei nº 8.218, de 1991, art. 6º, § 2º, com a redação dada pela Lei nº 11.941, de 2009, art. 28). (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> Art. 734. A redução de que trata este Capítulo não se aplica aos seguintes casos:
+>
+> I - multas referidas no § 1º do art. 689, no inciso II do caput do art. 717, e nos arts. 698, 703, 703-A, 704, 709, 710, 711, 712, 714, 715, 724, 728 e 731 (Lei nº 10.833, de 2003, art. 81; e Lei nº 11.898, de 2009, art. 16); (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> II - outras hipóteses de conversão da pena de perdimento em multa equivalente ao valor aduaneiro da mercadoria;
+>
+> III - outras hipóteses de relevação da pena de perdimento mediante aplicação de multa;
+>
+> IV - lançamento de ofício da multa de mora; e
+>
+> V - outras hipóteses de não-redução previstas em lei.
+
+> [!tip]- Lupa: 50, 40, 30, 20
+> **A ideia em uma frase:** pagar rende mais que parcelar (10 pontos a mais), e agir logo rende mais que esperar a decisão de 1ª instância (20 pontos a mais).
+> **Passo a passo:** (1) já houve decisão de 1ª instância? Não → 50 (paga) ou 40 (parcela). Sim → 30 (paga) ou 20 (parcela). (2) O prazo é sempre de **30 dias** da notificação. (3) A multa está na lista do art. 734? → sem redução.
+> **O erro clássico:** reduzir a multa de 1% do art. 711 ou a de valor fixo do art. 728. Estão fora da redução.
+
+> [!info]- Ponte
+> - [[01 - Processo Administrativo Fiscal Federal (Decreto 70.235-1972)]]: a impugnação e a decisão de 1ª instância.
+> - [[#Acréscimos legais: multa de mora, multa de ofício e juros (RA, arts. 746 a 750; Lei 9.430/1996, arts. 44, 61 e 63)]]: a multa de ofício que se reduz.
+
+### Intervenientes e sanções administrativas (Lei 10.833/2003, art. 76; RA, arts. 735 a 735-C)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Intervenientes** (Lei 10.833, art. 76, § 2º): importador, exportador, beneficiário de regime aduaneiro ou de procedimento simplificado, despachante aduaneiro e ajudantes, transportador, agente de carga, operador de transporte multimodal, operador portuário, depositário, administrador de recinto alfandegado, perito, assistente técnico e <mark>qualquer outra pessoa</mark> com relação, direta ou indireta, com a operação (p. 82–83).
+  - Segundo o PDF: o controle é feito no **CAD-ADUANA**; o administrador do recinto alfandegado é o **depositário** da mercadoria nele armazenada; o **OEA** (IN RFB 2.318/2026) certifica importador, exportador, depositário, operador portuário ou aeroportuário, transportador, agente de carga e depositário em REDEX (p. 83–84).
+- **Sanções não pecuniárias**, em três graus (art. 76):
+  - **advertência**: atraso **contumaz** no trânsito (mais de 20% das operações do mês, se forem mais de 5) (§ 3º), documento de identificação ou quantificação em desacordo, consolidação ou desconsolidação de carga que altere o tratamento, atraso por mais de 3 vezes no mês nas informações de carga e descarga, descumprir requisito de regime especial, **não apresentar documentos** à fiscalização e outras obrigações de controle (I);
+  - **suspensão por até 12 meses**: <mark>reincidência</mark> em conduta advertida, atuar por quem está suspenso, delegar atribuição privativa a não habilitado, **agressão ou desacato** à autoridade aduaneira e outras condutas previstas em lei (II);
+  - **cancelamento ou cassação**: acumular, em 3 anos, suspensões que somem mais de 12 meses; atuar por quem foi cassado; exercer cargo vedado; **embaraçar** a fiscalização em benefício próprio ou de terceiro; condenação transitada em julgado por crime contra a administração pública ou contra a ordem tributária; ação ou omissão **dolosa** para subtrair a operação ao controle aduaneiro (III).
+- **Reincidente** (§ 5º): nova infração pela mesma conduta em <mark>365 dias</mark> da advertência, ou irregularidade não sanada **um mês** depois da advertência.
+- **Dosimetria** (§ 4º): natureza e gravidade, danos e antecedentes do infrator.
+- **Efeitos:** anotação no registro, cancelada <mark>5 anos</mark> depois (§ 1º); reinscrição só <mark>2 anos</mark> depois da cassação (§ 6º); o suspenso ou cassado não entra em local sob controle aduaneiro sem autorização (§ 7º).
+- **Processo próprio** (§§ 8º a 13): auto de infração com termo de constatação; impugnação em **20 dias** (sem ela, revelia e aplicação imediata); recurso em **30 dias** à autoridade imediatamente superior, que julga em instância final. Aplica a advertência ou a suspensão o **titular da unidade** que apurou; a cassação, a autoridade que habilita. Pelo RA, a sanção fica definitiva com a notificação da decisão irrecorrível: **ciência** na advertência e **DOU** na suspensão e na cassação (art. 735, §§ 9º e 10).
+- Não prejudica tributos, outras penalidades e a RFFP (§ 15).
+- **Regimes específicos (RA):**
+  - **RTU** (art. 735-A): suspensão de **3 meses** (estourar os limites duas vezes em 2 anos, vender sem nota, perdimento contra si) e **exclusão** (saída do Simples, suspensões acima de 6 meses em 3 anos, mercadoria fora da lista positiva); nova adesão só depois de **3 anos**, salvo exclusão a pedido;
+  - **papel imune** (art. 735-B): cancelamento do registro especial; nos casos de destinação não comprovada ou de exigência definitiva por desvio do papel, novo registro vedado por **5 anos**;
+  - **recinto alfandegado** (art. 735-C): **advertência** por descumprir requisito do art. 13-A e **suspensão das atividades** na reincidência em **365 dias**, até o requisito ser cumprido.
+- ⚠️ <mark style="background:rgba(255,0,0,0.25)">O RA, art. 735, está desatualizado</mark>: não acompanhou a **Lei 13.043/2014**, que reescreveu o art. 76 da Lei 10.833. Pelo RA, o desacato daria **cassação** e a reincidência contaria em **5 anos**; não apresentar documentos daria **suspensão**; e ainda constam como cassação a condenação a pena privativa de liberdade e o descumprimento de obrigações eleitorais, que saíram da lei. **Prevalece a lei** (o PDF faz a mesma ressalva para o desacato, p. 97).
+
+> [!quote]- Texto literal: Lei 10.833/2003, art. 76 (Planalto)
+> Art. 76. Os intervenientes nas operações de comércio exterior ficam sujeitos às seguintes sanções: (Vide Lei nº 12.715, de 2012) (Vide Lei nº 13.043, de 2014)
+>
+> I - advertência, na hipótese de:
+>
+> c) atraso, de forma contumaz, na chegada ao destino de veículo conduzindo mercadoria submetida ao regime de trânsito aduaneiro;
+>
+> d) emissão de documento de identificação ou quantificação de mercadoria sob controle aduaneiro em desacordo com o previsto em ato normativo, relativamente a sua efetiva qualidade ou quantidade; (Redação dada pela Lei nº 13.043, de 2014)
+>
+> e) prática de ato que prejudique a identificação ou quantificação de mercadoria sob controle aduaneiro; (Redação dada pela Lei nº 13.043, de 2014)
+>
+> g) consolidação ou desconsolidação de carga efetuada em desacordo com disposição estabelecida em ato normativo e que altere o tratamento tributário ou aduaneiro da mercadoria; (Redação dada pela Lei nº 13.043, de 2014)
+>
+> h) atraso, por mais de 3 (três) vezes, em um mesmo mês, na prestação de informações sobre carga e descarga de veículos, ou movimentação e armazenagem de mercadorias sob controle aduaneiro;
+>
+> i) descumprimento de requisito, condição ou norma operacional para habilitar-se ou utilizar regime aduaneiro especial ou aplicado em áreas especiais, ou para habilitar-se ou manter recintos nos quais tais regimes sejam aplicados; ou
+>
+> j) descumprimento de obrigação de apresentar à fiscalização, em boa ordem, os documentos relativos à operação em que realizar ou em que intervier, bem como outros documentos exigidos pela Secretaria da Receita Federal do Brasil; ou (Redação dada pela Lei nº 13.043, de 2014)
+>
+> k) descumprimento de determinação legal ou de outras obrigações relativas ao controle aduaneiro previstas em ato normativo não referidas às alíneas c a j; (Incluído pela Lei nº 13.043, de 2014)
+>
+> II - suspensão, pelo prazo de até 12 (doze) meses, do registro, licença, autorização, credenciamento ou habilitação para utilização de regime aduaneiro ou de procedimento simplificado, exercício de atividades relacionadas com o despacho aduaneiro, ou com a movimentação e armazenagem de mercadorias sob controle aduaneiro, e serviços conexos, na hipótese de:
+>
+> a) reincidência em conduta já sancionada com advertência;
+>
+> b) atuação em nome de pessoa que esteja cumprindo suspensão, ou no interesse desta;
+>
+> d) delegação de atribuição privativa a pessoa não credenciada ou habilitada; (Redação dada pela Lei nº 13.043, de 2014)
+>
+> e) prática de qualquer outra conduta sancionada com suspensão de registro, licença, autorização, credenciamento ou habilitação, nos termos de legislação específica; ou (Redação dada pela Lei nº 13.043, de 2014)
+>
+> f) agressão ou desacato à autoridade aduaneira no exercício da função; (Incluído pela Lei nº 13.043, de 2014)
+>
+> III - cancelamento ou cassação do registro, licença, autorização, credenciamento ou habilitação para utilização de regime aduaneiro ou de procedimento simplificado, exercício de atividades relacionadas com o despacho aduaneiro, ou com a movimentação e armazenagem de mercadorias sob controle aduaneiro, e serviços conexos, na hipótese de:
+>
+> a) acúmulo, em período de 3 (três) anos, de suspensão cujo prazo total supere 12 (doze) meses;
+>
+> b) atuação em nome de pessoa cujo registro, licença, autorização, credenciamento ou habilitação tenha sido objeto de cancelamento ou cassação, ou no interesse desta;
+>
+> c) exercício, por pessoa credenciada ou habilitada, de atividade ou cargo vedados na legislação específica;
+>
+> d) prática de ato que embarace, dificulte ou impeça a ação da fiscalização aduaneira, para benefício próprio ou de terceiros; (Redação dada pela Lei nº 13.043, de 2014)
+>
+> f) sentença condenatória, transitada em julgado, por participação, direta ou indireta, na prática de crime contra a administração pública ou contra a ordem tributária;
+>
+> g) ação ou omissão dolosa tendente a subtrair ao controle aduaneiro, ou dele ocultar, a importação ou a exportação de bens ou de mercadorias; ou
+>
+> h) prática de qualquer outra conduta sancionada com cancelamento ou cassação de registro, licença, autorização, credenciamento ou habilitação, nos termos de legislação específica.
+>
+> § 1º A aplicação das sanções previstas neste artigo será anotada no registro do infrator pela administração aduaneira, após a decisão definitiva na esfera administrativa, devendo a anotação ser cancelada após o decurso de 5 (cinco) anos de sua efetivação. (Redação dada pela Lei nº 13.043, de 2014)
+>
+> § 2º Para os efeitos do disposto neste artigo, consideram-se intervenientes o importador, o exportador, o beneficiário de regime aduaneiro ou de procedimento simplificado, o despachante aduaneiro e seus ajudantes, o transportador, o agente de carga, o operador de transporte multimodal, o operador portuário, o depositário, o administrador de recinto alfandegado, o perito ou qualquer outra pessoa que tenha relação, direta ou indireta, com a operação de comércio exterior. (Redação dada pela Lei nº 13.043, de 2014)
+>
+> § 3º Para efeito do disposto na alínea c do inciso I do caput, considera-se contumaz o atraso sem motivo justificado ocorrido em mais de 20% (vinte por cento) das operações de trânsito aduaneiro realizadas no mês, se superior a 5 (cinco) o número total de operações.
+>
+> § 4º Na aplicação da sanção prevista no inciso I do caput e na determinação do prazo para a aplicação das sanções previstas no inciso II do caput serão considerados: (Redação dada pela Lei nº 13.043, de 2014)
+>
+> I - a natureza e a gravidade da infração cometida; (Incluído pela Lei nº 13.043, de 2014)
+>
+> II - os danos que dela provierem; e (Incluído pela Lei nº 13.043, de 2014)
+>
+> III - os antecedentes do infrator, inclusive quanto à proporção das irregularidades no conjunto das operações por ele realizadas e seus esforços para melhorar a conformidade à legislação, segundo os critérios estabelecidos pela Secretaria da Receita Federal do Brasil. (Incluído pela Lei nº 13.043, de 2014)
+>
+> § 5º Para os fins do disposto na alínea a do inciso II do caput deste artigo, será considerado reincidente o infrator que: (Redação dada pela Lei nº 13.043, de 2014)
+>
+> I - cometer nova infração pela mesma conduta já sancionada com advertência, no período de 365 (trezentos e sessenta e cinco) dias, contado da data da aplicação da sanção; ou (Incluído pela Lei nº 13.043, de 2014)
+>
+> II - não sanar a irregularidade que ensejou a aplicação da advertência, depois de um mês de sua aplicação, quando se tratar de conduta passível de regularização. (Incluído pela Lei nº 13.043, de 2014)
+>
+> § 5º-A. Para os efeitos do § 5º, no caso de operadores que realizam grande quantidade de operações, poderá ser observada a proporção de erros e omissões em razão da quantidade de documentos, declarações e informações a serem prestadas, nos termos, limites e condições disciplinados pelo Poder Executivo. Incluído pela Lei nº 13.043, de 2014)
+>
+> § 6º Na hipótese de cassação ou cancelamento, a reinscrição para a atividade que exercia ou a inscrição para exercer outra atividade sujeita a controle aduaneiro só poderá ser solicitada depois de transcorridos 2 (dois) anos da data de aplicação da sanção, devendo ser cumpridas todas as exigências e formalidades previstas para a inscrição.
+>
+> § 7º Ao sancionado com suspensão, cassação ou cancelamento, enquanto perdurarem os efeito da sanção, é vedado o ingresso em local sob controle aduaneiro, sem autorização do titular da unidade jurisdicionante.
+>
+> § 8º Compete a aplicação das sanções: (Vide Medida Provisória nº 320, 2006)
+>
+> I - ao titular da unidade da Secretaria da Receita Federal responsável pela apuração da infração, nos casos de advertência ou suspensão; ou
+>
+> II - à autoridade competente para habilitar ou autorizar a utilização de procedimento simplificado, de regime aduaneiro, ou o exercício de atividades relacionadas com o despacho aduaneiro, ou com a movimentação e armazenagem de mercadorias sob controle aduaneiro, e serviços conexos, nos casos de cancelamento ou cassação.
+>
+> § 9º As sanções previstas neste artigo serão aplicadas mediante processo administrativo próprio, instaurado com a lavratura de auto de infração, acompanhado de termo de constatação de hipótese referida nos incisos I a III do caput.
+>
+> § 10. Feita a intimação, a não apresentação de impugnação no prazo de 20 (vinte) dias implicará revelia, cabendo a imediata aplicação da penalidade. (Redação dada pela Lei nº 13.043, de 2014)
+>
+> § 10º-A. A intimação a que se refere o § 10º deste artigo será: (Incluído pela Lei nº 13.043, de 2014)
+>
+> I - pessoal, pelo autor do procedimento ou por agente preparador, na repartição ou fora dela, produzindo efeitos com a assinatura do sujeito passivo, seu mandatário ou preposto, ou, no caso de recusa, com declaração escrita de quem o intimar; (Incluído pela Lei nº 13.043, de 2014)
+>
+> II - por via postal, telegráfica ou por qualquer outro meio ou via, produzindo efeitos com o recebimento no domicílio indicado à Secretaria da Receita Federal do Brasil pelo interveniente na operação de comércio exterior ou, se omitida a data do recebimento, com o decurso de 15 (quinze) dias da expedição da intimação ao referido endereço; (Incluído pela Lei nº 13.043, de 2014)
+>
+> III - por meio eletrônico, com prova de recebimento, mediante envio ao domicílio tributário do sujeito passivo ou registro em meio magnético ou equivalente utilizado pelo sujeito passivo, produzindo efeitos: (Incluído pela Lei nº 13.043, de 2014)
+>
+> a) 15 (quinze) dias contados da data registrada no comprovante de entrega no domicílio tributário do sujeito passivo; (Incluído pela Lei nº 13.043, de 2014)
+>
+> b) na data em que o sujeito passivo efetuar consulta ao endereço eletrônico a ele atribuído pela administração tributária, se ocorrida antes do prazo previsto na alínea a deste inciso; ou (Incluído pela Lei nº 13.043, de 2014)
+>
+> c) na data registrada no meio magnético ou equivalente utilizado pelo sujeito passivo; ou (Incluído pela Lei nº 13.043, de 2014)
+>
+> IV - por edital, quando resultarem improfícuos os meios previstos nos incisos I a III deste parágrafo, ou no caso de pessoa jurídica declarada inapta perante o Cadastro Nacional de Pessoas Jurídicas - CNPJ, produzindo efeitos com o decurso de 15 (quinze) dias da publicação ou com qualquer manifestação do interessado no mesmo período. (Incluído pela Lei nº 13.043, de 2014)
+>
+> § 11. Apresentada a impugnação, a autoridade preparadora terá prazo de 15 (quinze) dias para remessa do processo a julgamento.
+>
+> § 12. O prazo a que se refere o § 11º poderá ser prorrogado quando for necessária a realização de diligências ou perícias.
+>
+> § 13. Da decisão que aplicar a sanção cabe recurso, a ser apresentado em 30 (trinta) dias, à autoridade imediatamente superior, que o julgará em instância final administrativa.
+>
+> § 14. O rito processual a que se referem os §§ 9º a 13 aplica-se também aos processos ainda não conclusos para julgamento em 1ª (primeira) instância julgados na esfera administrativa, relativos a sanções administrativas de advertência, suspensão, cassação ou cancelamento.
+>
+> § 15. As sanções previstas neste artigo não prejudicam a exigência dos impostos incidentes, a aplicação de outras penalidades cabíveis e a representação fiscal para fins penais, quando for o caso.
+
+> [!quote]- Texto literal: RA, arts. 735-A a 735-C (Planalto)
+> Art. 735-A. O habilitado ao regime de que trata o art. 102-A será (Lei nº 11.898, de 2009, art. 12, caput): (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> I - suspenso pelo prazo de três meses: (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> a) na hipótese de inobservância, por duas vezes em um período de dois anos, dos limites de valor ou de quantidade estabelecidos para as importações; (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> b) quando vender mercadoria sem emissão do documento fiscal de venda; ou (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> c) na hipótese em que tiver contra si ou contra o seu representante decisão administrativa aplicando a pena de perdimento da mercadoria; (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> II - excluído do regime: (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> a) quando for excluído do Simples Nacional de que trata a Lei Complementar nº 123, de 14 de dezembro de 2006; (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> b) na hipótese de acúmulo, em período de três anos, de suspensão cujo prazo total supere seis meses; (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> c) na hipótese de atuação em nome de microempresa excluída do regime ou no interesse desta; ou (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> d) na hipótese de importação de mercadoria que não conste da lista positiva. (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> § 1º Aplica-se, no que couber, o disposto nos arts. 735 e 783, para efeitos de aplicação e julgamento das sanções administrativas estabelecidas neste artigo (Lei nº 11.898, de 2009, art. 12, § 1º). (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> § 2º Nas hipóteses de que trata o inciso II do caput, a microempresa somente poderá requerer nova adesão após o decurso do prazo de três anos, contados da data da exclusão do regime (Lei nº 11.898, de 2009, art. 12, § 2º). (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> § 3º As sanções previstas neste artigo não prejudicam a exigência dos tributos incidentes, a aplicação de outras penalidades cabíveis, como a referida no art. 735, e a representação fiscal para fins penais, quando for o caso (Lei nº 11.898, de 2009, art. 12, § 3º, e art. 17). (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> § 4º O disposto no § 2º não se aplica no caso de exclusão da microempresa do regime a pedido (Lei nº 11.898, de 2009, art. 18). (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> Art. 735-B. O registro especial de que trata o art. 211-B poderá ser cancelado, a qualquer tempo, pela Secretaria da Receita Federal do Brasil se, após a sua concessão, ocorrer uma das seguintes hipóteses (Lei nº 11.945, de 2009, art. 2º, caput): (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> I - desatendimento dos requisitos que condicionaram a sua concessão; (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> II - situação irregular da pessoa jurídica perante o Cadastro Nacional da Pessoa Jurídica - CNPJ; (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> III - atividade econômica declarada, para efeito da concessão do registro especial, divergente da informada perante o CNPJ ou daquela regularmente exercida pela pessoa jurídica; (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> IV - não comprovação da correta destinação do papel na forma a ser estabelecida em conformidade com o disposto no inciso II do § 2º do art. 211-B; ou (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> V - decisão final proferida na esfera administrativa sobre a exigência fiscal de crédito tributário decorrente do consumo ou da utilização do papel destinado à impressão de livros, jornais e periódicos em finalidade diversa daquela prevista no art. 211-B. (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> § 1º Fica vedada a concessão de novo registro especial, pelo prazo de cinco anos-calendário, à pessoa jurídica enquadrada nas hipóteses descritas nos incisos IV ou V do caput (Lei nº 11.945, de 2009, art. 2º, § 1º). (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> § 2º A vedação de que trata o § 1º também se aplica à concessão de registro especial a pessoas jurídicas que possuam em seu quadro societário (Lei nº 11.945, de 2009, art. 2º, § 2º): (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> I - pessoa física que tenha participado, na qualidade de sócio, diretor, gerente ou administrador, de pessoa jurídica que teve registro especial cancelado em virtude do disposto nos incisos IV ou V do caput; ou (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> II - pessoa jurídica que teve registro especial cancelado em virtude do disposto nos incisos IV ou V do caput. (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> Art. 735-C. A pessoa jurídica de que tratam os arts. 13-B e 13-C, responsável pela administração de local ou recinto alfandegado, fica sujeita, observados a forma, o rito e as competências estabelecidos nos arts. 735, 782 e 783, à aplicação da sanção de (Lei nº 12.350, de 2010, art. 37, caput): (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> I - advertência, na hipótese de descumprimento de requisito técnico ou operacional para o alfandegamento, definido com fundamento no art. 13-A; e (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> II - suspensão das atividades de movimentação, armazenagem e despacho aduaneiro de mercadorias sob controle aduaneiro, referidas no caput do art. 13-A, na hipótese de reincidência em conduta já punida com advertência, até a constatação pela autoridade aduaneira do cumprimento do requisito ou da obrigação estabelecida. (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> § 1º Para os fins do disposto no inciso II do caput, será considerado reincidente o infrator que, no período de trezentos e sessenta e cinco dias, contados da data da aplicação da sanção, cometer nova infração pela mesma conduta já penalizada com advertência (Lei nº 12.350, de 2010, art. 37, parágrafo único). (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> § 2º Nas hipóteses em que conduta tipificada na alínea “b” do inciso III do caput do art. 728 ensejar também a imposição de sanção referida no caput, após a aplicação definitiva da sanção administrativa: (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> I - de advertência, se ainda não houver sido sanada a irregularidade: (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> a) o infrator será notificado a saná-la, iniciando-se com sua ciência da notificação a contagem diária da multa a que se refere o art. 728 (Lei nº 12.350, de 2010, art. 37, caput, inciso I); (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> b) será lavrado novo auto de infração para aplicação da sanção administrativa de suspensão (Lei nº 12.350, de 2010, art. 37, caput, inciso II); e (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> c) serão aplicadas restrições à operação no local ou recinto alfandegado, de acordo com a gravidade da infração (Lei nº 12.350, de 2010, art. 38, parágrafo único); e (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> II - de suspensão, se ainda não houver sido sanada a irregularidade, será lavrado auto de infração para aplicação da multa a que se refere o art. 728, de R$ 10.000,00 (dez mil reais) por dia, contando-se o período desde o primeiro dia útil subsequente à data da ciência da notificação a que se refere a alínea “a” do inciso I até a data da lavratura do auto de infração. (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> § 3º Aplica-se somente a sanção administrativa prevista neste artigo quando a conduta praticada pelo infrator se enquadrar também no disposto no art. 735. (Incluído pelo Decreto nº 8.010, de 2013)
+
+> [!tip]- Lupa: advertência → suspensão → cassação
+> **A ideia em uma frase:** a sanção sobe de grau pela **repetição** (advertência reincidente → suspensão; suspensões somando mais de 12 meses em 3 anos → cassação) ou pela **gravidade** do ato (dolo, crime, embaraço → cassação direto).
+> **Passo a passo:** (1) é falha operacional (atraso, documento, informação)? → advertência. (2) Repetiu em 365 dias ou não sanou em um mês? → suspensão. (3) Agrediu ou desacatou? → suspensão (pela lei). (4) Agiu com dolo para ocultar a operação, embaraçou a fiscalização ou foi condenado por crime contra a administração ou a ordem tributária? → cassação.
+> **Na prova:** inédita do PDF: desacato à autoridade aduaneira punido com **cassação** = **errado**; é **suspensão** (Lei 10.833, art. 76, II, f) (p. 97).
+> **O erro clássico:** responder pelo texto do RA. Nas sanções, o RA ficou para trás da lei.
+
+> [!info]- Ponte
+> - [[#Atividades relacionadas ao despacho, representação e despachante aduaneiro (RA, arts. 808 a 810)]]: o despachante e o ajudante.
+> - [[#Simplificação do despacho: DSI, faixas, OEA e priorização (RA, arts. 578, 579 e 579-A)]]: o OEA.
+> - [[#Portos, aeroportos e pontos de fronteira alfandegados; alfandegamento (RA, arts. 8º, 13, 13-A e 14)]]: os requisitos do art. 13-A.
+> - [[#Multas de valor fixo e do transportador (RA, arts. 728 a 731)]]: as multas diárias que andam junto com estas sanções.
+
+### Representação fiscal para fins penais (RA, arts. 740 e 741)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Dever do AFRFB** (art. 740): constatado fato que configure, **em tese**, crime contra a ordem tributária, contrabando ou descaminho, crime em detrimento da Fazenda Nacional ou contra a administração pública federal → <mark>representação fiscal para fins penais</mark> ao **Ministério Público**, na forma da RFB.
+- **Quem envia:** segundo o PDF, o auditor não envia direto. Vai por **ofício do titular da unidade** responsável pelo controle do processo (Portaria RFB 1.750/2018) (p. 97).
+- **Conteúdo** (Portaria 1.750, art. 5º, segundo o PDF): identificação dos autores e de quem concorreu, descrição e enquadramento dos fatos e testemunhas; no mínimo, auto de infração, contrato social, declarações, termos da ação fiscal e documentos apreendidos (p. 97–98).
+- **Quando, nos crimes contra a ordem tributária** (art. 741): <mark>depois da decisão final administrativa</mark> no processo fiscal; havendo **parcelamento**, só <mark>depois da exclusão</mark> do parcelamento (par. ún.).
+
+> [!quote]- Texto literal: RA, arts. 740 e 741 (Planalto)
+> Art. 740. Sempre que o Auditor-Fiscal da Receita Federal do Brasil constatar, no exercício de suas atribuições, fato que configure, em tese, crime contra a ordem tributária, crime de contrabando ou de descaminho, ou crimes em detrimento da Fazenda Nacional ou contra a administração pública federal, deverá efetuar a correspondente representação fiscal para fins penais, a ser encaminhada ao Ministério Público, na forma estabelecida pela Secretaria da Receita Federal do Brasil.
+>
+> Art. 741. A representação fiscal para fins penais relativa aos crimes contra a ordem tributária será encaminhada ao Ministério Público após ter sido proferida a decisão final administrativa, no processo fiscal (Lei nº 9.430, de 1996, art. 83, caput com a redação dada pela Lei nº 12.350, de 2010, art. 43). (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> Parágrafo único. Na hipótese de concessão de parcelamento do crédito tributário, a representação fiscal para fins penais somente será encaminhada ao Ministério Público após a exclusão da pessoa física ou jurídica do parcelamento (Lei nº 9.430, de 1996, art. 83, § 1º, com a redação dada pela Lei nº 12.382, de 2011, art. 6º). (Incluído pelo Decreto nº 8.010, de 2013)
+
+> [!tip]- Lupa: tese × decisão final
+> **A ideia em uma frase:** o auditor **representa** quando vê o crime em tese; o **envio** ao MP, nos crimes contra a ordem tributária, espera o fim do processo administrativo.
+> **Passo a passo:** (1) é contrabando ou descaminho? → não depende de decisão administrativa sobre tributo (a espera do art. 741 é só para os crimes contra a ordem tributária). (2) É crime contra a ordem tributária? → espera a decisão final. (3) O contribuinte parcelou? → só depois de ser excluído do parcelamento.
+> **O erro clássico:** achar que o próprio auditor manda a representação ao MP. Quem encaminha é o titular da unidade, por ofício.
+
+> [!info]- Ponte
+> - [[02 - Crimes contra a Ordem Tributária e Sonegação (Leis 8.137-1990 e 4.729-1965)]]: os crimes que a representação noticia.
+> - [[P1 - Penal#Descaminho e contrabando (arts. 334 e 334-A do CP)]]: contrabando e descaminho.
+
+### Destinação de mercadorias (RA, arts. 803 e 806)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Quatro destinações** para mercadoria **abandonada, entregue à Fazenda ou objeto de perdimento** (art. 803): <mark>alienação</mark> (por **licitação** ou **doação** a entidade sem fins lucrativos), **incorporação** ao patrimônio de órgão público, **destruição** ou **inutilização**. O Ministro da Fazenda pode criar outras (§ 7º).
+- **Quando** (§ 1º):
+  - **regra**: depois da **decisão administrativa definitiva**, mesmo com processo judicial pendente, salvo ordem expressa do juiz;
+  - **imediatamente**, após a formalização do procedimento e antes do prazo de impugnação (art. 774, § 1º): semoventes, perecíveis, inflamáveis e explosivos; mercadoria deteriorada, vencida ou fora das normas, que deva ser destruída; **cigarros** e derivados do tabaco apreendidos, que devem ser destruídos.
+- **Leilão:** <mark>60% ao FUNDAF e 40% à seguridade social</mark> (§ 2º); <mark>sem tributos federais</mark> sobre o valor da alienação (§ 8º). Veículo arrematado ganha novo certificado de registro, e as multas e débitos anteriores ficam com o dono da época da infração (§§ 3º e 4º).
+- **Competência** (art. 806): o **Ministro da Fazenda** autoriza a destinação; a **RFB** administra e destina, e regula a destruição dos cigarros.
+- **Restituição depois da destinação** (segundo o PDF): indenização com recursos do **FUNDAF**, pelo valor declarado para o II ou o IE, com juros desde a **apreensão** (p. 103).
+- **Destruição ou inutilização** (segundo o PDF, Portaria MF 282/2011): cigarros, simulacros de armas, mercadoria imprestável, contrafação e pirataria, agrotóxicos irregulares e o que a administração recomendar; o produto com marca falsa pode ser incorporado ou doado se a **marca for destruída** e o titular autorizar (p. 103–104).
+
+> [!quote]- Texto literal: RA, arts. 803 e 806 (Planalto)
+> Art. 803. A destinação das mercadorias, se abandonadas, entregues à Fazenda Nacional ou objeto de pena de perdimento, será feita por (Decreto-Lei nº 1.455, de 1976, art. 29, caput, com a redação dada pela Lei nº 12.350, de 2010, art. 41): (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> I - alienação, mediante: (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> a) licitação; ou (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> b) doação a entidades sem fins lucrativos; (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> II - incorporação ao patrimônio de órgão da Administração Pública; (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> III - destruição; ou (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> IV - inutilização. (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> § 1º As mercadorias de que trata o caput poderão ser destinadas (Decreto-Lei nº 1.455, de 1976, art. 29, § 1º, com a redação dada pela Lei nº 12.350, de 2010, art. 41): (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> I - após decisão administrativa definitiva, ainda que relativas a processos pendentes de apreciação judicial, inclusive as que estiverem à disposição da Justiça como corpo de delito, produto ou objeto de crime, salvo determinação expressa em contrário, em cada caso, emanada de autoridade judiciária; ou (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> II - imediatamente após a formalização do procedimento administrativo-fiscal pertinente, antes mesmo do término do prazo definido no § 1º do art. 774, quando se tratar de (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> a) semoventes, perecíveis, inflamáveis e explosivos ou outras mercadorias que exijam condições especiais de armazenamento; (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> b) mercadorias deterioradas, danificadas, estragadas, com data de validade vencida, que não atendam exigências sanitárias ou agropecuárias, ou que estejam em desacordo com regulamentos ou normas técnicas, e que devam ser destruídas; ou (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> c) cigarros e outros derivados do tabaco, apreendidos por infração fiscal sujeita a pena de perdimento, que devem ser destruídos (Decreto-Lei nº 1.593, de 1977, art. 14, caput, com a redação dada pela Lei nº 9.822, de 23 de agosto de 1999, art. 1º). (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> § 2º O produto da alienação de que trata a alínea “a” do inciso I do caput terá a seguinte destinação (Decreto-Lei nº 1.455, de 1976, art. 29, § 5º, com a redação dada pela Lei nº 12.350, de 2010, art. 41): (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> I - sessenta por cento ao Fundo Especial de Desenvolvimento e Aperfeiçoamento das Atividades de Fiscalização, instituído pelo Decreto-Lei nº 1.437, de 17 de dezembro de 1975; e (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> II - quarenta por cento à seguridade social. (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> § 3º Serão expedidos novos certificados de registro e licenciamento de veículos em favor de adquirente em licitação ou beneficiário da destinação de que trata este artigo, mediante a apresentação de cópia da decisão que aplica a pena de perdimento em favor da União, ficando os veículos livres de multas, gravames, encargos, débitos fiscais e outras restrições financeiras e administrativas anteriores a tal decisão, não se aplicando ao caso o disposto nos arts. 124, 128 e 134 da Lei nº 9.503, de 23 de setembro de 1997 - Código de Trânsito Brasileiro (Decreto-Lei nº 1.455, de 1976, art. 29, § 6º, com a redação dada pela Lei nº 12.350, de 2010, art. 41). (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> § 4º As multas, gravames, encargos e débitos fiscais a que se refere o § 3º serão de responsabilidade do proprietário do veículo à época da prática da infração punida com o perdimento (Decreto-Lei nº 1.455, de 1976, art. 29, § 7º, com a redação dada pela Lei nº 12.350, de 2010, art. 41). (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> § 5º Cabe ao destinatário da alienação ou incorporação a responsabilidade pelo adequado consumo, utilização, industrialização ou comercialização das mercadorias, na forma da legislação pertinente, inclusive no que se refere ao cumprimento das normas de saúde pública, meio ambiente, segurança pública ou outras, cabendo-lhe observar eventuais exigências relativas a análises, inspeções, autorizações, certificações e outras previstas em normas ou regulamentos (Decreto-Lei nº 1.455, de 1976, art. 29, § 8º, com a redação dada pela Lei nº 12.350, de 2010, art. 41). (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> § 6º Aplica-se o disposto neste artigo a outras mercadorias que, por força da legislação vigente, possam ser destinadas, ainda que relativas a processos pendentes de apreciação judicial (Decreto-Lei nº 1.455, de 1976, art. 29, § 9º, com a redação dada pela Lei nº 12.350, de 2010, art. 41). (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> § 7º Compete ao Ministro de Estado da Fazenda estabelecer os critérios e as condições para cumprimento do disposto neste artigo e dispor sobre outras formas de destinação de mercadorias (Decreto-Lei nº 1.455, de 1976, art. 29, § 10, com a redação dada pela Lei nº 12.350, de 2010, art. 41). (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> § 8º Não haverá incidência de tributos federais sobre o valor da alienação, mediante licitação, das mercadorias de que trata este artigo (Decreto-Lei nº 1.455, de 1976, art. 29, § 12, com a redação dada pela Lei nº 12.350, de 2010, art. 41). (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> Art. 806. Compete ao Ministro de Estado da Fazenda autorizar a destinação de mercadorias (Decreto-Lei nº 1.455, de 1976, art. 28, com a redação dada pela Lei nº 12.350, de 2010, art. 41): (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> I - abandonadas; (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> II - entregues à Fazenda Nacional; ou (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> III - objeto de pena de perdimento. (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> Parágrafo único. Compete à Secretaria da Receita Federal do Brasil: (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> I - a administração e destinação das mercadorias de que trata o caput (Decreto-Lei nº 1.455, de 1976, art. 29, § 11, com a redação dada pela Lei nº 12.350, de 2010, art. 41); e (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> II - a regulamentação da forma de destruição de cigarros e outros derivados do tabaco, apreendidos por infração fiscal sujeita a pena de perdimento, observada a legislação ambiental (Decreto-Lei nº 1.593, de 1977, art. 14, § 2º, com a redação dada pela Lei nº 9.822, de 1999, art. 1º). (Incluído pelo Decreto nº 8.010, de 2013)
+
+> [!tip]- Lupa: pode destinar antes do fim do processo?
+> **A ideia em uma frase:** em regra, espera a decisão administrativa definitiva (mas não a judicial); as exceções são o que não pode esperar: animal, perecível, perigoso, estragado e cigarro.
+> **Passo a passo:** (1) há decisão administrativa definitiva? → pode destinar, mesmo com ação judicial, salvo ordem do juiz. (2) Não há, mas é perecível, perigoso, estragado ou cigarro? → destina já. (3) A Justiça mandou devolver o que já foi destinado? → indenização pelo FUNDAF.
+> **O erro clássico:** dividir o leilão "meio a meio" ou dizer que nele incidem tributos federais.
+
+> [!info]- Ponte
+> - [[#Abandono: bens declarados abandonados, comunicação do depositário e armazenagem (RA, arts. 644 a 648)]]: as mercadorias abandonadas.
+> - [[#Relevação da pena de perdimento (RA, arts. 698, 712 e 736 a 739)]]: a relevação só cabe **antes** da destinação.
+
+### Infrações da administração pública (RA, arts. 742 e 743)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Falta grave** (art. 742): o **chefe** de órgão da administração direta ou indireta que promove importação <mark>sem licença de importação</mark>, quando exigida.
+  - apuração por **inquérito** (§ 1º); o despacho dos bens <mark>espera a conclusão do inquérito</mark> (§ 2º).
+  - Segundo o PDF, a pena depende do estatuto do agente; para o servidor federal, prevalece a **suspensão de até 90 dias** (Lei 8.112, art. 130), ou demissão se houver proveito próprio (p. 108–109).
+- Para qualquer outro importador, importar sem LI é a multa de **30%** do valor aduaneiro (art. 706, I, a).
+- **Procedimentos** (art. 743): o Ministro da Fazenda disciplina os procedimentos das infrações na importação que envolvam órgãos públicos.
+- **Abandono por órgão público:** 90 dias da descarga → só **declaração de abandono**, sem dano ao Erário (art. 644, I e § 4º); comunicação ao órgão e, em 30 dias sem providência, representação ao MP (art. 644, § 2º). Segundo o PDF, a SCI Cosit 18/2021 manda aplicar a Portaria MF 282/2011 à destinação desses bens (p. 110).
+
+> [!quote]- Texto literal: RA, arts. 742 e 743 (Planalto)
+> Art. 742. Constitui falta grave, praticada pelos chefes de órgãos da administração pública direta ou indireta, promover importação ao desamparo de licença de importação ou documento de efeito equivalente, quando exigível na forma da legislação em vigor (Decreto-Lei nº 1.455, de 1976, art. 34, caput).
+>
+> § 1º A apuração da irregularidade de que trata este artigo será efetuada mediante inquérito determinado pela autoridade competente (Decreto-Lei nº 1.455, de 1976, art. 34, § 1º).
+>
+> § 2º O prosseguimento do despacho aduaneiro dos bens importados nas condições deste artigo ficará condicionado à conclusão do inquérito a que se refere o § 1º (Decreto-Lei nº 1.455, de 1976, art. 34, § 2º).
+>
+> Art. 743. O Ministro de Estado da Fazenda disciplinará os procedimentos fiscais a serem adotados pelas unidades aduaneiras na ocorrência de infrações na importação, que envolvam órgãos da administração pública (Decreto-Lei nº 1.455, de 1976, art. 34, § 3º).
+
+> [!tip]- Lupa: órgão público sem LI
+> **A ideia em uma frase:** quando o importador é órgão público, quem responde pela falta de LI é o **chefe do órgão**, em inquérito, e o despacho fica parado até o inquérito acabar.
+> **O erro clássico:** achar que o órgão público fica fora do controle administrativo. A LI continua exigida; muda quem responde.
+
+> [!info]- Ponte
+> - [[#Controle administrativo das importações: licença de importação (RA, arts. 706 a 708)]]: a multa de 30% para os demais importadores.
+> - [[#Abandono: bens declarados abandonados, comunicação do depositário e armazenagem (RA, arts. 644 a 648)]]: o art. 644, § 2º.
+
+### Mercadorias presumidas idênticas (RA, art. 667)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Regra** (art. 667): mercadorias descritas de forma **semelhante** em declarações diferentes do **mesmo contribuinte** são <mark>presumidas idênticas</mark> para o tratamento tributário ou aduaneiro, **salvo prova em contrário** (presunção relativa).
+- **Identificação** (par. ún.): no curso do despacho <mark>ou em outro momento</mark>, por documentos (inclusive de clientes ou fornecedores) ou pelo processo produtivo.
+- **Para que serve** (segundo o PDF, p. 111–112):
+  - impedir que o importador mude a descrição para fugir de alíquota maior, de LI ou de medida de defesa comercial, sobretudo nos canais verde e amarelo;
+  - no **extravio**: aplicar à mercadoria sumida o tratamento da operação anterior, em vez do regime de mercadoria não identificada (alíquota única de **80%**, Lei 10.833, art. 67);
+  - na **revisão aduaneira**: identificar produto desembaraçado em canal verde ou amarelo e já consumido.
+
+> [!quote]- Texto literal: RA, art. 667 (Planalto)
+> Art. 667. As mercadorias descritas de forma semelhante em diferentes declarações aduaneiras do mesmo contribuinte, salvo prova em contrário, são presumidas idênticas para fins de determinação do tratamento tributário ou aduaneiro (Lei nº 10.833, de 2003, art. 68, caput).
+>
+> Parágrafo único. Para efeito do disposto no caput, a identificação das mercadorias poderá ser realizada, no curso do despacho aduaneiro ou em outro momento, com base em documentos, inclusive obtidos junto a clientes ou fornecedores, ou no processo produtivo em que tenham sido ou venham a ser utilizadas (Lei nº 10.833, de 2003, art. 68, parágrafo único).
+
+> [!tip]- Lupa: presunção relativa, a qualquer tempo
+> **A ideia em uma frase:** o fisco pode usar a DI anterior do mesmo importador para identificar a mercadoria de hoje, durante ou depois do despacho, e o importador pode provar o contrário.
+> **Na prova:** inédita do PDF: a identificação por presunção de identidade "só pode ser feita no curso do despacho" = **errado** (no curso **ou em outro momento**, notadamente na revisão aduaneira) (p. 113–114).
+> **O erro clássico:** tratar a presunção como absoluta, ou estendê-la a declarações de **outro** contribuinte.
+
+> [!info]- Ponte
+> - [[#II: sujeitos e mercadoria não identificada]]: a mercadoria não identificada.
+> - [[#Avaria, extravio e acréscimo; responsável pelo extravio (RA, arts. 89, 110, 649 e 660 a 664)]]: o extravio.
+> - [[#Revisão aduaneira (RA, art. 638)]]: a revisão depois do desembaraço.
+
+### Tráfego postal e remessas internacionais (RA, art. 668)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **RA:** um artigo só: <mark>compete à RFB o controle aduaneiro de malas e remessas postais internacionais</mark> (art. 668). O resto está em norma da RFB, sobretudo a **IN RFB 1.737/2017** (segundo o PDF, p. 114).
+- **Duas espécies** (segundo o PDF, p. 115):
+  - **Remessa Postal Internacional (RPI)**, pelos **Correios** (ECT): objeto de correspondência, **Mala M** (só impressos, de um remetente a um destinatário), encomenda e remessa expressa postal;
+  - **Remessa Expressa Internacional (REI)**, por **empresa de courier**, via aérea e "porta a porta".
+- **Despacho de importação** (segundo o PDF, p. 116–121):
+  - feito pela **ECT ou pelo courier**, em recinto alfandegado, com **DIR** (Declaração de Importação de Remessa) no Siscomex Remessa, para bens de até <mark>US$ 3.000</mark>;
+  - sem despacho: mala **diplomática** ou consular; desembaraço sem despacho para remessas só de documentos, cartas, cartões, impressos e a Mala M;
+  - DIR sem limite de valor para documentos, retornos alheios à vontade do remetente, missões diplomáticas, entes públicos com isenção ou imunidade e outros casos;
+  - pessoa jurídica que revende ou industrializa só usa DIR sem LI e até **US$ 150.000** por ano; pessoa física **não** importa para revenda (salvo produtor rural, artesão, artista ou assemelhado);
+  - prazos: exigência a cumprir em **30 dias**; vencido, a ECT ou o courier pede em **15 dias** o cancelamento e a devolução; prazo de guarda de **20 dias** depois da liberação com tributo a pagar;
+  - a remessa **não pode ser desmembrada** nem desembaraçada em parte (salvo retenção ou apreensão de parte); o **fracionamento** para iludir tributo ou controle dá **perdimento** (art. 689, XVI).
+- **Tributação:** RTS, só II, com isenção de IPI, PIS e COFINS, até US$ 3.000; fora do RTS: bebida alcoólica, fumo e tabacaria. Medicamento acabado para pessoa física, até **US$ 10.000**: alíquota **zero**.
+  - ⚠️ **Remessa Conforme:** este PDF (p. 119–120) dá **20% até US$ 50** e dedução de **US$ 20** acima disso; o PDF da Nota 02 dá **zero até US$ 50** e dedução de **US$ 30** (MP 1.357/2026). Os valores ficam em [[#II: regimes de tributação simplificada, especial e unificada]], com a fonte; conferir na norma vigente antes de treinar.
+- **Exportação** (segundo o PDF, p. 122–123): **DRE** até **US$ 1.000** por remessa (pessoa jurídica, produtor rural, artesão ou pessoa física sem fim comercial); **DSE** formulário; **DU-E** obrigatória se houver anuência ou IE. Não se exportam por remessa: cigarros (salvo fabricante com registro especial), moeda corrente (salvo comemorativa) e o que a legislação postal ou aérea proíbe.
+
+> [!quote]- Texto literal: RA, art. 668 (Planalto)
+> Art. 668. Compete à Secretaria da Receita Federal do Brasil o controle aduaneiro de malas e remessas postais internacionais (Decreto-Lei nº 37, de 1966, art. 61).
+
+> [!tip]- Lupa: RPI × REI, DIR × DSI × DUIMP
+> **A ideia em uma frase:** Correios → remessa **postal**; courier → remessa **expressa**; e o tipo de declaração depende de valor e de quem importa.
+> **Passo a passo:** (1) até US$ 3.000, sem vedação → DIR. (2) Não cabe DIR, mas está até US$ 3.000 → DSI (com ou sem RTS). (3) Nada disso → DI ou DUIMP, no regime comum, e o destinatário tem de ser pessoa jurídica.
+> **O erro clássico:** pôr o despacho da remessa na mão do destinatário. Quem promove o despacho é a ECT ou o courier.
+
+> [!info]- Ponte
+> - [[#II: regimes de tributação simplificada, especial e unificada]]: o RTS e o Remessa Conforme.
+> - [[#Simplificação do despacho: DSI, faixas, OEA e priorização (RA, arts. 578, 579 e 579-A)]]: DSI, DIR e NTS.
+> - [[#Perdimento da mercadoria: as 22 hipóteses de dano ao Erário (RA, art. 689)]]: incisos XV e XVI (falsa declaração e fracionamento de remessas).
 
 ## Contencioso aduaneiro
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
-- Ficha RFB/FGV (`nao-lido`): [[07 - Contencioso Aduaneiro (Perdimento, Sanções, Consulta e Defesa Comercial)]]
+- Ficha RFB/FGV (`fichado`): [[07 - Contencioso Aduaneiro (Perdimento, Sanções, Consulta e Defesa Comercial)]]
+- ⚠️ **Pendente: verificação de origem não preferencial.** O PDF da aula 7 só traz o título do item (p. 60), sem texto; fica sem lastro até baixar a lei (provavelmente a **Lei 12.546/2011**, a conferir).
+- A **investigação** antidumping e de subsídios (Decretos 8.058/2013 e 10.839/2021) fica em [[P2 - Comércio Internacional#Defesa comercial: antidumping, subsídios e salvaguardas (Artigo VI do GATT)]].
+
+> [!info] Fonte e data do texto
+> **Lastro:** Prof. Ricardo Vale, *Legislação Aduaneira para Receita Federal (Auditor Fiscal)*, aula 7 (Estratégia, PDF de 62 págs: `inbox/RFB/Legislacao-Aduaneira/7. Contencioso Aduaneiro (item 8).pdf`). Lote A (06/12/2026): teoria das p. 3–4, 7–8 e 10–11, mais as questões das p. 5–11. As páginas desta seção são as desse PDF.
+> **Texto literal:** **DL 1.455/1976**, arts. 27 a 27-F, página compilada do Planalto baixada em **06/12/2026** (cópia em `.vault-meta/leis/`); Regulamento Aduaneiro (**Decreto 6.759/2009**) e **Lei 10.833/2003**, cópias do Planalto de 05/12/2026. Só a redação vigente (o riscado ficou de fora; ordinais "1o" normalizados para "1º").
+> ⚠️ **RA desatualizado no rito do perdimento:** a **Lei 14.651/2023** revogou os §§ 1º a 4º do DL 1.455, art. 27, e criou os arts. 27-A a 27-F (impugnação, intimação, **duas instâncias**). O RA, art. 774, §§ 1º a 6º, ainda traz o rito antigo (remessa a julgamento em 15 dias e **decisão do Ministro em instância única**). Na multa do transportador, o RA, art. 781, § 3º, ainda diz **instância única** com o titular da unidade; a Lei 10.833, art. 75, §§ 3º a 3º-F, já tem duas instâncias. Prevalece a lei.
+> ⚠️ **Moeda:** o RA, art. 779, par. ún., diz que da decisão <mark>não cabe recurso</mark>; o DL 1.455, art. 27-F (Lei 14.651), manda aplicar os arts. 27-A a 27-E ao perdimento de moeda do **art. 14, § 3º, da Lei 14.286/2021**. Isso confirma que o perdimento de moeda hoje se apoia na Lei 14.286, mas o **limite de US$ 10.000** continua só pelo PDF (pendência da Nota 06).
+> **Lote B (06/12/2026):** teoria das p. 13–17 e questões das p. 18–21. Literal do **Decreto 70.235/1972** (Planalto, baixado em 06/12/2026, `.vault-meta/leis/`) e da **Lei 9.430/1996**, arts. 48 a 50 (cópia em `.vault-meta/leis/`). As **IN RFB 2.058/2021 e 2.057/2021** (consulta) ficaram **só pelo PDF**. ⚠️ O RA, art. 790, § 1º, não acompanhou a Lei 12.788/2013 na competência; e o CTN, art. 107, § 3º (LC 236/2026), conflita com as INs sobre quem a solução alcança (marcado no `###` da divergência).
+> **Lote C (06/12/2026):** teoria das p. 21–23 e 27–31 e questões das p. 23–26 e 39–40. Literal do RA, do **Decreto 1.488/1995** (salvaguardas) e da **Lei 9.019/1995** (antidumping e compensatórios), estes dois baixados do Planalto em 06/12/2026 (`.vault-meta/leis/`). ⚠️ O RA, art. 784, ainda cita os Decretos 1.602 e 1.751/1995 (hoje 8.058/2013 e 10.839/2021, não baixados); o Decreto 1.488, art. 2º, ainda dá a salvaguarda aos Ministros (o RA, art. 771, dá à CAMEX).
+> **Só pelo PDF, sem conferência na fonte oficial:** a **Portaria MF 1.005/2023** (CEJUL: Equipe Nacional de Julgamento na 1ª instância, monocrática; Câmaras Recursais na 2ª, colegiada) e a Convenção de Quioto Revisada (Decreto 10.276/2020) como origem do duplo grau (p. 4 e 7).
+
+> [!example]- Cobrado em prova
+> - Nenhuma questão FGV no PDF desta aula; as questões das p. 5–11 são inéditas do professor e uma adaptada do **Exame de Despachante Aduaneiro 2012** (perdimento "em instância única": certo à época, **errado hoje**) → [[#Processo de perdimento de mercadoria e de veículo: auto de infração, intimação, revelia e duas instâncias (DL 1.455, arts. 27 a 27-F; RA, arts. 774 a 776)]] (p. 5).
+> - **PGE/SC 2018** (só o sujeito passivo consulta: errado) e **TJ/MS 2008** (consulta sobre situação hipotética: errado) → [[#Consulta: legitimados, forma, objeto e efeitos (Decreto 70.235, arts. 46 a 51; RA, art. 790, §§ 2º e 3º; Lei 9.430, arts. 49 e 50)]] e [[#Consulta ineficaz (Decreto 70.235, art. 52)]] (p. 19).
+> - **AFRFB 2012** (salvaguarda por no máximo 6 anos; salvaguarda sem investigação: errados), **AFRF 2014** (definitiva só como adicional à TEC: errado) e **TRF2** (provisória devolvida se a definitiva for improcedente: certo) → [[#Salvaguardas: conceito, provisória × definitiva, forma, prazo e natureza (RA, arts. 770 a 773; Decreto 1.488/1995, arts. 1º, 4º e 9º)]] (p. 23–25).
+> - **AFRFB 2009** (dumping é vender abaixo do custo e enseja salvaguarda: errado) → [[#Direitos antidumping e compensatórios: conceito, natureza e quem faz o quê (RA, arts. 784 e 785; Lei 9.019/1995, arts. 1º e 4º a 6º)]] (p. 39). Na prova FGV de 2023, dumping caiu em Comércio Internacional (Q46 e Q47).
+
+### Processo de perdimento de mercadoria e de veículo: auto de infração, intimação, revelia e duas instâncias (DL 1.455, arts. 27 a 27-F; RA, arts. 774 a 776)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Peça inicial:** <mark>auto de infração</mark> lavrado por **Auditor-Fiscal**, acompanhado de **termo de apreensão** e, se for o caso, de **termo de guarda**, instruído com as provas do ilícito (DL 1.455, art. 27; RA, art. 774).
+- **Antes do auto** pode haver o **procedimento especial de fiscalização**, quando há só **indícios** de infração punível com perdimento; comprovada a infração, lavra-se o auto (p. 3). A retenção nesse procedimento está em [[#Procedimento simplificado e retenção por indício de perdimento (DL 1.455, art. 27, §§ 5º a 7º; RA, arts. 774, §§ 8º a 10, 793 e 794)]].
+- **Impugnação:** <mark>20 dias</mark> da ciência (art. 27-A).
+- **Intimação** (art. 27-A, § 1º): pessoal, via postal, meio eletrônico ou **edital**, <mark>sem ordem de preferência</mark> (§ 2º).
+- **Quando se considera feita** (art. 27-B): pessoal, na ciência ou na recusa; postal, no recebimento ou, sem data, **15 dias** da expedição; eletrônica, **15 dias** da entrega ou na consulta, se antes; **edital, 15 dias da publicação**.
+- **Revelia** (art. 27-C, § 1º): sem impugnação no prazo. A **destinação** pode ser autorizada já depois da revelia ou da decisão de **1ª instância desfavorável** (§ 2º).
+- **Duas instâncias** (art. 27-D): da decisão de 1ª instância desfavorável cabe **recurso em <mark>20 dias</mark>** da ciência, <mark>sem prejuízo da destinação</mark>. São **definitivas** a decisão de 1ª instância sem recurso no prazo e a de 2ª instância.
+- **Quem julga:** o rito e as competências são do **Ministro da Fazenda** (art. 27-E). Segundo o PDF, a Portaria MF 1.005/2023 criou o **CEJUL**: 1ª instância por decisão **monocrática** de Auditor-Fiscal da Equipe Nacional de Julgamento; 2ª e última por **acórdão colegiado** das Câmaras Recursais (p. 4).
+- **Quem propõe × quem aplica:** o Auditor-Fiscal que apura **propõe**; quem aplica é a autoridade julgadora (RA, arts. 676 e 677, segundo o comentário da p. 6). Ponte: [[#Infração aduaneira: conceito, responsáveis, penalidades e aplicação (RA, arts. 673 a 685)]].
+- **Entrega com processo suspenso por liminar** (RA, art. 775): só com **garantia prévia no valor do litígio** (depósito ou fiança).
+- **Simplificação** (RA, art. 776): no auto de perdimento e na RFFP, a RFB pode usar **nomenclatura simplificada** e alíquota de <mark>50% sobre o valor arbitrado</mark> para estimar II + IPI.
+
+> [!quote]- Texto literal: DL 1.455/1976, arts. 27, caput, e 27-A a 27-F (Planalto)
+> Art. 27. As penalidades decorrentes das infrações de que tratam os arts. 23, 24 e 26 deste Decreto-Lei serão aplicadas por Auditor-Fiscal da Receita Federal do Brasil e formalizadas por meio de auto de infração acompanhado de termo de apreensão e, se for o caso, de termo de guarda, o qual deverá estar instruído com os termos, os depoimentos, os laudos e os demais elementos de prova indispensáveis à comprovação do ilícito. (Redação dada pela Lei nº 14.651, de 2023)
+>
+> § 1º (Revogado). § 2º (Revogado). § 3º (Revogado). § 4º (Revogado). (Lei nº 14.651, de 2023)
+>
+> Art. 27-A. Efetuada a intimação relativa à aplicação da penalidade de que trata o art. 27 deste Decreto-Lei, caberá impugnação no prazo de 20 (vinte) dias, contado da data da ciência do intimado. (Incluído pela Lei nº 14.651, de 2023)
+>
+> § 1º A intimação será efetuada por meio das seguintes modalidades:
+> I - pessoal: pelo autor do procedimento ou pelo agente do órgão preparador, na repartição ou fora dela, comprovada com a assinatura do autuado, do mandatário ou do preposto, ou, na hipótese de recusa, com declaração escrita de quem o intimar;
+> II - via postal: com prova de recebimento no domicílio tributário eleito pelo autuado;
+> III - meio eletrônico: com prova de recebimento, por meio de:
+> a) envio da intimação ao endereço eletrônico do autuado; ou
+> b) registro da intimação em meio magnético, ou equivalente, utilizado pelo autuado; ou
+> IV - edital.
+>
+> § 2º Não há ordem de preferência para as modalidades de intimação previstas no § 1º deste artigo.
+>
+> § 3º Para fins de intimação por meio das modalidades de que tratam os incisos II e III do § 1º deste artigo, considera-se:
+> I - domicílio tributário do autuado: o endereço postal por ele eleito para fins cadastrais; e
+> II - endereço eletrônico: a caixa postal eletrônica atribuída ao autuado pela administração tributária, com a sua concordância, ou de forma obrigatória, conforme estabelecido pela Secretaria Especial da Receita Federal do Brasil do Ministério da Fazenda.
+>
+> Art. 27-B. Considera-se efetuada a intimação, de acordo com as seguintes modalidades: (Incluído pela Lei nº 14.651, de 2023)
+> I - pessoal: na data da ciência do intimado ou na data da emissão da declaração de recusa, lavrada pelo servidor responsável pela intimação;
+> II - via postal: na data do recebimento pelo intimado ou, se omitida, no prazo de 15 (quinze) dias, contado da data da expedição da intimação;
+> III - meio eletrônico:
+> a) no prazo de 15 (quinze) dias, contado da data registrada no comprovante de entrega no endereço eletrônico do intimado;
+> b) na data em que o intimado efetuar consulta no endereço eletrônico a ele atribuído pela administração tributária, se ocorrer anteriormente ao prazo previsto na alínea a deste inciso; ou
+> IV - edital: no prazo de 15 (quinze) dias, contado da data de sua publicação.
+>
+> Art. 27-C. Apresentada a impugnação na forma prevista no art. 27-A deste Decreto-Lei, o processo será encaminhado para julgamento em primeira instância. (Incluído pela Lei nº 14.651, de 2023)
+>
+> § 1º Se o autuado não apresentar impugnação no prazo previsto no art. 27-A deste Decreto-Lei, será considerado revel.
+>
+> § 2º A destinação da mercadoria ou do veículo de que trata o art. 28 deste Decreto-Lei poderá ser autorizada após a declaração de revelia ou após a decisão administrativa de primeira instância desfavorável ao autuado, exceto nas hipóteses previstas no inciso II do § 1º do art. 29 deste Decreto-Lei.
+>
+> Art. 27-D. Na hipótese de decisão de primeira instância desfavorável ao autuado, caberá interposição de recurso à segunda instância no prazo de 20 (vinte) dias, contado da data da ciência do autuado, sem prejuízo da destinação de mercadoria ou veículo de que trata o art. 28 deste Decreto-Lei. (Incluído pela Lei nº 14.651, de 2023)
+>
+> Parágrafo único. São definitivas as decisões:
+> I - de primeira instância, quando decorrido o prazo previsto no caput sem que haja interposição de recurso; e
+> II - de segunda instância.
+>
+> Art. 27-E. O Ministro de Estado da Fazenda regulamentará o rito administrativo de aplicação e as competências de julgamento da pena de perdimento de mercadoria, de veículo e de moeda. (Incluído pela Lei nº 14.651, de 2023)
+>
+> Art. 27-F. O disposto nos arts. 27-A a 27-E deste Decreto-Lei aplica-se também à pena de perdimento de moeda a que se refere o § 3º do art. 14 da Lei nº 14.286, de 29 de dezembro de 2021. (Incluído pela Lei nº 14.651, de 2023)
+
+> [!quote]- Texto literal: RA, arts. 774, caput e §§ 1º a 7º, 775 e 776 (Planalto; rito antigo, superado pela Lei 14.651)
+> Art. 774. As infrações a que se aplique a pena de perdimento serão apuradas mediante processo fiscal, cuja peça inicial será o auto de infração acompanhado de termo de apreensão e, se for o caso, de termo de guarda fiscal (Decreto-Lei nº 1.455, de 1976, art. 27, caput).
+>
+> § 1º Feita a intimação, pessoal ou por edital, a não-apresentação de impugnação no prazo de vinte dias implica revelia (Decreto-Lei nº 1.455, de 1976, art. 27, § 1º).
+>
+> § 2º Considera-se feita a intimação e iniciada a contagem do prazo para impugnação quinze dias após a publicação do edital, se este for o meio utilizado.
+>
+> § 3º A revelia do autuado, declarada pela autoridade preparadora, implica o envio do processo à autoridade competente, para imediata aplicação da pena de perdimento, ficando a mercadoria correspondente disponível para destinação, nos termos dos arts. 803 a 806.
+>
+> § 4º Apresentada a impugnação, a autoridade preparadora terá o prazo de quinze dias para remessa do processo a julgamento (Decreto-Lei nº 1.455, de 1976, art. 27, § 2º).
+>
+> § 5º O prazo mencionado no § 4º poderá ser prorrogado quando houver necessidade de diligência ou perícia (Decreto-Lei nº 1.455, de 1976, art. 27, § 3º).
+>
+> § 6º Após o preparo, o processo será submetido à decisão do Ministro de Estado da Fazenda, em instância única (Decreto-Lei nº 1.455, de 1976, art. 27, § 4º).
+>
+> § 7º O Ministro de Estado da Fazenda poderá delegar a competência para a decisão de que trata o § 6º.
+>
+> Art. 775. A entrega de mercadoria ou de veículo, cujo processo fiscal se interrompa por decisão judicial não transitada em julgado, dependerá, sempre, da prestação prévia de garantia no valor do litígio, na forma de depósito ou fiança idônea (Decreto-Lei nº 37, de 1966, art. 165, caput).
+>
+> Parágrafo único. O depósito será convertido aos títulos próprios, de acordo com a solução final da lide, de que não caiba recurso com efeito suspensivo (Decreto-Lei nº 37, de 1966, art. 165, parágrafo único).
+>
+> Art. 776. Na formalização de processo administrativo fiscal para aplicação da pena de perdimento, na representação fiscal para fins penais e para efeitos de controle patrimonial e elaboração de estatísticas, a Secretaria da Receita Federal do Brasil poderá (Lei nº 10.833, de 2003, art. 65):
+> I - adotar nomenclatura simplificada para a classificação de mercadorias apreendidas, na lavratura do correspondente auto de infração; e
+> II - aplicar a alíquota de cinqüenta por cento sobre o valor arbitrado das mercadorias apreendidas para determinar o montante correspondente à soma do imposto de importação e do imposto sobre produtos industrializados que seriam devidos na importação.
+
+> [!tip]- Lupa: o rito velho do RA × o rito da Lei 14.651
+> **A ideia em uma frase:** o perdimento deixou de ser julgado em instância única; hoje são duas instâncias, com 20 dias para impugnar e 20 para recorrer.
+> **Passo a passo:** (1) auto + termo de apreensão (+ guarda) → (2) intimação, em qualquer modalidade, sem ordem → (3) **20 dias** para impugnar; sem impugnação, revelia e destinação liberada → (4) 1ª instância (monocrática, segundo o PDF) → (5) desfavorável: **20 dias** para recorrer, e a destinação já pode correr → (6) 2ª instância (colegiada) é definitiva.
+> **O erro clássico:** marcar "instância única do Ministro" porque está no RA, art. 774, § 6º. Foi o gabarito do Despachante 2012 e hoje é **errado** (p. 5). O outro: trocar os 20 dias por 10, ou os 15 do edital por 20.
+> **Exemplo ilustrativo (sem lastro):** edital publicado no dia 1º → intimação considerada feita no dia 16 → impugnação até 20 dias depois.
+
+> [!info]- Ponte
+> - [[#Perdimento da mercadoria: as 22 hipóteses de dano ao Erário (RA, art. 689)]] e [[#Perdimento do veículo (RA, arts. 686 a 688)]]: o que se apura neste processo.
+> - [[#Destinação de mercadorias (RA, arts. 803 e 806)]]: o que acontece depois da revelia ou da 1ª instância desfavorável.
+> - [[01 - Processo Administrativo Fiscal Federal (Decreto 70.235-1972)]]: o rito do crédito tributário, que **não** é o do perdimento.
+
+### Procedimento simplificado e retenção por indício de perdimento (DL 1.455, art. 27, §§ 5º a 7º; RA, arts. 774, §§ 8º a 10, 793 e 794)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Procedimento simplificado** (DL 1.455, art. 27, § 5º; RA, art. 774, § 8º): mercadoria **abandonada** (art. 689, XXI) de valor <mark>inferior a US$ 500</mark> e o caso do art. 689, IX.
+  - a unidade com jurisdição sobre o depósito **relaciona as mercadorias** em **edital afixado por 20 dias**;
+  - **sem manifestação** de interessado → **declaradas abandonadas**, disponíveis para destinação, <mark>dispensado o auto de infração</mark>;
+  - **com manifestação contrária** → segue o rito comum (DL 1.455, arts. 27-A a 27-F).
+- O Ministro pode **até dobrar** o limite de US$ 500 (§ 6º).
+- <mark>Não vale para mercadoria de importação proibida</mark> (§ 7º).
+- **Procedimentos especiais** (RA, art. 793): o Ministro pode autorizá-los, em casos determinados, para mercadoria introduzida sob **fundada suspeita de ilegalidade**, a fim de identificar os responsáveis.
+- **Retenção** (RA, art. 794): com **indícios** de infração punível com perdimento, a mercadoria importada fica **retida até concluir o procedimento de fiscalização**; a RFB fixa o **prazo máximo** de retenção e quando a mercadoria pode ser entregue antes, com medidas de cautela fiscal (par. ún.).
+
+> [!quote]- Texto literal: DL 1.455/1976, art. 27, §§ 5º a 7º (Planalto)
+> § 5º As infrações mencionadas nos incisos II e III do art. 23 deste Decreto-Lei, quando referentes a mercadorias de valor inferior a US$ 500.00 (quinhentos dólares dos Estados Unidos da América), e no inciso IX do art. 105 do Decreto-Lei nº 37, de 18 de novembro de 1966, serão apuradas em procedimento simplificado, no qual: (Incluído pela Lei nº 12.058, de 2009)
+> I - as mercadorias serão relacionadas pela unidade da Secretaria da Receita Federal do Brasil com jurisdição sobre o local de depósito, devendo a relação ser afixada em edital na referida unidade por 20 (vinte) dias; e
+> II - decorrido o prazo a que se refere o inciso I:
+> a) sem manifestação por parte de qualquer interessado, serão declaradas abandonadas e estarão disponíveis para destinação, dispensada a formalidade a que se refere o caput, observado o disposto nos arts. 28 a 30 deste Decreto-Lei; ou
+> b) com manifestação contrária de interessado, será adotado o procedimento previsto nos arts. 27-A a 27-F deste Decreto-Lei. (Redação dada pela Lei nº 14.651, de 2023)
+>
+> § 6º O Ministro de Estado da Fazenda poderá complementar a disciplina do disposto no § 5º, bem como aumentar em até 2 (duas) vezes o limite nele estabelecido. (Incluído pela Lei nº 12.058, de 2009)
+>
+> § 7º O disposto nos §§ 5º e 6º não se aplica na hipótese de mercadorias de importação proibida. (Incluído pela Lei nº 12.058, de 2009)
+
+> [!quote]- Texto literal: RA, arts. 793 e 794 (Planalto)
+> Art. 793. O Ministro de Estado da Fazenda poderá autorizar a adoção, em casos determinados, de procedimentos especiais com relação a mercadoria introduzida no País sob fundada suspeita de ilegalidade, com o fim específico de facilitar a identificação de eventuais responsáveis (Decreto-Lei nº 37, de 1966, art. 53, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º).
+>
+> Art. 794. Quando houver indícios de infração punível com a pena de perdimento, a mercadoria importada será retida pela Secretaria da Receita Federal do Brasil, até que seja concluído o correspondente procedimento de fiscalização (Medida Provisória nº 2.158-35, de 2001, art. 68, caput).
+>
+> Parágrafo único. O disposto no caput será aplicado na forma disciplinada pela Secretaria da Receita Federal do Brasil, que disporá sobre o prazo máximo de retenção, bem como sobre as situações em que as mercadorias poderão ser entregues ao importador, antes da conclusão do procedimento de fiscalização, mediante a adoção das adequadas medidas de cautela fiscal (Medida Provisória nº 2.158-35, de 2001, art. 68, parágrafo único).
+
+> [!tip]- Lupa: indício × prova
+> **A ideia em uma frase:** com **indício**, a mercadoria fica **retida** enquanto se investiga; com a infração **comprovada**, lavra-se o auto e começa o processo de perdimento.
+> **O erro clássico:** achar que o simplificado vale para qualquer mercadoria barata. Ele exige **abandono** (ou o inciso IX) e **não** alcança importação proibida; se alguém se manifesta contra, volta o rito comum.
+
+> [!info]- Ponte
+> - [[#Abandono: bens declarados abandonados, comunicação do depositário e armazenagem (RA, arts. 644 a 648)]]: os prazos do abandono.
+
+### Processo de perdimento de moeda (RA, arts. 777 a 780; DL 1.455, art. 27-F)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Quem aplica:** a **RFB** (RA, art. 777), com competência **delegável** (par. ún.).
+- **Retenção** (art. 778): a moeda sujeita a perdimento é **retida**; com **viajante**, o valor **até o limite** é **liberado** ao portador, depois da anotação no documento de retenção (§ 1º), salvo **indícios** de infração que exijam reter **tudo** (§ 2º). Se as cédulas não permitirem o valor exato, retém-se o **menor valor nominal possível acima do limite** (§ 3º).
+- **Rito:** pelo RA, art. 779, segue o art. 774 (auto, 20 dias, edital) e <mark>não cabe recurso</mark> (par. ún.). ⚠️ Pelo **DL 1.455, art. 27-F** (Lei 14.651/2023), aplicam-se ao perdimento de moeda da Lei 14.286 os arts. 27-A a 27-E: <mark>impugnação e recurso em 20 dias, duas instâncias</mark>. O PDF resume: mesmas regras do perdimento de mercadoria e de veículo (p. 4).
+- **Moedas retidas antes de 27/8/2001** (art. 780): convertidas em renda da União, salvo manifestação de inconformidade, que segue o art. 779.
+
+> [!quote]- Texto literal: RA, arts. 777 a 780 (Planalto)
+> Art. 777. O perdimento de moeda de que trata o art. 700 será aplicado pela Secretaria da Receita Federal do Brasil (Medida Provisória nº 2.158-35, de 2001, art. 89, caput).
+>
+> Parágrafo único. A competência prevista no caput poderá ser delegada (Decreto-Lei nº 200, de 1967, art. 12, caput).
+>
+> Art. 778. Será objeto de retenção a moeda à qual deva ser aplicada a pena de perdimento referida no art. 700.
+>
+> § 1º No caso de retenção de moeda portada por viajante, o valor que não exceda ao limite referido no caput do art. 700 será, após a devida anotação no documento relativo à retenção, liberado ao portador.
+>
+> § 2º O disposto no § 1º não se aplica no caso de haver indícios de cometimento de infração cuja comprovação requeira a retenção da totalidade da moeda.
+>
+> § 3º Quando não for possível efetuar a retenção do montante exato do excedente ao limite referido no § 1º, tendo em vista o valor nominal das cédulas, a autoridade aduaneira deverá reter o menor valor nominal possível superior a tal limite.
+>
+> Art. 779. O processo administrativo de apuração e de aplicação da pena de perdimento de moeda obedecerá ao disposto no caput do art. 774 e em seus §§ 1º, 2º, 4º e 5º (Medida Provisória nº 2.158-35, de 2001, art. 89, §§ 1º a 4º).
+>
+> Parágrafo único. Da decisão proferida pela autoridade competente, no processo a que se refere o caput, não caberá recurso (Medida Provisória nº 2.158-35, de 2001, art. 89, § 5º).
+>
+> Art. 780. As moedas retidas antes de 27 de agosto de 2001 terão seu valor convertido em renda da União (Medida Provisória nº 2.158-35, de 2001, art. 89, § 6º, inciso II).
+>
+> Parágrafo único. O disposto no caput não se aplica nos casos em que o interessado tenha apresentado manifestação de inconformidade, hipótese em que serão adotados os procedimentos a que se refere o art. 779 (Medida Provisória nº 2.158-35, de 2001, art. 89, § 6º, inciso I).
+
+> [!tip]- Lupa: libera o que está dentro do limite
+> **A ideia em uma frase:** o viajante já sai com a parte que não passou do limite; só o excedente fica retido, salvo indício que exija reter tudo.
+> **Exemplo ilustrativo (sem lastro):** limite de 10 mil, viajante com 13 mil em notas de 100 → retém 3 mil e libera 10 mil; se a conta não fecha pelas cédulas, retém o menor valor acima do excedente.
+> **O erro clássico:** responder "não cabe recurso" com base no RA, art. 779, par. ún. A Lei 14.651 estendeu as duas instâncias à moeda (DL 1.455, art. 27-F).
+
+> [!info]- Ponte
+> - [[#Perdimento de moeda (RA, art. 700)]]: as hipóteses e a pendência do limite (Lei 14.286/2021).
+
+### Multa do transportador e retenção do veículo (Lei 10.833/2003, art. 75; RA, arts. 731 e 781)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **A infração** (Lei 10.833, art. 75; RA, art. 731): multa de <mark>R$ 15.000</mark> ao transportador, de passageiros ou de carga, em viagem **doméstica ou internacional**, que leve mercadoria sujeita a perdimento **sem identificar o dono** ou quando as características ou a quantidade dos volumes **evidenciam** a mercadoria sujeita a perdimento. Sobe para <mark>R$ 30.000</mark> na **reincidência** com o mesmo veículo ou com **veículo modificado** para transportar ou ocultar (§ 5º).
+- **Por que multa e não perdimento:** o perdimento direto do veículo só cabe se ele for **do responsável pela infração**; sem a responsabilidade do proprietário, cabe a multa (p. 7). A multa não se aplica quando o veículo já está sujeito ao perdimento do DL 37, art. 104, V (§ 6º).
+- **Retenção** (§ 1º): no transporte **rodoviário**, o veículo fica **retido até o recolhimento** da multa ou o deferimento da impugnação ou do recurso, <mark>ainda que o infrator não seja o proprietário</mark> (§ 2º; RA, art. 781, § 1º). Multa e retenção vão em **um só processo**: auto de infração + termo de retenção (RA, art. 781, § 2º).
+- **Rito (Lei 14.651/2023):** impugnação em **20 dias** da ciência da multa (§ 3º) → 1ª instância (§ 3º-A) → desfavorável: recurso em **20 dias** (§ 3º-D); o veículo <mark>fica retido até a decisão final</mark> (§ 3º-B). Segundo o PDF, julga o **CEJUL** (p. 7–8).
+- **Os 45 dias** (§ 4º): sem impugnação (**revel**), conta-se **da aplicação da multa**; com decisão desfavorável definitiva, **da ciência** dela. Não pago no prazo → **dano ao Erário** → a multa <mark>converte-se em perdimento do veículo</mark> (RA, art. 688, VII). Pago, ou decisão favorável → veículo **devolvido**.
+- **Relevação** (§ 7º): enquanto não consumada a destinação, paga-se <mark>2 vezes a multa</mark>.
+- **Representação** (§§ 8º e 9º): a RFB representa o transportador ao órgão do transporte terrestre; as autorizações de viagem internacional ou por zona de vigilância são **canceladas** e ficam vedadas por **2 anos**.
+- **Veículo não localizado** (RA, art. 781, §§ 9º e 10): o processo corre só para a multa; achado o veículo antes dos 45 dias, retém-se.
+
+> [!quote]- Texto literal: Lei 10.833/2003, art. 75, §§ 1º a 4º e 7º a 9º (Planalto)
+> § 1º Na hipótese de transporte rodoviário, o veículo será retido, na forma estabelecida pela Secretaria Especial da Receita Federal do Brasil do Ministério da Fazenda, até o recolhimento da multa ou o deferimento da impugnação ou do recurso. (Redação dada pela Lei nº 14.651, de 2023)
+>
+> § 2º A retenção prevista no § 1º será efetuada ainda que o infrator não seja o proprietário do veículo, cabendo a este adotar as ações necessárias contra o primeiro para se ressarcir dos prejuízos eventualmente incorridos.
+>
+> § 3º Caberá impugnação, a ser apresentada no prazo de 20 (vinte) dias, contado da data da ciência da multa a que se refere o caput deste artigo. (Redação dada pela Lei nº 14.651, de 2023)
+>
+> § 3º-A. Apresentada a impugnação na forma prevista no § 3º deste artigo, o processo será encaminhado para julgamento em primeira instância. (Incluído pela Lei nº 14.651, de 2023)
+>
+> § 3º-B. O veículo de que trata o § 1º deste artigo permanecerá retido até ser proferida a decisão final. (Incluído pela Lei nº 14.651, de 2023)
+>
+> § 3º-C. Se o autuado não apresentar impugnação no prazo previsto no § 3º deste artigo, será considerado revel. (Incluído pela Lei nº 14.651, de 2023)
+>
+> § 3º-D. Na hipótese de decisão de primeira instância desfavorável ao autuado, caberá interposição de recurso à segunda instância no prazo de 20 (vinte) dias, contado da data da ciência do autuado. (Incluído pela Lei nº 14.651, de 2023)
+>
+> § 3º-E. São definitivas as decisões:
+> I - de primeira instância, quando decorrido o prazo previsto no § 3º-D sem que haja interposição de recurso; e
+> II - de segunda instância.
+>
+> § 3º-F. O Ministro de Estado da Fazenda regulamentará o rito administrativo de aplicação e as competências de julgamento da multa de que trata este artigo. (Incluído pela Lei nº 14.651, de 2023)
+>
+> § 4º Decorrido o prazo de 45 (quarenta e cinco) dias, contado da data da aplicação da multa, ou da data da ciência da decisão desfavorável definitiva na esfera administrativa, e não recolhida a multa prevista, fica caracterizado o dano ao erário, hipótese em que a multa será convertida em pena de perdimento do veículo. (Redação dada pela Lei nº 14.651, de 2023)
+>
+> § 7º Enquanto não consumada a destinação do veículo, a pena de perdimento prevista no § 4º poderá ser relevada à vista de requerimento do interessado, desde que haja o recolhimento de 2 (duas) vezes o valor da multa aplicada.
+>
+> § 8º A Secretaria da Receita Federal deverá representar o transportador que incorrer na infração prevista no caput ou que seja submetido à aplicação da pena de perdimento de veículo à autoridade competente para fiscalizar o transporte terrestre.
+>
+> § 9º Na hipótese do § 8º, as correspondentes autorizações de viagens internacionais ou por zonas de vigilância aduaneira do transportador representado serão canceladas, ficando vedada a expedição de novas autorizações pelo prazo de 2 (dois) anos.
+
+> [!quote]- Texto literal: RA, art. 781, §§ 2º, 3º e 9º (Planalto; o § 3º está superado pela Lei 14.651)
+> § 2º A exigência da multa e a retenção do veículo referidas no caput serão formalizadas, mediante auto de infração e termo de retenção, em um só processo.
+>
+> § 3º A impugnação, com efeito exclusivamente devolutivo, deve ser apresentada no prazo de vinte dias da ciência da formalização dos atos referidos no § 2º ao titular da unidade da Secretaria da Receita Federal do Brasil responsável pela retenção, que a apreciará em instância única (Lei nº 10.833, de 2003, art. 75, § 3º).
+>
+> § 9º Se não for possível a retenção do veículo no momento da lavratura do auto de infração, o processo de que trata o § 2º será formalizado para exigência da multa, contando-se o prazo referido no § 3º a partir da ciência do auto de infração, observados o rito e a competência referidos neste artigo.
+
+> [!tip]- Lupa: a linha do tempo do caminhão retido
+> **A ideia em uma frase:** multa de 15 mil, caminhão parado até o fim do processo; não pagou em 45 dias, perde o caminhão.
+> **Passo a passo:** (1) auto + termo de retenção, um só processo → (2) **20 dias** para impugnar → (3a) sem impugnação: **45 dias da aplicação** para pagar → (3b) com impugnação: 1ª instância; perdeu, **20 dias** para recorrer; decisão definitiva → **45 dias da ciência** → (4) pagou: veículo devolvido; não pagou: perdimento → (5) antes da destinação, relevação por **2× a multa**.
+> **O erro clássico:** "não retém se o infrator não é o dono" (p. 9: errado, retém e o dono cobra do infrator). Outro: confundir os **20 dias** de defesa com os **45** de pagamento.
+
+> [!info]- Ponte
+> - [[#Multas de valor fixo e do transportador (RA, arts. 728 a 731)]]: o art. 731 na lista das multas.
+> - [[#Perdimento do veículo (RA, arts. 686 a 688)]]: o inciso VII do art. 688.
+> - [[#Relevação da pena de perdimento (RA, arts. 698, 712 e 736 a 739)]]: as outras relevações.
+
+### Processo das sanções administrativas aos intervenientes (RA, arts. 782 e 783; Lei 10.833/2003, art. 76, §§ 8º a 13)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Quem aplica** (RA, art. 782; Lei 10.833, art. 76, § 8º):
+  - **advertência ou suspensão** → <mark>titular da unidade da RFB que apurou</mark>;
+  - **cancelamento ou cassação** → <mark>a autoridade que habilita ou autoriza</mark> o procedimento simplificado, o regime aduaneiro ou a atividade.
+- **Peça inicial** (art. 783): **auto de infração + termo de constatação** de hipótese do art. 735, I a III, em processo **próprio**.
+- **Intimação:** pessoal, postal, eletrônica ou **edital**. Aqui o edital é **subsidiário**: só se os outros meios forem **improfícuos** ou a PJ estiver **inapta no CNPJ** (Lei 10.833, art. 76, § 10-A, IV), e produz efeito em **15 dias** da publicação (RA, art. 783, § 1º-A).
+- **Impugnação:** **20 dias**; sem ela, revelia e **aplicação imediata** (§ 1º).
+- **Remessa a julgamento:** **15 dias**, prorrogáveis para diligência ou perícia (§§ 2º e 3º).
+- **Recurso:** <mark>30 dias</mark> à **autoridade imediatamente superior**, que julga em **instância final** (§ 4º); para **despachante e ajudante**, ao <mark>Superintendente da RFB</mark> (§ 4º-A). O recurso tem <mark>efeito suspensivo</mark> (§ 5º).
+
+> [!quote]- Texto literal: RA, arts. 782 e 783 (Planalto)
+> Art. 782. A aplicação das sanções administrativas referidas no art. 735 compete (Lei nº 10.833, de 2003, art. 76, § 8º):
+> I - ao titular da unidade da Secretaria da Receita Federal do Brasil responsável pela apuração da infração, nos casos de advertência ou suspensão; ou
+> II - à autoridade competente para habilitar ou autorizar a utilização de procedimento simplificado, de regime aduaneiro, ou o exercício de atividades relacionadas com o despacho aduaneiro, ou com a movimentação e armazenagem de mercadorias sob controle aduaneiro, e serviços conexos, nos casos de cancelamento ou cassação.
+>
+> Parágrafo único. Compete ainda ao titular da unidade da Secretaria da Receita Federal do Brasil responsável pela apuração da infração a aplicação das restrições referidas na alínea b do inciso I e na alínea b do inciso II do § 8º do art. 735.
+>
+> Art. 783. As sanções administrativas serão aplicadas mediante processo administrativo próprio, instaurado com a lavratura de auto de infração, acompanhado de termo de constatação de hipótese referida nos incisos I a III do caput do art. 735 (Lei nº 10.833, de 2003, art. 76, § 9º).
+>
+> § 1º Feita a intimação, pessoal ou por edital, a não-apresentação de impugnação pelo autuado no prazo de vinte dias implica revelia, cabendo a imediata aplicação da sanção pela autoridade a que se refere o art. 782 (Lei nº 10.833, de 2003, art. 76, § 10).
+>
+> § 1º-A. Considera-se feita a intimação e iniciada a contagem do prazo para impugnação, quinze dias após a publicação do edital, se este for o meio utilizado.
+>
+> § 2º Apresentada a impugnação, a autoridade preparadora terá prazo de quinze dias para remessa do processo a julgamento (Lei nº 10.833, de 2003, art. 76, § 11).
+>
+> § 3º O prazo a que se refere o § 2º poderá ser prorrogado quando for necessária a realização de diligências ou perícias (Lei nº 10.833, de 2003, art. 76, § 12).
+>
+> § 4º Da decisão que aplicar a sanção cabe recurso, a ser apresentado em trinta dias, à autoridade imediatamente superior, que o julgará em instância final administrativa (Lei nº 10.833, de 2003, art. 76, § 13).
+>
+> § 4º-A. Nos processos relativos à aplicação de sanção administrativa a despachantes aduaneiros e ajudantes, a autoridade a que se refere o § 4º é o Superintendente da Receita Federal do Brasil.
+>
+> § 5º O recurso a que se refere o § 4º terá efeito suspensivo.
+
+> [!tip]- Lupa: os três processos lado a lado
+> **A ideia em uma frase:** perdimento e multa do transportador têm 20 + 20 dias; a sanção ao interveniente tem 20 + **30**, e o recurso **suspende**.
+>
+> | Processo | Impugnação | Recurso | Quem julga o recurso | Edital |
+> | --- | --- | --- | --- | --- |
+> | Perdimento (mercadoria, veículo, moeda) | 20 dias | 20 dias, sem impedir a destinação | 2ª instância (CEJUL, segundo o PDF) | sem ordem de preferência; 15 dias |
+> | Multa do transportador | 20 dias | 20 dias; veículo segue retido | 2ª instância (CEJUL, segundo o PDF) | (Lei 10.833, art. 75, não detalha) |
+> | Sanção ao interveniente | 20 dias | **30 dias**, **efeito suspensivo** | autoridade imediatamente superior; **Superintendente** no caso do despachante | só se os outros meios falharem ou PJ inapta; 15 dias |
+>
+> **O erro clássico:** "a sanção ao interveniente é julgada em instância única" (p. 11: errado, cabe recurso em 30 dias). Outro: dar ao titular da unidade a **cassação**, que é de quem habilitou.
+
+> [!info]- Ponte
+> - [[#Intervenientes e sanções administrativas (Lei 10.833/2003, art. 76; RA, arts. 735 a 735-C)]]: quem são os intervenientes, as condutas e o texto literal do art. 76, §§ 8º a 15.
+
+### Exigência do crédito no processo aduaneiro: remessa ao PAF (RA, arts. 768 e 769)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Crédito tributário** decorrente de infração às normas do RA → **processo administrativo fiscal do Decreto 70.235/1972** (RA, art. 768).
+  - inclui a <mark>multa que substitui o perdimento</mark> da mercadoria não localizada, consumida ou revendida (art. 689, § 1º) (§ 1º);
+  - inclui o crédito de <mark>infração às medidas de salvaguarda</mark> (art. 769), porque a salvaguarda aplicada como adicional do II tem natureza tributária (p. 22).
+- **A RFB pode estender** a outros casos o procedimento do art. 570, § 2º: o importador <mark>paga a exigência independentemente de processo</mark>; se discordar, o auditor lança (art. 570, § 3º) (§ 2º). Ponte: [[#Interrupção do despacho e exigência fiscal (RA, art. 570; Tema 1.042 do STF)]].
+
+> [!quote]- Texto literal: RA, arts. 768 e 769 (Planalto)
+> Art. 768. A determinação e a exigência dos créditos tributários decorrentes de infração às normas deste Decreto serão apuradas mediante processo administrativo fiscal, na forma do Decreto nº 70.235, de 1972 (Decreto-Lei nº 822, de 5 de setembro de 1969, art. 2º; e Lei nº 10.336, de 2001, art. 13, parágrafo único).
+>
+> § 1º O disposto no caput aplica-se inclusive à multa referida no § 1º do art. 689 (Lei nº 10.833, de 2003, art. 73, § 2º). (Incluído pelo Decreto nº 7.213, de 2010)
+>
+> § 2º O procedimento referido no § 2º do art. 570 poderá ser aplicado ainda a outros casos, na forma estabelecida pela Secretaria da Receita Federal do Brasil. (Incluído pelo Decreto nº 7.213, de 2010)
+>
+> Art. 769. A determinação e a exigência dos créditos tributários decorrentes de infração às medidas de salvaguarda obedecerão ao disposto no art. 768.
+
+> [!tip]- Lupa: qual rito para qual pena
+> **A ideia em uma frase:** dinheiro de tributo (e multa que vira crédito) vai para o PAF; perda do bem vai para o DL 1.455; sanção ao interveniente fica na Lei 10.833.
+>
+> | O que se exige | Rito | Onde está |
+> | --- | --- | --- |
+> | Tributo, multa de ofício, **multa que substitui o perdimento** (art. 689, § 1º), salvaguarda | **Decreto 70.235** (DRJ, CARF) | RA, arts. 768 e 769 |
+> | **Perdimento** de mercadoria, veículo e moeda | **DL 1.455, arts. 27 a 27-F** | [[#Processo de perdimento de mercadoria e de veículo: auto de infração, intimação, revelia e duas instâncias (DL 1.455, arts. 27 a 27-F; RA, arts. 774 a 776)]] |
+> | Multa do transportador + retenção | **Lei 10.833, art. 75** | [[#Multa do transportador e retenção do veículo (Lei 10.833/2003, art. 75; RA, arts. 731 e 781)]] |
+> | Advertência, suspensão, cassação | **Lei 10.833, art. 76** | [[#Processo das sanções administrativas aos intervenientes (RA, arts. 782 e 783; Lei 10.833/2003, art. 76, §§ 8º a 13)]] |
+>
+> **O erro clássico:** mandar a conversão do perdimento em multa (art. 689, § 1º) para o rito do perdimento. Virou crédito, então segue o PAF.
+
+> [!info]- Ponte
+> - [[01 - Processo Administrativo Fiscal Federal (Decreto 70.235-1972)]]: o rito do PAF.
+> - [[#Perdimento da mercadoria: outras hipóteses e conversão em multa (RA, arts. 689, §§ 1º a 3º, e 690 a 699)]]: a multa do art. 689, § 1º.
+
+### Consulta: legitimados, forma, objeto e efeitos (Decreto 70.235, arts. 46 a 51; RA, art. 790, §§ 2º e 3º; Lei 9.430, arts. 49 e 50)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Quem consulta** (Decreto 70.235, art. 46): o **sujeito passivo**, sobre dispositivos da legislação tributária aplicáveis a <mark>fato determinado</mark>; também os **órgãos da administração pública** e as **entidades representativas** de categorias econômicas ou profissionais (par. ún.).
+- **Como** (art. 47): **por escrito**, no **domicílio tributário** do consulente, ao órgão local que administra o tributo. A consulta pode ser **eletrônica** (Lei 9.430, art. 48, § 14). Segundo o PDF, na RFB vai por processo digital no **e-CAC**, com adesão prévia ao **DTE** (IN RFB 2.058/2021, arts. 3º e 12; IN RFB 2.057/2021, arts. 4º e 13) (p. 14).
+- **Duas consultas, duas regras** (RA, art. 790, §§ 2º e 3º; Lei 9.430, arts. 49 e 50):
+  - **interpretação da legislação tributária** → normas da RFB (**IN 2.058/2021**, segundo o PDF), <mark>sem os arts. 54 a 58 do Decreto 70.235</mark>;
+  - **classificação fiscal de mercadorias** → **Decreto 70.235, arts. 46 a 53**, + normas da RFB (**IN 2.057/2021**, segundo o PDF). A IN 2.058 cobre também a classificação de **serviços e intangíveis** (p. 14).
+- **Conteúdo, segundo o PDF** (p. 14–15): na interpretação, fato determinado, descrição detalhada, dispositivos que motivaram a dúvida; na classificação, <mark>uma única mercadoria</mark>, com a classificação adotada e a pretendida e os critérios. Nas duas, o consulente **declara** que não está sob procedimento fiscal, não foi intimado sobre o objeto e que a matéria não foi decidida antes para ele.
+- **Efeitos** (Decreto 70.235, arts. 48 a 51):
+  - <mark>nenhum procedimento fiscal</mark> sobre a matéria **da apresentação até o 30º dia** depois da ciência da solução (art. 48);
+  - a consulta **não suspende** o prazo de recolhimento do tributo **retido na fonte ou autolançado**, nem o da declaração de rendimentos (art. 49);
+  - consulta de **entidade representativa** só alcança os associados **depois da ciência** da entidade (art. 51).
+- **Juros e multa de mora:** formulada **dentro do prazo legal de pagamento**, a consulta pendente afasta os **juros de mora** (CTN, art. 161, § 2º; RA, art. 750, par. ún.). Segundo o PDF, pelas INs, afasta também a **multa de mora**, da formalização até o **30º dia** depois da ciência, e o tributo devido pela solução se paga até esse 30º dia ou no prazo legal, o que for **mais favorável** (p. 15).
+
+> [!quote]- Texto literal: Decreto 70.235/1972, arts. 46 a 51 (Planalto)
+> Art. 46. O sujeito passivo poderá formular consulta sobre dispositivos da legislação tributária aplicáveis a fato determinado. (Vide Lei nº 9.430, de 1996)
+>
+> Parágrafo único. Os órgãos da administração pública e as entidades representativas de categorias econômicas ou profissionais também poderão formular consulta.
+>
+> Art. 47. A consulta deverá ser apresentada por escrito, no domicílio tributário do consulente, ao órgão local da entidade incumbida de administrar o tributo sobre que versa. (Vide Lei nº 9.430, de 1996)
+>
+> Art. 48. Salvo o disposto no artigo seguinte, nenhum procedimento fiscal será instaurado contra o sujeito passivo relativamente à espécie consultada, a partir da apresentação da consulta até o trigésimo dia subseqüente à data da ciência: (Vide Lei nº 9.430, de 1996)
+> I - de decisão de primeira instância da qual não haja sido interposto recurso;
+> II - de decisão de segunda instância.
+>
+> Art. 49. A consulta não suspende o prazo para recolhimento de tributo, retido na fonte ou autolançado antes ou depois de sua apresentação, nem o prazo para apresentação de declaração de rendimentos. (Vide Lei nº 9.430, de 1996)
+>
+> Art. 50. A decisão de segunda instância não obriga ao recolhimento de tributo que deixou de ser retido ou autolançado após a decisão reformada e de acordo com a orientação desta, no período compreendido entre as datas de ciência das duas decisões. (Vide Lei nº 9.430, de 1996)
+>
+> Art. 51. No caso de consulta formulada por entidade representativa de categoria econômica ou profissional, os efeitos referidos no artigo 48 só alcançam seus associados ou filiados depois de cientificado o consulente da decisão. (Vide Lei nº 9.430, de 1996)
+
+> [!quote]- Texto literal: RA, art. 790, §§ 2º e 3º, e Lei 9.430/1996, arts. 49 e 50, caput (Planalto)
+> **RA, art. 790, § 2º** A consulta relativa a interpretação da legislação tributária será solucionada com base em normas editadas pela Secretaria da Receita Federal do Brasil, não se aplicando o disposto nos arts. 54 a 58 do Decreto nº 70.235, de 1972 (Lei nº 9.430, de 1996, art. 49).
+>
+> **§ 3º** A consulta relativa a classificação fiscal de mercadorias será solucionada pela aplicação das disposições dos arts. 46 a 53 do Decreto nº 70.235, de 1972, e de normas complementares editadas pela Secretaria da Receita Federal do Brasil (Lei nº 9.430, de 1996, art. 50, caput).
+>
+> **Lei 9.430, art. 49.** Não se aplicam aos processos de consulta no âmbito da Secretaria da Receita Federal as disposições dos arts. 54 a 58 do Decreto nº 70.235, de 6 de março de 1972.
+>
+> **Art. 50.** Aplicam-se aos processos de consulta relativos à classificação de mercadorias as disposições dos arts. 46 a 53 do Decreto nº 70.235, de 6 de março de 1972 e do art. 48 desta Lei.
+
+> [!tip]- Lupa: o que a consulta protege e o que não protege
+> **A ideia em uma frase:** a consulta feita a tempo trava a fiscalização sobre aquele ponto e os juros, mas não adia o pagamento do tributo que o próprio contribuinte retém ou calcula.
+> **Passo a passo:** (1) é fato concreto? (em tese → ineficaz) → (2) foi apresentada antes do vencimento? → sem juros (e, pelas INs, sem multa de mora) → (3) é tributo retido ou autolançado? → o prazo de pagar **corre normalmente** → (4) saiu a solução → 30 dias para pagar sem procedimento fiscal.
+> **O erro clássico:** "impede os juros, mas não a multa de mora" (p. 20: errado pelas INs). Outro: "só o sujeito passivo pode consultar" (PGE/SC 2018, p. 19: errado, órgãos públicos e entidades também podem).
+> **Exemplo ilustrativo (sem lastro):** importador em dúvida sobre a NCM de um único equipamento consulta antes do registro da DI; enquanto a consulta pende, a RFB não abre fiscalização sobre aquela classificação.
+
+> [!info]- Ponte
+> - [[01 - Processo Administrativo Fiscal Federal (Decreto 70.235-1972)]]: a seção 7 da ficha trata da consulta pelo Decreto 70.235.
+> - [[#Acréscimos legais: multa de mora, multa de ofício e juros (RA, arts. 746 a 750; Lei 9.430/1996, arts. 44, 61 e 63)]]: o art. 750, par. ún.
+
+### Consulta ineficaz (Decreto 70.235, art. 52)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Na lei** (Decreto 70.235, art. 52), <mark>não produz efeito</mark> a consulta:
+  - I: em desacordo com os arts. 46 e 47 (quem e como);
+  - II: de quem foi <mark>intimado</mark> a cumprir a obrigação relativa ao fato;
+  - III: de quem está <mark>sob procedimento fiscal já iniciado</mark> sobre a matéria;
+  - IV: sobre fato já decidido para o consulente em consulta ou litígio, decisão ainda não modificada;
+  - V: sobre fato disciplinado em **ato normativo publicado antes**;
+  - VI: sobre fato definido em **disposição literal de lei**;
+  - VII: sobre fato definido como **crime ou contravenção**;
+  - VIII: sem descrição completa ou exata, ou sem os elementos para a solução, <mark>salvo omissão escusável</mark> a critério da autoridade.
+- **Nas INs, segundo o PDF** (IN 2.058, art. 27; IN 2.057, art. 26) (p. 15–16), entram ainda:
+  - consulta **"em tese"**, sem caso concreto;
+  - matéria em **litígio de que o consulente seja parte**, pendente de decisão definitiva;
+  - fundada na **(in)constitucionalidade ou (i)legalidade** de norma;
+  - matéria **estranha** à legislação tributária e aduaneira ou à classificação fiscal;
+  - para obter **assessoria jurídica ou contábil-fiscal**;
+  - só na IN 2.058: sobre **procedimentos de parcelamento**.
+- **Quem declara:** a autoridade competente para solucionar (Lei 9.430, art. 48, § 1º). Não cabe recurso nem reconsideração do despacho de ineficácia (§ 3º).
+
+> [!quote]- Texto literal: Decreto 70.235/1972, art. 52 (Planalto)
+> Art. 52. Não produzirá efeito a consulta formulada: (Vide Lei nº 9.430, de 1996)
+> I - em desacordo com os artigos 46 e 47;
+> II - por quem tiver sido intimado a cumprir obrigação relativa ao fato objeto da consulta;
+> III - por quem estiver sob procedimento fiscal iniciado para apurar fatos que se relacionem com a matéria consultada;
+> IV - quando o fato já houver sido objeto de decisão anterior, ainda não modificada, proferida em consulta ou litígio em que tenha sido parte o consulente;
+> V - quando o fato estiver disciplinado em ato normativo, publicado antes de sua apresentação;
+> VI - quando o fato estiver definido ou declarado em disposição literal de lei;
+> VII - quando o fato for definido como crime ou contravenção penal;
+> VIII - quando não descrever, completa ou exatamente, a hipótese a que se referir, ou não contiver os elementos necessários à sua solução salvo se a inexatidão ou omissão for escusável, a critério da autoridade julgadora.
+
+> [!tip]- Lupa: a pergunta que mata a consulta
+> **A ideia em uma frase:** a consulta serve para quem tem dúvida legítima **antes** de o Fisco chegar; se o Fisco já chegou, a lei já responde ou a dúvida é teórica, ela não produz efeito.
+> **O erro clássico:** "litígio sobre a matéria, ainda que o consulente não seja parte, torna a consulta ineficaz" (p. 18: errado, ele precisa ser **parte**). Outro: consulta sobre situação hipotética futura (TJ/MS 2008, p. 19: ineficaz, é consulta "em tese").
+
+> [!info]- Ponte
+> - [[#Termo de início e espontaneidade no despacho (RA, arts. 23 e 683)]]: o procedimento fiscal iniciado que também tira a espontaneidade.
+
+### Consulta: instância única, competência, vinculação e divergência (Lei 9.430, arts. 48 e 50; RA, art. 790, caput e § 1º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Instância única** na RFB (Lei 9.430, art. 48; RA, art. 790): <mark>não cabe recurso nem pedido de reconsideração</mark> da solução nem do despacho de ineficácia (§ 3º). Por isso os arts. 54 a 58 do Decreto 70.235 (1ª e 2ª instância, recurso voluntário em 30 dias, recurso de ofício) **não valem** na RFB (Lei 9.430, art. 49).
+- **Competência para solucionar ou declarar a ineficácia:**
+  - **lei** (art. 48, § 1º, redação da Lei 12.788/2013): unidade **central** **ou** **descentralizada**, como a RFB disciplinar;
+  - **RA** (art. 790, § 1º, redação anterior): **central** se o consulente for órgão central da administração federal ou entidade de âmbito nacional; **regional** nos demais casos;
+  - **INs, segundo o PDF** (p. 16–17): a <mark>Cosit</mark> profere a Solução de Consulta **em todos os casos**. Na interpretação, as **Disits** podem declarar a ineficácia e preparar a solução; na classificação fiscal, tudo é da Cosit.
+- **Publicação** (§ 4º): na imprensa oficial. Segundo o PDF: número, assunto, ementa e dispositivos no **DOU** e no Sijut2 (p. 17).
+- **Vinculação, segundo o PDF** (p. 16): a Solução de Consulta Cosit **vincula a RFB** desde a publicação e <mark>respalda quem a aplicar, ainda que não seja o consulente</mark>, se estiver na mesma hipótese. ⚠️ Ver o conflito com o **CTN, art. 107, § 3º** (LC 236/2026) logo abaixo.
+- **Divergência** (Lei 9.430, art. 48, §§ 5º a 11):
+  - **recurso especial** à unidade central, <mark>sem efeito suspensivo</mark>, em **30 dias**: da **ciência**, para o destinatário da solução divergente (§ 6º); da **publicação**, para quem segue consulta anterior e vê sair solução divergente (§ 10). Quem recorre **prova** a divergência (§ 7º);
+  - **representação** de qualquer servidor, <mark>a qualquer tempo</mark> (§ 9º);
+  - a solução gera **ato que uniformiza** o entendimento, com efeito a partir da ciência do destinatário da solução reformada (§ 11). Segundo o PDF, é a **Solução de Divergência** da Cosit, também vinculante (p. 16–17).
+- **Mudança de entendimento** (§ 12): a nova orientação só alcança <mark>fatos geradores posteriores</mark> à ciência do consulente ou à publicação.
+- **Classificação de mercadorias** (art. 50, §§ 1º a 4º): a unidade central pode **alterar ou reformar de ofício** a decisão, com ciência ao consulente; até essa ciência, vale a decisão regional; só a unidade central envia conclusões ao **Mercosul**.
+
+> [!quote]- Texto literal: Lei 9.430/1996, art. 48, e art. 50, §§ 1º a 4º (Planalto)
+> Art. 48. No âmbito da Secretaria da Receita Federal, os processos administrativos de consulta serão solucionados em instância única.
+>
+> § 1º A competência para solucionar a consulta ou declarar sua ineficácia, na forma disciplinada pela Secretaria da Receita Federal do Brasil, poderá ser atribuída: (Redação dada pela Lei nº 12.788, de 2013)
+> I - a unidade central; ou
+> II - a unidade descentralizada.
+>
+> § 2º Os atos normativos expedidos pelas autoridades competentes serão observados quando da solução da consulta.
+>
+> § 3º Não cabe recurso nem pedido de reconsideração da solução da consulta ou do despacho que declarar sua ineficácia.
+>
+> § 4º As soluções das consultas serão publicadas pela imprensa oficial, na forma disposta em ato normativo emitido pela Secretaria da Receita Federal.
+>
+> § 5º Havendo diferença de conclusões entre soluções de consultas relativas a uma mesma matéria, fundada em idêntica norma jurídica, cabe recurso especial, sem efeito suspensivo, para o órgão de que trata o inciso I do § 1º.
+>
+> § 6º O recurso de que trata o parágrafo anterior pode ser interposto pela destinatário da solução divergente, no prazo de trinta dias, contados da ciência da solução.
+>
+> § 7º Cabe a quem interpuser o recurso comprovar a existência das soluções divergentes sobre idênticas situações.
+>
+> § 8º O juízo de admissibilidade do recurso será realizado na forma disciplinada pela Secretaria da Receita Federal do Brasil. (Redação dada pela Lei nº 12.788, de 2013)
+>
+> § 9º Qualquer servidor da administração tributária deverá, a qualquer tempo, formular representação ao órgão que houver proferido a decisão, encaminhando as soluções divergentes sobre a mesma matéria, de que tenha conhecimento.
+>
+> § 10. O sujeito passivo que tiver conhecimento de solução divergente daquela que esteja observando em decorrência de resposta a consulta anteriormente formulada, sobre idêntica matéria, poderá adotar o procedimento previsto no § 5º, no prazo de trinta dias contados da respectiva publicação.
+>
+> § 11. A solução da divergência acarretará, em qualquer hipótese, a edição de ato específico, uniformizando o entendimento, com imediata ciência ao destinatário da solução reformada, aplicando-se seus efeitos a partir da data da ciência.
+>
+> § 12. Se, após a resposta à consulta, a administração alterar o entendimento nela expresso, a nova orientação atingirá, apenas, os fatos geradores que ocorram após dado ciência ao consulente ou após a sua publicação pela imprensa oficial.
+>
+> (...)
+>
+> § 14. A consulta poderá ser formulada por meio eletrônico, na forma disciplinada pela Secretaria da Receita Federal do Brasil. (Incluído pela Lei nº 12.788, de 2013)
+>
+> § 15. O Poder Executivo regulamentará prazo para solução das consultas de que trata este artigo. (Incluído pela Lei nº 12.788, de 2013)
+>
+> Art. 50. (...)
+>
+> § 1º O órgão de que trata o inciso I do § 1º do art. 48 poderá alterar ou reformar, de ofício, as decisões proferidas nos processos relativos à classificação de mercadorias.
+>
+> § 2º Da alteração ou reforma mencionada no parágrafo anterior, deverá ser dada ciência ao consulente.
+>
+> § 3º Em relação aos atos praticados até a data da ciência ao consulente, nos casos de que trata o § 1º deste artigo, aplicam-se as conclusões da decisão proferida pela órgão regional da Secretaria da Receita Federal.
+>
+> § 4º O envio de conclusões decorrentes de decisões proferidas em processos de consulta sobre classificação de mercadorias, para órgãos do Mercado Comum do Sul - MERCOSUL, será efetuado exclusivamente pela órgão de que trata o inciso I do § 1º do art. 48.
+
+> [!quote]- Texto literal: RA, art. 790, caput e § 1º (Planalto; o § 1º segue a redação anterior à Lei 12.788)
+> Art. 790. No âmbito da Secretaria da Receita Federal do Brasil, os processos administrativos de consulta, relativos a interpretação da legislação tributária e a classificação fiscal de mercadoria, serão solucionados em instância única (Lei nº 9.430, de 1996, art. 48, caput).
+>
+> § 1º A competência para solucionar a consulta ou declarar a sua ineficácia será atribuída (Lei nº 9.430, de 1996, art. 48, § 1º):
+> I - a unidade central da Secretaria da Receita Federal do Brasil, nos casos de consultas formuladas por órgão central da administração pública federal ou por entidade representativa de categoria econômica ou profissional de âmbito nacional; e
+> II - a unidade regional da Secretaria da Receita Federal do Brasil, nos demais casos.
+
+> [!warning]- ⚠️ Conflito a conferir: quem a Solução de Consulta alcança
+> - **PDF (pelas INs 2.058 e 2.057):** a Solução de Consulta Cosit respalda **qualquer sujeito passivo** que a aplicar, ainda que não seja o consulente (p. 16).
+> - **Cofre, CTN, art. 107, §§ 2º e 3º (LC 236/2026):** efeito vinculante **restrito ao órgão emissor** e efeitos **exclusivamente em relação ao consulente**, sem prejuízo da vinculação do órgão. Ver [[P2 - Direito Tributário#Interpretação, integração e a solução de consulta (LC 236/2026)]].
+> - **Pendente:** conferir a vigência da LC 236/2026 e se as INs foram ajustadas. Até lá, em questão FGV, prefira a letra do CTN se a banca citar a LC 236; a das INs se citar a regulamentação da RFB.
+
+> [!tip]- Lupa: instância única, mas com uma porta
+> **A ideia em uma frase:** contra a solução não há recurso; contra **duas soluções que se contradizem** há o recurso especial de divergência.
+> **Passo a passo:** (1) saiu a solução → não recorre, não pede reconsideração → (2) apareceu outra solução sobre a mesma matéria e a mesma norma, com conclusão diferente? → (3) destinatário da divergente: 30 dias da **ciência**; quem seguia a anterior: 30 dias da **publicação** → (4) recurso **sem efeito suspensivo**, à unidade central → (5) ato uniformizador, efeito a partir da ciência.
+> **O erro clássico:** "instância única, sem recurso nem em caso de divergência" (p. 18: errado). Outro: dar efeito suspensivo ao recurso de divergência (é o da sanção ao interveniente que tem efeito suspensivo).
+
+> [!info]- Ponte
+> - [[01 - Processo Administrativo Fiscal Federal (Decreto 70.235-1972)]]: a seção 7 da ficha traz o texto do Decreto (1ª e 2ª instância, arts. 54 a 58), afastado na RFB pela Lei 9.430, art. 49.
+
+### Salvaguardas: conceito, provisória × definitiva, forma, prazo e natureza (RA, arts. 770 a 773; Decreto 1.488/1995, arts. 1º, 4º e 9º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **O que é** (RA, art. 770, I; Decreto 1.488, art. 1º): elevação do II quando a importação de um produto **aumenta**, em termos **absolutos ou em relação à produção nacional**, a ponto de causar ou ameaçar <mark>prejuízo grave</mark> à indústria doméstica de bens **similares ou diretamente concorrentes**. Três elementos: **surto de importações**, **prejuízo grave** (ou ameaça) e **nexo causal** (p. 21).
+- **Comércio leal:** a salvaguarda <mark>não pune prática desleal</mark>; protege por um tempo a indústria que precisa se ajustar (p. 26).
+- **Investigação prévia obrigatória** (RA, art. 771): conduzida pela **SECEX** (pelo PDF, a **SDCOM**), de ofício, a pedido de outros órgãos federais ou da indústria doméstica (Decreto 1.488, art. 3º), com base em fatores **objetivos e quantificáveis** (p. 21–22).
+- **Quem fixa:** a <mark>CAMEX</mark>, provisórias e definitivas (RA, art. 771, par. ún.). ⚠️ O Decreto 1.488, art. 2º, ainda fala em ato conjunto dos **Ministros** da Indústria e da Fazenda; vale a CAMEX.
+- **Provisória** (RA, arts. 770, II, e 772; Decreto 1.488, art. 4º):
+  - em **circunstâncias críticas**, com prova clara do nexo, quando a demora causaria dano **de difícil reparação**;
+  - <mark>só como adicional à TEC</mark> (ad valorem, específica ou as duas);
+  - no máximo <mark>200 dias</mark>, e esse tempo **entra na conta** da definitiva (§§ 1º e 2º);
+  - investigação concluída pela improcedência → <mark>restitui-se</mark> o valor da provisória (§ 4º).
+- **Definitiva** (RA, arts. 770, III, e 773): depois da investigação, na extensão necessária para prevenir ou reparar o prejuízo e facilitar o ajuste, como **adicional à TEC ou restrição quantitativa (cota)**.
+- **Prazo** (Decreto 1.488, art. 9º): até **4 anos** (§ 1º), prorrogáveis com prova de que a indústria está se ajustando (§ 2º), com teto de <mark>10 anos</mark> somando tudo (§ 3º). Liberalização progressiva se passar de 1 ano (§ 4º). Nova medida sobre o mesmo produto só **2 anos** depois do fim da anterior (§ 8º), ou metade da duração se ela passou de 4 anos (§ 9º).
+- **Natureza:** como adicional do II, a salvaguarda tem **natureza tributária** (p. 22). Por isso o crédito por infração a ela segue o **PAF** (RA, art. 769), ponte para [[#Exigência do crédito no processo aduaneiro: remessa ao PAF (RA, arts. 768 e 769)]].
+- ⚠️ **Prazo no PDF:** 4 + 4 = **8 anos**, mais **2** para país em desenvolvimento, total de 10 (p. 22). Isso vem do Acordo sobre Salvaguardas da OMC. O Decreto 1.488 já dá o **teto de 10 anos**, sem a escala. Em questão, "4 prorrogáveis por mais 4, até 8; 10 para país em desenvolvimento" e "máximo de 10 no Brasil" são compatíveis.
+
+> [!quote]- Texto literal: RA, arts. 770 a 773 (Planalto)
+> Art. 770. Para os efeitos deste Decreto, entende-se por:
+> I - medida de salvaguarda, a elevação no imposto de importação aplicada nos casos em que a importação de determinado produto aumente em condições e em quantidade, absoluta ou em relação à produção nacional, que causem ou ameacem causar prejuízo grave à indústria doméstica de bens similares ou diretamente concorrentes (Acordo sobre Salvaguarda, Artigo 2, parágrafo 1, aprovado pelo Decreto Legislativo nº 30, de 1994, e promulgado pelo Decreto nº 1.355, de 1994; e Decreto nº 1.488, de 11 de maio de 1995, art. 1º);
+> II - medida de salvaguarda provisória, aquela aplicada nas circunstâncias em que, havendo provas claras de nexo causal entre o aumento das importações e a ameaça de prejuízo à indústria nacional, a demora na investigação acarrete dano de difícil reparação (Acordo sobre Salvaguarda, Artigo 4, parágrafo 2, (b), e Artigo 6, aprovado pelo Decreto Legislativo nº 30, de 1994, e promulgado pelo Decreto nº 1.355, de 1994; e Decreto nº 1.488, de 1995, art. 4º); e
+> III - medida de salvaguarda definitiva, aquela aplicada após a investigação para a determinação de prejuízo grave ou ameaça de prejuízo grave decorrente do aumento das importações de determinada mercadoria (Acordo sobre Salvaguarda, Artigo 3, parágrafo 1, aprovado pelo Decreto Legislativo nº 30, de 1994, e promulgado pelo Decreto nº 1.355, de 1994; e Decreto nº 1.488, de 1995, art. 8º, com a redação dada pelo Decreto nº 1.936, de 20 de junho de 1996, art. 1º).
+>
+> Art. 771. A aplicação das medidas de salvaguarda será precedida de investigação, na forma da legislação específica (Acordo sobre Salvaguarda, Artigo 3, parágrafo 1, aprovado pelo Decreto Legislativo nº 30, de 1994, e promulgado pelo Decreto nº 1.355, de 1994; e Decreto nº 1.488, de 1995, art. 2º, § 1º).
+>
+> Parágrafo único. Compete à Câmara de Comércio Exterior a fixação das medidas de salvaguarda, provisórias ou definitivas (Acordo sobre Salvaguarda, Artigo 3, aprovado pelo Decreto Legislativo nº 30, de 1994, e promulgado pelo Decreto nº 1.355, de 1994; e Decreto nº 4.732, de 10 de junho de 2003, art. 2º, inciso XV).
+>
+> Art. 772. As medidas de salvaguarda provisórias serão aplicadas como elevação do imposto de importação, por meio de adicional à Tarifa Externa Comum, sob a forma de alíquota ad valorem, de alíquota específica ou da combinação de ambas (Acordo sobre Salvaguarda, Artigo 7, parágrafo 1, aprovado pelo Decreto Legislativo nº 30, de 1994, e promulgado pelo Decreto nº 1.355, de 1994; e Decreto nº 1.488, de 1995, art. 4º, § 3º, com a redação dada pelo Decreto nº 1.936, de 1996, art. 1º).
+>
+> Art. 773. As medidas de salvaguarda definitivas serão aplicadas, na extensão necessária, para prevenir ou reparar o prejuízo grave e facilitar o ajustamento da indústria doméstica, sob a forma estabelecida no art. 772 ou mediante restrições quantitativas (Acordo sobre Salvaguarda, Artigos 5 e 7, parágrafo 1, aprovado pelo Decreto Legislativo nº 30, de 1994, e promulgado pelo Decreto nº 1.355, de 1994; e Decreto nº 1.488, de 1995, art. 8º, com a redação dada pelo Decreto nº 1.936, de 1996, art. 1º).
+
+> [!quote]- Texto literal: Decreto 1.488/1995, arts. 4º e 9º, §§ 1º a 3º e 8º (Planalto)
+> Art. 4º Medida de salvaguarda provisória poderá ser aplicada em circunstâncias críticas, nos casos em que qualquer demora possa causar prejuízo grave de difícil reparação, após uma determinação preliminar da existência de elementos de prova claros de que o aumento das importações causou ou esteja ameaçando causar prejuízo grave à indústria doméstica, devendo ser as consultas com qualquer Governo envolvido iniciadas imediatamente após a sua aplicação.
+>
+> § 1º A medida de salvaguarda provisória terá duração máxima de duzentos dias, podendo ser suspensa por decisão interministerial antes do prazo final estabelecido.
+>
+> § 2º Quando se decidir pela adoção de medida de salvaguarda definitiva, o prazo de sua aplicação em caráter provisório será computado para efeito da vigência total da mesma.
+>
+> § 3º Medidas de salvaguarda provisórias serão aplicadas como elevação do imposto de importação, por meio de adicional à Tarifa Externa Comum - TEC, sob a forma de alíquota ad valorem, de alíquota específica ou da combinação de ambas. (Redação dada pelo Decreto nº 1.936, de 1996)
+>
+> § 4º Ocorrerá a restituição do valor correspondente à medida de salvaguarda provisória, nos termos da legislação vigente, sempre que a investigação concluir pela improcedência de aplicação de medidas de salvaguarda definitivas. (Redação dada pelo Decreto nº 1.936, de 1996)
+>
+> Art. 9º As medidas de salvaguarda serão aplicadas somente durante o período necessário para prevenir ou reparar o prejuízo grave e para facilitar o ajustamento.
+>
+> § 1º Não serão aplicadas medidas de salvaguarda por período superior a quatro anos, salvo nos casos em que ocorra uma extensão nos termos descritos no § 2º.
+>
+> § 2º O período de aplicação de medidas de salvaguarda poderá ser estendido se as autoridades referidas no caput do art. 2º determinarem, de acordo com os procedimentos estabelecidos no presente regulamento, e com base em parecer da SECEX, que sua aplicação continua necessária para prevenir ou reparar um prejuízo grave, e que haja provas de que a indústria está em processo de ajustamento, nos termos do compromisso firmado com o Governo, observadas as disposições no âmbito da OMC, com respeito a consultas e notificações.
+>
+> § 3º A duração total da medida de salvaguarda, incluindo o período de aplicação inicial e toda extensão da mesma, não será superior a dez anos, conforme estabelecido no § 2° do art. 9º do Acordo de Salvaguarda.
+>
+> (...)
+>
+> § 8º Antes de decorridos pelo menos dois anos do término do período de duração de uma medida de salvaguarda, é vedada a aplicação de nova medida sobre um mesmo produto.
+
+> [!tip]- Lupa: provisória × definitiva
+>
+> | | Provisória | Definitiva |
+> | --- | --- | --- |
+> | Quando | circunstância crítica, antes do fim da investigação | depois da investigação |
+> | Forma | **só** adicional à TEC | adicional à TEC **ou cota** |
+> | Prazo | até **200 dias** (contam na definitiva) | até 4 anos, prorrogáveis, teto de **10** |
+> | Se a investigação der improcedente | **restitui** | — |
+>
+> **A ideia em uma frase:** salvaguarda é remédio contra **excesso** de importação leal; por isso exige investigação, é temporária e pode virar cota.
+> **O erro clássico:** "a salvaguarda dispensa investigação, por ser exceção a comércio leal" (AFRFB 2012, p. 24: errado). "Vigora por no máximo 6 anos" (AFRFB 2012, p. 23: errado). "A definitiva é só adicional à TEC" (AFRF 2014, p. 23: errado, pode ser cota). "Aplicada independentemente de obrigação tributária" (TRF2, p. 25: errado, isso é do antidumping).
+
+> [!info]- Ponte
+> - [[P2 - Comércio Internacional#Defesa comercial: antidumping, subsídios e salvaguardas (Artigo VI do GATT)]]: o Acordo sobre Salvaguardas e a defesa comercial no GATT.
+
+### Direitos antidumping e compensatórios: conceito, natureza e quem faz o quê (RA, arts. 784 e 785; Lei 9.019/1995, arts. 1º e 4º a 6º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Dumping** (RA, art. 784, I): introduzir um bem no mercado doméstico, **inclusive por drawback**, a <mark>preço de exportação inferior ao praticado no mercado interno do país exportador</mark> (o **valor normal**). Não é "abaixo do custo" (AFRFB 2009, p. 39).
+- **Direito antidumping** (II): montante em dinheiro <mark>igual ou inferior à margem de dumping</mark>, só para neutralizar o dano, por alíquota **ad valorem, específica ou as duas**.
+- **Direito compensatório** (III): contrabalança **subsídio** dado, direta ou indiretamente, à fabricação, produção ou exportação. Segundo o PDF, a isenção de tributos indiretos na exportação **não é subsídio** (p. 28).
+- **Como se cobra** (RA, art. 785; Lei 9.019, art. 1º): importância **em reais**, percentual da margem de dumping ou do montante de subsídio, apurado em processo administrativo.
+- **Natureza:** cobrados <mark>independentemente de quaisquer obrigações tributárias</mark> (par. ún.). Segundo o PDF, **não são tributo em nenhuma hipótese**, porque são reação a ato ilícito (prática desleal) e o CTN, art. 3º, exclui sanção de ato ilícito (p. 30). Contraste: a salvaguarda como adicional do II **é** tributo.
+- **Margem de dumping, segundo o PDF** (p. 29–30): **absoluta** = valor normal − preço de exportação; **relativa** = absoluta ÷ preço de exportação. Exemplo do PDF: valor normal 10, exportação 8 → absoluta 2, relativa 25%.
+- **Quem faz o quê** (Lei 9.019):
+  - **SECEX** apura a margem ou o subsídio, o dano e o nexo, em processo administrativo (art. 5º); pelo PDF, a **SDCOM**;
+  - **CAMEX** <mark>fixa os direitos</mark>, provisórios ou definitivos, e decide a suspensão da exigibilidade dos provisórios (art. 6º);
+  - o ato de imposição indica **prazo, produto, valor, país** e razões, e, quando couber, os exportadores (art. 6º, par. ún.);
+  - **compromisso** com o exportador ou o governo exportador, celebrado perante a SECEX e **homologado pela CAMEX** (art. 4º, § 1º): <mark>suspende a investigação</mark>, sem direitos provisórios ou definitivos (§ 2º).
+- ⚠️ **RA desatualizado nas fontes:** o art. 784 cita os **Decretos 1.602/1995 e 1.751/1995**; hoje a investigação antidumping segue o **Decreto 8.058/2013** e a de subsídios o **Decreto 10.839/2021** (segundo o PDF, p. 32 e 38; não baixados).
+- **A investigação** (petição com 25% e 50%, *de minimis*, volume insignificante, prazos, provisórios de 4 a 6 meses, revisão de 5 anos, tipos de subsídio) fica em [[P2 - Comércio Internacional#Defesa comercial: antidumping, subsídios e salvaguardas (Artigo VI do GATT)]], a fichar pelo PDF 07, p. 31–39.
+
+> [!quote]- Texto literal: RA, arts. 784 e 785 (Planalto)
+> Art. 784. Para os efeitos deste Decreto, entende-se por:
+> I - dumping, a introdução de um bem no mercado doméstico, inclusive sob as modalidades de drawback, a preço de exportação inferior ao preço efetivamente praticado para o produto similar nas operações mercantis normais, que o destinem a consumo interno no país exportador (Acordo sobre Implementação do Artigo VI do Acordo Geral sobre Tarifas e Comércio 1994, Artigo 2, parágrafo 1, aprovado pelo Decreto Legislativo nº 30, de 1994, e promulgado pelo Decreto nº 1.355, de 1994; e Decreto nº 1.602, de 23 de agosto de 1995, art. 4º);
+> II - direito antidumping, o montante em dinheiro, igual ou inferior à margem de dumping apurada, com o fim exclusivo de neutralizar os efeitos danosos das importações objeto de dumping, calculado mediante a aplicação de alíquotas ad valorem ou específicas, ou pela conjugação de ambas (Acordo sobre Implementação do Artigo VI do Acordo Geral sobre Tarifas e Comércio 1994, Artigo 9, parágrafo 1, aprovado pelo Decreto Legislativo nº 30, de 1994, e promulgado pelo Decreto nº 1.355, de 1994; e Decreto nº 1.602, de 1995, art. 45); e
+> III - direito compensatório, o direito especial percebido com o fim de contrabalançar qualquer subsídio concedido direta ou indiretamente à fabricação, à produção ou à exportação de mercadoria (Acordo sobre Subsídios e Medidas Compensatórias, Artigo 10, Nota 36, aprovado pelo Decreto Legislativo nº 30, de 1994, e promulgado pelo Decreto nº 1.355, de 1994; e Decreto nº 1.751, de 19 de dezembro de 1995, art. 1º, caput).
+>
+> Art. 785. Os direitos antidumping e os direitos compensatórios, provisórios ou definitivos, serão aplicados mediante a cobrança de importância, em real, que corresponderá a percentual da margem de dumping ou do montante de subsídios, apurados em processo administrativo, nos termos da legislação específica, suficientes para sanar dano ou ameaça de dano à indústria doméstica (Lei nº 9.019, de 1995, art. 1º, caput).
+>
+> Parágrafo único. Os direitos antidumping e os direitos compensatórios serão cobrados independentemente de quaisquer obrigações de natureza tributária relativas à importação dos produtos afetados (Lei nº 9.019, de 1995, art. 1º, parágrafo único).
+
+> [!quote]- Texto literal: Lei 9.019/1995, arts. 4º a 6º (Planalto)
+> Art. 4º Poderá ser celebrado com o exportador ou o governo do país exportador compromisso que elimine os efeitos prejudiciais decorrentes da prática de dumping ou de subsídios.
+>
+> § 1º O compromisso a que se refere este artigo será celebrado perante a Secretaria de Comércio Exterior - SECEX, do Ministério do Desenvolvimento, Indústria e Comércio Exterior, submetido a homologação da CAMEX. (Redação dada pela Medida Provisória nº 2.158-35, de 2001)
+>
+> § 2º Na hipótese de homologação de compromisso, a investigação será suspensa, sem a imposição de direitos provisórios ou definitivos, ressalvado o disposto nos Acordos Antidumping e nos Acordos de Subsídios e Direitos Compensatórios, mencionados no art. 1º.
+>
+> Art. 5º Compete à SECEX, mediante processo administrativo, apurar a margem de dumping ou o montante de subsídio, a existência de dano e a relação causal entre esses. (Redação dada pela Medida Provisória nº 2.158-35, de 2001)
+>
+> Art. 6º Compete à CAMEX fixar os direitos provisórios ou definitivos, bem como decidir sobre a suspensão da exigibilidade dos direitos provisórios, a que se refere o art. 3º desta Lei. (Redação dada pela Medida Provisória nº 2.158-35, de 2001)
+>
+> Parágrafo único. O ato de imposição de direitos antidumping ou Compensatórios, provisórios ou definitivos, deverá indicar o prazo de vigência, o produto atingido, o valor da obrigação, o país de origem ou de exportação, as razões pelas quais a decisão foi tomada, e, quando couber, o nome dos exportadores. (Redação dada pela Medida Provisória nº 2.158-35, de 2001)
+
+> [!tip]- Lupa: as três defesas comerciais
+>
+> | | Salvaguarda | Antidumping | Compensatório |
+> | --- | --- | --- | --- |
+> | Contra o quê | surto de importação **leal** | **dumping** (empresa estrangeira) | **subsídio** (governo estrangeiro) |
+> | Dano exigido | prejuízo **grave** | dano (ou ameaça, ou atraso na implantação) | dano (ou ameaça, ou atraso na implantação) |
+> | Forma | adicional à TEC ou **cota** | só alíquota, **nunca cota** | só alíquota, **nunca cota** |
+> | É tributo? | sim, como adicional do II | **não** | **não** |
+> | Quem investiga / quem aplica | SECEX / CAMEX | SECEX / CAMEX | SECEX / CAMEX |
+>
+> **A ideia em uma frase:** só a salvaguarda pode virar cota e só ela é tributo; antidumping e compensatório são resposta a prática desleal e se cobram por fora do tributo.
+> **O erro clássico:** responder "salvaguarda" contra dumping (AFRFB 2009, p. 39: errado, é antidumping). Outro: achar que o mesmo produto pode ter, ao mesmo tempo, antidumping e compensatório (segundo o PDF, não pode, p. 31).
+
+> [!info]- Ponte
+> - [[P2 - Comércio Internacional#Defesa comercial: antidumping, subsídios e salvaguardas (Artigo VI do GATT)]]: o Artigo VI do GATT e a investigação.
+> - [[#Drawback: modalidades e competência (RA, arts. 383 e 397 a 399)]]: o dumping alcança também a introdução por drawback (art. 784, I).
+
+### Antidumping e compensatórios: provisórios, garantia, cobrança, decadência e retroatividade (RA, arts. 786 a 789; Lei 9.019/1995, arts. 2º, 3º, 7º e 8º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Provisórios** (RA, art. 786; Lei 9.019, art. 2º): durante a investigação, se a análise **preliminar** indicar dumping ou subsídio, dano ou ameaça e a necessidade de impedi-los no curso da investigação.
+- **Suspensão da exigibilidade** (RA, art. 787; Lei 9.019, art. 3º): até a decisão final, <mark>a critério da CAMEX</mark>, se o importador der **garantia do valor integral** da obrigação e dos encargos, em **depósito em dinheiro ou fiança bancária**.
+  - o <mark>desembaraço depende da garantia</mark> (§ 1º);
+  - a garantia cobre as regras do atraso de tributo federal, **inclusive juros**, desde a vigência dos provisórios (§ 2º);
+  - a RFB disciplina a prestação e a liberação (§ 3º).
+- **Condição para entrar no País** (RA, art. 788): pagar os direitos, provisórios ou definitivos, é condição para introduzir o produto no comércio do País.
+  - **RFB** cobra e restitui, quando em dinheiro (§ 1º);
+  - devidos <mark>na data do registro da DI</mark> (§ 2º);
+  - exigência **de ofício**: **auto de infração** por Auditor-Fiscal, pelo **Decreto 70.235**, em <mark>5 anos do registro da DI</mark> (§ 3º);
+  - não pago: **PGFN**, dívida ativa, prescrição de **5 anos** (§ 4º);
+  - restituição leva junto os **acréscimos e penalidades** prejudicados (§ 5º).
+- **Não pagou na DI:** multa do art. 717, em [[#Bagagem, mercadoria atentatória, fatura comercial, cigarros e antidumping (RA, arts. 713 a 717)]].
+- **Irretroatividade como regra** (RA, art. 789): só sobre bens **despachados para consumo a partir da publicação** do ato, salvo a retroatividade dos Acordos. Na retroatividade, a RFB intima para pagar em <mark>30 dias, sem acréscimos moratórios</mark> (par. ún.).
+- **Retroatividade, segundo o PDF** (p. 31): só os **definitivos**, sobre produtos embarcados até **90 dias antes** dos provisórios e **nunca antes do início da investigação**. O detalhe fica em Comércio Internacional.
+
+> [!quote]- Texto literal: RA, arts. 786 a 789 (Planalto)
+> Art. 786. Poderão ser aplicados direitos provisórios durante a investigação, quando da análise preliminar verificar-se a existência de indícios da prática de dumping ou de concessão de subsídios, e que tais práticas causam dano, ou ameaça de dano, à indústria doméstica, e se julgue necessário impedi-las no curso da investigação (Lei nº 9.019, de 1995, art. 2º, caput).
+>
+> Art. 787. A exigibilidade dos direitos provisórios de que trata o art. 786 poderá ficar suspensa, até decisão final do processo, a critério da Câmara de Comércio Exterior, desde que o importador ofereça garantia equivalente ao valor integral da obrigação e dos demais encargos legais, sob a forma de depósito em dinheiro ou fiança bancária (Lei nº 9.019, de 1995, art. 3º, caput, com a redação dada pela Medida Provisória nº 2.158-35, de 2001, art. 53).
+>
+> § 1º O desembaraço aduaneiro dos bens objeto da aplicação dos direitos provisórios dependerá da prestação da garantia a que se refere este artigo (Lei nº 9.019, de 1995, art. 3º, § 3º).
+>
+> § 2º A garantia deverá assegurar, em todos os casos, a aplicação das mesmas normas que disciplinam a hipótese de atraso no pagamento de tributos federais, inclusive juros, desde a data de vigência dos direitos provisórios (Lei nº 9.019, de 1995, art. 3º, § 1º).
+>
+> § 3º A Secretaria da Receita Federal do Brasil disporá sobre a forma de prestação e liberação da garantia referida neste artigo (Lei nº 9.019, de 1995, art. 3º, § 2º).
+>
+> Art. 788. O cumprimento das obrigações resultantes da aplicação dos direitos antidumping e dos direitos compensatórios, sejam definitivos ou provisórios, será condição para a introdução no comércio do País de produtos objeto de dumping ou de subsídios (Lei nº 9.019, de 1995, art. 7º, caput).
+>
+> § 1º Compete à Secretaria da Receita Federal do Brasil a cobrança e, se for o caso, a restituição dos direitos antidumping e compensatórios, provisórios ou definitivos, quando se tratar de valor em dinheiro (Lei nº 9.019, de 1995, art. 7º, § 1º).
+>
+> § 2º Os direitos antidumping e os direitos compensatórios são devidos na data do registro da declaração de importação (Lei nº 9.019, de 1995, art. 7º, § 2º, com a redação dada pela Lei nº 10.833, de 2003, art. 79).
+>
+> § 3º A exigência de ofício de direitos antidumping ou de direitos compensatórios e decorrentes acréscimos moratórios e penalidades será formalizada em auto de infração lavrado por Auditor-Fiscal da Receita Federal do Brasil, observado o disposto no Decreto nº 70.235, de 1972, e o prazo de cinco anos, contados da data de registro da declaração de importação (Lei nº 9.019, de 1995, art. 7º, § 5º, com a redação dada pela Lei nº 10.833, de 2003, art. 79).
+>
+> § 4º Verificado o inadimplemento da obrigação, a Secretaria da Receita Federal do Brasil encaminhará o débito à Procuradoria-Geral da Fazenda Nacional, para inscrição em Dívida Ativa da União e respectiva cobrança, observado o prazo de prescrição de cinco anos (Lei nº 9.019, de 1995, art. 7º, § 6º, com a redação dada pela Lei nº 10.833, de 2003, art. 79).
+>
+> § 5º A restituição de valores pagos a título de direitos antidumping e de direitos compensatórios, provisórios ou definitivos, enseja a restituição dos acréscimos legais correspondentes e das penalidades pecuniárias, de caráter material, prejudicados pela causa da restituição (Lei nº 9.019, de 1995, art. 7º, § 7º, com a redação dada pela Lei nº 10.833, de 2003, art. 79).
+>
+> Art. 789. Os direitos antidumping ou compensatórios, provisórios ou definitivos, somente serão aplicados sobre bens despachados para consumo a partir da data da publicação do ato que os estabelecer, excetuando-se os casos de retroatividade previstos nos Acordos Antidumping e nos Acordos de Subsídios e Direitos Compensatórios (Lei nº 9.019, de 1995, art. 8º, caput).
+>
+> Parágrafo único. Nos casos de retroatividade, a Secretaria da Receita Federal do Brasil intimará o contribuinte ou responsável para pagar os direitos antidumping ou compensatórios, provisórios ou definitivos, no prazo de trinta dias, sem a incidência de quaisquer acréscimos moratórios (Lei nº 9.019, de 1995, art. 8º, § 1º, com a redação dada pela Lei nº 10.833, de 2003, art. 79).
+
+> [!tip]- Lupa: a vida do direito antidumping na aduana
+> **A ideia em uma frase:** a CAMEX cria, a RFB cobra no registro da DI e a mercadoria só entra paga ou garantida.
+> **Passo a passo:** (1) CAMEX publica o ato → vale para despachos **a partir da publicação** → (2) registro da DI: o direito é **devido** → (3) provisório? o importador pode **garantir** (depósito ou fiança), se a CAMEX deixar, e desembaraça → (4) não pagou nem garantiu → **auto de infração** em até 5 anos da DI, com o rito do PAF → (5) não pagou → dívida ativa, prescrição de 5 anos.
+> **O erro clássico:** contar os 5 anos do fato gerador ou do desembaraço (é do **registro da DI**). Outro: achar que a retroatividade traz juros e multa (é em **30 dias, sem acréscimos**).
+> **Exemplo ilustrativo (sem lastro):** direito provisório de 20% sobre um lote de 100 mil → o importador deposita 20 mil mais a garantia dos encargos e desembaraça; se a investigação terminar sem direito definitivo, o depósito volta.
+
+> [!info]- Ponte
+> - [[#Exigência do crédito no processo aduaneiro: remessa ao PAF (RA, arts. 768 e 769)]]: a mesma lógica do PAF para a exigência de ofício.
+> - [[#Decadência, prescrição e restituição (RA, arts. 752 a 757)]]: os 5 anos dos tributos aduaneiros, para comparar.
+
