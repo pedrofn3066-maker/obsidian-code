@@ -342,8 +342,8 @@
 > > **(D)** Quem exerce atividade remunerada é <mark style="background:#fff88f">segurado obrigatório</mark>; o empresário é contribuinte individual, e, se presta serviço a empresa, a contribuição sai retida pela fonte pagadora. **(A)** obriga ao teto; **(B)** chama de facultativo; **(C)** torna opcional; **(E)** chama de avulso.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Direito Previdenciário#Segurados obrigatórios, filiação e inscrição]] — marcado (tracker `[prova:: N]`; nota em esqueleto)
-> > **Fonte:** resolução própria (Lei 8.213/91, art. 11; Lei 10.666/03, art. 4º); nota em esqueleto
+> > [[P2 - Direito Previdenciário#MEI e quem recolhe pelo contribuinte individual: Q17 FGV 2023 (LC 123/2006, arts. 18-A e 18-C; LC 238/2026; Lei 10.666/2003, arts. 4º e 4º-A)]] · [[P2 - Direito Previdenciário#Contribuinte individual: rural, garimpeiro, religioso, empresários e sócios, eventual, autônomo, cooperados e lista exemplificativa (Lei 8.212/1991, art. 12, V; RPS, art. 9º, V e § 15)]] — marcado (tracker `[prova:: N]`)
+> > **Fonte:** resolução própria, conferida no Planalto (Lei 8.212/91, art. 12, V, "f"; Lei 10.666/03, art. 4º)
 
 ### Q18
 

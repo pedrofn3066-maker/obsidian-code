@@ -542,6 +542,110 @@ status: esqueleto
 
 - **Ponte:** o empregador doméstico **não** é segurado obrigatório por contratar (Q23, distrator B) em [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q23]] · a alíquota de 8,8% do empregador doméstico em [[P2 - Direito Previdenciário#MEI, Simples Nacional (CPP e Anexo IV), Entidades Beneficentes (EBAS) e Empregador Doméstico (LC 123/2006; LC 150/2015; Lei 8.212/1991, art. 24)]].
 
+### Trabalhador avulso: intermediação obrigatória do OGMO ou do sindicato (Lei 8.212/1991, art. 12, VI; RPS, art. 9º, VI)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito (`RPS, art. 9º, VI, "a"`):** quem, **sindicalizado ou não**, presta serviço de natureza urbana ou rural a **diversas empresas** (ou equiparados), **sem vínculo empregatício**, com <mark>intermediação obrigatória</mark> do **OGMO** (Lei 12.815/2013) ou do **sindicato da categoria**.
+  - **Palavra-chave:** intermediação **obrigatória**. Sem ela, quem trabalha para várias empresas sem vínculo é **contribuinte individual**.
+  - **Sem vínculo de emprego:** não há subordinação ao OGMO, ao sindicato nem às empresas tomadoras.
+  - **Portuário:** o **OGMO** fica entre o avulso e o **operador portuário** (recruta, negocia preço e repassa a cota de cada um). **Não portuário:** o **sindicato** faz a intermediação, ainda que o trabalhador **não** seja sindicalizado.
+- **Quem é avulso (`RPS, art. 9º, VI`):**
+  - **Portuários e assemelhados ("a", 1 a 10):** capatazia, estiva, conferência e conserto de carga, vigilância de embarcação e bloco; estiva de mercadorias de qualquer natureza (inclusive carvão e minério); trabalhador em **alvarenga**; **amarrador** de embarcação; **ensacador** de café, cacau, sal e similares; trabalhador na **indústria de extração de sal**; **carregador de bagagem** em porto; **prático de barra** em porto; **guindasteiro**; classificador, movimentador e empacotador de mercadorias em portos.
+  - **Movimentação de mercadorias em geral ("b"; Lei 12.023/2009):** em áreas urbanas ou rurais, com intermediação obrigatória do **sindicato**, por acordo ou convenção coletiva (carga e descarga, ensaque, paletização, ova e desova de vagões, carga e descarga em feiras livres etc.).
+- **Glossário mínimo (`só pelo PDF`, p. 49):** **capatazia** = movimentação de mercadorias **nas instalações do porto** (com aparelhamento portuário); **estiva** = movimentação **nos conveses ou porões** das embarcações (com equipamento de bordo); **bloco** = limpeza e conservação de embarcações e tanques.
+
+> [!quote]- Texto literal: Lei 8.212/1991, art. 12, VI; RPS, art. 9º, VI, "a" e "b" (Planalto, vigente)
+> **Lei 8.212/1991, art. 12**
+> VI - como trabalhador avulso: quem presta, a diversas empresas, sem vínculo empregatício, serviços de natureza urbana ou rural definidos no regulamento;
+>
+> **Decreto 3.048/1999 (RPS), art. 9º**
+> VI - como trabalhador avulso - aquele que: (Redação dada pelo Decreto nº 10.410, de 2020).
+> a) sindicalizado ou não, preste serviço de natureza urbana ou rural a diversas empresas, ou equiparados, sem vínculo empregatício, com intermediação obrigatória do órgão gestor de mão de obra, nos termos do disposto na Lei nº 12.815, de 5 de junho de 2013, ou do sindicato da categoria, assim considerados: (Redação dada pelo Decreto nº 10.410, de 2020).
+> (...)
+> b) exerça atividade de movimentação de mercadorias em geral, nos termos do disposto na Lei nº 12.023, de 27 de agosto de 2009, em áreas urbanas ou rurais, sem vínculo empregatício, com intermediação obrigatória do sindicato da categoria, por meio de acordo ou convenção coletiva de trabalho, nas atividades de: (Redação dada pelo Decreto nº 10.410, de 2020).
+
+- **Ponte:** a inscrição do avulso pelo OGMO ou sindicato está no lote A, em [[P2 - Direito Previdenciário#Inscrição no RGPS: quem inscreve cada segurado, CNIS, inscrição post mortem e dependente (RPS, arts. 18, 19 e 22; Lei 8.213/1991, art. 17)]] · quem recolhe pelo avulso (OGMO × tomadora) em [[P2 - Direito Previdenciário#Arrecadação e recolhimento: trabalhador avulso (OGMO × tomadora), inadimplente × sonegador e mapa de cobrança (Q22 FGV 2023 + 64 questões do PDF 7)]].
+
+### Contribuinte individual: rural, garimpeiro, religioso, empresários e sócios, eventual, autônomo, cooperados e lista exemplificativa (Lei 8.212/1991, art. 12, V; RPS, art. 9º, V e § 15)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Categoria residual:** reúne os antigos **empresário**, **autônomo** e **equiparado a autônomo**, e também quem deixou de cumprir algum requisito das outras categorias (`só pelo PDF`, p. 71).
+- **Hipóteses (`Lei 8.212, art. 12, V`; `RPS, art. 9º, V`):**
+
+| Quem | O detalhe que a banca troca |
+| --- | --- |
+| **Produtor rural pessoa física fora do segurado especial** (Lei, "a") | área **superior a 4 módulos fiscais**; ou, até 4 módulos (ou pesca), **com auxílio de empregados ou por prepostos**; ou quando deixa de cumprir as condições de segurado especial. O PDF (p. 72) detalha: empregados por mais de **120 pessoas/dia no ano civil** ou empregados permanentes (`só pelo PDF`; vem no lote D) |
+| **Garimpeiro** (Lei, "b") | proprietário ou não, permanente ou temporário, direto ou por prepostos, **com ou sem empregados**, ainda que de forma não contínua. **Nunca** é segurado especial; com os requisitos do emprego, é empregado; garimpagem proibida a menor de 18 (`só pelo PDF`, p. 73) |
+| **Ministro de confissão religiosa** e membro de instituto de vida consagrada, congregação ou ordem religiosa (Lei, "c") | o valor pago pela entidade para o **mister religioso ou a subsistência**, independente da natureza e da quantidade do trabalho, **não** é remuneração; continua CI, contribuindo sobre o valor que declarar (`só pelo PDF`, p. 74) |
+| **Brasileiro civil no exterior para organismo internacional** de que o Brasil é membro (Lei, "e") | trabalha **para o organismo**, salvo se coberto por RPPS. Se trabalha **para a União** no organismo, é **empregado** (lote B) |
+| **Empresários e sócios que recebem remuneração pelo trabalho** (Lei, "f"; RPS, "e") | **empresário individual** e titular de EIRELI; **diretor não empregado** (eleito pela assembleia, sem as características do emprego) e **membro do conselho de administração** de S.A.; **sócio de sociedade em nome coletivo**; **sócio solidário, sócio gerente, sócio cotista** e o **administrador não empregado** da limitada |
+| **Associado eleito para direção** de cooperativa, associação ou entidade, e **síndico ou administrador de condomínio** (Lei, "f"; RPS, "i") | **desde que remunerados**. Sem remuneração, o síndico pode ser **facultativo** (`RPS, art. 11, § 1º, II`) |
+| **Eventual** (Lei, "g") | serviço urbano ou rural **em caráter eventual**, a uma ou mais empresas, **sem relação de emprego** (eletricista, pintor, encanador chamados para um serviço) |
+| **Autônomo** (Lei, "h") | atividade econômica **urbana**, **por conta própria**, com fins lucrativos **ou não** (advogado, médico, dentista sem vínculo) |
+| **Magistrado classista ou eleitoral aposentado** (RPS, "m") | aposentado de qualquer regime nomeado juiz temporário da Justiça Eleitoral (o classista da Justiça do Trabalho foi extinto pela EC 24/1999) |
+| **Cooperado** (RPS, "n"; § 15, IV) | de **cooperativa de produção**, com remuneração ajustada ao trabalho; e o associado de **cooperativa de trabalho** que presta serviço a terceiros. Segurado especial organizado em cooperativa **continua** segurado especial (`só pelo PDF`, p. 89) |
+| **MEI** (RPS, "p") | ver o `###` seguinte |
+| **Médicos dos programas federais** (RPS, "q" e "r") | participante do **Mais Médicos** (Lei 12.871/2013), salvo cobertura securitária de organismo internacional ou filiação a regime do país de origem com acordo com o Brasil; médico em formação no **Médicos pelo Brasil** (Lei 13.958/2019) |
+
+- **Detalhes de sócio (`só pelo PDF`, p. 83–84):** o **sócio gerente** tem o trabalho remunerado **presumido**; o **sócio cotista** só é segurado obrigatório se **comprovada a retirada de pró-labore** (sem ela, pode ser facultativo); o **conselheiro fiscal** de S.A. também é CI (este está no `RPS, art. 9º, § 15, V`); a **isenção da cota condominial** do síndico é remuneração indireta; o **dirigente sindical** mantém o enquadramento que tinha antes do mandato.
+- **Lista exemplificativa (`RPS, art. 9º, § 15`):** condutor autônomo de veículo (**taxista**, **motorista de aplicativo**, operador de trator ou colheitadeira) e seu **auxiliar** em automóvel cedido; **ambulante**; cooperado de cooperativa de trabalho; **membro de conselho fiscal** de S.A.; **diarista** (até 2 dias por semana); **notário, tabelião e oficial de registro** admitidos a partir de 21/11/1994, não remunerados pelos cofres públicos; **pequeno feirante** que compra para revender hortifrutigranjeiros; quem **edifica obra de construção civil** (construtor profissional); **médico residente** (Lei 6.932/1981); **pescador** em parceria, meação ou arrendamento em embarcação de **médio ou grande porte**; **incorporador** (Lei 4.591/1964); **bolsista da Fundação Habitacional do Exército**; **árbitro** e auxiliares (Lei 9.615/1998); **membro de conselho tutelar remunerado**; **interventor, liquidante, administrador especial e diretor fiscal** de instituição financeira; **transportador autônomo de cargas** e seu auxiliar; **repentista**; **artesão**.
+
+> [!quote]- Texto literal: Lei 8.212/1991, art. 12, V, "a" a "h" (Planalto, vigente)
+> V - como contribuinte individual: (Redação dada pela Lei nº 9.876, de 1999). (Vide ADIN 4395)
+> a) a pessoa física, proprietária ou não, que explora atividade agropecuária, a qualquer título, em caráter permanente ou temporário, em área superior a 4 (quatro) módulos fiscais; ou, quando em área igual ou inferior a 4 (quatro) módulos fiscais ou atividade pesqueira, com auxílio de empregados ou por intermédio de prepostos; ou ainda nas hipóteses dos §§ 10 e 11 deste artigo;
+> b) a pessoa física, proprietária ou não, que explora atividade de extração mineral - garimpo, em caráter permanente ou temporário, diretamente ou por intermédio de prepostos, com ou sem o auxílio de empregados, utilizados a qualquer título, ainda que de forma não contínua; (Redação dada pela Lei nº 9.876, de 1999).
+> c) o ministro de confissão religiosa e o membro de instituto de vida consagrada, de congregação ou de ordem religiosa; (Redação dada pela Lei nº 10.403, de 2002).
+> d) revogada; (Redação dada pela Lei nº 9.876, de 1999).
+> e) o brasileiro civil que trabalha no exterior para organismo oficial internacional do qual o Brasil é membro efetivo, ainda que lá domiciliado e contratado, salvo quando coberto por regime próprio de previdência social; (Redação dada pela Lei nº 9.876, de 1999).
+> f) o titular de firma individual urbana ou rural, o diretor não empregado e o membro de conselho de administração de sociedade anônima, o sócio solidário, o sócio de indústria, o sócio gerente e o sócio cotista que recebam remuneração decorrente de seu trabalho em empresa urbana ou rural, e o associado eleito para cargo de direção em cooperativa, associação ou entidade de qualquer natureza ou finalidade, bem como o síndico ou administrador eleito para exercer atividade de direção condominial, desde que recebam remuneração; (Incluído pela Lei nº 9.876, de 1999).
+> g) quem presta serviço de natureza urbana ou rural, em caráter eventual, a uma ou mais empresas, sem relação de emprego; (Incluído pela Lei nº 9.876, de 1999).
+> h) a pessoa física que exerce, por conta própria, atividade econômica de natureza urbana, com fins lucrativos ou não; (Incluído pela Lei nº 9.876, de 1999).
+
+> [!tip]- Lupa didática — empregado × avulso × contribuinte individual em 3 perguntas
+> **Ideia em uma frase:** **subordinação** puxa para **empregado**; **intermediação obrigatória** (OGMO/sindicato) puxa para **avulso**; **conta própria ou eventualidade** puxa para **contribuinte individual**.
+>
+> 1. Há **subordinação**, não eventualidade e remuneração com uma empresa? → **empregado** (mesmo que seja médico, garimpeiro ou diretor).
+> 2. Não há vínculo, mas o trabalho a várias empresas passa **obrigatoriamente** pelo **OGMO ou sindicato**? → **avulso**.
+> 3. Trabalha **por conta própria**, **eventualmente**, ou é **empresário/sócio remunerado**? → **contribuinte individual**.
+>
+> **Pares que a banca inverte:** diretor **empregado** (empregado) × diretor **não empregado** (CI); brasileiro civil **para a União** no organismo (empregado) × **para o organismo** (CI); escrevente de cartório (empregado) × **notário titular** (CI); síndico **remunerado** (CI) × **não remunerado** (facultativo); cozinheira **3 dias** (doméstica) × **2 dias** (CI).
+
+- **Ponte:** a alíquota do CI (20% × 11% × 5%) em [[P2 - Direito Previdenciário#Contribuição previdenciária dos segurados: tabela progressiva, contribuinte individual (11% × 20% × 5%), facultativo, segurado especial e cláusula de arrependimento (Lei 8.212/1991, arts. 20, 21 e 25; EC 103/2019)]] · o diretor empregado em [[P2 - Direito Previdenciário#Segurado empregado: conceito e hipóteses típicas (Lei 8.212/1991, art. 12, I; RPS, art. 9º, I e § 2º)]].
+
+### MEI e quem recolhe pelo contribuinte individual: Q17 FGV 2023 (LC 123/2006, arts. 18-A e 18-C; LC 238/2026; Lei 10.666/2003, arts. 4º e 4º-A)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Eixo da Q17 (AFRFB 2023 FGV, gab. D):** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q17]] — Humberto, **empresário**, exerce **atividade remunerada**, logo é <mark>segurado obrigatório</mark> (contribuinte individual), e, **conforme a forma de atuação**, a contribuição pode ser de responsabilidade da **fonte pagadora**. Distratores: (A) recolher **necessariamente sobre o teto**; (B) ser **facultativo** por não ter vínculo; (C) recolhimento **opcional**; (E) ser **avulso**.
+- **Quem recolhe pelo CI (`Lei 10.666/2003, art. 4º`):** a **empresa** é obrigada a **arrecadar** a contribuição do CI a seu serviço, **descontando-a da remuneração**, e a recolhê-la com a sua até o <mark>dia 20 do mês seguinte</mark> (dia útil anterior se não houver expediente bancário). A **cooperativa de trabalho** faz o mesmo com os cooperados (§ 1º), e a cooperativa e a PJ inscrevem os contratados ainda não inscritos (§ 2º).
+  - **Não há desconto (§ 3º)** quando o CI é contratado por **outro CI equiparado a empresa**, por **produtor rural pessoa física** ou por **missão diplomática/repartição consular**, nem para o **brasileiro civil em organismo internacional**. Nesses casos, e quando trabalha para pessoa física, o próprio CI recolhe.
+  - ⚠️ **Fora do PDF — transportador autônomo de cargas (`Lei 10.666, art. 4º-A`, incluído pela `Lei 15.485/2026`):** o **TAC** inscrito e regular no RNTRC pode **optar** pelo recolhimento direto da própria contribuição, inclusive quando presta serviço a PJ. Validada e comunicada a opção, fica afastada a responsabilidade da contratante pelo desconto (§§ 1º e 2º), mas não pelas contribuições próprias dela (§ 3º).
+- **MEI (`LC 123, art. 18-A, § 1º`; `RPS, art. 9º, V, "p"`):** empresário individual (CC, art. 966) ou empreendedor das atividades rurais da lei, **optante pelo Simples**, com receita bruta no ano anterior até o limite, que **recolhe em valores fixos mensais**. É **contribuinte individual**.
+  - ⚠️ **Limite e empregados mudaram (`LC 238/2026`, DOU 21/10/2026; o PDF traz o regime anterior):**
+
+| Período | Receita bruta anual | Empregados (art. 18-C) |
+| --- | --- | --- |
+| até 31/12/2026 | <mark>R$ 81.000</mark> | **1**, com 1 salário mínimo ou o piso |
+| 2027 | <mark>R$ 110.000</mark> (`LC 238, art. 2º`) | **até 2**, com 1 salário mínimo ou o piso (efeitos em 1º/1/2027) |
+| a partir de 1º/1/2028 | <mark>R$ 140.000</mark> (`LC 123, art. 18-A, § 1º`, redação da LC 238) | até 2 |
+
+  - **Vedações vigentes (`LC 123, art. 18-A, § 4º`):** não pode ser MEI quem tem atividade tributada nos **Anexos V ou VI** (salvo atividade isolada autorizada pelo CGSN), **mais de um estabelecimento**, **participação em outra empresa** como titular, sócio ou administrador, ou é constituído como **startup**.
+  - ⚠️ **Divergências do PDF (p. 89–90):** o PDF diz "Anexos **IV ou V**"; a redação vigente (LC 147/2014) diz "**V ou VI**". O PDF também põe a **contratação de empregado** entre as vedações; esse inciso foi **revogado** pela LC 155/2016, e a regra do empregado está hoje no art. 18-C. E não traz a vedação da **startup** (LC 167/2019).
+
+> [!quote]- Texto literal: Lei 10.666/2003, arts. 4º (caput e § 3º) e 4º-A (caput); LC 238/2026, arts. 2º e 10 (Planalto, vigente)
+> **Lei 10.666/2003**
+> Art. 4º Fica a empresa obrigada a arrecadar a contribuição do segurado contribuinte individual a seu serviço, descontando-a da respectiva remuneração, e a recolher o valor arrecadado juntamente com a contribuição a seu cargo até o dia 20 (vinte) do mês seguinte ao da competência, ou até o dia útil imediatamente anterior se não houver expediente bancário naquele dia.
+> (...)
+> § 3º O disposto neste artigo não se aplica ao contribuinte individual, quando contratado por outro contribuinte individual equiparado a empresa ou por produtor rural pessoa física ou por missão diplomática e repartição consular de carreira estrangeiras, e nem ao brasileiro civil que trabalha no exterior para organismo oficial internacional do qual o Brasil é membro efetivo.
+> Art. 4º-A. O Transportador Autônomo de Cargas (TAC), inscrito e regular no Registro Nacional de Transportadores Rodoviários de Cargas (RNTRC), poderá optar pelo recolhimento direto da contribuição previdenciária por ele devida ao Regime Geral de Previdência Social (RGPS), na qualidade de segurado contribuinte individual, inclusive nas hipóteses em que prestar serviço a pessoa jurídica. (Incluído pela Lei nº 15.485, de 2026)
+>
+> **LC 238/2026**
+> Art. 2º Para o ano-calendário de 2027, o limite de receita bruta anual previsto no art. 18-A, § 1º, da Lei Complementar nº 123, de 14 de dezembro de 2006 (Lei do Simples Nacional), será de R$ 110.000,00 (cento e dez mil reais).
+> Art. 10. Esta Lei Complementar entra em vigor na data de sua publicação e produz efeitos a partir de:
+> I - 1º de janeiro de 2028, quanto às alterações promovidas no art. 18-A, §§ 1º e 2º, da Lei Complementar nº 123, de 14 de dezembro de 2006 (Lei do Simples Nacional); e
+> II - 1º de janeiro de 2027, quanto aos demais dispositivos.
+
+- **Ponte:** o valor fixo mensal do MEI (5% do salário mínimo) e o Anexo IV em [[P2 - Direito Previdenciário#MEI, Simples Nacional (CPP e Anexo IV), Entidades Beneficentes (EBAS) e Empregador Doméstico (LC 123/2006; LC 150/2015; Lei 8.212/1991, art. 24)]] · os prazos de recolhimento em [[P2 - Direito Previdenciário#Prazos de recolhimento, antecipação × prorrogação, recolhimento trimestral e valor mínimo (Lei 8.212/1991, art. 30; Lei 14.438/2022)]].
+
 ## Empresa e empregador doméstico
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 3]
 - Ficha RFB/FGV (`parcial`): [[05 - Empresa, Empregador Doméstico e Financiamento da Seguridade Social (GILRAT, FAP, CPRB, EBAS)]]
