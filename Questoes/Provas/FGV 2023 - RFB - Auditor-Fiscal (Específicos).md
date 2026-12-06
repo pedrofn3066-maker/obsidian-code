@@ -442,8 +442,8 @@
 > > **(B)** Cabe ao empregador <mark style="background:#fff88f">informar à previdência os vínculos e as remunerações</mark> (art. 32 da Lei 8.212/91). **(A)** põe o recolhimento no empregado; **(C)** tira a fiscalização da RFB; **(D)** exige ação judicial; **(E)** faz a falta do patrão prejudicar a aposentadoria.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Direito Previdenciário#Arrecadação e recolhimento das contribuições]] — marcado (tracker `[prova:: N]`; nota em esqueleto)
-> > **Fonte:** resolução própria (Lei 8.212/91, arts. 30 e 32; Lei 8.213/91, art. 34); nota em esqueleto
+> > [[P2 - Direito Previdenciário#Obrigações acessórias previdenciárias: folha, GFIP/eSocial, contabilidade, CAT, LTCAT/PPP, Municípios e Cartórios (Lei 8.212/1991, arts. 32 e 33; RPS, arts. 225 e 232)]] · [[P2 - Direito Previdenciário#Arrecadação e recolhimento: trabalhador avulso (OGMO × tomadora), inadimplente × sonegador e mapa de cobrança (Q22 FGV 2023 + 64 questões do PDF 7)]] — coberto na Nota 07 (`fichado` em 06/12/2026)
+> > **Fonte:** Nota 07 de [[P2 - Direito Previdenciário]] (`Lei 8.212/91`, arts. 30 e 32 `só pelo PDF`; `Lei 8.213/91`, art. 34)
 
 ### Q23
 

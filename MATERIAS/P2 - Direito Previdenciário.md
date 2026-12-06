@@ -332,7 +332,239 @@ status: esqueleto
 
 ## Arrecadação e recolhimento das contribuições
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-- Ficha RFB/FGV (`nao-lido`): [[07 - Arrecadação, Recolhimento, Retenção de 11% e Responsabilidade Solidária]]
+- Ficha RFB/FGV (`fichado`): [[07 - Arrecadação, Recolhimento, Retenção de 11% e Responsabilidade Solidária]]
+
+### Arrecadação e recolhimento: obrigações das empresas, sub-rogação rural e demais contribuintes (Lei 8.212/1991, art. 30; RPS, art. 216)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Obrigações da empresa ou equiparada (`Lei 8.212/1991, art. 30, I` e `RPS, art. 216, I`, `só pelo PDF`):**
+  - **Descontar e recolher dos segurados a seu serviço:** obrigada a arrecadar a contribuição do **segurado empregado**, do **trabalhador avulso** e do **contribuinte individual** a seu serviço (inclusive se optante pelo **Simples Nacional** ou entidade **imune**), descontando-a da respectiva remuneração — e recolher junto com a contribuição patronal sobre as remunerações **pagas, devidas ou creditadas**, a qualquer título, <mark>inclusive adiantamentos decorrentes de reajuste salarial, acordo ou convenção coletiva</mark>.
+  - **Presunção legal de desconto oportuno:** o desconto de contribuição e de consignação legalmente autorizadas **sempre se presume feito oportuna e regularmente** pela empresa, <mark>não lhe sendo lícito alegar omissão para se eximir do recolhimento</mark> (responde diretamente pelo que deixou de reter ou arrecadou em desacordo).
+  - **Vedação ao parcelamento (`Lei 10.522/2002, art. 14, I` `só pelo PDF`; antigo art. 244, § 1º do RPS revogado pelo Decreto 10.410/2020, mas vedação mantida):** <mark>não podem ser parceladas</mark> as contribuições **descontadas** dos segurados (empregado, doméstico, avulso e contribuinte individual), as decorrentes de **sub-rogação rural** e as **importâncias retidas** (11% / 3,5%).
+  - **Gorjetas cobradas na conta de consumo (`só pelo PDF`):** devem constar na nota fiscal; o empregador pode reter na fonte para custear encargos sociais/previdenciários/trabalhistas até **20%** (empresa em regime tributário federal diferenciado, ex.: Simples Nacional) ou **33%** (demais empresas), revertendo o restante integralmente ao empregado. Se entregue diretamente pelo consumidor, critérios em ACT/CCT (retenção facultada nos mesmos limites).
+  - **Retenção na cessão de mão de obra ou empreitada (visão geral; aprofundado no Lote B):** a contratante retém **11%** (ou **3,5%** se a prestadora recolher **CPRB** com desoneração da folha) do valor bruto da NF/fatura/recibo e recolhe **em nome da empresa contratada**.
+  - **Faturamento e lucro (COFINS e CSLL):** recolhidos na forma e prazos da legislação tributária federal.
+  - **Dirigente sindical:** tanto a **empresa** que remunera empregado licenciado para mandato sindical quanto a **entidade sindical** que remunera dirigente que mantém qualidade de empregado licenciado ou avulso devem arrecadar e recolher até o dia 20 do mês seguinte.
+- **Produção rural — sub-rogação × recolhimento próprio (`Lei 8.212/1991, art. 30, III` `só pelo PDF`):**
+  - **Sub-rogação (regra):** a **empresa adquirente, consumidora ou consignatária**, a **cooperativa**, ou a **PF não produtora rural que compra para revender no varejo a consumidor PF** (ex.: feirante não produtor) ficam **sub-rogadas** e obrigadas a arrecadar e recolher a contribuição do **produtor rural PF** e do **segurado especial** sobre a receita bruta da comercialização, <mark>independentemente de a operação ter sido realizada diretamente com o produtor ou por intermediário PF</mark> (⚠️ pegadinha AFRFB: dizer *"somente quando realizada diretamente com o produtor"* é **ERRADO**). A adquirente/cooperativa deve fornecer ao segurado especial cópia do documento fiscal de entrada; se o segurado especial comercializou no ano anterior *exclusivamente* com empresa/consignatária/cooperativa, o grupo familiar deve comunicar à Previdência Social.
+  - **Recolhimento pelo próprio produtor rural PF ou segurado especial (alíquota 1,3% `só pelo PDF`):** quando comercializam sua produção: (1) com adquirente domiciliado no **exterior**; (2) diretamente, no **varejo, a consumidor PF**; (3) a outro **produtor rural PF**; ou (4) a outro **segurado especial**. O segurado especial que contrata trabalhadores (até **120 pessoas/dia no ano civil**) também recolhe sobre receitas acessórias permitidas (artesanato, atividade artística, turismo rural no imóvel) e sobre a contribuição descontada dos trabalhadores a seu serviço.
+  - **Produtor rural PJ:** recolhe sobre a receita bruta da comercialização (substituindo patronal sobre empregados e avulsos, e contribuições sobre faturamento/lucro `só pelo PDF`), **mas** ao contratar **contribuinte individual** paga as mesmas contribuições das demais empresas.
+- **Obrigações dos demais contribuintes (`só pelo PDF`):**
+  - **Empregador doméstico:** arrecada do empregado doméstico e recolhe junto com a parcela patronal até o dia 20 do mês seguinte (`Lei 14.438/2022`). ⚠️ **Licença-maternidade (STF):** como o STF decidiu ser inconstitucional a contribuição patronal sobre o **salário-maternidade**, o empregador doméstico está **desobrigado** da arrecadação e do recolhimento durante a licença-maternidade da empregada doméstica.
+  - **Contribuinte individual (CI):**
+    - Se presta serviço a **empresa ou equiparada** → a **empresa** desconta e recolhe até o dia 20. Se o CI prestar serviço no mesmo mês a **mais de uma empresa** e a soma superar o teto do salário de contribuição, **cabe ao próprio CI comprovar** às empresas subsequentes os valores já descontados.
+    - Se atua **por conta própria** ou presta serviço a **PF**, **outro CI**, **produtor rural PF**, **missão diplomática / repartição consular estrangeira**, ou é **brasileiro civil no exterior para organismo oficial internacional** do qual o Brasil é membro efetivo → o **próprio CI** recolhe até o dia 15 (**missão diplomática está excluída da obrigação de arrecadar**).
+  - **Segurado facultativo:** recolhe por iniciativa própria até o dia 15.
+
+> [!tip] Lupa didática — Quem recolhe pelo Contribuinte Individual e pelo Produtor Rural/Segurado Especial?
+> **Ideia em uma frase:** se do outro lado está uma **empresa/cooperativa no Brasil**, ela retém e recolhe até o **dia 20**; se não há empresa obrigada (PF, exterior, missão diplomática), o **próprio segurado** recolhe.
+>
+> **Passo a passo para não errar em caso prático:**
+> 1. **Contribuinte Individual:** prestou serviço a **empresa** (mesmo Simples ou imune)? → **Empresa desconta e recolhe até dia 20**. Trabalhou por conta própria ou para PF / outro CI / PRPF / **missão diplomática** / organismo internacional no exterior? → **Próprio CI recolhe até dia 15**.
+> 2. **Produtor Rural PF / Segurado Especial:** vendeu para **PJ**, **cooperativa** ou **PF feirante** (direto ou via intermediário PF)? → **Sub-rogação do adquirente (dia 20)**. Vendeu para o **exterior**, no **varejo a consumidor PF**, para **outro PRPF** ou **outro segurado especial**? → **Próprio produtor recolhe (dia 20 pós-Lei 14.438/2022)**.
+>
+> **Erro clássico:** exigir que a **missão diplomática** desconte do CI (ela é excluída!) ou restringir a sub-rogação rural apenas a operações *diretas* sem intermediário PF.
+
+- **Ponte:** [[P2 - Direito Previdenciário#Segurados obrigatórios, filiação e inscrição]] · [[P2 - Direito Previdenciário#Empresa e empregador doméstico]] · [[P2 - Direito Tributário#Art. 151 atualizado (LC 236/2026), parcelamento e depósito]]
+
+### Prazos de recolhimento, antecipação × prorrogação, recolhimento trimestral e valor mínimo (Lei 8.212/1991, art. 30; Lei 14.438/2022)
+- [ ] status [dom:: 0] [peso:: 2]
+
+| Prazo de vencimento | Quem / quais contribuições | Dia não útil (sem expediente bancário) |
+|---|---|---|
+| **Até dia 15 do mês seguinte** | **Segurado facultativo** e **Contribuinte individual** (quando recolhem por iniciativa própria) | <mark>PRORROGA</mark> para o dia útil subsequente (**únicos casos de prorrogação!**) |
+| **Até dia 20 do mês seguinte** | **Empresas** (patronal + descontadas de empregado, avulso e CI), **retenção de 11% / 3,5%**, **sub-rogação rural**, **MEI** (3% patronal + descontada do empregado), **5% patrocínio/transmissão futebol**, e — após a **`Lei 14.438/2022`** — também **Empregador doméstico** e **Segurado especial** (antes era dia 7!) | <mark>ANTECIPA</mark> para o dia útil imediatamente anterior |
+| **Até 20 de dezembro** | **13º salário** (gratificação natalina): desconto devido **no pagamento ou crédito da última parcela**, calculado **em separado** (`RPS, art. 216, § 1º` `só pelo PDF`). **Exceção — rescisão contratual:** vence até o **dia 20 do mês seguinte ao da rescisão** (também computado em separado) | <mark>ANTECIPA</mark> para o dia útil imediatamente anterior |
+| **Até 2 dias úteis após o evento** | **5% sobre receita bruta de espetáculos desportivos** da associação desportiva com equipe de futebol profissional (em território nacional, inclusive jogos internacionais) | Sempre cai em dia útil |
+
+- **Recolhimento trimestral (`só pelo PDF`):** facultado ao **contribuinte individual** (somente por conta própria) e ao **segurado facultativo** cujo salário de contribuição seja **igual a 1 salário mínimo**; vence no **dia 15 do mês seguinte ao de cada trimestre civil** — e **prorroga** para o dia útil subsequente se não houver expediente bancário.
+- **Valor mínimo para recolhimento (`só pelo PDF` — citado no PDF pela `IN RFB 971/2009, art. 398`, hoje substituída pela `IN RFB 2.110/2022`):** vedado recolher documento de arrecadação com valor inferior a **R$ 10,00**; o saldo deve ser acumulado nas competências seguintes até atingir o mínimo, sujeitando-se aos acréscimos legais a partir da competência em que for alcançado.
+
+> [!tip] Lupa didática — Antecipação × Prorrogação nos prazos previdenciários
+> **Ideia em uma frase:** **dia 15 PRORROGA** (só facultativo e CI por conta própria); **dia 20 ANTECIPA** (todo o resto, inclusive doméstico, segurado especial e 13º).
+>
+> **Passo a passo para responder sem cair em pegadinha:**
+> 1. Perguntou se a regra geral para dia sem expediente bancário é "dia útil posterior"? → **ERRADO** (ESAF ATRFB 2009): só prorroga para o **dia 15**; no **dia 20**, **antecipa**!
+> 2. Perguntou prazo do **empregador doméstico** ou do **segurado especial**? → após a **`Lei 14.438/2022`**, passou do dia 7 para o **dia 20** (e **antecipa**).
+> 3. Perguntou quando incide o desconto do **13º salário**? → somente na **última parcela** (nunca "a cada parcela"), calculado em separado, com vencimento em **20/dez** (ou dia 20 do mês seguinte na rescisão).
+>
+> **Erro clássico:** achar que o contribuinte individual que presta serviço a empresa recolhe até o dia 15 (quem recolhe é a **empresa**, até o **dia 20**, com antecipação!) ou ainda marcar **dia 7** para empregador doméstico em prova pós-2022.
+
+- **Ponte:** [[P2 - Direito Previdenciário#Arrecadação e recolhimento: obrigações das empresas, sub-rogação rural e demais contribuintes (Lei 8.212/1991, art. 30; RPS, art. 216)]]
+
+### Recolhimento fora do prazo: juros Selic, multa de mora, multa de ofício (pós-Lei 14.689/2023), agravamento e reduções (Lei 9.430/1996, arts. 44 e 61; RPS, art. 289)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Responsabilidade pessoal do dirigente público (`RPS, art. 289` `só pelo PDF` — CESPE STJ 2015):** o dirigente de órgão ou entidade da administração federal, estadual, distrital ou municipal **responde pessoalmente** pela multa aplicada por infração ao Regulamento, sendo obrigatório o **desconto em folha de pagamento**, mediante requisição, a partir do primeiro pagamento seguinte.
+- **Juros de mora (`Lei 9.430/1996, art. 61, § 3º`):** equivalentes à **taxa SELIC** acumulada mensalmente, calculados a partir do **1º dia do mês subsequente ao do vencimento** até o último dia do mês anterior ao pagamento, somados a **1% no mês do pagamento**.
+  - ⚠️ **Sem juros no mês do vencimento:** pagamento em atraso dentro do próprio mês de vencimento sofre **apenas multa de mora** (não incide atualização monetária separada da Selic — CESPE INSS 2015).
+- **Multa de mora (`Lei 9.430/1996, art. 61, caput e §§ 1º–2º`):** para pagamento espontâneo ou de débito declarado em atraso: **0,33% por dia de atraso**, a partir do 1º dia subsequente ao vencimento até o efetivo pagamento, <mark>limitada a 20%</mark> (atinge o teto a partir do **61º dia** de atraso).
+- **Multa de ofício (`Lei 9.430/1996, art. 44`, redação vigente pós-`Lei 14.689/2023`):** aplicada pela RFB em lançamento de ofício (falta de pagamento/recolhimento, falta de declaração ou declaração inexata):
+
+| Hipótese de multa de ofício (`Lei 9.430/1996, art. 44`) | Percentual base | Agravada (+50% — art. 44, § 2º) |
+|---|---|---|
+| Regra geral (art. 44, I) | **75%** | **112,5%** |
+| Qualificada — sonegação, fraude ou conluio (`Lei 4.502/64`, arts. 71–73; art. 44, § 1º, VI — **`Lei 14.689/2023`**) | <mark>100%</mark> | **150%** |
+| Qualificada com **reincidência em 2 anos** (art. 44, § 1º, VII e § 1º-A — **`Lei 14.689/2023`**) | <mark>150%</mark> | **225%** |
+
+- ⚠️ **Divergência do PDF 7 (`p. 31–32`) × `Lei 9.430/1996` vigente:** o PDF 7 ainda descreve a redação anterior à **Lei 14.689/2023**, afirmando que a multa de 75% dobra diretamente para **150%** (e agravada 225%) em evidente intuito de fraude ou compensação indevida com falsidade. **Na redação vigente** (art. 44, §§ 1º e 1º-A, conferida no HTML local do Planalto), sonegação/fraude/conluio elevam para **100%**, e **150%** só cabe na **reincidência no prazo de 2 anos** contado do lançamento anterior! Além disso, o **§ 1º-C** afasta a qualificação quando: (I) não restar configurada, individualizada e comprovada a conduta dolosa; ou (II) houver sentença penal de absolvição com apreciação de mérito.
+- **Agravamento (+50% — `Lei 9.430/1996, art. 44, § 2º`):** aumenta os percentuais de metade em caso de não atendimento, no prazo marcado, de intimação para: (I) prestar esclarecimentos; (II) apresentar arquivos/sistemas digitais (`Lei 8.218/1991`, arts. 11–13); ou (III) apresentar documentação técnica (`art. 38`).
+- **Reduções da multa de ofício (`Lei 8.218/1991, art. 6º`, remetido pelo `art. 44, § 3º` — `só pelo PDF`):**
+  - **50%** (pagamento/compensação) ou **40%** (pedido de parcelamento) em **30 dias** da notificação do lançamento.
+  - **30%** (pagamento/compensação) ou **20%** (pedido de parcelamento) em **30 dias** da notificação da decisão administrativa de **1ª instância** — ou no caso de provimento ao **recurso de ofício** da DRJ.
+  - Rescisão do parcelamento por descumprimento restabelece a multa proporcionalmente ao valor da receita não satisfeita que exceder o obtido com a garantia.
+- **Ponte:** [[P2 - Legislação Aduaneira#Acréscimos legais: multa de mora, multa de ofício e juros (RA, arts. 746 a 750; Lei 9.430/1996, arts. 44, 61 e 63)]] · [[P2 - Legislação Tributária Federal#IOF: obrigações acessórias, acréscimos, multas e apreensão do ouro (RIOF, arts. 41 a 58; Lei 9.430/1996, art. 44; Lei 8.218/1991, art. 6º)]]
+
+> [!quote]- Texto literal — Lei 9.430/1996, arts. 44 (caput, I, §§ 1º, 1º-A, 1º-C e 2º) e 61 (Planalto local)
+> Art. 44. Nos casos de lançamento de ofício, serão aplicadas as seguintes multas: (Vide Lei nº 10.892, de 2004) (Redação dada pela Lei nº 11.488, de 2007)
+> I - de 75% (setenta e cinco por cento) sobre a totalidade ou diferença de imposto ou contribuição nos casos de falta de pagamento ou recolhimento, de falta de declaração e nos de declaração inexata; (Vide Lei nº 10.892, de 2004) (Redação dada pela Lei nº 11.488, de 2007)
+> § 1º O percentual de multa de que trata o inciso I do caput deste artigo será majorado nos casos previstos nos arts. 71, 72 e 73 da Lei nº 4.502, de 30 de novembro de 1964, independentemente de outras penalidades administrativas ou criminais cabíveis, e passará a ser de: (Redação dada pela Lei nº 14.689, de 2023)
+> VI – 100% (cem por cento) sobre a totalidade ou a diferença de imposto ou de contribuição objeto do lançamento de ofício; (Incluído pela Lei nº 14.689, de 2023)
+> VII – 150% (cento e cinquenta por cento) sobre a totalidade ou a diferença de imposto ou de contribuição objeto do lançamento de ofício, nos casos em que verificada a reincidência do sujeito passivo. (Incluído pela Lei nº 14.689, de 2023)
+> § 1º-A. Verifica-se a reincidência prevista no inciso VII do § 1º deste artigo quando, no prazo de 2 (dois) anos, contado do ato de lançamento em que tiver sido imputada a ação ou omissão tipificada nos arts. 71, 72 e 73 da Lei nº 4.502, de 30 de novembro de 1964, ficar comprovado que o sujeito passivo incorreu novamente em qualquer uma dessas ações ou omissões. (Incluído pela Lei nº 14.689, de 2023)
+> § 1º-C. A qualificação da multa prevista no § 1º deste artigo não se aplica quando: (Incluído pela Lei nº 14.689, de 2023)
+> I – não restar configurada, individualizada e comprovada a conduta dolosa a que se referem os arts. 71, 72 e 73 da Lei nº 4.502, de 30 de novembro de 1964; (Incluído pela Lei nº 14.689, de 2023)
+> II – houver sentença penal de absolvição com apreciação de mérito em processo do qual decorra imputação criminal do sujeito passivo; e (Incluído pela Lei nº 14.689, de 2023)
+> § 2o Os percentuais de multa a que se referem o inciso I do caput e o § 1o deste artigo serão aumentados de metade, nos casos de não atendimento pela sujeito passivo, no prazo marcado, de intimação para: (Redação dada pela Lei nº 11.488, de 2007)
+> I - prestar esclarecimentos; (Redação dada pela Lei nº 11.488, de 2007)
+> II - apresentar os arquivos ou sistemas de que tratam os arts. 11 a 13 da Lei no 8.218, de 29 de agosto de 1991; (Redação dada pela Lei nº 11.488, de 2007)
+> III - apresentar a documentação técnica de que trata o art. 38 desta Lei. (Redação dada pela Lei nº 11.488, de 2007)
+>
+> Art. 61. Os débitos para com a União, decorrentes de tributos e contribuições administrados pela Secretaria da Receita Federal, cujos fatos geradores ocorrerem a partir de 1º de janeiro de 1997, não pagos nos prazos previstos na legislação específica, serão acrescidos de multa de mora, calculada à taxa de trinta e três centésimos por cento, por dia de atraso. (Vide Decreto nº 7.212, de 2010)
+> § 1º A multa de que trata este artigo será calculada a partir do primeiro dia subseqüente ao do vencimento do prazo previsto para o pagamento do tributo ou da contribuição até o dia em que ocorrer o seu pagamento.
+> § 2º O percentual de multa a ser aplicado fica limitado a vinte por cento.
+> § 3º Sobre os débitos a que se refere este artigo incidirão juros de mora calculados à taxa a que se refere o § 3º do art. 5º, a partir do primeiro dia do mês subseqüente ao vencimento do prazo até o mês anterior ao do pagamento e de um por cento no mês de pagamento. (Vide Medida Provisória nº 1.725, de 1998) (Vide Lei nº 9.716, de 1998)
+
+### Obrigações acessórias previdenciárias: folha, GFIP/eSocial, contabilidade, CAT, LTCAT/PPP, Municípios e Cartórios (Lei 8.212/1991, arts. 32 e 33; RPS, arts. 225 e 232)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Eixo da Q22 (AFRFB 2023 FGV, gab. B):** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q22]] — cabe ao **empregador** informar à Previdência Social o vínculo empregatício e as remunerações (`Lei 8.212/1991, art. 32` `só pelo PDF`); falhas de recolhimento do empregador **não** afastam o direito do empregado à aposentadoria nem dispensam a atuação fiscalizatória da RFB.
+- **Folha de pagamento (`Lei 8.212/1991, art. 32, I`; `RPS, art. 225, I e § 9º` `só pelo PDF`):**
+  - Preparada **mensalmente**, de forma coletiva, **por estabelecimento, por obra de construção civil e por tomador de serviços**, abrangendo **todos os segurados a seu serviço** (empregados, avulsos, contribuintes individuais — ⚠️ nunca só empregados nem só sócios; não pode ser substituída por Livro Caixa nem feita em "qualquer padrão").
+  - **Uma via da folha e recibos em cada estabelecimento e obra** (⚠️ pegadinha TRE-PE: **não** basta manter centralizada na sede!).
+  - Deve discriminar nome/cargo/serviço, agrupar por categoria, destacar seguradas em salário-maternidade, separar parcelas integrantes e não integrantes + descontos legais, e indicar quotas de salário-família.
+  - **Códigos/abreviaturas das rubricas (`RPS, art. 225, § 14`):** ficam à disposição da fiscalização, mas **não precisam obedecer a padrão determinado pela RFB**.
+  - **Trabalhador portuário avulso:** **OGMO** elabora folha **por navio** e consolida mensalmente por operador portuário e por trabalhador (com resumo acumulado de férias, 13º e retenções para observar o teto).
+  - **Comprovante ao contribuinte individual (`RPS, art. 216, XII e § 21`):** empresa deve fornecer comprovante contendo identificação, remuneração, desconto, inscrição no INSS e **compromisso de inclusão em GFIP e recolhimento**.
+- **GFIP e eSocial (`só pelo PDF`):**
+  - Apresentada mensalmente com dados cadastrais, fatos geradores e informações de interesse do INSS e da RFB (em substituição progressiva pelo **eSocial**).
+  - **3 finalidades centrais:** (1) base de cálculo das contribuições arrecadadas pela RFB; (2) <mark>termo de confissão de dívida</mark> (instrumento hábil e suficiente para exigência do crédito e inscrição direta em dívida ativa se não recolhido/parcelado); (3) base de dados para cálculo e concessão de benefícios.
+  - **Sem movimento:** transmite-se na **1ª competência** sem fatos geradores, ficando dispensada de novas entregas até voltar a haver fato gerador. A falta de entrega **impede CND**.
+  - **Quem entrega:** **CI** só se tiver segurados a seu serviço; **segurado especial** só se contratar trabalhador rural por pequeno prazo; **facultativo** é dispensado; **órgãos públicos** entregam apenas quanto aos vinculados ao **RGPS** (servidores de RPPS ficam fora).
+- **Contabilidade, guarda e exibição de documentos (`Lei 8.212/1991, arts. 32, II–III, e 33, § 2º`; `RPS, arts. 225 e 232` `só pelo PDF`):**
+  - **Lançamento mensal em títulos próprios:** fatos geradores, quantias descontadas, contribuições da empresa e totais recolhidos, segundo o **regime de competência**, por estabelecimento/obra/tomador; livros **Diário e Razão** exigíveis pela fiscalização <mark>após 90 dias contados da ocorrência dos fatos geradores</mark>.
+  - **Guarda documental:** até que ocorra a **prescrição** dos respectivos créditos; sistemas/arquivos eletrônicos conservados durante o **prazo decadencial**.
+  - **Desobrigados de escrituração contábil:** (1) pequeno comerciante (`DL 486/1969`); (2) PJ no **Lucro Presumido** e (3) optante do **Simples Nacional**, *desde que mantenham Livro Caixa e Livro de Registro de Inventário*.
+  - **Obrigados a exibir documentos e livros (`art. 33, § 2º`; `RPS, art. 232`):** empresa, servidor público, **segurado**, serventuário da Justiça, síndico (ou representante), comissário e liquidante judicial ou extrajudicial — inclusive com formalidades intrínsecas e extrínsecas (estar fora da sede **não** dispensa). ⚠️ **Pegadinha clássica (ATRFB):** o **dependente** da Previdência Social **não** está obrigado a exibir livros/documentos!
+  - **Recusa, sonegação ou apresentação deficiente:** autoriza a RFB a **lançar de ofício** a importância devida, cabendo ao sujeito passivo o **ônus da prova em contrário**.
+- **Quadro de prazos e deveres acessórios específicos (`só pelo PDF`):**
+
+| Obrigação acessória | Responsável | Prazo / regra-chave |
+|---|---|---|
+| **Inscrição de segurados** | Empresa (empregado e CI não inscrito), **OGMO** (avulso portuário), **sindicato** (avulso não portuário), cooperativa (cooperado) | Diretamente pela empresa/OGMO/sindicato/cooperativa — ⚠️ não é responsabilidade do empregado! |
+| **Matrícula de obra de construção civil** | Empresa/equiparada responsável pela obra | **30 dias** do início das atividades |
+| **Comunicação de Acidente de Trabalho (CAT)** | Empresa ou empregador doméstico | Até o **1º dia útil seguinte**; em caso de **morte, de imediato** (comunicação por terceiros não exime a empresa da multa) |
+| **Cópia da GPS no quadro de horários** | Empresa/equiparada (*dispensado* o CI empregador) | Afixar por **1 mês** (⚠️ envio de cópia da GPS ao **sindicato** até dia 10 foi **revogado pelo Decreto 10.410/2020**!) |
+| **Contracheque / vendas diretas** | Empresa/equiparada | Informar descontos **mensalmente** ao empregado; informar **anualmente** à RFB os comerciantes ambulantes de vendas diretas |
+| **LTCAT e PPP** | Empresa/equiparada | LTCAT expedido por médico ou engenheiro de segurança do trabalho; fornecer cópia autêntica do **PPP** na rescisão/desligamento |
+| **Alvarás e "habite-se"** | **Município** (órgão competente) | Enviar relação à RFB **mensalmente até o dia 10 do mês seguinte** (omissão/atraso sujeita o dirigente municipal a penalidade) |
+| **Registro Civil (nascimentos, casamentos, óbitos etc.)** | **Titular do Cartório de Registro Civil** | Enviar ao INSS pelo **SIRC** em **1 dia útil** (**5 dias úteis** se Município sem internet); sem movimento até o **5º dia útil** do mês seguinte; descumprimento gera penalidades + **ação regressiva** |
+
+- **Ponte:** [[P2 - Direito Tributário#Obrigação principal e acessória: multas, fato gerador e capacidade]] · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q22]]
+
+### Retenção de 11% (e 3,5% CPRB) na cessão de mão de obra e empreitada (Lei 8.212/1991, art. 31; RPS, art. 219; Súmula 425/STJ)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Regra geral (`Lei 8.212/1991, art. 31`; `RPS, art. 219` `só pelo PDF`):** a empresa contratante (tomadora) de serviços mediante **cessão de mão de obra** ou **empreitada** (inclusive trabalho temporário) retém <mark>11% do valor bruto da NF, fatura ou recibo</mark> e recolhe **em nome da empresa contratada (cedente)** (com razão social e CNPJ desta) até o **dia 20 do mês seguinte ao da emissão da NF** (**antecipa** se não houver expediente bancário).
+  - **Presunção legal:** a retenção **sempre se presume feita** oportuna e regularmente — a tomadora não pode alegar omissão e fica diretamente responsável pelo que deixou de reter.
+  - ⚠️ **Pegadinhas clássicas (ATRFB):** nunca é sobre o *valor líquido*, nunca sobre *salários pagos a autônomos*, e nunca é recolhida em nome da *contratante* ou do *INSS*.
+- **Cessão de mão de obra × Empreitada:**
+  - **Cessão de mão de obra:** colocação de trabalhadores à disposição da contratante em **serviços contínuos** (ligados ou não à atividade-fim), obrigatoriamente nas dependências da **contratante ou de terceiros** indicados por ela — <mark>nunca nas dependências da própria contratada</mark>.
+  - **Empreitada:** execução contratual de tarefa, obra ou serviço por preço ajustado visando um **resultado** — sem restrição de local (pode ocorrer nas dependências da contratante, de terceiros ou **da própria contratada**).
+- **Serviços sujeitos à retenção (`só pelo PDF`):**
+  - **6 serviços comuns** (sofrem retenção tanto na **cessão** quanto na **empreitada**): (1) limpeza, conservação ou zeladoria; (2) vigilância ou segurança (⚠️ **exceto monitoramento eletrônico**, que não sofre retenção); (3) construção civil; (4) natureza rural; (5) digitação; e (6) preparação de dados para processamento.
+  - **Exclusivos de cessão de mão de obra (exemplos de prova):** portaria/recepção/ascensorista, copa e hotelaria, cobrança, coleta/reciclagem de lixo, treinamento e ensino, saúde, telefonia/telemarketing, manutenção de máquinas/equipamentos, montagem, secretaria/expediente, transporte de passageiros, operação de pedágio/terminais, promoção de vendas/eventos.
+- **Hipóteses em que NÃO se aplica a retenção (`só pelo PDF`):**
+  1. Trabalhadores avulsos contratados via **sindicato ou OGMO**.
+  2. **Empreitada total** na construção civil (aplica-se a **responsabilidade solidária**).
+  3. Contratação de **entidade beneficente de assistência social imune (isenta)**.
+  4. **Contribuinte individual equiparado a empresa** e **pessoa física**.
+  5. Serviços de **transporte de cargas**.
+  6. **Cooperativa de trabalho** (não há retenção de 11% nem solidariedade).
+  7. **Órgãos públicos da administração direta, autarquias e fundações públicas** quando contratam **obra** de construção civil (empreitada total ou parcial) — **ressalva:** se contratarem **serviços** de construção civil mediante cessão ou empreitada, **devem reter 11%**.
+- **Procedimentos, deduções, acréscimos e regimes especiais (`só pelo PDF`):**
+  - **Prestadora (contratada):** deve **destacar** o valor da retenção na NF/fatura/recibo, elaborar folha e GFIP distintas por obra/estabelecimento tomador, e **compensar** o valor retido por **qualquer estabelecimento** da empresa no recolhimento de suas contribuições sobre a folha.
+  - **Aposentadoria especial (adicional RAT na retenção):** o percentual de 11% é acrescido de **+4% (15 anos)**, **+3% (20 anos)** ou **+2% (25 anos)** → retenção total de **15%, 14% ou 13%**.
+  - **Exclusão de material/equipamentos:** se contratualmente previsto, discriminado na NF e comprovado, exclui-se da base de cálculo da retenção.
+  - **Simples Nacional (`Súmula 425/STJ`):** em regra, optantes pelo Simples **NÃO** sofrem retenção de 11% — **salvo** quando prestam serviços de <mark>construção civil, vigilância, limpeza e conservação</mark> (atividades do Anexo IV).
+  - **Empresas na CPRB (desoneração da folha):** a retenção cai de 11% para <mark>3,5%</mark> do valor bruto da NF/fatura, recolhida pela contratante em nome da prestadora.
+
+> [!tip] Lupa didática — Retenção de 11%: Cessão × Empreitada, Simples Nacional e Alíquotas
+> **Ideia em uma frase:** retenção = **11% sobre o bruto, em nome da prestadora, até dia 20** — mas muda para **3,5%** na CPRB, sobe para **15%/14%/13%** em atividade especial e só pega o **Simples** em 3 setores.
+>
+> **Passo a passo:**
+> 1. **Local do serviço:** prestado nas dependências da *própria contratada*? → não pode ser cessão de mão de obra (só empreitada).
+> 2. **Simples Nacional (`Súmula 425/STJ`):** não retém, **exceto** **C-V-L** (**C**onstrução civil, **V**igilância, **L**impeza e conservação).
+> 3. **Alíquota:** normal **11%** · especial (+4/+3/+2) **15% / 14% / 13%** · CPRB **3,5%**.
+>
+> **Erro clássico:** mandar reter sobre *valor líquido*, recolher em nome da *tomadora*, aplicar retenção em *monitoramento eletrônico*, *transporte de cargas* ou *cooperativa de trabalho*, ou esquecer as 3 exceções da Súmula 425/STJ.
+
+- **Ponte:** [[P2 - Direito Previdenciário#Arrecadação e recolhimento: obrigações das empresas, sub-rogação rural e demais contribuintes (Lei 8.212/1991, art. 30; RPS, art. 216)]]
+
+### Responsabilidade solidária previdenciária e aferição indireta na construção civil (Lei 8.212/1991, arts. 30, VI–VII e IX, 33, § 4º, e 42; RPS, arts. 220 a 224)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Regras gerais (`CC, art. 264`; `CTN, art. 124` `só pelo PDF`):** no Direito Previdenciário/Tributário só existe solidariedade **passiva**, **nunca presumida** (decorre da lei) e **sem benefício de ordem** (o fisco pode cobrar de qualquer coobrigado).
+- **Construção civil (`Lei 8.212/1991, art. 30, VI–VII`; `RPS, arts. 220–221` `só pelo PDF`):**
+  - **Quem responde solidariamente (quando a contratação NÃO envolve cessão de mão de obra — ex.: empreitada total):** **proprietário**, **incorporador** (`Lei 4.591/64`), **dono da obra** e **condômino da unidade imobiliária** são solidários com o **construtor** (PF ou PJ que executa obra sob sua responsabilidade, no todo ou em parte) e com a **subempreiteira** — ressalvado direito regressivo e retenção de garantia, **sem benefício de ordem**. ⚠️ **Pegadinha ATRFB:** o **fiscal de obras da prefeitura** NÃO responde solidariamente.
+  - **3 formas de elidir a solidariedade (`RPS, art. 220, § 3º`):** (I) comprovação do recolhimento sobre a remuneração incluída na NF/fatura, **corroborada por escrituração contábil**; (II) comprovação do recolhimento apurado por **aferição indireta**; (III) comprovação do recolhimento da **retenção de 11% opcional** (quando não há cessão de mão de obra; na cessão, a retenção é obrigatória).
+  - **Exclusão do adquirente (`art. 30, VII`; `RPS, art. 221`):** o **adquirente** de prédio ou unidade imobiliária que compra de **empresa de comercialização** ou **incorporador** fica **excluído da solidariedade** — respondendo a comercializadora ou o incorporador solidariamente com o construtor.
+  - **Construção residencial unifamiliar:** **nenhuma contribuição** é devida se destinada a uso próprio, de tipo econômico, executada **sem mão de obra assalariada** (observadas exigências do RPS).
+- **Quadro-resumo das demais hipóteses legais (`só pelo PDF`):**
+
+| Situação | Há solidariedade? | Regra e pegadinha de prova |
+|---|---|---|
+| **Grupo econômico de qualquer natureza** (`art. 30, IX`; `RPS, art. 222`) | **SIM** | Empresas respondem entre si solidariamente, **ainda que de segmentos distintos e sem ingerência na gestão** (CESPE PF 2004); irrelevante onde fica a sede da matriz |
+| **Consórcio simplificado de produtores rurais PF** (`RPS, art. 222`) | **SIM** | Produtores rurais PF respondem entre si solidariamente |
+| **Consórcio empresarial** (`Lei 6.404/76, arts. 278–279`) | **Regra: proporcional** / **Exceção: SIM** | Em regra respondem **na proporção da participação**; tornam-se **solidárias** se o consórcio (em nome próprio) ou a **empresa líder** contratar/reter/cumprir obrigações acessórias (abrange terceiros e multa acessória) |
+| **Operador portuário e OGMO** | **SIM** | Solidários pelas contribuições e obrigações **inclusive acessórias**, sem benefício de ordem; exatidão das listas diárias é exclusiva do OGMO |
+| **Administradores de autarquias, fundações públicas, EP e SEM** em mora **> 30 dias** (`Lei 8.212/91, art. 42`; `RPS, art. 224`) | **SIM** | Responsabilidade **SOLIDÁRIA** (⚠️ pegadinha TRT-15: nunca *subsidiária*!), além das sanções do `DL 368/1968` |
+| **Administração Pública direta, autárquica e fundacional** (como contratante) | **NÃO** | **Não** se aplica solidariedade (mesmo em obra civil), **mas** retém **11%** em serviços via cessão ou empreitada parcial |
+| **Cooperativa de trabalho** | **NÃO** | Nem solidariedade com o tomador nem retenção de 11% |
+
+- **Aferição indireta na construção civil (`Lei 8.212/1991, art. 33, § 4º`; `RPS, art. 234` `só pelo PDF`):** na falta de prova regular e formalizada pelo sujeito passivo, a RFB pode obter o montante dos salários mediante **cálculo da mão de obra empregada proporcional à área construída**, cabendo ao proprietário, dono da obra, condômino ou empresa corresponsável o **ônus da prova em contrário**.
+
+> [!tip] Lupa didática — Solidariedade × Exclusão × Retenção de 11%
+> **Ideia em uma frase:** **Empreitada total (obra privada) = solidariedade** (elisão por contabilidade, aferição ou 11% opcional); **Cessão / Empreitada parcial = retenção obrigatória de 11%**; **Poder Público / Adquirente na planta / Cooperativa = sem solidariedade**.
+>
+> **Passo a passo:**
+> 1. Comprou apartamento no estande da **incorporadora / comercializadora**? → **Adquirente excluído**; solidários são incorporadora/comercializadora + construtor.
+> 2. **Órgão público** (direta, autarquia, fundação) contratou obra ou serviço? → **Nunca há solidariedade**, mas há **retenção de 11%** em serviços por cessão/empreitada parcial.
+> 3. **Administrador de autarquia/fundação/EP/SEM** em mora **> 30 dias**? → **Solidário** (não subsidiário!).
+> 4. **Consórcio empresarial**? → **Proporcional** em regra; **solidário** se o consórcio ou a empresa líder contrata/retém.
+>
+> **Erro clássico:** estender solidariedade à Administração Pública ou ao comprador de apartamento na planta, ou chamar de *subsidiária* a responsabilidade do administrador em mora > 30 dias.
+
+- **Ponte:** [[P2 - Direito Tributário#Sujeito Passivo]] · [[P2 - Direito Previdenciário#Retenção de 11% (e 3,5% CPRB) na cessão de mão de obra e empreitada (Lei 8.212/1991, art. 31; RPS, art. 219; Súmula 425/STJ)]]
+
+### Arrecadação e recolhimento: trabalhador avulso (OGMO × tomadora), inadimplente × sonegador e mapa de cobrança (Q22 FGV 2023 + 64 questões do PDF 7)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Complementos do `7.7` Resumo (`só pelo PDF`):**
+  - **Trabalhador avulso — quem arrecada e recolhe:**
+    - **Avulso portuário:** o **OGMO** (Órgão Gestor de Mão de Obra).
+    - **Avulso não portuário:** a **empresa tomadora do serviço**.
+  - **Inadimplente × Sonegador (recolhimento fora do prazo):**
+    - **Inadimplente** (declara em GFIP/eSocial e não recolhe): **juros de mora (Selic + 1%) + multa de mora (0,33%/dia até 20%)**.
+    - **Sonegador** (não declara e não recolhe — lançamento de ofício): **juros de mora + multa de ofício** (75% geral; pós-**Lei 14.689/2023**, qualificada **100%** e **150%** apenas em reincidência em 2 anos — ver alerta de divergência do PDF no tópico anterior).
+
+> [!example]- Cobrado em prova — FGV 2023 (AFRFB, Q22) + 64 questões distintas do PDF 7
+> - **FGV 2023 — RFB (AFRFB, Q22, gab. B):** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q22]] — Caso de professor empregado de universidade privada com falhas de recolhimento do empregador: cabe ao **empregador informar à Previdência Social o vínculo empregatício e as remunerações** (`Lei 8.212/1991`, art. 32). Distratores afastados: transferir o recolhimento ao empregado (A), retirar da RFB a atribuição de identificar ausência de recolhimento (C), exigir ação judicial prévia do empregado contra o patrão (D) e fazer a falta patronal prejudicar a aposentadoria do empregado (E).
+> - **Nota sobre Q18 e Q24 (AFRFB 2023):** tratam de **RAT/GILRAT** (`Lei 8.212/1991`, art. 22, II; CNAE e base sobre empregados/avulsos) e pertencem materialmente à Nota 05 (*Empresa, Empregador Doméstico e Financiamento*).
+> - **Inventário do PDF 7 (`7. Arrecadação e recolhimento das co.md`, 127 blocos = 123 IDs distintos, sendo as 63 questões de `7.8` espelho literal das 64 embutidas na teoria; 0 FGV no PDF):** majoritariamente **ESAF AFRFB/ATRFB (2009 e 2012)** adaptadas para C/E + **CESPE** (INSS 2015, STJ 2015, PF 2004, TRE-PE 2017, TRE-MT 2015, TRT-RJ 2010) + **TRT-15 2011**.
+> - **Eixos campeões nas 64 questões do PDF 7:** empresa obrigada a descontar de empregado, avulso e CI (incl. adiantamentos; vedado parcelamento de descontadas/retidas); sub-rogação rural independe de ser operação direta ou com intermediário PF; prazos (dia 15 prorroga × dia 20 antecipa; doméstico e segurado especial agora dia 20 pela `Lei 14.438/2022`; 13º só na última parcela); dirigente público responde pessoalmente pela multa (`RPS, art. 289`); folha mensal coletiva de *todos* os segurados por estabelecimento/obra (não centralizada na sede; códigos livres sem padrão da RFB); exibição (`art. 33, § 2º` — **dependente** não entra!); retenção de **11% sobre valor bruto em nome da cedente**; solidariedade na construção civil (fiscal da prefeitura fora; adquirente na planta excluído; grupo econômico mesmo em ramos distintos; administradores públicos em mora > 30 dias = **solidária**, nunca subsidiária); aferição indireta proporcional à área construída.
+
+- **Ponte:** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q22]] · [[P2 - Direito Previdenciário#Obrigações acessórias previdenciárias: folha, GFIP/eSocial, contabilidade, CAT, LTCAT/PPP, Municípios e Cartórios (Lei 8.212/1991, arts. 32 e 33; RPS, arts. 225 e 232)]]
 
 ## Crimes contra a Seguridade Social
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
