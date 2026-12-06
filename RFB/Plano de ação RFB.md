@@ -11,7 +11,7 @@ Ordem de trabalho da migração SEFAZ-RS (FCC) → RFB (FGV). Painel em [[RFB]].
 
 ## O que falta (situação em 06/12/2026)
 
-Fichas por disciplina (`status: fichado` / total em `RFB/<disciplina>/`): **33 de 161 fichadas**.
+Fichas por disciplina (`status: fichado` / total em `RFB/<disciplina>/`): **34 de 161 fichadas**.
 
 | Disciplina | Questões 2023 | Fichas | Situação |
 | --- | ---: | ---: | --- |
