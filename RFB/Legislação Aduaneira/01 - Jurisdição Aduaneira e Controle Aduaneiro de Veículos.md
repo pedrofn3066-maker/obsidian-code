@@ -4,21 +4,25 @@ concurso: RFB
 banca: FGV
 disciplina: Legislação Aduaneira
 prioridade: alta
-status: parcial
-paginas-lidas: 29-44, 62-68, 72-78 (teoria e comentários citados)
+status: fichado
+paginas-lidas: 96/96
 fontes:
   - inbox/RFB/Legislacao-Aduaneira/1. Jurisdição Aduaneira (item 1). Co.pdf
   - inbox/RFB/Legislacao-Aduaneira/md/1. Jurisdição Aduaneira (item 1). Co.md
-atualizado: 2026-12-05
+atualizado: 2026-12-06
 ---
 
 # 01 - Jurisdição Aduaneira e Controle Aduaneiro de Veículos
 
-Nota temática criada para cobrir lacuna absoluta da nota em esqueleto [[P2 - Legislação Aduaneira]]. Status da fonte mantido como `nao-lido` até leitura integral e conferência completa dos literais.
+Nota temática criada para cobrir lacuna absoluta da nota em esqueleto [[P2 - Legislação Aduaneira]]. PDF lido inteiro em 06/12/2026; status `fichado`.
 
 ## Gravado em MATERIAS (05/12/2026)
 
 A teoria das p. 29–43, 62–66 e 72–77 entrou em [[P2 - Legislação Aduaneira#Jurisdição aduaneira e controle aduaneiro de veículos]], em 11 subtópicos `###`, com o texto literal vigente do Regulamento Aduaneiro (Decreto 6.759/2009, Planalto, baixado em 05/12/2026) e lupas da Q51 e da Q60 da RFB 2023.
+
+## Gravado em MATERIAS (06/12/2026)
+
+A teoria das p. 3–10 e 15–20 entrou no início do mesmo `##`, em 3 `###`: comércio exterior e os três controles; Siscomex e Portal Único (Decreto 660/1992, Planalto, baixado em 06/12/2026); habilitação no Siscomex (IN RFB 1.984/2020, só pelo PDF). As questões das p. 10–28, 32, 44–61, 67–71 e 79–96 foram lidas; os artigos do RA que citam já estavam na nota, e as pegadinhas novas entraram nas lupas.
 
 ## Pontes no cofre
 
@@ -42,5 +46,5 @@ A teoria das p. 29–43, 62–66 e 72–77 entrou em [[P2 - Legislação Aduanei
 
 ## Pendências de leitura
 
-- p. 3–28 (comércio exterior brasileiro, Siscomex, Portal Único, habilitação): lidas por cima, sem destino decidido (cabe aqui ou em `P2 - Comércio Internacional#Políticas de comércio exterior do Brasil e financiamento às exportações`).
-- p. 45–61, 69–71 e 79–96: questões comentadas ainda não lidas uma a uma; só passar a `fichado` depois delas.
+- Conferir a **IN RFB 1.984/2020** (arts. 16 e 17 e as dispensas de habilitação) na fonte oficial; o site de normas da RFB não abriu por download.
+- ⚠️ Contradição interna do PDF: a teoria (p. 20) dispensa a administração direta de habilitação; o comentário da CODESP 2011 (p. 12) diz que ela precisa se habilitar. Ficou a teoria (IN 1.984).

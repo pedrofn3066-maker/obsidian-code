@@ -24,18 +24,144 @@ status: esqueleto
 
 ## Jurisdição aduaneira e controle aduaneiro de veículos
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-- Ficha RFB/FGV (`parcial`): [[01 - Jurisdição Aduaneira e Controle Aduaneiro de Veículos]]
+- Ficha RFB/FGV (`fichado`): [[01 - Jurisdição Aduaneira e Controle Aduaneiro de Veículos]]
 
 > [!info] Fonte e data do texto
 > **Lastro:** Prof. Ricardo Vale, *Legislação Aduaneira para Receita Federal (Auditor Fiscal)*, aula 1 (Estratégia, PDF de 96 págs: `inbox/RFB/Legislacao-Aduaneira/1. Jurisdição Aduaneira (item 1). Co.pdf`). Entrou a teoria das p. 29–43, 62–66 e 72–77, mais comentários de questões citados pela página; as páginas desta seção são as desse PDF.
 > **Texto literal:** Regulamento Aduaneiro (**Decreto 6.759/2009**), página compilada do Planalto baixada em **05/12/2026** (cópia em `.vault-meta/leis/`), só a redação vigente (o que o Planalto mostra riscado ficou de fora; ordinais "1o" normalizados para "1º"). CF pelo Planalto na mesma data. O DL 37/66, art. 35, vem do comentário do PDF (p. 68), não do Planalto.
-> **Fora desta seção:** Siscomex, Portal Único e habilitação (p. 3–28), ainda sem destino decidido.
+> **Comércio exterior, Siscomex e habilitação (06/12/2026):** teoria das p. 3–10 e 15–20 e questões das p. 10–28, 32, 44–61, 67–71 e 79–96 (PDF lido inteiro). Literal do **Decreto 660/1992** (Planalto, baixado em 06/12/2026, `.vault-meta/leis/`). A **IN RFB 1.984/2020** (habilitação) ficou **só pelo PDF**: o site de normas da RFB não abriu por download. O Comunicado BACEN 20.503/2011 e os Decretos 8.229/2014 e 11.577/2023 vêm do PDF (o 11.577 confere com a redação do art. 3º do Decreto 660).
 
 > [!example]- Cobrado na RFB 2023 (FGV)
 > - **Q51**: precedência da autoridade aduaneira → [[#Precedência da autoridade aduaneira (CF, art. 37, XVIII; RA, art. 17)]]
 > - **Q60**: recintos alfandegados de zona secundária → [[#Recintos alfandegados e portos secos (RA, arts. 9º a 12)]]
 >
 > Prova resolvida: [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)]]
+
+### Comércio exterior e os três controles: administrativo, aduaneiro e cambial
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Comércio internacional × comércio exterior** (p. 3): o **internacional** é o conjunto global das trocas entre países (visão macro); o **exterior** é o comércio de **um** país com os outros (visão micro). Por isso se fala em "legislação brasileira de comércio **exterior**". Os dois abrangem bens **e serviços** e qualquer contrato (compra e venda, locação, leasing, doação, consignação…), mais o que os cerca (pagamento, transporte, seguro, garantias) (p. 3–4).
+- **Três controles, três órgãos** (p. 4–9):
+
+| Controle | Órgão | O que faz | Instrumento |
+| --- | --- | --- | --- |
+| **Administrativo** | **SECEX** (MDIC), que também é anuente pelo **DECEX**, e os **órgãos anuentes** (ANVISA, MAPA, ANM, ANP, CNEN, INMETRO, IBAMA, SUFRAMA, PF…) | **autoriza** importar ou exportar conforme a mercadoria ou a operação (saúde, segurança, indústria, consumidor) | LI (Siscomex) ou **LPCO** (Portal Único) |
+| **Aduaneiro** | **RFB** (CF, art. 237: Ministério da Fazenda) | fiscaliza entrada e saída de mercadorias e veículos, acompanha o despacho, confere a base de cálculo dos tributos e controla a aplicação da **defesa comercial** | DI ou **DUIMP** na importação; **DU-E** na exportação |
+| **Cambial** | **BACEN** | regula o mercado de câmbio e fiscaliza as instituições autorizadas | contrato de câmbio |
+
+- **CAMEX:** não exerce nenhum dos três controles; é o **órgão de cúpula**, que formula e coordena a política de comércio exterior (p. 5).
+- **Controle aduaneiro é extrafiscal:** a arrecadação é objetivo **secundário** (p. 7). E pode ser exercido <mark>a posteriori</mark>, depois da entrada, olhando a operação de fronteira; a mercadoria nacionalizada **não sai** do controle aduaneiro (p. 8 e 11).
+- **Alfândega × autoridade aduaneira** (p. 7): a **alfândega** é a unidade da RFB que faz o controle; a **autoridade aduaneira** é o **Auditor-Fiscal**, que tem o poder decisório.
+- **Câmbio desvinculado:** o BACEN <mark>não faz mais controle individual</mark> de cada contrato de câmbio; não existe mais a obrigação de vincular o contrato à DI ou à declaração de exportação (Comunicado BACEN 20.503/2011, segundo o PDF) (p. 9 e 15).
+- **Ordem de uma importação** (p. 9–10): habilitação no Siscomex → controle administrativo, **se** a mercadoria exigir (a maior parte das importações é **dispensada** de licença) → DUIMP → desembaraço → pagamento ao exterior (câmbio).
+
+> [!tip]- Lupa: qual controle?
+> **A ideia em uma frase:** **autorizar** a operação é controle administrativo (SECEX e anuentes); **fiscalizar** a entrada, a saída e os tributos é controle aduaneiro (RFB); **câmbio** é BACEN.
+> **O erro clássico:** "emitir licença de importação é controle aduaneiro" (p. 10: errado, é **administrativo**). "Administrar cotas tarifárias e não tarifárias compete à administração aduaneira" (ESAF, Ajudante de Despachante, p. 68: errado, é controle administrativo e política de comércio exterior). "A RFB é órgão anuente" (APEX-Brasil, p. 14: errado; a RFB faz o controle aduaneiro, quem é anuente é o MAPA, o Ministério da Saúde, o IBAMA…). "O operador precisa vincular o contrato de câmbio à DI" (p. 15: errado hoje).
+
+> [!info]- Ponte
+> - [[#Administração aduaneira (CF, art. 237; RA, arts. 15, 16 e 25)]]: o art. 237 da CF e a fiscalização do comércio exterior.
+> - [[#Licenciamento, declaração de importação e documentos instrutivos (RA, arts. 550 a 563)]]: o licenciamento no despacho.
+> - [[P2 - Comércio Internacional#Políticas de comércio exterior do Brasil e financiamento às exportações]]: a CAMEX e a política de comércio exterior.
+
+### Siscomex e Portal Único: conceito, gestão, anuentes e o Novo Processo de Importação (Decreto 660/1992, arts. 2º, 3º, 4º e 9º-A)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Siscomex** (Decreto 660, art. 2º): <mark>instrumento administrativo que integra registro, acompanhamento e controle</mark> das operações de comércio exterior, por **fluxo único, computadorizado**, de informações. Usado pelos operadores e pelos órgãos públicos. Integra os órgãos, mas <mark>não assume as atribuições deles</mark> (ACE 1997, p. 21: errado dizer que "desempenha as atribuições dos antigos órgãos").
+- **Gestão** (art. 3º, redação do Decreto 11.577/2023): <mark>Ministério da Fazenda e MDIC</mark>.
+- **Gestores × anuentes, segundo o PDF** (p. 16–17): **gestores** = **RFB** (controle aduaneiro) e **SECEX** (controle administrativo). O **BACEN** foi gestor até **2014** e deixou de ser. **Anuentes** = os órgãos que deliberam na fase do controle **administrativo** (ANVISA, MAPA, INMETRO, ANP, IBAMA, SUFRAMA…).
+- **Tudo pelo sistema** (art. 4º, § 1º): exigências, licenças e autorizações sobre operações de comércio exterior **têm de ser feitas pelo Siscomex**, salvo emergência de segurança nacional, sanitária, ambiental ou pública (§ 2º).
+- **Portal Único (Pucomex)** (art. 9º-A): é o **guichê único eletrônico** da **Lei 14.195/2021, art. 8º**. Um só ponto de entrada pela internet; ele distribui os dados aos órgãos, e cada órgão responde pelo próprio Portal. Segundo o PDF, nasceu com o **Decreto 8.229/2014**, para cumprir o **Acordo de Facilitação de Comércio da OMC (2013)** (p. 17 e 21).
+- **Onde está a transição, segundo o PDF** (p. 17–18):
+  - **exportação:** só **DU-E** e LPCO; a DE e o RE do Siscomex acabaram;
+  - **importação:** a **DUIMP** e o LPCO convivem com a **DI** e a **LI**, conforme o cronograma de desligamento da RFB e da SECEX.
+- **Novo Processo de Importação** (p. 6 e 10): a DUIMP pode ser registrada **antes** do deferimento do LPCO (registro antecipado; licença e despacho correm **em paralelo**). A anuência tem de estar deferida para o **desembaraço**.
+- **Licença para várias declarações** (art. 5º-A): a licença ou autorização emitida pelo Portal Único ampara **mais de uma** declaração única, dentro do limite de prazo, quantidade ou valor.
+
+> [!quote]- Texto literal: Decreto 660/1992, arts. 1º a 3º, caput, 4º e 9º-A, caput (Planalto)
+> Art. 1º Fica instituído o Sistema Integrado de Comércio Exterior - SISCOMEX.
+>
+> Art. 2º O SISCOMEX é o instrumento administrativo que integra as atividades de registro, acompanhamento e controle das operações de comércio exterior, mediante fluxo único, computadorizado, de informações.
+>
+> Art. 3º A gestão do Siscomex compete ao Ministério da Fazenda e ao Ministério do Desenvolvimento, Indústria, Comércio e Serviços. (Redação dada pelo Decreto nº 11.577, de 2023)
+>
+> Art. 4º As disposições dos atos legais, regulamentares e administrativos que alterem, complementem ou produzam efeitos sobre a legislação de comércio exterior vigente deverão ser implementadas no SISCOMEX concomitantemente com a entrada em vigor desses atos. (Redação dada pelo Decreto nº 8.229, de 2014)
+>
+> § 1º A formulação de exigências, licenças ou autorizações diretamente incidentes sobre operações de comércio exterior deverá ser feita por intermédio do SISCOMEX. (Incluído pelo Decreto nº 8.229, de 2014)
+>
+> § 2º O disposto no § 1º poderá deixar de ser aplicado em casos de emergência pertinentes às seguranças nacional, sanitária, ambiental ou pública. (Incluído pelo Decreto nº 8.229, de 2014)
+>
+> Art. 9º-A O guichê único eletrônico para o comércio exterior a que se refere o art. 8º da Lei nº 14.195, de 26 de agosto de 2021, será implementado por meio do Portal Único de Comércio Exterior do Siscomex, que atenderá, no mínimo, os seguintes requisitos: (Redação dada pelo Decreto nº 11.577, de 2023)
+>
+> I - o Portal Único de Comércio Exterior será um sistema de tecnologia da informação mediante o qual os operadores e intervenientes do comércio exterior poderão encaminhar documentos ou dados exigidos pelas autoridades competentes para importação, exportação ou trânsito de bens a um único ponto de entrada acessível por meio da internet; (Incluído pelo Decreto nº 8.229, de 2014)
+>
+> II - o Portal Único de Comércio Exterior distribuirá eletronicamente, de modo padronizado e harmonizado e sem prejuízo da observância das disposições legais relativas ao sigilo comercial, fiscal, bancário e de dados, os documentos e dados por ele recebidos aos órgãos e entidades da administração pública participantes do SISCOMEX que os exigirem; (Incluído pelo Decreto nº 8.229, de 2014)
+>
+> III - após a análise dos documentos ou dados recebidos por meio do Portal Único de Comércio Exterior, os órgãos e entidades da administração pública participantes notificarão os operadores e intervenientes privados no comércio exterior do resultado dessa análise por meio do próprio Portal Único de Comércio Exterior, nos prazos previstos na legislação; (Incluído pelo Decreto nº 8.229, de 2014)
+>
+> (...)
+
+> [!tip]- Lupa: modelo antigo × Novo Processo
+>
+> | | Modelo antigo (Siscomex) | Novo Processo (Portal Único) |
+> | --- | --- | --- |
+> | Licença | LI | LPCO |
+> | Declaração de importação | DI | DUIMP |
+> | Declaração de exportação | DE (extinta) | DU-E |
+> | Licença condiciona | o **registro** da declaração | o **desembaraço** |
+>
+> **A ideia em uma frase:** no Portal Único a licença deixou de ser porta de entrada do despacho e virou condição da saída da mercadoria.
+> **O erro clássico:** "a gestão do Siscomex é do Ministério da Agricultura / das Relações Exteriores" (EMGEPRON 2021, p. 24: é **Fazenda e MDIC**). "O BACEN é gestor do Siscomex" (deixou de ser em 2014).
+
+> [!info]- Ponte
+> - [[#Taxa de Utilização do Siscomex]]: a taxa devida no registro da DI ou da DUIMP (Q54 da RFB 2023).
+> - [[#Licenciamento, declaração de importação e documentos instrutivos (RA, arts. 550 a 563)]]: a DI no RA.
+> - [[#Despacho de exportação: conceito, DU-E, documentos e locais (RA, arts. 580 a 588)]]: a DU-E.
+
+### Habilitação no Siscomex (RADAR): modalidades, limites e dispensas (IN RFB 1.984/2020, arts. 16 e 17)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Primeiro passo** para operar: habilitar o declarante no Siscomex e credenciar seus representantes, na **RFB**, pelo sistema **Habilita** do Portal Único; na maioria dos casos a habilitação é **automática e imediata** (p. 6–7 e 18).
+- **RADAR** (Ambiente de Registro e Rastreamento da Atuação dos Intervenientes Aduaneiros): o sistema **interno da RFB** que registra e controla a habilitação. "Habilitação no RADAR" é o mesmo que habilitação no Siscomex (p. 20).
+- **Declarantes de mercadorias** (p. 18): importador, exportador, **adquirente** (conta e ordem), **encomendante** e a PJ da **ZFM** que interna mercadoria no resto do País.
+- **Três modalidades** (IN 1.984, arts. 16 e 17, segundo o PDF):
+  - **Expressa:** <mark>S.A. de capital aberto</mark> (ações em bolsa ou balcão) e suas **subsidiárias integrais**; **empresa pública** e **sociedade de economia mista**. Presumidamente idôneas, <mark>sem limite</mark> de operações;
+  - **Limitada:** capacidade financeira estimada até **US$ 150 mil**, em duas faixas: até <mark>US$ 50 mil</mark> ou até <mark>US$ 150 mil</mark> em importações **por período de 6 meses consecutivos**, pelo **valor aduaneiro**. O próprio sistema **barra** a declaração que estoure o limite (p. 19);
+  - **Ilimitada:** capacidade financeira **acima de US$ 150 mil**, sem limite.
+- **Por que existe:** combater a **interposição fraudulenta** ("laranja" que empresta o nome para esconder o real operador), usada para lavagem de dinheiro e para ocultar infrator aduaneiro (p. 19–20).
+- **Dispensados de habilitação, segundo o PDF** (p. 20):
+  - **pessoa física**, em nome próprio, para atividade profissional, uso ou consumo próprio ou coleção, <mark>não para revender</mark> (não entra o produtor rural com CNPJ);
+  - <mark>órgãos da administração pública direta, autárquica ou fundacional</mark>, de qualquer ente;
+  - missões diplomáticas, repartições consulares e representações de organismos internacionais;
+  - operações sem registro nos sistemas ou com **declaração simplificada**;
+  - **remessas internacionais** (Correios, courier), fora do regime comum;
+  - quem só **retifica ou consulta** declaração antiga, sem registrar operação nova;
+  - depositários, agentes marítimos, transportadores, consolidadores etc., nas suas **atividades-fim**, sem importar ou exportar em nome próprio.
+- ⚠️ **O PDF se contradiz:** a teoria (p. 20) põe a **administração pública direta** entre os **dispensados**; o comentário da questão **CODESP 2011** (p. 12) diz que "até mesmo os órgãos da administração direta devem habilitar-se". O comentário segue a norma antiga. Fica a regra da teoria, pela IN 1.984. **Pendente:** conferir a IN 1.984 na fonte oficial (o site de normas da RFB não abriu por download em 06/12/2026).
+
+> [!quote]- Texto literal: IN RFB 1.984/2020, arts. 16 e 17, caput e § 1º (transcrito no PDF, p. 18–19; sem conferência na fonte oficial)
+> Art. 16. A habilitação do declarante de mercadorias para atuar no comércio exterior poderá ser concedida em uma das seguintes modalidades:
+> I - Expressa, no caso de:
+> a) pessoa jurídica constituída sob a forma de sociedade anônima de capital aberto, com ações negociadas em bolsa de valores ou no mercado de balcão, e suas subsidiárias integrais; ou
+> b) empresa pública ou sociedade de economia mista;
+> II - Limitada, no caso de declarante de mercadorias não enquadrado na modalidade Expressa cuja capacidade financeira seja estimada em valor igual ou inferior ao limite máximo estabelecido no inciso II do caput do art. 17; ou
+> III - Ilimitada, no caso de declarante de mercadorias não enquadrado na modalidade Expressa cuja capacidade financeira seja estimada em valor acima do limite máximo estabelecido no inciso II do caput do art. 17.
+>
+> Art. 17. O declarante de mercadorias habilitado na modalidade Limitada de que trata o inciso II do caput do art. 16 poderá realizar operações de importação, em cada período consecutivo de seis meses, até o limite de:
+> I - US$ 50.000,00 (cinquenta mil dólares dos Estados Unidos da América), ou o equivalente em outra moeda, caso sua capacidade financeira estimada seja igual ou inferior a tal valor; ou
+> II - US$ 150.000,00 (cento e cinquenta mil dólares dos Estados Unidos da América), ou o equivalente em outra moeda, caso sua capacidade financeira estimada seja superior ao valor referido no inciso I e igual ou inferior ao fixado neste inciso II.
+>
+> § 1º Para fins de apuração dos limites estabelecidos neste artigo, as operações de importação serão consideradas pelo valor aduaneiro das mercadorias.
+
+> [!tip]- Lupa: habilitação × licença
+> **A ideia em uma frase:** a **habilitação** (RFB, RADAR) diz **quem** pode operar e quanto; a **licença** (SECEX e anuentes) diz se **aquela mercadoria** pode entrar.
+> **Passo a passo:** (1) é S.A. aberta, subsidiária integral, empresa pública ou SEM? → expressa, sem limite → (2) senão, quanto cabe na capacidade financeira em 6 meses? → até 50 mil ou até 150 mil = limitada; acima = ilimitada → (3) a mercadoria exige anuência? → LPCO; a maioria não exige.
+> **O erro clássico:** "habilitação expressa para quem importa mais de US$ 150 mil" (Ajudante de Despachante 2018, p. 25: errado; acima de 150 mil é **ilimitada**, e expressa depende da **forma** da empresa, não do valor). "O RADAR é documento com dados dos produtos" (SEBRAE, p. 23: errado, é o sistema da habilitação). "Antes de importar, é sempre obrigatório ter RADAR **e** licença" (SEBRAE, p. 23: errado, a licença é exceção). "A habilitação é do BACEN ou da SECEX" (SEBRAE, p. 23: é da **RFB**).
+
+> [!info]- Ponte
+> - [[#Importação por conta e ordem × por encomenda]]: o adquirente e o encomendante, que também se habilitam.
+> - [[#Intervenientes e sanções administrativas (Lei 10.833/2003, art. 76; RA, arts. 735 a 735-C)]]: a sanção a quem atua sem habilitação.
+> - [[#Perdimento da mercadoria: as 22 hipóteses de dano ao Erário (RA, art. 689)]]: a ocultação do real adquirente (interposição fraudulenta) como dano ao Erário.
 
 ### Direito aduaneiro e fontes (CF, art. 22, VIII)
 - [ ] status [dom:: 0] [peso:: 2]
