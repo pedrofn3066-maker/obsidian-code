@@ -6037,7 +6037,433 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 
 ## ITR
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-- Ficha RFB/FGV (`nao-lido`): [[06 - ITR (Lei 9.393-1996)]]
+- Ficha RFB/FGV (`fichado`): [[06 - ITR (Lei 9.393-1996)]]
+
+### ITR: extrafiscalidade, imunidade da pequena gleba e isenções (CF, art. 153, § 4º; Lei 9.393/1996, arts. 2º, 3º e 3º-A)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Perfil (PDF 13, p. 3):** imposto de competência **privativa da União**, com finalidade <mark>extrafiscal</mark> (instrumento de política agrária). A EC 42/2003 trouxe ao art. 153, § 4º, a **progressividade** para desestimular a manutenção de propriedades improdutivas. ⚠️ "Estimular a produtividade" e "desestimular propriedades improdutivas" são a mesma ideia com sinal trocado.
+- **Princípios (p. 5):** legalidade, anterioridade anual, noventena e irretroatividade **se aplicam** ao ITR. ⚠️ Ser extrafiscal não tira o ITR da anterioridade nem da noventena (p. 9).
+- **Imunidade da pequena gleba (CF, art. 153, § 4º, II; Lei 9.393, art. 2º, p. 3–4):** não incide sobre a pequena gleba que o proprietário explore, **só ou com sua família**, se **não possuir outro imóvel**. O PDF chama de imunidade **mista** (critério objetivo, a área, e subjetivo, o dono sem outro imóvel). Limites de área:
+
+| Localização do imóvel | Pequena gleba (área igual ou inferior a) |
+| --- | --- |
+| Amazônia Ocidental ou Pantanal mato-grossense e sul-mato-grossense | <mark>100 ha</mark> |
+| Polígono das Secas ou Amazônia Oriental | <mark>50 ha</mark> |
+| Qualquer outro município | <mark>30 ha</mark> |
+
+- **Isenção do assentamento (art. 3º, I, p. 4):** imóvel em programa oficial de reforma agrária, caracterizado como **assentamento**, que cumpra **cumulativamente**: (a) exploração por **associação ou cooperativa** de produção; (b) **fração ideal por família** dentro dos limites da tabela acima; (c) assentado **sem outro imóvel**. Exemplo do PDF: em São Paulo (30 ha), fração ideal de 40 ha perde a isenção, ainda que haja cooperativa e o assentado não tenha outro imóvel.
+- **Fora do PDF (Lei 9.393, Planalto):** também é isento o **conjunto de imóveis rurais** de um mesmo proprietário cuja **área total** caiba nos limites da tabela, se ele o explorar só ou com a família (admitida ajuda eventual de terceiros) e **não possuir imóvel urbano** (art. 3º, II). Desde a Lei 13.043/2014, são isentos os imóveis reconhecidos como ocupados por **remanescentes de quilombos**, sob ocupação direta e explorados pelos membros da comunidade (art. 3º-A).
+- ⚠️ Pequena gleba = **imunidade** (está na CF); assentamento, conjunto de imóveis e quilombo = **isenção** (estão na lei). A imunidade do art. 2º e as isenções do art. 3º dispensam o DIAT (art. 8º, § 3º); o § 3º não cita o art. 3º-A.
+
+> [!quote]- Texto literal: CF, art. 153, § 4º (EC 42/2003)
+> § 4º O imposto previsto no inciso VI do caput:
+> I – será progressivo e terá suas alíquotas fixadas de forma a desestimular a manutenção de propriedades improdutivas;
+> II – não incidirá sobre pequenas glebas rurais, definidas em lei, quando as explore o proprietário que não possua outro imóvel;
+> III – será fiscalizado e cobrado pelos Municípios que assim optarem, na forma da lei, desde que não implique redução do imposto ou qualquer outra forma de renúncia fiscal.
+
+> [!quote]- Texto literal: Lei 9.393/1996, arts. 2º, 3º e 3º-A (Planalto, vigente)
+> Art. 2º Nos termos do art. 153, § 4º, in fine, da Constituição, o imposto não incide sobre pequenas glebas rurais, quando as explore, só ou com sua família, o proprietário que não possua outro imóvel.
+> Parágrafo único. Para os efeitos deste artigo, pequenas glebas rurais são os imóveis com área igual ou inferior a :
+> I - 100 ha, se localizado em município compreendido na Amazônia Ocidental ou no Pantanal mato-grossense e sul-mato-grossense;
+> II - 50 ha, se localizado em município compreendido no Polígono das Secas ou na Amazônia Oriental;
+> III - 30 ha, se localizado em qualquer outro município.
+>
+> Art. 3º São isentos do imposto:
+> I - o imóvel rural compreendido em programa oficial de reforma agrária, caracterizado pelas autoridades competentes como assentamento, que, cumulativamente, atenda aos seguintes requisitos:
+> a) seja explorado por associação ou cooperativa de produção;
+> b) a fração ideal por família assentada não ultrapasse os limites estabelecidos no artigo anterior;
+> c) o assentado não possua outro imóvel.
+> II - o conjunto de imóveis rurais de um mesmo proprietário, cuja área total observe os limites fixados no parágrafo único do artigo anterior, desde que, cumulativamente, o proprietário:
+> a) o explore só ou com sua família, admitida ajuda eventual de terceiros;
+> b) não possua imóvel urbano.
+>
+> Art. 3º-A. Os imóveis rurais oficialmente reconhecidos como áreas ocupadas por remanescentes de comunidades de quilombos que estejam sob a ocupação direta e sejam explorados, individual ou coletivamente, pelos membros destas comunidades são isentos do Imposto sobre a Propriedade Territorial Rural - ITR.
+> § 1o Ficam dispensados a constituição de créditos da Fazenda Nacional, a inscrição na Dívida Ativa da União e o ajuizamento da respectiva execução fiscal, e cancelados o lançamento e a inscrição relativos ao ITR referentes aos imóveis rurais de que trata o caput a partir da data do registro do título de domínio previsto no art. 68 do Ato das Disposições Constitucionais Transitórias.
+> § 2o Observada a data prevista no § 1o, não serão aplicadas as penalidades estabelecidas nos arts. 7o e 9o para fatos geradores ocorridos até a data de publicação da lei decorrente da conversão da Medida Provisória no 651, de 9 de julho de 2014, e ficam anistiados os valores decorrentes de multas lançadas pela apresentação da declaração do ITR fora do prazo.
+
+> [!tip]- Lupa: imunidade × isenção no ITR
+> **A ideia em uma frase:** a CF protege o pequeno produtor que vive da sua única terra; a lei estende o benefício ao assentamento, a quem tem vários imóveis pequenos e aos quilombos, mas por isenção, com requisitos que se somam.
+> **O passo a passo:** (1) o imóvel cabe na tabela (100, 50 ou 30 ha conforme a região)? (2) se é **um só imóvel** e o dono não tem **outro imóvel** (de qualquer tipo), é imunidade; (3) se são **vários imóveis rurais** que somados cabem na tabela, o dono os explora com a família e **não tem imóvel urbano**, é isenção do art. 3º, II; (4) se é **assentamento**, confira os três requisitos cumulativos, com a tabela aplicada à **fração ideal por família**, não à área do assentamento inteiro. *Exemplo ilustrativo (sem lastro):* produtor no Polígono das Secas com dois sítios rurais de 20 ha cada e um apartamento na cidade não tem imunidade (tem outro imóvel) nem isenção do art. 3º, II (tem imóvel urbano).
+> **O erro clássico:** dizer que o ITR "incidirá" sobre a pequena gleba, chamar de isenção o que é imunidade (e vice-versa) ou esquecer que basta faltar **um** requisito do assentamento para perder a isenção.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#9. Impostos da União na CF (art. 153, §§ 1º a 5º)]]: o quadro dos §§ 1º a 5º e o texto literal do § 4º.
+> - [[P2 - Direito Tributário#Isenção (arts. 175 a 179)]]: isenção é dispensa legal, diferente da imunidade constitucional.
+
+### ITR: convênio com Municípios e DF — capacidade ativa e totalidade da arrecadação (Lei 11.250/2005, art. 1º; Decreto 6.433/2008, arts. 10 a 13)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Regra constitucional (CF, art. 153, § 4º, III; PDF 13, p. 4):** o ITR **será fiscalizado e cobrado pelos Municípios que assim optarem**, na forma da lei, desde que não implique **redução do imposto** ou outra forma de **renúncia fiscal**. É <mark>delegação da capacidade tributária ativa</mark>: a **competência** continua da União.
+- **Quanto fica com o Município (p. 4 e 19–22):** optante = <mark>totalidade</mark> do ITR dos imóveis nele situados; não optante = **50%** (CF, art. 158, II).
+- **Lei 11.250/2005, art. 1º (p. 4–5):** a União, pela Receita Federal, pode celebrar convênio com o **DF e os Municípios** para delegar a **fiscalização, inclusive o lançamento** de ofício, e a **cobrança** do ITR, sem prejuízo da competência **supletiva** da Receita. Aplica-se a **legislação federal** de regência: o Município conveniado não concede isenção nem cria obrigação acessória por lei municipal.
+- **Decreto 6.433/2008 (p. 5):** a Receita disciplina as obrigações acessórias, observadas as resoluções do **CGITR** (art. 12); o **termo de opção** é **exclusivamente eletrônico**, com certificado digital do ente (art. 10, § 1º); o convênio pode ser **denunciado a qualquer tempo** (art. 11), com efeitos a partir de **1º de janeiro do ano seguinte** à denúncia (art. 11, p. u.).
+- **Pelo decreto vigente (Planalto), além do PDF:** a opção produz efeitos, de forma irretratável, a partir do **primeiro dia útil do segundo mês** seguinte à sua realização (art. 10, § 2º) e se **prorroga automaticamente** (art. 10, § 7º); a União denuncia o convênio se o ente deixar de cumprir os requisitos (art. 11, II); enquanto o CGITR não regulamentar, o repasse segue as datas decendiais do **FPM** (art. 13, p. u.).
+
+> [!warning]- Divergência do PDF (p. 5)
+> O PDF diz que a celebração ocorre "por intermédio da Receita Federal, sem anuência do Ministério das Cidades". O Decreto 6.433/2008 (Planalto) fala só da Receita Federal e do CGITR; não há menção a Ministério das Cidades. A parte "sem anuência" fica sem lastro na norma.
+
+> [!quote]- Texto literal: Lei 11.250/2005, art. 1º (Planalto, vigente)
+> Art. 1º A União, por intermédio da Secretaria da Receita Federal, para fins do disposto no inciso III do § 4º do art. 153 da Constituição Federal, poderá celebrar convênios com o Distrito Federal e os Municípios que assim optarem, visando a delegar as atribuições de fiscalização, inclusive a de lançamento dos créditos tributários, e de cobrança do Imposto sobre a Propriedade Territorial Rural, de que trata o inciso VI do art. 153 da Constituição Federal, sem prejuízo da competência supletiva da Secretaria da Receita Federal.
+> § 1º Para fins do disposto no caput deste artigo, deverá ser observada a legislação federal de regência do Imposto sobre a Propriedade Territorial Rural.
+> § 2º A opção de que trata o caput deste artigo não poderá implicar redução do imposto ou qualquer outra forma de renúncia fiscal.
+
+> [!quote]- Texto literal: Decreto 6.433/2008, arts. 10 a 13 (Planalto, vigente)
+> Art. 10. A celebração de convênio da União, por intermédio da Secretaria da Receita Federal do Brasil, com os Municípios e o Distrito Federal para efeito de delegação das atribuições de fiscalização, lançamento de ofício e cobrança do ITR, estará condicionada:
+> I - à protocolização, pelo Município ou pelo Distrito Federal, do termo de opção; e
+> II - ao cumprimento dos requisitos e condições necessários à celebração do convênio, estabelecidos pela Secretaria da Receita Federal do Brasil, observadas as resoluções do CGITR.
+> § 1o O termo de opção previsto neste artigo, na forma definida pelo CGITR, será exercido exclusivamente por meio eletrônico, com assinatura eletrônica do Distrito Federal ou do Município optante, mediante utilização de certificado digital válido, e estará disponível no portal do ITR, na página da Secretaria da Receita Federal do Brasil na Internet, no endereço eletrônico <http://www.receita.fazenda.gov.br>.
+> § 2o Cumpridas as exigências previstas nos incisos I e II do caput, a opção produzirá efeitos, de forma irretratável, a partir do primeiro dia útil do segundo mês subseqüente à data da sua realização.
+> § 3o O Município ou o Distrito Federal optante fará jus à totalidade do produto da arrecadação do ITR referente aos imóveis rurais nele situados, a partir do momento disciplinado no convênio.
+> § 4o O portal do ITR conterá a relação dos optantes, as informações e os aplicativos relacionados com o ITR, inclusive os modelos de documentos utilizados nas atividades de fiscalização e cobrança do imposto.
+> § 5o O indeferimento da opção será formalizado pelo CGITR, observado o devido procedimento estabelecido na legislação federal.
+> § 6o A opção de que trata o caput não poderá implicar redução do imposto ou qualquer outra forma de renúncia fiscal.
+> § 7o Ressalvada a hipótese prevista no art. 11, a opção pelo convênio será automaticamente prorrogada para os anos-calendário seguintes.
+>
+> Art. 11. O convênio poderá ser denunciado a qualquer tempo, na forma disciplinada pelo CGITR:
+> I - pelo Município ou pelo Distrito Federal, por simples desistência de sua opção; ou
+> II - pela União, por intermédio da Secretaria da Receita Federal do Brasil, no caso de inobservância das condições estabelecidas no inciso II do art. 10.
+> Parágrafo único. A denúncia do convênio, em qualquer caso, produzirá efeitos a partir de 1o de janeiro do ano subseqüente àquele em que ocorrer a denúncia.
+>
+> Art. 12. Compete à Secretaria da Receita Federal do Brasil dispor sobre as obrigações acessórias relativas ao ITR, inclusive, estabelecendo forma, prazo e condições para o seu cumprimento, observadas as resoluções do CGITR.
+>
+> Art. 13. O CGITR definirá o sistema de repasses do total arrecadado, inclusive encargos legais, para o Distrito Federal ou para os Municípios optantes.
+> Parágrafo único. Enquanto o CGITR não regulamentar o prazo para o repasse previsto no caput, esse repasse será efetuado nas mesmas condições e datas em que são transferidos decendialmente os recursos do Fundo de Participação dos Municípios, vedada qualquer forma de retenção ou condição suspensiva da transferência.
+
+> [!quote]- Texto literal: CF, art. 158, II
+> Art. 158. Pertencem aos Municípios: (...)
+> II – cinquenta por cento do produto da arrecadação do imposto da União sobre a propriedade territorial rural, relativamente aos imóveis neles situados, cabendo a totalidade na hipótese da opção a que se refere o art. 153, § 4º, III;
+
+> [!tip]- Lupa: competência × capacidade ativa no ITR
+> **A ideia em uma frase:** a União continua dona do imposto (cria, muda alíquota, concede isenção); o Município que opta só ganha o papel de fiscalizar, lançar e cobrar, e por isso fica com tudo o que arrecadar.
+> **O passo a passo:** (1) quem **institui**? Sempre a União (art. 153, VI); (2) quem **fiscaliza e cobra**? A Receita, ou o Município/DF que firmar convênio; (3) qual **lei** se aplica? Sempre a federal; (4) quanto fica com o Município? 100% se optou, 50% se não optou; (5) o convênio pode reduzir o imposto? Nunca.
+> **O erro clássico:** chamar o convênio de "transferência de competência", dizer que o optante fica com "metade", que a fiscalização é "privativa" dos auditores federais, que o convênio é vedado por ser delegação ou que o Município passa a ter competência "residual" para o ITR.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Competência × capacidade tributária ativa (arts. 6º a 8º)]]: a competência é indelegável; a capacidade ativa, não.
+> - [[P2 - Direito Tributário#Repartição Constitucional de Receitas Tributárias.]]: o ITR na repartição (50% ou totalidade).
+
+### ITR: fato gerador, imóvel rural, zona urbana e destinação (CTN, arts. 29 e 32; DL 57/1966, art. 15; Lei 9.393/1996, art. 1º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **CTN, art. 29 (p. 5):** fato gerador = **propriedade, domínio útil ou posse** de **imóvel por natureza**, como definido na lei civil, localizado **fora da zona urbana** do Município. Imóvel por natureza = o **solo nu** e o que a natureza lhe agregou (árvores, vegetação).
+- **Lei 9.393, art. 1º (Planalto; o PDF não transcreve):** o ITR é de **apuração anual** e o fato gerador se dá em <mark>1º de janeiro de cada ano</mark>. Incide inclusive sobre imóvel **declarado de interesse social para reforma agrária**, enquanto não transferida a propriedade, **salvo imissão prévia na posse** (§ 1º). Imóvel rural = área **contínua**, de uma ou mais parcelas, na zona rural (§ 2º).
+- **Zona urbana (CTN, art. 32, §§ 1º e 2º, p. 6):** a definida em **lei municipal**, com pelo menos **2** dos melhoramentos públicos: meio-fio ou calçamento com canalização pluvial; abastecimento de água; esgoto; iluminação pública; escola primária ou posto de saúde a até **3 km**. A lei municipal também pode considerar urbanas as **áreas urbanizáveis ou de expansão urbana** de loteamentos aprovados, ainda que fora dessas zonas.
+- **Destinação (DL 57/1966, art. 15, p. 6–7):** imóvel **comprovadamente** usado em exploração **extrativa vegetal, agrícola, pecuária ou agroindustrial** paga <mark>ITR, e não IPTU</mark>, mesmo situado em zona urbana. O STJ reconheceu a validade do DL 57/66 com status de lei complementar (REsp 492.869/PR) e consolidou a regra no **Tema Repetitivo 174**; segundo o PDF, vale a exploração rural comprovada, inclusive pelo **locatário**. A revogação do art. 15 pela Lei 5.868/1972 está **suspensa** pela Resolução do Senado nº 9/2005 (Planalto).
+- ⚠️ Quem decide é a **destinação** comprovada, não só a localização. O PDF avisa: a questão costuma dar pistas (finalidade do imóvel ou menção ao DL 57).
+
+> [!quote]- Texto literal: CTN, art. 29 (Planalto)
+> Art. 29. O impôsto, de competência da União, sobre a propriedade territorial rural tem como fato gerador a propriedade, o domínio útil ou a posse de imóvel por natureza, como definido na lei civil, localizado fora da zona urbana do Município.
+
+> [!quote]- Texto literal: CTN, art. 32 (Planalto)
+> Art. 32. O impôsto, de competência dos Municípios, sôbre a propriedade predial e territorial urbana tem como fato gerador a propriedade, o domínio útil ou a posse de bem imóvel por natureza ou por acessão física, como definido na lei civil, localizado na zona urbana do Município.
+> § 1º Para os efeitos dêste impôsto, entende-se como zona urbana a definida em lei municipal; observado o requisito mínimo da existência de melhoramentos indicados em pelo menos 2 (dois) dos incisos seguintes, construídos ou mantidos pelo Poder Público:
+> I - meio-fio ou calçamento, com canalização de águas pluviais;
+> II - abastecimento de água;
+> III - sistema de esgotos sanitários;
+> IV - rêde de iluminação pública, com ou sem posteamento para distribuição domiciliar;
+> V - escola primária ou pôsto de saúde a uma distância máxima de 3 (três) quilômetros do imóvel considerado.
+> § 2º A lei municipal pode considerar urbanas as áreas urbanizáveis, ou de expansão urbana, constantes de loteamentos aprovados pelos órgãos competentes, destinados à habitação, à indústria ou ao comércio, mesmo que localizados fora das zonas definidas nos têrmos do parágrafo anterior.
+
+> [!quote]- Texto literal: DL 57/1966, art. 15 (Planalto; revogação suspensa pela RSF nº 9/2005)
+> Art 15. O disposto no art. 32 da Lei nº 5.172, de 25 de outubro de 1966, não abrange o imóvel de que, comprovadamente, seja utilizado em exploração extrativa vegetal, agrícola, pecuária ou agro-industrial, incidindo assim, sôbre o mesmo, o ITR e demais tributos com o mesmo cobrados.
+
+> [!quote]- Texto literal: Lei 9.393/1996, art. 1º (Planalto, vigente)
+> Art. 1º O Imposto sobre a Propriedade Territorial Rural - ITR, de apuração anual, tem como fato gerador a propriedade, o domínio útil ou a posse de imóvel por natureza, localizado fora da zona urbana do município, em 1º de janeiro de cada ano.
+> § 1º O ITR incide inclusive sobre o imóvel declarado de interesse social para fins de reforma agrária, enquanto não transferida a propriedade, exceto se houver imissão prévia na posse.
+> § 2º Para os efeitos desta Lei, considera-se imóvel rural a área contínua, formada de uma ou mais parcelas de terras, localizada na zona rural do município.
+> § 3º O imóvel que pertencer a mais de um município deverá ser enquadrado no município onde fique a sede do imóvel e, se esta não existir, será enquadrado no município onde se localize a maior parte do imóvel.
+
+> [!tip]- Lupa: ITR ou IPTU?
+> **A ideia em uma frase:** o CTN usa a localização (critério topográfico), mas o DL 57/66 manda olhar o uso: terra que produz no campo paga ITR mesmo dentro da cidade.
+> **O passo a passo:** (1) o imóvel está em zona urbana definida em lei municipal, com 2 melhoramentos (ou em área de expansão urbana)? Se não, é ITR; (2) se está, ele é **comprovadamente** usado em exploração extrativa vegetal, agrícola, pecuária ou agroindustrial? Se sim, ITR; se não, IPTU. Na Q28 da FGV 2023, o terreno de marinha em **área urbana** dedicado ao **cultivo de hortaliças** paga ITR, e o **foreiro** é contribuinte.
+> **O erro clássico:** a alternativa "por estar em área urbana, incide o IPTU, e não o ITR"; ou pôr "detenção" no fato gerador do art. 29 (o CTN fala em propriedade, domínio útil ou posse).
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#6. Imposto sobre a Renda (IR) e ITR (arts. 29 a 31 e 43 a 45)]]: o ITR no CTN.
+> - [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q28]]: terreno de marinha em área urbana com cultivo de hortaliças.
+
+### ITR: imóvel em mais de um município, domicílio e endereço para intimação (Lei 9.393/1996, arts. 1º, § 3º, 4º, p. u., e 6º, § 3º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Imóvel em mais de um município (Lei 9.393, art. 1º, § 3º; PDF 13, p. 8):** enquadra-se no município da <mark>sede</mark> do imóvel; **só se não houver sede**, no da **maior parte** da área.
+- **Domicílio tributário (art. 4º, p. u., p. 8):** o **município de localização do imóvel**, <mark>vedada a eleição de qualquer outro</mark>.
+- **Endereço para intimação (art. 6º, § 3º, p. 8):** o contribuinte pode indicar no **DIAC** endereço diferente, **somente para intimação**, válido até ulterior alteração. Não muda o domicílio tributário.
+- Exemplo do PDF: 80% da área em Alfa e sede em Beta → enquadra em **Beta**. A receita **não** é repartida pelo percentual de área, e um convênio de Alfa não lhe dá a fiscalização nem a cobrança desse imóvel.
+
+> [!quote]- Texto literal: Lei 9.393/1996, arts. 1º, § 3º, 4º, parágrafo único, e 6º, § 3º (Planalto, vigente)
+> § 3º O imóvel que pertencer a mais de um município deverá ser enquadrado no município onde fique a sede do imóvel e, se esta não existir, será enquadrado no município onde se localize a maior parte do imóvel.
+>
+> Art. 4º (...)
+> Parágrafo único. O domicílio tributário do contribuinte é o município de localização do imóvel, vedada a eleição de qualquer outro.
+>
+> Art. 6º (...)
+> § 3º Sem prejuízo do disposto no parágrafo único do art. 4º, o contribuinte poderá indicar no DIAC, somente para fins de intimação, endereço diferente daquele constante do domicílio tributário, que valerá para esse efeito até ulterior alteração.
+
+> [!tip]- Lupa: sede antes da área
+> **A ideia em uma frase:** o imóvel rural tem um município só para o ITR, e a lei escolhe pela sede; a maior parte da área é critério de reserva.
+> **O passo a passo:** (1) o imóvel tem sede? O município é o dela; (2) não tem? O da maior parte da área; (3) esse município é o domicílio tributário, sem escolha do contribuinte; (4) para receber intimações, o DIAC pode indicar outro endereço. Na Q37 da FGV 2023 (75% em Alfa, sede em Beta), o domicílio é **Beta**.
+> **O erro clássico:** "o domicílio é o Município Alfa, onde situada a maior parte do imóvel" (Q37, alternativa A) ou dizer que o endereço do DIAC muda o domicílio.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Domicílio tributário (art. 127)]]: a regra geral do CTN, com eleição de domicílio; no ITR a eleição é vedada.
+
+### ITR: contribuinte, responsável e imóvel invadido (CTN, arts. 30 e 31; Lei 9.393/1996, arts. 4º e 5º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Contribuinte (CTN, art. 31; Lei 9.393, art. 4º; PDF 13, p. 8–9):** o **proprietário** (imóvel registrado em seu nome), o **titular do domínio útil** (enfiteuta ou foreiro) ou o **possuidor a qualquer título** (ex.: quem adquire por usucapião). "Posseiros" podem ser contribuintes: o PDF manda marcar como **certo**.
+- **Enfiteuse (p. 9):** o Código Civil (art. 2.038) proibiu novas enfiteuses e subenfiteuses; as existentes seguem o Código anterior até se extinguirem.
+- **Imóvel invadido (STJ, REsp 1.144.982/PR, p. 9):** segundo o PDF, não se cobra ITR, porque há perda do domínio e dos direitos inerentes à propriedade.
+- **Base de cálculo no CTN (art. 30, p. 9):** o **valor fundiário** (terra nua). ⚠️ Não é o valor venal (IPTU, art. 33), nem o dos bens transmitidos (ITBI, art. 38).
+- **Responsável (Lei 9.393, art. 5º, Planalto; fora do PDF):** o **sucessor, a qualquer título**, nos termos dos arts. 128 a 133 do CTN.
+
+> [!quote]- Texto literal: CTN, arts. 30 e 31 (Planalto)
+> Art. 30. A base do cálculo do impôsto é o valor fundiário.
+>
+> Art. 31. Contribuinte do impôsto é o proprietário do imóvel, o titular de seu domínio útil, ou o seu possuidor a qualquer título.
+
+> [!quote]- Texto literal: Lei 9.393/1996, arts. 4º e 5º (Planalto, vigente)
+> Art. 4º Contribuinte do ITR é o proprietário de imóvel rural, o titular de seu domínio útil ou o seu possuidor a qualquer título.
+> Parágrafo único. O domicílio tributário do contribuinte é o município de localização do imóvel, vedada a eleição de qualquer outro.
+>
+> Art. 5º É responsável pelo crédito tributário o sucessor, a qualquer título, nos termos dos arts. 128 a 133 da Lei nº 5.172, de 25 de outubro de 1966 (Sistema Tributário Nacional).
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Responsabilidade Tributária (arts. 128 a 138 do CTN);]]: a responsabilidade dos sucessores a que o art. 5º remete.
+> - [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q28]]: o foreiro é contribuinte do ITR.
+
+### ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **DITR = DIAC + DIAT (PDF 13, p. 10):** a declaração reúne o **DIAC** (informações **cadastrais**) e o **DIAT** (informações de **apuração**). É no DIAT que se declara o VTN.
+- **DIAC (art. 6º, p. 11):** o contribuinte **ou seu sucessor** informa os dados cadastrais de cada imóvel e qualquer alteração. Prazo de <mark>60 dias</mark> da ocorrência para comunicar: desmembramento, anexação, transmissão por alienação, sucessão *causa mortis*, cessão de direitos e constituição de reservas ou **usufruto**.
+- **CAFIR (art. 6º, § 2º, p. 11):** as informações cadastrais <mark>integram o CAFIR, administrado pela Receita Federal</mark>, que pode, **a qualquer tempo**, solicitar informações para atualizá-lo. ⚠️ Segundo o PDF, na prática atual o DIAC da DITR não atualiza o CAFIR (IN RFB 2.203/2024 e CNIR); em prova vale a literalidade do art. 6º.
+- **DIAT (art. 8º, p. 10):** entrega **obrigatória, todo ano, por imóvel**. O VTN declarado reflete o **preço de mercado** de terras em **1º de janeiro** e vale como **autoavaliação**. **Dispensados** do DIAT os imóveis imunes ou isentos dos arts. 2º e 3º (§ 3º, Lei 13.043/2014).
+- **Multa por atraso (Lei 9.393, arts. 7º e 9º, Planalto; fora do PDF):** DIAC ou DIAT entregue espontaneamente fora do prazo → <mark>1% ao mês ou fração</mark> sobre o imposto devido, **não inferior a R$ 50,00**, sem prejuízo da multa e dos juros pela falta de recolhimento.
+
+> [!quote]- Texto literal: Lei 9.393/1996, arts. 6º a 9º (Planalto, vigente)
+> Art. 6º O contribuinte ou o seu sucessor comunicará ao órgão local da Secretaria da Receita Federal (SRF), por meio do Documento de Informação e Atualização Cadastral do ITR - DIAC, as informações cadastrais correspondentes a cada imóvel, bem como qualquer alteração ocorrida, na forma estabelecida pela Secretaria da Receita Federal.
+> § 1º É obrigatória, no prazo de sessenta dias, contado de sua ocorrência, a comunicação das seguintes alterações:
+> I - desmembramento;
+> II - anexação;
+> III - transmissão, por alienação da propriedade ou dos direitos a ela inerentes, a qualquer título;
+> IV - sucessão causa mortis;
+> V - cessão de direitos;
+> VI - constituição de reservas ou usufruto.
+> § 2º As informações cadastrais integrarão o Cadastro de Imóveis Rurais - CAFIR, administrado pela Secretaria da Receita Federal, que poderá, a qualquer tempo, solicitar informações visando à sua atualização.
+> § 3º Sem prejuízo do disposto no parágrafo único do art. 4º, o contribuinte poderá indicar no DIAC, somente para fins de intimação, endereço diferente daquele constante do domicílio tributário, que valerá para esse efeito até ulterior alteração.
+>
+> Art. 7º No caso de apresentação espontânea do DIAC fora do prazo estabelecido pela Secretaria da Receita Federal, será cobrada multa de 1% (um por cento) ao mês ou fração sobre o imposto devido não inferior a R$ 50,00 (cinqüenta reais), sem prejuízo da multa e dos juros de mora pela falta ou insuficiência de recolhimento do imposto ou quota.
+>
+> Art. 8º O contribuinte do ITR entregará, obrigatoriamente, em cada ano, o Documento de Informação e Apuração do ITR - DIAT, correspondente a cada imóvel, observadas data e condições fixadas pela Secretaria da Receita Federal.
+> § 1º O contribuinte declarará, no DIAT, o Valor da Terra Nua - VTN correspondente ao imóvel.
+> § 2º O VTN refletirá o preço de mercado de terras, apurado em 1º de janeiro do ano a que se referir o DIAT, e será considerado auto-avaliação da terra nua a preço de mercado.
+> § 3º O contribuinte cujo imóvel se enquadre nas hipóteses estabelecidas nos arts. 2º e 3º fica dispensado da apresentação do DIAT.
+>
+> Art. 9º A entrega do DIAT fora do prazo estabelecido sujeitará o contribuinte à multa de que trata o art. 7º, sem prejuízo da multa e dos juros de mora pela falta ou insuficiência de recolhimento do imposto ou quota.
+
+> [!info]- Ponte
+> - [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q37]]: a alternativa certa (B) é a literalidade do art. 6º, § 2º.
+
+### ITR: apuração — VTN, área tributável, VTNt, GU e alíquotas (Lei 9.393/1996, arts. 10, § 1º a § 6º, e 11; Lei 12.651/2012, art. 29, § 5º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Os conceitos do art. 10, § 1º (PDF 13, p. 11–12):**
+  - **VTN:** valor do imóvel **menos** construções, instalações e benfeitorias; culturas permanentes e temporárias; pastagens cultivadas e melhoradas; florestas plantadas.
+  - **Área tributável:** área total **menos** APP e reserva legal; áreas de interesse ecológico declaradas por ato federal ou estadual; áreas imprestáveis declaradas de interesse ecológico; servidão ambiental; florestas nativas em estágio médio ou avançado de regeneração; áreas alagadas para reservatório de hidrelétrica autorizada.
+  - **VTNt:** <mark>VTN × (área tributável ÷ área total)</mark>.
+  - **Área aproveitável:** a passível de exploração agrícola, pecuária, granjeira, aquícola ou florestal, **menos** as benfeitorias úteis e necessárias e as áreas excluídas da tributável.
+  - **Área efetivamente utilizada:** a que **no ano anterior** foi plantada, serviu de pastagem (com índice de lotação), teve exploração extrativa (com índice de rendimento), atividade granjeira ou aquícola, ou projeto técnico.
+  - **GU:** <mark>área efetivamente utilizada ÷ área aproveitável</mark>, em percentual.
+- **Valor do imposto (art. 11, p. 12–13):** <mark>alíquota × VTNt</mark>; a alíquota sai do Anexo, cruzando **área total** e **GU**. Exemplo do PDF: VTN de R$ 500.000 e área tributável de 80% da total → VTNt de R$ 400.000. **Mínimo de R$ 10,00** (§ 2º).
+- **Sem área aproveitável (art. 11, § 1º, Planalto; fora do PDF):** aplicam-se as alíquotas do GU **acima de 80%**, conforme a área total.
+- **Regras do § 3º ao § 6º (Planalto; fora do PDF):** a Receita fixa os índices de lotação e de rendimento, ouvido o Conselho Nacional de Política Agrícola, e **dispensa** deles os imóveis com menos de 1.000, 500 ou 200 ha (mesmas três regiões da pequena gleba); o contribuinte pode usar dados do **arrendatário ou parceiro**; no extrativismo conta a área do **plano de manejo** aprovado e em dia; contam como utilizadas as áreas atingidas por **calamidade pública** decretada e as destinadas a **pesquisa** agrícola.
+- **APP sem ADA (STJ, REsp 665.123, p. 12):** o ITR é lançado por homologação, e a APP sai da base **sem** Ato Declaratório Ambiental do Ibama. A **reserva legal** sai integralmente; a mesma superfície enquadrada em duas exclusões é descontada **uma vez só** (p. 12).
+- **ADA × CAR (Lei 14.932/2024, p. 12):** a lei retirou a **obrigatoriedade do ADA** para reduzir o ITR (revogou o art. 17-O, § 1º, da Lei 6.938/1981) e autorizou o produtor a apresentar o **CAR** para apurar a área tributável (Lei 12.651/2012, art. 29, § 5º). Segundo o PDF, a vistoria do Ibama com novo ADA de ofício (Lei 6.938, art. 17-O, § 5º) não torna o ADA obrigatório.
+
+**Anexo da Lei 9.393/1996: alíquotas (%) por área total e GU (p. 13; conferido no Planalto)**
+
+| Área total do imóvel (ha) | GU maior que 80% | maior que 65 até 80 | maior que 50 até 65 | maior que 30 até 50 | até 30 |
+| --- | --- | --- | --- | --- | --- |
+| Até 50 | 0,03 | 0,20 | 0,40 | 0,70 | 1,00 |
+| Maior que 50 até 200 | 0,07 | 0,40 | 0,80 | 1,40 | 2,00 |
+| Maior que 200 até 500 | 0,10 | 0,60 | 1,30 | 2,30 | 3,30 |
+| Maior que 500 até 1.000 | 0,15 | 0,85 | 1,90 | 3,30 | 4,70 |
+| Maior que 1.000 até 5.000 | 0,30 | 1,60 | 3,40 | 6,00 | 8,60 |
+| Acima de 5.000 | 0,45 | 3,00 | 6,40 | 12,00 | 20,00 |
+
+> [!quote]- Texto literal: Lei 9.393/1996, arts. 10, § 1º a § 6º, e 11 (Planalto, vigente)
+> Art. 10. (...)
+> § 1º Para os efeitos de apuração do ITR, considerar-se-á:
+> I - VTN, o valor do imóvel, excluídos os valores relativos a:
+> a) construções, instalações e benfeitorias;
+> b) culturas permanentes e temporárias;
+> c) pastagens cultivadas e melhoradas;
+> d) florestas plantadas;
+> II - área tributável, a área total do imóvel, menos as áreas:
+> a) de preservação permanente e de reserva legal, previstas na Lei no 12.651, de 25 de maio de 2012;
+> b) de interesse ecológico para a proteção dos ecossistemas, assim declaradas mediante ato do órgão competente, federal ou estadual, e que ampliem as restrições de uso previstas na alínea anterior;
+> c) comprovadamente imprestáveis para qualquer exploração agrícola, pecuária, granjeira, aqüícola ou florestal, declaradas de interesse ecológico mediante ato do órgão competente, federal ou estadual;
+> d) sob regime de servidão ambiental;
+> e) cobertas por florestas nativas, primárias ou secundárias em estágio médio ou avançado de regeneração;
+> f) alagadas para fins de constituição de reservatório de usinas hidrelétricas autorizada pelo poder público.
+> III - VTNt, o valor da terra nua tributável, obtido pela multiplicação do VTN pelo quociente entre a área tributável e a área total;
+> IV - área aproveitável, a que for passível de exploração agrícola, pecuária, granjeira, aqüícola ou florestal, excluídas as áreas:
+> a) ocupadas por benfeitorias úteis e necessárias;
+> b) de que tratam as alíneas do inciso II deste parágrafo;
+> V - área efetivamente utilizada, a porção do imóvel que no ano anterior tenha:
+> a) sido plantada com produtos vegetais;
+> b) servido de pastagem, nativa ou plantada, observados índices de lotação por zona de pecuária;
+> c) sido objeto de exploração extrativa, observados os índices de rendimento por produto e a legislação ambiental;
+> d) servido para exploração de atividades granjeira e aqüícola;
+> e) sido o objeto de implantação de projeto técnico, nos termos do art. 7º da Lei nº 8.629, de 25 de fevereiro de 1993;
+> VI - Grau de Utilização - GU, a relação percentual entre a área efetivamente utilizada e a área aproveitável.
+> § 2º As informações que permitam determinar o GU deverão constar do DIAT.
+> § 3º Os índices a que se referem as alíneas "b" e "c" do inciso V do § 1º serão fixados, ouvido o Conselho Nacional de Política Agrícola, pela Secretaria da Receita Federal, que dispensará da sua aplicação os imóveis com área inferior a:
+> a) 1.000 ha, se localizados em municípios compreendidos na Amazônia Ocidental ou no Pantanal mato-grossense e sul-mato-grossense;
+> b) 500 ha, se localizados em municípios compreendidos no Polígono das Secas ou na Amazônia Oriental;
+> c) 200 ha, se localizados em qualquer outro município.
+> § 4º Para os fins do inciso V do § 1º, o contribuinte poderá valer-se dos dados sobre a área utilizada e respectiva produção, fornecidos pelo arrendatário ou parceiro, quando o imóvel, ou parte dele, estiver sendo explorado em regime de arrendamento ou parceria.
+> § 5º Na hipótese de que trata a alínea "c" do inciso V do § 1º, será considerada a área total objeto de plano de manejo sustentado, desde que aprovado pelo órgão competente, e cujo cronograma esteja sendo cumprido pelo contribuinte.
+> § 6º Será considerada como efetivamente utilizada a área dos imóveis rurais que, no ano anterior, estejam:
+> I - comprovadamente situados em área de ocorrência de calamidade pública decretada pelo Poder Público, de que resulte frustração de safras ou destruição de pastagens;
+> II - oficialmente destinados à execução de atividades de pesquisa e experimentação que objetivem o avanço tecnológico da agricultura.
+>
+> Art. 11. O valor do imposto será apurado aplicando-se sobre o Valor da Terra Nua Tributável - VTNt a alíquota correspondente, prevista no Anexo desta Lei, considerados a área total do imóvel e o Grau de Utilização - GU.
+> § 1º Na hipótese de inexistir área aproveitável após efetuadas as exclusões previstas no art. 10, § 1º, inciso IV, serão aplicadas as alíquotas, correspondentes aos imóveis com grau de utilização superior a 80% (oitenta por cento), observada a área total do imóvel.
+> § 2º Em nenhuma hipótese o valor do imposto devido será inferior a R$ 10,00 (dez reais).
+
+> [!quote]- Texto literal: Lei 12.651/2012, art. 29, § 5º, incluído pela Lei 14.932/2024 (Planalto)
+> § 5º É o produtor rural autorizado a apresentar o CAR de que trata o caput deste artigo, para fins de apuração da área tributável prevista no inciso II do § 1º do art. 10 da Lei nº 9.393, de 19 de dezembro de 1996, que dispõe sobre o Imposto sobre a Propriedade Territorial Rural (ITR).
+
+> [!tip]- Lupa: do VTN ao imposto
+> **A ideia em uma frase:** a alíquota mede o tamanho e a produtividade do imóvel (área total e GU); a base mede só o valor da terra que pode ser tributada (VTNt).
+> **O passo a passo:** (1) VTN = valor do imóvel sem benfeitorias, culturas, pastagens cultivadas e florestas plantadas; (2) área tributável = área total menos APP, reserva legal e demais exclusões; (3) VTNt = VTN × área tributável ÷ área total; (4) área aproveitável = área total menos benfeitorias e menos as exclusões; (5) GU = área utilizada ÷ área aproveitável; (6) alíquota do Anexo pela área **total** e pelo GU; (7) imposto = VTNt × alíquota, nunca abaixo de R$ 10,00. *Exemplo ilustrativo (sem lastro):* 1.000 ha, VTN de R$ 2.000.000, 200 ha de APP e reserva legal → área tributável 800 ha e VTNt R$ 1.600.000; aproveitável 750 ha (50 ha de benfeitorias), utilizada 525 ha → GU 70%; faixa "maior que 500 até 1.000" com GU "maior que 65 até 80" = 0,85% → ITR de R$ 13.600.
+> **O erro clássico:** aplicar a alíquota sobre o **VTN** em vez do **VTNt** (Q37 C da FGV 2023), usar a área tributável para achar a alíquota (é a área **total**) ou exigir ADA para excluir APP.
+
+> [!info]- Ponte
+> - [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q37]]: a alternativa C troca VTNt por VTN.
+
+### ITR: pagamento — prazo, quotas e acréscimos (Lei 9.393/1996, arts. 12 e 13)
+- [ ] status [dom:: 0] [peso:: 2]
+
+*Só pela Lei 9.393 (Planalto): o PDF 13 não trata do pagamento.*
+
+- **Prazo (art. 12):** até o **último dia útil do mês fixado para a entrega do DIAT**.
+- **Quotas (art. 12, p. u.):** à opção do contribuinte, em até <mark>3 quotas</mark> iguais, mensais e consecutivas; nenhuma **abaixo de R$ 50,00**; a primeira (ou única) vence no prazo do *caput*; as demais levam **Selic** acumulada mais **1%** no mês do pagamento; pode antecipar.
+- **Atraso (art. 13):** multa de mora de **0,33% ao dia**, limitada a <mark>20%</mark>, mais juros pela Selic e 1% no mês do pagamento.
+
+> [!quote]- Texto literal: Lei 9.393/1996, arts. 12 e 13 (Planalto, vigente)
+> Art. 12. O imposto deverá ser pago até o último dia útil do mês fixado para a entrega do DIAT.
+> Parágrafo único. À opção do contribuinte, o imposto a pagar poderá ser parcelado em até três quotas iguais, mensais e consecutivas, observando-se que:
+> I - nenhuma quota será inferior a R$ 50,00 (cinqüenta reais);
+> II - a primeira quota ou quota única deverá ser paga até a data fixada no caput;
+> III - as demais quotas, acrescidas de juros equivalentes à taxa referencial do Sistema de Liquidação e de Custódia (SELIC) para títulos federais, acumulada mensalmente, calculados a partir do primeiro dia do mês subseqüente à data fixada no caput até o último dia do mês anterior ao do pagamento, e de 1% (um por cento) no mês do pagamento, vencerão no último dia útil de cada mês;
+> IV - é facultado ao contribuinte antecipar, total ou parcialmente, o pagamento do imposto ou das quotas.
+>
+> Art. 13. O pagamento do imposto fora dos prazos previstos nesta Lei será acrescido de:
+> I - multa de mora calculada à taxa de 0,33% (zero vírgula trinta e três por cento), por dia de atraso, não podendo ultrapassar 20% (vinte por cento), calculada a partir do primeiro dia subseqüente ao do vencimento do prazo previsto para o pagamento do imposto até o dia em que ocorrer o seu pagamento;
+> II - juros de mora calculados à taxa a que se refere o art. 12, parágrafo único, inciso III, a partir do primeiro dia do mês subseqüente ao vencimento do prazo até o mês anterior ao do pagamento, e de 1% (um por cento) no mês do pagamento.
+
+### ITR: lançamento por homologação e de ofício; penhora e adjudicação ao Incra (Lei 9.393/1996, arts. 10, caput, 14 e 18)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Homologação (art. 10, caput; PDF 13, p. 10):** a apuração é **anual**, e o contribuinte apura e paga **sem prévio procedimento** do Fisco, sujeito a **homologação posterior**. ⚠️ Não é lançamento por declaração (Q37 D da FGV 2023).
+- **De ofício (art. 14, Planalto; fora do PDF):** falta de DIAC ou DIAT, **subavaliação** ou informação inexata, incorreta ou fraudulenta → a Receita lança de ofício com o **sistema de preços de terras** que ela institui e com área total, área tributável e GU apurados na fiscalização. Os preços seguem a Lei 8.629/1993 (art. 12, § 1º, II) e levantamentos das Secretarias de Agricultura; as multas são as dos demais tributos federais.
+- **Execução fiscal (art. 18, p. 13):** penhora ou arresto recaem **preferencialmente sobre o imóvel rural**, se não recaírem sobre dinheiro; a avaliação usa o VTN declarado e o art. 14 (§ 1º). A Fazenda pode, **ouvido o INCRA**, <mark>adjudicar para fins fundiários</mark> o imóvel penhorado, se a execução não for embargada ou se os embargos forem rejeitados (§ 2º); o imóvel vai para o <mark>patrimônio do INCRA</mark>, com carta de adjudicação e registro em nome dele (§ 4º). A diferença do art. 24 da Lei 6.830 pode ser depositada em **TDA** até o VTN declarado (§ 3º).
+
+> [!quote]- Texto literal: Lei 9.393/1996, arts. 10, caput, 14 e 18 (Planalto, vigente)
+> Art. 10. A apuração e o pagamento do ITR serão efetuados pelo contribuinte, independentemente de prévio procedimento da administração tributária, nos prazos e condições estabelecidos pela Secretaria da Receita Federal, sujeitando-se a homologação posterior.
+>
+> Art. 14. No caso de falta de entrega do DIAC ou do DIAT, bem como de subavaliação ou prestação de informações inexatas, incorretas ou fraudulentas, a Secretaria da Receita Federal procederá à determinação e ao lançamento de ofício do imposto, considerando informações sobre preços de terras, constantes de sistema a ser por ela instituído, e os dados de área total, área tributável e grau de utilização do imóvel, apurados em procedimentos de fiscalização.
+> § 1º As informações sobre preços de terra observarão os critérios estabelecidos no art. 12, § 1º, inciso II da Lei nº 8.629, de 25 de fevereiro de 1993, e considerarão levantamentos realizados pelas Secretarias de Agricultura das Unidades Federadas ou dos Municípios.
+> § 2º As multas cobradas em virtude do disposto neste artigo serão aquelas aplicáveis aos demais tributos federais.
+>
+> Art. 18. Na execução de dívida ativa, decorrente de crédito tributário do ITR, na hipótese de penhora ou arresto de bens, previstos no art. 11 da Lei nº 6.830, de 22 de setembro de 1980, será penhorado ou arrestado, preferencialmente, imóvel rural, não tendo recaído a penhora ou o arresto sobre dinheiro.
+> § 1º No caso do imóvel rural penhorado ou arrestado, na lavratura do termo ou auto de penhora, deverá ser observado, para efeito de avaliação, o VTN declarado e o disposto no art. 14.
+> § 2º A Fazenda Pública poderá, ouvido o INCRA, adjudicar, para fins fundiários, o imóvel rural penhorado, se a execução não for embargada ou se rejeitados os embargos.
+> § 3º O depósito da diferença de que trata o parágrafo único do art. 24 da Lei nº 6.830, de 22 de setembro de 1980, poderá ser feito em Títulos da Dívida Agrária, até o montante equivalente ao VTN declarado.
+> § 4º Na hipótese do § 2º, o imóvel passará a integrar o patrimônio do INCRA, e a carta de adjudicação e o registro imobiliário serão expedidos em seu nome.
+
+> [!tip]- Lupa: para onde vai o imóvel adjudicado
+> **A ideia em uma frase:** a adjudicação do art. 18 serve à reforma agrária, por isso o imóvel vai para o INCRA, e não para o caixa da União.
+> **O passo a passo:** (1) execução de ITR com penhora do imóvel rural; (2) sem embargos ou com embargos rejeitados, a Fazenda pode adjudicar, **ouvido o INCRA**; (3) a carta de adjudicação e o registro saem em nome do **INCRA**.
+> **O erro clássico:** "o imóvel passará a integrar o patrimônio específico do ente federado União" (Q37 E da FGV 2023).
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Lançamento]]: as três modalidades de lançamento no CTN.
+> - [[P2 - Direito Tributário#Garantias e Privilégios do Crédito Tributário (arts. 183 a 193 do CTN)]]: as garantias gerais do crédito.
+
+### ITR: administração pela RFB e convênios com o INCRA, os Estados e as confederações (Lei 9.393/1996, arts. 15 a 17)
+- [ ] status [dom:: 0] [peso:: 2]
+
+*Só pela Lei 9.393 (Planalto): o PDF 13 não trata destes artigos.*
+
+- **Administração (art. 15):** compete à **Receita Federal** a administração do ITR (arrecadação, tributação e fiscalização). O processo administrativo fiscal, a repetição de indébito, a consulta e a compensação seguem a legislação dos **demais tributos federais**.
+- **INCRA (art. 16):** a Receita pode delegar ao INCRA, por convênio, a **fiscalização das informações** do DIAC e do DIAT; o INCRA pode conveniar com Ibama, Funai e Secretarias Estaduais de Agricultura, e seus agentes têm **acesso ao imóvel particular**. A Receita administra o **CAFIR com apoio do INCRA** e põe as informações à disposição dele, sob o sigilo do art. 198 do CTN.
+- **Estados e confederações (art. 17):** convênios com a administração tributária das **unidades federadas** para delegar a **cobrança e o lançamento**, e com a **CNA** e a **CONTAG** para fornecer dados cadastrais que permitam cobrar as contribuições sindicais delas.
+
+> [!quote]- Texto literal: Lei 9.393/1996, arts. 15 a 17 (Planalto, vigente)
+> Art. 15. Compete à Secretaria da Receita Federal a administração do ITR, incluídas as atividades de arrecadação, tributação e fiscalização.
+> Parágrafo único. No processo administrativo fiscal, compreendendo os procedimentos destinados à determinação e exigência do imposto, imposição de penalidades, repetição de indébito e solução de consultas, bem como a compensação do imposto, observar-se-á a legislação prevista para os demais tributos federais.
+>
+> Art. 16. A Secretaria da Receita Federal poderá celebrar convênio com o Instituto Nacional de Colonização e Reforma Agrária - INCRA, com a finalidade de delegar as atividades de fiscalização das informações sobre os imóveis rurais, contidas no DIAC e no DIAT.
+> § 1º No exercício da delegação a que se refere este artigo, o INCRA poderá celebrar convênios de cooperação com o Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - IBAMA, Fundação Nacional do Índio - FUNAI e Secretarias Estaduais de Agricultura.
+> § 2º No uso de suas atribuições, os agentes do INCRA terão acesso ao imóvel de propriedade particular, para levantamento de dados e informações.
+> § 3o A Secretaria da Receita Federal, com o apoio do INCRA, administrará o CAFIR e colocará as informações nele contidas à disposição daquela Autarquia, para fins de levantamento e pesquisa de dados e de proposição de ações administrativas e judiciais.
+> § 4o Às informações a que se refere o § 3o aplica-se o disposto no art. 198 da Lei no 5.172, de 25 de outubro de 1966.
+>
+> Art. 17. A Secretaria da Receita Federal poderá, também, celebrar convênios com:
+> I - órgãos da administração tributária das unidades federadas, visando delegar competência para a cobrança e o lançamento do ITR;
+> II - a Confederação Nacional da Agricultura - CNA e a Confederação Nacional dos Trabalhadores na Agricultura - CONTAG, com a finalidade de fornecer dados cadastrais de imóveis rurais que possibilitem a cobrança das contribuições sindicais devidas àquelas entidades.
+
+> [!info]- Ponte
+> - [[#ITR: convênio com Municípios e DF — capacidade ativa e totalidade da arrecadação (Lei 11.250/2005, art. 1º; Decreto 6.433/2008, arts. 10 a 13)]]: o convênio com Municípios e DF, que é outro (Lei 11.250/2005).
+
+### ITR: quitação para crédito rural e registro, responsabilidade do registrador e VTN no ganho de capital (Lei 9.393/1996, arts. 19 a 21)
+- [ ] status [dom:: 0] [peso:: 2]
+
+*Só pela Lei 9.393 (Planalto): o PDF 13 não trata destes artigos.*
+
+- **Ganho de capital (art. 19):** desde 1º/1/1997, custo de aquisição e valor de venda do imóvel rural = o **VTN declarado** nos anos da aquisição e da alienação (observado o art. 14). Imóvel adquirido antes: custo = valor da **escritura pública**.
+- **Incentivos e crédito rural (art. 20):** dependem da prova do recolhimento do ITR dos <mark>últimos cinco exercícios</mark>, salvo exigibilidade suspensa ou execução com penhora efetivada; o **PRONAF** dispensa a prova.
+- **Registro de imóveis (art. 21):** é obrigatória a prova de pagamento do ITR dos **cinco últimos exercícios** para os atos dos arts. 167 e 168 da Lei 6.015/1973; o **serventuário** que descumprir responde **solidariamente** pelo imposto e acréscimos (CTN, art. 134).
+
+> [!quote]- Texto literal: Lei 9.393/1996, arts. 19 a 21 (Planalto, vigente)
+> Art. 19. A partir do dia 1º de janeiro de 1997, para fins de apuração de ganho de capital, nos termos da legislação do imposto de renda, considera-se custo de aquisição e valor da venda do imóvel rural o VTN declarado, na forma do art. 8º, observado o disposto no art. 14, respectivamente, nos anos da ocorrência de sua aquisição e de sua alienação.
+> Parágrafo único. Na apuração de ganho de capital correspondente a imóvel rural adquirido anteriormente à data a que se refere este artigo, será considerado custo de aquisição o valor constante da escritura pública, observado o disposto no art. 17 da Lei nº 9.249, de 26 de dezembro de 1995.
+>
+> Art. 20. A concessão de incentivos fiscais e de crédito rural, em todas as suas modalidades, bem como a constituição das respectivas contrapartidas ou garantias, ficam condicionadas à comprovação do recolhimento do ITR, relativo ao imóvel rural, correspondente aos últimos cinco exercícios, ressalvados os casos em que a exigibilidade do imposto esteja suspensa, ou em curso de cobrança executiva em que tenha sido efetivada a penhora.
+> Parágrafo único. É dispensada a comprovação de regularidade do recolhimento do imposto relativo ao imóvel rural, para efeito de concessão de financiamento ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar - PRONAF.
+>
+> Art. 21. É obrigatória a comprovação do pagamento do ITR, referente aos cinco últimos exercícios, para serem praticados quaisquer dos atos previstos nos arts. 167 e 168 da Lei nº 6.015, de 31 de dezembro de 1973 (Lei dos Registros Públicos), observada a ressalva prevista no caput do artigo anterior, in fine.
+> Parágrafo único. São solidariamente responsáveis pelo imposto e pelos acréscimos legais, nos termos do art. 134 da Lei nº 5.172, de 25 de outubro de 1966 - Sistema Tributário Nacional, os serventuários do registro de imóveis que descumprirem o disposto neste artigo, sem prejuízo de outras sanções legais.
+
+> [!info]- Ponte
+> - [[#IRPF: tributação definitiva — ganhos de capital e ganhos líquidos (RIR/2018, art. 153)]]: o ganho de capital da pessoa física.
+> - [[P2 - Direito Tributário#Certidão Negativa (arts. 205 a 208 do CTN)]]: prova de quitação em geral.
+
+> [!example]- Cobrado em prova (PDF 13)
+> - **FGV 2024, OAB; IMPARH 2024, PGM Fortaleza; AVANÇASP 2024, Paraty; CESPE 2025, CAU-MG (p. 19–25):** o Município que opta fica com a **totalidade** (não metade); é delegação de capacidade ativa, não transferência de competência; a fiscalização não é privativa dos agentes federais; o convênio não é vedado → [[#ITR: convênio com Municípios e DF — capacidade ativa e totalidade da arrecadação (Lei 11.250/2005, art. 1º; Decreto 6.433/2008, arts. 10 a 13)]].
+> - **CESPE 2024, Mossoró (p. 26–27):** "competência residual" municipal para instituir o ITR → errado; a residual é da União (CF, art. 154, I) → [[#ITR: convênio com Municípios e DF — capacidade ativa e totalidade da arrecadação (Lei 11.250/2005, art. 1º; Decreto 6.433/2008, arts. 10 a 13)]].
+> - **CESPE 2025, InoversaSul (p. 16–17):** ITR "municipal" vinculado a projetos rurais → errado (União; não afetação, CF, art. 167, IV).
+> - **Objetiva 2025, Rio do Oeste; IDIB 2021, Verdejante; IDECAN 2024, PGE-BA (p. 15–16, 22–23 e 29–30):** progressividade contra a improdutividade (certo); ITR "incidirá" sobre a pequena gleba (errado); competência da União e dos Municípios (errado); ITR progressivo sobre área abandonada é devido → [[#ITR: extrafiscalidade, imunidade da pequena gleba e isenções (CF, art. 153, § 4º; Lei 9.393/1996, arts. 2º, 3º e 3º-A)]].
+> - **VUNESP 2021, Câmara de Potim (p. 30):** a não incidência sobre a pequena gleba é **imunidade específica** → [[#ITR: extrafiscalidade, imunidade da pequena gleba e isenções (CF, art. 153, § 4º; Lei 9.393/1996, arts. 2º, 3º e 3º-A)]].
+> - **IBGP 2025, TJ-PR; AVANÇASP 2025, Morungaba (2); Igeduc 2025, Calumbi; FUNDATEC 2024, Giruá; TJ-SP 2022; Suzano 2022 (p. 14–20 e 27–29):** competência da União e fato gerador do art. 29; "detenção" não está no art. 29 → [[#ITR: fato gerador, imóvel rural, zona urbana e destinação (CTN, arts. 29 e 32; DL 57/1966, art. 15; Lei 9.393/1996, art. 1º)]].
+> - **OBJETIVA 2024, Gentil; AVANÇASP 2024, Pedreira; IGECS 2020, São Vicente (p. 23–26 e 31):** base = **valor fundiário**, não valor venal (IPTU), valor dos bens transmitidos (ITBI) nem renda (IR) → [[#ITR: contribuinte, responsável e imóvel invadido (CTN, arts. 30 e 31; Lei 9.393/1996, arts. 4º e 5º)]].
+> - **CESPE 2021, CODEVASF (p. 29):** APP excluída da base sem ADA do Ibama (certo) → [[#ITR: apuração — VTN, área tributável, VTNt, GU e alíquotas (Lei 9.393/1996, arts. 10, § 1º a § 6º, e 11; Lei 12.651/2012, art. 29, § 5º)]].
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q37 (gab. B · oficial)
+> **Trecho usado:** [[#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]] (art. 6º, § 2º: CAFIR administrado pela Receita, que pode pedir informações a qualquer tempo)
+> **Como cobrou:** literalidade — Fazenda Esperança com 75% da área em Alfa e sede em Beta; a certa é "(B) As informações cadastrais deste imóvel rural integram o Cadastro de Imóveis Rurais – CAFIR, administrado pela Secretaria Especial da Receita Federal do Brasil, que poderá, a qualquer tempo, solicitar informações visando à sua atualização."
+> **A armadilha:** (A) domicílio em Alfa, pela maior parte da área → [[#ITR: imóvel em mais de um município, domicílio e endereço para intimação (Lei 9.393/1996, arts. 1º, § 3º, 4º, p. u., e 6º, § 3º)]]; (C) alíquota sobre o VTN → [[#ITR: apuração — VTN, área tributável, VTNt, GU e alíquotas (Lei 9.393/1996, arts. 10, § 1º a § 6º, e 11; Lei 12.651/2012, art. 29, § 5º)]]; (D) lançamento por declaração → [[#ITR: lançamento por homologação e de ofício; penhora e adjudicação ao Incra (Lei 9.393/1996, arts. 10, caput, 14 e 18)]]; (E) imóvel adjudicado para a União → [[#ITR: lançamento por homologação e de ofício; penhora e adjudicação ao Incra (Lei 9.393/1996, arts. 10, caput, 14 e 18)]].
+> **Lastro:** PDF 13, p. 8, 10–13 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q37]]
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q28 (gab. D · oficial)
+> **Trecho usado:** [[#ITR: fato gerador, imóvel rural, zona urbana e destinação (CTN, arts. 29 e 32; DL 57/1966, art. 15; Lei 9.393/1996, art. 1º)]] (DL 57/66, art. 15) e [[#ITR: contribuinte, responsável e imóvel invadido (CTN, arts. 30 e 31; Lei 9.393/1996, arts. 4º e 5º)]] (foreiro contribuinte)
+> **Como cobrou:** caso — auditores da Receita desacatados pelo foreiro num terreno de marinha em área urbana com cultivo de hortaliças; a certa (D) é a requisição da força pública (CTN, art. 200), matéria de Direito Tributário.
+> **A armadilha:** (A) aforamento afasta o ITR; (B) área urbana → IPTU; (C) foreiro não é contribuinte; (E) fiscalização só municipal → [[#ITR: convênio com Municípios e DF — capacidade ativa e totalidade da arrecadação (Lei 11.250/2005, art. 1º; Decreto 6.433/2008, arts. 10 a 13)]].
+> **Lastro:** PDF 13, p. 6–9 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q28]]
 
 ## IOF
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]

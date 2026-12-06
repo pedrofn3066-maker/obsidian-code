@@ -751,8 +751,9 @@
 > > **(B)** O <mark style="background:#fff88f">CAFIR é administrado pela RFB</mark>, que pode pedir informações para atualizá-lo a qualquer tempo. **(A)** troca o critério (vale o município da sede); **(C)** usa a área total, e não a tributável; **(D)** chama de lançamento por declaração (é por homologação); **(E)** manda o imóvel para a União, quando vai ao Incra.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Federal#ITR]] — marcado (tracker `[prova:: N]`; nota em esqueleto)
-> > **Fonte:** resolução própria (Lei 9.393/96, arts. 4º, 6º, 10, 11 e 18); nota em esqueleto
+> > [[P2 - Legislação Tributária Federal#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]] — marcado (callout `Prova anterior` no `## ITR`)
+> > [[P2 - Legislação Tributária Federal#ITR: apuração — VTN, área tributável, VTNt, GU e alíquotas (Lei 9.393/1996, arts. 10, § 1º a § 6º, e 11; Lei 12.651/2012, art. 29, § 5º)]] — vizinho · VTN × VTNt (alternativa C)
+> > **Fonte:** cofre (Lei 9.393/96, arts. 1º, § 3º, 4º, 6º, 10, 11 e 18, literal do Planalto na nota)
 
 ### Q38
 
