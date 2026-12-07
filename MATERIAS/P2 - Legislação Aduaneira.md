@@ -124,12 +124,12 @@ status: esqueleto
 - **Primeiro passo** para operar: habilitar o declarante no Siscomex e credenciar seus representantes, na **RFB**, pelo sistema **Habilita** do Portal Único; na maioria dos casos a habilitação é **automática e imediata** (p. 6–7 e 18).
 - **RADAR** (Ambiente de Registro e Rastreamento da Atuação dos Intervenientes Aduaneiros): o sistema **interno da RFB** que registra e controla a habilitação. "Habilitação no RADAR" é o mesmo que habilitação no Siscomex (p. 20).
 - **Declarantes de mercadorias** (p. 18): importador, exportador, **adquirente** (conta e ordem), **encomendante** e a PJ da **ZFM** que interna mercadoria no resto do País.
-- **Três modalidades** (IN 1.984, arts. 16 e 17, segundo o PDF):
+- **Três modalidades** (IN 1.984, arts. 16 e 17, conferidos no site de normas da RFB em 07/12/2026):
   - **Expressa:** <mark>S.A. de capital aberto</mark> (ações em bolsa ou balcão) e suas **subsidiárias integrais**; **empresa pública** e **sociedade de economia mista**. Presumidamente idôneas, <mark>sem limite</mark> de operações;
   - **Limitada:** capacidade financeira estimada até **US$ 150 mil**, em duas faixas: até <mark>US$ 50 mil</mark> ou até <mark>US$ 150 mil</mark> em importações **por período de 6 meses consecutivos**, pelo **valor aduaneiro**. O próprio sistema **barra** a declaração que estoure o limite (p. 19);
   - **Ilimitada:** capacidade financeira **acima de US$ 150 mil**, sem limite.
 - **Por que existe:** combater a **interposição fraudulenta** ("laranja" que empresta o nome para esconder o real operador), usada para lavagem de dinheiro e para ocultar infrator aduaneiro (p. 19–20).
-- **Dispensados de habilitação, segundo o PDF** (p. 20):
+- **Dispensados de habilitação** (IN 1.984, art. 19, conferido em 07/12/2026; p. 20 do PDF):
   - **pessoa física**, em nome próprio, para atividade profissional, uso ou consumo próprio ou coleção, <mark>não para revender</mark> (não entra o produtor rural com CNPJ);
   - <mark>órgãos da administração pública direta, autárquica ou fundacional</mark>, de qualquer ente;
   - missões diplomáticas, repartições consulares e representações de organismos internacionais;
@@ -137,9 +137,11 @@ status: esqueleto
   - **remessas internacionais** (Correios, courier), fora do regime comum;
   - quem só **retifica ou consulta** declaração antiga, sem registrar operação nova;
   - depositários, agentes marítimos, transportadores, consolidadores etc., nas suas **atividades-fim**, sem importar ou exportar em nome próprio.
-- ⚠️ **O PDF se contradiz:** a teoria (p. 20) põe a **administração pública direta** entre os **dispensados**; o comentário da questão **CODESP 2011** (p. 12) diz que "até mesmo os órgãos da administração direta devem habilitar-se". O comentário segue a norma antiga. Fica a regra da teoria, pela IN 1.984. **Pendente:** conferir a IN 1.984 na fonte oficial (o site de normas da RFB não abriu por download em 06/12/2026).
+- **A dispensa não vale** (IN 1.984, art. 19, parágrafo único): (I) para quem usa a dispensa das operações simplificadas, de Correios ou de *courier* mas importa na modalidade **porta a porta**; (II) para os intervenientes das atividades-fim quando importam, exportam ou internam mercadoria da ZFM **em nome próprio**; (III) para o **produtor rural pessoa física** do art. 4º, § 2º, X.
+- **Fora do limite da modalidade Limitada** (IN 1.984, art. 17, §§ 2º a 4º): exportação, internação de mercadoria da ZFM, importação por conta e ordem (para a **importadora**) e importação **sem cobertura cambial**. O limite alcança o **adquirente** na conta e ordem e, na encomenda, a importadora e o encomendante. Expressa e Ilimitada não têm limite.
+- ⚠️ **O PDF se contradiz:** a teoria (p. 20) põe a **administração pública direta** entre os **dispensados**; o comentário da questão **CODESP 2011** (p. 12) diz que "até mesmo os órgãos da administração direta devem habilitar-se". O comentário segue a norma antiga. Fica a regra da teoria, **confirmada na fonte oficial**: a IN 1.984, art. 19, II (redação da IN RFB 2.292/2025), dispensa os órgãos da administração pública direta, autárquica ou fundacional (site de normas da RFB, 07/12/2026).
 
-> [!quote]- Texto literal: IN RFB 1.984/2020, arts. 16 e 17, caput e § 1º (transcrito no PDF, p. 18–19; sem conferência na fonte oficial)
+> [!quote]- Texto literal: IN RFB 1.984/2020, arts. 16, 17 (caput e §§ 1º a 4º) e 19 (site de normas da RFB, conferido em 07/12/2026; cópia em `inbox/RFB/fontes-oficiais/`)
 > Art. 16. A habilitação do declarante de mercadorias para atuar no comércio exterior poderá ser concedida em uma das seguintes modalidades:
 > I - Expressa, no caso de:
 > a) pessoa jurídica constituída sob a forma de sociedade anônima de capital aberto, com ações negociadas em bolsa de valores ou no mercado de balcão, e suas subsidiárias integrais; ou
@@ -152,6 +154,30 @@ status: esqueleto
 > II - US$ 150.000,00 (cento e cinquenta mil dólares dos Estados Unidos da América), ou o equivalente em outra moeda, caso sua capacidade financeira estimada seja superior ao valor referido no inciso I e igual ou inferior ao fixado neste inciso II.
 >
 > § 1º Para fins de apuração dos limites estabelecidos neste artigo, as operações de importação serão consideradas pelo valor aduaneiro das mercadorias.
+> § 2º Não estão sujeitas aos limites estabelecidos neste artigo as operações de:
+> I - exportação;
+> II - internação de mercadorias da ZFM;
+> III - importação por conta e ordem de terceiros, em relação à pessoa jurídica importadora; e
+> IV - importação sem cobertura cambial.
+> § 3º Os limites estabelecidos neste artigo aplicam-se, inclusive, às operações de:
+> I - importação por conta e ordem de terceiros, em relação ao adquirente de mercadoria importada por sua conta e ordem; e
+> II - importação por encomenda, tanto em relação à pessoa jurídica importadora quanto em relação ao encomendante predeterminado.
+> § 4º O declarante de mercadorias habilitado na modalidade Expressa ou Ilimitada não está sujeito aos limites de operação de que trata este artigo.
+>
+> Art. 19. Estão dispensados da habilitação para atuarem no comércio exterior como declarantes de mercadorias:
+> I - as pessoas físicas, quando realizarem operações de comércio exterior em seus próprios nomes, observado o disposto no § 3º do art. 4º e ressalvado o disposto no inciso III do parágrafo único;
+> II - os órgãos da administração pública direta, autárquica ou fundacional, federal, estadual ou municipal, as missões diplomáticas ou repartições consulares de país estrangeiro ou as representações de órgãos internacionais; [Redação dada pela IN RFB nº 2.292, de 18 de novembro de 2025]
+> III - os demais declarantes de mercadorias, quando:
+> a) realizarem somente operações que:
+> 1. não se sujeitem a registro nos sistemas de comércio exterior;
+> 2. sejam formalizadas por meio de declaração simplificada; ou
+> 3. sejam efetuadas por intermédio da Empresa Brasileira de Correios e Telégrafos (ECT) ou de empresa de transporte expresso internacional, ressalvado o disposto no inciso I do parágrafo único; ou
+> b) utilizarem os sistemas de comércio exterior somente para retificar ou consultar declaração, caso tenham atuado no comércio exterior e estejam na condição de desabilitado ou sob os efeitos das sanções a que se referem os arts. 52 a 54, inclusive no caso de sucessão, hipótese em que é vedada a realização de outras operações; e
+> IV - os depositários, os agentes marítimos, as empresas de transporte expresso internacional, a ECT, os transportadores, os consolidadores e os desconsolidadores de carga, bem como outros intervenientes do comércio exterior, quando realizarem operações, nos sistemas de comércio exterior, relativas às suas atividades-fim.
+> Parágrafo único. A dispensa de habilitação não se aplica aos:
+> I - declarantes de mercadorias de que trata o inciso III do caput que realizarem operações de importação na modalidade porta a porta, nos termos do inciso III do art. 31 da Instrução Normativa RFB nº 1.737, de 15 de setembro de 2017;
+> II - intervenientes relacionados no inciso IV do caput quando realizarem operações de importação, exportação ou internação de mercadorias da ZFM em seus próprios nomes; e
+> III - produtores rurais pessoa física a que se refere o inciso X do § 2º do art. 4º.
 
 > [!tip]- Lupa: habilitação × licença
 > **A ideia em uma frase:** a **habilitação** (RFB, RADAR) diz **quem** pode operar e quanto; a **licença** (SECEX e anuentes) diz se **aquela mercadoria** pode entrar.
@@ -5906,7 +5932,7 @@ status: esqueleto
 > [!info] Fonte e data do texto
 > **Lastro:** Prof. Ricardo Vale, *Legislação Aduaneira para Receita Federal (Auditor Fiscal)*, aula 6 (Estratégia, PDF de 130 págs: `inbox/RFB/Legislacao-Aduaneira/6. Infrações e Penalidades Aduaneira.pdf`). Lote A (06/12/2026): teoria das p. 4–8, 14–18, 22–26 e 34–48; lote B (06/12/2026): multas, p. 57–73; lote C (06/12/2026): p. 82–123; mais as questões citadas pela página. PDF lido inteiro; as páginas desta seção são as desse PDF.
 > **Texto literal:** Regulamento Aduaneiro (**Decreto 6.759/2009**), página compilada do Planalto baixada em **05/12/2026** (cópia em `.vault-meta/leis/`), só a redação vigente (o riscado ficou de fora; ordinais "1o" normalizados para "1º"). Nas sanções aos intervenientes, a **Lei 10.833/2003, art. 76** (Planalto, mesma data), porque o RA, art. 735, não acompanhou a Lei 13.043/2014.
-> ⚠️ **Moeda:** o RA (art. 700) ainda fala em **R$ 10.000**; o PDF dá **US$ 10.000** pela **Lei 14.286/2021**, art. 14, que não consegui baixar do Planalto em 06/12/2026. Conferir antes de treinar esse ponto.
+> ⚠️ **Moeda:** o RA (art. 700) ainda fala em **R$ 10.000**; vale o limite de **US$ 10.000** da **Lei 14.286/2021**, art. 14, § 1º, I, conferido no Planalto em 07/12/2026 (cópia em `inbox/RFB/fontes-oficiais/`). A mesma lei (art. 28, XXVII, "a") revogou o art. 65 da Lei 9.069/1995, base do RA, art. 700.
 > **Só pelo PDF, sem conferência na fonte oficial:** a jurisprudência do STJ sobre perdimento de veículo (AgRg no REsp 1.295.754, REsp 1.153.767, AgRg no Ag 1.091.208 e REsp 1.072.040) e a doutrina sobre a natureza da pena de perdimento (p. 34–35).
 > ⚠️ **RA desatualizado nas multas:** o art. 725 ainda traz 150% para a multa qualificada (prevalece a Lei 9.430, art. 44, na redação da Lei 14.689/2023: 100%, ou 150% na reincidência); no art. 718, o PDF dá 25% e o RA vigente, de 20 a 50% (entrou o RA).
 > **Só no RA, sem conferir a lei de origem:** as multas dos arts. 702 a 734 (DL 37/1966, Lei 10.833/2003, Lei 11.898/2009 e outras), salvo a Lei 9.430.
@@ -6419,12 +6445,24 @@ status: esqueleto
 - [ ] status [dom:: 0] [peso:: 2]
 
 - **Regra:** perde-se a moeda nacional ou estrangeira **em espécie** acima do limite que **entra ou sai** do território aduaneiro (art. 700).
-- ⚠️ **Limite:** o RA ainda diz <mark>R$ 10.000,00</mark> (Lei 9.069/1995, art. 65). Segundo o PDF, a **Lei 14.286/2021, art. 14**, exige que entrada e saída de moeda passem por instituição autorizada a operar câmbio, salvo o porte em espécie de até <mark>US$ 10.000</mark> ou o equivalente (p. 44). **Pendente:** conferir a Lei 14.286 no Planalto.
+- ⚠️ **Limite:** o RA ainda diz <mark>R$ 10.000,00</mark> (Lei 9.069/1995, art. 65), mas esse art. 65 foi **revogado** pela Lei 14.286/2021 (art. 28, XXVII, "a"; em vigor um ano depois do DOU de 30/12/2021). Hoje vale a **Lei 14.286/2021, art. 14**: entrada e saída de moeda só por **instituição autorizada a operar câmbio**, salvo o porte em espécie de até <mark>US$ 10.000</mark> ou o equivalente (§ 1º, I); descumprida a regra, perde-se o **valor excedente** (§ 3º), em auto de infração lavrado por **Auditor-Fiscal** (§ 5º). Conferido no Planalto em 07/12/2026 (p. 44 do PDF).
 - **Só papel-moeda:** não entram títulos de crédito, cheques nem cheques de viagem (§ 1º).
 - **Zona secundária:** só quando as circunstâncias tornarem **evidente** a tentativa de entrada ou saída irregular (§ 2º).
 - **Viajante × não viajante:** com viajante, perde-se o **excedente**; <mark>não portada por viajante, perde-se tudo</mark> (§ 3º).
 - Não vale se a lei específica autorizar a entrada ou saída (§ 4º); não exclui as sanções penais (§ 5º).
 - **Limites de toda pena de perdimento:** **devido processo legal** (CF, art. 5º, LIV), com contraditório e ampla defesa, e **razoabilidade e proporcionalidade** (p. 45).
+
+> [!quote]- Texto literal: Lei 14.286/2021, art. 14, caput e §§ 1º, 3º, 4º e 5º; art. 28, XXVII, "a" (Planalto, 07/12/2026)
+> Art. 14. O ingresso no País e a saída do País de moeda nacional e estrangeira devem ser realizados exclusivamente por meio de instituição autorizada a operar no mercado de câmbio, à qual caberá a identificação do cliente e do destinatário ou do remetente.
+> § 1º O disposto no caput deste artigo não se aplica ao porte, em espécie, de valores:
+> I - até US$ 10.000,00 (dez mil dólares dos Estados Unidos da América) ou seu equivalente em outras moedas; e
+> II - cuja entrada no País ou saída do País seja comprovada na forma do regulamento de que trata o § 4º deste artigo.
+> (...)
+> § 3º O descumprimento do disposto neste artigo acarretará, após o devido processo legal, o perdimento do valor excedente aos limites referidos no § 1º deste artigo em favor do Tesouro Nacional, além das sanções penais previstas na legislação específica.
+> § 4º Compete à Secretaria Especial da Receita Federal do Brasil do Ministério da Fazenda regulamentar o disposto no § 1º deste artigo. (Redação dada pela Lei nº 14.651, de 2023)
+> § 5º A penalidade decorrente da infração de que trata o § 3º deste artigo será aplicada por Auditor-Fiscal da Receita Federal do Brasil e formalizada por meio de auto de infração acompanhado de termo de apreensão e, se for o caso, de termo de guarda, o qual deverá estar instruído com os termos, os depoimentos, os laudos e os demais elementos de prova indispensáveis à comprovação do ilícito. (Incluído pela Lei nº 14.651, de 2023)
+>
+> Art. 28. Ficam revogados: (...) XXVII - os seguintes dispositivos da Lei nº 9.069, de 29 de junho de 1995: a) art. 65; e b) art. 72;
 
 > [!quote]- Texto literal: RA, art. 700 (Planalto)
 > Art. 700. Aplica-se a pena de perdimento da moeda nacional ou estrangeira, em espécie, no valor excedente a R$ 10.000,00 (dez mil reais), ou o equivalente em moeda estrangeira, que ingresse no território aduaneiro ou dele saia (Lei nº 9.069, de 1995, art. 65, caput e § 1º, incisos I e II).
@@ -7591,18 +7629,19 @@ status: esqueleto
 > - [[#II: regimes de tributação simplificada, especial e unificada]]: o RTS e o Remessa Conforme.
 > - [[#Simplificação do despacho: DSI, faixas, OEA e priorização (RA, arts. 578, 579 e 579-A)]]: DSI, DIR e NTS.
 > - [[#Perdimento da mercadoria: as 22 hipóteses de dano ao Erário (RA, art. 689)]]: incisos XV e XVI (falsa declaração e fracionamento de remessas).
+> - [[#Verificação de origem não preferencial: país de origem, transformação substancial, competência e multas (Lei 12.546/2011, arts. 28 a 45)]]: a origem da mercadoria importada, inclusive por remessa, quando há medida de defesa comercial.
 
 ## Contencioso aduaneiro
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
 - Ficha RFB/FGV (`fichado`): [[07 - Contencioso Aduaneiro (Perdimento, Sanções, Consulta e Defesa Comercial)]]
-- ⚠️ **Pendente: verificação de origem não preferencial.** O PDF da aula 7 só traz o título do item (p. 60), sem texto; fica sem lastro até baixar a lei (provavelmente a **Lei 12.546/2011**, a conferir).
+- **Verificação de origem não preferencial:** o PDF da aula 7 só traz o título do item (p. 60), sem texto; o ponto foi escrito direto da **Lei 12.546/2011**, arts. 28 a 45 (Planalto, 07/12/2026) → [[#Verificação de origem não preferencial: país de origem, transformação substancial, competência e multas (Lei 12.546/2011, arts. 28 a 45)]].
 - A **investigação** antidumping e de subsídios (Decretos 8.058/2013 e 10.839/2021) fica em [[P2 - Comércio Internacional#Defesa comercial: antidumping, subsídios e salvaguardas (Artigo VI do GATT)]].
 
 > [!info] Fonte e data do texto
 > **Lastro:** Prof. Ricardo Vale, *Legislação Aduaneira para Receita Federal (Auditor Fiscal)*, aula 7 (Estratégia, PDF de 62 págs: `inbox/RFB/Legislacao-Aduaneira/7. Contencioso Aduaneiro (item 8).pdf`). Lote A (06/12/2026): teoria das p. 3–4, 7–8 e 10–11, mais as questões das p. 5–11. As páginas desta seção são as desse PDF.
 > **Texto literal:** **DL 1.455/1976**, arts. 27 a 27-F, página compilada do Planalto baixada em **06/12/2026** (cópia em `.vault-meta/leis/`); Regulamento Aduaneiro (**Decreto 6.759/2009**) e **Lei 10.833/2003**, cópias do Planalto de 05/12/2026. Só a redação vigente (o riscado ficou de fora; ordinais "1o" normalizados para "1º").
 > ⚠️ **RA desatualizado no rito do perdimento:** a **Lei 14.651/2023** revogou os §§ 1º a 4º do DL 1.455, art. 27, e criou os arts. 27-A a 27-F (impugnação, intimação, **duas instâncias**). O RA, art. 774, §§ 1º a 6º, ainda traz o rito antigo (remessa a julgamento em 15 dias e **decisão do Ministro em instância única**). Na multa do transportador, o RA, art. 781, § 3º, ainda diz **instância única** com o titular da unidade; a Lei 10.833, art. 75, §§ 3º a 3º-F, já tem duas instâncias. Prevalece a lei.
-> ⚠️ **Moeda:** o RA, art. 779, par. ún., diz que da decisão <mark>não cabe recurso</mark>; o DL 1.455, art. 27-F (Lei 14.651), manda aplicar os arts. 27-A a 27-E ao perdimento de moeda do **art. 14, § 3º, da Lei 14.286/2021**. Isso confirma que o perdimento de moeda hoje se apoia na Lei 14.286, mas o **limite de US$ 10.000** continua só pelo PDF (pendência da Nota 06).
+> ⚠️ **Moeda:** o RA, art. 779, par. ún., diz que da decisão <mark>não cabe recurso</mark>; o DL 1.455, art. 27-F (Lei 14.651), manda aplicar os arts. 27-A a 27-E ao perdimento de moeda do **art. 14, § 3º, da Lei 14.286/2021**. Isso confirma que o perdimento de moeda hoje se apoia na Lei 14.286; o **limite de US$ 10.000** (art. 14, § 1º, I) foi conferido no Planalto em 07/12/2026.
 > **Lote B (06/12/2026):** teoria das p. 13–17 e questões das p. 18–21. Literal do **Decreto 70.235/1972** (Planalto, baixado em 06/12/2026, `.vault-meta/leis/`) e da **Lei 9.430/1996**, arts. 48 a 50 (cópia em `.vault-meta/leis/`). As **IN RFB 2.058/2021 e 2.057/2021** (consulta) ficaram **só pelo PDF**. ⚠️ O RA, art. 790, § 1º, não acompanhou a Lei 12.788/2013 na competência; e o CTN, art. 107, § 3º (LC 236/2026), conflita com as INs sobre quem a solução alcança (marcado no `###` da divergência).
 > **Lote C (06/12/2026):** teoria das p. 21–23 e 27–31 e questões das p. 23–26 e 39–40. Literal do RA, do **Decreto 1.488/1995** (salvaguardas) e da **Lei 9.019/1995** (antidumping e compensatórios), estes dois baixados do Planalto em 06/12/2026 (`.vault-meta/leis/`). ⚠️ O RA, art. 784, ainda cita os Decretos 1.602 e 1.751/1995 (hoje 8.058/2013 e 10.839/2021, não baixados); o Decreto 1.488, art. 2º, ainda dá a salvaguarda aos Ministros (o RA, art. 771, dá à CAMEX).
 > **Só pelo PDF, sem conferência na fonte oficial:** a **Portaria MF 1.005/2023** (CEJUL: Equipe Nacional de Julgamento na 1ª instância, monocrática; Câmaras Recursais na 2ª, colegiada) e a Convenção de Quioto Revisada (Decreto 10.276/2020) como origem do duplo grau (p. 4 e 7).
@@ -8276,3 +8315,71 @@ status: esqueleto
 > - [[#Exigência do crédito no processo aduaneiro: remessa ao PAF (RA, arts. 768 e 769)]]: a mesma lógica do PAF para a exigência de ofício.
 > - [[#Decadência, prescrição e restituição (RA, arts. 752 a 757)]]: os 5 anos dos tributos aduaneiros, para comparar.
 
+
+### Verificação de origem não preferencial: país de origem, transformação substancial, competência e multas (Lei 12.546/2011, arts. 28 a 45)
+- [ ] status [dom:: 0] [peso:: 2]
+
+> [!info] Fonte
+> **Lastro:** só a lei. O PDF da aula 7 do Estratégia traz apenas o título do item (p. 60). **Texto literal:** Lei 12.546/2011, arts. 28 a 45, página compilada do Planalto baixada em 07/12/2026 (cópia em `inbox/RFB/fontes-oficiais/`), na redação vigente (alterações da Lei 14.195/2021). Não há questão FGV no cofre sobre o tema.
+
+- **Para que serve** (art. 28): as regras de origem do Acordo sobre Regras de Origem do GATT 1994 aplicam-se <mark>só a instrumentos não preferenciais</mark> de política comercial (ex.: direito antidumping, compensatório, salvaguarda, cota). Origem **preferencial** (a dos acordos que reduzem tarifa, como o Mercosul) segue cada acordo.
+- **Investigação × cobrança** (arts. 29 e 30): a investigação de defesa comercial da Secex parte da **origem declarada**; a medida é imposta por **ato da Camex**. Quando a medida foi fixada com base na origem, a **RFB cobra** aplicando as regras de origem dos arts. 31 e 32.
+- **País de origem** (art. 31): aquele onde a mercadoria foi <mark>produzida</mark> ou, se houver material ou mão de obra de mais de um país, onde recebeu <mark>transformação substancial</mark>. Respeitam-se os critérios de tratado de que o Brasil seja parte.
+  - **Produzida** (§ 1º): produtos **totalmente obtidos** no país (vegetais colhidos, animais nascidos e criados, caça, pesca, minerais, pesca em alto-mar por barco de bandeira do país etc.) ou elaborados ali só com materiais originários dele.
+  - **Transformação substancial** (§ 2º): (I) o produto passa a ter **nova individualidade**, classificado em <mark>posição do SH (4 primeiros dígitos)</mark> diferente da dos materiais não originários; **ou** (II) o valor aduaneiro dos materiais não originários <mark>não passa de 50% do valor FOB</mark> do produto.
+  - **Operações mínimas não dão origem** (§ 3º): montagem, embalagem, fracionamento, seleção, classificação, marcação, composição de sortimentos e simples diluição, **ainda que** mudem a posição tarifária ou cumpram o § 2º.
+  - **Regra residual** (§ 4º): sem atender o § 2º, a origem é a do país dos materiais com <mark>maior participação no valor FOB</mark>.
+  - **Critérios específicos** (art. 32): o Poder Executivo pode fixá-los, e eles prevalecem sobre o art. 31.
+- **Quem verifica** (arts. 33, 36 e 39):
+  - **Secex**: na fase de **licenciamento de importação**, por denúncia ou de ofício (art. 36);
+  - **RFB**: no curso do **despacho aduaneiro** ou em ação fiscal iniciada **depois do desembaraço**, e aplica as multas (art. 39).
+  - As duas verificam autenticidade, veracidade e observância das regras (art. 33), notificam uma à outra a abertura e a conclusão das investigações e atuam de forma coordenada (art. 44).
+- **Comprovação** (art. 34): o exportador, produtor ou importador informa localização do produtor, capacidade operacional, processo de fabricação, matérias-primas e índice de materiais não originários; cabe diligência nos estabelecimentos.
+- **Consequências:**
+  - produto sob **restrição quantitativa** sem a origem comprovada → **devolução ao exterior**, por conta do importador (art. 40), limitada ao que exceder a cota; e, durante o despacho, multa de <mark>R$ 5.000,00 por dia</mark>, do registro da DI até a devolução, sem prejuízo do abandono (art. 41);
+  - nos demais casos, falta de comprovação da origem → multa de <mark>30% do valor aduaneiro</mark> (art. 42);
+  - as multas **não impedem** a cobrança, provisória ou definitiva, de antidumping, compensatório ou salvaguarda (art. 43).
+
+> [!quote]- Texto literal: Lei 12.546/2011, arts. 28, 30, 31, 32, 33, 36, 39 a 43 (Planalto, 07/12/2026)
+> Art. 28. As regras de origem de que trata o Acordo sobre Regras de Origem do Acordo Geral sobre Tarifas Aduaneiras e Comércio 1994 (Gatt), aprovado pelo Decreto Legislativo nº 30, de 15 de dezembro de 1994, e promulgado pelo Decreto nº 1.355, de 30 de dezembro de 1994, serão aplicadas tão somente em instrumentos não preferenciais de política comercial, de forma consistente, uniforme e imparcial.
+>
+> Art. 30. Nos casos em que a aplicação de medida de defesa comercial tiver sido estabelecida por ato específico da Camex com base na origem dos produtos, a cobrança dos valores devidos será realizada pela Secretaria da Receita Federal do Brasil, considerando as regras de origem não preferenciais estabelecidas nos arts. 31 e 32 desta Lei.
+>
+> Art. 31. Respeitados os critérios decorrentes de ato internacional de que o Brasil seja parte, tem-se por país de origem da mercadoria aquele onde houver sido produzida ou, no caso de mercadoria resultante de material ou de mão de obra de mais de um país, aquele onde houver recebido transformação substancial.
+> (...)
+> § 2º Entende-se ter passado por transformação substancial, para fins do disposto nos arts. 28 a 45 desta Lei: (Redação dada pela Lei nº 14.195, de 2021)
+> I - o produto em cuja elaboração tenham sido utilizados materiais não originários do país, quando resultante de processo de transformação que lhe confira uma nova individualidade, caracterizada pelo fato de estar classificado em posição tarifária, identificada pelos primeiros quatro dígitos do Sistema Harmonizado de Designação e de Codificação de Mercadorias, diferente da posição dos mencionados materiais, ressalvado o disposto no § 3º deste artigo; ou
+> II - o produto em cuja elaboração tenham sido utilizados materiais não originários do país, quando o valor aduaneiro desses materiais não exceder 50% (cinquenta por cento) do valor Free on Board (FOB) do produto, ressalvado o disposto no § 3º deste artigo.
+> § 3º Não será considerado originário do país exportador o produto resultante de operação ou de processo efetuado no seu território pelo qual adquira a forma final em que será comercializado quando, na operação ou no processo, for utilizado material não originário do país e consista apenas em montagem, embalagem, fracionamento em lotes ou volumes, seleção, classificação, marcação, composição de sortimentos de mercadorias ou simples diluições em água ou outra substância que não altere as características do produto como originário ou outras operações ou processos equivalentes, ainda que esses resultem no cumprimento do disposto no § 2º deste artigo ou em outros critérios estabelecidos pelo Poder Executivo federal na forma do disposto no art. 32 desta Lei. (Redação dada pela Lei nº 14.195, de 2021)
+> § 4º Caso não sejam atendidos os requisitos referidos no § 2º deste artigo, o produto será considerado originário do país de origem dos materiais que representem a maior participação no valor FOB. (Incluído pela Lei nº 14.195, de 2021)
+>
+> Art. 32. O Poder Executivo poderá definir critérios de origem não preferenciais específicos.
+> Parágrafo único. Os requisitos específicos definidos com base no caput prevalecerão sobre os estabelecidos no art. 31 desta Lei.
+>
+> Art. 33. A Secretaria da Receita Federal do Brasil e a Secex, no âmbito de suas competências, promoverão a verificação de origem não preferencial sob os aspectos da autenticidade, veracidade e observância das normas previstas nos arts. 28 a 45 desta Lei ou em seus regulamentos.
+>
+> Art. 36. Compete à Secex realizar a verificação de origem não preferencial, mediante denúncia ou de ofício, na fase de licenciamento de importação.
+>
+> Art. 39. Compete à Secretaria da Receita Federal do Brasil realizar a verificação de origem não preferencial no curso do despacho aduaneiro ou durante a realização de ações fiscais aduaneiras iniciadas após o desembaraço de mercadorias e aplicar, quando cabível, as penalidades pecuniárias estabelecidas nesta Lei.
+>
+> Art. 40. No caso de importação de produto submetido à restrição quantitativa, quando não for comprovada a origem declarada, o importador é obrigado a devolver os produtos ao exterior.
+> § 1º O importador arcará com os ônus decorrentes da devolução ao exterior dos produtos a que se refere o caput. (Incluído pela Lei nº 14.195, de 2021)
+> § 2º Na hipótese de restrição quantitativa relativa à aplicação de cotas, a devolução ao exterior estará limitada ao que exceder a cota. (Incluído pela Lei nº 14.195, de 2021)
+>
+> Art. 41. Sem prejuízo da caracterização de abandono, nos termos do inciso II do art. 23 do Decreto-Lei nº 1.455, de 7 de abril de 1976, durante o curso do despacho aduaneiro, a importação de produto submetido a restrição quantitativa, quando a origem declarada não for comprovada, estará sujeita à multa de R$ 5.000,00 (cinco mil reais) por dia, contada da data do registro da Declaração de Importação até a data da efetiva devolução do produto ao exterior.
+>
+> Art. 42. Excetuado o caso previsto no art. 41 desta Lei, a falta de comprovação da origem não preferencial sujeitará o importador à multa de 30% (trinta por cento) sobre o valor aduaneiro da mercadoria.
+>
+> Art. 43. A aplicação de penalidades relacionadas com a comprovação de origem não prejudica a cobrança, provisória ou definitiva, de direito antidumping ou compensatório ou, ainda, de medidas de salvaguarda, pela Secretaria da Receita Federal do Brasil.
+
+> [!tip]- Lupa: de onde vem a mercadoria?
+> **A ideia em uma frase:** origem não preferencial é o "passaporte" que decide se a mercadoria pega o antidumping, a salvaguarda ou a cota aplicada a um país; mudar de embalagem num terceiro país não troca o passaporte.
+> **Passo a passo:** (1) foi totalmente obtida ou feita só com material do país? É de lá. (2) Usou material de fora? Mudou a posição do SH (4 dígitos) **ou** o material de fora ficou em até 50% do FOB? É de onde houve a transformação. (3) A operação foi só montagem, embalagem, mistura em água? Não conta. (4) Nada disso? Vale o país do material com maior peso no FOB.
+> **Exemplo ilustrativo (sem lastro):** pneu fabricado no país X, sob antidumping, é só reembalado no país Y e importado como "origem Y". A reembalagem não dá origem (§ 3º): é de X, paga o antidumping, e a falta de comprovação da origem declarada rende multa de 30% do valor aduaneiro (art. 42).
+> **O erro clássico:** dar à RFB a verificação no licenciamento (é da Secex, art. 36) ou à Secex a verificação no despacho (é da RFB, art. 39); achar que a multa afasta o antidumping (art. 43: não afasta).
+
+> [!info]- Ponte
+> - [[#Direitos antidumping e compensatórios: conceito, natureza e quem faz o quê (RA, arts. 784 e 785; Lei 9.019/1995, arts. 1º e 4º a 6º)]]: o direito que a origem decide cobrar.
+> - [[#Salvaguardas: conceito, provisória × definitiva, forma, prazo e natureza (RA, arts. 770 a 773; Decreto 1.488/1995, arts. 1º, 4º e 9º)]]: a outra medida não preferencial.
+> - [[#Licenciamento, declaração de importação e documentos instrutivos (RA, arts. 550 a 563)]]: o licenciamento, momento da verificação pela Secex.
+> - [[P2 - Comércio Internacional#Defesa comercial: antidumping, subsídios e salvaguardas (Artigo VI do GATT)]]: a investigação de defesa comercial.

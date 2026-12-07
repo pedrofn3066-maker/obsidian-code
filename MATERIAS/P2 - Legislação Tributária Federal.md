@@ -34,7 +34,7 @@ status: esqueleto
 
 - Imposto de <mark>competência privativa da União</mark> (CF, art. 153, IV), instituído pela Lei 4.502/1964 e consolidado no **Regulamento do IPI (RIPI, Decreto 7.212/2010)**; o CTN faz o papel de lei complementar de normas gerais (CF, art. 146, III). Arrecadado e administrado pela RFB, com Instruções Normativas próprias (p. 3).
 - **Extrafiscal** por vocação: a finalidade principal é intervir no comportamento dos agentes econômicos (ex. do PDF: redução do IPI de veículos para estimular o consumo). Cada produto tem alíquota própria na **TIPI** (Tabela de Incidência do IPI), com código específico definido pelas regras de classificação fiscal (p. 3).
-- **Tributo indireto:** quem recolhe (contribuinte de direito) não é quem suporta o ônus; o imposto vai embutido no preço até o **consumidor final** (p. 3).
+- **Tributo indireto:** <mark style="background:rgba(255,0,0,0.25)">quem recolhe (contribuinte de direito) não é quem suporta o ônus</mark>; o imposto vai embutido no preço até o **consumidor final** (p. 3).
 - **EC 132/2023 (ADCT, art. 126, III):** a partir de **2027**, o IPI terá <mark>alíquotas reduzidas a zero</mark>, **exceto** para os produtos com industrialização incentivada na **Zona Franca de Manaus** (critérios em lei complementar), e <mark>não incidirá de forma cumulativa com o Imposto Seletivo</mark> (art. 153, VIII). Finalidade da exceção: preservar o diferencial competitivo da ZFM (p. 4).
 - ⚠️ <mark style="background:rgba(255,0,0,0.25)">"O IPI será extinto em 2027" está errado</mark>: a regra é alíquota zero, com exceção, e o imposto continua existindo (p. 4).
 - **LC 214/2025, art. 454:** a partir de 1º/1/2027, alíquota zero para os produtos com alíquota **inferior a 6,5%** na TIPI vigente em 31/12/2023 que tenham sido industrializados na ZFM em 2024 **ou** tenham projeto técnico-econômico aprovado pelo CAS da Suframa entre 1º/1/2022 e a publicação da LC; a redução **não alcança** os bens de tecnologia da informação e comunicação (p. 4).
@@ -78,7 +78,7 @@ status: esqueleto
 - A referência é a **TIPI vigente**: o art. 69, parágrafo único, ainda cita a TIPI do Decreto 4.070/2001, mas a tabela em vigor foi aprovada pelo **Decreto 11.158/2022**, com alterações posteriores (p. 7).
 
 > [!quote]- Texto literal: RIPI, art. 69 (Planalto, vigente)
-> Art. 69. O Poder Executivo, quando se tornar necessário para atingir os objetivos da política econômica governamental, mantida a seletividade em função da essencialidade do produto, ou, ainda, para corrigir distorções, poderá reduzir alíquotas do imposto até zero ou majorá-las até trinta unidades percentuais (Decreto-Lei nº 1.199, de 1971, art. 4º).
+> Art. 69. O Poder Executivo, quando se tornar necessário para atingir os objetivos da política econômica governamental, mantida a seletividade em função da essencialidade do produto, ou, ainda, para corrigir distorções, poderá reduzir alíquotas do imposto até zero ou <mark style="background:rgba(255,0,0,0.25)">majorá-las até trinta unidades percentuais</mark> (Decreto-Lei nº 1.199, de 1971, art. 4º).
 >
 > Parágrafo único. Para efeito do disposto neste artigo, as alíquotas básicas são as constantes da TIPI, aprovada pelo Decreto nº 4.070, de 28 de dezembro de 2001 (Lei nº 10.451, de 2002, art. 7º).
 
@@ -435,9 +435,9 @@ status: esqueleto
 >
 > II - nos casos dos seus incisos IV e V:
 >
-> a) oficina é o estabelecimento que empregar, no máximo, cinco operários e, quando utilizar força motriz não dispuser de potência superior a cinco quilowatts; e
+> a) oficina é o estabelecimento que empregar, <mark style="background:rgba(255,0,0,0.25)">no máximo, cinco operários</mark> e, quando utilizar força motriz não dispuser de potência superior a cinco quilowatts; e
 >
-> b) trabalho preponderante é o que contribuir no preparo do produto, para formação de seu valor, a título de mão de obra, no mínimo com sessenta por cento.
+> b) trabalho preponderante é o que contribuir no preparo do produto, para formação de seu valor, a título de mão de obra, <mark style="background:rgba(255,0,0,0.25)">no mínimo com sessenta por cento</mark>.
 
 > [!example]- Prova anterior: RFB 2023 (FGV), Q40 (Específicos)
 > Pediu a **única** hipótese de incidência do IPI entre cinco atividades. Quatro eram exclusões literais do art. 5º: refrigerante *post mix* para venda direta (II), vestuário por encomenda em oficina (IV), manipulação em farmácia com receita (VI) e montagem de óculos com receita (IX). A certa foi a **(C)**: preparo de alimentos **em embalagem de apresentação para revenda** ao varejo, que é acondicionamento e falha nas duas condições do inciso I. Ver [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q40]].
@@ -504,7 +504,7 @@ status: esqueleto
 >
 > IV - os que consumirem ou utilizarem em outra finalidade, ou remeterem a pessoas que não sejam empresas jornalísticas ou editoras, o papel destinado à impressão de livros, jornais e periódicos, quando alcançado pela imunidade prevista no inciso I do art. 18 (Lei nº 9.532, de 1997, art. 40).
 >
-> Parágrafo único. Considera-se contribuinte autônomo qualquer estabelecimento de importador, industrial ou comerciante, em relação a cada fato gerador que decorra de ato que praticar (Lei nº 5.172, de 1966, art. 51, parágrafo único).
+> Parágrafo único. <mark style="background:rgba(255,0,0,0.25)">Considera-se contribuinte autônomo qualquer estabelecimento</mark> de importador, industrial ou comerciante, em relação a cada fato gerador que decorra de ato que praticar (Lei nº 5.172, de 1966, art. 51, parágrafo único).
 >
 > Art. 609. (...) IV - são considerados autônomos, para efeito de cumprimento da obrigação tributária, os estabelecimentos, ainda que pertencentes a uma mesma pessoa física ou jurídica;
 
@@ -894,7 +894,7 @@ status: esqueleto
 >
 > V - na saída de bens de produção dos associados para as suas cooperativas, equiparadas, por opção, a estabelecimento industrial;
 >
-> VI - no quarto dia da data da emissão da respectiva nota fiscal, quanto aos produtos que até o dia anterior não tiverem deixado o estabelecimento do contribuinte (Lei nº 4.502, de 1964, art. 2º e art. 5º, inciso I, alínea "d", e Decreto-Lei nº 1.133, de 1970, art. 1º);
+> VI - <mark style="background:rgba(255,0,0,0.25)">no quarto dia da data da emissão da respectiva nota fiscal</mark>, quanto aos produtos que até o dia anterior não tiverem deixado o estabelecimento do contribuinte (Lei nº 4.502, de 1964, art. 2º e art. 5º, inciso I, alínea "d", e Decreto-Lei nº 1.133, de 1970, art. 1º);
 >
 > VII - no momento em que ficar concluída a operação industrial, quando a industrialização se der no próprio local de consumo ou de utilização do produto, fora do estabelecimento industrial (Lei nº 4.502, de 1964, art. 2º, § 1º);
 >
@@ -1228,7 +1228,7 @@ status: esqueleto
 - **Acréscimo patrimonial** = variação positiva do patrimônio (bens, direitos e obrigações) num período; a DIRPF explica essa variação (p. 18).
 - **§ 1º:** incide <mark>independentemente da denominação, da origem e da forma de percepção</mark> da receita, e da **localização, condição jurídica ou nacionalidade da fonte** (p. 14). Efeitos:
   - origem **ilícita** também é tributada: <mark>*pecunia non olet*</mark> (STF, HC 77.530/RS; CTN, art. 118) (p. 15);
-  - rendimento recebido **em bens** é tributado pelo valor de mercado na data do recebimento (IN RFB 1.500/2014, citada no PDF) (p. 15);
+  - rendimento recebido **em bens** é tributado pelo valor de mercado na data do recebimento (IN RFB 1.500/2014, art. 3º, § 2º, normas RFB, conferido em 07/12/2026) (p. 15);
   - a fonte pode ser irregular ou até pessoa física incapaz (p. 15).
 - **§ 2º:** renda do **exterior** → é a <mark>lei</mark> (não decreto) que fixa as condições e o momento da disponibilidade (p. 15).
 
@@ -1327,8 +1327,8 @@ status: esqueleto
 
 > [!info]- Fonte do bloco
 > **Lastro:** *IRPF – Parte 1* (`6. IRPF – Parte 1.pdf`, 43 págs.), *IRPF – Parte 2* (`7. IRPF – Parte 2.pdf`, 89 págs.) e *IRPF – Parte 3* (`8. IRPF – Parte 3.pdf`, 103 págs., lotes A e B em 06/12/2026), Estratégia, Prof. Fábio Dutra, páginas citadas. Nos headings do PDF 8, as páginas citadas são as dele.
-> **Texto literal:** **RIR/2018 (Decreto 9.580/2018)** (arts. 1º a 63, 684, 702 a 705 e 918), **Lei 9.249/1995** (arts. 10, na redação da **Lei 15.270/2025**, e 22), **Lei 11.033/2004** (art. 3º, c/ Leis 14.130/2021 e 14.754/2023) e **Lei 11.053/2004** (art. 1º, c/ **Lei 14.803/2024**), conferidos na redação vigente do Planalto em 06/12/2026 (cópias em `.vault-meta/leis/`). Do PDF 8: **Lei 9.250/1995** (arts. 3º-A, 4º, 6º-A, 8º, 9º, 10, 11-A, 12 a 14, 16-A e 16-B) e **RIR/2018** (arts. 66 a 80, 115, 118 a 121, 153, 902, 909, 910 e 917), também do Planalto.
-> **Só pelo PDF (sem conferência direta na fonte oficial):** do PDF 8, **tabelas progressivas de 2026** (Lei 11.482/2007, art. 1º, não baixada), **IN RFB 1.500/2014** (arts. 22, 53, 62, 65, 72, 80, 92, 104 e 105, inclusive os limites de 6%/7%/3% das INs 2.141/2023 e 2.299/2025), **IN RFB 1.585/2015**, **INs RFB 2.043/2021, 2.181/2024 e 2.060/2021** (fim da DIRF), **PN Cosit 1/2002**, **IN SRF 208/2002** (arts. 35 e 36) e a IN anual da **obrigatoriedade da DIRPF** (exercício de 2025); dos PDFs 6 e 7, **IN SRF 208/2002** (PDF 6, p. 5, 7 e 9–11), **IN SRF 81/2001** (PDF 6, p. 17–19), **IN SRF 599/2005** (PDF 7, p. 22 e 24), **IN RFB 1.500/2014** e **IN RFB 1.645/2016** (PDF 7, p. 10, 13, 28–30 e 34–35), **MP 2.158-35/2001** (arts. 63, § 2º, e 65, PDF 7, p. 38–39), *Perguntas e Respostas* da RFB sobre dividendos no Simples (PDF 7, p. 19), pareceres PGFN/Cosit e ementas/súmulas do STJ citados.
+> **Texto literal:** **RIR/2018 (Decreto 9.580/2018)** (arts. 1º a 63, 684, 702 a 705 e 918), **Lei 9.249/1995** (arts. 10, na redação da **Lei 15.270/2025**, e 22), **Lei 11.033/2004** (art. 3º, c/ Leis 14.130/2021 e 14.754/2023) e **Lei 11.053/2004** (art. 1º, c/ **Lei 14.803/2024**), conferidos na redação vigente do Planalto em 06/12/2026 (cópias em `.vault-meta/leis/`). Conferidos depois no site de normas da RFB em 07/12/2026 (cópias em `inbox/RFB/fontes-oficiais/`): **IN RFB 1.500/2014** (arts. 3º, 5º, 11, 20 a 22, 28, 52, 53, 62, 72, 80, 92, 104 e 105, inclusive os limites de 6%/7%/3%) e **PN Cosit 1/2002**. Do PDF 8: **Lei 9.250/1995** (arts. 3º-A, 4º, 6º-A, 8º, 9º, 10, 11-A, 12 a 14, 16-A e 16-B) e **RIR/2018** (arts. 66 a 80, 115, 118 a 121, 153, 902, 909, 910 e 917), também do Planalto.
+> **Só pelo PDF (sem conferência direta na fonte oficial):** do PDF 8, **tabelas progressivas de 2026** (Lei 11.482/2007, art. 1º, não baixada), **IN RFB 1.585/2015**, **INs RFB 2.043/2021, 2.181/2024 e 2.060/2021** (fim da DIRF), **IN SRF 208/2002** (arts. 35 e 36) e a IN anual da **obrigatoriedade da DIRPF** (exercício de 2025); dos PDFs 6 e 7, **IN SRF 208/2002** (PDF 6, p. 5, 7 e 9–11), **IN SRF 81/2001** (PDF 6, p. 17–19), **IN SRF 599/2005** (PDF 7, p. 22 e 24), **IN RFB 1.645/2016** (PDF 7, p. 10, 13, 28–30 e 34–35), **MP 2.158-35/2001** (arts. 63, § 2º, e 65, PDF 7, p. 38–39), *Perguntas e Respostas* da RFB sobre dividendos no Simples (PDF 7, p. 19), pareceres PGFN/Cosit e ementas/súmulas do STJ citados.
 
 > [!example]- Cobrado em prova
 > - **FGV 2023, RFB — Auditor-Fiscal (Q35):** alienação de criptomoedas por R$ 30.000,00 no mês, abaixo do limite mensal de R$ 35.000,00 para bens e direitos de pequeno valor → ganho de capital **isento** (certa, A; erradas somam errado o limite ou negam o FG) → [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q35]], lupa em [[#IRPF: isenções no mercado financeiro e na alienação de bens e imóveis (RIR/2018, art. 35, IV a VI; Lei 11.033/2004, art. 3º)]].
@@ -1420,7 +1420,7 @@ Obrigações na saída do País:
 | **Declaração de Saída Definitiva (DSDP)** | Até o <mark>último dia útil de abril</mark> do ano-calendário subsequente ao da saída (período de 1º/1 até a véspera da saída + anos anteriores pendentes) | Até o <mark>último dia útil de abril</mark> do ano-calendário subsequente ao da caracterização | Em <mark>quota única</mark> até o prazo da DSDP; demais créditos não quitados reputam-se **vencidos nessa data**, salvo prazo menor (art. 918) |
 
 - **Cálculo e efeitos pós-saída (RIR/2018, art. 14, §§ 1º a 3º):** na DSDP o imposto usa a **soma das tabelas progressivas mensais** dos meses abrangidos no ano-calendário; após a saída definitiva, rendimentos no País sofrem tributação exclusiva na fonte ou definitiva; **sem entregar a declaração/comunicação**, o contribuinte segue tributado como **residente nos primeiros 12 meses** (alcançando renda no exterior) e como não residente só **a partir do 13º mês** (p. 10–11).
-- **Ausentes no exterior a serviço do País (RIR/2018, arts. 15, 37 e 684; IN RFB 1.500/2014, art. 5º, XVI, p. 5 e 11):** PF assalariada em moeda estrangeira por **autarquias ou repartições do Governo brasileiro** no exterior **mantém a condição de residente** (entrega DAA normal), mas <mark>apenas 25% dos rendimentos do trabalho assalariado são tributáveis</mark> (**75% isentos**), convertidos pelo dólar de **compra** do Bacen do **último dia útil da 1ª quinzena do mês anterior** ao pagamento.
+- **Ausentes no exterior a serviço do País (RIR/2018, arts. 15, 37 e 684; IN RFB 1.500/2014, arts. 5º, XVI, e 28, § 1º, p. 5 e 11):** PF assalariada em moeda estrangeira por **autarquias ou repartições do Governo brasileiro** no exterior **mantém a condição de residente** (entrega DAA normal), mas <mark>apenas 25% dos rendimentos do trabalho assalariado são tributáveis</mark> (**75% isentos**), convertidos pelo dólar de **compra** do Bacen do **último dia útil da 1ª quinzena do mês anterior** ao pagamento.
   - ⚠️ <mark style="background:rgba(255,0,0,0.25)">Ficam fora desse regime</mark>: o empregado de **empresa pública ou sociedade de economia mista** a serviço específico da empresa no exterior e o **contratado local** de representações diplomáticas (p. 11).
 
 > [!quote]- Texto literal: RIR/2018, arts. 14 a 19, 37, 684 e 918 (Planalto, vigente)
@@ -1834,7 +1834,7 @@ Sujeição passiva *causa mortis* por marco do fato gerador (p. 23–24):
 > 5. R$ 1.787,77 (um mil, setecentos e oitenta e sete reais e setenta e sete centavos), por mês, para o ano-calendário de 2014 e nos meses de janeiro a março do ano-calendário de 2015; e
 > 6. R$ 1.903,98 (um mil, novecentos e três reais e noventa e oito centavos), por mês, a partir do mês de abril do ano-calendário de 2015;
 > b) os proventos de aposentadoria ou reforma motivadas por acidente em serviço e aqueles percebidos pelos portadores de moléstia profissional, tuberculose ativa, alienação mental, esclerose múltipla, neoplasia maligna, cegueira, hanseníase, paralisia irreversível e incapacitante, cardiopatia grave, doença de Parkinson, espondiloartrose anquilosante, nefropatia grave, hepatopatia grave, estados avançados de doença de Paget (osteíte deformante), contaminação por radiação, síndrome de imunodeficiência adquirida e fibrose cística (mucoviscidose), com base em conclusão da medicina especializada, mesmo que a doença tenha sido contraída depois da aposentadoria ou da reforma (Lei nº 7.713, de 1988, art. 6º, caput, inciso XIV; e Lei nº 9.250, de 1995, art. 30, § 2º);
-> c) os valores recebidos a título de pensão, quando o beneficiário desse rendimento for portador de doença relacionada na alínea “b”, exceto aquela decorrente de moléstia profissional, com base em conclusão da medicina especializada, mesmo que a doença tenha sido contraída após a concessão da pensão (Lei nº 7.713, de 1988, art. 6º, caput, inciso XXI);
+> c) os valores recebidos a título de pensão, quando o beneficiário desse rendimento for portador de doença relacionada na alínea “b”, <mark style="background:rgba(255,0,0,0.25)">exceto aquela decorrente de moléstia profissional</mark>, com base em conclusão da medicina especializada, mesmo que a doença tenha sido contraída após a concessão da pensão (Lei nº 7.713, de 1988, art. 6º, caput, inciso XXI);
 > d) as pensões e os proventos concedidos na forma estabelecida no Decreto-Lei nº 8.794, de 23 de janeiro de 1946, no Decreto-Lei nº 8.795, de 23 de janeiro de 1946, e na Lei nº 2.579, de 23 de agosto de 1955, em decorrência de reforma ou de falecimento de ex-combatente da Força Expedicionária Brasileira (Lei nº 7.713, de 1988, art. 6º, caput, inciso XII);
 > e) as importâncias recebidas por pessoa com deficiência mental a título de pensão, pecúlio, montepio e auxílio, quando decorrentes de prestações do regime de previdência social ou de entidades de previdência privada (Lei nº 8.687, de 20 de julho de 1993, art. 1º);
 > f) a pensão especial recebida em decorrência da deficiência física conhecida como Síndrome da Talidomida, quando paga a seu portador (Lei nº 7.070, de 20 de dezembro de 1982, art. 1º e art. 4º-A);
@@ -1978,7 +1978,7 @@ Três isenções clássicas na alienação de bens/direitos e imóveis (p. 21–
 > VI - os seguintes rendimentos obtidos na alienação de bens e direitos:
 > a) o ganho de capital auferido na alienação de bens e direitos de pequeno valor, nos termos e nas condições estabelecidos nos § 2º e § 3º do art. 133, cujo preço unitário de alienação, no mês em que esta for realizada, seja igual ou inferior a (Lei nº 9.250, de 1995, art. 22):
 > 1. R$ 20.000,00 (vinte mil reais), na hipótese de alienação de ações negociadas no mercado de balcão; e
-> 2. R$ 35.000,00 (trinta e cinco mil reais), nas demais hipóteses;
+> 2. <mark style="background:rgba(255,0,0,0.25)">R$ 35.000,00 (trinta e cinco mil reais), nas demais hipóteses</mark>;
 > b) o ganho de capital auferido na alienação do único imóvel que o titular possua, cujo valor de alienação seja de até R$ 440.000,00 (quatrocentos e quarenta mil reais), desde que não tenha sido realizada qualquer outra alienação nos últimos cinco anos, nos termos e nas condições estabelecidos no § 4º do art. 13 3 (Lei nº 9.250, de 1995, art. 23);
 > c) o ganho auferido por pessoa física residente no País na venda de imóveis residenciais, desde que o alienante, no prazo de cento e oitenta dias, contado da data de celebração do contrato, aplique o produto da venda na aquisição de imóveis residenciais localizados no País, nos termos e nas condições estabelecidos no § 4º do art. 133 (Lei nº 11.196, de 21 de novembro de 2005, art. 39);
 > d) o valor correspondente ao percentual anual fixo de redução do ganho de capital na alienação de bem imóvel adquirido até 31 de dezembro de 1988, a que se refere o art. 149 (Lei nº 7.713, de 1988, art. 18); e
@@ -2031,6 +2031,7 @@ Três isenções clássicas na alienação de bens/direitos e imóveis (p. 21–
   - **Programas de nota fiscal, loterias e condomínio residencial:** créditos em espécie de **ICMS/ISS** de estímulo à nota fiscal (`h`, salvo sorteios em dinheiro, § 14); **prêmios em dinheiro em loterias** até o valor da **1ª faixa mensal** do IRPF (`i`); rendimentos de **condomínios residenciais até R$ 24.000,00/ano** (uso/locação de partes comuns, multas convencionais ou venda de ativos), desde que autorizados na convenção, revertidos ao custeio/extraordinárias e **não distribuídos** aos condôminos (`k`) (p. 27 e 30).
 - **Remessas ao exterior por pessoas físicas (IN RFB 1.500/2014, art. 11, X; IN RFB 1.645/2016, p. 28–31):**
   - **Fins educacionais, científicos ou culturais** (taxas escolares, congressos, exames de proficiência) e **tratamento médico-hospitalar no exterior** do remetente ou dependentes → **isentas** (p. 28).
+  - ⚠️ **Vigência dessa isenção:** pelo próprio art. 11, § 4º, da IN 1.500 (normas RFB, conferido em 07/12/2026), a isenção do inciso X vale só para fatos geradores **de 1º/1/2011 a 31/12/2015**. Não trate "isentas" como regra atual antes de conferir a base vigente (Lei 9.481/1997, art. 1º, e IN RFB 1.645/2016, ainda não baixadas).
   - **Gastos pessoais em viagens** (turismo, negócios, serviço, treinamento ou missões oficiais — hotéis, passagens, cruzeiros, aluguel de carro, seguro-viagem; extensível a PJ que custeie empregados/dirigentes CLT): <mark>não são mais isentas</mark>; sujeitam-se a **alíquotas reduzidas de IRRF** até o limite de **R$ 20.000,00/mês** (**2024: 6% · 2025: 7% · 2026: 8% · 2027: 9%**). O teto de R$ 20 mil/mês **não se aplica** a operadoras/agências de viagem; para beneficiário em **paraíso fiscal / regime privilegiado**, a redução é vedada, salvo cumprimento cumulativo dos 3 requisitos (identificação do efetivo beneficiário + capacidade operacional + documentação do preço/serviço; para agências nesse caso, alíquota de 6% até R$ 10 mil/mês por viajante) (p. 28–31).
 
 > [!quote]- Texto literal: RIR/2018, art. 35, VII e §§ 14 e 15; Lei 9.249/1995, art. 22, caput e § 1º (Planalto, vigente)
@@ -2057,8 +2058,11 @@ Três isenções clássicas na alienação de bens/direitos e imóveis (p. 21–
 > Art. 22. Os bens e direitos do ativo da pessoa jurídica, que forem entregues ao titular ou a sócio ou acionista. a título de devolução de sua participação no capital social, poderão ser avaliados pelo valor contábil ou de mercado.
 > § 1º No caso de a devolução realizar-se pelo valor de mercado, a diferença entre este e o valor contábil dos bens ou direitos entregues será considerada ganho de capital, que será computado nos resultados da pessoa jurídica tributada com base no lucro real ou na base de cálculo do imposto de renda e da contribuição social sobre o lucro líquido devidos pela pessoa jurídica tributada com base no lucro presumido ou arbitrado.
 
-> [!quote]- Texto literal: IN RFB 1.500/2014, art. 11, X — remessas educacionais e de saúde (PDF, p. 28)
-> São isentos ou não tributáveis: as remessas destinadas ao exterior para fins educacionais, científicos ou culturais, inclusive para pagamento de taxas escolares, de taxas de inscrição em congressos, conclaves, seminários ou assemelhados e de taxas de exame de proficiência, bem como as remessas efetuadas por pessoas físicas residentes no País para cobertura de despesas médico-hospitalares com tratamento de saúde, no exterior, do remetente ou de seus dependentes; (IN RFB 1.500/2014, art. 11, X)
+> [!quote]- Texto literal: IN RFB 1.500/2014, art. 11, X e § 4º — remessas educacionais e de saúde (normas RFB, 07/12/2026)
+> Art. 11. São isentos ou não se sujeitam ao imposto sobre a renda, os seguintes rendimentos: (...)
+> X - as remessas destinadas ao exterior para fins educacionais, científicos ou culturais, inclusive para pagamento de taxas escolares, de taxas de inscrição em congressos, conclaves, seminários ou assemelhados e de taxas de exame de proficiência, bem como as remessas efetuadas por pessoas físicas residentes no País para cobertura de despesas médico-hospitalares com tratamento de saúde, no exterior, do remetente ou de seus dependentes;
+> (...)
+> § 4º Aplica-se a isenção de que trata o inciso X do caput aos fatos geradores que ocorrerem entre 1º de janeiro de 2011 e 31 de dezembro de 2015.
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#10. ITCMD e IPVA (art. 155, I e III, CF)]]: herança e doação sujeitam-se ao ITCMD estadual, sendo isentas de IRPF para quem recebe (salvo ganho de capital na transferência acima do valor declarado).
@@ -2191,7 +2195,7 @@ Percentuais tributáveis mínimos no transporte e na garimpagem (p. 45–47):
 > I - honorários do livre exercício das profissões de médico, engenheiro, advogado, dentista, veterinário, professor, economista, contador, jornalista, pintor, escritor, escultor e de outras que lhes possam ser assemelhadas;
 > II - remuneração proveniente de profissões, ocupações e prestação de serviços não comerciais;
 > III - remuneração dos agentes, dos representantes e outras pessoas sem vínculo empregatício que, ao tomar parte em atos de comércio, não os pratiquem por conta própria;
-> IV - emolumentos e custas dos serventuários da Justiça, como tabeliães, notários, oficiais públicos e outros, quando não forem remunerados exclusivamente pelo erário;
+> IV - emolumentos e custas dos serventuários da Justiça, como tabeliães, notários, oficiais públicos e outros, <mark style="background:rgba(255,0,0,0.25)">quando não forem remunerados exclusivamente pelo erário</mark>;
 > V - corretagens e comissões de corretores, leiloeiros e despachantes, e de seus prepostos e seus adjuntos;
 > VI - lucros da exploração individual de contratos de empreitada unicamente de lavor, de qualquer natureza;
 > VII - direitos autorais de obras artísticas, didáticas, científicas, urbanísticas, projetos técnicos de construção, instalações ou equipamentos, quando explorados diretamente pelo autor ou pelo criador do bem ou da obra; e
@@ -2494,9 +2498,16 @@ Regime de tributação × regime de retenção (p. 7–8):
 
 - **Identificação dos beneficiários (p. 8–9 e 17):** para fatos a partir de **1º/1/2025**, a **DIRF** foi substituída pelos eventos do **eSocial** e da **EFD-Reinf** (IN RFB 2.043/2021, art. 3º, § 1º, na redação da IN RFB 2.181/2024); a última DIRF, entregue em 2025, referiu-se a 2024. Aluguel pago a PF residente vai no evento **R-4010**. Esses dados alimentam a **declaração pré-preenchida**; a DAA continua do contribuinte. A fonte segue obrigada ao **comprovante de rendimentos** até o último dia útil de **fevereiro** do ano seguinte, ou até a rescisão, se antes (IN RFB 2.060/2021, art. 3º, p. 17).
 - **Falta de retenção e responsabilidade (CTN, art. 128; PN Cosit 1/2002, p. 9–10):**
-  - **Retenção exclusiva** não feita → responde **só a fonte**; o contribuinte não fica obrigado (ex.: 13º sem retenção).
-  - **Retenção por antecipação** não feita → o contribuinte responde **supletivamente**: declara o rendimento **sem deduzir** imposto nenhum, e a fonte é **multada** pela RFB.
+  - **Retenção exclusiva** não feita → responde **só a fonte**; o contribuinte não fica obrigado (ex.: 13º sem retenção). Exceção: se uma **decisão judicial** impediu a retenção, a responsabilidade passa ao **contribuinte**, tanto na exclusiva quanto na antecipação (PN, ementa e item 10).
+  - **Retenção por antecipação** não feita → depende de **quando** o fisco constata (PN, itens 13 a 16): **antes** do prazo da DAA (PF) ou do encerramento do período de apuração (PJ), a fonte paga <mark>imposto + multa de ofício + juros</mark>; **depois** desse prazo, o contribuinte responde: declara o rendimento **sem deduzir** imposto nenhum (se não declarou, paga imposto, multa de ofício e juros), e a fonte paga só **multa de ofício e juros isolados**.
   - **Retido e não recolhido** → a fonte comete <mark>apropriação indébita</mark> (Lei 4.357/1964, art. 11); o contribuinte **não** responde e **deduz o imposto retido** no ajuste.
+
+> [!quote]- Texto literal: PN Cosit 1/2002, ementa (normas RFB, 07/12/2026)
+> No caso de imposto de renda incidente exclusivamente na fonte, a responsabilidade pela retenção e recolhimento do imposto é da fonte pagadora.
+> (...) Constatada a falta de retenção do imposto, que tiver a natureza de antecipação, antes da data fixada para a entrega da declaração de ajuste anual, no caso de pessoa física, e, antes da data prevista para o encerramento do período de apuração em que o rendimento for tributado, seja trimestral, mensal estimado ou anual, no caso de pessoa jurídica, serão exigidos da fonte pagadora o imposto, a multa de ofício e os juros de mora.
+> Verificada a falta de retenção após as datas referidas acima serão exigidos da fonte pagadora a multa de ofício e os juros de mora isolados, (...) exigindo-se do contribuinte o imposto, a multa de ofício e os juros de mora, caso este não tenha submetido os rendimentos à tributação.
+> (...) Ocorrendo a retenção e o não recolhimento do imposto, serão exigidos da fonte pagadora o imposto, a multa de ofício e os juros de mora, devendo o contribuinte oferecer o rendimento à tributação e compensar o imposto retido.
+> (...) Estando a fonte pagadora impossibilitada de efetuar a retenção do imposto em virtude de decisão judicial, a responsabilidade desloca-se, tanto na incidência exclusivamente na fonte quanto na por antecipação, para o contribuinte, beneficiário do rendimento, efetuando-se o lançamento, no caso de procedimento de oficio, em nome deste.
 
 > [!quote]- Texto literal: CTN, arts. 45, parágrafo único, e 128 (PDF, p. 6 e 9)
 > Parágrafo único. A lei pode atribuir à fonte pagadora da renda ou dos proventos tributáveis a condição de responsável pelo imposto cuja retenção e recolhimento lhe caibam.
@@ -2829,11 +2840,16 @@ Incentivos e vigência para o ano-calendário de 2026 (p. 39–41):
 | 8 | **Reciclagem e resíduos sólidos** | do ano-calendário de 2023 ao de 2027 |
 
 - **Fundos da Criança (p. 41):** só doação feita **diretamente ao fundo** controlado pelo conselho; doação a orfanato não se deduz.
-- **Limites (p. 41–42):** itens 1 a 4 → até **6%** do imposto; itens 1 a 5 → até **7%** (o desporto ocupa o espaço de 6% a 7%); item 1 feito **direto na DAA** → até **3%**, dentro dos 6%; itens 6 e 7 → **1% cada**, fora dos limites globais; item 8 → sem limite global expresso na redação atual (IN RFB 2.299/2025).
+- **Limites (p. 41–42):** itens 1 a 4 → até **6%** do imposto; itens 1 a 5 → até **7%** (o desporto ocupa o espaço de 6% a 7%); item 1 feito **direto na DAA** → até **3%**, dentro dos 6%; itens 6 e 7 → **1% cada**, fora dos limites globais; item 8 → ⚠️ a IN se contradiz: o § 1º do art. 80 (redação da IN 2.141/2023, não revogado) põe o inciso XIII (reciclagem) dentro dos 6%, e o § 1º-B (incluído pela IN 2.299/2025) fala só dos incisos I a IV.
 - **Saldo e quotas (Lei 9.250, arts. 13 e 14; RIR, art. 917, p. 42):** saldo positivo pago até o último dia útil do mês da entrega (abril); ou em até **8 quotas** iguais, mensais e sucessivas: nenhuma quota abaixo de **R$ 50,00**, imposto abaixo de **R$ 100,00** pago de uma vez, **1ª quota (ou quota única) no mês da entrega**, as demais com **Selic** acumulada mais **1%** no mês do pagamento (questão CESPE PF 2025, p. 82).
 
-> [!warning]- Divergência: limite de 6% × 7%
-> O PDF (p. 41–42) põe o desporto num degrau de 6% a 7%, citando a IN RFB 1.500/2014, art. 80, nas redações das INs 2.141/2023 e 2.299/2025 (não conferidas na fonte oficial). O RIR/2018, art. 80, § 1º, ainda soma os incisos I a V, **com** o desporto, no limite de 6%. A Lei 9.250, art. 12, § 1º, no Planalto, ainda fala em 12%, valor reduzido depois por leis posteriores (Lei 9.532/1997, art. 22, citada no próprio RIR). Antes de usar os 7% como lastro, conferir a IN RFB 1.500 atualizada e a Lei 11.438/2006.
+> [!warning]- Limite de 6% × 7%: conferido na IN 1.500 (normas RFB, 07/12/2026)
+> Os **7%** para os incisos I a V (com o desporto) estão no **§ 1º-A** do art. 80 da IN RFB 1.500/2014, na redação da IN 2.299/2025; os incisos I a IV ficam nos **6%** (§ 1º-B, incluído pela mesma IN). O RIR/2018, art. 80, § 1º, ainda soma os incisos I a V nos 6%, e a Lei 9.250, art. 12, § 1º, no Planalto, ainda fala em 12% (valor reduzido depois pela Lei 9.532/1997, art. 22): nem o RIR nem o texto compilado da lei acompanharam. ⚠️ A IN manteve, sem revogar, o § 1º na redação da IN 2.141/2023, que põe o inciso XIII (reciclagem) nos 6%; o § 1º-B não o menciona.
+>
+> **Texto literal (IN RFB 1.500/2014, art. 80):**
+> § 1º A soma das deduções referidas nos incisos I a IV e XIII do caput não pode reduzir o imposto apurado na DAA em mais de 6% (seis por cento), não sendo aplicável limite específico individualmente. [Redação dada pela IN RFB nº 2.141, de 22 de maio de 2023]
+> § 1º-A. A soma das deduções referidas nos incisos I a V do caput não pode reduzir o imposto apurado na DAA em mais de 7% (sete por cento), não sendo aplicável limite específico individualmente. [Redação dada pela IN RFB nº 2.299, de 17 de dezembro de 2025]
+> § 1º-B. A soma das deduções referidas nos incisos I a IV do caput não pode reduzir o imposto apurado na DAA em mais de 6% (seis por cento), não sendo aplicável limite específico individualmente. [Incluído pela IN RFB nº 2.299, de 17 de dezembro de 2025]
 
 > [!quote]- Texto literal: Lei 9.250/1995, arts. 12, 13 e 14; RIR/2018, art. 80, §§ 1º e 4º (Planalto, vigente)
 > Lei 9.250/1995, Art. 12. Do imposto apurado conforme a tabela progressiva anual, poderão ser deduzidos: (Redação dada pela Lei nº 15.270, de 2025)
@@ -3213,7 +3229,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > [!info]- Fonte do bloco
 > **Lastro:** *IRPJ – Parte 1* (`9. IRPJ – Parte 1.pdf`, 56 págs., gravado em 06/12/2026) e *IRPJ – Parte 2* (`10. IRPJ – Parte 2.pdf`, 124 págs., lotes A, p. 3–42, e B, p. 42–98, gravados em 06/12/2026), Estratégia, Prof. Fábio Dutra, páginas citadas (nos headings do PDF 10, as páginas são as dele). *IRPJ – Parte 3* (`11. IRPJ – Parte 3.pdf`, 64 págs., lotes A, p. 3–20, B, p. 20–42, e C, questões das p. 42–64, gravados em 06/12/2026). *IRPJ – Parte 4* (`12. IRPJ – Parte 4.pdf`, 79 págs., lotes A, preços de transferência, p. 3–32, B, MEP, exterior, ganho de capital, rural e reorganizações, p. 32–57, e C, questões das p. 57–77, gravados em 06/12/2026).
 > **Texto literal:** **RIR/2018 (Decreto 9.580/2018)** (arts. 158 a 162, 167, 174, 178 a 203, 505, 831 e 861) e **LC 214/2025** (art. 59, § 5º, na redação da LC 227/2026); do PDF 10, **RIR/2018** (arts. 209, 210, 217, 232, 257 a 261, 285, 311 a 324, 330 a 332, 336, 337, 480, 484, 499, 503, 579 a 585, 623, 624, 730, 901 e 902; do lote B, 208, 218 a 222, 227, 262, 264, 265, 271, 274, 275, 277, 278, 284, 286, 287, 301 a 310, 339 a 344, 347, 352 a 355, 357, 361, 362, 368 a 376, 380, 382 a 387, 397 a 410, 412, 413, 415, 416, 526 a 532, 566, 567 e 1.025) e **Lei 9.249/1995** (arts. 21 e 9º, §§ 2º e 8º, nas redações da LC 224/2025 e da Lei 14.789/2023), conferidos na redação vigente do Planalto em 06/12/2026 (cópias em `.vault-meta/leis/`). Do PDF 11: **RIR/2018** (arts. 228, 293 a 300, 465, 537 a 539, 546, 547, 556, 578, 587 a 595, 599, 600, 602 a 611, 613, 625, 626, 628, 630 a 632, 638, 640 a 642, 645 a 649, 651 e 670 a 676), **DL 1.598/1977** (art. 19), **Lei 9.532/1997** (art. 10), **LC 224/2025** (art. 4º, §§ 4º e 5º, e art. 14), **LC 239/2026** (art. 15) e **LC 222/2025** (arts. 9º e 23), lidos no Planalto em 06/12/2026. Do PDF 12: **Lei 14.596/2023** (arts. 1º a 19, 23, 25 a 28, 34, 35 e 45 a 47), **Lei 12.973/2014** (arts. 76 a 83, 87 e 90 a 92, na redação da Lei 15.079/2024; arts. 13, 14 e 22 consultados), **Lei 9.430/1996** (arts. 24 e 24-A, na redação da Lei 14.596) e **RIR/2018** (arts. 325, 420 a 422, 425, 426, 431 a 435, 446, 477, 501 a 503, 507 a 509 e 583), baixados do Planalto em 06/12/2026 (`.vault-meta/leis/`).
-> **Só pelo PDF (sem conferência direta na fonte oficial):** IN RFB 2.119/2022 (SCP no CNPJ), Lei 11.196/2005 (art. 129), Lei 11.128/2005 na redação da Lei 14.350/2022 (Prouni), Lei 14.286/2021 (art. 189, II), IN SRF 588/2005 (art. 17), IN SRF 333/2003, ADN Cosit 4/1999 e o entendimento do STF sobre estatal prestadora de serviço público; do PDF 10, ADI SRF 5/2001 (exportação × lucro do exterior) e IN RFB 1.700/2017 (art. 205, § 5º, separação do prejuízo não operacional); do lote B, IN RFB 1.700/2017 (art. 47, balancetes), IN RFB 2.004/2021 (ECF), a revogação da base legal dos arts. 363 a 365 do RIR pela Lei 14.596/2023 e as faixas de 2014 da Lei 9.430/1996, art. 9º (conferidas só no RIR, art. 347). Do PDF 11: IN RFB 2.305/2025 (art. 15, limite trimestral da LC 224), IN RFB 1.700/2017 (art. 226, hipóteses de arbitramento com FCONT e ECF), Lei 9.069/1995 (arts. 59 e 60), Lei 14.753/2023 (prazo de 2028 da SUDENE e da SUDAM), Lei 15.132/2025 (audiovisual até 2029; limite de 1% no investimento), Leis 12.715/2012 e 14.564/2023 (Pronon e Pronas até 2026), Lei 11.770/2008 e Decreto 10.854/2021 (PAT). Do PDF 12: IN RFB 2.161/2023 (exemplos de transação controlada, combinação de métodos, registro de *commodities* até o dia 10, parte testada menos complexa, condições do ajuste compensatório, Arquivo Global e Local e dispensa abaixo de R$ 15 mi), IN RFB 1.681/2016 (País a País), IN SRF 213/2002 (art. 4º, prejuízos no exterior), IN RFB 1.585/2015 e RIR, art. 792 (inéditas de mercado financeiro).
+> **Só pelo PDF (sem conferência direta na fonte oficial):** IN RFB 2.119/2022 (SCP no CNPJ), Lei 11.196/2005 (art. 129), Lei 11.128/2005 na redação da Lei 14.350/2022 (Prouni), IN SRF 588/2005 (art. 17), IN SRF 333/2003, ADN Cosit 4/1999 e o entendimento do STF sobre estatal prestadora de serviço público; do PDF 10, ADI SRF 5/2001 (exportação × lucro do exterior) e IN RFB 1.700/2017 (art. 205, § 5º, separação do prejuízo não operacional); do lote B, IN RFB 1.700/2017 (art. 47, balancetes), IN RFB 2.004/2021 (ECF), a revogação da base legal dos arts. 363 a 365 do RIR pela Lei 14.596/2023 e as faixas de 2014 da Lei 9.430/1996, art. 9º (conferidas só no RIR, art. 347). Do PDF 11: IN RFB 2.305/2025 (art. 15, limite trimestral da LC 224), IN RFB 1.700/2017 (art. 226, hipóteses de arbitramento com FCONT e ECF), Lei 9.069/1995 (arts. 59 e 60), Lei 14.753/2023 (prazo de 2028 da SUDENE e da SUDAM), Lei 15.132/2025 (audiovisual até 2029; limite de 1% no investimento), Leis 12.715/2012 e 14.564/2023 (Pronon e Pronas até 2026), Lei 11.770/2008 e Decreto 10.854/2021 (PAT). Do PDF 12: IN RFB 2.161/2023 (exemplos de transação controlada, combinação de métodos, registro de *commodities* até o dia 10, parte testada menos complexa, condições do ajuste compensatório, Arquivo Global e Local e dispensa abaixo de R$ 15 mi), IN RFB 1.681/2016 (País a País), IN SRF 213/2002 (art. 4º, prejuízos no exterior), IN RFB 1.585/2015 e RIR, art. 792 (inéditas de mercado financeiro).
 
 > [!example]- Cobrado em prova (PDFs 9 a 12)
 > - **CESPE 2022, PGE-RJ — Analista Contábil (p. 39–40):** "todos os empresários individuais são contribuintes do IRPF" → errado: o empresário constituído como empresa individual é equiparado a PJ e paga IRPJ (RIR, arts. 158 e 162) → [[#IRPJ: contribuintes, pessoas jurídicas e equiparadas (RIR/2018, arts. 158 a 167)]].
@@ -3549,7 +3565,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 
 > [!warning]- Pontos que vêm só do PDF ou divergem do RIR
 > - **Prouni depois da Lei 14.350/2022** (p. 34): adesão pela mantenedora, isenção pelas bolsas ofertadas e ocupadas, e comprovação semestral de quitação de tributos federais (Lei 11.128/2005, art. 1º). Só pelo PDF; o RIR/2018 traz a redação anterior.
-> - **Sociedades de investimento** (p. 36): o PDF diz que a base legal do inciso II do art. 189 (registro do capital estrangeiro) foi revogada pela Lei 14.286/2021; o RIR/2018 ainda traz o inciso. Não conferido no Planalto.
+> - **Sociedades de investimento** (p. 36): o PDF diz que a base legal do inciso II do art. 189 (registro do capital estrangeiro) foi revogada pela Lei 14.286/2021; o RIR/2018 ainda traz o inciso. Conferido no Planalto (07/12/2026): a Lei 14.286/2021, art. 28, XXXVII, revoga "o inciso II do caput do art. 1º do Decreto-Lei nº 1.986, de 28 de dezembro de 1982", que é a base citada no RIR, art. 189.
 > - **Previdência complementar** (p. 34): a IN SRF 588/2005, art. 17 (fechadas isentas também da CSLL), vem só pelo PDF.
 > - **Numeração antiga:** na p. 36 o PDF diz que as isenções específicas estão "no art. 180 do RIR"; no RIR/2018 são do **art. 191**.
 
@@ -4809,7 +4825,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 - **Quem arbitra (art. 604, p. 14–15):** em regra a fiscalização, **de ofício**; o <mark>próprio contribuinte</mark> pode pagar pelo arbitrado se ocorrer uma das hipóteses e a **receita bruta for conhecida**. Nesse caso, o arbitrado vale para o ano todo, mas os trimestres não arbitrados podem ficar no lucro real se houver escrituração que o demonstre (I), e o imposto vence no último dia útil do mês seguinte ao trimestre (II). Com receita desconhecida, só de ofício (p. 17).
 
 > [!warning]- Divergências do PDF com o RIR/2018
-> - O PDF tira as hipóteses do art. 226 da **IN RFB 1.700/2017** (p. 14–15), não do RIR, art. 603. Por isso a lista dele traz duas hipóteses que o art. 603 não traz: (a) não apresentar as informações do **FCONT**, que o próprio PDF dá como superado (o RTT foi revogado pela Lei 12.973/2014, p. 15); (b) não escriturar ou não apresentar a **ECF**. A IN não foi conferida na fonte oficial.
+> - O PDF tira as hipóteses do art. 226 da **IN RFB 1.700/2017** (p. 14–15), não do RIR, art. 603. Por isso a lista dele traz duas hipóteses que o art. 603 não traz: (a) não apresentar as informações do **FCONT**, que o próprio PDF dá como superado (o RTT foi revogado pela Lei 12.973/2014, p. 15); (b) não escriturar ou não apresentar a **ECF**. Conferido na fonte oficial: IN RFB 1.700/2017, art. 226, VII (FCONT) e VIII (ECF) (normas RFB, conferido em 07/12/2026).
 > - O inciso II do art. 603 (livros auxiliares do DL 1.598) não aparece no PDF.
 
 > [!quote]- Texto literal: RIR/2018, arts. 602 a 604 e 611 (Planalto, vigente)
@@ -6245,22 +6261,22 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 
 > [!quote]- Texto literal: Lei 9.393/1996, arts. 6º a 9º (Planalto, vigente)
 > Art. 6º O contribuinte ou o seu sucessor comunicará ao órgão local da Secretaria da Receita Federal (SRF), por meio do Documento de Informação e Atualização Cadastral do ITR - DIAC, as informações cadastrais correspondentes a cada imóvel, bem como qualquer alteração ocorrida, na forma estabelecida pela Secretaria da Receita Federal.
-> § 1º É obrigatória, no prazo de sessenta dias, contado de sua ocorrência, a comunicação das seguintes alterações:
+> § 1º É obrigatória, <mark style="background:rgba(255,0,0,0.25)">no prazo de sessenta dias</mark>, contado de sua ocorrência, a comunicação das seguintes alterações:
 > I - desmembramento;
 > II - anexação;
 > III - transmissão, por alienação da propriedade ou dos direitos a ela inerentes, a qualquer título;
 > IV - sucessão causa mortis;
 > V - cessão de direitos;
 > VI - constituição de reservas ou usufruto.
-> § 2º As informações cadastrais integrarão o Cadastro de Imóveis Rurais - CAFIR, administrado pela Secretaria da Receita Federal, que poderá, a qualquer tempo, solicitar informações visando à sua atualização.
+> § 2º As informações cadastrais <mark style="background:rgba(255,0,0,0.25)">integrarão o Cadastro de Imóveis Rurais - CAFIR, administrado pela Secretaria da Receita Federal</mark>, que poderá, a qualquer tempo, solicitar informações visando à sua atualização.
 > § 3º Sem prejuízo do disposto no parágrafo único do art. 4º, o contribuinte poderá indicar no DIAC, somente para fins de intimação, endereço diferente daquele constante do domicílio tributário, que valerá para esse efeito até ulterior alteração.
 >
-> Art. 7º No caso de apresentação espontânea do DIAC fora do prazo estabelecido pela Secretaria da Receita Federal, será cobrada multa de 1% (um por cento) ao mês ou fração sobre o imposto devido não inferior a R$ 50,00 (cinqüenta reais), sem prejuízo da multa e dos juros de mora pela falta ou insuficiência de recolhimento do imposto ou quota.
+> Art. 7º No caso de apresentação espontânea do DIAC fora do prazo estabelecido pela Secretaria da Receita Federal, será cobrada <mark style="background:rgba(255,0,0,0.25)">multa de 1% (um por cento) ao mês ou fração sobre o imposto devido</mark> não inferior a R$ 50,00 (cinqüenta reais), sem prejuízo da multa e dos juros de mora pela falta ou insuficiência de recolhimento do imposto ou quota.
 >
 > Art. 8º O contribuinte do ITR entregará, obrigatoriamente, em cada ano, o Documento de Informação e Apuração do ITR - DIAT, correspondente a cada imóvel, observadas data e condições fixadas pela Secretaria da Receita Federal.
 > § 1º O contribuinte declarará, no DIAT, o Valor da Terra Nua - VTN correspondente ao imóvel.
-> § 2º O VTN refletirá o preço de mercado de terras, apurado em 1º de janeiro do ano a que se referir o DIAT, e será considerado auto-avaliação da terra nua a preço de mercado.
-> § 3º O contribuinte cujo imóvel se enquadre nas hipóteses estabelecidas nos arts. 2º e 3º fica dispensado da apresentação do DIAT.
+> § 2º O VTN refletirá o <mark style="background:rgba(255,0,0,0.25)">preço de mercado de terras, apurado em 1º de janeiro</mark> do ano a que se referir o DIAT, e será considerado auto-avaliação da terra nua a preço de mercado.
+> § 3º O contribuinte cujo imóvel se enquadre nas hipóteses estabelecidas nos arts. 2º e 3º <mark style="background:rgba(255,0,0,0.25)">fica dispensado da apresentação do DIAT</mark>.
 >
 > Art. 9º A entrega do DIAT fora do prazo estabelecido sujeitará o contribuinte à multa de que trata o art. 7º, sem prejuízo da multa e dos juros de mora pela falta ou insuficiência de recolhimento do imposto ou quota.
 
@@ -7378,7 +7394,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 
 - **Contribuintes (Lei 7.689, art. 4º):** as PJ **estabelecidas no País** e as **equiparadas** pela legislação tributária, <mark>ressalvados os templos de qualquer culto</mark> (CF, art. 150, VI, "b", na forma restritiva do § 4º; redação da Lei 14.057/2020). O parágrafo único declara **nulas** as autuações que descumprirem essa ressalva.
 - ⚠️ **Divergência do PDF (p. 11–12):** o PDF transcreve o art. 4º sem a ressalva dos templos e diz que as imunidades do art. 150, VI, "referem-se a impostos". Isso continua certo para a **imunidade**, mas a **Lei 7.689** exclui os templos da CSLL por **opção do legislador**, desde 2020.
-- **Imunidade própria (CF, art. 195, § 7º; LC 187/2021):** <mark>entidades beneficentes de assistência social</mark> que cumprem os requisitos da LC 187.
+- **Imunidade própria (CF, art. 195, § 7º; LC 187/2021, arts. 2º a 4º):** <mark>entidades beneficentes certificadas</mark> que atuam na **saúde, educação ou assistência social** e cumprem os requisitos cumulativos do art. 3º da LC 187 (Planalto, conferido em 07/12/2026).
 - **Casos que a banca troca (p. 11):** a **APE** (associação de poupança e empréstimo) é **isenta do IR**, mas <mark>contribuinte da CSLL</mark>; a **EFPC** (entidade fechada de previdência complementar) é isenta da CSLL (e do IRPJ) relativamente aos fatos geradores ocorridos a partir de **1º/1/2002** (Lei 10.426/2002, art. 5º).
 - **Administração (art. 6º):** a **Receita Federal**; aplica-se, no que couber, a legislação do IR (administração, lançamento, consulta, cobrança, penalidades, garantias e processo).
 
@@ -8011,7 +8027,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 - **Regra central (MP 2.158-35/2001, art. 13; IN 2.121, arts. 8º e 300–305 — só pelo PDF, p. 4 e 74–78):** alíquota de <mark>1%</mark> sobre a folha de salários mensal; fato gerador é a **constituição da obrigação de pagar salários** (art. 300). Essas 10 entidades **não** são contribuintes do PIS sobre a receita ou faturamento (ponto cobrado na **Q39 da AFRFB 2023**):
   - (I) templos de qualquer culto; (II) partidos políticos; (III) instituições de educação e assistência social (art. 12 da Lei 9.532); (IV) filantrópicas, recreativas, culturais, científicas e associações (art. 15 da Lei 9.532); (V) **sindicatos, federações e confederações**; (VI) **serviços sociais autônomos** (Sistema S — ex.: Senac); (VII) conselhos de fiscalização profissional; (VIII) fundações privadas e fundações públicas; (IX) **condomínios** residenciais ou comerciais; (X) **OCB** e Organizações Estaduais de Cooperativas.
 - **Cooperativas com exclusão do Fates (art. 301, § 1º):** nos meses em que usarem as exclusões dos arts. 316 a 322, pagam PIS sobre a receita **e também** PIS sobre a folha de salários.
-- **Imunidade das beneficentes (CF, art. 195, § 7º; art. 301, § 2º):** entidades beneficentes de assistência social certificadas **não sofrem incidência** do PIS-folha. ⚠️ *Divergência do PDF (p. 76):* o art. 301, § 2º, transcrito cita a antiga **Lei 12.101/2009**, já revogada e substituída pela **LC 187/2021**.
+- **Imunidade das beneficentes (CF, art. 195, § 7º; art. 301, § 2º):** entidades beneficentes de assistência social certificadas **não sofrem incidência** do PIS-folha. ⚠️ *Divergência do PDF (p. 76):* o art. 301, § 2º, transcrito cita a antiga **Lei 12.101/2009**, revogada pela **LC 187/2021** (art. 47, II). A LC 187, art. 4º, estende a imunidade expressamente às contribuições do **art. 239 da CF** (PIS) (Planalto, conferido em 07/12/2026).
 - **Base de cálculo e prazo (arts. 303 e 305):** total das remunerações pagas ou creditadas a empregados (Lei 8.212, art. 22, I), **excluídas** as parcelas do **art. 28, § 9º, da Lei 8.212** (benefícios previdenciários exceto salário-maternidade, PAT *in natura*, férias indenizadas + dobra, vale-transporte, diárias, PLR legal, complementação de auxílio-doença extensiva a todos, vale-cultura, prêmios e abonos). Pagamento até o <mark>25º dia do mês subsequente</mark> (antecipa se não for dia útil).
 
 > [!quote]- Texto literal: IN RFB 2.121/2022, arts. 8º, 300, 301, 303 e 305 (PDF 16, p. 74–78 — só pelo PDF)
@@ -8103,7 +8119,8 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 ### IRRF de pessoas jurídicas: escrituração e alíquotas específicas (1%, 1,5% e órgãos federais) (RIR/2018, arts. 284, 714, 716, 718 a 720 e 723)
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Escrituração na PJ beneficiária (RIR/2018, art. 284; IN RFB 1.700/2017, art. 233, § 1º, p. 13–14):** a receita entra pelo <mark>valor bruto</mark> (antes do desconto). O IRRF retido escritura-se como: **(a)** **despesa/encargo não dedutível** no lucro real, se **exclusivo na fonte**; **(b)** **ativo circulante** (antecipação dedutível do IRPJ apurado), nas demais hipóteses.
+- **Escrituração na PJ beneficiária (RIR/2018, art. 284, p. 13–14):** a receita entra pelo <mark>valor bruto</mark> (antes do desconto). O IRRF retido escritura-se como: **(a)** **despesa/encargo não dedutível** no lucro real, se **exclusivo na fonte**; **(b)** **ativo circulante** (antecipação dedutível do IRPJ apurado), nas demais hipóteses.
+  - ⚠️ O PDF citava também a IN RFB 1.700/2017, art. 233, § 1º, mas esse dispositivo é do **lucro arbitrado** (normas RFB, conferido em 07/12/2026): só autoriza deduzir do IRPJ do trimestre o imposto pago ou retido na fonte sobre receitas da base. Não trata da escrituração.
 - **Quadro das alíquotas específicas PJ → PJ (p. 14–16):**
 
 | Hipótese (RIR/2018) | Alíquota | Ponto de atenção |
@@ -8190,7 +8207,6 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 | --- | --- | --- |
 | **Beneficiário não identificado** ou operação/causa não comprovada, inclusive remuneração indireta (art. 730) | <mark>35%</mark> | **Exclusiva na fonte**; despesa **indedutível** no lucro real (art. 316); valor pago é considerado **líquido** → **reajustamento da base** (`base = líquido / 0,65`) |
 | **Prêmios em dinheiro em loterias e concursos desportivos** (art. 732) | <mark>30%</mark> | **Exclusiva na fonte**; incide só sobre o que exceder a 1ª faixa da tabela mensal (§ 1º) |
-| **Apostas de quota fixa e *fantasy sport*** (Lei 14.790/2023, art. 31 — só pelo PDF) | <mark>15%</mark> | Prêmios líquidos; não confundir com os 30% das loterias tradicionais |
 | **Prêmios em bens e serviços** em concursos/sorteios (art. 733) | <mark>20%</mark> | **Exclusiva na fonte** sobre valor de mercado; <mark>não se aplica o reajustamento da base</mark> (§ 2º) |
 | **Títulos de capitalização** (art. 736) | <mark>25%</mark> (sorteio/lucros) · <mark>20%</mark> (resgate sem sorteio) | Antecipação para PJ (real/presumido/arbitrado); exclusiva para PF e PJ isenta |
 | **Prêmios a proprietários e criadores de cavalos de corrida** (art. 737) | <mark>15%</mark> | Antecipação apenas para PJ no **lucro real**; exclusiva nos demais casos |
@@ -8198,6 +8214,19 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 | **Decisão da Justiça Federal — precatório ou RPV** (art. 739) | <mark>3%</mark> | Retido pela instituição financeira **sem deduções** (antecipação PF / dedução PJ); dispensada se beneficiário declarar isenção/não incidência (§ 1º) |
 | **Multas e vantagens por rescisão de contrato** pagas por PJ a PF ou PJ, inclusive isenta (art. 740) | <mark>15%</mark> | Ressalvadas indenizações **trabalhistas** e de **danos patrimoniais** |
 | **Créditos de programas de estímulo à nota fiscal** (ICMS/ISS, ex.: NF Paulista — arts. 734–735) | **Não incide** (PJ e PF) | **Exceção (art. 735, p. u.):** prêmios recebidos por meio de **sorteios** sofrem incidência |
+
+- ⚠️ **Apostas de quota fixa e *fantasy sport* não são IRRF (Lei 14.790/2023, art. 31; IN RFB 1.500/2014, arts. 21, IX, e 21-A, normas RFB, conferido em 07/12/2026):** é **tributação definitiva anual** do próprio apostador. Ele soma ganhos e perdas do ano, separados por natureza de aposta (esporte real, jogo *on-line*, *fantasy sport*), aplica <mark>15%</mark> sobre o prêmio líquido que **exceder a 1ª faixa da tabela anual**, apura em **março** e paga até o último dia útil de **abril**. Não confundir com os 30% das loterias (art. 732).
+  - ⚠️ **Revogação:** o art. 31 foi revogado pela **MP 1.394/2026** (DOU de 25/9/2026), que proíbe as apostas de quota fixa no País e, no art. 29, II, "c", revoga os arts. 25 a 40 da Lei 14.790. Pelo parágrafo único do art. 29, a Lei 14.790 continua aplicável aos fatos ocorridos durante a vigência das autorizações. A MP ainda depende de conversão em lei, e a IN 1.500 (arts. 21, IX, e 21-A) ainda não foi ajustada.
+
+> [!quote]- Texto literal: Lei 14.790/2023, art. 31, caput; MP 1.394/2026, art. 29, II, "c", e parágrafo único (Planalto, 07/12/2026); IN RFB 1.500/2014, arts. 21, IX, e 21-A, III e IV (normas RFB, 07/12/2026)
+> **Lei 14.790/2023**, Art. 31. Os prêmios líquidos obtidos em apostas na loteria de apostas de quota fixa serão tributados pelo Imposto sobre a Renda das Pessoas Físicas (IRPF) à alíquota de 15% (quinze por cento). (Revogado pela Medida Provisória nº 1.394, de 2026)
+>
+> **MP 1.394/2026**, Art. 29. Ficam revogados: (...) II - os seguintes dispositivos da Lei nº 14.790, de 29 de dezembro de 2023: (...) c) os art. 25 a art. 40; (...)
+> Parágrafo único. As disposições da Lei nº 13.756, de 12 de dezembro de 2018, e da Lei nº 14.790, de 29 de dezembro de 2023, permanecerão aplicáveis aos fatos ocorridos durante a vigência das autorizações para exploração de apostas de quota fixa e ao cumprimento das obrigações previstas nos Capítulos II e III desta Medida Provisória, inclusive quanto às competências de supervisão, fiscalização e sanção da Secretaria de Prêmios e Apostas do Ministério da Fazenda e às destinações legais das receitas.
+>
+> **IN RFB 1.500/2014**, Art. 21. Estão sujeitos à tributação definitiva: (...) IX - prêmios líquidos obtidos em apostas na loteria de apostas de quota fixa e no fantasy sport de que trata o art. 31 da Lei nº 14.790, de 29 de dezembro de 2023.
+> Art. 21-A. (...) III - apurar, no mês de março o imposto incidente sobre o valor do prêmio líquido calculado nos termos do inciso II que exceder o valor da primeira faixa da tabela de incidência anual do IRPF, constante do Anexo VII a esta Instrução Normativa, mediante aplicação da alíquota de 15% (quinze por cento); e
+> IV - efetuar o pagamento do imposto apurado nos termos do inciso III até o último dia útil do mês de abril.
 
 > [!quote]- Texto literal: RIR/2018, arts. 730, 732, 733, 735, 738, 739 e 740, caput (Planalto, vigente)
 > Art. 730. Fica sujeito à incidência do imposto sobre a renda exclusivamente na fonte, à alíquota de trinta e cinco por cento, todo pagamento efetuado pelas pessoas jurídicas a beneficiário não identificado, ressalvado o disposto em normas especiais (Lei nº 8.981, de 1995, art. 61, caput ) .
@@ -8257,7 +8286,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 | **Serviços técnicos, assistência técnica, administrativa e semelhantes** (art. 765) | <mark>15%</mark> | Retenção obrigatória na data do pagamento, crédito, entrega, emprego ou remessa (ver também Lei 10.168, art. 2º-A) |
 | **Trabalho (com ou sem vínculo) e serviços em geral** (art. 746) | <mark>25%</mark> | Exclui os serviços técnicos/assistência do art. 765 |
 | **Beneficiário em país ou dependência com tributação favorecida** (art. 744, § 1º) | <mark>25%</mark> | Regra geral (salvo disciplina específica ou tratado) |
-| **Aposentadoria e pensão previdenciária** (STF, **Tema 1174** — p. 24) | <mark>Tabela progressiva mensal</mark> (com redução 2026) | STF declarou **inconstitucional** o IRRF de 25% do art. 7º da Lei 9.779; exclusiva na fonte, em regra sem deduções e **sem** parcela isenta 65+ |
+| **Aposentadoria e pensão previdenciária** (STF, **Tema 1174** — p. 24) | <mark>Tabela progressiva mensal</mark> (com redução 2026) | A **tese** só declara **inconstitucional** o IRRF de 25% do art. 7º da Lei 9.779; a tabela progressiva vem do julgado de origem (Turma Recursal da 4ª Região) e do PDF; "exclusiva na fonte, sem deduções e **sem** parcela isenta 65+" é **só pelo PDF** |
 | **Pensão alimentícia** (direito de família — STF, **ADI 5.422**) | **Não incide** | Vale inclusive para beneficiário não residente (supera o art. 744, I, quanto a alimentos de família) |
 | **Ganho de capital** de bens no Brasil (art. 745) | <mark>15% a 22,5%</mark> (ou **25%** em paraíso fiscal) | Progressiva: 15% até R$ 5M; 17,5% de 5M a 10M; 20% de 10M a 30M; 22,5% acima de 30M; apurado em reais; retido pelo **adquirente** no Brasil ou pelo **procurador** se o adquirente também estiver no exterior |
 
@@ -8275,6 +8304,9 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > 
 > Art. 765. Ficam sujeitos à incidência do imposto sobre a renda na fonte, à alíquota de quinze por cento, os rendimentos de serviços técnicos e de assistência técnica, administrativa e semelhantes derivados do País e recebidos por pessoa física ou jurídica residente ou domiciliada no exterior, independentemente da forma de pagamento e do local e da data em que a operação tenha sido contratada, os serviços executados ou a assistência prestada (Decreto-Lei nº 1.418, de 3 de setembro de 1975, art. 6º ; Lei nº 9.249, de 1995, art. 28 ; Lei nº 9.779, de 1999, art. 7º ; Lei nº 10.168, de 29 de dezembro de 2000, art. 2º-A ; e Medida Provisória nº 2.159-70, de 2001, art. 3º ).
 > Parágrafo único. A retenção do imposto sobre a renda será obrigatória na data do pagamento, do crédito, da entrega, do emprego ou da remessa dos rendimentos ( Decreto-Lei nº 5.844, de 1943, art. 100, caput ).
+
+> [!quote]- Texto literal: STF, Tema 1.174 da repercussão geral (ARE 1.327.491/SC), tese fixada (Informativo STF 1155/2024, baixado em 07/12/2026)
+> É inconstitucional a sujeição, na forma do art. 7º da Lei nº 9.779/99, com a redação conferida pela Lei nº 13.315/16, dos rendimentos de aposentadoria e de pensão pagos, creditados, entregues, empregados ou remetidos a residentes ou domiciliados no exterior à incidência do imposto de renda na fonte à alíquota de 25% (vinte e cinco por cento).
 
 > [!tip]- Lupa: 15% × 25% nas remessas ao exterior
 > **A ideia em uma frase:** para o exterior, **serviço comum / trabalho / paraíso fiscal = 25%**; **serviço técnico / assistência técnica ou administrativa / regra geral = 15%**; **aposentadoria = tabela progressiva** (Tema 1174).
@@ -8295,6 +8327,8 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 | --- | --- | --- |
 | **Exclusiva na fonte** | A **fonte pagadora** continua responsável pelo imposto | **Fonte pagadora** |
 | **Antecipação** | Comprovada a inclusão na declaração (ou após o prazo de apuração definitiva), o imposto passa ao **beneficiário** — a fonte não paga o principal de novo | **Fonte pagadora** (penalidade e juros de mora) |
+
+- ⚠️ **Antes do prazo** (DAA da PF ou encerramento do período de apuração da PJ), a falta de retenção por antecipação faz a fonte pagar o **próprio imposto**, com multa de ofício e juros; a tabela acima descreve a constatação **depois** do prazo. Decisão judicial que impeça a retenção desloca a responsabilidade ao contribuinte nos dois regimes (PN Cosit 1/2002, ementa e itens 13 a 16, normas RFB, conferido em 07/12/2026).
 
 - **Solidariedade dos administradores (RIR/2018, art. 783, p. 25):** se o imposto foi **efetivamente descontado** e **não recolhido**, respondem **solidariamente** os acionistas controladores, diretores, gerentes ou representantes da PJ privada, restritos ao período de sua administração/gestão.
 - **Dispensa de retenção ≤ R$ 10,00 (RIR/2018, art. 785; Lei 9.430, art. 67, p. 25–26):** dispensada a retenção de IRRF de valor **igual ou inferior a R$ 10,00** sobre rendimentos que integrem o ajuste anual da PF ou a base do IRPJ (real, presumido ou arbitrado). *Exemplo do PDF:* pagamento único de duas NFs de R$ 400 (R$ 800 × 1,5% = R$ 12) → **retém**; pagamento isolado de R$ 500 (R$ 7,50) → **dispensa**.

@@ -118,6 +118,9 @@ Resumo tec: (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/5886?ind
 
 **3. Dação em pagamento (art. 156, XI, LC 104/2001).** Só em <mark>bens imóveis</mark>, na forma e condições da lei. ⚠️ <mark style="background:rgba(255,0,0,0.25)">Bens móveis são proibidos</mark> (não constam do CTN): a <mark>ADI 1.917/DF</mark> declarou inconstitucional lei distrital que admitia dação de bens móveis (ofensa à licitação — art. 37, XXI). Já a <mark>ADI 2.405/RS</mark> (2019) decidiu que <mark>não há reserva de LC federal</mark> para novas hipóteses de suspensão/extinção: o Estado-membro pode criar regras próprias de quitação de seus créditos. A Lei 13.259/2016 (art. 4º) regulamentou a dação de imóveis no âmbito da União. *(Resumo Conceito de Tributo, p. 12–14)*
 
+> [!warning]- Atenção: "bens móveis são proibidos" está impreciso para a FGV (ficha 09, 07/12/2026)
+> O CTN só **não prevê** a dação em móveis. Pela ADI 2.405/RS, o ente pode criá-la por lei própria, e a ADI 1.917/DF derrubou a lei distrital por ofensa à **licitação**, não por proibição do CTN. A FGV deu como certa a dação em móveis criada por lei estadual ou municipal (Câmara 2023 e Rio 2023). Detalhe e questões em [[#Outras modalidades (arts. 156, 170 a 172)]].
+
 > [!quote]- Texto literal: CTN, art. 156, XI (Resumo Conceito de Tributo, p. 12)
 > Art. 156. Extinguem o crédito tributário:
 > XI – a dação em pagamento em bens imóveis, na forma e condições estabelecidas em lei.
@@ -2063,27 +2066,67 @@ VII - quando se comprove que o sujeito passivo, ou terceiro em benefício daquel
 
 O **art. 144** (lei aplicável ao lançamento) está transcrito na seção de Vigência, logo acima.
 
-> [!quote]- Texto literal: Art. 142, Art. 145, Art. 148 e Art. 150 (CTN Guruja, p. 56–61)
-> Art. 142 Compete privativamente à autoridade administrativa constituir o crédito tributário pelo lançamento, assim entendido o procedimento administrativo tendente a verificar a ocorrência do fato gerador da obrigação correspondente, determinar a matéria tributável, calcular o montante do tributo devido, identificar o sujeito passivo e sendo caso, <mark style="background:#fff88f">propor a aplicação da penalidade cabível</mark>.
+> [!quote]- Texto literal: CTN, arts. 142 (caput e § 1º), 143, 145, 147, 148, 149 e 150 (Planalto, vigente)
+> Art. 142. Compete privativamente à autoridade administrativa constituir o crédito tributário pelo lançamento, assim entendido o procedimento administrativo tendente a verificar a ocorrência do fato gerador da obrigação correspondente, determinar a matéria tributável, calcular o montante do tributo devido, identificar o sujeito passivo e, sendo caso, <mark style="background:#fff88f">propor a aplicação da penalidade cabível</mark>.
 >
-> Parágrafo único. A atividade administrativa de lançamento é vinculada e obrigatória, sob pena de responsabilidade funcional.
+> § 1º A atividade administrativa de lançamento é vinculada e obrigatória, sob pena de responsabilidade funcional.
 >
-> Art. 145 O lançamento regularmente notificado ao sujeito passivo só pode ser alterado em virtude de:
+> Art. 143. Salvo disposição de lei em contrário, quando o valor tributário esteja expresso em moeda estrangeira, no lançamento far-se-á sua conversão em moeda nacional ao câmbio do dia da ocorrência do fato gerador da obrigação.
+>
+> Art. 145. O lançamento regularmente notificado ao sujeito passivo só pode ser alterado em virtude de:
+>
 > I - impugnação do sujeito passivo;
+>
 > II - recurso de ofício;
+>
 > III - iniciativa de ofício da autoridade administrativa, nos casos previstos no artigo 149.
 >
-> Art. 148 Quando o cálculo do tributo tenha por base, ou tome em consideração, o valor ou o preço de bens, direitos, serviços ou atos jurídicos, a autoridade lançadora, mediante processo regular, arbitrará aquele valor ou preço, sempre que sejam omissos ou não mereçam fé as declarações ou os esclarecimentos prestados, ou os documentos expedidos pelo sujeito passivo ou pelo terceiro legalmente obrigado, ressalvada. em caso de contestação, avaliação contraditória, administrativa ou judicial.
+> Art. 147. O lançamento é efetuado com base na declaração do sujeito passivo ou de terceiro, quando um ou outro, na forma da legislação tributária, presta à autoridade administrativa informações sôbre matéria de fato, indispensáveis à sua efetivação.
 >
-> Art. 150 O lançamento por homologação, que ocorre quanto aos <mark style="background:#fff88f"><span class="g-comp">tributos</span> cuja legislação atribua ao sujeito passivo o dever de antecipar o pagamento</mark> sem prévio exame da autoridade administrativa, opera-se pelo ato em que a referida autoridade, tomando conhecimento da atividade assim exercida pelo obrigado, expressamente a homologa.
+> § 1º A retificação da declaração por iniciativa do próprio declarante, quando vise a reduzir ou a excluir tributo, só é admissível mediante comprovação do êrro em que se funde, e antes de notificado o lançamento.
 >
-> § 1º O pagamento antecipado pelo obrigado nos termos deste artigo extingue o crédito, sob condição resolutória da ulterior homologação do lançamento.
+> § 2º Os erros contidos na declaração e apuráveis pelo seu exame serão retificados de ofício pela autoridade administrativa a que competir a revisão daquela.
 >
-> § 2º Não influem sobre a obrigação tributária quaisquer atos anteriores à homologação, praticados pelo sujeito passivo ou por terceiro, visando à extinção total ou parcial do crédito.
+> Art. 148. Quando o cálculo do tributo tenha por base, ou tome em consideração, o valor ou o preço de bens, direitos, serviços ou atos jurídicos, a autoridade lançadora, mediante processo regular, arbitrará aquele valor ou preço, sempre que sejam omissos ou não mereçam fé as declarações ou os esclarecimentos prestados, ou os documentos expedidos pelo sujeito passivo ou pelo terceiro legalmente obrigado, ressalvada, em caso de contestação, avaliação contraditória, administrativa ou judicial.
+>
+> Art. 149. O lançamento é efetuado e revisto de ofício pela autoridade administrativa nos seguintes casos:
+>
+> I - quando a lei assim o determine;
+>
+> II - quando a declaração não seja prestada, por quem de direito, no prazo e na forma da legislação tributária;
+>
+> III - quando a pessoa legalmente obrigada, embora tenha prestado declaração nos têrmos do inciso anterior, deixe de atender, no prazo e na forma da legislação tributária, a pedido de esclarecimento formulado pela autoridade administrativa, recuse-se a prestá-lo ou não o preste satisfatòriamente, a juízo daquela autoridade;
+>
+> IV - quando se comprove falsidade, êrro ou omissão quanto a qualquer elemento definido na legislação tributária como sendo de declaração obrigatória;
+>
+> V - quando se comprove omissão ou inexatidão, por parte da pessoa legalmente obrigada, no exercício da atividade a que se refere o artigo seguinte;
+>
+> VI - quando se comprove ação ou omissão do sujeito passivo, ou de terceiro legalmente obrigado, que dê lugar à aplicação de penalidade pecuniária;
+>
+> VII - quando se comprove que o sujeito passivo, ou terceiro em benefício daquele, agiu com dolo, fraude ou simulação;
+>
+> VIII - quando deva ser apreciado fato não conhecido ou não provado por ocasião do lançamento anterior;
+>
+> IX - quando se comprove que, no lançamento anterior, ocorreu fraude ou falta funcional da autoridade que o efetuou, ou omissão, pela mesma autoridade, de ato ou formalidade essencial.
+>
+> Parágrafo único. A revisão do lançamento só pode ser iniciada enquanto não extinto o direito da Fazenda Pública.
+>
+> Art. 150. O lançamento por homologação, que ocorre quanto aos <mark style="background:#fff88f">tributos cuja legislação atribua ao sujeito passivo o dever de antecipar o pagamento</mark> sem prévio exame da autoridade administrativa, opera-se pelo ato em que a referida autoridade, tomando conhecimento da atividade assim exercida pelo obrigado, expressamente a homologa.
+>
+> § 1º O pagamento antecipado pelo obrigado nos têrmos dêste artigo extingue o crédito, sob condição resolutória da ulterior homologação do lançamento.
+>
+> § 2º Não influem sôbre a obrigação tributária quaisquer atos anteriores à homologação, praticados pelo sujeito passivo ou por terceiro, visando à extinção total ou parcial do crédito.
 >
 > § 3º Os atos a que se refere o parágrafo anterior serão, porém, considerados na apuração do saldo porventura devido e, sendo o caso, na imposição de penalidade, ou sua graduação.
 >
-> § 4º Se a lei não fixar prazo à homologação, será ele de 5 (cinco) anos, a contar da ocorrência do fato gerador; expirado esse prazo sem que a Fazenda Pública se tenha pronunciado, considera-se homologado o lançamento e definitivamente extinto o crédito, salvo se comprovada a ocorrência de dolo, fraude ou simulação.
+> § 4º Se a lei não fixar prazo a homologação, será êle de cinco anos, a contar da ocorrência do fato gerador; expirado êsse prazo sem que a Fazenda Pública se tenha pronunciado, considera-se homologado o lançamento e definitivamente extinto o crédito, salvo se comprovada a ocorrência de dolo, fraude ou simulação.
+>
+> § 5º No caso de dolo, fraude ou simulação, o prazo previsto no § 4º deste artigo é contado na forma do inciso I do caput do art. 173 desta Lei.
+>
+> § 6º No caso de pagamento parcial do tributo sujeito a lançamento por homologação, o prazo decadencial é contado da ocorrência do fato gerador.
+
+> [!warning]- Texto atualizado pela LC 236/2026
+> O callout anterior vinha do CTN comentado (Guruja, p. 56–61) e trazia o art. 142 com "Parágrafo único". No texto vigente do Planalto ele é o **§ 1º**, e o artigo ganhou os §§ 2º a 11 (transcritos no heading seguinte). O art. 150 ganhou os §§ 5º e 6º. O art. 144 segue transcrito na seção de Vigência.
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q40 (gab. D · preliminar)
 > **Trecho usado:** "§ 4º Se a lei não fixar prazo à homologação, será ele de 5 (cinco) anos, a contar da ocorrência do fato gerador; expirado esse…"
@@ -2139,6 +2182,69 @@ O **art. 144** (lei aplicável ao lançamento) está transcrito na seção de Vi
 > § 5º No caso de dolo, fraude ou simulação, o prazo previsto no § 4º deste artigo é contado na forma do inciso I do caput do art. 173 desta Lei.
 > § 6º No caso de pagamento parcial do tributo sujeito a lançamento por homologação, <mark style="background:rgba(255,0,0,0.25)">o prazo decadencial é contado da ocorrência do fato gerador</mark>.
 
+> [!quote]- Texto literal: CTN, art. 142, §§ 3º a 11 (LC 236/2026) (Planalto, vigente)
+> § 3º O disposto no § 2º deste artigo aplica-se, exclusivamente, aos casos em que a suspensão da exigibilidade do crédito tenha ocorrido antes do início de qualquer procedimento de ofício a ele relativo.
+>
+> § 4º (VETADO).
+>
+> § 5º As penalidades cominadas em razão do descumprimento de obrigações tributárias, mediante lançamento de ofício, poderão ser pagas com as seguintes reduções, na forma das legislações locais:
+>
+> I – 50% (cinquenta por cento) da penalidade aplicada, se efetuado o pagamento integral do crédito tributário no prazo previsto para apresentação de impugnação administrativa;
+>
+> II – 40% (quarenta por cento) da penalidade aplicada, se efetuado o parcelamento do crédito tributário no prazo previsto para apresentação de impugnação administrativa;
+>
+> III – 30% (trinta por cento) da penalidade aplicada, se efetuado o pagamento integral do crédito tributário após o prazo referido no inciso I deste parágrafo e antes da sua inscrição em dívida ativa;
+>
+> IV – 20% (vinte por cento) da penalidade aplicada, se efetuado o parcelamento do crédito tributário após o prazo referido no inciso II deste parágrafo e antes da sua inscrição em dívida ativa.
+>
+> § 6º Não haverá graduação, redução ou afastamento da penalidade em relação ao devedor contumaz, assim definido em lei específica.
+>
+> § 7º A graduação das penalidades, na forma do § 5º deste artigo, não excluirá o dever de pagamento da obrigação tributária principal, com os devidos acréscimos legais, quando for o caso.
+>
+> § 8º A aplicação de penalidade será acompanhada de demonstração da conduta infratora de forma individualizada por sujeito passivo.
+>
+> § 9º São consideradas circunstâncias agravantes a prática dolosa de fraude, sonegação ou conluio ou a ocorrência de reincidência, podendo ser majorada a penalidade, observados os limites previstos no § 1º do art. 113-A desta Lei.
+>
+> § 10. Os percentuais de redução previstos no § 5º deste artigo, na forma das legislações específicas:
+>
+> I – poderão ser majorados, quando verificada a ocorrência das seguintes circunstâncias atenuantes:
+>
+> a) cumprimento de obrigação acessória relacionada à conduta infringida, na hipótese de lançamento da obrigação principal;
+>
+> b) readequação às normas tributárias, entre o início do procedimento fiscal e a lavratura do auto de infração, nos termos da legislação específica;
+>
+> c) configuração de bons antecedentes fiscais;
+>
+> d) ausência de prejuízo ao erário, decorrente da infração;
+>
+> e) existência de erro ou ignorância escusáveis do sujeito passivo, quanto à matéria de fato; ou
+>
+> f) pendência de julgamento sobre a matéria tratada no lançamento, em uma das hipóteses previstas pelo art. 927 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil);
+>
+> II – no caso dos sujeitos passivos que participem de programa de conformidade estabelecido pela legislação tributária, serão de:
+>
+> a) 60% (sessenta por cento) da penalidade aplicada, se efetuado o pagamento integral do crédito tributário no prazo previsto para apresentação de impugnação administrativa;
+>
+> b) 50% (cinquenta por cento) da penalidade aplicada, se efetuado o parcelamento do crédito tributário no prazo previsto para apresentação de impugnação administrativa;
+>
+> c) 40% (quarenta por cento) da penalidade aplicada, se efetuado o pagamento integral do crédito tributário após o prazo referido no inciso I do § 5º deste artigo e antes da sua inscrição em dívida ativa; e
+>
+> d) 30% (trinta por cento) da penalidade aplicada, se efetuado o parcelamento do crédito tributário após o prazo referido no inciso II do § 5º deste artigo e antes da sua inscrição em dívida ativa.
+>
+> § 11. (VETADO).
+
+> [!tip]- Lupa: redução da multa de ofício (art. 142, §§ 5º a 10)
+> **A ideia em uma frase:** quanto mais cedo e mais completo o acerto, maior o desconto sobre a **multa**; o tributo e os acréscimos continuam devidos (§ 7º).
+>
+> **Passo a passo:**
+> 1. Até o fim do prazo da impugnação: pagar tudo reduz a multa em 50%; parcelar, em 40% (§ 5º, I e II).
+> 2. Depois desse prazo e antes da inscrição em dívida ativa: pagar reduz 30%; parcelar, 20% (§ 5º, III e IV).
+> 3. Quem participa de programa de conformidade ganha 10 pontos em cada degrau: 60, 50, 40 e 30% (§ 10, II).
+> 4. As atenuantes do § 10, I **aumentam a redução**; as agravantes do § 9º (fraude, sonegação, conluio, reincidência) aumentam a multa, dentro dos tetos do art. 113-A, § 1º: 75%, 100% e 150% (PDF 9, p. 15).
+> 5. Exemplo ilustrativo (sem lastro): multa de R$ 10.000 paga integralmente no prazo da impugnação → redução de 50% → R$ 5.000 de multa, mais o tributo e os juros.
+>
+> **O erro clássico:** ler "poderão ser majorados" (§ 10, I) como multa maior, quando é **desconto maior**; estender a redução ao tributo; esquecer que o devedor contumaz não tem graduação nem redução (§ 6º); e dizer que o art. 211-A manda a União se adaptar: o dever é de Estados, DF e Municípios, em 2 anos (PDF 9, p. 14).
+
 > [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q30 (gab. E · oficial)
 > **Trecho usado:** "No caso de pagamento parcial do tributo sujeito a lançamento por homologação, o prazo decadencial é contado da ocorrência do fato gerador."
 > **Como cobrou:** prazo/número — Decadência no lançamento por homologação com pagamento parcial; a certa é "(E) prazo decadencial de 5 anos, contados da data do fato gerador da obrigação tributária."
@@ -2148,6 +2254,22 @@ O **art. 144** (lei aplicável ao lançamento) está transcrito na seção de Vi
 > **O padrão:** a FGV cobrou por prazo/número (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 0 prova(s) de outras bancas e tem 2 entrada(s) suas no caderno de erros.
 > **A armadilha:** **(A)**, **(B)** e **(C)** chamam de prescrição; **(D)** aplica o art. 173, I, que é para quem nada pagou.
 > **Como resolver:** volte ao trecho da nota: "No caso de pagamento parcial do tributo sujeito a lançamento por homologação, o prazo decadencial é contado da ocorrência do fato gerador.".
+
+> [!example]- Cobrado em prova (PDF 9, lançamento)
+> - **FGV 2023, RFB — Analista-Tributário (p. 56):** o contribuinte declara o fato e os dados, e o Fisco apura e notifica → lançamento **por declaração** (gab. B) → [[#Lançamento]] (art. 147).
+> - **FGV 2023, SEFAZ-MG — AFRE Tributação (p. 55):** IRPF com rendimento omitido → **revisão de ofício**, se comprovada a omissão, **dentro do prazo** de homologação (gab. D); erradas: só o contribuinte retifica, ou revisão depois dos 5 anos → [[#Lançamento]] (art. 149, IV e V, e parágrafo único).
+> - **FGV 2023, SEFAZ-MG — AFRE Auditoria (p. 56):** cruzamento de dados criado em 2022 usado para autuar 2018 a 2020 → vale, porque o art. 144, § 1º aplica ao lançamento a lei posterior que institui **novos critérios de apuração ou processos de fiscalização** (gab. A); as erradas pedem dolo, anterioridade ou só fatos futuros.
+> - **FGV 2023, Rio — Fiscal de Rendas (p. 50):** homologação com declaração e pagamento a menor **com fraude** → prazo **decadencial** do 1º dia do exercício seguinte (gab. A; art. 150, § 5º, que manda ao art. 173, I). Sem fraude, a AFRFB 2023 Q30 conta do fato gerador (acima) → [[#Decadência e prescrição (arts. 173 e 174)]].
+> - **FGV 2023, Câmara — Consultor de Orçamento (p. 50):** IRPF sem declaração → lançamento **direto** (de ofício), decadência de 5 anos do 1º dia do exercício seguinte (gab. D); a B erra só no termo inicial.
+> - **FGV 2025, TRF3 — Juiz Federal (p. 43):** certa a D: lançamento **misto ou por declaração**, com informações da Administração, do sujeito passivo ou de terceiros. Erradas: lançamento pelo Judiciário (A), homologação como ato também do sujeito passivo (B), sujeito passivo constituindo o crédito em qualquer modalidade (C), decadência da homologação no 1º dia do exercício seguinte (E).
+> - **FGV 2025, ALE-AM — Procurador (p. 44):** certa a C: na homologação o contribuinte apura e paga antes, sob **condição resolutória**, e a homologação é expressa ou tácita. Erradas: crédito nascido no fato gerador (A), suspensão como extinção (B), isenção e anistia como suspensão (D), prescrição contada do fato gerador sem lançamento (E).
+> - **FGV 2024, Câmara — Analista (Tributação) (p. 48):** a DCTF constitui o crédito e dispensa o lançamento (gab. A; Súm. STJ 436). Erradas: pagamento a menor não impede negar a certidão (B), sem lançamento não há obrigação (C), software novo só para fatos posteriores (D, contra o art. 144, § 1º), arbitramento vedado (E, contra o art. 148).
+> - **FGV 2024, CM Fortaleza — Consultor (p. 50):** DCTF não paga → inscrição em dívida ativa, início da prescrição e afastamento da denúncia espontânea, V-V-V (gab. C; Súm. STJ 436 e 360, acima).
+> - **FGV 2024, São José dos Campos (p. 45 e 56):** o crédito decorre da obrigação principal e tem a mesma natureza (gab. A; art. 139); critério jurídico corrigido no IPTU só vale para **fato gerador posterior** (gab. D; art. 146).
+> - **FGV 2024, Caraguatatuba e Nova Iguaçu (p. 45, 48 e 50):** de ofício, homologação e declaração na ordem 2-1-3 (gab. C); lançamento com base nos cadastros = **de ofício** (gab. E); as três modalidades dos arts. 147 a 150 (gab. E); fato não conhecido no lançamento anterior → **de ofício** (gab. C; art. 149, VIII); exemplo de arbitramento: determinação do valor de um bem sobre o qual incide o tributo (gab. B; art. 148).
+> - **FGV 2022, PC-AM — Delegado e CM Taubaté (p. 35 e 60):** ICMS sonegado com dolo → lançamento **de ofício** (gab. B); antecipar o pagamento sem exame prévio → **homologação** (gab. E).
+> - **FGV 2021, SEFAZ-ES — Consultor do Tesouro (p. 60):** lançamento de ofício como etapa da receita orçamentária: IPTU e IPVA (gab. B).
+> - **Outras bancas e inéditas (p. 16, 26, 35, 38 e 63–64):** SELECON 2025 (a definição do art. 142 é o lançamento); IMPARH 2025 (por declaração); CESPE 2019, SEFAZ-DF e SEFAZ-AL (homologação; art. 150, § 2º, certo); inéditas: o rol fechado do art. 145, lançamento de ofício quando o contribuinte não declara nem paga, alíquota da lei vigente no fato gerador (5%, art. 144), nova interpretação não altera o lançamento notificado (art. 146) e garantia do crédito não afeta a obrigação (art. 140).
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Suspensão do Crédito tributário]]: o art. 151 (exigibilidade suspensa).
@@ -2196,8 +2318,16 @@ O **art. 144** (lei aplicável ao lançamento) está transcrito na seção de Vi
 
 **Parcelamento (art. 155-A):** concedido na forma e condição de <mark>lei específica</mark>; salvo disposição de lei, <mark>não exclui juros e multas</mark>; a moratória é subsidiária (§2º); recuperação judicial (§§3º-4º, prazo não inferior à lei federal). ⚠️ **Súm. 653** (parcelamento interrompe a prescrição); **Tema 375** (confissão de dívida); ⚠️ parcelamento <mark>≠ denúncia espontânea</mark> (Tema 101) e ≠ moratória parcelada. *(Resumo Suspensão, p. 13–16, 40–41)*
 
-> [!quote]- Texto literal: CTN, art. 155-A, caput (Resumo Suspensão, p. 14)
+> [!quote]- Texto literal: CTN, art. 155-A (Planalto, vigente)
 > Art. 155-A. O parcelamento será concedido na forma e condição estabelecidas em lei específica.
+>
+> § 1o Salvo disposição de lei em contrário, o parcelamento do crédito tributário não exclui a incidência de juros e multas.
+>
+> § 2o Aplicam-se, subsidiariamente, ao parcelamento as disposições desta Lei, relativas à moratória.
+>
+> § 3o Lei específica disporá sobre as condições de parcelamento dos créditos tributários do devedor em recuperação judicial.
+>
+> § 4o A inexistência da lei específica a que se refere o § 3o deste artigo importa na aplicação das leis gerais de parcelamento do ente da Federação ao devedor em recuperação judicial, não podendo, neste caso, ser o prazo de parcelamento inferior ao concedido pela lei federal específica.
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q29 (gab. A · oficial)
 > **Trecho usado:** "salvo disposição de lei, não exclui juros e multas"
@@ -2213,10 +2343,39 @@ O **art. 144** (lei aplicável ao lançamento) está transcrito na seção de Vi
 
 **Depósito do montante integral:** direito subjetivo do contribuinte; na via <mark>judicial</mark> suspende a exigibilidade; na via <mark>administrativa</mark> só evita <mark>juros de mora</mark> (a impugnação já suspende). ⚠️ **Tema 378:** fiança bancária <mark>não se equipara</mark> ao depósito; <mark style="background:rgba(255,0,0,0.25)">a extinção do feito sem mérito</mark> → <mark>conversão em renda</mark> (REsp 901.052); depósito = recolhimento → lançamento tácito, sem decadência (EREsp 767.328). *(Resumo Suspensão, p. 19–23)*
 
+**Art. 151, §§ 2º e 3º (LC 236/2026):** é <mark>vedada a exigência de caução ou garantia de depósito</mark> para impugnar, recorrer ou pedir (§ 2º; PDF 10, p. 58). Com a <mark>execução fiscal em curso</mark>, a arbitragem só suspende a exigibilidade se houver <mark>prévia suspensão por outra hipótese do art. 151</mark> **ou** <mark>garantia integral</mark> oferecida na arbitragem; as condições são alternativas. A instituição da arbitragem suspende; só a sentença arbitral favorável transitada em julgado extingue (art. 156, XII). *(PDF 10, p. 26)*
+
+> [!quote]- Texto literal: CTN, art. 151, §§ 2º e 3º (Planalto, vigente)
+> § 2º É vedada a exigência de caução ou garantia de depósito para apresentação de impugnações, recursos ou pedidos, nos termos do inciso III do caput deste artigo.
+>
+> § 3º Estando em curso a execução fiscal do crédito tributário, a suspensão de sua exigibilidade, nos termos do inciso VII do caput deste artigo, estará condicionada:
+>
+> I – à prévia suspensão da exigibilidade do crédito tributário na execução fiscal por outra das hipóteses previstas no caput deste artigo; ou
+>
+> II – ao oferecimento, pelo sujeito passivo, na arbitragem especial tributária e aduaneira, de garantia integral.
+
+**Seguro garantia e fiança (art. 151, X):** a simples oferta da apólice ou da carta <mark>não suspende</mark>. São quatro requisitos cumulativos: (1) oferta em execução fiscal; (2) <mark>aceitação pelo credor</mark>, conforme a regulamentação dos órgãos de cobrança judicial (pode ser convencionada em negócio jurídico processual); (3) manutenção da regularidade da garantia; (4) ausência de sinistro. ⚠️ a garantia não vira depósito: só o depósito em dinheiro faz cessar a atualização monetária e os juros de mora, e a aceitação não extingue o crédito. **Tema Repetitivo 1.385/STJ** (11/02/2026): na execução fiscal já ajuizada, fiança bancária e seguro-garantia oferecidos como garantia do juízo <mark>não podem ser recusados</mark> pela Fazenda com base na ordem legal de preferência da penhora. *(PDF 10, p. 21, 29–30)*
+
+> [!warning]- Pendência: Tema 1.385/STJ só pelo PDF
+> A tese e a data do Tema 1.385 vêm do PDF 10 (p. 21). Conferir no site do STJ antes de tratar como certo.
+
+**Liminar condicionada a depósito:** se o juiz condiciona a liminar ao depósito do montante integral, na prática <mark>indefere a liminar</mark>, porque o depósito é direito do contribuinte e já suspende por outra via (STJ, RMS 3.881/SP, só pelo PDF). *(PDF 10, p. 31)*
+
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Extinção do Crédito tributário]]: as novas causas VII-X também extinguem (art. 156, III, XII, XIII).
 > - [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]]: a interrupção da prescrição (art. 174, §1º, V/VI).
 > - [[P2 - Direito Tributário#Processo Administrativo Fiscal (arts. 208-A a 208-J do CTN)]]: o art. 208-C (impugnação).
+
+> [!example]- Cobrado em prova (PDF 10, suspensão)
+> - **FGV 2023, RFB — Auditor-Fiscal (Q29, p. 49):** já ligada acima (art. 155-A, § 1º: lei específica pode excluir os juros).
+> - **FGV 2023, SEFAZ-MG — AFRE Auditoria (p. 48):** com lei estadual específica para o devedor em recuperação judicial, essa lei **pode** dar prazo menor que a federal (gab. C); o piso do § 4º só vale quando falta a lei específica. Erradas: parcelamento como novação e exclusão (A), lei que não pode excluir juros (B), moratória não aplicável (D), repetição das prescritas pagas (E).
+> - **FGV 2023, SEFAZ-MG — AFRE Tributação (p. 50):** depósito integral **suspende**; consignação **extingue** e exige fundamentos como a subordinação do pagamento a outro tributo ou a obrigação acessória (gab. A) → [[#Pagamento (arts. 158 a 164)]].
+> - **FGV 2023, Rio — Fiscal de Rendas (p. 46) e FGV 2024, BH — Auditor (p. 47):** sem lei específica do ente para recuperação judicial → **lei geral de parcelamento do próprio ente**, com prazo não inferior ao da **lei federal específica** (gab. D e C); a lei estadual é o distrator.
+> - **FGV 2024, Câmara — Analista (Tributação) (p. 41):** antes do vencimento, impugnação ou liminar em MS suspendem; depois, moratória ou parcelamento; a III é falsa porque o CTN **distingue** o devedor em recuperação judicial (gab. C).
+> - **FGV 2025, CAGE-RS — Auditor (p. 38):** recurso administrativo contra auto de IRPJ suspende a exigibilidade até a decisão final (gab. E); erradas: inscrição em dívida ativa durante o processo, exigência de depósito, concomitância.
+> - **FGV 2025, TCE-RR — Auditor (p. 35):** moratória, decisão judicial e parcelamento suspendem e dão **certidão positiva com efeitos de negativa**, mesmo sem garantia (gab. E); a moratória suspende quando concedida, não quando requerida (A) → [[#Certidão Negativa (arts. 205 a 208 do CTN)]].
+> - **FGV 2026, ALE-RO; 2025, Canaã dos Carajás; 2024, Nova Iguaçu, Abreu e Lima e Cuiabá (p. 34, 37 e 39–41):** impugnação suspende (gab. B); parcelamento suspende (gab. D); moratória geral da União para tributos de outros entes só com os federais e as obrigações privadas (gab. A; art. 152, I, b); rol sem pagamento, remissão, anistia, isenção ou compensação (gab. D nas duas); moratória = suspensão com dilação de prazo (gab. A). Distratores: compensação, anistia, remissão, isenção e depósito parcial.
+> - **Outras bancas e inéditas (p. 22–23 e 51–65):** CESPE 2025, SEFAZ-RJ e SEFAZ-SE (rol do art. 151; revisão de ofício por erro em elemento de declaração obrigatória); CESPE 2024, Camaçari (impugnação abre a fase litigiosa, suspende e impede o início da prescrição) e SEFAZ-AC (moratória suspende); FURB 2025, Florianópolis (liminar em MS suspende como o depósito, gab. B); FCC 2025, TRF4 e FEPESE 2024 (parcelamento); SELECON 2025 (liminar em MS); VUNESP 2025, Itapevi (a lei da moratória individual especifica as garantias, art. 153, III, c); CONSULPLAN 2025 (moratória individual não gera direito adquirido, gab. D); inédita: moratória geral ou individual (gab. B). As FCC 2026 da SEFAZ-SP (p. 52 e 54) são as FCC 2025 · SEFAZ-SP Q30 (Básicos) e Q17 (Específicos), já na nota em [[#Moratória (arts. 152 a 155)]].
 
 #### Moratória (arts. 152 a 155)
 
@@ -2257,34 +2416,79 @@ O **art. 144** (lei aplicável ao lançamento) está transcrito na seção de Vi
 
 *(CTN comentado, Guruja, p. 62–64 e 73)*
 
-> [!quote]- Texto literal: Art. 151, Art. 152, Art. 154 e Art. 155 (CTN Guruja, p. 62–63)
-> Art. 151 Suspendem a exigibilidade do crédito tributário:
+> [!quote]- Texto literal: CTN, arts. 151 a 155 (Planalto, vigente)
+> Art. 151. Suspendem a exigibilidade do crédito tributário:
+>
 > I - moratória;
-> II - <mark style="background:#fff88f">o depósito do seu montante INTEGRAL</mark>;
-> III - as reclamações e os recursos, nos termos das leis reguladoras do processo tributário administrativo;
-> IV - a concessão de medida liminar em mandado de segurança;
-> V - a concessão de medida liminar ou de tutela antecipada, em outras espécies de ação judicial;
-> VI - <mark style="background:#fff88f">o parcelamento</mark>.
 >
-> Parágrafo único. O disposto neste artigo não dispensa o cumprimento das obrigações acessórias dependentes da obrigação principal cujo crédito seja suspenso, ou dela conseqüentes.
+> II - <mark style="background:#fff88f">o depósito do seu montante integral</mark>;
 >
-> Art. 152 A moratória somente pode ser concedida:
+> III – as impugnações, os recursos e a manifestação de inconformidade, nos termos das leis reguladoras do processo tributário administrativo;
+>
+> IV - a concessão de medida liminar em mandado de segurança.
+>
+> V – a concessão de medida liminar ou de tutela provisória, em outras espécies de ação judicial;
+>
+> VI – <mark style="background:#fff88f">o parcelamento</mark>.
+>
+> VII – a instituição da arbitragem especial tributária e aduaneira, nos termos da legislação específica;
+>
+> VIII – a proposta de transação aceita pela administração, nos termos da legislação específica;
+>
+> IX – o acordo decorrente de mediação, até a sua eventual dissolução, nos termos da legislação específica;
+>
+> X – a aceitação, pelo credor, nos termos da regulamentação estabelecida pelos órgãos de cobrança judicial dos créditos tributários, de apólice de seguro garantia ou de carta de fiança bancária oferecidas em execução fiscal, inclusive quando convencionadas por meio de negócio jurídico processual, enquanto estiverem em conformidade com as normas que regem sua aceitação e enquanto não caracterizada hipótese de sinistro.
+>
+> § 1º O disposto neste artigo não dispensa o cumprimento das obrigações assessórios dependentes da obrigação principal cujo crédito seja suspenso, ou dela conseqüentes.
+>
+> § 2º É vedada a exigência de caução ou garantia de depósito para apresentação de impugnações, recursos ou pedidos, nos termos do inciso III do caput deste artigo.
+>
+> § 3º Estando em curso a execução fiscal do crédito tributário, a suspensão de sua exigibilidade, nos termos do inciso VII do caput deste artigo, estará condicionada:
+>
+> I – à prévia suspensão da exigibilidade do crédito tributário na execução fiscal por outra das hipóteses previstas no caput deste artigo; ou
+>
+> II – ao oferecimento, pelo sujeito passivo, na arbitragem especial tributária e aduaneira, de garantia integral.
+>
+> Art. 152. A moratória somente pode ser concedida:
+>
 > I - em caráter geral:
+>
 > a) pela pessoa jurídica de direito público competente para instituir o tributo a que se refira;
-> b) pela União, quanto a tributos de competência dos Estados, do Distrito Federal ou dos Municípios, quando simultaneamente concedida quanto aos tributos de competência federal e às obrigações de direito privado;
+>
+> b) pela União, quanto a tributos de competência dos Estados, do Distrito Federal ou dos Municípios, quando simultâneamente concedida quanto aos tributos de competência federal e às obrigações de direito privado;
+>
 > II - em caráter individual, por despacho da autoridade administrativa, desde que autorizada por lei nas condições do inciso anterior.
 >
-> Parágrafo único. A lei concessiva de moratória PODE circunscrever expressamente a sua aplicabilidade à determinada região do território da pessoa jurídica de direito público que a expedir, ou a determinada classe ou categoria de sujeitos passivos.
+> Parágrafo único. A lei concessiva de moratória pode circunscrever expressamente a sua aplicabilidade à determinada região do território da pessoa jurídica de direito público que a expedir, ou a determinada classe ou categoria de sujeitos passivos.
 >
-> Art. 154 Salvo disposição de lei em contrário, a moratória somente abrange os créditos definitivamente constituídos à data da lei ou do despacho que a conceder, ou cujo lançamento já tenha sido iniciado àquela data por ato regularmente notificado ao sujeito passivo.
+> Art. 153. A lei que conceda moratória em caráter geral ou autorize sua concessão em caráter individual especificará, sem prejuízo de outros requisitos:
+>
+> I - o prazo de duração do favor;
+>
+> II - as condições da concessão do favor em caráter individual;
+>
+> III - sendo caso:
+>
+> a) os tributos a que se aplica;
+>
+> b) o número de prestações e seus vencimentos, dentro do prazo a que se refere o inciso I, podendo atribuir a fixação de uns e de outros à autoridade administrativa, para cada caso de concessão em caráter individual;
+>
+> c) as garantias que devem ser fornecidas pelo beneficiado no caso de concessão em caráter individual.
+>
+> Art. 154. Salvo disposição de lei em contrária, a moratória sòmente abrange os créditos definitivamente constituídos à data da lei ou do despacho que a conceder, ou cujo lançamento já tenha sido iniciado àquela data por ato regularmente notificado ao sujeito passivo.
 >
 > Parágrafo único. A moratória não aproveita aos casos de dolo, fraude ou simulação do sujeito passivo ou do terceiro em benefício daquele.
 >
-> Art. 155 A concessão da moratória em caráter individual não gera direito adquirido e será revogada de ofício, sempre que se apure que o beneficiado não satisfazia ou deixou de satisfazer as condições ou não cumpria ou deixou de cumprir os requisitos para a concessão do favor, cobrando-se o crédito acrescido de juros de mora:
+> Art. 155. A concessão da moratória em caráter individual não gera direito adquirido e será revogado de ofício, sempre que se apure que o beneficiado não satisfazia ou deixou de satisfazer as condições ou não cumprira ou deixou de cumprir os requisitos para a concessão do favor, cobrando-se o crédito acrescido de juros de mora:
+>
 > I - com imposição da penalidade cabível, nos casos de dolo ou simulação do beneficiado, ou de terceiro em benefício daquele;
+>
 > II - sem imposição de penalidade, nos demais casos.
 >
-> Parágrafo único. No caso do inciso I deste artigo, o tempo decorrido entre a concessão da moratória e sua revogação não se computa para efeito da prescrição do direito à cobrança do crédito; no caso do inciso II deste artigo, a revogação só pode ocorrer ANTES de prescrito o referido direito.
+> Parágrafo único. No caso do inciso I dêste artigo, o tempo decorrido entre a concessão da moratória e sua revogação não se computa para efeito da prescrição do direito à cobrança do crédito; no caso do inciso II dêste artigo, a revogação só pode ocorrer antes de prescrito o referido direito.
+
+> [!warning]- Texto atualizado pela LC 236/2026
+> O callout anterior (CTN comentado, Guruja, p. 62–63) trazia o art. 151 com 6 incisos, "as reclamações e os recursos" no III e "tutela antecipada" no V. O texto vigente tem 10 incisos, "as impugnações, os recursos e a manifestação de inconformidade" e "tutela provisória", e ganhou os §§ 2º e 3º (o antigo parágrafo único virou § 1º). O "assessórios" do § 1º está assim no Planalto.
 
 > [!example]- Prova anterior: IBAM 2025 · Arraial do Cabo · Q8 (gab. B · oficial)
 > **Trecho usado:** "IV - a concessão de medida liminar em mandado de segurança;"
@@ -2359,13 +2563,21 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 
 **Novas causas extintivas (art. 156, XII e XIII):** a <mark>sentença arbitral favorável transitada em julgado</mark> e o <mark>cumprimento do acordo de mediação</mark>. ⚠️ a mera instituição da arbitragem/mediação só <mark>suspende</mark> (art. 151, VII/IX); a extinção depende da sentença ou do cumprimento. A transação, a mediação e a arbitragem <mark>não caracterizam renúncia de receita</mark> (art. 171-C — LRF, art. 14). *(Resumo Extinção, p. 3, 77–81)*
 
-> [!quote]- Texto literal: CTN, art. 171-A e 171-C (Resumo Extinção, p. 77–81)
+> [!quote]- Texto literal: CTN, arts. 171-A a 171-C (Planalto, vigente)
 > Art. 171-A. Lei especial autorizará a arbitragem especial tributária e aduaneira, com vistas a promover a solução de controvérsias e a resolução do contencioso tributário e aduaneiro administrativo e judicial.
+>
+> Parágrafo único. A sentença arbitral será vinculante e produzirá os mesmos efeitos que a decisão judicial.
+>
+> Art. 171-B. Lei estabelecerá os critérios e as condições para a mediação de controvérsias tributárias e aduaneiras, a ser exercida por terceiro sem poder decisório, que, escolhido ou aceito pelas partes, as auxiliará e as estimulará na identificação ou na construção de soluções consensuais.
+>
 > Art. 171-C. A transação, a mediação e a arbitragem especial tributária e aduaneira não caracterizam renúncia de receita para fins do disposto no art. 14 da Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal).
+
+> [!warning]- Texto atualizado pela LC 236/2026
+> O callout anterior (Resumo Extinção, p. 77–81) trazia só os arts. 171-A e 171-C, sem o parágrafo único do 171-A (sentença arbitral vinculante, com efeitos de decisão judicial) e sem o art. 171-B (mediação).
 
 **Art. 161, §3º (LC 236/2026):** liminar/tutela <mark>interrompe a multa de mora</mark> da concessão até 30 dias após a publicação da decisão que considerar o tributo devido — não alcança juros nem é suspensão. **Art. 165-A (LC 236/2026):** os indébitos são atualizados pelos <mark>mesmos índices</mark> dos créditos do ente (Temas 1.062 e 1.217: E/M não excedem a União). **Art. 168, §§2º-3º (LC 236/2026):** prazo de 5 anos para <mark>habilitação do indébito</mark>, contado da <mark>certificação do trânsito em julgado</mark>. *(Resumo Extinção, p. 10, 22, 25–26)*
 
-> [!quote]- Texto literal: CTN, art. 165-A (Resumo Extinção, p. 22)
+> [!quote]- Texto literal: CTN, art. 165-A (Planalto, vigente)
 > Art. 165-A. Os indébitos tributários serão atualizados pelos mesmos índices de atualização dos créditos tributários da União, dos Estados, do Distrito Federal e dos Municípios, conforme o caso.
 
 **Art. 174, §1º — de 4 para <mark>9 causas de interrupção</mark> (LC 236/2026):** além do despacho do juiz que ordena a citação, do protesto judicial e do ato judicial de constituição em mora, acrescem: mediação (V), arbitragem (VI), <mark>sentença de extinção por não localização/ausência de bens</mark> (VII — só se a prescrição intercorrente ainda não começou), <mark>informação do crédito na falência/liquidação</mark> (VIII), <mark>ato inicial da execução fiscal extrajudicial</mark> (IX). O §3º: a prescrição interrompida <mark>recomeça</mark> do ato interruptivo ou do último ato do processo. ⚠️ interrupção <mark>devolve o prazo</mark> (≠ suspensão, que só paralisa). *(Resumo Extinção, p. 41–49)*
@@ -2376,6 +2588,18 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 > - [[P2 - Direito Tributário#Suspensão do Crédito tributário]]: o art. 151 (VII-IX suspendem antes de extinguir).
 > - [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]]: o art. 174 e o art. 150, §§5º-6º.
 > - [[P2 - Direito Tributário#1. Introdução à Execução Fiscal]]: a LEF (art. 40) e a prescrição intercorrente.
+
+> [!example]- Cobrado em prova (PDF 12, extinção)
+> ⚠️ **Padrão FGV:** a prescrição **extingue o crédito** (art. 156, V). Quem paga dívida prescrita (ou decaída), mesmo por parcelamento, tem direito à restituição (TCE-ES 2022, Câmara 2023, Analista RFB 2023, TJ-AP 2021, BH 2024). O PDF cita o STJ, REsp 646.328/RS, só pelo comentário.
+> - **FGV 2023, RFB — Auditor-Fiscal (Q30, p. 119):** declarou e pagou a menor, sem fraude → **decadência de 5 anos do fato gerador** (gab. E; art. 150, § 4º) → [[#Decadência e prescrição (arts. 173 e 174)]].
+> - **FGV 2023, RFB — Analista-Tributário (p. 118):** parcelou dois débitos, um já decaído quando lançado e outro já prescrito → cabe a **restituição dos dois** (gab. E); o parcelamento não "ressuscita" crédito extinto → [[#Restituição (arts. 165 a 169)]].
+> - **Prescrição extingue o crédito:** BH 2024 ("a prescrição fulmina o próprio crédito", gab. A); TCE-ES 2022 (V-F-V: prescrito pago se repete; o prazo de 30 dias do art. 160 **pode** ser alterado pela lei local; de ofício conta do 1º dia do exercício seguinte, gab. C); Câmara 2023, Contador (F-F-V: o novo prazo após anulação por vício formal conta da decisão definitiva, art. 173, II, gab. D); TJ-AP 2021 (IPTU de 2013 e 2014 parcelado em 2021 = pagamento indevido, porque já prescrito, gab. E); TJ-SC 2021 (ISS de 2014 lançado em 2020 já decaído; o parcelamento pago é indevido, gab. C).
+> - **ITCMD de doação não declarada → art. 173, I** (1º dia do exercício seguinte ao da tradição ou do fato gerador): ALE-RO 2026 (gab. C), CM Fortaleza 2024 — Consultor (lançamento de ofício, gab. E), ALESC 2024 (gab. E), CM Fortaleza 2024 — Advogado (I, II e III certas, gab. B). Distrator: contar da ciência do Fisco ou do fato gerador.
+> - **Decadência no caso concreto:** fraude no ICMS → 1º dia do exercício seguinte (EPE 2024, gab. B); IRPF com rendimento omitido sem dolo → **fato gerador** (PGM Niterói 2023, gab. A); ISS não declarado nem pago → **de ofício**, art. 173, I (Paulínia 2021, gab. E); ITBI por declaração não entregue → decadencial, art. 173, I (Macaé 2024, gab. B); ISS de jan.–jun. 2019 lançado em agosto de 2024 → ainda não decaído (SEFAZ-PR 2025, gab. C); decadência = prazo para **constituir** o crédito (Caraguatatuba 2024, gab. E); só LC fixa prazo de decadência e prescrição (TRF3 2025 — Juiz, gab. A); LC federal pode reduzir a decadência para 3 anos (Rio 2023, gab. E) → [[#Decadência e prescrição (arts. 173 e 174)]].
+> - **Prescrição do IPTU (Tema 980/STJ):** conta do **dia seguinte ao vencimento**, e o parcelamento **de ofício** (sem pedido do contribuinte) não interrompe: NITTRANS 2025 (gab. B), Caraguatatuba 2024 — Procurador (gab. C), Cuiabá 2024 (gab. C). Impugnação e liminar suspendem e impedem a fluência da prescrição (SEFAZ-PR 2025, gab. A). Interrupção: protesto extrajudicial e ato de reconhecimento do devedor sim; o despacho que ordena a citação já interrompe (TCE-RR 2025, V-F-V, gab. A).
+> - **Restituição:** 5 anos da extinção do crédito (Canaã dos Carajás 2025, gab. D); ação anulatória da decisão que nega a restituição prescreve em **2 anos** (Rio 2023, gab. B; TCE-ES 2023, gab. A; SEFAZ-AM 2022, gab. E; art. 169).
+> - **Pagamento:** imputação começa pela obrigação **própria**, depois responsabilidade, prescrição **crescente**, montantes **decrescentes** (Câmara 2024, gab. A; Caraguatatuba 2024, gab. A) → [[#Pagamento (arts. 158 a 164)]]; juros não correm na consulta tempestiva, selo de IPI não é estampilha e a última parcela paga não prova as anteriores (Câmara 2024, II e III, gab. B; arts. 161, § 2º, 162 e 158); consignação quando dois Municípios cobram ISS do mesmo fato (Abreu e Lima 2024, gab. C; Cuiabá 2024, F-V-V, gab. B: não cabe para pedir parcelamento negado).
+> - **Outras modalidades:** transação = concessões mútuas que terminam o litígio (São José dos Campos 2024, gab. E); entrega de bens = dação (Caraguatatuba 2024, gab. A); dação criada pelo ente: SEFAZ-ES 2021 (gab. A), Câmara 2023 (gab. E), Rio 2023 (gab. A) e EPE 2024 (gab. D), na lupa de [[#Outras modalidades (arts. 156, 170 a 172)]]; compensação: resolução que regula a imputação proporcional, prevista em lei estadual, é válida (ALESC 2024, gab. D); ALEP 2024 (F-V-V, gab. A: o art. 170-A vale mesmo com inconstitucionalidade reconhecida; não cabe MS para convalidar compensação, Súm. STJ 460; multa isolada pela não homologação é inconstitucional); Nova Iguaçu 2024 (isenção não é extinção, gab. A).
 
 #### Pagamento (arts. 158 a 164)
 
@@ -2399,21 +2623,69 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 
 *(CTN comentado, Guruja, p. 67–69)*
 
-> [!quote]- Texto literal: Art. 163 e Art. 164 (CTN Guruja, p. 68–69)
-> Art. 163 Existindo simultaneamente dois ou mais débitos vencidos do mesmo sujeito passivo para com a mesma pessoa jurídica de direito público, relativos ao mesmo ou a diferentes tributos ou provenientes de penalidade pecuniária ou juros de mora, a autoridade administrativa competente para receber o pagamento determinará a respectiva imputação, obedecidas as seguintes regras, na ordem em que enumeradas:
+> [!quote]- Texto literal: CTN, arts. 157 a 164 (Planalto, vigente)
+> Art. 157. A imposição de penalidade não ilide o pagamento integral do crédito tributário.
+>
+> Art. 158. O pagamento de um crédito não importa em presunção de pagamento:
+>
+> I - quando parcial, das prestações em que se decomponha;
+>
+> II - quando total, de outros créditos referentes ao mesmo ou a outros tributos.
+>
+> Art. 159. Quando a legislação tributária não dispuser a respeito, o pagamento é efetuado na repartição competente do domicílio do sujeito passivo.
+>
+> Art. 160. Quando a legislação tributária não fixar o tempo do pagamento, o vencimento do crédito ocorre trinta dias depois da data em que se considera o sujeito passivo notificado do lançamento.
+>
+> Parágrafo único. A legislação tributária pode conceder desconto pela antecipação do pagamento, nas condições que estabeleça.
+>
+> Art. 161. O crédito não integralmente pago no vencimento é acrescido de juros de mora, seja qual fôr o motivo determinante da falta, sem prejuízo da imposição das penalidades cabíveis e da aplicação de quaisquer medidas de garantia previstas nesta Lei ou em lei tributária.
+>
+> § 1º Se a lei não dispuser de modo diverso, os juros de mora são calculados à taxa de um por cento ao mês.
+>
+> § 2º O disposto neste artigo não se aplica na pendência de consulta formulada pelo devedor dentro do prazo legal para pagamento do crédito.
+>
+> § 3º A propositura de ação judicial na qual foi concedida medida liminar ou tutela provisória interrompe a incidência da multa de mora, desde a concessão da medida judicial, até 30 (trinta) dias após a data de publicação da decisão judicial que considerar devido o tributo.
+>
+> Art. 162. O pagamento é efetuado:
+>
+> I - em moeda corrente, cheque ou vale postal;
+>
+> II - nos casos previstos em lei, em estampilha, em papel selado, ou por processo mecânico.
+>
+> § 1º A legislação tributária pode determinar as garantias exigidas para o pagamento por cheque ou vale postal, desde que não o torne impossível ou mais oneroso que o pagamento em moeda corrente.
+>
+> § 2º O crédito pago por cheque sòmente se considera extinto com o resgate dêste pelo sacado.
+>
+> § 3º O crédito pagável em estampilha considera-se extinto com a inutilização regular daquela, ressalvado o disposto no art. 150.
+>
+> § 4º A perda ou destruição da estampilha, ou o êrro no pagamento por esta modalidade, não dão direito a restituição, salvo nos casos expressamente previstos na legislação tributária, ou naquelas em que o êrro seja imputável à autoridade administrativa.
+>
+> § 5º O pagamento em papel selado ou por processo mecânico equipara-se ao pagamento em estampilha.
+>
+> Art. 163. Existindo simultaneamente dois ou mais débitos vencidos do mesmo sujeito passivo para com a mesma pessoa jurídica de direito público, relativos ao mesmo ou a diferentes tributos ou provenientes de penalidade pecuniária ou juros de mora, a autoridade administrativa competente para receber o pagamento determinará a respectiva imputação, obedecidas as seguintes regras, na ordem em que enumeradas:
+>
 > I - em primeiro lugar, aos débitos por obrigação própria, e em segundo lugar aos decorrentes de responsabilidade tributária;
+>
 > II - primeiramente, às contribuições de melhoria, depois às taxas e por fim aos impostos;
+>
 > III - na ordem crescente dos prazos de prescrição;
+>
 > IV - na ordem decrescente dos montantes.
 >
-> Art. 164 A importância do crédito tributário pode ser consignada judicialmente pelo sujeito passivo, nos casos:
-> I - de recusa de recebimento, ou subordinação deste ao pagamento de outro tributo ou de penalidade, ou ao cumprimento de obrigação acessória;
+> Art. 164. A importância de crédito tributário pode ser consignada judicialmente pelo sujeito passivo, nos casos:
+>
+> I - de recusa de recebimento, ou subordinação dêste ao pagamento de outro tributo ou de penalidade, ou ao cumprimento de obrigação acessória;
+>
 > II - de subordinação do recebimento ao cumprimento de exigências administrativas sem fundamento legal;
-> III - de exigência, por mais de uma pessoa jurídica de direito público, de tributo idêntico sobre um mesmo fato gerador.
+>
+> III - de exigência, por mais de uma pessoa jurídica de direito público, de tributo idêntico sôbre um mesmo fato gerador.
 >
 > § 1º A consignação só pode versar sobre o crédito que o consignante se propõe pagar.
 >
 > § 2º Julgada procedente a consignação, o pagamento se reputa efetuado e a importância consignada é convertida em renda; julgada improcedente a consignação no todo ou em parte, cobra-se o crédito acrescido de juros de mora, sem prejuízo das penalidades cabíveis.
+
+> [!warning]- Texto atualizado pela LC 236/2026
+> O callout anterior (CTN comentado, Guruja, p. 68–69) trazia só os arts. 163 e 164. Agora vão os arts. 157 a 164 do Planalto, com o art. 161, § 3º, incluído pela LC 236/2026 (a liminar ou tutela interrompe a multa de mora).
 
 > [!tip]- Lupa: imputação do pagamento (art. 163)
 > **A ideia em uma frase:** quando o mesmo devedor tem vários débitos vencidos com o mesmo ente e paga menos do que a soma, o CTN fixa a ordem em que a autoridade os abate.
@@ -2448,14 +2720,41 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 
 *(CTN comentado, Guruja, p. 70–72)*
 
-> [!quote]- Texto literal: Art. 168 e Art. 169 (CTN Guruja, p. 70–71)
-> Art. 168 O direito de pleitear a restituição extingue-se com o decurso do prazo de 5 (cinco) anos, contados:
-> I - nas hipóteses dos incisos I e II do artigo 165, da data da extinção do crédito tributário;
-> II - na hipótese do inciso III do artigo 165, da data em que se tornar definitiva a decisão administrativa ou passar em julgado a decisão judicial que tenha reformado, anulado, revogado ou rescindido a decisão condenatória.
+> [!quote]- Texto literal: CTN, arts. 165 a 169 (Planalto, vigente)
+> Art. 165. O sujeito passivo tem direito, independentemente de prévio protesto, à restituição total ou parcial do tributo, seja qual fôr a modalidade do seu pagamento, ressalvado o disposto no § 4º do art. 162, nos seguintes casos:
 >
-> Art. 169 Prescreve em 2 (dois) anos a ação anulatória da decisão administrativa que denegar a restituição.
+> I - cobrança ou pagamento espontâneo de tributo indevido ou maior que o devido em face da legislação tributária aplicável, ou da natureza ou circunstâncias materiais do fato gerador efetivamente ocorrido;
+>
+> II - êrro na edificação do sujeito passivo, na determinação da alíquota aplicável, no cálculo do montante do débito ou na elaboração ou conferência de qualquer documento relativo ao pagamento;
+>
+> III - reforma, anulação, revogação ou rescisão de decisão condenatória.
+>
+> Art. 165-A. Os indébitos tributários serão atualizados pelos mesmos índices de atualização dos créditos tributários da União, dos Estados, do Distrito Federal e dos Municípios, conforme o caso.
+>
+> Art. 166. A restituição de tributos que comportem, por sua natureza, transferência do respectivo encargo financeiro sòmente será feita a quem prove haver assumido o referido encargo, ou, no caso de tê-lo transferido a terceiro, estar por êste expressamente autorizado a recebê-la.
+>
+> Art. 167. A restituição total ou parcial do tributo dá lugar à restituição, na mesma proporção, dos juros de mora e das penalidades pecuniárias, salvo as referentes a infrações de caráter formal não prejudicadas pela causa da restituição.
+>
+> Parágrafo único. A restituição vence juros não capitalizáveis, a partir do trânsito em julgado da decisão definitiva que a determinar.
+>
+> Art. 168. O direito de pleitear a restituição extingue-se com o decurso do prazo de 5 (cinco) anos, contados:
+>
+> I - nas hipótese dos incisos I e II do art. 165, da data da extinção do crédito tributário;
+>
+> II - na hipótese do inciso III do art. 165, da data em que se tornar definitiva a decisão administrativa ou passar em julgado a decisão judicial que tenha reformado, anulado, revogado ou rescindido a decisão condenatória.
+>
+> § 1º (VETADO).
+>
+> § 2º O disposto no caput deste artigo aplica-se à habilitação do indébito perante a administração tributária.
+>
+> § 3º O prazo para habilitação prevista no § 2º deste artigo contar-se-á da certificação do trânsito em julgado.
+>
+> Art. 169. Prescreve em dois anos a ação anulatória da decisão administrativa que denegar a restituição.
 >
 > Parágrafo único. O prazo de prescrição é interrompido pelo início da ação judicial, recomeçando o seu curso, por metade, a partir da data da intimação validamente feita ao representante judicial da Fazenda Pública interessada.
+
+> [!warning]- Texto atualizado pela LC 236/2026
+> O callout anterior (CTN comentado, Guruja, p. 70–71) trazia só os arts. 168 e 169. Agora vão os arts. 165 a 169 do Planalto, com o art. 165-A e o art. 168, §§ 2º e 3º (habilitação do indébito), da LC 236/2026. "Nas hipótese" (art. 168, I) está assim no Planalto.
 
 > [!example]- Prova anterior: IBAM 2025 · Arraial do Cabo · Q20 (gab. B · oficial)
 > **Trecho usado:** "Art. 168 O direito de pleitear a restituição extingue-se com o decurso do prazo de 5 (cinco) anos, contados:"
@@ -2507,21 +2806,79 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 
 *(CTN comentado, Guruja, p. 65–66)*
 
-> [!quote]- Texto literal: Art. 156 (CTN Guruja, p. 65–66)
-> Art. 156 Extinguem o crédito tributário:
-> I - o pagamento;
-> II - a compensação;
-> III - a transação;
-> IV - a remissão;
-> V - a prescrição e a decadência;
-> VI - <mark style="background:#fff88f">a conversão de depósito em renda</mark>;
-> VII - o pagamento antecipado e a homologação do lançamento nos termos do disposto no artigo 150 e seus §§ 1º e 4º;
-> VIII - a consignação em pagamento, nos termos do disposto no § 2º do artigo 164;
-> IX - <mark style="background:#fff88f">a decisão administrativa irreformável</mark>, assim entendida a definitiva na órbita administrativa, que não mais possa ser objeto de ação anulatória;
-> X - <mark style="background:#fff88f">a decisão judicial passada em julgado</mark>;
-> XI - <mark style="background:#fff88f">a dação em pagamento em <span class="g-cond">bens imóveis</span></mark>, na forma e condições estabelecidas em lei.
+> [!quote]- Texto literal: CTN, art. 156 (Planalto, vigente)
+> Art. 156. Extinguem o crédito tributário:
 >
-> Parágrafo único. A lei disporá quanto aos efeitos da extinção total ou parcial do crédito sobre a ulterior verificação da irregularidade da sua constituição, observado o disposto nos artigos 144 e 149.
+> I - o pagamento;
+>
+> II - a compensação;
+>
+> III - a transação;
+>
+> IV - remissão;
+>
+> V - a prescrição e a decadência;
+>
+> VI - a conversão de depósito em renda;
+>
+> VII - o pagamento antecipado e a homologação do lançamento nos termos do disposto no artigo 150 e seus §§ 1º e 4º;
+>
+> VIII - a consignação em pagamento, nos termos do disposto no § 2º do artigo 164;
+>
+> IX - a decisão administrativa irreformável, assim entendida a definitiva na órbita administrativa, que não mais possa ser objeto de ação anulatória;
+>
+> X - a decisão judicial passada em julgado.
+>
+> XI – a dação em pagamento em bens imóveis, na forma e condições estabelecidas em lei.
+>
+> XII – a sentença arbitral, proferida no âmbito da arbitragem especial tributária e aduaneira, favorável ao sujeito passivo transitada em julgado;
+>
+> XIII – o cumprimento do acordo de mediação.
+>
+> Parágrafo único. A lei disporá quanto aos efeitos da extinção total ou parcial do crédito sôbre a ulterior verificação da irregularidade da sua constituição, observado o disposto nos artigos 144 e 149.
+
+> [!quote]- Texto literal: CTN, arts. 170, 170-A e 171 (Planalto, vigente)
+> Art. 170. A lei pode, nas condições e sob as garantias que estipular, ou cuja estipulação em cada caso atribuir à autoridade administrativa, autorizar a compensação de créditos tributários com créditos líquidos e certos, vencidos ou vincendos, do sujeito passivo contra a Fazenda Pública.
+>
+> Parágrafo único. Sendo vincendo o crédito do sujeito passivo, a lei determinará, para os efeitos dêste artigo, a apuração do seu montante, não podendo, porém, cominar redução maior que a correspondente ao juro de 1% (um por cento) ao mês pelo tempo a decorrer entre a data da compensação e a do vencimento.
+>
+> Art. 170-A. É vedada a compensação mediante o aproveitamento de tributo, objeto de contestação judicial pelo sujeito passivo, antes do trânsito em julgado da respectiva decisão judicial.
+>
+> Art. 171. A lei pode facultar, nas condições que estabeleça, aos sujeitos ativo e passivo da obrigação tributária celebrar transação que, mediante concessões mútuas, importe em determinação de litígio e conseqüente extinção de crédito tributário.
+>
+> Parágrafo único. A lei indicará a autoridade competente para autorizar a transação em cada caso.
+
+> [!quote]- Texto literal: CTN, art. 172 (Planalto, vigente)
+> Art. 172. A lei pode autorizar a autoridade administrativa a conceder, por despacho fundamentado, remissão total ou parcial do crédito tributário, atendendo:
+>
+> I - à situação econômica do sujeito passivo;
+>
+> II - ao êrro ou ignorância excusáveis do sujeito passivo, quanto a matéria de fato;
+>
+> III - à diminuta importância do crédito tributário;
+>
+> IV - a considerações de eqüidade, em relação com as características pessoais ou materiais do caso;
+>
+> V - a condições peculiares a determinada região do território da entidade tributante.
+>
+> Parágrafo único. O despacho referido neste artigo não gera direito adquirido, aplicando-se, quando cabível, o disposto no artigo 155.
+
+> [!warning]- Texto atualizado pela LC 236/2026
+> O callout anterior (CTN comentado, Guruja, p. 65–66) trazia o art. 156 com 11 incisos. O texto vigente tem 13: a LC 236/2026 acrescentou a sentença arbitral favorável transitada em julgado (XII) e o cumprimento do acordo de mediação (XIII). Os arts. 170 a 172 vieram junto, do Planalto.
+
+**Dação e novas causas criadas pelo próprio ente (ADI 2.405 × ADI 1.917):** o art. 156, XI, só prevê a dação em **imóveis**, mas isso não impede o ente de criar outras formas de quitar os **seus** créditos. Na <mark>ADI 2.405/RS</mark> (2019), o STF decidiu que <mark>não há reserva de lei complementar federal</mark> para novas hipóteses de suspensão e extinção: o Estado pode criar regras próprias de quitação. Na <mark>ADI 1.917/DF</mark> (2007), a lei distrital de dação em **bens móveis** caiu por <mark>ofender a licitação</mark> (CF, art. 37, XXI), porque o Fisco "comprava" materiais sem licitar, e não por falta de lei complementar. Na União, a dação em imóveis está regulada pela Lei 13.259/2016 (art. 4º). *(PDF 12, p. 4 e 66)*
+
+> [!tip]- Lupa: a dação na FGV
+> **A ideia em uma frase:** para a FGV, o ente pode criar por **lei própria (ordinária ou complementar)** a dação em imóveis e até em móveis, desde que não fure a licitação; o que o CTN prevê é só o piso nacional.
+>
+> **Passo a passo:**
+> 1. Quem criou a causa? Lei do próprio ente para os próprios créditos → vale (ADI 2.405). Não precisa de LC.
+> 2. A dação é de móveis? Verifique a licitação: se o bem entra como aquisição sem licitação, cai (ADI 1.917); se o enunciado amarra a dação a uma hipótese de dispensa de licitação, vale.
+> 3. A pergunta é sobre a **União**? Aí a lei vigente (Lei 13.259/2016) só aceita **imóveis**.
+>
+> **Como a FGV cobrou:** SEFAZ-ES 2021 (lei ordinária estadual de dação em imóveis = válida, gab. A); Câmara 2023 (móveis e imóveis, por lei estadual complementar ou ordinária, gab. E); Rio 2023 (projeto de lei municipal com móveis e imóveis dentro da dispensa de licitação = ambas válidas, gab. A); EPE 2024 (quadros para quitar IR com a União = não, porque na União só imóveis, gab. D).
+>
+> **O erro clássico:** marcar "bens móveis são proibidos pelo CTN" ou "só por lei complementar".
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q87 (gab. C · preliminar) e IBAM 2025 · Arraial do Cabo · Q8 (gab. B · oficial)
 > **Trecho usado:** "V - a prescrição e a decadência;"
@@ -2576,20 +2933,45 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 
 *(CTN comentado, Guruja, p. 60–61 e 73–75)*
 
-> [!quote]- Texto literal: Art. 173 e Art. 174 (CTN Guruja, p. 73)
-> Art. 173 O direito de a Fazenda Pública constituir o crédito tributário extingue-se após 5 (cinco) anos, contados:
-> I - do <mark style="background:rgba(255,0,0,0.25)">primeiro dia do exercício seguinte</mark> àquele em que o lançamento poderia ter sido efetuado;
-> II - <mark style="background:rgba(255,0,0,0.25)">da data em que se tornar definitiva a decisão</mark> que houver anulado, por vício formal, o lançamento anteriormente efetuado.
+> [!quote]- Texto literal: CTN, arts. 173 e 174 (Planalto, vigente)
+> Art. 173. O direito de a Fazenda Pública constituir o crédito tributário extingue-se após 5 (cinco) anos, contados:
 >
-> Parágrafo único. O direito a que se refere este artigo extingue-se definitivamente com o decurso do prazo nele previsto, contado da data em que tenha sido iniciada a constituição do crédito tributário pela notificação, ao sujeito passivo, de qualquer medida preparatória indispensável ao lançamento.
+> I - do primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido efetuado;
 >
-> Art. 174 A ação para a cobrança do crédito tributário prescreve em 5 (cinco) anos, contados da data da sua constituição definitiva.
+> II - da data em que se tornar definitiva a decisão que houver anulado, por vício formal, o lançamento anteriormente efetuado.
 >
-> Parágrafo único. <mark style="background:rgba(255,0,0,0.25)">A prescrição se interrompe</mark>:
-> I - pelo despacho do juiz que ordenar a citação em execução fiscal;
-> II - pelo protesto judicial ou extrajudicial;
+> Parágrafo único. O direito a que se refere êste artigo extingue-se definitivamente com o decurso do prazo nêle previsto, contado da data em que tenha sido iniciada a constituição do crédito tributário pela notificação, ao sujeito passivo, de qualquer medida preparatória indispensável ao lançamento.
+>
+> Art. 174. A ação para a cobrança do crédito tributário prescreve em cinco anos, contados da data da sua constituição definitiva.
+>
+> § 1º A prescrição se interrompe:
+>
+> I – pelo despacho do juiz que ordenar a citação em execução fiscal;
+>
+> II – pelo protesto extrajudicial da certidão de dívida ativa ou pelo protesto judicial;
+>
 > III - por qualquer ato judicial que constitua em mora o devedor;
+>
 > IV - por qualquer ato inequívoco ainda que extrajudicial, que importe em reconhecimento do débito pelo devedor.
+>
+> V – pela instauração do procedimento de mediação, nos termos da legislação específica;
+>
+> VI – pela instituição da arbitragem especial tributária e aduaneira, retroagindo à data do requerimento de submissão da controvérsia à arbitragem;
+>
+> VII – pela sentença de extinção da execução fiscal nos casos de não localização do executado ou de bens passíveis de constrição, desde que a prescrição intercorrente ainda não se tenha iniciado;
+>
+> VIII – pela informação do crédito na falência ou liquidação extrajudicial do sujeito passivo, e ficará o prazo suspenso até o encerramento do processo, nos termos da legislação específica;
+>
+> IX – pelo ato inicial da execução fiscal extrajudicial, nos termos da legislação específica.
+>
+> § 2º (VETADO).
+>
+> § 3º A prescrição interrompida recomeça a correr da data do ato que a interrompeu, ou do último ato do processo judicial ou extrajudicial para a interromper.
+>
+> § 4º (VETADO).
+
+> [!warning]- Texto atualizado pela LC 236/2026
+> O callout anterior (CTN comentado, Guruja, p. 73) trazia o art. 174 com "Parágrafo único" e 4 incisos. No texto vigente é o **§ 1º**, com 9 incisos (V a IX pela LC 236/2026; o II já com o protesto extrajudicial da CDA) e o § 3º sobre o recomeço da contagem.
 
 **SV 8: DL 1.569/1977 e Lei 8.212/1991 não podem tratar de prescrição e decadência** *(STF, export de súmulas, p. 4)*
 
@@ -2611,6 +2993,20 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 > *Exemplo ilustrativo (sem lastro):* um decreto estadual que fixasse para o ICMS um prazo de decadência diferente do do CTN seria barrado pelo mesmo raciocínio: o prazo é matéria de lei complementar, não de decreto.
 >
 > **O erro clássico:** trocar “lei complementar” por “lei ordinária” como veículo adequado; ou ler a SV como se ela fixasse os prazos (ela só derruba os dispositivos listados).
+
+**ADI 124/SC (reserva de lei complementar):** a Constituição de Santa Catarina mandava arquivar o processo administrativo tributário não julgado no prazo e impedia revisar ou renovar o lançamento. Para o STF, esse efeito <mark>equivale à decadência</mark>, que só a <mark>lei complementar federal</mark> pode disciplinar (CF, art. 146, III, b); a regra estadual caiu. O que pesa é o efeito sobre o crédito: fixar prazo para julgar não basta para invadir a reserva; arquivar e impedir novo lançamento, sim. *(PDF 12, p. 29)*
+
+> [!tip]- Lupa: quem pode mexer no prazo de decadência e prescrição
+> **A ideia em uma frase:** prazo, termo inicial e causa de extinção por decurso de tempo são normas gerais reservadas à **lei complementar federal**; lei ordinária, decreto-lei ou Constituição estadual não podem tocá-los (SV 8 e ADI 124).
+>
+> **Passo a passo:**
+> 1. A norma muda prazo, termo inicial ou interrupção? Ou produz, na prática, o efeito da decadência (extinguir o direito de lançar)?
+> 2. Se sim, só uma LC federal pode fazer isso. Uma LC federal **pode** mudar o prazo do CTN, inclusive para menos: a FGV (Rio 2023) deu como certa uma LC que baixasse a decadência para 3 anos, valendo a partir da sua vigência (gabarito do PDF 12, p. 113–114).
+> 3. Se a norma é estadual ou municipal, ou é lei ordinária federal, ela é inconstitucional nesse ponto.
+>
+> *Exemplo ilustrativo (sem lastro):* lei municipal que declara extinto o crédito de ISS quando o processo administrativo não termina em 2 anos cria uma decadência própria e cai pelo mesmo motivo da ADI 124.
+>
+> **O erro clássico:** achar que o prazo de 5 anos está na Constituição (está no CTN, com status de LC) e, por isso, que nem a LC poderia alterá-lo.
 
 > [!tip]- Lupa: decadência, prescrição e o prazo de homologação
 > **A ideia em uma frase:** os três prazos usam "5 anos", mas contam de pontos diferentes e cobrem etapas diferentes: constituir o crédito (decadência) e cobrá-lo (prescrição).
@@ -2661,12 +3057,25 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 
 **MARIPA:** à isenção e à anistia <mark>individuais</mark> aplicam-se as regras da moratória individual (art. 179, §2º, e art. 182, § único → art. 155) — a individual <mark>não gera direito adquirido</mark>. **Anistia × remissão:** a anistia perdoa a <mark>infração</mark> (penalidade ainda não lançada); já constituída → <mark>remissão</mark> (art. 172); o que decide é o <mark>objeto perdoado</mark>. *(Resumo Exclusão, p. 7–25)*
 
+⚠️ **Anistia antes ou depois do lançamento:** a nota segue a leitura que o PDF adota, mais próxima do CTN (penalidade ainda não lançada = anistia; já constituída = remissão). O PDF registra a corrente de **Luciano Amaro**, para quem a anistia alcança a infração com sanção <mark>já descrita em auto de infração</mark> ou ainda não apurada, e a remissão só alcança tributos, não multas. A FGV já chamou de anistia o perdão de infrações ligadas a créditos já inscritos em dívida ativa (AL-TO 2024, no *Cobrado em prova* abaixo). *(PDF 11, p. 9 e 15)*
+
 **Revogação de isenção = majoração indireta:** sujeita à <mark>anterioridade geral + nonagesimal</mark> (RE 564.225), não só ao art. 104, III. ⚠️ isenção <mark>autônoma</mark> (do ente competente) × <mark>heterônoma</mark> (vedada, art. 151, III). *(Resumo Exclusão, p. 16–29)*
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Moratória (arts. 152 a 155)]]: o art. 155 (MARIPA).
 > - [[P2 - Direito Tributário#Outras modalidades (arts. 156, 170 a 172)]]: a remissão (art. 172).
 > - [[P2 - Direito Tributário#Anterioridade — CTN × CF (art. 104 × CF 150, III)]]: o art. 104, III (revogação de isenção).
+
+> [!example]- Cobrado em prova (PDF 11, exclusão)
+> - **FGV 2023, Rio — Fiscal de Rendas (p. 15):** anistia de multas de ISS que inclui expressamente o conluio e exige pagar o tributo no prazo da lei → válida, porque o conluio é vedação **relativa** ("salvo disposição em contrário", art. 180, II) (gab. D). Erradas: anistia geral (é limitada, sob condição, art. 181, II, d), extinção, conluio sempre vedado, infrações futuras → [[#Anistia (arts. 180 a 182)]].
+> - **FGV 2023, Câmara — Contador (p. 15):** anistia limitada a um distrito e a multas até certo valor, por lei específica → válida (gab. E; art. 181, II, b e c).
+> - **FGV 2023, Câmara — Consultor de Orçamento (p. 15, duas questões):** isenção de IPVA a pessoas com deficiência que depende de requerimento: direito **desde a vigência da lei**, presentes os pressupostos (gab. A); isenção federal de IPI e II a empresas cacaueiras de um Estado para modernizar a planta = limitada, objetiva, especial, condicional e autônoma (gab. C) → [[#Isenção (arts. 175 a 179)]].
+> - **FGV 2025, TCE-PI (p. 15):** programa federal que permite quitar a dívida com exclusão das penalidades = **anistia** (gab. A).
+> - **FGV 2024, AL-TO — Analista (p. 15):** perdão das **infrações** ligadas a créditos de IPVA já inscritos em dívida ativa = **anistia** (gab. B). ⚠️ aqui a FGV seguiu a corrente de Luciano Amaro (anistia também da penalidade já constituída), não a leitura da nota.
+> - **FGV 2024, Câmara — Analista (Tributação) (p. 15):** não incidência, isenção (duas normas em sentidos opostos) e alíquota zero (o tributo incide): V-V-V (gab. C).
+> - **FGV 2024, Caraguatatuba (p. 15):** só a III é certa (gab. C): isenção não é limitação constitucional (I) e não dispensa as obrigações acessórias (II; art. 175, parágrafo único).
+> - **FGV 2024, CM Fortaleza (p. 15):** moratória (suspensão), anistia (exclusão de infrações anteriores), remissão (extinção do tributo lançado) e isenção (exclusão) → gab. A → [[#Outras modalidades (arts. 156, 170 a 172)]].
+> - **Outras bancas e inéditas (p. 11 e 26–37):** CEV-UECE 2025, CESPE 2019 MP-CE, CESPE 2021 SEFAZ-SE, CESPE 2024 PC-PE e VUNESP 2023 TCM-SP (isenção e anistia excluem); CESPE 2023, Câmara (não incidência por opção do ente, como o IGF, gab. B); CESPE 2025, TJ-PE (anistia exige lei); FURB 2025 (isenção sob legalidade, para fatos geradores posteriores, por prazo certo ou não, gab. B); CONSULPLAN 2025 (a III é falsa por omitir "salvo disposição de lei em contrário", gab. D); FCC 2024, PGE-GO (anistia se interpreta literalmente, art. 111, gab. B); FCC 2024, Jaboatão (impugnação e parcelamento suspendem; liminar negada não suspende, gab. E); inéditas sobre isenção por contrato (falso), despacho e região (verdadeiros) e conluio (gab. D). A FCC 2026 da SEFAZ-SP (p. 28) é a FCC 2025 · SEFAZ-SP Q5 (Específicos), já na nota em [[#Anistia (arts. 180 a 182)]].
 
 #### Isenção (arts. 175 a 179)
 
@@ -2697,14 +3106,26 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 
 *(CTN comentado, Guruja, p. 75–77)*
 
-> [!quote]- Texto literal: Art. 175 e Art. 178 (CTN Guruja, p. 75–76)
-> Art. 175 Excluem o crédito tributário:
+> [!quote]- Texto literal: CTN, arts. 175 a 178 (Planalto, vigente)
+> Art. 175. Excluem o crédito tributário:
+>
 > I - a isenção;
+>
 > II - a anistia.
 >
-> Parágrafo único. A exclusão do crédito tributário não dispensa o cumprimento das obrigações acessórias, dependentes da obrigação principal cujo crédito seja excluído, ou dela conseqüente.
+> Parágrafo único. a exclusão do crédito tributário não dispensa o cumprimento das obrigações acessórias dependentes da obrigação principal cujo crédito seja excluído, ou dela conseqüentes.
 >
-> Art. 178 A isenção, salvo se concedida por prazo certo e em função de determinadas condições, pode ser revogada ou modificada por lei, a qualquer tempo, observado o disposto no inciso III do artigo 104.
+> Art. 176. A isenção, ainda quando prevista em contrato, é sempre decorrente de lei que especifique as condições e requisitos exigidos para a sua concessão, os tributos a que se aplica e, sendo caso, o prazo de sua duração.
+>
+> Parágrafo único. a isenção pode ser restrita a determinada região do território da entidade tributante, em função de condições a ela peculiares.
+>
+> Art. 177. Salvo disposição de lei em contrário, a isenção não é extensiva:
+>
+> I - às taxas e às contribuições de melhoria;
+>
+> II - aos tributos instituídos posteriormente à sua concessão.
+>
+> Art. 178 - A isenção, salvo se concedida por prazo certo e em função de determinadas condições, pode ser revogada ou modificada por lei, a qualquer tempo, observado o disposto no inciso III do art. 104.
 
 
 #### Anistia (arts. 180 a 182)
@@ -2719,18 +3140,30 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 
 *(CTN comentado, Guruja, p. 77–78)*
 
-> [!quote]- Texto literal: Art. 180 e Art. 181 (CTN Guruja, p. 77–78)
-> Art. 180 A anistia abrange exclusivamente as infrações cometidas anteriormente à vigência da lei que a concede, não se aplicando:
+> [!quote]- Texto literal: CTN, arts. 180 a 182 (Planalto, vigente)
+> Art. 180. A anistia abrange exclusivamente as infrações cometidas anteriormente à vigência da lei que a concede, não se aplicando:
+>
 > I - aos atos qualificados em lei como crimes ou contravenções e aos que, mesmo sem essa qualificação, sejam praticados com dolo, fraude ou simulação pelo sujeito passivo ou por terceiro em benefício daquele;
+>
 > II - salvo disposição em contrário, às infrações resultantes de conluio entre duas ou mais pessoas naturais ou jurídicas.
 >
-> Art. 181 A anistia pode ser concedida:
+> Art. 181. A anistia pode ser concedida:
+>
 > I - em caráter geral;
+>
 > II - limitadamente:
+>
 > a) às infrações da legislação relativa a determinado tributo;
+>
 > b) às infrações punidas com penalidades pecuniárias até determinado montante, conjugadas ou não com penalidades de outra natureza;
+>
 > c) a determinada região do território da entidade tributante, em função de condições a ela peculiares;
+>
 > d) sob condição do pagamento de tributo no prazo fixado pela lei que a conceder, ou cuja fixação seja atribuída pela mesma lei à autoridade administrativa.
+>
+> Art. 182. A anistia, quando não concedida em caráter geral, é efetivada, em cada caso, por despacho da autoridade administrativa, em requerimento com o qual o interessado faça prova do preenchimento das condições e do cumprimento dos requisitos previstos em lei para sua concessão.
+>
+> Parágrafo único. O despacho referido neste artigo não gera direito adquirido, aplicando-se, quando cabível, o disposto no art. 155.
 
 > [!tip]- Lupa: isenção onerosa × não onerosa e vedações da anistia
 > **A ideia em uma frase:** isenção e anistia excluem o crédito, mas a isenção dispensa o **tributo** e a anistia perdoa a **penalidade**; e cada uma tem sua regra de revogação ou de vedações.
@@ -2792,23 +3225,65 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 
 *(CTN comentado, Guruja, p. 79–82)*
 
-> [!quote]- Texto literal: Art. 184, Art. 186, Art. 187 e Art. 191-A (CTN Guruja, p. 79–82)
-> Art. 184 Sem prejuízo dos privilégios especiais sobre determinados bens, que sejam previstos em lei, responde pelo pagamento do crédito tributário a totalidade dos bens e das rendas, de qualquer origem ou natureza, do sujeito passivo, seu espólio ou sua massa falida, inclusive os gravados por ônus real ou cláusula de inalienabilidade ou impenhorabilidade seja qual for a data da constituição do ônus ou da cláusula, excetuados unicamente os bens e rendas que a lei declare absolutamente impenhoráveis.
+> [!quote]- Texto literal: CTN, arts. 183 a 193 (Planalto, vigente)
+> Art. 183. A enumeração das garantias atribuídas neste Capítulo ao crédito tributário não exclui outras que sejam expressamente previstas em lei, em função da natureza ou das características do tributo a que se refiram.
 >
-> Art. 186 O crédito tributário prefere a qualquer outro, seja qual for sua natureza ou o tempo de sua constituição, ressalvados os créditos decorrentes da legislação do trabalho ou do acidente de trabalho.
+> Parágrafo único. A natureza das garantias atribuídas ao crédito tributário não altera a natureza dêste nem a da obrigação tributária a que corresponda.
+>
+> Art. 184. Sem prejuízo dos privilégios especiais sôbre determinados bens, que sejam previstos em lei, responde pelo pagamento do crédito tributário a totalidade dos bens e das rendas, de qualquer origem ou natureza, do sujeito passivo, seu espólio ou sua massa falida, inclusive os gravados por ônus real ou cláusula de inalienabilidade ou impenhorabilidade, seja qual for a data da constituição do ônus ou da cláusula, excetuados unicamente os bens e rendas que a lei declare absolutamente impenhoráveis.
+>
+> Art. 185. Presume-se fraudulenta a alienação ou oneração de bens ou rendas, ou seu comêço, por sujeito passivo em débito para com a Fazenda Pública, por crédito tributário regularmente inscrito como dívida ativa.
+>
+> Parágrafo único. O disposto neste artigo não se aplica na hipótese de terem sido reservados, pelo devedor, bens ou rendas suficientes ao total pagamento da dívida inscrita.
+>
+> Art. 185-A. Na hipótese de o devedor tributário, devidamente citado, não pagar nem apresentar bens à penhora no prazo legal e não forem encontrados bens penhoráveis, o juiz determinará a indisponibilidade de seus bens e direitos, comunicando a decisão, preferencialmente por meio eletrônico, aos órgãos e entidades que promovem registros de transferência de bens, especialmente ao registro público de imóveis e às autoridades supervisoras do mercado bancário e do mercado de capitais, a fim de que, no âmbito de suas atribuições, façam cumprir a ordem judicial.
+>
+> § 1o A indisponibilidade de que trata o caput deste artigo limitar-se-á ao valor total exigível, devendo o juiz determinar o imediato levantamento da indisponibilidade dos bens ou valores que excederem esse limite.
+>
+> § 2o Os órgãos e entidades aos quais se fizer a comunicação de que trata o caput deste artigo enviarão imediatamente ao juízo a relação discriminada dos bens e direitos cuja indisponibilidade houverem promovido.
+>
+> Art. 186. O crédito tributário prefere a qualquer outro, seja qual for sua natureza ou o tempo de sua constituição, ressalvados os créditos decorrentes da legislação do trabalho ou do acidente de trabalho.
 >
 > Parágrafo único. Na falência:
-> I - o crédito tributário não prefere aos créditos extraconcursais ou às importâncias passíveis de restituição, nos termos da lei falimentar, nem aos créditos com garantia real, no limite do valor do bem gravado;
-> II - a lei poderá estabelecer limites e condições para a preferência dos créditos decorrentes da legislação do trabalho; e III - a multa tributária prefere APENAS aos créditos subordinados.
 >
-> Art. 187 A cobrança judicial do crédito tributário não é sujeita a concurso de credores ou habilitação em falência, recuperação judicial, concordata, inventário ou arrolamento.
+> I – o crédito tributário não prefere aos créditos extraconcursais ou às importâncias passíveis de restituição, nos termos da lei falimentar, nem aos créditos com garantia real, no limite do valor do bem gravado;
 >
-> Parágrafo único. O concurso de preferência somente se verifica entre pessoas jurídicas de direito público, na seguinte ordem:
+> II – a lei poderá estabelecer limites e condições para a preferência dos créditos decorrentes da legislação do trabalho; e
+>
+> III – a multa tributária prefere apenas aos créditos subordinados.
+>
+> Art. 187. A cobrança judicial do crédito tributário não é sujeita a concurso de credores ou habilitação em falência, recuperação judicial, concordata, inventário ou arrolamento.
+>
+> Parágrafo único. O concurso de preferência sòmente se verifica entre pessoas jurídicas de direito público, na seguinte ordem:
+>
 > I - União;
-> II - Estados, Distrito Federal e Territórios, conjuntamente e pro rata;
-> III - Municípios, conjuntamente e pro rata.
 >
-> Art. 191-A A concessão de recuperação judicial depende da apresentação da prova de quitação de todos os tributos, observado o disposto nos arts. 151, 205 e 206 desta Lei.
+> II - Estados, Distrito Federal e Territórios, conjuntamente e pró rata;
+>
+> III - Municípios, conjuntamente e pró rata.
+>
+> Art. 188. São extraconcursais os créditos tributários decorrentes de fatos geradores ocorridos no curso do processo de falência.
+>
+> § 1º Contestado o crédito tributário, o juiz remeterá as partes ao processo competente, mandando reservar bens suficientes à extinção total do crédito e seus acrescidos, se a massa não puder efetuar a garantia da instância por outra forma, ouvido, quanto à natureza e valor dos bens reservados, o representante da Fazenda Pública interessada.
+>
+> § 2º O disposto neste artigo aplica-se aos processos de concordata.
+>
+> Art. 189. São pagos preferencialmente a quaisquer créditos habilitados em inventário ou arrolamento, ou a outros encargos do monte, os créditos tributários vencidos ou vincendos, a cargo do de cujus ou de seu espólio, exigíveis no decurso do processo de inventário ou arrolamento.
+>
+> Parágrafo único. Contestado o crédito tributário, proceder-se-á na forma do disposto no § 1º do artigo anterior.
+>
+> Art. 190. São pagos preferencialmente a quaisquer outros os créditos tributários vencidos ou vincendos, a cargo de pessoas jurídicas de direito privado em liquidação judicial ou voluntária, exigíveis no decurso da liquidação.
+>
+> Art. 191. A extinção das obrigações do falido requer prova de quitação de todos os tributos.
+>
+> Art. 191-A. A concessão de recuperação judicial depende da apresentação da prova de quitação de todos os tributos, observado o disposto nos arts. 151, 205 e 206 desta Lei.
+>
+> Art. 192. Nenhuma sentença de julgamento de partilha ou adjudicação será proferida sem prova da quitação de todos os tributos relativos aos bens do espólio, ou às suas rendas.
+>
+> Art. 193. Salvo quando expressamente autorizado por lei, nenhum departamento da administração pública da União, dos Estados, do Distrito Federal, ou dos Municípios, ou sua autarquia, celebrará contrato ou aceitará proposta em concorrência pública sem que o contratante ou proponente faça prova da quitação de todos os tributos devidos à Fazenda Pública interessada, relativos à atividade em cujo exercício contrata ou concorre.
+
+> [!warning]- Texto atualizado pela LC 236/2026
+> O callout anterior (CTN comentado, Guruja, p. 79–82) trazia só os arts. 184, 186, 187 e 191-A. Agora vão os arts. 183 a 193 do Planalto. ⚠️ O art. 187, parágrafo único, continua no texto do Planalto, mas **não foi recepcionado** (STF, ADPF 357): não há preferência entre União, Estados e Municípios.
 
 > [!tip]- Lupa: ordem de preferência na falência e concurso entre entes
 > **A ideia em uma frase:** o crédito tributário tem preferência forte, mas na falência ele fica atrás de alguns créditos e a multa tributária vai para o fim; e entre os entes públicos a ordem do CTN foi afastada pelo STF.
@@ -2825,6 +3300,13 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#2.7. ADPF 357: O Concurso de Preferência Entre os Entes Políticos]]: a ADPF 357 desenvolvida na imersão de Processo Tributário.
 
+> [!example]- Cobrado em prova (PDF 13, garantias e privilégios)
+> - **FGV 2023, RFB — Auditor-Fiscal (Q33, p. 35):** já ligada acima (acidente de trabalho → garantia real → tributo → multa; gab. C).
+> - **Fraude à execução (art. 185):** basta a **inscrição em dívida ativa**, sem execução em curso, e a presunção é **absoluta**, salvo reserva de bens suficientes: TCE-RR 2025 (gab. D), Câmara 2023 (gab. B), Cuiabá 2024 (gab. B), TJ-SE 2023 (vendedor com bens suficientes afasta a fraude, gab. B), Senado 2022 (não precisa de execução, distrator C). ALE-RO 2026 (alienação depois da inscrição + nenhum bem penhorável → fraude e indisponibilidade **limitada ao valor do débito**, art. 185-A, gab. E).
+> - **Garantias:** a natureza da garantia **não altera** a do crédito, e o bloqueio do art. 185-A não se confunde com a penhora on-line (Bacen Jud); o tributo **não** prefere aos extraconcursais (Câmara 2024, F-V-F, gab. D).
+> - **Preferências:** o crédito tributário prefere a qualquer outro, ressalvados os trabalhistas, mesmo sem penhora própria da Fazenda (São José dos Campos 2024 — Procurador, gab. E); prefere aos créditos com privilégio geral (Senado 2022, gab. B), aos quirografários (Paulínia 2021, gab. B) e, em São José dos Campos 2024 — Técnico, a certa foi "sobre os produtos do abate, o credor por animais" (gab. E); não há concurso de preferência entre os entes (SEFAZ-MT 2023, gab. E; ADPF 357); empregados primeiro (TRT13 2022, gab. C); FG no curso da falência = **extraconcursal** (Senado 2022, gab. E) → [[#Garantias e Privilégios do Crédito Tributário (arts. 183 a 193 do CTN)]].
+> - **Outras bancas:** FCC 2026, SEFAZ-MT (aluguéis vencidos depois da falência são pagos antes do IPI, gab. C); FCC 2025, TRF4 (não prefere aos extraconcursais, gab. A); CEBRASPE 2026, SEFAZ-RN e 2021, SEFAZ-SE (FG depois da falência = extraconcursal, gab. E); CEBRASPE 2022, AGU (fraude: inscrição + falta de reserva de bens, gab. A); VUNESP 2025, TJ-SP (bens com ônus real ou cláusula de inalienabilidade respondem, qualquer que seja a data, gab. D); VUNESP 2023, São José do Rio Preto (art. 184 literal, gab. B); VUNESP 2024, Sorocaba (multa só prefere aos subordinados, gab. D); VUNESP 2023, EPC (não prefere aos extraconcursais, gab. D).
+
 ### Garantias e privilégios: fraude à execução e ordem na falência
 
 > *(Resumo Garantias e Privilégios, p. 4–27)*
@@ -2833,15 +3315,21 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 
 **Art. 185 (presunção de fraude):** presume-se fraudulenta a alienação/oneração por sujeito passivo em débito, por crédito <mark>regularmente inscrito em dívida ativa</mark>. ⚠️ o marco é a <mark>inscrição em DA</mark> (não lançamento/citação/penhora); presunção <mark>absoluta</mark> (Tema 290), ressalvada a reserva de bens suficientes. *(Resumo Garantias, p. 8–10)*
 
-> [!quote]- Texto literal: CTN, art. 185 (Resumo Garantias, p. 8)
-> Art. 185. Presume-se fraudulenta a alienação ou oneração de bens ou rendas, ou seu começo, por sujeito passivo em débito para com a Fazenda Pública, por crédito tributário regularmente inscrito como dívida ativa.
+> [!quote]- Texto literal: CTN, art. 185 (Planalto, vigente)
+> Art. 185. Presume-se fraudulenta a alienação ou oneração de bens ou rendas, ou seu comêço, por sujeito passivo em débito para com a Fazenda Pública, por crédito tributário regularmente inscrito como dívida ativa.
+>
+> Parágrafo único. O disposto neste artigo não se aplica na hipótese de terem sido reservados, pelo devedor, bens ou rendas suficientes ao total pagamento da dívida inscrita.
 
 **Art. 185-A, §§1º-2º:** a indisponibilidade limita-se ao <mark>valor da dívida</mark>, com levantamento do excedente (§1º); relação discriminada ao juízo (§2º). ⚠️ a indisponibilidade (185-A) ≠ penhora online (Bacen Jud). *(Resumo Garantias, p. 12–13)*
 
 **Ordem na falência:** **art. 188** — são <mark>extraconcursais</mark> os créditos tributários de FG <mark>no curso</mark> da falência (preferem aos concursais); **art. 186, II** — o crédito trabalhista e por acidentes do trabalho prefere até <mark>150 salários mínimos por credor</mark> (Lei 11.101/05), limite que <mark>não se aplica a acidente de trabalho</mark>. **Importâncias passíveis de restituição** preferem ao tributo: adiantamento de câmbio (Súm. 307/STJ) e contribuições previdenciárias descontadas e não repassadas (Súm. 417/STF). *(Resumo Garantias, p. 15–17)*
 
-> [!quote]- Texto literal: CTN, art. 188 (Resumo Garantias, p. 15)
+> [!quote]- Texto literal: CTN, art. 188 (Planalto, vigente)
 > Art. 188. São extraconcursais os créditos tributários decorrentes de fatos geradores ocorridos no curso do processo de falência.
+>
+> § 1º Contestado o crédito tributário, o juiz remeterá as partes ao processo competente, mandando reservar bens suficientes à extinção total do crédito e seus acrescidos, se a massa não puder efetuar a garantia da instância por outra forma, ouvido, quanto à natureza e valor dos bens reservados, o representante da Fazenda Pública interessada.
+>
+> § 2º O disposto neste artigo aplica-se aos processos de concordata.
 
 **Inventário e liquidação (arts. 189/190):** pagam-se preferencialmente os créditos tributários vencidos/vincendos exigíveis no decurso do inventário/arrolamento (189) ou da liquidação judicial/voluntária (190). **Prova de quitação (arts. 191–193):** a extinção das obrigações do falido exige quitação de <mark>todos</mark> os tributos (191); partilha/adjudicação exige quitação dos tributos do <mark>espólio</mark> (192); contrato/licitação exige quitação só dos tributos <mark>da Fazenda interessada</mark> relativos à atividade (193). *(Resumo Garantias, p. 20–27)*
 

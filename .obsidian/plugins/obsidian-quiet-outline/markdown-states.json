@@ -3,7 +3,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 190.19136795343138
+    "scroll": 6.122986036098271
   },
   "Painel/Fila de revisão por tópico.md": {
     "expandedKeys": [
@@ -315,7 +315,7 @@
       "item-1-0",
       "item-2-1"
     ],
-    "scroll": 10.399105814479341
+    "scroll": 10.435865773450608
   },
   "MATERIAS/P2 - CASP.md": {
     "expandedKeys": [
@@ -1285,7 +1285,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 84.05049060639881
+    "scroll": 65.087959058357
   },
   "RFB/Registro de Decisões.md": {
     "expandedKeys": [
@@ -1301,5 +1301,15 @@
   },
   "RFB/Legislação Tributária Federal/07 - IOF (Decreto 6.306-2007).md": {
     "scroll": 0
+  },
+  "Claude/Claude - P2 - Legislação Tributária Federal.md": {
+    "expandedKeys": [
+      "item-2-1",
+      "item-1-0"
+    ],
+    "scroll": 0
+  },
+  "MATERIAL/FLUENCIA DE DADOS /Ciência de dados /pasta sem título.md": {
+    "expandedKeys": []
   }
 }

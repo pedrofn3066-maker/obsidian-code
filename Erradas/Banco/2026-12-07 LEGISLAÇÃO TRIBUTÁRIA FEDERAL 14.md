@@ -1,0 +1,33 @@
+---
+tipo: erro-banco
+data: 2026-12-07
+hora: "11:55"
+materia: "LEGISLAÇÃO TRIBUTÁRIA FEDERAL"
+caderno: "[[ERRO LEGISLAÇÃO TRIBUTÁRIA FEDERAL]]"
+origem: slot
+banca: ""
+id_tec: ""
+tema: "imune ou isento dispensa o DIAT; DIAC não substitui DIAT"
+marquei: "B"
+gab: "E"
+heading: "[[P2 - Legislação Tributária Federal#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]]"
+nota: "P2 - Legislação Tributária Federal"
+secao: "ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)"
+conceito: "informações do DIAC integram o CAFIR, administrado pela RFB"
+conf: "?"
+causa: "não sabia"
+nivel: "intermediário"
+lote: "P2"
+situacao: ainda errando
+volta_em: 2026-12-08
+erros_heading: 5
+---
+# imune ou isento dispensa o DIAT; DIAC não substitui DIAT
+
+Errei em 07/12/2026 às 11:55 · marquei B, gabarito E.
+
+Fonte: Treino de ITR: dispensa do DIAT pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova)
+
+Na matéria: [[P2 - Legislação Tributária Federal#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]]
+
+Entrada completa (enunciado e explicação): [[ERRO LEGISLAÇÃO TRIBUTÁRIA FEDERAL]], bloco de 07/12/2026.

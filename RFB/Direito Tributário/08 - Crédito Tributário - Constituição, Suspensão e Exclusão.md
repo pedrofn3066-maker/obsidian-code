@@ -4,7 +4,7 @@ concurso: RFB
 banca: FGV
 disciplina: Direito Tributário
 prioridade: media
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Direito-Tributario/9. Crédito Tributário- Constituição.pdf
   - inbox/RFB/Direito-Tributario/10. Suspensão do Crédito Tributário.pdf
@@ -12,12 +12,13 @@ fontes:
   - inbox/RFB/Direito-Tributario/md/9. Crédito Tributário- Constituição.md
   - inbox/RFB/Direito-Tributario/md/10. Suspensão do Crédito Tributário.md
   - inbox/RFB/Direito-Tributario/md/11. Exclusão do Crédito Tributário.md
-atualizado: 2026-12-05
+paginas-lidas: 174/174
+atualizado: 2026-12-07
 ---
 
 # 08 - Crédito Tributário - Constituição, Suspensão e Exclusão
 
-Ficha temática voltada à calibragem FGV e reforço de Suspensão e Exclusão (seções relativamente curtas em [[P2 - Direito Tributário]]). Status das fontes mantido como `nao-lido` até leitura integral.
+Ficha temática voltada à calibragem FGV e reforço de Suspensão e Exclusão (seções relativamente curtas em [[P2 - Direito Tributário]]). PDFs 9 (68 p.), 10 (67 p.) e 11 (39 p.) lidos integralmente em 2026-12-07; status `fichado`. A teoria repete a versão SEFAZ já absorvida na P2; o que entrou foi o literal do Planalto (CTN com a LC 236/2026), três novidades e as questões no *Cobrado em prova*.
 
 ## Pontes no cofre
 
@@ -25,6 +26,9 @@ Ficha temática voltada à calibragem FGV e reforço de Suspensão e Exclusão (
 - [[P2 - Direito Tributário#Lançamento]]
 - [[P2 - Direito Tributário#Suspensão do Crédito tributário]]
 - [[P2 - Direito Tributário#Exclusão do Crédito tributário]]
+- [[P2 - Direito Tributário#Constituição do crédito e lançamento (LC 236/2026)]]
+- [[P2 - Direito Tributário#Art. 151 atualizado (LC 236/2026), parcelamento e depósito]]
+- [[P2 - Direito Tributário#Isenção e anistia: regional, individual e revogação]]
 
 ## Tópicos centrais (sumário das fontes)
 
@@ -51,6 +55,13 @@ Ficha temática voltada à calibragem FGV e reforço de Suspensão e Exclusão (
 
 - Lançamento de ofício da parcela não declarada e parcelamento no CTN (AFRFB 2023), lançamento durante liminar em mandado de segurança (discursiva AFRFB 2023) e depósito x consignação (SEFAZ-MG 2023).
 
-## Pendências de leitura
+## O que entrou na P2 (07/12/2026)
 
-- Leitura integral das 68 páginas do PDF 9, 67 páginas do PDF 10 e 39 páginas do PDF 11 antes de alterar o status para `fichado`.
+- **Literal do Planalto** (CTN vigente, com a LC 236/2026) no lugar dos callouts antigos do CTN Guruja: arts. 142 (caput e § 1º), 143, 145, 147 a 150; art. 142, §§ 3º a 11 (dosimetria e conformidade), com lupa; arts. 151 a 155 e 155-A inteiro; arts. 175 a 178 e 180 a 182. Cada callout trocado ganhou aviso de texto atualizado.
+- **Novidades:** art. 151, §§ 2º e 3º (seguro garantia e fiança, com o Tema 1.385/STJ), liminar condicionada a depósito (RMS 3.881) e a leitura de Luciano Amaro sobre a anistia.
+- **Cobrado em prova:** três callouts (PDF 9 no `### Constituição do crédito e lançamento (LC 236/2026)`, PDF 10 antes da Moratória e PDF 11 antes da Isenção), com 32 entradas e os links para o heading de cada ponto. As três FCC 2026 SEFAZ-SP dos PDFs são as mesmas da FCC 2025 já na P2.
+
+## Pendências
+
+- Tema 1.385/STJ (seguro garantia e fiança) e RMS 3.881 só pelo PDF 10: conferir no site do STJ.
+- Erros de digitação do próprio Planalto mantidos no literal ("obrigações assessórios" no art. 151, § 1º; "Parágrafo único. a exclusão" no art. 175).
