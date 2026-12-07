@@ -1359,6 +1359,108 @@ status: esqueleto
 
 - **Ponte:** a tabela progressiva de 2026 (7,5% a 14%) já está em [[P2 - Direito Previdenciário#Contribuição previdenciária dos segurados: tabela progressiva, contribuinte individual (11% × 20% × 5%), facultativo, segurado especial e cláusula de arrependimento (Lei 8.212/1991, arts. 20, 21 e 25; EC 103/2019)]] · o 8,8% do empregador doméstico sobre o salário de contribuição, com piso e teto, em [[P2 - Direito Previdenciário#MEI, Simples Nacional (CPP e Anexo IV), Entidades Beneficentes (EBAS) e Empregador Doméstico (LC 123/2006; LC 150/2015; Lei 8.212/1991, art. 24)]].
 
+### Parcelas que integram: regra geral, salário, utilidades, gorjetas, comissões, gratificações e adicionais (Lei 8.212/1991, art. 28, I, e art. 12, § 4º; CLT, arts. 457, 458 e 469, § 3º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Regra geral:** a lei lista de forma **exaustiva** só o que <mark>não integra</mark> (`art. 28, § 9º`: "exclusivamente"). O que **retribui o trabalho** e não está nessa lista **integra**. A lista de integrantes abaixo é **exemplificativa** (`só pelo PDF`, p. 16).
+- **Salário e saldo de salário:** integram o salário a importância fixa, as **gratificações legais** e as **comissões** (`CLT, art. 457, § 1º`). O **saldo de salário** pago na rescisão (dias trabalhados no mês) também integra.
+- **Gorjetas:** integram, sejam **espontâneas** (dadas pelo cliente) ou **compulsórias** (cobradas na conta e distribuídas, como os 10%) (`CLT, art. 457, caput e § 3º`; STJ, REsp 1.099.319/RJ, `citado no PDF`).
+- **Comissões e percentagens:** integram (`CLT, art. 457, § 1º`).
+- **Salário-utilidade (in natura):** alimentação, habitação, vestuário e outras prestações fornecidas **habitualmente**, por contrato ou costume, **pelo trabalho**, integram (`CLT, art. 458, caput`). Limites: habitação até **25%** e alimentação até **20%** do salário contratual (`art. 458, § 3º`). A utilidade dada **para o trabalho** não é salário (`art. 458, § 2º`, que lista vestuário e equipamento usados no serviço, educação, transporte de ida e volta, assistência médica, seguro de vida, previdência privada e vale-cultura; o detalhe fica para os lotes C e D).
+- **Gratificações ajustadas ou habituais:** o PDF diz que integram, pela **Súmula 207/STF** ("as gratificações habituais, inclusive a de Natal, consideram-se tacitamente convencionadas, integrando o salário"). A gratificação **eventual** não integra.
+  - ⚠️ **Divergência com o PDF:** desde a **Lei 13.467/2017**, o `art. 457, § 1º` da CLT diz "gratificações **legais**", não mais "gratificações ajustadas". O PDF não comenta a mudança; a conclusão sobre as gratificações ajustadas fica `só pelo PDF`.
+- **Quebra de caixa:** integra (Súmula 247/TST para bancários; STJ, AgRg no REsp 1.397.333/RS, `citados no PDF`).
+- **Adicional por tempo de serviço** (anuênio, quinquênio): integra (Súmula 203/TST, `citada no PDF`).
+- **Horas extras e adicionais de insalubridade, periculosidade e noturno:** integram, por serem retributivos (STJ, REsp 1.358.281/SP, repetitivo, `citado no PDF`). Valores trabalhistas, `só pelo PDF`: insalubridade 10%, 20% ou 40% do salário mínimo; periculosidade 30% do salário básico; noturno urbano de 20% (22h às 5h).
+- **Adicional de transferência provisória:** integra. É o pagamento suplementar de **no mínimo 25%** do salário, enquanto durar a transferência (`CLT, art. 469, § 3º`). Não confundir com a **ajuda de custo** de parcela única pela mudança, que não integra (lote C).
+- **Auxílio-moradia:** integra, por não estar no rol do § 9º e ter natureza remuneratória (STJ, AgRg no AREsp 42.673/RS, `citado no PDF`).
+- **Aposentado que volta a trabalhar:** a **remuneração** da nova atividade integra e sofre contribuição (`Lei 8.212, art. 12, § 4º`; STF, RE 437.640/RS, `citado no PDF`). A **aposentadoria** em si não integra.
+
+> [!quote]- Texto literal: CLT, arts. 457, caput e §§ 1º e 3º, 458, caput e § 3º, e 469, § 3º; Lei 8.212/1991, art. 12, § 4º (Planalto, vigente)
+> **CLT (Decreto-Lei 5.452/1943)**
+> Art. 457 - Compreendem-se na remuneração do empregado, para todos os efeitos legais, além do salário devido e pago diretamente pelo empregador, como contraprestação do serviço, as gorjetas que receber. (Redação dada pela Lei nº 1.999, de 1.10.1953)
+> § 1o Integram o salário a importância fixa estipulada, as gratificações legais e as comissões pagas pelo empregador. (Redação dada pela Lei nº 13.467, de 2017)
+> (...)
+> § 3º Considera-se gorjeta não só a importância espontaneamente dada pelo cliente ao empregado, como também o valor cobrado pela empresa, como serviço ou adicional, a qualquer título, e destinado à distribuição aos empregados. (Redação dada pela Lei nº 13.419, de 2017)
+>
+> Art. 458 - Além do pagamento em dinheiro, compreende-se no salário, para todos os efeitos legais, a alimentação, habitação, vestuário ou outras prestações "in natura" que a empresa, por fôrça do contrato ou do costume, fornecer habitualmente ao empregado. Em caso algum será permitido o pagamento com bebidas alcoólicas ou drogas nocivas. (Redação dada pelo Decreto-lei nº 229, de 28.2.1967)
+> (...)
+> § 3º - A habitação e a alimentação fornecidas como salário-utilidade deverão atender aos fins a que se destinam e não poderão exceder, respectivamente, a 25% (vinte e cinco por cento) e 20% (vinte por cento) do salário-contratual. (Incluído pela Lei nº 8.860, de 24.3.1994)
+>
+> Art. 469 - (...)
+> § 3º - Em caso de necessidade de serviço o empregador poderá transferir o empregado para localidade diversa da que resultar do contrato, não obstante as restrições do artigo anterior, mas, nesse caso, ficará obrigado a um pagamento suplementar, nunca inferior a 25% (vinte e cinco por cento) dos salários que o empregado percebia naquela localidade, enquanto durar essa situação. (Parágrafo incluído pela Lei nº 6.203, de 17.4.1975)
+>
+> **Lei 8.212/1991**
+> Art. 12. (...)
+> § 4º O aposentado pelo Regime Geral de Previdência Social-RGPS que estiver exercendo ou que voltar a exercer atividade abrangida por este Regime é segurado obrigatório em relação a essa atividade, ficando sujeito às contribuições de que trata esta Lei, para fins de custeio da Seguridade Social. (Incluído pela Lei nº 9.032, de 28.4.95).
+
+> [!tip]- Lupa didática — o teste das duas perguntas
+> **Ideia em uma frase:** antes de decorar a lista, faça duas perguntas à verba: ela **retribui o trabalho**? Ela está no **rol do § 9º**?
+>
+> | Retribui o trabalho? | Está no § 9º? | Resultado | Exemplos |
+> | --- | --- | --- | --- |
+> | sim | não | **integra** | salário, comissão, gorjeta, hora extra, adicionais, quebra de caixa, auxílio-moradia |
+> | sim | sim, com condição | integra **se** a condição falhar | PLR fora da lei, utilidade dada pelo trabalho |
+> | não (indeniza, ressarce, dá condição de trabalhar) | em regra, sim | **não integra** | férias indenizadas, ajuda de custo da mudança, diárias, vale-transporte |
+>
+> **Por que a Q21 da AFRFB 2023 cobrou isso:** a FGV perguntou se só integra o que o empregador "**denomina**" salário (alternativa D, errada). O nome dado à rubrica não importa; importa a natureza da verba e o rol da lei.
+
+- **Ponte:** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q21]] · o conceito de remuneração do inciso I e o critério "pelo trabalho × para o trabalho" em [[P2 - Direito Previdenciário#Salário de contribuição: conceito, diferença para a remuneração e base de cada segurado (Lei 8.212/1991, art. 28, I a IV e § 10; RPS, art. 214, I a VI)]] · o aposentado que volta em [[P2 - Direito Previdenciário#Situações especiais e trabalhadores excluídos do RGPS: dirigente sindical, aposentado que volta, várias atividades, reenquadramento pela fiscalização, cônjuges e servidor com RPPS (Lei 8.212/1991, art. 12, §§ 2º, 4º e 5º; Lei 8.213/1991, art. 12; RPS, arts. 9º, § 27, 10 e 229, § 2º)]].
+
+### Afastamentos e verbas pagas sem trabalho: férias gozadas e terço, 13º, salário-maternidade e paternidade, repouso, licenças e aviso prévio (Lei 8.212/1991, art. 28, §§ 2º e 7º; RPS, art. 214, §§ 4º, 6º e 7º; Súmula 688/STF; Temas 72 e 985/STF)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Férias gozadas:** integram (STJ, REsp 1.240.038/PR, `citado no PDF`). As férias **indenizadas** (não gozadas, pagas na rescisão) **não** integram (`art. 28, § 9º, "d"`, lote C).
+- **Terço constitucional das férias gozadas:** integra (`RPS, art. 214, § 4º`). O STF confirmou no **Tema 985** (RE 1.072.485): "É legítima a incidência de contribuição social sobre o valor satisfeito a título de terço constitucional de férias" (`citado no PDF`). O terço das férias **indenizadas** não integra.
+  - ⚠️ **Fora do PDF:** em embargos julgados em **2024**, o STF **modulou** os efeitos do Tema 985, com marco em **15/9/2020** (a publicação da ata do julgamento de mérito). Confirmei o marco em decisões do TRF-3, não no acórdão do STF: `conferir no acórdão`.
+- **13º salário:** integra o salário de contribuição, **exceto para o cálculo do benefício** (`Lei 8.212, art. 28, § 7º`). A contribuição é devida no pagamento ou crédito da **última parcela** ou na **rescisão**, sobre o **valor bruto**, sem compensar adiantamentos, em **separado** da remuneração do mês (`RPS, art. 214, §§ 6º e 7º`). **Súmula 688/STF:** "É legítima a incidência da contribuição previdenciária sobre o 13º salário" (`citada no PDF`).
+- **Salário-maternidade:** a lei diz que é salário de contribuição (`art. 28, § 2º`) e o ressalva da exclusão dos benefícios (`§ 9º, "a"`). Mas o **STF (Tema 72, RE 576.967)** fixou: "É inconstitucional a incidência da contribuição previdenciária a cargo do empregador sobre o salário maternidade" (`citado no PDF`).
+  - **Para prova:** a cota **patronal** não incide. Pelo PDF, a PGFN e a Receita entendem que a contribuição **da segurada** continua incidindo (`só pelo PDF`; PGFN, Parecer SEI 18.361/2020/ME).
+- **Salário-paternidade (licença de 5 dias, `CLT, art. 473, III`):** integra. É ônus do **empregador**, não benefício previdenciário (STJ, AgRg nos EDcl no REsp 1.098.218/SP, `citado no PDF`).
+- **Repouso semanal remunerado e feriados:** integram, ainda que não haja trabalho no dia (STJ, REsp 1.444.203/SC, `citado no PDF`).
+- **Licença-casamento (até 3 dias, `CLT, art. 473, II`) e dispensa por serviço eleitoral (dobro dos dias de convocação, `Lei 9.504/1997, art. 98`, `só pelo PDF`):** integram. Para o STJ, o critério é a natureza **salarial** da verba, e não a prestação efetiva de trabalho no período.
+- **Aviso prévio:**
+  - **Trabalhado:** integra.
+  - **Indenizado:** pela jurisprudência, **não integra**. O STJ julgou em repetitivo que não incide contribuição a cargo da empresa (REsp 1.230.957/RS, 2014, `citado no PDF`), porque a verba repara um dano e não retribui trabalho nem tempo à disposição.
+  - **Regra de prova do PDF:** "nos termos da lei", incide; "segundo a jurisprudência", não incide. A lei não traz o aviso prévio indenizado no rol do § 9º. O RPS o trazia, e o **Decreto 6.727/2009** o retirou de lá (`só pelo PDF`; no Planalto o trecho aparece só como revogado).
+- ⚠️ **Verbas que o PDF põe como integrantes e hoje não se aplicam:**
+  - **Compensação pecuniária do PPE:** integrava as parcelas remuneratórias (`Lei 13.189/2015, art. 9º`). Mas o programa, depois renomeado PSE, **extinguiu-se em 31/12/2018** (`art. 11`, na redação da Lei 13.456/2017).
+  - **Seguro-desemprego:** o PDF diz que integrava pela **MP 905/2019**, e ele mesmo registra que a MP foi revogada pela MP 955/2020. O texto vigente da Lei 8.212 no Planalto não tem essa regra: hoje o seguro-desemprego **não** é salário de contribuição.
+
+> [!quote]- Texto literal: Lei 8.212/1991, art. 28, §§ 2º e 7º; RPS (Decreto 3.048/1999), art. 214, §§ 4º, 6º e 7º; Lei 13.189/2015, arts. 9º e 11 (Planalto, vigente)
+> **Lei 8.212/1991**
+> Art. 28. (...)
+> § 2º O salário-maternidade é considerado salário-de-contribuição.
+> (...)
+> § 7º O décimo-terceiro salário (gratificação natalina) integra o salário-de-contribuição, exceto para o cálculo de benefício, na forma estabelecida em regulamento. (Redação dada pela Lei n° 8.870, de 15.4.94)
+>
+> **Decreto 3.048/1999 (RPS)**
+> Art. 214. (...)
+> § 4 A remuneração adicional de férias de que trata o inciso XVII do art. 7 da Constituição Federal integra o salário-de-contribuição.
+> (...)
+> § 6 A gratificação natalina - décimo terceiro salário - integra o salário-de-contribuição, exceto para o cálculo do salário-de-benefício, sendo devida a contribuição quando do pagamento ou crédito da última parcela ou na rescisão do contrato de trabalho.
+> § 7 A contribuição de que trata o § 6 incidirá sobre o valor bruto da gratificação, sem compensação dos adiantamentos pagos, mediante aplicação, em separado, da tabela de que trata o art. 198 e observadas as normas estabelecidas pelo Instituto Nacional do Seguro Social.
+>
+> **Lei 13.189/2015**
+> Art. 9º A compensação pecuniária integra as parcelas remuneratórias para efeito do disposto no inciso I do art. 22 e no § 8º do art. 28 da Lei nº 8.212, de 24 de julho de 1991, e do disposto no art. 15 da Lei nº 8.036, de 11 de maio de 1990.
+> (...)
+> Art. 11. O PSE extingue-se em 31 de dezembro de 2018. (Redação dada pela Lei nº 13.456, de 2017)
+
+> [!tip]- Lupa didática — os pares que a banca troca
+> **Ideia em uma frase:** quase toda pegadinha aqui é um **par**: a versão **gozada, trabalhada ou do segurado** integra; a versão **indenizada ou patronal** costuma não integrar.
+>
+> | Integra | Não integra |
+> | --- | --- |
+> | férias **gozadas** e o terço delas (Tema 985) | férias **indenizadas** e o terço delas (§ 9º, "d") |
+> | aviso prévio **trabalhado** | aviso prévio **indenizado** (STJ; "nos termos da lei", o PDF manda marcar que incide) |
+> | salário-**paternidade** (ônus do empregador) | salário-maternidade, na cota **patronal** (Tema 72); a cota da segurada continua, pelo PDF |
+> | 13º, em separado e sobre o bruto | 13º **no cálculo do benefício** |
+> | remuneração do aposentado que volta | a **aposentadoria** |
+>
+> **Erro clássico (`só pelo PDF`):** dizer que, sem prestação de trabalho, não há contribuição. Repouso semanal, feriado, licença-casamento, serviço eleitoral e férias gozadas não têm trabalho e **integram**.
+
+- **Ponte:** os benefícios que não integram (§ 9º, "a") e as férias indenizadas (§ 9º, "d") virão no lote C · a contribuição patronal sobre a remuneração em [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]].
+
 ## Arrecadação e recolhimento das contribuições
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 - Ficha RFB/FGV (`fichado`): [[07 - Arrecadação, Recolhimento, Retenção de 11% e Responsabilidade Solidária]]
