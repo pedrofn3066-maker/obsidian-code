@@ -4,13 +4,13 @@ concurso: RFB
 banca: FGV
 disciplina: Administração Geral
 prioridade: alta
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Administracao-Geral/7. Direção Liderança.pdf
   - inbox/RFB/Administracao-Geral/md/7. Direção Liderança.md
   - inbox/RFB/Administracao-Geral/8. Motivação.pdf
   - inbox/RFB/Administracao-Geral/md/8. Motivação.md
-atualizado: 2026-12-05
+atualizado: 2026-12-07
 ---
 
 # 02 - Direção, Liderança e Motivação
@@ -19,8 +19,8 @@ Nota temática prioritária voltada ao fechamento de duas lacunas absolutas no B
 
 ## Pontes no cofre
 
-- [[P1 - Administração Geral#- Direção]]
-- [[P1 - Administração Geral#- Motivação]]
+- [[P1 - Administração Geral#Função direção, liderança × chefia e bases de poder]] (Direção, 5 ### gravados em 07/12/2026: PDF 7, p. 4–57)
+- [[P1 - Administração Geral#Conceito, motivação × desempenho e ciclo motivacional]] (Motivação, 4 ### gravados em 07/12/2026: PDF 8, p. 3–60)
 
 ## Tópicos centrais (sumário da fonte)
 
@@ -43,4 +43,6 @@ Nota temática prioritária voltada ao fechamento de duas lacunas absolutas no B
 
 ## Pendências de leitura
 
-- Leitura integral das 112 páginas de `7. Direção Liderança.md` e das 112 páginas de `8. Motivação.md` (224 páginas no total) antes de alterar o status para `fichado`.
+- [x] Teoria dos PDFs 7 e 8 lida e gravada em 07/12/2026; as questões comentadas serviram só para medir a incidência.
+- [ ] O quadro dos 4 sistemas de Likert (PDF 7, p. 24–26) é imagem: a nota só traz os nomes e a gradação; conferir no PDF.
+- [ ] Achar fonte para a teoria dos quatro impulsos (Lawrence e Nohria), cobrada na Q44 da RFB 2023 e ausente do PDF 8.
