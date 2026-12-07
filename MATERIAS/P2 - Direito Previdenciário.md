@@ -312,7 +312,7 @@ status: esqueleto
 
 ## Legislação previdenciária: conteúdo, fontes, autonomia, vigência e interpretação
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
-- Ficha RFB/FGV (`parcial`): [[02 - Legislação Previdenciária - Fontes, Vigência, Interpretação e Competência]]
+- Ficha RFB/FGV (`fichado`): [[02 - Legislação Previdenciária - Fontes, Vigência, Interpretação e Competência]]
 
 ### Legislação previdenciária: conteúdo, fontes primárias × secundárias e formais × materiais, ramo e autonomia (doutrina; CF, arts. 7º e 194 a 204)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -579,6 +579,22 @@ status: esqueleto
 >
 > **Lei 8.212/1991**
 > Art. 85-A. Os tratados, convenções e outros acordos internacionais de que Estado estrangeiro ou organismo internacional e o Brasil sejam partes, e que versem sobre matéria previdenciária, serão interpretados como lei especial. (Incluído pela Lei nº 9.876, de 1999).
+
+### Legislação previdenciária: direito adquirido e mapa de cobrança (14 questões do PDF 2)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Direito adquirido na seara previdenciária (`só pelo PDF`, p. 37–38 — CESPE STJ 2018):**
+  - ⚠️ **Pegadinha clássica:** embora o STF entenda que **não existe direito adquirido a regime jurídico**, <mark>o princípio do direito adquirido aplica-se plenamente ao Direito Previdenciário</mark>: se o segurado preencher todos os requisitos de um benefício na vigência de uma lei, a alteração legislativa posterior **não** afasta o direito já aperfeiçoado.
+
+> [!example]- Cobrado em prova — 14 questões únicas do PDF 2 (`2.7`, p. 37–47 + embutidas; 0 FGV no PDF; `[prova:: 0]` na AFRFB 2023)
+> - **Inventário real (`2. Legislação previdenciária. Conteú.md`):** 19 blocos `Questão` (8 na teoria + 11 em `2.7`), correspondendo a **14 IDs únicos** (5 repetidos da teoria): **6 CESPE (CEBRASPE)** (STJ 2018, TCE-PA 2016, INSS 2015 e 3× Câmara dos Deputados 2014), **6 Questão Adaptada** (CESPE Câmara 2014) e **2 Inéditas - LDI (2026)** — **0 FGV**.
+> - **Fontes primárias × secundárias:** MP (ex.: MP 871/2019) é **fonte primária** (tem força de lei, inova); Decreto 3.048/99 e INs (PDF cita a antiga IN 77/2015 — revogada pela `IN PRES/INSS 128/2022` — e digita "77/2017" no comentário) são **fontes secundárias**; CF, Lei 8.212 e Lei 8.213 são **fontes formais** (CESPE Câmara 2014 + 2 Inéditas).
+> - **Ramo e autonomia:** **nunca** é direito privado (é direito público/social), com autonomia didática (CESPE Câmara 2014).
+> - **Vigência e direito adquirido:** aplica-se a LINDB (**45 dias** após publicação, salvo disposição contrária — CESPE Câmara 2014); **há direito adquirido** na previdência quando preenchidos todos os requisitos sob a lei antiga (CESPE STJ 2018).
+> - **Interpretação:** **teleológico** = finalidade/valores da norma (trocar por *"compatibilizar com as demais normas como parte de um todo"* torna o item **ERRADO** — isso é o **sistemático**); **gramatical** = literalidade (3× CESPE Câmara 2014).
+> - **Competência legislativa:** **seguridade social** = privativa da União (`CF, art. 22, XXIII`), podendo LC autorizar Estados/DF em questões específicas (CESPE INSS 2015); **previdência social** = **concorrente** (`CF, art. 24, XII`), logo **não** é vedado a Estados e DF legislar sobre previdência (CESPE TCE-PA 2016).
+
+- **Ponte:** [[P2 - Direito Previdenciário#Vigência, validade e eficácia da lei previdenciária: vacatio legis, LINDB e anterioridade nonagesimal (LINDB, arts. 1º e 2º; CF, art. 195, § 6º)]] · [[P2 - Direito Tributário#VIGÊNCIA DA LEGISLAÇÃO TRIBUTÁRIA(arts. 101 a 106 do CTN);]]
 
 ## Regime Geral de Previdência Social
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
@@ -2461,4 +2477,162 @@ status: esqueleto
 
 ## Crimes contra a Seguridade Social
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
-- Ficha RFB/FGV (`nao-lido`): [[08 - Crimes contra a Seguridade Social e Infrações Previdenciárias]]
+- Ficha RFB/FGV (`fichado`): [[08 - Crimes contra a Seguridade Social e Infrações Previdenciárias]]
+
+### Apropriação indébita previdenciária: condutas, extinção da punibilidade, perdão judicial, SV 24 e devedor contumaz (CP, art. 168-A; LC 225/2026)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conduta típica e pena (`CP, art. 168-A`, incluído pela `Lei 9.983/2000`; texto literal conferido do Planalto em [[P1 - Penal#Crimes previdenciários (arts. 168-A e 337-A do CP)]]):**
+  - **Caput:** <mark>deixar de repassar à previdência social as contribuições recolhidas dos contribuintes</mark>, no prazo e forma legal ou convencional → **reclusão, de 2 a 5 anos, e multa**.
+  - **Figuras equiparadas (`§ 1º`, mesmas penas) — deixar de:**
+    - **I:** recolher, no prazo legal, contribuição ou outra importância destinada à previdência social que tenha sido **descontada** de pagamento efetuado a segurados, a terceiros ou arrecadada do público;
+    - **II:** recolher contribuições devidas à previdência social que tenham **integrado despesas contábeis ou custos** relativos à venda de produtos ou à prestação de serviços;
+    - **III:** **pagar benefício** devido a segurado, quando as respectivas cotas ou valores já tiverem sido **reembolsados** à empresa pela previdência social (⚠️ pegadinha VUNESP: não confundir inciso II [contribuições em despesas/custos] com inciso III [benefício já reembolsado]!).
+- **Classificação e sujeitos (`só pelo PDF`, p. 4):**
+  - **Crime omissivo próprio** que **prescinde (dispensa) de dolo específico** (basta a omissão dolosa de repassar/recolher no prazo legal).
+  - **Crime próprio** (praticado pela pessoa física que tem o dever legal de repassar/recolher); **sujeito passivo:** Estado (em especial a Previdência Social / RGPS).
+  - ⚠️ **Imprecisão do PDF 8 (`p. 4`):** o PDF afirma que o art. 168-A é "crime contra a Administração Pública". Topograficamente no Código Penal, o **art. 168-A** está no **Título II (Dos Crimes contra o Patrimônio)** — quem está no Título XI (**Dos Crimes contra a Administração Pública**) é o **art. 337-A**.
+- **Extinção da punibilidade antes da ação fiscal (`art. 168-A, § 2º`):** extingue-se se o agente, **espontaneamente**, declara, confessa, presta as informações devidas **<mark>E efetua o pagamento</mark>** das contribuições/valores, na forma da lei/regulamento, **antes do início da ação fiscal**.
+- **Perdão judicial ou aplicação exclusiva de multa (`art. 168-A, §§ 3º e 4º`):** facultado ao juiz se o agente for **primário e de bons antecedentes**, desde que:
+  - **I:** promova o pagamento (inclusive acessórios) **após o início da ação fiscal e antes de oferecida a denúncia**; **OU**
+  - **II:** o valor devido (inclusive acessórios) seja **igual ou inferior ao mínimo administrativo para ajuizamento de execuções fiscais** (PDF cita **R$ 20.000,00**).
+  - **Vedação (`§ 4º`):** a faculdade do § 3º **não se aplica aos casos de parcelamento** de contribuições cujo valor (inclusive acessórios) seja superior ao mínimo de execução fiscal.
+- **Devedor contumaz (`art. 168-A, §§ 5º e 6º` — `LC 225/2026`, art. 49; ⚠️ ausente no PDF 8, conferido do Planalto em [[P1 - Penal#Crimes previdenciários (arts. 168-A e 337-A do CP)]]):**
+  - A extinção da punibilidade do `§ 2º` **não se aplica** ao agente declarado **devedor contumaz** em decisão administrativa definitiva e inscrito no **Cadin**; deixar de ser considerado devedor contumaz depois **não** afasta a vedação quanto aos atos praticados no período em que o era.
+- **Súmula Vinculante 24/STF (`só pelo PDF`, p. 7–8 — STJ, `HC 163.603/SC`):** a apropriação indébita previdenciária é tratada pelo STJ como **crime tributário material** — exige **constituição definitiva do crédito tributário** (término do processo administrativo fiscal) para tipificação e início da persecução penal (enquanto impugnado administrativamente, não cabe denúncia do MPF).
+- **Ponte:** [[P1 - Penal#Crimes previdenciários (arts. 168-A e 337-A do CP)]] · [[P1 - Penal#Extinção da punibilidade pelo pagamento do tributo]]
+
+### Sonegação de contribuição previdenciária: condutas, extinção sem pagamento, pequeno empregador PF e confronto com o art. 168-A (CP, art. 337-A; LC 225/2026)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conduta típica e pena (`CP, art. 337-A`, incluído pela `Lei 9.983/2000`; texto literal conferido do Planalto em [[P1 - Penal#Crimes previdenciários (arts. 168-A e 337-A do CP)]]):**
+  - **Caput:** <mark>suprimir ou reduzir contribuição social previdenciária e qualquer acessório</mark> → **reclusão, de 2 a 5 anos, e multa**, mediante:
+    - **I:** **omitir** de folha de pagamento da empresa ou de documento de informações previsto pela legislação previdenciária (GFIP/eSocial) segurados empregado, empresário, trabalhador avulso ou autônomo/equiparado que lhe prestem serviços;
+    - **II:** **deixar de lançar** mensalmente nos títulos próprios da contabilidade da empresa as quantias descontadas dos segurados ou as devidas pelo empregador ou tomador de serviços;
+    - **III:** **omitir**, total ou parcialmente, receitas ou lucros auferidos, remunerações pagas ou creditadas e demais fatos geradores de contribuições sociais previdenciárias.
+- **Classificação e sujeitos (`só pelo PDF`, p. 22):** crime contra a **Administração Pública** (Título XI do CP), **crime próprio** (praticado pela pessoa física obrigada legalmente a declarar/lançar/recolher); sujeito passivo = Estado (Previdência Social / RGPS).
+- **Extinção da punibilidade antes da ação fiscal (`art. 337-A, § 1º`):** extingue-se se o agente, **espontaneamente**, declara, confessa e presta as informações devidas à previdência social **antes do início da ação fiscal** — <mark>SEM exigência de pagamento</mark>!
+- **Perdão judicial ou só multa (`art. 337-A, § 2º`):** facultado ao juiz se o agente for **primário e de bons antecedentes**, desde que o valor das contribuições devidas (inclusive acessórios) seja **≤ ao mínimo administrativo para execução fiscal** (`inciso II`; o `inciso I` foi **VETADO**).
+- **Pequeno empregador pessoa física (`art. 337-A, §§ 3º e 4º`):** se o empregador **não é pessoa jurídica** e sua folha mensal não ultrapassa **R$ 1.510,00** (valor reajustado nas mesmas datas e índices dos benefícios previdenciários; PDF cita R$ 4.984,35 em 2018), o juiz **poderá reduzir a pena de 1/3 até 1/2 OU aplicar apenas a pena de multa**.
+- **Devedor contumaz (`art. 337-A, §§ 5º e 6º` — `LC 225/2026`, art. 49; ⚠️ ausente no PDF 8):** veda a extinção da punibilidade do `§ 1º` ao agente declarado devedor contumaz em decisão administrativa definitiva e inscrito no Cadin (mesma regra do art. 168-A).
+
+| Critério | Apropriação indébita previdenciária (`CP, art. 168-A`) | Sonegação de contribuição previdenciária (`CP, art. 337-A`) |
+|---|---|---|
+| **Título no CP** | Crimes contra o **Patrimônio** (⚠️ PDF 8 erra ao chamar de Adm. Pública) | Crimes contra a **Administração Pública** |
+| **Núcleo** | **Deixar de repassar/recolher** valores descontados, arrecadados ou em custos/reembolso | **Suprimir ou reduzir** contribuição/acessório omitindo segurados, lançamentos ou receitas |
+| **Pena** | Reclusão de **2 a 5 anos**, e multa | Reclusão de **2 a 5 anos**, e multa |
+| **Extinção antes da ação fiscal** | Declara, confessa, informa **<mark>E PAGA</mark>** (`§ 2º`) | Declara, confessa e informa **<mark>SEM precisar pagar</mark>** (`§ 1º`) |
+| **Perdão judicial / só multa** | Primário + bons antecedentes + (I) pgto entre ação fiscal e denúncia **ou** (II) valor ≤ mínimo execução (`§ 4º` exclui parcelamento acima do mínimo) | Primário + bons antecedentes + (II) valor ≤ mínimo execução (**inciso I VETADO**) |
+| **Pequeno empregador PF** | Não previsto | **Sim (`§§ 3º–4º`):** reduz pena de **1/3 a 1/2 OU só multa** |
+| **Devedor contumaz (`LC 225/2026`)** | Veda a extinção do § 2º (`§§ 5º–6º`) | Veda a extinção do § 1º (`§§ 5º–6º`) |
+
+> [!tip] Lupa didática — 168-A × 337-A × LC 225/2026
+> **Ideia em uma frase:** no **168-A**, a empresa descontou/recolheu e "embolsou" (para extinguir antes da ação fiscal tem que **pagar**); no **337-A**, a empresa escondeu a base (para extinguir antes da ação fiscal basta **declarar e confessar**, sem pagar) — mas **nenhum dos dois extingue** para o **devedor contumaz** no Cadin (`LC 225/2026`).
+>
+> **Passo a passo para não cair em pegadinha:**
+> 1. Descontou do salário e não repassou? → **168-A**. Deixou empregado fora da folha/GFIP ou omitiu faturamento? → **337-A**.
+> 2. Antes da ação fiscal: **168-A** exige **pagamento**; **337-A** **dispensa** pagamento.
+> 3. Perdão judicial por pagamento entre a ação fiscal e a denúncia: existe no **168-A, § 3º, I**, mas foi **VETADO** no **337-A, § 2º, I**.
+> 4. Pequeno empregador PF (redução de 1/3 a 1/2 ou só multa): **exclusivo do 337-A, § 3º**.
+>
+> **Erro clássico:** exigir pagamento para a extinção do `art. 337-A, § 1º`, ou aplicar a redução do pequeno empregador PF ao `art. 168-A`.
+
+- **Ponte:** [[P1 - Penal#Crimes previdenciários (arts. 168-A e 337-A do CP)]] · [[P2 - Direito Previdenciário#Obrigações acessórias previdenciárias: folha, GFIP/eSocial, contabilidade, CAT, LTCAT/PPP, Municípios e Cartórios (Lei 8.212/1991, arts. 32 e 33; RPS, arts. 225 e 232)]]
+
+### Falsificação de documento público previdenciário e falsidade ideológica (CP, arts. 297, §§ 3º e 4º, e 299)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Falsificação de documento público previdenciário (`CP, art. 297, §§ 3º e 4º`; texto literal conferido do Planalto em [[P1 - Penal#Falsidade documental (arts. 296 a 305 do CP)]]):**
+  - **Pena:** **reclusão, de 2 a 6 anos, e multa**; **+1/6** se o agente é funcionário público e comete o crime prevalecendo-se do cargo (`§ 1º`). Crime comum; equiparam-se a documento público (`§ 2º`): emanado de entidade paraestatal, título ao portador/transmissível por endosso, ações de sociedade comercial, livros mercantis e testamento particular.
+  - **Figuras equiparadas previdenciárias (`§§ 3º e 4º` — natureza ideológica punida com a pena da falsificação de documento público):**
+    - **§ 3º (inserir ou fazer inserir):** (I) na folha de pagamento ou documento de informações destinado a fazer prova perante a previdência, **pessoa que não possua a qualidade de segurado obrigatório**; (II) na **CTPS** ou em documento que deva produzir efeito perante a previdência, declaração falsa ou diversa da que deveria ter sido escrita; (III) em **documento contábil** ou relacionado às obrigações da empresa perante a previdência, declaração falsa ou diversa da que deveria ter constado.
+    - **§ 4º (omitir):** omitir, nos documentos do § 3º, o **nome do segurado e seus dados pessoais, a remuneração, a vigência do contrato de trabalho ou de prestação de serviços**.
+  - ⚠️ **Distinção com o art. 337-A (TRT-2 2010):** se o representante legal omite segurados da folha **com o fim de suprimir ou reduzir contribuição previdenciária**, o crime é **sonegação de contribuição previdenciária (`art. 337-A`)** (o falso usado apenas como meio é absorvido).
+- **Falsidade ideológica (`CP, art. 299` — texto literal conferido em [[P1 - Penal#Falsidade documental (arts. 296 a 305 do CP)]]):**
+  - Documento **formalmente verdadeiro**, mas com **conteúdo falso** (omissiva ou comissiva), com fim especial de prejudicar direito, criar obrigação ou alterar a verdade sobre fato juridicamente relevante.
+  - **Pena:** **reclusão de 1 a 5 anos e multa** (documento público) ou **1 a 3 anos e multa** (documento particular); **+1/6** se funcionário público prevalecendo-se do cargo ou se alteração de assentamento de registro civil.
+  - **Dispensa de perícia (`só pelo PDF`, p. 34 — STJ, `AgRg no AREsp 1.131.067/MG`):** por recair sobre o *conteúdo* (e não sobre a forma material), a falsidade ideológica **dispensa perícia** documental.
+  - ⚠️ **Imprecisão do PDF 8 (`p. 29 e p. 34`):** o PDF chama os arts. 297 e 299 de "crimes contra a Administração Pública" — no CP, ambos integram os **Crimes contra a Fé Pública (Título X)**.
+- **Ponte:** [[P1 - Penal#Falsidade documental (arts. 296 a 305 do CP)]] · [[P2 - Direito Previdenciário#Sonegação de contribuição previdenciária: condutas, extinção sem pagamento, pequeno empregador PF e confronto com o art. 168-A (CP, art. 337-A; LC 225/2026)]]
+
+### Crimes em sistemas de informações e estelionato previdenciário (CP, arts. 313-A, 313-B e 171, § 3º; Súmulas 24 e 599/STJ)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Confronto `CP, art. 313-A` × `CP, art. 313-B` (crimes funcionais contra a Administração Pública; literais conferidos em [[P1 - Penal#Inserção de dados falsos, extravio e emprego irregular de verbas (arts. 313-A a 315 do CP)]]):**
+
+| Critério | Inserção de dados falsos (`CP, art. 313-A`) | Modificação não autorizada (`CP, art. 313-B`) |
+|---|---|---|
+| **Sujeito ativo** | Funcionário público **autorizado** (crime funcional próprio; particular pode ser coautor/partícipe) | Funcionário público **sem autorização ou solicitação** de autoridade competente (crime funcional próprio) |
+| **Objeto / conduta** | Inserir/facilitar inserção de **dados falsos**, alterar ou excluir indevidamente **dados corretos** | Modificar ou alterar **sistema de informações ou programa de informática** |
+| **Dolo específico (fim especial)** | **EXIGE:** fim de obter vantagem indevida para si/outrem ou causar dano (não admite culpa) | **NÃO exige** fim especial |
+| **Consumação** | **Crime formal** (independe de prejuízo efetivo — FCC MPE-PE 2012) | **Crime formal** (se resultar dano à Adm. ou ao administrado → **causa de aumento de 1/3 a 1/2**) |
+| **Pena** | **Reclusão, de 2 a 12 anos**, e multa | **Detenção, de 3 meses a 2 anos**, e multa (+1/3 a 1/2 se houver dano) |
+
+- ⚠️ **Imprecisão do PDF 8 (`p. 37`):** o PDF afirma que, sem autorização no art. 313-A, haveria *"prevaricação"*; na sistemática penal, a depender da conduta sobre o sistema/dados, analisa-se o `art. 313-B` ou `art. 154-A` (ver [[P1 - Penal#Inserção de dados falsos, extravio e emprego irregular de verbas (arts. 313-A a 315 do CP)]]).
+- **Estelionato previdenciário (`CP, art. 171, § 3º` `só pelo PDF`):**
+  - **Pena:** reclusão de **1 a 5 anos e multa**, <mark>aumentada de 1/3 (um terço)</mark> por ser cometido em detrimento de entidade de direito público / assistência social (`Súmula 24/STJ`: aplica-se a majorante do § 3º quando a vítima é autarquia previdenciária).
+  - ⚠️ **Erro grave do PDF 8 (`p. 49`, L1562–1564):** o PDF escreveu por equívoco *"aumentadas de um terço até a metade, se resultar dano"* (texto do `art. 313-B, parágrafo único`!). No **`art. 171, § 3º`**, o aumento é fixo de **1/3**, independentemente de faixa.
+  - **Princípio da insignificância (`Súmula 599/STJ`):** **inaplicável** ao estelionato contra a Previdência Social (CESPE TRE-BA 2017).
+  - **Devolução antes da denúncia (`STJ, EDcl no AgRg no REsp 1.540.140/RS` `citado no PDF`):** **NÃO extingue a punibilidade** — pode apenas caracterizar **arrependimento posterior** (`CP, art. 16`, redução de pena — CESPE TRE-BA 2017).
+  - **Natureza e prescrição no STJ (3 cenários clássicos — `citados no PDF`):**
+    1. **Praticado pelo próprio beneficiário** (recebe mensalmente benefício fraudado): **crime permanente** → prescrição começa no **último recebimento indevido** (`STJ, 3ª Seção, REsp 1.206.105/RJ`).
+    2. **Praticado por terceiro para beneficiar outrem na origem** (viabiliza a concessão fraudulenta a terceiro): **crime instantâneo de efeitos permanentes** → prescrição começa no **recebimento da 1ª prestação indevida** (`STJ, RHC 66.487/PB`).
+    3. **Praticado por terceiro que segue sacando após a morte do beneficiário** (com cartão magnético): aplica-se **continuidade delitiva (`CP, art. 71`)** (`STJ, AgRg no REsp 1.466.641/SC`).
+  - **Destinação da prestação pecuniária (`Orientação 2 da 2ª CCR/MPF`, PGR 2017 `citada no PDF`):** orienta aplicar prestações pecuniárias de `art. 171, § 3º` e `art. 337-A` na melhoria do atendimento da agência da Previdência Social lesada.
+
+> [!tip] Lupa didática — Prescrição no Estelionato Previdenciário (STJ) e Corte `313-A × 313-B`
+> **Ideia em uma frase:** no estelionato previdenciário, quem recebe para **si** comete crime **permanente** (prescrição no **último** saque); quem frauda para **terceiro** comete crime **instantâneo** (prescrição na **1ª** parcela); e sacar após o **óbito** gera **continuidade delitiva**.
+>
+> **Passo a passo:**
+> 1. **Estelionato contra o INSS:** aumento fixo de **+1/3** (`art. 171, § 3º` + `Súmula 24/STJ`); **sem insignificância** (`Súmula 599/STJ`); devolver o dinheiro antes da denúncia **não extingue** o crime (só `art. 16`).
+> 2. **Sistemas:** alterou **DADOS** sendo funcionário **autorizado** com fim de vantagem/dano? → **313-A** (reclusão 2–12 anos). Alterou o **SISTEMA/PROGRAMA** **sem autorização** (sem fim especial)? → **313-B** (detenção 3 meses–2 anos; +1/3 a 1/2 se dano).
+>
+> **Erro clássico:** achar que o `art. 171, § 3º` aumenta "de 1/3 até 1/2 se resultar dano" (erro do PDF 8!), ou dizer que a devolução antes da denúncia extingue a punibilidade do estelionato previdenciário.
+
+- **Ponte:** [[P1 - Penal#Inserção de dados falsos, extravio e emprego irregular de verbas (arts. 313-A a 315 do CP)]] · [[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]]
+
+### Ação penal, Representação Fiscal para Fins Penais (RFFP), restrições administrativas, apreensão e insignificância (Lei 8.212/1991, arts. 52 e 95; Súmulas 70 e 547/STF; Súmula 599/STJ)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Ação penal (`só pelo PDF`, p. 54):** nos crimes contra a Seguridade Social a ação penal é **pública incondicionada** (promovida pelo MPF independentemente de representação). ⚠️ *Ressalva pós-`Lei 13.964/2019` (`CP, art. 171, § 5º, I`):* o estelionato em geral passou a depender de representação, **mas** contra a **Administração Pública direta ou indireta (INSS)** mantém-se **pública incondicionada**.
+- **Representação Fiscal para Fins Penais — RFFP (`só pelo PDF`, p. 54–55):**
+  - Formalizada e protocolizada pelo **AFRFB** (perante o Delegado ou Inspetor-Chefe da RFB) em **até 10 dias** contados da constituição do crédito tributário (`arts. 168-A e 337-A`).
+  - Permanece na unidade da RFB até a **decisão final na esfera administrativa** + decurso do prazo de cobrança amigável; apensada ao PAF se houver impugnação; **arquivada** se o crédito for extinto por julgamento administrativo, pagamento ou quitação do parcelamento.
+  - **Processo digital:** admitido, **salvo** se contiver elementos passíveis de perícia ou que caracterizem falsidade material ou ideológica.
+  - **Remessa ao MPF pelo Delegado/Inspetor-Chefe:** prazo de **10 dias** contados: (I) do fim da cobrança amigável após decisão final administrativa sem pagamento; (II) da exclusão de parcelamento; ou (III) da lavratura de auto/notificação sem exigência de crédito tributário.
+- **Restrições administrativas às empresas transgressoras (`Lei 8.212/1991, art. 95, § 2º, "a" a "f"`, e `art. 52`):**
+  - **Art. 95, § 2º:** suspensão de empréstimos/financiamentos em bancos oficiais; revisão de incentivos fiscais; inabilitação para licitar/contratar com a Administração (federal, estadual, distrital ou municipal); interdição para o exercício do comércio; desqualificação para impetrar concordata; cassação de autorização para funcionar no País.
+  - ⚠️ **Mitigação pelo STF (`Súmulas 70 e 547/STF`):** é **inadmissível a interdição de estabelecimento** como meio coercitivo para cobrança de tributo (`Súmula 70`) e é ilícito proibir que contribuinte em débito exerça suas atividades profissionais ou despache mercadorias (`Súmula 547`).
+  - **Débito não garantido com a União (`Lei 8.212/1991, art. 52` c/c `Lei 4.357/1964, art. 32`):** a empresa fica proibida de distribuir bonificações a acionistas e dar/atribuir participação de lucros a sócios, quotistas, diretores e membros de órgãos dirigentes/fiscais/consultivos.
+- **Apreensão de documentos (`só pelo PDF`, p. 56):** a Seguridade Social promove a apreensão de comprovantes de arrecadação/pagamento de benefícios e documentos contábeis **mediante termo**, para apuração administrativa dos crimes.
+- **Princípio da insignificância (`só pelo PDF`, p. 56–57 — STF):** 4 requisitos cumulativos — (a) mínima ofensividade da conduta; (b) nenhuma periculosidade social da ação; (c) reduzidíssimo grau de reprovabilidade; (d) inexpressividade da lesão jurídica provocada. Para o estelionato privilegiado (`art. 171, § 1º`), o STF considera "pequeno valor" = **1 salário mínimo** vigente à época do fato. Pela **`Súmula 599/STJ`**, a insignificância é inaplicável aos crimes contra a Administração Pública.
+- **Ponte:** [[P2 - Legislação Aduaneira#Acréscimos legais: multa de mora, multa de ofício e juros (RA, arts. 746 a 750; Lei 9.430/1996, arts. 44, 61 e 63)]] · [[P1 - Penal#Causas do art. 107 do Código Penal]]
+
+> [!quote]- Texto literal — Lei 8.212/1991, arts. 52 e 95, § 2º (Planalto local, 2026-12-06)
+> Art. 52. Às empresas, enquanto estiverem em débito não garantido com a União, aplica-se o disposto no art. 32 da Lei no 4.357, de 16 de julho de 1964. (Redação dada pela Lei nº 11.941, de 2009). (Vide ADI 5.161)
+>
+> § 2º A empresa que transgredir as normas desta Lei, além das outras sanções previstas, sujeitar-se-á, nas condições em que dispuser o regulamento:
+> a) à suspensão de empréstimos e financiamentos, por instituições financeiras oficiais;
+> b) à revisão de incentivos fiscais de tratamento tributário especial;
+> c) à inabilitação para licitar e contratar com qualquer órgão ou entidade da administração pública direta ou indireta federal, estadual, do Distrito Federal ou municipal;
+> d) à interdição para o exercício do comércio, se for sociedade mercantil ou comerciante individual;
+> e) à desqualificação para impetrar concordata;
+> f) à cassação de autorização para funcionar no país, quando for o caso.
+
+### Crimes contra a Seguridade Social: mapa de cobrança (30 questões distintas do PDF 8)
+- [ ] status [dom:: 0] [peso:: 2]
+
+> [!example]- Cobrado em prova — 60 blocos (`30` questões distintas em `8.10` + teoria; 0 FGV no PDF; `[prova:: 0]` na AFRFB 2023)
+> - **Inventário real (`8. Crimes contra a Seguridade Social.md`):** 60 blocos `Questão` (30 na teoria + 30 espelhadas em `8.10`, somando **52 IDs distintos**: 46 adaptadas, 5 CESPE e 1 VUNESP; **0 FGV**). Origens: FCC (Juiz do Trabalho 2017, MPE-PE 2012), CESPE (INSS 2016, Câmara 2014, TRE-BA 2017), VUNESP (IPRESB-SP 2017, Pref. Registro 2016), TRT-8 2014, TRT-2 2010 e PGR/MPF 2017.
+> - **Apropriação indébita previdenciária (`CP, art. 168-A`):**
+>   - **FCC Juiz do Trabalho 2017 (caso Plutão):** confessar, pagar integralmente e prestar informações **antes do início da ação fiscal** → extingue a punibilidade (`§ 2º`, ressalvado hoje o **devedor contumaz** da `LC 225/2026`).
+>   - **CESPE INSS 2016 (caso sorveteria):** deixar de repassar contribuições descontadas dos empregados configura `art. 168-A` (pena de reclusão e multa); se primário + bons antecedentes e pagar após a ação fiscal e antes da denúncia, o juiz **pode** deixar de aplicar a pena (`§ 3º, I`).
+>   - **CESPE Câmara 2014:** crime **omissivo próprio** que **prescinde de dolo específico**.
+>   - **VUNESP 2017 / TRT-8 2014:** pena é **2 a 5 anos** (nunca 3 a 6); não misturar `§ 1º, II` (despesas/custos) com `§ 1º, III` (benefício já reembolsado); confissão espontânea antes da ação fiscal **extingue a punibilidade** (não apenas "reduz pena pela metade"), mas **não** vale se o agente foi *compelido*.
+> - **Sonegação de contribuição previdenciária (`CP, art. 337-A`):**
+>   - **TRT-2 2010:** omitir empregados na folha para reduzir contribuição configura **`art. 337-A`** — e **não** `art. 297` nem `art. 299` (falso-meio absorvido).
+>   - **VUNESP 2017:** perdão judicial / só multa para primário e bons antecedentes quando valor ≤ mínimo de execução fiscal (`§ 2º, II`).
+> - **Sistemas (`CP, art. 313-A`):** **crime formal** (independe de prejuízo efetivo — FCC MPE-PE 2012) e **exige fim especial** de vantagem indevida ou dano (VUNESP 2016).
+> - **Estelionato previdenciário (`CP, art. 171, § 3º`):** devolução dos valores antes do recebimento da denúncia **não extingue a punibilidade** e **não se aplica insignificância** (CESPE TRE-BA 2017); prestação pecuniária pode ser aplicada na melhoria do atendimento da agência lesada (PGR 2017).
+
+- **Ponte:** [[P1 - Penal#Crimes previdenciários (arts. 168-A e 337-A do CP)]] · [[08 - Crimes contra a Seguridade Social e Infrações Previdenciárias]]
