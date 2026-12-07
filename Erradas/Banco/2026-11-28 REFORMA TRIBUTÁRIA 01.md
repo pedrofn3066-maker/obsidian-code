@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "intermediário"
 lote: "R3"
-situacao: acertou depois
-volta_em: 2026-12-03
+situacao: dominado
+volta_em: 2026-12-14
 erros_heading: 9
 ---
 # ordem do último dia presumido do fato gerador

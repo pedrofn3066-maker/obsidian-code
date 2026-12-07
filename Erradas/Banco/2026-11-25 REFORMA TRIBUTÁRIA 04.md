@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "intermediário"
 lote: "P4"
-situacao: acertou depois
-volta_em: 2026-11-28
+situacao: dominado
+volta_em: 2026-12-14
 erros_heading: 4
 ---
 # base inclui II e IS; exclui IPI, ICMS e ISS

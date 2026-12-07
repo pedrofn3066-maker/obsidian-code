@@ -20,7 +20,7 @@ nivel: ""
 lote: "B6"
 situacao: dominado
 volta_em: 2026-12-09
-erros_heading: 9
+erros_heading: 10
 ---
 # o percentual é fixado pelo CGIBS (IBS) e pela RFB (CBS), vedado aplicar o simplificado a apenas um dos tributos
 

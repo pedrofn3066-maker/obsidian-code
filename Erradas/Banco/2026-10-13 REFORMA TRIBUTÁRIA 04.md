@@ -19,7 +19,7 @@ causa: ""
 nivel: ""
 lote: "8"
 situacao: dominado
-volta_em: 2026-12-06
+volta_em: 2026-12-22
 erros_heading: 9
 ---
 # presunção quando o valor informado por terceiros supera o declarado (art. 335, XII)

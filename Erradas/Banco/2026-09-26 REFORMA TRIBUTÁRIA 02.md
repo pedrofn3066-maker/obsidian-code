@@ -20,7 +20,7 @@ nivel: ""
 lote: ""
 situacao: acertou o heading depois
 volta_em: 
-erros_heading: 4
+erros_heading: 5
 ---
 # NFS-e: obrigação dos Municípios e DF, de 2026 a 2032 (art. 62, §§ 1º e 2º)
 

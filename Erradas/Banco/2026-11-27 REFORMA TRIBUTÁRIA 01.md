@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "iniciante"
 lote: "P3"
-situacao: acertou depois
-volta_em: 2026-12-03
+situacao: dominado
+volta_em: 2026-12-14
 erros_heading: 9
 ---
 # Ordem: período de apuração, exercício, período fiscalizado

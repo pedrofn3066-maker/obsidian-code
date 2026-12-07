@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 07/12
+
+> [!question]- 07/12/2026 · P2 - Reforma Tributária · simplificado paga débitos pela ordem do documento fiscal, não da liquidação (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> No split **simplificado**, o valor recolhido paga débitos ==em ordem cronológica do documento fiscal==: (I) primeiro os das operações com adquirente fora do regime regular; (II) ao fim do período, outros débitos não extintos. A liquidação financeira só marca o momento da segregação (art. 34, I).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Split payment: procedimento simplificado e regras gerais (arts. 33 a 35)]] — MATERIAS/P2 - Reforma Tributária.md:1528 (LC 214, art. 33, § 3º)
+
+> [!question]- 07/12/2026 · P2 - Reforma Tributária · informações do DF-e constituem confissão do valor devido (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> DF-e (LC 214, art. 60): obrigatório até em imune, isenta e ==transferência entre estabelecimentos==; as informações têm caráter declaratório e ==constituem confissão== do valor devido; compartilhado com **todos** os entes na autorização.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Operacionalização: plataforma, cadastro e documento fiscal (arts. 58 a 62)]] — MATERIAS/P2 - Reforma Tributária.md:1719 (LC 214, art. 60, §§ 1º e 2º)
+
 ### 04/12
 
 > [!question]- 04/12/2026 · P2 - Reforma Tributária · consórcio de empresas (Lei 6.404) pode optar pelo regular; consórcio de consumidores não (análise enxuta do lote R1 da /revisao S1)

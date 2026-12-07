@@ -19,7 +19,7 @@ causa: "ilusão de saber"
 nivel: ""
 lote: "R8"
 situacao: dominado
-volta_em: 2026-12-06
+volta_em: 2026-12-22
 erros_heading: 9
 ---
 # omissão quando valores informados por terceiros superam o declarado, não inferiores

@@ -24,6 +24,42 @@ tags:
 > * **Matéria:** [[Claude - P2 - Fluência de Dados BD|P2 - Fluência de Dados BD]]
 >   * **Assunto:** no arquivo tradicional a estrutura fica embutida no programa; controle de concorrência é do SGBD (lote R4 da /revisao).
 >   * **Ação:** Salvo em Claude - P2 - Fluência de Dados BD (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Federal|P2 - Legislação Tributária Federal]]
+>   * **Assunto:** são 30 pontos somados, não 30% da alíquota (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
+>   * **Assunto:** remessa para outro estabelecimento da mesma empresa já é fato gerador (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
+>   * **Assunto:** produto parado no estabelecimento: 4º dia da emissão da nota fiscal (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
+>   * **Assunto:** oficina = até 5 operários e até 5 kW; 60% é do inciso V (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+>   * **Assunto:** consumidor final é contribuinte de fato, não de direito (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
+>   * **Assunto:** venda de R$ 30 mil no mês fica abaixo do limite de R$ 35 mil (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
+>   * **Assunto:** alteração cadastral (usufruto) comunicada em 60 dias (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
+>   * **Assunto:** renda do exterior de residente = universalidade, não generalidade (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+>   * **Assunto:** CAFIR é da RFB; domicílio é o município da sede, não o da maior área (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
+>   * **Assunto:** pensão por moléstia profissional não é isenta; AVC fora do rol (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
+>   * **Assunto:** VTN = preço de mercado em 1º de janeiro, autoavaliação do contribuinte (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
+>   * **Assunto:** tabelião e leiloeiro: ambos no IRPF, sem opção pelo IRPJ (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
+>   * **Assunto:** entrega atrasada: 1% ao mês sobre o imposto (mín. R$ 50); 0,33% ao dia é do pagamento (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+>   * **Assunto:** imune ou isento dispensa o DIAT; DIAC não substitui DIAT (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
+>   * **Assunto:** qualquer produto por encomenda: além da oficina, mão de obra de pelo menos 60% (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
+>   * **Assunto:** simplificado paga débitos pela ordem do documento fiscal, não da liquidação (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta).
+>   * **Assunto:** informações do DF-e constituem confissão do valor devido (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta).
 
 > [!calendar]- 📅 06/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Estatística|P1 - Estatística]]

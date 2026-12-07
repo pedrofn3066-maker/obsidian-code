@@ -19,7 +19,7 @@ causa: ""
 nivel: "intermediário"
 lote: "5"
 situacao: dominado
-volta_em: 2026-12-06
+volta_em: 2026-12-22
 erros_heading: 9
 ---
 # informação de terceiros superior ao declarado; ativo oculto é omissão

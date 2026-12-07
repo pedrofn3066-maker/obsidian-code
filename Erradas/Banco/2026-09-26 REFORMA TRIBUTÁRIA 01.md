@@ -20,7 +20,7 @@ nivel: ""
 lote: ""
 situacao: acertou o heading depois
 volta_em: 
-erros_heading: 4
+erros_heading: 5
 ---
 # Cadastro único: compartilhamento obrigatório entre administrações tributárias (art. 59, § 2º)
 

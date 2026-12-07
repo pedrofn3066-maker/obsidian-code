@@ -46,6 +46,51 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 07/12
+
+> [!calendar]- 📅 07/12/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 07/12 12:32 · Reforma Tributária · Treino de split payment simplificado pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — simplificado paga débitos pela ordem do documento fiscal, não da liquidação
+> > O Mercado Épsilon recebe por cartão sob o procedimento simplificado do split payment. Vende tanto a consumidores finais quanto a empresas do regime regular. Diante desse cenário, os valores recolhidos pelo simplificado extinguem
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">os débitos na ordem das liquidações financeiras, começando pela mais antiga.</mark>
+> > (B) primeiro os débitos das operações com adquirentes do regime regular e, depois, os demais.
+> > (C) de forma proporcional, todos os débitos do período ao mesmo tempo.
+> > (D) os débitos em ordem decrescente de valor, a começar pelo maior.
+> > (E) <mark style="background:#affad1">pela ordem cronológica do documento fiscal: primeiro os débitos do período nas operações com adquirente que não é contribuinte do regime regular e, ao fim do período, outros débitos não extintos.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O simplificado recolhe um percentual que não guarda relação com o débito efetivo; por isso a lei diz **a quais débitos** esse dinheiro se imputa: ==em ordem cronológica do documento fiscal==, primeiro os débitos do período das operações com adquirente que <span class="g-cond">não é contribuinte do regime regular</span>, depois os outros débitos não extintos, ao final do período. A (A) troca o critério pela data da liquidação financeira, que é o momento da segregação (art. 34, I), não a ordem de imputação.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A liquidação financeira é o *quando* segrega; o documento fiscal é a *ordem* em que se paga. Reincidência: errou este conceito em 21/10.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Split payment: procedimento simplificado e regras gerais (arts. 33 a 35)]]
+> > > **Fonte:** MATERIAS/P2 - Reforma Tributária.md:1528 (LC 214, art. 33, § 3º)
+>
+> > [!question]- 07/12 12:32 · Reforma Tributária · Treino de documento fiscal eletrônico pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — informações do DF-e constituem confissão do valor devido
+> > A Indústria Teta transfere insumos entre dois estabelecimentos próprios e, no mesmo mês, faz uma venda isenta de IBS e CBS. À luz da LC nº 214/2025, é correto afirmar que
+> >
+> > (A) a transferência entre estabelecimentos do mesmo contribuinte dispensa o DF-e.
+> > (B) a operação isenta dispensa o DF-e, porque não há tributo a destacar.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">as informações do DF-e têm caráter só informativo e não constituem confissão de dívida.</mark>
+> > (D) <mark style="background:#affad1">a Teta deve emitir DF-e nas duas operações, e as informações prestadas constituem confissão do valor devido consignado.</mark>
+> > (E) o DF-e é compartilhado só com a União, que repassa os dados aos demais entes.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O DF-e é obrigatório em **toda** operação, inclusive imune, isenta, com alíquota zero ou suspensão e na <span class="g-cond">transferência entre estabelecimentos</span> do mesmo contribuinte. E as informações dele têm caráter declaratório e ==constituem confissão== do valor devido consignado. A (C) nega justamente esse efeito de confissão, que é o que permite cobrar sem lançamento de ofício.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Só informativo" soa razoável; a lei diz declaratório **e** confissão.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Operacionalização: plataforma, cadastro e documento fiscal (arts. 58 a 62)]]
+> > > **Fonte:** MATERIAS/P2 - Reforma Tributária.md:1719 (LC 214, art. 60, §§ 1º e 2º)
+
 ### 04/12
 
 > [!calendar]- 📅 04/12/2026 (6 dúvidas · clique para expandir)

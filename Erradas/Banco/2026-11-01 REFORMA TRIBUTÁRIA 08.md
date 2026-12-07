@@ -19,7 +19,7 @@ causa: "chute"
 nivel: ""
 lote: "R10"
 situacao: acertou depois
-volta_em: 2026-11-19
+volta_em: 2026-12-09
 erros_heading: 5
 ---
 # patrimônio líquido mínimo: o maior entre R$ 1 milhão e o valor dos tributos suspensos
