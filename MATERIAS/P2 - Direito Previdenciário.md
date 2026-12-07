@@ -312,7 +312,128 @@ status: esqueleto
 
 ## Legislação previdenciária: conteúdo, fontes, autonomia, vigência e interpretação
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
-- Ficha RFB/FGV (`nao-lido`): [[02 - Legislação Previdenciária - Fontes, Vigência, Interpretação e Competência]]
+- Ficha RFB/FGV (`parcial`): [[02 - Legislação Previdenciária - Fontes, Vigência, Interpretação e Competência]]
+
+### Legislação previdenciária: conteúdo, fontes primárias × secundárias e formais × materiais, ramo e autonomia (doutrina; CF, arts. 7º e 194 a 204)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conteúdo (`só pelo PDF`, p. 3):**
+  - A legislação previdenciária é o conjunto de normas **legais e infralegais** do sistema previdenciário.
+  - Abrange a CF, LC, leis ordinárias, MP, leis delegadas, decretos regulamentares e atos administrativos (IN, portarias, resoluções).
+  - **Lei em sentido estrito:** a norma do Legislativo, que **pode inovar**.
+  - **Lei em sentido amplo:** todas as normas, as legais (inovam) e as infralegais (não inovam).
+- **Fontes primárias × secundárias (`só pelo PDF`, p. 4–5):**
+
+| | Primárias (legais, diretas, imediatas) | Secundárias (infralegais, mediatas) |
+| --- | --- | --- |
+| Força | <mark>inovam</mark> o ordenamento: criam, modificam ou extinguem direitos e obrigações | <mark>não inovam</mark>: só detalham a lei e uniformizam procedimentos para executá-la |
+| Exemplos | CF, EC, LC, lei ordinária, lei delegada, **MP**, decreto legislativo, resolução do Senado, tratado internacional, súmula vinculante | **decreto regulamentar** (o RPS), portaria, instrução normativa |
+
+- **Fontes formais × materiais (`só pelo PDF`, p. 5–7):**
+  - **Formal:** a forma pela qual o direito se manifesta.
+    - **Imediatas:** as normas legais, que por si só geram o direito.
+    - **Mediatas:** princípios gerais do direito, jurisprudência e doutrina.
+  - **Material:** os fatos sociais, econômicos, morais e políticos que levam à criação da norma. Na seguridade, por exemplo, a expectativa de vida, o desemprego e os acidentes de trabalho.
+- **Principais fontes formais da legislação previdenciária (`só pelo PDF`, p. 6 e 9):**
+
+| Fonte | Trata de | Natureza |
+| --- | --- | --- |
+| CF | tudo | primária |
+| Lei 8.212/1991 | <mark>custeio</mark> | primária |
+| Lei 8.213/1991 | <mark>benefícios</mark> | primária |
+| RPS (Decreto 3.048/1999) | custeio **e** benefícios | secundária |
+| IN do INSS | benefícios | secundária |
+| IN da RFB | custeio | secundária |
+| Lei 8.742/1993 (LOAS) | assistência social | primária |
+| Decreto 6.214/2007 | BPC | secundária |
+
+- ⚠️ **INs desatualizadas no PDF:**
+  - O PDF cita a IN INSS/PRES 77/2015 e a IN RFB 971/2009.
+  - A IN 77/2015 foi revogada pela **IN PRES/INSS 128/2022** (de 28/3/2022, art. 672, LIV).
+  - A IN 971/2009 foi revogada pela **IN RFB 2.110/2022**, em vigor desde 1º/11/2022, que é a que trata do custeio.
+  - As duas revogações foram conferidas só em fonte secundária, não no texto oficial.
+- **Ramo do direito (`só pelo PDF`, p. 9–10):**
+  - A corrente atual põe o Direito Previdenciário como ramo do **direito social**; a tradicional, como ramo do **direito público**.
+  - <mark>Nunca é direito privado</mark>, porque o Estado impõe a filiação e cobra a contribuição: a relação nasce **da lei**, não da vontade.
+  - Já o Direito do Trabalho, que cuida da relação entre particulares, fica no campo do **direito privado**.
+- **Autonomia (`só pelo PDF`, p. 10–11):**
+  - **Teoria monista:** o Direito Previdenciário estaria dentro do Direito do Trabalho.
+  - **Teoria dualista:** é autônomo em relação ao Direito do Trabalho. É a **majoritária**.
+  - A própria CF separou os dois ramos: a seguridade está no Título VIII (Ordem Social), arts. 194 a 204; os direitos dos trabalhadores, no Título II, art. 7º.
+  - A autonomia é **didática** (objeto, método, princípios e leis próprios). Isso não quer dizer **independência**: as normas previdenciárias têm de ser compatíveis com o resto do ordenamento, porque o direito é uno.
+  - **Objeto:** a relação jurídica de **custeio** e a de **benefício**, além da previdência **complementar**.
+- **Questões do PDF:**
+  - Cespe, Câmara 2014: "as fontes formais incluem a CF e as Leis 8.212 e 8.213" é **certo**.
+  - Cespe, Câmara 2014: "ramo do direito privado, com autonomia didática" é **errado**, porque é direito público ou social.
+
+> [!tip]- Lupa didática — "inova ou não inova?"
+> Pergunte se o ato pode **criar obrigação nova**.
+> - **Pode:** é fonte primária. Lei, LC e MP.
+> - **Não pode, só detalha a lei:** é fonte secundária. Decreto, portaria e IN.
+>
+> **Armadilha:** o **RPS** tem o nome de "Regulamento da Previdência Social" e é enorme, mas é **decreto** e, portanto, **fonte secundária**. Já a **MP**, embora venha do Executivo, tem **força de lei** e é **primária**.
+>
+> Exemplo ilustrativo (sem lastro): uma IN que criasse uma nova hipótese de contribuição seria ilegal, porque fonte secundária não inova.
+
+### Vigência, validade e eficácia da lei previdenciária: vacatio legis, LINDB e anterioridade nonagesimal (LINDB, arts. 1º e 2º; CF, art. 195, § 6º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Quatro aspectos da aplicação das normas (`só pelo PDF`, p. 12–13):**
+  - **Vigência:** a existência jurídica da norma em certo momento.
+  - **Interpretação:** o sentido e o alcance da norma.
+  - **Integração:** o preenchimento de lacunas.
+  - **Hierarquia:** a graduação de autoridade entre as normas.
+  - Interpretação, integração e hierarquia ficam para o próximo lote.
+- **Validade × vigência × eficácia (`só pelo PDF`, p. 13):**
+  - **Validade:** a norma pertence ao ordenamento.
+  - **Vigência:** está pronta para produzir efeitos.
+  - **Eficácia:** pode produzir efeitos concretamente.
+  - A vigência é requisito da eficácia, mas as duas não se confundem.
+- **Exemplo do PDF (p. 13–14):** uma lei publicada em 15/8/2018 sobe uma contribuição de 11% para 14% e marca a vigência para 1º/9/2018.
+  - Em **15/8**, a lei já é **válida**.
+  - Em **1º/9**, fica **válida e vigente**, mas ainda **não é eficaz**.
+  - A lei só se torna **eficaz** <mark>90 dias depois da publicação</mark>, e não da vigência.
+- **Quando a lei entra em vigor:**
+  1. Na data da publicação, se a lei disser.
+  2. Numa data fixa que a própria lei marca.
+  3. Por uma regra de contagem, como "primeiro dia do segundo mês seguinte".
+  4. **Se a lei não disser nada:** <mark>45 dias depois de oficialmente publicada</mark> (LINDB, art. 1º).
+  - Nos **Estados estrangeiros**, quando a lei brasileira for admitida, a obrigatoriedade começa <mark>3 meses</mark> depois da publicação (§ 1º).
+- **Vacatio legis:** o intervalo entre a publicação e o início da vigência.
+- **Republicação (LINDB, art. 1º, §§ 3º e 4º):**
+  - Se o texto for republicado **para correção antes de entrar em vigor**, o prazo recomeça da nova publicação.
+  - Correção de lei **já em vigor** é <mark>lei nova</mark>.
+- **Até quando vale (LINDB, art. 2º):** a lei não temporária vigora até que outra a modifique ou revogue.
+  - **Revogação:** a lei posterior revoga a anterior quando o declarar **expressamente**, quando for **incompatível** ou quando regular **inteiramente** a matéria.
+  - **Lei geral × especial:** a lei nova com disposições gerais ou especiais **a par** das existentes não revoga nem modifica a anterior.
+  - **Sem repristinação automática:** a lei revogada não volta a valer porque a revogadora perdeu a vigência, salvo disposição em contrário.
+- **Anterioridade nonagesimal (CF, art. 195, § 6º):** a contribuição social instituída ou **modificada** só pode ser exigida <mark>90 dias depois da publicação da lei</mark>. Não se aplica a anterioridade de exercício do art. 150, III, "b".
+- **Questão do PDF:** Cespe, Câmara 2014: "a lei previdenciária segue a LINDB e, salvo disposição contrária, vigora 45 dias depois de publicada" é **certo**.
+- **Pontes:** a noventena e a Q20 em [[P2 - Direito Previdenciário#Anterioridade nonagesimal, evolução histórica (Q20 RFB) e mapa de cobrança (FGV 2023 + 123 questões do PDF 1)]]; a vigência no CTN, com regras próprias para os atos administrativos (art. 103), em [[P2 - Direito Tributário#VIGÊNCIA DA LEGISLAÇÃO TRIBUTÁRIA(arts. 101 a 106 do CTN);]].
+
+> [!tip]- Lupa didática — de onde contam os 90 dias
+> Linha do tempo do exemplo do PDF:
+> 1. **Publicação em 15/8:** a lei existe e é válida. Os **90 dias começam a contar daqui**.
+> 2. **Vigência em 1º/9:** a lei está em vigor, mas a contribuição maior ainda não pode ser cobrada.
+> 3. **Cerca de 13/11 (publicação + 90 dias):** a lei fica eficaz e a contribuição de 14% passa a ser exigível.
+>
+> **Pegadinha:** "os 90 dias contam do início da vigência" está **errado**, porque o art. 195, § 6º, fala em "data da publicação". Também está errado "a lei previdenciária respeita a anterioridade de exercício": o § 6º afasta o art. 150, III, "b".
+
+> [!quote]- Texto literal: LINDB (Decreto-Lei 4.657/1942), arts. 1º e 2º; CF/1988, art. 195, § 6º (Planalto, vigente)
+> **LINDB (Decreto-Lei 4.657/1942)**
+> Art. 1o Salvo disposição contrária, a lei começa a vigorar em todo o país quarenta e cinco dias depois de oficialmente publicada.
+> § 1o Nos Estados estrangeiros, a obrigatoriedade da lei brasileira, quando admitida, se inicia três meses depois de oficialmente publicada.
+> § 2o (Revogado pela Lei nº 12.036, de 2009).
+> § 3o Se, antes de entrar a lei em vigor, ocorrer nova publicação de seu texto, destinada a correção, o prazo deste artigo e dos parágrafos anteriores começará a correr da nova publicação.
+> § 4o As correções a texto de lei já em vigor consideram-se lei nova.
+> Art. 2o Não se destinando à vigência temporária, a lei terá vigor até que outra a modifique ou revogue.
+> § 1o A lei posterior revoga a anterior quando expressamente o declare, quando seja com ela incompatível ou quando regule inteiramente a matéria de que tratava a lei anterior.
+> § 2o A lei nova, que estabeleça disposições gerais ou especiais a par das já existentes, não revoga nem modifica a lei anterior.
+> § 3o Salvo disposição em contrário, a lei revogada não se restaura por ter a lei revogadora perdido a vigência.
+>
+> **CF/1988**
+> Art. 195. (...)
+> § 6º As contribuições sociais de que trata este artigo só poderão ser exigidas após decorridos noventa dias da data da publicação da lei que as houver instituído ou modificado, não se lhes aplicando o disposto no art. 150, III, "b".
 
 ## Regime Geral de Previdência Social
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
