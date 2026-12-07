@@ -306,8 +306,8 @@
 > > **(A)** "Steeped in" = impregnado: <mark style="background:#fff88f">imbued</mark>. Shunned = evitado; debased = degradado; withheld = retido; overestimated = superestimado.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Língua Inglesa#Expressões idiomáticas]] — marcado (tracker `[prova:: N]`; nota em esqueleto)
-> > **Fonte:** resolução própria; nota em esqueleto
+> > [[P1 - Língua Inglesa#Expressões idiomáticas (idioms): conceito e quadro de 53 expressões de prova (bite the dust, across the board, off the hook)]] — vinculado (Nota 06 Lote A; `## Expressões idiomáticas` `[prova:: 1]`)
+> > **Fonte:** resolução própria
 
 ### Q16
 

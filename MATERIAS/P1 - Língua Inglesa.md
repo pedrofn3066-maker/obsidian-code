@@ -464,6 +464,51 @@ status: esqueleto
 
 - **Pontes:** [[02 - Formação de Frases, Substantivos, Artigos, Pronomes e Preposições]].
 
+### Numerais: concordância de número, cardinais (vírgula × ponto) e ordinais (-th, irregulares e -ieth)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Número e concordância (`7. Expressões (Idioms).md`, p. 18):** a confusão de número ocorre sobretudo entre o **pronome e seu antecedente**; pronome singular retoma antecedente singular e plural retoma plural: *If a person does not keep up with household chores, **he or she** will find...* × *If people do not keep up..., **they** will find...*
+- **Cardinais (p. 19):** expressam quantidade. ⚠️ <mark>Em inglês, os milhares se separam por **vírgula** e os decimais por **ponto**</mark> (o contrário do português): *They levied **$123,000** fines on ten economists* = multas de 123.000 dólares.
+- **Ordinais (p. 19–20):** indicam posição (datas, ordem de eventos, posição no espaço, ordem de qualidade); em geral com o artigo **`the`** (*His office is on **the second** floor*; *It's April twelfth. Today is their fiftieth anniversary*). Regra: cardinal + **`-th`** (`fourth` 4th, `sixth` 6th, `hundredth` 100th, `thousandth` 1000th).
+
+| Irregulares (p. 19–20) | Terminados em `-y` → `-ieth` (p. 20) |
+|---|---|
+| `first` 1st · `second` 2nd · `third` 3rd · `fifth` 5th · `eighth` 8th · `ninth` 9th · `twelfth` 12th | `twenty` → `twentieth` 20th · `forty` → `fortieth` 40th · `seventy` → `seventieth` 70th |
+
+- **Pontes:** [[06 - Expressões Idiomáticas, Discurso Indireto, Marcadores e Período Composto]] · [[P1 - Língua Inglesa#Pronomes pessoais, reflexivos, possessivos, demonstrativos, interrogativos e relativos (referenciação)]] (pronome × antecedente) · [[P1 - Língua Inglesa#Artigos (the, a, an) e Zero Article: critério fonético e nomes geográficos]] (`the` com ordinal).
+
+### Quantificadores e determinantes: all/every/each, both/either/neither, too × enough, much × many e duplo negativo
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito (`7. Expressões (Idioms).md`, p. 21):** **quantificadores** indicam quantidade **imprecisa**; **determinantes** indicam se a frase fala de algo específico ou geral (os específicos são os pronomes possessivos, os demonstrativos e o interrogativo `which`). A mesma palavra pode fazer os dois papéis.
+- **Pares e regras (p. 21–22):**
+
+| Quantificador | Regra (PDF) | Exemplo do PDF |
+|---|---|---|
+| `all` × `every` / `each` | `all` + <mark>plural ou incontável</mark>; `every` e `each` + **singular** (indicam o total do grupo) | *All the leaves are brown* · *Where did all the money go?* · *The Richest Person In Every/Each State* |
+| `all of` / `each of` | seguidos de substantivo ou pronome no **plural** | *not all of them obvious* · *give each of us a chance* |
+| `both` / `neither` / `either` | referem-se a **duas** pessoas ou coisas: ambos / nenhum dos dois / qualquer um dos dois | *Look both ways* · *Neither answer is wrong* · *Either policeman could stop them* |
+| `too` (quantificador) | grau de intensidade, em geral **negativo** (mais que o necessário), antes de adjetivo ou advérbio; `not too` = sentido **positivo** | *You're driving too fast* · *He is too tired to concentrate* · *It's not too cold to go for a walk* · *Not too bad* |
+| `really` / `very` | para o sentido **positivo** não se usa `too` (exceção coloquial: *My mother is too kind*) | *This English class is really good* |
+| `enough` | quantidade satisfatória; vem **depois** do adjetivo ou advérbio | *Is it cold enough to wear a jacket?* |
+| `too much` × `too many` | excesso: `too much` + **incontável**; `too many` + **contável** | *too much pepper* · *too many people on the boat* |
+
+- ⚠️ `too` **advérbio** = "também" (não é quantificador; p. 22).
+- **Quadro de contáveis e incontáveis (p. 23–24):**
+
+| Contáveis | Incontáveis | Contáveis e incontáveis |
+|---|---|---|
+| `a large number of foreigners` · `a great number of houses` · `a lot of kids` · `many soldiers` · `many books` · `a few days` | `a bit of flour` · `a great deal of meat` · `a little vinegar` · `much wine` · `much juice` · `a large amount of energy` | `a lack of water` / `lack of books` · `a lot of governments` · `plenty of signs` / `plenty of exercise` · `most of the water` / `most homes` · `none/no sugar` / `no/none student` · `lots of knowledge/of books` · `some water/visitors` · `any help/rooms` |
+
+- **Duplo negativo (p. 24–25, "esta cai na prova"):** é informal e **foge da norma culta**. Basta **uma** palavra negativa: *She didn't do **anything*** ou *She did **nothing*** (nunca *She didn't do nothing*); *I haven't talked to **anybody*** (nunca *I ain't talked to nobody*). `ain't` = `am/is/are not`, `have/has not`, informal. ⚠️ Além de errado, o duplo negativo muda o sentido: *They don't want nothing* seria entendido como "não querem o nada", isto é, querem alguma coisa. Correto: *They don't want anything* ou *They want nothing*.
+
+> [!tip]- Lupa — Os pares que a banca troca nos quantificadores
+> **A ideia:** cada quantificador "pede" um tipo de substantivo ou um sentido, e o distrator viola essa exigência.
+> **O passo a passo:** (1) olhe o substantivo: contável no plural → `many`, `a few`, `a great number of`, `too many`; incontável → `much`, `a little`, `a great deal of`, `a large amount of`, `too much`; ambos → `a lot of`, `plenty of`, `most`, `some`, `any`. (2) `every`/`each` → verbo e substantivo no **singular**; `all` → plural ou incontável. (3) `too` antes de adjetivo = excesso, negativo; elogio usa `very`/`really`. (4) conte as negações: só pode haver uma (`not` + `anything`, ou `nothing` sozinho).
+> **O erro clássico:** ler *too tired* como "muito cansado" no sentido neutro (é "cansado demais para..."), aceitar *too many money* (dinheiro é incontável, então `too much`) e traduzir *didn't do nothing* como frase culta.
+
+- **Pontes:** [[06 - Expressões Idiomáticas, Discurso Indireto, Marcadores e Período Composto]] · [[P1 - Língua Inglesa#Pronomes indefinidos, uso de some × any e concordância verbal]] (`some`/`any` e a concordância de `each`, `every`, `both`, `few`, `many`) · [[P1 - Língua Inglesa#Verbos auxiliares (be, have, do/does/did): interrogativa, negativa, uso enfático e ain't]] (`ain't`) · [[P1 - Língua Inglesa#Conjunções coordenativas (FANBOYS), subordinativas, correlativas e armadilhas de as well as e inversão]] (`either ... or`, `neither ... nor`) · [[P1 - Língua Inglesa#Graus dos adjetivos: comparativos, superlativos, irregulares (farther × further) e Q18 AFRFB 2023]] (`fewer`, comparativo de `few`).
+
 ### Preposições: for × to, above × over, in × on × at, lugar/movimento e despite × in spite of
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -1278,6 +1323,33 @@ status: esqueleto
 
 - **Pontes:** [[05 - Tempos Verbais, Voz Passiva, Imperativo e Subjuntivo]] · [[P1 - Língua Inglesa#Presente Simples (Simple Present): usos, 3ª pessoa (-s/-es/-ies), to be/there be e auxiliares do/does]].
 
+### Discurso direto e indireto (reported speech): recuo dos tempos verbais, pronomes e verbo introdutório no presente
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Discurso direto (`7. Expressões (Idioms).md`, p. 13):** *direct* ou *quoted speech*; reproduz as palavras exatas do falante, entre aspas (citações, ficção, teatro, relatórios, depoimentos): *She said: "I am enjoying my new house".*
+- **Discurso indireto (p. 13–14):** *indirect* ou *reported speech*; conta o que foi dito com as palavras de quem relata, **sem aspas** e sem ser palavra por palavra: *She said that she was enjoying her new house.* Ao relatar, <mark>muda-se o tempo verbal, o advérbio e, às vezes, o pronome</mark>. ⚠️ O PDF cita a mudança de advérbio, mas não traz a tabela dos advérbios (no exemplo do `will`, o *tomorrow* continua).
+- **Por que recua (p. 14):** quem relata fala de algo dito no passado, então o verbo também vai para o passado (*She said: "It's cold"* → *She said it was cold*).
+- **Exceção (p. 15):** com o **verbo introdutório no presente**, o relato fica no presente e só o pronome muda: *Steve says: "My children are hungry"* → *Steve says (that) his children are hungry.*
+- **Os 6 recuos (p. 15–16): o verbo volta "um passo atrás" no passado:**
+
+| Discurso direto | Discurso indireto | Exemplo do PDF |
+|---|---|---|
+| Presente simples | Passado simples | *John told me: "You know him"* → *John told me I knew him.* |
+| Presente contínuo | Passado contínuo | *"We are having lunch"* → *they were having lunch* |
+| Passado simples · Present Perfect · Past Perfect | <mark>**Past Perfect** (os três)</mark> | *"I wrote a book"* → *he had written a book* · *"I have finished my homework"* → *he had finished his homework* · *"We had just bought the car"* → *they had just bought the car* |
+| Present Perfect contínuo | Past Perfect contínuo | *"I have been studying English"* → *she had been studying English* |
+| `is/are going to` | `was/were going to` | *"We are going to the airport"* → *they were going to the airport* |
+| Futuro simples (`will`) | condicional com `would` | *"I will go to the bank tomorrow"* → *she would go to the bank tomorrow* |
+
+- **Cobrado em prova:** *FGV 2023 (SEDUC-TO, Professor de Inglês, `4001800406`, p. 16–18)*: o discurso indireto de *"I'm really hungry"* (cartum) é **`The boy said he was really hungry`** (gab. A; presente simples → passado simples, `I` → `he`). Distratores: *says ... will be* (futuro), *will say ... was* (mistura futuro e passado), *would say ... had been* (condicional) e *should say ... would be* (sugestão).
+
+> [!tip]- Lupa — Passar para o discurso indireto em três passos
+> **A ideia:** quem relata está num tempo depois da fala, então tudo recua um degrau.
+> **O passo a passo:** (1) o verbo introdutório está no passado (*said, told, explained*)? Se estiver no presente (*says*), não recue. (2) recue o verbo um degrau pela tabela: `am/is/are` → `was/were`; `will` → `would`; passado e perfeitos → `had` + particípio. (3) troque o pronome pela pessoa de quem relata (*I* → *he*, *my* → *his*). Exemplo: *"I'm really hungry"* → *The boy said* + *he* + *was* + *really hungry* (FGV SEDUC-TO 2023).
+> **O erro clássico:** recuar só o verbo e esquecer o pronome, ou trocar o tempo por outro modo. Na FGV 2023, as alternativas erradas punham `will`, `would` e `should` no verbo introdutório.
+
+- **Pontes:** [[06 - Expressões Idiomáticas, Discurso Indireto, Marcadores e Período Composto]] · [[P1 - Língua Inglesa#Past Perfect, Future Perfect e Future Perfect Continuous: sequência de ações e prazo no futuro]] (destino de três recuos) · [[P1 - Língua Inglesa#Present Perfect: have/has + particípio, usos, gone × been e advérbios (since, for, already, just, ever, yet)]] · [[P1 - Língua Inglesa#Verbos frasais, auxiliares e modais: mapa de cobrança (47 questões do PDF 4 — 40 FGV)]] (imperativo negativo no discurso indireto: *told the boy not to worry*, SEDUC-MT 2025) · [[P1 - Língua Inglesa#Imperativo: afirmativo, enfático (do), negativo (don't) e uso do vocativo]].
+
 ### Vocabulário, sinônimos e equivalências FGV (PDFs 5 e 6: 53 verbetes + 27 pares de prova)
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -1438,7 +1510,87 @@ status: esqueleto
 
 ## Expressões idiomáticas
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-- Ficha RFB/FGV (`nao-lido`): [[06 - Expressões Idiomáticas, Discurso Indireto, Marcadores e Período Composto]]
+- Ficha RFB/FGV (`parcial` — PDF 7 teoria p. 3–25 absorvida; faltam teoria p. 25–40 e a bateria FGV): [[06 - Expressões Idiomáticas, Discurso Indireto, Marcadores e Período Composto]]
+
+### Expressões idiomáticas (idioms): conceito e quadro de 53 expressões de prova (bite the dust, across the board, off the hook)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito (`7. Expressões (Idioms).md`, p. 3):** idioms <mark>não têm o mesmo significado das palavras consultadas separadamente no dicionário</mark> e não podem ser traduzidos ao pé da letra; muitas vezes são **metafóricos** (sentido não literal). A fraseologia inclui *slangs* (gírias) e *idioms*, com origem histórica (etimologia). `idiom` também pode designar um **dialeto** regional ou um **jargão** (linguagem técnica).
+- **As 5 expressões comentadas com texto de imprensa (p. 3–4):**
+
+| Expressão | Sentido figurado (PDF) | Exemplo do PDF |
+|---|---|---|
+| `bite the dust` | ser derrotado, ser vencido, cair morto ou ferido, chegar ao fim, falhar | título *Another one Bites the Dust* (*The Economist*, prova da CGU: o governo romeno subjugado) · *Rich women bite the dust* |
+| `off the hook` | ser inocentado, livre de culpa ou de obrigação incômoda; também "legal", acima das expectativas (sinônimos: `off the chain`, `extremely good`) | *we can't let the Democrats completely off the hook* · *That party was off the hook* |
+| `push the envelope` | estender os limites de desempenho, inovar, ir além do padrão aceito (origem: os parâmetros de segurança de uma aeronave) | *Pushing The Envelope: How American Airlines Can Become The Amazon Of The Sky* (*Forbes*) |
+| `fit to be tied` | tão zangado ou agitado que precisaria ser contido; consternado | *New York Times Employees Fit to Be Tied Over ... Pension Changes* |
+| `across the board` | <mark>generalizado, que atinge todas as pessoas, classes e categorias</mark> | *numbers in senior positions are rising across the board* (*The Economist*) · *automatic across-the-board cuts* no orçamento militar (*The New York Times*) |
+
+- **Quadro de expressões muito usadas (p. 6–9), 48 entradas (`bite the dust` repetida fica só acima):**
+
+| Expressão | Sentido (PDF) |
+|---|---|
+| `a blessing in disguise` | algo bom não reconhecido de início |
+| `a chip on your shoulder` | alguém esquentado, ou incomodado por algo do passado |
+| `a jack of all trades is a master of none` | quem faz muitas coisas razoavelmente não aprende a fazer uma extremamente bem |
+| `a lot on my plate` | muito ocupado, com muitos compromissos |
+| `a penny for your thoughts` | perguntar a alguém o que está pensando |
+| `a piece of cake` | tarefa muito fácil |
+| `a slap on the wrist` ⚠️ | o PDF traduz "uma punição severa" |
+| `a word to the wise` | para bom entendedor, meia palavra basta |
+| `an arm and a leg` | muito caro, grande quantia |
+| `be caught between a rock and a hard place` | entre a cruz e a espada, num dilema |
+| `bite (one's) tongue` | parar de falar algo inapropriado ou ofensivo |
+| `bounce back` | dar a volta por cima, recuperar-se |
+| `break a leg` | boa sorte |
+| `call it even` / `be even` | ficar quites |
+| `catch 22` | situação paradoxal, beco sem saída, círculo vicioso |
+| `come in out of the rain` | acordar para a realidade |
+| `cry over spilled milk` | chorar o leite derramado |
+| `don't judge someone until you have walked (a mile) in their shoes` | entender a perspectiva do outro antes de julgá-lo |
+| `each one to his trade` | cada macaco no seu galho |
+| `early bird catches the worm` | quem começa cedo tem mais chance de sucesso |
+| `every cloud has a silver lining` | sempre se tira algo positivo de uma situação difícil |
+| `face the music` | encarar os fatos; aceitar a punição ou os resultados ruins |
+| `faintest idea` | não saber nada sobre aquilo |
+| `gather dust` | não ser usado, não ter oportunidade |
+| `get even` | acertar as contas, vingar-se |
+| `hold your horses` | ser paciente |
+| `in a plain sailing` | algo fácil de fazer |
+| `it takes 2 to tango` | uma parte sozinha não resolve a questão |
+| `lame duck` | político em fim de mandato, não reeleito, sem poder |
+| `longevity of mayflies` | algo de curta duração |
+| `make a comeback` | voltar à ativa, superar uma deficiência |
+| `make the ends meet` | conseguir pagar as contas, arcar com o sustento |
+| `nothing ventured, nothing gain` ⚠️ | quem não arrisca não petisca |
+| `once in a blue moon` | raramente |
+| `perish your thought` ⚠️ | nem pense nisso (algo inconcebível) |
+| `rain check` / `take a rain check` | adiar, deixar para outra ocasião |
+| `sit on the fence` | omitir-se de decidir |
+| `stop yank my chain` ⚠️ | pedir que parem de aborrecê-lo |
+| `tail wagging the dog` | inversão de papéis: o menor controla o mais importante |
+| `take a back seat` | escolher papel menos importante |
+| `take the bull by the horns` | agir de forma decisiva diante de situação difícil |
+| `take the floor` | fazer um discurso ou apresentação |
+| `the cobbler's children have no shoes` / `the shoemaker's son always goes barefoot` | casa de ferreiro, espeto de pau |
+| `to each his/her/their own` | cada um tem direito às suas preferências |
+| `to turn the heads` | fazer as pessoas pararem e voltarem a atenção para algo |
+| `water under the bridge` | águas passadas |
+| `work one's tail off` / `work like a dog` | trabalhar duro, diligentemente |
+| `you hit the nail on the head` | você acertou em cheio |
+
+- ⚠️ **Ressalvas do quadro (o lastro fica como está no PDF; conferir antes de usar num item):** `a slap on the wrist` vem como "punição severa", o que destoa da imagem literal (um tapa no pulso); `stop yank my chain` vem traduzido como "pare de puxar minha **cadeira**"; `nothing ventured, nothing gain` e `perish your thought` estão grafados assim no PDF.
+- **Cobrado em prova:**
+  - *CPCON 2023 (Pref. Dona Inês-PB, Professor de Inglês, `4001526065`, p. 9–10):* em cartum, o provérbio *"If you can't beat them, join them"* = se alguém é forte demais para ser vencido, melhor ficar do lado dele (item I, correto). O item II caiu por `are supposed to` ("dever", "ter que", "estar destinado a": `to be` + `supposed to` + verbo base). Gabarito A (`Only I and III`).
+  - *CESGRANRIO 2023 (BB, Escriturário, `4001849624`, p. 10–13):* `day-in and day-out` = <mark>`every day`</mark> (gab. D). Os distratores (`in the past`, `in the future`, `previously`, `subsequently`) indicam tempo; a expressão indica **frequência ou regularidade**.
+  - *FGV 2023 (AFRFB, [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q15]]):* *"tradition [is] steeped in values of societies"* → os valores foram `imbued` (impregnados). O texto e a questão estão no PDF 2; aqui é a ponte.
+
+> [!tip]- Lupa — Como resolver um idiom na prova
+> **A ideia:** idiom não se traduz palavra por palavra; ache a imagem e pergunte qual é o **resultado** dela.
+> **O passo a passo:** (1) descreva a cena literal (*off the hook*: o telefone fora do gancho, ninguém incomoda). (2) tire o resultado (livre de obrigação ou de culpa). (3) procure, nas alternativas, a palavra **formal** com esse resultado (*steeped in* → mergulhado em → impregnado → `imbued`, Q15 AFRFB 2023; *day-in and day-out* → todo dia → `every day`, BB 2023). (4) descarte as alternativas que só traduzem uma palavra solta da expressão.
+> **O erro clássico:** marcar o sentido literal ou uma alternativa de **outra categoria**. No BB 2023, `previously` e `subsequently` são marcadores de **tempo**, e a expressão era de **frequência**.
+
+- **Pontes:** [[06 - Expressões Idiomáticas, Discurso Indireto, Marcadores e Período Composto]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q15]] · [[P1 - Língua Inglesa#Vocabulário, sinônimos e equivalências FGV (PDF 1: 25 verbetes + 15 pares de prova)]] (`between the proverbial rock and hard place` = `thorny position`, Câmara 2023) · [[P1 - Língua Inglesa#Verbos modais e semi-modais: obrigação, possibilidade/dedução, passado (modal + have + particípio) e confrontos de prova]] (`be supposed to`, obrigação ou expectativa).
 
 ## Bateria comentada e vocabulário FGV
 - Ficha RFB/FGV (`nao-lido`): [[07 - Bateria Comentada, Textos Traduzidos e Vocabulário FGV]]
