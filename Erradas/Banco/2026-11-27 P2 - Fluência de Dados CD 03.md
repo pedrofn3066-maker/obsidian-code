@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "P8"
 situacao: acertou depois
 volta_em: 2026-12-02
-erros_heading: 6
+erros_heading: 7
 ---
 # Em arquivos, campo novo obriga alterar a aplicação
 

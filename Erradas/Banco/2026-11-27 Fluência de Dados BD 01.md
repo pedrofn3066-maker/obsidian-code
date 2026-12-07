@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "P8"
 situacao: acertou depois
 volta_em: 2026-11-30
-erros_heading: 6
+erros_heading: 7
 ---
 # Sistema de banco de dados = banco + SGBD
 

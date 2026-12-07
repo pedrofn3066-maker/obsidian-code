@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "avançado"
 lote: "6"
-situacao: acertou depois
-volta_em: 2026-11-28
+situacao: dominado
+volta_em: 2026-12-14
 erros_heading: 5
 ---
 # capitalização de reserva e absorção de prejuízo por reserva também não alteram o PL total

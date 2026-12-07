@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "P9"
 situacao: acertou depois
 volta_em: 2026-11-30
-erros_heading: 6
+erros_heading: 7
 ---
 # Princípios de Date × mecanismos que os realizam
 

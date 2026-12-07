@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "intermediário"
 lote: "P3"
-situacao: ainda errando
-volta_em: 2026-11-27
+situacao: acertou depois
+volta_em: 2026-12-09
 erros_heading: 1
 ---
 # economia de escala é custo médio caindo

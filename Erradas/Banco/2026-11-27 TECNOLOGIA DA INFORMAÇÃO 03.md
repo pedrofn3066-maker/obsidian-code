@@ -19,7 +19,7 @@ causa: "chute"
 nivel: "iniciante"
 lote: "P7"
 situacao: dominado
-volta_em: 2026-12-13
+volta_em: 2026-12-22
 erros_heading: 6
 ---
 # 4 temas de controles: organizacionais, pessoal, físicos e tecnológicos

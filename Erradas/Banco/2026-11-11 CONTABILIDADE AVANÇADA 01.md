@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "intermediário"
 lote: "3"
-situacao: acertou depois
-volta_em: 2026-11-28
+situacao: dominado
+volta_em: 2026-12-14
 erros_heading: 5
 ---
 # constituir reserva de lucros não altera o total do PL

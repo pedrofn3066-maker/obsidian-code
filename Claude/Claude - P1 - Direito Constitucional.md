@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 07/12
+
+> [!question]- 07/12/2026 · P1 - Direito Constitucional · Município suplementa (art. 30, II); competência plena é dos Estados (art. 24, § 3º) (análise enxuta do lote R3 da /revisao)
+> **Explicação do Tutor:**
+> O Município ==suplementa== (art. 30, II) e legisla sobre ==interesse local==; nunca exerce competência ==plena==. Plena, na falta de norma geral da União, é só dos ==Estados== (art. 24, § 3º). Normas gerais de licitação são privativas da União (art. 22, XXVII).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ente | Regra | Fonte |
+> > | --- | --- | --- |
+> > | União | normas gerais | art. 24, § 1º |
+> > | Estados | suplementar; plena se faltar norma geral | art. 24, §§ 2º e 3º |
+> > | Municípios | interesse local; suplementar no que couber | art. 30, I e II |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Constitucional#Municípios - Organização e Competências (arts. 29 a 31 da CF/1988)]] — MATERIAS/P1 - Direito Constitucional.md:2108-2110 e 2399 · FCC 2026 - SEFAZ-GO (Básicos) Q22
+
 ### 30/11
 
 > [!question]- 30/11/2026 · P1 - Direito Constitucional · MI coletivo por mora na revisão geral anual é cabível, mas Judiciário só declara mora e determina manifestação do Executivo (análise enxuta do lote P5 da /slot S4)

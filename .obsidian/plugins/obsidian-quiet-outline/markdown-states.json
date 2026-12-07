@@ -3,7 +3,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 2.295819935691318
+    "scroll": 190.19136795343138
   },
   "Painel/Fila de revisão por tópico.md": {
     "expandedKeys": [
@@ -44,7 +44,9 @@
     }
   },
   "Questoes/Duvidas.md": {
-    "expandedKeys": []
+    "expandedKeys": [
+      "item-1-0"
+    ]
   },
   "Questoes/Capturas.md": {
     "expandedKeys": []
@@ -130,7 +132,7 @@
     "scroll": 36.83171806167401
   },
   "MATERIAS/MATERIAS.md": {
-    "scroll": 7.520484924316406,
+    "scroll": 8.644256102537106,
     "expandedKeys": []
   },
   "scratch/P1_Direito_Administrativo_backup.md": {
@@ -152,7 +154,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 15.296015180265655
+    "scroll": 0
   },
   "Erradas/ERRO DIREITO ADMINISTRATIVO.md": {
     "expandedKeys": [
@@ -263,7 +265,7 @@
     "scroll": 39.531213191990574
   },
   "MATERIAS/P1 - Estatística.md": {
-    "scroll": 932.373745819398,
+    "scroll": 862.5949435763889,
     "expandedKeys": [
       "item-1-0",
       "item-1-3",
@@ -313,7 +315,7 @@
       "item-1-0",
       "item-2-1"
     ],
-    "scroll": 10.819672131147541
+    "scroll": 10.399105814479341
   },
   "MATERIAS/P2 - CASP.md": {
     "expandedKeys": [
@@ -321,7 +323,7 @@
       "item-2-105",
       "item-2-96"
     ],
-    "scroll": 2345.810040509259,
+    "scroll": 19.502026028103298,
     "cursor": {
       "from": {
         "line": 2595,
@@ -453,24 +455,32 @@
     "expandedKeys": [
       "item-1-0",
       "item-1-4",
-      "item-1-30",
-      "item-1-51",
-      "item-1-81",
-      "item-1-122",
-      "item-3-59",
-      "item-2-52",
-      "item-3-56",
       "item-2-5",
-      "item-3-12",
-      "item-2-11",
       "item-2-7",
       "item-2-9",
+      "item-2-11",
+      "item-2-20",
+      "item-1-30",
+      "item-2-31",
       "item-2-35",
       "item-2-42",
       "item-2-47",
-      "item-2-49"
+      "item-2-49",
+      "item-1-51",
+      "item-2-52",
+      "item-2-70",
+      "item-2-79",
+      "item-1-81",
+      "item-2-82",
+      "item-2-103",
+      "item-1-122",
+      "item-2-123",
+      "item-2-131",
+      "item-2-153",
+      "item-2-158",
+      "item-2-163"
     ],
-    "scroll": 86.68342141544117
+    "scroll": 133.69536994485293
   },
   "MATERIAS/P2 - Reforma Tributária.md": {
     "scroll": 2593.007662835249,
@@ -614,7 +624,7 @@
   },
   "Flashcards.md": {
     "expandedKeys": [],
-    "scroll": 487
+    "scroll": 0.9747292418772563
   },
   "CLAUDE.md": {
     "expandedKeys": [
@@ -685,7 +695,7 @@
   },
   "Revisar hoje.md": {
     "expandedKeys": [],
-    "scroll": 9.71111111111111
+    "scroll": 0
   },
   "Detalhes/Questoes/Paineis/Evolucao.md": {
     "expandedKeys": [
@@ -835,7 +845,11 @@
     "scroll": 10.075471698113208
   },
   "MATERIAS/P1 - Micro e Finanças Públicas.md": {
-    "scroll": 671.020202020202
+    "scroll": 584.6411611519608,
+    "expandedKeys": [
+      "item-2-18",
+      "item-1-10"
+    ]
   },
   "Claude/Claude - P2 - Finanças Públicas.md": {
     "scroll": 3.7884615384615383
@@ -985,20 +999,20 @@
       "item-2-1",
       "item-1-0"
     ],
-    "scroll": 0
+    "scroll": 167.72972972972974
   },
   "Claude/Claude - P2 - Fluência de Dados BD.md": {
     "expandedKeys": [
       "item-2-1",
       "item-1-0"
     ],
-    "scroll": 12.793333333333333
+    "scroll": 20.53333333333333
   },
   "MATERIAS/P2 - Fluência de Dados BD.md": {
     "expandedKeys": [
       "item-1-3"
     ],
-    "scroll": 77.45454545454545
+    "scroll": 501.5574162679426
   },
   "Detalhes/TEC - Árvore de assuntos.md": {
     "expandedKeys": [
@@ -1093,7 +1107,8 @@
     "scroll": 13.760115606936417
   },
   "Questoes/Diário por dia.md": {
-    "scroll": 2.4917355371900825
+    "scroll": 2.4917355371900825,
+    "expandedKeys": []
   },
   "Questoes/Diario/2026-12-01 S4 Direito Civil - Bloco I.md": {
     "scroll": 1.4510556621880997
@@ -1117,12 +1132,174 @@
     "scroll": 0
   },
   "GEMINI.md": {
-    "scroll": 31.789473684210527
+    "scroll": 0,
+    "expandedKeys": [
+      "item-1-0"
+    ]
   },
   "Erradas/ERRO CASP.md": {
     "scroll": 0
   },
   "Erradas/ERRO DIREITO CONSTITUCIONAL.md": {
     "scroll": 63.83084004602992
+  },
+  "_inbox_rfb/Inteligencia-FGV-AFRFB.md": {
+    "scroll": 0
+  },
+  "RFB/RFB.md": {
+    "scroll": 64.17727534883203,
+    "expandedKeys": [
+      "item-2-2",
+      "item-1-0"
+    ]
+  },
+  "MATERIAS/P2 - Legislação Aduaneira.md": {
+    "scroll": 8173.961596385542,
+    "expandedKeys": [
+      "item-1-0",
+      "item-2-124"
+    ]
+  },
+  "Questoes/Provas/FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos).md": {
+    "expandedKeys": []
+  },
+  "Questoes/Provas/FGV 2023 - RFB - Auditor-Fiscal (Específicos).md": {
+    "expandedKeys": []
+  },
+  "Questoes/Provas/FGV 2023 - RFB - Auditor-Fiscal (Gerais).md": {
+    "expandedKeys": [],
+    "scroll": 0
+  },
+  "Detalhes/RFB/Absorção FGV 2023 - plano.md": {
+    "expandedKeys": [],
+    "scroll": 0
+  },
+  "Detalhes/RFB/Inteligência FGV.md": {
+    "expandedKeys": [
+      "item-1-0",
+      "item-2-2"
+    ],
+    "scroll": 37.793405007996014
+  },
+  "MATERIAS/P2 - Comércio Internacional.md": {
+    "expandedKeys": [
+      "item-1-0",
+      "item-2-2",
+      "item-2-54"
+    ],
+    "scroll": 1808.9329427083333
+  },
+  "MATERIAS/P2 - Direito Previdenciário.md": {
+    "expandedKeys": [
+      "item-1-0",
+      "item-2-2",
+      "item-2-61",
+      "item-2-9",
+      "item-2-15"
+    ],
+    "scroll": 611.9304085664971
+  },
+  "MATERIAS/P1 - Língua Inglesa.md": {
+    "expandedKeys": [
+      "item-1-0",
+      "item-2-2",
+      "item-2-9"
+    ],
+    "scroll": 417.5258360745614
+  },
+  "MATERIAS/MOC - Legislação Tributária Estadual.md": {
+    "expandedKeys": [
+      "item-1-0"
+    ]
+  },
+  "MATERIAS/P1 - Administração e Governança Pública.md": {
+    "expandedKeys": [
+      "item-1-1",
+      "item-2-3"
+    ],
+    "scroll": 143.43531506470958,
+    "cursor": {
+      "from": {
+        "line": 51,
+        "ch": 11
+      },
+      "to": {
+        "line": 51,
+        "ch": 11
+      }
+    }
+  },
+  "RFB/Legislação Aduaneira/04 - Regimes Aduaneiros Especiais (Trânsito, Admissão, Drawback, Entreposto, RECOF, Loja Franca).md": {
+    "expandedKeys": [
+      "item-1-0"
+    ],
+    "scroll": 0
+  },
+  "inbox/RFB/Inteligencia-FGV-AFRFB.md": {
+    "expandedKeys": []
+  },
+  "inbox/RFB/Inteligencia-FGV-Consolidado-Fiscais.md": {
+    "expandedKeys": []
+  },
+  "inbox/RFB/Inteligencia-FGV-SEFAZ-MG-2023.md": {
+    "expandedKeys": [
+      "item-1-0"
+    ],
+    "scroll": 8.58098619249132
+  },
+  "RFB/Comércio Internacional/02 - GATT, OMC e Acordos da Rodada Uruguai.md": {
+    "expandedKeys": [
+      "item-1-0"
+    ],
+    "scroll": 31.2953466796875
+  },
+  "MATERIAS/P1 - Língua Portuguesa.md": {
+    "expandedKeys": [
+      "item-1-0",
+      "item-2-4"
+    ],
+    "scroll": 0
+  },
+  "MATERIAS/P2 - Legislação Tributária Federal.md": {
+    "expandedKeys": [
+      "item-1-0"
+    ],
+    "scroll": 29.678202311197918
+  },
+  "MATERIAS/P2 - Fluência de Dados SGE-C.md": {
+    "expandedKeys": []
+  },
+  "RFB/Administração Geral/01 - Organização e Estrutura Organizacional.md": {
+    "expandedKeys": [
+      "item-1-0"
+    ],
+    "scroll": 31.77203125
+  },
+  "RFB/Administração Geral/02 - Direção, Liderança e Motivação.md": {
+    "expandedKeys": [
+      "item-1-0"
+    ],
+    "scroll": 11.26521496062583
+  },
+  "RFB/Plano de ação RFB.md": {
+    "expandedKeys": [
+      "item-1-0"
+    ],
+    "scroll": 84.05049060639881
+  },
+  "RFB/Registro de Decisões.md": {
+    "expandedKeys": [
+      "item-1-0"
+    ],
+    "scroll": 99.60568071705427
+  },
+  "2026-12-06.md": {
+    "scroll": 0.1884829669871946
+  },
+  "RFB/Reforma Tributária/01 - Regimes Aduaneiros Especiais, ZPE e Bens de Capital (LC 214-25).md": {
+    "scroll": 48
+  },
+  "RFB/Legislação Tributária Federal/07 - IOF (Decreto 6.306-2007).md": {
+    "scroll": 0
   }
 }

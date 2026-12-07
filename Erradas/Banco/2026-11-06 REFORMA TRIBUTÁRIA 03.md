@@ -18,8 +18,8 @@ conf: "!"
 causa: "ilusão de saber"
 nivel: ""
 lote: "R6"
-situacao: acertou depois
-volta_em: 2026-12-07
+situacao: dominado
+volta_em: 2026-12-14
 erros_heading: 17
 ---
 # Ressarcimento de crédito do ativo imobilizado, fora da conformidade: 60 dias

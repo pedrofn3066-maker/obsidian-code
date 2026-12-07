@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: ""
 lote: "2"
-situacao: acertou depois
-volta_em: 2026-11-12
+situacao: dominado
+volta_em: 2026-12-14
 erros_heading: 4
 ---
 # Isenção heterônoma × Tratados internacionais (art. 151, III vs RE 543.943)

@@ -1,0 +1,23 @@
+---
+tipo: caderno
+data: 2026-12-07
+materia: "Direito Tributário"
+bloco: "Direito Tributário"
+assuntos:
+  - "Fiscalização Tributária (arts. 194 a 200 do CTN)"
+slot:
+total: 4
+acertos: 4
+tempo_min:
+erro_tipo:
+banca: FGV
+origem: aula
+tec:
+obs: "Gerado de Questoes/Aula/2026-12-07.md pela /aula. Itens inéditos curtos, sem lastro de prova; contam como questões feitas."
+---
+
+## Erros a revisar
+
+- Nenhum.
+
+Log completo: [[2026-12-07]] (`Questoes/Aula/`).

@@ -29,6 +29,40 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 07/12
+
+> [!calendar]- 📅 07/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 07/12 07:29 · Direito Constitucional · Treino de competência legislativa do Município pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — Município suplementa (art. 30, II); competência plena é dos Estados (art. 24, § 3º)
+> > Lei do Município Y regula a prorrogação e a relicitação dos contratos de parceria do próprio Município com a iniciativa privada, sem tratar de normas gerais de licitação. Uma ação alega que a lei invade competência da União. Assinale a afirmativa correta.
+> >
+> > (A) A lei é inconstitucional: o Município não tem competência legislativa sobre contratos, porque não consta da competência concorrente.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">A lei é constitucional, pelo exercício da competência legislativa plena que o Município assume na falta de normas gerais da União.</mark>
+> > (C) <mark style="background:#affad1">A lei é constitucional: o Município legisla sobre interesse local e suplementa a legislação federal e a estadual no que couber, respeitadas as normas gerais da União.</mark>
+> > (D) A lei é constitucional, porque as normas gerais de licitação são de competência concorrente, da qual o Município participa.
+> > (E) A lei é constitucional, porque o Município pode editar normas gerais de licitação para os próprios contratos.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O Município ==não tem competência plena==: ele legisla sobre <span class="g-comp">interesse local</span> e ==suplementa== a legislação federal e a estadual <span class="g-cond">no que couber</span> (art. 30, I e II). A competência legislativa <span class="g-cond">plena</span>, na falta de lei federal de normas gerais, é dos <span class="g-comp">Estados</span> (art. 24, § 3º), e o Município nem consta do caput do art. 24. A B transplanta para o Município a regra dos Estados.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Ente | Regra | Fonte |
+> > > | --- | --- | --- |
+> > > | União | normas gerais | art. 24, § 1º |
+> > > | Estados | suplementar; plena se faltar norma geral | art. 24, §§ 2º e 3º |
+> > > | Municípios | interesse local; suplementar no que couber | art. 30, I e II |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca troca o ente: põe no Município a competência plena do art. 24, § 3º, que é dos Estados.
+> >
+> > > [!quote]- 📜 Texto literal — CF/88, art. 30, I e II
+> > > Art. 30. Compete aos Municípios: I – legislar sobre assuntos de interesse local; II – suplementar a legislação federal e a estadual no que couber;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Municípios - Organização e Competências (arts. 29 a 31 da CF/1988)]]
+> > > **Fonte:** MATERIAS/P1 - Direito Constitucional.md:2108-2110 e 2399 · FCC 2026 - SEFAZ-GO (Básicos) Q22
+
 ### 30/11
 
 > [!calendar]- 📅 30/11/2026 (2 dúvidas · clique para expandir)

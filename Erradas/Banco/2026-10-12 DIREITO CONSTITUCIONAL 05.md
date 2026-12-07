@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: ""
 lote: "C1"
-situacao: ainda errando
-volta_em: 2026-10-13
+situacao: acertou depois
+volta_em: 2026-12-09
 erros_heading: 4
 ---
 # imunidade recíproca de autarquia que cobra tarifa

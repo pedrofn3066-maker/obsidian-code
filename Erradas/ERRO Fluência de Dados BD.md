@@ -25,6 +25,37 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 07/12
+
+> [!calendar]- 📅 07/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 07/12 07:35 · Fluência de Dados BD · Treino de arquivos × banco de dados pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — no arquivo tradicional a estrutura fica embutida no programa; controle de concorrência é do SGBD
+> > No processamento tradicional de arquivos, em contraste com a abordagem de banco de dados:
+> >
+> > (A) os programas não precisam mudar quando a estrutura dos dados muda.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">o SGBD garante o controle de concorrência entre os usuários.</mark>
+> > (C) a abstração de dados esconde dos programas os detalhes de armazenamento.
+> > (D) <mark style="background:#affad1">a estrutura dos dados fica embutida nos programas, e incluir um campo no arquivo obriga a alterar a aplicação.</mark>
+> > (E) as transações funcionam como unidades lógicas de trabalho que preservam a consistência no acesso multiusuário.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O enunciado pede o que é próprio do ==processamento de arquivos==: lá a estrutura fica ==embutida nos programas==, e <span class="g-cond">incluir um campo no arquivo obriga a alterar a aplicação</span>. A B descreve o ==banco de dados==: quem garante o controle de concorrência é o <span class="g-comp">SGBD</span>, que nem existe no processamento de arquivos. A, C e E também são características do banco de dados (independência, abstração, transações).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Arquivos | Banco de dados (SGBD) |
+> > > | --- | --- | --- |
+> > > | Estrutura | embutida no programa | no catálogo (autodescritiva) |
+> > > | Mudou a estrutura | altera a aplicação | programa não muda (independência) |
+> > > | Multiusuário | sem controle central | SGBD controla concorrência (ACID) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Todas as alternativas erradas são verdades sobre o banco de dados; a pergunta é sobre o arquivo tradicional. Reincidente: errou o mesmo conceito em 27/11.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados BD#- Conceitos Iniciais de Banco de Dados]]
+> > > **Fonte:** MATERIAS/P2 - Fluência de Dados BD.md:89-91 e 99
+
 ### 04/12
 
 > [!calendar]- 📅 04/12/2026 (5 dúvidas · clique para expandir)

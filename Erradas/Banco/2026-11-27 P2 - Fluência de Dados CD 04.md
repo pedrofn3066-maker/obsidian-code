@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "P8"
 situacao: ainda errando
 volta_em: 2026-11-28
-erros_heading: 6
+erros_heading: 7
 ---
 # ACID: atomicidade, consistência, isolamento, durabilidade
 

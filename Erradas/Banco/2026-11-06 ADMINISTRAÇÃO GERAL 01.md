@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: ""
 lote: "P5"
-situacao: dominado
-volta_em: 2026-12-12
+situacao: acertou depois
+volta_em: 2026-12-09
 erros_heading: 1
 ---
 # significado social substantivo é indicador social, não KPI

@@ -1032,7 +1032,251 @@ status: esqueleto
 
 ## Tempos verbais
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
-- Ficha RFB/FGV (`nao-lido`): [[05 - Tempos Verbais, Voz Passiva, Imperativo e Subjuntivo]]
+- Ficha RFB/FGV (`parcial` — PDF 5 teoria p. 3–27 e PDF 6 teoria p. 3–33 absorvidas; faltam as baterias FGV dos PDFs 5 e 6): [[05 - Tempos Verbais, Voz Passiva, Imperativo e Subjuntivo]]
+
+### Presente Simples (Simple Present): usos, 3ª pessoa (-s/-es/-ies), to be/there be e auxiliares do/does
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Usos principais (`5. Tempos Verbais (Parte 1) - FGV.md`, p. 3–9):**
+  1. **Rotina / hábito:** *Every Monday he goes to an ATM.*
+  2. **Verdades gerais / fatos permanentes:** *It usually snows here in December.*
+  3. **Futuro programado (horário fixo / agenda):** *The train **leaves** at 3:00.*
+  4. **Manchetes jornalísticas:** *US House **passes** natural gas pipeline permitting reform bill.*
+- **Verbos irregulares `to be` e `there be` (dispensam `do/does`, p. 3–6):**
+  - `to be`: `am` (`I`), `is` (`he/she/it`), `are` (`you/we/they`). Interrogativa: inverte verbo + sujeito (*Are they...?*); negativa: `not` após o verbo (*They are not...*).
+  - `there be` (haver/existir): `there is` (sing.) / `there are` (pl.). Interrogativa: `Is/Are there...?`; negativa: `There is/are not...`.
+- **Demais verbos — regra da 3ª pessoa do singular (`he`, `she`, `it`, p. 4–7):**
+  - Para `I, you, we, they`: usa-se a **forma base** (infinitivo sem `to`).
+  - Para `he, she, it`: regra geral **`+s`** (*works*), com 4 exceções:
+    1. Terminados em **`s, ss, sh, ch, x`**: soma-se **`-es`** (*passes, watches, washes*).
+    2. Verbos **`go`** e **`do`**: somam **`-es`** (`goes`, `does`).
+    3. **Consoante + `y`**: retira-se `y` e soma-se **`-ies`** (*studies, tries, carries, relies, applies, hurries, worries*). Em **vogal + `y`**, apenas **`+s`**.
+    4. Irregular **`to have`** → **`has`** (também no *Present Perfect*).
+  - **Interrogativa e negativa dos demais verbos:** usam **`do` / `does`** + **verbo no infinitivo sem `to`** (*Does he watch...?*; *does not wash*).
+- **Cobrado em prova:** *FGV 2023 (SEDUC-TO, `4001800165`, p. 7–9)*: em *"Refers to something that's non-stop"*, `refers` está no **`simple present`** (gabarito C).
+
+> [!tip] Lupa — Presente Simples em textos da FGV
+> Além de hábitos e verdades gerais, o *Simple Present* aparece com frequência nas provas da FGV em **futuros de horário fixo** (*The train leaves at 3:00*) e **manchetes de imprensa** (*US House passes... bill*). E na negativa/interrogativa com `does`, o verbo principal **perde** o `-s` (*Does he watch*, nunca *Does he watches*).
+
+- **Pontes:** [[05 - Tempos Verbais, Voz Passiva, Imperativo e Subjuntivo]] · [[P1 - Língua Inglesa#Verbos auxiliares (be, have, do/does/did): interrogativa, negativa, uso enfático e ain't]].
+
+### Passado Simples (Simple Past): regulares, 71 verbos irregulares de prova, passado definido e auxiliar did
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Uso central (`5. Tempos Verbais (Parte 1) - FGV.md`, p. 10, 16):** expressa ação **ocorrida e concluída em passado definido** (com ou sem data explícita). Marcadores típicos: *yesterday, last night/Thursday/year, two years ago, in 2001, earlier today, at six o'clock, first/last time*.
+- **Verbos regulares (mesma forma para todas as pessoas, p. 10):**
+  - Regra geral: **`+ed`** (*looked*).
+  - Terminados em `-e`: **`+d`** (*freed, arrived*).
+  - Vogal + `y`: **`+ed`** (*played*) · Consoante + `y`: troca `y` por **`-ied`** (*dried, studied*).
+  - Consoante + vogal tônica + consoante (CVC): **dobra a consoante final + `-ed`** (*planned*).
+- **Verbos `to be` e `there be` no passado (sem `did`, p. 11, 17):** `was` (`I, he, she, it`) / `were` (`you, we, they`); `there was` (sing.) / `there were` (pl.). Negativa: `was not / wasn't`, `were not / weren't`; interrogativa por inversão.
+- **Demais verbos na interrogativa e negativa (p. 17–19):** usa-se **`did`** / **`did not (didn't)`** + <mark>**verbo principal no infinitivo sem `to`**</mark> (*Did you get...?*; *She didn't have...*).
+  - *IBFC 2023 (SEC-BA, p. 18–19):* única forma correta do *Simple Past* = **`Prudence studied music at school last year`** (gabarito C; elimina *Did Paige went* [verbo deve ficar no infinitivo `go`], *thinked* [irregular `thought`], *John not cooked* [falta `didn't`], e *Do John cook* [presente + auxiliar errado para 3ª pessoa]).
+  - *Pref. Bombinhas 2023 (p. 19–20):* *"Pamela **went** to Paris last year"* = **`Simple Past`** (gabarito D).
+- **Lista integral dos 71 verbos irregulares do PDF 5 (p. 13–16 — `Presente → Passado Simples`):**
+  - `arise → arose` (surgir) · `bear → bore` (tolerar, produzir, dar à luz) · `beat → beat` (bater) · `begin → began` · `bite → bit` · `blow → blew` · `break → broke` · `bring → brought` · `build → built` · `buy → bought` · `catch → caught` · `choose → chose` · `come → came` · `cut → cut` · `do → did` · `draw → drew` · `drive → drove` · `eat → ate` · `fall → fell` · `feel → felt` · `find → found` · `fly → flew` · `forbid → forbade` (proibir) · `get → got` · `give → gave` · `go → went` · `grow → grew` · `hang → hung` · `have → had` · `hear → heard` · `hide → hid` · `hit → hit` · `hold → held` (manter/deter/segurar; no PDF: "abraçar") · `be → was/were` · `keep → kept` · `know → knew` · `lay → laid` (pôr/colocar) · `lead → led` (guiar/conduzir) · `learn → learnt/learned` · `leave → left` · `let → let` · `lie → lay` *(deitar — ver `⚠️` abaixo)* · `lose → lost` · `make → made` · `meet → met` · `pay → paid` · `put → put` · `read → read` *(pronúncia muda)* · `rise → rose` (subir/erguer-se) · `run → ran` · `say → said` · `see → saw` · `sell → sold` · `send → sent` · `set → set` (estabelecer) · `shoot → shot` · `shut → shut` · `sit → sat` · `sleep → slept` · `speak → spoke` · `spend → spent` · `stand → stood` · `swear → swore` (jurar) · `take → took` · `teach → taught` · `tell → told` · `think → thought` · `throw → threw` · `understand → understood` · `wear → wore` (usar/vestir) · `write → wrote`.
+  - ⚠️ **Alerta técnico no trio `lie` / `lay` (p. 14):** o quadro do PDF coloca `lie = "deitar, mentir" → lay`, mas atenção: **`lie` (deitar/jazer)** é irregular → **`lay`**; **`lie` (mentir)** é **regular** → **`lied`**; e **`lay` (pôr/colocar)** tem passado **`laid`**.
+
+> [!tip] Lupa — Duas armadilhas que mais derrubam no Simple Past
+> 1. **Auxiliar `did` / `didn't` zera a flexão do verbo principal:** *Did she **go*** / *She didn't **go*** (jamais *Did she went* — IBFC 2023).
+> 2. **Trio traiçoeiro `lie` × `lay`:** `lie` (deitar) → **`lay`** · `lie` (mentir) → **`lied`** · `lay` (colocar) → **`laid`**.
+
+- **Pontes:** [[05 - Tempos Verbais, Voz Passiva, Imperativo e Subjuntivo]] · [[P1 - Língua Inglesa#Verbos auxiliares (be, have, do/does/did): interrogativa, negativa, uso enfático e ain't]].
+
+### Futuro Simples (will / shall) × Futuro com going to: decisão espontânea vs. plano e evidência
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Confronto direto `WILL / SHALL` × `GOING TO` (`5. Tempos Verbais (Parte 1) - FGV.md`, p. 20–24):**
+
+| Estrutura | Formação | Quando usar | Exemplos no PDF (p. 20–24) |
+|---|---|---|---|
+| **Simple Future (`will` / `shall`)** | `will` (`won't`, `'ll`) + verbo base sem `to` · `shall` mais usado em `I/We` (ou para ênfase nas demais pessoas) · Interr. com *there be*: `Will there be...?` | <mark>Decisão tomada **no momento da fala**</mark>; solicitação; predição genérica; promessa, ameaça, aviso ou ordem; convite; eventos incertos (*perhaps, maybe, probably*) | *I will give you the book right now*; *There won't be a huge African debt crisis tomorrow*; *It will probably rain tomorrow* |
+| **Futuro com `going to`** | `am/is/are + going to + verbo base` · `there is/are going to be` · Negativa: `not` antes de `going to` | <mark>Decisão tomada **antes da fala (plano)**</mark> ou **predição apoiada em evidência visível** | *I'm going to invite Marianna over for dinner*; *The sky is dark. It's **going to** rain.* |
+
+- **Marcadores temporais frequentes de futuro (p. 21):** *tomorrow, soon, next week/month/year, in a few days, in a short time*.
+- **Cobrado em prova:** *CESPE 2023 (TBG, `4002577491`, p. 24–26)*: confirmou presença simultânea de presente (*How are you?*), passado (*You showed him*) e futuro (*I will love coffee!*) na tirinha (gabarito **Certo**).
+
+> [!tip] Lupa — Regra de bolso `will` × `going to`
+> Decidiu **agora**, prometeu, pediu ou chutou sem evidência (*probably/maybe*) → **`will`**. Já tinha **planejado antes** ou está **vendo a evidência** (*The sky is dark*) → **`going to`**.
+
+- **Pontes:** [[05 - Tempos Verbais, Voz Passiva, Imperativo e Subjuntivo]] · [[P1 - Língua Inglesa#Verbos modais e semi-modais: obrigação, possibilidade/dedução, passado (modal + have + particípio) e confrontos de prova]].
+
+### Tempos contínuos (Present, Past e Future Continuous): to be + -ING, usos, marcadores e grafia
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Forma `-ING` (`6. Tempos Verbais (Parte 2) - FGV.md`, p. 3):** os três contínuos usam o *Present Participle* (forma `-ing`), sempre com o `to be` conjugado antes.
+
+| Tempo | Afirmativa | Negativa · interrogativa | Uso (PDF) | Exemplos do PDF |
+|---|---|---|---|---|
+| **Present Continuous** (*Progressive*, p. 3–5) | `am/is/are` + verbo`-ing` | `are not lying` · `Are the politicians lying...?` · interr. negativa `Aren't the politicians lying...?` | ação **no momento da fala**; **evento futuro planejado e confirmado**; certeza de que algo vai acontecer | *It's snowing today. I am wearing a coat.* · *We are making important decisions.* |
+| **Past Continuous** (*Progressive*, p. 5–6) | `was/were` + verbo`-ing` | `wasn't/weren't employing` · `Was/Were the law office(s) employing...?` · `Wasn't/Weren't...?` | acontecimento no passado cuja ação **já foi interrompida** | *The politicians were lying about their actions.* |
+| **Future Continuous** (p. 6–7) | `will/'ll be` + verbo`-ing` | `will not/won't be using` | rotinas, planos e expectativas; o que **se estará fazendo** num momento específico do futuro | *Tom'll be using the car for work tomorrow.* · *It's 8 o'clock. He'll be taking his flight right now.* |
+
+- **Marcadores (p. 3):** *now, at present, at the moment, today, this morning*; com sentido de futuro: *tomorrow at 10.00, on Sunday afternoon, on December 20*.
+- **Grafia do `-ING` (p. 3–4 e tabela das p. 8–11):**
+  1. Terminados em **`-e`**: retira-se o `e` (*change → changing*; na tabela, *arise → arising, come → coming, write → writing*).
+  2. **Alguns verbos de uma sílaba dobram a última letra** (*run → running, stop → stopping*; na tabela, *cut → cutting, get → getting, hit → hitting, put → putting, set → setting, shut → shutting, sit → sitting*, e também *begin → beginning, forbid → forbidding*); em outros, só se soma `-ing`.
+  3. Terminados em **`y`**: só `-ing` (*trying, employing*).
+  4. Terminados em **`-ie`**: troca-se `-ie` por **`y`** + `-ing` (*die → dying*; na tabela, *lie → lying*).
+  - ⚠️ O PDF diz que a consoante dobra "em alguns casos" e não dá o critério; fica a lista de exemplos.
+
+> [!tip]- Lupa — Grafia do `-ING` em três perguntas
+> **A ideia:** a grafia muda em poucos casos, e são sempre os mesmos.
+> **O passo a passo:** (1) termina em `-ie`? → `y` + `-ing` (*dying, lying*). (2) termina em `-e`? → tira o `e` (*changing, writing*). (3) é curto e termina em consoante + vogal + consoante, como *run, stop, cut, sit*? → dobra a consoante (*running, stopping*). É o mesmo desenho do `-ed` que a nota registra no [[P1 - Língua Inglesa#Passado Simples (Simple Past): regulares, 71 verbos irregulares de prova, passado definido e auxiliar did|Passado Simples]] (*planned*); o PDF 6 não enuncia essa regra para o `-ing`, só dá os exemplos. Nos demais casos, inclusive os terminados em `y`, só se soma `-ing` (*trying, employing*).
+> **O erro clássico:** escrever *dieing* ou *lieing* (o `-ie` vira `y`) e confundir *lying* (de `lie`, deitar/mentir) com *laying* (de `lay`, pôr), que a tabela da p. 9 traz em linhas vizinhas.
+
+- **Pontes:** [[05 - Tempos Verbais, Voz Passiva, Imperativo e Subjuntivo]] · [[P1 - Língua Inglesa#Presente Simples (Simple Present): usos, 3ª pessoa (-s/-es/-ies), to be/there be e auxiliares do/does]] (o futuro de horário fixo usa o presente simples; o futuro já confirmado, o contínuo) · [[P1 - Língua Inglesa#Futuro Simples (will / shall) × Futuro com going to: decisão espontânea vs. plano e evidência]].
+
+### Present Perfect: have/has + particípio, usos, gone × been e advérbios (since, for, already, just, ever, yet)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Formação (`6. Tempos Verbais (Parte 2) - FGV.md`, p. 11):** auxiliar **`to have` no presente simples** (`have` para *I, you, we, they*; `has` para *he, she, it*) + <mark>**verbo principal no particípio**</mark>. Segundo o PDF, **não tem equivalente em português**: indica ações que ocorreram no passado e perduram até o presente, ações de **passado indeterminado** e ações **recentemente concluídas**.
+- **Seis usos (p. 11–13):**
+  1. Ação passada com **resultado no presente**: *She has gone for a break.*
+  2. **Novidades recentes**: *The Prime Minister has died.*
+  3. **Período que começou no passado e continua**: *We have studied Japanese since January.*
+  4. **`gone` × `been`**: *She **has been** to Japan* (foi em algum momento e **não está lá**) × *They **have gone** to Europe* (foram e **ainda estão lá**).
+  5. Ações no passado com **advérbios de tempo** (quadro abaixo).
+  6. **Quantas vezes** algo aconteceu: *She has emailed me six times this morning.*
+
+| Advérbio (p. 12–13) | Sentido no PDF | Exemplo do PDF |
+|---|---|---|
+| `ever` | se alguma vez na vida; primeira vez | *Have you ever seen the snow?* · *the most delicious cake I've ever eaten* |
+| `just` | aconteceu há pouco | *She's just gone for a break.* |
+| `never` | nunca, nem uma vez | *She's never eaten Polish food.* |
+| `already` | aconteceu antes de agora (ênfase) | *She has already made an appointment...* |
+| `recently` | recentemente | *They have recently acknowledged the value of physical activity.* |
+| `since` + marco | desde uma data ou um momento específico | *since New Year* · *since lunchtime* |
+| `for` + período | por um período; situações permanentes | *for a long time* · *for two hundred years* |
+| `so far` | até agora | *You have done good things so far.* |
+| `in the last few days/months/years` | nos últimos dias/meses/anos | *Karachi has witnessed countless deaths in the last few months.* |
+
+- **Posição do advérbio (p. 12):** <mark>entre o auxiliar e o verbo principal</mark> (*has **already** made*).
+- **Período ainda não terminado (p. 13):** *I have lived in U.S.A. for ten years.* ⚠️ O PDF fala em "palavras *in* e *for*" em ações ainda não terminadas, mas os exemplos são só com `for`.
+- **Negativa (p. 13–14):** `have/has + not` antes do particípio: *They have not finished their homework yet.* · *The policeman hasn't found any proof.*
+- **Interrogativa (p. 14):** `Have/Has` + sujeito + particípio: *Have they finished their homework yet?* · *Has the policeman found any proof?*
+
+> [!tip]- Lupa — Present Perfect × Simple Past: quem decide é o marcador de tempo
+> **A ideia:** os dois falam do passado; o *Simple Past* fecha a ação num **momento definido**, e o *Present Perfect* deixa o tempo **indeterminado** ou **aberto até agora**.
+> **O passo a passo:** procure o marcador. *yesterday, last year, two years ago, in 2001* (o passado definido do [[P1 - Língua Inglesa#Passado Simples (Simple Past): regulares, 71 verbos irregulares de prova, passado definido e auxiliar did|Passado Simples]]) → **Simple Past**. *since, for, so far, ever, never, just, already, recently, in the last few months* → **Present Perfect**. Sem marcador, pergunte se o efeito chega ao presente (*She has gone for a break*: ainda está fora).
+> **O erro clássico:** decidir pela tradução. O português usa o pretérito nos dois casos (*We have studied Japanese since January* = "estudamos japonês desde janeiro", p. 11), então a tradução não separa os tempos; o marcador separa. Outro: confundir *has been to* (foi e voltou) com *has gone to* (foi e está lá).
+
+- **Pontes:** [[05 - Tempos Verbais, Voz Passiva, Imperativo e Subjuntivo]] · [[P1 - Língua Inglesa#Verbos auxiliares (be, have, do/does/did): interrogativa, negativa, uso enfático e ain't]] (`have` auxiliar dispensa `do`) · [[P1 - Língua Inglesa#Passado Simples (Simple Past): regulares, 71 verbos irregulares de prova, passado definido e auxiliar did]].
+
+### Past Perfect, Future Perfect e Future Perfect Continuous: sequência de ações e prazo no futuro
+- [ ] status [dom:: 0] [peso:: 2]
+
+| Tempo | Formação | Uso (PDF) | Negativa · interrogativa | Exemplos do PDF |
+|---|---|---|---|---|
+| **Past Perfect** (p. 15–16) | `had` (`'d`, todas as pessoas) + particípio | **duas ações no passado, uma antes da outra**: põe as ações em sequência; aparece com *just, already* e *really* | `hadn't done` · `Had the plane just left...?` · `Hadn't he heard the bell?` | *I couldn't go to the movies because I **had left** my glasses at home.* · *The lawyer had already left the office when his client arrived.* |
+| **Future Perfect** (p. 16–17) | `will + have` + particípio | plano ou previsão de algo **concluído antes de um tempo específico no futuro** | `won't have received` · `Will you have completed your essay by Tuesday?` · `Won't they have finished...?` | *By next January, he will have received his promotion.* · *By the end of this class you will have learned all about it.* |
+| **Future Perfect Continuous** (p. 19) | `will + have + been` + verbo`-ing` | enfatiza o **tempo de duração** de algo até um ponto no futuro; segundo o PDF, sempre com **`for`** antes do termo de tempo | — | *By eight o'clock this evening I'll have been studying non-stop for ten hours.* · *By next month, I will have been working here for five years.* |
+
+- **Diferença do Present Perfect (p. 15):** no *Past Perfect* o auxiliar `have/has` vai para o passado: **`had`** ou **`'d`**.
+- **Cobrado em prova:** *IBFC 2023 (SEC-BA, Professor da Educação Básica, p. 17–18)*: *"We will have finished our new book by the end of the year"* = **Futuro Perfeito** (gabarito E). Os distratores trocam a fórmula: futuro simples (`will` + infinitivo), presente contínuo com sentido de futuro (`be` + gerúndio), futuro contínuo (`will + be` + gerúndio) e passado contínuo (`was/were` + `-ing`).
+
+> [!tip]- Lupa — Os tempos compostos pela fórmula
+> **A ideia:** quem diz o tempo é a sequência de auxiliares antes do verbo principal.
+> **O passo a passo:**
+>
+> | Sequência | Tempo |
+> |---|---|
+> | `have/has` + particípio | Present Perfect |
+> | `had` + particípio | Past Perfect |
+> | `will have` + particípio | Future Perfect |
+> | `will be` + `-ing` | Future Continuous |
+> | `will have been` + `-ing` | Future Perfect Continuous |
+>
+> Exemplo: *We **will have finished*** → `will have` + particípio → Future Perfect (a IBFC 2023 acima).
+> **O erro clássico:** tomar `modal + have + particípio` (*could have lived*, *must have left*) por um desses tempos. É modal no passado ([[P1 - Língua Inglesa#Verbos modais e semi-modais: obrigação, possibilidade/dedução, passado (modal + have + particípio) e confrontos de prova|Verbos modais]]), e a FGV o usou como distrator na questão de voz passiva da Câmara 2023 (heading seguinte).
+
+- **Pontes:** [[05 - Tempos Verbais, Voz Passiva, Imperativo e Subjuntivo]] · [[P1 - Língua Inglesa#Present Perfect: have/has + particípio, usos, gone × been e advérbios (since, for, already, just, ever, yet)]] · [[P1 - Língua Inglesa#Verbos modais e semi-modais: obrigação, possibilidade/dedução, passado (modal + have + particípio) e confrontos de prova]].
+
+### Voz ativa e voz passiva: to be + particípio, agente, quadro por tempo verbal e identificação em texto (FGV)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Voz ativa (`6. Tempos Verbais (Parte 2) - FGV.md`, p. 19–20):** o agente vem primeiro, como sujeito: `sujeito + verbo principal + objeto` (*The law office employs three hundred people*).
+- **Voz passiva (p. 20):** usada para focalizar a pessoa ou coisa **afetada** pela ação. Formato: <mark>`sujeito + to be + past participle + by + agente`</mark> (*Three hundred people **are employed** by the law office*; *She was invited to the party by him*).
+- **Agente (`by` + agente, p. 20–21):** pode ser **omitido** se não for importante (*The room is cleaned every day*); fica quando é necessário para a clareza (*This poem was written by Drummond*; *The telephone was invented by Alexander Bell in 1876*).
+- **Quando se usa a passiva (p. 21):** (1) não se sabe quem é o autor (*my dog has been let out*); (2) o autor é óbvio (*I had been instructed to delete all the files*); (3) não importa quem é o autor (*new laws will be introduced aimed at stopping domestic violence*).
+- ⚠️ **Só verbo transitivo tem passiva (p. 21–22):** intransitivos como *cry, die, arrive, disappear* não têm objeto, então não há o que virar sujeito da passiva.
+
+| Tempo / estrutura (p. 22–26) | Passiva | Exemplo do PDF |
+|---|---|---|
+| Present Simple | `am/is/are` + pp | *Today, oil **is produced** on every continent but Antarctica.* |
+| Past Simple | `was/were` + pp | *The bill **was passed**.* |
+| Future Simple | `will be` + pp | *The house contents **will be auctioned** a week on Saturday.* |
+| Present Continuous | `am/is/are being` + pp | *The bill **is being passed**.* |
+| Past Continuous | `was/were being` + pp | *The victims of the disaster **were being helped**.* |
+| Present Perfect | `has/have been` + pp | *The Reported Death of Peak Oil **Has Been** Greatly **Exaggerated**.* |
+| Past Perfect | `had been` + pp | *Seepages **had been reported** around the shore of Controller Bay for many years.* |
+| Future Perfect | `will have been` + pp | *Her exams will all **have been done** by Friday.* |
+| Infinitivo | `(to) be` + pp | *Exams have **to be taken** almost every month...* · *who is going **to be invited**?* |
+| Condicional `would` | `would + be` + pp | *Your understanding **would be appreciated**.* |
+| Condicional perfeito | `would + have + been` + pp | *This book **would have been read** by children.* |
+| Modal `can` | `can + be` + pp | *This book **can be read** by children.* |
+
+- **Voz reflexiva (p. 26):** *Her song was sung by herself*; *A robotic car is driven by itself*.
+- **Cobrado em prova:** *FGV 2023 (Câmara dos Deputados, Analista Legislativo, Assistente Social, `4001477150`, p. 28–30)*, texto da *The Lancet* sobre edição do genoma humano. Pedia o trecho com verbo na voz passiva: **`little attention has been paid`** (gabarito D; `has been` + particípio de `pay`, Present Perfect passivo). Distratores: *They could have lived* (modal + `have` + particípio, sem `to be`: ativa), *these scenes still exist* (presente simples ativo), *resulting research can have* (modal + verbo base, ativa) e *the generation who have experienced* (Present Perfect ativo).
+
+> [!tip]- Lupa — Achar a passiva no texto (o que a FGV cobrou)
+> **A ideia:** passiva é `to be` em qualquer forma + particípio; particípio com `have` sozinho é tempo perfeito na ativa.
+> **O passo a passo:** (1) ache o particípio (*paid, done, reported*). (2) olhe a palavra imediatamente antes: se for uma forma de `be` (*is, are, was, were, be, being, been*), é passiva. (3) confirme pelo sentido: o sujeito **sofre** a ação? *little attention ← has been paid* (a atenção é dada, não dá).
+> **O erro clássico:** marcar *have experienced* ou *could have lived* porque têm particípio. Sem `be` entre o auxiliar e o particípio, é ativa. O par que derruba é `has paid` (ativa) × `has **been** paid` (passiva).
+
+- **Pontes:** [[05 - Tempos Verbais, Voz Passiva, Imperativo e Subjuntivo]] · [[P1 - Língua Inglesa#Interpretação de textos (FGV): mapa de cobrança (39 questões do PDF 1 — 33 FGV)]] (a mesma questão da Câmara 2023 está no mapa da Nota 01: única de gramática pontual nas 33 FGV) · [[P1 - Língua Inglesa#Pronomes pessoais, reflexivos, possessivos, demonstrativos, interrogativos e relativos (referenciação)]] (`by itself` = por si só) · [[P1 - Língua Inglesa#Past Perfect, Future Perfect e Future Perfect Continuous: sequência de ações e prazo no futuro]].
+
+### Estruturas causativas (have, make, get, let) e outras estruturas (wish, would rather)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Causativa na voz ativa (`6. Tempos Verbais (Parte 2) - FGV.md`, p. 26–27):** uma pessoa faz outra fazer algo. Formato: `sujeito + verbo causativo + agente + verbo base + objeto`.
+
+| Verbo | Sentido (PDF) | Exemplo do PDF |
+|---|---|---|
+| `have` | dar a alguém a responsabilidade de fazer algo | *Mary **had John fix** her car.* |
+| `make` | forçar alguém a fazer algo | *The teacher **made the students shut up**.* |
+| `get` | convencer ou enganar alguém para fazer algo | *Their mom **got them to clean up** the kitchen.* |
+| `let` | permitir que alguém faça algo | *The parents **let both of their kids go** camping.* |
+
+- ⚠️ A fórmula da p. 26 traz **verbo base** sem `to`, mas o exemplo de `get` (p. 27) vem **com `to`** (*got them to clean up*).
+- **Causativa na voz passiva (p. 27):** principalmente com **`have`** e **`get`**; o agente costuma ser óbvio e é opcional. Formato: <mark>`sujeito + verbo causativo + objeto + particípio`</mark> (*I **had my motorcycle fixed**. (by a mechanic)*; *They **get their groceries delivered**.*).
+- **Outras estruturas (p. 27–28):**
+  - **`wish` e `if`:** arrependimento ou lamento sobre o que se gostaria de mudar, no passado ou no presente (*I wish you were here* = Gostaria que você estivesse aqui).
+  - **`would rather/sooner` = `would prefer`** numa preferência específica (são intercambiáveis): *Today he would rather/prefer go out for dinner*; *Would you rather/sooner have had salad than pasta?*
+  - ⚠️ O PDF põe `would rather/prefer go` na mesma frase, sem `to`; confira a regência de `prefer` em outra fonte antes de usar isso num item.
+
+> [!tip]- Lupa — Causativa: a ordem diz quem faz
+> **A ideia:** a mesma palavra (`have`, `get`) monta duas estruturas, e o que vem depois dela diz se é ativa ou passiva.
+> **O passo a passo:** pessoa + **verbo base** → ativa, a pessoa faz (*had **John fix** her car*). Coisa + **particípio** → passiva, a coisa é feita por alguém (*had **my motorcycle fixed***). Com `get` na ativa, o PDF traz `to` (*got them **to** clean up*).
+> **O erro clássico:** traduzir *I had my motorcycle fixed* como "eu consertei a moto". O PDF traduz "Minha moto foi consertada (por um mecânico)": quem conserta é outro.
+
+- **Pontes:** [[05 - Tempos Verbais, Voz Passiva, Imperativo e Subjuntivo]] · [[P1 - Língua Inglesa#Voz ativa e voz passiva: to be + particípio, agente, quadro por tempo verbal e identificação em texto (FGV)]] · [[P1 - Língua Inglesa#Verbos modais e semi-modais: obrigação, possibilidade/dedução, passado (modal + have + particípio) e confrontos de prova]] (`would` em pedidos e preferências).
+
+### Imperativo: afirmativo, enfático (do), negativo (don't) e uso do vocativo
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Formação (`6. Tempos Verbais (Parte 2) - FGV.md`, p. 30):** <mark>infinitivo sem `to`, sem sujeito</mark>, para ordens, instruções, conselho e encorajamento (*Stand Up For Your Health – But Then Sit Down*, Forbes; *Be careful!*). ⚠️ O PDF imprime *"Take Cake of Russia"* (The Economist), traduzido como "Cuide da Rússia".
+- **Imperativo enfático (p. 30–31):** `do` antes do verbo. Torna a ordem mais determinada ou mais cortês, e o contexto decide se é raiva ou gentileza (*Welcome, do sit down*; *Oh do shut up!*).
+- **Imperativo negativo (p. 31):** `Don't` + verbo (*Don't sit down there!*; *Don't close that window!*; *Don't be sad!*).
+- **Vocativo e `you` (p. 31):** um nome ou pronome pode aparecer só para deixar claro com quem se fala (*John, come here!*); `you` antes do verbo expressa **autoridade** (*Don't you talk to me like that never again!*).
+- **Pontes:** [[05 - Tempos Verbais, Voz Passiva, Imperativo e Subjuntivo]] · [[P1 - Língua Inglesa#Verbos auxiliares (be, have, do/does/did): interrogativa, negativa, uso enfático e ain't]] (o mesmo `do` enfático da afirmativa) · [[P1 - Língua Inglesa#Verbos frasais, auxiliares e modais: mapa de cobrança (47 questões do PDF 4 — 40 FGV)]] (imperativo negativo em discurso indireto, *told the boy not to worry*, SEDUC-MT 2025).
+
+### Subjuntivo: it is + adjetivo + that, recommend/suggest e 3ª pessoa sem -s
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Uso (`6. Tempos Verbais (Parte 2) - FGV.md`, p. 32):** expressa subjetividade, opinião pessoal, sugestão e situações possíveis, irreais, imaginárias ou desejáveis.
+- **Onde aparece (p. 32):**
+  - **`It + be + adjetivo` (+ `that`):** *It is essential that you use these years to teach your child*; *It is important that he **go** as soon as possible*.
+  - **`recommend` e `suggest` (+ `that`):** *The doctor recommends that the kid **eat** vegetables daily*; *I suggest that you concentrate while driving*.
+- **Forma:** <mark>verbo no infinitivo sem `to`, também na 3ª pessoa do singular</mark> (*he go*, e não *he goes*; p. 32).
+- **Negativa (p. 32):** `not` entre o sujeito e o verbo no infinitivo (*It's best that you **not be** at the airport*; *They recommended that she **not arrive** late again*).
+
+> [!tip]- Lupa — `he go` não é erro
+> **A ideia:** depois de *It is essential/important that...* e de *recommend/suggest that...*, o verbo fica na forma base para todas as pessoas.
+> **O passo a passo:** viu *It is + adjetivo + that* ou *recommend/suggest + that*? Então o verbo seguinte não leva `-s` nem `do/does`: *that the kid **eat***, *that she **not arrive***.
+> **O erro clássico:** "corrigir" *the kid eat* para *the kid eats* pela regra da 3ª pessoa do [[P1 - Língua Inglesa#Presente Simples (Simple Present): usos, 3ª pessoa (-s/-es/-ies), to be/there be e auxiliares do/does|Presente Simples]], ou montar a negativa com *doesn't* (*that she doesn't arrive*) em vez de `not` + base.
+
+- **Pontes:** [[05 - Tempos Verbais, Voz Passiva, Imperativo e Subjuntivo]] · [[P1 - Língua Inglesa#Presente Simples (Simple Present): usos, 3ª pessoa (-s/-es/-ies), to be/there be e auxiliares do/does]].
 
 ## Expressões idiomáticas
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]

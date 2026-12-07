@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: ""
 lote: "2"
-situacao: ainda errando
-volta_em: 2026-10-14
+situacao: acertou depois
+volta_em: 2026-12-09
 erros_heading: 7
 ---
 # art. 198, §4º e §5º: múltipla escolha, requisito inventado

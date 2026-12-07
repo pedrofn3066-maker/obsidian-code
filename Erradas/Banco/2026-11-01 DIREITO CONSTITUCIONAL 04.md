@@ -20,7 +20,7 @@ nivel: ""
 lote: "T2"
 situacao: dominado
 volta_em: 2026-11-15
-erros_heading: 4
+erros_heading: 5
 ---
 # lei orgânica: o interstício de dez dias é mínimo, não exato
 

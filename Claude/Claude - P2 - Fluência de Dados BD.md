@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 07/12
+
+> [!question]- 07/12/2026 · P2 - Fluência de Dados BD · no arquivo tradicional a estrutura fica embutida no programa; controle de concorrência é do SGBD (análise enxuta do lote R4 da /revisao)
+> **Explicação do Tutor:**
+> Pergunta sobre ==processamento de arquivos== pede o defeito: estrutura ==embutida no programa==, campo novo obriga a mudar a aplicação. ==SGBD==, independência de dados, abstração e transações ACID são o outro lado (banco de dados).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Arquivos | Banco de dados (SGBD) |
+> > | --- | --- | --- |
+> > | Estrutura | embutida no programa | no catálogo (autodescritiva) |
+> > | Mudou a estrutura | altera a aplicação | programa não muda (independência) |
+> > | Multiusuário | sem controle central | SGBD controla concorrência (ACID) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Fluência de Dados BD#- Conceitos Iniciais de Banco de Dados]] — MATERIAS/P2 - Fluência de Dados BD.md:89-91 e 99
+
 ### 04/12
 
 > [!question]- 04/12/2026 · P2 - Fluência de Dados BD · multivalorado = elipse de borda dupla (análise enxuta do lote P6 da /slot S5)

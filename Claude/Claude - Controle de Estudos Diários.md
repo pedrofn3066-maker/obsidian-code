@@ -17,6 +17,14 @@ tags:
 ### Dezembro 2026
 
 
+> [!calendar]- 📅 07/12/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P1 - Direito Constitucional|P1 - Direito Constitucional]]
+>   * **Assunto:** Município suplementa (art. 30, II); competência plena é dos Estados (art. 24, § 3º) (lote R3 da /revisao).
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Fluência de Dados BD|P2 - Fluência de Dados BD]]
+>   * **Assunto:** no arquivo tradicional a estrutura fica embutida no programa; controle de concorrência é do SGBD (lote R4 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Fluência de Dados BD (análise enxuta, com quadro).
+
 > [!calendar]- 📅 06/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Estatística|P1 - Estatística]]
 >   * **Assunto:** na Poisson, média e variância são ambas iguais a lambda (não 1/lambda) (lote R2 da /revisao).

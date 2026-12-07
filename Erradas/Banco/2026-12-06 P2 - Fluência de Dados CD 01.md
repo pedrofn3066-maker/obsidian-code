@@ -18,8 +18,8 @@ conf: "?"
 causa: "não sabia"
 nivel: "intermediário"
 lote: "R4"
-situacao: ainda errando
-volta_em: 2026-12-07
+situacao: acertou depois
+volta_em: 2026-12-09
 erros_heading: 5
 ---
 # Naive Bayes calcula P(atributo|classe) para cada atributo isoladamente (independência condicional) e escolhe a classe mais provável

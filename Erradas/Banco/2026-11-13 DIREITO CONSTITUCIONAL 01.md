@@ -18,9 +18,9 @@ conf: ""
 causa: ""
 nivel: "intermediário"
 lote: "2"
-situacao: dominado
-volta_em: 2026-11-22
-erros_heading: 4
+situacao: ainda errando
+volta_em: 2026-12-08
+erros_heading: 5
 ---
 # Município fora do art. 24, mas suplementa a lei federal e a estadual
 
