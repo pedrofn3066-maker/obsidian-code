@@ -2,7 +2,7 @@
 tipo: registro-decisoes
 concurso: RFB
 banca: FGV
-atualizado: 2026-12-05
+atualizado: 2026-12-07
 ---
 
 # Registro de Decisões — RFB
@@ -105,3 +105,11 @@ Log das decisões estruturais aprovadas para a organização do cofre na prepara
 2. **Conversão padronizada em lote:** os 37 PDFs (3.415 páginas, 0 páginas sem texto) foram convertidos via `inbox/RFB/_ferramentas/pdf_para_md.py` para `inbox/RFB/Contabilidade-Publica/md/` e `inbox/RFB/Portugues-Luccas/md/`, sem alterar originais.
 3. **Priorização por lacunas reais e padrão FGV:** em Contabilidade Pública, Notas 01 a 05 (`prioridade: alta`) cobrem a lacuna absoluta de `NBC TSP 30–33`, headings muito curtos em `P2 - CASP.md` (DVP, DMPL, Notas Explicativas e NBC TSPs esparsas) e o recorte contábil de PCO e LRF (com `P1 - Direito Financeiro` complementar fora da RFB). Em Língua Portuguesa, Notas 01 a 07 (`prioridade: alta`) fecham os headings quase vazios de Morfologia (5 linhas) e Pontuação (10 linhas), cobrem Variação Linguística (ausente na `P1`) e recalibram interpretação, semântica, reescrita, conectivos, regência e voz verbal para o padrão FGV (1.065 menções FGV nos 16 arquivos).
 4. **Ressalva de edição do MCASP registrada:** documentado no MOC e nas fichas afetadas que o PDF 2 cita o MCASP 11ª edição, enquanto os PDFs 3, 6, 12 e 13 citam o MCASP 9ª edição, exigindo conferência contra a tabela de vigência de `MATERIAS/P2 - CASP.md` durante o fichamento integral.
+
+## 2026-12-07 — Blocos FGV do QuestFlow em `Painel/Lacunas.md`
+
+1. **Blocos FGV adicionados:** levantamento no QuestFlow (REGULAR FISCAL 4.0) de 20 disciplinas com grupo FGV (5.869 questões, nenhum bloco feito), gravado como segundo bloco JSON "Dados do QuestFlow — banca FGV" em `Painel/Lacunas.md`. O primeiro bloco (FCC), o painel dataviewjs e o `PY/plano-dia.py` não foram alterados.
+2. **Link por disciplina:** o QuestFlow não filtra por banca na URL; cada linha traz o link estável da disciplina (`qf_discipline=ID`) e a FGV fica na sanfona. Links de bloco usam nonce e vencem, por isso não foram gravados.
+3. **Escolhas pragmáticas:** 193 e 194 entraram na lista FGV (o painel FCC mantém a 193 fora desde 05/12 e a 194 fora); Bloco VII da 193 ficou "(sem tema)". Reforma Tributária (135) e Adm Geral (1687) não têm grupo FGV.
+4. **Backup e diff:** `.vault-meta/Lacunas.md.bak-fgv-20261207` e `.vault-meta/Lacunas.md.diff-fgv-20261207`.
+5. **Bloco VII da 193:** confirmado sem tema e sem prioridade no QuestFlow; mantido "(sem tema)" e registrado em "Pendências do levantamento" do `Painel/Lacunas.md`. Item do QuestFlow marcado como concluído no [[Plano de ação RFB]].

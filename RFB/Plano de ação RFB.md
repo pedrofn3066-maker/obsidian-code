@@ -47,7 +47,7 @@ Fichas por disciplina (`status: fichado` / total em `RFB/<disciplina>/`): **43 d
 - Legislação Aduaneira: IN RFB 1.984/2020 e o limite de moeda da Lei 14.286/2021; origem não preferencial.
 - Direito Previdenciário (Nota 05): LC 187/2021, LC 211/2024 e Lei 11.457/2007 (a LC 238/2026 foi baixada em 06/12 no lote C da Nota 04; falta levá-la ao `###` do MEI/Simples, que ainda diz "um só" empregado).
 
-**Fora da absorção:** QuestFlow filtrado por FGV, repartição do `/simulado` no formato RFB (quando o edital sair) e provas FGV fiscais anteriores para o banco (Fase 2).
+**Fora da absorção:** repartição do `/simulado` no formato RFB (quando o edital sair) e provas FGV fiscais anteriores para o banco (Fase 2).
 
 ## Fase 1: estrutura (05/12/2026)
 
@@ -84,7 +84,7 @@ Fichas por disciplina (`status: fichado` / total em `RFB/<disciplina>/`): **43 d
 - [x] Conferir e gravar [[Inteligência FGV]] a partir do rascunho em `inbox/RFB/` (quantidades e anuladas conferidas no PDF) ✅ 2026-12-05
 - [x] Absorver as provas de 2023 em `Questoes/Provas/` pelo `/absorver-provas` (sem o PDF de resultado, que tem dados pessoais dos candidatos): `FGV 2023 - RFB - Auditor-Fiscal (Gerais)` e `(Específicos)`, 140 questões, marcas nas matérias e cruzamento com as Erradas ✅ 2026-12-05
 - [x] `PY/plano-dia.py`: `BANCA_ALVO = "FGV"`, grade "RFB" por data e incidência por banca; `00 INÍCIO` lendo a grade RFB ✅ 2026-12-05
-- [ ] QuestFlow: blocos FGV em `Painel/Lacunas.md` (falta o link do QuestFlow filtrado por FGV)
+- [x] QuestFlow: blocos FGV em `Painel/Lacunas.md` (20 disciplinas, 5.869 questões; link por disciplina, pois o QuestFlow não filtra por banca na URL; Bloco VII da 193 sem tema no QuestFlow) ✅ 2026-12-07
 - [x] Skills na régua FGV (`_shared/banca-alvo.md`, 14 skills) e scripts com `PY/banca_alvo.py` (plano-dia, aula-registrar, banco-questoes, simulado-banco) ✅ 2026-12-05
 - [ ] `/simulado`: repartição de matérias pelo formato RFB (hoje CE 2026), quando o edital sair
 - [ ] Provas FGV fiscais anteriores (SEFAZ-MG 2023, SEFAZ-AM 2022, SEFAZ-ES 2021 e outras) para o banco

@@ -4,7 +4,7 @@ tipo: painel
 
 # Lacunas
 
-Onde estão as lacunas por bloco do QuestFlow (REGULAR FISCAL 4.0, banca FCC): o que você errou ou acertou com dúvida, dividido pelo total do bloco. Lê os contadores (`acertos_seguros`, `acertos_duvida`, `erros_desconhecimento`, `erros_desatencao`, `erros_confianca`) das notas de `Questoes/Diario` (ver [[Questoes/LEIA-ME|LEIA-ME]]). Nota sem nenhum contador maior que zero fica de fora, para caderno antigo não aparecer com lacuna 0%. **Não edite os números à mão:** se algo parecer errado, confira o frontmatter da nota de origem.
+Onde estão as lacunas por bloco do QuestFlow (REGULAR FISCAL 4.0, banca FCC; os blocos da banca FGV, com link por disciplina, estão em [[#Dados do QuestFlow — banca FGV]]): o que você errou ou acertou com dúvida, dividido pelo total do bloco. Lê os contadores (`acertos_seguros`, `acertos_duvida`, `erros_desconhecimento`, `erros_desatencao`, `erros_confianca`) das notas de `Questoes/Diario` (ver [[Questoes/LEIA-ME|LEIA-ME]]). Nota sem nenhum contador maior que zero fica de fora, para caderno antigo não aparecer com lacuna 0%. **Não edite os números à mão:** se algo parecer errado, confira o frontmatter da nota de origem.
 
 A disciplina do QuestFlow de cada nota sai do `materia` (tabela de equivalência em [[#Dados do QuestFlow]]). Só `Contabilidade Avançada e de Custos` é ambígua (disciplinas 136 e 192): nela, preencha `disciplina_qf` na nota. Para limitar o painel a algumas disciplinas, troque `"ativas": "todas"` por uma lista de nomes. O `PY/plano-dia.py` lê o mesmo bloco de dados para mostrar até 3 linhas no [[Plano do dia]]: mantenha-o como JSON válido.
 
@@ -111,6 +111,7 @@ Não se calcula aqui: a revisão do dia mora em [[Revisar hoje]] (lê a [[Fila d
 - **Reforma Tributária (135):** títulos dos blocos não lidos; a disciplina entra sem blocos até a nova leitura.
 - **Divisões 1 para N (só afetam o caderno de erros e a nota de `MATERIAS/`, não este painel):** 136 Contabilidade Geral e Avançada, 138 Fluência de Dados, 286 Economia. Propostas no campo `pendente` de cada uma.
 - **Sem par no QuestFlow:** Administração e Governança Pública, Administração Geral (material sem blocos). Ficam só no Diario. A 193 (Legislação Tributária Estadual) saiu em 05/12/2026, com o arquivamento do RS. A 194 (Legislação Tributária Municipal) ficou de fora: não há matéria equivalente no cofre.
+- **Bloco VII da 193 (FGV):** QuestFlow sem tema e sem prioridade; o caderno do TEC ("Legislação Tributária Estadual - Bloco VII - FGV (Fiscal 4.0)") mostra só 6 questões (5 de Legislação Tributária Federal, 1 de Direito Econômico), o que não confirma tema. Fica "(sem tema)"; conferir quando o QuestFlow atualizar.
 - **Finanças Públicas (P2):** o Diario tem cadernos com esse `materia`, mas o levantamento deixou em dúvida se vão para a 289 (AFO) ou a 286 (Economia). Até decidir, a nota precisa de `disciplina_qf`.
 
 ## Dados do QuestFlow
@@ -315,6 +316,255 @@ Levantamento de 01/12/2026 no QuestFlow (só banca FCC). Cada bloco é `[bloco, 
       ["VI", "Demonstrações Contábeis no Setor Público, parte 2", "baixa", 40],
       ["VII", "Demonstrações Contábeis no Setor Público, parte 3", "media", 40],
       ["VIII", "NBC TSP 34, Custos no Setor Público", "media", 15]
+    ]}
+  ]
+}
+```
+
+## Dados do QuestFlow — banca FGV
+
+Levantamento de 07/12/2026 no QuestFlow (REGULAR FISCAL 4.0, só banca FGV, nenhum bloco feito ainda). Mesmo formato do bloco FCC acima: `[bloco, tema, prioridade, questões]`. Este segundo bloco JSON é lido só por quem o procura pelo título; o painel e o `PY/plano-dia.py` continuam lendo o primeiro. O QuestFlow não tem filtro por banca na URL: o link abre a disciplina e a FGV fica na sanfona "FGV" (em Contabilidade Geral, Auditoria e Fluência de Dados o rótulo é "BANCA FGV"). Reforma Tributária (135) e Adm Geral (1687) não têm grupo FGV. Tema do Bloco VII da 193 vem em branco no QuestFlow.
+
+| Disciplina | Blocos | Questões | Link (aba FGV) |
+|---|---|---|---|
+| Português (131) | 10 | 400 | [abrir](https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=131&qf_last_discipline=131&qf_view=questions) |
+| Direito Administrativo (132) | 10 | 400 | [abrir](https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=132&qf_last_discipline=132&qf_view=questions) |
+| Direito Tributário (133) | 12 | 435 | [abrir](https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=133&qf_last_discipline=133&qf_view=questions) |
+| Direito Constitucional (134) | 10 | 400 | [abrir](https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=134&qf_last_discipline=134&qf_view=questions) |
+| Contabilidade Geral e Avançada (136) | 12 | 405 | [abrir](https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=136&qf_last_discipline=136&qf_view=questions) |
+| Auditoria Fiscal (137) | 9 | 316 | [abrir](https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=137&qf_last_discipline=137&qf_view=questions) |
+| Fluência de Dados (138) | 10 | 400 | [abrir](https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=138&qf_last_discipline=138&qf_view=questions) |
+| Raciocínio Lógico-Matemático (188) | 8 | 210 | [abrir](https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=188&qf_last_discipline=188&qf_view=questions) |
+| Estatística (189) | 8 | 210 | [abrir](https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=189&qf_last_discipline=189&qf_view=questions) |
+| Direito Civil (190) | 8 | 320 | [abrir](https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=190&qf_last_discipline=190&qf_view=questions) |
+| Direito Penal (191) | 6 | 220 | [abrir](https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=191&qf_last_discipline=191&qf_view=questions) |
+| Contabilidade de Custos (192) | 6 | 170 | [abrir](https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=192&qf_last_discipline=192&qf_view=questions) |
+| Legislação Tributária Estadual (193) | 8 | 135 | [abrir](https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=193&qf_last_discipline=193&qf_view=questions) |
+| Legislação Tributária Municipal (194) | 6 | 113 | [abrir](https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=194&qf_last_discipline=194&qf_view=questions) |
+| Economia (286) | 10 | 400 | [abrir](https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=286&qf_last_discipline=286&qf_view=questions) |
+| Matemática Financeira (287) | 6 | 115 | [abrir](https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=287&qf_last_discipline=287&qf_view=questions) |
+| Direito Empresarial (288) | 6 | 210 | [abrir](https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=288&qf_last_discipline=288&qf_view=questions) |
+| Direito Financeiro (AFO) (289) | 8 | 320 | [abrir](https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=289&qf_last_discipline=289&qf_view=questions) |
+| Tecnologia da Informação (290) | 10 | 385 | [abrir](https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=290&qf_last_discipline=290&qf_view=questions) |
+| Contabilidade Pública (291) | 8 | 305 | [abrir](https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=291&qf_last_discipline=291&qf_view=questions) |
+
+Total: 20 disciplinas, 5869 questões.
+
+```json
+{
+  "banca": "FGV",
+  "levantado_em": "2026-12-07",
+  "disciplinas": [
+    {"id": 131, "nome": "Português", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=131&qf_last_discipline=131&qf_view=questions", "blocos": [
+      ["I","Ortografia, Classes de Palavras 1 e Colocação Pronominal","media",40],
+      ["II","Classes de Palavras 3 e Estrutura e Formação de Palavras","media",40],
+      ["III","Semântica","media",40],
+      ["IV","Sintaxe","media",40],
+      ["V","Pontuação, Regência e Crase","media",40],
+      ["VI","Concordância e Vozes Verbais","media",40],
+      ["VII","Coerência, Coesão, Clareza e Correção","alta",40],
+      ["VIII","Reescrita de Frases","alta",40],
+      ["IX","Linguagem e Tipologia Textual","alta",40],
+      ["X","Interpretação de Textos","alta",40]
+    ]},
+    {"id": 132, "nome": "Direito Administrativo", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=132&qf_last_discipline=132&qf_view=questions", "blocos": [
+      ["I","Organização Administrativa e Regime Jurídico","media",40],
+      ["II","Atos e Poderes Administrativos","alta",40],
+      ["III","Responsabilidade Civil e Controle","baixa",40],
+      ["IV","Servidores Públicos e Processo Administrativo","alta",40],
+      ["V","Serviços Públicos e 3º Setor","alta",40],
+      ["VI","Licitações","alta",40],
+      ["VII","Contratos Administrativos","media",40],
+      ["VIII","Improbidade e Anticorrupção","alta",40],
+      ["IX","LGPD e LAI","alta",40],
+      ["X","Jurisprudência","alta",40]
+    ]},
+    {"id": 133, "nome": "Direito Tributário", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=133&qf_last_discipline=133&qf_view=questions", "blocos": [
+      ["I","Introdução e Tributos","alta",40],
+      ["II","Limitações Constitucionais ao Poder de Tributar","alta",40],
+      ["III","Competência Tributária e Repartição de Receitas","media",40],
+      ["IV","Legislação Tributária e Obrigação Tributária","alta",40],
+      ["V","Sujeição Passiva e Responsabilidade Tributária","alta",40],
+      ["VI","Crédito Tributário: Lançamento e Suspensão","alta",40],
+      ["VII","Extinção e Exclusão do Crédito Tributário","alta",40],
+      ["VIII","Garantias, Privilégios e Administração Tributária","media",40],
+      ["IX","Impostos Federais","baixa",20],
+      ["X","Impostos Estaduais","media",30],
+      ["XI","Impostos Municipais","baixa",25],
+      ["XII","Jurisprudência Tributária","alta",40]
+    ]},
+    {"id": 134, "nome": "Direito Constitucional", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=134&qf_last_discipline=134&qf_view=questions", "blocos": [
+      ["I","Direitos Fundamentais e Remédios Constitucionais","alta",40],
+      ["II","Direitos Sociais, Nacionalidade e Direitos Políticos","media",40],
+      ["III","Organização do Estado e Administração Pública","alta",40],
+      ["IV","Poder Legislativo","media",40],
+      ["V","Processo Legislativo e Poder Executivo","alta",40],
+      ["VI","Poder Judiciário e Funções Essenciais à Justiça","alta",40],
+      ["VII","Sistema Tributário Nacional","media",40],
+      ["VIII","Controle de Constitucionalidade","alta",40],
+      ["IX","Eficácia das Normas e Poder Constituinte","baixa",40],
+      ["X","Jurisprudência Constitucional","alta",40]
+    ]},
+    {"id": 136, "nome": "Contabilidade Geral e Avançada", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=136&qf_last_discipline=136&qf_view=questions", "blocos": [
+      ["I","Base Conceitual, CPC 00, Escrituração e Regimes Contábeis","alta",35],
+      ["II","Estoques","media",30],
+      ["III","Disponibilidades, Imobilizado, Intangível e PCLD","alta",35],
+      ["IV","Depreciação, Amortização e Impairment","alta",30],
+      ["V","Investimentos, MEP, Instrumentos Financeiros, Goodwill","alta",35],
+      ["VI","Passivo Exigível e CPC 25","alta",35],
+      ["VII","Patrimônio Líquido","baixa",30],
+      ["VIII","Elaboração das Demonstrações, BP e DRE","alta",35],
+      ["IX","DLPA, DMPL, DRA, Notas Explicativas","media",35],
+      ["X","DFC e DVA","alta",35],
+      ["XI","CPC 02, CPC 06 e CPC 07","media",35],
+      ["XII","CPC 12, CPC 23, CPC 46 e CPC 47","alta",35]
+    ]},
+    {"id": 137, "nome": "Auditoria Fiscal", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=137&qf_last_discipline=137&qf_view=questions", "blocos": [
+      ["I","Normas do Auditor Independente e Planejamento","alta",35],
+      ["II","Materialidade, Relevância, Risco e Fraude e Erro","alta",35],
+      ["III","Evidência, Testes e Procedimentos","alta",40],
+      ["IV","Amostragem","alta",35],
+      ["V","Documentação e Relatórios","media",40],
+      ["VI","Auditoria Interna","alta",35],
+      ["VII","Testes em Áreas Específicas das Demonstrações","alta",30],
+      ["VIII","Tópicos de Auditoria Fiscal (NFe e EFD)","media",36],
+      ["Extra","Contingências, Partes Relacionadas, Eventos Subsequentes, Uso de Outros Profissionais","baixa",30]
+    ]},
+    {"id": 138, "nome": "Fluência de Dados", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=138&qf_last_discipline=138&qf_view=questions", "blocos": [
+      ["I","Ciência de Dados e Governança","media",40],
+      ["II","Modelagem, Modelo Relacional e SGBD","alta",40],
+      ["III","Linguagem SQL","alta",40],
+      ["IV","BI e Data Warehouse","alta",40],
+      ["V","NoSQL e Ferramentas de Análise de Dados","media",40],
+      ["VI","Data Mining e Big Data","alta",40],
+      ["VII","Inteligência Artificial","alta",40],
+      ["VIII","Machine Learning","alta",40],
+      ["IX","Python e Linguagem R","baixa",40],
+      ["X","Segurança da Informação e LGPD","alta",40]
+    ]},
+    {"id": 188, "nome": "Raciocínio Lógico-Matemático", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=188&qf_last_discipline=188&qf_view=questions", "blocos": [
+      ["I","Tabelas Verdade, Tautologia, Contradição e Contingência, Equivalências Lógicas","alta",25],
+      ["II","Argumentos, Métodos Decorrentes da Tabela Verdade, Diagramas Lógicos","media",30],
+      ["III","Raciocínio Crítico e Outras Questões de Lógica de Argumentação","alta",15],
+      ["IV","Associação de Informações, Exercícios de Verdade/Mentira","alta",30],
+      ["V","Sequências de Números, Figuras, Letras e Palavras, Orientação no Plano, no Espaço e no Tempo","alta",30],
+      ["VI","Conjuntos, Números Inteiros, Racionais e Reais e suas Operações","media",30],
+      ["VII","Grandezas Proporcionais, Regra de Três, Porcentagem","alta",25],
+      ["VIII","Raciocínio Lógico em Problemas Aritméticos, Geométricos e Matriciais","media",25]
+    ]},
+    {"id": 189, "nome": "Estatística", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=189&qf_last_discipline=189&qf_view=questions", "blocos": [
+      ["I","Conceitos Iniciais e Medidas de Posição","alta",30],
+      ["II","Medidas de Dispersão, Assimetria e outros","media",25],
+      ["III","Análise Combinatória e Probabilidade","alta",30],
+      ["IV","Distribuições Discretas","media",25],
+      ["V","Distribuições Contínuas","media",25],
+      ["VI","Amostragem e Intervalos de Confiança","alta",25],
+      ["VII","Testes de Hipóteses","media",25],
+      ["VIII","Correlação e Regressão Linear","alta",25]
+    ]},
+    {"id": 190, "nome": "Direito Civil", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=190&qf_last_discipline=190&qf_view=questions", "blocos": [
+      ["I","Pessoas Naturais e Pessoas Jurídicas","alta",40],
+      ["II","Negócio Jurídico, Prescrição e Decadência","alta",40],
+      ["III","Bens e Responsabilidade Civil","media",40],
+      ["IV","Direito das Obrigações","media",40],
+      ["V","Contratos em Geral e Contratos em Espécie","alta",40],
+      ["VI","Direito das Coisas (Posse e Propriedade)","media",40],
+      ["VII","Direito de Família e Direito das Sucessões","alta",40],
+      ["VIII","LINDB","alta",40]
+    ]},
+    {"id": 191, "nome": "Direito Penal", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=191&qf_last_discipline=191&qf_view=questions", "blocos": [
+      ["I","Crimes contra a Administração Pública - Parte 1","alta",40],
+      ["II","Crimes contra a Administração Pública - Parte 2","media",40],
+      ["III","Crimes contra a Ordem Tributária (Lei 8.137/90) e Abuso de Autoridade (Lei 13.869/19)","alta",30],
+      ["IV","Crimes contra a Fé Pública e contra as Finanças Públicas","alta",40],
+      ["V","Princípios e Aplicação da Lei Penal","media",35],
+      ["VI","Teoria do Crime","alta",35]
+    ]},
+    {"id": 192, "nome": "Contabilidade de Custos", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=192&qf_last_discipline=192&qf_view=questions", "blocos": [
+      ["I","Definições e Classificação de Custos","alta",40],
+      ["II","Custeio por Absorção, Departamentalização e Equivalente de Produção","alta",30],
+      ["III","Materiais Diretos, Custeio Variável e Margem de Contribuição","alta",30],
+      ["IV","Ponto de Equilíbrio e Margem de Segurança","alta",30],
+      ["V","Custeio ABC, RKW e Tópicos Mesclados de Custos para Decisão","media",10],
+      ["VI","Alavancagem, Custo Padrão e Comparação entre Sistemas","media",30]
+    ]},
+    {"id": 193, "nome": "Legislação Tributária Estadual", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=193&qf_last_discipline=193&qf_view=questions", "blocos": [
+      ["I","IPVA - Imposto sobre Veículos Automotores","media",12],
+      ["II","ITCMD - Imposto sobre Transmissão Causa Mortis e Doação","alta",14],
+      ["III","ICMS - Imposto sobre Circulação de Mercadorias e Serviços","alta",22],
+      ["IV","Lei Complementar nº 87/1996 - Lei Kandir","alta",19],
+      ["V","Lei Complementar nº 87/1996 - Lei Kandir","alta",6],
+      ["VI","Lei Complementar nº 87/1996 - Lei Kandir","alta",7],
+      ["VII","(sem tema)","",15],
+      ["VIII","Lei Complementar nº 123/2006 - Simples Nacional","alta",40]
+    ]},
+    {"id": 194, "nome": "Legislação Tributária Municipal", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=194&qf_last_discipline=194&qf_view=questions", "blocos": [
+      ["I","IPTU (CF/1988)","alta",20],
+      ["II","ITBI (CF/1988)","alta",20],
+      ["III","ISS (CF/1988)","alta",5],
+      ["IV","Lei Complementar nº 116/2003 (ISS)","alta",15],
+      ["V","Lei Complementar nº 116/2003 (ISS)","alta",13],
+      ["VI","Lei Complementar nº 123/2006 (Simples Nacional)","alta",40]
+    ]},
+    {"id": 286, "nome": "Economia", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=286&qf_last_discipline=286&qf_view=questions", "blocos": [
+      ["I","Conceitos Básicos, Demanda e Oferta, Elasticidades","alta",40],
+      ["II","Teoria do Consumidor e Produção","media",40],
+      ["III","Custos e Estruturas de Mercado","alta",40],
+      ["IV","Eficiência Econômica e Falhas de Mercado","media",40],
+      ["V","Bem-Estar e Funções do Governo, Dívida Pública, NFSP e Tipos de Déficit Público e Federalismo Fiscal","alta",40],
+      ["VI","Tributação e Incidência Tributária, Impacto da Carga Tributária sobre a Economia","alta",40],
+      ["VII","Contas Nacionais e Balanço de Pagamentos","alta",40],
+      ["VIII","Política Fiscal e Política Monetária, Moeda","media",40],
+      ["IX","Economia Clássica, Modelo Keynesiano e Modelo IS-LM","media",40],
+      ["X","Inflação e Regimes Cambiais","baixa",40]
+    ]},
+    {"id": 287, "nome": "Matemática Financeira", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=287&qf_last_discipline=287&qf_view=questions", "blocos": [
+      ["I","Juros Simples, Inflação, Juros Reais e Aparentes","media",20],
+      ["II","Juros Compostos, Taxas Efetivas/Nominais/Equivalentes e Comparação entre Juros Simples e Compostos","alta",20],
+      ["III","Equivalência de Capitais e Capitalização Contínua","baixa",15],
+      ["IV","Descontos Simples e Compostos, Racional e Comercial","alta",20],
+      ["V","Amortizações: SAC, Price, Sistema Misto e outras questões","alta",20],
+      ["VI","Análise de Investimentos: VPL, TIR/TMA, Payback e outras questões","media",20]
+    ]},
+    {"id": 288, "nome": "Direito Empresarial", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=288&qf_last_discipline=288&qf_view=questions", "blocos": [
+      ["I","Teoria da Empresa, Empresário e Registro de Empresas","alta",40],
+      ["II","Direito Societário, Classificação das Sociedades, Nome Empresarial, Sociedades Não Personificadas, Sociedade em Nome Coletivo, Sociedade Cooperativa","media",30],
+      ["III","Sociedade Simples e Sociedade Limitada","baixa",30],
+      ["IV","Sociedade Anônima e Operações Societárias","alta",40],
+      ["V","Falência e Recuperação Judicial e Extrajudicial","alta",40],
+      ["VI","Títulos de Crédito","baixa",30]
+    ]},
+    {"id": 289, "nome": "Direito Financeiro (AFO)", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=289&qf_last_discipline=289&qf_view=questions", "blocos": [
+      ["I","Introdução à AFO, Orçamento Público, Classificações e Princípios Orçamentários","alta",40],
+      ["II","Instrumentos Orçamentários (PPA, LDO e LOA)","alta",40],
+      ["III","Créditos Adicionais, Ciclo Orçamentário e Processo Orçamentário","baixa",40],
+      ["IV","Receita Pública","alta",40],
+      ["V","Classificação da Despesa e Estágios da Despesa Pública","media",40],
+      ["VI","Dívida Pública, Despesas de Exercícios Anteriores e Suprimento de Fundos","media",40],
+      ["VII","LRF: Disposições Preliminares, Planejamento, Receita e Despesa","alta",40],
+      ["VIII","LRF: Transferências Voluntárias, Destinação de Recursos ao Setor Privado, Dívida Pública e Endividamento, Gestão Patrimonial e Transparência, Controle e Fiscalização","alta",40]
+    ]},
+    {"id": 290, "nome": "Tecnologia da Informação", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=290&qf_last_discipline=290&qf_view=questions", "blocos": [
+      ["I","Conceitos de Governança de TI e Planejamento Estratégico de TI","alta",40],
+      ["II","Gerenciamento de Processos de Negócio, BPM, BPMN","media",40],
+      ["III","PMBOK","alta",40],
+      ["IV","COBIT 2019","media",40],
+      ["V","ITIL 4","media",40],
+      ["VI","CMMI 3.0 e MPS.BR 2023","baixa",25],
+      ["VII","Metodologias de Desenvolvimento","alta",40],
+      ["VIII","UML e Engenharia de Requisitos","baixa",40],
+      ["IX","Testes de Software e Análise de Pontos de Função (APF)","baixa",40],
+      ["X","Segurança da Informação","alta",40]
+    ]},
+    {"id": 291, "nome": "Contabilidade Pública", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=291&qf_last_discipline=291&qf_view=questions", "blocos": [
+      ["I","Introdução à Contabilidade Aplicada ao Setor Público","alta",40],
+      ["II","Aspectos Patrimoniais da Contabilidade Pública - Parte 01","alta",40],
+      ["III","Aspectos Patrimoniais da Contabilidade Pública - Parte 02","alta",40],
+      ["IV","Plano de Contas (PCASP)","baixa",30],
+      ["V","Demonstrações Contábeis Aplicadas ao Setor Público - Parte 01","media",40],
+      ["VI","Demonstrações Contábeis Aplicadas ao Setor Público - Parte 02","baixa",40],
+      ["VII","Demonstrações Contábeis Aplicadas ao Setor Público - Parte 03","media",40],
+      ["VIII","NBC TSP 34 - Custos no Setor Público","media",35]
     ]}
   ]
 }
