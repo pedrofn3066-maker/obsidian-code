@@ -232,8 +232,13 @@ A aplicação prática da ciência contábil realiza-se por meio de quatro técn
 ---
 
 ### Estrutura conceitual, princípios e regimes (CPC 00);
-- [x] status [dom:: 1] [peso:: 2] [prova:: 2] ✅ 2026-09-14
+- [x] status [dom:: 1] [peso:: 2] [prova:: 3] ✅ 2026-09-14
 resumo tec: (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/3855)
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q1 (gab. D · oficial)
+> **Trecho usado:** "⚠️ Relatórios para fins gerais NÃO apresentam o valor da entidade (item 1.7): relatórios financeiros não têm o objetivo de mensurar o valor de mercado…"
+> **Como cobrou:** literalidade — Relatório para fins gerais: informação a subconjunto; a certa é "(D) Incluem informações adicionais que são úteis a um subconjunto específico de principais usuários."
+> **Lastro:** PDF p. 3 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q1]]
 
 A **Estrutura Conceitual para Relatório Financeiro (CPC 00 R2 / NBC TG Estrutura Conceitual)** estabelece a base teórica e conceitual que norteia a elaboração e a apresentação das demonstrações contábeis destinadas a usuários externos.
 
@@ -1460,8 +1465,18 @@ A doutrina contábil desenvolveu diferentes correntes teóricas para explicar o 
 > **Lastro:** PDF p. 17 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q135]]
 
 ### - Ajuste a Valor Presente (CPC 12); e
-- [x] status [dom:: 2] [peso:: 3] [prova:: 5] ✅ 2026-09-14
+- [x] status [dom:: 2] [peso:: 3] [prova:: 7] ✅ 2026-09-14
 resumo tec: (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/3845)
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q67 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Compra a prazo com juros embutidos; a certa é "(A) D – móveis e utensílios: R$ 10.000. D – despesas financeiras a apropriar: R$ 2.000. C – contas a pagar: R$ 12.000."
+> **Lastro:** PDF p. 17 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q67]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q13 (gab. C · oficial)
+> **Trecho usado:** "🚨 A Taxa de Desconto deve ser Bruta de Tributos (item 26): a taxa aplicada para desconto dos fluxos de caixa DEVE SER expressa ANTES…"
+> **Como cobrou:** troca de termo — Taxa de desconto do AVP; a certa é "(C) É calculada antes dos tributos sobre os lucros."
+> **Lastro:** PDF p. 5 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q13]]
 
 O **CPC 12 (NBC TG 12)** estabelece os requisitos para a mensuração do **Ajuste a Valor Presente (AVP)** de ativos e passivos no reconhecimento inicial ou em mensurações subsequentes (CPC 12 LDI SEFAZ-RS, p. 3-28).
 
@@ -1646,7 +1661,12 @@ Venda de mercadorias por R$ 100.000 em duas parcelas: 5% a receber em 60 dias (c
 > - [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado do Exercício;|CPC 26 / DRE]]: segregação transparente entre a receita bruta de vendas (operacional) e as receitas e despesas financeiras apropriadas no exercício.
 
 ### - Mensuração a Valor Justo (CPC 46)
-- [x] status [dom:: 1] [peso:: 3] ✅ 2026-09-14
+- [x] status [dom:: 1] [peso:: 3] [prova:: 1] ✅ 2026-09-14
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q15 (gab. C · oficial)
+> **Trecho usado:** "Na ausência de mercado principal, no Mercado Mais Vantajoso para o ativo ou passivo."
+> **Como cobrou:** literalidade — Mercado principal ou mais vantajoso; a certa é "(C) no mercado mais vantajoso para o ativo."
+> **Lastro:** PDF p. 5 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q15]]
 
 O **CPC 46 (NBC TG 46 / IFRS 13)** estabelece uma estrutura única e abrangente para a mensuração do valor justo e define as divulgações exigidas nas demonstrações contábeis.
 
@@ -1849,7 +1869,7 @@ O valor justo atua como base obrigatória ou facultativa em múltiplos pronuncia
 > - [[ERRO CONTABILIDADE GERAL]]: erros recorrentes ao deduzir custos de transação do valor justo ou confundir Nível 1 com Nível 2.
 
 ### - Políticas, erros e estimativas contábeis (CPC 23);
-- [x] status [dom:: 2] [peso:: 3] [prova:: 5] ✅ 2026-11-03
+- [x] status [dom:: 2] [peso:: 3] [prova:: 6] ✅ 2026-11-03
 
 Objetivo do CPC 23: melhorar relevância e confiabilidade das demonstrações e permitir **comparabilidade** ao longo do tempo e com outras entidades.
 
@@ -1907,8 +1927,28 @@ Quando for impraticável determinar o efeito em períodos anteriores, aplica-se 
 > **Como cobrou:** rol/lista fechada — a certa diz: "I, II, III e IV."
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q64]]
 
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q9 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Mudança de política e erro: onde registrar; a certa é "(D) Demonstração das Mutações do Patrimônio Líquido e Demonstração das Mutações do Patrimônio Líquido."
+> **Lastro:** PDF p. 4 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q9]]
+
+> [!tip]- Lupa de prova: Mudança de política e erro vão para a DMPL
+> **O padrão:** A FGV junta numa questão uma mudança de critério de estoque e uma correção de erro e pergunta onde cada efeito é registrado. (padrão de 1 prova FGV estadual, não confirmado)
+> **A armadilha:** Mandar um dos efeitos para a DRE, que é o tratamento da mudança de estimativa.
+> **Como resolver:** Política e erro: retrospectivos, ajuste em lucros acumulados (DMPL); estimativa: prospectiva, no resultado.
+
 ### - Receita com Contrato com Cliente (CPC 47)
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q64 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Receita do agente × do principal; a certa é "(C) R$20.000 e R$80.000."
+> **Lastro:** PDF p. 16 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q64]]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q68 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Receita de incorporação imobiliária ao longo do tempo; a certa é "(D) R$ 360.000."
+> **Lastro:** PDF p. 17 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q68]]
 
 **Conceito e Princípio Básico (CPC 47, itens 1 e 2).** O objetivo do CPC 47 (IFRS 15) é estabelecer os princípios para apresentação de informações úteis sobre a natureza, o valor, a época e a incerteza de receitas e fluxos de caixa provenientes de contratos com clientes.
 
@@ -2508,7 +2548,22 @@ Quando não for possível estimar o valor recuperável para um ativo individualm
 
 
 ### - Instrumentos Financeiros (CPC 48);
-- [x] status [dom:: 1] [peso:: 3] [prova:: 2] ✅ 2026-11-11
+- [x] status [dom:: 1] [peso:: 3] [prova:: 4] ✅ 2026-11-11
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q71 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — Valor justo de instrumentos financeiros (Lei 6.404); a certa é "(B) o valor que pode se obter em um mercado ativo, decorrente de transação não compulsória realizada entre partes independentes."
+> **Lastro:** PDF p. 18 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q71]]
+
+> [!tip]- Lupa de prova: Valor justo na Lei 6.404
+> **O padrão:** A FGV cobra as definições de valor justo do art. 183, § 1º. (padrão de 1 prova FGV estadual, não confirmado)
+> **A armadilha:** As outras definições do mesmo parágrafo (reposição, valor líquido de realização).
+> **Como resolver:** Para instrumento financeiro: mercado ativo, transação não compulsória entre partes independentes.
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q7 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — Aplicações financeiras a valor justo; a certa é "(A) são aplicações destinadas à negociação ou disponíveis para venda."
+> **Lastro:** PDF p. 4 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q7]]
 
 O **CPC 48 (NBC TG 48 / IFRS 9)** estabelece os princípios para a classificação, mensuração, reconhecimento e desreconhecimento de ativos e passivos financeiros. Substituiu o revogado CPC 38 a partir de 01/01/2018, superando a antiga lógica baseada na "intenção subjetiva da administração" e adotando **dois testes objetivos e cumulativos**: o **Modelo de Negócios da Entidade** e o **Teste de Fluxo de Caixa Contratual (SPPI)** `(CPC 48, p. 3–7)`.
 
@@ -2866,8 +2921,18 @@ Na Lei 6.404/1976 com as alterações da Lei 11.638/2007, a **reavaliação espo
 Depreciação do imobilizado: [[#- Depreciação, Amortização e Exaustão;|seção própria]]. Impairment: [[#- Redução ao Valor Recuperável (CPC 01);|CPC 01]]. Custos de empréstimos: CPC 20.
 
 ### - Intangível (CPC 04);
-- [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/4715)
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q70 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — Ativo intangível na Lei 6.404; a certa é "(B) Direitos que tenham por objeto bens incorpóreos destinados à manutenção da companhia ou exercidos com essa finalidade, inclusive o fundo de comércio adquirido."
+> **Lastro:** PDF p. 17 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q70]]
+
+> [!tip]- Lupa de prova: Intangível na Lei 6.404
+> **O padrão:** A FGV pede a definição legal do intangível (art. 179, VI). (padrão de 1 prova FGV estadual, não confirmado)
+> **A armadilha:** As definições do antigo ativo diferido e do imobilizado, quase iguais à certa.
+> **Como resolver:** Intangível = bens incorpóreos destinados à manutenção da companhia, inclusive o fundo de comércio adquirido.
 
 Ativo **não monetário identificável e sem substância física**, mantido para uso na produção ou fornecimento de bens e serviços, para aluguel a terceiros ou para fins administrativos (Lei 6.404/76, art. 179, VI e CPC 04 (R1)). Subgrupo do Ativo Não Circulante criado pela Lei 11.638/2007 (que separou os bens corpóreos no Imobilizado e os incorpóreos no Intangível).
 
@@ -3329,7 +3394,12 @@ O tratamento contábil completo de provisões, passivos contingentes, ativos con
 👉 [[#- Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)|Provisões, Passivos e Ativos Contingentes (CPC 25)]].
 
 ## - Tributos sobre Lucro (CPC 32); e
-- [ ] status [dom:: 2] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q4 (gab. E · oficial)
+> **Trecho usado:** "Um ativo fiscal diferido deve ser reconhecido para o registro de prejuízos fiscais não utilizados e créditos fiscais não utilizados na medida em que seja…"
+> **Como cobrou:** cálculo — Lucro líquido com prejuízo fiscal e provisão; a certa é "(E) R$99.000."
+> **Lastro:** PDF p. 3 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q4]]
 
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/4723)
 
@@ -4040,7 +4110,12 @@ Ambas seguem o mesmo mecanismo: a parcela do lucro vinda de **doações/subvenç
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q75]]
     
 ### - Reservas de Capital
-- [ ] status [dom:: 2] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q63 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** rol/lista fechada — Uso das reservas de capital; a certa é "(D) No resgate, reembolso ou compra de ações e na absorção de prejuízos, quando estes ultrapassarem as reservas de lucros."
+> **Lastro:** PDF p. 16 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q63]]
 
 Ao contrário das [[#- Reservas de Lucros\|Reservas de Lucros]], **não vêm do resultado** — são formadas por valores que **não transitam pela DRE**. As quatro espécies:
 
@@ -4193,8 +4268,13 @@ Conta **híbrida** do Patrimônio Líquido (pode ter saldo **devedor** ou **cred
 > [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado Abrangente (DRA); e|DRA]] — reflexo do AAP nos Outros Resultados Abrangentes; [[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);|Ativo Imobilizado]] — vedação à reavaliação espontânea e ICPC 10.
 
 ### - Ações em Tesouraria
-- [ ] status [dom:: 2] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/4733?indice=1&materia=4726)
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q8 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** lançamento — Ações em tesouraria com custo de transação; a certa é "(B) D- Ações em tesouraria: R$115.000; C- Caixa: R$115.000."
+> **Lastro:** PDF p. 4 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q8]]
 
 Conta **retificadora** do Patrimônio Líquido (apresenta saldo **devedor**), que representa as ações da própria companhia que foram adquiridas pela sociedade para custódia temporária, futura alienação ou cancelamento (art. 182, § 5º da Lei 6.404/76 e CPC 26).
 
@@ -4314,8 +4394,13 @@ Nível P2: em que ordem o resultado é reduzido até o lucro líquido e quem abs
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/4737?indice=1&materia=4726)
 
 ## - Operações com Receitas e Despesas Antecipadas
-- [ ] status [dom:: 2] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/4706?indice=1&materia=)
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q2 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Lucro de janeiro com PECLD, depreciação e aluguel; a certa é "(B) R$22.417."
+> **Lastro:** PDF p. 3 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q2]]
     
 ## - Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)
 - [ ] status [dom:: 3] [peso:: 3] [prova:: 4]
@@ -4556,6 +4641,11 @@ O Apêndice C do CPC 25 elenca situações práticas que são cobradas de forma 
 > **Trecho usado:** "Propriedade para Investimento (PPI, CPC 28) é imóvel mantido para auferir aluguel ou valorização de capital, não para uso próprio nem para venda no curso…"
 > **Como cobrou:** conceito — terreno para valorização; a certa é "(C) … deverá aplicar a avaliação a valor justo também ao novo ativo"
 > **Lastro:** PDF p. 22 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q78]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q3 (gab. D · oficial)
+> **Trecho usado:** "#### 4. Mensuração Subsequente: Método do Custo × Método do Valor Justo (CPC 28, itens 30 a 55)"
+> **Como cobrou:** conceito — Terreno para valorização; a certa é "(D) escolher entre o método do valor justo e o método do custo."
+> **Lastro:** PDF p. 3 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q3]]
 
 #### 1. Casos Típicos de Classificação: É PPI × Não é PPI
 
@@ -5173,7 +5263,12 @@ Combo de prova: (1) ativo da entidade no exterior — (2) moeda funcional de lá
 
 
 ## - Combinação de Negócios (CPC 15);
-- [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q12 (gab. C · oficial)
+> **Trecho usado:** "#### 4. Goodwill (Ágio por Rentabilidade Futura) e a Mensuração da PNC"
+> **Como cobrou:** cálculo — Goodwill na combinação de negócios; a certa é "(C) R$115.000."
+> **Lastro:** PDF p. 5 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q12]]
 
 **Conceito (CPC 15, item 3 c/c Apêndice A).** Combinação de negócios é uma operação ou outro evento por meio do qual um **adquirente obtém o controle de um ou mais negócios**, independentemente da forma jurídica da transação (incorporação, fusão, cisão, compra de ações ou aquisição direta de ativos e passivos líquidos).
 
@@ -5562,9 +5657,19 @@ $$\text{Lucro Não Realizado (LNR)} = \text{Lucro Bruto da Operação Intercompa
 > - [[#- Combinação de Negócios (CPC 15);|Combinação de Negócios (CPC 15)]]: mensuração do valor justo dos ativos líquidos adquiridos, mais-valia e goodwill na data da aquisição do controle.
 
 ## - Investimentos MEP (CPC 18);
-- [x] status [dom:: 3] [peso:: 3] ✅ 2026-09-17
+- [x] status [dom:: 3] [peso:: 3] [prova:: 1] ✅ 2026-09-17
 - Resumo Tec
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/674). 
+
+> [!warning]- Gabarito × nota
+> **Gabarito:** FGV 2022 · SEFAZ-AM (Prova II) · Q10, gab. B (oficial, definitivo): "(B) R$19.200."
+> **Nota:** a tabela de vendas downstream × upstream manda ratear o lucro não realizado das vendas ascendentes pela participação (R$19.840 neste caso).
+> **Pendência:** conferir no CPC 18 e na ICPC 09 qual eliminação vale no balanço individual da investidora; a questão fica fora do simulado. · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q10]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q11 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** caso concreto — Resultado da compradora na venda entre coligadas; a certa é "(A) Zero."
+> **Lastro:** PDF p. 5 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q11]]
 
 **Classificação (Art. 179, III, Lei 6.404/76)** — participações permanentes em outras sociedades, não classificáveis no ativo circulante e não destinadas à manutenção da atividade da companhia, entram no Ativo Não Circulante – Investimentos, avaliadas por MEP.
 
@@ -6020,8 +6125,23 @@ O montante dos JCP dedutível na apuração do Lucro Real e da base da CSLL não
 # Bloco E:
 
 ## - Apresentação das Demonstrações Contábeis (CPC 26);
-- [ ] status [dom:: 1] [peso:: 3] [prova:: 4]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 5]
 resumo tec: (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/3856)
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q65 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — Item não material nas demonstrações; a certa é "(C) agregado a outros itens, seja nas demonstrações contábeis, seja nas notas explicativas."
+> **Lastro:** PDF p. 16 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q65]]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q69 (gab. E · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** rol/lista fechada — Ordenação sistemática das notas explicativas; a certa é "(E) I, II e III."
+> **Lastro:** PDF p. 17 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q69]]
+
+> [!tip]- Lupa de prova: CPC 26: materialidade e notas explicativas
+> **O padrão:** A FGV cobra a letra do CPC 26 (NBC TG 26) em duas questões curtas: item não material e ordenação das notas. (padrão de 1 prova FGV estadual, não confirmado)
+> **A armadilha:** Soluções inventadas para o item não material (baixar, excluir, mostrar só na DFC).
+> **Como resolver:** Item não material se agrega a outros; as notas seguem uma ordem sistemática, com os exemplos do próprio pronunciamento.
 
 O **CPC 26 (R1) / NBC TG 26** estabelece a estrutura conceitual e operacional para a apresentação das demonstrações contábeis de propósito geral, assegurando comparabilidade tanto com períodos anteriores da própria entidade quanto com outras entidades (CPC 26 LDI SEFAZ-RS, p. 3-26, 75).
 
@@ -6445,6 +6565,11 @@ Com a Lei 11.638/07, o antigo "Ativo Permanente" e o "Ativo Diferido" foram exti
 
 ### Confronto Direto: Propriedade para Investimento × Imobilizado × Estoques
 
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q66 (gab. E · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Propriedade para investimento transferida ao imobilizado; a certa é "(E) R$700.000. "
+> **Lastro:** PDF p. 16 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q66]]
+
 A classificação de um imóvel (terreno ou edificação) no balanço depende exclusivamente de sua **destinação econômica**:
 
 | Destinação do Imóvel / Terreno | Grupo no Balanço | Pronunciamento Técnico |
@@ -6785,8 +6910,13 @@ O CPC 26 concede à entidade a faculdade de classificar suas despesas operaciona
 > - [[#Tributos sobre Lucro (CPC 32); e|Tributos sobre o Lucro (CPC 32)]]: apuração das provisões correntes e diferidas de IRPJ/CSLL.
 
 ## - Demonstração do Valor Adicionado (CPC 09);
-- [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/3858?indice=1&materia=4726)
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q6 (gab. D · oficial)
+> **Trecho usado:** "= VALOR ADICIONADO TOTAL A DISTRIBUIR (5 + 6)"
+> **Como cobrou:** cálculo — DVA: distribuição percentual; a certa é "(D) 20,41%; 10,29%; 36,73%; 32,57%."
+> **Lastro:** PDF p. 4 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q6]]
 
 Demonstração contábil de base **macroeconômica** que evidencia a **riqueza gerada** pela entidade ao longo do exercício social (sua contribuição para o Produto Interno Bruto - PIB) e a forma como essa riqueza foi **distribuída** entre os quatro fatores que contribuíram para sua formação: empregados (trabalho), governo (sociedade/tributos), financiadores (capital de terceiros) e acionistas/sócios (capital próprio), além da parcela retida (Lei 6.404/76, art. 188, II e CPC 09 (R1)).
 
@@ -7205,7 +7335,7 @@ O CPC 26 classifica os ORA em dois grupos com base na possibilidade de futura tr
 # Bloco F:
 
 ## - Demonstração de Fluxo de Caixa (CPC 03)
-- [x] status [dom:: 2] [peso:: 3] [prova:: 2] ✅ 2026-11-25
+- [x] status [dom:: 2] [peso:: 3] [prova:: 3] ✅ 2026-11-25
 
 > [!example]- 🗺️ Mapa mental: DFC: dividendos e o destino do lucro
 > ![[Mapa - DFC, dividendos e destino do lucro.excalidraw|700]]
@@ -7218,6 +7348,11 @@ Os equivalentes de caixa são mantidos com a finalidade de atender a compromisso
 > **Trecho usado:** "Instrumentos patrimoniais em regra NÃO se qualificam como equivalentes de caixa — exceto quando substancialmente equivalentes a caixa, como ações preferenciais resgatáveis com prazo curto definido de resgate"
 > **Como cobrou:** conceito — soma 20 (4 + 16): o item 8 ("investimentos em instrumentos patrimoniais nunca se qualificam como equivalentes de caixa") erra em "nunca"; o item 2 ("uma única transação não pode incluir fluxos de caixa classificados em mais de uma atividade") também é falso.
 > **Lastro:** PDF p. 15 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q28]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q5 (gab. C · oficial)
+> **Trecho usado:** "Padrão encorajado: Operacional (juros pagos), Financiamento (div pagos), Operacional (juros rec), Investimento (div rec — nos recebidos: Juros = FCO, Div = FCO)."
+> **Como cobrou:** cálculo — Juros pagos fora do padrão encorajado; a certa é "(C) Aumento de R$60.000 na atividade de financiamento."
+> **Lastro:** PDF p. 3 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q5]]
 
 **Obrigatoriedade e Fundamentação Legal (Lei 6.404/76 e CPC 03 R2)**:
 - **Companhias Abertas:** elaboração e publicação obrigatórias em qualquer caso `(CPC 03, p. 3–4)`.
@@ -7496,11 +7631,16 @@ $$\text{Saldo Inicial} + \text{Entradas} - \text{Saídas} = \text{Saldo Final}$$
 A definição de equivalentes de caixa está no parágrafo acima. Relacionado: CMV em [[#- Estoques (CPC 16)\|Estoques]]; MEP em [[#- Investimentos MEP (CPC 18);\|Investimentos]].
 
 ## - Arrendamento (CPC 06);
-- [ ] status [dom:: 2] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q14 (gab. E · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Arrendamento de curto prazo; a certa é "(E) Despesa, com base no prazo de duração do contrato."
+> **Lastro:** PDF p. 5 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q14]]
 ## - Partes Relacionadas (CPC 05);
 - [ ] status [dom:: 2] [peso:: 3]
 ## - Subvenções (CPC 07);
-- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
 
 Subvenção governamental é assistência do governo, em regra pecuniária, geralmente condicionada ao cumprimento passado ou futuro de alguma condição.
 
@@ -7535,14 +7675,29 @@ A forma de recebimento (dinheiro ou redução de passivo) **não** influencia o 
 > **Como cobrou:** rol/lista fechada — a certa diz: "II, III e IV."
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q63]]
 
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q16 (gab. D · oficial)
+> **Trecho usado:** "Na condicionada, o ativo não monetário deve ser reconhecido pelo valor justo — regra. Exceção: na impossibilidade de mensurar o valor justo, registra-se pelo valor…"
+> **Como cobrou:** literalidade — Subvenção em ativo não monetário; a certa é "(D) redutor da conta do ativo relacionado ou da receita diferida no passivo."
+> **Lastro:** PDF p. 5 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q16]]
+
 
 ## - Estoques (CPC 16)
-- [ ] status [dom:: 4] [peso:: 3] [prova:: 3]
+- [ ] status [dom:: 4] [peso:: 3] [prova:: 4]
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q69 (gab. C · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
 > **Como cobrou:** cálculo — Custo do estoque e perda anormal; a certa é "(C) R$7.650."
 > **Lastro:** PDF p. 16 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q69]]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q72 (gab. E · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Lucro bruto com redução ao valor realizável; a certa é "(E) R$ 634,00. Economia e Matemática Financeira"
+> **Lastro:** PDF p. 18 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q72]]
+
+> [!tip]- Lupa de prova: Custo do estoque e valor realizável
+> **O padrão:** Conta longa de lucro bruto com desconto, frete, armazenagem e quedas de preço ao longo do ano. (padrão de 1 prova FGV estadual, não confirmado)
+> **A armadilha:** Incluir a armazenagem no custo e misturar a perda por valor realizável no CMV (a FGV a deixou fora do lucro bruto).
+> **Como resolver:** Custo = compra líquida de desconto + frete; armazenagem é despesa; trate a perda e a reversão à parte.
 
 **Conceito (CPC 16, item 6).** Os estoques são ativos:
 - (a) Mantidos para **venda no curso normal dos negócios** (mercadorias de revenda e produtos acabados);
@@ -7933,7 +8088,12 @@ ___
 - - ⚠️ Se o produto estiver **Acabado**, **a Perda** (independente de normal ou anormal) irá para o **Resultado (Despesa).**
 
 ### Definições — diferença entre gastos, despesas, custos e perdas
-- [ ] status [dom:: 3] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q17 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Custos de produção do mês; a certa é "(D) R$157.000."
+> **Lastro:** PDF p. 6 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q17]]
 
 *Fonte: TEC Concursos, "Definições - Diferença entre Gastos, Despesas, Custos e Perdas" (Prof. Fabiano Henrique Cruz Fernandes, 9 págs). As definições-base já estão em [[P2 - Contabilidade Avançada e de Custos#2. Terminologia Aplicada à Contabilidade de Custos]]; aqui entra o que o PDF acrescenta: o fluxo gasto → investimento → custo → despesa, os exemplos, a fronteira "produto pronto" e a perda normal × anormal.*
 
@@ -8143,8 +8303,13 @@ Conforme o exemplo do autor Eliseu Martins: “_o que não é controlável pelo 
 
 
 ### Custeio por Absorção: Caso Geral sem Departamentalização
-- [ ] status [dom:: 2] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 (https://www.tecconcursos.com.br/aulas/materias/38/assuntos/1804?indice=1&materia=1952)
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q19 (gab. E · oficial)
+> **Trecho usado:** "Conceito (Cap. TEC Custeio, p. 1). No custeio por absorção, todos os custos são alocados aos produtos, sejam fixos ou variáveis, diretos ou indiretos. Esses…"
+> **Como cobrou:** cálculo — Custo dos bonés com rateio pela mão de obra; a certa é "(E) R$83.000. FGV"
+> **Lastro:** PDF p. 6 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q19]]
 
 **Conceito** (Cap. TEC Custeio, p. 1). No <mark style="background:#fff88f">custeio por absorção, todos os custos são alocados aos produtos</mark>, sejam fixos ou variáveis, diretos ou indiretos. Esses gastos só viram despesa **quando o produto é vendido**; as despesas (do período) impactam direto o resultado. É o método aceito pelas normas contábeis, porque respeita:
 
@@ -8504,7 +8669,17 @@ Cada produto recebe, em cada setor, hh × custo do hh. Somando os custos diretos
 ## - Bloco C: Custos para Decisão. Custo Padrão
 
 ### Ponto de Equilíbrio
-- [x] status [dom:: 4] [peso:: 3] ✅ 2026-09-16
+- [x] status [dom:: 4] [peso:: 3] [prova:: 1] ✅ 2026-09-16
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q20 (gab. C · oficial)
+> **Trecho usado:** "| Financeiro (PEF) | receita total = custo total − depreciação | (CF − depreciação) ÷ MCu | depreciação de R$ 100,00 nos fixos →…"
+> **Como cobrou:** cálculo — Ponto de equilíbrio financeiro; a certa é "(C) 546."
+> **Lastro:** PDF p. 6 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q20]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q22 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Margem de segurança; a certa é "(A) 16,67%."
+> **Lastro:** PDF p. 6 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q22]]
 
 **Conceito** (TEC Ponto de Equilíbrio, p. 1). <mark>Ponto de equilíbrio (*break-even point*) é a quantidade vendida que iguala receitas e despesas</mark>, com resultado igual a zero: é a produção mínima para a empresa não ter prejuízo.
 
@@ -8574,7 +8749,12 @@ Exemplo do PDF (p. 1): custo fixo R$ 300,00, custo variável R$ 2,00 por unidade
 > **Lastro:** PDF p. 18 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q57]] · PDF p. 18 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q68]]
 
 ### Alavancagem Operacional (GAO)
-- [ ] status [dom:: 2] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q21 (gab. B · oficial)
+> **Trecho usado:** "### Alavancagem Operacional (GAO)"
+> **Como cobrou:** conceito — Leitura do grau de alavancagem operacional; a certa é "(B) o lucro aumenta em 5% a cada aumento de 1% nas vendas."
+> **Lastro:** PDF p. 6 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q21]]
 
 O **Grau de Alavancagem Operacional (GAO)** mede o efeito de um aumento no volume de vendas sobre o lucro do período. Contraparte: a Alavancagem Financeira (GAF), em [[P1 - Contabilidade Geral#Análise das demonstrações|P1 — Análise das demonstrações]].
 
@@ -8587,7 +8767,17 @@ Fórmulas alternativas:
 - O GAO é mais alto perto do ponto de equilíbrio e diminui à medida que vendas e lucro aumentam.
 
 ### Custo Padrão
-- [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-16
+- [x] status [dom:: 2] [peso:: 3] [prova:: 1] ✅ 2026-09-16
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q18 (gab. E · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Custo padrão corrente; a certa é "(E) Diz respeito ao valor que a empresa fixa como meta para o próximo período, levando em consideração as deficiências existentes."
+> **Lastro:** PDF p. 6 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q18]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q23 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Custos estimados; a certa é "(B) estimados."
+> **Lastro:** PDF p. 6 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q23]]
 
 Finalidade: planejamento e controle de custos via orçamento — permite comparar o custo real com o padrão ao longo do período.
 
@@ -8648,7 +8838,12 @@ Sequência mais cobrada em prova: Direcionador de Recurso → Atividade, depois 
 > **Lastro:** PDF p. 18 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q59]]
 
 ### Custeio Direto/Variável — comparação com Absorção, RKW e ABC
-- [x] status [dom:: 3] [peso:: 3] ✅ 2026-09-16
+- [x] status [dom:: 3] [peso:: 3] [prova:: 1] ✅ 2026-09-16
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q24 (gab. E · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Custeio aceito na contabilidade e no fisco; a certa é "(E) Custeio por Absorção e Custeio por Absorção."
+> **Lastro:** PDF p. 7 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q24]]
 
 | Método | O que apropria ao produto | Aceito no Brasil |
 | --- | --- | --- |

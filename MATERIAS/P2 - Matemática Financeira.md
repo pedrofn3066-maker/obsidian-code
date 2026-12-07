@@ -61,7 +61,7 @@ Retorno alto por hora se você já tem base: lógica proposicional e argumentaç
 
 # Bloco A
 ## - Juros Simples e Compostos;
-- [ ] status [dom:: 2] [peso:: 3] [prova:: 6]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 8]
 
 **1. ANÁLISE DOS TÓPICOS**
 
@@ -176,6 +176,16 @@ Retorno alto por hora se você já tem base: lógica proposicional e argumentaç
 > **Q71 (SEFAZ-MT, Específicos) — como cobrou:** cálculo — pagamento único no ano 3 a 10% ao ano (R$ 55.902); a certa é «(B) 55.500 ≤ P < 56.000»
 > **Q74 (SEFAZ-MT, Específicos) — como cobrou:** cálculo — 2º capital de R$ 25.000 a 6% ao semestre por 2 semestres; a certa é «(A) R$ 3.090,00»
 > **Lastro:** Q19: PDF p. 6 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q19]] · Q12: PDF p. 7 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q12]] · Q14: PDF p. 3 · [[IBAM 2025 - Mauá - AFTM#Q14]] · Q71: PDF p. 19 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q71]] · Q74: PDF p. 19 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q74]]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q12 (gab. E · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Saldo devedor com pagamentos parciais; a certa é "(E) R$ 3.624,57."
+> **Lastro:** PDF p. 4 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q12]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q30 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Saldo devedor com pagamento parcial; a certa é "(A) R$5.304,00."
+> **Lastro:** PDF p. 7 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q30]]
 
 Onde: 
 
@@ -576,11 +586,26 @@ Onde:
 > A inflação acumulada do item 5.2 é o caso em que só entram os fatores de inflação.
 
 ## - Juros Reais x Aparentes;
-- [ ] status [dom:: 2] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q21 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Taxa nominal do empréstimo; a certa é "(D) 30%."
+> **Lastro:** PDF p. 6 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q21]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q22 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Taxa real com inflação de 8%; a certa é "(D) 20%."
+> **Lastro:** PDF p. 6 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q22]]
 ## - Equivalência de Capitais;
 - [ ] status [dom:: 2] [peso:: 3]
 ## - Série de Pagamentos - Rendas.
-- [ ] status [dom:: 2] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q78 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Quitação antecipada de financiamento Price; a certa é "(D) R$ 80.102,00."
+> **Lastro:** PDF p. 19 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q78]]
 
 **SÉRIES UNIFORMES**
 
@@ -880,8 +905,13 @@ Além disso, teremos o pagamento da amortização de 2.000,00. Somando tudo, a p
 - **Amortizações:** crescentes em PG; a última prestação ($t = n$) é composta **100% por amortização** (pois os juros do último período já foram pagos em $t = n - 1$).
 
 ### Sistemas Mistos de Amortização
-- [ ] status [dom:: 2] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 (https://www.tecconcursos.com.br/aulas/materias/20/assuntos/718?indice=1&materia=713)
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q79 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Prestação no Sistema de Amortização Misto; a certa é "(B) R$ 2.208,41."
+> **Lastro:** PDF p. 19 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q79]]
 
 - **SAM (Sistema de Amortização Misto):** cada elemento (prestação, juros, amortização e saldo devedor) em qualquer período $t$ é exatamente a **média aritmética** entre o SAC e a Price:
   $$P_{\text{SAM},t} = \frac{P_{\text{SAC},t} + P_{\text{Price},t}}{2}, \qquad A_{\text{SAM},t} = \frac{A_{\text{SAC},t} + A_{\text{Price},t}}{2}$$

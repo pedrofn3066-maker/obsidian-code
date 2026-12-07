@@ -168,6 +168,11 @@ Vale notar duas outras importantes relações:
 > **Como cobrou:** cálculo — oito tempos; a certa é "(A) [12,0; 13,5]" (moda 12, mediana 12,5, média 13,5); a (E) [12,0; 13,0] deixa a média de fora
 > **Lastro:** PDF p. 6 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q21]]
 
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q23 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Média, moda e mediana; a certa é "(C) 95."
+> **Lastro:** PDF p. 6 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q23]]
+
 ### Médias
 
 > [!tip]- Média Aritmética Simples: definição e propriedades operatórias
@@ -337,6 +342,11 @@ Vale notar duas outras importantes relações:
 > - A relação empírica de Pearson ($M_o = 3 M_d - 2 \bar{x}$) é a base para classificar a **Assimetria** de uma distribuição (positiva: $\bar{x} > M_d > M_o$; negativa: $\bar{x} < M_d < M_o$) em [[MATERIAS/P1 - Estatística#Assimetria e Curtose]].
 
 ### Mediana e Separatrizes
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q9 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Mediana de lista com quadrados; a certa é "(D) 91,5."
+> **Lastro:** PDF p. 4 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q9]]
 
 > [!tip]- Mediana ($M_d$): cálculo nos 3 tipos de dados e propriedades
 > É simultaneamente medida de posição, tendência central e separatriz (divide o **rol** ordenado em 50% / 50%).
@@ -1102,6 +1112,21 @@ Variável aleatória **discreta** assume valores **enumeráveis** (contagem: 0, 
 > **Como cobrou:** conceito — a certa é «(C) … Distribuição Binomial, com parâmetros n = 500 e p = 0,02, … aproximado pela Distribuição de Poisson, com parâmetro λ = n·p = 10»; (E) usa a binomial para o tempo até o primeiro sucesso
 > **Lastro:** PDF p. 6 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q29]]
 
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q24 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Média de variável discreta; a certa é "(D) 0,0."
+> **Lastro:** PDF p. 6 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q24]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q25 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Variância de variável discreta; a certa é "(A) 1,8."
+> **Lastro:** PDF p. 6 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q25]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q28 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Poisson em intervalo de 2 minutos; a certa é "(A) 0,09."
+> **Lastro:** PDF p. 6 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q28]]
+
 > [!tip]- Lupa: qual distribuição usar — o teste da "reposição" e do "intervalo"
 > **A ideia em uma frase:** primeiro pergunte "tem número fixo de tentativas ou é uma taxa por intervalo?"; se tem tentativas fixas, pergunte "é com ou sem reposição".
 >
@@ -1397,6 +1422,11 @@ $$EQM(\hat{\theta}) = E\big[(\hat{\theta} - \theta)^2\big] = \text{Var}(\hat{\th
 > - **EMV da variância:** divide por $n$ (não por $n-1$), logo é **viesado**, porém **consistente** (o viés desaparece quando $n \to \infty$).
 
 ## Dimensionamento da Amostra e ICs Complementares
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q26 (gab. E · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Intervalo de confiança para proporção; a certa é "(E) (0,475; 0,525)."
+> **Lastro:** PDF p. 6 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q26]]
 
 - **Tamanho mínimo da amostra ($n$) dado o erro máximo tolerado ($e$):**
   - **Para a média ($\sigma$ conhecido):**

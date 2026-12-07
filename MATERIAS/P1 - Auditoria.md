@@ -84,7 +84,7 @@ Concentre na metade **aplicada** — é o que o cargo faz e o que alimenta a dis
 > **Lastro:** PDF p. 13 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q41]]
 
 ## Auditoria Interna;
-- [ ] status [dom:: 3.5] [peso:: 2] [prova:: 2]
+- [ ] status [dom:: 3.5] [peso:: 2] [prova:: 3]
  [cad:: 7d] [prox:: 2026-08-28]
 - **A auditoria interna é ~~dependente~~ e subordinada ao conselho de administração.**
 
@@ -104,6 +104,16 @@ Concentre na metade **aplicada** — é o que o cargo faz e o que alimenta a dis
 > **Trecho usado:** "A Auditoria Interna deve assessorar a administração da entidade no trabalho de prevenção de fraudes e erros"
 > **Como cobrou:** exceção — a certa é "(D) I e III, apenas": o item I diz que a auditoria interna "integra a estrutura de governança e controle da entidade, podendo avaliar a eficácia dos processos de gestão de riscos e controles internos". O item II é o falso ("finalidade exclusiva identificar todas as fraudes"). A nota traz só o papel da auditoria interna na prevenção de fraudes e erros (não é identificar), não a integração à governança.
 > **Lastro:** PDF p. 21 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q155]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q36 (gab. E · oficial)
+> **Trecho usado:** "– Os testes de observância visam à obtenção de razoável segurança de que os controles internos estabelecidos pela administração estão em efetivo funcionamento, inclusive quanto…"
+> **Como cobrou:** rol/lista fechada — Procedimentos dos testes de observância; a certa é "(E) I, II e III."
+> **Lastro:** PDF p. 8 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q36]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q37 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** troca de termo — Atributos da informação na auditoria interna; a certa é "(C) A informação tempestiva é conservadora e livre de erros."
+> **Lastro:** PDF p. 8 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q37]]
 
 >**Mneumônico do Estratégia:** 
  **AME UM SUFACO RECO**
@@ -287,7 +297,7 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 
 
 ## - Testes e Procedimentos em Auditoria;
-- [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 2]
 > [!example]- 🗺️ Mapa mental: Conciliação no encerramento
 > ![[Mapa de erros - Reincidentes da revisão (27-11).excalidraw#^frame=fra89073b9f8|700]]
 
@@ -309,6 +319,16 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 > **Trecho usado:** "Abordagem combinada: o auditor executa testes de controle, conjugados com procedimentos substantivos — cabível quando espera que os controles sejam efetivos, ou quando só procedimentos…"
 > **Como cobrou:** troca de termo — as alternativas trocam as finalidades de cada procedimento; a certa é "(C) os testes de controle e os testes substantivos são procedimentos complementares de auditoria, não excludentes entre si, uma vez que os testes de controle influenciam a extensão dos testes substantivos"
 > **Lastro:** PDF p. 4 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q15]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q40 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — Flutuações nos procedimentos analíticos; a certa é "(A) indagação à administração e da obtenção de evidência de auditoria apropriada e relevante para as respostas da administração."
+> **Lastro:** PDF p. 9 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q40]]
+
+> [!tip]- Lupa de prova: Flutuação inesperada no procedimento analítico
+> **O padrão:** Procedimento analítico que encontrou variação relevante e pergunta como o auditor a investiga. (padrão de 1 prova FGV estadual, não confirmado)
+> **A armadilha:** Alternativas com outros procedimentos de auditoria (confirmação externa, reexecução, revisão do controle interno) que não são a resposta da NBC TA 520.
+> **Como resolver:** NBC TA 520, item 7: indagar a administração e obter evidência sobre as respostas; outros procedimentos só se necessário.
 
 > ⚠️ **Risco significativo** (NBC TA 330, item 21) — se o auditor optar por **não** testar a efetividade operacional dos controles relativos a um risco avaliado como **significativo**, os procedimentos substantivos executados em resposta a esse risco **<mark style="background:#fff88f">devem incluir testes de detalhes</mark>**. Um procedimento analítico substantivo, isoladamente, **não é suficiente** diante de risco significativo.
 
@@ -354,7 +374,7 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 > **Lastro:** PDF p. 16 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q70]]
 
 ## Tipos de evidências 
-- [ ] status [dom:: 1] [peso:: 2] [prova:: 4]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 5]
 ![[Pasted image 20260817090428.png|751]]
 
 - Questão cobrou a literalidade da NBC TA 500 que trata da Evidência de auditoria:
@@ -405,6 +425,16 @@ Item 6. _O auditor deve definir e executar procedimentos de auditoria que sejam
 > **Como cobrou:** conceito — a certa é "(D) inspeção e procedimentos analíticos"
 > **Lastro:** PDF p. 14 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q44]]
 
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q38 (gab. D · oficial)
+> **Trecho usado:** "Item 6. O auditor deve definir e executar procedimentos de auditoria que sejam apropriados às circunstâncias com o objetivo de obter evidência de auditoria apropriada…"
+> **Como cobrou:** literalidade — Objetivo dos procedimentos de evidência; a certa é "(D) apropriada e suficiente."
+> **Lastro:** PDF p. 9 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q38]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q39 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — Indagação como procedimento; a certa é "(C) A avaliação das respostas às indagações é parte integral do processo de indagação."
+> **Lastro:** PDF p. 9 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q39]]
+
 
 ## - Fraude e Erro;
 - [ ] status [dom:: 1] [peso:: 2] [prova:: 2]
@@ -427,7 +457,7 @@ _Representação_:
 # Bloco C:
 
 ## - Amostragem em Auditoria;
-- [ ] status [dom:: 1] [peso:: 2] [prova:: 3]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 4]
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q55 (gab. B · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -451,8 +481,18 @@ Resumo tec:
 > **Como cobrou:** conceito — a certa é «(C) I, III e IV» (definições da NBC TA 530); o item II inverte a relação entre distorção tolerável e tamanho da amostra
 > **Lastro:** PDF p. 16 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q56]]
 
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q35 (gab. E · oficial)
+> **Trecho usado:** "A7. Ao considerar as características de uma população, para testes de controles, o auditor faz uma avaliação da taxa esperada de desvio com base no…"
+> **Como cobrou:** literalidade — Amostragem e risco aceito; a certa é "(E) Quanto menor o risco de amostragem que o auditor está disposto a aceitar, maior deve ser o tamanho da amostra."
+> **Lastro:** PDF p. 8 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q35]]
+
+> [!tip]- Lupa de prova: Risco de amostragem e tamanho da amostra
+> **O padrão:** Afirmativas sobre a NBC TA 530 em que só uma acerta a relação entre risco aceito e tamanho da amostra. (padrão de 1 prova FGV estadual, não confirmado)
+> **A armadilha:** 'eliminar o risco de amostragem', 'orçamento planejado' como critério e seleção que favorece as unidades 'mais representativas'.
+> **Como resolver:** Menor risco aceito = amostra maior; o risco de amostragem nunca é eliminado; toda unidade da população deve ter chance de ser selecionada.
+
 ## - Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
 
 **Resumo TEC: o que é o relatório e quando a opinião é modificada (pp. 1–3)**
 
@@ -489,6 +529,11 @@ Resumo tec:
 > **Trecho usado:** "Dois grupos de opinião *(pp. 1–2, Longo 2011)*: a opinião não modificada (também "sem modificações" ou "opinião limpa") vale quando o auditor conclui que as…"
 > **Como cobrou:** conceito — passivo subavaliado, relevante e não generalizado; a certa é "(E) Opinião com ressalva"
 > **Lastro:** PDF p. 15 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q49]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q43 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — DVA no parágrafo de outros assuntos; a certa é "(B) Demonstração do Valor Adicionado, por não ser obrigatória de acordo com as normas internacionais."
+> **Lastro:** PDF p. 9 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q43]]
 
 **NBC TA 700(R1): formação da opinião e relatório do auditor (pp. 3–19)**
 
@@ -873,6 +918,11 @@ Em regra, <mark style="background:rgba(240, 200, 0, 0.2)">todas as contas são t
 > **Como cobrou:** conceito — a certa diz: "II – V – IV – I – III."
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q73]]
 
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q41 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** caso concreto — Reavaliação indevida e venda do imobilizado; a certa é "(A) Patrimônio Líquido."
+> **Lastro:** PDF p. 9 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q41]]
+
 ### Que teste vai com qual conta
 
 O PDF segue Crepaldi: cada conta recebe o teste cabível, e as do **Ativo** entram no teste de superavaliação enquanto as do **Passivo** entram no de subavaliação *(TEC, pp. 23 e 26–27)*.
@@ -1073,6 +1123,11 @@ O PDF resume: um é contabilizado, mas não existe; o outro existe, mas não é 
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
 > **Como cobrou:** conceito — Depreciação: teste preditivo; a certa é "(D) realizar testes preditivos da despesa de depreciação no período de referência."
 > **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q59]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q42 (gab. D · oficial)
+> **Trecho usado:** "II – revisados e ajustados os critérios utilizados para determinação da vida útil econômica estimada e para cálculo da depreciação, exaustão e amortização."
+> **Como cobrou:** conceito — Foco na auditoria do imobilizado; a certa é "(D) Como são estimados a vida útil e o valor residual."
+> **Lastro:** PDF p. 9 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q42]]
 
 **Objetivos:**
 - determinar sua existência física e a permanência em uso;

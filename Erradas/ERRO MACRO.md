@@ -146,7 +146,7 @@ tags:
 > > > [[P1 - Macro Economia#Conceitos e Identidades Macroeconômicos]]
 > > > **Fonte:** `MATERIAS/P1 - Macro Economia.md:122`
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q36 (gab. E, oficial), identidades das contas nacionais · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q36]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q36 (gab. E, oficial), identidades das contas nacionais · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q36]]
 
 ### 25/11
 
@@ -175,7 +175,7 @@ tags:
 > > > [[P1 - Macro Economia#Conceitos e Identidades Macroeconômicos]]
 > > > **Fonte:** P1 - Macro Economia.md:135 (Despesa: D = C + I + G + X − M); C01 MACRO (Guruja) Q2
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q36 (gab. E, oficial), identidades das contas nacionais · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q36]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q36 (gab. E, oficial), identidades das contas nacionais · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q36]]
 >
 > > [!question]- 25/11 16:51 · Macroeconomia · Treino de financiamento do investimento pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — Sext = M − X + RLEE − TUR
 > > Em uma economia aberta e com governo, o governo gasta mais do que arrecada e a poupança interna é negativa. É correto afirmar:
@@ -205,7 +205,7 @@ tags:
 > > > [[P1 - Macro Economia#Conceitos e Identidades Macroeconômicos]]
 > > > **Fonte:** P1 - Macro Economia.md:153–161 (I = S + T − G + M − X + RLEE − TUR)
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** ✅ Condiz — FGV 2023 RFB (Gerais) Q36 (gab. E, oficial), identidades das contas nacionais · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q36]], cobrou a mesma regra
+> > **Prova anterior (07/12 · 24 provas absorvidas):** ✅ Condiz — FGV 2023 RFB (Gerais) Q36 (gab. E, oficial), identidades das contas nacionais · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q36]], cobrou a mesma regra
 >
 > > [!question]- 25/11 16:51 · Macroeconomia · Treino de conceitos básicos pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — fluxo × estoque e investimento bruto
 > > Sobre os conceitos básicos das Contas Nacionais, é correto afirmar:
@@ -237,7 +237,7 @@ tags:
 > > > [[P1 - Macro Economia#Conceitos e Identidades Macroeconômicos]]
 > > > **Fonte:** P1 - Macro Economia.md:103 (fluxo × estoque) e :122 (investimento)
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q36 (gab. E, oficial), identidades das contas nacionais · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q36]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q36 (gab. E, oficial), identidades das contas nacionais · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q36]]
 
 ### 21/11
 
@@ -792,7 +792,7 @@ tags:
 > > > [[P1 - Macro Economia#- Dívida Pública, NFSP e Tipos de Déficit Público no Brasil]] (`MATERIAS/P1 - Macro Economia.md:1182`) · o trecho já estava em vermelho (04/11): reincidência
 > > > **Fonte:** cofre `MATERIAS/P1 - Macro Economia.md:1182` (p. 16–17, 21)
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q37 (gab. C, oficial), nFSP: conceitos (incorreta) · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q37]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q37 (gab. C, oficial), nFSP: conceitos (incorreta) · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q37]]
 
 ### 04/11
 
@@ -821,7 +821,7 @@ tags:
 > > > [[P1 - Macro Economia#- Dívida Pública, NFSP e Tipos de Déficit Público no Brasil]]
 > > > **Fonte:** `MATERIAS/P1 - Macro Economia.md:1182`; PDF `.vault-meta/pdf-md/19.  Déficit orçamentário e dívida p.md` (p. 16).
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q37 (gab. C, oficial), nFSP: conceitos (incorreta) · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q37]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q37 (gab. C, oficial), nFSP: conceitos (incorreta) · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q37]]
 >
 > > [!question]- 04/11 13:16 · Macroeconomia · Treino de Balanço de Pagamentos (estilo FCC, item ilustrativo, sem lastro de prova) — aumento de ativos de reserva vai a débito
 > > No Balanço de Pagamentos, pelo método das partidas dobradas, é lançado a **débito**:
@@ -978,7 +978,7 @@ tags:
 > > > [[P1 - Macro Economia#Conceitos e Identidades Macroeconômicos]] (`MATERIAS/P1 - Macro Economia.md:135` e `:142`) — grifei em vermelho "X soma porque é despesa do resto do mundo com a nossa produção".
 > > > **Fonte:** nota `P1 - Macro Economia.md:135`; PDF Estratégia, cap. 11, p. 18-24.
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q36 (gab. E, oficial), identidades das contas nacionais · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q36]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q36 (gab. E, oficial), identidades das contas nacionais · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q36]]
 
 ### 28/10
 
@@ -1006,7 +1006,7 @@ tags:
 > > > [[P1 - Macro Economia#Conceitos e Identidades Macroeconômicos]] — **já está na nota**: o fluxo circular (linhas 142 a 149) e a ponte para o Balanço de Pagamentos. **Não encontrei** os termos "vazamento" e "injeção".
 > > > **Fonte:** comentário do TEC; cofre `MATERIAS/P1 - Macro Economia.md:142`.
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q36 (gab. E, oficial), identidades das contas nacionais · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q36]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q36 (gab. E, oficial), identidades das contas nacionais · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q36]]
 >
 > > [!question]- 28/10 (mesma captura, sem hora registrada) · Macroeconomia · FCC (Analista, PGE-MT, 2016, #435911) — Poupança externa e saldo em conta corrente têm sinais opostos
 > > Considere as seguintes informações: função poupança S = −20 + 0,3(y − T); I = 15; G = T = 10. Se a renda de equilíbrio é igual a 130, os valores de X e M consistentes serão, respectivamente,
@@ -1033,7 +1033,7 @@ tags:
 > > > [[P1 - Macro Economia#Conceitos e Identidades Macroeconômicos]] — **já está na nota**: I = Sp + Sg + Sext e a poupança externa como M − X + RLEE − TUR (linhas 156 a 161).
 > > > **Fonte:** comentário do TEC; cofre `MATERIAS/P1 - Macro Economia.md:156`.
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** ✅ Condiz — FGV 2023 RFB (Gerais) Q36 (gab. E, oficial), identidades das contas nacionais · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q36]], cobrou a mesma regra
+> > **Prova anterior (07/12 · 24 provas absorvidas):** ✅ Condiz — FGV 2023 RFB (Gerais) Q36 (gab. E, oficial), identidades das contas nacionais · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q36]], cobrou a mesma regra
 >
 > > [!question]- 28/10 (mesma captura, sem hora registrada) · Macroeconomia · FCC (Técnico de Nível Superior, Pref. Teresina, 2016, #410754) — Poupança bruta = renda nacional disponível bruta − consumo final
 > > Considere os resultados das contas nacionais de 2015 do Brasil (R$ bilhões): ordenados e salários líquidos recebidos do exterior 1; renda nacional disponível bruta 5.783; rendas de propriedade líquidas recebidas do exterior −130; PIB 5.904; renda nacional bruta 5.775; despesa de consumo final 4.934; outras transferências correntes líquidas recebidas do exterior 8. O valor da poupança bruta formada no ano foi de (em R$ 1.000.000.000,00):
@@ -1058,7 +1058,7 @@ tags:
 > > > [[P1 - Macro Economia#Conceitos e Identidades Macroeconômicos]] — **já está na nota**: RDB = RNB + transferências unilaterais correntes (linhas 185 a 189). **Não encontrei** a fórmula direta "poupança bruta = RNDB − consumo".
 > > > **Fonte:** comentário do TEC; cofre `MATERIAS/P1 - Macro Economia.md:185`.
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** ✅ Condiz — FGV 2023 RFB (Gerais) Q36 (gab. E, oficial), identidades das contas nacionais · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q36]], cobrou a mesma regra
+> > **Prova anterior (07/12 · 24 provas absorvidas):** ✅ Condiz — FGV 2023 RFB (Gerais) Q36 (gab. E, oficial), identidades das contas nacionais · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q36]], cobrou a mesma regra
 >
 > > [!question]- 28/10 (mesma captura, sem hora registrada) · Macroeconomia · FCC (Auditor Substituto de Conselheiro, TCE-AM, 2015, #299682) — Y = C + G + I + (X − M)
 > > Em macroeconomia, sabendo que Y é o PIB, C é o consumo das famílias, I é investimento privado, G são os gastos do governo, X são as exportações e M são as importações, a identidade macroeconômica básica, também conhecida como equação do PIB pelo lado da demanda, é dada por:
@@ -1081,7 +1081,7 @@ tags:
 > > > [[P1 - Macro Economia#Conceitos e Identidades Macroeconômicos]] — **já está na nota** (linhas 135 a 151): a demanda como C + G + I + X − M.
 > > > **Fonte:** comentário do TEC; cofre `MATERIAS/P1 - Macro Economia.md:151`.
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q36 (gab. E, oficial), identidades das contas nacionais · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q36]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q36 (gab. E, oficial), identidades das contas nacionais · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q36]]
 >
 > > [!question]- 28/10 (mesma captura, sem hora registrada) · Macroeconomia · FCC (AFRE, SEFAZ-GO, 2026, #3975765) — Balanço de pagamentos: lucros e dividendos são renda primária, na conta corrente
 > > A tabela traz as contas nacionais de um país hipotético, que segue as regras do Balanço de Pagamentos do Banco Central do Brasil (valores em milhões de US$; os parênteses são negativos): aluguel de equipamentos (7); derivativos 15; exportações 34; importações 22; investimento direto 41; lucros e dividendos (27); royalties e licenças 11; seguros 6. Os saldos em Transações Correntes e da Conta Financeira são, respectivamente:

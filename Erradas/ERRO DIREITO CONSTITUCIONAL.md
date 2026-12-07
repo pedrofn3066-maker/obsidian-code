@@ -564,6 +564,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Constitucional#Disposições Gerais (Administração Pública - arts. 37 e 38 da CF/1988)]] (`MATERIAS/P1 - Direito Constitucional.md:1749`) · grifei em vermelho "destinam-se apenas às atribuições de direção, chefia e assessoramento"
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:1736` e `:1749` (CF, art. 37, V)
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Gerais) Q18 (gab. B, oficial), subsídio de deputado estadual vinculado ao federal · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q18]]
 
 ### 08/11
 
@@ -628,6 +630,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Constitucional#- Poder Judiciário (arts. 92 a 126);]] (`MATERIAS/P1 - Direito Constitucional.md:2497`) · o art. 103-A não está na nota (sem grifo); candidato a `/triar-inbox` ou `/absorver-pdf`
 > > > **Fonte:** PDF `CF88_EC139` (pdf-md:2717 e 2721), CF, art. 103-A
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova I) Q37 (gab. E, oficial), foro do juiz e aposentadoria · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q37]]; FGV 2022 SEFAZ-AM (Prova I) Q38 (gab. D, oficial), ações contra atos do CNJ · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q38]]
 >
 > > [!question]- 08/11 18:18 · Direito Constitucional · Treino de ADI por omissão (estilo FCC, item ilustrativo, sem lastro de prova) — ADO: ao Legislativo só ciência, sem prazo; órgão administrativo tem 30 dias
 > > Em ação direta de inconstitucionalidade por omissão, o STF reconheceu duas omissões: (I) a do Congresso Nacional, que não editou a lei exigida pela Constituição; e (II) a de um Ministério, órgão administrativo, que não editou o regulamento necessário para tornar efetiva norma constitucional. Nesse caso,
@@ -885,6 +889,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Constitucional#União: Bens e Competências Exclusivas, Privativas, Comuns e Concorrentes (arts. 20 a 24 da CF/1988)]] (`MATERIAS/P1 - Direito Constitucional.md:1252` e `:1259`) · grifado em vermelho
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:1252`, `:1259` (art. 24, § 3º); baseado só na nota
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova I) Q35 (gab. C, oficial), lei municipal sobre propaganda comercial · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q35]]
 >
 > > [!question]- 01/11 15:10 · Direito Constitucional · Treino de Municípios (estilo FCC, item ilustrativo, sem lastro de prova) — o Município suplementa a legislação federal e a estadual pelo art. 30, II, não pelo art. 24
 > > O fundamento constitucional da competência do Município para suplementar a legislação federal e a estadual no que couber é:
@@ -942,6 +948,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Constitucional#União: Bens e Competências Exclusivas, Privativas, Comuns e Concorrentes (arts. 20 a 24 da CF/1988)]] (`MATERIAS/P1 - Direito Constitucional.md:1250` e `:1308`) e [[P1 - Direito Constitucional#Municípios - Organização e Competências (arts. 29 a 31 da CF/1988)]] (`:1541` e `:1549`) · grifado em vermelho
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:1250`, `:1308`, `:1541`, `:1549` (arts. 24 e 30, II); baseado só na nota
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova I) Q35 (gab. C, oficial), lei municipal sobre propaganda comercial · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q35]]
 >
 > > [!question]- 01/11 12:34 · Direito Constitucional · Treino de Competências da União (estilo FCC, item ilustrativo, sem lastro de prova) — atividades nucleares: a União explora e legisla; legislar não é concorrente
 > > Sobre os serviços e as atividades nucleares, é correto afirmar:
@@ -971,6 +979,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Constitucional#União: Bens e Competências Exclusivas, Privativas, Comuns e Concorrentes (arts. 20 a 24 da CF/1988)]] (`MATERIAS/P1 - Direito Constitucional.md:1237`, `:1273`, `:1274` e `:1281`) · grifado em vermelho
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:1237`, `:1273`, `:1274`, `:1281` (arts. 21, XXIII, e 22, XXVI); baseado só na nota (o texto literal do art. 22, XXVI, não está na nota)
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova I) Q35 (gab. C, oficial), lei municipal sobre propaganda comercial · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q35]]
 >
 > > [!question]- 01/11 12:34 · Direito Constitucional · Treino de Municípios (estilo FCC, item ilustrativo, sem lastro de prova) — lei orgânica: o interstício de dez dias é mínimo, não exato
 > > A Câmara Municipal aprovou a lei orgânica em dois turnos, com quinze dias entre eles, por dois terços dos membros. A aprovação:
@@ -1589,7 +1599,7 @@ tags:
 > > > [[P1 - Direito Constitucional#Dos Impostos dos Estados e Distrito Federal (art. 155 da CF/1988)]] — a nota traz os dois quóruns no tópico "Resolução do Senado" do ICMS; o erro foi de memória, não de lacuna.
 > > > **Fonte:** lastro é o dispositivo, não a questão (item inventado pelo /aula). PDF-md `CF88_EC139_livro.atualizada.md:3812` e `:3814`.
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (impostos dos Estados), outro dispositivo — FCC 2025 SEFAZ-SP (Específicos) Q9 (gab. A, oficial) cobrou a incidência do IPVA sobre veículos terrestres, aquáticos e aéreos com as exceções constitucionais, e FCC 2025 SEFAZ-SP (Específicos) Q18 (gab. E, oficial) cobrou a diferenciação das alíquotas do IPVA (EC 132); nenhuma cobrou o quórum do Senado para as alíquotas do ICMS · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q9]] · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q18]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading (impostos dos Estados), outro dispositivo — FCC 2025 SEFAZ-SP (Específicos) Q9 (gab. A, oficial) cobrou a incidência do IPVA sobre veículos terrestres, aquáticos e aéreos com as exceções constitucionais, e FCC 2025 SEFAZ-SP (Específicos) Q18 (gab. E, oficial) cobrou a diferenciação das alíquotas do IPVA (EC 132); nenhuma cobrou o quórum do Senado para as alíquotas do ICMS · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q9]] · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q18]]
 >
 > > [!question]- 12/10 · Direito Constitucional · Treino de Impostos dos Municípios (item ilustrativo, sem lastro de prova) — ISS: exportação de serviços é excluída por lei complementar (art. 156, § 3º, II)
 > > Julgue (C/E): A lei complementar pode excluir da incidência do ISS as exportações de serviços para o exterior.
@@ -1609,7 +1619,7 @@ tags:
 > > > [[P1 - Direito Constitucional#Dos Impostos dos Municípios (art. 156 da CF/1988)]] — a nota cita o § 3º, I e III e, desde 12/10, também o inciso II (omissão da nota corrigida a pedido do Pedro).
 > > > **Fonte:** lastro é o dispositivo, não a questão (item inventado pelo /aula). PDF-md `CF88_EC139_livro.atualizada.md:3948`.
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (Dos Impostos dos Municípios (art. 156 da CF/1988)), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q32 (gab. D, preliminar), IPTU: alíquotas e base · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q32]].
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading (Dos Impostos dos Municípios (art. 156 da CF/1988)), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q32 (gab. D, preliminar), IPTU: alíquotas e base · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q32]].
 >
 > > [!question]- 12/10 · Direito Constitucional · Treino de Repartição das Receitas (item ilustrativo, sem lastro de prova) — limite de 20% por unidade no repasse do IPI por exportações (art. 159, § 2º)
 > > Julgue (C/E): No repasse aos Estados do IPI proporcional às exportações de produtos industrializados, nenhum Estado pode receber mais de vinte por cento do total; o excedente é distribuído entre os demais.
@@ -1723,7 +1733,7 @@ tags:
 > > > [[P1 - Direito Constitucional#Dos Servidores Públicos (arts. 39 a 41 da CF/1988)]] — **grifado agora**: a lista de incisos do § 3º. Em Direitos Sociais (arts. 6º e 7º), o cofre também registra que a jornada de 6h em turnos ininterruptos fica fora dos direitos estendidos aos **domésticos** (`:934`).
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:1893` (§ 3º) e `:934` · TEC #2926847, que veio sem comentário do TEC; gabarito conferido contra o § 3º do cofre (a correspondência dos incisos com as alternativas vem da redação do art. 7º, que o cofre não traz inciso a inciso)
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Específicos) Q11 (gab. E, oficial), servidor efetivo eleito para cargo municipal (art. 38 da CF) · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q11]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Específicos) Q11 (gab. E, oficial), servidor efetivo eleito para cargo municipal (art. 38 da CF) · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q11]]
 >
 > > [!question]- 09/10 (mesma captura, sem hora registrada) · Direito Constitucional · IBAM (Auxiliar de Serviços Administrativos, Pref Caruaru 2025) — Competência comum do Município: concessões de recursos hídricos e minerais (CF, art. 23, XI)
 > > Na condição de ente da Federação Brasileira, o Município tem competências que são classificadas como comuns e privativas. Uma  competência comum do Município é:
@@ -1751,6 +1761,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Constitucional#União: Bens e Competências Exclusivas, Privativas, Comuns e Concorrentes (arts. 20 a 24 da CF/1988)]] — **grifado agora**: art. 23, XI. Par na LOM: [[Direito Constitucional de Santos#Organização político-administrativa e competências (LOM, arts. 1º a 9º)]] (art. 7º, XI, já grifado; plano diretor no art. 6º, XI).
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:1205` (art. 23, XI) · `LTM ISS SANTOS/Direito Constitucional de Santos.md:55` e `:88` · TEC #3601026, que veio sem comentário do TEC; gabarito e alternativas conferidos contra o texto do cofre
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova I) Q35 (gab. C, oficial), lei municipal sobre propaganda comercial · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q35]]
 
 ### 06/10
 
@@ -1788,6 +1800,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Constitucional#-Mandado de Injunção]] — **grifado agora**: "nacionalidade, soberania e cidadania" no art. 5º, LXXI. Também: [[P1 - Direito Constitucional#-Mandado de Segurança]], [[P1 - Direito Constitucional#-Habeas Data]] (art. 5º, LXXVII) e [[P1 - Direito Constitucional#-Ação Popular]].
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:885` (LXXI), `:905` (LXXVII), `:860` (LXIX) · TEC #2842051, que veio sem comentário do TEC; gabarito e alternativas conferidos contra o texto do cofre
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova I) Q32 (gab. D, oficial), retificação de dados: habeas data · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q32]]
 >
 > > [!question]- 06/10 (mesma captura, sem hora registrada) · Direito Constitucional · IBAM (Auditor Fiscal Municipal, Pref Caruaru 2023) — Competência privativa da União: dados pessoais (CF, art. 22, XXX)
 > > Compete privativamente à União legislar sobre:
@@ -1830,6 +1844,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Constitucional#União: Bens e Competências Exclusivas, Privativas, Comuns e Concorrentes (arts. 20 a 24 da CF/1988)]] — **grifado agora**: art. 22, XXX. A lupa do heading já traz o par "organizar e fiscalizar dados pessoais (21, XXVI) × legislar sobre dados pessoais (22, XXX)". Os incisos V (produção e consumo) e XV do art. 24 **não estão** na lista do cofre, que pula do IV ao VI e do XIII ao XVI.
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:1200` · TEC #3058433 (comentário da questão), CF art. 22, XXX, e art. 24
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova I) Q35 (gab. C, oficial), lei municipal sobre propaganda comercial · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q35]]
 
 ### 25/09
 
@@ -1894,7 +1910,7 @@ tags:
 > > > [[P1 - Direito Constitucional#Dos Princípios Gerais (Sistema Tributário Nacional, arts. 145 a 149-B da CF/1988)]] (taxas/contribuição de melhoria) + [[P2 - Direito Tributário]]:3580 (ganho de capital como provento, só na venda) — ambos já no cofre; não precisei regrifar.
 > > > **Fonte:** TEC (comentário da questão) · cofre `MATERIAS/P1 - Direito Constitucional.md:1852` e `MATERIAS/P2 - Direito Tributário.md:3580`
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** ✅ Condiz — a IBAM 2026 Bragança Q20 e Q32 cobraram a base de cálculo da taxa pela SV 29, e a Q32 (item 8), a contribuição de melhoria · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q20]]; a São Vicente Q59 (gab. D) usou o §2º com a SV 29 como distrator, na alternativa (C) · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q32]] · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q59]] — e a IBAM 2026 Guarulhos Tarde Q85 (gab. D, preliminar) cobrou a contribuição de melhoria vinculada à valorização (limite total = custo da obra, limite individual = acréscimo de cada imóvel, CTN arts. 81 e 82), e a Q86 (gab. D, preliminar), a taxa de pavimentação como serviço geral e indivisível, a mesma regra da alternativa (B) deste item · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q85]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q86]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** ✅ Condiz — a IBAM 2026 Bragança Q20 e Q32 cobraram a base de cálculo da taxa pela SV 29, e a Q32 (item 8), a contribuição de melhoria · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q20]]; a São Vicente Q59 (gab. D) usou o §2º com a SV 29 como distrator, na alternativa (C) · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q32]] · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q59]] — e a IBAM 2026 Guarulhos Tarde Q85 (gab. D, preliminar) cobrou a contribuição de melhoria vinculada à valorização (limite total = custo da obra, limite individual = acréscimo de cada imóvel, CTN arts. 81 e 82), e a Q86 (gab. D, preliminar), a taxa de pavimentação como serviço geral e indivisível, a mesma regra da alternativa (B) deste item · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q85]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q86]]
 >
 > > [!question]- 25/09 (mesma captura, sem hora registrada) · Direito Constitucional · IBAM (Auditor Fiscal Municipal, Pref Caruaru 2023) — Limitações ao poder de tributar: legalidade, confisco, pedágio, anterioridade
 > > Com relação aos limites ao poder de tributar, assinale a alternativa correta:
@@ -1913,7 +1929,7 @@ tags:
 > > > [[P1 - Direito Constitucional#Limitações do Poder de Tributar (arts. 150 a 152 da CF/1988)]] — a Lupa da tabela anterioridade anual × nonagesimal já está no cofre; não precisei regrifar.
 > > > **Fonte:** TEC (comentário da questão) · cofre `MATERIAS/P1 - Direito Constitucional.md:1893`
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (Limitações do Poder de Tributar), outro ângulo — a IBAM 2026 São Vicente Q44 cobrou as exceções da anterioridade (IPI, IPVA) e a Q30, os arts. 151 e 152; a alternativa (A) deste item (aumentar tributo por ato administrativo) nega a mesma reserva legal do art. 97 que a Q51 cobrou · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q44]] · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q30]] · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q51]]; a Guarulhos Tarde Q89 (gab. C, preliminar) cobrou a anterioridade anual e a nonagesimal cumulativas para o ITCMD (art. 150, III, "b" e "c"), o mesmo ângulo da alternativa (D) deste item, e não o da (A) que o Pedro marcou · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q89]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading (Limitações do Poder de Tributar), outro ângulo — a IBAM 2026 São Vicente Q44 cobrou as exceções da anterioridade (IPI, IPVA) e a Q30, os arts. 151 e 152; a alternativa (A) deste item (aumentar tributo por ato administrativo) nega a mesma reserva legal do art. 97 que a Q51 cobrou · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q44]] · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q30]] · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q51]]; a Guarulhos Tarde Q89 (gab. C, preliminar) cobrou a anterioridade anual e a nonagesimal cumulativas para o ITCMD (art. 150, III, "b" e "c"), o mesmo ângulo da alternativa (D) deste item, e não o da (A) que o Pedro marcou · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q89]]
 >
 > > [!question]- 25/09 (mesma captura, sem hora registrada) · Direito Constitucional · IBAM (Analista Tributário, Pref Saquarema 2023) — Repartição das receitas tributárias: o que cabe ao Município
 > > No que tange à repartição das receitas tributárias, a alternativa que apresenta corretamente o que caberá ao Município é:
@@ -1933,7 +1949,7 @@ tags:
 > > > [[P1 - Direito Constitucional#Da Repartição das Receitas Tributárias (arts. 157 a 162 da CF/1988)]] — a tabela "mapa da repartição" já cobre exatamente os percentuais de ICMS (25%/65% VAF/35% lei estadual) e IPVA (50%, por licenciamento); não precisei regrifar.
 > > > **Fonte:** TEC (comentário da questão) · cofre `MATERIAS/P1 - Direito Constitucional.md:2037` (ICMS) e `:2044` (art. 157, I)
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** ✅ Condiz — a IBAM 2025 Arraial do Cabo Q6 (gab. D) cobrou o mesmo dispositivo, o art. 158 (o que cabe ao Município: 25% do ICMS, 50% do IPVA), trocando o percentual do IPVA; a IBAM 2026 Bragança Q30 cobriu a repartição do Imposto Seletivo no FPM · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q6]] · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q30]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** ✅ Condiz — a IBAM 2025 Arraial do Cabo Q6 (gab. D) cobrou o mesmo dispositivo, o art. 158 (o que cabe ao Município: 25% do ICMS, 50% do IPVA), trocando o percentual do IPVA; a IBAM 2026 Bragança Q30 cobriu a repartição do Imposto Seletivo no FPM · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q6]] · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q30]]
 >
 > > [!question]- 25/09 (mesma captura, sem hora registrada) · Direito Constitucional · IBAM (Procurador Jurídico I, Pref Piraí 2019) — Emenda parlamentar a projeto de iniciativa exclusiva do Executivo (orçamento)
 > > Em virtude de fortes chuvas, certo Município concedeu aluguel social aos moradores em risco de deslizamento. Após quase um ano, o Chefe do Executivo apresentou projeto de lei para revogar o benefício, mas foi aposta emenda parlamentar para mantê-lo por mais um ano. A respeito, é correto afirmar:
@@ -1953,7 +1969,7 @@ tags:
 > > > [[P1 - Direito Constitucional#Dos Orçamentos (Finanças Públicas, arts. 165 a 169 da CF/1988)]] — o cofre cobre PPA/LDO/LOA e a vedação geral de vincular receita, mas o dispositivo específico desta questão (art. 63, I, c/c art. 166, §§ 3º-4º, sobre emenda a projeto de iniciativa exclusiva) não está lá — não está no cofre.
 > > > **Fonte:** TEC (comentário da questão)
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** ✅ Condiz — FCC 2026 SEFAZ-GO (Básicos) Q29 (gab. B, preliminar) cobrou os limites do poder de emenda (pertinência temática, sem criar despesa) e deu como compatível a emenda que só muda a espécie do projeto, sem alterar o teor · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q29]]. 🔶 Mesmo tópico (processo legislativo), outro ângulo — a IBAM 2026 Guarulhos Manhã Q54 (gab. E, preliminar) cobrou a lei delegada (art. 68, caput e §2º: solicitação do Presidente e resolução do Congresso), a MP (60 + 60 dias) e a iniciativa popular, não a emenda parlamentar a projeto de iniciativa exclusiva (art. 63, I) nem o art. 166; nenhuma das 9 provas cobrou a regra de emenda com aumento de despesa · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q54]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** ✅ Condiz — FCC 2026 SEFAZ-GO (Básicos) Q29 (gab. B, preliminar) cobrou os limites do poder de emenda (pertinência temática, sem criar despesa) e deu como compatível a emenda que só muda a espécie do projeto, sem alterar o teor · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q29]]. 🔶 Mesmo tópico (processo legislativo), outro ângulo — a IBAM 2026 Guarulhos Manhã Q54 (gab. E, preliminar) cobrou a lei delegada (art. 68, caput e §2º: solicitação do Presidente e resolução do Congresso), a MP (60 + 60 dias) e a iniciativa popular, não a emenda parlamentar a projeto de iniciativa exclusiva (art. 63, I) nem o art. 166; nenhuma das 9 provas cobrou a regra de emenda com aumento de despesa · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q54]]
 
 ### 22/09
 
@@ -1993,7 +2009,7 @@ tags:
 > > > [[P1 - Direito Constitucional#União: Bens e Competências Exclusivas, Privativas, Comuns e Concorrentes (arts. 20 a 24 da CF/1988)]] — **grifado agora:** "trânsito e transporte" (art. 22, XI) e "procedimentos em matéria processual" (art. 24, XI). O cofre já tinha até essa lupa comparativa inteira (linha 807) montada exatamente com esse par.
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:766` e `:776`
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo tópico (repartição de competências), outro ângulo — FCC 2026 SEFAZ-GO (Básicos) Q22 (gab. B, preliminar) cobrou a competência suplementar do Município (art. 30, I e II) para lei de relicitação, trocando "Município" por "Estado" nas erradas, e não a lista do art. 24 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q22]] · **Também (23/10):** 🔶 Mesmo tópico, outro ângulo — a FCC 2026 SEFAZ-MT (FTE, Gerais e Básicos) Q74 (gab. E, preliminar) cobrou o art. 24, § 4º (suspensão da lei estadual no que for contrário), não o rol do que não é competência concorrente · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q74]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo tópico (repartição de competências), outro ângulo — FCC 2026 SEFAZ-GO (Básicos) Q22 (gab. B, preliminar) cobrou a competência suplementar do Município (art. 30, I e II) para lei de relicitação, trocando "Município" por "Estado" nas erradas, e não a lista do art. 24 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q22]] · **Também (23/10):** 🔶 Mesmo tópico, outro ângulo — a FCC 2026 SEFAZ-MT (FTE, Gerais e Básicos) Q74 (gab. E, preliminar) cobrou o art. 24, § 4º (suspensão da lei estadual no que for contrário), não o rol do que não é competência concorrente · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q74]] — **SEFAZ-AM:** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova I) Q35 (gab. C, oficial), lei municipal sobre propaganda comercial · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q35]]
 >
 > > [!question]- 22/09 22:10 · Direito Constitucional · IBAM (Procurador Jurídico I, Pref Piraí 2019) — Mecânica do art. 24: normas gerais, suplementar, plena
 > > TEC #1748614. A repartição de competência concorrente constitucional de que trata o art. 24 da Constituição Federal permite à União legislar acerca de normas gerais, aos Estados e ao Distrito Federal legislar sobre matéria de interesse regional, bem como aos Municípios (art. 30 da CF) legislar sobre matéria de interesse local, conforme as matérias especificadas no texto Constitucional. Sobre esse tema, é correto concluir que:
@@ -2028,7 +2044,7 @@ tags:
 > > > [[P1 - Direito Constitucional#União: Bens e Competências Exclusivas, Privativas, Comuns e Concorrentes (arts. 20 a 24 da CF/1988)]] — os §§ 1º a 4º **já estavam grifados** (texto literal na linha 780 e a lupa da "engrenagem do art. 24" na linha 813); nada novo a grifar.
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:774` (resumo) e `:779` (texto literal dos §§ 1º a 4º)
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo tópico (normas gerais e competência suplementar), outro ângulo — FCC 2026 SEFAZ-GO (Básicos) Q22 (gab. B, preliminar): a alternativa (C) fala em competência suplementar em matéria concorrente, mas a certa é a do Município (art. 30, II) · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q22]] · **Também (23/10):** ✅ Condiz — a FCC 2026 SEFAZ-MT (FTE, Gerais e Básicos) Q74 (gab. E, preliminar) cobrou o art. 24, § 4º: a lei federal superveniente suspende a estadual só no que lhe for contrário; a alternativa (D) traz a «competência plena que se estabiliza», a mesma confusão da sua (B) · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q74]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo tópico (normas gerais e competência suplementar), outro ângulo — FCC 2026 SEFAZ-GO (Básicos) Q22 (gab. B, preliminar): a alternativa (C) fala em competência suplementar em matéria concorrente, mas a certa é a do Município (art. 30, II) · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q22]] · **Também (23/10):** ✅ Condiz — a FCC 2026 SEFAZ-MT (FTE, Gerais e Básicos) Q74 (gab. E, preliminar) cobrou o art. 24, § 4º: a lei federal superveniente suspende a estadual só no que lhe for contrário; a alternativa (D) traz a «competência plena que se estabiliza», a mesma confusão da sua (B) · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q74]] — **SEFAZ-AM:** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova I) Q35 (gab. C, oficial), lei municipal sobre propaganda comercial · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q35]]
 >
 > > [!question]- 22/09 22:12 · Direito Constitucional · IBAM (Procurador Legislativo, CM Paraíba do Sul 2025) — Subsídios de Prefeito, Vice e Secretários: iniciativa de lei
 > > TEC #3724487. Com base em disposição da Constituição Federal acerca dos subsídios do Prefeito, Vice-Prefeito e Secretários Municipais, é correto afirmar que:

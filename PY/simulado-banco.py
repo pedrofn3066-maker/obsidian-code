@@ -42,9 +42,10 @@ PROVAS = VAULT / "Questoes" / "Provas"
 CADERNOS = VAULT / "Questoes" / "Cadernos"
 AULA = VAULT / "Questoes" / "Aula"
 PASTAS_NOTA = (VAULT / "MATERIAS",)  # RS arquivado (05/12/2026)
+# "fora do programa RFB": rótulo da disciplina nas provas FGV estaduais (ICMS e lei estadual; desde 07/12/2026)
 # Inglês só fica de fora na régua FCC: a prova da RFB (FGV) cobra Língua Inglesa (desde 07/12/2026)
 FORA = re.compile(r"Legisla[cç][aã]o Tribut[aá]ria Estadual|Goi[aá]s|\(GO\)|Mato Grosso|\(MT\)|Realidade|"
-                  r"Geografia|Hist[oó]ria|Auditoria fiscal \(MT\)" + (r"|Ingl[eê]s" if BANCA_ALVO == "FCC" else ""), re.I)
+                  r"Geografia|Hist[oó]ria|Auditoria fiscal \(MT\)|fora do programa RFB" + (r"|Ingl[eê]s" if BANCA_ALVO == "FCC" else ""), re.I)
 RE_LINK = re.compile(r"\[\[([^\]|#]+)#([^\]|]+)(?:\|[^\]]*)?\]\]")
 TAM = (("curta", 600), ("média", 1400), ("grande", 10 ** 9))
 MISTURA = {"curta": 0.30, "média": 0.45, "grande": 0.25}

@@ -457,6 +457,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Fluência de Dados BD#- Otimização (Tuning) em Banco de Dados]] (`MATERIAS/P2 - Fluência de Dados BD.md:776`) · desnormalização em [[P2 - Fluência de Dados BD#- Modelagem Dimensional]] (`:639`). O otimizador por custo não está no cofre.
 > > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados BD.md:639, 776-779`; comentário do TEC (análise item a item)
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q27 (gab. D, oficial), índices multiníveis dinâmicos · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q27]]
 >
 > > [!question]- 06/11 (mesma captura, sem hora registrada) · Fluência de Dados BD · CEBRASPE (SEPLAN RR, 2023, #2271546) — Esquema estrela: fato no centro, dimensões ao redor, FKs da fato para as dimensões
 > > Julgue o próximo item a respeito do conceito de data warehousing. O esquema em estrela é uma abordagem adotada por data warehouses relacionais e composta por tabela de fatos, várias tabelas de dimensão e chaves estrangeiras da tabela de fatos para as tabelas de dimensão.
@@ -726,6 +728,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Fluência de Dados BD#- Otimização (Tuning) em Banco de Dados]] (`MATERIAS/P2 - Fluência de Dados BD.md:764`) — o resumo já separa B-tree, hash e bitmap; a nota não diz que a B-tree é o **padrão** (só aparece como "em geral B-Tree ou hash" em `:285`). Não grifei agora.
 > > > **Fonte:** comentário do TEC (cita Navathe, p. 424); cofre `MATERIAS/P2 - Fluência de Dados BD.md:764` e `:285`.
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q27 (gab. D, oficial), índices multiníveis dinâmicos · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q27]]
 >
 > > [!question]- 03/11 (mesma captura, sem hora registrada) · Fluência de Dados [BD] · VUNESP (Analista de Políticas Públicas, Pref. SP, 2023, #2579736) — Drill down detalha; drill up resume (e floco de neve economiza disco)
 > > Sobre conceitos, modelagem e técnicas relacionados ao uso de Business Intelligence (BI) nas organizações, assinale a alternativa **correta**.
@@ -755,6 +759,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Fluência de Dados BD#- OLAP e suas diferenças com OLTP]] (`MATERIAS/P2 - Fluência de Dados BD.md:721-722`, drill down e drill up) e [[P2 - Fluência de Dados BD#- Modelagem Dimensional]] (`:640-649`, estrela × floco de neve) — já estavam na nota, com a tabela grifada; não grifei agora.
 > > > **Fonte:** comentário do TEC (Turban, BI); cofre `MATERIAS/P2 - Fluência de Dados BD.md:721-722` e `:640-649`.
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q28 (gab. C, oficial), drill-down no OLAP · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q28]]
 >
 > > [!question]- 03/11 (mesma captura, sem hora registrada) · Fluência de Dados [BD] · CEBRASPE (Auditor Público Externo, TCE-RS, 2025, #3663365) — OLAP: decomposição (*slice/dice*) cria a vista bidimensional do cubo
 > > Julgue o próximo item, relativos a data warehouse, ETL e OLAP.
@@ -775,6 +781,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Fluência de Dados BD#- OLAP e suas diferenças com OLTP]] (`MATERIAS/P2 - Fluência de Dados BD.md:718-719`) — traz *slice* e *dice*, mas **não** o termo "decomposição" nem a vista bidimensional. Não grifei.
 > > > **Fonte:** comentário do TEC (referência: "O que é OLAP", AWS); cofre `MATERIAS/P2 - Fluência de Dados BD.md:718-719`.
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q28 (gab. C, oficial), drill-down no OLAP · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q28]]
 >
 > > [!question]- 03/11 (mesma captura, sem hora registrada) · Fluência de Dados [BD] · CEBRASPE (Auditor de Controle Externo, TC-DF, 2024, #3173385) — PaaS: o sistema operacional não é do usuário
 > > A respeito de computação em nuvem, julgue o item a seguir.

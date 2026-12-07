@@ -351,6 +351,11 @@ Segundo o STF, as contribuições residuais não poderão ter fato gerador ou b
 
 ### Imposto, competências especiais e a não afetação
 
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q59 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** exceção — Imposto sobre Grandes Fortunas; a certa é "(D) Deve ser criado por lei complementar e sua arrecadação irá compor o Fundo de Combate e Erradicação da Pobreza."
+> **Lastro:** PDF p. 15 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q59]]
+
 > *(Resumo Conceito de Tributo, p. 27–33)*
 
 **Imposto (CTN, art. 16):** tributo cujo fato gerador é <mark>independente de qualquer atividade estatal específica</mark> relativa ao contribuinte — não é contraprestacional; custeia os serviços gerais (*uti universi*). ⚠️ "imposto" ≠ "tributo" (imposto é só uma espécie). *(Resumo Conceito de Tributo, p. 27–28)*
@@ -522,6 +527,11 @@ Segundo o STF, as contribuições residuais não poderão ter fato gerador ou b
 > **Como cobrou:** cálculo — a certa diz: "por cada um dos proprietários dos imóveis que se valorizaram em R$ 7.000,00 é de R$ 7.000,00."
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q2]]
 
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q52 (gab. E · oficial)
+> **Trecho usado:** "[[P2 - Direito Tributário#Taxas (arts. 77 a 80)]]: a SV 29 e o art. 77 (definição) já estão aqui."
+> **Como cobrou:** conceito — Contribuição de melhoria pela valorização; a certa é "(E) Contribuição de Melhoria."
+> **Lastro:** PDF p. 11 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q52]]
+
 ### DL 195/67 e a valorização como fato gerador
 
 > *(Resumo Conceito de Tributo, p. 62–66)*
@@ -543,7 +553,7 @@ Segundo o STF, as contribuições residuais não poderão ter fato gerador ou b
 > - [[P2 - Direito Tributário#Classificação dos Tributos;]]: tributo vinculado (depende de obra pública).
 
 #### Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)
-- [ ] status [dom:: 3] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 3] [peso:: 3] [prova:: 2]
 
 *(CF/88, ed. Senado 2026, pp. 18–19, 88–89 e 120–121)*
 
@@ -563,6 +573,16 @@ Segundo o STF, as contribuições residuais não poderão ter fato gerador ou b
 > **Trecho usado:** "Déficit atuarial | a contribuição ordinária de aposentados e pensionistas pode incidir sobre o que superar o salário mínimo (§ 1º-A); a extraordinária é facultada…"
 > **Como cobrou:** literalidade — a certa é "(D) por meio de lei, cobradas tanto dos servidores ativos, como dos aposentados e dos pensionistas, e poderão ter alíquotas progressivas"
 > **Lastro:** PDF p. 10 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q29]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q50 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — IRPJ × CSLL: destinação; a certa é "(B) A destinação da CSLL é para a Seguridade Social, enquanto a do IRPJ pode ser utilizada para qualquer despesa do Fisco, após a repartição com Estados e Municípios."
+> **Lastro:** PDF p. 10 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q50]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q51 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Destino da contribuição do trabalhador; a certa é "(A) A contribuição previdenciária custeia unicamente a Previdência Social."
+> **Lastro:** PDF p. 10 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q51]]
 
 *(CF/88, ed. Senado 2026, pp. 88–89)*
 
@@ -885,6 +905,11 @@ Distinção de regime: <mark style="background:#fff88f">preço público/tarifa �
 > **Como cobrou:** jurisprudência — Imunidade recíproca: não alcança taxas; estatal concorrencial; a certa é "(E) A taxa de coleta de lixo domiciliar poderia ser cobrada diretamente da União, proprietária do imóvel."
 > **Lastro:** PDF p. 8 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q25]]
 
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Específicos) · Q36 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Ação declaratória contra cobrança futura de IPTU; a certa é "(A) Ação Declaratória de Inexigibilidade de Tributo."
+> **Lastro:** PDF p. 11 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q36]]
+
 **Religiosa (art. 150, VI, "b"):** incondicionada; não alcança a contribuição sindical (RE 129.930); imóvel alugado a terceiros fica imune se a renda for aplicada nas finalidades (SV 52/Súm. 724); ⚠️ a <mark>maçonaria não é religião</mark> (RE 562.351); cemitérios são extensão do templo (RE 578.562); o <mark>ônus da prova é do Fisco</mark> (ARE 800.395). A **EC 116/2022** (art. 156, §1º-A) imunizou o IPTU do templo mesmo quando a entidade é apenas <mark>locatária</mark>. *(Resumo Imunidades Tributárias, p. 28–31)*
 
 > [!quote]- Texto literal: CF, art. 156, §1º-A (Resumo Imunidades Tributárias, p. 30)
@@ -1032,7 +1057,7 @@ O CTN previa anterioridade só para impostos sobre patrimônio e renda (art. 104
 > **Lastro:** PDF p. 12 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q37]]
 
 #### Art. 150, §§ 1º a 7º (CF/88)
-- [ ] status [dom:: 3] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 3] [peso:: 3] [prova:: 2]
 
 *(CF/88, ed. Senado 2026, p. 90)*
 
@@ -1074,6 +1099,11 @@ O CTN previa anterioridade só para impostos sobre patrimônio e renda (art. 104
 > **O padrão:** cenário datado (publicação em 17/11/2025, efeitos em 1º/02/2026) e a pergunta é a partir de quando se cobra. (padrão de 1 prova, não confirmado)
 > **A armadilha:** (B) a eficácia "fica suspensa até o primeiro dia do exercício financeiro seguinte ao do cumprimento da noventena"; (D) o ITCMD "figura no rol de exceções constitucionais"; (E) a lei "vulnera o princípio da anterioridade anual, embora atenda integralmente ao princípio da anterioridade nonagesimal".
 > **Como resolver:** as listas do § 1º não trazem o ITCMD, então valem as duas anterioridades ao mesmo tempo: a de exercício (1º de janeiro de 2026) e a de 90 dias (17/11/2025 mais 90 dias dá cerca de 15/02/2026, conta feita a partir das datas do enunciado, não está no gabarito); a cobrança sai na última data.
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q60 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** exceção — Impostos federais sujeitos à noventena; a certa é "(A) Imposto sobre Produtos Industrializados / Imposto sobre Propriedade Territorial Rural."
+> **Lastro:** PDF p. 15 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q60]]
 
 ### Transparência (art. 150, §5º) — Lei 12.741/2012
 
@@ -1436,7 +1466,7 @@ tec resumo:
 > - [[P2 - Direito Tributário#Anterioridade — CTN × CF (art. 104 × CF 150, III)]]: o art. 104 e a anterioridade.
 
 ### Interpretação e Integração da Legislação Tributária (arts. 107 a 112 do CTN);
-- [x] status [dom:: 2] [peso:: 3] [prova:: 2] ✅ 2026-09-14
+- [x] status [dom:: 2] [peso:: 3] [prova:: 3] ✅ 2026-09-14
 Tec resumo : (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/591?indice=1&materia=589).
 
 > Art. 110. <mark style="background:rgba(255,0,0,0.25)">A lei tributária não pode alterar a definição</mark>, o conteúdo e o alcance de institutos, conceitos e formas de direito privado, utilizados, expressa ou implicitamente, pela Constituição Federal, pelas <mark style="background:rgba(18, 123, 223, 0.55)">Constituições dos Estados, ou pelas Leis Orgânicas do Distrito Federal ou dos Municípios</mark>, para definir ou limitar competências tributárias.
@@ -1465,6 +1495,11 @@ Tec resumo : (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/591?ind
 > **O padrão:** três dos quatro itens desfazem um limite do CTN. (padrão de 1 prova, não confirmado)
 > **A armadilha:** "a equidade pode ser utilizada… para dispensar o pagamento de tributo devido"; "a analogia… para exigir tributo não previsto em lei"; "princípios gerais de direito privado… para alterar a definição de institutos de direito privado".
 > **Como resolver:** equidade não dispensa tributo devido (art. 108, §2º); analogia não cria tributo (§1º); o direito privado dá o conceito, não o efeito tributário (art. 109); o art. 110 protege os conceitos que a CF usa para definir competências.
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q54 (gab. E · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** rol/lista fechada — Ordem de integração da legislação tributária; a certa é "(E) analogia, princípios gerais de Direito Tributário, princípios gerais de Direito Público e equidade. FGV"
+> **Lastro:** PDF p. 11 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q54]]
 
 **Art. 110 (exemplo):** a CF usa "propriedade" para outorgar o IPTU; o legislador não pode distorcer o conceito para ampliar a competência.
 
@@ -1753,6 +1788,11 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/593)
 
 #### Domicílio tributário (art. 127)
 
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q47 (gab. E · oficial)
+> **Trecho usado:** "Lastro: PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q27]]"
+> **Como cobrou:** caso concreto — Recusa do domicílio eleito; a certa é "(E) Não assiste razão à sociedade empresária, pois a autoridade administrativa pode recusar o domicílio eleito, quando impossibilite ou dificulte a arrecadação ou a fiscalização do tributo. FGV"
+> **Lastro:** PDF p. 10 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q47]]
+
 **Regra geral:** eleição pelo contribuinte. Sem eleição:
 
 | Sujeito | Domicílio |
@@ -1789,7 +1829,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/593)
 
 
 ## Responsabilidade Tributária
-- [x] status [dom:: 1] [peso:: 3] [prova:: 4] ✅ 2026-09-14
+- [x] status [dom:: 1] [peso:: 3] [prova:: 5] ✅ 2026-09-14
 
 >Art. 97. **Somente a lei pode estabelecer:** 
   III - a definição do fato gerador da obrigação tributária principal, ressalvado o disposto no inciso I do § 3º do art. 52, e do seu **sujeito passivo;**
@@ -1938,6 +1978,16 @@ VII - os sócios, no caso de liquidação de sociedade de pessoas.
 > **Como cobrou:** literalidade — a certa diz: "lei ordinária pode atribuir, de modo expresso, a terceira pessoa, desde que vinculada ao fato gerador da respectiva obrigação, a responsabilidade pelo crédito tributário, excluindo …"
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q10]]
 
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q48 (gab. D · oficial)
+> **Trecho usado:** "I - integralmente, se o alienante cessar a exploração do comércio, indústria ou atividade;"
+> **Como cobrou:** exceção — Aquisição em alienação judicial na falência; a certa é "(D) Não responderá, por ter havido alienação judicial em processo de falência."
+> **Lastro:** PDF p. 10 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q48]]
+
+> [!tip]- Lupa de prova: Sucessão na alienação judicial da falência
+> **O padrão:** Caso de compra de estabelecimento em falência, com mesmo nome e lojas, para tentar levar à sucessão do art. 133. (padrão de 1 prova FGV estadual, não confirmado)
+> **A armadilha:** 'responderá integralmente por ter adquirido o fundo de comércio' (regra do caput) e 'subsidiariamente' (inciso II).
+> **Como resolver:** Alienação judicial na falência afasta a sucessão (art. 133, § 1º, I), salvo adquirente sócio, parente ou agente do falido (§ 2º).
+
 ### Sucessão empresarial, denúncia espontânea e responsabilidade do sócio
 
 > *(Resumo Responsabilidade Tributária, p. 5–59)*
@@ -1969,7 +2019,7 @@ VII - os sócios, no caso de liquidação de sociedade de pessoas.
 # Bloco C:   
 ## Crédito Tributário;   
 ### Lançamento
-- [x] status [dom:: 1] [peso:: 3] [prova:: 9] ✅ 2026-09-14
+- [x] status [dom:: 1] [peso:: 3] [prova:: 11] ✅ 2026-09-14
 
 Art. 149. O lançamento **é efetuado e revisto de ofício pela autoridade administrativa** nos seguintes casos:  
 [...]  
@@ -2151,6 +2201,21 @@ O **art. 144** (lei aplicável ao lançamento) está transcrito na seção de Vi
 > **Trecho usado:** "Art. 150 O lançamento por homologação, que ocorre quanto aos tributos cuja legislação atribua ao sujeito passivo o dever de antecipar o pagamento sem prévio"
 > **Como cobrou:** conceito — a certa diz: "deverá proceder ao lançamento de ofício do valor integral do ICMS devido na operação, pois o pagamento antecipado não extinguiu definitivamente o crédito tributário, computando …"
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q33]]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q61 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — Novos critérios de fiscalização retroagem ao lançamento; a certa é "(A) Não assiste, pois se aplica ao lançamento a legislação que, posteriormente à ocorrência do fato gerador da obrigação, tenha instituído novos critérios de apuração ou processos de fiscalização."
+> **Lastro:** PDF p. 15 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q61]]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Específicos) · Q32 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — Revisão de ofício da declaração de IRPF; a certa é "(D) Por meio de revisão de ofício pela Administração, se comprovada omissão em relação a tais valores, dentro do prazo de homologação."
+> **Lastro:** PDF p. 10 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q32]]
+
+> [!tip]- Lupa de prova: Lei posterior no lançamento e revisão de ofício
+> **O padrão:** A FGV cobrou o art. 144, § 1º (novos critérios de fiscalização aplicam-se a fatos anteriores) e o art. 149 (revisão de ofício da declaração omissa). (padrão de 1 prova FGV estadual, não confirmado)
+> **A armadilha:** Alternativas que tratam a lei de fiscalização como lei material ('só para fatos futuros') ou deixam a correção só ao contribuinte.
+> **Como resolver:** Lei de fiscalização e apuração é procedimental: vale para fatos passados; omissão comprovada autoriza o lançamento de ofício dentro do prazo decadencial.
 
 ### Constituição do crédito e lançamento (LC 236/2026)
 
@@ -2338,6 +2403,16 @@ O **art. 144** (lei aplicável ao lançamento) está transcrito na seção de Vi
 > **O padrão:** a FGV cobrou por literalidade (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 0 prova(s) de outras bancas e tem 1 entrada(s) suas no caderno de erros.
 > **A armadilha:** **(B)** nega a aplicação subsidiária da moratória; **(C)** troca a lei geral do ente pela lei federal; **(D)** e **(E)** tiram o parcelamento da suspensão.
 > **Como resolver:** volte ao trecho da nota: "salvo disposição de lei, não exclui juros e multas".
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q62 (gab. C · oficial)
+> **Trecho usado:** "Parcelamento (art. 155-A): concedido na forma e condição de lei específica; salvo disposição de lei, não exclui juros e multas; a moratória é subsidiária (§2º);…"
+> **Como cobrou:** exceção — Parcelamento do devedor em recuperação judicial; a certa é "(C) A lei específica estadual dispondo sobre as condições de parcelamento dos créditos tributários do devedor em recuperação judicial pode estabelecer prazos de parcelamento inferiores aos concedidos pela lei federal específica…"
+> **Lastro:** PDF p. 16 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q62]]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Específicos) · Q39 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** troca de termo — Depósito integral × consignação; a certa é "(A) O depósito do montante integral suspende o crédito tributário e a consignação o extingue; este exige outros fundamentos, tais como a subordinação do pagamento do tributo ao pagamento de outro…"
+> **Lastro:** PDF p. 11 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q39]]
 
 **Manifestação de inconformidade (art. 151, III):** instrumento da Lei 9.430/96, art. 74, §9º (não homologação de compensação). ⚠️ **SV 21** e **Súm. STJ 373:** é inconstitucional/ilegítimo exigir <mark>depósito prévio</mark> para recurso administrativo. *(Resumo Suspensão, p. 16–17)*
 
@@ -2705,6 +2780,11 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 > **Trecho usado:** "§ 2º Julgada procedente a consignação, o pagamento se reputa efetuado e a importância consignada é convertida em renda; julgada improcedente a consignação no todo"
 > **Como cobrou:** literalidade — a certa diz: "cobrado desse contribuinte, acrescido de juros de mora e das penalidades cabíveis, apenas."
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q20]]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Específicos) · Q39 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** troca de termo — Depósito integral × consignação; a certa é "(A) O depósito do montante integral suspende o crédito tributário e a consignação o extingue; este exige outros fundamentos, tais como a subordinação do pagamento do tributo ao pagamento de outro…"
+> **Lastro:** PDF p. 11 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q39]]
 
 
 #### Restituição (arts. 165 a 169)
@@ -3369,7 +3449,7 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 > - [[P2 - Direito Tributário#Processo Administrativo Fiscal (arts. 208-A a 208-J do CTN)]]: o art. 208-G (precedente vinculante) e o 211-B.
 
 ### Fiscalização Tributária (arts. 194 a 200 do CTN)
-- [x] status [dom:: 3.5] [peso:: 3] [prova:: 3] ✅ 2026-10-13
+- [x] status [dom:: 3.5] [peso:: 3] [prova:: 4] ✅ 2026-10-13
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q28 (gab. D · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -3427,6 +3507,16 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 > **Como cobrou:** literalidade — a certa é "(B) A afirmação III é verdadeira e a afirmação IV é falsa". O item III: o Fiscal "possui o dever de manter o sigilo fiscal sobre as informações econômico fiscais dos contribuintes, sob pena de responsabilidade administrativa, civil e penal".
 > **Lastro:** Caderno tipo 3, p. 19 · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q39]]
 
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Específicos) · Q38 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — Administradora de bens deve informar o Fisco; a certa é "(D) A sociedade empresária não está correta, porque ela está obrigada a prestar todas as informações de que disponha com relação aos bens, negócios ou atividades de terceiros."
+> **Lastro:** PDF p. 11 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q38]]
+
+> [!tip]- Lupa de prova: Dever de informar de terceiros
+> **O padrão:** Pessoa do rol do art. 197 intimada por escrito que se recusa a informar. (padrão de 1 prova FGV estadual, não confirmado)
+> **A armadilha:** Alegar sigilo bancário ou cláusula contratual.
+> **Como resolver:** Se está no rol do art. 197 (administradores de bens, bancos, corretores etc.), deve informar; só o sigilo profissional legal afasta.
+
 > [!quote]- Texto literal: Art. 198, §§4º-5º (L. 5.172/1966, redação da LC 208/2024, p. 2)
 > § 4º Sem prejuízo do disposto no art. 197, a administração tributária poderá requisitar informações cadastrais e patrimoniais de sujeito passivo de crédito tributário a órgãos ou entidades, públicos ou privados, que, inclusive por obrigação legal, operem cadastros e registros ou controlem operações de bens e direitos.
 >
@@ -3441,7 +3531,7 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 
 
 ### Sigilo bancário e acesso do Fisco (LC 105/2001)
-- [x] status [dom:: 3] [peso:: 3] [prova:: 4] ✅ 2026-10-27
+- [x] status [dom:: 3] [peso:: 3] [prova:: 5] ✅ 2026-10-27
 
 > [!info] Fonte e data do texto
 > **Lei Complementar nº 105, de 10/01/2001** (sigilo das operações de instituições financeiras). Os textos literais abaixo foram conferidos, parágrafo a parágrafo, contra a página do Planalto (`planalto.gov.br/ccivil_03/leis/lcp/lcp105.htm`) em **27/10/2026**; a cópia recebida (Gemini) saiu idêntica. Anotações do Planalto: o art. 1º, § 3º, VII foi incluído pela **LC 166/2019** e o VIII pela **LC 224/2025** (o Planalto marca "Produção de efeitos" no VIII; **não conferi** essa nota). Os arts. 12 (vigência na publicação) e 13 (revoga o art. 38 da Lei 4.595/1964) ficaram de fora. Esta seção existe só aqui; na nota da Bahia a mesma lei já tem outro tratamento: [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]].
@@ -3696,6 +3786,11 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 > **A armadilha:** (A) "fundada suspeita… ou quando houver expressa autorização judicial"
 > **Como resolver:** art. 6º: processo administrativo instaurado ou procedimento fiscal em curso e exame indispensável; não depende de ordem judicial (STF, ADI 2.859)
 
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q44 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** rol/lista fechada — Operações financeiras na LC 105; a certa é "(B) A aquisição por sociedade aberta de suas próprias ações."
+> **Lastro:** PDF p. 9 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q44]]
+
 **Arts. 7º, 8º e 9º — CVM, declaração das formalidades e comunicação ao Ministério Público.** A **CVM**, em inquérito administrativo instaurado, pode solicitar à autoridade judiciária o <mark style="background:#fff88f">levantamento do sigilo</mark> junto às instituições financeiras sobre bens, direitos e obrigações de quem esteja sujeito ao seu poder disciplinar; BACEN e CVM mantêm **permanente intercâmbio** de informações sobre inspeções, inquéritos e penalidades (art. 7º). O cumprimento das exigências dos **arts. 4º, 6º e 7º** é <span class="g-cond">expressamente declarado</span> pelas autoridades nas solicitações dirigidas ao BACEN, à CVM ou às instituições financeiras (art. 8º). Ao verificar crime de **ação pública** ou indícios, BACEN e CVM <span class="g-comp">informam o Ministério Público</span> com os documentos (art. 9º); a comunicação é feita pelos seus Presidentes, admitida delegação, no prazo máximo de <span class="g-prazo">15 dias</span> do recebimento do processo, com manifestação dos serviços jurídicos (§ 1º). Independentemente disso, comunicam aos órgãos competentes as irregularidades e ilícitos administrativos (§ 2º). *(LC 105/2001, arts. 7º a 9º)*
 
 > [!quote]- Texto literal: Arts. 7º, 8º e 9º (LC 105/2001, texto do Planalto)
@@ -3748,7 +3843,7 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 
     
 ### Certidão Negativa (arts. 205 a 208 do CTN)
-- [x] status [dom:: 4] [peso:: 3] [prova:: 3] ✅ 2026-09-20
+- [x] status [dom:: 4] [peso:: 3] [prova:: 4] ✅ 2026-09-20
 (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/605?indice=1&materia=602)
 
 **Jurisprudência (Resumo VINTEUM D. Tributário)**
@@ -3799,6 +3894,16 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 > **O padrão:** monta um cenário de recusa em fornecer dados e pergunta sobre a certidão. (padrão de 1 prova, não confirmado)
 > **A armadilha:** a "(A)" soa certa porque fala de Dívida Ativa e parcelamento; mas exigibilidade suspensa é uma das hipóteses do art. 206, que dá certidão positiva com efeitos de negativa.
 > **Como resolver:** guarde as três hipóteses do art. 206: créditos não vencidos, em execução com penhora efetivada e com exigibilidade suspensa. Exigibilidade suspensa não significa "sem certidão".
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q55 (gab. E · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Certidão durante o prazo de impugnação; a certa é "(E) Caso a sociedade requeira certidão de regularidade fiscal do ICMS no 25º dia após a notificação do auto de infração, deverá ser emitida certidão positiva com efeito de negativa."
+> **Lastro:** PDF p. 14 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q55]]
+
+> [!tip]- Lupa de prova: Certidão durante o prazo de defesa
+> **O padrão:** Auto de infração com prazo para pagar ou impugnar e pedido de certidão no meio desse prazo. (padrão de 1 prova FGV estadual, não confirmado)
+> **A armadilha:** Alternativas que discutem a modalidade de lançamento ou a reserva de lei para o prazo de pagamento, desviando do ponto.
+> **Como resolver:** Crédito ainda não vencido dá certidão positiva com efeito de negativa (art. 206).
 
 **Art. 207:** independentemente de disposição legal permissiva, é <mark>dispensada a prova de quitação</mark> de tributos, ou o seu suprimento, quando se tratar de ato <mark>indispensável para evitar a caducidade de direito</mark>. ⚠️ Em troca, <mark>todos os participantes no ato respondem</mark> pelo tributo devido, juros de mora e penalidades cabíveis, **exceto** as relativas a infrações cuja responsabilidade seja <mark>pessoal ao infrator</mark>. *(CTN comentado, Guruja, p. 88, captura 20/09)*
 
@@ -3996,7 +4101,17 @@ As administrações tributárias da União, dos Estados, do DF e dos Municípios
 
 
 ## Repartição Constitucional de Receitas Tributárias.
-- [ ] status [dom:: 2] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q53 (gab. E · oficial)
+> **Trecho usado:** "O quadro da CF/88 no PDF traz o art. 159, I: da arrecadação do IR, do IPI e do imposto do art. 153, VIII, a…"
+> **Como cobrou:** prazo/número — Repartição do IPI aos Estados; a certa é "(E) 21,5% (vinte e um inteiros e cinco décimos por cento) através do Fundo de Participação dos Estados e do Distrito Federal e 10% (dez por cento), proporcionalmente ao valor das…"
+> **Lastro:** PDF p. 14 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q53]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q46 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — Repartição do IR com o FPM; a certa é "(B) repartido pela União no percentual de 25,5% (vinte e cinco inteiros e cinco décimos por cento) com o Fundo de Participação dos Municípios."
+> **Lastro:** PDF p. 10 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q46]]
 
 **Jurisprudência (Resumo VINTEUM D. Tributário)**
 - Os créditos extintos por **compensação ou transação** integram o cálculo do percentual de transferência da quota dos Municípios sobre o ICMS, sendo desnecessário o efetivo recolhimento para esse cômputo (STF, Plenário, ADI 3.837/DF, 20/09/2024, Info 1151). — *Resumo Jurisp. Trib., p. 31*
@@ -4494,7 +4609,7 @@ Efeitos do excesso de receita bruta (todas as linhas usam a régua de **20%** so
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q31]]
 
 ### Das Vedações da LC 123: quem fica fora do tratamento diferenciado (art. 3º, §§4º a 6º da LC nº 123/2006)
-- [ ] status [dom:: 3] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 3] [peso:: 3] [prova:: 2]
 
 - O rol do §4º vale <mark>para nenhum efeito legal</mark>: a PJ enquadrada em qualquer inciso fica fora do tratamento jurídico diferenciado da LC, **inclusive do Simples Nacional** (regime do art. 12). Não sobra "benefício não tributário" para quem está no rol.
 - **Forma jurídica** (o que mais cai): <mark>VI, cooperativa, salvo as de consumo</mark>; <mark>X, sociedade por ações</mark>. Cooperativa de consumo é a **única** exceção que pode entrar, e a banca inverte isso.
@@ -4547,6 +4662,11 @@ Efeitos do excesso de receita bruta (todas as linhas usam a régua de **20%** so
 > **O padrão:** duas alternativas erradas tentam liberar quem o rol do § 4º veda, uma com "tratado internacional" e outra com a forma de S/A. (padrão de 1 prova, não confirmado)
 > **A armadilha:** (C) a filial de empresa com sede no exterior seria permitida "desde que haja tratado internacional entre o país sede e o Brasil"; (E) sociedade por ações "podem ser optantes".
 > **Como resolver:** o rol do § 4º vale para nenhum efeito legal e não abre exceção por tratado: o inciso II veda a filial, sucursal, agência ou representação no País de PJ com sede no exterior, e o inciso X, a sociedade por ações.
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Específicos) · Q20 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** exceção — Cooperativa de consumo no Simples; a certa é "(A) As cooperativas de consumo."
+> **Lastro:** PDF p. 8 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q20]]
 
 ### Da Inscrição e da Baixa (arts. 4º a 11 da LC nº 123/2006)
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
@@ -4700,7 +4820,7 @@ Mudança na relação de códigos *(art. 8º, §4º, p. 13)*:
 > - [[P2 - Direito Tributário#Da Inscrição e da Baixa (arts. 4º a 11 da LC nº 123/2006)]]: neste mesmo heading, a opção em início de atividade usa o Portal da Redesim (Res. CGSN 140, art. 6º, §5º); a Redesim é a rede cujo comitê gestor é o CGSIM (art. 2º, III), e o art. 8º da LC descreve o processo integrado de registro.
 
 ### Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)
-- [x] status [dom:: 1] [peso:: 3] [prova:: 3] ✅ 2026-09-22
+- [x] status [dom:: 1] [peso:: 3] [prova:: 4] ✅ 2026-09-22
 
 *Isenção do IR sobre lucros distribuídos (art. 14), MEI (arts. 18-A a 18-F), Presunção de Omissão de Receita (art. 34) e Processo Administrativo/Judicial (arts. 39 a 41) têm headings próprios logo abaixo — fora da ordem de artigo dentro deste bloco, que segue os temas da Res. CGSN 140, não a numeração da LC 123.*
 
@@ -5597,6 +5717,16 @@ Quadro: art. 17 da LC × art. 15 da Res. CGSN 140
 > **Como cobrou:** exceção — a certa diz: "continuará tendo o dever de pagar ICMS, pelas regras próprias deste imposto, caso importe mercadoria do exterior ou realize operação com determinados produtos, em que …"
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q43]]
 
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Específicos) · Q24 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** exceção — Tributos recolhidos no DAS do Simples; a certa é "(B) O imposto sobre Produtos Industrializados – IPI, exceto o incidente na importação de bens e serviços e a contribuição Social sobre o Lucro Líquido – CSLL."
+> **Lastro:** PDF p. 9 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q24]]
+
+> [!tip]- Lupa de prova: O que entra no DAS
+> **O padrão:** A FGV dá pares de tributos e pede o par que entra no recolhimento único. (padrão de 1 prova FGV estadual, não confirmado)
+> **A armadilha:** Pares com uma exceção do art. 13, § 1º (IPI e PIS na importação, IR sobre ganho de capital, contribuição do trabalhador).
+> **Como resolver:** Procure em cada par a exceção do § 1º; o par certo não tem nenhuma.
+
 ### Simples: retenção previdenciária e apuração do limite (LC 214/2025)
 
 > *(Resumo LC 123/2006 — Simples Nacional, p. 9–10, 45, 67)*
@@ -5638,7 +5768,12 @@ Quadro: art. 17 da LC × art. 15 da Res. CGSN 140
 > **O erro clássico:** achar que todo valor recebido pelo sócio de uma empresa do Simples é isento — pró-labore e aluguel pagam IR normalmente, só a distribuição de lucro (dentro do limite) é que é isenta.
 
 ### Do MEI na LC 123 (arts. 18-A a 18-F da LC nº 123/2006)
-- [ ] status [dom:: 2] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Específicos) · Q30 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — MEI é modalidade de microempresa; a certa é "(C) O MEI é modalidade de microempresa."
+> **Lastro:** PDF p. 10 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q30]]
 
 - **Regime:** o MEI recolhe os tributos do Simples em <mark>valores fixos mensais, independentemente da receita bruta do mês</mark> (art. 18-A, caput).
 - **Quem é MEI** *(§1º)*: o empresário individual (art. 966 do Código Civil) ou o empreendedor rural que auferiu receita bruta, no ano-calendário anterior, de até <mark>R$ 81.000,00</mark>, seja optante do Simples Nacional e não esteja impedido. O PDF do Planalto traz o texto antigo (R$ 60 mil) e o novo lado a lado: vale <mark>R$ 81 mil</mark>.
@@ -6057,7 +6192,12 @@ Quadro: dupla visita (art. 55, §1º e §6º)
 > **O erro clássico:** trocar o regime de apuração (lucro presumido, cumulativo) ou dizer que "ao menos uma" sócia optante basta (VUNESP Pref SP 2023, marcada C; correta A).
 
 ### Das Regras Civis e Empresariais (arts. 68 a 73-A da LC nº 123/2006)
-- [ ] status [dom:: 3] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q46 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** exceção — Dissolução de limitada enquadrada como EPP; a certa é "(C) A deliberação tomada pelos sócios foi regular por ter sido aprovada por deliberação acima do primeiro número inteiro superior à metade do capital social, quórum para as sociedades enquadradas como…"
+> **Lastro:** PDF p. 12 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q46]]
 
 - **Pequeno empresário** *(art. 68, p. 3)*: para aplicar os arts. 970 e 1.179 do Código Civil, é o empresário individual caracterizado como <mark style="background:#fff88f">microempresa</mark> que aufira receita bruta anual até o limite do §1º do art. 18-A (o do MEI).
 - **Sem reunião nem assembleia** *(art. 70, caput)*: as ME/EPP são <span class="g-cond">desobrigadas</span> de reuniões e assembleias em qualquer das situações da legislação civil, que são substituídas por <mark style="background:#fff88f">deliberação representativa do primeiro número inteiro superior à metade do capital social</mark>.
@@ -6169,7 +6309,12 @@ Condições gerais *(art. 46, p. 55–56)*:
 
 
 ### Das Obrigações Acessórias (Res. CGSN 140, arts. 59 a 80)
-- [ ] status [dom:: 3] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q67 (gab. E · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — Obrigações acessórias do Simples; a certa é "(E) I, II e III. "
+> **Lastro:** PDF p. 18 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q67]]
 
 - **Documentos fiscais** *(art. 59, p. 61–64)*: os autorizados pelos entes federados onde há estabelecimento ou os emitidos por sistema nacional informatizado, sem custo, quando disponível no Portal. Serviços sujeitos a ISS: Nota Fiscal de Serviços do Município/DF (§1º). A utilização exige a <mark>inutilização dos campos de base de cálculo e imposto destacado</mark> e as expressões "DOCUMENTO EMITIDO POR ME OU EPP OPTANTE PELO SIMPLES NACIONAL" e "NÃO GERA DIREITO A CRÉDITO FISCAL DE IPI" (§4º). Se o estabelecimento está <mark>impedido</mark> de recolher ICMS/ISS pelo Simples (sublimite, art. 12), <mark>não se inutilizam</mark> os campos e a expressão é outra (§5º).
 - **Vedação de exigências adicionais** *(art. 64, p. 67)*: RFB, Estados, DF e Municípios <mark>não podem</mark> instituir obrigações acessórias ou exigências adicionais e unilaterais além das previstas na Resolução e atendidas pelo Portal. Exceções do §1º: programas de cidadania fiscal, norma publicada até 31/3/2014, procedimento administrativo fiscal, SCANC e informações do Fundo de Combate à Pobreza.
@@ -6220,7 +6365,12 @@ Defis *(art. 72, p. 70–71)*:
 
 
 ### Da Exclusão (Res. CGSN 140, arts. 81 a 84)
-- [ ] status [dom:: 3] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Específicos) · Q26 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** prazo/número — Excesso de receita de até 20% no Simples; a certa é "(C) Sua exclusão do Simples Nacional em janeiro de 2023 por ter extrapolado o limite de receita bruta em menos de 20%."
+> **Lastro:** PDF p. 9 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q26]]
 
 **Exclusão por comunicação** *(art. 81, p. 75–77)*:
 
@@ -7119,7 +7269,7 @@ Base de cálculo: **montante, real, arbitrado ou presumido**, da renda ou dos pr
 
 
 ### 7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)
-- [x] status [dom:: 2] [peso:: 3] [prova:: 2] ✅ 2026-10-05
+- [x] status [dom:: 2] [peso:: 3] [prova:: 3] ✅ 2026-10-05
 
 *(CTN comentado, Guruja, p. 20–22)*
 | Elemento | Descrição |
@@ -7229,6 +7379,16 @@ O art. 38 do CTN foi reformado pela LC 227/2026 para positivar a jurisprudência
 > **Como cobrou:** literalidade — a certa é "(A) é aquele pelo qual o bem ou direito seria negociado à vista, em condições normais de mercado"; (C) e (D) amarram ao IPTU
 > **Lastro:** PDF p. 8 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q21]]
 
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q56 (gab. A · oficial)
+> **Trecho usado:** "I – não incide sobre a transmissão de bens ou direitos incorporados ao patrimônio de pessoa jurídica em realização de capital, nem sobre a transmissão…"
+> **Como cobrou:** exceção — ITBI na hipoteca, na integralização e na laje; a certa é "(A) Sobre a constituição de hipoteca em favor do Banco 100% S/A não incide ITBI."
+> **Lastro:** PDF p. 14 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q56]]
+
+> [!tip]- Lupa de prova: ITBI × ITCD em operações imobiliárias
+> **O padrão:** Um só caso com três operações (hipoteca, integralização de capital, direito de laje gratuito) para separar ITBI e ITCD. (padrão de 1 prova FGV estadual, não confirmado)
+> **A armadilha:** Dizer que incide ITBI na integralização ou na laje gratuita.
+> **Como resolver:** Garantia real não é transmissão; integralização de capital é imune; o que é gratuito é doação (ITCD).
+
 **Não incidência:** transmissão para integralizar capital social; incorporação ou fusão; devolução de bens aos sócios.
 
 ⚠️ **Exceção:** não vale se o adquirente tem **atividade imobiliária preponderante** — > **50%** da receita operacional nos **2 anos anteriores + 2 seguintes** à aquisição; se a atividade começou após a aquisição ou há menos de 2 anos, considera-se os **3 primeiros anos** seguintes. **Exceção à exceção:** transmissão da **totalidade do patrimônio**.
@@ -7304,7 +7464,27 @@ Art. 76 (imposto extraordinário de guerra) ↔ CF 154, II: impostos extraordin�
 
 
 ### 10. ITCMD e IPVA (art. 155, I e III, CF)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q57 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** troca de termo — IPVA: alíquotas, diferenciação e noventena; a certa é "(D) F – F – V."
+> **Lastro:** PDF p. 15 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q57]]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q58 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** competência — ITCMD de imóvel e IPVA do veículo herdado; a certa é "(A) Imposto sobre transmissão causa mortis e doação sobre a casa, a ser recolhido na Bahia, e IPVA sobre o automóvel, a ser recolhido em Minas Gerais."
+> **Lastro:** PDF p. 15 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q58]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q49 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — Alíquota mínima do IPVA; a certa é "(A) A alíquota mínima será fixada pelo Senado Federal."
+> **Lastro:** PDF p. 10 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q49]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q55 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — ITCMD de imóvel; a certa é "(A) relativamente a bens imóveis e respectivos direitos, compete ao Estado da situação do bem ou ao Distrito Federal."
+> **Lastro:** PDF p. 11 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q55]]
 
 *(Resumo Impostos dos Estados e do DF, p. 56–83)*
 
@@ -7523,7 +7703,7 @@ O CTN estabelece os **requisitos obrigatórios** que devem constar no termo de i
 ⚠️ A omissão ou erro nos requisitos acima são causas de **nulidade da inscrição** e do processo de cobrança dela decorrente, conforme o art. 203 do CTN.
 
 #### 1.2.3. Substituição da CDA
-- [x] status [dom:: 4] [peso:: 3] [prova:: 2] ✅ 2026-10-02
+- [x] status [dom:: 4] [peso:: 3] [prova:: 3] ✅ 2026-10-02
 
 Segundo a **Súmula 392 do STJ**: _“<mark class="prova" style="background:rgba(0,170,170,0.28)">a Fazenda Pública pode substituir a certidão de dívida ativa (CDA) até a prolação da sentença de embargos, quando se tratar de correção de erro material ou formal, vedada a modificação do sujeito passivo da execução</mark>”_.
 
@@ -7557,6 +7737,16 @@ Base legal: <mark class="prova" style="background:rgba(0,170,170,0.28)">CTN art.
 > **Trecho usado:** "CTN art. 203 (nulidade sanável até decisão de 1ª instância)"
 > **Como cobrou:** literalidade — V/F: a I acerta a sanabilidade até a decisão de primeira instância e a substituição da certidão nula, mas amplia a defesa a "toda a matéria" (o art. 203 limita à parte modificada); a II ("nulidade absoluta e insanável") é falsa.
 > **Lastro:** PDF p. 26 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q49]]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Específicos) · Q34 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — CDA: valor da causa, ausência e substituição; a certa é "(A) V, V e V."
+> **Lastro:** PDF p. 10 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q34]]
+
+> [!tip]- Lupa de prova: CDA na execução fiscal
+> **O padrão:** V/F sobre valor da causa, ausência da CDA e substituição. (padrão de 1 prova FGV estadual, não confirmado)
+> **A armadilha:** Trocar 'até a decisão de primeira instância' por outro marco.
+> **Como resolver:** Art. 2º, § 8º, da LEF: emenda ou substituição até a decisão de primeira instância, com devolução do prazo para embargos.
 
 ### 1.3. Inscrição em Dívida Ativa e Suspensão da Prescrição
 - [ ] status [dom:: 3] [peso:: 3] [prova:: 1]
@@ -7717,7 +7907,12 @@ O **processo de execução fiscal** se distingue do processo de conhecimento, po
 > Em ações de execução fiscal, é **desnecessária a instrução da petição inicial com o demonstrativo de cálculo do débito**, por tratar-se de requisito não previsto no artigo 6º da Lei 6.830/1980. (Súmula 559 do STJ)
 
 #### 2.5.1. Despacho Inicial e Citação
-- [x] status [dom:: 3] [peso:: 3] ✅ 2026-11-04
+- [x] status [dom:: 3] [peso:: 3] [prova:: 1] ✅ 2026-11-04
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Específicos) · Q40 (gab. E · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** exceção — Despacho inicial na execução fiscal; a certa é "(E) registro da penhora ou do arresto, com obrigação de pagamento de custas ou outras despesas. "
+> **Lastro:** PDF p. 11 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q40]]
 
 Admitindo a ação proposta pela Fazenda Pública, **o despacho do juiz importa em ordem para** (art. 7º, LEF):
 
@@ -7891,7 +8086,12 @@ Com o arquivamento, retoma-se a contagem do prazo prescricional, findo o qual o 
 
 
 #### 2.5.6. Adjudicação de Bens
-- [ ] status [dom:: 3] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Específicos) · Q33 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — Adjudicação antes do leilão (LEF); a certa é "(C) não pode se opor, pois a Fazenda Nacional pode adjudicar pelo valor da avaliação, antes do leilão."
+> **Lastro:** PDF p. 10 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q33]]
 
 A **Fazenda Pública pode adjudicar os bens penhorados** (art. 24 da LEF):
 
@@ -8083,7 +8283,17 @@ Quanto aos recursos cabíveis:
 A **medida cautelar fiscal** está prevista na **Lei 8.397/92** como ação judicial a ser interposta pela Fazenda Pública para **tornar indisponíveis os bens do devedor para garantia do crédito tributário**, quando há **risco no sucesso da cobrança.**
 
 ### 5.1. Hipóteses de Cabimento
-- [ ] status [dom:: 3] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Específicos) · Q35 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** exceção — Medida cautelar fiscal: legitimados e momento; a certa é "(D) F, F e V."
+> **Lastro:** PDF p. 10 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q35]]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Específicos) · Q37 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Cautelar fiscal contra quem transfere bens a terceiros; a certa é "(D) Medida Cautelar Fiscal."
+> **Lastro:** PDF p. 11 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q37]]
 
 O art. 2º da Lei 8.397/92 apresenta um rol exemplificativo de situações que justificam o requerimento da cautelar fiscal, quando o devedor:
 
@@ -8117,7 +8327,12 @@ Para a concessão da medida cautelar fiscal, são essenciais **dois requisitos**
     
 
 ### 5.3. Momento de Requerimento
-- [ ] status [dom:: 3] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Específicos) · Q35 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** exceção — Medida cautelar fiscal: legitimados e momento; a certa é "(D) F, F e V."
+> **Lastro:** PDF p. 10 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q35]]
 
 - **Regra**: **após a constituição do crédito**, inclusive no curso da execução judicial
     

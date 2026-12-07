@@ -162,7 +162,12 @@ Duas matérias grandes disputando quinze questões — o retorno marginal cai r�
 > - [[P1 - Direito Administrativo#- Ato administrativo e fatos da administração pública.]]: a teoria da aparência protege os atos do agente putativo contra a nulidade retroativa genérica.
 
 ## - Poderes da Administração.
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q48 (gab. B · oficial)
+> **Trecho usado:** "É constitucional a delegação do poder de polícia, por meio de lei, a pessoas jurídicas de direito privado integrantes da Administração Pública Indireta de capital…"
+> **Como cobrou:** jurisprudência — Delegação do poder de polícia a estatal; a certa é "(B) constitucional, inclusive no que tange à fase do ciclo de polícia de sanção de polícia."
+> **Lastro:** PDF p. 12 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q48]]
 
 - **Poderes Administrativos**: instrumentos conferidos pelo ordenamento jurídico para que o Estado execute suas tarefas e satisfaça o interesse público coletivo. Têm a natureza de **poder-dever** (poderes instrumentais e irrenunciáveis; a autoridade não tem a faculdade de omitir seu exercício).
 - **Abuso de Poder (Gênero)**: subdivide-se em duas espécies clássicas:
@@ -374,7 +379,7 @@ Entretanto, o STF não seguiu essa linha de raciocínio. <mark style="backgroun
 ![[Pasted image 20260823125124.png]]
 
 ## - Controle da administração pública no direito brasileiro.
-- [x] status [dom:: 1] [peso:: 2] [prova:: 4] ✅ 2026-10-25
+- [x] status [dom:: 1] [peso:: 2] [prova:: 6] ✅ 2026-10-25
 
 **Conceito**: conjunto de mecanismos jurídicos e administrativos de fiscalização e correção da atuação estatal, para assegurar que a Administração observe a **legalidade** (e a juridicidade, em sentido amplo — princípios) e persiga o **interesse público** (mérito).
 
@@ -521,6 +526,21 @@ Entretanto, o STF não seguiu essa linha de raciocínio. <mark style="backgroun
 > **Trecho usado:** "Ação civil pública | responsabilização por danos ao meio ambiente, consumidor, patrimônio público, ordem econômica etc."
 > **Como cobrou:** exceção — pede o que NÃO cabe; a certa é "(A) ação civil pública para veicular pretensões relativas a tributos"
 > **Lastro:** PDF p. 8 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q29]]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q24 (gab. E · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Recurso hierárquico impróprio; a certa é "(E) hierárquico impróprio, em razão do controle finalístico, não havendo que se falar em exercício de poder hierárquico. "
+> **Lastro:** PDF p. 6 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q24]]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Específicos) · Q31 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Recurso de autarquia ao Secretário; a certa é "(C) recurso hierárquico impróprio."
+> **Lastro:** PDF p. 10 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q31]]
+
+> [!tip]- Lupa de prova: Recurso hierárquico impróprio
+> **O padrão:** A FGV narra recurso de decisão de autarquia (ou órgão de outra pessoa jurídica) dirigido ao Secretário e pede a classificação; caiu duas vezes na mesma prova (M24 e T31). (padrão de 1 prova FGV estadual, não confirmado)
+> **A armadilha:** 'hierárquico próprio' ou 'decorrente do poder hierárquico'.
+> **Como resolver:** Se a autoridade que julga é de outra pessoa jurídica, o recurso é impróprio e nasce da tutela (controle finalístico), não da hierarquia.
 
 - #jurisprudencia 
 - <mark style="background:rgba(240, 167, 216, 0.55)">A intervenção do Judiciário em políticas públicas de direitos fundamentais, havendo ausência ou deficiência grave do serviço, não viola a separação dos poderes</mark>. Em regra, a decisão judicial não deve determinar medidas pontuais, e sim fixar as finalidades a alcançar e determinar que a Administração apresente plano/meios adequados. *(RE 684.612, STF; o Guruja Bizu, p. 5, chama o julgado de Tema 220: conferir o número do tema.)*
@@ -730,7 +750,12 @@ Quadro: direitos do administrado (art. 3º) × deveres (art. 4º), item a item.
 > - [[ERRO DIREITO ADMINISTRATIVO#29/09]]: erros #4099196 e #2502984 (IBAM), nos arts. 3º, 6º p.u. e 9º.
 
 ### Competência, delegação e avocação (arts. 11 a 17)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q41 (gab. A · oficial)
+> **Trecho usado:** "Não podem ser delegados (art. 13): a edição de atos normativos, a decisão de recursos administrativos e as matérias de competência exclusiva do órgão ou…"
+> **Como cobrou:** troca de termo — Delegação de competência privativa; a certa é "(A) lícita, diante da inexistência de vedação legal de delegação de competência para prática de ato administrativo de competência privativa do agente."
+> **Lastro:** PDF p. 10 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q41]]
 
 - A competência é <mark style="background:#fff88f">irrenunciável</mark> e se exerce pelos órgãos a que foi atribuída como própria, <span class="g-cond">salvo delegação e avocação legalmente admitidas</span> (art. 11, PDF p. 16).
 - **Delegação** (art. 12): um órgão ou seu titular pode delegar **parte** da competência, se não houver impedimento legal, **mesmo a quem não lhe é subordinado**, quando conveniente por razões de índole **técnica, social, econômica, jurídica ou territorial**. Vale também de colegiado para seu presidente.
@@ -1170,8 +1195,13 @@ Quadro: art. 69-A, quem tem prioridade.
 > O PDF não traz os arts. 49-A a 49-G, incluídos pela Lei 14.210/2021 (decisão coordenada, ligada ao erro #3544438 de 24/10). Falta o texto consolidado oficial; não complete por fora do PDF. Ver [[ERRO DIREITO ADMINISTRATIVO#24/10]].
 
 ## - Lei de Introdução às Normas do Direito Brasileiro (arts. 20 a 30 do Decreto-Lei nº 4.657/1942). Decreto nº 9.830/2019.
-- [ ] status [dom:: 1] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
 - #status/1-leitura 
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q21 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — Modulação de efeitos na invalidação administrativa; a certa é "(A) poderá restringir os efeitos da declaração ou decidir que sua eficácia se iniciará em momento posteriormente definido."
+> **Lastro:** PDF p. 6 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q21]]
 
 Comprovação fática de tais situações no bojo dos autos do processo de responsabilização. Fundamentação: **Art. 12, § 2º, do Decreto nº 9.830/2019**.
 **B) CORRETA.** O erro grosseiro é definido normativamente como aquele manifesto, evidente e inescusável, praticado com culpa grave, apresentando elevado grau de negligência, imprudência ou imperícia. Fundamentação: **Art. 12, § 1º, do Decreto nº 9.830/2019**.
@@ -1186,7 +1216,7 @@ Comprovação fática de tais situações no bojo dos autos do processo de respo
 # Bloco B:
 
 ## - Responsabilidade Civil do Estado.
-- [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 3]
 
 **Evolução histórica** — da irresponsabilidade à responsabilidade objetiva:
 1. **Teoria da irresponsabilidade** (Estado absolutista — "The King can do no wrong"): superada, incompatível com o Estado de Direito.
@@ -1252,6 +1282,16 @@ Comprovação fática de tais situações no bojo dos autos do processo de respo
 > **Como cobrou:** conceito — a certa é "(C) O direito de regresso do Município contra o agente público fiscal que, com dolo ou culpa, causou danos a terceiros, é uma ação autônoma e prescinde da prévia condenação do agente em processo administrativo disciplinar". A nota cobre "dolo ou culpa"; "prescinde de processo administrativo disciplinar" e a responsabilidade de concessionária (D) não estão na nota.
 > **Lastro:** Caderno tipo 3, p. 13 · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q26]]
 
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Específicos) · Q6 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Responsabilidade objetiva do Município por erro em hospital; a certa é "(C) Em razão da responsabilidade civil objetiva do Município de Belo Horizonte, deverá Suely demonstrar o nexo causal e o dano, não havendo necessidade de comprovação de dolo ou culpa dos…"
+> **Lastro:** PDF p. 4 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q6]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q50 (gab. B · oficial)
+> **Trecho usado:** "“É objetiva a Responsabilidade Civil do Estado em relação à profissional da imprensa ferido por agentes policiais durante cobertura jornalística, em manifestações em que haja…"
+> **Como cobrou:** jurisprudência — Jornalista ferido em manifestação; a certa é "(B) objetiva do Estado, mas incide a excludente da responsabilidade da culpa exclusiva da vítima."
+> **Lastro:** PDF p. 13 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q50]]
+
 > [!quote]- Texto literal: tese da dupla garantia, RE 327.904 (STF, Rel. Min. Carlos Britto; Guruja Bizu, p. 2)
 > O § 6º do artigo 37 da Magna Carta autoriza a proposição de que somente as pessoas jurídicas de direito público, ou as pessoas jurídicas de direito privado que prestem serviços públicos, é que poderão responder, objetivamente, pela reparação de danos a terceiros. Isto por ato ou omissão dos respectivos agentes, agindo estes na qualidade de agentes públicos, e não como pessoas comuns. Esse mesmo dispositivo constitucional consagra, ainda, dupla garantia: uma, em favor do particular, possibilitando-lhe ação indenizatória contra a pessoa jurídica de direito público, ou de direito privado que preste serviço público, dado que bem maior, praticamente certa, a possibilidade de pagamento do dano objetivamente sofrido. Outra garantia, no entanto, em prol do servidor estatal, que somente responde administrativa e civilmente perante a pessoa jurídica a cujo quadro funcional se vincular. Recurso extraordinário a que se nega provimento. (RE 327904, CARLOS BRITTO, STF.)
 
@@ -1292,7 +1332,7 @@ Comprovação fática de tais situações no bojo dos autos do processo de respo
 - ⚠️ **Reserva do possível não é excludente de responsabilidade civil do Estado**: o dever de ressarcir danos (inclusive morais) efetivamente causados por agentes estatais decorre diretamente do art. 37, § 6º, CF — dispositivo **autoaplicável**, que não depende de intermediação legislativa/administrativa. Ocorrendo o dano e comprovado o nexo causal, nasce a responsabilidade civil do Estado; os recursos para o pagamento são providos na forma do art. 100 da CF (precatórios) — não antes, pela via da reserva do possível ou da insuficiência de recursos (STJ).
 
 ## - Direito de acesso à informação: normas constitucionais, Lei nº 12.527/2011.
-- [ ] status [dom:: 1] [peso:: 2] [prova:: 2]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 3]
 
 - **Qualquer interessado** poderá apresentar pedido de acesso a informações aos órgãos e entidades, por qualquer meio legítimo, devendo o pedido conter a **<mark class="prova" style="background:rgba(0,170,170,0.28)">identificação do requerente e a especificação da informação requerida.</mark>**
 
@@ -1305,6 +1345,16 @@ Comprovação fática de tais situações no bojo dos autos do processo de respo
 > **O padrão:** o caso monta um pedido sem identificação e põe lado a lado "não exigir motivo" e "não exigir identificação" (padrão de 1 prova, não confirmado).
 > **A armadilha:** (B) "não sendo lícito, contudo, condicionar seu fornecimento à identificação do requerente": troca a regra, porque o pedido deve conter a identificação.
 > **Como resolver:** a nota diz que o pedido contém a identificação do requerente e a especificação da informação, e que não se exige motivação (DA:391-393).
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q19 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** troca de termo — Critério para classificar informação sigilosa; a certa é "(C) menos restritivo possível, considerados a gravidade do risco ou dano à segurança da sociedade e do Estado e o prazo máximo de restrição de acesso ou o evento que defina…"
+> **Lastro:** PDF p. 5 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q19]]
+
+> [!tip]- Lupa de prova: Classificação de sigilo
+> **O padrão:** A FGV cobra o critério de classificação da informação sigilosa. (padrão de 1 prova FGV estadual, não confirmado)
+> **A armadilha:** Troca de 'menos restritivo possível' por 'mais restritivo' e a exigência de autorização para a informação voltar a ser pública.
+> **Como resolver:** O critério é sempre o menos restritivo; vencido o prazo, o acesso público é automático.
 - Qualquer **pessoa, natural ou jurídica,** poderá formular pedido de acesso à informação. - **Decreto 7.724.**
 - **Não** deve ser exigida **motivação para o acesso.**
 
@@ -1522,7 +1572,7 @@ O quadro da fonte traz o mnemônico <mark style="background:#fff88f">"FANTA e SP
 - **Art. 21:** os dados referentes ao **exercício regular de direitos** pelo titular **não podem ser usados em seu prejuízo**. **Art. 22:** a defesa dos titulares pode ser exercida **em juízo**, individual ou coletivamente. (LGPD, p. 21)
 
 ## LGPD — Poder Público (arts. 23 a 32)
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 3]
 
 **Regras (arts. 23 a 30)** (LGPD, p. 21-24):
 - **Art. 23, caput:** o tratamento por **pessoas jurídicas de direito público** do parágrafo único do art. 1º da **LAI** (Lei 12.527/2011) atende à **<mark class="prova" style="background:rgba(0,170,170,0.28)">finalidade pública</mark>**, na persecução do interesse público, para executar as competências legais ou cumprir as atribuições legais do serviço público, **desde que**: (I) informem as hipóteses em que tratam dados, com informações claras e atualizadas sobre previsão legal, finalidade, procedimentos e práticas, em veículos de fácil acesso, **preferencialmente nos sítios eletrônicos**; (III) indiquem um **encarregado**. Os incisos II e IV foram vetados.
@@ -1542,6 +1592,11 @@ O quadro da fonte traz o mnemônico <mark style="background:#fff88f">"FANTA e SP
 > **Trecho usado:** "Art. 23, caput: o tratamento por pessoas jurídicas de direito público do parágrafo único do art. 1º da LAI (Lei 12.527/2011) atende à finalidade pública"
 > **Como cobrou:** conceito — a certa é «(A) o Poder Público pode tratar dados pessoais sem consentimento quando necessário para o cumprimento de obrigação legal ou para a execução de políticas públicas previstas em leis e regulamentos»
 > **Lastro:** PDF p. 11 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q43]]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q23 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** rol/lista fechada — LGPD: finalidades do formato interoperável; a certa é "(B) Alimentação de sistemas gerais de informática."
+> **Lastro:** PDF p. 6 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q23]]
 
 > § 1º É vedado ao Poder Público transferir a entidades privadas dados pessoais constantes de bases de dados a que tenha acesso, exceto:  
 > I - em casos de execução descentralizada de atividade pública que exija a transferência, exclusivamente para esse fim específico e determinado, observado o disposto na Lei nº 12.527, de 18 de novembro de 2011 (Lei de Acesso à Informação);  
@@ -1881,7 +1936,12 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - [[P1 - Direito Constitucional#Direitos e Deveres Individuais e Coletivos]]: o regime constitucional da função social da propriedade e garantias fundamentais.
 
 ## - Serviço Público.
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q46 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — Intervenção na concessão; a certa é "(A) não há ilegalidade, pois, declarada a intervenção, o poder concedente deverá, no prazo de trinta dias, instaurar procedimento administrativo para comprovar as causas determinantes da medida e apurar responsabilidades, assegurado…"
+> **Lastro:** PDF p. 12 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q46]]
 
 - **Serviço Público**: atividade material prestada pelo Estado ou por seus delegatários com o objetivo de satisfazer necessidades essenciais da coletividade sob regime jurídico de direito público.
 - **Princípios do Serviço Público (Lei nº 8.987/1995, art. 6º)**:
@@ -2110,7 +2170,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > § 3º Nas contratações com prazo de vigência superior a 1 (um) ano, será considerado o valor anual do contrato na aplicação dos limites previstos nos §§ 1º e 2º deste artigo.
 
 ### Definições (art. 6º)
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
 
 - **Art. 6º, I–IX — sujeitos:** (I) **órgão**: unidade de atuação integrante da estrutura da Administração Pública; (II) **entidade**: <mark style="background:#fff88f">unidade de atuação dotada de personalidade jurídica</mark>; (III) **Administração Pública**: administração direta e indireta de todos os entes, inclusive as entidades de direito privado sob controle do poder público e as fundações por ele instituídas ou mantidas; (IV) **Administração**: <mark style="background:#fff88f">órgão ou entidade por meio do qual a Administração Pública atua</mark>; (V) **agente público**: quem, por eleição, nomeação, designação, contratação ou outra forma de vínculo, exerce mandato, cargo, emprego ou função em pessoa jurídica da Administração Pública; (VI) **autoridade**: agente público com poder de decisão; (VII) **contratante**: pessoa jurídica da Administração Pública responsável pela contratação; (VIII) **contratado**: pessoa física ou jurídica, ou consórcio de pessoas jurídicas, signatária de contrato com a Administração; (IX) **licitante**: quem participa ou manifesta a intenção de participar da licitação (equiparado o fornecedor que, a pedido da Administração, oferece proposta). *(Lei 14.133/2021, PDF p.1)*
 - **Art. 6º, X–XII:** (X) **compra**: aquisição remunerada de bens, de uma só vez ou parcelada; <mark style="background:#fff88f">imediata é a de entrega em até 30 dias</mark> da ordem de fornecimento; (XI) **serviço**: atividade para obter utilidade, intelectual ou material, de interesse da Administração; (XII) **obra**: atividade <mark style="background:#fff88f">privativa, por lei, das profissões de arquiteto e engenheiro</mark> que implica intervenção no meio ambiente, inova o espaço físico ou altera substancialmente as características originais de bem imóvel. *(PDF p.1)*
@@ -2131,6 +2191,11 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > **Trecho usado:** "(XLI) pregão: obrigatório para bens e serviços comuns, por menor preço ou maior desconto; (XLII) diálogo competitivo: obras, serviços e compras em que a Administração…"
 > **Como cobrou:** conceito — fundação compra materiais de conservação e restauro de obras de arte; a certa é "(C) deve realizar pregão, já que os materiais necessários têm natureza comum, ainda que os serviços desenvolvidos sejam considerados especializados e apresentem singularidade"; a (A) usa credenciamento e a (D) contratação direta
 > **Lastro:** PDF p. 9 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q31]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q49 (gab. E · oficial)
+> **Trecho usado:** "Art. 6º, XXVIII–XXXIV — regimes de execução: (XXVIII) empreitada por preço unitário: preço certo de unidades determinadas; (XXIX) por preço global: preço certo e total;…"
+> **Como cobrou:** rol/lista fechada — Regimes de execução de obras; a certa é "(E) I, II e III."
+> **Lastro:** PDF p. 13 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q49]]
 
 **Quadro: regimes de execução de obras e serviços (art. 6º, XXVIII a XXXIV)**
 
@@ -3480,7 +3545,17 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > § 4º O disposto neste artigo será aplicado, no que couber, à contratação direta e aos procedimentos auxiliares da licitação.
 
 ### Contratação direta (arts. 72 a 75)
-- [x] status [dom:: 1] [peso:: 2] ✅ 2026-10-02
+- [x] status [dom:: 1] [peso:: 2] [prova:: 1] ✅ 2026-10-02
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q44 (gab. E · oficial)
+> **Trecho usado:** "XIII - para contratação de profissionais para compor a comissão de avaliação de critérios de técnica, quando se tratar de profissional técnico de notória especialização;"
+> **Como cobrou:** rol/lista fechada — Licitação dispensável × inexigível; a certa é "(E) contratação de profissionais para compor a comissão de avaliação de critérios de técnica, quando se tratar de profissional técnico de notória especialização. FGV"
+> **Lastro:** PDF p. 11 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q44]]
+
+> [!tip]- Lupa de prova: Dispensável × inexigível
+> **O padrão:** Quatro alternativas de inexigibilidade (credenciamento, imóvel singular, fornecedor exclusivo, artista consagrado) e uma de dispensa. (padrão de 1 prova FGV estadual, não confirmado)
+> **A armadilha:** As hipóteses do art. 74 parecem dispensa porque também dispensam a disputa.
+> **Como resolver:** Pergunte se a competição é possível: se não for, é inexigibilidade (art. 74); se for, mas a lei libera, é dispensa (art. 75).
 
 > [!example]- 🗺️ Mapa mental: Contratação emergencial
 > ![[Mapa de erros - Reincidentes da revisão (27-11).excalidraw#^frame=fr3afce03d43|700]]
@@ -5547,7 +5622,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - [[ERRO DIREITO ADMINISTRATIVO#09/11]]: a ilusão de saber da Q12.
 
 ### Regime disciplinar (arts. 116 a 142 e 172)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
 
 - **Independência das Instâncias e Incomunicabilidade (Lei nº 8.112/1990, art. 126)**:
   - As sanções civis, penais e administrativas cumulam-se e são independentes entre si;
@@ -5622,6 +5697,11 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > **O padrão:** a FGV cobrou por jurisprudência (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 0 prova(s) de outras bancas e tem 2 entrada(s) suas no caderno de erros.
 > **A armadilha:** **(A)** e **(B)** restringem a vedação à pena de demissão; **(D)** condiciona ao arquivamento sem sanção; **(E)** dispensa o cumprimento da pena.
 > **Como resolver:** volte ao trecho da nota: "quem responde a processo disciplinar só pode ser exonerado a pedido, ou aposentado voluntariamente, após a conclusão do processo".
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q22 (gab. E · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** jurisprudência — Prescrição disciplinar pelo prazo penal; a certa é "(E) Deve ser aplicado, na esfera disciplinar, o prazo prescricional previsto na legislação penal, independentemente de qualquer outra exigência."
+> **Lastro:** PDF p. 6 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q22]]
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#Independência das instâncias e declaração de bens]]: Súmula 651 do STJ, demissão por improbidade em PAD sem condenação judicial.
@@ -5721,7 +5801,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q8]]: a FCC cobrou exatamente a definição de dolo do § 2º.
 
 ### Sujeitos passivo e ativo (arts. 1º a 3º, 8º e 8º-A)
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
 
 - **Sujeitos passivos (art. 1º, §§ 5º a 7º):** (a) administração direta e indireta dos três Poderes de todos os entes, inclusive estatais que exploram atividade econômica; (b) entidade privada que receba subvenção, benefício ou incentivo, fiscal ou creditício, de entes públicos; (c) entidade privada para cuja criação ou custeio o erário haja concorrido ou concorra, ⚠️ com o ressarcimento <mark style="background:#fff88f">limitado à repercussão do ilícito sobre a contribuição dos cofres públicos</mark>. Exemplo do PDF: a entidade recebeu R$ 10 milhões públicos e R$ 15 milhões privados e os dirigentes desviaram R$ 20 milhões; o ressarcimento pela LIA para em R$ 10 milhões. Entram aí Sistema S, OS e Oscip (Estratégia, Improbidade, p. 20–21). O sujeito passivo pode propor a ação como "pessoa jurídica interessada" (Estratégia, Improbidade, p. 20).
 - **Agente público (art. 2º):** conceito amplo: agente político, servidor e todo aquele que exerce, ainda que transitoriamente ou sem remuneração, por qualquer forma de investidura ou vínculo, mandato, cargo, emprego ou função nas entidades do art. 1º (exemplos do PDF: mesário, estagiário, temporário, dirigente de paraestatal) (Estratégia, Improbidade, p. 23–25).
@@ -5750,6 +5830,11 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > **Trecho usado:** "Sujeitos passivos (art. 1º, §§ 5º a 7º): (a) administração direta e indireta dos três Poderes de todos os entes, inclusive estatais que exploram atividade…"
 > **Como cobrou:** conceito — a certa é "(E) não havia obrigatoriedade de realização de licitação pela Organização Social, mas a conduta fiscalizada é enquadrável como ato de improbidade"; a (D) tira a pessoa jurídica do polo passivo
 > **Lastro:** PDF p. 8 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q28]]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q20 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — Pessoa jurídica: LIA × Lei Anticorrupção; a certa é "(D) As sanções da Lei de Improbidade Administrativa não se aplicarão à pessoa jurídica, caso o ato de improbidade administrativa seja também sancionado como ato lesivo à Administração Pública de que…"
+> **Lastro:** PDF p. 6 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q20]]
 
 ### Enriquecimento ilícito (art. 9º)
 - [ ] status [dom:: 2] [peso:: 2]
@@ -5946,7 +6031,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]]: o julgamento de contas pelo Tribunal de Contas, que o art. 21, II, declara irrelevante para a sanção.
 
 ### Apuração e ação de improbidade (arts. 14 a 18-A)
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
 
 **Apuração administrativa e pelo MP**
 
@@ -5959,6 +6044,11 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > **Trecho usado:** "Art. 19: é crime representar contra quem o autor sabe inocente (detenção de 6 a 10 meses e multa), além de indenizar o denunciado (Estratégia,…"
 > **Como cobrou:** jurisprudência — três situações num caso; a certa é "(C) Zeus poderá, em tese, responder pelo crime previsto no art. 19… Já a condenação definitiva de Tirésias por improbidade culposa não é desconstituída automaticamente… Tema 1.199"
 > **Lastro:** PDF p. 15 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q53]]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Específicos) · Q13 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — Ação de improbidade: tipificação na decisão do juiz; a certa é "(B) Após a réplica da Fazenda, o juiz proferirá decisão na qual indicará com precisão a tipificação do ato de improbidade administrativa imputável ao réu, sendo-lhe vedado modificar o fato principal…"
+> **Lastro:** PDF p. 6 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q13]]
 
 **A ação**
 

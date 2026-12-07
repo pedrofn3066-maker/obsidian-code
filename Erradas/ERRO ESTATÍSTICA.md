@@ -153,7 +153,7 @@ tags:
 > > > [[P1 - Estatística#Distribuições Contínuas]]
 > > > **Fonte:** MATERIAS/P1 - Estatística.md:1137-1141; 108833083:Q104 (FCC 2026 SEFAZ-MT)
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q30 (gab. C, oficial), distribuição da média e da variância amostral (normal) · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q30]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q30 (gab. C, oficial), distribuição da média e da variância amostral (normal) · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q30]]
 >
 > > [!question]- 03/12 21:57 · Estatística · Treino de Teorema da Probabilidade Total pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — probabilidade total em árvore com quatro caminhos
 > > Chove em 1/3 dos dias. Dado que chove, há trânsito pesado com probabilidade 1/2; dado que não chove, há trânsito pesado com probabilidade 1/4. A probabilidade de atraso é: 1/2 com chuva e trânsito pesado; 1/8 sem chuva e sem trânsito pesado; e 1/4 nas outras duas situações (chuva sem trânsito, ou sem chuva com trânsito). Em um dia qualquer, a probabilidade de atraso é
@@ -176,7 +176,7 @@ tags:
 > > > [[P1 - Estatística#Teorema da Probabilidade Total]]
 > > > **Fonte:** Questoes/Provas/FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos).md:281-299
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** ✅ Condiz — FGV 2023 RFB (Gerais) Q19 (gab. D, oficial), probabilidade total (tabela) · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q19]]; FGV 2023 RFB (Gerais) Q25 (gab. E, oficial), probabilidade total · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q25]], cobrou a mesma regra
+> > **Prova anterior (07/12 · 24 provas absorvidas):** ✅ Condiz — FGV 2023 RFB (Gerais) Q19 (gab. D, oficial), probabilidade total (tabela) · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q19]]; FGV 2023 RFB (Gerais) Q25 (gab. E, oficial), probabilidade total · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q25]], cobrou a mesma regra
 >
 > > [!question]- 03/12 21:57 · Estatística · Treino de Distribuições Contínuas pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — diferença de normais independentes soma as variâncias (nunca subtrai)
 > > Duas variáveis aleatórias independentes seguem distribuição Normal: X1 ~ N(μ1 = 50, σ1² = 9) e X2 ~ N(μ2 = 30, σ2² = 16). Definindo-se D = X1 - X2, é correto afirmar que D segue distribuição Normal com
@@ -205,7 +205,7 @@ tags:
 > > > [[P1 - Estatística#Distribuições Contínuas]]
 > > > **Fonte:** MATERIAS/P1 - Estatística.md:1166-1169
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q30 (gab. C, oficial), distribuição da média e da variância amostral (normal) · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q30]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q30 (gab. C, oficial), distribuição da média e da variância amostral (normal) · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q30]]
 
 ### 26/11
 
@@ -234,7 +234,7 @@ tags:
 > > > [[P1 - Estatística#Variáveis Aleatórias Discretas: Esperança, Variância e Covariância]]
 > > > **Fonte:** MATERIAS/P1 - Estatística.md:1040
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** ✅ Condiz — FGV 2023 RFB (Gerais) Q29 (gab. D, oficial), binomial: mais de um sucesso · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q29]], cobrou a mesma regra
+> > **Prova anterior (07/12 · 24 provas absorvidas):** ✅ Condiz — FGV 2023 RFB (Gerais) Q29 (gab. D, oficial), binomial: mais de um sucesso · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q29]], cobrou a mesma regra — **SEFAZ-AM:** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova I) Q24 (gab. D, oficial), média de variável discreta · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q24]]; FGV 2022 SEFAZ-AM (Prova I) Q25 (gab. A, oficial), variância de variável discreta · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q25]]; FGV 2022 SEFAZ-AM (Prova I) Q28 (gab. A, oficial), poisson em intervalo de 2 minutos · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q28]]
 
 ### 22/11
 
@@ -263,7 +263,7 @@ tags:
 > > > [[P1 - Estatística#Distribuições Contínuas]]
 > > > **Fonte:** `MATERIAS/P1 - Estatística.md:1166` e `:1168`
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q30 (gab. C, oficial), distribuição da média e da variância amostral (normal) · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q30]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q30 (gab. C, oficial), distribuição da média e da variância amostral (normal) · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q30]]
 >
 > > [!question]- 22/11 11:58 · Estatística · Treino de evento complementar pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — não ocorrem ambos é 1 − P(A∩B), não 1 − P(A∪B) (ilusão de saber, reincidente)
 > > Sejam A e B eventos com P(A ∩ B) = 0,2. A probabilidade de A e B não ocorrerem ambos é:
@@ -483,7 +483,7 @@ tags:
 > > > [[P1 - Estatística#Cálculo de Probabilidades Usando Análise Combinatória]]
 > > > **Fonte:** P1 - Estatística:906
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** ✅ Condiz — FGV 2023 RFB (Gerais) Q28 (gab. B, oficial), probabilidade com combinação · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q28]], cobrou a mesma regra
+> > **Prova anterior (07/12 · 24 provas absorvidas):** ✅ Condiz — FGV 2023 RFB (Gerais) Q28 (gab. B, oficial), probabilidade com combinação · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q28]], cobrou a mesma regra
 >
 > > [!question]- 19/11 16:11 · Estatística · Treino de diferença de normais pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — na subtração as variâncias se somam
 > > X₁ ~ N(10; 9) e X₂ ~ N(4; 16) são independentes, com a variância como segundo parâmetro. A diferença D = X₁ − X₂ segue
@@ -506,7 +506,7 @@ tags:
 > > > [[P1 - Estatística#Distribuições Contínuas]]
 > > > **Fonte:** P1 - Estatística:1071 (callout Normal: combinações lineares)
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q30 (gab. C, oficial), distribuição da média e da variância amostral (normal) · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q30]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q30 (gab. C, oficial), distribuição da média e da variância amostral (normal) · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q30]]
 >
 > > [!question]- 19/11 16:11 · Estatística · Treino de união de independentes e complementar pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — P(nenhum) de independentes é o produto dos complementares (reincidência)
 > > A e B são independentes, com P(A) = 0,4 e P(B) = 0,5. A probabilidade de nenhum dos dois ocorrer e a de pelo menos um ocorrer são, respectivamente,
@@ -852,7 +852,7 @@ tags:
 > > > [[P1 - Estatística#Distribuições Contínuas]] — regra empírica na linha 534.
 > > > **Fonte:** `MATERIAS/P1 - Estatística.md:534`; PDF-fonte não localizado, baseado só na nota.
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q30 (gab. C, oficial), distribuição da média e da variância amostral (normal) · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q30]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q30 (gab. C, oficial), distribuição da média e da variância amostral (normal) · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q30]]
 >
 > > [!question]- 05/11 16:30 · Estatística · Treino de Distribuições Contínuas (estilo FCC, item ilustrativo, sem lastro de prova) — padronização da normal: Z usa o desvio padrão
 > > X segue distribuição normal com média 50 e **variância** 16. O valor padronizado (Z) correspondente a x = 58 é
@@ -879,7 +879,7 @@ tags:
 > > > [[P1 - Estatística#Distribuições Contínuas]] — padronização na linha 532 e a lupa "o erro clássico: usar variância no lugar de desvio padrão".
 > > > **Fonte:** `MATERIAS/P1 - Estatística.md:532`; PDF-fonte não localizado, baseado só na nota.
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q30 (gab. C, oficial), distribuição da média e da variância amostral (normal) · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q30]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q30 (gab. C, oficial), distribuição da média e da variância amostral (normal) · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q30]]
 >
 > > [!question]- 05/11 16:07 · Estatística · Treino de Probabilidade (estilo FCC, item ilustrativo, sem lastro de prova) — probabilidade por combinação sem reposição
 > > Uma urna tem 4 bolas brancas e 2 pretas. Retiram-se 2 bolas de uma vez, ao acaso. A probabilidade de as duas serem brancas é
@@ -905,7 +905,7 @@ tags:
 > > > [[P1 - Estatística#Cálculo de Probabilidades Usando Análise Combinatória]] — a nota traz a regra e o exemplo da urna 2 vermelhas e 3 pretas (C(3,2)/C(5,2) = 3/10).
 > > > **Fonte:** `MATERIAS/P1 - Estatística.md:450` e `:457`; PDF-fonte não localizado, baseado só na nota.
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** ✅ Condiz — FGV 2023 RFB (Gerais) Q28 (gab. B, oficial), probabilidade com combinação · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q28]], cobrou a mesma regra
+> > **Prova anterior (07/12 · 24 provas absorvidas):** ✅ Condiz — FGV 2023 RFB (Gerais) Q28 (gab. B, oficial), probabilidade com combinação · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q28]], cobrou a mesma regra
 
 ### 13/10
 
@@ -984,7 +984,7 @@ tags:
 > > > [[P1 - Estatística#Medidas de Dispersão]] — reincidência: já trocou a regra das medidas absolutas pela das relativas.
 > > > **Fonte:** `MATERIAS/P1 - Estatística.md:81-84` e `:121`; PDF-fonte (Estratégia, "Resumo das Medidas de Dispersão") não localizado, baseado só na nota.
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q27 (gab. C, oficial), desvio padrão: comparação sem conta · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q27]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q27 (gab. C, oficial), desvio padrão: comparação sem conta · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q27]]
 
 ### 25/09
 
@@ -1022,7 +1022,7 @@ tags:
 > > > [[P1 - Estatística#Bloco A: Estatística Descritiva|Bloco A]] — a propriedade da soma dos desvios² em relação à média já está no cofre; não achei trecho literal específico pra grifar (é um cálculo numérico da questão, não texto de lei/norma).
 > > > **Fonte:** TEC (comentário da questão)
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (Medidas de Dispersão), outro ângulo — a IBAM 2026 São Vicente Q15 (gab. C) cobrou o coeficiente de variação; este cobra o desvio em relação à média em quadro de frequência · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q15]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading (Medidas de Dispersão), outro ângulo — a IBAM 2026 São Vicente Q15 (gab. C) cobrou o coeficiente de variação; este cobra o desvio em relação à média em quadro de frequência · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q15]]
 >
 > > [!question]- 25/09 (mesma captura, sem hora registrada) · Estatística · VUNESP (Pref Peruíbe 2023, #2430569) — Desvio médio do último trimestre
 > > A tabela a seguir mostra o comportamento sazonal da receita do Imposto Territorial Rural (ITR), em out/nov/dez de 20X1, 20X2 e 20X3. Em 20X3: outubro R$ 32.700,00 · novembro R$ 25.600,00 · dezembro R$ 22.500,00.
@@ -1044,7 +1044,7 @@ tags:
 > > > [[P1 - Estatística#Bloco A: Estatística Descritiva|Bloco A]] — a fórmula do desvio absoluto médio (DAM) já está no cofre; não grifado (fórmula genérica, não os valores desta questão).
 > > > **Fonte:** TEC (comentário da questão)
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (Medidas de Dispersão), outro ângulo — a IBAM 2026 São Vicente Q15 (gab. C) cobrou o coeficiente de variação; este cobra o desvio médio · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q15]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading (Medidas de Dispersão), outro ângulo — a IBAM 2026 São Vicente Q15 (gab. C) cobrou o coeficiente de variação; este cobra o desvio médio · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q15]]
 >
 > > [!question]- 25/09 (mesma captura, sem hora registrada) · Estatística · VUNESP (ARSESP 2025, #3768696) — Variância populacional por tabela de frequência
 > > Uma pesquisa com 100 funcionários de uma empresa investigou o número de dias da semana trabalhados em regime de home office: 1 dia (5 funcionários), 2 dias (5), 3 dias (20), 4 dias (25), 5 dias (45).
@@ -1066,7 +1066,7 @@ tags:
 > > > [[P1 - Estatística#Medidas de Dispersão|Medidas de Dispersão]] — fórmula σ² = Σ(xᵢ−x̄)²/N, já grifada (N em amarelo, linha do denominador populacional); já estava grifado.
 > > > **Fonte:** TEC (comentário da questão)
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (Medidas de Dispersão), outro ângulo — a IBAM 2026 São Vicente Q15 (gab. C) cobrou o coeficiente de variação; este cobra a variância populacional · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q15]] · Também 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q27 (gab. C, oficial), desvio padrão: comparação sem conta · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q27]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading (Medidas de Dispersão), outro ângulo — a IBAM 2026 São Vicente Q15 (gab. C) cobrou o coeficiente de variação; este cobra a variância populacional · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q15]] · Também 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q27 (gab. C, oficial), desvio padrão: comparação sem conta · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q27]]
 >
 > > [!question]- 25/09 (mesma captura, sem hora registrada) · Estatística · VUNESP (Pref Ilhabela 2020, #1620663) — Coeficiente de Variação: o que ele indica
 > > O Coeficiente de variação (CV) indica:
@@ -1088,7 +1088,7 @@ tags:
 > > > [[P1 - Estatística#Medidas de Dispersão|Medidas de Dispersão]] — definição do CV como medida de dispersão relativa já no cofre, com "relativa" em negrito; já estava com destaque, não precisei regrifar.
 > > > **Fonte:** TEC (comentário da questão)
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** ✅ Condiz — a IBAM 2026 São Vicente Q15 (gab. C) cobrou o coeficiente de variação como medida de dispersão relativa (as duas equipes têm CV de 15%: mesma dispersão relativa) · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q15]] · Também 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q27 (gab. C, oficial), desvio padrão: comparação sem conta · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q27]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** ✅ Condiz — a IBAM 2026 São Vicente Q15 (gab. C) cobrou o coeficiente de variação como medida de dispersão relativa (as duas equipes têm CV de 15%: mesma dispersão relativa) · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q15]] · Também 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q27 (gab. C, oficial), desvio padrão: comparação sem conta · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q27]]
 >
 > > [!question]- 25/09 (mesma captura, sem hora registrada) · Estatística · VUNESP (EsFCEx 2025, #3641655) — Propriedades das medidas de dispersão: grupo deslocado
 > > Sejam os dados do grupo A = {2, 3, 4, 5, 6} e do grupo B = {5, 6, 7, 8, 9}. É correto afirmar que a variância:
@@ -1108,7 +1108,7 @@ tags:
 > > > [[P1 - Estatística#Medidas de Dispersão|Medidas de Dispersão]] — as duas regras usadas ("somar constante não altera variância" e "variância/desvio padrão amostral ≥ populacional") já estão no cofre, ambas em negrito; não precisei regrifar.
 > > > **Fonte:** TEC (comentário da questão)
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (Medidas de Dispersão), outro ângulo — a IBAM 2026 São Vicente Q15 (gab. C) cobrou o coeficiente de variação; este cobra as propriedades da dispersão num grupo deslocado · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q15]] · Também ✅ Condiz — FGV 2023 RFB (Gerais) Q27 (gab. C, oficial), desvio padrão: comparação sem conta · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q27]], cobrou a mesma regra
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading (Medidas de Dispersão), outro ângulo — a IBAM 2026 São Vicente Q15 (gab. C) cobrou o coeficiente de variação; este cobra as propriedades da dispersão num grupo deslocado · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q15]] · Também ✅ Condiz — FGV 2023 RFB (Gerais) Q27 (gab. C, oficial), desvio padrão: comparação sem conta · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q27]], cobrou a mesma regra
 >
 > > [!question]- 25/09 (mesma captura, sem hora registrada) · Estatística · VUNESP (TJ SP 2025, #3751628) — Propriedades das medidas de dispersão: transformação linear de série
 > > Um algoritmo funciona para séries com média 75 e variância 180. Uma série de teste tem média 84 e variância 245. Para alterar linearmente a série e torná-la apta ao teste, é necessário que cada observação seja:
@@ -1128,4 +1128,4 @@ tags:
 > > > [[P1 - Estatística#Medidas de Dispersão|Medidas de Dispersão]] — a propriedade "multiplicar por k multiplica a variância por k²" já está no cofre, em negrito; não precisei regrifar.
 > > > **Fonte:** TEC (comentário da questão)
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (Medidas de Dispersão), outro ângulo — a IBAM 2026 São Vicente Q15 (gab. C) cobrou o coeficiente de variação; este cobra as propriedades da dispersão sob transformação linear · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q15]] · Também ✅ Condiz — FGV 2023 RFB (Gerais) Q27 (gab. C, oficial), desvio padrão: comparação sem conta · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q27]], cobrou a mesma regra
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading (Medidas de Dispersão), outro ângulo — a IBAM 2026 São Vicente Q15 (gab. C) cobrou o coeficiente de variação; este cobra as propriedades da dispersão sob transformação linear · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q15]] · Também ✅ Condiz — FGV 2023 RFB (Gerais) Q27 (gab. C, oficial), desvio padrão: comparação sem conta · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q27]], cobrou a mesma regra

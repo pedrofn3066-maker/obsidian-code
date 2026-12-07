@@ -131,12 +131,22 @@ Some com os 14 pontos de Estatística na Prova I: **29 pontos** para o mesmo cor
 - [ ] status [dom:: 2] [peso:: 3]
 
 ### Testes de hipóteses
-- [x] status [dom:: 2] [peso:: 3] [prova:: 1] ✅ 2026-09-18
+- [x] status [dom:: 2] [peso:: 3] [prova:: 2] ✅ 2026-09-18
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q31 (gab. E · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
 > **Como cobrou:** conceito — Teste de hipótese pelo intervalo de confiança; a certa é "(E) F, F e F."
 > **Lastro:** PDF p. 8 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q31]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q27 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Teste da média com variância desconhecida; a certa é "(B) t-student com 15 graus de liberdade."
+> **Lastro:** PDF p. 6 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q27]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q29 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Qui-quadrado de independência; a certa é "(B) qui-quadrado com 20 graus de liberdade."
+> **Lastro:** PDF p. 7 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q29]]
 
 ### Correlação e regressão
 - [ ] status [dom:: 2] [peso:: 3]

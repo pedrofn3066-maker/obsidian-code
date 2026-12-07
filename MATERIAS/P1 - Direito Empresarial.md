@@ -990,7 +990,12 @@ O Título IV do Livro de Direito de Empresa reúne quatro **institutos complemen
 Fonte do texto: `.vault-meta/pdf-md/Lei 10.406-2002 Código Civil (Planalto, vigente).md` e `Lei 8.934-1994 Registro de Empresas (Planalto, vigente).md`. As linhas `l.N` são desses arquivos.
 
 ### Registro: onde cada tipo se vincula e quando o ato vale contra terceiros
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q68 (gab. A · oficial)
+> **Trecho usado:** "Art. 1.151. O registro dos atos sujeitos à formalidade exigida no artigo antecedente será requerido pela pessoa obrigada em lei, e, no caso de omissão…"
+> **Como cobrou:** prazo — Arquivamento em 30 dias retroage; a certa é "(A) Como o documento de constituição da sociedade foi apresentado à Junta Comercial dentro de 30 (trinta) dias contados de sua assinatura, com efeito retroativo, não houve irregularidade nos negócios realizados…"
+> **Lastro:** PDF p. 19 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q68]]
 
 - <mark style="background:#fff88f">O empresário e a sociedade empresária</mark> vinculam-se ao <span class="g-comp">Registro Público de Empresas Mercantis</span>, a cargo das Juntas Comerciais. A <span class="g-comp">sociedade simples</span> vincula-se ao <span class="g-comp">Registro Civil das Pessoas Jurídicas</span>, que deve obedecer às normas do registro de empresas se ela adotar um dos tipos de sociedade empresária (art. 1.150).
 - **Quem requer e em que prazo** (art. 1.151): a pessoa obrigada em lei; na omissão ou demora, o sócio ou qualquer interessado. Os documentos são apresentados em <span class="g-prazo">30 dias</span> da lavratura do ato; requerido depois, o registro só produz efeito <span class="g-cond">a partir da data da concessão</span> (§ 2º). Quem deveria requerer responde por perdas e danos (§ 3º).
@@ -1039,7 +1044,12 @@ Fonte do texto: `.vault-meta/pdf-md/Lei 10.406-2002 Código Civil (Planalto, vig
 > [[ERRO DIREITO EMPRESARIAL#💭 Dúvidas respondidas]]: a entrada de 27/10 sobre o registro (FCC, TCE-CE 2015) registra o erro que a lupa descreve. [[P1 - Direito Empresarial#Registro de empresas (Lei 8.934/1994): Juntas, arquivamento e o que não se arquiva]]: a Lei 8.934 trata do mesmo registro do lado da Junta.
 
 ### Registro de empresas (Lei 8.934/1994): Juntas, arquivamento e o que não se arquiva
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Específicos) · Q16 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** exceção — Outorga conjugal na integralização com imóvel; a certa é "(A) A exigência formulada está correta, pois não pode ser arquivada a incorporação de imóveis à sociedade por instrumento particular sem a outorga uxória em favor de Montezuma diante do regime…"
+> **Lastro:** PDF p. 7 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q16]]
 
 - **Finalidades** (art. 1º): o Registro Público de Empresas Mercantis e Atividades Afins é exercido de forma <span class="g-comp">sistêmica</span>, por órgãos federais, estaduais e distrital, para dar garantia, publicidade, autenticidade, segurança e eficácia aos atos jurídicos das empresas mercantis; cadastrar as empresas nacionais e estrangeiras; e fazer a matrícula dos agentes auxiliares do comércio e seu cancelamento.
 - **O que se arquiva** (art. 2º): os atos das firmas mercantis individuais e das sociedades mercantis, <mark style="background:#fff88f">independentemente de seu objeto</mark>, salvo exceções previstas em lei.
@@ -1198,7 +1208,12 @@ Fonte do texto: `.vault-meta/pdf-md/Lei 10.406-2002 Código Civil (Planalto, vig
 > [[P1 - Direito Empresarial#Registro: onde cada tipo se vincula e quando o ato vale contra terceiros]]: a inscrição que assegura o nome (art. 1.166) é o mesmo registro desse heading. [[P1 - Direito Empresarial#Registro de empresas (Lei 8.934/1994): Juntas, arquivamento e o que não se arquiva]]: os arts. 33 e 34 da Lei 8.934 e a proibição de arquivar nome idêntico (art. 35, V) estão lá. [[P1 - Direito Empresarial#Sociedade simples: contrato, sócios e partilha dos resultados]]: traz os requisitos do contrato social do art. 997. [[P1 - Direito Empresarial#Companhia: características, objeto, denominação e companhia aberta ou fechada]]: o art. 3º da Lei 6.404/1976 veda o uso de 'Companhia' ao final da denominação da S.A.
 
 ### Prepostos e gerente
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Específicos) · Q15 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — Prepostos: vedação de concorrência; a certa é "(D) O preposto, salvo autorização expressa, não pode negociar por conta própria ou de terceiros, nem participar, embora indiretamente, de operação do mesmo gênero da que lhe foi cometida."
+> **Lastro:** PDF p. 6 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q15]]
 
 - **Deveres do preposto** (arts. 1.169 e 1.170): não pode, sem **autorização escrita**, fazer-se substituir, sob pena de responder pessoalmente pelos atos do substituto; e, salvo autorização expressa, não pode negociar por conta própria ou de terceiro nem participar, ainda que indiretamente, de operação **do mesmo gênero** da que lhe foi cometida, sob pena de perdas e danos e de o preponente reter os lucros da operação.
 - **Entrega ao preposto** (art. 1.171): considera-se perfeita a entrega de papéis, bens ou valores ao preposto encarregado, se os recebeu **sem protesto**, salvo nos casos em que haja prazo para reclamação.
@@ -1502,7 +1517,12 @@ Ficam **fora** desta nota, por decisão de 27/10/2026: a liquidação (arts. 1.1
 > [[ERRO DIREITO EMPRESARIAL#💭 Dúvidas respondidas]]: a entrada de 27/10 sobre as sociedades não personificadas (FCC, Prefeitura de São Luís 2018) é o seu erro #660062; o quadro que a explica está na lupa de [[P1 - Direito Empresarial#Sociedade em conta de participação]].
 
 ### Sociedade em conta de participação
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q44 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** troca de termo — Sociedade em conta de participação; a certa é "(D) F – F – V."
+> **Lastro:** PDF p. 11 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q44]]
 
 - **Quem exerce a atividade** (art. 991): a atividade constitutiva do objeto social é exercida <mark style="background:#fff88f">unicamente pelo sócio ostensivo</mark>, em seu nome individual e sob sua própria e exclusiva responsabilidade; os demais (sócios **participantes**) participam dos resultados. Perante terceiro obriga-se <mark style="background:rgba(255,0,0,0.25)">**só o ostensivo**</mark>; o participante obriga-se exclusivamente perante este, nos termos do contrato (parágrafo único).
 - **Constituição e prova** (art. 992): independe de qualquer formalidade e pode provar-se por **todos os meios de direito**.
@@ -2039,7 +2059,12 @@ Ficam **fora** desta nota, por decisão de 27/10/2026: a liquidação (arts. 1.1
 > Parágrafo único. O conselho fiscal poderá escolher para assisti-lo no exame dos livros, dos balanços e das contas, contabilista legalmente habilitado, mediante remuneração aprovada pela assembléia dos sócios.
 
 ### Sociedade limitada: deliberações dos sócios
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+> [!warning]- Gabarito × nota
+> **Gabarito:** FGV 2022 · SEFAZ-AM (Prova I) · Q66, gab. C (oficial, definitivo): "(C) A deliberação foi regular tanto quanto ao quórum, eis que superou ¾ (três quartos) do capital social, como em relação à cláusula inserida, porque o contrato pode prever outras causas…"
+> **Nota:** traz o art. 1.076 vigente: alteração do contrato por mais da metade do capital, não 3/4.
+> **Pendência:** nenhuma na nota; a questão usa a redação antiga e fica fora do simulado. · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q66]]
 
 - **Matérias** (art. 1.071): dependem da deliberação dos sócios, além de outras: contas da administração; designação e destituição de administradores; modo de remuneração; modificação do contrato; incorporação, fusão e dissolução; nomeação e destituição de liquidantes; e o pedido de concordata.
 - **Forma** (art. 1.072): reunião ou assembleia, conforme o contrato; a **assembleia é obrigatória** se os sócios forem mais de dez; dispensam-se as formalidades de convocação se todos comparecerem ou declararem ciência por escrito; a reunião ou assembleia é dispensável se todos decidirem por escrito. As deliberações legais e contratuais vinculam **todos**, inclusive ausentes e dissidentes.
@@ -2200,7 +2225,12 @@ Ficam **fora** desta nota, por decisão de 27/10/2026: a liquidação (arts. 1.1
 > [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);]]: o tratamento contábil do investimento em coligada (equivalência patrimonial) fica nesse heading. O art. 1.099 daqui é o conceito jurídico (10% ou mais, sem controle).
 
 ### Transformação, incorporação e fusão
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q70 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Operações que não criam sociedade nova; a certa é "(B) Transformação e incorporação."
+> **Lastro:** PDF p. 19 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q70]]
 
 - **Transformação** (arts. 1.113 a 1.115): independe de dissolução ou liquidação e segue as regras de constituição e inscrição do **novo tipo**. Depende do consentimento de **todos os sócios**, salvo se prevista no ato constitutivo (o dissidente pode então retirar-se). **Não prejudica** os credores; a falência da sociedade transformada só atinge os sócios que, no tipo anterior, estariam a ela sujeitos, se pedirem os credores anteriores à transformação.
 - **Incorporação** (arts. 1.116 a 1.118): uma ou várias sociedades são **absorvidas por outra**, que lhes **sucede** em todos os direitos e obrigações; todas devem aprová-la na forma dos respectivos tipos. Os sócios da incorporada aprovam as bases da operação e o projeto de reforma do ato constitutivo; a incorporadora declara **extinta a incorporada** e averba no registro.
@@ -2532,7 +2562,12 @@ O Livro de Direito de Empresa começa pelo **empresário**: sua caracterização
 > [[P1 - Direito Empresarial#Registro: onde cada tipo se vincula e quando o ato vale contra terceiros]]: o art. 1.144 usa o mesmo registro (Junta Comercial) e a mesma ideia de ato que só vale contra terceiros depois de registrado, do art. 1.154. [[P1 - Direito Civil#2.1. CLASSIFICAÇÃO DOUTRINÁRIA]]: traz os bens coletivos (universalidade de fato, art. 90, e de direito, art. 91). [[P1 - Direito Empresarial#Inventário e balanço: critérios de avaliação]]: o art. 1.187, parágrafo único, III, trata da amortização da quantia paga a título de aviamento de estabelecimento adquirido.
 
 ### Alienação do estabelecimento: efeitos, sucessão e concorrência
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q69 (gab. D · oficial)
+> **Trecho usado:** "Art. 1.146. O adquirente do estabelecimento responde pelo pagamento dos débitos anteriores à transferência, desde que regularmente contabilizados, continuando o devedor primitivo solidariamente obrigado pelo…"
+> **Como cobrou:** prazo — Solidariedade do alienante do estabelecimento; a certa é "(D) Ramsés Borba permanece responsável pelo pagamento perante Fiação Anori Ltda. pelo prazo de 1 (um) ano, a contar de 30 de setembro de 2021, e também pelo prazo de 1…"
+> **Lastro:** PDF p. 19 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q69]]
 
 - **Eficácia da alienação** (art. 1.145): se ao alienante **não restarem bens suficientes** para pagar o passivo, a eficácia da alienação depende do **pagamento de todos os credores** ou do consentimento deles, expresso ou tácito, em <span class="g-prazo">30 dias</span> a partir da notificação.
 - **Débitos anteriores** (art. 1.146): o adquirente responde pelos débitos anteriores à transferência, <span class="g-cond">desde que regularmente contabilizados</span>; o devedor primitivo continua **solidariamente** obrigado por <span class="g-prazo">1 ano</span>, contado, quanto aos créditos vencidos, da **publicação** e, quanto aos outros, do **vencimento**.
@@ -2784,7 +2819,12 @@ Ficam também fora, por decisão de 27/10/2026: partes beneficiárias, debêntur
 > [[P1 - Direito Empresarial#Registro de empresas (Lei 8.934/1994): Juntas, arquivamento e o que não se arquiva]]: o registro do comércio, na Lei 8.934, é a Junta Comercial a que os arts. 94 a 98 se referem.
 
 ### Acionistas: obrigações, direitos essenciais e voto
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q45 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** prazo/número — Voto múltiplo no conselho de administração; a certa é "(A) I, apenas."
+> **Lastro:** PDF p. 12 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q45]]
 
 - **Obrigação principal** (arts. 106 a 108): o acionista realiza a prestação correspondente às ações nas condições do estatuto ou do boletim; omissos, os administradores fazem a chamada, com avisos publicados por 3 vezes, no mínimo, fixando prazo **não inferior a 30 dias**. O acionista que não paga fica em **mora de pleno direito**, com juros, correção e multa de até <span class="g-num">10%</span> do valor da prestação. Em mora, a companhia pode **executar** o acionista ou **mandar vender as ações em bolsa**, por conta e risco dele (art. 107); os alienantes continuam **solidariamente** responsáveis com os adquirentes pelas prestações que faltarem, por <span class="g-prazo">2 anos</span> da transferência (art. 108).
 - **Direitos essenciais** (art. 109): nem o estatuto nem a assembleia podem privar o acionista de **participar dos lucros sociais**, de **participar do acervo** em caso de liquidação, de **fiscalizar a gestão**, de ter **preferência** para subscrever ações, partes beneficiárias conversíveis, debêntures conversíveis e bônus, e de **retirar-se** nos casos da lei. As ações de cada classe conferem iguais direitos (§ 1º). O estatuto pode prever **arbitragem** (§ 3º).
@@ -3100,7 +3140,12 @@ Ficam também fora, por decisão de 27/10/2026: partes beneficiárias, debêntur
 > [[P1 - Direito Empresarial#Sociedade limitada: deliberações dos sócios]]: a limitada tem quóruns próprios medidos pelo **capital** (3/4 para instalar em primeira convocação, mais da metade do capital para designar administrador, entre outras). A S.A. mede pelos **votos das ações com direito a voto**.
 
 ### Administração: conselho de administração e diretoria
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q65 (gab. D · oficial)
+> **Trecho usado:** "Art. 142. Compete ao conselho de administração:"
+> **Como cobrou:** caso concreto — Quem aprova o consórcio na S.A.; a certa é "(D) O acionista não tem razão porque o Conselho de Administração é competente para aprovar o contrato, pois cabe a ele autorizar a alienação de bens do ativo não circulante, diante…"
+> **Lastro:** PDF p. 17 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q65]]
 
 - **Órgãos** (arts. 138 e 139): a administração cabe ao **conselho de administração e à diretoria**, ou **somente à diretoria**, conforme o estatuto. As atribuições e poderes que a lei dá aos órgãos de administração **não podem ser outorgados** a outro órgão.
 - **Conselho de administração** (art. 140): no mínimo <span class="g-num">3 membros</span>, eleitos pela assembleia e por ela destituíveis a qualquer tempo; o estatuto define número, substituição, prazo de gestão (não superior a <span class="g-prazo">3 anos</span>, permitida a reeleição) e funcionamento. Pode haver representantes dos empregados (§ 1º). Na eleição, acionistas que representem no mínimo <span class="g-num">10%</span> do capital com direito a voto podem requerer o **voto múltiplo** (art. 141), até 48 horas antes da assembleia.
@@ -3410,7 +3455,17 @@ Ficam também fora, por decisão de 27/10/2026: partes beneficiárias, debêntur
 > [[P1 - Direito Empresarial#Sociedade simples: resolução em relação a um sócio e dissolução]]: a dissolução e a liquidação da sociedade simples, no Código Civil, seguem outro esquema (causas do art. 1.033 e liquidante dos arts. 1.036 a 1.038). Aqui, a lei da S.A. tem regras próprias.
 
 ### Transformação, incorporação, fusão e cisão (S.A.)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Específicos) · Q17 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** prazo/número — Fusão entre limitada e companhia; a certa é "(B) III apenas."
+> **Lastro:** PDF p. 7 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q17]]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Específicos) · Q18 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — Incorporação de ações para subsidiária integral; a certa é "(C) A assembleia geral de Corretora Maravilhas S/A somente poderá aprovar a operação por metade, no mínimo, do total de votos conferidos pelas ações com direito a voto e, se a…"
+> **Lastro:** PDF p. 7 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q18]]
 
 - **Transformação** (arts. 220 a 222): a sociedade passa, **sem dissolução nem liquidação**, de um tipo para outro, seguindo as regras de constituição e registro do novo tipo. Exige o consentimento **unânime** dos sócios ou acionistas, salvo se prevista no estatuto ou contrato, caso em que o dissidente pode retirar-se (os sócios podem renunciar, no contrato social, ao direito de retirada na transformação em companhia). **Não prejudica** os credores, que mantêm as mesmas garantias do tipo anterior.
 - **Operações em geral** (arts. 223 a 226): a incorporação, a fusão e a cisão podem ser operadas entre sociedades de tipos iguais ou diferentes, deliberadas na forma da alteração dos respectivos estatutos ou contratos. As condições constam de **protocolo** firmado pelos órgãos de administração ou sócios, com a justificação submetida à assembleia, e dependem do **laudo dos peritos** sobre o valor dos patrimônios (art. 226).
@@ -3512,7 +3567,12 @@ Ficam também fora, por decisão de 27/10/2026: partes beneficiárias, debêntur
 > [[P1 - Direito Empresarial#Transformação, incorporação e fusão]]: o Código Civil (arts. 1.113 a 1.122) traz as definições de transformação, incorporação e fusão para todas as sociedades. O art. 1.089 do CC remete a S.A. à lei especial, e é por isso que o prazo de 60 dias da Lei 6.404 prevalece para a companhia.
 
 ### Coligadas, controladas e participação recíproca
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q43 (gab. E · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — Coligada avaliada por equivalência patrimonial; a certa é "(E) No balanço patrimonial de Rio Espera Participações S/A, os investimentos na Companhia de Cimentos Lamim serão avaliados pelo método da equivalência patrimonial."
+> **Lastro:** PDF p. 11 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q43]]
 
 - **Relatório da administração** (art. 243): o relatório anual relaciona os investimentos da companhia em sociedades coligadas e controladas e menciona as modificações do exercício.
 - **Coligada** (art. 243, § 1º): são coligadas as sociedades nas quais a investidora tenha <mark style="background:#fff88f">influência significativa</mark>. Há influência significativa quando a investidora detém ou exerce o poder de **participar das decisões das políticas financeira ou operacional** da investida, **sem controlá-la** (§ 4º). É **presumida** quando a investidora for titular de <span class="g-num">20% ou mais</span> dos votos conferidos pelo capital da investida, sem controlá-la (§ 5º).
