@@ -262,56 +262,59 @@ status: esqueleto
 
 - **Pontes:** [[01 - Interpretação de Textos, Cognatos e Textualidade (FGV)]] · [[P1 - Língua Inglesa#Adjetivos, advérbios e afixos]] · [[P1 - Língua Inglesa#Verbos frasais e conjunções]].
 
-### Glossário de TI e governo eletrônico (PDF 7: 81 termos)
+### Glossário de TI e governo eletrônico (PDF 7: 91 termos)
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Glossário de termos `7.11` (`7. Expressões (Idioms).md`, p. 40–45), na ordem do PDF.** ⚠️ O glossário pula da letra B (`build`) para a D (`developing systems`).
+- **Glossário de termos `7.11` (`7. Expressões (Idioms).md`, p. 40–46), na ordem do PDF.** ⚠️ O glossário pula da letra B (`build`) para a D (`developing systems`).
 
 | Termo | Tradução / definição (PDF) | Termo | Tradução / definição (PDF) |
 |---|---|---|---|
-| `ad` | abreviatura de *advertisement*: anúncio, propaganda | `flow` | fluxo, corrente |
-| `add` | adicionar, somar, acrescentar | `footprint` | montante de recursos (disco, memória) que uma aplicação requer; espaço ocupado por algo |
-| `allow` | permitir, autorizar | `free speech synthesizer` | sintetizador de voz livre |
-| `battery life` | vida útil da bateria | `gateway` | roteador, portal, porta principal |
-| `be lost in the ether` | desaparecer, estar perdido no ciberespaço | `gear` | engrenagem, equipamento |
-| `black hat hacker` | hacker que viola a segurança (*cracker*, "lado escuro"; alusão aos vilões de chapéu preto dos faroestes) | `geek` | alguém que entende muito de computador |
-| `bookmarks` | favoritos | `grey hat hacker` | hacker cujos padrões éticos ficam entre altruísta e malicioso (anos 1990, de *white hat* e *black hat*) |
-| `bounty` | prêmio, recompensa | `hacker` | fanático por computador, especialmente o que invade sistemas de empresa ou governo |
-| `breadcrumbs` | trilhas de navegação, links de atalho | `hacking` | invasão de computador |
-| `broadband` | banda larga | `high-end` | sofisticado, caro, de alta qualidade |
-| `browser` | navegador de internet | `highlight` | selecionar |
-| `bug` | defeito no código de um programa | `hook up` | ligar, conectar |
-| `build` (subst.) | uma das versões de um software em desenvolvimento | `host` | hospedeiro ou sistema terminal |
-| `build` (verbo) | desenvolver, compilar, construir | `hub` | centro de uma atividade, foco |
-| `developing systems` | sistemas em desenvolvimento | `information management system` | sistema de gestão de informações |
-| `development of systems` | desenvolvimento de sistemas | `interception of email` | interceptar correspondência eletrônica |
-| `device` | dispositivo, aparelho, invenção | `Internet of Things` | internet das coisas (depende de sensores *wireless* e nanotecnologia) |
-| `dial-up` | acesso discado | `ISDN` | RDSI, Rede Digital de Serviços Integrados |
-| `disabled` | desabilitado | `IT` | TI, Tecnologia da Informação |
-| `DNS` | Sistema de Nomes de Domínio | `jargon` | jargão, linguagem técnica |
-| `download` | baixar arquivo da internet | `LAN` | rede local |
-| `e-Government` | governo eletrônico | `MAN` | rede metropolitana |
-| `e-Identification` | identificação eletrônica | `manage` | administrar, gerenciar |
-| `electronic junk` | lixo eletrônico | `mass storage` | armazenamento em massa |
-| `embedded` | embutido, incorporado | `modem` | modulador, demodulador |
-| `enable` | ativar, habilitar recurso | `movability` | mobilidade |
-| `encryption` | criptografia, codificação | `OS` | SO, sistema operacional |
-| `enhance` | melhorar, aumentar | `output device` | dispositivo de saída |
-| `e-procurement` | gestão eletrônica de compras | `phishing` | fraude na internet |
-| `e-Signature` | assinatura digital | `raw data` | dados brutos |
-| `e-waste recycling` | reciclagem de lixo eletrônico | `report reader software` | software processador de relatórios |
-| `exchange` | troca de informações, intercâmbio | `ROM` | memória de leitura |
-| `feature` | recurso; característica | `router` | roteador |
-| `file` | arquivo | `set` | colocar, pôr, fixar, estabelecer |
-| `firewall` | programa de segurança de computador | `share` | compartilhar |
-| `firmware` | programa em ROM | `shortcut` | atalho |
-| `flash drive` | pen drive | `shut down` | desligar o computador |
-| `flaw` | falha, defeito | `spreadsheet` | planilha eletrônica |
-| | | `storage` | memória, armazenamento |
-| | | `support` | apoiar, sustentar |
-| | | `surfing internet` | navegar na internet |
-| | | `task` | tarefa; encarregar, incumbir |
-| | | `technological infrastructure` | infraestrutura tecnológica |
+| `ad` | abreviatura de *advertisement*: anúncio, propaganda | `hacking` | invasão de computador |
+| `add` | adicionar, somar, acrescentar | `high-end` | sofisticado, caro, de alta qualidade |
+| `allow` | permitir, autorizar | `highlight` | selecionar |
+| `battery life` | vida útil da bateria | `hook up` | ligar, conectar |
+| `be lost in the ether` | desaparecer, estar perdido no ciberespaço | `host` | hospedeiro ou sistema terminal |
+| `black hat hacker` | hacker que viola a segurança (*cracker*, "lado escuro"; alusão aos vilões de chapéu preto dos faroestes) | `hub` | centro de uma atividade, foco |
+| `bookmarks` | favoritos | `information management system` | sistema de gestão de informações |
+| `bounty` | prêmio, recompensa | `interception of email` | interceptar correspondência eletrônica |
+| `breadcrumbs` | trilhas de navegação, links de atalho | `Internet of Things` | internet das coisas (depende de sensores *wireless* e nanotecnologia) |
+| `broadband` | banda larga | `ISDN` | RDSI, Rede Digital de Serviços Integrados |
+| `browser` | navegador de internet | `IT` | TI, Tecnologia da Informação |
+| `bug` | defeito no código de um programa | `jargon` | jargão, linguagem técnica |
+| `build` (subst.) | uma das versões de um software em desenvolvimento | `LAN` | rede local |
+| `build` (verbo) | desenvolver, compilar, construir | `MAN` | rede metropolitana |
+| `developing systems` | sistemas em desenvolvimento | `manage` | administrar, gerenciar |
+| `development of systems` | desenvolvimento de sistemas | `mass storage` | armazenamento em massa |
+| `device` | dispositivo, aparelho, invenção | `modem` | modulador, demodulador |
+| `dial-up` | acesso discado | `movability` | mobilidade |
+| `disabled` | desabilitado | `OS` | SO, sistema operacional |
+| `DNS` | Sistema de Nomes de Domínio | `output device` | dispositivo de saída |
+| `download` | baixar arquivo da internet | `phishing` | fraude na internet |
+| `e-Government` | governo eletrônico | `raw data` | dados brutos |
+| `e-Identification` | identificação eletrônica | `report reader software` | software processador de relatórios |
+| `electronic junk` | lixo eletrônico | `ROM` | memória de leitura |
+| `embedded` | embutido, incorporado | `router` | roteador |
+| `enable` | ativar, habilitar recurso | `set` | colocar, pôr, fixar, estabelecer |
+| `encryption` | criptografia, codificação | `share` | compartilhar |
+| `enhance` | melhorar, aumentar | `shortcut` | atalho |
+| `e-procurement` | gestão eletrônica de compras | `shut down` | desligar o computador |
+| `e-Signature` | assinatura digital | `spreadsheet` | planilha eletrônica |
+| `e-waste recycling` | reciclagem de lixo eletrônico | `storage` | memória, armazenamento |
+| `exchange` | troca de informações, intercâmbio | `support` | apoiar, sustentar |
+| `feature` | recurso; característica | `surfing internet` | navegar na internet |
+| `file` | arquivo | `task` | tarefa; encarregar, incumbir |
+| `firewall` | programa de segurança de computador | `technological infrastructure` | infraestrutura tecnológica |
+| `firmware` | programa em ROM | `token` | simbólico, ficha, lembrança |
+| `flash drive` | pen drive | `tool` | ferramenta |
+| `flaw` | falha, defeito | `touch enabled` | habilitado para toque |
+| `flow` | fluxo, corrente | `troll` | provocador |
+| `footprint` | montante de recursos (disco, memória) que uma aplicação requer; espaço ocupado por algo | `upload` | transferir dados para um computador |
+| `free speech synthesizer` | sintetizador de voz livre | `warning e-mails` | e-mails de aviso, alarme ou advertência |
+| `gateway` | roteador, portal, porta principal | `webcast` | transmissão de áudio e vídeo pela internet |
+| `gear` | engrenagem, equipamento | `white hat hacker` | hacker que usa suas habilidades em benefício da sociedade, o "hacker ético" (alusão ao chapéu branco do "bom rapaz" dos faroestes) |
+| `geek` | alguém que entende muito de computador | `workflow` | fluxo de trabalho |
+| `grey hat hacker` | hacker cujos padrões éticos ficam entre altruísta e malicioso (anos 1990, de *white hat* e *black hat*) | `worksheet` | planilha de cálculo |
+| `hacker` | fanático por computador, especialmente o que invade sistemas de empresa ou governo |  |  |
 
 - **Pontes:** [[06 - Expressões Idiomáticas, Discurso Indireto, Marcadores e Período Composto]] · [[P1 - Língua Inglesa#Cognatos verdadeiros, falsos cognatos (false friends) e vocabulário fiscal-econômico de base]] · [[P1 - Língua Inglesa#Vocabulário, sinônimos e equivalências FGV (PDFs 5 e 6: 53 verbetes + 27 pares de prova)]] (`inaccurate` = `flawed`, TJDFT 2022).
 
@@ -1672,7 +1675,7 @@ status: esqueleto
 
 ## Expressões idiomáticas
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-- Ficha RFB/FGV (`parcial` — PDF 7 teoria p. 3–45 absorvida; falta a bateria FGV): [[06 - Expressões Idiomáticas, Discurso Indireto, Marcadores e Período Composto]]
+- Ficha RFB/FGV (`fichado` — PDF 7 inteiro absorvido: teoria, glossário, bateria FGV e resumo): [[06 - Expressões Idiomáticas, Discurso Indireto, Marcadores e Período Composto]]
 
 ### Expressões idiomáticas (idioms): conceito e quadro de 53 expressões de prova (bite the dust, across the board, off the hook)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1753,6 +1756,93 @@ status: esqueleto
 > **O erro clássico:** marcar o sentido literal ou uma alternativa de **outra categoria**. No BB 2023, `previously` e `subsequently` são marcadores de **tempo**, e a expressão era de **frequência**.
 
 - **Pontes:** [[06 - Expressões Idiomáticas, Discurso Indireto, Marcadores e Período Composto]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q15]] · [[P1 - Língua Inglesa#Vocabulário, sinônimos e equivalências FGV (PDF 1: 25 verbetes + 15 pares de prova)]] (`between the proverbial rock and hard place` = `thorny position`, Câmara 2023) · [[P1 - Língua Inglesa#Verbos modais e semi-modais: obrigação, possibilidade/dedução, passado (modal + have + particípio) e confrontos de prova]] (`be supposed to`, obrigação ou expectativa).
+
+### Vocabulário, sinônimos e equivalências FGV (PDF 7: 10 verbetes + 18 pares de prova)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Verbetes do resumo `7.13` (`7. Expressões (Idioms).md`, p. 135–136).** ↺ = já estava na nota por outro PDF.
+
+| Verbete | Sentido (PDF) | Observação |
+|---|---|---|
+| `otherwise` | <mark>senão; caso contrário; do contrário</mark> | |
+| `fight` = `dispute` | lutar, brigar; disputa, luta | ponte com `tug of war` (CGU 2021) |
+| `meet` | enfrentar, encontrar, esperar, conhecer, reunir-se, deparar, lidar, <mark>satisfazer</mark> | *meet the requirements* = satisfazer |
+| `germane` ↺ | pertinente, apropriado | já no vocabulário do PDF 4 (`= relevant`) |
+| `ubiquitous` ↺ | amplamente difundido, onipresente, ubíquo, universal | já no vocabulário do PDF 1 |
+| `skepticism` ~ `inquisitive` | ceticismo, dúvida, suspeita, incerteza ~ curioso, indagador, questionador | par da CGU 2021 (*an inquisitive mind is germane to those engaged in auditing*) |
+| `however` | entretanto, no entanto, mas = `but`, `nevertheless`, `yet` | introduz <mark>contraste</mark> (PM-SP 2020) |
+| `hone` = `sharpen` | aprimorar, aperfeiçoar, refinar habilidades | CGU 2021 |
+| `police` × `policy` ↺ | polícia × <mark>política, norma, regra, diretiva; conjunto autorizado de ideias ou planos</mark> | Niterói 2018 |
+| `actually` = `in fact` ↺ | <mark>na verdade, de fato</mark> | **falso cognato**: não é "atualmente" (`currently`) |
+
+- **Pares cobrados na bateria `7.12` (p. 46–135), todos FGV:**
+
+| Trecho do texto | Resposta certa | Prova | Distratores típicos |
+|---|---|---|---|
+| `policy` (*corporate "no-cloud" policy*) | *authorized set of ideas or plans* | Niterói 2018 | *legal officer who protects people* (confunde com `police`) |
+| *as cloud use spreads, **so does** awareness of the associated risks* | a consciência <mark>is increasing</mark> | Niterói 2018 | *missing*, *declined*, *vanished* |
+| *trying to **hone** his understanding of the "force"* | `sharpen` | CGU 2021 | `feign`, `impart`, `display`, `treasure` |
+| *an inevitable **tug of war*** | choque que não se evita | CGU 2021 | — |
+| *"**whereas** an auditor is required to remain independent"* | *contrasting situation* | CGU 2021 | *gross misunderstanding*, *impending matter* |
+| *Covid-induced recession is putting major **strains*** | *imposed further burden* | EPE 2022 | *brought about a renewal*, *prevented needless stress* |
+| *2021 is seeing a large **rebound** in coal and oil use* | *picking up again* | EPE 2022 | *slowing down*, *coming to a halt* |
+| *has only mobilised **around one-third** of the investment required* | `scanty` ↺ | EPE 2022 | `lavish`, `massive`, `bountiful` |
+| *In 2020, **even while** economies bent under...* | duas situações <mark>`concomitant`</mark> | EPE 2022 | `conditional`, `conclusive`, `confining` |
+| ***Despite** attempts to normalize public employment* | `unexpected` | Niterói 2018 | `illustrative`, `irrelevant` |
+| ***True**, many tools... associated with the NPM* | mesma função de `indeed` | Niterói 2018 | `however`, `meanwhile`, `still` |
+| *Until now, **however*** | `contrast` | PM-SP 2020 | `cause`, `emphasis`, `comparison` |
+| ***In fact**, it is so important* | `Actually` | PM-SP 2020 | `Currently`, `Presently` (falso cognato) |
+| ***While** a number of UK... police forces have been enthusiastically exploring* | `whereas` | PM-SP 2020 | `whence`, `wherein`, `whereby`, `whenever` |
+| ***on the flip side*** | `on the other hand` | TCE-GO 2024 | `on purpose`, `on behalf of`, `on no account` |
+| *the world's **most numerous dining tables*** (China) | *food consumption* | Niterói 2018 | `gold mining`, `wood industry` |
+| *officers believe possessing **it*** | *ability to recognize and locate individuals* | PM-SP 2020 | *new technological solutions* (o substantivo mais próximo) |
+| ***this extraordinary gift*** | `intelligence` | TCE-GO 2024 | `humanity`, `world` |
+
+- **Expressões que aparecem nos itens V/F da CGU 2021 (p. 61–62):** *in no time* (rapidamente; item falso), *on no account* (de jeito nenhum; com inversão: *On no account **should** ... be brushed aside*) e *brush aside* (deixar de lado, desconsiderar).
+
+> [!tip]- Lupa — `while`: tempo ou contraste?
+> **A ideia:** `while` tem duas leituras, e a FGV cobra as duas pelo par de sinônimos.
+> **O passo a passo:** se as duas orações descrevem fatos opostos (um avança, o outro não), `while` = `whereas` (**contraste**; PM-SP 2020). Se descrevem fatos ao mesmo tempo, sem oposição, `while` = *during the time that*; com `even` na frente (`even while`), a FGV quer <mark>`concomitant`</mark> (EPE 2022), e não `conditional`.
+> **O erro clássico:** escolher `whenever` ou `whereby` pelo som. `whereby` = "pelo qual" (meio), `whence` = "de onde", `wherein` = "em que".
+
+- **Pontes:** [[06 - Expressões Idiomáticas, Discurso Indireto, Marcadores e Período Composto]] · [[P1 - Língua Inglesa#Marcadores de discurso (so, well, anyway, by the way, on the other hand, moreover): organizar, contrastar, mostrar atitude e ordenar]] (`on the other hand`, `moreover`) · [[P1 - Língua Inglesa#Cognatos verdadeiros, falsos cognatos (false friends) e vocabulário fiscal-econômico de base]] (`actually`, `policy`) · [[P1 - Língua Inglesa#Conjunções coordenativas (FANBOYS), subordinativas, correlativas e armadilhas de as well as e inversão]] (`whereas`, `while`) · [[P1 - Língua Inglesa#Advérbios: funções, tipos, inversão negativa, adjunct/disjunct/conjunct e pegadinhas FGV (pretty, yet, hard × hardly, every day × everyday)]] (inversão depois de *on no account*).
+
+### Expressões, conectivos e referência: mapa de cobrança (PDF 7: 40 questões, 37 FGV)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Inventário do PDF 7 (`7. Expressões (Idioms).md`, 137 p.): 41 questões impressas, 40 diferentes.**
+  - **Parte teórica (já gravada nos headings acima), 5 questões:** CPCON Pref. Dona Inês 2023 e CESGRANRIO BB 2023 (`4001849624`) nos idioms; **FGV SEDUC-TO 2023** (`4001800406`) no discurso indireto; CESGRANRIO BB 2023 (`4001849729`, `though`) e **FGV ATRFB 2023** (`4001335309`, `unless`) nos marcadores de discurso.
+  - **Bateria comentada `7.12` (p. 46–135): 36 questões, 100% FGV (2018–2024).** ⚠️ A EPE 2022 `4001012097` (*rather disquieting*) aparece duas vezes (p. 79 e p. 92), então são 35 diferentes. ⚠️ Na `4001012081`, o gabarito sai impresso só como "D)"; o texto da alternativa vem na linha seguinte.
+
+| Prova FGV | Texto / tema | Qtd. | Itens cobrados (gabarito) |
+|---|---|---:|---|
+| Pref. Niterói 2018 (Analista de Políticas Públicas — Tecnologia), p. 46–57 | *How to approach cloud computing and cyber security in 2017* (*Information Age*) | 4 | I-II-III (II e III: a nuvem cresceu além das projeções; usuários mais confiantes); `policy` = *authorized set of ideas or plans*; *so does awareness* → *is increasing*; vantagem do 5º parágrafo = `flexibility` |
+| **CGU 2021**, p. 57–67 | *Professional skepticism and why it matters to audit stakeholders* (BerryDunn) | 5 | o título promete *a rationale supporting the main topic*; V/F `T–F–T` (*inquisitive mind is germane to auditing*; ~~*in no time*~~; *on no account... brushed aside*); `hone` = `sharpen`; choque inevitável = *tug of war*; `whereas` = *contrasting situation* |
+| Pref. Niterói 2018, p. 67–77 | hidrovia do Tapajós (*The Guardian*, 2017) | 4 | I-II-III (II e III: desenvolvimento econômico; impacto ambiental); o subtítulo indica *an inevitable dispute*; 1º parágrafo = *feelings one experiences throughout the voyage*; *the world's most numerous dining tables* = *food consumption* |
+| EPE 2022 (Analista de Pesquisa Energética — Economia de Energia), p. 77–96 | *World Energy Outlook 2021* (IEA) | 8 (7 ≠) | opinião final = *rather disquieting* (×2); V/F `F–F–T` (energia passa das fronteiras nacionais); resistência = *the stubbornness of the status quo*; `strains` = *imposed further burden*; `rebound` = *picking up again*; um terço do investimento = `scanty`; `even while` = `concomitant` |
+| Pref. Niterói 2018, p. 96–106 | *In Europe, Weber still rules* (NPM × administração weberiana) | 4 | I-II-III (II e III); V/F `F–F–T` (flexibilidade de emprego é princípio da NPM); `despite` indica algo `unexpected`; `True,` = `indeed` |
+| PM-SP 2020, p. 106–122 | reconhecimento facial automatizado (AFR) no policiamento (*GCN*, 2018) | 6 | V/F `T–F–T`; conclusão = *humans should give the final answer*; `however` = `contrast`; `in fact` = `actually`; `while` = `whereas`; `it` = *ability to recognize and locate individuals* |
+| TCE-GO 2024, p. 122–135 | inteligência artificial e o futuro da humanidade (*ASPI Strategist*) | 5 | V/F `T–F–F` (AGI pode suplantar faculdades humanas); a 1ª frase faz uma `comparison`; `on the flip side` = `on the other hand`; *this extraordinary gift* = `intelligence`; o texto termina em `apprehension` |
+
+- **O que a bateria cobra (36 questões):**
+
+| Tipo de item | Qtd. | Exemplos |
+|---|---:|---|
+| Ideia do título, do parágrafo ou do trecho | 8 | *rationale supporting the main topic*, *feelings throughout the voyage*, *stubbornness of the status quo*, *humans should give the final answer* |
+| Sentido de palavra ou expressão no contexto | 8 | `policy`, `hone`, `strains`, `rebound`, `in fact`, `on the flip side`, `scanty` |
+| V/F ou I-II-III | 8 | todos os textos têm um; a FGV troca quantidade (*minimal*, *enough data*), tempo (*already solved*, *in no time*) e quem diz o quê |
+| Função de conectivo | 6 | `whereas`, `even while`, `despite`, `True,`, `however`, `while` |
+| Referência (pronome ou metáfora) | 3 | `it`, *this extraordinary gift*, *most numerous dining tables* |
+| Tom ou opinião do autor | 3 | *rather disquieting* (×2), `apprehension` |
+
+- **Leitura (resumo `7.13`, p. 135):** o mais cobrado foi interpretação de texto, depois sinônimos; a FGV tem posto de 4 a 8 questões de inglês por prova.
+
+> [!tip]- Lupa — Item V/F da FGV: procure a palavra que exagera
+> **A ideia:** nos V/F e I-II-III da bateria, o item falso quase sempre troca a intensidade ou o tempo do que o texto diz.
+> **O passo a passo:** sublinhe no item as palavras absolutas ou de quantidade (`minimal`, `enough data to prove`, `already solved`, `in no time`, `only used for historical interest`) e volte ao parágrafo. Se o texto diz "456 violações", "dados insuficientes", "ainda", "leva tempo" ou "ainda enraizadas", o item é falso. Itens com `may`, `might`, *some countries... more than others* tendem a ser verdadeiros.
+> **O erro clássico:** marcar V porque o **assunto** do item está no texto. A FGV cobra a **medida**: *The risks of breaches are minimal* fala do assunto do texto, mas o texto mostra o contrário.
+
+- **Pontes:** [[06 - Expressões Idiomáticas, Discurso Indireto, Marcadores e Período Composto]] · [[P1 - Língua Inglesa#Técnicas de interpretação de textos: contexto, sinônimos, skimming, scanning e padrão FGV (AFRFB 2023)]] · [[P1 - Língua Inglesa#Interpretação de textos (FGV): mapa de cobrança (39 questões do PDF 1 — 33 FGV)]] · [[P1 - Língua Inglesa#Marcadores de discurso (so, well, anyway, by the way, on the other hand, moreover): organizar, contrastar, mostrar atitude e ordenar]] (a ATRFB 2023) · [[Detalhes/RFB/Inteligência FGV]].
 
 ## Bateria comentada e vocabulário FGV
 - Ficha RFB/FGV (`nao-lido`): [[07 - Bateria Comentada, Textos Traduzidos e Vocabulário FGV]]
