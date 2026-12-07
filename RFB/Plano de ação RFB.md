@@ -11,7 +11,7 @@ Ordem de trabalho da migração SEFAZ-RS (FCC) → RFB (FGV). Painel em [[RFB]].
 
 ## O que falta (situação em 07/12/2026)
 
-Fichas por disciplina (`status: fichado` / total em `RFB/<disciplina>/`): **48 de 161 fichadas**.
+Fichas por disciplina (`status: fichado` / total em `RFB/<disciplina>/`): **61 de 161 fichadas**.
 
 | Disciplina | Questões 2023 | Fichas | Situação |
 | --- | ---: | ---: | --- |
@@ -90,7 +90,7 @@ Fichas por disciplina (`status: fichado` / total em `RFB/<disciplina>/`): **48 d
 - [x] Skills na régua FGV (`_shared/banca-alvo.md`, 14 skills) e scripts com `PY/banca_alvo.py` (plano-dia, aula-registrar, banco-questoes, simulado-banco) ✅ 2026-12-05
 - [x] `/simulado`: repartição de matérias pela prova da RFB de 2023 (`--modulo 1`/`2`; notas fora da RFB com peso 1) e Lacunas/`plano-dia`/`qf-diario` lendo o bloco JSON FGV ✅ 2026-12-07
 - [ ] `/simulado`: trocar a matriz de 2023 pela do edital, quando sair
-- [ ] Provas FGV fiscais anteriores (SEFAZ-MG 2023, SEFAZ-AM 2022, SEFAZ-ES 2021 e outras) para o banco
+- [ ] Provas FGV fiscais anteriores para o banco: **SEFAZ-MG 2023** (`Gerais` e `Específicos`) e **SEFAZ-AM 2022** (`Prova I` e `Prova II`) absorvidas em `Questoes/Provas/` (07/12/2026); faltam SEFAZ-ES 2021 e outras
 
 ## Fase 3: arquivar o SEFAZ-RS (05/12/2026)
 
