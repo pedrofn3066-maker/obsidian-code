@@ -4,9 +4,9 @@ tipo: painel
 
 # Lacunas
 
-Onde estão as lacunas por bloco do QuestFlow (REGULAR FISCAL 4.0, banca FCC; os blocos da banca FGV, com link por disciplina, estão em [[#Dados do QuestFlow — banca FGV]]): o que você errou ou acertou com dúvida, dividido pelo total do bloco. Lê os contadores (`acertos_seguros`, `acertos_duvida`, `erros_desconhecimento`, `erros_desatencao`, `erros_confianca`) das notas de `Questoes/Diario` (ver [[Questoes/LEIA-ME|LEIA-ME]]). Nota sem nenhum contador maior que zero fica de fora, para caderno antigo não aparecer com lacuna 0%. **Não edite os números à mão:** se algo parecer errado, confira o frontmatter da nota de origem.
+Onde estão as lacunas por bloco do QuestFlow (REGULAR FISCAL 4.0) da banca-alvo: desde 07/12/2026, **FGV**, com os blocos e o link por disciplina em [[#Dados do QuestFlow — banca FGV]]; a banca sai de `PY/banca_alvo.py` (`BANCA_ALVO = "FCC"` volta aos blocos de [[#Dados do QuestFlow]]) e nota do Diario com `banca` de outra banca fica de fora. O painel mostra o que você errou ou acertou com dúvida, dividido pelo total do bloco. Lê os contadores (`acertos_seguros`, `acertos_duvida`, `erros_desconhecimento`, `erros_desatencao`, `erros_confianca`) das notas de `Questoes/Diario` (ver [[Questoes/LEIA-ME|LEIA-ME]]). Nota sem nenhum contador maior que zero fica de fora, para caderno antigo não aparecer com lacuna 0%. **Não edite os números à mão:** se algo parecer errado, confira o frontmatter da nota de origem.
 
-A disciplina do QuestFlow de cada nota sai do `materia` (tabela de equivalência em [[#Dados do QuestFlow]]). Só `Contabilidade Avançada e de Custos` é ambígua (disciplinas 136 e 192): nela, preencha `disciplina_qf` na nota. Para limitar o painel a algumas disciplinas, troque `"ativas": "todas"` por uma lista de nomes. O `PY/plano-dia.py` lê o mesmo bloco de dados para mostrar até 3 linhas no [[Plano do dia]]: mantenha-o como JSON válido.
+A disciplina do QuestFlow de cada nota sai do `materia` (tabela de equivalência no bloco JSON da banca-alvo; Legislação Tributária Estadual (193) e Municipal (194) da FGV não têm nota equivalente e só aparecem como blocos ainda não abertos). Só `Contabilidade Avançada e de Custos` é ambígua (disciplinas 136 e 192): nela, preencha `disciplina_qf` na nota. Para limitar o painel a algumas disciplinas, troque `"ativas": "todas"` desse bloco por uma lista de nomes. O `PY/plano-dia.py` e o `PY/qf-diario.py` leem o mesmo bloco de dados para mostrar até 3 linhas no [[Plano do dia]]: mantenha-o como JSON válido.
 
 Requer **Enable JavaScript Queries** ativado nas configurações do Dataview.
 
@@ -14,9 +14,15 @@ Requer **Enable JavaScript Queries** ativado nas configurações do Dataview.
 // Painel de lacunas (01/12/2026). Fonte: frontmatter de Questoes/Diario + bloco JSON "Dados do QuestFlow" desta nota.
 const F = "`".repeat(3);
 const texto = await dv.io.load(dv.current().file.path);
-const bruto = texto.split(F + "json\n")[1]?.split("\n" + F)[0];
+// Banca-alvo (desde 07/12/2026): a mesma de PY/banca_alvo.py; o bloco JSON sem "banca" é o da FCC.
+let BANCA = "FCC";
+try { BANCA = (await dv.io.load("PY/banca_alvo.py")).match(/^BANCA_ALVO\s*=\s*"([^"]+)"/m)?.[1] || "FCC"; } catch (e) {}
 let Q;
-try { Q = JSON.parse(bruto); } catch (e) { dv.paragraph("⚠️ Bloco JSON de Dados do QuestFlow inválido: " + e.message); return; }
+try {
+  const blocos = texto.split(F + "json\n").slice(1).map((b) => JSON.parse(b.split("\n" + F)[0]));
+  Q = blocos.find((b) => String(b.banca || "FCC").toUpperCase() === BANCA.toUpperCase()) || blocos[0];
+} catch (e) { dv.paragraph("⚠️ Bloco JSON de Dados do QuestFlow inválido: " + e.message); return; }
+dv.paragraph(`Banca: **${Q.banca || "FCC"}** (de \`PY/banca_alvo.py\`). Notas do Diario com \`banca\` de outra banca ficam de fora.`);
 
 const semAcento = (s) => String(s ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
 const num = (v) => { const n = Number(v); return Number.isFinite(n) ? n : 0; };
@@ -42,7 +48,8 @@ const disciplina = (p) => {
 };
 const conta = (p) => [num(p.acertos_seguros), num(p.acertos_duvida), num(p.erros_desconhecimento), num(p.erros_desatencao), num(p.erros_confianca)];
 
-const notas = dv.pages('"Questoes/Diario"').array().map((p) => ({ p, d: disciplina(p) })).filter((x) => x.d);
+const daBanca = (p) => { const b = String(p.banca ?? "").trim().toUpperCase(); return !b || b === BANCA.toUpperCase(); };
+const notas = dv.pages('"Questoes/Diario"').array().filter(daBanca).map((p) => ({ p, d: disciplina(p) })).filter((x) => x.d);
 const ambiguas = notas.filter((x) => x.d === "?" && (x.p.bloco_qf || conta(x.p).some((v) => v > 0))).map((x) => x.p.file.link);
 const validas = notas.filter((x) => x.d !== "?");
 const comContador = validas.filter((x) => conta(x.p).some((v) => v > 0));
@@ -323,7 +330,7 @@ Levantamento de 01/12/2026 no QuestFlow (só banca FCC). Cada bloco é `[bloco, 
 
 ## Dados do QuestFlow — banca FGV
 
-Levantamento de 07/12/2026 no QuestFlow (REGULAR FISCAL 4.0, só banca FGV, nenhum bloco feito ainda). Mesmo formato do bloco FCC acima: `[bloco, tema, prioridade, questões]`. Este segundo bloco JSON é lido só por quem o procura pelo título; o painel e o `PY/plano-dia.py` continuam lendo o primeiro. O QuestFlow não tem filtro por banca na URL: o link abre a disciplina e a FGV fica na sanfona "FGV" (em Contabilidade Geral, Auditoria e Fluência de Dados o rótulo é "BANCA FGV"). Reforma Tributária (135) e Adm Geral (1687) não têm grupo FGV. Tema do Bloco VII da 193 vem em branco no QuestFlow.
+Levantamento de 07/12/2026 no QuestFlow (REGULAR FISCAL 4.0, só banca FGV, nenhum bloco feito ainda). Mesmo formato do bloco FCC acima: `[bloco, tema, prioridade, questões]`. Desde 07/12/2026 é este o bloco que o painel, o `PY/plano-dia.py` e o `PY/qf-diario.py` leem (pela chave `"banca"`), com `materias` e `notas` copiados do bloco FCC (mesmos ids) e `"ativas": "todas"`. O QuestFlow não tem filtro por banca na URL: o link abre a disciplina e a FGV fica na sanfona "FGV" (em Contabilidade Geral, Auditoria e Fluência de Dados o rótulo é "BANCA FGV"). Reforma Tributária (135) e Adm Geral (1687) não têm grupo FGV. Tema do Bloco VII da 193 vem em branco no QuestFlow.
 
 | Disciplina | Blocos | Questões | Link (aba FGV) |
 |---|---|---|---|
@@ -353,9 +360,10 @@ Total: 20 disciplinas, 5869 questões.
 ```json
 {
   "banca": "FGV",
+  "ativas": "todas",
   "levantado_em": "2026-12-07",
   "disciplinas": [
-    {"id": 131, "nome": "Português", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=131&qf_last_discipline=131&qf_view=questions", "blocos": [
+    {"id": 131, "nome": "Português", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=131&qf_last_discipline=131&qf_view=questions", "materias": ["Língua Portuguesa"], "notas": ["P1 - Língua Portuguesa"], "blocos": [
       ["I","Ortografia, Classes de Palavras 1 e Colocação Pronominal","media",40],
       ["II","Classes de Palavras 3 e Estrutura e Formação de Palavras","media",40],
       ["III","Semântica","media",40],
@@ -367,7 +375,7 @@ Total: 20 disciplinas, 5869 questões.
       ["IX","Linguagem e Tipologia Textual","alta",40],
       ["X","Interpretação de Textos","alta",40]
     ]},
-    {"id": 132, "nome": "Direito Administrativo", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=132&qf_last_discipline=132&qf_view=questions", "blocos": [
+    {"id": 132, "nome": "Direito Administrativo", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=132&qf_last_discipline=132&qf_view=questions", "materias": ["Direito Administrativo"], "notas": ["P1 - Direito Administrativo"], "blocos": [
       ["I","Organização Administrativa e Regime Jurídico","media",40],
       ["II","Atos e Poderes Administrativos","alta",40],
       ["III","Responsabilidade Civil e Controle","baixa",40],
@@ -379,7 +387,7 @@ Total: 20 disciplinas, 5869 questões.
       ["IX","LGPD e LAI","alta",40],
       ["X","Jurisprudência","alta",40]
     ]},
-    {"id": 133, "nome": "Direito Tributário", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=133&qf_last_discipline=133&qf_view=questions", "blocos": [
+    {"id": 133, "nome": "Direito Tributário", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=133&qf_last_discipline=133&qf_view=questions", "materias": ["Direito Tributário"], "notas": ["P2 - Direito Tributário"], "blocos": [
       ["I","Introdução e Tributos","alta",40],
       ["II","Limitações Constitucionais ao Poder de Tributar","alta",40],
       ["III","Competência Tributária e Repartição de Receitas","media",40],
@@ -393,7 +401,7 @@ Total: 20 disciplinas, 5869 questões.
       ["XI","Impostos Municipais","baixa",25],
       ["XII","Jurisprudência Tributária","alta",40]
     ]},
-    {"id": 134, "nome": "Direito Constitucional", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=134&qf_last_discipline=134&qf_view=questions", "blocos": [
+    {"id": 134, "nome": "Direito Constitucional", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=134&qf_last_discipline=134&qf_view=questions", "materias": ["Direito Constitucional"], "notas": ["P1 - Direito Constitucional"], "blocos": [
       ["I","Direitos Fundamentais e Remédios Constitucionais","alta",40],
       ["II","Direitos Sociais, Nacionalidade e Direitos Políticos","media",40],
       ["III","Organização do Estado e Administração Pública","alta",40],
@@ -405,7 +413,7 @@ Total: 20 disciplinas, 5869 questões.
       ["IX","Eficácia das Normas e Poder Constituinte","baixa",40],
       ["X","Jurisprudência Constitucional","alta",40]
     ]},
-    {"id": 136, "nome": "Contabilidade Geral e Avançada", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=136&qf_last_discipline=136&qf_view=questions", "blocos": [
+    {"id": 136, "nome": "Contabilidade Geral e Avançada", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=136&qf_last_discipline=136&qf_view=questions", "materias": ["Contabilidade Geral", "Contabilidade Avançada e de Custos"], "notas": ["P1 - Contabilidade Geral", "P2 - Contabilidade Avançada e de Custos"], "blocos": [
       ["I","Base Conceitual, CPC 00, Escrituração e Regimes Contábeis","alta",35],
       ["II","Estoques","media",30],
       ["III","Disponibilidades, Imobilizado, Intangível e PCLD","alta",35],
@@ -419,7 +427,7 @@ Total: 20 disciplinas, 5869 questões.
       ["XI","CPC 02, CPC 06 e CPC 07","media",35],
       ["XII","CPC 12, CPC 23, CPC 46 e CPC 47","alta",35]
     ]},
-    {"id": 137, "nome": "Auditoria Fiscal", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=137&qf_last_discipline=137&qf_view=questions", "blocos": [
+    {"id": 137, "nome": "Auditoria Fiscal", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=137&qf_last_discipline=137&qf_view=questions", "materias": ["Auditoria"], "notas": ["P1 - Auditoria"], "blocos": [
       ["I","Normas do Auditor Independente e Planejamento","alta",35],
       ["II","Materialidade, Relevância, Risco e Fraude e Erro","alta",35],
       ["III","Evidência, Testes e Procedimentos","alta",40],
@@ -430,7 +438,7 @@ Total: 20 disciplinas, 5869 questões.
       ["VIII","Tópicos de Auditoria Fiscal (NFe e EFD)","media",36],
       ["Extra","Contingências, Partes Relacionadas, Eventos Subsequentes, Uso de Outros Profissionais","baixa",30]
     ]},
-    {"id": 138, "nome": "Fluência de Dados", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=138&qf_last_discipline=138&qf_view=questions", "blocos": [
+    {"id": 138, "nome": "Fluência de Dados", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=138&qf_last_discipline=138&qf_view=questions", "materias": ["Fluência de Dados BD", "Fluência de Dados CD", "Fluência de Dados SGE-C", "Fluência de Dados SGE"], "notas": ["P2 - Fluência de Dados BD", "P2 - Fluência de Dados CD", "P2 - Fluência de Dados SGE-C", "P2 - Fluência de Dados SGE"], "blocos": [
       ["I","Ciência de Dados e Governança","media",40],
       ["II","Modelagem, Modelo Relacional e SGBD","alta",40],
       ["III","Linguagem SQL","alta",40],
@@ -442,7 +450,7 @@ Total: 20 disciplinas, 5869 questões.
       ["IX","Python e Linguagem R","baixa",40],
       ["X","Segurança da Informação e LGPD","alta",40]
     ]},
-    {"id": 188, "nome": "Raciocínio Lógico-Matemático", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=188&qf_last_discipline=188&qf_view=questions", "blocos": [
+    {"id": 188, "nome": "Raciocínio Lógico-Matemático", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=188&qf_last_discipline=188&qf_view=questions", "materias": ["Raciocínio Lógico"], "notas": ["P1 - Raciocínio Lógico"], "blocos": [
       ["I","Tabelas Verdade, Tautologia, Contradição e Contingência, Equivalências Lógicas","alta",25],
       ["II","Argumentos, Métodos Decorrentes da Tabela Verdade, Diagramas Lógicos","media",30],
       ["III","Raciocínio Crítico e Outras Questões de Lógica de Argumentação","alta",15],
@@ -452,7 +460,7 @@ Total: 20 disciplinas, 5869 questões.
       ["VII","Grandezas Proporcionais, Regra de Três, Porcentagem","alta",25],
       ["VIII","Raciocínio Lógico em Problemas Aritméticos, Geométricos e Matriciais","media",25]
     ]},
-    {"id": 189, "nome": "Estatística", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=189&qf_last_discipline=189&qf_view=questions", "blocos": [
+    {"id": 189, "nome": "Estatística", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=189&qf_last_discipline=189&qf_view=questions", "materias": ["Estatística"], "notas": ["P1 - Estatística", "P2 - Estatística Aplicada"], "blocos": [
       ["I","Conceitos Iniciais e Medidas de Posição","alta",30],
       ["II","Medidas de Dispersão, Assimetria e outros","media",25],
       ["III","Análise Combinatória e Probabilidade","alta",30],
@@ -462,7 +470,7 @@ Total: 20 disciplinas, 5869 questões.
       ["VII","Testes de Hipóteses","media",25],
       ["VIII","Correlação e Regressão Linear","alta",25]
     ]},
-    {"id": 190, "nome": "Direito Civil", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=190&qf_last_discipline=190&qf_view=questions", "blocos": [
+    {"id": 190, "nome": "Direito Civil", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=190&qf_last_discipline=190&qf_view=questions", "materias": ["Direito Civil"], "notas": ["P1 - Direito Civil"], "blocos": [
       ["I","Pessoas Naturais e Pessoas Jurídicas","alta",40],
       ["II","Negócio Jurídico, Prescrição e Decadência","alta",40],
       ["III","Bens e Responsabilidade Civil","media",40],
@@ -472,7 +480,7 @@ Total: 20 disciplinas, 5869 questões.
       ["VII","Direito de Família e Direito das Sucessões","alta",40],
       ["VIII","LINDB","alta",40]
     ]},
-    {"id": 191, "nome": "Direito Penal", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=191&qf_last_discipline=191&qf_view=questions", "blocos": [
+    {"id": 191, "nome": "Direito Penal", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=191&qf_last_discipline=191&qf_view=questions", "materias": ["Penal"], "notas": ["P1 - Penal"], "blocos": [
       ["I","Crimes contra a Administração Pública - Parte 1","alta",40],
       ["II","Crimes contra a Administração Pública - Parte 2","media",40],
       ["III","Crimes contra a Ordem Tributária (Lei 8.137/90) e Abuso de Autoridade (Lei 13.869/19)","alta",30],
@@ -480,7 +488,7 @@ Total: 20 disciplinas, 5869 questões.
       ["V","Princípios e Aplicação da Lei Penal","media",35],
       ["VI","Teoria do Crime","alta",35]
     ]},
-    {"id": 192, "nome": "Contabilidade de Custos", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=192&qf_last_discipline=192&qf_view=questions", "blocos": [
+    {"id": 192, "nome": "Contabilidade de Custos", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=192&qf_last_discipline=192&qf_view=questions", "materias": ["Contabilidade Avançada e de Custos"], "notas": ["P2 - Contabilidade Avançada e de Custos"], "blocos": [
       ["I","Definições e Classificação de Custos","alta",40],
       ["II","Custeio por Absorção, Departamentalização e Equivalente de Produção","alta",30],
       ["III","Materiais Diretos, Custeio Variável e Margem de Contribuição","alta",30],
@@ -488,7 +496,7 @@ Total: 20 disciplinas, 5869 questões.
       ["V","Custeio ABC, RKW e Tópicos Mesclados de Custos para Decisão","media",10],
       ["VI","Alavancagem, Custo Padrão e Comparação entre Sistemas","media",30]
     ]},
-    {"id": 193, "nome": "Legislação Tributária Estadual", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=193&qf_last_discipline=193&qf_view=questions", "blocos": [
+    {"id": 193, "nome": "Legislação Tributária Estadual", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=193&qf_last_discipline=193&qf_view=questions", "materias": [], "notas": [], "blocos": [
       ["I","IPVA - Imposto sobre Veículos Automotores","media",12],
       ["II","ITCMD - Imposto sobre Transmissão Causa Mortis e Doação","alta",14],
       ["III","ICMS - Imposto sobre Circulação de Mercadorias e Serviços","alta",22],
@@ -498,7 +506,7 @@ Total: 20 disciplinas, 5869 questões.
       ["VII","(sem tema)","",15],
       ["VIII","Lei Complementar nº 123/2006 - Simples Nacional","alta",40]
     ]},
-    {"id": 194, "nome": "Legislação Tributária Municipal", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=194&qf_last_discipline=194&qf_view=questions", "blocos": [
+    {"id": 194, "nome": "Legislação Tributária Municipal", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=194&qf_last_discipline=194&qf_view=questions", "materias": [], "notas": [], "blocos": [
       ["I","IPTU (CF/1988)","alta",20],
       ["II","ITBI (CF/1988)","alta",20],
       ["III","ISS (CF/1988)","alta",5],
@@ -506,7 +514,7 @@ Total: 20 disciplinas, 5869 questões.
       ["V","Lei Complementar nº 116/2003 (ISS)","alta",13],
       ["VI","Lei Complementar nº 123/2006 (Simples Nacional)","alta",40]
     ]},
-    {"id": 286, "nome": "Economia", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=286&qf_last_discipline=286&qf_view=questions", "blocos": [
+    {"id": 286, "nome": "Economia", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=286&qf_last_discipline=286&qf_view=questions", "materias": ["Macro Economia", "Micro e Finanças Públicas"], "notas": ["P1 - Macro Economia", "P1 - Micro e Finanças Públicas"], "blocos": [
       ["I","Conceitos Básicos, Demanda e Oferta, Elasticidades","alta",40],
       ["II","Teoria do Consumidor e Produção","media",40],
       ["III","Custos e Estruturas de Mercado","alta",40],
@@ -518,7 +526,7 @@ Total: 20 disciplinas, 5869 questões.
       ["IX","Economia Clássica, Modelo Keynesiano e Modelo IS-LM","media",40],
       ["X","Inflação e Regimes Cambiais","baixa",40]
     ]},
-    {"id": 287, "nome": "Matemática Financeira", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=287&qf_last_discipline=287&qf_view=questions", "blocos": [
+    {"id": 287, "nome": "Matemática Financeira", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=287&qf_last_discipline=287&qf_view=questions", "materias": ["Matemática Financeira"], "notas": ["P2 - Matemática Financeira"], "blocos": [
       ["I","Juros Simples, Inflação, Juros Reais e Aparentes","media",20],
       ["II","Juros Compostos, Taxas Efetivas/Nominais/Equivalentes e Comparação entre Juros Simples e Compostos","alta",20],
       ["III","Equivalência de Capitais e Capitalização Contínua","baixa",15],
@@ -526,7 +534,7 @@ Total: 20 disciplinas, 5869 questões.
       ["V","Amortizações: SAC, Price, Sistema Misto e outras questões","alta",20],
       ["VI","Análise de Investimentos: VPL, TIR/TMA, Payback e outras questões","media",20]
     ]},
-    {"id": 288, "nome": "Direito Empresarial", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=288&qf_last_discipline=288&qf_view=questions", "blocos": [
+    {"id": 288, "nome": "Direito Empresarial", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=288&qf_last_discipline=288&qf_view=questions", "materias": ["Direito Empresarial"], "notas": ["P1 - Direito Empresarial"], "blocos": [
       ["I","Teoria da Empresa, Empresário e Registro de Empresas","alta",40],
       ["II","Direito Societário, Classificação das Sociedades, Nome Empresarial, Sociedades Não Personificadas, Sociedade em Nome Coletivo, Sociedade Cooperativa","media",30],
       ["III","Sociedade Simples e Sociedade Limitada","baixa",30],
@@ -534,7 +542,7 @@ Total: 20 disciplinas, 5869 questões.
       ["V","Falência e Recuperação Judicial e Extrajudicial","alta",40],
       ["VI","Títulos de Crédito","baixa",30]
     ]},
-    {"id": 289, "nome": "Direito Financeiro (AFO)", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=289&qf_last_discipline=289&qf_view=questions", "blocos": [
+    {"id": 289, "nome": "Direito Financeiro (AFO)", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=289&qf_last_discipline=289&qf_view=questions", "materias": ["Direito Financeiro"], "notas": ["P1 - Direito Financeiro"], "blocos": [
       ["I","Introdução à AFO, Orçamento Público, Classificações e Princípios Orçamentários","alta",40],
       ["II","Instrumentos Orçamentários (PPA, LDO e LOA)","alta",40],
       ["III","Créditos Adicionais, Ciclo Orçamentário e Processo Orçamentário","baixa",40],
@@ -544,7 +552,7 @@ Total: 20 disciplinas, 5869 questões.
       ["VII","LRF: Disposições Preliminares, Planejamento, Receita e Despesa","alta",40],
       ["VIII","LRF: Transferências Voluntárias, Destinação de Recursos ao Setor Privado, Dívida Pública e Endividamento, Gestão Patrimonial e Transparência, Controle e Fiscalização","alta",40]
     ]},
-    {"id": 290, "nome": "Tecnologia da Informação", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=290&qf_last_discipline=290&qf_view=questions", "blocos": [
+    {"id": 290, "nome": "Tecnologia da Informação", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=290&qf_last_discipline=290&qf_view=questions", "materias": ["Tecnologia da Informação"], "notas": ["P2 - Tecnologia da Informação"], "blocos": [
       ["I","Conceitos de Governança de TI e Planejamento Estratégico de TI","alta",40],
       ["II","Gerenciamento de Processos de Negócio, BPM, BPMN","media",40],
       ["III","PMBOK","alta",40],
@@ -556,7 +564,7 @@ Total: 20 disciplinas, 5869 questões.
       ["IX","Testes de Software e Análise de Pontos de Função (APF)","baixa",40],
       ["X","Segurança da Informação","alta",40]
     ]},
-    {"id": 291, "nome": "Contabilidade Pública", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=291&qf_last_discipline=291&qf_view=questions", "blocos": [
+    {"id": 291, "nome": "Contabilidade Pública", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=291&qf_last_discipline=291&qf_view=questions", "materias": ["CASP"], "notas": ["P2 - CASP"], "blocos": [
       ["I","Introdução à Contabilidade Aplicada ao Setor Público","alta",40],
       ["II","Aspectos Patrimoniais da Contabilidade Pública - Parte 01","alta",40],
       ["III","Aspectos Patrimoniais da Contabilidade Pública - Parte 02","alta",40],

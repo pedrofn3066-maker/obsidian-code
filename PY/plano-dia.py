@@ -47,7 +47,7 @@ from pathlib import Path
 import sys as _sys
 from pathlib import Path as _Path
 _sys.path.insert(0, str(_Path(__file__).resolve().parent))
-from banca_alvo import BANCA_ALVO, BANCAS_BANCO  # noqa: E402
+from banca_alvo import BANCA_ALVO, BANCAS_BANCO, banca_da_nota, questflow_json  # noqa: E402
 from urllib.parse import quote
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -715,6 +715,9 @@ class Caderno:
         self.bloco_qf = re.sub(r"(?i)^\s*bloco\s+", "", txt("bloco_qf")).strip().upper()
         self.prioridade_qf = sem_acento(txt("prioridade_qf")).lower().strip()
         self.disciplina_qf = txt("disciplina_qf").strip()
+        if not banca_da_nota(txt("banca")):  # bloco do QuestFlow de outra banca (desde 07/12/2026): fora das lacunas
+            self.qf = dict.fromkeys(CONTADORES_QF, 0)
+            self.bloco_qf = self.prioridade_qf = self.disciplina_qf = ""
         assuntos = campos.get("assuntos") if isinstance(campos.get("assuntos"), list) else []
         erros_nao_listados = (not erros and self.total and self.acertos is not None
                               and self.acertos < self.total)
@@ -2082,10 +2085,10 @@ ORDEM_PRI_QF = {"alta": 0, "media": 1, "baixa": 2}
 
 
 def ler_questflow():
-    """Disciplinas ativas do bloco ```json de Painel/Lacunas.md; [] se a nota ou o JSON faltar."""
+    """Disciplinas ativas do bloco ```json da BANCA_ALVO em Painel/Lacunas.md (desde 07/12/2026; antes, o
+    primeiro bloco, da FCC); [] se a nota ou o JSON faltar."""
     try:
-        t = LACUNAS.read_text(encoding="utf-8")
-        q = json.loads(t.split("```json\n", 1)[1].split("\n```", 1)[0])
+        q = questflow_json(LACUNAS.read_text(encoding="utf-8"))
     except (OSError, IndexError, ValueError):
         return []
     ativas = q.get("ativas", "todas")

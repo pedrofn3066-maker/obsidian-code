@@ -1,12 +1,12 @@
 ---
 name: simulado
-description: 'Simulado no chat com questões reais do cofre (provas fiscais resolvidas da FGV e da FCC e cadernos do TEC), reescritas em estilo FGV, curtas, médias e grandes, na proporção do edital, em partes de 10 corrigidas uma a uma: treino de conteúdo, não de resistência. Digite /simulado.'
+description: 'Simulado no chat com questões reais do cofre (provas fiscais resolvidas da FGV e da FCC e cadernos do TEC), reescritas em estilo FGV, curtas, médias e grandes, na proporção da prova da RFB (FGV 2023, hipótese até o edital), em partes de 10 corrigidas uma a uma: treino de conteúdo, não de resistência. Digite /simulado.'
 disable-model-invocation: true
 ---
 
 # Simulado (uma prova emulada no estilo da banca-alvo, FGV, com foco no conteúdo)
 
-Paths relativos à raiz do cofre (`nexus/`). **Palavra-guia: prova.** O simulado imita o **caderno de prova** da banca-alvo (FGV, `_shared/banca-alvo.md`): questões reais do banco, matérias na proporção do edital (até o edital da RFB sair, o script ainda reparte pelo formato CE 2026 da FCC; confira o recorte), tamanhos misturados (curta, média e grande), aplicado em **partes de 10** com correção ao fim de cada parte. O que ele treina é **conteúdo**: não há cronômetro, pausa proibida nem maratona de horas. O Pedro responde no tempo dele e a correção ensina.
+Paths relativos à raiz do cofre (`nexus/`). **Palavra-guia: prova.** O simulado imita o **caderno de prova** da banca-alvo (FGV, `_shared/banca-alvo.md`): questões reais do banco, matérias na proporção da prova da RFB de 2023 (FGV, matriz de `RFB/RFB.md`; hipótese até o edital), tamanhos misturados (curta, média e grande), aplicado em **partes de 10** com correção ao fim de cada parte. O que ele treina é **conteúdo**: não há cronômetro, pausa proibida nem maratona de horas. O Pedro responde no tempo dele e a correção ensina.
 
 Vizinhos: a `/slot` cumpre o Plano do dia em baterias; a `/caderno` cobre um bloco de uma matéria; a `/revisao` puxa as filas; a `/aula` ensina o ponto fraco, e é para lá que vai o que o simulado mostrar que ele não entende.
 
@@ -16,13 +16,13 @@ Reaproveita em vez de repetir. Antes de montar a primeira prova, e só uma vez n
 
 Pergunte numa linha, com opção clicável:
 - **tamanho:** 20 questões (padrão), 30 ou 40, sempre em **partes de 10**;
-- **recorte:** prova geral (padrão), só o bloco específico (`--especifico`), ou as matérias que ele disser (`--materias`).
+- **recorte:** prova geral (padrão), só o Módulo I da manhã (`--modulo 1`: Português, Inglês, RLM, Estatística, Economia, Administração, Auditoria, Contabilidade, Fluência de Dados), só o Módulo II da tarde (`--modulo 2`, ou `--especifico`: Administrativo, Constitucional, Previdenciário, Tributário, Legislação Tributária, Comércio Internacional, Aduaneira), ou as matérias que ele disser (`--materias`).
 
 **Concluído** quando tamanho e recorte estão definidos.
 
 ## Passo 1 — sortear a prova
 
-Rode `python3 PY/simulado-banco.py --sortear <N>` (mais `--especifico` ou `--materias "<parte do nome>,…"` no recorte). Ele lê as provas da banca-alvo e da FCC de `Questoes/Provas/` (`PY/banca_alvo.py`) e os cadernos do TEC de `Questoes/Cadernos/`, tira o que já foi usado em algum log (`questao` no registro), reparte as vagas na proporção do **formato CE 2026** (Legislação Tributária, Direito Tributário e Cont. Avançada com 20 de 160 cada; o `FORMATO` do script, tirado de `Detalhes/SEFAZ RS/SEFAZ RS.md`, que muda quando o edital do RS sair) e mistura os tamanhos (30% curtas, 45% médias, 25% grandes). Matéria com banco menor que a cota fica abaixo dela. Cada linha traz chave, fonte, tamanho, gabarito, `[[Nota#Heading]]` e o endereço `arquivo:linha`. O sorteio é **ponderado pela prioridade** de `_shared/busca-questoes.md` (seção 4: ano, incidência FCC, ponto errado); `--sem-pesos` volta ao sorteio uniforme. Siga o protocolo (ordem de fontes, filtros, anti-repetição, checklist FCC); só gabarito oficial ou confiável. Índice: `python3 PY/banco-questoes.py --buscar --fiscal`. Se não gostar do sorteio, rode outro com `--semente 1`, `2`…
+Rode `python3 PY/simulado-banco.py --sortear <N>` (mais `--modulo 1`, `--modulo 2` ou `--materias "<parte do nome>,…"` no recorte). Ele lê as provas da banca-alvo e da FCC de `Questoes/Provas/` (`PY/banca_alvo.py`) e os cadernos do TEC de `Questoes/Cadernos/`, tira o que já foi usado em algum log (`questao` no registro), reparte as vagas na proporção da **prova da RFB de 2023** (FGV, 140 questões: Português, Tributário, Aduaneira e Fluência de Dados com 10 cada, Estatística e Economia com 6, o resto com 8; o `FORMATOS["FGV"]` do script, tirado de `RFB/RFB.md`, que muda quando o edital da RFB sair; com `BANCA_ALVO = "FCC"` volta o formato CE 2026). Notas fora da prova da RFB (Civil, Empresarial, Penal, Dir. Financeiro, Mat. Financeira) continuam no sorteio com peso 1 (decisão de 07/12/2026), então quase nunca saem na prova geral; para treiná-las, use `--materias`. Ele também mistura os tamanhos (30% curtas, 45% médias, 25% grandes). Matéria com banco menor que a cota fica abaixo dela. Cada linha traz chave, fonte, tamanho, gabarito, `[[Nota#Heading]]` e o endereço `arquivo:linha`. O sorteio é **ponderado pela prioridade** de `_shared/busca-questoes.md` (seção 4: ano, incidência nas provas da FGV e da FCC, ponto errado); `--sem-pesos` volta ao sorteio uniforme. Siga o protocolo (ordem de fontes, filtros, anti-repetição, checklist da seção 8 e o de `_shared/banca-alvo.md`); só gabarito oficial ou confiável. Índice: `python3 PY/banco-questoes.py --buscar --fiscal`. Se não gostar do sorteio, rode outro com `--semente 1`, `2`…
 
 Para cada questão sorteada:
 1. leia a questão no endereço (o bloco `### Q<n>` inteiro);

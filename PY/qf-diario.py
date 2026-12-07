@@ -7,7 +7,8 @@ de Painel/Lacunas.md. Sem --gravar só mostra a nota nova (ou o diff da nota que
     python3 PY/qf-diario.py <tec-caderno-*.json> "Q3 ?, Q7 d" [--slot S3] [--data AAAA-MM-DD] [--gravar]
     opções para quando o nome do caderno não basta: --disciplina <id|nome> --bloco IV --materia "<materia>"
 
-Disciplina e bloco saem do nome do caderno (`<MATÉRIA> - Bloco <romano> - FCC (Fiscal 4.0) VINTEUM`).
+Disciplina e bloco saem do nome do caderno (`<MATÉRIA> - Bloco <romano> - FGV (Fiscal 4.0)`), no bloco JSON da
+BANCA_ALVO (PY/banca_alvo.py; desde 07/12/2026, FGV). A `banca` da nota sai do nome do caderno.
 Nota que já existe: a que tem `tec: <idCaderno>` é atualizada (rodar de novo com outras marcas só troca os
 números); a do /importar-tec do mesmo dia e matéria (origem TEC, sem `tec`) recebe os campos do QuestFlow se
 o total bater; se não bater, o script para e pergunta. Corpo e `obs` de nota existente não são tocados.
@@ -27,6 +28,9 @@ VAULT = Path(__file__).resolve().parent.parent
 DIARIO = VAULT / "Questoes" / "Diario"
 LACUNAS = VAULT / "Painel" / "Lacunas.md"
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from banca_alvo import BANCA_ALVO, questflow_json  # noqa: E402
+
 _spec = importlib.util.spec_from_file_location("qf_marcas", Path(__file__).with_name("qf-marcas.py"))
 qm = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(qm)
@@ -45,8 +49,14 @@ def q(v):
 
 
 def ler_disciplinas():
-    t = LACUNAS.read_text(encoding="utf-8")
-    return json.loads(t.split("```json\n", 1)[1].split("\n```", 1)[0])["disciplinas"]
+    """Disciplinas do bloco JSON da BANCA_ALVO (desde 07/12/2026; antes, o primeiro bloco, da FCC)."""
+    return questflow_json(LACUNAS.read_text(encoding="utf-8"))["disciplinas"]
+
+
+def banca_do_caderno(nome):
+    """Banca do nome do caderno (`… - Bloco IV - FGV (Fiscal 4.0)`); sem banca no nome, a BANCA_ALVO."""
+    m = re.search(r"\b(FGV|FCC|CEBRASPE|CESPE|VUNESP)\b", nome or "", re.I)
+    return m.group(1).upper() if m else BANCA_ALVO
 
 
 def achar_disciplina(discs, alvo, do_nome):
@@ -173,6 +183,8 @@ def main():
             definir(linhas, "total", r["total"]); definir(linhas, "acertos", r["acertos"])
         for k, v in (("disciplina_qf", d["id"]), ("bloco_qf", q(f"Bloco {rom}")), ("prioridade_qf", pri)):
             definir(linhas, k, v, antes="assuntos")
+        if not campo(linhas, "banca"):
+            definir(linhas, "banca", banca_do_caderno(nome), antes="origem")
         for k, v in contadores.items():
             definir(linhas, k, v)
         definir(linhas, "tec", id_cad, antes="￿")
@@ -203,7 +215,7 @@ def main():
         fm += [f"  - {q(s)}" for s in por_assunto]
         fm += [f"slot: {a.slot or ''}", f"total: {r['total']}", f"acertos: {r['acertos']}"]
         fm += [f"{k}: {v}" for k, v in contadores.items()]
-        fm += [f"tempo_min: {tempo_min}", "erro_tipo:", f"banca: {'FCC' if 'FCC' in nome else ''}", "origem: TEC",
+        fm += [f"tempo_min: {tempo_min}", "erro_tipo:", f"banca: {banca_do_caderno(nome)}", "origem: TEC",
                f"obs: {q(obs)}", f"tec: {id_cad}"]
         corpo = ["## Erros a revisar", ""]
         corpo += [f"- {s} — {v['a']}/{v['t']}. {', '.join(v['erros'])}." for s, v in por_assunto.items() if v["erros"]]
