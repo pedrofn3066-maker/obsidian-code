@@ -1032,7 +1032,7 @@ status: esqueleto
 
 ## Tempos verbais
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
-- Ficha RFB/FGV (`parcial` — PDF 5 teoria p. 3–27 e PDF 6 teoria p. 3–33 absorvidas; faltam as baterias FGV dos PDFs 5 e 6): [[05 - Tempos Verbais, Voz Passiva, Imperativo e Subjuntivo]]
+- Ficha RFB/FGV (`fichado` — PDFs 5 e 6 integrais: teoria, baterias FGV, quadros de vocabulário e resumos): [[05 - Tempos Verbais, Voz Passiva, Imperativo e Subjuntivo]]
 
 ### Presente Simples (Simple Present): usos, 3ª pessoa (-s/-es/-ies), to be/there be e auxiliares do/does
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1277,6 +1277,164 @@ status: esqueleto
 > **O erro clássico:** "corrigir" *the kid eat* para *the kid eats* pela regra da 3ª pessoa do [[P1 - Língua Inglesa#Presente Simples (Simple Present): usos, 3ª pessoa (-s/-es/-ies), to be/there be e auxiliares do/does|Presente Simples]], ou montar a negativa com *doesn't* (*that she doesn't arrive*) em vez de `not` + base.
 
 - **Pontes:** [[05 - Tempos Verbais, Voz Passiva, Imperativo e Subjuntivo]] · [[P1 - Língua Inglesa#Presente Simples (Simple Present): usos, 3ª pessoa (-s/-es/-ies), to be/there be e auxiliares do/does]].
+
+### Vocabulário, sinônimos e equivalências FGV (PDFs 5 e 6: 53 verbetes + 27 pares de prova)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Quadros de vocabulário `5.5` e `6.9` (`5. Tempos Verbais (Parte 1) - FGV.md`, p. 93–96; `6. Tempos Verbais (Parte 2) - FGV.md`, p. 110–113), 53 verbetes.** ↺ = já na tabela do PDF 4; "—" = o PDF não dá a coluna.
+
+| Vocabulário | Sinônimo FGV | Tradução | Quadro |
+|---|---|---|---|
+| `achievement` | `accomplishment` | — | `5.5` |
+| `acknowledge` | `admit`, `accept`, `recognize` | reconhecer, agradecer, cumprimentar, admitir, confirmar | `5.5` |
+| `act` ↺ | `law` | lei | `5.5` |
+| `advice` | `guidance`, `help`, `opinion` | conselho | `5.5` |
+| `become` | `turn into` | tornar-se, vir a ser | `5.5` |
+| `booming` | `success` | crescimento repentino | `5.5` |
+| `bring out` | `emphasize` | enfatizar, trazer à tona, realçar | `5.5` |
+| `call` | `shout` | telefonar, chamar | `5.5` |
+| `change` | `alter` | mudar, mudança; trocado | `5.5` |
+| `duty` | `obligation`, `job` | dever, obrigação, trabalho | `5.5` |
+| `environment` | `surroundings` | ambiente, meio ambiente | `5.5` |
+| `figure` | — | imaginar, pensar, perceber | `5.5` |
+| `foreigner` | `alien`, `immigrant` | — | `5.5` |
+| `half` | `50 percent` | metade | `5.5` |
+| `lawyer` | `attorney` | advogado(a) | `5.5` |
+| `leave` | `go away from` | ir embora, partir | `5.5` |
+| `live` | `reside` | morar | `5.5` |
+| `meet` | `encounter`, `conform with` | encontrar, conhecer, satisfazer | `5.5` |
+| `neighbor` | `next door` | vizinho | `5.5` |
+| `oddly` | `in a peculiar way` | estranhamente, de maneira peculiar | `5.5` |
+| `overweening` | <mark>`arrogant`</mark> | orgulhoso, presunçoso | `5.5` |
+| `prejudice` | `partiality` | preconceito | `5.5` |
+| `reasoning` | `thinking`, `thought` | raciocinar; raciocínio | `5.5` |
+| `researcher` | `investigator` | pesquisador | `5.5` |
+| `run into` | `encounter` | colidir com, dar de cara com | `5.5` |
+| `shift` | `period of work`, `change` | turno; mudar, trocar | `5.5` |
+| `spread` | `propagate` | espalhar, divulgar | `5.5` |
+| `stand up for` | `defend`, `advocate` | defender | `5.5` |
+| `surround` ⚠️ | `be all around` | cercar, rodear | `5.5` |
+| `worldwide` | `global` | mundial, mundialmente | `5.5` |
+| `able` | `can`, `capable` | capaz de, apto a | `6.9` |
+| `assurance` | `confidence` | garantia, confiança | `6.9` |
+| `average` | `typical` | médio, típico | `6.9` |
+| `boundary` | `frontier line` | fronteira | `6.9` |
+| `challenge` | `difficult task` | desafio, desafiar | `6.9` |
+| `curb` ↺ | `stop` | parar, desacelerar | `6.9` |
+| `employment` | `job` | emprego | `6.9` |
+| `grow` ↺ | `go up`, `increase` | crescer, desenvolver | `6.9` |
+| `growth` | `development`, `progress` | — | `6.9` |
+| `increase` | `go up` | aumento; aumentar | `6.9` |
+| `knowledge` | — | conhecimento | `6.9` |
+| `lack` | <mark>`shortage`</mark> | falta, escassez | `6.9` |
+| `law` | `legislation` | lei, legislação | `6.9` |
+| `lawful` | `legal`, `legitimate` | legal, lícito, legítimo | `6.9` |
+| `management` ↺ | `supervision` | gestão, administração | `6.9` |
+| `outcome` ↺ | `result` | resultado, desfecho | `6.9` |
+| `overcome` ↺ | `surpass`, `defeat` | superar | `6.9` |
+| `peer` | `work mate`, `colleague` | colega, companheiro de grupo | `6.9` |
+| `requirement` | `need`, `prerequisite` | exigência, requerimento | `6.9` |
+| `research` | `survey`, `study` | pesquisa; pesquisar | `6.9` |
+| `resource` | `money`, `finances` | recurso | `6.9` |
+| `role` | `purpose` | papel, função | `6.9` |
+| `survey` | `study`, `research`, `review` | pesquisa | `6.9` |
+
+- ⚠️ O quadro da p. 93 grafa *"surrond"*; o de sinônimos (p. 96) traz `surround`.
+- **27 equivalências cobradas nas baterias `5.4` e `6.8` e nos resumos `5.6` e `6.10`:**
+
+| Expressão / termo no texto | Equivalente / função FGV (gabarito) | Prova / fonte |
+|---|---|---|
+| `snatch defeat from the jaws of victory` | perder de repente um caso quase ganho; <mark>questão **anulada** pela FGV</mark> (nenhuma alternativa certa) | Senado 2008 (AL) · PDF 5, p. 29–30 |
+| `the other way` (*the court may decide the other way*) | `unexpected` | Senado 2008 (AL) |
+| `boasts` (*boasts a three-car garage*) | atitude `haughty` (arrogante) | Senado 2008 (Adm.) |
+| `kidney-shaped` / `wriggling` | `curved` / `twisting` | Senado 2008 (Adm.) |
+| `seize` (*mortgage companies seize properties*) | `take them away` | Senado 2008 (Adm.) |
+| `hiking trails` | `walking` (gabarito da banca) ⚠️ o professor sustenta que nenhuma alternativa está certa e propõe anulação (PDF 5, p. 49–50) | CODEMIG 2015 |
+| `like-minded people` / `dizzying speed` | `think in a similar way` / `at a very fast pace` | Senado 2008 (Téc. Leg.) |
+| `reaches a conclusion` | `arrives at` (≠ `hand down` = pronunciar decisão oficial, veredito; resumo `5.6`) | Senado 2008 (AL) |
+| `appropriate` | `suitable` | Senado 2008 (AL) · `5.6` |
+| `lend themselves to objective analysis` | `allow it` | Senado 2008 (AL) |
+| `the latter` | retoma o último termo citado (`explanation`) | Senado 2008 (AL) |
+| `increase the likelihood` | `probability` | CBM-RJ 2024 |
+| `to reap these rewards` | `achieve desired benefits` | CODEMIG 2015 |
+| `reduce` (*reduce capital intensity*) | <mark>`cut back on`</mark> | CODEMIG 2015 · `6.10` |
+| `several` | `numerous` | Niterói 2018 |
+| `threefold structure` | `offers three sections` (tríplice, dividido em três partes) | Senado 2008 (Polícia) · `6.10` |
+| `particular` (*a particular kind of institution*) | `specific` | Senado 2008 (Polícia) · `6.10` |
+| `painful process` / `fiercely contested` | `difficult` / oposição `strong` | Senado 2008 (Polícia) |
+| `see` (*how the police officers see the social world*) | `perceive` | Senado 2008 (Polícia) · `6.10` |
+| `core` / `profound` / `set` | <mark>`central`</mark> / `deep` / `group` | Senado 2008 (Polícia) · `6.10` |
+| `inaccurate` | = `flawed` (impreciso, falho); a TJDFT pediu a visão do autor sobre "cérebro = computador" | TJDFT 2022 · `6.10` |
+| `the crux of the debate` | `heart of the matter` | Câmara 2023 (Inf. Leg.) |
+| `hiring forest fire brigades` | `employing firefighters` | CBM-RJ 2024 |
+| `has grown` | `has increased` = `has spread` | resumo `5.6` |
+| `conscious` | `aware` | resumo `5.6` |
+| `either` (no fim de frase negativa) | "também", intensificando a negativa; similares: `too` e `as well` (este sempre no fim da frase) | resumo `5.6` |
+| `anymore` | "não mais" (`any` + `more`) | resumo `5.6` |
+
+- **Conectivos e advérbios cobrados nas baterias (função ou equivalente = gabarito):**
+
+| No texto | Gabarito FGV | Prova |
+|---|---|---|
+| `yet` (*yet the court still decide the other way*) | <mark>`however`</mark> (conectivo adversativo) | Senado 2008 (AL) |
+| `yet` (*not ... smart enough to replace all humans yet*) ↺ | <mark>`so far`</mark> (advérbio de tempo) | BB Tecnologia 2023 |
+| `often` (*are often hard to distinguish*; *is often discussed*) | antônimo <mark>`seldom`</mark> | CODEMIG 2015 · CBM-RJ 2024 |
+| `maybe` | `perhaps` | CBM-RJ 2024 |
+| `pretty` (*pretty knowledgeable*) ↺ | `intensity` | BB Tecnologia 2023 |
+| `However` / `whereas` / relação entre duas frases | `contrast` | CBM-RJ 2024 · TJDFT 2022 · Câmara 2023 |
+| `As a result` | `Hence` | CODEMIG 2015 |
+| `Furthermore` | `Moreover` | CBM-RJ 2024 |
+| `for instance` | `exemplify` | CODEMIG 2015 · `6.10` |
+| `whether in coordination roles or technical ... ones` | `alternative` | CBM-RJ 2024 |
+
+> [!tip]- Lupa — `yet`, `often` e o contraste: o que a FGV troca
+> **A ideia:** a mesma palavra muda de classe conforme a posição, e a FGV põe as duas leituras nas alternativas.
+> **O passo a passo:** `yet` **abrindo oração**, ligando duas ideias opostas → conectivo = `however` (Senado 2008). `yet` **no fim de frase negativa** → advérbio de tempo = `so far` / "ainda" (BB 2023), o mesmo marcador do [[P1 - Língua Inglesa#Present Perfect: have/has + particípio, usos, gone × been e advérbios (since, for, already, just, ever, yet)|Present Perfect]]. Pediu **antônimo** de `often`? A resposta é a frequência baixa (`seldom`), não outra alta (`usually`, `always`): caiu igual em 2015 e em 2024. `However`, `whereas` e duas frases opostas → `contrast`.
+> **O erro clássico:** marcar `until` ou `hitherto` para o `yet` conectivo, ou `however` para o `yet` do fim da frase. Antes de escolher, olhe onde o `yet` está.
+
+- **Pontes:** [[05 - Tempos Verbais, Voz Passiva, Imperativo e Subjuntivo]] · [[P1 - Língua Inglesa#Vocabulário, sinônimos e equivalências FGV (PDF 4: 20 verbetes + 18 pares de prova)]] (os 6 ↺) · [[P1 - Língua Inglesa#Advérbios: funções, tipos, inversão negativa, adjunct/disjunct/conjunct e pegadinhas FGV (pretty, yet, hard × hardly, every day × everyday)]] (`pretty` e `yet` já tratados) · [[P1 - Língua Inglesa#Conjunções coordenativas (FANBOYS), subordinativas, correlativas e armadilhas de as well as e inversão]] · [[P1 - Língua Inglesa#Verbos frasais (phrasal verbs): estrutura, 35 equivalências formais e famílias de to be e to do]] (`cut back on`, `arrive at`, `take away`).
+
+### Tempos verbais, voz passiva e modais: mapa de cobrança (PDFs 5 e 6: 79 questões, 75 FGV)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Inventário dos PDFs 5 e 6 (`5. Tempos Verbais (Parte 1) - FGV.md`, 98 p.; `6. Tempos Verbais (Parte 2) - FGV.md`, 115 p.): 79 questões.**
+  - **Partes teóricas (já gravadas nos headings acima), 6 questões:** PDF 5, 4 (FGV SEDUC-TO 2023 `simple present`; IBFC SEC-BA 2023 e Pref. Bombinhas 2023 no *Simple Past*; CESPE TBG 2023 na tirinha); PDF 6, 2 (IBFC SEC-BA 2023 no *Future Perfect*; **FGV Câmara 2023** na voz passiva).
+  - **Baterias comentadas FGV (`5.4`, p. 27–91, 38 questões; `6.8`, p. 33–107, 35 questões): 73 questões, 100% FGV (2008–2024).** 4 já estavam na nota pelos PDFs 3 e 4 (↺).
+
+| Prova FGV | Texto / tema | Qtd. | Itens cobrados |
+|---|---|---:|---|
+| Senado Federal 2008 (AL, Processo Legislativo, texto 1) | pesquisa sobre advogados que perdem casos | 4 | detalhe (`unfit conditions`), `snatch defeat...` (**anulada**), `yet = however`, `the other way = unexpected` |
+| Senado Federal 2008 (AL, Administração) | *The Economist* (casas vazias e mosquitos na Califórnia) | 7 | tom `ironic`, mercado `dropping`, `kidney-shaped = curved`, `wriggling = twisting`, `boasts → haughty`, `seize = take away`, referência `them → fish` |
+| CODEMIG 2015 (Analista, texto 1) | turismo em minas desativadas (Ouro Preto) | 6 | V/F (`T–F–F`), `hiking trails` (`walking` ⚠️), `often` ↔ `seldom`, referência `problem → reclaiming damaged areas`, paráfrase, `As a result = Hence` |
+| Senado Federal 2008 (Téc. Leg., Comunicação Social) | o que é mídia social | 4 | abertura `references to the past`, `creates links between people`, `like-minded`, `dizzying speed` |
+| Senado Federal 2008 (AL, Processo Legislativo, texto 2) | raciocínio judicial | 6 | `cannot be systematized`, `reflect them`, `reaches = arrives at`, `appropriate = suitable`, `the latter → explanation`, `lend themselves to = allow it` |
+| BB Tecnologia 2023 (Analista) | *CNET* (ChatGPT) | 6 (4 ↺) | V/F (`T–T–F`), tom `caution`; ↺ `pretty = intensity`, `yet = so far`, `stilted = contrived`, `might well be = possibility` |
+| CBM-RJ 2024 (Cadete, texto 1) | mudança climática e incêndios florestais | 5 | V/F (`F–F–T`), `However = contrast`, `often` ↔ `seldom`, `maybe = perhaps`, `likelihood = probability` |
+| CODEMIG 2015 (Analista, texto 2) | *Deloitte* (tendências da mineração) | 5 | objetivo `downsize the pay roll`, `reap these rewards`, `reduce = cut back on`, `them → practical applications`, `for instance = exemplify` |
+| **CGE-MA 2013 (Auditor do Estado)** | o futuro da auditoria | **3** | causa `economic problems`, assertivas (`II and IV`), <mark>`are thus advised` = `should be followed`</mark> |
+| Niterói 2018 (Analista de Políticas Públicas) | governança da internet das coisas | 4 | V/F (`F–T–F`), estrutura `a forecast and a doubt`, `several = numerous`, conclusão `citizens` |
+| Senado Federal 2008 (Téc. Leg., Polícia Legislativa) | livro sobre polícia e cultura policial | 10 | `threefold`, `countries including England`, `particular = specific`, `painful = difficult`, `fiercely contested → strong`, `see = perceive`, `core = central`, `profound = deep`, `Their → police`, `set = group` |
+| **TJDFT 2022 (Analista Judiciário)** | *Science Focus* (cérebro × computador) | **5** | título `support an argument`, `whereas = contrast`, V/F (`F–F–T`), `inaccurate`, <mark>necessidade = `it must regulate a body`</mark> |
+| Câmara dos Deputados 2023 (Inf. Legislativa) | arte gerada por IA e direito autoral | 3 | V/F (`T–F–F`), relação `contrast`, `crux = heart of the matter` |
+| CBM-RJ 2024 (Cadete, texto 2) | gênero e combate a incêndios | 5 | assertivas (`Only II`), `24% → wages`, `Furthermore = Moreover`, `whether ... or = alternative`, `hiring = employing firefighters` |
+
+- **Distribuição dos formatos nas 73 questões das baterias:**
+  - **Vocabulário, sinônimo e expressão em contexto:** 23/73 (31,5%).
+  - **Interpretação (detalhe, inferência, tom, estrutura e conclusão):** 17/73 (23,3%).
+  - **V/F e assertivas:** 8/73 (11,0%).
+  - **Conectivos e relação entre frases:** 8/73 (11,0%).
+  - **Modais e advérbios (frequência, possibilidade, intensidade):** 8/73 (11,0%).
+  - **Referência (`them`, `the latter`, `their`, `problem`, `24%`):** 6/73 (8,2%).
+  - **Phrasal verbs (`take away`, `arrive at`, `cut back on`):** 3/73 (4,1%).
+  - <mark>**Tempo verbal ou voz passiva pedidos diretamente: 0/73.**</mark> Só aparecem nas partes teóricas (FGV SEDUC-TO 2023, *simple present*; FGV Câmara 2023, voz passiva).
+- **Resumo FGV `6.10` (PDF 6, p. 113):** o tópico mais pedido foi **interpretação de textos**; na parte gramatical, **conectivos, verbos frasais, pronomes e expressões idiomáticas**. Também do resumo: `must` = necessidade (= `have to`), obrigação decidida por nós mesmos ou por outros; `if` é o conectivo mais usado para condição.
+- **Modais por paráfrase (o que encosta na Nota 05):**
+  - *CGE-MA 2013:* *"Firms are thus **advised** to staff an internal audit department"* = a instrução `should be followed` (gab. D; distratores `has to be fulfilled`, `must be disregarded`, `can be harmful`, `will be detrimental`).
+  - *TJDFT 2022:* a passagem com necessidade é *"it **must** regulate a body"* (gab. E); no comentário, `may` = possibilidade e `can` = capacidade (PDF 6, p. 92).
+  - *BB Tecnologia 2023* ↺: `might well be` = `possibility`.
+- **Raio-X FGV:** os textos de **auditoria** (CGE-MA 2013), **Judiciário** (TJDFT 2022, raciocínio judicial do Senado 2008) e **IA e direito autoral** (Câmara 2023) seguem a fórmula das provas de controle irmãs da RFB: V/F + sinônimo em contexto + conectivo + modal parafraseado.
+
+- **Pontes:** [[05 - Tempos Verbais, Voz Passiva, Imperativo e Subjuntivo]] · [[P1 - Língua Inglesa#Verbos modais e semi-modais: obrigação, possibilidade/dedução, passado (modal + have + particípio) e confrontos de prova]] (`should`, `must`, `might`) · [[P1 - Língua Inglesa#Pronomes pessoais, reflexivos, possessivos, demonstrativos, interrogativos e relativos (referenciação)]] (as 6 de referência) · [[P1 - Língua Inglesa#Interpretação de textos (FGV): mapa de cobrança (39 questões do PDF 1 — 33 FGV)]] · [[P1 - Língua Inglesa#Voz ativa e voz passiva: to be + particípio, agente, quadro por tempo verbal e identificação em texto (FGV)]].
 
 ## Expressões idiomáticas
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
