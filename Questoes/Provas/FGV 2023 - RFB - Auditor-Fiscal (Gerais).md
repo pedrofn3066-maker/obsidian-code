@@ -821,8 +821,8 @@
 > > **(A) 2 – 3 – 4 – 1.** Dividir o trabalho é <mark style="background:#fff88f">organizar</mark>; motivar e liderar é dirigir; padrões e monitoramento são controle; missão e objetivos são planejamento.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Administração Geral#- Processo organizacional e função administrativa]] — marcado (callout `Prova anterior`)
-> > **Fonte:** cofre (heading do processo administrativo)
+> > [[P1 - Administração Geral#- Processo organizacional e função administrativa]] — exato (tabela "O que cabe a cada função" e polêmica organização × direção); callout `Prova anterior`
+> > **Fonte:** cofre; conferida com `inbox/RFB/Administracao-Geral/2. Conceitos Introdutórios.pdf`, p. 18–20 e 28–30
 
 ### Q41
 
@@ -841,8 +841,8 @@
 > > **F, V, V — (E).** O equilíbrio entre medidas internas e externas é <mark style="background:#fff88f">virtude do BSC</mark>, não causa de dificuldade; a falta da alta administração e a concentração em poucas pessoas são causas clássicas de fracasso.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Administração Geral#- Ferramentas estratégicas]] — vizinho · lacuna: a nota não traz o ponto
-> > **Fonte:** resolução própria (doutrina de administração); heading sem o ponto
+> > [[P1 - Administração Geral#Balanced Scorecard (BSC)]] — exato (princípios de Kaplan e Norton); o PDF não lista "dificuldades de implementação"
+> > **Fonte:** resolução própria (doutrina de administração); conferida com `inbox/RFB/Administracao-Geral/5. Planejamento - Ferramentas estrat.pdf`, p. 39 e 42
 
 ### Q42
 
@@ -861,8 +861,8 @@
 > > **V, V, F — (D).** A adaptação à <mark style="background:#fff88f">realidade local</mark> é da departamentalização geográfica (territorial), não da por processos.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Administração Geral#- Processo organizacional e função administrativa]] — vizinho · lacuna: a nota não traz o ponto
-> > **Fonte:** resolução própria (doutrina de administração); heading sem o ponto
+> > [[P1 - Administração Geral#Departamentalização: tipos, vantagens e desvantagens]] — exato
+> > **Fonte:** resolução própria (doutrina de administração); conferida com `inbox/RFB/Administracao-Geral/6. Organização.pdf`, p. 13–29
 
 ### Q43
 
@@ -901,8 +901,8 @@
 > > **F, V, V — (B).** A teoria dos quatro impulsos não diz que as emoções <mark style="background:#fff88f">impedem</mark> o trabalho racional da motivação; a equidade compara esforço e recompensa; em Maslow, a necessidade ainda não satisfeita é a que motiva.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Administração Geral#- Motivação]] — vizinho · lacuna: a nota não traz o ponto
-> > **Fonte:** resolução própria (doutrina de administração); heading sem o ponto
+> > [[P1 - Administração Geral#Teorias de conteúdo]] — exato (Maslow); equidade em [[P1 - Administração Geral#Teorias de processo]]
+> > **Fonte:** resolução própria (doutrina de administração); conferida com `inbox/RFB/Administracao-Geral/8. Motivação.pdf`, p. 17–20 e 36–38; a teoria dos quatro impulsos não está no PDF
 
 ### Q45
 
@@ -921,8 +921,8 @@
 > > **V, F, V — (A).** A 360° <mark style="background:#fff88f">inclui avaliadores externos</mark> (clientes, fornecedores): a segunda afirmativa, que os exclui, é falsa.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Administração Geral#- Gestão de desempenho.]] — vizinho · lacuna: a nota não traz o ponto
-> > **Fonte:** resolução própria (doutrina de administração); heading sem o ponto
+> > [[P1 - Administração Geral#Métodos de avaliação de desempenho]] — exato (360°); quem avalia em [[P1 - Administração Geral#Avaliação de desempenho: objetivos, critérios e quem avalia]]
+> > **Fonte:** resolução própria (doutrina de administração); conferida com `inbox/RFB/Administracao-Geral/15. Gestão do Desempenho.pdf`, p. 29 e 57–59
 
 ### Q46
 

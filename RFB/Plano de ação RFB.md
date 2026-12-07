@@ -25,7 +25,7 @@ Fichas por disciplina (`status: fichado` / total em `RFB/<disciplina>/`): **48 d
 | Língua Portuguesa | 10 | 0/10 | nota base FCC; recalibrar para FGV |
 | Direito Constitucional | 8 | 0/12 | lacunas absolutas em Executivo, Defesa do Estado, Ordem Econômica e Social |
 | Direito Administrativo | 8 | 0/12 | LIA pós-14.230; sem aula de PPP e LINDB no pacote |
-| Administração Geral | 8 | 1/10 | Organização gravada no Bloco D (07/12); Blocos C, E e o resto do D vazios |
+| Administração Geral | 8 | 5/10 | Bloco D: Organização, Direção e Motivação; Bloco C: Gestão por competência e Gestão de desempenho; Bloco B: Processo de planejamento e Ferramentas estratégicas, mais a APO; Bloco A: Introdução e Teorias Administrativas (07/12); Controle, Clima, Gestão de pessoas, Grupos e o Bloco E vazios |
 | Administração Pública | 8 | 0/7 | Blocos B e C vazios; Kingdon e Estado-rede sem fonte no pacote |
 | Auditoria | 8 | 0/12 | lacunas reais nas NBC TA 450/330, 610/620, 550/580 e 501 |
 | Contabilidade Geral e Pública | 8 | 0/22 | 12 fichas da Geral e 10 da Pública |

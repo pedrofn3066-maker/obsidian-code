@@ -53,6 +53,13 @@ dv.table(["Matéria", "Última", "Comece por"], linhas);
 > [!info]- Desempenho (07/12, /slot S3 P3)
 > **13 de 15** (87%), em cerca de 30 min, sem ilusão de saber. Split payment 4/5, Bloco 4 5/6, Bloco 5 4/4; 5 de 15 vindas de provas (FCC SEFAZ-GO Q56 e Q60; IBAM Bragança Q31; IBAM Guarulhos Q116 e Q144). Erros, os dois com `?`: ordem de imputação do simplificado (marcou a da liquidação financeira, reincidente de 21/10) e efeito do DF-e (marcou "só informativo"). Padrão: **efeito jurídico trocado por algo que soa operacional**. 5 acertos frágeis (`?`) e 10 itens sem marca. Causa dos erros não informada. Entradas em [[ERRO REFORMA TRIBUTÁRIA#07/12]].
 
+## Administração Geral (absorção das fichas RFB)
+
+**Absorvido (07/12, sem treino ainda):** fichas 01, 02, 07, 09 e 10 de `RFB/Administração Geral/` gravadas em [[P1 - Administração Geral]] (Blocos A, B, C e D) · **Plano:** [[Plano de ação RFB]] (5/10) · **Prova:** [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q40]] a Q45
+
+> [!todo] Próxima sessão
+> **Primeiro treino:** `/aula` em [[P1 - Administração Geral#- Processo organizacional e função administrativa]], na polêmica organização × direção (na FGV, distribuir tarefas e recursos é **organização**; designar e coordenar **pessoas** é direção), que foi a Q40 de 2023. Depois, as trocas das Teorias Administrativas: unidade de comando × de direção, característica × disfunção da burocracia, holismo × globalismo × equifinalidade, mecanicista × orgânica. **Absorção que falta:** fichas 03 (Controle e Indicadores), 04, 05, 06 e 08, uma por vez, com proposta antes de gravar (`/absorver-pdf`). Os quadros em imagem anotados como pendência em cada ficha ainda precisam ser conferidos no PDF.
+
 ## Direito Financeiro (LRF, Bloco VII)
 
 **Caderno:** [[ERRO DIREITO FINANCEIRO]] (bloco `12/10`, 6 entradas)

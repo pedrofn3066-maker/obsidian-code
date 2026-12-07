@@ -4,11 +4,11 @@ concurso: RFB
 banca: FGV
 disciplina: Administração Geral
 prioridade: alta
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Administracao-Geral/6. Organização.pdf
   - inbox/RFB/Administracao-Geral/md/6. Organização.md
-atualizado: 2026-12-05
+atualizado: 2026-12-07
 ---
 
 # 01 - Organização e Estrutura Organizacional
@@ -17,7 +17,7 @@ Nota temática prioritária voltada ao fechamento de lacuna absoluta em [[P1 - A
 
 ## Pontes no cofre
 
-- [[P1 - Administração Geral#- Organização]]
+- [[P1 - Administração Geral#Conceito, componentes e sistemas da estrutura]] (Bloco D, 9 ### gravados em 07/12/2026: teoria das p. 3–93)
 
 ## Tópicos centrais (sumário da fonte)
 
@@ -38,4 +38,5 @@ Nota temática prioritária voltada ao fechamento de lacuna absoluta em [[P1 - A
 
 ## Pendências de leitura
 
-- Leitura integral das 139 páginas de `6. Organização.md` antes de alterar o status para `fichado`.
+- [x] Teoria (p. 3–93) lida e gravada em 07/12/2026; as questões comentadas (p. 100–139) serviram só para medir a incidência.
+- [ ] Os quadros das p. 43 (descentralização × delegação), 56 (mecanicista × orgânica) e 91 (Mintzberg) são imagem: conferir na página do PDF se o texto da nota bate.

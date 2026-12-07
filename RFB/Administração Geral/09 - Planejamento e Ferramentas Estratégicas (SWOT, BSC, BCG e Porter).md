@@ -4,13 +4,13 @@ concurso: RFB
 banca: FGV
 disciplina: Administração Geral
 prioridade: media
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Administracao-Geral/4. Planejamento (Parte I ).pdf
   - inbox/RFB/Administracao-Geral/md/4. Planejamento (Parte I ).md
   - inbox/RFB/Administracao-Geral/5. Planejamento - Ferramentas estrat.pdf
   - inbox/RFB/Administracao-Geral/md/5. Planejamento - Ferramentas estrat.md
-atualizado: 2026-12-05
+atualizado: 2026-12-07
 ---
 
 # 09 - Planejamento e Ferramentas Estratégicas (SWOT, BSC, BCG e Porter)
@@ -19,8 +19,8 @@ Nota temática de aprofundamento e recalibragem FGV para o Bloco B de [[P1 - Adm
 
 ## Pontes no cofre
 
-- [[P1 - Administração Geral#- Processo de planejamento]]
-- [[P1 - Administração Geral#- Ferramentas estratégicas]]
+- [[P1 - Administração Geral#Planejamento, filosofias de Ackoff e princípios]] (Processo de planejamento, 8 ### gravados em 07/12/2026: PDF 4, p. 4–61; APO em [[P1 - Administração Geral#- APO]], p. 62–65)
+- [[P1 - Administração Geral#SWOT: fatores, cenários e estratégias]] (Ferramentas estratégicas, 5 ### gravados em 07/12/2026: PDF 5, p. 4–50; callout da Q41 em [[P1 - Administração Geral#Balanced Scorecard (BSC)]])
 - [[P1 - Administração e Governança Pública#Planejamento estratégico e indicadores de desempenho]]
 
 ## Tópicos centrais (sumário da fonte)
@@ -42,4 +42,8 @@ Nota temática de aprofundamento e recalibragem FGV para o Bloco B de [[P1 - Adm
 
 ## Pendências de leitura
 
-- Leitura integral das 124 páginas de `4. Planejamento (Parte I ).md` e das 111 páginas de `5. Planejamento - Ferramentas estrat.md` (235 páginas no total) antes de alterar o status para `fichado`.
+- [x] Teoria dos PDFs 4 e 5 lida e gravada em 07/12/2026; as questões comentadas serviram só para medir a incidência.
+- [ ] Quadros em imagem, escritos pelo texto em volta: tabelas da BCG, GE e Ansoff (PDF 5, p. 14–21), planejamento tradicional × PES de Lida (PDF 4, p. 55), vantagens e desvantagens da APO (PDF 4, p. 65) e figura dos níveis (PDF 4, p. 16); conferir no PDF.
+- [ ] PESTEL: só aparece nas questões comentadas do PDF 5, sem teoria; buscar fonte se a FGV voltar a cobrar.
+- [ ] Q41: o PDF não lista "dificuldades de implementação do BSC"; o lastro é o avesso dos 5 princípios de Kaplan e Norton.
+- [ ] O `### Planejamento estratégico e indicadores de desempenho` da nota de Governança Pública continua vazio.
