@@ -43,7 +43,7 @@ Questões da prova de 2023 por disciplina e a nota do cofre que cobre cada uma. 
 | Disciplina | Questões | Nota principal | Situação |
 | --- | ---: | --- | --- |
 | Língua Portuguesa | 10 | [[P1 - Língua Portuguesa]] (+ `RFB/Língua Portuguesa/`) | existe (677 linhas, base FCC); 10 fichas temáticas RFB/FGV criadas (`nao-lido`, destacando 7 prioridades: interpretação, semântica/reescrita, coesão/conectivos, morfologia/vozes/pronomes, pontuação, regência/variação e classes nominais) |
-| Língua Inglesa | 8 | [[P1 - Língua Inglesa]] (+ `RFB/Língua Inglesa/`) | **esqueleto**; 7 fichas (0 fichadas, prioridade alta) |
+| Língua Inglesa | 8 | [[P1 - Língua Inglesa]] (+ `RFB/Língua Inglesa/`) | **em andamento**: 6/7 fichas fichadas (Notas 01 a 06; 51 `###`, 8/8 questões de 2023 vinculadas); falta a Nota 07 |
 | Raciocínio Lógico-Matemático | 8 | [[P1 - Raciocínio Lógico]] | existe |
 | Estatística | 6 | [[P1 - Estatística]] (+ [[P2 - Estatística Aplicada]]) | existe |
 | Economia e Finanças Públicas | 6 | [[P1 - Micro e Finanças Públicas]] (+ [[P1 - Macro Economia]], [[P2 - Finanças Públicas]] e `RFB/Economia e Finanças Públicas/`) | existe; 10 fichas temáticas RFB/FGV criadas (`nao-lido`, destacando 6 prioridades de lacunas e foco RFB 2026) |
@@ -66,7 +66,7 @@ Questões da prova de 2023 por disciplina e a nota do cofre que cobre cada uma. 
 | Legislação Aduaneira | 10 | [[P2 - Legislação Aduaneira]] (+ `RFB/Legislação Aduaneira/`) | ✅ **escrita**: 7/7 fichas fichadas (128 `###`); restam pendências de fonte oficial |
 | Discursivas (2 questões) | 2 | `RFB/Discursivas/` (+ `Questoes/Discursivas/` histórico) | 5 fichas temáticas RFB/FGV criadas (`nao-lido`, prioridade alta; inclui 7 rodadas atualizadas para 2026) |
 
-Das 5 notas que nasceram em esqueleto (42 de 140 questões, 30%), em 06/12/2026 três estão escritas (Legislação Tributária Federal, Aduaneira e Comércio Internacional, 26 questões), o Previdenciário está em andamento e a Língua Inglesa continua em esqueleto. O que falta, na ordem, está em [[Plano de ação RFB#O que falta (situação em 06/12/2026)]].
+Das 5 notas que nasceram em esqueleto (42 de 140 questões, 30%), em 06/12/2026 três estão escritas (Legislação Tributária Federal, Aduaneira e Comércio Internacional, 26 questões), o Previdenciário está em andamento e a Língua Inglesa está em andamento (em 07/12/2026, 6/7 fichas fichadas; falta a Nota 07). O que falta, na ordem, está em [[Plano de ação RFB#O que falta (situação em 06/12/2026)]].
 
 **Fora da RFB** (`prioridade: complementar`, nada apagado): [[P1 - Direito Civil]], [[P1 - Direito Empresarial]], [[P1 - Penal]] (exceto crimes tributários), [[P1 - Direito Financeiro]] e [[P2 - Matemática Financeira]] (juros compostos apareceram em RLM). Os valores antigos do RS ficaram no frontmatter como `pontos_rs`, `peso_rs` e `prioridade_rs`.
 
