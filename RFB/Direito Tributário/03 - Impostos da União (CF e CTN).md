@@ -4,11 +4,12 @@ concurso: RFB
 banca: FGV
 disciplina: Direito Tributário
 prioridade: alta
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Direito-Tributario/15. Impostos da União.pdf
   - inbox/RFB/Direito-Tributario/md/15. Impostos da União.md
-atualizado: 2026-12-05
+paginas-lidas: 75/75
+atualizado: 2026-12-07
 ---
 
 # 03 - Impostos da União (CF e CTN)
@@ -42,6 +43,14 @@ Nota temática de reforço direto para a RFB (as seções de impostos federais e
 - Na AFRFB 2023, impostos da União alimentam diretamente Legislação Tributária Federal (8 questões: IRPF, IRPJ, ITR, IRRF, IPI, IOF) e Legislação Aduaneira (10 questões: fato gerador do II e data de cálculo).
 - Em SEFAZ-MG 2023, a FGV cobrou IPI (repartição de receitas) e IGF dentro de Direito Tributário I; em SEFAZ-AM 2022, cobrou IR e IRPJ dentro de Direito Tributário.
 
-## Pendências de leitura
+## O que entrou na P2 (07/12/2026, fechamento em lote)
 
-- Leitura integral das 75 páginas de `15. Impostos da União.md` (teoria e questões FGV) antes de alterar o status para `fichado`.
+- **Literal:** nenhum callout divergia do Planalto; 1 callouts antigos conferidos linha a linha com o Planalto e marcados "conferido no Planalto (07/12/2026)".
+- **Jurisprudência do PDF que faltava:** 4 itens, em callout recolhido, texto do PDF com página.
+- **Cobrado em prova:** 19 questões, resumo automático (enunciado encurtado + alternativa do gabarito).
+- Onde: `## Impostos Federais, Estaduais, Municipais`.
+
+## Pendências
+
+- Curadoria dos dois callouts automáticos: reescrever em palavras próprias, ligar cada questão ao heading do ponto e descartar o que repete a nota.
+- Conferir no STF/STJ a jurisprudência que veio só pelo PDF.

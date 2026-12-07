@@ -174,6 +174,8 @@ O que isso diz para o treino:
 
 25. **Em extinção, garantias e privilégios, a FGV cobra prazo em caso concreto e três teses que fogem do CTN seco.** Nas 42 questões FGV do PDF 12 e 14 do PDF 13 do Estratégia RFB: (a) a decadência do ITCMD de doação não declarada conta pelo art. 173, I (quatro vezes); (b) a prescrição do IPTU corre do dia seguinte ao vencimento, e o parcelamento de ofício não interrompe (Tema 980/STJ, três vezes); (c) a prescrição **extingue o crédito**, e quem paga dívida prescrita ou decaída, até por parcelamento, tem direito à restituição (cinco vezes, incluindo o Analista RFB 2023); (d) o ente pode criar por lei própria a dação em imóveis e até em móveis, desde que respeite a licitação (ADI 2.405; quatro vezes); (e) fraude à execução basta a inscrição em dívida ativa, com presunção absoluta salvo reserva de bens. A AFRFB 2023 cobrou a decadência com pagamento parcial (Q30) e a ordem na falência (Q33).
 
+26. **Em Direito Tributário, o volume FGV fiscal se concentra em competência e legislação (40 questões), princípios e imunidades (49) e ICMS, ISS, IPTU e IBS/CBS (62).** Contagem dos PDFs 2 a 7 e 14 a 20 do Estratégia RFB (fechamento em lote de 07/12/2026; listas nos *Cobrado em prova* da P2). O IBS/CBS já aparece em 21 questões FGV de 2024 e 2025 (Cuiabá, SEFAZ-SP), quase sempre na letra da EC 132/2023.
+
 ## 5. Discursivas (tarde)
 
 Duas questões em itens curtos, cada item pedindo "Justifique":

@@ -4,11 +4,12 @@ concurso: RFB
 banca: FGV
 disciplina: Direito Tributário
 prioridade: media
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Direito-Tributario/14. Administração Tributária.pdf
   - inbox/RFB/Direito-Tributario/md/14. Administração Tributária.md
-atualizado: 2026-12-05
+paginas-lidas: 88/88
+atualizado: 2026-12-07
 ---
 
 # 10 - Administração Tributária (CTN)
@@ -41,6 +42,14 @@ Ficha temática voltada à calibragem FGV sem duplicar a teoria extensa de [[P2 
 
 - Fiscalização e embaraço (AFRFB 2023), transparência e sigilo fiscal (SEFAZ-ES 2021), CDA e substituição (SEFAZ-MG 2023).
 
-## Pendências de leitura
+## O que entrou na P2 (07/12/2026, fechamento em lote)
 
-- Leitura integral das 88 páginas de `14. Administração Tributária.md` antes de alterar o status para `fichado`.
+- **Literal:** trocados pelo Planalto: CTN, art. 202; CTN, arts. 209, 210 e 212; CTN, arts. 217 e 218; 7 callouts antigos conferidos linha a linha com o Planalto e marcados "conferido no Planalto (07/12/2026)".
+- **Jurisprudência do PDF que faltava:** 4 itens, em callout recolhido, texto do PDF com página.
+- **Cobrado em prova:** 32 questões, resumo automático (enunciado encurtado + alternativa do gabarito).
+- Onde: `## Administração Tributária;`.
+
+## Pendências
+
+- Curadoria dos dois callouts automáticos: reescrever em palavras próprias, ligar cada questão ao heading do ponto e descartar o que repete a nota.
+- Conferir no STF/STJ a jurisprudência que veio só pelo PDF.

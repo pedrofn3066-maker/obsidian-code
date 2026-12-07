@@ -4,7 +4,7 @@ concurso: RFB
 banca: FGV
 disciplina: Direito Tributário
 prioridade: baixa
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Direito-Tributario/16. Impostos dos Estados e do DF.pdf
   - inbox/RFB/Direito-Tributario/17. Impostos Municipais.pdf
@@ -14,12 +14,13 @@ fontes:
   - inbox/RFB/Direito-Tributario/md/17. Impostos Municipais.md
   - inbox/RFB/Direito-Tributario/md/18. IBS - Regras Constitucionais.md
   - inbox/RFB/Direito-Tributario/md/19. CBS - Regras Constitucionais.md
-atualizado: 2026-12-05
+paginas-lidas: 372/372
+atualizado: 2026-12-07
 ---
 
 # 12 - Impostos Estaduais, Municipais e Reforma Tributária (IBS-CBS)
 
-Ficha temática consolidada em nível constitucional para a RFB. ICMS, IPVA, ITCMD, IPTU, ISS e ITBI entram apenas como noção constitucional (sem legislação estadual ou municipal); o aprofundamento de IBS, CBS e Imposto Seletivo permanece em [[P2 - Reforma Tributária]]. Status das fontes mantido como `nao-lido` até leitura integral.
+Ficha temática consolidada em nível constitucional para a RFB. ICMS, IPVA, ITCMD, IPTU, ISS e ITBI entram apenas como noção constitucional (sem legislação estadual ou municipal); o aprofundamento de IBS, CBS e Imposto Seletivo permanece em [[P2 - Reforma Tributária]]. PDFs lidos em 2026-12-07; status `fichado` (fechamento em lote, com B e C automáticos).
 
 ## Pontes no cofre
 
@@ -53,6 +54,14 @@ Ficha temática consolidada em nível constitucional para a RFB. ICMS, IPVA, ITC
 - Para a RFB, a parte estadual de ICMS fica fora do foco principal (apenas regras constitucionais e parte nacional já no cofre).
 - Reforma Tributária (IBS e CBS) está indicada no conteúdo provisório da RFB 2026 e tende a ganhar peso no novo edital.
 
-## Pendências de leitura
+## O que entrou na P2 (07/12/2026, fechamento em lote)
 
-- Leitura integral dos PDFs 16 (110 p.), 17 (86 p.), 18 (115 p.) e 19 (61 p.) conforme prioridade definida após a publicação do edital da RFB 2026 antes de alterar o status para `fichado`.
+- **Literal:** nenhum callout divergia do Planalto; 1 callouts antigos conferidos linha a linha com o Planalto e marcados "conferido no Planalto (07/12/2026)".
+- **Jurisprudência do PDF que faltava:** 80 itens, em callout recolhido, texto do PDF com página.
+- **Cobrado em prova:** 86 questões, resumo automático (enunciado encurtado + alternativa do gabarito).
+- Onde: `## Impostos Federais, Estaduais, Municipais`, `## Reforma Tributária: EC 132/2023`.
+
+## Pendências
+
+- Curadoria dos dois callouts automáticos: reescrever em palavras próprias, ligar cada questão ao heading do ponto e descartar o que repete a nota.
+- Conferir no STF/STJ a jurisprudência que veio só pelo PDF.

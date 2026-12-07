@@ -4,11 +4,12 @@ concurso: RFB
 banca: FGV
 disciplina: Direito Tributário
 prioridade: media
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Direito-Tributario/7. Obrigação Tributária.pdf
   - inbox/RFB/Direito-Tributario/md/7. Obrigação Tributária.md
-atualizado: 2026-12-05
+paginas-lidas: 83/83
+atualizado: 2026-12-07
 ---
 
 # 07 - Obrigação Tributária e Planejamento Tributário
@@ -42,7 +43,14 @@ Ficha temática voltada à calibragem FGV sem duplicar a teoria extensa de [[P2 
 
 - Casos concretos envolvendo empresas fictícias, sujeição passiva, solidariedade e responsabilidade do CTN (SEFAZ-MG 2023 e SEFAZ-AM 2022).
 
-## Pendências de leitura
+## O que entrou na P2 (07/12/2026, fechamento em lote)
 
-- Leitura integral das 83 páginas de `7. Obrigação Tributária.md` antes de alterar o status para `fichado`.
-- Verificar se o capítulo 8 será obtido posteriormente para compor a pasta de origem.
+- **Literal:** trocados pelo Planalto: CTN, arts. 113, 115, 116 e 117; CTN, arts. 130, 131 e 133; CTN, arts. 135, 137 e 138; 6 callouts antigos conferidos linha a linha com o Planalto e marcados "conferido no Planalto (07/12/2026)".
+- **Jurisprudência do PDF que faltava:** 4 itens, em callout recolhido, texto do PDF com página.
+- **Cobrado em prova:** 24 questões, resumo automático (enunciado encurtado + alternativa do gabarito).
+- Onde: `## Sujeito Passivo`.
+
+## Pendências
+
+- Curadoria dos dois callouts automáticos: reescrever em palavras próprias, ligar cada questão ao heading do ponto e descartar o que repete a nota.
+- Conferir no STF/STJ a jurisprudência que veio só pelo PDF.

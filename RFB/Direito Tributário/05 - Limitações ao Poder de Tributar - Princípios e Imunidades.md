@@ -4,18 +4,19 @@ concurso: RFB
 banca: FGV
 disciplina: Direito Tributário
 prioridade: media
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Direito-Tributario/3. Princípios Tributários.pdf
   - inbox/RFB/Direito-Tributario/4. Imunidades Tributárias.pdf
   - inbox/RFB/Direito-Tributario/md/3. Princípios Tributários.md
   - inbox/RFB/Direito-Tributario/md/4. Imunidades Tributárias.md
-atualizado: 2026-12-05
+paginas-lidas: 217/217
+atualizado: 2026-12-07
 ---
 
 # 05 - Limitações ao Poder de Tributar - Princípios e Imunidades
 
-Ficha temática voltada à calibragem FGV sem duplicar a teoria extensa de [[P2 - Direito Tributário]]. Status das fontes mantido como `nao-lido` até leitura integral.
+Ficha temática voltada à calibragem FGV sem duplicar a teoria extensa de [[P2 - Direito Tributário]]. PDFs lidos em 2026-12-07; status `fichado` (fechamento em lote, com B e C automáticos).
 
 ## Pontes no cofre
 
@@ -42,6 +43,14 @@ Ficha temática voltada à calibragem FGV sem duplicar a teoria extensa de [[P2 
 
 - Tema de alta recorrência em casos concretos com entes fictícios: imunidade recíproca em imóvel da União e taxa de lixo (AFRFB 2023), imunidade de autarquia federal em IPVA (SEFAZ-AM 2022), imunidade de entidade religiosa sobre aluguel (SEFAZ-ES 2021 e discursiva SEFAZ-MG 2023) e anterioridade nonagesimal (SEFAZ-MG 2023).
 
-## Pendências de leitura
+## O que entrou na P2 (07/12/2026, fechamento em lote)
 
-- Leitura integral das 113 páginas do PDF 3 e das 104 páginas do PDF 4 antes de alterar o status para `fichado`.
+- **Literal:** trocados pelo Planalto: CTN, art. 14; 7 callouts antigos conferidos linha a linha com o Planalto e marcados "conferido no Planalto (07/12/2026)".
+- **Jurisprudência do PDF que faltava:** 49 itens, em callout recolhido, texto do PDF com página.
+- **Cobrado em prova:** 49 questões, resumo automático (enunciado encurtado + alternativa do gabarito).
+- Onde: `## Limitações ao Poder de Tributar;`.
+
+## Pendências
+
+- Curadoria dos dois callouts automáticos: reescrever em palavras próprias, ligar cada questão ao heading do ponto e descartar o que repete a nota.
+- Conferir no STF/STJ a jurisprudência que veio só pelo PDF.

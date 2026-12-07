@@ -4,18 +4,19 @@ concurso: RFB
 banca: FGV
 disciplina: Direito Tributário
 prioridade: media
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Direito-Tributario/5. Competência Tributária.pdf
   - inbox/RFB/Direito-Tributario/6. Legislação Tributária.pdf
   - inbox/RFB/Direito-Tributario/md/5. Competência Tributária.md
   - inbox/RFB/Direito-Tributario/md/6. Legislação Tributária.md
-atualizado: 2026-12-05
+paginas-lidas: 176/176
+atualizado: 2026-12-07
 ---
 
 # 06 - Competência e Legislação Tributária
 
-Ficha temática voltada à calibragem FGV sem duplicar a teoria extensa de [[P2 - Direito Tributário]]. Status das fontes mantido como `nao-lido` até leitura integral.
+Ficha temática voltada à calibragem FGV sem duplicar a teoria extensa de [[P2 - Direito Tributário]]. PDFs lidos em 2026-12-07; status `fichado` (fechamento em lote, com B e C automáticos).
 
 ## Pontes no cofre
 
@@ -45,6 +46,14 @@ Ficha temática voltada à calibragem FGV sem duplicar a teoria extensa de [[P2 
 
 - Vigência de decreto em Direito Tributário (AFRFB 2023), integração da legislação tributária pelo art. 108 do CTN (SEFAZ-AM 2022) e competência residual da União (SEFAZ-ES 2021).
 
-## Pendências de leitura
+## O que entrou na P2 (07/12/2026, fechamento em lote)
 
-- Leitura integral das 76 páginas do PDF 5 e das 100 páginas do PDF 6 antes de alterar o status para `fichado`.
+- **Literal:** trocados pelo Planalto: CTN, arts. 7º e 8º; CF, art. 147; CTN, arts. 97, 98, 100 e 103; 6 callouts antigos conferidos linha a linha com o Planalto e marcados "conferido no Planalto (07/12/2026)".
+- **Jurisprudência do PDF que faltava:** 8 itens, em callout recolhido, texto do PDF com página.
+- **Cobrado em prova:** 55 questões, resumo automático (enunciado encurtado + alternativa do gabarito).
+- Onde: `## Competência Tributária;`, `## Legislação Tributária;`.
+
+## Pendências
+
+- Curadoria dos dois callouts automáticos: reescrever em palavras próprias, ligar cada questão ao heading do ponto e descartar o que repete a nota.
+- Conferir no STF/STJ a jurisprudência que veio só pelo PDF.

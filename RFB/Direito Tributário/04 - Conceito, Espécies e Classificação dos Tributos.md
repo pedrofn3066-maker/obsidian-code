@@ -4,11 +4,12 @@ concurso: RFB
 banca: FGV
 disciplina: Direito Tributário
 prioridade: media
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Direito-Tributario/2. Conceito de Tributo.pdf
   - inbox/RFB/Direito-Tributario/md/2. Conceito de Tributo.md
-atualizado: 2026-12-05
+paginas-lidas: 151/151
+atualizado: 2026-12-07
 ---
 
 # 04 - Conceito, Espécies e Classificação dos Tributos
@@ -39,6 +40,14 @@ Ficha temática voltada à calibragem FGV sem duplicar a teoria extensa de [[P2 
 
 - Taxa de coleta de lixo (AFRFB 2023 e SEFAZ-ES 2021), contribuições especiais e base de cálculo do art. 149, § 2º, III, "a", da CF (discursiva AFRFB 2023 sobre contribuição ao SESC), competência municipal para contribuição (SEFAZ-AM 2022).
 
-## Pendências de leitura
+## O que entrou na P2 (07/12/2026, fechamento em lote)
 
-- Leitura integral das 151 páginas de `2. Conceito de Tributo.md` (com foco na bateria de questões FGV e jurisprudência sobre taxas e contribuições) antes de alterar o status para `fichado`.
+- **Literal:** trocados pelo Planalto: CTN, arts. 77 a 80; 11 callouts antigos conferidos linha a linha com o Planalto e marcados "conferido no Planalto (07/12/2026)".
+- **Jurisprudência do PDF que faltava:** 13 itens, em callout recolhido, texto do PDF com página.
+- **Cobrado em prova:** 37 questões, resumo automático (enunciado encurtado + alternativa do gabarito).
+- Onde: `## Espécies de Tributos;`.
+
+## Pendências
+
+- Curadoria dos dois callouts automáticos: reescrever em palavras próprias, ligar cada questão ao heading do ponto e descartar o que repete a nota.
+- Conferir no STF/STJ a jurisprudência que veio só pelo PDF.

@@ -4,11 +4,12 @@ concurso: RFB
 banca: FGV
 disciplina: Direito Tributário
 prioridade: media
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Direito-Tributario/20. LC 123-2006 - Simples Nacional.pdf
   - inbox/RFB/Direito-Tributario/md/20. LC 123-2006 - Simples Nacional.md
-atualizado: 2026-12-05
+paginas-lidas: 207/207
+atualizado: 2026-12-07
 ---
 
 # 11 - Simples Nacional (LC 123-2006)
@@ -36,6 +37,14 @@ Ficha temática voltada à calibragem FGV sem duplicar a teoria extensa de [[P2 
 
 - Casos concretos com empresas fictícias aplicando LC 123/2006, Resolução CGSN e regras do MEI (SEFAZ-MG 2023 e SEFAZ-ES 2021).
 
-## Pendências de leitura
+## O que entrou na P2 (07/12/2026, fechamento em lote)
 
-- Leitura integral das 207 páginas de `20. LC 123-2006 - Simples Nacional.md` (foco nas questões FGV e pontos não cobertos em `P2 - Direito Tributário`) antes de alterar o status para `fichado`.
+- **Literal:** nenhum callout divergia do Planalto; 0 callouts antigos conferidos linha a linha com o Planalto e marcados "conferido no Planalto (07/12/2026)".
+- **Jurisprudência do PDF que faltava:** 0 itens, em callout recolhido, texto do PDF com página.
+- **Cobrado em prova:** 10 questões, resumo automático (enunciado encurtado + alternativa do gabarito).
+- Onde: `## Simples Nacional;`.
+
+## Pendências
+
+- Curadoria dos dois callouts automáticos: reescrever em palavras próprias, ligar cada questão ao heading do ponto e descartar o que repete a nota.
+- Conferir no STF/STJ a jurisprudência que veio só pelo PDF.
