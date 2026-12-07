@@ -1252,7 +1252,7 @@ status: esqueleto
 
 ## Salário de contribuição
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-- Ficha RFB/FGV (`parcial`): [[06 - Salário de Contribuição (Parcelas Integrantes, Não Integrantes e Limites)]]
+- Ficha RFB/FGV (`fichado`): [[06 - Salário de Contribuição (Parcelas Integrantes, Não Integrantes e Limites)]]
 
 ### Salário de contribuição: conceito, diferença para a remuneração e base de cada segurado (Lei 8.212/1991, art. 28, I a IV e § 10; RPS, art. 214, I a VI)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1717,6 +1717,33 @@ status: esqueleto
 > **Para a FGV:** a Q21 da AFRFB 2023 cobrou a **lei** ("na forma da Lei nº 8.212/91"). Nesse comando, vale o texto do art. 28.
 
 - **Ponte:** os pares gozada × indenizada e a regra de prova do aviso prévio em [[P2 - Direito Previdenciário#Afastamentos e verbas pagas sem trabalho: férias gozadas e terço, 13º, salário-maternidade e paternidade, repouso, licenças e aviso prévio (Lei 8.212/1991, art. 28, §§ 2º e 7º; RPS, art. 214, §§ 4º, 6º e 7º; Súmula 688/STF; Temas 72 e 985/STF)]] · o ministro religioso como contribuinte individual em [[P2 - Direito Previdenciário#Contribuinte individual: rural, garimpeiro, religioso, empresários e sócios, eventual, autônomo, cooperados e lista exemplificativa (Lei 8.212/1991, art. 12, V; RPS, art. 9º, V e § 15)]].
+
+### Salário de contribuição: mapa de cobrança (Q21 FGV 2023 + 56 questões do PDF 6)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Resumo `6.4` (PDF 6, p. 90–92):** repete o que já está nos `###` acima (conceito por segurado e rol do § 9º). Traz uma redação **antiga** do plano educacional ("ensino fundamental", "desde que todos os empregados e dirigentes tenham acesso"), anterior à **Lei 12.513/2011**. Vale a redação atual da alínea "t": educação básica, sem substituir salário, até 5% da remuneração ou 1,5 vez o limite mínimo.
+
+> [!example]- Cobrado em prova — FGV 2023 (AFRFB, Q21) + 56 questões distintas do PDF 6
+> - **FGV 2023 — RFB (AFRFB, Q21, gab. B):** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q21]] — "na forma da Lei nº 8.212/91", o salário de contribuição <mark>possui diversas parcelas não integrantes, expressamente referidas, como prêmios e abonos</mark> (`art. 28, § 9º, "z"`). As erradas:
+>   - (A) rendimentos "do trabalho **ou do capital**, como no imposto de renda": o inciso I fala só do que retribui o **trabalho**;
+>   - (C) "não inclui benefícios, **com exceção do salário-família**": a ressalva da alínea "a" é o **salário-maternidade**;
+>   - (D) só integram rubricas "assim **denominadas por livre escolha do empregador**": vale a natureza da verba, não o nome;
+>   - (E) a PLR só fica de fora "**para avulsos**": a PLR paga conforme a Lei 10.101 fica de fora para todos.
+>   - A FGV cobrou a **lei seca do art. 28**, com o rol do § 9º e o conceito do inciso I. Regras em [[P2 - Direito Previdenciário#Parcelas que não integram (III): utilidades para o trabalho, benefícios "para todos", saúde, reembolsos, educação, prêmios e abonos (Lei 8.212/1991, art. 28, § 9º, "m" a "aa"; RPS, art. 214, § 9º; Lei 14.457/2022)]] e [[P2 - Direito Previdenciário#Salário de contribuição: conceito, diferença para a remuneração e base de cada segurado (Lei 8.212/1991, art. 28, I a IV e § 10; RPS, art. 214, I a VI)]].
+> - **Inventário do `6.5` (`6. Salário de contribuição. Conceito.md`, L4.096 até o fim, p. 93–142; 56 questões; 0 FGV):** 16 **Cespe/Cebraspe** (5 adaptadas), 10 **FCC** (2 adaptadas), 5 **ESAF** (AFRFB 2012, adaptadas), 5 **inéditas do LDI (2026)** e 20 **outras adaptadas** (8 de provas da Receita, AFRFB e ATRFB; o resto de TRTs, INSS, PGE-CE, PREVIC e DETRAN-ES). Há repetições das questões que aparecem no meio da teoria (6.1 a 6.3).
+> - **Temas por frequência (aproximado, pelo enunciado):** conceito e limites (10) · férias gozadas × indenizadas (6) · benefícios e aposentados (6) · diárias (5) · PLR (5) · complementação do auxílio (4) · alimentação e PAT (4) · vale-transporte (4) · indenizações, FGTS e PDV (3) · previdência complementar (2) · outros (7: folha de pagamento, adicional de transferência, facultativo).
+> - **Pegadinhas que se repetem:**
+>   - **Integralidade:** o salário de contribuição do empregado é a remuneração **respeitados os limites**, não "a integralidade da remuneração" (Cespe STJ 2018, errado; Cespe PF 2018, certo). O contribuinte individual que trabalha para várias empresas soma as remunerações **até o teto**, não "independentemente de limite" (Cespe PF 2004, errado).
+>   - **Diárias:** desde 2017 não integram em **nenhuma hipótese**, mesmo acima de 50% do salário (FCC TRT-21 2017, gab. B; inédita LDI: diárias de R$ 2.500 para salário de R$ 2.000 não integram). Questões antigas ainda trazem o limite de 50% como certo.
+>   - **"Para todos":** a complementação do auxílio e a previdência complementar **não extensivas a todos** integram (FCC TRT-15 2013 e TRT-1 2013; inédita LDI, "ainda que não seja extensivo", errado). Previdência privada só para vendedores, como incentivo, integra (INSS adaptada, certo). O fato de ser dedutível no IR não faz a previdência complementar para todos integrar (PGE-CE adaptada, errado).
+>   - **PLR mensal:** PLR apurada e paga **todo mês** descumpre a Lei 10.101 e integra (INSS adaptada, certo).
+>   - **Vale-transporte junto com o salário**, em conta, não integra (INSS adaptada, errado dizer que incide). "Os ganhos habituais, inclusive o vale-transporte em dinheiro, incorporam-se" é errado (PREVIC adaptada).
+>   - **Doméstico:** a base é a remuneração **registrada na CTPS**, não o total com utilidades (PGE-CE adaptada, caso Telma). O **facultativo** também tem salário de contribuição: o valor que declara (DETRAN-ES adaptada).
+>   - **Jurisprudência:** pelo STJ, integra o **13º** e não integram os 15 primeiros dias nem o aviso prévio indenizado; o terço das férias gozadas integra pelo STF (inédita LDI, gab. E). O auxílio-acidente, como benefício, não integra (inédita LDI).
+>   - **Adicional de transferência** provisória integra (inédita LDI, certo); a ajuda de custo única da mudança não.
+>   - **ESAF AFRFB 2012 (adaptadas):** cobrou, item a item, a lista do § 9º (ajuda de custo, PLR, abono do PIS/PASEP) e o conceito do inciso I.
+
+- **Ponte:** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q21]] · os pares lei × jurisprudência em [[P2 - Direito Previdenciário#Parcelas que não integram (IV): ministro religioso, estabilidade convertida, primeiros 15 dias de afastamento, aviso prévio indenizado, intervalo suprimido e pagamento em desacordo com a lei (Lei 8.212/1991, art. 22, § 13; RPS, art. 214, §§ 9º e 10; Lei 8.213/1991, art. 60, § 3º; CLT, art. 71, § 4º)]] · o mapa da Nota 05 em [[P2 - Direito Previdenciário#Empresa e empregador doméstico: mapa de cobrança (Q18, Q23 e Q24 FGV 2023 + 102 questões do PDF 5)]].
 
 ## Arrecadação e recolhimento das contribuições
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
