@@ -1845,4 +1845,127 @@ status: esqueleto
 - **Pontes:** [[06 - Expressões Idiomáticas, Discurso Indireto, Marcadores e Período Composto]] · [[P1 - Língua Inglesa#Técnicas de interpretação de textos: contexto, sinônimos, skimming, scanning e padrão FGV (AFRFB 2023)]] · [[P1 - Língua Inglesa#Interpretação de textos (FGV): mapa de cobrança (39 questões do PDF 1 — 33 FGV)]] · [[P1 - Língua Inglesa#Marcadores de discurso (so, well, anyway, by the way, on the other hand, moreover): organizar, contrastar, mostrar atitude e ordenar]] (a ATRFB 2023) · [[Detalhes/RFB/Inteligência FGV]].
 
 ## Bateria comentada e vocabulário FGV
-- Ficha RFB/FGV (`nao-lido`): [[07 - Bateria Comentada, Textos Traduzidos e Vocabulário FGV]]
+- Ficha RFB/FGV (`fichado` — PDF 8 inteiro absorvido: bateria de 38 questões FGV, quadros de vocabulário e resumo): [[07 - Bateria Comentada, Textos Traduzidos e Vocabulário FGV]]
+
+### Vocabulário, sinônimos e equivalências FGV (PDF 8: 30 verbetes + 23 pares de prova)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Quadros de vocabulário e sinônimos `8.2` (`8. Questões Comentadas  FGV.md`, p. 106–108).** ↺ = já estava na nota por outro PDF.
+
+| Verbete | Tradução (PDF) | Sinônimo (PDF) |
+|---|---|---|
+| `agreement` | acordo, pacto, tratado | `treaty`, `accord` |
+| `attachment` | anexo, ligação, ordem, embargo | `act of attaching` |
+| `avoid` | evitar | `prevent` |
+| `curb` ↺ | restringir, limitar, parar | `stop`, `limit`, `restrict` |
+| `customer` | cliente, consumidor | `client` |
+| `development` | desenvolvimento | — |
+| `goal` | meta, objetivo, alvo | `purpose` |
+| `growth` | crescimento, desenvolvimento | `development` |
+| `hook` | gancho, anzol, pescar, persuadir, fisgar | `attach`, `catch` |
+| `improve` | melhorar, aumentar, aprimorar | `enhance`, `upgrade`, `make better` |
+| `issue` | questão, problema, assunto | — |
+| `lawsuit` ↺ | <mark>ação judicial, processo</mark> | `case` |
+| `lean in` | inclinar-se; aproveitar, se dedicar, "correr atrás", progredir na carreira | `incline`; `pursue career advancement` |
+| `loom` / `loom over` | intimidar, pairar ameaçadoramente, parecer grande e intimidador, assomar | `look big and intimidating` |
+| `management` | gestão, administração | `supervision` |
+| `meet` | encontrar, satisfazer; encontro | `encounter`, `satisfy` |
+| `outcome` | resultado | `result`, `conclusion` |
+| `profitable` | lucrativo, rentável | `lucrative`, `moneymaking` |
+| `reclaim` | ⚠️ sem tradução no 1º quadro; no 2º, na coluna de sinônimo: reivindicar, reaver, recuperar, reciclar | — |
+| `require` | (só no 2º quadro) | `demand`, `need` |
+| `rise` | aumentar, subir; aumento | `go up`, `soar`, `get up` |
+| `rule` | regulamento, lei, regra | `regulation`, `law` |
+| `strength` | força, resistência, ponto forte | `force` (⚠️ grafado `strenght` no 2º quadro) |
+| `surge` | aumentar repentinamente, surto | `sudden increase` |
+| `surveillance` | <mark>vigilância, fiscalização</mark> | `vigilance`, `supervision` |
+| `target` | objetivo, alvo; orientar | `objective`, `goal`; `aim at` |
+| `taxpayer` | <mark>contribuinte</mark>, aquele que paga impostos | `someone who pays taxes` |
+| `tool` | ferramenta, instrumento | `instrument` |
+| `undergo` | submeter-se; suportar, aguentar | `endure` |
+| `warn` | avisar | ⚠️ `advice` (substantivo: conselho; o verbo é `advise`) |
+
+- **Resumo `8.3` (p. 108–110):**
+  - `hurry` = pressa; apressar · `un-` = negação ou desfazer a ação → `unhurried` = <mark>devagar, sem pressa</mark> (`slow`, `not rushed`) · `rapidly` = `in a hurry`, `fast`, `quickly`.
+  - `outlast` = sobreviver, durar mais que = `remain` · `hindmost` = último = `tail end` (parte final).
+  - `regard` + `-less` → `regardless` = <mark>de qualquer modo, independente disso</mark> = `anyway` = `nonetheless`.
+  - `fishy` (literal: de peixe; figurado: <mark>duvidoso, suspeito</mark>) = `dodgy`; `dodgy` vem de `dodge` (<mark>sonegar impostos</mark>; esquivar-se, driblar; artimanha) · `phishy`/`phishing` = fraude na internet.
+  - `asset` = trunfo, recurso, vantagem, ponto forte; bens, ativos · `improbability` = `unlikeliness`; `unlikely` = improvável.
+  - `however` = contraste (`but`, `nevertheless`, `on the other hand`) · `enhance` = acentuar, melhorar, potencializar = `strengthen` (fortalecer).
+  - `moreover` (*more + over*) = `furthermore` (*further + over*) = `in addition` = além disso.
+  - `abridgment` = resumo, sinopse, condensação · `abridge` = resumir · `abridged` = resumido.
+
+- **Pares cobrados na bateria `8.1` (p. 3–105), todos FGV:**
+
+| Trecho do texto | Resposta certa | Prova | Distratores |
+|---|---|---|---|
+| *new ways of operating that will **outlast** the immediate effects of the pandemic* | *remain beyond the calamity* | CGU | *end as the virus disappears*, *fade out with the adversities* |
+| ***More broadly**, the changes brought about by COVID-19...* | *In general terms* | CGU | *More specifically*, *In summary*, *All in all*, *After all* |
+| *the **tail end** of this period* | *hindmost phase* | Senado 2022 | *wildest era*, *earliest moment*, *most fleeting instant* |
+| *What happened next **remains unclear*** | `fuzzy` | Senado 2022 | `enduring`, `sluggish` |
+| ***Regardless**, between 2016 and 2019...* | `Anyway` | Senado 2022 | `Soon` |
+| *"**phishy**" (jogo com `fishy`)* | `dodgy` | Senado 2022 | `defiant`, `reliable`, `sensible`, `harmless` |
+| ***throw it out*** (cartaz sobre phishing) | *do away with it* | Senado 2022 | *do it up*, *do for it*, *do it over*, *do without it* |
+| *the **latest** intelligence and knowledge* | *most recent* | CBM-RJ 2022 | `best`, `earliest` |
+| ***This is why*** | `reason` | CBM-RJ 2022 | `example`, `summary`, `consequence` |
+| *A blockchain is **unlikely** to replace these judgments* | `improbability` | SEFAZ-MG 2023 | `deceitfulness` |
+| ***Furthermore**, the process of an independent audit...* | `Moreover` | SEFAZ-MG 2023 | `Hence`, `However`, `Therefore`, `Conversely` |
+| *the independent audit... **enhances** the trust* | `strengthened` | SEFAZ-MG 2023 | `curtailed`, `breached` |
+| a 1ª frase do último parágrafo | `suggestion` | SEFAZ-MG 2023 | `abridgement`, `complaint`, `objection` |
+| ***Driverless vehicles whizz across*** | `speed` | **ATRFB 2023** | `height`, `weight`, `depth`, `size` |
+| *Unmanned cranes **loom** overhead* | atmosfera <mark>`frightening`</mark> | **ATRFB 2023** | `flattering`, `reassuring`, `heartening` |
+| as máquinas do 1º parágrafo (sem motorista) | *obviate physical exertion* | **ATRFB 2023** | *look somewhat rickety*, *are too strenuous to be run* |
+| posição geral do artigo | `supportive` | **ATRFB 2023** | `flimsy`, `gloomy`, `scornful`, `awkward` |
+| *Companies are **clawing*** | `fierce` | EPE 2024 | `forbearing`, `thwarted`, `sleazy`, `mild` |
+| *stocked pantries* (para *peckish employees*) | *quick bite* | EPE 2024 | *new broom*, *spare computer* |
+| *what **lured in** workers* | `enticed` | EPE 2024 | `embellished`, `embittered`, `enfeebled`, `endured` |
+| ***trust-falls*** | `bonding` | EPE 2024 | `backlashing`, `bickering`, `bouncing`, `boasting` |
+| *workers **aren't shy*** | `forthright` | EPE 2024 | `shamefaced`, `diffident`, `bashful`, `coy` |
+| ***Yet** people are relying more and more on AI* | o mesmo `yet` de *...and **yet** were not brave enough* (contraste) | SEDUC-MT 2025 | `yet` de tempo (*We don't yet know*), *has yet to* |
+
+- **Padrão dos distratores:** a FGV põe o sinônimo certo entre palavras com o mesmo som inicial ou o mesmo prefixo (`enticed` × `embittered` × `enfeebled` × `endured`; `bonding` × `bouncing` × `boasting` × `bickering`) ou entre antônimos do mesmo campo (`forthright` × `shamefaced`, `bashful`, `coy`, `diffident`).
+
+> [!tip]- Lupa — `regardless` sozinho × `regardless of`
+> **A ideia:** a mesma palavra muda de classe com ou sem `of`, e a FGV cobrou as duas formas em provas diferentes.
+> **O passo a passo:** `regardless of` + substantivo ou oração com *wh-* é **locução prepositiva** de concessão = `despite` = `in spite of` (Q14 da AFRFB 2023). `Regardless,` solto, no início da frase e seguido de vírgula, é **advérbio** que descarta o que veio antes = `anyway` = `nonetheless` (Senado 2022). Teste: há um complemento logo depois? Se sim, troque por `despite`; se não, por `anyway`.
+> **O erro clássico:** marcar `despite` para o `Regardless,` solto (`despite` pede complemento) ou `anyway` para `regardless of who those people are`.
+
+- **Pontes:** [[07 - Bateria Comentada, Textos Traduzidos e Vocabulário FGV]] · [[P1 - Língua Inglesa#Preposições: for × to, above × over, in × on × at, lugar/movimento e despite × in spite of]] (`regardless of` = `despite`, Q14) · [[P1 - Língua Inglesa#Vocabulário, sinônimos e equivalências FGV (PDF 3: 30 verbetes + 16 pares de prova)]] (`curb`, `lawsuit`) · [[P1 - Língua Inglesa#Verbos frasais (phrasal verbs): estrutura, 35 equivalências formais e famílias de to be e to do]] (*throw out* = *do away with*) · [[P1 - Língua Inglesa#Prefixos e sufixos: formação de palavras, tripla função do -ING (-less, -ness) e Q12 AFRFB 2023 (garnering)]] (`un-`, `-less`).
+
+### Bateria FGV (PDF 8): mapa de cobrança (38 questões, 100% FGV — CGU, Senado, CBM-RJ, SEFAZ-MG, ATRFB 2023, EPE e SEDUC-MT)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Inventário do PDF 8 (`8. Questões Comentadas  FGV.md`, 112 p.): 48 questões impressas, 38 diferentes, todas FGV (2021–2025).** Textos em inglês com tradução parágrafo a parágrafo e comentário de cada alternativa.
+  - ⚠️ Repetições: a EPE 2024 sai nas p. 64–81 e de novo nas p. 89–97 (como itens 11–16, mesmos gabaritos); a SEDUC-MT 2025, nas p. 82–88 e nas p. 98–105.
+  - ⚠️ O cabeçalho da CGU diz "Técnico Federal de Finanças e Controle – CGU – FGV – 2022", mas as questões trazem 2021 no código do TEC; o 1º item (V/F) vem sem código do TEC.
+
+| Prova FGV | Texto / tema | Qtd. | Itens cobrados (gabarito) |
+|---|---|---:|---|
+| CGU (Técnico Federal de Finanças e Controle), p. 3–13 | como a auditoria se transforma depois da pandemia (EY) | 5 | V/F `F–T–T` (~~*unhurried pace*~~; a pandemia mudou o trabalho do auditor; especialistas de outras áreas podem virar auditores); exigência futura = *all auditors will need an increased level of technological understanding*; `outlast` → *remain beyond the calamity*; `they` = *audit firms*; *more broadly* = *in general terms* |
+| Senado Federal 2022 (Policial Legislativo), p. 14–28 | ascensão do ransomware (Atlantic Council) + cartaz contra phishing | 7 | V/F `F–F–F` (*spray-and-pray* é do período inicial; o crime está crescendo; não há solução *in a jiffy*); *tail end* = *hindmost phase*; *remains unclear* = `fuzzy`; `Regardless` = `Anyway`; 1ª frase do cartaz = `warning`; `phishy` → `dodgy`; *throw it out* = *do away with it* |
+| CBM-RJ 2022 (Cadete), p. 29–40 | tecnologias no combate a incêndio (*mesh networking*, IoT) | 5 | V/F `F–T–F` (~~*single-handed*~~; a rede *mesh* torna o trabalho mais seguro; ~~5G em todo o país~~); estar *in touch with the working team*; desafio = *reduce the price of the new technology*; `latest` = *most recent*; *This is why* → `reason` |
+| **SEFAZ-MG 2023 (AFRE — Tecnologia da Informação)**, p. 41–55 | impacto do blockchain na contabilidade e na auditoria (Deloitte) | 6 | V/F `F–T–F` (efeitos ~~*quite clear*~~; o auditor CPA terá de aprender blockchain e trabalhar com especialistas; interesse ~~*dwindling*~~); I-II-III: só I e II (manter-se atualizado; ceticismo é um *asset*; ~~*refractory to change*~~); `unlikely` → `improbability`; `Furthermore` = `Moreover`; 1ª frase do último parágrafo = `suggestion`; `enhances` → `strengthened` |
+| **ATRFB 2023 (Analista Tributário da RFB), Texto II**, p. 56–63 | *Global commerce*: o porto automatizado de Tuas, em Singapura (*The Economist*, 14/1/2023) | 5 | I-II-III: **só a III** (~~solo antes *parched*~~: é aterro sobre o mar; ~~indústria *diffident*~~; impacto internacional amplo); posição geral `supportive`; as máquinas *obviate physical exertion*; *whizz across* → `speed`; `loom` → atmosfera `frightening` |
+| EPE 2024 (Gestão Corporativa — Infraestrutura e Segurança), p. 64–81 | *Office culture* (BBC Worklife, 2024) | 6 | I-II-III: só a III (os trabalhadores têm outras prioridades depois da pandemia); *clawing* → `fierce`; *stocked pantries* → *quick bite*; *lured in* → `enticed`; *trust-falls* → `bonding`; *aren't shy* → `forthright` |
+| SEDUC-MT 2025 (Professor de Inglês), p. 82–88 | como pesquisadores ajudam a IA a acertar os fatos (*The Conversation*) + tirinha | 4 | `information` é incontável, como `research`; plural pronunciado /s/, /z/, /iz/: *shirts – minds – blouses*; `Yet` de contraste (*...and yet were not brave enough*); a tirinha mostra `tenderness` |
+
+- **O que a bateria cobra (38 questões):**
+
+| Tipo de item | Qtd. | Exemplos |
+|---|---:|---|
+| Sentido de palavra ou expressão no contexto | 14 | `outlast`, *tail end*, `fuzzy`, `phishy`, *throw it out*, `latest`, `unlikely`, `enhances`, *whizz*, *clawing*, *lured in*, *trust-falls*, *aren't shy*, *stocked pantries* |
+| V/F ou I-II-III | 7 | um por texto; o item falso troca a medida ou o tempo (*unhurried*, *in a jiffy*, *all over the country*, *already dwindling*, *quite clear*, *parched*) |
+| Conectivo ou marcador | 5 | `More broadly`, `Regardless`, `This is why`, `Furthermore`, `Yet` |
+| Tom, atitude ou função da frase | 5 | `warning`, `suggestion`, `supportive`, `frightening`, `tenderness` |
+| Ideia do trecho ou do texto | 4 | exigência do auditor (CGU), o que o bombeiro deve fazer e o desafio de 2022 (CBM-RJ), o papel das máquinas (ATRFB 2023) |
+| Gramática | 2 | substantivo incontável (`research`), pronúncia do plural (/s/, /z/, /iz/) |
+| Referência | 1 | `they` = *audit firms* |
+
+- **Leitura (resumo `8.3`, p. 109–110):** o PDF recomenda treinar resolvendo questões e estudando as traduções dos textos; as provas fiscais da FGV usam textos de auditoria, tecnologia e comércio (CGU, SEFAZ-MG, ATRFB).
+
+> [!tip]- Lupa — Item de tom ou atmosfera: adjetivo avaliativo → polaridade → grau
+> **A ideia:** a FGV pergunta o tom (*overall position*, *atmosphere*, *the text ends in a note of*) e põe nas alternativas adjetivos de polaridades opostas.
+> **O passo a passo:** (1) ache no texto as palavras que avaliam (`loom`, *whizz*, *redrawn*, *fastest-growing*). (2) Decida a polaridade: positiva, negativa ou neutra. (3) Escolha o grau que o texto sustenta. Na ATRFB 2023, o artigo descreve o porto sem criticá-lo → `supportive`; mas `loom` (pairar ameaçadoramente) cria, na frase, um clima `frightening`. As duas respostas convivem: uma é do texto inteiro, a outra é da frase.
+> **O erro clássico:** responder o tom do texto inteiro quando a pergunta é sobre uma palavra (ou o contrário), ou escolher `gloomy` só porque o tema é sério.
+
+- **Pontes:** [[07 - Bateria Comentada, Textos Traduzidos e Vocabulário FGV]] · [[P1 - Língua Inglesa#Formação de frases, substantivos, pronomes e preposições: mapa de cobrança (43 questões do PDF 2 — 36 FGV)]] (ATRFB 2023, Texto I, *Trust and audit*) · [[P1 - Língua Inglesa#Marcadores de discurso (so, well, anyway, by the way, on the other hand, moreover): organizar, contrastar, mostrar atitude e ordenar]] (`unless` na ATRFB 2023; `moreover`) · [[P1 - Língua Inglesa#Substantivos: classificação, contáveis × incontáveis, formação do plural e gênero]] (`information`, `research`) · [[P1 - Língua Inglesa#Advérbios: funções, tipos, inversão negativa, adjunct/disjunct/conjunct e pegadinhas FGV (pretty, yet, hard × hardly, every day × everyday)]] (`yet`) · [[P1 - Língua Inglesa#Compreensão de textos não verbais e mistos (cartuns, tirinhas e infográficos)]] (cartaz e tirinha) · [[P1 - Língua Inglesa#Expressões, conectivos e referência: mapa de cobrança (PDF 7: 40 questões, 37 FGV)]] · [[Detalhes/RFB/Inteligência FGV]].
