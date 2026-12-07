@@ -1,25 +1,28 @@
 #!/usr/bin/env python3
 """
-simulado-banco.py — o banco de questões reais (provas FCC resolvidas + cadernos do TEC) para a /simulado.
+simulado-banco.py — o banco de questões reais (provas FGV e FCC resolvidas + cadernos do TEC) para a /simulado.
 
     python3 PY/simulado-banco.py --resumo                         # quantas questões por matéria, tamanho e cobertura
     python3 PY/simulado-banco.py --sortear 30                     # monta um simulado de 30 questões
     python3 PY/simulado-banco.py --sortear 20 --materias "CASP,Penal"   # só essas notas (parte do nome)
-    python3 PY/simulado-banco.py --sortear 20 --especifico         # só o bloco específico (formato CE)
+    python3 PY/simulado-banco.py --sortear 20 --modulo 2          # só o Módulo II (FGV) / bloco específico (FCC)
+    python3 PY/simulado-banco.py --sortear 20 --especifico         # o mesmo que --modulo 2
     python3 PY/simulado-banco.py --sortear 30 --semente 7         # outro sorteio no mesmo dia
     python3 PY/simulado-banco.py --sortear 30 --incluir-cobertas  # deixa voltar questão já usada num log
 
 Fontes, sem inventar critério:
-  - PROVAS: `### Q<n>` de Questoes/Provas/FCC*.md. Nota e heading = o primeiro [[link]] de "Na matéria" que
-    existe em MATERIAS/ ou SEFAZ RS/. Fica de fora: questão anulada, gabarito com "discorda", legislação ou
-    realidade de outro estado (GO, MT, SP, CE…), inglês. Chave `<prova>#Q<n>`.
-  - TEC: `### Q<n> · #<id>` de Questoes/Cadernos/<matéria>/*.md (só banca FCC). Heading = a linha da nota de
+  - PROVAS: `### Q<n>` de Questoes/Provas/<banca>*.md, banca-alvo e de apoio (PY/banca_alvo.py). Nota e heading =
+    o primeiro [[link]] de "Na matéria" que existe em MATERIAS/. Fica de fora: questão anulada, gabarito com
+    "discorda", legislação ou realidade de outro estado (GO, MT, SP, CE…) e, só com a régua FCC, inglês.
+    Chave `<prova>#Q<n>`.
+  - TEC: `### Q<n> · #<id>` de Questoes/Cadernos/<matéria>/*.md (bancas do banco: alvo e de apoio). Heading = a linha da nota de
     pontos cuja coluna Ref. TEC traz o #<id>. Sem heading, a questão fica de fora. Chave `<idCaderno>:Q<n>`.
   - COBERTA: a chave aparece na coluna Questão de algum log em Questoes/Aula/.
 Tamanho pelo texto da questão (enunciado + alternativas): curta (até 600 caracteres), média (até 1.400), grande.
-Sorteio: cota por matéria no formato CE 2026 (FORMATO, abaixo; o de SEFAZ RS/SEFAZ RS.md), mistura de tamanhos 30/45/25, não
-cobertas primeiro, depois prioridade do protocolo `.agents/skills/_shared/busca-questoes.md` (seção 4: ano, incidência
-em provas FCC, erro e acerto recente do Pedro) e cotas por fonte (seção 3), embaralhado com semente = data de hoje
+Sorteio: cota por matéria no formato da banca-alvo (FORMATOS, abaixo: FGV = prova da RFB de 2023, de RFB/RFB.md,
+desde 07/12/2026; FCC = formato CE 2026 do RS arquivado), mistura de tamanhos 30/45/25, não cobertas primeiro,
+depois prioridade do protocolo `.agents/skills/_shared/busca-questoes.md` (seção 4: ano, incidência nas provas
+das bancas do banco, erro e acerto recente do Pedro) e cotas por fonte (seção 3), embaralhado com semente = data de hoje
 (+ --semente). `--sem-pesos` volta ao critério antigo (provas antes do TEC). Só lê.
 """
 import argparse
@@ -39,8 +42,9 @@ PROVAS = VAULT / "Questoes" / "Provas"
 CADERNOS = VAULT / "Questoes" / "Cadernos"
 AULA = VAULT / "Questoes" / "Aula"
 PASTAS_NOTA = (VAULT / "MATERIAS",)  # RS arquivado (05/12/2026)
+# Inglês só fica de fora na régua FCC: a prova da RFB (FGV) cobra Língua Inglesa (desde 07/12/2026)
 FORA = re.compile(r"Legisla[cç][aã]o Tribut[aá]ria Estadual|Goi[aá]s|\(GO\)|Mato Grosso|\(MT\)|Realidade|"
-                  r"Geografia|Hist[oó]ria|Ingl[eê]s|Auditoria fiscal \(MT\)", re.I)
+                  r"Geografia|Hist[oó]ria|Auditoria fiscal \(MT\)" + (r"|Ingl[eê]s" if BANCA_ALVO == "FCC" else ""), re.I)
 RE_LINK = re.compile(r"\[\[([^\]|#]+)#([^\]|]+)(?:\|[^\]]*)?\]\]")
 TAM = (("curta", 600), ("média", 1400), ("grande", 10 ** 9))
 MISTURA = {"curta": 0.30, "média": 0.45, "grande": 0.25}
@@ -65,14 +69,15 @@ def nota_path(nome):
     return _notas[nome]
 
 
-_pesos = {}
+_pontos = {}
 
 
-def peso(nota):
-    if nota not in _pesos:
-        m = re.search(r"^peso:\s*(\d+)", nfc(nota_path(nota).read_text(encoding="utf-8"))[:2000], re.M)
-        _pesos[nota] = int(m.group(1)) if m else 2
-    return _pesos[nota]
+def pontos(nota):
+    """`pontos` do frontmatter: questões da nota na prova da banca-alvo (RFB: FGV 2023; hipótese até o edital)."""
+    if nota not in _pontos:
+        m = re.search(r"^pontos:\s*(\d+)", nfc(nota_path(nota).read_text(encoding="utf-8"))[:2000], re.M)
+        _pontos[nota] = int(m.group(1)) if m else 0
+    return _pontos[nota]
 
 
 def cobertas():
@@ -160,8 +165,9 @@ def logs_por_heading():
     return por
 
 
-def incidencia_fcc():
-    """`nota#heading` normalizado → nº de provas FCC que cobraram o heading (provas-recorrencia.py)."""
+def incidencia_banca():
+    """`nota#heading` normalizado → nº de provas das bancas do banco (alvo e apoio) que cobraram o heading
+    (provas-recorrencia.py)."""
     try:
         spec = importlib.util.spec_from_file_location("provas_recorrencia", Path(__file__).parent / "provas-recorrencia.py")
         pr = importlib.util.module_from_spec(spec)
@@ -177,7 +183,7 @@ def incidencia_fcc():
 
 def pesar(banco):
     """prioridade (seção 4 do protocolo) e fonte/cota (seção 3) em cada questão."""
-    logs, inc, hoje = logs_por_heading(), incidencia_fcc(), date.today()
+    logs, inc, hoje = logs_por_heading(), incidencia_banca(), date.today()
     for q in banco:
         hk = norm(f"{q['nota']}#{q['heading']}")
         regs = logs.get(hk, [])
@@ -189,7 +195,7 @@ def pesar(banco):
         p *= 0.7 if acertou_14d else 1.0
         q["prioridade"] = p
         # uma categoria só por questão, na ordem da seção 1: fila/erros (heading que o Pedro errou) ->
-        # prova FCC fiscal -> TEC FCC fiscal -> TEC outros cargos
+        # prova fiscal (FGV ou FCC) -> TEC fiscal -> TEC outros cargos
         if errou:
             q["cat"] = "fila"
         elif q["fonte"] == "prova" and q["fiscal"]:
@@ -257,27 +263,64 @@ def ler_tec():
     return out
 
 
-# Formato CE 2026 (a "aposta de trabalho" de SEFAZ RS/SEFAZ RS.md, seção 2): questões por matéria em 160.
-FORMATO = {
-    "Legislação Tributária": (20, ["P2 - Legislação Tributária Estadual (RS)"]),
-    "Direito Tributário": (20, ["P2 - Direito Tributário", "P2 - Reforma Tributária"]),
-    "Cont. Avançada e Custos": (20, ["P2 - Contabilidade Avançada e de Custos"]),
-    "Fluência de Dados": (10, ["P2 - Fluência de Dados BD", "P2 - Fluência de Dados CD", "P2 - Fluência de Dados SGE",
-                               "P2 - Fluência de Dados SGE-C", "P2 - Tecnologia da Informação"]),
-    "Finanças Públicas": (10, ["P2 - Finanças Públicas"]),
-    "Língua Portuguesa": (10, ["P1 - Língua Portuguesa"]),
-    "MF/Estat./RL": (12, ["P2 - Matemática Financeira", "P1 - Estatística", "P2 - Estatística Aplicada",
-                          "P1 - Raciocínio Lógico"]),
-    "Adm. Pública": (10, ["P1 - Administração Geral", "P1 - Administração e Governança Pública"]),
-    "Economia": (10, ["P1 - Macro Economia", "P1 - Micro e Finanças Públicas"]),
-    "Direito": (12, ["P1 - Direito Constitucional", "P1 - Direito Administrativo", "P1 - Direito Civil",
-                     "P1 - Penal", "P1 - Direito Empresarial"]),
-    "Dir. Financeiro": (8, ["P1 - Direito Financeiro"]),
-    "Cont. Geral e Pública": (10, ["P1 - Contabilidade Geral", "P2 - CASP"]),
-    "Auditoria": (8, ["P1 - Auditoria"]),
+# Formatos por banca (desde 07/12/2026): questões por grupo na prova e as notas de MATERIAS/ de cada grupo.
+# Nota fora do formato (Civil, Empresarial, Penal, Dir. Financeiro, Mat. Financeira na RFB) entra com peso 1:
+# decisão do Pedro em 07/12/2026, ficam ativas no simulado.
+FORMATOS = {
+    # Prova da RFB de 2023 (FGV), matriz de RFB/RFB.md (seção 2); Módulo I de manhã (80), II de tarde (60).
+    "FGV": {
+        "Língua Portuguesa": (10, ["P1 - Língua Portuguesa"]),
+        "Língua Inglesa": (8, ["P1 - Língua Inglesa"]),
+        "Raciocínio Lógico-Matemático": (8, ["P1 - Raciocínio Lógico"]),
+        "Estatística": (6, ["P1 - Estatística", "P2 - Estatística Aplicada"]),
+        "Economia e Finanças Públicas": (6, ["P1 - Micro e Finanças Públicas", "P1 - Macro Economia",
+                                             "P2 - Finanças Públicas"]),
+        "Administração Geral": (8, ["P1 - Administração Geral"]),
+        "Administração Pública": (8, ["P1 - Administração e Governança Pública"]),
+        "Auditoria": (8, ["P1 - Auditoria"]),
+        "Contabilidade Geral e Pública": (8, ["P1 - Contabilidade Geral", "P2 - CASP",
+                                              "P2 - Contabilidade Avançada e de Custos"]),
+        "Fluência de Dados": (10, ["P2 - Tecnologia da Informação", "P2 - Fluência de Dados BD",
+                                   "P2 - Fluência de Dados CD", "P2 - Fluência de Dados SGE",
+                                   "P2 - Fluência de Dados SGE-C"]),
+        "Direito Administrativo": (8, ["P1 - Direito Administrativo"]),
+        "Direito Constitucional": (8, ["P1 - Direito Constitucional"]),
+        "Direito Previdenciário": (8, ["P2 - Direito Previdenciário"]),
+        "Direito Tributário": (10, ["P2 - Direito Tributário", "P2 - Reforma Tributária"]),
+        "Legislação Tributária": (8, ["P2 - Legislação Tributária Federal"]),
+        "Comércio Internacional": (8, ["P2 - Comércio Internacional"]),
+        "Legislação Aduaneira": (10, ["P2 - Legislação Aduaneira"]),
+    },
+    # Formato CE 2026 (a "aposta de trabalho" do RS, Detalhes/SEFAZ RS/SEFAZ RS.md, seção 2): questões em 160.
+    "FCC": {
+        "Legislação Tributária": (20, ["P2 - Legislação Tributária Estadual (RS)"]),
+        "Direito Tributário": (20, ["P2 - Direito Tributário", "P2 - Reforma Tributária"]),
+        "Cont. Avançada e Custos": (20, ["P2 - Contabilidade Avançada e de Custos"]),
+        "Fluência de Dados": (10, ["P2 - Fluência de Dados BD", "P2 - Fluência de Dados CD", "P2 - Fluência de Dados SGE",
+                                   "P2 - Fluência de Dados SGE-C", "P2 - Tecnologia da Informação"]),
+        "Finanças Públicas": (10, ["P2 - Finanças Públicas"]),
+        "Língua Portuguesa": (10, ["P1 - Língua Portuguesa"]),
+        "MF/Estat./RL": (12, ["P2 - Matemática Financeira", "P1 - Estatística", "P2 - Estatística Aplicada",
+                              "P1 - Raciocínio Lógico"]),
+        "Adm. Pública": (10, ["P1 - Administração Geral", "P1 - Administração e Governança Pública"]),
+        "Economia": (10, ["P1 - Macro Economia", "P1 - Micro e Finanças Públicas"]),
+        "Direito": (12, ["P1 - Direito Constitucional", "P1 - Direito Administrativo", "P1 - Direito Civil",
+                         "P1 - Penal", "P1 - Direito Empresarial"]),
+        "Dir. Financeiro": (8, ["P1 - Direito Financeiro"]),
+        "Cont. Geral e Pública": (10, ["P1 - Contabilidade Geral", "P2 - CASP"]),
+        "Auditoria": (8, ["P1 - Auditoria"]),
+    },
 }
-ESPECIFICO = ("Legislação Tributária", "Direito Tributário", "Cont. Avançada e Custos", "Fluência de Dados",
-              "Finanças Públicas")
+# Módulo II = tarde da RFB (FGV) ou bloco específico do CE (FCC); Módulo I = o resto do formato.
+MODULO_2 = {
+    "FGV": ("Direito Administrativo", "Direito Constitucional", "Direito Previdenciário", "Direito Tributário",
+            "Legislação Tributária", "Comércio Internacional", "Legislação Aduaneira"),
+    "FCC": ("Legislação Tributária", "Direito Tributário", "Cont. Avançada e Custos", "Fluência de Dados",
+            "Finanças Públicas"),
+}
+REGUA = BANCA_ALVO if BANCA_ALVO in FORMATOS else "FCC"
+FORMATO = FORMATOS[REGUA]
+MODULOS = {"2": MODULO_2[REGUA], "1": tuple(g for g in FORMATO if g not in MODULO_2[REGUA])}
 GRUPO = {nfc(n): g for g, (_, ns) in FORMATO.items() for n in ns}
 
 
@@ -368,12 +411,13 @@ def achar(livres, t, hs, restante):
 
 
 def cotas_fonte(n):
-    """Seção 3 do protocolo. O banco do simulado só tem FCC, então 'outras bancas' (5%) vai para o TEC fiscal."""
+    """Seção 3 do protocolo. O banco do simulado só tem as bancas do banco (alvo e apoio), então 'outras bancas'
+    (5%) vai para o TEC fiscal."""
     fila, prova, outros = int(n * 0.15), round(n * 0.30), round(n * 0.15)
     return {"fila": fila, "prova": prova, "tec_outros": outros, "tec_fiscal": n - fila - prova - outros}
 
 
-ROTULO = {"prova": "prova FCC fiscal", "tec_fiscal": "TEC FCC fiscal", "tec_outros": "TEC outros cargos",
+ROTULO = {"prova": "prova fiscal", "tec_fiscal": "TEC fiscal", "tec_outros": "TEC outros cargos",
           "fila": "fila/erros"}
 
 
@@ -388,7 +432,8 @@ def main():
     ap.add_argument("--materias")
     ap.add_argument("--semente", default="0")
     ap.add_argument("--incluir-cobertas", action="store_true")
-    ap.add_argument("--especifico", action="store_true", help="só o bloco específico do formato CE")
+    ap.add_argument("--modulo", choices=("1", "2"), help="só um módulo do formato (FGV: manhã 1, tarde 2)")
+    ap.add_argument("--especifico", action="store_true", help="o mesmo que --modulo 2")
     ap.add_argument("--sem-pesos", action="store_true",
                     help="comportamento antigo: não cobertas, depois provas antes do TEC (sem prioridade nem cotas por fonte)")
     a = ap.parse_args()
@@ -399,8 +444,9 @@ def main():
     if not a.sem_pesos:
         pesar(banco)
     filtro = [x.strip() for x in a.materias.split(",")] if a.materias else None
-    if a.especifico:
-        filtro = [n for g in ESPECIFICO for n in FORMATO[g][1]]
+    modulo = "2" if a.especifico else a.modulo
+    if modulo:
+        filtro = [n for g in MODULOS[modulo] for n in FORMATO[g][1]]
     if a.resumo or not a.sortear:
         linhas = {}
         for q in banco:
@@ -408,12 +454,14 @@ def main():
             r[q["fonte"]] += 1
             r[q["tam"]] += 1
             r["livres"] += not q["coberta"]
-        print("| Nota | peso | provas | TEC | curta | média | grande | não cobertas |")
-        print("| --- | --- | --- | --- | --- | --- | --- | --- |")
-        for k in sorted(linhas, key=lambda x: (-peso(x), x)):
+        print(f"Formato: {REGUA} · " + " · ".join(f"{g} {q}" for g, (q, _) in FORMATO.items()))
+        print("| Nota | grupo | pontos | provas | TEC | curta | média | grande | não cobertas |")
+        print("| --- | --- | --- | --- | --- | --- | --- | --- | --- |")
+        for k in sorted(linhas, key=lambda x: (GRUPO.get(x) is None, -pontos(x), x)):
             r = linhas[k]
-            print(f"| {k} | {peso(k)} | {r['prova']} | {r['TEC']} | {r['curta']} | {r['média']} | {r['grande']} | {r['livres']} |")
-        print(f"\nTotal: {len(banco)} questões ({sum(q['fonte'] == 'prova' for q in banco)} de provas FCC, "
+            print(f"| {k} | {GRUPO.get(k, 'fora do formato')} | {pontos(k)} | {r['prova']} | {r['TEC']} | {r['curta']} | {r['média']} | {r['grande']} | {r['livres']} |")
+        print(f"\nTotal: {len(banco)} questões ({sum(q['fonte'] == 'prova' for q in banco)} de provas "
+              f"({sum(q['chave'].startswith(BANCA_ALVO) and q['fonte'] == 'prova' for q in banco)} {BANCA_ALVO}), "
               f"{sum(q['fonte'] == 'TEC' for q in banco)} do TEC), {sum(not q['coberta'] for q in banco)} não cobertas.")
         if not a.sortear:
             return
