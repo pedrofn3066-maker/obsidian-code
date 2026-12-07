@@ -1461,6 +1461,127 @@ status: esqueleto
 
 - **Ponte:** os benefícios que não integram (§ 9º, "a") e as férias indenizadas (§ 9º, "d") virão no lote C · a contribuição patronal sobre a remuneração em [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]].
 
+### Parcelas que não integram (I): benefícios, aeronauta, alimentação do PAT, férias indenizadas e indenizações da rescisão (Lei 8.212/1991, art. 28, § 9º, "a" a "e")
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **O rol é fechado:** o § 9º diz "**exclusivamente**". O RPS repete a lista no `art. 214, § 9º`. A ideia comum às alíneas é que a verba **indeniza** (repara um dano) ou **ressarce** (devolve um gasto feito no interesse do empregador) (`só pelo PDF`, p. 36).
+- **"a" — Benefícios da previdência social, nos termos e limites legais, salvo o salário-maternidade:** aposentadoria e pensão do RGPS não sofrem contribuição (`CF, art. 195, II`). No **RPPS** é diferente: os proventos contribuem no que passam do teto do RGPS (`só pelo PDF`, questão Cespe TCE-RO 2013). Sobre o salário-maternidade (cota patronal afastada pelo Tema 72/STF), ver o lote B.
+- **"b" — Aeronauta:** a **ajuda de custo** e o **adicional mensal** da Lei 5.929/1973 não integram. Pelo PDF (`só pelo PDF`): a ajuda de custo é devida na transferência **permanente** (mais de 120 dias), de no mínimo 4 salários; o adicional, na **provisória** (até 120 dias), de no mínimo 25%.
+- **"c" — Alimentação in natura do PAT** (programa aprovado pelo Ministério do Trabalho, `Lei 6.321/1976`): não integra.
+  - **Fornecida in natura fora do PAT:** o PDF diz que também não integra (jurisprudência do STJ e Parecer PGFN 2.117/2011, `só pelo PDF`).
+  - **Paga em dinheiro:** <mark>integra</mark>. TNU, Súmula 67 (`citada no PDF`). Fora do PDF: o STJ fixou no **Tema 1.164** (REsp 1.995.437/CE, repetitivo) que incide a contribuição **a cargo do empregador** sobre o auxílio-alimentação pago **em pecúnia**.
+  - A CLT, desde a Lei 13.467/2017, também tira da remuneração o auxílio-alimentação, mas **vedado o pagamento em dinheiro** (`CLT, art. 457, § 2º`).
+- **"d" — Férias indenizadas e seu terço, inclusive a dobra do art. 137 da CLT:** não integram. São as férias **vencidas ou proporcionais** pagas na rescisão (as proporcionais são devidas salvo justa causa, Súmulas 171 e 261/TST, `citadas no PDF`) e a **dobra** das férias concedidas fora do período concessivo.
+- **"e" — Indenizações e verbas eventuais (itens 1 a 9):**
+
+| Item | Verba | Observação |
+| --- | --- | --- |
+| 1 | indenização do `ADCT, art. 10, I` | a multa de **40%** do FGTS na dispensa sem justa causa (20% na culpa recíproca ou força maior, `só pelo PDF`) |
+| 2 | indenização por tempo de serviço **anterior a 5/10/1988** do não optante pelo FGTS | |
+| 3 | indenização do `CLT, art. 479` | dispensa sem justa causa no contrato **a prazo**: metade do que receberia até o termo |
+| 4 | indenização do `Lei 5.889/1973, art. 14` | **safrista** ao fim normal do contrato: 1/12 do salário por mês ou fração acima de 14 dias |
+| 5 | **incentivo à demissão** (PDV) | |
+| 6 | **abono de férias** (`CLT, arts. 143 e 144`) | a conversão de 1/3 das férias em dinheiro |
+| 7 | **ganhos eventuais** e **abonos expressamente desvinculados do salário** | a palavra-chave é **eventual** |
+| 8 | **licença-prêmio indenizada** | |
+| 9 | indenização do `Lei 7.238/1984, art. 9º` | dispensa sem justa causa nos **30 dias antes da data-base**: um salário mensal |
+
+> [!quote]- Texto literal: Lei 8.212/1991, art. 28, § 9º, caput e alíneas "a" a "e" (Planalto, vigente)
+> § 9º Não integram o salário-de-contribuição para os fins desta Lei, exclusivamente: (Redação dada pela Lei nº 9.528, de 10.12.97)
+> a) os benefícios da previdência social, nos termos e limites legais, salvo o salário-maternidade; (Redação dada pela Lei nº 9.528, de 10.12.97).
+> b) as ajudas de custo e o adicional mensal recebidos pelo aeronauta nos termos da Lei nº 5.929, de 30 de outubro de 1973;
+> c) a parcela "in natura" recebida de acordo com os programas de alimentação aprovados pelo Ministério do Trabalho e da Previdência Social, nos termos da Lei nº 6.321, de 14 de abril de 1976;
+> d) as importâncias recebidas a título de férias indenizadas e respectivo adicional constitucional, inclusive o valor correspondente à dobra da remuneração de férias de que trata o art. 137 da Consolidação das Leis do Trabalho-CLT; (Redação dada pela Lei nº 9.528, de 10.12.97).
+> e) as importâncias: (Redação dada pela Lei nº 9.528, de 1997)
+> 1. previstas no inciso I do art. 10 do Ato das Disposições Constitucionais Transitórias; (Incluído pela Lei nº 9.528, de 1997)
+> 2. relativas à indenização por tempo de serviço, anterior a 5 de outubro de 1988, do empregado não optante pelo Fundo de Garantia do Tempo de Serviço-FGTS; (Incluído pela Lei nº 9.528, de 1997)
+> 3. recebidas a título da indenização de que trata o art. 479 da CLT; (Incluído pela Lei nº 9.528, de 1997)
+> 4. recebidas a título da indenização de que trata o art. 14 da Lei nº 5.889, de 8 de junho de 1973; (Incluído pela Lei nº 9.528, de 1997)
+> 5. recebidas a título de incentivo à demissão; (Incluído pela Lei nº 9.528, de 1997)
+> 6. recebidas a título de abono de férias na forma dos arts. 143 e 144 da CLT; (Incluído pela Lei nº 9.711, de 1998).
+> 7. recebidas a título de ganhos eventuais e os abonos expressamente desvinculados do salário; (Incluído pela Lei nº 9.711, de 1998).
+> 8. recebidas a título de licença-prêmio indenizada; (Incluído pela Lei nº 9.711, de 1998).
+> 9. recebidas a título da indenização de que trata o art. 9 da Lei n 7.238, de 29 de outubro de 1984; (Incluído pela Lei nº 9.711, de 1998).
+
+> [!tip]- Lupa didática — "indenizada" é a palavra que salva
+> **Ideia em uma frase:** nas férias e na licença-prêmio, o adjetivo decide. **Gozada** integra; **indenizada** não.
+>
+> | Verba | Integra? |
+> | --- | --- |
+> | férias gozadas e o terço delas | sim (lote B; Tema 985) |
+> | férias indenizadas, o terço delas e a dobra | **não** ("d") |
+> | abono de férias (venda de 1/3) | **não** ("e", 6) |
+> | licença-prêmio gozada | sim (é remuneração do afastamento) |
+> | licença-prêmio indenizada | **não** ("e", 8) |
+> | alimentação in natura (PAT) | **não** ("c") |
+> | auxílio-alimentação em dinheiro | **sim** (TNU 67; STJ, Tema 1.164) |
+>
+> **Erro clássico (`só pelo PDF`, p. 41–42):** "integram o salário de contribuição as férias, **ainda que indenizadas**". O "ainda que indenizadas" torna o item errado.
+
+- **Ponte:** a outra metade dos pares (férias gozadas, terço, aviso prévio) em [[P2 - Direito Previdenciário#Afastamentos e verbas pagas sem trabalho: férias gozadas e terço, 13º, salário-maternidade e paternidade, repouso, licenças e aviso prévio (Lei 8.212/1991, art. 28, §§ 2º e 7º; RPS, art. 214, §§ 4º, 6º e 7º; Súmula 688/STF; Temas 72 e 985/STF)]].
+
+### Parcelas que não integram (II): vale-transporte, ajuda de custo da mudança, diárias, bolsa de estágio, PLR e abono do PIS/PASEP (Lei 8.212/1991, art. 28, § 9º, "f" a "l"; Leis 7.418/1985 e 10.101/2000)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **"f" — Vale-transporte, na forma da legislação própria:** na parte do empregador, ele **não tem natureza salarial**, não é base de contribuição previdenciária nem de FGTS e não é rendimento tributável (`Lei 7.418/1985, art. 2º`). O empregador custeia o que **passar de 6% do salário básico** do trabalhador (`art. 4º, parágrafo único`).
+  - **Pago em dinheiro:** também <mark>não integra</mark>. O STF e o STJ afastaram a incidência; a PGFN dispensou recorrer (Parecer 2.120/2011) e a Súmula nº 60, de 8/12/2011, diz que não incide (`citados no PDF`).
+  - **Descumprida a lei do vale-transporte** (por exemplo, sem o desconto de 6%), o PDF diz que a verba integra (`só pelo PDF`).
+  - ⚠️ O PDF cita como regulamento o **Decreto 95.247/1987**, que foi substituído pelo Decreto 10.854/2021 (`não conferido no Planalto`).
+- **"g" — Ajuda de custo da mudança:** não integra se for **em parcela única** e **exclusivamente** pela mudança de local de trabalho, na forma do `CLT, art. 470` (as despesas da transferência correm por conta do empregador). Pelo PDF, se paga em duas ou mais parcelas, todas integram (`só pelo PDF`). Não confundir com o **adicional de transferência** de 25%, que integra (lote B).
+- **"h" — Diárias para viagem:** <mark>não integram, qualquer que seja o valor</mark>, desde a **Lei 13.467/2017**. Antes, só não integravam até **50% da remuneração mensal**; acima disso, integravam pelo total (o antigo § 8º, "a", hoje revogado). O reembolso de despesas de viagem, com comprovantes, também não integra.
+- **"i" — Bolsa do estagiário paga nos termos da lei:** não integra, porque o estagiário regular não é segurado obrigatório (pode filiar-se como **facultativo**). Estágio **em desacordo com a lei** vira vínculo de **empregado**, e a bolsa integra.
+  - ⚠️ A alínea ainda cita a **Lei 6.494/1977**, revogada pela **Lei 11.788/2008**, que é a lei do estágio hoje (`só pelo PDF`).
+- **"j" — PLR paga ou creditada de acordo com lei específica:** não integra se seguir a **Lei 10.101/2000**. A PLR não substitui nem complementa a remuneração, não é base de encargo trabalhista e <mark>não se lhe aplica o princípio da habitualidade</mark> (`art. 3º, caput`).
+  - **Negociação (`art. 2º`):** por **comissão paritária**, com um representante do sindicato, ou por convenção ou acordo coletivo. O instrumento deve ter regras claras e objetivas e fica arquivado no sindicato dos trabalhadores.
+  - **Periodicidade (`art. 3º, § 2º`):** <mark>no máximo 2 pagamentos por ano civil</mark>, com intervalo **mínimo de 1 trimestre civil**.
+  - **Fora do PDF (Lei 14.020/2020):**
+    - descumprida a periodicidade, só ficam **inválidos os pagamentos em desacordo**: o terceiro em diante no ano e o feito em menos de um trimestre do anterior (`art. 2º, §§ 8º e 9º`);
+    - as regras contam como previamente estabelecidas se o instrumento for assinado **antes da antecipação** ou **pelo menos 90 dias antes** do pagamento único ou final (`art. 2º, § 7º`).
+  - **STF (RE 505.597 AgR, `citado no PDF`):** a não incidência depende da lei que regula a PLR; antes dela, incidia.
+- **"l" — Abono do PIS/PASEP:** não integra; além de estar no rol, não é pago pelo empregador. ⚠️ **Fora do PDF:** o PDF transcreve o `CF, art. 239, § 3º` na redação antiga ("até dois salários mínimos"). Desde a **EC 135/2024**, o limite é de 2 salários mínimos do ano-base de 2025, corrigido pelo **INPC** a partir de 2026, e não pode ficar abaixo de **1,5 salário mínimo** (`§ 3º-A`).
+
+> [!quote]- Texto literal: Lei 8.212/1991, art. 28, § 9º, "f" a "l"; Lei 7.418/1985, arts. 2º e 4º, parágrafo único; Lei 10.101/2000, art. 2º, §§ 8º e 9º, e art. 3º, caput e § 2º (Planalto, vigente)
+> **Lei 8.212/1991, art. 28, § 9º**
+> f) a parcela recebida a título de vale-transporte, na forma da legislação própria;
+> g) a ajuda de custo, em parcela única, recebida exclusivamente em decorrência de mudança de local de trabalho do empregado, na forma do art. 470 da CLT; (Redação dada pela Lei nº 9.528, de 10.12.97).
+> h) as diárias para viagens; (Redação dada pela Lei nº 13.467, de 2017)
+> i) a importância recebida a título de bolsa de complementação educacional de estagiário, quando paga nos termos da Lei nº 6.494, de 7 de dezembro de 1977;
+> j) a participação nos lucros ou resultados da empresa, quando paga ou creditada de acordo com lei específica;
+> l) o abono do Programa de Integração Social-PIS e do Programa de Assistência ao Servidor Público-PASEP; (Incluída pela Lei nº 9.528, de 10.12.97)
+>
+> **Lei 7.418/1985**
+> Art. 2º - O Vale-Transporte, concedido nas condições e limites definidos, nesta Lei, no que se refere à contribuição do empregador: (Renumerado do art . 3º, pela Lei 7.619, de 30.9.1987)
+> a) não tem natureza salarial, nem se incorpora à remuneração para quaisquer efeitos;
+> b) não constitui base de incidência de contribuição previdenciária ou de Fundo de Garantia por Tempo de Serviço;
+> c) não se configura como rendimento tributável do trabalhador.
+> (...)
+> Art. 4º (...) Parágrafo único - O empregador participará dos gastos de deslocamento do trabalhador com a ajuda de custo equivalente à parcela que exceder a 6% (seis por cento) de seu salário básico.
+>
+> **Lei 10.101/2000**
+> Art. 2º (...)
+> § 8º A inobservância à periodicidade estabelecida no § 2º do art. 3º desta Lei invalida exclusivamente os pagamentos feitos em desacordo com a norma, assim entendidos: (Incluído pela Lei nº 14.020, de 2020)
+> I - os pagamentos excedentes ao segundo, feitos a um mesmo empregado, no mesmo ano civil; e (Incluído pela Lei nº 14.020, de 2020)
+> II - os pagamentos efetuados a um mesmo empregado, em periodicidade inferior a 1 (um) trimestre civil do pagamento anterior. (Incluído pela Lei nº 14.020, de 2020)
+> § 9º Na hipótese do inciso II do § 8º deste artigo, mantém-se a validade dos demais pagamentos. (Incluído pela Lei nº 14.020, de 2020)
+> Art. 3o A participação de que trata o art. 2o não substitui ou complementa a remuneração devida a qualquer empregado, nem constitui base de incidência de qualquer encargo trabalhista, não se lhe aplicando o princípio da habitualidade.
+> (...)
+> § 2o É vedado o pagamento de qualquer antecipação ou distribuição de valores a título de participação nos lucros ou resultados da empresa em mais de 2 (duas) vezes no mesmo ano civil e em periodicidade inferior a 1 (um) trimestre civil. (Redação dada pela Lei nº 12.832, de 2013) (Produção de efeito)
+
+> [!tip]- Lupa didática — a condição que a banca tira do enunciado
+> **Ideia em uma frase:** quase toda alínea daqui vem com uma **condição**; a banca a remove ou a troca, e o item fica errado.
+>
+> | Alínea | Condição da lei | Troca que a banca faz |
+> | --- | --- | --- |
+> | "f" vale-transporte | na forma da legislação própria | "pago em dinheiro integra" (errado, pela jurisprudência) |
+> | "g" ajuda de custo | **parcela única** e **exclusivamente** pela mudança | "mensal", "em parcelas" |
+> | "h" diárias | nenhuma, desde 2017 | "até 50% da remuneração" (regra antiga) |
+> | "i" bolsa de estágio | estágio **nos termos da lei** | estágio irregular continua fora (errado: vira empregado) |
+> | "j" PLR | **de acordo com a lei específica** | "PLR nunca integra"; "mensal"; "só para avulsos" |
+>
+> **Ligação com a AFRFB 2023 (Q21):** a alternativa E dizia que a lei "não permite a exclusão dos pagamentos de lucros e resultados, salvo para trabalhadores avulsos". Errado: a PLR paga conforme a Lei 10.101 fica fora para todos.
+
+- **Ponte:** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q21]] · o adicional de transferência, que integra, em [[P2 - Direito Previdenciário#Parcelas que integram: regra geral, salário, utilidades, gorjetas, comissões, gratificações e adicionais (Lei 8.212/1991, art. 28, I, e art. 12, § 4º; CLT, arts. 457, 458 e 469, § 3º)]] · o estagiário como facultativo em [[P2 - Direito Previdenciário#Segurado facultativo: quem pode filiar-se, vedação do participante de RPPS e contribuição no afastamento (RPS, art. 11, §§ 1º, 2º e 5º)]].
+
 ## Arrecadação e recolhimento das contribuições
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 - Ficha RFB/FGV (`fichado`): [[07 - Arrecadação, Recolhimento, Retenção de 11% e Responsabilidade Solidária]]
