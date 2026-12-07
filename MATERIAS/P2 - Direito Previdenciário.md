@@ -316,7 +316,219 @@ status: esqueleto
 
 ## Regime Geral de Previdência Social
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
-- Ficha RFB/FGV (`nao-lido`): [[03 - Regime Geral de Previdência Social (RGPS) e CNPS]]
+- Ficha RFB/FGV (`fichado`): [[03 - Regime Geral de Previdência Social (RGPS) e CNPS]]
+
+### Regimes previdenciários: RGPS, RPPS e previdência complementar, repartição × capitalização, dupla filiação e beneficiários (CF, arts. 40, 149, § 1º, 201 e 202; Lei 8.213/1991, arts. 1º, 2º e 12; LC 108 e 109/2001; Lei 11.457/2007, art. 2º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Três regimes (CF, arts. 40, 201 e 202):**
+
+| | RGPS | RPPS | Previdência complementar |
+| --- | --- | --- | --- |
+| Base | CF, art. 201; Leis 8.212 e 8.213/1991 | CF, art. 40 | CF, art. 202 (privada) e art. 40, §§ 14 a 16 (servidor); LC 108 e 109/2001 |
+| Filiação | <mark>obrigatória</mark> | <mark>obrigatória</mark> | <mark>facultativa</mark> |
+| Quem | quem exerce atividade remunerada não amparada por RPPS | servidor titular de **cargo efetivo** | quem quiser aderir |
+| Caráter | contributivo, equilíbrio financeiro e atuarial | **contributivo e solidário**: contribuem o ente, os ativos, os aposentados e os pensionistas | **reservas** que garantam o benefício contratado; **autônomo** em relação ao RGPS |
+| Financiamento (`só pelo PDF`, p. 4) | repartição simples | repartição simples | capitalização |
+| Quantos | **um só** para o país | um por ente; <mark>vedada a criação de novos</mark> desde a EC 103/2019 (art. 40, § 22) | entidades **fechadas** ou **abertas** |
+
+- **Repartição × capitalização (`só pelo PDF`, p. 4):**
+  - **Repartição simples:** fundo único; quem trabalha hoje paga o benefício de quem está aposentado (solidariedade entre gerações). Protege desde a filiação.
+  - **Capitalização:** cada um forma a própria reserva; o benefício depende do que foi acumulado e do rendimento, por isso não se sabe o valor de antemão.
+- **Quem fica no RPPS e quem vai para o RGPS:**
+  - Lei 8.213, art. 12: o servidor civil de **cargo efetivo** e o **militar** ficam fora do RGPS <mark>desde que amparados por RPPS</mark>.
+  - CF, art. 40, § 13: vão para o RGPS quem ocupa **exclusivamente cargo em comissão**, outro **cargo temporário** (inclusive **mandato eletivo**) ou **emprego público**.
+  - Município **sem RPPS**: seus servidores efetivos ficam no RGPS, e o município não pode mais criar o próprio regime (art. 40, § 22).
+  - ⚠️ **Redação confusa do PDF (p. 9):** o PDF lista militares, magistrados, membros do MP e de Tribunais de Contas e servidores efetivos e diz que "apenas os ocupantes de cargo efetivo" podem ter RPPS. Magistrados e membros do MP e dos TCs ocupam **cargos vitalícios** e estão no RPPS; quem vai para o RGPS são os do art. 40, § 13.
+- **Dupla filiação (Lei 8.213, art. 12, § 1º):** o servidor com RPPS que **também** exerce atividade do RGPS (ex.: AFRFB que dá aula em faculdade particular) torna-se <mark>segurado obrigatório</mark> do RGPS nessa atividade: contribui para os dois e pode se aposentar pelos dois.
+  - Ponte: participante de RPPS **não** pode entrar no RGPS como **facultativo** (CF, art. 201, § 5º), [[P2 - Direito Previdenciário#Segurado facultativo: quem pode filiar-se, vedação do participante de RPPS e contribuição no afastamento (RPS, art. 11, §§ 1º, 2º e 5º)]].
+- **Acumulação de aposentadorias:** no RGPS é vedado receber **mais de uma aposentadoria**, salvo direito adquirido (Lei 8.213, art. 124, II); no RPPS também, <mark>ressalvados os cargos acumuláveis</mark> (CF, art. 40, § 6º).
+- **Previdência complementar:**
+  - Não exclui a filiação obrigatória ao regime básico (`só pelo PDF`, p. 10).
+  - **LC 109/2001:** regras gerais do regime (art. 202, caput).
+  - **LC 108/2001:** relação entre os entes públicos e suas estatais, como **patrocinadores**, e as **entidades fechadas** (art. 202, §§ 3º a 6º).
+  - **Do servidor (CF, art. 40, §§ 14 a 16):** instituída por lei de **iniciativa do Executivo** de cada ente; limita a aposentadoria e a pensão do RPPS ao **teto do RGPS**; plano **só de contribuição definida**, em entidade **fechada ou aberta**. Para quem entrou antes da instituição, só com <mark>prévia e expressa opção</mark>.
+- **Quem cuida do quê no RGPS:**
+  - **RFB** (Lei 11.457/2007, art. 2º): planejar, executar, acompanhar e avaliar a **tributação, fiscalização, arrecadação, cobrança e recolhimento** das contribuições do art. 11, parágrafo único, "a", "b" e "c", da Lei 8.212 (empresas, empregadores domésticos e trabalhadores) e das **substitutivas**. Presta contas **anualmente ao CNPS** (§ 2º).
+  - **INSS** (`só pelo PDF`, p. 5): reconhecer os direitos dos beneficiários, ou seja, conceder e manter benefícios.
+  - ⚠️ O PDF ainda fala em "Secretaria Especial da Receita Federal do Brasil, do Ministério da Economia". Hoje a Lei 11.457, art. 1º, diz que a RFB é <mark>diretamente subordinada ao Ministro de Estado da Fazenda</mark>.
+- **Finalidade e princípios do RGPS (Lei 8.213, arts. 1º e 2º):**
+  - **Finalidade (art. 1º):** assegurar meios de manutenção por **incapacidade, desemprego involuntário, idade avançada, tempo de serviço, encargos familiares e prisão ou morte** de quem sustentava.
+  - **Princípios e objetivos (art. 2º):** repetem os da Seguridade (universalidade, uniformidade e equivalência, seletividade e distributividade, irredutibilidade) e acrescentam os seguintes.
+    - Cálculo com os **salários de contribuição corrigidos** (IV).
+    - Benefício que substitui a renda **nunca abaixo do salário mínimo** (VI).
+    - **Previdência complementar facultativa**, custeada por contribuição adicional (VII).
+    - Gestão **democrática e descentralizada**, com governo e comunidade (VIII), em nível **federal, estadual e municipal** (parágrafo único).
+- **Beneficiários (`só pelo PDF`, p. 5–7):** só **pessoa física** é beneficiária; a pessoa jurídica é contribuinte. Beneficiário é o **gênero**, e as espécies são **segurado** (obrigatório ou facultativo) e **dependente**. O dependente não contribui; tem direito aos **serviços** e a dois benefícios, **pensão por morte** e **auxílio-reclusão**.
+- **Pontes:** eventos cobertos e equilíbrio financeiro e atuarial (Q19 FGV 2023) em [[P2 - Direito Previdenciário#Tripé da Seguridade: Saúde, Assistência Social e Previdência Social (CF, arts. 196 a 204)]]; dependentes em [[P2 - Direito Previdenciário#Dependentes do RGPS: as três classes, equiparados a filho, dependência econômica e prova (Lei 8.213/1991, art. 16)]]; servidor com RPPS em [[P2 - Direito Previdenciário#Situações especiais e trabalhadores excluídos do RGPS: dirigente sindical, aposentado que volta, várias atividades, reenquadramento pela fiscalização, cônjuges e servidor com RPPS (Lei 8.212/1991, art. 12, §§ 2º, 4º e 5º; Lei 8.213/1991, art. 12; RPS, arts. 9º, § 27, 10 e 229, § 2º)]].
+
+> [!tip]- Lupa didática — "obrigatório nos dois, facultativo em nenhum"
+> 1. Servidor efetivo com RPPS que **trabalha** também na iniciativa privada: <mark>obrigatório</mark> no RGPS por essa atividade (Lei 8.213, art. 12, § 1º).
+> 2. Servidor efetivo com RPPS que **não trabalha** fora e quer contribuir ao RGPS por conta própria: **não pode**, porque é vedado o facultativo participante de RPPS (CF, art. 201, § 5º).
+> 3. Quer complementar a aposentadoria? Previdência **complementar**, que é facultativa e não substitui o regime básico.
+>
+> **Pegadinha:** "o servidor vinculado a RPPS pode filiar-se ao RGPS como facultativo para somar tempo" está **errado**.
+
+> [!quote]- Texto literal: CF/1988, arts. 40, caput, §§ 6º, 13, 14 a 16 e 22, 149, § 1º, e 202, caput; Lei 8.213/1991, arts. 1º, 2º, 12 e 124, II; LC 108/2001, art. 1º; LC 109/2001, arts. 1º e 2º; Lei 11.457/2007, arts. 1º e 2º, caput e § 2º (Planalto, vigente)
+> **CF/1988**
+> Art. 40. O regime próprio de previdência social dos servidores titulares de cargos efetivos terá caráter contributivo e solidário, mediante contribuição do respectivo ente federativo, de servidores ativos, de aposentados e de pensionistas, observados critérios que preservem o equilíbrio financeiro e atuarial. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+> (...)
+> § 6º Ressalvadas as aposentadorias decorrentes dos cargos acumuláveis na forma desta Constituição, é vedada a percepção de mais de uma aposentadoria à conta de regime próprio de previdência social, aplicando-se outras vedações, regras e condições para a acumulação de benefícios previdenciários estabelecidas no Regime Geral de Previdência Social. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+> (...)
+> § 13. Aplica-se ao agente público ocupante, exclusivamente, de cargo em comissão declarado em lei de livre nomeação e exoneração, de outro cargo temporário, inclusive mandato eletivo, ou de emprego público, o Regime Geral de Previdência Social. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+> § 14. A União, os Estados, o Distrito Federal e os Municípios instituirão, por lei de iniciativa do respectivo Poder Executivo, regime de previdência complementar para servidores públicos ocupantes de cargo efetivo, observado o limite máximo dos benefícios do Regime Geral de Previdência Social para o valor das aposentadorias e das pensões em regime próprio de previdência social, ressalvado o disposto no § 16. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+> § 15. O regime de previdência complementar de que trata o § 14 oferecerá plano de benefícios somente na modalidade contribuição definida, observará o disposto no art. 202 e será efetivado por intermédio de entidade fechada de previdência complementar ou de entidade aberta de previdência complementar. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+> § 16 - Somente mediante sua prévia e expressa opção, o disposto nos §§ 14 e 15 poderá ser aplicado ao servidor que tiver ingressado no serviço público até a data da publicação do ato de instituição do correspondente regime de previdência complementar. (Incluído pela Emenda Constitucional nº 20, de 15/12/98)
+> (...)
+> § 22. Vedada a instituição de novos regimes próprios de previdência social, lei complementar federal estabelecerá, para os que já existam, normas gerais de organização, de funcionamento e de responsabilidade em sua gestão, dispondo, entre outros aspectos, sobre: (Incluído pela Emenda Constitucional nº 103, de 2019)
+> I - requisitos para sua extinção e consequente migração para o Regime Geral de Previdência Social; (Incluído pela Emenda Constitucional nº 103, de 2019)
+> (...)
+> Art. 149. (...)
+> § 1º A União, os Estados, o Distrito Federal e os Municípios instituirão, por meio de lei, contribuições para custeio de regime próprio de previdência social, cobradas dos servidores ativos, dos aposentados e dos pensionistas, que poderão ter alíquotas progressivas de acordo com o valor da base de contribuição ou dos proventos de aposentadoria e de pensões. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+> (...)
+> Art. 202. O regime de previdência privada, de caráter complementar e organizado de forma autônoma em relação ao regime geral de previdência social, será facultativo, baseado na constituição de reservas que garantam o benefício contratado, e regulado por lei complementar. (Redação dada pela Emenda Constitucional nº 20, de 1998)
+>
+> **Lei 8.213/1991**
+> Art. 1º A Previdência Social, mediante contribuição, tem por fim assegurar aos seus beneficiários meios indispensáveis de manutenção, por motivo de incapacidade, desemprego involuntário, idade avançada, tempo de serviço, encargos familiares e prisão ou morte daqueles de quem dependiam economicamente.
+> Art. 2º A Previdência Social rege-se pelos seguintes princípios e objetivos:
+> I - universalidade de participação nos planos previdenciários;
+> II - uniformidade e equivalência dos benefícios e serviços às populações urbanas e rurais;
+> III - seletividade e distributividade na prestação dos benefícios;
+> IV - cálculo dos benefícios considerando-se os salários-de-contribuição corrigidos monetariamente;
+> V - irredutibilidade do valor dos benefícios de forma a preservar-lhes o poder aquisitivo;
+> VI - valor da renda mensal dos benefícios substitutos do salário-de-contribuição ou do rendimento do trabalho do segurado não inferior ao do salário mínimo;
+> VII - previdência complementar facultativa, custeada por contribuição adicional;
+> VIII - caráter democrático e descentralizado da gestão administrativa, com a participação do governo e da comunidade, em especial de trabalhadores em atividade, empregadores e aposentados.
+> Parágrafo único. A participação referida no inciso VIII deste artigo será efetivada a nível federal, estadual e municipal.
+> (...)
+> Art. 12. O servidor civil ocupante de cargo efetivo ou o militar da União, dos Estados, do Distrito Federal ou dos Municípios, bem como o das respectivas autarquias e fundações, são excluídos do Regime Geral de Previdência Social consubstanciado nesta Lei, desde que amparados por regime próprio de previdência social. (Redação dada pela Lei nº 9.876, de 26.11.99)
+> § 1o Caso o servidor ou o militar venham a exercer, concomitantemente, uma ou mais atividades abrangidas pelo Regime Geral de Previdência Social, tornar-se-ão segurados obrigatórios em relação a essas atividades. (Incluído pela Lei nº 9.876, de 26.11.99)
+> (...)
+> Art. 124. Salvo no caso de direito adquirido, não é permitido o recebimento conjunto dos seguintes benefícios da Previdência Social:
+> (...)
+> II - mais de uma aposentadoria; (Redação dada pela Lei nº 9.032, de 1995)
+>
+> **LC 108/2001**
+> Art. 1o A relação entre a União, os Estados, o Distrito Federal e os Municípios, inclusive suas autarquias, fundações, sociedades de economia mista e empresas controladas direta ou indiretamente, enquanto patrocinadores de entidades fechadas de previdência complementar, e suas respectivas entidades fechadas, a que se referem os §§ 3o, 4o, 5o e 6o do art. 202 da Constituição Federal, será disciplinada pelo disposto nesta Lei Complementar.
+>
+> **LC 109/2001**
+> Art. 1o O regime de previdência privada, de caráter complementar e organizado de forma autônoma em relação ao regime geral de previdência social, é facultativo, baseado na constituição de reservas que garantam o benefício, nos termos do caput do art. 202 da Constituição Federal, observado o disposto nesta Lei Complementar.
+> Art. 2o O regime de previdência complementar é operado por entidades de previdência complementar que têm por objetivo principal instituir e executar planos de benefícios de caráter previdenciário, na forma desta Lei Complementar.
+>
+> **Lei 11.457/2007**
+> Art. 1o A Secretaria da Receita Federal passa a denominar-se Secretaria da Receita Federal do Brasil, órgão essencial ao funcionamento do Estado, de caráter permanente, estruturado de forma hierárquica e diretamente subordinado ao Ministro de Estado da Fazenda e que tem por finalidade a administração tributária e aduaneira da União. (Redação dada pela lei nº 13.464, de 2017)
+> Art. 2o Além das competências atribuídas pela legislação vigente à Secretaria da Receita Federal, cabe à Secretaria da Receita Federal do Brasil planejar, executar, acompanhar e avaliar as atividades relativas a tributação, fiscalização, arrecadação, cobrança e recolhimento das contribuições sociais previstas nas alíneas a, b e c do parágrafo único do art. 11 da Lei no 8.212, de 24 de julho de 1991, e das contribuições instituídas a título de substituição. (Vide Decreto nº 6.103, de 2007).
+> (...)
+> § 2o Nos termos do art. 58 da Lei Complementar no 101, de 4 de maio de 2000, a Secretaria da Receita Federal do Brasil prestará contas anualmente ao Conselho Nacional de Previdência Social dos resultados da arrecadação das contribuições sociais destinadas ao financiamento do Regime Geral de Previdência Social e das compensações a elas referentes.
+
+### Conselho Nacional de Previdência Social (CNPS) e Conselhos de Previdência Social (CPS): composição, mandato, reuniões, competências e estabilidade (Lei 8.213/1991, arts. 3º a 6º; RPS, arts. 295 a 302)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **CNPS: o que é.** <mark>Órgão superior de deliberação colegiada</mark> (Lei 8.213, art. 3º). Concretiza a gestão quadripartite do art. 194, parágrafo único, VII, da CF.
+- **Composição, com 15 membros:**
+  - **6** representantes do **Governo Federal**.
+  - **9** da **sociedade civil**: **3** aposentados e pensionistas, **3** trabalhadores em atividade e **3** empregadores.
+- **Nomeação e mandato (§§ 1º e 2º):**
+  - Titulares e suplentes são **nomeados pelo Presidente da República**.
+  - Os titulares da **sociedade civil** têm mandato de <mark>2 anos</mark>, com <mark>uma única recondução imediata</mark>.
+  - Os representantes da sociedade civil são **indicados pelas centrais sindicais e confederações nacionais**.
+- **Reuniões:**
+  - **Ordinária:** <mark>uma vez por mês</mark>, convocada pelo Presidente; não pode ser adiada por mais de **15 dias** se a maioria dos conselheiros pedir (§ 3º).
+  - **Extraordinária:** convocada pelo Presidente ou a pedido de <mark>um terço</mark> dos membros (§ 4º).
+  - **Quórum (RPS, art. 299):** a reunião começa com **maioria absoluta** dos membros e delibera por **maioria simples** de votos.
+  - As decisões são publicadas no **Diário Oficial da União** (Lei, art. 4º, parágrafo único; RPS, art. 298).
+- **Proteção do representante dos trabalhadores em atividade:**
+  - As ausências ao trabalho são **abonadas** e contam como jornada (§ 6º).
+  - **Estabilidade** para titulares e suplentes, <mark>da nomeação até 1 ano após o fim do mandato</mark>. Só podem ser demitidos por **falta grave** comprovada em **processo judicial** (§ 7º).
+  - Vale só para os **trabalhadores em atividade**, não para aposentados nem empregadores.
+- **Competências (Lei 8.213, art. 4º, I a IX; o RPS, art. 296, acrescenta X e XI):**
+  - Estabelecer **diretrizes gerais** e apreciar as decisões de políticas da previdência.
+  - Participar, acompanhar e avaliar a **gestão** previdenciária.
+  - **Apreciar e aprovar** os planos e programas e as **propostas orçamentárias** da previdência, antes de entrarem no orçamento da seguridade.
+  - Acompanhar a execução por relatórios gerenciais e a aplicação da legislação.
+  - Apreciar a **prestação de contas anual** a ser remetida ao **TCU**, podendo contratar **auditoria externa**.
+  - Fixar os **valores mínimos em litígio** acima dos quais a desistência ou a transação judicial exigem anuência do Procurador-Geral ou do Presidente do INSS.
+  - Elaborar e aprovar o **regimento interno**.
+  - Só no RPS: (X) aprovar os critérios de arrecadação e de pagamento de benefícios pela rede bancária; (XI) acompanhar a implantação e a manutenção do **CNIS**.
+- **Dever dos órgãos governamentais (art. 5º):** dar ao CNPS as informações e estudos técnicos e mandar a proposta orçamentária da previdência com <mark>2 meses de antecedência</mark> do envio ao Congresso.
+- **Ouvidoria-Geral (art. 6º):** existe no âmbito da Previdência Social, com atribuições definidas em regulamento.
+- **CPS, os conselhos locais (RPS, art. 296-A):**
+  - São **unidades descentralizadas** do CNPS e funcionam junto às **Gerências-Executivas do INSS**.
+  - **10 conselheiros**, designados pelo Gerente-Executivo: **4** do Governo Federal e **6** da sociedade (**2** empregadores, **2** empregados e **2** aposentados e pensionistas).
+  - Reuniões **mensais ou bimensais**, **abertas ao público**.
+  - Caráter <mark>consultivo e de assessoramento</mark>.
+  - Função **não remunerada**, considerada **serviço público relevante**; a Previdência não paga deslocamento nem estada.
+- ⚠️ **Divergências com o PDF:**
+  - O PDF põe numa lista só as competências da lei e as do RPS: os incisos X e XI só existem no **RPS**.
+  - O PDF não diz quem indica os representantes da sociedade nos CPS: pelo RPS, art. 296-A, § 4º, são as **entidades sindicais ou associações representativas**.
+  - A lei (art. 3º, § 8º) e o RPS (art. 302) dão nomes antigos ao ministério que sustenta a Secretaria-Executiva do CNPS. O PDF fala em "atual Ministério da Previdência Social", sem conferência no Planalto.
+- **Ponte:** composição já resumida no princípio da gestão quadripartite, em [[P2 - Direito Previdenciário#Princípios constitucionais da Seguridade Social (V a VII) e solidariedade: equidade, diversidade da base de financiamento e gestão quadripartite (CF, arts. 194, parágrafo único, V a VII, 195 e 3º, I)]].
+
+> [!tip]- Lupa didática — os números do CNPS e do CPS
+> | | CNPS | CPS |
+> | --- | --- | --- |
+> | Membros | **15** = 6 governo + 9 sociedade (3/3/3) | **10** = 4 governo + 6 sociedade (2/2/2) |
+> | Quem nomeia | **Presidente da República** | **Gerente-Executivo** do INSS |
+> | Reunião | **mensal** | mensal **ou** bimensal, aberta ao público |
+> | Natureza | **deliberativo** (órgão superior) | **consultivo** e de assessoramento |
+>
+> **Regra de bolso:** no CNPS, o governo é minoria (6 de 15); no CPS, também (4 de 10). A sociedade tem sempre três bancadas iguais.
+>
+> **Pegadinhas:** "mandato de 2 anos, com reconduções ilimitadas" (é **uma única**); "estabilidade dos representantes dos empregadores" (é só dos **trabalhadores em atividade**); "estabilidade até 2 anos após o mandato" (é **1 ano**); "CPS deliberativo" (é **consultivo**).
+
+> [!quote]- Texto literal: Lei 8.213/1991, arts. 3º a 6º; RPS (Decreto 3.048/1999), arts. 296, X e XI, 296-A, §§ 1º, 3º a 6º, 298 e 299 (Planalto, vigente)
+> **Lei 8.213/1991**
+> Art. 3º Fica instituído o Conselho Nacional de Previdência Social–CNPS, órgão superior de deliberação colegiada, que terá como membros:
+> I - seis representantes do Governo Federal; (Redação dada pela Lei nº 8.619, de 1993)
+> II - nove representantes da sociedade civil, sendo: (Redação dada pela Lei nº 8.619, de 1993)
+> a) três representantes dos aposentados e pensionistas; (Redação dada pela Lei nº 8.619, de 1993)
+> b) três representantes dos trabalhadores em atividade; (Redação dada pela Lei nº 8.619, de 1993)
+> c) três representantes dos empregadores. (Redação dada pela Lei nº 8.619, de 1993)
+> § 1º Os membros do CNPS e seus respectivos suplentes serão nomeados pelo Presidente da República, tendo os representantes titulares da sociedade civil mandato de 2 (dois) anos, podendo ser reconduzidos, de imediato, uma única vez.
+> § 2º Os representantes dos trabalhadores em atividade, dos aposentados, dos empregadores e seus respectivos suplentes serão indicados pelas centrais sindicais e confederações nacionais.
+> § 3º O CNPS reunir-se-á, ordinariamente, uma vez por mês, por convocação de seu Presidente, não podendo ser adiada a reunião por mais de 15 (quinze) dias se houver requerimento nesse sentido da maioria dos conselheiros.
+> § 4º Poderá ser convocada reunião extraordinária por seu Presidente ou a requerimento de um terço de seus membros, conforme dispuser o regimento interno do CNPS.
+> (...)
+> § 6º As ausências ao trabalho dos representantes dos trabalhadores em atividade, decorrentes das atividades do Conselho, serão abonadas, computando-se como jornada efetivamente trabalhada para todos os fins e efeitos legais.
+> § 7º Aos membros do CNPS, enquanto representantes dos trabalhadores em atividade, titulares e suplentes, é assegurada a estabilidade no emprego, da nomeação até um ano após o término do mandato de representação, somente podendo ser demitidos por motivo de falta grave, regularmente comprovada através de processo judicial.
+> § 8º Competirá ao Ministério do Trabalho e da Previdência Social proporcionar ao CNPS os meios necessários ao exercício de suas competências, para o que contará com uma Secretaria-Executiva do Conselho Nacional de Previdência Social.
+> (...)
+> Art. 4º Compete ao Conselho Nacional de Previdência Social–CNPS:
+> I - estabelecer diretrizes gerais e apreciar as decisões de políticas aplicáveis à Previdência Social;
+> II - participar, acompanhar e avaliar sistematicamente a gestão previdenciária;
+> III - apreciar e aprovar os planos e programas da Previdência Social;
+> IV - apreciar e aprovar as propostas orçamentárias da Previdência Social, antes de sua consolidação na proposta orçamentária da Seguridade Social;
+> V - acompanhar e apreciar, através de relatórios gerenciais por ele definidos, a execução dos planos, programas e orçamentos no âmbito da Previdência Social;
+> VI - acompanhar a aplicação da legislação pertinente à Previdência Social;
+> VII - apreciar a prestação de contas anual a ser remetida ao Tribunal de Contas da União, podendo, se for necessário, contratar auditoria externa;
+> VIII - estabelecer os valores mínimos em litígio, acima dos quais será exigida a anuência prévia do Procurador-Geral ou do Presidente do INSS para formalização de desistência ou transigência judiciais, conforme o disposto no art. 132;
+> IX - elaborar e aprovar seu regimento interno.
+> Parágrafo único. As decisões proferidas pelo CNPS deverão ser publicadas no Diário Oficial da União.
+> Art. 5º Compete aos órgãos governamentais:
+> I - prestar toda e qualquer informação necessária ao adequado cumprimento das competências do CNPS, fornecendo inclusive estudos técnicos;
+> II - encaminhar ao CNPS, com antecedência mínima de 2 (dois) meses do seu envio ao Congresso Nacional, a proposta orçamentária da Previdência Social, devidamente detalhada.
+> Art. 6º Haverá, no âmbito da Previdência Social, uma Ouvidoria-Geral, cujas atribuições serão definidas em regulamento. (Redação dada pela Lei nº 9.711, de 20.11.98)
+>
+> **Decreto 3.048/1999 (RPS)**
+> Art. 296. Compete ao Conselho Nacional de Previdência Social:
+> (...)
+> X - aprovar os critérios de arrecadação e de pagamento dos benefícios por intermédio da rede bancária ou por outras formas; e
+> XI - acompanhar e avaliar os trabalhos de implantação e manutenção do Cadastro Nacional de Informações Sociais.
+> Art. 296-A. Ficam instituídos, como unidades descentralizadas do Conselho Nacional de Previdência Social - CNPS, Conselhos de Previdência Social - CPS, que funcionarão junto às Gerências-Executivas do INSS. (Redação dada pelo Decreto nº 5.699, de 2006)
+> § 1o Os CPS serão compostos por dez conselheiros e respectivos suplentes, designados pelo titular da Gerência Executiva na qual for instalado, assim distribuídos: (Redação dada pelo Decreto nº 5.699, de 2006)
+> I - quatro representantes do Governo Federal; e (Incluído pelo Decreto nº 4.874, de 2003)
+> II - seis representantes da sociedade, sendo: (Incluído pelo Decreto nº 4.874, de 2003)
+> a) dois dos empregadores; (Incluída pelo Decreto nº 4.874, de 2003)
+> b) dois dos empregados; e (Incluída pelo Decreto nº 4.874, de 2003)
+> c) dois dos aposentados e pensionistas. (Incluído pelo Decreto nº 4.874, de 2003)
+> (...)
+> § 3o As reuniões serão mensais ou bimensais, a critério do respectivo CPS, e abertas ao público, cabendo a sua organização e funcionamento ao titular da Gerência-Executiva na qual for instalado o colegiado. (Redação dada pelo Decreto nº 5.699, de 2006)
+> § 4o Os representantes dos trabalhadores, dos aposentados e dos empregadores serão indicados pelas respectivas entidades sindicais ou associações representativas. (Redação dada pelo Decreto nº 6.722, de 2008).
+> § 5 Os CPS terão caráter consultivo e de assessoramento, competindo ao CNPS disciplinar os procedimentos para o seu funcionamento, suas competências, os critérios de seleção dos representantes da sociedade e o prazo de duração dos respectivos mandatos, além de estipular por resolução o regimento dos CPS. (Incluído pelo Decreto nº 4.874, de 2003)
+> § 6 As funções dos conselheiros dos CPS não serão remuneradas e seu exercício será considerado serviço público relevante. (Incluído pelo Decreto nº 4.874, de 2003)
+> (...)
+> Art. 298. As resoluções tomadas pelo Conselho Nacional de Previdência Social deverão ser publicadas no Diário Oficial da União.
+> Art. 299. As reuniões do Conselho Nacional de Previdência Social serão iniciadas com a presença da maioria absoluta de seus membros, sendo exigida para deliberação a maioria simples de votos.
 
 ## Segurados obrigatórios, filiação e inscrição
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
