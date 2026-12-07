@@ -234,7 +234,12 @@ resumo de administrador
 O **plano**, resultado do planejamento, responde: *o quê, quando, como, onde e por quem*.
 
 ## - Ferramentas estratégicas
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q32 (gab. E · oficial)
+> **Trecho usado:** "BSC — as 4 perspectivas, na sequência clássica de causa e efeito:"
+> **Como cobrou:** rol/lista fechada — Perspectivas do Balanced Scorecard; a certa é "(E) financeira – cliente – processo interno – aprendizado e crescimento."
+> **Lastro:** PDF p. 8 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q32]]
 
 **BSC — as 4 perspectivas**, na sequência clássica de causa e efeito:
 

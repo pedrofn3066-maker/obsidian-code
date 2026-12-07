@@ -185,6 +185,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Fluência de Dados CD#Aprendizado de máquina: tipos de aprendizado e tipos de problema]]
 > > > **Fonte:** MATERIAS/P2 - Fluência de Dados CD.md:564
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q30 (gab. E, oficial), aprendizado sem rótulos · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q30]]
 >
 > > [!question]- 27/11 15:34 · Fluência de Dados BD · Treino de Independência de dados × múltiplas visões pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — Campo novo sem alterar programas = independência de dados
 > > A equipe de TI da SEFAZ incluiu o campo e-mail do contador na tabela de contribuintes. Os programas que emitem certidões, que leem apenas o CNPJ e a razão social dessa mesma tabela, não foram alterados e continuaram funcionando normalmente. Assinale a alternativa que identifica **corretamente** o fenômeno.
@@ -580,7 +582,7 @@ tags:
 > > > [[P2 - Fluência de Dados CD#Clusterização: K-Means, DBSCAN e SOM]] (`MATERIAS/P2 - Fluência de Dados CD.md:650`) · [[P2 - Fluência de Dados CD#Algoritmos de classificação: KNN, SVM, Naive Bayes e redes neurais]] (`:599`)
 > > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados CD.md:566, 599, 650`
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q71 (gab. B, oficial), naive Bayes: passos · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q71]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q71 (gab. B, oficial), naive Bayes: passos · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q71]] — **SEFAZ-AM:** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q33 (gab. D, oficial), passos do K-Means · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q33]]
 
 ### 10/11
 
@@ -689,7 +691,7 @@ tags:
 > > > [[P2 - Fluência de Dados CD#Algoritmos de classificação: KNN, SVM, Naive Bayes e redes neurais]] (`MATERIAS/P2 - Fluência de Dados CD.md:600, 634`) · caderno C04 TINFO [CD] do Guruja, Q21 (CEBRASPE, ANP 2022)
 > > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados CD.md:600, 634`
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q71 (gab. B, oficial), naive Bayes: passos · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q71]] (Random Forest foi o distrator que você marcou na própria Q71 da RFB 2023)
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q71 (gab. B, oficial), naive Bayes: passos · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q71]] (Random Forest foi o distrator que você marcou na própria Q71 da RFB 2023)
 >
 > > [!question]- 10/11 · Fluência de Dados CD · Treino de LLMs pela /caderno CD17 (estilo FCC, item ilustrativo, sem lastro de prova) — BERT e RoBERTa também são LLMs, ao lado de GPT e Llama
 > > Sobre os grandes modelos de linguagem (LLMs), marque V ou F:
@@ -726,7 +728,7 @@ tags:
 > > > [[P2 - Fluência de Dados CD#Processamento de Linguagem Natural e LLMs]] (`MATERIAS/P2 - Fluência de Dados CD.md:889, 893`) · caderno C04 TINFO [CD] do Guruja, Q23 (FGV, TCE-PE 2025)
 > > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados CD.md:889, 893`
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q75 (gab. A, oficial), processamento de linguagem natural · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q75]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q75 (gab. A, oficial), processamento de linguagem natural · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q75]]
 
 ### 06/11
 
@@ -760,6 +762,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Fluência de Dados CD#Aprendizado de máquina: tipos de aprendizado e tipos de problema]] (`MATERIAS/P2 - Fluência de Dados CD.md:557`)
 > > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados CD.md:557`
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q30 (gab. E, oficial), aprendizado sem rótulos · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q30]]
 >
 > > [!question]- 06/11 (mesma captura, sem hora registrada) · Fluência de Dados CD · FCC (TRT 15ª, 2025, #3377094) — Pré-processamento: imputação, escalonamento e seleção de variáveis por importância
 > > Uma equipe está trabalhando em um projeto de análise preditiva com base em dados estruturados provenientes de diferentes fontes de um Tribunal Regional do Trabalho. Durante a etapa de pré-processamento, o time precisa lidar com valores ausentes/faltantes, escalonar os dados para uniformizar as unidades e selecionar as variáveis mais importantes para treinar um modelo supervisionado. Para realizar estas tarefas nesta etapa, a equipe deve
@@ -825,7 +829,7 @@ tags:
 > > > [[P2 - Fluência de Dados CD#Avaliação de modelos: holdout, K-Fold, acurácia, matriz de confusão e MSE]] (`MATERIAS/P2 - Fluência de Dados CD.md:804`, só o MSE; RMSE não está no cofre)
 > > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados CD.md:804` (MSE)
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q72 (gab. A, oficial), métricas: recall quando o falso negativo é crítico · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q72]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q72 (gab. A, oficial), métricas: recall quando o falso negativo é crítico · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q72]]
 >
 > > [!question]- 06/11 (mesma captura, sem hora registrada) · Fluência de Dados CD · FCC (TRT 15ª, 2025, #3377708) — Pipeline scikit-learn: OneHotEncoder + DecisionTreeClassifier
 > > Uma Analista está desenvolvendo um modelo de aprendizado de máquina em Python 3, em condições ideais, Após dividir o conjunto de dados em treinamento e teste, deseja criar um pipeline no scikit-learn para pré-processamento e treino do modelo. O pipeline deve lidar com variáveis categóricas utilizando OneHotEncoder e treinar um modelo de árvore de decisão com os parâmetros padrão. Isso pode ser feito com base no trecho de código abaixo. from sklearn.pipeline import Pipeline from sklearn.preprocessing import OneHotEncoder from sklearn.tree import DecisionTreeClassifier pipeline = Pipeline ([ **I** ]) pipeline.fit (X_train, y_train) A lacuna **I** deve ser corretamente preenchida com:
@@ -870,7 +874,7 @@ tags:
 > > > [[P2 - Fluência de Dados CD#Avaliação de modelos: holdout, K-Fold, acurácia, matriz de confusão e MSE]] (`MATERIAS/P2 - Fluência de Dados CD.md:799`; a versão estratificada não está no cofre)
 > > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados CD.md:798-799`
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q72 (gab. A, oficial), métricas: recall quando o falso negativo é crítico · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q72]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q72 (gab. A, oficial), métricas: recall quando o falso negativo é crítico · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q72]]
 >
 > > [!question]- 06/11 (mesma captura, sem hora registrada) · Fluência de Dados CD · FGV (TCE SP, 2023, #2690383) — Modelo interpretável em dado tabular com regras complexas: árvore de decisão
 > > João precisa criar um modelo interpretável de previsão de cancelamento de serviços com base em dados de cliente, demográficos e de tipo de serviço. Para tanto, João deve considerar que o problema é tabular, com vários atributos e regras de escolha complexas. No contexto de técnicas de classificação, o tipo de algoritmo que João deverá utilizar é:
@@ -895,7 +899,7 @@ tags:
 > > > [[P2 - Fluência de Dados CD#Algoritmos de classificação: KNN, SVM, Naive Bayes e redes neurais]] (`MATERIAS/P2 - Fluência de Dados CD.md:626`)
 > > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados CD.md:626`
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q71 (gab. B, oficial), naive Bayes: passos · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q71]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q71 (gab. B, oficial), naive Bayes: passos · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q71]]
 >
 > > [!question]- 06/11 (mesma captura, sem hora registrada) · Fluência de Dados CD · FGV (TCE SP, 2023, #2690382) — Rótulo categórico (cachorro, gato…): tarefa supervisionada de classificação
 > > João está trabalhando em um projeto de reconhecimento de animais por imagens, em que o conjunto de dados possui um atributo como rótulo, o qual indica o nome do animal retratado, como "cachorro", "gato", "pássaro" e "peixe". Para treinar o modelo de reconhecimento de imagens de animais, a tarefa de aprendizado supervisionado que João deverá utilizar é:
@@ -916,6 +920,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Fluência de Dados CD#Aprendizado de máquina: tipos de aprendizado e tipos de problema]] (`MATERIAS/P2 - Fluência de Dados CD.md:557`)
 > > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados CD.md:557`
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q30 (gab. E, oficial), aprendizado sem rótulos · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q30]]
 
 ### 01/11
 
@@ -1050,7 +1056,7 @@ tags:
 > > > [[P2 - Fluência de Dados CD#Algoritmos de classificação: KNN, SVM, Naive Bayes e redes neurais]] — SVM (linha 472) e redes neurais "densamente conectadas" (linha 474) já estavam; **árvore de decisão não está no cofre** (entrou pelo comentário do TEC). Nada grifado.
 > > > **Fonte:** comentário do TEC · cofre `MATERIAS/P2 - Fluência de Dados CD.md:472-474`
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q71 (gab. B, oficial), naive Bayes: passos · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q71]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q71 (gab. B, oficial), naive Bayes: passos · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q71]]
 >
 > > [!question]- 07/10 (mesma captura, sem hora registrada) · Fluência de Dados (Data Mining) · FGV (Analista de Controle Externo, TCE-PE, 2025) — Bootstrap × K-Fold × Holdout
 > > #3603549 FGV - 2025 - Analista de Controle Externo (TCE-PE)
@@ -1090,7 +1096,7 @@ tags:
 > > > [[P2 - Fluência de Dados CD#Avaliação de modelos: holdout, K-Fold, acurácia, matriz de confusão e MSE]] — só **holdout e K-Fold** (linhas 541-542); **bootstrap, leave-one-out e estratificado não estão no cofre** (entraram pelo comentário do TEC). Nada grifado.
 > > > **Fonte:** comentário do TEC (Ferlin, 2008) · cofre `MATERIAS/P2 - Fluência de Dados CD.md:539-542`
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q72 (gab. A, oficial), métricas: recall quando o falso negativo é crítico · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q72]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q72 (gab. A, oficial), métricas: recall quando o falso negativo é crítico · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q72]]
 >
 > > [!question]- 07/10 (mesma captura, sem hora registrada) · Fluência de Dados (Machine Learning) · FCC (Auditor Fiscal da Receita Estadual, SEFAZ-GO, 2026) — Regressão logística multinomial
 > > #3975962 FCC - 2026 - Auditor Fiscal da Receita Estadual (SEFAZ GO)
@@ -1124,7 +1130,7 @@ tags:
 > > > [[P2 - Fluência de Dados CD#Aprendizado de máquina: tipos de aprendizado e tipos de problema]] — o quadro define **regressão = valor numérico contínuo** (linha 452) e classificação = categoria; **regressão logística e a multinomial não estão no cofre** (entraram pelo comentário do TEC). Nada grifado.
 > > > **Fonte:** comentário do TEC (Hastie et al., 2009; Fávero & Belfiore, 2017) · cofre `MATERIAS/P2 - Fluência de Dados CD.md:446-453`
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (aprendizado de máquina), outro ângulo — FCC 2025 SEFAZ-SP (Específicos) Q79 (gab. D, oficial) cobrou o aprendizado não supervisionado: agrupar contribuintes sem exemplos rotulados é K-means; a regressão logística aparece só como distrator (C), técnica de classificação com histórico de autuações · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q79]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading (aprendizado de máquina), outro ângulo — FCC 2025 SEFAZ-SP (Específicos) Q79 (gab. D, oficial) cobrou o aprendizado não supervisionado: agrupar contribuintes sem exemplos rotulados é K-means; a regressão logística aparece só como distrator (C), técnica de classificação com histórico de autuações · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q79]] — **SEFAZ-AM:** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q30 (gab. E, oficial), aprendizado sem rótulos · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q30]]
 >
 > > [!question]- 07/10 (mesma captura, sem hora registrada) · Fluência de Dados (Qualidade e preparação de dados) · FGV (Auditor Fiscal, SEFAZ-PR, 2025) — Dados ausentes: MAR
 > > #3401316 FGV - 2025 - Auditor Fiscal (SEFAZ PR)
@@ -1159,7 +1165,7 @@ tags:
 > > > [[P2 - Fluência de Dados CD#-  3 Ciclo de Vida dos Dados: coleta, armazenamento, processamento, compartilhamento, retenção e descarte.]] — tabela "1.5 Tipos de Dados Ausentes" (linhas 147-150): MAR ("outras variáveis observadas") **já estava grifado**.
 > > > **Fonte:** comentário do TEC · cofre `MATERIAS/P2 - Fluência de Dados CD.md:148-150`
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo tópico (preparação de dados), outro ângulo — FCC 2025 SEFAZ-SP (Específicos) Q76 (gab. E, oficial) cobrou o tratamento de dados faltantes por análise contextual (imputar por média, mediana ou KNN, ou excluir conforme a criticidade), sem tratar do mecanismo de ausência (MAR) · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q76]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo tópico (preparação de dados), outro ângulo — FCC 2025 SEFAZ-SP (Específicos) Q76 (gab. E, oficial) cobrou o tratamento de dados faltantes por análise contextual (imputar por média, mediana ou KNN, ou excluir conforme a criticidade), sem tratar do mecanismo de ausência (MAR) · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q76]]
 >
 > > [!question]- 07/10 (mesma captura, sem hora registrada) · Fluência de Dados (Machine Learning) · FGV (Auditor Fiscal Tributário da Receita Municipal, Pref Cuiabá, 2024) — Erro médio quadrático
 > > #3195655 FGV - 2024 - Auditor Fiscal Tributário da Receita Municipal (Pref Cuiabá)
@@ -1189,7 +1195,7 @@ tags:
 > > > [[P2 - Fluência de Dados CD#Avaliação de modelos: holdout, K-Fold, acurácia, matriz de confusão e MSE]] — o MSE (linha 546) já traz "menor = melhor" e "não fica obrigatoriamente entre 0 e 1: a escala depende da variável", **já grifado como ⚠️**. Falta o limite da comparação entre conjuntos distintos (entrou pelo comentário).
 > > > **Fonte:** comentário do TEC · cofre `MATERIAS/P2 - Fluência de Dados CD.md:546`
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q72 (gab. A, oficial), métricas: recall quando o falso negativo é crítico · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q72]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q72 (gab. A, oficial), métricas: recall quando o falso negativo é crítico · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q72]]
 >
 > > [!question]- 07/10 (mesma captura, sem hora registrada) · Fluência de Dados (Machine Learning) · FADESP (Auditor Fiscal de Receitas Estaduais, SEFA-PA, 2026) — Overfitting: viés e variância
 > > #3879019 FADESP - 2026 - Auditor Fiscal de Receitas Estaduais (SEFA PA)
@@ -1226,7 +1232,7 @@ tags:
 > > > [[P2 - Fluência de Dados CD#Overfitting e underfitting]] — a nota traz o comportamento **treino × dados novos**, mas **não traz viés × variância** (entrou pelo comentário do TEC e pelo material 3.8).
 > > > **Fonte:** comentário do TEC (Hastie et al., 2009; Faceli et al., 2021) · material de estudo do Pedro (seção 3.8, imagem) · cofre `MATERIAS/P2 - Fluência de Dados CD.md:509-519`
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** ✅ Condiz — a FCC 2026 SEFAZ-MT (FTE, Específicos) Q24 (gab. A, preliminar) cobrou o mesmo conceito: desempenho alto no treino e queda em dados novos é overfitting (baixa generalização); a Q67 de Gerais (gab. D) também · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q24]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** ✅ Condiz — a FCC 2026 SEFAZ-MT (FTE, Específicos) Q24 (gab. A, preliminar) cobrou o mesmo conceito: desempenho alto no treino e queda em dados novos é overfitting (baixa generalização); a Q67 de Gerais (gab. D) também · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q24]]
 >
 > > [!question]- 07/10 (mesma captura, sem hora registrada) · Fluência de Dados (Machine Learning) · FGV (Auditor Fiscal da Receita Federal, RFB, 2023) — Algoritmo dos passos: Naive Bayes
 > > #2346889 FGV - 2023 - Auditor Fiscal da Receita Federal do Brasil
@@ -1269,7 +1275,7 @@ tags:
 > > > [[P2 - Fluência de Dados CD#Algoritmos de classificação: KNN, SVM, Naive Bayes e redes neurais]] — o Naive Bayes **em passos** (linhas 476-478) **já estava**, grifado agora; **Random Forest não está no cofre** (entrou pelo comentário).
 > > > **Fonte:** comentário do TEC (Webb et al., 2005) · cofre `MATERIAS/P2 - Fluência de Dados CD.md:473-478`
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🟰 É a própria questão da prova — FGV 2023 RFB (Gerais) Q71 (gab. B, oficial), naive Bayes: passos · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q71]]; você marcou D (Random Forest), o mesmo distrator; registro e gabarito batem
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🟰 É a própria questão da prova — FGV 2023 RFB (Gerais) Q71 (gab. B, oficial), naive Bayes: passos · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q71]]; você marcou D (Random Forest), o mesmo distrator; registro e gabarito batem
 >
 > > [!question]- 07/10 (mesma captura, sem hora registrada) · Fluência de Dados (Treinamento e avaliação de modelos) · FADESP (Fiscal de Receitas Estaduais, SEFA-PA, 2022) — Holdout
 > > #1921415 FADESP - 2022 - Fiscal de Receitas Estaduais (SEFA PA)
@@ -1295,7 +1301,7 @@ tags:
 > > > [[P2 - Fluência de Dados CD#Avaliação de modelos: holdout, K-Fold, acurácia, matriz de confusão e MSE]] — o holdout (linha 541) já diz "subconjuntos distintos, treinamento e teste"; os percentuais 70/30 e 60/40 e **resubstituição, bootstrap e leave-one-out não estão no cofre**.
 > > > **Fonte:** comentário do TEC · cofre `MATERIAS/P2 - Fluência de Dados CD.md:541`
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q72 (gab. A, oficial), métricas: recall quando o falso negativo é crítico · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q72]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q72 (gab. A, oficial), métricas: recall quando o falso negativo é crítico · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q72]]
 
 ### 29/09
 
@@ -1337,7 +1343,7 @@ tags:
 > > > [[P2 - Fluência de Dados CD#Dimensões de qualidade de dados]] — o cofre só diz "quatro categorias de dimensões" e não as nomeia; **não está no cofre** (entrou pelo comentário do TEC), então nada foi grifado.
 > > > **Fonte:** comentário do TEC (DAMA-DMBOK 2; Wang & Strong, 1996) · cofre `MATERIAS/P2 - Fluência de Dados CD.md:221`
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (Dimensões de qualidade de dados), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q14 (gab. C, preliminar), qualidade de dados cadastrais · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q14]].
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading (Dimensões de qualidade de dados), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q14 (gab. C, preliminar), qualidade de dados cadastrais · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q14]].
 >
 > > [!question]- 29/09 (mesma captura, sem hora registrada) · Fluência de Dados (Governança e Qualidade de Dados) · FGV (CNU, 2025) — Dados ausentes: MCAR × MAR × MNAR
 > > #3645035 FGV - 2025 - Servidor Público Federal (CNU)
@@ -1416,7 +1422,7 @@ tags:
 > > > [[P2 - Fluência de Dados CD#Governança colegiada]] — a colegiada está no cofre; **centralizada e compartilhada não estão** (entraram pelo comentário do TEC), nada foi grifado.
 > > > **Fonte:** comentário do TEC (DAMA-DMBOK 2) · cofre `MATERIAS/P2 - Fluência de Dados CD.md:172`
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — a FCC 2026 SEFAZ-CE Q67 (gab. E, preliminar) cobrou a rastreabilidade na governança de IA e trouxe a governança centralizada só como distrator, na alternativa (A) · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q67]] · E a FCC 2025 SEFAZ-SP (Específicos) Q80 (gab. B, oficial) cobrou outro ângulo da governança: comitê com representantes de várias áreas é governança colegiada; a centralizada aparece só como distrator (C) (🔶) · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q80]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — a FCC 2026 SEFAZ-CE Q67 (gab. E, preliminar) cobrou a rastreabilidade na governança de IA e trouxe a governança centralizada só como distrator, na alternativa (A) · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q67]] · E a FCC 2025 SEFAZ-SP (Específicos) Q80 (gab. B, oficial) cobrou outro ângulo da governança: comitê com representantes de várias áreas é governança colegiada; a centralizada aparece só como distrator (C) (🔶) · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q80]]
 >
 > > [!question]- 29/09 (mesma captura, sem hora registrada) · Fluência de Dados (Governança e Qualidade de Dados) · FGV (Analista Administrativo, TCE-RR, 2025) — Dimensão de qualidade: tempo de resposta e acesso
 > > #3251573 FGV - 2025 - Analista Administrativo (TCE-RR)
@@ -1442,7 +1448,7 @@ tags:
 > > > [[P2 - Fluência de Dados CD#Dimensões de qualidade de dados]] — a dimensão performance **não está no cofre** (entrou pelo comentário do TEC), nada foi grifado.
 > > > **Fonte:** comentário do TEC · cofre `MATERIAS/P2 - Fluência de Dados CD.md:221`
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (Dimensões de qualidade de dados), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q14 (gab. C, preliminar), qualidade de dados cadastrais · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q14]].
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading (Dimensões de qualidade de dados), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q14 (gab. C, preliminar), qualidade de dados cadastrais · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q14]].
 >
 > > [!question]- 29/09 (mesma captura, sem hora registrada) · Fluência de Dados (Governança e Qualidade de Dados) · FGV (Auditor de Controle Externo, TCE-PA, 2024) — Área do DMBOK: dados mestres
 > > #3046640 FGV - 2024 - Auditor de Controle Externo (TCE-PA)
@@ -1517,7 +1523,7 @@ tags:
 > > > [[P2 - Fluência de Dados CD#Dimensões de qualidade de dados]] — cita acurácia, completude, consistência, tempestividade e unicidade só de nome; as **definições de cada dimensão não estão no cofre** (entraram pelo comentário do TEC), nada foi grifado.
 > > > **Fonte:** comentário do TEC (DAMA-DMBOK 2, cap. 13) · cofre `MATERIAS/P2 - Fluência de Dados CD.md:221`
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (Dimensões de qualidade de dados), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q14 (gab. C, preliminar), qualidade de dados cadastrais · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q14]].
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading (Dimensões de qualidade de dados), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q14 (gab. C, preliminar), qualidade de dados cadastrais · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q14]].
 
 ### 21/09
 

@@ -804,6 +804,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Empresarial#Sociedade em conta de participação]] — **está na nota**; grifei em vermelho "não confere personalidade jurídica" (resumo e texto literal).
 > > > **Fonte:** `MATERIAS/P1 - Direito Empresarial.md:1432-1450` (texto literal do Planalto transcrito na nota; não consultei PDF separado).
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Gerais) Q44 (gab. D, oficial), sociedade em conta de participação · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q44]]
 >
 > > [!question]- 28/10 09:07 · Direito Empresarial · Treino de sociedade em conta de participação, 2º lote (estilo FCC, item ilustrativo, sem lastro de prova) — registrar o contrato na Junta não dá personalidade nem faz o participante responder
 > > Os sócios de uma sociedade em conta de participação levaram o contrato social a registro na Junta Comercial. Com isso:
@@ -842,6 +844,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Empresarial#Sociedade em conta de participação]] — **está na nota**; grifei em vermelho "só o ostensivo" / "tão-somente o sócio ostensivo" (resumo e texto literal).
 > > > **Fonte:** `MATERIAS/P1 - Direito Empresarial.md:1432-1450` (texto literal do Planalto transcrito na nota; não consultei PDF separado).
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Gerais) Q44 (gab. D, oficial), sociedade em conta de participação · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q44]]
 >
 > > [!question]- 28/10 09:15 · Direito Empresarial · Treino de sociedades não personificadas, 3º lote (estilo FCC, item ilustrativo, sem lastro de prova) — a falência que dissolve a conta é a do ostensivo
 > > Sobre as sociedades não personificadas do Código Civil, assinale a correta.
@@ -878,6 +882,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Empresarial#Sociedade em conta de participação]] — **está na nota**; grifei em vermelho "falência do sócio ostensivo" (resumo e texto literal).
 > > > **Fonte:** `MATERIAS/P1 - Direito Empresarial.md:1438` e `:1455` (texto literal do Planalto transcrito na nota; não consultei PDF separado).
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** ✅ Condiz — FGV 2023 SEFAZ-MG (Gerais) Q44 (gab. D, oficial), sociedade em conta de participação · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q44]]
 
 ### 27/10
 
@@ -928,6 +934,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Empresarial#Registro: onde cada tipo se vincula e quando o ato vale contra terceiros]] — **está na nota** (Bloco C, 27/10/2026); sem grifo vermelho.
 > > > **Fonte:** comentário do TEC (#279773), arts. 985, 1.150, 1.152, 1.153 e 1.154 do CC.
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova I) Q68 (gab. A, oficial), arquivamento em 30 dias retroage · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q68]]
 >
 > > [!question]- 27/10 (mesma captura, sem hora registrada) · Direito Empresarial · FCC (Juiz do Trabalho, TRT 24ª Região, 2014) — Gerente é o preposto permanente
 > > Considera-se gerente
@@ -957,6 +965,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Empresarial#Prepostos e gerente]] — **está na nota** (Bloco C, 27/10/2026); sem grifo vermelho.
 > > > **Fonte:** comentário do TEC (#250955), art. 1.172 do CC.
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Específicos) Q15 (gab. D, oficial), prepostos: vedação de concorrência · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q15]]
 >
 > > [!question]- 27/10 (mesma captura, sem hora registrada) · Direito Empresarial · FCC (Auditor Fiscal da Receita Estadual, SEFAZ MA, 2016) — Escrituração: fichas, autenticação e balanço no Diário
 > > À vista das normas do Código Civil, considere as seguintes proposições acerca da escrituração das empresas e sociedades empresárias:
@@ -1071,6 +1081,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Empresarial#Sociedade em conta de participação]] — **está na nota** (Bloco B, 27/10/2026); sem grifo vermelho.
 > > > **Fonte:** comentário do TEC (#660062), arts. 987, 989, 991, 992, 993 e 995 do CC.
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Gerais) Q44 (gab. D, oficial), sociedade em conta de participação · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q44]]
 >
 > > [!question]- 27/10 (mesma captura, sem hora registrada) · Direito Empresarial · FCC (Juiz Estadual, TJ RR, 2015) — Sociedade em conta de participação: quem exerce a atividade e o que a dissolve
 > > Analise as seguintes proposições acerca da sociedade em conta de participação:
@@ -1111,6 +1123,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Empresarial#Sociedade em conta de participação]] — **está na nota** (Bloco B, 27/10/2026); sem grifo vermelho.
 > > > **Fonte:** comentário do TEC (#292034), arts. 991, 992, 994, § 2º, e 996 do CC; art. 993 conforme o comentário do #660062.
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** ✅ Condiz — FGV 2023 SEFAZ-MG (Gerais) Q44 (gab. D, oficial), sociedade em conta de participação · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q44]]
 >
 > > [!question]- 27/10 (mesma captura, sem hora registrada) · Direito Empresarial · FCC (Juiz do Trabalho, CSJT, 2017) — Sociedade simples: sócio de serviços, lucros e integralização
 > > Jorge pretende celebrar contrato de sociedade com seus dois irmãos, Jaime e Jerônimo, sendo certo que Jorge pretende que sua contribuição para a formação da sociedade consista em prestação de serviços, ao passo que Jaime e Jerônimo integralizarão suas respectivas participações de 60% e 40% das quotas de capital, por meio de depósito de dinheiro para o caixa da sociedade. Diante de tais fatos, considere:

@@ -47,6 +47,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]]
 > > > **Fonte:** MATERIAS/P1 - Penal.md:1308
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Gerais) Q50 (gab. B, oficial), acórdão confirmatório interrompe a prescrição · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q50]]
 
 ### 01/12
 
@@ -75,7 +77,7 @@ tags:
 > > > [[P1 - Penal#Crimes dos particulares (arts. 1º e 2º da Lei 8.137 de 1990)]]
 > > > **Fonte:** `MATERIAS/P1 - Penal.md:2522-2523` · adaptado de FCC 2026 · ISS Manaus · Q50
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** ✅ Condiz — FGV 2023 RFB (Específicos) Q31 (gab. C, oficial), crimes contra a ordem tributária (incorreta) · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q31]], cobrou a mesma regra
+> > **Prova anterior (07/12 · 24 provas absorvidas):** ✅ Condiz — FGV 2023 RFB (Específicos) Q31 (gab. C, oficial), crimes contra a ordem tributária (incorreta) · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q31]], cobrou a mesma regra — **SEFAZ-AM:** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova I) Q61 (gab. C, oficial), dolo nos crimes dos arts. 1º e 2º da Lei 8.137 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q61]]; FGV 2022 SEFAZ-AM (Prova I) Q64 (gab. C, oficial), denúncia só após o lançamento definitivo · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q64]]
 
 ### 30/11
 
@@ -111,7 +113,7 @@ tags:
 > > > [[P1 - Penal#Crimes dos particulares (arts. 1º e 2º da Lei 8.137 de 1990)]]
 > > > **Fonte:** `MATERIAS/P1 - Penal.md:2522-2523, 2587, 2595`
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Específicos) Q31 (gab. C, oficial), crimes contra a ordem tributária (incorreta) · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q31]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Específicos) Q31 (gab. C, oficial), crimes contra a ordem tributária (incorreta) · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q31]] — **SEFAZ-AM:** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova I) Q61 (gab. C, oficial), dolo nos crimes dos arts. 1º e 2º da Lei 8.137 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q61]]; FGV 2022 SEFAZ-AM (Prova I) Q64 (gab. C, oficial), denúncia só após o lançamento definitivo · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q64]]
 
 ### 29/11
 
@@ -147,7 +149,7 @@ tags:
 > > > [[P1 - Penal#Crimes dos particulares (arts. 1º e 2º da Lei 8.137 de 1990)]]
 > > > **Fonte:** MATERIAS/P1 - Penal.md:2521-2522
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** ✅ Condiz — FGV 2023 RFB (Específicos) Q31 (gab. C, oficial), crimes contra a ordem tributária (incorreta) · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q31]], cobrou a mesma regra
+> > **Prova anterior (07/12 · 24 provas absorvidas):** ✅ Condiz — FGV 2023 RFB (Específicos) Q31 (gab. C, oficial), crimes contra a ordem tributária (incorreta) · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q31]], cobrou a mesma regra — **SEFAZ-AM:** ✅ Condiz — FGV 2022 SEFAZ-AM (Prova I) Q61 (gab. C, oficial), dolo nos crimes dos arts. 1º e 2º da Lei 8.137 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q61]]; FGV 2022 SEFAZ-AM (Prova I) Q64 (gab. C, oficial), denúncia só após o lançamento definitivo · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q64]]
 >
 > > [!question]- 29/11 19:36 · Penal · Treino de Lei 8.137/90, art. 2º, II pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — não recolher tributo descontado ou cobrado é crime formal do art. 2º, II
 > > O sujeito passivo deixa de recolher, no prazo legal, o tributo que descontou ou cobrou nessa qualidade. A conduta é:
@@ -180,7 +182,7 @@ tags:
 > > > [[P1 - Penal#Crimes dos particulares (arts. 1º e 2º da Lei 8.137 de 1990)]]
 > > > **Fonte:** MATERIAS/P1 - Penal.md:2523
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Específicos) Q31 (gab. C, oficial), crimes contra a ordem tributária (incorreta) · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q31]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Específicos) Q31 (gab. C, oficial), crimes contra a ordem tributária (incorreta) · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q31]] — **SEFAZ-AM:** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova I) Q61 (gab. C, oficial), dolo nos crimes dos arts. 1º e 2º da Lei 8.137 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q61]]; FGV 2022 SEFAZ-AM (Prova I) Q64 (gab. C, oficial), denúncia só após o lançamento definitivo · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q64]]
 
 ### 27/11
 
@@ -208,6 +210,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]]
 > > > **Fonte:** MATERIAS/P1 - Penal.md:1348 (art. 115 do CP)
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Gerais) Q50 (gab. B, oficial), acórdão confirmatório interrompe a prescrição · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q50]]
 
 ### 26/11
 
@@ -238,6 +242,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]]
 > > > **Fonte:** `MATERIAS/P1 - Penal.md:1301`, `:1310` e `:1348` · CP, arts. 109, II, e 115
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Gerais) Q50 (gab. B, oficial), acórdão confirmatório interrompe a prescrição · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q50]]
 
 ### 24/11
 
@@ -297,7 +303,7 @@ tags:
 > > > [[P1 - Penal#Crimes dos particulares (arts. 1º e 2º da Lei 8.137 de 1990)]]
 > > > **Fonte:** P1 - Penal:2521-2524
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** ✅ Condiz — FGV 2023 RFB (Específicos) Q31 (gab. C, oficial), crimes contra a ordem tributária (incorreta) · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q31]], cobrou a mesma regra
+> > **Prova anterior (07/12 · 24 provas absorvidas):** ✅ Condiz — FGV 2023 RFB (Específicos) Q31 (gab. C, oficial), crimes contra a ordem tributária (incorreta) · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q31]], cobrou a mesma regra — **SEFAZ-AM:** ✅ Condiz — FGV 2022 SEFAZ-AM (Prova I) Q61 (gab. C, oficial), dolo nos crimes dos arts. 1º e 2º da Lei 8.137 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q61]]; FGV 2022 SEFAZ-AM (Prova I) Q64 (gab. C, oficial), denúncia só após o lançamento definitivo · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q64]]
 >
 > > [!question]- 24/11 15:05 · Penal · Treino de teoria do crime pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — arrependimento eficaz × tentativa (quem impediu o resultado)
 > > Caio põe veneno no café de Davi, que bebe tudo. Arrependido, Caio leva Davi ao hospital, que aplica o antídoto, e Davi sobrevive. Caio
@@ -357,6 +363,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Penal#Facilitação de contrabando, prevaricação, condescendência e advocacia administrativa (arts. 318 a 321 do CP)]]
 > > > **Fonte:** P1 - Penal:2066-2075
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Gerais) Q52 (gab. E, oficial), peculato e condescendência criminosa · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q52]]
 >
 > > [!question]- 24/11 15:32 · Penal · Treino de lei penal no tempo pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — lei excepcional × temporária; as duas têm ultra-atividade
 > > Sobre as leis excepcionais e temporárias, é correto afirmar:
@@ -805,6 +813,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]] (`MATERIAS/P1 - Penal.md:1308`) · já estava grifado em vermelho
 > > > **Fonte:** cofre `MATERIAS/P1 - Penal.md:1308` (CP, art. 110, § 1º, redação da Lei 12.234/2010). O texto literal do § 1º não está recolhido na nota.
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Gerais) Q50 (gab. B, oficial), acórdão confirmatório interrompe a prescrição · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q50]]
 
 ### 04/11
 
@@ -839,6 +849,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]] (`MATERIAS/P1 - Penal.md:1298`) · grifado em vermelho
 > > > **Fonte:** cofre `MATERIAS/P1 - Penal.md:1298`; `inbox/CP - Decreto-Lei 2.848-1940 (Planalto, compilado).txt:1011`
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Gerais) Q50 (gab. B, oficial), acórdão confirmatório interrompe a prescrição · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q50]]
 >
 > > [!question]- 04/11 18:48 · Direito Penal · Treino de prescrição (estilo FCC, item ilustrativo, sem lastro de prova) — o +1/3 do reincidente incide sobre o prazo da tabela, não sobre a pena
 > > Um condenado **reincidente** recebeu pena de **4 anos**, com trânsito em julgado. O prazo da prescrição é de:
@@ -870,6 +882,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]] · o art. 110, *caput*, não está na nota (sem grifo)
 > > > **Fonte:** `inbox/CP - Decreto-Lei 2.848-1940 (Planalto, compilado).txt:1031`
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Gerais) Q50 (gab. B, oficial), acórdão confirmatório interrompe a prescrição · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q50]]
 >
 > > [!question]- 04/11 17:48 · Direito Penal · Treino de prescrição (estilo FCC, item ilustrativo, sem lastro de prova) — a pena máxima só escolhe o degrau: máximo de 8 anos prescreve em 12
 > > Ana responde a processo por crime com pena de 2 a 8 anos de reclusão e ainda não foi julgada. O prazo da prescrição, neste momento, é de:
@@ -904,6 +918,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]] (`MATERIAS/P1 - Penal.md:1299` e `:1340`) · grifado em vermelho
 > > > **Fonte:** cofre `MATERIAS/P1 - Penal.md:1299`, `:1340`; `inbox/CP - Decreto-Lei 2.848-1940 (Planalto, compilado).txt:1011`
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Gerais) Q50 (gab. B, oficial), acórdão confirmatório interrompe a prescrição · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q50]]
 >
 > > [!question]- 04/11 17:48 · Direito Penal · Treino de prescrição (estilo FCC, item ilustrativo, sem lastro de prova) — depois do trânsito: pena aplicada nos mesmos prazos do art. 109, sem redução
 > > Para o condenado **não** reincidente, a prescrição depois do trânsito em julgado da sentença condenatória:
@@ -928,6 +944,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]] · o art. 110, *caput*, não está na nota
 > > > **Fonte:** `inbox/CP - Decreto-Lei 2.848-1940 (Planalto, compilado).txt:1031`
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Gerais) Q50 (gab. B, oficial), acórdão confirmatório interrompe a prescrição · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q50]]
 >
 > > [!question]- 04/11 17:48 · Direito Penal · Treino de prescrição (estilo FCC, item ilustrativo, sem lastro de prova) — só a defesa recorre: pena aplicada, termo inicial nunca anterior à denúncia
 > > A sentença condena o réu a 2 anos de reclusão. O Ministério Público não recorre, e só a defesa apela. A partir daí, a prescrição regula-se:
@@ -952,6 +970,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]] (`MATERIAS/P1 - Penal.md:1305`) · grifado em vermelho
 > > > **Fonte:** cofre `MATERIAS/P1 - Penal.md:1305`; `inbox/CP - Decreto-Lei 2.848-1940 (Planalto, compilado).txt:1031`
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Gerais) Q50 (gab. B, oficial), acórdão confirmatório interrompe a prescrição · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q50]]
 >
 > > [!question]- 04/11 13:39 · Direito Penal · Treino de prescrição (estilo FCC, item ilustrativo, sem lastro de prova) — antes do trânsito: pena máxima cominada, não a aplicada
 > > Antes de transitar em julgado a sentença final, a prescrição regula-se, em regra, pelo(a):
@@ -983,6 +1003,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]] (`MATERIAS/P1 - Penal.md:1293` e `:1337`) · grifado em vermelho
 > > > **Fonte:** cofre `MATERIAS/P1 - Penal.md:1293`, `:1337`; `inbox/CP - Decreto-Lei 2.848-1940 (Planalto, compilado).txt:1011`
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Gerais) Q50 (gab. B, oficial), acórdão confirmatório interrompe a prescrição · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q50]]
 >
 > > [!question]- 04/11 13:39 · Direito Penal · Treino de prescrição (estilo FCC, item ilustrativo, sem lastro de prova) — depois do trânsito, a pena aplicada entra nos degraus do art. 109
 > > Um condenado **não** reincidente recebeu 3 anos de reclusão, com trânsito em julgado, por crime de pena máxima de 6 anos. O prazo da prescrição da pretensão executória é de:
@@ -1014,6 +1036,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]] (`MATERIAS/P1 - Penal.md:1300` e `:1341`) · grifado em vermelho; o art. 110, *caput*, não está na nota
 > > > **Fonte:** cofre `MATERIAS/P1 - Penal.md:1300`, `:1341`; `inbox/CP - Decreto-Lei 2.848-1940 (Planalto, compilado).txt:1031`
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Gerais) Q50 (gab. B, oficial), acórdão confirmatório interrompe a prescrição · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q50]]
 >
 > > [!question]- 04/11 13:16 · Direito Penal · Treino de prescrição (estilo FCC, item ilustrativo, sem lastro de prova) — reincidente: executória pela pena aplicada, prazo aumentado de um terço
 > > Um réu reincidente foi condenado, com trânsito em julgado, a 2 anos de reclusão por crime de pena máxima de 4 anos. O prazo da prescrição da pretensão executória é de:
@@ -1045,6 +1069,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]] (`MATERIAS/P1 - Penal.md:1337-1343`) · o art. 110, *caput*, não está na nota (não grifei)
 > > > **Fonte:** cofre `MATERIAS/P1 - Penal.md:1342` (art. 109, V) e `Erradas/ERRO DIREITO PENAL.md:225` (art. 110, *caput*, pelo comentário do TEC)
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Gerais) Q50 (gab. B, oficial), acórdão confirmatório interrompe a prescrição · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q50]]
 
 ### 03/11
 
@@ -1080,6 +1106,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Penal#Conflitos de Leis Penais no Tempo (arts. 1º e 2º do CP)]] (`MATERIAS/P1 - Penal.md:63`) · grifado em vermelho
 > > > **Fonte:** cofre `MATERIAS/P1 - Penal.md:56-100` (tabela de hipóteses e texto literal dos arts. 1º e 2º do CP); sem PDF-fonte conferido, baseado só na nota
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova I) Q59 (gab. A, oficial), lei 8.137 mais grave não retroage · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q59]]
 >
 > > [!question]- 03/11 (mesma captura, sem hora registrada) · Penal · VUNESP (Investigador, PC-SP, 2023, #2741123) — Concurso de pessoas: crime menos grave (art. 29, § 2º) e participação de menor importância (§ 1º)
 > > No concurso de pessoas, quando um dos agentes concorrentes quis participar de crime menos grave `____`. Quando a participação for de menor importância `____`. Assinale a alternativa que completa, **correta e respectivamente**, as lacunas de acordo com o art. 29 do CP.
@@ -1218,6 +1246,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]] (`MATERIAS/P1 - Penal.md:1289`) — traz o art. 109 e o § 1º do art. 110. O *caput* do art. 110 (+1/3 do reincidente) e a **Súmula 497** **não estão** no cofre; só aparece a súmula no resumo de bancas deste caderno de erros (CEBRASPE, linha 48). Não acrescentei nada à nota (isso é do `/triar-inbox`).
 > > > **Fonte:** comentário do TEC (art. 110 e Súmula 497); cofre `MATERIAS/P1 - Penal.md:1293` e `1305`.
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Gerais) Q50 (gab. B, oficial), acórdão confirmatório interrompe a prescrição · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q50]]
 >
 > > [!question]- 03/11 (mesma captura, sem hora registrada) · Penal · FCC (Defensor Público, DPE-GO, 2021, #1752348) — Causa interruptiva (art. 117) × impeditiva (art. 116)
 > > Constitui causa interruptiva da prescrição
@@ -1253,6 +1283,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]] (`MATERIAS/P1 - Penal.md:1289`) — o art. 117 está literal (`:1347`) e o rol resumido; o **art. 116** (causas impeditivas) **não está** no cofre.
 > > > **Fonte:** comentário do TEC (arts. 116 e 117); cofre `MATERIAS/P1 - Penal.md:1309-1316` e `1347-1354`.
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** ✅ Condiz — FGV 2023 SEFAZ-MG (Gerais) Q50 (gab. B, oficial), acórdão confirmatório interrompe a prescrição · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q50]]
 >
 > > [!question]- 03/11 (mesma captura, sem hora registrada) · Penal · FCC (Procurador Legislativo, CL-DF, 2018, #682663) — Prescrição: pena no estrangeiro suspende; multa isolada prescreve em 2 anos
 > > A prescrição
@@ -1291,6 +1323,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]] (`MATERIAS/P1 - Penal.md:1289`) — traz o art. 115 (com a ressalva da Lei 15.160/2025 sobre violência sexual contra a mulher) e o art. 117. Os **arts. 114, 116 e 119** **não estão** no cofre. Obs.: o art. 115 do cofre tem a ressalva da Lei 15.160/2025, que o comentário do TEC (de 2018) não menciona.
 > > > **Fonte:** comentário do TEC (arts. 114, 115, 116, 117 e 119); cofre `MATERIAS/P1 - Penal.md:1306-1309` e `1345-1347`.
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Gerais) Q50 (gab. B, oficial), acórdão confirmatório interrompe a prescrição · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q50]]
 >
 > > [!question]- 03/11 23:00 · Direito Penal · Treino de Prescrição (estilo FCC, item ilustrativo, sem lastro de prova) — Crime continuado: a prescrição não soma o acréscimo da continuação
 > > Um crime continuado teve a pena fixada na sentença, com aumento pela continuação, e a sentença transitou em julgado. Para calcular a prescrição, deve-se considerar a pena
@@ -1315,6 +1349,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]] (`MATERIAS/P1 - Penal.md:1289`) — a **Súmula 497 não está** na nota; entra pelo texto da entrada de 03/11 (#2152407) deste caderno. Não grifei em vermelho porque o dispositivo não está na nota.
 > > > **Fonte:** entrada #2152407 deste caderno (comentário do TEC); lote 7 da `/aula`, item 1; reincidência do erro de #2152407.
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Gerais) Q50 (gab. B, oficial), acórdão confirmatório interrompe a prescrição · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q50]]
 >
 > > [!question]- 03/11 23:00 · Direito Penal · Treino de Prescrição (estilo FCC, item ilustrativo, sem lastro de prova) — Multa alternativa ou cumulativa prescreve no prazo da pena privativa
 > > Um tipo penal comina, **alternativamente**, pena de detenção ou de multa. Nesse caso, a prescrição da pena de multa ocorre
@@ -1339,6 +1375,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]] (`MATERIAS/P1 - Penal.md:1289`) — o art. 114 **não está** na nota; entra pelo texto da entrada de 03/11 (#682663) deste caderno. Sem grifo vermelho na nota pelo mesmo motivo.
 > > > **Fonte:** entrada #682663 deste caderno (comentário do TEC); lote 7 da `/aula`, item 3; o art. 114, I, já tinha sido erro hoje.
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Gerais) Q50 (gab. B, oficial), acórdão confirmatório interrompe a prescrição · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q50]]
 >
 > > [!question]- 03/11 23:30 · Direito Penal · Treino de Prescrição (estilo FCC, item ilustrativo, sem lastro de prova) — Reincidente: prazo +1/3 sobre a pena aplicada, depois do trânsito
 > > O condenado **reincidente**, com sentença condenatória transitada em julgado, tem os prazos de prescrição
@@ -1366,6 +1404,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]] (`MATERIAS/P1 - Penal.md:1289`) — o art. 110, *caput*, **não está** na nota; entra pela entrada de 03/11 (#2152407) deste caderno. Sem grifo vermelho na nota pelo mesmo motivo.
 > > > **Fonte:** entrada #2152407 deste caderno (comentário do TEC); lote 8 da `/aula`, item 1; **reincidência do mesmo ponto, agora com certeza**.
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Gerais) Q50 (gab. B, oficial), acórdão confirmatório interrompe a prescrição · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q50]]
 >
 > > [!question]- 03/11 23:30 · Direito Penal · Treino de Concurso de crimes (estilo FCC, item ilustrativo, sem lastro de prova) — Concurso formal impróprio: desígnios autônomos cumulam as penas
 > > Mediante **uma só ação dolosa**, e com **desígnios autônomos** em relação a cada resultado, o agente pratica dois crimes. As penas
@@ -1426,6 +1466,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Penal#Conflitos de Leis Penais no Tempo (arts. 1º e 2º do CP)]] (`MATERIAS/P1 - Penal.md:64` e `:82`) · grifado em vermelho
 > > > **Fonte:** cofre `MATERIAS/P1 - Penal.md:64`, `:82` (texto literal do art. 2º do CP, Planalto); baseado só na nota
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova I) Q59 (gab. A, oficial), lei 8.137 mais grave não retroage · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q59]]
 
 ### 26/10
 
@@ -1457,6 +1499,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Penal#Conflitos de Leis Penais no Tempo (arts. 1º e 2º do CP)]] — já traz legalidade, anterioridade, reserva legal e a retroatividade benéfica (art. 5º, XL). A **taxatividade** não aparece no cofre, e o heading `-Princípios` está só com o tracker, sem conteúdo.
 > > > **Fonte:** comentário do TEC (cita Capez); cofre `MATERIAS/P1 - Penal.md:56`.
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova I) Q59 (gab. A, oficial), lei 8.137 mais grave não retroage · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q59]]
 >
 > > [!question]- 26/10 (mesma captura, sem hora registrada) · Penal · FCC (AFRE, SEFAZ-SP, 2026, #3845725) — Lei municipal que "regulariza" o ato não faz abolitio criminis (art. 359-B)
 > > O Prefeito do Município "A" deliberadamente ordenou a inscrição em restos a pagar de despesas sem prévio empenho. Cinco meses após a prática do ato, e antes da formalização da acusação pelo Ministério Público, sobreveio lei municipal que, de forma expressa, reconheceu como regulares, para fins contábeis e orçamentários, as inscrições realizadas, conferindo-lhes validade retroativa. A partir da vigência da lei municipal, a conduta do Prefeito

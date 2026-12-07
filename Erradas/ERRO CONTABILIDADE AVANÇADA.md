@@ -55,6 +55,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]]
 > > > **Fonte:** MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1866
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q9 (gab. D, oficial), mudança de política e erro: onde registrar · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q9]]
 >
 > > [!question]- 03/12 12:06 · Contabilidade Geral · Treino de Operações com Mercadorias pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — Conta Mista de Mercadorias recebe EI e Compras a débito e Vendas a crédito
 > > Em relação à dinâmica contábil do inventário permanente e do inventário periódico nas operações com mercadorias, assinale a alternativa incorreta.
@@ -171,6 +173,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#Custeio por Absorção: Caso Geral sem Departamentalização]]
 > > > **Fonte:** MATERIAS/P2 - Contabilidade Avançada e de Custos.md:8130 (Cap. TEC Custeio, p. 3 e 24)
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q19 (gab. E, oficial), custo dos bonés com rateio pela mão de obra · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q19]]
 >
 > > [!question]- 29/11 11:34 · Contabilidade Avançada · Treino de MEP de coligada no exterior pela /simulado (estilo FCC, item ilustrativo, sem lastro de prova) — AAC reflexo também aumenta o investimento
 > > A Ponte S.A. comprou 30% da coligada Nordic AB (moeda funcional: coroa sueca) em 31/12/2024 por R$ 30.000.000. Lucro da Nordic em 2025, convertido: R$ 20.000.000. PL da Nordic em 31/12/2025, convertido: Capital 80.000.000; Reservas de Lucros 40.000.000; Ajustes acumulados de conversão 10.000.000; Total 130.000.000. Nas demonstrações de 2025, a Ponte S.A. deve apresentar
@@ -337,6 +341,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#Custeio por Absorção: Caso Geral sem Departamentalização]]
 > > > **Fonte:** MATERIAS/P2 - Contabilidade Avançada e de Custos.md:8130 (Cap. TEC Custeio, p. 3 e 24)
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q19 (gab. E, oficial), custo dos bonés com rateio pela mão de obra · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q19]]
 
 ### 26/11
 
@@ -1011,6 +1017,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#- Subvenções (CPC 07);]]
 > > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:7385-7387` · `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3956` (Lei 6.404, art. 195-A)
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q16 (gab. D, oficial), subvenção em ativo não monetário · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q16]]
 >
 > > [!question]- 23/11 16:21 · Contabilidade Avançada · Treino de método de custo (dividendos) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — dividendo até 6 meses da compra reduz o custo
 > > Em 10/03, a Cia. X comprou 8% da Cia. Y, sem influência significativa, e avaliou a participação ao custo. Em 20/07, recebeu R$ 40.000 de dividendos de Y. O registro correto é
@@ -1042,6 +1050,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);]]
 > > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5499-5500` · `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5509` (RIR, art. 416)
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q10 (gab. B, oficial), mEP com lucro não realizado em estoque · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q10]]; FGV 2022 SEFAZ-AM (Prova II) Q11 (gab. A, oficial), resultado da compradora na venda entre coligadas · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q11]]
 >
 > > [!question]- 23/11 16:21 · Contabilidade Avançada · Treino de MEP (reflexo do ORA) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — ORA reflexo vai ao PL, não à receita de equivalência
 > > A Cia. A tem 40% da coligada B, registrados por R$ 200.000 no início do ano. No ano, B teve lucro de R$ 60.000, declarou dividendos de R$ 20.000 e reconheceu ORA credor de R$ 10.000. No balanço de A, o investimento e a receita de equivalência na DRE são, respectivamente,
@@ -1130,6 +1140,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#- Demonstração de Fluxo de Caixa (CPC 03)]]
 > > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:7182` · `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:7221-7224` (CPC 03, itens 12 e 17-e)
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q5 (gab. C, oficial), juros pagos fora do padrão encorajado · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q5]]
 >
 > > [!question]- 23/11 16:44 · Contabilidade Avançada · Treino de MEP (prejuízo além do investimento) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — controlada reconhece todo o prejuízo, com provisão
 > > A parcela da investidora no prejuízo da investida (R$ 150.000) supera o valor contábil do investimento (R$ 100.000). Não há garantias nem obrigações assumidas. É **correto** afirmar:
@@ -1474,6 +1486,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#Definições — diferença entre gastos, despesas, custos e perdas]]
 > > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:7817` e `:7818` (TEC / Eliseu Martins, p. 1–2)
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q17 (gab. D, oficial), custos de produção do mês · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q17]]
 >
 > > [!question]- 21/11 13:23 · Contabilidade de Custos · Treino de custo padrão, variação dos CIF pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — compara o real com o aplicado (taxa × volume real), não com o orçado
 > > O CIF orçado foi de R$ 300.000 para 100.000 unidades (taxa padrão de R$ 3,00). No real, foram produzidas 110.000 unidades, com CIF de R$ 320.000. A variação total dos CIF (custo real − custo aplicado) foi de:
@@ -1504,6 +1518,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#Custo Padrão]]
 > > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:8421`
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q18 (gab. E, oficial), custo padrão corrente · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q18]]; FGV 2022 SEFAZ-AM (Prova II) Q23 (gab. B, oficial), custos estimados · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q23]]
 
 ### 20/11
 
@@ -2321,6 +2337,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#- Intangível (CPC 04);]]
 > > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2822` e `:2853-2854`
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Gerais) Q70 (gab. B, oficial), ativo intangível na Lei 6.404 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q70]]
 >
 > > [!question]- 17/11 15:39 · Contabilidade Avançada · Treino de DVA (CPC 09) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — insumos na DVA com tributos, recuperáveis ou não
 > > Na DVA, os insumos adquiridos de terceiros (CMV, materiais, energia) são apresentados:
@@ -3025,6 +3043,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5660`–`:5664`) · grifei em vermelho "descontinua o reconhecimento de perdas adicionais" (`:5661`)
 > > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5659–5664` (CPC 18 R3, itens 38, 39 e 39A, p. 85–91)
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q10 (gab. B, oficial), mEP com lucro não realizado em estoque · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q10]]; FGV 2022 SEFAZ-AM (Prova II) Q11 (gab. A, oficial), resultado da compradora na venda entre coligadas · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q11]]
 >
 > > [!question]- 12/11 08:34 · Contabilidade Avançada · Treino de MEP (estilo FCC, item ilustrativo, sem lastro de prova) — perdeu a influência significativa: o MEP acaba na data e o ORA vai para o resultado
 > > A investidora perde a influência significativa sobre a coligada e a participação remanescente passa a ser um ativo financeiro, mensurado pelo CPC 48. Nessa data, a investidora deve:
@@ -3058,6 +3078,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5631`–`:5635`) · grifei em vermelho "a partir da data em que o investimento deixar de ser coligada" (`:5631`)
 > > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5630–5642` (CPC 18 R3, itens 20 e 22, p. 58–59)
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q10 (gab. B, oficial), mEP com lucro não realizado em estoque · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q10]]; FGV 2022 SEFAZ-AM (Prova II) Q11 (gab. A, oficial), resultado da compradora na venda entre coligadas · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q11]]
 >
 > > [!question]- 12/11 08:35 · Contabilidade Avançada · Treino de MEP (estilo FCC, item ilustrativo, sem lastro de prova) — dividendo de participação avaliada pelo custo: até seis meses da compra, abate o investimento
 > > Pelo método de custo, a companhia recebeu dividendos de uma participação societária adquirida cinco meses antes, sem distribuição deliberada na data da compra. Esse recebimento deve ser registrado como:
@@ -3082,6 +3104,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5498`–`:5500`) · grifei em vermelho "redução do custo do investimento" (`:5499`)
 > > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5495–5512` (art. 183, III da Lei 6.404/76 e art. 416 do RIR, p. 6–10)
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q10 (gab. B, oficial), mEP com lucro não realizado em estoque · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q10]]; FGV 2022 SEFAZ-AM (Prova II) Q11 (gab. A, oficial), resultado da compradora na venda entre coligadas · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q11]]
 >
 > > [!question]- 12/11 09:01 · Contabilidade Avançada · Treino de conversão de câmbio (estilo FCC, item ilustrativo, sem lastro de prova) — capital social pela taxa histórica e lucros acumulados pela média
 > > Na conversão das demonstrações de uma controlada no exterior, o capital social e os lucros acumulados são convertidos, respectivamente, pela taxa:
@@ -3226,6 +3250,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#- Intangível (CPC 04);]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2881`–`:2892`) · grifei em vermelho "NÃO é amortizado" (`:2884`)
 > > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2881–2892` (CPC 04, vida útil definida × indefinida) e `:2269` (valor recuperável = maior)
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Gerais) Q70 (gab. B, oficial), ativo intangível na Lei 6.404 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q70]]
 >
 > > [!question]- 12/11 12:00 · Contabilidade Avançada · Treino de definição de intangível × baixa de PECLD (estilo FCC, item ilustrativo, sem lastro de prova) — controle é requisito do intangível
 > > Sobre ativos intangíveis e a baixa de créditos incobráveis, está correta:
@@ -3257,6 +3283,8 @@ tags:
 > > > [[P2 - Contabilidade Avançada e de Custos#- Intangível (CPC 04);]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2810`–`:2827`) · grifei em vermelho "Poder de obter os benefícios econômicos futuros" (`:2820`)
 > > > [[P2 - Contabilidade Avançada e de Custos#- Perda Estimada com Crédito de Liquidação Duvidosa (PECLD);]] (`:2174`–`:2179`) · grifei em vermelho "não uma despesa nova" (`:2179`)
 > > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2810–2827` (CPC 04, definição e controle) e `:2179` (baixa com PECLD)
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Gerais) Q70 (gab. B, oficial), ativo intangível na Lei 6.404 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q70]]
 
 ### 11/11
 
@@ -3324,6 +3352,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#Estrutura Matricial (Linhas × Colunas)]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5183`) · grifei em vermelho "Ajustes de exercícios anteriores" (5183)
 > > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5183` (CPC 26 (R1), item 106(b) — PDF, p. 71–72); liga [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]]
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q9 (gab. D, oficial), mudança de política e erro: onde registrar · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q9]]
 >
 > > [!question]- 11/11 12:50 · Contabilidade Avançada · Treino de DMPL pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — absorver prejuízo com reserva de lucros não altera o total do PL
 > > Sobre operações que passam pela DMPL, é correto afirmar que
@@ -3394,7 +3424,7 @@ tags:
 > > > [[P2 - Contabilidade Avançada e de Custos#- Estoques (CPC 16)]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3903`, `:3922` e `:3947`) · grifei em vermelho "deduzido dos custos estimados para conclusão do bem e dos gastos necessários para efetivar a venda" (3947)
 > > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3903-3923` e `:3947` (CPC 16)
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q69 (gab. C, oficial), custo do estoque e perda anormal · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q69]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q69 (gab. C, oficial), custo do estoque e perda anormal · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q69]] — **SEFAZ-MG:** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Gerais) Q72 (gab. E, oficial), lucro bruto com redução ao valor realizável · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q72]]
 
 ### 09/11
 
@@ -3493,6 +3523,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#- Tributos sobre Lucro (CPC 32); e]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1627` e tabela `:1637`) · grifei em vermelho "ativo" na linha da provisão para garantia (1637)
 > > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1627` (CPC 32, item 24, p. 11) e `:1637` (item 25, p. 12)
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q4 (gab. E, oficial), lucro líquido com prejuízo fiscal e provisão · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q4]]
 
 ### 06/11
 
@@ -3527,6 +3559,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#- Tributos sobre Lucro (CPC 32); e]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1650`) · grifei em vermelho "para todas as diferenças temporárias dedutíveis" (1650; o resumo da linha 1626 já tem grifo)
 > > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1614-1650` (CPC 32, itens 5, 15 e 24)
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q4 (gab. E, oficial), lucro líquido com prejuízo fiscal e provisão · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q4]]
 
 ### 03/11
 
@@ -3559,7 +3593,7 @@ tags:
 > > > [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:754`) · grifado em vermelho
 > > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:754`; sem PDF-fonte do CPC 23 no cofre, baseado só na nota
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (Políticas, erros e estimativas contábeis (CPC 23)), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q76 (gab. C, preliminar), CPC 23: erro imaterial · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q76]].
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading (Políticas, erros e estimativas contábeis (CPC 23)), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q76 (gab. C, preliminar), CPC 23: erro imaterial · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q76]]. — **SEFAZ-AM:** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q9 (gab. D, oficial), mudança de política e erro: onde registrar · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q9]]
 >
 > > [!question]- 03/11 15:57 · Contabilidade Avançada · Treino de CPC 23 (estilo FCC, item ilustrativo, sem lastro de prova) — erro imaterial não intencional: sem aplicação
 > > A entidade descobre um erro **imaterial**, **não intencional**, de período anterior. Pelo CPC 23, o tratamento é:
@@ -3591,7 +3625,7 @@ tags:
 > > > [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:766`) · grifado em vermelho
 > > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:766`; sem PDF-fonte do CPC 23 no cofre, baseado só na nota
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** ✅ Condiz — FCC 2026 ISS Manaus (Gerais) Q76 (gab. C, preliminar), CPC 23: erro imaterial · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q76]], cobrou a mesma regra.
+> > **Prova anterior (07/12 · 24 provas absorvidas):** ✅ Condiz — FCC 2026 ISS Manaus (Gerais) Q76 (gab. C, preliminar), CPC 23: erro imaterial · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q76]], cobrou a mesma regra. — **SEFAZ-AM:** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q9 (gab. D, oficial), mudança de política e erro: onde registrar · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q9]]
 >
 > > [!question]- 03/11 15:57 · Contabilidade Avançada · Treino de CPC 23 (estilo FCC, item ilustrativo, sem lastro de prova) — impraticável a retroação: saldo mais antigo praticável, ajuste no PL
 > > Se for **impraticável** determinar o efeito, em períodos anteriores, de uma mudança de política contábil, a nova política:
@@ -3621,7 +3655,7 @@ tags:
 > > > [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:775`) · grifado em vermelho
 > > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:775`; sem PDF-fonte do CPC 23 no cofre, baseado só na nota
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (Políticas, erros e estimativas contábeis (CPC 23)), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q76 (gab. C, preliminar), CPC 23: erro imaterial · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q76]].
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading (Políticas, erros e estimativas contábeis (CPC 23)), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q76 (gab. C, preliminar), CPC 23: erro imaterial · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q76]]. — **SEFAZ-AM:** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q9 (gab. D, oficial), mudança de política e erro: onde registrar · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q9]]
 >
 > > [!question]- 03/11 16:20 · Contabilidade Avançada · Treino de CPC 23 (estilo FCC, item ilustrativo, sem lastro de prova) — política nova para transação inédita não é mudança de política
 > > Uma entidade adota, pela primeira vez, uma política para um tipo de transação que nunca havia ocorrido. Essa adoção:
@@ -3652,7 +3686,7 @@ tags:
 > > > [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:752`) · grifado em vermelho
 > > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:752`; sem PDF-fonte do CPC 23 no cofre, baseado só na nota
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo heading (Políticas, erros e estimativas contábeis (CPC 23)), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q76 (gab. C, preliminar), CPC 23: erro imaterial · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q76]].
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading (Políticas, erros e estimativas contábeis (CPC 23)), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q76 (gab. C, preliminar), CPC 23: erro imaterial · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q76]]. — **SEFAZ-AM:** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q9 (gab. D, oficial), mudança de política e erro: onde registrar · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q9]]
 
 ### 24/10
 
@@ -3691,6 +3725,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#Definições — diferença entre gastos, despesas, custos e perdas]] — bloco 1, grifado em vermelho agora.
 > > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3761` · PDF TEC Concursos, Definições - Diferença entre Gastos, Despesas, Custos e Perdas, p.1–2
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q17 (gab. D, oficial), custos de produção do mês · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q17]]
 >
 > > [!question]- 24/10 15:11 · Contabilidade de Custos · Treino de definições de custos (estilo FCC, item ilustrativo, sem lastro de prova) — custo no uso, despesa na venda
 > > Uma indústria usou, na fabricação, matéria-prima que estava no estoque e, depois, vendeu o produto acabado. O valor dessa matéria-prima é classificado, respectivamente, no momento do uso na fabricação e no momento da venda, como:
@@ -3727,6 +3763,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#Definições — diferença entre gastos, despesas, custos e perdas]] — bloco 3 (tabela do caminho da matéria-prima), grifado em vermelho agora.
 > > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3786` · PDF TEC Concursos, Definições - Diferença entre Gastos, Despesas, Custos e Perdas, p.4–6
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q17 (gab. D, oficial), custos de produção do mês · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q17]]
 >
 > > [!question]- 24/10 19:20 · Contabilidade de Custos · Treino de custeio por absorção (estilo FCC, item ilustrativo, sem lastro de prova) — rateio dos indiretos proporcional aos diretos
 > > Uma fábrica produz os produtos X e Y. Os custos diretos são R$ 60.000,00 (X) e R$ 40.000,00 (Y). Os custos indiretos de R$ 20.000,00 são rateados proporcionalmente aos custos diretos. O custo indireto apropriado a X é:
@@ -3759,6 +3797,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#Custeio por Absorção: Caso Geral sem Departamentalização]] — 3º passo, grifado em vermelho agora.
 > > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:4011` · PDF TEC Concursos, Custeio por Absorção: Caso Geral sem Departamentalização, p.5–6
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q19 (gab. E, oficial), custo dos bonés com rateio pela mão de obra · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q19]]
 
 ### 30/09
 
@@ -3801,7 +3841,7 @@ tags:
 > > > [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado Abrangente (DRA); e]] — a conversão cambial de operações no exterior (linha 2142) foi grifada agora. A lista de ORA do cofre traz AAP (ativos "disponíveis para venda", CPC 38) e **não** o item "ativos financeiros ao VJ por ORA" (CPC 48) nem a regra de que a propriedade para investimento a valor justo vai ao resultado; ficam fora do cofre.
 > > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2142` · comentário do TEC, com CPC 02 e CPC 28 · TEC #4122852
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🟰 É a própria questão da prova — a FCC 2026 SEFAZ-CE Q52 (gab. B, preliminar) é este registro: marcou D, o gabarito é B, como aqui · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q52]] · E a FCC 2026 SEFAZ-GO (Específicos) Q27 (gab. A, preliminar) cobriu o outro lado do valor justo por OCI: só os juros dos ativos a VJORA vão ao resultado, o restante da variação vai ao OCI · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q27]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🟰 É a própria questão da prova — a FCC 2026 SEFAZ-CE Q52 (gab. B, preliminar) é este registro: marcou D, o gabarito é B, como aqui · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q52]] · E a FCC 2026 SEFAZ-GO (Específicos) Q27 (gab. A, preliminar) cobriu o outro lado do valor justo por OCI: só os juros dos ativos a VJORA vão ao resultado, o restante da variação vai ao OCI · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q27]]
 >
 > > [!question]- 30/09 (mesma captura, sem hora registrada) · Contabilidade Avançada · FCC (Analista Legislativo, ALERR, 2026) — Dividendo mínimo obrigatório e adicional: teto da reserva legal
 > > O Patrimônio Líquido apresentado por uma empresa no Balanço Patrimonial de 31/12/2024 era composto pelas contas a seguir: Capital Social 12.000.000 · Reserva Legal 2.100.000 · Reserva Estatutária 600.000 · Reserva de Lucros a Realizar 150.000 · Reserva para Contingências 450.000 · Total do PL 15.300.000.
@@ -3845,7 +3885,7 @@ tags:
 > > > [[P2 - Contabilidade Avançada e de Custos#- Dividendos e Juros sobre Capital Próprio; e]] (50% com estatuto omisso, linha 1865, e "reservas constituídas no ano da distribuição", linha 1859) e [[P2 - Contabilidade Avançada e de Custos#Reserva Legal]] (teto de 20% do capital social, linha 1059): todos grifados agora. A regra de que a reserva estatutária fica fora do ajuste e o tratamento da reversão da RLR no adicional **não estão escritos** no cofre. O enunciado diz "31/12/2024" mas o lucro é de 2025 (o TEC lê como 31/12/2025; não muda a conta).
 > > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1059`, `:1859` e `:1865` · comentário do TEC, com Lei 6.404/76 arts. 193 e 202 · TEC #4110671
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** ✅ Condiz — FCC 2026 SEFAZ-CE (Gerais) Q67 (gab. A, preliminar) cobrou a mesma regra: o dividendo obrigatório incide sobre o lucro líquido deduzido da reserva legal constituída no período; a FCC 2026 SEFAZ-CE Q54 (Específicos, gab. E, preliminar) cobrou outro ângulo, o teto de 20% do capital para a reserva legal com dividendo de 25% pelo estatuto · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q67]] · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q54]] · E a FCC 2026 SEFAZ-GO (Básicos) Q67 (gab. C, preliminar) repetiu a regra: o dividendo obrigatório de 25% incide sobre o lucro líquido deduzido da reserva legal · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q67]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** ✅ Condiz — FCC 2026 SEFAZ-CE (Gerais) Q67 (gab. A, preliminar) cobrou a mesma regra: o dividendo obrigatório incide sobre o lucro líquido deduzido da reserva legal constituída no período; a FCC 2026 SEFAZ-CE Q54 (Específicos, gab. E, preliminar) cobrou outro ângulo, o teto de 20% do capital para a reserva legal com dividendo de 25% pelo estatuto · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q67]] · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q54]] · E a FCC 2026 SEFAZ-GO (Básicos) Q67 (gab. C, preliminar) repetiu a regra: o dividendo obrigatório de 25% incide sobre o lucro líquido deduzido da reserva legal · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q67]]
 
 ### 27/09
 
@@ -3877,7 +3917,7 @@ tags:
 > > > [[P2 - Contabilidade Avançada e de Custos#5. Resultado da Equivalência Patrimonial (REP)|Resultado da Equivalência Patrimonial (REP)]] — a nota já registra o "Resultado Negativo de Equivalência Patrimonial" (limite ao saldo do investimento em coligadas), mas não é texto literal de norma, então não grifei; o ponto específico testado aqui (que esse resultado transita pela DRE, não pela DMPL) não está explícito na nota.
 > > > **Fonte:** comentário do TEC (CPC 18 R2, método da equivalência patrimonial)
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** ✅ Condiz — a FCC 2026 SEFAZ-CE cobrou a mesma regra: na Q55 (gab. A, preliminar) o prejuízo de 4 mi da controlada gera equivalência negativa de 3,6 mi (90%), e na Q43 (gab. C) 90% × (−20 + 10) = −9 mi; a IBAM 2026 Guarulhos Q127 (gab. C, preliminar) cobrou o MEP só como método de avaliação de coligada (influência significativa, CPC 18/art. 248 da Lei 6.404) · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q55]] · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q43]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q127]] · E a FCC 2026 SEFAZ-GO (Específicos) Q31 (gab. D, preliminar) cobrou outro ângulo do MEP: a equivalência de 40% do lucro e o dividendo apenas proposto, que não reduz o investimento · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q31]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** ✅ Condiz — a FCC 2026 SEFAZ-CE cobrou a mesma regra: na Q55 (gab. A, preliminar) o prejuízo de 4 mi da controlada gera equivalência negativa de 3,6 mi (90%), e na Q43 (gab. C) 90% × (−20 + 10) = −9 mi; a IBAM 2026 Guarulhos Q127 (gab. C, preliminar) cobrou o MEP só como método de avaliação de coligada (influência significativa, CPC 18/art. 248 da Lei 6.404) · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q55]] · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q43]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q127]] · E a FCC 2026 SEFAZ-GO (Específicos) Q31 (gab. D, preliminar) cobrou outro ângulo do MEP: a equivalência de 40% do lucro e o dividendo apenas proposto, que não reduz o investimento · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q31]]
 >
 > > [!question]- 27/09 (mesma captura, sem hora registrada) · Contabilidade Avançada · FGV (ALEGO 2026) — Ativo Imobilizado (NBC TG 27): divulgação de indenização de terceiros
 > > TEC #3823679. De acordo com a NBC TG 27 (R4) – Ativo Imobilizado, as demonstrações contábeis devem divulgar, entre outros pontos, o valor das indenizações de terceiros por itens do ativo imobilizado que tenham sido desvalorizados, perdidos ou abandonados, incluído no resultado, caso a informação não tenha sido divulgada separadamente, no corpo da(o)
@@ -3971,7 +4011,7 @@ tags:
 > > > Esse padrão (capitalizar juros compostos e depois aplicar uma correção sobre o saldo) segue a mesma lógica do método de **Empréstimos** do cofre (VCL → Encargos do Período → Saldo Líquido, `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:776`), mas a combinação específica juros + índice de preços **não está no cofre** — nada a grifar.
 > > > **Fonte:** resolução do professor colada na captura · cálculo conferido nesta resposta (sem necessidade de fonte externa — é matemática financeira, não dispositivo de norma)
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** 🔶 Mesmo tópico (passivo a juros compostos), outro ângulo — FCC 2026 SEFAZ-GO (Específicos) Q26 (gab. E, preliminar) calculou a despesa e o saldo das debêntures pela taxa efetiva, sem correção por índice de preços · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q26]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo tópico (passivo a juros compostos), outro ângulo — FCC 2026 SEFAZ-GO (Específicos) Q26 (gab. E, preliminar) calculou a despesa e o saldo das debêntures pela taxa efetiva, sem correção por índice de preços · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q26]]
 >
 > > [!question]- 22/09 20:12 · Contabilidade Avançada · FCC (SEFAZ AP 2022) — Empréstimo a custo amortizado: VCL, taxa efetiva e custo de transação
 > > TEC #2163349. No dia 01/12/2017 a empresa Endividada S.A. obteve um empréstimo nas seguintes condições negociadas com a instituição financeira:
@@ -4025,7 +4065,7 @@ tags:
 > > > [[P2 - Contabilidade Avançada e de Custos#- Empréstimos;|Contabilidade Avançada › Empréstimos]] — **grifado agora:** as fórmulas VCL = Valor do Empréstimo − Custo de Transação e Encargos = VCL × Taxa Efetiva (mesmo método do exemplo do cofre, só com números diferentes).
 > > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:776`
 > >
-> > **Prova anterior (05/12 · 20 provas absorvidas):** ✅ Condiz — a FCC 2026 SEFAZ-CE Q51 (gab. D, preliminar) cobrou a mesma regra: o custo de transação reduz o valor líquido recebido (22.000.000 − 608.765,77) e os encargos saem da taxa efetiva sobre ele (7,5% × 21.391.234,23 = 1.604.342,57) · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q51]] · E a FCC 2026 SEFAZ-GO (Específicos) Q26 (gab. E, preliminar) repetiu a regra: os custos de transação reduzem o valor líquido recebido e os juros saem pela taxa efetiva (9%) sobre ele · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q26]]
+> > **Prova anterior (07/12 · 24 provas absorvidas):** ✅ Condiz — a FCC 2026 SEFAZ-CE Q51 (gab. D, preliminar) cobrou a mesma regra: o custo de transação reduz o valor líquido recebido (22.000.000 − 608.765,77) e os encargos saem da taxa efetiva sobre ele (7,5% × 21.391.234,23 = 1.604.342,57) · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q51]] · E a FCC 2026 SEFAZ-GO (Específicos) Q26 (gab. E, preliminar) repetiu a regra: os custos de transação reduzem o valor líquido recebido e os juros saem pela taxa efetiva (9%) sobre ele · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q26]]
 
 ## 📎 Anotações antigas (por banca)
 

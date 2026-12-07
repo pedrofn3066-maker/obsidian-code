@@ -453,6 +453,8 @@ tags:
 > > > [[P2 - Direito Tributário#10. ITCMD e IPVA (art. 155, I e III, CF)]] — já estava grifado
 > > > [[P2 - Reforma Tributária#ITCMD: alíquota e contribuintes (arts. 156 e 157)]]
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:6757` · `MATERIAS/P2 - Reforma Tributária.md:3957` (LC 227, art. 156, II) · comentário do TEC
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Gerais) Q57 (gab. D, oficial), iPVA: alíquotas, diferenciação e noventena · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q57]]; FGV 2023 SEFAZ-MG (Gerais) Q58 (gab. A, oficial), iTCMD de imóvel e IPVA do veículo herdado · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q58]] — **SEFAZ-AM:** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q49 (gab. A, oficial), alíquota mínima do IPVA · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q49]]; FGV 2022 SEFAZ-AM (Prova II) Q55 (gab. A, oficial), iTCMD de imóvel · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q55]]
 >
 > > [!question]- 02/12 (caderno do QuestFlow, sem hora registrada) · Legislação Tributária Estadual (ITCMD) · FCC (Auditor Fiscal, SEFAZ-GO, 2026, #3976055) — progressividade do ITCMD
 > > De acordo com a Constituição Federal, a progressividade do ITCD será estabelecida levando-se em conta
@@ -544,6 +546,8 @@ tags:
 > > > [[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)]] — já estava grifado
 > > > [[P2 - Direito Tributário#10. ITCMD e IPVA (art. 155, I e III, CF)]]
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:6574` (ITBI: imóveis) e `:6757` (ITCMD) · comentário do TEC
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** ✅ Condiz — FGV 2023 SEFAZ-MG (Gerais) Q56 (gab. A, oficial), iTBI na hipoteca, na integralização e na laje · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q56]]; FGV 2023 SEFAZ-MG (Gerais) Q57 (gab. D, oficial), iPVA: alíquotas, diferenciação e noventena · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q57]]; FGV 2023 SEFAZ-MG (Gerais) Q58 (gab. A, oficial), iTCMD de imóvel e IPVA do veículo herdado · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q58]] — **SEFAZ-AM:** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q49 (gab. A, oficial), alíquota mínima do IPVA · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q49]]; FGV 2022 SEFAZ-AM (Prova II) Q55 (gab. A, oficial), iTCMD de imóvel · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q55]]
 
 ### 01/12
 
@@ -7632,6 +7636,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[#Base de cálculo — composição, inclusões e exclusões]] — art. 13 já está lá; não grifado agora. A cota de 25% dos Municípios (CF, art. 158, IV) vem do comentário do TEC: [[P2 - Direito Tributário#Repartição Constitucional de Receitas Tributárias.]] traz o art. 158, caput e §1º, mas o percentual não aparece literal.
 > > > **Fonte:** comentário do TEC (Q3764380); cofre `tag arquivo-sefaz-ba: MATERIAS/P2 - Legislação Tributária Estadual (BA).md:1284-1292`, `MATERIAS/P2 - Direito Tributário.md:2530`
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Gerais) Q53 (gab. E, oficial), repartição do IPI aos Estados · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q53]] — **SEFAZ-AM:** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q46 (gab. B, oficial), repartição do IR com o FPM · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q46]]
 >
 > > [!question]- 26/10 (mesma captura, sem hora registrada) · Legislação Tributária Estadual (ICMS na CF) · FCC (AFTE SEFAZ-PE 2022, #2235831) — DIFAL: quem é o sujeito passivo
 > > A Empresa A (Recife/PE), prestadora de serviços, contribuinte do ISSQN e não contribuinte do ICMS, compra da Empresa B (São Paulo/SP) computadores para o ativo imobilizado, usados exclusivamente na atividade-fim. Nessa operação interestadual há duas exigências de ICMS: uma pela saída, à alíquota interestadual (AI) da Empresa B paulista; outra pela entrada, com diferencial de alíquota (DIFAL) = alíquota interna do Estado destinatário − alíquota interestadual. Pela CF/88, sem substituição tributária ou antecipação e sem Simples Nacional, os sujeitos passivos e as alíquotas são, em cada Estado (sujeito passivo · alíquota):

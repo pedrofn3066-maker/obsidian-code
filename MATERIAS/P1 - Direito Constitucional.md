@@ -501,7 +501,17 @@ QUANTO À EXTENSÃO:
 > **O erro clássico:** confundir a **Constituição Semântica** de Loewenstein (instrumento de dominação autoritária) com a **Constituição Nominalista** (que busca sinceramente limitar o poder, mas esbarra no descompasso socioeconômico) ou trocar os autores, atribuindo a **Constituição Dirigente** (Canotilho) ou a **Constituição Dúctil** (Zagrebelsky) a Loewenstein.
 
 ## - Eficácia, Aplicação e Interpretação das normas constitucionais;
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q31 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Eficácia limitada institutiva × contida; a certa é "(B) limitada e de princípio institutivo, enquanto Antônio analisou uma norma de eficácia contida e de aplicabilidade imediata."
+> **Lastro:** PDF p. 8 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q31]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q31 (gab. E · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Força normativa das normas programáticas; a certa é "(E) possuem eficácia, mas de modo limitado, devendo direcionar a interpretação dos demais comandos da ordem jurídica, além de revogar as normas infraconstitucionais preexistentes que se mostrem incompatíveis com elas."
+> **Lastro:** PDF p. 7 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q31]]
 
 **3. Eficácia e Aplicabilidade das Normas Constitucionais** 🔥🔥
 
@@ -1131,7 +1141,17 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 > - [[P1 - Direito Administrativo#- Tratamento de dados pessoais pelo Poder Público: Lei nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais - LGPD).]]: a proteção de dados pessoais do inciso LXXIX, regulada pela LGPD.
 
 ### Teoria Geral dos Direitos Fundamentais e Tratados Internacionais de Direitos Humanos (art. 5º, §§ 1º a 4º)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q35 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Fundamentos dos Direitos Humanos; a certa é "(B) todos os grupos estão errados."
+> **Lastro:** PDF p. 9 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q35]]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q36 (gab. E · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — Tratado de direitos humanos com status de emenda; a certa é "(E) os tratados de Direitos Humanos que venham a ser aprovados em cada casa do Congresso Nacional, em dois turnos de votação, por uma maioria qualificada de três quintos dos votos…"
+> **Lastro:** PDF p. 9 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q36]]
 
 *(4. Aula 03 - ireitos e garantias fun, pp. 3–48)*
 
@@ -1297,7 +1317,12 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 > **O erro clássico:** afirmar que CPI pode decretar interceptação telefônica ou busca e apreensão domiciliar (ambas exigem ordem judicial!), ou confundir a **dissolução compulsória** de associação (que exige **decisão judicial transitada em julgado** — inciso XIX) com a **suspensão de atividades** (que exige apenas **decisão judicial**, sem necessidade de trânsito em julgado).
 
 ### Garantias Constitucionais Processuais e Penais (art. 5º, XXXIV a LXVII)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q40 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** jurisprudência — Depósito prévio no recurso administrativo; a certa é "(D) inconstitucional, na medida em que o depósito prévio, nos recursos administrativos, afronta a gratuidade inerente ao direito de petição."
+> **Lastro:** PDF p. 9 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q40]]
 
 *(6. Garantias Fundamentais e Ações Co, pp. 3–34)*
 
@@ -1493,8 +1518,13 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/378?indic
 > **Art. 9º:** "A decisão terá eficácia subjetiva limitada às partes e produzirá efeitos até o advento da norma regulamentadora. § 1º Poderá ser conferida eficácia ultra partes ou erga omnes à decisão, quando isso for inerente ou indispensável ao exercício do direito, da liberdade ou da prerrogativa objeto da impetração."
 
 ### -Habeas Data
-- [ ] status [dom:: 1] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/380?indice=1&materia=370)
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q32 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — Retificação de dados: habeas data; a certa é "(D) o habeas data."
+> **Lastro:** PDF p. 7 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q32]]
 
 - Finalidade: conhecimento de informações relativas ao próprio impetrante em bancos de dados de entidades governamentais ou de caráter público, ou retificação desses dados quando não se prefira via sigilosa (judicial ou administrativa). Natureza civil; gratuito.
 - Legitimidade ativa: qualquer pessoa física ou jurídica, nacional ou estrangeira. Legitimidade passiva: autoridade pública ou privada detentora do banco de dados de caráter público.
@@ -1673,6 +1703,11 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/375?indic
 > **Súmula Vinculante 40:** "A contribuição confederativa de que trata o art. 8º, IV, da Constituição Federal, só é exigível dos filiados ao sindicato respectivo."
 
 ### - Da Nacionalidade (arts. 12 e 13 da CF/1988)
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q33 (gab. E · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — Português equiparado e cargo eletivo; a certa é "(E) pode concorrer a cargo eletivo, salvo nos casos previstos na Constituição de 1988, se houver reciprocidade em favor de brasileiros."
+> **Lastro:** PDF p. 8 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q33]]
     
 #### Espécies de Nacionalidade (Brasileiros Natos e Naturalizados
 - [ ] status [dom:: 2] [peso:: 2]
@@ -1734,8 +1769,13 @@ Privativos de brasileiro nato: Presidente e Vice-Presidente da República; Presi
 > Art. 222. A propriedade de empresa jornalística e de radiodifusão sonora e de sons e imagens é privativa de brasileiros natos ou naturalizados há mais de dez anos, ou de pessoas jurídicas constituídas sob as leis brasileiras e que tenham sede no País.
 
 #### Perda da Nacionalidade
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3260?indice=1&materia=370)
+
+> [!warning]- Gabarito × nota
+> **Gabarito:** FGV 2023 · SEFAZ-MG (Gerais) · Q33, gab. E (oficial, definitivo): "(E) pode ser admitida, considerando que Ana perdeu a nacionalidade brasileira, o que deve ser declarado pela autoridade competente. "
+> **Nota:** traz a redação atual do art. 12 (EC 131/2023; quadro comparativo da reforma neste heading); por ela a resposta seria A.
+> **Pendência:** nenhuma na nota, que está atualizada; a questão é anterior à emenda e fica fora do simulado. · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q33]]
 
 Art. 5º, § 4º: perda declarada quando o brasileiro (i) tiver a naturalização cancelada por sentença judicial, por fraude no processo ou atentado contra a ordem constitucional/Estado Democrático (EC 131/23); (ii) fizer pedido expresso de perda da nacionalidade perante autoridade competente, ressalvada situação de apatridia (EC 131/23). A perda não ocorre por ato do Presidente da República, só por sentença judicial (na hipótese de naturalização) ou pelo próprio pedido.
 - § 5º: a renúncia não impede readquirir a nacionalidade originária, nos termos da lei.
@@ -1963,9 +2003,14 @@ Ou seja, **ao cumprir sua pena, João recuperou seus direitos políticos**, o q
 > Art. 16. A lei que alterar o processo eleitoral entrará em vigor na data de sua publicação, não se aplicando à eleição que ocorra até um ano da data de sua vigência.
 
 #### Partidos Políticos (art. 17 da CF/1988)
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3187?indice=1&materia=370)
 - A formação de **coligação** é faculdade dos partidos políticos para a disputa do pleito (art. 6º, caput, Lei nº 9.504/97), com existência **temporária**, restrita ao processo eleitoral.
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q34 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — Personalidade jurídica dos partidos; a certa é "(B) adquirem personalidade jurídica na forma da lei civil, devendo posteriormente registrar seus estatutos no Tribunal Superior Eleitoral, sendo a filiação partidária uma condição de elegibilidade."
+> **Lastro:** PDF p. 8 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q34]]
 
 - Livre criação, fusão, incorporação e extinção, respeitados soberania nacional, regime democrático, pluripartidarismo e direitos fundamentais; pessoas jurídicas de direito privado, com liberdade para estruturação interna.
 - Requisitos (art. 17): caráter nacional; proibição de recursos de entidade ou governo estrangeiro, ou subordinação a estes; prestação de contas à Justiça Eleitoral; funcionamento parlamentar conforme a lei.
@@ -2061,7 +2106,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3187?indi
 > - [[P1 - Direito Constitucional#- Intervenção Federal e Estadual (arts. 34 a 36 da CF/1988);]]: a autonomia do art. 18, caput, é o que a intervenção limita temporariamente, e em Município de Estado quem intervém é o Estado.
 
 ### União: Bens e Competências Exclusivas, Privativas, Comuns e Concorrentes (arts. 20 a 24 da CF/1988)
-- [x] status [dom:: 1] [peso:: 2] [prova:: 1] ✅ 2026-09-23
+- [x] status [dom:: 1] [peso:: 2] [prova:: 2] ✅ 2026-09-23
 
 **Bens da União (art. 20)** *(p. 24–25)*
 - (I) os que atualmente lhe pertencem e os que lhe vierem a ser atribuídos; (V) recursos naturais da **plataforma continental e da zona econômica exclusiva**; (VI) **mar territorial**; (VII) **terrenos de marinha** e acrescidos; (VIII) **potenciais de energia hidráulica**; (IX) **recursos minerais, inclusive os do subsolo**; (X) cavidades naturais subterrâneas e sítios arqueológicos e pré-históricos; (XI) **terras tradicionalmente ocupadas pelos índios**.
@@ -2123,6 +2168,16 @@ Bens da União × bens dos Estados (arts. 20 e 26, p. 24–25 e 28)
 > **Como cobrou:** literalidade — a certa é «(E) suspensa somente nas disposições que conflitarem com as normas gerais estabelecidas pela União»; (D) fala em «competência legislativa plena, que se estabilizam como normas definitivas»
 > **Lastro:** PDF p. 20 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q74]]
 
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q35 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** competência — Lei municipal sobre propaganda comercial; a certa é "(C) inconstitucional por dispor sobre matéria de competência legislativa privativa da União e apresentar vício de iniciativa."
+> **Lastro:** PDF p. 8 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q35]]
+
+> [!tip]- Lupa de prova: Lei municipal com dois vícios
+> **O padrão:** A FGV dá uma lei municipal e pede quantos e quais vícios ela tem: competência legislativa (matéria privativa da União) e iniciativa (criar órgão e dar atribuições é do Executivo). (padrão de 1 prova FGV estadual, não confirmado)
+> **A armadilha:** Alternativas que veem só um dos vícios ou que dão a lei como válida pelo interesse local.
+> **Como resolver:** Teste a matéria primeiro (art. 22: propaganda comercial é privativa da União) e depois a iniciativa (art. 61, § 1º, II, por simetria).
+
 > [!tip]- Lupa: arts. 21 × 22 × 23 × 24, qual é qual
 > **A ideia em uma frase:** dois eixos separam os quatro artigos: **fazer × legislar** e **só a União × vários entes**.
 >
@@ -2166,7 +2221,12 @@ Bens da União × bens dos Estados (arts. 20 e 26, p. 24–25 e 28)
 > - [[P1 - Direito Constitucional#Municípios - Organização e Competências (arts. 29 a 31 da CF/1988)]]: o Município não está no art. 24, mas suplementa a legislação federal e estadual pelo art. 30, II.
 
 ### Estados Federados - Organização, Competências, Bens (arts. 25 a 28 da CF/1988)
-- [x] status [dom:: 2] [peso:: 2] ✅ 2026-09-23
+- [x] status [dom:: 2] [peso:: 2] [prova:: 1] ✅ 2026-09-23
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q32 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** competência — Terras devolutas dos Estados; a certa é "(D) pertencem ao Estado, excluídas apenas aquelas que, por imperativo constitucional e legal, pertencem à União."
+> **Lastro:** PDF p. 8 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q32]]
 
 - **Art. 25, caput:** os Estados organizam-se e regem-se pelas Constituições e leis que adotarem, observados os princípios da CF. **§ 1º:** <mark>são reservadas aos Estados as competências que não lhes sejam vedadas</mark> pela CF (competência remanescente). *(p. 28)*
 - **§ 2º:** cabe aos Estados explorar diretamente, ou mediante concessão, os **serviços locais de gás canalizado**, na forma da lei, <mark>vedada a edição de medida provisória</mark> para a sua regulamentação. *(p. 28)*
@@ -2546,7 +2606,7 @@ No caso de **desobediência a ordem ou decisão judiciária** (art. 34, VI), g
 - [ ] status [dom:: 1] [peso:: 2]
 
 ### Disposições Gerais (Administração Pública - arts. 37 e 38 da CF/1988)
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 4]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 5]
 
 *Concurso público (inciso I e jurisprudência), acumulação (XVI-XVII) e responsabilidade civil (§ 6º) já estão detalhados nos headings abaixo ("Agentes Públicos", "Acumulação Remunerada", "Responsabilidade Civil"); o mandato eletivo do servidor (art. 38) já está resumido no heading "Dos Servidores Públicos". Aqui vai o texto literal do caput e o restante dos incisos.*
 
@@ -2656,6 +2716,16 @@ No caso de **desobediência a ordem ou decisão judiciária** (art. 34, VI), g
 > **O padrão:** pergunta o sentido de um princípio do art. 37, caput (aqui, legalidade) e as demais alternativas põem em outros princípios um conteúdo que não é o deles; a São Vicente Q53 também pedia associar afirmações a princípios (padrão de 2 provas, não confirmado).
 > **A armadilha:** (E) "o princípio da eficiência, relacionado à imprescindibilidade de se agir em conformidade com a lei e com normas de conduta e boas práticas, retrata o compliance" (é conteúdo de legalidade posto na eficiência); (D) moralidade "unindo-se ao princípio da boa-fé objetiva e ao princípio da vulnerabilidade"; (C) "o princípio da reserva legal administrativa sobrepõe-se ao princípio da igualdade".
 > **Como resolver:** recite os cinco do caput (LIMPE: Legalidade, Impessoalidade, Moralidade, Publicidade, Eficiência; a eficiência entrou pela EC 19/1998) e desconfie de alternativa que coloque um princípio fora do caput ou o sentido de um princípio em outro. O sentido da legalidade que a certa descreve (particular faz o que a lei não veda; administrador só o que a lei autoriza) não está neste heading da nota; o art. 5º, II tem texto literal na seção de direitos individuais desta nota.
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q18 (gab. B · oficial)
+> **Trecho usado:** "XIII - é vedada a vinculação ou equiparação de quaisquer espécies remuneratórias para o efeito de remuneração de pessoal do serviço público;"
+> **Como cobrou:** jurisprudência — Subsídio de deputado estadual vinculado ao federal; a certa é "(B) inconstitucional, pois a Constituição da República estabelece que é vedada a vinculação ou equiparação de quaisquer espécies remuneratórias para o efeito de remuneração de pessoal do serviço público."
+> **Lastro:** PDF p. 5 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q18]]
+
+> [!tip]- Lupa de prova: Vinculação remuneratória
+> **O padrão:** Caso de lei que amarra a remuneração de um agente à de outro, com a pergunta 'constitucional ou não'. (padrão de 1 prova FGV estadual, não confirmado)
+> **A armadilha:** Alternativas que dão a lei como válida pelo teto (art. 37, XI) ou pela irredutibilidade, que não tratam de vinculação.
+> **Como resolver:** Lembre do art. 37, XIII: vincular ou equiparar espécies remuneratórias é vedado.
 
 **Publicidade e transparência (§§ 1º a 3º):** publicidade institucional deve ter caráter **educativo, informativo ou de orientação social** — vedada promoção pessoal (§ 1º); a lei disciplina a participação do usuário (reclamações, acesso a registros administrativos, representação contra abuso — § 3º).
 
@@ -2897,7 +2967,12 @@ Resumo tec:
 > - **Como responder na prova:** **(1) Redação constitucional vigente do art. 39, *caput* (EC 19/1998, validada pelo mérito da ADI 2.135):** *"A União, os Estados, o Distrito Federal e os Municípios instituirão conselho de política de administração e remuneração de pessoal, integrado por servidores designados pelos respectivos Poderes"* — **não há mais obrigatoriedade constitucional de Regime Jurídico Único (RJU)** para novas contratações na Administração direta, autárquica e fundacional (desde que previsto em lei do ente e respeitado o concurso público); **(2) Se a questão cobrar expressamente o texto originário de 1988 ou a antiga cautelar da ADI 2.135:** mencionava a instituição de *"regime jurídico único e planos de carreira para os servidores da administração pública direta, das autarquias e das fundações públicas"*. *(10. Aula 05 - Administração Pública, pp. 29–31)*
 
 #### Art. 40 da CF/1988 (regime próprio de previdência social, RPPS)
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q39 (gab. E · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — Regime previdenciário de comissionado e temporário; a certa é "(E) regime geral de previdência social, em ambos os casos, o que não poderia ser excepcionado pelo Município Beta."
+> **Lastro:** PDF p. 9 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q39]]
 
 *(CF/88 EC 139, p. 38–40)*
 
@@ -3008,7 +3083,7 @@ O RPPS dos servidores titulares de cargos efetivos tem caráter <mark>contributi
 - Administração Indireta: entidades administrativas, com personalidade jurídica — descentralização. Autarquias e fundações públicas de direito público, criadas por lei, pessoas jurídicas de direito público; fundações públicas também podem ter personalidade de direito privado, quando autorizadas por lei. Empresas públicas: pessoas jurídicas de direito privado, autorizadas por lei, capital 100% público, exercem atividade econômica (algumas prestam serviço público). Sociedades de economia mista: pessoas jurídicas de direito privado, autorizadas por lei, capital majoritariamente público, exercem atividade econômica.
 
 ### Agentes Públicos e Concurso Público (art. 37)
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
 - Art. 37, I: cargos, empregos e funções públicas acessíveis a brasileiros que preencham os requisitos legais, e a estrangeiros na forma da lei.
 - Súmula Vinculante 44/STF: só por lei pode-se sujeitar a exame psicotécnico a habilitação de candidato a cargo público. Súmula 14/STF: inadmissível restringir por idade, via ato administrativo, inscrição em concurso.
 - Requisitos para o cargo verificam-se na data da posse; limite de idade, na data da inscrição.
@@ -3024,6 +3099,11 @@ O RPPS dos servidores titulares de cargos efetivos tem caráter <mark>contributi
 > **Trecho usado:** "Súmula Vinculante 43/STF: é inconstitucional toda modalidade de provimento que dispense prévia aprovação em concurso"
 > **Como cobrou:** jurisprudência — Reestruturação de carreiras e provimento derivado (SV 43); a certa é "(B) apenas as propostas 1 e 3 são inconstitucionais."
 > **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q9]]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q29 (gab. C · oficial)
+> **Trecho usado:** "Súmula Vinculante 43/STF: é inconstitucional toda modalidade de provimento que dispense prévia aprovação em concurso para cargo que não integra a carreira em que o…"
+> **Como cobrou:** jurisprudência — Promoção na carreira × ascensão a outra carreira; a certa é "(C) A promoção de Antônio foi regular, enquanto a de Maria foi irregular."
+> **Lastro:** PDF p. 7 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q29]]
 
 ### Acumulação Remunerada de Cargos, Empregos e Funções (art. 37, XVI e XVII)
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
@@ -3109,8 +3189,13 @@ Complementando o comentário do amigo: **Como será externalizada essa competê
 > **Lastro:** PDF p. 19 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q55]]
 
 ### - Das Atribuições do Congresso Nacional (arts. 48 a 50 da CF/1988)
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/397?indice=1&materia=1951)
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q30 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** competência — Decreto que exorbita o poder regulamentar; a certa é "(A) suspender a eficácia do Decreto nº YY."
+> **Lastro:** PDF p. 8 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q30]]
 
 
 
@@ -3204,8 +3289,13 @@ Complementando o comentário do amigo: **Como será externalizada essa competê
 > **Lastro:** PDF p. 12 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q45]]
 
 ### - Do Senado Federal (art. 52 da CF/1988)
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/398?indice=1&materia=1951)
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q36 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — Lei que exige aprovação do Senado para dirigentes; a certa é "(A) constitucional, pois a lei ordinária pode dispor sobre os cargos cujos titulares devem ser previamente aprovados pela referida Casa Legislativa."
+> **Lastro:** PDF p. 8 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q36]]
 
 Bloco 3: Função Econômica e Federativa
 O Senado atua como o "**Conselho de Administração**" das finanças da Federação.
@@ -3416,7 +3506,17 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 - #jurisprudencia 
 - STF, ADI 4728/DF: <mark style="background:rgba(240, 167, 216, 0.55)">ofende os arts. 2º e 84, II, CF, norma de legislação estadual que estabelece prazo para o chefe do Poder Executivo apresentar a regulamentação de disposições legais</mark> — viola a separação dos poderes e a competência privativa do Executivo para regulamentar e administrar. O chefe do Executivo tem discricionariedade quanto ao momento oportuno para editar regulamentos.
 ## - Poder Judiciário (arts. 92 a 126);
-- [ ] status [dom:: 1] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q37 (gab. E · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Foro do juiz e aposentadoria; a certa é "(E) pelo Tribunal de Justiça, mas, caso se aposente no curso da relação processual, o processo será encaminhado a um Juiz de Direito."
+> **Lastro:** PDF p. 9 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q37]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q38 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** jurisprudência — Ações contra atos do CNJ; a certa é "(D) o Supremo Tribunal Federal, qualquer que seja a ação ajuizada por Maria, incluindo eventual ação declaratória de nulidade ajuizada em face da União."
+> **Lastro:** PDF p. 9 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q38]]
 
 ### Dos Precatórios (art. 100 da CF/1988)
 - [x] status [dom:: 1] [peso:: 2] ✅ 2026-09-27
@@ -4388,7 +4488,12 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 ## - Defesa do Estado (art. 136 a 144); 
 - [ ] status [dom:: 2] [peso:: 2]
 ## - Ordem Econômica e Financeira (art. 170 a 192); 
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q34 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Atividade econômica não regulamentada; a certa é "(B) não impede a sua exploração, o que decorre do princípio da livre iniciativa."
+> **Lastro:** PDF p. 9 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q34]]
 ## - Ordem Social (art. 193 a 232);
 - [ ] status [dom:: 2] [peso:: 2]
 

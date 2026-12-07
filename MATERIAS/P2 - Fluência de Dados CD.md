@@ -74,7 +74,12 @@ Se aparecer no edital baiano, é bloco de vantagem quase total: material escasso
 - [ ] status [dom:: 2] [peso:: 3]
 
 ## - 2 Dados Abertos: princípios (abertos por padrão, acessíveis, reutilizáveis), transparência governamental e interoperabilidade.
-- [x] status [dom:: 1] [peso:: 3] ✅ 2026-09-12
+- [x] status [dom:: 1] [peso:: 3] [prova:: 1] ✅ 2026-09-12
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q25 (gab. C · oficial)
+> **Trecho usado:** "Reuso e Redistribuição: Dados abertos são disponibilizados de forma a permitir seu uso e redistribuição sem restrições, desde que respeitados os direitos autorais e outras…"
+> **Como cobrou:** troca de termo — Características dos dados abertos; a certa é "(C) III, apenas."
+> **Lastro:** PDF p. 7 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q25]]
 
 - Segundo a Open Knowledge Foundation - OKFn, “**dados são abertos** quando qualquer pessoa pode livremente usá-los, reutilizá-los e redistribuí-los, estando sujeito a, no máximo, a exigência de creditar a sua autoria e compartilhar pela mesma licença”. Quando os dados são produzidos, coletados ou custodiados por autoridades públicas e disponibilizados em formato aberto, diz-se que são dados abertos governamentais. Ainda segundo a OKFn, dados abertos também são pautados por três leis e oito princípios:
 
@@ -374,7 +379,7 @@ O Estratégia também apresenta o KDD em **cinco fases**: <mark>seleção → pr
 *(p. 81-82)*
 
 ## CRISP-DM: as seis fases
-- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
 
 O **CRISP-DM** é um modelo de referência para projetos de mineração de dados. O ciclo é <mark style="background:#fff88f">iterativo</mark>: o resultado de uma fase pode exigir voltar às anteriores. O trabalho não se resume a escolher um algoritmo: envolve entender o problema, coletar e entender os dados, preparar, modelar, avaliar e implantar (Bizu Guruja, Fluência de Dados, 07/10/2026, pp. 1-2).
 
@@ -409,6 +414,11 @@ Mnemônico do bizu: <mark style="background:#fff88f">NEGÓCIO → DADOS → PREP
 > **Trecho usado:** "O passo a passo: (1) Qual é o objetivo do negócio? Business Understanding. (2) Que dados existem e com que qualidade? Data Understanding. (3) Como"
 > **Como cobrou:** conceito — a certa diz: "Business Understanding."
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q74]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q29 (gab. D · oficial)
+> **Trecho usado:** "O CRISP-DM é um modelo de referência para projetos de mineração de dados. O ciclo é iterativo: o resultado de uma fase pode exigir voltar…"
+> **Como cobrou:** rol/lista fechada — Fases do CRISP-DM; a certa é "(D) compreensão dos dados – preparação dos dados – avaliação."
+> **Lastro:** PDF p. 7 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q29]]
 
 ## Mineração de Texto (Text Mining)
 - [ ] status [dom:: 2] [peso:: 3]
@@ -491,7 +501,12 @@ O item está correto e faz uma interpretação perfeita dos coeficientes da equa
 
 
 ## Detecção de Anomalias: tipos e classificação
-- [x] status [dom:: 1] [peso:: 3] ✅ 2026-09-12
+- [x] status [dom:: 1] [peso:: 3] [prova:: 1] ✅ 2026-09-12
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q34 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Detecção de anomalias como classificação; a certa é "(D) classificação binária – falso negativo – falso positivo."
+> **Lastro:** PDF p. 8 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q34]]
 
 Duas categorias de anomalias, por origem: <mark style="background:#fff88f">não intencionais</mark> (desvio da norma por erro ou ruído na coleta — sensor defeituoso, erro humano) e <mark style="background:#fff88f">intencionais</mark> (desvio por ação ou evento real, ex.: pico de vendas em época festiva).
 
@@ -553,7 +568,7 @@ Arquitetura de rede neural recorrente (RNN) que retém valores por intervalos ar
 
 
 ## Aprendizado de máquina: tipos de aprendizado e tipos de problema
-- [ ] status [dom:: 1] [peso:: 3] [prova:: 3]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 4]
 
 **Machine Learning** permite que sistemas aprendam padrões a partir de dados para realizar **previsões, classificações ou agrupamentos** sem que todas as regras sejam explicitamente programadas (Bizu Guruja, Fluência de Dados, 07/10/2026, p. 3).
 
@@ -595,6 +610,11 @@ Mnemônico do bizu: <mark style="background:#fff88f">TEM RÓTULO → supervision
 > **Trecho usado:** "Não supervisionado | Busca estruturas e agrupamentos sem rótulos prévios. |"
 > **Como cobrou:** conceito — a certa diz: "K-means clustering, pois agrupa empresas por similaridade sem necessidade de rótulos prévios, identificando padrões naturais nos dados declarados pelos contribuintes."
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q79]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q30 (gab. E · oficial)
+> **Trecho usado:** "Mnemônico do bizu: TEM RÓTULO → supervisionado. NÃO TEM RÓTULO → não supervisionado. RECOMPENSA/PENALIDADE → reforço (p. 4)."
+> **Como cobrou:** conceito — Aprendizado sem rótulos; a certa é "(E) não supervisionado."
+> **Lastro:** PDF p. 7 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q30]]
 
 ## Algoritmos de classificação: KNN, SVM, Naive Bayes e redes neurais
 - [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
@@ -658,7 +678,7 @@ Mnemônicos do bizu: <mark style="background:#fff88f">KNN = VIZINHOS · SVM = HI
 *(p. 89)*
 
 ## Clusterização: K-Means, DBSCAN e SOM
-- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
 
 | Algoritmo | Características |
 | --- | --- |
@@ -670,6 +690,11 @@ Mnemônicos do bizu: <mark style="background:#fff88f">KNN = VIZINHOS · SVM = HI
 > **Trecho usado:** "K-Means Particiona os dados em K grupos e busca reduzir a dispersão intracluster"
 > **Como cobrou:** conceito — a certa é «(C) usar k-means++ e múltiplas inicializações, selecionando a solução com menor inércia»
 > **Lastro:** PDF p. 5 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q21]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q33 (gab. D · oficial)
+> **Trecho usado:** "## Clusterização: K-Means, DBSCAN e SOM"
+> **Como cobrou:** conceito — Passos do K-Means; a certa é "(D) F – F – V."
+> **Lastro:** PDF p. 8 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q33]]
 
 Mnemônicos do bizu: <mark style="background:#fff88f">K-MEANS → precisa de K · DBSCAN → densidade + ruído + formatos arbitrários · SOM → mapa auto-organizável</mark> (pp. 5-6).
 

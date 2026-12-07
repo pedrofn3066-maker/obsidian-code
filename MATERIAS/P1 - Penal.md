@@ -58,8 +58,18 @@ Não constava do edital baiano de 2019. Cobertura preventiva com recorte fiscal 
 ## - Aplicação da lei penal
 ### Aplicação da Lei Penal no Tempo (arts. 1º a 4º e 10 a 12 do CP)
 
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q47 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** jurisprudência — Legalidade penal e lei no tempo; a certa é "(C) III, apenas."
+> **Lastro:** PDF p. 12 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q47]]
+
 #### Conflitos de Leis Penais no Tempo (arts. 1º e 2º do CP)
-- [ ] status [dom:: 4] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 4] [peso:: 2] [prova:: 2]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q59 (gab. A · oficial)
+> **Trecho usado:** "#### Conflitos de Leis Penais no Tempo (arts. 1º e 2º do CP)"
+> **Como cobrou:** caso concreto — Lei 8.137 mais grave não retroage; a certa é "(A) O Art. 1º da Lei nº 8.137/1990 não pode ser aplicado às condutas praticadas antes da sua vigência."
+> **Lastro:** PDF p. 16 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q59]]
 
 A sucessão de leis penais no tempo é regida pelos postulados fundamentais da **legalidade**, da **anterioridade** e da **reserva legal** (art. 1º do CP e art. 5º, XXXIX, da CF), dos quais decorre a garantia de que **a lei penal não retroagirá, salvo para beneficiar o réu** (art. 5º, XL, da CF).
 
@@ -167,7 +177,12 @@ A disciplina dos prazos e frações no Código Penal possui regras próprias vol
 > - [[P1 - Penal#Extinção da punibilidade, parcelamento e devedor contumaz]]: cômputo dos prazos extintivos de prescrição penal e parcelamentos pelo calendário comum do art. 10.
 
 #### Conflito Aparente de Normas Penais (art. 12 do CP)
-- [ ] status [dom:: 4] [peso:: 2]
+- [ ] status [dom:: 4] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q62 (gab. E · oficial)
+> **Trecho usado:** "Súmula 17 do STJ: Quando o falso se exaure no estelionato, sem mais potencialidade lesiva, é por este absorvido."
+> **Como cobrou:** caso concreto — Falso que se exaure na fraude; a certa é "(E) trata-se de um crime-meio, que é punível se ele não se exaurir no crime-fim, não sendo por este absorvido."
+> **Lastro:** PDF p. 17 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q62]]
 
 O Código Penal disciplina no art. 12 o postulado de **supletividade e subsidiariedade das regras gerais**:
 
@@ -435,7 +450,12 @@ Quando falta conduta voluntária, não há fato típico (coação física irresi
 
 
 #### Resultado e classificação dos crimes
-- [ ] status [dom:: 3] [peso:: 2]
+- [ ] status [dom:: 3] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q48 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Classificação dos crimes; a certa é "(A) O crime de falsificação de papéis públicos, se praticado por servidor público prevalecendo-se do cargo, é um crime especial impróprio, ao passo que, se praticado por particular, é um crime…"
+> **Lastro:** PDF p. 13 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q48]]
 
 **Resultado naturalístico** é a modificação do mundo exterior produzida pela conduta (doutrina, sem lastro em lei). Nem todo crime o exige, e é por isso que a classificação importa:
 
@@ -500,7 +520,12 @@ O art. 13 resolve três perguntas: o que é causa, quando uma causa nova interro
 
 
 #### Tipicidade
-- [ ] status [dom:: 3] [peso:: 2]
+- [ ] status [dom:: 3] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q60 (gab. C · oficial)
+> **Trecho usado:** "Ex.: A aplicação do princípio da insignificância. Entende-se que, embora a conduta seja formalmente crime, por não gerar dano significativo, restaria afastada a tipicidade MATERIAL…"
+> **Como cobrou:** jurisprudência — Sonegação de ICMS abaixo do piso de execução; a certa é "(C) atípica pela insignificância."
+> **Lastro:** PDF p. 16 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q60]]
 
 > [!warning]- Pendência: tipicidade ainda na redação antiga
 > Falta o texto oficial da Súmula 599 do STJ (insignificância é inaplicável aos crimes contra a administração pública) e dos critérios do STF para a insignificância. A Súmula 599 já está registrada em [[P1 - Penal#- Crimes contra a Administração Pública]], e o limite do descaminho (Tema 157 do STJ) em [[P1 - Penal#Descaminho e contrabando (arts. 334 e 334-A do CP)]]. Reescrever depois de confirmar nos sites do STF e do STJ.
@@ -516,7 +541,12 @@ O art. 13 resolve três perguntas: o que é causa, quando uma causa nova interro
 _**Ex.: A aplicação do princípio da insignificância. Entende-se que, embora a conduta seja formalmente crime, por não gerar dano significativo, restaria afastada a tipicidade MATERIAL e, com isso, não haveria crime.**_
 
 #### Dolo, culpa e preterdolo
-- [ ] status [dom:: 3] [peso:: 2]
+- [ ] status [dom:: 3] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q49 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Culpa consciente por imprudência; a certa é "(D) culpa consciente, na modalidade imprudência."
+> **Lastro:** PDF p. 13 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q49]]
 
 O art. 18 define as duas formas de elemento subjetivo, e o parágrafo único dá a regra de fechamento: <mark style="background:#fff88f">sem previsão expressa em lei, só se pune o fato praticado com dolo</mark>.
 
@@ -1293,6 +1323,11 @@ A punibilidade consubstancia a consequência jurídica ordinária do fato típic
 
 ### Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)
 
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q50 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** jurisprudência — Acórdão confirmatório interrompe a prescrição; a certa é "(B) A prescrição da pretensão punitiva é interrompida pelo acórdão que confirma a os termos da sentença condenatória."
+> **Lastro:** PDF p. 13 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q50]]
+
 > [!example]- 🗺️ Mapa mental: Erros em prescrição penal (arts. 109 a 119)
 > ![[Mapa de erros - Prescrição penal (04-11).excalidraw|700]]
 
@@ -1864,7 +1899,7 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 > § 1º Os efeitos de que trata este artigo não são automáticos, devendo ser motivadamente declarados na sentença pelo juiz, mas independem de pedido expresso da acusação, observado o disposto no inciso III do § 2º deste artigo.
 
 ### Peculato (arts. 312 e 313 do CP)
-- [ ] status [dom:: 1] [peso:: 2] [prova:: 2]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 3]
 
 - **Art. 312, caput (peculato-apropriação e peculato-desvio):** o funcionário público **apropria-se** (fica com o bem como seu) ou **desvia** (dá-lhe destino diverso) de dinheiro, valor ou qualquer outro bem móvel, público ou particular, **de que tem a posse em razão do cargo**, em proveito próprio ou alheio. O bem pode ser particular, desde que esteja sob a guarda do funcionário por causa da função.
 - **§ 1º (peculato-furto):** o funcionário que **não tem a posse** do bem, mas o **subtrai**, ou concorre para que seja subtraído, **valendo-se da facilidade** que a qualidade de funcionário lhe proporciona, incorre na mesma pena.
@@ -1921,6 +1956,11 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 > **Trecho usado:** "Art. 312 - Apropriar-se o funcionário público de dinheiro, valor ou qualquer outro bem móvel, público ou particular, de que tem a posse em razão…"
 > **Como cobrou:** conceito — a certa é "(E) praticou, em tese, o crime de corrupção passiva… sendo irrelevante, para a consumação, que não tenha praticado o ato de ofício… além disso, praticou peculato-desvio"
 > **Lastro:** PDF p. 14 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q51]]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q52 (gab. E · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** troca de termo — Peculato e condescendência criminosa; a certa é "(E) Ana praticou o delito de peculato, ao passo que Rodolfo praticou o delito de condescendência criminosa. "
+> **Lastro:** PDF p. 13 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q52]]
 
 ### Inserção de dados falsos, extravio e emprego irregular de verbas (arts. 313-A a 315 do CP)
 - [ ] status [dom:: 1] [peso:: 2]
@@ -2066,7 +2106,7 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 > **Como resolver:** art. 317: solicitar ou receber, ainda que fora da função, mas em razão dela; o ato de ofício só agrava a pena (§ 1º)
 
 ### Facilitação de contrabando, prevaricação, condescendência e advocacia administrativa (arts. 318 a 321 do CP)
-- [ ] status [dom:: 1] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 2]
 
 - **Art. 318 (facilitação de contrabando ou descaminho):** facilitar, **com infração de dever funcional**, a prática de contrabando ou descaminho. A doutrina entende que só pratica o funcionário que tem o dever de prevenir ou reprimir esses crimes, e vê na regra uma exceção à teoria monista: o funcionário responde por este artigo e o particular, pelo descaminho (art. 334) ou pelo contrabando (art. 334-A) (doutrina, sem lastro em lei). A remissão do texto é só ao "art. 334", mas o art. 334-A existe; é leitura do próprio texto que o tipo abrange as duas figuras.
 - **Art. 319 (prevaricação):** o funcionário **retarda ou deixa de praticar**, indevidamente, ato de ofício, ou o **pratica contra disposição expressa de lei**, <mark style="background:#fff88f">para satisfazer interesse ou sentimento pessoal</mark>. O fim específico está no tipo. Na forma omissiva, a doutrina não admite tentativa.
@@ -2098,6 +2138,11 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 > **Diagnóstico:** duas alternativas da questão tocam este heading. A correta descreve a condescendência criminosa com os dois verbos do art. 320 (deixar de responsabilizar o subordinado e, sem competência, não levar o fato à autoridade). A errada descreve o art. 321, advocacia administrativa, mas lhe dá o nome de tráfico de influência. A questão testa o nome de cada crime, e não o conceito.
 > **Padrão:** visto em 1 prova; não confirmado como recorrente.
 > **Lastro:** [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q77]]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q52 (gab. E · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** troca de termo — Peculato e condescendência criminosa; a certa é "(E) Ana praticou o delito de peculato, ao passo que Rodolfo praticou o delito de condescendência criminosa. "
+> **Lastro:** PDF p. 13 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q52]]
 
 > [!warning]- Pendência: ADPF 881 e jurisprudência da versão anterior
 > - **ADPF 881:** o texto do Planalto anota "Vide ADPF 881" no art. 319. O conteúdo da decisão não está no cofre; confirmar no site do STF antes de citar.
@@ -2521,7 +2566,7 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 - [ ] status [dom:: 1] [peso:: 2]
 
 ### Crimes dos particulares (arts. 1º e 2º da Lei 8.137 de 1990)
-- [ ] status [dom:: 1] [peso:: 2] [prova:: 3]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 4]
 
 - **Art. 1º (crimes materiais, salvo inciso V):** <mark style="background:#fff88f">suprimir ou reduzir tributo, ou contribuição social e qualquer acessório</mark>, mediante conduta prevista nos incisos I a V → reclusão de 2 a 5 anos, e multa. Parágrafo único: a falta de atendimento de exigência da autoridade, no prazo de 10 dias (conversível em horas pela complexidade), caracteriza a infração do inciso V.
 - ⚠️ <mark style="background:#fff88f">Súmula Vinculante 24 do STF</mark>: "<mark class="prova" style="background:rgba(0,170,170,0.28)">Não se tipifica crime material contra a ordem tributária</mark>, previsto no art. 1º, incisos I a IV, da Lei nº 8.137/90, <mark style="background:rgba(255,0,0,0.25)">antes do lançamento definitivo do tributo</mark>." A tipificação depende do encerramento do processo administrativo fiscal com decisão definitiva. É a mesma lógica da SV 24 que o Tema 1166 estendeu ao art. 168-A. O inciso V (negar nota fiscal) e <mark style="background:rgba(255,0,0,0.25)">todos os incisos do art. 2º são crimes formais</mark> e <mark style="background:rgba(255,0,0,0.25)">independem de lançamento definitivo</mark>.
@@ -2570,6 +2615,21 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 > **Diagnóstico:** a questão traz linha do tempo com lavratura do auto, notificação, impugnação, decisão administrativa definitiva e inscrição em dívida ativa, pedindo o momento da tipificação do crime material contra a ordem tributária. O gabarito aplica a SV 24 do STF: tipifica-se na data da **decisão administrativa definitiva** que encerra a discussão. As demais datas funcionam como distratores.
 > **Padrão:** visto em 1 prova; aplicação direta da SV 24.
 > **Lastro:** [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q44]]; Súmula Vinculante 24 do STF.
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q61 (gab. C · oficial)
+> **Trecho usado:** "Crime doloso (art. 18, I): o agente quis o resultado ou assumiu o risco de produzi-lo. A doutrina chama a primeira hipótese de dolo direto…"
+> **Como cobrou:** conceito — Dolo nos crimes dos arts. 1º e 2º da Lei 8.137; a certa é "(C) se ele quiser ou assumir o risco de produzir o resultado da supressão ou de redução do tributo."
+> **Lastro:** PDF p. 16 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q61]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q64 (gab. C · oficial)
+> **Trecho usado:** "⚠️ Súmula Vinculante 24 do STF: "Não se tipifica crime material contra a ordem tributária, previsto no art. 1º, incisos I a IV, da Lei…"
+> **Como cobrou:** jurisprudência — Denúncia só após o lançamento definitivo; a certa é "(C) Antônio pode ser denunciado pelo Ministério Público só quando houver lançamento definitivo do tributo."
+> **Lastro:** PDF p. 17 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q64]]
+
+> [!tip]- Lupa de prova: Dolo e lançamento definitivo
+> **O padrão:** A FGV cobra o elemento subjetivo (dolo direto ou eventual, sem forma culposa) e o momento da denúncia (SV 24). (padrão de 1 prova FGV estadual, não confirmado)
+> **A armadilha:** 'só se quiser o resultado' (exclui o dolo eventual) e 'pode ser denunciado a qualquer tempo' com recurso administrativo pendente.
+> **Como resolver:** Dolo = quis ou assumiu o risco (art. 18, I, do CP); crime material do art. 1º só depois do lançamento definitivo (SV 24).
 
 > [!warning]- Pendência: jurisprudência fora do cofre
 > - **STJ HC 399.109/SC (ICMS declarado próprio / ST):** a versão anterior registrava que não recolher ICMS declarado próprio ou em substituição tributária tipifica o art. 2º, II, desde que comprovado o dolo. O acórdão não está no cofre; confirmar antes de citar.
@@ -2779,7 +2839,12 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 > § 4º - No caso de morte do ofendido ou de ter sido declarado ausente por decisão judicial, o direito de oferecer queixa ou de prosseguir na ação passa ao cônjuge, ascendente, descendente ou irmão.
 
 ### Crimes previdenciários (arts. 168-A e 337-A do CP)
-- [ ] status [dom:: 1] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q63 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Omitir receitas para suprimir contribuição previdenciária; a certa é "(B) sonegação de contribuição previdenciária."
+> **Lastro:** PDF p. 17 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q63]]
 
 - **Art. 168-A (apropriação indébita previdenciária):** <mark style="background:#fff88f">deixar de repassar à previdência social as contribuições recolhidas dos contribuintes</mark>, no prazo e forma legal ou convencional → reclusão de 2 a 5 anos, e multa (anotado no Planalto como incluído pela Lei 9.983/2000). O § 1º aplica as mesmas penas a quem deixa de: I - recolher, no prazo legal, contribuição ou outra importância destinada à previdência social que tenha sido descontada de pagamento a segurados ou a terceiros, ou arrecadada do público; II - recolher contribuições devidas que tenham integrado despesas contábeis ou custos de produtos ou serviços; III - pagar benefício devido a segurado cujas cotas ou valores já tenham sido reembolsados à empresa pela previdência social.
 - **Art. 337-A (sonegação de contribuição previdenciária):** <mark style="background:#fff88f">suprimir ou reduzir contribuição social previdenciária e qualquer acessório</mark>, mediante: I - omitir de folha de pagamento ou de documento de informações previsto na legislação previdenciária segurados que prestem serviços; II - deixar de lançar mensalmente nos títulos próprios da contabilidade da empresa as quantias descontadas dos segurados ou devidas pelo empregador ou tomador; III - omitir, total ou parcialmente, receitas ou lucros, remunerações pagas ou creditadas e demais fatos geradores de contribuições previdenciárias → reclusão de 2 a 5 anos, e multa (também anotado como incluído pela Lei 9.983/2000).

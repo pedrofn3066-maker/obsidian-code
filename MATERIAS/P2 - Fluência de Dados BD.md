@@ -759,7 +759,7 @@ As **chaves primárias** das tabelas <font color="#548dd4">Dimensão</font> s�
 
 
 ## - OLAP e suas diferenças com OLTP
-- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
 
 _O OLAP (On-Line Analytical Processing) é uma ferramenta de análise de dados usada para examinar grandes volumes de informações armazenadas em Data Warehouses → seu foco é permitir análises multidimensionais baseadas em **cubos de dados** → cada cubo contém **dimensões** (como tempo, produto, região) e **medidas** (como vendas ou lucro)._
 
@@ -788,6 +788,11 @@ As **operações OLAP** permitem explorar o cubo de dados de diferentes formas
 > **Trecho usado:** "Drill Down (Roll Down): aumenta o detalhamento → reduz a granularidade (ex.: de ano → mês)."
 > **Como cobrou:** troca de termo — comparar ano → mês → dia; a certa é "(C) execução de drill-down na dimensão tempo, navegando de agregações anuais para mensais e diárias"; as erradas trocam a operação por roll-up (A), slice (D) e dice (E)
 > **Lastro:** PDF p. 2 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q4]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q28 (gab. C · oficial)
+> **Trecho usado:** "→ Drill Down (Roll Down): aumenta o detalhamento → reduz a granularidade (ex.: de ano → mês)."
+> **Como cobrou:** troca de termo — Drill-down no OLAP; a certa é "(C) drill-down."
+> **Lastro:** PDF p. 7 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q28]]
 
 Em resumo → **OLAP = análise estratégica, modelo multidimensional e foco gerencial** → **OLTP = execução operacional, modelo relacional e foco transacional.
 
@@ -824,7 +829,12 @@ A pergunta pede que se identifique, entre as opções, o tipo de aplicação que
 
 
 ## - Otimização (Tuning) em Banco de Dados
-- [ ] status [dom:: 2] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q27 (gab. D · oficial)
+> **Trecho usado:** "Resumo para concurso: B-tree = consultas gerais e LIKE 'prefixo%'; Full-text = busca textual por palavras; Hash = igualdade exata; Bitmap = baixa cardinalidade e…"
+> **Como cobrou:** conceito — Índices multiníveis dinâmicos; a certa é "(D) árvore B."
+> **Lastro:** PDF p. 7 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q27]]
 
 **Resumo para concurso:** B-tree = consultas gerais e `LIKE 'prefixo%'`; Full-text = busca textual por palavras; Hash = igualdade exata; Bitmap = baixa cardinalidade e BI/Data Warehouse; Espacial = dados geográficos.
 

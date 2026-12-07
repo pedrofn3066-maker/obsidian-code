@@ -56,7 +56,7 @@ Manutenção, não construção. Só questões. É também critério de desempat
 > o painel te cobrar. Escreva o conteúdo logo abaixo do cabeçalho do tópico, no formato que quiser.
 
 ## Interpretação e compreensão de texto
-- [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 2]
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q4 (gab. D · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -72,6 +72,46 @@ Manutenção, não construção. Só questões. É também critério de desempat
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
 > **Como cobrou:** conceito — Progressão do texto histórico; a certa é "(C) O parágrafo final do texto mostra um ponto de chegada do sistema de impostos, caracterizado pela multiplicidade e pela ligação mais próxima ao sistema atual de cobrança."
 > **Lastro:** PDF p. 3 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q1]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q1 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Humor na troca de bilhetes Shaw × Churchill; a certa é "(B) Com a resposta, Churchill aludia ao possível fracasso da peça apresentada."
+> **Lastro:** PDF p. 3 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q1]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q3 (gab. E · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Contra-argumentação no primeiro período; a certa é "(E) A primeira frase atua como contra-argumentação, opondo-se a uma ideia generalizada. FGV"
+> **Lastro:** PDF p. 3 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q3]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q4 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Empresa não é família; a certa é "(C) as famílias e as empresas têm relações diferentes entre seus componentes."
+> **Lastro:** PDF p. 3 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q4]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q6 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Congelar preços e quebrar termômetros; a certa é "(A) Trata-se de uma crítica aos que seguem “receitas” clássicas sem muito critério."
+> **Lastro:** PDF p. 3 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q6]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q7 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Diamante e carvão sob pressão; a certa é "(C) processo real da formação de um diamante."
+> **Lastro:** PDF p. 3 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q7]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q8 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Entrar pela porta do criado; a certa é "(A) comece por baixo e alcance promoções."
+> **Lastro:** PDF p. 4 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q8]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q9 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Placa do wi-fi; a certa é "(C) criticam a falta de mútua atenção entre os clientes."
+> **Lastro:** PDF p. 4 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q9]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q10 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Vantagem da lingerie no anúncio; a certa é "(B) a possibilidade do contato físico antes da compra."
+> **Lastro:** PDF p. 4 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q10]]
 
 > [!tip]- Bizu do Guruja: como ler para interpretar
 > A interpretação começa antes das alternativas: leitura atenta, com calma, para captar o sentido global. Identifique **o tema central**, **a ideia principal** (o que o autor quer defender ou comunicar) e **o posicionamento do autor** (crítico, informativo, opinativo). Fique atento às **palavras-chave**: conectivos (mas, porém, portanto, além disso), advérbios e expressões de intensidade ou negação podem mudar a interpretação. **Não leia "com base no que você acha":** a interpretação se baseia no texto, não em opinião pessoal ou conhecimento externo.
@@ -96,7 +136,7 @@ Manutenção, não construção. Só questões. É também critério de desempat
 
 
 ## Coesão, coerência
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 3]
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q5 (gab. A · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -167,6 +207,21 @@ Português e Informática são disciplinas importantes; esta exige prática cons
 > **O padrão:** a FGV cobrou por conceito (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 1 prova(s) de outras bancas e tem 3 entrada(s) suas no caderno de erros.
 > **A armadilha:** A repetição é recurso expressivo (quiasmo): o sentido depende dela. Em (A), (B), (C) e (D), a repetição pode ser trocada por pronome ou elipse.
 > **Como resolver:** volte ao trecho da nota: "Coesão lexical (repetição, sinonímia, hiperonímia, termos genéricos)".
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q4 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Relação de causa e efeito; a certa é "(B) É praticamente impossível olhar para um pinguim e sentir raiva."
+> **Lastro:** PDF p. 3 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q4]]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q5 (gab. E · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** troca de termo — Conectivo que substitui o ponto; a certa é "(E) No universo tudo procede por vias indiretas. Não existem linhas retas. / pois."
+> **Lastro:** PDF p. 3 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q5]]
+
+> [!tip]- Lupa de prova: Coesão e conectivos
+> **O padrão:** A FGV dá pares de frases e pede o conectivo que substitui o ponto ou a relação lógica entre as partes (causa, explicação, contraste). (padrão de 1 prova FGV estadual, não confirmado)
+> **A armadilha:** Conectivo de valor parecido mas errado: 'conquanto' (concessão) onde cabe explicação, 'quando' onde cabe contraste (M5).
+> **Como resolver:** Nomeie a relação entre as duas frases antes de olhar as alternativas e só então teste o conectivo.
 
 > [!tip]- Bizu do Guruja: coesão sequencial e formas remissivas
 > - **Coesão sequencial:** procedimentos que estabelecem relações semânticas à medida que o texto progride. Inclui a recorrência de termos ("E o trem corria, corria, corria…"), de estruturas (versos que repetem a mesma construção) e de conteúdos semânticos, as **paráfrases** (mesmo conteúdo em formas estruturais distintas).
@@ -239,7 +294,27 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/3/assuntos/3818)
 > **Lastro:** bizu Guruja, atividade PORT.3827.108160 · `inbox/guruja-meta-20261020-1648.md`
 
 ## Semântica; sentido próprio e figurado
-- [ ] status [dom:: 3] [peso:: 2]
+- [ ] status [dom:: 3] [peso:: 2] [prova:: 2]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q1 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Intensificação entre dois termos; a certa é "(D) “Quando você possui um livro com mente e espírito, você enriquece. Mas quando você o passa adiante, enriquece triplamente.”"
+> **Lastro:** PDF p. 3 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q1]]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q6 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Expressão com adjetivo implícito; a certa é "(C) As pessoas do interior são mais francas."
+> **Lastro:** PDF p. 3 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q6]]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q8 (gab. A · oficial)
+> **Trecho usado:** "Polissemia: uma mesma palavra com vários sentidos, sem mudar de classe gramatical (ex.: "vela" de barco, de parafina, de motor; "peça" de carro, de teatro,…"
+> **Como cobrou:** conceito — Polissemia de 'bom'; a certa é "(A) a polissemia."
+> **Lastro:** PDF p. 4 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q8]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q5 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Recessão, depressão e empresas aéreas; a certa é "(C) O terceiro período não segue a mesma linha estrutural dos dois anteriores."
+> **Lastro:** PDF p. 3 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q5]]
 
 > [!tip]- Bizu do Guruja: significado × sentido e o contexto
 > Semântica é o estudo do significado das palavras, isoladas ou em contexto. **Sentido** dá a noção do que a palavra quer dizer; **significado** traz a ideia de representação da palavra. Ex. do bizu: "Comprei um lindo cachorro" (sentido literal, o animal) × "Ele é chato pra cachorro" (sentido figurado). O contexto é o que decide.
@@ -371,7 +446,12 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/3/assuntos/3818)
 > [[P1 - Língua Portuguesa#Coesão, coerência]] (L78).
 
 ## Morfologia e classes de palavras
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q3 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** troca de termo — Uniformidade de tratamento no imperativo; a certa é "(A) Sempre que ensinares, ensine também a duvidar do que se ensina."
+> **Lastro:** PDF p. 3 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q3]]
 
 
 
@@ -438,7 +518,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/3/assuntos/3818)
 | **Dica 1:** substitua "bastante" por "muito" e observe se você precisará empregar o plural. Se sim, o "bastante" também deverá ser flexionado. <br><br>**Dica 2:** se o termo “bastante” puder ser substituído por “suficiente”, será adjetivo e deverá concordar com o termo a que se refere. |                                                                                                                                                                                                                                            |
 
 ## Regência e crase
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 3]
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q8 (gab. A · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -456,6 +536,16 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/3/assuntos/3818)
 > **O padrão:** a prova cobrou crase em V/F que exige achar o termo regente da preposição; só a parte "antes de infinitivo" está na nota. (padrão de 1 prova, não confirmado)
 > **A armadilha:** I: "o vocábulo "a" recebe acento grave por resultar da fusão entre a preposição regida pelo verbo e o artigo definido" (antes de infinitivo não há crase); IV: "a preposição é imposta pelo substantivo "desenvolvimento", e não pelo adjetivo que o antecede" (termo regente trocado).
 > **Como resolver:** pelo quadro 6 da nota, é proibida a crase antes de verbo no infinitivo, então o item I é falso. Os itens II a IV pedem regência nominal e de sujeitar-se a, que a nota não tem.
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q7 (gab. E · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Preposição 'de' com valor semântico; a certa é "(E) Sempre há um pouco de loucura no amor. "
+> **Lastro:** PDF p. 3 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q7]]
+
+> [!tip]- Lupa de prova: Preposição exigida × preposição com sentido
+> **O padrão:** A FGV pede a preposição que traz sentido próprio, separando-a da exigida por verbo ou nome. (padrão de 1 prova FGV estadual, não confirmado)
+> **A armadilha:** Quatro alternativas com regência ('esquecer-se de', 'necessidade de', 'a seu respeito') e uma só com valor semântico ('um pouco de loucura').
+> **Como resolver:** Apague o termo anterior: se a preposição continua fazendo falta pelo sentido, ela é semântica; se cai junto, era regência.
 
 ### Regência com Pronomes Relativos
 - **Deslocamento obrigatório da preposição:** quando o verbo da oração subordinada adjetiva rege preposição, esta <mark>desloca-se obrigatoriamente para antes do pronome relativo</mark> (*que, quem, cujo, o qual, onde*) (LDI Pronomes, p. 21–22):
@@ -576,12 +666,22 @@ I) "Começava a cair uma aragenzinha leve, **tão** leve **que** apenas aten
 II) "A segunda é que varria com os olhos uma linha **tão** vasta de cousas**, que** mal poderia fixar-se em qualquer delas." (MACHADO DE ASSIS) [com vírgula separando a oração subordinada adverbial consecutiva "que mal poderia fixar-se em qualquer delas"]  
 Em resumo: a inserção da vírgula após "modificados" é absolutamente correta e coerente, ficando ao gosto do escritor fazê-lo ou não.
 ## Reescrita de frases e equivalência de sentido
-- [ ] status [dom:: 3] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 3] [peso:: 2] [prova:: 3]
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q6 (gab. D · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
 > **Como cobrou:** conceito — Reescrita para restabelecer o paralelismo; a certa é "(D) O arquiteto deseja sempre realizar o projeto e o pagamento do serviço / O arquiteto deseja sempre realizar o projeto e receber o pagamento = modificar um termo para restabelecer o paralelismo na frase."
 > **Lastro:** PDF p. 4 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q6]]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q2 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** troca de termo — Oração reduzida nominalizada e desenvolvida; a certa é "(C) A viagem da descoberta consiste não em achar novas paisagens, mas em ver com novos olhos. / (I) no achado de; (II) em que se ache."
+> **Lastro:** PDF p. 3 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q2]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q2 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** troca de termo — Discurso indireto para direto; a certa é "(A) Não poderei comparecer esta noite."
+> **Lastro:** PDF p. 3 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q2]]
 
 ****Para transformar uma oração desenvolvida em reduzida, devemos:
 - passar o verbo flexionado para uma das formas nominais (infinitivo, gerúndio ou particípio);

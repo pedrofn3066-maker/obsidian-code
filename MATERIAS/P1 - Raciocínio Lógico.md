@@ -61,7 +61,7 @@ Matéria de **acúmulo lento** — a que mais se beneficia de tempo longo e a qu
 **Bloco A**
 
 ### - Lógica de Proposição e Lógica de Argumentação.
-- [ ] status [dom:: 3] [peso:: 2] [prova:: 4]
+- [ ] status [dom:: 3] [peso:: 2] [prova:: 6]
 
 **Proposição simples × composta: contar os verbos**
 
@@ -162,6 +162,26 @@ Ex. (quantificador + disjunção exclusiva): "Todas as empresas têm filiais no 
 > **Trecho usado:** "p ↔ q ≡ (p → q) ∧ (q → p)"
 > **Como cobrou:** condicionais e bicondicional — cinco anotações com exatamente uma falsa; a certa é «(D) Carla e Denise estavam de folga»
 > **Lastro:** PDF p. 5 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q13]]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q14 (gab. C · oficial)
+> **Trecho usado:** "p → q ≡ ~q → ~_p (Contrapositiva)"
+> **Como cobrou:** troca de termo — Equivalentes da condicional; a certa é "(C) F, F e V."
+> **Lastro:** PDF p. 4 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q14]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q11 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Silogismo com 'alguns'; a certa é "(D) Se um homem não vai à livraria então não gosta de ler."
+> **Lastro:** PDF p. 4 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q11]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q18 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Encadeamento de condicionais; a certa é "(D) Quem é maratonista não tem azar."
+> **Lastro:** PDF p. 5 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q18]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q19 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Condicional falsa e disjunção verdadeira; a certa é "(C) Paulo não é carioca, Bernardo é paulista, Sérgio é amazonense."
+> **Lastro:** PDF p. 5 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q19]]
 
 **Aplicação:** "Se todas as bancas estão no lugar correto, então não há motivo para reclamação" (todo B → ¬M) ≡ M → algum B ≡ algum ¬B ∨ ¬M → "Pelo menos uma banca não está no lugar correto ou não há motivo para reclamação."
 
@@ -329,7 +349,17 @@ Ex. (quantificador + disjunção exclusiva): "Todas as empresas têm filiais no 
 **Bloco B**
 
 ### - Sequência de Números, Figuras, Letras;
-- [ ] status [dom:: 3] [peso:: 2]
+- [ ] status [dom:: 3] [peso:: 2] [prova:: 2]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q10 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Poligonal periódica no plano; a certa é "(C) (673, 0)."
+> **Lastro:** PDF p. 4 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q10]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q20 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Sequência recorrente; a certa é "(D) 21."
+> **Lastro:** PDF p. 5 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q20]]
 
 **Conceito e lei de formação** (Estratégia LDI — Raciocínio Sequencial, p. 3–4)
 
@@ -372,7 +402,12 @@ Ex. (quantificador + disjunção exclusiva): "Todas as empresas têm filiais no 
 > Podem envolver letras, números e outros elementos. Segundo o bizu, **não existe regra específica**: as técnicas e os macetes vêm da resolução de questões. Muitas questões pedem conceitos de PA (ver o heading de PA e PG, abaixo). O bizu indica o vídeo do prof. Fellipe Loreira: https://www.youtube.com/watch?v=RM4Sv5jZ9B4
 > **Lastro:** bizu Guruja, atividade RLOG.3849.108815 (Bloco B) · `inbox/guruja-meta-20261020-1648.md`
 ### - Orientação no Plano/Espaço/Tempo;
-- [ ] status [dom:: 3] [peso:: 2]
+- [ ] status [dom:: 3] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q16 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Horário de chegada; a certa é "(B) 18h12min."
+> **Lastro:** PDF p. 5 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q16]]
 
 **Mesa (posições ao redor)** (Estratégia LDI — Problemas de Lógica, p. 35–38)
 
@@ -385,7 +420,7 @@ Ex. (quantificador + disjunção exclusiva): "Todas as empresas têm filiais no 
 
 - Montar o minicalendário a partir dos dados (ex.: lê X páginas por dia, domingo Y) e preencher os dias por eliminação.
 ### - Problemas diversos de lógica;
-- [ ] status [dom:: 3] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 3] [peso:: 2] [prova:: 2]
 
 **Sudoku e similares** (Estratégia LDI — Problemas de Lógica, p. 3–9)
 
@@ -478,6 +513,11 @@ Ex. (quantificador + disjunção exclusiva): "Todas as empresas têm filiais no 
 > **Trecho usado:** "suponha que um dos dois mente e veja as implicações"
 > **Como cobrou:** verdades e mentiras — os dois maiores mentem e os outros três falam a verdade; a certa é «(D) Aldo e Elvis»
 > **Lastro:** PDF p. 7 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q19]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q13 (gab. E · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Mesa circular: lugar sem vizinhos; a certa é "(E) 10."
+> **Lastro:** PDF p. 4 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q13]]
 ### - Progressão Aritmética e Progressão Geométrica.
 - [ ] status [dom:: 3] [peso:: 2] [prova:: 1]
 
@@ -512,7 +552,17 @@ Ex. (quantificador + disjunção exclusiva): "Todas as empresas têm filiais no 
 **Bloco C**
 
 ### - Problemas Aritméticos;
-- [ ] status [dom:: 3] [peso:: 2]
+- [ ] status [dom:: 3] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q14 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Intervalo da diferença; a certa é "(C) 2 ≤𝑥−𝑦≤7."
+> **Lastro:** PDF p. 4 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q14]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q15 (gab. E · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Operação definida e múltiplo de 5; a certa é "(E) 21."
+> **Lastro:** PDF p. 5 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q15]]
 
 **Propriedades das operações** (Estratégia LDI — Raciocínio Matemático, p. 6–17)
 
@@ -551,7 +601,12 @@ Ex. (quantificador + disjunção exclusiva): "Todas as empresas têm filiais no 
 > ⚠️ (a+b)² ≠ a² + b² (não "distribui" o expoente na soma). ⚠️ √2 + √3 **não** simplifica (não vira √5). Racionalização de denominadores é passo recorrente.
 
 ### - MMC e MDC;
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q17 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Resto na divisão por 9; a certa é "(D) 6."
+> **Lastro:** PDF p. 5 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q17]]
 
 **Múltiplos, divisores e divisibilidade** (Raciocínio Matemático, p. 60–73)
 
@@ -572,7 +627,12 @@ Ex. (quantificador + disjunção exclusiva): "Todas as empresas têm filiais no 
 > **O erro clássico:** trocar os dois — o problema de reencontro pede MMC (resultado grande), o de dividir pede MDC (resultado pequeno).
 
 ### - Teoria dos Conjuntos;
-- [ ] status [dom:: 3] [peso:: 2]
+- [ ] status [dom:: 3] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q11 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — União de três conjuntos; a certa é "(B) 43."
+> **Lastro:** PDF p. 4 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q11]]
 
 **Diagramas de Venn das 4 proposições categóricas** (Estratégia LDI — Diagramas Lógicos, p. 46–48)
 
@@ -597,7 +657,7 @@ Ex. (quantificador + disjunção exclusiva): "Todas as empresas têm filiais no 
 > **Passo a passo:** ① desenhe as premissas; ② teste se a conclusão é obrigatória em todo desenho; ③ procure um desenho alternativo que mantenha as premissas e quebre a conclusão — achou, o argumento cai.
 > **O erro clássico:** inverter "Todo A é B" em "Todo B é A" (o círculo grande não cabe no pequeno), e negar "todo" por "nenhum".
 ### Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)
-- [ ] status [dom:: 3] [peso:: 2] [prova:: 2]
+- [ ] status [dom:: 3] [peso:: 2] [prova:: 4]
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q23 (gab. C · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -625,6 +685,16 @@ Primeiro passo em toda questão: perguntar **a ordem importa?** (trocar a ordem 
 > **Trecho usado:** "Escolher p de n, ordem não importa | combinação C(n,p) = n! / [p! × (n − p)!]"
 > **Como cobrou:** cálculo — "Sete processos de auditoria devem ser distribuídos entre três auditores" (3, 2 e 2); a certa é "(E) 210" (C(7,3)·C(4,2)·C(2,2))
 > **Lastro:** PDF p. 5 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q17]]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q16 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Carros em vagas com restrição de vizinhança; a certa é "(D) 120."
+> **Lastro:** PDF p. 5 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q16]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q12 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Partições de 10 em parcelas distintas; a certa é "(D) 9."
+> **Lastro:** PDF p. 4 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q12]]
 
 Relação que ajuda a conferir: **A(n,p) = C(n,p) × p!**. Se a ordem importa, arranjo é a combinação vezes as p! formas de ordenar o grupo escolhido.
 
@@ -710,7 +780,12 @@ Probabilidade com contagem: P = casos favoráveis / casos possíveis, e os dois 
 > **O erro clássico:** inverter uma grandeza direta, ou esquecer de inverter uma inversa — o resultado sai "espelhado".
 
 ### - Proporcionalidade.
-- [ ] status [dom:: 3] [peso:: 2]
+- [ ] status [dom:: 3] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q13 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Proporção direta e inversa ao quadrado; a certa é "(C) 27."
+> **Lastro:** PDF p. 4 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q13]]
 
 **Razão e proporção** (Raciocínio Matemático, p. 185–186)
 

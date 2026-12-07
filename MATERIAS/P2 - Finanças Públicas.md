@@ -71,7 +71,17 @@ Concessão: transfere por tempo determinado o direito de explorar a atividade, c
 > [[P1 - Micro e Finanças Públicas#- Eficiência econômica;]] — eficiência de Pareto e os teoremas do bem-estar, que as falhas de mercado violam. [[#Teoria da tributação: eficiência, equidade, progressividade]] — o IR progressivo como instrumento distributivo. [[#Política fiscal e ciclo econômico]] — o instrumental da função estabilizadora. [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q75]] — função alocativa em prova.
 
 ### Bens públicos, externalidades e monopólio natural
-- [x] status [dom:: 4] [peso:: 3] ✅ 2026-09-18
+- [x] status [dom:: 4] [peso:: 3] [prova:: 1] ✅ 2026-09-18
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q73 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Características dos bens públicos; a certa é "(D) não ser possível impedir o seu usufruto por um cidadão."
+> **Lastro:** PDF p. 18 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q73]]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q74 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Externalidades; a certa é "(C) F – V – V."
+> **Lastro:** PDF p. 18 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q74]]
 
 > [!example]- 🗺️ Mapa mental: Licenças negociáveis
 > ![[Mapa de erros - Reincidentes da revisão (27-11).excalidraw#^frame=frb2eb216e02|700]]
@@ -155,7 +165,12 @@ Analisa como as funções fiscais (alocativa, distributiva e estabilizadora), as
 > [[P2 - Direito Tributário]] e [[P2 - Reforma Tributária]] — repartição constitucional de competências tributárias e receitas (CF/88, arts. 153–162) e a transição para o princípio do destino no IBS/CBS (que reduz a guerra fiscal).
 
 ### Teoria da tributação: eficiência, equidade, progressividade
-- [ ] status [dom:: 2] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q75 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Princípios do sistema tributário ideal; a certa é "(A) 1 – 2 – 3 – 4."
+> **Lastro:** PDF p. 18 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q75]]
 
 Estuda como desenhar um sistema tributário que arrecade minimizando distorções (**eficiência**) e distribuindo a carga de forma justa (**equidade**).
 

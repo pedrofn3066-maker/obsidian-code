@@ -90,7 +90,7 @@ Não constava do edital baiano de 2019. Cobertura preventiva com recorte fiscal 
 > - [[P1 - Direito Empresarial#Empresário e estabelecimento (Código Civil, arts. 966 a 980 e 1.142 a 1.149)]] — o "direito de empresa" é parte especial do CC, estudado em nota própria.
 
 ### 1. LINDB - LEI DE INTRODUÇÃO ÀS NORMAS DO DIREITO BRASILEIRO
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
 - **Origem e natureza da LINDB:** nasceu como **Decreto-Lei nº 4.657/1942** ("Lei de Introdução ao Código Civil"); foi **renomeada** para *Lei de Introdução às Normas do Direito Brasileiro* pela **Lei nº 12.376/2010**. É **lei ordinária** e **norma geral** ("sobredireito" ou "lei das leis") que regula as demais normas — **não faz parte do Código Civil** e transita por todos os ramos do Direito (aplica-se no que for compatível). Temas: vigência/aplicação da lei no tempo e no espaço, interpretação e integração, direito internacional e direito público (Aula 00, p. 6).
 - **Lei** = norma que passou pelo trâmite de elaboração (projeto → aprovação/quórum → sanção → promulgação → **publicação**, momento em que *nasce* a lei). Características, em regra: **generalidade, imperatividade, permanência/continuidade e competência** (p. 7).
@@ -121,6 +121,11 @@ No silêncio da lei, é de 45 dias a Vacatio Legis, **mas nada impede que a lei
 > **O padrão:** a questão lista cinco regras da LINDB e troca prazo ou efeito em quatro delas (padrão de 1 prova, não confirmado).
 > **A armadilha:** (B) "45 dias depois de oficialmente publicada" para os Estados estrangeiros; (C) "começará a correr da primeira publicação".
 > **Como resolver:** a nota diz 3 meses nos Estados estrangeiros, prazo que recomeça na correção durante a vacatio e lei nova se a correção vem depois (DCiv:73-75).
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q54 (gab. C · oficial)
+> **Trecho usado:** "Alteração da lei (correção) durante o prazo de vacatio legis: prazo recomeça a contar a partir da nova publicação (art. 1°, §3°, LINDB)."
+> **Como cobrou:** literalidade — Vigência das leis na LINDB; a certa é "(C) V – F – F."
+> **Lastro:** PDF p. 14 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q54]]
 - **Contagem**: inclui-se o dia do começo (dia da publicação) e também o último dia do prazo, entrando a lei em vigor no dia subsequente à sua consumação integral, ainda que este seja domingo ou feriado (art. 8°, §1°, LC n° 95/98, alterado pela LC n° 107/01).
 
 - ⚠️ **Sanção não é início de vigência.** A vigência NÃO se inicia com a sanção: depois dela vêm a promulgação e a **publicação**, e só a publicação define o momento de entrada em vigor. FCC cobrou que "a vigência se inicia com a sanção" → **errada** (p. 7; FCC PGE-AM 2022 Q3).
@@ -606,8 +611,13 @@ Já nos termos do art. 69 do CC, as **hipóteses de extinção de uma fundaçã
 > **O erro clássico:** trocar "2/3" por maioria simples, ou dizer que basta a aprovação do MP sem a deliberação interna dos gestores.
 
 ### Desconsideração da Personalidade Jurídica
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 (https://www.tecconcursos.com.br/aulas/materias/6/assuntos/2019?indice=1&materia=3903)
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q52 (gab. C · oficial)
+> **Trecho usado:** "Mera insolvência/inexistência de bens não basta (entendimento dos tribunais superiores)."
+> **Como cobrou:** caso concreto — Desconsideração por inadimplemento; a certa é "(C) O inadimplemento, por si só, não configura abuso da personalidade, não sendo causa justificadora para a desconsideração da personalidade jurídica da empresa."
+> **Lastro:** PDF p. 14 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q52]]
     
 
 - **Autonomia patrimonial (art. 49-A):** a PJ **não se confunde** com sócios, associados, instituidores ou administradores; é instrumento **lícito** de alocação e segregação de riscos (incluído pela Lei 13.874/2019).
@@ -636,13 +646,18 @@ Já nos termos do art. 69 do CC, as **hipóteses de extinção de uma fundaçã
 > - [[P1 - Direito Empresarial#Empresário e estabelecimento (Código Civil, arts. 966 a 980 e 1.142 a 1.149)]] — a autonomia patrimonial é o pressuposto da separação sócio × sociedade, tema central do direito de empresa.
 
 ## - Domicílio;
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 (https://www.tecconcursos.com.br/aulas/materias/6/assuntos/2009?indice=1&materia=3903)
 - **Domicílio** = lugar jurídico da pessoa; residência + **ânimo definitivo** (≠ residência: moradia; ≠ morada: local transitório, como férias).
 - **Voluntário (art. 70):** onde estabelece residência com ânimo definitivo. **Pluralidade (art. 71):** várias residências alternadas → qualquer delas é domicílio.
 - **Profissional (art. 72):** local onde a profissão é exercida (quanto às relações da profissão); também admite pluralidade (p.ú.).
 - **Sem residência habitual (art. 73):** domicílio é o lugar onde **for encontrada** (nômades, circenses, moradores de rua).
 - **Mudança (art. 74):** transfere-se a residência com **intenção manifesta** de mudar.
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Específicos) · Q2 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Domicílio profissional e domicílio necessário; a certa é "(C) III, apenas."
+> **Lastro:** PDF p. 3 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q2]]
 
 > [!quote]- Texto literal: Arts. 70 e 72, CC (Aula 02, p. 137-138)
 > Art. 70. O domicílio da pessoa natural é o lugar onde ela estabelece a sua residência com ânimo definitivo.
@@ -665,7 +680,12 @@ Já nos termos do art. 69 do CC, as **hipóteses de extinção de uma fundaçã
 > - [[P1 - Direito Civil#1.7. EFICÁCIA DAS LEIS NO ESPAÇO**]] — o art. 7º da LINDB aplica a *lex domicilii* (lei do domicílio) à capacidade, nome e direitos de família.
 
 ## - Bens;
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q40 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — Materiais separados para reempregar; a certa é "(C) Os vitrais da janela, mesmo após terem sido removidos para instalação do sistema de refrigeração, mantém sua qualidade de imóveis."
+> **Lastro:** PDF p. 10 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q40]]
 
 Art. 80 do CC - Consideram-se imóveis para os efeitos legais 🥸
 <font color="#4f81bd">I - os direitos reais sobre imóveis e as ações que os asseguram;</font>
@@ -898,7 +918,12 @@ Os defeitos do negócio jurídico são **imperfeições oriundas da declaraçã
 
 
 ### Fatos jurídicos e negócio jurídico (arts. 104 a 114)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q37 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Forma livre do contrato verbal; a certa é "(B) A alegação de Jorge não procede, na medida em que a forma do negócio jurídico celebrado entre as partes é livre, de modo que a adoção de forma escrita teria…"
+> **Lastro:** PDF p. 10 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q37]]
 
 - **Fato jurídico** = acontecimento (natural ou humano) que cria, modifica ou extingue relações jurídicas. Classificação (lato sensu): **fato jurídico stricto sensu** (independe da vontade: nascimento, morte, decurso do tempo, terremoto), **ato-fato jurídico** (há conduta mas a vontade é irrelevante: caça, achado de tesouro), **ato jurídico lato sensu** (depende da vontade) → **lícito** (ato jurídico stricto sensu × negócio jurídico) e **ilícito**.
 - **Ato jurídico stricto sensu** (não negocial): os efeitos são **fixados pela lei**, não escolhidos (fixação de domicílio, reconhecimento de paternidade). **Negócio jurídico** (negocial): os efeitos são **escolhidos pelas partes** dentro da lei (contratos, casamento, testamento). Unilateral (1 vontade) / bilateral / plurilateral.
@@ -934,7 +959,12 @@ Os defeitos do negócio jurídico são **imperfeições oriundas da declaraçã
 > Art. 119. É anulável o negócio concluído pelo representante em conflito de interesses com o representado, se tal fato era ou devia ser do conhecimento de quem com aquele tratou.
 
 ### Condição, termo e encargo (arts. 121 a 137)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Específicos) · Q5 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — Testamento com encargo; a certa é "(A) O testamento está sujeito a um encargo, não havendo suspensão da aquisição nem do exercício do direito, salvo quando expressamente imposto no testamento, pela testadora, como condição suspensiva."
+> **Lastro:** PDF p. 4 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q5]]
 
 - **Condição (art. 121):** cláusula que subordina o efeito do negócio a **evento futuro e incerto**. **Suspensiva** (só se adquire o direito quando implementada — 125) × **resolutiva** (vigora desde já, resolve-se se implementada — 127).
 - ⚠️ **Condições defesas (art. 122):** as contrárias à lei/ordem pública/bons costumes, e as **puramente potestativas** (sujeitam o negócio ao puro arbítrio de uma parte). **Invalidam o negócio** (123): ilícitas/impossíveis suspensivas/incompreensíveis-contraditórias. **Inexistentes** (124): as impossíveis **resolutivas**.
@@ -1389,8 +1419,13 @@ Art. 211 do CC - Se a decadência for <span class="g-cond">convencional</span>, 
 (https://www.tecconcursos.com.br/aulas/materias/6/assuntos/3297?indice=1&materia=3289)
     
 ### Das Obrigações Divisíveis e Indivisíveis (arts. 257 a 263)
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 (https://www.tecconcursos.com.br/aulas/materias/6/assuntos/3298?indice=1&materia=3289)
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q51 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** caso concreto — Pagamento a um dos credores com caução de ratificação; a certa é "(A) O pagamento realizado por Cristina é válido e eficaz, pois feito à credora de obrigação indivisível e em conformidade com a previsão contratual."
+> **Lastro:** PDF p. 13 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q51]]
     
 ### Das Obrigações Solidárias (arts. 264 a 285)
 - [ ] status [dom:: 2] [peso:: 2]
@@ -1415,7 +1450,12 @@ Art. 211 do CC - Se a decadência for <span class="g-cond">convencional</span>, 
 > **O erro clássico:** a FCC inverte os requisitos — acha que cessão exige consentimento do devedor (não: só notificação) e que assunção dispensa anuência do credor (não: é essencial).
 
 ### Do Pagamento (arts. 304 a 333)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q58 (gab. D · oficial)
+> **Trecho usado:** "Art. 308. O pagamento deve ser feito ao credor ou a quem de direito o represente, sob pena de só valer depois de por ele…"
+> **Como cobrou:** caso concreto — Pagamento ao cônjuge da credora; a certa é "(D) o pagamento efetuado por Clarice a Alexandre é inválido pois, independentemente da ruptura da relação conjugal, um cônjuge não é representante do outro cônjuge, salvo se houver outorga de poderes…"
+> **Lastro:** PDF p. 16 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q58]]
 
 *(Fonte: Código Civil, Lei 10.406/2002, texto vigente. Os artigos entre parênteses indicam a origem de cada regra.)*
 
@@ -1772,7 +1812,12 @@ Art. 211 do CC - Se a decadência for <span class="g-cond">convencional</span>, 
 > **O erro clássico:** a FCC troca os nomes e os efeitos — ex.: diz que a dação "cria obrigação nova" (é a novação) ou que a compensação exige "coisas não fungíveis" (é o contrário, art. 369).
 
 ### Do Inadimplemento das Obrigações — Mora do Devedor (art. 394 e ss.)
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Específicos) · Q7 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — Inadimplemento absoluto e perdas e danos; a certa é "(A) Há o inadimplemento absoluto da obrigação, devendo o devedor responder por perdas e danos, mais juros e atualização monetária, segundo índices oficiais regularmente estabelecidos e pelos honorários de advogado."
+> **Lastro:** PDF p. 4 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q7]]
 
 **Art. 399.** O devedor em mora responde pela impossibilidade da prestação, embora essa impossibilidade resulte de caso fortuito ou de força maior, se estes ocorrerem durante o atraso; salvo se provar isenção de culpa, ou que o dano sobreviria ainda quando a obrigação fosse oportunamente desempenhada.
 
@@ -1821,8 +1866,13 @@ Art. 211 do CC - Se a decadência for <span class="g-cond">convencional</span>, 
 > Art. 426. Não pode ser objeto de contrato a herança de pessoa viva.
 
 ### Classificação dos Contratos
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 (https://www.tecconcursos.com.br/aulas/materias/6/assuntos/3322?indice=1&materia=3320)
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q39 (gab. E · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Contrato aleatório: emptio rei speratae; a certa é "(E) o contrato aleatório firmado entre as partes não envolveu o risco sobre a própria existência da coisa, mas somente pela sua quantidade, de modo que Fazendas S/A deve restituir o…"
+> **Lastro:** PDF p. 10 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q39]]
 
 - **Quanto à formação/declarações:** **unilateral** (1 vontade), **bilateral/sinalagmático** (2 vontades) e **plurilateral** (mais de 2).
 - **Quanto às vantagens:** **oneroso** (vantagem + sacrifício recíprocos) × **gratuito** (benefício a uma parte). O oneroso divide-se em **comutativo** (prestações certas e equivalentes) × **aleatório** (prestação depende de evento futuro/incerto).
@@ -1830,7 +1880,17 @@ Art. 211 do CC - Se a decadência for <span class="g-cond">convencional</span>, 
 - **Quanto à negociação:** **paritário** (discussão das cláusulas) × **de adesão** (cláusulas impostas por uma parte).
 
 ### Formação e extinção dos contratos (arts. 427 a 480)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q38 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — Contrato preliminar; a certa é "(A) A minuta assinada revela a celebração de contrato preliminar, que não exige a mesma forma do contrato projetado, mas deve conter necessariamente todos os requisitos essenciais deste."
+> **Lastro:** PDF p. 10 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q38]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q53 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** caso concreto — Evicção por apreensão policial; a certa é "(D) pode demandar pela evicção, requerendo a restituição integral do preço pago, bem como indenização pelas despesas do contrato, custas judiciais e honorários advocatícios."
+> **Lastro:** PDF p. 14 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q53]]
 
 - **Proposta (arts. 427–428):** a proposta **obriga o proponente**, salvo o contrário resultar dos termos/natureza/circunstâncias (427). **Deixa de ser obrigatória** (428): se feita sem prazo a pessoa presente e não aceita logo; se feita sem prazo a pessoa ausente e não respondida em tempo bastante; se, antes da aceitação, chegar a **retratação**.
 - **Distrato (art. 472):** o distrato (rescisão por mútuo acordo) faz-se pela **mesma forma** exigida para o contrato.
@@ -1854,7 +1914,12 @@ Art. 211 do CC - Se a decadência for <span class="g-cond">convencional</span>, 
 - [ ] status [dom:: 2] [peso:: 2]
 
 ### Compra e venda (arts. 481 a 532)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Específicos) · Q4 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — Venda de ascendente a descendente; a certa é "(B) A venda é anulável, visto que não houve consentimento expresso das outras filhas de Maiara."
+> **Lastro:** PDF p. 3 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q4]]
 
 - **Conceito (481):** um contratante se obriga a transferir a **propriedade** de coisa, mediante **preço**. Objeto: coisa **atual ou futura** (483). Preço: pode ser deixado a **arbítrio de terceiro** (485), à **taxa de mercado** (486) ou a **índices** (487); ⚠️ **nulo** se deixado ao **arbítrio exclusivo de uma das partes** (489).
 - **Riscos (492):** até a **tradição**, os riscos da coisa correm por conta do **vendedor**; os do preço, do comprador. Despesas de escritura/registro: do **comprador** (490).
@@ -1931,7 +1996,12 @@ Art. 211 do CC - Se a decadência for <span class="g-cond">convencional</span>, 
 > Art. 628. O contrato de depósito é gratuito, exceto se houver convenção em contrário, se resultante de atividade negocial ou se o depositário o praticar por profissão.
 
 ### Mandato, comissão, agência e corretagem (arts. 653 a 729)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q57 (gab. E · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** caso concreto — Mandatário relativamente incapaz; a certa é "(E) O contrato celebrado entre Mário e a sociedade empresária ABC é válido e obriga João da Silva nos exatos termos dos poderes conferidos por ele à Mário. "
+> **Lastro:** PDF p. 15 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q57]]
 
 - **Mandato (653–692):** alguém recebe **poderes** para praticar atos/administrar interesses em nome de outrem (procuração). Pode ser **gratuito ou oneroso**; **mandato judicial** exige advogado.
 - **Comissão (693–709):** o comissário age **em nome próprio** (sem representação — ≠ mandato), adquirindo obrigações perante terceiros; **cláusula del credere** = o comissário responde pela solvência.
@@ -1964,11 +2034,16 @@ Art. 211 do CC - Se a decadência for <span class="g-cond">convencional</span>, 
 ## - Atos unilaterais;
 - [ ] status [dom:: 2] [peso:: 2]
 ## - Atos ilícitos;
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 - **Atos lícitos (art. 185):** aos atos jurídicos lícitos que **não sejam negócios jurídicos**, aplicam-se, no que couber, as disposições do título do negócio jurídico.
 - **Ato ilícito (art. 186):** **ação ou omissão voluntária, negligência ou imprudência** que **viola direito e causa dano** (ainda que exclusivamente moral) → obriga a **indenizar**. ⚠️ É o pressuposto da **responsabilidade civil** (estudada em nota própria).
 - **Abuso de direito (art. 187):** também comete ato ilícito o titular de direito que, ao exercê-lo, **excede manifestamente** os limites do seu **fim econômico ou social, da boa-fé ou dos bons costumes**.
 - **Excludentes de ilicitude (art. 188):** **legítima defesa** e **exercício regular de direito** (I); **estado de necessidade** — deterioração/destruição da coisa alheia ou lesão a pessoa para remover **perigo iminente** (II). Mesmo no estado de necessidade, quem sofreu o dano **sem culpa** tem direito a **indenização** (art. 929), com **ação regressiva** contra o causador do perigo (art. 930).
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q55 (gab. D · oficial)
+> **Trecho usado:** "Ato ilícito (art. 186): ação ou omissão voluntária, negligência ou imprudência que viola direito e causa dano (ainda que exclusivamente moral) → obriga a indenizar.…"
+> **Como cobrou:** conceito — Indenização por ato lícito; a certa é "(D) II e III, apenas."
+> **Lastro:** PDF p. 15 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q55]]
 
 > [!quote]- Texto literal: Arts. 186, 187 e 188, CC (Aula 05, p. 146-149)
 > Art. 186. Aquele que, por ação ou omissão voluntária, negligência ou imprudência, violar direito e causar dano a outrem, ainda que exclusivamente moral, comete ato ilícito.
@@ -1981,7 +2056,12 @@ Art. 211 do CC - Se a decadência for <span class="g-cond">convencional</span>, 
 ## - Responsabilidade Civil;
 - [ ] status [dom:: 2] [peso:: 2]
 ### Responsabilidade civil — fundamentos (arts. 927 a 931)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q41 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — Responsabilidade do incapaz; a certa é "(D) Carlos responderá pelos danos causados, se seus pais comprovarem não possuir meios suficientes para fazê-lo."
+> **Lastro:** PDF p. 11 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q41]]
 
 - **Classificação:** **contratual** (descumprimento de dever assumido em contrato → perdas e danos, art. 389 ss.) × **extracontratual** (infração da lei/ato ilícito → dever de indenizar — é o foco do CC). **Subjetiva** (exige culpa/dolo) × **objetiva** (independe de culpa — teoria do risco). ⚠️ O CC adota, em **regra**, a **subjetiva**, com exceções **objetivas**.
 - **Obrigação de indenizar (art. 927):** quem, por **ato ilícito** (arts. 186–187), causar dano, fica obrigado a **reparar**.
@@ -2000,7 +2080,12 @@ Art. 211 do CC - Se a decadência for <span class="g-cond">convencional</span>, 
 > **O erro clássico:** a FCC pede a prova da culpa num caso objetivo (errado — não se prova culpa) e diz que a regra do CC é objetiva (errado — a regra é subjetiva, 927 caput).
 
 ### Responsabilidade por fato de terceiro, de animais e de coisas (arts. 932 a 938)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q56 (gab. B · oficial)
+> **Trecho usado:** "⚠️ Responsáveis pela reparação (art. 932): pais (filhos menores sob autoridade/companhia); tutor/curador (pupilos/curatelados); empregador/comitente (empregados/prepostos, no exercício do trabalho); donos de hotéis/escolas (hóspedes/educandos); os que…"
+> **Como cobrou:** caso concreto — Responsabilidade do empregador pelo motorista; a certa é "(B) II, apenas."
+> **Lastro:** PDF p. 15 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q56]]
 
 - ⚠️ **Responsáveis pela reparação (art. 932):** pais (filhos menores sob autoridade/companhia); tutor/curador (pupilos/curatelados); **empregador/comitente** (empregados/prepostos, no exercício do trabalho); donos de hotéis/escolas (hóspedes/educandos); os que participaram gratuitamente dos produtos do crime (até a quantia concorrente).
 
@@ -2253,6 +2338,11 @@ Art. 211 do CC - Se a decadência for <span class="g-cond">convencional</span>, 
 
 ##### Da Hipoteca (arts. 1.473 a 1.505)
 (https://www.tecconcursos.com.br/aulas/materias/6/assuntos/3419?indice=1&materia=5929)
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Específicos) · Q3 (gab. E · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — Segunda hipoteca, cláusula de inalienabilidade e pacto comissório; a certa é "(E) É válida a segunda hipoteca estabelecida por Elisabeth, visto que o ordenamento jurídico admite que o proprietário de um imóvel hipotecado constitua outra hipoteca sobre ele."
+> **Lastro:** PDF p. 3 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q3]]
     
 - **Hipoteca (arts. 1.473–1.505):** recai sobre **bem imóvel** (e, excepcionalmente, navios e aeronaves — art. 1.473, VI e VII); **não há transferência da posse** (o devedor continua com o imóvel). Admite grau sucessivo de prioridade pelo **registro**.
 
@@ -2329,7 +2419,12 @@ Art. 211 do CC - Se a decadência for <span class="g-cond">convencional</span>, 
 > Art. 1.726. A união estável poderá converter-se em casamento, mediante pedido dos companheiros ao juiz e assento no Registro Civil.
 
 ### Regime de bens (arts. 1.639 a 1.688)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Específicos) · Q8 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** exceção — Comunhão parcial: bem comprado com herança; a certa é "(B) No regime da comunhão parcial de bens, exclui-se o apartamento, por ter sido adquirido com os valores recebidos na herança."
+> **Lastro:** PDF p. 4 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q8]]
 
 - **Pacto antenupcial (arts. 1.639, 1.653–1.657):** os nubentes escolhem o regime antes do casamento; **é nulo se não for por escritura pública** e **ineficaz se não for registrado** (1.653). Sem convenção (ou nula/ineficaz), vigora a **comunhão parcial** (1.640).
 - ⚠️ **Separação obrigatória (art. 1.641):** casamento com inobservância das **causas suspensivas**; pessoa **maior de 70 anos**; quem depende de **suprimento judicial**. **Súm. 377 STF:** no regime de separação **legal**, comunicam-se os adquiridos na constância, por **esforço comum**.
@@ -2407,7 +2502,12 @@ Art. 211 do CC - Se a decadência for <span class="g-cond">convencional</span>, 
 > Art. 1.816. São pessoais os efeitos da exclusão; os descendentes do herdeiro excluído sucedem, como se ele morto fosse antes da abertura da sucessão.
 
 ### Sucessão legítima (arts. 1.829 a 1.856)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Específicos) · Q1 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Cônjuge na separação convencional concorre com descendentes; a certa é "(C) O patrimônio de Bento será dividido em quatro partes. Glória, Cosme e José herdarão, cada um, a quarta parte do patrimônio, sendo que a outra quarta parte será dividida entre…"
+> **Lastro:** PDF p. 3 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q1]]
 
 - **Ordem de vocação (art. 1.829):** I — **descendentes** (em concorrência com o cônjuge, conforme o regime); II — **ascendentes** (em concorrência com o cônjuge); III — **cônjuge** sobrevivente; IV — **colaterais** até o 4º grau.
 

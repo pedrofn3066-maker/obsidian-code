@@ -991,7 +991,12 @@ Confessar é <mark>estratégia dominante</mark> para os dois, e o resultado é u
 > [[#Concorrência monopolística e oligopólio]] — Cournot é um equilíbrio de Nash, Stackelberg é um jogo sequencial (a líder joga primeiro) e o cartel é o jogo repetido do preço alto. [[#- Eficiência econômica;]] — a eficiência de Pareto que o dilema dos prisioneiros não alcança.
 
 ## - Eficiência econômica;
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q76 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** troca de termo — Segundo Teorema do Bem-Estar; a certa é "(D) a eficiência de Pareto pode ser alcançada com qualquer redistribuição da riqueza inicial."
+> **Lastro:** PDF p. 19 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q76]]
 
 *Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 10 "Eficiência econômica" (Prof. Celso Natale). As páginas citadas são as do PDF. Falhas de mercado e funções do Estado, do mesmo capítulo, estão em [[P2 - Finanças Públicas#Funções do Estado e falhas de mercado]] e [[P2 - Finanças Públicas#Bens públicos, externalidades e monopólio natural]].*
 

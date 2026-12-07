@@ -110,6 +110,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Finanças Públicas#Teoria da tributação: eficiência, equidade, progressividade]]
 > > > **Fonte:** P2 - Finanças Públicas.md:164 (Teoria da tributação: neutralidade e eficiência)
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Gerais) Q75 (gab. A, oficial), princípios do sistema tributário ideal · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q75]]
 >
 > > [!question]- 25/11 16:51 · Microeconomia · Treino de economias de escala e escopo pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — economia de escala é custo médio caindo
 > > Sobre economias de escala e de escopo, é correto afirmar:
@@ -264,6 +266,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Finanças Públicas#Bens públicos, externalidades e monopólio natural]]
 > > > **Fonte:** `MATERIAS/P2 - Finanças Públicas.md:111` e `:113` · PDF (Estratégia, Economia e Finanças Públicas RFB, cap. 10, p. 40–44)
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Gerais) Q73 (gab. D, oficial), características dos bens públicos · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q73]]; FGV 2023 SEFAZ-MG (Gerais) Q74 (gab. C, oficial), externalidades · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q74]]
 >
 > > [!question]- 18/11 13:50 · Finanças Públicas · Treino de despesa pública pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — obras (investimentos) também são despesa de capital, junto com a amortização
 > > Num exercício, um estado pagou 400 de pessoal, 100 de juros da dívida, 300 de amortização do principal e 200 de obras. As despesas de **capital** somam
@@ -311,6 +315,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Finanças Públicas#Bens públicos, externalidades e monopólio natural]]
 > > > **Fonte:** `MATERIAS/P2 - Finanças Públicas.md:96` · PDF (Estratégia, Economia e Finanças Públicas RFB, cap. 10, p. 33–36)
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Gerais) Q73 (gab. D, oficial), características dos bens públicos · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q73]]; FGV 2023 SEFAZ-MG (Gerais) Q74 (gab. C, oficial), externalidades · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q74]]
 >
 > > [!question]- 18/11 13:50 · Micro · Treino de elasticidade-renda pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — o sinal da ERD sozinho define normal × inferior; elasticidade-preço não entra
 > > "A renda caiu e a fatia do orçamento gasta com o bem X aumentou; logo, X é inferior." A afirmação está
@@ -350,6 +356,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Finanças Públicas#Bens públicos, externalidades e monopólio natural]]
 > > > **Fonte:** `MATERIAS/P2 - Finanças Públicas.md:111` · PDF (Estratégia, Economia e Finanças Públicas RFB, cap. 10, p. 43–44)
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Gerais) Q73 (gab. D, oficial), características dos bens públicos · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q73]]; FGV 2023 SEFAZ-MG (Gerais) Q74 (gab. C, oficial), externalidades · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q74]]
 >
 > > [!question]- 18/11 13:50 · Finanças Públicas · Treino de teorema de Coase pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — Coase exige direitos definidos E barganha barata; com muitas vítimas, falha
 > > Uma fábrica polui o rio usado por milhares de moradores. Os direitos de propriedade estão definidos. Pela leitura de Coase,
@@ -378,6 +386,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Finanças Públicas#Bens públicos, externalidades e monopólio natural]]
 > > > **Fonte:** `MATERIAS/P2 - Finanças Públicas.md:102` · PDF (Estratégia, Economia e Finanças Públicas RFB, cap. 10, p. 39–40)
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Gerais) Q73 (gab. D, oficial), características dos bens públicos · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q73]]; FGV 2023 SEFAZ-MG (Gerais) Q74 (gab. C, oficial), externalidades · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q74]]
 >
 > > [!question]- 18/11 17:15 · Finanças Públicas · Treino de limite × imposto de Pigou pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — limite não incentiva reduzir abaixo do padrão; com boa informação, prefere-se a taxa
 > > Ao escolher entre fixar um limite de emissão e cobrar uma taxa sobre cada unidade de poluente, assinale a **correta**.
@@ -405,6 +415,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Finanças Públicas#Bens públicos, externalidades e monopólio natural]]
 > > > **Fonte:** `MATERIAS/P2 - Finanças Públicas.md:108–109` · PDF (Estratégia, Economia e Finanças Públicas RFB, cap. 10, p. 41–42)
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Gerais) Q73 (gab. D, oficial), características dos bens públicos · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q73]]; FGV 2023 SEFAZ-MG (Gerais) Q74 (gab. C, oficial), externalidades · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q74]]
 >
 > > [!question]- 18/11 17:15 · Finanças Públicas · Treino de Pigou × Coase pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — em Coase o titular do direito não muda o resultado; Pigou aumenta a eficiência
 > > Uma prefeitura discute o que fazer com a fumaça de uma fábrica que atinge milhares de moradores. Assinale a **correta**.
@@ -426,6 +438,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Finanças Públicas#Bens públicos, externalidades e monopólio natural]]
 > > > **Fonte:** `MATERIAS/P2 - Finanças Públicas.md:102` e `:109` · PDF (Estratégia, Economia e Finanças Públicas RFB, cap. 10, p. 39–43)
+> >
+> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Gerais) Q73 (gab. D, oficial), características dos bens públicos · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q73]]; FGV 2023 SEFAZ-MG (Gerais) Q74 (gab. C, oficial), externalidades · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q74]]
 
 ### 06/11
 
