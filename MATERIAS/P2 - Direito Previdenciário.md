@@ -435,6 +435,151 @@ status: esqueleto
 > Art. 195. (...)
 > § 6º As contribuições sociais de que trata este artigo só poderão ser exigidas após decorridos noventa dias da data da publicação da lei que as houver instituído ou modificado, não se lhes aplicando o disposto no art. 150, III, "b".
 
+### Interpretação e integração da legislação previdenciária: métodos, lacunas, analogia, princípios, equidade e costumes (LINDB, arts. 4º e 5º; CTN, art. 108)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Interpretação (`só pelo PDF`, p. 16):** é o estudo dos métodos que definem o **conteúdo, o sentido e o alcance** da norma.
+  - **Toda lei** é interpretada, não só a obscura ou ambígua.
+  - O **enunciado normativo** é o texto seco. A **norma jurídica** é o texto já interpretado.
+  - A ciência da interpretação chama-se **hermenêutica jurídica**.
+- **Métodos de interpretação (`só pelo PDF`, p. 16–23):**
+
+| Critério | Espécie | O que faz |
+| --- | --- | --- |
+| **Quanto ao meio** | gramatical ou literal | sentido estrito das palavras; muito restrito, <mark>não deve ser usado sozinho</mark> |
+| | teleológica ou finalística | busca o **fim** da norma e os valores que ela protege |
+| | sistemática | lê a norma como **parte do sistema**, compatível com as outras leis e princípios |
+| | histórica | contexto político, social e econômico da época da edição |
+| | lógica | raciocínio lógico para compatibilizar e concluir |
+| **Quanto à origem** | autêntica ou legislativa | feita **por quem editou a lei**, no próprio texto ou em lei nova |
+| | judicial | feita por juízes e tribunais. ⚠️ Uma decisão isolada **não** é jurisprudência, que exige decisões reiteradas |
+| | administrativa | feita pela administração, por atos gerais e abstratos ou individuais e concretos |
+| | doutrinária | feita pelos estudiosos, **sem força obrigatória** |
+| **Quanto ao resultado** | declaratória | o texto diz exatamente o que o legislador queria |
+| | extensiva | o texto diz **menos** do que queria, e o intérprete **amplia** o alcance |
+| | restritiva | o texto diz **mais** do que queria, e o intérprete **restringe** o alcance |
+
+- **Base legal da teleológica:** o juiz atende aos **fins sociais** da lei e às exigências do **bem comum** (LINDB, art. 5º).
+- **Integração (`só pelo PDF`, p. 26–27):**
+  - **Interpretar** pressupõe que existe norma para o caso. **Integrar** é preencher a **lacuna**, quando não existe norma.
+  - Pela **plenitude do direito**, o juiz não pode deixar de decidir alegando falta de lei.
+- **As três listas de integração:**
+
+| LINDB, art. 4º (regra geral, juiz) | CTN, art. 108 (tributo, **na ordem**) | Doutrina previdenciária (`só pelo PDF`, p. 28) |
+| --- | --- | --- |
+| analogia | 1. analogia | 1. analogia |
+| costumes | 2. princípios gerais de direito **tributário** | 2. princípios gerais da **Seguridade Social** (CF, arts. 194 a 204) |
+| princípios gerais de direito | 3. princípios gerais de direito **público** | 3. princípios gerais de direito |
+| | 4. equidade | 4. equidade |
+
+- **Qual lista vale:** a contribuição previdenciária é **tributo**, então vale a regra **específica** do CTN, art. 108, que prevalece sobre a LINDB (`só pelo PDF`, p. 27). O art. 108 manda usar os critérios **sucessivamente, na ordem indicada**.
+- **Limites (CTN, art. 108, §§ 1º e 2º):**
+  - A analogia <mark>não pode criar tributo não previsto em lei</mark>.
+  - A equidade <mark>não pode dispensar tributo devido</mark>.
+- **Cada técnica (`só pelo PDF`, p. 29–31):**
+  - **Analogia:** aplica a casos parecidos a norma que já existe para eles. O fundamento é a **isonomia**.
+  - **Princípios:** são ideias basilares do ordenamento. O PDF cita a definição de Celso Antônio Bandeira de Mello: "mandamento nuclear de um sistema".
+  - **Equidade:** a solução mais justa para o caso concreto, com amplo grau de discricionariedade. É o último recurso.
+  - **Costume:** a prática reiterada no tempo (**elemento objetivo**) e tida como obrigatória (**elemento subjetivo**). <mark>Não revoga lei</mark>, nem por desuso nem por ser contrário a ela.
+- **Questões do PDF (Cespe, Câmara 2014, adaptadas):**
+  - "teleológico = compatibilizar com as demais normas, como parte de um todo" é **errado**: isso é o **sistemático**.
+  - "sistemático = parte de um todo" é **certo**.
+  - "gramatical busca a literalidade" é **certo**.
+- **Ponte:** a mesma regra no Direito Tributário, com a interpretação literal do art. 111, em [[P2 - Direito Tributário#Interpretação e Integração da Legislação Tributária (arts. 107 a 112 do CTN);]].
+
+> [!tip]- Lupa didática — "TEleológica = TElos (fim); SIStemática = SIStema"
+> - Pergunta pelo **objetivo** da lei? É a **teleológica**.
+> - Pergunta pela lei **em conjunto com as outras**? É a **sistemática**.
+> - Pergunta pelo **contexto da época**? É a **histórica**.
+> - **Quem** interpretou? O legislador faz a interpretação **autêntica**; o juiz, a **judicial**; a administração, a **administrativa**; o professor, a **doutrinária**.
+>
+> **Ordem do CTN, art. 108, em mnemônico:** <mark>A-T-P-E</mark>, ou seja, **A**nalogia, princípios **T**ributários, princípios de direito **P**úblico e **E**quidade.
+>
+> **Pegadinhas:**
+> - "Os costumes integram a legislação tributária pelo art. 108" está **errado**: costume está na LINDB, não no CTN.
+> - "A equidade pode dispensar contribuição devida" está **errado** (§ 2º).
+
+> [!quote]- Texto literal: LINDB (Decreto-Lei 4.657/1942), arts. 4º e 5º; CTN (Lei 5.172/1966), art. 108 (Planalto, vigente)
+> **LINDB (Decreto-Lei 4.657/1942)**
+> Art. 4o Quando a lei for omissa, o juiz decidirá o caso de acordo com a analogia, os costumes e os princípios gerais de direito.
+> Art. 5o Na aplicação da lei, o juiz atenderá aos fins sociais a que ela se dirige e às exigências do bem comum.
+>
+> **CTN (Lei 5.172/1966)**
+> Art. 108. Na ausência de disposição expressa, a autoridade competente para aplicar a legislação tributária utilizará sucessivamente, na ordem indicada:
+> I - a analogia;
+> II - os princípios gerais de direito tributário;
+> III - os princípios gerais de direito público;
+> IV - a eqüidade.
+> § 1º O emprêgo da analogia não poderá resultar na exigência de tributo não previsto em lei.
+> § 2º O emprêgo da eqüidade não poderá resultar na dispensa do pagamento de tributo devido.
+
+### Hierarquia das normas previdenciárias, antinomias, tratados internacionais e competência legislativa (CF, arts. 5º, § 3º, 22, XXIII e parágrafo único, 24, XII e §§ 1º a 4º, e 84, IV; Lei 8.212/1991, art. 85-A)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Hierarquia (`só pelo PDF`, p. 32–34):**
+  1. **Normas constitucionais:** CF, emendas e os tratados de direitos humanos aprovados em **2 turnos, por 3/5, em cada Casa**, que equivalem a emendas (CF, art. 5º, § 3º).
+  2. **Supralegais:** tratados de direitos humanos aprovados pelo rito comum. Ficam **acima das leis e abaixo da CF**, segundo o STF.
+  3. **Legais:** LC, lei ordinária, lei delegada, MP, decreto legislativo, resoluções da Câmara e do Senado e os tratados que **não** são de direitos humanos, que equivalem a <mark>lei ordinária</mark>.
+  4. **Infralegais:** decretos, portarias, IN, ordens de serviço e outros atos administrativos. O decreto regulamentar serve à **fiel execução** da lei (CF, art. 84, IV).
+- **Antinomias, quando duas normas conflitam (`só pelo PDF`, p. 32):**
+  - **Hierárquico:** a superior prevalece sobre a inferior.
+  - **Cronológico:** a posterior prevalece sobre a anterior.
+  - **Especialidade:** a especial prevalece sobre a geral.
+- **Dentro da legislação previdenciária (`só pelo PDF`, p. 34):**
+  - Há divergência doutrinária sobre a hierarquia entre LC e lei ordinária.
+  - <mark>Não há hierarquia entre a Lei 8.212 e a Lei 8.213</mark>. No conflito entre elas, valem a **especialidade** e o ***in dubio pro misero***.
+- **Tratados previdenciários (Lei 8.212, art. 85-A):** tratados, convenções e acordos internacionais em matéria previdenciária são interpretados como <mark>lei especial</mark>. Pelo critério da especialidade, prevalecem sobre a lei interna geral.
+- **Competência legislativa:**
+
+| Matéria | Competência | Detalhe |
+| --- | --- | --- |
+| **Seguridade social** (CF, art. 22, XXIII) | <mark>privativa da União</mark> | LC pode autorizar os **Estados** a legislar sobre **questões específicas** (parágrafo único) |
+| **Previdência social** (CF, art. 24, XII) | <mark>concorrente</mark> da União, Estados e DF | União faz **normas gerais**; Estados **suplementam**; sem lei federal, os Estados têm competência **plena**; lei federal posterior **suspende a eficácia** da estadual no que for contrária |
+
+- **Municípios não aparecem no art. 24.** O PDF não comenta esse ponto.
+- **Questões do PDF:**
+  - Cespe, INSS 2015: "LC da União pode autorizar os Estados e o DF a legislar sobre questões específicas da seguridade" é **certo**. O texto do art. 22, parágrafo único, só fala em "Estados"; o comentário do PDF estende ao DF.
+  - Cespe, TCE-PA 2016: "previdência social é competência privativa da União, vedado aos Estados e ao DF legislar" é **errado**, porque a competência é **concorrente** (art. 24, XII).
+
+> [!tip]- Lupa didática — seguridade (22) × previdência (24)
+> | Palavra no enunciado | Artigo | Competência |
+> | --- | --- | --- |
+> | "**seguridade** social" | 22, XXIII | **privativa** da União (com delegação por LC) |
+> | "**previdência** social" | 24, XII | **concorrente** (União, Estados e DF) |
+>
+> **Por que a diferença faz sentido:** os Estados têm **RPPS** próprios e precisam legislar sobre a previdência dos seus servidores, dentro das normas gerais da União.
+>
+> **Pegadinhas:**
+> - "A lei federal superveniente **revoga** a lei estadual" está **errado**: ela **suspende a eficácia** no que for contrária (art. 24, § 4º).
+> - "O tratado previdenciário equivale a lei geral" está **errado**: equivale a **lei especial** (art. 85-A).
+
+> [!quote]- Texto literal: CF/1988, arts. 5º, § 3º, 22, XXIII e parágrafo único, 24, XII e §§ 1º a 4º, e 84, IV; Lei 8.212/1991, art. 85-A (Planalto, vigente)
+> **CF/1988**
+> Art. 5º (...)
+> § 3º Os tratados e convenções internacionais sobre direitos humanos que forem aprovados, em cada Casa do Congresso Nacional, em dois turnos, por três quintos dos votos dos respectivos membros, serão equivalentes às emendas constitucionais. (Incluído pela Emenda Constitucional nº 45, de 2004)
+> (...)
+> Art. 22. Compete privativamente à União legislar sobre:
+> (...)
+> XXIII - seguridade social;
+> (...)
+> Parágrafo único. Lei complementar poderá autorizar os Estados a legislar sobre questões específicas das matérias relacionadas neste artigo.
+> (...)
+> Art. 24. Compete à União, aos Estados e ao Distrito Federal legislar concorrentemente sobre:
+> (...)
+> XII - previdência social, proteção e defesa da saúde;
+> (...)
+> § 1º No âmbito da legislação concorrente, a competência da União limitar-se-á a estabelecer normas gerais.
+> § 2º A competência da União para legislar sobre normas gerais não exclui a competência suplementar dos Estados.
+> § 3º Inexistindo lei federal sobre normas gerais, os Estados exercerão a competência legislativa plena, para atender a suas peculiaridades.
+> § 4º A superveniência de lei federal sobre normas gerais suspende a eficácia da lei estadual, no que lhe for contrário.
+> (...)
+> Art. 84. Compete privativamente ao Presidente da República:
+> (...)
+> IV - sancionar, promulgar e fazer publicar as leis, bem como expedir decretos e regulamentos para sua fiel execução;
+>
+> **Lei 8.212/1991**
+> Art. 85-A. Os tratados, convenções e outros acordos internacionais de que Estado estrangeiro ou organismo internacional e o Brasil sejam partes, e que versem sobre matéria previdenciária, serão interpretados como lei especial. (Incluído pela Lei nº 9.876, de 1999).
+
 ## Regime Geral de Previdência Social
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
 - Ficha RFB/FGV (`fichado`): [[03 - Regime Geral de Previdência Social (RGPS) e CNPS]]
