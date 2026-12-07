@@ -262,6 +262,59 @@ status: esqueleto
 
 - **Pontes:** [[01 - Interpretação de Textos, Cognatos e Textualidade (FGV)]] · [[P1 - Língua Inglesa#Adjetivos, advérbios e afixos]] · [[P1 - Língua Inglesa#Verbos frasais e conjunções]].
 
+### Glossário de TI e governo eletrônico (PDF 7: 81 termos)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Glossário de termos `7.11` (`7. Expressões (Idioms).md`, p. 40–45), na ordem do PDF.** ⚠️ O glossário pula da letra B (`build`) para a D (`developing systems`).
+
+| Termo | Tradução / definição (PDF) | Termo | Tradução / definição (PDF) |
+|---|---|---|---|
+| `ad` | abreviatura de *advertisement*: anúncio, propaganda | `flow` | fluxo, corrente |
+| `add` | adicionar, somar, acrescentar | `footprint` | montante de recursos (disco, memória) que uma aplicação requer; espaço ocupado por algo |
+| `allow` | permitir, autorizar | `free speech synthesizer` | sintetizador de voz livre |
+| `battery life` | vida útil da bateria | `gateway` | roteador, portal, porta principal |
+| `be lost in the ether` | desaparecer, estar perdido no ciberespaço | `gear` | engrenagem, equipamento |
+| `black hat hacker` | hacker que viola a segurança (*cracker*, "lado escuro"; alusão aos vilões de chapéu preto dos faroestes) | `geek` | alguém que entende muito de computador |
+| `bookmarks` | favoritos | `grey hat hacker` | hacker cujos padrões éticos ficam entre altruísta e malicioso (anos 1990, de *white hat* e *black hat*) |
+| `bounty` | prêmio, recompensa | `hacker` | fanático por computador, especialmente o que invade sistemas de empresa ou governo |
+| `breadcrumbs` | trilhas de navegação, links de atalho | `hacking` | invasão de computador |
+| `broadband` | banda larga | `high-end` | sofisticado, caro, de alta qualidade |
+| `browser` | navegador de internet | `highlight` | selecionar |
+| `bug` | defeito no código de um programa | `hook up` | ligar, conectar |
+| `build` (subst.) | uma das versões de um software em desenvolvimento | `host` | hospedeiro ou sistema terminal |
+| `build` (verbo) | desenvolver, compilar, construir | `hub` | centro de uma atividade, foco |
+| `developing systems` | sistemas em desenvolvimento | `information management system` | sistema de gestão de informações |
+| `development of systems` | desenvolvimento de sistemas | `interception of email` | interceptar correspondência eletrônica |
+| `device` | dispositivo, aparelho, invenção | `Internet of Things` | internet das coisas (depende de sensores *wireless* e nanotecnologia) |
+| `dial-up` | acesso discado | `ISDN` | RDSI, Rede Digital de Serviços Integrados |
+| `disabled` | desabilitado | `IT` | TI, Tecnologia da Informação |
+| `DNS` | Sistema de Nomes de Domínio | `jargon` | jargão, linguagem técnica |
+| `download` | baixar arquivo da internet | `LAN` | rede local |
+| `e-Government` | governo eletrônico | `MAN` | rede metropolitana |
+| `e-Identification` | identificação eletrônica | `manage` | administrar, gerenciar |
+| `electronic junk` | lixo eletrônico | `mass storage` | armazenamento em massa |
+| `embedded` | embutido, incorporado | `modem` | modulador, demodulador |
+| `enable` | ativar, habilitar recurso | `movability` | mobilidade |
+| `encryption` | criptografia, codificação | `OS` | SO, sistema operacional |
+| `enhance` | melhorar, aumentar | `output device` | dispositivo de saída |
+| `e-procurement` | gestão eletrônica de compras | `phishing` | fraude na internet |
+| `e-Signature` | assinatura digital | `raw data` | dados brutos |
+| `e-waste recycling` | reciclagem de lixo eletrônico | `report reader software` | software processador de relatórios |
+| `exchange` | troca de informações, intercâmbio | `ROM` | memória de leitura |
+| `feature` | recurso; característica | `router` | roteador |
+| `file` | arquivo | `set` | colocar, pôr, fixar, estabelecer |
+| `firewall` | programa de segurança de computador | `share` | compartilhar |
+| `firmware` | programa em ROM | `shortcut` | atalho |
+| `flash drive` | pen drive | `shut down` | desligar o computador |
+| `flaw` | falha, defeito | `spreadsheet` | planilha eletrônica |
+| | | `storage` | memória, armazenamento |
+| | | `support` | apoiar, sustentar |
+| | | `surfing internet` | navegar na internet |
+| | | `task` | tarefa; encarregar, incumbir |
+| | | `technological infrastructure` | infraestrutura tecnológica |
+
+- **Pontes:** [[06 - Expressões Idiomáticas, Discurso Indireto, Marcadores e Período Composto]] · [[P1 - Língua Inglesa#Cognatos verdadeiros, falsos cognatos (false friends) e vocabulário fiscal-econômico de base]] · [[P1 - Língua Inglesa#Vocabulário, sinônimos e equivalências FGV (PDFs 5 e 6: 53 verbetes + 27 pares de prova)]] (`inaccurate` = `flawed`, TJDFT 2022).
+
 ### Interpretação de textos (FGV): mapa de cobrança (39 questões do PDF 1 — 33 FGV)
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -904,6 +957,96 @@ status: esqueleto
 
 - **Pontes:** [[03 - Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q14]] · [[P1 - Língua Inglesa#Preposições: for × to, above × over, in × on × at, lugar/movimento e despite × in spite of]].
 
+### Marcadores de discurso (so, well, anyway, by the way, on the other hand, moreover): organizar, contrastar, mostrar atitude e ordenar
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **O que são (`7. Expressões (Idioms).md`, p. 25):** "placas de sinalização" do discurso: <mark>organizam o texto em segmentos, conectam o que se diz ou se escreve e expressam atitude</mark>. Alguns são mais de diálogo ou entrevista; outros, mais formais, de texto escrito. Na escrita, guiam o leitor, destacam o mais importante e fazem a frase seguinte **retomar** algo já citado.
+
+| Marcador | Função (PDF) | Exemplo do PDF |
+|---|---|---|
+| `so` | indica conversa em andamento e abre novo segmento | *So, I heard your boyfriend upset you.* |
+| `well` | mudança de foco (do negativo ou inesperado para o usual) | *Well, it happens sometimes in relationships, right?* |
+| `right` | concordância com o interlocutor | *Right.* |
+| `anyway` | mudar de tópico, voltar ao tópico original ou concluir | *Anyway, he said he's sorry.* |
+| `in addition` / `moreover` / `furthermore` | acrescentar, retomando o que foi dito | *rural firms struggle... **Moreover**, rural areas have lost out...* (*The Economist*) |
+| `by the way` | mudar para assunto **não conectado** ao principal (a propósito, aliás); no início ou entre vírgulas | *By the way, I forgot my keys on your table.* · *What do you have for dinner, by the way?* |
+| `on the other hand` | contraste com o que foi dito antes | *On the other hand, some mothers work... for self-fulfillment.* |
+| `fortunately` · `I'm afraid` / `I'm sorry` · `if you ask me` / `in my opinion` · `of course` | **atitude**: satisfação, arrependimento, opinião | *Fortunately, his sense of humor helped him cope.* |
+| `the first ... the second ... third` | **ordem ou sequência** (em lista ou espalhada por parágrafos) | *The first was his mocking of a reporter... The second was...* (CNN) |
+
+- ⚠️ **`by the way` nem sempre é marcador (p. 26):** com sentido de "pelo modo", não é: *She was impressed **by the way** they treated her* = pelo modo como a trataram.
+- **Cobrado em prova:**
+  - *CESGRANRIO 2023 (BB, Agente de Tecnologia, `4001849729`, p. 27–30):* *"One of the problems, **though**, was that counterfeiters had great success with paper bills"*: `though` = <mark>`opposition`</mark> (gab. E). Os distratores trazem um exemplo de cada categoria: tempo `as soon as`, adição `moreover`, condição `if`, ênfase `so`.
+  - *FGV 2023 (ATRFB, `4001335309`, p. 30–31; texto "Trust and audit"):* *"**unless** it can stake a stronger claim to supporting improvement"* introduz <mark>`condition`</mark> (gab. E). Os distratores trocam a função: `plea` (apelo: `please`), `averral` (afirmação: `indeed`, `certainly`), `account` (explicação: `because`) e `foresight` (previsão: `will`).
+
+> [!tip]- Lupa — `by the way`: marcador ou "pelo modo"?
+> **A ideia:** a mesma sequência de palavras tem duas leituras, e a FGV cobra a função da palavra no texto.
+> **O passo a passo:** `by the way` **solto**, no início ou entre vírgulas, sem nada que dependa dele → marcador ("a propósito"). Seguido de uma oração que descreve **como** algo foi feito (*by the way they treated her*) → preposição + substantivo ("pelo modo como"). Teste: tire a expressão; se a frase fica inteira, era marcador.
+> **O erro clássico:** traduzir sempre como "a propósito". Na mesma linha, marcar `account` ou `averral` para `unless` (ATRFB 2023): a pergunta é qual relação a palavra cria (aqui, condição), não o tom do parágrafo.
+
+- **Pontes:** [[06 - Expressões Idiomáticas, Discurso Indireto, Marcadores e Período Composto]] · [[P1 - Língua Inglesa#Conjunções coordenativas (FANBOYS), subordinativas, correlativas e armadilhas de as well as e inversão]] (`though`, `if`) · [[P1 - Língua Inglesa#Formação de frases, substantivos, pronomes e preposições: mapa de cobrança (43 questões do PDF 2 — 36 FGV)]] (a mesma ATRFB 2023, `unless` = condição) · [[P1 - Língua Inglesa#Vocabulário, sinônimos e equivalências FGV (PDFs 5 e 6: 53 verbetes + 27 pares de prova)]] (`furthermore = moreover`, `however = contrast`).
+
+### Infinitivo × gerúndio: verbos seguidos de -ING (avoid, enjoy, suggest) × de to + verbo (want, agree, decide)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Gerúndio (`7. Expressões (Idioms).md`, p. 34–35):** verbo com `-ing` no papel de **substantivo**. Depois de preposição, vira substantivo e se traduz pelo infinitivo em português (*She is tired of **walking***); também pode ser **sujeito** (*Walking in the morning is a nice exercise*). O infinitivo inglês é `to` + verbo (*He asked me **to drive** his car*).
+- **Alguns verbos só aceitam gerúndio, outros só infinitivo, e outros os dois (p. 35):**
+
+| Só com gerúndio (`-ing`) | Só com infinitivo (`to` + verbo) |
+|---|---|
+| `avoid` (*avoids walking too fast*) · `stop` (*stopped running*) · `enjoy` (*enjoy going to the movies*) · `admit` · `advise` · `consider` · `discuss` · `dislike` · `finish` · `suggest` | `want` (*wants to study English*) · `agree` (*agree to meet tomorrow*) · `appear` · `choose` · `decide` · `expect` · `hope` · `seem` · `wait` |
+
+> [!tip]- Lupa — As duas listas que a banca troca
+> **A ideia:** o verbo de fora decide a forma do verbo de dentro.
+> **O passo a passo:** decore pelos grupos do PDF. Verbos de **evitar, parar, gostar e discutir** (`avoid`, `stop`, `enjoy`, `dislike`, `discuss`, `consider`, `admit`, `finish`, `suggest`, `advise`) → `-ing`. Verbos de **querer, decidir, esperar e parecer** (`want`, `decide`, `choose`, `expect`, `hope`, `wait`, `seem`, `appear`, `agree`) → `to` + verbo.
+> **O erro clássico:** *She avoids to walk* ou *They enjoy to go* (o certo é `-ing`), e *She wants studying* (o certo é `to study`). `suggest` pede `-ing` (*suggest going*), e a construção do [[P1 - Língua Inglesa#Subjuntivo: it is + adjetivo + that, recommend/suggest e 3ª pessoa sem -s|subjuntivo]] é outra (*suggest that you concentrate*).
+
+- **Pontes:** [[06 - Expressões Idiomáticas, Discurso Indireto, Marcadores e Período Composto]] · [[P1 - Língua Inglesa#Prefixos e sufixos: formação de palavras, tripla função do -ING (-less, -ness) e Q12 AFRFB 2023 (garnering)]] (gerúndio = substantivo, `to garnering`) · [[P1 - Língua Inglesa#Subjuntivo: it is + adjetivo + that, recommend/suggest e 3ª pessoa sem -s]].
+
+### Orações condicionais: zero, first, second, third e mista (if + tempo verbal → grau de probabilidade)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito (`7. Expressões (Idioms).md`, p. 35–36):** as *conditional sentences* (*if sentences*) expressam que a ação da oração principal (sem `if`) <mark>só ocorre se a condição da oração com `if` for cumprida</mark>. São cinco tipos:
+
+| Tipo | Formato (PDF) | Quando se usa | Exemplo do PDF |
+|---|---|---|---|
+| **Zero** | `if` + presente / presente | condição geral, algo que costuma acontecer | *If I go to the movies, I take my glasses.* |
+| **First** | `if` + presente simples / `will`, `going to`, `might` ou `may` + verbo | condição **possível e muito provável** | *If they find his address, they'll send him an invitation.* |
+| **Second** | `if` + passado simples / `would`, `could` ou `might` + verbo | possível, mas **muito improvável** (futuro irreal) | *If they found his address, they would send him an invitation.* |
+| **Third** | `if` + Past Perfect / `would have` + particípio | **impossível**, porque se refere ao passado | *If they had found his address, they would have sent him an invitation.* |
+| **Mista** | `if` + Past Perfect ou passado simples / condicional presente ou perfeito | passado + situação em andamento no presente; os fatos são o oposto do que se diz | *If we had looked at the map, we wouldn't be lost.* |
+
+- **First conditional com modais (p. 36):** no lugar de `will`, o modal na oração principal expressa conselho, possibilidade futura, permissão etc.
+
+> [!tip]- Lupa — O tipo de condicional pelo par de tempos
+> **A ideia:** quanto mais "para trás" o verbo da oração com `if`, menos provável (ou mais impossível) é a condição.
+> **O passo a passo:** olhe o verbo da oração com `if` e o da principal. Presente + presente → zero (regra geral). Presente + `will` → first (provável). Passado + `would` → second (improvável, irreal). `had` + particípio + `would have` + particípio → third (passado, já não dá). `had` + particípio + `would` + verbo → mista (passado que afeta o agora). Exemplo: *If they **found** ..., they **would send*** → second.
+> **O erro clássico:** ler *If they found* como passado real ("se eles acharam"). No second conditional, o passado é **irreal** ("se eles achassem"). Também confundir `would have sent` (third) com o Future Perfect (`will have`), cuja fórmula está no heading de Past e Future Perfect.
+
+- **Pontes:** [[06 - Expressões Idiomáticas, Discurso Indireto, Marcadores e Período Composto]] · [[P1 - Língua Inglesa#Conjunções coordenativas (FANBOYS), subordinativas, correlativas e armadilhas de as well as e inversão]] (`if`, `unless`) · [[P1 - Língua Inglesa#Past Perfect, Future Perfect e Future Perfect Continuous: sequência de ações e prazo no futuro]] · [[P1 - Língua Inglesa#Verbos modais e semi-modais: obrigação, possibilidade/dedução, passado (modal + have + particípio) e confrontos de prova]] (`might`, `could`, `would`).
+
+### Orações relativas (restritivas × explicativas) e aposto: a vírgula decide
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Relativas (`7. Expressões (Idioms).md`, p. 37–38):** dividem-se em *non-defining* (**explicativas**) e *defining* ou *restrictive* (**restritivas**).
+
+| Tipo | Vírgula | Função | Exemplo do PDF |
+|---|---|---|---|
+| **Explicativa** (*non-defining*) | **com** vírgulas | acrescenta uma explicação; <mark>se for retirada, não causa prejuízo</mark> | *Tom's sister, **who lives in London**, is an actress.* · *His suitcases, **which he left outside**, were stolen.* |
+| **Restritiva** (*defining*) | **sem** vírgulas | indica exatamente de que pessoa ou coisa se fala | *Tom's sister **who lives in London** is an actress.* · *He is the man **who sold me the book**.* |
+
+- **Pronomes (p. 37–38):** pessoas → `who`, `whom` ou `that`; coisas e situações → `which` ou `that`; `whose` (cujo, de quem) → pessoas e coisas. ⚠️ O PDF glosa `whom` como "cujo, quem"; "cujo" é `whose`, conforme a própria p. 38 e o heading de Pronomes da nota.
+- **Aposto (*appositive*, p. 38–39):** substantivo ou pronome que segue (ou precede) outro para explicá-lo.
+  - **Entre vírgulas** quando a informação não é essencial: *Jeannette Rankin, **the first woman to hold national office in the United States**, was born in 1880* (sem ele, ainda se sabe quem é o sujeito).
+  - **Sem vírgulas** quando é essencial: *The first woman to hold national office in the United States Jeannette Rankin was born in 1880* (sem ele, não se saberia quem é a mulher).
+
+> [!tip]- Lupa — Com vírgula × sem vírgula
+> **A ideia:** a vírgula marca o trecho que dá para tirar sem perder a identificação.
+> **O passo a passo:** tire o trecho e releia. Se ainda se sabe de quem ou de que se fala, era **explicativo** (vai entre vírgulas). Se a referência some ou muda, era **restritivo** (sem vírgulas). *Tom's sister, who lives in London,* → Tom tem uma irmã, que mora em Londres. *Tom's sister who lives in London* → entre as irmãs, a que mora em Londres.
+> **O erro clássico:** achar que a vírgula é só estilo. Ela muda o sentido: a restritiva pressupõe mais de um (mais de uma irmã).
+
+- **Pontes:** [[06 - Expressões Idiomáticas, Discurso Indireto, Marcadores e Período Composto]] · [[P1 - Língua Inglesa#Pronomes pessoais, reflexivos, possessivos, demonstrativos, interrogativos e relativos (referenciação)]] (`who`, `whom`, `whose`, `which`, `that` e omissão do relativo) · [[P1 - Língua Inglesa#Formação de frases: ordem canônica (SVO/SVC), orações compostas (FANBOYS) e 4 inversões]].
+
 ### Verbos frasais (phrasal verbs): estrutura, 35 equivalências formais e famílias de to be e to do
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -968,6 +1111,25 @@ status: esqueleto
 > Quando `do`, `does` ou `did` aparece antes do verbo principal numa **afirmativa** (*He does love her*, *I did call you*), trata-se de **uso enfático** ("realmente / de fato / sim"), nunca de erro gramatical — e o verbo principal permanece na forma base sem flexão.
 
 - **Pontes:** [[04 - Verbos Frasais (Phrasal Verbs), Auxiliares e Modais]] · [[P1 - Língua Inglesa#Tempos verbais]].
+
+### Question tags, respostas curtas e WH-questions: tag com o auxiliar da frase e polaridade invertida
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Question tag (`7. Expressões (Idioms).md`, p. 32–33):** pergunta de confirmação no fim da frase. <mark>Frase positiva → tag negativa; frase negativa → tag positiva.</mark>
+  - Com auxiliar na frase, a tag usa **o mesmo auxiliar**: *You haven't called your boss, **have you**?* · *She will travel with us, **won't she**?*
+  - Afirmativa sem auxiliar e sem `to be` como verbo principal → **`do/does`** (presente) ou **`did`** (passado): *He likes his new house, **doesn't he**?* · *The plane arrived on time, **didn't it**?*
+  - Com `to be`: *You are studying every day, **aren't you**? – Yes, I am.* · *It isn't that difficult to understand, **is it**? – No, it isn't.*
+- **Respostas curtas (p. 33):** `yes`/`no` + sujeito + auxiliar, respondendo a tags e a perguntas curtas: *She can't play the piano, can she? – No, she can't.* · *Has Mark come? – Yes, he has. / No, he hasn't.*
+- **WH-questions (p. 33–34):** `who` (quem), `what` (o que), `where` (onde), `when` (quando), `why` (por que), `which` (que, qual), `whose` (de quem) e `how` (como); **não** se respondem só com `yes`/`no` (*Why is the sky blue? – Because of Rayleigh scattering*; *Whose house is this? – It's Vicent's*).
+  - Presente/passado simples: `wh` + **`do/does/did`** + sujeito + infinitivo sem `to` (*Why did she buy a new car?*).
+  - Presente contínuo: `wh` + **`am/is/are`** + sujeito + verbo`-ing` (*What are they doing?*).
+
+> [!tip]- Lupa — Montar a question tag em dois passos
+> **A ideia:** a tag repete o auxiliar da frase com o sinal trocado.
+> **O passo a passo:** (1) ache o auxiliar (`be`, `have`, modal, `will`); se não houver, use `do`/`does`/`did` conforme o tempo. (2) inverta a polaridade e use o pronome do sujeito: *He likes* → `does` → **`doesn't he?`**; *She can't* → `can` → **`can she?`**.
+> **O erro clássico:** repetir o verbo principal (*He likes ..., likes he?*) ou manter a mesma polaridade (*You are studying, are you?*).
+
+- **Pontes:** [[06 - Expressões Idiomáticas, Discurso Indireto, Marcadores e Período Composto]] · [[P1 - Língua Inglesa#Verbos auxiliares (be, have, do/does/did): interrogativa, negativa, uso enfático e ain't]] · [[P1 - Língua Inglesa#Pronomes pessoais, reflexivos, possessivos, demonstrativos, interrogativos e relativos (referenciação)]] (interrogativos: `what` × `which`, `whose`).
 
 ### Verbos modais e semi-modais: obrigação, possibilidade/dedução, passado (modal + have + particípio) e confrontos de prova
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1510,7 +1672,7 @@ status: esqueleto
 
 ## Expressões idiomáticas
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-- Ficha RFB/FGV (`parcial` — PDF 7 teoria p. 3–25 absorvida; faltam teoria p. 25–40 e a bateria FGV): [[06 - Expressões Idiomáticas, Discurso Indireto, Marcadores e Período Composto]]
+- Ficha RFB/FGV (`parcial` — PDF 7 teoria p. 3–45 absorvida; falta a bateria FGV): [[06 - Expressões Idiomáticas, Discurso Indireto, Marcadores e Período Composto]]
 
 ### Expressões idiomáticas (idioms): conceito e quadro de 53 expressões de prova (bite the dust, across the board, off the hook)
 - [ ] status [dom:: 0] [peso:: 2]
