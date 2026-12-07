@@ -1582,6 +1582,142 @@ status: esqueleto
 
 - **Ponte:** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q21]] · o adicional de transferência, que integra, em [[P2 - Direito Previdenciário#Parcelas que integram: regra geral, salário, utilidades, gorjetas, comissões, gratificações e adicionais (Lei 8.212/1991, art. 28, I, e art. 12, § 4º; CLT, arts. 457, 458 e 469, § 3º)]] · o estagiário como facultativo em [[P2 - Direito Previdenciário#Segurado facultativo: quem pode filiar-se, vedação do participante de RPPS e contribuição no afastamento (RPS, art. 11, §§ 1º, 2º e 5º)]].
 
+### Parcelas que não integram (III): utilidades para o trabalho, benefícios "para todos", saúde, reembolsos, educação, prêmios e abonos (Lei 8.212/1991, art. 28, § 9º, "m" a "aa"; RPS, art. 214, § 9º; Lei 14.457/2022)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Utilidades dadas para o trabalho:**
+  - **"m" — Transporte, alimentação e habitação** fornecidos ao empregado contratado para trabalhar **longe de sua residência**, em **canteiro de obras** ou em local que exija deslocamento e estada. O exemplo do PDF é a **plataforma de petróleo** (`só pelo PDF`).
+  - **"r" — Vestuário, equipamentos e acessórios** fornecidos e usados **no local de trabalho**, para o serviço.
+- **Benefícios que só ficam de fora se forem para todos (a palavra-chave é <mark>totalidade</mark>):**
+  - **"n" — Complementação do auxílio por incapacidade temporária** (a lei ainda diz "auxílio-doença"): só não integra se o direito for **extensivo à totalidade dos empregados**.
+  - **"p" — Previdência complementar** aberta ou fechada, paga pela pessoa jurídica: só se **disponível à totalidade dos empregados e dirigentes**.
+  - **Seguro de vida em grupo:** só se **previsto em acordo ou convenção coletiva** e **disponível à totalidade dos empregados e dirigentes**. Esta hipótese está **só no RPS** (`art. 214, § 9º, XXV`), não no § 9º da lei.
+- **"q" — Assistência médica ou odontológica**, própria ou conveniada, inclusive o reembolso de medicamentos, óculos, aparelhos ortopédicos, próteses, órteses e despesas médico-hospitalares: <mark>não integra, mesmo que não seja para todos</mark>. Até a **Lei 13.467/2017**, exigia a totalidade dos empregados e dirigentes; a exigência caiu.
+- **Reembolsos, desde que comprovados:**
+  - **"s" — Uso do veículo do empregado** e **reembolso-creche** pago conforme a legislação trabalhista.
+    - ⚠️ **Fora do PDF:** a lei e o PDF falam em criança de até **6 anos**. A **Lei 14.457/2022** (`arts. 2º a 4º`) regulou o reembolso-creche para filhos de até **5 anos e 11 meses**, exige acordo individual ou coletivo e repete que ele não é base de contribuição previdenciária nem de FGTS.
+  - **Reembolso-babá** (`RPS, art. 214, § 9º, XXIV`): limitado ao **menor salário de contribuição mensal**, criança de até 6 anos, com comprovação do registro da babá em CTPS, do pagamento e do recolhimento da contribuição dela.
+- **"t" — Plano educacional ou bolsa de estudo:** para a **educação básica** de empregados e dependentes e, se ligada à atividade da empresa, a **educação profissional e tecnológica** dos empregados. Requisitos:
+  - não substituir parcela salarial;
+  - valor mensal, por pessoa, de no máximo **5% da remuneração** do segurado **ou 1,5 vez o limite mínimo** do salário de contribuição, **o que for maior**. Em 2026, 1,5 × R$ 1.621,00 = R$ 2.431,50 (cálculo próprio).
+- **Outras alíneas:**
+  - **"o"** — assistência ao trabalhador da agroindústria canavieira (`Lei 4.870/1965, art. 36`);
+  - **"u"** — bolsa de aprendizagem ao adolescente até 14 anos (`ECA, art. 64`);
+  - **"v"** — cessão de **direitos autorais** (paga a exploração da obra, não o serviço);
+  - **"x"** — **multa do `CLT, art. 477, § 8º`**, de um salário, pelo atraso de mais de **10 dias** no pagamento das verbas rescisórias (é penalidade, não salário);
+  - **"y"** — **vale-cultura**. Pelo PDF, é pessoal, intransferível, não pode ser convertido em dinheiro e vale R$ 50 por mês (`só pelo PDF`);
+  - **"aa"** — **bolsa-atleta** (`Lei 10.891/2004`, incluída pela Lei 13.756/2018).
+- **"z" — Prêmios e abonos:** <mark>não integram</mark>, ainda que **habituais** (Lei 13.467/2017; `CLT, art. 457, § 2º`). **Prêmio** é a liberalidade, em bens, serviços ou dinheiro, a empregado ou grupo, por **desempenho superior ao ordinariamente esperado** (`CLT, art. 457, § 4º`). Este é o gabarito da **Q21 da AFRFB 2023** (alternativa B).
+  - ⚠️ **Divergência com o PDF:** o PDF define prêmio com "até duas vezes ao ano" e inclui "terceiros vinculados à atividade econômica". Isso vinha da **MP 808/2017**, que perdeu a vigência; o texto vigente do § 4º não tem nenhum dos dois.
+
+> [!quote]- Texto literal: Lei 8.212/1991, art. 28, § 9º, "m" a "aa"; RPS, art. 214, § 9º, XXIV e XXV; CLT, art. 457, §§ 2º e 4º; Lei 14.457/2022, art. 4º (Planalto, vigente)
+> **Lei 8.212/1991, art. 28, § 9º**
+> m) os valores correspondentes a transporte, alimentação e habitação fornecidos pela empresa ao empregado contratado para trabalhar em localidade distante da de sua residência, em canteiro de obras ou local que, por força da atividade, exija deslocamento e estada, observadas as normas de proteção estabelecidas pelo Ministério do Trabalho; (Incluída pela Lei nº 9.528, de 10.12.97)
+> n) a importância paga ao empregado a título de complementação ao valor do auxílio-doença, desde que este direito seja extensivo à totalidade dos empregados da empresa; (Incluída pela Lei nº 9.528, de 10.12.97)
+> o) as parcelas destinadas à assistência ao trabalhador da agroindústria canavieira, de que trata o art. 36 da Lei nº 4.870, de 1º de dezembro de 1965; (Incluída pela Lei nº 9.528, de 10.12.97).
+> p) o valor das contribuições efetivamente pago pela pessoa jurídica relativo a programa de previdência complementar, aberto ou fechado, desde que disponível à totalidade de seus empregados e dirigentes, observados, no que couber, os arts. 9º e 468 da CLT; (Incluída pela Lei nº 9.528, de 10.12.97)
+> q) o valor relativo à assistência prestada por serviço médico ou odontológico, próprio da empresa ou por ela conveniado, inclusive o reembolso de despesas com medicamentos, óculos, aparelhos ortopédicos, próteses, órteses, despesas médico-hospitalares e outras similares; (Redação dada pela Lei nº 13.467, de 2017)
+> r) o valor correspondente a vestuários, equipamentos e outros acessórios fornecidos ao empregado e utilizados no local do trabalho para prestação dos respectivos serviços; (Incluída pela Lei nº 9.528, de 10.12.97)
+> s) o ressarcimento de despesas pelo uso de veículo do empregado e o reembolso creche pago em conformidade com a legislação trabalhista, observado o limite máximo de seis anos de idade, quando devidamente comprovadas as despesas realizadas; (Incluída pela Lei nº 9.528, de 10.12.97) (Vide Medida Provisória nº 1.116, de 2022)
+> t) o valor relativo a plano educacional, ou bolsa de estudo, que vise à educação básica de empregados e seus dependentes e, desde que vinculada às atividades desenvolvidas pela empresa, à educação profissional e tecnológica de empregados, nos termos da Lei nº 9.394, de 20 de dezembro de 1996, e: (Redação dada pela Lei nº 12.513, de 2011)
+> 1. não seja utilizado em substituição de parcela salarial; e (Incluído pela Lei nº 12.513, de 2011)
+> 2. o valor mensal do plano educacional ou bolsa de estudo, considerado individualmente, não ultrapasse 5% (cinco por cento) da remuneração do segurado a que se destina ou o valor correspondente a uma vez e meia o valor do limite mínimo mensal do salário-de-contribuição, o que for maior; (Incluído pela Lei nº 12.513, de 2011)
+> u) a importância recebida a título de bolsa de aprendizagem garantida ao adolescente até quatorze anos de idade, de acordo com o disposto no art. 64 da Lei nº 8.069, de 13 de julho de 1990; (Incluída pela Lei nº 9.528, de 10.12.97)
+> v) os valores recebidos em decorrência da cessão de direitos autorais; (Incluída pela Lei nº 9.528, de 10.12.97)
+> x) o valor da multa prevista no § 8º do art. 477 da CLT. (Incluída pela Lei nº 9.528, de 10.12.97)
+> y) o valor correspondente ao vale-cultura. (Incluído pela Lei nº 12.761, de 2012)
+> z) os prêmios e os abonos. (Incluído pela Lei nº 13.467, de 2017)
+> aa) os valores recebidos a título de bolsa-atleta, em conformidade com a Lei no 10.891, de 9 de julho de 2004. (Incluído pela Lei nº 13.756, de 2018)
+>
+> **Decreto 3.048/1999 (RPS), art. 214, § 9º**
+> XXIV - o reembolso babá, limitado ao menor salário-de-contribuição mensal e condicionado à comprovação do registro na Carteira de Trabalho e Previdência Social da empregada, do pagamento da remuneração e do recolhimento da contribuição previdenciária, pago em conformidade com a legislação trabalhista, observado o limite máximo de seis anos de idade da criança; e (Incluído pelo Decreto nº 3.265, de 1999)
+> XXV - o valor das contribuições efetivamente pago pela pessoa jurídica relativo a prêmio de seguro de vida em grupo, desde que previsto em acordo ou convenção coletiva de trabalho e disponível à totalidade de seus empregados e dirigentes, observados, no que couber, os arts. 9o e 468 da Consolidação das Leis do Trabalho. (Incluído pelo Decreto nº 3.265, de 1999)
+>
+> **CLT, art. 457**
+> § 2o As importâncias, ainda que habituais, pagas a título de ajuda de custo, auxílio-alimentação, vedado seu pagamento em dinheiro, diárias para viagem, prêmios e abonos não integram a remuneração do empregado, não se incorporam ao contrato de trabalho e não constituem base de incidência de qualquer encargo trabalhista e previdenciário. (Redação dada pela Lei nº 13.467, de 2017)
+> (...)
+> § 4o Consideram-se prêmios as liberalidades concedidas pelo empregador em forma de bens, serviços ou valor em dinheiro a empregado ou a grupo de empregados, em razão de desempenho superior ao ordinariamente esperado no exercício de suas atividades. (Redação dada pela Lei nº 13.467, de 2017)
+>
+> **Lei 14.457/2022**
+> Art. 4º Os valores pagos a título de reembolso-creche:
+> I - não possuem natureza salarial;
+> II - não se incorporam à remuneração para quaisquer efeitos;
+> III - não constituem base de incidência de contribuição previdenciária ou do Fundo de Garantia do Tempo de Serviço (FGTS); e
+> IV - não configuram rendimento tributável da empregada ou do empregado.
+
+> [!tip]- Lupa didática — "para todos" ou "para qualquer um"
+> **Ideia em uma frase:** três benefícios só ficam fora se forem para **todos**; a saúde fica fora **sempre**, desde 2017.
+>
+> | Benefício | Precisa ser para todos? | Exigência extra |
+> | --- | --- | --- |
+> | complementação do auxílio por incapacidade temporária ("n") | sim, todos os **empregados** | — |
+> | previdência complementar ("p") | sim, todos os **empregados e dirigentes** | — |
+> | seguro de vida em grupo (RPS, XXV) | sim, todos os **empregados e dirigentes** | previsto em **acordo ou convenção coletiva** |
+> | assistência médica e odontológica ("q") | **não** (caiu em 2017) | — |
+>
+> **Erro clássico (FCC, TRT-15 2013 e TRT-1 2013, `só pelo PDF`):** a complementação do auxílio ou a previdência complementar **não extensivas a todos** são justamente as que **integram**.
+
+- **Ponte:** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q21]] · a primeira metade do rol em [[P2 - Direito Previdenciário#Parcelas que não integram (II): vale-transporte, ajuda de custo da mudança, diárias, bolsa de estágio, PLR e abono do PIS/PASEP (Lei 8.212/1991, art. 28, § 9º, "f" a "l"; Leis 7.418/1985 e 10.101/2000)]] · o salário-utilidade, que integra, em [[P2 - Direito Previdenciário#Parcelas que integram: regra geral, salário, utilidades, gorjetas, comissões, gratificações e adicionais (Lei 8.212/1991, art. 28, I, e art. 12, § 4º; CLT, arts. 457, 458 e 469, § 3º)]].
+
+### Parcelas que não integram (IV): ministro religioso, estabilidade convertida, primeiros 15 dias de afastamento, aviso prévio indenizado, intervalo suprimido e pagamento em desacordo com a lei (Lei 8.212/1991, art. 22, § 13; RPS, art. 214, §§ 9º e 10; Lei 8.213/1991, art. 60, § 3º; CLT, art. 71, § 4º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Ministro de confissão religiosa e membro de instituto de vida consagrada, congregação ou ordem religiosa (`Lei 8.212, art. 22, § 13`):** o que a entidade religiosa ou instituição de ensino vocacional paga **em face do mister religioso ou para a subsistência** não é remuneração, desde que <mark>independa da natureza e da quantidade do trabalho</mark>. Os critérios do § 13 são **exemplificativos** (`§ 14, I`, incluído pela Lei 13.137/2015). O ministro continua segurado **contribuinte individual**.
+- **Indenizações dos `CLT, arts. 496 e 497`** (estabilidade convertida em indenização; empresa extinta sem força maior): não integram (`RPS, art. 214, § 9º, V, "h"`). O PDF escreve "arts. 496 e 997" no título, por erro de digitação.
+- **Outras indenizações expressamente previstas em lei** também ficam fora (`RPS, art. 214, § 9º, V, "l"`, na redação do Decreto 10.410/2020).
+- **Primeiros 15 dias de afastamento por doença** (pagos pela empresa, `Lei 8.213, art. 60, § 3º`):
+  - **Lei e Receita:** integram (`só pelo PDF`).
+  - **STJ** (REsp 1.230.957/RS, repetitivo, 2014): <mark>não incide</mark>, porque não há trabalho nem tempo à disposição.
+  - **PGFN:** incluiu o tema na lista de **dispensa de contestar e recorrer**, para a cota do empregado, a patronal, o RAT e terceiros (Nota PGFN/CRJ 115/2017; Pareceres SEI 16.120/2020/ME e 1.446/2021/ME, `citados no PDF`).
+- **Aviso prévio indenizado:** não incide pela jurisprudência (STJ, REsp 1.230.957/RS). A PGFN o incluiu na lista de dispensa para as contribuições do empregador e do empregado (Nota PGFN/CRJ 485/2016, `citada no PDF`). Detalhe e regra de prova no lote B.
+- **Intervalo intrajornada suprimido (hora repouso alimentação, HRA):**
+  - Desde a **Lei 13.467/2017**, o pagamento pelo intervalo não concedido tem <mark>natureza indenizatória</mark> e cobre só o período suprimido, com acréscimo de 50% (`CLT, art. 71, § 4º`). Logo, **não incide**.
+  - **Antes da reforma**, o STJ entendeu que incidia (EREsp 1.619.117, `citado no PDF`).
+  - **Regra de prova do PDF:** sem indicação de período, responda pela regra atual (não incide).
+- **Pagamento em desacordo com a lei (`RPS, art. 214, § 10`):** qualquer parcela do § 9º paga ou creditada **em desacordo com a legislação** <mark>integra</mark> o salário de contribuição, sem prejuízo das penalidades. É isso que faz integrar a PLR fora da Lei 10.101, o estágio irregular e a previdência complementar que não é para todos.
+- **Complemento do lote C (vale-transporte):** desde o **Decreto 10.410/2020**, o próprio RPS diz que não integra o vale-transporte "**ainda que pago em dinheiro**" (`art. 214, § 9º, VI`).
+
+> [!quote]- Texto literal: Lei 8.212/1991, art. 22, § 13; RPS, art. 214, § 9º, V, "h" e "l", VI, e § 10; Lei 8.213/1991, art. 60, § 3º; CLT, art. 71, § 4º (Planalto, vigente)
+> **Lei 8.212/1991**
+> Art. 22. (...)
+> § 13. Não se considera como remuneração direta ou indireta, para os efeitos desta Lei, os valores despendidos pelas entidades religiosas e instituições de ensino vocacional com ministro de confissão religiosa, membros de instituto de vida consagrada, de congregação ou de ordem religiosa em face do seu mister religioso ou para sua subsistência desde que fornecidos em condições que independam da natureza e da quantidade do trabalho executado. (Incluído pela Lei nº 10.170, de 2000).
+>
+> **Decreto 3.048/1999 (RPS), art. 214**
+> § 9 Não integram o salário-de-contribuição, exclusivamente:
+> (...)
+> V - as importâncias recebidas a título de:
+> (...)
+> h) indenizações previstas nos arts. 496 e 497 da Consolidação das Leis do Trabalho;
+> (...)
+> l) outras indenizações, desde que expressamente previstas em lei; e (Redação dada pelo Decreto nº 10.410, de 2020)
+> (...)
+> VI - a parcela recebida a título de vale-transporte, ainda que paga em dinheiro, na forma da legislação própria; (Redação dada pelo Decreto nº 10.410, de 2020)
+> (...)
+> § 10. As parcelas referidas no parágrafo anterior, quando pagas ou creditadas em desacordo com a legislação pertinente, integram o salário-de-contribuição para todos os fins e efeitos, sem prejuízo da aplicação das cominações legais cabíveis.
+>
+> **Lei 8.213/1991**
+> Art. 60. (...)
+> § 3o Durante os primeiros quinze dias consecutivos ao do afastamento da atividade por motivo de doença, incumbirá à empresa pagar ao segurado empregado o seu salário integral. (Redação Dada pela Lei nº 9.876, de 26.11.99)
+>
+> **CLT**
+> Art. 71. (...)
+> § 4o A não concessão ou a concessão parcial do intervalo intrajornada mínimo, para repouso e alimentação, a empregados urbanos e rurais, implica o pagamento, de natureza indenizatória, apenas do período suprimido, com acréscimo de 50% (cinquenta por cento) sobre o valor da remuneração da hora normal de trabalho. (Redação dada pela Lei nº 13.467, de 2017) (Vigência)
+
+> [!tip]- Lupa didática — lei × jurisprudência: o que a banca pergunta
+> **Ideia em uma frase:** em quatro verbas a resposta muda conforme o comando ("nos termos da lei" × "segundo o STJ"); veja qual fonte o enunciado pede.
+>
+> | Verba | Pela lei ou pela Receita (`só pelo PDF`) | Pela jurisprudência |
+> | --- | --- | --- |
+> | aviso prévio indenizado | incide | **não incide** (STJ; PGFN dispensa) |
+> | primeiros 15 dias de afastamento | incide | **não incide** (STJ; PGFN dispensa) |
+> | vale-transporte em dinheiro | hoje o RPS diz que **não integra** | **não incide** |
+> | hora repouso alimentação | indenizatória desde 2017 (CLT, art. 71, § 4º) | antes de 2017 incidia; depois, **não** |
+> | terço de férias gozadas | integra (RPS) | **incide** (STF, Tema 985) |
+>
+> **Para a FGV:** a Q21 da AFRFB 2023 cobrou a **lei** ("na forma da Lei nº 8.212/91"). Nesse comando, vale o texto do art. 28.
+
+- **Ponte:** os pares gozada × indenizada e a regra de prova do aviso prévio em [[P2 - Direito Previdenciário#Afastamentos e verbas pagas sem trabalho: férias gozadas e terço, 13º, salário-maternidade e paternidade, repouso, licenças e aviso prévio (Lei 8.212/1991, art. 28, §§ 2º e 7º; RPS, art. 214, §§ 4º, 6º e 7º; Súmula 688/STF; Temas 72 e 985/STF)]] · o ministro religioso como contribuinte individual em [[P2 - Direito Previdenciário#Contribuinte individual: rural, garimpeiro, religioso, empresários e sócios, eventual, autônomo, cooperados e lista exemplificativa (Lei 8.212/1991, art. 12, V; RPS, art. 9º, V e § 15)]].
+
 ## Arrecadação e recolhimento das contribuições
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 - Ficha RFB/FGV (`fichado`): [[07 - Arrecadação, Recolhimento, Retenção de 11% e Responsabilidade Solidária]]
