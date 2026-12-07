@@ -47,7 +47,7 @@ Fichas por disciplina (`status: fichado` / total em `RFB/<disciplina>/`): **46 d
 - Legislação Aduaneira: IN RFB 1.984/2020 e o limite de moeda da Lei 14.286/2021; origem não preferencial.
 - Direito Previdenciário (Nota 05): LC 187/2021, LC 211/2024 e Lei 11.457/2007 (a LC 238/2026 foi baixada em 06/12 no lote C da Nota 04; falta levá-la ao `###` do MEI/Simples, que ainda diz "um só" empregado).
 
-**Fora da absorção:** repartição do `/simulado` no formato RFB (quando o edital sair) e provas FGV fiscais anteriores para o banco (Fase 2).
+**Fora da absorção:** provas FGV fiscais anteriores para o banco (Fase 2). A repartição do `/simulado` já segue a prova da RFB de 2023 (07/12/2026); troca pelo edital quando ele sair.
 
 ## Fase 1: estrutura (05/12/2026)
 
@@ -86,7 +86,8 @@ Fichas por disciplina (`status: fichado` / total em `RFB/<disciplina>/`): **46 d
 - [x] `PY/plano-dia.py`: `BANCA_ALVO = "FGV"`, grade "RFB" por data e incidência por banca; `00 INÍCIO` lendo a grade RFB ✅ 2026-12-05
 - [x] QuestFlow: blocos FGV em `Painel/Lacunas.md` (20 disciplinas, 5.869 questões; link por disciplina, pois o QuestFlow não filtra por banca na URL; Bloco VII da 193 sem tema no QuestFlow) ✅ 2026-12-07
 - [x] Skills na régua FGV (`_shared/banca-alvo.md`, 14 skills) e scripts com `PY/banca_alvo.py` (plano-dia, aula-registrar, banco-questoes, simulado-banco) ✅ 2026-12-05
-- [ ] `/simulado`: repartição de matérias pelo formato RFB (hoje CE 2026), quando o edital sair
+- [x] `/simulado`: repartição de matérias pela prova da RFB de 2023 (`--modulo 1`/`2`; notas fora da RFB com peso 1) e Lacunas/`plano-dia`/`qf-diario` lendo o bloco JSON FGV ✅ 2026-12-07
+- [ ] `/simulado`: trocar a matriz de 2023 pela do edital, quando sair
 - [ ] Provas FGV fiscais anteriores (SEFAZ-MG 2023, SEFAZ-AM 2022, SEFAZ-ES 2021 e outras) para o banco
 
 ## Fase 3: arquivar o SEFAZ-RS (05/12/2026)

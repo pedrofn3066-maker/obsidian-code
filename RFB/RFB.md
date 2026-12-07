@@ -43,7 +43,7 @@ Questões da prova de 2023 por disciplina e a nota do cofre que cobre cada uma. 
 | Disciplina | Questões | Nota principal | Situação |
 | --- | ---: | --- | --- |
 | Língua Portuguesa | 10 | [[P1 - Língua Portuguesa]] (+ `RFB/Língua Portuguesa/`) | existe (677 linhas, base FCC); 10 fichas temáticas RFB/FGV criadas (`nao-lido`, destacando 7 prioridades: interpretação, semântica/reescrita, coesão/conectivos, morfologia/vozes/pronomes, pontuação, regência/variação e classes nominais) |
-| Língua Inglesa | 8 | [[P1 - Língua Inglesa]] (+ `RFB/Língua Inglesa/`) | **esqueleto**; 7 fichas (0 fichadas, prioridade alta) |
+| Língua Inglesa | 8 | [[P1 - Língua Inglesa]] (+ `RFB/Língua Inglesa/`) | **em andamento**: 6/7 fichas fichadas (Notas 01 a 06; 51 `###`, 8/8 questões de 2023 vinculadas); falta a Nota 07 |
 | Raciocínio Lógico-Matemático | 8 | [[P1 - Raciocínio Lógico]] | existe |
 | Estatística | 6 | [[P1 - Estatística]] (+ [[P2 - Estatística Aplicada]]) | existe |
 | Economia e Finanças Públicas | 6 | [[P1 - Micro e Finanças Públicas]] (+ [[P1 - Macro Economia]], [[P2 - Finanças Públicas]] e `RFB/Economia e Finanças Públicas/`) | existe; 10 fichas temáticas RFB/FGV criadas (`nao-lido`, destacando 6 prioridades de lacunas e foco RFB 2026) |
@@ -59,14 +59,14 @@ Questões da prova de 2023 por disciplina e a nota do cofre que cobre cada uma. 
 | --- | ---: | --- | --- |
 | Direito Administrativo | 8 | [[P1 - Direito Administrativo]] (+ `RFB/Direito Administrativo/`) | existe; 12 fichas temáticas RFB/FGV criadas (`nao-lido`, destacando 5 prioridades: LIA pós-14.230, Ato/Poderes, Estatais/Terceiro Setor, Agentes/8.112 e Intervenção/Serviços; sem aula dedicada para PPP e LINDB) |
 | Direito Constitucional | 8 | [[P1 - Direito Constitucional]] (+ `RFB/Direito Constitucional/`) | existe; 12 fichas temáticas RFB/FGV criadas (`nao-lido`, destacando 6 prioridades que fecham lacunas absolutas em Executivo, Defesa do Estado, Ordem Econômica, Ordem Social/ADCT e reforçam Controle e Finanças/STN com EC 132) |
-| Direito Previdenciário | 8 | [[P2 - Direito Previdenciário]] (+ `RFB/Direito Previdenciário/`) | **em andamento**: 6/8 fichas fichadas (01, 03, 04, 05, 06 e 07) e a 02 `parcial` (nota com 51 `###`); falta 08 |
+| Direito Previdenciário | 8 | [[P2 - Direito Previdenciário]] (+ `RFB/Direito Previdenciário/`) | ✅ **escrita**: 8/8 fichas fichadas (58 `###`); 8/8 questões de 2023 cobertas |
 | Direito Tributário | 10 | [[P2 - Direito Tributário]] (+ [[P2 - Reforma Tributária]], `RFB/Direito Tributário/` e `RFB/Reforma Tributária/`) | existe; crimes contra a ordem tributária em [[P1 - Penal]]; 12 fichas em `RFB/Direito Tributário/` (1 `fichado`: Decreto 70.235/72; 11 `nao-lido`) e 5 fichas em `RFB/Reforma Tributária/` (`nao-lido`, cobrindo lacunas de Regimes Aduaneiros Especiais/ZPE e Imposto Seletivo) |
 | Legislação Tributária | 8 | [[P2 - Legislação Tributária Federal]] (+ `RFB/Legislação Tributária Federal/`) | ✅ **escrita**: 10/10 fichas fichadas (188 `###`); restam pendências de fonte oficial |
 | Comércio Internacional | 8 | [[P2 - Comércio Internacional]] (+ `RFB/Comércio Internacional/`) | ✅ **escrita**: 12/12 fichas fichadas (95 `###`; cap. 5 ausente na origem) |
 | Legislação Aduaneira | 10 | [[P2 - Legislação Aduaneira]] (+ `RFB/Legislação Aduaneira/`) | ✅ **escrita**: 7/7 fichas fichadas (128 `###`); restam pendências de fonte oficial |
 | Discursivas (2 questões) | 2 | `RFB/Discursivas/` (+ `Questoes/Discursivas/` histórico) | 5 fichas temáticas RFB/FGV criadas (`nao-lido`, prioridade alta; inclui 7 rodadas atualizadas para 2026) |
 
-Das 5 notas que nasceram em esqueleto (42 de 140 questões, 30%), em 06/12/2026 três estão escritas (Legislação Tributária Federal, Aduaneira e Comércio Internacional, 26 questões), o Previdenciário está em andamento e a Língua Inglesa continua em esqueleto. O que falta, na ordem, está em [[Plano de ação RFB#O que falta (situação em 06/12/2026)]].
+Das 5 notas que nasceram em esqueleto (42 de 140 questões, 30%), em 06/12/2026 três estão escritas (Legislação Tributária Federal, Aduaneira e Comércio Internacional, 26 questões), o Previdenciário foi concluído em 07/12/2026 (8/8 fichas) e a Língua Inglesa está em andamento (em 07/12/2026, 6/7 fichas fichadas; falta a Nota 07). O que falta, na ordem, está em [[Plano de ação RFB#O que falta (situação em 06/12/2026)]].
 
 **Fora da RFB** (`prioridade: complementar`, nada apagado): [[P1 - Direito Civil]], [[P1 - Direito Empresarial]], [[P1 - Penal]] (exceto crimes tributários), [[P1 - Direito Financeiro]] e [[P2 - Matemática Financeira]] (juros compostos apareceram em RLM). Os valores antigos do RS ficaram no frontmatter como `pontos_rs`, `peso_rs` e `prioridade_rs`.
 
