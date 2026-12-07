@@ -2544,6 +2544,11 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 > **Como cobrou:** jurisprudência — caso longo com omissão de vendas, nota não emitida e ICMS não recolhido; a certa é a (B), que junta SV 24, art. 1º, V, formal e contumácia no art. 2º, II
 > **Lastro:** PDF p. 14 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q50]]
 
+> [!example]- Prova anterior: FGV 2024 · MP-GO (Promotor de Justiça Substituto) · TEC `4001517807` (gab. A)
+> **Trecho usado:** art. 1º, V (negar nota fiscal) e art. 12, III (bens essenciais à vida ou à saúde).
+> **Como cobrou:** caso curto: o dono da loja nega a nota fiscal de bens essenciais à saúde e "comemora" o tributo suprimido; a certa é a (A): crime do art. 1º, V, com **causa de aumento** (não agravante) do art. 12, III, e **sem** exigir o lançamento definitivo. Os distratores trocam "causa de aumento" por "agravante" e condicionam o crime à SV 24.
+> **Lastro:** `24. Crimes contra a ordem Tributária.md` (RFB, Estratégia), p. 17–18. O comentário do PDF cita o STF, HC 96.200/PR, para dispensar o lançamento definitivo no inciso V (julgado fora do cofre; a SV 24 só alcança os incisos I a IV).
+
 | Inciso | Art. 1º — reclusão de 2 a 5 anos, e multa (material, salvo V) | Art. 2º — detenção de 6 meses a 2 anos, e multa (formal) |
 | --- | --- | --- |
 | I | Omitir informação ou prestar declaração falsa às autoridades fazendárias | Declaração falsa ou omissão sobre rendas, bens ou fatos, para eximir-se de tributo |
@@ -2947,6 +2952,79 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 > Art. 16. Qualquer pessoa poderá provocar a iniciativa do Ministério Público nos crimes descritos nesta lei, fornecendo-lhe por escrito informações sobre o fato e a autoria, bem como indicando o tempo, o lugar e os elementos de convicção.
 >
 > Parágrafo único. Nos crimes previstos nesta Lei, cometidos em quadrilha ou co-autoria, o co-autor ou partícipe que através de confissão espontânea revelar à autoridade policial ou judicial toda a trama delituosa terá a sua pena reduzida de um a dois terços. (Parágrafo incluído pela Lei nº 9.080, de 19.7.1995)
+
+### Sonegação fiscal (Lei 4.729/1965): tipos do art. 1º, penas, aumento para servidor, pessoa jurídica e relação com a Lei 8.137
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Tipos (art. 1º):** constitui crime de sonegação fiscal: I - prestar declaração falsa ou omitir informação devida a agentes das pessoas jurídicas de direito público interno, com a intenção de eximir-se do pagamento de tributos; II - inserir elementos inexatos ou omitir rendimentos ou operações em documentos ou livros exigidos pelas leis fiscais, com a intenção de exonerar-se do pagamento; III - alterar faturas e documentos de operações mercantis com o propósito de fraudar a Fazenda Pública; IV - fornecer ou emitir **documentos graciosos** ou majorar despesas para obter dedução de tributos; V - exigir, pagar ou receber percentagem sobre a parcela dedutível ou deduzida do imposto de renda como incentivo fiscal (incluído pela Lei 5.569/1969).
+- **Pena (art. 1º):** <mark style="background:#fff88f">detenção, de 6 meses a 2 anos, e multa de 2 a 5 vezes o valor do tributo</mark>.
+  - § 1º: <mark style="background:#fff88f">criminoso primário → só multa de 10 vezes o valor do tributo</mark>.
+  - § 2º: agente que se prevalece do cargo público → aumento de **1/6**.
+  - § 3º: <mark style="background:#fff88f">funcionário com atribuição de verificação, lançamento ou fiscalização de tributos que concorre para o crime → aumento de 1/3</mark>, com **abertura obrigatória** de processo administrativo.
+- **Extinção da punibilidade (art. 2º):** recolher o tributo devido **antes de ter início, na esfera administrativa, a ação fiscal própria**. O parágrafo único (sonegação anterior à lei) foi revogado pela Lei 8.383/1991.
+- **Só esta lei define sonegação (art. 3º):** "Sòmente os atos definidos nesta Lei poderão constituir crime de sonegação fiscal."
+- **Multa como receita (art. 4º):** é recolhida integralmente como receita pública extraordinária.
+- **Pessoa jurídica (art. 6º):** a responsabilidade penal é de todos os que, ligados a ela de modo permanente ou eventual, direta ou indiretamente, praticaram ou concorreram para a sonegação. É responsabilidade de quem participou, não responsabilidade penal objetiva (PDF 25, p. 6).
+- **Remessa ao MP (art. 7º):** a autoridade administrativa que souber do crime, sob pena de responsabilidade, remete ao Ministério Público os elementos comprobatórios; se bastarem, o MP oferece denúncia desde logo (§ 1º); se faltar algo, requisita na forma do CPP (§ 2º).
+- **Outros artigos:** o art. 5º reescreveu os §§ 1º e 2º do art. 334 do CP (descaminho), texto hoje substituído pela redação da Lei 13.008/2014 (CP compilado da inbox; ver o heading de descaminho); o art. 8º manda aplicar o CP e o CPP no resto; o art. 9º (lançamento por sinais exteriores de riqueza) foi revogado pela Lei 8.021/1990, mas o parágrafo único, incluído pela Lei 4.862/1965, segue no texto do Planalto (servidor que, de má-fé ou sem elementos, lança imposto indevido é passível de demissão); vigência 60 dias após a publicação (art. 11).
+- Classificação e vigência (doutrina, sem lastro em lei, segundo `25. Lei 4.729 - Define o crime de so.md`, p. 4–5): a **doutrina majoritária entende que a Lei 4.729 foi revogada tacitamente pela Lei 8.137/1990**; o PDF diz ainda que os tipos são de menor potencial ofensivo e que a tentativa "ao que parece não é punível" no inciso I. O Planalto não traz nota de revogação dos arts. 1º a 8º.
+- ⚠️ Erros do PDF 25 (p. 3–5): chama a lei de "Lei nº 4.769/1965"; diz multa "de duas **e** cinco vezes" (a lei diz "de duas **a** cinco"); omite o inciso V do art. 1º e o art. 2º.
+
+> [!tip]- Lupa: Lei 4.729 × Lei 8.137, art. 2º
+> **A ideia em uma frase:** as duas punem a declaração falsa e a fraude em livro ou documento com detenção de 6 meses a 2 anos, mas a Lei 4.729 mede a multa pelo valor do tributo e tem regras próprias para primário e servidor.
+>
+> | Ponto | Lei 4.729/1965, art. 1º | Lei 8.137/1990, art. 2º |
+> |---|---|---|
+> | Pena | detenção de 6 meses a 2 anos | detenção de 6 meses a 2 anos |
+> | Multa | 2 a 5 vezes o valor do tributo | 10 a 360 dias-multa (art. 8º) |
+> | Réu primário | só multa de 10 vezes o tributo (§ 1º) | sem regra própria |
+> | Servidor | +1/6 se se prevalece do cargo; +1/3 se é do fisco e concorre (§§ 2º e 3º) | +1/3 até a metade se cometido por servidor no exercício das funções (art. 12, II) |
+> | Pagamento | extingue antes do início da ação fiscal (art. 2º) | regime da Lei 10.684 e da Lei 9.249 (heading de extinção da punibilidade) |
+>
+> **O passo a passo:** se a questão citar "sonegação fiscal" com multa em múltiplos do tributo, primário punido só com multa ou aumento de 1/6, é a Lei 4.729. Se falar em dias-multa, aumento de 1/3 até a metade ou SV 24, é a Lei 8.137.
+>
+> **O erro clássico:** trocar o aumento do § 2º (1/6, cargo público em geral) pelo do § 3º (1/3, servidor do fisco que concorre) e esquecer que o primário fica **só** com a multa.
+
+> [!info]- Ponte
+> - [[P1 - Penal#Crimes dos particulares (arts. 1º e 2º da Lei 8.137 de 1990)]]: os tipos que, segundo a doutrina citada no PDF, absorveram a sonegação da Lei 4.729.
+> - [[P1 - Penal#Extinção da punibilidade, parcelamento e devedor contumaz]]: o regime atual de extinção pelo pagamento, que convive com o art. 2º desta lei.
+> - [[P1 - Penal#Descaminho e contrabando (arts. 334 e 334-A do CP)]]: o art. 334 que o art. 5º desta lei alterou em 1965.
+> - [[02 - Crimes contra a Ordem Tributária e Sonegação (Leis 8.137-1990 e 4.729-1965)]]: a ficha RFB/FGV.
+
+> [!quote]- Texto literal: Arts. 1º a 3º, 6º e 7º da Lei 4.729/1965 (Planalto, inbox: Lei 4.729-1965 (Planalto).txt)
+> Art 1º Constitui crime de sonegação fiscal: (Vide Decreto-Lei nº 1.060, de 1969)
+>
+> I - prestar declaração falsa ou omitir, total ou parcialmente, informação que deva ser produzida a agentes das pessoas jurídicas de direito público interno, com a intenção de eximir-se, total ou parcialmente, do pagamento de tributos, taxas e quaisquer adicionais devidos por lei;
+>
+> II - inserir elementos inexatos ou omitir, rendimentos ou operações de qualquer natureza em documentos ou livros exigidos pelas leis fiscais, com a intenção de exonerar-se do pagamento de tributos devidos à Fazenda Pública;
+>
+> III - alterar faturas e quaisquer documentos relativos a operações mercantis com o propósito de fraudar a Fazenda Pública;
+>
+> IV - fornecer ou emitir documentos graciosos ou alterar despesas, majorando-as, com o objetivo de obter dedução de tributos devidos à Fazenda Pública, sem prejuízo das sanções administrativas cabíveis.
+>
+> V - Exigir, pagar ou receber, para si ou para o contribuinte beneficiário da paga, qualquer percentagem sôbre a parcela dedutível ou deduzida do impôsto sôbre a renda como incentivo fiscal. (Incluído pela Lei nº 5.569, de 1969)
+>
+> Pena: Detenção, de seis meses a dois anos, e multa de duas a cinco vêzes o valor do tributo.
+>
+> § 1º Quando se tratar de criminoso primário, a pena será reduzida à multa de 10 (dez) vêzes o valor do tributo.
+>
+> § 2º Se o agente cometer o crime prevalecendo-se do cargo público que exerce, a pena será aumentada da sexta parte.
+>
+> § 3º O funcionário público com atribuições de verificação, lançamento ou fiscalização de tributos, que concorrer para a prática do crime de sonegação fiscal, será punido com a pena dêste artigo aumentada da têrça parte, com a abertura obrigatória do competente processo administrativo.
+>
+> Art 2º Extingue-se a punibilidade dos crimes previstos nesta Lei quando o agente promover o recolhimento do tributo devido, antes de ter início, na esfera administrativa, a ação fiscal própria. (Vide Decreto-Lei nº 94, de 1966) (Vide Lei nº 5.498, de 1968) (Vide Decreto-Lei nº 1.650, de 1978)
+>
+> Parágrafo único. Não será punida com as penas cominadas nos arts. 1º e 6º a sonegação fiscal anterior à vigência desta Lei. (Revogado pela Lei nº 8.383, de 1991)
+>
+> Art 3º Sòmente os atos definidos nesta Lei poderão constituir crime de sonegação fiscal.
+>
+> Art 6º Quando se trata de pessoa jurídica, a responsabilidade penal pelas infrações previstas nesta Lei será de todos os que, direta ou indiretamente ligados à mesma, de modo permanente ou eventual, tenham praticado ou concorrido para a prática da sonegação fiscal.
+>
+> Art 7º As autoridades administrativas que tiverem conhecimento de crime previsto nesta Lei, inclusive em autos e papéis que conhecerem, sob pena de responsabilidade, remeterão ao Ministério Público os elementos comprobatórios da infração, para instrução do procedimento criminal cabível.
+>
+> § 1º Se os elementos comprobatórios forem suficientes, o Ministério Público oferecerá, desde logo, denúncia.
+>
+> § 2º Sendo necessários esclarecimentos, documentos ou diligências complementares, o Ministério Público os requisitará, na forma estabelecida no Código de Processo Penal.
 
 
 ## - Crimes contra as Finanças Públicas (arts. 359-A a 359-H do CP)
