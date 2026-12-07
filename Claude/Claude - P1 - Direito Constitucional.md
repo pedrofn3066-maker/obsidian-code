@@ -24,6 +24,71 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P1 - Direito Constitucional#Municípios - Organização e Competências (arts. 29 a 31 da CF/1988)]] — MATERIAS/P1 - Direito Constitucional.md:2108-2110 e 2399 · FCC 2026 - SEFAZ-GO (Básicos) Q22
 
+> [!question]- 07/12/2026 · P1 - Direito Constitucional · reconsideração administrativa não interrompe nem suspende o prazo do MS (análise enxuta do lote P1 da /slot S4)
+> **Explicação do Tutor:**
+> O prazo de ==120 dias== do MS corre da ciência do ato. Pedido de reconsideração administrativo ==não interrompe e não suspende== esse prazo (Súm. STF 430). Na prova, qualquer alternativa que reabra ou pause o prazo por causa da reconsideração está errada.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Constitucional#Jurisprudência: remédios constitucionais]] — `MATERIAS/P1 - Direito Constitucional.md:4770` e `:4784` · Resumo de Jurisprudência D. Constitucional, p. 12
+
+> [!question]- 07/12/2026 · P1 - Direito Constitucional · ADI: lei federal ou estadual; ADC: só federal (análise enxuta do lote P1 da /slot S4)
+> **Explicação do Tutor:**
+> ==ADI==: lei federal ou estadual. ==ADC==: só federal, e exige controvérsia judicial relevante. Lei municipal: nenhuma das duas, só a ADPF. O mesmo art. 102, I, a, separa os objetos na mesma frase.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | ADI | ADC |
+> > | --- | --- | --- |
+> > | Objeto | lei federal ou estadual | só lei federal |
+> > | Pressuposto | nenhum | controvérsia judicial relevante |
+> > | Legitimados | art. 103 | art. 103 (desde a EC 45) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]] — `MATERIAS/P1 - Direito Constitucional.md:4044` · CF, art. 102, I, a, e art. 97 (Planalto)
+
+> [!question]- 07/12/2026 · P1 - Direito Constitucional · não cabe MS contra lei em tese; MS coletivo dispensa autorização (análise enxuta do lote P1 da /slot S4)
+> **Explicação do Tutor:**
+> Antes de discutir prazo ou legitimidade, veja ==contra o quê== se impetrou: lei em tese não cabe MS (Súm. 266). MS coletivo de entidade de classe ==dispensa autorização== dos associados (Súm. 629); a autorização é da ação ordinária da associação (art. 5º, XXI).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | MS? |
+> > | --- | --- |
+> > | lei em tese | não cabe (Súm. 266) |
+> > | lei de efeitos concretos | cabe |
+> > | MS coletivo de entidade de classe | independe de autorização (Súm. 629) |
+> > | associação em ação ordinária | precisa de autorização expressa (art. 5º, XXI) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Constitucional#Jurisprudência: remédios constitucionais]] — `MATERIAS/P1 - Direito Constitucional.md:1473`, `:4767` e `:1483`
+
+> [!question]- 07/12/2026 · P1 - Direito Constitucional · ADC é só de lei federal; difuso por qualquer juiz, tribunal sob reserva de plenário (análise enxuta do lote P1 da /slot S4)
+> **Explicação do Tutor:**
+> ==ADC só federal==, ADI federal ou estadual, ==ADPF== pega municipal e pré-constitucional. Difuso: qualquer juiz; tribunal só declara por ==maioria absoluta== do pleno ou do órgão especial.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]] — `MATERIAS/P1 - Direito Constitucional.md:4044` · CF, arts. 97, 102, I, a, e 125, § 2º (Planalto)
+
+> [!question]- 07/12/2026 · P1 - Direito Constitucional · sequestro: a requerimento do credor, pelo Presidente do Tribunal, só em 2 hipóteses (análise enxuta do lote P2 da /slot S4)
+> **Explicação do Tutor:**
+> Sequestro de precatório: ==Presidente do Tribunal== da decisão exequenda, ==a requerimento do credor==, ==só== por preterição ou falta de verba no orçamento. Atraso comum não basta, e juiz da execução não sequestra de ofício.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Pergunta | Resposta (§ 6º) |
+> > | --- | --- |
+> > | Quem autoriza | Presidente do Tribunal que proferiu a decisão exequenda |
+> > | Por iniciativa de quem | requerimento do credor |
+> > | Por quê | só preterição da precedência ou não alocação orçamentária |
+> > | Dotações | consignadas ao Poder Judiciário |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Constitucional#Dos Precatórios (art. 100 da CF/1988)]] — `MATERIAS/P1 - Direito Constitucional.md:3530` e `:3553` · CF/88 EC 139, p. 62
+
+> [!question]- 07/12/2026 · P1 - Direito Constitucional · PGJ não está no art. 103; lei municipal não é objeto de ADI (análise enxuta do lote P2 da /slot S4)
+> **Explicação do Tutor:**
+> No STF, só o ==PGR== representa o MP no rol do art. 103; o ==PGJ não propõe ADI==. Lei municipal: ADPF no STF (legitimados do art. 103) ou representação no TJ, com a Constituição Estadual como parâmetro.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]] — `MATERIAS/P1 - Direito Constitucional.md` (texto literal do art. 103, no heading Controle Concentrado) · CF, art. 103 (Planalto). O PGJ não é citado na nota.
+
 ### 30/11
 
 > [!question]- 30/11/2026 · P1 - Direito Constitucional · MI coletivo por mora na revisão geral anual é cabível, mas Judiciário só declara mora e determina manifestação do Executivo (análise enxuta do lote P5 da /slot S4)

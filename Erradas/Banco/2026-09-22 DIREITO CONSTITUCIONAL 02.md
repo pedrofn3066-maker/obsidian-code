@@ -20,7 +20,7 @@ nivel: ""
 lote: ""
 situacao: acertou o heading depois
 volta_em: 
-erros_heading: 4
+erros_heading: 5
 ---
 # Ordem de prioridade entre RPV e precatório superpreferencial
 

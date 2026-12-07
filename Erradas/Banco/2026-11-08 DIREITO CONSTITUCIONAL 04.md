@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "intermediário"
 lote: "L4"
-situacao: ainda errando
-volta_em: 2026-11-09
+situacao: acertou depois
+volta_em: 2026-12-09
 erros_heading: 1
 ---
 # difuso nasce nos EUA (Marbury v. Madison); concentrado é o modelo austríaco de Kelsen

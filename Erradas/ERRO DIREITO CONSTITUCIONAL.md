@@ -31,7 +31,7 @@ tags:
 
 ### 07/12
 
-> [!calendar]- 📅 07/12/2026 (1 dúvida · clique para expandir)
+> [!calendar]- 📅 07/12/2026 (7 dúvidas · clique para expandir)
 > > [!question]- 07/12 07:29 · Direito Constitucional · Treino de competência legislativa do Município pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — Município suplementa (art. 30, II); competência plena é dos Estados (art. 24, § 3º)
 > > Lei do Município Y regula a prorrogação e a relicitação dos contratos de parceria do próprio Município com a iniciativa privada, sem tratar de normas gerais de licitação. Uma ação alega que a lei invade competência da União. Assinale a afirmativa correta.
 > >
@@ -62,6 +62,170 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Constitucional#Municípios - Organização e Competências (arts. 29 a 31 da CF/1988)]]
 > > > **Fonte:** MATERIAS/P1 - Direito Constitucional.md:2108-2110 e 2399 · FCC 2026 - SEFAZ-GO (Básicos) Q22
+>
+> > [!question]- 07/12 18:18 · Direito Constitucional · Treino de prazo do mandado de segurança pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — reconsideração administrativa não interrompe nem suspende o prazo do MS
+> > A sociedade Alfa tomou ciência de ato do Delegado da Receita em 10/3. Em 20/3 pediu reconsideração administrativa, indeferida em 15/5. Diante desse cenário, é **correto** afirmar que
+> >
+> > (A) o pedido de reconsideração interrompeu o prazo do MS, que recomeçou por inteiro em 15/5.
+> > (B) <mark style="background:#affad1">o pedido de reconsideração não interrompeu o prazo do MS, que corre desde a ciência do ato, em 10/3.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">o prazo ficou suspenso entre 20/3 e 15/5 e voltou a correr pelo saldo.</mark>
+> > (D) o prazo só começou em 15/5, porque antes não havia ato definitivo a impugnar.
+> > (E) não há prazo a contar, porque é inconstitucional a lei que fixa prazo decadencial para o MS.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O pedido de reconsideração ==não mexe no prazo do MS==: nem interrompe (A) nem suspende (C). Os <span class="g-prazo">120 dias</span> correm da ciência do ato (10/3). **(C)** cria uma suspensão que a Súmula 430 não admite.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (4º erro): trocar 'não interrompe' por 'suspende' também é erro.
+> >
+> > > [!tip] 💡 Macete
+> > > Reconsideração não congela o relógio: nem zera, nem pausa.
+> >
+> > > [!quote]- 📜 Texto literal — Súmula STF 430
+> > > Pedido de reconsideração na via administrativa não interrompe o prazo para o mandado de segurança.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Jurisprudência: remédios constitucionais]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Constitucional.md:4770` e `:4784` · Resumo de Jurisprudência D. Constitucional, p. 12
+>
+> > [!question]- 07/12 18:18 · Direito Constitucional · Treino de objeto da ADI e da ADC pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — ADI: lei federal ou estadual; ADC: só federal
+> > Considere as afirmativas: I. O STF julga originariamente a ADI de lei federal ou estadual, que pode ser proposta pela Mesa de Assembleia Legislativa. II. O STF julga originariamente a ADC de lei federal ou estadual, que pode ser proposta pelo Presidente da República. III. Os tribunais declaram a constitucionalidade ou a inconstitucionalidade de lei pelo voto da maioria relativa de seus membros. Está **correto** apenas o que se afirma em
+> >
+> > (A) I e II.
+> > (B) II e III.
+> > (C) I e III.
+> > (D) <mark style="background:#affad1">I.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">II.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O objeto foi invertido: a ==ADI== alcança lei <span class="g-comp">federal ou estadual</span>, e a ==ADC== só lei <span class="g-comp">federal</span>. Por isso I está certa e II errada. III erra duas vezes: o quórum é <span class="g-num">maioria absoluta</span> e só é exigido para declarar a inconstitucionalidade.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | ADI | ADC |
+> > > | --- | --- | --- |
+> > > | Objeto | lei federal ou estadual | só lei federal |
+> > > | Pressuposto | nenhum | controvérsia judicial relevante |
+> > > | Legitimados | art. 103 | art. 103 (desde a EC 45) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Erro repetido no item 14 da mesma bateria: estender a ADC à lei estadual.
+> >
+> > > [!quote]- 📜 Texto literal — art. 102, I, a, CF
+> > > a ação direta de inconstitucionalidade de lei ou ato normativo federal ou estadual e a ação declaratória de constitucionalidade de lei ou ato normativo federal
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Constitucional.md:4044` · CF, art. 102, I, a, e art. 97 (Planalto)
+>
+> > [!question]- 07/12 18:18 · Direito Constitucional · Treino de cabimento do mandado de segurança pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — não cabe MS contra lei em tese; MS coletivo dispensa autorização
+> > A Associação Delta impetrou mandado de segurança contra lei federal recém-publicada. Alegou apenas que a lei é inconstitucional em abstrato, sem nenhum ato concreto de aplicação. Diante desse cenário, é **correto** afirmar que
+> >
+> > (A) o MS cabe, porque controvérsia sobre matéria de direito não impede a concessão.
+> > (B) o MS coletivo cabe, porque a entidade não precisa de autorização dos associados.
+> > (C) <mark style="background:#affad1">o MS não cabe, porque não cabe mandado de segurança contra lei em tese.</mark>
+> > (D) o MS não cabe, porque a matéria é controvertida.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">o MS cabe, desde que impetrado em até 120 dias da publicação da lei.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > MS ataca ==ato concreto==; lei genérica e abstrata, sem aplicação, não fere direito líquido e certo de ninguém, então ==não cabe MS contra lei em tese== (salvo lei de efeitos concretos). **(E)** erra porque o prazo nem chega a contar. Sobre o seu raciocínio: o MS coletivo de entidade de classe ==independe de autorização dos associados== (Súm. 629); quem precisa de autorização é a associação em ação ordinária (art. 5º, XXI).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | MS? |
+> > > | --- | --- |
+> > > | lei em tese | não cabe (Súm. 266) |
+> > > | lei de efeitos concretos | cabe |
+> > > | MS coletivo de entidade de classe | independe de autorização (Súm. 629) |
+> > > | associação em ação ordinária | precisa de autorização expressa (art. 5º, XXI) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar a regra da representação (art. 5º, XXI) pela da substituição processual no MS coletivo.
+> >
+> > > [!quote]- 📜 Texto literal — Súmulas STF 266 e 629
+> > > Não cabe mandado de segurança contra lei em tese. / A impetração de mandado de segurança coletivo por entidade de classe em favor dos associados independe da autorização destes.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Jurisprudência: remédios constitucionais]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Constitucional.md:1473`, `:4767` e `:1483`
+>
+> > [!question]- 07/12 18:18 · Direito Constitucional · Treino de formas de controle de constitucionalidade pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — ADC é só de lei federal; difuso por qualquer juiz, tribunal sob reserva de plenário
+> > Sobre as formas de controle de constitucionalidade, é **correto** afirmar que
+> >
+> > (A) na representação de inconstitucionalidade, o Estado é obrigado a adotar rol de legitimados idêntico ao do art. 103 da CF, por ser norma de reprodução obrigatória.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">o STF julga a ADC de lei ou ato normativo federal ou estadual.</mark>
+> > (C) o controle preventivo nunca é exercido pelo Poder Judiciário.
+> > (D) nenhuma ação do controle concentrado federal admite lei municipal como objeto.
+> > (E) <mark style="background:#affad1">o controle difuso pode ser exercido por qualquer juiz ou tribunal, e os tribunais se submetem à reserva de plenário (maioria absoluta dos membros ou do órgão especial).</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A ==ADC== só tem por objeto lei <span class="g-comp">federal</span>; **(B)** estende à estadual, o mesmo erro do item 2. **(E)** está certa: qualquer juiz faz o controle difuso, e o tribunal precisa da <span class="g-num">maioria absoluta</span> (art. 97). (A) erra porque a CF só proíbe legitimado único; (C) erra porque o Judiciário controla preventivamente no MS do parlamentar contra vício do processo legislativo; (D) erra porque a ADPF alcança lei municipal.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente na mesma bateria (item 2): ADC para lei estadual.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Constitucional.md:4044` · CF, arts. 97, 102, I, a, e 125, § 2º (Planalto)
+>
+> > [!question]- 07/12 18:57 · Direito Constitucional · Treino de sequestro de precatório pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — sequestro: a requerimento do credor, pelo Presidente do Tribunal, só em 2 hipóteses
+> > O Estado Gama não incluiu no orçamento a verba de um precatório apresentado a tempo e pagou credores posteriores antes de Ana. Diante desse cenário, é **correto** afirmar que
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">o sequestro da quantia pode ser determinado de ofício por qualquer juiz da execução.</mark>
+> > (B) as dotações dos precatórios são consignadas ao Poder Executivo, que decide a ordem de pagamento.
+> > (C) o sequestro cabe sempre que o precatório estiver atrasado, por qualquer motivo.
+> > (D) <mark style="background:#affad1">a requerimento de Ana, o Presidente do Tribunal que proferiu a decisão exequenda pode autorizar o sequestro, cabível exclusivamente por preterição da precedência ou por falta de alocação orçamentária.</mark>
+> > (E) Ana pode pedir que parte do valor seja paga como RPV, por fracionamento.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O sequestro tem ==dono, gatilho e motivo fechados==: quem autoriza é o <span class="g-comp">Presidente do Tribunal que proferiu a decisão exequenda</span>, só <span class="g-cond">a requerimento do credor</span> e <span class="g-cond">exclusivamente</span> por preterição da precedência ou não alocação da verba. **(A)** erra em duas coisas: não é de ofício e não é qualquer juiz da execução.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Pergunta | Resposta (§ 6º) |
+> > > | --- | --- |
+> > > | Quem autoriza | Presidente do Tribunal que proferiu a decisão exequenda |
+> > > | Por iniciativa de quem | requerimento do credor |
+> > > | Por quê | só preterição da precedência ou não alocação orçamentária |
+> > > | Dotações | consignadas ao Poder Judiciário |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar o Presidente do Tribunal pelo juiz da execução e o requerimento do credor pela atuação de ofício.
+> >
+> > > [!quote]- 📜 Texto literal — art. 100, § 6º, CF
+> > > As dotações orçamentárias e os créditos abertos serão consignados diretamente ao Poder Judiciário, cabendo ao Presidente do Tribunal que proferir a decisão exequenda determinar o pagamento integral e autorizar, a requerimento do credor e exclusivamente para os casos de preterimento de seu direito de precedência ou de não alocação orçamentária do valor necessário à satisfação do seu débito, o sequestro da quantia respectiva.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Dos Precatórios (art. 100 da CF/1988)]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Constitucional.md:3530` e `:3553` · CF/88 EC 139, p. 62
+>
+> > [!question]- 07/12 18:57 · Direito Constitucional · Treino de legitimidade para a ADI pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — PGJ não está no art. 103; lei municipal não é objeto de ADI
+> > Lei do Município Alfa concedeu ajuda financeira só às mães biológicas de crianças nascidas na pandemia, excluindo as adotantes. Entendendo que a lei viola a CF, o Procurador-Geral de Justiça do Estado quer propor ADI no STF. Diante desse cenário, ele
+> >
+> > (A) pode propô-la, e a decisão de mérito terá eficácia contra todos.
+> > (B) pode propô-la, e a decisão vinculará os demais órgãos do Judiciário.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">não pode propô-la porque, embora tenha legitimidade, a ADI não cabe contra lei municipal.</mark>
+> > (D) pode propô-la, mas a decisão vinculará só a Administração municipal.
+> > (E) <mark style="background:#affad1">não pode propô-la, porque não tem legitimidade para isso.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O ==Procurador-Geral de Justiça== (chefe do MP estadual) ==não está no rol do art. 103==; lá está só o <span class="g-comp">Procurador-Geral da República</span>. Por isso **(C)** erra no 'embora tenha legitimidade', ainda que acerte que lei municipal não é objeto de ADI. Contra lei municipal × CF a via é a ADPF, proposta por um legitimado do art. 103; contra lei municipal × Constituição Estadual, a representação no TJ.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Confundir PGR (legitimado universal) com PGJ (fora do art. 103). A alternativa tinha meia verdade.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Constitucional.md` (texto literal do art. 103, no heading Controle Concentrado) · CF, art. 103 (Planalto). O PGJ não é citado na nota.
 
 ### 30/11
 

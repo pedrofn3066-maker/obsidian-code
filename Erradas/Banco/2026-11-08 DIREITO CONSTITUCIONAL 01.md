@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "iniciante"
 lote: "L1"
-situacao: ainda errando
-volta_em: 2026-12-01
+situacao: acertou depois
+volta_em: 2026-12-09
 erros_heading: 2
 ---
 # reserva de plenário: turma que só afasta a lei também viola (SV 10); juiz singular está livre

@@ -19,7 +19,7 @@ causa: ""
 nivel: "iniciante"
 lote: "L2"
 situacao: ainda errando
-volta_em: 2026-11-10
+volta_em: 2026-12-08
 erros_heading: 2
 ---
 # reserva de plenário dispensada quando o STF ou o Plenário do tribunal já decidiu a questão

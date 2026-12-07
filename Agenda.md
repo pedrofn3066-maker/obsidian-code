@@ -275,13 +275,13 @@ dv.table(["Matéria", "Última", "Comece por"], linhas);
 
 ## Direito Constitucional (Bloco D: Controle de Constitucionalidade)
 
-**Treinado:** [[P1 - Direito Constitucional#Classificações Gerais (momento, órgão, via e sistema)]], [[P1 - Direito Constitucional#Controle Difuso e a Reserva de Plenário (art. 97 da CF/1988)]], [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]], [[P1 - Direito Constitucional#ADPF — Argüição de Descumprimento de Preceito Fundamental (Lei nº 9.882/1999)]], [[P1 - Direito Constitucional#Efeitos das Decisões e Modulação Temporal]], [[P1 - Direito Constitucional#Controle de Constitucionalidade Estadual (art. 125, § 2º, da CF/1988)]] · **Caderno:** [[ERRO DIREITO CONSTITUCIONAL]] (bloco `08/11`)
+**Treinado:** [[P1 - Direito Constitucional#Classificações Gerais (momento, órgão, via e sistema)]], [[P1 - Direito Constitucional#Controle Difuso e a Reserva de Plenário (art. 97 da CF/1988)]], [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]], [[P1 - Direito Constitucional#ADPF — Argüição de Descumprimento de Preceito Fundamental (Lei nº 9.882/1999)]], [[P1 - Direito Constitucional#Efeitos das Decisões e Modulação Temporal]], [[P1 - Direito Constitucional#Controle de Constitucionalidade Estadual (art. 125, § 2º, da CF/1988)]], [[P1 - Direito Constitucional#Dos Precatórios (art. 100 da CF/1988)]], [[P1 - Direito Constitucional#Jurisprudência: remédios constitucionais]] · **Caderno:** [[ERRO DIREITO CONSTITUCIONAL]] (blocos `08/11` e `07/12`)
 
 > [!todo] Próxima sessão
-> Os números vizinhos de 08/11 saíram certos em 09/11 (30 dias da ADO e 2/3 da súmula, com certeza). Confirmar em outro ângulo os **acertos frágeis**: reserva de plenário (o juiz singular não depende do Plenário; dispensa quando o Plenário ou o STF já decidiu), legitimado especial com pertinência temática, PGR ouvido na ADO. Para fechar o Bloco D falta **Finanças Públicas** (arts. 163 a 169), ainda sem item nesta meta.
+> 07/12 (/slot S4, P1 e P2): /aula curta em [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]], separando as ações pelo objeto e pelo legitimado: a ADC só alcança lei federal (errada 2x na P1, recuperada na P2); o Procurador-Geral de Justiça não está no art. 103 (errado na P2); lei municipal vai por ADPF ou por representação no TJ. Depois, o sequestro de precatório (Presidente do Tribunal, a requerimento do credor, só por preterição ou falta de verba). Acertos frágeis com `?` para confirmar: Súm. 430 (reincidente), reserva de plenário dispensada, súmula vinculante 2/3, pertinência temática. Sem questão ainda: regime especial do ADCT (arts. 101 a 105).
 
-> [!info]- Desempenho (09/11, /revisao)
-> **7 de 7** no S1 e na fila: reserva de plenário (combinado, chute), Marbury × difuso, ADO 30 dias, súmula vinculante 2/3, ISS na exportação por lei complementar e SV 46 (privativa da União, chute na F2 e certeza na F4). Os erros de 08/11 foram todos recuperados.
+> [!info]- Desempenho (07/12, /slot S4)
+> **24 de 30** (P1 11/15, P2 13/15), com 10 questões reais (FGV SEFAZ-AM, FCC e IBAM). Erros: objeto da ADC (2), Súm. 430 (4º erro, agora "suspende"), Súm. 266 com a 629 por trás, sequestro de precatório e legitimidade do PGJ. Os três erros da P1 voltaram em outro ângulo na P2 e saíram certos. Nenhuma ilusão de saber; 22 dos 30 itens ficaram sem marca de confiança.
 
 ## CASP (Balanço Orçamentário)
 

@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "iniciante"
 lote: "L5"
-situacao: dominado
-volta_em: 2026-12-07
+situacao: ainda errando
+volta_em: 2026-12-08
 erros_heading: 1
 ---
 # súmula vinculante: 2/3 dos membros do STF, de ofício ou por provocação, após reiteradas decisões

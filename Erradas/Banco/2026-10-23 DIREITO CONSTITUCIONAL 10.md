@@ -18,7 +18,7 @@ conf: ""
 causa: ""
 nivel: ""
 lote: ""
-situacao: sem retreino
+situacao: acertou o heading depois
 volta_em: 
 erros_heading: 2
 ---

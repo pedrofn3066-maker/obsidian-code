@@ -18,9 +18,9 @@ conf: "?"
 causa: "chute"
 nivel: "iniciante"
 lote: "P2"
-situacao: acertou depois
-volta_em: 2026-12-02
-erros_heading: 4
+situacao: ainda errando
+volta_em: 2026-12-08
+erros_heading: 6
 ---
 # reconsideração administrativa não interrompe o prazo do MS
 

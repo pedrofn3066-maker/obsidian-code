@@ -20,7 +20,7 @@ nivel: ""
 lote: "4"
 situacao: acertou depois
 volta_em: 2026-12-03
-erros_heading: 4
+erros_heading: 6
 ---
 # Tema 624: Judiciário não ordena projeto de revisão geral
 

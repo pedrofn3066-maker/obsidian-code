@@ -21,6 +21,18 @@ tags:
 > * **Matéria:** [[Claude - P1 - Direito Constitucional|P1 - Direito Constitucional]]
 >   * **Assunto:** Município suplementa (art. 30, II); competência plena é dos Estados (art. 24, § 3º) (lote R3 da /revisao).
 >   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta, com quadro).
+>   * **Assunto:** reconsideração administrativa não interrompe nem suspende o prazo do MS (lote P1 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta).
+>   * **Assunto:** ADI: lei federal ou estadual; ADC: só federal (lote P1 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta, com quadro).
+>   * **Assunto:** não cabe MS contra lei em tese; MS coletivo dispensa autorização (lote P1 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta, com quadro).
+>   * **Assunto:** ADC é só de lei federal; difuso por qualquer juiz, tribunal sob reserva de plenário (lote P1 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta).
+>   * **Assunto:** sequestro: a requerimento do credor, pelo Presidente do Tribunal, só em 2 hipóteses (lote P2 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta, com quadro).
+>   * **Assunto:** PGJ não está no art. 103; lei municipal não é objeto de ADI (lote P2 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta).
 > * **Matéria:** [[Claude - P2 - Fluência de Dados BD|P2 - Fluência de Dados BD]]
 >   * **Assunto:** no arquivo tradicional a estrutura fica embutida no programa; controle de concorrência é do SGBD (lote R4 da /revisao).
 >   * **Ação:** Salvo em Claude - P2 - Fluência de Dados BD (análise enxuta, com quadro).

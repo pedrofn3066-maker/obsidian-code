@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "P5"
 situacao: acertou depois
 volta_em: 2026-12-03
-erros_heading: 4
+erros_heading: 6
 ---
 # MI coletivo por mora na revisão geral anual é cabível, mas Judiciário só declara mora e determina manifestação do Executivo
 

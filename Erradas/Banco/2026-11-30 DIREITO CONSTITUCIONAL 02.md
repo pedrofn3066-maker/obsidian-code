@@ -18,9 +18,9 @@ conf: "?"
 causa: "chute"
 nivel: "iniciante"
 lote: "P5"
-situacao: ainda errando
-volta_em: 2026-12-02
-erros_heading: 4
+situacao: acertou depois
+volta_em: 2026-12-09
+erros_heading: 5
 ---
 # Regime comum: superpreferência vai até 3× a RPV; cessão dispensa anuência e afasta §§ 2º e 3º
 

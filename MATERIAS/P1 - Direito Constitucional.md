@@ -3527,7 +3527,7 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 - **§ 2º — superpreferência:** débitos alimentares cujos titulares, originários ou por sucessão hereditária, tenham **60 anos**, sejam **portadores de doença grave** ou **pessoas com deficiência** (na forma da lei), pagos com preferência sobre todos os demais, <mark>até o triplo do valor fixado para a RPV (§ 3º), admitido o fracionamento</mark>. O restante segue a ordem cronológica.
 - **§ 3º — RPV:** o regime de precatórios <mark>não se aplica</mark> às **obrigações definidas em lei como de pequeno valor** decorrentes de sentença transitada em julgado. **§ 4º:** leis próprias podem fixar valores distintos por ente, segundo a capacidade econômica, sendo <mark>o mínimo igual ao valor do maior benefício do RGPS</mark>.
 - **§ 5º:** é obrigatória a inclusão no orçamento da verba para os precatórios <mark>apresentados até 1º de fevereiro</mark>, com <mark>pagamento até o final do exercício seguinte</mark> e valores atualizados monetariamente.
-- **§ 6º:** as dotações são <mark>consignadas ao **Poder Judiciário**</mark>. O **Presidente do Tribunal que proferiu a decisão exequenda** determina o pagamento integral e autoriza, a requerimento do credor, o **sequestro** da quantia, <mark>exclusivamente</mark> em caso de preterimento do direito de precedência ou de não alocação orçamentária do valor.
+- **§ 6º:** as dotações são <mark>consignadas ao **Poder Judiciário**</mark>. O **Presidente do Tribunal que proferiu a decisão exequenda** determina o pagamento integral e autoriza, <mark style="background:rgba(255,0,0,0.25)">a requerimento do credor</mark>, o **sequestro** da quantia, <mark>exclusivamente</mark> em caso de preterimento do direito de precedência ou de não alocação orçamentária do valor.
 - **§ 7º:** o Presidente do Tribunal que, por ato comissivo ou omissivo, retardar ou tentar frustrar a liquidação regular de precatórios comete **crime de responsabilidade** e responde também perante o **CNJ**.
 - **§ 8º:** <mark>vedados os precatórios complementares ou suplementares de valor pago</mark> e <mark>o fracionamento, repartição ou quebra do valor da execução para enquadrar parte dele como RPV</mark>.
 - ⚠️ Fracionar é **admitido** para pagar a superpreferência (§ 2º) e **vedado** para transformar parte da execução em RPV (§ 8º).
@@ -4041,7 +4041,7 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 
 **ADI genérica × ADC — mesma legitimação, objetos diferentes:**
 - **ADI**: objeto é lei ou ato normativo **federal ou estadual** (nunca municipal — para isso existe a ADPF); cabível mesmo **sem** controvérsia judicial prévia.
-- **ADC**: objeto é **só** lei ou ato normativo **federal** (não alcança lei estadual); pressupõe **controvérsia judicial relevante** sobre sua validade (não cabe "no vácuo").
+- **ADC**: objeto é **só** lei ou ato normativo **federal** (<mark style="background:rgba(255,0,0,0.25)">não alcança lei estadual</mark>); pressupõe **controvérsia judicial relevante** sobre sua validade (não cabe "no vácuo").
 - Ambas têm natureza **dúplice/ambivalente**: julgar procedente uma ADI equivale, em espelho, a julgar improcedente uma ADC sobre o mesmo objeto, e vice-versa.
 
 > [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q33 (gab. C · preliminar)
@@ -4764,7 +4764,7 @@ Origem do bloco: *Resumo Jurisprudência — Direito Constitucional* (VINTEUM Gu
 
 **Súmulas** (9):
 
-- **Súmula STF 266:** **não cabe MS** contra **lei em tese**.
+- **Súmula STF 266:** **não cabe MS** contra **<mark style="background:rgba(255,0,0,0.25)">lei em tese</mark>**.
 - **Súmula STF 267:** **não cabe MS** contra ato judicial **passível de recurso ou correição**.
 - **Súmula STF 268:** **não cabe MS** contra decisão judicial com **trânsito em julgado**.
 - **Súmula STF 430:** **pedido de reconsideração** na via administrativa **<mark style="background:rgba(255,0,0,0.25)">não interrompe</mark>** o prazo do mandado de segurança.
